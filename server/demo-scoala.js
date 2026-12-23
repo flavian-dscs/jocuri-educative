@@ -116,11 +116,11 @@ function conturi() {
   if (!org) return null;
   const membri = all(
     `SELECT u.id, u.name, u.email, m.role FROM org_members m JOIN users u ON u.id = m.user_id
-     WHERE m.org_id = ? AND m.active = 1 AND u.active = 1 ORDER BY CASE m.role WHEN 'director' THEN 0 ELSE 1 END, u.id`, org.id);
+     WHERE m.org_id = ? AND m.active = 1 AND u.active = 1 ORDER BY CASE m.role WHEN 'director' THEN 0 WHEN 'profesor' THEN 1 ELSE 2 END, u.id`, org.id);
   const clase = all('SELECT * FROM classes WHERE org_id = ? AND active = 1 ORDER BY grade, letter', org.id);
   const profi = membri.map((u) => {
     const c = clase.find((x) => x.homeroom_user_id === u.id);
-    const rol = u.role === 'director' ? 'Director' : c ? `${c.grade === 0 ? 'Învățătoare' : /^(Dan|Mihai|Andrei)/.test(u.name) ? 'Învățător' : 'Învățătoare'} · ${className(c)}` : 'Profesoară de engleză · toate clasele';
+    const rol = u.role === 'director' ? 'Director' : u.role === 'secretariat' ? 'Secretariat' : u.role === 'contabilitate' ? 'Contabilitate' : u.role === 'proiect' ? 'Personal de proiect' : c ? `${c.grade === 0 ? 'Învățătoare' : /^(Dan|Mihai|Andrei)/.test(u.name) ? 'Învățător' : 'Învățătoare'} · ${className(c)}` : 'Profesoară de engleză · toate clasele';
     return { tip: 'user', id: u.id, nume: u.name, rol, grade: c?.grade ?? null };
   });
   const parinti = all(

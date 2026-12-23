@@ -29,6 +29,10 @@ function fisiereOffline() {
   return (fisiereCache = lista.sort());
 }
 
+// paginile publice (fără cont), pentru sitemap.xml și robots.txt
+const PAGINI_PUBLICE = ['/', '/despre', '/familie', '/siguranta', '/termeni', '/confidentialitate'];
+const PORNIT_LA = new Date().toISOString().slice(0, 10);
+
 function ensureSuperadmin() {
   if (one('SELECT 1 AS x FROM users WHERE is_superadmin = 1')) return;
   const email = (process.env.ADMIN_EMAIL || 'admin@jocuri-educative.ro').toLowerCase();
@@ -97,6 +101,7 @@ function createApp() {
   });
 
   app.get('/api/health', (_req, res) => res.json({ ok: true }));
+  app.use('/api', require('./auth').blocheazaPersonal); // secretariatul, contabilitatea, personalul de proiect: fără jocuri, lecții, întrebări
   // fișierele portalului și ale jocurilor, ca tabla să le poată descărca dinainte (mod fără internet)
   app.get('/api/offline/fisiere', (_req, res) => res.json({ fisiere: fisiereOffline() }));
   // butonul 🚩 de pe întrebări: oricine poate raporta o întrebare greșită (și fără cont)
@@ -131,6 +136,9 @@ function createApp() {
   app.use('/api', scoli.prof);
   app.use('/api/platform', scoli.admin); // școlile înscrise gratuit, cu datele de contact
   const asistent = require('./asistent');
+  // 🏷️ versiunea de pe server (din sw.js), ca eticheta din colț să anunțe o actualizare
+  const VERSIUNE = Number((require('node:fs').readFileSync(require('node:path').join(__dirname, '..', 'public', 'sw.js'), 'utf8').match(/jocuri-v(\d+)/) || [])[1]) || null;
+  app.get('/api/versiune', (_req, res) => res.set('Cache-Control', 'no-store').json({ versiune: VERSIUNE }));
   app.use('/api', asistent.pub); // 💬 Kooli, asistentul pentru adulți (fără cont pe pagina de autentificare)
   app.use('/api/platform', asistent.admin); // întrebările din chat, pentru echipă
   const invitatii = require('./invitatii');
@@ -142,6 +150,8 @@ function createApp() {
   app.use('/api', require('./routes/remediere')); // învățarea remedială (ÎR): evaluare inițială, grupe, ora remedială, catalog, fișe de progres
   app.use('/api', require('./routes/literatie').router); // literație: proba de citire fluentă
   app.use('/api', require('./routes/primii').router); // PRIMII: echipa de proiect
+  app.use('/api', require('./routes/pco').router); // 🕐 plata cu ora (PCO), cu aprobarea directorului și statul pentru salarizare
+  app.use('/api', require('./routes/pontaj').router); // ⏱️ pontajul (profesori, personal de proiect, secretariat, contabilitate)
   app.use('/api', require('./routes/album'));
   app.use('/api', require('./routes/desene').prof);
   app.use('/api', require('./routes/questions'));
@@ -155,6 +165,22 @@ function createApp() {
     throw new HttpError(404, 'Adresă necunoscută.');
   });
 
+  // 🔎 pentru motoarele de căutare: ce pagini sunt publice (aplicația din spatele contului nu se indexează)
+  // adresa pe care a venit cererea (pe live: https://www.jocuri.dscs.ro), ca linkurile să fie pe domeniul canonic
+  const siteUrl = (req) => `${(req.get('x-forwarded-proto') || req.protocol).split(',')[0]}://${req.get('host')}`;
+  app.get('/robots.txt', (req, res) => {
+    res.type('text/plain').set('Cache-Control', 'public, max-age=3600').send(
+      ['User-agent: *', 'Allow: /$', ...PAGINI_PUBLICE.filter((p) => p !== '/').map((p) => `Allow: ${p}$`),
+        'Disallow: /api/', 'Disallow: /scoala/', 'Disallow: /platforma/', 'Disallow: /profil', 'Disallow: /clasa/', 'Disallow: /parinte/', 'Disallow: /tema/', 'Disallow: /zi/', 'Disallow: /verifica/',
+        '', `Sitemap: ${siteUrl(req)}/sitemap.xml`, ''].join('\n'),
+    );
+  });
+  app.get('/sitemap.xml', (req, res) => {
+    const baza = siteUrl(req);
+    res.type('application/xml').set('Cache-Control', 'public, max-age=3600').send(
+      `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${PAGINI_PUBLICE.map((p) => `  <url><loc>${baza}${p}</loc><lastmod>${PORNIT_LA}</lastmod><priority>${p === '/' || p === '/despre' ? '1.0' : '0.6'}</priority></url>`).join('\n')}\n</urlset>\n`,
+    );
+  });
   app.use(express.static(PUBLIC, { extensions: ['html'], maxAge: '1h' }));
   // paginile fără cont: tema elevului și pagina părinților
   app.get(/^\/verifica\/[A-Za-z0-9-]{4,20}\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'verifica.html')));
@@ -162,6 +188,8 @@ function createApp() {
   app.get(/^\/zi(\/p)?(\/[A-Za-z0-9_-]{0,40})?\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'tema.html')));
   app.get(/^\/parinte\/[A-Za-z0-9_-]{10,60}\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'parinte.html')));
   // Aplicația web (portalul) se ocupă singură de adrese ca /scoli/3
+  // un fișier care nu există (are extensie: .txt, .xml, .php…) primește 404 adevărat, nu pagina aplicației
+  app.get(/\.[a-z0-9]{2,5}$/i, (_req, res) => res.status(404).type('text/plain').send('Pagina nu există.'));
   app.get(/^\/(?!games\/|css\/|js\/|img\/|audio\/).*/, (_req, res) => res.sendFile(path.join(PUBLIC, 'index.html')));
 
   app.use((err, _req, res, _next) => {

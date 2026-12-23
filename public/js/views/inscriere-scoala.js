@@ -24,11 +24,21 @@ export function alegeScoala(cfg) {
   const ales = h('div', { class: 'sc-ales', hidden: true });
   const manualNume = h('input', { name: 'scoala_manual', placeholder: 'Școala Gimnazială nr. 1', autocomplete: 'off' });
   const manualLoc = h('input', { name: 'localitate_manual', placeholder: 'Orașul sau comuna', autocomplete: 'off' });
+  const manualCif = h('input', { name: 'cif_manual', placeholder: 'de exemplu 4905584', inputmode: 'numeric', autocomplete: 'off', maxlength: 14 });
+  const manualPrivata = h('input', { type: 'checkbox', name: 'privata_manual' });
   const manual = h('div', { class: 'sc-manual', hidden: cfg.lista },
-    cfg.lista ? h('p', { class: 'muted small' }, 'Scrieți numele școlii așa cum apare pe ștampilă. O verificăm noi și vă contactăm dacă e nevoie.') : null,
+    h('p', { class: 'muted small' }, cfg.lista
+      ? 'Scrieți numele școlii așa cum apare pe ștampilă și CIF-ul ei (codul fiscal). Verificăm datele și adăugăm școala în listă, ca s-o găsească și colegii dumneavoastră.'
+      : 'Scrieți numele școlii așa cum apare pe ștampilă și CIF-ul ei (codul fiscal).'),
     h('label', { class: 'field' }, h('span', {}, 'Numele școlii'), manualNume),
-    h('label', { class: 'field' }, h('span', {}, 'Localitatea'), manualLoc));
-  const nuGasesc = h('button', { type: 'button', class: 'btn btn-sm sc-nu-gasesc', hidden: !cfg.lista }, 'Nu găsesc școala mea');
+    h('label', { class: 'field' }, h('span', {}, 'Localitatea'), manualLoc),
+    h('label', { class: 'field' }, h('span', {}, 'CIF-ul școlii (codul fiscal)'), manualCif,
+      h('small', { class: 'muted' }, 'Îl găsiți pe ștampila sau pe facturile școlii. La școlile arondate, este CIF-ul școlii coordonatoare.')),
+    h('label', { class: 'acord' }, manualPrivata, h('span', {}, 'Este o școală particulară (privată)')));
+  const nuGasesc = h('button', { type: 'button', class: 'btn btn-sm sc-nu-gasesc' }, 'Adaug școala mea');
+  const intrebare = h('div', { class: 'sc-intrebare', hidden: !cfg.lista },
+    h('div', {}, h('b', {}, 'Nu vă găsiți școala?'), h('small', {}, 'Poate e o școală nouă, particulară, sau ne-a scăpat nouă.')),
+    nuGasesc);
   let cod = null;
   let pentruManual = !cfg.lista;
 
@@ -36,9 +46,9 @@ export function alegeScoala(cfg) {
     rezultate.replaceChildren(...[
       ...scoli.map((s) => h('button', { type: 'button', class: 'sc-scoala', role: 'option', onclick: () => alege(s) },
         h('b', {}, s.nume),
-        h('small', {}, s.localitate, s.pj ? ` · arondată la ${s.pj}` : s.statut === 'PJ' ? ' · cu personalitate juridică' : ''))),
+        h('small', {}, s.localitate, s.pj ? ` · arondată la ${s.pj}` : s.statut === 'PJ' ? ' · cu personalitate juridică' : '', s.privata ? ' · particulară' : ''))),
       total > scoli.length ? h('p', { class: 'muted small' }, `Încă ${total - scoli.length} școli: scrieți o parte din nume ca să le găsiți.`) : null,
-      !scoli.length && judet.value ? h('p', { class: 'muted small' }, 'Nicio școală găsită. Încercați alt cuvânt, altă localitate sau „Nu găsesc școala mea”.') : null,
+      !scoli.length && judet.value ? h('p', { class: 'muted small' }, 'Nicio școală găsită. Încercați alt cuvânt sau altă localitate. Dacă tot nu o găsiți, apăsați „Adaug școala mea”, mai jos.') : null,
     ].filter(Boolean));
   };
   const alege = (s) => {
@@ -76,7 +86,8 @@ export function alegeScoala(cfg) {
     manual.hidden = !pentruManual;
     for (const x of [localitate, cauta, rezultate]) x.closest('.sc-pas').hidden = pentruManual;
     ales.hidden = pentruManual || !cod;
-    nuGasesc.textContent = pentruManual ? '← Înapoi la listă' : 'Nu găsesc școala mea';
+    nuGasesc.textContent = pentruManual ? '← Înapoi la listă' : 'Adaug școala mea';
+    intrebare.querySelector('div').hidden = pentruManual;
     if (pentruManual) manualNume.focus();
   });
 
@@ -86,18 +97,20 @@ export function alegeScoala(cfg) {
     cfg.lista ? h('div', { class: 'field sc-pas' }, h('span', {}, '3. Școala (cu școlile arondate)'), cauta, rezultate) : null,
     ales,
     manual,
-    nuGasesc);
+    intrebare);
   return {
     el,
     valoare() {
       if (!judet.value) throw new Error('Alegeți județul.');
       if (!pentruManual) {
-        if (!cod) throw new Error('Alegeți școala din listă (sau apăsați „Nu găsesc școala mea”).');
+        if (!cod) throw new Error('Alegeți școala din listă (sau, dacă nu o găsiți, apăsați „Adaug școala mea”).');
         return { judet: judet.value, cod };
       }
       if (!manualNume.value.trim()) throw new Error('Scrieți numele școlii.');
       if (!manualLoc.value.trim()) throw new Error('Scrieți localitatea școlii.');
-      return { judet: judet.value, scoala: manualNume.value.trim(), localitate: manualLoc.value.trim() };
+      const cif = manualCif.value.trim().replace(/^ro/i, '').replace(/[\s.]/g, '');
+      if (!/^\d{2,10}$/.test(cif)) throw new Error('Scrieți CIF-ul școlii (codul fiscal), doar cifrele.');
+      return { judet: judet.value, scoala: manualNume.value.trim(), localitate: manualLoc.value.trim(), cif, privata: manualPrivata.checked };
     },
   };
 }

@@ -49,7 +49,8 @@ test('invită un coleg', async () => {
     assert.match(r.body.de_la, /Carmen/);
     assert.equal((await coleg('POST', `/invitatie/${token}`, { nume: 'Maria Ionescu', scoala: 'Școala nr. 5', localitate: 'Brașov', parola: 'scurt', acord: true })).status, 400);
     assert.equal((await coleg('POST', `/invitatie/${token}`, { nume: 'Maria Ionescu', scoala: 'Școala nr. 5', localitate: 'Brașov', parola: 'parola-buna', acord: false })).status, 400);
-    r = await coleg('POST', `/invitatie/${token}`, { nume: 'Maria Ionescu', scoala: 'Școala nr. 5', localitate: 'Brașov', judet: 'Brașov', parola: 'parola-buna', acord: true });
+    assert.equal((await coleg('POST', `/invitatie/${token}`, { nume: 'Maria Ionescu', scoala: 'Școala nr. 5', localitate: 'Brașov', judet: 'Brașov', parola: 'parola-buna', acord: true })).status, 400, 'fără CIF');
+    r = await coleg('POST', `/invitatie/${token}`, { nume: 'Maria Ionescu', scoala: 'Școala nr. 5', localitate: 'Brașov', judet: 'Brașov', cif: '4905584', parola: 'parola-buna', acord: true });
     assert.equal(r.status, 201, JSON.stringify(r.body));
     const me = (await coleg('GET', '/auth/me')).body;
     assert.equal(me.user.name, 'Maria Ionescu');

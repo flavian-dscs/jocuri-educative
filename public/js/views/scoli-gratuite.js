@@ -35,7 +35,7 @@ export async function scoliGratuitePagina({ refresh } = {}) {
       tile('Se termină în 3 zile', fmtNum(active.filter((s) => s.zile <= 3).length)),
       tile('De verificat', fmtNum(d.scoli.filter((s) => s.de_verificat).length), 'școli care nu erau în listă')),
     card(null, table([
-      { label: 'Școala', render: (s) => h('div', {}, link(`/platforma/scoli/${s.id}`, s.name), h('div', { class: 'muted small' }, `${s.city || ''}, ${s.county || ''}${s.siiir ? ` · SIIIR ${s.siiir}` : ''}`), s.de_verificat ? h('span', { class: 'badge warn' }, 'de verificat') : null) },
+      { label: 'Școala', render: (s) => h('div', {}, link(`/platforma/scoli/${s.id}`, s.name), h('div', { class: 'muted small' }, `${s.city || ''}, ${s.county || ''}${s.siiir ? ` · SIIIR ${s.siiir}` : ''}${s.cif ? ` · CIF ${s.cif}` : ''}${s.privata ? ' · particulară' : ''}`), s.de_verificat ? [h('span', { class: 'badge warn' }, 'nu era în listă'), ' ', inLista(s, refresh)] : null) },
       { label: 'Persoane de contact', render: (s) => h('div', { class: 'stack' }, s.persoane.map(persoana)) },
       { label: 'Înscrisă', render: (s) => fmtDate(s.gratuit_la) },
       { label: 'Gratuit până pe', render: (s) => h('div', {}, s.ends_on ? fmtDate(s.ends_on) : '—', h('div', { class: `small ${s.zile <= 3 ? 'text-warn' : 'muted'}` }, s.zile > 0 ? (s.zile === 1 ? 'ultima zi' : `încă ${s.zile} zile`) : 'încheiată')) },
@@ -46,6 +46,29 @@ export async function scoliGratuitePagina({ refresh } = {}) {
 }
 
 /** „Am sunat”: notița echipei; școala nu mai apare „de sunat”. */
+/** „Adaugă în listă”: școala scrisă de mână intră în lista școlilor (cu codul SIIIR, dacă îl aflăm). */
+function inLista(s, refresh) {
+  const deschide = () => formModal({
+    title: `➕ ${s.name}`,
+    intro: h('p', { class: 'muted' }, 'Verificați datele (de exemplu, după CIF, pe site-ul ANAF sau în SIIIR). Școala apare apoi în listă și o găsesc și colegii. Cu codul SIIIR se aplică și plafonul de 6 învățători pe școală; dacă îl scrieți pe al unei școli care e deja în listă, contul se leagă de ea.'),
+    fields: [
+      { name: 'cod', label: 'Codul SIIIR (dacă îl știți)', value: '', placeholder: '10 cifre' },
+      { name: 'nume', label: 'Numele școlii', value: s.name, required: true },
+      { name: 'localitate', label: 'Localitatea', value: s.city || '', required: true },
+      { name: 'cif', label: 'CIF', value: s.cif || '' },
+      { name: 'privata', label: 'Școală particulară (privată)', type: 'checkbox', value: s.privata },
+    ],
+    submitLabel: 'Adaugă în listă',
+    onSubmit: async (v, m) => {
+      const r = await api.post(`/platform/scoli-gratuite/${s.id}/in-lista`, v);
+      m.close();
+      toast(r.exista ? 'Contul a fost legat de școala din listă.' : 'Școala a fost adăugată în listă.');
+      refresh?.();
+    },
+  });
+  return h('button', { class: 'btn btn-sm', type: 'button', onclick: deschide }, '➕ Adaugă în listă');
+}
+
 function contact(s, refresh) {
   const noteaza = () => formModal({
     title: `📞 ${s.name}`,

@@ -161,6 +161,30 @@ function setariScoala(org) {
 export async function teachers({ params, refresh, user }) {
   const orgId = params.orgId;
   const [info, { members }] = await Promise.all([loadOrg(orgId), api.get(`/orgs/${orgId}/members`)]);
+  const ROLURI_TOATE = [
+    ['profesor', 'Profesor (diriginte, învățător sau profesor de materie)'],
+    ['director', 'Director / director adjunct (administrează școala)'],
+    ['secretariat', 'Secretariat (biroul școlii, personal, pontaj, documente)'],
+    ['contabilitate', 'Contabilitate (biroul școlii, pontaj, documente)'],
+    ['proiect', 'Personal de proiect, de ex. PRIMII (pontaj și documente)'],
+  ];
+  const addPersonal = () =>
+    formModal({
+      title: 'Cont pentru secretariat, contabilitate sau proiect',
+      intro: h('p', { class: 'muted' }, 'Aceste conturi nu au acces la clase, elevi, jocuri sau lecții: văd biroul școlii (licența și rapoartele, fără nume de elevi), pontajul și documentele proiectului. Nu ocupă locuri de profesor din licență și puteți face oricâte.'),
+      fields: [
+        { name: 'name', label: 'Nume și prenume', required: true },
+        { name: 'email', label: 'Email', type: 'email', required: true },
+        { name: 'role', label: 'Tipul contului', type: 'select', options: ROLURI_TOATE.slice(2) },
+      ],
+      submitLabel: 'Creează contul',
+      onSubmit: async (v, m) => {
+        const res = await api.post(`/orgs/${orgId}/members`, v);
+        m.close();
+        if (res.tempPassword) showSecret({ title: 'Cont creat', who: res.member.name, email: res.member.email, password: res.tempPassword, emailTrimis: res.invitatie });
+        refresh();
+      },
+    });
   const add = () =>
     formModal({
       title: 'Adaugă profesor',
@@ -182,7 +206,7 @@ export async function teachers({ params, refresh, user }) {
   const edit = (m) =>
     formModal({
       title: `Rolul lui ${m.name}`,
-      fields: [{ name: 'role', label: 'Rol', type: 'select', value: m.role, options: [['profesor', 'Profesor'], ['director', 'Director']] }],
+      fields: [{ name: 'role', label: 'Rol', type: 'select', value: m.role, options: ROLURI_TOATE }],
       onSubmit: async (v, md) => {
         await api.put(`/orgs/${orgId}/members/${m.id}`, v);
         md.close();
@@ -204,9 +228,10 @@ export async function teachers({ params, refresh, user }) {
   return h(
     'div',
     {},
-    pageHead('Profesori', {
-      sub: lic ? `${members.filter((m) => m.active).length} din ${lic.max_teachers} conturi permise de licență` : null,
-      actions: [h('button', { class: 'btn btn-primary', onclick: add }, '+ Adaugă profesor')],
+    pageHead('Profesori și personal', {
+      // în licență intră profesorii; directorul doar dacă predă la o clasă; personalul (secretariat, contabilitate, proiect) deloc
+      sub: lic ? `${members.filter((m) => m.active && (m.role === 'profesor' || (m.role === 'director' && (m.homeroom_classes || m.teaching_classes)))).length} din ${lic.max_teachers} locuri de profesor din licență. Directorul care nu predă și conturile de secretariat, contabilitate și proiect nu ocupă locuri.` : null,
+      actions: [h('button', { class: 'btn', onclick: addPersonal }, '+ Secretariat, contabilitate, proiect'), h('button', { class: 'btn btn-primary', onclick: add }, '+ Adaugă profesor')],
     }),
     card(
       null,

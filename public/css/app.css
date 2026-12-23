@@ -764,6 +764,7 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .meniu-mic .nav-sub { display: none; }
 .auth-dscs { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 10px; color: var(--muted, #777); font-size: .8rem; text-decoration: none; }
 .auth-dscs img { height: 44px; width: auto; }
+.auth-versiune { font-weight: 600; font-size: .75rem; opacity: .75; }
 .semn-offline { background: #fff4e5; color: #8a4b00; border: 1px solid #ffd59e; border-radius: 99px; padding: 4px 12px; font-size: .82rem; font-weight: 700; }
 .semn-offline[hidden] { display: none; }
 .buton-acces.pornit { background: var(--primary); color: #fff; border-color: var(--primary); }
@@ -1106,8 +1107,14 @@ img.emoji-rezerva { display: inline-block; width: 1.1em; height: 1.1em; margin: 
 .sc-ales[hidden], .sc-manual[hidden], .sc-pas[hidden], .sc-nu-gasesc[hidden], .sc-rezultate[hidden], .sc-cauta[hidden] { display: none; }
 .sc-ales > div { flex: 1; display: flex; flex-direction: column; min-width: 0; }
 .sc-bifa { width: 28px; height: 28px; border-radius: 50%; background: #16a34a; color: #fff; display: grid; place-items: center; font-weight: 900; flex: none; }
-.sc-nu-gasesc { align-self: flex-start; min-height: 44px; }
+.sc-nu-gasesc { min-height: 44px; flex-shrink: 0; }
+.sc-intrebare { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 12px 14px; border: 1px dashed var(--border, #d6cfc2); border-radius: 12px; background: #fffaf0; }
+.sc-intrebare > div { display: flex; flex-direction: column; gap: 2px; }
+.sc-intrebare > div[hidden], .sc-intrebare[hidden] { display: none; }
+.sc-intrebare small { color: var(--muted, #6b6b6b); }
 .sc-manual { display: flex; flex-direction: column; gap: 10px; }
+.sc-manual .acord { flex-direction: row; align-items: center; font-weight: 500; }
+.sc-manual .acord input { width: 22px; height: 22px; min-height: 0; padding: 0; flex: none; margin: 0; }
 .sc-locuri { display: flex; flex-wrap: wrap; gap: 8px 16px; font-weight: 700; }
 .sc-invita .actions { flex-wrap: wrap; }
 .sg-persoana + .sg-persoana { margin-top: 6px; }

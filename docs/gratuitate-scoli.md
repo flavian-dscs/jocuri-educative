@@ -52,6 +52,16 @@ Cerut de Flavian, 23 decembrie 2026. Starea: **aprobat, în lucru**. Deciziile l
 - Limită de înscrieri pe rețea și pe email (ca la familii); un email = un singur cont de învățător.
 - Al doilea învățător intră doar cu linkul de invitație (expiră în 7 zile, o singură folosire).
 
+## Lista școlilor și „Nu vă găsiți școala?”
+
+- Lista: fișierul lui Flavian (SIIIR, anul școlar 2025–2026), 7.249 de școli primare și gimnaziale (3.694 PJ, 3.555 arondate,
+  167 private), cu CIF-ul unității coordonatoare. Importată în `server/date/scoli.json.gz`.
+- Cine nu își găsește școala apasă „Adaug școala mea” și scrie numele, localitatea, **CIF-ul** (obligatoriu) și dacă e
+  particulară. Contul pornește imediat; echipa primește emailul „⚠️ De adăugat în listă” (cu CIF-ul și, dacă există,
+  școlile din listă cu același CIF).
+- Echipa: „Școli înscrise gratuit” → „➕ Adaugă în listă” (cu codul SIIIR, dacă îl aflăm). Școala apare apoi la căutare
+  pentru colegi; cu un cod SIIIR al unei școli deja din listă, contul se leagă de ea.
+
 ## Decizii (Flavian, 23 decembrie 2026)
 
 1. Durata: **45 de zile**.

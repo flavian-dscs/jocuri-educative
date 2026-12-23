@@ -14,7 +14,7 @@ const path = require('node:path');
 const zlib = require('node:zlib');
 const express = require('express');
 const { db, one, all, run, tx, log } = require('./db');
-const { HttpError, requireUser, hashPassword, validatePassword, createSession, orgRole, isOrgAdmin } = require('./auth');
+const { HttpError, requireUser, hashPassword, validatePassword, createSession, orgRole, isOrgAdmin, requireOrgMember } = require('./auth');
 const { str, email: emailValid } = require('./validate');
 const E = require('./email');
 
@@ -40,7 +40,7 @@ const JUDETE = ['Alba', 'Arad', 'Argeș', 'Bacău', 'Bihor', 'Bistrița-Năsăud
 const FUNCTII = { invatator: 'Învățător / profesor pentru învățământul primar', director: 'Director', profesor: 'Alt cadru didactic' };
 
 const coloane = (t) => all(`PRAGMA table_info(${t})`).map((c) => c.name);
-for (const [c, def] of [['siiir', 'TEXT'], ['siiir_pj', 'TEXT'], ['gratuit_la', 'TEXT'], ['de_verificat', 'INTEGER NOT NULL DEFAULT 0'], ['contactat_la', 'TEXT'], ['nota_contact', 'TEXT']]) {
+for (const [c, def] of [['siiir', 'TEXT'], ['siiir_pj', 'TEXT'], ['gratuit_la', 'TEXT'], ['de_verificat', 'INTEGER NOT NULL DEFAULT 0'], ['contactat_la', 'TEXT'], ['nota_contact', 'TEXT'], ['cif', 'TEXT'], ['privata', 'INTEGER NOT NULL DEFAULT 0']]) {
   if (!coloane('organizations').includes(c)) db.exec(`ALTER TABLE organizations ADD COLUMN ${c} ${def}`);
 }
 for (const [c, def] of [['functie', 'TEXT'], ['email_confirmat_la', 'TEXT']]) if (!coloane('users').includes(c)) db.exec(`ALTER TABLE users ADD COLUMN ${c} ${def}`);
@@ -58,32 +58,60 @@ CREATE TABLE IF NOT EXISTS scoli_mementouri (
   zile       INTEGER NOT NULL,
   PRIMARY KEY (license_id, zile)
 );
-CREATE INDEX IF NOT EXISTS idx_org_siiir ON organizations(siiir);`);
+CREATE INDEX IF NOT EXISTS idx_org_siiir ON organizations(siiir);
+-- școlile adăugate de echipă în listă (cele care nu erau în lista oficială: școli noi, private, omise)
+CREATE TABLE IF NOT EXISTS scoli_extra (
+  c          TEXT PRIMARY KEY,
+  n          TEXT NOT NULL,
+  j          TEXT NOT NULL,
+  l          TEXT NOT NULL,
+  f          TEXT,
+  pr         INTEGER NOT NULL DEFAULT 0,
+  adaugata_la TEXT NOT NULL DEFAULT (datetime('now'))
+);`);
 
 // ---------- lista școlilor ----------
-// fiecare școală: { c: cod SIIIR, n: denumire, j: județ, l: localitate, s: 'PJ' | 'AR', p: codul PJ-ului, pn: numele PJ-ului }
+// fiecare școală: { c: cod SIIIR, n: denumire, j: județ, l: localitate, s: 'PJ' | 'AR', p: codul PJ-ului, pn: numele PJ-ului,
+//   f: CIF-ul unității cu personalitate juridică, pr: 1 la școlile private }; plus școlile adăugate de echipă (scoli_extra)
 const FISIER = process.env.SCOLI_FISIER || path.join(__dirname, 'date', 'scoli.json.gz');
 let LISTA = null;
 const fara = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 function lista() {
   if (LISTA) return LISTA;
   LISTA = { scoli: [], dupaCod: new Map(), dupaJudet: new Map() };
+  const adauga = (s) => {
+    const x = { ...s, cauta: fara(`${s.n} ${s.l} ${s.pn || ''}`) };
+    LISTA.scoli.push(x);
+    LISTA.dupaCod.set(String(s.c), x);
+    if (!LISTA.dupaJudet.has(s.j)) LISTA.dupaJudet.set(s.j, []);
+    LISTA.dupaJudet.get(s.j).push(x);
+  };
   try {
     const date = JSON.parse(zlib.gunzipSync(fs.readFileSync(FISIER)).toString('utf8'));
     for (const s of date.scoli || []) {
-      const x = { ...s, cauta: fara(`${s.n} ${s.l} ${s.pn || ''}`) };
-      LISTA.scoli.push(x);
-      LISTA.dupaCod.set(String(s.c), x);
-      if (!LISTA.dupaJudet.has(s.j)) LISTA.dupaJudet.set(s.j, []);
-      LISTA.dupaJudet.get(s.j).push(x);
+      adauga(s);
     }
     LISTA.actualizata = date.actualizata || null;
   } catch {
     // fără fișier (încă neimportat): înscrierea merge cu numele școlii scris de mână
   }
+  for (const e of all('SELECT c, n, j, l, f, pr FROM scoli_extra')) if (!LISTA.dupaCod.has(e.c)) adauga({ ...e, s: 'PJ', f: e.f || undefined, pr: e.pr || undefined });
   return LISTA;
 }
-const publica = (s) => ({ cod: s.c, nume: s.n, judet: s.j, localitate: s.l, statut: s.s, pj: s.s === 'AR' && s.pn ? s.pn : null });
+const reincarcaLista = () => (LISTA = null);
+
+/** CIF-ul (codul fiscal): doar cifre, 2–10, fără „RO”. `control`: dacă cifra de control se potrivește. */
+function cifCurat(v) {
+  const c = String(v || '').trim().replace(/^ro/i, '').replace(/[\s.]/g, '');
+  if (!/^\d{2,10}$/.test(c) || /^0+$/.test(c)) throw new HttpError(400, 'Scrieți CIF-ul școlii (codul fiscal), doar cifrele, de exemplu 4905584.');
+  return c;
+}
+function cifControlBun(c) {
+  const corp = c.slice(0, -1).padStart(9, '0');
+  const suma = [...'753217532'].reduce((t, k, i) => t + Number(k) * Number(corp[i]), 0);
+  return ((suma * 10) % 11) % 10 === Number(c.at(-1));
+}
+const publica = (s) => ({ cod: s.c, nume: s.n, judet: s.j, localitate: s.l, statut: s.s, pj: s.s === 'AR' && s.pn ? s.pn : null, privata: !!s.pr });
 
 const pub = express.Router();
 pub.get('/scoli/config', (_req, res) => {
@@ -160,8 +188,8 @@ async function emailuriInscriere(req, { user, org, lic, scoalaDinLista }) {
   const echipa = process.env.EMAIL_ECHIPA || CONTACT;
   await E.trimite({
     to: echipa,
-    subject: `Școală nouă (gratuit ${ZILE_GRATUIT} de zile): ${org.name}, ${org.county}`,
-    html: E.sablon('Școală nouă înscrisă', `<p><b>${E.esc(org.name)}</b><br>${E.esc(org.city || '')}, județul ${E.esc(org.county || '')}${org.siiir ? `<br>Cod SIIIR: ${E.esc(org.siiir)}` : ''}${scoalaDinLista ? '' : '<br><b>Școala nu era în listă: de verificat.</b>'}</p><p>${E.esc(user.name)} (${E.esc(FUNCTII[user.functie] || '')})<br>${E.esc(user.email)} · ${E.esc(user.phone || '')}</p><p>Gratuit până pe ${fmt(lic.ends_on)}.</p>`, `${adresa(req)}/platforma/scoli-gratuite`, 'Vezi școlile înscrise'),
+    subject: `${scoalaDinLista ? '' : '⚠️ De adăugat în listă · '}Școală nouă (gratuit ${ZILE_GRATUIT} de zile): ${org.name}, ${org.county}`,
+    html: E.sablon('Școală nouă înscrisă', `<p><b>${E.esc(org.name)}</b><br>${E.esc(org.city || '')}, județul ${E.esc(org.county || '')}${org.siiir ? `<br>Cod SIIIR: ${E.esc(org.siiir)}` : ''}${org.cif ? `<br>CIF: ${E.esc(org.cif)}` : ''}${org.privata ? '<br>Școală particulară' : ''}${scoalaDinLista ? '' : `<br><b>Școala nu era în listă: de verificat și de adăugat</b> (în „Școli înscrise gratuit” → „Adaugă în listă”).${org.cif && !cifControlBun(org.cif) ? ' Atenție: cifra de control a CIF-ului nu se potrivește.' : ''}${(() => { const l = lista().scoli.filter((x) => x.f === org.cif); return l.length ? `<br>CIF-ul apare deja în listă la: ${l.slice(0, 3).map((x) => E.esc(`${x.n} (${x.l})`)).join('; ')}.` : ''; })()}`}</p><p>${E.esc(user.name)} (${E.esc(FUNCTII[user.functie] || '')})<br>${E.esc(user.email)} · ${E.esc(user.phone || '')}</p><p>Gratuit până pe ${fmt(lic.ends_on)}.</p>`, `${adresa(req)}/platforma/scoli-gratuite`, 'Vezi școlile înscrise'),
     text: `Școală nouă: ${org.name}, ${org.city}, ${org.county}. ${user.name}, ${user.email}, ${user.phone}. Gratuit până pe ${lic.ends_on}.`,
   }).catch(() => {});
 }
@@ -180,6 +208,9 @@ pub.post('/inscriere-scoala', async (req, res) => {
   }
   const numeScoala = scoala ? scoala.n : str(b.scoala, 'Numele școlii', { max: 150 });
   const localitate = scoala ? scoala.l : str(b.localitate, 'Localitatea', { max: 80 });
+  // școala scrisă de mână („Nu vă găsiți școala?”): CIF-ul ne ajută s-o găsim și s-o adăugăm în listă
+  const cif = scoala ? scoala.f || null : cifCurat(b.cif);
+  const privata = scoala ? !!scoala.pr : !!b.privata;
   const nume = str(b.nume, 'Numele și prenumele', { max: 100 });
   if (nume.split(/\s+/).length < 2) throw new HttpError(400, 'Scrieți numele și prenumele.');
   const email = emailValid(b.email, 'Email');
@@ -192,15 +223,15 @@ pub.post('/inscriere-scoala', async (req, res) => {
 
   const { userId, orgId } = tx(() => {
     const o = run(
-      'INSERT INTO organizations (name, type, city, county, phone, email, notes, siiir, siiir_pj, gratuit_la, de_verificat) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
-      numeScoala, 'scoala', localitate, judet, tel, email, `Înscriere gratuită (${ZILE_GRATUIT} de zile).`, scoala?.c ?? null, scoala ? (scoala.s === 'AR' ? scoala.p : scoala.c) ?? null : null, azi(), scoala ? 0 : 1,
+      'INSERT INTO organizations (name, type, city, county, phone, email, notes, siiir, siiir_pj, gratuit_la, de_verificat, cif, privata) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+      numeScoala, 'scoala', localitate, judet, tel, email, `Înscriere gratuită (${ZILE_GRATUIT} de zile).`, scoala?.c ?? null, scoala ? (scoala.s === 'AR' ? scoala.p : scoala.c) ?? null : null, azi(), scoala ? 0 : 1, cif, privata ? 1 : 0,
     );
     const orgId = Number(o.lastInsertRowid);
     licentaGratuita(orgId);
     const u = run("INSERT INTO users (email, name, phone, functie, password_hash, must_change_password, acord_la) VALUES (?, ?, ?, ?, ?, 0, datetime('now'))", email, nume, tel, functie, hashPassword(b.parola));
     const userId = Number(u.lastInsertRowid);
     run("INSERT INTO org_members (org_id, user_id, role) VALUES (?, ?, 'director')", orgId, userId);
-    log(userId, orgId, 'școală înscrisă gratuit', { scoala: numeScoala, localitate, judet, 'cod SIIIR': scoala?.c || '(nu e în listă)' });
+    log(userId, orgId, 'școală înscrisă gratuit', { scoala: numeScoala, localitate, judet, 'cod SIIIR': scoala?.c || '(nu e în listă)', CIF: cif || '' });
     return { userId, orgId };
   });
   createSession(res, userId);
@@ -239,14 +270,14 @@ function invatatoriLaScoala(siiir, faraOrg = 0) {
   if (!siiir) return 0;
   return one(
     `SELECT COUNT(*) AS n FROM org_members m JOIN organizations o ON o.id = m.org_id
-      WHERE m.active = 1 AND o.siiir = ? AND o.id != ? AND o.gratuit_la IS NOT NULL
+      WHERE m.active = 1 AND m.role IN ('director','profesor') AND o.siiir = ? AND o.id != ? AND o.gratuit_la IS NOT NULL
         AND NOT EXISTS (SELECT 1 FROM licenses l WHERE l.org_id = o.id AND l.plan != 'demo' AND l.status = 'activa')`,
     siiir, faraOrg,
   ).n;
 }
 function locuriInvatatori(orgId) {
   const lic = require('./domain').licenseState(orgId).license;
-  const folosite = one('SELECT COUNT(*) AS n FROM org_members WHERE org_id = ? AND active = 1', orgId).n;
+  const folosite = one("SELECT COUNT(*) AS n FROM org_members WHERE org_id = ? AND active = 1 AND role IN ('director','profesor')", orgId).n;
   let libere = Math.max(0, (lic?.max_teachers ?? 0) - folosite);
   if (inProba(orgId)) {
     const siiir = one('SELECT siiir FROM organizations WHERE id = ?', orgId)?.siiir;
@@ -265,7 +296,7 @@ function scoalaPlina(siiir, { req, nume, email, tel }) {
 /** Locurile pentru elevi cresc cu fiecare învățător (30 de fiecare), cât ține perioada gratuită. */
 function actualizeazaElevi(orgId) {
   if (!inProba(orgId)) return;
-  const n = one('SELECT COUNT(*) AS n FROM org_members WHERE org_id = ? AND active = 1', orgId).n;
+  const n = one("SELECT COUNT(*) AS n FROM org_members WHERE org_id = ? AND active = 1 AND role IN ('director','profesor')", orgId).n;
   run("UPDATE licenses SET max_students = ? WHERE org_id = ? AND plan = 'demo' AND status = 'activa'", Math.min(MAX_INVATATORI, Math.max(2, n)) * ELEVI_PE_INVATATOR, orgId);
 }
 /** Emailul pentru echipă (EMAIL_ECHIPA, altfel adresa de contact). */
@@ -277,7 +308,7 @@ function anuntEchipa(req, subiect, html) {
 function anuntInvatatorNou(req, orgId, userId) {
   const org = one('SELECT name, city, county FROM organizations WHERE id = ?', orgId);
   const u = one('SELECT name, email, phone FROM users WHERE id = ?', userId);
-  const n = one('SELECT COUNT(*) AS n FROM org_members WHERE org_id = ? AND active = 1', orgId).n;
+  const n = one("SELECT COUNT(*) AS n FROM org_members WHERE org_id = ? AND active = 1 AND role IN ('director','profesor')", orgId).n;
   const titlu = n >= MAX_INVATATORI ? `🎉 ${org.name}: toți cei ${MAX_INVATATORI} învățători gratuiți` : n >= DE_SUNAT ? `🔥 ${org.name}: ${n} învățători (de sunat)` : `${org.name}: învățător nou (${n} din ${MAX_INVATATORI})`;
   anuntEchipa(req, titlu, `<p>La <b>${E.esc(org.name)}</b> (${E.esc(org.city || '')}, ${E.esc(org.county || '')}) a intrat cu linkul de invitație:</p><p>${E.esc(u.name)}<br>${E.esc(u.email)} · ${E.esc(u.phone || '')}</p><p>Școala are acum <b>${n} din ${MAX_INVATATORI}</b> învățători în perioada gratuită.${n >= DE_SUNAT ? ' Înseamnă că le place: e momentul să-i sunați și să le faceți o ofertă.' : ''}</p>`);
 }
@@ -286,7 +317,7 @@ const prof = express.Router();
 /** Starea perioadei gratuite (pentru cardul din pagina școlii). */
 prof.get('/orgs/:orgId/gratuit', requireUser, (req, res) => {
   const orgId = Number(req.params.orgId);
-  if (!orgRole(req.user, orgId)) throw new HttpError(403, 'Nu faceți parte din această școală.');
+  requireOrgMember(req.user, orgId);
   const org = one('SELECT id, name, gratuit_la FROM organizations WHERE id = ?', orgId);
   if (!org?.gratuit_la) return res.json({ gratuit: false });
   const st = require('./domain').licenseState(orgId);
@@ -309,7 +340,7 @@ prof.get('/orgs/:orgId/gratuit', requireUser, (req, res) => {
 /** Linkul nou de invitație: îl poate face orice învățător al școlii, cât ține perioada gratuită (cel vechi al lui nu mai merge). */
 prof.post('/orgs/:orgId/invitatie-coleg', requireUser, (req, res) => {
   const orgId = Number(req.params.orgId);
-  if (!orgRole(req.user, orgId)) throw new HttpError(403, 'Nu faceți parte din această școală.');
+  requireOrgMember(req.user, orgId);
   if (!inProba(orgId)) throw new HttpError(403, 'Colegii noi îi adaugă administratorul școlii, din pagina Profesori.');
   if (locuriInvatatori(orgId).libere < 1) throw new HttpError(409, `Școala are deja ${MAX_INVATATORI} învățători în perioada gratuită (numărul maxim). Pentru mai mulți, scrieți-ne la ${CONTACT}.`);
   limita(`inv-scoala|${orgId}`, 20, 864e5, 'Ați creat prea multe linkuri azi. Mai încercați mâine.');
@@ -387,9 +418,9 @@ prof.post('/confirma-email/din-nou', requireUser, async (req, res) => {
 // ---------- pentru noi (administratorul platformei) ----------
 function scoliGratuite() {
   return all(
-    `SELECT o.id, o.name, o.city, o.county, o.siiir, o.gratuit_la, o.de_verificat, o.phone, o.contactat_la, o.nota_contact,
+    `SELECT o.id, o.name, o.city, o.county, o.siiir, o.cif, o.privata, o.gratuit_la, o.de_verificat, o.phone, o.contactat_la, o.nota_contact,
             l.ends_on, l.max_students, l.max_teachers,
-            (SELECT COUNT(*) FROM org_members m WHERE m.org_id = o.id AND m.active = 1) AS invatatori,
+            (SELECT COUNT(*) FROM org_members m WHERE m.org_id = o.id AND m.active = 1 AND m.role IN ('director','profesor')) AS invatatori,
             (SELECT COUNT(*) FROM students s WHERE s.org_id = o.id AND s.active = 1) AS elevi
        FROM organizations o
        LEFT JOIN licenses l ON l.id = (SELECT id FROM licenses WHERE org_id = o.id ORDER BY ends_on DESC LIMIT 1)
@@ -398,6 +429,7 @@ function scoliGratuite() {
   ).map((o) => ({
     ...o,
     de_verificat: !!o.de_verificat,
+    privata: !!o.privata,
     platita: fiPlatita(o.id),
     // de sunat: școala crește (3+ învățători sau o clasă plină de elevi) sau se apropie finalul, și nu i-am sunat încă
     de_sunat: !o.contactat_la && !fiPlatita(o.id) && (o.invatatori >= DE_SUNAT || o.elevi >= ELEVI_PE_INVATATOR || (o.ends_on && o.ends_on <= new Date(Date.now() + 7 * 864e5).toISOString().slice(0, 10))),
@@ -431,17 +463,44 @@ admin.post('/scoli-gratuite/:id/contact', (req, res) => {
   else run("UPDATE organizations SET contactat_la = datetime('now'), nota_contact = ? WHERE id = ?", str(req.body?.nota, 'Notița', { required: false, max: 500 }) || null, id);
   res.json({ ok: true });
 });
+/**
+ * „Adaugă în listă”: o școală înscrisă de mână (nu era în lista oficială) intră în listă, ca s-o găsească și colegii.
+ * Cu codul SIIIR (dacă îl aflăm) se aplică și plafonul de 6 învățători pe școală.
+ */
+admin.post('/scoli-gratuite/:id/in-lista', (req, res) => {
+  const id = Number(req.params.id);
+  const o = one('SELECT * FROM organizations WHERE id = ? AND gratuit_la IS NOT NULL', id);
+  if (!o) throw new HttpError(404, 'Școala nu există.');
+  const b = req.body || {};
+  const cod = String(b.cod || '').trim();
+  if (cod && !/^\d{6,12}$/.test(cod)) throw new HttpError(400, 'Codul SIIIR are doar cifre (de obicei 10).');
+  if (cod && lista().dupaCod.has(cod)) {
+    // era deja în listă (de exemplu, învățătorul n-a găsit-o): legăm doar contul de ea
+    const x = lista().dupaCod.get(cod);
+    run('UPDATE organizations SET siiir = ?, siiir_pj = ?, cif = COALESCE(cif, ?), de_verificat = 0 WHERE id = ?', cod, x.s === 'AR' ? x.p ?? null : cod, x.f ?? null, id);
+    return res.json({ ok: true, exista: true });
+  }
+  const nume = str(b.nume ?? o.name, 'Numele școlii', { max: 150 });
+  const loc = str(b.localitate ?? o.city, 'Localitatea', { max: 80 });
+  const cif = b.cif || o.cif ? cifCurat(b.cif || o.cif) : null;
+  const c = cod || `X${String(id).padStart(6, '0')}`;
+  run('INSERT OR REPLACE INTO scoli_extra (c, n, j, l, f, pr) VALUES (?, ?, ?, ?, ?, ?)', c, nume, o.county, loc, cif, b.privata ?? o.privata ? 1 : 0);
+  run('UPDATE organizations SET siiir = ?, siiir_pj = ?, cif = ?, de_verificat = 0 WHERE id = ?', c, c, cif, id);
+  reincarcaLista();
+  log(req.user?.id ?? null, id, 'școală adăugată în listă', { cod: c, scoala: nume, CIF: cif || '' });
+  res.json({ ok: true, cod: c });
+});
 admin.get('/scoli-gratuite.csv', (_req, res) => {
   const { csv } = require('./csv'); // se deschide direct în Excel; celulele cu = + - @ nu devin formule
   const randuri = [];
   for (const o of scoliGratuite()) {
     for (const p of o.persoane.length ? o.persoane : [{}]) {
-      randuri.push([o.name, o.city, o.county, o.siiir || '', o.de_verificat ? 'da' : '', o.gratuit_la, o.ends_on || '', o.zile ?? '', o.invatatori, o.elevi, o.de_sunat ? 'da' : '', o.contactat_la || '', o.nota_contact || '', p.name || '', p.functie || '', p.role === 'director' ? 'administrator' : p.role ? 'învățător' : '', p.email || '', p.phone || '', p.confirmat ? 'da' : 'nu']);
+      randuri.push([o.name, o.city, o.county, o.siiir || '', o.cif || '', o.privata ? 'privată' : '', o.de_verificat ? 'da' : '', o.gratuit_la, o.ends_on || '', o.zile ?? '', o.invatatori, o.elevi, o.de_sunat ? 'da' : '', o.contactat_la || '', o.nota_contact || '', p.name || '', p.functie || '', p.role === 'director' ? 'administrator' : p.role ? 'învățător' : '', p.email || '', p.phone || '', p.confirmat ? 'da' : 'nu']);
     }
   }
   res.setHeader('Content-Type', 'text/csv; charset=utf-8');
   res.setHeader('Content-Disposition', `attachment; filename="scoli-gratuite-${azi()}.csv"`);
-  res.send(csv([['Școala', 'Localitatea', 'Județul', 'Cod SIIIR', 'De verificat', 'Înscrisă pe', 'Gratuit până pe', 'Zile rămase', 'Învățători', 'Elevi', 'De sunat', 'Sunată pe', 'Notița echipei', 'Persoana', 'Funcția', 'Rolul', 'Email', 'Telefon', 'Email confirmat'], ...randuri]));
+  res.send(csv([['Școala', 'Localitatea', 'Județul', 'Cod SIIIR', 'CIF', 'Privată', 'De verificat', 'Înscrisă pe', 'Gratuit până pe', 'Zile rămase', 'Învățători', 'Elevi', 'De sunat', 'Sunată pe', 'Notița echipei', 'Persoana', 'Funcția', 'Rolul', 'Email', 'Telefon', 'Email confirmat'], ...randuri]));
 });
 
 // ---------- mementourile: cu 3, 2 și 1 zile înainte de final ----------
@@ -476,4 +535,4 @@ async function mementouri(acum = Date.now()) {
   return trimise;
 }
 
-module.exports = { pub, prof, admin, mementouri, pornit, lista, JUDETE, FUNCTII, ZILE_GRATUIT, MAX_INVATATORI, MAX_ELEVI, ELEVI_PE_INVATATOR, licentaGratuita, scoalaPlina, anuntEchipa, _reseteazaLista: () => (LISTA = null) };
+module.exports = { pub, prof, admin, mementouri, pornit, lista, JUDETE, FUNCTII, ZILE_GRATUIT, MAX_INVATATORI, MAX_ELEVI, ELEVI_PE_INVATATOR, licentaGratuita, scoalaPlina, anuntEchipa, cifCurat, cifControlBun, _reseteazaLista: () => (LISTA = null) };

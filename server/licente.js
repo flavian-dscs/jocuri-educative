@@ -6,7 +6,7 @@ const crypto = require('node:crypto');
 const express = require('express');
 const { db, one, all, run, tx, log } = require('./db');
 const { HttpError, requireUser, requireSuperadmin, requireOrgAdmin } = require('./auth');
-const { licenseState, today } = require('./domain');
+const { licenseState, today, IN_LICENTA_SQL } = require('./domain');
 const { str, int, oneOf, date, bool } = require('./validate');
 
 const PLANS = ['demo', 'standard', 'premium'];
@@ -253,7 +253,7 @@ function listaLicente(q = {}) {
   return all(
     `SELECT l.*, o.name AS org_name, o.city AS org_city, o.county AS org_county,
        (SELECT COUNT(*) FROM students s WHERE s.org_id = l.org_id AND s.active = 1) AS students_used,
-       (SELECT COUNT(*) FROM org_members m WHERE m.org_id = l.org_id AND m.active = 1) AS teachers_used,
+       (SELECT COUNT(*) FROM org_members m WHERE m.org_id = l.org_id AND ${IN_LICENTA_SQL('m')}) AS teachers_used,
        (SELECT 1 FROM licenses n WHERE n.org_id = l.org_id AND n.status = 'activa' AND n.starts_on > l.starts_on) AS are_urmatoare
      FROM licenses l JOIN organizations o ON o.id = l.org_id ORDER BY l.ends_on DESC, l.id DESC`,
   )

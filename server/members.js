@@ -2,7 +2,8 @@
 // Adăugarea profesorilor și directorilor într-o școală.
 const { one, run, log } = require('./db');
 const { HttpError, hashPassword, tempPassword } = require('./auth');
-const { licenseState } = require('./domain');
+const { licenseState, profesoriInLicenta } = require('./domain');
+const { ROLURI_PERSONAL } = require('./auth');
 
 const CONT_EXISTENT =
   'Există deja un cont sKOOLplay cu acest email. Din motive de siguranță, un cont existent nu poate fi adăugat direct în școală: scrie-ne la contact@digitalitysmart.ro și îl mutăm după ce persoana confirmă.';
@@ -23,10 +24,11 @@ function addMember({ orgId, name, email, role, actorId, enforceLimit = true, all
     throw new HttpError(409, CONT_EXISTENT);
   }
 
-  if (enforceLimit) {
+  // directorul și personalul (secretariat, contabilitate, proiect) nu ocupă locuri de profesor în licență
+  if (enforceLimit && role === 'profesor') {
     const { license } = licenseState(orgId);
     if (license) {
-      const count = one('SELECT COUNT(*) AS n FROM org_members WHERE org_id = ? AND active = 1', orgId).n;
+      const count = profesoriInLicenta(orgId);
       if (count >= license.max_teachers) {
         throw new HttpError(409, `Licența școlii permite cel mult ${license.max_teachers} profesori. Cere o licență mai mare.`);
       }
@@ -49,7 +51,7 @@ function addMember({ orgId, name, email, role, actorId, enforceLimit = true, all
   } else {
     run('INSERT INTO org_members (org_id, user_id, role) VALUES (?, ?, ?)', orgId, user.id, role);
   }
-  log(actorId, orgId, role === 'director' ? 'director adăugat' : 'profesor adăugat', { user: user.name, email });
+  log(actorId, orgId, role === 'director' ? 'director adăugat' : ROLURI_PERSONAL.includes(role) ? 'cont de personal adăugat' : 'profesor adăugat', { user: user.name, email, rol: role });
   return { user, tempPassword: password };
 }
 

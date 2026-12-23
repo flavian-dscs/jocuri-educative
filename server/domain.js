@@ -162,7 +162,19 @@ function displayNames(students) {
   return result;
 }
 
+/**
+ * Cine ocupă un loc de profesor în licență: profesorii, plus directorul doar dacă predă (e învățătorul unei clase sau
+ * e alocat la o clasă). Directorul care doar conduce școala e gratuit; secretariatul, contabilitatea și personalul
+ * de proiect nu se numără niciodată. `m` = alias-ul tabelei org_members.
+ */
+const IN_LICENTA_SQL = (m = 'm') => `${m}.active = 1 AND (${m}.role = 'profesor' OR (${m}.role = 'director' AND (
+  EXISTS (SELECT 1 FROM classes cx WHERE cx.org_id = ${m}.org_id AND cx.homeroom_user_id = ${m}.user_id AND cx.active = 1)
+  OR EXISTS (SELECT 1 FROM class_teachers tx JOIN classes cy ON cy.id = tx.class_id WHERE cy.org_id = ${m}.org_id AND tx.user_id = ${m}.user_id AND cy.active = 1))))`;
+const profesoriInLicenta = (orgId) => one(`SELECT COUNT(*) AS n FROM org_members m WHERE m.org_id = ? AND ${IN_LICENTA_SQL('m')}`, orgId).n;
+
 module.exports = {
+  IN_LICENTA_SQL,
+  profesoriInLicenta,
   gradeLabel,
   className,
   homeroomTitle,

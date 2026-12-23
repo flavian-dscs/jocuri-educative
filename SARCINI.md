@@ -2,6 +2,78 @@
 
 Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul lucrurilor de făcut.
 
+## 📘 Manualul aplicației (ghidul profesorului): PRIORITATE FOARTE MARE (cerut pe 23 decembrie 2026)
+
+Planul complet e în `docs/manual-aplicatie.md`, iar regula permanentă e în `CLAUDE.md`.
+- În meniu: lângă Sunete, Invită un coleg, Adeverință de portofoliu, Contul meu. Pe fiecare pagină: „❔ Cum fac?”.
+- Fiecare bucată din platformă, explicată:
+  - clipuri înregistrate ca lecțiile animate („apăsați aici, apoi aici”), cu vocea lui Kooli;
+  - pașii scriși.
+- Căutare („cum fac…?”), fără diacritice, cu sinonime.
+- Kooli în chat:
+  - răspunde din manual;
+  - asistă pas cu pas, cu „Arată-mi” (deschide pagina și luminează butonul).
+- **La fiecare modul nou și la fiecare schimbare, manualul se actualizează în același commit.**
+- [ ] Pagina manualului + căutarea + articolele scrise + „❔ Cum fac?” pe pagini.
+- [ ] Kooli folosește manualul + „Arată-mi” (tur ghidat).
+- [ ] Clipurile (Playwright pe școala demo + vocea lui Kooli), refăcute automat la schimbări.
+- [ ] Testul care ține manualul la zi + „Ce e nou” la fiecare publicare.
+
+## 🧾 Modulul Contabilitate (cerut pe 23 decembrie 2026; îl luăm secțiune cu secțiune)
+Secțiunile cerute:
+- EduSAL (salarii, sporuri, contribuții, state de plată);
+- CAB (angajamente bugetare);
+- Forexebug (execuție și raportare);
+- ALOP (angajare, lichidare, ordonanțare, plată);
+- OPME (ordine de plată multiple către Trezorerie);
+- PCO (plata cu ora);
+- CFP (control financiar preventiv).
+
+Principiu: sistemele statului rămân obligatorii și nu le înlocuim. Platforma pregătește datele, ține evidența și fluxul
+documentelor, verifică și exportă, iar depunerea se face în continuare în sistemele oficiale, cu semnătura școlii.
+
+Ordinea propusă:
+1. PCO, pe pontaj;
+2. ALOP + CFP (fluxul documentelor și registrele);
+3. CAB;
+4. OPME;
+5. Forexebug (calendarul raportărilor și reconcilierea);
+6. EduSAL (datele de intrare și verificarea statelor).
+
+Detaliile, deciziile și lista platformelor din piață sunt în `docs/contabilitate.md`.
+- [x] PCO: plata cu ora (v127, nepublicat):
+  - ore pe zile, clase și discipline;
+  - trimitere → aprobarea directorului → blocare;
+  - cadre didactice asociate, fișa individuală, statul CSV pentru EduSAL;
+  - date demo inventate.
+- [x] Decizie: fiecare școală cu PJ are contabilul ei (contul e legat de o singură școală, cu arondatele).
+- [x] Mostrele le facem noi, cu date inventate. Formatele de import (CAB, Forexebug, OPME) urmează exact documentația
+  oficială și se verifică o dată cu un fișier real.
+- [ ] Analiza paginilor publice ale platformelor din listă (inspirație, fără copiere).
+- [ ] Planul discuției cu contabilul (Flavian are pe cineva):
+  - ce îi arăți;
+  - întrebările pe fiecare secțiune;
+  - ce informații ne trebuie.
+- [ ] ALOP + CFP, apoi CAB, OPME, Forexebug, EduSAL.
+
+## Conturi de personal + director gratuit + pontaj (făcut în v127, nepublicat)
+- [x] Roluri noi:
+  - Secretariat, Contabilitate, Personal de proiect (de ex. expert angajat din exterior în PRIMII);
+  - nelimitate, nu ocupă locuri de profesor;
+  - le face directorul, iar personalul de proiect și coordonatorul PRIMII.
+- [x] Ce au:
+  - Biroul școlii (licența, cifre, cele mai active clase, personalul);
+  - Pontaj;
+  - Documentele proiectului.
+  Ce nu au: clase, elevi (nici nume), jocuri, lecții, întrebări, teme, invitații.
+- [x] Directorul e gratuit în licență dacă nu predă (dacă e învățătorul unei clase sau predă la o clasă, ocupă un loc).
+- [x] Pontaj:
+  - pentru toți: ore pe zi și activitate, ultimele 2 luni;
+  - vede tot: directorul, secretariatul, contabilitatea, coordonatorul și responsabilul financiar PRIMII;
+  - export CSV pentru Excel.
+- [ ] Mai departe: rapoarte pentru contabilitate (pe luni, pe proiect), încărcarea documentelor de către personal pe
+  categorii proprii (state, contracte), semnarea pontajului de director.
+
 ## Lista mare, în ordine (actualizată la 20 decembrie 2026)
 
 Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „în așteptare” depinde de el.
@@ -159,11 +231,12 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
   Comparăm progresul celor două grupuri și urmărim ce funcții ajută cu adevărat (recapitularea, lecțiile Complete, jocurile).
   Datele copiilor se folosesc anonimizat. Rezultatul îl folosim la școli, la minister și la părinți.
 - [ ] **Gratuitatea pentru școli** (45 de zile, până la 6 învățători, 30 de elevi fiecare; `docs/gratuitate-scoli.md`):
-  pornește singură la lansare (sau din platformă, „Școli înscrise gratuit” → „Pornește înscrierea”). Înainte de lansare: **lista oficială a școlilor** (SIIIR, data.gov.ro →
-  „Rețeaua școlară”), salvată ca CSV și importată cu `node scripts/scoli-import.mjs <fisier.csv>`, apoi commit
-  `server/date/scoli.json.gz`. Din mediul de lucru al lui Claude, data.gov.ro și siiir.edu.ro nu răspund (blochează
-  conexiunile din afara țării), așa că fișierul îl descarcă Flavian. Opțional: `EMAIL_ECHIPA` = adresa care primește
-  anunțul fiecărei școli noi (implicit contact@digitalitysmart.ro).
+  pornește singură la lansare (sau din platformă, „Școli înscrise gratuit” → „Pornește înscrierea”).
+  Lista școlilor e importată (23 dec. 2026, fișierul lui Flavian, anul școlar 2025–2026): 7.249 de unități primare și
+  gimnaziale, cu codul SIIIR, CIF-ul PJ și școlile private. La o listă nouă: Excel → CSV, apoi
+  `node scripts/scoli-import.mjs <fisier.csv> --toate`. Școlile scrise de mână („Nu vă găsiți școala?”, cu CIF) vin
+  cu emailul „De adăugat în listă”; echipa le adaugă din „Școli înscrise gratuit” → „Adaugă în listă”.
+  Opțional: `EMAIL_ECHIPA` = adresa care primește anunțurile (implicit contact@digitalitysmart.ro).
 - [ ] **Asistentul Kooli (chat)**: fără cheie răspunde din ghidul `server/date/asistent.md`. Cu `ANTHROPIC_API_KEY` pe Render
   răspunde cu AI (implicit `claude-opus-5-6`; `ASISTENT_MODEL=claude-haiku-5-5` îl face mult mai ieftin). Limite:
   `ASISTENT_LIMITA_PERSOANA` (40/zi), `ASISTENT_LIMITA_ZI` (2000 de răspunsuri AI pe zi). Ghidul se completează după
@@ -300,3 +373,17 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
 - [x] Steluța aurie din bara copilului (timp nelimitat azi: Premium sau, până la lansare, fără limită) nu făcea nimic la atingere. Acum apare o bulă care explică, iar Kooli o spune cu voce; la fel pentru ⏱️ minutele rămase.
 - [x] Fracțiile („7/10”) se spuneau greșit: bara se pierdea și vocea zicea „șapte zece”. Acum se spun „șapte supra zece”, ca în lecția despre fracții, peste tot: vocea lui Kooli, vocea dispozitivului și variantele din lecția animată (15 voci refăcute în „Fracțiile”, verificate prin transcriere).
 - [x] Unitățile de măsură se spuneau în engleză („53 meters”): acum „cincizeci și trei de metri”, „două mii de grame egal câte kilograme”, „șase metri pătrați”. Cifrele romane: „persoana I” → „persoana întâi” (nu „inițiativă”), „a II-a” → „a doua”, „clasa a IV-a” → „a patra”, „secolul XV” → „secolul al cincisprezecelea”; numerele de recunoscut („XXIV”) se spun pe litere, ca să nu dea răspunsul. Verificat pe toate cele 63.000 de texte de exerciții și pe întrebările lecțiilor animate.
+
+- **Versiunea în colț**: la fiecare publicare cresc împreună `CACHE` din `public/sw.js` și `VERSIUNE` din
+  `public/js/versiune.js` (testul `test/versiune.test.js` verifică). Eticheta „vNNN” apare jos în dreapta pe toate paginile.
+
+- **Plăți familii (decizii Flavian, 23 dec. 2026)**: abonamentul Premium se cumpără **doar de pe site** (în aplicațiile din
+  Google Play / App Store nu apare butonul de cumpărare, ca să nu plătim comisionul magazinelor). După fiecare plată reușită,
+  factura se emite automat în **Oblio**, pe o **serie dedicată sKOOLplay** (de ex. „SKP”), și pleacă singură în e-Factura.
+  Procesatorul: Netopia, dacă oferta pentru plăți recurente e bună; altfel Stripe (deja integrat în server/plata.js).
+- **Licențiere școli (propunere în lucru)**: licență pe clasă = 1 învățător + 25 de elevi (cel mult 30 în clasă), cu 2 locuri
+  incluse pentru profesorii de limbă străină și informatică; profesorii în plus se plătesc separat, pe școală; limita
+  rămâne pe numărul total de elevi al școlii. Licența pe unitatea cu personalitate juridică, cu structurile arondate.
+- **Modul secretariat și contabilitate (dezvoltare mare, separată)**: personal și încadrare pe structuri, pontaj, concedii,
+  plata cu ora, documente de secretariat; exporturi pentru EduSAL și REGES-ONLINE. Începe cu o analiză alături de o
+  secretară și o contabilă de școală.

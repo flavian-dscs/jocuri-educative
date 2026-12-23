@@ -105,6 +105,8 @@ pub.post('/invitatie/:token', (req, res) => {
   const scoala = dinLista ? dinLista.n : str(b.scoala, 'Numele școlii', { max: 150 });
   const localitate = dinLista ? dinLista.l : str(b.localitate, 'Localitatea', { max: 80 });
   const judet = dinLista ? dinLista.j : str(b.judet, 'Județul', { required: false, max: 40 }) || null;
+  const cif = dinLista ? dinLista.f || null : S.cifCurat(b.cif);
+  const privata = dinLista ? !!dinLista.pr : !!b.privata;
   const tel = b.telefon ? String(b.telefon).replace(/[^\d+]/g, '').slice(0, 15) : null;
   validatePassword(b.parola);
   if (!b.acord) throw new HttpError(400, 'Ca să continui, bifează acordul cu Termenii și Politica de confidențialitate.');
@@ -112,8 +114,8 @@ pub.post('/invitatie/:token', (req, res) => {
   if (dinLista) S.scoalaPlina(dinLista.c, { req, nume, email: i.email, tel: tel || '' });
   const userId = tx(() => {
     const o = run(
-      "INSERT INTO organizations (name, type, city, county, email, phone, notes, siiir, siiir_pj, gratuit_la, de_verificat) VALUES (?, 'scoala', ?, ?, ?, ?, ?, ?, ?, date('now'), ?)",
-      scoala, localitate, judet, i.email, tel, `Creată prin invitația unui coleg (utilizatorul #${i.de_la}).`, dinLista?.c ?? null, dinLista ? (dinLista.s === 'AR' ? dinLista.p : dinLista.c) ?? null : null, dinLista ? 0 : 1,
+      "INSERT INTO organizations (name, type, city, county, email, phone, notes, siiir, siiir_pj, gratuit_la, de_verificat, cif, privata) VALUES (?, 'scoala', ?, ?, ?, ?, ?, ?, ?, date('now'), ?, ?, ?)",
+      scoala, localitate, judet, i.email, tel, `Creată prin invitația unui coleg (utilizatorul #${i.de_la}).`, dinLista?.c ?? null, dinLista ? (dinLista.s === 'AR' ? dinLista.p : dinLista.c) ?? null : null, dinLista ? 0 : 1, cif, privata ? 1 : 0,
     );
     const orgId = Number(o.lastInsertRowid);
     S.licentaGratuita(orgId);
@@ -125,7 +127,7 @@ pub.post('/invitatie/:token', (req, res) => {
     return id;
   });
   createSession(res, userId);
-  S.anuntEchipa(req, `Școală nouă din invitația unui coleg: ${scoala}`, `<p><b>${E.esc(scoala)}</b><br>${E.esc(localitate)}${judet ? `, județul ${E.esc(judet)}` : ''}${dinLista ? '' : '<br><b>Școala nu era în listă: de verificat.</b>'}</p><p>${E.esc(nume)}<br>${E.esc(i.email)} · ${E.esc(tel || '')}</p><p>Invitat de ${E.esc(one('SELECT name FROM users WHERE id = ?', i.de_la)?.name || 'un coleg')}.</p>`);
+  S.anuntEchipa(req, `${dinLista ? '' : '⚠️ De adăugat în listă · '}Școală nouă din invitația unui coleg: ${scoala}`, `<p><b>${E.esc(scoala)}</b><br>${E.esc(localitate)}${judet ? `, județul ${E.esc(judet)}` : ''}${cif ? `<br>CIF: ${E.esc(cif)}` : ''}${privata ? '<br>Școală particulară' : ''}${dinLista ? '' : '<br><b>Școala nu era în listă: de verificat și de adăugat</b> (în „Școli înscrise gratuit” → „Adaugă în listă”).'}</p><p>${E.esc(nume)}<br>${E.esc(i.email)} · ${E.esc(tel || '')}</p><p>Invitat de ${E.esc(one('SELECT name FROM users WHERE id = ?', i.de_la)?.name || 'un coleg')}.</p>`);
   res.status(201).json({ ok: true });
 });
 

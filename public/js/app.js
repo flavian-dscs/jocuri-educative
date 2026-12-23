@@ -1,7 +1,7 @@
 // Aplicația portalului: autentificare, navigare și meniu.
 import { api, stergeMemoria } from './api.js';
 import { semnConexiune, pregatesteAutomat, cardFaraInternet } from './offline.js';
-import { h, toast, ROLE_LABEL, pageHead, card, fieldEl, formValues } from './ui.js';
+import { h, toast, ROLE_LABEL, ROLURI_PERSONAL, pageHead, card, fieldEl, formValues } from './ui.js';
 import * as platform from './views/platform.js';
 import * as school from './views/school.js';
 import * as classroom from './views/classroom.js';
@@ -24,7 +24,9 @@ import { evaluarePagina } from './views/evaluare.js';
 import { greseliPagina } from './views/greseli.js';
 import { remedierePagina } from './views/remediere.js';
 import { literatiePagina } from './views/literatie.js';
-import { primiiPagina } from './views/primii.js';
+import { primiiPagina, documentePagina } from './views/primii.js';
+import { birouPagina, pontajPagina } from './views/birou.js';
+import { pcoPagina } from './views/pco.js';
 import { raportIrPagina } from './views/raport-ir.js';
 import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { inscrierePagina, alaturaPagina, confirmaPagina, configScoli } from './views/inscriere-scoala.js';
@@ -34,6 +36,8 @@ import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
 import { pornesteContor, opresteContor } from './activitate.js';
 import { asistent } from './asistent.js';
+import { versiune, textVersiune } from './versiune.js';
+versiune();
 
 // Sigla sKOOLplay (Kooli pe butonul de „play”), cu „by sKOOLvers” dedesubt.
 const sigla = (cls = '') => h('span', { class: `sigla ${cls}`.trim() },
@@ -68,6 +72,10 @@ const routes = [
   ['/scoala/:orgId/jurnal', school.activity],
   ['/scoala/:orgId/intrebari', questions.questionsPage],
   ['/scoala/:orgId/primii', primiiPagina],
+  ['/scoala/:orgId/birou', birouPagina],
+  ['/scoala/:orgId/pontaj', pontajPagina],
+  ['/scoala/:orgId/plata-cu-ora', pcoPagina],
+  ['/scoala/:orgId/documente', documentePagina],
   ['/scoala/:orgId/raport-ir', raportIrPagina],
   ['/clasa/:id', classroom.classPage],
   ['/clasa/:id/joaca/:gameId', classroom.playPage],
@@ -137,8 +145,10 @@ function homePath() {
   if (state.user.is_superadmin) return '/platforma';
   const org = state.orgs.find((o) => o.id === state.orgId) || state.orgs[0];
   if (!org) return '/profil';
-  return org.role === 'director' ? `/scoala/${org.id}` : `/scoala/${org.id}/clasele-mele`;
+  return acasaScoala(org);
 }
+/** Pagina de start a școlii, după rol: directorul în panou, personalul în birou, profesorii la clasele lor. */
+const acasaScoala = (o) => (o.role === 'director' ? `/scoala/${o.id}` : ROLURI_PERSONAL.includes(o.role) ? `/scoala/${o.id}/birou` : `/scoala/${o.id}/clasele-mele`);
 
 async function loadMe() {
   const me = await api.get('/auth/me');
@@ -374,6 +384,7 @@ function layout(main, path, routeOrgId) {
   if (orgId && (org || (u.is_superadmin && routeOrgId))) {
     const base = `/scoala/${orgId}`;
     const isAdmin = role === 'director' || u.is_superadmin;
+    const personal = ROLURI_PERSONAL.includes(role);
     const switcher =
       state.orgs.length > 1
         ? h(
@@ -394,21 +405,28 @@ function layout(main, path, routeOrgId) {
         { class: 'nav-section' },
         h('div', { class: 'nav-title' }, org ? org.name : 'Școala'),
         switcher,
-        isAdmin ? navLink(base, '🏠', 'Panoul școlii', true) : null,
-        navLink(`${base}/clasele-mele`, '⭐', 'Clasele mele'),
-        isAdmin ? navLink(`${base}/clase`, '🏷️', 'Toate clasele') : null,
-        isAdmin ? navLink(`${base}/profesori`, '🎓', 'Profesori') : null,
-        isAdmin ? navLink(`${base}/elevi`, '🎒', 'Elevi') : null,
-        navLink(`${base}/jocuri`, '🎮', 'Jocuri'),
-        navLink(`${base}/intrebari`, '❓', 'Întrebări'),
-        navLink(`${base}/primii`, '🎯', 'PRIMII'),
-        isAdmin ? navLink(`${base}/raport-ir`, '📈', 'Raportul ÎR') : null,
-        isAdmin ? navLink(`${base}/jurnal`, '📜', 'Jurnal') : null,
+        ...(personal
+          ? [navLink(`${base}/birou`, '🗂️', 'Biroul școlii'), role !== 'proiect' ? navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora') : null, navLink(`${base}/pontaj`, '⏱️', 'Pontaj'), navLink(`${base}/documente`, '📁', 'Documente')]
+          : [
+              isAdmin ? navLink(base, '🏠', 'Panoul școlii', true) : null,
+              navLink(`${base}/clasele-mele`, '⭐', 'Clasele mele'),
+              isAdmin ? navLink(`${base}/clase`, '🏷️', 'Toate clasele') : null,
+              isAdmin ? navLink(`${base}/profesori`, '🎓', 'Profesori și personal') : null,
+              isAdmin ? navLink(`${base}/elevi`, '🎒', 'Elevi') : null,
+              navLink(`${base}/jocuri`, '🎮', 'Jocuri'),
+              navLink(`${base}/intrebari`, '❓', 'Întrebări'),
+              navLink(`${base}/primii`, '🎯', 'PRIMII'),
+              navLink(`${base}/pontaj`, '⏱️', 'Pontaj'),
+              navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora'),
+              isAdmin ? navLink(`${base}/birou`, '🗂️', 'Biroul școlii') : null,
+              isAdmin ? navLink(`${base}/raport-ir`, '📈', 'Raportul ÎR') : null,
+              isAdmin ? navLink(`${base}/jurnal`, '📜', 'Jurnal') : null,
+            ]),
       ),
     );
   }
 
-  if (orgId && org) sections.push(meniuClasa(orgId, path, navLink));
+  if (orgId && org && !ROLURI_PERSONAL.includes(org.role)) sections.push(meniuClasa(orgId, path, navLink));
 
   const sidebar = h(
     'aside',
@@ -425,8 +443,8 @@ function layout(main, path, routeOrgId) {
       { class: 'sidebar-footer' },
       h('div', { class: 'me' }, h('div', { class: 'me-name' }, u.name), h('div', { class: 'me-role' }, u.is_superadmin ? ROLE_LABEL.superadmin : ROLE_LABEL[org?.role] || '')),
       butonSunete(),
-      u.is_superadmin ? null : navLink('/invita', '🤝', 'Invită un coleg'),
-      u.is_superadmin ? null : navLink('/adeverinta', '🎖️', 'Adeverință portofoliu'),
+      u.is_superadmin || ROLURI_PERSONAL.includes(org?.role) ? null : navLink('/invita', '🤝', 'Invită un coleg'),
+      u.is_superadmin || ROLURI_PERSONAL.includes(org?.role) ? null : navLink('/adeverinta', '🎖️', 'Adeverință portofoliu'),
       navLink('/profil', '👤', 'Contul meu'),
       h('a', { href: '#', class: 'nav-link', title: 'Ieșire', onclick: logout }, h('span', { class: 'ico' }, '🚪'), h('span', { class: 'nav-text' }, 'Ieșire')),
     ),
@@ -672,8 +690,8 @@ function loginPage() {
 }
 
 const legal = () => [
-  h('p', { class: 'muted small auth-legal' }, h('a', { href: '/termeni', target: '_blank' }, 'Termeni și condiții'), ' · ', h('a', { href: '/confidentialitate', target: '_blank' }, 'Confidențialitate')),
-  h('a', { class: 'auth-dscs', href: 'https://www.digitalitysmart.ro', target: '_blank', rel: 'noopener', title: 'DIGITALITY Smart Creative Solutions' }, h('span', {}, 'Dezvoltat de'), h('img', { src: '/img/dscs-logo.webp', alt: 'DIGITALITY Smart Creative Solutions' })),
+  h('p', { class: 'muted small auth-legal' }, h('a', { href: '/despre' }, 'Despre sKOOLplay'), ' · ', h('a', { href: '/termeni', target: '_blank' }, 'Termeni și condiții'), ' · ', h('a', { href: '/confidentialitate', target: '_blank' }, 'Confidențialitate')),
+  h('a', { class: 'auth-dscs', href: 'https://www.digitalitysmart.ro', target: '_blank', rel: 'noopener', title: 'DIGITALITY Smart Creative Solutions' }, h('span', {}, 'Dezvoltat de'), h('img', { src: '/img/dscs-logo.webp', alt: 'DIGITALITY Smart Creative Solutions' }), h('span', { class: 'auth-versiune' }, textVersiune())),
 ];
 const caseta = (titlu, ...continut) =>
   h('div', { class: 'auth-page' }, h('div', { class: 'card auth-card' }, h('div', { class: 'logo' }, sigla()), titlu ? h('h2', {}, titlu) : null, ...continut, legal()));
@@ -844,7 +862,7 @@ function profilePage() {
     state.orgs.length
       ? card(
           'Școlile mele',
-          h('ul', {}, state.orgs.map((o) => h('li', {}, h('a', { href: o.role === 'director' ? `/scoala/${o.id}` : `/scoala/${o.id}/clasele-mele`, 'data-link': '' }, o.name), ` — ${ROLE_LABEL[o.role]}`))),
+          h('ul', {}, state.orgs.map((o) => h('li', {}, h('a', { href: acasaScoala(o), 'data-link': '' }, o.name), ` — ${ROLE_LABEL[o.role]}`))),
         )
       : null,
   );
