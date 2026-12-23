@@ -2,7 +2,7 @@
 // luminează pe ecran butonul de apăsat (după numele scris în pas). Nu blochează nimic: omul apasă chiar butonul
 // luminat, iar turul trece singur la pasul următor; „Mai departe →” sare peste pas.
 import { h } from './ui.js';
-import { etichete, potrivire } from './arata-mi-etichete.mjs';
+import { etichete, scorElement, semne } from './arata-mi-etichete.mjs';
 
 const CANDIDATI = 'button, a, summary, label, select, [role="button"], [role="tab"], .nav-title, .nav-sub, legend, h2, h3, th';
 const text = (s) => String(s).split(/\*\*(.+?)\*\*/g).map((p, i) => (i % 2 ? h('b', {}, p) : p));
@@ -49,11 +49,11 @@ export function gasesteDupaNume(nume) {
       let scor = 0;
       for (const el of elemente) {
         // textContent prinde și numele ascunse pe telefon (butoanele care rămân doar cu iconița)
-        const s = Math.max(potrivire(el.innerText || el.getAttribute('aria-label') || '', n), potrivire(el.textContent || '', n));
+        const s = scorElement(el.innerText || el.getAttribute('aria-label') || '', el.textContent || '', n);
         if (s > scor && (vizibil(el) || inMeniu(el))) {
           best = el;
           scor = s;
-          if (s === 3) break;
+          if (s >= 3 + (semne(n) ? 0.5 : 0)) break;
         }
       }
       if (best) return best.closest('a, button, summary, label, select, [role="button"], [role="tab"]') || best;

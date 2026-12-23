@@ -45,3 +45,26 @@ export function potrivire(textElement, eticheta) {
   if (t.length <= e.length + 25 && ` ${t} `.includes(` ${e} `)) return 1;
   return 0;
 }
+
+/** Prima linie de text a unui element: butoanele-opțiune au titlul sus și o descriere dedesubt. */
+export function primaLinie(text) {
+  return String(text || '').split('\n').map((x) => x.trim()).find(Boolean) || '';
+}
+
+/** Semnele dintr-un nume (emoji, „+”), fără litere, cifre și punctuație obișnuită. */
+export const semne = (s) => String(s || '').replace(/\uFE0F/g, '').replace(/[\p{L}\p{N}\s.,;:!?()„”"'…-]+/gu, '');
+
+/**
+ * Departajare: dacă numele căutat are un semn (emoji, „+”) și elementul îl are și el, e mai probabil butonul bun
+ * („🟢 Ușor” nu e „🔤 Ușor de citit”; „+ Bilet de ieșire” nu e „🎟️ Bilet de ieșire” din meniu).
+ */
+export function cuAcelasiSemn(textElement, eticheta) {
+  const s = semne(eticheta);
+  return s && String(textElement || '').replace(/\uFE0F/g, '').includes(s) ? 0.5 : 0;
+}
+
+/** Scorul unui element pentru un nume: textul vizibil, textul complet (și cel ascuns) sau doar prima linie. */
+export function scorElement(innerText, textContent, eticheta) {
+  const s = Math.max(potrivire(innerText, eticheta), potrivire(textContent, eticheta), potrivire(primaLinie(innerText), eticheta));
+  return s ? s + cuAcelasiSemn(innerText || textContent, eticheta) : 0;
+}
