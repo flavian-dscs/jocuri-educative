@@ -43,7 +43,7 @@ function vorbitDinJoc() {
 }
 
 // -------------------------------------------------------------------------------- colectarea
-const STRAINE = { engleza: 'en-GB', franceza: 'fr-FR', germana: 'de-DE' };
+const STRAINE = { engleza: 'en-GB', franceza: 'fr-FR', germana: 'de-DE', spaniola: 'es-ES', italiana: 'it-IT' };
 const DIACRITICE = /[ăâîșțşţ]/i;
 
 class Colectie {

@@ -23,6 +23,8 @@ export const NUME_MATERII = {
   sport: 'Sport și olimpism',
   franceza: 'Limba franceză',
   germana: 'Limba germană',
+  spaniola: 'Limba spaniolă',
+  italiana: 'Limba italiană',
   // opționalele
   'aventuri-lumea-sunetelor': 'Aventuri în lumea sunetelor',
   'educatie-nutritionala': 'Educație nutrițională',

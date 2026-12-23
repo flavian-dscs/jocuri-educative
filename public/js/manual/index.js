@@ -34,6 +34,8 @@ export const NOUTATI = [
       '📱 În aplicația de pe Android, butonul **„Înapoi”** al telefonului închide fereastra deschisă și duce la ecranul de dinainte, fără să închidă aplicația.',
       '⚽ **Opționalele de sport** pentru lecțiile animate: Ora de fotbal (CP–IV), Minibaschet și Minihandbal (III–IV), Viitorii olimpioni (IV), 127 de lecții cu reguli, mișcarea explicată, siguranță și fair-play, fiecare cu jocurile ei de întrebări.',
       '📑 **Bugetul și CAB**: creditele pe articole, cât a rămas disponibil (viza CFP nu trece peste el), codurile angajamentelor din CAB și ce mai e de înregistrat acolo.',
+      '🇪🇸 🇮🇹 **Limba spaniolă și limba italiană**, ca franceza și germana: aceleași 8 teme la clasele I–IV, în lecții și în toate jocurile (extracurricular).',
+      '🎤 **Repetă după mine** (acasă): la lecțiile de limbi străine, copilul repetă cuvântul la microfon și află dacă l-a pronunțat bine. Vocea e recunoscută doar pe dispozitiv, nu se înregistrează și nu se trimite nicăieri; părintele o poate opri din ⚙️ Setări.',
     ],
   },
   {

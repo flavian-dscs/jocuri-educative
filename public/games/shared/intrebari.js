@@ -44,7 +44,7 @@ function are(lang,p){
   while(lo<=hi){const m=(lo+hi)>>1,v=chei[m];if(v===x)return true;if(v<x)lo=m+1;else hi=m-1}
   return false;
 }
-const DIA=/[ăâîșțşţ]/i,STRAINE={engleza:'en-GB',franceza:'fr-FR',germana:'de-DE'};
+const DIA=/[ăâîșțşţ]/i,STRAINE={engleza:'en-GB',franceza:'fr-FR',germana:'de-DE',spaniola:'es-ES',italiana:'it-IT'};
 /** Propozițiile rostite pentru o întrebare, [limba, propoziție], exact ca la citire (Joc.citeste / Kooli.cititor). */
 function rostiri(ex){
   const vorbit=window.Joc?.vorbit;if(!vorbit||!ex)return null;

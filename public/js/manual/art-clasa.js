@@ -164,6 +164,23 @@ export default [
     ],
   },
   {
+    id: 'clasa-limbi-straine',
+    titlu: 'Ce limbi străine pot exersa elevii în jocuri?',
+    roluri: ['profesor', 'director'],
+    pagini: ['/clasa/:id/joaca/:gameId'],
+    cuvinte: 'limbi straine engleza franceza germana spaniola italiana vocabular extracurricular limba spaniola limba italiana',
+    pasi: [
+      'Deschideți jocul, iar la „2. Din ce punem întrebări?” alegeți **„🔀 Amestec din materii”** (sau **„📖 Lecția predată azi”**).',
+      'În grupa „🌟 Extracurricular” bifați **🇫🇷 Limba franceză**, **🇩🇪 Limba germană**, **🇪🇸 Limba spaniolă** sau **🇮🇹 Limba italiană**.',
+      'Pentru o singură temă, alegeți „📖 Lecția predată azi”, apoi materia și tema (de exemplu „Animalele”).',
+    ],
+    note: [
+      'Engleza e în programă; franceza, germana, spaniola și italiana sunt extracurriculare, cu aceleași 8 teme la clasele I–IV: salutul, culorile, numerele, animalele, familia, corpul, mâncarea și școala.',
+      'Spaniola e cea din Spania, italiana e cea standard. Substantivele au articolul (el gato, il gatto), iar o întrebare cere și articolul potrivit.',
+      'Vocile înregistrate pentru cuvintele în spaniolă și italiană vin mai târziu: până atunci se citește doar partea în română a întrebării.',
+    ],
+  },
+  {
     id: 'clasa-echipe',
     titlu: 'Cum împart clasa în echipe pentru joc?',
     roluri: ['profesor', 'director'],

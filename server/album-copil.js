@@ -38,11 +38,11 @@ const F = () => require('./familie');
 const NUME_CLASE = { 0: 'Clasa pregătitoare', 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
 const CULORI = {
   matematica: '#2563eb', romana: '#dc2626', dezvoltare: '#16a34a', 'limba-moderna': '#7c3aed', engleza: '#7c3aed',
-  franceza: '#6d28d9', germana: '#5b21b6', muzica: '#db2777', arte: '#ea580c', 'educatie-fizica': '#0891b2', sport: '#0891b2',
+  franceza: '#6d28d9', germana: '#5b21b6', spaniola: '#c2410c', italiana: '#15803d', muzica: '#db2777', arte: '#ea580c', 'educatie-fizica': '#0891b2', sport: '#0891b2',
   stiinte: '#059669', istorie: '#b45309', geografie: '#0e7490', civica: '#4f46e5', stiai: '#d97706',
 };
 // ordinea paginilor după cele din drum (celelalte materii, la sfârșit, în ordinea asta)
-const ORDINE_MATERII = ['stiinte', 'istorie', 'geografie', 'civica', 'engleza', 'franceza', 'germana', 'dezvoltare', 'muzica', 'arte', 'sport'];
+const ORDINE_MATERII = ['stiinte', 'istorie', 'geografie', 'civica', 'engleza', 'franceza', 'germana', 'spaniola', 'italiana', 'dezvoltare', 'muzica', 'arte', 'sport'];
 const locMaterie = (m) => (ORDINE_MATERII.includes(m) ? ORDINE_MATERII.indexOf(m) : ORDINE_MATERII.length);
 // emoji-ul lecțiilor fără lecție animată: după temă (cuvinte din titlu), altfel unul fix din lista materiei
 const TEME = [

@@ -60,7 +60,7 @@ Planul complet e în `docs/manual-aplicatie.md`, iar regula permanentă e în `C
   - [x] Teme, bilete și fișe la CP: lista lecțiilor clasei pregătitoare (inclusiv „Știai că?”).
   - [x] Fișele pentru ședință: mesajul și observațiile se salvează în cont (pe server), se văd de pe orice calculator;
     observațiile unui copil apar și pe fișele clasei.
-  - [ ] Echipa PRIMII scrie „Profesor” și la conturile de secretariat, contabilitate și proiect.
+  - [x] Echipa PRIMII arată rolul fiecăruia (Director, Profesor, Secretariat, Contabilitate, Personal proiect).
 
 ## 🧾 Modulul Contabilitate (cerut pe 23 decembrie 2026; îl luăm secțiune cu secțiune)
 Secțiunile cerute:
@@ -268,8 +268,21 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 
 **După toate lecțiile obligatorii**
 - [x] Opționalele (372 de lecții, programele sunt în `curriculum/optionale/`), gata pe 23 dec.
-- [ ] Limbi străine: spaniolă și italiană (pe lângă engleză, franceză, germană) + copilul repetă la microfon și verificăm
-  pronunția (vocea copilului nu se păstrează).
+- [x] Limbi străine: spaniolă și italiană (pe lângă engleză, franceză, germană) + copilul repetă la microfon și verificăm
+  pronunția (vocea copilului nu se păstrează). Gata în v128 (nepublicat):
+  - 🇪🇸 Limba spaniolă și 🇮🇹 Limba italiană, extracurricular, exact ca franceza și germana: coloanele es și it la tot
+    vocabularul (`TEME_LIMBI` din `lectii-extracurricular.js`, `FD` și `FOLOSIRE` din `plus-limbi.js`; rândurile sunt acum
+    „română=franceză=germană=spaniolă=italiană=emoji”), 32 de lecții pe limbă (8 teme × clasele I–IV), toate jocurile,
+    întrebarea despre articol (el/la; il/lo/la; „el agua” scos), numele, steagurile, culorile, ordinea materiilor, citirea
+    în limba lor (es-ES, it-IT). Decizie: spaniola din Spania, italiana standard. Testul `test/limbi-straine.test.js`.
+  - 🎤 „Repetă după mine”, acasă, la lecțiile de limbi străine (familie.js, după răspuns): „🎤 Spune și tu”, cel mult 3
+    încercări, fără penalizare; comparația îngăduitoare în `public/js/pronuntie.mjs` (testul `test/pronuntie.test.js`).
+    Recunoașterea vocii DOAR pe dispozitiv (`public/js/repeta-microfon.mjs`, `processLocally = true`); unde nu se poate,
+    butonul nu apare. Comutatorul părintelui „🎤 Repetarea la microfon” în ⚙️ Setări (coloana `microfon`, pornit implicit).
+    Decizie: doar în lecțiile de acasă, nu și în jocuri (jocurile au cronometru și adversar) și nu la școală.
+  - [ ] Vocile înregistrate es/it (cuvintele spaniole și italiene) vin odată cu creditele ElevenLabs: până atunci, cuvintele
+    în spaniolă și italiană nu se aud (scripts/voci-texte.mjs le culege deja cu limba es / it).
+  - [ ] Lecții animate pentru spaniolă și italiană (ca `franceza-salut`, `germana-culori`), dacă le vrea Flavian.
 - [ ] Kooli Prieten (copilul vorbește cu Kooli la microfon), abonament separat — vezi mai jos.
 
 **La final / la lansare**

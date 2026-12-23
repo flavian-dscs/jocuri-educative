@@ -54,7 +54,7 @@ const NUME_MATERII = {
   geografie: 'Geografie', civica: 'Educație civică', dezvoltare: 'Dezvoltare personală', muzica: 'Muzică', arte: 'Arte vizuale',
   rutiera: 'Educație rutieră', siguranta: 'Siguranță și prim ajutor', financiara: 'Educație financiară', ecologie: 'Educație ecologică',
   online: 'Siguranță online', cultura: 'Cultură generală', stiai: 'Știai că?', sah: 'Șah', traditii: 'Tradiții românești', sport: 'Sport și olimpism',
-  franceza: 'Limba franceză', germana: 'Limba germană', logica: 'Logică',
+  franceza: 'Limba franceză', germana: 'Limba germană', spaniola: 'Limba spaniolă', italiana: 'Limba italiană', logica: 'Logică',
   // opționalele (aceleași nume ca în public/js/materii-nume.js)
   'aventuri-lumea-sunetelor': 'Aventuri în lumea sunetelor', 'educatie-nutritionala': 'Educație nutrițională',
   'aventura-universului': 'Aventura cunoașterii Universului', 'educatie-sanatate': 'Educație pentru sănătate',

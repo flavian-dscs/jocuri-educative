@@ -72,6 +72,7 @@ aplicația.”
    - Clasele mele, elevii, codurile
    - Lecțiile animate: alegerea, nivelurile, pe tablă
    - Jocurile la clasă: echipe, pornire, rezultate
+   - Limbile străine: engleză (programă), franceză, germană, spaniolă, italiană (extracurricular)
    - Întrebările: banca, întrebările mele, împărtășirea
    - Steluțele clasei, planul zilei, provocarea zilnică
    - Tema pentru acasă și legătura cu părinții
@@ -89,6 +90,7 @@ aplicația.”
    - Contul de părinte
    - Legarea copilului
    - Timpul de joc
+   - Setările copilului (accesibilitate, 🎤 Repetarea la microfon)
    - Premium
 8. **Invită un coleg** și perioada gratuită a școlii
 9. **Contul meu**: date, parolă, notificări
@@ -194,6 +196,15 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   (blocată; se poate redeschide). Statul primit din EduSAL se lipește ca tabel (Nume; Brut; Net; Ore PCO; Zile CO;
   Zile CM) și se verifică: nepotriviri cu variabilele, nume negăsite, persoane lipsă, brut schimbat cu peste 15% fără
   motiv. Din statul verificat, dosarul ALOP pentru salarii. Articole noi: `birou-salarii-variabile`, `birou-salarii-stat`.
+- **🇪🇸 Limba spaniolă și 🇮🇹 limba italiană** (extracurricular, ca franceza și germana): aceleași 8 teme la clasele I–IV
+  (salutul, culorile, numerele, animalele, familia, corpul, mâncarea, școala), în lecții, în jocuri și acasă; substantivele
+  cu articol (spaniola din Spania, italiana standard), plus întrebarea despre articol. Vocile înregistrate es/it vin
+  odată cu creditele de voce. Articol nou: `clasa-limbi-straine`.
+- **🎤 Repetă după mine (acasă)**: la lecțiile de limbi străine, după răspuns, „🎤 Spune și tu”: copilul repetă cuvântul,
+  aplicația spune „Bravo!” sau „Aproape! Mai încearcă” (cel mult 3 încercări, fără penalizare). Vocea copilului e
+  recunoscută doar pe dispozitiv (Web Speech API cu `processLocally`), nu se înregistrează, nu se salvează și nu se
+  trimite nicăieri; unde dispozitivul nu poate asculta local, butonul nu apare. Părintele îl oprește din ⚙️ Setări
+  („🎤 Repetarea la microfon”, pornit implicit). Articol nou: `elevi-repeta-microfon`.
 
 ### v127 (publicată pe 23 decembrie 2026)
 - **Conturi pentru secretariat, contabilitate și personal de proiect**:

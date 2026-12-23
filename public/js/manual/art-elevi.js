@@ -365,6 +365,23 @@ export default [
     ],
   },
   {
+    id: 'elevi-repeta-microfon',
+    titlu: 'Ce le spun părinților despre „🎤 Repetă după mine” acasă?',
+    roluri: ['profesor', 'director'],
+    pagini: [],
+    cuvinte: 'repeta dupa mine microfon pronuntie spune si tu limbi straine acasa aplicatia familiei siguranta vocea copilului setari parinte',
+    pasi: [
+      'Acasă, la lecțiile de limbi străine (engleză, franceză, germană, spaniolă, italiană), după răspuns copilul apasă **🎤 Spune și tu** și repetă cuvântul.',
+      'Aplicația ascultă câteva secunde („🎤 Te ascult…”) și spune „Bravo!” sau „Aproape! Mai încearcă”. Are cel mult 3 încercări, apoi trece mai departe, fără să piardă puncte.',
+      'Părintele o poate opri: în aplicația familiei, **⚙️ Setări** la copil, cardul **🎤 Repetarea la microfon**. Implicit e pornită.',
+    ],
+    note: [
+      '🔒 Vocea copilului nu se înregistrează, nu se salvează și nu se trimite la noi sau altundeva: este recunoscută doar pe dispozitiv.',
+      'Merge doar pe dispozitivele care recunosc vocea local (de exemplu Chrome nou pe calculator). Pe celelalte, butonul nu apare. În cardul din Setări, părintele vede pe ce limbi merge dispozitivul lui.',
+      'La școală, în jocurile pe tablă, nu e nevoie de microfon.',
+    ],
+  },
+  {
     id: 'elevi-link-parinti',
     titlu: 'Cum le dau părinților linkul către progresul copilului?',
     roluri: ['profesor', 'director'],

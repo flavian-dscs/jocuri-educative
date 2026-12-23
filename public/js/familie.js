@@ -480,7 +480,26 @@ async function setariCopil(c) {
       comutator('dislexie', 'Scris pentru dislexie', 'litere mai rotunde, rânduri și spații mai mari'),
       comutator('contrast', 'Contrast mare', 'culori mai puternice, contur la butoane'),
       comutator('voce_lenta', 'Voce mai lentă', 'vocile din lecții și jocuri vorbesc mai rar')),
+    card(h('h2', {}, '🎤 Repetarea la microfon'),
+      h('p', { class: 'f-mic' }, `La lecțiile de limbi străine (engleză, franceză, germană, spaniolă, italiană), după răspuns, ${c.first_name} poate apăsa „🎤 Spune și tu” și repetă cuvântul. Aplicația îi spune dacă l-a pronunțat bine (cel mult 3 încercări, fără să piardă puncte).`),
+      h('p', { class: 'f-mic' }, '🔒 Vocea copilului nu se înregistrează, nu se salvează și nu se trimite la noi sau altundeva: este recunoscută doar pe telefon, tabletă sau calculator. Microfonul pornește doar când copilul apasă butonul și se oprește singur după câteva secunde.'),
+      comutator('microfon', 'Repetarea la microfon', 'butonul „🎤 Spune și tu” la cuvintele din limbile străine'),
+      stareMicrofonAici()),
   );
+}
+
+/** Pe ce limbi poate asculta ACEST dispozitiv (doar recunoaștere pe dispozitiv). */
+function stareMicrofonAici() {
+  const loc = h('p', { class: 'f-mic' }, 'Verific dacă merge pe acest dispozitiv…');
+  const NUME = { engleza: 'engleză', franceza: 'franceză', germana: 'germană', spaniola: 'spaniolă', italiana: 'italiană' };
+  import('./repeta-microfon.mjs').then(async (R) => {
+    const stari = await Promise.all(Object.keys(NUME).map(async (m) => [m, (await R.stareDispozitiv(m)).stare]));
+    const merg = stari.filter(([, s]) => s !== 'nu').map(([m]) => NUME[m]);
+    loc.textContent = merg.length
+      ? `📱 Pe acest dispozitiv merge pentru: ${merg.join(', ')}.${stari.some(([, s]) => s === 'descarca') ? ' Prima dată, dispozitivul își aduce limba (o singură dată).' : ''}`
+      : '📱 Pe acest dispozitiv nu merge încă: are nevoie de un browser care recunoaște vocea direct pe dispozitiv (de exemplu Chrome nou pe calculator). Unde nu merge, butonul nu apare.';
+  }).catch(() => (loc.textContent = '📱 Pe acest dispozitiv nu merge încă.'));
+  return loc;
 }
 
 // timpul câștigat cu întrebări: doar dacă îl pornește părintele
@@ -6616,6 +6635,9 @@ function intrebari(titlu, lista, gata, iesire, c = null, opt = {}) {
     i++;
     deseneazaProgres();
     if (opt.lauda) zona.append(h('div', { class: `f-lauda ${corect ? 'bine' : 'bland'}`, role: 'status' }, laudaRaspuns({ corect, ex, scris, reparat, serie, k: i })));
+    // 🎤 „Repetă după mine”, la cuvintele din limbile străine (doar exercițiu: nu schimbă scorul)
+    const repeta = repetaDupaMine(c, ex);
+    if (repeta) zona.append(repeta);
     const b = h('button', { class: 'btn-mare urmatoarea', onclick: urmatoarea }, i >= lista.length ? 'Gata! ✔' : 'Următoarea ▶');
     zona.append(b);
     b.focus({ preventScroll: true });
@@ -6635,6 +6657,33 @@ function intrebari(titlu, lista, gata, iesire, c = null, opt = {}) {
   }
   urmatoarea();
 }
+// ------------------------------------------------------------------- 🎤 Repetă după mine (limbile străine)
+// După răspuns, copilul poate spune cuvântul străin la microfon: îi spunem dacă l-a pronunțat bine (cel mult 3
+// încercări, fără nicio penalizare). Vocea copilului e recunoscută DOAR pe dispozitiv (repeta-microfon.mjs): nu se
+// înregistrează, nu se salvează și nu se trimite nicăieri. Dacă dispozitivul nu poate asculta local, panoul nu apare.
+// Părintele îl poate opri din ⚙️ Setări („🎤 Repetarea la microfon”); implicit e pornit.
+const LIMBI_STRAINE = new Set(['engleza', 'franceza', 'germana', 'spaniola', 'italiana']);
+/** Limba străină a exercițiului: „limba modernă” din programă e limba din banca lecției (de obicei engleza). */
+async function limbaExercitiului(ex) {
+  if (LIMBI_STRAINE.has(ex.subject)) return ex.subject;
+  if (ex.subject !== 'limba-moderna') return null;
+  const ix = await window.JOCURI_BANCA_LECTII?.cereIndex?.().catch(() => null);
+  const m = ex.banca && ix?.lectii?.[ex.banca]?.[1];
+  return LIMBI_STRAINE.has(m) ? m : 'engleza';
+}
+function repetaDupaMine(c, ex) {
+  if (!c || c.setari?.microfon === false || !ex || ex.potrivire || !(LIMBI_STRAINE.has(ex.subject) || ex.subject === 'limba-moderna')) return null;
+  if (!window.SpeechRecognition && !window.webkitSpeechRecognition) return null;
+  const loc = h('div', { class: 'f-repeta-loc' });
+  Promise.all([import('./pronuntie.mjs'), import('./repeta-microfon.mjs'), limbaExercitiului(ex)]).then(([P, R, materie]) => {
+    const cuvant = materie && P.cuvantDeRepetat({ ...ex, subject: materie });
+    if (!cuvant || !loc.isConnected) return;
+    const spune = (t, lang) => Kooli.spuneText(t, { lang }).catch(() => {});
+    loc.replaceChildren(R.panouRepeta({ cuvant, materie, spune, laAfisare: () => spune(cuvant, P.LIMBA_VOCE[materie]) }));
+  }).catch(() => {});
+  return loc;
+}
+
 /** Atingerea a doua dintr-un dublu-clic pe „Următoarea ▶” nu răspunde din greșeală la întrebarea nouă (care apare chiar sub deget). */
 function faraAtingereDubla(nod, ms = 400) {
   const pana = Date.now() + ms;

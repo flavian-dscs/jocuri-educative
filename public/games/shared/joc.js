@@ -535,7 +535,7 @@
       const v = vorbit(t);
       if (v) parti.push([v, lang]);
     };
-    const strain = { engleza: 'en-GB', franceza: 'fr-FR', germana: 'de-DE' }[ex.subject];
+    const strain = { engleza: 'en-GB', franceza: 'fr-FR', germana: 'de-DE', spaniola: 'es-ES', italiana: 'it-IT' }[ex.subject];
     const limba = (lista) => (strain && !lista.some((c) => DIACRITICE.test(c)) ? strain : 'ro-RO');
     const P = ex.potrivire;
     if (P) {
