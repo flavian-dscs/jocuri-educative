@@ -236,20 +236,31 @@ function scenaEl(scena, cheie, noapte, sunet = null, poza = null) {
   }, poza && ESTE_DRAGON.test(e) ? h('img', { class: 'pov-em-img', src: poza, alt: 'dragonul' }) : e)));
 }
 /** Sunetul dragonului din poveste (încet, sub voce): o dată la prima pagină unde apare și la atingere. */
+/** 8 sunete pentru fiecare dragon: primul la prima apariție, apoi la fiecare atingere altul, niciodată același de două ori la rând. */
+const NR_SUNETE_DRAGON = 8;
 function sunetDragon(carte) {
   const fisier = SUNET_DRAGON[carte.id];
   if (!fisier) return null;
-  const a = new Audio(`/audio/sunete/dragoni/${fisier}.mp3`);
-  a.preload = 'auto';
-  a.volume = 0.45;
+  const surse = Array.from({ length: NR_SUNETE_DRAGON }, (_, i) => `/audio/sunete/dragoni/${fisier}${i ? `-${i + 1}` : ''}.mp3`);
+  let a = null;
+  let ultim = -1;
+  let rand = [];
+  const urmatorul = () => {
+    if (ultim < 0) return 0;
+    if (!rand.length) rand = surse.map((_, i) => i).filter((i) => i !== ultim).sort(() => Math.random() - 0.5);
+    return rand.shift();
+  };
   const prima = carte.pagini.findIndex((p) => ESTE_DRAGON.test(p.scena || ''));
   return {
     prima: prima < 0 ? 0 : prima,
     canta() {
-      a.currentTime = 0;
+      try { a?.pause(); } catch { /* nimic */ }
+      ultim = urmatorul();
+      a = new Audio(surse[ultim]);
+      a.volume = 0.45;
       a.play().catch(() => {});
     },
-    opreste: () => a.pause(),
+    opreste: () => { try { a?.pause(); } catch { /* nimic */ } },
   };
 }
 function stele(nr = 26) {
