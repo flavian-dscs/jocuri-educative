@@ -40,7 +40,7 @@ Cerut de Flavian pe 23 decembrie 2026. Îl construim secțiune cu secțiune.
 ## Ordinea
 
 1. **PCO**: făcut în v127, detalii mai jos.
-2. **ALOP + CFP**: fluxul angajare → viză CFP → lichidare → ordonanțare → viză CFP → plată, documentele legate
+2. **ALOP + CFP**: făcut în v128 (nepublicat), detalii mai jos. Fluxul angajare → viză CFP → lichidare → ordonanțare → viză CFP → plată, documentele legate
    între ele, registrul vizelor CFP, alerte pentru ce stă blocat.
 3. **CAB**: registrul angajamentelor legale și bugetare pe articole bugetare (consumat / rămas), legat de ALOP.
 4. **OPME**: din ordonanțările aprobate, lista de plăți și fișierul pentru Trezorerie, cu verificări (IBAN, sume, beneficiari).
@@ -113,3 +113,36 @@ De întrebat contabilul (pentru PCO):
 - Ore de 50 de minute sau de 60?
 - Tariful diferă pe funcție sau pe grad didactic?
 - Orele de suplinire se plătesc separat de cele pe post vacant?
+
+## ALOP + CFP (v128)
+
+- **Un dosar = o cheltuială**, numerotat pe an (de ex. 2026/0008). Conține:
+  obiectul, beneficiarul (cu CUI și IBAN opționale), sursa de finanțare (buget local, buget de stat, venituri proprii,
+  fonduri externe), articolul bugetar și suma.
+- Fluxul și cine face fiecare pas:
+  1. **propunerea de angajare**: contabilitatea, secretariatul sau directorul;
+  2. **viza CFP** pe angajament: persoana desemnată de director (implicit, oricine din contabilitate);
+  3. **aprobarea angajamentului**: directorul (ordonatorul de credite);
+  4. **lichidarea**: contabilitatea, cu documentul justificativ și suma, fără să depășească angajamentul;
+  5. **ordonanțarea**: contabilitatea → viza CFP → aprobarea directorului;
+  6. **plata**: contabilitatea trece ordinul de plată.
+- **Refuzul de viză** se trece în registru, cu motivul. O propunere refuzată se corectează și se trimite din nou, iar o
+  ordonanțare refuzată se întoarce la lichidare.
+- Directorul poate **anula** un dosar care nu e plătit, cu motivul.
+- **Registrul vizelor CFP** e numerotat pe an, cu vizele și refuzurile, și se exportă CSV. Coloanele de acum: nr., data,
+  documentul, dosarul, obiectul, beneficiarul, articolul, suma, viză/refuz, motivul, persoana CFP.
+- **Alerte**:
+  - „De făcut de dumneavoastră”, pe rol; directorul vede doar aprobările, iar pașii contabilității îi vede doar dacă
+    școala nu are cont de contabilitate;
+  - „Stau de mai mult de 5 zile”.
+- **Execuția pe articole**: angajat / ordonanțat / plătit / rămas de plătit. E punctul de plecare pentru CAB.
+- **Fișa dosarului** se tipărește cu pașii și cu semnăturile compartimentului de specialitate, CFP și ordonatorului de
+  credite. Formularele oficiale (propunerea de angajare, angajamentul bugetar, ordonanțarea de plată, după OMFP
+  1792/2002) le facem după ce le confirmăm cu contabilul, după modelele lui.
+- În școala demo: 8 dosare inventate, cu furnizori fictivi, în toate stările. Unul are un refuz de viză corectat, iar
+  altul stă de 5 zile la director.
+
+De întrebat contabilul (pentru ALOP și CFP), în afară de ce e în planul discuției:
+- Numerotarea documentelor e pe an, pe tip de document sau pe articol?
+- Viza CFP se dă și pe propunere, și pe angajament, sau doar pe unul dintre ele?
+- Ce câmpuri trebuie neapărat pe registrul CFP la ei?

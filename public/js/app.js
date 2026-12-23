@@ -27,6 +27,7 @@ import { literatiePagina } from './views/literatie.js';
 import { primiiPagina, documentePagina } from './views/primii.js';
 import { birouPagina, pontajPagina } from './views/birou.js';
 import { pcoPagina } from './views/pco.js';
+import { alopPagina } from './views/alop.js';
 import { raportIrPagina } from './views/raport-ir.js';
 import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { inscrierePagina, alaturaPagina, confirmaPagina, configScoli } from './views/inscriere-scoala.js';
@@ -75,6 +76,7 @@ const routes = [
   ['/scoala/:orgId/birou', birouPagina],
   ['/scoala/:orgId/pontaj', pontajPagina],
   ['/scoala/:orgId/plata-cu-ora', pcoPagina],
+  ['/scoala/:orgId/alop', alopPagina],
   ['/scoala/:orgId/documente', documentePagina],
   ['/scoala/:orgId/raport-ir', raportIrPagina],
   ['/clasa/:id', classroom.classPage],
@@ -406,7 +408,7 @@ function layout(main, path, routeOrgId) {
         h('div', { class: 'nav-title' }, org ? org.name : 'Școala'),
         switcher,
         ...(personal
-          ? [navLink(`${base}/birou`, '🗂️', 'Biroul școlii'), role !== 'proiect' ? navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora') : null, navLink(`${base}/pontaj`, '⏱️', 'Pontaj'), navLink(`${base}/documente`, '📁', 'Documente')]
+          ? [navLink(`${base}/birou`, '🗂️', 'Biroul școlii'), role !== 'proiect' ? navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora') : null, role !== 'proiect' ? navLink(`${base}/alop`, '🧾', 'ALOP și CFP') : null, navLink(`${base}/pontaj`, '⏱️', 'Pontaj'), navLink(`${base}/documente`, '📁', 'Documente')]
           : [
               isAdmin ? navLink(base, '🏠', 'Panoul școlii', true) : null,
               navLink(`${base}/clasele-mele`, '⭐', 'Clasele mele'),
@@ -419,6 +421,7 @@ function layout(main, path, routeOrgId) {
               navLink(`${base}/pontaj`, '⏱️', 'Pontaj'),
               navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora'),
               isAdmin ? navLink(`${base}/birou`, '🗂️', 'Biroul școlii') : null,
+              isAdmin ? navLink(`${base}/alop`, '🧾', 'ALOP și CFP') : null,
               isAdmin ? navLink(`${base}/raport-ir`, '📈', 'Raportul ÎR') : null,
               isAdmin ? navLink(`${base}/jurnal`, '📜', 'Jurnal') : null,
             ]),

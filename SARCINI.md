@@ -66,7 +66,13 @@ Detaliile, deciziile și lista platformelor din piață sunt în `docs/contabili
   - ce îi arăți;
   - întrebările pe fiecare secțiune;
   - ce informații ne trebuie.
-- [ ] ALOP + CFP, apoi CAB, OPME, Forexebug, EduSAL.
+- [x] ALOP + CFP (v128, nepublicat):
+  - dosare cu tot fluxul, viza CFP cu refuzuri, aprobarea directorului;
+  - alerte pentru ce e de făcut și ce stă blocat;
+  - execuția pe articole, registrul CFP, fișa dosarului;
+  - date demo inventate.
+- [ ] Formularele oficiale ALOP (OMFP 1792/2002), după modelele contabilului.
+- [ ] CAB, apoi OPME, Forexebug, EduSAL.
 
 ## Conturi de personal + director gratuit + pontaj (făcut în v127, nepublicat)
 - [x] Roluri noi:

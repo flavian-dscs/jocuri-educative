@@ -150,6 +150,24 @@ aplicația.”
   descarcă tot.
 - Sumele nu se calculează aici: tariful și plata se fac în EduSAL.
 
+### Cum urmăresc o cheltuială de la propunere la plată (ALOP + CFP)? (v128; director, contabilitate, secretariat)
+1. Meniu → **🧾 ALOP și CFP** → **„+ Propunere de angajare”**: obiectul, beneficiarul, sursa de finanțare, articolul
+   bugetar și suma.
+2. **Persoana cu CFP** apasă **„✅ Viza CFP”** sau **„⛔ Refuză viza”**, cu motivul. După un refuz, propunerea se
+   corectează și se trimite din nou.
+3. **Directorul** apasă **„✔ Aprobă”**: angajamentul e aprobat.
+4. **Contabilitatea** apasă **„🧾 Lichidează”**: documentul justificativ (de ex. factura) și suma de plată, care nu poate
+   depăși angajamentul.
+5. **„📤 Ordonanțează”**: ordonanțarea merge la viza CFP, apoi la aprobarea directorului.
+6. **„💸 Plata”**: se trece ordinul de plată. Plata propriu-zisă se face tot prin Trezorerie.
+- **„De făcut de dumneavoastră”** arată doar ce așteaptă după dumneavoastră.
+- **„⚠️ Stau de mai mult de 5 zile”** arată dosarele blocate și la cine.
+- **Execuția pe articole bugetare** arată, pe fiecare articol, cât s-a angajat, ordonanțat, plătit și cât a rămas de plătit.
+- **📒 Registrul vizelor CFP** numerotează vizele și refuzurile pe an și se descarcă pentru Excel.
+- **„🖨️ Fișa dosarului”** se tipărește, cu pașii și locurile pentru semnături.
+- Directorul alege persoana cu CFP din **„⚙️ Persoana cu CFP”**. Până o alege, viza o poate da oricine din contabilitate.
+- Profesorii și personalul de proiect nu au acces.
+
 ## Ordinea de lucru propusă
 
 1. Pagina „📘 Manualul aplicației”:

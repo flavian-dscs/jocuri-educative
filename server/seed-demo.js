@@ -105,10 +105,78 @@ function completeazaBirouDemo() {
   });
 }
 
+/**
+ * ALOP + CFP în demo: dosare de cheltuieli inventate (furnizori fictivi), în toate stările fluxului, cu pașii, vizele CFP
+ * (și un refuz) și unul care stă de o săptămână, ca să se vadă alerta.
+ */
+function completeazaAlopDemo() {
+  const org = one('SELECT id FROM organizations WHERE name = ?', DEMO_NAME)?.id;
+  if (!org) return;
+  require('./routes/alop'); // tabelele ALOP și CFP
+  if (one('SELECT 1 AS x FROM alop_dosare WHERE org_id = ?', org)) return;
+  const id = (email) => one('SELECT id FROM users WHERE email = ?', email)?.id;
+  const dir = id('director@scoala-demo.ro');
+  const cont = id('contabil@scoala-demo.ro');
+  if (!cont) return;
+  const an = new Date().getFullYear();
+  const zi = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 19).replace('T', ' ');
+  let nrViza = 0;
+  tx(() => {
+    run('INSERT OR IGNORE INTO contab_setari (org_id, cfp_user_id) VALUES (?, ?)', org, cont);
+    const dosare = [
+      // [obiect, beneficiar, sursa, articol, suma în lei, până unde a ajuns, document, OP, zile de la început]
+      ['Energie electrică, noiembrie', 'Furnizor Energie Demo SA', 'buget_local', '20.01.03 Încălzit, iluminat și forță motrică', 3840.5, 'platit', 'Factura nr. 88123 din 05.12', 'OP nr. 211 din 12.12', 25],
+      ['Apă și canalizare, noiembrie', 'Apa Demo SA', 'buget_local', '20.01.04 Apă, canal și salubritate', 920, 'platit', 'Factura nr. 4410 din 04.12', 'OP nr. 212 din 12.12', 24],
+      ['Hârtie și toner pentru secretariat', 'Papetăria Exemplu SRL', 'buget_local', '20.01.01 Furnituri de birou', 1250, 'ordonantat', 'Factura nr. 3321 din 15.12', '', 14],
+      ['Materiale de curățenie, trimestrul I', 'Curățenie Demo SRL', 'buget_local', '20.01.02 Materiale pentru curățenie', 2100, 'ordonantare', 'Factura nr. 77 din 18.12', '', 12],
+      ['Cărți pentru biblioteca școlii', 'Editura Exemplu SRL', 'venituri_proprii', '20.11 Cărți, publicații și materiale documentare', 1680, 'lichidat', 'Factura nr. 1502 din 19.12', '', 10],
+      ['Abonament internet, ianuarie', 'Internet Demo SRL', 'buget_local', '20.01.08 Poștă, telecomunicații, internet', 450, 'angajat', '', '', 8],
+      ['Materiale didactice PRIMII (jocuri de citire)', 'Didactica Exemplu SRL', 'fonduri_externe', '20.01.09 Materiale și prestări de servicii cu caracter funcțional', 5400, 'viza_angajament', '', '', 7],
+      ['Reparația robinetelor de la grupul sanitar', 'Instalații Demo SRL', 'buget_local', '20.02 Reparații curente', 980, 'propunere', '', '', 2],
+    ];
+    const ORDINE = ['propunere', 'viza_angajament', 'angajat', 'lichidat', 'ordonantare', 'viza_ordonantare', 'ordonantat', 'platit'];
+    dosare.forEach(([obiect, beneficiar, sursa, articol, sumaLei, stare, document, op, z], i) => {
+      const suma = Math.round(sumaLei * 100);
+      const ajuns = ORDINE.indexOf(stare);
+      const lichidat = ajuns >= 3 ? suma : null;
+      const dosarId = Number(run(
+        `INSERT INTO alop_dosare (org_id, an, nr, obiect, beneficiar, cui, sursa, articol, suma, stare, lichidat, document, op, created_by, created_at, updated_at)
+         VALUES (?, ?, ?, ?, ?, '', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        org, an, i + 1, obiect, beneficiar, sursa, articol, suma, stare, lichidat, document, op, cont, zi(z), zi(Math.max(z - ajuns * 2, 0)),
+      ).lastInsertRowid);
+      const pas = (p, detalii, cine, n) => run('INSERT INTO alop_pasi (dosar_id, pas, detalii, user_id, created_at) VALUES (?, ?, ?, ?, ?)', dosarId, p, detalii, cine, zi(n));
+      const viza = (doc, s, n, rezultat = 'viza', motiv = '') => {
+        nrViza += 1; // număr provizoriu; la final vizele se numerotează în ordinea datelor
+        run('INSERT INTO cfp_vize (org_id, an, nr, dosar_id, document, suma, rezultat, motiv, user_id, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', org, an, -nrViza, dosarId, doc, s, rezultat, motiv, cont, zi(n));
+        return `#V${nrViza}#`;
+      };
+      const lei = (b) => (b / 100).toLocaleString('ro-RO', { minimumFractionDigits: 2 });
+      pas('propunere', `${lei(suma)} lei · ${articol}`, cont, z);
+      if (i === 3) {
+        // la materialele de curățenie: un refuz de viză (lipsea referatul), corectat și vizat apoi
+        pas('refuz_angajament', `Refuz de viză nr. ${viza('angajament', suma, z - 1, 'refuz', 'Lipsește referatul de necesitate semnat.')}: Lipsește referatul de necesitate semnat.`, cont, z - 1);
+        pas('corectura', `${lei(suma)} lei · ${articol} · s-a atașat referatul`, cont, z - 1);
+      }
+      if (ajuns >= 1) pas('viza_angajament', `Viza CFP nr. ${viza('angajament', suma, z - 1)}`, cont, z - 1);
+      if (ajuns >= 2) pas('aprobare_angajament', 'Angajamentul a fost aprobat', dir, z - 2);
+      if (ajuns >= 3) pas('lichidare', `${document} · ${lei(lichidat)} lei · bun de plată`, cont, z - 4);
+      if (ajuns >= 4) pas('ordonantare', `Ordonanțare de plată · ${lei(lichidat)} lei`, cont, z - 5);
+      if (ajuns >= 5) pas('viza_ordonantare', `Viza CFP nr. ${viza('ordonantare', lichidat, z - 5)}`, cont, z - 5);
+      if (ajuns >= 6) pas('aprobare_ordonantare', 'Ordonanțarea a fost aprobată', dir, z - 6);
+      if (ajuns >= 7) pas('plata', `${op} · ${lei(lichidat)} lei`, cont, z - 7);
+    });
+    all('SELECT id, nr FROM cfp_vize WHERE org_id = ? ORDER BY created_at, id', org).forEach((v, i) => {
+      run('UPDATE cfp_vize SET nr = ? WHERE id = ?', i + 1, v.id);
+      run("UPDATE alop_pasi SET detalii = replace(detalii, ?, ?) WHERE dosar_id IN (SELECT id FROM alop_dosare WHERE org_id = ?)", `#V${-v.nr}#`, String(i + 1), org);
+    });
+  });
+}
+
 function seedDemo() {
   if (one('SELECT 1 AS x FROM organizations WHERE name = ?', DEMO_NAME)) {
     completeazaDemo();
     completeazaBirouDemo();
+    completeazaAlopDemo();
     return false;
   }
   tx(() => {
@@ -212,6 +280,7 @@ function seedDemo() {
   });
   completeazaDemo();
   completeazaBirouDemo();
+  completeazaAlopDemo();
   printAccounts();
   return true;
 }
