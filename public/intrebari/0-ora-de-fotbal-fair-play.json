@@ -1,0 +1,1426 @@
+{
+ "id": "0-ora-de-fotbal-fair-play",
+ "titlu": "Fair-play: ne ajutăm, ne încurajăm, lăudăm ce e frumos",
+ "clasa": 0,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Ce înseamnă fair-play?",
+   "să jucăm corect",
+   [
+    "să jucăm urât, cu ceartă",
+    "să jucăm fără nicio regulă"
+   ],
+   "Fair-play: joc corect și frumos."
+  ],
+  [
+   "Cu cine ne purtăm frumos?",
+   "cu toți",
+   [
+    "doar cu prietenii noștri",
+    "doar cu cei din echipă"
+   ],
+   "Și cu adversarii."
+  ],
+  [
+   "Adversarii sunt tot colegii noștri?",
+   "da",
+   [
+    "nu"
+   ],
+   "Adversarii sunt tot colegii noștri."
+  ],
+  [
+   "Un coleg a căzut. Ce facem?",
+   "îl ajutăm",
+   [
+    "râdem de el cu toții",
+    "luăm mingea și fugim"
+   ],
+   "Îi întindem mâna."
+  ],
+  [
+   "Ce îi întindem colegului căzut?",
+   "mâna",
+   [
+    "mingea, s-o ia",
+    "piciorul, să se agațe"
+   ],
+   "Îi întindem mâna.",
+   "🤝"
+  ],
+  [
+   "Dacă colegul căzut îl doare, ce facem?",
+   "anunțăm profesorul",
+   [
+    "continuăm jocul repede",
+    "ne prefacem că nu vedem"
+   ],
+   "Profesorul ajută."
+  ],
+  [
+   "Ce spunem când cineva ne ajută?",
+   "„Mulțumesc!”",
+   [
+    "„Pleacă de aici!”",
+    "nimic, ne întoarcem"
+   ],
+   "Mulțumim."
+  ],
+  [
+   "Colegul a greșit o pasă. Ce facem?",
+   "îl încurajăm",
+   [
+    "îl certăm în fața tuturor",
+    "râdem de el cu alții"
+   ],
+   "Îl încurajăm."
+  ],
+  [
+   "Ce îi spunem colegului care a ratat?",
+   "„Data viitoare iese!”",
+   [
+    "„Ești cel mai slab!”",
+    "„Nu mai juca!”"
+   ],
+   "Îl încurajăm."
+  ],
+  [
+   "Ce înseamnă „Hai, poți!”?",
+   "o încurajare",
+   [
+    "o ceartă urâtă",
+    "o glumă răutăcioasă"
+   ],
+   "Încurajarea dă curaj."
+  ],
+  [
+   "Ce lăudăm?",
+   "ce e frumos",
+   [
+    "doar greșelile altora",
+    "nimic, niciodată"
+   ],
+   "Lăudăm faptele frumoase."
+  ],
+  [
+   "Ce spunem când cineva face ceva frumos?",
+   "„Bravo!”",
+   [
+    "„Nu se pune!”",
+    "„Ai avut noroc!”"
+   ],
+   "„Bravo!”"
+  ],
+  [
+   "Lăudăm și adversarul?",
+   "da",
+   [
+    "nu"
+   ],
+   "Și adversarul, când face ceva frumos."
+  ],
+  [
+   "Ce facem la sfârșitul jocului?",
+   "dăm mâna cu toți",
+   [
+    "plecăm fără să salutăm",
+    "ne certăm cine a câștigat"
+   ],
+   "Dăm mâna.",
+   "🤝"
+  ],
+  [
+   "Dăm mâna și dacă am pierdut?",
+   "da",
+   [
+    "nu"
+   ],
+   "Fie că am câștigat, fie că am pierdut."
+  ],
+  [
+   "Cine decide în joc la ora noastră?",
+   "profesorul",
+   [
+    "cel mai mare copil",
+    "cel care strigă tare"
+   ],
+   "Ascultăm profesorul."
+  ],
+  [
+   "Ne certăm cu profesorul?",
+   "nu",
+   [
+    "da"
+   ],
+   "Ascultăm ce decide."
+  ],
+  [
+   "Ne certăm între noi?",
+   "nu",
+   [
+    "da"
+   ],
+   "Vorbim frumos."
+  ],
+  [
+   "Râdem de cei care greșesc?",
+   "nu",
+   [
+    "da"
+   ],
+   "Îi încurajăm."
+  ],
+  [
+   "Ce simte un coleg încurajat?",
+   "curaj",
+   [
+    "rușine mare",
+    "frică de joc"
+   ],
+   "Prinde curaj."
+  ],
+  [
+   "O pasă bună merită...",
+   "o laudă",
+   [
+    "o ceartă",
+    "o pedeapsă"
+   ],
+   "Lăudăm pasa bună."
+  ],
+  [
+   "Ce e un ajutor dat unui coleg?",
+   "un gest frumos",
+   [
+    "o greșeală mare",
+    "un fault urât"
+   ],
+   "Ajutorul e frumos."
+  ],
+  [
+   "Ce facem dacă echipa noastră a pierdut?",
+   "dăm mâna",
+   [
+    "plecăm supărați",
+    "aruncăm mingea"
+   ],
+   "Dăm mâna."
+  ],
+  [
+   "Ce facem dacă echipa noastră a câștigat?",
+   "ne bucurăm frumos",
+   [
+    "râdem de cei care au pierdut",
+    "strigăm urât la ei"
+   ],
+   "Bucurie frumoasă."
+  ],
+  [
+   "Mulțumim pentru...",
+   "joc",
+   [
+    "ceartă",
+    "lovituri"
+   ],
+   "Mulțumim pentru joc."
+  ],
+  [
+   "Ce facem când greșim noi?",
+   "încercăm iar",
+   [
+    "dăm vina pe colegi",
+    "plângem și plecăm"
+   ],
+   "Încercăm din nou."
+  ],
+  [
+   "Cine merită să fie ajutat?",
+   "oricine are nevoie",
+   [
+    "doar prietenii",
+    "nimeni, niciodată"
+   ],
+   "Oricine."
+  ],
+  [
+   "Ce facem dacă vedem pe cineva singur?",
+   "îl chemăm la joc",
+   [
+    "râdem de el",
+    "îl lăsăm deoparte"
+   ],
+   "Îl chemăm."
+  ],
+  [
+   "Ce e mai important: să câștigăm sau să jucăm frumos?",
+   "să jucăm frumos",
+   [
+    "să câștigăm oricum",
+    "să ne certăm"
+   ],
+   "Jocul frumos."
+  ],
+  [
+   "Ce face un sportiv corect?",
+   "respectă regulile",
+   [
+    "trișează când poate",
+    "se ceartă mereu"
+   ],
+   "Respectă regulile."
+  ],
+  [
+   "Ce cuvânt spunem dacă am lovit pe cineva din greșeală?",
+   "„Scuze!”",
+   [
+    "„Așa-ți trebuie!”",
+    "nimic, fugim"
+   ],
+   "Ne cerem scuze."
+  ],
+  [
+   "Ce facem când cineva își cere scuze?",
+   "iertăm",
+   [
+    "ne supărăm și mai tare",
+    "lovim și noi"
+   ],
+   "Acceptăm scuzele."
+  ],
+  [
+   "Cum vorbim cu adversarii?",
+   "frumos",
+   [
+    "urât, strigând",
+    "deloc, îi ignorăm"
+   ],
+   "Frumos."
+  ],
+  [
+   "Ce face profesorul când jucăm frumos?",
+   "se bucură",
+   [
+    "se supără tare",
+    "pleacă din sală"
+   ],
+   "Profesorul se bucură."
+  ],
+  [
+   "Ce facem dacă un coleg plânge?",
+   "îl consolăm",
+   [
+    "râdem de el",
+    "îl lăsăm singur"
+   ],
+   "Îl consolăm."
+  ],
+  [
+   "Ce aplaudăm?",
+   "un gest frumos",
+   [
+    "o ceartă",
+    "un fault"
+   ],
+   "Aplaudăm ce e frumos.",
+   "👏"
+  ],
+  [
+   "Ce simțim când jucăm corect?",
+   "bucurie",
+   [
+    "rușine",
+    "supărare"
+   ],
+   "Bucurie."
+  ],
+  [
+   "Ce facem cu mingea dacă un coleg s-a lovit?",
+   "oprim jocul",
+   [
+    "o lovim spre poartă",
+    "fugim cu ea"
+   ],
+   "Ne oprim."
+  ],
+  [
+   "Ce e corect: să ajuți sau să râzi?",
+   "să ajuți",
+   [
+    "să râzi",
+    "să pleci"
+   ],
+   "Ajutăm."
+  ],
+  [
+   "Ce e frumos la final de joc?",
+   "să dăm mâna",
+   [
+    "să plecăm supărați",
+    "să ne certăm"
+   ],
+   "Dăm mâna."
+  ],
+  [
+   "Cine poate fi lăudat?",
+   "oricine face ceva frumos",
+   [
+    "doar cel mai bun",
+    "nimeni"
+   ],
+   "Oricine."
+  ],
+  [
+   "Ce facem dacă adversarul a marcat un gol frumos?",
+   "îi spunem „Bravo!”",
+   [
+    "ne supărăm tare",
+    "îl împingem"
+   ],
+   "Lăudăm."
+  ],
+  [
+   "Ce înseamnă să fii un bun coleg?",
+   "să ajuți",
+   [
+    "să cerți",
+    "să râzi de alții"
+   ],
+   "Ajutăm."
+  ],
+  [
+   "Ce facem cu supărarea după un joc pierdut?",
+   "o lăsăm să treacă",
+   [
+    "o păstrăm toată ziua",
+    "o scoatem pe colegi"
+   ],
+   "Trece."
+  ],
+  [
+   "Ce gest facem cu mâna la final?",
+   "strângem mâna",
+   [
+    "arătăm pumnul",
+    "ne întoarcem"
+   ],
+   "Strângem mâna."
+  ],
+  [
+   "Ce e un joc corect?",
+   "un joc cu reguli respectate",
+   [
+    "un joc cu trișat",
+    "un joc cu certuri"
+   ],
+   "Regulile."
+  ],
+  [
+   "Ce facem dacă cineva ne laudă?",
+   "mulțumim",
+   [
+    "râdem de el",
+    "ne supărăm"
+   ],
+   "Mulțumim."
+  ],
+  [
+   "Ce facem cu un coleg mai mic?",
+   "avem grijă de el",
+   [
+    "îl împingem",
+    "râdem de el"
+   ],
+   "Grijă."
+  ],
+  [
+   "Ne bucurăm de reușita colegului?",
+   "da",
+   [
+    "nu"
+   ],
+   "Ne bucurăm împreună."
+  ],
+  [
+   "Cine joacă frumos?",
+   "cine respectă colegii",
+   [
+    "cine îi împinge",
+    "cine trișează"
+   ],
+   "Respectul."
+  ],
+  [
+   "Ce aduce fair-play-ul?",
+   "prietenie",
+   [
+    "certuri",
+    "supărare"
+   ],
+   "Prietenie."
+  ],
+  [
+   "Ce facem dacă un coleg ne-a ajutat să ne ridicăm?",
+   "îi mulțumim",
+   [
+    "îl împingem",
+    "plecăm"
+   ],
+   "Mulțumim."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce ajutăm colegul căzut?",
+   "e un gest de fair-play",
+   [
+    "ca să-i luăm mingea mai repede",
+    "ca să râdem de el pe ascuns"
+   ],
+   "Ne pasă de colegi."
+  ],
+  [
+   "De ce îl ajutăm și pe adversarul căzut?",
+   "e tot colegul nostru",
+   [
+    "ca să pierdem jocul",
+    "ca să-l certăm mai ușor"
+   ],
+   "Și adversarul e colegul nostru."
+  ],
+  [
+   "De ce spunem „mulțumesc” când primim ajutor?",
+   "e frumos și politicos",
+   [
+    "ca să-l supărăm pe coleg",
+    "nu spunem niciodată"
+   ],
+   "Politețea."
+  ],
+  [
+   "De ce încurajăm colegul care a greșit?",
+   "ca să prindă curaj",
+   [
+    "ca să greșească iar",
+    "ca să se rușineze"
+   ],
+   "Încurajarea ajută."
+  ],
+  [
+   "De ce nu certăm colegul care a greșit?",
+   "toți greșim uneori",
+   [
+    "ca să plângă mai tare",
+    "ca să plece de la joc"
+   ],
+   "Greșelile se întâmplă."
+  ],
+  [
+   "De ce lăudăm o faptă frumoasă?",
+   "ca să se repete",
+   [
+    "ca să-l supărăm pe coleg",
+    "ca să ne plictisim"
+   ],
+   "Lauda încurajează."
+  ],
+  [
+   "De ce lăudăm și adversarul?",
+   "e corect și frumos",
+   [
+    "ca să-l facem să piardă",
+    "nu e voie"
+   ],
+   "Fair-play cu toți."
+  ],
+  [
+   "De ce dăm mâna și când pierdem?",
+   "mulțumim pentru joc",
+   [
+    "ca să ne certăm mai bine",
+    "ca să plecăm mai repede"
+   ],
+   "Respect."
+  ],
+  [
+   "De ce ascultăm ce decide profesorul?",
+   "el conduce jocul",
+   [
+    "el nu știe regulile",
+    "ca să ne certăm cu el"
+   ],
+   "Profesorul decide."
+  ],
+  [
+   "Ana a căzut. Mihai o ajută să se ridice. Ce a arătat Mihai?",
+   "fair-play",
+   [
+    "un fault",
+    "o greșeală"
+   ],
+   "Ajutorul e fair-play."
+  ],
+  [
+   "Radu râde de un coleg care a ratat. Ce trebuia să facă?",
+   "să-l încurajeze",
+   [
+    "să râdă mai tare",
+    "să-l certe"
+   ],
+   "Încurajăm."
+  ],
+  [
+   "Ioana spune „Bravo!” adversarului care a marcat. Ce a arătat?",
+   "fair-play",
+   [
+    "supărare",
+    "un gest urât"
+   ],
+   "Lăudăm ce e frumos."
+  ],
+  [
+   "Vlad pleacă fără să dea mâna, pentru că a pierdut. Ce trebuia să facă?",
+   "să dea mâna cu toți",
+   [
+    "să plece și mai repede",
+    "să se certe"
+   ],
+   "Dăm mâna oricum."
+  ],
+  [
+   "Sara se ceartă cu profesorul pentru un gol. Ce trebuia să facă?",
+   "să accepte decizia",
+   [
+    "să plece de pe teren",
+    "să strige mai tare"
+   ],
+   "Respectăm decizia."
+  ],
+  [
+   "Dan l-a lovit pe un coleg din greșeală. Ce face?",
+   "își cere scuze",
+   [
+    "fuge repede",
+    "râde de el"
+   ],
+   "Scuze."
+  ],
+  [
+   "Colegul îți cere scuze după ce te-a împins din greșeală. Ce faci?",
+   "accept scuzele",
+   [
+    "îl împing și eu",
+    "mă supăr toată ziua"
+   ],
+   "Iertăm."
+  ],
+  [
+   "Ce înseamnă să încurajezi un adversar?",
+   "să-i spui o vorbă bună",
+   [
+    "să-l împingi când nu se uită",
+    "să râzi de el cu toții"
+   ],
+   "Vorba bună."
+  ],
+  [
+   "Ce faci dacă un coleg din echipa ta e trist?",
+   "îl încurajez",
+   [
+    "îl ignor complet",
+    "râd de el"
+   ],
+   "Încurajăm."
+  ],
+  [
+   "Ce faci dacă un coleg nu știe un exercițiu?",
+   "îl ajut",
+   [
+    "râd de el",
+    "îl las singur"
+   ],
+   "Ajutăm."
+  ],
+  [
+   "Ce faci dacă un coleg te ajută să înveți ceva?",
+   "îi mulțumesc",
+   [
+    "mă supăr pe el, fără motiv",
+    "îl ignor și plec"
+   ],
+   "Mulțumim."
+  ],
+  [
+   "Ce faci dacă echipa adversă a câștigat?",
+   "o felicit",
+   [
+    "spun că a trișat",
+    "mă cert cu ea"
+   ],
+   "Felicităm."
+  ],
+  [
+   "Ce faci dacă echipa ta a câștigat?",
+   "dau mâna cu adversarii",
+   [
+    "râd de ei",
+    "strig că sunt slabi"
+   ],
+   "Respect."
+  ],
+  [
+   "Ce faci dacă un coleg a făcut o pasă frumoasă?",
+   "îl laud",
+   [
+    "îl ignor",
+    "îi spun că a avut noroc"
+   ],
+   "Lăudăm."
+  ],
+  [
+   "Ce faci dacă un coleg a ajutat un adversar căzut?",
+   "îl laud",
+   [
+    "râd de el",
+    "îl cert"
+   ],
+   "Lăudăm fapta frumoasă."
+  ],
+  [
+   "Ce faci dacă nu ești de acord cu decizia profesorului?",
+   "accept decizia",
+   [
+    "mă cert cu el în fața tuturor",
+    "plec supărat de pe teren"
+   ],
+   "Acceptăm."
+  ],
+  [
+   "Ce faci dacă cineva te-a încurajat?",
+   "îi mulțumesc",
+   [
+    "mă supăr pe el, fără motiv",
+    "îl ignor și mă întorc"
+   ],
+   "Mulțumim."
+  ],
+  [
+   "Ce faci dacă tu ai greșit și echipa a primit gol?",
+   "încerc mai bine",
+   [
+    "dau vina pe alții",
+    "plec"
+   ],
+   "Încercăm."
+  ],
+  [
+   "Ce faci dacă un coleg dă vina pe tine?",
+   "îi spun frumos ce s-a întâmplat",
+   [
+    "îl lovesc ca să tacă",
+    "țip la el în fața tuturor"
+   ],
+   "Vorbim frumos."
+  ],
+  [
+   "Ce face un coleg bun când câștigă?",
+   "se bucură frumos",
+   [
+    "râde de cei care au pierdut",
+    "se laudă mereu, la toată lumea"
+   ],
+   "Bucurie frumoasă."
+  ],
+  [
+   "Ce face un coleg bun când pierde?",
+   "felicită câștigătorii",
+   [
+    "se supără pe toți",
+    "plânge și pleacă"
+   ],
+   "Felicită."
+  ],
+  [
+   "Ce înseamnă „sprijin” pentru un coleg?",
+   "ajutor",
+   [
+    "ceartă",
+    "supărare"
+   ],
+   "Sprijin înseamnă ajutor."
+  ],
+  [
+   "Ce faci dacă un coleg mai mic nu ajunge la minge?",
+   "îl las să încerce",
+   [
+    "îi iau mingea",
+    "râd de el"
+   ],
+   "Răbdare."
+  ],
+  [
+   "Ce faci dacă un coleg nou nu are prieteni în echipă?",
+   "îl chem să joace cu noi",
+   [
+    "îl ignor toată ora",
+    "râd de el cu prietenii"
+   ],
+   "Îl primim."
+  ],
+  [
+   "Ce faci dacă cineva împinge în joc?",
+   "îi spun că nu e corect",
+   [
+    "împing și eu, mai tare",
+    "râd și mă uit"
+   ],
+   "Vorbim frumos."
+  ],
+  [
+   "Ce face un căpitan cu fair-play?",
+   "dă exemplu bun",
+   [
+    "ceartă pe toți",
+    "trișează"
+   ],
+   "Exemplul bun."
+  ],
+  [
+   "Ce faci dacă ai câștigat mingea printr-un fault?",
+   "recunosc și o dau înapoi",
+   [
+    "marchez repede, până nu vede nimeni",
+    "ascund și tac"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Ce faci dacă mingea te-a atins la mână și nimeni n-a văzut?",
+   "spun cinstit",
+   [
+    "tac și marchez",
+    "râd"
+   ],
+   "Cinstea."
+  ],
+  [
+   "Ce înseamnă să fii cinstit în joc?",
+   "să spui adevărul",
+   [
+    "să ascunzi greșelile",
+    "să trișezi"
+   ],
+   "Adevărul."
+  ],
+  [
+   "De ce e important să fim cinstiți?",
+   "jocul e corect pentru toți",
+   [
+    "ca să trișăm mai bine",
+    "nu e important"
+   ],
+   "Corectitudinea."
+  ],
+  [
+   "Ce faci dacă un coleg te laudă?",
+   "îi mulțumesc",
+   [
+    "mă laud mai tare",
+    "râd"
+   ],
+   "Mulțumim."
+  ],
+  [
+   "Ce face un coechipier bun când tu ai marcat?",
+   "se bucură cu tine",
+   [
+    "se supără că n-a marcat el",
+    "pleacă supărat de pe teren"
+   ],
+   "Bucurie împreună."
+  ],
+  [
+   "Ce faci dacă un coleg nu primește mingea deloc?",
+   "îi dau și lui pasă",
+   [
+    "îl ignor mereu",
+    "râd"
+   ],
+   "Toți joacă."
+  ],
+  [
+   "Ce faci dacă cineva te supără în joc?",
+   "îi spun frumos și anunț",
+   [
+    "îl lovesc înapoi, mai tare",
+    "țip la el cât pot de tare"
+   ],
+   "Vorbim, anunțăm."
+  ],
+  [
+   "Ce înseamnă să respecți adversarul?",
+   "să joci corect cu el",
+   [
+    "să-l împingi când nu vede",
+    "să râzi de el când greșește"
+   ],
+   "Respect."
+  ],
+  [
+   "Ce face un mic fotbalist la începutul jocului?",
+   "salută adversarii",
+   [
+    "îi ignoră și se întoarce",
+    "îi ceartă înainte de joc"
+   ],
+   "Salutăm."
+  ],
+  [
+   "Ce aduce un joc fair-play tuturor?",
+   "bucurie",
+   [
+    "supărare",
+    "certuri"
+   ],
+   "Bucurie."
+  ],
+  [
+   "Ce faci dacă o echipă are mai puțini copii?",
+   "ne împărțim corect",
+   [
+    "profităm de ei",
+    "râdem"
+   ],
+   "Corectitudine."
+  ],
+  [
+   "Ce faci dacă un coleg a obosit?",
+   "îl încurajez",
+   [
+    "îl cert că e prea lent",
+    "râd de el cu colegii"
+   ],
+   "Grijă."
+  ],
+  [
+   "Ce faci cu un coleg care a ajutat echipa?",
+   "îl laud",
+   [
+    "îl ignor",
+    "îl cert"
+   ],
+   "Lăudăm."
+  ],
+  [
+   "Ce înseamnă „comportament lăudabil”?",
+   "o faptă bună",
+   [
+    "o faptă urâtă, de ceartă",
+    "o greșeală mare în joc"
+   ],
+   "Faptă bună."
+  ],
+  [
+   "Ce faci dacă vezi un coleg trist după joc?",
+   "îl încurajez",
+   [
+    "râd de el",
+    "îl las singur"
+   ],
+   "Încurajăm."
+  ],
+  [
+   "Cine dă mâna la sfârșitul jocului?",
+   "toți jucătorii",
+   [
+    "doar cei care au câștigat",
+    "doar căpitanii, singuri"
+   ],
+   "Toți dăm mâna."
+  ],
+  [
+   "Ce faci dacă vezi un coleg care încurajează pe toți?",
+   "îl laud",
+   [
+    "îl cert că face zgomot",
+    "râd de el cu alții"
+   ],
+   "Lăudăm comportamentul frumos."
+  ]
+ ],
+ "greu": [
+  [
+   "Pune în ordine: dăm mâna, jucăm frumos, ne salutăm. Ce e prima dată?",
+   "ne salutăm",
+   [
+    "dăm mâna",
+    "jucăm frumos"
+   ],
+   "Salut, joc, mâna."
+  ],
+  [
+   "Pune în ordine: dăm mâna, jucăm frumos, ne salutăm. Ce e ultima dată?",
+   "dăm mâna",
+   [
+    "ne salutăm",
+    "jucăm frumos"
+   ],
+   "La final dăm mâna."
+  ],
+  [
+   "Pune în ordine: îl ajut să se ridice, colegul cade, el îmi mulțumește. Ce e la mijloc?",
+   "îl ajut să se ridice",
+   [
+    "colegul cade",
+    "el îmi mulțumește"
+   ],
+   "Cade, ajut, mulțumește."
+  ],
+  [
+   "Care e intrusul: ajutor, încurajare, laudă, ceartă?",
+   "cearta",
+   [
+    "ajutorul",
+    "lauda"
+   ],
+   "Cearta nu e fair-play."
+  ],
+  [
+   "Care e intrusul: „Bravo!”, „Hai, poți!”, „Ești slab!”?",
+   "„Ești slab!”",
+   [
+    "„Bravo!”",
+    "„Hai, poți!”"
+   ],
+   "Vorba urâtă."
+  ],
+  [
+   "Care e intrusul: dau mâna, felicit, râd de cei care pierd?",
+   "râd de cei care pierd",
+   [
+    "dau mâna cu toți",
+    "îi felicit pe câștigători"
+   ],
+   "Nu râdem de alții."
+  ],
+  [
+   "Ce lipsește: ajut, încurajez, ...?",
+   "laud ce e frumos",
+   [
+    "îi cert pe colegi",
+    "împing adversarii"
+   ],
+   "Lăudăm."
+  ],
+  [
+   "Ce e greșit?",
+   "să râd de cine greșește",
+   [
+    "să-i încurajez pe toți",
+    "să dau mâna la final"
+   ],
+   "Nu râdem."
+  ],
+  [
+   "Ce e greșit?",
+   "să mă cert cu profesorul",
+   [
+    "să ascult decizia lui",
+    "să ajut un coleg căzut"
+   ],
+   "Respectăm decizia."
+  ],
+  [
+   "Ce e corect?",
+   "să laud și adversarul",
+   [
+    "să-l împing când nu vede",
+    "să-l ignor toată ora"
+   ],
+   "Fair-play cu toți."
+  ],
+  [
+   "Ce e corect?",
+   "să dau mâna și când pierd",
+   [
+    "să plec supărat, fără salut",
+    "să mă cert cu toți"
+   ],
+   "Dăm mâna."
+  ],
+  [
+   "Andrei câștigă și râde de echipa care a pierdut. E fair-play?",
+   "nu",
+   [
+    "da"
+   ],
+   "Ne bucurăm fără să râdem de alții."
+  ],
+  [
+   "Maria pierde și felicită echipa care a câștigat. E fair-play?",
+   "da",
+   [
+    "nu"
+   ],
+   "Felicitarea e fair-play."
+  ],
+  [
+   "Radu ajută un adversar căzut, chiar dacă pierdea mingea. E fair-play?",
+   "da",
+   [
+    "nu"
+   ],
+   "Colegul e mai important."
+  ],
+  [
+   "Ioana spune că n-a atins mingea cu mâna, deși a atins-o. E corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "Spunem adevărul."
+  ],
+  [
+   "De ce e fair-play mai important decât câștigul?",
+   "ne respectăm",
+   [
+    "nu e deloc mai important",
+    "ca să pierdem mai des"
+   ],
+   "Respectul."
+  ],
+  [
+   "Ce s-ar întâmpla dacă nimeni n-ar respecta regulile?",
+   "jocul n-ar mai fi frumos",
+   [
+    "ar fi mult mai bine așa",
+    "nimic nu s-ar schimba"
+   ],
+   "Regulile fac jocul frumos."
+  ],
+  [
+   "Ce s-ar întâmpla dacă toți ne-am certa?",
+   "n-am mai juca",
+   [
+    "am juca mai bine",
+    "nimic"
+   ],
+   "Certurile strică jocul."
+  ],
+  [
+   "Ce leagă fair-play-ul de siguranță?",
+   "jucăm corect, nu ne lovim",
+   [
+    "nu au nicio legătură",
+    "fair-play-ul e periculos"
+   ],
+   "Corect înseamnă și sigur."
+  ],
+  [
+   "Ce leagă fair-play-ul de prietenie?",
+   "ne face prieteni",
+   [
+    "ne face dușmani pe toți",
+    "nu au nicio legătură"
+   ],
+   "Prietenia."
+  ],
+  [
+   "Ce faci dacă un coechipier vrea să râdă de un adversar?",
+   "îi spun că nu e frumos",
+   [
+    "râd și eu cu el, tare",
+    "îl încurajez să râdă"
+   ],
+   "Oprim gestul urât."
+  ],
+  [
+   "Ce faci dacă un coechipier vrea să împingă?",
+   "îi spun „Fără împins!”",
+   [
+    "îl ajut să împingă",
+    "împing și eu alături de el"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Ce faci dacă ai marcat un gol, dar știi că a fost cu mâna?",
+   "spun cinstit",
+   [
+    "mă bucur oricum",
+    "ascund"
+   ],
+   "Cinstea."
+  ],
+  [
+   "Ce faci dacă profesorul a greșit în favoarea ta?",
+   "spun adevărul",
+   [
+    "tac și profit",
+    "râd"
+   ],
+   "Cinstea."
+  ],
+  [
+   "Ce înseamnă „acordarea ajutorului”?",
+   "dăm ajutor cuiva",
+   [
+    "cerem bani pentru ceva",
+    "plecăm de lângă cineva"
+   ],
+   "Dăm ajutor."
+  ],
+  [
+   "Ce înseamnă „primirea ajutorului”?",
+   "primim ajutor și mulțumim",
+   [
+    "refuzăm urât orice ajutor",
+    "ne supărăm pe cine ne ajută"
+   ],
+   "Primim și mulțumim."
+  ],
+  [
+   "Ce faci dacă refuzi ajutorul cuiva?",
+   "refuz politicos",
+   [
+    "îl împing ca să plece",
+    "țip la el să mă lase"
+   ],
+   "Refuzăm politicos."
+  ],
+  [
+   "Ce face o echipă cu fair-play după un gol primit?",
+   "încurajează portarul",
+   [
+    "ceartă portarul în fața tuturor",
+    "pleacă supărată de pe teren"
+   ],
+   "Încurajăm."
+  ],
+  [
+   "Ce face portarul cu fair-play după un gol primit?",
+   "joacă mai departe",
+   [
+    "se ceartă cu toată echipa",
+    "plânge și pleacă din poartă"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Ce faci dacă un coleg te-a lovit și nu și-a cerut scuze?",
+   "îi spun și anunț profesorul",
+   [
+    "îl lovesc ca să știe",
+    "mă răzbun în joc"
+   ],
+   "Anunțăm."
+  ],
+  [
+   "De ce nu ne răzbunăm?",
+   "răzbunarea face rău",
+   [
+    "e frumos",
+    "ca să câștigăm"
+   ],
+   "Fără răzbunare."
+  ],
+  [
+   "Ce face un copil care primește o laudă?",
+   "mulțumește",
+   [
+    "se laudă mai tare",
+    "râde de alții"
+   ],
+   "Mulțumim."
+  ],
+  [
+   "Ce faci dacă un coleg a fost lăudat și tu nu?",
+   "mă bucur pentru el",
+   [
+    "mă supăr pe el",
+    "îl cert"
+   ],
+   "Ne bucurăm."
+  ],
+  [
+   "Ce face un sportiv adevărat?",
+   "respectă regulile",
+   [
+    "trișează când nu vede nimeni",
+    "se ceartă cu toți"
+   ],
+   "Respectul."
+  ],
+  [
+   "Ce faci dacă un adversar îți întinde mâna după joc?",
+   "îi strâng mâna",
+   [
+    "mă întorc cu spatele",
+    "râd și plec"
+   ],
+   "Strângem mâna."
+  ],
+  [
+   "Ce faci dacă un adversar te-a ajutat să te ridici?",
+   "îi mulțumesc",
+   [
+    "îl împing înapoi",
+    "îl ignor și plec"
+   ],
+   "Mulțumim."
+  ],
+  [
+   "Ce faci dacă echipa ta pierde de multe ori?",
+   "încercăm împreună",
+   [
+    "renunțăm și nu mai jucăm",
+    "ne certăm unii cu alții"
+   ],
+   "Împreună."
+  ],
+  [
+   "Ce faci dacă ești cel mai bun din echipă?",
+   "îi ajut pe ceilalți",
+   [
+    "râd de ceilalți",
+    "joc singur"
+   ],
+   "Ajutăm."
+  ],
+  [
+   "Ce faci dacă ești mai puțin bun?",
+   "exersez și mă bucur",
+   [
+    "mă rușinez și plec",
+    "plec de la oră supărat"
+   ],
+   "Exersăm."
+  ],
+  [
+   "Ce faci dacă un coleg zice „Bravo!” unui adversar?",
+   "îl laud și eu",
+   [
+    "mă supăr pe el",
+    "râd de el, tare"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Cum arată o bucurie frumoasă după gol?",
+   "fără să jignim",
+   [
+    "râdem de portarul trist",
+    "strigăm urât spre adversari"
+   ],
+   "Bucurie frumoasă."
+  ],
+  [
+   "Ce faci dacă adversarul a greșit și echipa ta a marcat?",
+   "nu râd de el",
+   [
+    "râd de el în fața tuturor",
+    "îl cert că a greșit"
+   ],
+   "Fără să râdem."
+  ],
+  [
+   "Ce faci dacă un coleg a uitat regulile?",
+   "îi amintesc frumos",
+   [
+    "râd de el, tare",
+    "îl cert în fața tuturor"
+   ],
+   "Amintim frumos."
+  ],
+  [
+   "Ce cuvânt e potrivit când greșești?",
+   "„Scuze!”",
+   [
+    "„Nu-mi pasă!”",
+    "„Tu ești de vină!”"
+   ],
+   "Ne cerem scuze."
+  ],
+  [
+   "Ce cuvânt e potrivit când primești ajutor?",
+   "„Mulțumesc!”",
+   [
+    "„Pleacă!”",
+    "„Nu-mi trebuie!”"
+   ],
+   "Mulțumim."
+  ],
+  [
+   "Ce cuvânt e potrivit când un coleg reușește?",
+   "„Bravo!”",
+   [
+    "„Ai avut noroc!”",
+    "„Nu se pune!”"
+   ],
+   "Lăudăm."
+  ],
+  [
+   "Ce cuvânt e potrivit când un coleg ratează?",
+   "„Hai, poți!”",
+   [
+    "„Ești slab!”",
+    "„Pleacă!”"
+   ],
+   "Încurajăm."
+  ],
+  [
+   "Ce face un mic fotbalist care vede un gest frumos?",
+   "îl laudă",
+   [
+    "îl ignoră",
+    "râde"
+   ],
+   "Lăudăm."
+  ],
+  [
+   "De ce e bine să ne încurajăm unii pe alții?",
+   "ne simțim mai puternici",
+   [
+    "ne simțim mai triști",
+    "nu e bine"
+   ],
+   "Încurajarea dă putere."
+  ],
+  [
+   "Ce faci dacă după joc colegul e supărat că a pierdut?",
+   "îi spun că a jucat frumos",
+   [
+    "râd de el cu toții",
+    "îl las singur, trist"
+   ],
+   "Încurajăm."
+  ],
+  [
+   "Ce face un copil cu fair-play când vede un coleg singur?",
+   "îl cheamă în joc",
+   [
+    "îl ignoră toată ora",
+    "râde de el cu alții"
+   ],
+   "Îl chemăm."
+  ],
+  [
+   "Ce rămâne după un joc cu fair-play?",
+   "prietenia",
+   [
+    "supărarea",
+    "cearta"
+   ],
+   "Prietenia."
+  ],
+  [
+   "Ce faci dacă adversarul tău s-a lovit și jocul s-a oprit?",
+   "aștept liniștit",
+   [
+    "marchez repede în poartă",
+    "râd de el cu echipa"
+   ],
+   "Siguranța colegului e prima."
+  ]
+ ]
+}

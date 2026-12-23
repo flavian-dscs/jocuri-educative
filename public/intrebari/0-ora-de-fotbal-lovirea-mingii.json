@@ -1,0 +1,1425 @@
+{
+ "id": "0-ora-de-fotbal-lovirea-mingii",
+ "titlu": "Lovirea mingii cu piciorul",
+ "clasa": 0,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Cu ce lovim mingea la fotbal?",
+   "cu piciorul",
+   [
+    "cu mâna deschisă",
+    "cu cotul, lateral"
+   ],
+   "La fotbal lovim mingea cu piciorul.",
+   "🦶"
+  ],
+  [
+   "Cine poate prinde mingea cu mâinile?",
+   "portarul",
+   [
+    "oricine de pe teren",
+    "cel mai înalt copil"
+   ],
+   "Doar portarul prinde mingea cu mâinile.",
+   "🧤"
+  ],
+  [
+   "Unde ne uităm când lovim mingea?",
+   "la minge",
+   [
+    "la nori, pe cer",
+    "la pantofii colegului"
+   ],
+   "Ochii stau pe minge.",
+   "👀"
+  ],
+  [
+   "Unde punem piciorul de sprijin?",
+   "lângă minge",
+   [
+    "pe minge, deasupra",
+    "departe, în spate"
+   ],
+   "Piciorul de sprijin stă lângă minge."
+  ],
+  [
+   "Ce face piciorul de sprijin?",
+   "ne ține în echilibru",
+   [
+    "lovește mingea tare",
+    "stă ridicat în aer"
+   ],
+   "Ne ține în echilibru."
+  ],
+  [
+   "De unde vine piciorul care lovește?",
+   "din spate",
+   [
+    "din față, de sus",
+    "din lateral, de departe"
+   ],
+   "Vine din spate, ca un pendul."
+  ],
+  [
+   "Unde lovim mingea ca să meargă pe jos?",
+   "la mijloc",
+   [
+    "deasupra ei, apăsat",
+    "dedesubt, foarte jos"
+   ],
+   "Lovită la mijloc, mingea merge pe jos.",
+   "⚽"
+  ],
+  [
+   "Ce e pasa?",
+   "mingea trimisă unui coleg",
+   [
+    "mingea ținută în mână",
+    "mingea pusă în rucsac"
+   ],
+   "Pasa e mingea dată unui coleg."
+  ],
+  [
+   "Cum trimitem mingea la pasă?",
+   "pe jos",
+   [
+    "pe sus, peste gard",
+    "în spate, fără să privim"
+   ],
+   "La pasă, mingea merge pe jos."
+  ],
+  [
+   "Cât de tare lovim la pasă?",
+   "nu prea tare",
+   [
+    "cât putem de tare",
+    "deloc, o lăsăm acolo"
+   ],
+   "Colegul trebuie s-o poată opri."
+  ],
+  [
+   "Ne uităm la coleg înainte de pasă?",
+   "da",
+   [
+    "nu"
+   ],
+   "El trebuie să ne vadă."
+  ],
+  [
+   "Cu ce picioare exersăm?",
+   "cu amândouă",
+   [
+    "doar cu dreptul",
+    "doar cu stângul"
+   ],
+   "Exersăm cu ambele picioare."
+  ],
+  [
+   "Când lovim mingea?",
+   "când spune profesorul",
+   [
+    "oricând vrem noi",
+    "când colegul nu se uită"
+   ],
+   "Lovim la semnul profesorului."
+  ],
+  [
+   "Lovim mingea spre cineva care nu privește?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu lovim spre cine nu ne vede."
+  ],
+  [
+   "Ce lovim la fotbal?",
+   "doar mingea",
+   [
+    "picioarele colegilor",
+    "jaloanele, cu putere"
+   ],
+   "Lovim doar mingea."
+  ],
+  [
+   "Pe cine anunțăm dacă ne-am lovit?",
+   "pe profesor",
+   [
+    "pe minge",
+    "pe jalon"
+   ],
+   "Profesorul ne ajută."
+  ],
+  [
+   "Ce ne ajută să stăm drept când lovim?",
+   "brațele",
+   [
+    "urechile",
+    "părul"
+   ],
+   "Brațele ne țin în echilibru."
+  ],
+  [
+   "Ce facem dacă am lovit pe lângă minge?",
+   "încercăm din nou",
+   [
+    "plecăm supărați",
+    "aruncăm mingea"
+   ],
+   "Fiecare încercare ne învață."
+  ],
+  [
+   "Piciorul care lovește se mișcă ca un...",
+   "pendul",
+   [
+    "melc",
+    "copac"
+   ],
+   "Ca un pendul, din spate în față."
+  ],
+  [
+   "Vârful piciorului de sprijin arată...",
+   "unde vrem să meargă mingea",
+   [
+    "spre cer, în sus",
+    "spre spate, înapoi"
+   ],
+   "Arată direcția."
+  ],
+  [
+   "Lovim mingea cu mâna?",
+   "nu",
+   [
+    "da"
+   ],
+   "La fotbal lovim cu piciorul."
+  ],
+  [
+   "Cine primește pasa?",
+   "un coleg",
+   [
+    "un adversar",
+    "profesorul de muzică"
+   ],
+   "Pasa merge la un coleg de echipă."
+  ],
+  [
+   "Ce face colegul care primește pasa?",
+   "oprește mingea",
+   [
+    "fuge de minge",
+    "se ascunde"
+   ],
+   "Colegul oprește mingea."
+  ],
+  [
+   "De ce nu lovim prea tare la pasă?",
+   "ca s-o poată opri colegul",
+   [
+    "ca să se supere colegul",
+    "ca să zboare peste gard"
+   ],
+   "O pasă bună se oprește ușor."
+  ],
+  [
+   "Ce e mai bine: să privim mingea sau cerul?",
+   "mingea",
+   [
+    "cerul",
+    "pe vecinul din tribună"
+   ],
+   "Privim mingea."
+  ],
+  [
+   "Câte picioare folosim la fotbal?",
+   "amândouă",
+   [
+    "niciunul",
+    "doar unul, mereu același"
+   ],
+   "Exersăm cu ambele."
+  ],
+  [
+   "Mingea lovită la mijloc merge...",
+   "pe jos",
+   [
+    "spre nori",
+    "înapoi, la noi"
+   ],
+   "La mijloc: pe jos."
+  ],
+  [
+   "Ce facem înainte să lovim mingea?",
+   "o privim",
+   [
+    "închidem ochii",
+    "ne întoarcem cu spatele"
+   ],
+   "Ne uităm la minge."
+  ],
+  [
+   "Ce parte a corpului lovește mingea?",
+   "piciorul",
+   [
+    "capul, mereu",
+    "mâna dreaptă"
+   ],
+   "Piciorul lovește mingea."
+  ],
+  [
+   "Ce nu lovim niciodată?",
+   "un coleg",
+   [
+    "mingea",
+    "o minge de antrenament"
+   ],
+   "Lovim doar mingea."
+  ],
+  [
+   "Ce simțim dacă lovim mingea bine?",
+   "bucurie",
+   [
+    "tristețe mare",
+    "durere de cap"
+   ],
+   "Ne bucurăm când reușim."
+  ],
+  [
+   "Ce face mingea după ce o lovim bine?",
+   "merge unde vrem",
+   [
+    "stă pe loc",
+    "dispare"
+   ],
+   "Mingea merge spre ținta noastră."
+  ],
+  [
+   "Ce facem când greșim o lovitură?",
+   "încercăm iar",
+   [
+    "ne supărăm tare",
+    "nu mai jucăm"
+   ],
+   "Exersăm din nou."
+  ],
+  [
+   "Ce strigă colegul ca să primească pasa?",
+   "„Pasă!”",
+   [
+    "„Pleacă!”",
+    "„Nu vreau!”"
+   ],
+   "„Pasă!” înseamnă că vrea mingea."
+  ],
+  [
+   "Ce e mingea de fotbal?",
+   "rotundă",
+   [
+    "pătrată",
+    "ascuțită"
+   ],
+   "Mingea e rotundă.",
+   "⚽"
+  ],
+  [
+   "Unde stă piciorul care nu lovește?",
+   "lângă minge",
+   [
+    "pe capul colegului",
+    "în aer, sus"
+   ],
+   "Piciorul de sprijin e lângă minge."
+  ],
+  [
+   "Lovim mingea cu ochii închiși?",
+   "nu",
+   [
+    "da"
+   ],
+   "Privim mingea."
+  ],
+  [
+   "Unde stăm când exersăm pasa în doi?",
+   "față în față cu colegul",
+   [
+    "spate în spate",
+    "unul peste altul"
+   ],
+   "Față în față."
+  ],
+  [
+   "Ce face un mic fotbalist la pasă?",
+   "trimite mingea spre coleg",
+   [
+    "ține mingea în mână",
+    "ascunde mingea"
+   ],
+   "Pasa merge la coleg."
+  ],
+  [
+   "Ce facem cu mingea după exercițiu?",
+   "o ducem la loc",
+   [
+    "o lovim departe",
+    "o lăsăm pe teren"
+   ],
+   "Mingile se strâng la final."
+  ],
+  [
+   "Ce trebuie să fie liber când lovim mingea?",
+   "locul din fața noastră",
+   [
+    "buzunarul",
+    "ghiozdanul"
+   ],
+   "Nu lovim când e cineva în drum."
+  ],
+  [
+   "Lovim mingea când un coleg e chiar în fața noastră?",
+   "nu",
+   [
+    "da"
+   ],
+   "Așteptăm să fie loc liber."
+  ],
+  [
+   "Ce înseamnă piciorul de sprijin?",
+   "piciorul pe care stăm",
+   [
+    "piciorul care lovește",
+    "piciorul colegului"
+   ],
+   "Stăm pe piciorul de sprijin."
+  ],
+  [
+   "Ce înseamnă piciorul care lovește?",
+   "piciorul care atinge mingea",
+   [
+    "piciorul pe care stăm",
+    "piciorul din spatele colegului"
+   ],
+   "El lovește mingea."
+  ],
+  [
+   "Cine ne arată cum lovim mingea?",
+   "profesorul",
+   [
+    "mingea",
+    "poarta"
+   ],
+   "Profesorul ne arată."
+  ],
+  [
+   "Ce facem dacă mingea a fugit departe?",
+   "mergem după ea, atenți",
+   [
+    "alergăm fără să privim",
+    "o lăsăm acolo"
+   ],
+   "Mergem după minge cu grijă."
+  ],
+  [
+   "Ce e mai bine pentru început: lovitură ușoară sau foarte tare?",
+   "ușoară",
+   [
+    "foarte tare",
+    "cât mai tare, spre cer"
+   ],
+   "Începem cu lovituri ușoare."
+  ],
+  [
+   "Cine trebuie să ne vadă înainte de pasă?",
+   "colegul",
+   [
+    "adversarul",
+    "arbitrul din tribună"
+   ],
+   "Colegul trebuie să ne vadă."
+  ],
+  [
+   "Ce strigăm când dăm pasa?",
+   "numele colegului",
+   [
+    "nimic, niciodată",
+    "„Pleacă de aici!”"
+   ],
+   "Strigăm numele colegului."
+  ],
+  [
+   "Lovim mingea pe teren sau în clasă?",
+   "pe teren",
+   [
+    "în clasă",
+    "la bancă, printre colegi"
+   ],
+   "Pe teren, unde spune profesorul."
+  ],
+  [
+   "Ce facem cu mâinile când lovim mingea?",
+   "le folosim pentru echilibru",
+   [
+    "ținem mingea cu ele",
+    "le punem în buzunare"
+   ],
+   "Brațele ne echilibrează."
+  ],
+  [
+   "Ce e frumos la o pasă bună?",
+   "ajunge ușor la coleg",
+   [
+    "lovește colegul",
+    "zboară peste gard"
+   ],
+   "Pasa bună ajunge la coleg."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce privim mingea când o lovim?",
+   "ca s-o lovim exact",
+   [
+    "ca să nu vedem colegii deloc",
+    "ca să ne doară ochii"
+   ],
+   "Privirea pe minge ne ajută să lovim bine."
+  ],
+  [
+   "De ce punem piciorul de sprijin lângă minge?",
+   "ca să stăm în echilibru",
+   [
+    "ca să lovim mingea cu el",
+    "ca să ascundem mingea"
+   ],
+   "Echilibrul ne ajută."
+  ],
+  [
+   "De ce arată vârful piciorului de sprijin spre țintă?",
+   "ca mingea să meargă acolo",
+   [
+    "ca să ne doară glezna la lovitură",
+    "ca să cădem înainte, peste minge"
+   ],
+   "Direcția vine de la piciorul de sprijin."
+  ],
+  [
+   "De ce lovim mingea la mijloc?",
+   "ca să meargă pe jos",
+   [
+    "ca să zboare spre nori",
+    "ca să se oprească pe loc"
+   ],
+   "La mijloc, pe jos."
+  ],
+  [
+   "De ce exersăm cu ambele picioare?",
+   "ca să putem lovi cu oricare",
+   [
+    "ca să obosim mult mai repede",
+    "ca să ne încurcăm picioarele"
+   ],
+   "În joc mingea vine pe ambele părți."
+  ],
+  [
+   "De ce nu lovim spre cineva care nu privește?",
+   "ca să nu-l lovim",
+   [
+    "ca să marcăm gol",
+    "ca să se bucure"
+   ],
+   "Siguranța e prima."
+  ],
+  [
+   "Ce facem dacă cineva trece prin fața noastră?",
+   "așteptăm să treacă",
+   [
+    "lovim oricum, tare",
+    "strigăm urât la el"
+   ],
+   "Lovim doar când e loc liber."
+  ],
+  [
+   "Ce faci dacă ai lovit un coleg din greșeală?",
+   "îmi cer scuze și anunț profesorul",
+   [
+    "râd și fug în altă parte, departe",
+    "mă fac că nu știu nimic, ca și cum"
+   ],
+   "Scuze și profesorul."
+  ],
+  [
+   "Ce face piciorul care lovește?",
+   "vine din spate și lovește mingea",
+   [
+    "stă nemișcat pe loc, lângă minge",
+    "ține echilibrul, fără să se miște"
+   ],
+   "Piciorul care lovește vine din spate."
+  ],
+  [
+   "Ce face un pendul?",
+   "merge din spate în față",
+   [
+    "stă nemișcat tot timpul",
+    "sare în sus și cade jos"
+   ],
+   "Ca un pendul, piciorul se balansează."
+  ],
+  [
+   "Andrei lovește mingea și ea zboară sus. Unde a lovit-o?",
+   "dedesubt",
+   [
+    "la mijloc, exact",
+    "deasupra, apăsat"
+   ],
+   "Dedesubt, mingea zboară."
+  ],
+  [
+   "Maria se uită la cer când lovește. Ce poate păți?",
+   "nu lovește bine mingea",
+   [
+    "lovește perfect, fără greș",
+    "marchează gol de fiecare dată"
+   ],
+   "Privim mingea."
+  ],
+  [
+   "Radu pune piciorul de sprijin departe de minge. Ce se întâmplă?",
+   "își pierde echilibrul",
+   [
+    "lovește mult mai bine",
+    "mingea merge perfect de drept"
+   ],
+   "Piciorul de sprijin lângă minge."
+  ],
+  [
+   "Ioana lovește foarte tare la pasă. Ce poate păți colegul?",
+   "nu poate opri mingea",
+   [
+    "o oprește foarte ușor",
+    "se bucură că a venit tare"
+   ],
+   "La pasă, nu prea tare."
+  ],
+  [
+   "Ce faci înainte de pasă?",
+   "mă uit la coleg",
+   [
+    "închid ochii",
+    "mă întorc cu spatele"
+   ],
+   "Colegul trebuie să ne vadă."
+  ],
+  [
+   "Ce face colegul înainte să primească pasa?",
+   "se uită la noi",
+   [
+    "pleacă în altă parte",
+    "se așază jos"
+   ],
+   "Se uită la minge și la noi."
+  ],
+  [
+   "Unde e bine să fie colegul când îi dai pasa?",
+   "liber, fără adversar lângă el",
+   [
+    "lângă trei adversari, înconjurat",
+    "ascuns după poartă"
+   ],
+   "Pasa merge la colegul liber."
+  ],
+  [
+   "Ce e o pasă reușită?",
+   "mingea ajunge la coleg",
+   [
+    "mingea iese de pe teren",
+    "mingea ajunge la adversar"
+   ],
+   "Reușită: la coleg."
+  ],
+  [
+   "Ce e o pasă greșită?",
+   "mingea ajunge la adversar",
+   [
+    "mingea ajunge la coleg",
+    "colegul oprește mingea"
+   ],
+   "Greșită: la adversar."
+  ],
+  [
+   "Ce facem cu brațele când lovim?",
+   "le ținem puțin lateral",
+   [
+    "le ținem la spate, legate",
+    "le ridicăm sus de tot"
+   ],
+   "Lateral, pentru echilibru."
+  ],
+  [
+   "De ce lovim doar la semnul profesorului?",
+   "ca să fie în siguranță",
+   [
+    "ca să ne plictisim așteptând",
+    "ca să nu jucăm deloc la oră"
+   ],
+   "Siguranța e importantă."
+  ],
+  [
+   "Ce lovitură exersăm întâi?",
+   "una ușoară, la coleg",
+   [
+    "una foarte tare, la gard",
+    "una cu ochii închiși"
+   ],
+   "Întâi lovituri ușoare."
+  ],
+  [
+   "Cine poate atinge mingea cu mâinile pe teren?",
+   "portarul",
+   [
+    "atacantul",
+    "toți jucătorii"
+   ],
+   "Portarul, în suprafața lui."
+  ],
+  [
+   "Ce faci dacă mingea vine la tine cu mâna?",
+   "o las și o joc cu piciorul",
+   [
+    "o prind cu mâinile, ca portarul",
+    "o arunc departe, peste teren"
+   ],
+   "Jucătorii de câmp joacă cu piciorul."
+  ],
+  [
+   "Ce exercițiu facem în doi la pasă?",
+   "trimitem mingea unul altuia",
+   [
+    "stăm și ne uităm unul la altul",
+    "ne ascundem mingea pe rând"
+   ],
+   "Pasa în doi."
+  ],
+  [
+   "Ce faci după ce colegul ți-a dat pasa?",
+   "opresc mingea și i-o dau înapoi",
+   [
+    "o arunc departe, peste teren",
+    "plec cu ea acasă, fără să spun"
+   ],
+   "Exersăm pe rând."
+  ],
+  [
+   "Cât de departe stăm la pasa în doi?",
+   "câțiva pași",
+   [
+    "foarte, foarte departe",
+    "lipiți unul de altul"
+   ],
+   "Câțiva pași, cât spune profesorul."
+  ],
+  [
+   "Ce faci dacă nu reușești o lovitură?",
+   "încerc din nou",
+   [
+    "renunț la fotbal",
+    "mă supăr pe minge"
+   ],
+   "Exercițiul ne ajută."
+  ],
+  [
+   "De ce e bine să lovim și cu stângul?",
+   "mingea vine și pe stânga",
+   [
+    "stângul e mai frumos",
+    "dreptul obosește"
+   ],
+   "Folosim ambele picioare."
+  ],
+  [
+   "Ce poate să se întâmple dacă lovim fără să privim?",
+   "să ratăm mingea",
+   [
+    "să marcăm sigur",
+    "să zboare drept"
+   ],
+   "Privim mingea."
+  ],
+  [
+   "Ce faci dacă mingea e lângă un coleg căzut?",
+   "aștept să se ridice",
+   [
+    "lovesc oricum, mai departe",
+    "lovesc colegul, din greșeală"
+   ],
+   "Siguranța colegului e prima."
+  ],
+  [
+   "Ce înseamnă să lovim „ca un pendul”?",
+   "piciorul vine din spate, se balansează",
+   [
+    "piciorul stă țeapăn, ca un băț",
+    "sărim cu ambele picioare pe minge"
+   ],
+   "Mișcare de balans."
+  ],
+  [
+   "Ce parte a mingii lovim pentru o pasă pe jos?",
+   "mijlocul",
+   [
+    "partea de sus",
+    "partea de jos"
+   ],
+   "Mijlocul mingii."
+  ],
+  [
+   "Ce faci cu piciorul de sprijin după lovitură?",
+   "rămân în echilibru pe el",
+   [
+    "sar în sus cu el, imediat",
+    "îl ridic imediat, spre cer"
+   ],
+   "Echilibrul."
+  ],
+  [
+   "Ce cuvânt strigi ca să-ți dea colegul pasa?",
+   "„Pasă!”",
+   [
+    "„Stop!”",
+    "„Gata!”"
+   ],
+   "„Pasă!”"
+  ],
+  [
+   "Ce facem cu mingile la sfârșitul orei?",
+   "le strângem împreună",
+   [
+    "le lovim spre tribună",
+    "le lăsăm pe teren"
+   ],
+   "Strângem mingile."
+  ],
+  [
+   "Ce faci dacă colegul nu e pregătit pentru pasă?",
+   "aștept să mă privească",
+   [
+    "lovesc oricum, tare",
+    "strig urât"
+   ],
+   "Așteptăm."
+  ],
+  [
+   "Ce e greșit la lovirea mingii?",
+   "să lovesc cu ochii închiși",
+   [
+    "să privesc mingea",
+    "să pun piciorul lângă minge"
+   ],
+   "Privim mingea."
+  ],
+  [
+   "Ce e corect la lovirea mingii?",
+   "piciorul de sprijin lângă minge",
+   [
+    "piciorul de sprijin pe minge",
+    "ambele picioare în aer"
+   ],
+   "Lângă minge."
+  ],
+  [
+   "Ce ne arată că o pasă a fost bună?",
+   "colegul oprește mingea ușor",
+   [
+    "colegul fuge după ea departe",
+    "mingea iese de pe teren"
+   ],
+   "O pasă bună se oprește ușor."
+  ],
+  [
+   "Ce trebuie să vadă colegul înainte de pasă?",
+   "mingea și pe noi",
+   [
+    "cerul și norii",
+    "tribuna"
+   ],
+   "Ne vede pe noi și mingea."
+  ],
+  [
+   "Cum se numește lovitura spre coleg?",
+   "pasă",
+   [
+    "șut la poartă",
+    "aruncare de la margine"
+   ],
+   "Pasa e lovitura spre coleg."
+  ],
+  [
+   "De ce nu lovim cu toată puterea la pasă?",
+   "colegul o oprește mai ușor",
+   [
+    "mingea se sparge",
+    "profesorul se supără"
+   ],
+   "Pasa nu e prea tare."
+  ],
+  [
+   "Ce faci dacă mingea vine spre tine și nu ești gata?",
+   "o opresc cu grijă",
+   [
+    "o lovesc cu pumnul",
+    "fug de ea"
+   ],
+   "Oprim mingea cu piciorul."
+  ],
+  [
+   "Ce poziție are corpul când lovim mingea?",
+   "puțin aplecat peste minge",
+   [
+    "lăsat mult pe spate",
+    "culcat pe iarbă"
+   ],
+   "Ușor aplecat, mingea merge pe jos."
+  ],
+  [
+   "Ce facem dacă profesorul spune „stop”?",
+   "ne oprim și ținem mingea",
+   [
+    "lovim mingea mai tare",
+    "fugim cu mingea, departe"
+   ],
+   "Stop înseamnă stop."
+  ],
+  [
+   "De ce ținem minte să lovim doar mingea?",
+   "ca să nu lovim colegii",
+   [
+    "ca să lovim mai mult",
+    "ca să pierdem"
+   ],
+   "Siguranța colegilor."
+  ],
+  [
+   "Ce e mai important la început?",
+   "să lovim corect",
+   [
+    "să lovim cât mai tare",
+    "să lovim cât mai sus"
+   ],
+   "Corectitudinea vine prima."
+  ],
+  [
+   "Ce faci dacă mingea s-a oprit lângă poarta adversă?",
+   "aștept regula profesorului",
+   [
+    "o iau cu mâna și o duc",
+    "o ascund după poartă"
+   ],
+   "Profesorul ne spune ce facem."
+  ],
+  [
+   "Ce înseamnă o pasă la coleg liber?",
+   "colegul e singur, fără adversar",
+   [
+    "colegul e ascuns după poartă",
+    "colegul doarme pe bancă"
+   ],
+   "Liber: fără adversar lângă el."
+  ],
+  [
+   "Ce faci dacă ai dat o pasă greșită?",
+   "încerc să recuperez și învăț",
+   [
+    "mă supăr pe coleg și strig",
+    "plâng și nu mai joc"
+   ],
+   "Învățăm din greșeli."
+  ],
+  [
+   "Ce e mai sigur la exerciții: o minge sau zece mingi lovite deodată?",
+   "lovim pe rând",
+   [
+    "lovim toți deodată",
+    "lovim spre colegi"
+   ],
+   "Pe rând, în siguranță."
+  ]
+ ],
+ "greu": [
+  [
+   "Pune în ordine: lovesc mingea, privesc mingea, pun piciorul de sprijin lângă minge. Ce e prima dată?",
+   "privesc mingea",
+   [
+    "lovesc mingea",
+    "pun piciorul lângă minge"
+   ],
+   "Întâi privim mingea."
+  ],
+  [
+   "Pune în ordine: lovesc mingea, privesc mingea, pun piciorul de sprijin lângă minge. Ce e ultima dată?",
+   "lovesc mingea",
+   [
+    "privesc mingea",
+    "pun piciorul lângă minge"
+   ],
+   "La final lovim."
+  ],
+  [
+   "Pune în ordine: piciorul vine din spate, pun piciorul de sprijin, lovesc la mijloc. Ce e la mijloc?",
+   "piciorul vine din spate",
+   [
+    "pun piciorul de sprijin",
+    "lovesc la mijloc"
+   ],
+   "Sprijin, balans, lovitură."
+  ],
+  [
+   "Care e intrusul: privesc mingea, piciorul de sprijin lângă minge, închid ochii?",
+   "închid ochii",
+   [
+    "privesc mingea",
+    "piciorul lângă minge"
+   ],
+   "Nu închidem ochii."
+  ],
+  [
+   "Care e intrusul: pasă, șut, aruncare cu mâna?",
+   "aruncarea cu mâna",
+   [
+    "pasa, cu piciorul",
+    "șutul, cu piciorul"
+   ],
+   "Jucătorii de câmp joacă cu piciorul."
+  ],
+  [
+   "Ce lipsește: privesc mingea, pun piciorul de sprijin, ..., lovesc la mijloc?",
+   "balansul piciorului",
+   [
+    "prind mingea cu mâna",
+    "închid bine ochii"
+   ],
+   "Balansul piciorului."
+  ],
+  [
+   "Ce e greșit?",
+   "lovesc spre cine nu se uită",
+   [
+    "mă uit la coleg înainte de pasă",
+    "lovesc doar la semnul profesorului"
+   ],
+   "Nu lovim spre cine nu privește."
+  ],
+  [
+   "Ce e greșit?",
+   "lovesc foarte tare la pasă",
+   [
+    "lovesc la mijlocul mingii",
+    "privesc mingea când lovesc"
+   ],
+   "La pasă nu prea tare."
+  ],
+  [
+   "Ce e corect?",
+   "exersez cu ambele picioare",
+   [
+    "exersez doar cu un singur picior",
+    "lovesc mingea cu mâna deschisă"
+   ],
+   "Ambele picioare."
+  ],
+  [
+   "Dan lovește mingea, dar ea merge într-o parte. Ce poate schimba?",
+   "să întoarcă piciorul de sprijin spre țintă",
+   [
+    "să lovească mult mai tare mingea",
+    "să închidă ochii când lovește"
+   ],
+   "Piciorul de sprijin arată direcția."
+  ],
+  [
+   "Sara lovește mingea, iar ea zboară peste coleg. Ce poate schimba?",
+   "să lovească mingea la mijloc",
+   [
+    "să lovească și mai dedesubt",
+    "să se uite în sus, la colegul ei"
+   ],
+   "La mijloc, mingea merge pe jos."
+  ],
+  [
+   "Vlad cade după fiecare lovitură. Ce îl ajută?",
+   "piciorul de sprijin lângă minge",
+   [
+    "să închidă ochii la fiecare lovitură",
+    "să sară cu ambele picioare pe minge"
+   ],
+   "Echilibrul vine din piciorul de sprijin și brațe."
+  ],
+  [
+   "Ana dă pasa, dar colegul nu o vede. Ce a uitat?",
+   "să-l privească întâi",
+   [
+    "să lovească mult mai tare",
+    "să strige urât la coleg"
+   ],
+   "Colegul trebuie să ne vadă."
+  ],
+  [
+   "Mihai lovește doar cu dreptul. Ce îi spui?",
+   "să exerseze și cu stângul",
+   [
+    "să lovească doar cu mâna",
+    "să nu mai joace deloc fotbal"
+   ],
+   "Ambele picioare."
+  ],
+  [
+   "De ce e periculos să lovim mingea în clasă?",
+   "putem lovi pe cineva",
+   [
+    "mingea se supără și fuge",
+    "nu e deloc periculos"
+   ],
+   "Lovim pe teren."
+  ],
+  [
+   "De ce dăm pasa unui coleg liber?",
+   "ca mingea să rămână la noi",
+   [
+    "ca echipa noastră să piardă mingea",
+    "ca să se plictisească în joc"
+   ],
+   "Colegul liber primește ușor mingea."
+  ],
+  [
+   "Ce s-ar întâmpla dacă toți ar lovi mingea cu mâna?",
+   "n-ar mai fi fotbal",
+   [
+    "ar fi mult mai bine pentru toți",
+    "nimic, ar fi la fel"
+   ],
+   "La fotbal joacă piciorul."
+  ],
+  [
+   "Ce leagă lovirea mingii de pasă?",
+   "pasa e o lovire spre coleg",
+   [
+    "nu au nicio legătură între ele",
+    "pasa se dă doar cu mâna"
+   ],
+   "Pasa e o lovitură."
+  ],
+  [
+   "Ce leagă lovirea mingii de șut?",
+   "șutul e o lovire spre poartă",
+   [
+    "șutul se dă doar cu mâna, sus",
+    "nu au nicio legătură între ele"
+   ],
+   "Șutul e tot o lovitură."
+  ],
+  [
+   "De ce e bine să începem cu lovituri ușoare?",
+   "învățăm mișcarea corect",
+   [
+    "ca să obosim mai repede",
+    "ca să pierdem mingea mai des"
+   ],
+   "Întâi corect, apoi mai tare."
+  ],
+  [
+   "Cum ne dăm seama că lovitura a fost la mijlocul mingii?",
+   "mingea merge pe jos",
+   [
+    "mingea zboară sus, peste coleg",
+    "mingea se oprește pe loc"
+   ],
+   "Pe jos."
+  ],
+  [
+   "Ce face corpul la lovitură, ca mingea să meargă pe jos?",
+   "se apleacă puțin înainte",
+   [
+    "se lasă mult pe spate",
+    "sare în sus, peste minge"
+   ],
+   "Ușor aplecat."
+  ],
+  [
+   "Ce greșeală face cine se lasă pe spate la lovitură?",
+   "mingea zboară sus",
+   [
+    "mingea merge pe jos",
+    "nu greșește"
+   ],
+   "Lăsatul pe spate ridică mingea."
+  ],
+  [
+   "Ce faci dacă mingea ți-a ajuns la mână din greșeală?",
+   "anunț și continui corect",
+   [
+    "o arunc repede în poartă",
+    "o țin și nu spun nimic"
+   ],
+   "Recunoaștem frumos greșeala."
+  ],
+  [
+   "Profesorul spune „Lovim la trei”. Când lovești?",
+   "la trei",
+   [
+    "la unu",
+    "oricând"
+   ],
+   "Respectăm semnul."
+  ],
+  [
+   "Doi copii lovesc mingea unul spre altul deodată. Ce poate fi greșit?",
+   "se pot lovi mingile și copiii",
+   [
+    "nimic, e un exercițiu bun",
+    "e foarte bine, așa se joacă mereu"
+   ],
+   "Pe rând."
+  ],
+  [
+   "Ce faci dacă un coleg mic stă în calea pasei?",
+   "aștept sau aleg alt coleg",
+   [
+    "lovesc peste el, pe sus",
+    "lovesc direct în el"
+   ],
+   "Siguranța colegilor."
+  ],
+  [
+   "Ce trebuie să facă cel care primește pasa?",
+   "să fie atent la minge",
+   [
+    "să se întoarcă cu spatele la noi",
+    "să plece în altă parte"
+   ],
+   "Atenție la minge."
+  ],
+  [
+   "Ce faci dacă ai lovit tare și mingea a ajuns la alt grup?",
+   "cer voie să o iau înapoi",
+   [
+    "intru și eu în jocul lor",
+    "lovesc tare mingea lor"
+   ],
+   "Cerem frumos."
+  ],
+  [
+   "Ce exercițiu ne ajută să lovim mai precis?",
+   "pasa la un jalon",
+   [
+    "alergarea fără minge, pe loc",
+    "statul liniștit pe bancă"
+   ],
+   "Ținta ne ajută."
+  ],
+  [
+   "Ce înseamnă „precis”?",
+   "exact unde vrem",
+   [
+    "foarte departe, peste gard",
+    "foarte sus, până la nori"
+   ],
+   "Precis: exact acolo."
+  ],
+  [
+   "Ce e mai bun în joc: o pasă precisă sau una foarte tare?",
+   "o pasă precisă",
+   [
+    "una foarte tare",
+    "una spre adversar"
+   ],
+   "Precizia contează."
+  ],
+  [
+   "Ce faci după ce ai dat pasa?",
+   "mă mișc ca să primesc iar",
+   [
+    "stau pe loc și mă supăr pe toți",
+    "mă așez jos pe iarbă, obosit"
+   ],
+   "Ne mișcăm după pasă."
+  ],
+  [
+   "Ce faci dacă mingea vine la tine prea repede?",
+   "o opresc cu piciorul moale",
+   [
+    "o lovesc cu pumnul, tare",
+    "fug de ea, să nu mă atingă"
+   ],
+   "O oprim."
+  ],
+  [
+   "Ce poate face un coleg care are mingea și nu are loc?",
+   "dă pasă unui coleg liber",
+   [
+    "o ține mereu, singur, la picior",
+    "o ia în mână și fuge cu ea"
+   ],
+   "Pasa ajută echipa."
+  ],
+  [
+   "Ce faci dacă ai uitat cum se lovește corect?",
+   "întreb profesorul",
+   [
+    "lovesc oricum, la întâmplare",
+    "nu mai joc deloc"
+   ],
+   "Întrebăm."
+  ],
+  [
+   "Care e regula de siguranță la lovirea mingii?",
+   "lovim doar mingea, la semn",
+   [
+    "lovim orice vedem pe teren",
+    "lovim colegii când alergăm"
+   ],
+   "Doar mingea, doar la semn."
+  ],
+  [
+   "De ce nu lovim mingea spre geamuri sau oameni?",
+   "ne putem lovi sau strica ceva",
+   [
+    "e un joc bun și distractiv, așa",
+    "mingea vrea să zboare acolo"
+   ],
+   "Siguranța."
+  ],
+  [
+   "Ce face un mic fotbalist bun după o lovitură greșită?",
+   "încearcă din nou, liniștit",
+   [
+    "dă vina pe un coleg",
+    "plânge și pleacă de pe teren"
+   ],
+   "Exersăm."
+  ],
+  [
+   "Ce face un coleg bun când îi dai o pasă proastă?",
+   "te încurajează",
+   [
+    "te ceartă în fața tuturor",
+    "râde de tine cu colegii"
+   ],
+   "Ne încurajăm."
+  ],
+  [
+   "Unde e bine să stea brațele la lovire?",
+   "lateral, pentru echilibru",
+   [
+    "lipite strâns la spate",
+    "sus, deasupra capului"
+   ],
+   "Lateral."
+  ],
+  [
+   "Ce înseamnă că mingea a mers „pe jos”?",
+   "s-a rostogolit pe iarbă",
+   [
+    "a zburat sus, peste poartă",
+    "a stat în aer, ca un balon"
+   ],
+   "Pe jos: rostogolită."
+  ],
+  [
+   "Ce lovitură e mai ușor de oprit pentru coleg?",
+   "una pe jos, nu prea tare",
+   [
+    "una sus, foarte, foarte tare",
+    "una cu efect, spre capul lui"
+   ],
+   "Pe jos, potrivit de tare."
+  ],
+  [
+   "Ce faci dacă te doare piciorul după lovitură?",
+   "anunț profesorul",
+   [
+    "lovesc și mai tare mingea",
+    "ascund și nu spun nimic"
+   ],
+   "Profesorul trebuie să știe."
+  ],
+  [
+   "Ce poate face profesorul ca să exersăm lovirea?",
+   "pune jaloane drept țintă",
+   [
+    "ne trimite pe toți acasă",
+    "ne dă bomboane la fiecare"
+   ],
+   "Jaloanele sunt ținte."
+  ],
+  [
+   "Ce faci când mingea vine de la stânga?",
+   "pot s-o lovesc cu stângul",
+   [
+    "o las să treacă mereu",
+    "o prind repede cu mâna"
+   ],
+   "Ambele picioare ne ajută."
+  ],
+  [
+   "Ce e la fel la pasă și la șut?",
+   "lovim mingea cu piciorul",
+   [
+    "le dăm pe amândouă cu mâna",
+    "nu privim mingea deloc"
+   ],
+   "Amândouă sunt lovituri cu piciorul."
+  ],
+  [
+   "Ce e diferit la pasă față de șut?",
+   "pasa e mai ușoară, spre coleg",
+   [
+    "pasa e mult mai tare decât șutul",
+    "pasa merge mereu spre poartă"
+   ],
+   "Șutul e puternic, spre poartă."
+  ],
+  [
+   "Ce trebuie să facă piciorul de sprijin la o pasă spre dreapta?",
+   "să arate spre dreapta",
+   [
+    "să arate spre stânga, invers",
+    "să arate înapoi, spre mine"
+   ],
+   "Arată direcția."
+  ],
+  [
+   "Ce face un fotbalist care privește mingea, apoi colegul?",
+   "dă o pasă bună",
+   [
+    "pierde mingea sigur",
+    "nu face nimic"
+   ],
+   "Privim mingea și colegul."
+  ],
+  [
+   "Ce faci dacă lovești și mingea nu se mișcă?",
+   "o lovesc din nou, mai bine",
+   [
+    "o iau în mână și o arunc",
+    "plec și o las acolo"
+   ],
+   "Încercăm din nou."
+  ],
+  [
+   "Ce e o lovitură sigură la ora noastră?",
+   "o lovitură la semn",
+   [
+    "o lovitură spre colegi",
+    "o lovitură spre geam"
+   ],
+   "La semn, spre țintă."
+  ],
+  [
+   "De ce e frumos să lăudăm o pasă bună a colegului?",
+   "îl încurajăm",
+   [
+    "îl supărăm pe coleg",
+    "nu e frumos deloc"
+   ],
+   "Lăudăm ce e frumos."
+  ]
+ ]
+}

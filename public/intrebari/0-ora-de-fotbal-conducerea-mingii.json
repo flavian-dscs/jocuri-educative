@@ -1,0 +1,1432 @@
+{
+ "id": "0-ora-de-fotbal-conducerea-mingii",
+ "titlu": "Conducerea mingii",
+ "clasa": 0,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Ce e conducerea mingii?",
+   "mersul cu mingea la picior",
+   [
+    "aruncarea mingii cu mâna",
+    "ținerea mingii în brațe"
+   ],
+   "Mergem și alergăm cu mingea la picior.",
+   "⚽"
+  ],
+  [
+   "Cu ce conducem mingea?",
+   "cu piciorul",
+   [
+    "cu mâinile, sus",
+    "cu capul, mereu"
+   ],
+   "Mingea o conducem cu piciorul.",
+   "🦶"
+  ],
+  [
+   "Cum atingem mingea când o conducem?",
+   "ușor",
+   [
+    "foarte tare",
+    "cu pumnul"
+   ],
+   "Atingeri mici și ușoare."
+  ],
+  [
+   "Unde stă mingea când o conducem?",
+   "aproape de picior",
+   [
+    "departe, lângă gard",
+    "în mâinile noastre"
+   ],
+   "Mingea stă aproape."
+  ],
+  [
+   "Ce se întâmplă dacă mingea fuge departe?",
+   "o putem pierde",
+   [
+    "vine singură înapoi",
+    "intră în poartă"
+   ],
+   "Mingea departe o poate lua altcineva."
+  ],
+  [
+   "Mingea merge cu noi ca un...",
+   "cățel cuminte",
+   [
+    "avion rapid",
+    "pește în apă"
+   ],
+   "Ca un cățel cuminte.",
+   "🐶"
+  ],
+  [
+   "Atingem mingea cu mâinile când o conducem?",
+   "nu",
+   [
+    "da"
+   ],
+   "Mâinile nu ating mingea."
+  ],
+  [
+   "Ce fac brațele când conducem mingea?",
+   "ne țin în echilibru",
+   [
+    "țin mingea strâns",
+    "stau în buzunare"
+   ],
+   "Brațele ne echilibrează."
+  ],
+  [
+   "Cum mergem la început cu mingea?",
+   "încet",
+   [
+    "foarte repede",
+    "cu ochii închiși"
+   ],
+   "La început, încet."
+  ],
+  [
+   "Ce facem după ce reușim încet?",
+   "mergem mai repede",
+   [
+    "ne oprim de tot",
+    "lăsăm mingea"
+   ],
+   "Apoi mai repede."
+  ],
+  [
+   "Ridicăm și capul când conducem mingea?",
+   "da",
+   [
+    "nu"
+   ],
+   "Ne uităm și în jur."
+  ],
+  [
+   "De ce ridicăm capul?",
+   "ca să vedem în jur",
+   [
+    "ca să vedem norii",
+    "ca să ne doară gâtul"
+   ],
+   "Vedem colegii și jaloanele."
+  ],
+  [
+   "Ce ocolim cu mingea?",
+   "jaloanele",
+   [
+    "profesorul, mereu",
+    "poarta noastră"
+   ],
+   "Conducem mingea printre jaloane.",
+   "🔺"
+  ],
+  [
+   "Lovim jaloanele cu mingea?",
+   "nu",
+   [
+    "da"
+   ],
+   "Le ocolim."
+  ],
+  [
+   "Cum mergem lângă un jalon?",
+   "mai încet",
+   [
+    "mai repede, în el",
+    "cu spatele"
+   ],
+   "Lângă jalon încetinim."
+  ],
+  [
+   "Ce facem cu mingea lângă jalon?",
+   "o întoarcem",
+   [
+    "o lăsăm acolo",
+    "o luăm în mână"
+   ],
+   "Întoarcem mingea și ocolim jalonul."
+  ],
+  [
+   "Cu ce picioare conducem mingea?",
+   "cu amândouă",
+   [
+    "doar cu dreptul",
+    "doar cu stângul"
+   ],
+   "Ambele picioare."
+  ],
+  [
+   "Ce facem după fiecare atingere?",
+   "mergem după minge",
+   [
+    "ne oprim și stăm",
+    "ne întoarcem acasă"
+   ],
+   "Mergem după minge și o atingem iar."
+  ],
+  [
+   "Lovim tare mingea când o conducem?",
+   "nu",
+   [
+    "da"
+   ],
+   "O împingem ușor."
+  ],
+  [
+   "Ce poate păți cine nu se uită în jur?",
+   "se poate ciocni",
+   [
+    "aleargă mai bine",
+    "vede tot"
+   ],
+   "Ne uităm în jur."
+  ],
+  [
+   "Ce vedem când ridicăm capul?",
+   "colegii",
+   [
+    "doar mingea",
+    "doar pantofii"
+   ],
+   "Vedem colegii."
+  ],
+  [
+   "Ce e o atingere mică?",
+   "o împingere ușoară",
+   [
+    "o lovitură puternică",
+    "o aruncare"
+   ],
+   "Atingem ușor mingea."
+  ],
+  [
+   "Ce facem dacă mingea ne scapă?",
+   "mergem după ea",
+   [
+    "ne supărăm",
+    "o lovim departe"
+   ],
+   "Mergem după ea, cu grijă."
+  ],
+  [
+   "Unde conducem mingea la oră?",
+   "unde arată profesorul",
+   [
+    "pe stradă",
+    "prin clasă"
+   ],
+   "Pe teren."
+  ],
+  [
+   "Cine ne arată cum conducem mingea?",
+   "profesorul",
+   [
+    "jalonul",
+    "poarta"
+   ],
+   "Profesorul ne arată."
+  ],
+  [
+   "Ce e un jalon?",
+   "un con de marcaj",
+   [
+    "o minge mică",
+    "o poartă"
+   ],
+   "Jalonul arată drumul.",
+   "🔺"
+  ],
+  [
+   "Când conducem mingea, privim doar mingea?",
+   "nu",
+   [
+    "da"
+   ],
+   "Privim mingea și în jur."
+  ],
+  [
+   "Ce face mingea când o împingem ușor?",
+   "merge puțin înainte",
+   [
+    "zboară departe",
+    "sare sus"
+   ],
+   "Merge puțin, rămâne aproape."
+  ],
+  [
+   "De ce nu lovim tare când conducem?",
+   "mingea ar fugi departe",
+   [
+    "mingea s-ar supăra",
+    "mingea s-ar sparge"
+   ],
+   "Lovitura tare trimite mingea departe."
+  ],
+  [
+   "Ce exersăm la conducerea mingii?",
+   "atingeri mici",
+   [
+    "aruncări cu mâna",
+    "sărituri mari"
+   ],
+   "Atingeri mici."
+  ],
+  [
+   "Ce facem dacă un coleg e în drum?",
+   "îl ocolim",
+   [
+    "trecem prin el",
+    "îl împingem"
+   ],
+   "Îl ocolim."
+  ],
+  [
+   "Ce face un mic fotbalist cu mingea la picior?",
+   "o conduce ușor",
+   [
+    "o aruncă cu mâna",
+    "o ascunde"
+   ],
+   "O conduce ușor."
+  ],
+  [
+   "Ce animal merge lângă noi ca mingea condusă?",
+   "un cățel",
+   [
+    "o pasăre",
+    "un pește"
+   ],
+   "Ca un cățel."
+  ],
+  [
+   "Ce facem la semnul „stop”?",
+   "oprim mingea",
+   [
+    "lovim tare",
+    "fugim"
+   ],
+   "Oprim mingea la picior."
+  ],
+  [
+   "Mergem cu mingea printre jaloane cu ochii închiși?",
+   "nu",
+   [
+    "da"
+   ],
+   "Privim."
+  ],
+  [
+   "Ce facem cu mingea la sfârșit?",
+   "o ducem la loc",
+   [
+    "o lovim în gard",
+    "o lăsăm pe teren"
+   ],
+   "Strângem mingile."
+  ],
+  [
+   "Ce simțim când reușim să conducem mingea?",
+   "bucurie",
+   [
+    "tristețe",
+    "frică"
+   ],
+   "Ne bucurăm."
+  ],
+  [
+   "Pe ce merge mingea când o conducem?",
+   "pe jos",
+   [
+    "prin aer",
+    "pe apă"
+   ],
+   "Mingea merge pe jos."
+  ],
+  [
+   "Ce facem când greșim?",
+   "încercăm iar",
+   [
+    "plângem",
+    "plecăm"
+   ],
+   "Exersăm."
+  ],
+  [
+   "Ce e bine să facem întâi: să mergem sau să alergăm cu mingea?",
+   "să mergem",
+   [
+    "să alergăm repede",
+    "să sărim"
+   ],
+   "Întâi mergem încet."
+  ],
+  [
+   "Ce împingem cu piciorul?",
+   "mingea",
+   [
+    "jalonul",
+    "colegul"
+   ],
+   "Mingea."
+  ],
+  [
+   "Conducem mingea și cu stângul?",
+   "da",
+   [
+    "nu"
+   ],
+   "Cu ambele picioare."
+  ],
+  [
+   "Ce înseamnă că mingea e „a mea”?",
+   "e aproape de piciorul meu",
+   [
+    "e departe, la gard",
+    "e la adversar"
+   ],
+   "Aproape: e a mea."
+  ],
+  [
+   "Ce face mingea dacă o atingem prea tare?",
+   "fuge departe",
+   [
+    "rămâne lipită",
+    "se oprește"
+   ],
+   "Prea tare, fuge."
+  ],
+  [
+   "Ce facem când vedem un jalon în față?",
+   "îl ocolim",
+   [
+    "îl lovim",
+    "îl sărim"
+   ],
+   "Ocolim jalonul."
+  ],
+  [
+   "Ce facem cu ochii, pe rând?",
+   "privim mingea și în jur",
+   [
+    "ținem ochii închiși",
+    "privim doar cerul"
+   ],
+   "Pe rând."
+  ],
+  [
+   "Unde nu ducem mingea condusă?",
+   "spre colegii care stau",
+   [
+    "pe drumul arătat",
+    "printre jaloane"
+   ],
+   "Nu ne ciocnim de colegi."
+  ],
+  [
+   "Cât de mari sunt pașii când conducem mingea?",
+   "mici",
+   [
+    "uriași",
+    "sărituri"
+   ],
+   "Pași mici, atingeri mici."
+  ],
+  [
+   "Ce face un coleg care așteaptă rândul?",
+   "privește și învață",
+   [
+    "aleargă printre noi",
+    "lovește alte mingi"
+   ],
+   "Așteptăm liniștiți."
+  ],
+  [
+   "Ce ne ajută să nu pierdem mingea?",
+   "atingerile mici",
+   [
+    "loviturile tari",
+    "mâinile"
+   ],
+   "Atingerile mici."
+  ],
+  [
+   "Cine merge cu mingea printre jaloane?",
+   "fiecare, pe rând",
+   [
+    "toți deodată, în grămadă",
+    "nimeni"
+   ],
+   "Pe rând."
+  ],
+  [
+   "Ce facem după ce am ocolit toate jaloanele?",
+   "ne întoarcem la rând",
+   [
+    "plecăm acasă",
+    "lovim mingea în tribună"
+   ],
+   "Ne întoarcem la coloană."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce conducem mingea cu atingeri mici?",
+   "ca să rămână aproape",
+   [
+    "ca să fugă departe de noi",
+    "ca să obosim mai repede"
+   ],
+   "Mingea aproape e sub control."
+  ],
+  [
+   "De ce mingea trebuie să fie aproape de picior?",
+   "ca să n-o pierdem",
+   [
+    "ca s-o ia adversarul mai ușor",
+    "ca să ne încurce pașii"
+   ],
+   "Aproape înseamnă a noastră."
+  ],
+  [
+   "De ce ridicăm capul când conducem mingea?",
+   "ca să vedem colegii",
+   [
+    "ca să ne uităm la nori și păsări",
+    "ca să nu mai vedem mingea"
+   ],
+   "Vedem unde mergem."
+  ],
+  [
+   "De ce mergem încet la început?",
+   "ca să învățăm corect",
+   [
+    "ca să pierdem mai repede",
+    "ca să ne plictisim pe teren"
+   ],
+   "Întâi corect."
+  ],
+  [
+   "De ce încetinim lângă jalon?",
+   "ca să întoarcem mingea",
+   [
+    "ca să lovim jalonul tare",
+    "ca să ne oprim de tot"
+   ],
+   "Încetinim și ocolim."
+  ],
+  [
+   "De ce exersăm cu ambele picioare?",
+   "mingea vine din orice parte",
+   [
+    "ca să fie exercițiul plictisitor",
+    "ca să cădem mai des"
+   ],
+   "Ambele picioare ne ajută."
+  ],
+  [
+   "Ce face mingea dacă o lovim prea tare?",
+   "fuge de noi",
+   [
+    "rămâne lipită de picior",
+    "se întoarce singură"
+   ],
+   "Mingea fuge."
+  ],
+  [
+   "Andrei conduce mingea privind doar în jos. Ce poate păți?",
+   "se ciocnește",
+   [
+    "vede toți colegii",
+    "marchează gol sigur"
+   ],
+   "Ridicăm și capul."
+  ],
+  [
+   "Maria lovește tare mingea și o pierde. Ce trebuie să facă?",
+   "s-o atingă mai ușor",
+   [
+    "s-o lovească și mai tare",
+    "s-o ia în mână"
+   ],
+   "Atingeri mici."
+  ],
+  [
+   "Radu dărâmă jaloanele cu mingea. Ce trebuie să facă?",
+   "să încetinească",
+   [
+    "să alerge și mai repede",
+    "să lovească jaloanele"
+   ],
+   "Lângă jalon încetinim."
+  ],
+  [
+   "Ioana conduce mingea doar cu dreptul. Ce îi spui?",
+   "să încerce și cu stângul",
+   [
+    "să o ia în mână și să fugă",
+    "să nu mai joace deloc fotbal"
+   ],
+   "Ambele picioare."
+  ],
+  [
+   "Ce faci dacă mingea ți-a fugit lângă un coleg?",
+   "merg după ea cu grijă",
+   [
+    "îl împing pe coleg",
+    "strig la el urât"
+   ],
+   "Cu grijă."
+  ],
+  [
+   "Ce e mai bun la conducere: viteza sau controlul?",
+   "controlul",
+   [
+    "viteza mare, mereu",
+    "nici una, nici alta"
+   ],
+   "Întâi controlul."
+  ],
+  [
+   "Ce faci când profesorul spune „schimbă direcția”?",
+   "întorc mingea",
+   [
+    "lovesc mingea departe",
+    "mă opresc și mă așez"
+   ],
+   "Întoarcem mingea."
+  ],
+  [
+   "Ce poate face adversarul dacă mingea e departe de noi?",
+   "ne-o ia",
+   [
+    "ne-o dă înapoi",
+    "pleacă de pe teren"
+   ],
+   "Mingea departe e ușor de luat."
+  ],
+  [
+   "Ce faci dacă jalonul a căzut?",
+   "îl pun la loc",
+   [
+    "îl lovesc mai departe",
+    "îl las și sar pe el"
+   ],
+   "Punem jalonul la loc."
+  ],
+  [
+   "Ce faci cu brațele la conducere?",
+   "le țin lateral, ușor",
+   [
+    "le țin pe minge",
+    "le ridic sus de tot"
+   ],
+   "Pentru echilibru."
+  ],
+  [
+   "Ce parte a corpului nu atinge mingea la conducere?",
+   "mâinile",
+   [
+    "picioarele",
+    "vârful piciorului"
+   ],
+   "Mâinile nu ating mingea."
+  ],
+  [
+   "Ce faci dacă vezi un coleg liber în timp ce conduci?",
+   "îi pot da pasă",
+   [
+    "mă ascund de el",
+    "îl lovesc cu mingea"
+   ],
+   "Ridicăm capul, vedem colegul."
+  ],
+  [
+   "Ce faci dacă un adversar vine spre tine?",
+   "țin mingea aproape",
+   [
+    "o las departe de mine",
+    "o arunc cu mâna"
+   ],
+   "Mingea aproape."
+  ],
+  [
+   "Ce face un mic fotbalist bun cu mingea la picior?",
+   "o ține aproape și privește",
+   [
+    "fuge cu ea departe, singur",
+    "o lovește în gard"
+   ],
+   "Aproape și privește."
+  ],
+  [
+   "De ce conducem mingea printre jaloane?",
+   "învățăm să ocolim",
+   [
+    "ca să le dărâmăm pe toate",
+    "ca să ne amețim tare"
+   ],
+   "În joc ocolim adversari."
+  ],
+  [
+   "Ce înseamnă „mingea la picior”?",
+   "mingea e lângă noi",
+   [
+    "mingea e la portar",
+    "mingea e în aer"
+   ],
+   "Aproape de picior."
+  ],
+  [
+   "Ce faci după ce mingea s-a oprit departe?",
+   "merg după ea",
+   [
+    "o las acolo",
+    "o iau cu mâna"
+   ],
+   "Mergem după minge."
+  ],
+  [
+   "Ce faci dacă pierzi echilibrul?",
+   "încetinesc",
+   [
+    "alerg mai repede",
+    "închid ochii"
+   ],
+   "Încetinim."
+  ],
+  [
+   "Când e bine să mergem mai repede?",
+   "după ce reușim încet",
+   [
+    "de la început, mereu",
+    "când nu vedem mingea"
+   ],
+   "După ce avem control."
+  ],
+  [
+   "De ce nu alergăm foarte repede de la început cu mingea?",
+   "o pierdem ușor",
+   [
+    "e prea ușor",
+    "ne plictisim"
+   ],
+   "Încet la început."
+  ],
+  [
+   "Ce faci dacă te ciocnești de un coleg?",
+   "mă opresc și întreb dacă e bine",
+   [
+    "fug mai departe, fără să privesc",
+    "râd și plec cu mingea"
+   ],
+   "Ne pasă de coleg."
+  ],
+  [
+   "Ce faci dacă colegul s-a lovit și îl doare?",
+   "anunț profesorul",
+   [
+    "continui exercițiul",
+    "mă ascund"
+   ],
+   "Profesorul ajută."
+  ],
+  [
+   "Ce exercițiu ne ajută să conducem mai bine?",
+   "slalomul printre jaloane",
+   [
+    "statul pe bancă",
+    "aruncarea cu mâna"
+   ],
+   "Slalomul."
+  ],
+  [
+   "Ce e slalomul?",
+   "mersul în zigzag printre jaloane",
+   [
+    "o săritură înaltă peste jalon",
+    "o aruncare lungă cu mâna"
+   ],
+   "Zigzag printre jaloane."
+  ],
+  [
+   "Ce faci cu mingea la capătul drumului?",
+   "o întorc și vin înapoi",
+   [
+    "o lovesc departe",
+    "o las acolo"
+   ],
+   "O întoarcem."
+  ],
+  [
+   "Ce faci înainte să pornești cu mingea?",
+   "mă uit pe unde merg",
+   [
+    "închid ochii și pornesc",
+    "lovesc tare, fără să privesc"
+   ],
+   "Privim drumul."
+  ],
+  [
+   "Cum ne mișcăm cu mingea în joc?",
+   "cu atingeri mici, atenți",
+   [
+    "cu lovituri tari, fără să privim",
+    "cu mingea în mână"
+   ],
+   "Atingeri mici."
+  ],
+  [
+   "De ce nu atingem mingea cu mâna?",
+   "la fotbal nu e voie",
+   [
+    "mingea e prea grea",
+    "mâinile sunt murdare"
+   ],
+   "Regula fotbalului."
+  ],
+  [
+   "Ce faci dacă mingea ta se ciocnește de mingea altcuiva?",
+   "mă opresc și o iau pe a mea",
+   [
+    "le lovesc pe amândouă departe",
+    "plec și le las acolo"
+   ],
+   "Ne oprim și reluăm."
+  ],
+  [
+   "Cât de des atingem mingea când o conducem?",
+   "des, ușor",
+   [
+    "o dată, tare",
+    "niciodată"
+   ],
+   "Des și ușor."
+  ],
+  [
+   "Ce face mingea condusă bine?",
+   "rămâne lângă noi",
+   [
+    "fuge mereu de noi",
+    "zboară sus, peste gard"
+   ],
+   "Rămâne aproape."
+  ],
+  [
+   "Ce faci dacă exercițiul e prea greu?",
+   "cer ajutor",
+   [
+    "renunț",
+    "mă supăr"
+   ],
+   "Profesorul ajută."
+  ],
+  [
+   "Ce faci dacă colegul tău reușește frumos?",
+   "îl laud",
+   [
+    "râd de el",
+    "îi iau mingea"
+   ],
+   "Lăudăm."
+  ],
+  [
+   "Ce faci dacă un coleg nu reușește?",
+   "îl încurajez",
+   [
+    "râd de el cu toții",
+    "îl cert în fața tuturor"
+   ],
+   "Încurajăm."
+  ],
+  [
+   "Ce faci cu mingea dacă profesorul fluieră?",
+   "o opresc la picior",
+   [
+    "o lovesc tare",
+    "fug cu ea"
+   ],
+   "Fluierul: ne oprim."
+  ],
+  [
+   "Ce înseamnă să întorci mingea?",
+   "s-o duci în altă direcție",
+   [
+    "s-o arunci cu mâna",
+    "s-o spargi de perete"
+   ],
+   "Schimbăm direcția mingii."
+  ],
+  [
+   "Ce faci dacă mingea se apropie de marginea terenului?",
+   "o întorc înapoi",
+   [
+    "o las să iasă",
+    "o iau cu mâna"
+   ],
+   "O întoarcem."
+  ],
+  [
+   "Ce faci dacă ai obosit?",
+   "spun profesorului",
+   [
+    "continui până cad",
+    "mă culc pe teren"
+   ],
+   "Anunțăm profesorul."
+  ],
+  [
+   "Cum se numește exercițiul cu mingea printre jaloane?",
+   "slalom",
+   [
+    "pasă lungă",
+    "șut la poartă"
+   ],
+   "Slalom."
+  ],
+  [
+   "Ce faci dacă jaloanele sunt foarte aproape unele de altele?",
+   "merg mai încet",
+   [
+    "merg mai repede",
+    "sar peste ele"
+   ],
+   "Mai încet."
+  ],
+  [
+   "Ce faci cu ochii după ce ai atins mingea?",
+   "ridic privirea",
+   [
+    "îi închid",
+    "mă uit la cer mereu"
+   ],
+   "Ridicăm privirea."
+  ],
+  [
+   "De ce ne ajută conducerea mingii în joc?",
+   "ducem mingea spre poartă",
+   [
+    "pierdem mingea mai des",
+    "stăm pe loc toată ora"
+   ],
+   "Ducem mingea înainte."
+  ],
+  [
+   "Ce face un coechipier când tu conduci mingea?",
+   "se mișcă să primească pasă",
+   [
+    "se așază jos pe iarbă",
+    "pleacă de pe teren"
+   ],
+   "Se mișcă liber."
+  ],
+  [
+   "Ce faci dacă mingea s-a oprit sub un jalon?",
+   "o scot cu grijă",
+   [
+    "lovesc jalonul",
+    "o las"
+   ],
+   "Cu grijă."
+  ],
+  [
+   "Ce faci dacă mingea ta a ajuns lângă poartă?",
+   "o întorc",
+   [
+    "o iau cu mâna și o duc",
+    "o lovesc spre tribună"
+   ],
+   "O întoarcem pe drumul nostru."
+  ],
+  [
+   "Ce atingem cu mingea la slalom?",
+   "nimic",
+   [
+    "toate jaloanele, pe rând",
+    "colegii de lângă noi"
+   ],
+   "Ocolim jaloanele fără să le atingem."
+  ]
+ ],
+ "greu": [
+  [
+   "Pune în ordine: merg după minge, împing mingea ușor, o ating iar. Ce e prima dată?",
+   "împing mingea ușor",
+   [
+    "merg după minge",
+    "o ating iar"
+   ],
+   "Împingem, mergem, atingem iar."
+  ],
+  [
+   "Pune în ordine: merg după minge, împing mingea ușor, o ating iar. Ce e ultima dată?",
+   "o ating iar",
+   [
+    "împing mingea ușor",
+    "merg după minge"
+   ],
+   "La final o atingem iar."
+  ],
+  [
+   "Pune în ordine: ocolesc jalonul, încetinesc, merg mai departe. Ce e prima dată?",
+   "încetinesc",
+   [
+    "ocolesc jalonul",
+    "merg mai departe"
+   ],
+   "Încetinim, ocolim, continuăm."
+  ],
+  [
+   "Care e intrusul: atingeri mici, mingea aproape, lovituri tari?",
+   "loviturile tari",
+   [
+    "atingerile mici",
+    "mingea aproape"
+   ],
+   "Loviturile tari trimit mingea departe."
+  ],
+  [
+   "Care e intrusul: privesc mingea, privesc în jur, închid ochii?",
+   "închid ochii",
+   [
+    "privesc mingea",
+    "privesc în jur"
+   ],
+   "Nu închidem ochii."
+  ],
+  [
+   "Ce lipsește: împing ușor, merg după minge, ...?",
+   "o ating iar",
+   [
+    "o iau în mână",
+    "o lovesc departe"
+   ],
+   "Atingem iar."
+  ],
+  [
+   "Ce e greșit?",
+   "conduc doar privind în jos",
+   [
+    "ridic capul din când în când",
+    "țin mingea aproape"
+   ],
+   "Ridicăm și capul."
+  ],
+  [
+   "Ce e greșit?",
+   "lovesc tare la fiecare atingere",
+   [
+    "împing mingea ușor, cu atingeri mici",
+    "merg încet la început, apoi mai repede"
+   ],
+   "Atingeri mici."
+  ],
+  [
+   "Ce e corect?",
+   "încetinesc",
+   [
+    "lovesc jalonul cu mingea",
+    "sar peste jalon, cu mingea"
+   ],
+   "Încetinim și ocolim."
+  ],
+  [
+   "Dan pierde mingea mereu la slalom. Ce îl ajută?",
+   "atingeri mai mici",
+   [
+    "lovituri mai tari",
+    "ochii închiși"
+   ],
+   "Atingeri mici."
+  ],
+  [
+   "Sara se ciocnește de colegi. Ce a uitat?",
+   "să ridice capul",
+   [
+    "să lovească mai tare",
+    "să închidă ochii"
+   ],
+   "Privim în jur."
+  ],
+  [
+   "Vlad conduce bine încet, dar pierde mingea repede. Ce face?",
+   "revine la viteza mică",
+   [
+    "aleargă și mai repede",
+    "renunță"
+   ],
+   "Viteza vine cu exercițiul."
+  ],
+  [
+   "Ana folosește doar dreptul la slalom. Ce o ajută?",
+   "să folosească și stângul",
+   [
+    "să sară jaloanele",
+    "să ia mingea în mână"
+   ],
+   "Ambele picioare."
+  ],
+  [
+   "Ce leagă conducerea de oprirea mingii?",
+   "oprim, apoi conducem",
+   [
+    "nu au nicio legătură",
+    "se fac amândouă cu mâna"
+   ],
+   "Oprim, conducem."
+  ],
+  [
+   "Ce leagă conducerea de pasă?",
+   "conducem, apoi pasăm",
+   [
+    "nu au legătură",
+    "pasa vine mereu prima"
+   ],
+   "Conducem, ridicăm capul, pasăm."
+  ],
+  [
+   "Ce leagă conducerea de șut?",
+   "conducem, apoi șutăm",
+   [
+    "se fac amândouă cu mâna",
+    "nu au nicio legătură"
+   ],
+   "Ducem mingea spre poartă."
+  ],
+  [
+   "De ce privim în jur în joc, nu doar la minge?",
+   "vedem colegi și adversari",
+   [
+    "ca să pierdem mingea",
+    "ca să ne amețim"
+   ],
+   "Vedem jocul."
+  ],
+  [
+   "Ce faci dacă în fața ta e un adversar?",
+   "îl ocolesc cu mingea",
+   [
+    "îl împing din drum",
+    "îl lovesc cu mingea"
+   ],
+   "Ocolim."
+  ],
+  [
+   "Ce faci dacă un adversar e lângă tine?",
+   "țin mingea departe de el",
+   [
+    "țin mingea chiar spre el",
+    "o las lângă el"
+   ],
+   "Mingea departe de adversar."
+  ],
+  [
+   "De ce schimbăm direcția cu mingea?",
+   "ca să scăpăm de adversar",
+   [
+    "ca să ne amețim în joc",
+    "ca să pierdem mingea repede"
+   ],
+   "Schimbarea de direcție."
+  ],
+  [
+   "Ce exercițiu e mai greu: în linie dreaptă sau slalom?",
+   "slalomul",
+   [
+    "linia dreaptă",
+    "sunt la fel de ușoare"
+   ],
+   "Slalomul e mai greu."
+  ],
+  [
+   "Ce exercițiu facem întâi?",
+   "conducerea în linie dreaptă",
+   [
+    "slalomul foarte rapid",
+    "conducerea cu ochii închiși"
+   ],
+   "Începem simplu."
+  ],
+  [
+   "Ce faci dacă jalonul e foarte aproape?",
+   "ating mingea mai ușor",
+   [
+    "o lovesc mai tare",
+    "sar"
+   ],
+   "Mai ușor."
+  ],
+  [
+   "Ce înseamnă „control”?",
+   "mingea face ce vrem noi",
+   [
+    "mingea face ce vrea ea",
+    "mingea e la adversar"
+   ],
+   "Control: mingea ne ascultă."
+  ],
+  [
+   "Ce faci dacă mingea vine spre picior, dar vrei s-o conduci?",
+   "o opresc ușor și pornesc",
+   [
+    "o lovesc tare, departe",
+    "o las să treacă pe lângă"
+   ],
+   "Oprim și pornim."
+  ],
+  [
+   "Cum ne dăm seama că atingem prea tare?",
+   "mingea fuge departe",
+   [
+    "mingea stă lângă noi",
+    "nu ne dăm seama"
+   ],
+   "Mingea departe."
+  ],
+  [
+   "Cum ne dăm seama că atingem bine?",
+   "mingea rămâne aproape",
+   [
+    "mingea fuge departe",
+    "mingea zboară peste gard"
+   ],
+   "Aproape."
+  ],
+  [
+   "Ce face un fotbalist care conduce mingea și vede un coleg liber?",
+   "îi dă pasă",
+   [
+    "o ține mereu",
+    "o ia în mână"
+   ],
+   "Pasa."
+  ],
+  [
+   "Ce face un fotbalist care conduce mingea și vede poarta liberă?",
+   "șutează, la semn",
+   [
+    "se oprește și pleacă acasă",
+    "o ia în mână și fuge"
+   ],
+   "Șutul la semn."
+  ],
+  [
+   "Ce faci cu viteza când ajungi lângă adversar?",
+   "țin mingea aproape",
+   [
+    "accelerez fără control",
+    "mă opresc și las mingea acolo"
+   ],
+   "Control."
+  ],
+  [
+   "Ce faci dacă un coleg mic e în drumul tău?",
+   "îl ocolesc atent",
+   [
+    "trec prin el",
+    "îl împing"
+   ],
+   "Atenție la colegi."
+  ],
+  [
+   "Ce faci dacă mingea iese de pe teren?",
+   "o aduc și reiau",
+   [
+    "o las",
+    "o lovesc mai departe"
+   ],
+   "Reluăm."
+  ],
+  [
+   "Ce face corpul când întoarcem mingea?",
+   "se întoarce odată cu ea",
+   [
+    "stă nemișcat, ca o statuie",
+    "sare în sus, fără minge"
+   ],
+   "Corpul urmează mingea."
+  ],
+  [
+   "Ce faci cu atingerile când alergi mai repede?",
+   "le păstrez mici",
+   [
+    "le fac foarte tari",
+    "nu mai ating"
+   ],
+   "Mici."
+  ],
+  [
+   "Ce înseamnă să conduci „cu capul sus”?",
+   "privesc și în jur",
+   [
+    "lovesc cu capul",
+    "îmi țin capul pe minge"
+   ],
+   "Privim în jur."
+  ],
+  [
+   "De ce e bine să conducem cu ambele picioare?",
+   "putem merge în orice parte",
+   [
+    "ca să obosim mai repede",
+    "ca să cădem mai des pe iarbă"
+   ],
+   "Liberi în orice direcție."
+  ],
+  [
+   "Ce faci dacă ai dărâmat un jalon?",
+   "îl pun la loc și continui",
+   [
+    "fug și nu spun nimic",
+    "lovesc alt jalon, mai tare"
+   ],
+   "Îl punem la loc."
+  ],
+  [
+   "Ce face o echipă când un coleg conduce mingea?",
+   "se mișcă să-l ajute",
+   [
+    "stă pe loc toată",
+    "pleacă"
+   ],
+   "Colegii se mișcă."
+  ],
+  [
+   "Ce faci dacă profesorul spune „ochii sus”?",
+   "ridic privirea",
+   [
+    "închid ochii",
+    "mă uit la pantofi"
+   ],
+   "Ochii sus."
+  ],
+  [
+   "Ce faci dacă mingea se oprește brusc pe iarbă?",
+   "o ating iar ușor",
+   [
+    "o las acolo, singură",
+    "o iau cu mâna și o duc"
+   ],
+   "O atingem iar."
+  ],
+  [
+   "Ce faci dacă terenul e ud și mingea alunecă?",
+   "merg mai atent",
+   [
+    "merg mai repede",
+    "sar"
+   ],
+   "Atenție."
+  ],
+  [
+   "Ce e mai ușor: mingea aproape sau departe?",
+   "aproape",
+   [
+    "departe",
+    "e la fel"
+   ],
+   "Aproape e sub control."
+  ],
+  [
+   "De ce nu ținem mingea între picioare, nemișcată, mereu?",
+   "trebuie să înaintăm",
+   [
+    "ca s-o ascundem",
+    "e voie mereu"
+   ],
+   "Conducem înainte."
+  ],
+  [
+   "Ce faci după ce ai ajuns la capătul drumului cu mingea?",
+   "o întorc și vin la rând",
+   [
+    "o arunc cu mâna departe",
+    "plec și o las acolo"
+   ],
+   "Ne întoarcem."
+  ],
+  [
+   "Ce faci dacă ai terminat exercițiul înaintea altora?",
+   "aștept liniștit",
+   [
+    "alerg printre ei",
+    "lovesc mingile lor"
+   ],
+   "Așteptăm."
+  ],
+  [
+   "Ce faci dacă un coleg își pierde mingea lângă tine?",
+   "îl las s-o ia",
+   [
+    "i-o iau",
+    "o lovesc departe"
+   ],
+   "Îl lăsăm."
+  ],
+  [
+   "Ce face un mic fotbalist bun după un slalom greșit?",
+   "încearcă iar",
+   [
+    "renunță",
+    "se supără pe jaloane"
+   ],
+   "Încercăm iar."
+  ],
+  [
+   "Ce poate face profesorul ca să ne fie mai ușor?",
+   "pune jaloanele mai departe",
+   [
+    "pune jaloanele lipite unul de altul",
+    "ne leagă ochii cu o eșarfă"
+   ],
+   "Mai mult loc."
+  ],
+  [
+   "Ce poate face profesorul ca să ne fie mai greu?",
+   "pune jaloanele mai aproape",
+   [
+    "scoate jaloanele",
+    "ne lasă să luăm mingea în mână"
+   ],
+   "Mai aproape e mai greu."
+  ],
+  [
+   "De ce e important să nu ne ciocnim la conducere?",
+   "ne putem lovi",
+   [
+    "e un joc bun",
+    "mingea vrea"
+   ],
+   "Siguranța."
+  ],
+  [
+   "Ce faci dacă vrei să mergi spre stânga cu mingea?",
+   "o împing ușor spre stânga",
+   [
+    "o lovesc tare spre dreapta",
+    "o iau în mână"
+   ],
+   "Împingem în direcția dorită."
+  ],
+  [
+   "Ce faci dacă vrei să te oprești cu mingea?",
+   "o opresc la picior",
+   [
+    "o lovesc departe",
+    "o las să fugă"
+   ],
+   "Oprim la picior."
+  ],
+  [
+   "Ce înseamnă că mingea „ascultă” de noi?",
+   "merge unde vrem",
+   [
+    "fuge de noi",
+    "dispare"
+   ],
+   "Control."
+  ]
+ ]
+}

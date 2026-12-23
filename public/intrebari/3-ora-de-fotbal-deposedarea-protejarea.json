@@ -1,0 +1,1364 @@
+{
+ "id": "3-ora-de-fotbal-deposedarea-protejarea",
+ "titlu": "Deposedarea din față și din lateral; protejarea mingii pe loc și din mișcare",
+ "clasa": 3,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Ce înseamnă deposedarea?",
+   "iei corect mingea de la adversar",
+   [
+    "îl împingi pe adversar ca să cadă",
+    "arunci mingea afară din teren",
+    "îi dai mingea adversarului"
+   ]
+  ],
+  [
+   "Ce înseamnă protejarea mingii?",
+   "îți păstrezi mingea, cu corpul",
+   [
+    "dai mingea repede adversarului",
+    "lovești adversarul ca să plece",
+    "fugi cu mingea în mână"
+   ]
+  ],
+  [
+   "Care e regula de aur a deposedării?",
+   "jucăm mingea, nu adversarul",
+   [
+    "jucăm adversarul, nu mingea",
+    "împingem cât putem de tare",
+    "ținem de tricou"
+   ]
+  ],
+  [
+   "Ce lovim când vrem să luăm mingea?",
+   "doar mingea",
+   [
+    "picioarele adversarului",
+    "tricoul adversarului",
+    "umărul arbitrului"
+   ]
+  ],
+  [
+   "Împinsul adversarului cu mâinile este...",
+   "fault",
+   [
+    "o fentă frumoasă",
+    "o pasă",
+    "voie, dacă nu vede nimeni"
+   ]
+  ],
+  [
+   "Ținutul de tricou este...",
+   "fault",
+   [
+    "o deposedare corectă",
+    "un gest de fair-play",
+    "o protejare a mingii"
+   ]
+  ],
+  [
+   "Atacul din spate este...",
+   "fault",
+   [
+    "cel mai bun fel de deposedare",
+    "permis oricând",
+    "o preluare"
+   ]
+  ],
+  [
+   "Lovirea picioarelor adversarului este...",
+   "fault",
+   [
+    "o deposedare reușită",
+    "voie la copii",
+    "o mișcare de apărare corectă"
+   ]
+  ],
+  [
+   "Cum stăm în fața adversarului la deposedarea din față?",
+   "în poziția de joc",
+   [
+    "culcați pe jos",
+    "cu spatele la el",
+    "cu mâinile pe el"
+   ]
+  ],
+  [
+   "Ne repezim imediat la adversar?",
+   "nu, așteptăm clipa potrivită",
+   [
+    "da, mereu cât mai repede",
+    "da, cu ochii închiși",
+    "da, cu mâinile înainte"
+   ]
+  ],
+  [
+   "Când intrăm după minge la deposedarea din față?",
+   "când mingea se depărtează de piciorul lui",
+   [
+    "când el se uită la mine",
+    "când arbitrul se întoarce",
+    "când e la marginea terenului"
+   ]
+  ],
+  [
+   "Cu ce parte a piciorului blocăm mingea?",
+   "cu interiorul labei",
+   [
+    "cu vârful, tare",
+    "cu genunchiul",
+    "cu călcâiul, înapoi"
+   ]
+  ],
+  [
+   "Cum este glezna când blocăm mingea?",
+   "fixată",
+   [
+    "moale",
+    "îndoită de tot",
+    "nu contează"
+   ]
+  ],
+  [
+   "Unde e piciorul de sprijin la blocarea mingii?",
+   "lângă minge",
+   [
+    "departe de minge",
+    "pe piciorul adversarului",
+    "pe minge"
+   ]
+  ],
+  [
+   "Cum alergăm la deposedarea din lateral?",
+   "alături de adversar",
+   [
+    "în fața lui, ca să-l oprim",
+    "în spatele lui",
+    "departe, în altă parte"
+   ]
+  ],
+  [
+   "Cu ce picior încercăm să scoatem mingea la deposedarea din lateral?",
+   "cu cel mai apropiat de minge",
+   [
+    "cu cel mai depărtat de minge",
+    "cu niciunul",
+    "cu ambele deodată"
+   ]
+  ],
+  [
+   "Ce atingem la deposedarea din lateral?",
+   "mingea",
+   [
+    "glezna adversarului",
+    "tricoul lui",
+    "umărul lui, cu mâna"
+   ]
+  ],
+  [
+   "Ce facem dacă nu ajungem la minge din lateral?",
+   "alergăm alături și mai încercăm",
+   [
+    "îl împingem să cadă",
+    "îl tragem de tricou",
+    "ne oprim și ne supărăm"
+   ]
+  ],
+  [
+   "Unde ținem corpul când protejăm mingea?",
+   "între adversar și minge",
+   [
+    "în spatele mingii, departe",
+    "lângă adversar, cu mingea între noi",
+    "pe minge, culcați"
+   ]
+  ],
+  [
+   "Pe ce picior ținem mingea când o protejăm?",
+   "pe cel mai depărtat de adversar",
+   [
+    "pe cel mai apropiat de adversar",
+    "sub talpa adversarului",
+    "în mână"
+   ]
+  ],
+  [
+   "Cu ce parte a labei controlăm mingea protejată?",
+   "cu interiorul",
+   [
+    "cu vârful",
+    "cu călcâiul",
+    "cu genunchiul"
+   ]
+  ],
+  [
+   "Cum sunt genunchii la protejarea mingii?",
+   "îndoiți",
+   [
+    "întinși, țepeni",
+    "pe pământ",
+    "lipiți de piept"
+   ]
+  ],
+  [
+   "Putem împinge adversarul cu mâinile când protejăm mingea?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Putem ține adversarul de tricou?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Ce fac brațele la protejarea mingii?",
+   "stau puțin depărtate, pentru echilibru",
+   [
+    "împing adversarul",
+    "țin mingea",
+    "lovesc adversarul"
+   ]
+  ],
+  [
+   "Protejăm mingea doar de pe loc?",
+   "nu, și din mișcare",
+   [
+    "da, doar pe loc",
+    "doar stând jos",
+    "doar portarul"
+   ]
+  ],
+  [
+   "Când protejăm mingea de pe loc?",
+   "când așteptăm să se elibereze un coleg",
+   [
+    "când nu e niciun adversar",
+    "când suntem în tribună",
+    "niciodată"
+   ]
+  ],
+  [
+   "Ce facem când adversarul se mută, la protejare?",
+   "ne mutăm și noi",
+   [
+    "stăm pe loc",
+    "îi dăm mingea",
+    "plecăm de pe teren"
+   ]
+  ],
+  [
+   "De ce nu ne repezim la adversar?",
+   "ne poate ocoli ușor",
+   [
+    "pentru că e interzis",
+    "ca să obosim",
+    "pentru că arbitrul ne vede"
+   ]
+  ],
+  [
+   "Corpul nostru la protejare e ca...",
+   "un zid",
+   [
+    "o pernă pentru adversar",
+    "o minge",
+    "un fluier"
+   ]
+  ],
+  [
+   "Deposedarea se face jucând doar mingea.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Atacul din spate e permis la copii.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Protejăm mingea ținând-o pe piciorul mai depărtat de adversar.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "La protejare, genunchii stau întinși.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Ne putem lovi dacă facem faulturi.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "La deposedarea din lateral alergăm umăr lângă umăr.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Împinsul cu mâinile e voie dacă adversarul e mai mare.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Răbdarea ajută la deposedarea din față.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Ce facem dacă am lovit din greșeală piciorul adversarului?",
+   "ne cerem scuze și îl ajutăm",
+   [
+    "râdem",
+    "plecăm repede",
+    "spunem că a simulat"
+   ]
+  ],
+  [
+   "Cine fluieră un fault?",
+   "arbitrul",
+   [
+    "adversarul",
+    "spectatorul",
+    "portarul nostru"
+   ]
+  ],
+  [
+   "Ce primește echipa adversă după un fault?",
+   "o lovitură liberă",
+   [
+    "un gol",
+    "o pauză",
+    "un tricou"
+   ]
+  ],
+  [
+   "De ce nu atacăm din spate?",
+   "nu vedem mingea și lovim picioarele",
+   [
+    "pentru că e prea ușor",
+    "pentru că mingea e în față",
+    "pentru că arbitrul e în spate"
+   ]
+  ],
+  [
+   "Un adversar a căzut după o deposedare. Ce faci?",
+   "îl ajut să se ridice",
+   [
+    "fug cu mingea râzând de el",
+    "îl las acolo",
+    "strig la el"
+   ]
+  ],
+  [
+   "Când ai mingea și vine un adversar, ce faci?",
+   "o protejez cu corpul",
+   [
+    "i-o dau imediat",
+    "o iau în mână",
+    "fug în tribună"
+   ]
+  ],
+  [
+   "Ce faci dacă adversarul încearcă să te tragă de tricou?",
+   "continui să joc și arbitrul decide",
+   [
+    "îl trag și eu",
+    "îl împing",
+    "plec de pe teren"
+   ]
+  ],
+  [
+   "Deposedarea corectă e o mișcare de...",
+   "apărare",
+   [
+    "atac la poarta noastră",
+    "aruncare",
+    "fair-play doar la final"
+   ]
+  ],
+  [
+   "Protejarea mingii e o mișcare a echipei care...",
+   "are mingea",
+   [
+    "nu are mingea",
+    "e pe bancă",
+    "arbitrează"
+   ]
+  ],
+  [
+   "Unde privim când încercăm să luăm mingea?",
+   "la minge",
+   [
+    "la tribună",
+    "la cer",
+    "la ghetele noastre"
+   ]
+  ],
+  [
+   "Cine poate face o deposedare?",
+   "orice jucător",
+   [
+    "doar portarul",
+    "doar arbitrul",
+    "doar căpitanul"
+   ]
+  ],
+  [
+   "Ce facem după ce am luat mingea?",
+   "o pasăm sau o conducem",
+   [
+    "o dăm înapoi adversarului",
+    "ne oprim și ne lăudăm",
+    "o aruncăm afară"
+   ]
+  ],
+  [
+   "Cum luăm mingea fără să ne lovim?",
+   "atingem doar mingea",
+   [
+    "ne aruncăm cu picioarele înainte",
+    "împingem",
+    "ținem de tricou"
+   ]
+  ],
+  [
+   "Ce înseamnă „umăr lângă umăr”?",
+   "alergăm alături, aproape unul de altul",
+   [
+    "ne lovim umerii tare",
+    "ne ținem de mână",
+    "stăm spate în spate"
+   ]
+  ]
+ ],
+ "normal": [
+  [
+   "De ce jucăm mingea, nu adversarul?",
+   "ca să nu facem fault și să nu ne lovim",
+   [
+    "pentru că adversarul e mai greu de lovit decât mingea",
+    "pentru că mingea e mai mare",
+    "pentru că arbitrul nu vede"
+   ]
+  ],
+  [
+   "De ce așteptăm clipa în care mingea se depărtează de piciorul adversarului?",
+   "atunci mingea e mai aproape de noi decât de el",
+   [
+    "atunci adversarul nu mai are voie să atingă mingea",
+    "atunci arbitrul fluieră",
+    "atunci mingea se oprește singură"
+   ]
+  ],
+  [
+   "De ce e importantă poziția de joc la deposedarea din față?",
+   "putem porni repede în orice parte",
+   [
+    "ca să stăm comod și să nu obosim",
+    "ca să ne vadă profesorul",
+    "ca să părem mai înalți"
+   ]
+  ],
+  [
+   "Ce facem după ce am așteptat clipa potrivită, la deposedarea din față?",
+   "un pas hotărât și blocăm mingea cu interiorul labei",
+   [
+    "ne aruncăm pe jos, cu ambele picioare înainte, spre gleznele adversarului, cât mai tare",
+    "strigăm la adversar",
+    "ne întoarcem cu spatele"
+   ]
+  ],
+  [
+   "De ce corpul e deasupra mingii când o blocăm?",
+   "ca mingea să nu ne fie luată înapoi",
+   [
+    "ca să cădem peste minge",
+    "ca să sărim peste adversar",
+    "ca să ne odihnim"
+   ]
+  ],
+  [
+   "De ce glezna e fixată când blocăm mingea?",
+   "ca blocajul să fie ferm",
+   [
+    "ca piciorul să se îndoaie la contact și mingea să treacă",
+    "ca să ne doară",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce se întâmplă dacă ne repezim la un adversar care conduce mingea?",
+   "ne ocolește ușor",
+   [
+    "pierde mingea sigur, de fiecare dată",
+    "arbitrul ne dă un punct",
+    "adversarul se oprește"
+   ]
+  ],
+  [
+   "De ce la deposedarea din lateral folosim piciorul mai apropiat de minge?",
+   "ajunge mai ușor la minge, fără să lovim adversarul",
+   [
+    "pentru că piciorul depărtat e mai puternic și lovește mai tare gleznele adversarului",
+    "ca să cădem",
+    "nu contează"
+   ]
+  ],
+  [
+   "De ce nu întindem piciorul cu orice preț la deposedarea din lateral?",
+   "putem lovi glezna adversarului",
+   [
+    "pentru că așa luăm mereu mingea",
+    "pentru că arbitrul ne cere",
+    "ca să obosim mai puțin"
+   ]
+  ],
+  [
+   "Ce înseamnă să trimitem mingea „afară din drumul lui”?",
+   "să i-o scoatem din fața picioarelor, ca să nu mai poată continua",
+   [
+    "să trimitem mingea în tribună, în fiecare situație, chiar dacă o puteam păstra noi foarte ușor",
+    "să o lăsăm în fața lui",
+    "să îi dăm mingea"
+   ]
+  ],
+  [
+   "Ce rol are corpul la protejarea mingii?",
+   "stă ca un zid între adversar și minge",
+   [
+    "lovește adversarul ca să plece",
+    "ține mingea în mâini",
+    "stă departe de minge"
+   ]
+  ],
+  [
+   "De ce ținem mingea pe piciorul mai depărtat de adversar?",
+   "adversarul trebuie să treacă de corpul nostru ca s-o atingă",
+   [
+    "ca adversarul s-o ia mai ușor, fără să fie nevoit să ne ocolească deloc corpul",
+    "ca să cădem",
+    "pentru că e regulă"
+   ]
+  ],
+  [
+   "De ce genunchii sunt îndoiți la protejare?",
+   "ca să fim greu de clintit",
+   [
+    "ca să cădem mai ușor dacă ne atinge",
+    "ca să ne odihnim",
+    "ca să fim mai înalți"
+   ]
+  ],
+  [
+   "De ce brațele pot sta depărtate, dar nu împing?",
+   "ne ajută la echilibru; împinsul e fault",
+   [
+    "ca să împingem adversarul fără să vadă arbitrul",
+    "ca să prindem mingea",
+    "ca să salutăm"
+   ]
+  ],
+  [
+   "Ce înseamnă protejarea mingii din mișcare?",
+   "conducem mingea și o ferim de adversarul de lângă noi",
+   [
+    "stăm pe loc, cu mingea lângă noi, și așteptăm liniștiți să ne fie luată de adversar",
+    "aruncăm mingea",
+    "ne oprim"
+   ]
+  ],
+  [
+   "Ce facem cu corpul când adversarul încearcă să ocolească, la protejare?",
+   "ne mutăm odată cu el, rămânând între el și minge",
+   [
+    "ne dăm la o parte să treacă, ca să nu ne atingă, și îi lăsăm mingea pe loc, liberă",
+    "îl prindem cu mâna",
+    "plecăm cu mingea în mână"
+   ]
+  ],
+  [
+   "Ce face un apărător bun dacă atacantul are mingea foarte aproape de picior?",
+   "așteaptă, nu se repede",
+   [
+    "se aruncă imediat la picioarele lui",
+    "îl împinge",
+    "îl ține de tricou"
+   ]
+  ],
+  [
+   "Care dintre acestea este o deposedare corectă?",
+   "blocarea mingii cu interiorul labei, din față",
+   [
+    "împingerea adversarului cu ambele mâini, din spate, când nu se uită arbitrul",
+    "lovirea gleznei adversarului",
+    "ținutul de tricou"
+   ]
+  ],
+  [
+   "Care dintre acestea este un fault?",
+   "atacul din spate",
+   [
+    "blocarea mingii din față",
+    "alergarea umăr lângă umăr",
+    "așteptarea clipei potrivite"
+   ]
+  ],
+  [
+   "Care dintre acestea este protejare corectă a mingii?",
+   "corpul între adversar și minge, fără mâini",
+   [
+    "mâinile pe pieptul adversarului, împingând",
+    "mingea pe piciorul apropiat de adversar",
+    "stat cu spatele la minge"
+   ]
+  ],
+  [
+   "Ce se întâmplă cu echipa care face un fault?",
+   "adversarii primesc o lovitură liberă",
+   [
+    "primește ea un punct",
+    "jocul continuă fără nimic",
+    "primește mingea"
+   ]
+  ],
+  [
+   "Cine decide dacă o deposedare a fost fault?",
+   "arbitrul",
+   [
+    "jucătorul care a atacat",
+    "spectatorii",
+    "antrenorul advers"
+   ]
+  ],
+  [
+   "Ce faci dacă arbitrul spune că deposedarea ta a fost fault?",
+   "accept decizia și mă concentrez",
+   [
+    "mă cert cu arbitrul",
+    "plec de pe teren",
+    "împing adversarul din nou"
+   ]
+  ],
+  [
+   "De ce e bine să ne uităm la minge, nu la picioarele adversarului?",
+   "picioarele pot păcăli, mingea nu",
+   [
+    "pentru că picioarele sunt mai mici",
+    "pentru că mingea e colorată",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce face un atacant ca să-și protejeze mingea când e presat din spate?",
+   "își pune corpul între minge și adversar",
+   [
+    "se întoarce cu fața la adversar și îi arată mingea",
+    "aruncă mingea",
+    "se așază"
+   ]
+  ],
+  [
+   "Ce înseamnă să fii „greu de clintit”?",
+   "stai bine pe picioare și nu te dezechilibrezi ușor",
+   [
+    "cazi la prima atingere și te ridici repede, ca să pari că ai fost lovit tare",
+    "stai pe un picior",
+    "alergi foarte repede"
+   ]
+  ],
+  [
+   "Ce faci dacă ai luat mingea, dar adversarul vine imediat după tine?",
+   "o protejez sau o pasez repede",
+   [
+    "mă opresc și mă uit la el, cu mingea sub talpă, până ajunge lângă mine",
+    "i-o dau înapoi",
+    "o arunc afară"
+   ]
+  ],
+  [
+   "De ce răbdarea ajută la deposedare?",
+   "aștepți greșeala adversarului",
+   [
+    "adversarul obosește și pleacă din joc",
+    "arbitrul îți dă mingea",
+    "nu ajută"
+   ]
+  ],
+  [
+   "Cum ajută colegii o deposedare?",
+   "închid drumurile adversarului",
+   [
+    "îl țin de tricou",
+    "strigă la adversar",
+    "stau pe loc"
+   ]
+  ],
+  [
+   "Ce greșeală face un apărător care se uită la fentele atacantului, nu la minge?",
+   "se ia după fentă și e depășit",
+   [
+    "ia mingea sigur, pentru că fentele îl ajută să ghicească tot ce va face atacantul",
+    "nu face nicio greșeală",
+    "câștigă meciul"
+   ]
+  ],
+  [
+   "Când e bine să protejezi mingea de pe loc?",
+   "când aștepți ca un coleg să se demarce",
+   [
+    "când nu e niciun coleg pe teren",
+    "când mingea e afară",
+    "când vrei să pierzi mingea"
+   ]
+  ],
+  [
+   "Deposedarea din față se face cu răbdare.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Blocăm mingea cu glezna moale.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Mâinile pot ține adversarul la protejare, dacă nu vede arbitrul.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Din lateral, umărul poate fi lângă umărul adversarului, fără împins.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Protejarea mingii se face și din mișcare.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "După un fault, adversarii primesc o lovitură liberă.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Arbitrul decide dacă a fost fault.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Ne uităm la picioarele adversarului, nu la minge.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Ce faci dacă adversarul are mingea și se întoarce cu spatele la tine?",
+   "aștept lângă el, fără să-l împing din spate",
+   [
+    "îl împing din spate, cu ambele mâini, ca să cadă și să-i iau mingea",
+    "sar peste el",
+    "îl țin de tricou"
+   ]
+  ],
+  [
+   "Care parte a corpului NU folosim deloc la deposedare?",
+   "mâinile",
+   [
+    "picioarele",
+    "trunchiul, în echilibru",
+    "privirea"
+   ]
+  ],
+  [
+   "Ce se întâmplă dacă blochezi mingea doar cu vârful?",
+   "mingea poate trece pe lângă",
+   [
+    "blochezi perfect",
+    "adversarul cade",
+    "nu se întâmplă nimic"
+   ]
+  ],
+  [
+   "Ce este o intrare cu talpa înainte, spre adversar?",
+   "o intrare care poate răni și e fault",
+   [
+    "o deposedare foarte frumoasă și corectă",
+    "o pasă",
+    "o preluare"
+   ]
+  ],
+  [
+   "Ce faci dacă ai câștigat mingea, dar adversarul s-a lovit?",
+   "anunț arbitrul și îl ajut",
+   [
+    "continui să alerg spre poartă",
+    "râd",
+    "mă ascund"
+   ]
+  ],
+  [
+   "De ce corpul trebuie să rămână între adversar și minge, din mișcare?",
+   "ca adversarul să nu ajungă la minge",
+   [
+    "ca adversarul să o ia mai ușor",
+    "ca să ne odihnim",
+    "ca să cădem"
+   ]
+  ],
+  [
+   "Ce face apărătorul dacă atacantul se apropie cu mingea foarte departe de picior?",
+   "intră hotărât după minge",
+   [
+    "se dă la o parte și îl lasă să treacă, ca să nu greșească",
+    "îl împinge cu mâinile, ca să cadă",
+    "se uită la tribună"
+   ]
+  ],
+  [
+   "De ce strângem mâna adversarului după un duel dur, dar corect?",
+   "arătăm respect",
+   [
+    "pentru că așa ne dă arbitrul un punct în plus la sfârșitul meciului",
+    "ca să-l putem trage apoi de mână",
+    "pentru că ne e frică"
+   ]
+  ],
+  [
+   "Cine a jucat corect: Ana, care a blocat mingea, sau Dan, care a împins?",
+   "Ana",
+   [
+    "Dan, pentru că a câștigat mingea mai repede decât Ana",
+    "amândoi la fel",
+    "niciunul"
+   ]
+  ],
+  [
+   "Ce face un atacant care simte adversarul în spate?",
+   "ține mingea departe de el",
+   [
+    "întoarce mingea spre adversar, ca să i-o arate",
+    "se oprește și se uită înapoi",
+    "aruncă mingea"
+   ]
+  ],
+  [
+   "Care e cel mai sigur moment pentru deposedare?",
+   "când mingea scapă puțin",
+   [
+    "când adversarul are mingea lipită de picior și te privește",
+    "când adversarul e cu spatele",
+    "când arbitrul nu vede"
+   ]
+  ],
+  [
+   "Cum ar trebui să arate o deposedare din față reușită?",
+   "mingea rămâne la noi, adversarul în picioare",
+   [
+    "adversarul pe jos și mingea în tribună, departe de toți",
+    "mingea în mâna noastră",
+    "arbitrul fluieră fault"
+   ]
+  ],
+  [
+   "De ce exersăm deposedarea întâi încet, cu un coleg?",
+   "ca să învățăm mișcarea fără să ne lovim",
+   [
+    "ca să ne obișnuim să împingem tare, fără să ne vadă profesorul",
+    "ca să ne plictisim",
+    "ca să pierdem timp"
+   ]
+  ]
+ ],
+ "greu": [
+  [
+   "De ce o deposedare bună începe cu răbdarea, nu cu forța?",
+   "forța fără clipa potrivită duce la fault sau depășire",
+   [
+    "forța ne ajută mereu să luăm mingea, oricând și oricum am intra spre adversar",
+    "răbdarea face mingea mai lentă",
+    "arbitrul cere răbdare"
+   ]
+  ],
+  [
+   "Ce câștigă echipa dacă un apărător așteaptă, în loc să se repeadă?",
+   "timp pentru colegi să se întoarcă în apărare",
+   [
+    "un punct în plus pe tabelă, pentru că arbitrul premiază apărătorii răbdători",
+    "o pauză lungă",
+    "nimic"
+   ]
+  ],
+  [
+   "De ce o deposedare din spate e periculoasă?",
+   "nu vedem mingea și lovim ușor picioarele",
+   [
+    "pentru că mingea e prea mică",
+    "pentru că adversarul fuge",
+    "pentru că e prea ușoară"
+   ]
+  ],
+  [
+   "Ce face atacantul ca să-și protejeze mingea când un apărător vine din lateral?",
+   "mută mingea pe piciorul dinspre partea cealaltă",
+   [
+    "mută mingea spre apărător, ca să o vadă bine și să creadă că i-o dă",
+    "o lasă pe loc, nemișcată, între ei doi",
+    "o ia în mână"
+   ]
+  ],
+  [
+   "De ce, la protejare, mingea nu stă exact sub noi, ci puțin mai departe, pe piciorul depărtat?",
+   "o putem mișca repede și adversarul nu ajunge la ea",
+   [
+    "ca să cădem peste ea dacă suntem împinși și să o acoperim cu tot corpul",
+    "ca să o vadă adversarul",
+    "ca să o lovim cu genunchiul"
+   ]
+  ],
+  [
+   "Ce greșeală face un jucător care protejează mingea cu fața la adversar?",
+   "mingea e la vedere și ușor de luat",
+   [
+    "protejează perfect",
+    "nu face nicio greșeală",
+    "e fault"
+   ]
+  ],
+  [
+   "Ce înseamnă că deposedarea e „regulamentară”?",
+   "respectă regulile: jucăm mingea, fără faulturi",
+   [
+    "se face oricum, numai să luăm mingea, chiar dacă împingem sau lovim adversarul",
+    "se face doar cu mâna",
+    "se face doar de arbitru"
+   ]
+  ],
+  [
+   "De ce arbitrul fluieră un fault chiar dacă jucătorul a atins și mingea?",
+   "dacă a lovit întâi adversarul, e tot fault",
+   [
+    "pentru că arbitrul nu a văzut mingea și a crezut că jucătorul a lovit doar piciorul",
+    "pentru că așa vrea publicul",
+    "nu fluieră niciodată"
+   ]
+  ],
+  [
+   "Cum ajută „blocarea” mingii, față de o lovire a ei?",
+   "mingea rămâne la noi, nu pleacă la întâmplare",
+   [
+    "mingea pleacă mereu în poarta noastră, oricât de atenți am fi la blocaj",
+    "mingea se sparge",
+    "nu e nicio diferență"
+   ]
+  ],
+  [
+   "Ce faci dacă atacantul se oprește brusc în timp ce alergi alături de el?",
+   "mă opresc și eu, rămânând aproape",
+   [
+    "alerg mai departe, fără el, până la poarta adversă, ca să-l aștept acolo",
+    "îl împing",
+    "îl țin de braț"
+   ]
+  ],
+  [
+   "De ce protejarea mingii ajută echipa, chiar dacă nu înaintăm?",
+   "colegii au timp să se demarce",
+   [
+    "colegii au timp să plece de pe teren",
+    "adversarii obosesc și pleacă",
+    "nu ajută"
+   ]
+  ],
+  [
+   "Ce face un jucător cu privirea în timp ce protejează mingea?",
+   "se uită și după colegi liberi",
+   [
+    "se uită doar la cer",
+    "închide ochii",
+    "se uită doar la arbitru"
+   ]
+  ],
+  [
+   "Ce înseamnă să „presezi” un adversar?",
+   "te apropii de el ca să-i grăbești decizia",
+   [
+    "îl împingi cu mâinile, încet, ca să nu vadă arbitrul, până pierde mingea",
+    "îl ții de tricou",
+    "îl lași liber"
+   ]
+  ],
+  [
+   "De ce două apărări greșite nu fac o deposedare bună: repezitul și apoi împinsul?",
+   "primul îl lasă să treacă, al doilea e fault",
+   [
+    "amândouă sunt corecte",
+    "sunt cele mai bune",
+    "nu e nicio problemă"
+   ]
+  ],
+  [
+   "Ce faci dacă adversarul te ține de tricou, iar tu protejezi mingea?",
+   "continui să joc, iar arbitrul decide",
+   [
+    "îl țin și eu",
+    "îl lovesc",
+    "mă opresc și mă cert"
+   ]
+  ],
+  [
+   "Ce rol are piciorul de sprijin la blocarea mingii?",
+   "ne dă echilibru și stă lângă minge",
+   [
+    "lovește mingea înaintea celuilalt picior, cu vârful, ca să o trimită departe",
+    "stă ridicat",
+    "lovește adversarul"
+   ]
+  ],
+  [
+   "De ce nu intrăm cu talpa înainte, spre minge?",
+   "talpa poate lovi gamba adversarului",
+   [
+    "pentru că talpa e prea moale",
+    "ca să nu ne murdărim",
+    "e cea mai bună intrare"
+   ]
+  ],
+  [
+   "Ce face un apărător ca atacantul să meargă spre margine, nu spre poartă?",
+   "se așază puțin într-o parte, lăsând liberă doar marginea",
+   [
+    "se dă la o parte să treacă spre poartă",
+    "îl împinge spre margine cu mâinile, ca să iasă cu mingea afară din teren",
+    "îl ține de mână"
+   ]
+  ],
+  [
+   "Ce greșeală face un atacant care se uită doar la minge când e presat?",
+   "nu vede colegii liberi pentru pasă",
+   [
+    "vede prea bine tot terenul",
+    "nu face nicio greșeală",
+    "protejează prea bine"
+   ]
+  ],
+  [
+   "Ce înseamnă „fără mâini” la protejare?",
+   "nu împingem și nu ținem adversarul",
+   [
+    "nu atingem niciodată mingea",
+    "nu ne mișcăm brațele deloc",
+    "ținem mâinile la spate, obligatoriu"
+   ]
+  ],
+  [
+   "Ce faci dacă vrei să iei mingea, dar adversarul o protejează bine?",
+   "aștept și caut momentul în care o mișcă",
+   [
+    "îl împing din spate, ca să-și piardă echilibrul și să lase mingea liberă",
+    "îl țin de tricou",
+    "îl lovesc la picioare"
+   ]
+  ],
+  [
+   "De ce o deposedare reușită trebuie urmată repede de o pasă sau o conducere?",
+   "adversarii vor încerca imediat s-o ia înapoi",
+   [
+    "adversarii pleacă după deposedare",
+    "ca să ne lăudăm",
+    "nu e nevoie"
+   ]
+  ],
+  [
+   "Ce arată un jucător care cere scuze după un contact neintenționat?",
+   "respect și fair-play",
+   [
+    "slăbiciune și frică de adversarii mai mari",
+    "că a greșit meciul",
+    "nimic"
+   ]
+  ],
+  [
+   "Cum poți exersa protejarea mingii în siguranță?",
+   "cu un coleg, încet, fără mâini",
+   [
+    "cu mulți adversari în jur, care te împing cu toată forța din toate părțile",
+    "fără minge",
+    "cu ochii închiși"
+   ]
+  ],
+  [
+   "Ce înseamnă să protejezi mingea „cu corpul și interiorul labei”?",
+   "corpul ferește, latul ține mingea aproape",
+   [
+    "corpul împinge, vârful lovește mingea departe",
+    "mâinile țin mingea",
+    "genunchii lovesc mingea"
+   ]
+  ],
+  [
+   "De ce nu stă apărătorul prea aproape, lipit de atacant?",
+   "atacantul îl poate ocoli ușor",
+   [
+    "pentru că așa ia mereu mingea",
+    "pentru că e fault",
+    "pentru că e mai ușor"
+   ]
+  ],
+  [
+   "De ce nu stă apărătorul prea departe de atacant?",
+   "atacantul are timp și spațiu să facă ce vrea",
+   [
+    "pentru că așa ia sigur mingea",
+    "pentru că e fault",
+    "nu contează distanța"
+   ]
+  ],
+  [
+   "Ce faci după un fault făcut din greșeală, dacă adversarul s-a lovit?",
+   "mă opresc, îl ajut și îmi cer scuze",
+   [
+    "continui jocul ca și cum nimic nu s-a întâmplat",
+    "spun că a simulat",
+    "râd"
+   ]
+  ],
+  [
+   "Care e diferența dintre a bloca mingea și a lovi adversarul?",
+   "blocajul atinge doar mingea",
+   [
+    "lovirea atinge doar mingea, iar blocajul atinge doar picioarele adversarului",
+    "nu e nicio diferență",
+    "blocajul e fault"
+   ]
+  ],
+  [
+   "Un coleg face des faulturi la deposedare. Ce sfat îi dai?",
+   "să aibă răbdare și să joace doar mingea",
+   [
+    "să intre mai tare, cu talpa înainte, ca adversarii să se sperie de el",
+    "să atace din spate",
+    "să țină de tricou"
+   ]
+  ],
+  [
+   "De ce, la deposedarea din lateral, nu ne aruncăm pe jos?",
+   "ne putem lovi și putem lovi adversarul",
+   [
+    "pentru că așa e mai frumos",
+    "pentru că mingea e sus",
+    "pentru că e mai ușor"
+   ]
+  ],
+  [
+   "Protejarea mingii poate da timp colegilor să se demarce.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Dacă jucătorul lovește întâi adversarul, apoi mingea, tot e fault.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Un apărător prea apropiat de atacant poate fi ocolit ușor.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Intrarea cu talpa înainte este o deposedare corectă.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "După o deposedare reușită, adversarii nu mai încearcă să ia mingea.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Protejarea cu fața la adversar e cea mai sigură.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Presingul înseamnă să-l împingi pe adversar.",
+   "Fals",
+   [
+    "Adevărat"
+   ]
+  ],
+  [
+   "Cererea de scuze după un contact e fair-play.",
+   "Adevărat",
+   [
+    "Fals"
+   ]
+  ],
+  [
+   "Ce face apărătorul cu genunchii când așteaptă clipa potrivită?",
+   "îi ține ușor îndoiți, gata de pornire",
+   [
+    "îi ține întinși și țepeni, ca să pară mai înalt și mai greu de trecut",
+    "îi pune pe pământ",
+    "îi lipește"
+   ]
+  ],
+  [
+   "Ce face atacantul ca să păstreze mingea, dacă doi adversari vin spre el?",
+   "pasează repede unui coleg liber",
+   [
+    "conduce spre ei, cu capul în jos",
+    "se oprește și așteaptă",
+    "ia mingea în mână"
+   ]
+  ],
+  [
+   "Ce înseamnă un apărător „disciplinat”?",
+   "respectă regulile și nu se repede",
+   [
+    "face faulturi des",
+    "nu ascultă de arbitru",
+    "pleacă din apărare"
+   ]
+  ],
+  [
+   "De ce protejarea mingii la marginea terenului e mai grea?",
+   "linia de margine îți taie un drum",
+   [
+    "pentru că mingea e mai grea acolo",
+    "pentru că arbitrul e departe",
+    "nu e mai grea"
+   ]
+  ],
+  [
+   "Cum se poate întoarce un atacant care protejează mingea cu spatele la poartă?",
+   "așteaptă un moment liber, apoi se întoarce cu mingea",
+   [
+    "se întoarce direct prin adversar, împingându-l cu umărul și cu mâinile",
+    "împinge adversarul",
+    "ia mingea în mână"
+   ]
+  ],
+  [
+   "Ce face o echipă care deposedează bine, fără faulturi?",
+   "primește mai puține lovituri libere împotrivă",
+   [
+    "primește mai multe lovituri libere împotrivă, pentru că arbitrul o urmărește",
+    "pierde mereu mingea",
+    "nu poate marca"
+   ]
+  ],
+  [
+   "Ce poate urma după un fault lângă poarta noastră?",
+   "o lovitură periculoasă pentru noi",
+   [
+    "o pauză în care echipa noastră se odihnește și primește un punct",
+    "o lovitură de la colț pentru noi",
+    "nimic"
+   ]
+  ],
+  [
+   "De ce un atacant care protejează bine mingea e prețios pentru echipă?",
+   "ține mingea până vin colegii",
+   [
+    "pierde mingea repede, ca să se odihnească echipa",
+    "face faulturi des",
+    "nu ajută"
+   ]
+  ],
+  [
+   "Ce greșeală face un apărător care se oprește și privește doar picioarele atacantului?",
+   "se lasă păcălit de mișcări",
+   [
+    "ia mingea mereu, pentru că picioarele arată totul",
+    "nu face nicio greșeală",
+    "câștigă timp"
+   ]
+  ],
+  [
+   "Cum alegi între a bloca mingea și a aștepta lângă adversar?",
+   "blochez doar când mingea e la mine aproape",
+   [
+    "blochez mereu, chiar dacă mingea e lipită de piciorul lui",
+    "aștept toată repriza",
+    "împing"
+   ]
+  ],
+  [
+   "De ce protejarea mingii nu înseamnă să stai nemișcat?",
+   "adversarul se mută și trebuie să te muți și tu",
+   [
+    "pentru că stând nemișcat ești mereu protejat perfect",
+    "pentru că așa cere portarul",
+    "nu e adevărat"
+   ]
+  ],
+  [
+   "Ce înseamnă „a juca mingea” la un duel aerian?",
+   "săr spre minge, nu spre adversar",
+   [
+    "săr spre adversar, cu brațele întinse, ca să-l împing",
+    "stau jos",
+    "îl țin"
+   ]
+  ],
+  [
+   "Ce face arbitrul dacă un jucător lovește intenționat adversarul?",
+   "îl sancționează",
+   [
+    "îl felicită pentru curaj în fața tuturor jucătorilor",
+    "nu face nimic",
+    "îi dă mingea"
+   ]
+  ]
+ ]
+}

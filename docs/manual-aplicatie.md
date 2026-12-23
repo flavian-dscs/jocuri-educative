@@ -163,6 +163,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   (o piatră, o statuetă) nu au butonul. Promptul pentru pozele sălilor: `docs/prompt-muzeu-sali.md`.
   Toate cele 84 de exponate au acum ilustrația lor (în sală, pe fișă și în „Cine sunt eu?”), în locul emoji-ului:
   640×640 px, webp, ~79 KB fiecare (originalele aveau 1,9 MB).
+- **⚽ Opționalele de sport (lecții animate)**: Ora de fotbal (CP–IV), Minibaschet și Minihandbal (III–IV), Viitorii
+  olimpioni (IV): 127 de lecții după programele opționalelor (reguli, mișcarea explicată, siguranță, fair-play), cu bănci de
+  întrebări pe trei niveluri. Se aleg ca orice lecție opțională, din lista lecțiilor clasei.
 - **Fișele pentru ședință**: mesajul și observațiile se salvează în cont și se văd de pe orice calculator; observațiile
   unui copil apar și pe fișele tipărite pentru toată clasa.
 - **🧾 ALOP și CFP**: cheltuielile, de la propunere la plată, cu viza CFP, aprobarea directorului, registrul vizelor și

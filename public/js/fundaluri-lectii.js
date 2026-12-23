@@ -243,7 +243,7 @@ const FUNDALURI = {
   engleza: ENGLEZA,
   arte: ARTE,
   muzica: MUZICA,
-  sport: SPORT,
+  sport: SPORT, 'ora-de-fotbal': SPORT, minibaschet: SPORT, minihandbal: SPORT, 'viitorii-olimpioni': SPORT,
 };
 
 export const FUNDAL_PAJISTE = PAJISTE;

@@ -1,0 +1,1407 @@
+{
+ "id": "3-minihandbal-miscarea-in-teren",
+ "titlu": "Poziția fundamentală și mișcarea în teren",
+ "clasa": 3,
+ "materie": "minihandbal",
+ "usor": [
+  [
+   "Din ce poziție pornim la orice acțiune în joc?",
+   "din poziția fundamentală",
+   [
+    "din poziția culcat pe spate, pe saltea",
+    "din poziția șezând, cu picioarele întinse",
+    "din poziția stând într-un singur picior"
+   ]
+  ],
+  [
+   "Cum stau genunchii în poziția fundamentală?",
+   "puțin îndoiți",
+   [
+    "complet întinși și țepeni, ca un băț",
+    "lipiți unul de altul, cu putere",
+    "sprijiniți pe sol, ca în genunchi"
+   ]
+  ],
+  [
+   "Cât de depărtate sunt picioarele în poziția fundamentală?",
+   "cam cât umerii",
+   [
+    "lipite unul de altul, fără niciun spațiu",
+    "foarte mult, ca la o sfoară",
+    "unul în fața celuilalt, cu un metru"
+   ]
+  ],
+  [
+   "Unde stă greutatea corpului în poziția fundamentală?",
+   "pe partea din față a tălpii",
+   [
+    "pe călcâie, cu vârfurile ridicate în aer",
+    "pe un singur picior, celălalt în aer",
+    "pe mâini, sprijinite pe sol"
+   ]
+  ],
+  [
+   "Unde privim în poziția fundamentală?",
+   "la joc",
+   [
+    "în tavan, la luminile sălii",
+    "în pământ, la șireturi",
+    "la spectatorii din tribună, mereu"
+   ]
+  ],
+  [
+   "Cum stau brațele în poziția fundamentală?",
+   "pregătite, puțin în față",
+   [
+    "la spate, prinse una de alta",
+    "în buzunare, ca să nu ne încurce",
+    "ridicate drept în sus, nemișcate"
+   ]
+  ],
+  [
+   "Câte înălțimi are poziția fundamentală în atac?",
+   "două: înaltă și medie",
+   [
+    "cinci: de la culcat la pe vârfuri",
+    "una singură, mereu la fel",
+    "zece, câte una pentru fiecare jucător"
+   ]
+  ],
+  [
+   "Cum e poziția înaltă?",
+   "aproape dreaptă",
+   [
+    "ghemuită, cu genunchii la piept",
+    "culcată pe sol, pe burtă",
+    "aplecată mult, cu mâinile pe sol"
+   ]
+  ],
+  [
+   "Cum e poziția medie?",
+   "cu genunchii mai îndoiți",
+   [
+    "complet dreaptă, fără nicio îndoire",
+    "culcată pe o parte, pe saltea",
+    "pe vârfuri, cu brațele lipite de corp"
+   ]
+  ],
+  [
+   "Ce înseamnă alergarea lansată?",
+   "alergare rapidă, cu pași lungi",
+   [
+    "mers încet, cu pași mici și grei",
+    "stat pe loc, cu picioarele lipite",
+    "săritură într-un picior, pe loc"
+   ]
+  ],
+  [
+   "Când folosim alergarea lansată?",
+   "când pornim pe contraatac",
+   [
+    "când stăm la coadă pentru apă",
+    "când ne legăm șireturile",
+    "când ascultăm explicațiile profesorului"
+   ]
+  ],
+  [
+   "De ce schimbăm direcția în alergare?",
+   "ca să scăpăm de un adversar",
+   [
+    "ca să ne amețim singuri, de distracție",
+    "ca să ajungem mai târziu la minge",
+    "ca să ne lovim de colegi"
+   ]
+  ],
+  [
+   "Ce este schimbarea simplă de direcție?",
+   "o singură schimbare",
+   [
+    "trei schimbări, una după alta, foarte repede",
+    "nicio schimbare, alergăm drept",
+    "o oprire completă, fără pornire"
+   ]
+  ],
+  [
+   "Ce este schimbarea dublă de direcție?",
+   "două schimbări, una după alta",
+   [
+    "o singură schimbare, foarte lentă",
+    "o săritură cu ambele picioare",
+    "o întoarcere cu spatele la joc"
+   ]
+  ],
+  [
+   "Ce picior împinge la schimbarea de direcție?",
+   "piciorul din exterior",
+   [
+    "piciorul care stă ridicat în aer, sus",
+    "niciun picior, ne lăsăm să alunecăm",
+    "mâna, sprijinită de sol"
+   ]
+  ],
+  [
+   "De unde sărim de obicei de pe loc?",
+   "de pe ambele picioare",
+   [
+    "de pe un singur deget de la picior",
+    "de pe genunchi, sprijiniți pe sol",
+    "de pe mâini, ca la roată"
+   ]
+  ],
+  [
+   "De unde ne desprindem la săritura cu elan?",
+   "de pe un picior",
+   [
+    "de pe ambele mâini, ca la stând în mâini",
+    "de pe genunchi, fără elan",
+    "de pe spate, rostogolindu-ne"
+   ]
+  ],
+  [
+   "Ce înseamnă elan?",
+   "pași de alergare înainte de săritură",
+   [
+    "o pauză lungă înainte de săritură",
+    "o săritură fără nicio pregătire",
+    "o oprire bruscă după alergare"
+   ]
+  ],
+  [
+   "Ce este oprirea într-un timp?",
+   "aterizăm pe ambele picioare deodată",
+   [
+    "punem întâi un picior, apoi pe celălalt",
+    "ne oprim căzând pe spate",
+    "ne oprim lovindu-ne de perete"
+   ]
+  ],
+  [
+   "Ce este oprirea în doi timpi?",
+   "un picior, apoi celălalt",
+   [
+    "ambele picioare deodată, cu o săritură",
+    "ne oprim pe genunchi, alunecând",
+    "ne oprim fără să punem picioarele jos"
+   ]
+  ],
+  [
+   "Cum se îndoaie genunchii la oprire?",
+   "se îndoaie ușor",
+   [
+    "rămân complet întinși și țepeni",
+    "se lovesc unul de altul",
+    "se pun pe sol, ca în genunchi"
+   ]
+  ],
+  [
+   "Cum facem primul pas la pornire?",
+   "scurt și rapid",
+   [
+    "foarte lung și foarte încet",
+    "cu spatele, fără să privim",
+    "sărind cât mai sus în aer"
+   ]
+  ],
+  [
+   "Cum ne întoarcem pe loc?",
+   "pe vârful unui picior",
+   [
+    "sărind cu ambele picioare de trei ori",
+    "târând ambele picioare pe sol",
+    "rostogolindu-ne pe saltea"
+   ]
+  ],
+  [
+   "Ce rămâne pe loc la întoarcere?",
+   "un picior",
+   [
+    "ambele picioare, care nu se mișcă deloc",
+    "niciun picior, sărim în aer",
+    "capul, care nu se întoarce"
+   ]
+  ],
+  [
+   "Cu ce seamănă întoarcerea pe un picior?",
+   "cu un compas",
+   [
+    "cu o minge care sare",
+    "cu o mașină care frânează",
+    "cu o pasăre care zboară"
+   ]
+  ],
+  [
+   "De ce stăm cu genunchii îndoiți?",
+   "ca să pornim repede",
+   [
+    "ca să obosim mai repede picioarele",
+    "ca să părem mai scunzi decât suntem",
+    "ca să nu ne mai putem mișca deloc"
+   ]
+  ],
+  [
+   "Poziția fundamentală ne ajută să pornim repede în orice direcție.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "În poziția fundamentală greutatea stă pe călcâie.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Schimbarea dublă de direcție are două schimbări.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "La săritura cu elan ne desprindem de pe un picior.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "La oprirea într-un timp, punem întâi un picior, apoi pe celălalt.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "La întoarcere, un picior rămâne pe loc.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ce facem ca să-l păcălim pe adversar?",
+   "un pas într-o parte, apoi plecăm în cealaltă",
+   [
+    "stăm pe loc și îl așteptăm să ne ia mingea",
+    "alergăm drept spre el, fără nicio schimbare",
+    "ne oprim și ne întoarcem cu spatele la el"
+   ]
+  ],
+  [
+   "Ce face corpul la schimbarea de direcție?",
+   "se apleacă puțin spre direcția nouă",
+   [
+    "stă drept și țeapăn, ca o statuie",
+    "se apleacă înapoi, spre direcția veche",
+    "se culcă pe sol, ca să alunece"
+   ]
+  ],
+  [
+   "Ce facem după o aterizare?",
+   "rămânem în echilibru",
+   [
+    "cădem imediat pe spate, pe parchet",
+    "ne rostogolim de trei ori",
+    "ne punem mâinile pe cap"
+   ]
+  ],
+  [
+   "Când ne trebuie oprirea bruscă?",
+   "când prindem mingea în alergare",
+   [
+    "când dormim în pauza dintre reprize",
+    "când stăm la coadă la apă",
+    "când ascultăm muzica în vestiar"
+   ]
+  ],
+  [
+   "Ce ne ajută să nu alunecăm la schimbarea direcției?",
+   "genunchii îndoiți și piciorul care împinge",
+   [
+    "picioarele țepene și drepte, ca bețele",
+    "pantofii dezlegați, cu șireturile libere",
+    "alergarea pe călcâie, foarte apăsat"
+   ]
+  ],
+  [
+   "Unde e bine să privim când alergăm cu mingea?",
+   "înainte, la joc",
+   [
+    "doar la picioarele noastre, tot timpul",
+    "în tavan, ca să vedem luminile",
+    "spre bancă, la antrenor, mereu"
+   ]
+  ],
+  [
+   "Ce facem după ce ne întoarcem pe loc?",
+   "putem pasa sau porni",
+   [
+    "cădem jos, amețiți de întoarcere",
+    "ne oprim din joc până la pauză",
+    "ne întoarcem din nou de zece ori"
+   ]
+  ],
+  [
+   "Ce poziție luăm când așteptăm o pasă?",
+   "poziția fundamentală înaltă",
+   [
+    "poziția culcat pe burtă, cu brațele întinse",
+    "poziția ghemuit, cu capul între genunchi",
+    "poziția stând pe un picior, cu ochii închiși"
+   ]
+  ],
+  [
+   "Ce poziție luăm când vrem să pornim brusc?",
+   "poziția medie",
+   [
+    "poziția culcat pe spate, relaxați",
+    "poziția drepți, cu călcâiele lipite",
+    "poziția șezând pe bancă"
+   ]
+  ],
+  [
+   "Ce fel de pași facem la alergarea lansată?",
+   "lungi și elastici",
+   [
+    "foarte mici și grei, târâți pe sol",
+    "pași de dans, pe muzică",
+    "pași înapoi, cu spatele"
+   ]
+  ],
+  [
+   "Cum sunt pașii la mers, față de alergarea lansată?",
+   "mai scurți și mai lenți",
+   [
+    "mult mai lungi și mai rapizi",
+    "exact la fel, nu e nicio diferență",
+    "făcuți doar cu spatele, mereu"
+   ]
+  ],
+  [
+   "Ce facem dacă trebuie să oprim repede?",
+   "îndoim genunchii și coborâm corpul",
+   [
+    "ne aruncăm pe jos, cu brațele în față",
+    "ținem picioarele țepene și alunecăm",
+    "ne prindem de colegul de lângă noi"
+   ]
+  ],
+  [
+   "Ce mișcare facem când ne întoarcem cu fața la poartă?",
+   "o întoarcere pe un picior",
+   [
+    "o rostogolire înainte pe parchet",
+    "o săritură în lungime, cu elan",
+    "un sprint înapoi, cu spatele"
+   ]
+  ],
+  [
+   "Cu ce pornim alergarea, ca să fie rapidă?",
+   "cu un pas scurt și rapid",
+   [
+    "cu un pas foarte lung, apoi o pauză",
+    "cu o săritură în sus, pe loc",
+    "cu o întoarcere cu spatele la joc"
+   ]
+  ],
+  [
+   "Ce greșeală face cel care stă cu genunchii întinși?",
+   "pornește mai încet",
+   [
+    "pornește mult mai repede decât toți",
+    "nu face nicio greșeală, așa e corect",
+    "se îndoaie prea mult și obosește"
+   ]
+  ],
+  [
+   "Ce putem face din poziția fundamentală?",
+   "porni, sări, prinde, pasa",
+   [
+    "doar dormi pe teren, liniștiți",
+    "doar sta jos pe parchet, toată ora",
+    "nimic, e doar o poziție de odihnă"
+   ]
+  ],
+  [
+   "Ce înseamnă să fim în echilibru?",
+   "să nu cădem și să fim gata de mișcare",
+   [
+    "să stăm doar pe un deget de la picior",
+    "să cădem frumos pe saltea",
+    "să alergăm cu ochii închiși"
+   ]
+  ],
+  [
+   "Unde ne ducem greutatea când sărim cu elan?",
+   "în sus și înainte",
+   [
+    "doar înapoi, spre poarta noastră",
+    "în jos, spre parchet, cât mai tare",
+    "într-o parte, spre bancă"
+   ]
+  ],
+  [
+   "Ce parte a piciorului atinge prima solul la aterizare?",
+   "vârful",
+   [
+    "călcâiul, cu piciorul întins și țeapăn",
+    "genunchiul, înaintea tălpii",
+    "marginea exterioară a tălpii, strâmb"
+   ]
+  ],
+  [
+   "Ce fel de mișcare este o săritură pe loc, cu ambele picioare?",
+   "săritură de pe loc",
+   [
+    "săritură cu elan, de pe un picior",
+    "oprire în doi timpi, pe loc",
+    "schimbare dublă de direcție, în alergare"
+   ]
+  ]
+ ],
+ "normal": [
+  [
+   "Ce trei lucruri descriu poziția fundamentală?",
+   "picioarele depărtate, genunchii îndoiți, greutatea în față",
+   [
+    "picioarele lipite, genunchii întinși, greutatea pe călcâie",
+    "un picior sus, celălalt jos, brațele la spate",
+    "ochii închiși, brațele încrucișate, capul în jos"
+   ]
+  ],
+  [
+   "De ce greutatea pe partea din față a tălpii ne ajută?",
+   "pornim mai repede, ca un arc",
+   [
+    "ne face să cădem pe spate mai ușor",
+    "ne face să alergăm mult mai încet",
+    "nu ne ajută deloc la mișcare"
+   ]
+  ],
+  [
+   "De ce privim la joc, nu la picioare?",
+   "ca să vedem mingea, colegii și adversarii",
+   [
+    "ca să nu vedem deloc ce se întâmplă în jur",
+    "ca să nu ne uităm la profesor",
+    "ca să ne împiedicăm mai ușor"
+   ]
+  ],
+  [
+   "În atac, când folosim poziția înaltă?",
+   "când așteptăm sau pasăm mingea",
+   [
+    "când ne odihnim culcați pe bancă",
+    "când apărăm poarta, ca portari",
+    "când ne legăm șireturile, jos"
+   ]
+  ],
+  [
+   "În atac, când folosim poziția medie?",
+   "când vrem să pornim brusc",
+   [
+    "când stăm liniștiți la marginea terenului",
+    "când ne întindem pe saltea la final",
+    "când așteptăm să ne cheme profesorul"
+   ]
+  ],
+  [
+   "Cum pornim alergarea lansată?",
+   "din mers, accelerând",
+   [
+    "din culcat, cu o săritură bruscă în sus",
+    "din stat pe loc, cu un pas înapoi",
+    "din șezând, rostogolindu-ne înainte"
+   ]
+  ],
+  [
+   "Ce înseamnă contraatac?",
+   "atac rapid, după ce câștigăm mingea",
+   [
+    "ne întoarcem încet la poarta noastră",
+    "stăm toți în semicercul nostru",
+    "ne oprim jocul ca să ne odihnim"
+   ]
+  ],
+  [
+   "Cum îl păcălim pe adversar cu schimbarea dublă?",
+   "cu un prim pas înșelător",
+   [
+    "alergăm drept spre el și ne oprim",
+    "îi strigăm să se dea la o parte",
+    "îl împingem ca să cadă"
+   ]
+  ],
+  [
+   "Ce greșeală face cel care schimbă direcția cu picioarele țepene?",
+   "poate aluneca și pierde echilibrul",
+   [
+    "schimbă direcția mult mai repede",
+    "nu face nicio greșeală, așa e corect",
+    "se apleacă prea mult spre direcția nouă"
+   ]
+  ],
+  [
+   "Care schimbare de direcție e mai greu de citit de adversar?",
+   "schimbarea dublă",
+   [
+    "schimbarea simplă, făcută foarte lent",
+    "alergarea în linie dreaptă, fără schimbare",
+    "oprirea completă, cu spatele la el"
+   ]
+  ],
+  [
+   "Unde se apleacă corpul la schimbarea de direcție?",
+   "puțin spre direcția nouă",
+   [
+    "înapoi, spre direcția din care venim",
+    "în față, până atingem solul cu mâinile",
+    "nicăieri, corpul stă drept și țeapăn"
+   ]
+  ],
+  [
+   "Ce diferență e între săritura de pe loc și cea cu elan?",
+   "cea cu elan are pași înainte",
+   [
+    "cea de pe loc are o alergare lungă înainte",
+    "nu există nicio diferență între ele",
+    "cea cu elan se face doar cu spatele"
+   ]
+  ],
+  [
+   "La ce aruncare folosim săritura cu elan și bătaie pe un picior?",
+   "la aruncarea din săritură",
+   [
+    "la aruncarea de la margine, cu ambele picioare",
+    "la pasa de pe loc, din poziția înaltă",
+    "la degajarea portarului din semicerc"
+   ]
+  ],
+  [
+   "Ce înseamnă bătaie pe un picior?",
+   "ne desprindem de pe sol cu un singur picior",
+   [
+    "batem din palme înainte de săritură",
+    "lovim mingea cu piciorul înainte de săritură",
+    "aterizăm pe un singur picior, țeapăn"
+   ]
+  ],
+  [
+   "Ce înseamnă bătaie pe ambele picioare?",
+   "sărim cu ambele picioare odată",
+   [
+    "batem cu ambele mâini mingea de sol",
+    "aterizăm doar pe genunchi",
+    "sărim de pe un picior pe celălalt, de zece ori"
+   ]
+  ],
+  [
+   "Când e potrivită oprirea într-un timp?",
+   "când vrem să ne oprim imediat",
+   [
+    "când vrem să alergăm mai repede după minge",
+    "când vrem să cădem pe spate",
+    "când nu vrem să ne mai mișcăm toată ora"
+   ]
+  ],
+  [
+   "Ce rol au genunchii îndoiți la oprire?",
+   "ne țin în echilibru și atenuează frânarea",
+   [
+    "ne fac să alunecăm mai departe pe parchet",
+    "ne împing înapoi, spre poarta noastră",
+    "nu au niciun rol la oprire"
+   ]
+  ],
+  [
+   "De ce primul pas al pornirii e scurt?",
+   "un pas scurt se face mai repede",
+   [
+    "un pas scurt ne face să cădem mereu",
+    "pașii scurți sunt interziși la handbal",
+    "ca să obosim mai repede picioarele"
+   ]
+  ],
+  [
+   "Ce face piciorul pe care ne rotim la întoarcere?",
+   "rămâne pe loc, pe vârf",
+   [
+    "sare în sus și apoi cade departe",
+    "se târăște pe sol, alunecând",
+    "se ridică în aer și rămâne acolo"
+   ]
+  ],
+  [
+   "De ce ne întoarcem pe un picior, nu sărind?",
+   "rămânem pe loc și în echilibru",
+   [
+    "săritura e mereu mai sigură și mai rapidă",
+    "întoarcerea pe un picior e interzisă",
+    "ca să obosim mai mult picioarele"
+   ]
+  ],
+  [
+   "Ce mișcare facem după ce primim mingea cu spatele la poartă?",
+   "o întoarcere pe un picior, spre poartă",
+   [
+    "o rostogolire pe parchet, înainte",
+    "o alergare înapoi, cu spatele",
+    "o săritură în lateral, cu ochii închiși"
+   ]
+  ],
+  [
+   "Un copil stă cu picioarele lipite și genunchii întinși. Ce trebuie să schimbe?",
+   "să îndoaie genunchii",
+   [
+    "să lipească și mai tare picioarele",
+    "să stea pe un singur picior, drept",
+    "să se culce pe sol, relaxat"
+   ]
+  ],
+  [
+   "Un copil pornește greu, cu greutatea pe călcâie. Ce să schimbe?",
+   "să ducă greutatea în față",
+   [
+    "să ducă greutatea și mai mult pe călcâie",
+    "să stea pe un singur călcâi",
+    "să se aplece mult pe spate"
+   ]
+  ],
+  [
+   "Ce mișcări fac parte din mișcarea în teren în atac?",
+   "alergări, sărituri, opriri",
+   [
+    "doar statul pe loc, fără nicio mișcare",
+    "doar aruncările de la margine",
+    "doar mersul înapoi, cu spatele"
+   ]
+  ],
+  [
+   "Ce facem cu brațele la alergarea rapidă?",
+   "le mișcăm înainte și înapoi, pe lângă corp",
+   [
+    "le ținem nemișcate, lipite de corp",
+    "le ținem ridicate drept în sus",
+    "le încrucișăm pe piept"
+   ]
+  ],
+  [
+   "De ce e importantă oprirea în echilibru când avem mingea?",
+   "ca să putem pasa sau arunca bine imediat",
+   [
+    "ca să putem cădea frumos pe jos",
+    "ca să nu mai putem face nimic",
+    "ca să ne putem odihni puțin"
+   ]
+  ],
+  [
+   "Ce mișcare urmează de obicei după alergarea lansată, la contraatac?",
+   "o aruncare la poartă sau o pasă",
+   [
+    "un somn scurt pe banca de rezerve",
+    "o întoarcere înapoi, spre poarta noastră",
+    "o oprire și o pauză de un minut"
+   ]
+  ],
+  [
+   "Unde ne uităm când facem o întoarcere?",
+   "spre locul unde vrem să mergem sau să pasăm",
+   [
+    "în pământ, la piciorul pe care ne rotim",
+    "în tavan, ca să nu ne amețim",
+    "la spectatori, ca să ne vadă"
+   ]
+  ],
+  [
+   "Cum aterizăm după săritura cu elan?",
+   "pe picioare, cu genunchii îndoiți",
+   [
+    "pe spate, cu brațele întinse",
+    "pe un genunchi, apoi pe celălalt",
+    "pe mâini, ca la roată"
+   ]
+  ],
+  [
+   "Ce exercițiu antrenează schimbările de direcție?",
+   "alergare printre jaloane, în zigzag",
+   [
+    "stat pe loc, cu ochii închiși",
+    "aruncări la poartă de pe loc",
+    "alergare în linie dreaptă, foarte lentă"
+   ]
+  ],
+  [
+   "Ce exercițiu antrenează opririle și pornirile?",
+   "opriri și porniri la fluier",
+   [
+    "stat pe bancă tot exercițiul",
+    "săritură în lungime, o singură dată",
+    "rostogoliri pe saltea, fără oprire"
+   ]
+  ],
+  [
+   "Ce face un jucător bun când adversarul îi stă în față?",
+   "schimbă direcția și îl ocolește",
+   [
+    "se oprește și îi dă mingea",
+    "aleargă direct în el, ca să-l dărâme",
+    "se întoarce și pleacă de pe teren"
+   ]
+  ],
+  [
+   "Poziția medie are genunchii mai îndoiți decât poziția înaltă.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Alergarea lansată se face cu pași mici și grei.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "La schimbarea de direcție, piciorul din exterior împinge în sol.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Săritura de pe loc se face de obicei de pe ambele picioare.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Oprirea în doi timpi înseamnă că punem ambele picioare deodată.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Primul pas al pornirii este scurt și rapid.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Câte schimbări de direcție are schimbarea dublă?",
+   "două",
+   [
+    "patru, una după alta",
+    "una singură, foarte lentă",
+    "niciuna, e doar o alergare dreaptă"
+   ]
+  ],
+  [
+   "Ce fel de săritură face un jucător care sare de pe ambele picioare, de pe loc, după o minge înaltă?",
+   "săritură de pe loc",
+   [
+    "săritură cu elan, cu bătaie pe un picior",
+    "oprire în doi timpi",
+    "schimbare simplă de direcție"
+   ]
+  ],
+  [
+   "Ce poziție e mai potrivită pentru o pasă liniștită?",
+   "poziția înaltă",
+   [
+    "poziția culcat pe spate, cu brațele sus",
+    "poziția ghemuit, cu mâinile pe parchet",
+    "poziția într-un picior, cu ochii închiși"
+   ]
+  ],
+  [
+   "Ce picior împinge când schimbi direcția spre stânga?",
+   "dreptul",
+   [
+    "stângul, ridicat în aer și ținut sus",
+    "niciunul, alunecăm pe amândouă",
+    "ambele, sărind cât mai sus în aer"
+   ]
+  ],
+  [
+   "Ce mișcare face un copil care aleargă în zigzag?",
+   "schimbări de direcție",
+   [
+    "opriri în doi timpi, după fiecare pas",
+    "întoarceri pe un picior, pe loc",
+    "sărituri cu elan, de pe ambele mâini"
+   ]
+  ],
+  [
+   "Ce urmează după elan, la săritură?",
+   "bătaia",
+   [
+    "o pauză lungă, de câteva minute",
+    "o oprire completă, cu spatele la poartă",
+    "o rostogolire înainte, pe parchet"
+   ]
+  ],
+  [
+   "De ce brațele ne ajută la săritură?",
+   "ne trag în sus",
+   [
+    "ne trag în jos, spre parchet, mai tare",
+    "ne fac să cădem pe spate",
+    "nu ne ajută deloc la nicio săritură"
+   ]
+  ],
+  [
+   "Ce oprire folosim când venim foarte repede?",
+   "în doi timpi",
+   [
+    "fără nicio îndoire a genunchilor, țepeni",
+    "pe un singur călcâi, cu piciorul drept",
+    "căzând pe spate, cu brațele întinse"
+   ]
+  ],
+  [
+   "Ce înseamnă să pornim din loc?",
+   "să începem să alergăm",
+   [
+    "să ne așezăm jos pe parchet, să ne odihnim",
+    "să ne oprim brusc din alergarea rapidă",
+    "să sărim înapoi, cu spatele la joc"
+   ]
+  ],
+  [
+   "De ce nu ne încrucișăm picioarele la pornire?",
+   "ne putem împiedica",
+   [
+    "așa alergăm mereu mult mai repede",
+    "e cea mai bună poziție de pornire",
+    "ca să arătăm mai frumos în fața colegilor"
+   ]
+  ],
+  [
+   "Ce face un copil care vrea să sară după o minge înaltă, de pe loc?",
+   "îndoaie genunchii și sare",
+   [
+    "stă pe vârfuri, cu genunchii întinși",
+    "se apleacă înapoi și cade pe spate",
+    "se culcă pe parchet și așteaptă mingea"
+   ]
+  ],
+  [
+   "Un copil aleargă și se oprește cu picioarele țepene. Ce riscă?",
+   "să cadă",
+   [
+    "să se oprească mult mai frumos",
+    "să sară automat mai sus",
+    "să alerge mai repede după aceea"
+   ]
+  ],
+  [
+   "În ce poziție ne pregătim să sărim?",
+   "medie",
+   [
+    "culcat, cu fața în jos, pe parchet",
+    "stând drept, cu genunchii complet întinși",
+    "șezând, cu picioarele întinse înainte"
+   ]
+  ],
+  [
+   "Ce exercițiu ne învață întoarcerile?",
+   "rotiri pe un picior, la semnal",
+   [
+    "statul nemișcat, cu ochii închiși, pe loc",
+    "alergarea în linie dreaptă, foarte lentă",
+    "aruncările la poartă, fără nicio mișcare"
+   ]
+  ],
+  [
+   "Când pornim pe contraatac, ce alergare folosim?",
+   "alergarea lansată",
+   [
+    "mersul încet, cu pași mici și grei",
+    "alergarea cu spatele, privind bancă",
+    "săritul într-un picior, pe loc"
+   ]
+  ]
+ ],
+ "greu": [
+  [
+   "Un jucător aleargă spre stânga, apoi pleacă brusc spre dreapta, apoi iar spre stânga. Câte schimbări a făcut?",
+   "două, adică o schimbare dublă",
+   [
+    "una, adică o schimbare simplă",
+    "trei, adică nicio schimbare",
+    "niciuna, a alergat doar drept"
+   ]
+  ],
+  [
+   "Un jucător primește mingea alergând și aterizează pe ambele picioare odată. Ce oprire a făcut?",
+   "oprirea într-un timp",
+   [
+    "oprirea în doi timpi",
+    "o întoarcere pe un picior",
+    "o schimbare dublă de direcție"
+   ]
+  ],
+  [
+   "Un jucător primește mingea și pune întâi stângul, apoi dreptul. Ce oprire a făcut?",
+   "oprirea în doi timpi",
+   [
+    "oprirea într-un timp",
+    "săritura cu elan",
+    "alergarea lansată"
+   ]
+  ],
+  [
+   "De ce oprirea într-un timp ne lasă să alegem orice picior pentru întoarcere?",
+   "ambele picioare au aterizat deodată",
+   [
+    "pentru că am aterizat pe un singur picior",
+    "pentru că nu ne mai putem mișca",
+    "pentru că arbitrul ne alege piciorul"
+   ]
+  ],
+  [
+   "De ce poziția fundamentală e numită fundamentală?",
+   "din ea pornesc toate acțiunile de joc",
+   [
+    "pentru că e cea mai comodă poziție de odihnă",
+    "pentru că o folosește doar portarul",
+    "pentru că se face doar la sfârșitul meciului"
+   ]
+  ],
+  [
+   "Un jucător e în poziția înaltă și vrea să sară după o minge. Ce face mai întâi?",
+   "coboară în poziția medie, îndoind genunchii",
+   [
+    "se ridică pe vârfuri, cu genunchii întinși",
+    "se așază pe sol, ca să se odihnească",
+    "se întoarce cu spatele la minge"
+   ]
+  ],
+  [
+   "De ce nu e bine să alergăm mereu în linie dreaptă în atac?",
+   "adversarul ne citește ușor drumul",
+   [
+    "linia dreaptă e interzisă la handbal",
+    "ca să nu obosim deloc în meci",
+    "pentru că mingea nu poate zbura drept"
+   ]
+  ],
+  [
+   "Ce trebuie să facă piciorul din exterior la o schimbare de direcție spre dreapta?",
+   "piciorul stâng împinge puternic în sol",
+   [
+    "piciorul drept stă în aer, ridicat",
+    "ambele picioare se lipesc și alunecă",
+    "piciorul stâng se ridică și rămâne sus"
+   ]
+  ],
+  [
+   "De ce corpul se apleacă puțin în direcția nouă?",
+   "ca greutatea să meargă unde plecăm",
+   [
+    "ca să cădem mai ușor pe parchet",
+    "ca să ne vadă mai bine arbitrul",
+    "ca să alergăm mai încet după schimbare"
+   ]
+  ],
+  [
+   "Ce legătură e între săritura cu elan și aruncarea din săritură?",
+   "elanul ne ridică pentru aruncare",
+   [
+    "nu există nicio legătură între ele",
+    "aruncarea din săritură se face mereu de pe loc",
+    "săritura cu elan se face doar în apărare"
+   ]
+  ],
+  [
+   "Un copil sare cu elan, dar se desprinde de pe ambele picioare și pierde viteza. Ce să schimbe?",
+   "să facă bătaia pe un singur picior",
+   [
+    "să sară de pe genunchi",
+    "să nu mai facă deloc elan",
+    "să se oprească înainte de săritură"
+   ]
+  ],
+  [
+   "De ce aterizăm cu genunchii îndoiți după o săritură înaltă?",
+   "genunchii atenuează șocul aterizării",
+   [
+    "genunchii întinși atenuează mai bine șocul",
+    "pentru că așa sărim din nou mai sus",
+    "pentru că așa cere doar arbitrul"
+   ]
+  ],
+  [
+   "Un jucător cu mingea face o întoarcere și mută ambele picioare. Ce risc are?",
+   "să greșească regula pașilor",
+   [
+    "să marcheze sigur un gol frumos",
+    "să fie lăudat de arbitru",
+    "nu are niciun risc"
+   ]
+  ],
+  [
+   "De ce la întoarcere piciorul pe care ne rotim nu se ridică?",
+   "ca să nu facem pași în plus",
+   [
+    "ca să ne rotim mai încet și mai greu",
+    "pentru că piciorul acela e obosit",
+    "ca să sărim mai sus după întoarcere"
+   ]
+  ],
+  [
+   "Ce diferență e între poziția fundamentală în atac și în apărare?",
+   "în atac avem două înălțimi, în apărare trei",
+   [
+    "sunt identice, fără nicio diferență",
+    "în atac stăm mereu culcați",
+    "în apărare nu avem nicio poziție"
+   ]
+  ],
+  [
+   "Un jucător pornește în alergare lansată, dar se uită doar la picioare. Ce greșeală face?",
+   "nu vede jocul, colegii și mingea",
+   [
+    "aleargă mult prea repede pentru meci",
+    "se uită prea mult la poartă",
+    "nu face nicio greșeală"
+   ]
+  ],
+  [
+   "De ce alergarea lansată are pași elastici?",
+   "ne dau viteză",
+   [
+    "pașii elastici ne fac mai lenți",
+    "ca să facem mai mult zgomot cu tălpile",
+    "pentru că așa obosim mai repede"
+   ]
+  ],
+  [
+   "Ce combinație de mișcări folosește un jucător care scapă de adversar și primește mingea?",
+   "schimbare de direcție, apoi oprire",
+   [
+    "oprire, apoi culcare pe sol",
+    "săritură pe loc, apoi rostogolire",
+    "stat pe loc, apoi întoarcere cu spatele"
+   ]
+  ],
+  [
+   "Ce mișcare ajută un jucător care primește mingea cu spatele la poartă să arunce?",
+   "întoarcerea pe un picior, spre poartă",
+   [
+    "o rostogolire înainte",
+    "o săritură înapoi, cu ochii închiși",
+    "o alergare lansată, cu spatele"
+   ]
+  ],
+  [
+   "Ce greșeală face un copil care aterizează și cade în față?",
+   "nu și-a păstrat echilibrul",
+   [
+    "a îndoit genunchii prea mult",
+    "a aterizat prea frumos și prea sigur",
+    "nu face nicio greșeală, așa e normal"
+   ]
+  ],
+  [
+   "De ce schimbarea dublă e mai bună decât cea simplă când adversarul e foarte aproape?",
+   "primul pas îl păcălește și câștigăm spațiu",
+   [
+    "schimbarea simplă îl păcălește mereu mai bine",
+    "adversarul aproape nu poate fi păcălit",
+    "ca să obosim mai repede adversarul"
+   ]
+  ],
+  [
+   "Ce face un jucător după o oprire în doi timpi, dacă vrea să se întoarcă?",
+   "se rotește pe piciorul pus primul",
+   [
+    "se rotește pe ambele picioare, sărind",
+    "se oprește complet și așteaptă",
+    "aleargă înainte, fără să se întoarcă"
+   ]
+  ],
+  [
+   "De ce porțile și liniile pot fi folosite ca repere la exerciții de mișcare?",
+   "ne arată unde ne oprim",
+   [
+    "ca să ne lovim de ele în timpul exercițiului",
+    "pentru că nu au niciun alt rol",
+    "ca să ne ascundem după ele"
+   ]
+  ],
+  [
+   "Un jucător aleargă repede și vrea să se oprească. Ce oprire e mai sigură pentru echilibru?",
+   "oprirea în doi timpi, cu genunchii îndoiți",
+   [
+    "oprirea fără să îndoim genunchii",
+    "oprirea pe un singur călcâi",
+    "oprirea alunecând pe genunchi"
+   ]
+  ],
+  [
+   "De ce un pas lung la pornire ne face mai lenți?",
+   "durează mai mult și ne dezechilibrează",
+   [
+    "un pas lung e mereu cel mai rapid",
+    "pașii lungi sunt interziși la pornire",
+    "nu ne face mai lenți niciodată"
+   ]
+  ],
+  [
+   "Ce înseamnă să accelerăm?",
+   "să alergăm tot mai repede",
+   [
+    "să alergăm din ce în ce mai încet",
+    "să ne oprim brusc",
+    "să mergem cu spatele"
+   ]
+  ],
+  [
+   "Ce poziție are un jucător care stă gata să primească o pasă și să pornească imediat?",
+   "poziția medie, cu greutatea în față",
+   [
+    "poziția culcat, cu brațele întinse",
+    "poziția drepți, cu călcâiele lipite",
+    "poziția ghemuit, cu ochii închiși"
+   ]
+  ],
+  [
+   "Ce face un jucător ca să sară cât mai sus de pe loc?",
+   "îndoaie genunchii, apoi împinge puternic în sol",
+   [
+    "ține genunchii întinși și se ridică pe vârfuri",
+    "se apleacă înapoi și sare pe spate",
+    "sare de pe un singur deget"
+   ]
+  ],
+  [
+   "Ce mișcare urmează după ce am prins mingea dintr-o săritură?",
+   "aterizare, apoi pasă",
+   [
+    "cădere pe spate și rostogolire",
+    "o nouă săritură, fără să aterizăm",
+    "alergare cu mingea zece pași"
+   ]
+  ],
+  [
+   "Care dintre acestea NU face parte din mișcarea în teren a atacantului?",
+   "culcatul pe sol în timpul fazei",
+   [
+    "alergarea lansată",
+    "schimbarea de direcție",
+    "oprirea în doi timpi"
+   ]
+  ],
+  [
+   "Care dintre acestea este o greșeală la poziția fundamentală?",
+   "greutatea pe călcâie",
+   [
+    "genunchii puțin îndoiți",
+    "privirea la joc",
+    "picioarele depărtate cât umerii"
+   ]
+  ],
+  [
+   "Care dintre acestea e corect despre întoarcere?",
+   "un picior rămâne pe loc, pe vârf",
+   [
+    "ambele picioare sar deodată",
+    "se face doar cu spatele la joc",
+    "se face doar culcat"
+   ]
+  ],
+  [
+   "Care dintre acestea e corect despre săritura cu elan?",
+   "are pași înainte",
+   [
+    "se face doar de pe loc, fără pași",
+    "se face pe genunchi",
+    "se face cu ochii închiși"
+   ]
+  ],
+  [
+   "Care dintre acestea e corect despre schimbarea simplă?",
+   "are o singură schimbare de direcție",
+   [
+    "are trei schimbări, una după alta",
+    "nu schimbă niciodată direcția",
+    "se face doar de pe loc"
+   ]
+  ],
+  [
+   "Ce exercițiu combină pornirea, oprirea și întoarcerea?",
+   "alerg, mă opresc, mă întorc",
+   [
+    "stau pe loc până la fluierul final",
+    "arunc mingea în tavan de zece ori",
+    "dorm pe saltea la sfârșitul orei"
+   ]
+  ],
+  [
+   "De ce exersăm mișcările fără minge întâi?",
+   "ca să le învățăm bine",
+   [
+    "ca să nu mai folosim deloc mingea",
+    "pentru că mingea e interzisă la ore",
+    "ca să ne plictisim înainte de joc"
+   ]
+  ],
+  [
+   "De ce echilibrul e important după fiecare oprire?",
+   "putem pasa imediat",
+   [
+    "ca să putem cădea mai ușor pe jos",
+    "ca să stăm nemișcați până la pauză",
+    "echilibrul nu contează la handbal"
+   ]
+  ],
+  [
+   "În poziția fundamentală, brațele sunt pregătite să primească mingea.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Schimbarea de direcție se face mai sigur cu genunchii îndoiți.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "La alergarea lansată privim mereu doar în pământ.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Elanul ne ajută să sărim mai sus și mai departe.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Întoarcerea se face sărind cu ambele picioare de pe sol.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Oprirea într-un timp și oprirea în doi timpi sunt același lucru.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Ce face un jucător înainte să schimbe direcția spre stânga?",
+   "încarcă greutatea pe piciorul drept și împinge",
+   [
+    "ridică piciorul drept și stă pe stângul țeapăn",
+    "se oprește complet și se uită la bancă",
+    "se apleacă spre dreapta și cade"
+   ]
+  ],
+  [
+   "Ce înseamnă că mișcările trebuie să fie economice?",
+   "fără mișcări inutile",
+   [
+    "cu cât mai multe mișcări inutile",
+    "doar mișcări foarte lente",
+    "doar mișcări făcute pe loc"
+   ]
+  ],
+  [
+   "De ce schimbarea de direcție se face cu genunchii îndoiți?",
+   "ca să nu alunecăm",
+   [
+    "ca să alergăm mult mai încet după schimbare",
+    "ca să ne vadă mai bine arbitrul meciului",
+    "ca să cădem mai ușor pe parchet"
+   ]
+  ],
+  [
+   "Un copil face schimbarea dublă, dar adversarul nu se lasă păcălit. Ce poate îmbunătăți?",
+   "primul pas, mai convingător",
+   [
+    "să alerge drept spre adversar, fără schimbări",
+    "să se oprească și să-i dea mingea",
+    "să facă schimbarea cu ochii închiși"
+   ]
+  ],
+  [
+   "De ce alergarea cu pași mici e bună înainte de o schimbare de direcție?",
+   "ne dă control",
+   [
+    "ne face mult mai lenți și dezechilibrați",
+    "ne face să alunecăm mai ușor pe parchet",
+    "nu are nicio legătură cu schimbarea direcției"
+   ]
+  ],
+  [
+   "Ce mișcare urmează după oprirea în doi timpi, în joc?",
+   "o pasă sau o aruncare",
+   [
+    "un somn scurt pe banca de rezerve",
+    "o nouă alergare cu mingea, zece pași",
+    "o rostogolire înapoi, pe parchet"
+   ]
+  ],
+  [
+   "De ce în poziția medie e mai ușor să sărim?",
+   "genunchii sunt deja îndoiți",
+   [
+    "genunchii sunt complet întinși și țepeni",
+    "greutatea e mult pe călcâie, înapoi",
+    "brațele sunt prinse la spate, strâns"
+   ]
+  ],
+  [
+   "Care e greșeala la o pornire cu un pas înapoi?",
+   "pierdem timp",
+   [
+    "câștigăm mereu mult timp față de adversar",
+    "nu e nicio greșeală, așa se pornește",
+    "ne face mult mai rapizi decât toți"
+   ]
+  ],
+  [
+   "Ce mișcare a atacantului ajută la scăparea de marcaj?",
+   "schimbarea de direcție",
+   [
+    "statul pe loc, lângă adversar, nemișcat",
+    "culcatul pe parchet, ca să nu fie văzut",
+    "alergarea doar în linie dreaptă, încet"
+   ]
+  ],
+  [
+   "Ce greșeală face un copil care aterizează pe călcâie după o săritură?",
+   "lovește solul prea tare",
+   [
+    "aterizează prea moale și prea sigur",
+    "nu face nicio greșeală, așa se aterizează",
+    "îndoaie genunchii prea mult, ca un arc"
+   ]
+  ],
+  [
+   "De ce exersăm opririle atât în doi timpi, cât și într-un timp?",
+   "le folosim în situații diferite",
+   [
+    "una dintre ele este interzisă la handbal",
+    "sunt exact același lucru, cu nume diferite",
+    "ca să ne plictisim mai puțin la ore"
+   ]
+  ]
+ ]
+}

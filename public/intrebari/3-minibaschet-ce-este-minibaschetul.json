@@ -1,0 +1,1560 @@
+{
+ "id": "3-minibaschet-ce-este-minibaschetul",
+ "titlu": "Ce este minibaschetul? Echipa, terenul, coșul și mingea",
+ "clasa": 3,
+ "materie": "minibaschet",
+ "usor": [
+  [
+   "Ce este minibaschetul?",
+   "baschetul pentru copii",
+   [
+    "un joc cu mingea de fotbal",
+    "un joc de masă cu zaruri",
+    "un concurs de înot"
+   ],
+   "Minibaschetul e baschet simplificat, pentru copii."
+  ],
+  [
+   "Cine joacă minibaschet?",
+   "băieții și fetele",
+   [
+    "doar băieții mai înalți",
+    "doar fetele din clasa a IV-a",
+    "doar adulții"
+   ],
+   "Echipele sunt mixte."
+  ],
+  [
+   "Cu ce jucăm mingea la minibaschet?",
+   "cu mâinile",
+   [
+    "cu piciorul",
+    "cu capul",
+    "cu o paletă"
+   ],
+   "Mingea de baschet se joacă doar cu mâinile."
+  ],
+  [
+   "Unde încercăm să aruncăm mingea?",
+   "în coșul celeilalte echipe",
+   [
+    "în propriul nostru coș, de aproape",
+    "în tribună, la spectatori",
+    "sub banca rezervelor"
+   ],
+   "Înscriem în coșul adversarilor."
+  ],
+  [
+   "Câți jucători are o echipă în teren?",
+   "5",
+   [
+    "11",
+    "2",
+    "7"
+   ],
+   "În teren sunt câte cinci jucători din fiecare echipă."
+  ],
+  [
+   "Echipele de minibaschet sunt mixte. Ce înseamnă asta?",
+   "joacă și băieți, și fete",
+   [
+    "joacă doar băieți",
+    "joacă doar fete, câte cinci",
+    "joacă și copiii, și profesorii"
+   ],
+   "Mixt înseamnă amestecat: băieți și fete."
+  ],
+  [
+   "Câți jucători poate avea, cel mult, o echipă?",
+   "12",
+   [
+    "30",
+    "5",
+    "50"
+   ],
+   "Cel mult 12 jucători."
+  ],
+  [
+   "Câți jucători trebuie să aibă, cel puțin, o echipă?",
+   "8",
+   [
+    "1",
+    "25",
+    "3"
+   ],
+   "Cel puțin 8 jucători."
+  ],
+  [
+   "Unde stau jucătorii care nu sunt în teren?",
+   "pe bancă, la rezerve",
+   [
+    "în vestiar, toată ora",
+    "în tribună, cu spectatorii",
+    "acasă"
+   ],
+   "Rezervele stau pe bancă și așteaptă să intre."
+  ],
+  [
+   "Ce formă are terenul de minibaschet?",
+   "dreptunghi",
+   [
+    "cerc",
+    "triunghi",
+    "romb"
+   ],
+   "Terenul este un dreptunghi."
+  ],
+  [
+   "Cât de lung este terenul de minibaschet?",
+   "28 de metri",
+   [
+    "2 metri",
+    "100 de metri",
+    "8 metri"
+   ],
+   "Terenul are 28 de metri lungime."
+  ],
+  [
+   "Cât de lat este terenul de minibaschet?",
+   "15 metri",
+   [
+    "1 metru",
+    "60 de metri",
+    "4 metri"
+   ],
+   "Terenul are 15 metri lățime."
+  ],
+  [
+   "Câte coșuri are terenul?",
+   "două, câte unul la fiecare capăt",
+   [
+    "unul singur, la mijloc",
+    "patru, în colțuri",
+    "niciunul"
+   ],
+   "La fiecare capăt este câte un coș."
+  ],
+  [
+   "Ce este coșul?",
+   "un inel cu plasă, prins de panou",
+   [
+    "o cutie de carton, pusă pe podea",
+    "un cerc desenat pe perete",
+    "o poartă cu plasă"
+   ],
+   "Coșul este un inel cu plasă."
+  ],
+  [
+   "Cum se numește placa de care e prins inelul?",
+   "panou",
+   [
+    "fileu",
+    "poartă",
+    "tablă de șah"
+   ],
+   "Inelul este prins de panou."
+  ],
+  [
+   "Ce număr are mingea de minibaschet?",
+   "5",
+   [
+    "1",
+    "12",
+    "9"
+   ],
+   "Folosim mingea numărul 5."
+  ],
+  [
+   "Mingea de minibaschet este, față de cea a adulților...",
+   "mai mică și mai ușoară",
+   [
+    "mai mare și mai grea",
+    "la fel de mare și de grea",
+    "pătrată"
+   ],
+   "Mingea nr. 5 e pe măsura mâinilor noastre."
+  ],
+  [
+   "Ce înseamnă să driblezi?",
+   "să bați mingea de podea cu o mână",
+   [
+    "să lovești mingea cu piciorul",
+    "să ții mingea strâns sub braț, alergând",
+    "să arunci mingea în tavan"
+   ],
+   "Driblingul înseamnă să bați mingea de podea."
+  ],
+  [
+   "Minibaschetul are reguli mai simple decât baschetul adulților.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "E un baschet simplificat."
+  ],
+  [
+   "La minibaschet joacă doar băieții.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Echipele sunt mixte."
+  ],
+  [
+   "Mingea de minibaschet se lovește cu piciorul.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Mingea se joacă doar cu mâinile."
+  ],
+  [
+   "Ce trebuie să fie mereu în teren, din fiecare echipă?",
+   "cel puțin o fată",
+   [
+    "cel puțin trei antrenori",
+    "cel puțin zece băieți",
+    "o minge de rezervă"
+   ],
+   "Regula cere cel puțin o fată în teren."
+  ],
+  [
+   "Cine poate fi coechipierul tău la minibaschet?",
+   "o fată sau un băiat din echipă",
+   [
+    "doar un băiat mai mare",
+    "doar arbitrul",
+    "doar un adult"
+   ],
+   "Fetele și băieții joacă împreună."
+  ],
+  [
+   "Ce facem cu mingea ca s-o dăm unui coleg?",
+   "o pasăm",
+   [
+    "o ascundem",
+    "o lovim cu piciorul",
+    "o ținem sub tricou"
+   ],
+   "Pasa trimite mingea la coleg."
+  ],
+  [
+   "Pe ce se joacă minibaschetul?",
+   "pe un teren cu două coșuri",
+   [
+    "pe un teren cu două porți",
+    "pe o masă cu fileu",
+    "într-o piscină"
+   ],
+   "Terenul are câte un coș la fiecare capăt."
+  ],
+  [
+   "Ce linii sunt la capetele terenului, sub coșuri?",
+   "liniile de fund",
+   [
+    "liniile laterale",
+    "linia de mijloc",
+    "liniile de start"
+   ],
+   "La capete sunt liniile de fund."
+  ],
+  [
+   "Ce linie împarte terenul în două jumătăți?",
+   "linia de mijloc",
+   [
+    "linia de fund",
+    "linia laterală",
+    "linia de sosire"
+   ],
+   "Linia de mijloc împarte terenul."
+  ],
+  [
+   "Liniile de pe lungimea terenului se numesc...",
+   "linii laterale",
+   [
+    "linii de fund",
+    "linii de mijloc",
+    "linii de poartă"
+   ],
+   "Pe lungime sunt liniile laterale."
+  ],
+  [
+   "Pentru cine este gândit minibaschetul?",
+   "pentru copii",
+   [
+    "pentru bunici",
+    "pentru sportivii adulți",
+    "pentru animale"
+   ],
+   "Minibaschetul e baschetul copiilor."
+  ],
+  [
+   "Mingea de minibaschet este rotundă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mingea de baschet e rotundă."
+  ],
+  [
+   "Coșul de minibaschet poate fi mai jos decât cel al adulților.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pentru copii, coșul poate fi coborât."
+  ],
+  [
+   "Ce faci ca să înscrii un coș?",
+   "arunci mingea prin inel",
+   [
+    "lovești panoul cu palma",
+    "treci linia de fund cu mingea",
+    "atingi plasa cu mâna"
+   ],
+   "Coșul se înscrie când mingea trece prin inel."
+  ],
+  [
+   "Unde e prins coșul?",
+   "de un panou, sus",
+   [
+    "pe podea, în mijlocul terenului",
+    "pe banca rezervelor",
+    "pe linia de mijloc"
+   ],
+   "Inelul e prins de panou, sus."
+  ],
+  [
+   "Câte echipe joacă într-un meci de minibaschet?",
+   "două",
+   [
+    "una",
+    "patru",
+    "zece"
+   ],
+   "Două echipe joacă una împotriva celeilalte."
+  ],
+  [
+   "Ce are inelul coșului atârnat de el?",
+   "o plasă",
+   [
+    "o minge",
+    "un steag",
+    "un clopoțel"
+   ],
+   "Inelul are plasă."
+  ],
+  [
+   "Cu ce culoare sunt desenate, de obicei, liniile terenului?",
+   "cu o culoare care se vede bine",
+   [
+    "cu cretă invizibilă",
+    "nu sunt desenate deloc",
+    "cu apă"
+   ],
+   "Liniile trebuie să se vadă bine."
+  ],
+  [
+   "Ce face un jucător de minibaschet cu mingea?",
+   "o pasează, o driblează și o aruncă",
+   [
+    "o lovește cu piciorul spre poartă",
+    "o ține în brațe și fuge cu ea",
+    "o lovește cu racheta"
+   ],
+   "Pasăm, driblăm, aruncăm la coș."
+  ],
+  [
+   "De ce folosim o minge mai mică la minibaschet?",
+   "ca s-o stăpânim mai bine",
+   [
+    "ca să se piardă mai ușor",
+    "ca să nu se vadă",
+    "ca să sară mai puțin"
+   ],
+   "Mâinile noastre sunt mai mici."
+  ],
+  [
+   "De ce e coborât coșul pentru copii?",
+   "ca să putem înscrie mai ușor",
+   [
+    "ca să-l atingem cu capul",
+    "ca să nu-l mai vedem",
+    "ca să fie mai greu"
+   ],
+   "Coșul pe măsura noastră."
+  ],
+  [
+   "Minibaschetul se joacă în echipă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Jucăm cinci contra cinci."
+  ],
+  [
+   "Echipa are voie să joace fără nicio fată în teren.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cel puțin o fată trebuie să fie în teren."
+  ],
+  [
+   "Ce joc seamănă cel mai mult cu minibaschetul?",
+   "baschetul",
+   [
+    "fotbalul",
+    "tenisul",
+    "șahul"
+   ],
+   "Minibaschetul e baschet pentru copii."
+  ],
+  [
+   "Cine stă pe bancă în timpul meciului?",
+   "rezervele",
+   [
+    "arbitrul principal",
+    "spectatorii",
+    "mingile"
+   ],
+   "Rezervele așteaptă pe bancă."
+  ],
+  [
+   "Ce cuvânt se potrivește pentru o echipă cu fete și băieți?",
+   "mixtă",
+   [
+    "goală",
+    "dublă",
+    "mică"
+   ],
+   "O echipă mixtă are fete și băieți."
+  ],
+  [
+   "Terenul de minibaschet are linii desenate pe el.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Liniile arată marginile și jumătățile terenului."
+  ],
+  [
+   "Care e scopul jocului de minibaschet?",
+   "să înscrii coșuri și să joci în echipă",
+   [
+    "să alergi singur cât mai mult",
+    "să ții mingea cât mai mult timp în mâini",
+    "să lovești panoul cu mâna"
+   ],
+   "Echipa încearcă să înscrie coșuri."
+  ],
+  [
+   "Ce minge folosim la minibaschet?",
+   "mingea de baschet nr. 5",
+   [
+    "mingea de fotbal",
+    "mingea de tenis",
+    "mingea de handbal"
+   ],
+   "Folosim mingea de baschet nr. 5."
+  ],
+  [
+   "Cine conduce meciul de minibaschet?",
+   "arbitrul",
+   [
+    "căpitanul echipei",
+    "spectatorii",
+    "jucătorul cel mai înalt"
+   ],
+   "Arbitrul conduce meciul."
+  ],
+  [
+   "Unde se joacă de obicei minibaschetul?",
+   "în sală sau pe un teren de baschet",
+   [
+    "în piscină",
+    "pe gheață, cu patine",
+    "pe un teren de golf, cu iarbă"
+   ],
+   "Avem nevoie de teren cu coșuri."
+  ],
+  [
+   "Câte jumătăți de teren are terenul de minibaschet?",
+   "două",
+   [
+    "trei",
+    "patru",
+    "cinci"
+   ],
+   "Linia de mijloc împarte terenul în două."
+  ],
+  [
+   "Ce faci când un coleg îți pasează mingea?",
+   "o prind cu ambele mâini",
+   [
+    "mă feresc de ea",
+    "o lovesc cu piciorul",
+    "o las să cadă"
+   ],
+   "Prindem mingea cu ambele mâini."
+  ],
+  [
+   "O echipă de minibaschet poate avea 10 jucători.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Între 8 și 12 jucători."
+  ],
+  [
+   "Mingea de minibaschet e mai grea decât cea a adulților.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "E mai ușoară."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce înseamnă „baschet simplificat”?",
+   "baschet cu reguli mai ușoare",
+   [
+    "baschet fără minge",
+    "baschet jucat cu piciorul, pe iarbă",
+    "baschet fără coșuri"
+   ],
+   "Minibaschetul are reguli mai simple."
+  ],
+  [
+   "O echipă are 12 jucători. Câți stau pe bancă, dacă în teren sunt 5?",
+   "7",
+   [
+    "5",
+    "12",
+    "2"
+   ],
+   "12 – 5 = 7."
+  ],
+  [
+   "O echipă are 8 jucători. Câți sunt pe bancă, cu 5 în teren?",
+   "3",
+   [
+    "8",
+    "5",
+    "1"
+   ],
+   "8 – 5 = 3."
+  ],
+  [
+   "Câți jucători sunt în teren, în total, din ambele echipe?",
+   "10",
+   [
+    "5",
+    "24",
+    "8"
+   ],
+   "5 + 5 = 10."
+  ],
+  [
+   "O echipă are 6 jucători. Respectă regulamentul?",
+   "nu, trebuie cel puțin 8",
+   [
+    "da, sunt destui",
+    "da, 6 e numărul maxim de jucători",
+    "nu, trebuie exact 20"
+   ],
+   "O echipă are între 8 și 12 jucători."
+  ],
+  [
+   "O echipă vrea să aibă 15 jucători. E voie?",
+   "nu, cel mult 12",
+   [
+    "da, oricâți",
+    "da, dar doar băieți",
+    "nu, cel mult 6"
+   ],
+   "Numărul maxim este 12."
+  ],
+  [
+   "În teren, o echipă are 5 băieți și nicio fată. E corect?",
+   "nu, trebuie cel puțin o fată",
+   [
+    "da, e voie oricum",
+    "da, dacă au mingea în mâini",
+    "nu, trebuie să fie 5 fete"
+   ],
+   "Regula cere cel puțin o fată în teren."
+  ],
+  [
+   "În teren sunt 3 băieți și 2 fete. Se respectă regula fetelor?",
+   "da, e cel puțin o fată",
+   [
+    "nu, trebuie 5 fete",
+    "nu, trebuie doar băieți",
+    "nu, trebuie 4 fete"
+   ],
+   "Cel puțin o fată: 2 fete sunt destule."
+  ],
+  [
+   "De ce cere regulamentul cel puțin o fată în teren?",
+   "ca toți copiii să joace împreună",
+   [
+    "ca jocul să fie mai lent",
+    "ca băieții să stea mai mult pe bancă",
+    "ca arbitrul să numere mai ușor"
+   ],
+   "Minibaschetul e un joc pentru toți copiii."
+  ],
+  [
+   "Care sunt dimensiunile terenului de minibaschet?",
+   "28 de metri pe 15 metri",
+   [
+    "100 de metri pe 60 de metri",
+    "10 metri pe 5 metri",
+    "40 de metri pe 20 de metri"
+   ],
+   "Terenul are 28 × 15 m."
+  ],
+  [
+   "Cât de mic poate fi, cel mult, terenul într-o sală mai mică?",
+   "24 de metri pe 12 metri",
+   [
+    "5 metri pe 3 metri",
+    "50 de metri pe 30 de metri",
+    "10 metri pe 10 metri"
+   ],
+   "Cel puțin 24 × 12 m."
+  ],
+  [
+   "Ce este mai lung la teren?",
+   "lungimea, de 28 de metri",
+   [
+    "lățimea, de 15 metri",
+    "sunt la fel de lungi",
+    "linia de mijloc"
+   ],
+   "28 m e mai mult decât 15 m."
+  ],
+  [
+   "La ce înălțime e inelul coșului, la adulți?",
+   "3 metri și 5 centimetri",
+   [
+    "10 metri",
+    "1 metru și 20 de centimetri",
+    "50 de centimetri"
+   ],
+   "Inelul e la 3,05 m."
+  ],
+  [
+   "Cât de jos poate fi coborât coșul pentru copii, cel mult?",
+   "până la 2 metri și 60 de centimetri",
+   [
+    "până la 1 metru",
+    "până pe podea, lângă linia de fund",
+    "până la 50 de centimetri"
+   ],
+   "Coșul nu coboară sub 2,60 m."
+  ],
+  [
+   "Ce rol are panoul?",
+   "ține inelul și ajută mingea să ricoșeze în coș",
+   [
+    "oprește jucătorii să alerge prea repede",
+    "arată scorul meciului, pe ecran",
+    "ține plasa pe podea, sub coș"
+   ],
+   "Mingea poate atinge panoul și intra în coș."
+  ],
+  [
+   "De ce stăpânim mai bine mingea nr. 5?",
+   "e mai mică și mai ușoară",
+   [
+    "e mai grea și mai mare",
+    "e pătrată, nu se rostogolește",
+    "e făcută din sticlă"
+   ],
+   "Mingea e pe măsura mâinilor noastre."
+  ],
+  [
+   "Ce linii delimitează lungimea terenului?",
+   "liniile laterale",
+   [
+    "liniile de fund",
+    "linia de mijloc",
+    "liniile de aruncare"
+   ],
+   "Liniile laterale sunt pe lungime."
+  ],
+  [
+   "Coșurile se află deasupra căror linii?",
+   "liniilor de fund",
+   [
+    "liniilor laterale",
+    "liniei de mijloc",
+    "băncii rezervelor"
+   ],
+   "Coșurile sunt la capete, lângă liniile de fund."
+  ],
+  [
+   "Ce împarte linia de mijloc?",
+   "terenul în două jumătăți",
+   [
+    "echipa în două grupe",
+    "mingea în două",
+    "meciul în patru perioade"
+   ],
+   "Linia de mijloc separă cele două jumătăți."
+  ],
+  [
+   "Prin ce se deosebește minibaschetul de baschetul adulților?",
+   "coș mai jos, minge mai mică, reguli simple",
+   [
+    "se joacă fără coș",
+    "se joacă cu piciorul",
+    "nu are echipe"
+   ],
+   "Totul e potrivit pentru copii."
+  ],
+  [
+   "Ce face o echipă când are mingea?",
+   "atacă și încearcă să înscrie",
+   [
+    "stă pe loc și așteaptă fluierul",
+    "o dă imediat adversarului",
+    "se așază pe bancă"
+   ],
+   "Echipa cu mingea atacă."
+  ],
+  [
+   "Ce face o echipă când adversarii au mingea?",
+   "se apără, să nu primească coș",
+   [
+    "pleacă de pe teren",
+    "aruncă la propriul coș, ca să scape",
+    "se odihnește pe bancă"
+   ],
+   "Echipa fără minge se apără."
+  ],
+  [
+   "Ana are 9 ani și joacă baschet cu băieții din clasă. Ce joacă ea?",
+   "minibaschet, în echipă mixtă",
+   [
+    "fotbal, în echipă de fete",
+    "handbal, singură",
+    "tenis, în pereche"
+   ],
+   "Minibaschetul e joc mixt pentru copii."
+  ],
+  [
+   "Ce înseamnă rezervă, la minibaschet?",
+   "jucător care așteaptă să intre",
+   [
+    "jucător care nu poate juca deloc",
+    "jucător care arbitrează",
+    "jucător din altă echipă"
+   ],
+   "Rezervele intră la schimbări."
+  ],
+  [
+   "Mingea de minibaschet are numărul 5. Ce minge e mai mare?",
+   "mingea adulților",
+   [
+    "mingea nr. 5",
+    "o minge de ping-pong",
+    "o minge de tenis"
+   ],
+   "Mingea adulților e mai mare decât nr. 5."
+  ],
+  [
+   "Ce parte a coșului ține mingea să nu cadă repede prin inel?",
+   "plasa",
+   [
+    "panoul",
+    "podeaua",
+    "linia de fund"
+   ],
+   "Plasa încetinește mingea."
+  ],
+  [
+   "De ce sunt desenate linii pe teren?",
+   "ca să știm marginile și jumătățile terenului",
+   [
+    "ca să decoreze sala",
+    "ca să alunece mingea mai repede pe podea",
+    "ca să nu jucăm"
+   ],
+   "Liniile arată unde se joacă."
+  ],
+  [
+   "Pe teren sunt 10 jucători. Câte echipe sunt?",
+   "două, a câte cinci jucători",
+   [
+    "zece, a câte un jucător",
+    "cinci, a câte doi jucători",
+    "una, de zece jucători"
+   ],
+   "Două echipe a câte 5."
+  ],
+  [
+   "Echipa ta are 11 jucători. E corect?",
+   "da, între 8 și 12",
+   [
+    "nu, prea mulți",
+    "nu, prea puțini",
+    "da, dar doar în pauză"
+   ],
+   "11 e între 8 și 12."
+  ],
+  [
+   "Echipa ta are 7 jucători. Ce lipsește ca să respecte regulamentul?",
+   "încă cel puțin un jucător",
+   [
+    "încă cinci arbitri",
+    "o minge mai mare",
+    "un coș în plus, la mijlocul terenului"
+   ],
+   "Minimum 8 jucători."
+  ],
+  [
+   "Terenul are 28 de metri lungime. Cât are o jumătate de teren?",
+   "14 metri",
+   [
+    "28 de metri",
+    "7 metri",
+    "56 de metri"
+   ],
+   "28 : 2 = 14."
+  ],
+  [
+   "Mingea a intrat prin inel de sus în jos. Ce s-a întâmplat?",
+   "s-a înscris un coș",
+   [
+    "s-a terminat meciul",
+    "s-a făcut o schimbare",
+    "mingea a ieșit afară"
+   ],
+   "Coșul e reușit când mingea trece prin inel."
+  ],
+  [
+   "La minibaschet, fetele și băieții...",
+   "joacă în aceeași echipă",
+   [
+    "joacă pe terenuri separate",
+    "nu joacă deloc împreună",
+    "joacă doar unii împotriva altora"
+   ],
+   "Echipele sunt mixte."
+  ],
+  [
+   "Care dintre acestea NU face parte din teren?",
+   "tribuna",
+   [
+    "linia de mijloc",
+    "liniile laterale",
+    "liniile de fund"
+   ],
+   "Tribuna e pentru spectatori."
+  ],
+  [
+   "Care dintre acestea face parte din coș?",
+   "inelul",
+   [
+    "fluierul",
+    "banca",
+    "cronometrul"
+   ],
+   "Coșul are inel și plasă."
+  ],
+  [
+   "Cum arată panoul?",
+   "o placă dreptunghiulară",
+   [
+    "o minge mare",
+    "un cerc pe podea",
+    "un steag"
+   ],
+   "Panoul e o placă dreptunghiulară."
+  ],
+  [
+   "Câte fete pot fi în teren, într-o echipă?",
+   "una sau mai multe, chiar toate cinci",
+   [
+    "niciuna",
+    "doar una, niciodată mai multe în același timp",
+    "doar zece"
+   ],
+   "Regula cere cel puțin una."
+  ],
+  [
+   "Mingea nr. 5 este folosită de...",
+   "copiii de la minibaschet",
+   [
+    "jucătorii de fotbal",
+    "jucătorii de tenis",
+    "jucătorii de golf"
+   ],
+   "Minibaschetul folosește mingea nr. 5."
+  ],
+  [
+   "De ce coșul nu poate fi coborât oricât?",
+   "ca jocul să rămână tot baschet",
+   [
+    "ca să nu-l vadă nimeni",
+    "ca să nu se strice podeaua sălii de sport",
+    "ca să nu mai intre mingea"
+   ],
+   "Coșul rămâne la cel puțin 2,60 m."
+  ],
+  [
+   "Ce trei lucruri facem cu mingea la minibaschet?",
+   "pase, dribling, aruncări la coș",
+   [
+    "șuturi, goluri, cornere",
+    "servicii, ași, ghemuri",
+    "sărituri, înot, cățărare"
+   ],
+   "Pasăm, driblăm, aruncăm."
+  ],
+  [
+   "Câte coșuri apără fiecare echipă?",
+   "unul, coșul propriu",
+   [
+    "două coșuri",
+    "niciunul",
+    "toate coșurile din sală"
+   ],
+   "Fiecare echipă își apără coșul."
+  ],
+  [
+   "Terenul are 15 metri lățime. Lungimea e cu cât mai mare?",
+   "cu 13 metri",
+   [
+    "cu 15 metri",
+    "cu 2 metri",
+    "cu 28 de metri"
+   ],
+   "28 – 15 = 13."
+  ],
+  [
+   "Dacă sala are doar 24 de metri lungime, putem juca minibaschet?",
+   "da, e lungimea minimă",
+   [
+    "nu, terenul e prea mic",
+    "doar fără coșuri",
+    "doar cu mingea de fotbal"
+   ],
+   "Minimul e 24 × 12 m."
+  ],
+  [
+   "Ce linie trece mingea când iese pe lângă coș, la capătul terenului?",
+   "linia de fund",
+   [
+    "linia de mijloc",
+    "linia de pornire",
+    "linia de sosire"
+   ],
+   "La capete sunt liniile de fund."
+  ],
+  [
+   "Ce linie trece mingea când iese pe lungimea terenului?",
+   "linia laterală",
+   [
+    "linia de fund",
+    "linia de mijloc",
+    "linia coșului"
+   ],
+   "Pe lungime sunt liniile laterale."
+  ],
+  [
+   "Cum ajută minibaschetul copiii?",
+   "se mișcă, se distrează și învață să joace în echipă",
+   [
+    "stau mult pe scaun",
+    "învață doar să citească",
+    "se ceartă mai des"
+   ],
+   "Minibaschetul e mișcare și colaborare."
+  ],
+  [
+   "Ce minge e potrivită pentru un copil de clasa a III-a, la baschet?",
+   "mingea nr. 5",
+   [
+    "mingea medicinală",
+    "mingea de volei",
+    "mingea de tenis"
+   ],
+   "Mingea nr. 5 e mingea minibaschetului."
+  ],
+  [
+   "Dacă un coș e la 2 metri și 60 de centimetri, e potrivit pentru minibaschet?",
+   "da, e înălțimea minimă pentru copii",
+   [
+    "nu, e prea înalt",
+    "nu, trebuie pus pe podea",
+    "nu, trebuie la 10 metri"
+   ],
+   "2,60 m e înălțimea minimă."
+  ],
+  [
+   "Cine poate juca în aceeași echipă de minibaschet cu tine?",
+   "colegele și colegii tăi",
+   [
+    "doar băieți de la alt sport",
+    "doar copii mai mari de 18 ani",
+    "doar profesorii"
+   ],
+   "Echipe mixte de copii."
+  ],
+  [
+   "De ce stau unii jucători pe bancă?",
+   "pentru că în teren sunt doar câte 5",
+   [
+    "pentru că sunt pedepsiți",
+    "pentru că nu au voie să joace deloc în meci",
+    "pentru că e pauza"
+   ],
+   "Doar 5 joacă deodată; ceilalți așteaptă schimbarea."
+  ],
+  [
+   "Ce face mingea când o driblezi?",
+   "lovește podeaua și revine în mână",
+   [
+    "rămâne lipită de podea",
+    "zboară spre tavan și se oprește acolo",
+    "se rostogolește departe"
+   ],
+   "La dribling mingea revine în palmă."
+  ],
+  [
+   "Inelul la 3,05 m este înălțimea pentru...",
+   "baschetul adulților",
+   [
+    "minibaschet, obligatoriu",
+    "grădiniță",
+    "fotbal"
+   ],
+   "Adulții joacă la 3,05 m; copiii pot juca mai jos."
+  ]
+ ],
+ "greu": [
+  [
+   "O echipă are 12 jucători, dintre care 4 fete. Câți băieți are?",
+   "8",
+   [
+    "4",
+    "12",
+    "16"
+   ],
+   "12 – 4 = 8."
+  ],
+  [
+   "O echipă are 9 jucători. Câți jucători mai poate primi, cel mult?",
+   "3",
+   [
+    "9",
+    "1",
+    "5"
+   ],
+   "Maximul e 12: 12 – 9 = 3."
+  ],
+  [
+   "O echipă are 5 jucători. Câți îi mai trebuie ca să respecte minimul?",
+   "3",
+   [
+    "5",
+    "7",
+    "1"
+   ],
+   "Minimul e 8: 8 – 5 = 3."
+  ],
+  [
+   "Câți jucători pot fi, cel mult, la un meci, în ambele echipe?",
+   "24",
+   [
+    "12",
+    "10",
+    "16"
+   ],
+   "12 + 12 = 24."
+  ],
+  [
+   "Câți jucători trebuie să fie, cel puțin, la un meci, în ambele echipe?",
+   "16",
+   [
+    "8",
+    "10",
+    "24"
+   ],
+   "8 + 8 = 16."
+  ],
+  [
+   "Cu câți metri e mai lung terenul standard decât cel minim?",
+   "cu 4 metri",
+   [
+    "cu 2 metri",
+    "cu 12 metri",
+    "cu 28 de metri"
+   ],
+   "28 – 24 = 4."
+  ],
+  [
+   "Cu câți metri e mai lat terenul standard decât cel minim?",
+   "cu 3 metri",
+   [
+    "cu 15 metri",
+    "cu 12 metri",
+    "cu 1 metru"
+   ],
+   "15 – 12 = 3."
+  ],
+  [
+   "Cu cât e coborât coșul de 2,60 m față de cel de 3,05 m?",
+   "cu 45 de centimetri",
+   [
+    "cu 1 metru",
+    "cu 5 centimetri",
+    "cu 2 metri și 60 de centimetri"
+   ],
+   "305 – 260 = 45 cm."
+  ],
+  [
+   "Un teren are 20 de metri pe 10 metri. E bun pentru minibaschet?",
+   "nu, e mai mic decât minimul",
+   [
+    "da, e terenul standard",
+    "da, e cel mai mare teren permis de regulament",
+    "nu, e prea mare"
+   ],
+   "Minimul e 24 × 12 m."
+  ],
+  [
+   "Un teren are 26 de metri pe 14 metri. E bun pentru minibaschet?",
+   "da, e între minim și standard",
+   [
+    "nu, e prea mic",
+    "nu, e mai mare decât terenul standard",
+    "doar dacă nu are linii"
+   ],
+   "Între 24 × 12 și 28 × 15."
+  ],
+  [
+   "Echipa are 4 fete și 3 băieți. Ce e greșit?",
+   "sunt doar 7 jucători, sub minimul de 8",
+   [
+    "nu sunt destule fete",
+    "sunt prea mulți jucători în echipă, peste maximul de 12",
+    "nu e nimic greșit"
+   ],
+   "Minimul e 8 jucători."
+  ],
+  [
+   "În teren, echipa ta are 4 băieți și o fată. Fata iese și intră un băiat. Ce se întâmplă?",
+   "nu mai e nicio fată, regula nu e respectată",
+   [
+    "regula e respectată",
+    "echipa primește un punct",
+    "meciul se termină"
+   ],
+   "Trebuie să rămână cel puțin o fată."
+  ],
+  [
+   "Ce combinație e corectă în teren, pentru o echipă?",
+   "3 băieți și 2 fete",
+   [
+    "5 băieți și nicio fată",
+    "6 băieți și o fată",
+    "2 băieți și o fată"
+   ],
+   "5 jucători, cel puțin o fată."
+  ],
+  [
+   "Ce combinație NU e corectă în teren?",
+   "5 băieți",
+   [
+    "4 băieți și o fată",
+    "5 fete",
+    "2 băieți și 3 fete"
+   ],
+   "Fără nicio fată, regula nu e respectată."
+  ],
+  [
+   "Ce combinație de jucători poate avea o echipă înscrisă?",
+   "10 jucători, dintre care 3 fete",
+   [
+    "14 jucători, toți băieți",
+    "6 jucători, dintre care 2 fete",
+    "20 de jucători, dintre care 10 fete"
+   ],
+   "Între 8 și 12 jucători."
+  ],
+  [
+   "De ce e important ca terenul să aibă liniile bine desenate?",
+   "ca să știm când mingea iese din teren",
+   [
+    "ca să alunecăm mai ușor pe podea",
+    "ca să fie colorată sala, ca la petrecere",
+    "nu e important"
+   ],
+   "Liniile arată marginile terenului."
+  ],
+  [
+   "Mingea a trecut linia laterală. Unde e mingea?",
+   "în afara terenului",
+   [
+    "în coș",
+    "la mijlocul terenului",
+    "sub panou, în teren"
+   ],
+   "Linia laterală e marginea pe lungime."
+  ],
+  [
+   "Ce se află la ambele capete ale terenului?",
+   "câte o linie de fund și câte un coș",
+   [
+    "câte o poartă de fotbal, cu portar",
+    "câte o bancă de rezerve și o tribună mare",
+    "câte o linie de mijloc"
+   ],
+   "Coșurile sunt la capete."
+  ],
+  [
+   "Câți metri parcurgi dacă mergi o dată pe toate liniile de margine ale terenului de 28 pe 15 metri?",
+   "86 de metri",
+   [
+    "43 de metri",
+    "420 de metri",
+    "56 de metri"
+   ],
+   "28 + 15 + 28 + 15 = 86 m."
+  ],
+  [
+   "Ce lucru NU se schimbă de la baschetul adulților la minibaschet?",
+   "se joacă tot cu mâinile, la coș",
+   [
+    "înălțimea coșului rămâne mereu 3,05 m",
+    "mingea rămâne aceeași",
+    "echipele sunt doar de băieți"
+   ],
+   "Se joacă tot cu mâinile, la coș."
+  ],
+  [
+   "De ce minibaschetul e potrivit pentru copii?",
+   "coș, minge, teren și reguli pe măsura lor",
+   [
+    "pentru că nu are reguli deloc",
+    "pentru că se joacă doar de adulți, iar copiii privesc",
+    "pentru că se joacă fără minge"
+   ],
+   "Totul e adaptat copiilor."
+  ],
+  [
+   "Care afirmație despre echipa de minibaschet e corectă?",
+   "are între 8 și 12 jucători",
+   [
+    "are mereu exact 5 jucători",
+    "are între 20 și 30 de jucători",
+    "are doar băieți"
+   ],
+   "5 în teren, 8–12 în total."
+  ],
+  [
+   "Care afirmație despre coș e corectă?",
+   "inelul e prins de panou și are plasă",
+   [
+    "coșul e pe podea, la mijlocul terenului",
+    "coșul e o poartă cu plasă",
+    "coșul se mută de la un capăt la altul în timpul meciului"
+   ],
+   "Inel cu plasă, prins de panou."
+  ],
+  [
+   "Care afirmație despre mingea nr. 5 e corectă?",
+   "e mai mică și mai ușoară decât a adulților",
+   [
+    "e cea mai grea minge din sala de sport",
+    "e minge de fotbal",
+    "se joacă doar cu piciorul, ca la fotbal"
+   ],
+   "Mingea nr. 5 e pentru copii."
+  ],
+  [
+   "Un antrenor pune coșul la 2 metri. Respectă regulamentul?",
+   "nu, minimul e 2,60 m",
+   [
+    "da, e perfect",
+    "da, oricât de jos",
+    "nu, trebuie la 5 metri"
+   ],
+   "Coșul nu coboară sub 2,60 m."
+  ],
+  [
+   "De ce e bine să știi dimensiunile terenului?",
+   "ca să înțelegi unde se joacă și cât alergi",
+   [
+    "ca să-l poți muta în altă sală",
+    "ca să știi dinainte câte coșuri vor intra",
+    "nu folosește la nimic"
+   ],
+   "Ne orientăm mai bine pe teren."
+  ],
+  [
+   "Ce urmează după 8 jucători, în regula echipei?",
+   "8 e numărul minim; poți avea până la 12",
+   [
+    "8 e numărul maxim de jucători dintr-o echipă",
+    "8 sunt jucătorii din teren",
+    "8 sunt arbitrii"
+   ],
+   "Între 8 și 12 jucători."
+  ],
+  [
+   "Doi copii spun: „Baschetul e doar pentru băieți.” Ce le răspunzi, după regulament?",
+   "minibaschetul se joacă în echipe mixte",
+   [
+    "au dreptate",
+    "doar fetele joacă baschet",
+    "doar adulții joacă"
+   ],
+   "Echipele sunt mixte."
+  ],
+  [
+   "Ce face plasa coșului?",
+   "încetinește mingea și arată că a intrat",
+   [
+    "ține panoul prins de perete",
+    "prinde jucătorii care sar prea sus",
+    "oprește mingea să atingă inelul"
+   ],
+   "Plasa arată clar coșul reușit."
+  ],
+  [
+   "Ce poți face cu panoul când arunci la coș?",
+   "să-l folosești ca mingea să ricoșeze în inel",
+   [
+    "să-l lovești cu palma",
+    "să-l muți mai aproape",
+    "să te urci pe el"
+   ],
+   "Mingea poate ricoșa de la panou în coș."
+  ],
+  [
+   "De ce nu jucăm minibaschet cu mingea adulților?",
+   "e prea mare și prea grea pentru mâinile noastre",
+   [
+    "e prea mică",
+    "e pătrată și nu sare deloc de pe podea",
+    "se sparge ușor"
+   ],
+   "Mingea nr. 5 e potrivită copiilor."
+  ],
+  [
+   "În ce jumătate a terenului e coșul pe care îl atacăm?",
+   "în jumătatea adversarilor",
+   [
+    "în jumătatea noastră",
+    "pe linia de mijloc, între echipe",
+    "în afara terenului"
+   ],
+   "Atacăm coșul celeilalte echipe."
+  ],
+  [
+   "În ce jumătate a terenului e coșul pe care îl apărăm?",
+   "în jumătatea noastră",
+   [
+    "în jumătatea adversarilor",
+    "pe tribună",
+    "pe linia laterală"
+   ],
+   "Ne apărăm propriul coș."
+  ],
+  [
+   "O echipă are 12 jucători și 5 în teren. Câți sunt rezerve?",
+   "7",
+   [
+    "12",
+    "17",
+    "5"
+   ],
+   "12 – 5 = 7."
+  ],
+  [
+   "Două echipe au câte 10 jucători. Câți stau pe bănci în timpul jocului?",
+   "10",
+   [
+    "20",
+    "5",
+    "0"
+   ],
+   "Fiecare are 5 pe bancă: 5 + 5 = 10."
+  ],
+  [
+   "Ce cuvânt NU descrie minibaschetul?",
+   "joc individual, fără echipă",
+   [
+    "joc de echipă",
+    "joc pentru copii, cu reguli simple",
+    "joc mixt"
+   ],
+   "Minibaschetul e joc de echipă."
+  ],
+  [
+   "Care e diferența dintre lungime și lățime, la terenul minim de 24 pe 12 metri?",
+   "12 metri",
+   [
+    "24 de metri",
+    "36 de metri",
+    "2 metri"
+   ],
+   "24 – 12 = 12."
+  ],
+  [
+   "Lungimea terenului standard e aproape cât...",
+   "două lățimi ale terenului",
+   [
+    "o lățime a terenului",
+    "zece lățimi ale terenului",
+    "o minge"
+   ],
+   "15 + 15 = 30, aproape de 28."
+  ],
+  [
+   "Ce înseamnă să joci „în echipă mixtă”?",
+   "fete și băieți joacă împreună",
+   [
+    "toți jucătorii au aceeași înălțime",
+    "se joacă două sporturi deodată",
+    "echipa nu are căpitan"
+   ],
+   "Mixt: băieți și fete."
+  ],
+  [
+   "Dacă toate cele 5 fete ale echipei ies din teren, ce trebuie să facă antrenorul?",
+   "să bage din nou cel puțin o fată",
+   [
+    "nimic, e voie",
+    "să oprească meciul definitiv și să plece acasă",
+    "să joace cu 4 jucători"
+   ],
+   "Cel puțin o fată în teren."
+  ],
+  [
+   "De ce minibaschetul are reguli mai simple?",
+   "ca toți copiii să le înțeleagă și să joace",
+   [
+    "ca meciul să dureze mai mult",
+    "ca arbitrul să nu mai vină la meci",
+    "ca să nu înscrie nimeni"
+   ],
+   "Regulile sunt pe înțelesul copiilor."
+  ],
+  [
+   "Ce element al terenului ajută arbitrul să decidă dacă mingea a ieșit?",
+   "liniile de margine",
+   [
+    "coșul",
+    "banca rezervelor de lângă teren",
+    "plasa"
+   ],
+   "Liniile marchează marginea terenului."
+  ],
+  [
+   "Mingea ricoșează din panou și trece prin inel. Este coș?",
+   "da",
+   [
+    "nu"
+   ],
+   "Mingea trecută prin inel înseamnă coș."
+  ],
+  [
+   "Dacă terenul ar avea 30 de metri lungime, ar fi mai lung decât cel standard?",
+   "da, cu 2 metri",
+   [
+    "nu, e mai scurt",
+    "da, cu 30 de metri",
+    "e la fel"
+   ],
+   "30 – 28 = 2."
+  ],
+  [
+   "Ce trebuie să conțină o echipă de minibaschet ca să joace corect?",
+   "8–12 jucători și fete, ca să aibă mereu una în teren",
+   [
+    "doar 5 băieți",
+    "20 de jucători",
+    "doar fete, cel puțin 15"
+   ],
+   "Echipa mixtă, 8–12 jucători."
+  ],
+  [
+   "Care e ordinea corectă, de la mic la mare?",
+   "mingea nr. 5, coșul la 2,60 m, terenul de 28 m",
+   [
+    "terenul, coșul, mingea",
+    "coșul, terenul, mingea",
+    "mingea, terenul, coșul"
+   ],
+   "Mingea e cea mai mică, terenul cel mai mare."
+  ],
+  [
+   "Ce greșeală face cine spune „la minibaschet coșul e mereu la 3,05 m”?",
+   "pentru copii poate fi coborât, până la 2,60 m",
+   [
+    "coșul e mereu la 5 m",
+    "coșul e pus pe podea",
+    "nu greșește nimic"
+   ],
+   "Pentru copii coșul poate fi mai jos."
+  ],
+  [
+   "De ce se joacă minibaschetul doar cu mâinile?",
+   "pentru că e baschet: pasăm, driblăm și aruncăm cu mâinile",
+   [
+    "pentru că piciorul e mai slab",
+    "pentru că așa e mai lent",
+    "pentru că nu avem picioare"
+   ],
+   "Baschetul e joc cu mâinile."
+  ],
+  [
+   "Ce înseamnă că minibaschetul e un joc „simplificat”?",
+   "regulile sunt mai puține și mai ușoare",
+   [
+    "jocul nu are deloc reguli",
+    "se joacă fără minge, doar cu alergări",
+    "se joacă de unul singur"
+   ],
+   "Mai simplu, pe înțelesul copiilor."
+  ],
+  [
+   "Echipa are 3 fete și 6 băieți. Câte fete pot fi pe bancă, dacă în teren e o singură fată?",
+   "2",
+   [
+    "3",
+    "0",
+    "6"
+   ],
+   "3 – 1 = 2."
+  ],
+  [
+   "O sală are 25 de metri pe 13 metri. Putem amenaja un teren de minibaschet?",
+   "da, e peste minimul de 24 pe 12",
+   [
+    "nu, e prea mică",
+    "doar dacă meciul se joacă afară, în curte",
+    "nu, trebuie exact 28 pe 15"
+   ],
+   "Minimul e 24 × 12 m."
+  ],
+  [
+   "Ce element NU ține de minibaschet?",
+   "poarta cu portar",
+   [
+    "panoul",
+    "inelul cu plasă",
+    "mingea nr. 5"
+   ],
+   "La baschet nu avem porți."
+  ]
+ ]
+}

@@ -1,0 +1,1443 @@
+{
+ "id": "0-ora-de-fotbal-mers-alergare-sarituri",
+ "titlu": "Mersul, alergarea și săriturile micului fotbalist",
+ "clasa": 0,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Cum mergem ca o pisică?",
+   "pe vârfuri",
+   [
+    "pe călcâie, apăsat",
+    "în patru labe, repede"
+   ],
+   "Pe vârfuri pășim ușor.",
+   "🐈"
+  ],
+  [
+   "La mersul pe vârfuri, călcâiele sunt...",
+   "ridicate",
+   [
+    "lipite de sol",
+    "în mâini"
+   ],
+   "Ridicăm călcâiele."
+  ],
+  [
+   "La mersul ghemuit, genunchii sunt...",
+   "îndoiți",
+   [
+    "întinși de tot",
+    "ridicați la cer"
+   ],
+   "Mersul ghemuit e cu genunchii îndoiți."
+  ],
+  [
+   "La mersul ghemuit, spatele este...",
+   "drept",
+   [
+    "cocoșat tare",
+    "întors pe dos"
+   ],
+   "Spatele rămâne drept."
+  ],
+  [
+   "Pasul fandat este un pas...",
+   "mare, înainte",
+   [
+    "mic, înapoi",
+    "pe loc, în sus"
+   ],
+   "Pasul fandat e un pas mare înainte."
+  ],
+  [
+   "La pasul fandat, genunchiul din față este...",
+   "îndoit",
+   [
+    "întins",
+    "pe jos"
+   ],
+   "Îndoim genunchiul din față."
+  ],
+  [
+   "Pasul adăugat se face...",
+   "într-o parte",
+   [
+    "cu ochii închiși",
+    "pe o mână"
+   ],
+   "Pășim lateral, apoi aducem celălalt picior."
+  ],
+  [
+   "La pasul adăugat, celălalt picior vine...",
+   "lângă primul",
+   [
+    "peste cap",
+    "în spate, departe"
+   ],
+   "Picioarele se apropie."
+  ],
+  [
+   "Când alergăm, privim...",
+   "înainte",
+   [
+    "în sus, la nori",
+    "înapoi, peste umăr"
+   ],
+   "Privim înainte ca să nu ne ciocnim."
+  ],
+  [
+   "Ce păstrăm față de colegi când alergăm?",
+   "distanța",
+   [
+    "mingea în mână",
+    "ochii închiși"
+   ],
+   "Păstrăm distanța ca să nu ne lovim."
+  ],
+  [
+   "Alergarea ușoară e mereu la fel de...",
+   "repede",
+   [
+    "tristă",
+    "zgomotoasă"
+   ],
+   "Tempo uniform: la fel de repede."
+  ],
+  [
+   "Alergarea accelerată e tot mai...",
+   "rapidă",
+   [
+    "înceată",
+    "liniștită"
+   ],
+   "Pornim încet și alergăm tot mai repede."
+  ],
+  [
+   "Ce ocolim când alergăm?",
+   "jaloanele",
+   [
+    "mingea din mână",
+    "aerul"
+   ],
+   "Jaloanele le ocolim.",
+   "🔺"
+  ],
+  [
+   "Jaloanele le dărâmăm?",
+   "nu",
+   [
+    "da"
+   ],
+   "Le ocolim fără să le atingem.",
+   "🔺"
+  ],
+  [
+   "Ce facem la semnul profesorului?",
+   "schimbăm direcția",
+   [
+    "ne culcăm",
+    "plecăm acasă"
+   ],
+   "La semn ne schimbăm direcția."
+  ],
+  [
+   "Cum sărim pe loc?",
+   "în sus, pe loc",
+   [
+    "în lateral, departe",
+    "înapoi, pe spate"
+   ],
+   "Săritura pe loc e în sus."
+  ],
+  [
+   "La săritura în lungime, sărim...",
+   "înainte",
+   [
+    "înapoi",
+    "în jos"
+   ],
+   "Săritura în lungime e înainte."
+  ],
+  [
+   "Cu ce picioare pornim la săritura în lungime?",
+   "cu amândouă",
+   [
+    "cu unul singur",
+    "cu niciunul"
+   ],
+   "De pe loc, cu ambele picioare."
+  ],
+  [
+   "Ce balansăm la săritura în lungime?",
+   "brațele",
+   [
+    "capul",
+    "urechile"
+   ],
+   "Brațele ne ajută să sărim departe."
+  ],
+  [
+   "Peste ce sărim?",
+   "peste un obstacol mic",
+   [
+    "peste un coleg",
+    "peste un zid înalt"
+   ],
+   "Sărim doar peste obstacole mici."
+  ],
+  [
+   "Cum aterizăm?",
+   "ușor",
+   [
+    "pe burtă",
+    "pe spate"
+   ],
+   "Aterizăm ușor, pe vârfuri."
+  ],
+  [
+   "La aterizare, genunchii sunt...",
+   "puțin îndoiți",
+   [
+    "țepeni",
+    "pe pământ"
+   ],
+   "Genunchii îndoiți ne apără."
+  ],
+  [
+   "De ce aterizăm cu genunchii îndoiți?",
+   "ca să nu ne doară",
+   [
+    "ca să cădem",
+    "ca să sărim iar"
+   ],
+   "Genunchii îndoiți amortizează."
+  ],
+  [
+   "Sărim de pe un picior pe...",
+   "două",
+   [
+    "trei",
+    "patru"
+   ],
+   "De pe un picior pe două picioare."
+  ],
+  [
+   "Sărim de pe două picioare pe...",
+   "unul",
+   [
+    "trei",
+    "niciunul"
+   ],
+   "De pe două picioare pe unul."
+  ],
+  [
+   "Cine dă semnul de schimbare a direcției?",
+   "profesorul",
+   [
+    "jalonul",
+    "mingea"
+   ],
+   "Profesorul dă semnul."
+  ],
+  [
+   "Ne ciocnim de colegi când alergăm?",
+   "nu",
+   [
+    "da"
+   ],
+   "Îi ocolim și păstrăm distanța."
+  ],
+  [
+   "Cum pășim pe vârfuri?",
+   "ușor",
+   [
+    "tare, cu zgomot",
+    "pe călcâie"
+   ],
+   "Pe vârfuri pășim ușor."
+  ],
+  [
+   "Ce animal merge pe vârfuri, încet?",
+   "pisica",
+   [
+    "elefantul",
+    "ursul"
+   ],
+   "Pisica pășește ușor.",
+   "🐈"
+  ],
+  [
+   "Ce facem la mersul ghemuit?",
+   "coborâm",
+   [
+    "ne înălțăm",
+    "ne culcăm"
+   ],
+   "Coborâm, cu genunchii îndoiți."
+  ],
+  [
+   "Ce face un fotbalist bun?",
+   "merge, aleargă și sare bine",
+   [
+    "doarme mult pe teren",
+    "stă mereu pe loc"
+   ],
+   "Mișcarea bună ajută la fotbal."
+  ],
+  [
+   "Ce facem înainte să alergăm repede?",
+   "pornim încet",
+   [
+    "ne culcăm",
+    "mâncăm mult"
+   ],
+   "Alergarea accelerată pornește încet."
+  ],
+  [
+   "Ce e un jalon?",
+   "un con de marcaj",
+   [
+    "o minge",
+    "o poartă"
+   ],
+   "Jalonul arată pe unde alergăm.",
+   "🔺"
+  ],
+  [
+   "Unde privim când sărim peste obstacol?",
+   "la obstacol",
+   [
+    "la nori",
+    "înapoi"
+   ],
+   "Ne uităm unde sărim."
+  ],
+  [
+   "Pe ce aterizăm după săritură?",
+   "pe vârfuri",
+   [
+    "pe genunchi",
+    "pe coate"
+   ],
+   "Aterizăm pe vârfuri, apoi pe toată talpa."
+  ],
+  [
+   "Sărim peste obstacole mari?",
+   "nu",
+   [
+    "da"
+   ],
+   "Sărim doar peste obstacole mici."
+  ],
+  [
+   "Ce facem cu brațele când alergăm?",
+   "le mișcăm",
+   [
+    "le ținem în buzunare",
+    "le ridicăm sus"
+   ],
+   "Brațele ne ajută la alergare."
+  ],
+  [
+   "Putem alerga mult dacă alergăm ușor?",
+   "da",
+   [
+    "nu"
+   ],
+   "Alergarea ușoară ne lasă să alergăm mult."
+  ],
+  [
+   "Ce facem dacă un coleg e în fața noastră?",
+   "îl ocolim",
+   [
+    "îl împingem",
+    "trecem prin el"
+   ],
+   "Ocolim colegii."
+  ],
+  [
+   "Ce e mai rapid: mersul sau alergarea?",
+   "alergarea",
+   [
+    "mersul",
+    "statul pe loc"
+   ],
+   "Alergarea e mai rapidă."
+  ],
+  [
+   "Ce facem când alergăm printre jaloane?",
+   "le ocolim",
+   [
+    "le luăm în brațe",
+    "le lovim"
+   ],
+   "Ocolim fiecare jalon."
+  ],
+  [
+   "Ce mișcare facem lateral?",
+   "pasul adăugat",
+   [
+    "pasul fandat",
+    "săritura în lungime"
+   ],
+   "Pasul adăugat e lateral."
+  ],
+  [
+   "Ce mișcare facem cu pasul mare înainte?",
+   "pasul fandat",
+   [
+    "pasul adăugat",
+    "mersul pe vârfuri"
+   ],
+   "Pasul fandat e mare și înainte."
+  ],
+  [
+   "Ce mișcare facem jos, cu genunchii îndoiți?",
+   "mersul ghemuit",
+   [
+    "mersul pe vârfuri",
+    "alergarea rapidă"
+   ],
+   "Mersul ghemuit e jos."
+  ],
+  [
+   "Ce mișcare facem cu călcâiele sus?",
+   "mersul pe vârfuri",
+   [
+    "mersul ghemuit",
+    "pasul adăugat"
+   ],
+   "Pe vârfuri, călcâiele sunt sus."
+  ],
+  [
+   "Când schimbăm direcția, întâi...",
+   "încetinim puțin",
+   [
+    "sărim în aer",
+    "ne culcăm"
+   ],
+   "Încetinim, apoi plecăm în altă parte."
+  ],
+  [
+   "Unde alergăm la oră?",
+   "unde spune profesorul",
+   [
+    "pe stradă",
+    "pe acoperiș"
+   ],
+   "Profesorul ne arată unde."
+  ],
+  [
+   "Ce ne ajută să sărim departe?",
+   "brațele balansate",
+   [
+    "ochii închiși",
+    "mâinile în buzunar"
+   ],
+   "Balansăm brațele înainte."
+  ],
+  [
+   "În joc, în loc de jaloane sunt...",
+   "colegi",
+   [
+    "copaci",
+    "mașini"
+   ],
+   "Jaloanele ne învață să ocolim colegii."
+  ],
+  [
+   "Alergăm cu capul în jos?",
+   "nu",
+   [
+    "da"
+   ],
+   "Privim înainte."
+  ],
+  [
+   "Ce facem după ce am alergat mult?",
+   "ne odihnim puțin",
+   [
+    "alergăm iar fără pauză",
+    "ne culcăm pe iarbă udă"
+   ],
+   "O pauză scurtă ne ajută."
+  ],
+  [
+   "Sărim cu genunchii țepeni?",
+   "nu",
+   [
+    "da"
+   ],
+   "Genunchii sunt puțin îndoiți."
+  ],
+  [
+   "Unde stă privirea la mersul ghemuit?",
+   "înainte",
+   [
+    "în pământ, mereu",
+    "la tavan"
+   ],
+   "Privim înainte, cu spatele drept."
+  ]
+ ],
+ "normal": [
+  [
+   "Care e diferența dintre pasul fandat și pasul adăugat?",
+   "fandat e înainte, adăugat e lateral",
+   [
+    "amândouă sunt înapoi",
+    "amândouă sunt pe vârfuri"
+   ],
+   "Fandat: înainte. Adăugat: lateral."
+  ],
+  [
+   "Ce înseamnă tempo uniform?",
+   "la fel de repede tot timpul",
+   [
+    "tot mai repede, până la capăt",
+    "foarte, foarte încet, pe loc"
+   ],
+   "Uniform înseamnă la fel."
+  ],
+  [
+   "Ce înseamnă alergare accelerată?",
+   "tot mai repede",
+   [
+    "mereu la fel",
+    "înapoi, cu spatele"
+   ],
+   "Accelerăm: tot mai repede."
+  ],
+  [
+   "De ce alergăm ușor la început?",
+   "ca să putem alerga mult",
+   [
+    "ca să obosim foarte repede",
+    "ca să ne plictisim pe teren"
+   ],
+   "Alergarea ușoară nu ne obosește repede."
+  ],
+  [
+   "De ce ocolim jaloanele?",
+   "ca să învățăm să ocolim colegii",
+   [
+    "ca să le stricăm de tot",
+    "ca să le mutăm în altă parte"
+   ],
+   "În joc ocolim colegii."
+  ],
+  [
+   "De ce privim înainte când alergăm?",
+   "ca să nu ne ciocnim",
+   [
+    "ca să ne doară gâtul",
+    "ca să nu vedem nimic"
+   ],
+   "Vedem unde alergăm."
+  ],
+  [
+   "De ce păstrăm distanța față de colegi?",
+   "ca să nu ne lovim",
+   [
+    "ca să fim singuri",
+    "ca să ne pierdem"
+   ],
+   "Distanța ne ferește de ciocniri."
+  ],
+  [
+   "Ce mișcare facem înainte, cu genunchiul îndoit?",
+   "pasul fandat",
+   [
+    "pasul adăugat",
+    "săritura pe loc"
+   ],
+   "Pasul fandat."
+  ],
+  [
+   "Ce mișcare facem lateral, picior lângă picior?",
+   "pasul adăugat",
+   [
+    "pasul fandat",
+    "mersul ghemuit"
+   ],
+   "Pasul adăugat."
+  ],
+  [
+   "Andrei aterizează cu picioarele țepene. Ce îi spui?",
+   "să îndoaie puțin genunchii",
+   [
+    "să sară mult mai sus",
+    "să nu se mai uite deloc jos"
+   ],
+   "Genunchii îndoiți ne apără."
+  ],
+  [
+   "Maria aleargă cu capul în jos. Ce poate păți?",
+   "se poate ciocni",
+   [
+    "aleargă mai repede",
+    "vede mai bine"
+   ],
+   "Privim înainte."
+  ],
+  [
+   "Radu dărâmă jaloanele când aleargă. Ce trebuie să facă?",
+   "să le ocolească mai larg",
+   [
+    "să alerge chiar peste ele",
+    "să le ia în mână și să fugă"
+   ],
+   "Ocolim jaloanele."
+  ],
+  [
+   "Ce facem când profesorul dă semnul de schimbare?",
+   "încetinim și plecăm în altă parte",
+   [
+    "ne oprim și ne culcăm",
+    "alergăm mai repede înainte"
+   ],
+   "Schimbăm direcția."
+  ],
+  [
+   "Cum pornim la săritura în lungime de pe loc?",
+   "cu ambele picioare",
+   [
+    "cu un picior în aer",
+    "cu mâinile pe jos"
+   ],
+   "De pe loc, cu ambele picioare."
+  ],
+  [
+   "Cum ne ajută brațele la săritura în lungime?",
+   "le balansăm înainte",
+   [
+    "le ținem la spate",
+    "le ținem în buzunare"
+   ],
+   "Balansul ne duce mai departe."
+  ],
+  [
+   "Ce e o săritură de pe un picior pe două?",
+   "plec de pe unul, aterizez pe amândouă",
+   [
+    "plec de pe două, aterizez pe unul",
+    "sar cu mâinile pe jos, ca roata"
+   ],
+   "De pe unul, pe amândouă."
+  ],
+  [
+   "Ce e o săritură de pe două picioare pe unul?",
+   "plec de pe amândouă, aterizez pe unul",
+   [
+    "plec de pe unul, aterizez pe două",
+    "sar pe loc, sprijinit pe mâini"
+   ],
+   "De pe două, pe unul."
+  ],
+  [
+   "Pe ce parte a tălpii aterizăm întâi?",
+   "pe vârfuri",
+   [
+    "pe călcâie",
+    "pe margine"
+   ],
+   "Pe vârfuri, apoi pe toată talpa."
+  ],
+  [
+   "Ce obstacol e bun pentru sărit la oră?",
+   "un jalon mic sau o sfoară jos",
+   [
+    "un coleg ghemuit pe jos",
+    "o bancă înaltă din sală"
+   ],
+   "Sărim doar peste obstacole mici."
+  ],
+  [
+   "De ce ținem spatele drept la mersul ghemuit?",
+   "ca să nu ne doară spatele",
+   [
+    "ca să cădem în față repede",
+    "ca să fim mult mai mici"
+   ],
+   "Spatele drept e sănătos."
+  ],
+  [
+   "Unde ne uităm la mersul pe vârfuri?",
+   "înainte",
+   [
+    "la tavan",
+    "la călcâie"
+   ],
+   "Privim înainte."
+  ],
+  [
+   "Ce animal sare cu ambele picioare deodată?",
+   "broasca",
+   [
+    "pisica",
+    "melcul"
+   ],
+   "Broasca sare cu ambele picioare.",
+   "🐸"
+  ],
+  [
+   "Cum se simte corpul după alergare?",
+   "cald și puțin obosit",
+   [
+    "rece ca gheața de iarnă",
+    "la fel ca atunci când dorm"
+   ],
+   "După alergare, corpul se încălzește."
+  ],
+  [
+   "Ce faci dacă obosești la alergarea ușoară?",
+   "spun profesorului și mă odihnesc",
+   [
+    "alerg până nu mai pot deloc",
+    "mă ascund după poartă"
+   ],
+   "Profesorul ne lasă să ne odihnim."
+  ],
+  [
+   "Ce mișcare ne ajută să oprim mingea venită lateral?",
+   "pasul adăugat",
+   [
+    "săritura pe loc",
+    "mersul pe vârfuri"
+   ],
+   "Pasul adăugat ne mută lateral."
+  ],
+  [
+   "Ce mișcare ne ajută să ajungem repede la minge?",
+   "alergarea accelerată",
+   [
+    "mersul ghemuit",
+    "mersul pe vârfuri"
+   ],
+   "Accelerăm spre minge."
+  ],
+  [
+   "De ce învață fotbaliștii să schimbe direcția?",
+   "ca să ocolească adversarii",
+   [
+    "ca să se piardă pe teren",
+    "ca să se învârtă ca un titirez"
+   ],
+   "În joc schimbăm des direcția."
+  ],
+  [
+   "Ce se întâmplă dacă alergăm de la început foarte repede pe drum lung?",
+   "obosim repede",
+   [
+    "nu obosim niciodată",
+    "zburăm"
+   ],
+   "Pe drum lung alergăm ușor."
+  ],
+  [
+   "Ce fel de pași facem la mersul ghemuit?",
+   "pași mici",
+   [
+    "pași uriași",
+    "sărituri mari"
+   ],
+   "Ghemuit, pășim mic."
+  ],
+  [
+   "De ce e bine să sărim ușor, nu apăsat?",
+   "ca să nu ne doară picioarele",
+   [
+    "ca să facem gropi în teren",
+    "ca să sărim mult mai jos"
+   ],
+   "Aterizarea ușoară ne apără."
+  ],
+  [
+   "Ce facem înainte de săritura peste obstacol?",
+   "ne uităm la el",
+   [
+    "închidem ochii",
+    "ne întoarcem cu spatele"
+   ],
+   "Privim obstacolul."
+  ],
+  [
+   "Cum sunt brațele la mersul pe vârfuri?",
+   "relaxate, pe lângă corp",
+   [
+    "sus, deasupra capului",
+    "la spate, prinse strâns"
+   ],
+   "Brațele ne țin echilibrul."
+  ],
+  [
+   "Ce mișcare seamănă cu un pas de dans lateral?",
+   "pasul adăugat",
+   [
+    "pasul fandat",
+    "mersul ghemuit"
+   ],
+   "Pasul adăugat e lateral."
+  ],
+  [
+   "Ce facem dacă jalonul a căzut?",
+   "îl punem la loc",
+   [
+    "îl lovim mai departe",
+    "îl lăsăm și sărim pe el"
+   ],
+   "Punem jalonul la loc."
+  ],
+  [
+   "Care mișcare e mai joasă?",
+   "mersul ghemuit",
+   [
+    "mersul pe vârfuri",
+    "săritura în sus"
+   ],
+   "Ghemuit înseamnă jos."
+  ],
+  [
+   "Care mișcare ne face mai înalți?",
+   "mersul pe vârfuri",
+   [
+    "mersul ghemuit",
+    "pasul fandat"
+   ],
+   "Pe vârfuri suntem mai sus."
+  ],
+  [
+   "Ce e mai sigur la aterizare: genunchi îndoiți sau țepeni?",
+   "îndoiți",
+   [
+    "țepeni",
+    "lipiți de piept"
+   ],
+   "Genunchii îndoiți ne apără."
+  ],
+  [
+   "Ce mișcare facem când profesorul spune „schimbă direcția”?",
+   "plecăm în altă parte",
+   [
+    "ne oprim și ne așezăm",
+    "alergăm înapoi cu ochii închiși"
+   ],
+   "Schimbăm direcția."
+  ],
+  [
+   "De ce alergăm printre jaloane în zigzag?",
+   "ca să învățăm să ocolim",
+   [
+    "ca să ne amețim de tot",
+    "ca să le dărâmăm pe toate"
+   ],
+   "Zigzagul ne învață să ocolim."
+  ],
+  [
+   "Ce ne ferește de căzături la alergare?",
+   "privim înainte și păstrăm distanța",
+   [
+    "alergăm cu ochii închiși",
+    "împingem colegii din drum"
+   ],
+   "Atenția ne ferește."
+  ],
+  [
+   "Ce faci dacă te-ai împiedicat și te doare?",
+   "spun profesorului",
+   [
+    "mă ridic și ascund",
+    "alerg mai repede"
+   ],
+   "Profesorul trebuie să știe."
+  ],
+  [
+   "Cum alergăm la ora de fotbal?",
+   "cu atenție la colegi",
+   [
+    "cu spatele, mereu, fără oprire",
+    "fără să privim unde mergem"
+   ],
+   "Atenție la colegi."
+  ],
+  [
+   "Ce e bine să facem înainte de alergare?",
+   "să ne încălzim ușor",
+   [
+    "să mâncăm mult înainte",
+    "să dormim puțin pe bancă"
+   ],
+   "Încălzirea pregătește corpul."
+  ],
+  [
+   "Ce mișcare facem dacă sărim ca o broască?",
+   "săritura cu ambele picioare",
+   [
+    "mersul pe vârfuri",
+    "pasul adăugat"
+   ],
+   "Broasca sare cu ambele picioare."
+  ],
+  [
+   "Ce mișcare facem când sărim ca un cocoș pe un picior?",
+   "săritura pe un picior",
+   [
+    "mersul ghemuit, jos",
+    "alergarea ușoară, lungă"
+   ],
+   "Pe un picior."
+  ],
+  [
+   "Ce mișcare ne ajută la șut, cu pas mare înainte?",
+   "pasul fandat",
+   [
+    "pasul adăugat",
+    "săritura pe loc"
+   ],
+   "Pasul mare înainte."
+  ],
+  [
+   "Ce ne arată profesorul înainte de exercițiu?",
+   "cum se face",
+   [
+    "unde e cofetăria",
+    "ce culoare are cerul"
+   ],
+   "Profesorul ne arată mișcarea."
+  ],
+  [
+   "Ce facem dacă nu am înțeles exercițiul?",
+   "întreb profesorul",
+   [
+    "fac orice",
+    "stau deoparte supărat"
+   ],
+   "Întrebăm."
+  ],
+  [
+   "Ce mișcări învățăm azi?",
+   "mers, alergare, sărituri",
+   [
+    "înot, schi, patinaj",
+    "cântat, desenat, citit"
+   ],
+   "Mers, alergare, sărituri."
+  ],
+  [
+   "De ce sunt bune săriturile pentru un fotbalist?",
+   "ne fac picioarele puternice",
+   [
+    "ne fac foarte somnoroși",
+    "ne fac să uităm de minge"
+   ],
+   "Săriturile întăresc picioarele."
+  ],
+  [
+   "Ce înseamnă să aterizăm „ca o pisică”?",
+   "ușor, fără zgomot",
+   [
+    "tare, cu bufnitură",
+    "pe spate"
+   ],
+   "Pisica aterizează ușor."
+  ],
+  [
+   "Ce facem după ce am aterizat?",
+   "ne îndreptăm, în echilibru",
+   [
+    "cădem pe spate, ușor",
+    "ne rostogolim pe iarbă"
+   ],
+   "Rămânem în echilibru."
+  ],
+  [
+   "Câte feluri de mers învățăm?",
+   "patru",
+   [
+    "unul",
+    "zece"
+   ],
+   "Pe vârfuri, ghemuit, fandat, adăugat."
+  ]
+ ],
+ "greu": [
+  [
+   "Pune în ordine: aterizez, balansez brațele, sar. Ce e prima dată?",
+   "balansez brațele",
+   [
+    "sar cât pot de sus",
+    "aterizez pe vârfuri"
+   ],
+   "Balans, săritură, aterizare."
+  ],
+  [
+   "Pune în ordine: aterizez, balansez brațele, sar. Ce e ultima dată?",
+   "aterizez",
+   [
+    "sar",
+    "balansez brațele"
+   ],
+   "La final aterizăm."
+  ],
+  [
+   "Pune în ordine: alerg repede, pornesc încet, alerg tot mai repede. Ce e prima dată?",
+   "pornesc încet",
+   [
+    "alerg repede",
+    "alerg tot mai repede"
+   ],
+   "La alergarea accelerată pornim încet."
+  ],
+  [
+   "Care e intrusul: pe vârfuri, ghemuit, fandat, înot?",
+   "înotul",
+   [
+    "pe vârfuri",
+    "ghemuit"
+   ],
+   "Înotul nu e un fel de mers."
+  ],
+  [
+   "Care e intrusul: săritura pe loc, săritura în lungime, mersul ghemuit?",
+   "mersul ghemuit",
+   [
+    "săritura pe loc",
+    "săritura în lungime"
+   ],
+   "Mersul ghemuit nu e săritură."
+  ],
+  [
+   "Care e intrusul: alergare ușoară, alergare accelerată, pas adăugat?",
+   "pasul adăugat",
+   [
+    "alergarea ușoară",
+    "alergarea accelerată"
+   ],
+   "Pasul adăugat e un fel de mers."
+  ],
+  [
+   "Ce lipsește: pe vârfuri, ghemuit, pas fandat, ...?",
+   "pas adăugat",
+   [
+    "săritură în apă",
+    "alergare înapoi"
+   ],
+   "Cele patru feluri de mers."
+  ],
+  [
+   "Ce lipsește: alergare ușoară, accelerată, cu ocolire, ...?",
+   "cu schimbare de direcție",
+   [
+    "cu ochii închiși, pe loc",
+    "cu mingea ținută în mână"
+   ],
+   "Patru feluri de alergare."
+  ],
+  [
+   "Ce e greșit?",
+   "aterizez cu genunchii țepeni",
+   [
+    "privesc înainte când alerg",
+    "păstrez distanța față de colegi"
+   ],
+   "Genunchii sunt puțin îndoiți."
+  ],
+  [
+   "Ce e greșit?",
+   "alerg cu capul în jos",
+   [
+    "ocolesc toate jaloanele",
+    "pornesc încet, apoi accelerez"
+   ],
+   "Privim înainte."
+  ],
+  [
+   "Ce e corect?",
+   "ocolesc colegii",
+   [
+    "împing colegii",
+    "sar peste colegi"
+   ],
+   "Ocolim colegii."
+  ],
+  [
+   "Ce e corect la săritura în lungime?",
+   "pornesc cu ambele picioare",
+   [
+    "pornesc dintr-o fugă mare",
+    "sar înapoi, cu spatele"
+   ],
+   "De pe loc, cu ambele picioare."
+  ],
+  [
+   "Mihai sare și aterizează pe călcâie, apăsat. Ce trebuie să schimbe?",
+   "să aterizeze pe vârfuri, ușor",
+   [
+    "să sară mult mai sus",
+    "să închidă ochii la săritură"
+   ],
+   "Pe vârfuri, ușor, genunchii îndoiți."
+  ],
+  [
+   "Ioana aleargă repede de la început, pe drum lung, și obosește. Ce era mai bine?",
+   "să alerge ușor, la fel tot timpul",
+   [
+    "să alerge și mai repede",
+    "să se oprească la start"
+   ],
+   "Pe drum lung, tempo uniform."
+  ],
+  [
+   "Dan se ciocnește de un coleg la schimbarea de direcție. Ce a uitat?",
+   "să privească în jur",
+   [
+    "să sară peste coleg",
+    "să meargă ghemuit tot timpul"
+   ],
+   "Privim înainte și în jur."
+  ],
+  [
+   "Ana face pasul fandat cu genunchiul întins. Ce trebuie să schimbe?",
+   "să îndoaie genunchiul din față",
+   [
+    "să facă pasul înapoi, mic",
+    "să sară în loc de pas"
+   ],
+   "Genunchiul din față se îndoaie."
+  ],
+  [
+   "Vlad face mersul ghemuit cu spatele cocoșat. Ce trebuie să schimbe?",
+   "să țină spatele drept",
+   [
+    "să meargă doar pe vârfuri",
+    "să alerge în loc să meargă"
+   ],
+   "Spatele drept."
+  ],
+  [
+   "De ce e bine să învățăm și pasul adăugat?",
+   "ne mișcăm lateral, ca portarul",
+   [
+    "ca să mergem doar înapoi",
+    "ca să sărim mult mai sus"
+   ],
+   "Portarul se mișcă lateral."
+  ],
+  [
+   "Ce mișcare folosește portarul ca să se mute în poartă?",
+   "pasul adăugat",
+   [
+    "săritura în lungime",
+    "mersul ghemuit"
+   ],
+   "Portarul se mută lateral."
+  ],
+  [
+   "Ce mișcare seamănă cu o alergare de la start, tot mai repede?",
+   "alergarea accelerată",
+   [
+    "alergarea uniformă",
+    "mersul pe vârfuri"
+   ],
+   "Accelerăm."
+  ],
+  [
+   "Ce mișcare seamănă cu o alergare lungă, liniștită?",
+   "alergarea uniformă",
+   [
+    "alergarea accelerată",
+    "săritura în lungime"
+   ],
+   "Tempo uniform, moderat."
+  ],
+  [
+   "Care e cel mai sigur obstacol peste care să sărim?",
+   "o sfoară întinsă jos",
+   [
+    "un scaun de la clasă",
+    "un coleg ghemuit pe jos"
+   ],
+   "Obstacole mici, sigure."
+  ],
+  [
+   "Ce facem dacă săritura e prea grea pentru noi?",
+   "îi spunem profesorului",
+   [
+    "sărim oricum peste ceva mare",
+    "plecăm"
+   ],
+   "Profesorul o face mai ușoară."
+  ],
+  [
+   "De ce schimbăm direcția doar la semn?",
+   "ca să nu ne ciocnim toți",
+   [
+    "ca să fie haos pe teren",
+    "ca să ne amețim mai tare"
+   ],
+   "La semn, toți știu ce urmează."
+  ],
+  [
+   "Ce semn poate da profesorul pentru schimbarea direcției?",
+   "fluieră sau ridică mâna",
+   [
+    "cântă o melodie lungă",
+    "aruncă mingea sus, în tavan"
+   ],
+   "Profesorul ne spune semnul."
+  ],
+  [
+   "Ce mișcare ne ajută să ne ferim de un adversar?",
+   "schimbarea de direcție",
+   [
+    "mersul ghemuit, încet",
+    "săritura pe loc, în sus"
+   ],
+   "Schimbăm direcția în joc."
+  ],
+  [
+   "Ce mișcare ne ajută să sărim pentru o minge înaltă?",
+   "săritura pe loc",
+   [
+    "pasul adăugat, lateral",
+    "mersul ghemuit, jos"
+   ],
+   "Sărim în sus."
+  ],
+  [
+   "Ce mișcare ne ajută să trecem peste o minge rostogolită?",
+   "săritura peste obstacol",
+   [
+    "mersul pe vârfuri",
+    "pasul adăugat"
+   ],
+   "Sărim peste."
+  ],
+  [
+   "Andrei sare peste obstacol fără să se uite. Ce poate păți?",
+   "se poate împiedica",
+   [
+    "sare mult mai bine așa",
+    "zboară peste obstacol"
+   ],
+   "Ne uităm la obstacol."
+  ],
+  [
+   "Ce e mai greu: săritura de pe un picior pe unul sau de pe două pe două?",
+   "de pe un picior pe unul",
+   [
+    "de pe două pe două",
+    "sunt la fel de ușoare"
+   ],
+   "Echilibrul pe un picior e mai greu."
+  ],
+  [
+   "Ce parte a corpului ne ajută la echilibru pe un picior?",
+   "brațele",
+   [
+    "urechile",
+    "părul"
+   ],
+   "Brațele ne țin în echilibru."
+  ],
+  [
+   "De ce pornim încet la alergarea accelerată?",
+   "ca să ne încălzim și să prindem viteză",
+   [
+    "ca să pierdem întrecerea",
+    "ca să ne oprim la jumătate"
+   ],
+   "Viteza crește treptat."
+  ],
+  [
+   "Ce face corpul când alergăm mult?",
+   "transpiră și respiră mai repede",
+   [
+    "doarme liniștit în timp ce alergăm",
+    "îngheață și se face rece"
+   ],
+   "Efortul ne încălzește."
+  ],
+  [
+   "Ce faci după alergarea lungă?",
+   "merg ușor și respir liniștit",
+   [
+    "mă opresc brusc și mă culc",
+    "alerg și mai repede, fără pauză"
+   ],
+   "Revenim încet."
+  ],
+  [
+   "Ce mișcare ne ajută să ajungem jos la o minge?",
+   "mersul ghemuit",
+   [
+    "mersul pe vârfuri",
+    "săritura în lungime"
+   ],
+   "Ghemuit suntem jos."
+  ],
+  [
+   "Cum ne dăm seama că alergăm prea repede pe drum lung?",
+   "obosim foarte repede",
+   [
+    "ne crește mingea în mână",
+    "nu transpirăm deloc"
+   ],
+   "Alergăm ușor pe drum lung."
+  ],
+  [
+   "De ce exersăm și săritura de pe două picioare pe unul?",
+   "învățăm echilibrul",
+   [
+    "ca să cădem mai ușor",
+    "ca să ne oprim din joc"
+   ],
+   "Echilibrul e important la fotbal."
+  ],
+  [
+   "Ce facem dacă vedem un coleg căzut în drum?",
+   "ne oprim și îl ocolim",
+   [
+    "sărim peste el, repede",
+    "alergăm mai departe, pe lângă"
+   ],
+   "Oprim, ocolim, chemăm profesorul."
+  ],
+  [
+   "Ce urmează după ce profesorul a arătat exercițiul?",
+   "îl încercăm cu grijă",
+   [
+    "plecăm acasă imediat",
+    "îl ignorăm și ne jucăm altceva"
+   ],
+   "Încercăm cu grijă."
+  ],
+  [
+   "De ce e bine să privim în jur când schimbăm direcția?",
+   "să vedem dacă e loc liber",
+   [
+    "să vedem cerul și norii",
+    "să ne amețim de tot"
+   ],
+   "Ne uităm unde plecăm."
+  ],
+  [
+   "De ce mergem pe vârfuri la încălzire?",
+   "întărim picioarele",
+   [
+    "ne odihnim picioarele",
+    "dormim mai bine noaptea"
+   ],
+   "Mersul pe vârfuri întărește picioarele."
+  ],
+  [
+   "Ce e la fel la toate săriturile?",
+   "aterizăm ușor, cu genunchii îndoiți",
+   [
+    "sărim înapoi",
+    "sărim peste colegi"
+   ],
+   "Aterizarea ușoară."
+  ],
+  [
+   "Ce e diferit la săritura în lungime față de săritura pe loc?",
+   "mergem înainte",
+   [
+    "sărim mult mai jos",
+    "nu ne mișcăm deloc"
+   ],
+   "În lungime mergem înainte."
+  ],
+  [
+   "Ce exercițiu e cu ocolire?",
+   "alergarea printre jaloane",
+   [
+    "săritura pe loc",
+    "mersul pe vârfuri"
+   ],
+   "Ocolim jaloanele."
+  ],
+  [
+   "Ce ar fi greșit la alergarea printre jaloane?",
+   "să le dărâmăm",
+   [
+    "să le ocolim",
+    "să privim înainte"
+   ],
+   "Le ocolim fără să le atingem."
+  ],
+  [
+   "Ce face un fotbalist care schimbă repede direcția?",
+   "scapă de adversar",
+   [
+    "pierde mingea mereu",
+    "stă pe loc și așteaptă"
+   ],
+   "Schimbarea de direcție e utilă."
+  ],
+  [
+   "Ce te ajută să nu cazi când aterizezi pe un picior?",
+   "brațele întinse lateral",
+   [
+    "ochii închiși strâns",
+    "mâinile ținute la spate"
+   ],
+   "Brațele ne echilibrează."
+  ],
+  [
+   "Ce trebuie să facem ca să sărim mai departe?",
+   "balansăm brațele și ne împingem",
+   [
+    "ne ținem de un coleg",
+    "sărim cu spatele"
+   ],
+   "Balansul și împingerea."
+  ],
+  [
+   "Ce mișcare facem dacă ne apropiem încet de minge, fără zgomot?",
+   "mersul pe vârfuri",
+   [
+    "săritura în lungime",
+    "alergarea accelerată"
+   ],
+   "Pe vârfuri, ușor."
+  ],
+  [
+   "Ce exercițiu ne învață să fim rapizi la start?",
+   "alergarea accelerată",
+   [
+    "mersul ghemuit",
+    "pasul adăugat"
+   ],
+   "Accelerarea."
+  ],
+  [
+   "Ce ne învață ocolirea jaloanelor pentru joc?",
+   "să ocolim adversarii",
+   [
+    "să stricăm terenul",
+    "să stăm pe loc, nemișcați"
+   ],
+   "În joc ocolim adversarii."
+  ],
+  [
+   "De ce nu sărim peste colegi, la joacă?",
+   "ne putem lovi",
+   [
+    "e un exercițiu bun",
+    "colegii vor să zboare"
+   ],
+   "Sărim doar peste obstacole mici, sigure."
+  ],
+  [
+   "Ce faci dacă jalonul e prea aproape de un coleg?",
+   "aștept să fie loc liber",
+   [
+    "alerg oricum printre ei",
+    "împing colegul"
+   ],
+   "Așteptăm loc liber."
+  ]
+ ]
+}

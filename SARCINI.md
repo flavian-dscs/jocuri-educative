@@ -17,8 +17,9 @@ Ce cere Flavian pe parcurs se notează aici, la locul potrivit, și apoi se cont
    - ✅ „👉 Arată-mi” (+ verificarea pe toate articolele și repararea pașilor care nu găsesc butonul);
    - ✅ ghidul de pornire pentru profesor, refăcut (cerut pe 23 dec.: lecțiile, jocurile, ce e interesant);
    - clipurile cu vocea lui Kooli: când sunt credite de voce (reînnoire 18 ian. 2027).
-5. ⏳ Lecțiile materiilor opționale (P5): 245 gata; se scriu acum cele 127 de sport (fotbal, minibaschet, minihandbal,
-   Viitorii olimpioni), ca lecțiile de educație fizică: reguli, mișcarea explicată, siguranță, fair-play.
+5. ✅ Lecțiile materiilor opționale (P5): toate cele 372 (ultimele, 23 dec.: 127 de sport — fotbal CP–IV, minibaschet și
+   minihandbal III–IV, Viitorii olimpioni IV). STADIU: 1308 din 1308 lecții din programă gata. Lipsesc doar vocile (credite).
+   De verificat cu un antrenor: regula „4+1” la minibaschet și timpul de joc „în primele sferturi” (programa e neclară).
 6. ✅ „Știai că?” (P6): 140 de lecții, 7 unități pe clasă (verificat 23 dec. cu `scripts/verifica-stiai.mjs`).
    Lipsește doar vocea (credite, din 18 ian. 2027).
 7. ✅ Muzeul meu (P7): toate cele 8 săli au pozele lor (cele 84 de exponate de la Flavian, 23 dec., micșorate de la
@@ -246,10 +247,9 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    nu fără regulile sporturilor.
 
 **În așteptare (depind de Flavian)**
-- [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni (desenul nou), Cifo, Labo, Clepsi (băiat), Globi, Noti, Penso, Banu,
-  Semi, Frunzi, Poni.
-  Lipsesc GIF-urile pentru Bali, Inimi, Trusi, Bufi, Ursi, Scutu, Iepu (Dede și Ailra sunt vocile lui Kooli, nu personaje separate).
-- [ ] Refacerea lecțiilor cu emoțiile personajelor (după GIF-uri). Trist doar cu motiv (copilul a greșit în lecție).
+- [x] Emoțiile personajelor: toate personajele au cele 7 stări în `public/img/mascote/emotii/` (și Bali, Inimi, Trusi, Bufi,
+  Ursi, Scutu, Iepu). Dede și Ailra sunt vocile lui Kooli, nu personaje separate.
+- [x] Refacerea lecțiilor cu emoțiile personajelor. Trist doar cu motiv (copilul a greșit în lecție).
 - [x] Lecțiile rămase din clasa a IV-a (21 dec.): Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,
   Muzică 11, Joc și mișcare 9 = 106 lecții, fiecare De bază + Completă. Total: 907 lecții gata, clasa a IV-a 222/251.
   Rămân doar cele 29 de lecții de Ed. fizică (la final, „fără lecțiile la sport” acum).
@@ -265,7 +265,7 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 - [x] Clepsi refăcut ca băiat (desen nou, cu mustață): poza fixă și emoțiile.
 
 **După toate lecțiile obligatorii**
-- [ ] Opționalele (372 de lecții, programele sunt în `curriculum/optionale/`).
+- [x] Opționalele (372 de lecții, programele sunt în `curriculum/optionale/`), gata pe 23 dec.
 - [ ] Limbi străine: spaniolă și italiană (pe lângă engleză, franceză, germană) + copilul repetă la microfon și verificăm
   pronunția (vocea copilului nu se păstrează).
 - [ ] Kooli Prieten (copilul vorbește cu Kooli la microfon), abonament separat — vezi mai jos.

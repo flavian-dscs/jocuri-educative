@@ -1,0 +1,1388 @@
+{
+ "id": "2-ora-de-fotbal-depasirea-adversarului",
+ "titlu": "Depășirea adversarului",
+ "clasa": 2,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Ce înseamnă depășirea adversarului?",
+   "trec de el cu mingea",
+   [
+    "îi dau mingea lui, frumos",
+    "mă opresc",
+    "îl împing"
+   ]
+  ],
+  [
+   "Cum se mai numește depășirea cu mingea?",
+   "dribling",
+   [
+    "penalti",
+    "corner",
+    "aut"
+   ]
+  ],
+  [
+   "Unde ținem mingea când driblăm?",
+   "aproape",
+   [
+    "departe, în fața noastră",
+    "în mână",
+    "în aer"
+   ]
+  ],
+  [
+   "Ce e fenta?",
+   "o mișcare înșelătoare",
+   [
+    "o lovitură tare în adversar",
+    "un fault",
+    "un gol"
+   ]
+  ],
+  [
+   "Cu fenta îl păcălim pe adversar.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Atingem adversarul când facem fenta?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Ce facem după fentă?",
+   "schimbăm direcția",
+   [
+    "ne oprim și ne uităm",
+    "ne așezăm",
+    "fluierăm"
+   ]
+  ],
+  [
+   "Ce facem după ce am trecut de adversar?",
+   "accelerăm",
+   [
+    "ne oprim",
+    "ne întoarcem",
+    "ne așezăm"
+   ]
+  ],
+  [
+   "Driblăm cu mâinile?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Împingem adversarul ca să trecem?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Tragem adversarul de tricou?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Când driblăm?",
+   "când avem loc liber",
+   [
+    "când un coleg e liber lângă noi",
+    "mereu",
+    "niciodată"
+   ]
+  ],
+  [
+   "Un coleg e liber. Ce e mai bine, de obicei?",
+   "pasa",
+   [
+    "driblingul printre toți",
+    "să țin mingea",
+    "să mă opresc"
+   ]
+  ],
+  [
+   "Mingea merge mai repede decât noi.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Lângă poarta noastră driblăm des?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Ce facem dacă ne-a luat adversarul mingea?",
+   "alergăm înapoi",
+   [
+    "ne supărăm și stăm",
+    "plângem",
+    "plecăm"
+   ]
+  ],
+  [
+   "Cu ce parte a labei tragem mingea spre interior?",
+   "cu interiorul",
+   [
+    "cu exteriorul",
+    "cu călcâiul",
+    "cu genunchiul"
+   ]
+  ],
+  [
+   "Cu ce parte a labei împingem mingea spre exterior?",
+   "cu exteriorul",
+   [
+    "cu interiorul",
+    "cu călcâiul",
+    "cu talpa"
+   ]
+  ],
+  [
+   "Câți pași are depășirea, la noi?",
+   "patru",
+   [
+    "zece",
+    "unul",
+    "douăzeci"
+   ]
+  ],
+  [
+   "Primul pas: ne apropiem cu mingea...",
+   "aproape de picior",
+   [
+    "departe de noi",
+    "în mână",
+    "sus"
+   ]
+  ],
+  [
+   "Al doilea pas este...",
+   "fenta",
+   [
+    "șutul",
+    "pauza",
+    "fluierul"
+   ]
+  ],
+  [
+   "Al treilea pas este...",
+   "schimbarea direcției",
+   [
+    "oprirea",
+    "fluierul",
+    "aruncarea"
+   ]
+  ],
+  [
+   "Al patrulea pas este...",
+   "accelerarea",
+   [
+    "oprirea",
+    "statul",
+    "pauza"
+   ]
+  ],
+  [
+   "Fenta se face cu corpul.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ne lipim de adversar înainte de fentă?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Mișcarea de schimbare a direcției e...",
+   "scurtă și rapidă",
+   [
+    "lungă și foarte lentă",
+    "cu mâna",
+    "interzisă"
+   ]
+  ],
+  [
+   "Unde ne uităm după depășire?",
+   "la colegi și la poartă",
+   [
+    "doar la adversar, în spate",
+    "la cer",
+    "la ghete"
+   ]
+  ],
+  [
+   "Driblingul corect e fără contact.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ce cuvânt înseamnă „mișcare înșelătoare”?",
+   "fentă",
+   [
+    "fault",
+    "pasă",
+    "gol"
+   ]
+  ],
+  [
+   "Mă prefac că plec spre stânga. Unde plec?",
+   "spre dreapta",
+   [
+    "tot spre stânga",
+    "înapoi",
+    "nicăieri"
+   ]
+  ],
+  [
+   "Mă prefac că plec spre dreapta. Unde plec?",
+   "spre stânga",
+   [
+    "tot spre dreapta",
+    "înapoi",
+    "nicăieri"
+   ]
+  ],
+  [
+   "Adversarul s-a mutat spre stânga. Pe unde treci?",
+   "pe dreapta",
+   [
+    "pe stânga, prin el",
+    "pe deasupra",
+    "pe sub"
+   ]
+  ],
+  [
+   "Ce facem dacă pierdem mingea la dribling?",
+   "încercăm s-o recuperăm",
+   [
+    "ne supărăm și plecăm",
+    "ne certăm",
+    "stăm"
+   ]
+  ],
+  [
+   "Driblingul e un fault.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Driblingul corect e permis."
+  ],
+  [
+   "Depășirea e o acțiune de atac.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Cine încearcă să ne oprească la dribling?",
+   "adversarul",
+   [
+    "colegul nostru",
+    "portarul nostru",
+    "arbitrul"
+   ]
+  ],
+  [
+   "Driblăm ca să trecem de...",
+   "adversar",
+   [
+    "coleg",
+    "arbitru",
+    "antrenor"
+   ]
+  ],
+  [
+   "Mingea departe de picior e ușor de...",
+   "pierdut",
+   [
+    "păstrat",
+    "ascuns",
+    "ținut"
+   ]
+  ],
+  [
+   "Ce facem când avem loc liber în fața noastră?",
+   "putem dribla",
+   [
+    "ne oprim mereu",
+    "ieșim din teren",
+    "ne așezăm"
+   ]
+  ],
+  [
+   "Ne bucurăm când trecem corect de adversar?",
+   "da",
+   [
+    "nu"
+   ]
+  ],
+  [
+   "Râdem de adversarul driblat?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Ce facem după un dribling reușit?",
+   "pasăm sau șutăm",
+   [
+    "ne oprim să ne lăudăm",
+    "plecăm",
+    "ne așezăm"
+   ]
+  ],
+  [
+   "Fenta se poate face și cu piciorul.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Corpul nostru, după depășire, stă între adversar și...",
+   "minge",
+   [
+    "poartă",
+    "tribună",
+    "arbitru"
+   ]
+  ],
+  [
+   "Driblăm cu ochii închiși?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Cine are mingea când driblăm?",
+   "noi",
+   [
+    "adversarul",
+    "arbitrul",
+    "portarul lor"
+   ]
+  ],
+  [
+   "Driblingul cere mult exercițiu.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Driblingul e mai bun decât pasa mereu.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Ce facem lângă poarta noastră cu mingea?",
+   "jucăm simplu",
+   [
+    "driblăm mult",
+    "o ținem",
+    "o aruncăm"
+   ]
+  ],
+  [
+   "Unde e bine să încercăm driblingul?",
+   "spre poarta adversă",
+   [
+    "lângă poarta noastră",
+    "în tribună",
+    "în vestiar"
+   ]
+  ],
+  [
+   "Când accelerăm?",
+   "după ce trecem",
+   [
+    "înainte de fentă, lipiți",
+    "niciodată",
+    "la pauză"
+   ]
+  ],
+  [
+   "Ne supărăm dacă un adversar ne trece corect?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Ce facem când adversarul ne-a driblat?",
+   "alergăm după el",
+   [
+    "ne oprim",
+    "îl împingem",
+    "îl ținem"
+   ]
+  ]
+ ],
+ "normal": [
+  [
+   "De ce ținem mingea aproape la dribling?",
+   "o mutăm repede",
+   [
+    "ca să o vadă mai bine adversarul",
+    "ca să ne doară",
+    "nu o ținem"
+   ]
+  ],
+  [
+   "De ce nu ne lipim de adversar înainte de fentă?",
+   "nu mai avem loc",
+   [
+    "ca să-l putem împinge mai ușor",
+    "e mai frumos",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce face fenta cu adversarul?",
+   "îl face să se mute greșit",
+   [
+    "îl face să cadă jos, lovit",
+    "îl supără",
+    "îl oprește din joc"
+   ]
+  ],
+  [
+   "Cu piciorul drept, cum duci mingea spre stânga?",
+   "cu interiorul",
+   [
+    "cu exteriorul dreptului",
+    "cu călcâiul",
+    "cu talpa, în spate"
+   ]
+  ],
+  [
+   "Cu piciorul drept, cum duci mingea spre dreapta?",
+   "cu exteriorul",
+   [
+    "cu interiorul dreptului",
+    "cu călcâiul",
+    "cu genunchiul"
+   ]
+  ],
+  [
+   "Cu piciorul stâng, cum duci mingea spre stânga?",
+   "cu exteriorul",
+   [
+    "cu interiorul stângului",
+    "cu călcâiul",
+    "cu genunchiul"
+   ]
+  ],
+  [
+   "Cu piciorul stâng, cum duci mingea spre dreapta?",
+   "cu interiorul",
+   [
+    "cu exteriorul stângului",
+    "cu talpa",
+    "cu genunchiul"
+   ]
+  ],
+  [
+   "De ce accelerăm după depășire?",
+   "să nu ne ajungă",
+   [
+    "ca să obosim cât mai repede",
+    "ca să ieșim din teren",
+    "nu accelerăm"
+   ]
+  ],
+  [
+   "Ce facem cu corpul după depășire?",
+   "îl punem între adversar și minge",
+   [
+    "îl întoarcem cu fața spre adversar, pe loc",
+    "îl lăsăm jos",
+    "îl ascundem"
+   ]
+  ],
+  [
+   "Când e mai bine să pasăm decât să driblăm?",
+   "când un coleg e liber",
+   [
+    "când nu e niciun coleg liber",
+    "niciodată",
+    "mereu, chiar fără coleg"
+   ]
+  ],
+  [
+   "De ce nu driblăm lângă poarta noastră?",
+   "pierderea mingii e periculoasă",
+   [
+    "acolo nu e voie să ai mingea",
+    "e prea ușor",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce facem lângă poarta noastră, dacă suntem presați?",
+   "pasăm sigur sau degajăm",
+   [
+    "driblăm trei adversari",
+    "ținem mingea",
+    "o dăm portarului advers"
+   ]
+  ],
+  [
+   "Ce e driblingul?",
+   "depășirea cu mingea la picior",
+   [
+    "aruncarea mingii cu mâna",
+    "oprirea jocului",
+    "un fault"
+   ]
+  ],
+  [
+   "Ce face un jucător după un dribling reușit?",
+   "ridică privirea",
+   [
+    "se oprește și se laudă",
+    "pleacă",
+    "stă pe loc"
+   ]
+  ],
+  [
+   "Ce faci dacă driblingul nu reușește?",
+   "alerg să recuperez",
+   [
+    "mă supăr și stau pe loc",
+    "împing",
+    "plâng"
+   ]
+  ],
+  [
+   "De ce fenta trebuie să fie convingătoare?",
+   "adversarul să o creadă",
+   [
+    "ca să râdă publicul și colegii de pe bancă",
+    "ca să cădem",
+    "nu trebuie"
+   ]
+  ],
+  [
+   "Ce parte a corpului ajută cel mai mult la fentă?",
+   "umerii și corpul",
+   [
+    "urechile și nasul",
+    "mâinile, care împing",
+    "degetele"
+   ]
+  ],
+  [
+   "Ce faci dacă adversarul nu se mută la fentă?",
+   "merg pe partea liberă",
+   [
+    "îl împing",
+    "mă opresc",
+    "renunț"
+   ]
+  ],
+  [
+   "La ce distanță faci fenta?",
+   "la un pas-doi de adversar",
+   [
+    "la zece pași de el",
+    "lipit de el",
+    "nicăieri"
+   ]
+  ],
+  [
+   "Cum e corect să depășești un adversar?",
+   "fără contact",
+   [
+    "împingându-l cu umărul",
+    "trăgându-l de tricou",
+    "cu mâna"
+   ]
+  ],
+  [
+   "Ce faci dacă adversarul te trage de tricou?",
+   "continui; arbitrul decide",
+   [
+    "îl trag și eu",
+    "mă cert",
+    "plec"
+   ]
+  ],
+  [
+   "De ce mutarea mingii trebuie să fie rapidă?",
+   "adversarul să nu reacționeze",
+   [
+    "ca mingea să fugă cât mai departe de noi",
+    "ca să obosim",
+    "nu trebuie"
+   ]
+  ],
+  [
+   "Ce faci înainte de dribling?",
+   "văd dacă e un coleg liber",
+   [
+    "închid ochii",
+    "mă așez",
+    "arunc mingea"
+   ]
+  ],
+  [
+   "Ce faci dacă în fața ta sunt doi adversari?",
+   "caut o pasă",
+   [
+    "driblez pe amândoi mereu",
+    "arunc mingea",
+    "mă opresc"
+   ]
+  ],
+  [
+   "De ce depășirea e o acțiune individuală?",
+   "o fac eu, cu mingea",
+   [
+    "o face toată echipa",
+    "o face arbitrul",
+    "nu e individuală"
+   ]
+  ],
+  [
+   "Ce faci dacă ai depășit adversarul și vezi poarta?",
+   "șutez sau pasez",
+   [
+    "mă opresc și aștept",
+    "mă întorc",
+    "arunc"
+   ]
+  ],
+  [
+   "Ce faci dacă ai depășit adversarul și un coleg e liber în față?",
+   "îi pasez",
+   [
+    "țin mingea doar la mine",
+    "mă opresc",
+    "o arunc"
+   ]
+  ],
+  [
+   "De ce driblingul cere exercițiu?",
+   "e greu",
+   [
+    "e cel mai ușor lucru",
+    "e interzis",
+    "nu cere"
+   ]
+  ],
+  [
+   "Unde e bine să exersăm fentele?",
+   "printre jaloane",
+   [
+    "pe stradă, printre mașini",
+    "pe scări",
+    "în clasă, printre bănci"
+   ]
+  ],
+  [
+   "Ce face adversarul păcălit de fentă?",
+   "se mută greșit",
+   [
+    "ia mingea sigur",
+    "fluieră",
+    "pleacă din teren"
+   ]
+  ],
+  [
+   "Cum treci de un adversar care stă pe loc?",
+   "cu fentă și schimbare de direcție",
+   [
+    "prin el, împingându-l",
+    "pe deasupra",
+    "nu poți"
+   ]
+  ],
+  [
+   "Ce faci dacă adversarul aleargă repede spre tine?",
+   "îl las să vină și schimb direcția",
+   [
+    "mă arunc spre el",
+    "arunc mingea",
+    "plec"
+   ]
+  ],
+  [
+   "Driblingul e bun mereu?",
+   "nu, doar uneori",
+   [
+    "da, mereu",
+    "nu, niciodată",
+    "da, cu mâna"
+   ]
+  ],
+  [
+   "De ce nu driblăm când un coleg e liber?",
+   "pasa e mai sigură",
+   [
+    "colegul nu are voie la minge",
+    "driblingul e interzis",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce faci după ce un adversar te-a driblat corect?",
+   "îl urmăresc",
+   [
+    "îl împing",
+    "mă supăr",
+    "plec"
+   ]
+  ],
+  [
+   "Ce se întâmplă dacă mingea e prea departe când faci fenta?",
+   "adversarul o ia",
+   [
+    "fenta merge mai bine",
+    "marchezi",
+    "nimic"
+   ]
+  ],
+  [
+   "De ce privim adversarul, dar și mingea, la dribling?",
+   "vedem unde se mută",
+   [
+    "ca să-l putem lovi",
+    "ca să ne amețim",
+    "nu privim"
+   ]
+  ],
+  [
+   "Ce faci dacă fenta nu a mers?",
+   "protejez mingea",
+   [
+    "îl împing",
+    "arunc mingea",
+    "renunț"
+   ]
+  ],
+  [
+   "Un coleg driblează mereu și nu pasează. Ce îi spui?",
+   "că și pasa e importantă",
+   [
+    "bravo, așa mereu",
+    "nimic",
+    "să plece"
+   ]
+  ],
+  [
+   "De ce depășirea ajută echipa?",
+   "creează loc liber",
+   [
+    "încurcă toată echipa",
+    "oprește jocul",
+    "nu ajută"
+   ]
+  ],
+  [
+   "Ce e mai important la dribling: viteza sau controlul?",
+   "controlul",
+   [
+    "doar viteza mare",
+    "niciuna",
+    "forța"
+   ]
+  ],
+  [
+   "Cum e corpul la fentă?",
+   "aplecat într-o parte",
+   [
+    "țeapăn și drept",
+    "culcat",
+    "întors cu spatele"
+   ]
+  ],
+  [
+   "Ce faci dacă nu știi încă să faci fente?",
+   "exersez încet",
+   [
+    "nu mai joc",
+    "împing adversarii",
+    "renunț"
+   ]
+  ],
+  [
+   "De ce după depășire nu ne întoarcem la adversar?",
+   "pierdem timp",
+   [
+    "ca să-l mai driblăm o dată",
+    "e regula",
+    "nu contează"
+   ]
+  ],
+  [
+   "De ce driblingul e mai riscant decât pasa?",
+   "putem pierde mingea",
+   [
+    "e mai lent decât orice",
+    "e interzis",
+    "nu e riscant"
+   ]
+  ],
+  [
+   "Unde e mai puțin riscant un dribling?",
+   "aproape de poarta adversă",
+   [
+    "lângă poarta noastră",
+    "în careul nostru",
+    "nicăieri"
+   ]
+  ],
+  [
+   "Ce faci dacă ești ultimul jucător înaintea portarului tău?",
+   "joc sigur",
+   [
+    "driblez adversarul",
+    "țin mingea",
+    "o arunc"
+   ]
+  ],
+  [
+   "Ce face un apărător când vede fenta?",
+   "încearcă să nu se lase păcălit",
+   [
+    "se bucură",
+    "pleacă",
+    "fluieră"
+   ]
+  ],
+  [
+   "De ce privim mingea, nu doar picioarele adversarului, când apărăm?",
+   "fenta ne poate păcăli",
+   [
+    "picioarele nu se mișcă",
+    "e regula",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce faci dacă ai trecut de adversar, dar ai ieșit din teren cu mingea?",
+   "accept repunerea",
+   [
+    "mă cert cu arbitrul",
+    "continui",
+    "plec"
+   ]
+  ],
+  [
+   "Ce face o fentă bună?",
+   "adversarul se mută greșit",
+   [
+    "adversarul cade lovit",
+    "arbitrul fluieră fault",
+    "nimic"
+   ]
+  ],
+  [
+   "De ce depășim corect, fără mâini?",
+   "altfel e fault",
+   [
+    "mâinile sunt prea lente",
+    "e mai frumos",
+    "nu contează"
+   ]
+  ]
+ ],
+ "greu": [
+  [
+   "Adversarul se mută spre dreapta ta. Pe unde pleci?",
+   "spre stânga",
+   [
+    "tot spre dreapta, prin el",
+    "înapoi",
+    "nicăieri"
+   ]
+  ],
+  [
+   "Ai mingea pe dreptul și vrei să treci prin dreapta adversarului. Cu ce o împingi?",
+   "cu exteriorul dreptului",
+   [
+    "cu interiorul dreptului",
+    "cu călcâiul",
+    "cu mâna"
+   ]
+  ],
+  [
+   "Ai mingea pe stângul și vrei să treci prin stânga adversarului. Cu ce o împingi?",
+   "cu exteriorul stângului",
+   [
+    "cu interiorul stângului",
+    "cu genunchiul",
+    "cu mâna"
+   ]
+  ],
+  [
+   "Ai făcut fenta prea departe de adversar. Ce se întâmplă?",
+   "nu se mută",
+   [
+    "cade sigur",
+    "fluieră arbitrul",
+    "iese din teren"
+   ]
+  ],
+  [
+   "Ai făcut fenta lipit de adversar. Ce se întâmplă?",
+   "îți ia mingea",
+   [
+    "trece sigur pe lângă tine",
+    "se oprește jocul",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce ordine e corectă la depășire?",
+   "apropiere, fentă, direcție, accelerare",
+   [
+    "accelerare, oprire, fentă, pauză",
+    "fentă, oprire, așteptare",
+    "șut, fentă, pasă"
+   ]
+  ],
+  [
+   "De ce după depășire punem corpul între adversar și minge?",
+   "nu ne-o ia din spate",
+   [
+    "ca să-l împingem",
+    "ca să ne oprim",
+    "nu contează"
+   ]
+  ],
+  [
+   "Lângă poarta ta, un adversar te presează. Ce e cel mai bine?",
+   "pasă sigură sau degajare",
+   [
+    "dribling printre doi adversari",
+    "țin mingea",
+    "o dau portarului lor"
+   ]
+  ],
+  [
+   "Lângă poarta adversă, ai un adversar în față și niciun coleg liber. Ce faci?",
+   "încerc depășirea",
+   [
+    "mă opresc",
+    "pasez înapoi la portar",
+    "ies din teren"
+   ]
+  ],
+  [
+   "De ce driblingul e mai util aproape de poarta adversă?",
+   "poate aduce gol",
+   [
+    "acolo e voie cu mâna",
+    "acolo nu sunt apărători",
+    "nu e util"
+   ]
+  ],
+  [
+   "Ce e greșit la un dribling?",
+   "împingi adversarul",
+   [
+    "faci o fentă",
+    "accelerezi",
+    "ții mingea aproape"
+   ]
+  ],
+  [
+   "De ce o fentă cu umerii păcălește adversarul?",
+   "crede că pleci acolo",
+   [
+    "umerii lovesc mingea",
+    "e regula",
+    "nu păcălește"
+   ]
+  ],
+  [
+   "Un coleg e liber în fața porții, iar tu ai un adversar în față. Ce alegi?",
+   "pasa",
+   [
+    "driblingul, sigur",
+    "șutul de departe",
+    "să țin mingea"
+   ]
+  ],
+  [
+   "Ce faci dacă ai driblat un adversar și vine altul?",
+   "pasez",
+   [
+    "driblez mereu pe toți",
+    "mă opresc",
+    "arunc"
+   ]
+  ],
+  [
+   "Ce face un jucător care driblează prea mult?",
+   "pierde des mingea",
+   [
+    "câștigă mereu meciul",
+    "marchează mereu",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce face un apărător bun ca să nu fie păcălit?",
+   "privește mingea",
+   [
+    "privește doar umerii",
+    "închide ochii",
+    "pleacă"
+   ]
+  ],
+  [
+   "De ce schimbarea de viteză ajută la depășire?",
+   "adversarul nu se adaptează",
+   [
+    "ne obosește mai puțin",
+    "e interzisă",
+    "nu ajută"
+   ]
+  ],
+  [
+   "Ce faci dacă adversarul e mult mai rapid decât tine?",
+   "pasez mai repede",
+   [
+    "încerc să-l depășesc mereu",
+    "îl împing",
+    "renunț"
+   ]
+  ],
+  [
+   "Ce rol are privirea ridicată după depășire?",
+   "vezi pasa sau poarta",
+   [
+    "vezi tribuna",
+    "vezi arbitrul",
+    "nu are rol"
+   ]
+  ],
+  [
+   "Ce faci dacă după dribling mingea ți-a fugit puțin departe?",
+   "o ajung repede",
+   [
+    "o las acolo",
+    "mă supăr",
+    "plec"
+   ]
+  ],
+  [
+   "De ce un dribling reușit „creează” loc liber?",
+   "un adversar rămâne în urmă",
+   [
+    "adversarii pleacă din teren",
+    "arbitrul oprește jocul",
+    "nu creează"
+   ]
+  ],
+  [
+   "Ce e driblingul „pe lângă” adversar?",
+   "trec pe partea liberă",
+   [
+    "trec prin el",
+    "trec peste el",
+    "mă opresc"
+   ]
+  ],
+  [
+   "Ce faci dacă adversarul cade când l-ai depășit corect?",
+   "verific dacă e bine",
+   [
+    "râd de el",
+    "mă laud",
+    "fug fără să mă uit"
+   ]
+  ],
+  [
+   "Ce faci dacă arbitrul fluieră fault când ai driblat?",
+   "accept decizia",
+   [
+    "mă cert cu el",
+    "arunc mingea",
+    "plec"
+   ]
+  ],
+  [
+   "Cum exersezi depășirea fără adversar?",
+   "printre jaloane, cu fente",
+   [
+    "stând pe loc",
+    "aruncând mingea",
+    "nu se poate"
+   ]
+  ],
+  [
+   "Ce face un jucător care își cunoaște bine ambele picioare?",
+   "driblează pe ambele părți",
+   [
+    "driblează doar pe o parte",
+    "nu driblează",
+    "pierde mereu"
+   ]
+  ],
+  [
+   "De ce nu ne uităm doar la minge când driblăm?",
+   "nu vedem adversarul",
+   [
+    "mingea fuge de noi",
+    "e interzis",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce face un adversar care se apleacă mult într-o parte?",
+   "pleacă greu în cealaltă",
+   [
+    "pleacă ușor în ambele părți",
+    "nimic",
+    "cade mereu"
+   ]
+  ],
+  [
+   "Ce e o depășire reușită?",
+   "treci și păstrezi mingea",
+   [
+    "treci, dar pierzi mingea",
+    "faci fault",
+    "cazi"
+   ]
+  ],
+  [
+   "De ce mingea trebuie mutată exact când adversarul se mută?",
+   "atunci e dezechilibrat",
+   [
+    "atunci e cel mai pregătit",
+    "e regula",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce faci dacă după fentă adversarul e tot în fața ta?",
+   "încă o fentă sau pasă",
+   [
+    "îl împing",
+    "arunc mingea",
+    "plec"
+   ]
+  ],
+  [
+   "Ce faci dacă colegul tău driblează și pierde mingea?",
+   "îl ajut să o recupereze",
+   [
+    "îl cert",
+    "râd",
+    "mă opresc"
+   ]
+  ],
+  [
+   "De ce driblingul la copii se învață încet?",
+   "întâi controlul",
+   [
+    "ca să ne plictisim",
+    "e interzis repede",
+    "nu se învață"
+   ]
+  ],
+  [
+   "Ce faci ca apărător dacă adversarul face fente multe?",
+   "aștept mutarea mingii",
+   [
+    "mă arunc la prima fentă",
+    "plec",
+    "îl țin"
+   ]
+  ],
+  [
+   "De ce depășirea e numită acțiune tactică?",
+   "alegi când s-o faci",
+   [
+    "e o regulă a arbitrului",
+    "e o greșeală",
+    "nu e tactică"
+   ]
+  ],
+  [
+   "Ce alegi: dribling la mijlocul terenului cu trei adversari în jur sau pasă la coleg liber?",
+   "pasa",
+   [
+    "driblingul printre toți",
+    "să țin mingea",
+    "să mă opresc"
+   ]
+  ],
+  [
+   "De ce nu driblăm portarul nostru?",
+   "nu e adversar",
+   [
+    "e cel mai ușor de driblat",
+    "e regula",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce faci după ce ai trecut de ultimul apărător?",
+   "șutez sau pasez",
+   [
+    "mă opresc și aștept",
+    "mă întorc",
+    "arunc"
+   ]
+  ],
+  [
+   "De ce e bine să încerci depășiri la antrenament?",
+   "înveți fără presiune",
+   [
+    "ca să pierzi mingea mereu",
+    "e interzis la meci",
+    "nu e bine"
+   ]
+  ],
+  [
+   "Ce faci dacă un adversar mai mic încearcă să te depășească?",
+   "îl apăr corect",
+   [
+    "îl împing ușor",
+    "îl țin",
+    "râd"
+   ]
+  ],
+  [
+   "De ce nu ne lăudăm după dribling?",
+   "respectăm adversarul",
+   [
+    "ca să nu ne vadă nimeni",
+    "e regula arbitrului",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce faci dacă ai depășit un adversar și el te trage de mână?",
+   "continui; arbitrul decide",
+   [
+    "îl trag și eu",
+    "mă cert",
+    "mă opresc"
+   ]
+  ],
+  [
+   "Ce faci dacă greșești o fentă și mingea iese din teren?",
+   "încerc altă dată",
+   [
+    "mă cert cu colegii",
+    "arunc mingea",
+    "plec"
+   ]
+  ],
+  [
+   "De ce depășirea pe partea dinspre margine e mai ușoară?",
+   "sunt mai puțini adversari",
+   [
+    "acolo e voie cu mâna",
+    "e mai greu acolo",
+    "nu e mai ușoară"
+   ]
+  ],
+  [
+   "Când e greșit să driblezi chiar dacă știi?",
+   "când coechipierul e liber",
+   [
+    "când nu e niciun coleg",
+    "mereu",
+    "niciodată"
+   ]
+  ],
+  [
+   "Ce face un adversar dacă ții mingea prea mult după dribling?",
+   "te ajunge",
+   [
+    "pleacă din teren",
+    "se oprește",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce faci înainte să ajungi la adversar?",
+   "aleg partea pe care trec",
+   [
+    "închid ochii",
+    "mă opresc",
+    "arunc mingea"
+   ]
+  ],
+  [
+   "De ce e utilă o schimbare de direcție bruscă?",
+   "adversarul rămâne în urmă",
+   [
+    "adversarul ia mingea",
+    "mingea se oprește",
+    "nu e utilă"
+   ]
+  ],
+  [
+   "Ce faci dacă ți-e frică să încerci un dribling?",
+   "încerc întâi la antrenament",
+   [
+    "nu mai joc deloc",
+    "împing adversarul",
+    "plâng"
+   ]
+  ],
+  [
+   "De ce fenta nu e un lucru urât?",
+   "e o păcăleală corectă",
+   [
+    "e un fault ascuns",
+    "e o minciună interzisă",
+    "e urât"
+   ]
+  ],
+  [
+   "Ce face un jucător corect după ce a fost driblat?",
+   "continuă să joace",
+   [
+    "se supără și pleacă",
+    "împinge",
+    "se ceartă"
+   ]
+  ],
+  [
+   "Ce faci dacă adversarul se oprește brusc în fața ta?",
+   "încetinesc",
+   [
+    "intru în el",
+    "arunc mingea",
+    "mă opresc de tot"
+   ]
+  ]
+ ]
+}

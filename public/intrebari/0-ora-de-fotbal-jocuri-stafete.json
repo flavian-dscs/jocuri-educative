@@ -1,0 +1,1452 @@
+{
+ "id": "0-ora-de-fotbal-jocuri-stafete",
+ "titlu": "Jocuri dinamice și ștafete: viteza de reacție și coordonarea",
+ "clasa": 0,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Ce înseamnă semnul verde la jocul semaforului?",
+   "alergăm",
+   [
+    "ne așezăm jos",
+    "ne culcăm pe spate"
+   ],
+   "Verde: alergăm.",
+   "🟢"
+  ],
+  [
+   "Ce înseamnă semnul roșu la jocul semaforului?",
+   "ne oprim",
+   [
+    "alergăm mai tare",
+    "sărim cât putem"
+   ],
+   "Roșu: ne oprim pe loc.",
+   "🔴"
+  ],
+  [
+   "Profesorul ridică verde. Ce faci?",
+   "alerg",
+   [
+    "mă opresc pe loc",
+    "mă ascund după poartă"
+   ],
+   "Verde înseamnă alergăm."
+  ],
+  [
+   "Profesorul ridică roșu. Ce faci?",
+   "mă opresc",
+   [
+    "alerg mai departe",
+    "sar peste jalon"
+   ],
+   "Roșu înseamnă stop."
+  ],
+  [
+   "Ce e viteza de reacție?",
+   "să pornim repede la semn",
+   [
+    "să dormim mult",
+    "să mâncăm repede la masă"
+   ],
+   "Reacția e pornirea rapidă."
+  ],
+  [
+   "Colegul te atinge ușor pe umăr. Ce faci?",
+   "pornesc",
+   [
+    "mă supăr pe el",
+    "mă așez jos"
+   ],
+   "Atingerea e semnul de pornire.",
+   "🤚"
+  ],
+  [
+   "Ce e o ștafetă?",
+   "o întrecere pe echipe",
+   [
+    "un fel de prăjitură cu mere",
+    "un cântec de leagăn, liniștit"
+   ],
+   "La ștafetă aleargă pe rând toată echipa.",
+   "🏁"
+  ],
+  [
+   "Unde așteaptă echipa la ștafetă?",
+   "în spatele liniei",
+   [
+    "pe linia de sosire",
+    "în poarta adversă"
+   ],
+   "Așteptăm în spatele liniei de start."
+  ],
+  [
+   "Cum stă echipa la ștafetă?",
+   "în coloană",
+   [
+    "în grămadă",
+    "împrăștiată pe teren"
+   ],
+   "În coloană, unul după altul."
+  ],
+  [
+   "Ce ocolește primul alergător?",
+   "jalonul",
+   [
+    "profesorul",
+    "poarta"
+   ],
+   "Aleargă până la jalon și îl ocolește.",
+   "🔺"
+  ],
+  [
+   "Ce face primul după ce ocolește jalonul?",
+   "se întoarce",
+   [
+    "se așază lângă jalon",
+    "pleacă acasă"
+   ],
+   "Se întoarce la echipă."
+  ],
+  [
+   "Cum predăm ștafeta?",
+   "prin atingerea palmei",
+   [
+    "printr-un strigăt foarte tare",
+    "printr-o îmbrânceală în spate"
+   ],
+   "Atingem palma colegului.",
+   "✋"
+  ],
+  [
+   "Când pleacă al doilea alergător?",
+   "după atingerea palmei",
+   [
+    "când vrea el, oricând",
+    "înaintea primului alergător"
+   ],
+   "Pleacă doar după atingere."
+  ],
+  [
+   "Putem pleca mai devreme la ștafetă?",
+   "nu",
+   [
+    "da"
+   ],
+   "Plecăm doar după atingerea palmei."
+  ],
+  [
+   "Ce le spunem colegilor din echipă?",
+   "„Hai! Poți!”",
+   [
+    "„Ești prea încet!”",
+    "„Nu mai alerga!”"
+   ],
+   "Îi încurajăm."
+  ],
+  [
+   "Pe unde tragem aerul?",
+   "pe nas",
+   [
+    "pe urechi",
+    "prin pantofi"
+   ],
+   "Aerul intră pe nas.",
+   "👃"
+  ],
+  [
+   "Pe unde dăm aerul afară?",
+   "pe gură",
+   [
+    "pe ochi",
+    "pe urechi"
+   ],
+   "Aerul iese pe gură.",
+   "👄"
+  ],
+  [
+   "Cum respirăm după alergare?",
+   "adânc și liniștit",
+   [
+    "foarte repede, mereu",
+    "deloc, ținem aerul"
+   ],
+   "Respirăm adânc, ca să ne liniștim."
+  ],
+  [
+   "Ce face inima când alergăm?",
+   "bate mai repede",
+   [
+    "se oprește din bătut",
+    "doarme liniștită"
+   ],
+   "La efort, inima bate repede.",
+   "💓"
+  ],
+  [
+   "Pe distanțe scurte alergăm...",
+   "foarte repede",
+   [
+    "foarte încet",
+    "cu spatele"
+   ],
+   "Pe distanță scurtă, cât putem de repede."
+  ],
+  [
+   "Pe distanțe lungi alergăm...",
+   "ușor",
+   [
+    "cât mai tare",
+    "sărind"
+   ],
+   "Pe distanță lungă, ușor și fără oprire."
+  ],
+  [
+   "Ce e un semn vizual?",
+   "un semn pe care îl vedem",
+   [
+    "un semn pe care îl gustăm",
+    "un semn pe care îl mirosim"
+   ],
+   "Vizual: îl vedem cu ochii.",
+   "👀"
+  ],
+  [
+   "Ce e un semn tactil?",
+   "o atingere",
+   [
+    "un miros",
+    "o culoare"
+   ],
+   "Tactil: îl simțim prin atingere.",
+   "🤚"
+  ],
+  [
+   "Ce ne arată profesorul la semafor?",
+   "un semn colorat",
+   [
+    "o carte",
+    "o minge de tenis"
+   ],
+   "Verde sau roșu."
+  ],
+  [
+   "La ștafetă, ne bucurăm...",
+   "împreună",
+   [
+    "singuri",
+    "doar dacă am câștigat noi"
+   ],
+   "Ne bucurăm împreună la final."
+  ],
+  [
+   "Ce ducem uneori la ștafetă?",
+   "o minge",
+   [
+    "un scaun",
+    "un ghiozdan"
+   ],
+   "Uneori ducem mingea cu noi.",
+   "⚽"
+  ],
+  [
+   "Cum predăm mingea la ștafetă?",
+   "din mână în mână",
+   [
+    "aruncând-o tare",
+    "lovind-o în coleg"
+   ],
+   "Din mână în mână."
+  ],
+  [
+   "Ce facem la jocul semaforului când vedem roșu?",
+   "rămânem pe loc",
+   [
+    "fugim afară",
+    "ne rostogolim"
+   ],
+   "Pe loc, nemișcați."
+  ],
+  [
+   "Cine dă semnele la jocurile de reacție?",
+   "profesorul",
+   [
+    "jalonul",
+    "poarta"
+   ],
+   "Profesorul dă semnele."
+  ],
+  [
+   "Ce ne fac jocurile cu alergare?",
+   "rapizi",
+   [
+    "somnoroși",
+    "triști"
+   ],
+   "Jocurile ne fac rapizi."
+  ],
+  [
+   "Ce e o coloană?",
+   "unul după altul",
+   [
+    "unul peste altul",
+    "toți în cerc"
+   ],
+   "În coloană stăm unul în spatele celuilalt."
+  ],
+  [
+   "Ce linie nu trecem înainte de rândul nostru?",
+   "linia de start",
+   [
+    "linia porții",
+    "linia mesei"
+   ],
+   "Așteptăm în spatele liniei."
+  ],
+  [
+   "Ce facem când e rândul nostru la ștafetă?",
+   "alergăm până la jalon",
+   [
+    "stăm pe loc",
+    "ne așezăm"
+   ],
+   "Alergăm, ocolim jalonul, ne întoarcem."
+  ],
+  [
+   "Ce facem după ce am predat ștafeta?",
+   "trecem la coada coloanei",
+   [
+    "plecăm de la joc, acasă",
+    "alergăm iar imediat, fără rând"
+   ],
+   "Ne așezăm la coada coloanei."
+  ],
+  [
+   "Ce facem dacă cineva din echipă e mai încet?",
+   "îl încurajăm",
+   [
+    "râdem de el",
+    "îl certăm"
+   ],
+   "Îl încurajăm: „Hai! Poți!”"
+  ],
+  [
+   "Ce e corect la ștafetă?",
+   "să plecăm la atingere",
+   [
+    "să plecăm înainte",
+    "să tăiem drumul"
+   ],
+   "Corect înseamnă la atingerea palmei."
+  ],
+  [
+   "Viteza de deplasare înseamnă...",
+   "cât de repede alergăm",
+   [
+    "cât de mult dormim",
+    "cât de mare e mingea"
+   ],
+   "Viteza e cât de repede ne mișcăm."
+  ],
+  [
+   "Coordonarea înseamnă să ne mișcăm...",
+   "bine și în echilibru",
+   [
+    "cu ochii închiși",
+    "cât mai stângaci"
+   ],
+   "Mișcări bine potrivite."
+  ],
+  [
+   "Ce facem când auzim „Start!”?",
+   "pornim",
+   [
+    "ne oprim",
+    "ne culcăm"
+   ],
+   "La „Start!” pornim."
+  ],
+  [
+   "Respirăm pe nas sau pe urechi?",
+   "pe nas",
+   [
+    "pe urechi",
+    "prin piele"
+   ],
+   "Tragem aerul pe nas."
+  ],
+  [
+   "Inima se liniștește după alergare?",
+   "da",
+   [
+    "nu"
+   ],
+   "Încet, inima se liniștește."
+  ],
+  [
+   "Ce facem după ștafetă?",
+   "respirăm liniștit",
+   [
+    "alergăm iar fără pauză",
+    "ne culcăm pe iarbă"
+   ],
+   "Ne liniștim respirând adânc."
+  ],
+  [
+   "Cum stăm în spatele liniei?",
+   "liniștiți, la rând",
+   [
+    "împingându-ne",
+    "alergând în cerc"
+   ],
+   "Așteptăm la rând."
+  ],
+  [
+   "Ce face un coechipier bun la ștafetă?",
+   "încurajează",
+   [
+    "strigă urât",
+    "împinge"
+   ],
+   "Încurajarea ajută echipa."
+  ],
+  [
+   "Ce semn e mâna ridicată a profesorului?",
+   "un semn vizual",
+   [
+    "un semn tactil",
+    "un semn de gust"
+   ],
+   "O vedem: e vizual."
+  ],
+  [
+   "Ce semn e atingerea pe umăr?",
+   "un semn tactil",
+   [
+    "un semn vizual",
+    "un semn de miros"
+   ],
+   "O simțim: e tactilă."
+  ],
+  [
+   "Ce ne învață ștafeta?",
+   "să lucrăm în echipă",
+   [
+    "să ne certăm",
+    "să trișăm"
+   ],
+   "Ștafeta e un joc de echipă."
+  ],
+  [
+   "Cine aleargă primul la ștafetă?",
+   "cel din fața coloanei",
+   [
+    "cel din coada coloanei",
+    "profesorul"
+   ],
+   "Primul din coloană pleacă primul."
+  ],
+  [
+   "Ce facem dacă scăpăm mingea la ștafetă?",
+   "o ridicăm și continuăm",
+   [
+    "plângem și ne oprim",
+    "o lovim departe"
+   ],
+   "O ridicăm și continuăm."
+  ],
+  [
+   "Ce ne ajută să avem putere la alergare?",
+   "respirația bună",
+   [
+    "ținerea aerului",
+    "vorbitul mult"
+   ],
+   "Respirația bună ne ajută."
+  ],
+  [
+   "Jocurile dinamice sunt jocuri cu...",
+   "mișcare",
+   [
+    "somn",
+    "desen"
+   ],
+   "Dinamic înseamnă cu mișcare."
+  ],
+  [
+   "Câștigă la ștafetă echipa care...",
+   "termină prima, corect",
+   [
+    "pleacă mai devreme",
+    "taie drumul"
+   ],
+   "Câștigă echipa care termină prima, corect."
+  ],
+  [
+   "Ce facem cu jalonul la ștafetă?",
+   "îl ocolim",
+   [
+    "îl luăm cu noi",
+    "îl dărâmăm cu piciorul"
+   ],
+   "Ocolim jalonul și ne întoarcem.",
+   "🔺"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce înseamnă viteza de reacție la un semn vizual?",
+   "pornim repede când vedem semnul",
+   [
+    "pornim când auzim un cântec frumos",
+    "nu pornim deloc, stăm și privim"
+   ],
+   "Vizual: semnul se vede."
+  ],
+  [
+   "Ce înseamnă viteza de reacție la un semn tactil?",
+   "pornim repede când suntem atinși",
+   [
+    "pornim când vedem semnul roșu ridicat",
+    "pornim când mirosim ceva bun"
+   ],
+   "Tactil: semnul se simte."
+  ],
+  [
+   "De ce așteptăm în spatele liniei la ștafetă?",
+   "ca întrecerea să fie corectă",
+   [
+    "ca să ne ascundem de echipa noastră",
+    "ca să pierdem întrecerea"
+   ],
+   "Toți pornesc din același loc."
+  ],
+  [
+   "De ce plecăm doar după atingerea palmei?",
+   "așa e corect pentru toți",
+   [
+    "ca să pierdem timp degeaba",
+    "ca să ne supărăm pe colegi"
+   ],
+   "Regula e aceeași pentru toate echipele."
+  ],
+  [
+   "De ce alergăm ușor pe distanțe lungi?",
+   "ca să nu obosim repede",
+   [
+    "ca să ajungem ultimii la sosire",
+    "ca să ne plictisim pe drum"
+   ],
+   "Alergarea ușoară ne lasă să alergăm mult."
+  ],
+  [
+   "De ce respirăm adânc după alergare?",
+   "ca să ne liniștim",
+   [
+    "ca să obosim și mai tare",
+    "ca să adormim"
+   ],
+   "Respirația adâncă ne liniștește."
+  ],
+  [
+   "Ce face inima după ce ne odihnim?",
+   "se liniștește",
+   [
+    "bate tot mai repede",
+    "se oprește"
+   ],
+   "Încet, inima revine."
+  ],
+  [
+   "Ce se întâmplă dacă un copil pleacă înainte de atingere?",
+   "nu e corect, se întoarce",
+   [
+    "echipa lui câștigă imediat",
+    "primește un premiu de la profesor"
+   ],
+   "Plecarea înainte de atingere nu e corectă."
+  ],
+  [
+   "Ce face o echipă bună la ștafetă?",
+   "se încurajează",
+   [
+    "se ceartă tot timpul",
+    "se împinge la linia de start"
+   ],
+   "Încurajarea ne dă putere."
+  ],
+  [
+   "Ce e un joc de reacție?",
+   "un joc în care pornim repede la semn",
+   [
+    "un joc în care dormim pe saltea",
+    "un joc de cărți, la masă"
+   ],
+   "Reacția e răspunsul la semn."
+  ],
+  [
+   "Ce joc ne învață să ne oprim repede?",
+   "jocul semaforului",
+   [
+    "jocul de șah, la masă",
+    "jocul de puzzle, pe podea"
+   ],
+   "La roșu ne oprim."
+  ],
+  [
+   "Ana a pornit la roșu. Ce trebuia să facă?",
+   "să rămână pe loc",
+   [
+    "să alerge mai tare",
+    "să sară"
+   ],
+   "La roșu ne oprim."
+  ],
+  [
+   "Mihai a plecat la ștafetă înainte de atingere. Ce trebuie să facă?",
+   "să se întoarcă la linie",
+   [
+    "să alerge și mai repede",
+    "să se ascundă după jalon"
+   ],
+   "Se întoarce și pleacă corect."
+  ],
+  [
+   "Radu a scăpat mingea la ștafetă. Ce face?",
+   "o ridică și continuă",
+   [
+    "se oprește și plânge",
+    "o aruncă departe"
+   ],
+   "Continuăm."
+  ],
+  [
+   "Ce facem după ce predăm ștafeta?",
+   "ne așezăm la coada coloanei",
+   [
+    "stăm în fața liniei, pe drum",
+    "alergăm pe teren, unde vrem"
+   ],
+   "La coadă, liniștiți."
+  ],
+  [
+   "Unde e jalonul la ștafetă?",
+   "la capătul drumului",
+   [
+    "lângă start",
+    "în poartă"
+   ],
+   "Alergăm până la jalon."
+  ],
+  [
+   "Ce e mai bine: să ținem aerul sau să respirăm ritmic?",
+   "să respirăm ritmic",
+   [
+    "să ținem aerul",
+    "să nu respirăm deloc"
+   ],
+   "Respirăm ritmic, pe nas și pe gură."
+  ],
+  [
+   "Cum respirăm când alergăm ușor?",
+   "pe nas și pe gură, ritmic",
+   [
+    "doar ținând aerul în piept",
+    "cu gura închisă tot timpul"
+   ],
+   "Inspirăm pe nas, expirăm pe gură."
+  ],
+  [
+   "Ce e rezistența la efort?",
+   "să putem alerga mult, ușor",
+   [
+    "să ne oprim repede din joc",
+    "să nu ne mișcăm deloc, pe bancă"
+   ],
+   "Rezistența ne lasă să alergăm mult."
+  ],
+  [
+   "Ce ne ajută să fim rapizi la start?",
+   "atenția la semn",
+   [
+    "privitul pe geam",
+    "vorbitul cu colegii"
+   ],
+   "Fim atenți la semn."
+  ],
+  [
+   "De ce ne uităm la profesor la jocul semaforului?",
+   "ca să vedem semnul",
+   [
+    "ca să-i vedem pantofii",
+    "ca să ne plictisim"
+   ],
+   "Semnul e vizual."
+  ],
+  [
+   "Ce facem dacă nu vedem semnul?",
+   "ne uităm mai atent",
+   [
+    "ghicim",
+    "alergăm oricum"
+   ],
+   "Atenția e importantă."
+  ],
+  [
+   "Ce e corect la jocul cu atingere pe umăr?",
+   "atingem ușor",
+   [
+    "lovim tare, cu palma",
+    "împingem colegul în față"
+   ],
+   "Atingem ușor, nu lovim."
+  ],
+  [
+   "Cum atingem palma colegului?",
+   "ușor",
+   [
+    "tare, cu pumnul",
+    "cu piciorul"
+   ],
+   "Atingere ușoară."
+  ],
+  [
+   "Ce facem dacă echipa noastră pierde ștafeta?",
+   "felicităm câștigătorii",
+   [
+    "ne certăm cu toată lumea",
+    "plângem și plecăm de la joc"
+   ],
+   "Fair-play: îi felicităm."
+  ],
+  [
+   "Ce facem dacă echipa noastră câștigă ștafeta?",
+   "ne bucurăm frumos",
+   [
+    "râdem de ceilalți",
+    "strigăm urât"
+   ],
+   "Ne bucurăm fără să râdem de alții."
+  ],
+  [
+   "Ce înseamnă coordonarea mișcărilor?",
+   "mâinile și picioarele lucrează împreună",
+   [
+    "ne mișcăm cu ochii închiși",
+    "stăm nemișcați ca niște statui"
+   ],
+   "Corpul lucrează împreună."
+  ],
+  [
+   "De ce e bună alergarea cu ocolirea jalonului?",
+   "învățăm să ne întoarcem repede",
+   [
+    "învățăm să dormim pe teren",
+    "învățăm să cădem pe iarbă"
+   ],
+   "Ne întoarcem repede."
+  ],
+  [
+   "Ce face corpul după o ștafetă?",
+   "respiră repede, apoi se liniștește",
+   [
+    "doarme",
+    "se răcește brusc"
+   ],
+   "Respirația se liniștește încet."
+  ],
+  [
+   "De ce nu alergăm imediat după ce am predat ștafeta?",
+   "ne odihnim până ne vine rândul",
+   [
+    "ca să ne ascundem după poartă",
+    "ca să mâncăm ceva bun"
+   ],
+   "Așteptăm la coadă."
+  ],
+  [
+   "Ce înseamnă semnul „stop” făcut cu palma?",
+   "ne oprim",
+   [
+    "alergăm",
+    "sărim"
+   ],
+   "Palma ridicată spre noi: stop."
+  ],
+  [
+   "Ce e o întrecere?",
+   "un joc în care ne măsurăm cu alții",
+   [
+    "un somn lung, după-amiaza",
+    "o lecție de desen, cu creioane"
+   ],
+   "La întrecere încercăm să fim cei mai buni."
+  ],
+  [
+   "Ce facem dacă cădem la ștafetă și ne doare?",
+   "anunțăm profesorul",
+   [
+    "ne ridicăm și ascundem",
+    "continuăm plângând"
+   ],
+   "Profesorul ne ajută."
+  ],
+  [
+   "Ce strigăm colegului care aleargă?",
+   "„Hai, hai!”",
+   [
+    "„Ești încet!”",
+    "„Stai!”"
+   ],
+   "Îl încurajăm."
+  ],
+  [
+   "Cine stabilește regulile ștafetei?",
+   "profesorul",
+   [
+    "cel mai rapid copil",
+    "mingea"
+   ],
+   "Profesorul spune regulile."
+  ],
+  [
+   "Ce face cel care vine de la jalon?",
+   "atinge palma următorului",
+   [
+    "se oprește departe de echipă",
+    "se ascunde după jalon"
+   ],
+   "Atinge palma și ne dă ștafeta."
+  ],
+  [
+   "De ce ne ajută jocurile de reacție la fotbal?",
+   "pornim repede spre minge",
+   [
+    "stăm mai mult pe loc",
+    "ne uităm mai puțin la minge"
+   ],
+   "În fotbal pornim repede."
+  ],
+  [
+   "Ce facem la sfârșitul jocului?",
+   "respirăm adânc",
+   [
+    "alergăm fără oprire",
+    "ne certăm"
+   ],
+   "Ne liniștim."
+  ],
+  [
+   "De ce trebuie să fim atenți la jocul semaforului?",
+   "semnul se schimbă repede",
+   [
+    "semnul nu se schimbă",
+    "nu e niciun semn"
+   ],
+   "Semnul se schimbă des."
+  ],
+  [
+   "Ce facem în timp ce așteptăm rândul?",
+   "încurajăm colegii",
+   [
+    "ne jucăm cu telefonul",
+    "plecăm"
+   ],
+   "Încurajăm echipa."
+  ],
+  [
+   "Ce face un jucător corect la ștafetă?",
+   "ocolește tot jalonul",
+   [
+    "taie pe lângă jalon",
+    "se întoarce înainte de jalon"
+   ],
+   "Ocolim tot jalonul."
+  ],
+  [
+   "Ce e un stimul?",
+   "un semn la care reacționăm",
+   [
+    "o mâncare preferată, dulce",
+    "un fel de minge mică, de tenis"
+   ],
+   "Stimulul e semnul."
+  ],
+  [
+   "Când e mai greu să ne oprim: când alergăm încet sau repede?",
+   "repede",
+   [
+    "încet",
+    "e la fel de ușor"
+   ],
+   "Când alergăm repede, oprirea e mai grea."
+  ],
+  [
+   "Ce ne ajută să ne oprim fără să cădem?",
+   "pași mici și genunchii îndoiți",
+   [
+    "ochii închiși strâns",
+    "brațele ținute la spate"
+   ],
+   "Încetinim cu pași mici."
+  ],
+  [
+   "Ce facem cu respirația când ne e greu?",
+   "respirăm adânc și încetinim",
+   [
+    "ținem aerul",
+    "strigăm"
+   ],
+   "Respirația adâncă ajută."
+  ],
+  [
+   "Ce aduce un punct echipei la ștafetă?",
+   "să termine corect și repede",
+   [
+    "să plece mai devreme de la linie",
+    "să sară peste jalon, fără să-l ocolească"
+   ],
+   "Corect și repede."
+  ],
+  [
+   "Ce e mai important la ștafetă: corectitudinea sau să câștigi oricum?",
+   "corectitudinea",
+   [
+    "să câștigi oricum",
+    "să trișezi puțin"
+   ],
+   "Jucăm corect."
+  ],
+  [
+   "De ce ne ajută alergarea ușoară și lungă?",
+   "ne crește rezistența",
+   [
+    "ne face somnoroși",
+    "ne doare"
+   ],
+   "Rezistența crește."
+  ],
+  [
+   "Ce facem dacă un coleg ne atinge prea tare?",
+   "îi spunem frumos să atingă ușor",
+   [
+    "îl lovim și noi, mai tare",
+    "plângem și nu spunem nimic"
+   ],
+   "Vorbim frumos."
+  ],
+  [
+   "Ce e semnul de start la ștafetă?",
+   "semnul profesorului",
+   [
+    "când vrea fiecare",
+    "când cântă cocoșul"
+   ],
+   "Profesorul dă startul."
+  ],
+  [
+   "Cum ne simțim după ce am alergat repede?",
+   "gâfâim puțin",
+   [
+    "suntem reci",
+    "ne e somn"
+   ],
+   "Respirăm repede, apoi ne liniștim."
+  ],
+  [
+   "Ce trebuie să facem dacă amețim după alergare?",
+   "ne oprim și anunțăm profesorul",
+   [
+    "alergăm mai mult, mai repede",
+    "ne învârtim pe loc, în cerc"
+   ],
+   "Anunțăm profesorul."
+  ],
+  [
+   "Ce e mai bun pentru o ștafetă reușită?",
+   "atenția și încurajarea",
+   [
+    "cearta",
+    "graba fără reguli"
+   ],
+   "Atenție și încurajare."
+  ]
+ ],
+ "greu": [
+  [
+   "Pune în ordine: ocolesc jalonul, alerg spre jalon, ating palma colegului. Ce e prima dată?",
+   "alerg spre jalon",
+   [
+    "ocolesc jalonul",
+    "ating palma colegului"
+   ],
+   "Întâi alergăm spre jalon."
+  ],
+  [
+   "Pune în ordine: ocolesc jalonul, alerg spre jalon, ating palma colegului. Ce e ultima dată?",
+   "ating palma colegului",
+   [
+    "ocolesc jalonul de la capăt",
+    "alerg spre jalonul de la capăt"
+   ],
+   "La final predăm ștafeta."
+  ],
+  [
+   "Pune în ordine: ating palma, mă așez la coadă, alerg înapoi. Ce e la mijloc?",
+   "ating palma",
+   [
+    "mă așez la coadă",
+    "alerg înapoi"
+   ],
+   "Alerg înapoi, ating palma, mă așez la coadă."
+  ],
+  [
+   "Care e intrusul: semn verde, semn roșu, atingere pe umăr, bomboană?",
+   "bomboana",
+   [
+    "semnul verde",
+    "atingerea pe umăr"
+   ],
+   "Bomboana nu e un semn de joc."
+  ],
+  [
+   "Care e semnul tactil: steguleț, mână ridicată, atingere pe umăr?",
+   "atingerea pe umăr",
+   [
+    "stegulețul ridicat",
+    "mâna ridicată sus"
+   ],
+   "Tactil înseamnă atingere."
+  ],
+  [
+   "Care e semnul vizual: atingere pe umăr, steguleț ridicat, atingere pe palmă?",
+   "stegulețul ridicat",
+   [
+    "atingerea pe umăr",
+    "atingerea pe palmă"
+   ],
+   "Vizual înseamnă că îl vedem."
+  ],
+  [
+   "Ce e greșit la ștafetă?",
+   "să plec înainte de atingere",
+   [
+    "să aștept în spatele liniei",
+    "să încurajez colegii"
+   ],
+   "Plecăm doar după atingere."
+  ],
+  [
+   "Ce e greșit la ștafetă?",
+   "să trec pe lângă jalon fără să-l ocolesc",
+   [
+    "să ocolesc tot jalonul",
+    "să mă așez la coada coloanei"
+   ],
+   "Ocolim tot jalonul."
+  ],
+  [
+   "Ce e corect la jocul semaforului?",
+   "la roșu stau pe loc",
+   [
+    "la roșu alerg mai tare",
+    "la verde mă culc"
+   ],
+   "Roșu: stop."
+  ],
+  [
+   "Ce e corect despre respirație?",
+   "aerul intră pe nas, iese pe gură",
+   [
+    "aerul intră pe urechi, iese pe ochi",
+    "ținem aerul cât putem de mult"
+   ],
+   "Pe nas, pe gură."
+  ],
+  [
+   "Dan ține aerul în piept când aleargă. Ce îi spui?",
+   "să respire pe nas și pe gură",
+   [
+    "să-l țină și mai mult în piept",
+    "să alerge mai repede, fără aer"
+   ],
+   "Respirăm ritmic."
+  ],
+  [
+   "Echipa Albastră a plecat înainte de semn. E corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "Pornim doar la semnul profesorului."
+  ],
+  [
+   "Ioana pleacă la atingerea palmei. E corect?",
+   "da",
+   [
+    "nu"
+   ],
+   "Atingerea palmei e semnul corect."
+  ],
+  [
+   "Sara strigă „Ești încet!” unui coleg. Ce trebuia să spună?",
+   "„Hai, poți!”",
+   [
+    "„Pleacă din echipă!”",
+    "nimic, să râdă"
+   ],
+   "Încurajăm colegii."
+  ],
+  [
+   "Vlad nu ocolește jalonul și se întoarce mai devreme. Ce trebuie să facă?",
+   "să ocolească tot jalonul",
+   [
+    "să alerge mult mai repede",
+    "să sară peste jalon, pe sus"
+   ],
+   "Toți ocolesc jalonul."
+  ],
+  [
+   "De ce pierde o echipă care pleacă înainte de atingere?",
+   "nu a respectat regula",
+   [
+    "a alergat mult prea încet",
+    "a fost prea atentă la semn"
+   ],
+   "Regulile se respectă."
+  ],
+  [
+   "Ce exercițiu e bun pentru viteza pe distanță scurtă?",
+   "o alergare scurtă, cât putem de repede",
+   [
+    "o plimbare lungă, prin parc",
+    "statul liniștit pe bancă"
+   ],
+   "Scurt și repede."
+  ],
+  [
+   "Ce exercițiu e bun pentru rezistență?",
+   "o alergare ușoară, mai lungă",
+   [
+    "un sprint de o secundă, pe loc",
+    "statul jos, pe bancă, toată ora"
+   ],
+   "Rezistența crește cu alergarea ușoară."
+  ],
+  [
+   "Ce ne ajută la viteza de reacție?",
+   "atenția la semn",
+   [
+    "vorbitul cu colegul",
+    "privitul în altă parte"
+   ],
+   "Atenția."
+  ],
+  [
+   "Cum ne pregătim să pornim repede?",
+   "stăm atenți, cu genunchii puțin îndoiți",
+   [
+    "stăm culcați pe spate",
+    "stăm cu spatele la drum"
+   ],
+   "Poziția pregătită."
+  ],
+  [
+   "Ce face corpul la efort?",
+   "respiră mai repede și bate inima tare",
+   [
+    "doarme liniștit pe loc",
+    "se oprește și nu mai respiră"
+   ],
+   "Efortul crește respirația."
+  ],
+  [
+   "Ce facem ca inima să se liniștească?",
+   "mergem ușor și respirăm adânc",
+   [
+    "alergăm și mai tare, fără pauză",
+    "ne oprim brusc și ne culcăm jos"
+   ],
+   "Revenire încet."
+  ],
+  [
+   "Ce înseamnă „educarea respirației”?",
+   "învățăm să respirăm corect",
+   [
+    "învățăm să nu mai respirăm",
+    "învățăm să strigăm cât mai tare"
+   ],
+   "Respirăm corect."
+  ],
+  [
+   "De ce e bine să inspirăm pe nas?",
+   "aerul se încălzește și se curăță",
+   [
+    "aerul se murdărește",
+    "nu e bine"
+   ],
+   "Nasul încălzește aerul."
+  ],
+  [
+   "Echipa ta pierde. Ce faci?",
+   "felicit câștigătorii și încerc data viitoare",
+   [
+    "mă supăr și plec de la joc",
+    "spun că ceilalți au trișat"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Echipa ta câștigă. Ce faci?",
+   "mă bucur și dau mâna cu toți",
+   [
+    "râd de ceilalți copii",
+    "strig că ei sunt cei mai slabi"
+   ],
+   "Ne bucurăm frumos."
+  ],
+  [
+   "Ce legătură are jocul semaforului cu fotbalul?",
+   "ne oprim și pornim repede",
+   [
+    "nu are nicio legătură cu fotbalul",
+    "ne învață doar să stăm pe loc"
+   ],
+   "În fotbal pornim și ne oprim des."
+  ],
+  [
+   "Ce legătură are ștafeta cu fotbalul?",
+   "lucrăm în echipă",
+   [
+    "jucăm singuri, fiecare",
+    "nu are nicio legătură"
+   ],
+   "Fotbalul e joc de echipă."
+  ],
+  [
+   "Ce ar fi nedrept la ștafetă?",
+   "o echipă să aibă drum mai scurt",
+   [
+    "toate echipele cu același drum",
+    "toți să plece la semn"
+   ],
+   "Drumul e la fel pentru toți."
+  ],
+  [
+   "Ce facem dacă două echipe ajung în același timp?",
+   "e egalitate și ne bucurăm toți",
+   [
+    "ne certăm cine a fost primul",
+    "ne împingem la linia de sosire"
+   ],
+   "Egalitatea e în regulă."
+  ],
+  [
+   "Ce faci dacă ai obosit foarte tare la ștafetă?",
+   "spun profesorului",
+   [
+    "alerg până cad pe jos",
+    "mă ascund după colegi"
+   ],
+   "Profesorul ne ajută."
+  ],
+  [
+   "De ce ducem mingea din mână în mână, nu o aruncăm?",
+   "ca să nu lovim pe nimeni",
+   [
+    "ca să zboare departe, peste teren",
+    "ca să o pierdem mai repede"
+   ],
+   "Predăm mingea sigur."
+  ],
+  [
+   "Ce poate face profesorul ca semn tactil?",
+   "ne atinge ușor umărul",
+   [
+    "aprinde lumina în sală",
+    "ridică sus un steguleț"
+   ],
+   "Tactil: atingere."
+  ],
+  [
+   "Ce poate face profesorul ca semn vizual?",
+   "ridică un steguleț",
+   [
+    "ne atinge ușor umărul",
+    "ne bate ușor pe spate"
+   ],
+   "Vizual: se vede."
+  ],
+  [
+   "Andrei vede verde, dar nu pornește pentru că vorbește. Ce l-a încurcat?",
+   "nu a fost atent",
+   [
+    "semnul era roșu",
+    "a alergat prea repede"
+   ],
+   "Atenția e importantă."
+  ],
+  [
+   "Ce e mai sigur când ne oprim la roșu?",
+   "încetinim cu pași mici",
+   [
+    "ne aruncăm pe jos",
+    "ne oprim cu ochii închiși"
+   ],
+   "Încetinim cu pași mici."
+  ],
+  [
+   "De ce ne odihnim între alergări?",
+   "ca să ne revină puterea",
+   [
+    "ca să uităm de joc și de reguli",
+    "ca să mâncăm o gustare dulce"
+   ],
+   "Odihna ne reîncarcă."
+  ],
+  [
+   "Ce face un coechipier care așteaptă la ștafetă?",
+   "stă liniștit și încurajează",
+   [
+    "aleargă pe teren",
+    "se joacă cu mingea altcuiva"
+   ],
+   "Așteptăm liniștiți."
+  ],
+  [
+   "Ce urmează după ce am ocolit jalonul?",
+   "alerg înapoi spre echipă",
+   [
+    "mă așez liniștit lângă jalon",
+    "plec acasă, fără să spun"
+   ],
+   "Ne întoarcem la echipă."
+  ],
+  [
+   "Ce urmează după ce colegul mi-a atins palma?",
+   "pornesc spre jalon",
+   [
+    "mă așez jos",
+    "mă întorc cu spatele"
+   ],
+   "Atunci pornim."
+  ],
+  [
+   "Ce e o ștafetă cu mingea?",
+   "ducem mingea și o predăm colegului",
+   [
+    "aruncăm mingea spre public, tare",
+    "jucăm fără minge, doar alergăm"
+   ],
+   "Ducem mingea, o predăm."
+  ],
+  [
+   "Ce fel de semn e fluierul?",
+   "un semn pe care îl auzim",
+   [
+    "un semn pe care îl vedem",
+    "un semn pe care îl gustăm"
+   ],
+   "Fluierul se aude."
+  ],
+  [
+   "Care semn îl vedem cu ochii?",
+   "stegulețul",
+   [
+    "fluierul",
+    "atingerea"
+   ],
+   "Vizual: stegulețul."
+  ],
+  [
+   "De ce e bine să încurajăm și colegii din alte echipe?",
+   "e frumos și e fair-play",
+   [
+    "ca să piardă ei",
+    "nu e bine să-i încurajăm"
+   ],
+   "Fair-play cu toți."
+  ],
+  [
+   "Ce faci dacă un coleg pleacă înainte de rând?",
+   "îi spun frumos să aștepte",
+   [
+    "îl împing înapoi, tare",
+    "plec și eu înaintea lui"
+   ],
+   "Spunem frumos."
+  ],
+  [
+   "Ce faci dacă nu știi când e rândul tău?",
+   "mă uit la coloană și la profesor",
+   [
+    "plec oricând vreau eu",
+    "nu mai joc și plec acasă"
+   ],
+   "Fim atenți."
+  ],
+  [
+   "Ce înseamnă să fii coordonat la ștafetă?",
+   "să alergi și să predai mingea fără s-o scapi",
+   [
+    "să cazi des",
+    "să alergi cu ochii închiși"
+   ],
+   "Coordonarea."
+  ],
+  [
+   "Cum ne pregătim pentru jocurile cu alergare?",
+   "ne încălzim ușor",
+   [
+    "mâncăm mult înainte de joc",
+    "dormim puțin pe bancă"
+   ],
+   "Încălzirea."
+  ],
+  [
+   "Ce face respirația bună pentru alergare?",
+   "ne dă aer și putere",
+   [
+    "ne face să cădem pe teren",
+    "ne face somn în timpul jocului"
+   ],
+   "Aerul ne dă putere."
+  ],
+  [
+   "Ce înseamnă „distanță scurtă”?",
+   "un drum mic, de câțiva pași",
+   [
+    "un drum până acasă",
+    "un drum fără sfârșit"
+   ],
+   "Scurt: câțiva metri."
+  ],
+  [
+   "Ce câștigăm toți dintr-o ștafetă corectă?",
+   "bucurie și prietenie",
+   [
+    "certuri și supărări",
+    "supărări, plâns și certuri mari"
+   ],
+   "Joc corect, bucurie pentru toți."
+  ],
+  [
+   "Ce faci dacă semnul se schimbă din verde în roșu în timp ce alergi?",
+   "încetinesc și mă opresc",
+   [
+    "alerg și mai tare, până la capăt",
+    "sar peste linie și mă ascund"
+   ],
+   "Ne oprim cât de repede putem, în siguranță."
+  ],
+  [
+   "Ce semn simțim pe piele, fără să-l vedem?",
+   "atingerea",
+   [
+    "stegulețul verde",
+    "mâna ridicată sus"
+   ],
+   "Semnul tactil se simte."
+  ]
+ ]
+}

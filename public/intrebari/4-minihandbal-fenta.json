@@ -1,0 +1,1502 @@
+{
+ "id": "4-minihandbal-fenta",
+ "titlu": "Fenta: schimbarea simplă și dublă de direcție",
+ "clasa": 4,
+ "materie": "minihandbal",
+ "usor": [
+  [
+   "Ce este fenta?",
+   "o mișcare înșelătoare",
+   [
+    "o greșeală de regulament, fluierată",
+    "o pasă înapoi",
+    "o pauză în joc"
+   ],
+   "Păcălim apărătorul."
+  ],
+  [
+   "Pe cine păcălim cu fenta?",
+   "pe apărător",
+   [
+    "pe colegul de echipă care ne pasează",
+    "pe arbitru",
+    "pe spectatori"
+   ],
+   "Apărătorul se mută greșit."
+  ],
+  [
+   "Fenta e voie în handbal.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Face parte din joc."
+  ],
+  [
+   "Ce facem la fenta simplă?",
+   "arătăm într-o parte și plecăm în cealaltă",
+   [
+    "plecăm drept spre apărător și îl împingem",
+    "stăm pe loc",
+    "ne întoarcem acasă"
+   ],
+   "O singură schimbare."
+  ],
+  [
+   "Ai făcut fenta spre stânga. Încotro pleci?",
+   "spre dreapta",
+   [
+    "tot spre stânga",
+    "înapoi, spre poarta mea",
+    "nicăieri"
+   ],
+   "Pe partea liberă."
+  ],
+  [
+   "Ai făcut fenta spre dreapta. Încotro pleci?",
+   "spre stânga",
+   [
+    "tot spre dreapta",
+    "înapoi, spre poarta mea",
+    "nicăieri"
+   ],
+   "Pe partea liberă."
+  ],
+  [
+   "Câte mișcări înșelătoare are fenta simplă?",
+   "una",
+   [
+    "două",
+    "trei",
+    "zece"
+   ],
+   "O singură schimbare de direcție."
+  ],
+  [
+   "Câte mișcări înșelătoare are fenta dublă?",
+   "două",
+   [
+    "una",
+    "cinci",
+    "niciuna"
+   ],
+   "Două schimbări, apoi plecarea."
+  ],
+  [
+   "La fenta dublă arăt dreapta, apoi stânga. Încotro plec?",
+   "spre dreapta",
+   [
+    "spre stânga",
+    "înapoi, spre poarta mea",
+    "nicăieri"
+   ],
+   "Plecăm în prima direcție."
+  ],
+  [
+   "La fenta dublă arăt stânga, apoi dreapta. Încotro plec?",
+   "spre stânga",
+   [
+    "spre dreapta",
+    "înapoi",
+    "nicăieri"
+   ],
+   "Plecăm în prima direcție."
+  ],
+  [
+   "Cu ce putem păcăli apărătorul?",
+   "cu pasul, umărul, privirea",
+   [
+    "cu fluierul arbitrului, luat de la el",
+    "cu tabela de scor",
+    "cu banca"
+   ],
+   "Mișcări ale corpului."
+  ],
+  [
+   "Putem face fenta și cu mingea?",
+   "da",
+   [
+    "nu, niciodată",
+    "doar portarul",
+    "doar arbitrul"
+   ],
+   "Ducem mingea ca la pasă."
+  ],
+  [
+   "De unde facem fenta?",
+   "aproape de apărător",
+   [
+    "foarte departe de apărător, de la poartă",
+    "de pe bancă",
+    "din vestiar"
+   ],
+   "De aproape nu are timp să se întoarcă."
+  ],
+  [
+   "Cum e plecarea după fentă?",
+   "explozivă",
+   [
+    "foarte lentă, ca o plimbare",
+    "cu spatele",
+    "pe loc"
+   ],
+   "Plecăm repede."
+  ],
+  [
+   "Cum e pasul de fentă?",
+   "scurt",
+   [
+    "foarte lung, cât un salt mare",
+    "înapoi",
+    "inexistent"
+   ],
+   "Ca să ne putem întoarce repede."
+  ],
+  [
+   "Cum stau genunchii la fentă?",
+   "îndoiți",
+   [
+    "întinși și țepeni",
+    "pe podea",
+    "lipiți de piept"
+   ],
+   "Poziția joasă."
+  ],
+  [
+   "Împingem apărătorul când trecem pe lângă el.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Trecem pe lângă el, nu prin el."
+  ],
+  [
+   "Pasul de fentă cu mingea în mână se numără la cei trei pași.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Orice pas cu mingea se numără."
+  ],
+  [
+   "Ce faci după ce ai trecut de apărător cu fenta?",
+   "arunc sau pasez repede",
+   [
+    "mă opresc să mă bucur cu publicul",
+    "aștept apărătorul",
+    "mă întorc"
+   ],
+   "Folosim avantajul."
+  ],
+  [
+   "Fenta e o înșelăciune urâtă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "E o mișcare din joc."
+  ],
+  [
+   "Ce face apărătorul păcălit?",
+   "se mută în partea greșită",
+   [
+    "ne aplaudă și pleacă din teren, supărat",
+    "se așază",
+    "fluieră"
+   ],
+   "Lasă drumul liber."
+  ],
+  [
+   "De ce facem fenta?",
+   "ca să trecem de apărător",
+   [
+    "ca să obosim colegii",
+    "ca să pierdem timp",
+    "ca să ne certăm"
+   ],
+   "Câștigăm spațiu."
+  ],
+  [
+   "Unde privim la fentă, ca să păcălim?",
+   "în partea în care arătăm",
+   [
+    "mereu în jos, la podea",
+    "la tavan",
+    "cu ochii închiși"
+   ],
+   "Privirea ajută păcăleala."
+  ],
+  [
+   "Ce face umărul la fentă?",
+   "se duce în partea în care arătăm",
+   [
+    "rămâne complet nemișcat",
+    "îl împinge pe apărător",
+    "se ridică"
+   ],
+   "Umărul convinge."
+  ],
+  [
+   "Ce numim „schimbare de direcție”?",
+   "plecarea în altă parte decât arătam",
+   [
+    "oprirea completă și așezarea pe jos",
+    "mersul drept",
+    "săritura în sus"
+   ],
+   "Asta e fenta."
+  ],
+  [
+   "Ce face corpul înainte de plecarea din fentă?",
+   "împinge din piciorul de fentă",
+   [
+    "se lasă pe spate, relaxat",
+    "stă pe ambele picioare drepte",
+    "se culcă"
+   ],
+   "Împingem spre partea liberă."
+  ],
+  [
+   "Ce calitate folosim la fentă?",
+   "coordonarea și viteza",
+   [
+    "răbdarea la coadă",
+    "somnul",
+    "mobilitatea urechilor"
+   ],
+   "Rapid și precis."
+  ],
+  [
+   "Ce faci dacă apărătorul nu s-a lăsat păcălit?",
+   "încerc fenta dublă sau pasez",
+   [
+    "îl împing cu umărul",
+    "mă supăr",
+    "ies din teren"
+   ],
+   "Alegem altă soluție."
+  ],
+  [
+   "Fenta se face doar fără minge.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Și cu mingea, și fără."
+  ],
+  [
+   "Când facem fenta fără minge?",
+   "când vrem să scăpăm de apărător ca să primim pasa",
+   [
+    "când stăm pe bancă, la pauză",
+    "când bem apă",
+    "niciodată"
+   ],
+   "Demarcajul."
+  ],
+  [
+   "Ce înseamnă „înșelătoare”?",
+   "care păcălește",
+   [
+    "care e interzisă",
+    "care e foarte lentă",
+    "care doare"
+   ],
+   "Fenta păcălește."
+  ],
+  [
+   "Ce e mai bine: o fentă mare și lentă sau una scurtă și rapidă?",
+   "scurtă și rapidă",
+   [
+    "mare și lentă",
+    "niciuna",
+    "amândouă la fel"
+   ],
+   "Viteza contează."
+  ],
+  [
+   "Fenta e mai ușoară dacă suntem echilibrați.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Echilibrul ne lasă să ne întoarcem."
+  ],
+  [
+   "Ce faci înainte de fenta cu mingea?",
+   "mă gândesc câți pași mai am",
+   [
+    "număr spectatorii din tribună",
+    "mă uit la ceas",
+    "nimic"
+   ],
+   "Regula pașilor."
+  ],
+  [
+   "Ce greșeală facem dacă facem fenta de foarte departe?",
+   "apărătorul are timp să se întoarcă",
+   [
+    "păcălim pe toată lumea mai bine",
+    "nu e nicio greșeală",
+    "dăm gol sigur"
+   ],
+   "De aproape."
+  ],
+  [
+   "Pe lângă cine trecem după fentă?",
+   "pe lângă apărător",
+   [
+    "prin apărător, împingându-l",
+    "peste poartă",
+    "pe sub bancă"
+   ],
+   "Fără contact."
+  ],
+  [
+   "Ce mișcare a capului ajută fenta?",
+   "privirea în partea falsă",
+   [
+    "capul ținut în jos",
+    "capul pe spate",
+    "ochii închiși"
+   ],
+   "Privirea păcălește."
+  ],
+  [
+   "Ce faci după fenta reușită, dacă ești aproape de poartă?",
+   "arunc la poartă",
+   [
+    "mă opresc și aștept",
+    "pasez înapoi la portar",
+    "ies afară"
+   ],
+   "Finalizăm."
+  ],
+  [
+   "Ce faci după fenta reușită, dacă un coleg e mai bine plasat?",
+   "îi pasez",
+   [
+    "arunc oricum, din unghi închis",
+    "țin mingea",
+    "mă opresc"
+   ],
+   "Echipa întâi."
+  ],
+  [
+   "Cine poate face fente?",
+   "orice jucător",
+   [
+    "doar portarul",
+    "doar arbitrul",
+    "doar căpitanul"
+   ],
+   "Toți pot."
+  ],
+  [
+   "Și portarul poate fi păcălit cu o fentă de aruncare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Arătăm un colț și aruncăm în altul."
+  ],
+  [
+   "La fenta dublă, plecăm în prima direcție arătată.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "A doua mișcare e păcăleala."
+  ],
+  [
+   "Ce exersăm întâi: fenta simplă sau dublă?",
+   "fenta simplă",
+   [
+    "fenta dublă, fiindcă e mai ușoară",
+    "niciuna",
+    "amândouă deodată"
+   ],
+   "De la simplu la complex."
+  ],
+  [
+   "Cum ne pregătim pentru o fentă?",
+   "genunchi îndoiți, gata de pornire",
+   [
+    "picioare drepte, relaxați complet",
+    "culcați",
+    "cu spatele"
+   ],
+   "Poziția activă."
+  ],
+  [
+   "Ce face mingea la fenta de pasă?",
+   "e dusă ca pentru pasă, dar nu pleacă",
+   [
+    "zboară în tribună",
+    "cade pe podea",
+    "o dăm arbitrului"
+   ],
+   "Păcălim cu mingea."
+  ],
+  [
+   "Fenta se poate face și înaintea aruncării la poartă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Păcălim apărătorul sau portarul."
+  ],
+  [
+   "Ce simte apărătorul după o fentă bună?",
+   "a fost păcălit, drumul e liber",
+   [
+    "e fericit că ne-a oprit",
+    "e foarte odihnit",
+    "nimic"
+   ],
+   "A rămas în urmă."
+  ],
+  [
+   "Ce faci când un apărător te păcălește pe tine?",
+   "învăț și sunt mai atent data viitoare",
+   [
+    "mă supăr și îl împing",
+    "plec din teren",
+    "plâng"
+   ],
+   "Învățăm din joc."
+  ],
+  [
+   "Fenta e o mișcare de atac.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "O face atacantul."
+  ],
+  [
+   "Ce trebuie să fie fenta ca să reușească?",
+   "convingătoare",
+   [
+    "slabă și abia vizibilă",
+    "foarte lungă",
+    "zgomotoasă"
+   ],
+   "Apărătorul trebuie să o creadă."
+  ],
+  [
+   "Ce urmează imediat după mișcarea de fentă?",
+   "plecarea în cealaltă parte",
+   [
+    "o pauză lungă de odihnă",
+    "salutul",
+    "nimic"
+   ],
+   "Fără oprire."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce fenta funcționează?",
+   "apărătorul reacționează la mișcarea noastră",
+   [
+    "pentru că apărătorul nu are voie să se miște deloc",
+    "pentru că e regula",
+    "nu funcționează"
+   ],
+   "Folosim reacția lui."
+  ],
+  [
+   "De ce pasul de fentă trebuie să fie scurt?",
+   "ne întoarcem repede din el",
+   [
+    "ca să pară mai lung decât e de fapt, în ochii apărătorului",
+    "ca să cădem",
+    "nu trebuie să fie scurt"
+   ],
+   "Pasul lung ne blochează."
+  ],
+  [
+   "Ce se întâmplă dacă facem pasul de fentă prea lung?",
+   "nu ne mai putem întoarce repede",
+   [
+    "apărătorul e păcălit de două ori mai bine",
+    "nimic",
+    "sărim mai sus"
+   ],
+   "Greutatea rămâne prea departe."
+  ],
+  [
+   "Unde rămâne greutatea corpului la fentă?",
+   "deasupra piciorului care împinge",
+   [
+    "complet pe piciorul din spate, departe",
+    "pe mâini",
+    "pe călcâie"
+   ],
+   "Ca să putem pleca imediat."
+  ],
+  [
+   "Ce rol are umărul la fenta simplă?",
+   "arată falsa direcție",
+   [
+    "împinge apărătorul din drum",
+    "ține mingea",
+    "nu are niciun rol"
+   ],
+   "Umărul convinge."
+  ],
+  [
+   "De ce privirea ajută fenta?",
+   "apărătorii urmăresc unde ne uităm",
+   [
+    "pentru că privirea îl orbește pe apărător",
+    "nu ajută",
+    "pentru că e regula"
+   ],
+   "Ochii păcălesc."
+  ],
+  [
+   "Ce diferență e între fenta simplă și cea dublă?",
+   "simplă: o schimbare; dublă: două",
+   [
+    "simplă: două schimbări; dublă: una",
+    "sunt la fel",
+    "dubla e cu doi jucători"
+   ],
+   "Numărul schimbărilor."
+  ],
+  [
+   "Când folosim fenta dublă?",
+   "când apărătorul n-a crezut fenta simplă",
+   [
+    "când vrem să obosim de două ori mai repede",
+    "mereu, de la început",
+    "niciodată"
+   ],
+   "Apărătorul atent."
+  ],
+  [
+   "De ce fenta dublă cere mai mult echilibru?",
+   "facem două schimbări rapide de direcție",
+   [
+    "pentru că o facem pe un singur deget",
+    "nu cere",
+    "pentru că e mai lentă"
+   ],
+   "Două mișcări, una după alta."
+  ],
+  [
+   "De ce plecarea din fentă trebuie să fie explozivă?",
+   "apărătorul se poate redresa",
+   [
+    "ca să facem zgomot cu pantofii pe parchet",
+    "nu trebuie",
+    "ca să obosim"
+   ],
+   "Avantajul durează puțin."
+  ],
+  [
+   "Ce poate face un apărător care nu e păcălit?",
+   "rămâne între noi și poartă",
+   [
+    "pleacă din teren supărat",
+    "se așază",
+    "ne pasează"
+   ],
+   "Stă pe loc, atent."
+  ],
+  [
+   "De ce fenta se face la un pas sau doi de apărător?",
+   "el nu are timp să corecteze",
+   [
+    "ca să-l putem împinge mai ușor",
+    "de departe e mai bine",
+    "nu contează distanța"
+   ],
+   "Distanța mică."
+  ],
+  [
+   "Ce greșeală facem dacă trecem prin apărător, împingându-l?",
+   "greșeală de atac, fault",
+   [
+    "gol valabil, automat",
+    "nu e greșeală",
+    "o fentă perfectă"
+   ],
+   "Trecem pe lângă."
+  ],
+  [
+   "Ce primește adversarul dacă îl împingem după fentă?",
+   "o aruncare liberă",
+   [
+    "un gol, direct",
+    "nimic",
+    "o minge nouă"
+   ],
+   "Faultul în atac."
+  ],
+  [
+   "Ce înseamnă „fault în atac”?",
+   "atacantul face o greșeală cu corpul asupra apărătorului",
+   [
+    "apărătorul dă gol",
+    "portarul iese din poartă",
+    "o pasă bună"
+   ],
+   "Atacul greșește."
+  ],
+  [
+   "De ce numărăm pașii când facem fenta cu mingea?",
+   "pasul de fentă se numără",
+   [
+    "ca să știm câte fente am făcut",
+    "ca să ne odihnim",
+    "nu-i numărăm"
+   ],
+   "Regula celor trei pași."
+  ],
+  [
+   "Câte fente putem face cu mingea în mână?",
+   "atâtea cât ne permit cei trei pași",
+   [
+    "oricâte, pașii nu se numără la fentă",
+    "zece",
+    "niciuna"
+   ],
+   "Fiecare pas contează."
+  ],
+  [
+   "Cum se leagă fenta de dribling?",
+   "putem face fenta și driblând",
+   [
+    "fenta e interzisă când driblăm",
+    "driblingul anulează fenta",
+    "nu se leagă"
+   ],
+   "Driblingul ne dă mai mult timp."
+  ],
+  [
+   "De ce driblingul ne ajută la fenta cu schimbare de direcție?",
+   "nu consumăm pașii",
+   [
+    "pentru că mingea ne trage singură în altă parte",
+    "nu ajută",
+    "pentru că e interzis"
+   ],
+   "Driblând nu ținem mingea."
+  ],
+  [
+   "Ce face mâna care driblează la schimbarea de direcție?",
+   "trece mingea pe partea departe de apărător",
+   [
+    "ține mingea cu ambele mâini lângă apărător",
+    "o aruncă",
+    "stă nemișcată"
+   ],
+   "Protejăm mingea."
+  ],
+  [
+   "Ce e o fentă de pasă?",
+   "ducem mingea ca pentru pasă, dar nu pasăm",
+   [
+    "pasăm cu adevărat colegului, după o pauză lungă",
+    "aruncăm la poartă",
+    "driblăm"
+   ],
+   "Apărătorul sare la pasă."
+  ],
+  [
+   "Ce e o fentă de aruncare?",
+   "arătăm că aruncăm, dar nu aruncăm încă",
+   [
+    "aruncăm cu adevărat, cât de tare",
+    "pasăm înapoi",
+    "ne oprim"
+   ],
+   "Portarul sau apărătorul reacționează."
+  ],
+  [
+   "De ce fenta de aruncare poate păcăli portarul?",
+   "portarul se mișcă spre colțul arătat",
+   [
+    "pentru că portarul închide ochii la fiecare aruncare",
+    "nu poate",
+    "pentru că portarul pleacă"
+   ],
+   "Aruncăm în colțul celălalt."
+  ],
+  [
+   "Ce faci dacă apărătorul sare la fenta ta de aruncare?",
+   "trec pe lângă el sau pasez",
+   [
+    "arunc direct în el",
+    "mă opresc",
+    "îmi cer scuze"
+   ],
+   "Folosim săritura lui."
+  ],
+  [
+   "Ce exercițiu e potrivit pentru fenta simplă?",
+   "fentă printre jaloane, apoi cu un apărător pasiv",
+   [
+    "fentă singur, cu ochii închiși, în colț",
+    "aruncări la perete",
+    "somn"
+   ],
+   "De la ușor la greu."
+  ],
+  [
+   "Ce înseamnă apărător pasiv la exercițiu?",
+   "un coleg care stă, dar nu ne oprește",
+   [
+    "un coleg care ne împinge din toate puterile",
+    "un arbitru",
+    "un jalon căzut"
+   ],
+   "Exersăm mișcarea în siguranță."
+  ],
+  [
+   "De ce exersăm fenta și spre stânga, și spre dreapta?",
+   "apărătorul n-ar ghici direcția",
+   [
+    "ca să obosim ambele picioare egal",
+    "e obligatoriu",
+    "nu exersăm"
+   ],
+   "Jucătorul complet."
+  ],
+  [
+   "Ce trădează uneori fenta, fără să vrem?",
+   "privirea în direcția în care vrem să plecăm",
+   [
+    "culoarea pantofilor de sport",
+    "numărul de pe tricou",
+    "nimic"
+   ],
+   "Privirea ne poate trăda."
+  ],
+  [
+   "Ce face un jucător bun cu privirea la fentă?",
+   "o folosește pentru păcăleală",
+   [
+    "se uită mereu exact unde va pleca, ca să fie corect",
+    "închide ochii",
+    "privește tavanul"
+   ],
+   "Privirea e parte din fentă."
+  ],
+  [
+   "Ce urmează după fenta reușită lângă semicerc?",
+   "aruncarea la poartă, din afara semicercului",
+   [
+    "intrarea în semicerc cu mingea",
+    "pasa la portarul nostru",
+    "pauza"
+   ],
+   "Respectăm semicercul."
+  ],
+  [
+   "De ce fenta e o mișcare tehnică, nu doar alergare?",
+   "cere pași, echilibru și ritm corect",
+   [
+    "pentru că se face doar stând pe loc, nemișcat",
+    "nu e tehnică",
+    "e o regulă"
+   ],
+   "Se învață pas cu pas."
+  ],
+  [
+   "Ce se întâmplă dacă fenta e prea lentă?",
+   "apărătorul nu e păcălit",
+   [
+    "apărătorul e păcălit și mai bine",
+    "dăm gol sigur",
+    "nimic"
+   ],
+   "Viteza e esențială."
+  ],
+  [
+   "Ce face apărătorul bun ca să nu fie păcălit?",
+   "urmărește trunchiul și mingea, nu doar privirea",
+   [
+    "se uită doar în ochii atacantului, mereu",
+    "închide ochii",
+    "pleacă"
+   ],
+   "Trunchiul spune adevărul."
+  ],
+  [
+   "De ce schimbăm fentele în meci?",
+   "apărătorul învață fenta repetată",
+   [
+    "ca să ne plictisim mai puțin la antrenament",
+    "e o regulă",
+    "nu le schimbăm"
+   ],
+   "Variația surprinde."
+  ],
+  [
+   "Ce greșeală face un jucător care face mereu aceeași fentă?",
+   "apărătorul o ghicește",
+   [
+    "păcălește tot mai bine",
+    "nu greșește",
+    "dă gol mereu"
+   ],
+   "Previzibil."
+  ],
+  [
+   "Ce rol are ritmul în fentă?",
+   "lent la arătare, rapid la plecare",
+   [
+    "rapid la arătare, lent la plecare",
+    "mereu la fel",
+    "fără ritm"
+   ],
+   "Schimbarea ritmului."
+  ],
+  [
+   "Cum ajută fenta echipa?",
+   "creează superioritate și spații libere",
+   [
+    "obosește echipa noastră și ne încurcă",
+    "nu ajută",
+    "dă mingea adversarului"
+   ],
+   "Un apărător rămâne în urmă."
+  ],
+  [
+   "Ce înseamnă „superioritate” după o fentă?",
+   "suntem mai mulți atacanți liberi decât apărători",
+   [
+    "avem mai mulți spectatori decât adversarii",
+    "avem un gol în plus",
+    "nimic"
+   ],
+   "Avantajul atacului."
+  ],
+  [
+   "Ce faci dacă ai trecut de apărător, dar vine alt apărător?",
+   "pasez colegului rămas liber",
+   [
+    "fac a zecea fentă, cu mingea în mână",
+    "mă opresc",
+    "arunc mingea afară"
+   ],
+   "Colegul e liber."
+  ],
+  [
+   "De ce după fentă e important să privim jocul?",
+   "să vedem ce soluție urmează",
+   [
+    "ca să vedem dacă ne aplaudă cineva",
+    "nu e important",
+    "ca să ne odihnim"
+   ],
+   "Pasă sau aruncare."
+  ],
+  [
+   "Ce faci dacă îți scapă echilibrul la fentă?",
+   "încetinesc și exersez mișcarea mai rar",
+   [
+    "o fac și mai repede, chiar dacă cad",
+    "renunț definitiv",
+    "împing apărătorul"
+   ],
+   "Întâi corect, apoi rapid."
+  ],
+  [
+   "Cum ajută genunchii îndoiți fenta?",
+   "putem împinge rapid din ei",
+   [
+    "ne fac mai înalți decât apărătorul",
+    "ne odihnesc",
+    "nu ajută"
+   ],
+   "Arcuri pregătite."
+  ],
+  [
+   "De ce fenta face parte din fair-play?",
+   "e o mișcare permisă, fără contact",
+   [
+    "pentru că apărătorul e mereu de acord",
+    "nu face parte",
+    "pentru că e interzisă"
+   ],
+   "Păcălim cu mișcarea, nu cu forța."
+  ],
+  [
+   "Ce faci dacă apărătorul te ține de tricou după fentă?",
+   "continui și las arbitrul să decidă",
+   [
+    "îl țin și eu de tricou",
+    "mă cert",
+    "îl lovesc"
+   ],
+   "Arbitrul fluieră greșelile."
+  ],
+  [
+   "Ce e mai important: fenta frumoasă sau fenta eficientă?",
+   "cea eficientă",
+   [
+    "cea frumoasă, chiar dacă pierdem mingea",
+    "niciuna",
+    "cea lentă"
+   ],
+   "Fenta e pentru joc."
+  ],
+  [
+   "Ce faci dacă după fentă nu ai niciun drum liber?",
+   "păstrez mingea și pasez",
+   [
+    "împing apărătorul ca să-mi fac loc",
+    "arunc la nimereală",
+    "plâng"
+   ],
+   "Nu forțăm."
+  ],
+  [
+   "Ce înseamnă să „forțezi” o acțiune?",
+   "să o faci deși nu e o ocazie bună",
+   [
+    "să o faci exact la momentul potrivit, liniștit",
+    "să pasezi",
+    "să aștepți"
+   ],
+   "Evităm acțiunile forțate."
+  ],
+  [
+   "De ce fenta fără minge e la fel de importantă?",
+   "ne eliberăm ca să primim pasa",
+   [
+    "pentru că mingea e prea grea pentru fente",
+    "nu e importantă",
+    "ca să ne odihnim"
+   ],
+   "Demarcajul."
+  ],
+  [
+   "Ce face un coleg când tu faci o fentă cu mingea?",
+   "se mișcă într-un loc liber, pentru pasă",
+   [
+    "stă pe loc și se uită la tine",
+    "pleacă",
+    "se așază"
+   ],
+   "Echipa ajută."
+  ],
+  [
+   "De ce exersăm fenta și obosiți, la finalul antrenamentului?",
+   "în meci facem fente și obosiți",
+   [
+    "ca să cădem mai des și mai tare",
+    "nu exersăm",
+    "ca să plecăm"
+   ],
+   "Rezistența în regim de îndemânare."
+  ]
+ ],
+ "greu": [
+  [
+   "De ce o fentă bună folosește reacția apărătorului împotriva lui?",
+   "el se mută singur în partea greșită",
+   [
+    "pentru că apărătorul nu reacționează niciodată, stă pe loc",
+    "nu folosește",
+    "pentru că e regula"
+   ],
+   "Reacția lui ne ajută."
+  ],
+  [
+   "Ce înseamnă că fenta „fixează” apărătorul?",
+   "îl face să se mute spre falsa direcție",
+   [
+    "îl lipește de podea cu adeziv",
+    "îl scoate din teren",
+    "îl face portar"
+   ],
+   "Îl blocăm cu păcăleala."
+  ],
+  [
+   "De ce fenta dublă păcălește un apărător atent?",
+   "el crede că a doua mișcare e cea adevărată",
+   [
+    "pentru că apărătorul atent închide ochii la a doua mișcare, mereu",
+    "nu păcălește",
+    "e interzisă"
+   ],
+   "A doua mișcare e capcana."
+  ],
+  [
+   "Ce greșeală se face des la fenta dublă?",
+   "a doua mișcare e prea lentă",
+   [
+    "mișcările sunt prea rapide și precise pentru apărător",
+    "nu se face nicio greșeală",
+    "plecarea e prea bună"
+   ],
+   "Ambele mișcări rapide."
+  ],
+  [
+   "De ce fenta dublă consumă mai mult timp decât cea simplă?",
+   "are o mișcare în plus",
+   [
+    "pentru că se face cu mingea pe cap",
+    "nu consumă",
+    "pentru că e mai scurtă"
+   ],
+   "Atenție la pași și la timp."
+  ],
+  [
+   "Cu mingea în mână, ce problemă poate apărea la fenta dublă?",
+   "putem depăși cei trei pași",
+   [
+    "mingea devine prea grea pentru fente",
+    "nu apare nicio problemă",
+    "arbitrul ne ajută"
+   ],
+   "Numărăm pașii."
+  ],
+  [
+   "Cum rezolvăm problema pașilor la fenta dublă?",
+   "o facem driblând sau din primul pas",
+   [
+    "facem fenta cu cinci pași, nu se observă",
+    "nu o facem",
+    "o facem în semicerc"
+   ],
+   "Planificăm pașii."
+  ],
+  [
+   "Ce rol are trunchiul la fenta convingătoare?",
+   "se duce în partea falsă",
+   [
+    "rămâne nemișcat, doar capul se mișcă puțin",
+    "se lasă pe spate",
+    "nu are rol"
+   ],
+   "Corpul întreg convinge."
+  ],
+  [
+   "De ce apărătorii buni urmăresc mingea și trunchiul, nu privirea?",
+   "privirea poate păcăli, trunchiul mai greu",
+   [
+    "pentru că privirea nu se vede niciodată",
+    "e o regulă",
+    "nu urmăresc nimic"
+   ],
+   "Apărătorul experimentat."
+  ],
+  [
+   "Cum păcălim un apărător care urmărește trunchiul?",
+   "ducem și trunchiul în partea falsă",
+   [
+    "ne uităm doar cu ochii, fără să mișcăm deloc corpul",
+    "nu se poate",
+    "îl împingem"
+   ],
+   "Fenta cu tot corpul."
+  ],
+  [
+   "Ce înseamnă „schimbarea de ritm” în fentă?",
+   "mișcare lentă urmată brusc de una rapidă",
+   [
+    "mișcare mereu la fel de rapidă, de la început",
+    "doar mers lent",
+    "doar sărituri"
+   ],
+   "Ritmul variat."
+  ],
+  [
+   "De ce schimbarea de ritm păcălește?",
+   "apărătorul se obișnuiește cu ritmul lent",
+   [
+    "pentru că ritmul rapid e interzis",
+    "nu păcălește",
+    "pentru că e mai lentă"
+   ],
+   "Surpriza vitezei."
+  ],
+  [
+   "Ce legătură e între fentă și aruncarea la poartă?",
+   "fenta deschide drumul spre aruncare",
+   [
+    "nu au nicio legătură, sunt lucruri separate",
+    "fenta interzice aruncarea",
+    "aruncarea anulează fenta"
+   ],
+   "Fenta pregătește aruncarea."
+  ],
+  [
+   "Ce legătură e între fentă și pasă?",
+   "fenta de aruncare poate deschide o pasă",
+   [
+    "fenta interzice orice pasă după ea",
+    "nu au legătură",
+    "pasa e o fentă"
+   ],
+   "Apărătorii se mută, colegul rămâne liber."
+  ],
+  [
+   "De ce fenta e o acțiune individuală, dar ajută echipa?",
+   "un apărător păcălit lasă un om liber",
+   [
+    "pentru că o fac toți jucătorii deodată, la semnal",
+    "nu ajută echipa",
+    "o face doar portarul"
+   ],
+   "Superioritate."
+  ],
+  [
+   "De ce o fentă reușită de departe de poartă e mai puțin periculoasă?",
+   "apărătorul are timp să revină",
+   [
+    "pentru că de departe nu avem voie să aruncăm",
+    "e mai periculoasă",
+    "nu contează"
+   ],
+   "Distanța față de poartă."
+  ],
+  [
+   "Unde e cea mai utilă fenta în atac?",
+   "aproape de poartă, înaintea aruncării",
+   [
+    "lângă poarta noastră, la portar",
+    "pe bancă",
+    "în vestiar"
+   ],
+   "Spațiul de aruncare."
+  ],
+  [
+   "Ce face un atacant când apărătorul vine foarte repede spre el?",
+   "fentează și trece pe lângă el",
+   [
+    "stă pe loc și așteaptă să fie lovit",
+    "îl împinge",
+    "se întoarce cu spatele"
+   ],
+   "Folosim viteza lui."
+  ],
+  [
+   "De ce un apărător care vine repede e mai ușor de fentat?",
+   "nu se poate opri repede",
+   [
+    "pentru că e mai obosit decât toți",
+    "e mai greu de fentat",
+    "nu contează"
+   ],
+   "Inerția îl duce."
+  ],
+  [
+   "Un atacant face fenta, dar se ciocnește de apărător. Ce a greșit?",
+   "a trecut prea aproape, prin el",
+   [
+    "a făcut fenta prea departe de el",
+    "nimic",
+    "a păcălit perfect"
+   ],
+   "Trecem pe lângă."
+  ],
+  [
+   "De ce fenta se exersează întâi fără apărător?",
+   "învățăm mișcarea corectă și echilibrul",
+   [
+    "pentru că apărătorii sunt interziși la antrenament",
+    "nu se exersează",
+    "ca să nu reușim"
+   ],
+   "De la simplu la complex."
+  ],
+  [
+   "Care e ordinea bună la învățarea fentei?",
+   "fără minge, cu minge, apoi cu apărător",
+   [
+    "direct în meci, apoi fără minge, apoi cu jaloane",
+    "doar în meci",
+    "doar fără minge"
+   ],
+   "Treptat."
+  ],
+  [
+   "Ce înseamnă apărător activ la exercițiu?",
+   "un coleg care încearcă să ne oprească",
+   [
+    "un coleg care stă pe bancă",
+    "un coleg care ne împinge cu putere, oricum",
+    "un jalon"
+   ],
+   "Exercițiu ca în meci."
+  ],
+  [
+   "De ce fentele reușite ne dau încredere?",
+   "știm că putem trece de apărător",
+   [
+    "pentru că arbitrul ne dă puncte în plus pentru fentă",
+    "nu ne dau",
+    "ne fac leneși"
+   ],
+   "Încrederea se câștigă prin exercițiu."
+  ],
+  [
+   "Ce înseamnă să ai „inițiativă” în atac?",
+   "să încerci acțiuni curajoase",
+   [
+    "să aștepți mereu să vină mingea la tine",
+    "să stai pe loc",
+    "să pleci"
+   ],
+   "Curajul în joc."
+  ],
+  [
+   "Ce faci dacă ai încercat o fentă și ai pierdut mingea?",
+   "mă repliez repede în apărare",
+   [
+    "mă opresc și mă supăr",
+    "dau vina pe coleg",
+    "ies din teren"
+   ],
+   "Jocul continuă."
+  ],
+  [
+   "De ce un jucător inteligent alege când să fenteze și când să paseze?",
+   "uneori pasa e mai simplă și mai sigură",
+   [
+    "pentru că fenta e mereu interzisă după minutul zece",
+    "nu alege",
+    "pentru că pasa e o fentă"
+   ],
+   "Decizia potrivită."
+  ],
+  [
+   "Ce înseamnă o fentă „eficientă”?",
+   "duce la o aruncare sau o pasă bună",
+   [
+    "e frumoasă, dar pierdem mingea",
+    "e lentă",
+    "e foarte lungă"
+   ],
+   "Rezultatul contează."
+  ],
+  [
+   "De ce fenta cere și curaj, nu doar tehnică?",
+   "ne apropiem de apărător și încercăm ceva nou",
+   [
+    "pentru că fenta e periculoasă și doare",
+    "nu cere curaj",
+    "pentru că e interzisă"
+   ],
+   "Încercăm fără teamă."
+  ],
+  [
+   "Ce face arbitrul dacă, după fentă, apărătorul ne împinge?",
+   "fluieră fault în favoarea atacului",
+   [
+    "ne dă nouă eliminare, pentru fentă",
+    "nu face nimic",
+    "dă gol"
+   ],
+   "Apărătorul a greșit."
+  ],
+  [
+   "Ce primește atacul dacă apărătorul greșește după fentă?",
+   "o aruncare liberă",
+   [
+    "o eliminare pentru atacant",
+    "o pauză",
+    "nimic"
+   ],
+   "Greșeala apărătorului."
+  ],
+  [
+   "Ce înseamnă că fenta trebuie „să pară adevărată”?",
+   "apărătorul trebuie să o creadă",
+   [
+    "trebuie să fie mică, abia vizibilă, ca să nu se vadă",
+    "trebuie să fie lentă",
+    "nu trebuie"
+   ],
+   "Convingătoare."
+  ],
+  [
+   "De ce o fentă prea exagerată poate eșua?",
+   "apărătorul o recunoaște ca păcăleală",
+   [
+    "pentru că exagerarea e mereu cea mai bună",
+    "nu eșuează",
+    "pentru că e prea rapidă"
+   ],
+   "Naturală, nu teatrală."
+  ],
+  [
+   "Ce combinație e bună după fenta cu schimbare simplă?",
+   "plecare explozivă, apoi aruncare",
+   [
+    "fentă, oprire, așteptare, a doua oprire",
+    "fentă, apoi pauză",
+    "fentă, apoi ieșire"
+   ],
+   "Lanțul acțiunilor."
+  ],
+  [
+   "Ce greșeală face atacantul care după fentă se oprește să se uite?",
+   "pierde avantajul câștigat",
+   [
+    "păcălește mai bine apărătorul",
+    "nu greșește",
+    "dă gol sigur"
+   ],
+   "Avantajul e scurt."
+  ],
+  [
+   "De ce fenta e mai grea pe un teren alunecos?",
+   "putem aluneca la schimbarea de direcție",
+   [
+    "pentru că pe teren alunecos fenta e interzisă",
+    "e mai ușoară",
+    "nu contează"
+   ],
+   "Aderența contează."
+  ],
+  [
+   "Ce faci dacă terenul e ud și vrei să faci fente?",
+   "spun profesorului să se șteargă terenul",
+   [
+    "fac fentele mai repede ca de obicei",
+    "nu spun nimic",
+    "alerg desculț"
+   ],
+   "Siguranța întâi."
+  ],
+  [
+   "De ce pantofii de sport potriviți ajută fenta?",
+   "au aderență bună",
+   [
+    "pentru că sunt mai frumoși decât ai celorlalți colegi",
+    "nu ajută",
+    "pentru că sunt mai grei"
+   ],
+   "Talpa ține."
+  ],
+  [
+   "Ce calitate motrică e cea mai solicitată la fenta dublă?",
+   "coordonarea",
+   [
+    "capacitatea de a dormi",
+    "rezistența la frig",
+    "răbdarea"
+   ],
+   "Mișcări precise, rapide."
+  ],
+  [
+   "De ce fenta dublă nu se folosește mereu?",
+   "e mai lungă și mai riscantă",
+   [
+    "pentru că e interzisă în a doua repriză",
+    "se folosește mereu",
+    "pentru că e prea ușoară"
+   ],
+   "O folosim când e nevoie."
+  ],
+  [
+   "Un apărător sare la fenta de aruncare. Ce mișcare urmează bine?",
+   "pătrund pe lângă el sau pasez",
+   [
+    "arunc direct în brațele lui",
+    "mă așez",
+    "aștept să aterizeze"
+   ],
+   "Folosim săritura lui."
+  ],
+  [
+   "De ce fenta de pasă poate deschide o aruncare?",
+   "apărătorii se mută spre colegul arătat",
+   [
+    "pentru că pasa falsă e mai lentă",
+    "nu deschide",
+    "pentru că e interzisă"
+   ],
+   "Spațiul se eliberează."
+  ],
+  [
+   "Cum știi că fenta ta a reușit?",
+   "apărătorul s-a mutat, iar drumul e liber",
+   [
+    "apărătorul a rămas exact în fața ta",
+    "ai pierdut mingea",
+    "arbitrul a fluierat"
+   ],
+   "Drumul liber."
+  ],
+  [
+   "De ce fenta se învață pe ambele părți, chiar dacă avem o parte preferată?",
+   "apărătorii buni ne învață partea preferată",
+   [
+    "pentru că o parte se strică dacă e folosită",
+    "nu se învață",
+    "e obligatoriu"
+   ],
+   "Imprevizibilitate."
+  ],
+  [
+   "Ce înseamnă să fii „imprevizibil” în atac?",
+   "apărătorul nu poate ghici ce faci",
+   [
+    "faci mereu același lucru, în aceeași ordine",
+    "stai pe loc",
+    "pleci"
+   ],
+   "Variația."
+  ],
+  [
+   "Ce faci dacă un coleg mai mic nu reușește fenta?",
+   "îl încurajez și îi arăt încet mișcarea",
+   [
+    "râd de el",
+    "îi spun să renunțe",
+    "îl împing"
+   ],
+   "Ne ajutăm."
+  ],
+  [
+   "De ce fenta e legată de mișcarea în teren învățată anterior?",
+   "folosește schimbările de direcție",
+   [
+    "nu are nicio legătură cu alergarea",
+    "e o regulă nouă",
+    "e o pasă"
+   ],
+   "Aceleași mișcări ale picioarelor."
+  ],
+  [
+   "Pe ce picior frânezi la fenta spre stânga urmată de plecarea spre dreapta?",
+   "pe stângul",
+   [
+    "pe dreptul",
+    "pe ambele, deodată",
+    "pe niciunul"
+   ],
+   "Frânăm pe piciorul de fentă și împingem spre dreapta."
+  ],
+  [
+   "Ce trebuie să facă brațul cu mingea în timpul fentei?",
+   "să protejeze mingea de apărător",
+   [
+    "să întindă mingea spre apărător, ca să o vadă",
+    "să o arunce",
+    "să o lase jos"
+   ],
+   "Mingea departe de apărător."
+  ],
+  [
+   "De ce e bine să fentezi cu mingea ținută aproape de corp?",
+   "e mai greu de scos de apărător",
+   [
+    "pentru că mingea se încălzește",
+    "e mai ușor de scos",
+    "nu contează"
+   ],
+   "Mingea protejată."
+  ]
+ ]
+}

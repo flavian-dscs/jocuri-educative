@@ -1,0 +1,1406 @@
+{
+ "id": "4-ora-de-fotbal-masuratori-corp",
+ "titlu": "Mă măsor și mă compar: parametrii corpului meu și valorile normale pentru vârsta mea",
+ "clasa": 4,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Cu ce instrument măsurăm înălțimea?",
+   "taliometrul",
+   [
+    "cântarul",
+    "cronometrul",
+    "termometrul"
+   ],
+   "Taliometrul are o riglă lungă, pe perete."
+  ],
+  [
+   "Cu ce instrument măsurăm masa corporală?",
+   "cântarul",
+   [
+    "taliometrul",
+    "banda de croitorie",
+    "fluierul"
+   ],
+   "Masa corporală se măsoară în kilograme."
+  ],
+  [
+   "În ce unitate de măsură exprimăm înălțimea?",
+   "centimetri",
+   [
+    "kilograme",
+    "minute",
+    "litri"
+   ]
+  ],
+  [
+   "În ce unitate de măsură exprimăm masa corporală?",
+   "kilograme",
+   [
+    "centimetri",
+    "secunde",
+    "grade"
+   ]
+  ],
+  [
+   "Masa corporală se mai numește, în vorbirea de zi cu zi...",
+   "greutate",
+   [
+    "înălțime",
+    "viteză",
+    "putere"
+   ]
+  ],
+  [
+   "Cum stăm când ne măsurăm înălțimea?",
+   "desculți",
+   [
+    "cu ghetele în picioare",
+    "pe vârfuri",
+    "cu șapca pe cap"
+   ]
+  ],
+  [
+   "Când ne măsurăm înălțimea, spatele stă...",
+   "lipit de perete",
+   [
+    "departe de perete",
+    "aplecat în față",
+    "răsucit spre stânga"
+   ]
+  ],
+  [
+   "Pulsul ne arată de câte ori bate...",
+   "inima",
+   [
+    "ceasul",
+    "mingea",
+    "fluierul"
+   ]
+  ],
+  [
+   "Pulsul se măsoară, de obicei, în bătăi pe...",
+   "minut",
+   [
+    "oră",
+    "zi",
+    "săptămână"
+   ]
+  ],
+  [
+   "Cu ce degete simțim pulsul?",
+   "arătătorul și mijlociul",
+   [
+    "degetul mare",
+    "degetul mic",
+    "toate degetele de la picior"
+   ],
+   "Degetul mare are și el puls și ne încurcă."
+  ],
+  [
+   "De ce nu folosim degetul mare la măsurarea pulsului?",
+   "are și el puls",
+   [
+    "e prea scurt",
+    "e prea rece",
+    "nu se poate îndoi"
+   ]
+  ],
+  [
+   "Unde putem simți pulsul ușor?",
+   "la încheietura mâinii",
+   [
+    "la cot",
+    "la genunchi",
+    "la călcâi"
+   ]
+  ],
+  [
+   "Ce se întâmplă cu pulsul când alergăm?",
+   "crește",
+   [
+    "scade",
+    "rămâne la fel",
+    "dispare"
+   ]
+  ],
+  [
+   "Ce se întâmplă cu pulsul după câteva minute de odihnă?",
+   "revine treptat",
+   [
+    "crește mereu",
+    "se oprește",
+    "se dublează"
+   ]
+  ],
+  [
+   "Respirația se măsoară numărând de câte ori...",
+   "se ridică pieptul",
+   [
+    "clipim din ochi",
+    "bate inima",
+    "sărim pe loc"
+   ]
+  ],
+  [
+   "Înălțimea și masa corporală sunt parametri...",
+   "morfologici",
+   [
+    "funcționali",
+    "muzicali",
+    "de culoare"
+   ],
+   "Morfologici înseamnă că arată cum e construit corpul."
+  ],
+  [
+   "Pulsul și respirația sunt parametri...",
+   "funcționali",
+   [
+    "morfologici",
+    "de lungime",
+    "de greutate"
+   ],
+   "Funcționali înseamnă că arată cum lucrează corpul."
+  ],
+  [
+   "Măsurătorile corpului sunt un concurs între colegi.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Fiecare copil crește în ritmul lui.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Râdem de un coleg care e mai scund decât noi?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Cine ne ajută la școală să facem măsurătorile?",
+   "profesorul sau medicul școlar",
+   [
+    "colegul de bancă, singur",
+    "vânzătorul de la chioșc",
+    "nimeni, le ghicim"
+   ]
+  ],
+  [
+   "Unde notăm rezultatele măsurătorilor?",
+   "în fișa noastră",
+   [
+    "pe peretele clasei",
+    "pe minge",
+    "pe tablă, pentru toată școala"
+   ]
+  ],
+  [
+   "Cu ce măsurăm perimetrul toracic?",
+   "cu banda de croitorie",
+   [
+    "cu cântarul",
+    "cu ceasul",
+    "cu termometrul"
+   ]
+  ],
+  [
+   "Perimetrul toracic este lungimea din jurul...",
+   "pieptului",
+   [
+    "capului",
+    "gleznei",
+    "degetului"
+   ]
+  ],
+  [
+   "Anvergura brațelor se măsoară cu brațele...",
+   "întinse lateral",
+   [
+    "ridicate sus",
+    "la spate",
+    "încrucișate"
+   ]
+  ],
+  [
+   "De câte ori bate inima, în repaus, la un copil de 10 ani?",
+   "cam 70–110 bătăi pe minut",
+   [
+    "cam 5 bătăi pe minut",
+    "cam 500 de bătăi pe minut",
+    "o singură dată pe minut"
+   ]
+  ],
+  [
+   "Inima bate mai repede în efort ca să ducă la mușchi mai mult...",
+   "oxigen",
+   [
+    "zahăr din bomboane",
+    "apă rece",
+    "aer cald"
+   ]
+  ],
+  [
+   "Simți amețeală în timpul alergării. Ce faci?",
+   "mă opresc și anunț profesorul",
+   [
+    "alerg mai repede",
+    "nu spun nimănui",
+    "mă ascund după poartă"
+   ]
+  ],
+  [
+   "Ai voie să-ți măsori pulsul apăsând foarte tare pe gât?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Ce face un copil care tocmai și-a aflat înălțimea?",
+   "o notează în fișa lui",
+   [
+    "o strigă tuturor, râzând",
+    "o uită imediat",
+    "o schimbă cu a colegului"
+   ]
+  ],
+  [
+   "Ne putem măsura înălțimea cu ghetele în picioare?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Cu cine e cel mai util să ne comparăm?",
+   "cu noi înșine",
+   [
+    "cu cel mai înalt coleg",
+    "cu un fotbalist adult",
+    "cu fratele mai mare"
+   ]
+  ],
+  [
+   "Valorile normale pentru vârsta noastră sunt scrise în...",
+   "tabele",
+   [
+    "cărți de bucate",
+    "basme",
+    "caiete de muzică"
+   ]
+  ],
+  [
+   "Dacă am crescut de la toamnă la primăvară, înălțimea mea...",
+   "este mai mare",
+   [
+    "este mai mică",
+    "este la fel",
+    "nu se poate măsura"
+   ]
+  ],
+  [
+   "Băieții și fetele cresc exact la fel, în același timp.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Pe la 10–11 ani, multe fete cresc mai repede decât băieții.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Când măsurăm pulsul, apăsăm...",
+   "ușor",
+   [
+    "foarte tare",
+    "cu pumnul",
+    "cu cotul"
+   ]
+  ],
+  [
+   "Ce numărăm când măsurăm pulsul?",
+   "bătăile inimii",
+   [
+    "pașii făcuți",
+    "golurile marcate",
+    "clipirile"
+   ]
+  ],
+  [
+   "Pulsul se mai numește și frecvența...",
+   "cardiacă",
+   [
+    "muzicală",
+    "de joc",
+    "de clasă"
+   ]
+  ],
+  [
+   "De câte ori respirăm, cam, într-un minut, în repaus, la 10 ani?",
+   "cam 18–25 de ori",
+   [
+    "cam 2 ori",
+    "cam 200 de ori",
+    "o singură dată"
+   ]
+  ],
+  [
+   "Cum respirăm când ni se măsoară frecvența respiratorie?",
+   "normal, liniștit",
+   [
+    "foarte repede",
+    "ne ținem respirația",
+    "cântând"
+   ]
+  ],
+  [
+   "Măsurătorile ne arată cum creștem și cum lucrează corpul.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Taliometrul măsoară...",
+   "înălțimea",
+   [
+    "masa corporală",
+    "pulsul",
+    "respirația"
+   ]
+  ],
+  [
+   "Cântarul arată...",
+   "masa corporală",
+   [
+    "înălțimea",
+    "anvergura",
+    "pulsul"
+   ]
+  ],
+  [
+   "Un coleg are rezultate diferite de ale tale. Ce înseamnă?",
+   "crește în ritmul lui",
+   [
+    "a greșit sigur",
+    "nu e sănătos",
+    "nu poate juca fotbal"
+   ]
+  ],
+  [
+   "Ce privim când ne măsurăm înălțimea?",
+   "înainte",
+   [
+    "în sus, spre tavan",
+    "în jos, la picioare",
+    "înapoi"
+   ]
+  ],
+  [
+   "Ce ating peretele la măsurarea înălțimii?",
+   "călcâiele, fesele și omoplații",
+   [
+    "doar nasul",
+    "doar palmele",
+    "genunchii și coatele"
+   ]
+  ],
+  [
+   "Dacă o valoare e mult în afara intervalului normal, ne sfătuiește...",
+   "medicul",
+   [
+    "un coleg",
+    "antrenorul altei echipe",
+    "un vecin"
+   ]
+  ],
+  [
+   "Măsurătorile le facem doar o dată în viață.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Când e bine să ne măsurăm din nou, ca să vedem cum am crescut?",
+   "după câteva luni",
+   [
+    "după fiecare minut",
+    "niciodată",
+    "doar la 18 ani"
+   ]
+  ],
+  [
+   "Rezultatele măsurătorilor sunt ale fiecăruia și le respectăm.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Înălțimea copiilor de 10 ani este, de obicei, cam între...",
+   "130 și 150 cm",
+   [
+    "30 și 50 cm",
+    "200 și 220 cm",
+    "10 și 20 cm"
+   ]
+  ]
+ ],
+ "normal": [
+  [
+   "Ce arată parametrii morfologici?",
+   "cum este construit corpul",
+   [
+    "cum lucrează inima în timpul jocului",
+    "cât de repede alergăm",
+    "ce note avem"
+   ]
+  ],
+  [
+   "Ce arată parametrii funcționali?",
+   "cum lucrează corpul",
+   [
+    "cât de înalți suntem",
+    "ce mărime purtăm la ghete",
+    "cât cântărește mingea"
+   ]
+  ],
+  [
+   "Care dintre acestea este un parametru morfologic?",
+   "perimetrul toracic",
+   [
+    "pulsul",
+    "frecvența respiratorie",
+    "numărul de respirații"
+   ]
+  ],
+  [
+   "Care dintre acestea este un parametru funcțional?",
+   "pulsul",
+   [
+    "înălțimea",
+    "anvergura brațelor",
+    "masa corporală"
+   ]
+  ],
+  [
+   "Ce este anvergura brațelor?",
+   "distanța dintre vârfurile degetelor, cu brațele întinse",
+   [
+    "lungimea unui singur braț, de la umăr",
+    "lățimea umerilor, măsurată cu rigla",
+    "înălțimea, măsurată stând pe scaun"
+   ]
+  ],
+  [
+   "Anvergura brațelor este, la cei mai mulți oameni, cam egală cu...",
+   "înălțimea",
+   [
+    "masa corporală",
+    "pulsul",
+    "perimetrul capului"
+   ]
+  ],
+  [
+   "La ce nivel trecem banda când măsurăm perimetrul toracic?",
+   "la nivelul subsuorilor",
+   [
+    "la nivelul genunchilor",
+    "la nivelul taliei, sub buric",
+    "la nivelul gâtului"
+   ]
+  ],
+  [
+   "Ai numărat 20 de bătăi în 15 secunde. Pulsul pe minut este...",
+   "80",
+   [
+    "60",
+    "35",
+    "20"
+   ]
+  ],
+  [
+   "Ai numărat 25 de bătăi în 15 secunde. Pulsul pe minut este...",
+   "100",
+   [
+    "75",
+    "40",
+    "125"
+   ]
+  ],
+  [
+   "Ai numărat 18 bătăi în 15 secunde. Pulsul pe minut este...",
+   "72",
+   [
+    "54",
+    "33",
+    "90"
+   ]
+  ],
+  [
+   "Ai numărat 22 de bătăi în 15 secunde. Pulsul pe minut este...",
+   "88",
+   [
+    "66",
+    "44",
+    "37"
+   ]
+  ],
+  [
+   "De ce înmulțim cu 4 bătăile numărate în 15 secunde?",
+   "un minut are de 4 ori câte 15 secunde",
+   [
+    "așa spune regula jocului de fotbal",
+    "inima are 4 părți",
+    "avem 4 degete"
+   ]
+  ],
+  [
+   "Unde simțim pulsul la încheietura mâinii?",
+   "sub degetul mare, pe partea palmei",
+   [
+    "pe dosul palmei, chiar la mijlocul ei",
+    "sub degetul mic, pe unghie",
+    "la vârful degetului mijlociu"
+   ]
+  ],
+  [
+   "Unde mai putem simți pulsul, în afară de încheietură?",
+   "pe gât, lângă bărbie",
+   [
+    "pe frunte, deasupra sprâncenelor",
+    "pe genunchi",
+    "pe călcâi"
+   ]
+  ],
+  [
+   "Cine numără respirațiile, ca să respirăm natural?",
+   "un coleg, fără să ne grăbească",
+   [
+    "chiar noi, cu voce tare, în timp ce vorbim",
+    "arbitrul meciului",
+    "nimeni nu le poate număra"
+   ]
+  ],
+  [
+   "Pulsul măsurat după alergare este față de cel din repaus...",
+   "mai mare",
+   [
+    "mai mic",
+    "exact la fel",
+    "zero"
+   ]
+  ],
+  [
+   "Frecvența respiratorie arată...",
+   "de câte ori respirăm într-un minut",
+   [
+    "cât aer încape într-o minge de fotbal",
+    "câte goluri marcăm",
+    "cât de înalți suntem"
+   ]
+  ],
+  [
+   "Valorile normale ale vârstei sunt un interval, nu un singur număr. Ce înseamnă?",
+   "sunt normale mai multe valori, între o limită și alta",
+   [
+    "doar un singur număr este bun pentru toți",
+    "valorile se schimbă la fiecare oră",
+    "nu există valori normale"
+   ]
+  ],
+  [
+   "Ce înseamnă să ne comparăm cu valorile normale pentru vârstă și gen?",
+   "vedem dacă valoarea noastră e în intervalul obișnuit",
+   [
+    "vedem cine e cel mai bun din clasă",
+    "aflăm cine va câștiga meciul",
+    "aflăm cine e cel mai frumos"
+   ]
+  ],
+  [
+   "De ce e mai util să ne comparăm cu noi înșine?",
+   "fiecare copil crește în ritmul lui",
+   [
+    "colegii măsoară întotdeauna greșit",
+    "tabelele sunt mereu greșite",
+    "nu e voie să vedem tabele"
+   ]
+  ],
+  [
+   "Pe la 10–11 ani, de ce pot fi unele fete mai înalte decât băieții de aceeași vârstă?",
+   "multe fete încep creșterea rapidă mai devreme",
+   [
+    "fetele beau mai mult lapte, mereu",
+    "băieții nu mai cresc deloc",
+    "e o greșeală a taliometrului"
+   ]
+  ],
+  [
+   "Toamna aveai 138 cm, primăvara 141 cm. Cât ai crescut?",
+   "3 cm",
+   [
+    "13 cm",
+    "1 cm",
+    "31 cm"
+   ]
+  ],
+  [
+   "Toamna aveai 32 kg, primăvara 34 kg. Cu cât a crescut masa corporală?",
+   "2 kg",
+   [
+    "12 kg",
+    "66 kg",
+    "20 kg"
+   ]
+  ],
+  [
+   "De ce ne măsurăm desculți?",
+   "pantofii ne fac mai înalți",
+   [
+    "e mai cald și mai comod desculț",
+    "ca să alergăm apoi",
+    "așa e frumos"
+   ]
+  ],
+  [
+   "De ce stăm drept la măsurarea înălțimii?",
+   "aplecați părem mai scunzi",
+   [
+    "ca să nu ne vadă nimeni",
+    "așa cere regulamentul de fotbal",
+    "ca să ne ridicăm pe vârfuri"
+   ]
+  ],
+  [
+   "Ce ne arată pulsul măsurat imediat după un efort?",
+   "cât de mult a lucrat inima",
+   [
+    "ce scor a avut meciul de azi, la final",
+    "cât de înalți suntem",
+    "cât cântărim"
+   ]
+  ],
+  [
+   "Ce ne arată pulsul măsurat după 1–2 minute de odihnă?",
+   "cât de repede ne refacem",
+   [
+    "câte goluri am primit",
+    "cât de lungi sunt brațele",
+    "ce vârstă avem"
+   ]
+  ],
+  [
+   "Cu cât pulsul scade mai repede după efort, cu atât...",
+   "suntem mai bine pregătiți",
+   [
+    "suntem mai obosiți și mai slăbiți",
+    "suntem mai scunzi",
+    "am greșit măsurarea"
+   ]
+  ],
+  [
+   "Ce faci dacă nu reușești să-ți găsești pulsul la încheietură?",
+   "încerc pe gât sau cer ajutor profesorului",
+   [
+    "apăs cât de tare pot",
+    "renunț și inventez un număr",
+    "număr pașii în loc de bătăi"
+   ]
+  ],
+  [
+   "Ce greșeală facem dacă vorbim și râdem când ni se numără respirațiile?",
+   "respirația nu mai e cea obișnuită",
+   [
+    "inima se oprește",
+    "creștem mai repede",
+    "nu facem nicio greșeală"
+   ]
+  ],
+  [
+   "În ce poziție ne măsurăm pulsul în repaus?",
+   "liniștiți, așezați, după câteva minute de odihnă",
+   [
+    "imediat după un sprint",
+    "în timp ce sărim coarda",
+    "în timp ce urcăm scările"
+   ]
+  ],
+  [
+   "Măsurăm pulsul timp de 10 secunde. Cu cât înmulțim?",
+   "cu 6",
+   [
+    "cu 4",
+    "cu 10",
+    "cu 2"
+   ]
+  ],
+  [
+   "Măsurăm pulsul timp de 30 de secunde. Cu cât înmulțim?",
+   "cu 2",
+   [
+    "cu 6",
+    "cu 4",
+    "cu 30"
+   ]
+  ],
+  [
+   "Ai numărat 15 bătăi în 10 secunde. Pulsul pe minut este...",
+   "90",
+   [
+    "60",
+    "150",
+    "25"
+   ]
+  ],
+  [
+   "Ai numărat 40 de bătăi în 30 de secunde. Pulsul pe minut este...",
+   "80",
+   [
+    "70",
+    "120",
+    "40"
+   ]
+  ],
+  [
+   "Un coleg râde de masa corporală a altui copil. Ce faci?",
+   "îi spun calm că nu e frumos și anunț profesorul",
+   [
+    "râd și eu",
+    "îi spun tuturor numărul",
+    "nu e treaba mea, oricum"
+   ]
+  ],
+  [
+   "Rezultatele măsurătorilor sunt informații personale. Ce înseamnă?",
+   "nu le strigăm și nu le folosim ca să râdem de cineva",
+   [
+    "le scriem pe ușa clasei",
+    "le punem pe internet",
+    "le schimbăm între noi"
+   ]
+  ],
+  [
+   "Perimetrul toracic îl măsurăm când respirăm...",
+   "liniștit, obișnuit",
+   [
+    "foarte repede",
+    "cu aerul ținut mult timp",
+    "cântând tare"
+   ]
+  ],
+  [
+   "Cine are, de obicei, un puls mai mare în repaus?",
+   "un copil",
+   [
+    "un adult sănătos",
+    "toți au exact același",
+    "nimeni nu are puls"
+   ]
+  ],
+  [
+   "Ce parametru măsurăm cu banda trecută pe sub brațe?",
+   "perimetrul toracic",
+   [
+    "înălțimea, stând pe vârfuri",
+    "masa corporală",
+    "pulsul"
+   ]
+  ],
+  [
+   "Ce parametru măsurăm cu un ceas cu secunde și cu două degete?",
+   "pulsul",
+   [
+    "înălțimea",
+    "anvergura",
+    "masa corporală"
+   ]
+  ],
+  [
+   "Un instrument care măsoară timpul, folosit la puls, este...",
+   "cronometrul",
+   [
+    "cântarul",
+    "taliometrul",
+    "ruleta"
+   ]
+  ],
+  [
+   "Pentru ce ne folosesc măsurătorile la ora de fotbal?",
+   "să ne cunoaștem corpul și să facem efort potrivit",
+   [
+    "să aflăm cine va fi căpitan",
+    "să alegem culoarea echipamentului",
+    "să știm cine câștigă turneul"
+   ]
+  ],
+  [
+   "Ce faci dacă simți o durere în piept în timpul jocului?",
+   "mă opresc și anunț imediat profesorul",
+   [
+    "continui să joc până la pauza dintre reprize",
+    "mă culc pe teren fără să spun",
+    "beau apă rece și alerg"
+   ]
+  ],
+  [
+   "Un pas important înainte de a ne compara cu tabelele este să...",
+   "știm vârsta și genul nostru",
+   [
+    "știm scorul meciului de ieri, din curte",
+    "știm culoarea tricoului",
+    "știm numele arbitrului"
+   ]
+  ],
+  [
+   "Cel mai înalt copil din clasă joacă sigur cel mai bine fotbal.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Ce înseamnă „valori normale pentru vârstă și gen”?",
+   "valorile pe care le au de obicei copiii de aceeași vârstă și gen",
+   [
+    "valorile celui mai bun sportiv din oraș",
+    "valorile pe care le dorim noi",
+    "valorile adulților"
+   ]
+  ],
+  [
+   "În fișa de măsurători, lângă rezultat, este bine să scriem și...",
+   "data măsurării",
+   [
+    "scorul meciului",
+    "numele arbitrului",
+    "culoarea mingii"
+   ]
+  ],
+  [
+   "Ce măsurăm pentru a vedea cum lucrează inima?",
+   "pulsul",
+   [
+    "anvergura",
+    "perimetrul toracic",
+    "înălțimea"
+   ]
+  ],
+  [
+   "La ce ne ajută brațele întinse lateral la măsurarea anvergurii?",
+   "măsurăm de la vârful unui deget mijlociu la celălalt",
+   [
+    "ca să ne odihnim",
+    "ca să prindem mingea",
+    "ca să salutăm"
+   ]
+  ],
+  [
+   "Dacă masa ta corporală e puțin diferită de a colegului, ce înseamnă?",
+   "e normal, fiecare corp e diferit",
+   [
+    "unul dintre voi trebuie să nu mai joace",
+    "cântarul e stricat",
+    "trebuie să vă certați"
+   ]
+  ],
+  [
+   "Pulsul tău în repaus este 85. Este în intervalul obișnuit pentru vârsta ta?",
+   "da",
+   [
+    "nu"
+   ]
+  ],
+  [
+   "Pulsul tău în repaus este 90 de bătăi pe minut. Ce poți spune?",
+   "e în intervalul obișnuit al vârstei",
+   [
+    "e prea mare pentru oricine, la orice vârstă",
+    "e prea mic, inima nu bate",
+    "nu se poate spune nimic"
+   ]
+  ]
+ ],
+ "greu": [
+  [
+   "Care pereche conține doar parametri morfologici?",
+   "înălțimea și perimetrul toracic",
+   [
+    "pulsul și înălțimea, măsurate dimineața",
+    "respirația și pulsul",
+    "pulsul și anvergura"
+   ]
+  ],
+  [
+   "Care pereche conține doar parametri funcționali?",
+   "pulsul și frecvența respiratorie",
+   [
+    "înălțimea și pulsul, măsurate după alergare",
+    "masa corporală și respirația",
+    "anvergura și pulsul"
+   ]
+  ],
+  [
+   "Ai numărat 21 de bătăi în 15 secunde. Pulsul pe minut este...",
+   "84",
+   [
+    "74",
+    "63",
+    "105"
+   ]
+  ],
+  [
+   "Ai numărat 27 de bătăi în 15 secunde. Pulsul pe minut este...",
+   "108",
+   [
+    "98",
+    "81",
+    "117"
+   ]
+  ],
+  [
+   "Ai numărat 32 de bătăi în 15 secunde, imediat după un sprint. Pulsul este...",
+   "128, crescut din cauza efortului",
+   [
+    "32, normal pentru repaus",
+    "64, pentru că se înmulțește cu 2",
+    "160, pentru că se înmulțește cu 5"
+   ]
+  ],
+  [
+   "Pulsul în repaus e 80. După alergare e 140, iar după 2 minute de odihnă e 100. Ce arată ultima valoare?",
+   "corpul își revine după efort",
+   [
+    "inima a obosit și nu mai bate",
+    "alergarea a fost prea scurtă",
+    "măsurarea a fost greșită"
+   ]
+  ],
+  [
+   "Doi copii aleargă la fel. Pulsul lui Andrei scade în 2 minute de la 140 la 100, al Mariei de la 140 la 120. Cine se reface mai repede?",
+   "Andrei",
+   [
+    "Maria",
+    "amândoi la fel",
+    "nu se poate ști nimic"
+   ]
+  ],
+  [
+   "Respirațiile unui copil, în repaus, sunt 20 pe minut. Ce putem spune?",
+   "este în intervalul obișnuit pentru vârstă",
+   [
+    "este mult prea puțin, trebuie să respire mai des",
+    "este mult prea mult",
+    "copilul nu respiră"
+   ]
+  ],
+  [
+   "De ce nu-i spunem colegului că îi numărăm respirațiile?",
+   "ar putea respira altfel decât de obicei",
+   [
+    "e un secret al echipei, pe care nu-l spunem nimănui",
+    "e interzis de regulament",
+    "așa durează mai puțin"
+   ]
+  ],
+  [
+   "Măsurăm perimetrul toracic după o inspirație adâncă și după o expirație completă. Ce aflăm din diferență?",
+   "cât de elastic este toracele",
+   [
+    "cât de înalți suntem",
+    "care e pulsul",
+    "câți ani avem"
+   ]
+  ],
+  [
+   "După o inspirație adâncă, pieptul are 72 cm, iar după expirație 67 cm. Care este diferența?",
+   "5 cm",
+   [
+    "139 cm",
+    "7 cm",
+    "15 cm"
+   ]
+  ],
+  [
+   "Un copil are 140 cm, iar anvergura lui este 141 cm. Ce putem spune?",
+   "anvergura e cam egală cu înălțimea, ca la cei mai mulți",
+   [
+    "brațele lui sunt mult prea lungi",
+    "s-a măsurat sigur greșit",
+    "anvergura trebuie să fie dublul înălțimii"
+   ]
+  ],
+  [
+   "Ce greșeală s-a făcut dacă înălțimea a ieșit cu 3 cm mai mare decât săptămâna trecută?",
+   "probabil s-a măsurat încălțat sau pe vârfuri",
+   [
+    "copilul a crescut 3 cm într-o săptămână, normal",
+    "taliometrul s-a micșorat",
+    "copilul a stat aplecat"
+   ]
+  ],
+  [
+   "Ce greșeală face cel care măsoară pulsul cu degetul mare?",
+   "simte și pulsul degetului lui",
+   [
+    "apasă prea ușor și nu simte nimic la încheietură",
+    "numără prea încet",
+    "nu face nicio greșeală"
+   ]
+  ],
+  [
+   "Interval normal înseamnă că...",
+   "o valoare între limita de jos și cea de sus este obișnuită",
+   [
+    "doar valoarea din mijloc e bună",
+    "orice valoare e bună",
+    "doar valoarea cea mai mare e bună"
+   ]
+  ],
+  [
+   "De ce tabelele de valori normale sunt separate pentru fete și băieți?",
+   "fetele și băieții cresc în ritmuri diferite",
+   [
+    "fetele joacă alt sport decât băieții, la școală",
+    "băieții sunt mereu mai înalți",
+    "așa sunt mai colorate"
+   ]
+  ],
+  [
+   "Maria are 11 ani și e mai înaltă decât colegii băieți. Ce explicație e corectă?",
+   "multe fete încep creșterea rapidă mai devreme decât băieții",
+   [
+    "Maria nu mai crește de acum înainte",
+    "băieții sunt bolnavi",
+    "taliometrul arată greșit la fete"
+   ]
+  ],
+  [
+   "Ionuț are 10 ani și e puțin sub intervalul obișnuit de înălțime. Care e reacția potrivită?",
+   "discută cu familia și cu medicul, fără grijă exagerată",
+   [
+    "nu mai joacă fotbal niciodată",
+    "se ascunde de colegi",
+    "se măsoară pe vârfuri data viitoare"
+   ]
+  ],
+  [
+   "Care e cel mai bun mod de a urmări propria creștere?",
+   "măsurători repetate, notate în fișă cu data",
+   [
+    "o singură măsurare, la începutul clasei întâi, pentru totdeauna",
+    "comparația cu cel mai înalt coleg",
+    "ghicitul după haine"
+   ]
+  ],
+  [
+   "Pulsul unui copil e 60 imediat după un sprint lung. Ce e cel mai probabil?",
+   "a numărat greșit sau prea târziu",
+   [
+    "inima lui bate mai rar în efort, normal",
+    "sprintul nu a fost un efort",
+    "pulsul nu crește niciodată"
+   ]
+  ],
+  [
+   "De ce respirațiile cresc în timpul efortului?",
+   "mușchii au nevoie de mai mult oxigen",
+   [
+    "aerul din sală se termină dacă alergăm mult",
+    "ne este frig",
+    "ne plictisim"
+   ]
+  ],
+  [
+   "Ce instrument ar fi greșit pentru măsurarea anvergurii?",
+   "cântarul",
+   [
+    "banda de croitorie",
+    "ruleta",
+    "o riglă lungă pe perete"
+   ]
+  ],
+  [
+   "Pulsul: 18 bătăi în 10 secunde. Pulsul pe minut este...",
+   "108",
+   [
+    "72",
+    "180",
+    "28"
+   ]
+  ],
+  [
+   "Pulsul: 45 de bătăi în 30 de secunde. Pulsul pe minut este...",
+   "90",
+   [
+    "75",
+    "135",
+    "60"
+   ]
+  ],
+  [
+   "Pulsul: 13 bătăi în 10 secunde. Pulsul pe minut este...",
+   "78",
+   [
+    "52",
+    "130",
+    "26"
+   ]
+  ],
+  [
+   "Care măsurătoare depinde cel mai mult de cât am mâncat și am băut înainte?",
+   "masa corporală",
+   [
+    "înălțimea",
+    "anvergura",
+    "lungimea piciorului"
+   ]
+  ],
+  [
+   "De ce e bine să ne cântărim mereu în aceleași condiții, de exemplu dimineața?",
+   "ca rezultatele să poată fi comparate",
+   [
+    "ca să cântărim mai puțin decât colegii noștri de clasă",
+    "așa cere arbitrul",
+    "ca să nu ne vadă nimeni"
+   ]
+  ],
+  [
+   "Ce informație NU este un parametru morfologic?",
+   "frecvența respiratorie",
+   [
+    "înălțimea",
+    "perimetrul toracic",
+    "anvergura brațelor"
+   ]
+  ],
+  [
+   "Ce informație NU este un parametru funcțional?",
+   "masa corporală",
+   [
+    "pulsul în repaus",
+    "pulsul după efort",
+    "frecvența respiratorie"
+   ]
+  ],
+  [
+   "Ce rol are datul măsurătorilor de două ori pe an?",
+   "vedem cum am crescut și cum am progresat",
+   [
+    "ca să avem ce face la oră când plouă afară și nu jucăm",
+    "ca să schimbăm echipele",
+    "ca să aflăm scorul"
+   ]
+  ],
+  [
+   "Colegul tău are pulsul în repaus 75, iar tu 95. Ce poți spune?",
+   "amândouă valorile sunt în intervalul obișnuit",
+   [
+    "doar al tău e bun, pentru că e mai mare decât al lui",
+    "doar al lui e bun",
+    "amândoi trebuie să meargă la spital"
+   ]
+  ],
+  [
+   "Ce înseamnă „compararea valorilor proprii cu valorile normale”?",
+   "îmi așez rezultatul lângă intervalul din tabel pentru vârsta și genul meu",
+   [
+    "îmi compar rezultatul cu al celui mai bun prieten",
+    "îmi compar rezultatul cu al unui adult",
+    "aleg valoarea care îmi place"
+   ]
+  ],
+  [
+   "Pulsul se poate măsura pe gât, lângă bărbie, pentru că acolo...",
+   "trece un vas de sânge mare, aproape de piele",
+   [
+    "e cel mai cald loc din corp",
+    "e mușchiul cel mai mare",
+    "nu trece nimic, e un truc"
+   ]
+  ],
+  [
+   "De ce apăsăm ușor, nu tare, la măsurarea pulsului?",
+   "dacă apăsăm tare, nu mai simțim bine bătăile",
+   [
+    "ca să nu ne murdărim degetele",
+    "e mai repede așa",
+    "apăsarea tare face pulsul de zece ori mai mare"
+   ]
+  ],
+  [
+   "Un copil și-a măsurat pulsul imediat după ce a urcat scările în fugă. Pentru puls de repaus...",
+   "trebuie să se odihnească întâi câteva minute",
+   [
+    "rezultatul e corect",
+    "trebuie să mai urce o dată",
+    "trebuie să înmulțească cu 10"
+   ]
+  ],
+  [
+   "De ce scriem data lângă fiecare măsurătoare?",
+   "ca să vedem cum ne schimbăm în timp",
+   [
+    "ca să știm ziua meciului următor din campionat",
+    "e obligatoriu la fotbal",
+    "ca să ne amintim de vreme"
+   ]
+  ],
+  [
+   "Ce faci dacă rezultatul tău e diferit de al tuturor colegilor?",
+   "îl discut liniștit cu profesorul sau cu medicul",
+   [
+    "îl ascund și îl schimb cu un număr care seamănă cu al lor",
+    "mă cert cu colegii",
+    "mă supăr și plec"
+   ]
+  ],
+  [
+   "Înălțimea crește cel mai mult în...",
+   "perioadele de creștere rapidă, diferite de la copil la copil",
+   [
+    "aceeași zi pentru toți copiii",
+    "fiecare minut, la fel",
+    "doar vara, la toți"
+   ]
+  ],
+  [
+   "Ce înseamnă „gen” când vorbim despre valori normale?",
+   "fete sau băieți",
+   [
+    "ce sport practicăm",
+    "ce culoare preferăm",
+    "ce clasă suntem"
+   ]
+  ],
+  [
+   "O echipă are copii cu înălțimi foarte diferite. Ce e adevărat?",
+   "fiecare poate juca bine, pe postul potrivit",
+   [
+    "doar cei înalți au voie să joace în meciurile oficiale",
+    "cei scunzi trebuie să stea pe bancă",
+    "echipa nu e corectă"
+   ]
+  ],
+  [
+   "Ce valoare a pulsului în repaus ar fi neobișnuit de mică pentru un copil de 10 ani?",
+   "30 de bătăi pe minut",
+   [
+    "80 de bătăi pe minut",
+    "95 de bătăi pe minut",
+    "75 de bătăi pe minut"
+   ]
+  ],
+  [
+   "Ce valoare a frecvenței respiratorii în repaus e obișnuită la 10 ani?",
+   "22 pe minut",
+   [
+    "2 pe minut",
+    "90 pe minut",
+    "200 pe minut"
+   ]
+  ],
+  [
+   "Câte secunde are un minut?",
+   "60",
+   [
+    "15",
+    "100",
+    "30"
+   ]
+  ],
+  [
+   "Măsori pulsul de trei ori: 84, 88, 86. Ce faci cu rezultatele?",
+   "le notez și văd că sunt apropiate",
+   [
+    "aleg doar valoarea cea mai mare, ca să arăt bine",
+    "le șterg pe toate",
+    "adun valorile și scriu 258"
+   ]
+  ],
+  [
+   "Un copil cântărește 35 kg toamna și 35 kg primăvara, dar a crescut 4 cm. Ce înseamnă?",
+   "a crescut în înălțime, iar masa a rămas la fel",
+   [
+    "nu a crescut deloc",
+    "cântarul e stricat sigur",
+    "taliometrul e stricat sigur"
+   ]
+  ],
+  [
+   "Ce legătură e între efort și puls?",
+   "cu cât efortul e mai mare, cu atât pulsul crește mai mult",
+   [
+    "pulsul scade când alergăm repede și crește când stăm liniștiți",
+    "efortul nu schimbă pulsul",
+    "pulsul crește doar când dormim"
+   ]
+  ],
+  [
+   "Ce informație din fișa de măsurători îi spunem tuturor colegilor?",
+   "doar ce vrem noi să spunem",
+   [
+    "toate valorile, obligatoriu",
+    "masa corporală, cu voce tare",
+    "nimic, nici profesorului"
+   ]
+  ],
+  [
+   "Pentru ce copil e normal un puls de 100 în repaus?",
+   "pentru un copil de 10 ani, e în interval",
+   [
+    "doar pentru un adult",
+    "pentru nimeni",
+    "doar pentru un sportiv adult"
+   ]
+  ],
+  [
+   "Care este ordinea corectă la măsurarea pulsului?",
+   "găsesc pulsul, pornesc cronometrul, număr 15 secunde, înmulțesc cu 4",
+   [
+    "înmulțesc cu 4, apoi caut pulsul",
+    "număr până obosesc, apoi împart",
+    "ghicesc numărul și îl scriu"
+   ]
+  ],
+  [
+   "Ce poți afla comparând pulsul de repaus de la începutul și de la sfârșitul anului?",
+   "dacă inima s-a adaptat la efortul regulat",
+   [
+    "câte goluri ai marcat",
+    "cât ai crescut în înălțime",
+    "ce notă ai la matematică"
+   ]
+  ],
+  [
+   "Medicul spune că o valoare e în afara intervalului. Ce faci la ora de fotbal?",
+   "respect sfaturile medicului și ale profesorului",
+   [
+    "ascund ce a spus medicul și fac efort maxim, ca de obicei",
+    "nu mai vin deloc la școală",
+    "îi spun colegilor să nu afle"
+   ]
+  ],
+  [
+   "Cum procedezi dacă numărătoarea pulsului ți-a fost întreruptă de un zgomot?",
+   "o reiau de la început",
+   [
+    "ghicesc restul",
+    "înmulțesc cu un număr mai mare",
+    "scriu zero"
+   ]
+  ]
+ ]
+}

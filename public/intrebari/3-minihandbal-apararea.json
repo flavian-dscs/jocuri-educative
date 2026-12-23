@@ -1,0 +1,1396 @@
+{
+ "id": "3-minihandbal-apararea",
+ "titlu": "În apărare: poziția, deplasările, scoaterea mingii și închiderea culoarelor",
+ "clasa": 3,
+ "materie": "minihandbal",
+ "usor": [
+  [
+   "Cine apără când mingea e la adversari?",
+   "toată echipa",
+   [
+    "doar portarul, singur",
+    "doar căpitanul echipei",
+    "doar jucătorii de pe bancă"
+   ]
+  ],
+  [
+   "Câte poziții fundamentale avem în apărare?",
+   "trei",
+   [
+    "una singură, mereu la fel",
+    "zece, câte una pentru fiecare",
+    "niciuna, stăm cum vrem"
+   ]
+  ],
+  [
+   "Care sunt pozițiile din apărare?",
+   "înaltă, medie și joasă",
+   [
+    "culcat, șezând și în genunchi",
+    "doar în picioare, foarte drept",
+    "sus pe bancă, jos pe parchet"
+   ]
+  ],
+  [
+   "Cum sunt genunchii în poziția joasă?",
+   "mult îndoiți",
+   [
+    "complet întinși și țepeni",
+    "lipiți unul de altul",
+    "sprijiniți pe parchet"
+   ]
+  ],
+  [
+   "Cum sunt picioarele în poziția joasă?",
+   "mai depărtate",
+   [
+    "lipite unul de altul, strâns",
+    "unul ridicat, celălalt jos",
+    "încrucișate, ca la dans"
+   ]
+  ],
+  [
+   "Ce fac brațele în apărare?",
+   "sunt pregătite să oprească mingea",
+   [
+    "stau în buzunare, liniștite",
+    "țin tricoul adversarului",
+    "stau la spate, prinse"
+   ]
+  ],
+  [
+   "Cum alergăm ca să-l vedem pe adversar?",
+   "cu fața spre el",
+   [
+    "cu spatele la el, privind în altă parte",
+    "cu ochii închiși, fără să privim",
+    "culcați pe parchet, târându-ne"
+   ]
+  ],
+  [
+   "Pe ce distanță facem sprinturile în apărare?",
+   "2–5 metri",
+   [
+    "50 de metri, fără oprire",
+    "un kilometru întreg",
+    "toată sala, de zece ori"
+   ]
+  ],
+  [
+   "Cum alergăm când ne retragem spre poartă?",
+   "cu spatele, privind jocul",
+   [
+    "cu spatele la joc, fără să privim",
+    "culcați pe parchet",
+    "sărind într-un picior"
+   ]
+  ],
+  [
+   "De ce sărim cu brațele sus în apărare?",
+   "ca să oprim o aruncare",
+   [
+    "ca să atingem tavanul sălii",
+    "ca să-l lovim pe aruncător",
+    "ca să ne vadă publicul"
+   ]
+  ],
+  [
+   "Când putem scoate mingea de la adversar?",
+   "când driblează",
+   [
+    "când o ține în mâini",
+    "când e căzut pe jos",
+    "când stă pe banca de rezerve"
+   ]
+  ],
+  [
+   "Cu ce lovim mingea scoasă din dribling?",
+   "cu palma deschisă",
+   [
+    "cu pumnul strâns, tare",
+    "cu piciorul, ca la fotbal",
+    "cu capul, din săritură"
+   ]
+  ],
+  [
+   "Ce lovim când scoatem mingea?",
+   "mingea",
+   [
+    "mâna adversarului",
+    "capul adversarului",
+    "piciorul adversarului"
+   ]
+  ],
+  [
+   "De unde ne apropiem ca să scoatem mingea?",
+   "din lateral sau din față",
+   [
+    "din spatele lui, împingându-l",
+    "de sus, sărind pe el",
+    "de jos, târându-ne pe parchet"
+   ]
+  ],
+  [
+   "Smulgem mingea din mâinile adversarului?",
+   "nu",
+   [
+    "da, cât de tare putem",
+    "da, dacă suntem mai puternici",
+    "da, dacă arbitrul nu vede"
+   ]
+  ],
+  [
+   "Cu ce ne așezăm în calea adversarului?",
+   "cu trunchiul",
+   [
+    "cu piciorul întins, ca o piedică",
+    "cu mâinile, împingându-l",
+    "cu capul, lovindu-l"
+   ]
+  ],
+  [
+   "Cum stau brațele când ne opunem cu corpul?",
+   "îndoite",
+   [
+    "întinse, împingându-l tare",
+    "trăgându-l de tricou",
+    "lovindu-l peste mâini"
+   ]
+  ],
+  [
+   "Ce nu facem în apărare?",
+   "nu împingem",
+   [
+    "nu stăm în poziția fundamentală",
+    "nu ne mișcăm lateral",
+    "nu privim mingea"
+   ]
+  ],
+  [
+   "Ce nu facem în apărare, cu mâna?",
+   "nu ținem de tricou",
+   [
+    "nu ridicăm brațele",
+    "nu lovim mingea din dribling",
+    "nu ne ajutăm colegii"
+   ]
+  ],
+  [
+   "Ce nu facem cu piciorul în apărare?",
+   "nu punem piedică",
+   [
+    "nu facem pași adăugați",
+    "nu alergăm cu spatele",
+    "nu sărim cu bătaie"
+   ]
+  ],
+  [
+   "De ce nu punem piedică?",
+   "e greșeală și ne putem lovi",
+   [
+    "pentru că așa câștigăm mereu",
+    "pentru că e voie doar la meci",
+    "pentru că piciorul obosește"
+   ]
+  ],
+  [
+   "Ce este culoarul de pătrundere?",
+   "drumul liber spre poarta noastră",
+   [
+    "un coridor din școală, spre sală",
+    "linia de centru a terenului",
+    "locul băncii de rezerve"
+   ]
+  ],
+  [
+   "Unde stăm ca să închidem drumul?",
+   "între adversar și poartă",
+   [
+    "în spatele adversarului",
+    "pe banca de rezerve",
+    "în semicercul nostru, lângă portar"
+   ]
+  ],
+  [
+   "Cum ne deplasăm lateral în apărare?",
+   "cu pași adăugați",
+   [
+    "cu pași încrucișați, repede",
+    "sărind într-un picior",
+    "târându-ne pe parchet"
+   ]
+  ],
+  [
+   "Ce facem dacă adversarul trece de un coleg?",
+   "următorul coleg îi închide drumul",
+   [
+    "toți ne oprim și ne uităm",
+    "ne supărăm pe coleg",
+    "lăsăm adversarul să marcheze"
+   ]
+  ],
+  [
+   "Ce ne spunem în apărare?",
+   "Al meu! Te ajut!",
+   [
+    "Nu mă interesează!",
+    "Pleacă de aici!",
+    "Nimic, tăcem tot meciul"
+   ]
+  ],
+  [
+   "Ce probă facem în apărare?",
+   "deplasare pe semicercul de 6 m",
+   [
+    "aruncare la poartă din săritură",
+    "dribling printre jaloane",
+    "pase în doi pe lungime"
+   ]
+  ],
+  [
+   "Cum ne deplasăm la proba pe semicerc?",
+   "lateral, în poziția de apărare",
+   [
+    "cu spatele, fără poziție",
+    "sărind cu ambele picioare",
+    "în fugă, cu pași încrucișați"
+   ]
+  ],
+  [
+   "În apărare avem trei poziții fundamentale.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Putem smulge mingea din mâinile adversarului.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Lovim mingea, nu mâna adversarului.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ținutul de tricou este greșeală.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ne putem opune cu trunchiul, fără să împingem.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "În apărare stăm în spatele adversarului.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Ce emoji arată un apărător cu brațele ridicate?",
+   "🙌",
+   [
+    "🛌",
+    "🚶",
+    "🧘"
+   ]
+  ],
+  [
+   "Ce emoji arată un zid care închide drumul?",
+   "🧱",
+   [
+    "🎈",
+    "🍦",
+    "🌈"
+   ]
+  ],
+  [
+   "Unde privim în apărare?",
+   "la minge și la adversar",
+   [
+    "doar în tavan",
+    "doar la bancă",
+    "la tribună, după aplauze"
+   ]
+  ],
+  [
+   "Ce facem după ce am scos mingea de la adversar?",
+   "o recuperăm sau o pasăm unui coleg",
+   [
+    "o aruncăm în tribună",
+    "ne oprim și ne bucurăm mult",
+    "o dăm înapoi adversarului"
+   ]
+  ],
+  [
+   "Ce face portarul când apărăm?",
+   "apără poarta",
+   [
+    "iese din poartă la bancă",
+    "stă cu spatele la joc",
+    "pleacă la vestiar"
+   ]
+  ],
+  [
+   "Ce facem când echipa pierde mingea?",
+   "trecem repede în apărare",
+   [
+    "stăm pe loc și ne supărăm",
+    "ieșim din teren",
+    "ne așezăm pe parchet"
+   ]
+  ],
+  [
+   "Ce poziție luăm când adversarul e aproape cu mingea?",
+   "poziția joasă",
+   [
+    "poziția culcat, pe spate",
+    "poziția drepți, cu brațele lipite",
+    "poziția șezând"
+   ]
+  ],
+  [
+   "De ce alergăm cu spatele în apărare?",
+   "ca să vedem jocul",
+   [
+    "ca să nu vedem nimic",
+    "ca să cădem mai ușor",
+    "ca să mergem mai încet"
+   ]
+  ],
+  [
+   "Ce facem dacă ne lovim de un adversar?",
+   "ne oprim și întrebăm dacă e bine",
+   [
+    "râdem și jucăm mai departe",
+    "îl împingem și mai tare",
+    "strigăm la el"
+   ]
+  ],
+  [
+   "Ce face un apărător fair-play?",
+   "apără corect, fără să lovească",
+   [
+    "împinge când arbitrul nu vede",
+    "pune piedică pe ascuns",
+    "ține de tricou la fiecare fază"
+   ]
+  ],
+  [
+   "Cine fluieră greșelile din apărare?",
+   "arbitrul",
+   [
+    "portarul echipei adverse",
+    "un spectator din tribună",
+    "antrenorul nostru"
+   ]
+  ],
+  [
+   "Ce face mingea scoasă bine din dribling?",
+   "ajunge la noi sau la un coleg",
+   [
+    "ajunge la adversarul din spate",
+    "iese mereu din teren",
+    "intră în poarta noastră"
+   ]
+  ],
+  [
+   "Ce înseamnă să apărăm împreună?",
+   "ne ajutăm unii pe alții",
+   [
+    "fiecare apără singur, fără colegi",
+    "doar portarul apără",
+    "nimeni nu apără"
+   ]
+  ],
+  [
+   "Ce facem cu brațele când adversarul aruncă?",
+   "le ridicăm în calea mingii",
+   [
+    "le ținem la spate",
+    "îl lovim peste braț",
+    "le punem în buzunare"
+   ]
+  ],
+  [
+   "Cum e corect să stăm în apărare, în fața adversarului?",
+   "față în față, în poziție joasă",
+   [
+    "cu spatele la el, drepți",
+    "culcați pe parchet",
+    "într-un picior, cu ochii închiși"
+   ]
+  ],
+  [
+   "Ce face apărătorul care rămâne prea departe de adversar?",
+   "îl lasă liber",
+   [
+    "îl apără mult mai bine",
+    "îl împiedică să primească",
+    "îi ia mereu mingea"
+   ]
+  ],
+  [
+   "Apărarea cere atenție tot timpul.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ce greșeală face apărătorul care sare pe adversar?",
+   "îl poate lovi",
+   [
+    "îl apără mult mai corect",
+    "nu face nicio greșeală",
+    "îl ajută să marcheze"
+   ]
+  ]
+ ],
+ "normal": [
+  [
+   "De ce poziția joasă ne ajută în apărare?",
+   "pornim repede în orice parte",
+   [
+    "ne obosește și ne încetinește",
+    "ne ajută să dormim pe teren",
+    "ne face mai înalți decât adversarul"
+   ]
+  ],
+  [
+   "Ce diferență e între poziția fundamentală în atac și în apărare?",
+   "în apărare e și poziția joasă",
+   [
+    "în atac avem trei, în apărare una",
+    "sunt identice, fără nicio diferență",
+    "în apărare stăm mereu culcați"
+   ]
+  ],
+  [
+   "Când folosim poziția înaltă în apărare?",
+   "când adversarul e mai departe",
+   [
+    "când adversarul e chiar lângă noi, cu mingea",
+    "când stăm pe bancă",
+    "când portarul are mingea"
+   ]
+  ],
+  [
+   "De ce sprinturile din apărare sunt scurte, de 2–5 metri?",
+   "pornim brusc spre adversar sau minge",
+   [
+    "apărătorul nu aleargă niciodată",
+    "sprinturile lungi sunt mereu mai bune",
+    "ca să obosim mai repede"
+   ]
+  ],
+  [
+   "De ce alergăm cu fața spre adversar?",
+   "ca să-l vedem tot timpul",
+   [
+    "ca să nu-l vedem deloc",
+    "ca să-l împingem mai ușor",
+    "ca să alergăm mai încet"
+   ]
+  ],
+  [
+   "Ce înseamnă săritura cu bătaie în apărare?",
+   "săritura cu brațele sus",
+   [
+    "săritura pe adversar, ca să-l oprim",
+    "săritura peste bancă, de bucurie",
+    "săritura în semicerc, lângă portar"
+   ]
+  ],
+  [
+   "Când e bine să scoatem mingea din dribling?",
+   "când mingea urcă din sol",
+   [
+    "când adversarul o ține strâns",
+    "când adversarul a căzut",
+    "când arbitrul nu se uită"
+   ]
+  ],
+  [
+   "De ce lovim mingea scurt, cu palma deschisă?",
+   "o scoatem fără să lovim adversarul",
+   [
+    "ca să-l lovim pe adversar peste mână",
+    "ca mingea să sară în tribună",
+    "ca să ne doară palma"
+   ]
+  ],
+  [
+   "Ce înseamnă atacarea adversarului cu corpul?",
+   "ne opunem cu trunchiul, corect",
+   [
+    "îl lovim cu umărul, din fugă",
+    "îl împingem din spate",
+    "îl ținem cu brațele"
+   ]
+  ],
+  [
+   "Ce e voie în contactul cu adversarul?",
+   "trunchiul în calea lui",
+   [
+    "ținutul de tricou",
+    "împinsul din spate",
+    "piedica"
+   ]
+  ],
+  [
+   "Ce greșeli face un apărător care nu respectă regulile?",
+   "împinge sau ține",
+   [
+    "stă în poziția joasă, corect",
+    "se deplasează cu pași adăugați",
+    "ridică brațele în calea mingii"
+   ]
+  ],
+  [
+   "De ce nu smulgem mingea din mâinile adversarului?",
+   "e greșeală și ne putem lovi",
+   [
+    "pentru că mingea e prea mică",
+    "pentru că așa câștigăm mai repede",
+    "e voie, dar nu e frumos"
+   ]
+  ],
+  [
+   "Ce este culoarul de pătrundere, pe scurt?",
+   "drumul spre poarta noastră",
+   [
+    "drumul spre vestiar",
+    "drumul spre banca de rezerve",
+    "drumul spre tribună"
+   ]
+  ],
+  [
+   "Cum închidem culoarul de pătrundere?",
+   "stăm între adversar și poartă",
+   [
+    "stăm în spatele adversarului",
+    "stăm lângă banca noastră",
+    "stăm în semicercul nostru"
+   ]
+  ],
+  [
+   "De ce ne deplasăm cu pași adăugați, nu încrucișați?",
+   "rămânem echilibrați",
+   [
+    "pașii încrucișați sunt mereu mai rapizi",
+    "pașii adăugați ne dezechilibrează",
+    "ca să ne împiedicăm mai ușor"
+   ]
+  ],
+  [
+   "Ce fac colegii din apărare când adversarul trece de unul?",
+   "următorul îi închide drumul",
+   [
+    "toți se opresc și privesc",
+    "se ceartă cu colegul depășit",
+    "pleacă la vestiar"
+   ]
+  ],
+  [
+   "De ce vorbim în apărare: Al meu! Te ajut!?",
+   "ca să știm cine pe cine apără",
+   [
+    "ca să-i distragem pe arbitri",
+    "ca să facem gălăgie",
+    "ca să ne certăm cu colegii"
+   ]
+  ],
+  [
+   "Ce se urmărește la proba de deplasare pe semicerc?",
+   "poziția joasă și pașii adăugați",
+   [
+    "cât de repede aruncăm la poartă",
+    "cât de mult driblăm",
+    "cât de tare strigăm"
+   ]
+  ],
+  [
+   "De ce nu ne ridicăm în timpul probei pe semicerc?",
+   "ca să rămânem în poziție",
+   [
+    "ca să ne odihnim",
+    "pentru că e voie să ne ridicăm",
+    "ca să vedem tribuna"
+   ]
+  ],
+  [
+   "Ce greșeală face cine încrucișează picioarele la deplasarea laterală?",
+   "se poate împiedica",
+   [
+    "se deplasează mult mai sigur",
+    "nu face nicio greșeală",
+    "apără mai bine"
+   ]
+  ],
+  [
+   "Ce face un apărător când adversarul aruncă de departe?",
+   "ridică brațele în calea mingii",
+   [
+    "se ferește și lasă mingea",
+    "se întoarce cu spatele",
+    "îl lovește pe aruncător peste braț"
+   ]
+  ],
+  [
+   "De ce nu lovim brațul aruncătorului?",
+   "e greșeală și îl putem lovi",
+   [
+    "e voie dacă suntem rapizi",
+    "pentru că brațul e prea sus",
+    "pentru că așa nu ajungem la minge"
+   ]
+  ],
+  [
+   "Ce face apărătorul după ce a scos mingea?",
+   "pornește în atac sau pasează",
+   [
+    "se oprește să sărbătorească",
+    "dă mingea înapoi",
+    "iese din teren"
+   ]
+  ],
+  [
+   "Ce face un apărător bun cu privirea?",
+   "urmărește mingea și adversarul",
+   [
+    "se uită doar la minge, nu și la adversar",
+    "se uită doar la bancă",
+    "se uită în tavan"
+   ]
+  ],
+  [
+   "Ce face un apărător dacă adversarul schimbă direcția?",
+   "se mută lateral odată cu el",
+   [
+    "stă pe loc, nemișcat",
+    "aleargă în cealaltă parte",
+    "îl ține de tricou"
+   ]
+  ],
+  [
+   "Ce face un apărător când adversarul are mingea aproape de semicerc?",
+   "stă ferm în calea lui",
+   [
+    "se dă la o parte, să-l lase",
+    "îl împinge în semicerc",
+    "îl trage de mână"
+   ]
+  ],
+  [
+   "De ce trebuie să apere toată echipa, nu doar portarul?",
+   "portarul singur nu ajunge",
+   [
+    "portarul nu are voie să apere",
+    "jucătorii de câmp nu au ce face",
+    "ca portarul să se odihnească"
+   ]
+  ],
+  [
+   "Ce urmează după o apărare reușită?",
+   "contraatacul",
+   [
+    "pauza de un minut",
+    "schimbarea portarului",
+    "ieșirea din teren"
+   ]
+  ],
+  [
+   "Ce înseamnă să fim agresivi corect în apărare?",
+   "activi, dar fără faulturi",
+   [
+    "să lovim cât mai tare",
+    "să-i speriem pe adversari",
+    "să împingem când nu vede arbitrul"
+   ]
+  ],
+  [
+   "Ce face un apărător când adversarul e fără minge, dar vrea să primească?",
+   "stă aproape de el",
+   [
+    "îl lasă complet liber",
+    "pleacă departe de el",
+    "îl ține de tricou"
+   ]
+  ],
+  [
+   "Poziția joasă are genunchii mult îndoiți.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "În apărare alergăm și cu spatele, privind jocul.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Mingea o putem scoate oricând din mâinile adversarului.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Piedica e o greșeală în apărare.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Culoarul de pătrundere se închide stând între adversar și poartă.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "La proba pe semicerc ne deplasăm cu pași încrucișați.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Ce face un apărător când pierde din vedere mingea?",
+   "se întoarce scurt să o caute",
+   [
+    "stă pe loc cu ochii închiși",
+    "pleacă din teren",
+    "se așază jos"
+   ]
+  ],
+  [
+   "Ce face un apărător obosit în timpul meciului?",
+   "cere schimbare",
+   [
+    "stă pe loc fără să apere",
+    "se culcă pe teren",
+    "iese fără să anunțe"
+   ]
+  ],
+  [
+   "Ce înseamnă să fii activ în apărare?",
+   "să te miști tot timpul",
+   [
+    "să stai pe loc, nemișcat",
+    "să te uiți la meci",
+    "să vorbești cu publicul"
+   ]
+  ],
+  [
+   "Cine e cel mai bun apărător?",
+   "cel atent și corect",
+   [
+    "cel care împinge cel mai tare",
+    "cel care pune piedici",
+    "cel care stă pe bancă"
+   ]
+  ],
+  [
+   "Ce face un apărător care vede un adversar liber, nemarcat?",
+   "anunță colegii",
+   [
+    "se preface că nu-l vede",
+    "pleacă de lângă poartă",
+    "se ceartă cu portarul"
+   ]
+  ],
+  [
+   "Unde se uită apărătorul la scoaterea mingii?",
+   "la minge",
+   [
+    "la ochii portarului",
+    "la tavan",
+    "la banca de rezerve"
+   ]
+  ],
+  [
+   "De ce poziția de apărare cere forță statică în picioare?",
+   "o ținem mult timp",
+   [
+    "pentru că sărim mereu",
+    "pentru că alergăm mult",
+    "nu cere nicio forță"
+   ]
+  ],
+  [
+   "Ce face un apărător când adversarul pasează?",
+   "urmărește mingea",
+   [
+    "se uită doar la tavanul sălii de sport",
+    "pleacă spre banca de rezerve, să bea apă",
+    "se întoarce cu spatele la jocul din teren"
+   ]
+  ],
+  [
+   "Unde stă greutatea corpului în poziția de apărare?",
+   "pe partea din față a tălpii",
+   [
+    "pe călcâie, cu vârfurile ridicate în aer",
+    "pe un singur picior, celălalt sus",
+    "pe mâini, sprijinite de parchet"
+   ]
+  ],
+  [
+   "Ce înseamnă să interceptăm o pasă?",
+   "o prindem noi",
+   [
+    "o lăsăm să treacă liniștit pe lângă noi",
+    "o lovim spre tribună, cât mai departe",
+    "o dăm înapoi echipei care a pasat"
+   ]
+  ],
+  [
+   "Ce face un apărător când un adversar aleargă spre poartă?",
+   "aleargă după el",
+   [
+    "se oprește și se uită cum marchează",
+    "se întoarce la bancă, supărat",
+    "îl strigă pe nume, să se oprească"
+   ]
+  ],
+  [
+   "De ce apărătorul are brațele pregătite?",
+   "ca să oprească mingea",
+   [
+    "ca să-l împingă pe adversar din spate",
+    "ca să-l țină pe adversar de tricou",
+    "ca să se sprijine de colegul de lângă"
+   ]
+  ],
+  [
+   "Ce face apărătorul când pierde duelul cu adversarul?",
+   "îl urmărește din nou",
+   [
+    "se oprește și renunță la apărare",
+    "îl împinge din spate, ca să cadă",
+    "se ceartă cu arbitrul pentru asta"
+   ]
+  ],
+  [
+   "Ce poziție luăm când adversarul e departe, fără minge?",
+   "poziția înaltă",
+   [
+    "poziția culcat pe spate, cu brațele sus",
+    "poziția șezând pe parchet",
+    "poziția drepți, cu ochii închiși"
+   ]
+  ],
+  [
+   "Ce face apărătorul la fluierul arbitrului?",
+   "se oprește",
+   [
+    "continuă să alerge și să împingă",
+    "pleacă din teren fără să anunțe",
+    "strigă la arbitru că nu e corect"
+   ]
+  ],
+  [
+   "De ce pornim repede la o minge pierdută de adversar?",
+   "ca s-o luăm noi",
+   [
+    "ca să obosim înaintea adversarului",
+    "ca să o lovim în tribună",
+    "ca să o dăm înapoi adversarului"
+   ]
+  ],
+  [
+   "Ce poate face mingea scoasă din dribling cu palma?",
+   "ajunge la un coleg",
+   [
+    "intră mereu în poarta noastră",
+    "rămâne lipită de palma adversarului",
+    "sare singură până în tavan"
+   ]
+  ]
+ ],
+ "greu": [
+  [
+   "Un apărător lovește mâna adversarului când acesta driblează. Ce greșește?",
+   "lovește mâna, nu mingea",
+   [
+    "lovește mingea, nu mâna",
+    "nu greșește nimic",
+    "scoate corect mingea"
+   ]
+  ],
+  [
+   "Un apărător smulge mingea din mâinile adversarului. Ce urmează?",
+   "arbitrul fluieră greșeală",
+   [
+    "echipa lui primește un gol",
+    "jocul continuă corect",
+    "adversarul e eliminat"
+   ]
+  ],
+  [
+   "Ce diferență e între a juca mingea și a juca adversarul?",
+   "jucăm doar mingea",
+   [
+    "e același lucru, fără diferență",
+    "jucăm doar adversarul, nu mingea",
+    "putem lovi adversarul dacă vrem"
+   ]
+  ],
+  [
+   "Un apărător stă în spatele adversarului. Ce problemă are?",
+   "drumul rămâne liber",
+   [
+    "apără perfect poarta",
+    "nu are nicio problemă",
+    "îl oprește mereu pe adversar"
+   ]
+  ],
+  [
+   "Un apărător stă cu picioarele țepene și adversarul trece pe lângă el. Ce trebuia să facă?",
+   "să stea în poziție joasă",
+   [
+    "să stea și mai drept",
+    "să sară pe adversar",
+    "să se întoarcă cu spatele"
+   ]
+  ],
+  [
+   "De ce poziția joasă e bună când adversarul e aproape cu mingea?",
+   "reacționăm repede",
+   [
+    "ne putem odihni puțin",
+    "ne vede mai bine arbitrul",
+    "nu e bună deloc"
+   ]
+  ],
+  [
+   "Când e mai bine poziția înaltă decât cea joasă?",
+   "când vrem să blocăm o aruncare de sus",
+   [
+    "când adversarul driblează jos, aproape",
+    "când stăm pe bancă",
+    "niciodată"
+   ]
+  ],
+  [
+   "Care dintre acestea e o greșeală în apărare?",
+   "ținutul de tricou",
+   [
+    "poziția joasă",
+    "deplasarea laterală",
+    "brațele sus la aruncare"
+   ]
+  ],
+  [
+   "Care dintre acestea e voie în apărare?",
+   "trunchiul în calea lui",
+   [
+    "împinsul din spate",
+    "piedica",
+    "smulsul mingii din mâini"
+   ]
+  ],
+  [
+   "Care dintre acestea NU e o deplasare în apărare?",
+   "culcatul pe parchet",
+   [
+    "alergarea cu fața",
+    "sprintul scurt",
+    "alergarea cu spatele"
+   ]
+  ],
+  [
+   "De ce apărătorii trebuie să comunice?",
+   "ca să nu lase pe nimeni liber",
+   [
+    "ca să-i distragă pe adversari",
+    "ca să facă gălăgie",
+    "nu trebuie să comunice"
+   ]
+  ],
+  [
+   "Un adversar trece de primul apărător. Ce face al doilea?",
+   "îi închide drumul",
+   [
+    "se dă la o parte",
+    "se ceartă cu primul",
+    "pleacă la bancă"
+   ]
+  ],
+  [
+   "Ce face apărătorul când adversarul se oprește din dribling și ține mingea?",
+   "stă aproape de el",
+   [
+    "smulge mingea din mâini",
+    "îl împinge să o scape",
+    "îl ține de braț"
+   ]
+  ],
+  [
+   "De ce nu sărim pe adversar când aruncă din săritură?",
+   "ne putem lovi",
+   [
+    "așa îl oprim mereu corect",
+    "săritura pe adversar e voie",
+    "nu există niciun pericol"
+   ]
+  ],
+  [
+   "Ce înseamnă că apărătorul se repliază?",
+   "se întoarce repede în apărare",
+   [
+    "iese din teren",
+    "stă pe loc",
+    "aleargă spre poarta adversă"
+   ]
+  ],
+  [
+   "Ce face apărătorul dacă adversarul e mai rapid?",
+   "păstrează distanța",
+   [
+    "îl ține de tricou",
+    "îi pune piedică",
+    "renunță să apere"
+   ]
+  ],
+  [
+   "De ce sprintul scurt e important pentru apărător?",
+   "ajunge repede la minge",
+   [
+    "apărătorul nu trebuie să alerge",
+    "sprintul lung e mai important",
+    "ca să obosească"
+   ]
+  ],
+  [
+   "Ce face un apărător ca să-i închidă unui adversar culoarul de pătrundere spre mijloc?",
+   "stă spre mijloc",
+   [
+    "stă pe margine, departe",
+    "stă în spatele lui",
+    "stă în semicerc"
+   ]
+  ],
+  [
+   "De ce apărarea corectă e și o lecție de fair-play?",
+   "respectăm adversarul",
+   [
+    "câștigăm oricum, cu orice mijloace",
+    "lovim când arbitrul nu vede",
+    "nu are legătură cu fair-play-ul"
+   ]
+  ],
+  [
+   "Ce face un apărător după ce a făcut o greșeală și arbitrul a fluierat?",
+   "acceptă decizia",
+   [
+    "se ceartă cu arbitrul",
+    "pleacă supărat",
+    "repetă greșeala"
+   ]
+  ],
+  [
+   "Ce greșeală face apărătorul care se uită doar la minge, nu și la adversar?",
+   "adversarul scapă",
+   [
+    "apără mult mai bine",
+    "nu face nicio greșeală",
+    "ia mereu mingea"
+   ]
+  ],
+  [
+   "Ce greșeală face apărătorul care se uită doar la adversar, nu și la minge?",
+   "nu vede pasa care vine",
+   [
+    "vede tot jocul",
+    "nu face nicio greșeală",
+    "prinde mereu pasa"
+   ]
+  ],
+  [
+   "De ce la proba pe semicerc ne deplasăm fără să încrucișăm picioarele?",
+   "ca să schimbăm direcția",
+   [
+    "ca să mergem mai încet",
+    "pentru că așa obosim mai tare",
+    "pentru că e mai frumos"
+   ]
+  ],
+  [
+   "Ce înseamnă că apărătorul blochează o aruncare?",
+   "oprește mingea cu brațele",
+   [
+    "lovește brațul aruncătorului",
+    "îl împinge pe aruncător",
+    "ia mingea din mâinile lui"
+   ]
+  ],
+  [
+   "De ce brațele apărătorului sunt îndoite la contactul cu adversarul?",
+   "ca să nu-l împingă",
+   [
+    "ca să-l împingă mai tare",
+    "ca să-l țină",
+    "ca să-l lovească"
+   ]
+  ],
+  [
+   "Ce face un apărător când vede că un coleg a fost depășit?",
+   "îl ajută, închizând drumul",
+   [
+    "râde de colegul depășit",
+    "se oprește și privește",
+    "pleacă de pe teren"
+   ]
+  ],
+  [
+   "De ce un apărător nu trebuie să alerge doar după minge?",
+   "lasă adversari liberi în spate",
+   [
+    "apără mereu mai bine așa",
+    "nu e nicio problemă",
+    "mingea e cel mai important lucru"
+   ]
+  ],
+  [
+   "Ce face un apărător bun la o pasă a adversarilor?",
+   "încearcă să o prindă",
+   [
+    "împinge jucătorul care primește",
+    "îl ține pe cel care pasează",
+    "se uită în altă parte"
+   ]
+  ],
+  [
+   "Un apărător ține adversarul de braț ca să nu primească mingea. Ce greșește?",
+   "ține adversarul",
+   [
+    "nu greșește nimic",
+    "apără corect",
+    "intră în semicerc"
+   ]
+  ],
+  [
+   "De ce apărarea în poziție joasă obosește picioarele?",
+   "e ținută mult timp",
+   [
+    "pentru că nu ne mișcăm deloc",
+    "nu obosește niciodată",
+    "pentru că stăm pe vârfuri drepți"
+   ]
+  ],
+  [
+   "Ce poate face un apărător ca să obosească mai greu în poziția joasă?",
+   "să-și întărească picioarele",
+   [
+    "să stea complet drept",
+    "să nu se încălzească",
+    "să nu bea apă"
+   ]
+  ],
+  [
+   "De ce după scoaterea mingii pornim repede spre poarta adversă?",
+   "adversarii nu sunt pregătiți",
+   [
+    "ca să ne odihnim",
+    "pentru că așa cere portarul",
+    "nu pornim deloc"
+   ]
+  ],
+  [
+   "Ce face un apărător când adversarul își schimbă brusc direcția spre stânga?",
+   "se mută spre stânga",
+   [
+    "pleacă spre dreapta",
+    "stă pe loc",
+    "sare pe el"
+   ]
+  ],
+  [
+   "Ce urmărește proba de deplasare pe semicercul de 6 m?",
+   "deplasarea corectă",
+   [
+    "viteza aruncării la poartă",
+    "precizia pasei lungi",
+    "driblingul cu mâna slabă"
+   ]
+  ],
+  [
+   "Lovirea mingii din dribling cu palma deschisă e o acțiune corectă în apărare.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Împingerea adversarului din spate e voie dacă arbitrul nu vede.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Apărătorul trebuie să urmărească atât mingea, cât și adversarul.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Brațele îndoite la contact ne ajută să nu împingem.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Apărarea e treaba doar a portarului.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Un apărător bun își anunță colegii când preia un adversar.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ce face un apărător ca să nu fie păcălit de o schimbare dublă de direcție?",
+   "rămâne echilibrat",
+   [
+    "sare spre prima direcție, sus",
+    "se întoarce cu spatele",
+    "stă pe un picior"
+   ]
+  ],
+  [
+   "De ce nu ne aplecăm foarte mult înainte în apărare?",
+   "ne pierdem echilibrul",
+   [
+    "vedem mai bine jocul",
+    "ne mișcăm mai repede",
+    "nu e nicio problemă"
+   ]
+  ],
+  [
+   "Ce face apărătorul dacă adversarul cade după un contact?",
+   "întreabă dacă e bine",
+   [
+    "continuă jocul ca și cum nimic",
+    "râde de el",
+    "îl acuză pe arbitru"
+   ]
+  ],
+  [
+   "Ce înseamnă să apărăm zona noastră?",
+   "să păzim spațiul nostru",
+   [
+    "să stăm doar pe bancă",
+    "să apărăm doar portarul",
+    "să nu ne mișcăm niciodată"
+   ]
+  ],
+  [
+   "Ce face apărătorul care și-a pierdut adversarul din vedere?",
+   "îl caută din priviri",
+   [
+    "stă pe loc și așteaptă",
+    "pleacă la poarta adversă",
+    "se așază jos"
+   ]
+  ],
+  [
+   "De ce comunicarea în apărare previne și ciocnirile între colegi?",
+   "știm cine merge spre minge",
+   [
+    "nu are nicio legătură",
+    "ne face să ne ciocnim mai des",
+    "doar arbitrul comunică"
+   ]
+  ],
+  [
+   "Ce face un apărător când adversarul pasează și pleacă spre poartă?",
+   "îl urmărește și îi închide drumul",
+   [
+    "rămâne la locul lui, privind mingea",
+    "pleacă la bancă",
+    "îl ține de tricou"
+   ]
+  ],
+  [
+   "Ce trebuie să facă apărătorul cu mâinile când adversarul driblează aproape?",
+   "să le țină pregătite",
+   [
+    "să-l țină de braț",
+    "să le ascundă la spate",
+    "să-l împingă"
+   ]
+  ],
+  [
+   "De ce scoaterea mingii se face din lateral sau din față, nu din spate?",
+   "din spate am lovi adversarul",
+   [
+    "din spate e mereu cel mai ușor și sigur",
+    "din față nu se vede niciodată mingea",
+    "pentru că din lateral e interzis la handbal"
+   ]
+  ],
+  [
+   "Ce greșeală face apărătorul care așteaptă pe loc, cu picioarele lipite?",
+   "pornește greu",
+   [
+    "pornește mult mai repede decât adversarul",
+    "nu face nicio greșeală, așa se apără",
+    "se mișcă prea mult și obosește repede"
+   ]
+  ],
+  [
+   "Ce face apărătorul care vede că doi adversari atacă un singur coleg?",
+   "merge să ajute",
+   [
+    "se uită de departe, fără să facă nimic",
+    "pleacă la propria bancă de rezerve",
+    "strigă la colegul lui că e prea încet"
+   ]
+  ],
+  [
+   "Ce înseamnă un contact corect în apărare?",
+   "cu trunchiul, din față",
+   [
+    "din spate, cu ambele mâini, împingând",
+    "cu piciorul întins, ca o piedică",
+    "cu brațul care trage de tricou"
+   ]
+  ],
+  [
+   "De ce apărătorul nu intră în semicercul propriu ca să apere?",
+   "e spațiul portarului",
+   [
+    "pentru că acolo apără mereu cel mai bine",
+    "pentru că acolo stă banca de rezerve",
+    "pentru că acolo e mereu interzis mingii"
+   ]
+  ]
+ ]
+}

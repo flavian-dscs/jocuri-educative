@@ -12453,8 +12453,10 @@
       {
        "id": "3-minibaschet-ce-este-minibaschetul",
        "titlu": "Ce este minibaschetul? Echipa, terenul, coșul și mingea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-baschet-ce-este"
+       ]
       }
      ]
     },
@@ -12465,14 +12467,18 @@
       {
        "id": "3-minibaschet-calitati-motrice",
        "titlu": "Ce ne trebuie pentru minibaschet: viteză, forță, coordonare, rezistență",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-baschet-calitati-motrice"
+       ]
       },
       {
        "id": "3-minibaschet-incalzirea-si-siguranta",
        "titlu": "Încălzirea, respirația și siguranța în joc",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-baschet-incalzire-siguranta"
+       ]
       }
      ]
     },
@@ -12483,32 +12489,42 @@
       {
        "id": "3-minibaschet-pozitia-fundamentala-deplasari",
        "titlu": "Poziția fundamentală și deplasările fără minge",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-baschet-pozitia-deplasari"
+       ]
       },
       {
        "id": "3-minibaschet-pasele-de-la-piept",
        "titlu": "Pasele cu două mâini de la piept: directă și cu pământul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-baschet-pase-de-la-piept"
+       ]
       },
       {
        "id": "3-minibaschet-driblingul",
        "titlu": "Driblingul pe loc, în deplasare și cu schimbare de direcție",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-baschet-driblingul"
+       ]
       },
       {
        "id": "3-minibaschet-aruncarea-de-pe-loc",
        "titlu": "Aruncarea la coș de pe loc, cu o mână de deasupra capului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-baschet-aruncare-de-pe-loc"
+       ]
       },
       {
        "id": "3-minibaschet-aruncarea-din-dribling-si-alergare",
        "titlu": "Aruncarea la coș din dribling și din alergare. Regula pașilor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-baschet-aruncare-din-dribling"
+       ]
       }
      ]
     },
@@ -12519,8 +12535,10 @@
       {
        "id": "3-minibaschet-apararea-marcajul",
        "titlu": "În apărare: poziția, pașii adăugați și marcajul între atacant și coș",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-baschet-apararea-marcajul"
+       ]
       }
      ]
     },
@@ -12531,8 +12549,10 @@
       {
        "id": "3-minibaschet-tactica-in-atac",
        "titlu": "Cum atacăm: locul în teren, demarcarea, depășirea și recuperarea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-baschet-tactica-in-atac"
+       ]
       }
      ]
     },
@@ -12543,14 +12563,18 @@
       {
        "id": "3-minibaschet-timpul-si-punctele",
        "titlu": "Cum se desfășoară meciul: timpul de joc, coșul reușit și valoarea lui",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-baschet-timpul-punctele"
+       ]
       },
       {
        "id": "3-minibaschet-schimbari-si-echipament",
        "titlu": "Schimbările de jucători (regula 4+1) și echipamentul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-baschet-schimbari-echipament"
+       ]
       }
      ]
     },
@@ -12561,14 +12585,16 @@
       {
        "id": "3-minibaschet-fair-play",
        "titlu": "Fair-play în minibaschet: colegi, adversari, arbitri și spectatori",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-baschet-fair-play"
+       ]
       }
      ]
     }
    ],
    "total": 13,
-   "gata": 0,
+   "gata": 13,
    "lucru": 0
   },
   {
@@ -12592,14 +12618,18 @@
       {
        "id": "4-minibaschet-calitati-motrice",
        "titlu": "Viteză, forță, ambidextrie și echilibru pentru minibaschet",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-baschet-calitati-motrice"
+       ]
       },
       {
        "id": "4-minibaschet-incalzirea-si-siguranta",
        "titlu": "Încălzirea, respirația de refacere și ajutorul reciproc",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-baschet-incalzirea-siguranta"
+       ]
       }
      ]
     },
@@ -12610,32 +12640,42 @@
       {
        "id": "4-minibaschet-deplasari-fara-minge",
        "titlu": "Mișcarea fără minge: alergare laterală, schimbări de direcție, sărituri",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-baschet-deplasari-fara-minge"
+       ]
       },
       {
        "id": "4-minibaschet-pasele",
        "titlu": "Pasele: de la piept, cu pământul și de deasupra capului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-baschet-pasele"
+       ]
       },
       {
        "id": "4-minibaschet-driblingul-schimbare-directie",
        "titlu": "Driblingul cu schimbare de direcție: prin față și printre picioare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-baschet-driblingul"
+       ]
       },
       {
        "id": "4-minibaschet-oprirea-si-pivotarea",
        "titlu": "Oprirea într-un timp și pivotarea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-baschet-oprirea-pivotarea"
+       ]
       },
       {
        "id": "4-minibaschet-aruncarea-la-cos",
        "titlu": "Aruncarea la coș din dribling și din alergare: cele două pășiri",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-baschet-aruncarea-la-cos"
+       ]
       }
      ]
     },
@@ -12646,14 +12686,18 @@
       {
        "id": "4-minibaschet-depasirea",
        "titlu": "Depășirea: oprire, fentă de aruncare, dribling și aruncare la coș",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-baschet-depasirea"
+       ]
       },
       {
        "id": "4-minibaschet-marcajul",
        "titlu": "Trei feluri de marcaj în apărare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-baschet-marcajul"
+       ]
       }
      ]
     },
@@ -12664,26 +12708,34 @@
       {
        "id": "4-minibaschet-regulamentul-de-intrecere",
        "titlu": "Regulamentul de întrecere: echipa, timpul de joc, punctele și schimbările",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-baschet-regulamentul"
+       ]
       },
       {
        "id": "4-minibaschet-abaterile-frecvente",
        "titlu": "Abaterile frecvente: pașii și dublul dribling",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-baschet-abaterile"
+       ]
       },
       {
        "id": "4-minibaschet-greseala-personala",
        "titlu": "Greșeala personală",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-baschet-greseala-personala"
+       ]
       },
       {
        "id": "4-minibaschet-arbitrul-si-rolurile",
        "titlu": "Arbitrul, semnalizările și rolurile din echipă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-baschet-arbitrul-rolurile"
+       ]
       }
      ]
     },
@@ -12694,14 +12746,16 @@
       {
        "id": "4-minibaschet-fair-play",
        "titlu": "Fair-play: comunicare civilizată, acceptarea deciziilor, felicitarea adversarilor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-baschet-fair-play"
+       ]
       }
      ]
     }
    ],
    "total": 14,
-   "gata": 0,
+   "gata": 14,
    "lucru": 0
   },
   {
@@ -12725,8 +12779,10 @@
       {
        "id": "3-minihandbal-ce-este-minihandbalul",
        "titlu": "Ce este minihandbalul? Echipa, terenul, poarta și mingea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-handbal-ce-este"
+       ]
       }
      ]
     },
@@ -12737,14 +12793,18 @@
       {
        "id": "3-minihandbal-calitati-motrice",
        "titlu": "Viteză, forță și coordonare pentru minihandbal",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-handbal-calitati-motrice"
+       ]
       },
       {
        "id": "3-minihandbal-incalzirea-si-siguranta",
        "titlu": "Încălzirea, respirația și siguranța în joc",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-handbal-incalzire-siguranta"
+       ]
       }
      ]
     },
@@ -12755,32 +12815,42 @@
       {
        "id": "3-minihandbal-miscarea-in-teren",
        "titlu": "Poziția fundamentală și mișcarea în teren",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-handbal-miscarea-in-teren"
+       ]
       },
       {
        "id": "3-minihandbal-tinerea-si-prinderea-mingii",
        "titlu": "Școala mingii: ținerea și prinderea mingii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-handbal-tinerea-prinderea"
+       ]
       },
       {
        "id": "3-minihandbal-pasarea-mingii",
        "titlu": "Pasarea mingii cu o mână",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-handbal-pasarea"
+       ]
       },
       {
        "id": "3-minihandbal-driblingul",
        "titlu": "Driblingul simplu și multiplu",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-handbal-driblingul"
+       ]
       },
       {
        "id": "3-minihandbal-aruncarea-la-poarta",
        "titlu": "Aruncarea la poartă: de pe loc, din alergare, din săritură",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-handbal-aruncarea-la-poarta"
+       ]
       }
      ]
     },
@@ -12791,8 +12861,10 @@
       {
        "id": "3-minihandbal-apararea",
        "titlu": "În apărare: poziția, deplasările, scoaterea mingii și închiderea culoarelor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-handbal-apararea"
+       ]
       }
      ]
     },
@@ -12803,8 +12875,10 @@
       {
        "id": "3-minihandbal-portarul",
        "titlu": "Portarul: poziția, deplasarea în poartă, prinderea și respingerea mingii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-handbal-portarul"
+       ]
       }
      ]
     },
@@ -12815,8 +12889,10 @@
       {
        "id": "3-minihandbal-tactica",
        "titlu": "Posturile din echipă, demarcajul, replierea și marcajul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-handbal-tactica"
+       ]
       }
      ]
     },
@@ -12827,8 +12903,10 @@
       {
        "id": "3-minihandbal-regulamentul",
        "titlu": "Regulile meciului: reprizele, schimbările fată cu fată, eliminarea de 1 minut",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-handbal-regulamentul"
+       ]
       }
      ]
     },
@@ -12839,14 +12917,16 @@
       {
        "id": "3-minihandbal-fair-play",
        "titlu": "Fair-play în minihandbal: respect, încurajare, responsabilitate în echipă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-handbal-fair-play"
+       ]
       }
      ]
     }
    ],
    "total": 13,
-   "gata": 0,
+   "gata": 13,
    "lucru": 0
   },
   {
@@ -12870,14 +12950,18 @@
       {
        "id": "4-minihandbal-calitati-motrice",
        "titlu": "Viteză, forță și rezistență pentru minihandbal",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-handbal-calitati-motrice"
+       ]
       },
       {
        "id": "4-minihandbal-hidratarea-si-siguranta",
        "titlu": "Hidratarea, încălzirea și siguranța în joc",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-handbal-hidratare-siguranta"
+       ]
       }
      ]
     },
@@ -12888,32 +12972,42 @@
       {
        "id": "4-minihandbal-miscarea-in-teren",
        "titlu": "Mișcarea în teren: alergare șerpuită, schimbări de direcție, deplasări",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-handbal-miscarea-in-teren"
+       ]
       },
       {
        "id": "4-minihandbal-pasarea-zvarlita",
        "titlu": "Ținerea mingii cu o mână și pasa zvârlită",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-handbal-pasa-zvarlita"
+       ]
       },
       {
        "id": "4-minihandbal-driblingul",
        "titlu": "Driblingul pe loc și din deplasare. Dublul dribling",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-handbal-driblingul"
+       ]
       },
       {
        "id": "4-minihandbal-aruncarea-la-poarta",
        "titlu": "Aruncarea la poartă zvârlită de deasupra umărului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-handbal-aruncarea-la-poarta"
+       ]
       },
       {
        "id": "4-minihandbal-fenta",
        "titlu": "Fenta: schimbarea simplă și dublă de direcție",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-handbal-fenta"
+       ]
       }
      ]
     },
@@ -12924,14 +13018,18 @@
       {
        "id": "4-minihandbal-apararea-marcajul-strans",
        "titlu": "În apărare: poziția, atacarea adversarului cu corpul și marcajul strâns",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-handbal-marcajul-strans"
+       ]
       },
       {
        "id": "4-minihandbal-scoaterea-mingii-predare-preluare",
        "titlu": "Scoaterea mingii, închiderea culoarelor și schimbul de oameni",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-handbal-scoaterea-mingii"
+       ]
       }
      ]
     },
@@ -12942,8 +13040,10 @@
       {
        "id": "4-minihandbal-portarul",
        "titlu": "Portarul: plasamentul, respingerea mingii și lansarea contraatacului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-handbal-portarul"
+       ]
       }
      ]
     },
@@ -12954,8 +13054,10 @@
       {
        "id": "4-minihandbal-tactica",
        "titlu": "Demarcajul direct, angajarea pivotului, replierea și marcajul adversarului direct",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-handbal-tactica"
+       ]
       }
      ]
     },
@@ -12966,8 +13068,10 @@
       {
        "id": "4-minihandbal-regulamentul-si-arbitrul",
        "titlu": "Regulamentul în joc și rolul de arbitru",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-handbal-regulament-arbitru"
+       ]
       }
      ]
     },
@@ -12978,14 +13082,16 @@
       {
        "id": "4-minihandbal-fair-play",
        "titlu": "Fair-play: roluri în echipă, comunicare civilizată, medierea conflictelor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-handbal-fair-play"
+       ]
       }
      ]
     }
    ],
    "total": 13,
-   "gata": 0,
+   "gata": 13,
    "lucru": 0
   },
   {
@@ -13009,14 +13115,18 @@
       {
        "id": "0-ora-de-fotbal-echipamentul",
        "titlu": "Echipamentul pentru ora de fotbal: tricou, șort, încălțăminte și fără bijuterii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-fotbal-echipamentul"
+       ]
       },
       {
        "id": "0-ora-de-fotbal-igiena",
        "titlu": "Igiena înainte, în timpul și după ora de fotbal",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-fotbal-igiena"
+       ]
       }
      ]
     },
@@ -13027,14 +13137,18 @@
       {
        "id": "0-ora-de-fotbal-mers-alergare-sarituri",
        "titlu": "Mersul, alergarea și săriturile micului fotbalist",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-fotbal-mers-alergare-sarituri"
+       ]
       },
       {
        "id": "0-ora-de-fotbal-jocuri-stafete",
        "titlu": "Jocuri dinamice și ștafete: viteza de reacție și coordonarea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-fotbal-jocuri-stafete"
+       ]
       }
      ]
     },
@@ -13045,32 +13159,42 @@
       {
        "id": "0-ora-de-fotbal-lovirea-mingii",
        "titlu": "Lovirea mingii cu piciorul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-fotbal-lovirea-mingii"
+       ]
       },
       {
        "id": "0-ora-de-fotbal-preluarea-mingii",
        "titlu": "Preluarea (oprirea) mingii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-fotbal-preluarea-mingii"
+       ]
       },
       {
        "id": "0-ora-de-fotbal-conducerea-mingii",
        "titlu": "Conducerea mingii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-fotbal-conducerea-mingii"
+       ]
       },
       {
        "id": "0-ora-de-fotbal-sutul-la-poarta",
        "titlu": "Șutul la poartă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-fotbal-sutul-la-poarta"
+       ]
       },
       {
        "id": "0-ora-de-fotbal-deposedarea-protejarea",
        "titlu": "Deposedarea de minge și protejarea mingii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-fotbal-deposedarea-protejarea"
+       ]
       }
      ]
     },
@@ -13081,8 +13205,10 @@
       {
        "id": "0-ora-de-fotbal-jocul-bilateral",
        "titlu": "Jocul de fotbal pe teren redus: terenul, porțile, mingea, echipele și golul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-fotbal-jocul-bilateral"
+       ]
       }
      ]
     },
@@ -13093,20 +13219,24 @@
       {
        "id": "0-ora-de-fotbal-echipa-mea",
        "titlu": "Echipa mea: locul meu în formație, comunicarea cu colegii și responsabilitățile în grupă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-fotbal-echipa-mea"
+       ]
       },
       {
        "id": "0-ora-de-fotbal-fair-play",
        "titlu": "Fair-play: ne ajutăm, ne încurajăm, lăudăm ce e frumos",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt0-fotbal-fair-play"
+       ]
       }
      ]
     }
    ],
    "total": 12,
-   "gata": 0,
+   "gata": 12,
    "lucru": 0
   },
   {
@@ -13130,14 +13260,18 @@
       {
        "id": "1-ora-de-fotbal-corpul-meu",
        "titlu": "Corpul meu: înălțimea, greutatea și regulile care ne feresc de pericole",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-fotbal-corpul-meu"
+       ]
       },
       {
        "id": "1-ora-de-fotbal-trasee-aplicative",
        "titlu": "Trasee aplicative și întreceri: viteză, forță, coordonare, precizie",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-fotbal-trasee-aplicative"
+       ]
       }
      ]
     },
@@ -13148,44 +13282,58 @@
       {
        "id": "1-ora-de-fotbal-pasa-cu-latul",
        "titlu": "Pasa cu interiorul labei piciorului (latul)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-fotbal-pasa-cu-latul"
+       ]
       },
       {
        "id": "1-ora-de-fotbal-siretul-plin",
        "titlu": "Lovirea mingii cu șiretul plin",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-fotbal-siretul-plin"
+       ]
       },
       {
        "id": "1-ora-de-fotbal-preluarea-mingii",
        "titlu": "Preluarea mingii rostogolite cu interiorul labei și cu șiretul plin din amortizare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-fotbal-preluarea-mingii"
+       ]
       },
       {
        "id": "1-ora-de-fotbal-conducerea-mingii",
        "titlu": "Conducerea mingii cu interiorul labei piciorului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-fotbal-conducerea-mingii"
+       ]
       },
       {
        "id": "1-ora-de-fotbal-sutul-la-poarta",
        "titlu": "Șutul la poartă de pe loc și din deplasare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-fotbal-sutul-la-poarta"
+       ]
       },
       {
        "id": "1-ora-de-fotbal-deposedarea-protejarea",
        "titlu": "Deposedarea prin atac din față și protejarea mingii cu corpul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-fotbal-deposedarea-protejarea"
+       ]
       },
       {
        "id": "1-ora-de-fotbal-portarul",
        "titlu": "Jocul portarului: prinderea, repunerea și boxarea mingii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-fotbal-portarul"
+       ]
       }
      ]
     },
@@ -13196,8 +13344,10 @@
       {
        "id": "1-ora-de-fotbal-inceperea-si-repunerea",
        "titlu": "Lovitura de începere, mingea afară din joc, aruncarea de la margine, lovitura de la colț",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-fotbal-inceperea-repunerea"
+       ]
       }
      ]
     },
@@ -13208,20 +13358,24 @@
       {
        "id": "1-ora-de-fotbal-ajutor-reciproc",
        "titlu": "Ne ajutăm la exerciții și ne respectăm sarcinile în grupă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-fotbal-ajutor-reciproc"
+       ]
       },
       {
        "id": "1-ora-de-fotbal-respect-in-intreceri",
        "titlu": "Respect în întreceri: față de coechipieri, adversari, arbitri și spectatori",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt1-fotbal-respect-intreceri"
+       ]
       }
      ]
     }
    ],
    "total": 12,
-   "gata": 0,
+   "gata": 12,
    "lucru": 0
   },
   {
@@ -13245,14 +13399,18 @@
       {
        "id": "2-ora-de-fotbal-inima-respiratia-efort",
        "titlu": "Ce se întâmplă cu inima și respirația când alergăm; segmentele corpului și mișcările lor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-fotbal-inima-respiratia"
+       ]
       },
       {
        "id": "2-ora-de-fotbal-incalzirea-siguranta",
        "titlu": "Încălzirea înainte de joc, atenuarea șocurilor și protejarea colegilor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-fotbal-incalzirea-siguranta"
+       ]
       }
      ]
     },
@@ -13263,32 +13421,42 @@
       {
        "id": "2-ora-de-fotbal-lovirea-mingii-trei-feluri",
        "titlu": "Trei feluri de a lovi mingea: latul, șiretul plin și exteriorul labei",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-fotbal-lovirea-mingii"
+       ]
       },
       {
        "id": "2-ora-de-fotbal-preluarea-coapsa-piept",
        "titlu": "Preluarea mingii cu coapsa și cu pieptul prin amortizare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-fotbal-preluarea-coapsa-piept"
+       ]
       },
       {
        "id": "2-ora-de-fotbal-conducerea-printre-jaloane",
        "titlu": "Conducerea mingii cu interiorul și cu șiretul plin, printre jaloane, urmată de șut",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-fotbal-conducerea-jaloane"
+       ]
       },
       {
        "id": "2-ora-de-fotbal-protejarea-deposedarea",
        "titlu": "Protejarea mingii cu corpul și cu interiorul labei; deposedarea prin atac din față",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-fotbal-protejarea-deposedarea"
+       ]
       },
       {
        "id": "2-ora-de-fotbal-portarul",
        "titlu": "Jocul portarului: prinderea, repunerea și boxarea mingii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-fotbal-portarul"
+       ]
       }
      ]
     },
@@ -13299,20 +13467,26 @@
       {
        "id": "2-ora-de-fotbal-demarcajul-pasa",
        "titlu": "Demarcajul și pasa: cum mă fac liber ca să primesc mingea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-fotbal-demarcajul-pasa"
+       ]
       },
       {
        "id": "2-ora-de-fotbal-depasirea-adversarului",
        "titlu": "Depășirea adversarului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-fotbal-depasirea-adversarului"
+       ]
       },
       {
        "id": "2-ora-de-fotbal-marcajul",
        "titlu": "Marcajul: cum îmi urmăresc adversarul în apărare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-fotbal-marcajul"
+       ]
       }
      ]
     },
@@ -13323,20 +13497,24 @@
       {
        "id": "2-ora-de-fotbal-faulturi-lovituri-libere",
        "titlu": "Faulturile: lovitura liberă, lovitura de pedeapsă de la 7 m și cartonașele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-fotbal-faulturi-cartonase"
+       ]
       },
       {
        "id": "2-ora-de-fotbal-roluri-arbitru",
        "titlu": "Rolurile în joc: responsabil de grupă, arbitru, arbitru de linie, scorer; acceptăm deciziile arbitrului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-fotbal-roluri-arbitru"
+       ]
       }
      ]
     }
    ],
    "total": 12,
-   "gata": 0,
+   "gata": 12,
    "lucru": 0
   },
   {
@@ -13360,14 +13538,18 @@
       {
        "id": "3-ora-de-fotbal-postura-sanatatea",
        "titlu": "Corpul fotbalistului: ținuta corectă, respirația și semnele că nu ne simțim bine",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-fotbal-postura-sanatatea"
+       ]
       },
       {
        "id": "3-ora-de-fotbal-igiena",
        "titlu": "Igiena echipamentului și măsurile igienice înainte, în timpul și după ora de fotbal",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-fotbal-igiena"
+       ]
       }
      ]
     },
@@ -13378,38 +13560,50 @@
       {
        "id": "3-ora-de-fotbal-lovirea-varf-exterior",
        "titlu": "Patru feluri de a lovi mingea: latul, șiretul plin, exteriorul și vârful labei",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-fotbal-lovirea-mingii"
+       ]
       },
       {
        "id": "3-ora-de-fotbal-preluarea-mingii",
        "titlu": "Preluarea mingii: rostogolite, cu șiretul plin și cu coapsa prin amortizare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-fotbal-preluarea-mingii"
+       ]
       },
       {
        "id": "3-ora-de-fotbal-conducerea-printre-jaloane",
        "titlu": "Conducerea mingii cu interiorul, exteriorul și șiretul plin, printre jaloane, urmată de șut",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-fotbal-conducerea-sutul"
+       ]
       },
       {
        "id": "3-ora-de-fotbal-deposedarea-protejarea",
        "titlu": "Deposedarea din față și din lateral; protejarea mingii pe loc și din mișcare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-fotbal-deposedarea-protejarea"
+       ]
       },
       {
        "id": "3-ora-de-fotbal-fenta-cu-trunchiul",
        "titlu": "Mișcarea înșelătoare (fenta) cu trunchiul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-fotbal-fenta-trunchiul"
+       ]
       },
       {
        "id": "3-ora-de-fotbal-portarul",
        "titlu": "Jocul portarului: prinderea, boxarea și repunerea mingii cu mâna și cu piciorul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-fotbal-portarul"
+       ]
       }
      ]
     },
@@ -13420,20 +13614,26 @@
       {
        "id": "3-ora-de-fotbal-demarcaj-depasire",
        "titlu": "Demarcajul și depășirea adversarului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-fotbal-demarcaj-depasire"
+       ]
       },
       {
        "id": "3-ora-de-fotbal-pasa-un-doi",
        "titlu": "Pasa și combinația „un-doi”",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-fotbal-pasa-un-doi"
+       ]
       },
       {
        "id": "3-ora-de-fotbal-marcaj-dublaj",
        "titlu": "Apărarea: marcajul și dublajul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-fotbal-marcaj-dublaj"
+       ]
       }
      ]
     },
@@ -13444,14 +13644,16 @@
       {
        "id": "3-ora-de-fotbal-regulile-meciului",
        "titlu": "Meciul de fotbal 6×6: durata, înlocuirile, echipamentul, arbitrul și repunerea mingii în joc",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-fotbal-regulile-meciului"
+       ]
       }
      ]
     }
    ],
    "total": 12,
-   "gata": 0,
+   "gata": 12,
    "lucru": 0
   },
   {
@@ -13475,14 +13677,18 @@
       {
        "id": "4-ora-de-fotbal-masuratori-corp",
        "titlu": "Mă măsor și mă compar: parametrii corpului meu și valorile normale pentru vârsta mea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-fotbal-masuratori-corp"
+       ]
       },
       {
        "id": "4-ora-de-fotbal-respiratia-efort-refacere",
        "titlu": "Rolul respirației în efort și în refacere; ne ajutăm la exerciții",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-fotbal-respiratia-efort"
+       ]
       }
      ]
     },
@@ -13493,26 +13699,34 @@
       {
        "id": "4-ora-de-fotbal-lovirea-genunchi",
        "titlu": "Lovirea mingii cu genunchiul (și recapitularea celorlalte suprafețe de lovire)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-fotbal-lovirea-genunchi"
+       ]
       },
       {
        "id": "4-ora-de-fotbal-preluarea-piept-coapsa",
        "titlu": "Preluarea mingii cu pieptul și cu coapsa prin amortizare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-fotbal-preluarea-piept-coapsa"
+       ]
       },
       {
        "id": "4-ora-de-fotbal-fenta-cu-piciorul",
        "titlu": "Mișcări înșelătoare cu piciorul, din poziție statică și din deplasare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-fotbal-fenta-cu-piciorul"
+       ]
       },
       {
        "id": "4-ora-de-fotbal-portarul",
        "titlu": "Jocul portarului: repunerea mingii în joc cu mâna și cu piciorul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-fotbal-portarul"
+       ]
       }
      ]
     },
@@ -13523,20 +13737,26 @@
       {
        "id": "4-ora-de-fotbal-pase-in-doi",
        "titlu": "Pasele în doi din alergare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-fotbal-pase-in-doi"
+       ]
       },
       {
        "id": "4-ora-de-fotbal-combinatii-un-doi",
        "titlu": "Un-doi și combinațiile între doi-trei jucători, încheiate cu șut la poartă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-fotbal-un-doi-combinatii"
+       ]
       },
       {
        "id": "4-ora-de-fotbal-marcaj-dublaj",
        "titlu": "Apărarea: marcajul, dublajul și deposedarea din lateral",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-fotbal-marcaj-dublaj"
+       ]
       }
      ]
     },
@@ -13547,26 +13767,32 @@
       {
        "id": "4-ora-de-fotbal-faulturi-sanctiuni",
        "titlu": "Faulturile: lovitura liberă directă și indirectă, lovitura de pedeapsă, cartonașele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-fotbal-faulturi-sanctiuni"
+       ]
       },
       {
        "id": "4-ora-de-fotbal-organizam-un-turneu",
        "titlu": "Organizăm un turneu: roluri (arbitru de linie, scorer), punctajul 3-1-0 și departajarea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-fotbal-turneu"
+       ]
       },
       {
        "id": "4-ora-de-fotbal-comportament",
        "titlu": "Comportamentul în lecție, în afara lecției și în întreceri; responsabilitățile în echipă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-fotbal-comportament"
+       ]
       }
      ]
     }
    ],
    "total": 12,
-   "gata": 0,
+   "gata": 12,
    "lucru": 0
   },
   {
@@ -13907,26 +14133,34 @@
       {
        "id": "4-viitorii-olimpioni-geneza-jocurilor-antice",
        "titlu": "Cum au apărut Jocurile Olimpice: mituri și dovezi istorice",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-olimpioni-geneza"
+       ]
       },
       {
        "id": "4-viitorii-olimpioni-olympia",
        "titlu": "Grecia antică și Olympia",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-olimpioni-olympia"
+       ]
       },
       {
        "id": "4-viitorii-olimpioni-atletii-si-probele",
        "titlu": "Atleții, probele de concurs și ceremonialul olimpic antic",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-olimpioni-atletii-probele"
+       ]
       },
       {
        "id": "4-viitorii-olimpioni-idealul-atletic-eroii",
        "titlu": "Idealul atletic și eroii Jocurilor de la Olympia",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-olimpioni-idealul-atletic"
+       ]
       }
      ]
     },
@@ -13937,14 +14171,18 @@
       {
        "id": "4-viitorii-olimpioni-jocurile-moderne",
        "titlu": "Jocurile Olimpice moderne: Pierre de Coubertin, ediții de vară și de iarnă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-olimpioni-jocurile-moderne"
+       ]
       },
       {
        "id": "4-viitorii-olimpioni-jocurile-paralimpice",
        "titlu": "Jocurile Paralimpice",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-olimpioni-paralimpice"
+       ]
       }
      ]
     },
@@ -13955,8 +14193,10 @@
       {
        "id": "4-viitorii-olimpioni-valorile-olimpismului",
        "titlu": "Valorile olimpismului: fair-play, prietenie, excelență, curaj, egalitate și incluziune",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-olimpioni-valorile"
+       ]
       }
      ]
     },
@@ -13967,20 +14207,26 @@
       {
        "id": "4-viitorii-olimpioni-cercurile-steagul-flacara",
        "titlu": "Cercurile olimpice, steagul, flacăra și torța olimpică",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-olimpioni-cercuri-flacara"
+       ]
       },
       {
        "id": "4-viitorii-olimpioni-deviza-imnul-juramantul",
        "titlu": "Porumbeii păcii, ramura de măslin, deviza, imnul și jurământul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-olimpioni-deviza-imnul"
+       ]
       },
       {
        "id": "4-viitorii-olimpioni-mascotele-si-medaliile",
        "titlu": "Mascotele și medaliile olimpice",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-olimpioni-mascote-medalii"
+       ]
       }
      ]
     },
@@ -13991,14 +14237,18 @@
       {
        "id": "4-viitorii-olimpioni-comitete-si-academii",
        "titlu": "Comitetele olimpice și paralimpice și academiile olimpice",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-olimpioni-comitete-academii"
+       ]
       },
       {
        "id": "4-viitorii-olimpioni-celebrarea-olimpismului",
        "titlu": "Celebrăm olimpismul: Ziua Olimpică și Cercul Olimpic școlar",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-olimpioni-ziua-olimpica"
+       ]
       }
      ]
     },
@@ -14009,20 +14259,24 @@
       {
        "id": "4-viitorii-olimpioni-comitetul-olimpic-roman",
        "titlu": "Înființarea Comitetului Olimpic Român și participarea României la J.O.",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-olimpioni-cor"
+       ]
       },
       {
        "id": "4-viitorii-olimpioni-campionii-romaniei",
        "titlu": "Palmaresul României și campionii olimpici români",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt4-olimpioni-campionii-romaniei"
+       ]
       }
      ]
     }
    ],
    "total": 14,
-   "gata": 0,
+   "gata": 14,
    "lucru": 0
   }
  ],

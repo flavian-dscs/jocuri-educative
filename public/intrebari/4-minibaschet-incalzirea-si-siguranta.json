@@ -1,0 +1,1382 @@
+{
+ "id": "4-minibaschet-incalzirea-si-siguranta",
+ "titlu": "Încălzirea, respirația de refacere și ajutorul reciproc",
+ "clasa": 4,
+ "materie": "minibaschet",
+ "usor": [
+  [
+   "De ce ne încălzim înainte de minibaschet?",
+   "ca să pregătim corpul",
+   [
+    "ca să obosim cât mai tare înainte de meci",
+    "ca să plecăm mai devreme",
+    "ca să ne răcim"
+   ]
+  ],
+  [
+   "Cu ce începem încălzirea?",
+   "cu alergare ușoară",
+   [
+    "cu sărituri la coș cât de sus putem",
+    "cu un sprint",
+    "cu un meci întreg"
+   ]
+  ],
+  [
+   "Ce se întâmplă cu mușchii la încălzire?",
+   "devin calzi și elastici",
+   [
+    "devin reci, țepeni și foarte obosiți",
+    "se micșorează",
+    "adorm"
+   ]
+  ],
+  [
+   "Ce rotim la încălzire?",
+   "gâtul, umerii, coatele, încheieturile",
+   [
+    "doar mingea, pe un deget, cât mai repede",
+    "pantofii",
+    "coșul"
+   ]
+  ],
+  [
+   "În ce ordine rotim articulațiile la încălzire?",
+   "de sus în jos",
+   [
+    "la întâmplare, cum ne vine în minte",
+    "doar picioarele",
+    "de jos în sus, numai degetele"
+   ]
+  ],
+  [
+   "La încălzire mișcările merg de la...",
+   "ușor la greu",
+   [
+    "greu la și mai greu, fără nicio pauză",
+    "repede la oprire",
+    "joc la somn"
+   ]
+  ],
+  [
+   "Încălzirea cu mingea vine...",
+   "la final, după rotiri",
+   [
+    "înainte de alergarea ușoară, la început de tot",
+    "niciodată",
+    "după meci"
+   ]
+  ],
+  [
+   "Ne putem lovi mai ușor dacă jucăm fără încălzire.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Cum aterizăm după o săritură?",
+   "pe vârfuri, cu genunchii îndoiți",
+   [
+    "pe călcâie, cu picioarele întinse și țepene",
+    "pe genunchi",
+    "pe spate"
+   ]
+  ],
+  [
+   "Ce înseamnă să atenuăm un șoc?",
+   "să-l facem mai mic",
+   [
+    "să-l facem mai mare și mai puternic",
+    "să-l ascundem",
+    "să-l numărăm"
+   ]
+  ],
+  [
+   "Genunchii îndoiți la aterizare lucrează ca niște...",
+   "arcuri",
+   [
+    "bețe țepene care nu se îndoaie",
+    "pietre",
+    "sârme"
+   ]
+  ],
+  [
+   "Ce facem dacă ne dezechilibrăm și cădem?",
+   "ne rostogolim pe o parte",
+   [
+    "punem repede o mână întinsă și țeapănă",
+    "ne aruncăm pe spate",
+    "ne oprim în aer"
+   ]
+  ],
+  [
+   "Pe ce nu ne sprijinim când cădem?",
+   "pe o mână întinsă",
+   [
+    "pe partea laterală a corpului, rostogolindu-ne",
+    "pe podea",
+    "pe nimic"
+   ]
+  ],
+  [
+   "Ce pantofi purtăm la minibaschet?",
+   "pantofi sport legați bine",
+   [
+    "papuci de casă, ușori, fără șireturi",
+    "sandale",
+    "cizme"
+   ]
+  ],
+  [
+   "Purtăm bijuterii la ora de minibaschet?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Ce facem cu unghiile înainte de sport?",
+   "le tăiem scurt",
+   [
+    "le lăsăm lungi, ca să prindem mingea mai bine",
+    "le vopsim",
+    "nimic"
+   ]
+  ],
+  [
+   "Un coleg sare la coș. Unde nu stăm?",
+   "sub el",
+   [
+    "la câțiva pași, lăsându-i loc să aterizeze",
+    "pe margine",
+    "pe bancă"
+   ]
+  ],
+  [
+   "Ne îmbulzim sub coș la recuperare.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Ce este respirația de refacere?",
+   "respirația care ne liniștește după efort",
+   [
+    "respirația ținută cât mai mult sub apă",
+    "un fel de strigăt",
+    "o săritură"
+   ]
+  ],
+  [
+   "Pe unde tragem aerul la respirația de refacere?",
+   "pe nas",
+   [
+    "pe ureche, cu gura închisă",
+    "nu tragem deloc",
+    "pe gură, foarte scurt"
+   ]
+  ],
+  [
+   "Pe unde dăm afară aerul la refacere?",
+   "lung, pe gură",
+   [
+    "scurt, sacadat, pe nas, cu putere",
+    "pe urechi",
+    "nicicum"
+   ]
+  ],
+  [
+   "După un sprint ne prăbușim imediat pe jos.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Ce facem după un sprint?",
+   "mergem ușor și respirăm adânc",
+   [
+    "ne culcăm imediat pe podea și nu ne mișcăm",
+    "fugim iar",
+    "strigăm"
+   ]
+  ],
+  [
+   "Ce face inima după efort, cu respirația de refacere?",
+   "se liniștește încet",
+   [
+    "bate tot mai repede, fără să se oprească",
+    "se oprește",
+    "nu se schimbă nimic"
+   ]
+  ],
+  [
+   "Ce înseamnă ajutorul reciproc?",
+   "ne ajutăm unii pe alții",
+   [
+    "doar profesorul ne ajută, noi nu ajutăm pe nimeni",
+    "ne încurcăm",
+    "ne certăm"
+   ]
+  ],
+  [
+   "Cum ținem colegul pe care îl ajutăm?",
+   "ferm, dar blând",
+   [
+    "cât mai tare, până îl doare",
+    "deloc",
+    "cu o singură mână, privind în altă parte"
+   ]
+  ],
+  [
+   "La abdomene, colegul ne poate ține...",
+   "picioarele",
+   [
+    "mingea în brațe, deasupra capului",
+    "tricoul",
+    "ochii"
+   ]
+  ],
+  [
+   "Ce facem când colegul greșește un exercițiu?",
+   "îl încurajăm",
+   [
+    "râdem de el în fața tuturor",
+    "plecăm",
+    "îl împingem"
+   ]
+  ],
+  [
+   "Ce facem dacă ne doare ceva la sport?",
+   "ne oprim și anunțăm profesorul",
+   [
+    "continuăm mai tare, ca să treacă singur",
+    "ascundem durerea",
+    "plângem în tăcere"
+   ]
+  ],
+  [
+   "Ascundem durerea ca să nu ieșim din joc.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "Ce ne ajută să nu ne lovim?",
+   "încălzirea și atenția",
+   [
+    "grabă și împingeri sub coș, ca să ajungem primii",
+    "bijuteriile",
+    "papucii"
+   ]
+  ],
+  [
+   "Ce înseamnă protecția individuală?",
+   "ce fac eu ca să nu mă lovesc",
+   [
+    "ce face doar arbitrul pentru toți jucătorii",
+    "un premiu",
+    "un fel de minge"
+   ]
+  ],
+  [
+   "Ce ne pregătește inima pentru efort?",
+   "încălzirea",
+   [
+    "un sprint făcut direct, fără nicio pregătire",
+    "somnul",
+    "o gustare"
+   ]
+  ],
+  [
+   "Ce rotim când ajungem la picioare, la încălzire?",
+   "genunchii și gleznele",
+   [
+    "urechile și nasul, de câteva ori",
+    "mingea",
+    "coșul"
+   ]
+  ],
+  [
+   "Ce facem la încălzirea cu mingea?",
+   "pase ușoare și dribling pe loc",
+   [
+    "aruncări cât mai tari spre colegi, fără să ne uităm",
+    "nimic",
+    "dormim"
+   ]
+  ],
+  [
+   "Unde ne uităm când aterizăm?",
+   "în față, ca să vedem unde suntem",
+   [
+    "în sus, la tavan, cât mai mult",
+    "la pantofi",
+    "cu ochii închiși"
+   ]
+  ],
+  [
+   "Ce putem păți dacă nu ne legăm șireturile?",
+   "ne putem împiedica",
+   [
+    "sărim mai sus și alergăm mai repede",
+    "nimic",
+    "prindem mingea"
+   ]
+  ],
+  [
+   "Când ajutăm un coleg, vorbim cu el.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ce îi spunem colegului pe care îl ajutăm?",
+   "„Ești gata?”",
+   [
+    "„Hai mai repede, că râd toți de tine!”",
+    "nimic",
+    "„Pleacă!”"
+   ]
+  ],
+  [
+   "Încălzirea durează doar o secundă.",
+   "fals",
+   [
+    "adevărat"
+   ]
+  ],
+  [
+   "De ce nu începem direct cu sărituri la coș?",
+   "mușchii sunt încă reci",
+   [
+    "pentru că săriturile sunt interzise la minibaschet",
+    "ne e foame",
+    "e prea devreme"
+   ]
+  ],
+  [
+   "Ce facem dacă un coleg cade?",
+   "ne oprim și chemăm profesorul",
+   [
+    "continuăm jocul și ne prefacem că nu am văzut",
+    "râdem",
+    "îl călcăm"
+   ]
+  ],
+  [
+   "Cine ne arată exercițiile de încălzire?",
+   "profesorul",
+   [
+    "spectatorii din tribună, pe rând",
+    "cel mai mic copil",
+    "nimeni"
+   ]
+  ],
+  [
+   "Strângem bărbia la piept când ne rostogolim.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Ce ne protejează capul când cădem?",
+   "bărbia strânsă la piept",
+   [
+    "capul ținut pe spate, cât mai departe",
+    "mâinile la spate",
+    "ochii închiși"
+   ]
+  ],
+  [
+   "Ce poate face o bijuterie la sport?",
+   "ne poate zgâria pe noi sau pe un coleg",
+   [
+    "ne face să sărim mai sus și să alergăm repede",
+    "ne încălzește",
+    "ne ajută"
+   ]
+  ],
+  [
+   "Ce bem după antrenament?",
+   "apă, câte puțin",
+   [
+    "multă băutură acidulată, dintr-o dată",
+    "nimic",
+    "suc de la frigider, mult"
+   ]
+  ],
+  [
+   "De ce lăsăm loc colegului care aterizează?",
+   "ca să nu ne lovim",
+   [
+    "ca să putem fura mingea din spate",
+    "ca să plece",
+    "ca să-l speriem"
+   ]
+  ],
+  [
+   "Încălzirea face articulațiile să se miște mai...",
+   "ușor",
+   [
+    "greu, ca o ușă ruginită",
+    "deloc",
+    "dureros"
+   ]
+  ],
+  [
+   "Ce ne ajută să respirăm adânc?",
+   "să stăm drepți, cu umerii relaxați",
+   [
+    "să ne aplecăm și să ne strângem tare burta",
+    "să strigăm",
+    "să alergăm"
+   ]
+  ],
+  [
+   "Cine e responsabil de siguranța noastră la sport?",
+   "noi toți, împreună cu profesorul",
+   [
+    "doar arbitrul meciului, nimeni altcineva",
+    "nimeni",
+    "doar părinții"
+   ]
+  ],
+  [
+   "Ce facem când terenul e ud sau alunecos?",
+   "anunțăm profesorul",
+   [
+    "alergăm mai repede, ca să ne uscăm",
+    "sărim",
+    "ne culcăm"
+   ]
+  ]
+ ],
+ "normal": [
+  [
+   "Ce se întâmplă cu inima în timpul încălzirii?",
+   "bate mai repede, pregătită de efort",
+   [
+    "se oprește din cauza oboselii de la început",
+    "bate mai rar decât la somn",
+    "nu se schimbă deloc"
+   ]
+  ],
+  [
+   "De ce rotim articulațiile la încălzire?",
+   "ca să se miște ușor, fără dureri",
+   [
+    "ca să obosească înainte de joc și să ne odihnim",
+    "ca să scârțâie",
+    "ca să le răcim"
+   ]
+  ],
+  [
+   "De ce începem încălzirea cu alergare ușoară?",
+   "încălzește tot corpul și pregătește inima",
+   [
+    "pentru că e cea mai grea parte a orei de sport",
+    "ne obosește",
+    "nu are rost"
+   ]
+  ],
+  [
+   "Ce greșeală facem la încălzire?",
+   "începem direct cu sărituri și sprinturi",
+   [
+    "rotim articulațiile de sus în jos",
+    "alergăm ușor la început",
+    "lucrăm cu mingea la final"
+   ]
+  ],
+  [
+   "Cum arată o încălzire bine făcută?",
+   "treptat, de la ușor la greu",
+   [
+    "toată deodată, cât de repede putem",
+    "doar cu mingea",
+    "doar stând pe loc"
+   ]
+  ],
+  [
+   "Ce parte a încălzirii seamănă cel mai mult cu jocul?",
+   "exercițiile cu mingea",
+   [
+    "rotirile de gât, făcute pe loc",
+    "stat pe bancă",
+    "ascultatul explicației"
+   ]
+  ],
+  [
+   "De ce aterizăm întâi pe vârfuri, apoi pe toată talpa?",
+   "șocul se împarte și scade",
+   [
+    "ca să sărim încă o dată, imediat",
+    "ca să facem zgomot",
+    "ca să alunecăm"
+   ]
+  ],
+  [
+   "Ce se poate întâmpla dacă aterizăm cu genunchii întinși?",
+   "ne poate durea genunchiul sau spatele",
+   [
+    "sărim mai sus la următoarea minge",
+    "nu se întâmplă niciodată nimic",
+    "prindem mingea mai bine"
+   ]
+  ],
+  [
+   "Ce înseamnă căderea controlată?",
+   "coborâm aproape de podea și ne rostogolim",
+   [
+    "ne lăsăm să cădem cât mai tare, ca să ne oprim",
+    "cădem pe mâna întinsă",
+    "nu cădem niciodată"
+   ]
+  ],
+  [
+   "De ce nu punem mâna întinsă și țeapănă când cădem?",
+   "mâna primește tot șocul și ne poate durea",
+   [
+    "pentru că așa ne murdărim palma de praf",
+    "nu contează",
+    "ca să nu atingem podeaua"
+   ]
+  ],
+  [
+   "Ce facem cu bărbia când ne rostogolim?",
+   "o strângem la piept",
+   [
+    "o ridicăm sus, privind tavanul cât mai mult",
+    "o sprijinim pe podea",
+    "nimic"
+   ]
+  ],
+  [
+   "Un coleg sare la recuperare. Ce facem noi?",
+   "ne poziționăm alături, nu sub el",
+   [
+    "ne băgăm sub el ca să prindem mingea primii",
+    "îl împingem",
+    "îl tragem de tricou"
+   ]
+  ],
+  [
+   "De ce nu ne îmbulzim sub coș?",
+   "ne putem ciocni și lovi",
+   [
+    "pentru că acolo nu e voie să stea nimeni, niciodată",
+    "e urât",
+    "coșul cade"
+   ]
+  ],
+  [
+   "Cum se numește respirația care ne ajută să ne liniștim după efort?",
+   "respirație de refacere",
+   [
+    "respirație de pornire a sprintului",
+    "respirație de concurs",
+    "respirație de somn"
+   ]
+  ],
+  [
+   "Cum arată respirația de refacere?",
+   "inspirăm adânc pe nas și expirăm lung pe gură",
+   [
+    "ne ținem respirația cât putem de mult",
+    "respirăm scurt și repede",
+    "respirăm doar pe gură, sacadat"
+   ]
+  ],
+  [
+   "De ce mergem ușor după un efort mare, nu ne prăbușim pe jos?",
+   "corpul se liniștește treptat",
+   [
+    "ca să ne vadă profesorul că suntem tot activi",
+    "ca să pierdem timp",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce simțim când ne-am refăcut după efort?",
+   "respirăm liniștit, putem vorbi",
+   [
+    "gâfâim mai tare decât la început",
+    "amețim",
+    "ne doare tot"
+   ]
+  ],
+  [
+   "Când e potrivită respirația de refacere?",
+   "după un sprint sau un exercițiu greu",
+   [
+    "doar înainte de începutul încălzirii",
+    "niciodată",
+    "în timp ce aruncăm"
+   ]
+  ],
+  [
+   "Cum ajutăm un coleg la abdomene?",
+   "îi ținem ferm gleznele",
+   [
+    "îi apăsăm cu putere pe burtă, ca să lucreze",
+    "îi tragem mâinile",
+    "îi ținem capul"
+   ]
+  ],
+  [
+   "Cum ajutăm un coleg care merge pe bancă de gimnastică?",
+   "stăm aproape, gata să-l sprijinim",
+   [
+    "îl tragem de mână ca să meargă mai repede",
+    "ne urcăm lângă el",
+    "îl strigăm"
+   ]
+  ],
+  [
+   "De ce vorbim cu colegul pe care îl ajutăm?",
+   "ca să știm când e gata și dacă e bine",
+   [
+    "ca să-l facem să râdă și să cadă",
+    "ca să-l grăbim",
+    "nu vorbim deloc"
+   ]
+  ],
+  [
+   "Ce înseamnă „sprijin” la un exercițiu?",
+   "colegul ne ajută să facem mișcarea în siguranță",
+   [
+    "colegul ne împinge",
+    "colegul face exercițiul în locul nostru, ca să nu obosim",
+    "colegul ne încurcă"
+   ]
+  ],
+  [
+   "Ce facem dacă un coleg ne spune „stop” când îl ajutăm?",
+   "ne oprim imediat",
+   [
+    "continuăm, ca să termine exercițiul oricum",
+    "râdem",
+    "îl lăsăm să cadă"
+   ]
+  ],
+  [
+   "Care e rolul încălzirii pentru ochi și atenție?",
+   "ne pregătim să fim atenți la minge și colegi",
+   [
+    "ne obosim ochii înainte de meciul important",
+    "ne adormim",
+    "nu are niciun rol"
+   ]
+  ],
+  [
+   "De ce scoatem cerceii și brățările înainte de joc?",
+   "se pot agăța și ne pot zgâria",
+   [
+    "pentru că îi poate pierde arbitrul",
+    "ca să nu-i vadă colegii",
+    "nu contează"
+   ]
+  ],
+  [
+   "De ce ne tăiem unghiile scurt?",
+   "ca să nu zgâriem colegii și să nu ne rupem unghiile",
+   [
+    "ca să alergăm mai repede pe teren",
+    "ca să fim mai frumoși",
+    "ca să putem prinde mingea mai ușor, cu vârful unghiilor"
+   ]
+  ],
+  [
+   "Ce încălțăminte protejează mai bine gleznele?",
+   "pantofi sport, potriviți și legați",
+   [
+    "doar șosete",
+    "papuci de plajă",
+    "pantofi cu toc, eleganți, pe care îi purtăm la serbare"
+   ]
+  ],
+  [
+   "Ce face profesorul dacă un copil s-a lovit?",
+   "oprește activitatea și îl ajută",
+   [
+    "continuă jocul fără să se uite",
+    "râde",
+    "îl pune să alerge"
+   ]
+  ],
+  [
+   "Un coleg se plânge că îl doare glezna. Ce faci?",
+   "anunț profesorul imediat",
+   [
+    "îi spun să alerge mai tare, ca să-i treacă",
+    "îl ignor",
+    "îi iau mingea"
+   ]
+  ],
+  [
+   "Ce facem când mingea unei alte grupe ajunge pe terenul nostru?",
+   "ne oprim, o dăm înapoi cu grijă",
+   [
+    "o aruncăm cât mai tare spre cealaltă parte",
+    "o călcăm",
+    "ne jucăm cu ea"
+   ]
+  ],
+  [
+   "De ce ne încălzim și în zilele calde?",
+   "mușchii au tot nevoie de pregătire",
+   [
+    "pentru că e obligatoriu doar la concurs",
+    "nu ne încălzim vara",
+    "ca să transpirăm"
+   ]
+  ],
+  [
+   "Ce poate păți un mușchi rece, la un efort brusc?",
+   "se poate întinde dureros",
+   [
+    "se încălzește singur, fără nicio problemă",
+    "crește",
+    "nu pățește nimic"
+   ]
+  ],
+  [
+   "Ce facem înainte să sărim la coș, ca să ne protejăm?",
+   "ne uităm să fie loc liber",
+   [
+    "închidem ochii și sărim cât mai sus",
+    "împingem colegii",
+    "strigăm tare"
+   ]
+  ],
+  [
+   "Cum ne poziționăm picioarele la aterizare?",
+   "puțin depărtate, pentru echilibru",
+   [
+    "lipite, cu genunchii întinși și țepeni",
+    "încrucișate",
+    "unul sus"
+   ]
+  ],
+  [
+   "De ce e important să păstrăm distanța la exerciții?",
+   "ca să nu ne lovim cu brațele sau cu mingea",
+   [
+    "ca să nu vorbim",
+    "ca să ne ascundem de profesor și să nu facem exercițiul",
+    "ca să obosim mai puțin"
+   ]
+  ],
+  [
+   "Ce ne ajută să ne refacem mai repede între exerciții?",
+   "respirația adâncă și apa băută câte puțin",
+   [
+    "o prăjitură mare, mâncată în grabă",
+    "un sprint",
+    "ținerea respirației"
+   ]
+  ],
+  [
+   "Când bem apă la antrenament?",
+   "în pauze, câte puțin",
+   [
+    "în timpul unei aruncări la coș, din fugă",
+    "niciodată",
+    "doar la final, foarte multă"
+   ]
+  ],
+  [
+   "De ce nu bem multă apă dintr-o dată?",
+   "ne poate fi greu la stomac când alergăm",
+   [
+    "ca să nu se termine apa din sticle",
+    "apa face rău",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce înseamnă să fim atenți la colegi în timpul jocului?",
+   "să vedem unde sunt, ca să nu ne ciocnim",
+   [
+    "să-i împingem",
+    "să-i privim doar când au mingea și să-i uităm în rest",
+    "să nu ne pese"
+   ]
+  ],
+  [
+   "Ce putem face pentru un coleg obosit?",
+   "îl încurajăm și îl lăsăm să-și tragă sufletul",
+   [
+    "îl grăbim să alerge încă o tură",
+    "râdem de el",
+    "îl grăbim să mai alerge o tură, ca să nu rămână în urmă"
+   ]
+  ],
+  [
+   "Cine poate spune că un exercițiu e prea greu acum?",
+   "copilul care îl face",
+   [
+    "doar spectatorul din tribună",
+    "nimeni",
+    "doar arbitrul"
+   ]
+  ],
+  [
+   "Încălzirea pentru minibaschet include și mișcări cu...",
+   "mingea",
+   [
+    "bicicleta de acasă",
+    "coarda de sărit, obligatoriu",
+    "patinele"
+   ]
+  ],
+  [
+   "Ce rotim primul la încălzire, de sus în jos?",
+   "gâtul",
+   [
+    "gleznele",
+    "genunchii",
+    "degetele de la picioare"
+   ]
+  ],
+  [
+   "Ce rotim ultimul, de sus în jos?",
+   "gleznele",
+   [
+    "gâtul",
+    "umerii",
+    "coatele"
+   ]
+  ],
+  [
+   "Ce facem cu ochelarii, dacă îi purtăm la sport?",
+   "întrebăm profesorul; poate folosim ochelari de sport",
+   [
+    "îi dăm unui coleg",
+    "jucăm fără să vedem",
+    "îi aruncăm pe bancă, oricum, și jucăm fără ei toată ora"
+   ]
+  ],
+  [
+   "Ce poate face un coleg care ne ține picioarele la abdomene?",
+   "ne ajută să facem mișcarea corect",
+   [
+    "ne face să obosim mai repede",
+    "ne împiedică să respirăm",
+    "nimic"
+   ]
+  ],
+  [
+   "Ce înseamnă să atenuăm șocul cu „talpa întreagă”?",
+   "după vârfuri coborâm pe toată talpa",
+   [
+    "aterizăm doar pe călcâie, cu putere",
+    "stăm pe vârfuri",
+    "sărim pe o mână"
+   ]
+  ],
+  [
+   "Unde e bine să stăm când un coleg aruncă la coș din dribling?",
+   "lateral, lăsându-i drumul liber",
+   [
+    "în fața lui, ca să-l blocăm din drum",
+    "sub coș, fix în drum",
+    "pe linia lui de alergare"
+   ]
+  ],
+  [
+   "Când încălzirea e făcută bine, ne simțim...",
+   "pregătiți, calzi, atenți",
+   [
+    "obosiți și fără putere",
+    "înghețați",
+    "amețiți"
+   ]
+  ],
+  [
+   "Ce facem dacă vedem un obiect pe teren?",
+   "îl spunem profesorului ca să fie luat",
+   [
+    "jucăm în jurul lui, fără să spunem",
+    "sărim peste el",
+    "îl lovim"
+   ]
+  ],
+  [
+   "De ce e important să nu împingem pe cineva care sare?",
+   "în aer nu își poate păstra echilibrul și poate cădea",
+   [
+    "pentru că e voie doar la final",
+    "pentru că e voie să împingem doar la finalul meciului, nu acum",
+    "nu contează"
+   ]
+  ]
+ ],
+ "greu": [
+  [
+   "Un copil începe ora direct cu sărituri la coș. Ce îi poate păți?",
+   "mușchii reci se pot întinde dureros",
+   [
+    "va arunca mai bine decât toți ceilalți",
+    "nu pățește niciodată nimic",
+    "va câștiga sigur meciul"
+   ]
+  ],
+  [
+   "De ce încălzirea se face treptat, nu toată deodată?",
+   "corpul se adaptează încet la efort",
+   [
+    "ca să ne plictisim până la meci",
+    "ca să terminăm mai repede",
+    "nu contează ordinea"
+   ]
+  ],
+  [
+   "Care este ordinea potrivită a unei încălziri?",
+   "alergare ușoară, rotiri, exerciții cu mingea",
+   [
+    "exerciții cu mingea, sprint, apoi rotiri",
+    "sprint, sărituri, alergare ușoară",
+    "doar stat pe loc"
+   ]
+  ],
+  [
+   "Ce legătură are încălzirea cu atenția?",
+   "ne pregătește și mintea pentru joc",
+   [
+    "ne face mai neatenți și mai somnoroși",
+    "nicio legătură",
+    "ne obosește ochii"
+   ]
+  ],
+  [
+   "Cum transmite podeaua șocul dacă aterizăm cu picioarele întinse?",
+   "urcă direct în genunchi și spate",
+   [
+    "se pierde singur în pantofi, fără efect",
+    "rămâne în minge",
+    "nu există șoc"
+   ]
+  ],
+  [
+   "De ce rostogolirea pe o parte e mai sigură decât căderea pe mână?",
+   "șocul se împarte pe o suprafață mai mare",
+   [
+    "pentru că ne murdărim mai puțin tricoul",
+    "e mai frumos",
+    "nu e mai sigură"
+   ]
+  ],
+  [
+   "Ce greșeli de siguranță vezi: un copil cu ceas la mână și cu șireturile desfăcute?",
+   "ceasul poate zgâria, șireturile ne împiedică",
+   [
+    "nicio greșeală, totul e în regulă pentru joc",
+    "doar ceasul e o problemă, șireturile nu",
+    "doar șireturile contează"
+   ]
+  ],
+  [
+   "Un coleg cade și spune că îl doare mâna. Ce faci întâi?",
+   "anunț imediat profesorul",
+   [
+    "îl trag de mână să se ridice repede",
+    "îi spun să continue",
+    "plec"
+   ]
+  ],
+  [
+   "Ce rol are bărbia strânsă la piept în cădere?",
+   "ferește capul de lovirea podelei",
+   [
+    "ne ajută să vedem tavanul în timp ce cădem",
+    "ne face să cădem mai repede",
+    "nu are rol"
+   ]
+  ],
+  [
+   "De ce ajutorul reciproc cere și comunicare?",
+   "colegul ne spune când e gata, când e greu sau când doare",
+   [
+    "nu cere comunicare",
+    "ca să-l putem certa când greșește un exercițiu în fața tuturor",
+    "ca să facem gălăgie"
+   ]
+  ],
+  [
+   "Ce înseamnă că ajutorul trebuie să fie „ferm, dar blând”?",
+   "țin sigur, fără să strâng până doare",
+   [
+    "strâng cât de tare pot, ca să nu scape",
+    "țin cu un deget",
+    "nu țin deloc"
+   ]
+  ],
+  [
+   "De ce un copil care ajută la un exercițiu trebuie să fie atent tot timpul?",
+   "poate interveni repede dacă partenerul se dezechilibrează",
+   [
+    "ca să-l vadă profesorul",
+    "ca să poată vorbi cu alții în acest timp, fără să se uite la el",
+    "nu trebuie să fie atent"
+   ]
+  ],
+  [
+   "Care e diferența între respirația de refacere și cea din timpul sprintului?",
+   "la refacere e lentă și adâncă",
+   [
+    "sunt la fel, nu e nicio diferență",
+    "la refacere ne ținem respirația",
+    "la refacere e scurtă și repede"
+   ]
+  ],
+  [
+   "Un copil gâfâie după un sprint și se întinde pe podea. Ce e mai bine?",
+   "să meargă ușor și să respire adânc",
+   [
+    "să rămână întins, nemișcat, cât mai mult",
+    "să mai alerge o tură",
+    "să-și țină respirația"
+   ]
+  ],
+  [
+   "De ce expirăm lung după efort?",
+   "corpul scapă de aerul folosit și se liniștește",
+   [
+    "ca să facem zgomot și să ne audă colegii",
+    "ca să obosim",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce semn arată că ne-am refăcut după efort?",
+   "putem vorbi liniștit și respirăm ușor",
+   [
+    "transpirăm mai tare decât în timpul efortului",
+    "ne doare capul",
+    "gâfâim"
+   ]
+  ],
+  [
+   "Ce face un sportiv bun după un meci?",
+   "se întinde ușor și se reface cu respirația",
+   [
+    "pleacă imediat acasă, fără nicio mișcare",
+    "aleargă un maraton",
+    "mănâncă dulciuri multe"
+   ]
+  ],
+  [
+   "De ce e bine să ne încălzim și cu mingea, nu doar cu rotiri?",
+   "mâinile și ochii se pregătesc pentru pase și dribling",
+   [
+    "nu e bine",
+    "ca să obosim mâinile înainte de meci și să aruncăm mai slab",
+    "ca să pierdem mingea"
+   ]
+  ],
+  [
+   "Ce rol are echipamentul potrivit în protecția individuală?",
+   "ne ferește de alunecări, zgârieturi și loviri",
+   [
+    "ne face să arătăm ca jucătorii mari, atât",
+    "nu are niciun rol",
+    "ne face mai lenți"
+   ]
+  ],
+  [
+   "Un coleg aterizează sub coș și noi venim din fugă. Ce facem?",
+   "încetinim și îl ocolim",
+   [
+    "grăbim pasul ca să ajungem primii la minge",
+    "sărim peste el",
+    "îl împingem"
+   ]
+  ],
+  [
+   "De ce păstrăm o distanță între grupe când facem exerciții în aceeași sală?",
+   "mingile și colegii nu se lovesc între ei",
+   [
+    "ca să nu ne audă celelalte grupe vorbind",
+    "nu contează",
+    "ca să fie mai greu"
+   ]
+  ],
+  [
+   "Care e cel mai bun răspuns la „Nu mă simt bine, mă doare burta”?",
+   "ne oprim și anunțăm profesorul",
+   [
+    "jucăm mai departe, ca să ne treacă singur",
+    "mâncăm repede ceva dulce",
+    "sărim de câteva ori"
+   ]
+  ],
+  [
+   "Cum arată o „aterizare elastică”?",
+   "corpul coboară ușor, genunchii se îndoaie",
+   [
+    "aterizăm pe spate",
+    "corpul rămâne drept și țeapăn, cu genunchii întinși la maximum",
+    "aterizăm pe un genunchi"
+   ]
+  ],
+  [
+   "Ce greșeală face un copil care, când ajută la abdomene, se uită la alt joc?",
+   "nu vede dacă partenerul are nevoie de el",
+   [
+    "e mai atent",
+    "îl ajută mai bine",
+    "nicio greșeală, e destul să țină picioarele, nu să se uite"
+   ]
+  ],
+  [
+   "De ce nu ne aruncăm pe jos după minge ca la televizor?",
+   "ne putem lovi genunchii și coatele de podea",
+   [
+    "pentru că e interzis să atingem podeaua",
+    "nu e frumos",
+    "arbitrul fluieră pași"
+   ]
+  ],
+  [
+   "Cum ne ajutăm colegul la aterizare când exersăm o săritură nouă?",
+   "stăm aproape și îl putem sprijini de braț",
+   [
+    "îl tragem în jos ca să aterizeze mai repede",
+    "stăm sub el",
+    "ne îndepărtăm"
+   ]
+  ],
+  [
+   "De ce ascultăm instrucțiunile înainte de un exercițiu nou?",
+   "ca să știm cum îl facem în siguranță",
+   [
+    "ca să putem pleca mai repede de la oră",
+    "nu ascultăm",
+    "ca să râdem"
+   ]
+  ],
+  [
+   "Ce facem dacă un coleg nu vrea ajutorul nostru la un exercițiu?",
+   "îl respectăm și anunțăm profesorul dacă e nesigur",
+   [
+    "îl forțăm să-l accepte, chiar dacă se supără",
+    "îl lăsăm să cadă",
+    "râdem de el"
+   ]
+  ],
+  [
+   "Ce înseamnă „revenirea” la sfârșitul orei?",
+   "ne liniștim treptat corpul și respirația",
+   [
+    "facem ultimul sprint, cel mai rapid din oră",
+    "plecăm în grabă",
+    "jucăm alt meci"
+   ]
+  ],
+  [
+   "Ce mișcare e potrivită la revenire?",
+   "mers ușor și întinderi blânde",
+   [
+    "sărituri cât de sus putem, de multe ori",
+    "sprinturi",
+    "aruncări tari"
+   ]
+  ],
+  [
+   "Ce efect are respirația adâncă asupra inimii după efort?",
+   "o ajută să bată tot mai liniștit",
+   [
+    "o face să bată tot mai repede",
+    "o oprește",
+    "niciun efect"
+   ]
+  ],
+  [
+   "De ce e important să anunțăm o durere chiar dacă e mică?",
+   "o durere mică poate deveni mai mare dacă continuăm",
+   [
+    "ca să nu mai facem niciodată sport la școală",
+    "nu e important",
+    "ca să primim note"
+   ]
+  ],
+  [
+   "Ce poate face un coleg pe bancă când vede un copil căzut?",
+   "anunță profesorul",
+   [
+    "strigă la el să se ridice repede",
+    "râde",
+    "aruncă mingea spre el"
+   ]
+  ],
+  [
+   "De ce unele exerciții se fac în perechi?",
+   "colegul ne ajută și ne asigură",
+   [
+    "ca să facem mai puțin efort, doar unul lucrează",
+    "ca să vorbim",
+    "ca să ne certăm"
+   ]
+  ],
+  [
+   "Cum ar trebui să se simtă colegul pe care îl ajutăm?",
+   "în siguranță și încurajat",
+   [
+    "speriat că îl scăpăm în orice clipă",
+    "ridiculizat",
+    "grăbit"
+   ]
+  ],
+  [
+   "Ce înseamnă „îngrijirea” după antrenament?",
+   "ne spălăm, ne schimbăm, bem apă",
+   [
+    "rămânem în hainele transpirate toată ziua",
+    "mâncăm repede",
+    "dormim imediat"
+   ]
+  ],
+  [
+   "De ce ne schimbăm tricoul transpirat după oră?",
+   "ca să nu răcim și să fim curați",
+   [
+    "ca să fie mai greu de spălat la final",
+    "nu e nevoie",
+    "ca să ne vadă"
+   ]
+  ],
+  [
+   "Ce greșeală e să faci încălzirea în grabă, ca să ajungi mai repede la joc?",
+   "corpul nu e pregătit și ne putem lovi",
+   [
+    "nicio greșeală, jocul e mai important",
+    "e bine, câștigăm timp",
+    "jucăm mai bine"
+   ]
+  ],
+  [
+   "Cum ne încălzim gleznele?",
+   "rotiri ușoare, sprijiniți pe vârful piciorului",
+   [
+    "nu le încălzim",
+    "sărituri foarte mari, de pe bancă, cât mai multe la rând",
+    "le lovim de podea"
+   ]
+  ],
+  [
+   "Ce facem dacă podeaua e udă lângă coș?",
+   "ne oprim și cerem să fie ștearsă",
+   [
+    "sărim peste locul ud cu toată viteza",
+    "alergăm prin apă",
+    "ne prefacem că nu e"
+   ]
+  ],
+  [
+   "Care dintre acestea NU face parte din protecția individuală?",
+   "să ne lăudăm că nu ne lovim niciodată",
+   [
+    "încălzirea bine făcută",
+    "aterizarea cu genunchii îndoiți",
+    "pantofii legați"
+   ]
+  ],
+  [
+   "De ce colegul care ajută stă cu picioarele depărtate și genunchii ușor îndoiți?",
+   "ca să fie stabil și să poată sprijini",
+   [
+    "ca să arate mai înalt decât colegul",
+    "ca să obosească",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce facem după o lovire ușoară, chiar dacă nu mai doare?",
+   "spunem totuși profesorului",
+   [
+    "nu spunem nimănui, ca să nu ne scoată",
+    "ne ascundem",
+    "sărim mai mult"
+   ]
+  ],
+  [
+   "Ce înseamnă să ne cunoaștem limitele?",
+   "știm când suntem obosiți și ne oprim la timp",
+   [
+    "facem mereu mai mult decât poate corpul",
+    "nu ne oprim niciodată",
+    "ne comparăm cu cei mari"
+   ]
+  ],
+  [
+   "De ce lucrăm cu mingi potrivite vârstei (nr. 5)?",
+   "sunt mai ușoare și mai ușor de controlat",
+   [
+    "sunt mai frumoase decât mingile mari",
+    "nu contează mingea",
+    "sunt mai grele"
+   ]
+  ],
+  [
+   "Ce face un căpitan de echipă pentru siguranța colegilor?",
+   "le amintește să se încălzească și să fie atenți",
+   [
+    "nimic",
+    "îi ceartă",
+    "îi grăbește să intre în joc fără încălzire, ca să câștige timp"
+   ]
+  ],
+  [
+   "De ce nu jucăm cu gumă de mestecat în gură?",
+   "ne putem îneca în timpul efortului",
+   [
+    "ne încurcă doar la vorbit cu arbitrul",
+    "e voie",
+    "ne face mai rapizi"
+   ]
+  ],
+  [
+   "Ce înseamnă ajutor „reciproc”?",
+   "eu te ajut pe tine, tu mă ajuți pe mine",
+   [
+    "nimeni nu ajută",
+    "numai eu ajut, ceilalți niciodată, chiar dacă au nevoie",
+    "doar profesorul ajută"
+   ]
+  ],
+  [
+   "Un coleg obosit vrea totuși să continue sprinturile. Ce sfat îi dai?",
+   "să facă o pauză și să respire adânc",
+   [
+    "să alerge și mai repede, să nu rămână în urmă",
+    "să-și țină respirația",
+    "să nu bea apă"
+   ]
+  ],
+  [
+   "De ce ne încălzim și mâinile, la minibaschet?",
+   "prindem, pasăm și driblăm cu ele tot timpul",
+   [
+    "pentru că alergăm pe mâini",
+    "pentru că alergăm uneori pe mâini, ca la gimnastică",
+    "ca să aplaudăm"
+   ]
+  ],
+  [
+   "Ce greșeală face cine se agață de coș după aruncare?",
+   "coșul se poate mișca și poate cădea, ne putem lovi",
+   [
+    "arată bine",
+    "nicio greșeală, așa face toată lumea după fiecare coș reușit",
+    "e regula jocului"
+   ]
+  ]
+ ]
+}

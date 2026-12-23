@@ -1,0 +1,1425 @@
+{
+ "id": "0-ora-de-fotbal-echipa-mea",
+ "titlu": "Echipa mea: locul meu în formație, comunicarea cu colegii și responsabilitățile în grupă",
+ "clasa": 0,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Cum stăm în linie?",
+   "unul lângă altul",
+   [
+    "unul peste altul",
+    "fiecare unde vrea"
+   ],
+   "În linie stăm unul lângă altul."
+  ],
+  [
+   "Cum stăm în coloană?",
+   "unul după altul",
+   [
+    "unul lângă altul, lat",
+    "toți grămadă"
+   ],
+   "În coloană stăm unul în spatele celuilalt."
+  ],
+  [
+   "Ce formăm ca să ne vedem toți?",
+   "un cerc",
+   [
+    "o coloană lungă",
+    "o grămadă"
+   ],
+   "În cerc ne vedem unii pe alții.",
+   "⭕"
+  ],
+  [
+   "În linie, spre cine privim?",
+   "spre profesor",
+   [
+    "spre perete, în spate",
+    "spre tavan, în sus"
+   ],
+   "Cu fața la profesor."
+  ],
+  [
+   "Când stăm în coloană?",
+   "la ștafete",
+   [
+    "când dormim",
+    "când mâncăm"
+   ],
+   "Așteptăm în coloană la ștafete."
+  ],
+  [
+   "Fiecare copil are locul lui în formație?",
+   "da",
+   [
+    "nu"
+   ],
+   "Fiecare are locul lui."
+  ],
+  [
+   "Ce facem cu locul nostru?",
+   "îl ținem minte",
+   [
+    "îl uităm mereu",
+    "îl schimbăm cu forța"
+   ],
+   "Ne întoarcem tot acolo."
+  ],
+  [
+   "Cine apără poarta?",
+   "portarul",
+   [
+    "atacantul",
+    "publicul"
+   ],
+   "Portarul apără poarta.",
+   "🧤"
+  ],
+  [
+   "Cine încearcă să marcheze?",
+   "atacanții",
+   [
+    "doar portarul",
+    "profesorul"
+   ],
+   "Atacanții caută golul.",
+   "⚽"
+  ],
+  [
+   "Cine ajută la poarta noastră?",
+   "apărătorii",
+   [
+    "spectatorii",
+    "adversarii"
+   ],
+   "Apărătorii ajută la apărare.",
+   "🛡️"
+  ],
+  [
+   "Alergăm toți grămadă după minge?",
+   "nu",
+   [
+    "da"
+   ],
+   "Fiecare își ține locul."
+  ],
+  [
+   "Cine schimbă rolurile la oră?",
+   "profesorul",
+   [
+    "mingea",
+    "portarul advers"
+   ],
+   "Profesorul ne schimbă rolurile."
+  ],
+  [
+   "Fiecare rol e important?",
+   "da",
+   [
+    "nu"
+   ],
+   "Toate rolurile contează."
+  ],
+  [
+   "Ce strigăm când vrem mingea?",
+   "„Pasă!”",
+   [
+    "„Pleacă!”",
+    "„Nu vreau!”"
+   ],
+   "„Pasă!”"
+  ],
+  [
+   "Ce strigăm când suntem liberi?",
+   "„Liber!”",
+   [
+    "„Stop!”",
+    "„Gata!”"
+   ],
+   "„Liber!” înseamnă că nimeni nu ne păzește."
+  ],
+  [
+   "Ce strigăm ca să ne vadă colegul?",
+   "numele lui",
+   [
+    "o glumă cu poanta",
+    "nimic, tăcem"
+   ],
+   "Îl strigăm pe nume."
+  ],
+  [
+   "Ce ridicăm ca să cerem mingea?",
+   "mâna",
+   [
+    "piciorul",
+    "jalonul"
+   ],
+   "Ridicăm mâna.",
+   "✋"
+  ],
+  [
+   "Cum vorbim fără cuvinte?",
+   "prin semne",
+   [
+    "strigând tare",
+    "cântând"
+   ],
+   "Mâna sus, privirea, arătatul."
+  ],
+  [
+   "Ce facem cu ochii ca să vorbim cu un coleg?",
+   "îl privim",
+   [
+    "îi închidem",
+    "ne uităm în jos"
+   ],
+   "Ne privim."
+  ],
+  [
+   "Ce arătăm cu mâna?",
+   "unde vrem mingea",
+   [
+    "ce culoare are cerul",
+    "unde e cofetăria"
+   ],
+   "Arătăm unde vrem mingea."
+  ],
+  [
+   "Ce aducem la început de oră?",
+   "mingile",
+   [
+    "jucăriile de acasă",
+    "ghiozdanele"
+   ],
+   "Aducem mingile, dacă ne roagă profesorul."
+  ],
+  [
+   "Ce strângem la final?",
+   "jaloanele",
+   [
+    "iarba",
+    "porțile"
+   ],
+   "Strângem jaloanele și mingile.",
+   "🔺"
+  ],
+  [
+   "Cine strânge mingile?",
+   "toți, împreună",
+   [
+    "doar profesorul",
+    "nimeni"
+   ],
+   "Fiecare ajută."
+  ],
+  [
+   "Ne jucăm doar cu prietenii noștri?",
+   "nu",
+   [
+    "da"
+   ],
+   "Ne jucăm cu toți colegii."
+  ],
+  [
+   "Ne jucăm bucuroși în orice echipă?",
+   "da",
+   [
+    "nu"
+   ],
+   "În orice echipă, cu orice coleg."
+  ],
+  [
+   "Ce e o echipă?",
+   "un grup care joacă împreună",
+   [
+    "un singur copil, cu mingea lui",
+    "o minge mare, rotundă, nouă"
+   ],
+   "Echipa joacă împreună."
+  ],
+  [
+   "Cine e coechipierul meu?",
+   "colegul din echipa mea",
+   [
+    "jucătorul din cealaltă echipă",
+    "profesorul"
+   ],
+   "Coechipierul joacă cu noi."
+  ],
+  [
+   "Ce face un coechipier bun?",
+   "ajută echipa",
+   [
+    "joacă singur",
+    "se ceartă"
+   ],
+   "Ajută echipa."
+  ],
+  [
+   "Ce facem când profesorul spune „În linie!”?",
+   "ne așezăm unul lângă altul",
+   [
+    "ne ascundem după poartă, toți",
+    "alergăm în cerc, fără oprire"
+   ],
+   "În linie."
+  ],
+  [
+   "Ce facem când profesorul spune „În coloană!”?",
+   "ne așezăm unul după altul",
+   [
+    "ne așezăm jos, pe iarbă, culcați",
+    "plecăm de pe teren, fără voie"
+   ],
+   "În coloană."
+  ],
+  [
+   "Ce facem când profesorul spune „În cerc!”?",
+   "facem un cerc",
+   [
+    "facem o linie",
+    "stăm grămadă"
+   ],
+   "În cerc."
+  ],
+  [
+   "Unde stă portarul?",
+   "în poartă",
+   [
+    "la mijloc, mereu",
+    "în tribună"
+   ],
+   "În poartă."
+  ],
+  [
+   "Unde stau atacanții, mai mult?",
+   "spre poarta adversă",
+   [
+    "în poarta noastră",
+    "pe bancă"
+   ],
+   "Spre poarta adversă."
+  ],
+  [
+   "Unde stau apărătorii, mai mult?",
+   "spre poarta noastră",
+   [
+    "în poarta adversă",
+    "în tribună"
+   ],
+   "Lângă poarta noastră."
+  ],
+  [
+   "Ce înseamnă „Liber!”?",
+   "nimeni nu mă păzește",
+   [
+    "sunt obosit și vreau pauză",
+    "plec acasă, gata jocul"
+   ],
+   "Pot primi mingea."
+  ],
+  [
+   "Ce facem când colegul ne strigă numele?",
+   "ne uităm la el",
+   [
+    "ne supărăm",
+    "fugim"
+   ],
+   "Ne uităm."
+  ],
+  [
+   "Ce e o formație?",
+   "felul în care stăm așezați",
+   [
+    "o minge nouă, de rezervă",
+    "un fel de poartă mică"
+   ],
+   "Linie, coloană, cerc."
+  ],
+  [
+   "Ce facem dacă nu știm unde e locul nostru?",
+   "întrebăm profesorul",
+   [
+    "ne împingem",
+    "plecăm"
+   ],
+   "Întrebăm."
+  ],
+  [
+   "Ne certăm pentru locul din formație?",
+   "nu",
+   [
+    "da"
+   ],
+   "Fiecare are locul lui."
+  ],
+  [
+   "Ce strigăm când dăm pasa?",
+   "numele colegului",
+   [
+    "„Pleacă!”",
+    "nimic, niciodată"
+   ],
+   "Numele colegului."
+  ],
+  [
+   "Ce face mâna ridicată?",
+   "cere mingea",
+   [
+    "lovește colegul",
+    "prinde mingea"
+   ],
+   "Mâna sus cere mingea."
+  ],
+  [
+   "Ce face privirea?",
+   "îi arată colegului că suntem gata",
+   [
+    "ne doare capul de soare",
+    "nimic, nu folosește la nimic"
+   ],
+   "Ne privim."
+  ],
+  [
+   "Ce rol vrem să încercăm?",
+   "toate, pe rând",
+   [
+    "doar unul, mereu",
+    "niciunul"
+   ],
+   "Toate rolurile."
+  ],
+  [
+   "Cine e mai important în echipă?",
+   "toți",
+   [
+    "doar atacantul",
+    "doar portarul"
+   ],
+   "Toți contăm."
+  ],
+  [
+   "Ce facem cu jaloanele la început?",
+   "le punem unde spune profesorul",
+   [
+    "le aruncăm departe, pe teren",
+    "le ascundem după poartă"
+   ],
+   "Le punem la locul lor."
+  ],
+  [
+   "Cine ne spune ce treabă avem?",
+   "profesorul",
+   [
+    "mingea",
+    "jalonul"
+   ],
+   "Profesorul împarte treburile."
+  ],
+  [
+   "Ce facem după ce am strâns mingile?",
+   "le ducem la locul lor",
+   [
+    "le aruncăm pe teren",
+    "le luăm acasă"
+   ],
+   "La locul lor."
+  ],
+  [
+   "Ce e mai frumos: să joci singur sau în echipă?",
+   "în echipă",
+   [
+    "singur, mereu",
+    "să nu joci"
+   ],
+   "Fotbalul e joc de echipă."
+  ],
+  [
+   "Ce spunem unui coleg nou în echipă?",
+   "„Bine ai venit!”",
+   [
+    "„Pleacă!”",
+    "nimic"
+   ],
+   "Îl primim frumos."
+  ],
+  [
+   "Cum vorbim cu colegii?",
+   "frumos",
+   [
+    "urât",
+    "strigând la ei"
+   ],
+   "Frumos."
+  ],
+  [
+   "Ce face un copil care așteaptă în coloană?",
+   "stă la rândul lui",
+   [
+    "împinge colegul din față",
+    "pleacă de la rând, supărat"
+   ],
+   "Stă la rând."
+  ],
+  [
+   "Ce face căpitanul echipei?",
+   "ajută echipa",
+   [
+    "ceartă pe toți",
+    "joacă singur"
+   ],
+   "Căpitanul ajută."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce stăm în linie la începutul orei?",
+   "ca să vedem profesorul",
+   [
+    "ca să ne ascundem de profesor",
+    "ca să ne jucăm pe ascuns"
+   ],
+   "Toți vedem și auzim."
+  ],
+  [
+   "De ce stăm în coloană la ștafete?",
+   "ca să plecăm pe rând",
+   [
+    "ca să alergăm toți deodată",
+    "ca să ne împingem"
+   ],
+   "Pe rând."
+  ],
+  [
+   "De ce facem un cerc?",
+   "ca să ne vedem toți",
+   [
+    "ca să ne întoarcem spatele",
+    "ca să fim cât mai departe"
+   ],
+   "În cerc ne vedem."
+  ],
+  [
+   "De ce ținem minte locul din formație?",
+   "ca să ne așezăm repede",
+   [
+    "ca să ne certăm pentru el",
+    "ca să-l uităm"
+   ],
+   "Ne așezăm repede."
+  ],
+  [
+   "De ce nu alergăm toți grămadă după minge?",
+   "ne încurcăm și ne lovim",
+   [
+    "ca să câștigăm mai ușor",
+    "e cea mai bună tactică"
+   ],
+   "Fiecare își ține locul."
+  ],
+  [
+   "De ce schimbă profesorul rolurile?",
+   "ca să le încercăm pe toate",
+   [
+    "ca să ne plictisim pe bancă",
+    "ca să ne supere pe toți"
+   ],
+   "Toți învață totul."
+  ],
+  [
+   "De ce strigăm „Pasă!”?",
+   "ca să ne vadă colegul",
+   [
+    "ca să-l speriem pe portar",
+    "ca să ne odihnim"
+   ],
+   "Colegul știe că vrem mingea."
+  ],
+  [
+   "De ce strigăm numele colegului?",
+   "ca să știe că vine mingea",
+   [
+    "ca să-l certăm în fața tuturor",
+    "ca să-l supărăm puțin"
+   ],
+   "Îl pregătim."
+  ],
+  [
+   "De ce ridicăm mâna?",
+   "ca să cerem mingea",
+   [
+    "ca să lovim pe cineva",
+    "ca să ne întindem"
+   ],
+   "Mâna sus."
+  ],
+  [
+   "De ce arătăm cu mâna?",
+   "ca să arătăm unde vrem mingea",
+   [
+    "ca să-l certăm pe coleg",
+    "ca să ne jucăm"
+   ],
+   "Arătăm locul."
+  ],
+  [
+   "Ce e comunicarea verbală?",
+   "vorbim cu cuvinte",
+   [
+    "vorbim prin semne",
+    "nu vorbim deloc"
+   ],
+   "Verbal: cu cuvinte."
+  ],
+  [
+   "Ce e comunicarea nonverbală?",
+   "vorbim prin semne",
+   [
+    "vorbim cu cuvinte",
+    "strigăm tare"
+   ],
+   "Nonverbal: fără cuvinte."
+  ],
+  [
+   "Mâna ridicată e comunicare verbală sau nonverbală?",
+   "nonverbală",
+   [
+    "verbală",
+    "niciuna"
+   ],
+   "Fără cuvinte."
+  ],
+  [
+   "Strigătul „Pasă!” e comunicare verbală sau nonverbală?",
+   "verbală",
+   [
+    "nonverbală",
+    "niciuna"
+   ],
+   "Cu cuvinte."
+  ],
+  [
+   "Ana vrea mingea și tace, cu mâinile jos. Ce poate face?",
+   "să ridice mâna",
+   [
+    "să se ascundă după poartă",
+    "să plece de pe teren"
+   ],
+   "Ne facem văzuți."
+  ],
+  [
+   "Mihai vrea mereu să fie atacant. Ce îi spune profesorul?",
+   "toate rolurile contează",
+   [
+    "doar atacantul contează",
+    "să nu mai joace"
+   ],
+   "Toate rolurile."
+  ],
+  [
+   "Radu nu-și găsește locul în linie. Ce face?",
+   "întreabă profesorul",
+   [
+    "împinge colegii din drum",
+    "pleacă de lângă echipă"
+   ],
+   "Întrebăm."
+  ],
+  [
+   "Ioana e pusă în altă echipă decât prietena ei. Ce face?",
+   "joacă bucuroasă",
+   [
+    "plânge și pleacă",
+    "refuză să joace"
+   ],
+   "Ne jucăm cu toți."
+  ],
+  [
+   "Ce face portarul ca să-și ajute echipa?",
+   "apără poarta și strigă",
+   [
+    "stă tăcut și doarme",
+    "iese mereu din poartă"
+   ],
+   "Apără și vorbește cu colegii."
+  ],
+  [
+   "Ce face un apărător bun?",
+   "ajută la poarta lui",
+   [
+    "stă mereu la poarta adversă",
+    "pleacă"
+   ],
+   "Ajută la apărare."
+  ],
+  [
+   "Ce face un atacant bun?",
+   "caută golul și dă pase",
+   [
+    "joacă doar singur, cu mingea",
+    "stă la poarta lui, mereu"
+   ],
+   "Atacă cu echipa."
+  ],
+  [
+   "Ce face un coechipier când tu ai mingea?",
+   "se face liber",
+   [
+    "se ascunde",
+    "se așază jos"
+   ],
+   "Se face liber."
+  ],
+  [
+   "Ce faci dacă un coleg strigă „Liber!”?",
+   "îi pot da pasă",
+   [
+    "îl ignor mereu",
+    "îl împing"
+   ],
+   "El poate primi mingea."
+  ],
+  [
+   "Ce faci dacă un coleg ridică mâna?",
+   "mă uit la el",
+   [
+    "mă întorc cu spatele",
+    "plec în altă parte"
+   ],
+   "El cere mingea."
+  ],
+  [
+   "Ce faci dacă un coleg greșește?",
+   "îl încurajez",
+   [
+    "îl cert în fața tuturor",
+    "râd de el cu alții"
+   ],
+   "Încurajăm."
+  ],
+  [
+   "Ce faci dacă ai o treabă în grupă?",
+   "o fac cu grijă",
+   [
+    "o las altora s-o facă",
+    "fug și nu fac nimic"
+   ],
+   "Responsabilitatea mea."
+  ],
+  [
+   "Ce e o responsabilitate?",
+   "o treabă de care am grijă",
+   [
+    "o joacă fără reguli",
+    "o pedeapsă"
+   ],
+   "Treaba mea."
+  ],
+  [
+   "Ce treabă poți avea la ora de fotbal?",
+   "să aduc mingile",
+   [
+    "să mănânc bomboane",
+    "să dorm"
+   ],
+   "Mingile, jaloanele."
+  ],
+  [
+   "De ce strângem jaloanele la final?",
+   "ca terenul să fie ordonat",
+   [
+    "ca să le pierdem prin sală",
+    "ca să le rupem în bucăți"
+   ],
+   "Ordine."
+  ],
+  [
+   "Ce face căpitanul?",
+   "îi ajută pe colegi",
+   [
+    "îi ceartă pe toți",
+    "joacă singur"
+   ],
+   "Ajută."
+  ],
+  [
+   "Ce face un căpitan bun după o greșeală a echipei?",
+   "încurajează echipa",
+   [
+    "strigă la toți, supărat",
+    "pleacă și îi lasă singuri"
+   ],
+   "Încurajează."
+  ],
+  [
+   "Ce face o echipă unită?",
+   "se ajută",
+   [
+    "se ceartă",
+    "se împinge"
+   ],
+   "Ne ajutăm."
+  ],
+  [
+   "Ce faci dacă nu știi ce rol ai?",
+   "întreb profesorul",
+   [
+    "fac ce vreau eu",
+    "plec de pe teren"
+   ],
+   "Întrebăm."
+  ],
+  [
+   "De ce e bine să ne jucăm în echipe diferite?",
+   "ne împrietenim cu toți",
+   [
+    "ne certăm mai des",
+    "ne plictisim de joc"
+   ],
+   "Ne cunoaștem toți."
+  ],
+  [
+   "Ce faci când profesorul vorbește?",
+   "ascult",
+   [
+    "vorbesc și eu",
+    "alerg"
+   ],
+   "Ascultăm."
+  ],
+  [
+   "Unde stai când profesorul explică?",
+   "la locul meu",
+   [
+    "oriunde vreau eu",
+    "în poartă, ascuns"
+   ],
+   "La locul meu."
+  ],
+  [
+   "Ce faci dacă un coleg nou nu știe regulile?",
+   "îl ajut",
+   [
+    "râd de el",
+    "îl las singur"
+   ],
+   "Ajutăm."
+  ],
+  [
+   "Ce faci dacă un coleg nu are cu cine să facă pereche?",
+   "îl chem la mine",
+   [
+    "îl ignor, nu e treaba mea",
+    "râd de el cu alții"
+   ],
+   "Îl primim."
+  ],
+  [
+   "Ce strigi ca să-ți ajuți portarul?",
+   "„Atenție!”",
+   [
+    "„Pleacă!”",
+    "nimic"
+   ],
+   "Îl avertizăm."
+  ],
+  [
+   "Ce faci cu privirea înainte de pasă?",
+   "mă uit la coleg",
+   [
+    "mă uit la tavan",
+    "închid ochii"
+   ],
+   "Contact vizual."
+  ],
+  [
+   "Ce semn faci ca să spui „Bravo!” fără cuvinte?",
+   "bat din palme",
+   [
+    "mă întorc cu spatele",
+    "strâmb din nas"
+   ],
+   "Aplauze."
+  ],
+  [
+   "Ce semn faci ca să spui „Vino aici!”?",
+   "fac semn cu mâna",
+   [
+    "mă întorc",
+    "închid ochii"
+   ],
+   "Semn cu mâna."
+  ],
+  [
+   "De ce e bine să vorbim cu colegii în joc?",
+   "jucăm mai bine împreună",
+   [
+    "ca să ne certăm mai mult",
+    "nu e bine să vorbim"
+   ],
+   "Comunicarea ajută."
+  ],
+  [
+   "Ce faci dacă toți vorbesc deodată?",
+   "aștept rândul",
+   [
+    "strig mai tare",
+    "plec"
+   ],
+   "Pe rând."
+  ],
+  [
+   "Ce faci în formația de adunare?",
+   "stau liniștit și ascult",
+   [
+    "alerg printre colegi",
+    "mă joc singur cu mingea"
+   ],
+   "Liniștiți."
+  ],
+  [
+   "Ce e formația de lucru?",
+   "felul în care stăm la exerciții",
+   [
+    "o minge nouă, de rezervă",
+    "un joc pe telefon, acasă"
+   ],
+   "La exerciții."
+  ],
+  [
+   "Ce faci dacă colegul tău a pierdut locul în linie?",
+   "îi arăt locul",
+   [
+    "îl împing la loc",
+    "râd de el cu toții"
+   ],
+   "Îl ajutăm."
+  ],
+  [
+   "Ce face un portar care vede un adversar liber?",
+   "îi strigă pe apărători",
+   [
+    "tace și se uită",
+    "pleacă din poartă"
+   ],
+   "Îi anunță."
+  ],
+  [
+   "Ce face un apărător când portarul strigă „Atenție!”?",
+   "e atent la adversar",
+   [
+    "pleacă de lângă poartă",
+    "se așază jos pe iarbă"
+   ],
+   "Ascultăm portarul."
+  ],
+  [
+   "Ce faci dacă primești pasă de la un coleg?",
+   "îi mulțumesc",
+   [
+    "mă supăr pe el",
+    "o arunc departe"
+   ],
+   "Ne mulțumim."
+  ],
+  [
+   "Ce face echipa la sfârșitul orei?",
+   "strânge materialele",
+   [
+    "pleacă lăsând tot",
+    "se ceartă"
+   ],
+   "Ordine."
+  ],
+  [
+   "Ce faci dacă nu-ți place echipa în care ești?",
+   "joc frumos oricum",
+   [
+    "plec de pe teren",
+    "mă supăr pe toți"
+   ],
+   "Ne jucăm frumos."
+  ]
+ ],
+ "greu": [
+  [
+   "Pune în ordine: ne așezăm în linie, ascultăm profesorul, începem exercițiul. Ce e prima dată?",
+   "ne așezăm în linie",
+   [
+    "începem exercițiul",
+    "ascultăm profesorul"
+   ],
+   "Întâi formația."
+  ],
+  [
+   "Pune în ordine: ne așezăm în linie, ascultăm profesorul, începem exercițiul. Ce e la mijloc?",
+   "ascultăm profesorul",
+   [
+    "ne așezăm în linie, la loc",
+    "începem exercițiul repede"
+   ],
+   "Linie, ascultăm, începem."
+  ],
+  [
+   "Pune în ordine: strângem jaloanele, jucăm, punem jaloanele. Ce e prima dată?",
+   "punem jaloanele",
+   [
+    "jucăm",
+    "strângem jaloanele"
+   ],
+   "Punem, jucăm, strângem."
+  ],
+  [
+   "Care e intrusul: linie, coloană, cerc, minge?",
+   "mingea",
+   [
+    "linia",
+    "cercul"
+   ],
+   "Mingea nu e formație."
+  ],
+  [
+   "Care e intrusul: portar, apărător, atacant, spectator?",
+   "spectatorul",
+   [
+    "portarul din poartă",
+    "atacantul din față"
+   ],
+   "Spectatorul nu joacă."
+  ],
+  [
+   "Care e intrusul: „Pasă!”, „Liber!”, mâna sus, împingere?",
+   "împingerea",
+   [
+    "strigătul „Pasă!”",
+    "mâna ridicată sus"
+   ],
+   "Împingerea nu e comunicare."
+  ],
+  [
+   "Ce lipsește: linie, coloană, ...?",
+   "cerc",
+   [
+    "grămadă",
+    "ascunzătoare"
+   ],
+   "Trei formații."
+  ],
+  [
+   "Ce lipsește: portar, apărător, ...?",
+   "atacant",
+   [
+    "spectator",
+    "bucătar"
+   ],
+   "Rolurile din echipă."
+  ],
+  [
+   "Ce e greșit?",
+   "alergăm grămadă",
+   [
+    "ne ținem locul în echipă",
+    "strigăm „Liber!” când suntem liberi"
+   ],
+   "Nu alergăm grămadă."
+  ],
+  [
+   "Ce e greșit?",
+   "refuz un coleg",
+   [
+    "joc în orice echipă",
+    "ajut un coleg nou"
+   ],
+   "Ne jucăm cu toți."
+  ],
+  [
+   "Ce e corect?",
+   "îl strigăm pe nume",
+   [
+    "tăcem mereu, fără un cuvânt",
+    "strigăm urât la colegi"
+   ],
+   "Comunicăm frumos."
+  ],
+  [
+   "Ce e corect?",
+   "strângem împreună",
+   [
+    "lăsăm tot pe teren, la final",
+    "aruncăm jaloanele departe"
+   ],
+   "Împreună."
+  ],
+  [
+   "Dan și Sara stau unul în spatele celuilalt. Ce formație e?",
+   "coloana",
+   [
+    "linia",
+    "cercul"
+   ],
+   "Unul după altul."
+  ],
+  [
+   "Toți copiii stau unul lângă altul, cu fața la profesor. Ce formație e?",
+   "linia",
+   [
+    "coloana",
+    "cercul"
+   ],
+   "Unul lângă altul."
+  ],
+  [
+   "Copiii stau în rotund și se văd toți. Ce formație e?",
+   "cercul",
+   [
+    "linia",
+    "coloana"
+   ],
+   "Rotund."
+  ],
+  [
+   "Vlad e portar și tace mereu. Ce l-ar ajuta?",
+   "să vorbească cu apărătorii",
+   [
+    "să plece din poartă, mereu",
+    "să doarmă în poartă"
+   ],
+   "Portarul comunică."
+  ],
+  [
+   "Ana e atacantă și stă mereu lângă poarta ei. Ce poate schimba?",
+   "să meargă spre poarta adversă",
+   [
+    "să stea în poarta ei, mereu",
+    "să plece de pe teren"
+   ],
+   "Atacanții merg spre poarta adversă."
+  ],
+  [
+   "Mihai e apărător și aleargă mereu la poarta adversă. Ce uită?",
+   "să ajute la poarta lui",
+   [
+    "să alerge mult mai repede",
+    "să strige urât la portar"
+   ],
+   "Apărătorul ajută la poarta lui."
+  ],
+  [
+   "De ce ar pierde o echipă care aleargă grămadă?",
+   "lasă locuri goale",
+   [
+    "aleargă prea bine",
+    "nu pierde"
+   ],
+   "Locurile goale."
+  ],
+  [
+   "De ce câștigă mai ușor o echipă care vorbește?",
+   "colegii știu ce fac",
+   [
+    "se ceartă mult mai mult",
+    "nu câștigă niciodată, nicicum"
+   ],
+   "Comunicarea."
+  ],
+  [
+   "Ce face un coleg când tu arăți spre un loc liber?",
+   "îți trimite mingea acolo",
+   [
+    "se supără pe tine, imediat",
+    "pleacă în altă parte, departe"
+   ],
+   "Semnul e înțeles."
+  ],
+  [
+   "Ce semn spune „Sunt gata!” fără cuvinte?",
+   "mâna ridicată",
+   [
+    "mâinile în buzunare",
+    "spatele întors"
+   ],
+   "Mâna sus."
+  ],
+  [
+   "Ce faci dacă un coleg nu te aude?",
+   "îi fac semn cu mâna",
+   [
+    "strig urât la el, mai tare",
+    "renunț și tac toată ora"
+   ],
+   "Comunicare nonverbală."
+  ],
+  [
+   "Ce faci dacă e mult zgomot pe teren?",
+   "folosesc semne",
+   [
+    "tac și stau pe loc",
+    "plec de pe teren"
+   ],
+   "Semnele ajută."
+  ],
+  [
+   "Ce faci dacă ești căpitan și echipa pierde?",
+   "încurajez colegii",
+   [
+    "îi cert pe toți, supărat",
+    "plec și îi las singuri"
+   ],
+   "Căpitanul încurajează."
+  ],
+  [
+   "Ce faci dacă ești căpitan și echipa câștigă?",
+   "mulțumesc tuturor",
+   [
+    "mă laud doar pe mine",
+    "râd de adversari"
+   ],
+   "Mulțumim."
+  ],
+  [
+   "Ce face un căpitan bun înainte de joc?",
+   "salută adversarii",
+   [
+    "îi ceartă pe toți",
+    "îi ignoră complet"
+   ],
+   "Respect."
+  ],
+  [
+   "Cine poate fi căpitan?",
+   "oricine, pe rând",
+   [
+    "doar cel mai mare",
+    "nimeni"
+   ],
+   "Pe rând."
+  ],
+  [
+   "De ce e bine ca fiecare să aibă o treabă în grupă?",
+   "lucrăm toți împreună",
+   [
+    "unii nu fac nimic toată ora",
+    "ne certăm pe cine face ce"
+   ],
+   "Responsabilitate."
+  ],
+  [
+   "Ce faci dacă ai uitat să strângi jaloanele?",
+   "le strâng când îmi amintesc",
+   [
+    "las pe alții să le strângă",
+    "plec acasă repede"
+   ],
+   "Ne facem treaba."
+  ],
+  [
+   "Ce faci dacă un coleg nu-și face treaba?",
+   "îi amintesc frumos",
+   [
+    "îl cert",
+    "o fac eu și mă supăr"
+   ],
+   "Amintim frumos."
+  ],
+  [
+   "Ce înseamnă „integrare în grup”?",
+   "să fii parte din echipă",
+   [
+    "să joci singur, mereu, fără alții",
+    "să pleci de la oră supărat"
+   ],
+   "Facem parte din grup."
+  ],
+  [
+   "Ce faci dacă ești nou în echipă?",
+   "mă prezint și joc",
+   [
+    "stau deoparte, singur",
+    "plec de pe teren"
+   ],
+   "Ne integrăm."
+  ],
+  [
+   "Ce face echipa când vine un coleg nou?",
+   "îl primește frumos",
+   [
+    "îl ignoră toată ora",
+    "râde de el"
+   ],
+   "Îl primim."
+  ],
+  [
+   "De ce schimbă profesorul echipele?",
+   "ca să ne jucăm cu toți",
+   [
+    "ca să ne supere pe toți",
+    "ca să pierdem mereu"
+   ],
+   "Ne cunoaștem toți."
+  ],
+  [
+   "Ce faci dacă ți se schimbă echipa?",
+   "mă bucur de noii colegi",
+   [
+    "mă supăr tare pe toți colegii",
+    "plec de la oră fără să spun"
+   ],
+   "Ne bucurăm."
+  ],
+  [
+   "Ce rol are cel care stă pe margine?",
+   "încurajează echipa",
+   [
+    "pleacă acasă, supărat",
+    "se supără pe toți jucătorii"
+   ],
+   "Încurajează."
+  ],
+  [
+   "Ce faci dacă e rândul tău să fii portar, dar ți-e frică?",
+   "încerc cu curaj",
+   [
+    "refuz și plec",
+    "fug din poartă"
+   ],
+   "Curaj."
+  ],
+  [
+   "Ce faci dacă e rândul colegului să fie portar?",
+   "îl încurajez",
+   [
+    "râd de el cu toții",
+    "îl împing din poartă"
+   ],
+   "Încurajăm."
+  ],
+  [
+   "Ce înseamnă să-ți păstrezi locul în formație?",
+   "stai mereu în același loc",
+   [
+    "schimbi mereu locul, cum vrei",
+    "pleci din formație oricând"
+   ],
+   "Același loc."
+  ],
+  [
+   "De ce e util să-ți păstrezi locul?",
+   "ne așezăm repede",
+   [
+    "ne certăm pentru loc",
+    "ne încurcăm mereu"
+   ],
+   "Ordine."
+  ],
+  [
+   "Ce faci dacă cineva ți-a luat locul din linie?",
+   "îi spun frumos",
+   [
+    "îl împing din locul meu",
+    "plâng și plec"
+   ],
+   "Vorbim frumos."
+  ],
+  [
+   "Ce semn face profesorul ca să ne adune?",
+   "ridică mâna sau fluieră",
+   [
+    "ne ignoră și pleacă din sală",
+    "pleacă și ne lasă singuri"
+   ],
+   "Semnul de adunare."
+  ],
+  [
+   "Ce faci la semnul de adunare?",
+   "vin repede la locul meu",
+   [
+    "continui jocul singur",
+    "mă ascund după poartă"
+   ],
+   "Venim repede."
+  ],
+  [
+   "De ce vorbim frumos cu colegii?",
+   "ne simțim bine împreună",
+   [
+    "ca să ne certăm mai des",
+    "nu e important deloc"
+   ],
+   "Vorba frumoasă."
+  ],
+  [
+   "Ce faci dacă un coleg îți spune urât?",
+   "spun și anunț profesorul",
+   [
+    "îi spun și eu urât, mai tare",
+    "îl lovesc înapoi, să știe"
+   ],
+   "Vorbim și anunțăm."
+  ],
+  [
+   "Ce face o echipă care se ajută?",
+   "joacă mai bine",
+   [
+    "se ceartă",
+    "pierde mereu"
+   ],
+   "Ajutorul ne face mai buni."
+  ],
+  [
+   "Ce faci dacă ai mingea și un coleg e mai bine așezat?",
+   "îi dau pasă",
+   [
+    "o țin doar pentru mine",
+    "o arunc cu mâna"
+   ],
+   "Pasa."
+  ],
+  [
+   "Ce faci dacă colegul îți dă o pasă bună?",
+   "îi spun „Mulțumesc!”",
+   [
+    "nu spun nimic, plec",
+    "râd de pasa lui"
+   ],
+   "Mulțumim."
+  ],
+  [
+   "Ce faci dacă profesorul îți dă o treabă grea?",
+   "cer ajutor colegilor",
+   [
+    "renunț imediat",
+    "mă supăr pe profesor"
+   ],
+   "Cerem ajutor."
+  ],
+  [
+   "Ce faci înainte de a pleca de pe teren?",
+   "verific dacă am strâns tot",
+   [
+    "plec repede acasă, grăbit",
+    "las tot pe teren, pentru alții"
+   ],
+   "Ordine."
+  ],
+  [
+   "Ce face un mic fotbalist într-o echipă bună?",
+   "își face rolul și ajută",
+   [
+    "face ce vrea el, singur",
+    "se ceartă cu toți colegii"
+   ],
+   "Rolul și ajutorul."
+  ],
+  [
+   "Ce faci dacă un coleg stă singur la marginea terenului?",
+   "îl chem în joc",
+   [
+    "râd de el cu alții",
+    "îl las acolo toată ora"
+   ],
+   "Îl integrăm în grup."
+  ]
+ ]
+}

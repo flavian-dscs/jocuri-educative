@@ -1,0 +1,1580 @@
+{
+ "id": "3-minibaschet-timpul-si-punctele",
+ "titlu": "Cum se desfășoară meciul: timpul de joc, coșul reușit și valoarea lui",
+ "clasa": 3,
+ "materie": "minibaschet",
+ "usor": [
+  [
+   "Câte perioade are un meci de minibaschet?",
+   "patru",
+   [
+    "două, de câte o jumătate de oră",
+    "zece",
+    "una"
+   ],
+   "4 perioade."
+  ],
+  [
+   "Cât durează o perioadă de minibaschet?",
+   "8 minute",
+   [
+    "o oră întreagă, fără pauză",
+    "2 minute",
+    "30 de secunde"
+   ],
+   "Câte 8 minute."
+  ],
+  [
+   "Cum se mai numesc perioadele?",
+   "sferturi",
+   [
+    "reprize lungi, de câte o oră",
+    "minute",
+    "pauze"
+   ],
+   "4 sferturi."
+  ],
+  [
+   "Câte reprize are un meci de minibaschet?",
+   "două",
+   [
+    "patru, câte una pentru fiecare sfert",
+    "zece",
+    "niciuna"
+   ],
+   "2 reprize."
+  ],
+  [
+   "Câte perioade are o repriză?",
+   "două",
+   [
+    "patru, una după alta",
+    "una",
+    "opt"
+   ],
+   "Perioadele 1–2 și 3–4."
+  ],
+  [
+   "Ce perioade formează prima repriză?",
+   "perioadele 1 și 2",
+   [
+    "perioadele 3 și 4, de la final",
+    "doar perioada 4",
+    "toate patru"
+   ],
+   "Prima repriză."
+  ],
+  [
+   "Ce perioade formează a doua repriză?",
+   "perioadele 3 și 4",
+   [
+    "perioadele 1 și 2, de la început",
+    "doar perioada 1",
+    "niciuna"
+   ],
+   "A doua repriză."
+  ],
+  [
+   "Ce facem în pauze?",
+   "ne odihnim și bem apă",
+   [
+    "continuăm să aruncăm la coș, fără oprire",
+    "plecăm acasă",
+    "dormim pe teren"
+   ],
+   "Pauzele ne refac."
+  ],
+  [
+   "Unde e pauza mai lungă?",
+   "între cele două reprize",
+   [
+    "între fiecare aruncare liberă și următoarea",
+    "după fiecare coș",
+    "nu există"
+   ],
+   "Pauza dintre reprize."
+  ],
+  [
+   "Ce se joacă dacă scorul e egal la final?",
+   "o prelungire",
+   [
+    "încă un meci întreg, a doua zi",
+    "nimic, ambele pierd",
+    "o pauză lungă"
+   ],
+   "Prelungirea."
+  ],
+  [
+   "Cât durează o prelungire?",
+   "5 minute",
+   [
+    "8 minute, ca o perioadă întreagă",
+    "o oră",
+    "30 de secunde"
+   ],
+   "5 minute."
+  ],
+  [
+   "Dacă e tot egal după prima prelungire?",
+   "se mai joacă o prelungire",
+   [
+    "meciul se termină egal, fără câștigător",
+    "câștigă echipa mai înaltă",
+    "se aruncă o monedă"
+   ],
+   "Până câștigă cineva."
+  ],
+  [
+   "Câte puncte valorează un coș din timpul jocului?",
+   "2 puncte",
+   [
+    "5 puncte, dacă intră direct în inel",
+    "10 puncte",
+    "niciunul"
+   ],
+   "Coșul obișnuit."
+  ],
+  [
+   "Câte puncte valorează o aruncare liberă reușită?",
+   "1 punct",
+   [
+    "3 puncte, pentru că nimeni nu apără",
+    "5 puncte",
+    "0 puncte"
+   ],
+   "Aruncarea liberă."
+  ],
+  [
+   "Ce coș valorează 3 puncte?",
+   "cel aruncat de dincolo de linia de 3 puncte",
+   [
+    "cel aruncat chiar de sub coș, foarte aproape",
+    "orice coș",
+    "cel aruncat în pauză"
+   ],
+   "Linia de 3 puncte."
+  ],
+  [
+   "Cine ne apără la aruncarea liberă?",
+   "nimeni",
+   [
+    "toți cei cinci adversari, cu mâinile sus",
+    "arbitrul",
+    "antrenorul advers"
+   ],
+   "Aruncare liberă = fără apărare."
+  ],
+  [
+   "De unde se execută aruncarea liberă?",
+   "de la linia aruncărilor libere",
+   [
+    "de la mijlocul terenului, de lângă cerc",
+    "din colțul terenului",
+    "de sub coș"
+   ],
+   "Linia aruncărilor libere."
+  ],
+  [
+   "Când primim o aruncare liberă?",
+   "de exemplu, după o greșeală asupra noastră",
+   [
+    "după fiecare coș pe care îl înscriem noi",
+    "în fiecare pauză",
+    "niciodată"
+   ],
+   "După greșeala adversarului."
+  ],
+  [
+   "De unde se repune mingea după un coș înscris?",
+   "din spatele liniei de fund",
+   [
+    "din mijlocul terenului, de la cerc",
+    "din tribună",
+    "de pe bancă"
+   ],
+   "Linia de fund."
+  ],
+  [
+   "Cine repune mingea după un coș înscris?",
+   "echipa care a primit coșul",
+   [
+    "echipa care a înscris coșul",
+    "arbitrul",
+    "antrenorul"
+   ],
+   "Cealaltă echipă repune."
+  ],
+  [
+   "În câte secunde trebuie repusă mingea?",
+   "5 secunde",
+   [
+    "un minut întreg, ca să ne gândim bine",
+    "30 de secunde",
+    "o oră"
+   ],
+   "5 secunde."
+  ],
+  [
+   "Ce se întâmplă dacă ținem mingea prea mult la repunere?",
+   "mingea trece la cealaltă echipă",
+   [
+    "primim două puncte în plus",
+    "meciul se termină",
+    "nimic"
+   ],
+   "Mai mult de 5 secunde."
+  ],
+  [
+   "Ce face cronometrorul când arbitrul oprește jocul?",
+   "oprește ceasul",
+   [
+    "lasă ceasul să meargă mai departe",
+    "pleacă acasă",
+    "aruncă la coș"
+   ],
+   "Timpul se oprește."
+  ],
+  [
+   "Timpul de joc se poate opri.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Întreruperea timpului."
+  ],
+  [
+   "O aruncare liberă reușită valorează 2 puncte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Valorează 1 punct."
+  ],
+  [
+   "Un meci de minibaschet are 4 perioade.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "4 sferturi."
+  ],
+  [
+   "O prelungire durează 5 minute.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "5 minute."
+  ],
+  [
+   "Repunerea de pe linia de fund se face în 5 secunde.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "5 secunde."
+  ],
+  [
+   "Un coș obișnuit valorează 3 puncte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Valorează 2 puncte."
+  ],
+  [
+   "Ce se întâmplă cu minutele în care jocul e oprit?",
+   "nu se pierd",
+   [
+    "se pierd și meciul se scurtează",
+    "se adaugă la pauză",
+    "se dau unei echipe"
+   ],
+   "Ceasul stă oprit."
+  ],
+  [
+   "Cine oprește ceasul?",
+   "cronometrorul",
+   [
+    "căpitanul echipei care pierde",
+    "un spectator",
+    "jucătorul cu mingea"
+   ],
+   "Cronometrorul."
+  ],
+  [
+   "Ce semnal pornește oprirea jocului?",
+   "fluierul arbitrului",
+   [
+    "strigătul unui spectator din tribună",
+    "o aruncare liberă",
+    "o pauză de apă"
+   ],
+   "Arbitrul fluieră."
+  ],
+  [
+   "Câte minute are o repriză întreagă, fără pauze?",
+   "16 minute",
+   [
+    "8 minute, cât o perioadă",
+    "40 de minute",
+    "4 minute"
+   ],
+   "2 perioade × 8 minute."
+  ],
+  [
+   "Câte minute de joc are un meci întreg, fără prelungiri?",
+   "32 de minute",
+   [
+    "8 minute, cât o singură perioadă",
+    "90 de minute",
+    "5 minute"
+   ],
+   "4 × 8 = 32."
+  ],
+  [
+   "Ce urmează după perioada a doua?",
+   "pauza dintre reprize",
+   [
+    "sfârșitul meciului, fără altă perioadă",
+    "prelungirea",
+    "perioada a cincea"
+   ],
+   "Pauza mare."
+  ],
+  [
+   "Ce urmează după perioada a patra, dacă scorul nu e egal?",
+   "meciul se termină",
+   [
+    "se mai joacă o prelungire, oricum",
+    "o pauză lungă",
+    "perioada a cincea"
+   ],
+   "Meciul e gata."
+  ],
+  [
+   "Cine câștigă meciul?",
+   "echipa cu mai multe puncte",
+   [
+    "echipa cu mai mulți jucători înalți",
+    "echipa cu tricouri mai frumoase",
+    "echipa care a aruncat mai des"
+   ],
+   "Mai multe puncte."
+  ],
+  [
+   "Ce înseamnă „scor egal”?",
+   "ambele echipe au aceleași puncte",
+   [
+    "o echipă are cu un punct mai mult",
+    "nimeni n-a jucat",
+    "meciul s-a oprit"
+   ],
+   "Egalitate."
+  ],
+  [
+   "Unde e linia de fund?",
+   "la capătul terenului, sub coș",
+   [
+    "în mijlocul terenului, la cerc",
+    "pe marginea lungă, lângă bănci",
+    "în tribună"
+   ],
+   "Capătul terenului."
+  ],
+  [
+   "Ce este linia de 3 puncte?",
+   "o linie departe de coș",
+   [
+    "linia din mijlocul terenului",
+    "linia de fund",
+    "linia aruncărilor libere"
+   ],
+   "Dincolo de ea, coșul valorează 3."
+  ],
+  [
+   "Un coș aruncat de lângă inel valorează...",
+   "2 puncte",
+   [
+    "3 puncte, pentru că e mai greu",
+    "1 punct",
+    "5 puncte"
+   ],
+   "Coș din joc, de aproape."
+  ],
+  [
+   "Ce face echipa după ce a înscris?",
+   "trece în apărare",
+   [
+    "repune ea mingea din spatele liniei de fund",
+    "iese din teren",
+    "se așază"
+   ],
+   "Cealaltă echipă repune."
+  ],
+  [
+   "Ce face jucătorul care repune mingea?",
+   "pasează unui coleg din teren",
+   [
+    "aruncă direct la coș, de pe linie",
+    "ține mingea zece secunde",
+    "o dă adversarului"
+   ],
+   "Pasa spre un coleg."
+  ],
+  [
+   "Câte puncte primește echipa pentru două aruncări libere reușite?",
+   "2 puncte",
+   [
+    "4 puncte, câte două pentru fiecare",
+    "6 puncte",
+    "1 punct"
+   ],
+   "1 + 1 = 2."
+  ],
+  [
+   "Câte puncte are o echipă care a înscris trei coșuri obișnuite?",
+   "6 puncte",
+   [
+    "3 puncte, câte unul pentru fiecare",
+    "9 puncte",
+    "2 puncte"
+   ],
+   "3 × 2 = 6."
+  ],
+  [
+   "Câte puncte are o echipă după un coș de 3 și o aruncare liberă?",
+   "4 puncte",
+   [
+    "3 puncte, aruncarea liberă nu contează",
+    "6 puncte",
+    "1 punct"
+   ],
+   "3 + 1 = 4."
+  ],
+  [
+   "Ce înseamnă „prelungire”?",
+   "timp de joc în plus, la egalitate",
+   [
+    "o pauză mai lungă, între reprize",
+    "un coș de 3 puncte",
+    "o greșeală"
+   ],
+   "Timp suplimentar."
+  ],
+  [
+   "De ce există pauze între perioade?",
+   "ca jucătorii să se odihnească",
+   [
+    "ca spectatorii să intre pe teren",
+    "ca să se schimbe coșurile",
+    "nu există"
+   ],
+   "Odihnă și sfaturi."
+  ],
+  [
+   "Cine dă sfaturi echipei în pauză?",
+   "antrenorul",
+   [
+    "arbitrul, care vine la fiecare echipă",
+    "spectatorii",
+    "adversarii"
+   ],
+   "Antrenorul."
+  ],
+  [
+   "Ce face arbitrul la sfârșitul unei perioade?",
+   "fluieră finalul perioadei",
+   [
+    "continuă jocul încă zece minute",
+    "pleacă fără să fluiere",
+    "aruncă la coș"
+   ],
+   "Fluierul de final."
+  ],
+  [
+   "Când se oprește timpul?",
+   "când arbitrul fluieră",
+   [
+    "când un jucător obosește și vrea să stea",
+    "când spectatorii strigă",
+    "niciodată"
+   ],
+   "La fluier."
+  ],
+  [
+   "Ce face un jucător când aude fluierul?",
+   "se oprește",
+   [
+    "continuă să alerge și să arunce",
+    "pleacă din teren",
+    "strigă"
+   ],
+   "Fluierul oprește jocul."
+  ],
+  [
+   "Ce număr de puncte poate avea un singur coș?",
+   "1, 2 sau 3",
+   [
+    "5, 10 sau 20, după cât e de frumos",
+    "doar 4",
+    "0"
+   ],
+   "Trei valori."
+  ]
+ ],
+ "normal": [
+  [
+   "Câte minute durează cele patru perioade împreună?",
+   "32 de minute",
+   [
+    "24 de minute, pentru că una e pauză",
+    "40 de minute",
+    "16 minute"
+   ],
+   "4 × 8 = 32."
+  ],
+  [
+   "De ce un meci poate dura mai mult de 32 de minute în sală?",
+   "timpul se oprește și există pauze",
+   [
+    "pentru că arbitrul uită ceasul pornit",
+    "pentru că perioadele cresc singure",
+    "nu poate"
+   ],
+   "Ceasul se oprește."
+  ],
+  [
+   "Câte pauze scurte sunt între perioade, în afară de pauza dintre reprize?",
+   "două",
+   [
+    "patru, câte una după fiecare perioadă",
+    "zece",
+    "niciuna"
+   ],
+   "Între 1–2 și între 3–4."
+  ],
+  [
+   "Când e pauza dintre reprize?",
+   "după perioada a doua",
+   [
+    "după perioada întâi, la început",
+    "după perioada a patra",
+    "înainte de meci"
+   ],
+   "La jumătatea meciului."
+  ],
+  [
+   "Ce face echipa în pauza dintre reprize?",
+   "se odihnește și ascultă sfaturile",
+   [
+    "continuă meciul, fără să se oprească",
+    "pleacă acasă",
+    "doarme"
+   ],
+   "Pauza mare."
+  ],
+  [
+   "Scorul e 20–20 după perioada a patra. Ce urmează?",
+   "o prelungire de 5 minute",
+   [
+    "meciul se termină egal, fără câștigător",
+    "câștigă echipa care a înscris primul coș",
+    "o pauză de o oră"
+   ],
+   "Prelungirea."
+  ],
+  [
+   "Scorul e 24–24 după prima prelungire. Ce urmează?",
+   "încă o prelungire de 5 minute",
+   [
+    "o perioadă întreagă de 8 minute",
+    "meciul se termină egal",
+    "câștigă gazdele"
+   ],
+   "Până câștigă cineva."
+  ],
+  [
+   "Scorul e 18–16 după perioada a patra. Ce urmează?",
+   "meciul se termină",
+   [
+    "o prelungire de 5 minute",
+    "încă o perioadă de 8 minute",
+    "o pauză lungă"
+   ],
+   "Nu e egalitate."
+  ],
+  [
+   "De ce se oprește timpul când arbitrul fluieră?",
+   "ca minutele fără joc să nu se piardă",
+   [
+    "ca să se termine meciul mai repede",
+    "ca spectatorii să plece",
+    "fără motiv"
+   ],
+   "Contează doar timpul de joc."
+  ],
+  [
+   "Ce înseamnă „întreruperea timpului”?",
+   "oprirea ceasului când jocul e oprit",
+   [
+    "scurtarea meciului cu câteva minute",
+    "adăugarea unei perioade",
+    "o greșeală a jucătorului"
+   ],
+   "Ceasul stă."
+  ],
+  [
+   "Un jucător are nevoie de ajutor pe teren. Ce face arbitrul?",
+   "oprește jocul",
+   [
+    "lasă jocul să continue, fără să se uite",
+    "dă puncte echipei lui",
+    "pleacă"
+   ],
+   "Siguranța e pe primul loc."
+  ],
+  [
+   "Ce face ceasul în timp ce jucătorul e ajutat?",
+   "stă oprit",
+   [
+    "merge mai departe, ca de obicei",
+    "se dă înapoi",
+    "se strică"
+   ],
+   "Timpul nu se pierde."
+  ],
+  [
+   "De ce aruncarea liberă valorează doar 1 punct?",
+   "nu e apărată de nimeni",
+   [
+    "pentru că se aruncă de foarte departe",
+    "pentru că e interzisă",
+    "nu valorează nimic"
+   ],
+   "Fără apărare, valoare mai mică."
+  ],
+  [
+   "De ce coșul de dincolo de linia de 3 puncte valorează mai mult?",
+   "e mai greu de înscris de departe",
+   [
+    "pentru că se aruncă fără apărare",
+    "pentru că se aruncă în pauză",
+    "nu valorează mai mult"
+   ],
+   "Distanța mai mare."
+  ],
+  [
+   "O echipă are 10 puncte și înscrie un coș de 3. Câte are acum?",
+   "13 puncte",
+   [
+    "12 puncte, pentru că un coș valorează mereu 2",
+    "30 de puncte",
+    "11 puncte"
+   ],
+   "10 + 3 = 13."
+  ],
+  [
+   "O echipă are 7 puncte și reușește o aruncare liberă. Câte are acum?",
+   "8 puncte",
+   [
+    "9 puncte, cât pentru un coș obișnuit",
+    "10 puncte",
+    "7 puncte"
+   ],
+   "7 + 1 = 8."
+  ],
+  [
+   "O echipă are 12 puncte și înscrie un coș din joc, de aproape. Câte are?",
+   "14 puncte",
+   [
+    "15 puncte, pentru că orice coș valorează 3",
+    "13 puncte",
+    "24 de puncte"
+   ],
+   "12 + 2 = 14."
+  ],
+  [
+   "Ce înseamnă „dincolo de linia de 3 puncte”?",
+   "mai departe de coș decât linia",
+   [
+    "mai aproape de coș decât linia",
+    "chiar sub coș",
+    "în afara terenului"
+   ],
+   "Departe de coș."
+  ],
+  [
+   "Ce se întâmplă dacă jucătorul repune mingea în 6 secunde?",
+   "mingea trece la cealaltă echipă",
+   [
+    "e corect, mai are timp până la zece",
+    "primește un punct",
+    "nimic"
+   ],
+   "Doar 5 secunde."
+  ],
+  [
+   "De ce există regula celor 5 secunde la repunere?",
+   "ca jocul să continue repede",
+   [
+    "ca să obosim adversarul",
+    "ca să facem pauze mai lungi",
+    "nu există"
+   ],
+   "Jocul nu stă."
+  ],
+  [
+   "De unde repune echipa după ce a primit coș?",
+   "din spatele liniei de fund, de sub coșul primit",
+   [
+    "din spatele liniei de fund, de sub coșul advers",
+    "de la mijlocul terenului",
+    "din colțul opus"
+   ],
+   "Sub coșul în care s-a înscris."
+  ],
+  [
+   "Ce face echipa care a înscris, în timp ce adversarii repun?",
+   "se întoarce în apărare",
+   [
+    "stă lângă linia de fund și se laudă",
+    "se așază",
+    "iese din teren"
+   ],
+   "Trecem în apărare."
+  ],
+  [
+   "Cine numără cele 5 secunde la repunere?",
+   "arbitrul",
+   [
+    "jucătorul care repune, cu voce tare",
+    "spectatorii",
+    "antrenorul advers"
+   ],
+   "Arbitrul urmărește."
+  ],
+  [
+   "Ce face jucătorul care repune, dacă toți colegii sunt păziți?",
+   "caută repede un coleg care se demarcă",
+   [
+    "ține mingea până pleacă apărătorii",
+    "aruncă mingea la coș, de pe linie",
+    "o lasă jos"
+   ],
+   "Colegii se demarcă."
+  ],
+  [
+   "Ce fac colegii jucătorului care repune?",
+   "se demarcă, ca să primească",
+   [
+    "stau pe loc, păziți",
+    "se uită în altă parte",
+    "pleacă"
+   ],
+   "Ajutăm la repunere."
+  ],
+  [
+   "Ce înseamnă „repriză”?",
+   "jumătate de meci, două perioade",
+   [
+    "un singur minut de joc",
+    "o aruncare liberă",
+    "o pauză"
+   ],
+   "2 reprize × 2 perioade."
+  ],
+  [
+   "Ce înseamnă „perioadă”?",
+   "o parte de 8 minute din meci",
+   [
+    "o pauză de 5 minute",
+    "un coș de 3 puncte",
+    "jumătate de meci"
+   ],
+   "4 perioade."
+  ],
+  [
+   "Ce diferență e între o perioadă și o prelungire?",
+   "perioada are 8 minute, prelungirea 5",
+   [
+    "perioada are 5 minute, prelungirea 8",
+    "nu e nicio diferență",
+    "prelungirea nu are timp"
+   ],
+   "8 față de 5."
+  ],
+  [
+   "Câte prelungiri se pot juca?",
+   "câte e nevoie, până câștigă cineva",
+   [
+    "doar una; apoi meciul e egal",
+    "niciuna",
+    "exact trei"
+   ],
+   "Până la câștigător."
+  ],
+  [
+   "Ce face un jucător când arbitrul fluieră finalul unei perioade?",
+   "se oprește și merge la bancă",
+   [
+    "aruncă repede la coș, ca să conteze",
+    "continuă jocul",
+    "pleacă acasă"
+   ],
+   "Perioada s-a terminat."
+  ],
+  [
+   "Ce face o echipă care pierde la pauza dintre reprize?",
+   "ascultă sfaturile și se pregătește",
+   [
+    "renunță la meci",
+    "se ceartă",
+    "pleacă"
+   ],
+   "Mai e o repriză."
+  ],
+  [
+   "De ce sfaturile antrenorului în pauză sunt importante?",
+   "ne ajută să jucăm mai bine în continuare",
+   [
+    "pentru că se dau puncte pentru ele",
+    "nu sunt importante",
+    "ca să pierdem timp"
+   ],
+   "Corectăm greșelile."
+  ],
+  [
+   "Ce poate face echipa în pauză, în afară de odihnă?",
+   "bea apă și discută ce să schimbe",
+   [
+    "aruncă la coș fără oprire, pe teren",
+    "se ceartă cu arbitrul",
+    "pleacă la vestiar până a doua zi"
+   ],
+   "Pauza bine folosită."
+  ],
+  [
+   "Ce înseamnă „coș reușit”?",
+   "mingea a intrat în coș, corect",
+   [
+    "mingea a atins doar panoul",
+    "mingea a ieșit din teren",
+    "mingea a fost pasată"
+   ],
+   "Mingea trece prin inel."
+  ],
+  [
+   "Ce valoare are un coș aruncat de pe linia aruncărilor libere, în timpul jocului?",
+   "2 puncte",
+   [
+    "1 punct, pentru că e de pe aceeași linie",
+    "3 puncte",
+    "0 puncte"
+   ],
+   "E coș din joc, nu aruncare liberă."
+  ],
+  [
+   "Ce face cronometrorul când jocul reîncepe?",
+   "pornește din nou ceasul",
+   [
+    "lasă ceasul oprit până la final",
+    "adaugă cinci minute",
+    "pleacă"
+   ],
+   "Timpul curge iar."
+  ],
+  [
+   "Cine ține scorul la meci?",
+   "masa oficială, cu scorerul",
+   [
+    "jucătorii, fiecare pentru el",
+    "spectatorii",
+    "antrenorul advers"
+   ],
+   "Masa oficială."
+  ],
+  [
+   "Ce înseamnă că o echipă „conduce”?",
+   "are mai multe puncte în acel moment",
+   [
+    "a câștigat deja meciul",
+    "are mai mulți jucători",
+    "e în pauză"
+   ],
+   "Scor mai mare acum."
+  ],
+  [
+   "O echipă conduce cu 2 puncte. Ce face cealaltă ca să egaleze?",
+   "înscrie un coș de 2 puncte",
+   [
+    "înscrie o aruncare liberă",
+    "nimic",
+    "iese din teren"
+   ],
+   "Coșul de 2 egalează."
+  ],
+  [
+   "O echipă e condusă cu 2 puncte. Ce coș o duce în avantaj?",
+   "un coș de 3 puncte",
+   [
+    "o aruncare liberă",
+    "un coș de 2 puncte",
+    "niciunul"
+   ],
+   "3 > 2."
+  ],
+  [
+   "O echipă e condusă cu 1 punct. Ce o aduce la egalitate?",
+   "o aruncare liberă reușită",
+   [
+    "un coș de 3 puncte",
+    "un coș de 2 puncte",
+    "nimic"
+   ],
+   "1 punct = egalitate."
+  ],
+  [
+   "Câte coșuri de 2 puncte fac 10 puncte?",
+   "cinci",
+   [
+    "zece, câte unul pentru fiecare punct",
+    "două",
+    "trei"
+   ],
+   "5 × 2 = 10."
+  ],
+  [
+   "Câte aruncări libere reușite fac 3 puncte?",
+   "trei",
+   [
+    "una singură, pentru că valorează 3",
+    "șase",
+    "două"
+   ],
+   "3 × 1 = 3."
+  ],
+  [
+   "Ce înseamnă „timp de joc”?",
+   "minutele în care mingea e în joc",
+   [
+    "toate minutele petrecute în sală",
+    "doar pauzele",
+    "doar prelungirile"
+   ],
+   "Ceasul măsoară jocul."
+  ],
+  [
+   "De ce minibaschetul are perioade mai scurte decât baschetul adulților?",
+   "e potrivit pentru copii",
+   [
+    "pentru că copiii nu au voie să alerge",
+    "pentru că mingea e mai mică",
+    "nu sunt mai scurte"
+   ],
+   "Joc adaptat copiilor."
+  ],
+  [
+   "Ce face un jucător obosit în timpul unei perioade?",
+   "așteaptă o schimbare sau o pauză",
+   [
+    "iese singur din teren, fără să spună",
+    "se culcă pe teren",
+    "aruncă mingea"
+   ],
+   "Antrenorul face schimbări."
+  ],
+  [
+   "Câte perioade s-au jucat la pauza dintre reprize?",
+   "două",
+   [
+    "patru, toate",
+    "una",
+    "niciuna"
+   ],
+   "Jumătate de meci."
+  ],
+  [
+   "Ce înseamnă „sfârșitul meciului”?",
+   "după perioada a patra sau după prelungiri",
+   [
+    "după prima perioadă",
+    "după fiecare coș",
+    "după pauza dintre reprize"
+   ],
+   "Ultimul fluier."
+  ],
+  [
+   "Ce face echipa la sfârșitul meciului?",
+   "dă mâna cu adversarii și cu arbitrii",
+   [
+    "pleacă imediat, fără să salute",
+    "se ceartă",
+    "se laudă"
+   ],
+   "Fair-play la final."
+  ],
+  [
+   "Ce face jucătorul care primește o aruncare liberă?",
+   "se pregătește calm la linie",
+   [
+    "aruncă repede, fără să se uite",
+    "aleargă spre coș",
+    "pasează"
+   ],
+   "Calm și concentrare."
+  ],
+  [
+   "Cât durează, în total, o repriză și o prelungire?",
+   "21 de minute",
+   [
+    "13 minute, cât o perioadă și o prelungire",
+    "16 minute",
+    "26 de minute"
+   ],
+   "16 + 5 = 21."
+  ],
+  [
+   "Ce trebuie să facă cronometrorul la fluierul arbitrului?",
+   "să oprească ceasul",
+   [
+    "să adauge un punct pe tabelă",
+    "să pornească pauza mare",
+    "să fluiere și el"
+   ],
+   "Ceasul se oprește la fluier."
+  ],
+  [
+   "Echipa A are 6 puncte, B are 5. B reușește o aruncare liberă. Ce scor e?",
+   "6–6",
+   [
+    "7–5, punctul merge la A",
+    "6–8",
+    "5–6"
+   ],
+   "5 + 1 = 6."
+  ]
+ ],
+ "greu": [
+  [
+   "Un meci are 4 perioade și o prelungire. Câte minute de joc are?",
+   "37 de minute",
+   [
+    "40 de minute, cât cinci perioade",
+    "32 de minute",
+    "45 de minute"
+   ],
+   "32 + 5 = 37."
+  ],
+  [
+   "Un meci are 4 perioade și două prelungiri. Câte minute de joc are?",
+   "42 de minute",
+   [
+    "48 de minute, cât șase perioade",
+    "37 de minute",
+    "40 de minute"
+   ],
+   "32 + 5 + 5 = 42."
+  ],
+  [
+   "De ce prelungirea e mai scurtă decât o perioadă?",
+   "e doar ca să decidă câștigătorul",
+   [
+    "pentru că jucătorii sunt odihniți",
+    "pentru că așa vor spectatorii",
+    "nu e mai scurtă"
+   ],
+   "Timp suplimentar scurt."
+  ],
+  [
+   "Scorul e 30–28. Echipa cu 28 înscrie de 3 puncte. Ce scor e acum?",
+   "30–31",
+   [
+    "30–30, la egalitate",
+    "33–28",
+    "31–28"
+   ],
+   "28 + 3 = 31."
+  ],
+  [
+   "Scorul e 15–15. O echipă reușește două aruncări libere. Ce scor e?",
+   "17–15",
+   [
+    "16–15, pentru că doar una contează",
+    "19–15",
+    "15–15"
+   ],
+   "15 + 2 = 17."
+  ],
+  [
+   "Scorul e 22–20. Echipa cu 20 vrea să egaleze. De câte puncte are nevoie?",
+   "de 2 puncte",
+   [
+    "de 3 puncte, ca să fie sigură",
+    "de 1 punct",
+    "de 4 puncte"
+   ],
+   "22 − 20 = 2."
+  ],
+  [
+   "Scorul e 22–20 și mai e o secundă. Ce coș dă victoria echipei cu 20?",
+   "un coș de 3 puncte",
+   [
+    "un coș de 2 puncte",
+    "o aruncare liberă",
+    "niciunul"
+   ],
+   "20 + 3 = 23 > 22."
+  ],
+  [
+   "Scorul e 22–20 și echipa cu 20 înscrie un coș de 2 în ultima secundă. Ce urmează?",
+   "o prelungire de 5 minute",
+   [
+    "echipa cu 22 câștigă oricum",
+    "meciul se termină egal",
+    "o perioadă de 8 minute"
+   ],
+   "22–22 = egalitate."
+  ],
+  [
+   "Ce combinație de coșuri dă 7 puncte?",
+   "două coșuri de 2 și unul de 3",
+   [
+    "trei coșuri de 3 puncte",
+    "șapte coșuri de 2",
+    "un coș de 2 și o aruncare liberă"
+   ],
+   "2 + 2 + 3 = 7."
+  ],
+  [
+   "Ce combinație dă 5 puncte?",
+   "un coș de 3 și un coș de 2",
+   [
+    "două coșuri de 3 puncte",
+    "cinci coșuri de 2",
+    "un coș de 2 și o aruncare liberă"
+   ],
+   "3 + 2 = 5."
+  ],
+  [
+   "Ce combinație dă 4 puncte?",
+   "un coș de 3 și o aruncare liberă",
+   [
+    "două coșuri de 3 puncte",
+    "un coș de 2 și o aruncare liberă",
+    "patru coșuri de 2"
+   ],
+   "3 + 1 = 4."
+  ],
+  [
+   "De ce timpul se oprește la aruncările libere?",
+   "jocul nu curge în timpul lor",
+   [
+    "ca să se termine meciul mai repede",
+    "pentru că așa vrea aruncătorul",
+    "nu se oprește"
+   ],
+   "Doar timpul de joc contează."
+  ],
+  [
+   "Ce s-ar întâmpla dacă timpul n-ar fi oprit niciodată?",
+   "s-ar pierde minute de joc la fiecare oprire",
+   [
+    "meciul ar fi mai lung și mai corect pentru ambele echipe",
+    "nimic",
+    "jucătorii ar juca mai mult"
+   ],
+   "Întreruperea păstrează timpul de joc."
+  ],
+  [
+   "Cine măsoară timpul și cine ține scorul?",
+   "cronometrorul și scorerul, la masa oficială",
+   [
+    "arbitrul și căpitanul, pe teren",
+    "spectatorii",
+    "antrenorii"
+   ],
+   "Masa oficială."
+  ],
+  [
+   "Ce face arbitrul dacă jucătorul care repune ține mingea mai mult de 5 secunde?",
+   "fluieră și dă mingea adversarilor",
+   [
+    "îl lasă să mai țină mingea cât vrea, pentru că e în afara terenului",
+    "îi dă un punct",
+    "nimic"
+   ],
+   "Abaterea de 5 secunde."
+  ],
+  [
+   "De ce jucătorul care repune trebuie să se grăbească?",
+   "are doar 5 secunde",
+   [
+    "pentru că mingea se dezumflă",
+    "pentru că așa vrea publicul",
+    "nu trebuie"
+   ],
+   "Regula celor 5 secunde."
+  ],
+  [
+   "Ce trebuie să facă echipa ca repunerea să fie sigură?",
+   "colegii să se demarce repede",
+   [
+    "toți colegii să stea lângă cel care repune, înghesuiți",
+    "colegii să se odihnească",
+    "nimic"
+   ],
+   "Demarcarea ajută."
+  ],
+  [
+   "Ce urmează după ce o aruncare liberă a intrat?",
+   "adversarii repun din spatele liniei de fund",
+   [
+    "echipa care a aruncat repune mingea, de la mijloc",
+    "se face pauză",
+    "se joacă prelungirea"
+   ],
+   "Ca după orice coș."
+  ],
+  [
+   "Ce leagă greșeala de aruncarea liberă?",
+   "după o greșeală asupra noastră putem primi aruncări libere",
+   [
+    "aruncarea liberă e o greșeală",
+    "nu au legătură",
+    "greșeala dă 3 puncte"
+   ],
+   "Greșeala se plătește."
+  ],
+  [
+   "De ce apărarea curată ajută echipa la scor?",
+   "adversarii nu primesc aruncări libere",
+   [
+    "pentru că aduce automat câte un punct la fiecare minut de joc",
+    "nu ajută",
+    "pentru că oprește ceasul"
+   ],
+   "Fără greșeli, fără puncte gratuite."
+  ],
+  [
+   "De ce aruncarea liberă se numește „liberă”?",
+   "nimeni nu poate apăra aruncătorul",
+   [
+    "pentru că e gratuită și nu costă nimic să o arunci",
+    "pentru că se aruncă de oriunde",
+    "pentru că valorează mult"
+   ],
+   "Fără apărare."
+  ],
+  [
+   "Ce greșeală de calcul face cine spune că 3 coșuri de 3 fac 6 puncte?",
+   "3 × 3 = 9, nu 6",
+   [
+    "nu e nicio greșeală",
+    "3 × 3 = 3",
+    "3 × 3 = 12"
+   ],
+   "Fac 9 puncte."
+  ],
+  [
+   "O echipă a înscris 4 coșuri de 2 și 2 aruncări libere. Câte puncte are?",
+   "10 puncte",
+   [
+    "8 puncte, aruncările libere nu se pun",
+    "12 puncte",
+    "6 puncte"
+   ],
+   "8 + 2 = 10."
+  ],
+  [
+   "O echipă a înscris 2 coșuri de 3 și 3 coșuri de 2. Câte puncte are?",
+   "12 puncte",
+   [
+    "10 puncte, pentru că toate valorează 2",
+    "15 puncte",
+    "5 puncte"
+   ],
+   "6 + 6 = 12."
+  ],
+  [
+   "De ce perioadele sunt de 8 minute pentru copii?",
+   "e un timp potrivit puterii lor",
+   [
+    "pentru că așa e la toate sporturile",
+    "pentru că mingea e mică",
+    "fără motiv"
+   ],
+   "Joc adaptat vârstei."
+  ],
+  [
+   "Ce înseamnă că meciul are 2 reprize a câte 2 perioade?",
+   "meciul e împărțit în două jumătăți, fiecare cu două sferturi",
+   [
+    "meciul are două perioade și atât",
+    "meciul are opt perioade",
+    "nu are reprize"
+   ],
+   "2 × 2 = 4 perioade."
+  ],
+  [
+   "Ce înseamnă „sfert” la minibaschet?",
+   "un sfert din timpul meciului: 8 minute",
+   [
+    "un sfert de oră, adică 15 minute de joc fără oprire",
+    "un sfert de coș",
+    "un sfert de teren"
+   ],
+   "32 : 4 = 8."
+  ],
+  [
+   "De ce minutele de pauză nu sunt incluse în cele 32 de minute?",
+   "cele 32 sunt doar timp de joc",
+   [
+    "pentru că pauzele sunt interzise",
+    "pentru că pauzele durează o oră",
+    "ba sunt incluse"
+   ],
+   "Timp de joc vs. pauze."
+  ],
+  [
+   "Ce face echipa care conduce cu un punct și mai sunt câteva secunde?",
+   "apără atent, fără greșeli",
+   [
+    "se oprește din joc și se bucură",
+    "face greșeli în apărare",
+    "iese din teren"
+   ],
+   "Fără aruncări libere pentru adversar."
+  ],
+  [
+   "De ce o greșeală în ultimele secunde poate schimba rezultatul?",
+   "adversarii pot primi aruncări libere",
+   [
+    "pentru că se dau 10 puncte",
+    "nu poate",
+    "pentru că se oprește meciul"
+   ],
+   "Fiecare punct contează."
+  ],
+  [
+   "Un coleg spune: „O aruncare liberă e egală cu un coș.” Ce îi spui?",
+   "aruncarea liberă valorează 1, coșul din joc 2 sau 3",
+   [
+    "are dreptate, valorează la fel",
+    "aruncarea liberă valorează 3",
+    "nu îi spun nimic"
+   ],
+   "Valori diferite."
+  ],
+  [
+   "Un coleg spune: „Dacă e egal, meciul se termină egal.” Ce îi spui?",
+   "se joacă prelungiri de 5 minute până câștigă cineva",
+   [
+    "are dreptate, la egalitate nu câștigă nimeni",
+    "se joacă o perioadă de 8 minute",
+    "câștigă gazda"
+   ],
+   "Prelungirea decide."
+  ],
+  [
+   "Un coleg spune: „La repunere am cât timp vreau.” Ce îi spui?",
+   "ai doar 5 secunde",
+   [
+    "are dreptate, poate ține cât vrea",
+    "are 30 de secunde",
+    "are un minut"
+   ],
+   "Regula celor 5 secunde."
+  ],
+  [
+   "Ce face un jucător înțelept când primește mingea pentru repunere?",
+   "caută repede un coleg liber și pasează",
+   [
+    "numără până la zece, ca să se liniștească",
+    "aruncă direct la coș",
+    "o ține sus"
+   ],
+   "Repede și precis."
+  ],
+  [
+   "Ce poziție are jucătorul care repune față de linia de fund?",
+   "în spatele ei, în afara terenului",
+   [
+    "pe linie, cu un picior în teren și unul în afară",
+    "în mijlocul terenului",
+    "sub coș, în teren"
+   ],
+   "Din afara terenului."
+  ],
+  [
+   "Ce face un jucător dacă greșește repunerea și mingea trece la adversari?",
+   "trece repede în apărare",
+   [
+    "se oprește supărat și se ceartă cu colegii lui",
+    "iese",
+    "stă pe loc"
+   ],
+   "Jocul continuă."
+  ],
+  [
+   "De ce e bine să știi scorul și timpul rămas?",
+   "ca să alegi bine ce faci în teren",
+   [
+    "ca să te lauzi cu scorul în fața adversarilor",
+    "nu e bine",
+    "ca să te oprești din joc"
+   ],
+   "Jocul inteligent."
+  ],
+  [
+   "Ce poate face echipa care pierde cu 1 punct și are mingea, cu puțin timp rămas?",
+   "să caute un coș cu răbdare, dar repede",
+   [
+    "să aștepte finalul, fără să atace",
+    "să iasă din teren",
+    "să se certe"
+   ],
+   "Un coș o duce în avantaj."
+  ],
+  [
+   "Câte minute de joc sunt în a doua repriză, fără prelungiri?",
+   "16 minute",
+   [
+    "8 minute, cât o perioadă",
+    "32 de minute",
+    "5 minute"
+   ],
+   "Perioadele 3 și 4."
+  ],
+  [
+   "Ce urmează imediat după perioada a treia?",
+   "o pauză scurtă, apoi perioada a patra",
+   [
+    "pauza mare dintre reprize, cu odihnă și sfaturi",
+    "sfârșitul meciului",
+    "prelungirea"
+   ],
+   "Pauză scurtă."
+  ],
+  [
+   "Ce urmează imediat după perioada întâi?",
+   "o pauză scurtă, apoi perioada a doua",
+   [
+    "pauza mare dintre reprize, de jumătate de oră",
+    "sfârșitul meciului",
+    "prelungirea"
+   ],
+   "Pauză scurtă."
+  ],
+  [
+   "Ce valoare are fiecare aruncare liberă, chiar dacă primești două?",
+   "1 punct fiecare",
+   [
+    "2 puncte fiecare, ca un coș",
+    "3 puncte fiecare",
+    "prima 1, a doua 2"
+   ],
+   "Fiecare valorează 1."
+  ],
+  [
+   "Ce se întâmplă cu scorul dacă o aruncare liberă nu intră?",
+   "nu se adaugă niciun punct",
+   [
+    "se adaugă un punct, oricum",
+    "se scade un punct",
+    "se dau puncte adversarului"
+   ],
+   "Doar reușita contează."
+  ],
+  [
+   "Ce deosebește coșul de 2 de cel de 3 puncte?",
+   "locul de unde s-a aruncat",
+   [
+    "culoarea mingii folosite și numărul jucătorului",
+    "cine a pasat mingea",
+    "ora din zi"
+   ],
+   "Distanța față de linie."
+  ],
+  [
+   "Ce deosebește aruncarea liberă de un coș din joc?",
+   "se aruncă de la linie, fără apărare, și valorează 1",
+   [
+    "se aruncă din dribling, cu apărare, și valorează 3",
+    "nimic",
+    "se aruncă din afara terenului"
+   ],
+   "Diferă locul, apărarea și valoarea."
+  ],
+  [
+   "Echipa A are 28, echipa B 26. B înscrie de 3, apoi A o aruncare liberă. Cine conduce?",
+   "e egal, 29–29",
+   [
+    "conduce A, 31–26",
+    "conduce B, 29–28",
+    "conduce A, 29–26"
+   ],
+   "26 + 3 = 29; 28 + 1 = 29."
+  ],
+  [
+   "Echipa A are 10 puncte, B are 9. A înscrie de 2, B de 3. Ce scor e?",
+   "12–12",
+   [
+    "13–11",
+    "12–9",
+    "10–12"
+   ],
+   "10 + 2 = 12; 9 + 3 = 12."
+  ],
+  [
+   "De ce cronometrorul trebuie să fie atent?",
+   "timpul de joc trebuie măsurat corect",
+   [
+    "ca să poată înscrie și el, când jocul e oprit",
+    "ca să vorbească cu spectatorii",
+    "nu trebuie"
+   ],
+   "Corectitudinea meciului."
+  ],
+  [
+   "De ce cunoașterea regulamentului ajută un jucător?",
+   "joacă corect și ia decizii bune",
+   [
+    "ca să se certe mai bine cu arbitrul",
+    "nu ajută",
+    "ca să joace mai puțin"
+   ],
+   "Regulile ne ajută."
+  ],
+  [
+   "Ce înseamnă că un jucător „cunoaște regulamentul”?",
+   "știe timpul, punctele și regulile jocului",
+   [
+    "știe doar numele colegilor",
+    "știe doar unde e vestiarul",
+    "nimic"
+   ],
+   "Regulile jocului."
+  ],
+  [
+   "Câte prelungiri a avut un meci care a durat 47 de minute de joc?",
+   "trei",
+   [
+    "două, de câte 5 minute fiecare, plus o perioadă",
+    "una",
+    "cinci"
+   ],
+   "32 + 3 × 5 = 47."
+  ],
+  [
+   "Scorul e 31–31 după a doua prelungire. Ce urmează?",
+   "încă o prelungire de 5 minute",
+   [
+    "meciul se termină egal după două prelungiri",
+    "câștigă echipa care a condus la pauză",
+    "o perioadă nouă, de 8 minute"
+   ],
+   "Prelungiri până la câștigător."
+  ]
+ ]
+}

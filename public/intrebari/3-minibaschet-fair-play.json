@@ -1,0 +1,1562 @@
+{
+ "id": "3-minibaschet-fair-play",
+ "titlu": "Fair-play în minibaschet: colegi, adversari, arbitri și spectatori",
+ "clasa": 3,
+ "materie": "minibaschet",
+ "usor": [
+  [
+   "Ce înseamnă fair-play?",
+   "joc corect",
+   [
+    "joc în care câștigă cine strigă mai tare",
+    "joc fără reguli",
+    "joc doar pentru cei buni"
+   ],
+   "Respectăm regulile și oamenii."
+  ],
+  [
+   "Când respectăm fair-play-ul?",
+   "și când câștigăm, și când pierdem",
+   [
+    "doar când câștigăm, ca să ne lăudăm",
+    "doar când pierdem",
+    "niciodată"
+   ],
+   "Mereu."
+  ],
+  [
+   "Profesorul fluieră în timpul exercițiului. Ce faci?",
+   "mă opresc și ascult",
+   [
+    "continui să arunc la coș, ca să termin",
+    "strig mai tare",
+    "plec din sală"
+   ],
+   "Fluierul înseamnă stop."
+  ],
+  [
+   "Când luăm mingea în lecție?",
+   "când primim voie",
+   [
+    "oricând vrem, chiar dacă vorbește profesorul",
+    "când pleacă profesorul",
+    "niciodată"
+   ],
+   "Așteptăm voie."
+  ],
+  [
+   "Ce facem la exerciții, când sunt mulți copii?",
+   "așteptăm rândul",
+   [
+    "trecem în fața colegilor",
+    "împingem ca să ajungem primii",
+    "plecăm"
+   ],
+   "Rândul fiecăruia."
+  ],
+  [
+   "Ce facem la sfârșitul lecției?",
+   "strângem materialele",
+   [
+    "lăsăm mingile împrăștiate prin sală",
+    "plecăm fără să salutăm",
+    "aruncăm mingile în tribună"
+   ],
+   "Ordine în sală."
+  ],
+  [
+   "Ne jucăm după reguli și în curte sau în parc?",
+   "da",
+   [
+    "nu, regulile sunt doar la sală",
+    "doar dacă e profesorul de față",
+    "niciodată"
+   ],
+   "Aceleași reguli peste tot."
+  ],
+  [
+   "Ce nu facem în întreceri, chiar dacă vrem să câștigăm?",
+   "nu înșelăm",
+   [
+    "nu ne încurajăm colegii, ca să nu ne obosim",
+    "nu ascultăm arbitrul",
+    "nu alergăm"
+   ],
+   "Nu înșelăm și nu ne certăm."
+  ],
+  [
+   "Ce face fiecare jucător în echipă?",
+   "își face partea lui",
+   [
+    "stă și se uită la ceilalți",
+    "joacă doar pentru el",
+    "se ceartă"
+   ],
+   "Responsabilitatea fiecăruia."
+  ],
+  [
+   "Când câștigă echipa?",
+   "când fiecare își face partea",
+   [
+    "când joacă doar cel mai bun jucător",
+    "când se ceartă toți",
+    "când nimeni nu apără"
+   ],
+   "Împreună."
+  ],
+  [
+   "Ce cuvânt scurt spui când ești liber?",
+   "„Aici!”",
+   [
+    "„Pleacă de lângă mine!”",
+    "„Nu mă interesează!”",
+    "nimic"
+   ],
+   "Comunicare verbală."
+  ],
+  [
+   "Ce cuvânt spui unui coleg care a reușit?",
+   "„Bravo!”",
+   [
+    "„Ai avut noroc, nu te lăuda!”",
+    "„Nu contează!”",
+    "nimic"
+   ],
+   "Încurajare."
+  ],
+  [
+   "Colegul tău a ratat o aruncare. Ce îi spui?",
+   "„Nu-i nimic, data viitoare!”",
+   [
+    "„Ai ratat iar, nu mai arunca!”",
+    "„Ce prost ai aruncat!”",
+    "nimic, îl ignor"
+   ],
+   "Încurajăm."
+  ],
+  [
+   "Ce înseamnă comunicarea nonverbală?",
+   "gesturi și privire, fără cuvinte",
+   [
+    "cuvinte strigate cât mai tare",
+    "scrisori trimise colegilor",
+    "nimic"
+   ],
+   "Fără cuvinte."
+  ],
+  [
+   "Ce gest faci ca să ceri mingea?",
+   "ridic mâna",
+   [
+    "mă întorc cu spatele",
+    "închid ochii",
+    "mă așez"
+   ],
+   "Mâna sus."
+  ],
+  [
+   "Ce gest arată „bravo” fără cuvinte?",
+   "degetul mare ridicat",
+   [
+    "un pumn strâns spre coleg",
+    "o privire supărată",
+    "nimic"
+   ],
+   "Degetul mare."
+  ],
+  [
+   "Ce facem cu un coleg după o fază reușită?",
+   "batem palma",
+   [
+    "îl împingem, de bucurie",
+    "ne certăm cine a reușit",
+    "nimic"
+   ],
+   "Bucuria împărtășită."
+  ],
+  [
+   "Ce facem înainte de pasă?",
+   "ne uităm la coleg",
+   [
+    "închidem ochii",
+    "ne uităm la tribună",
+    "ne întoarcem cu spatele"
+   ],
+   "Privirea anunță pasa."
+  ],
+  [
+   "Pe cine respectăm la minibaschet?",
+   "colegii, adversarii, arbitrii și spectatorii",
+   [
+    "doar colegii din echipa noastră",
+    "doar arbitrii",
+    "doar pe cei care câștigă"
+   ],
+   "Pe toată lumea."
+  ],
+  [
+   "De ce respectăm adversarii?",
+   "fără ei n-ar exista meciul",
+   [
+    "pentru că așa ne lasă să câștigăm",
+    "pentru că sunt mai mari",
+    "nu-i respectăm"
+   ],
+   "Meciul e cu ei."
+  ],
+  [
+   "Un adversar a căzut lângă tine. Ce faci?",
+   "îl ajut să se ridice",
+   [
+    "râd de el",
+    "iau mingea și fug",
+    "trec peste el"
+   ],
+   "Ajutăm."
+  ],
+  [
+   "Râdem de cineva care greșește?",
+   "nu",
+   [
+    "da, dacă e adversar",
+    "da, dacă a greșit de mai multe ori",
+    "da, oricând"
+   ],
+   "Nu râdem de nimeni."
+  ],
+  [
+   "Ce le spunem spectatorilor?",
+   "le mulțumim că ne încurajează",
+   [
+    "le strigăm să tacă",
+    "le aruncăm mingea",
+    "nimic"
+   ],
+   "Respect pentru spectatori."
+  ],
+  [
+   "Ce facem la sfârșitul meciului?",
+   "strângem mâna adversarilor",
+   [
+    "plecăm imediat, fără să salutăm",
+    "ne certăm cu adversarii",
+    "ne lăudăm"
+   ],
+   "Felicităm adversarii."
+  ],
+  [
+   "Strângem mâna doar când câștigăm?",
+   "nu, oricare ar fi scorul",
+   [
+    "da, doar când câștigăm",
+    "da, doar când pierdem",
+    "niciodată"
+   ],
+   "Oricare ar fi scorul."
+  ],
+  [
+   "Ce face cine câștigă?",
+   "nu se laudă",
+   [
+    "râde de cei care au pierdut",
+    "strigă la ei",
+    "pleacă fără să salute"
+   ],
+   "Câștigăm cu modestie."
+  ],
+  [
+   "Ce face cine pierde?",
+   "nu se supără pe ceilalți",
+   [
+    "se ceartă cu arbitrul",
+    "aruncă mingea supărat",
+    "nu mai salută"
+   ],
+   "Pierdem frumos."
+  ],
+  [
+   "Cine conduce meciul?",
+   "arbitrul",
+   [
+    "căpitanul echipei care conduce la scor",
+    "spectatorii",
+    "antrenorul advers"
+   ],
+   "Arbitrul."
+  ],
+  [
+   "Ce face arbitrul?",
+   "fluieră și arată prin semne ce s-a întâmplat",
+   [
+    "aruncă la coș pentru o echipă",
+    "joacă pentru gazde",
+    "doar privește"
+   ],
+   "Conduce jocul."
+  ],
+  [
+   "Ce facem cu decizia arbitrului?",
+   "o acceptăm",
+   [
+    "o schimbăm noi",
+    "ne certăm până o schimbă",
+    "o ignorăm"
+   ],
+   "Decizia se acceptă."
+  ],
+  [
+   "Strigăm la arbitru?",
+   "nu",
+   [
+    "da, dacă greșește",
+    "da, oricând",
+    "da, dacă pierdem"
+   ],
+   "Nu strigăm."
+  ],
+  [
+   "Arbitrul a fluierat o greșeală pe care tu n-ai văzut-o. Ce faci?",
+   "accept decizia și joc mai departe",
+   [
+    "mă cert cu arbitrul",
+    "arunc mingea supărat",
+    "plec"
+   ],
+   "Acceptăm."
+  ],
+  [
+   "Cine vorbește politicos cu arbitrul în numele echipei?",
+   "căpitanul",
+   [
+    "fiecare jucător, strigând deodată",
+    "spectatorii",
+    "jucătorul supărat"
+   ],
+   "Căpitanul."
+  ],
+  [
+   "Ce face căpitanul la începutul meciului?",
+   "salută adversarii și arbitrii",
+   [
+    "aruncă primul la coș",
+    "stă pe bancă",
+    "se ceartă"
+   ],
+   "Salutul."
+  ],
+  [
+   "Ce face căpitanul în timpul meciului?",
+   "își încurajează colegii",
+   [
+    "ceartă colegii care greșesc",
+    "stă și privește",
+    "nimic"
+   ],
+   "Încurajează."
+  ],
+  [
+   "Cine poate fi căpitan la ora de sport?",
+   "fiecare, pe rând",
+   [
+    "doar cel mai înalt copil",
+    "doar cel mai bun",
+    "doar profesorul"
+   ],
+   "Pe rând."
+  ],
+  [
+   "Cine poate fi arbitru la ora de sport?",
+   "fiecare copil, pe rând",
+   [
+    "doar profesorul, mereu",
+    "doar căpitanul",
+    "nimeni"
+   ],
+   "Rol de arbitru."
+  ],
+  [
+   "Fair-play înseamnă să respectăm regulile.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Joc corect."
+  ],
+  [
+   "Putem înșela dacă vrem mult să câștigăm.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu înșelăm."
+  ],
+  [
+   "Decizia arbitrului se acceptă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Chiar dacă nu ne place."
+  ],
+  [
+   "Ne certăm colegii pentru greșeli.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Îi încurajăm."
+  ],
+  [
+   "Strângem mâna adversarilor la final.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Oricare ar fi scorul."
+  ],
+  [
+   "Ce facem când profesorul explică un exercițiu?",
+   "ascultăm",
+   [
+    "vorbim cu colegul",
+    "aruncăm la coș",
+    "plecăm"
+   ],
+   "Ascultăm indicațiile."
+  ],
+  [
+   "Ce facem cu mingea când profesorul vorbește?",
+   "o ținem liniștiți",
+   [
+    "o batem de podea fără oprire",
+    "o aruncăm în colegi",
+    "o lovim cu piciorul"
+   ],
+   "Liniște cu mingea."
+  ],
+  [
+   "Ce înseamnă să fii un coleg bun?",
+   "să-i încurajezi și să-i ajuți pe ceilalți",
+   [
+    "să joci doar pentru tine",
+    "să râzi de greșeli",
+    "să te cerți"
+   ],
+   "Coleg bun."
+  ],
+  [
+   "Ce faci dacă un coleg nou nu știe regulile?",
+   "îi explic frumos",
+   [
+    "râd de el",
+    "îl las singur",
+    "îi spun să plece"
+   ],
+   "Ne ajutăm."
+  ],
+  [
+   "Ce faci dacă ai lovit fără să vrei un coleg?",
+   "îmi cer scuze",
+   [
+    "fac pe neștiutorul",
+    "râd",
+    "fug"
+   ],
+   "Scuzele contează."
+  ],
+  [
+   "Ce faci după un meci pierdut?",
+   "felicit adversarii și învăț din greșeli",
+   [
+    "plâng și nu mai vreau să joc",
+    "dau vina pe colegi",
+    "mă cert cu arbitrul"
+   ],
+   "Pierdem frumos."
+  ],
+  [
+   "Ce faci după un meci câștigat?",
+   "felicit și adversarii, și colegii",
+   [
+    "râd de adversari",
+    "mă laud că sunt cel mai bun",
+    "plec fără să salut"
+   ],
+   "Câștigăm frumos."
+  ],
+  [
+   "Cum ne purtăm cu spectatorii adverși?",
+   "cu respect",
+   [
+    "le strigăm vorbe urâte",
+    "îi ignorăm cu dispreț",
+    "le aruncăm mingea"
+   ],
+   "Respect pentru toți."
+  ],
+  [
+   "Cine se bucură de un joc fair-play?",
+   "toată lumea",
+   [
+    "doar echipa care câștigă",
+    "nimeni",
+    "doar arbitrul"
+   ],
+   "Toți câștigă din respect."
+  ],
+  [
+   "Ce gest facem când greșim și arbitrul fluieră?",
+   "ridicăm mâna",
+   [
+    "ne întoarcem cu spatele",
+    "ne ascundem",
+    "dăm din umeri supărați"
+   ],
+   "Recunoaștem greșeala."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce ascultăm fluierul profesorului?",
+   "ne oprim la timp și lucrăm în siguranță",
+   [
+    "ca să facem zgomot împreună cu el, în ritmul fluierului",
+    "pentru că fluierul e o jucărie",
+    "nu-l ascultăm"
+   ],
+   "Ordine și siguranță."
+  ],
+  [
+   "De ce așteptăm rândul la exerciții?",
+   "fiecare are șansa lui și nu ne lovim",
+   [
+    "ca să pierdem timp până se termină ora de sport",
+    "pentru că suntem obosiți",
+    "nu așteptăm"
+   ],
+   "Rândul e corect."
+  ],
+  [
+   "De ce strângem materialele la final?",
+   "sala rămâne în ordine pentru alții",
+   [
+    "pentru că profesorul nu vrea să le strângă",
+    "ca să le luăm acasă",
+    "nu le strângem"
+   ],
+   "Responsabilitate."
+  ],
+  [
+   "De ce ne jucăm după reguli și în parc?",
+   "fair-play-ul nu ține doar de sală",
+   [
+    "pentru că acolo ne vede profesorul",
+    "pentru că în parc e mai greu",
+    "nu ne jucăm după reguli"
+   ],
+   "Peste tot."
+  ],
+  [
+   "Ce înseamnă „responsabilitate în echipă”?",
+   "fiecare face sarcina lui pentru echipă",
+   [
+    "fiecare face ce vrea el, fără să se uite la ceilalți",
+    "doar căpitanul face ceva",
+    "nimic"
+   ],
+   "Partea fiecăruia."
+  ],
+  [
+   "Ce responsabilitate are un apărător?",
+   "să-și păzească atacantul",
+   [
+    "să arunce mereu la coș",
+    "să stea pe bancă",
+    "să arbitreze"
+   ],
+   "Fiecare cu rolul lui."
+  ],
+  [
+   "Ce responsabilitate are atacantul cu mingea?",
+   "să paseze colegului liber sau să arunce bine",
+   [
+    "să țină mingea cât mai mult, ca să nu o piardă niciodată",
+    "să o dea adversarului",
+    "să o arunce în tribună"
+   ],
+   "Alegerea bună."
+  ],
+  [
+   "Ce responsabilitate au toți jucătorii?",
+   "să se încurajeze",
+   [
+    "să se certe",
+    "să joace doar pentru ei",
+    "să nu vorbească"
+   ],
+   "Toți se încurajează."
+  ],
+  [
+   "De ce încurajarea ajută un coleg?",
+   "îl face să încerce iar",
+   [
+    "îl face să renunțe și să nu mai încerce",
+    "îl supără",
+    "nu ajută"
+   ],
+   "Curaj pentru o nouă încercare."
+  ],
+  [
+   "De ce nu certăm pe nimeni pentru o greșeală?",
+   "toți greșim și învățăm",
+   [
+    "pentru că certatul aduce puncte",
+    "pentru că nu ne pasă",
+    "ba îi certăm"
+   ],
+   "Greșelile ne învață."
+  ],
+  [
+   "Ce exemplu de comunicare verbală e bun în joc?",
+   "„Liber!”",
+   [
+    "o fluierătură lungă, fără cuvinte",
+    "o privire supărată",
+    "un gest urât"
+   ],
+   "Cuvinte scurte."
+  ],
+  [
+   "Ce exemplu de comunicare nonverbală e bun?",
+   "bat palma cu colegul",
+   [
+    "strig „Aici!”",
+    "spun „Bravo!”",
+    "cânt"
+   ],
+   "Fără cuvinte."
+  ],
+  [
+   "De ce cuvintele din joc sunt scurte?",
+   "jocul e rapid",
+   [
+    "ca să nu ne audă nimeni",
+    "pentru că nu știm cuvinte lungi",
+    "fără motiv"
+   ],
+   "Comunicare rapidă."
+  ],
+  [
+   "De ce ne uităm la coleg înainte de pasă?",
+   "ca să știe că vine mingea",
+   [
+    "ca să-l încurcăm și să nu știe ce urmează",
+    "ca să-l speriem",
+    "nu ne uităm"
+   ],
+   "Privirea comunică."
+  ],
+  [
+   "De ce ridicăm mâna când suntem liberi?",
+   "colegul vede unde să paseze",
+   [
+    "ca să salutăm tribuna și pe părinții noștri",
+    "ca să cerem pauză",
+    "fără motiv"
+   ],
+   "Gestul cere mingea."
+  ],
+  [
+   "Ce înseamnă „atitudine de respect”?",
+   "ne purtăm frumos cu toți",
+   [
+    "ne purtăm frumos doar cu prietenii",
+    "strigăm la cine greșește",
+    "nimic"
+   ],
+   "Respect pentru toți."
+  ],
+  [
+   "De ce fără adversari n-ar exista meciul?",
+   "nu am avea cu cine juca",
+   [
+    "pentru că adversarii aduc mingea",
+    "pentru că ei arbitrează",
+    "ar exista oricum"
+   ],
+   "Respectăm adversarii."
+  ],
+  [
+   "Ce faci dacă adversarul tău e mai slab decât tine?",
+   "joc corect și nu râd de el",
+   [
+    "râd de el ca să-l supăr",
+    "îl împing",
+    "nu mai joc"
+   ],
+   "Respect."
+  ],
+  [
+   "Ce faci dacă adversarul tău e mai bun decât tine?",
+   "joc cu curaj și învăț de la el",
+   [
+    "mă supăr, mă opresc și plec de pe teren",
+    "îl împing ca să-l opresc",
+    "mă cert cu el"
+   ],
+   "Învățăm."
+  ],
+  [
+   "De ce le mulțumim spectatorilor?",
+   "ne încurajează și se bucură cu noi",
+   [
+    "pentru că plătesc arbitrul",
+    "pentru că ne aruncă mingi",
+    "nu le mulțumim"
+   ],
+   "Recunoștință."
+  ],
+  [
+   "Ce face un spectator fair-play?",
+   "încurajează frumos, fără vorbe urâte",
+   [
+    "strigă la arbitru de fiecare dată când fluieră",
+    "jignește adversarii",
+    "aruncă lucruri pe teren"
+   ],
+   "Și spectatorii au reguli."
+  ],
+  [
+   "De ce strângem mâna la final, oricare ar fi scorul?",
+   "respectăm jocul și adversarii",
+   [
+    "ca să vedem cine e mai puternic",
+    "pentru că așa câștigăm puncte",
+    "nu strângem"
+   ],
+   "Respect la final."
+  ],
+  [
+   "Ce înseamnă „să câștigi cu modestie”?",
+   "să te bucuri fără să râzi de ceilalți",
+   [
+    "să te lauzi în fața tuturor că ești cel mai bun",
+    "să râzi de cei care au pierdut",
+    "să pleci fără să saluți"
+   ],
+   "Modestia."
+  ],
+  [
+   "Ce înseamnă „să pierzi frumos”?",
+   "să-i feliciți pe câștigători",
+   [
+    "să te cerți cu arbitrul, dar politicos",
+    "să dai vina pe colegi",
+    "să pleci supărat"
+   ],
+   "Pierdem cu demnitate."
+  ],
+  [
+   "De ce arbitrul arată prin semne ce s-a întâmplat?",
+   "ca toți să înțeleagă decizia",
+   [
+    "ca să danseze și să-i înveselească pe spectatori",
+    "ca să salute",
+    "fără motiv"
+   ],
+   "Semnele explică."
+  ],
+  [
+   "De ce acceptăm decizia arbitrului chiar dacă nu ne place?",
+   "arbitrul conduce jocul și jocul continuă",
+   [
+    "pentru că arbitrul e mai mare decât noi și ne e frică",
+    "pentru că ne e frică",
+    "nu o acceptăm"
+   ],
+   "Respect pentru arbitru."
+  ],
+  [
+   "Ce poate face echipa dacă are o întrebare pentru arbitru?",
+   "căpitanul vorbește politicos cu el",
+   [
+    "toată echipa strigă deodată, ca să fie auzită mai bine",
+    "spectatorii strigă",
+    "nimic"
+   ],
+   "Căpitanul vorbește."
+  ],
+  [
+   "Cum vorbește căpitanul cu arbitrul?",
+   "politicos și calm",
+   [
+    "strigând și gesticulând",
+    "jignind",
+    "nu vorbește"
+   ],
+   "Politețea."
+  ],
+  [
+   "Ce face căpitanul la sfârșitul meciului?",
+   "salută adversarii și arbitrii",
+   [
+    "pleacă primul din sală",
+    "se ceartă cu arbitrul",
+    "se laudă"
+   ],
+   "Salutul de final."
+  ],
+  [
+   "De ce fiecare copil poate fi pe rând căpitan?",
+   "toți învață să conducă și să încurajeze",
+   [
+    "pentru că căpitanul nu contează",
+    "ca să se certe",
+    "fără motiv"
+   ],
+   "Fiecare învață rolul."
+  ],
+  [
+   "De ce e bine să fii și arbitru la ora de sport?",
+   "înțelegi mai bine regulile și pe arbitri",
+   [
+    "ca să poți câștiga meciul pentru echipa ta",
+    "ca să nu mai joci",
+    "nu e bine"
+   ],
+   "Învățăm din rolul de arbitru."
+  ],
+  [
+   "Ce face un copil care arbitrează la ora de sport?",
+   "fluieră corect, pentru ambele echipe",
+   [
+    "fluieră doar pentru prietenii lui, ca să-i ajute",
+    "nu fluieră nimic",
+    "joacă și el"
+   ],
+   "Arbitru corect."
+  ],
+  [
+   "Ce greșeală face un arbitru care ține cu o echipă?",
+   "nu mai e corect",
+   [
+    "arbitrează perfect",
+    "nu greșește",
+    "ajută jocul"
+   ],
+   "Arbitrul e neutru."
+  ],
+  [
+   "Ce înseamnă că arbitrul e „neutru”?",
+   "nu ține cu nicio echipă",
+   [
+    "ține cu echipa gazdă",
+    "ține cu echipa care pierde",
+    "nu fluieră"
+   ],
+   "Corect pentru toți."
+  ],
+  [
+   "Un coleg înjură după o greșeală. Ce faci?",
+   "îi spun calm că nu e frumos",
+   [
+    "înjur și eu",
+    "râd",
+    "îl împing"
+   ],
+   "Vorbim frumos."
+  ],
+  [
+   "Un coleg vrea să trișeze la un exercițiu. Ce faci?",
+   "îi spun că jucăm corect",
+   [
+    "trișez și eu",
+    "îl laud",
+    "nu spun nimic, niciodată"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Ce faci dacă ai atins mingea ultimul înainte să iasă și arbitrul n-a văzut?",
+   "spun sincer",
+   [
+    "tac și profit",
+    "mă cert cu adversarul",
+    "fug"
+   ],
+   "Sinceritatea e fair-play."
+  ],
+  [
+   "Ce faci dacă ai câștigat o întrecere la lecție?",
+   "îi felicit și pe ceilalți",
+   [
+    "râd de ei",
+    "mă laud mult",
+    "plec"
+   ],
+   "Câștigăm frumos."
+  ],
+  [
+   "Ce face un jucător fair-play când adversarul e accidentat ușor?",
+   "se oprește și cheamă ajutorul",
+   [
+    "continuă să joace, ca să înscrie",
+    "râde",
+    "pleacă"
+   ],
+   "Siguranța înainte de joc."
+  ],
+  [
+   "Ce face echipa când un coleg e trist după o greșeală?",
+   "îl încurajează",
+   [
+    "râde de el",
+    "îl ignoră",
+    "îl ceartă"
+   ],
+   "Echipa e unită."
+  ],
+  [
+   "Cum arată un coleg că e atent la tine, fără cuvinte?",
+   "se uită la tine și dă din cap",
+   [
+    "se uită în altă parte",
+    "stă cu spatele",
+    "închide ochii"
+   ],
+   "Comunicare nonverbală."
+  ],
+  [
+   "Ce face un jucător care primește o pasă bună?",
+   "îi mulțumește colegului",
+   [
+    "se laudă singur",
+    "nu spune nimic, niciodată",
+    "se supără"
+   ],
+   "Recunoștință."
+  ],
+  [
+   "Ce face un jucător care a pierdut mingea?",
+   "trece în apărare, fără să se supere",
+   [
+    "se ceartă cu colegul care i-a pasat",
+    "se oprește",
+    "plânge"
+   ],
+   "Jocul continuă."
+  ],
+  [
+   "De ce comportamentul din lecție contează?",
+   "lucrăm în siguranță și învățăm mai bine",
+   [
+    "pentru că profesorul ne dă note doar pentru asta",
+    "nu contează",
+    "ca să ne plictisim"
+   ],
+   "Ordine și învățare."
+  ],
+  [
+   "Ce face un copil care vine târziu la lecție?",
+   "își cere scuze și se alătură liniștit",
+   [
+    "intră alergând și strigând, ca să-l vadă toți",
+    "nu spune nimic și deranjează",
+    "pleacă"
+   ],
+   "Respect pentru grup."
+  ],
+  [
+   "Cum ne purtăm în vestiar?",
+   "ordonat și politicos",
+   [
+    "aruncăm lucrurile colegilor",
+    "strigăm și alergăm",
+    "ne certăm"
+   ],
+   "Comportament și în afara terenului."
+  ],
+  [
+   "Ce înseamnă comportament „în afara lecției”?",
+   "cum ne purtăm înainte și după oră, și în timpul liber",
+   [
+    "doar cum ne purtăm în timpul exercițiilor",
+    "nimic",
+    "doar în vacanță"
+   ],
+   "Peste tot."
+  ],
+  [
+   "Ce face un jucător care nu a fost ales primul în echipă?",
+   "joacă cu bucurie oricum",
+   [
+    "se supără și nu mai joacă",
+    "râde de cei aleși",
+    "pleacă"
+   ],
+   "Fiecare contează."
+  ],
+  [
+   "Ce faci când alegi coechipieri la ora de sport?",
+   "sunt corect și nu jignesc pe nimeni",
+   [
+    "îi aleg doar pe prieteni și râd de ceilalți",
+    "nu aleg pe nimeni",
+    "mă cert"
+   ],
+   "Respect la alegere."
+  ],
+  [
+   "Ce face o echipă fair-play după un coș primit?",
+   "se încurajează și continuă",
+   [
+    "se ceartă cine e de vină pentru coșul primit",
+    "renunță",
+    "strigă la arbitru"
+   ],
+   "Mergem mai departe."
+  ],
+  [
+   "Ce înseamnă „parteneri de întrecere”?",
+   "adversarii cu care jucăm",
+   [
+    "colegii care stau pe bancă",
+    "spectatorii",
+    "arbitrii"
+   ],
+   "Adversarii sunt parteneri."
+  ],
+  [
+   "De ce adversarii se numesc și „parteneri de întrecere”?",
+   "jucăm împreună același joc",
+   [
+    "pentru că joacă în echipa noastră",
+    "pentru că ne ajută să înscriem",
+    "fără motiv"
+   ],
+   "Fără ei nu e joc."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce combinație arată un comportament fair-play?",
+   "ascult arbitrul, încurajez colegii, strâng mâna la final",
+   [
+    "strig la arbitru, cert colegii, plec fără salut",
+    "trișez, râd, mă laud",
+    "niciuna"
+   ],
+   "Fair-play complet."
+  ],
+  [
+   "Ce combinație nu e fair-play?",
+   "câștig – râd de adversari",
+   [
+    "pierd – felicit adversarii",
+    "greșesc – ridic mâna",
+    "colegul ratează – îl încurajez"
+   ],
+   "Râsul de adversari nu e fair-play."
+  ],
+  [
+   "Ce leagă fair-play-ul de regulament?",
+   "fair-play-ul înseamnă și respectarea regulilor",
+   [
+    "nu au nicio legătură una cu alta",
+    "regulamentul interzice fair-play-ul",
+    "fair-play-ul e doar pentru spectatori"
+   ],
+   "Regulile sunt baza."
+  ],
+  [
+   "De ce fair-play-ul e mai mult decât respectarea regulilor?",
+   "înseamnă și respect pentru oameni",
+   [
+    "pentru că regulile nu contează deloc la minibaschet",
+    "nu e mai mult",
+    "pentru că e doar despre scor"
+   ],
+   "Reguli și oameni."
+  ],
+  [
+   "Arbitrul greșește clar o decizie împotriva ta. Ce faci?",
+   "accept, iar căpitanul poate întreba politicos",
+   [
+    "strig la el până o schimbă",
+    "refuz să mai joc",
+    "împing un adversar"
+   ],
+   "Calm și respect."
+  ],
+  [
+   "De ce nu strigăm la arbitru nici când greșește?",
+   "și arbitrii greșesc; respectul rămâne",
+   [
+    "pentru că arbitrul oricum nu aude, din cauza zgomotului",
+    "pentru că e interzis să vorbim",
+    "ba strigăm"
+   ],
+   "Toți greșim."
+  ],
+  [
+   "Ce faci dacă un coechipier strigă la arbitru?",
+   "îl liniștesc și îi amintesc de fair-play",
+   [
+    "strig și eu, ca să fim mai mulți și să schimbe decizia",
+    "îl aplaud",
+    "nu fac nimic, niciodată"
+   ],
+   "Ne ajutăm."
+  ],
+  [
+   "Ce rol are căpitanul când echipa e supărată pe o decizie?",
+   "îi liniștește pe colegi",
+   [
+    "îi încurajează să strige",
+    "pleacă din teren",
+    "se ceartă primul"
+   ],
+   "Căpitanul dă exemplu."
+  ],
+  [
+   "De ce căpitanul trebuie să dea exemplu?",
+   "colegii îl urmează",
+   [
+    "pentru că e cel mai înalt",
+    "pentru că așa câștigă",
+    "nu trebuie"
+   ],
+   "Exemplul contează."
+  ],
+  [
+   "Ce greșeală face un căpitan care se ceartă cu arbitrul?",
+   "dă un exemplu rău echipei",
+   [
+    "nu greșește, apără echipa așa cum trebuie un căpitan",
+    "nu greșește",
+    "ajută echipa"
+   ],
+   "Căpitanul e politicos."
+  ],
+  [
+   "Cum arată un arbitru corect la ora de sport?",
+   "fluieră la fel pentru ambele echipe",
+   [
+    "fluieră doar greșelile adversarilor prietenilor lui",
+    "nu fluieră nimic",
+    "fluieră la întâmplare"
+   ],
+   "Corectitudinea."
+  ],
+  [
+   "Ce înveți când ești arbitru la ora de sport?",
+   "cât de greu e să decizi repede și corect",
+   [
+    "că arbitrul are mereu dreptate, oricât ar greși",
+    "că regulile nu contează",
+    "nimic"
+   ],
+   "Înțelegem arbitrii."
+  ],
+  [
+   "De ce un copil care a fost arbitru respectă mai mult arbitrii?",
+   "a simțit cât e de greu",
+   [
+    "pentru că a primit un premiu",
+    "pentru că nu mai joacă",
+    "nu respectă"
+   ],
+   "Experiența ajută."
+  ],
+  [
+   "Ce combinație e comunicare verbală?",
+   "„Aici!”, „Liber!”, „Bravo!”",
+   [
+    "mâna sus, degetul mare, privirea",
+    "bătutul palmei",
+    "niciuna"
+   ],
+   "Cuvinte."
+  ],
+  [
+   "Ce combinație e comunicare nonverbală?",
+   "mâna sus, degetul mare, privirea",
+   [
+    "„Aici!”, „Liber!”, „Bravo!”, spuse cu voce tare",
+    "cântecul echipei",
+    "niciuna"
+   ],
+   "Gesturi."
+  ],
+  [
+   "Ce exemplu amestecă verbal și nonverbal?",
+   "ridic mâna și strig „Aici!”",
+   [
+    "mă uit la coleg în tăcere, fără niciun gest",
+    "spun „Bravo!” fără gest",
+    "nimic"
+   ],
+   "Amândouă deodată."
+  ],
+  [
+   "De ce comunicarea nonverbală e utilă în sala zgomotoasă?",
+   "colegii văd gestul chiar dacă nu aud",
+   [
+    "pentru că vorbele sunt interzise în timpul meciului",
+    "nu e utilă",
+    "pentru că așa e mai frumos"
+   ],
+   "Gesturile se văd."
+  ],
+  [
+   "Ce greșeală face un jucător care nu comunică deloc cu colegii?",
+   "colegii nu știu ce vrea să facă",
+   [
+    "joacă perfect, fără să spună nimic",
+    "nu greșește",
+    "ajută cel mai mult"
+   ],
+   "Comunicarea organizează jocul."
+  ],
+  [
+   "Ce greșeală face un jucător care strigă tot timpul la colegi?",
+   "îi încurcă și îi supără",
+   [
+    "îi ajută să joace mai bine",
+    "nu greșește",
+    "ajută echipa"
+   ],
+   "Comunicare scurtă și frumoasă."
+  ],
+  [
+   "Ce diferență e între încurajare și ceartă?",
+   "încurajarea dă curaj, cearta îl ia",
+   [
+    "sunt același lucru",
+    "cearta ajută mai mult",
+    "nu e nicio diferență"
+   ],
+   "Încurajăm."
+  ],
+  [
+   "Un coleg ratează ultima aruncare și echipa pierde. Ce faci?",
+   "îl încurajez; am pierdut împreună",
+   [
+    "îi spun că din cauza lui am pierdut",
+    "râd de el",
+    "nu-i mai vorbesc"
+   ],
+   "Pierdem împreună."
+  ],
+  [
+   "De ce spunem „am pierdut împreună”, nu „din cauza lui”?",
+   "rezultatul e al întregii echipe",
+   [
+    "pentru că el n-a jucat deloc în meciul acela",
+    "pentru că așa e mai ușor",
+    "nu spunem"
+   ],
+   "Echipa e una."
+  ],
+  [
+   "Ce faci dacă echipa ta câștigă la diferență mare?",
+   "joc corect și respect adversarii",
+   [
+    "râd de adversari la fiecare coș, ca să se știe",
+    "mă laud",
+    "nu mai joc serios"
+   ],
+   "Respect și la scor mare."
+  ],
+  [
+   "Ce faci dacă echipa ta pierde la diferență mare?",
+   "joc până la final cu bucurie",
+   [
+    "renunț și mă așez pe bancă, oricum am pierdut",
+    "mă cert cu colegii",
+    "plec"
+   ],
+   "Jucăm până la final."
+  ],
+  [
+   "De ce jucăm serios până la final, chiar dacă scorul e clar?",
+   "respectăm jocul și adversarii",
+   [
+    "ca să-i supărăm pe adversari",
+    "pentru că așa câștigăm puncte",
+    "nu jucăm"
+   ],
+   "Respect pentru joc."
+  ],
+  [
+   "Un adversar te împinge, iar arbitrul nu vede. Ce faci?",
+   "rămân calm și joc mai departe",
+   [
+    "îl împing și eu, mai tare, ca să fim chit",
+    "mă cert cu el",
+    "plec"
+   ],
+   "Nu răspundem cu greșeli."
+  ],
+  [
+   "De ce nu răspundem la o greșeală cu altă greșeală?",
+   "jocul ar deveni urât și periculos",
+   [
+    "pentru că așa câștigăm mai ușor meciul",
+    "ba răspundem",
+    "pentru că arbitrul vede"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Ce face un jucător fair-play când adversarul face o fază frumoasă?",
+   "îl apreciază",
+   [
+    "se supără",
+    "îl jignește",
+    "se preface că n-a văzut"
+   ],
+   "Apreciem frumosul."
+  ],
+  [
+   "De ce apreciem și fazele frumoase ale adversarilor?",
+   "respectăm efortul tuturor",
+   [
+    "pentru că așa câștigăm",
+    "pentru că ne cer ei",
+    "nu apreciem"
+   ],
+   "Sportul ne unește."
+  ],
+  [
+   "Ce face un spectator când echipa lui pierde?",
+   "încurajează în continuare",
+   [
+    "strigă la arbitru, pentru că sigur e vina lui",
+    "pleacă supărat",
+    "jignește jucătorii"
+   ],
+   "Spectatori fair-play."
+  ],
+  [
+   "Ce face un părinte fair-play la meci?",
+   "încurajează toți copiii, fără să strige la arbitru",
+   [
+    "strigă la copiii adverși și dă indicații arbitrului",
+    "dă indicații arbitrului",
+    "ceartă copilul care greșește"
+   ],
+   "Și adulții au fair-play."
+  ],
+  [
+   "Ce legătură are fair-play-ul cu siguranța?",
+   "jocul corect evită loviturile și accidentele",
+   [
+    "nu au nicio legătură una cu alta",
+    "fair-play-ul aduce accidente",
+    "siguranța nu contează"
+   ],
+   "Joc corect, joc sigur."
+  ],
+  [
+   "Ce legătură are fair-play-ul cu prietenia?",
+   "ne face prieteni și cu adversarii",
+   [
+    "ne face să ne certăm cu toți, și cu colegii",
+    "nu au legătură",
+    "ne face să pierdem prieteni"
+   ],
+   "Sportul aduce prieteni."
+  ],
+  [
+   "De ce un meci fără fair-play nu mai e plăcut?",
+   "apar certuri, supărări și pericole",
+   [
+    "pentru că se înscriu mai multe coșuri",
+    "e chiar mai plăcut",
+    "pentru că arbitrul pleacă"
+   ],
+   "Fair-play-ul face jocul frumos."
+  ],
+  [
+   "Ce înseamnă să fii responsabil în echipă?",
+   "să-ți faci sarcina și să-ți ajuți colegii",
+   [
+    "să faci doar ce îți place",
+    "să aștepți să facă alții",
+    "nimic"
+   ],
+   "Responsabilitate."
+  ],
+  [
+   "Ce face un jucător care și-a pierdut atacantul în apărare?",
+   "aleargă înapoi și strigă „Ajutor!”",
+   [
+    "se oprește și dă vina pe colegii care nu l-au ajutat",
+    "pleacă din teren",
+    "nu face nimic"
+   ],
+   "Își asumă și cere ajutor."
+  ],
+  [
+   "De ce un jucător își recunoaște greșeala?",
+   "e corect și echipa poate repara",
+   [
+    "ca să fie certat",
+    "nu e nevoie",
+    "pentru că așa câștigă puncte"
+   ],
+   "Sinceritatea."
+  ],
+  [
+   "Ce face un jucător care vede că un coleg e lăsat deoparte?",
+   "îl cheamă în joc și îi pasează",
+   [
+    "îl ignoră și el",
+    "râde de el",
+    "îi spune să plece"
+   ],
+   "Toți fac parte din joc."
+  ],
+  [
+   "De ce e important ca toți colegii să fie incluși în joc?",
+   "toți au dreptul să joace și să se bucure",
+   [
+    "pentru că așa e mai greu pentru adversari să ne păzească",
+    "nu e important",
+    "ca să pierdem"
+   ],
+   "Joc pentru toți."
+  ],
+  [
+   "Ce face un copil care câștigă un premiu cu echipa?",
+   "mulțumește colegilor și profesorului",
+   [
+    "spune tuturor că a câștigat singur, fără ajutorul nimănui",
+    "râde de echipele care au pierdut",
+    "nu spune nimic"
+   ],
+   "Recunoștință."
+  ],
+  [
+   "Ce greșeală face un jucător care spune „Eu am câștigat meciul”?",
+   "uită că echipa a câștigat împreună",
+   [
+    "spune adevărul, pentru că el a înscris cele mai multe coșuri",
+    "nu greșește",
+    "ajută echipa"
+   ],
+   "Echipa câștigă."
+  ],
+  [
+   "Ce înseamnă „comportament în întreceri”?",
+   "cum ne purtăm la meciuri și concursuri",
+   [
+    "doar cum ne purtăm la cantină, după concurs",
+    "doar cum ne purtăm acasă",
+    "nimic"
+   ],
+   "La întreceri."
+  ],
+  [
+   "De ce la întreceri e mai greu să fim fair-play?",
+   "vrem mult să câștigăm și ne emoționăm",
+   [
+    "pentru că acolo nu există reguli",
+    "nu e mai greu",
+    "pentru că nu vine arbitrul"
+   ],
+   "Emoțiile ne pun la încercare."
+  ],
+  [
+   "Ce te ajută să rămâi calm la o întrecere?",
+   "să respir adânc și să mă gândesc la joc",
+   [
+    "să strig la toată lumea, ca să scap de emoții",
+    "să mă cert cu arbitrul",
+    "să plec"
+   ],
+   "Calmul."
+  ],
+  [
+   "Un coleg îți spune: „Hai să ne prefacem că am fost loviți.” Ce îi răspunzi?",
+   "nu, asta înseamnă să înșelăm",
+   [
+    "da, e o idee bună",
+    "da, dar doar o dată",
+    "nu-i răspund"
+   ],
+   "Nu înșelăm."
+  ],
+  [
+   "De ce prefăcutul că ai fost lovit nu e fair-play?",
+   "e o înșelătorie",
+   [
+    "pentru că doare",
+    "pentru că e obositor",
+    "e fair-play"
+   ],
+   "Nu ne prefacem."
+  ],
+  [
+   "Ce face căpitanul când un coleg nou vine în echipă?",
+   "îl primește frumos și îl ajută",
+   [
+    "îl ignoră",
+    "râde de el",
+    "îi spune să plece"
+   ],
+   "Căpitanul primitor."
+  ],
+  [
+   "Ce faci dacă vezi un spectator care jignește jucătorii?",
+   "îi spun profesorului",
+   [
+    "jignesc și eu",
+    "râd",
+    "îl aplaud"
+   ],
+   "Adultul rezolvă."
+  ],
+  [
+   "Ce înseamnă să îți respecți antrenorul sau profesorul?",
+   "să-l asculți și să-i urmezi sfaturile",
+   [
+    "să faci ce vrei tu, oricum, dar să taci",
+    "să-l contrazici mereu",
+    "nimic"
+   ],
+   "Respect pentru profesor."
+  ],
+  [
+   "Ce înveți din fair-play pentru viața de zi cu zi?",
+   "să fii corect și să-i respecți pe ceilalți",
+   [
+    "că doar câștigul contează",
+    "să înșeli ca să reușești",
+    "nimic"
+   ],
+   "Fair-play-ul e o lecție de viață."
+  ],
+  [
+   "Ce înseamnă că fair-play-ul contează mai mult decât scorul?",
+   "respectul rămâne, scorul se uită",
+   [
+    "că scorul nu se mai numără deloc la minibaschet",
+    "că nu câștigă nimeni",
+    "nimic"
+   ],
+   "Respectul rămâne."
+  ],
+  [
+   "Ce face un jucător fair-play la ultimul fluier, după un meci strâns?",
+   "strânge mâna tuturor și mulțumește",
+   [
+    "pleacă fără să salute",
+    "se ceartă pentru ultima fază",
+    "se laudă"
+   ],
+   "Final frumos."
+  ]
+ ]
+}

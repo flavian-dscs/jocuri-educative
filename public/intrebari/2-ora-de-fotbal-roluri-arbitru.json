@@ -1,0 +1,1393 @@
+{
+ "id": "2-ora-de-fotbal-roluri-arbitru",
+ "titlu": "Rolurile în joc: responsabil de grupă, arbitru, arbitru de linie, scorer; acceptăm deciziile arbitrului",
+ "clasa": 2,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Cine conduce jocul de fotbal?",
+   "arbitrul",
+   [
+    "scorerul de pe bancă",
+    "portarul",
+    "publicul"
+   ]
+  ],
+  [
+   "Cu ce oprește arbitrul jocul?",
+   "cu fluierul",
+   [
+    "cu mingea",
+    "cu stegulețul de colț",
+    "cu poarta"
+   ]
+  ],
+  [
+   "Cine ridică stegulețul când mingea iese din teren?",
+   "arbitrul de linie",
+   [
+    "portarul",
+    "scorerul",
+    "căpitanul"
+   ]
+  ],
+  [
+   "Unde stă arbitrul de linie?",
+   "pe marginea terenului",
+   [
+    "în poartă, lângă portar",
+    "în tribună",
+    "la centru"
+   ]
+  ],
+  [
+   "Cine notează golurile?",
+   "scorerul",
+   [
+    "arbitrul de linie",
+    "portarul",
+    "atacantul"
+   ]
+  ],
+  [
+   "Ce anunță scorerul?",
+   "scorul",
+   [
+    "ora mesei",
+    "vremea",
+    "numele mingii"
+   ]
+  ],
+  [
+   "Cine conduce grupa la încălzire, după indicațiile profesorului?",
+   "responsabilul de grupă",
+   [
+    "portarul echipei adverse",
+    "scorerul",
+    "publicul"
+   ]
+  ],
+  [
+   "De ce are grijă responsabilul de grupă?",
+   "de mingi și jaloane",
+   [
+    "de tribună și de bilete",
+    "de vestiarul altei clase",
+    "de nimic"
+   ]
+  ],
+  [
+   "Ce fac colegii din grupă?",
+   "îl ascultă pe responsabil",
+   [
+    "se ceartă cu responsabilul",
+    "pleacă",
+    "nu ascultă"
+   ]
+  ],
+  [
+   "Cum se schimbă rolurile?",
+   "prin rotație",
+   [
+    "niciodată",
+    "prin ceartă",
+    "prin noroc"
+   ]
+  ],
+  [
+   "Poți fi arbitru la ora de fotbal?",
+   "da, pe rând",
+   [
+    "nu, niciodată",
+    "doar profesorul",
+    "doar cel mai mare"
+   ]
+  ],
+  [
+   "Arbitrul ține cu prietenii lui?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Cum e un arbitru bun?",
+   "imparțial",
+   [
+    "supărat",
+    "grăbit",
+    "neatent"
+   ]
+  ],
+  [
+   "Ce înseamnă imparțial?",
+   "nu ține cu nimeni",
+   [
+    "ține cu echipa lui",
+    "nu fluieră",
+    "pleacă"
+   ]
+  ],
+  [
+   "Acceptăm decizia arbitrului?",
+   "da",
+   [
+    "nu"
+   ]
+  ],
+  [
+   "Ne certăm cu arbitrul?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Și arbitrul poate greși.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Cine întreabă politicos arbitrul, dacă e nevoie?",
+   "căpitanul",
+   [
+    "toată echipa, strigând",
+    "publicul",
+    "nimeni"
+   ]
+  ],
+  [
+   "Cum vorbim în timpul jocului?",
+   "frumos",
+   [
+    "urât",
+    "cu jigniri",
+    "cu porecle"
+   ]
+  ],
+  [
+   "Folosim porecle urâte în joc?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Ce îi spunem colegului care a greșit?",
+   "„Nu-i nimic!”",
+   [
+    "„Ești slab!”",
+    "„Pleacă!”",
+    "nimic"
+   ]
+  ],
+  [
+   "Îi încurajăm pe coechipieri?",
+   "da",
+   [
+    "nu"
+   ]
+  ],
+  [
+   "Ce facem la finalul meciului?",
+   "felicităm adversarii",
+   [
+    "râdem de adversari",
+    "plecăm supărați",
+    "ne certăm"
+   ]
+  ],
+  [
+   "Dăm mâna cu adversarii la final?",
+   "da",
+   [
+    "nu"
+   ]
+  ],
+  [
+   "Am câștigat. Râdem de adversari?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Am pierdut. Ce facem?",
+   "învățăm",
+   [
+    "ne supărăm și plecăm",
+    "plângem",
+    "ne certăm"
+   ]
+  ],
+  [
+   "Doi colegi se ceartă. Ce facem?",
+   "îi liniștim",
+   [
+    "îi încurajăm să se certe",
+    "râdem",
+    "plecăm"
+   ]
+  ],
+  [
+   "Pe cine chemăm dacă cearta nu se oprește?",
+   "profesorul",
+   [
+    "publicul",
+    "pe nimeni",
+    "adversarii"
+   ]
+  ],
+  [
+   "Ce înseamnă să mediezi un conflict?",
+   "să ajuți la împăcare",
+   [
+    "să te cerți și tu",
+    "să pleci",
+    "să ții cu unul"
+   ]
+  ],
+  [
+   "Ce rol are un jucător din echipă?",
+   "joacă pentru echipă",
+   [
+    "joacă doar pentru el",
+    "fluieră",
+    "notează scorul"
+   ]
+  ],
+  [
+   "Ce rol are arbitrul?",
+   "aplică regulile",
+   [
+    "marchează goluri",
+    "apără poarta",
+    "notează scorul"
+   ]
+  ],
+  [
+   "Ce rol are scorerul?",
+   "ține scorul",
+   [
+    "fluieră",
+    "apără",
+    "ridică stegulețul"
+   ]
+  ],
+  [
+   "Ce face arbitrul la un fault?",
+   "fluieră",
+   [
+    "aplaudă",
+    "pleacă",
+    "nu face nimic"
+   ]
+  ],
+  [
+   "Ce ține în mână arbitrul de linie?",
+   "un steguleț",
+   [
+    "o minge",
+    "un fluier mare",
+    "o carte"
+   ]
+  ],
+  [
+   "Ce ține în mână scorerul?",
+   "o foaie și un creion",
+   [
+    "o minge",
+    "un steguleț",
+    "mănuși"
+   ]
+  ],
+  [
+   "Un joc fără arbitru respectat ar fi...",
+   "o ceartă",
+   [
+    "mai frumos",
+    "mai corect",
+    "mai sigur"
+   ]
+  ],
+  [
+   "Respectăm și adversarii.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Cine e responsabil de grupă azi?",
+   "cel ales de profesor",
+   [
+    "cel care strigă mai tare",
+    "nimeni",
+    "cel mai mare"
+   ]
+  ],
+  [
+   "Când sunt responsabil, vorbesc frumos.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Când nu sunt responsabil, ascult.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Un sportiv adevărat felicită și când pierde.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Spunem că adversarii au trișat când pierdem?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Cine poate fi scorer?",
+   "orice elev, pe rând",
+   [
+    "doar profesorul",
+    "doar portarul",
+    "nimeni"
+   ]
+  ],
+  [
+   "Arbitrul de linie îl ajută pe...",
+   "arbitru",
+   [
+    "portarul advers",
+    "public",
+    "scorer"
+   ]
+  ],
+  [
+   "Ce face arbitrul de linie când mingea e în teren?",
+   "urmărește jocul",
+   [
+    "ridică stegulețul mereu",
+    "pleacă",
+    "doarme"
+   ]
+  ],
+  [
+   "Ce cuvânt e legat de arbitru?",
+   "fluier",
+   [
+    "steguleț de colț",
+    "mănuși",
+    "poartă"
+   ]
+  ],
+  [
+   "Ce cuvânt e legat de scorer?",
+   "scor",
+   [
+    "fluier",
+    "poartă",
+    "minge"
+   ]
+  ],
+  [
+   "Ne bucurăm împreună de gol?",
+   "da",
+   [
+    "nu"
+   ]
+  ],
+  [
+   "Strigăm la arbitru?",
+   "nu",
+   [
+    "da"
+   ]
+  ],
+  [
+   "Ce faci dacă ești arbitru și prietenul tău face fault?",
+   "fluier",
+   [
+    "mă prefac că nu văd",
+    "râd",
+    "plec"
+   ]
+  ],
+  [
+   "Comportamentul frumos e parte din joc.",
+   "adevărat",
+   [
+    "fals"
+   ]
+  ],
+  [
+   "Cine încurajează echipa?",
+   "toți colegii",
+   [
+    "doar arbitrul",
+    "nimeni",
+    "doar adversarii"
+   ]
+  ],
+  [
+   "Ce rol ai când stai pe margine și ridici stegulețul?",
+   "arbitru de linie",
+   [
+    "scorer",
+    "portar",
+    "atacant"
+   ]
+  ]
+ ],
+ "normal": [
+  [
+   "De ce rolurile se schimbă prin rotație?",
+   "fiecare încearcă toate rolurile",
+   [
+    "ca să conducă mereu cel mai bun",
+    "ca să nu mai jucăm",
+    "ca să ne certăm"
+   ]
+  ],
+  [
+   "Ce învățăm când suntem responsabili de grupă?",
+   "să conducem frumos",
+   [
+    "să ne certăm cu colegii",
+    "să nu ascultăm",
+    "să plecăm"
+   ]
+  ],
+  [
+   "Ce învățăm când ascultăm responsabilul?",
+   "să colaborăm",
+   [
+    "să ne certăm cu el",
+    "să nu facem nimic",
+    "să plecăm"
+   ]
+  ],
+  [
+   "Ce înseamnă „relații de subordonare” la ora de fotbal?",
+   "ascultăm pe cine conduce",
+   [
+    "facem fiecare ce vrea",
+    "conducem toți deodată",
+    "nu ascultăm pe nimeni"
+   ]
+  ],
+  [
+   "Cum dă indicații un responsabil bun?",
+   "clar și politicos",
+   [
+    "strigând și jignind",
+    "deloc",
+    "în șoaptă, să nu audă"
+   ]
+  ],
+  [
+   "Ce face responsabilul de grupă la finalul orei?",
+   "strânge materialele",
+   [
+    "lasă mingile pe teren",
+    "pleacă primul",
+    "nu face nimic"
+   ]
+  ],
+  [
+   "Ce face arbitrul ca să fie imparțial?",
+   "judecă la fel ambele echipe",
+   [
+    "ține cu echipa prietenului lui cel mai bun",
+    "nu fluieră niciodată",
+    "pleacă"
+   ]
+  ],
+  [
+   "Ce faci ca arbitru dacă nu ai văzut bine o fază?",
+   "cer ajutorul arbitrului de linie",
+   [
+    "inventez o decizie, ca să nu par neatent",
+    "plec",
+    "mă cert"
+   ]
+  ],
+  [
+   "Ce face arbitrul de linie când mingea iese peste linia de margine?",
+   "ridică stegulețul",
+   [
+    "fluieră și oprește meciul definitiv",
+    "ia mingea acasă",
+    "notează scorul"
+   ]
+  ],
+  [
+   "Ce face scorerul după fiecare gol?",
+   "notează și anunță scorul",
+   [
+    "strigă la portarul care a primit golul",
+    "pleacă",
+    "fluieră"
+   ]
+  ],
+  [
+   "De ce e important scorerul?",
+   "știm sigur scorul",
+   [
+    "marchează golurile pentru echipa lui",
+    "apără poarta",
+    "nu e important"
+   ]
+  ],
+  [
+   "Ce faci dacă nu ești de acord cu arbitrul?",
+   "accept decizia",
+   [
+    "mă cert cu el până se răzgândește",
+    "arunc mingea",
+    "plec"
+   ]
+  ],
+  [
+   "Cine poate vorbi cu arbitrul despre o decizie?",
+   "căpitanul, politicos",
+   [
+    "toți jucătorii, strigând",
+    "publicul",
+    "nimeni, niciodată"
+   ]
+  ],
+  [
+   "De ce nu ne certăm cu arbitrul?",
+   "jocul are nevoie de respect",
+   [
+    "arbitrul nu aude oricum ce spunem noi",
+    "e voie",
+    "e frumos"
+   ]
+  ],
+  [
+   "Ce faci dacă un coleg jignește arbitrul?",
+   "îl rog să se oprească",
+   [
+    "râd cu el",
+    "îl ajut să strige și mai tare la arbitru",
+    "nu-mi pasă"
+   ]
+  ],
+  [
+   "Ce spui unui coleg care a ratat un gol?",
+   "„Nu-i nimic, data viitoare!”",
+   [
+    "„Din cauza ta pierdem!”",
+    "nimic",
+    "„Pleacă!”"
+   ]
+  ],
+  [
+   "De ce încurajăm coechipierii?",
+   "joacă mai bine când sunt încurajați",
+   [
+    "ca să plece",
+    "ca să greșească",
+    "nu-i încurajăm"
+   ]
+  ],
+  [
+   "Ce faci la finalul meciului câștigat?",
+   "felicit adversarii",
+   [
+    "râd de adversari și le spun că sunt slabi",
+    "mă laud",
+    "plec"
+   ]
+  ],
+  [
+   "Ce faci la finalul meciului pierdut?",
+   "felicit adversarii",
+   [
+    "spun că adversarii au trișat tot meciul",
+    "plec supărat",
+    "mă cert"
+   ]
+  ],
+  [
+   "Ce înseamnă comunicare civilizată?",
+   "vorbim frumos, fără jigniri",
+   [
+    "strigăm cât putem",
+    "tăcem mereu",
+    "jignim"
+   ]
+  ],
+  [
+   "Cum mediezi o ceartă între doi colegi?",
+   "îi asculți pe amândoi",
+   [
+    "ții cu prietenul tău, fiindcă îl cunoști",
+    "te cerți și tu",
+    "pleci"
+   ]
+  ],
+  [
+   "Ce faci după ce i-ai ascultat pe amândoi?",
+   "căutăm o soluție",
+   [
+    "îi lăsăm să se certe",
+    "plecăm",
+    "râdem"
+   ]
+  ],
+  [
+   "Când chemăm profesorul la o ceartă?",
+   "când nu reușim singuri",
+   [
+    "niciodată",
+    "doar la final",
+    "mereu, chiar și pentru cele mai mici lucruri"
+   ]
+  ],
+  [
+   "Ce faci ca arbitru dacă jucătorii se ceartă?",
+   "opresc jocul și îi liniștesc",
+   [
+    "continui jocul",
+    "plec",
+    "mă cert"
+   ]
+  ],
+  [
+   "Ce face un component al echipei?",
+   "joacă pentru echipă",
+   [
+    "joacă doar pentru el",
+    "fluieră",
+    "pleacă"
+   ]
+  ],
+  [
+   "Ce faci dacă azi nu ești ales în echipa de start?",
+   "aștept și încurajez",
+   [
+    "mă supăr și plec acasă înainte de final",
+    "mă cert",
+    "plâng"
+   ]
+  ],
+  [
+   "De ce e bine să fim și arbitri?",
+   "înțelegem cât de greu e",
+   [
+    "ca să ne certăm",
+    "ca să nu jucăm",
+    "nu e bine"
+   ]
+  ],
+  [
+   "Ce face un scorer corect?",
+   "notează exact",
+   [
+    "adaugă goluri echipei lui",
+    "uită golurile",
+    "pleacă"
+   ]
+  ],
+  [
+   "Ce faci ca scorer dacă nu ești sigur că a fost gol?",
+   "întreb arbitrul",
+   [
+    "notez cum vreau",
+    "nu notez",
+    "plec"
+   ]
+  ],
+  [
+   "Ce faci ca arbitru de linie dacă mingea e pe linie, nu peste ea?",
+   "nu ridic stegulețul",
+   [
+    "ridic stegulețul oricum",
+    "fluier",
+    "plec"
+   ]
+  ],
+  [
+   "Ce face arbitrul după ce arbitrul de linie ridică stegulețul?",
+   "oprește jocul pentru repunere",
+   [
+    "îl ignoră",
+    "pleacă",
+    "dă gol"
+   ]
+  ],
+  [
+   "Ce faci dacă ești responsabil și un coleg nu te ascultă?",
+   "îi cer politicos și anunț profesorul",
+   [
+    "îl împing",
+    "țip la el",
+    "plec"
+   ]
+  ],
+  [
+   "Ce faci dacă responsabilul de azi nu e prietenul tău?",
+   "îl ascult la fel",
+   [
+    "nu-l ascult, pentru că nu e prietenul meu",
+    "mă cert",
+    "plec"
+   ]
+  ],
+  [
+   "De ce felicităm adversarii?",
+   "îi respectăm",
+   [
+    "ca să-i păcălim",
+    "ca să plece",
+    "nu-i felicităm"
+   ]
+  ],
+  [
+   "Ce e comportamentul în concurs?",
+   "cum ne purtăm la meci",
+   [
+    "cât de tare șutăm",
+    "ce mâncăm",
+    "ce culoare are tricoul"
+   ]
+  ],
+  [
+   "Cum se poartă un sportiv în concurs?",
+   "cu respect",
+   [
+    "cu jigniri",
+    "cu ceartă",
+    "cu împinsături"
+   ]
+  ],
+  [
+   "Ce faci dacă publicul strigă urât la arbitru?",
+   "nu mă iau după ei",
+   [
+    "strig și eu",
+    "râd",
+    "plec"
+   ]
+  ],
+  [
+   "Ce faci dacă un adversar a căzut?",
+   "îl ajut să se ridice",
+   [
+    "râd de el, ca să se ridice mai repede",
+    "fug",
+    "îl cert"
+   ]
+  ],
+  [
+   "De ce nu folosim porecle urâte?",
+   "rănesc",
+   [
+    "sunt amuzante mereu",
+    "e voie",
+    "nu contează"
+   ]
+  ],
+  [
+   "Ce face un căpitan bun?",
+   "încurajează și vorbește politicos",
+   [
+    "strigă la colegi",
+    "se ceartă cu arbitrul",
+    "pleacă"
+   ]
+  ],
+  [
+   "Cine e mai important: jucătorul sau arbitrul?",
+   "toți sunt importanți",
+   [
+    "doar jucătorul",
+    "doar arbitrul",
+    "nimeni"
+   ]
+  ],
+  [
+   "Ce faci ca arbitru dacă nu știi o regulă?",
+   "întreb profesorul",
+   [
+    "inventez o regulă",
+    "plec",
+    "mă cert"
+   ]
+  ],
+  [
+   "Ce faci ca arbitru dacă greșești o decizie?",
+   "recunosc și repar, dacă se poate",
+   [
+    "nu recunosc niciodată",
+    "mă cert",
+    "plec"
+   ]
+  ],
+  [
+   "De ce arbitrul fluieră clar?",
+   "să audă toți",
+   [
+    "ca să sperie copiii",
+    "ca să cânte",
+    "nu fluieră"
+   ]
+  ],
+  [
+   "De ce arbitrul arată și cu brațul?",
+   "să știe toți decizia",
+   [
+    "ca să salute",
+    "ca să plece",
+    "nu arată"
+   ]
+  ],
+  [
+   "Ce faci dacă colegul tău e trist după meci?",
+   "îl încurajez",
+   [
+    "râd de el, ca să se supere și mai tare",
+    "îl ignor",
+    "îl cert"
+   ]
+  ],
+  [
+   "Ce faci dacă echipa ta câștigă la scor mare?",
+   "rămân modest",
+   [
+    "mă laud mult",
+    "râd de adversari",
+    "îi jignesc"
+   ]
+  ],
+  [
+   "Ce faci dacă echipa ta pierde la scor mare?",
+   "joc până la final",
+   [
+    "renunț la jumătate",
+    "plec",
+    "mă cert"
+   ]
+  ],
+  [
+   "De ce la ora de fotbal nu contează doar scorul?",
+   "învățăm și purtarea",
+   [
+    "scorul nu există",
+    "nu e adevărat",
+    "contează doar scorul"
+   ]
+  ],
+  [
+   "Ce face o echipă unită?",
+   "se ajută",
+   [
+    "se ceartă",
+    "joacă fiecare singur",
+    "pleacă"
+   ]
+  ],
+  [
+   "Ce faci dacă un coleg greșește și ceilalți râd?",
+   "îi apăr colegul",
+   [
+    "râd și eu",
+    "plec",
+    "nu-mi pasă"
+   ]
+  ],
+  [
+   "Ce rol are profesorul când copiii sunt arbitri?",
+   "îi ajută",
+   [
+    "îi ceartă",
+    "pleacă",
+    "nu are rol"
+   ]
+  ]
+ ],
+ "greu": [
+  [
+   "Ești arbitru și prietenul tău face fault. Ce faci?",
+   "fluier, ca la oricine",
+   [
+    "mă prefac că nu am văzut",
+    "îi dau un gol",
+    "plec"
+   ]
+  ],
+  [
+   "Ești scorer și echipa prietenului tău pierde. Ce notezi?",
+   "scorul adevărat",
+   [
+    "un scor egal",
+    "nimic",
+    "un scor inventat"
+   ]
+  ],
+  [
+   "Ești arbitru de linie și mingea a ieșit, dar nimeni n-a văzut. Ce faci?",
+   "ridic stegulețul",
+   [
+    "tac, pentru că nimeni nu a observat",
+    "plec",
+    "ascund mingea"
+   ]
+  ],
+  [
+   "De ce arbitrul trebuie să fie imparțial?",
+   "ca jocul să fie corect",
+   [
+    "ca să câștige echipa lui",
+    "nu trebuie",
+    "ca să plece"
+   ]
+  ],
+  [
+   "De ce rotația rolurilor ne face mai buni?",
+   "înțelegem fiecare rol",
+   [
+    "ne face să ne certăm",
+    "nu ne face",
+    "ne obosește"
+   ]
+  ],
+  [
+   "Ce e mai greu: să conduci sau să asculți?",
+   "amândouă se învață",
+   [
+    "nimic nu e greu",
+    "nu le facem",
+    "niciunul"
+   ]
+  ],
+  [
+   "Ești responsabil de grupă și un coleg greșește exercițiul. Ce faci?",
+   "îi arăt calm",
+   [
+    "râd de el",
+    "îl cert",
+    "îl scot din grupă"
+   ]
+  ],
+  [
+   "Un coleg nu vrea să-l asculte pe responsabil. Ce îi spui?",
+   "mâine poate fi rândul tău",
+   [
+    "bine faci, nimeni nu trebuie ascultat",
+    "pleacă",
+    "nimic"
+   ]
+  ],
+  [
+   "Doi colegi se ceartă pe un gol. Ce e corect?",
+   "decide arbitrul",
+   [
+    "decide cel care strigă mai tare",
+    "decide publicul",
+    "nu decide nimeni"
+   ]
+  ],
+  [
+   "Ce faci dacă mediezi o ceartă și unul nu vrea să asculte?",
+   "chem profesorul",
+   [
+    "îl împing",
+    "țip la el până mă ascultă și se oprește",
+    "plec"
+   ]
+  ],
+  [
+   "Ce înseamnă să accepți decizia arbitrului?",
+   "joci mai departe fără ceartă",
+   [
+    "te cerți până se schimbă",
+    "pleci",
+    "nu mai joci"
+   ]
+  ],
+  [
+   "Ce face un căpitan când nu înțelege o decizie?",
+   "întreabă politicos",
+   [
+    "strigă la arbitru până schimbă decizia",
+    "pleacă",
+    "aruncă mingea"
+   ]
+  ],
+  [
+   "De ce un arbitru respectat e important?",
+   "fără el jocul devine ceartă",
+   [
+    "nu e important",
+    "ca să câștigăm",
+    "ca să ne certăm"
+   ]
+  ],
+  [
+   "Ce faci dacă adversarul te jignește?",
+   "nu răspund și spun profesorului",
+   [
+    "îl jignesc și eu, ca să vadă cum e",
+    "îl împing",
+    "plec"
+   ]
+  ],
+  [
+   "Ce faci dacă un coleg din echipa ta jignește un adversar?",
+   "îi spun să se oprească",
+   [
+    "râd cu el",
+    "îl ajut să jignească și mai tare",
+    "nu-mi pasă"
+   ]
+  ],
+  [
+   "De ce felicităm adversarii și când pierdem?",
+   "au jucat bine",
+   [
+    "ca să pară că nu ne pasă",
+    "e obligatoriu, fără motiv",
+    "nu-i felicităm"
+   ]
+  ],
+  [
+   "De ce nu ne lăudăm când câștigăm?",
+   "respectăm adversarii",
+   [
+    "ca să nu știe nimeni",
+    "nu contează",
+    "e voie"
+   ]
+  ],
+  [
+   "Ce faci ca arbitru dacă doi jucători se împing?",
+   "opresc jocul și îi despart",
+   [
+    "îi las să continue, poate se împacă singuri",
+    "râd",
+    "plec"
+   ]
+  ],
+  [
+   "Ce face arbitrul de linie dacă vede un fault pe care arbitrul nu l-a văzut?",
+   "îl anunță pe arbitru",
+   [
+    "fluieră el",
+    "tace",
+    "pleacă de pe margine și nu spune nimic"
+   ]
+  ],
+  [
+   "Ce faci ca scorer dacă două echipe spun scoruri diferite?",
+   "arăt ce am notat",
+   [
+    "schimb scorul cum vor",
+    "nu spun nimic",
+    "plec"
+   ]
+  ],
+  [
+   "De ce e bine ca scorerul să anunțe scorul des?",
+   "toți știu situația",
+   [
+    "ca să-i enerveze pe cei care pierd",
+    "nu e bine",
+    "ca să plece"
+   ]
+  ],
+  [
+   "Ce faci dacă ești responsabil și lipsesc mingi?",
+   "anunț profesorul",
+   [
+    "nu spun nimic",
+    "iau alte mingi de acasă",
+    "plec"
+   ]
+  ],
+  [
+   "Ce faci dacă colegii vor să schimbe regulile în mijlocul meciului?",
+   "întrebăm profesorul",
+   [
+    "le schimbăm cum vrem",
+    "ne certăm",
+    "plecăm"
+   ]
+  ],
+  [
+   "De ce e bine să vorbim calm, chiar și când suntem supărați?",
+   "ne înțelegem mai ușor",
+   [
+    "ca să nu vorbim",
+    "nu e bine",
+    "ca să plecăm"
+   ]
+  ],
+  [
+   "Ce faci dacă te-ai certat cu un coleg în joc?",
+   "mă împac cu el",
+   [
+    "nu mai vorbesc cu el",
+    "îl jignesc",
+    "plec"
+   ]
+  ],
+  [
+   "Ce face un jucător după ce a fost înlocuit?",
+   "încurajează echipa",
+   [
+    "se supără și pleacă",
+    "se ceartă",
+    "aruncă tricoul"
+   ]
+  ],
+  [
+   "Ce rol e cel mai potrivit pentru un elev care azi nu poate alerga?",
+   "arbitru de linie sau scorer",
+   [
+    "atacant",
+    "portar",
+    "fundaș"
+   ]
+  ],
+  [
+   "De ce elevii care nu pot alerga pot avea roluri?",
+   "toți participăm",
+   [
+    "ca să stea degeaba",
+    "nu pot",
+    "ca să plece"
+   ]
+  ],
+  [
+   "Ce faci ca arbitru dacă o echipă te acuză că ții cu cealaltă?",
+   "explic calm decizia",
+   [
+    "plec",
+    "mă cert",
+    "le dau un gol, ca să nu mai fie supărați"
+   ]
+  ],
+  [
+   "Ce face o echipă care acceptă deciziile?",
+   "se concentrează pe joc",
+   [
+    "pierde timp certându-se",
+    "pleacă",
+    "nu joacă"
+   ]
+  ],
+  [
+   "De ce cearta cu arbitrul strică jocul?",
+   "pierdem timp și respect",
+   [
+    "jocul devine mai bun",
+    "nu strică",
+    "aduce goluri"
+   ]
+  ],
+  [
+   "Ce faci dacă ai câștigat datorită unei greșeli a arbitrului?",
+   "recunosc corect",
+   [
+    "mă bucur și tac",
+    "râd",
+    "plec"
+   ]
+  ],
+  [
+   "Ce faci dacă ești arbitru și cineva protestează urât?",
+   "îl avertizez calm",
+   [
+    "țip la el mai tare decât strigă el",
+    "plec",
+    "îi dau gol"
+   ]
+  ],
+  [
+   "De ce încurajarea e mai bună decât critica?",
+   "colegul capătă curaj",
+   [
+    "colegul greșește mai mult",
+    "nu e mai bună",
+    "colegul pleacă"
+   ]
+  ],
+  [
+   "Ce faci dacă un coleg te-a încurajat?",
+   "îi mulțumesc",
+   [
+    "îl ignor, pentru că nu am nevoie de el",
+    "râd",
+    "plec"
+   ]
+  ],
+  [
+   "De ce ne dăm mâna la final?",
+   "arătăm respect",
+   [
+    "ca să ne certăm",
+    "e obligatoriu fără sens",
+    "nu ne dăm"
+   ]
+  ],
+  [
+   "Ce face un responsabil când profesorul dă o indicație?",
+   "o transmite grupei",
+   [
+    "o ignoră",
+    "o schimbă",
+    "pleacă"
+   ]
+  ],
+  [
+   "Ce faci dacă ești responsabil și un coleg se lovește?",
+   "anunț imediat profesorul",
+   [
+    "continui exercițiul, ca să nu pierdem timp",
+    "râd",
+    "plec"
+   ]
+  ],
+  [
+   "Ce faci dacă arbitrul a fluierat fault împotriva ta, dar nu l-ai făcut?",
+   "accept și joc",
+   [
+    "mă cert cu el",
+    "plec",
+    "arunc mingea"
+   ]
+  ],
+  [
+   "De ce fiecare rol are reguli?",
+   "jocul să meargă bine",
+   [
+    "ca să ne certăm",
+    "nu are",
+    "ca să plecăm"
+   ]
+  ],
+  [
+   "Ce faci dacă nu-ți place rolul primit azi?",
+   "îl fac bine",
+   [
+    "refuz și cer alt rol, mai important",
+    "mă supăr",
+    "plec"
+   ]
+  ],
+  [
+   "Ce face o echipă bună după o înfrângere?",
+   "discută ce poate face mai bine",
+   [
+    "acuză arbitrul",
+    "se ceartă",
+    "pleacă"
+   ]
+  ],
+  [
+   "Ce faci dacă un adversar a jucat foarte frumos?",
+   "îl felicit",
+   [
+    "îl ignor",
+    "spun că a trișat",
+    "mă supăr"
+   ]
+  ],
+  [
+   "De ce nu ținem cu prietenii când suntem arbitri?",
+   "ar fi nedrept",
+   [
+    "e voie, dacă prietenul are nevoie de ajutor",
+    "nu contează",
+    "e frumos"
+   ]
+  ],
+  [
+   "Ce faci dacă scorerul a greșit scorul?",
+   "îi spun politicos",
+   [
+    "țip la el",
+    "râd",
+    "plec"
+   ]
+  ],
+  [
+   "Ce faci dacă arbitrul de linie a ridicat greșit stegulețul?",
+   "arbitrul decide",
+   [
+    "ne certăm cu el",
+    "plecăm",
+    "luăm stegulețul"
+   ]
+  ],
+  [
+   "De ce e greu să fii arbitru?",
+   "trebuie să vezi tot",
+   [
+    "nu e greu deloc",
+    "arbitrul nu face nimic",
+    "e cel mai ușor"
+   ]
+  ],
+  [
+   "Ce faci dacă ai fost arbitru și ai greșit?",
+   "învăț pentru data viitoare",
+   [
+    "nu mai vreau să joc",
+    "plâng",
+    "mă cert"
+   ]
+  ],
+  [
+   "De ce comportamentul nostru contează și la ora de sport?",
+   "învățăm să trăim împreună",
+   [
+    "nu contează",
+    "contează doar golul",
+    "ca să plecăm"
+   ]
+  ],
+  [
+   "Ce faci dacă un coleg spune că regulile nu sunt corecte?",
+   "îl ascult și întrebăm profesorul",
+   [
+    "râd de el",
+    "îl jignesc",
+    "plec"
+   ]
+  ],
+  [
+   "De ce ne încurajăm și când pierdem?",
+   "rămânem uniți",
+   [
+    "ca să pierdem iar",
+    "nu ne încurajăm",
+    "ca să plecăm"
+   ]
+  ],
+  [
+   "Ce face un sportiv adevărat?",
+   "joacă corect și respectă pe toți",
+   [
+    "câștigă cu orice preț",
+    "se ceartă",
+    "jignește"
+   ]
+  ]
+ ]
+}

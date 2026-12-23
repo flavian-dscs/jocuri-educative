@@ -1,0 +1,1434 @@
+{
+ "id": "0-ora-de-fotbal-echipamentul",
+ "titlu": "Echipamentul pentru ora de fotbal: tricou, șort, încălțăminte și fără bijuterii",
+ "clasa": 0,
+ "materie": "ora-de-fotbal",
+ "usor": [
+  [
+   "Ce purtăm pe corp la fotbal?",
+   "tricou",
+   [
+    "palton",
+    "rochie de bal"
+   ],
+   "La fotbal purtăm un tricou ușor.",
+   "👕"
+  ],
+  [
+   "Ce purtăm la fotbal, pe lângă tricou?",
+   "șort",
+   [
+    "fular",
+    "geacă groasă"
+   ],
+   "Tricou și șort, ca să ne mișcăm ușor.",
+   "🩳"
+  ],
+  [
+   "Ce fel de încălțăminte purtăm la fotbal?",
+   "de sport",
+   [
+    "papuci de casă",
+    "cizme de cauciuc"
+   ],
+   "Încălțămintea de sport ne ține bine piciorul.",
+   "👟"
+  ],
+  [
+   "Cum sunt hainele de fotbal?",
+   "ușoare",
+   [
+    "foarte grele",
+    "de iarnă"
+   ],
+   "În haine ușoare ne mișcăm ușor."
+  ],
+  [
+   "Jambierele sunt niște...",
+   "șosete lungi",
+   [
+    "mănuși mici",
+    "căciuli groase"
+   ],
+   "Jambierele sunt șosete lungi.",
+   "🧦"
+  ],
+  [
+   "Ce stă sub jambiere?",
+   "apărătorile",
+   [
+    "bomboanele",
+    "creioanele"
+   ],
+   "Apărătorile stau sub jambiere."
+  ],
+  [
+   "Apărătorile ne apără...",
+   "picioarele",
+   [
+    "urechile",
+    "nasul"
+   ],
+   "Apărătorile apără picioarele."
+  ],
+  [
+   "Purtăm ceas la fotbal?",
+   "nu",
+   [
+    "da"
+   ],
+   "Bijuteriile le lăsăm acasă.",
+   "⌚"
+  ],
+  [
+   "Purtăm inel la fotbal?",
+   "nu",
+   [
+    "da"
+   ],
+   "Ne putem lovi în inel.",
+   "💍"
+  ],
+  [
+   "Purtăm lănțișor la fotbal?",
+   "nu",
+   [
+    "da"
+   ],
+   "Lănțișorul rămâne acasă.",
+   "📿"
+  ],
+  [
+   "Cum legăm șireturile?",
+   "bine",
+   [
+    "deloc",
+    "foarte slab"
+   ],
+   "Șireturile legate bine nu ne fac să cădem.",
+   "👟"
+  ],
+  [
+   "Ți s-a dezlegat șiretul. Ce faci?",
+   "îl leg",
+   [
+    "alerg așa",
+    "îl tai"
+   ],
+   "Ne oprim și legăm șiretul."
+  ],
+  [
+   "Unde aducem echipamentul de fotbal?",
+   "în rucsac",
+   [
+    "în buzunar",
+    "în mână, pe jos"
+   ],
+   "Echipamentul îl aducem în rucsac.",
+   "🎒"
+  ],
+  [
+   "Pantofii de sport îi punem în...",
+   "pungă",
+   [
+    "farfurie",
+    "penar"
+   ],
+   "Pantofii stau într-o pungă separată.",
+   "🛍️"
+  ],
+  [
+   "Ce facem cu tricoul după oră?",
+   "îl spălăm",
+   [
+    "îl aruncăm",
+    "îl ascundem"
+   ],
+   "Tricoul transpirat se spală.",
+   "👕"
+  ],
+  [
+   "Ce culoare are portarul?",
+   "alta decât ceilalți",
+   [
+    "aceeași ca toți",
+    "nicio culoare"
+   ],
+   "Portarul are o culoare diferită.",
+   "🧤"
+  ],
+  [
+   "Două echipe poartă culori...",
+   "diferite",
+   [
+    "la fel",
+    "invizibile"
+   ],
+   "Așa ne recunoaștem coechipierii."
+  ],
+  [
+   "Hainele de clasă sunt bune pentru fotbal?",
+   "nu",
+   [
+    "da"
+   ],
+   "La fotbal purtăm haine de sport."
+  ],
+  [
+   "Purtăm cercei la fotbal?",
+   "nu",
+   [
+    "da"
+   ],
+   "Cerceii pot agăța și ne doare."
+  ],
+  [
+   "Purtăm brățară la fotbal?",
+   "nu",
+   [
+    "da"
+   ],
+   "Brățara o lăsăm acasă."
+  ],
+  [
+   "Șortul este...",
+   "scurt",
+   [
+    "până la glezne",
+    "de lână groasă"
+   ],
+   "Șortul este scurt și ușor.",
+   "🩳"
+  ],
+  [
+   "Încălțămintea trebuie să fie pe măsura...",
+   "piciorului",
+   [
+    "capului",
+    "mâinii"
+   ],
+   "Nu prea mare, nu prea mică."
+  ],
+  [
+   "Ne împrumutăm pantofii de sport?",
+   "nu",
+   [
+    "da"
+   ],
+   "Fiecare are echipamentul lui."
+  ],
+  [
+   "Ne împrumutăm tricoul de sport?",
+   "nu",
+   [
+    "da"
+   ],
+   "Echipamentul nostru nu îl împrumutăm."
+  ],
+  [
+   "Ce facem cu inelul înainte de fotbal?",
+   "îl scoatem",
+   [
+    "îl strângem",
+    "îl pictăm"
+   ],
+   "Bijuteriile se scot înainte de joc.",
+   "💍"
+  ],
+  [
+   "Unde lăsăm ceasul?",
+   "acasă",
+   [
+    "pe teren",
+    "în poartă"
+   ],
+   "Ceasul rămâne acasă sau la profesor."
+  ],
+  [
+   "Cu ce fel de haine ne mișcăm ușor?",
+   "cu haine de sport",
+   [
+    "cu haine de bal",
+    "cu haine de ploaie"
+   ],
+   "Hainele de sport sunt ușoare."
+  ],
+  [
+   "Ce ne punem în picioare înainte de pantofi?",
+   "jambiere",
+   [
+    "mănuși",
+    "ochelari"
+   ],
+   "Jambierele acoperă apărătorile.",
+   "🧦"
+  ],
+  [
+   "Cum este tricoul după oră?",
+   "transpirat",
+   [
+    "uscat ca nou",
+    "plin de flori"
+   ],
+   "După alergare, tricoul e transpirat."
+  ],
+  [
+   "Tricoul transpirat îl punem în...",
+   "pungă",
+   [
+    "penar",
+    "ghiozdanul cu cărți"
+   ],
+   "Îl punem în pungă și acasă la spălat."
+  ],
+  [
+   "Pantofii de sport îi lăsăm să se...",
+   "aerisească",
+   [
+    "ude",
+    "rupă"
+   ],
+   "Pantofii se aerisesc după oră."
+  ],
+  [
+   "Bijuteriile la fotbal sunt...",
+   "periculoase",
+   [
+    "obligatorii",
+    "frumoase pe teren"
+   ],
+   "Ne putem lovi în ele."
+  ],
+  [
+   "Ne putem lovi în bijuterii?",
+   "da",
+   [
+    "nu"
+   ],
+   "De aceea nu le purtăm la fotbal."
+  ],
+  [
+   "Ce poartă jucătorii pe sub jambiere?",
+   "apărători",
+   [
+    "bomboane",
+    "jucării"
+   ],
+   "Apărătorile apără picioarele."
+  ],
+  [
+   "În ce aducem echipamentul de fotbal?",
+   "în rucsac",
+   [
+    "în valiza mare",
+    "într-o cutie de pantofi"
+   ],
+   "Echipamentul vine în rucsac.",
+   "🎒"
+  ],
+  [
+   "Ce e mai bun la fotbal?",
+   "adidașii",
+   [
+    "papucii",
+    "sandalele de plajă"
+   ],
+   "Încălțămintea de sport ține piciorul bine.",
+   "👟"
+  ],
+  [
+   "Șireturile dezlegate ne pot face să...",
+   "cădem",
+   [
+    "zburăm",
+    "cântăm"
+   ],
+   "Un șiret dezlegat ne poate face să cădem."
+  ],
+  [
+   "Ce facem cu echipamentul murdar acasă?",
+   "îl spălăm",
+   [
+    "îl punem în dulap așa",
+    "îl aruncăm"
+   ],
+   "Echipamentul se spală după fiecare oră."
+  ],
+  [
+   "Portarul poartă mănuși?",
+   "da",
+   [
+    "nu"
+   ],
+   "Mănușile îl ajută să prindă mingea.",
+   "🧤"
+  ],
+  [
+   "Tricoul de fotbal e bine să fie...",
+   "curat",
+   [
+    "murdar",
+    "rupt"
+   ],
+   "Echipamentul e mereu curat."
+  ],
+  [
+   "Pantofii îi punem separat de...",
+   "haine",
+   [
+    "minge",
+    "sticlă de apă"
+   ],
+   "Pantofii stau în punga lor."
+  ],
+  [
+   "Cine ne spune ce echipament ne trebuie?",
+   "profesorul",
+   [
+    "mingea",
+    "poarta"
+   ],
+   "Profesorul ne spune regulile."
+  ],
+  [
+   "Ce ia cu el micul fotbalist?",
+   "echipamentul",
+   [
+    "jucăriile toate",
+    "perna"
+   ],
+   "Echipamentul în rucsac."
+  ],
+  [
+   "Șosetele lungi de fotbal se numesc...",
+   "jambiere",
+   [
+    "mănuși",
+    "fulare"
+   ],
+   "Jambierele sunt șosete lungi.",
+   "🧦"
+  ],
+  [
+   "Echipa albastră poartă tricouri...",
+   "albastre",
+   [
+    "roșii",
+    "verzi și roșii"
+   ],
+   "Fiecare echipă are culoarea ei.",
+   "🟦"
+  ],
+  [
+   "Echipa roșie poartă tricouri...",
+   "roșii",
+   [
+    "albastre",
+    "galbene și albastre"
+   ],
+   "Fiecare echipă are culoarea ei.",
+   "🟥"
+  ],
+  [
+   "Purtăm geacă groasă în timpul jocului?",
+   "nu",
+   [
+    "da"
+   ],
+   "În geacă groasă ne mișcăm greu."
+  ],
+  [
+   "Unde stau apărătorile?",
+   "pe picioare",
+   [
+    "pe mâini",
+    "pe cap"
+   ],
+   "Apărătorile stau pe picioare, sub jambiere."
+  ],
+  [
+   "Echipamentul e bine să fie pe măsura...",
+   "noastră",
+   [
+    "fratelui mare",
+    "colegului"
+   ],
+   "Hainele potrivite nu ne încurcă."
+  ],
+  [
+   "Ce scoatem din urechi înainte de fotbal?",
+   "cerceii",
+   [
+    "nimic, îi lăsăm",
+    "ochelarii de soare"
+   ],
+   "Cerceii se scot înainte de joc."
+  ],
+  [
+   "Cine păstrează bijuteriile, dacă le-am adus?",
+   "profesorul",
+   [
+    "portarul",
+    "mingea"
+   ],
+   "Le lăsăm la profesor sau acasă."
+  ],
+  [
+   "Ce facem cu sticla cu apă?",
+   "o punem în rucsac",
+   [
+    "o lăsăm acasă mereu",
+    "o umplem cu suc"
+   ],
+   "Sticla cu apă vine cu noi la oră.",
+   "🧴"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce trei lucruri îmbrăcăm la fotbal?",
+   "tricou, șort, jambiere",
+   [
+    "palton, fular, căciulă",
+    "rochie, pălărie, cizme"
+   ],
+   "Tricou, șort și jambiere."
+  ],
+  [
+   "De ce purtăm haine ușoare la fotbal?",
+   "ca să ne mișcăm ușor",
+   [
+    "ca să ne fie mai cald",
+    "ca să alunecăm pe iarbă"
+   ],
+   "În haine ușoare ne mișcăm liber."
+  ],
+  [
+   "De ce purtăm apărători?",
+   "ca să ne apere picioarele",
+   [
+    "ca să alergăm mai încet",
+    "ca să fim mai înalți pe teren"
+   ],
+   "Apărătorile apără picioarele de lovituri."
+  ],
+  [
+   "De ce nu purtăm bijuterii la fotbal?",
+   "ne putem lovi în ele",
+   [
+    "sunt prea frumoase",
+    "mingea le caută mereu în joc"
+   ],
+   "În bijuterii ne putem lovi sau lovim un coleg."
+  ],
+  [
+   "De ce legăm bine șireturile?",
+   "ca să nu cădem",
+   [
+    "ca să arate urât",
+    "ca să ne strângă"
+   ],
+   "Un șiret dezlegat ne poate face să cădem."
+  ],
+  [
+   "De ce poartă echipele culori diferite?",
+   "ca să ne recunoaștem",
+   [
+    "ca să ne încurcăm",
+    "ca să fie toți la fel"
+   ],
+   "Culoarea ne arată cine e coechipier."
+  ],
+  [
+   "De ce are portarul altă culoare?",
+   "ca să se vadă că e portar",
+   [
+    "ca să nu fie văzut deloc",
+    "ca să alerge mult mai repede"
+   ],
+   "Portarul se recunoaște după culoare.",
+   "🧤"
+  ],
+  [
+   "De ce punem pantofii într-o pungă separată?",
+   "să nu murdărească hainele",
+   [
+    "ca să fie rucsacul mai greu",
+    "ca să-i pierdem mai ușor"
+   ],
+   "Pantofii pot fi murdari pe talpă.",
+   "🛍️"
+  ],
+  [
+   "De ce spălăm tricoul după oră?",
+   "e transpirat",
+   [
+    "e prea uscat",
+    "e prea nou"
+   ],
+   "Hainele transpirate se spală."
+  ],
+  [
+   "De ce nu împrumutăm echipamentul?",
+   "ca să fie curat și al nostru",
+   [
+    "ca să fie mai frumos așa",
+    "ca să ne stea mult mai mare"
+   ],
+   "Fiecare are echipamentul lui, curat."
+  ],
+  [
+   "Ce faci cu ceasul înainte de fotbal?",
+   "îl las acasă sau la profesor",
+   [
+    "îl pun pe mână, la joc",
+    "îl dau colegului de echipă"
+   ],
+   "Ceasul nu se poartă la fotbal.",
+   "⌚"
+  ],
+  [
+   "Ana are pantofi prea mari. Ce se poate întâmpla?",
+   "se poate împiedica",
+   [
+    "aleargă mai repede",
+    "mingea intră singură"
+   ],
+   "Încălțămintea trebuie să fie pe măsură."
+  ],
+  [
+   "Mihai vine la fotbal în cizme. E bine?",
+   "nu, trebuie încălțăminte de sport",
+   [
+    "da, cizmele sunt de sport",
+    "da, dacă plouă la clasă"
+   ],
+   "La fotbal purtăm încălțăminte de sport."
+  ],
+  [
+   "Ce pui în rucsac pentru ora de fotbal?",
+   "echipamentul și apa",
+   [
+    "doar jucăriile preferate",
+    "doar caietele de la clasă"
+   ],
+   "Echipamentul și sticla cu apă.",
+   "🎒"
+  ],
+  [
+   "Ce facem cu pantofii după oră?",
+   "îi lăsăm să se aerisească",
+   [
+    "îi închidem ude în cutie",
+    "îi spălăm cu suc"
+   ],
+   "Pantofii se aerisesc."
+  ],
+  [
+   "Unde stau apărătorile față de jambiere?",
+   "sub ele",
+   [
+    "peste ele",
+    "în pantof"
+   ],
+   "Apărătorile stau sub jambiere."
+  ],
+  [
+   "Ce lucru NU este echipament de fotbal?",
+   "inelul",
+   [
+    "tricoul",
+    "șortul"
+   ],
+   "Inelul e bijuterie, nu echipament.",
+   "💍"
+  ],
+  [
+   "Ce lucru NU purtăm la fotbal?",
+   "brățara",
+   [
+    "jambierele",
+    "încălțămintea de sport"
+   ],
+   "Brățara o lăsăm acasă."
+  ],
+  [
+   "Ce lucru e echipament de fotbal?",
+   "jambierele",
+   [
+    "ceasul",
+    "lănțișorul"
+   ],
+   "Jambierele fac parte din echipament.",
+   "🧦"
+  ],
+  [
+   "Ioana are părul lung. Ce își pune?",
+   "un elastic moale",
+   [
+    "o agrafă metalică mare",
+    "o cordeluță cu pietre"
+   ],
+   "Părul se prinde cu ceva moale."
+  ],
+  [
+   "Ce faci dacă ai uitat să scoți cerceii?",
+   "anunț profesorul",
+   [
+    "joc așa",
+    "îi dau colegului"
+   ],
+   "Profesorul te ajută să faci ce trebuie."
+  ],
+  [
+   "Ce facem întâi când ajungem la ora de fotbal?",
+   "ne schimbăm în echipament",
+   [
+    "jucăm direct",
+    "mâncăm"
+   ],
+   "Întâi ne schimbăm în echipamentul de sport."
+  ],
+  [
+   "Tricoul transpirat îl lăsăm pe noi toată ziua?",
+   "nu",
+   [
+    "da"
+   ],
+   "Îl schimbăm și îl dăm la spălat."
+  ],
+  [
+   "Ce ajunge acasă după ora de fotbal?",
+   "echipamentul la spălat",
+   [
+    "mingea școlii",
+    "jaloanele"
+   ],
+   "Echipamentul murdar merge la spălat."
+  ],
+  [
+   "Cum ne recunoaștem coechipierii?",
+   "după culoarea tricoului",
+   [
+    "după pantofi",
+    "după păr"
+   ],
+   "Fiecare echipă are culoarea ei."
+  ],
+  [
+   "Tu ești în echipa roșie. Cui îi dai pasă?",
+   "unui coleg în roșu",
+   [
+    "unui coleg în albastru",
+    "portarului advers"
+   ],
+   "Coechipierii au aceeași culoare.",
+   "🟥"
+  ],
+  [
+   "Pentru ce sunt jambierele lungi?",
+   "să acopere apărătorile",
+   [
+    "să ne fie cald la urechi",
+    "să ne țină mingea"
+   ],
+   "Jambierele țin apărătorile la locul lor."
+  ],
+  [
+   "De ce încălțămintea de sport e bună la fotbal?",
+   "ține bine piciorul",
+   [
+    "e foarte grea și tare",
+    "alunecă mult pe iarbă"
+   ],
+   "Încălțămintea de sport nu alunecă și ține piciorul."
+  ],
+  [
+   "Ce se poate întâmpla cu un lănțișor în joc?",
+   "se poate agăța",
+   [
+    "aduce goluri",
+    "ne face mai rapizi"
+   ],
+   "Lănțișorul se poate agăța și ne doare."
+  ],
+  [
+   "Ce purtăm pe încheietura mâinii la fotbal?",
+   "nimic",
+   [
+    "un ceas",
+    "o brățară"
+   ],
+   "La fotbal mâinile sunt fără bijuterii."
+  ],
+  [
+   "Ce e adevărat despre echipament?",
+   "trebuie să fie curat",
+   [
+    "trebuie să fie murdar",
+    "trebuie să fie de iarnă"
+   ],
+   "Echipamentul e curat."
+  ],
+  [
+   "Cine poartă mănuși pe teren?",
+   "portarul",
+   [
+    "atacantul",
+    "toți jucătorii"
+   ],
+   "Mănușile sunt pentru portar.",
+   "🧤"
+  ],
+  [
+   "De ce ne schimbăm hainele de clasă înainte de fotbal?",
+   "ca să nu le murdărim",
+   [
+    "ca să fie mai grele",
+    "ca să le pierdem prin sală"
+   ],
+   "Hainele de clasă rămân curate."
+  ],
+  [
+   "Ce facem cu hainele de clasă când jucăm?",
+   "le punem frumos deoparte",
+   [
+    "le aruncăm pe jos",
+    "le purtăm pe sub tricou"
+   ],
+   "Hainele stau frumos în vestiar sau pe bancă."
+  ],
+  [
+   "Cum ducem pantofii de sport la școală?",
+   "în pungă, în rucsac",
+   [
+    "în mână, pe stradă",
+    "legați de gât"
+   ],
+   "Pantofii stau în pungă."
+  ],
+  [
+   "Ce e mai bine de purtat la fotbal?",
+   "un tricou ușor",
+   [
+    "un pulover gros",
+    "o geacă de iarnă"
+   ],
+   "În tricou ușor nu ne e prea cald."
+  ],
+  [
+   "Echipamentul e potrivit dacă...",
+   "ne putem mișca ușor",
+   [
+    "ne strânge tare",
+    "ne cade de pe noi"
+   ],
+   "Potrivit înseamnă nici mare, nici mic."
+  ],
+  [
+   "Ce faci cu pantofii uzi după oră?",
+   "îi las la aerisit",
+   [
+    "îi închid în pungă o săptămână",
+    "îi port mâine uzi"
+   ],
+   "Pantofii se aerisesc."
+  ],
+  [
+   "Radu poartă brățară la fotbal. Ce îi spui?",
+   "s-o scoată",
+   [
+    "s-o strângă bine",
+    "s-o dea portarului"
+   ],
+   "Brățara se scoate înainte de joc."
+  ],
+  [
+   "Unde sunt cele mai bune locuri pentru bijuterii la ora de sport?",
+   "acasă",
+   [
+    "în buzunarul șortului",
+    "pe teren"
+   ],
+   "Bijuteriile rămân acasă."
+  ],
+  [
+   "Echipamentul de fotbal se spală...",
+   "după fiecare oră",
+   [
+    "o dată pe an",
+    "niciodată"
+   ],
+   "Hainele transpirate se spală după fiecare oră."
+  ],
+  [
+   "Ce fel de șosete purtăm la fotbal?",
+   "jambiere lungi",
+   [
+    "ciorapi de lână groși",
+    "șosete de casă cu blană"
+   ],
+   "Jambierele sunt șosetele de fotbal."
+  ],
+  [
+   "Ce lucru ne ține piciorul în siguranță?",
+   "apărătoarea",
+   [
+    "ceasul",
+    "inelul"
+   ],
+   "Apărătoarea apără piciorul."
+  ],
+  [
+   "Ce pui în rucsac lângă echipament?",
+   "sticla cu apă",
+   [
+    "sucul acidulat",
+    "bomboanele"
+   ],
+   "Apa ne ajută la sport.",
+   "🧴"
+  ],
+  [
+   "Șireturile lungi și dezlegate sunt...",
+   "periculoase",
+   [
+    "frumoase",
+    "obligatorii"
+   ],
+   "Ne putem împiedica de ele."
+  ],
+  [
+   "Ce faci dacă tricoul îți e mic și te strânge?",
+   "spun acasă",
+   [
+    "joc așa mereu",
+    "îl tai"
+   ],
+   "Echipamentul trebuie să fie pe măsură."
+  ],
+  [
+   "Cine are tricou de altă culoare pe teren?",
+   "portarul",
+   [
+    "atacantul",
+    "apărătorul"
+   ],
+   "Portarul se deosebește de toți."
+  ],
+  [
+   "Ce faci cu echipamentul după ce te schimbi?",
+   "îl pun în pungă",
+   [
+    "îl las pe teren",
+    "îl dau altcuiva"
+   ],
+   "Echipamentul merge în pungă, apoi la spălat."
+  ],
+  [
+   "Ce e bine să aibă încălțămintea de fotbal?",
+   "talpă care nu alunecă",
+   [
+    "toc înalt",
+    "talpă de sticlă"
+   ],
+   "Talpa bună ne ține pe sol."
+  ],
+  [
+   "Pentru ce avem pungă separată?",
+   "pentru pantofi",
+   [
+    "pentru caiete",
+    "pentru sandvici"
+   ],
+   "Pantofii se pun separat."
+  ],
+  [
+   "Ce faci cu echipamentul curat acasă?",
+   "îl pun în rucsac pentru ora următoare",
+   [
+    "îl ascund sub pat",
+    "îl dau unui prieten de la bloc"
+   ],
+   "Echipamentul curat așteaptă ora următoare."
+  ],
+  [
+   "Cine îți verifică echipamentul înainte de oră?",
+   "profesorul",
+   [
+    "mingea",
+    "poarta"
+   ],
+   "Profesorul se uită dacă suntem pregătiți."
+  ]
+ ],
+ "greu": [
+  [
+   "Pune în ordine: mă schimb, pun în pungă, dau la spălat. Ce vine prima dată?",
+   "mă schimb",
+   [
+    "pun în pungă",
+    "dau la spălat"
+   ],
+   "Întâi ne schimbăm, apoi punem în pungă."
+  ],
+  [
+   "Pune în ordine: mă schimb, pun în pungă, dau la spălat. Ce vine ultima dată?",
+   "dau la spălat",
+   [
+    "mă schimb în echipament",
+    "pun hainele în pungă"
+   ],
+   "La final, acasă, echipamentul merge la spălat."
+  ],
+  [
+   "Ce lipsește: tricou, șort, jambiere, ...?",
+   "încălțăminte sport",
+   [
+    "un ceas cu brățară",
+    "un lănțișor subțire"
+   ],
+   "Echipamentul are și încălțăminte de sport."
+  ],
+  [
+   "Ce lipsește: tricou, jambiere, încălțăminte, ...?",
+   "șort",
+   [
+    "inel",
+    "brățară"
+   ],
+   "Tricou, șort, jambiere, încălțăminte."
+  ],
+  [
+   "Care e intrusul: tricou, șort, inel, jambiere?",
+   "inelul",
+   [
+    "tricoul",
+    "șortul"
+   ],
+   "Inelul nu e echipament de fotbal."
+  ],
+  [
+   "Care e intrusul: jambiere, apărători, ceas, șort?",
+   "ceasul",
+   [
+    "jambierele",
+    "apărătorile"
+   ],
+   "Ceasul nu se poartă la fotbal."
+  ],
+  [
+   "Care e intrusul: lănțișor, cercei, brățară, tricou?",
+   "tricoul",
+   [
+    "lănțișorul",
+    "cerceii"
+   ],
+   "Tricoul e echipament, restul sunt bijuterii."
+  ],
+  [
+   "Dan aleargă, șiretul i se dezleagă și el aleargă mai departe. Ce trebuia să facă?",
+   "să se oprească și să-l lege",
+   [
+    "să alerge mai repede",
+    "să-și scoată pantoful din fugă"
+   ],
+   "Ne oprim și legăm șiretul."
+  ],
+  [
+   "Maria are tricou roșu, Andrei albastru. Joacă în aceeași echipă?",
+   "nu",
+   [
+    "da"
+   ],
+   "Culorile diferite arată echipe diferite."
+  ],
+  [
+   "Toți din echipă au tricou verde, unul are galben. Cine e probabil?",
+   "portarul",
+   [
+    "atacantul",
+    "apărătorul"
+   ],
+   "Portarul are altă culoare."
+  ],
+  [
+   "Lia își pune pantofii murdari peste tricoul curat în rucsac. Ce trebuia să facă?",
+   "să-i pună într-o pungă",
+   [
+    "să-i ude bine cu apă",
+    "să-i lase pe drum, afară"
+   ],
+   "Pantofii stau separat, în pungă."
+  ],
+  [
+   "Vlad poartă același tricou nespălat trei ore. E bine?",
+   "nu, îl spălăm după fiecare oră",
+   [
+    "da, mai e încă bun",
+    "da, dacă nu se vede pata"
+   ],
+   "Echipamentul se spală după fiecare oră."
+  ],
+  [
+   "De ce nu jucăm cu apărătorile peste jambiere?",
+   "ar cădea și nu ne-ar apăra",
+   [
+    "ar fi mult prea frumoase",
+    "mingea s-ar supăra pe noi"
+   ],
+   "Jambierele țin apărătorile la locul lor."
+  ],
+  [
+   "Ce poate păți un coleg dacă tu porți un inel?",
+   "se poate lovi de inel",
+   [
+    "va marca mai multe goluri",
+    "va alerga mai repede"
+   ],
+   "Bijuteriile pot lovi și colegii."
+  ],
+  [
+   "Ce e mai sigur pentru părul lung?",
+   "un elastic moale",
+   [
+    "o agrafă tare",
+    "nimic, părul liber"
+   ],
+   "Părul prins nu intră în ochi."
+  ],
+  [
+   "Ce este adevărat?",
+   "bijuteriile se scot",
+   [
+    "bijuteriile se poartă la joc",
+    "ceasul ajută la goluri"
+   ],
+   "La fotbal mergem fără bijuterii."
+  ],
+  [
+   "Ce este fals?",
+   "pantofii stau cu hainele curate",
+   [
+    "jambierele acoperă apărătorile",
+    "șortul e scurt și ușor"
+   ],
+   "Pantofii stau într-o pungă separată."
+  ],
+  [
+   "Ce este adevărat despre pantofii de fotbal?",
+   "trebuie să fie pe măsură",
+   [
+    "trebuie să fie mai mari",
+    "trebuie să aibă toc înalt"
+   ],
+   "Pantofii potriviți nu ne fac să cădem."
+  ],
+  [
+   "Ce s-ar întâmpla dacă toți ar avea aceeași culoare?",
+   "nu ne-am recunoaște coechipierii",
+   [
+    "am juca mult mai bine",
+    "nu s-ar schimba deloc nimic"
+   ],
+   "Culorile ne arată echipele."
+  ],
+  [
+   "Ana și Mara se joacă în aceeași echipă. Ce culoare au?",
+   "aceeași",
+   [
+    "diferită",
+    "nicio culoare"
+   ],
+   "Coechipierii au aceeași culoare."
+  ],
+  [
+   "Sorin uită jambierele acasă. Ce poate face?",
+   "anunță profesorul",
+   [
+    "joacă fără să spună",
+    "ia jambierele colegului"
+   ],
+   "Profesorul știe ce e de făcut."
+  ],
+  [
+   "Ce lucru te ajută să nu aluneci pe teren?",
+   "talpa încălțămintei de sport",
+   [
+    "o brățară strânsă pe mână",
+    "un ceas mare și greu"
+   ],
+   "Talpa potrivită ne ține pe sol."
+  ],
+  [
+   "De ce lăsăm pantofii să se aerisească?",
+   "ca să se usuce și să nu miroasă",
+   [
+    "ca să se strice mai repede",
+    "ca să fie mult mai grei"
+   ],
+   "Aerul usucă pantofii."
+  ],
+  [
+   "Ce urmează după ce am scos bijuteriile?",
+   "mă schimb în echipament",
+   [
+    "le pun în buzunarul șortului",
+    "le arăt colegilor pe teren"
+   ],
+   "Apoi ne îmbrăcăm de sport."
+  ],
+  [
+   "Ce e mai bine să faci cu bijuteriile la școală?",
+   "să le lași acasă",
+   [
+    "să le ții în mână la joc",
+    "să le porți ascunse"
+   ],
+   "Cel mai bine, le lăsăm acasă."
+  ],
+  [
+   "Ce pui în rucsac pentru fotbal, nu pentru clasă?",
+   "jambierele",
+   [
+    "penarul cu creioane",
+    "caietul de matematică"
+   ],
+   "Jambierele sunt pentru fotbal."
+  ],
+  [
+   "Ce lipsește din rucsac: tricou, șort, jambiere, pantofi în pungă, ...?",
+   "sticla cu apă",
+   [
+    "o minge de bowling",
+    "jucăria preferată"
+   ],
+   "Sticla cu apă vine și ea."
+  ],
+  [
+   "Care e regula bună?",
+   "fiecare cu echipamentul lui",
+   [
+    "împrumutăm tricourile",
+    "schimbăm pantofii între noi"
+   ],
+   "Nu împrumutăm echipamentul."
+  ],
+  [
+   "Matei are pantofi frumoși, dar alunecă. Sunt buni de fotbal?",
+   "nu",
+   [
+    "da"
+   ],
+   "Pantofii de fotbal nu trebuie să alunece."
+  ],
+  [
+   "De ce e periculos un ceas pe mână la fotbal?",
+   "ne putem lovi sau putem lovi pe cineva",
+   [
+    "ne arată ora greșit",
+    "face mingea mai grea în joc"
+   ],
+   "Bijuteriile și ceasurile pot lovi."
+  ],
+  [
+   "Ce faci dacă jambierele ți-au căzut în joc?",
+   "mă opresc și le trag la loc",
+   [
+    "joc mai departe așa",
+    "le arunc lângă poartă"
+   ],
+   "Echipamentul trebuie să stea la locul lui."
+  ],
+  [
+   "De ce ținem tricoul curat în rucsac, separat de pantofi?",
+   "să rămână curat",
+   [
+    "să fie mai greu",
+    "să se șifoneze"
+   ],
+   "Pantofii au talpa murdară."
+  ],
+  [
+   "Ce înseamnă echipament potrivit?",
+   "nici mare, nici mic",
+   [
+    "mult mai mare decât noi",
+    "mult mai mic decât noi"
+   ],
+   "Echipamentul se potrivește cu noi."
+  ],
+  [
+   "De ce nu jucăm fotbal în haine de clasă?",
+   "le murdărim și ne mișcăm greu",
+   [
+    "sunt prea ușoare și scurte",
+    "sunt de sport și bune de joc"
+   ],
+   "Hainele de clasă nu sunt pentru alergat."
+  ],
+  [
+   "Ce facem înainte, ce facem după? Înainte...",
+   "scoatem bijuteriile",
+   [
+    "dăm hainele la spălat",
+    "aerisim pantofii"
+   ],
+   "Înainte de oră scoatem bijuteriile."
+  ],
+  [
+   "Ce facem înainte, ce facem după? După...",
+   "dăm hainele la spălat",
+   [
+    "scoatem toate bijuteriile",
+    "legăm bine șireturile"
+   ],
+   "După oră, hainele merg la spălat."
+  ],
+  [
+   "Profesorul vede un copil cu lănțișor. Ce spune?",
+   "să-l scoată",
+   [
+    "să-l strângă",
+    "să-l arate tuturor"
+   ],
+   "Bijuteriile se scot înainte de fotbal."
+  ],
+  [
+   "Ce poate păți cineva cu șiretul dezlegat?",
+   "se poate împiedica",
+   [
+    "aleargă mai repede",
+    "prinde mingea"
+   ],
+   "Șireturile se leagă bine."
+  ],
+  [
+   "Ce culoare au coechipierii tăi?",
+   "aceeași ca a ta",
+   [
+    "culoarea adversarilor",
+    "fiecare altă culoare"
+   ],
+   "Coechipierii poartă aceeași culoare."
+  ],
+  [
+   "Ce fac cu sticla mea de apă după oră?",
+   "o iau cu mine acasă",
+   [
+    "o las pe teren",
+    "o dau unui coleg să bea"
+   ],
+   "Sticla mea rămâne a mea."
+  ],
+  [
+   "Care e drumul echipamentului murdar?",
+   "pungă, rucsac, mașina de spălat",
+   [
+    "dulap, pat, școală",
+    "teren, poartă, minge"
+   ],
+   "Murdar, în pungă, acasă la spălat."
+  ],
+  [
+   "De ce e important echipamentul curat?",
+   "e sănătos și miroase frumos",
+   [
+    "ne face mai rapizi pe teren",
+    "marchează goluri singur"
+   ],
+   "Curat înseamnă sănătos."
+  ],
+  [
+   "Ce faci dacă colegul vrea să-ți ia pantofii la joc?",
+   "îi spun că fiecare are ai lui",
+   [
+    "i-i dau imediat",
+    "facem schimb mereu"
+   ],
+   "Echipamentul nu se împrumută."
+  ],
+  [
+   "Echipamentul de fotbal are și...",
+   "apărători",
+   [
+    "un ceas",
+    "cercei lungi"
+   ],
+   "Apărătorile sunt parte din echipament."
+  ],
+  [
+   "Ce s-ar întâmpla fără apărători?",
+   "ne-ar durea mai tare o lovitură",
+   [
+    "am alerga mult mai încet",
+    "n-am mai vedea deloc mingea"
+   ],
+   "Apărătorile ne protejează picioarele."
+  ],
+  [
+   "De ce e bine ca șortul să fie scurt?",
+   "ne lasă picioarele libere",
+   [
+    "ne ține foarte cald la joc",
+    "ne încurcă pașii la alergare"
+   ],
+   "Șortul nu ne încurcă la alergare."
+  ],
+  [
+   "Ce face un mic fotbalist înainte de oră?",
+   "își verifică echipamentul",
+   [
+    "își pune toate bijuteriile",
+    "își dezleagă bine șireturile"
+   ],
+   "Verificăm: tricou, șort, jambiere, pantofi."
+  ],
+  [
+   "Ce întrebare îți pui înainte de oră?",
+   "Am tot echipamentul?",
+   [
+    "Am cel mai frumos ceas?",
+    "Am bomboane?"
+   ],
+   "Verificăm echipamentul."
+  ],
+  [
+   "Ce fel de mănuși poartă portarul?",
+   "mănuși de portar",
+   [
+    "mănuși de iarnă",
+    "mănuși de bucătărie"
+   ],
+   "Portarul are mănuși speciale.",
+   "🧤"
+  ],
+  [
+   "În ce zi se spală tricoul de fotbal?",
+   "după ziua cu fotbal",
+   [
+    "la sfârșitul anului",
+    "niciodată, nu trebuie"
+   ],
+   "După fiecare oră de fotbal."
+  ],
+  [
+   "Ce îi spui unui coleg care uită mereu echipamentul?",
+   "să-și facă rucsacul de seara",
+   [
+    "să vină în hainele de clasă",
+    "să nu mai vină"
+   ],
+   "Pregătim rucsacul din timp."
+  ],
+  [
+   "Care e cel mai bun moment să-ți pregătești rucsacul de fotbal?",
+   "cu o seară înainte",
+   [
+    "chiar în timpul orei",
+    "după ce s-a terminat ora"
+   ],
+   "Așa nu uităm nimic."
+  ]
+ ]
+}

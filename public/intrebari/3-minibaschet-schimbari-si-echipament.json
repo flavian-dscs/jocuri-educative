@@ -1,0 +1,1560 @@
+{
+ "id": "3-minibaschet-schimbari-si-echipament",
+ "titlu": "Schimbările de jucători (regula 4+1) și echipamentul",
+ "clasa": 3,
+ "materie": "minibaschet",
+ "usor": [
+  [
+   "Joacă toți copiii din echipă la minibaschet?",
+   "da",
+   [
+    "nu, doar cei mai înalți și mai rapizi",
+    "nu, doar căpitanul",
+    "nu, doar băieții"
+   ],
+   "Toți copiii joacă."
+  ],
+  [
+   "Cât trebuie să joace, cel puțin, fiecare jucător?",
+   "o perioadă întreagă",
+   [
+    "doar un minut, la final",
+    "niciun minut",
+    "tot meciul, fără pauză"
+   ],
+   "Cel puțin o perioadă întreagă."
+  ],
+  [
+   "Ce înseamnă o „înlocuire”?",
+   "un jucător iese și altul intră",
+   [
+    "un jucător schimbă mingea cu una nouă",
+    "arbitrul pleacă",
+    "se schimbă coșurile"
+   ],
+   "Schimbarea de jucători."
+  ],
+  [
+   "Când se face o schimbare de jucători?",
+   "când jocul e oprit",
+   [
+    "în timp ce mingea e în joc și se aleargă",
+    "în timpul unei aruncări la coș",
+    "niciodată"
+   ],
+   "Doar cu jocul oprit."
+  ],
+  [
+   "Cine face semn că jucătorul poate intra?",
+   "arbitrul",
+   [
+    "un spectator din tribună",
+    "jucătorul care iese",
+    "căpitanul advers"
+   ],
+   "Semnul arbitrului."
+  ],
+  [
+   "Intră jucătorul în teren fără semnul arbitrului?",
+   "nu",
+   [
+    "da, oricând vrea",
+    "da, dacă aleargă repede",
+    "da, dacă e obosit colegul"
+   ],
+   "Așteptăm semnul."
+  ],
+  [
+   "Câți jucători are o echipă în teren?",
+   "cinci",
+   [
+    "patru, plus antrenorul",
+    "zece",
+    "trei"
+   ],
+   "Mereu cinci."
+  ],
+  [
+   "Ce cere regula 4+1?",
+   "printre cei cinci să fie cel puțin o fată",
+   [
+    "ca patru jucători să stea mereu pe bancă, iar unul să joace",
+    "ca echipa să aibă doar patru jucători",
+    "ca un singur jucător să arunce"
+   ],
+   "Cel puțin o fată."
+  ],
+  [
+   "Ce exemplu de echipă respectă regula 4+1?",
+   "patru băieți și o fată",
+   [
+    "cinci băieți, fără nicio fată",
+    "patru băieți, fără al cincilea jucător",
+    "șase jucători"
+   ],
+   "Exemplul din lecție."
+  ],
+  [
+   "Singura fată din teren iese la schimbare. Cine intră?",
+   "tot o fată",
+   [
+    "un băiat, oricare",
+    "nimeni",
+    "antrenorul"
+   ],
+   "Regula se păstrează."
+  ],
+  [
+   "Cine are grijă ca regula 4+1 să fie respectată la schimbări?",
+   "antrenorul",
+   [
+    "spectatorii din tribună",
+    "jucătorii adverși",
+    "nimeni"
+   ],
+   "Antrenorul face schimbările."
+  ],
+  [
+   "Cine îți spune exact cum se aplică regula 4+1 la competiția voastră?",
+   "profesorul",
+   [
+    "un spectator necunoscut",
+    "jucătorul advers",
+    "nimeni"
+   ],
+   "Întrebăm profesorul."
+  ],
+  [
+   "Ce se întâmplă în pauza dintre reprize?",
+   "fiecare jucător execută o aruncare liberă",
+   [
+    "doar căpitanul aruncă la coș",
+    "se joacă o perioadă în plus",
+    "nimic"
+   ],
+   "Toți aruncă."
+  ],
+  [
+   "Cine execută aruncări libere în pauza dintre reprize?",
+   "fiecare jucător din echipă",
+   [
+    "doar jucătorii care au înscris mult",
+    "doar cei mai înalți",
+    "doar antrenorul"
+   ],
+   "Fiecare copil."
+  ],
+  [
+   "Cum se deosebesc echipele în teren?",
+   "după culoarea echipamentului",
+   [
+    "după înălțimea jucătorilor și după vârsta lor",
+    "după pantofi",
+    "nu se deosebesc"
+   ],
+   "Culori diferite."
+  ],
+  [
+   "Ce culoare are setul „deschis”?",
+   "o culoare deschisă, ca albul sau galbenul",
+   [
+    "o culoare închisă, ca negrul",
+    "nicio culoare",
+    "toate culorile deodată"
+   ],
+   "Deschis = alb, galben."
+  ],
+  [
+   "Ce culoare are setul „închis”?",
+   "o culoare închisă, ca albastrul sau negrul",
+   [
+    "o culoare deschisă, ca albul",
+    "nicio culoare",
+    "roz deschis"
+   ],
+   "Închis = albastru, negru."
+  ],
+  [
+   "De ce au echipele culori diferite?",
+   "ca să ne recunoaștem coechipierii",
+   [
+    "ca să arate mai frumos în pozele de la finalul meciului",
+    "ca să se vadă cine e mai înalt",
+    "fără motiv"
+   ],
+   "Recunoaștem colegii dintr-o privire."
+  ],
+  [
+   "Ce are fiecare maiou?",
+   "un număr",
+   [
+    "numele școlii, cu litere mari, și atât",
+    "o poză cu mascota",
+    "nimic"
+   ],
+   "Maiouri numerotate."
+  ],
+  [
+   "Unde e numărul pe maiou?",
+   "în față și pe spate",
+   [
+    "doar pe mânecă, foarte mic",
+    "pe pantofi",
+    "pe șosete"
+   ],
+   "În față și pe spate."
+  ],
+  [
+   "De ce au maiourile numere?",
+   "ca să se știe cine a înscris sau a greșit",
+   [
+    "ca jucătorii să-și numere colegii",
+    "ca să arate mai frumos",
+    "fără motiv"
+   ],
+   "Arbitrul și masa oficială."
+  ],
+  [
+   "Ce încălțăminte purtăm la minibaschet?",
+   "încălțăminte sport, bine legată",
+   [
+    "sandale sau papuci, ca să fie comod",
+    "cizme",
+    "ghete de iarnă"
+   ],
+   "Încălțăminte sport."
+  ],
+  [
+   "Purtăm bijuterii la minibaschet?",
+   "nu",
+   [
+    "da, dacă sunt mici",
+    "da, doar inele",
+    "da, doar ceasuri"
+   ],
+   "Fără bijuterii."
+  ],
+  [
+   "Ce bijuterii scoatem înainte de joc?",
+   "inele, lănțișoare, ceasuri, cercei",
+   [
+    "doar șosetele, ca să fim comozi",
+    "doar tricoul",
+    "nimic"
+   ],
+   "Toate bijuteriile."
+  ],
+  [
+   "De ce nu purtăm bijuterii la joc?",
+   "ne putem agăța sau putem lovi un coleg",
+   [
+    "ca să nu le pierdem în tribună",
+    "pentru că sunt prea grele",
+    "fără motiv"
+   ],
+   "Siguranța."
+  ],
+  [
+   "Ai un inel pe deget înainte de meci. Ce faci?",
+   "îl scot înainte de joc",
+   [
+    "îl las pe deget, că e mic",
+    "îl dau unui adversar",
+    "îl pun în gură"
+   ],
+   "Scoatem bijuteriile."
+  ],
+  [
+   "Unde lăsăm bijuteriile?",
+   "acasă sau la profesor",
+   [
+    "în buzunarul maioului, în timpul jocului",
+    "pe teren",
+    "la arbitru, în mână"
+   ],
+   "Acasă sau la profesor."
+  ],
+  [
+   "Fiecare jucător joacă cel puțin o perioadă întreagă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Nimeni nu stă tot meciul pe bancă."
+  ],
+  [
+   "Schimbarea se face în timp ce se aleargă cu mingea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Doar cu jocul oprit."
+  ],
+  [
+   "Echipa are mereu cinci jucători în teren.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cinci jucători."
+  ],
+  [
+   "Bijuteriile sunt permise la minibaschet.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fără bijuterii."
+  ],
+  [
+   "Fiecare maiou are un număr.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Maiouri numerotate."
+  ],
+  [
+   "În pauza dintre reprize aruncă doar căpitanul.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Aruncă fiecare jucător."
+  ],
+  [
+   "Ce face jucătorul care iese la schimbare?",
+   "iese din teren și merge la bancă",
+   [
+    "rămâne în teren, lângă colegul care intră",
+    "pleacă acasă",
+    "se ceartă"
+   ],
+   "Iese, apoi intră colegul."
+  ],
+  [
+   "Ce face jucătorul care intră?",
+   "așteaptă semnul arbitrului, apoi intră",
+   [
+    "fuge în teren când vrea el",
+    "aruncă direct la coș",
+    "stă pe bancă"
+   ],
+   "Intrăm la semn."
+  ],
+  [
+   "Unde stau jucătorii de rezervă?",
+   "pe banca echipei",
+   [
+    "în tribună, cu spectatorii",
+    "în teren, lângă coș",
+    "în vestiar"
+   ],
+   "Pe bancă."
+  ],
+  [
+   "Ce face un jucător de rezervă pe bancă?",
+   "își încurajează colegii",
+   [
+    "se ceartă cu arbitrul la fiecare fluier",
+    "doarme",
+    "se joacă pe telefon"
+   ],
+   "Încurajăm."
+  ],
+  [
+   "De ce nimeni nu stă tot meciul pe bancă?",
+   "regulamentul cere ca toți să joace",
+   [
+    "pentru că banca e prea mică pentru toți jucătorii",
+    "pentru că așa vor spectatorii",
+    "fără motiv"
+   ],
+   "Toți copiii joacă."
+  ],
+  [
+   "Ce înseamnă „rezervă”?",
+   "un jucător care așteaptă pe bancă să intre",
+   [
+    "un jucător care nu joacă niciodată",
+    "un arbitru",
+    "un spectator"
+   ],
+   "Rezervele intră la schimbări."
+  ],
+  [
+   "Ce încălțăminte e potrivită pentru sală?",
+   "pantofi sport, curați",
+   [
+    "pantofi de stradă, cu toc",
+    "papuci de casă",
+    "cizme de cauciuc"
+   ],
+   "Siguranța pe parchet."
+  ],
+  [
+   "De ce legăm bine șireturile?",
+   "ca să nu ne împiedicăm",
+   [
+    "ca să arate mai frumos în poze",
+    "ca să alergăm mai încet",
+    "fără motiv"
+   ],
+   "Siguranța."
+  ],
+  [
+   "Ce poartă echipa ta, dacă adversarii au set deschis?",
+   "set închis",
+   [
+    "tot set deschis, la fel",
+    "haine de stradă",
+    "nimic special"
+   ],
+   "Culori diferite."
+  ],
+  [
+   "Ce culoare poate avea un set deschis?",
+   "alb",
+   [
+    "negru",
+    "albastru închis",
+    "maro închis"
+   ],
+   "Alb sau galben."
+  ],
+  [
+   "Ce culoare poate avea un set închis?",
+   "albastru",
+   [
+    "alb",
+    "galben deschis",
+    "roz deschis"
+   ],
+   "Albastru sau negru."
+  ],
+  [
+   "Ce vede arbitrul pe maiou când un jucător face o greșeală?",
+   "numărul lui",
+   [
+    "culoarea șosetelor lui",
+    "pantofii lui",
+    "părul lui"
+   ],
+   "Numărul îl identifică."
+  ],
+  [
+   "Cine notează cine a înscris?",
+   "masa oficială",
+   [
+    "spectatorii din primul rând",
+    "adversarii",
+    "jucătorul, pe o foaie"
+   ],
+   "Masa oficială."
+  ],
+  [
+   "Ce verificăm înainte de meci?",
+   "echipamentul și bijuteriile",
+   [
+    "doar culoarea tribunei și câți spectatori au venit",
+    "doar ce e la cantină",
+    "nimic"
+   ],
+   "Ne pregătim corect."
+  ],
+  [
+   "Ce face un jucător care a uitat un ceas la mână?",
+   "îl scoate și îl dă profesorului",
+   [
+    "joacă așa, cu ceasul, ca să vadă cât timp a trecut",
+    "îl ascunde sub mânecă",
+    "îl aruncă"
+   ],
+   "Fără ceas la joc."
+  ],
+  [
+   "Ce face un jucător care are cercei?",
+   "îi scoate înainte de joc",
+   [
+    "îi lasă, pentru că sunt mici",
+    "îi acoperă cu părul",
+    "îi dă unui adversar"
+   ],
+   "Fără cercei."
+  ],
+  [
+   "De ce toți copiii au șansa lor la coș în pauză?",
+   "fiecare jucător aruncă o aruncare liberă",
+   [
+    "doar cei buni au voie să arunce",
+    "pentru că pauza e pentru căpitan",
+    "nu au"
+   ],
+   "Toți aruncă."
+  ],
+  [
+   "Cine poate fi înlocuit?",
+   "orice jucător din teren",
+   [
+    "doar căpitanul",
+    "doar jucătorul care a înscris",
+    "nimeni"
+   ],
+   "Orice jucător."
+  ],
+  [
+   "De ce schimbăm jucătorii?",
+   "ca toți să joace și să se odihnească",
+   [
+    "ca să pierdem timpul",
+    "ca să-l supărăm pe arbitru",
+    "fără motiv"
+   ],
+   "Toți joacă, toți se odihnesc."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce regulamentul cere ca fiecare copil să joace o perioadă întreagă?",
+   "ca toți copiii să joace, nu doar unii",
+   [
+    "ca să câștige mereu echipa cu mai mulți jucători",
+    "ca meciul să dureze mai mult",
+    "fără motiv"
+   ],
+   "Joc pentru toți."
+  ],
+  [
+   "Când trebuie să joace fiecare copil perioada lui întreagă?",
+   "în primele sferturi ale meciului",
+   [
+    "doar în prelungire, la final",
+    "doar după meci",
+    "când vrea antrenorul, oricând"
+   ],
+   "În primele sferturi."
+  ],
+  [
+   "Ce înseamnă „perioadă întreagă”?",
+   "toate cele 8 minute ale unei perioade",
+   [
+    "doar primul minut dintr-o perioadă, apoi poți ieși",
+    "jumătate de perioadă",
+    "o aruncare liberă"
+   ],
+   "De la început până la sfârșitul perioadei."
+  ],
+  [
+   "Un jucător a intrat la jumătatea perioadei. A jucat o perioadă întreagă?",
+   "nu",
+   [
+    "da, a fost în teren",
+    "da, dacă a înscris",
+    "da, dacă a pasat"
+   ],
+   "Întreagă = de la început."
+  ],
+  [
+   "De ce schimbarea se face doar cu jocul oprit?",
+   "ca să nu fie șase jucători în teren în timpul jocului",
+   [
+    "ca jucătorul să poată intra mai repede",
+    "pentru că așa e mai frumos",
+    "fără motiv"
+   ],
+   "Ordine și corectitudine."
+  ],
+  [
+   "Ce greșeală face un jucător care intră fără semnul arbitrului?",
+   "echipa poate avea prea mulți jucători în teren",
+   [
+    "nu greșește, poate intra oricând vrea, dacă se grăbește",
+    "ajută echipa",
+    "primește un punct"
+   ],
+   "Așteptăm semnul."
+  ],
+  [
+   "Ce face jucătorul de pe bancă înainte să intre?",
+   "așteaptă oprirea jocului și semnul arbitrului",
+   [
+    "aleargă direct în teren, în timpul jocului",
+    "strigă la colegul lui să iasă",
+    "pleacă"
+   ],
+   "Pașii schimbării."
+  ],
+  [
+   "Ce face antrenorul ca să respecte regula 4+1 la schimbări?",
+   "are grijă să rămână cel puțin o fată în teren",
+   [
+    "scoate toate fetele din teren, ca să rămână doar băieți",
+    "lasă doar patru jucători",
+    "nu face nimic"
+   ],
+   "Antrenorul planifică."
+  ],
+  [
+   "Echipa are în teren patru băieți și o fată. Fata iese. Cine intră?",
+   "o fată",
+   [
+    "un băiat",
+    "nimeni, echipa joacă în patru",
+    "antrenorul"
+   ],
+   "Rămâne cel puțin o fată."
+  ],
+  [
+   "Echipa are în teren trei băieți și două fete. Un băiat iese. Poate intra o fată?",
+   "da, rămâne cel puțin o fată",
+   [
+    "nu, trebuie să intre un băiat",
+    "nu, nimeni nu poate intra",
+    "nu se poate ști"
+   ],
+   "Regula: cel puțin o fată."
+  ],
+  [
+   "Câte fete trebuie să fie în teren, cel puțin, după regula 4+1?",
+   "una",
+   [
+    "cinci, toate",
+    "niciuna",
+    "trei"
+   ],
+   "Cel puțin o fată."
+  ],
+  [
+   "Câți jucători sunt în teren după o schimbare?",
+   "tot cinci",
+   [
+    "șase, pentru că a intrat unul",
+    "patru, pentru că a ieșit unul",
+    "zece"
+   ],
+   "Unul iese, unul intră."
+  ],
+  [
+   "De ce regula 4+1 ne amintește cum arată echipa?",
+   "mereu cinci, cu cel puțin o fată",
+   [
+    "mereu patru băieți și un antrenor",
+    "mereu patru jucători",
+    "nu ne amintește nimic"
+   ],
+   "4 + 1 = 5."
+  ],
+  [
+   "Ce verifică echipa după fiecare schimbare?",
+   "să fie cinci jucători și cel puțin o fată",
+   [
+    "să fie șase jucători în teren, ca să fie mai puternică",
+    "să fie doar băieți",
+    "nimic"
+   ],
+   "Regula 4+1."
+  ],
+  [
+   "Ce face echipa dacă profesorul spune o regulă mai precisă pentru competiție?",
+   "o respectă",
+   [
+    "o ignoră, pentru că știe deja",
+    "se ceartă cu profesorul",
+    "pleacă"
+   ],
+   "Profesorul îți spune cum se aplică."
+  ],
+  [
+   "De ce fiecare copil execută o aruncare liberă în pauză?",
+   "ca fiecare să aibă șansa lui la coș",
+   [
+    "ca să obosească înainte de repriza a doua",
+    "pentru că așa câștigă echipa mereu",
+    "fără motiv"
+   ],
+   "Toți participă."
+  ],
+  [
+   "Ce face un jucător care a jucat puțin, în pauza dintre reprize?",
+   "execută și el aruncarea liberă",
+   [
+    "stă pe bancă, pentru că n-a jucat mult",
+    "pleacă la vestiar",
+    "nu aruncă"
+   ],
+   "Toți aruncă, nu doar cei care au jucat mult."
+  ],
+  [
+   "Ce face echipa în timp ce un coleg execută aruncarea liberă în pauză?",
+   "îl încurajează",
+   [
+    "râde de el dacă ratează",
+    "se uită în altă parte",
+    "pleacă"
+   ],
+   "Încurajăm."
+  ],
+  [
+   "Ce face un copil care ratează aruncarea liberă din pauză?",
+   "zâmbește și încearcă data viitoare",
+   [
+    "plânge și pleacă din sală, fără să mai joace",
+    "se ceartă cu coșul",
+    "nu mai joacă"
+   ],
+   "Fiecare încercare contează."
+  ],
+  [
+   "De ce două echipe nu pot purta aceeași culoare?",
+   "jucătorii n-ar mai ști cine e coleg",
+   [
+    "pentru că tricourile s-ar amesteca la spălat",
+    "pentru că așa vrea arbitrul, fără motiv",
+    "pot purta"
+   ],
+   "Recunoașterea colegilor."
+  ],
+  [
+   "Echipa ta are maiouri albe. Ce poartă adversarii?",
+   "un set închis",
+   [
+    "tot maiouri albe",
+    "maiouri galbene, tot deschise",
+    "haine de stradă"
+   ],
+   "Deschis față de închis."
+  ],
+  [
+   "Ce face arbitrul cu numărul jucătorului care a greșit?",
+   "îl arată mesei oficiale",
+   [
+    "îl scrie pe mingea de joc",
+    "îl strigă spectatorilor",
+    "nimic"
+   ],
+   "Masa oficială notează."
+  ],
+  [
+   "De ce masa oficială trebuie să știe numărul celui care a înscris?",
+   "ca să noteze punctele corect",
+   [
+    "ca să-l invite la cantină",
+    "ca să-i dea o medalie imediat",
+    "fără motiv"
+   ],
+   "Evidența meciului."
+  ],
+  [
+   "De ce numărul e și în față, și pe spate?",
+   "ca să se vadă din orice parte",
+   [
+    "ca maioul să fie mai greu și să nu zboare",
+    "ca să arate mai frumos",
+    "fără motiv"
+   ],
+   "Vizibil mereu."
+  ],
+  [
+   "Ce greșeală face un jucător care joacă fără număr pe maiou?",
+   "arbitrul nu-l poate recunoaște ușor",
+   [
+    "nu greșește, numărul nu contează la minibaschet",
+    "ajută echipa",
+    "primește un punct"
+   ],
+   "Maiou numerotat."
+  ],
+  [
+   "Ce se poate întâmpla dacă joci cu un lănțișor?",
+   "te poți agăța de el sau de un coleg",
+   [
+    "joci mai bine și mai sigur",
+    "nimic",
+    "primești puncte"
+   ],
+   "Siguranța."
+  ],
+  [
+   "Ce se poate întâmpla dacă joci cu un inel?",
+   "poți lovi un coleg sau te poți răni la deget",
+   [
+    "prinzi mingea mai bine, pentru că inelul te ajută",
+    "nimic",
+    "arunci mai precis"
+   ],
+   "Fără inele."
+  ],
+  [
+   "Ce se poate întâmpla dacă joci cu șireturile dezlegate?",
+   "te poți împiedica și cădea",
+   [
+    "alergi mai repede",
+    "nimic",
+    "sari mai sus"
+   ],
+   "Șireturi legate."
+  ],
+  [
+   "Cine verifică dacă jucătorii poartă bijuterii?",
+   "profesorul sau arbitrul, înainte de joc",
+   [
+    "spectatorii din tribună, după ce s-a terminat meciul",
+    "adversarii, în timpul jocului",
+    "nimeni"
+   ],
+   "Verificarea înainte de meci."
+  ],
+  [
+   "Ce face un copil care nu-și poate scoate cerceii?",
+   "îi spune profesorului",
+   [
+    "joacă așa, fără să spună nimic",
+    "îi ascunde",
+    "pleacă"
+   ],
+   "Profesorul ajută."
+  ],
+  [
+   "De ce echipamentul face parte din regulament?",
+   "pentru siguranță și ca să ne recunoaștem",
+   [
+    "ca să cumpărăm haine noi la fiecare meci",
+    "pentru că așa e moda",
+    "nu face parte"
+   ],
+   "Regulile echipamentului."
+  ],
+  [
+   "Ce greșeală face o echipă care vine cu toți jucătorii în haine diferite?",
+   "colegii nu se recunosc ușor",
+   [
+    "joacă mai bine decât toate echipele",
+    "nu greșește",
+    "arată mai frumos"
+   ],
+   "Echipament de aceeași culoare."
+  ],
+  [
+   "Ce face un jucător obosit în timpul jocului?",
+   "așteaptă o oprire și cere schimbarea",
+   [
+    "iese singur din teren, în timpul jocului",
+    "se culcă pe teren",
+    "aruncă mingea"
+   ],
+   "Schimbarea la oprire."
+  ],
+  [
+   "Ce face antrenorul când vede un jucător obosit?",
+   "îl schimbă, la oprirea jocului",
+   [
+    "îl ceartă că e obosit și îl lasă să joace până la final",
+    "îl lasă să joace tot meciul",
+    "nimic"
+   ],
+   "Antrenorul are grijă."
+  ],
+  [
+   "De ce e bine ca echipa să aibă jucători de rezervă?",
+   "pot intra când colegii obosesc",
+   [
+    "ca să umple banca, fără să joace",
+    "nu e bine",
+    "ca să fie mai mulți în teren"
+   ],
+   "Rezervele ajută echipa."
+  ],
+  [
+   "Cum își arată un jucător de pe bancă sprijinul?",
+   "aplaudă și îi încurajează pe colegi",
+   [
+    "strigă la colegii care greșesc, ca să nu mai greșească",
+    "stă cu spatele la teren",
+    "pleacă"
+   ],
+   "Banca încurajează."
+  ],
+  [
+   "Ce face jucătorul care iese, când trece pe lângă cel care intră?",
+   "îi bate palma și îl încurajează",
+   [
+    "îl împinge",
+    "se supără",
+    "nu-l privește"
+   ],
+   "Echipa e unită."
+  ],
+  [
+   "Ce face un jucător care e schimbat după ce a greșit?",
+   "acceptă și se odihnește",
+   [
+    "se ceartă cu antrenorul",
+    "aruncă prosopul",
+    "pleacă acasă"
+   ],
+   "Schimbarea e normală."
+  ],
+  [
+   "De ce schimbarea nu e o pedeapsă?",
+   "toți intră și ies, ca să joace toți",
+   [
+    "pentru că doar cei slabi sunt schimbați",
+    "este o pedeapsă",
+    "fără motiv"
+   ],
+   "Toți joacă pe rând."
+  ],
+  [
+   "Ce face echipa dacă un jucător se lovește ușor și trebuie să iasă?",
+   "intră un coleg, la semnul arbitrului",
+   [
+    "joacă în patru până la final, fără nicio schimbare",
+    "se oprește meciul pentru totdeauna",
+    "nimic"
+   ],
+   "Schimbarea ajută."
+  ],
+  [
+   "Ce verifici la maiou înainte de meci?",
+   "să fie al echipei și să aibă număr",
+   [
+    "să fie cât mai larg, ca să se agațe",
+    "să fie de altă culoare decât al colegilor",
+    "nimic"
+   ],
+   "Maioul corect."
+  ],
+  [
+   "De ce maioul trebuie să fie de aceeași culoare cu al colegilor?",
+   "ca să facem parte din aceeași echipă, vizibil",
+   [
+    "ca să fie mai ieftin",
+    "ca să se încurce arbitrul",
+    "fără motiv"
+   ],
+   "Aceeași culoare."
+  ],
+  [
+   "Ce înseamnă că setul are „maiouri numerotate”?",
+   "fiecare maiou are un număr",
+   [
+    "maiourile sunt numărate la final",
+    "maiourile sunt de aceeași mărime",
+    "nimic"
+   ],
+   "Fiecare cu numărul lui."
+  ],
+  [
+   "Pot doi jucători din aceeași echipă să aibă același număr?",
+   "nu",
+   [
+    "da, dacă sunt prieteni",
+    "da, oricând",
+    "da, dacă unul e pe bancă"
+   ],
+   "Numerele diferă."
+  ],
+  [
+   "De ce doi coechipieri nu pot avea același număr?",
+   "n-ar mai ști nimeni cine a înscris",
+   [
+    "pentru că maiourile s-ar strica la spălat",
+    "pot avea",
+    "ca să se încurce colegii"
+   ],
+   "Fiecare număr e unic în echipă."
+  ],
+  [
+   "Ce face un jucător care a uitat maioul echipei acasă?",
+   "îi spune profesorului",
+   [
+    "joacă cu tricoul adversarilor",
+    "joacă fără să spună nimic",
+    "pleacă supărat"
+   ],
+   "Profesorul găsește o soluție."
+  ],
+  [
+   "Ce poate face un copil cu părul lung, la joc?",
+   "îl prinde cu o bentiță sau un elastic moale",
+   [
+    "îl lasă liber peste ochi, ca să nu-l deranjeze",
+    "îl prinde cu agrafe metalice",
+    "nimic"
+   ],
+   "Vedem bine și jucăm în siguranță."
+  ],
+  [
+   "Ce poartă un jucător pe sub maiou, de obicei, la sală?",
+   "nimic special; maioul și șortul echipei",
+   [
+    "o geacă groasă de iarnă, ca să nu răcească",
+    "un pulover de lână",
+    "haine de stradă"
+   ],
+   "Echipament ușor."
+  ],
+  [
+   "Ce face un jucător care are o brățară de prietenie?",
+   "o scoate înainte de joc",
+   [
+    "o lasă, pentru că e din ață",
+    "o dă adversarului",
+    "o ascunde"
+   ],
+   "Fără bijuterii, oricare ar fi."
+  ],
+  [
+   "Ce faci cu ochelarii de soare la sală?",
+   "îi las la vestiar",
+   [
+    "joc cu ei pe ochi",
+    "îi pun în buzunarul maioului",
+    "îi dau arbitrului"
+   ],
+   "Nu purtăm accesorii la joc."
+  ],
+  [
+   "Ce verificăm cu toții înainte de meci?",
+   "echipament, șireturi, fără bijuterii",
+   [
+    "doar dacă tribuna e plină",
+    "doar scorul meciului trecut",
+    "nimic"
+   ],
+   "Pregătirea pentru meci."
+  ],
+  [
+   "Ce face un jucător care primește un maiou cu numărul unui coleg?",
+   "îi spune profesorului, ca să-l schimbe",
+   [
+    "joacă așa, oricum nu observă nimeni",
+    "îi ia colegului maioul",
+    "nu joacă"
+   ],
+   "Numerele trebuie să difere."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce combinație respectă regulile echipamentului?",
+   "maiou numerotat, pantofi sport legați, fără bijuterii",
+   [
+    "maiou fără număr, sandale de vară, un lănțișor subțire",
+    "maiou al adversarilor, ceas, cizme",
+    "haine de stradă"
+   ],
+   "Toate trei."
+  ],
+  [
+   "Ce combinație e greșită?",
+   "două echipe cu maiouri albe",
+   [
+    "o echipă albă, una albastră",
+    "o echipă galbenă, una neagră",
+    "o echipă albă, una neagră"
+   ],
+   "Culorile trebuie să difere."
+  ],
+  [
+   "Ce combinație de jucători în teren nu respectă regula 4+1?",
+   "cinci băieți",
+   [
+    "patru băieți și o fată",
+    "trei băieți și două fete",
+    "doi băieți și trei fete"
+   ],
+   "Trebuie cel puțin o fată."
+  ],
+  [
+   "Echipa are în teren patru băieți și o fată. Un băiat iese. Cine poate intra?",
+   "un băiat sau o fată",
+   [
+    "doar o fată, obligatoriu",
+    "nimeni",
+    "doar antrenorul"
+   ],
+   "Fata rămâne în teren."
+  ],
+  [
+   "Echipa are trei băieți și două fete. O fată iese. Ce poate intra?",
+   "un băiat sau o fată",
+   [
+    "doar o fată, obligatoriu",
+    "nimeni",
+    "doar căpitanul"
+   ],
+   "Mai rămâne o fată."
+  ],
+  [
+   "Echipa are patru băieți și o fată. Fata iese și intră un băiat. Ce s-a întâmplat?",
+   "regula 4+1 nu mai e respectată",
+   [
+    "regula e respectată perfect, pentru că sunt tot cinci",
+    "echipa are acum șase jucători",
+    "nimic"
+   ],
+   "Nu mai e nicio fată."
+  ],
+  [
+   "De ce regula 4+1 se aplică și după schimbări?",
+   "echipa trebuie să aibă mereu cel puțin o fată pe teren",
+   [
+    "pentru că după schimbări regula nu mai contează deloc, oricum",
+    "pentru că așa e mai ușor",
+    "nu se aplică"
+   ],
+   "Mereu."
+  ],
+  [
+   "Ce leagă regula 4+1 de fair-play?",
+   "toți copiii, fete și băieți, joacă împreună",
+   [
+    "nu au nicio legătură una cu alta",
+    "regula scoate fetele din joc",
+    "regula e doar pentru antrenori"
+   ],
+   "Joc pentru toți."
+  ],
+  [
+   "De ce cerința „o perioadă întreagă” e în primele sferturi?",
+   "ca toți să joace devreme, nu doar la final",
+   [
+    "ca jucătorii cei mai buni să joace doar la final, când contează",
+    "ca meciul să fie mai scurt",
+    "fără motiv"
+   ],
+   "Toți joacă de la început."
+  ],
+  [
+   "Un jucător a jucat doar ultimele minute din perioada a patra. Ce regulă nu s-a respectat?",
+   "cea a unei perioade întregi în primele sferturi",
+   [
+    "regula pașilor",
+    "regula celor 5 secunde",
+    "nicio regulă"
+   ],
+   "Fiecare joacă o perioadă întreagă."
+  ],
+  [
+   "De ce antrenorul își face un plan de schimbări înainte de meci?",
+   "ca toți să joace cât cere regulamentul",
+   [
+    "ca să lase doar câțiva copii să joace, pe cei mai buni",
+    "ca să termine meciul mai repede",
+    "fără motiv"
+   ],
+   "Planul de joc."
+  ],
+  [
+   "Ce face un antrenor ca să respecte și regula perioadei întregi, și regula 4+1?",
+   "își planifică schimbările din timp",
+   [
+    "lasă aceiași cinci jucători tot meciul",
+    "schimbă jucătorii la întâmplare",
+    "nu face nimic"
+   ],
+   "Planificarea."
+  ],
+  [
+   "De ce schimbarea în timpul jocului ar fi nedreaptă?",
+   "echipa ar putea avea șase jucători o clipă",
+   [
+    "ar fi mai dreaptă pentru toți jucătorii din teren",
+    "nu ar fi nedreaptă",
+    "pentru că arbitrul s-ar plictisi"
+   ],
+   "Doar la oprire."
+  ],
+  [
+   "Ce face arbitrul dacă vede șase jucători dintr-o echipă în teren?",
+   "oprește jocul",
+   [
+    "lasă jocul să continue",
+    "dă puncte echipei",
+    "pleacă"
+   ],
+   "Nu se joacă așa."
+  ],
+  [
+   "Ce rol are semnul arbitrului la schimbare?",
+   "arată că jucătorul poate intra corect",
+   [
+    "arată că s-a terminat meciul și toți pot pleca",
+    "arată un coș de 3 puncte",
+    "niciunul"
+   ],
+   "Intrarea la semn."
+  ],
+  [
+   "De ce aruncarea liberă din pauză e pentru fiecare jucător?",
+   "toți copiii participă, nu doar cei care au jucat mult",
+   [
+    "pentru că doar cei mai buni ar trebui să arunce la coș",
+    "pentru că e o pedeapsă",
+    "fără motiv"
+   ],
+   "Participare egală."
+  ],
+  [
+   "Ce leagă aruncarea liberă din pauză de încrederea copiilor?",
+   "fiecare încearcă și învață să arunce calm",
+   [
+    "nu au nicio legătură",
+    "îi sperie pe copii",
+    "doar cei buni au încredere"
+   ],
+   "Încrederea se câștigă încercând."
+  ],
+  [
+   "Un coleg spune: „Eu n-am jucat mult, deci nu arunc în pauză.” Ce îi spui?",
+   "aruncă și tu, e pentru fiecare jucător",
+   [
+    "are dreptate, aruncă doar cei care au jucat",
+    "să plece acasă",
+    "nu-i spun nimic"
+   ],
+   "Toți aruncă."
+  ],
+  [
+   "Ce greșeală face un copil care vine la meci cu ceasul la mână?",
+   "se poate lovi sau poate lovi un coleg",
+   [
+    "nicio greșeală, ceasul îl ajută să vadă timpul",
+    "joacă mai bine",
+    "primește un punct"
+   ],
+   "Fără ceas."
+  ],
+  [
+   "Ce leagă echipamentul de siguranță?",
+   "fără bijuterii și cu pantofi buni, nu ne lovim",
+   [
+    "nu au nicio legătură, echipamentul e doar pentru poze",
+    "siguranța nu contează",
+    "pantofii nu contează"
+   ],
+   "Echipament sigur."
+  ],
+  [
+   "Ce leagă echipamentul de recunoașterea colegilor?",
+   "culoarea ne arată cine e coechipier",
+   [
+    "nu au nicio legătură, colegii se recunosc după voce",
+    "numărul arată mărimea maioului",
+    "pantofii arată echipa"
+   ],
+   "Culoarea contează."
+  ],
+  [
+   "Ce leagă numărul de pe maiou de arbitraj?",
+   "arbitrul arată numărul celui care a greșit",
+   [
+    "numărul arată câte puncte a înscris jucătorul până acum",
+    "nu au nicio legătură",
+    "numărul e doar decor"
+   ],
+   "Numărul identifică."
+  ],
+  [
+   "Echipa A are set deschis. Echipa B are tot set deschis. Ce se face?",
+   "una dintre echipe își schimbă setul",
+   [
+    "joacă amândouă la fel, iar arbitrul ține minte cine e cine",
+    "se anulează meciul",
+    "nimic"
+   ],
+   "Culorile trebuie să difere."
+  ],
+  [
+   "De ce o echipă își poate schimba setul înainte de meci?",
+   "ca să nu aibă aceeași culoare ca adversarii",
+   [
+    "ca să arate mai bine în pozele de după meci",
+    "pentru că așa vrea publicul",
+    "nu poate"
+   ],
+   "Culori diferite."
+  ],
+  [
+   "Ce verifică profesorul la încălzire, despre echipament?",
+   "pantofii legați și lipsa bijuteriilor",
+   [
+    "doar culoarea șosetelor și dacă sunt asortate",
+    "doar ce mâncăm la prânz",
+    "nimic"
+   ],
+   "Verificare de siguranță."
+  ],
+  [
+   "Ce faci dacă un coleg are un lănțișor și vrea să joace?",
+   "îi spun politicos să-l scoată",
+   [
+    "râd de el",
+    "îl las, nu e treaba mea",
+    "îl trag de lănțișor"
+   ],
+   "Ne ajutăm."
+  ],
+  [
+   "De ce bijuteriile se lasă la profesor, nu pe banca rezervelor?",
+   "ca să nu se piardă",
+   [
+    "ca să le poarte profesorul",
+    "pentru că banca e murdară",
+    "fără motiv"
+   ],
+   "Sunt în siguranță."
+  ],
+  [
+   "Ce greșeală face un jucător care intră în teren fără să aștepte să iasă colegul?",
+   "echipa are prea mulți jucători în teren",
+   [
+    "nicio greșeală, așa e mai repede",
+    "ajută echipa",
+    "primește un punct"
+   ],
+   "Întâi iese, apoi intră."
+  ],
+  [
+   "În ce ordine se face corect o schimbare?",
+   "jocul se oprește, arbitrul face semn, unul iese, altul intră",
+   [
+    "jucătorul intră în timpul jocului, apoi celălalt iese când vrea",
+    "iese un jucător, intră doi",
+    "nu există ordine"
+   ],
+   "Pașii corecți."
+  ],
+  [
+   "De ce e important ca jucătorul care intră să știe pe cine păzește?",
+   "ca apărarea să fie organizată imediat",
+   [
+    "pentru că nu contează, oricum apără toți pe toți",
+    "ca să se certe cu colegii",
+    "fără motiv"
+   ],
+   "Intră pregătit."
+  ],
+  [
+   "Ce face jucătorul care iese la schimbare, cu atacantul pe care îl păzea?",
+   "îi spune colegului care intră pe cine să păzească",
+   [
+    "nu-i spune nimic colegului și pleacă repede la bancă",
+    "îl ia cu el pe bancă",
+    "se ceartă cu atacantul"
+   ],
+   "Comunicarea la schimbare."
+  ],
+  [
+   "Ce înseamnă că schimbările sunt un „regim” în regulament?",
+   "există reguli precise pentru cum și când schimbăm",
+   [
+    "că jucătorii mănâncă mai puțin",
+    "că nu se fac schimbări",
+    "nimic"
+   ],
+   "Regimul schimbărilor."
+  ],
+  [
+   "De ce regulamentul de minibaschet e diferit de cel al adulților?",
+   "e făcut ca toți copiii să joace și să învețe",
+   [
+    "pentru că copiii nu au voie să alerge prea mult pe teren",
+    "pentru că așa e mai greu",
+    "nu e diferit"
+   ],
+   "Adaptat copiilor."
+  ],
+  [
+   "Ce poate face o echipă cu doar cinci jucători, dacă unul obosește?",
+   "nu are cu cine schimba; joacă mai calm",
+   [
+    "joacă în patru, fără să spună",
+    "iese toată din teren",
+    "se oprește meciul"
+   ],
+   "Rezervele sunt importante."
+  ],
+  [
+   "De ce e bine să ai mai mulți jucători în echipă decât cinci?",
+   "se pot face schimbări",
+   [
+    "ca să fie mai mulți în teren",
+    "ca să umple tribuna",
+    "nu e bine"
+   ],
+   "Rezervele."
+  ],
+  [
+   "Ce face căpitanul dacă un coechipier e trist că a fost schimbat?",
+   "îl încurajează",
+   [
+    "râde de el",
+    "îl ignoră",
+    "se ceartă cu antrenorul"
+   ],
+   "Echipa unită."
+  ],
+  [
+   "Ce faci dacă ai uitat pantofii sport acasă?",
+   "îi spun profesorului înainte de oră",
+   [
+    "joc în papuci de casă",
+    "joc desculț, fără să spun",
+    "joc în pantofi de stradă, cu toc"
+   ],
+   "Siguranța pe primul loc."
+  ],
+  [
+   "Ce greșeală face un copil care joacă în pantofi de stradă?",
+   "poate aluneca și poate strica parchetul",
+   [
+    "nicio greșeală",
+    "aleargă mai repede",
+    "sare mai sus"
+   ],
+   "Pantofi sport."
+  ],
+  [
+   "Ce leagă șireturile legate de siguranță?",
+   "nu ne împiedicăm și nu cădem",
+   [
+    "nu au legătură",
+    "șireturile ne fac mai rapizi",
+    "doar arată frumos"
+   ],
+   "Siguranța."
+  ],
+  [
+   "Ce face un jucător dacă i se dezleagă șiretul în timpul jocului?",
+   "așteaptă o oprire și îl leagă",
+   [
+    "aleargă așa până la final",
+    "se oprește oriunde, în mijlocul fazei",
+    "îl taie"
+   ],
+   "La oprire, legăm."
+  ],
+  [
+   "Care regulă nu ține de echipament?",
+   "regula celor 5 secunde",
+   [
+    "maiouri numerotate",
+    "fără bijuterii",
+    "seturi deschise și închise"
+   ],
+   "Cele 5 secunde țin de repunere."
+  ],
+  [
+   "Care regulă ține de schimbări?",
+   "regula 4+1",
+   [
+    "regula celor 5 secunde la repunere",
+    "valoarea coșului de 3 puncte",
+    "regula pașilor"
+   ],
+   "Regimul schimbărilor."
+  ],
+  [
+   "Care regulă ține de pauza dintre reprize?",
+   "fiecare jucător execută o aruncare liberă",
+   [
+    "fiecare jucător își schimbă maioul cu unul de altă culoare",
+    "fiecare jucător pleacă acasă",
+    "nimic"
+   ],
+   "Aruncarea liberă a fiecăruia."
+  ],
+  [
+   "Ce au în comun regula perioadei întregi și aruncarea liberă din pauză?",
+   "amândouă fac ca fiecare copil să participe",
+   [
+    "amândouă cer să joace doar cei buni",
+    "nu au nimic în comun",
+    "amândouă țin de echipament"
+   ],
+   "Participarea tuturor."
+  ],
+  [
+   "Ce au în comun maiourile numerotate și culorile diferite?",
+   "ne ajută să recunoaștem jucătorii",
+   [
+    "ne fac mai rapizi și mai puternici în teren",
+    "nu au nimic în comun",
+    "țin de regula pașilor"
+   ],
+   "Recunoașterea."
+  ],
+  [
+   "Ce au în comun interzicerea bijuteriilor și pantofii legați?",
+   "amândouă țin de siguranță",
+   [
+    "amândouă țin de scor",
+    "nu au nimic în comun",
+    "amândouă țin de schimbări"
+   ],
+   "Siguranța."
+  ],
+  [
+   "Un coleg spune: „Fata noastră e obosită, scoate-o și intră Andrei.” Ce îi amintești?",
+   "dacă e singura fată, trebuie să intre tot o fată",
+   [
+    "are dreptate, poate intra oricine",
+    "să scoată toate fetele",
+    "nimic"
+   ],
+   "Regula 4+1."
+  ],
+  [
+   "Ce face un jucător care vede că echipa lui are în teren doar băieți?",
+   "îi spune antrenorului",
+   [
+    "nu spune nimic, pentru că nu e treaba lui",
+    "se bucură",
+    "pleacă"
+   ],
+   "Regula trebuie respectată."
+  ],
+  [
+   "Ce face profesorul la ora de sport cu regula 4+1?",
+   "ne explică cum se aplică la competiția noastră",
+   [
+    "o interzice, pentru că e prea grea pentru copii",
+    "nu o explică",
+    "o schimbă în fiecare minut"
+   ],
+   "Profesorul ne spune."
+  ],
+  [
+   "De ce întrebăm profesorul despre regulile competiției?",
+   "regulile se pot aplica puțin diferit la fiecare competiție",
+   [
+    "pentru că profesorul nu știe regulile",
+    "ca să pierdem timp",
+    "nu întrebăm"
+   ],
+   "Profesorul cunoaște competiția."
+  ],
+  [
+   "Ce faci cu bijuteriile după meci?",
+   "le iau înapoi de la profesor",
+   [
+    "le las în sală, pe bancă, până data viitoare",
+    "le uit",
+    "le dau adversarilor"
+   ],
+   "Le recuperăm."
+  ],
+  [
+   "Ce face un jucător responsabil înainte de fiecare meci?",
+   "își verifică singur echipamentul",
+   [
+    "așteaptă ca alții să-i lege șireturile",
+    "vine fără echipament",
+    "nimic"
+   ],
+   "Responsabilitate."
+  ]
+ ]
+}
