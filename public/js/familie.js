@@ -1718,6 +1718,15 @@ function cardPlan() {
         pl.abonament.stare === 'past_due' ? h('span', { class: 'f-mic', style: { color: '#b45309' } }, '⚠️ Ultima plată nu a trecut. Verifică datele cardului.') : null),
       h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: gestioneaza }, '⚙️ Gestionează abonamentul')),
     ];
+  } else if (p.premium && pl.bun_venit) {
+    // 🎁 cele 7 zile de Premium de bun venit (primite singure, la crearea contului)
+    const z = pl.bun_venit.zile;
+    continut = [
+      h('div', { class: 'f-plan premium' }, h('b', {}, `🎁 Premium gratuit: ${z === 1 ? 'ultima zi' : `încă ${z} zile`}`),
+        h('span', { class: 'f-mic' }, `Bun venit! Primele ${pl.zile_proba} zile copiii au tot ce are Premium, fără limită de timp, ca să vedeți ce primesc. Până pe ${dataRo(pl.bun_venit.pana)}. Fără card: la final nu se plătește nimic, contul trece singur pe planul gratuit (${min(EU.limita)} minute pe zi).`)),
+      h('details', { class: 'f-comparatie-ascuns' }, h('summary', {}, 'Ce rămâne după, fără abonament?'), tabelPlanuri()),
+      oferte,
+    ];
   } else if (p.premium) {
     continut = [
       h('div', { class: 'f-plan premium' }, h('b', {}, '⭐ Premium'), h('span', { class: 'f-mic' }, `Activ până pe ${dataRo(p.premium_until)}. Ca să rămână după aceea, alege un abonament:`)),
@@ -1869,6 +1878,17 @@ async function incarcaMesaje(cardNotif) {
   const element = (n) => {
     const x = n.data;
     if (n.kind === 'desen') return mesajDesen(n, cand);
+    if (n.kind === 'premium') {
+      return h('div', { class: `f-notif ${n.citita ? '' : 'noua'}` },
+        h('button', { onclick: () => {
+          if (!n.citita) api('/notificari/citite', { ids: [n.id] }).then((r) => (EU.necitite = r.necitite)).catch(() => {});
+          n.citita = true;
+          incarcaMesaje(cardNotif);
+        } },
+          h('span', { class: 'ic' }, '🎁'),
+          h('span', { class: 't' }, h('b', {}, n.title), h('small', {}, `${x.text || ''} · ${cand(n.created_at)}`)),
+          h('span', {}, '')));
+    }
     if (n.kind === 'saptamana' || n.kind === 'promisiune' || n.kind === 'animata') {
       const copil = EU.copii.find((c) => c.id === n.student_id);
       const ic = n.kind === 'saptamana' ? '📊' : n.kind === 'promisiune' ? '🎉' : x.icon || '🎬';

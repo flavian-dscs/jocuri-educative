@@ -116,6 +116,7 @@ router.post('/inscriere', (req, res) => {
   if (!req.body?.acord) throw new HttpError(400, 'Bifează că ești de acord cu Termenii și Politica de confidențialitate.');
   if (one('SELECT 1 AS x FROM parents WHERE email = ?', e)) throw new HttpError(409, 'Există deja un cont cu acest email. Intră în cont.');
   const id = Number(run("INSERT INTO parents (email, name, password_hash, acord_la) VALUES (?, ?, ?, datetime('now'))", e, name, hashPassword(req.body.password)).lastInsertRowid);
+  Pl.probaLaInscriere(id); // 🎁 7 zile de Premium gratuit (doar după lansare)
   gresit(ki, 60 * 60e3); // numărăm conturile făcute, nu doar încercările greșite
   deschideSesiune(res, id);
   res.status(201).json({ ok: true });
@@ -216,7 +217,10 @@ router.get('/google/callback', async (req, res) => {
   const e = String(info.email).toLowerCase();
   let p = one('SELECT * FROM parents WHERE google_sub = ?', info.sub) || one('SELECT * FROM parents WHERE email = ?', e);
   if (p && !p.google_sub) run('UPDATE parents SET google_sub = ? WHERE id = ?', info.sub, p.id);
-  if (!p) p = { id: Number(run("INSERT INTO parents (email, name, google_sub, acord_la) VALUES (?, ?, ?, datetime('now'))", e, String(info.name || '').slice(0, 80), info.sub).lastInsertRowid) };
+  if (!p) {
+    p = { id: Number(run("INSERT INTO parents (email, name, google_sub, acord_la) VALUES (?, ?, ?, datetime('now'))", e, String(info.name || '').slice(0, 80), info.sub).lastInsertRowid) };
+    Pl.probaLaInscriere(p.id); // 🎁 7 zile de Premium gratuit (doar după lansare)
+  }
   deschideSesiune(res, p.id);
   inapoi();
 });

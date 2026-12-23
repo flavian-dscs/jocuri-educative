@@ -21,6 +21,10 @@ const LIMITA_SEC = 10 * 60;
 // cod: LIMITA_ZILNICA=da pornește limita, LIMITA_ZILNICA=nu o oprește. Vezi SARCINI.md, „La lansare”.
 const PERIOADA_DE_TEST = true;
 const limitaActiva = () => (process.env.LIMITA_ZILNICA === 'da' ? true : process.env.LIMITA_ZILNICA === 'nu' ? false : !PERIOADA_DE_TEST);
+// 🎁 7 zile de Premium gratuit pentru fiecare cont nou, de la crearea lui (fără card, fără buton), apoi planul
+// gratuit (10 minute pe zi). Oprit în perioada de test; pornește singur la lansare (PERIOADA_DE_TEST = false).
+// Din Render, fără cod: PROBA_LA_INSCRIERE=da o pornește, PROBA_LA_INSCRIERE=nu o oprește.
+const probaLaInscriere = () => (process.env.PROBA_LA_INSCRIERE === 'da' ? true : process.env.PROBA_LA_INSCRIERE === 'nu' ? false : !PERIOADA_DE_TEST);
 const INTREBARI = 10;
 const PRAG_LECTIE = 8; // din 10 (C3: dacă nu trece, vede „Ce să reții” și primește o a doua încercare)
 const SARI = { intrebari: 8, corecte: 7 };
@@ -500,4 +504,4 @@ function deschideFisa(s, fisaId) {
 // Atelierul de pictură: cel mult atâția bănuți pe zi; o pictură făcută în mai puțin de min_sec nu primește bănuți
 const ATELIER = { max_zi: 15, min_sec: 25 };
 
-module.exports = { ATELIER, FISA, TINTA_ZILE, ziActiva, zileActive, zileSaptamana, saptamaniReusite, tintaSaptamana, gratuit, fisaDupaLectie, fise, deschideFisa, luniDin, plusZile, MATERII, LIMITA_SEC, INTREBARI, PRAG_LECTIE, SARI, ziRo, ziRoDin, orgFamilii, premium, premiumCopil, clasaCopilului, gradeOf, timpAzi, adaugaTimp, ramas, limitaSec, limiteOffline, drumCopil, gasesteLectia, verificaScrise, rasplata, ANIMATA, NIVEL_ANIMATA, rasplataAnimata, nivelAnimata, niveluriAnimate, unesteCopii, copilNou };
+module.exports = { probaLaInscriere, ATELIER, FISA, TINTA_ZILE, ziActiva, zileActive, zileSaptamana, saptamaniReusite, tintaSaptamana, gratuit, fisaDupaLectie, fise, deschideFisa, luniDin, plusZile, MATERII, LIMITA_SEC, INTREBARI, PRAG_LECTIE, SARI, ziRo, ziRoDin, orgFamilii, premium, premiumCopil, clasaCopilului, gradeOf, timpAzi, adaugaTimp, ramas, limitaSec, limiteOffline, drumCopil, gasesteLectia, verificaScrise, rasplata, ANIMATA, NIVEL_ANIMATA, rasplataAnimata, nivelAnimata, niveluriAnimate, unesteCopii, copilNou };

@@ -60,6 +60,18 @@ function incepeProba(parent) {
   return pana;
 }
 
+/**
+ * Contul nou primește singur 7 zile de Premium (când e pornită proba la înscriere, vezi familie.js).
+ * Ține locul încercării cu buton: o familie are o singură dată cele 7 zile gratuite.
+ */
+function probaLaInscriere(parentId) {
+  if (!require('./familie').probaLaInscriere()) return null;
+  const pana = new Date(Date.now() + ZILE_PROBA * 864e5).toISOString();
+  run('UPDATE parents SET premium_until = ?, proba_folosita = 1, proba_inscriere = 1 WHERE id = ?', pana, parentId);
+  log(null, null, 'premium 7 zile la inscriere', { parent: parentId });
+  return pana;
+}
+
 // ---------- plata ----------
 async function pornestePlata(parent, plan) {
   const P = preturi()[plan];
@@ -153,8 +165,12 @@ function stare(p) {
     preturi: preturi(),
     proba: !p.proba_folosita,
     zile_proba: ZILE_PROBA,
+    // cele 7 zile de bun venit, cât țin: câte zile mai sunt (cu ziua de azi)
+    bun_venit: p.proba_inscriere && !p.abonament && p.premium_until > new Date().toISOString()
+      ? { pana: p.premium_until, zile: Math.max(1, Math.ceil((Date.parse(p.premium_until) - Date.now()) / 864e5)) }
+      : null,
     abonament: p.abonament && ['active', 'trialing', 'past_due'].includes(p.abonament) ? { plan: p.abonament_plan, anulat: !!p.abonament_anulat, stare: p.abonament } : null,
   };
 }
 
-module.exports = { ZILE_PROBA, preturi, configurat, setTransport, form, incepeProba, pornestePlata, portal, semnaturaBuna, eveniment, stare };
+module.exports = { ZILE_PROBA, preturi, configurat, setTransport, form, incepeProba, probaLaInscriere, pornestePlata, portal, semnaturaBuna, eveniment, stare };

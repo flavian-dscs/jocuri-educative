@@ -78,6 +78,30 @@ function promisiuneAtinsa(s, pr) {
   });
 }
 
+/**
+ * 🎁 Cu o zi înainte să se termine cele 7 zile de Premium de bun venit: un mesaj pentru părinte (în aplicație,
+ * pe telefon și pe email, dacă primește emailuri), o singură dată. Fără abonament, contul trece apoi singur
+ * pe planul gratuit; nu se plătește nimic.
+ */
+function finalProba() {
+  const acum = new Date();
+  const maine = new Date(acum.getTime() + 864e5).toISOString();
+  const lista = all(
+    `SELECT p.* FROM parents p WHERE p.proba_inscriere = 1 AND p.abonament IS NULL AND p.premium_until > ? AND p.premium_until <= ?
+       AND NOT EXISTS (SELECT 1 FROM notificari n WHERE n.parent_id = p.id AND n.kind = 'premium')`,
+    acum.toISOString(), maine,
+  );
+  const min = Math.round(require('./familie').LIMITA_SEC / 60);
+  for (const p of lista) {
+    const title = 'Mâine se termină cele 7 zile de Premium gratuit';
+    const text = `De poimâine, copiii au ${min} minute pe zi, pe planul gratuit. Nu se plătește nimic. Dacă vreți să rămână fără limită de timp, alegeți un abonament din zona părintelui, la „Planul tău”.`;
+    const id = Number(run("INSERT INTO notificari (parent_id, kind, title, data) VALUES (?, 'premium', ?, ?)", p.id, title, JSON.stringify({ text })).lastInsertRowid);
+    if (p.email_pref !== 'niciodata') trimiteAcum(p, id).catch(() => {});
+    P.laParinte(p.id, { title: `🎁 ${title}`, body: text, tag: 'premium-final' }).catch(() => {});
+  }
+  return lista.length;
+}
+
 const out = (n) => ({ ...n, data: JSON.parse(n.data), citita: !!n.citita, emailed: !!n.emailed });
 function lista(parentId, limit = 30) {
   return all('SELECT * FROM notificari WHERE parent_id = ? ORDER BY id DESC LIMIT ?', parentId, limit).map(out);
@@ -88,6 +112,7 @@ const necitite = (parentId) => one('SELECT COUNT(*) AS n FROM notificari WHERE p
 const steleText = (n) => '⭐'.repeat(n) + '☆'.repeat(3 - n);
 function blocHtml(n) {
   const d = n.data;
+  if (n.kind === 'premium') return `<h3 style="margin:18px 0 4px;font-size:17px">🎁 ${E.esc(n.title)}</h3><div style="color:#667085">${E.esc(d.text || '')}</div>`;
   if (n.kind === 'promisiune') return `<h3 style="margin:18px 0 4px;font-size:17px">🎉 ${E.esc(n.title)}</h3><div style="color:#667085">Promisiunea s-a împlinit! Lăudați copilul pentru efort și dați-i premiul promis. Apoi, în zona părintelui, apăsați „Am dat premiul” și puneți o promisiune nouă.</div>`;
   if (n.kind === 'saptamana') return raportHtml(d);
   if (n.kind === 'animata') return `<h3 style="margin:18px 0 4px;font-size:17px">${d.icon || '🎬'} ${E.esc(n.title)}</h3><div style="color:#667085">${E.esc(d.materie)} · ${steleText(d.stele)} ${d.correct} din ${d.total} răspunsuri corecte. Rugați copilul să vă povestească ce a învățat.</div>`;
@@ -101,6 +126,7 @@ function blocHtml(n) {
 }
 function textSimplu(n) {
   const d = n.data;
+  if (n.kind === 'premium') return `${n.title}\n${d.text || ''}`;
   if (n.kind === 'promisiune') return `${n.title}\nPromisiunea s-a împlinit: dați-i premiul promis!`;
   if (n.kind === 'saptamana') return raportText(d);
   if (n.kind === 'animata') return `${n.title}\n${d.materie} · ${d.correct} din ${d.total} corecte`;
@@ -201,4 +227,4 @@ async function raportSaptamanal({ fortat = false } = {}) {
   return trimise;
 }
 
-module.exports = { PREFERINTE, dupaLectie, dupaFisa, dupaAnimata, promisiuneAtinsa, raportSaptamanal, raportHtml, stele, lista, necitite, rezumatSeara, trimiteAcum, dupaGen };
+module.exports = { finalProba, PREFERINTE, dupaLectie, dupaFisa, dupaAnimata, promisiuneAtinsa, raportSaptamanal, raportHtml, stele, lista, necitite, rezumatSeara, trimiteAcum, dupaGen };
