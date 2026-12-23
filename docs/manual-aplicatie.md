@@ -235,6 +235,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   săgețile); „✅ Gata!” dă 1–3 steluțe (acoperire și cât s-a scris pe alături), cu lauda sau „Mai încearcă” (după 3
   încercări merge mai departe); „👀 Arată-mi cum”, „🧽 Șterge”, „Mai departe ➜” (nu blochează lecția). Merge și pe
   telefonul ținut vertical (tabla rotită). Literele: i, u, n, m, o, a, e, A a, M m, O o. Vocile: după 18 ian. (credite).
+  Plus două lecții de continuare: `cp-desenam-litere-mana-2` (bucle înalte: c, t, d, l, b, h, k, f, L l, D d) și
+  `cp-desenam-litere-mana-3` (cu coadă și cu semne: r, s, v, p, g, j, z, ă, â, î, ș, ț): toate literele mici ale alfabetului
+  (fără q, w, x, y, care au lecția lor la clasa I).
   Testul: `test/urmarire-litera.test.js`.
 - **✍️ Literele de mână în lecțiile despre litere.** Cerut de Flavian („le pui litere de tipar; ei trebuie să învețe
   întâi literele de mână: d mic de mână, D mare de mână, toate literele”). Fontul **Playwrite România** (OFL, după

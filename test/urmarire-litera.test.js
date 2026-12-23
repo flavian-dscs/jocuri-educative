@@ -8,14 +8,17 @@ const path = require('node:path');
 
 const RAD = path.join(__dirname, '..');
 
-test('lecția „Desenăm literele de mână”: pașii de urmărit sunt buni', async () => {
-  const M = await import('../public/js/lectii-animate/cp-desenam-litere-mana.mjs');
+const LECTII = ['cp-desenam-litere-mana', 'cp-desenam-litere-mana-2', 'cp-desenam-litere-mana-3'];
+
+for (const id of LECTII) test(`lecția ${id}: pașii de urmărit sunt buni`, async () => {
+  const M = await import(`../public/js/lectii-animate/${id}.mjs`);
   // cursiv.js e modul de browser (.js într-un pachet CommonJS): îl încărcăm ca modul din text (nu are importuri)
   const src = fs.readFileSync(path.join(RAD, 'public/js/cursiv.js'), 'utf8');
   const { GLIFE } = await import('data:text/javascript,' + encodeURIComponent(src));
   const { LISTA } = await import('../public/js/lectii-animate/index.mjs');
   const C = await import('../public/js/lectii-animate/comun.mjs');
-  assert.ok(LISTA.includes('cp-desenam-litere-mana'), 'lecția e în listă');
+  assert.ok(LISTA.includes(id), 'lecția e în listă');
+  assert.equal(M.LECTIE.id, id);
   assert.equal(M.LECTIE.clasa, 0);
   const urm = M.PASI.filter((p) => p.urm);
   assert.ok(urm.length >= 8, 'cel puțin 8 litere de urmărit');
@@ -27,9 +30,18 @@ test('lecția „Desenăm literele de mână”: pașii de urmărit sunt buni', 
     assert.ok(replici.has(C.pronunta(C.rostire(p.urm.bine, 'M'))), 'lauda e printre replicile de înregistrat');
     assert.ok(replici.has(C.pronunta(C.rostire(p.urm.inca, 'M'))), 'îndemnul e printre replicile de înregistrat');
   }
-  // literele mici și perechile mare–mică
-  const toate = urm.map((p) => p.urm.litere).join(' ');
-  for (const l of ['i', 'u', 'n', 'm', 'o', 'a', 'e', 'A', 'M', 'O']) assert.ok(toate.split(' ').includes(l), `lipsește ${l}`);
+});
+
+test('cele trei lecții „Desenăm literele de mână” trec prin toate literele mici ale alfabetului românesc', async () => {
+  const toate = new Set();
+  for (const id of LECTII) {
+    const M = await import(`../public/js/lectii-animate/${id}.mjs`);
+    for (const p of M.PASI) if (p.urm) for (const l of p.urm.litere.split(/\s+/)) toate.add(l);
+  }
+  // fără literele rare (q, w, x, y), care au lecția lor la clasa I
+  const mici = 'a ă â b c d e f g h i î j k l m n o p r s ș t ț u v z'.split(' ');
+  for (const l of mici) assert.ok(toate.has(l), `lipsește litera ${l}`);
+  for (const l of ['A', 'M', 'O', 'L', 'D']) assert.ok(toate.has(l), `lipsește ${l} mare`);
 });
 
 test('playerul lecțiilor știe pasul „urm” și nu blochează lecția', () => {

@@ -12,7 +12,7 @@ export const LISTA = [
   'cp-apa-natura', 'cp-fenomene', 'cp-pamant-soare-luna', 'cp-impingem-tragem', 'cp-deformare', 'cp-electricitatea', 'cp-sunetele', 'cp-mediu-curat',
   'cp-dialog-jucarii', 'cp-dialog-familie', 'cp-dialog-igiena', 'cp-vorbim-clar', 'cp-intonatia', 'cp-adevarat-fals', 'cp-povestim-imagini', 'cp-formulam-propozitii',
   'cp-cuvantul', 'cp-cartea', 'cp-etichete', 'cp-simboluri', 'cp-pozitia-scris', 'cp-linii-puncte',
-  'cp-zale-bucle', 'cp-ovale', 'cp-desenam-litere', 'cp-desenam-litere-mana', 'cp-scriem-simboluri', 'cp-felicitarea', 'cp-biletul',
+  'cp-zale-bucle', 'cp-ovale', 'cp-desenam-litere', 'cp-desenam-litere-mana', 'cp-desenam-litere-mana-2', 'cp-desenam-litere-mana-3', 'cp-scriem-simboluri', 'cp-felicitarea', 'cp-biletul',
   'cp-sunt-scolar', 'cp-scoala-mea', 'cp-cine-sunt-eu', 'cp-corpul-meu', 'cp-obiecte-igiena', 'cp-ma-imbrac', 'cp-bucurie-tristete', 'cp-frica-furie',
   'cp-roata-emotiilor', 'cp-reguli-comunicare', 'cp-cuvinte-politicoase', 'cp-prietenii-mei', 'cp-pregatim-invatam', 'cp-orarul-meu', 'cp-hobby-uri', 'cp-100-de-zile',
   'cp-arte-imaginea', 'cp-arte-linii-forme', 'cp-arte-materiale', 'cp-arte-mestesuguri', 'cp-arte-instrumente', 'cp-arte-linia-decor', 'cp-arte-pata-culoare', 'cp-arte-amprente',
