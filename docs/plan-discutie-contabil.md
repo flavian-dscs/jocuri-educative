@@ -57,6 +57,10 @@ Nu le pune pe toate. Cele cu ★ sunt cele mai importante; dacă timpul e scurt,
 - ★ Le țineți pe hârtie, în Excel sau într-un program? Unde se pierde cel mai des timpul?
 - Cum numerotați documentele (propunerea de angajare, angajamentul, ordonanțarea)? Pe an, pe articol?
 - Ce se întâmplă când factura e mai mică sau mai mare decât angajamentul?
+- ★ Documentele ALOP le faceți după OMFP 1792/2002 sau după noul OMFP 1140/2025 („document de fundamentare” și
+  „ordonanțare de plată”)? Ne puteți arăta un model gol?
+- Treceți codul de angajament din CAB pe ordonanțare și pe ordinul de plată? Folosiți codul unic pentru angajamentele
+  de aceeași natură (Ordinul 183/2026)?
 
 ### CFP: control financiar preventiv
 - ★ Cine are viza CFP la voi: contabilul, altcineva din școală sau cineva de la primărie sau inspectorat?
@@ -89,6 +93,8 @@ Nu le pune pe toate. Cele cu ★ sunt cele mai importante; dacă timpul e scurt,
   neapărat din prima zi?
 - Cine ar hotărî cumpărarea la o școală: directorul, contabilul, primăria?
 - Cât ar fi rezonabil să coste pe an, pentru o școală?
+  (Ca reper: o aplicație doar pentru Forexebug costă 1.200 lei pe an pentru o școală. Nu-i spune tu prețul, ascultă.)
+- Ce programe de contabilitate cunoașteți (FiXbuget, Sobis, AMT, Avansis, Softeh, SNI)? Ce vă place și ce nu la ele?
 - Ne-ați ajuta să testăm, cu date de test, când e gata o secțiune? Ne puteți recomanda și alți contabili?
 
 ## 4. Ce să-i ceri la final

@@ -64,7 +64,9 @@ Detaliile, deciziile și lista platformelor din piață sunt în `docs/contabili
 - [x] Decizie: fiecare școală cu PJ are contabilul ei (contul e legat de o singură școală, cu arondatele).
 - [x] Mostrele le facem noi, cu date inventate. Formatele de import (CAB, Forexebug, OPME) urmează exact documentația
   oficială și se verifică o dată cu un fișier real.
-- [ ] Analiza paginilor publice ale platformelor din listă (inspirație, fără copiere).
+- [x] Analiza celor șase firme (în docs/contabilitate.md). Softeh nu a răspuns; de reîncercat.
+- [ ] De confirmat: formularele ALOP după OMFP 1140/2025 („document de fundamentare”) sau după OMFP 1792/2002.
+- [ ] ALOP: câmpurile „cod angajament” și „indicator angajament” CAB pe dosar și pe OP; starea „nevizat” la CFP.
 - [ ] Planul discuției cu contabilul (Flavian are pe cineva):
   - ce îi arăți;
   - întrebările pe fiecare secțiune;

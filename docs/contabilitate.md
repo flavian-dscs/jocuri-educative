@@ -74,13 +74,54 @@ Cerut de Flavian pe 23 decembrie 2026. Îl construim secțiune cu secțiune.
 | Softeh Plus | Automatizarea ALOP și preluarea codurilor de angajament din Forexebug |
 | SNI Manager | Contabilitate, execuție bugetară, ALOP și exporturi Forexebug |
 
-Ce reiese:
-- **Platformele școlare** acoperă PCO, pontajele și condica, dar niciuna nu are integrarea cu CAB confirmată.
-- **Software-ul de contabilitate bugetară** acoperă CAB, ALOP și Forexebug, dar e general, nu făcut pentru școli.
-- Avantajul nostru e legătura dintre ele, pe datele pe care școala le are deja în platformă:
-  - de la ore (PCO, pontaj) la ALOP, CAB și ordinele de plată;
-  - plus fluxul cu directorul și CFP.
-- Analiza detaliată a paginilor lor publice e următorul pas. Ne inspirăm doar din ce prezintă public, fără să copiem.
+## Analiza celor șase firme (din paginile lor publice, citite pe 23 decembrie 2026)
+
+Ne inspirăm doar din ce prezintă public. Nu copiem texte, ecrane sau formate.
+
+| Firma | Ce face | Cum se livrează | Preț public | Școli? |
+|---|---|---|---|---|
+| **FiXbuget** (GAM Soft Conta) | Doar partea din jurul Forexebug: descarcă automat documentele (SNM, CAB, e-Factura, extrase), **prevalidează formularele înainte de trimitere**, generează PDF-ul, semnează și trimite, urmărește recipisele și rectificativele, **calendar cu termene**, cont de execuție zilnic, balanța în mai multe forme | Program Windows, cu certificatul digital al instituției; datele rămân pe calculator | **1.200 lei/an** pentru instituțiile mici (școlile sunt trecute explicit aici), 2.400 sau 4.200 lei/an pentru cele mari; 60 de zile gratuit | Da, ca exemplu de client mic |
+| **Sobis AP** (APLxPERT) | ERP pentru primării: buget și execuție, **documente ALOP „conform OMFP 1140/2025”**, angajamente în conturile 8066/8067, **import din CAB**, facturi, casă și bancă, stocuri, mijloace fixe, toate formularele Forexebug, **import salarii cu generarea automată a OP-urilor de salarii** | Platformă integrată, pe module | Nepublicat (cerere de prezentare) | Nu |
+| **AMT Soft** (AMT Cont) | Contabilitate bugetară; **evidență CFP** (propuneri, angajamente, ordonanțări); preia date din CAB și **blochează operațiunile care nu se potrivesc cu CAB**; **OP-uri cu codul și indicatorul de angajament din CAB**; fișiere XML pentru PDF-urile Forexebug; lista operațiunilor de făcut în CAB | Program instalat | Nepublicat | Nu |
+| **Integrisoft** (Avansis.Financiar-Contabil) | ERP cu peste 280 de implementări: bugete, ALOP „conform OMFP 1792/2002 actualizat”, **viză CFP (aprobat / refuzat / nevizat) și registru CFP pe fiecare controlor** (opțiune premium), OPME, import CAB, stocuri, mijloace fixe, e-Factura, Forexebug, contabilitate salarii, varianta pentru mai multe instituții | ERP, pe module de bază și premium | Nepublicat | Nu (primării, instituții centrale) |
+| **Softeh Plus** (PAA ALOP) | Pagina nu a răspuns (problemă la site, nu la rețeaua noastră). Din lista lui Flavian: automatizarea ALOP și preluarea codurilor de angajament din Forexebug | – | – | – |
+| **SNI Manager** (SNI) | Contabilitate, execuție bugetară, ALOP cu angajamente, ordonanțări și OP generate automat, **registru CFP generat automat**, export Forexebug, **legătura cu SNI Salarii (note și export ALOP)**, lecții video în manual | Program în rețea, instalat de ei, cu instruire | Nepublicat | Separat au **SNI eSchool**, doar pentru grădinițe: prezență și contribuțiile părinților, fără contabilitate bugetară |
+
+### Ce reiese
+- **Niciuna nu e făcută pentru școli.** Toate sunt fie ERP-uri pentru primării și instituții mari, instalate și cu
+  implementare, fie unelte doar pentru Forexebug. Școlile apar doar ca „client mic” la FiXbuget.
+- **Niciuna nu pleacă de la ce se întâmplă în școală**: orele plătite cu ora, pontajul, condica, aprobarea directorului.
+  Toate încep de la documentul contabil. Asta e diferența noastră: datele vin de la profesori și secretariat, iar
+  directorul aprobă de pe telefon.
+- **Ce au toate**: legătura ALOP ↔ CAB prin **codul de angajament**, exporturi Forexebug și OP-uri generate din
+  ordonanțări.
+- **Prețul de referință** pentru o școală: FiXbuget cere 1.200 lei/an doar pentru partea de Forexebug.
+
+### Ce schimbăm sau adăugăm la noi
+1. **Baza legală a formularelor ALOP trebuie confirmată.** Sobis scrie „OMFP 1140/2025”, Integrisoft scrie „OMFP
+   1792/2002 actualizat”. Ghidul public FiXbuget vorbește despre „document de fundamentare + ordonanțare de plată”.
+   Dacă OMFP 1140/2025 e în vigoare, primul pas al dosarului se va numi „document de fundamentare” în loc de
+   „propunere de angajare”, iar formularele le facem după el. Nu am putut deschide legislatie.just.ro (pagina cere o
+   verificare de browser), așa că întrebăm contabilul și verificăm actul înainte de formulare.
+2. **Codul de angajament CAB pe dosar.** Fiecare dosar ALOP primește câmpurile „cod angajament” și „indicator
+   angajament”, care trec apoi pe ordinul de plată (cum face AMT). Din februarie 2026 (Ordinul MF 183/2026), mai multe
+   angajamente de aceeași natură pot avea un cod unic pe toată durata lor.
+3. **Disponibilul pe articol.** Bugetul aprobat pe articole, cu avertisment înainte de a angaja peste disponibil (au
+   Sobis și Integrisoft). Intră la CAB.
+4. **Viza CFP cu trei stări:** vizat, refuzat și „nevizat” (ce așteaptă încă viza), plus registrul pe fiecare persoană
+   cu CFP (Integrisoft).
+5. **OPME = formularul F1129 din Forexebug**, nu un fișier pentru bancă. AMT generează XML pentru PDF-urile
+   inteligente Forexebug. Formatul îl luăm doar din documentația oficială (anexa 9 la OMFP 517/2016) și îl verificăm cu
+   un fișier real.
+6. **Calendarul Forexebug** (secțiunea Forexebug). Regulile sunt publice:
+   - F1118 (plăți restante) până pe 5/6 ale lunii următoare;
+   - F1115 și F1102 până pe 20 (pe 30 la închiderea anului);
+   - F1144 trimestrial, după ce sunt validate F1115, F1102, F1122 și F1123.
+   Facem un calendar cu ce s-a depus și ce mai e de depus, fără să depunem noi nimic.
+7. **Stările angajamentului în CAB** (pentru secțiunea CAB): inițial → în definitivare → în derulare; apoi recepții
+   și plăți. Avertisment pentru „plăți eronate mai vechi de 30 de zile”, care blochează angajamentele noi.
+8. **Salariile** (pentru EduSAL): toți leagă salariile de ALOP și de OP-uri. La noi, din statul EduSAL importat facem
+   automat dosarul ALOP pentru salarii și lista plăților.
 
 ## PCO: plata cu ora (v127)
 
