@@ -294,7 +294,7 @@ export default [
     titlu: 'Cum predau o lecție animată la tablă?',
     roluri: ['profesor', 'director'],
     pagini: ['/clasa/:id'],
-    cuvinte: 'lectii animate modul predare mascota materiei lectie tabla film',
+    cuvinte: 'lectii animate modul predare mascota materiei lectie tabla film litere de mana tipar',
     pasi: [
       'În meniul din stânga, la „Clasa mea”, apăsați **„🎬 Lecții animate”**. Se deschide o filă nouă.',
       'Alegeți lecția. Implicit vedeți lecțiile clasei dumneavoastră; pentru celelalte apăsați **„Toate lecțiile”**.',
@@ -307,6 +307,7 @@ export default [
       'La unele lecții puteți alege și varianta lecției, iar unele au **„📄 Fișa lecției”**.',
       'Cu **„← Alte lecții”** vă întoarceți la listă.',
       'O lecție animată se poate pune și în planul zilei, din „📋 Ce facem azi”.',
+      'La lecțiile despre litere (CP și clasa I), pe tablă apare fiecare literă **de tipar** (ca în carte) și, alături sau dedesubt, **de mână** (cum o scriu copiii în caiet), mare și mică. Pe cartonașul „Ține minte”, ultimul rând (✍️) arată literele lecției scrise de mână.',
     ],
   },
   {

@@ -13,6 +13,8 @@
   /* scrisul cu creta: Kalam (are ș, ț, ă, î, â); se încarcă local, nu depinde de fonturile televizorului */
   @font-face { font-family: 'Creta'; font-style: normal; font-weight: 700; font-display: swap; src: url(/css/fonturi/kalam-latin-700-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
   @font-face { font-family: 'Creta'; font-style: normal; font-weight: 700; font-display: swap; src: url(/css/fonturi/kalam-latin-ext-700-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+  /* literele de mână (scrisul de școală, ca în abecedar): Playwrite România, cu ș și ț cu virgulă; vezi lectii-animate/scris-de-mana.mjs */
+  @font-face { font-family: 'Scris de mana'; font-style: normal; font-weight: 400; font-display: swap; src: url(/css/fonturi/playwrite-ro-400.woff2) format('woff2'); }
   html, body { margin: 0; height: 100%; background: #1d2433; font-family: "Nunito", "Segoe UI", Arial, sans-serif; overflow: hidden; }
   button { font: inherit; cursor: pointer; }
   #cadru { position: fixed; inset: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); overflow: hidden; }
@@ -211,6 +213,16 @@
   .ob img { object-fit: contain; filter: drop-shadow(0 3px 3px rgba(0,0,0,.3)); }
   .ob .w { font-family: 'Creta', "Segoe Print", "Comic Sans MS", sans-serif; font-weight: 700; white-space: nowrap; text-shadow: 0 0 2px rgba(255,255,255,.5); }
   .ob .w.box { font-family: inherit; font-weight: 900; background: #fffbea; color: #1f2937; padding: 6px 16px; border-radius: 14px; box-shadow: 0 4px 0 rgba(0,0,0,.25); text-shadow: none; }
+  /* scrisul de mână: mai subțire decât creta, așa că îl îngroșăm puțin; rândul e mai înalt (buclele urcă și coboară) */
+  .ob .w.de-mana, .ob .w .de-mana, .regula .de-mana { font-family: 'Scris de mana', 'Segoe Script', cursive; font-weight: 400; font-style: normal; letter-spacing: 0; -webkit-text-stroke: .025em currentColor; }
+  .ob .w.de-mana { line-height: 2.1; padding: 0 .12em; position: relative; top: -.11em; } /* cât rândul literei de tipar (Kalam), cu literele la aceeași înălțime */
+  .ob .w.de-mana.box { line-height: 1.6; top: 0; padding: 0 .4em; } /* cuvintele de mână pe cartonaș */
+  .ob .w.si-mana { display: flex; flex-direction: column; align-items: center; line-height: 1.15; }
+  .ob .w.si-mana .de-mana { font-size: .72em; line-height: 1.5; }
+  .ob .w.box.si-mana .de-mana { color: #1e3a8a; }
+  .regula .rand-mana { display: flex; gap: 14px; align-items: center; margin: 0; }
+  .regula .rand-mana .de-mana { font-size: 1.15em; line-height: 1.45; color: #1e3a8a; white-space: pre-wrap; word-spacing: .1em; }
+  .regula .rand-mana i { background: none; }
   .ob small { font: 700 22px 'Creta', "Segoe Print", "Comic Sans MS", sans-serif; color: #fff; opacity: .92; white-space: nowrap; }
   .ob.ingust small { white-space: normal; width: 138px; line-height: 1.05; font-size: 20px; } /* etichete lungi, pe obiecte apropiate */
   .ob.pulseaza > * { animation: tresare .8s infinite; }
@@ -289,6 +301,7 @@
   .btn-mare:disabled { background: #94a3b8; box-shadow: 0 8px 0 #64748b; cursor: default; }
   /* accesibilitatea pusă de părinte: scrisul pentru dislexie înlocuiește și creta; contrast mare */
   html.scris-dislexie :is(.creta, .cadru-10 b, .ob .w, .ob small) { font-family: 'Lexend', 'Segoe UI', sans-serif !important; letter-spacing: .02em; }
+  html.scris-dislexie :is(.ob .w.de-mana, .ob .w .de-mana, .regula .de-mana) { font-family: 'Scris de mana', cursive !important; letter-spacing: 0; } /* literele de mână rămân de mână: pe ele le învață */
   html.scris-dislexie .creta { font-size: 38px; }
   html.contrast-mare .tabla { background: #173d2a; }
   html.contrast-mare .creta, html.contrast-mare .ob .w, html.contrast-mare .ob small { text-shadow: none; }

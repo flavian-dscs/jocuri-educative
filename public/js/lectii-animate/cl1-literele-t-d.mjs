@@ -1,15 +1,16 @@
 // Comunicare în limba română, clasa I (abecedarul): Literele Ț ț (cu virgulă dedesubt) și D d – sunetul, locul lui
 // în cuvânt, silabe, cuvinte și propoziții doar cu literele învățate până acum. Profesor: Bipo.
 import { FINAL, randCuv, coloanaCuv } from './comun.mjs';
+import { tiparSiMana, tiparPesteMana } from './scris-de-mana.mjs';
 
 export const LECTIE = { id: 'cl1-literele-t-d', titlu: 'Literele Ț ț și D d', icon: '🐢', clasa: 1, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/', programa: ['1-romana-literele-t-virgula-d'] };
 export const CAPITOLE = ['Pornim', 'Litera Ț', 'Litera D', 'Citim', 'Regula'];
 
-// litera nouă, mare pe tablă
-const mare = (w) => [{ k: 'L', w, x: 312, y: 150, m: 150, c: '#fef9c3' }];
+// litera nouă, mare pe tablă: de tipar (ca în carte) și de mână (cum o scriem în caiet)
+const mare = (w) => tiparSiMana('L', w, 312, 150, 130);
 // litera sus, trei desene și, sub fiecare, unde se aude sunetul în cuvânt
 const unde = (lit, lista) => [
-  { k: 'L', w: lit, x: 312, y: 48, m: 56, c: '#fef9c3' },
+  ...tiparSiMana('L', lit, 312, 48, 56, { etichete: false, dx: 80 }),
   ...lista.flatMap(([k, e, l, loc], i) => {
     const x = [140, 312, 484][i];
     return [{ k, e, l, x, y: 165, m: 76 }, { k: `${k}u`, w: loc, box: true, m: 20, bg: '#fde68a', x, y: 305 }];
@@ -25,7 +26,7 @@ const propozitii = (e, l) => [{ k: 'pe', e, x: 312, y: 80, m: 90 }, ...coloanaCu
 export const PASI = [
   { cap: 0, c: 'B', poza: 'saluta', t: 'Bună, {nume}! Eu sunt Bipo. Azi învățăm litera Ț, sora lui T, și litera D.' },
   { c: 'C', poza: 'gandeste', t: 'Sora lui T? Are și ea o codiță, ca Ș?' },
-  { cap: 1, c: 'B', poza: 'arata', t: 'Exact! Ț este T cu o codiță dedesubt, ca o virgulă. Ț mare și ț mic. Litera Ț se citește cu sunetul ț.', s: { obiecte: [{ k: 'L0', w: 'T t', x: 180, y: 150, m: 110, c: '#e5e7eb' }, { k: 'L', w: 'Ț ț', x: 444, y: 150, m: 130, c: '#fef9c3', lumina: true }] } },
+  { cap: 1, c: 'B', poza: 'arata', t: 'Exact! Ț este T cu o codiță dedesubt, ca o virgulă. Ț mare și ț mic. Litera Ț se citește cu sunetul ț.', s: { obiecte: [...tiparPesteMana('L0', 'T t', 180, 90, 100, { dy: 150, c: '#e5e7eb' }), ...tiparPesteMana('L', 'Ț ț', 444, 90, 110, { dy: 150, tipar: { lumina: true } })] } },
   { c: 'B', poza: 'arata', t: 'Ascultă sunetul ț. În țestoasă e la început. În cuțit e în mijloc. În colț e la sfârșit.', s: { obiecte: unde('Ț ț', [['p1', '🐢', 'țestoasă', 'la început'], ['p2', '🔪', 'cuțit', 'în mijloc'], ['p3', '📐', 'colț', 'la sfârșit']]) } },
   { c: 'B', q: { text: '🦟 Cu ce literă începe cuvântul „țânțar”?', rostit: 'Cu ce literă începe cuvântul țânțar?', var: ['Ț', 'T', 'Ș'], corect: 'Ț', bine: 'Bravo! Țânțar începe cu Ț. Ai auzit? Sunetul ț apare de două ori!', rau: 'Se aude ț, nu t. Țânțar începe cu Ț, cu codiță.' }, s: { obiecte: poza('🦟', 'țânțar') } },
   { cap: 2, c: 'B', poza: 'arata', t: 'Acum litera D: d mare și d mic. D mic are burtica în stânga și bastonul în sus. Litera D se citește cu sunetul d.', s: { obiecte: mare('D d') } },
@@ -38,7 +39,7 @@ export const PASI = [
   { c: 'C', poza: 'bucuros', t: 'Hai să citim și o propoziție!' },
   { c: 'B', poza: 'bucuros', t: 'Citește cu mine: Dana are o rață mică. Rața stă pe lac.', s: { obiecte: propozitii('🦆', ['Dana are o rață mică.', 'Rața stă pe lac.']) } },
   { c: 'B', q: { text: 'Unde stă rața?', var: ['pe lac', 'pe pod', 'în dulap'], corect: 'pe lac', bine: 'Bravo! Rața stă pe lac.', rau: 'Citește din nou: Rața stă pe lac.' } },
-  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: Ț este T cu o codiță ca o virgulă. D mic are burtica în stânga. Acum poți citi rață, ață și dulap.', s: { obiecte: [], card: { titlu: '⭐ Literele Ț ț și D d', randuri: ['Ț ț are codiță: țestoasă, cuțit, colț.', 'D d: delfin, cadou, pod.', 'Dana are o rață mică.'] } } },
+  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: Ț este T cu o codiță ca o virgulă. D mic are burtica în stânga. Acum poți citi rață, ață și dulap.', s: { obiecte: [], card: { mana: 'Ț ț   D d', titlu: '⭐ Literele Ț ț și D d', randuri: ['Ț ț are codiță: țestoasă, cuțit, colț.', 'D d: delfin, cadou, pod.', 'Dana are o rață mică.'] } } },
   FINAL,
 ];
 

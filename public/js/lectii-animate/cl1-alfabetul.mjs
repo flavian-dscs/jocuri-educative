@@ -6,11 +6,11 @@ export const LECTIE = { id: 'cl1-alfabetul', titlu: 'Alfabetul limbii române', 
 export const CAPITOLE = ['Pornim', 'Cele 31 de litere', 'Literele cu semne', 'Ordinea alfabetică', 'Regula'];
 
 const LITERE = ['A', 'Ă', 'Â', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'Î', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'Ș', 'T', 'Ț', 'U', 'V', 'W', 'X', 'Y', 'Z'];
-// alfabetul pe trei rânduri: 11 + 10 + 10 litere
+// alfabetul pe trei rânduri: 11 + 10 + 10 litere; pe fiecare cartonaș, litera de tipar și, dedesubt, cea de mână
 const ALFABET = [
-  ...randCuv(LITERE.slice(0, 11).map((l) => [`l${l}`, l]), 90, { m: 26 }),
-  ...randCuv(LITERE.slice(11, 21).map((l) => [`l${l}`, l]), 170, { m: 26 }),
-  ...randCuv(LITERE.slice(21).map((l) => [`l${l}`, l]), 250, { m: 26 }),
+  ...randCuv(LITERE.slice(0, 11).map((l) => [`l${l}`, l]), 80, { m: 26, mana: 'si' }),
+  ...randCuv(LITERE.slice(11, 21).map((l) => [`l${l}`, l]), 165, { m: 26, mana: 'si' }),
+  ...randCuv(LITERE.slice(21).map((l) => [`l${l}`, l]), 250, { m: 26, mana: 'si' }),
 ];
 const CU_SEMNE = ['lĂ', 'lÂ', 'lÎ', 'lȘ', 'lȚ'];
 const RARE = ['lK', 'lQ', 'lW', 'lY'];

@@ -205,6 +205,15 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v129 (încă nepublicată)
+- **✍️ Literele de mână în lecțiile despre litere.** Cerut de Flavian („le pui litere de tipar; ei trebuie să învețe
+  întâi literele de mână: d mic de mână, D mare de mână, toate literele”). Fontul **Playwrite România** (OFL, după
+  scrisul de școală din România, cu ș și ț cu virgulă; `public/css/fonturi/playwrite-ro-400.woff2`, 59 KB). Pe tablă,
+  `mana: true` scrie textul de mână, `mana: 'si'` pune pe cartonaș tiparul și dedesubt aceeași literă de mână, iar
+  `card.mana` adaugă pe „Ține minte” un rând de mână care nu se citește cu voce (`public/js/lectii-animate/scris-de-mana.mjs`).
+  Lecțiile: CP (vocalele, consoanele 1 și 2, „Desenăm literele de tipar”), clasa I (toate cele 14 lecții „Literele …”,
+  „Alfabetul”, „Copiem, transcriem”): literele noi apar de tipar și de mână, una lângă alta; la „De mână, m mic se scrie…”
+  litera de pe tablă e acum cea de mână; la transcriere, textul „de mână” e scris de mână. Replicile (și deci vocile) au
+  rămas identice. Articol: `clasa-lectii-animate`. Testul: `test/scris-de-mana.test.js`.
 - **📁 PRIMII: documentele de bază ale proiectului, fiecare la locul lui.** Cerut de Flavian („nu văd deloc anexele,
   contractul, bugetul, graficul de activități”). În „📁 Documentele proiectului” (fila din 🎯 PRIMII și pagina
   `/scoala/:id/documente` a personalului), sus: Contractul de finanțare, Anexele contractului (mai multe fișiere),

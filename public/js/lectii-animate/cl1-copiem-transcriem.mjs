@@ -5,11 +5,12 @@ import { FINAL, rand } from './comun.mjs';
 export const LECTIE = { id: 'cl1-copiem-transcriem', titlu: 'Copiem, transcriem, scriem după dictare', icon: '✍️', clasa: 1, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/', programa: ['1-romana-copiem-transcriem-dictare'] };
 export const CAPITOLE = ['Pornim', 'Copiem', 'Transcriem', 'Dictarea', 'Regula'];
 
-// de unde scriem → unde scriem: două cartonașe cu o săgeată între ele
+// de unde scriem → unde scriem: două cartonașe cu o săgeată între ele; ce e „de mână” se vede scris de mână
+const scris = (w, l) => (l.startsWith('de mână') ? { w: w.replace(/^✍️\s*/u, ''), mana: true } : { w });
 const drum = (k, [w1, l1], [w2, l2], bg2 = '#bbf7d0') => [
-  { k: `${k}1`, w: w1, l: l1, box: true, m: 28, x: 150, y: 200 },
+  { k: `${k}1`, ...scris(w1, l1), l: l1, box: true, m: 28, x: 150, y: 200 },
   { k: `${k}s`, e: '➡️', x: 312, y: 200, m: 50 },
-  { k: `${k}2`, w: w2, l: l2, box: true, bg: bg2, m: 28, x: 474, y: 200 },
+  { k: `${k}2`, ...scris(w2, l2), l: l2, box: true, bg: bg2, m: 28, x: 474, y: 200 },
 ];
 
 export const PASI = [

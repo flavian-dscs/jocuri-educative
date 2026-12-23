@@ -22,6 +22,17 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   până la refacere. De refăcut vocile: 1.740 de replici în 236 de lecții (~133.000 de caractere) și 375 de propoziții
   ale lui Kooli (~6.900). Azi (~22.000 de credite până la limită): lecțiile de litere CP și clasa I și propozițiile
   lui Kooli; restul după 18 ian. (`node scripts/voci-lectie.mjs genereaza --lectie <id> --din <dosar>` arată ce lipsește).
+- [x] **Literele de mână în lecțiile despre litere** (Flavian: „le pui litere de tipar; ei trebuie să învețe întâi
+  literele de mână, d mic de mână, D mare de mână, toate literele”). Făcut (v129), fără să schimbăm nicio replică (vocile
+  rămân): fontul Playwrite România (scrisul de școală din România, OFL), pe tablă tiparul și alături scrisul de mână, mare
+  și mic, la toate cele 31 de litere, în 20 de lecții (CP: vocalele, consoanele 1 și 2, „Desenăm literele”; clasa I: cele
+  14 lecții „Literele …”, alfabetul, copierea și transcrierea). Decizii: unde lecția e despre recunoașterea literelor din
+  carte, rămân amândouă (tipar + de mână); unde e despre scris, litera de pe tablă e cea de mână.
+  - [ ] **Explicațiile vorbite descriu încă forma de tipar** în câteva lecții („L mic e doar un bețișor drept”, „V are un
+    vârf ascuțit”, „X ca două bețe încrucișate”, „F mare seamănă cu E”, „G mare e un C cu liniuță”, „H e o scăriță”;
+    CP „Desenăm literele de tipar” desenează din linii doar tiparul). Pe tablă scrie „de tipar” lângă ele, dar o replică
+    nouă pentru forma de mână cere voce nouă: de scris și de înregistrat după 18 ian. (credite), apoi și un „Desenăm
+    literele de mână” cu urmărirea literei (fontul are formele, se poate anima conturul).
 - [ ] **🏛️ Muzeul: cel puțin 200 de exponate în fiecare sală** (acum 8 săli, 124 de exponate în total). Doar lucruri
   reale, verificabile (la dinozauri doar specii care au existat; unde nu sunt destule reale, nu inventăm). Textele pentru
   copii, ca cele de acum; vocea lui Kooli pentru exponatele noi după 18 ian. (credite).

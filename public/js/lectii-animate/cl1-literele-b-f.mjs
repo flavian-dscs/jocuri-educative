@@ -1,15 +1,16 @@
 // Comunicare în limba română, clasa I (abecedarul): Literele B b și F f – sunetul, locul lui în cuvânt,
 // b și d (burtica în dreapta sau în stânga), silabe, cuvinte și propoziții doar cu literele învățate. Profesor: Bipo.
 import { FINAL, randCuv, coloanaCuv } from './comun.mjs';
+import { tiparSiMana, tiparPesteMana } from './scris-de-mana.mjs';
 
 export const LECTIE = { id: 'cl1-literele-b-f', titlu: 'Literele B b și F f', icon: '🎈', clasa: 1, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/', programa: ['1-romana-literele-b-f'] };
 export const CAPITOLE = ['Pornim', 'Litera B', 'Litera F', 'Citim', 'Regula'];
 
-// litera nouă, mare pe tablă
-const mare = (w) => [{ k: 'L', w, x: 312, y: 150, m: 150, c: '#fef9c3' }];
+// litera nouă, mare pe tablă: de tipar (ca în carte) și de mână (cum o scriem în caiet)
+const mare = (w) => tiparSiMana('L', w, 312, 150, 130);
 // litera sus, trei desene și, sub fiecare, unde se aude sunetul în cuvânt
 const unde = (lit, lista) => [
-  { k: 'L', w: lit, x: 312, y: 48, m: 56, c: '#fef9c3' },
+  ...tiparSiMana('L', lit, 312, 48, 56, { etichete: false, dx: 80 }),
   ...lista.flatMap(([k, e, l, loc], i) => {
     const x = [140, 312, 484][i];
     return [{ k, e, l, x, y: 165, m: 76 }, { k: `${k}u`, w: loc, box: true, m: 20, bg: '#fde68a', x, y: 305 }];
@@ -26,7 +27,7 @@ export const PASI = [
   { cap: 0, c: 'B', poza: 'saluta', t: 'Bună, {nume}! Eu sunt Bipo. Azi cunoaștem literele B și F. Cu ele citim despre baloane, fluturi și fulare.' },
   { c: 'C', poza: 'bucuros', t: 'Balon cu B și fluture cu F!' },
   { cap: 1, c: 'B', poza: 'arata', t: 'Așa este! Iată litera B: b mare și b mic. B mic are bastonul în sus și burtica în dreapta. Litera B se citește cu sunetul b.', s: { obiecte: mare('B b') } },
-  { c: 'B', poza: 'gandeste', t: 'Atenție să nu îl încurci pe b cu d! La b, burtica e în dreapta. La d, burtica e în stânga.', s: { obiecte: [{ k: 'L', w: 'b', x: 200, y: 150, m: 150, c: '#fef9c3' }, { k: 'L2', w: 'd', x: 424, y: 150, m: 150, c: '#e5e7eb' }, { k: 'n1', w: 'burtica în dreapta', box: true, m: 20, bg: '#fde68a', x: 200, y: 305 }, { k: 'n2', w: 'burtica în stânga', box: true, m: 20, x: 424, y: 305 }] } },
+  { c: 'B', poza: 'gandeste', t: 'Atenție să nu îl încurci pe b cu d! La b, burtica e în dreapta. La d, burtica e în stânga.', s: { obiecte: [...tiparSiMana('L', 'b', 195, 140, 120, { dx: 58 }), ...tiparSiMana('L2', 'd', 429, 140, 120, { dx: 58, c: '#e5e7eb' }), { k: 'n1', w: 'burtica în dreapta', box: true, m: 20, bg: '#fde68a', x: 195, y: 320 }, { k: 'n2', w: 'burtica în stânga', box: true, m: 20, x: 429, y: 320 }] } },
   { c: 'B', poza: 'arata', t: 'Ascultă sunetul b. În balon e la început. În zebră e în mijloc. În porumb e la sfârșit.', s: { obiecte: unde('B b', [['p1', '🎈', 'balon', 'la început'], ['p2', '🦓', 'zebră', 'în mijloc'], ['p3', '🌽', 'porumb', 'la sfârșit']]) } },
   { c: 'B', q: { text: '🍌 Cu ce literă începe cuvântul „banană”?', rostit: 'Cu ce literă începe cuvântul banană?', var: ['B', 'D', 'P'], corect: 'B', bine: 'Bravo! Banană începe cu B.', rau: 'Spune rar: ba-na-nă. Primul sunet este b, scris cu litera B.' }, s: { obiecte: poza('🍌', 'banană') } },
   { cap: 2, c: 'B', poza: 'arata', t: 'Acum litera F: f mare și f mic. F mare seamănă cu E, dar fără linia de jos. Sunetul f suflă ușor, ca vântul.', s: { obiecte: mare('F f') } },
@@ -39,7 +40,7 @@ export const PASI = [
   { c: 'C', poza: 'gandeste', t: 'Ce propoziție citim azi?' },
   { c: 'B', poza: 'bucuros', t: 'Citește cu mine: Filip are un balon roșu. Bobi e un câine bun.', s: { obiecte: propozitii('🎈', ['Filip are un balon roșu.', 'Bobi e un câine bun.']) } },
   { c: 'B', q: { text: 'Ce culoare are balonul lui Filip?', var: ['roșu', 'albastru', 'verde'], corect: 'roșu', bine: 'Bravo! Filip are un balon roșu.', rau: 'Citește din nou: Filip are un balon roșu.' } },
-  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: b mic are burtica în dreapta, d mic în stânga. F mare seamănă cu E fără linia de jos.', s: { obiecte: [], card: { titlu: '⭐ Literele B b și F f', randuri: ['B b: balon, zebră, porumb.', 'F f: fluture, girafă, pantof.', 'Filip are un balon roșu.'] } } },
+  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: b mic are burtica în dreapta, d mic în stânga. F mare seamănă cu E fără linia de jos.', s: { obiecte: [], card: { mana: 'B b   F f', titlu: '⭐ Literele B b și F f', randuri: ['B b: balon, zebră, porumb.', 'F f: fluture, girafă, pantof.', 'Filip are un balon roșu.'] } } },
   FINAL,
 ];
 

@@ -2,15 +2,16 @@
 // silabe (ga, go, gu, gă, gâ; ha … hu), cuvinte și propoziții doar cu literele învățate. Grupurile ge, gi, ghe, ghi
 // au lecții separate; aici doar le pomenim. Profesor: Bipo.
 import { FINAL, randCuv, coloanaCuv } from './comun.mjs';
+import { tiparSiMana, tiparPesteMana } from './scris-de-mana.mjs';
 
 export const LECTIE = { id: 'cl1-literele-g-h', titlu: 'Literele G g și H h', icon: '🗺️', clasa: 1, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/', programa: ['1-romana-literele-g-h'] };
 export const CAPITOLE = ['Pornim', 'Litera G', 'Litera H', 'Citim', 'Regula'];
 
-// litera nouă, mare pe tablă
-const mare = (w) => [{ k: 'L', w, x: 312, y: 150, m: 150, c: '#fef9c3' }];
+// litera nouă, mare pe tablă: de tipar (ca în carte) și de mână (cum o scriem în caiet)
+const mare = (w) => tiparSiMana('L', w, 312, 150, 130);
 // litera sus, trei desene și, sub fiecare, unde se aude sunetul în cuvânt
 const unde = (lit, lista) => [
-  { k: 'L', w: lit, x: 312, y: 48, m: 56, c: '#fef9c3' },
+  ...tiparSiMana('L', lit, 312, 48, 56, { etichete: false, dx: 80 }),
   ...lista.flatMap(([k, e, l, loc], i) => {
     const x = [140, 312, 484][i];
     return [{ k, e, l, x, y: 165, m: 76 }, { k: `${k}u`, w: loc, box: true, m: 20, bg: '#fde68a', x, y: 305 }];
@@ -40,7 +41,7 @@ export const PASI = [
   { c: 'B', poza: 'bucuros', t: 'Acum o propoziție. Citește cu mine: Gabi are o hartă. Gabi și Horia merg la gară.', s: { obiecte: propozitii('🚉', ['Gabi are o hartă.', 'Gabi și Horia merg la gară.']) } },
   { c: 'B', q: { text: 'Unde merg Gabi și Horia?', var: ['la gară', 'la mare', 'la munte'], corect: 'la gară', bine: 'Bravo! Gabi și Horia merg la gară.', rau: 'Citește din nou: Gabi și Horia merg la gară.' } },
   { c: 'C', poza: 'bucuros', t: 'Ha-ha! Acum pot citi și gară, și hartă!' },
-  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: G mare e un C cu liniuță, iar H e ca o scăriță. Grupurile ge, gi, ghe și ghi le învățăm curând.', s: { obiecte: [], card: { titlu: '⭐ Literele G g și H h', randuri: ['G g: gură, dragon, fulg.', 'H h: hartă, pahar, oh.', 'Gabi și Horia merg la gară.'] } } },
+  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: G mare e un C cu liniuță, iar H e ca o scăriță. Grupurile ge, gi, ghe și ghi le învățăm curând.', s: { obiecte: [], card: { mana: 'G g   H h', titlu: '⭐ Literele G g și H h', randuri: ['G g: gură, dragon, fulg.', 'H h: hartă, pahar, oh.', 'Gabi și Horia merg la gară.'] } } },
   FINAL,
 ];
 
