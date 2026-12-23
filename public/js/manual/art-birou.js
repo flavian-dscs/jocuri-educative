@@ -244,11 +244,11 @@ export default [
       'Prima dată adăugați formularele pe care le depune școala: **„+ Formular”** (codul, cât de des, ziua termenului) sau **„📋 Adaugă lista obișnuită”**.',
       'După ce depuneți în Forexebug, apăsați **„✏️”** la perioada respectivă și treceți starea: depus, validat sau respins, cu numărul și data.',
       'Dacă un formular e respins, treceți motivul. Rămâne la „De urmărit” până îl treceți ca depus din nou.',
-      'Lunile trecute deja validate se ascund din calendar; le vedeți cu **„Tot anul”**.',
     ],
     note: [
       'Termenul e ziua aleasă din luna de după perioadă. Dacă pică într-o zi nelucrătoare (weekend sau sărbătoare legală), aplicația îl mută pe următoarea zi lucrătoare.',
       'Lista obișnuită e marcată **„de verificat”**: denumirile și termenele se confirmă cu contabilul. Când corectați un formular cu „✏️”, marcajul dispare.',
+      'Lunile trecute deja validate se ascund din calendar; le vedeți cu butonul „Tot anul” de sub tabel.',
       'Platforma nu întocmește și nu depune raportările: ele se fac tot în Forexebug. Aici țineți doar evidența.',
       'Stările le trece contabilitatea. Directorul și secretariatul văd calendarul.',
     ],
@@ -297,7 +297,7 @@ export default [
     cuvinte: 'stat de plata edusal verificare brut net nepotriviri alop salarii dosar',
     pasi: [
       'Meniu → **💶 Salarii (EduSAL)**, luna dorită → **„📋 Încarcă statul din EduSAL”**.',
-      'Lipiți din Excel o linie pe persoană: **Nume; Brut; Net; Ore PCO; Zile CO; Zile CM**.',
+      'Lipiți din Excel o linie pe persoană, cu coloanele în ordinea: nume, brut, net, ore PCO, zile CO, zile CM.',
       'Aplicația compară fiecare rând cu variabilele lunii și cu luna trecută: ⛔ nepotriviri (ore, zile CO/CM, net peste brut), ⚠️ de văzut (nume negăsit, brut schimbat mult fără motiv, persoane lipsă).',
       'Când statul e în regulă, apăsați **„🧾 Fă dosarul ALOP pentru salarii”**, cu sursa și suma. Dosarul merge apoi pe drumul obișnuit din ALOP.',
     ],
