@@ -421,7 +421,24 @@ Ce mai presupune:
   Ture de 5 sarcini pe măsura clasei, copilul poartă uniforma meseriei, Kooli citește pentru cei mici; stele, bănuți
   (plafon pe zi), iar la prima tură perfectă uniforma ajunge în garderobă + insigna meseriei.
   - [x] 10 niveluri pe fiecare meserie (Ucenic → Legendă): mai multe sarcini (5 → 10), numere mai mari în limita programei clasei, cronometru de la nivelul 4 (+15 s când citește Kooli); nivelul următor se deschide cu cel puțin 2 stele; bănuți la fiecare nivel nou, insigne la nivelurile 5 și 10. Stelele vechi au trecut la nivelul 1.
-  - [ ] Eventual: dentist, bibliotecar, pădurar, marinar, actor.
+  - [x] Meseriile noi (v128): 🦷 dentist (dinții, periajul, gustări bune și dulciuri, dinții de lapte), 📚 bibliotecar
+    (ordinea alfabetului, rafturi, pagini, scriitorii din manual), 🌲 pădurar (animalele și copacii pădurii, anotimpurile,
+    puieții, cum ocrotim pădurea), ⚓ marinar (ancora, farul, nodurile, punctele cardinale, Marea Neagră și Dunărea),
+    🎭 actor (scena, emoțiile, replicile, biletele și rândurile din sală). Fiecare cu uniforma ei în garderobă (boneta de
+    dentist, bereta de bibliotecar, pălăria de pădurar, boneta de marinar, pălăria cu pană de actor) și insigna ei.
+    În Orașul Isteț, bibliotecarul și marinarul își păstrează întrebările orașului și dau acum și uniforma; dentistul,
+    pădurarul și actorul nu au (încă) clădire în oraș (hărțile sunt pline).
+  - [x] 50 de niveluri pe fiecare meserie (cerut de Flavian, v128), în 5 trepte de câte 10: 🧰 meseria de bază (nivelurile
+    1–10, rămase exact ca înainte), 🥉 bronz „Socoteli în doi pași”, 🥈 argint „Ochi de expert” (compari, ordonezi, ce
+    știe un meseriaș priceput), 🥇 aur „Grupe și împărțeli”, 💎 diamant „Detectivul meseriei” (verifici socoteala unui
+    coleg, ceasul turei). Jumătate din tură e din abilitatea nouă, restul din cele de dinainte; nivelurile 10, 20, 30, 40,
+    50 sunt „🏆 Tura mare”, din toate. Sarcini: 5 → 10 (nivelul 10) → 10, 11, apoi 12. Cronometrul: de la nivelul 4,
+    pornește mai lejer la fiecare treaptă (35, 32, 30, 28 s) și scade cu o secundă pe nivel, niciodată sub 20 s (+15 s
+    când citește Kooli; fără cronometru la CP și clasa I, implicit). Numerele: CP până la 10, I până la 100, a II-a până
+    la 1000, a III-a până la 10 000, a IV-a până la 50 000. Titluri: cele 10 de la început, apoi „de bronz”, „de argint”,
+    „de aur”, „de diamant” (Ucenic de bronz … Legendă de diamant). 💰 5 bănuți la fiecare nivel nou, +25 la sfârșitul
+    fiecărei trepte; turele bune rămân cu plafonul pe zi. Insigne la nivelurile 5, 10, 20, 30, 40 și 50. Progresul de
+    până acum rămâne (cine terminase nivelul 10 are deschis nivelul 11). Alegerea nivelului: file pe trepte, câte 10.
 - [x] **Duel live** (făcut): invitația ajunge la prieten oriunde în aplicație, duelul începe doar după ce acceptă,
   apoi amândoi joacă deodată. Duelul pe rând rămâne.
 - [x] **Personajele cu păr** (făcut): băiatul și fata aveau părul doar pe frunte și păreau chele.
