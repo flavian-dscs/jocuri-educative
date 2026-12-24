@@ -12,7 +12,10 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     (o generare pe voce, 4 × 380 de credite).
   - [x] Flavian nu le-a plăcut; i-am trimis 20 de mostre scurte gratuite (10 bărbați, 10 femei) din biblioteca de voci.
   - [x] Mostre cu povestea pentru alegerea lui: Liliana Pop (femeie), Ciprian Pop, Geo, Daniel (bărbați); 4 × 380 de credite.
-  - [ ] Flavian alege vocea de femeie și cea de bărbat → devin povestitorii (P și B) și prima alegere la povești.
+  - [x] **Bărbat: Geo** (`flT7eoDJclYSobTEQL4e`), ales de Flavian pe 24.12.
+  - [x] Femeie: îi place Liliana Pop (`m8sibQncdwugUFYz7HhA`); a cerut 5 voci asemănătoare ca să compare: ElaR, Ioana,
+    Anca, Mădălina, Ama (5 × 380 de credite).
+  - [ ] Flavian alege vocea de femeie → Geo și ea devin povestitorii (B și P) și prima alegere la povești.
   - Limita noastră de credite ElevenLabs: ridicată de Flavian de la 5.950.000 la 6.000.000 (24.12).
 
 ## 🆕 Cerute de Flavian în seara de 23 decembrie (după publicarea v128)
