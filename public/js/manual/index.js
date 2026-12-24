@@ -17,6 +17,12 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 130,
+    puncte: [
+      '🏛️ Acasă, în **Muzeul meu**, fiecare sală se încarcă abia când copilul o deschide (nu toate odată), iar cât așteaptă vede ușa muzeului deschizându-se, ghidul sălii, exponatele care plutesc și o bară care arată cât mai e. A doua oară, sala se deschide imediat. Dacă se răzgândește, „← Muzeul” îl întoarce în hol.',
+    ],
+  },
+  {
     versiune: 129,
     puncte: [
       '📚 **Date de exemplu în Contabilitate**: dacă paginile de bani ale școlii sunt goale, echipa sKOOLplay poate pune, la cerere, date inventate (marcate „exemplu”) în plata cu ora, ALOP și CFP, bugetul și CAB, plăți (OPME), Forexebug, salarii, rapoarte și documentele biroului, ca să vedeți cum arată tot fluxul. Pe aceste pagini apare banda „📚 Aici sunt date de exemplu”; când nu mai trebuie, le ștergem și rămâne doar ce ați trecut dumneavoastră.',

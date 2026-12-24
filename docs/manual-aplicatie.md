@@ -205,6 +205,16 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v130 (încă nepublicată)
+- **🏛️ Muzeul: ecran de încărcare pentru fiecare sală** (Flavian: „pui un loader cu animație ceva frumos, ca utilizatorul
+  să nu se plictisească; încarci la fiecare sală de muzeu, nu le încerci pe toate odată”). Sălile au acum ~0,5 MB fiecare
+  (dinozaurii ~0,2 MB). `public/js/muzeu.js`: datele unei săli se descarcă doar la deschiderea ei (`citesteJson`, cu
+  progres din octeții primiți), apoi rămân în memorie; dacă durează peste 0,2 s, apare ecranul: ușa care se deschide cu
+  iconița sălii, ghidul sălii, 6 exponate care plutesc, mesaje care se schimbă („Se aprind luminile în vitrine…”) și bara
+  de progres. „← Muzeul” anulează intrarea; fără internet, sala se poate redeschide (încărcarea eșuată nu rămâne ținută
+  minte). Fără animații pentru cine a cerut „mișcare redusă”. Categoria „Nu e plantă” rămâne cu coral, burete, anemonă
+  (Flavian: „lasă așa”).
+
 ### v129 (publicată pe 24 decembrie 2026)
 - **🏛️ Muzeul meu: cel puțin 200 de exponate în fiecare sală** (Flavian: „200 de exponate reale în fiecare sală, nimic
   inventat”). Dinozauri 211 specii (`public/js/dinozauri/specii.json`), Animalele lumii 200, Lumea plantelor 204,

@@ -58,6 +58,8 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     - [ ] Vocile celor trei lecții (Bipo, după 18 ian.): `node scripts/voci-lectie.mjs genereaza --lectie <id>`.
 - [x] **🏛️ Muzeul: cel puțin 200 de exponate în fiecare sală** (gata în v129: 1.623 în total; dinozauri 211, celelalte
   200–204; exponatele fără desen apar cu emoji, lista desenelor e `public/img/muzeu/imagini.json`).
+  - [x] Ecran de încărcare animat la fiecare sală; fiecare sală se descarcă doar când e deschisă (v130).
+  - [x] „Nu e plantă” rămâne cu coral, burete, anemonă (Flavian: „lasă așa”).
   - [ ] Ilustrațiile exponatelor noi (~1.500): prompt în `docs/prompt-muzeu-sali.md`, după decizia lui Flavian.
   - [ ] Vocea lui Kooli pentru faptele noi, după 18 ian. (credite). (Înainte: 8 săli, 124 de exponate.) Doar lucruri
   reale, verificabile (la dinozauri doar specii care au existat; unde nu sunt destule reale, nu inventăm). Textele pentru

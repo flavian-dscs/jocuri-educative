@@ -145,10 +145,111 @@ const CSS = `
 .mz-ghici-grila { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:10px; margin-top:12px; }
 .mz-ghici { border:3px solid #e5e7eb; border-radius:18px; background:#fff; padding:10px 6px; font:inherit; font-weight:800; cursor:pointer; display:grid; justify-items:center; gap:4px; }
 .mz-ghici.bun { border-color:#16a34a; background:#dcfce7; } .mz-ghici.rau { border-color:#dc2626; background:#fee2e2; }
-@media (prefers-reduced-motion: reduce) { .mz *, .mz-bravo * { animation:none !important; } }
+/* încărcarea unei săli: ușa muzeului se deschide, ghidul așteaptă, exponatele plutesc */
+.mz-inc { display:flex; flex-direction:column; align-items:center; gap:14px; padding:18px 10px 26px; text-align:center; }
+.mz-inc .usa { position:relative; width:210px; height:230px; border-radius:105px 105px 14px 14px; overflow:hidden; background:radial-gradient(circle at 50% 40%,#fef9c3,#fde68a 45%,#f59e0b); box-shadow:0 0 0 10px #92400e, 0 0 0 16px #fbbf24, 0 14px 28px rgba(0,0,0,.25); }
+.mz-inc .usa .ic { position:absolute; left:50%; top:46%; transform:translate(-50%,-50%); font-size:5.2rem; animation:mzIcon 1.8s ease-in-out infinite; }
+.mz-inc .canat { position:absolute; top:0; bottom:0; width:50%; background:repeating-linear-gradient(90deg,#b45309 0 22px,#92400e 22px 26px); box-shadow:inset 0 0 0 4px rgba(0,0,0,.15); }
+.mz-inc .canat.st { left:0; transform-origin:left center; animation:mzUsaSt 1.6s .25s ease-in-out forwards; }
+.mz-inc .canat.dr { right:0; transform-origin:right center; animation:mzUsaDr 1.6s .25s ease-in-out forwards; }
+.mz-inc .canat::after { content:''; position:absolute; top:52%; width:12px; height:12px; border-radius:50%; background:#fde047; }
+.mz-inc .canat.st::after { right:10px; } .mz-inc .canat.dr::after { left:10px; }
+.mz-inc .pluteste { position:absolute; bottom:-30px; font-size:1.7rem; opacity:0; animation:mzPlut 3.2s ease-in infinite; }
+.mz-inc .ghid-inc { display:flex; align-items:center; gap:10px; background:#fff; border-radius:18px; padding:8px 14px 8px 8px; box-shadow:0 3px 10px rgba(0,0,0,.12); max-width:440px; }
+.mz-inc .ghid-inc img { width:62px; height:62px; object-fit:contain; animation:mzSalt 1.4s ease-in-out infinite; }
+.mz-inc .mesaj { font-weight:800; color:#065f46; min-height:2.6em; display:flex; align-items:center; text-align:left; transition:opacity .3s; }
+.mz-inc .progres { width:min(420px,88vw); height:16px; border-radius:999px; background:#e5e7eb; overflow:hidden; box-shadow:inset 0 2px 3px rgba(0,0,0,.12); }
+.mz-inc .progres span { display:block; height:100%; width:4%; border-radius:999px; transition:width .35s ease-out; background:linear-gradient(90deg,#22c55e,#facc15,#22c55e); background-size:200% 100%; animation:mzLuc 1.2s linear infinite; }
+.mz-inc .titlu { margin:0; font-size:1.3rem; }
+@keyframes mzUsaSt { to { transform:perspective(500px) rotateY(-80deg); } }
+@keyframes mzUsaDr { to { transform:perspective(500px) rotateY(80deg); } }
+@keyframes mzIcon { 0%,100% { transform:translate(-50%,-50%) scale(1); } 50% { transform:translate(-50%,-56%) scale(1.08); } }
+@keyframes mzPlut { 0% { transform:translateY(0) rotate(-10deg); opacity:0; } 15% { opacity:1; } 85% { opacity:1; } 100% { transform:translateY(-250px) rotate(12deg); opacity:0; } }
+@keyframes mzSalt { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-6px); } }
+@keyframes mzLuc { to { background-position:-200% 0; } }
+@media (prefers-reduced-motion: reduce) { .mz *, .mz-bravo *, .mz-inc * { animation:none !important; } .mz-inc .canat { display:none; } }
 `;
 let stil = false;
 const puneStil = () => stil || ((stil = true), document.head.append(Object.assign(document.createElement('style'), { textContent: CSS })));
+
+// ------------------------------------------------------------ încărcarea unei săli (cu ecran animat)
+// Fiecare sală își descarcă datele doar când copilul o deschide (câte ~0,5 MB), nu toate odată.
+let laProgres = null; // (fracțiune 0..1) => void, pus de ecranul de încărcare
+async function citesteJson(url) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error('Sala nu s-a putut deschide. Verifică internetul și încearcă din nou.');
+  if (!r.body?.getReader) return r.json();
+  // fără compresie știm mărimea; cu compresie, bara urcă lin după octeții primiți
+  const tot = r.headers.get('content-encoding') ? 0 : Number(r.headers.get('content-length')) || 0;
+  const rd = r.body.getReader();
+  const bucati = [];
+  let n = 0;
+  for (;;) {
+    const { done, value } = await rd.read();
+    if (done) break;
+    bucati.push(value);
+    n += value.length;
+    laProgres?.(tot ? n / tot : 1 - Math.exp(-n / 260_000));
+  }
+  const tot2 = new Uint8Array(n);
+  let o = 0;
+  for (const b of bucati) (tot2.set(b, o), (o += b.length));
+  return JSON.parse(new TextDecoder().decode(tot2));
+}
+
+const SCENA_SALA = {
+  dinozauri: ['🦕', '🦖', '🥚', '🦴', '🌋', '🪨'], animale: ['🦁', '🐘', '🦒', '🐬', '🦉', '🐞'], plante: ['🌳', '🌻', '🍄', '🌵', '🌿', '🍎'],
+  arheologie: ['🏺', '🪙', '⛏️', '🗿', '📜', '🦴'], spatiu: ['🪐', '🌙', '☄️', '🚀', '⭐', '🛰️'], roci: ['💎', '🪨', '🌋', '⛰️', '✨', '🔮'],
+  satul: ['🏡', '🧺', '🪕', '🐓', '🌾', '🫖'], inventii: ['💡', '⚙️', '🚂', '📞', '✈️', '🔭'],
+};
+const MESAJE_INCARCARE = ['Se deschid ușile sălii…', 'Se aprind luminile în vitrine…', '{ghid} așază exponatele la locul lor…', 'Se șterge praful de pe vitrine…', 'Se pun etichetele cu numele…', 'Încă puțin, aproape gata!'];
+
+/**
+ * Ecranul de încărcare al unei săli (s: { id, icon, nume, ghid }). Apare doar dacă încărcarea durează peste 0,2 s,
+ * ca să nu clipească degeaba. Întoarce rezultatul promisiunii, sau null dacă copilul a apăsat „← Muzeul”.
+ */
+async function cuIncarcare(c, u, s, promisiune) {
+  let anulat = false;
+  let bara = null;
+  let afisat = false;
+  const timere = [];
+  laProgres = (f) => { if (bara) bara.style.width = `${Math.max(4, Math.min(96, Math.round(f * 100)))}%`; };
+  timere.push(setTimeout(() => {
+    afisat = true;
+    const ghid = s.ghid || GHID_SALA[s.id] || Kooli.personajKooli(c);
+    const numeGhid = NUME_MASCOTA[ghid] || 'Kooli';
+    const mesaje = MESAJE_INCARCARE.map((m) => m.replace('{ghid}', numeGhid));
+    const mesaj = h('span', { class: 'mesaj' }, mesaje[0]);
+    bara = h('span', {});
+    const emo = SCENA_SALA[s.id] || ['🏛️', '✨', '🖼️', '🔍'];
+    const usa = h('div', { class: 'usa' }, h('span', { class: 'ic' }, s.icon || '🏛️'),
+      ...emo.map((e, i) => h('span', { class: 'pluteste', style: { left: `${8 + i * (84 / emo.length)}%`, animationDelay: `${0.9 + i * 0.5}s` } }, e)),
+      h('span', { class: 'canat st' }), h('span', { class: 'canat dr' }));
+    u.pagina(h('div', { class: 'mz' },
+      h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => ((anulat = true), muzeuEcran(c, u)) }, '← Muzeul'), h('span', {}), h('span', {})),
+      h('div', { class: 'mz-inc', role: 'status', 'aria-live': 'polite' },
+        h('h2', { class: 'titlu' }, `${s.icon || '🏛️'} ${s.nume || 'Muzeul meu'}`), usa,
+        h('div', { class: 'ghid-inc' }, imgMascota(ghid, 62), mesaj),
+        h('div', { class: 'progres', 'aria-hidden': 'true' }, bara))));
+    let k = 0;
+    timere.push(setInterval(() => {
+      k = Math.min(k + 1, mesaje.length - 1);
+      mesaj.style.opacity = '0';
+      timere.push(setTimeout(() => ((mesaj.textContent = mesaje[k]), (mesaj.style.opacity = '1')), 300));
+    }, 1700));
+  }, 200));
+  try {
+    const rez = await promisiune;
+    if (afisat && bara && !anulat) {
+      bara.style.width = '100%';
+      await new Promise((r) => setTimeout(r, 250)); // bara ajunge la capăt înainte să intre în sală
+    }
+    return anulat ? null : rez;
+  } finally {
+    laProgres = null;
+    for (const t of timere) (clearTimeout(t), clearInterval(t));
+  }
+}
 
 // ilustrațiile care există (scripts/muzeu-imagini.mjs): exponatele fără ilustrație apar cu emoji-ul lor
 let IMAGINI = null;
@@ -158,8 +259,9 @@ const areImagine = (im, sala, id) => im[sala]?.has(id);
 
 let DATE = null;
 async function specii() {
-  DATE ??= Promise.all([fetch('/js/dinozauri/specii.json').then((r) => r.json()), imagini()])
-    .then(([d, im]) => d.specii.map((sp) => ({ img: areImagine(im, 'dinozauri', sp.id) ? `/img/muzeu/dinozauri/${sp.id}.webp` : null, ...sp })));
+  DATE ??= Promise.all([citesteJson('/js/dinozauri/specii.json'), imagini()])
+    .then(([d, im]) => d.specii.map((sp) => ({ img: areImagine(im, 'dinozauri', sp.id) ? `/img/muzeu/dinozauri/${sp.id}.webp` : null, ...sp })))
+    .catch((e) => { DATE = null; throw e; }); // fără internet: data viitoare se încearcă din nou
   return DATE;
 }
 
@@ -315,7 +417,7 @@ export async function muzeuEcran(c, u) {
     h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => u.acasa(c) }, '← Acasă'), h('h1', {}, '🏛️ Muzeul meu'), h('span', {})),
     g,
     h('div', { class: 'mz-hol' },
-      ...st.sali.map((s) => h('button', { class: 'mz-sala', onclick: () => (s.id === 'dinozauri' ? salaDinozauri(c, u) : salaMuzeu(c, u, s.id)) },
+      ...st.sali.map((s) => h('button', { class: 'mz-sala', onclick: () => (s.id === 'dinozauri' ? salaDinozauri(c, u, s) : salaMuzeu(c, u, s.id, s)) },
         h('span', { class: 'ic' }, s.icon), h('b', {}, s.nume), h('small', {}, `${s.vazute} din ${s.total} în vitrina ta`),
         h('div', { class: 'bara' }, h('span', { style: { width: `${(100 * s.vazute) / s.total}%` } })),
         (s.ghid || GHID_SALA[s.id]) ? h('small', {}, imgMascota(s.ghid || GHID_SALA[s.id], 34, 'mic-ghid'), ` Ghid: ${NUME_MASCOTA[s.ghid || GHID_SALA[s.id]]}`) : null)),
@@ -328,9 +430,17 @@ export async function muzeuEcran(c, u) {
 
 const FILTRE = [['toti', 'Toți'], ['romania', '🇷🇴 Din România'], ['carnivor', '🍖 Carnivori'], ['ierbivor', '🌿 Ierbivori'], ['nu', '❓ Nu erau dinozauri']];
 let filtru = 'toti';
-async function salaDinozauri(c, u) {
+async function salaDinozauri(c, u, s = { id: 'dinozauri', icon: '🦖', nume: 'Dinozaurii' }) {
   puneStil();
-  const [toate, st] = await Promise.all([specii(), u.api(`/copii/${c.id}/muzeu`)]);
+  let toate;
+  let st;
+  try {
+    const rez = await cuIncarcare(c, u, s, Promise.all([specii(), u.api(`/copii/${c.id}/muzeu`)]));
+    if (!rez) return; // copilul s-a întors în hol
+    [toate, st] = rez;
+  } catch (e) {
+    return u.pagina(h('div', { class: 'mz' }, h('p', {}, e.message), h('button', { class: 'f-btn', onclick: () => muzeuEcran(c, u) }, '← Muzeul')));
+  }
   const vitrina = st.sali.find((s) => s.id === 'dinozauri').vitrina;
   const grila = h('div', { class: 'mz-grila' });
   const filtre = h('div', { class: 'mz-filtre' });
@@ -443,18 +553,21 @@ function rezultat(c, u, sp, toate, bune, total, r) {
 const SALI_DATE = new Map();
 const dateSala = (id) => {
   // fiecare exponat are ilustrația lui (640×640, webp), în public/img/muzeu/<sala>/<exponat>.webp; emoji-ul rămâne de rezervă
-  if (!SALI_DATE.has(id)) SALI_DATE.set(id, Promise.all([fetch(`/js/muzeu/${id}.json`).then((r) => r.json()), imagini()])
-    .then(([d, im]) => ({ ...d, exponate: d.exponate.map((x) => ({ img: areImagine(im, id, x.id) ? `/img/muzeu/${id}/${x.id}.webp` : null, ...x })) })));
+  if (!SALI_DATE.has(id)) SALI_DATE.set(id, Promise.all([citesteJson(`/js/muzeu/${id}.json`), imagini()])
+    .then(([d, im]) => ({ ...d, exponate: d.exponate.map((x) => ({ img: areImagine(im, id, x.id) ? `/img/muzeu/${id}/${x.id}.webp` : null, ...x })) }))
+    .catch((e) => { SALI_DATE.delete(id); throw e; })); // fără internet: data viitoare se încearcă din nou
   return SALI_DATE.get(id);
 };
 const filtruSala = {};
 /** O sală a muzeului: ghidul, jocul „Cine sunt eu?”, filtrele și vitrina. */
-async function salaMuzeu(c, u, id) {
+async function salaMuzeu(c, u, id, s = null) {
   puneStil();
   let d;
   let st;
   try {
-    [d, st] = await Promise.all([dateSala(id), u.api(`/copii/${c.id}/muzeu`)]);
+    const rez = await cuIncarcare(c, u, s || { id, icon: SCENA_SALA[id]?.[0] }, Promise.all([dateSala(id), u.api(`/copii/${c.id}/muzeu`)]));
+    if (!rez) return; // copilul s-a întors în hol
+    [d, st] = rez;
   } catch (e) {
     return u.pagina(h('div', { class: 'mz' }, h('p', {}, e.message), h('button', { class: 'f-btn', onclick: () => muzeuEcran(c, u) }, '← Muzeul')));
   }
