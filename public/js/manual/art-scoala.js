@@ -787,7 +787,7 @@ export default [
     titlu: 'Cum cer un document pentru proiect (🤖 Documente generate)?',
     roluri: ['director', 'profesor'],
     pagini: ['/scoala/:orgId/primii'],
-    cuvinte: 'documente generate cerere document draft model sablon raport lista situatie ai inteligenta artificiala claude primii trimis in lucru gata descarc document gata',
+    cuvinte: 'documente generate cerere document draft model sablon raport lista situatie primii trimis in lucru gata descarc document gata',
     pasi: [
       'Meniu → **🎯 PRIMII** → fila **🤖 Documente generate**.',
       'La **Ce document vă trebuie**, scrieți numele lui (de exemplu, „Raportul trimestrial de progres”).',
@@ -799,7 +799,6 @@ export default [
       'Echipa sKOOLplay pregătește documentul pe baza modelului și a documentelor proiectului încărcate în platformă (contractul, anexele, bugetul, graficul), îl verifică și vi-l trimite înapoi pe aceeași pagină.',
       'Echipa sKOOLplay primește un email imediat ce trimiteți cererea.',
       'Starea cererii: **Trimis** (am primit-o), **În lucru** (pregătim documentul), **Gata** (apare butonul **„⬇️ Descărcați documentul gata”**). Dacă avem nevoie de ceva, vă scriem un mesaj chiar în dreptul cererii.',
-      'La pregătire, echipa se poate ajuta de un asistent cu inteligență artificială, care folosește doar modelul și documentele proiectului; documentul îl verifică întotdeauna un om din echipa sKOOLplay înainte să vi-l trimită.',
       'O cerere se poate retrage cât timp este „Trimis”. Modelul: PDF, Word sau Excel, până la 15 MB. Cererile le văd doar membrii echipei PRIMII și conturile de secretariat, contabilitate și proiect ale școlii.',
     ],
   },

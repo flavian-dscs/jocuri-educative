@@ -214,6 +214,8 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   de progres. „← Muzeul” anulează intrarea; fără internet, sala se poate redeschide (încărcarea eșuată nu rămâne ținută
   minte). Fără animații pentru cine a cerut „mișcare redusă”. Categoria „Nu e plantă” rămâne cu coral, burete, anemonă
   (Flavian: „lasă așa”).
+- **🤖 PRIMII, textele pentru școli:** nu mai pomenesc asistentul AI (pagina „Documente generate”, articolele
+  manualului, „Ce e nou” v129, Kooli); documentul rămâne „pregătit și verificat de echipa sKOOLplay”.
 
 ### v129 (publicată pe 24 decembrie 2026)
 - **🏛️ Muzeul meu: cel puțin 200 de exponate în fiecare sală** (Flavian: „200 de exponate reale în fiecare sală, nimic
@@ -278,8 +280,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   `server/routes/primii.js` (aștept lista completă de la Flavian). Articole: `scoala-primii-documente`, `birou-documente`.
 - **🤖 PRIMII: „Documente generate”.** Fila nouă (și în „📁 Documentele proiectului” la personal): școala trimite modelul
   (draftul) unui document și ce trebuie să conțină, apoi vede starea (Trimis → În lucru → Gata), mesajul echipei și
-  „⬇️ Descărcați documentul gata”; o cerere „Trimis” se poate retrage. Fără buton de AI pentru școli (pagina și articolele
-  spun doar că echipa se poate ajuta de un asistent AI și că un om verifică documentul). Administratorii platformei
+  „⬇️ Descărcați documentul gata”; o cerere „Trimis” se poate retrage. Fără buton de AI pentru școli; pagina, articolele,
+  „Ce e nou” și Kooli nu mai pomenesc asistentul AI (Flavian, 24 dec.: „scoate”), iar în termeni nu adăugăm rândul despre
+  trimiterea documentelor către furnizorul de AI (Flavian: „scoate ambele”). Administratorii platformei
   au pagina **🎯 Cereri PRIMII** (`/platforma/primii`, cu numărul cererilor noi în meniu; la fiecare cerere nouă pleacă și un email către
   echipă, la `EMAIL_ECHIPA`): cererile tuturor școlilor,
   modelul, documentele proiectului școlii, starea, mesajul și încărcarea documentului gata. Aceleași reguli ca la
