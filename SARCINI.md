@@ -62,7 +62,11 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   - [x] „Nu e plantă” rămâne cu coral, burete, anemonă (Flavian: „lasă așa”).
   - [x] Spațiul: „Cometa Daimaca” (a doua cometă a lui Victor Daimaca, 1943) și „Observatorul Amiral Vasile Urseanu”
     (al Muzeului Municipiului București) rămân cum sunt (Flavian: „lasă așa”).
-  - [ ] Ilustrațiile exponatelor noi (~1.500): prompt în `docs/prompt-muzeu-sali.md`, după decizia lui Flavian.
+  - [x] Promptul pentru ChatGPT cu cele 1.499 de desene lipsă (Flavian: „fă-mi promptul… să le și comprime”):
+    `docs/prompt-muzeu-poze/` (README cu regula de stil și comprimarea: 640×640, WebP, ZIP pe grup; un fișier pe sală,
+    grupuri de câte 5), refăcut cu `node scripts/prompt-muzeu-poze.mjs` (sare peste cele care au deja desen).
+  - [ ] Desenele, de la Flavian (ChatGPT), puse cu `node scripts/muzeu-importa-poze.mjs <sala> <arhiva.zip>` (verifică
+    WebP, 640×640, sub 250 KB, numele exponatului; reface `imagini.json`).
   - [ ] Vocea lui Kooli pentru faptele noi, după 18 ian. (credite). (Înainte: 8 săli, 124 de exponate.) Doar lucruri
   reale, verificabile (la dinozauri doar specii care au existat; unde nu sunt destule reale, nu inventăm). Textele pentru
   copii, ca cele de acum; vocea lui Kooli pentru exponatele noi după 18 ian. (credite).
