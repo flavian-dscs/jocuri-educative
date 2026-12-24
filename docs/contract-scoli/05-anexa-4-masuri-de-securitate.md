@@ -12,7 +12,7 @@ Furnizorul aplică cel puțin măsurile de mai jos (art. 32 GDPR). Detaliile teh
 | Accesul echipei Furnizorului | Doar câțiva administratori, numiți, cu parolă puternică, au acces administrativ. Ei intră în datele unei școli doar ca să rezolve o cerere a ei sau un incident. Lista lor se revizuiește cel puțin o dată pe an. |
 | Confidențialitatea personalului | Oricine din echipa Furnizorului are acces la date semnează un angajament de confidențialitate și e instruit despre protecția datelor. |
 | Jurnalul acțiunilor | Acțiunile importante (conturi create sau șterse, roluri schimbate, exporturi) se înregistrează cu data și autorul. |
-| Copiile de siguranță | O copie a bazei de date în fiecare zi. Se păstrează ultimele 14 copii, apoi se rescriu singure. |
+| Copiile de siguranță | O copie a bazei de date în fiecare zi. Se păstrează ultimele 14 copii, apoi se rescriu singure. În fiecare zi, o copie criptată (AES-256) pleacă și într-un spațiu de stocare separat, tot în UE, ca datele să poată fi restaurate și dacă serverul se pierde. Cheia de criptare o are doar Furnizorul. Restaurarea se încearcă cel puțin o dată pe an. |
 | Protecția paginilor | Antete de securitate împotriva încărcării în alte site-uri și a interpretării greșite a fișierelor. Fișierele încărcate au limite de tip și de mărime. |
 | Minimizarea | Platforma cere doar datele de care are nevoie. Nu are câmpuri pentru CNP, adresă sau sănătate. Datele elevilor nu se folosesc pentru publicitate. |
 | Copiii | Nu există chat liber între copii în contul școlii. Platforma nu are reclame și nu are plăți făcute de copii. |

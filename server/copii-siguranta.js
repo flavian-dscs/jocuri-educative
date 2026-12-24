@@ -44,8 +44,46 @@ function copiaZilnica() {
     console.log(`[copii] copie de siguranță: ${path.basename(fisier)}`);
   }
   const toate = lista();
-  for (const c of toate.slice(0, Math.max(0, toate.length - ZILE))) fs.unlinkSync(path.join(DIR, c.nume));
+  for (const c of toate.slice(0, Math.max(0, toate.length - ZILE))) {
+    fs.unlinkSync(path.join(DIR, c.nume));
+    fs.rmSync(path.join(DIR, `${c.nume}.trimis`), { force: true });
+  }
   return fisier;
+}
+
+// ---------- copia criptată în alt loc din UE (server/copie-externa.js), dacă e configurată ----------
+const externa = { ultima: null, la: null, eroare: null };
+/** Trimite copia zilei, dacă nu a plecat deja (semnul: fișierul .trimis de lângă ea). Se reîncearcă la fiecare oră. */
+async function trimiteExtern(fisier) {
+  const E = require('./copie-externa');
+  let c;
+  try {
+    c = E.config();
+  } catch (e) {
+    externa.eroare = e.message;
+    return null;
+  }
+  if (!c || !fisier || fs.existsSync(`${fisier}.trimis`)) return null;
+  try {
+    const cheie = await E.trimite(fisier, c);
+    fs.writeFileSync(`${fisier}.trimis`, new Date().toISOString());
+    Object.assign(externa, { ultima: cheie, la: new Date().toISOString(), eroare: null });
+    console.log(`[copii] copia criptată a plecat în stocarea externă: ${cheie}`);
+    return cheie;
+  } catch (e) {
+    externa.eroare = e.message;
+    console.error('[copii] copia externă nu a plecat (reîncerc peste o oră):', e.message);
+    return null;
+  }
+}
+function stareExterna() {
+  let pornita = false;
+  try {
+    pornita = Boolean(require('./copie-externa').config());
+  } catch (e) {
+    externa.eroare = e.message;
+  }
+  return { pornita, ...externa };
 }
 
 /** Pornește copiile automate: acum (după un minut) și apoi verificăm la fiecare oră. */
@@ -65,14 +103,16 @@ function porneste() {
     } catch (e) {
       console.error('[curățenie]', e.message);
     }
+    let fisier = null;
     try {
-      copiaZilnica();
+      fisier = copiaZilnica();
     } catch (e) {
       console.error('[copii] nu am putut face copia de siguranță:', e.message);
     }
+    trimiteExtern(fisier);
   };
   setTimeout(fa, 60e3).unref();
   setInterval(fa, 60 * 60e3).unref();
 }
 
-module.exports = { curatenie, copiaza, copiaZilnica, lista, porneste, DIR, ZILE };
+module.exports = { curatenie, copiaza, copiaZilnica, lista, porneste, trimiteExtern, stareExterna, DIR, ZILE };

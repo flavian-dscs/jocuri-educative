@@ -206,6 +206,16 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v131 (încă nepublicată)
+- **Copia criptată în alt loc din UE** (pentru primul contract cu o școală): în fiecare zi, după copia de pe disc, platforma
+  trimite o copie comprimată și criptată (AES-256-GCM) într-o stocare compatibilă S3 din UE (`server/copie-externa.js`,
+  semnătură AWS SigV4 fără biblioteci noi; reîncearcă la fiecare oră; nu trimite de două ori aceeași zi). Pornește doar
+  cu variabilele `BACKUP_S3_*` și `BACKUP_CHEIE` puse în Render; pașii și restaurarea (`scripts/copie-decripteaza.mjs`) sunt
+  în `docs/copie-externa.md`. Administratorul platformei vede în **Platformă → Pregătirea pentru lansare** rândul nou
+  **„Copie criptată în alt loc (UE)”** (oprită / ultima copie trimisă / eroarea), iar „Fă o copie acum” o trimite și pe ea.
+  Testul `test/copie-externa.test.js`.
+- **Arhiva contractului cu școala are 15 documente**: în plus, **12 Model DPIA** (evaluarea de impact, completată de noi
+  pentru partea despre platformă), **13 Informarea pentru părinți** și nota internă **14 Catalogul SEAP/SICAP**
+  (înregistrarea și textele pachetelor). Anexa 4 descrie copia criptată, Anexa 5 are rândul pentru furnizorul de stocare.
 - **🌿 Desenele sălii plantelor** (de la Flavian, ChatGPT: 39 de arhive, 192 de desene): toate 640×640, sub 250 KB, cu
   numele exponatelor; verificate și la ochi (fiecare desen e planta din nume) → 204/204. **Miniaturi**:
   `scripts/muzeu-miniaturi.py` face `public/img/muzeu/<sala>/mic/<exponat>.webp` (160×160, ~5,6 KB); `poza()` le folosește

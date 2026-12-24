@@ -62,8 +62,14 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   - [x] Contractul cu școala + anexele GDPR (`docs/contract-scoli/`, arhiva Word cu `scripts/contract-scoli.py`).
   - [ ] Flavian completează formularul „Date de completat” (IBAN, reprezentant, emailuri, prețuri) → `date-furnizor.json`.
   - [ ] Jurist: citește contractul și confirmă citările pe textul oficial (legislatie.just.ro era căzut pe 24.12.2026).
-  - [ ] Înregistrare SEAP/SICAP + catalogul cu pachetele; copie de siguranță în afara serverului (UE); model DPIA și
-    informarea pentru părinți.
+  - [ ] Înainte de primul contract (Flavian, 24.12):
+    - [ ] Înregistrare SEAP/SICAP + pachetele în catalog: o face firma, cu semnătura electronică calificată; pașii, textele
+      de copiat și codurile CPV de confirmat sunt în `docs/contract-scoli/14-intern-catalog-seap.md`.
+    - [x] Copia criptată în alt loc din UE: codul e gata (`server/copie-externa.js`, `docs/copie-externa.md`).
+    - [ ] Flavian alege furnizorul de stocare din UE, face găleata și cheile și pune variabilele `BACKUP_S3_*` și
+      `BACKUP_CHEIE` în Render (eu nu umblu la render.yaml și nu văd chei); apoi furnizorul intră în Anexa 5 și în Politica
+      de confidențialitate.
+    - [x] Model DPIA pentru școli (`12-model-dpia-scoala.md`) și informarea pentru părinți (`13-informare-parinti.md`).
   - [x] Termeni + Politica de confidențialitate: documentele PRIMII pot ajunge la Anthropic (persoană împuternicită
     secundară); de verificat de un jurist și de pus o clauză în contractul cu școala (v130).
   - [x] Sălile pe bucăți de câte 50: primele 50 la deschidere, următoarele la derulare (v130; `scripts/muzeu-bucati.mjs`,
