@@ -205,7 +205,51 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
-### v129 (încă nepublicată)
+### v130 (publicată pe 24 decembrie 2026)
+- **🏛️ Muzeul: ecran de încărcare pentru fiecare sală** (Flavian: „pui un loader cu animație ceva frumos, ca utilizatorul
+  să nu se plictisească; încarci la fiecare sală de muzeu, nu le încerci pe toate odată”). Sălile au acum ~0,5 MB fiecare
+  (dinozaurii ~0,2 MB). `public/js/muzeu.js`: datele unei săli se descarcă doar la deschiderea ei (`citesteJson`, cu
+  progres din octeții primiți), apoi rămân în memorie; dacă durează peste 0,2 s, apare ecranul: ușa care se deschide cu
+  iconița sălii, ghidul sălii, 6 exponate care plutesc, mesaje care se schimbă („Se aprind luminile în vitrine…”) și bara
+  de progres. „← Muzeul” anulează intrarea; fără internet, sala se poate redeschide (încărcarea eșuată nu rămâne ținută
+  minte). Fără animații pentru cine a cerut „mișcare redusă”.
+  **Pe bucăți de câte 50** (Flavian: „7 secunde nu e ok… primele 50 de exponate și, când ajunge cu scroll-ul la ultimele,
+  următoarele 50”): `scripts/muzeu-bucati.mjs` scrie `public/js/muzeu/bucati/<sala>-index.json` (nume, ghid, categorii,
+  total) și `<sala>-1.json`, `-2`… (câte 50, în ordinea sălii); fișierele întregi rămân sursa (server, scripturi). La
+  deschidere: cuprinsul + primele 50 (~29 KB comprimat la plante, față de ~114 KB sala întreagă; pe internet foarte lent,
+  3 s în loc de 7). La derulare (cu ~900 px înainte de capăt): următoarele 50, cu „Se aduc alte exponate…”; un filtru cu
+  puține potriviri aduce singur bucăți până se umple ecranul. Jocurile dinozaurilor (duel, „Cine e mai mare?”,
+  „Cine ar avea avantajul?”) aduc restul speciilor abia la apăsare. După ce se schimbă o sală:
+  `node scripts/muzeu-bucati.mjs` (testul `test/muzeu.test.js` pică dacă bucățile nu sunt la zi). Categoria „Nu e plantă” rămâne cu coral, burete, anemonă
+  (Flavian: „lasă așa”).
+- **🤖 PRIMII, textele pentru școli:** nu mai pomenesc asistentul AI (pagina „Documente generate”, articolele
+  manualului, „Ce e nou” v129, Kooli); documentul rămâne „pregătit și verificat de echipa sKOOLplay”.
+- **📄 Termeni și confidențialitate: documentele PRIMII** (Flavian: „treci în termeni și condiții, ca să fim acoperiți”).
+  `public/confidentialitate.html`: secțiunea 2 (documentele PRIMII sunt ale școlii; școala e operator, noi persoană
+  împuternicită; încărcarea autorizează furnizorii din secțiunea 6, inclusiv AI-ul, ca persoană împuternicită secundară,
+  art. 28 alin. (2) GDPR), secțiunea 3 (documentele pot conține date personale; rugămintea să nu se încarce CNP-uri; „Nu
+  cerem CNP…” în loc de „nu păstrăm”), secțiunea 6 (rând nou Anthropic pentru ciornele PRIMII: ce ajunge la el, fără
+  antrenare, păstrare limitată), secțiunea 7 (documentele PRIMII, ca datele școlii). `public/termeni.html`, secțiunea 3:
+  paragraful „Documentele proiectului PRIMII”. Data actualizării: 24 decembrie 2026 (`public/legal/operator.js`).
+  **De verificat de un jurist** înainte de folosirea butonului pe documentele școlilor (și o clauză în contractul cu școala).
+  Tot în politică: Render „pe servere din UE (Frankfurt)” (Flavian) și rândul nou ElevenLabs (salutul pe nume din aplicația
+  de acasă primește prenumele copilului; transcrierea verifică doar vocea lui Kooli, nu a copiilor).
+- **🔍 Căutare în lista lecțiilor animate** (Flavian: „vreau să adaugi search bar la lecții aici”): `alegeLectia` din
+  `public/js/lectie-animata.js` are o bară de căutare (titlu + materie + mascotă, fără diacritice, toate cuvintele),
+  combinată cu filtrul „Clasa ta / Toate lecțiile”; fără rezultate, un mesaj (la clasa aleasă: îndemn spre „Toate lecțiile”).
+- **⚡ Kooli Fulger: toate episoadele pe perioada testării** (Flavian: „deschide toate episoadele acum pe test”).
+  `/api/testare` spune dacă platforma e în testare (`PENTRU_TESTARE` din `server/cufar.js`, adică `CUFAR_TREPTAT` nepornit),
+  iar `raftBenzi` deschide atunci toate cele 10 episoade, cu nota „🧪 Pe perioada testării…”. La lansare (`CUFAR_TREPTAT=1`)
+  revine singur calendarul: câte un episod în fiecare luni, din 21 decembrie 2026.
+- **📝 Contractul cu școala + anexele GDPR** (Flavian: „un contract între noi și școală, cu anexe de GDPR… să fim safe din
+  toate punctele de vedere”): sursele în `docs/contract-scoli/` (contractul, Anexele 1–7, ghidul, formularul cu datele
+  firmei, două note interne), datele firmei în `docs/contract-scoli/date-furnizor.json` (`{{camp}}` în surse; gol =
+  „[de completat: …]”), arhiva Word: `python3 scripts/contract-scoli.py <dosar>` (pandoc + python-docx, stil A4 în
+  `docs/contract-scoli/stil.docx`). Citările legale sunt verificate doar din surse secundare (legislatie.just.ro nu
+  răspundea pe 24.12.2026): le confirmă juristul. Pachetul „O clasă”: 30 de elevi (Flavian), și în `server/licente.js`
+  (pachetul existent se actualizează singur; licențele deja acordate rămân cum sunt).
+
+### v129 (publicată pe 24 decembrie 2026)
 - **🏛️ Muzeul meu: cel puțin 200 de exponate în fiecare sală** (Flavian: „200 de exponate reale în fiecare sală, nimic
   inventat”). Dinozauri 211 specii (`public/js/dinozauri/specii.json`), Animalele lumii 200, Lumea plantelor 204,
   Arheologia 200, Spațiul 204, Roci și cristale 201, Satul de demult 203, Invențiile 200 (`public/js/muzeu/*.json`):
@@ -268,8 +312,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   `server/routes/primii.js` (aștept lista completă de la Flavian). Articole: `scoala-primii-documente`, `birou-documente`.
 - **🤖 PRIMII: „Documente generate”.** Fila nouă (și în „📁 Documentele proiectului” la personal): școala trimite modelul
   (draftul) unui document și ce trebuie să conțină, apoi vede starea (Trimis → În lucru → Gata), mesajul echipei și
-  „⬇️ Descărcați documentul gata”; o cerere „Trimis” se poate retrage. Fără buton de AI pentru școli (pagina și articolele
-  spun doar că echipa se poate ajuta de un asistent AI și că un om verifică documentul). Administratorii platformei
+  „⬇️ Descărcați documentul gata”; o cerere „Trimis” se poate retrage. Fără buton de AI pentru școli; pagina, articolele,
+  „Ce e nou” și Kooli nu mai pomenesc asistentul AI (Flavian, 24 dec.: „scoate”), iar în termeni nu adăugăm rândul despre
+  trimiterea documentelor către furnizorul de AI (Flavian: „scoate ambele”). Administratorii platformei
   au pagina **🎯 Cereri PRIMII** (`/platforma/primii`, cu numărul cererilor noi în meniu; la fiecare cerere nouă pleacă și un email către
   echipă, la `EMAIL_ECHIPA`): cererile tuturor școlilor,
   modelul, documentele proiectului școlii, starea, mesajul și încărcarea documentului gata. Aceleași reguli ca la

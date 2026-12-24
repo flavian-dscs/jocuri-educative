@@ -1423,8 +1423,21 @@ async function alegeLectia(scena) {
   const predate = new Map((clasa?.predate || []).map((p) => [p.lectie, p]));
   const cand = (t) => new Date(t.replace(' ', 'T') + 'Z').toLocaleDateString('ro-RO', { day: 'numeric', month: 'short' });
   const grila = $('div', { class: 'grila-lectii' });
-  const deseneaza = (an) =>
-    grila.replaceChildren(...lectii.filter((l) => an == null || l.clasa === an).map((l) => {
+  // căutarea: după titlu, materie și mascotă, fără diacritice și fără majuscule; se combină cu alegerea clasei
+  const simplu = (t) => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const textCautare = new Map(lectii.map((l) => [l.id, simplu(`${l.titlu} ${numeMaterie(l.materie)} ${NUME_MASCOTA[l.mascota] || ''}`)]));
+  let anAles = null;
+  let cautat = '';
+  const nimic = $('p', { class: 'cauta-nimic', hidden: true });
+  const deseneaza = (an = anAles) => {
+    anAles = an;
+    const cuvinte = simplu(cautat).split(/\s+/).filter(Boolean);
+    const potrivite = lectii.filter((l) => (an == null || l.clasa === an) && cuvinte.every((c) => textCautare.get(l.id).includes(c)));
+    nimic.hidden = potrivite.length > 0;
+    nimic.textContent = an != null && lectii.some((l) => cuvinte.every((c) => textCautare.get(l.id).includes(c)))
+      ? `Nicio lecție la ${numeClasa(an)}. Apasă „Toate lecțiile” ca să cauți la toate clasele.`
+      : 'Nu am găsit nicio lecție. Încearcă alt cuvânt.';
+    grila.replaceChildren(...potrivite.map((l) => {
       const p = predate.get(l.id);
       return $('a', { class: `lectie-card ${p ? 'predata' : ''}`, href: linkLectie(l.id) },
         $('img', { src: srcMascota(l.mascota), alt: '' }),
@@ -1439,6 +1452,13 @@ async function alegeLectia(scena) {
         })() : null,
         p ? $('em', { class: 'bifa', title: `Predată de ${p.ori} ${p.ori === 1 ? 'dată' : 'ori'}` }, `✓ predată ${cand(p.ultima)}`) : null);
     }));
+  };
+  let pauza = 0;
+  const cauta = $('input', {
+    type: 'search', class: 'cauta-lectii', placeholder: PREDARE ? '🔍 Căutați o lecție (titlu, materie)…' : '🔍 Caută o lecție…',
+    'aria-label': 'Caută o lecție', autocomplete: 'off', enterkeyhint: 'search',
+    oninput: (e) => { clearTimeout(pauza); pauza = setTimeout(() => { cautat = e.target.value; deseneaza(); }, 150); },
+  });
   // în Modul Predare, la o clasă (sau acasă, pentru copil): întâi lecțiile anului lui (dacă sunt)
   const an = clasa?.clasa?.grade ?? INFO?.copil.grade;
   const areAn = an != null && lectii.some((l) => l.clasa === an);
@@ -1454,7 +1474,9 @@ async function alegeLectia(scena) {
     $('h1', {}, PREDARE ? `🎬 Lecții la tablă${clasa ? ` · ${clasa.clasa.name}` : ''}` : '🎬 Lecții animate'),
     $('div', { class: 'sub' }, PREDARE ? 'Alegeți lecția. O predați la tablă împreună cu mascota materiei, în ritmul dumneavoastră.' : INFO ? `Alege o lecție, ${INFO.copil.first_name}! Fiecare materie are profesorul ei.` : 'Alege o lecție. Fiecare materie are profesorul ei.'),
     INFO?.promisiune ? baraPromisiune(INFO.promisiune) : null,
+    cauta,
     filtre,
+    nimic,
     grila)));
 }
 

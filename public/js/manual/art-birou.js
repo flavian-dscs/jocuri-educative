@@ -436,7 +436,7 @@ export default [
     titlu: 'Cum cer un document pentru proiect (🤖 Documente generate)?',
     roluri: ['secretariat', 'contabilitate', 'proiect'],
     pagini: ['/scoala/:orgId/documente'],
-    cuvinte: 'documente generate cerere document draft model sablon raport lista situatie ai inteligenta artificiala primii trimis in lucru gata descarc',
+    cuvinte: 'documente generate cerere document draft model sablon raport lista situatie primii trimis in lucru gata descarc',
     pasi: [
       'Meniu → **📁 Documentele proiectului** → fila **🤖 Documente generate**.',
       'Scrieți **Ce document vă trebuie** și, pe scurt, **Ce trebuie să conțină**.',
@@ -445,7 +445,6 @@ export default [
     ],
     note: [
       'Echipa sKOOLplay pregătește documentul pe baza modelului și a documentelor proiectului, îl verifică și vi-l trimite înapoi aici: starea trece de la **Trimis** la **În lucru** și apoi la **Gata**, cu butonul **„⬇️ Descărcați documentul gata”**.',
-      'La pregătire, echipa se poate ajuta de un asistent cu inteligență artificială, care folosește doar modelul și documentele proiectului; documentul îl verifică întotdeauna un om din echipa sKOOLplay înainte să vi-l trimită.',
     ],
   },
   {

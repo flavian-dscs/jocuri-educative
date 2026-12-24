@@ -1,5 +1,8 @@
 # Prompt pentru pozele din celelalte 7 săli ale Muzeului meu
 
+> **Pentru exponatele noi (v129, ~1.500 de desene) vezi `docs/prompt-muzeu-poze/`**: acolo ChatGPT le și comprimă.
+> Fișierul acesta a fost pentru primele 84 de poze (gata).
+
 Pentru ChatGPT (generare de imagini), la fel ca la dinozauri (`docs/prompt-dinozauri-muzeu.md`).
 Se trimite întâi **regula de stil**, apoi exponatele **câte 4–5 o dată** („Fă imaginile 1–5”).
 Fiecare poză se salvează cu numele din paranteză (ex. `zimbrul.png`), ca să o pun direct pe fișa exponatului

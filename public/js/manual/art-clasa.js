@@ -294,10 +294,10 @@ export default [
     titlu: 'Cum predau o lecție animată la tablă?',
     roluri: ['profesor', 'director'],
     pagini: ['/clasa/:id'],
-    cuvinte: 'lectii animate modul predare mascota materiei lectie tabla film litere de mana tipar',
+    cuvinte: 'lectii animate modul predare mascota materiei lectie tabla film litere de mana tipar cauta cautare search',
     pasi: [
       'În meniul din stânga, la „Clasa mea”, apăsați **„🎬 Lecții animate”**. Se deschide o filă nouă.',
-      'Alegeți lecția. Implicit vedeți lecțiile clasei dumneavoastră; pentru celelalte apăsați **„Toate lecțiile”**.',
+      'Alegeți lecția. Implicit vedeți lecțiile clasei dumneavoastră; pentru celelalte apăsați **„Toate lecțiile”**. Ca să găsiți repede o lecție, scrieți în bara **„🔍 Căutați o lecție”** un cuvânt din titlu, materia sau numele mascotei (merge și fără diacritice).',
       'Pe ecranul de start alegeți ritmul lecției, colegul din lecție și vocea mascotei.',
       'Apăsați **„▶ Începe lecția”**.',
       'La final urmează **„✏️ Exerciții la tablă”**, apoi jocul lecției.',
@@ -645,6 +645,7 @@ export default [
     ],
     note: [
       'În fiecare luni apare un episod nou; episoadele care nu au apărut încă au lacăt 🔒.',
+      'Pe perioada testării platformei, toate cele 10 episoade din fiecare volum sunt deschise.',
       'Cu săgeata ← vă întoarceți la cărți.',
     ],
   },

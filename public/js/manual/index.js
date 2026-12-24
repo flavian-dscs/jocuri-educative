@@ -17,6 +17,16 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 130,
+    puncte: [
+      '🏛️ Acasă, **Muzeul meu se deschide mult mai repede**: fiecare sală aduce întâi primele 50 de exponate, iar următoarele 50 vin singure când copilul derulează spre capătul listei (jos apare „Se aduc alte exponate…”). Cât se deschide sala, copilul vede ușa muzeului deschizându-se, ghidul sălii, exponatele care plutesc și o bară care arată cât mai e. A doua oară, sala se deschide imediat; „← Muzeul” îl întoarce în hol.',
+      '📄 **Termenii și condițiile** și **Politica de confidențialitate** spun acum clar ce se întâmplă cu documentele încărcate în secțiunea PRIMII (contracte, anexe): pot conține date personale, școala răspunde de ele, iar pentru pregătirea documentelor cerute echipa sKOOLplay poate folosi un furnizor de inteligență artificială (Anthropic), ca persoană împuternicită secundară. Vă rugăm să nu încărcați date de care proiectul nu are nevoie (de exemplu CNP-uri). Tot acolo scrie acum că serverele sunt în Uniunea Europeană (Frankfurt) și că vocea lui Kooli din aplicația de acasă primește doar prenumele copilului, fără înregistrări ale vocii lui.',
+      '🔍 **Lecții animate**: bară de căutare deasupra listei (la clasă și în aplicația de acasă). Scrieți un cuvânt din titlu, materia sau numele mascotei, chiar fără diacritice; căutarea ține cont și de alegerea clasei.',
+      '⚡ Pe perioada testării, la **Kooli Fulger** sunt deschise toate cele 10 episoade din fiecare volum (după lansare apare câte unul nou în fiecare luni).',
+      '📝 **Contractul cu școala**: platforma are acum un model de contract de licență cu acordul de prelucrare a datelor (anexele GDPR), pe care îl primiți de la echipa sKOOLplay odată cu oferta. Pachetul „O clasă” are cel mult 30 de elevi.',
+    ],
+  },
+  {
     versiune: 129,
     puncte: [
       '📚 **Date de exemplu în Contabilitate**: dacă paginile de bani ale școlii sunt goale, echipa sKOOLplay poate pune, la cerere, date inventate (marcate „exemplu”) în plata cu ora, ALOP și CFP, bugetul și CAB, plăți (OPME), Forexebug, salarii, rapoarte și documentele biroului, ca să vedeți cum arată tot fluxul. Pe aceste pagini apare banda „📚 Aici sunt date de exemplu”; când nu mai trebuie, le ștergem și rămâne doar ce ați trecut dumneavoastră.',
@@ -29,7 +39,7 @@ export const NOUTATI = [
       '✍️ **Literele de mână în lecțiile despre litere** (CP și clasa I): pe tablă, fiecare literă apare de tipar și, alături, de mână (scrisul de școală, ca în abecedar), mare și mică, toate cele 31, cu ș și ț cu virgulă. La „Atenție la b, d, p” se văd și formele de mână, iar cartonașul „Ține minte” are un rând cu literele scrise de mână. Vocile nu s-au schimbat.',
       '🔤 **Literele se rostesc românește**, ca la abecedar: Bipo și Kooli spun „bâ”, „pâ”, „zâ” (nu „pi” sau „ze”), iar literele rare cu numele lor (chiu, dublu ve, ics, i grec). „B b” de pe tablă se spune „bâ mare, bâ mic”, iar semnele de calcul se spun în cuvinte („ori”, „minus”, „împărțit la”). Textul scris rămâne același. Lecțiile de litere de la CP și clasa I au deja vocile noi; celelalte se refac pe rând, iar până atunci rămâne vocea de dinainte.',
       '📁 **PRIMII: documentele de bază ale proiectului, fiecare la locul lui**: Contractul de finanțare, Anexele contractului, Bugetul proiectului, Graficul de activități și Cererea de finanțare apar sus în „📁 Documentele proiectului”, cu „✓ Încărcat” sau „Încă neîncărcat” și butonul „⬆️ Încărcați”. Anexele se încarcă fiecare separat, iar o versiune nouă a bugetului sau a graficului o păstrează și pe cea veche. Un document pus în alt loc se mută cu ✏️.',
-      '🤖 **PRIMII: „Documente generate”**: trimiteți modelul (draftul) unui document de care aveți nevoie pentru proiect și scrieți ce trebuie să conțină; echipa sKOOLplay e anunțată imediat pe email, îl pregătește pe baza documentelor proiectului (se poate ajuta de un asistent cu inteligență artificială), îl verifică și vi-l trimite înapoi pe aceeași pagină (Trimis → În lucru → Gata).',
+      '🤖 **PRIMII: „Documente generate”**: trimiteți modelul (draftul) unui document de care aveți nevoie pentru proiect și scrieți ce trebuie să conțină; echipa sKOOLplay e anunțată imediat pe email, îl pregătește pe baza documentelor proiectului, îl verifică și vi-l trimite înapoi pe aceeași pagină (Trimis → În lucru → Gata).',
       '📚 **Kooli știe tot conținutul platformei**: câte lecții sunt la fiecare clasă și materie (cu variantele Aprofundată și Completă), titlurile lor, câte întrebări, jocuri, povești, cărți și meserii sunt, plus orele remediale, PRIMII și biroul școlii pe larg. Întrebați-l, de exemplu, „Câte lecții de matematică sunt la clasa a IV-a?”.',
     ],
   },

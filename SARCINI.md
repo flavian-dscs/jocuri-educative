@@ -58,7 +58,24 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     - [ ] Vocile celor trei lecții (Bipo, după 18 ian.): `node scripts/voci-lectie.mjs genereaza --lectie <id>`.
 - [x] **🏛️ Muzeul: cel puțin 200 de exponate în fiecare sală** (gata în v129: 1.623 în total; dinozauri 211, celelalte
   200–204; exponatele fără desen apar cu emoji, lista desenelor e `public/img/muzeu/imagini.json`).
-  - [ ] Ilustrațiile exponatelor noi (~1.500): prompt în `docs/prompt-muzeu-sali.md`, după decizia lui Flavian.
+  - [x] Ecran de încărcare animat la fiecare sală; fiecare sală se descarcă doar când e deschisă (v130).
+  - [x] Contractul cu școala + anexele GDPR (`docs/contract-scoli/`, arhiva Word cu `scripts/contract-scoli.py`).
+  - [ ] Flavian completează formularul „Date de completat” (IBAN, reprezentant, emailuri, prețuri) → `date-furnizor.json`.
+  - [ ] Jurist: citește contractul și confirmă citările pe textul oficial (legislatie.just.ro era căzut pe 24.12.2026).
+  - [ ] Înregistrare SEAP/SICAP + catalogul cu pachetele; copie de siguranță în afara serverului (UE); model DPIA și
+    informarea pentru părinți.
+  - [x] Termeni + Politica de confidențialitate: documentele PRIMII pot ajunge la Anthropic (persoană împuternicită
+    secundară); de verificat de un jurist și de pus o clauză în contractul cu școala (v130).
+  - [x] Sălile pe bucăți de câte 50: primele 50 la deschidere, următoarele la derulare (v130; `scripts/muzeu-bucati.mjs`,
+    de rulat după orice schimbare într-o sală).
+  - [x] „Nu e plantă” rămâne cu coral, burete, anemonă (Flavian: „lasă așa”).
+  - [x] Spațiul: „Cometa Daimaca” (a doua cometă a lui Victor Daimaca, 1943) și „Observatorul Amiral Vasile Urseanu”
+    (al Muzeului Municipiului București) rămân cum sunt (Flavian: „lasă așa”).
+  - [x] Promptul pentru ChatGPT cu cele 1.499 de desene lipsă (Flavian: „fă-mi promptul… să le și comprime”):
+    `docs/prompt-muzeu-poze/` (README cu regula de stil și comprimarea: 640×640, WebP, ZIP pe grup; un fișier pe sală,
+    grupuri de câte 5), refăcut cu `node scripts/prompt-muzeu-poze.mjs` (sare peste cele care au deja desen).
+  - [ ] Desenele, de la Flavian (ChatGPT), puse cu `node scripts/muzeu-importa-poze.mjs <sala> <arhiva.zip>` (verifică
+    WebP, 640×640, sub 250 KB, numele exponatului; reface `imagini.json`).
   - [ ] Vocea lui Kooli pentru faptele noi, după 18 ian. (credite). (Înainte: 8 săli, 124 de exponate.) Doar lucruri
   reale, verificabile (la dinozauri doar specii care au existat; unde nu sunt destule reale, nu inventăm). Textele pentru
   copii, ca cele de acum; vocea lui Kooli pentru exponatele noi după 18 ian. (credite).

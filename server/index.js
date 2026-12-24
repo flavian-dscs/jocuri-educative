@@ -104,6 +104,8 @@ function createApp() {
   });
 
   app.get('/api/health', (_req, res) => res.json({ ok: true }));
+  // perioada de testare (CUFAR_TREPTAT nepornit): ce se deschide treptat (de ex. episoadele benzilor) e deschis tot
+  app.get('/api/testare', (_req, res) => res.json({ testare: require('./cufar').PENTRU_TESTARE }));
   app.use('/api', require('./auth').blocheazaPersonal); // secretariatul, contabilitatea, personalul de proiect: fără jocuri, lecții, întrebări
   // fișierele portalului și ale jocurilor, ca tabla să le poată descărca dinainte (mod fără internet)
   app.get('/api/offline/fisiere', (_req, res) => res.json({ fisiere: fisiereOffline() }));

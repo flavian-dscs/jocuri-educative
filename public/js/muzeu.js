@@ -145,10 +145,115 @@ const CSS = `
 .mz-ghici-grila { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:10px; margin-top:12px; }
 .mz-ghici { border:3px solid #e5e7eb; border-radius:18px; background:#fff; padding:10px 6px; font:inherit; font-weight:800; cursor:pointer; display:grid; justify-items:center; gap:4px; }
 .mz-ghici.bun { border-color:#16a34a; background:#dcfce7; } .mz-ghici.rau { border-color:#dc2626; background:#fee2e2; }
-@media (prefers-reduced-motion: reduce) { .mz *, .mz-bravo * { animation:none !important; } }
+/* încărcarea unei săli: ușa muzeului se deschide, ghidul așteaptă, exponatele plutesc */
+.mz-inc { display:flex; flex-direction:column; align-items:center; gap:14px; padding:18px 10px 26px; text-align:center; }
+.mz-inc .usa { position:relative; width:210px; height:230px; border-radius:105px 105px 14px 14px; overflow:hidden; background:radial-gradient(circle at 50% 40%,#fef9c3,#fde68a 45%,#f59e0b); box-shadow:0 0 0 10px #92400e, 0 0 0 16px #fbbf24, 0 14px 28px rgba(0,0,0,.25); }
+.mz-inc .usa .ic { position:absolute; left:50%; top:46%; transform:translate(-50%,-50%); font-size:5.2rem; animation:mzIcon 1.8s ease-in-out infinite; }
+.mz-inc .canat { position:absolute; top:0; bottom:0; width:50%; background:repeating-linear-gradient(90deg,#b45309 0 22px,#92400e 22px 26px); box-shadow:inset 0 0 0 4px rgba(0,0,0,.15); }
+.mz-inc .canat.st { left:0; transform-origin:left center; animation:mzUsaSt 1.6s .25s ease-in-out forwards; }
+.mz-inc .canat.dr { right:0; transform-origin:right center; animation:mzUsaDr 1.6s .25s ease-in-out forwards; }
+.mz-inc .canat::after { content:''; position:absolute; top:52%; width:12px; height:12px; border-radius:50%; background:#fde047; }
+.mz-inc .canat.st::after { right:10px; } .mz-inc .canat.dr::after { left:10px; }
+.mz-inc .pluteste { position:absolute; bottom:-30px; font-size:1.7rem; opacity:0; animation:mzPlut 3.2s ease-in infinite; }
+.mz-inc .ghid-inc { display:flex; align-items:center; gap:10px; background:#fff; border-radius:18px; padding:8px 14px 8px 8px; box-shadow:0 3px 10px rgba(0,0,0,.12); max-width:440px; }
+.mz-inc .ghid-inc img { width:62px; height:62px; object-fit:contain; animation:mzSalt 1.4s ease-in-out infinite; }
+.mz-inc .mesaj { font-weight:800; color:#065f46; min-height:2.6em; display:flex; align-items:center; text-align:left; transition:opacity .3s; }
+.mz-inc .progres { width:min(420px,88vw); height:16px; border-radius:999px; background:#e5e7eb; overflow:hidden; box-shadow:inset 0 2px 3px rgba(0,0,0,.12); }
+.mz-inc .progres span { display:block; height:100%; width:4%; border-radius:999px; transition:width .35s ease-out; background:linear-gradient(90deg,#22c55e,#facc15,#22c55e); background-size:200% 100%; animation:mzLuc 1.2s linear infinite; }
+.mz-inc .titlu { margin:0; font-size:1.3rem; }
+@keyframes mzUsaSt { to { transform:perspective(500px) rotateY(-80deg); } }
+@keyframes mzUsaDr { to { transform:perspective(500px) rotateY(80deg); } }
+@keyframes mzIcon { 0%,100% { transform:translate(-50%,-50%) scale(1); } 50% { transform:translate(-50%,-56%) scale(1.08); } }
+@keyframes mzPlut { 0% { transform:translateY(0) rotate(-10deg); opacity:0; } 15% { opacity:1; } 85% { opacity:1; } 100% { transform:translateY(-250px) rotate(12deg); opacity:0; } }
+@keyframes mzSalt { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-6px); } }
+@keyframes mzLuc { to { background-position:-200% 0; } }
+.mz-mai { display:flex; justify-content:center; align-items:center; gap:8px; padding:16px 0 26px; font-weight:800; color:#065f46; min-height:24px; }
+.mz-mai .rotita { width:22px; height:22px; border-radius:50%; border:4px solid #bbf7d0; border-top-color:#16a34a; animation:mzRot .8s linear infinite; }
+@keyframes mzRot { to { transform:rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .mz *, .mz-bravo *, .mz-inc * { animation:none !important; } .mz-inc .canat { display:none; } }
 `;
 let stil = false;
 const puneStil = () => stil || ((stil = true), document.head.append(Object.assign(document.createElement('style'), { textContent: CSS })));
+
+// ------------------------------------------------------------ încărcarea unei săli (cu ecran animat)
+// O sală se descarcă pe bucăți de câte 50 de exponate (scripts/muzeu-bucati.mjs): la deschidere cuprinsul și primele
+// 50, apoi câte 50 când copilul derulează spre capătul listei. Nu toate sălile odată, nici o sală întreagă odată.
+let laProgres = null; // (fracțiune 0..1) => void, pus de ecranul de încărcare
+async function citesteJson(url) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error('Sala nu s-a putut deschide. Verifică internetul și încearcă din nou.');
+  if (!r.body?.getReader) return r.json();
+  // fără compresie știm mărimea; cu compresie, bara urcă lin după octeții primiți
+  const tot = r.headers.get('content-encoding') ? 0 : Number(r.headers.get('content-length')) || 0;
+  const rd = r.body.getReader();
+  const bucati = [];
+  let n = 0;
+  for (;;) {
+    const { done, value } = await rd.read();
+    if (done) break;
+    bucati.push(value);
+    n += value.length;
+    laProgres?.(tot ? n / tot : 1 - Math.exp(-n / 70_000));
+  }
+  const tot2 = new Uint8Array(n);
+  let o = 0;
+  for (const b of bucati) (tot2.set(b, o), (o += b.length));
+  return JSON.parse(new TextDecoder().decode(tot2));
+}
+
+const SCENA_SALA = {
+  dinozauri: ['🦕', '🦖', '🥚', '🦴', '🌋', '🪨'], animale: ['🦁', '🐘', '🦒', '🐬', '🦉', '🐞'], plante: ['🌳', '🌻', '🍄', '🌵', '🌿', '🍎'],
+  arheologie: ['🏺', '🪙', '⛏️', '🗿', '📜', '🦴'], spatiu: ['🪐', '🌙', '☄️', '🚀', '⭐', '🛰️'], roci: ['💎', '🪨', '🌋', '⛰️', '✨', '🔮'],
+  satul: ['🏡', '🧺', '🪕', '🐓', '🌾', '🫖'], inventii: ['💡', '⚙️', '🚂', '📞', '✈️', '🔭'],
+};
+const MESAJE_INCARCARE = ['Se deschid ușile sălii…', 'Se aprind luminile în vitrine…', '{ghid} așază exponatele la locul lor…', 'Se șterge praful de pe vitrine…', 'Se pun etichetele cu numele…', 'Încă puțin, aproape gata!'];
+
+/**
+ * Ecranul de încărcare al unei săli (s: { id, icon, nume, ghid }). Apare doar dacă încărcarea durează peste 0,2 s,
+ * ca să nu clipească degeaba. Întoarce rezultatul promisiunii, sau null dacă copilul a apăsat „← Muzeul”.
+ */
+async function cuIncarcare(c, u, s, promisiune) {
+  let anulat = false;
+  let bara = null;
+  let afisat = false;
+  const timere = [];
+  laProgres = (f) => { if (bara) bara.style.width = `${Math.max(4, Math.min(96, Math.round(f * 100)))}%`; };
+  timere.push(setTimeout(() => {
+    afisat = true;
+    const ghid = s.ghid || GHID_SALA[s.id] || Kooli.personajKooli(c);
+    const numeGhid = NUME_MASCOTA[ghid] || 'Kooli';
+    const mesaje = MESAJE_INCARCARE.map((m) => m.replace('{ghid}', numeGhid));
+    const mesaj = h('span', { class: 'mesaj' }, mesaje[0]);
+    bara = h('span', {});
+    const emo = SCENA_SALA[s.id] || ['🏛️', '✨', '🖼️', '🔍'];
+    const usa = h('div', { class: 'usa' }, h('span', { class: 'ic' }, s.icon || '🏛️'),
+      ...emo.map((e, i) => h('span', { class: 'pluteste', style: { left: `${8 + i * (84 / emo.length)}%`, animationDelay: `${0.9 + i * 0.5}s` } }, e)),
+      h('span', { class: 'canat st' }), h('span', { class: 'canat dr' }));
+    u.pagina(h('div', { class: 'mz' },
+      h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => ((anulat = true), muzeuEcran(c, u)) }, '← Muzeul'), h('span', {}), h('span', {})),
+      h('div', { class: 'mz-inc', role: 'status', 'aria-live': 'polite' },
+        h('h2', { class: 'titlu' }, `${s.icon || '🏛️'} ${s.nume || 'Muzeul meu'}`), usa,
+        h('div', { class: 'ghid-inc' }, imgMascota(ghid, 62), mesaj),
+        h('div', { class: 'progres', 'aria-hidden': 'true' }, bara))));
+    let k = 0;
+    timere.push(setInterval(() => {
+      k = Math.min(k + 1, mesaje.length - 1);
+      mesaj.style.opacity = '0';
+      timere.push(setTimeout(() => ((mesaj.textContent = mesaje[k]), (mesaj.style.opacity = '1')), 300));
+    }, 1700));
+  }, 200));
+  try {
+    const rez = await promisiune;
+    if (afisat && bara && !anulat) {
+      bara.style.width = '100%';
+      await new Promise((r) => setTimeout(r, 250)); // bara ajunge la capăt înainte să intre în sală
+    }
+    return anulat ? null : rez;
+  } finally {
+    laProgres = null;
+    for (const t of timere) (clearTimeout(t), clearInterval(t));
+  }
+}
 
 // ilustrațiile care există (scripts/muzeu-imagini.mjs): exponatele fără ilustrație apar cu emoji-ul lor
 let IMAGINI = null;
@@ -156,11 +261,81 @@ const imagini = () => (IMAGINI ??= fetch('/img/muzeu/imagini.json').then((r) => 
   .then((d) => Object.fromEntries(Object.entries(d).map(([sala, l]) => [sala, new Set(l)]))));
 const areImagine = (im, sala, id) => im[sala]?.has(id);
 
-let DATE = null;
-async function specii() {
-  DATE ??= Promise.all([fetch('/js/dinozauri/specii.json').then((r) => r.json()), imagini()])
-    .then(([d, im]) => d.specii.map((sp) => ({ img: areImagine(im, 'dinozauri', sp.id) ? `/img/muzeu/dinozauri/${sp.id}.webp` : null, ...sp })));
-  return DATE;
+// fiecare exponat are ilustrația lui (640×640, webp), în public/img/muzeu/<sala>/<exponat>.webp; altfel emoji-ul
+const cuPoza = (id, im) => (id === 'dinozauri'
+  ? (sp) => ({ img: areImagine(im, 'dinozauri', sp.id) ? `/img/muzeu/dinozauri/${sp.id}.webp` : null, ...sp })
+  : (x) => ({ img: areImagine(im, id, x.id) ? `/img/muzeu/${id}/${x.id}.webp` : null, ...x }));
+
+/**
+ * Sala, încărcată pe bucăți: { id, info (nume, categorii, total, bucati…), exponate (cele venite până acum, aceeași listă
+ * care crește), incarcate, maiSunt() }. `deschide(S)` aduce cuprinsul și prima bucată, `maiMulte(S)` următoarea,
+ * `toateExponatele(S)` restul (pentru jocurile care au nevoie de tot pachetul).
+ */
+const SALI_DATE = new Map();
+function salaDate(id) {
+  if (!SALI_DATE.has(id)) SALI_DATE.set(id, { id, info: null, exponate: [], incarcate: 0, inCurs: null, maiSunt() { return !this.info || this.incarcate < this.info.bucati; } });
+  return SALI_DATE.get(id);
+}
+async function deschide(S) {
+  S.info ??= await citesteJson(`/js/muzeu/bucati/${S.id}-index.json`);
+  if (!S.incarcate) await maiMulte(S);
+  return S;
+}
+async function maiMulte(S) {
+  if (!S.info) await deschide(S);
+  if (!S.maiSunt()) return false;
+  // o singură cerere odată; dacă pică (fără internet), se poate încerca din nou
+  S.inCurs ??= Promise.all([citesteJson(`/js/muzeu/bucati/${S.id}-${S.incarcate + 1}.json`), imagini()])
+    .then(([b, im]) => { S.exponate.push(...b.exponate.map(cuPoza(S.id, im))); S.incarcate++; })
+    .finally(() => { S.inCurs = null; });
+  await S.inCurs;
+  return true;
+}
+async function toateExponatele(S) {
+  while (await maiMulte(S));
+  return S.exponate;
+}
+
+/**
+ * Grila sălii: arată exponatele venite și, la capăt, „Se aduc alte exponate…”. Când copilul ajunge aproape de capăt
+ * (sau un filtru lasă puține pe ecran), aduce următoarea bucată și redesenează.
+ */
+function grilaPeBucati(S, potrivit, card) {
+  const grila = h('div', { class: 'mz-grila' });
+  const capat = h('div', { class: 'mz-mai', role: 'status' });
+  const cutie = h('div', {}, grila, capat);
+  let ocupat = false;
+  let obs = null;
+  const aproape = () => capat.isConnected && capat.getBoundingClientRect().top < innerHeight + 900;
+  async function urmatoarea() {
+    if (ocupat || !S.maiSunt()) return;
+    ocupat = true;
+    capat.replaceChildren(h('span', { class: 'rotita' }), ' Se aduc alte exponate…');
+    try {
+      await maiMulte(S);
+      deseneaza();
+    } catch {
+      capat.replaceChildren(h('button', { class: 'f-btn alb', onclick: () => urmatoarea() }, '🔄 Nu s-au putut aduce. Încearcă din nou'));
+      ocupat = false;
+      return;
+    }
+    ocupat = false;
+    if (aproape()) urmatoarea(); // încă e loc pe ecran (sau filtrul a lăsat puține): mai aducem
+  }
+  function deseneaza() {
+    grila.replaceChildren(...S.exponate.filter(potrivit()).map(card));
+    if (S.maiSunt()) capat.replaceChildren(h('span', { class: 'rotita' }), ' Se aduc alte exponate…');
+    else capat.replaceChildren(grila.children.length ? '' : 'Niciun exponat aici.');
+    if (!obs && 'IntersectionObserver' in window) {
+      obs = new IntersectionObserver((e) => {
+        if (!capat.isConnected) return obs.disconnect(); // copilul a plecat din sală
+        if (e.some((x) => x.isIntersecting)) urmatoarea();
+      }, { rootMargin: '0px 0px 900px 0px' });
+      obs.observe(capat);
+    }
+    requestAnimationFrame(() => aproape() && urmatoarea());
+  }
+  return { el: cutie, deseneaza };
 }
 
 // ------------------------------------------------------------ ajutoare: imagine, mărimi, texte
@@ -315,7 +490,7 @@ export async function muzeuEcran(c, u) {
     h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => u.acasa(c) }, '← Acasă'), h('h1', {}, '🏛️ Muzeul meu'), h('span', {})),
     g,
     h('div', { class: 'mz-hol' },
-      ...st.sali.map((s) => h('button', { class: 'mz-sala', onclick: () => (s.id === 'dinozauri' ? salaDinozauri(c, u) : salaMuzeu(c, u, s.id)) },
+      ...st.sali.map((s) => h('button', { class: 'mz-sala', onclick: () => (s.id === 'dinozauri' ? salaDinozauri(c, u, s) : salaMuzeu(c, u, s.id, s)) },
         h('span', { class: 'ic' }, s.icon), h('b', {}, s.nume), h('small', {}, `${s.vazute} din ${s.total} în vitrina ta`),
         h('div', { class: 'bara' }, h('span', { style: { width: `${(100 * s.vazute) / s.total}%` } })),
         (s.ghid || GHID_SALA[s.id]) ? h('small', {}, imgMascota(s.ghid || GHID_SALA[s.id], 34, 'mic-ghid'), ` Ghid: ${NUME_MASCOTA[s.ghid || GHID_SALA[s.id]]}`) : null)),
@@ -328,29 +503,43 @@ export async function muzeuEcran(c, u) {
 
 const FILTRE = [['toti', 'Toți'], ['romania', '🇷🇴 Din România'], ['carnivor', '🍖 Carnivori'], ['ierbivor', '🌿 Ierbivori'], ['nu', '❓ Nu erau dinozauri']];
 let filtru = 'toti';
-async function salaDinozauri(c, u) {
+async function salaDinozauri(c, u, s = { id: 'dinozauri', icon: '🦖', nume: 'Dinozaurii' }) {
   puneStil();
-  const [toate, st] = await Promise.all([specii(), u.api(`/copii/${c.id}/muzeu`)]);
+  const S = salaDate('dinozauri');
+  let st;
+  try {
+    const rez = await cuIncarcare(c, u, s, Promise.all([deschide(S), u.api(`/copii/${c.id}/muzeu`)]));
+    if (!rez) return; // copilul s-a întors în hol
+    st = rez[1];
+  } catch (e) {
+    return u.pagina(h('div', { class: 'mz' }, h('p', {}, e.message), h('button', { class: 'f-btn', onclick: () => muzeuEcran(c, u) }, '← Muzeul')));
+  }
+  const toate = S.exponate; // crește pe măsură ce vin bucățile
   const vitrina = st.sali.find((s) => s.id === 'dinozauri').vitrina;
-  const grila = h('div', { class: 'mz-grila' });
   const filtre = h('div', { class: 'mz-filtre' });
-  const potrivit = (sp) => ({ toti: true, romania: sp.din_romania, carnivor: sp.dinozaur && sp.hrana === 'carnivor', ierbivor: sp.dinozaur && sp.hrana === 'ierbivor', nu: !sp.dinozaur }[filtru]);
+  const potrivit = () => (sp) => ({ toti: true, romania: sp.din_romania, carnivor: sp.dinozaur && sp.hrana === 'carnivor', ierbivor: sp.dinozaur && sp.hrana === 'ierbivor', nu: !sp.dinozaur }[filtru]);
+  const G = grilaPeBucati(S, potrivit, (sp) => h('button', { class: `mz-exp ${vitrina[sp.id] ? 'vazut' : ''}`, onclick: () => fisa(c, u, sp, toate) },
+    sp.din_romania ? h('span', { class: 'ro' }, '🇷🇴') : null, poza(sp, 46), h('small', {}, sp.nume_scurt),
+    h('span', { class: 'st' }, vitrina[sp.id] ? '⭐'.repeat(vitrina[sp.id]) : '·')));
   function deseneaza() {
     filtre.replaceChildren(...FILTRE.map(([k, t]) => h('button', { class: k === filtru ? 'ales' : '', onclick: () => ((filtru = k), deseneaza()) }, t)));
-    grila.replaceChildren(...toate.filter(potrivit).map((sp) => h('button', { class: `mz-exp ${vitrina[sp.id] ? 'vazut' : ''}`, onclick: () => fisa(c, u, sp, toate) },
-      sp.din_romania ? h('span', { class: 'ro' }, '🇷🇴') : null, poza(sp, 46), h('small', {}, sp.nume_scurt),
-      h('span', { class: 'st' }, vitrina[sp.id] ? '⭐'.repeat(vitrina[sp.id]) : '·'))));
+    G.deseneaza();
   }
-  deseneaza();
+  // jocurile au nevoie de tot pachetul: restul speciilor se aduc abia când copilul alege un joc
+  const joc = (porneste) => async () => {
+    const tot = await cuIncarcare(c, u, s, toateExponatele(S)).catch((e) => (alert(e.message), null));
+    if (tot) porneste(c, u, tot);
+  };
   const n = Object.keys(vitrina).length;
   u.pagina(h('div', { class: 'mz' },
     h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => muzeuEcran(c, u) }, '← Muzeul'), h('h1', {}, '🦖 Lumea dinozaurilor'), h('span', {})),
-    ghid(c, 'labo', n ? `Ai ${n === 1 ? 'un exponat' : cu(n, 'exponate')} din ${toate.length} în vitrina ta. Atinge un dinozaur nou ca să-l cunoști, sau hai la un joc!` : SALUT_LABO, { auto: 'dino' }),
+    ghid(c, 'labo', n ? `Ai ${n === 1 ? 'un exponat' : cu(n, 'exponate')} din ${S.info.total} în vitrina ta. Atinge un dinozaur nou ca să-l cunoști, sau hai la un joc!` : SALUT_LABO, { auto: 'dino' }),
     h('div', { class: 'mz-jocuri' },
-      h('button', { onclick: () => duelUriasi(c, u, toate) }, '🃏 Duelul uriașilor'),
-      h('button', { onclick: () => ceMaiMare(c, u, toate) }, '📏 Cine e mai mare?'),
-      h('button', { onclick: () => avantaj(c, u, toate) }, '🤔 Cine ar avea avantajul?')),
-    filtre, grila));
+      h('button', { onclick: joc(duelUriasi) }, '🃏 Duelul uriașilor'),
+      h('button', { onclick: joc(ceMaiMare) }, '📏 Cine e mai mare?'),
+      h('button', { onclick: joc(avantaj) }, '🤔 Cine ar avea avantajul?')),
+    filtre, G.el));
+  deseneaza();
 }
 
 /** Bara „la scară”: specia (sau speciile) lângă un copil. */
@@ -440,44 +629,40 @@ function rezultat(c, u, sp, toate, bune, total, r) {
 }
 
 // ------------------------------------------------------------ celelalte săli (animale, plante, spațiu…): același fel de exponate
-const SALI_DATE = new Map();
-const dateSala = (id) => {
-  // fiecare exponat are ilustrația lui (640×640, webp), în public/img/muzeu/<sala>/<exponat>.webp; emoji-ul rămâne de rezervă
-  if (!SALI_DATE.has(id)) SALI_DATE.set(id, Promise.all([fetch(`/js/muzeu/${id}.json`).then((r) => r.json()), imagini()])
-    .then(([d, im]) => ({ ...d, exponate: d.exponate.map((x) => ({ img: areImagine(im, id, x.id) ? `/img/muzeu/${id}/${x.id}.webp` : null, ...x })) })));
-  return SALI_DATE.get(id);
-};
 const filtruSala = {};
 /** O sală a muzeului: ghidul, jocul „Cine sunt eu?”, filtrele și vitrina. */
-async function salaMuzeu(c, u, id) {
+async function salaMuzeu(c, u, id, s = null) {
   puneStil();
-  let d;
+  const S = salaDate(id);
   let st;
   try {
-    [d, st] = await Promise.all([dateSala(id), u.api(`/copii/${c.id}/muzeu`)]);
+    const rez = await cuIncarcare(c, u, s || { id, icon: SCENA_SALA[id]?.[0] }, Promise.all([deschide(S), u.api(`/copii/${c.id}/muzeu`)]));
+    if (!rez) return; // copilul s-a întors în hol
+    st = rez[1];
   } catch (e) {
     return u.pagina(h('div', { class: 'mz' }, h('p', {}, e.message), h('button', { class: 'f-btn', onclick: () => muzeuEcran(c, u) }, '← Muzeul')));
   }
   const vitrina = st.sali.find((s) => s.id === id)?.vitrina || {};
-  const toate = d.exponate;
-  const grila = h('div', { class: 'mz-grila' });
+  // d: sala, ca înainte (nume, ghid, categorii…); d.exponate e lista care crește pe măsură ce vin bucățile
+  const d = { ...S.info, exponate: S.exponate };
   const filtre = h('div', { class: 'mz-filtre' });
-  const optiuni = [['toti', 'Toate'], ...(toate.some((x) => x.din_romania) ? [['romania', '🇷🇴 Din România']] : []), ...d.categorii];
+  const optiuni = [['toti', 'Toate'], ...(S.info.din_romania ? [['romania', '🇷🇴 Din România']] : []), ...d.categorii];
   filtruSala[id] ??= 'toti';
-  const potrivit = (x) => (filtruSala[id] === 'toti' ? true : filtruSala[id] === 'romania' ? x.din_romania : x.categorie === filtruSala[id]);
+  const potrivit = () => (x) => (filtruSala[id] === 'toti' ? true : filtruSala[id] === 'romania' ? x.din_romania : x.categorie === filtruSala[id]);
+  const G = grilaPeBucati(S, potrivit, (x) => h('button', { class: `mz-exp ${vitrina[x.id] ? 'vazut' : ''}`, onclick: () => fisaMuzeu(c, u, d, x) },
+    x.din_romania ? h('span', { class: 'ro' }, '🇷🇴') : null, poza(x, 46), h('small', {}, x.nume),
+    h('span', { class: 'st' }, vitrina[x.id] ? '⭐'.repeat(vitrina[x.id]) : '·')));
   function deseneaza() {
     filtre.replaceChildren(...optiuni.map(([k, t]) => h('button', { class: k === filtruSala[id] ? 'ales' : '', onclick: () => ((filtruSala[id] = k), deseneaza()) }, t)));
-    grila.replaceChildren(...toate.filter(potrivit).map((x) => h('button', { class: `mz-exp ${vitrina[x.id] ? 'vazut' : ''}`, onclick: () => fisaMuzeu(c, u, d, x) },
-      x.din_romania ? h('span', { class: 'ro' }, '🇷🇴') : null, poza(x, 46), h('small', {}, x.nume),
-      h('span', { class: 'st' }, vitrina[x.id] ? '⭐'.repeat(vitrina[x.id]) : '·'))));
+    G.deseneaza();
   }
-  deseneaza();
   const n = Object.keys(vitrina).length;
   u.pagina(h('div', { class: 'mz' },
     h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => (Kooli.cititor.opreste(), muzeuEcran(c, u)) }, '← Muzeul'), h('h1', {}, `${d.icon} ${d.nume}`), h('span', {})),
-    ghid(c, d.ghid, n ? `Ai ${n === 1 ? 'un exponat' : cu(n, 'exponate')} din ${toate.length} în vitrina ta. Atinge unul nou ca să-l cunoști, sau hai la ghicitori!` : d.salut, { auto: id }),
+    ghid(c, d.ghid, n ? `Ai ${n === 1 ? 'un exponat' : cu(n, 'exponate')} din ${S.info.total} în vitrina ta. Atinge unul nou ca să-l cunoști, sau hai la ghicitori!` : d.salut, { auto: id }),
     h('div', { class: 'mz-jocuri' }, h('button', { onclick: () => cineSunt(c, u, d) }, '❓ Cine sunt eu?')),
-    filtre, grila));
+    filtre, G.el));
+  deseneaza();
 }
 
 function fisaMuzeu(c, u, d, x) {

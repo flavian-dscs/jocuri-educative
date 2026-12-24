@@ -54,13 +54,15 @@ if (!all('PRAGMA table_info(licenses)').some((c) => c.name === 'cod')) db.exec('
 if (!one('SELECT 1 AS x FROM pachete_licenta')) {
   const p = [
     ['Probă gratuită (30 de zile)', 'demo', 60, 3, 30, 0, 'O lună de încercare, pentru o școală care vrea să vadă platforma.'],
-    ['O clasă', 'standard', 35, 2, null, null, 'Pentru un singur învățător și clasa lui, tot anul școlar.'],
+    ['O clasă', 'standard', 30, 2, null, null, 'Pentru un singur învățător și clasa lui (cel mult 30 de elevi), tot anul școlar.'],
     ['Școală mică', 'standard', 150, 15, null, null, 'Până la 150 de elevi și 15 profesori, tot anul școlar.'],
     ['Școală', 'standard', 400, 40, null, null, 'Până la 400 de elevi și 40 de profesori, tot anul școlar.'],
     ['Școală mare', 'premium', 1000, 100, null, null, 'Până la 1000 de elevi și 100 de profesori, tot anul școlar.'],
   ];
   p.forEach((x, i) => run('INSERT INTO pachete_licenta (nume, plan, max_students, max_teachers, zile, pret, descriere, ordine) VALUES (?, ?, ?, ?, ?, ?, ?, ?)', ...x, i));
 }
+// o clasă are cel mult 30 de elevi (cum e stabilit și în contractul cu școala); licențele deja acordate rămân cum sunt
+run("UPDATE pachete_licenta SET max_students = 30, descriere = 'Pentru un singur învățător și clasa lui (cel mult 30 de elevi), tot anul școlar.' WHERE nume = 'O clasă' AND max_students = 35");
 
 // ---------- perioade ----------
 const iso = (d) => d.toISOString().slice(0, 10);
