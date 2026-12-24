@@ -234,6 +234,10 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   **De verificat de un jurist** înainte de folosirea butonului pe documentele școlilor (și o clauză în contractul cu școala).
   Tot în politică: Render „pe servere din UE (Frankfurt)” (Flavian) și rândul nou ElevenLabs (salutul pe nume din aplicația
   de acasă primește prenumele copilului; transcrierea verifică doar vocea lui Kooli, nu a copiilor).
+- **⚡ Kooli Fulger: toate episoadele pe perioada testării** (Flavian: „deschide toate episoadele acum pe test”).
+  `/api/testare` spune dacă platforma e în testare (`PENTRU_TESTARE` din `server/cufar.js`, adică `CUFAR_TREPTAT` nepornit),
+  iar `raftBenzi` deschide atunci toate cele 10 episoade, cu nota „🧪 Pe perioada testării…”. La lansare (`CUFAR_TREPTAT=1`)
+  revine singur calendarul: câte un episod în fiecare luni, din 21 decembrie 2026.
 - **📝 Contractul cu școala + anexele GDPR** (Flavian: „un contract între noi și școală, cu anexe de GDPR… să fim safe din
   toate punctele de vedere”): sursele în `docs/contract-scoli/` (contractul, Anexele 1–7, ghidul, formularul cu datele
   firmei, două note interne), datele firmei în `docs/contract-scoli/date-furnizor.json` (`{{camp}}` în surse; gol =

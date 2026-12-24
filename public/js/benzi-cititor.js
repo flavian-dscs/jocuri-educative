@@ -6,7 +6,7 @@
 import { h, svgEl } from './ui.js';
 import { citeste as citesteVoce, opreste as opresteVocea } from './voce.js';
 import { propozitii } from './voce-inregistrata.mjs';
-import { VOLUME, volum, episoadeDeschise, dataEpisod, dataScurta } from './benzi/index.js';
+import { VOLUME, volum, episoadeDeschise, EPISOADE, dataEpisod, dataScurta } from './benzi/index.js';
 
 function css() {
   if (document.querySelector('link[href="/css/benzi.css"]')) return;
@@ -391,11 +391,16 @@ const marcheazaCitit = (cine, id) => {
  * Raftul „Kooli Fulger”. opt: { clasa (0–4), cine (cheia pentru „citite”), inapoi(), toateVolumele (la școală),
  * laCitit(ep, volum) (ex. bănuți acasă), azi }
  */
+// pe perioada testării (serverul spune), toate episoadele sunt deschise; fără internet, merge calendarul obișnuit
+let TESTARE = null;
+const peTestare = () => (TESTARE ??= fetch('/api/testare').then((r) => (r.ok ? r.json() : {})).then((d) => !!d.testare).catch(() => { TESTARE = null; return false; }));
+
 export async function raftBenzi(container, opt = {}) {
   css();
   const clasa = Math.max(0, Math.min(4, Number(opt.clasa) || 0));
   let vNr = opt.volum || clasa + 1;
-  const deschise = episoadeDeschise(opt.azi);
+  const testare = opt.azi ? false : await peTestare();
+  const deschise = testare ? EPISOADE : episoadeDeschise(opt.azi);
   const maxVol = opt.toateVolumele ? 5 : clasa + 1;
   container.replaceChildren(h('p', { class: 'bz-sfat' }, 'Se încarcă…'));
   const v = await volum(vNr);
@@ -434,6 +439,7 @@ export async function raftBenzi(container, opt = {}) {
       h('b', {}, deschis ? ep.titlu : 'Episod nou în curând'),
       h('small', {}, nou ? '✨ Nou!' : deschis ? `${ep.panouri.length} pagini` : `apare ${dataScurta(dataEpisod(ep.nr))}`));
     })),
+    testare ? h('p', { class: 'bz-sfat' }, '🧪 Pe perioada testării, toate episoadele sunt deschise. După lansare apare câte unul nou în fiecare luni.') : null,
     h('p', { class: 'bz-sfat' }, '🔊 Ascult: Kooli citește povestea. 🖼️ Spun eu: doar imaginile, tu povestești. 📖 Citesc eu: citești singur.'),
   ));
 }

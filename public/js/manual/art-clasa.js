@@ -645,6 +645,7 @@ export default [
     ],
     note: [
       'În fiecare luni apare un episod nou; episoadele care nu au apărut încă au lacăt 🔒.',
+      'Pe perioada testării platformei, toate cele 10 episoade din fiecare volum sunt deschise.',
       'Cu săgeata ← vă întoarceți la cărți.',
     ],
   },
