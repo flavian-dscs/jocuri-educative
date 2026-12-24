@@ -693,11 +693,11 @@
   },
   "clasa-lectii-animate": {
    "fisier": "clasa-lectii-animate.webm",
-   "hash": "5de329dc8e632fad",
-   "durata": 15.2,
-   "marime": 409091,
+   "hash": "425687d5412a980f",
+   "durata": 15.6,
+   "marime": 428944,
    "rol": "profesor",
-   "facut": "2026-12-23",
+   "facut": "2026-12-24",
    "voce": "",
    "pasi": [
     {
@@ -706,18 +706,18 @@
     },
     {
      "t": 3.3,
-     "text": "Alegeți lecția. Implicit vedeți lecțiile clasei dumneavoastră; pentru celelalte apăsați **„Toate lecțiile”**."
+     "text": "Alegeți lecția. Implicit vedeți lecțiile clasei dumneavoastră; pentru celelalte apăsați **„Toate lecțiile”**. Ca să găsiți repede o lecție, scrieți în bara **„🔍 Căutați o lecție”** un cuvânt din titlu, materia sau numele mascotei (merge și fără diacritice)."
     },
     {
-     "t": 6.9,
+     "t": 7.5,
      "text": "Pe ecranul de start alegeți ritmul lecției, colegul din lecție și vocea mascotei."
     },
     {
-     "t": 9.9,
+     "t": 10.5,
      "text": "Apăsați **„▶ Începe lecția”**."
     },
     {
-     "t": 12.2,
+     "t": 12.6,
      "text": "La final urmează **„✏️ Exerciții la tablă”**, apoi jocul lecției."
     }
    ]
