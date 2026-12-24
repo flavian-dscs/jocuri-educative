@@ -267,8 +267,8 @@ const areImagine = (im, sala, id) => im[sala]?.has(id);
 
 // fiecare exponat are ilustrația lui (640×640, webp), în public/img/muzeu/<sala>/<exponat>.webp; altfel emoji-ul
 const cuPoza = (id, im) => (id === 'dinozauri'
-  ? (sp) => ({ img: areImagine(im, 'dinozauri', sp.id) ? `/img/muzeu/dinozauri/${sp.id}.webp` : null, ...sp })
-  : (x) => ({ img: areImagine(im, id, x.id) ? `/img/muzeu/${id}/${x.id}.webp` : null, ...x }));
+  ? (sp) => ({ img: areImagine(im, 'dinozauri', sp.id) ? `/img/muzeu/dinozauri/${sp.id}.webp` : null, mic: areImagine(im, 'dinozauri', sp.id) ? `/img/muzeu/dinozauri/mic/${sp.id}.webp` : null, ...sp })
+  : (x) => ({ img: areImagine(im, id, x.id) ? `/img/muzeu/${id}/${x.id}.webp` : null, mic: areImagine(im, id, x.id) ? `/img/muzeu/${id}/mic/${x.id}.webp` : null, ...x }));
 
 /**
  * Sala, încărcată pe bucăți: { id, info (nume, categorii, total, bucati…), exponate (cele venite până acum, aceeași listă
@@ -402,7 +402,8 @@ const EMOJI = { teropod: '🦖', 'reptilă marină': '🦎', pterozaur: '🪽' }
 export function poza(sp, px = 64, mare = false) {
   const lat = sp.img && mare ? px * 1.7 : px * 1.15; // ilustrația, pe fișă, mai mare decât emoji-ul
   const el = h('span', { class: `mz-poza ${mare ? 'mare' : ''}`, style: { fontSize: `${px}px`, width: `${sp.img ? lat : px * 1.2}px`, height: `${sp.img ? lat : px * 1.15}px` } });
-  if (sp.img) el.append(h('img', { src: sp.img, alt: sp.nume_scurt || sp.nume, loading: 'lazy', decoding: 'async', style: { width: `${lat}px`, height: `${lat}px`, objectFit: 'cover', borderRadius: `${Math.max(6, Math.round(lat * 0.1))}px`, boxShadow: mare ? '0 4px 14px rgba(0,0,0,.18)' : '' } }));
+  // în grilă (poza mică) e destulă miniatura de 160 px; pe fișă, desenul întreg
+  if (sp.img) el.append(h('img', { src: (!mare && lat <= 110 && sp.mic) || sp.img, alt: sp.nume_scurt || sp.nume, loading: 'lazy', decoding: 'async', style: { width: `${lat}px`, height: `${lat}px`, objectFit: 'cover', borderRadius: `${Math.max(6, Math.round(lat * 0.1))}px`, boxShadow: mare ? '0 4px 14px rgba(0,0,0,.18)' : '' } }));
   else if (sp.emoji) el.append(h('span', {}, sp.emoji)); // exponatele celorlalte săli
   else el.append(h('span', { style: { filter: `hue-rotate(${hash(sp.id) % 360}deg) saturate(1.2)`, transform: sp.grup === 'teropod' || hash(sp.id) % 2 ? 'scaleX(-1)' : '' } }, EMOJI[sp.grup] || '🦕'));
   return el;

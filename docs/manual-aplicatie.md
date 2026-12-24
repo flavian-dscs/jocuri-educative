@@ -206,6 +206,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v131 (încă nepublicată)
+- **🌿 Desenele sălii plantelor** (de la Flavian, ChatGPT: 39 de arhive, 192 de desene): toate 640×640, sub 250 KB, cu
+  numele exponatelor; verificate și la ochi (fiecare desen e planta din nume) → 204/204. **Miniaturi**:
+  `scripts/muzeu-miniaturi.py` face `public/img/muzeu/<sala>/mic/<exponat>.webp` (160×160, ~5,6 KB); `poza()` le folosește
+  în grilă (pe fișă, desenul întreg). O grilă de 50 cere ~0,3 MB în loc de ~5 MB. Importul le face singur; testul
+  `test/muzeu.test.js` pică dacă lipsește vreo miniatură. Mai lipsesc 1.307 desene în celelalte 7 săli.
 - **🔄 „A apărut o eroare.” la întoarcerea din Scriem** (Flavian, captură la 13:21): era minutul în care Render instala
   v130 (502 de la Render, fără JSON). `api()` din `public/js/familie.js`: o citire (GET) cu 502/503/504 fără mesajul
   nostru se reîncearcă de 4 ori (1,5 s, 3 s, 4,5 s, 6 s); trimiterile nu (să nu se dubleze). Mesajul devine „Aplicația se

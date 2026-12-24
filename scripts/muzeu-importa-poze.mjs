@@ -67,6 +67,8 @@ for (const sursa of surse) {
   }
 }
 execFileSync(process.execPath, [path.join(RAD, 'scripts', 'muzeu-imagini.mjs')], { stdio: 'inherit' });
+// miniaturile pentru grila sălii (160×160)
+execFileSync('python3', [path.join(RAD, 'scripts', 'muzeu-miniaturi.py')], { stdio: 'inherit' });
 const acum = JSON.parse(fs.readFileSync(path.join(PUB, 'img/muzeu/imagini.json'), 'utf8'))[sala] || [];
 console.log(`${sala}: ${bune} poze puse; sala are acum desen la ${acum.length} din ${ids.size} exponate.`);
 if (probleme.length) {

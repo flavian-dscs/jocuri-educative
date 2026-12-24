@@ -75,7 +75,9 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     `docs/prompt-muzeu-poze/` (README cu regula de stil și comprimarea: 640×640, WebP, ZIP pe grup; un fișier pe sală,
     grupuri de câte 5), refăcut cu `node scripts/prompt-muzeu-poze.mjs` (sare peste cele care au deja desen).
   - [ ] Desenele, de la Flavian (ChatGPT), puse cu `node scripts/muzeu-importa-poze.mjs <sala> <arhiva.zip>` (verifică
-    WebP, 640×640, sub 250 KB, numele exponatului; reface `imagini.json`).
+    WebP, 640×640, sub 250 KB, numele exponatului; reface `imagini.json` și miniaturile de 160 px).
+    - [x] 🌿 Plante: 192 primite pe 24.12 (39 de arhive), toate bune → 204/204.
+    - [ ] Mai lipsesc 1.307: dinozauri 171, animale 188, spațiu 192, roci 189, invenții 188, arheologie 188, satul 191.
   - [ ] Vocea lui Kooli pentru faptele noi, după 18 ian. (credite). (Înainte: 8 săli, 124 de exponate.) Doar lucruri
   reale, verificabile (la dinozauri doar specii care au existat; unde nu sunt destule reale, nu inventăm). Textele pentru
   copii, ca cele de acum; vocea lui Kooli pentru exponatele noi după 18 ian. (credite).
