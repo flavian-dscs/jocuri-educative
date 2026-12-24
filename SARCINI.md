@@ -60,6 +60,8 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   200–204; exponatele fără desen apar cu emoji, lista desenelor e `public/img/muzeu/imagini.json`).
   - [x] Ecran de încărcare animat la fiecare sală; fiecare sală se descarcă doar când e deschisă (v130).
   - [x] „Nu e plantă” rămâne cu coral, burete, anemonă (Flavian: „lasă așa”).
+  - [x] Spațiul: „Cometa Daimaca” (a doua cometă a lui Victor Daimaca, 1943) și „Observatorul Amiral Vasile Urseanu”
+    (al Muzeului Municipiului București) rămân cum sunt (Flavian: „lasă așa”).
   - [ ] Ilustrațiile exponatelor noi (~1.500): prompt în `docs/prompt-muzeu-sali.md`, după decizia lui Flavian.
   - [ ] Vocea lui Kooli pentru faptele noi, după 18 ian. (credite). (Înainte: 8 săli, 124 de exponate.) Doar lucruri
   reale, verificabile (la dinozauri doar specii care au existat; unde nu sunt destule reale, nu inventăm). Textele pentru
