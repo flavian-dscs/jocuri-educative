@@ -232,6 +232,15 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   antrenare, păstrare limitată), secțiunea 7 (documentele PRIMII, ca datele școlii). `public/termeni.html`, secțiunea 3:
   paragraful „Documentele proiectului PRIMII”. Data actualizării: 24 decembrie 2026 (`public/legal/operator.js`).
   **De verificat de un jurist** înainte de folosirea butonului pe documentele școlilor (și o clauză în contractul cu școala).
+  Tot în politică: Render „pe servere din UE (Frankfurt)” (Flavian) și rândul nou ElevenLabs (salutul pe nume din aplicația
+  de acasă primește prenumele copilului; transcrierea verifică doar vocea lui Kooli, nu a copiilor).
+- **📝 Contractul cu școala + anexele GDPR** (Flavian: „un contract între noi și școală, cu anexe de GDPR… să fim safe din
+  toate punctele de vedere”): sursele în `docs/contract-scoli/` (contractul, Anexele 1–7, ghidul, formularul cu datele
+  firmei, două note interne), datele firmei în `docs/contract-scoli/date-furnizor.json` (`{{camp}}` în surse; gol =
+  „[de completat: …]”), arhiva Word: `python3 scripts/contract-scoli.py <dosar>` (pandoc + python-docx, stil A4 în
+  `docs/contract-scoli/stil.docx`). Citările legale sunt verificate doar din surse secundare (legislatie.just.ro nu
+  răspundea pe 24.12.2026): le confirmă juristul. Pachetul „O clasă”: 30 de elevi (Flavian), și în `server/licente.js`
+  (pachetul existent se actualizează singur; licențele deja acordate rămân cum sunt).
 
 ### v129 (publicată pe 24 decembrie 2026)
 - **🏛️ Muzeul meu: cel puțin 200 de exponate în fiecare sală** (Flavian: „200 de exponate reale în fiecare sală, nimic

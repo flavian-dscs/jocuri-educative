@@ -59,6 +59,11 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] **🏛️ Muzeul: cel puțin 200 de exponate în fiecare sală** (gata în v129: 1.623 în total; dinozauri 211, celelalte
   200–204; exponatele fără desen apar cu emoji, lista desenelor e `public/img/muzeu/imagini.json`).
   - [x] Ecran de încărcare animat la fiecare sală; fiecare sală se descarcă doar când e deschisă (v130).
+  - [x] Contractul cu școala + anexele GDPR (`docs/contract-scoli/`, arhiva Word cu `scripts/contract-scoli.py`).
+  - [ ] Flavian completează formularul „Date de completat” (IBAN, reprezentant, emailuri, prețuri) → `date-furnizor.json`.
+  - [ ] Jurist: citește contractul și confirmă citările pe textul oficial (legislatie.just.ro era căzut pe 24.12.2026).
+  - [ ] Înregistrare SEAP/SICAP + catalogul cu pachetele; copie de siguranță în afara serverului (UE); model DPIA și
+    informarea pentru părinți.
   - [x] Termeni + Politica de confidențialitate: documentele PRIMII pot ajunge la Anthropic (persoană împuternicită
     secundară); de verificat de un jurist și de pus o clauză în contractul cu școala (v130).
   - [x] Sălile pe bucăți de câte 50: primele 50 la deschidere, următoarele la derulare (v130; `scripts/muzeu-bucati.mjs`,
