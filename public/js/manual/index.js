@@ -19,6 +19,7 @@ export const NOUTATI = [
   {
     versiune: 131,
     puncte: [
+      '📚 **Poveștile de acasă au povestitori noi**: implicit citește **Povestitoarea**, o voce caldă de femeie, iar la „Cine citește?” se poate alege **Povestitorul**, o voce caldă de bărbat. **Kooli** rămâne și el o alegere.',
       '🌿 **Muzeul meu, sala plantelor**: toate cele 204 exponate au acum desenul lor (copacii, florile, legumele, ciupercile, lichenii și algele). În grila sălii se încarcă miniaturi mici, așa că sala se deschide la fel de repede.',
       '🔄 În aplicația de acasă, în minutul în care instalăm o versiune nouă, ecranul copilului nu mai arată „A apărut o eroare.”: aplicația reîncearcă singură, iar dacă durează, scrie „Aplicația se actualizează chiar acum” și are butonul **🔄 Încearcă din nou**.',
       '🏛️ **Muzeul meu**: pe fișa fiecărui exponat, în toate sălile, sunt butoanele **◀** și **Următorul ▶** (și se poate glisa fișa pe telefon), ca să treceți de la un exponat la altul fără să vă întoarceți în sală. Merg prin exponatele filtrului ales și arată „12 din 200”.',

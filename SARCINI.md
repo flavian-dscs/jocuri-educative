@@ -15,7 +15,10 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   - [x] **Bărbat: Geo** (`flT7eoDJclYSobTEQL4e`), ales de Flavian pe 24.12.
   - [x] Femeie: îi place Liliana Pop (`m8sibQncdwugUFYz7HhA`); a cerut 5 voci asemănătoare ca să compare: ElaR, Ioana,
     Anca, Mădălina, Ama (5 × 380 de credite).
-  - [ ] Flavian alege vocea de femeie → Geo și ea devin povestitorii (B și P) și prima alegere la povești.
+  - [x] **Femeie: Anca** (`GRHbHyXbUO8nF4YexVTa`), aleasă de Flavian pe 24.12 („îmi place mai mult decât Liliana Pop”).
+  - [x] Anca = Povestitoarea (P), Geo = Povestitorul (B); Povestitoarea citește implicit; Kooli rămâne alegere (v131).
+  - [ ] De verificat pe live, după publicare: dacă cheia serverului nu are vocile în cont, ElevenLabs le refuză
+    („Add to my voices” pentru Anca și Geo).
   - Limita noastră de credite ElevenLabs: ridicată de Flavian de la 5.950.000 la 6.000.000 (24.12).
 
 ## 🆕 Cerute de Flavian în seara de 23 decembrie (după publicarea v128)

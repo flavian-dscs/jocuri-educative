@@ -98,6 +98,7 @@ aplicația.”
    - Raportarea
 5. **Biroul școlii (secretariat, contabilitate, personal de proiect)**: vezi articolele de mai jos
    - 💼 Unde sunt în meniu: grupurile „Biroul școlii” și „Contabilitate”, filele de sus (`birou-meniu-grupuri`, v129)
+   - 📚 Cine citește poveștile acasă și cum se schimbă vocea (`familie-povesti-voce`, v131)
    - 📚 Datele de exemplu din Contabilitate: ce sunt, banda, cine le pune și le șterge (`birou-date-exemplu`, v129)
    - 🗄️ Documentele biroului: încărcarea pe categorii și luni, categoriile proprii (`birou-documente-birou`,
      `birou-documente-categorii`)
@@ -206,6 +207,12 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v131 (încă nepublicată)
+- **📚 Povestitori noi la poveștile de acasă** (Flavian, 24.12: „vocea lui Kooli din povești e monotonă”; a ales din
+  mostre): **Povestitoarea = Anca** (`GRHbHyXbUO8nF4YexVTa`), **Povestitorul = Geo** (`flT7eoDJclYSobTEQL4e`), în
+  `server/kooli-voci.json` (P și B), cu setările obișnuite ale vocii, ca în mostre, doar puțin mai rar (0,95). Povestitoarea citește implicit
+  (`public/js/povesti-familie.js`, cheia nouă `je:pov-voce2:<copil>`, ca toți să pornească de la ea); Kooli rămâne
+  alegere. Nimic înregistrat nu s-a șters: cache-ul `voce_text` e pe id-ul vocii, deci înregistrările vechi (Amalia,
+  Leon, Kooli) rămân. Manual: `familie-povesti-voce`.
 - **Copia criptată în alt loc din UE** (pentru primul contract cu o școală): în fiecare zi, după copia de pe disc, platforma
   trimite o copie comprimată și criptată (AES-256-GCM) într-o stocare compatibilă S3 din UE (`server/copie-externa.js`,
   semnătură AWS SigV4 fără biblioteci noi; reîncearcă la fiecare oră; nu trimite de două ori aceeași zi). Pornește doar

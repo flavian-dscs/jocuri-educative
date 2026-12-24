@@ -235,6 +235,22 @@ export default [
     ],
   },
   {
+    id: 'familie-povesti-voce',
+    titlu: 'Cine îi citește copilului poveștile și cum schimb vocea?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'povesti poveste voce vocea povestitoare povestitor kooli citeste noapte buna schimb vocea femeie barbat',
+    pasi: [
+      'Pe ecranul copilului apăsați **📚 Povești** (sau, seara, **🌙 Noapte bună**) și alegeți o carte.',
+      'Implicit citește **Povestitoarea**, o voce caldă de femeie. Sus, la „Cine citește?”, puteți alege **Povestitorul** (o voce caldă de bărbat) sau pe **Kooli**.',
+      'Aplicația ține minte vocea aleasă pentru fiecare copil.',
+    ],
+    note: [
+      'Vocea se aude doar dacă aplicația e conectată la internet; altfel povestea rămâne de citit cu ochii.',
+      'La poveștile de noapte bună, vocea citește puțin mai rar, ca să-l liniștească pe copil.',
+    ],
+  },
+  {
     id: 'familie-promisiune',
     titlu: 'Cum pun o promisiune, un premiu pentru care copilul adună steluțe?',
     roluri: ['parinte'],

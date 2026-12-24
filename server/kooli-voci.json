@@ -1,5 +1,5 @@
 {
-  "_despre": "Vocile lui Kooli (băiat = M, fată = F), aceleași peste tot: turul, ajutorul și întrebările citite. Copilul alege vocea la prima intrare. Schimbi o voce aici → replicile se regenerează cu scripts/voci-kooli.mjs, iar textele citite se refac singure (cache-ul e pe id-ul vocii). Numele se rostește „Kuli” (în text rămâne Kooli; înlocuirea se face doar pentru voce). Povestitorii (P = vocea caldă de femeie, B = vocea caldă de bărbat) citesc doar poveștile; au setările lor, mai calme. Vocile din biblioteca ElevenLabs trebuie adăugate în cont („Add to my voices”) ca să meargă prin API.",
+  "_despre": "Vocile lui Kooli (băiat = M, fată = F), aceleași peste tot: turul, ajutorul și întrebările citite. Copilul alege vocea la prima intrare. Schimbi o voce aici → replicile se regenerează cu scripts/voci-kooli.mjs, iar textele citite se refac singure (cache-ul e pe id-ul vocii). Numele se rostește „Kuli” (în text rămâne Kooli; înlocuirea se face doar pentru voce). Povestitorii (P = vocea caldă de femeie, Anca; B = vocea caldă de bărbat, Geo) citesc doar poveștile, cu setările obișnuite ale vocii, ca în mostrele alese de Flavian, doar puțin mai rar (0,95). Înregistrările vechi (Amalia, Leon) rămân în baza de date: cache-ul e pe id-ul vocii. Vocile din biblioteca ElevenLabs trebuie adăugate în cont („Add to my voices”) ca să meargă prin API.",
   "model": "eleven_multilingual_v2",
   "setari": {
     "stability": 0.35,
@@ -17,25 +17,27 @@
     "nume": "Ailra"
   },
   "P": {
-    "id": "SiPrAOfj9lsJNCulPAR3",
+    "id": "GRHbHyXbUO8nF4YexVTa",
     "nume": "Povestitoarea",
+    "voce": "Anca (aleasă de Flavian pe 24.12.2026; înainte: Amalia, SiPrAOfj9lsJNCulPAR3)",
     "setari": {
-      "stability": 0.6,
-      "similarity_boost": 0.8,
-      "style": 0.3,
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0,
       "use_speaker_boost": true,
-      "speed": 0.92
+      "speed": 0.95
     }
   },
   "B": {
-    "id": "2V7k6GOisfFlHlBdz8ec",
+    "id": "flT7eoDJclYSobTEQL4e",
     "nume": "Povestitorul",
+    "voce": "Geo (ales de Flavian pe 24.12.2026; înainte: Leon Ciobanu, 2V7k6GOisfFlHlBdz8ec)",
     "setari": {
-      "stability": 0.6,
-      "similarity_boost": 0.8,
-      "style": 0.3,
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0,
       "use_speaker_boost": true,
-      "speed": 0.92
+      "speed": 0.95
     }
   },
   "D": {

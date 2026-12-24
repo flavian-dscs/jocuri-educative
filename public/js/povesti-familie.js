@@ -1,17 +1,20 @@
 // 📚 Poveștile din aplicația familiei: cărți animate citite cu voce, apoi întrebări (steluțe și bănuți),
 // și 🌙 poveștile de noapte bună, pornite de părinte: se citesc singure, pe întuneric, iar din ecran nu se
 // iese decât cu PIN-ul părintelui.
-// Cine citește: Kooli (implicit, vocea aleasă de copil), Povestitoarea sau Povestitorul (voci calde, mature).
+// Cine citește: Povestitoarea (implicit, Anca), Povestitorul (Geo) sau Kooli (vocea aleasă de copil).
+// Alegerea se ține minte pe copil (`je:pov-voce2:<id>`; cheia nouă, ca toți să pornească cu Povestitoarea).
 // Vocile vin de pe server (ElevenLabs, păstrate după prima citire); vocea dispozitivului NU se folosește:
 // fără voce pe server, povestea rămâne de citit cu ochii (și spunem asta).
 import { h } from './ui.js';
 import { cartiClasa, DIFICULTATI } from './carti/index.js';
 
+// Povestitoarea (Anca) citește implicit; Povestitorul (Geo) și Kooli se aleg din butoane (Flavian, 24.12.2026).
 const VOCI = {
+  P: { ic: '👩', nume: 'Povestitoarea', desc: 'Voce caldă de femeie' },
+  B: { ic: '👨', nume: 'Povestitorul', desc: 'Voce caldă de bărbat' },
   K: { ic: null, nume: 'Kooli', desc: 'Prietenul tău' }, // Kooli apare cu poza lui (pozaKooli), nu cu un emoji
-  P: { ic: '👩‍🦳', nume: 'Povestitoarea', desc: 'Voce caldă de femeie' },
-  B: { ic: '👨‍🦳', nume: 'Povestitorul', desc: 'Voce caldă de bărbat' },
 };
+const VOCE_IMPLICITA = 'P';
 const CLASE = { 0: 'CP', 1: 'I', 2: 'a II-a', 3: 'a III-a', 4: 'a IV-a' };
 const FUNDALURI = {
   noapte: ['#0d1b3d', '#233a6e'], padure: ['#0f2a22', '#24523f'], mare: ['#0b2440', '#1e4f7a'],
@@ -60,14 +63,14 @@ const asteapta = (ms) => new Promise((ok) => setTimeout(ok, ms));
 // ------------------------------------------------------------------ vocea
 const voceAleasa = (c) => {
   try {
-    return VOCI[localStorage.getItem(`je:pov-voce:${c.id}`)] ? localStorage.getItem(`je:pov-voce:${c.id}`) : 'K';
+    return VOCI[localStorage.getItem(`je:pov-voce2:${c.id}`)] ? localStorage.getItem(`je:pov-voce2:${c.id}`) : VOCE_IMPLICITA;
   } catch {
-    return 'K';
+    return VOCE_IMPLICITA;
   }
 };
 const salveazaVocea = (c, v) => {
   try {
-    localStorage.setItem(`je:pov-voce:${c.id}`, v);
+    localStorage.setItem(`je:pov-voce2:${c.id}`, v);
   } catch {}
 };
 
