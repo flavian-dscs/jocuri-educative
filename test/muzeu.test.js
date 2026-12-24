@@ -149,3 +149,25 @@ test('ilustrațiile muzeului: lista e la zi, fișierele sunt mici, exponatele f�
     }
   }
 });
+
+test('muzeul pe bucăți: bucățile de câte 50 sunt la zi cu sălile și le acoperă întregi', async () => {
+  const path = require('node:path');
+  const { execFileSync } = require('node:child_process');
+  execFileSync(process.execPath, [path.join(__dirname, '../scripts/muzeu-bucati.mjs'), '--verifica']);
+  const { bucati, MARIME } = await import('../scripts/muzeu-bucati.mjs');
+  const fis = bucati();
+  const { SALI } = require('../server/muzeu');
+  for (const s of SALI) {
+    const lista = s.id === 'dinozauri' ? require(`../public/js/${s.fisier}`).specii : require(`../public/js/${s.fisier}`).exponate;
+    const idx = JSON.parse(fis[`${s.id}-index.json`]);
+    assert.equal(idx.total, lista.length, `${s.id}: totalul`);
+    assert.equal(idx.bucati, Math.ceil(lista.length / MARIME));
+    const ids = [];
+    for (let k = 1; k <= idx.bucati; k++) {
+      const b = JSON.parse(fis[`${s.id}-${k}.json`]).exponate;
+      assert.ok(b.length <= MARIME && b.length > 0);
+      ids.push(...b.map((x) => x.id));
+    }
+    assert.deepEqual(ids, lista.map((x) => x.id), `${s.id}: bucățile au toate exponatele, în ordine`);
+  }
+});

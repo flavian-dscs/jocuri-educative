@@ -167,13 +167,17 @@ const CSS = `
 @keyframes mzPlut { 0% { transform:translateY(0) rotate(-10deg); opacity:0; } 15% { opacity:1; } 85% { opacity:1; } 100% { transform:translateY(-250px) rotate(12deg); opacity:0; } }
 @keyframes mzSalt { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-6px); } }
 @keyframes mzLuc { to { background-position:-200% 0; } }
+.mz-mai { display:flex; justify-content:center; align-items:center; gap:8px; padding:16px 0 26px; font-weight:800; color:#065f46; min-height:24px; }
+.mz-mai .rotita { width:22px; height:22px; border-radius:50%; border:4px solid #bbf7d0; border-top-color:#16a34a; animation:mzRot .8s linear infinite; }
+@keyframes mzRot { to { transform:rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .mz *, .mz-bravo *, .mz-inc * { animation:none !important; } .mz-inc .canat { display:none; } }
 `;
 let stil = false;
 const puneStil = () => stil || ((stil = true), document.head.append(Object.assign(document.createElement('style'), { textContent: CSS })));
 
 // ------------------------------------------------------------ încărcarea unei săli (cu ecran animat)
-// Fiecare sală își descarcă datele doar când copilul o deschide (câte ~0,5 MB), nu toate odată.
+// O sală se descarcă pe bucăți de câte 50 de exponate (scripts/muzeu-bucati.mjs): la deschidere cuprinsul și primele
+// 50, apoi câte 50 când copilul derulează spre capătul listei. Nu toate sălile odată, nici o sală întreagă odată.
 let laProgres = null; // (fracțiune 0..1) => void, pus de ecranul de încărcare
 async function citesteJson(url) {
   const r = await fetch(url);
@@ -189,7 +193,7 @@ async function citesteJson(url) {
     if (done) break;
     bucati.push(value);
     n += value.length;
-    laProgres?.(tot ? n / tot : 1 - Math.exp(-n / 260_000));
+    laProgres?.(tot ? n / tot : 1 - Math.exp(-n / 70_000));
   }
   const tot2 = new Uint8Array(n);
   let o = 0;
@@ -257,12 +261,81 @@ const imagini = () => (IMAGINI ??= fetch('/img/muzeu/imagini.json').then((r) => 
   .then((d) => Object.fromEntries(Object.entries(d).map(([sala, l]) => [sala, new Set(l)]))));
 const areImagine = (im, sala, id) => im[sala]?.has(id);
 
-let DATE = null;
-async function specii() {
-  DATE ??= Promise.all([citesteJson('/js/dinozauri/specii.json'), imagini()])
-    .then(([d, im]) => d.specii.map((sp) => ({ img: areImagine(im, 'dinozauri', sp.id) ? `/img/muzeu/dinozauri/${sp.id}.webp` : null, ...sp })))
-    .catch((e) => { DATE = null; throw e; }); // fără internet: data viitoare se încearcă din nou
-  return DATE;
+// fiecare exponat are ilustrația lui (640×640, webp), în public/img/muzeu/<sala>/<exponat>.webp; altfel emoji-ul
+const cuPoza = (id, im) => (id === 'dinozauri'
+  ? (sp) => ({ img: areImagine(im, 'dinozauri', sp.id) ? `/img/muzeu/dinozauri/${sp.id}.webp` : null, ...sp })
+  : (x) => ({ img: areImagine(im, id, x.id) ? `/img/muzeu/${id}/${x.id}.webp` : null, ...x }));
+
+/**
+ * Sala, încărcată pe bucăți: { id, info (nume, categorii, total, bucati…), exponate (cele venite până acum, aceeași listă
+ * care crește), incarcate, maiSunt() }. `deschide(S)` aduce cuprinsul și prima bucată, `maiMulte(S)` următoarea,
+ * `toateExponatele(S)` restul (pentru jocurile care au nevoie de tot pachetul).
+ */
+const SALI_DATE = new Map();
+function salaDate(id) {
+  if (!SALI_DATE.has(id)) SALI_DATE.set(id, { id, info: null, exponate: [], incarcate: 0, inCurs: null, maiSunt() { return !this.info || this.incarcate < this.info.bucati; } });
+  return SALI_DATE.get(id);
+}
+async function deschide(S) {
+  S.info ??= await citesteJson(`/js/muzeu/bucati/${S.id}-index.json`);
+  if (!S.incarcate) await maiMulte(S);
+  return S;
+}
+async function maiMulte(S) {
+  if (!S.info) await deschide(S);
+  if (!S.maiSunt()) return false;
+  // o singură cerere odată; dacă pică (fără internet), se poate încerca din nou
+  S.inCurs ??= Promise.all([citesteJson(`/js/muzeu/bucati/${S.id}-${S.incarcate + 1}.json`), imagini()])
+    .then(([b, im]) => { S.exponate.push(...b.exponate.map(cuPoza(S.id, im))); S.incarcate++; })
+    .finally(() => { S.inCurs = null; });
+  await S.inCurs;
+  return true;
+}
+async function toateExponatele(S) {
+  while (await maiMulte(S));
+  return S.exponate;
+}
+
+/**
+ * Grila sălii: arată exponatele venite și, la capăt, „Se aduc alte exponate…”. Când copilul ajunge aproape de capăt
+ * (sau un filtru lasă puține pe ecran), aduce următoarea bucată și redesenează.
+ */
+function grilaPeBucati(S, potrivit, card) {
+  const grila = h('div', { class: 'mz-grila' });
+  const capat = h('div', { class: 'mz-mai', role: 'status' });
+  const cutie = h('div', {}, grila, capat);
+  let ocupat = false;
+  let obs = null;
+  const aproape = () => capat.isConnected && capat.getBoundingClientRect().top < innerHeight + 900;
+  async function urmatoarea() {
+    if (ocupat || !S.maiSunt()) return;
+    ocupat = true;
+    capat.replaceChildren(h('span', { class: 'rotita' }), ' Se aduc alte exponate…');
+    try {
+      await maiMulte(S);
+      deseneaza();
+    } catch {
+      capat.replaceChildren(h('button', { class: 'f-btn alb', onclick: () => urmatoarea() }, '🔄 Nu s-au putut aduce. Încearcă din nou'));
+      ocupat = false;
+      return;
+    }
+    ocupat = false;
+    if (aproape()) urmatoarea(); // încă e loc pe ecran (sau filtrul a lăsat puține): mai aducem
+  }
+  function deseneaza() {
+    grila.replaceChildren(...S.exponate.filter(potrivit()).map(card));
+    if (S.maiSunt()) capat.replaceChildren(h('span', { class: 'rotita' }), ' Se aduc alte exponate…');
+    else capat.replaceChildren(grila.children.length ? '' : 'Niciun exponat aici.');
+    if (!obs && 'IntersectionObserver' in window) {
+      obs = new IntersectionObserver((e) => {
+        if (!capat.isConnected) return obs.disconnect(); // copilul a plecat din sală
+        if (e.some((x) => x.isIntersecting)) urmatoarea();
+      }, { rootMargin: '0px 0px 900px 0px' });
+      obs.observe(capat);
+    }
+    requestAnimationFrame(() => aproape() && urmatoarea());
+  }
+  return { el: cutie, deseneaza };
 }
 
 // ------------------------------------------------------------ ajutoare: imagine, mărimi, texte
@@ -432,35 +505,41 @@ const FILTRE = [['toti', 'Toți'], ['romania', '🇷🇴 Din România'], ['carni
 let filtru = 'toti';
 async function salaDinozauri(c, u, s = { id: 'dinozauri', icon: '🦖', nume: 'Dinozaurii' }) {
   puneStil();
-  let toate;
+  const S = salaDate('dinozauri');
   let st;
   try {
-    const rez = await cuIncarcare(c, u, s, Promise.all([specii(), u.api(`/copii/${c.id}/muzeu`)]));
+    const rez = await cuIncarcare(c, u, s, Promise.all([deschide(S), u.api(`/copii/${c.id}/muzeu`)]));
     if (!rez) return; // copilul s-a întors în hol
-    [toate, st] = rez;
+    st = rez[1];
   } catch (e) {
     return u.pagina(h('div', { class: 'mz' }, h('p', {}, e.message), h('button', { class: 'f-btn', onclick: () => muzeuEcran(c, u) }, '← Muzeul')));
   }
+  const toate = S.exponate; // crește pe măsură ce vin bucățile
   const vitrina = st.sali.find((s) => s.id === 'dinozauri').vitrina;
-  const grila = h('div', { class: 'mz-grila' });
   const filtre = h('div', { class: 'mz-filtre' });
-  const potrivit = (sp) => ({ toti: true, romania: sp.din_romania, carnivor: sp.dinozaur && sp.hrana === 'carnivor', ierbivor: sp.dinozaur && sp.hrana === 'ierbivor', nu: !sp.dinozaur }[filtru]);
+  const potrivit = () => (sp) => ({ toti: true, romania: sp.din_romania, carnivor: sp.dinozaur && sp.hrana === 'carnivor', ierbivor: sp.dinozaur && sp.hrana === 'ierbivor', nu: !sp.dinozaur }[filtru]);
+  const G = grilaPeBucati(S, potrivit, (sp) => h('button', { class: `mz-exp ${vitrina[sp.id] ? 'vazut' : ''}`, onclick: () => fisa(c, u, sp, toate) },
+    sp.din_romania ? h('span', { class: 'ro' }, '🇷🇴') : null, poza(sp, 46), h('small', {}, sp.nume_scurt),
+    h('span', { class: 'st' }, vitrina[sp.id] ? '⭐'.repeat(vitrina[sp.id]) : '·')));
   function deseneaza() {
     filtre.replaceChildren(...FILTRE.map(([k, t]) => h('button', { class: k === filtru ? 'ales' : '', onclick: () => ((filtru = k), deseneaza()) }, t)));
-    grila.replaceChildren(...toate.filter(potrivit).map((sp) => h('button', { class: `mz-exp ${vitrina[sp.id] ? 'vazut' : ''}`, onclick: () => fisa(c, u, sp, toate) },
-      sp.din_romania ? h('span', { class: 'ro' }, '🇷🇴') : null, poza(sp, 46), h('small', {}, sp.nume_scurt),
-      h('span', { class: 'st' }, vitrina[sp.id] ? '⭐'.repeat(vitrina[sp.id]) : '·'))));
+    G.deseneaza();
   }
-  deseneaza();
+  // jocurile au nevoie de tot pachetul: restul speciilor se aduc abia când copilul alege un joc
+  const joc = (porneste) => async () => {
+    const tot = await cuIncarcare(c, u, s, toateExponatele(S)).catch((e) => (alert(e.message), null));
+    if (tot) porneste(c, u, tot);
+  };
   const n = Object.keys(vitrina).length;
   u.pagina(h('div', { class: 'mz' },
     h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => muzeuEcran(c, u) }, '← Muzeul'), h('h1', {}, '🦖 Lumea dinozaurilor'), h('span', {})),
-    ghid(c, 'labo', n ? `Ai ${n === 1 ? 'un exponat' : cu(n, 'exponate')} din ${toate.length} în vitrina ta. Atinge un dinozaur nou ca să-l cunoști, sau hai la un joc!` : SALUT_LABO, { auto: 'dino' }),
+    ghid(c, 'labo', n ? `Ai ${n === 1 ? 'un exponat' : cu(n, 'exponate')} din ${S.info.total} în vitrina ta. Atinge un dinozaur nou ca să-l cunoști, sau hai la un joc!` : SALUT_LABO, { auto: 'dino' }),
     h('div', { class: 'mz-jocuri' },
-      h('button', { onclick: () => duelUriasi(c, u, toate) }, '🃏 Duelul uriașilor'),
-      h('button', { onclick: () => ceMaiMare(c, u, toate) }, '📏 Cine e mai mare?'),
-      h('button', { onclick: () => avantaj(c, u, toate) }, '🤔 Cine ar avea avantajul?')),
-    filtre, grila));
+      h('button', { onclick: joc(duelUriasi) }, '🃏 Duelul uriașilor'),
+      h('button', { onclick: joc(ceMaiMare) }, '📏 Cine e mai mare?'),
+      h('button', { onclick: joc(avantaj) }, '🤔 Cine ar avea avantajul?')),
+    filtre, G.el));
+  deseneaza();
 }
 
 /** Bara „la scară”: specia (sau speciile) lângă un copil. */
@@ -550,47 +629,40 @@ function rezultat(c, u, sp, toate, bune, total, r) {
 }
 
 // ------------------------------------------------------------ celelalte săli (animale, plante, spațiu…): același fel de exponate
-const SALI_DATE = new Map();
-const dateSala = (id) => {
-  // fiecare exponat are ilustrația lui (640×640, webp), în public/img/muzeu/<sala>/<exponat>.webp; emoji-ul rămâne de rezervă
-  if (!SALI_DATE.has(id)) SALI_DATE.set(id, Promise.all([citesteJson(`/js/muzeu/${id}.json`), imagini()])
-    .then(([d, im]) => ({ ...d, exponate: d.exponate.map((x) => ({ img: areImagine(im, id, x.id) ? `/img/muzeu/${id}/${x.id}.webp` : null, ...x })) }))
-    .catch((e) => { SALI_DATE.delete(id); throw e; })); // fără internet: data viitoare se încearcă din nou
-  return SALI_DATE.get(id);
-};
 const filtruSala = {};
 /** O sală a muzeului: ghidul, jocul „Cine sunt eu?”, filtrele și vitrina. */
 async function salaMuzeu(c, u, id, s = null) {
   puneStil();
-  let d;
+  const S = salaDate(id);
   let st;
   try {
-    const rez = await cuIncarcare(c, u, s || { id, icon: SCENA_SALA[id]?.[0] }, Promise.all([dateSala(id), u.api(`/copii/${c.id}/muzeu`)]));
+    const rez = await cuIncarcare(c, u, s || { id, icon: SCENA_SALA[id]?.[0] }, Promise.all([deschide(S), u.api(`/copii/${c.id}/muzeu`)]));
     if (!rez) return; // copilul s-a întors în hol
-    [d, st] = rez;
+    st = rez[1];
   } catch (e) {
     return u.pagina(h('div', { class: 'mz' }, h('p', {}, e.message), h('button', { class: 'f-btn', onclick: () => muzeuEcran(c, u) }, '← Muzeul')));
   }
   const vitrina = st.sali.find((s) => s.id === id)?.vitrina || {};
-  const toate = d.exponate;
-  const grila = h('div', { class: 'mz-grila' });
+  // d: sala, ca înainte (nume, ghid, categorii…); d.exponate e lista care crește pe măsură ce vin bucățile
+  const d = { ...S.info, exponate: S.exponate };
   const filtre = h('div', { class: 'mz-filtre' });
-  const optiuni = [['toti', 'Toate'], ...(toate.some((x) => x.din_romania) ? [['romania', '🇷🇴 Din România']] : []), ...d.categorii];
+  const optiuni = [['toti', 'Toate'], ...(S.info.din_romania ? [['romania', '🇷🇴 Din România']] : []), ...d.categorii];
   filtruSala[id] ??= 'toti';
-  const potrivit = (x) => (filtruSala[id] === 'toti' ? true : filtruSala[id] === 'romania' ? x.din_romania : x.categorie === filtruSala[id]);
+  const potrivit = () => (x) => (filtruSala[id] === 'toti' ? true : filtruSala[id] === 'romania' ? x.din_romania : x.categorie === filtruSala[id]);
+  const G = grilaPeBucati(S, potrivit, (x) => h('button', { class: `mz-exp ${vitrina[x.id] ? 'vazut' : ''}`, onclick: () => fisaMuzeu(c, u, d, x) },
+    x.din_romania ? h('span', { class: 'ro' }, '🇷🇴') : null, poza(x, 46), h('small', {}, x.nume),
+    h('span', { class: 'st' }, vitrina[x.id] ? '⭐'.repeat(vitrina[x.id]) : '·')));
   function deseneaza() {
     filtre.replaceChildren(...optiuni.map(([k, t]) => h('button', { class: k === filtruSala[id] ? 'ales' : '', onclick: () => ((filtruSala[id] = k), deseneaza()) }, t)));
-    grila.replaceChildren(...toate.filter(potrivit).map((x) => h('button', { class: `mz-exp ${vitrina[x.id] ? 'vazut' : ''}`, onclick: () => fisaMuzeu(c, u, d, x) },
-      x.din_romania ? h('span', { class: 'ro' }, '🇷🇴') : null, poza(x, 46), h('small', {}, x.nume),
-      h('span', { class: 'st' }, vitrina[x.id] ? '⭐'.repeat(vitrina[x.id]) : '·'))));
+    G.deseneaza();
   }
-  deseneaza();
   const n = Object.keys(vitrina).length;
   u.pagina(h('div', { class: 'mz' },
     h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => (Kooli.cititor.opreste(), muzeuEcran(c, u)) }, '← Muzeul'), h('h1', {}, `${d.icon} ${d.nume}`), h('span', {})),
-    ghid(c, d.ghid, n ? `Ai ${n === 1 ? 'un exponat' : cu(n, 'exponate')} din ${toate.length} în vitrina ta. Atinge unul nou ca să-l cunoști, sau hai la ghicitori!` : d.salut, { auto: id }),
+    ghid(c, d.ghid, n ? `Ai ${n === 1 ? 'un exponat' : cu(n, 'exponate')} din ${S.info.total} în vitrina ta. Atinge unul nou ca să-l cunoști, sau hai la ghicitori!` : d.salut, { auto: id }),
     h('div', { class: 'mz-jocuri' }, h('button', { onclick: () => cineSunt(c, u, d) }, '❓ Cine sunt eu?')),
-    filtre, grila));
+    filtre, G.el));
+  deseneaza();
 }
 
 function fisaMuzeu(c, u, d, x) {

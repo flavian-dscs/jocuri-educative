@@ -19,7 +19,7 @@ export const NOUTATI = [
   {
     versiune: 130,
     puncte: [
-      '🏛️ Acasă, în **Muzeul meu**, fiecare sală se încarcă abia când copilul o deschide (nu toate odată), iar cât așteaptă vede ușa muzeului deschizându-se, ghidul sălii, exponatele care plutesc și o bară care arată cât mai e. A doua oară, sala se deschide imediat. Dacă se răzgândește, „← Muzeul” îl întoarce în hol.',
+      '🏛️ Acasă, **Muzeul meu se deschide mult mai repede**: fiecare sală aduce întâi primele 50 de exponate, iar următoarele 50 vin singure când copilul derulează spre capătul listei (jos apare „Se aduc alte exponate…”). Cât se deschide sala, copilul vede ușa muzeului deschizându-se, ghidul sălii, exponatele care plutesc și o bară care arată cât mai e. A doua oară, sala se deschide imediat; „← Muzeul” îl întoarce în hol.',
     ],
   },
   {

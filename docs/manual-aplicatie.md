@@ -212,7 +212,15 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   progres din octeții primiți), apoi rămân în memorie; dacă durează peste 0,2 s, apare ecranul: ușa care se deschide cu
   iconița sălii, ghidul sălii, 6 exponate care plutesc, mesaje care se schimbă („Se aprind luminile în vitrine…”) și bara
   de progres. „← Muzeul” anulează intrarea; fără internet, sala se poate redeschide (încărcarea eșuată nu rămâne ținută
-  minte). Fără animații pentru cine a cerut „mișcare redusă”. Categoria „Nu e plantă” rămâne cu coral, burete, anemonă
+  minte). Fără animații pentru cine a cerut „mișcare redusă”.
+  **Pe bucăți de câte 50** (Flavian: „7 secunde nu e ok… primele 50 de exponate și, când ajunge cu scroll-ul la ultimele,
+  următoarele 50”): `scripts/muzeu-bucati.mjs` scrie `public/js/muzeu/bucati/<sala>-index.json` (nume, ghid, categorii,
+  total) și `<sala>-1.json`, `-2`… (câte 50, în ordinea sălii); fișierele întregi rămân sursa (server, scripturi). La
+  deschidere: cuprinsul + primele 50 (~29 KB comprimat la plante, față de ~114 KB sala întreagă; pe internet foarte lent,
+  3 s în loc de 7). La derulare (cu ~900 px înainte de capăt): următoarele 50, cu „Se aduc alte exponate…”; un filtru cu
+  puține potriviri aduce singur bucăți până se umple ecranul. Jocurile dinozaurilor (duel, „Cine e mai mare?”,
+  „Cine ar avea avantajul?”) aduc restul speciilor abia la apăsare. După ce se schimbă o sală:
+  `node scripts/muzeu-bucati.mjs` (testul `test/muzeu.test.js` pică dacă bucățile nu sunt la zi). Categoria „Nu e plantă” rămâne cu coral, burete, anemonă
   (Flavian: „lasă așa”).
 - **🤖 PRIMII, textele pentru școli:** nu mai pomenesc asistentul AI (pagina „Documente generate”, articolele
   manualului, „Ce e nou” v129, Kooli); documentul rămâne „pregătit și verificat de echipa sKOOLplay”.
