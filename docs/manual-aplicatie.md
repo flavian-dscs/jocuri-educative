@@ -205,7 +205,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
-### v130 (încă nepublicată)
+### v130 (publicată pe 24 decembrie 2026)
 - **🏛️ Muzeul: ecran de încărcare pentru fiecare sală** (Flavian: „pui un loader cu animație ceva frumos, ca utilizatorul
   să nu se plictisească; încarci la fiecare sală de muzeu, nu le încerci pe toate odată”). Sălile au acum ~0,5 MB fiecare
   (dinozaurii ~0,2 MB). `public/js/muzeu.js`: datele unei săli se descarcă doar la deschiderea ei (`citesteJson`, cu
