@@ -2,6 +2,17 @@
 
 Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul lucrurilor de făcut.
 
+## 🎙️ Vocea poveștilor (cerută pe 24 decembrie 2026)
+
+- [ ] Flavian: „vocea lui Kooli din povești e monotonă; trebuie o voce blândă, caldă, mai în vârstă, de femeie și de
+  bărbat”. Poveștile pornesc acum cu vocea lui Kooli (Dede, cu setările vioaie ale replicilor scurte); în cititor se pot
+  alege deja Povestitoarea (Amalia) și Povestitorul (Leon Ciobanu). **Kooli rămâne o alegere și nu se șterge nimic din
+  ce s-a înregistrat** (cerut de Flavian).
+  - [x] Mostre de ~1 min din „Ariciul Tudorel și frunza cea moale”: Leon Ciobanu, Vasile Poenaru, Amalia, Corina Ioana
+    (o generare pe voce, 4 × 380 de credite).
+  - [ ] Flavian alege vocea de femeie și cea de bărbat → devin povestitorii (P și B) și prima alegere la povești.
+  - Limita noastră de credite ElevenLabs: ridicată de Flavian de la 5.950.000 la 6.000.000 (24.12).
+
 ## 🆕 Cerute de Flavian în seara de 23 decembrie (după publicarea v128)
 - [x] **„⬇️ Toate orele” (Plata cu ora) a blocat aplicația** („stă în gând”, apoi „litere chinezești”). Cauza: butoanele
   de descărcare erau linkuri simple spre `/api/…csv`; serverul răspunde în 1–8 ms, dar unde `download` nu e respectat
