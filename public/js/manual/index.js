@@ -20,6 +20,7 @@ export const NOUTATI = [
     versiune: 130,
     puncte: [
       '🏛️ Acasă, **Muzeul meu se deschide mult mai repede**: fiecare sală aduce întâi primele 50 de exponate, iar următoarele 50 vin singure când copilul derulează spre capătul listei (jos apare „Se aduc alte exponate…”). Cât se deschide sala, copilul vede ușa muzeului deschizându-se, ghidul sălii, exponatele care plutesc și o bară care arată cât mai e. A doua oară, sala se deschide imediat; „← Muzeul” îl întoarce în hol.',
+      '📄 **Termenii și condițiile** și **Politica de confidențialitate** spun acum clar ce se întâmplă cu documentele încărcate în secțiunea PRIMII (contracte, anexe): pot conține date personale, școala răspunde de ele, iar pentru pregătirea documentelor cerute echipa sKOOLplay poate folosi un furnizor de inteligență artificială (Anthropic), ca persoană împuternicită secundară. Vă rugăm să nu încărcați date de care proiectul nu are nevoie (de exemplu CNP-uri).',
     ],
   },
   {

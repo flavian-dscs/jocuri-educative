@@ -59,6 +59,8 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] **🏛️ Muzeul: cel puțin 200 de exponate în fiecare sală** (gata în v129: 1.623 în total; dinozauri 211, celelalte
   200–204; exponatele fără desen apar cu emoji, lista desenelor e `public/img/muzeu/imagini.json`).
   - [x] Ecran de încărcare animat la fiecare sală; fiecare sală se descarcă doar când e deschisă (v130).
+  - [x] Termeni + Politica de confidențialitate: documentele PRIMII pot ajunge la Anthropic (persoană împuternicită
+    secundară); de verificat de un jurist și de pus o clauză în contractul cu școala (v130).
   - [x] Sălile pe bucăți de câte 50: primele 50 la deschidere, următoarele la derulare (v130; `scripts/muzeu-bucati.mjs`,
     de rulat după orice schimbare într-o sală).
   - [x] „Nu e plantă” rămâne cu coral, burete, anemonă (Flavian: „lasă așa”).

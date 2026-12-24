@@ -224,6 +224,14 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   (Flavian: „lasă așa”).
 - **🤖 PRIMII, textele pentru școli:** nu mai pomenesc asistentul AI (pagina „Documente generate”, articolele
   manualului, „Ce e nou” v129, Kooli); documentul rămâne „pregătit și verificat de echipa sKOOLplay”.
+- **📄 Termeni și confidențialitate: documentele PRIMII** (Flavian: „treci în termeni și condiții, ca să fim acoperiți”).
+  `public/confidentialitate.html`: secțiunea 2 (documentele PRIMII sunt ale școlii; școala e operator, noi persoană
+  împuternicită; încărcarea autorizează furnizorii din secțiunea 6, inclusiv AI-ul, ca persoană împuternicită secundară,
+  art. 28 alin. (2) GDPR), secțiunea 3 (documentele pot conține date personale; rugămintea să nu se încarce CNP-uri; „Nu
+  cerem CNP…” în loc de „nu păstrăm”), secțiunea 6 (rând nou Anthropic pentru ciornele PRIMII: ce ajunge la el, fără
+  antrenare, păstrare limitată), secțiunea 7 (documentele PRIMII, ca datele școlii). `public/termeni.html`, secțiunea 3:
+  paragraful „Documentele proiectului PRIMII”. Data actualizării: 24 decembrie 2026 (`public/legal/operator.js`).
+  **De verificat de un jurist** înainte de folosirea butonului pe documentele școlilor (și o clauză în contractul cu școala).
 
 ### v129 (publicată pe 24 decembrie 2026)
 - **🏛️ Muzeul meu: cel puțin 200 de exponate în fiecare sală** (Flavian: „200 de exponate reale în fiecare sală, nimic
