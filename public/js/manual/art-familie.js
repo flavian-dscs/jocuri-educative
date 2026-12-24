@@ -285,12 +285,15 @@ export default [
     titlu: 'Unde găsesc ajutorul în aplicația pentru acasă?',
     roluri: ['parinte'],
     pagini: [],
-    cuvinte: 'ajutor manual cum fac intrebari clip tutorial kooli explicatii',
+    cuvinte: 'ajutor manual cum fac intrebari clip tutorial kooli explicatii eroare a aparut o eroare se actualizeaza incearca din nou',
     pasi: [
       'În **👪 Zona părintelui**, sus, apăsați **📘 Ajutor**. Înainte de a avea cont, apăsați **📘 Cum încep?** pe ecranul de intrare.',
       'Căutați ce vă trebuie sau deschideți întrebarea din listă.',
       'La întrebările importante, apăsați **▶️ Vezi clipul**: un clip scurt cu pașii pe ecran, făcut pe o familie de probă.',
     ],
-    note: ['Îl puteți întreba și pe Kooli, din colțul ecranului, sau ne puteți scrie la contact@digitalitysmart.ro.'],
+    note: [
+      'Îl puteți întreba și pe Kooli, din colțul ecranului, sau ne puteți scrie la contact@digitalitysmart.ro.',
+      'Dacă apare „Aplicația se actualizează chiar acum”, instalăm o versiune nouă (durează cam un minut). Aplicația reîncearcă singură câteva secunde; dacă mesajul rămâne, apăsați „🔄 Încearcă din nou” peste un minut. Nu se pierde nimic din ce a lucrat copilul.',
+    ],
   },
 ];

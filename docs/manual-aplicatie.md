@@ -206,6 +206,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v131 (încă nepublicată)
+- **🔄 „A apărut o eroare.” la întoarcerea din Scriem** (Flavian, captură la 13:21): era minutul în care Render instala
+  v130 (502 de la Render, fără JSON). `api()` din `public/js/familie.js`: o citire (GET) cu 502/503/504 fără mesajul
+  nostru se reîncearcă de 4 ori (1,5 s, 3 s, 4,5 s, 6 s); trimiterile nu (să nu se dubleze). Mesajul devine „Aplicația se
+  actualizează chiar acum. Mai încearcă peste un minut.” (și în `lectie-animata.js`); ecranul de eroare de acasă are
+  „🔄 Încearcă din nou”. Manual: nota din `familie-ajutor`.
 - **🏛️ Muzeul: ◀ / Următorul ▶ pe fișa exponatului** (Flavian: „vreau buton de next, să trec la următorul animal, la fel
   la orice sală din muzeu”). `public/js/muzeu.js`: `navFisa` + `vecin` (ordinea sălii, cu filtrul ales, ținut în
   `FILTRU_NAV` de grila sălii); „Următorul” aduce singur bucata următoare de 50; poziția „12 din 200”; glisat
