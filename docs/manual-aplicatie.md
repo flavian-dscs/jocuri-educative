@@ -234,6 +234,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   **De verificat de un jurist** înainte de folosirea butonului pe documentele școlilor (și o clauză în contractul cu școala).
   Tot în politică: Render „pe servere din UE (Frankfurt)” (Flavian) și rândul nou ElevenLabs (salutul pe nume din aplicația
   de acasă primește prenumele copilului; transcrierea verifică doar vocea lui Kooli, nu a copiilor).
+- **🔍 Căutare în lista lecțiilor animate** (Flavian: „vreau să adaugi search bar la lecții aici”): `alegeLectia` din
+  `public/js/lectie-animata.js` are o bară de căutare (titlu + materie + mascotă, fără diacritice, toate cuvintele),
+  combinată cu filtrul „Clasa ta / Toate lecțiile”; fără rezultate, un mesaj (la clasa aleasă: îndemn spre „Toate lecțiile”).
 - **⚡ Kooli Fulger: toate episoadele pe perioada testării** (Flavian: „deschide toate episoadele acum pe test”).
   `/api/testare` spune dacă platforma e în testare (`PENTRU_TESTARE` din `server/cufar.js`, adică `CUFAR_TREPTAT` nepornit),
   iar `raftBenzi` deschide atunci toate cele 10 episoade, cu nota „🧪 Pe perioada testării…”. La lansare (`CUFAR_TREPTAT=1`)
