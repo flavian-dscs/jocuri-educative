@@ -64,7 +64,7 @@ test('capitolul pentru părinți: articolele aplicației de acasă, butoanele ca
   for (const id of ['familie-cont-nou', 'familie-pin', 'familie-timp', 'familie-setari-joc', 'familie-premium', 'familie-duel', 'familie-prieteni', 'familie-harta', 'familie-banuti']) assert.ok(ale.some((a) => a.id === id), `lipsește ${id}`);
   // fiecare buton numit cu **…** într-un pas există în aplicația familiei (scris la fel)
   const dir = path.join(__dirname, '..', 'public');
-  const surse = ['js/familie.js', 'js/ajutor-familie.js'].map((f) => fs.readFileSync(path.join(dir, f), 'utf8')).join('\n');
+  const surse = ['js/familie.js', 'js/ajutor-familie.js', 'js/muzeu.js'].map((f) => fs.readFileSync(path.join(dir, f), 'utf8')).join('\n');
   const curat = (t) => t.replace(/^[„"]|[”"]$/g, '').trim();
   const lipsa = [];
   for (const a of ale) for (const p of a.pasi) for (const m of p.matchAll(/\*\*(.+?)\*\*/g)) {

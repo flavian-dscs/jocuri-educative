@@ -218,6 +218,23 @@ export default [
     ],
   },
   {
+    id: 'familie-muzeu',
+    titlu: 'Cum vizitează copilul 🏛️ Muzeul meu și cum trece de la un exponat la altul?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'muzeu muzeul meu sala sali exponat exponate dinozauri animale plante spatiu urmatorul inapoi next fisa vitrina',
+    pasi: [
+      'Pe ecranul copilului apăsați **🏛️ Muzeul meu**, apoi alegeți o sală (de exemplu Dinozaurii sau Animalele lumii).',
+      'Atingeți un exponat ca să-i deschideți fișa: poza, datele principale și, unde există, **🔉 Cum se aude?**',
+      'Cu **Următorul ▶** treceți la exponatul următor din sală, iar cu **◀** la cel de dinainte. Pe telefon puteți și glisa fișa spre stânga sau spre dreapta.',
+      'Cu **▶ Află mai multe** (la dinozauri, **▶ Povestea lui**) copilul ascultă lucrurile adevărate despre exponat, apoi răspunde la întrebări și îl pune în vitrina lui.',
+    ],
+    note: [
+      'Butoanele ◀ și ▶ merg prin exponatele vizibile în sală: dacă ați ales un filtru (de exemplu „🇷🇴 Din România”), trec doar prin acelea. Deasupra scrie la al câtelea exponat sunteți, de exemplu „12 din 200”.',
+      'Exponatele vin câte 50 odată; „Următorul ▶” îl aduce singur și pe cel din grupul următor.',
+    ],
+  },
+  {
     id: 'familie-promisiune',
     titlu: 'Cum pun o promisiune, un premiu pentru care copilul adună steluțe?',
     roluri: ['parinte'],

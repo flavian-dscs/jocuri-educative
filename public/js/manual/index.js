@@ -17,6 +17,12 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 131,
+    puncte: [
+      '🏛️ **Muzeul meu**: pe fișa fiecărui exponat, în toate sălile, sunt butoanele **◀** și **Următorul ▶** (și se poate glisa fișa pe telefon), ca să treceți de la un exponat la altul fără să vă întoarceți în sală. Merg prin exponatele filtrului ales și arată „12 din 200”.',
+    ],
+  },
+  {
     versiune: 130,
     puncte: [
       '🏛️ Acasă, **Muzeul meu se deschide mult mai repede**: fiecare sală aduce întâi primele 50 de exponate, iar următoarele 50 vin singure când copilul derulează spre capătul listei (jos apare „Se aduc alte exponate…”). Cât se deschide sala, copilul vede ușa muzeului deschizându-se, ghidul sălii, exponatele care plutesc și o bară care arată cât mai e. A doua oară, sala se deschide imediat; „← Muzeul” îl întoarce în hol.',

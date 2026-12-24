@@ -205,6 +205,12 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v131 (încă nepublicată)
+- **🏛️ Muzeul: ◀ / Următorul ▶ pe fișa exponatului** (Flavian: „vreau buton de next, să trec la următorul animal, la fel
+  la orice sală din muzeu”). `public/js/muzeu.js`: `navFisa` + `vecin` (ordinea sălii, cu filtrul ales, ținut în
+  `FILTRU_NAV` de grila sălii); „Următorul” aduce singur bucata următoare de 50; poziția „12 din 200”; glisat
+  stânga/dreapta pe fișă (≥60 px). În `fisa` (dinozauri) și `fisaMuzeu` (celelalte săli). Manual: `familie-muzeu`.
+
 ### v130 (publicată pe 24 decembrie 2026)
 - **🏛️ Muzeul: ecran de încărcare pentru fiecare sală** (Flavian: „pui un loader cu animație ceva frumos, ca utilizatorul
   să nu se plictisească; încarci la fiecare sală de muzeu, nu le încerci pe toate odată”). Sălile au acum ~0,5 MB fiecare
