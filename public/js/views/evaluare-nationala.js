@@ -23,7 +23,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<
 const linii = (s) => esc(s).replace(/\n/g, '<br>');
 
 /** Ordinea coloanei din dreapta la itemii de potrivire: amestecată, dar mereu la fel pentru același item (broșură = barem). */
-function ordinePotrivire(testId, it) {
+export function ordinePotrivire(testId, it) {
   let x = [...`${testId}:${it.nr}`].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
   const idx = it.perechi.map((_, i) => i);
   for (let i = idx.length - 1; i > 0; i--) {
@@ -42,7 +42,7 @@ function bulina(nivel, procent) {
 }
 
 /** Un document de tipărit (A4) într-o fereastră, cu butonul „Tipărește / PDF”. */
-function tiparit(titlu, corp) {
+export function tiparit(titlu, corp) {
   const frame = h('iframe', { class: 'ir-tipar', title: titlu });
   frame.srcdoc = `<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><title>${esc(titlu)}</title><style>${CSS_TIPAR}</style></head><body>${corp}</body></html>`;
   modal({ title: `🖨️ ${titlu}`, wide: true, body: frame, actions: [h('button', { class: 'btn btn-primary', onclick: () => frame.contentWindow?.print() }, '🖨️ Tipărește / PDF')] });
@@ -663,4 +663,5 @@ const CSS_TIPAR = `
   .barem .cer-mica { color: #555; font-size: 11px; margin-bottom: 4px; }
   .semn { display: flex; justify-content: space-between; margin-top: 34px; }
   .pagina { break-after: page; } .pagina:last-child { break-after: auto; }
+  ol.intrebari { margin: 6px 0 0 18px; padding-left: 18px; } ol.intrebari li { margin-bottom: 6px; } .barem td.desc div { margin-bottom: 4px; }
 `;

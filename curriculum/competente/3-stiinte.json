@@ -1,0 +1,26 @@
+{
+  "clasa": 3,
+  "materie": "stiinte",
+  "disciplina": "Științe ale naturii",
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "STIINTE ALE NATURII III IV 2014.pdf",
+    "url": "https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf"
+  },
+  "generale": {
+    "1": "Explorarea caracteristicilor unor corpuri, fenomene și procese",
+    "2": "Investigarea mediului înconjurător folosind instrumente și procedee specifice",
+    "3": "Rezolvarea de probleme din viața cotidiană valorificând achizițiile despre propriul corp și despre mediul înconjurător"
+  },
+  "specifice": {
+    "1.1": "Identificarea unor caracteristici ale corpurilor vii și nevii",
+    "1.2": "Utilizarea unor criterii pentru compararea unor corpuri, fenomene și procese",
+    "2.1": "Identificarea etapelor unui demers investigativ vizând mediul înconjurător pe baza unui plan dat",
+    "2.2": "Aplicarea planului dat pentru efectuarea unei investigații a mediului înconjurător",
+    "2.3": "Reprezentarea grafică a rezultatelor unor observații realizate în cadrul diferitelor etape ale demersului investigativ utilizând tabele, diagrame, formule simple",
+    "2.4": "Formularea de concluzii pe baza rezultatelor demersului investigativ",
+    "2.5": "Prezentarea concluziilor demersului investigativ realizat pe baza unui plan dat",
+    "3.1": "Recunoașterea consecințelor unui stil de viață sănătos asupra propriului corp",
+    "3.2": "Recunoașterea consecințelor propriului comportament asupra mediului înconjurător"
+  }
+}

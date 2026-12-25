@@ -1,0 +1,269 @@
+{
+  "id": "3-romana-final",
+  "fel": "final",
+  "clasa": 3,
+  "materie": "romana",
+  "titlu": "Căsuța cu cărți de sub tei",
+  "durata": 45,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Căsuța cu cărți",
+      "autor": "",
+      "paragrafe": [
+        "În curtea școlii din satul Valea Mică crește un tei bătrân. Sub crengile lui, Irina și colegii ei din clasa a III-a au avut o idee: să facă o căsuță pentru cărți.",
+        "– Oricine va putea lua o carte și va lăsa alta în locul ei, a explicat Irina.",
+        "Doamna învățătoare a fost de acord. Tudor are un bunic tâmplar. Bunicul a tăiat scânduri subțiri și a făcut un acoperiș mic, iar Tudor l-a ajutat să bată cuiele. Ana și Mihai au vopsit căsuța în verde și au desenat pe ușiță o bufniță cu ochelari.",
+        "Apoi au adunat cărțile. Fiecare copil a adus de acasă una sau două cărți pe care le citise deja. Pe prima pagină a fiecărei cărți au lipit un bilețel: „Citește-mă și dă-mă mai departe!”",
+        "Într-o dimineață de luni, căsuța era aproape goală. Mihai s-a speriat.",
+        "– Cineva ne-a furat cărțile! a strigat el.",
+        "Irina a deschis ușița. Înăuntru era un caiet cu coperte albastre. Pe el scria, cu litere tremurate: „Vă mulțumesc pentru povești! Le-am citit și le-am dat apoi nepoților mei. V-am adus și eu trei cărți din copilăria mea.” Lângă caiet erau trei cărți vechi, învelite cu grijă în hârtie.",
+        "Mai târziu, copiii au aflat că mesajul era de la doamna Elena, vecina școlii, care locuiește singură. De atunci, căsuța de sub tei are în fiecare săptămână cititori noi, iar caietul s-a umplut de mesaje."
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": ["3.1"],
+      "lectii": ["3-romana-informatii-de-detaliu", "3-romana-textul-narativ"],
+      "nivel": "cunoastere",
+      "tip": "alegere-multipla",
+      "text": "t1",
+      "cerinta": "Citește textul „Căsuța cu cărți”. Încercuiește litera din fața răspunsului corect.",
+      "intrebari": [
+        { "text": "Unde se află căsuța pentru cărți?", "variante": ["în clasa a III-a", "sub teiul din curtea școlii", "în biblioteca satului"], "corect": 1 },
+        { "text": "În ce culoare au vopsit Ana și Mihai căsuța?", "variante": ["roșu", "albastru", "verde"], "corect": 2 },
+        { "text": "Ce au desenat copiii pe ușiță?", "variante": ["o bufniță cu ochelari", "o carte deschisă", "un tei cu flori"], "corect": 0 },
+        { "text": "Câte cărți a lăsat doamna Elena în căsuță?", "variante": ["două", "trei", "patru"], "corect": 1 }
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "1 – b) sub teiul din curtea școlii; 2 – c) verde; 3 – a) o bufniță cu ochelari; 4 – b) trei: toate patru răspunsurile corecte (câte un punct pentru fiecare)." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect, mai multe variante încercuite la fiecare întrebare sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Găsește în text toate cele patru informații cerute.",
+        "B": "Găsește în text trei dintre cele patru informații.",
+        "S": "Găsește în text două informații.",
+        "I": "Găsește în text cel mult o informație."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": ["3.1"],
+      "lectii": ["3-romana-textul-narativ", "3-romana-personajele"],
+      "nivel": "cunoastere",
+      "tip": "adevarat-fals",
+      "text": "t1",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă, după textul „Căsuța cu cărți”.",
+      "afirmatii": [
+        { "text": "Ideea de a face o căsuță pentru cărți a fost a Irinei.", "corect": true },
+        { "text": "Bunicul lui Tudor este zugrav.", "corect": false },
+        { "text": "Fiecare copil a adus de acasă una sau două cărți citite deja.", "corect": true },
+        { "text": "Doamna Elena a luat cărțile și nu a lăsat nimic în schimb.", "corect": false }
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "A, F, A, F: câte un punct pentru fiecare răspuns corect; toate patru corecte." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște corect, după text, toate cele patru afirmații adevărate și false.",
+        "B": "Recunoaște corect trei afirmații.",
+        "S": "Recunoaște corect două afirmații.",
+        "I": "Recunoaște corect cel mult o afirmație."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": ["1.2"],
+      "lectii": ["3-romana-sensul-cuvantului"],
+      "nivel": "cunoastere",
+      "tip": "potrivire",
+      "text": "t1",
+      "cerinta": "Unește fiecare cuvânt sau grup de cuvinte din text cu înțelesul lui.",
+      "perechi": [
+        ["tâmplar", "meșter care face lucruri din lemn"],
+        ["bătrân", "care are mulți ani"],
+        ["tremurate", "scrise cu o mână nesigură"],
+        ["cu grijă", "cu atenție"]
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "tâmplar – meșter care face lucruri din lemn; bătrân – care are mulți ani; tremurate – scrise cu o mână nesigură; cu grijă – cu atenție: toate patru legăturile corecte (câte un punct pentru fiecare)." },
+        { "puncte": 3, "descriere": "Trei legături corecte." },
+        { "puncte": 2, "descriere": "Două legături corecte." },
+        { "puncte": 1, "descriere": "O legătură corectă." },
+        { "puncte": 0, "descriere": "Nicio legătură corectă sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Stabilește corect înțelesul tuturor celor patru cuvinte din text.",
+        "B": "Stabilește corect înțelesul a trei cuvinte.",
+        "S": "Stabilește corect înțelesul a două cuvinte.",
+        "I": "Stabilește corect înțelesul a cel mult un cuvânt."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": ["3.5"],
+      "lectii": ["3-romana-substantivul", "3-romana-adjectivul", "3-romana-verbul"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "Scrie fiecare cuvânt din text în coloana potrivită a tabelului (câte două cuvinte în fiecare coloană):\ntei, mic, el, crește, caiet, vechi, eu, scria",
+      "tabel": {
+        "cap": ["Substantive (numesc ființe, lucruri)", "Adjective (arată cum este)", "Pronume personale", "Verbe (arată ce face)"],
+        "randuri": [["", "", "", ""], ["", "", "", ""]]
+      },
+      "spatiu": 2,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Substantive: tei, caiet; adjective: mic, vechi; pronume personale: el, eu; verbe: crește, scria. Câte un punct pentru fiecare coloană în care sunt scrise ambele cuvinte potrivite și niciun cuvânt greșit; toate patru coloanele corecte." },
+        { "puncte": 3, "descriere": "Trei coloane completate corect." },
+        { "puncte": 2, "descriere": "Două coloane completate corect." },
+        { "puncte": 1, "descriere": "O coloană completată corect." },
+        { "puncte": 0, "descriere": "Nicio coloană completată corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște corect substantivele, adjectivele, pronumele personale și verbele date (toate cele patru grupe).",
+        "B": "Recunoaște corect cuvintele din trei grupe.",
+        "S": "Recunoaște corect cuvintele din două grupe.",
+        "I": "Recunoaște corect cuvintele din cel mult o grupă."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": ["3.5"],
+      "lectii": ["3-romana-numarul", "3-romana-genul"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "a) Scrie cuvintele la plural (când arată mai multe lucruri):\no carte – două ______\nun bilețel – două ______\nb) Scrie „un” sau „o” în fața fiecărui cuvânt:\n______ bufniță\n______ acoperiș",
+      "spatiu": 2,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) două cărți; două bilețele; b) o bufniță; un acoperiș: toate patru răspunsurile corecte (câte un punct pentru fiecare). La a) cuvântul trebuie scris corect, cu diacritice (cărți, bilețele)." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Scrie corect forma de plural a ambelor cuvinte și potrivește corect „un” / „o” la ambele cuvinte.",
+        "B": "Scrie corect trei dintre cele patru forme cerute.",
+        "S": "Scrie corect două dintre formele cerute.",
+        "I": "Scrie corect cel mult o formă."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": ["4.1"],
+      "lectii": ["3-romana-ortografia"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Alege dintre cuvintele din paranteză forma corectă și scrie-o pe linie:\na) Irina ______ bucurat când a găsit caietul. (s-a / sa)\nb) Bunicul ______ învățat pe Tudor să bată cuiele. (l-a / la)\nc) Doamna Elena a venit ______ școală. (l-a / la)\nd) Ana ______ dat colegei ei o carte nouă. (i-a / ia)",
+      "spatiu": 1,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) s-a; b) l-a; c) la; d) i-a: toate patru răspunsurile corecte (câte un punct pentru fiecare). Forma cu cratimă se punctează doar dacă cratima este scrisă." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Alege și scrie corect, în toate cele patru propoziții, forma potrivită (cu sau fără cratimă).",
+        "B": "Alege și scrie corect forma potrivită în trei propoziții.",
+        "S": "Alege și scrie corect forma potrivită în două propoziții.",
+        "I": "Alege corect forma potrivită în cel mult o propoziție."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": ["4.1"],
+      "lectii": ["3-romana-punctuatia"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Scrie în locul fiecărei linii numerotate semnul de punctuație potrivit.\nMihai a întrebat (1) ___\n– Cine a luat cărțile noastre (2) ___\nIrina a deschis ușița și a răspuns (3) ___\n– Mihai (4) ___ nu te speria!",
+      "spatiu": 1,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "(1) două puncte (:); (2) semnul întrebării (?); (3) două puncte (:); (4) virgulă (,): toate patru semnele corecte (câte un punct pentru fiecare)." },
+        { "puncte": 3, "descriere": "Trei semne de punctuație corecte." },
+        { "puncte": 2, "descriere": "Două semne de punctuație corecte." },
+        { "puncte": 1, "descriere": "Un semn de punctuație corect." },
+        { "puncte": 0, "descriere": "Niciun semn corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Folosește corect toate cele patru semne de punctuație (două puncte înaintea vorbirii, semnul întrebării, virgula la adresare).",
+        "B": "Folosește corect trei semne de punctuație.",
+        "S": "Folosește corect două semne de punctuație.",
+        "I": "Folosește corect cel mult un semn de punctuație."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": ["3.3", "3.1"],
+      "lectii": ["3-romana-parerea-mea", "3-romana-personajele"],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "a) De ce a crezut Mihai că cineva a furat cărțile? Avea dreptate? Explică.\nb) Ești de acord cu ideea copiilor de a face o căsuță pentru cărți? Scrie părerea ta și un motiv.",
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Răspunsul are toate cele patru elemente (câte un punct pentru fiecare): a1) spune de ce a crezut Mihai asta: căsuța era aproape goală; a2) arată că nu avea dreptate și de ce: cărțile fuseseră luate de cititori (doamna Elena le-a citit și le-a dat nepoților ei), așa cum cerea bilețelul, iar în schimb au fost lăsate trei cărți și un mesaj de mulțumire; b1) își spune clar părerea (sunt de acord / nu sunt de acord); b2) dă un motiv potrivit. Exemplu pentru b): „Sunt de acord, pentru că astfel mai mulți oameni pot citi cărți fără să le cumpere.” Se acceptă orice părere susținută de un motiv potrivit." },
+        { "puncte": 3, "descriere": "Trei dintre cele patru elemente (de exemplu, a1, a2 și părerea, fără motiv)." },
+        { "puncte": 2, "descriere": "Două dintre cele patru elemente (de exemplu, numai partea a) rezolvată corect)." },
+        { "puncte": 1, "descriere": "Un singur element (de exemplu, doar „Căsuța era goală.” sau doar „Sunt de acord.”)." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau fără legătură cu textul și cu cerința." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Explică de ce a crezut Mihai că s-au furat cărțile și de ce nu avea dreptate; își exprimă părerea despre ideea copiilor și o susține cu un motiv.",
+        "B": "Rezolvă trei dintre cele patru cerințe (explicația este incompletă sau lipsește motivul părerii).",
+        "S": "Rezolvă două dintre cele patru cerințe (de exemplu, numai partea a) sau numai partea b)).",
+        "I": "Rezolvă cel mult una dintre cerințe sau răspunde fără legătură cu textul."
+      }
+    },
+    {
+      "nr": 9,
+      "competente": ["4.2", "4.1"],
+      "lectii": ["3-romana-invitatia", "3-romana-ortografia"],
+      "nivel": "rationament",
+      "tip": "redactare",
+      "text": "t1",
+      "cerinta": "Copiii vor să o invite pe doamna Elena la o oră de lectură, sub teiul din curtea școlii. Scrie, în numele clasei, o invitație de 4–6 propoziții. Nu uita să precizezi ziua, ora și locul și să semnezi invitația.",
+      "spatiu": 8,
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "Îndeplinește toate cele cinci criterii (câte un punct pentru fiecare): (a) are formulă de adresare (de exemplu: „Dragă doamnă Elena,”) și semnătură (de exemplu: „Elevii clasei a III-a”); (b) precizează ziua sau data, ora și locul întâlnirii (sub teiul din curtea școlii); (c) spune ce se va întâmpla la întâlnire (de exemplu: vom citi povești, vom face schimb de cărți) și are o formulă de încheiere politicoasă (de exemplu: „Vă așteptăm cu drag!”); (d) are 4–6 propoziții legate între ele, potrivite pentru o invitație; (e) scrie corect: literă mare la începutul propoziției și la nume, semne de punctuație potrivite, cel mult două greșeli de ortografie. Exemplu: „Dragă doamnă Elena, Vă invităm vineri, 6 iunie, la ora 12, la o oră de lectură. Ne întâlnim sub teiul din curtea școlii. Vom citi împreună povești și vom face schimb de cărți. Ne-ar bucura să ne citiți și dumneavoastră o carte din copilărie. Vă așteptăm cu drag! Elevii clasei a III-a”" },
+        { "puncte": 4, "descriere": "Îndeplinește patru dintre cele cinci criterii." },
+        { "puncte": 3, "descriere": "Îndeplinește trei dintre cele cinci criterii." },
+        { "puncte": 2, "descriere": "Îndeplinește două dintre cele cinci criterii." },
+        { "puncte": 1, "descriere": "Îndeplinește un singur criteriu (de exemplu, scrie doar una-două propoziții potrivite cu cerința)." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau fără legătură cu cerința." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 2 },
+      "descriptori": {
+        "FB": "Scrie o invitație completă (adresare, zi, oră, loc, activitate, încheiere, semnătură), în 4–6 propoziții legate, corect scrise.",
+        "B": "Scrie o invitație căreia îi lipsește un singur element cerut (de exemplu, ora sau semnătura) sau care are mai multe greșeli de scriere.",
+        "S": "Scrie o invitație incompletă, care îndeplinește două sau trei dintre criterii.",
+        "I": "Scrie cel mult una-două propoziții potrivite cu cerința sau nu scrie invitația."
+      }
+    }
+  ]
+}

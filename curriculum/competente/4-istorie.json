@@ -1,0 +1,29 @@
+{
+  "clasa": 4,
+  "materie": "istorie",
+  "disciplina": "Istorie",
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "ISTORIE IV 2014.pdf",
+    "url": "https://www.edums.ro/invprimar/ISTORIE%20IV%202014.pdf"
+  },
+  "generale": {
+    "1": "Localizarea în timp și în spațiu a evenimentelor istorice studiate",
+    "2": "Explorarea surselor relevante pentru a înțelege fapte și evenimente din trecut și din prezent",
+    "3": "Utilizarea termenilor istorici în diferite situații de comunicare",
+    "4": "Formarea imaginii pozitive despre sine și despre ceilalți"
+  },
+  "specifice": {
+    "1.1": "Ordonarea cronologică a unor evenimente din viața familiei, a faptelor prezentate într-o situație de învățare",
+    "1.2": "Localizarea în spațiu a evenimentelor istorice",
+    "1.3": "Recunoașterea preocupării oamenilor pentru raportarea la timp și spațiu",
+    "2.1": "Identificarea de surse istorice utilizând o varietate de instrumente, inclusiv tehnologiile de informare și comunicare",
+    "2.2": "Aplicarea unor procedee simple de analiză a surselor pentru a identifica informații variate despre trecut",
+    "2.3": "Identificarea, pe baza surselor, a cauzelor, a consecințelor și a elementelor care s-au schimbat sau nu într-o anumită perioadă de timp",
+    "3.1": "Recunoașterea unor termeni istorici în cadrul unor surse accesibile",
+    "3.2": "Utilizarea corectă a termenilor istorici accesibili în situații de comunicare orală și scrisă",
+    "4.1": "Determinarea semnificației unor evenimente din trecut și din prezent",
+    "4.2": "Recunoașterea asemănărilor și deosebirilor dintre sine și celălalt, dintre persoane și grupuri",
+    "4.3": "Manifestarea unei atitudini deschise in cazul unor situații care presupun comunicarea"
+  }
+}

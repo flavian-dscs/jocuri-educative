@@ -1,0 +1,236 @@
+{
+  "id": "2-romana-final",
+  "fel": "final",
+  "clasa": 2,
+  "materie": "romana",
+  "titlu": "Bobul de fasole",
+  "durata": 45,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Bobul de fasole",
+      "autor": "",
+      "paragrafe": [
+        "Într-o dimineață de martie, doamna învățătoare a adus în clasă o cutie mică. Înăuntru erau boabe de fasole, albe și lucioase.",
+        "– Fiecare dintre voi va primi un bob, a spus ea. Îl veți pune într-un pahar cu vată udă și veți vedea ce se întâmplă.",
+        "Irina și-a așezat paharul pe pervaz, lângă fereastră. În fiecare zi, îl privea cu răbdare. Adăuga câteva picături de apă, ca vata să nu se usuce.",
+        "După trei zile, bobul s-a umflat și coaja lui s-a crăpat. Din el a ieșit o rădăcină subțire, ca un fir de ață. Apoi a apărut o tulpină verde, cu două frunzulițe.",
+        "– Doamnă învățătoare, uitați-vă! a strigat Irina. Fasolea mea a încolțit!",
+        "Colegii s-au adunat în jurul paharului. Fiecare voia să vadă micuța plantă.",
+        "La sfârșitul lunii, copiii au mutat plantele în ghivece cu pământ. Irina a scris pe ghiveciul ei: „Prietena mea verde”. Acum știa că o plantă are nevoie de apă, de lumină și de grijă."
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": ["3.2"],
+      "lectii": ["2-romana-textul-narativ-personaje", "2-romana-textul-narativ-povestirea"],
+      "nivel": "cunoastere",
+      "tip": "alegere-multipla",
+      "text": "t1",
+      "cerinta": "Citește textul „Bobul de fasole”. Încercuiește răspunsul corect.",
+      "intrebari": [
+        { "text": "Ce a adus doamna învățătoare în clasă?", "variante": ["o cutie cu boabe de fasole", "un ghiveci cu flori", "o carte despre plante"], "corect": 0 },
+        { "text": "Unde și-a așezat Irina paharul?", "variante": ["pe bancă", "pe pervaz, lângă fereastră", "lângă tablă"], "corect": 1 },
+        { "text": "Ce a ieșit mai întâi din bob?", "variante": ["o frunză", "o floare", "o rădăcină subțire"], "corect": 2 },
+        { "text": "În ce lună începe întâmplarea?", "variante": ["în martie", "în mai", "în septembrie"], "corect": 0 }
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Toate patru corecte: „o cutie cu boabe de fasole”; „pe pervaz, lângă fereastră”; „o rădăcină subțire”; „în martie”." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect, mai multe variante încercuite la fiecare întrebare sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Identifică în text toate cele patru informații cerute (obiectul, locul, ordinea întâmplărilor, timpul).",
+        "B": "Identifică în text trei dintre informațiile cerute.",
+        "S": "Identifică în text două informații cerute.",
+        "I": "Identifică în text cel mult o informație."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": ["3.2"],
+      "lectii": ["2-romana-textul-narativ-povestirea"],
+      "nivel": "cunoastere",
+      "tip": "adevarat-fals",
+      "text": "t1",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă, după text.",
+      "afirmatii": [
+        { "text": "Fiecare copil a primit câte un bob de fasole.", "corect": true },
+        { "text": "Irina a uitat să ude vata din pahar.", "corect": false },
+        { "text": "Din bob a crescut o tulpină verde, cu două frunzulițe.", "corect": true },
+        { "text": "La sfârșitul lunii, plantele au rămas în pahare.", "corect": false }
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "A, F, A, F: toate patru răspunsurile corecte (câte un punct pentru fiecare răspuns corect)." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Stabilește corect, după text, dacă toate cele patru afirmații sunt adevărate sau false.",
+        "B": "Stabilește corect trei afirmații.",
+        "S": "Stabilește corect două afirmații.",
+        "I": "Stabilește corect cel mult o afirmație."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": ["1.3"],
+      "lectii": ["2-romana-sens-asemanator", "2-romana-sens-opus"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "Scrie câte un cuvânt potrivit pentru cuvintele din text.\na) un cuvânt cu sens asemănător pentru „fereastră”: ______________\nb) un cuvânt cu sens asemănător pentru „lucioase”: ______________\nc) un cuvânt cu sens opus pentru „subțire”: ______________\nd) un cuvânt cu sens opus pentru „udă”: ______________",
+      "spatiu": 4,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) geam; b) strălucitoare (se acceptă și: sclipitoare); c) groasă (se acceptă și: gros); d) uscată – toate patru corecte." },
+        { "puncte": 3, "descriere": "Trei cuvinte potrivite." },
+        { "puncte": 2, "descriere": "Două cuvinte potrivite." },
+        { "puncte": 1, "descriere": "Un cuvânt potrivit." },
+        { "puncte": 0, "descriere": "Niciun cuvânt potrivit sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Găsește corect cuvinte cu sens asemănător și cu sens opus pentru toate cele patru cuvinte.",
+        "B": "Găsește corect trei cuvinte cu sens asemănător sau opus.",
+        "S": "Găsește corect două cuvinte cu sens asemănător sau opus.",
+        "I": "Găsește corect cel mult un cuvânt."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": ["1.3", "4.1"],
+      "lectii": ["2-romana-vocale-consoane", "2-romana-despartirea-capat-de-rand"],
+      "nivel": "cunoastere",
+      "tip": "completare",
+      "cerinta": "Completează.\na) Scrie vocalele din cuvântul „fasole”: ______________\nb) Scrie consoanele din cuvântul „lumină”: ______________\nc) Desparte în silabe cuvântul „frunzulițe”: ______________\nd) Desparte în silabe cuvântul „rădăcină”: ______________",
+      "spatiu": 4,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) a, o, e; b) l, m, n; c) frun-zu-li-țe; d) ră-dă-ci-nă – toate patru corecte (la a și b, punctul se dă numai dacă sunt scrise toate literele cerute și nicio literă în plus)." },
+        { "puncte": 3, "descriere": "Trei cerințe rezolvate corect." },
+        { "puncte": 2, "descriere": "Două cerințe rezolvate corect." },
+        { "puncte": 1, "descriere": "O cerință rezolvată corect." },
+        { "puncte": 0, "descriere": "Nicio cerință rezolvată corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Deosebește vocalele de consoane și desparte corect în silabe ambele cuvinte.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe.",
+        "S": "Rezolvă corect două cerințe.",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": ["4.1"],
+      "lectii": ["2-romana-sa-s-a-sau-s-au", "2-romana-intr-un-dintr-un", "2-romana-m-inainte-de-p-b"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Completează spațiile libere cu unul dintre cuvintele: sa, s-a, sau, s-au, într-un. La f), scrie litera potrivită: m sau n.\na) Irina ______ bucurat mult.\nb) Colegii ______ uitat la plantă.\nc) Vrei fasole albă ______ fasole roșie?\nd) Fiecare copil și-a dus acasă planta ______.\ne) Bobul a stat ______ pahar cu vată.\nf) Copiii au î___părțit semințele.",
+      "spatiu": 3,
+      "max": 6,
+      "barem": [
+        { "puncte": 6, "descriere": "a) s-a; b) s-au; c) sau; d) sa; e) într-un; f) m (împărțit) – toate șase corecte." },
+        { "puncte": 5, "descriere": "Cinci completări corecte." },
+        { "puncte": 4, "descriere": "Patru completări corecte." },
+        { "puncte": 3, "descriere": "Trei completări corecte." },
+        { "puncte": 2, "descriere": "Două completări corecte." },
+        { "puncte": 1, "descriere": "O completare corectă." },
+        { "puncte": 0, "descriere": "Nicio completare corectă sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 6, "B": 4, "S": 2 },
+      "descriptori": {
+        "FB": "Scrie corect toate ortogramele (sa/s-a, sau/s-au, într-un) și m înainte de p.",
+        "B": "Scrie corect patru sau cinci dintre cele șase completări.",
+        "S": "Scrie corect două sau trei completări.",
+        "I": "Scrie corect cel mult o completare."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": ["4.2"],
+      "lectii": ["2-romana-semnul-exclamarii", "2-romana-virgula", "2-romana-doua-puncte"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Scrie în fiecare căsuță semnul de punctuație potrivit: semnul întrebării (?), semnul exclamării (!), virgula (,) sau două puncte (:).\na) Ce frumoasă este planta ta□\nb) Cine a udat vata azi□\nc) Irina□ ai pus apă în pahar?\nd) Planta are nevoie de apă□ lumină și grijă.\ne) Doamna învățătoare a spus□\n– Puneți paharele la lumină!",
+      "spatiu": 2,
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "a) ! (semnul exclamării); b) ? (semnul întrebării); c) , (virgula, când o chemăm pe Irina); d) , (virgula, la enumerare); e) : (două puncte, înainte de vorbele doamnei) – toate cinci corecte." },
+        { "puncte": 4, "descriere": "Patru semne puse corect." },
+        { "puncte": 3, "descriere": "Trei semne puse corect." },
+        { "puncte": 2, "descriere": "Două semne puse corect." },
+        { "puncte": 1, "descriere": "Un semn pus corect." },
+        { "puncte": 0, "descriere": "Niciun semn pus corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 2 },
+      "descriptori": {
+        "FB": "Folosește corect semnul exclamării, semnul întrebării, virgula (la chemare și la enumerare) și două puncte.",
+        "B": "Pune corect patru dintre cele cinci semne de punctuație.",
+        "S": "Pune corect două sau trei semne de punctuație.",
+        "I": "Pune corect cel mult un semn de punctuație."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": ["3.2"],
+      "lectii": ["2-romana-textul-narativ-personaje", "2-romana-raspundem-in-scris"],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "Răspunde în scris, cu câte o propoziție.\na) De ce crezi că Irina și-a numit planta „Prietena mea verde”?\nb) Ce s-ar fi întâmplat cu bobul dacă Irina nu ar fi udat vata?",
+      "spatiu": 5,
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Se dau 3 puncte, câte unul pentru: idee potrivită la a), de exemplu: „Irina a avut grijă de plantă în fiecare zi și o iubea ca pe o prietenă.”; idee potrivită la b), de exemplu: „Bobul nu ar fi încolțit, pentru că plantele au nevoie de apă.”; ambele răspunsuri scrise ca propoziții, cu literă mare la început și semn de punctuație la sfârșit. Toate trei criteriile sunt îndeplinite." },
+        { "puncte": 2, "descriere": "Două criterii îndeplinite: ambele idei sunt potrivite, dar scrierea are greșeli de majusculă sau de punctuație; sau o singură idee potrivită, scrisă corect." },
+        { "puncte": 1, "descriere": "O singură idee potrivită, scrisă fără literă mare sau fără semn de punctuație la sfârșit." },
+        { "puncte": 0, "descriere": "Nicio idee potrivită cu textul sau răspuns lipsă. Punctul pentru scriere se dă numai împreună cu o idee potrivită." }
+      ],
+      "praguri": { "FB": 3, "B": 2, "S": 1 },
+      "descriptori": {
+        "FB": "Explică alegerea numelui plantei și deduce ce s-ar fi întâmplat fără apă, în propoziții scrise corect.",
+        "B": "Dă ambele explicații, dar cu greșeli de scriere, sau dă o explicație potrivită, scrisă corect.",
+        "S": "Dă o singură explicație potrivită, cu greșeli de scriere.",
+        "I": "Nu dă nicio explicație potrivită cu textul."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": ["4.2"],
+      "lectii": ["2-romana-biletul"],
+      "nivel": "rationament",
+      "tip": "redactare",
+      "cerinta": "Irina pleacă două zile în excursie. Scrie un bilet către colega ei, Maria, prin care o roagă să ude planta din clasă. Biletul să aibă 3–5 propoziții, formula de adresare, data și semnătura.",
+      "spatiu": 8,
+      "max": 6,
+      "barem": [
+        { "puncte": 6, "descriere": "Criterii: formula de adresare (de exemplu, „Dragă Maria,”) – 1 punct; mesajul: rugămintea clară și cel puțin o precizare (când, cât sau cum să ude planta) – 2 puncte (doar rugămintea, fără precizări – 1 punct); formula de încheiere și semnătura (de exemplu, „Mulțumesc! Irina”) – 1 punct; data – 1 punct; scrierea corectă, în 3–5 propoziții, cu majuscule și semne de punctuație, cu cel mult două greșeli – 1 punct. Exemplu: „12 mai / Dragă Maria, / Mâine și poimâine plec în excursie. Te rog să uzi planta mea de fasole din clasă. Pune puțină apă în ghiveci în fiecare dimineață. Îți mulțumesc! / Irina”. Toate criteriile sunt îndeplinite." },
+        { "puncte": 5, "descriere": "Cinci puncte după criterii (de exemplu, lipsește data sau scrierea are mai mult de două greșeli)." },
+        { "puncte": 4, "descriere": "Patru puncte după criterii (de exemplu, mesajul este clar, dar lipsesc data și semnătura)." },
+        { "puncte": 3, "descriere": "Trei puncte după criterii (de exemplu, adresare și rugăminte fără precizări, cu semnătură, dar fără dată și cu multe greșeli)." },
+        { "puncte": 2, "descriere": "Două puncte după criterii (de exemplu, doar rugămintea clară, cu o precizare, fără celelalte părți ale biletului)." },
+        { "puncte": 1, "descriere": "Un punct: o rugăminte scrisă pe scurt, fără celelalte părți ale biletului, sau doar adresarea." },
+        { "puncte": 0, "descriere": "Textul nu este un bilet potrivit cerinței sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 6, "B": 4, "S": 2 },
+      "descriptori": {
+        "FB": "Scrie un bilet complet (data, adresare, mesaj clar cu rugămintea și precizări, încheiere, semnătură), corect scris.",
+        "B": "Scrie un bilet cu mesaj clar, căruia îi lipsesc una sau două părți ori are mai multe greșeli de scriere.",
+        "S": "Scrie rugămintea, dar biletul nu are cele mai multe dintre părțile lui.",
+        "I": "Nu scrie un mesaj potrivit sau scrie doar adresarea."
+      }
+    }
+  ]
+}

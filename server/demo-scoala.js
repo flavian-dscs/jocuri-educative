@@ -624,6 +624,37 @@ function creeaza() {
         }
       }
 
+      // ---------- evaluarea finală (I–IV): testul de matematică dat și trecut, cu calificativele confirmate pe jumătate;
+      // la a IV-a și testul de limba română, cu toate calificativele confirmate și măsurile rescrise de învățător ----------
+      if (g >= 1 && g <= 4) {
+        const EF = require('./evaluare-finala');
+        const materii = g === 4 ? ['matematica', 'romana'] : ['matematica'];
+        for (const [k, m] of materii.entries()) {
+          const test = EF.teste().get(`${g}-${m}-final`);
+          if (!test) continue;
+          const zi = ziIso(zileInUrma(k ? 4 : 9));
+          const sid = Number(run('INSERT INTO ef_sesiuni (class_id, test_id, zi, created_by, created_at) VALUES (?, ?, ?, ?, ?)', cls.id, test.id, zi, cls.inv, laOra(zileInUrma(k ? 4 : 9), 9)).lastInsertRowid);
+          for (const [i, e] of cls.elevi.entries()) {
+            if (i % 11 === 6) {
+              run('INSERT INTO ef_punctaje (sesiune_id, student_id, absent, puncte) VALUES (?, ?, 1, ?)', sid, e.id, JSON.stringify(test.itemi.map(() => null)));
+              continue;
+            }
+            const forta = 0.45 + ((e.id * 37) % 50) / 100;
+            const puncte = test.itemi.map((it) => {
+              const greu = it.nivel === 'rationament' ? 0.2 : 0;
+              if (r() < 0.03) return null;
+              return Math.max(0, Math.min(it.max, Math.round(it.max * (forta - greu + (r() - 0.5) * 0.45))));
+            });
+            const confirmat = k === 1 || i % 2 === 0 ? EF.propune(test, puncte) : null;
+            run('INSERT INTO ef_punctaje (sesiune_id, student_id, absent, puncte, calificativ) VALUES (?, ?, 0, ?, ?)', sid, e.id, JSON.stringify(puncte), confirmat);
+          }
+          if (k === 1) {
+            const sRow = one('SELECT * FROM ef_sesiuni WHERE id = ?', sid);
+            EF.salveazaMasuri(sRow, EF.raport(sRow).ciorna_masuri + '\n(Măsuri discutate în comisia metodică.)');
+          }
+        }
+      }
+
       // ---------- raportul anual (CP: Anexa 1, clasa I: Anexa 2): limbajul confirmat, la cognitiv propunerile încă de confirmat,
       // trei rapoarte finale, primele două trimise părinților (primul copil e al părintelui demo al clasei) ----------
       if (g <= 1) {

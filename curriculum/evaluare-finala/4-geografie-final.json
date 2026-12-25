@@ -1,0 +1,272 @@
+{
+  "id": "4-geografie-final",
+  "fel": "final",
+  "clasa": 4,
+  "materie": "geografie",
+  "titlu": "În excursie prin România",
+  "durata": 45,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Un oraș de pe malul Dâmboviței",
+      "autor": "",
+      "paragrafe": [
+        "Acest oraș este cel mai mare oraș al țării noastre și are peste un milion și jumătate de locuitori. El se află în sudul țării, în Câmpia Română, pe malul râului Dâmbovița.",
+        "Aici își au sediul Parlamentul, Guvernul și Președinția României. Din acest oraș pornesc autostrăzi și căi ferate spre multe regiuni ale țării, iar în apropierea lui se află cel mai mare aeroport din România."
+      ]
+    },
+    {
+      "id": "t2",
+      "titlu": "Excursia clasei a IV-a",
+      "autor": "",
+      "paragrafe": [
+        "Elevii clasei a IV-a dintr-un oraș de câmpie au plecat cu autocarul într-o excursie la munte. La început, pe geam se vedeau întinderi netede, cu lanuri de grâu și de porumb.",
+        "Apoi, drumul a început să urce printre dealuri cu livezi și vii. Mai târziu, au apărut păduri de fag, iar sus, aproape de cabană, păduri de brad și de molid. Când au coborât din autocar, copiii și-au pus gecile, deși în orașul lor era cald."
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": ["1.3", "2.2"],
+      "lectii": ["4-geografie-orizontul-punctele-cardinale", "4-geografie-terra"],
+      "nivel": "cunoastere",
+      "tip": "completare",
+      "cerinta": "Completează spațiile libere.\na) Soarele răsare la ____________ (punctul cardinal).\nb) Soarele apune la ____________ (punctul cardinal).\nc) Dacă stai cu fața spre nord, în spatele tău se află ____________.\nd) Pământul face o rotație completă în jurul axei sale în ______ de ore.",
+      "spatiu": 1,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) est (răsărit); b) vest (apus); c) sudul (miazăzi); d) 24 – câte un punct pentru fiecare răspuns corect." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Folosește corect punctele cardinale pentru orientare și cunoaște durata unei rotații a Pământului.",
+        "B": "Completează corect trei dintre cele patru spații.",
+        "S": "Completează corect două spații.",
+        "I": "Completează corect cel mult un spațiu."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": ["2.1", "3.2"],
+      "lectii": ["4-geografie-planul", "4-geografie-harta-semne-conventionale"],
+      "nivel": "aplicare",
+      "tip": "exercitii",
+      "cerinta": "Pe planul satului în care locuiește Ionuț, 1 cm reprezintă 100 m în realitate. Pe plan, de la casa lui Ionuț până la școală sunt 5 cm, iar de la școală până la parc sunt 3 cm.\na) Ce distanță este, în realitate, de la casa lui Ionuț până la școală?\nb) Ce distanță este, în realitate, de la școală până la parc?\nc) Ionuț merge de acasă la școală, iar după ore merge la parc. Câți metri parcurge în total?\nd) Pe plan, râul satului este colorat cu albastru. Ce culoare se folosește, de obicei, pe hărți și pe planuri pentru păduri și parcuri?",
+      "spatiu": 5,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) 5 × 100 m = 500 m; b) 3 × 100 m = 300 m; c) 500 m + 300 m = 800 m; d) verde. Câte un punct pentru fiecare cerință; la c) se acordă punctul și dacă rezultatul este corect pornind de la distanțele greșite de la a) și b), calculate corect." },
+        { "puncte": 3, "descriere": "Trei dintre cele patru cerințe rezolvate corect." },
+        { "puncte": 2, "descriere": "Două cerințe rezolvate corect." },
+        { "puncte": 1, "descriere": "O cerință rezolvată corect." },
+        { "puncte": 0, "descriere": "Nicio cerință rezolvată corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Folosește corect scara planului pentru a afla distanțe reale, le adună corect și cunoaște culoarea convențională pentru păduri și parcuri.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe.",
+        "S": "Rezolvă corect două cerințe (de exemplu, află o distanță reală și culoarea convențională).",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": ["1.2"],
+      "lectii": ["4-geografie-relieful", "4-geografie-carpatii", "4-geografie-campii-delta"],
+      "nivel": "cunoastere",
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare formă de relief cu descrierea potrivită.",
+      "perechi": [
+        ["munții", "cea mai înaltă treaptă de relief, cu vârfuri înalte și păduri de brad și de molid"],
+        ["dealurile și podișurile", "treapta de mijloc, cu livezi și vii pe pantele însorite"],
+        ["câmpiile", "cea mai joasă treaptă de relief, cu suprafețe netede și lanuri de grâu și de porumb"],
+        ["Delta Dunării", "cel mai nou pământ al țării, cu canale, bălți, stuf și pelicani"]
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "munții – cea mai înaltă treaptă; dealurile și podișurile – treapta de mijloc, livezi și vii; câmpiile – cea mai joasă treaptă, lanuri de grâu și porumb; Delta Dunării – cel mai nou pământ, bălți, stuf, pelicani – câte un punct pentru fiecare legătură corectă." },
+        { "puncte": 3, "descriere": "Trei legături corecte." },
+        { "puncte": 2, "descriere": "Două legături corecte." },
+        { "puncte": 1, "descriere": "O legătură corectă." },
+        { "puncte": 0, "descriere": "Nicio legătură corectă sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște corect toate treptele de relief ale României și Delta Dunării după descrierea lor.",
+        "B": "Recunoaște corect trei forme de relief.",
+        "S": "Recunoaște corect două forme de relief.",
+        "I": "Recunoaște corect cel mult o formă de relief."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": ["1.1", "2.3"],
+      "lectii": ["4-geografie-relieful", "4-geografie-clima-ape", "4-geografie-limite-vecini"],
+      "nivel": "cunoastere",
+      "tip": "adevarat-fals",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        { "text": "Vârful Moldoveanu, din Munții Făgăraș, este cel mai înalt vârf din România.", "corect": true },
+        { "text": "Dunărea se varsă în Marea Neagră prin trei brațe: Chilia, Sulina și Sfântu Gheorghe.", "corect": true },
+        { "text": "Dunărea izvorăște din Munții Carpați.", "corect": false },
+        { "text": "Clima României este temperată, cu patru anotimpuri.", "corect": true },
+        { "text": "Marea Neagră se află în partea de vest a României.", "corect": false }
+      ],
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "A, A, F, A, F: câte un punct pentru fiecare răspuns corect. (Dunărea izvorăște din Germania, din Munții Pădurea Neagră; Marea Neagră se află în sud-estul României.)" },
+        { "puncte": 4, "descriere": "Patru răspunsuri corecte." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 3 },
+      "descriptori": {
+        "FB": "Recunoaște corect, în toate cele cinci afirmații, caracteristici ale reliefului, climei, apelor și poziției României.",
+        "B": "Recunoaște corect patru dintre cele cinci afirmații.",
+        "S": "Recunoaște corect trei afirmații.",
+        "I": "Recunoaște corect cel mult două afirmații."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": ["3.3"],
+      "lectii": ["4-geografie-romania-in-europa", "4-geografie-limite-vecini"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Completează tabelul cu numele țărilor vecine ale României și cu capitalele lor.",
+      "tabel": {
+        "cap": ["Unde se află față de România", "Țara vecină", "Capitala"],
+        "randuri": [
+          ["la nord", "______________", "______________"],
+          ["la est, dincolo de râul Prut", "______________", "______________"],
+          ["la sud, dincolo de Dunăre", "______________", "______________"],
+          ["la sud-vest", "______________", "______________"],
+          ["la vest", "______________", "______________"]
+        ]
+      },
+      "spatiu": 1,
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "nord – Ucraina, Kiev (se acceptă și „Kyiv”); est – Republica Moldova, Chișinău; sud – Bulgaria, Sofia; sud-vest – Serbia, Belgrad; vest – Ungaria, Budapesta. Câte un punct pentru fiecare rând completat corect (și țara, și capitala)." },
+        { "puncte": 4, "descriere": "Patru rânduri completate corect." },
+        { "puncte": 3, "descriere": "Trei rânduri completate corect." },
+        { "puncte": 2, "descriere": "Două rânduri completate corect." },
+        { "puncte": 1, "descriere": "Un rând completat corect." },
+        { "puncte": 0, "descriere": "Niciun rând completat corect (țara și capitala) sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 3 },
+      "descriptori": {
+        "FB": "Localizează corect toate cele cinci țări vecine ale României și le numește capitalele.",
+        "B": "Localizează corect patru țări vecine, cu capitalele lor.",
+        "S": "Localizează corect trei țări vecine, cu capitalele lor.",
+        "I": "Localizează corect cel mult două țări vecine, cu capitalele lor."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": ["1.3", "4.2"],
+      "lectii": ["4-geografie-agricultura-cai-comunicatie", "4-geografie-dealuri-podisuri", "4-geografie-carpatii"],
+      "nivel": "aplicare",
+      "tip": "raspuns-scurt",
+      "cerinta": "Trei copii își descriu satele.\nIlinca: „Satul meu se află la câmpie, pe un teren neted, cu soluri foarte fertile.”\nTudor: „Satul meu se află pe dealuri însorite, cu pante line.”\nMatei: „Satul meu se află la munte, între păduri de brad și pășuni întinse.”\na) Scrie o ocupație potrivită pentru locuitorii satului Ilincăi.\nb) Scrie o ocupație potrivită pentru locuitorii satului lui Tudor.\nc) Scrie o ocupație potrivită pentru locuitorii satului lui Matei.\nd) Matei vrea să-i trimită Ilincăi un pachet cu brânză de oaie. Scrie două căi de comunicație pe care ar putea călători pachetul de la munte până la câmpie.",
+      "spatiu": 5,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) cultivarea cerealelor (grâu, porumb) sau a florii-soarelui, a legumelor; b) cultivarea pomilor fructiferi (livezi) sau a viței-de-vie; c) creșterea oilor sau a vacilor, exploatarea și prelucrarea lemnului, turismul; d) două căi de comunicație, de exemplu: drumul (șoseaua, autostrada) și calea ferată (se acceptă și mijloacele de transport potrivite: mașina, camionul, trenul). Câte un punct pentru fiecare cerință; la d) punctul se acordă numai pentru două răspunsuri corecte." },
+        { "puncte": 3, "descriere": "Trei dintre cele patru cerințe rezolvate corect." },
+        { "puncte": 2, "descriere": "Două cerințe rezolvate corect." },
+        { "puncte": 1, "descriere": "O cerință rezolvată corect." },
+        { "puncte": 0, "descriere": "Nicio cerință rezolvată corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Leagă corect ocupațiile oamenilor de condițiile naturale de la câmpie, deal și munte și numește două căi de comunicație.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe.",
+        "S": "Rezolvă corect două cerințe (de exemplu, ocupațiile pentru două dintre sate).",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": ["1.1", "2.3"],
+      "lectii": ["4-geografie-bucuresti", "4-geografie-judete-judetul-meu"],
+      "nivel": "aplicare",
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Citește textul „Un oraș de pe malul Dâmboviței” și răspunde.\na) Ce oraș este descris în text?\nb) Pe ce treaptă de relief se află acest oraș?\nc) Scrie o informație din text care arată că acest oraș este capitala României.\nd) În afară de municipiul București, câte județe are România?",
+      "spatiu": 4,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) București; b) la câmpie (în Câmpia Română); c) de exemplu: „Aici își au sediul Parlamentul, Guvernul și Președinția României.” (se acceptă oricare dintre aceste instituții); d) 41 de județe. Câte un punct pentru fiecare cerință." },
+        { "puncte": 3, "descriere": "Trei dintre cele patru cerințe rezolvate corect." },
+        { "puncte": 2, "descriere": "Două cerințe rezolvate corect." },
+        { "puncte": 1, "descriere": "O cerință rezolvată corect." },
+        { "puncte": 0, "descriere": "Nicio cerință rezolvată corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște capitala după descriere, îi precizează forma de relief, găsește în text dovada că este capitală și cunoaște numărul județelor.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe.",
+        "S": "Rezolvă corect două cerințe (de exemplu, recunoaște orașul și forma de relief).",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": ["2.2", "4.2"],
+      "lectii": ["4-geografie-campii-delta", "4-geografie-dealuri-podisuri", "4-geografie-carpatii"],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "text": "t2",
+      "cerinta": "Citește textul „Excursia clasei a IV-a” și răspunde.\na) Scrie, în ordine, treptele de relief prin care au trecut copiii.\nb) De ce le-a fost frig copiilor la cabană, deși acasă era cald?\nc) Explică de ce la câmpie se cultivă mai ales grâu și porumb, iar sus, la munte, nu se cultivă.",
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) câmpia, dealurile, munții, în această ordine (1 punct); b) pentru că, pe măsură ce urci pe munte (cu cât altitudinea este mai mare), temperatura aerului scade (1 punct); c) un motiv pentru câmpie (teren neted, soluri fertile, vreme mai caldă, se poate lucra ușor cu mașinile agricole) – 1 punct și un motiv pentru munte (pante abrupte, frig, sol subțire, acolo cresc păduri și pășuni) – 1 punct. Exemplu: „La câmpie terenul este neted și fertil, iar vara este cald, așa că grâul și porumbul cresc bine. La munte este frig și pantele sunt prea mari, de aceea acolo sunt păduri și pășuni.”" },
+        { "puncte": 3, "descriere": "Trei puncte, de exemplu: a) și b) corecte și la c) un singur motiv; sau a) corect și c) complet, fără b)." },
+        { "puncte": 2, "descriere": "Două puncte, de exemplu: a) și b) corecte, fără c); sau c) complet, fără a) și b)." },
+        { "puncte": 1, "descriere": "Un punct: doar a) corect, doar b) corect sau un singur motiv la c)." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Ordonează corect treptele de relief din descriere, explică scăderea temperaturii cu înălțimea și leagă culturile agricole de condițiile naturale de la câmpie și de la munte.",
+        "B": "Ordonează treptele de relief și explică frigul de la munte, dar dă o explicație incompletă pentru culturile agricole (sau lipsește una dintre primele două cerințe).",
+        "S": "Formulează două răspunsuri corecte (de exemplu, ordinea treptelor de relief și cauza frigului de la munte).",
+        "I": "Formulează corect cel mult un răspuns."
+      }
+    },
+    {
+      "nr": 9,
+      "competente": ["1.3", "2.3", "4.1"],
+      "lectii": ["4-geografie-regiunea-mea", "4-geografie-judete-judetul-meu", "4-geografie-uniunea-europeana"],
+      "nivel": "rationament",
+      "tip": "redactare",
+      "cerinta": "Un copil dintr-o altă țară a Uniunii Europene vrea să afle cum este locul în care trăiești. Scrie-i un mesaj de 4–5 enunțuri, în care să prezinți:\n– localitatea ta și județul în care se află;\n– forma de relief pe care este așezată localitatea;\n– o apă (râu, lac) sau o vegetație din apropiere;\n– o ocupație a oamenilor din localitate;\n– un loc pe care l-ai recomanda pentru o vizită și de ce.",
+      "spatiu": 8,
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "Câte un punct pentru fiecare element prezentat corect, potrivit cu realitatea localității elevului (învățătorul verifică după orizontul local): 1) localitatea și județul; 2) forma de relief (câmpie, deal, podiș, munte, depresiune, luncă); 3) o apă sau o vegetație din apropiere; 4) o ocupație a oamenilor; 5) un loc recomandat pentru vizită, cu un motiv. Exemplu: „Dragă Sofia, eu locuiesc în orașul Sibiu, din județul Sibiu. Orașul este așezat într-o depresiune, aproape de munți. Prin oraș curge râul Cibin. Mulți oameni lucrează în fabrici, iar alții în turism. Te invit să vizitezi Piața Mare, pentru că are case vechi și frumoase!”" },
+        { "puncte": 4, "descriere": "Patru elemente prezentate corect." },
+        { "puncte": 3, "descriere": "Trei elemente prezentate corect." },
+        { "puncte": 2, "descriere": "Două elemente prezentate corect." },
+        { "puncte": 1, "descriere": "Un element prezentat corect." },
+        { "puncte": 0, "descriere": "Niciun element prezentat corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 3 },
+      "descriptori": {
+        "FB": "Prezintă corect localitatea natală în toate cele cinci aspecte cerute (județ, relief, ape sau vegetație, ocupații, un loc de vizitat cu motiv), într-un mesaj potrivit pentru un copil din altă țară.",
+        "B": "Prezintă corect localitatea în patru dintre cele cinci aspecte cerute.",
+        "S": "Prezintă corect localitatea în trei aspecte.",
+        "I": "Prezintă corect cel mult două aspecte ale localității."
+      }
+    }
+  ]
+}

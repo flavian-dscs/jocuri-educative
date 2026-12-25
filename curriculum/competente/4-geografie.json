@@ -1,0 +1,31 @@
+{
+  "clasa": 4,
+  "materie": "geografie",
+  "disciplina": "Geografie",
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "GEOGRAFIE IV 2014.pdf",
+    "url": "https://www.edums.ro/invprimar/GEOGRAFIE%20IV%202014.pdf"
+  },
+  "generale": {
+    "1": "Prezentarea realității observabile, cu ajutorul terminologiei generale și specifice",
+    "2": "Utilizarea elementelor semnificative din matematică, științele naturii și disciplinele sociale, în înțelegerea realității înconjurătoare",
+    "3": "Relaționarea realității înconjurătoare cu reprezentarea ei cartografică",
+    "4": "Dezvoltarea interesului pentru cunoașterea orizontului local, a țării și a lumii contemporane"
+  },
+  "specifice": {
+    "1.1": "Identificarea unor termeni geografici în texte/contexte/situații de învățare diferite",
+    "1.2": "Precizarea, în cuvinte proprii, a sensului termenilor geografici de bază",
+    "1.3": "Utilizarea termenilor geografici simpli în contexte cunoscute",
+    "2.1": "Aplicarea unor elemente și operații matematice minime în înțelegerea unor situații reale observate",
+    "2.2": "Aplicarea unor elemente și cunoștințe dobândite la alte discipline (științe ale naturii, istorie, științe sociale) în descrierea și explicarea realității înconjurătoare",
+    "2.3": "Identificarea unor fenomene și procese cu caracter geografic din mediul înconjurător al orizontului local, al regiunii, țării și continentului",
+    "3.1": "Identificarea poziției elementelor reprezentate pe hartă",
+    "3.2": "Utilizarea semnelor și a altor reprezentări convenționale",
+    "3.3": "Raportarea corectă a poziției unor elemente pe reprezentările cartografice",
+    "3.4": "Utilizarea unor reprezentări grafice și cartografice simple",
+    "4.1": "Dezvoltarea curiozității de cunoaștere a elementelor geografice caracteristice orizontului local, țării și lumii contemporane",
+    "4.2": "Dobândirea interesului pentru înțelegerea rolului mediului înconjurător pentru viața și activitatea societății",
+    "4.3": "Dezvoltarea interesului pentru cunoașterea și înțelegerea diversității naturale și umane"
+  }
+}

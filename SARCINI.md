@@ -54,6 +54,18 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
      - [x] Raportul final ajunge la părinte (Flavian, 25.12: „Da, ajunge”): **📤 Trimite**, apoi părintele îl vede în pagina
        părinților și în aplicația pentru familii și îl tipărește. Copilul nu-l vede în aplicația lui.
   3. Evaluarea finală (14 perechi clasă × materie, I–IV) gata pe 07.05.2027; evaluarea inițială gata pe 30.07.2027.
+     - [x] 3a, partea de aplicație (tot în v132, încă nepublicată; Flavian, 25.12: „după ce termini treci la modulul 3a”):
+       pagina „📝 Evaluarea finală” (I–IV), 14 teste finale originale cu matrice de specificații, barem, descriptori FB/B/S/I pe
+       item, tabelul elev × item, calificativul propus și confirmat, analiza rezultatelor cu măsurile, tipărirea, manualul,
+       școala demo. Textele competențelor din programele oficiale (edums.ro) în `curriculum/competente/`.
+     - [ ] De făcut 3a: testele citite de câte o învățătoare la fiecare clasă (I–IV), ca la EN.
+     - [ ] Decizii 3a (ale noastre, de confirmat): calificativul propus = media descriptorilor pe itemi (FB 4 … I 1; de la 3,5
+       FB, 2,5 B, 1,5 S); un item fără răspuns = I; pragurile descriptorilor scrise pe fiecare item; ponderea unei competențe =
+       punctele itemilor ei, împărțite egal când un item are mai multe competențe; testele se dau pe hârtie (varianta pe
+       tabletă mai târziu); un singur test final pe clasă și materie; calificativele nu intră singure în catalog; durata 40 de
+       minute la clasa I, 45 la II–IV. Competența 3.3 de la educație civică e opțională în programă.
+     - [ ] 3b, evaluarea inițială: aceleași pagini cu `fel: "initial"` (testele din achizițiile anului trecut), comparația
+       inițial–final pe competențe și legătura cu evaluarea inițială de la învățarea remedială.
   4. Secretariat: registrul de intrări-ieșiri (coloanele după registrul școlii) și adeverințe de elev; fără CNP salvat; gata pe 21.05.2027.
   5. Raportul învățării pentru director (intern + pentru inspectorat, fără nume, grupuri sub 5 ascunse) gata pe 11.06.2027.
 - [ ] Ce i-am cerut lui Flavian: o învățătoare de a II-a și una de a IV-a care să citească testele EN; registrul și un model de adeverință

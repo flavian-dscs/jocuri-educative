@@ -90,6 +90,7 @@ aplicația.”
    - Pregătirea pentru Evaluarea Națională (II și IV): testele de antrenament, punctajele pe itemi, raportul
    - După Evaluarea Națională: structura probei, punctajele, PII, procesul-verbal pentru părinți
    - Raportul anual de evaluare de la clasa pregătitoare și de la clasa I (Anexele 1 și 2): bifele pe competențe, propunerile, tipărirea, trimiterea către părinte
+   - Evaluarea finală (I–IV): dosarul testului (matrice, test, barem și descriptori), rezultatele pe itemi, calificativele, analiza pentru comisie
    - Învățarea remedială (ÎR) și literația
    - Ședința cu părinții, fișa elevului, adeverința de portofoliu
 4. **PRIMII (proiectul)**
@@ -277,6 +278,20 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   propunerile neconfirmate la cognitiv, trei rapoarte finale, două trimise (unul e al copilului părintelui demo). Anexa 1
   este din documentul CNEE din august 2024 (forma aprobată din Monitorul Oficial n-am putut-o deschide); Anexa 2 este din
   documentul publicat odată cu ordinul (edupedu.ro, 2024). Manual: `elevi-raport-cp`, `familie-raport-anual`.
+- **📝 Evaluarea finală la clasele I–IV** (modulul 3a din „Cele cinci module pentru școli”, Flavian, 25.12.2026). Pagina
+  `/clasa/:id/evaluare-finala`, în meniul **Clasa mea**, la clasele I–IV. Câte un test final pentru fiecare clasă × materie cu
+  test scris (14): CLR și MEM (I, II); LLR, matematică, științe, educație civică (III); plus istorie și geografie (IV), în
+  `curriculum/evaluare-finala/<clasa>-<materie>-final.json`. Fiecare item are competențele specifice, lecțiile, nivelul
+  cognitiv (cunoaștere, aplicare, raționament), baremul de la maxim la 0, descriptorii FB/B/S/I și pragurile lor; verificate de
+  `server/evaluare-finala.js` (`verificaToate`). Textele competențelor generale și specifice, extrase din programele oficiale
+  (edums.ro), sunt în `curriculum/competente/*.json`. Dosarul de tipărit: matricea de specificații (competențe × niveluri, cu
+  puncte și ponderi), testul și baremul cu descriptorii. Rezultatele: un test pe clasă și materie (`ef_sesiuni`), tabel elev ×
+  item cu descriptorul atins colorat, calificativul propus (media descriptorilor: FB = 4 … I = 1; de la 3,5 FB, de la 2,5 B,
+  de la 1,5 S) confirmat de învățător (`ef_punctaje.calificativ`), „✔ Confirm calificativele propuse”. Analiza: calificativele,
+  itemii, competențele (✅ 75%+, 🟡 50–74%, 🔴 sub 50% de recuperat), măsurile (ciornă după reguli fixe, rescrisă de învățător),
+  tipărite pentru comisia metodică (fără nume) și tabelul rezultatelor (cu nume). Rute în `server/routes/evaluare-finala.js`:
+  vede oricine are acces la clasă; scriu învățătorul clasei și directorul. Calificativele nu intră singure în catalog. Test
+  `test/evaluare-finala.test.js`. Manual: `elevi-evaluare-finala`.
 
 ### v131 (publicată pe 25 decembrie 2026)
 - **🇷🇴🌍 Povești adevărate** (Flavian, 24.12: „povești din întâmplări reale… despre daci, despre romani… geografie, munți,

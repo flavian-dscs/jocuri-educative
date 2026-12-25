@@ -1,0 +1,244 @@
+{
+  "id": "3-stiinte-final",
+  "fel": "final",
+  "clasa": 3,
+  "materie": "stiinte",
+  "titlu": "Micii cercetători ai naturii",
+  "durata": 45,
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": ["1.1"],
+      "lectii": ["3-stiinte-grupe-animale-nevertebrate-pesti-amfibieni", "3-stiinte-grupe-animale-reptile-pasari-mamifere"],
+      "nivel": "cunoastere",
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare viețuitoare cu grupa de animale din care face parte. Scrie pe linie litera potrivită. Fiecare grupă se folosește o singură dată.",
+      "perechi": [
+        ["albina", "insecte"],
+        ["crapul", "pești"],
+        ["broasca", "amfibieni"],
+        ["șopârla", "reptile"],
+        ["barza", "păsări"],
+        ["ariciul", "mamifere"]
+      ],
+      "max": 6,
+      "barem": [
+        { "puncte": 6, "descriere": "albina – insecte; crapul – pești; broasca – amfibieni; șopârla – reptile; barza – păsări; ariciul – mamifere: toate cele șase potriviri corecte (câte un punct pentru fiecare)." },
+        { "puncte": 5, "descriere": "Cinci potriviri corecte." },
+        { "puncte": 4, "descriere": "Patru potriviri corecte." },
+        { "puncte": 3, "descriere": "Trei potriviri corecte." },
+        { "puncte": 2, "descriere": "Două potriviri corecte." },
+        { "puncte": 1, "descriere": "O potrivire corectă." },
+        { "puncte": 0, "descriere": "Nicio potrivire corectă sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 6, "B": 4, "S": 3 },
+      "descriptori": {
+        "FB": "Recunoaște grupa din care face parte fiecare dintre cele șase animale.",
+        "B": "Recunoaște grupa a patru sau cinci animale.",
+        "S": "Recunoaște grupa a trei animale.",
+        "I": "Recunoaște grupa a cel mult două animale."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": ["1.1", "1.2"],
+      "lectii": ["3-stiinte-caracteristici-vietuitoare", "3-stiinte-reactii-animale", "3-stiinte-stari-de-agregare"],
+      "nivel": "cunoastere",
+      "tip": "alegere-multipla",
+      "cerinta": "Încercuiește litera răspunsului corect. La fiecare întrebare este un singur răspuns corect.",
+      "intrebari": [
+        { "text": "De ce au nevoie toate viețuitoarele ca să trăiască?", "variante": ["de jucării și de haine", "de apă, de aer și de hrană", "numai de lumină"], "corect": 1 },
+        { "text": "Ce face ariciul în timpul iernii?", "variante": ["pleacă spre țările calde", "înoată în râu după hrană", "hibernează într-un adăpost cu frunze uscate"], "corect": 2 },
+        { "text": "Care dintre aceste obiecte este atras de magnet?", "variante": ["un cui de fier", "o gumă de șters", "o riglă de lemn", "un pahar de sticlă"], "corect": 0 },
+        { "text": "Turnăm laptele dintr-o sticlă într-o cană. Laptele:", "variante": ["devine solid", "își păstrează forma sticlei", "ia forma cănii"], "corect": 2 },
+        { "text": "În timpul unei furtuni, după ce vedem fulgerul, auzim:", "variante": ["ninsoarea", "tunetul", "roua"], "corect": 1 }
+      ],
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "1 – b) de apă, de aer și de hrană; 2 – c) hibernează într-un adăpost cu frunze uscate; 3 – a) un cui de fier; 4 – c) ia forma cănii; 5 – b) tunetul: toate cele cinci răspunsuri corecte (câte un punct pentru fiecare)." },
+        { "puncte": 4, "descriere": "Patru răspunsuri corecte." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect, mai multe variante încercuite la aceeași întrebare sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 3 },
+      "descriptori": {
+        "FB": "Alege corect răspunsul la toate cele cinci întrebări despre viețuitoare, magneți, stările corpurilor și fenomenele naturii.",
+        "B": "Alege corect răspunsul la patru întrebări.",
+        "S": "Alege corect răspunsul la trei întrebări.",
+        "I": "Alege corect răspunsul la cel mult două întrebări."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": ["1.1"],
+      "lectii": ["3-stiinte-circuitul-apei", "3-stiinte-miscarea-apei", "3-stiinte-fenomene-naturii"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Completează textul despre drumul apei în natură cu cuvintele din chenar. Folosește fiecare cuvânt o singură dată.\n[ nori · se evaporă · râuri · ploaie ]\nSoarele încălzește apa din lacuri și din mări. Apa a) ______________ și urcă în aer sub formă de vapori. Sus, unde este mai frig, vaporii se răcesc și formează b) ______________. Din nori, apa cade pe pământ sub formă de c) ______________ sau de ninsoare. O parte din apă ajunge în pârâuri și în d) ______________, care o duc înapoi spre mări.",
+      "spatiu": 1,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) se evaporă; b) nori; c) ploaie; d) râuri – toate cele patru completări corecte (câte un punct pentru fiecare)." },
+        { "puncte": 3, "descriere": "Trei completări corecte." },
+        { "puncte": 2, "descriere": "Două completări corecte." },
+        { "puncte": 1, "descriere": "O completare corectă." },
+        { "puncte": 0, "descriere": "Nicio completare corectă sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Completează corect toate cele patru etape ale circuitului apei în natură.",
+        "B": "Completează corect trei etape ale circuitului apei.",
+        "S": "Completează corect două etape ale circuitului apei.",
+        "I": "Completează corect cel mult o etapă."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": ["1.2"],
+      "lectii": ["3-stiinte-topire-solidificare-vaporizare-condensare"],
+      "nivel": "aplicare",
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare întâmplare de zi cu zi cu transformarea care are loc. Scrie pe linie litera potrivită.",
+      "perechi": [
+        ["Înghețata lăsată la soare se înmoaie și curge pe băț.", "topire"],
+        ["Apa pusă în congelator se transformă în cuburi de gheață.", "solidificare"],
+        ["Rufele ude, întinse la soare, se usucă.", "vaporizare"],
+        ["Oglinda din baie se aburește după un duș fierbinte.", "condensare"]
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "înghețata – topire; apa din congelator – solidificare; rufele ude – vaporizare; oglinda aburită – condensare: toate cele patru potriviri corecte (câte un punct pentru fiecare)." },
+        { "puncte": 3, "descriere": "Trei potriviri corecte." },
+        { "puncte": 2, "descriere": "Două potriviri corecte." },
+        { "puncte": 1, "descriere": "O potrivire corectă." },
+        { "puncte": 0, "descriere": "Nicio potrivire corectă sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște transformarea apei sau a altor corpuri în toate cele patru întâmplări de zi cu zi.",
+        "B": "Recunoaște transformarea în trei întâmplări.",
+        "S": "Recunoaște transformarea în două întâmplări.",
+        "I": "Recunoaște transformarea în cel mult o întâmplare."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": ["1.1", "1.2"],
+      "lectii": ["3-stiinte-efecte-interactiuni", "3-stiinte-interactiuni", "3-stiinte-miscare-repaus"],
+      "nivel": "aplicare",
+      "tip": "exercitii",
+      "cerinta": "Citește fiecare situație și răspunde.\na) Andrei lovește mingea cu piciorul, iar mingea pornește spre poartă. Ce efect are lovitura asupra mingii: deformare sau punere în mișcare? ______________\nb) Maria apasă cu palma o bilă de plastilină, iar bila se turtește. Ce efect are apăsarea asupra bilei: deformare sau punere în mișcare? ______________\nc) Un măr se desprinde de pe ramură și cade pe pământ. Ce îl face să cadă? ______________\nd) Ioana și Mihai aleargă aceeași distanță, 50 de metri. Ioana ajunge la capăt în 10 secunde, iar Mihai în 12 secunde. Cine a fost mai rapid? ______________",
+      "spatiu": 2,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) punere în mișcare; b) deformare; c) atracția Pământului (interacțiunea gravitațională; se acceptă „Pământul îl atrage”, „greutatea lui”); d) Ioana (a parcurs aceeași distanță în mai puțin timp) – toate cele patru răspunsuri corecte (câte un punct pentru fiecare)." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă. La c) nu se acceptă „vântul” sau „pentru că s-a copt” fără ideea de atracție a Pământului." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște efectele interacțiunilor (deformare, punere în mișcare), atracția Pământului și compară corect rapiditatea a două mișcări.",
+        "B": "Rezolvă corect trei dintre cele patru situații.",
+        "S": "Rezolvă corect două situații.",
+        "I": "Rezolvă corect cel mult o situație."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": ["3.1"],
+      "lectii": ["3-stiinte-activitate-odihna"],
+      "nivel": "aplicare",
+      "tip": "raspuns-scurt",
+      "cerinta": "Citește programul lui Radu într-o zi de școală și răspunde.\na) Scrie o activitate din program prin care Radu se odihnește activ, în aer liber.\nb) Câte ore doarme Radu, de la ora la care se culcă până la ora la care se trezește?\nc) Un copil de vârsta ta are nevoie de 9–11 ore de somn. La ce oră ar trebui să se culce Radu cel mai târziu, ca să doarmă 9 ore și să se trezească tot la ora 7:00?\nd) Scrie un sfat pentru Radu despre timpul pe care îl petrece în fața ecranelor (tabletă, televizor).",
+      "tabel": {
+        "cap": ["Ora", "Ce face Radu"],
+        "randuri": [
+          ["7:00", "Se trezește, se spală și ia micul dejun."],
+          ["8:00 – 12:00", "Este la școală."],
+          ["13:00", "Ia prânzul."],
+          ["14:00 – 18:00", "Se joacă pe tabletă, în camera lui."],
+          ["18:00 – 19:00", "Își face temele."],
+          ["19:00 – 20:00", "Se plimbă cu bicicleta în parc, împreună cu tata."],
+          ["20:00 – 23:00", "Se uită la televizor."],
+          ["23:00", "Se culcă."]
+        ]
+      },
+      "spatiu": 5,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) plimbarea cu bicicleta în parc; b) 8 ore (de la 23:00 la 7:00); c) la ora 22:00 (se acceptă „ora 10 seara”); d) un sfat potrivit, de exemplu: „Stai mai puțin pe tabletă și la televizor și ieși mai mult la joacă afară” sau „Fă-ți temele înainte să te joci pe tabletă” – câte un punct pentru fiecare răspuns corect." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă. La d) nu se acceptă un sfat care nu privește timpul petrecut în fața ecranelor sau care îl mărește." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Folosește programul zilei ca să recunoască odihna activă, să calculeze durata somnului, să găsească ora potrivită de culcare și să dea un sfat sănătos despre ecrane.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe despre programul zilei.",
+        "S": "Rezolvă corect două cerințe (de exemplu, recunoaște odihna activă și dă un sfat potrivit).",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": ["2.1", "2.4"],
+      "lectii": ["3-stiinte-investigatie-plan-dat", "3-stiinte-reactii-plante"],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "cerinta": "Citește despre investigația Anei și privește tabelul cu rezultatele.\nAna a vrut să afle dacă plantele au nevoie de lumină. A luat două ghivece la fel, cu același fel de pământ, și a pus în fiecare câte o plantă de fasole la fel de mare. Le-a udat pe amândouă cu aceeași cantitate de apă. Ghiveciul A l-a pus pe pervaz, la lumină. Ghiveciul B l-a pus într-un dulap întunecat. După două săptămâni, Ana a notat ce a observat.\na) Ce a vrut să afle Ana prin investigația ei?\nb) Ce a fost diferit pentru cele două plante?\nc) De ce a folosit Ana același fel de pământ și aceeași cantitate de apă pentru ambele plante?\nd) Scrie concluzia investigației, folosind rezultatele din tabel.",
+      "tabel": {
+        "cap": ["Ghiveciul", "Unde a stat", "Culoarea frunzelor", "Cum arată tulpina"],
+        "randuri": [
+          ["A", "pe pervaz, la lumină", "verde", "dreaptă și puternică"],
+          ["B", "în dulap, la întuneric", "galben-palid", "subțire, slabă și aplecată"]
+        ]
+      },
+      "spatiu": 7,
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "a) Dacă plantele au nevoie de lumină (ca să crească sănătoase) – 1 p; b) lumina: planta A a stat la lumină, iar planta B la întuneric – 1 p; c) ca să fie sigură că diferența dintre plante vine doar de la lumină (celelalte condiții au fost la fel) – 1 p; d) concluzie completă, sprijinită pe rezultate, de exemplu: „Plantele au nevoie de lumină ca să crească sănătoase. Planta de la lumină are frunze verzi și tulpină puternică, iar cea de la întuneric are frunze galbene și tulpină slabă.” – 2 p. Toate cerințele rezolvate corect." },
+        { "puncte": 4, "descriere": "Patru puncte din cele cinci: de exemplu, a), b) și c) corecte, iar la d) concluzia este corectă, dar nu folosește rezultatele din tabel (1 p la d)); sau d) complet, dar una dintre cerințele a)–c) greșită." },
+        { "puncte": 3, "descriere": "Trei puncte din cele cinci (de exemplu, a), b) și o concluzie corectă fără rezultate)." },
+        { "puncte": 2, "descriere": "Două puncte din cele cinci (de exemplu, doar a) și b) corecte)." },
+        { "puncte": 1, "descriere": "Un singur punct (o cerință dintre a)–c) corectă sau doar o concluzie parțială)." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă. Nu se acceptă la d) o concluzie care nu privește lumina (de exemplu, „Plantele au nevoie de apă”)." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște întrebarea investigației, condiția schimbată și rostul condițiilor păstrate la fel și formulează o concluzie corectă, sprijinită pe rezultatele din tabel.",
+        "B": "Rezolvă aproape toată sarcina (4 puncte): de exemplu, formulează o concluzie corectă, dar fără să folosească rezultatele, sau nu explică de ce condițiile au fost păstrate la fel.",
+        "S": "Recunoaște câteva etape ale investigației (2–3 puncte): de exemplu, întrebarea și condiția schimbată, cu o concluzie incompletă sau lipsă.",
+        "I": "Rezolvă corect cel mult o cerință a investigației (0–1 puncte)."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": ["3.2"],
+      "lectii": ["3-stiinte-poluarea", "3-stiinte-resurse-naturale"],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "cerinta": "Citește întâmplarea și răspunde.\nLângă satul bunicilor curge un pârâu limpede. Într-o zi, cineva a aruncat pe malul lui sticle de plastic, cutii și saci cu gunoi. După o vreme, apa a devenit tulbure și urât mirositoare, iar peștii și broaștele nu s-au mai văzut.\na) Ce fel de poluare este descrisă în întâmplare?\nb) Scrie o urmare a acestei poluări pentru viețuitoarele din pârâu.\nc) Scrie două fapte prin care tu poți ajuta la protejarea apei și a naturii din jurul tău.",
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) poluarea apei (se acceptă și „poluarea apei și a solului”) – 1 p; b) o urmare potrivită, de exemplu: „peștii și broaștele se îmbolnăvesc, mor sau pleacă”, „viețuitoarele nu mai au apă curată” – 1 p; c) două fapte potrivite, de exemplu: „arunc gunoiul doar la coș”, „strâng deșeurile în saci, la o acțiune de ecologizare”, „colectez separat plasticul”, „închid robinetul când nu folosesc apa” – câte 1 p pentru fiecare faptă (2 p). Toate cerințele rezolvate corect." },
+        { "puncte": 3, "descriere": "Trei puncte din cele patru (de exemplu, a) și b) corecte și o singură faptă potrivită la c))." },
+        { "puncte": 2, "descriere": "Două puncte din cele patru (de exemplu, doar cele două fapte de la c) sau a) și o faptă)." },
+        { "puncte": 1, "descriere": "Un singur răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă. Nu se punctează la c) fapte care nu ajută mediul sau care repetă aceeași idee." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște poluarea apei, explică o urmare a ei pentru viețuitoare și propune două fapte prin care poate proteja mediul.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe (de exemplu, propune o singură faptă de protejare a mediului).",
+        "S": "Rezolvă corect două cerințe (de exemplu, recunoaște poluarea și propune o faptă potrivită).",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    }
+  ]
+}

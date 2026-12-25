@@ -1,0 +1,33 @@
+{
+  "clasa": 3,
+  "materie": "matematica",
+  "disciplina": "Matematică",
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "MATEMATICA III IV 2014.pdf",
+    "url": "https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf"
+  },
+  "generale": {
+    "1": "Identificarea unor relații / regularități din mediul apropiat",
+    "2": "Utilizarea numerelor în calcule",
+    "3": "Explorarea caracteristicilor geometrice ale unor obiecte localizate în mediul apropiat",
+    "4": "Utilizarea unor etaloane convenționale pentru măsurări și estimări",
+    "5": "Rezolvarea de probleme în situații familiare"
+  },
+  "specifice": {
+    "1.1": "Observarea unor modele / regularități din cotidian, pentru crearea de raționamente proprii",
+    "1.2": "Aplicarea unei reguli pentru continuarea unor modele repetitive",
+    "2.1": "Recunoașterea numerelor naturale din concentrul 0- 10 000 și a fracțiilor subunitare sau echiunitare, cu numitori mai mici sau egali cu 10",
+    "2.2": "Compararea numerelor naturale în concentrul 0 – 10 000, respectiv a fracțiilor subunitare sau echiunitare care au același numitor, mai mic sau egal cu 10",
+    "2.3": "Ordonarea numerelor naturale în concentrul 0 – 10 000 și respectiv a fracțiilor subunitare sau echiunitare care au același numitor, mai mic sau egal cu 10",
+    "2.4": "Efectuarea de adunări și scăderi de numere naturale în concentrul 0 - 10 000 sau cu fracții cu același numitor",
+    "2.5": "Efectuarea de înmulțiri de numere în concentrul 0 - 10 000 și de împărțiri folosind tabla înmulțirii, respectiv tabla împărțirii",
+    "3.1": "Localizarea unor obiecte în spațiu și în reprezentări, în situații familiare",
+    "3.2": "Explorarea caracteristicilor simple ale figurilor și corpurilor geometrice în contexte familiare",
+    "4.1": "Utilizarea unor instrumente și unități de măsură standardizate, în situații concrete",
+    "4.2": "Operarea cu unități de măsură standardizate, fără transformări",
+    "5.1": "Utilizarea terminologiei specifice și a unor simboluri matematice în rezolvarea și/sau compunerea de probleme cu raționamente simple",
+    "5.2": "Înregistrarea în tabele a unor date observate din cotidian",
+    "5.3": "Rezolvarea de probleme cu operațiile aritmetice studiate, în concentrul 0 - 10 000"
+  }
+}

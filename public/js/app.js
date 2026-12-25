@@ -26,6 +26,7 @@ import { remedierePagina } from './views/remediere.js';
 import { literatiePagina } from './views/literatie.js';
 import { evaluareNationalaPagina } from './views/evaluare-nationala.js';
 import { raportCpPagina } from './views/raport-cp.js';
+import { evaluareFinalaPagina } from './views/evaluare-finala.js';
 import { primiiPagina, documentePagina } from './views/primii.js';
 import { birouPagina, pontajPagina, documenteBirouPagina } from './views/birou.js';
 import { pcoPagina } from './views/pco.js';
@@ -117,6 +118,7 @@ const routes = [
   ['/clasa/:id/remediere', remedierePagina],
   ['/clasa/:id/literatie', literatiePagina],
   ['/clasa/:id/evaluare-nationala', evaluareNationalaPagina],
+  ['/clasa/:id/evaluare-finala', evaluareFinalaPagina],
   ['/clasa/:id/raport-anual', raportCpPagina],
   ['/clasa/:id/sedinta', sedintaClasa],
   ['/elev/:id/sedinta', sedintaElev],
@@ -621,6 +623,7 @@ function meniuClasa(orgId, path, navLink) {
       navLink(`${b}/bilet`, '🎟️', 'Bilet de ieșire'),
       navLink(`${b}/teste`, '📋', 'Teste de unitate'),
       c && [2, 4].includes(c.grade) ? navLink(`${b}/evaluare-nationala`, '🎯', 'Evaluarea Națională') : null,
+      c && c.grade >= 1 && c.grade <= 4 ? navLink(`${b}/evaluare-finala`, '📝', 'Evaluarea finală') : null,
       navLink(`${b}/provocarea-zilei`, '🔥', 'Provocarea zilei'),
       navLink(`${b}/harta`, '🗺️', 'Harta clasei'),
       navLink(`${b}/diplome`, '🏆', 'Diplome'),

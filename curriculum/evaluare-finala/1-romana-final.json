@@ -1,0 +1,478 @@
+{
+  "id": "1-romana-final",
+  "fel": "final",
+  "clasa": 1,
+  "materie": "romana",
+  "titlu": "Oaspetele din grădină",
+  "durata": 40,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Oaspetele din grădină",
+      "autor": "",
+      "paragrafe": [
+        "Era o seară caldă de vară. Ana și fratele ei, Mihai, se jucau în grădina bunicii.",
+        "Deodată, sub tufa de trandafiri s-a auzit un foșnet. Mihai s-a apropiat încet. Acolo era un arici mic, cu țepi cafenii.",
+        "– Ce face aici? a întrebat Ana.",
+        "– Caută gâze și melci, a spus bunica. Ariciul este prietenul grădinii.",
+        "Copiii au adus o farfurie cu apă și au pus-o lângă tufă. Ariciul a băut și apoi s-a ascuns sub frunze.",
+        "De atunci, Ana și Mihai îl așteaptă în fiecare seară."
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": [
+        "3.2"
+      ],
+      "lectii": [
+        "1-romana-textul-cine-unde-cand",
+        "1-romana-titlu-autor-alineat"
+      ],
+      "nivel": "cunoastere",
+      "tip": "alegere-multipla",
+      "text": "t1",
+      "cerinta": "Citește textul „Oaspetele din grădină”. Încercuiește răspunsul corect.",
+      "intrebari": [
+        {
+          "text": "Unde se jucau copiii?",
+          "variante": [
+            "în parc",
+            "în grădina bunicii",
+            "în curtea școlii"
+          ],
+          "corect": 1
+        },
+        {
+          "text": "Ce animal era sub tufa de trandafiri?",
+          "variante": [
+            "un iepure",
+            "o broască",
+            "un arici"
+          ],
+          "corect": 2
+        },
+        {
+          "text": "Ce au adus copiii lângă tufă?",
+          "variante": [
+            "o farfurie cu apă",
+            "un măr",
+            "o cutie"
+          ],
+          "corect": 0
+        }
+      ],
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "Toate trei răspunsurile corecte: „în grădina bunicii”; „un arici”; „o farfurie cu apă”."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două răspunsuri corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect, mai multe variante încercuite la fiecare întrebare sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 3,
+        "B": 2,
+        "S": 1
+      },
+      "descriptori": {
+        "FB": "Găsește în text toate cele trei informații cerute (locul, personajul-animal, ce au adus copiii).",
+        "B": "Găsește în text două dintre cele trei informații cerute.",
+        "S": "Găsește în text o singură informație cerută.",
+        "I": "Nu găsește în text nicio informație cerută."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": [
+        "3.2"
+      ],
+      "lectii": [
+        "1-romana-textul-cine-unde-cand"
+      ],
+      "nivel": "cunoastere",
+      "tip": "adevarat-fals",
+      "text": "t1",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă, după text.",
+      "afirmatii": [
+        {
+          "text": "Întâmplarea are loc într-o seară de iarnă.",
+          "corect": false
+        },
+        {
+          "text": "Ariciul avea țepi cafenii.",
+          "corect": true
+        },
+        {
+          "text": "Bunica spune că ariciul caută gâze și melci.",
+          "corect": true
+        },
+        {
+          "text": "Mihai a fugit speriat de arici.",
+          "corect": false
+        }
+      ],
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "F, A, A, F: toate patru răspunsurile corecte (câte un punct pentru fiecare răspuns corect)."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei răspunsuri corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două răspunsuri corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Stabilește corect, după text, dacă toate cele patru afirmații sunt adevărate sau false.",
+        "B": "Stabilește corect trei afirmații.",
+        "S": "Stabilește corect două afirmații.",
+        "I": "Stabilește corect cel mult o afirmație."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": [
+        "1.3"
+      ],
+      "lectii": [
+        "1-romana-sens-opus"
+      ],
+      "nivel": "cunoastere",
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare cuvânt din stânga cu cuvântul care are sens opus, din dreapta.",
+      "perechi": [
+        [
+          "mic",
+          "mare"
+        ],
+        [
+          "cald",
+          "rece"
+        ],
+        [
+          "seară",
+          "dimineață"
+        ],
+        [
+          "încet",
+          "repede"
+        ]
+      ],
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "Toate patru legăturile corecte: mic – mare; cald – rece; seară – dimineață; încet – repede."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei legături corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două legături corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "O legătură corectă."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Nicio legătură corectă sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Recunoaște cuvântul cu sens opus pentru toate cele patru cuvinte.",
+        "B": "Recunoaște cuvântul cu sens opus pentru trei cuvinte.",
+        "S": "Recunoaște cuvântul cu sens opus pentru două cuvinte.",
+        "I": "Recunoaște cuvântul cu sens opus pentru cel mult un cuvânt."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": [
+        "1.3"
+      ],
+      "lectii": [
+        "1-romana-silaba"
+      ],
+      "nivel": "aplicare",
+      "tip": "exercitii",
+      "cerinta": "Desparte în silabe cuvintele. În paranteză, scrie câte silabe are fiecare cuvânt.\na) grădina: ____________________ ( ___ )\nb) arici: ____________________ ( ___ )\nc) frunze: ____________________ ( ___ )\nd) farfurie: ____________________ ( ___ )",
+      "spatiu": 4,
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "a) gră-di-na (3); b) a-ri-ci (3); c) frun-ze (2); d) far-fu-ri-e (4) – toate patru cuvintele despărțite corect, cu numărul corect de silabe. Un cuvânt primește punctul numai dacă despărțirea și numărul silabelor sunt amândouă corecte."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei cuvinte despărțite corect, cu numărul corect de silabe."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două cuvinte despărțite corect, cu numărul corect de silabe."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un cuvânt despărțit corect, cu numărul corect de silabe."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun cuvânt despărțit corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Desparte corect în silabe toate cele patru cuvinte și numără corect silabele.",
+        "B": "Desparte corect în silabe trei cuvinte, cu numărul corect de silabe.",
+        "S": "Desparte corect în silabe două cuvinte, cu numărul corect de silabe.",
+        "I": "Desparte corect în silabe cel mult un cuvânt."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": [
+        "4.1",
+        "4.2"
+      ],
+      "lectii": [
+        "1-romana-majuscula-propozitie-titlu",
+        "1-romana-majuscula-nume",
+        "1-romana-punctul-semnul-intrebarii"
+      ],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Transcrie propozițiile cu litere de mână. Scrie cu literă mare unde trebuie și pune la sfârșit semnul potrivit: punct (.) sau semnul întrebării (?).\na) ana a găsit un arici\nb) ce mănâncă ariciul\nc) bunica lui mihai stă la brașov",
+      "spatiu": 6,
+      "max": 6,
+      "barem": [
+        {
+          "puncte": 6,
+          "descriere": "a) Ana a găsit un arici. b) Ce mănâncă ariciul? c) Bunica lui Mihai stă la Brașov. Se punctează 6 elemente, câte 1 punct: majusculele din a) (Ana), din b) (Ce), din c) (Bunica, Mihai, Brașov – toate trei) și semnul de la sfârșitul fiecărei propoziții (. ? .). Toate cele 6 elemente sunt corecte."
+        },
+        {
+          "puncte": 5,
+          "descriere": "Cinci din cele șase elemente sunt corecte (de exemplu, lipsește doar majuscula de la „Brașov”)."
+        },
+        {
+          "puncte": 4,
+          "descriere": "Patru din cele șase elemente sunt corecte."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei din cele șase elemente sunt corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două din cele șase elemente sunt corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur element corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun element corect sau propozițiile nu sunt transcrise."
+        }
+      ],
+      "praguri": {
+        "FB": 6,
+        "B": 4,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Transcrie corect cele trei propoziții: scrie cu majusculă începutul propoziției și numele de persoane și de locuri și pune semnul potrivit la sfârșitul fiecărei propoziții.",
+        "B": "Transcrie propozițiile cu una sau două greșeli de majusculă sau de punctuație.",
+        "S": "Transcrie propozițiile cu trei sau patru greșeli de majusculă sau de punctuație.",
+        "I": "Folosește corect cel mult o majusculă sau un semn de punctuație."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": [
+        "4.1",
+        "3.1"
+      ],
+      "lectii": [
+        "1-romana-ce-ci-ge-gi",
+        "1-romana-che-chi-ghe-ghi"
+      ],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Completează cuvintele cu grupul de litere potrivit. Alege din: ce, ci, ge, gi, che, chi, ghe, ghi.\na) ari______\nb) ______tară\nc) ______rafă\nd) o______lari",
+      "spatiu": 2,
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "a) arici (ci); b) chitară (chi); c) girafă (gi); d) ochelari (che) – toate patru corecte."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei cuvinte completate corect."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două cuvinte completate corect."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un cuvânt completat corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun cuvânt completat corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Completează corect toate cele patru cuvinte cu grupurile de litere ci, chi, gi, che.",
+        "B": "Completează corect trei cuvinte.",
+        "S": "Completează corect două cuvinte.",
+        "I": "Completează corect cel mult un cuvânt."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": [
+        "3.2"
+      ],
+      "lectii": [
+        "1-romana-textul-cine-unde-cand"
+      ],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "Răspunde în scris, cu câte o propoziție.\na) De ce spune bunica că ariciul este prietenul grădinii?\nb) De ce au pus copiii o farfurie cu apă lângă tufă?",
+      "spatiu": 4,
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "Se dau 3 puncte, câte unul pentru: idee corectă la a), de exemplu: „Ariciul mănâncă gâzele și melcii care strică plantele.”; idee corectă la b), de exemplu: „Copiii au pus apă ca să bea ariciul.”; ambele răspunsuri scrise ca propoziții, cu literă mare la început și punct la sfârșit. Toate trei criteriile sunt îndeplinite."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două criterii îndeplinite: ambele idei sunt corecte, dar propozițiile nu au literă mare sau punct; sau o singură idee corectă, scrisă ca propoziție corectă."
+        },
+        {
+          "puncte": 1,
+          "descriere": "O singură idee corectă, scrisă fără literă mare sau fără punct."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Nicio idee corectă sau răspuns lipsă. Punctul pentru scrierea propoziției se dă numai împreună cu o idee corectă."
+        }
+      ],
+      "praguri": {
+        "FB": 3,
+        "B": 2,
+        "S": 1
+      },
+      "descriptori": {
+        "FB": "Explică, pe baza textului, de ce ariciul este prietenul grădinii și de ce copiii i-au pus apă, în propoziții scrise corect.",
+        "B": "Dă ambele explicații, dar nu scrie corect propozițiile, sau dă o explicație, scrisă corect.",
+        "S": "Dă o singură explicație potrivită, scrisă cu greșeli de majusculă sau de punctuație.",
+        "I": "Nu dă nicio explicație potrivită cu textul."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": [
+        "4.3",
+        "4.2"
+      ],
+      "lectii": [
+        "1-romana-scrierea-imaginativa",
+        "1-romana-majuscula-propozitie-titlu"
+      ],
+      "nivel": "rationament",
+      "tip": "redactare",
+      "cerinta": "Scrie 3 propoziții despre un animal care îți place. Poți spune cum arată, ce mănâncă sau unde trăiește. Începe fiecare propoziție cu literă mare și pune semnul potrivit la sfârșit.",
+      "spatiu": 6,
+      "max": 5,
+      "barem": [
+        {
+          "puncte": 5,
+          "descriere": "Criterii: câte 1 punct pentru fiecare propoziție despre animalul ales, cu înțeles (cel mult 3 puncte); 1 punct dacă toate propozițiile încep cu literă mare; 1 punct dacă toate propozițiile au semnul potrivit la sfârșit. Punctele pentru majuscule și semne se dau numai dacă elevul a scris cel puțin două propoziții potrivite. Exemplu: „Pisica mea se numește Miți. Ea are blana albă și moale. Miți bea lapte și se joacă cu mingea.” Toate criteriile sunt îndeplinite."
+        },
+        {
+          "puncte": 4,
+          "descriere": "Trei propoziții potrivite și un singur criteriu de scriere îndeplinit (de exemplu, o propoziție nu începe cu literă mare); sau două propoziții potrivite, scrise cu literă mare și cu semnul potrivit la sfârșit."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei propoziții potrivite, fără majuscule și fără semnele potrivite la sfârșit; sau două propoziții potrivite și un singur criteriu de scriere îndeplinit."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două propoziții potrivite, fără majuscule și fără semnele potrivite la sfârșit."
+        },
+        {
+          "puncte": 1,
+          "descriere": "O singură propoziție cu înțeles despre un animal."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Nicio propoziție cu înțeles despre un animal sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 5,
+        "B": 4,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Scrie trei propoziții cu înțeles despre un animal, fiecare cu literă mare la început și cu semnul potrivit la sfârșit.",
+        "B": "Scrie trei propoziții potrivite, dar greșește la majuscule sau la semnele de la sfârșit, ori scrie două propoziții potrivite, corect scrise.",
+        "S": "Scrie două-trei propoziții potrivite, cu greșeli de majusculă și de punctuație.",
+        "I": "Scrie cel mult o propoziție despre un animal."
+      }
+    }
+  ]
+}

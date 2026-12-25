@@ -1,0 +1,280 @@
+{
+  "id": "4-istorie-final",
+  "fel": "final",
+  "clasa": 4,
+  "materie": "istorie",
+  "titlu": "Călătorie prin istoria românilor",
+  "durata": 45,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Ce au scris anticii despre geto-daci",
+      "autor": "",
+      "paragrafe": [
+        "Herodot, un istoric grec care a trăit acum aproximativ 2 500 de ani, este numit „părintele istoriei”. El a scris despre geți că erau „cei mai viteji și cei mai drepți dintre traci”. Tot el povestește că geții credeau într-un zeu pe nume Zalmoxis.",
+        "Mai târziu, geograful grec Strabon a scris despre Burebista, un rege puternic, care a unit triburile geto-dacilor. Strabon spune că regele era ajutat de un preot înțelept, Deceneu, ale cărui sfaturi erau ascultate de oameni."
+      ]
+    },
+    {
+      "id": "t2",
+      "titlu": "Orașele Transilvaniei medievale",
+      "autor": "",
+      "paragrafe": [
+        "În Evul Mediu, în Transilvania trăiau împreună români, maghiari, sași și secui. Sașii erau coloniști de origine germană, veniți de departe la chemarea regilor Ungariei. Ei au contribuit la ridicarea unor orașe precum Sibiu, Brașov și Sighișoara.",
+        "Meșteșugarii care făceau același lucru, de exemplu cizmarii, croitorii sau fierarii, se uneau în asociații numite bresle. Orașele erau înconjurate de ziduri groase, cu turnuri. La Sighișoara, fiecare breaslă avea grijă de câte un turn al cetății, iar unele turnuri poartă și astăzi numele breslelor: Turnul Cizmarilor, Turnul Croitorilor."
+      ]
+    },
+    {
+      "id": "t3",
+      "titlu": "Din copilăria bunicii",
+      "autor": "",
+      "paragrafe": [
+        "Bunica Elena i-a povestit nepoatei sale: „Când aveam vârsta ta, acum aproape 60 de ani, mergeam la școală pe jos, cale de trei kilometri. Scriam cu tocul, pe care îl înmuiam în călimara cu cerneală. Nu aveam televizor, iar seara ascultam povești la radio. Păpușa mea era cusută de mama din petice de pânză. După lecții, mă jucam în curte cu copiii vecinilor, de-a v-ați ascunselea și șotron.”"
+      ]
+    },
+    {
+      "id": "t4",
+      "titlu": "Legenda lui Dragoș",
+      "autor": "",
+      "paragrafe": [
+        "O legendă veche povestește că Dragoș, un voievod din Maramureș, a pornit cu oamenii săi pe urmele unui zimbru uriaș. Urmărindu-l, au trecut munții și au ajuns într-un ținut frumos, cu păduri dese și ape limpezi. Acolo, Dragoș a hotărât să rămână.",
+        "Râul din acel loc a primit numele cățelei lui credincioase, Molda, iar ținutul s-a numit Moldova. Capul de zimbru a devenit semnul țării, adică stema Moldovei."
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": ["1.3"],
+      "lectii": ["4-istorie-timpul-istoric"],
+      "nivel": "cunoastere",
+      "tip": "completare",
+      "cerinta": "Completează spațiile libere.\na) Un deceniu are ______ ani.\nb) Un secol are ______ de ani.\nc) Un mileniu are ______ de ani.\nd) Anul 1859 face parte din secolul al ______-lea.",
+      "spatiu": 1,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) 10; b) 100; c) 1 000; d) XIX (se acceptă și „19”) – câte un punct pentru fiecare răspuns corect." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Folosește corect toate unitățile de măsurare a timpului istoric (deceniu, secol, mileniu) și încadrează corect un an într-un secol.",
+        "B": "Completează corect trei dintre cele patru spații.",
+        "S": "Completează corect două spații.",
+        "I": "Completează corect cel mult un spațiu."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": ["1.1"],
+      "lectii": ["4-istorie-mihai-viteazul", "4-istorie-cuza-unirea", "4-istorie-ferdinand-marea-unire"],
+      "nivel": "aplicare",
+      "tip": "exercitii",
+      "cerinta": "Citește evenimentele de mai jos.\n___ Marea Unire (1918)\n___ Unirea Principatelor, sub Alexandru Ioan Cuza (1859)\n___ Prima unire a Țării Românești, a Transilvaniei și a Moldovei, sub Mihai Viteazul (1600)\n___ Cucerirea independenței, în timpul domniei lui Carol I (1877)\na) Numerotează evenimentele de la 1 la 4, în ordinea în care s-au petrecut.\nb) Câți ani au trecut de la Unirea Principatelor până la Marea Unire?\nc) În ce secol a avut loc Marea Unire?\nd) În anul 2018, românii au sărbătorit Centenarul Marii Uniri. Explică de ce această aniversare s-a numit „Centenar”.",
+      "spatiu": 5,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) 4 – Marea Unire, 2 – Unirea Principatelor, 1 – unirea sub Mihai Viteazul, 3 – cucerirea independenței (1600, 1859, 1877, 1918); b) 1918 – 1859 = 59 de ani; c) secolul al XX-lea; d) pentru că în 2018 s-au împlinit 100 de ani (un secol) de la Marea Unire din 1918. Câte un punct pentru fiecare cerință; la a) punctul se acordă numai pentru ordinea completă." },
+        { "puncte": 3, "descriere": "Trei dintre cele patru cerințe rezolvate corect." },
+        { "puncte": 2, "descriere": "Două cerințe rezolvate corect." },
+        { "puncte": 1, "descriere": "O cerință rezolvată corect." },
+        { "puncte": 0, "descriere": "Nicio cerință rezolvată corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Ordonează cronologic toate evenimentele, calculează corect intervalul dintre două evenimente, încadrează evenimentul în secol și explică sensul cuvântului „centenar”.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe.",
+        "S": "Rezolvă corect două cerințe (de exemplu, ordonează evenimentele și precizează secolul).",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": ["3.1"],
+      "lectii": ["4-istorie-daci-si-romani", "4-istorie-vlad-stefan", "4-istorie-mircea-iancu"],
+      "nivel": "cunoastere",
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare personalitate cu informația potrivită despre ea.",
+      "perechi": [
+        ["Decebal", "regele dacilor în vremea războaielor cu romanii"],
+        ["Traian", "împăratul roman care a cucerit Dacia"],
+        ["Ștefan cel Mare", "domnitorul Moldovei care a condus țara aproape o jumătate de secol"],
+        ["Iancu de Hunedoara", "voievod al Transilvaniei, cunoscut pentru apărarea cetății Belgradului"]
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Decebal – regele dacilor; Traian – împăratul roman care a cucerit Dacia; Ștefan cel Mare – domnitorul Moldovei, aproape o jumătate de secol; Iancu de Hunedoara – voievod al Transilvaniei, apărarea Belgradului – câte un punct pentru fiecare legătură corectă." },
+        { "puncte": 3, "descriere": "Trei legături corecte." },
+        { "puncte": 2, "descriere": "Două legături corecte." },
+        { "puncte": 1, "descriere": "O legătură corectă." },
+        { "puncte": 0, "descriere": "Nicio legătură corectă sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște corect toate cele patru personalități istorice după rolul și faptele lor.",
+        "B": "Recunoaște corect trei personalități.",
+        "S": "Recunoaște corect două personalități.",
+        "I": "Recunoaște corect cel mult o personalitate."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": ["2.2", "3.1"],
+      "lectii": ["4-istorie-dacii-in-scrierile-anticilor", "4-istorie-spatiul-surse-istorice"],
+      "nivel": "aplicare",
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Citește textul „Ce au scris anticii despre geto-daci” și răspunde.\na) Cine este numit „părintele istoriei”?\nb) Cum se numea zeul în care credeau geții?\nc) Care rege a unit triburile geto-dacilor, după spusele lui Strabon?\nd) De ce sunt importante astăzi scrierile lui Herodot și ale lui Strabon pentru cei care studiază istoria geto-dacilor?",
+      "spatiu": 5,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) Herodot; b) Zalmoxis; c) Burebista; d) un răspuns corect, de exemplu: „Sunt surse istorice scrise care ne arată cum erau și în ce credeau geto-dacii.” sau „Ne spun lucruri despre geto-daci scrise de oameni care au trăit în vremea aceea sau aproape de ea.” Câte un punct pentru fiecare cerință." },
+        { "puncte": 3, "descriere": "Trei dintre cele patru cerințe rezolvate corect." },
+        { "puncte": 2, "descriere": "Două cerințe rezolvate corect." },
+        { "puncte": 1, "descriere": "O cerință rezolvată corect." },
+        { "puncte": 0, "descriere": "Nicio cerință rezolvată corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Extrage corect din sursa scrisă toate informațiile cerute și explică de ce scrierile anticilor sunt surse istorice importante.",
+        "B": "Extrage corect informațiile din text, dar nu explică importanța sursei (sau o informație lipsește).",
+        "S": "Extrage corect din text două informații.",
+        "I": "Extrage corect din text cel mult o informație."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": ["1.2", "2.1"],
+      "lectii": ["4-istorie-ctitorii", "4-istorie-unesco", "4-istorie-asezari-dacice-grecesti-romane"],
+      "nivel": "cunoastere",
+      "tip": "adevarat-fals",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        { "text": "Mănăstirea Putna a fost ctitorită de Ștefan cel Mare.", "corect": true },
+        { "text": "Orașele Histria, Tomis și Callatis au fost întemeiate de greci pe țărmul Mării Negre.", "corect": true },
+        { "text": "Sarmizegetusa Regia, capitala regatului dac, se află pe țărmul Mării Negre.", "corect": false },
+        { "text": "Bisericile cu pereții exteriori pictați din nordul Moldovei, precum Voroneț, fac parte din patrimoniul UNESCO.", "corect": true },
+        { "text": "Mănăstirea Cozia a fost ctitorită de Mihai Viteazul.", "corect": false }
+      ],
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "A, A, F, A, F: câte un punct pentru fiecare răspuns corect. (Sarmizegetusa Regia se află în Munții Orăștiei; Mănăstirea Cozia a fost ctitorită de Mircea cel Bătrân.)" },
+        { "puncte": 4, "descriere": "Patru răspunsuri corecte." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 3 },
+      "descriptori": {
+        "FB": "Recunoaște corect, în toate cele cinci afirmații, ctitori, așezări antice și monumente din patrimoniul românesc și UNESCO.",
+        "B": "Recunoaște corect patru dintre cele cinci afirmații.",
+        "S": "Recunoaște corect trei afirmații.",
+        "I": "Recunoaște corect cel mult două afirmații."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": ["2.2", "4.2", "4.3"],
+      "lectii": ["4-istorie-transilvania-medievala", "4-istorie-minoritati", "4-istorie-comunitatea-traditii-eroi"],
+      "nivel": "aplicare",
+      "tip": "raspuns-scurt",
+      "text": "t2",
+      "cerinta": "Citește textul „Orașele Transilvaniei medievale” și răspunde.\na) Scrie două dintre popoarele care trăiau împreună în Transilvania medievală.\nb) Cum se numeau asociațiile meșteșugarilor?\nc) Scrie numele a două comunități (minorități) care trăiesc astăzi în România, alături de români.\nd) Scrie un mod prin care poți arăta respect față de tradițiile unei alte comunități.",
+      "spatiu": 5,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) două dintre: români, maghiari, sași, secui; b) bresle; c) două minorități din România, de exemplu: maghiari, germani, romi, ucraineni, turci, tătari, ruși-lipoveni, sârbi, slovaci, bulgari, armeni, evrei; d) un mod potrivit, de exemplu: „Particip cu plăcere la sărbătoarea unui coleg dintr-o altă comunitate.”, „Nu râd de portul sau de limba altora.”, „Învăț câteva cuvinte în limba lor.” Câte un punct pentru fiecare cerință; la a) și la c) punctul se acordă numai pentru două răspunsuri corecte." },
+        { "puncte": 3, "descriere": "Trei dintre cele patru cerințe rezolvate corect." },
+        { "puncte": 2, "descriere": "Două cerințe rezolvate corect." },
+        { "puncte": 1, "descriere": "O cerință rezolvată corect." },
+        { "puncte": 0, "descriere": "Nicio cerință rezolvată corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Extrage din text informații despre viața comunităților din Transilvania medievală, numește minorități din România de azi și propune un mod potrivit de a respecta tradițiile altora.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe.",
+        "S": "Rezolvă corect două cerințe (de exemplu, extrage din text cele două informații cerute).",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": ["2.1", "2.3"],
+      "lectii": ["4-istorie-copilaria", "4-istorie-familia", "4-istorie-spatiul-surse-istorice"],
+      "nivel": "aplicare",
+      "tip": "raspuns-scurt",
+      "text": "t3",
+      "cerinta": "Citește textul „Din copilăria bunicii” și răspunde.\na) Bunica i-a spus nepoatei aceste amintiri prin viu grai. Ce fel de sursă istorică este povestirea ei: scrisă, orală sau un obiect din trecut?\nb) Scrie două deosebiri dintre copilăria bunicii și copilăria ta.\nc) Scrie o asemănare dintre copilăria bunicii și copilăria ta.",
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) o sursă orală (1 punct); b) două deosebiri corecte, câte un punct pentru fiecare, de exemplu: „Bunica scria cu tocul și cerneala, iar eu scriu cu pixul.”, „Bunica nu avea televizor, iar eu am.”, „Păpușa bunicii era cusută acasă, iar jucăriile mele sunt cumpărate din magazin.”, „Bunica mergea trei kilometri pe jos până la școală, iar eu merg cu autobuzul.” (2 puncte); c) o asemănare corectă, de exemplu: „Și eu mă joc de-a v-ați ascunselea cu prietenii.” sau „Și eu merg la școală.” (1 punct). O deosebire se punctează numai dacă arată ambele părți (cum era atunci și cum este acum) sau dacă reiese clar din răspuns." },
+        { "puncte": 3, "descriere": "Trei puncte, de exemplu: a) corect și două deosebiri, fără asemănare; sau două deosebiri și o asemănare, cu a) greșit." },
+        { "puncte": 2, "descriere": "Două puncte, de exemplu: a) corect și o deosebire; sau o deosebire și o asemănare." },
+        { "puncte": 1, "descriere": "Un punct: doar a) corect, doar o deosebire sau doar o asemănare." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște sursa orală și compară corect copilăria de ieri cu cea de azi, prin două deosebiri și o asemănare.",
+        "B": "Compară corect copilăria de ieri cu cea de azi, dar fie nu recunoaște tipul sursei, fie lipsește o deosebire sau asemănarea.",
+        "S": "Formulează două elemente corecte (de exemplu, tipul sursei și o deosebire).",
+        "I": "Formulează corect cel mult un element."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": ["3.2", "4.1"],
+      "lectii": ["4-istorie-mihai-viteazul", "4-istorie-vlad-stefan", "4-istorie-cuza-unirea"],
+      "nivel": "rationament",
+      "tip": "redactare",
+      "cerinta": "Alege una dintre personalitățile studiate: Mihai Viteazul, Ștefan cel Mare sau Alexandru Ioan Cuza. Scrie un text de 4–5 enunțuri în care să arăți:\n– cine a fost;\n– în ce țară și în ce perioadă a trăit;\n– o faptă importantă a sa;\n– de ce este important pentru istoria românilor.",
+      "spatiu": 8,
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "Câte un punct pentru fiecare criteriu: 1) numește personalitatea și spune cine a fost (domnitor/voievod); 2) precizează corect țara și perioada (Mihai Viteazul – Țara Românească, în jurul anului 1600; Ștefan cel Mare – Moldova, secolul al XV-lea; Alexandru Ioan Cuza – Moldova și Țara Românească unite, 1859); 3) prezintă corect o faptă importantă (Mihai Viteazul – prima unire a celor trei țări românești, 1600; Ștefan cel Mare – a apărat Moldova și a ctitorit biserici și mănăstiri, precum Putna; Cuza – a fost ales domn în ambele țări și a realizat Unirea Principatelor); 4) explică importanța personalității pentru istoria românilor; 5) scrie 4–5 enunțuri legate între ele, cu majusculă la început și semn de punctuație la sfârșit. Exemplu: „Alexandru Ioan Cuza a fost domnitor. În anul 1859, el a fost ales domn atât în Moldova, cât și în Țara Românească. Așa s-a realizat Unirea Principatelor. Cuza este important pentru că unirea celor două țări a pus temelia României de astăzi. Îl admir pentru hotărârea lui.”" },
+        { "puncte": 4, "descriere": "Patru dintre cele cinci criterii îndeplinite (de exemplu, lipsește perioada sau textul are doar 2–3 enunțuri)." },
+        { "puncte": 3, "descriere": "Trei criterii îndeplinite." },
+        { "puncte": 2, "descriere": "Două criterii îndeplinite (de exemplu, numește personalitatea și scrie o faptă corectă)." },
+        { "puncte": 1, "descriere": "Un criteriu îndeplinit (de exemplu, doar numește personalitatea și spune cine a fost)." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau informații greșite despre personalitatea aleasă." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 3 },
+      "descriptori": {
+        "FB": "Prezintă corect și coerent, în 4–5 enunțuri, o personalitate istorică: cine a fost, țara și perioada, o faptă importantă și importanța ei pentru istoria românilor.",
+        "B": "Prezintă corect personalitatea, dar lipsește un element (perioada, importanța sau numărul cerut de enunțuri).",
+        "S": "Prezintă personalitatea prin trei elemente corecte, de exemplu cine a fost, țara și o faptă importantă.",
+        "I": "Prezintă personalitatea prin cel mult două elemente corecte sau cu informații greșite."
+      }
+    },
+    {
+      "nr": 9,
+      "competente": ["3.1", "2.2"],
+      "lectii": ["4-istorie-gelu-dragos-basarab", "4-istorie-spatiul-surse-istorice"],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "text": "t4",
+      "cerinta": "Citește textul „Legenda lui Dragoș” și răspunde.\na) Ce explică această legendă?\nb) Scrie o informație din legendă care poate fi verificată și în alte surse istorice, de exemplu pe steme, pe monede vechi sau în documente.\nc) Scrie un element care arată că textul este o legendă, nu o relatare istorică sigură.\nd) Prin ce se deosebește o legendă de un document istoric?",
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) de unde vine numele râului și al țării Moldova (și de ce stema Moldovei are cap de zimbru); b) de exemplu: „Stema Moldovei avea un cap de zimbru.” sau „Dragoș venea din Maramureș.”; c) de exemplu: textul începe cu „O legendă veche povestește”; numele unei țări vine de la numele unei cățele; zimbrul este „uriaș”, ca în povești; nu se spune când s-au întâmplat faptele; d) de exemplu: „Legenda este povestită din om în om și are și lucruri închipuite, iar documentul a fost scris în vremea aceea și arată fapte adevărate.” Câte un punct pentru fiecare cerință." },
+        { "puncte": 3, "descriere": "Trei dintre cele patru cerințe rezolvate corect." },
+        { "puncte": 2, "descriere": "Două cerințe rezolvate corect." },
+        { "puncte": 1, "descriere": "O cerință rezolvată corect." },
+        { "puncte": 0, "descriere": "Nicio cerință rezolvată corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Deosebește legenda de faptul istoric: precizează ce explică legenda, găsește o informație verificabilă și un element de legendă și arată diferența dintre legendă și document.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe.",
+        "S": "Rezolvă corect două cerințe (de exemplu, precizează ce explică legenda și găsește un element de legendă).",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    }
+  ]
+}

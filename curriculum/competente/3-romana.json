@@ -1,0 +1,39 @@
+{
+  "clasa": 3,
+  "materie": "romana",
+  "disciplina": "Limba și literatura română",
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "LB ROMANA III IV 2014.pdf",
+    "url": "https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf"
+  },
+  "generale": {
+    "1": "Receptarea de mesaje orale în diverse contexte de comunicare",
+    "2": "Exprimarea de mesaje orale în diverse situații de comunicare",
+    "3": "Receptarea de mesaje scrise în diverse contexte de comunicare",
+    "4": "Redactarea de mesaje în diverse situații de comunicare"
+  },
+  "specifice": {
+    "1.1": "Extragerea unor informații de detaliu dintr-un text informativ sau literar accesibil",
+    "1.2": "Deducerea sensului unui cuvânt prin raportare la mesajul audiat în contexte de comunicare familiare",
+    "1.3": "Sesizarea unor regularități ale limbii prin raportare la mesaje audiate",
+    "1.4": "Manifestarea curiozității față de diverse tipuri de mesaje în contexte familiare",
+    "1.5": "Manifestarea unei atitudini deschise față de comunicare în condițiile neînțelegerii mesajului audiat",
+    "2.1": "Descrierea unui obiect/ unei ființe din universul apropiat pe baza unui plan simplu",
+    "2.2": "Povestirea unei întâmplări cunoscute pe baza unui suport adecvat din partea profesorului",
+    "2.3": "Prezentarea unei activități realizate individual sau în grup",
+    "2.4": "Participarea la interacțiuni pentru găsirea de soluții la probleme",
+    "2.5": "Adaptarea vorbirii la diferite situații de comunicare în funcție de partenerul de dialog",
+    "3.1": "Extragerea unor informații de detaliu din texte informative sau literare",
+    "3.2": "Formularea unui răspuns emoțional față de textul literar citit",
+    "3.3": "Formularea unei păreri despre o povestire/personajele acesteia",
+    "3.4": "Evaluarea conținutului unui text pentru a evidenția cuvinte-cheie și alte aspecte importante ale acestuia",
+    "3.5": "Sesizarea unor regularități ale limbii pe baza textului citit",
+    "3.6": "Aprecierea valorii cărților",
+    "4.1": "Aplicarea regulilor de despărțire în silabe la capăt de rând, de ortografie și de punctuație în redactarea de text",
+    "4.2": "Redactarea unor texte funcționale simple care conțin limbaj vizual și verbal",
+    "4.3": "Realizarea unei scurte descrieri ale unor elemente din mediul apropiat pornind de la întrebări de sprijin",
+    "4.4": "Povestirea pe scurt a unei întâmplări imaginate/ trăite",
+    "4.5": "Manifestarea disponibilității pentru transmiterea în scris a unor idei"
+  }
+}

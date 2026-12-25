@@ -1,0 +1,236 @@
+{
+  "id": "4-civica-final",
+  "fel": "final",
+  "clasa": 4,
+  "materie": "civica",
+  "titlu": "Eu, localitatea mea, țara mea și Europa",
+  "durata": 45,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Satul meu",
+      "autor": "",
+      "paragrafe": [
+        "Mă numesc Irina și sunt elevă în clasa a IV-a. Locuiesc în satul Valea Merilor, aflat la poalele munților. Domiciliul meu este pe strada Livezii, la numărul 7, într-o casă cu pridvor, aproape de școală.",
+        "În fiecare an, la începutul toamnei, în satul nostru are loc „Sărbătoarea merelor”. Oamenii se îmbracă în costume populare: ii albe, cusute cu flori roșii, și veste din lână. Gospodinele coc plăcinte cu mere, iar copiii cântă și dansează hora în mijlocul satului. Bunicul meu spune că sărbătoarea se ține de pe vremea bunicului său.",
+        "Iarna, de Ziua Națională, la școală sărbătorim împreună. Arborăm drapelul tricolor, cântăm imnul și recităm poezii despre țară. Atunci simt că sunt mândră că sunt româncă și că trăiesc într-o țară frumoasă, care face parte și din marea familie a Uniunii Europene."
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": ["1.2"],
+      "lectii": ["4-civica-insemnele-tarii", "4-civica-insemnele-ue"],
+      "nivel": "cunoastere",
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare însemn cu descrierea lui. Scrie pe linie litera potrivită.",
+      "perechi": [
+        ["drapelul României", "trei benzi verticale: albastru, galben și roșu"],
+        ["imnul național al României", "„Deșteaptă-te, române!”"],
+        ["Ziua Națională a României", "1 Decembrie"],
+        ["drapelul Uniunii Europene", "douăsprezece stele aurii, așezate în cerc, pe fond albastru"],
+        ["imnul european", "„Oda bucuriei”"],
+        ["Ziua Europei", "9 Mai"]
+      ],
+      "max": 6,
+      "barem": [
+        { "puncte": 6, "descriere": "drapelul României – trei benzi verticale: albastru, galben și roșu; imnul național – „Deșteaptă-te, române!”; Ziua Națională – 1 Decembrie; drapelul Uniunii Europene – douăsprezece stele aurii în cerc, pe fond albastru; imnul european – „Oda bucuriei”; Ziua Europei – 9 Mai: toate cele șase potriviri corecte (câte un punct pentru fiecare)." },
+        { "puncte": 5, "descriere": "Cinci potriviri corecte." },
+        { "puncte": 4, "descriere": "Patru potriviri corecte." },
+        { "puncte": 3, "descriere": "Trei potriviri corecte." },
+        { "puncte": 2, "descriere": "Două potriviri corecte." },
+        { "puncte": 1, "descriere": "O potrivire corectă." },
+        { "puncte": 0, "descriere": "Nicio potrivire corectă sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 6, "B": 4, "S": 3 },
+      "descriptori": {
+        "FB": "Recunoaște toate cele șase însemne ale României și ale Uniunii Europene.",
+        "B": "Recunoaște patru sau cinci însemne.",
+        "S": "Recunoaște trei însemne.",
+        "I": "Recunoaște cel mult două însemne."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": ["1.1", "1.3"],
+      "lectii": ["4-civica-localitatea-domiciliul", "4-civica-romania-in-ue", "4-civica-norme-morale"],
+      "nivel": "cunoastere",
+      "tip": "alegere-multipla",
+      "cerinta": "Încercuiește litera răspunsului corect. La fiecare întrebare este un singur răspuns corect.",
+      "intrebari": [
+        { "text": "Domiciliul unei persoane este:", "variante": ["locul în care își petrece vacanța", "adresa la care locuiește", "școala la care învață"], "corect": 1 },
+        { "text": "România a devenit membră a Uniunii Europene în anul:", "variante": ["2007", "1918", "1989"], "corect": 0 },
+        { "text": "Tradițiile locale sunt:", "variante": ["regulile de circulație din localitate", "jocuri noi pe calculator", "obiceiuri vechi, păstrate și transmise din generație în generație"], "corect": 2 },
+        { "text": "Normele morale ne arată:", "variante": ["cât costă lucrurile din magazin", "cum să ne purtăm frumos și corect cu ceilalți", "ce vreme va fi mâine"], "corect": 1 }
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "1 – b) adresa la care locuiește; 2 – a) 2007; 3 – c) obiceiuri vechi, păstrate și transmise din generație în generație; 4 – b) cum să ne purtăm frumos și corect cu ceilalți: toate cele patru răspunsuri corecte (câte un punct pentru fiecare)." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect, mai multe variante încercuite la aceeași întrebare sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Alege corect răspunsul la toate cele patru întrebări despre domiciliu, tradiții, apartenența europeană și normele morale.",
+        "B": "Alege corect răspunsul la trei întrebări.",
+        "S": "Alege corect răspunsul la două întrebări.",
+        "I": "Alege corect răspunsul la cel mult o întrebare."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": ["2.1"],
+      "lectii": ["4-civica-cinste", "4-civica-altruism-egoism", "4-civica-solidaritate"],
+      "nivel": "aplicare",
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare faptă cu valoarea morală pe care o arată. Scrie pe linie litera potrivită.",
+      "perechi": [
+        ["Ilinca găsește un portofel pe o bancă din parc și, împreună cu mama, îl duce la poliție, ca să ajungă înapoi la stăpânul lui.", "cinste"],
+        ["Mihnea udă în fiecare zi florile clasei, așa cum a promis, chiar și atunci când ar vrea să iasă mai repede în pauză.", "responsabilitate"],
+        ["Toți elevii școlii se unesc și strâng haine, cărți și jucării pentru o familie care a rămas fără casă după o inundație.", "solidaritate"],
+        ["Bogdan îi dă colegului său singurul măr din ghiozdan, deși îi este și lui foame.", "altruism"],
+        ["Elena salută când intră în bibliotecă și vorbește în șoaptă, ca să nu-i deranjeze pe ceilalți cititori.", "respect"]
+      ],
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "Ilinca – cinste; Mihnea – responsabilitate; elevii școlii – solidaritate; Bogdan – altruism; Elena – respect: toate cele cinci potriviri corecte (câte un punct pentru fiecare)." },
+        { "puncte": 4, "descriere": "Patru potriviri corecte." },
+        { "puncte": 3, "descriere": "Trei potriviri corecte." },
+        { "puncte": 2, "descriere": "Două potriviri corecte." },
+        { "puncte": 1, "descriere": "O potrivire corectă." },
+        { "puncte": 0, "descriere": "Nicio potrivire corectă sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște valoarea morală din fiecare dintre cele cinci fapte.",
+        "B": "Recunoaște valoarea morală din patru fapte.",
+        "S": "Recunoaște valoarea morală din două sau trei fapte.",
+        "I": "Recunoaște valoarea morală din cel mult o faptă."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": ["1.1", "1.2"],
+      "lectii": ["4-civica-localitatea-domiciliul", "4-civica-traditii-locale", "4-civica-dragostea-de-tara"],
+      "nivel": "aplicare",
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Citește textul „Satul meu” și răspunde.\na) Scrie numele localității în care locuiește Irina.\nb) Ce tradiție locală se păstrează în satul Irinei și când are loc?\nc) Scrie două lucruri prin care oamenii din sat păstrează această tradiție.\nd) Scrie o faptă prin care Irina își arată dragostea față de țară.",
+      "spatiu": 5,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) satul Valea Merilor; b) „Sărbătoarea merelor”, la începutul toamnei (se cer amândouă: numele tradiției și perioada); c) două dintre: se îmbracă în costume populare (ii cusute, veste de lână), coc plăcinte cu mere, cântă și dansează hora; d) una dintre: sărbătorește Ziua Națională la școală, arborează drapelul, cântă imnul, recită poezii despre țară (se acceptă și „este mândră că este româncă”) – toate cele patru răspunsuri corecte (câte un punct pentru fiecare)." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă. La b) răspunsul fără perioadă sau fără numele tradiției nu se punctează; la c) un singur element nu se punctează." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Găsește în text localitatea, tradiția locală cu perioada ei, elementele prin care se păstrează și o faptă care arată dragostea de țară.",
+        "B": "Găsește corect în text trei dintre cele patru informații cerute.",
+        "S": "Găsește corect în text două informații (de exemplu, localitatea și tradiția).",
+        "I": "Găsește corect cel mult o informație."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": ["2.2"],
+      "lectii": ["4-civica-comportament-familie-scoala", "4-civica-comportament-prieteni-locuri-publice"],
+      "nivel": "aplicare",
+      "tip": "exercitii",
+      "cerinta": "Fiecare copil de mai jos se poartă nepotrivit. Scrie, pentru fiecare, cum ar trebui să se poarte corect.\na) Luca vorbește tare la telefon în autobuz.\nb) Maria aruncă ambalajul de la covrig pe aleea din parc.\nc) Andrei nu își ajută niciodată părinții la treburile casei.\nd) Ioana râde de colegul care a greșit la tablă.",
+      "spatiu": 5,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Câte un comportament corect pentru fiecare situație, de exemplu: a) Luca vorbește încet și pe scurt la telefon (sau sună mai târziu), ca să nu-i deranjeze pe ceilalți călători; b) Maria aruncă ambalajul la coșul de gunoi (sau îl păstrează până găsește un coș); c) Andrei îi ajută pe părinți: pune masa, își face ordine în cameră, duce gunoiul; d) Ioana nu râde, ci îl încurajează pe coleg sau îl ajută să înțeleagă. Toate cele patru comportamente corecte (câte un punct pentru fiecare)." },
+        { "puncte": 3, "descriere": "Trei comportamente corecte." },
+        { "puncte": 2, "descriere": "Două comportamente corecte." },
+        { "puncte": 1, "descriere": "Un comportament corect." },
+        { "puncte": 0, "descriere": "Niciun comportament corect sau răspuns lipsă. Nu se punctează doar „nu e bine” fără să se spună ce ar trebui făcut." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Propune comportamentul potrivit în toate cele patru situații: în locuri publice, în familie și la școală.",
+        "B": "Propune comportamentul potrivit în trei situații.",
+        "S": "Propune comportamentul potrivit în două situații.",
+        "I": "Propune comportamentul potrivit în cel mult o situație."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": ["2.3", "3.1"],
+      "lectii": ["4-civica-comportamente-antisociale-schimbare", "4-civica-comportamente-prosociale"],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "cerinta": "Citește situația și răspunde.\nLa ora de educație fizică, Tudor și Cezar vor amândoi să fie căpitanul echipei. Se ceartă, își smulg mingea din mâini și ridică tonul unul la altul. Colegii lor se uită și râd.\na) Ce fel de comportament au Tudor și Cezar: prosocial sau antisocial?\nb) Propune două soluții prin care cei doi băieți își pot rezolva neînțelegerea în mod pașnic.\nc) Ce ar putea face colegii lor, în loc să râdă?",
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) antisocial (conflictual) – 1 p; b) două soluții pașnice, de exemplu: „Trag la sorți cine este căpitan.”, „Sunt căpitani pe rând, la ore diferite.”, „Îi cer profesorului să hotărască.”, „Vorbesc calm și își spun fiecare părerea.” – câte 1 p (2 p); c) o faptă prosocială potrivită, de exemplu: „Îi ajută să se împace.”, „Le propun o soluție.”, „Îl cheamă pe profesor.” – 1 p. Toate cerințele rezolvate corect." },
+        { "puncte": 3, "descriere": "Trei puncte din cele patru (de exemplu, a) corect, o singură soluție la b) și c) corect)." },
+        { "puncte": 2, "descriere": "Două puncte din cele patru (de exemplu, doar cele două soluții de la b))." },
+        { "puncte": 1, "descriere": "Un singur punct (de exemplu, doar a) corect)." },
+        { "puncte": 0, "descriere": "Niciun răspuns potrivit sau răspuns lipsă. Nu se punctează soluții care nu sunt pașnice sau care îl nedreptățesc pe unul dintre copii fără motiv." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște comportamentul conflictual, propune două soluții pașnice pentru rezolvarea conflictului și o faptă prin care colegii pot ajuta.",
+        "B": "Rezolvă trei dintre cele patru cerințe (de exemplu, propune o singură soluție pașnică).",
+        "S": "Rezolvă două cerințe (de exemplu, recunoaște comportamentul și propune o soluție).",
+        "I": "Rezolvă cel mult o cerință."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": ["2.4"],
+      "lectii": ["4-civica-drepturile-copilului", "4-civica-respectarea-drepturilor"],
+      "nivel": "aplicare",
+      "tip": "raspuns-scurt",
+      "cerinta": "Citește situațiile. Alege din chenar dreptul copilului despre care este vorba și scrie dacă acest drept este respectat sau încălcat.\n[ dreptul la educație · dreptul la sănătate și îngrijire medicală · dreptul la opinie · dreptul la joacă și odihnă ]\na) Părinții lui Paul nu îl lasă să meargă la școală, ca să îi ajute la treburile din gospodărie.\nb) Când Ana a răcit, părinții au dus-o la medic.\nc) Primăria i-a întrebat pe copiii din localitate ce ar dori să fie construit în noul parc.\nd) Mara nu are voie niciodată să iasă la joacă, pentru că trebuie să stea toată ziua cu frații ei mai mici.",
+      "spatiu": 4,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) dreptul la educație – încălcat; b) dreptul la sănătate și îngrijire medicală – respectat; c) dreptul la opinie – respectat; d) dreptul la joacă și odihnă – încălcat. Câte un punct pentru fiecare situație la care sunt corecte și dreptul, și precizarea „respectat” / „încălcat”; toate patru corecte." },
+        { "puncte": 3, "descriere": "Trei situații rezolvate complet corect." },
+        { "puncte": 2, "descriere": "Două situații rezolvate complet corect." },
+        { "puncte": 1, "descriere": "O situație rezolvată complet corect." },
+        { "puncte": 0, "descriere": "Nicio situație rezolvată complet corect (dreptul și precizarea) sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște, în toate cele patru situații, dreptul copilului și dacă acesta este respectat sau încălcat.",
+        "B": "Recunoaște corect dreptul și respectarea lui în trei situații.",
+        "S": "Recunoaște corect dreptul și respectarea lui în două situații.",
+        "I": "Recunoaște corect dreptul și respectarea lui în cel mult o situație."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": ["3.2", "2.4"],
+      "lectii": ["4-civica-respectarea-drepturilor"],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "cerinta": "În clasa ta se alege un reprezentant în Consiliul copiilor din localitate.\na) Scrie două calități pe care ar trebui să le aibă reprezentantul clasei.\nb) Scrie o propunere pe care ai face-o Consiliului copiilor pentru copiii din localitatea ta.\nc) Explică de ce ar fi utilă propunerea ta.",
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) două calități potrivite, de exemplu: responsabil, cinstit, curajos să își spună părerea, bun ascultător, respectuos cu toți colegii – câte 1 p (2 p); b) o propunere realizabilă pentru copii, de exemplu: „un loc de joacă nou”, „o bibliotecă în parc”, „o pistă pentru biciclete”, „o zi a jocurilor tradiționale” – 1 p; c) o explicație potrivită, legată de propunere, de exemplu: „Copiii s-ar juca în siguranță, nu pe stradă.” – 1 p. Toate cerințele rezolvate corect." },
+        { "puncte": 3, "descriere": "Trei puncte din cele patru (de exemplu, două calități și o propunere, fără explicație)." },
+        { "puncte": 2, "descriere": "Două puncte din cele patru (de exemplu, doar cele două calități)." },
+        { "puncte": 1, "descriere": "Un singur punct (o calitate potrivită sau doar o propunere)." },
+        { "puncte": 0, "descriere": "Niciun răspuns potrivit sau răspuns lipsă. Nu se punctează calități fizice (de exemplu, „să fie înalt”) sau propuneri care nu privesc copiii din localitate." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Numește două calități potrivite pentru un reprezentant al copiilor, face o propunere realizabilă pentru localitate și explică de ce este utilă.",
+        "B": "Rezolvă trei dintre cele patru cerințe (de exemplu, face o propunere potrivită, dar nu explică de ce este utilă).",
+        "S": "Rezolvă două cerințe (de exemplu, numește doar cele două calități).",
+        "I": "Rezolvă cel mult o cerință."
+      }
+    }
+  ]
+}

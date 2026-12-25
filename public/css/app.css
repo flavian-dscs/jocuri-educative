@@ -1099,6 +1099,13 @@ table.en-grila td { padding: 3px 4px; }
 .en-punct.en-max { background: #dcf5e6; border-color: #9fd8b5; }
 .en-punct.en-zero { background: #fde2e2; border-color: #f2b0b0; }
 .en-punct:disabled { opacity: .35; }
+/* evaluarea finală: descriptorul atins la item (FB, B, S, I) și calificativul */
+.en-punct.ef-FB { background: #dcf5e6; border-color: #9fd8b5; } .en-punct.ef-B { background: #e1ecfd; border-color: #a9c4f0; }
+.en-punct.ef-S { background: #fff4d6; border-color: #ecd28a; } .en-punct.ef-I { background: #fde2e2; border-color: #f2b0b0; }
+.ef-calif { min-width: 64px; }
+.ef-stare { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line, #e3e6ee); }
+.ef-masuri { width: 100%; min-height: 150px; font: inherit; line-height: 1.5; padding: 10px; border: 1px solid #cfd5e0; border-radius: 10px; }
+.ef-zi { display: inline-flex; align-items: center; gap: 6px; }
 .en-total { white-space: nowrap; font-weight: 800; }
 .en-bara { display: flex; align-items: center; gap: 6px; min-width: 110px; }
 .en-bara > span { display: block; height: 8px; border-radius: 99px; flex: none; max-width: 70px; }

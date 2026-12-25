@@ -1,0 +1,38 @@
+{
+  "clasa": 2,
+  "materie": "matematica",
+  "disciplina": "Matematică și explorarea mediului",
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "25_Matematica_explorarea_mediului_CP_II_OMEN.pdf",
+    "url": "https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf"
+  },
+  "generale": {
+    "1": "Utilizarea numerelor în calcule elementare",
+    "2": "Evidențierea caracteristicilor geometrice ale unor obiecte localizate în spațiul înconjurător",
+    "3": "Identificarea unor fenomene/relații/ regularități/structuri din mediul apropiat",
+    "4": "Generarea unor explicații simple prin folosirea unor elemente de logică",
+    "5": "Rezolvarea de probleme pornind de la sortarea și reprezentarea unor date",
+    "6": "Utilizarea unor etaloane convenționale pentru măsurări și estimări"
+  },
+  "specifice": {
+    "1.1": "Scrierea, citirea și formarea numerelor până la 1000",
+    "1.2": "Compararea numerelor în concentrul 0-1000",
+    "1.3": "Ordonarea numerelor în concentrul 0-1000, folosind poziționarea pe axa numerelor, estimări, aproximări",
+    "1.4": "Efectuarea de adunări și scăderi, mental și în scris, în concentrul 0-1000, recurgând la numărare și/sau grupare ori de câte ori este necesar",
+    "1.5": "Efectuarea de înmulțiri și împărțiri în concentrul 0-1000 prin adunări/scăderi repetate",
+    "1.6": "Utilizarea unor denumiri și simboluri matematice (sumă, total, termenii unei sume, diferență, rest, descăzut, scăzător, produs, factorii unui produs, cât, deîmpărțit, împărțitor, <, >, =, +, -, ·, :) în rezolvarea și/sau compunerea de probleme",
+    "2.1": "Localizarea unor obiecte prin stabilirea unor coordonate în raport cu un sistem de referință dat, folosind sintagmele învățate",
+    "2.2": "Evidențierea unor caracteristici simple specifice formelor geometrice plane și corpurilor geometrice identificate în diferite contexte",
+    "3.1": "Rezolvarea de probleme în cadrul unor investigații, prin observarea și generalizarea unor modele sau regularități din mediul apropiat",
+    "3.2": "Manifestarea grijii pentru comportarea corectă în relație cu mediul natural și social",
+    "4.1": "Descrierea unui plan de lucru folosind câțiva termeni științifici, reprezentări prin desene și operatorii logici „ și”, „sau”, „nu”",
+    "4.2": "Formularea unor consecințe rezultate în urma observării unor relații, fenomene, procese simple",
+    "5.1": "Sortarea, clasificarea și înregistrarea prin desene și tabele a unor date din mediul cunoscut",
+    "5.2": "Rezolvarea de probleme de tipul a±b=x; a±b±c=x în concentrul 0-1000; a·b=x; a:b=x, în concentrul 0-100, cu sprijin în obiecte, imagini sau reprezentări schematice",
+    "6.1": "Utilizarea unor măsuri neconvenționale pentru determinarea și compararea maselor, lungimilor și capacităților",
+    "6.2": "Utilizarea unor unități de măsură pentru determinarea, compararea și ordonarea duratelor unor evenimente variate",
+    "6.3": "Realizarea unor schimburi echivalente valoric prin reprezentări convenționale standard și nonstandard și prin utilizarea banilor în probleme-joc simple de tip venituri-cheltuieli, cu numere din concentrul 0-1000",
+    "6.4": "Identificarea și utilizarea unităților de măsură uzuale pentru lungime, capacitate, masă (metrul, centimetrul, litrul, mililitrul, kilogramul, gramul) și a unor instrumente adecvate"
+  }
+}
