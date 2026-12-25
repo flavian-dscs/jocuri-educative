@@ -35,6 +35,7 @@ import { forexebugPagina } from './views/forexebug.js';
 import { edusalPagina } from './views/edusal.js';
 import { rapoartePagina } from './views/rapoarte.js';
 import { raportIrPagina } from './views/raport-ir.js';
+import { raportEnPagina } from './views/raport-en.js';
 import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { inscrierePagina, alaturaPagina, confirmaPagina, configScoli } from './views/inscriere-scoala.js';
 import { scoliGratuitePagina } from './views/scoli-gratuite.js';
@@ -96,6 +97,7 @@ const routes = [
   ['/scoala/:orgId/documente', documentePagina],
   ['/scoala/:orgId/documente-birou', documenteBirouPagina],
   ['/scoala/:orgId/raport-ir', raportIrPagina],
+  ['/scoala/:orgId/raport-en', raportEnPagina],
   ['/clasa/:id', classroom.classPage],
   ['/clasa/:id/joaca/:gameId', classroom.playPage],
   ['/clasa/:id/raport', raport.raportPage],
@@ -484,6 +486,7 @@ function layout(main, path, routeOrgId) {
               navLink(`${base}/intrebari`, '❓', 'Întrebări'),
               navLink(`${base}/primii`, '🎯', 'PRIMII'),
               isAdmin ? navLink(`${base}/raport-ir`, '📈', 'Raportul ÎR') : null,
+              isAdmin ? navLink(`${base}/raport-en`, '🏁', 'Raportul EN') : null,
               isAdmin ? navLink(`${base}/jurnal`, '📜', 'Jurnal') : null,
               // profesorii: doar pontajul și plata cu ora (un singur link în grup = linkul simplu, fără titlu)
               grup('birou', '🗂️', 'Biroul școlii', [

@@ -594,6 +594,34 @@ function creeaza() {
             run('INSERT INTO en_punctaje (sesiune_id, student_id, absent, puncte) VALUES (?, ?, 0, ?)', sid, e.id, JSON.stringify(puncte));
           }
         }
+        // după Evaluarea Națională (exemplu): structura fiecărei probe e luată din testul de antrenament 4, ca să nu
+        // inventăm o structură oficială; punctajele, ciornele PII, câteva planuri finale și câțiva părinți informați
+        for (const p of EN.probePentru(g)) {
+          const t4 = p.teste.find((x) => x.nr === 4) || p.teste[0];
+          if (!t4) continue;
+          const test = EN.testul(t4.id);
+          const itemi = test.itemi.map((it) => ({ nr: String(it.nr), max: it.max, arie: it.arie, descriere: 'exemplu (structura testului de antrenament 4)' }));
+          const sid = Number(run("INSERT INTO en_sesiuni (class_id, test_id, zi, created_by, created_at, tip, itemi) VALUES (?, ?, ?, ?, ?, 'real', ?)", cls.id, p.cheie, ziIso(zileInUrma(3)), cls.inv, laOra(zileInUrma(2), 15), JSON.stringify(itemi)).lastInsertRowid);
+          for (const [i, e] of cls.elevi.entries()) {
+            if (i % 13 === 7) {
+              run('INSERT INTO en_punctaje (sesiune_id, student_id, absent, puncte) VALUES (?, ?, 1, ?)', sid, e.id, JSON.stringify(itemi.map(() => null)));
+              continue;
+            }
+            const forta = 0.45 + ((e.id * 37) % 50) / 100;
+            const puncte = test.itemi.map((it, j) => {
+              const greu = it.tip === 'redactare' || it.tip === 'raspuns-deschis' || j % 5 === 3 ? 0.2 : 0;
+              if (r() < 0.03) return null;
+              return Math.max(0, Math.min(it.max, Math.round(it.max * (forta - greu + (r() - 0.5) * 0.45))));
+            });
+            run('INSERT INTO en_punctaje (sesiune_id, student_id, absent, puncte) VALUES (?, ?, 0, ?)', sid, e.id, JSON.stringify(puncte));
+          }
+        }
+        const numeInv = one('SELECT name FROM users WHERE id = ?', cls.inv)?.name || '';
+        EN.faCiorne({ id: cls.id, grade: g }, cls.inv, numeInv);
+        for (const [i, e] of cls.elevi.entries()) {
+          if (i % 3 === 0) run("UPDATE en_pii SET stare = 'final' WHERE student_id = ? AND class_id = ?", e.id, cls.id);
+          if (i % 4 === 0) run('UPDATE en_pii SET informat_la = ? WHERE student_id = ? AND class_id = ?', ziIso(zileInUrma(1)), e.id, cls.id);
+        }
       }
 
       // ---------- testele de unitate (de la clasa I): unitățile terminate, cu calificativele puse ----------

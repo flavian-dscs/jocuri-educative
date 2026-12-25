@@ -26,6 +26,13 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
        părinți, raportul clasei, manualul, școala demo.
      - [ ] 1a, de făcut: testele citite de o învățătoare de a II-a și una de a IV-a (le corectăm după observațiile lor).
      - [ ] Decizie: testele se dau pe hârtie, cum se dă și EN; varianta pe tabletă pentru itemii închiși rămâne pentru mai târziu.
+     - [x] 1b, partea de aplicație (tot în v132, încă nepublicată): fila „🏁 După Evaluarea Națională”: structura fiecărei probe
+       trecută de învățător din Caietul cadrului didactic (preluabilă de la altă clasă), punctajele din fișele de evaluare,
+       raportul clasei, tabelul punctajelor, ciorna PII pe arii (remediere / consolidare / aprofundare, reguli fixe), PII final,
+       bifa „părinte informat” și procesul-verbal, raportul școlii pentru director („🏁 Raportul EN”), manualul, școala demo.
+     - [ ] Decizii 1b: aplicația nu trimite nimic în aplicația națională de colectare (o încarcă informaticianul/secretarul);
+       procesul-verbal, PII-ul și raportul școlii sunt modele propuse, nu formulare oficiale; grupele după procent sunt ale
+       noastre, nu nivelurile din Caietul cadrului didactic. De arătat unui director și unei învățătoare înainte de mai 2027.
   2. Raportul anual de la CP (structura din Anexa 1 a metodologiei, 4 domenii, 3 niveluri pe competență) gata pe 09.04.2027;
      de verificat forma aprobată în Monitorul Oficial (documentul citit e marcat „PROIECT”).
   3. Evaluarea finală (14 perechi clasă × materie, I–IV) gata pe 07.05.2027; evaluarea inițială gata pe 30.07.2027.

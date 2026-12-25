@@ -20,6 +20,8 @@ export const NOUTATI = [
     versiune: 132,
     puncte: [
       '🎯 **Evaluarea Națională, clasele a II-a și a IV-a**: în meniul **Clasa mea** e pagina nouă **🎯 Evaluarea Națională**, cu teste de antrenament pentru fiecare probă (patru teste pe probă), scrise după structura probelor din metodologie. Pentru fiecare test se tipăresc **📄 Broșura** elevului și **✅ Baremul**. După test, treceți punctajul fiecărui elev pe itemi și vedeți raportul: pe itemi, pe arii și pe elevi, cu itemii de reluat cu toată clasa și lecțiile din aplicație care îi exersează. Fișele elevilor pentru părinți și raportul clasei se tipăresc dintr-un clic. Rezultatele nu sunt note și nu intră în catalog.',
+      '🏁 **După Evaluarea Națională**: la **🎯 Evaluarea Națională** e fila **🏁 După Evaluarea Națională**. Pentru fiecare probă treceți structura testului din Caietul cadrului didactic (itemii și punctajul maxim al fiecăruia), apoi punctajele din fișele de evaluare, și vedeți raportul clasei. Aplicația face apoi **ciorna planului individualizat de învățare (PII)** pentru fiecare elev: pe fiecare arie, remediere, consolidare sau aprofundare, cu lecțiile din aplicație. Ciorna o completați cu observațiile de la clasă și o salvați ca finală. Se tipăresc planurile, **procesul-verbal de informare a părinților** și **tabelul punctajelor**.',
+      '🏁 **Raportul EN al școlii**, pentru director (meniu → **🏁 Raportul EN**): rezultatele claselor a II-a și a IV-a pe probe, pe clase și pe arii, câte PII s-au făcut și câți părinți au fost informați. Analiza și planul de acțiune (remediere, consolidare, menținere, accelerare) sunt propuse din cifre; directorul le schimbă, le salvează și tipărește raportul.',
     ],
   },
   {

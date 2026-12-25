@@ -822,6 +822,30 @@ export default [
       'Raportul îl văd directorul și echipa de proiect PRIMII.',
     ],
   },
+  // =====================================================================  RAPORTUL EN
+  {
+    id: 'scoala-raport-en',
+    titlu: 'Cum fac raportul școlii după Evaluarea Națională?',
+    roluri: ['director'],
+    pagini: ['/scoala/:orgId/raport-en'],
+    cuvinte: 'raport scoala evaluarea nationala en ii iv plan de actiune remediere mentinere dezvoltare accelerare comisia analiza tiparesc',
+    pasi: [
+      'Meniu → **🏁 Raportul EN**. Sus alegeți anul școlar.',
+      'Citiți rezultatele pe probe și pe clase: media, câți elevi au 75% sau mai mult, între 50% și 74%, sub 50%, ariile și itemii cei mai slabi.',
+      'Citiți și schimbați **Analiza rezultatelor** și **Planul de acțiune** de la fiecare nivel de clasă.',
+      'Completați **Concluzii** și componența comisiei.',
+      'Apăsați **💾 Salvează textele**.',
+      'Apăsați **🖨️ Tipărește raportul**.',
+    ],
+    note: [
+      'Datele vin din punctajele trecute de învățători la **🎯 Evaluarea Națională** → **🏁 După Evaluarea Națională**. Apăsați numele unei clase ca să deschideți pagina ei.',
+      'Analiza și planul sunt făcute din cifre, după reguli fixe. La fiecare arie: sub 50% înseamnă remediere, 50–74% consolidare și dezvoltare, 75% sau mai mult menținere. Elevii cu 90% sau mai mult sunt propuși pentru accelerare.',
+      '**↻ Refă analiza și planul din cifre** face din nou ciorna din cifrele de acum. Ce ați scris se pierde dacă salvați după aceea.',
+      'Raportul se face în 5 zile de la încheierea evaluării testelor (art. 29). Pagina arată un termen orientativ, după ziua ultimei probe.',
+      'Raportul nu conține numele elevilor. Este o structură propusă, nu un formular oficial; școala o poate adapta. Grupele după procent sunt ale aplicației, nu nivelurile din Caietul cadrului didactic.',
+      'Tot aici vedeți câte planuri PII s-au făcut, câte sunt finale și câți părinți au fost informați.',
+    ],
+  },
   // =====================================================================  ADEVERINȚĂ ȘI INVITAȚII
   {
     id: 'scoala-adeverinta',

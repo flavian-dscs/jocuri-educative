@@ -77,7 +77,7 @@ aplicația.”
    - Clasele: crearea, învățătorul/dirigintele, profesorii la clasă
    - Elevii: adăugare, import, coduri de intrare, mutarea între clase
    - Calendarul școlii și vacanțele
-   - Rapoarte: folosirea platformei, Raportul ÎR, Jurnalul
+   - Rapoarte: folosirea platformei, Raportul ÎR, Raportul EN (după Evaluarea Națională), Jurnalul
 3. **Clasa mea (învățător/diriginte)**
    - Clasele mele, elevii, codurile
    - Lecțiile animate: alegerea, nivelurile, pe tablă
@@ -88,6 +88,7 @@ aplicația.”
    - Tema pentru acasă și legătura cu părinții
    - Testele de unitate, calificativele, diplomele
    - Pregătirea pentru Evaluarea Națională (II și IV): testele de antrenament, punctajele pe itemi, raportul
+   - După Evaluarea Națională: structura probei, punctajele, PII, procesul-verbal pentru părinți
    - Învățarea remedială (ÎR) și literația
    - Ședința cu părinții, fișa elevului, adeverința de portofoliu
 4. **PRIMII (proiectul)**
@@ -222,6 +223,25 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   pe copil, cu semnătura părintelui) și raportul clasei (fără nume). Testele sunt de antrenament, nu oficiale; rezultatele
   nu sunt note. Rute în `server/routes/evaluare-nationala.js` (profesorii clasei și directorul; ștergerea unui test dat:
   cine l-a dat sau învățătorul clasei/directorul). Manual: `elevi-en-antrenament`, `elevi-en-punctaje`, `elevi-en-raport`.
+- **🏁 După Evaluarea Națională: proba reală, PII, procesul-verbal, raportul școlii** (partea a doua a modulului 1, după
+  metodologia EN, art. 23–29). Fila `?t=dupa` a paginii clasei. Structura fiecărei probe o trece învățătorul din Caietul
+  cadrului didactic (etichetele itemilor, punctajul maxim 1–20, aria opțională, ce verifică itemul): nu ghicim structura
+  oficială; se poate prelua de la altă clasă a școlii (același an). Se păstrează ca `en_sesiuni` cu `tip = 'real'`,
+  `test_id` = cheia probei și `itemi` (JSON); o singură probă reală pe clasă și probă. Punctajele (din fișele de evaluare,
+  stabilite de cei doi evaluatori) și raportul folosesc aceleași tabele și același calcul ca testele de antrenament; după
+  ce sunt punctaje, structura nu mai schimbă numărul itemilor și nu scade un maxim sub un punctaj dat (409). „🖨️ Tabelul
+  punctajelor” ajută la încărcarea în aplicația națională, pe care aplicația nu o atinge. PII (`en_pii`, câte unul pe elev
+  și clasă): ciorna după reguli fixe, pe fiecare arie a elevului (sub 50% remediere, 50–74% consolidare, 75%+ aprofundare,
+  cu obiectiv, activități după art. 28 alin. 9 și lecțiile ariei din testele de antrenament), puncte tari, aspecte de
+  lucrat, familia; învățătorul scrie observațiile de la clasă, schimbă măsurile, alege revizuirea și salvează ca ciornă
+  sau final; rezultatele nu se schimbă din formular. Bifa „Părinte informat” (ziua) intră în procesul-verbal de tipărit
+  (art. 28 alin. 7, model propus). Proba reală, PII-urile și bifele le scriu doar învățătorul clasei și directorul.
+  Raportul școlii (`/scoala/:orgId/raport-en`, doar directorul): pe nivel de clasă și probă, clasele (evaluați, absenți,
+  media, grupe, itemii cei mai slabi), ariile școlii, elevii cu 90%+, PII făcute/finale/părinți informați, termene
+  orientative (ultima probă + 7 zile, + 12 zile); analiza și planul de acțiune propuse din cifre (remediere, consolidare și
+  dezvoltare, menținere, accelerare), de schimbat și salvat în `en_raport_scoala`, apoi tipărite fără nume de elevi.
+  Școala demo are un exemplu, cu structura luată din testul de antrenament 4. Manual: `elevi-en-dupa`, `elevi-en-pii`,
+  `elevi-en-parinti`, `scoala-raport-en`.
 
 ### v131 (publicată pe 25 decembrie 2026)
 - **🇷🇴🌍 Povești adevărate** (Flavian, 24.12: „povești din întâmplări reale… despre daci, despre romani… geografie, munți,
