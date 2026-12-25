@@ -1,0 +1,246 @@
+{
+  "id": "2-matematica-final",
+  "fel": "final",
+  "clasa": 2,
+  "materie": "matematica",
+  "titlu": "Excursia la munte",
+  "durata": 45,
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": ["1.1", "1.2"],
+      "lectii": ["2-matematica-numere-trei-cifre", "2-matematica-comparare-0-1000"],
+      "nivel": "cunoastere",
+      "tip": "completare",
+      "cerinta": "Completează.\na) Scrie cu cifre numărul patru sute șaptezeci și doi: ______\nb) Scrie cu litere numărul 605: ________________________\nc) Scrie numărul care are 8 sute, 0 zeci și 3 unități: ______\nd) Compară, scriind <, > sau =:   568 ___ 586\ne) Compară, scriind <, > sau =:   431 ___ 413",
+      "spatiu": 3,
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "a) 472; b) șase sute cinci (scris corect); c) 803; d) 568 < 586; e) 431 > 413 – toate cinci corecte." },
+        { "puncte": 4, "descriere": "Patru răspunsuri corecte." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 2 },
+      "descriptori": {
+        "FB": "Scrie corect cu cifre și cu litere numere de trei cifre, formează un număr din sute, zeci și unități și compară corect ambele perechi.",
+        "B": "Rezolvă corect patru dintre cele cinci cerințe.",
+        "S": "Rezolvă corect două sau trei cerințe.",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": ["1.4"],
+      "lectii": ["2-matematica-adunare-0-1000-fara", "2-matematica-adunare-0-1000-cu", "2-matematica-scadere-0-1000-cu"],
+      "nivel": "aplicare",
+      "tip": "exercitii",
+      "cerinta": "Calculează. Poți scrie calculul în coloană.\na) 356 + 231 = ______\nb) 478 + 265 = ______\nc) 869 − 425 = ______\nd) 703 − 258 = ______",
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) 587; b) 743; c) 444; d) 445 – toate patru rezultatele corecte." },
+        { "puncte": 3, "descriere": "Trei rezultate corecte." },
+        { "puncte": 2, "descriere": "Două rezultate corecte." },
+        { "puncte": 1, "descriere": "Un rezultat corect." },
+        { "puncte": 0, "descriere": "Niciun rezultat corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Efectuează corect adunări și scăderi până la 1000, fără și cu trecere peste ordin (toate patru).",
+        "B": "Efectuează corect trei dintre cele patru calcule.",
+        "S": "Efectuează corect două calcule (de obicei cele fără trecere peste ordin).",
+        "I": "Efectuează corect cel mult un calcul."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": ["1.5"],
+      "lectii": ["2-matematica-inmultire-8-9-10", "2-matematica-impartirea-cu-inmultirea", "2-matematica-ordinea-operatiilor"],
+      "nivel": "aplicare",
+      "tip": "exercitii",
+      "cerinta": "Calculează. La c) și d), ai grijă la ordinea efectuării operațiilor.\na) 7 × 8 = ______\nb) 63 : 9 = ______\nc) 30 − 4 × 5 = ______\nd) 6 + 24 : 3 = ______",
+      "spatiu": 4,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) 56; b) 7; c) 10 (4 × 5 = 20; 30 − 20 = 10); d) 14 (24 : 3 = 8; 6 + 8 = 14) – toate patru corecte." },
+        { "puncte": 3, "descriere": "Trei rezultate corecte." },
+        { "puncte": 2, "descriere": "Două rezultate corecte." },
+        { "puncte": 1, "descriere": "Un rezultat corect." },
+        { "puncte": 0, "descriere": "Niciun rezultat corect sau răspuns lipsă (de exemplu, la c) 130 sau la d) 10, din ordinea greșită a operațiilor, nu se punctează)." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Înmulțește și împarte corect și respectă ordinea efectuării operațiilor în ambele exerciții.",
+        "B": "Rezolvă corect trei exerciții (de obicei greșește ordinea operațiilor într-un exercițiu).",
+        "S": "Rezolvă corect două exerciții (de obicei înmulțirea și împărțirea simple).",
+        "I": "Rezolvă corect cel mult un exercițiu."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": ["1.6"],
+      "lectii": ["2-matematica-termen-necunoscut", "2-matematica-jumatate-sfert"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Află numărul care lipsește.\na) ______ + 245 = 600\nb) 900 − ______ = 350\nc) Jumătatea lui 18 este ______.\nd) Sfertul lui 20 este ______.",
+      "spatiu": 4,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) 355; b) 550; c) 9; d) 5 – toate patru corecte." },
+        { "puncte": 3, "descriere": "Trei numere aflate corect." },
+        { "puncte": 2, "descriere": "Două numere aflate corect." },
+        { "puncte": 1, "descriere": "Un număr aflat corect." },
+        { "puncte": 0, "descriere": "Niciun număr aflat corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Află corect termenul necunoscut în ambele exerciții și află corect jumătatea și sfertul unui număr.",
+        "B": "Află corect trei dintre cele patru numere.",
+        "S": "Află corect două numere.",
+        "I": "Află corect cel mult un număr."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": ["5.2", "1.6"],
+      "lectii": ["2-matematica-probleme-inmultire-impartire", "2-matematica-probleme-mai-multe-operatii"],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "cerinta": "Rezolvă problema.\nLa cabana de la munte sunt 7 camere. În fiecare cameră sunt câte 4 paturi. În cabană au dormit 23 de copii, câte unul în fiecare pat. Câte paturi au rămas libere?",
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Rezolvare completă: 7 × 4 = 28 (paturi în cabană); 28 − 23 = 5 (paturi libere). Răspuns: au rămas libere 5 paturi. (Se acceptă și 4 + 4 + 4 + 4 + 4 + 4 + 4 = 28 pentru prima operație.)" },
+        { "puncte": 3, "descriere": "Ambele operații sunt alese corect, dar are o greșeală de calcul sau lipsește răspunsul." },
+        { "puncte": 2, "descriere": "Prima operație este aleasă și calculată corect (află că în cabană sunt 28 de paturi), dar a doua operație lipsește sau este greșită." },
+        { "puncte": 1, "descriere": "O singură operație potrivită, dar calculată greșit, sau ambele operații alese corect, dar cu greșeli de calcul la amândouă." },
+        { "puncte": 0, "descriere": "Rezolvare greșită (de exemplu, 23 − 7 sau 23 − 4) sau lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Rezolvă corect problema prin două operații (înmulțire și scădere) și scrie răspunsul.",
+        "B": "Alege corect ambele operații, dar greșește un calcul sau nu scrie răspunsul.",
+        "S": "Află corect numărul tuturor paturilor, dar nu află câte paturi au rămas libere.",
+        "I": "Nu alege corect operațiile problemei."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": ["6.4", "6.2", "6.3"],
+      "lectii": ["2-matematica-metrul-cm-mm", "2-matematica-jumatate-sfert-ora", "2-matematica-euro"],
+      "nivel": "cunoastere",
+      "tip": "alegere-multipla",
+      "cerinta": "Încercuiește răspunsul corect.",
+      "intrebari": [
+        { "text": "Câți centimetri are un metru?", "variante": ["10 centimetri", "100 de centimetri", "1000 de centimetri"], "corect": 1 },
+        { "text": "Câte minute are un sfert de oră?", "variante": ["15 minute", "30 de minute", "45 de minute"], "corect": 0 },
+        { "text": "Autocarul a plecat la ora 8 și 30 de minute. După un sfert de oră a oprit pentru o pauză. La ce oră a oprit?", "variante": ["la ora 9 și 15 minute", "la ora 8 și 45 de minute", "la ora 9 fix"], "corect": 1 },
+        { "text": "Câți cenți are un euro?", "variante": ["10 cenți", "1000 de cenți", "100 de cenți"], "corect": 2 }
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Toate patru corecte: „100 de centimetri”; „15 minute”; „la ora 8 și 45 de minute”; „100 de cenți”." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect, mai multe variante încercuite la fiecare întrebare sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Cunoaște relațiile 1 m = 100 cm, 1 euro = 100 de cenți, durata sfertului de oră și o folosește pentru a afla ora.",
+        "B": "Răspunde corect la trei dintre cele patru întrebări despre măsurări.",
+        "S": "Răspunde corect la două întrebări despre măsurări.",
+        "I": "Răspunde corect la cel mult o întrebare."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": ["2.2"],
+      "lectii": ["2-matematica-corpuri-desfasurare"],
+      "nivel": "cunoastere",
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare corp geometric cu descrierea lui.",
+      "perechi": [
+        ["cubul", "are 6 fețe, toate pătrate la fel de mari"],
+        ["conul", "are o singură față plană, în formă de cerc, și un vârf"],
+        ["cilindrul", "are două fețe plane în formă de cerc"],
+        ["sfera", "nu are nicio față plană"]
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Toate patru legăturile corecte: cubul – 6 fețe pătrate la fel de mari; conul – o față plană în formă de cerc și un vârf; cilindrul – două fețe plane în formă de cerc; sfera – nicio față plană." },
+        { "puncte": 3, "descriere": "Trei legături corecte." },
+        { "puncte": 2, "descriere": "Două legături corecte." },
+        { "puncte": 1, "descriere": "O legătură corectă." },
+        { "puncte": 0, "descriere": "Nicio legătură corectă sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște după fețe toate cele patru corpuri geometrice: cubul, conul, cilindrul și sfera.",
+        "B": "Recunoaște corect trei corpuri geometrice după descriere.",
+        "S": "Recunoaște corect două corpuri geometrice după descriere.",
+        "I": "Recunoaște corect cel mult un corp geometric."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": ["5.1", "1.4"],
+      "lectii": ["2-matematica-tabele"],
+      "nivel": "aplicare",
+      "tip": "raspuns-scurt",
+      "cerinta": "La întoarcerea din excursie, copiii au scris în tabel ce vietăți au văzut pe drum. Citește tabelul și răspunde.\na) Ce vietăți au văzut copiii cel mai des? ______________\nb) Cu câte păsări au văzut mai mult decât fluturi? ______________\nc) Câte veverițe și melci au văzut împreună? ______________\nd) Câte vietăți au văzut copiii în total? ______________",
+      "tabel": {
+        "cap": ["Vietatea", "Câte au văzut"],
+        "randuri": [["veverițe", "14"], ["păsări", "32"], ["fluturi", "25"], ["melci", "9"]]
+      },
+      "spatiu": 5,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) păsări; b) cu 7 (32 − 25 = 7); c) 23 (14 + 9 = 23); d) 80 (14 + 32 + 25 + 9 = 80) – toate patru corecte." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Citește datele din tabel, le compară și calculează corect diferența, suma și totalul.",
+        "B": "Răspunde corect la trei întrebări despre datele din tabel.",
+        "S": "Răspunde corect la două întrebări despre datele din tabel.",
+        "I": "Răspunde corect la cel mult o întrebare despre tabel."
+      }
+    },
+    {
+      "nr": 9,
+      "competente": ["4.2", "3.1"],
+      "lectii": ["2-matematica-magnetii", "2-matematica-conductori-izolatori", "2-matematica-desertul-polii"],
+      "nivel": "rationament",
+      "tip": "alegere-multipla",
+      "cerinta": "Gândește-te ce se întâmplă și încercuiește răspunsul corect.",
+      "intrebari": [
+        { "text": "Ioana apropie un magnet de mai multe obiecte. Pe care îl va atrage magnetul?", "variante": ["o radieră", "un cui de fier", "o lingură de lemn"], "corect": 1 },
+        { "text": "Un bec se aprinde când este legat la o baterie cu fire de cupru. Dacă înlocuim un fir de cupru cu o sfoară, becul:", "variante": ["se aprinde mai tare", "se aprinde la fel", "nu se mai aprinde"], "corect": 2 },
+        { "text": "Ursul polar are blana deasă și un strat gros de grăsime. La ce îi folosesc?", "variante": ["ca să alerge mai repede", "ca să se ascundă în nisip", "ca să se apere de frigul de la Polul Nord"], "corect": 2 },
+        { "text": "De ce poate trăi cămila în deșert?", "variante": ["poate rezista multe zile fără apă", "îi place frigul", "înoată foarte bine"], "corect": 0 }
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Toate patru corecte: „un cui de fier”; „nu se mai aprinde”; „ca să se apere de frigul de la Polul Nord”; „poate rezista multe zile fără apă”." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect, mai multe variante încercuite la fiecare întrebare sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Prevede corect efectul magnetului și al unui material izolator și explică adaptarea ursului polar și a cămilei la mediul lor de viață.",
+        "B": "Răspunde corect la trei dintre cele patru situații.",
+        "S": "Răspunde corect la două situații.",
+        "I": "Răspunde corect la cel mult o situație."
+      }
+    }
+  ]
+}

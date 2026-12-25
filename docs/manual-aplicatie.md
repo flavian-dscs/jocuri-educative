@@ -77,7 +77,7 @@ aplicația.”
    - Clasele: crearea, învățătorul/dirigintele, profesorii la clasă
    - Elevii: adăugare, import, coduri de intrare, mutarea între clase
    - Calendarul școlii și vacanțele
-   - Rapoarte: folosirea platformei, Raportul ÎR, Jurnalul
+   - Rapoarte: folosirea platformei, Raportul ÎR, Raportul EN (după Evaluarea Națională), Jurnalul
 3. **Clasa mea (învățător/diriginte)**
    - Clasele mele, elevii, codurile
    - Lecțiile animate: alegerea, nivelurile, pe tablă
@@ -87,6 +87,10 @@ aplicația.”
    - Steluțele clasei, planul zilei, provocarea zilnică
    - Tema pentru acasă și legătura cu părinții
    - Testele de unitate, calificativele, diplomele
+   - Pregătirea pentru Evaluarea Națională (II și IV): testele de antrenament, punctajele pe itemi, raportul
+   - După Evaluarea Națională: structura probei, punctajele, PII, procesul-verbal pentru părinți
+   - Raportul anual de evaluare de la clasa pregătitoare și de la clasa I (Anexele 1 și 2): bifele pe competențe, propunerile, tipărirea, trimiterea către părinte
+   - Evaluarea finală (I–IV): dosarul testului (matrice, test, barem și descriptori), rezultatele pe itemi, calificativele, analiza pentru comisie
    - Învățarea remedială (ÎR) și literația
    - Ședința cu părinții, fișa elevului, adeverința de portofoliu
 4. **PRIMII (proiectul)**
@@ -206,6 +210,88 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
      „🏠 Aplicația pentru acasă”.
 
 ## Ce e nou
+
+### v132 (publicată pe 25 decembrie 2026)
+- **🎯 Evaluarea Națională II și IV: teste de antrenament, barem și raport pe itemi** (modulul 1 din „Cele cinci module pentru
+  școli”, OK-ul lui Flavian din 25.12.2026). Pagina `/clasa/:id/evaluare-nationala`, în meniul **Clasa mea**, doar la clasele
+  a II-a și a IV-a. Probele după metodologia EN (OME 6.405/2025): la a II-a scris, citit, matematică și explorarea mediului
+  (câte 45 de minute), la a IV-a limba română și matematică cu științe ale naturii (câte 60 de minute). Câte patru teste
+  originale pe probă, în `curriculum/evaluare-nationala/*.json` (texte, itemi pe arii, competențe și lecții din programă,
+  barem cu fiecare punctaj de la maxim la 0), verificate de `server/evaluare-nationala.js` (`verificaToate`). Tipărire A4:
+  broșura (coperta cu numele, clasa, școala, data; căsuța „Punctaj” la fiecare item) și baremul. „▶ Dați testul” face un
+  test dat clasei (`en_sesiuni`); punctajele pe itemi se trec într-un tabel elev × item (0…maxim sau „—”, „a lipsit”),
+  în `en_punctaje`. Raportul: media, nivelurile (✅ 75%+, 🟡 50–74%, 🔴 sub 50%), „De reluat cu toată clasa” (itemii sub 60%,
+  cu lecțiile), pe arii, pe itemi, pe elevi (itemi de reluat, lecții recomandate); se tipăresc fișele elevilor (o pagină
+  pe copil, cu semnătura părintelui) și raportul clasei (fără nume). Testele sunt de antrenament, nu oficiale; rezultatele
+  nu sunt note. Rute în `server/routes/evaluare-nationala.js` (profesorii clasei și directorul; ștergerea unui test dat:
+  cine l-a dat sau învățătorul clasei/directorul). Manual: `elevi-en-antrenament`, `elevi-en-punctaje`, `elevi-en-raport`.
+- **🏁 După Evaluarea Națională: proba reală, PII, procesul-verbal, raportul școlii** (partea a doua a modulului 1, după
+  metodologia EN, art. 23–29). Fila `?t=dupa` a paginii clasei. Structura fiecărei probe o trece învățătorul din Caietul
+  cadrului didactic (etichetele itemilor, punctajul maxim 1–20, aria opțională, ce verifică itemul): nu ghicim structura
+  oficială; se poate prelua de la altă clasă a școlii (același an). Se păstrează ca `en_sesiuni` cu `tip = 'real'`,
+  `test_id` = cheia probei și `itemi` (JSON); o singură probă reală pe clasă și probă. Punctajele (din fișele de evaluare,
+  stabilite de cei doi evaluatori) și raportul folosesc aceleași tabele și același calcul ca testele de antrenament; după
+  ce sunt punctaje, structura nu mai schimbă numărul itemilor și nu scade un maxim sub un punctaj dat (409). „🖨️ Tabelul
+  punctajelor” ajută la încărcarea în aplicația națională, pe care aplicația nu o atinge. PII (`en_pii`, câte unul pe elev
+  și clasă): ciorna după reguli fixe, pe fiecare arie a elevului (sub 50% remediere, 50–74% consolidare, 75%+ aprofundare,
+  cu obiectiv, activități după art. 28 alin. 9 și lecțiile ariei din testele de antrenament), puncte tari, aspecte de
+  lucrat, familia; învățătorul scrie observațiile de la clasă, schimbă măsurile, alege revizuirea și salvează ca ciornă
+  sau final; rezultatele nu se schimbă din formular. Bifa „Părinte informat” (ziua) intră în procesul-verbal de tipărit
+  (art. 28 alin. 7, model propus). Proba reală, PII-urile și bifele le scriu doar învățătorul clasei și directorul.
+  Raportul școlii (`/scoala/:orgId/raport-en`, doar directorul): pe nivel de clasă și probă, clasele (evaluați, absenți,
+  media, grupe, itemii cei mai slabi), ariile școlii, elevii cu 90%+, PII făcute/finale/părinți informați, termene
+  orientative (ultima probă + 7 zile, + 12 zile); analiza și planul de acțiune propuse din cifre (remediere, consolidare și
+  dezvoltare, menținere, accelerare), de schimbat și salvat în `en_raport_scoala`, apoi tipărite fără nume de elevi.
+  Școala demo are un exemplu, cu structura luată din testul de antrenament 4. Manual: `elevi-en-dupa`, `elevi-en-pii`,
+  `elevi-en-parinti`, `scoala-raport-en`.
+
+- **📝 Evaluarea Națională, exersată acasă** (aplicația pentru familii; cerută de Flavian pe 25.12.2026: „copilul să poată
+  lucra aceste simulări dacă are doar abonamentul de familie”). Copiii de clasa a II-a și a IV-a au pe ecranul de acasă
+  cardul **Evaluarea Națională**: probele clasei, cu cele patru teste de antrenament ale fiecăreia (aceleași ca la școală,
+  scrise de noi, nu teste oficiale). Testul se lucrează pe ecran, cu textele, cronometrul probei (45 / 60 de minute, doar
+  anunță când trece timpul) și salvare automată; la predare se corectează singure alegerea, adevărat/fals și potrivirea,
+  iar un răspuns scris gol primește 0. Celelalte le corectează părintele cu baremul, în zona părintelui (**📝 Evaluarea
+  Națională**, cu numărul testelor de corectat; **✏️ Corectează**, **💾 Salvează punctajul**). Rezultatul (punctele,
+  procentul, starea pe arii ca la raportul clasei, lecțiile de reluat, care se deschid din drumul copilului) îl văd și
+  copilul, și părintele. Gratuit: primul test din fiecare probă; Premium: toate (rând nou în tabelul planurilor). 💰 15
+  bănuți la prima predare a fiecărui test. `server/en-acasa.js`, rutele `/api/familie/copii/:id/en…` și
+  `/api/familie/copii/:id/en-parinte…`, `public/js/en-acasa.js` (încărcat doar la deschidere), test `test/en-acasa.test.js`;
+  în școala demo, părinții de clasa a II-a și a IV-a au un test corectat și unul de corectat. Manual: `familie-evaluare-nationala`.
+- **📋 Raportul anual de evaluare de la clasa pregătitoare și de la clasa I** (modulul 2 din „Cele cinci module pentru
+  școli”; clasa I și trimiterea către părinte cerute de Flavian pe 25.12.2026). Pagina `/clasa/:id/raport-anual`, în meniul
+  clasei (**Rapoarte și părinți** → **📋 Raportul anual (CP)** / **(clasa I)**). Structura din Anexele nr. 1 (CP, 49 de
+  competențe) și nr. 2 (clasa I, 51 de competențe) la Metodologia de completare și valorificare a rapoartelor descriptive
+  de evaluare (OME nr. 6.583/2024): 4 domenii, un singur nivel bifat (nerealizată / realizată cu sprijin / realizată
+  independent), punctele tari și aspectele de remediat sau aprofundat, semnătura cadrului didactic. Codurile din anexe sunt
+  cele din programele clasei (CLR, MEM, DP, EF), deci răspunsurile copiilor se leagă de competențe prin
+  `curriculum/programe/0-*.json` și `1-*.json`. Propunerea (estompată, „I?”) apare doar de la 10 răspunsuri: ≥75%
+  independent, 50–74% cu sprijin, sub 50% nerealizată; competențele de observație (👁: mișcarea, igiena, dialogul,
+  interesul, scrisul de mână) sunt 15 la CP și 18 la clasa I. Confirmare pe coloană, pe domeniu sau căsuță cu căsuță; se
+  tipărește doar ce e bifat de învățător. Raportul final cere toate bifele și textele de la final; o bifă schimbată îl
+  readuce la ciornă. **Trimiterea către părinte**: pe raportul final, **📤 Trimite** (sau **📤 Final și trimis părintelui**
+  în raport); părintele îl vede și îl tipărește în pagina părinților (`/parinte/:token`, cardul „Raportul anual de
+  evaluare”, `GET /api/parinte/:token/raport-anual`) și în aplicația pentru familii (la copil, **📋 Raportul anual**,
+  `GET /api/familie/copii/:id/raport-anual`). Trimiterea pune singură bifa „comunicat”; o bifă schimbată sau **retrage**
+  ascunde raportul de părinte. Tipărire A4 pe structura anexei (`public/js/raport-anual-tipar.js`, aceeași la învățător și
+  la părinte). Doar învățătorul clasei și directorul îl completează. `server/raport-cp.js`, `server/routes/raport-cp.js`,
+  `public/js/views/raport-cp.js`, test `test/raport-cp.test.js`; în școala demo, la CP și la clasa I: limbajul confirmat,
+  propunerile neconfirmate la cognitiv, trei rapoarte finale, două trimise (unul e al copilului părintelui demo). Anexa 1
+  este din documentul CNEE din august 2024 (forma aprobată din Monitorul Oficial n-am putut-o deschide); Anexa 2 este din
+  documentul publicat odată cu ordinul (edupedu.ro, 2024). Manual: `elevi-raport-cp`, `familie-raport-anual`.
+- **📝 Evaluarea finală la clasele I–IV** (modulul 3a din „Cele cinci module pentru școli”, Flavian, 25.12.2026). Pagina
+  `/clasa/:id/evaluare-finala`, în meniul **Clasa mea**, la clasele I–IV. Câte un test final pentru fiecare clasă × materie cu
+  test scris (14): CLR și MEM (I, II); LLR, matematică, științe, educație civică (III); plus istorie și geografie (IV), în
+  `curriculum/evaluare-finala/<clasa>-<materie>-final.json`. Fiecare item are competențele specifice, lecțiile, nivelul
+  cognitiv (cunoaștere, aplicare, raționament), baremul de la maxim la 0, descriptorii FB/B/S/I și pragurile lor; verificate de
+  `server/evaluare-finala.js` (`verificaToate`). Textele competențelor generale și specifice, extrase din programele oficiale
+  (edums.ro), sunt în `curriculum/competente/*.json`. Dosarul de tipărit: matricea de specificații (competențe × niveluri, cu
+  puncte și ponderi), testul și baremul cu descriptorii. Rezultatele: un test pe clasă și materie (`ef_sesiuni`), tabel elev ×
+  item cu descriptorul atins colorat, calificativul propus (media descriptorilor: FB = 4 … I = 1; de la 3,5 FB, de la 2,5 B,
+  de la 1,5 S) confirmat de învățător (`ef_punctaje.calificativ`), „✔ Confirm calificativele propuse”. Analiza: calificativele,
+  itemii, competențele (✅ 75%+, 🟡 50–74%, 🔴 sub 50% de recuperat), măsurile (ciornă după reguli fixe, rescrisă de învățător),
+  tipărite pentru comisia metodică (fără nume) și tabelul rezultatelor (cu nume). Rute în `server/routes/evaluare-finala.js`:
+  vede oricine are acces la clasă; scriu învățătorul clasei și directorul. Calificativele nu intră singure în catalog. Test
+  `test/evaluare-finala.test.js`. Manual: `elevi-evaluare-finala`.
 
 ### v131 (publicată pe 25 decembrie 2026)
 - **🇷🇴🌍 Povești adevărate** (Flavian, 24.12: „povești din întâmplări reale… despre daci, despre romani… geografie, munți,

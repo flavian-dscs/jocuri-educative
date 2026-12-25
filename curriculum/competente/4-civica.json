@@ -1,0 +1,31 @@
+{
+  "clasa": 4,
+  "materie": "civica",
+  "disciplina": "Educație civică",
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "EDUCATIE CIVICA III IV 2014.pdf",
+    "url": "https://www.edums.ro/invprimar/EDUCATIE%20CIVICA%20III%20IV%202014.pdf"
+  },
+  "generale": {
+    "1": "Aplicarea unor norme de conduită în viața cotidiană",
+    "2": "Manifestarea unor deprinderi de comportament moral-civic în contexte de viață din mediul cunoscut",
+    "3": "Cooperarea cu ceilalți pentru rezolvarea unor sarcini simple de lucru, manifestând disponibilitate"
+  },
+  "specifice": {
+    "1.1": "Recunoașterea locurilor de apartenență (locală, națională, europeană) în care se integrează persoana",
+    "1.2": "Identificarea unor elemente relevante pentru apartenența la diferite comunități (locală, națională, europeană)",
+    "1.3": "Explorarea unor norme morale care reglementează relațiile cu ceilalți oameni",
+    "2.1": "Explorarea unor valori morale care stau la baza relațiilor cu ceilalți oameni",
+    "2.2": "Recunoașterea unor comportamente moral-civice din viața cotidiană",
+    "2.3": "Deosebirea comportamentelor prosociale de cele antisociale",
+    "2.4": "Identificarea drepturilor universale ale copilului",
+    "3.1": "Relaționarea pozitivă cu ceilalți, în rezolvarea unor sarcini simple de lucru",
+    "3.2": "Participarea la activități care promovează drepturile universale ale copilului",
+    "3.3": "Participarea la proiecte cu conținut moral-civic, în cadrul clasei, al școlii sau al comunității locale"
+  },
+  "optionale": [
+    "3.3"
+  ],
+  "nota": "Competența 3.3 este marcată în programă cu asterisc (*): recomandare pentru cadrul didactic, din timpul aflat la dispoziția sa."
+}

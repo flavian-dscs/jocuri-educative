@@ -1,0 +1,33 @@
+{
+  "clasa": 1,
+  "materie": "romana",
+  "disciplina": "Comunicare în limba română",
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "Lb romana P I II.pdf",
+    "url": "https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf"
+  },
+  "generale": {
+    "1": "Receptarea de mesaje orale în contexte de comunicare cunoscute",
+    "2": "Exprimarea de mesaje orale în diverse situații de comunicare",
+    "3": "Receptarea unei varietăți de mesaje scrise, în contexte de comunicare cunoscute",
+    "4": "Redactarea de mesaje în diverse situații de comunicare"
+  },
+  "specifice": {
+    "1.1": "Identificarea semnificației unui mesaj oral, pe teme accesibile, rostit cu claritate",
+    "1.2": "Identificarea unor informații variate dintr-un mesaj rostit cu claritate",
+    "1.3": "Identificarea unor sunete, silabe, cuvinte în enunțuri rostite cu claritate",
+    "1.4": "Exprimarea interesului pentru receptarea de mesaje orale, în contexte de comunicare cunoscute",
+    "2.1": "Formularea unor enunțuri proprii în diverse situații de comunicare",
+    "2.2": "Transmiterea unor informații prin intermediul mesajelor simple",
+    "2.3": "Participarea cu interes la dialoguri simple, în diferite contexte de comunicare",
+    "2.4": "Exprimarea propriilor idei referitoare la contexte familiare, manifestând interes și încredere în sine",
+    "3.1": "Citirea unor cuvinte și propoziții scurte, scrise cu litere de tipar sau de mână",
+    "3.2": "Identificarea mesajului unui scurt text care prezintă întâmplări, fenomene, evenimente familiare",
+    "3.3": "Identificarea semnificației unor simboluri din universul familiar, care transmit mesaje simple",
+    "3.4": "Exprimarea interesului pentru lectura unor texte simple, susținute de suport imagistic",
+    "4.1": "Scrierea literelor de mână",
+    "4.2": "Redactarea unor mesaje scurte, formate din cuvinte scrise cu litere de mână, folosind materiale diverse",
+    "4.3": "Exprimarea unor idei și sentimente prin intermediul limbajelor convenționale și neconvenționale"
+  }
+}

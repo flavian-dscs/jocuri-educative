@@ -1,0 +1,504 @@
+{
+  "id": "4-romana-final",
+  "fel": "final",
+  "clasa": 4,
+  "materie": "romana",
+  "titlu": "Grădina de pe acoperiș",
+  "durata": 45,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Grădina de pe acoperiș",
+      "autor": "",
+      "paragrafe": [
+        "În orașul în care locuia Ilinca, blocurile erau înalte, iar copacii erau puțini. Școala ei avea însă un acoperiș mare și plat, pe care nu urca nimeni, în afară de porumbei.",
+        "Într-o dimineață de martie, doamna învățătoare le-a arătat elevilor clasei a IV-a fotografia unei grădini crescute pe acoperișul unei clădiri.",
+        "– Ce-ar fi să facem și noi una? i-a întrebat ea.",
+        "Copiii au primit ideea cu entuziasm. Și-au împărțit sarcinile: Ilinca și Radu au adus lăzi de lemn, Sonia a strâns semințe de la vecini, iar Tudor a scris pe o foaie ce plante au nevoie de mult soare. Domnul director le-a dat voie să urce pe acoperiș, dar numai împreună cu un adult.",
+        "În prima săptămână din aprilie, au umplut lăzile cu pământ și au semănat roșii, busuioc, ridichi și floarea-soarelui. Apoi au făcut un program: în fiecare zi, doi copii udau plantele și notau într-un caiet cât au crescut.",
+        "Totul mergea bine, până când a venit o furtună puternică. Vântul a răsturnat două lăzi, iar câteva răsaduri s-au rupt. A doua zi, copiii priveau tăcuți pământul împrăștiat. Radu voia să renunțe.",
+        "– Nu ne oprim acum, a spus Ilinca. Mutăm lăzile lângă zid, la adăpost, și semănăm din nou.",
+        "Așa au făcut. De data aceasta, au legat lăzile cu sfoară una de alta, ca vântul să nu le mai poată mișca.",
+        "În iunie, acoperișul școlii arăta ca o mică pădure verde. Ridichile fuseseră culese, roșiile se înroșeau la soare, iar floarea-soarelui ajunsese mai înaltă decât Tudor. Printre flori zumzăiau albine venite de cine știe unde.",
+        "La serbarea de sfârșit de an, copiii le-au oferit părinților buchețele de busuioc. Pe fiecare buchet era legată o etichetă scrisă de mână: „Crescut de noi, cu răbdare.”"
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": [
+        "3.1"
+      ],
+      "lectii": [
+        "4-romana-textul-narativ"
+      ],
+      "nivel": "cunoastere",
+      "tip": "alegere-multipla",
+      "text": "t1",
+      "cerinta": "Citește cu atenție textul „Grădina de pe acoperiș”. Încercuiește răspunsul corect la fiecare întrebare.",
+      "intrebari": [
+        {
+          "text": "Unde au făcut copiii grădina?",
+          "variante": [
+            "în curtea școlii",
+            "pe acoperișul școlii",
+            "în parcul orașului",
+            "pe balconul Ilincăi"
+          ],
+          "corect": 1
+        },
+        {
+          "text": "Când au semănat copiii plantele?",
+          "variante": [
+            "în prima săptămână din aprilie",
+            "într-o dimineață de martie",
+            "în iunie"
+          ],
+          "corect": 0
+        },
+        {
+          "text": "Ce au făcut copiii pentru ca vântul să nu mai miște lăzile?",
+          "variante": [
+            "le-au dus în clasă",
+            "le-au acoperit cu o folie",
+            "le-au legat cu sfoară una de alta"
+          ],
+          "corect": 2
+        },
+        {
+          "text": "Ce le-au oferit copiii părinților la serbarea de sfârșit de an?",
+          "variante": [
+            "roșii și ridichi",
+            "buchețele de busuioc",
+            "flori de floarea-soarelui"
+          ],
+          "corect": 1
+        }
+      ],
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "Toate patru răspunsurile sunt corecte: 1. pe acoperișul școlii; 2. în prima săptămână din aprilie; 3. le-au legat cu sfoară una de alta; 4. buchețele de busuioc. La fiecare întrebare se ia în seamă o singură variantă încercuită."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei răspunsuri corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două răspunsuri corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Găsește în text toate cele patru informații cerute.",
+        "B": "Găsește în text trei dintre informațiile cerute.",
+        "S": "Găsește în text două dintre informațiile cerute.",
+        "I": "Găsește în text cel mult o informație cerută."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": [
+        "1.2"
+      ],
+      "lectii": [
+        "4-romana-sensul-din-context"
+      ],
+      "nivel": "cunoastere",
+      "tip": "potrivire",
+      "text": "t1",
+      "cerinta": "Unește fiecare cuvânt din text cu înțelesul pe care îl are în text.",
+      "perechi": [
+        [
+          "entuziasm",
+          "bucurie mare, însuflețire"
+        ],
+        [
+          "adăpost",
+          "loc ferit de vânt și de ploaie"
+        ],
+        [
+          "a renunța",
+          "a nu mai continua ceva început"
+        ],
+        [
+          "răsaduri",
+          "plante tinere, abia răsărite"
+        ]
+      ],
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "Toate patru perechile sunt corecte: entuziasm – bucurie mare, însuflețire; adăpost – loc ferit de vânt și de ploaie; a renunța – a nu mai continua ceva început; răsaduri – plante tinere, abia răsărite."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei cuvinte unite corect."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două cuvinte unite corect."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un cuvânt unit corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Recunoaște înțelesul tuturor celor patru cuvinte din text.",
+        "B": "Recunoaște înțelesul a trei cuvinte.",
+        "S": "Recunoaște înțelesul a două cuvinte.",
+        "I": "Recunoaște înțelesul a cel mult un cuvânt."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": [
+        "3.4"
+      ],
+      "lectii": [
+        "4-romana-text-si-tabel"
+      ],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "Completează tabelul cu ce a făcut fiecare pentru grădină, așa cum se arată în text.",
+      "tabel": {
+        "cap": [
+          "Cine?",
+          "Ce a făcut pentru grădină?"
+        ],
+        "randuri": [
+          [
+            "Ilinca și Radu",
+            ""
+          ],
+          [
+            "Sonia",
+            ""
+          ],
+          [
+            "Tudor",
+            ""
+          ],
+          [
+            "domnul director",
+            ""
+          ]
+        ]
+      },
+      "spatiu": 4,
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "Toate patru rândurile sunt completate corect: Ilinca și Radu – au adus lăzi de lemn; Sonia – a strâns semințe de la vecini; Tudor – a scris pe o foaie ce plante au nevoie de mult soare; domnul director – le-a dat voie să urce pe acoperiș, numai împreună cu un adult (se acceptă „le-a dat voie să urce pe acoperiș”). Se acceptă răspunsuri spuse cu alte cuvinte, dacă păstrează informația din text."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei rânduri completate corect."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două rânduri completate corect."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un rând completat corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Trece corect în tabel informațiile din text pentru toate cele patru personaje.",
+        "B": "Trece corect în tabel informațiile pentru trei personaje.",
+        "S": "Trece corect în tabel informațiile pentru două personaje.",
+        "I": "Trece corect în tabel cel mult o informație."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": [
+        "3.1",
+        "3.3"
+      ],
+      "lectii": [
+        "4-romana-personajul",
+        "4-romana-opinia-cu-argumente",
+        "4-romana-deductii-concluzii"
+      ],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "a) De ce crezi că pe etichete scria „Crescut de noi, cu răbdare”? Explică într-o propoziție.\nb) Ce fel de fată este Ilinca? Scrie o însușire a ei și o întâmplare din text care o dovedește.",
+      "spatiu": 6,
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "a) O explicație potrivită cu textul: copiii au îngrijit plantele mult timp (din aprilie până în iunie), le-au udat în fiecare zi și, după furtună, au semănat din nou, fără să renunțe. b) O însușire potrivită (hotărâtă, perseverentă, curajoasă, optimistă, harnică) și o dovadă din text: după furtună, când Radu voia să renunțe, Ilinca i-a îndemnat pe colegi să mute lăzile la adăpost și să semene din nou (pentru „harnică” se acceptă și: a adus lăzi de lemn). Exemplu: „Ilinca este hotărâtă, pentru că, după furtună, nu a vrut să renunțe și i-a îndemnat pe colegi să semene din nou.” Câte 1 punct pentru explicație, însușire și dovadă."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două dintre cele trei elemente (explicația, însușirea, dovada) sunt corecte; de exemplu, însușirea și dovada sunt bune, dar explicația lipsește sau nu se potrivește cu textul."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur element corect (de exemplu, numai o însușire potrivită a Ilincăi, fără dovadă din text)."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns lipsă sau fără legătură cu textul."
+        }
+      ],
+      "praguri": {
+        "FB": 3,
+        "B": 2,
+        "S": 1
+      },
+      "descriptori": {
+        "FB": "Explică mesajul de pe etichete și susține o însușire a Ilincăi cu o întâmplare potrivită din text.",
+        "B": "Rezolvă două dintre cele trei cerințe: explicația, însușirea, dovada din text.",
+        "S": "Rezolvă o singură cerință (de exemplu, numește o însușire a Ilincăi, fără dovadă).",
+        "I": "Nu formulează nicio concluzie sau părere potrivită cu textul."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": [
+        "3.5"
+      ],
+      "lectii": [
+        "4-romana-subiect-predicat"
+      ],
+      "nivel": "cunoastere",
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "Scrie cine face acțiunea (subiectul) și ce face (predicatul) în fiecare propoziție.\na) Vântul a răsturnat două lăzi.\nSubiectul: ______________ Predicatul: ______________\nb) Printre flori zumzăiau albinele.\nSubiectul: ______________ Predicatul: ______________",
+      "spatiu": 2,
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "a) subiectul: vântul; predicatul: a răsturnat; b) subiectul: albinele; predicatul: zumzăiau – toate patru corecte (câte 1 punct pentru fiecare). Pentru predicatul de la a) se cere forma întreagă „a răsturnat”."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei răspunsuri corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două răspunsuri corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Recunoaște subiectul și predicatul în ambele propoziții, inclusiv când subiectul stă după predicat.",
+        "B": "Recunoaște trei dintre cele patru părți cerute.",
+        "S": "Recunoaște două părți (de obicei, subiectul și predicatul dintr-o singură propoziție).",
+        "I": "Recunoaște cel mult o parte cerută."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": [
+        "3.5"
+      ],
+      "lectii": [
+        "4-romana-timpul",
+        "4-romana-acordul"
+      ],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "a) Rescrie propoziția „Copiii udă plantele.” astfel încât acțiunea să se fi petrecut în trecut.\n______________________________\nb) Rescrie aceeași propoziție astfel încât acțiunea să se petreacă în viitor.\n______________________________\nc) În fiecare propoziție de mai jos, cuvintele nu se potrivesc între ele. Scrie propozițiile corect.\n– Plantele crește repede. ______________________________\n– Ilinca și Sonia a cules ridichile. ______________________________\n– Fiecare copil au primit un buchet. ______________________________",
+      "spatiu": 5,
+      "max": 5,
+      "barem": [
+        {
+          "puncte": 5,
+          "descriere": "a) Copiii au udat plantele. (se acceptă și „Copiii udau plantele.”); b) Copiii vor uda plantele. (se acceptă și „Copiii o să ude plantele.”); c) Plantele cresc repede. Ilinca și Sonia au cules ridichile. Fiecare copil a primit un buchet. – toate cinci corecte (câte 1 punct pentru fiecare propoziție)."
+        },
+        {
+          "puncte": 4,
+          "descriere": "Patru răspunsuri corecte."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei răspunsuri corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două răspunsuri corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 5,
+        "B": 4,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Schimbă corect timpul acțiunii (trecut, viitor) și corectează toate cele trei greșeli de acord.",
+        "B": "Rezolvă corect patru dintre cele cinci cerințe.",
+        "S": "Rezolvă corect două sau trei dintre cele cinci cerințe.",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": [
+        "4.1"
+      ],
+      "lectii": [
+        "4-romana-ortografia",
+        "4-romana-punctuatia"
+      ],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Textul de mai jos are cinci greșeli de ortografie și de punctuație. Rescrie-l corect.\n\nilinca sa bucurat când a văzut primele flori Ea ia întrebat pe colegi:\n– Vreți să le vedeți",
+      "spatiu": 3,
+      "max": 5,
+      "barem": [
+        {
+          "puncte": 5,
+          "descriere": "Textul corect: „Ilinca s-a bucurat când a văzut primele flori. Ea i-a întrebat pe colegi: – Vreți să le vedeți?” Cele cinci corecturi: (1) Ilinca, cu literă mare; (2) s-a, cu cratimă; (3) punct după „flori”; (4) i-a, cu cratimă; (5) semnul întrebării la sfârșit. Câte 1 punct pentru fiecare corectură; greșelile noi apărute la copiere se semnalează elevului, dar nu se scad din punctaj."
+        },
+        {
+          "puncte": 4,
+          "descriere": "Patru greșeli corectate."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei greșeli corectate."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două greșeli corectate."
+        },
+        {
+          "puncte": 1,
+          "descriere": "O greșeală corectată."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Nicio greșeală corectată sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 5,
+        "B": 4,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Recunoaște și corectează toate cele cinci greșeli de ortografie și de punctuație.",
+        "B": "Corectează patru dintre cele cinci greșeli.",
+        "S": "Corectează două sau trei greșeli.",
+        "I": "Corectează cel mult o greșeală."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": [
+        "4.4",
+        "4.1"
+      ],
+      "lectii": [
+        "4-romana-povestirea-scrisa",
+        "4-romana-ortografia"
+      ],
+      "nivel": "rationament",
+      "tip": "redactare",
+      "cerinta": "Scrie un text de 6–8 propoziții în care povestești o întâmplare trăită de tine: un lucru pe care l-ai făcut împreună cu alții sau o activitate la care a trebuit să ai răbdare. Dă-i textului un titlu potrivit.\nTe poți gândi la aceste întrebări: Cine a participat? Ce s-a întâmplat? Unde și când? Cum s-a încheiat?",
+      "spatiu": 12,
+      "max": 5,
+      "barem": [
+        {
+          "puncte": 5,
+          "descriere": "Îndeplinește toate cele cinci criterii: (a) are un titlu potrivit cu întâmplarea povestită; (b) respectă tema: povestește o întâmplare trăită, făcută împreună cu alții sau la care a fost nevoie de răbdare, și spune cine a participat, ce s-a întâmplat, unde sau când; (c) întâmplarea are început, desfășurare și încheiere, în ordinea în care s-a petrecut; (d) are 6–8 propoziții legate între ele, cu exprimare clară și fără repetări supărătoare; (e) scrie corect: literă mare la începutul propozițiilor și la nume, semne de punctuație, cel mult două greșeli de ortografie. Exemplu de început potrivit: „Cozonacul de Paști. Sâmbătă, eu și bunica am făcut cozonac. Am frământat aluatul mult timp…”"
+        },
+        {
+          "puncte": 4,
+          "descriere": "Îndeplinește patru dintre cele cinci criterii."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Îndeplinește trei dintre cele cinci criterii."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Îndeplinește două dintre cele cinci criterii."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Îndeplinește un singur criteriu (de exemplu, scrie doar un titlu potrivit sau 2–3 propoziții despre o întâmplare)."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns lipsă sau fără legătură cu cerința."
+        }
+      ],
+      "praguri": {
+        "FB": 5,
+        "B": 4,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Povestește în scris, în ordine și corect, o întâmplare trăită, cu titlu potrivit, respectând toate criteriile.",
+        "B": "Povestește o întâmplare trăită, respectând patru dintre cele cinci criterii.",
+        "S": "Scrie un text scurt despre o întâmplare trăită, respectând două sau trei criterii.",
+        "I": "Scrie cel mult un titlu sau câteva cuvinte legate de temă, fără să povestească o întâmplare."
+      }
+    }
+  ]
+}

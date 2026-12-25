@@ -1,0 +1,200 @@
+{
+  "id": "en2-scris-1",
+  "clasa": 2,
+  "proba": "scris",
+  "nr": 1,
+  "titlu": "Ora de lectură",
+  "durata": 45,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Ora de lectură",
+      "tip": "literar",
+      "paragrafe": [
+        "Joi, elevii clasei a II-a au mers la biblioteca școlii. Doamna bibliotecară i-a primit cu un zâmbet larg. Pe rafturi stăteau cărți vechi și cărți noi, aranjate cu grijă.",
+        "Fiecare elev și-a ales o carte. Sara a luat o poveste despre un arici curajos. Tudor a ales o carte cu ghicitori.",
+        "La sfârșitul orei, copiii s-au întors bucuroși în clasă, cu cărțile în ghiozdane."
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "ortografie",
+      "competente": ["4.1"],
+      "lectii": ["2-romana-sa-s-a-sau-s-au"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "Alege forma potrivită pentru a completa propoziția: „Sara ___ bucurat când a găsit povestea despre arici.”",
+      "variante": ["sa", "s-a", "s-au"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „s-a” (Sara s-a bucurat)." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "ortografie",
+      "competente": ["4.1"],
+      "lectii": ["2-romana-sa-s-a-sau-s-au"],
+      "tip": "completare",
+      "cerinta": "Completează spațiile libere cu „sau” ori cu „s-au”.\na) Copiii ___ așezat în liniște la mese.\nb) Vrei o carte cu povești ___ una cu ghicitori?",
+      "spatiu": 1,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ambele corecte: a) s-au (Copiii s-au așezat); b) sau (o carte cu povești sau una cu ghicitori)." },
+        { "puncte": 1, "descriere": "Un singur spațiu completat corect." },
+        { "puncte": 0, "descriere": "Niciun spațiu completat corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "ortografie",
+      "competente": ["4.1"],
+      "lectii": ["2-romana-m-inainte-de-p-b"],
+      "tip": "completare",
+      "cerinta": "Completează cuvintele cu litera „m” sau cu litera „n”.\nî___preună    ca___pion    î___brăcat    î___tâlnire",
+      "spatiu": 1,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Toate patru corecte: împreună, campion, îmbrăcat, întâlnire (m înainte de p și b; n înainte de t)." },
+        { "puncte": 1, "descriere": "Două sau trei cuvinte completate corect." },
+        { "puncte": 0, "descriere": "Cel mult un cuvânt completat corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "ortografie",
+      "competente": ["4.1"],
+      "lectii": ["2-romana-copiere-transcriere-dictare"],
+      "tip": "raspuns-scurt",
+      "cerinta": "Scrie din nou propoziția, folosind litera mare acolo unde trebuie.\nîn vacanță, ioana a citit o carte la bunicii ei din sibiu.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Scrie corect cele trei litere mari: „În vacanță, Ioana a citit o carte la bunicii ei din Sibiu.” (începutul propoziției, numele persoanei, numele orașului), fără alte greșeli de copiere." },
+        { "puncte": 1, "descriere": "Scrie corect două dintre cele trei litere mari sau le scrie pe toate, dar greșește la copiere un cuvânt." },
+        { "puncte": 0, "descriere": "Cel mult o literă mare pusă corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "punctuatie",
+      "competente": ["4.2", "3.1"],
+      "lectii": ["2-romana-semnul-exclamarii", "2-romana-citim-cu-intonatie"],
+      "tip": "completare",
+      "cerinta": "Pune la sfârșitul fiecărei propoziții semnul potrivit: punctul (.), semnul întrebării (?) sau semnul exclamării (!).\na) Ce carte ți-ai ales ___\nb) Ce frumoase sunt desenele din carte ___\nc) Cartea mea are douăzeci de pagini ___",
+      "spatiu": 1,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Toate trei corecte: a) semnul întrebării; b) semnul exclamării; c) punctul." },
+        { "puncte": 1, "descriere": "Două semne puse corect." },
+        { "puncte": 0, "descriere": "Cel mult un semn pus corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "punctuatie",
+      "competente": ["4.2"],
+      "lectii": ["2-romana-virgula"],
+      "tip": "raspuns-scurt",
+      "cerinta": "Scrie din nou propozițiile și pune virgula acolo unde trebuie.\na) Tudor adu cartea cu ghicitori!\nb) Pe masă erau cărți reviste caiete și creioane.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ambele corecte: a) „Tudor, adu cartea cu ghicitori!” (virgula după numele celui chemat); b) „Pe masă erau cărți, reviste, caiete și creioane.” (fără virgulă înainte de „și”)." },
+        { "puncte": 1, "descriere": "O singură propoziție are virgulele puse corect." },
+        { "puncte": 0, "descriere": "Nicio propoziție corectă sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "punctuatie",
+      "competente": ["4.2", "3.1"],
+      "lectii": ["2-romana-doua-puncte", "2-romana-citim-cu-intonatie"],
+      "tip": "completare",
+      "cerinta": "Completează dialogul cu semnele potrivite: două puncte (:), linia de dialog (–) și semnul întrebării (?).\nDoamna bibliotecară a întrebat ___\n___ Cine vrea să citească primul ___\n___ Eu! a răspuns Sara.",
+      "spatiu": 1,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Toate patru corecte: două puncte după „a întrebat”; linia de dialog la începutul rândului al doilea; semnul întrebării după „primul”; linia de dialog înainte de „Eu!”." },
+        { "puncte": 1, "descriere": "Două sau trei semne puse corect." },
+        { "puncte": 0, "descriere": "Cel mult un semn pus corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "propozitie",
+      "competente": ["1.3"],
+      "lectii": ["2-romana-propozitia-creste"],
+      "tip": "raspuns-scurt",
+      "cerinta": "Așază cuvintele în ordinea potrivită și scrie propoziția obținută.\nbibliotecă, merg, joi, la, elevii",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Propoziție cu sens, scrisă cu literă mare la început și cu punct la sfârșit: „Joi elevii merg la bibliotecă.” (se acceptă și „Joi, elevii merg la bibliotecă.”) sau „Elevii merg joi la bibliotecă.” sau „Elevii merg la bibliotecă joi.”" },
+        { "puncte": 1, "descriere": "Ordinea cuvintelor este bună, dar lipsește litera mare sau punctul, ori un cuvânt este scris greșit." },
+        { "puncte": 0, "descriere": "Cuvintele nu formează o propoziție cu sens sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "propozitie",
+      "competente": ["1.3", "4.1"],
+      "lectii": ["2-romana-despartirea-capat-de-rand"],
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "Desparte în silabe cuvintele din text, punând o liniuță între silabe, așa cum ai face la capăt de rând.\nrafturi: ____________\npoveste: ____________\nghiozdane: ____________",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Toate trei corecte: raf-turi, po-ves-te, ghioz-da-ne." },
+        { "puncte": 1, "descriere": "Două cuvinte despărțite corect." },
+        { "puncte": 0, "descriere": "Cel mult un cuvânt despărțit corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "vocabular",
+      "competente": ["1.3"],
+      "lectii": ["2-romana-sens-asemanator"],
+      "tip": "potrivire",
+      "text": "t1",
+      "cerinta": "Unește fiecare cuvânt din text (coloana din stânga) cu cuvântul cu sens asemănător (coloana din dreapta).",
+      "perechi": [
+        ["bucuroși", "veseli"],
+        ["curajos", "îndrăzneț"],
+        ["cu grijă", "cu atenție"]
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Toate trei corecte: bucuroși – veseli; curajos – îndrăzneț; cu grijă – cu atenție." },
+        { "puncte": 2, "descriere": "Două perechi corecte." },
+        { "puncte": 1, "descriere": "O pereche corectă." },
+        { "puncte": 0, "descriere": "Nicio pereche corectă sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 11,
+      "arie": "redactare",
+      "competente": ["4.2", "4.1"],
+      "lectii": ["2-romana-biletul", "2-romana-pagina-caietului"],
+      "tip": "redactare",
+      "text": "t1",
+      "cerinta": "Sara vrea să citească acasă povestea despre ariciul curajos. Scrie, în locul ei, un bilet către doamna bibliotecară, în care îi cere voie să ia cartea acasă până luni.\nBiletul trebuie să aibă: formula de adresare, mesajul (3–4 propoziții), data și semnătura.",
+      "spatiu": 8,
+      "max": 6,
+      "barem": [
+        { "puncte": 6, "descriere": "Respectă toată cerința (se adresează doamnei bibliotecare, cere voie să ia cartea acasă, spune că o aduce înapoi până luni); biletul are toate părțile (adresare, mesaj, data, semnătura Sarei), așezate corect în pagină; 3–4 propoziții corecte și legate; nicio greșeală de scriere sau de punctuație." },
+        { "puncte": 5, "descriere": "Respectă cerința și are toate părțile, așezate corect, dar are 1–2 greșeli de scriere sau de punctuație." },
+        { "puncte": 4, "descriere": "Respectă cerința și are toate părțile, dar are 3–4 greșeli de scriere sau de punctuație, ori o parte este așezată greșit în pagină." },
+        { "puncte": 3, "descriere": "Mesajul este clar, dar lipsește o parte a biletului (adresarea, data sau semnătura) ori lipsește termenul (până luni); sau are 5 ori mai multe greșeli." },
+        { "puncte": 2, "descriere": "Mesajul se înțelege doar în parte: lipsesc două părți ale biletului sau propozițiile sunt neterminate și au multe greșeli." },
+        { "puncte": 1, "descriere": "Scrie cel puțin o propoziție legată de cerință, dar nu alcătuiește un bilet." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau fără legătură cu cerința." }
+      ]
+    }
+  ]
+}

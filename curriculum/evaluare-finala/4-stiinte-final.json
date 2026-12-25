@@ -1,0 +1,261 @@
+{
+  "id": "4-stiinte-final",
+  "fel": "final",
+  "clasa": 4,
+  "materie": "stiinte",
+  "titlu": "Jurnalul micului cercetător",
+  "durata": 45,
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": ["1.1"],
+      "lectii": ["4-stiinte-sistemul-solar", "4-stiinte-soarele-zi-noapte", "4-stiinte-fosilele"],
+      "nivel": "cunoastere",
+      "tip": "alegere-multipla",
+      "cerinta": "Încercuiește răspunsul corect la fiecare întrebare.",
+      "intrebari": [
+        { "text": "Planeta cea mai apropiată de Soare este:", "variante": ["Venus", "Mercur", "Marte"], "corect": 1 },
+        { "text": "Ziua și noaptea alternează din cauza:", "variante": ["mișcării Pământului în jurul Soarelui", "mișcării Pământului în jurul axei sale", "mișcării Lunii în jurul Pământului"], "corect": 1 },
+        { "text": "Pământul face o înconjurare completă a Soarelui în aproximativ:", "variante": ["o zi", "o lună", "un an"], "corect": 2 },
+        { "text": "Fosilele sunt:", "variante": ["resturi sau urme ale unor viețuitoare de demult, păstrate în roci", "pietre prețioase scoase din munți", "plante care cresc numai în deșert"], "corect": 0 }
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) Mercur; b) mișcării Pământului în jurul axei sale; c) un an; d) resturi sau urme ale unor viețuitoare de demult, păstrate în roci – câte un punct pentru fiecare răspuns corect." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect, mai multe variante încercuite la aceeași întrebare sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște corect toate cele patru informații despre Sistemul Solar, mișcările Pământului și fosile.",
+        "B": "Recunoaște corect trei dintre cele patru informații.",
+        "S": "Recunoaște corect două informații.",
+        "I": "Recunoaște corect cel mult o informație."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": ["1.1", "1.2"],
+      "lectii": ["4-stiinte-ciclul-viata-plante", "4-stiinte-ciclul-viata-animale", "4-stiinte-parinti-urmasi"],
+      "nivel": "cunoastere",
+      "tip": "completare",
+      "cerinta": "a) Numerotează de la 1 la 4 etapele din ciclul de viață al fasolei, în ordinea în care se petrec:\n___ plantula\n___ sămânța\n___ planta cu flori și cu păstăi în care se află semințe noi\n___ încolțirea\nb) Numerotează de la 1 la 4 etapele din ciclul de viață al broaștei, în ordinea în care se petrec:\n___ broasca adultă\n___ mormolocul\n___ oul\n___ broscuța cu picioare și cu coadă\nc) Scrie o deosebire dintre mormoloc și broasca adultă.\nd) Scrie o asemănare dintre un pui de pisică și pisica-mamă.",
+      "spatiu": 3,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) 2 – plantula, 1 – sămânța, 4 – planta cu flori și păstăi, 3 – încolțirea (sămânță → încolțire → plantulă → plantă); b) 4 – broasca adultă, 2 – mormolocul, 1 – oul, 3 – broscuța cu picioare și coadă (ou → mormoloc → broscuță → broască adultă); c) o deosebire corectă, de exemplu: „Mormolocul are coadă și trăiește numai în apă, iar broasca adultă are picioare, nu are coadă și trăiește și pe uscat.”; d) o asemănare corectă, de exemplu: „Amândoi au blană și patru picioare.” sau „Puiul are aceeași culoare a blănii ca mama.” Câte un punct pentru fiecare cerință; la a) și la b) punctul se acordă numai pentru ordinea completă." },
+        { "puncte": 3, "descriere": "Trei dintre cele patru cerințe rezolvate corect." },
+        { "puncte": 2, "descriere": "Două cerințe rezolvate corect." },
+        { "puncte": 1, "descriere": "O cerință rezolvată corect." },
+        { "puncte": 0, "descriere": "Nicio cerință rezolvată corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Ordonează corect etapele ambelor cicluri de viață și formulează corect o deosebire și o asemănare între părinți și urmași.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe.",
+        "S": "Rezolvă corect două cerințe (de exemplu, ordonează etapele unui singur ciclu de viață și scrie o asemănare).",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": ["1.1"],
+      "lectii": ["4-stiinte-adaptari-pajiste-padure", "4-stiinte-adaptari-rau-mare-desert"],
+      "nivel": "cunoastere",
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare viețuitoare cu adaptarea care o ajută să trăiască în mediul ei de viață.",
+      "perechi": [
+        ["cămila", "are cocoașă cu grăsime și poate trăi multe zile fără apă"],
+        ["cactusul", "are spini în loc de frunze și o tulpină cărnoasă, care păstrează apa"],
+        ["rața", "are degetele unite printr-o pieliță și penele unse cu grăsime, ca să nu se ude"],
+        ["veverița", "are gheare ascuțite și o coadă stufoasă, care o ajută să sară din copac în copac"]
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "cămila – cocoașa cu grăsime, multe zile fără apă; cactusul – spini în loc de frunze, tulpină cărnoasă; rața – degete unite printr-o pieliță, pene unse cu grăsime; veverița – gheare ascuțite, coadă stufoasă – câte un punct pentru fiecare legătură corectă." },
+        { "puncte": 3, "descriere": "Trei legături corecte." },
+        { "puncte": 2, "descriere": "Două legături corecte." },
+        { "puncte": 1, "descriere": "O legătură corectă." },
+        { "puncte": 0, "descriere": "Nicio legătură corectă sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Asociază corect toate cele patru viețuitoare cu adaptările lor la mediul de viață.",
+        "B": "Asociază corect trei viețuitoare cu adaptările lor.",
+        "S": "Asociază corect două viețuitoare cu adaptările lor.",
+        "I": "Asociază corect cel mult o viețuitoare."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": ["1.1"],
+      "lectii": ["4-stiinte-lanturi-trofice"],
+      "nivel": "aplicare",
+      "tip": "raspuns-scurt",
+      "cerinta": "Citește:\nLa marginea unei păduri cresc iarbă și stejari. Iepurii mănâncă iarbă, iar vulpile vânează iepuri. Șoarecii mănâncă ghinde (fructele stejarului), iar bufnițele vânează șoareci.\na) Completează lanțul trofic: iarbă → ____________ → vulpe\nb) Scrie un lanț trofic cu trei verigi, folosind cuvintele: bufniță, ghindă, șoarece.\nc) Ce s-ar întâmpla cu vulpile din această pădure dacă ar dispărea toți iepurii? Explică.",
+      "spatiu": 5,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) iarbă → iepure → vulpe (1 punct); b) ghindă → șoarece → bufniță, în această ordine (1 punct); c) o consecință logică, de exemplu: vulpile s-ar împuțina, ar pleca din pădure sau ar căuta altă hrană (1 punct) și explicația: iepurii sunt hrana vulpilor din acest lanț trofic (1 punct). Exemplu: „Vulpile nu ar mai avea ce mânca și s-ar împuțina, pentru că ele se hrănesc cu iepuri.”" },
+        { "puncte": 3, "descriere": "Trei puncte din cele patru, de exemplu: a) și b) corecte, iar la c) doar consecința, fără explicație." },
+        { "puncte": 2, "descriere": "Două puncte, de exemplu: a) și b) corecte, fără c); sau o singură cerință dintre a) și b) și consecința de la c)." },
+        { "puncte": 1, "descriere": "Un punct: o singură cerință rezolvată corect (a), b) sau doar consecința de la c))." },
+        { "puncte": 0, "descriere": "Nicio cerință rezolvată corect (de exemplu, verigile scrise în altă ordine) sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Completează și construiește corect lanțuri trofice simple și explică urmarea dispariției unei verigi.",
+        "B": "Completează și construiește corect lanțurile trofice și precizează urmarea dispariției iepurilor, fără să o explice.",
+        "S": "Rezolvă corect două părți ale itemului (de exemplu, cele două lanțuri trofice).",
+        "I": "Rezolvă corect cel mult o parte a itemului."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": ["3.1"],
+      "lectii": ["4-stiinte-dieta-echilibrata", "4-stiinte-miscare-igiena"],
+      "nivel": "aplicare",
+      "tip": "raspuns-scurt",
+      "cerinta": "În tabel este scris ce a mâncat Radu într-o zi. Citește tabelul și rezolvă cerințele.\na) Scrie din tabel un aliment din grupa lactatelor.\nb) Scrie alimentele din tabel care ar trebui consumate rar și în cantități mici.\nc) Propune o gustare sănătoasă pe care Radu ar putea-o mânca în locul lor.\nd) Scrie două reguli de igienă pe care Radu trebuie să le respecte înainte sau după masă.",
+      "tabel": {
+        "cap": ["Masa", "Ce a mâncat Radu"],
+        "randuri": [
+          ["Micul dejun", "o cană cu lapte, pâine cu unt, un măr"],
+          ["Prânzul", "supă de legume, pui cu orez, salată de roșii"],
+          ["Gustarea", "chipsuri și o băutură acidulată"],
+          ["Cina", "iaurt și o felie de pâine cu brânză"]
+        ]
+      },
+      "spatiu": 5,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) laptele, iaurtul sau brânza; b) chipsurile și băutura acidulată (amândouă); c) o gustare sănătoasă, de exemplu: un fruct, morcovi, nuci, un iaurt; d) două reguli corecte, de exemplu: „Mă spăl pe mâini cu apă și săpun înainte de masă.” și „Mă spăl pe dinți după masă.” (se acceptă și: spăl fructele și legumele înainte să le mănânc). Câte un punct pentru fiecare cerință; la b) și la d) punctul se acordă numai pentru ambele elemente." },
+        { "puncte": 3, "descriere": "Trei dintre cele patru cerințe rezolvate corect." },
+        { "puncte": 2, "descriere": "Două cerințe rezolvate corect." },
+        { "puncte": 1, "descriere": "O cerință rezolvată corect." },
+        { "puncte": 0, "descriere": "Nicio cerință rezolvată corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Folosește datele din tabel pentru a recunoaște grupele de alimente, propune o alegere sănătoasă și formulează corect două reguli de igienă.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe.",
+        "S": "Rezolvă corect două cerințe.",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": ["1.1"],
+      "lectii": ["4-stiinte-plutirea-corpurilor", "4-stiinte-proprietatile-apei", "4-stiinte-dizolvarea"],
+      "nivel": "aplicare",
+      "tip": "adevarat-fals",
+      "cerinta": "Gândește-te ce se întâmplă în fiecare situație. Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        { "text": "Un cui de fier pus într-un vas cu apă plutește.", "corect": false },
+        { "text": "Un cub de gheață pus într-un pahar cu apă plutește.", "corect": true },
+        { "text": "Apa pusă în congelator îngheață și se transformă în gheață.", "corect": true },
+        { "text": "O linguriță de zahăr se dizolvă mai repede în ceai rece decât în ceai fierbinte.", "corect": false },
+        { "text": "Când fierbe, apa se transformă în vapori.", "corect": true }
+      ],
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "F, A, A, F, A: câte un punct pentru fiecare răspuns corect." },
+        { "puncte": 4, "descriere": "Patru răspunsuri corecte." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 3 },
+      "descriptori": {
+        "FB": "Prevede corect, în toate cele cinci situații, plutirea corpurilor, schimbările de stare ale apei și dizolvarea.",
+        "B": "Prevede corect patru dintre cele cinci situații.",
+        "S": "Prevede corect trei situații.",
+        "I": "Prevede corect cel mult două situații."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": ["1.2"],
+      "lectii": ["4-stiinte-circuite-electrice", "4-stiinte-transferul-caldurii"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "a) Mihai a construit un circuit electric simplu, cu o baterie, un bec și fire. A așezat, pe rând, fiecare obiect de mai jos între capetele a două fire și a urmărit dacă becul se aprinde.\nObiectele: o lingură de metal, un băț de lemn, o agrafă de birou din metal, o gumă de șters, o bucată de sârmă de cupru, o riglă de plastic.\nScrie fiecare obiect pe rândul potrivit:\nBecul se aprinde: ________________________________\nBecul nu se aprinde: ________________________________\nb) Ce material este mai potrivit pentru mânerul unei tigăi: lemnul sau metalul? Explică de ce.",
+      "spatiu": 3,
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "a) Becul se aprinde: lingura de metal, agrafa de birou din metal, sârma de cupru; becul nu se aprinde: bățul de lemn, guma de șters, rigla de plastic (toate 6 obiecte așezate corect – 3 puncte; 4–5 obiecte – 2 puncte; 2–3 obiecte – 1 punct); b) lemnul (1 punct), pentru că lemnul nu conduce bine căldura (este izolator), așa că mânerul nu se încălzește și nu ne frigem (1 punct)." },
+        { "puncte": 4, "descriere": "Total 4 puncte, de exemplu: a) toate 6 obiecte corect și b) doar alegerea lemnului, fără explicație; sau a) 4–5 obiecte corect și b) complet." },
+        { "puncte": 3, "descriere": "Total 3 puncte, de exemplu: a) toate 6 obiecte corect, fără b); a) 4–5 obiecte corect și b) doar alegerea lemnului; sau a) 2–3 obiecte corect și b) complet." },
+        { "puncte": 2, "descriere": "Total 2 puncte, de exemplu: a) 4–5 obiecte corect, fără b); a) 2–3 obiecte corect și b) doar alegerea lemnului; sau numai b) complet." },
+        { "puncte": 1, "descriere": "Total 1 punct: a) 2–3 obiecte corect, fără b); sau numai alegerea lemnului la b)." },
+        { "puncte": 0, "descriere": "Cel mult un obiect așezat corect la a), iar b) nerezolvat sau greșit." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 3 },
+      "descriptori": {
+        "FB": "Clasifică corect toate obiectele după conducerea curentului electric și explică alegerea lemnului ca izolator de căldură.",
+        "B": "Rezolvă aproape complet: o greșeală mică la clasificare sau alegerea corectă a materialului fără explicație (4 puncte).",
+        "S": "Rezolvă parțial: clasifică corect obiectele, dar nu rezolvă partea b), sau face mai multe greșeli la clasificare și justifică alegerea materialului (3 puncte).",
+        "I": "Clasifică corect puține obiecte și nu justifică alegerea materialului (cel mult 2 puncte)."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": ["2.1", "2.4"],
+      "lectii": ["4-stiinte-investigatie-plan-propriu", "4-stiinte-ciclul-viata-plante"],
+      "nivel": "rationament",
+      "tip": "raspuns-scurt",
+      "cerinta": "Maria a pus câte 10 boabe de fasole în trei pahare și le-a urmărit timp de 7 zile. Rezultatele ei sunt scrise în tabel.\na) În ce pahar au încolțit cele mai multe semințe?\nb) Compară paharele A și C. Ce condiție a fost diferită?\nc) Scrie o concluzie a investigației Mariei, folosind cuvintele „apă” și „căldură”.\nd) Scrie o întrebare la care răspunde investigația Mariei.",
+      "tabel": {
+        "cap": ["Paharul", "Ce a pus Maria", "Unde l-a ținut", "Semințe încolțite după 7 zile"],
+        "randuri": [
+          ["A", "10 boabe de fasole pe vată umedă", "într-un dulap din cameră (la întuneric, la căldură)", "9"],
+          ["B", "10 boabe de fasole pe vată uscată", "într-un dulap din cameră (la întuneric, la căldură)", "0"],
+          ["C", "10 boabe de fasole pe vată umedă", "în frigider (la întuneric, la rece)", "0"]
+        ]
+      },
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) în paharul A; b) temperatura: paharul A a stat la căldură, iar paharul C la rece (în frigider); celelalte condiții au fost la fel; c) o concluzie corectă, de exemplu: „Semințele de fasole au nevoie de apă și de căldură ca să încolțească.”; d) o întrebare potrivită, de exemplu: „De ce au nevoie semințele ca să încolțească?” sau „Încolțesc semințele fără apă sau la rece?” Câte un punct pentru fiecare cerință." },
+        { "puncte": 3, "descriere": "Trei dintre cele patru cerințe rezolvate corect (de obicei lipsește concluzia completă sau întrebarea)." },
+        { "puncte": 2, "descriere": "Două cerințe rezolvate corect." },
+        { "puncte": 1, "descriere": "O cerință rezolvată corect." },
+        { "puncte": 0, "descriere": "Nicio cerință rezolvată corect sau răspuns lipsă. La c) nu se acordă punctul pentru o concluzie care pomenește doar apa sau doar căldura." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Citește rezultatele investigației, compară condițiile, formulează o concluzie corectă despre apă și căldură și o întrebare de investigație potrivită.",
+        "B": "Citește și compară corect rezultatele și rezolvă încă una dintre cerințe: concluzia sau întrebarea.",
+        "S": "Citește corect rezultatele și compară paharele, fără concluzie și fără întrebare (sau rezolvă alte două cerințe).",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 9,
+      "competente": ["3.2"],
+      "lectii": ["4-stiinte-disparitia-speciilor", "4-stiinte-protejarea-mediului", "4-stiinte-lanturi-trofice"],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "cerinta": "Citește:\nPe malul unui lac trăiau mulți stârci și pescăruși, care se hrăneau cu pești. Câțiva ani la rând, oamenii au pescuit foarte mult, chiar și peștii mici, care nu apucaseră să crească. În plus, unii vizitatori lăsau pe mal sticle și pungi de plastic.\na) De ce s-au împuținat peștii din lac?\nb) Explică de ce, după câțiva ani, s-au împuținat și păsările de pe malul lacului.\nc) Propune două măsuri prin care oamenii pot ajuta viețuitoarele lacului.",
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) pentru că oamenii au pescuit prea mult, chiar și peștii mici, care nu au mai apucat să crească și să aibă pui (1 punct); b) păsările se hrăneau cu pești; când peștii s-au împuținat, păsările nu au mai avut destulă hrană (1 punct); c) două măsuri potrivite, câte un punct pentru fiecare, de exemplu: „Să nu se pescuiască peștii mici.”, „Să se pescuiască mai puțin sau numai în anumite perioade.”, „Să nu lăsăm gunoaie pe mal și să strângem plasticul.”, „Să colectăm selectiv deșeurile.” (2 puncte)." },
+        { "puncte": 3, "descriere": "Trei puncte, de exemplu: a) și b) corecte și o singură măsură potrivită la c); sau a) corect și două măsuri, fără explicația de la b)." },
+        { "puncte": 2, "descriere": "Două puncte, de exemplu: a) și b) corecte, fără c); sau două măsuri potrivite la c), fără a) și b)." },
+        { "puncte": 1, "descriere": "Un punct: o singură cerință parțială rezolvată corect (a), b) sau o măsură)." },
+        { "puncte": 0, "descriere": "Niciun răspuns potrivit sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Explică legătura dintre pescuitul excesiv, împuținarea peștilor și a păsărilor și propune două măsuri potrivite de protejare a mediului.",
+        "B": "Explică urmările pescuitului excesiv și propune o măsură potrivită (sau propune două măsuri, cu o explicație incompletă).",
+        "S": "Rezolvă corect două părți ale itemului (de exemplu, numai cauza și urmarea, fără măsuri).",
+        "I": "Rezolvă corect cel mult o parte a itemului."
+      }
+    }
+  ]
+}

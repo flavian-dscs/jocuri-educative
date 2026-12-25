@@ -137,6 +137,7 @@ function createApp() {
   app.use('/api', diplome.pub); // fără cont: provocarea zilnică (codul clasei sau linkul personal)
   const harta = require('./routes/harta');
   app.use('/api', harta.pub);
+  app.use('/api', require('./routes/raport-cp').pub); // fără cont: raportul anual trimis părintelui (link secret)
   const adeverinta = require('./adeverinta');
   app.use('/api', adeverinta.pub); // fără cont: verificarea unei adeverințe după cod
   app.use('/api', adeverinta.prof);
@@ -157,6 +158,9 @@ function createApp() {
   app.use('/api', require('./routes/clasa-extra')); // steluțele clasei și planul zilei
   app.use('/api', require('./routes/evaluare')); // testele de unitate și calificativele
   app.use('/api', require('./routes/remediere')); // învățarea remedială (ÎR): evaluare inițială, grupe, ora remedială, catalog, fișe de progres
+  app.use('/api', require('./routes/evaluare-nationala')); // pregătirea Evaluării Naționale II și IV: teste de antrenament, punctaje pe itemi, raport
+  app.use('/api', require('./routes/evaluare-finala')); // evaluarea finală I–IV: dosarul testului, punctaje pe itemi, calificative, analiza
+  app.use('/api', require('./routes/raport-cp')); // raportul anual de evaluare de la CP și clasa I (Anexele 1 și 2, OME 6.583/2024)
   app.use('/api', require('./routes/literatie').router); // literație: proba de citire fluentă
   app.use('/api', require('./routes/primii').router); // PRIMII: echipa de proiect
   app.use('/api', require('./routes/primii-cereri').router); // PRIMII: cererile de documente (🤖 Documente generate)

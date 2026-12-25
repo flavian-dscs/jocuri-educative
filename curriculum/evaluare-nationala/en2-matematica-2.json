@@ -1,0 +1,231 @@
+{
+  "id": "en2-matematica-2",
+  "clasa": 2,
+  "proba": "matematica",
+  "nr": 2,
+  "titlu": "Excursia la grădina botanică",
+  "durata": 45,
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "numere",
+      "competente": ["1.2"],
+      "lectii": ["2-matematica-comparare-0-1000"],
+      "tip": "completare",
+      "cerinta": "Scrie vecinii fiecărui număr.\na) ______ 300 ______\nb) ______ 589 ______",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "a) 299 și 301; b) 588 și 590." },
+        { "puncte": 1, "descriere": "Vecinii sunt corecți doar la unul dintre numere." },
+        { "puncte": 0, "descriere": "Niciun număr cu ambii vecini corecți sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "numere",
+      "competente": ["1.3"],
+      "lectii": ["2-matematica-rotunjire-zeci-sute"],
+      "tip": "alegere",
+      "cerinta": "Dacă rotunjim la zeci numărul 476, obținem:",
+      "variante": ["470", "480", "500", "400"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta 480." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "calcul",
+      "competente": ["1.4"],
+      "lectii": ["2-matematica-sute-zeci-intregi", "2-matematica-adunare-0-1000-cu", "2-matematica-scadere-0-1000-cu"],
+      "tip": "completare",
+      "cerinta": "Calculează:\na) 420 + 350 = ______\nb) 238 + 145 = ______\nc) 510 − 276 = ______",
+      "spatiu": 3,
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Toate trei rezultatele corecte: a) 770; b) 383; c) 234." },
+        { "puncte": 2, "descriere": "Două rezultate corecte." },
+        { "puncte": 1, "descriere": "Un rezultat corect." },
+        { "puncte": 0, "descriere": "Niciun rezultat corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "calcul",
+      "competente": ["1.5"],
+      "lectii": ["2-matematica-ordinea-operatiilor"],
+      "tip": "completare",
+      "cerinta": "Calculează, respectând ordinea efectuării operațiilor:\na) 40 − 3 × 8 = ______\nb) 6 × 5 + 18 : 2 = ______",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "a) 16 (40 − 24 = 16); b) 39 (30 + 9 = 39)." },
+        { "puncte": 1, "descriere": "Doar un exercițiu este rezolvat corect." },
+        { "puncte": 0, "descriere": "Niciun exercițiu corect sau ordinea operațiilor nerespectată la amândouă." }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "probleme",
+      "competente": ["5.2", "1.6"],
+      "lectii": ["2-matematica-probleme-mai-multe-operatii", "2-matematica-probleme-inmultire-impartire"],
+      "tip": "raspuns-deschis",
+      "cerinta": "Rezolvă problema.\nLa excursie merg 28 de elevi și 4 părinți. Toți urcă în microbuze. În fiecare microbuz urcă câte 8 persoane. De câte microbuze este nevoie?",
+      "spatiu": 6,
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Operațiile corecte (28 + 4 = 32 de persoane; 32 : 8 = 4), calculele corecte și răspunsul: este nevoie de 4 microbuze." },
+        { "puncte": 2, "descriere": "Operațiile și calculele sunt corecte, dar lipsește răspunsul; sau operațiile sunt corecte, cu o singură greșeală de calcul." },
+        { "puncte": 1, "descriere": "Doar planul este corect (întâi adunare, apoi împărțire la 8), dar calculele sunt greșite; sau o singură operație este aleasă și calculată corect." },
+        { "puncte": 0, "descriere": "Rezolvare greșită sau lipsă." }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "geometrie",
+      "competente": ["2.1"],
+      "lectii": ["2-matematica-localizare-rand-coloana"],
+      "tip": "raspuns-scurt",
+      "cerinta": "Tabelul arată unde stau câțiva elevi în autocar.\na) Cine stă pe rândul 2, în coloana 3?\nb) Pe ce rând și în ce coloană stă Tudor?",
+      "tabel": {
+        "cap": ["Locurile", "Coloana 1", "Coloana 2", "Coloana 3"],
+        "randuri": [
+          ["Rândul 1", "Ana", "Matei", "Sara"],
+          ["Rândul 2", "Victor", "Ioana", "Radu"],
+          ["Rândul 3", "Elena", "Tudor", "Maria"]
+        ]
+      },
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "a) Radu; b) pe rândul 3, în coloana 2." },
+        { "puncte": 1, "descriere": "Doar unul dintre cele două răspunsuri este corect (la b, rândul și coloana trebuie să fie amândouă corecte)." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "masurari",
+      "competente": ["6.2"],
+      "lectii": ["2-matematica-ora-minutul", "2-matematica-jumatate-sfert-ora"],
+      "tip": "raspuns-scurt",
+      "cerinta": "Citește programul excursiei.\na) Cât a durat drumul cu autocarul?\nb) Cât a durat masa de prânz?",
+      "tabel": {
+        "cap": ["Activitatea", "Începe la ora", "Se termină la ora"],
+        "randuri": [
+          ["drumul cu autocarul", "8:00", "9:30"],
+          ["vizita în grădina botanică", "9:30", "11:00"],
+          ["masa de prânz", "11:00", "11:45"],
+          ["jocuri în parc", "11:45", "13:00"]
+        ]
+      },
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "a) o oră și 30 de minute (o oră și jumătate); b) 45 de minute (trei sferturi de oră)." },
+        { "puncte": 1, "descriere": "Doar unul dintre cele două răspunsuri este corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "masurari",
+      "competente": ["6.3"],
+      "lectii": ["2-matematica-lei-200-500"],
+      "tip": "alegere",
+      "cerinta": "Biletul de intrare în grădina botanică costă 7 lei și 50 de bani. Andrei plătește cu o bancnotă de 10 lei. Cât primește rest?",
+      "variante": ["2 lei și 50 de bani", "3 lei și 50 de bani", "2 lei", "3 lei"],
+      "corect": 0,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „2 lei și 50 de bani”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "date",
+      "competente": ["5.1"],
+      "lectii": ["2-matematica-tabele", "2-matematica-metrul-cm-mm"],
+      "tip": "adevarat-fals",
+      "cerinta": "În grădina botanică, elevii au măsurat cu panglica de croitorie patru copaci tineri. Citește tabelul, apoi scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "tabel": {
+        "cap": ["Copacul", "Înălțimea"],
+        "randuri": [
+          ["stejarul", "45 cm"],
+          ["fagul", "38 cm"],
+          ["teiul", "52 cm"],
+          ["bradul", "38 cm"]
+        ]
+      },
+      "afirmatii": [
+        { "text": "Teiul este cel mai înalt dintre cei patru copaci.", "corect": true },
+        { "text": "Fagul și bradul au aceeași înălțime.", "corect": true },
+        { "text": "Stejarul este cu 10 cm mai înalt decât fagul.", "corect": false }
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "A, A, F: toate trei corecte (stejarul este cu 7 cm mai înalt decât fagul)." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect." }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "mediu",
+      "competente": ["3.1"],
+      "lectii": ["2-matematica-delta-marea-neagra"],
+      "tip": "alegere",
+      "cerinta": "Care dintre aceste viețuitoare trăiește în Delta Dunării?",
+      "variante": ["pelicanul", "ursul polar", "cămila", "pinguinul"],
+      "corect": 0,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „pelicanul”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 11,
+      "arie": "mediu",
+      "competente": ["3.1"],
+      "lectii": ["2-matematica-forme-de-relief"],
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare formă de relief cu descrierea ei.",
+      "perechi": [
+        ["munții", "cele mai înalte forme de relief, cu vârfuri ascuțite"],
+        ["dealurile", "mai joase decât munții, cu vârfuri rotunjite"],
+        ["câmpiile", "întinderi joase și netede"]
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Toate trei corecte: munții – cele mai înalte, cu vârfuri ascuțite; dealurile – mai joase, cu vârfuri rotunjite; câmpiile – întinderi joase și netede." },
+        { "puncte": 2, "descriere": "Două legături corecte." },
+        { "puncte": 1, "descriere": "O legătură corectă." },
+        { "puncte": 0, "descriere": "Nicio legătură corectă sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 12,
+      "arie": "mediu",
+      "competente": ["3.2"],
+      "lectii": ["2-matematica-ocrotim-mediul"],
+      "tip": "adevarat-fals",
+      "cerinta": "După vizită, elevii fac un picnic în parc. Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        { "text": "Putem lăsa resturile de la picnic pe iarbă, pentru că le strânge altcineva.", "corect": false },
+        { "text": "Nu rupem ramurile copacilor și nu călcăm florile.", "corect": true }
+      ],
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "F, A: ambele corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect." }
+      ]
+    }
+  ]
+}

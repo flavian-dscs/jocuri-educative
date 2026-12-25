@@ -1,0 +1,287 @@
+{
+  "id": "en4-romana-1",
+  "clasa": 4,
+  "proba": "romana",
+  "nr": 1,
+  "titlu": "Cuibul de sub streașină",
+  "durata": 60,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Cuibul de sub streașină",
+      "tip": "literar",
+      "paragrafe": [
+        "În vacanța de primăvară, Matei a plecat la bunicii lui, într-un sat liniștit de la poalele dealurilor. În prima dimineață, l-a trezit un ciripit vesel. A ieșit pe prispă și a văzut două păsări mici, cu spatele albastru-închis și cu pieptul alb, care zburau grăbite pe lângă casă.",
+        "– Au sosit rândunelele! a spus bunica, bucuroasă. Vin în fiecare primăvară, după ce se încălzește vremea.",
+        "Păsările aduceau în cioc bobițe de noroi de pe malul pârâului. Le lipeau una lângă alta, sub streașina casei, chiar deasupra ușii. Matei le privea ore întregi. Nu-i venea să creadă că două păsări atât de mici își pot construi singure o casă.",
+        "– Bunicule, nu le alungi? Uite, murdăresc pragul! a zis băiatul.",
+        "Bunicul a zâmbit, a adus o scândurică și a prins-o cu grijă sub cuib, ca pe o poliță.",
+        "– Rândunelele sunt oaspeții noștri, Matei. Ne scapă grădina de muște și de țânțari. Bătrânii spuneau că o casă la care se întorc rândunelele este o casă cu noroc.",
+        "Când cuibul a fost gata, Matei a vrut să urce pe scară, ca să vadă ce este înăuntru. Bunica l-a oprit blând:",
+        "– Dacă le deranjezi, s-ar putea să-și părăsească cuibul. Privește-le de departe și ai răbdare.",
+        "Băiatul a ascultat-o. Și-a făcut un caiet de observații și nota în el tot ce vedea: la ce oră pleacă păsările, ce aduc în cioc, cât timp stau în cuib. În ultima zi de vacanță, a observat că una dintre rândunele nu mai ieșea deloc din cuib.",
+        "– Clocește ouăle, i-a explicat bunicul. Vino în vară și o să ai o surpriză.",
+        "În prima zi a vacanței de vară, Matei s-a întors în sat. Încă de la poartă, a auzit niște piuituri subțiri. Din cuib ieșeau patru căpșoare cu ciocul galben, larg deschis. Părinții lor zburau fără oprire și le aduceau insecte.",
+        "Matei a scos caietul și a scris pe o pagină nouă: „Am avut răbdare și a meritat.”"
+      ]
+    },
+    {
+      "id": "t2",
+      "titlu": "Rândunica",
+      "tip": "informativ",
+      "paragrafe": [
+        "Rândunica este o pasăre mică, ușor de recunoscut după coada lungă, despicată în două, ca o foarfecă. Are spatele albastru-închis, aproape negru, gâtul ruginiu și pieptul deschis la culoare.",
+        "Rândunelele se hrănesc cu insecte, pe care le prind din zbor. Ele zboară foarte repede și își pot schimba brusc direcția în aer.",
+        "Cuibul lor seamănă cu o căniță lipită de perete. Este construit din noroi amestecat cu fire de iarbă. Rândunelele îl așază adesea sub streașina caselor sau în grajduri.",
+        "Toamna, când vremea se răcește și insectele se împuținează, rândunelele pleacă spre țările calde din Africa. De aceea, ele sunt numite păsări călătoare. Primăvara se întorc și, de multe ori, își caută cuibul din anul trecut."
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "informatii",
+      "competente": ["3.1"],
+      "lectii": ["4-romana-textul-narativ"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "Unde și-au construit rândunelele cuibul?",
+      "variante": ["în podul casei", "sub streașina casei, deasupra ușii", "în nucul din grădină", "pe malul pârâului"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „sub streașina casei, deasupra ușii”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "informatii",
+      "competente": ["3.1"],
+      "lectii": ["4-romana-textul-narativ"],
+      "tip": "adevarat-fals",
+      "text": "t1",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        { "text": "Matei a plecat la bunici în vacanța de iarnă.", "corect": false },
+        { "text": "Rândunelele aduceau în cioc noroi de pe malul pârâului.", "corect": true },
+        { "text": "Bunicul a prins o scândurică sub cuib.", "corect": true }
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "F, A, A: toate trei răspunsurile sunt corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "intelegere",
+      "competente": ["3.1", "3.4"],
+      "lectii": ["4-romana-textul-narativ"],
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "Numerotează întâmplările de la 1 la 4, în ordinea în care s-au petrecut.\n___ Bunicul a prins o scândurică sub cuib.\n___ Matei a auzit piuituri subțiri încă de la poartă.\n___ Matei a văzut două păsări care zburau pe lângă casă.\n___ Bunica l-a oprit pe Matei să urce pe scară.",
+      "spatiu": 1,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ordinea corectă: 2, 4, 1, 3." },
+        { "puncte": 1, "descriere": "Două sau trei întâmplări sunt numerotate corect." },
+        { "puncte": 0, "descriere": "Cel mult o întâmplare este la locul ei sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "intelegere",
+      "competente": ["1.1", "3.1"],
+      "lectii": ["4-romana-deductii-concluzii"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "De ce l-a oprit bunica pe Matei să urce pe scară până la cuib?",
+      "variante": ["pentru că scara era stricată", "pentru că rândunelele s-ar fi putut speria și și-ar fi părăsit cuibul", "pentru că se făcuse târziu", "pentru că bunicul avea nevoie de scară"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „pentru că rândunelele s-ar fi putut speria și și-ar fi părăsit cuibul”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "intelegere",
+      "competente": ["1.1", "3.1"],
+      "lectii": ["4-romana-deductii-concluzii"],
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "a) De ce nu mai ieșea din cuib una dintre rândunele?\nb) Care a fost „surpriza” de care vorbise bunicul?",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ambele răspunsuri sunt corecte: a) clocea ouăle; b) din ouă au ieșit pui (patru pui cu ciocul galben)." },
+        { "puncte": 1, "descriere": "Un singur răspuns este corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "vocabular",
+      "competente": ["1.2"],
+      "lectii": ["4-romana-sensul-din-context"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "În propoziția „Bunica l-a oprit blând”, cuvântul „blând” înseamnă:",
+      "variante": ["cu asprime", "cu glas liniștit și prietenos", "în mare grabă", "cu supărare"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „cu glas liniștit și prietenos”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "vocabular",
+      "competente": ["1.2"],
+      "lectii": ["4-romana-sensul-din-context"],
+      "tip": "potrivire",
+      "text": "t1",
+      "cerinta": "Unește fiecare cuvânt din text (coloana A) cu cuvântul care are sens asemănător (coloana B).",
+      "perechi": [
+        ["bucuroasă", "veselă"],
+        ["a observat", "a băgat de seamă"],
+        ["oaspeții", "musafirii"]
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Toate trei perechile sunt corecte: bucuroasă – veselă; a observat – a băgat de seamă; oaspeții – musafirii." },
+        { "puncte": 2, "descriere": "Două perechi corecte." },
+        { "puncte": 1, "descriere": "O pereche corectă." },
+        { "puncte": 0, "descriere": "Nicio pereche corectă sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "vocabular",
+      "competente": ["1.3", "3.5"],
+      "lectii": ["4-romana-subiect-predicat"],
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "Citește propoziția: „Matei a scos caietul.” Completează:\nSubiectul (cine face acțiunea?) este: ____________\nPredicatul (ce face?) este: ____________",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Subiectul: Matei; predicatul: a scos." },
+        { "puncte": 1, "descriere": "Doar subiectul sau doar predicatul este corect." },
+        { "puncte": 0, "descriere": "Ambele răspunsuri sunt greșite sau lipsesc." }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "vocabular",
+      "competente": ["4.1"],
+      "lectii": ["4-romana-ortografia"],
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "Completează spațiile libere cu „s-a” sau „sa”.\nMatei ____ uitat la cuib împreună cu sora ____ mai mică.",
+      "spatiu": 1,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ambele completări sunt corecte: „s-a” uitat; sora „sa”." },
+        { "puncte": 1, "descriere": "O completare este corectă." },
+        { "puncte": 0, "descriere": "Nicio completare corectă sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "interpretare",
+      "competente": ["2.1", "3.4"],
+      "lectii": ["4-romana-personajul"],
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "Ce fel de om este bunicul? Scrie o însușire a lui și o întâmplare din text care arată această însușire.",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Numește o însușire potrivită (de exemplu: grijuliu, iubitor de natură, înțelept, răbdător) și o întâmplare din text care o dovedește (de exemplu: nu a alungat rândunelele; a prins o scândurică sub cuib; i-a explicat lui Matei că pasărea clocește)." },
+        { "puncte": 1, "descriere": "Numește doar însușirea sau doar întâmplarea, ori întâmplarea nu se potrivește cu însușirea." },
+        { "puncte": 0, "descriere": "Răspuns nepotrivit cu textul sau lipsă." }
+      ]
+    },
+    {
+      "nr": 11,
+      "arie": "interpretare",
+      "competente": ["3.3"],
+      "lectii": ["4-romana-opinia-cu-argumente"],
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "Bunicul nu a alungat rândunelele, deși acestea murdăreau pragul. Ești de acord cu el? Scrie părerea ta și un motiv luat din text.",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Își spune clar părerea și o susține cu un motiv din text (de exemplu: rândunelele scapă grădina de muște și de țânțari; sunt „oaspeții” casei; aduc noroc, după cum spuneau bătrânii; scândurica a rezolvat problema pragului)." },
+        { "puncte": 1, "descriere": "Își spune părerea, dar motivul lipsește sau nu vine din text." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau fără legătură cu întrebarea." }
+      ]
+    },
+    {
+      "nr": 12,
+      "arie": "functional",
+      "competente": ["3.4"],
+      "lectii": ["4-romana-text-si-tabel"],
+      "tip": "completare",
+      "text": "t2",
+      "cerinta": "Citește textul „Rândunica”. Completează tabelul cu informațiile din text.",
+      "tabel": {
+        "cap": ["Ce aflăm despre rândunică", "Răspunsul din text"],
+        "randuri": [
+          ["Cu ce se hrănește?", ""],
+          ["Din ce își face cuibul?", ""],
+          ["Unde pleacă toamna?", ""]
+        ]
+      },
+      "spatiu": 3,
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Toate trei răspunsurile sunt corecte: cu insecte (prinse din zbor); din noroi amestecat cu fire de iarbă; spre țările calde din Africa (se acceptă „în țările calde” sau „în Africa”)." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 13,
+      "arie": "functional",
+      "competente": ["3.1"],
+      "lectii": ["4-romana-deductii-concluzii"],
+      "tip": "alegere",
+      "text": "t2",
+      "cerinta": "Potrivit textului „Rândunica”, ce te ajută să recunoști ușor această pasăre?",
+      "variante": ["ciocul ei galben", "coada lungă, despicată în două", "penele roșii de pe spate", "cântecul ei puternic"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „coada lungă, despicată în două”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 14,
+      "arie": "redactare",
+      "competente": ["4.2", "4.4"],
+      "lectii": ["4-romana-mesajul-text-emailul", "4-romana-povestirea-scrisa"],
+      "tip": "redactare",
+      "text": "t1",
+      "cerinta": "Imaginează-ți că ești Matei. Scrie un mesaj de 3–5 propoziții pentru un prieten din oraș, în care îi povestești ce ai văzut la bunici. Nu uita formula de adresare și semnătura.",
+      "spatiu": 7,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Îndeplinește toate cele patru criterii: (a) mesajul are formulă de adresare (de exemplu: „Dragă Andrei,”) și semnătură; (b) povestește cel puțin două întâmplări sau informații din text (rândunelele și-au făcut cuibul, bunicul a pus o scândurică, au ieșit puii etc.); (c) are 3–5 propoziții legate între ele, în ordinea întâmplărilor; (d) scrie corect: literă mare la început de propoziție și la nume, semne de punctuație, cel mult două greșeli de ortografie." },
+        { "puncte": 3, "descriere": "Îndeplinește trei dintre cele patru criterii." },
+        { "puncte": 2, "descriere": "Îndeplinește două dintre cele patru criterii." },
+        { "puncte": 1, "descriere": "Îndeplinește un singur criteriu (de exemplu, scrie o singură propoziție potrivită cu textul)." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau fără legătură cu cerința." }
+      ]
+    }
+  ]
+}

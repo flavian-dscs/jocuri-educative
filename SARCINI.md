@@ -2,6 +2,79 @@
 
 Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul lucrurilor de făcut.
 
+## 📣 Planul de marketing (cerut pe 25 decembrie 2026, pornim pe 11 ianuarie 2027)
+- Documentul: „Planul de marketing sKOOLplay, din 11 ianuarie 2027” (https://claude.ai/artifact/1dVKDieLPKH9TwP7qEJiYA).
+- Decizii propuse: intrăm prin învățătoare (45 de zile gratuit), reclame 3.000 lei/lună în ian–feb ca test, campania mare în aug–sep;
+  măsurăm conturile care predau 3 lecții, nu click-urile; fără Pixel/Analytics în aplicație (politica promite „fără cookie-uri de urmărire”),
+  ci coduri UTM salvate la cont + „De unde ați aflat de noi?”; nicio reclamă către copii.
+- [ ] Până pe 10 ianuarie (eu, după OK): robots.txt, sitemap.xml, titlul și descrierea paginii pentru acasă, UTM la crearea contului,
+  întrebarea „De unde ați aflat de noi?” (cu manualul), 10 clipuri de 30 de secunde cu textele postărilor.
+- [ ] Flavian, pe 11 ianuarie: pagina de Facebook, Instagram, TikTok (același nume), Google Search Console, Meta Business; bugetul de reclame.
+- [ ] Mai târziu: paginile publice pe clase, materii și lecții (SEO); adresa principală de marcă; imaginea de distribuire 1200 × 630.
+
+## 📈 Analiza de piață pentru școli (cerută pe 25 decembrie 2026)
+- Făcută ca document: „sKOOLplay pentru școli: analiză de piață și ce mai putem aduce” (https://claude.ai/artifact/8KJ9nLyZ9GC8tmhDCcHTiD).
+- Concluzia: nu concurăm pe catalog (SIIIR e obligatoriu și gratuit din 2025–2026), ci luăm de pe umerii profesorilor și ai directorului documentele pe care oricum le predau.
+- [x] OK primit pe 25.12.2026 („hai să începem”); Flavian a cerut întâi un plan pentru fiecare punct. Planul: documentul
+  „Cele cinci module pentru școli: planul de dezvoltare” (https://claude.ai/artifact/6MXUwwm9V6FvnNz1Zubhvb).
+- [ ] Construim în ordine, câte un modul întreg (cod, teste, manual, școala demo, verificare pe ecran), fiecare publicat doar cu OK:
+  1. Evaluarea Națională II și IV: antrenament (teste originale, barem, raport pe itemi) gata pe 12.02.2027; după proba reală
+     (punctaje pe itemi după Caietul cadrului didactic al școlii, ciorna PII, proces-verbal pentru părinți, raportul școlii) gata pe 12.03.2027.
+     Sursa: metodologia EN II-IV-VI (OME 6.405/2025): II = 3 teste × 45 min, IV = 2 teste × 60 min.
+     - [x] 1a, partea de aplicație (v132, încă nepublicată): pagina „🎯 Evaluarea Națională” (II și IV), câte 4 teste originale pe
+       probă (20 de teste), broșura și baremul de tipărit, punctajele pe itemi, raportul pe itemi, arii și elevi, fișele pentru
+       părinți, raportul clasei, manualul, școala demo.
+     - [ ] 1a, de făcut: testele citite de o învățătoare de a II-a și una de a IV-a (le corectăm după observațiile lor).
+     - [ ] Decizie: testele se dau pe hârtie, cum se dă și EN; varianta pe tabletă pentru itemii închiși rămâne pentru mai târziu.
+     - [x] 1b, partea de aplicație (tot în v132, încă nepublicată): fila „🏁 După Evaluarea Națională”: structura fiecărei probe
+       trecută de învățător din Caietul cadrului didactic (preluabilă de la altă clasă), punctajele din fișele de evaluare,
+       raportul clasei, tabelul punctajelor, ciorna PII pe arii (remediere / consolidare / aprofundare, reguli fixe), PII final,
+       bifa „părinte informat” și procesul-verbal, raportul școlii pentru director („🏁 Raportul EN”), manualul, școala demo.
+     - [ ] Decizii 1b: aplicația nu trimite nimic în aplicația națională de colectare (o încarcă informaticianul/secretarul);
+       procesul-verbal, PII-ul și raportul școlii sunt modele propuse, nu formulare oficiale; grupele după procent sunt ale
+       noastre, nu nivelurile din Caietul cadrului didactic. De arătat unui director și unei învățătoare înainte de mai 2027.
+     - [x] Simulările EN acasă, pentru copiii cu abonamentul de familie (Flavian, 25.12: „copilul să poată lucra aceste
+       simulări dacă are doar abonamentul de familie”): testele de antrenament ale clasei a II-a și a IV-a, în aplicația
+       copilului, cu corectarea itemilor închiși și baremul pentru părinte la cei deschiși.
+       Decizii (ale noastre, de confirmat cu Flavian): gratuit primul test din fiecare probă, Premium toate; 15 bănuți la
+       prima predare a unui test; cronometrul doar anunță sfârșitul timpului (nu închide testul); timpul testului nu intră
+       în limita zilnică.
+  2. Raportul anual de la CP (structura din Anexa 1 a metodologiei, 4 domenii, 3 niveluri pe competență) gata pe 09.04.2027.
+     - [x] Partea de aplicație (tot în v132, încă nepublicată): pagina „📋 Raportul anual (CP)”, tabelul elev × competență pe
+       domenii, propunerile din răspunsurile la lecțiile de CP (de la 10 răspunsuri; ≥75% I, 50–74% S, sub 50% N), 15 competențe
+       doar din observație (👁), confirmare pe coloană/domeniu, raportul copilului cu punctele tari și aspectele de remediat,
+       final doar cu toate cele 49 de bife, bifa „comunicat”, tipărirea A4 pe structura anexei, manualul, școala demo.
+     - [ ] De verificat: forma aprobată prin OME nr. 6.583/2024 (Monitorul Oficial nr. 909 bis/09.09.2024). Site-urile oficiale
+       (rocnee.eu, legislatie.just.ro) nu au răspuns pe 25.12; textele competențelor sunt din documentul CNEE din august 2024.
+       Dacă forma aprobată diferă, schimbăm lista din `server/raport-cp.js` (DOMENII).
+     - [ ] Decizii 2: pragurile și minimul de 10 răspunsuri sunt ale noastre; codul SIIIR și numărul de înregistrare se scriu
+       de mână (nu le păstrăm); competențele de observație (15 la CP, 18 la clasa I) sunt alese de noi după ce se poate vedea
+       din întrebări.
+     - [x] Raportul de la clasa I (Anexa 2, 51 de competențe), cu aceeași mecanică (Flavian, 25.12: „Da, vreau”).
+     - [x] Raportul final ajunge la părinte (Flavian, 25.12: „Da, ajunge”): **📤 Trimite**, apoi părintele îl vede în pagina
+       părinților și în aplicația pentru familii și îl tipărește. Copilul nu-l vede în aplicația lui.
+  3. Evaluarea finală (14 perechi clasă × materie, I–IV) gata pe 07.05.2027; evaluarea inițială gata pe 30.07.2027.
+     - [x] 3a, partea de aplicație (tot în v132, încă nepublicată; Flavian, 25.12: „după ce termini treci la modulul 3a”):
+       pagina „📝 Evaluarea finală” (I–IV), 14 teste finale originale cu matrice de specificații, barem, descriptori FB/B/S/I pe
+       item, tabelul elev × item, calificativul propus și confirmat, analiza rezultatelor cu măsurile, tipărirea, manualul,
+       școala demo. Textele competențelor din programele oficiale (edums.ro) în `curriculum/competente/`.
+     - [ ] De făcut 3a: testele citite de câte o învățătoare la fiecare clasă (I–IV), ca la EN.
+     - [ ] Decizii 3a (ale noastre, de confirmat): calificativul propus = media descriptorilor pe itemi (FB 4 … I 1; de la 3,5
+       FB, 2,5 B, 1,5 S); un item fără răspuns = I; pragurile descriptorilor scrise pe fiecare item; ponderea unei competențe =
+       punctele itemilor ei, împărțite egal când un item are mai multe competențe; testele se dau pe hârtie (varianta pe
+       tabletă mai târziu); un singur test final pe clasă și materie; calificativele nu intră singure în catalog; durata 40 de
+       minute la clasa I, 45 la II–IV. Competența 3.3 de la educație civică e opțională în programă.
+     - [ ] 3b, evaluarea inițială: aceleași pagini cu `fel: "initial"` (testele din achizițiile anului trecut), comparația
+       inițial–final pe competențe și legătura cu evaluarea inițială de la învățarea remedială.
+  4. Secretariat: registrul de intrări-ieșiri (coloanele după registrul școlii) și adeverințe de elev; fără CNP salvat; gata pe 21.05.2027.
+  5. Raportul învățării pentru director (intern + pentru inspectorat, fără nume, grupuri sub 5 ascunse) gata pe 11.06.2027.
+- [ ] Ce i-am cerut lui Flavian: o învățătoare de a II-a și una de a IV-a care să citească testele EN; registrul și un model de adeverință
+  de la o școală parteneră; dacă adăugăm și raportul de la clasa I (Anexa 2).
+- [ ] Mai târziu: planificarea calendaristică (pentru septembrie 2027), calendarul directorului, dosarul pentru evaluare și RAEI,
+  procese-verbale CA/CP, cereri online de la părinți, achiziții directe, inventarul anual, mesaje către părinți, curs de formare acreditat.
+- Reguli: importul în SIIIR doar după documentația oficială; ciornele pe structura încărcată de școală, nu formulare ghicite;
+  prețurile concurenților sunt din rezultatele căutării, de verificat înainte de orice ofertă.
+
 ## 🇷🇴 Povești adevărate (cerute pe 24 decembrie 2026)
 Flavian: „povești din întâmplări reale… despre daci, despre romani… nu ca o lecție, ci ca o poveste… imagini animate…
 de la clasa pregătitoare până la clasa 4… 10 pentru fiecare materie… istorie, geografie, agricultură, păduri, faună, plante”.

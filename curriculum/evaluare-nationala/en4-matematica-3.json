@@ -1,0 +1,575 @@
+{
+  "id": "en4-matematica-3",
+  "clasa": 4,
+  "proba": "matematica",
+  "nr": 3,
+  "titlu": "La piață și în bucătăria bunicii",
+  "durata": 60,
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "numere",
+      "competente": [
+        "2.1"
+      ],
+      "lectii": [
+        "4-matematica-cifre-romane"
+      ],
+      "tip": "raspuns-scurt",
+      "cerinta": "Caietul de rețete al bunicii are capitolele numerotate cu cifre romane. Scrie cu cifre romane numerele 9 și 24.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "IX și XXIV."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "calcul",
+      "competente": [
+        "2.4",
+        "2.5"
+      ],
+      "lectii": [
+        "4-matematica-adunare-scadere-cu-trecere",
+        "4-matematica-inmultire-cu-o-cifra",
+        "4-matematica-impartire-o-cifra-rest-zero"
+      ],
+      "tip": "completare",
+      "cerinta": "Calculează:\na) 75.064 − 38.297 = ____________\nb) 1.208 × 7 = ____________\nc) 7.385 : 5 = ____________",
+      "spatiu": 5,
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "Toate trei corecte: a) 36.767; b) 8.456; c) 1.477."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două rezultate corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un rezultat corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun rezultat corect."
+        }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "calcul",
+      "competente": [
+        "2.5"
+      ],
+      "lectii": [
+        "4-matematica-impartire-cu-rest"
+      ],
+      "tip": "alegere",
+      "cerinta": "Bunica pune 250 de nuci în pungi de câte 8 nuci. Care sunt câtul și restul împărțirii 250 : 8?",
+      "variante": [
+        "câtul 30, restul 10",
+        "câtul 31, restul 2",
+        "câtul 31, restul 3",
+        "câtul 32, restul 6"
+      ],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „câtul 31, restul 2”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "fractii",
+      "competente": [
+        "5.1"
+      ],
+      "lectii": [
+        "4-matematica-fractie-din-numar"
+      ],
+      "tip": "raspuns-scurt",
+      "cerinta": "Tabelul arată ce trebuie pentru o plăcintă cu mere de 8 porții. Bunica vrea să facă doar un sfert (1/4) din rețetă.\na) Câte grame de făină folosește?\nb) Câți mililitri de lapte folosește?",
+      "tabel": {
+        "cap": [
+          "Ingredientul",
+          "Cantitatea pentru 8 porții"
+        ],
+        "randuri": [
+          [
+            "făină",
+            "600 g"
+          ],
+          [
+            "lapte",
+            "400 ml"
+          ],
+          [
+            "zahăr",
+            "120 g"
+          ],
+          [
+            "ouă",
+            "4"
+          ],
+          [
+            "mere",
+            "8"
+          ]
+        ]
+      },
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "a) 600 : 4 = 150 g de făină; b) 400 : 4 = 100 ml de lapte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "fractii",
+      "competente": [
+        "5.1"
+      ],
+      "lectii": [
+        "4-matematica-procente-25-50-75"
+      ],
+      "tip": "alegere",
+      "cerinta": "La piață, un coș are 20 de ouă. 25% dintre ele sunt ouă de rață. Câte ouă de rață sunt în coș?",
+      "variante": [
+        "4",
+        "5",
+        "15",
+        "25"
+      ],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „5”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "geometrie",
+      "competente": [
+        "3.2",
+        "4.1"
+      ],
+      "lectii": [
+        "4-matematica-volumul-cub-paralelipiped"
+      ],
+      "tip": "raspuns-scurt",
+      "cerinta": "Bunica ține cuburile de zahăr într-o cutie în formă de paralelipiped. Fiecare cub are latura de 1 cm. Pe fundul cutiei încap 6 cuburi pe lungime și 4 cuburi pe lățime, iar cutia are 3 straturi de cuburi.\na) Câte cuburi sunt într-un strat?\nb) Câte cuburi încap în toată cutia?",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "a) 6 × 4 = 24 de cuburi; b) 24 × 3 = 72 de cuburi."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "masurari",
+      "competente": [
+        "4.2"
+      ],
+      "lectii": [
+        "4-matematica-volum-transformari",
+        "4-matematica-masa-tona-chintal"
+      ],
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare cantitate din coloana A cu cantitatea egală din coloana B.",
+      "perechi": [
+        [
+          "2 l și 500 ml",
+          "2.500 ml"
+        ],
+        [
+          "3 kg și 200 g",
+          "3.200 g"
+        ],
+        [
+          "4 chintale",
+          "400 kg"
+        ]
+      ],
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "Toate perechile corecte: 2 l și 500 ml – 2.500 ml; 3 kg și 200 g – 3.200 g; 4 chintale – 400 kg."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două perechi corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "O pereche corectă."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Nicio pereche corectă."
+        }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "date",
+      "competente": [
+        "5.2"
+      ],
+      "lectii": [
+        "4-matematica-date-tabele"
+      ],
+      "tip": "alegere",
+      "cerinta": "Tabelul arată prețurile de la o tarabă din piață. Cât plătește bunicul pentru 2 kg de roșii și 3 kg de mere?",
+      "tabel": {
+        "cap": [
+          "Produsul",
+          "Prețul pentru 1 kg"
+        ],
+        "randuri": [
+          [
+            "roșii",
+            "8 lei"
+          ],
+          [
+            "castraveți",
+            "6 lei"
+          ],
+          [
+            "cartofi",
+            "3 lei"
+          ],
+          [
+            "mere",
+            "5 lei"
+          ]
+        ]
+      },
+      "variante": [
+        "26 de lei",
+        "31 de lei",
+        "34 de lei",
+        "13 lei"
+      ],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „31 de lei”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "probleme",
+      "competente": [
+        "2.5",
+        "5.3"
+      ],
+      "lectii": [
+        "4-matematica-metoda-mersului-invers"
+      ],
+      "tip": "raspuns-deschis",
+      "cerinta": "Andrei a pornit spre piață cu o sumă de bani. A cheltuit jumătate din bani pe fructe, apoi 12 lei pe o pâine și un iaurt. I-au rămas 18 lei. Câți lei a avut Andrei la început?",
+      "spatiu": 7,
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "Rezolvare completă, pornind de la sfârșit: 18 + 12 = 30 (lei avea după ce a cumpărat fructele); 30 × 2 = 60 (lei). Răspuns: Andrei a avut 60 de lei. (Verificare: 60 : 2 = 30; 30 − 12 = 18.)"
+        },
+        {
+          "puncte": 2,
+          "descriere": "Face corect primul pas (18 + 12 = 30), dar greșește sau nu face al doilea pas (de exemplu, împarte la 2 în loc să înmulțească)."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Pornește de la sfârșit și scrie operațiile potrivite, dar greșește calculele."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Rezolvare greșită sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "probleme",
+      "competente": [
+        "2.4",
+        "2.5"
+      ],
+      "lectii": [
+        "4-matematica-inmultire-cu-o-cifra",
+        "4-matematica-adunare-scadere-cu-trecere"
+      ],
+      "tip": "raspuns-deschis",
+      "cerinta": "Un fermier a adus la piață 3 lăzi cu câte 24 kg de mere și 5 lăzi cu câte 18 kg de pere. Până la prânz a vândut 120 kg de fructe. Câte kilograme de fructe i-au rămas?",
+      "spatiu": 7,
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "Rezolvare completă: 3 × 24 = 72 (kg de mere); 5 × 18 = 90 (kg de pere); 72 + 90 = 162 (kg de fructe); 162 − 120 = 42 (kg). Răspuns: i-au rămas 42 kg de fructe."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Află corect câte kilograme de fructe a adus (162 kg), dar greșește sau nu face scăderea; ori alege toate operațiile potrivite, cu o singură greșeală de calcul."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Află corect doar masa merelor (72 kg) sau doar masa perelor (90 kg)."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Rezolvare greșită sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 11,
+      "arie": "stiinte",
+      "competente": [
+        "3.1"
+      ],
+      "lectii": [
+        "4-stiinte-dieta-echilibrata"
+      ],
+      "tip": "alegere",
+      "cerinta": "Care gustare este cea mai sănătoasă pentru pauza de la școală?",
+      "variante": [
+        "o pungă de chipsuri și o băutură acidulată",
+        "bomboane și o napolitană",
+        "un măr și o felie de pâine integrală cu brânză",
+        "o ciocolată mare"
+      ],
+      "corect": 2,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „un măr și o felie de pâine integrală cu brânză”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 12,
+      "arie": "stiinte",
+      "competente": [
+        "1.1"
+      ],
+      "lectii": [
+        "4-stiinte-amestecuri",
+        "4-stiinte-dizolvarea"
+      ],
+      "tip": "adevarat-fals",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        {
+          "text": "Sarea se dizolvă în apă.",
+          "corect": true
+        },
+        {
+          "text": "Uleiul se dizolvă în apă, la fel ca zahărul.",
+          "corect": false
+        },
+        {
+          "text": "Nisipul amestecat cu apă poate fi separat de apă prin filtrare.",
+          "corect": true
+        }
+      ],
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "A, F, A: toate trei corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două răspunsuri corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect."
+        }
+      ]
+    },
+    {
+      "nr": 13,
+      "arie": "stiinte",
+      "competente": [
+        "1.1"
+      ],
+      "lectii": [
+        "4-stiinte-ardere-ruginire-putrezire"
+      ],
+      "tip": "alegere",
+      "cerinta": "Un cui de fier uitat mult timp în grădină, în ploaie, s-a acoperit cu un strat cărămiziu. Ce s-a petrecut cu el?",
+      "variante": [
+        "arderea",
+        "coacerea",
+        "dizolvarea",
+        "ruginirea"
+      ],
+      "corect": 3,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „ruginirea”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 14,
+      "arie": "stiinte",
+      "competente": [
+        "2.3",
+        "2.5"
+      ],
+      "lectii": [
+        "4-stiinte-ciclul-viata-plante",
+        "4-stiinte-investigatie-plan-propriu"
+      ],
+      "tip": "raspuns-scurt",
+      "cerinta": "Elevii au pus câte 10 semințe de fasole în trei borcane, ca în tabel. După 7 zile au numărat semințele încolțite.\na) În care borcan au încolțit cele mai multe semințe?\nb) De ce au nevoie semințele de fasole ca să încolțească? Scrie două condiții, după rezultatele investigației.",
+      "tabel": {
+        "cap": [
+          "Borcanul",
+          "Unde a stat",
+          "Semințe încolțite"
+        ],
+        "randuri": [
+          [
+            "A: vată udă",
+            "în clasă, la cald",
+            "9"
+          ],
+          [
+            "B: vată uscată",
+            "în clasă, la cald",
+            "0"
+          ],
+          [
+            "C: vată udă",
+            "în frigider, la rece",
+            "0"
+          ]
+        ]
+      },
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "a) în borcanul A; b) apă (umezeală) și căldură."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 15,
+      "arie": "stiinte",
+      "competente": [
+        "1.1"
+      ],
+      "lectii": [
+        "4-stiinte-proprietatile-apei"
+      ],
+      "tip": "alegere",
+      "cerinta": "Când apa fierbe într-o oală, o parte din ea se transformă în vapori. Din ce stare în ce stare trece apa?",
+      "variante": [
+        "din stare lichidă în stare gazoasă",
+        "din stare lichidă în stare solidă",
+        "din stare gazoasă în stare lichidă",
+        "din stare solidă în stare lichidă"
+      ],
+      "corect": 0,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „din stare lichidă în stare gazoasă”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    }
+  ]
+}

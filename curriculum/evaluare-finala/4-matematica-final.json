@@ -1,0 +1,489 @@
+{
+  "id": "4-matematica-final",
+  "fel": "final",
+  "clasa": 4,
+  "materie": "matematica",
+  "titlu": "Pregătiri pentru vacanța de vară",
+  "durata": 45,
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": [
+        "2.1"
+      ],
+      "lectii": [
+        "4-matematica-numere-0-1000000",
+        "4-matematica-ordine-cifre-descompunere",
+        "4-matematica-cifre-romane"
+      ],
+      "nivel": "cunoastere",
+      "tip": "completare",
+      "cerinta": "Completează:\na) Numărul trei sute patru mii cincizeci se scrie cu cifre: ______________\nb) Numărul 610 008 se scrie cu litere: ______________________________\nc) În numărul 587 293, cifra zecilor de mii este: ______\nd) Numărul 345 scris cu cifre romane este: ______________",
+      "spatiu": 2,
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "a) 304 050; b) șase sute zece mii opt; c) 8; d) CCCXLV – toate corecte."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei răspunsuri corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două răspunsuri corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Scrie și citește corect numerele până la 1 000 000, recunoaște ordinul cifrelor și scrie corect cu cifre romane.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe.",
+        "S": "Rezolvă corect două dintre cele patru cerințe.",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": [
+        "2.2",
+        "2.3"
+      ],
+      "lectii": [
+        "4-matematica-comparare-ordonare-1000000",
+        "4-matematica-rotunjire-1000000"
+      ],
+      "nivel": "cunoastere",
+      "tip": "completare",
+      "cerinta": "a) Compară numerele, scriind semnul <, > sau =:   409 512 ___ 409 215\nb) Ordonează crescător numerele: 76 540; 75 640; 76 405; 70 654.\n______________________________\nc) Rotunjește la mii numărul 348 627: ______________\nd) Scrie succesorul numărului 99 999: ______________",
+      "spatiu": 2,
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "a) 409 512 > 409 215; b) 70 654 < 75 640 < 76 405 < 76 540 (se punctează numai ordinea completă corectă); c) 349 000; d) 100 000 – toate corecte."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei răspunsuri corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două răspunsuri corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Compară, ordonează și rotunjește corect numerele și scrie corect succesorul.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe.",
+        "S": "Rezolvă corect două dintre cele patru cerințe.",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": [
+        "2.4",
+        "2.5"
+      ],
+      "lectii": [
+        "4-matematica-adunare-scadere-cu-trecere",
+        "4-matematica-inmultire-doua-cifre",
+        "4-matematica-impartire-o-cifra-rest-zero"
+      ],
+      "nivel": "aplicare",
+      "tip": "exercitii",
+      "cerinta": "Calculează în scris:\na) 507 238 + 286 965 =\nb) 600 000 − 348 756 =\nc) 427 × 36 =\nd) 8 652 : 7 =",
+      "spatiu": 8,
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "a) 794 203; b) 251 244; c) 15 372; d) 1 236 – toate corecte (câte 1 punct pentru fiecare rezultat corect)."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei răspunsuri corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două răspunsuri corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Efectuează corect, în scris, toate cele patru operații (adunare și scădere cu trecere peste ordin, înmulțire cu un număr de două cifre, împărțire).",
+        "B": "Efectuează corect trei dintre cele patru operații.",
+        "S": "Efectuează corect două operații.",
+        "I": "Efectuează corect cel mult o operație."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": [
+        "2.5",
+        "5.1"
+      ],
+      "lectii": [
+        "4-matematica-ordinea-operatiilor-paranteze",
+        "4-matematica-numar-necunoscut"
+      ],
+      "nivel": "aplicare",
+      "tip": "exercitii",
+      "cerinta": "Calculează, respectând ordinea efectuării operațiilor:\na) 1 000 − [(45 + 15) × 8 : 4] =\nb) 360 : (12 − 3) + 25 × 4 =\nAflă numărul necunoscut:\nc) a + 2 375 = 5 000\nd) 9 × b = 4 500 − 3 600",
+      "spatiu": 8,
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "a) 1 000 − [60 × 8 : 4] = 1 000 − 120 = 880; b) 40 + 100 = 140; c) a = 5 000 − 2 375 = 2 625; d) 9 × b = 900, b = 900 : 9 = 100 – toate corecte (câte 1 punct pentru fiecare)."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei răspunsuri corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două răspunsuri corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Respectă ordinea operațiilor și rolul parantezelor și află corect ambele numere necunoscute.",
+        "B": "Rezolvă corect trei dintre cele patru exerciții.",
+        "S": "Rezolvă corect două exerciții.",
+        "I": "Rezolvă corect cel mult un exercițiu."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": [
+        "2.2",
+        "2.4",
+        "5.1"
+      ],
+      "lectii": [
+        "4-matematica-comparare-fractii",
+        "4-matematica-adunare-scadere-fractii",
+        "4-matematica-fractie-din-numar"
+      ],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Completează:\na) Compară fracțiile, scriind semnul <, > sau =:   4/7 ___ 4/9\nb) 2/9 + 5/9 = ______\nc) Trei sferturi din 120 de lei înseamnă ______ lei.\nd) 25% din 80 de lei înseamnă ______ lei.",
+      "spatiu": 3,
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "a) 4/7 > 4/9; b) 7/9; c) 90 (120 : 4 = 30, 30 × 3 = 90); d) 20 (25% este un sfert: 80 : 4 = 20) – toate corecte."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei răspunsuri corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două răspunsuri corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Compară și adună corect fracții și află corect o fracție și un procent dintr-un număr.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe.",
+        "S": "Rezolvă corect două dintre cele patru cerințe.",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": [
+        "4.2"
+      ],
+      "lectii": [
+        "4-matematica-lungime-transformari",
+        "4-matematica-masa-tona-chintal",
+        "4-matematica-timp-transformari",
+        "4-matematica-volum-transformari"
+      ],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Completează:\na) 3 km 250 m = ______ m\nb) 4 chintale = ______ kg\nc) 2 ore și 15 minute = ______ minute\nd) 5 l = ______ ml",
+      "spatiu": 2,
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "a) 3 250; b) 400; c) 135; d) 5 000 – toate corecte."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei răspunsuri corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două răspunsuri corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Transformă corect unități de lungime, de masă, de timp și de volum.",
+        "B": "Face corect trei dintre cele patru transformări.",
+        "S": "Face corect două transformări.",
+        "I": "Face corect cel mult o transformare."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": [
+        "3.2"
+      ],
+      "lectii": [
+        "4-matematica-poligoane-cerc",
+        "4-matematica-tipuri-unghiuri",
+        "4-matematica-corpuri-geometrice"
+      ],
+      "nivel": "cunoastere",
+      "tip": "adevarat-fals",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        {
+          "text": "Rombul are toate laturile egale.",
+          "corect": true
+        },
+        {
+          "text": "Unghiul obtuz este mai mic decât unghiul drept.",
+          "corect": false
+        },
+        {
+          "text": "Două laturi alăturate ale unui dreptunghi sunt perpendiculare.",
+          "corect": true
+        },
+        {
+          "text": "Cubul are 8 fețe.",
+          "corect": false
+        }
+      ],
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "A, F, A, F: câte un punct pentru fiecare răspuns corect (unghiul obtuz este mai mare decât unghiul drept; cubul are 6 fețe și 8 vârfuri)."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei răspunsuri corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două răspunsuri corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Recunoaște corect proprietățile figurilor și corpurilor geometrice în toate cele patru afirmații.",
+        "B": "Apreciază corect trei afirmații.",
+        "S": "Apreciază corect două afirmații.",
+        "I": "Apreciază corect cel mult o afirmație."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": [
+        "5.3",
+        "5.2"
+      ],
+      "lectii": [
+        "4-matematica-impartire-doua-cifre",
+        "4-matematica-date-tabele",
+        "4-matematica-compunere-probleme"
+      ],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "cerinta": "Cei 28 de elevi ai clasei a IV-a pleacă într-o excursie la sfârșitul anului școlar. Costurile sunt trecute în tabel.\na) Câți lei plătește în total fiecare elev?\nb) Câți lei costă excursia pentru toată clasa?",
+      "tabel": {
+        "cap": [
+          "Ce se plătește",
+          "Costul"
+        ],
+        "randuri": [
+          [
+            "transportul cu autocarul",
+            "85 de lei pentru fiecare elev"
+          ],
+          [
+            "biletele la muzeu",
+            "336 de lei pentru toată clasa, împărțiți în mod egal între elevi"
+          ]
+        ]
+      },
+      "spatiu": 10,
+      "max": 5,
+      "barem": [
+        {
+          "puncte": 5,
+          "descriere": "Rezolvare completă și corectă: 336 : 28 = 12 (lei pentru biletul unui elev) – 1 p; 85 + 12 = 97 (lei) – 1 p; răspunsul a): Fiecare elev plătește 97 de lei. – 1 p; 97 × 28 = 2 716 (lei) (sau 85 × 28 + 336 = 2 380 + 336 = 2 716) – 1 p; răspunsul b): Excursia costă 2 716 lei. – 1 p. Dacă un rezultat greșit este folosit corect mai departe, operațiile următoare corect gândite și corect calculate se punctează."
+        },
+        {
+          "puncte": 4,
+          "descriere": "Patru dintre cele cinci elemente sunt corecte (de exemplu, toate operațiile sunt corecte, dar lipsește un răspuns, sau o greșeală de calcul la ultima operație)."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei elemente corecte (de exemplu, află corect 12 lei și 97 de lei și scrie răspunsul a), dar nu rezolvă b))."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două elemente corecte (de exemplu, află corect partea fiecărui elev din costul biletelor, 12 lei, și o adună la costul transportului)."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur element corect (de exemplu, numai împărțirea 336 : 28 = 12 sau numai înmulțirea 85 × 28 = 2 380)."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Rezolvare greșită sau lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 5,
+        "B": 4,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Folosește datele din tabel, alege și efectuează corect toate operațiile și formulează ambele răspunsuri.",
+        "B": "Rezolvă problema aproape complet: un singur element lipsă sau greșit.",
+        "S": "Rezolvă corect primii pași ai problemei (două sau trei elemente).",
+        "I": "Rezolvă corect cel mult o operație sau nu folosește corect datele din tabel."
+      }
+    },
+    {
+      "nr": 9,
+      "competente": [
+        "3.2",
+        "5.3"
+      ],
+      "lectii": [
+        "4-matematica-perimetrul",
+        "4-matematica-inmultire-doua-cifre"
+      ],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "cerinta": "Grădina școlii are forma unui dreptunghi cu lungimea de 24 m. Lățimea este cu 9 m mai mică decât lungimea. Copiii vor să pună un gard de jur împrejurul grădinii. Un metru de gard costă 25 de lei. Câți lei costă tot gardul?",
+      "spatiu": 7,
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "Rezolvare completă și corectă: lățimea: 24 − 9 = 15 (m) – 1 p; perimetrul: 2 × (24 + 15) = 78 (m) sau 24 + 15 + 24 + 15 = 78 (m) – 1 p; costul gardului: 78 × 25 = 1 950 (lei), cu răspunsul „Gardul costă 1 950 de lei.” – 1 p. Dacă un rezultat greșit este folosit corect mai departe, pașii următori corect gândiți și corect calculați se punctează."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Doi pași corecți (de exemplu, află lățimea și perimetrul, dar greșește sau nu face înmulțirea finală)."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur pas corect (de exemplu, numai lățimea, 15 m)."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Rezolvare greșită sau lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 3,
+        "B": 2,
+        "S": 1
+      },
+      "descriptori": {
+        "FB": "Înțelege că gardul înseamnă perimetrul grădinii, află lățimea, calculează perimetrul și costul gardului.",
+        "B": "Rezolvă corect doi dintre cei trei pași ai problemei.",
+        "S": "Rezolvă corect un pas (de obicei, află lățimea).",
+        "I": "Nu rezolvă corect niciun pas al problemei."
+      }
+    }
+  ]
+}

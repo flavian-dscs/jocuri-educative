@@ -1,0 +1,209 @@
+{
+  "id": "en2-scris-4",
+  "clasa": 2,
+  "proba": "scris",
+  "nr": 4,
+  "titlu": "Prietenii noștri, animalele",
+  "durata": 45,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Vizită la fermă",
+      "tip": "literar",
+      "paragrafe": [
+        "Sâmbătă, Vlad a mers cu tata la ferma unchiului său ___ Acolo a văzut vaci, oi, capre și un cal alb ___",
+        "Unchiul l-a întrebat ___",
+        "___ Vrei să hrănești mieii ___",
+        "___ Da, vreau ___ a răspuns Vlad, bucuros."
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "ortografie",
+      "competente": ["4.1"],
+      "lectii": ["2-romana-grupurile-de-litere"],
+      "tip": "completare",
+      "cerinta": "Completează cuvintele cu grupul de litere potrivit: ce, ci, che, chi, ge, gi, ghe, ghi.\na) Iepurașul are ure___ lungi.\nb) Pisica își ascunde ___arele.\nc) Animalul cu gâtul cel mai lung este ___rafa.\nd) Ari___ul are țepi pe spate.",
+      "spatiu": 1,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Toate patru corecte: a) urechi; b) ghearele; c) girafa; d) ariciul." },
+        { "puncte": 1, "descriere": "Două sau trei cuvinte completate corect." },
+        { "puncte": 0, "descriere": "Cel mult un cuvânt completat corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "ortografie",
+      "competente": ["4.1"],
+      "lectii": ["2-romana-litera-x"],
+      "tip": "alegere",
+      "cerinta": "Alege cuvântul scris corect pentru a completa propoziția: „Doamna învățătoare ne-a dat un ___ despre animale.”",
+      "variante": ["egzercițiu", "exercițiu", "ecsercițiu"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „exercițiu”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "ortografie",
+      "competente": ["4.1"],
+      "lectii": ["2-romana-sa-s-a-sau-s-au"],
+      "tip": "alegere",
+      "cerinta": "Alege forma potrivită pentru a completa propoziția: „Cățeii ___ jucat toată ziua în curte.”",
+      "variante": ["sau", "s-a", "s-au"],
+      "corect": 2,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „s-au” (Cățeii s-au jucat)." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "ortografie",
+      "competente": ["4.1"],
+      "lectii": ["2-romana-copiere-transcriere-dictare"],
+      "tip": "raspuns-scurt",
+      "cerinta": "Scrie din nou propoziția, folosind litera mare acolo unde trebuie.\nana și cățelul ei, azor, se plimbă în parcul din craiova.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Scrie corect toate cele trei litere mari: „Ana și cățelul ei, Azor, se plimbă în parcul din Craiova.” (numele fetiței, la începutul propoziției; numele cățelului; numele orașului)." },
+        { "puncte": 1, "descriere": "Scrie corect două dintre cele trei litere mari." },
+        { "puncte": 0, "descriere": "Cel mult o literă mare pusă corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "punctuatie",
+      "competente": ["4.2", "3.1"],
+      "lectii": ["2-romana-doua-puncte", "2-romana-semnul-exclamarii", "2-romana-citim-cu-intonatie"],
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "În textul „Vizită la fermă” lipsesc semnele de punctuație din spațiile libere. Completează fiecare spațiu cu semnul potrivit: punctul, două puncte, linia de dialog, semnul întrebării sau semnul exclamării.",
+      "spatiu": 1,
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Toate cele șapte semne sunt corecte, în ordine: punct după „unchiului său”; punct după „un cal alb”; două puncte după „l-a întrebat”; linie de dialog și semnul întrebării la „Vrei să hrănești mieii?”; linie de dialog înainte de „Da” și semnul exclamării după „vreau” (se acceptă și virgula: „Da, vreau, a răspuns Vlad”)." },
+        { "puncte": 2, "descriere": "Cinci sau șase semne corecte." },
+        { "puncte": 1, "descriere": "Trei sau patru semne corecte." },
+        { "puncte": 0, "descriere": "Cel mult două semne corecte sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "punctuatie",
+      "competente": ["4.2"],
+      "lectii": ["2-romana-virgula"],
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Scrie o propoziție în care să enumeri trei animale pe care le-a văzut Vlad la fermă. Pune virgula acolo unde trebuie.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Propoziție corectă, cu trei animale din text despărțite corect prin virgulă și fără virgulă înainte de „și”, cu literă mare și punct (de exemplu: „Vlad a văzut vaci, oi și capre.”)." },
+        { "puncte": 1, "descriere": "Enumeră trei animale, dar virgula lipsește ori este pusă greșit, sau lipsește litera mare ori punctul." },
+        { "puncte": 0, "descriere": "Nu enumeră animalele din text sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "propozitie",
+      "competente": ["1.3"],
+      "lectii": ["2-romana-propozitia-creste"],
+      "tip": "raspuns-scurt",
+      "cerinta": "Propoziția crește cu fiecare rând. Continuă și scrie încă două rânduri, adăugând de fiecare dată câte un cuvânt sau două.\nMieii zburdă.\nMieii albi zburdă.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Două propoziții care cresc corect: păstrează cuvintele de dinainte și adaugă cuvinte potrivite, cu literă mare și punct (de exemplu: „Mieii albi zburdă pe pajiște.” / „Mieii albi zburdă veseli pe pajiște.”)." },
+        { "puncte": 1, "descriere": "O singură propoziție crește corect sau ambele cresc, dar au greșeli de scriere ori lipsește punctul." },
+        { "puncte": 0, "descriere": "Nicio propoziție potrivită sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "propozitie",
+      "competente": ["1.3"],
+      "lectii": ["2-romana-propozitia-creste"],
+      "tip": "alegere",
+      "cerinta": "Care șir de cuvinte formează o propoziție corectă?",
+      "variante": ["Oile iarbă pasc deal pe.", "Pe oile deal pasc iarbă.", "Oile pasc iarbă pe deal.", "Iarbă deal pe pasc oile."],
+      "corect": 2,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „Oile pasc iarbă pe deal.”" },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "propozitie",
+      "competente": ["1.3", "4.1"],
+      "lectii": ["2-romana-despartirea-capat-de-rand"],
+      "tip": "completare",
+      "cerinta": "Desparte în silabe cuvintele, punând o liniuță între silabe, așa cum ai face la capăt de rând.\niepuraș: ____________\nveveriță: ____________\noaie: ____________",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Toate trei corecte: ie-pu-raș, ve-ve-ri-ță, oa-ie." },
+        { "puncte": 1, "descriere": "Două cuvinte despărțite corect." },
+        { "puncte": 0, "descriere": "Cel mult un cuvânt despărțit corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "vocabular",
+      "competente": ["1.3"],
+      "lectii": ["2-romana-aceeasi-forma"],
+      "tip": "alegere",
+      "cerinta": "În care propoziție cuvântul „broasca” nu denumește un animal, ci o încuietoare?",
+      "variante": ["Broasca sare în iaz.", "Broasca orăcăie seara, lângă lac.", "Tata a schimbat broasca ușii.", "Broasca verde stă pe o frunză."],
+      "corect": 2,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „Tata a schimbat broasca ușii.”" },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 11,
+      "arie": "vocabular",
+      "competente": ["1.3"],
+      "lectii": ["2-romana-sens-asemanator"],
+      "tip": "raspuns-scurt",
+      "cerinta": "Scrie câte un cuvânt cu sens asemănător pentru fiecare cuvânt: vesel, a alerga, mic.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Toate trei potrivite: vesel – bucuros (sau voios); a alerga – a fugi; mic – micuț (sau mititel, mărunt)." },
+        { "puncte": 1, "descriere": "Două cuvinte potrivite." },
+        { "puncte": 0, "descriere": "Cel mult un cuvânt potrivit sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 12,
+      "arie": "redactare",
+      "competente": ["4.2", "4.3"],
+      "lectii": ["2-romana-biletul", "2-romana-afisul"],
+      "tip": "redactare",
+      "cerinta": "Clasa ta organizează „Ziua prietenilor necuvântători”, o expoziție cu desene și povești despre animalele de companie ale elevilor. Expoziția are loc vineri, 5 iunie, la ora 12, în sala de festivități a școlii.\nScrie o invitație pentru părinți. Invitația trebuie să spună cine invită, la ce eveniment, unde și când are loc. Nu uita formula de adresare, o formulă de încheiere și semnătura.",
+      "spatiu": 8,
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "Respectă cerința: are toate informațiile (cine invită, ce eveniment, locul, ziua și ora), formula de adresare, formula de încheiere și semnătura, așezate corect în pagină; propoziții corecte; nicio greșeală de scriere sau de punctuație." },
+        { "puncte": 4, "descriere": "Are toate informațiile și toate părțile, dar are 1–2 greșeli de scriere sau de punctuație." },
+        { "puncte": 3, "descriere": "Lipsește o informație (de exemplu locul sau ora) ori o parte a invitației; sau are 3–4 greșeli de scriere sau de punctuație." },
+        { "puncte": 2, "descriere": "Lipsesc două informații sau două părți ale invitației, ori are 5 sau mai multe greșeli, dar mesajul se înțelege." },
+        { "puncte": 1, "descriere": "Scrie câteva rânduri despre expoziție, dar nu alcătuiește o invitație." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau fără legătură cu cerința." }
+      ]
+    }
+  ]
+}

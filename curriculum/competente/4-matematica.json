@@ -1,0 +1,33 @@
+{
+  "clasa": 4,
+  "materie": "matematica",
+  "disciplina": "Matematică",
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "MATEMATICA III IV 2014.pdf",
+    "url": "https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf"
+  },
+  "generale": {
+    "1": "Identificarea unor relații / regularități din mediul apropiat",
+    "2": "Utilizarea numerelor în calcule",
+    "3": "Explorarea caracteristicilor geometrice ale unor obiecte localizate în mediul apropiat",
+    "4": "Utilizarea unor etaloane convenționale pentru măsurări și estimări",
+    "5": "Rezolvarea de probleme în situații familiare"
+  },
+  "specifice": {
+    "1.1": "Explicarea unor modele / regularități, pentru crearea de raționamente proprii",
+    "1.2": "Generarea unor modele repetitive / regularități",
+    "2.1": "Recunoașterea numerelor naturale în concentrul 0- 1 000 000 și a fracțiilor cu numitori mai mici sau egali cu 10, respectiv egali cu 100",
+    "2.2": "Compararea numerelor naturale în concentrul 0 – 1000 000, respectiv a fracțiilor care au același numărător sau același numitor, mai mic sau egal cu 10 sau numitor egal cu 100",
+    "2.3": "Ordonarea numerelor naturale în concentrul 0 – 1 000 000 și respectiv a fracțiilor care au același numărător sau același numitor, mai mic sau egal cu 10 sau numitor egal cu 100",
+    "2.4": "Efectuarea de adunări și scăderi de numere naturale în concentrul 0 - 1 000 000 sau cu numere fracționare",
+    "2.5": "Efectuarea de înmulțiri de numere în concentrul 0 - 1 000 000 când factorii au cel mult trei cifre și de împărțiri la numere de o cifră sau două cifre",
+    "3.1": "Localizarea unor obiecte în spațiu și a unor simboluri în diverse reprezentări",
+    "3.2": "Explorarea caracteristicilor, relațiilor și a proprietăților figurilor și corpurilor geometrice identificate în diferite contexte",
+    "4.1": "Utilizarea unor instrumente și unități de măsură standardizate, în situații concrete, inclusiv pentru validarea unor transformări",
+    "4.2": "Operarea cu unități de măsură standardizate, folosind transformări",
+    "5.1": "Utilizarea terminologiei specifice și a unor simboluri matematice în rezolvarea și/sau compunerea de probleme cu raționamente diverse",
+    "5.2": "Organizarea datelor în tabele și reprezentarea lor grafică",
+    "5.3": "Rezolvarea de probleme cu operațiile aritmetice studiate, în concentrul 0 - 1 000 000"
+  }
+}

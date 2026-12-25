@@ -1,0 +1,255 @@
+{
+  "id": "en2-citit-4",
+  "clasa": 2,
+  "proba": "citit",
+  "nr": 4,
+  "titlu": "Concursul de zmeie",
+  "durata": 45,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Zmeul cu coadă de curcubeu",
+      "tip": "literar",
+      "paragrafe": [
+        "Pe afișul de la intrarea în școală scria cu litere mari: „Concursul de zmeie, sâmbătă, pe dealul de lângă oraș”. Andrei l-a citit de trei ori, apoi a fugit acasă.",
+        "– Tată, facem și noi un zmeu? a întrebat el, cu ochii strălucind.",
+        "Toată săptămâna, după teme, au lucrat împreună. Tata a legat două bețișoare în formă de cruce, iar Andrei a lipit pe ele hârtia albastră. La coadă au prins fâșii colorate: roșii, galbene, verzi și mov. Maria, sora lui mai mică, l-a numit „zmeul cu coadă de curcubeu”.",
+        "Sâmbătă, pe deal erau peste treizeci de copii. Când a sunat fluierul, zeci de zmeie s-au ridicat spre cer. Zmeul lui Andrei a urcat puțin, apoi a căzut în iarbă. A doua oară s-a întâmplat la fel. Andrei s-a întristat.",
+        "Atunci s-a apropiat de el Sofia, o fată din clasa a III-a.",
+        "– Coada e prea grea, i-a spus ea. Scoate două fâșii și mai încearcă o dată.",
+        "Andrei a ascultat-o. De data aceasta, zmeul a urcat sus, tot mai sus, până a ajuns un punct albastru deasupra copacilor.",
+        "– Zboară! a strigat Maria, bătând din palme.",
+        "La sfârșit, juriul i-a dat lui Andrei premiul pentru cel mai frumos zmeu. Băiatul a primit o diplomă și o cutie cu creioane colorate. Seara, acasă, a scris pe diplomă, sub numele lui, încă un nume: Sofia."
+      ]
+    },
+    {
+      "id": "t2",
+      "titlu": "Regulamentul concursului de zmeie",
+      "tip": "functional",
+      "paragrafe": [
+        "REGULAMENTUL CONCURSULUI DE ZMEIE",
+        "1. Pot participa elevii de la clasa pregătitoare până la clasa a IV-a, însoțiți de un adult din familie.",
+        "2. Fiecare copil vine cu un zmeu făcut acasă. Zmeiele cumpărate nu intră în concurs.",
+        "3. Înscrierile se fac la secretariatul școlii, până joi, la ora 14.",
+        "4. Concursul începe sâmbătă, la ora 10, la semnalul fluierului.",
+        "5. Fiecare copil are dreptul la trei încercări.",
+        "Premiile concursului:"
+      ],
+      "tabel": {
+        "cap": ["Premiul", "Pentru cine este"],
+        "randuri": [
+          ["Premiul I", "zmeul care zboară cel mai sus"],
+          ["Premiul pentru cel mai frumos zmeu", "zmeul cu cele mai frumoase culori"],
+          ["Premiul pentru prietenie", "copilul care îi ajută cel mai mult pe ceilalți"]
+        ]
+      }
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "informatii",
+      "competente": ["3.2"],
+      "lectii": ["2-romana-textul-narativ-povestirea"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "Unde a avut loc concursul de zmeie?",
+      "variante": ["în curtea școlii", "pe dealul de lângă oraș", "în parcul din centrul orașului", "pe malul unui lac"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „pe dealul de lângă oraș”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "informatii",
+      "competente": ["3.1", "3.2"],
+      "lectii": ["2-romana-textul-narativ-povestirea", "2-romana-textul-titlu-autor-alineate"],
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Ce culori aveau fâșiile de la coada zmeului? Scrie cel puțin trei culori.",
+      "spatiu": 1,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Trei sau patru culori corecte dintre: roșu, galben, verde, mov (fără culori greșite)." },
+        { "puncte": 1, "descriere": "Una sau două culori corecte, sau trei corecte împreună cu una greșită (de exemplu: albastru)." },
+        { "puncte": 0, "descriere": "Nicio culoare corectă sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "informatii",
+      "competente": ["3.2"],
+      "lectii": ["2-romana-textul-narativ-povestirea"],
+      "tip": "adevarat-fals",
+      "text": "t1",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        { "text": "Tata a lipit hârtia albastră pe bețișoare.", "corect": false },
+        { "text": "Pe deal erau peste treizeci de copii.", "corect": true },
+        { "text": "Andrei a primit o diplomă și o cutie cu creioane colorate.", "corect": true }
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "F, A, A: toate trei corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect." }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "intelegere",
+      "competente": ["3.2"],
+      "lectii": ["2-romana-textul-narativ-personaje"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "De ce cădea zmeul lui Andrei la primele încercări?",
+      "variante": ["pentru că nu bătea deloc vântul", "pentru că avea coada prea grea", "pentru că se rupsese sfoara", "pentru că hârtia era udă"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „pentru că avea coada prea grea”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "intelegere",
+      "competente": ["3.2", "1.2"],
+      "lectii": ["2-romana-textul-narativ-personaje"],
+      "tip": "potrivire",
+      "text": "t1",
+      "cerinta": "Unește fiecare personaj cu ce a făcut în text.",
+      "perechi": [
+        ["Tata", "a legat bețișoarele în formă de cruce"],
+        ["Maria", "a dat un nume zmeului"],
+        ["Sofia", "i-a dat un sfat lui Andrei"]
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Toate trei perechile corecte: Tata – a legat bețișoarele, Maria – a dat un nume zmeului, Sofia – i-a dat un sfat lui Andrei." },
+        { "puncte": 2, "descriere": "Două perechi corecte." },
+        { "puncte": 1, "descriere": "O pereche corectă." },
+        { "puncte": 0, "descriere": "Nicio pereche corectă." }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "vocabular",
+      "competente": ["1.3"],
+      "lectii": ["2-romana-sens-asemanator"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "În text, „juriul i-a dat lui Andrei premiul”. Cuvântul „juriul” înseamnă:",
+      "variante": ["copiii care participă la concurs", "oamenii care aleg câștigătorii unui concurs", "locul unde se ține concursul", "diploma primită la concurs"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „oamenii care aleg câștigătorii unui concurs”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "vocabular",
+      "competente": ["1.3", "2.1"],
+      "lectii": ["2-romana-sens-asemanator"],
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Scrie câte un cuvânt cu sens asemănător pentru fiecare cuvânt din text: a fugit, sfârșit.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Două cuvinte potrivite (de exemplu: a alergat / a dat fuga; final / încheiere)." },
+        { "puncte": 1, "descriere": "Un cuvânt potrivit." },
+        { "puncte": 0, "descriere": "Niciun cuvânt potrivit sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "interpretare",
+      "competente": ["2.4", "3.2"],
+      "lectii": ["2-romana-parerea-mea", "2-romana-textul-narativ-personaje"],
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "De ce crezi că Andrei a scris pe diplomă și numele Sofiei? Scrie o propoziție.",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Idee potrivită cu textul (de exemplu: fără sfatul Sofiei zmeul nu ar fi zburat / Andrei îi este recunoscător / premiul este și al ei), într-o propoziție cu literă mare și punct." },
+        { "puncte": 1, "descriere": "Ideea e potrivită, dar propoziția are greșeli de scriere sau nu e încheiată." },
+        { "puncte": 0, "descriere": "Răspuns nepotrivit cu textul sau lipsă." }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "interpretare",
+      "competente": ["2.4"],
+      "lectii": ["2-romana-parerea-mea"],
+      "tip": "raspuns-deschis",
+      "text": "t2",
+      "cerinta": "Citește tabelul cu premiile. Ce premiu crezi că ar fi meritat Sofia? Scrie o propoziție în care să spui și de ce.",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Alege „premiul pentru prietenie” și dă un motiv din text (l-a ajutat pe Andrei, i-a dat un sfat bun), într-o propoziție cu literă mare și punct." },
+        { "puncte": 1, "descriere": "Alege premiul potrivit fără motiv, sau dă motivul potrivit cu greșeli de scriere ori fără să numească premiul." },
+        { "puncte": 0, "descriere": "Răspuns fără legătură cu textul sau lipsă." }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "functional",
+      "competente": ["3.1"],
+      "lectii": ["2-romana-textul-informativ"],
+      "tip": "alegere",
+      "text": "t2",
+      "cerinta": "Citește regulamentul. Până când se fac înscrierile la concurs?",
+      "variante": ["până sâmbătă, la ora 10", "până joi, la ora 14", "până vineri, la ora 14"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „până joi, la ora 14”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 11,
+      "arie": "functional",
+      "competente": ["3.1", "3.2"],
+      "lectii": ["2-romana-textul-informativ"],
+      "tip": "adevarat-fals",
+      "text": "t2",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă, după ce scrie în regulament.",
+      "afirmatii": [
+        { "text": "Un copil poate intra în concurs cu un zmeu cumpărat din magazin.", "corect": false },
+        { "text": "Fiecare copil are dreptul la trei încercări.", "corect": true }
+      ],
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "F, A: ambele corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect." }
+      ]
+    },
+    {
+      "nr": 12,
+      "arie": "functional",
+      "competente": ["3.1", "3.2"],
+      "lectii": ["2-romana-textul-informativ"],
+      "tip": "raspuns-scurt",
+      "text": "t2",
+      "cerinta": "Citește tabelul cu premiile și scrie:\na) ce premiu primește zmeul care zboară cel mai sus;\nb) pentru ce se dă premiul primit de Andrei.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "a) Premiul I; b) pentru zmeul cu cele mai frumoase culori." },
+        { "puncte": 1, "descriere": "Doar unul dintre cele două răspunsuri este corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ]
+    }
+  ]
+}

@@ -10,6 +10,7 @@ import { tastaturaNumere, raspunsNumeric } from './tastatura-numere.js';
 import { cardStiaiAzi, fapteLectie } from './stiai-familie.js';
 import * as TimpOffline from './timp-offline.mjs';
 import { imgMascota, srcMascota } from './mascote.js';
+import { documentRaport } from './raport-anual-tipar.js';
 /** Kooli mic, în locul unui emoji (în titluri, mesaje și pe roata jocurilor). */
 const kooliMic = (px = 28) => imgMascota(Kooli.personajKooli(), px, 'f-kooli-mic');
 const cuKooli = (text) => h('span', { class: 'f-cu-kooli' }, kooliMic(24), text);
@@ -19,7 +20,7 @@ import { imgEmotie, arataEmotie } from './emotii.js';
 // Modulele mari, deschise rar (poveștile, muzeul, atelierul de pictură), nu se descarcă la pornire, ca drumul copilului
 // să apară mai repede pe internet lent. Se încarcă la prima deschidere sau, în liniște, după ce s-a arătat drumul
 // (ca să meargă apoi și fără internet).
-const MODULE_TARZII = { povesti: () => import('./povesti-familie.js'), muzeu: () => import('./muzeu.js'), atelier: () => import('./atelier-familie.js') };
+const MODULE_TARZII = { povesti: () => import('./povesti-familie.js'), muzeu: () => import('./muzeu.js'), atelier: () => import('./atelier-familie.js'), en: () => import('./en-acasa.js') };
 const modul = (nume) =>
   MODULE_TARZII[nume]().catch((e) => {
     alert('Nu am putut deschide. Verifică internetul și încearcă din nou.');
@@ -625,6 +626,8 @@ async function zonaParinte(mesajSus) {
         h('div', { class: 'act' },
           h('button', { class: 'btn-mic', onclick: () => promisiuneParinte(c) }, c.promisiune ? `${c.promisiune.emoji} ${c.promisiune.adunate}/${c.promisiune.tinta} ⭐` : '🎁 Promisiunea'),
           h('button', { class: 'btn-mic', onclick: () => raportParinte(c) }, '📊 Săptămâna'),
+          c.rapoarte_anuale ? h('button', { class: 'btn-mic', title: 'Raportul anual de evaluare, trimis de învățător', onclick: () => raportAnualParinte(c) }, '📋 Raportul anual') : null,
+          c.en_de_corectat != null ? h('button', { class: 'btn-mic', title: 'Testele de antrenament pentru Evaluarea Națională: rezultatele și corectarea cu baremul', onclick: () => modul('en').then((M) => M.enParinte(c, ctxEn(c))) }, '📝 Evaluarea Națională', c.en_de_corectat ? h('b', { class: 'f-nr' }, c.en_de_corectat) : null) : null,
           h('button', { class: 'btn-mic', onclick: () => modul('povesti').then((P) => P.noapteBunaParinte(ctxNoapte(), { copilId: c.id })) }, '🌙 Noapte bună'),
           h('button', { class: 'btn-mic', onclick: () => hartaMeaParinte(c) }, '🧭 Harta mea'),
           h('button', { class: 'btn-mic', onclick: () => drumParinte(c) }, '🗺️ Drumul'),
@@ -1910,6 +1913,7 @@ const comparatiePlanuri = () => [
   ['⏱️ Timp pe zi', `${min(EU.limita)} minute de copil`, 'Fără limită, sau cât alegeți voi'],
   ['🗺️ Lecțiile', 'Pe rând, în ordinea programei', 'Și în ce ordine vreți voi'],
   ['📝 Fișe de lucru', 'Una pe săptămână', 'Toate, pe tabletă sau tipărite'],
+  ['📝 Antrenament pentru Evaluarea Națională (a II-a, a IV-a)', 'Primul test din fiecare probă', 'Toate testele (4 pe probă)'],
   ['💬 Chat cu prietenii aprobați', '—', 'Între 8:00 și 20:00, cu filtru'],
   ['⚔️ Provocarea săptămânii cu prietenii', '—', '✓'],
   ['🏆 Concursul', 'O încercare pe zi', 'Două pe zi și seturi de antrenament'],
@@ -2284,6 +2288,32 @@ async function promisiuneParinte(c) {
 }
 
 /** Zona părintelui: raportul săptămânii (zilele, steluțele, lecțiile, ce a fost greu, ce s-a făcut la școală). */
+/** 📋 Raportul anual de evaluare (CP, clasa I), trimis de învățător: de citit și de tipărit. */
+async function raportAnualParinte(c) {
+  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă raportul…')));
+  let r;
+  try {
+    r = await api(`/copii/${c.id}/raport-anual`);
+  } catch (e) {
+    if (e.status === 403) return cerePin(() => raportAnualParinte(c));
+    return pagina(card(eroare(e.message)));
+  }
+  const inapoi = h('button', { class: 'f-btn alb', onclick: () => zonaParinte() }, '← Înapoi');
+  if (!r.rapoarte.length) return pagina(card(h('h2', {}, '📋 Raportul anual'), h('p', {}, 'Învățătorul nu a trimis încă raportul.'), inapoi));
+  pagina(
+    card(h('h2', {}, `📋 Raportul anual de evaluare · ${c.first_name}`),
+      h('p', { class: 'f-mic' }, 'Pe cele patru domenii de dezvoltare: ce competențe a atins copilul singur, cu sprijin sau încă nu, plus punctele tari și ce e de lucrat. Raportul e confidențial: îl vedeți doar dumneavoastră și școala.'),
+      inapoi),
+    ...r.rapoarte.map((t) => {
+      const titlu = `Raport de evaluare · ${t.raport.nume} · ${t.an}`;
+      const frame = h('iframe', { title: titlu, style: { width: '100%', height: '70vh', border: '1px solid #e5e7eb', borderRadius: '10px', background: '#fff' } });
+      frame.srcdoc = documentRaport(titlu, { ...t, niveluri: t.niveluri_nume }, [t.raport]);
+      return card(h('h2', {}, `Finalul ${t.nume_clasa} · ${t.an}`), h('p', { class: 'f-mic' }, `${t.clasa} · ${t.scoala}`), frame,
+        h('button', { class: 'f-btn', onclick: () => frame.contentWindow?.print() }, '🖨️ Tipărește / PDF'));
+    }),
+  );
+}
+
 async function raportParinte(c, de = '') {
   pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă raportul…')));
   let r;
@@ -6667,6 +6697,7 @@ async function acasa(c, mesaj, deschideLectia = null, nivel = null) {
     bannerConcurs(c),
     jocuriCard(c),
     cardRecapitulare(c, d),
+    cardEn(c, d),
     cardProvocare(c, d),
     d.ramas === 0 ? gataPeAzi(c, true) : null,
     card(hartaEl(h, d, {
@@ -7555,6 +7586,19 @@ async function vitrinaTrofee(c) {
 // =================================================================== recapitularea (C2)
 // Pe ecranul de acasă (clasele I–IV): când are lecții parcurse acum o zi, o săptămână sau o lună, un card
 // „🔁 Recapitularea”: 6 întrebări amestecate din lecțiile scadente (+ cel mult 2 greșite recent). O dată pe zi.
+/** 📝 Antrenament pentru Evaluarea Națională (clasele a II-a și a IV-a). */
+const ctxEn = (c) => ({
+  pagina, card, api, acasa, confetti: confettiSimplu, cerePin, inapoi: () => zonaParinte(),
+  // lecțiile de reluat: se deschid din drumul copilului, dacă sunt acolo
+  deschideLectia: (id) => acasa(c, null, id),
+});
+function cardEn(c, d) {
+  if (d.offline || ![2, 4].includes(c.grade)) return null;
+  return card(h('div', { class: 'f-recap' },
+    h('div', { class: 'ic' }, '📝'),
+    h('div', { class: 'txt' }, h('b', {}, 'Evaluarea Națională'), h('div', {}, `Antrenament pentru clasa a ${c.grade === 2 ? 'II' : 'IV'}-a: citit, scris, matematică.`), h('small', {}, 'Ca la test: citești, rezolvi, predai')),
+    h('button', { class: 'btn-mare', onclick: () => modul('en').then((M) => M.enEcran(c, ctxEn(c))) }, '▶ Intră')));
+}
 function cardRecapitulare(c, d) {
   const loc = h('div', { class: 'f-recap-loc' });
   if (d.offline || !(c.grade >= 1) || d.ramas === 0) return loc;

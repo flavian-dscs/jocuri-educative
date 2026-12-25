@@ -24,6 +24,9 @@ import { evaluarePagina } from './views/evaluare.js';
 import { greseliPagina } from './views/greseli.js';
 import { remedierePagina } from './views/remediere.js';
 import { literatiePagina } from './views/literatie.js';
+import { evaluareNationalaPagina } from './views/evaluare-nationala.js';
+import { raportCpPagina } from './views/raport-cp.js';
+import { evaluareFinalaPagina } from './views/evaluare-finala.js';
 import { primiiPagina, documentePagina } from './views/primii.js';
 import { birouPagina, pontajPagina, documenteBirouPagina } from './views/birou.js';
 import { pcoPagina } from './views/pco.js';
@@ -34,6 +37,7 @@ import { forexebugPagina } from './views/forexebug.js';
 import { edusalPagina } from './views/edusal.js';
 import { rapoartePagina } from './views/rapoarte.js';
 import { raportIrPagina } from './views/raport-ir.js';
+import { raportEnPagina } from './views/raport-en.js';
 import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { inscrierePagina, alaturaPagina, confirmaPagina, configScoli } from './views/inscriere-scoala.js';
 import { scoliGratuitePagina } from './views/scoli-gratuite.js';
@@ -95,6 +99,7 @@ const routes = [
   ['/scoala/:orgId/documente', documentePagina],
   ['/scoala/:orgId/documente-birou', documenteBirouPagina],
   ['/scoala/:orgId/raport-ir', raportIrPagina],
+  ['/scoala/:orgId/raport-en', raportEnPagina],
   ['/clasa/:id', classroom.classPage],
   ['/clasa/:id/joaca/:gameId', classroom.playPage],
   ['/clasa/:id/raport', raport.raportPage],
@@ -112,6 +117,9 @@ const routes = [
   ['/clasa/:id/greseli', greseliPagina],
   ['/clasa/:id/remediere', remedierePagina],
   ['/clasa/:id/literatie', literatiePagina],
+  ['/clasa/:id/evaluare-nationala', evaluareNationalaPagina],
+  ['/clasa/:id/evaluare-finala', evaluareFinalaPagina],
+  ['/clasa/:id/raport-anual', raportCpPagina],
   ['/clasa/:id/sedinta', sedintaClasa],
   ['/elev/:id/sedinta', sedintaElev],
   ['/elev/:id', classroom.studentPage],
@@ -482,6 +490,7 @@ function layout(main, path, routeOrgId) {
               navLink(`${base}/intrebari`, '❓', 'Întrebări'),
               navLink(`${base}/primii`, '🎯', 'PRIMII'),
               isAdmin ? navLink(`${base}/raport-ir`, '📈', 'Raportul ÎR') : null,
+              isAdmin ? navLink(`${base}/raport-en`, '🏁', 'Raportul EN') : null,
               isAdmin ? navLink(`${base}/jurnal`, '📜', 'Jurnal') : null,
               // profesorii: doar pontajul și plata cu ora (un singur link în grup = linkul simplu, fără titlu)
               grup('birou', '🗂️', 'Biroul școlii', [
@@ -613,6 +622,8 @@ function meniuClasa(orgId, path, navLink) {
       navLink(`${b}/fise`, '📄', 'Fișe de lucru'),
       navLink(`${b}/bilet`, '🎟️', 'Bilet de ieșire'),
       navLink(`${b}/teste`, '📋', 'Teste de unitate'),
+      c && [2, 4].includes(c.grade) ? navLink(`${b}/evaluare-nationala`, '🎯', 'Evaluarea Națională') : null,
+      c && c.grade >= 1 && c.grade <= 4 ? navLink(`${b}/evaluare-finala`, '📝', 'Evaluarea finală') : null,
       navLink(`${b}/provocarea-zilei`, '🔥', 'Provocarea zilei'),
       navLink(`${b}/harta`, '🗺️', 'Harta clasei'),
       navLink(`${b}/diplome`, '🏆', 'Diplome'),
@@ -622,6 +633,7 @@ function meniuClasa(orgId, path, navLink) {
       titlu('Rapoarte și părinți'),
       navLink(`${b}/raport`, '📊', 'Ce le e greu'),
       navLink(`${b}/greseli`, '🧭', 'Harta greșelilor'),
+      c && (c.grade === 0 || c.grade === 1) ? navLink(`${b}/raport-anual`, '📋', c.grade === 1 ? 'Raportul anual (clasa I)' : 'Raportul anual (CP)') : null,
       navLink(`${b}/calificative`, '🏅', 'Calificative'),
       navLink(`${b}/parinti`, '📬', 'Raport pentru părinți'),
       navLink(`${b}/sedinta`, '🗂️', 'Fișe pentru ședință'),

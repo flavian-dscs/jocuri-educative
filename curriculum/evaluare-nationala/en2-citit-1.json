@@ -1,0 +1,221 @@
+{
+  "id": "en2-citit-1",
+  "clasa": 2,
+  "proba": "citit",
+  "nr": 1,
+  "titlu": "Grădina de pe bloc",
+  "durata": 45,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Grădina de pe bloc",
+      "tip": "literar",
+      "paragrafe": [
+        "Ana locuia la etajul patru al unui bloc înalt. Din fereastra ei se vedeau doar acoperișuri cenușii și antene. Într-o dimineață de aprilie, bunicul a urcat la ea cu o cutie mare de carton.",
+        "– Ce ai adus, bunicule? a întrebat Ana, curioasă.",
+        "– Semințe, pământ și trei ghivece. Vom face o grădină pe balcon!",
+        "Ana a râs. Cum să crească o grădină atât de sus? Totuși, l-a ajutat pe bunic să umple ghivecele cu pământ. Au pus semințe de roșii, de busuioc și de gălbenele. Bunicul i-a arătat cum să le ude în fiecare seară, puțin câte puțin.",
+        "Au trecut două săptămâni. Ana se uita în fiecare zi la ghivece, dar nu vedea nimic. Era gata să renunțe. Într-o sâmbătă însă, a observat niște fire verzi, subțiri ca acele.",
+        "– Bunicule, au răsărit! a strigat ea.",
+        "În iunie, balconul era plin de culoare. Florile portocalii de gălbenele atrăgeau albine, iar busuiocul mirosea a vară. Vecina de la etajul cinci a întrebat-o pe Ana cum a reușit.",
+        "– Cu răbdare, a răspuns fetița, zâmbind spre bunic."
+      ]
+    },
+    {
+      "id": "t2",
+      "titlu": "Afiș: Târgul de răsaduri",
+      "tip": "functional",
+      "paragrafe": [
+        "TÂRGUL DE RĂSADURI AL ȘCOLII",
+        "Când: sâmbătă, 15 mai, între orele 9 și 13",
+        "Unde: în curtea Școlii Gimnaziale nr. 3",
+        "Ce găsiți: răsaduri de roșii, ardei și flori, crescute de elevii clasei a II-a",
+        "Banii strânși vor fi folosiți pentru o bancă nouă în curtea școlii.",
+        "Vă așteptăm cu drag!"
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "informatii",
+      "competente": ["3.1"],
+      "lectii": ["2-romana-textul-narativ-personaje"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "La ce etaj locuia Ana?",
+      "variante": ["la etajul doi", "la etajul patru", "la etajul cinci", "la parter"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „la etajul patru”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "informatii",
+      "competente": ["3.1"],
+      "lectii": ["2-romana-textul-narativ-personaje"],
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Scrie ce a adus bunicul în cutia de carton.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Numește toate trei: semințe, pământ și ghivece." },
+        { "puncte": 1, "descriere": "Numește corect unul sau două dintre ele." },
+        { "puncte": 0, "descriere": "Răspuns greșit sau lipsă." }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "informatii",
+      "competente": ["3.1"],
+      "lectii": ["2-romana-textul-narativ-povestirea"],
+      "tip": "adevarat-fals",
+      "text": "t1",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        { "text": "Ana și bunicul au pus semințe de roșii, de busuioc și de gălbenele.", "corect": true },
+        { "text": "Bunicul i-a spus Anei să ude plantele o dată pe săptămână.", "corect": false },
+        { "text": "Plantele au răsărit după două săptămâni.", "corect": true }
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "A, F, A: toate trei corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect." }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "intelegere",
+      "competente": ["3.2"],
+      "lectii": ["2-romana-textul-narativ-povestirea"],
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "Numerotează întâmplările de la 1 la 3, în ordinea în care s-au petrecut.\n___ Ana a văzut fire verzi în ghivece.\n___ Bunicul a venit cu o cutie de carton.\n___ Vecina a întrebat-o pe Ana cum a reușit.",
+      "spatiu": 1,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ordinea corectă: 2, 1, 3." },
+        { "puncte": 1, "descriere": "O singură întâmplare este așezată corect." },
+        { "puncte": 0, "descriere": "Nicio întâmplare la locul ei sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "intelegere",
+      "competente": ["3.2"],
+      "lectii": ["2-romana-textul-narativ-personaje"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "De ce era Ana gata să renunțe?",
+      "variante": ["pentru că ploua prea mult", "pentru că nu vedea nicio plantă răsărită", "pentru că bunicul plecase", "pentru că ghivecele s-au spart"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „pentru că nu vedea nicio plantă răsărită”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "vocabular",
+      "competente": ["3.2", "1.3"],
+      "lectii": ["2-romana-sens-asemanator"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "În text, cuvântul „curioasă” înseamnă:",
+      "variante": ["supărată", "care vrea să afle", "obosită", "speriată"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „care vrea să afle”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "vocabular",
+      "competente": ["1.3"],
+      "lectii": ["2-romana-sens-opus"],
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Scrie un cuvânt cu sens opus pentru fiecare cuvânt: înalt, subțiri.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Două cuvinte potrivite (de exemplu: scund / jos; groși)." },
+        { "puncte": 1, "descriere": "Un cuvânt potrivit." },
+        { "puncte": 0, "descriere": "Niciun cuvânt potrivit sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "interpretare",
+      "competente": ["3.2", "2.4"],
+      "lectii": ["2-romana-parerea-mea"],
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "Ana a spus că a reușit „cu răbdare”. Scrie, într-o propoziție, ce a făcut Ana cu răbdare.",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Propoziție potrivită cu textul (a udat plantele în fiecare seară / a așteptat să răsară), scrisă cu literă mare și punct." },
+        { "puncte": 1, "descriere": "Ideea e potrivită, dar propoziția are greșeli de scriere sau nu e încheiată." },
+        { "puncte": 0, "descriere": "Răspuns nepotrivit cu textul sau lipsă." }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "interpretare",
+      "competente": ["2.4"],
+      "lectii": ["2-romana-parerea-mea"],
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "Ți-ar plăcea să ai o grădină ca a Anei? Scrie o propoziție în care să spui de ce.",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Își spune părerea și dă un motiv, într-o propoziție corectă." },
+        { "puncte": 1, "descriere": "Își spune părerea, fără motiv, sau propoziția are greșeli." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau fără legătură cu întrebarea." }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "functional",
+      "competente": ["3.1", "3.3"],
+      "lectii": ["2-romana-afisul"],
+      "tip": "raspuns-scurt",
+      "text": "t2",
+      "cerinta": "Citește afișul. În ce zi și la ce oră începe târgul?",
+      "spatiu": 1,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Sâmbătă, 15 mai, la ora 9." },
+        { "puncte": 1, "descriere": "Doar ziua sau doar ora este corectă." },
+        { "puncte": 0, "descriere": "Răspuns greșit sau lipsă." }
+      ]
+    },
+    {
+      "nr": 11,
+      "arie": "functional",
+      "competente": ["3.1"],
+      "lectii": ["2-romana-afisul", "2-romana-textul-informativ"],
+      "tip": "alegere",
+      "text": "t2",
+      "cerinta": "La ce vor fi folosiți banii strânși la târg?",
+      "variante": ["pentru o excursie", "pentru o bancă nouă în curtea școlii", "pentru cărți noi", "pentru alte semințe"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „pentru o bancă nouă în curtea școlii”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    }
+  ]
+}

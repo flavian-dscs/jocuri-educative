@@ -1,0 +1,38 @@
+{
+  "clasa": 1,
+  "materie": "matematica",
+  "disciplina": "Matematică și explorarea mediului",
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "25_Matematica_explorarea_mediului_CP_II_OMEN.pdf",
+    "url": "https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf"
+  },
+  "generale": {
+    "1": "Utilizarea numerelor în calcule elementare",
+    "2": "Evidențierea caracteristicilor geometrice ale unor obiecte localizate în spațiul înconjurător",
+    "3": "Identificarea unor fenomene/relații/ regularități/structuri din mediul apropiat",
+    "4": "Generarea unor explicații simple prin folosirea unor elemente de logică",
+    "5": "Rezolvarea de probleme pornind de la sortarea și reprezentarea unor date",
+    "6": "Utilizarea unor etaloane convenționale pentru măsurări și estimări"
+  },
+  "specifice": {
+    "1.1": "Scrierea, citirea și formarea numerelor până la 100",
+    "1.2": "Compararea numerelor în concentrul 0-100",
+    "1.3": "Ordonarea numerelor în concentrul 0 -100, folosind poziționarea pe axa numerelor, estimări, aproximări",
+    "1.4": "Efectuarea de adunări și scăderi, mental și în scris, în concentrul 0-100, recurgând frecvent la numărare",
+    "1.5": "Efectuarea de adunări repetate/ scăderi repetate prin numărare și reprezentări obiectuale în concentrul 0-100",
+    "1.6": "Utilizarea unor denumiri și simboluri matematice (termen, sumă, total, diferență, <, >, =, +. -) în rezolvarea și/sau compunerea de probleme",
+    "2.1": "Orientarea și mișcarea în spațiu în raport cu repere/direcții date folosind sintagme de tipul: în, pe, deasupra, dedesubt, lângă, în față, în spate, stânga, dreapta, orizontal, vertical, oblic , interior, exterior,",
+    "2.2": "Recunoașterea unor figuri și corpuri geometrice în mediul apropiat și în reprezentări plane accesibile (incluzând desene, reproduceri de artă, reprezentări schematice)",
+    "3.1": "Rezolvarea de probleme prin observarea unor regularități din mediul apropiat",
+    "3.2": "Manifestarea grijii pentru comportarea corectă în relație cu mediul natural",
+    "4.1": "Formularea rezultatelor unor observații, folosind câțiva termeni științifici, reprezentări prin desene și operatorii logici „și”, „sau”, „nu”",
+    "4.2": "Identificarea unor consecințe ale unor acțiuni, fenomene, procese simple",
+    "5.1": "Sortarea și clasificarea unor date din mediul apropiat pe baza a două criterii",
+    "5.2": "Rezolvarea de probleme simple în care intervin operații de adunare sau scădere în concentrul 0-100, cu sprijin în obiecte, imagini sau reprezentări schematice",
+    "6.1": "Utilizarea unor măsuri neconvenționale pentru determinarea și compararea capacităților și a lungimilor",
+    "6.2": "Utilizarea unor unități de măsură pentru determinarea și compararea duratelor unor activități cotidiene",
+    "6.3": "Realizarea unor schimburi echivalente valoric folosind reprezentări convenționale standard și nonstandard în probleme-joc simple de tip venituri-cheltuieli, cu numere din concentrul 0-100",
+    "6.4": "Identificarea unităților de măsură uzuale pentru lungime, capacitate (centimetrul, litrul) și a unor instrumente adecvate"
+  }
+}

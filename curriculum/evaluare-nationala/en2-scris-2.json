@@ -1,0 +1,185 @@
+{
+  "id": "en2-scris-2",
+  "clasa": 2,
+  "proba": "scris",
+  "nr": 2,
+  "titlu": "Toamna la bunici",
+  "durata": 45,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Compunerea lui Matei",
+      "tip": "literar",
+      "paragrafe": [
+        "Toamna a sosit și în satul bunicilor. Frunzele sau îngălbenit și cad încet pe iarbă.",
+        "Sâmbătă, bunicul și cu mine am cules înpreună mere și pere din livadă. Seara, bunica ana a făcut plăcintă cu mere.",
+        "Afară a început o ploae măruntă. Bunica ne-a cemat la masă, iar noi am alergat bucuroși în casă."
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "ortografie",
+      "competente": ["4.1"],
+      "lectii": ["2-romana-sa-s-a-sau-s-au", "2-romana-m-inainte-de-p-b", "2-romana-diftongi", "2-romana-grupurile-de-litere"],
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Citește textul „Compunerea lui Matei”. Matei a făcut cinci greșeli de scriere. Găsește cuvintele scrise greșit și scrie-le corect.",
+      "spatiu": 3,
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Corectează toate cele cinci greșeli: „sau” → „s-au” (s-au îngălbenit); „înpreună” → „împreună”; „ana” → „Ana”; „ploae” → „ploaie”; „cemat” → „chemat”." },
+        { "puncte": 2, "descriere": "Corectează trei sau patru dintre greșeli." },
+        { "puncte": 1, "descriere": "Corectează una sau două dintre greșeli." },
+        { "puncte": 0, "descriere": "Nicio greșeală corectată (sau doar cuvinte copiate la fel) ori răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "ortografie",
+      "competente": ["4.1"],
+      "lectii": ["2-romana-grupurile-de-litere"],
+      "tip": "alegere",
+      "cerinta": "În care rând toate cuvintele sunt scrise corect?",
+      "variante": ["gete, ceață, chiciură", "ghete, cheață, chiciură", "ghete, ceață, chiciură", "ghete, ceață, ciciură"],
+      "corect": 2,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „ghete, ceață, chiciură”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "ortografie",
+      "competente": ["4.1"],
+      "lectii": ["2-romana-intr-un-dintr-un"],
+      "tip": "completare",
+      "cerinta": "Completează spațiile libere cu „într-un”, „într-o”, „dintr-un” sau „dintr-o”.\na) Veverița a ieșit ___ scorbură.\nb) Bunicul a pus nucile ___ coș mare.",
+      "spatiu": 1,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ambele corecte: a) dintr-o (a ieșit dintr-o scorbură); b) într-un (a pus nucile într-un coș)." },
+        { "puncte": 1, "descriere": "Un singur spațiu completat corect." },
+        { "puncte": 0, "descriere": "Niciun spațiu completat corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "punctuatie",
+      "competente": ["4.2", "3.1"],
+      "lectii": ["2-romana-semnul-exclamarii", "2-romana-citim-cu-intonatie"],
+      "tip": "raspuns-scurt",
+      "cerinta": "Pornește de la propoziția „Bunicul culege mere.”\na) Schimb-o într-o propoziție prin care întrebi ceva.\nb) Schimb-o într-o propoziție prin care arăți că te bucuri sau te miri.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ambele propoziții sunt potrivite, încep cu literă mare și au semnul corect la sfârșit: a) cu semnul întrebării (de exemplu: „Culege bunicul mere?” sau „Ce culege bunicul?”); b) cu semnul exclamării (de exemplu: „Ce mere frumoase culege bunicul!”)." },
+        { "puncte": 1, "descriere": "O singură propoziție este corectă sau ambele sunt potrivite, dar la una lipsește semnul de la sfârșit ori este greșit." },
+        { "puncte": 0, "descriere": "Nicio propoziție corectă sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "punctuatie",
+      "competente": ["4.2"],
+      "lectii": ["2-romana-virgula"],
+      "tip": "adevarat-fals",
+      "cerinta": "Citește propozițiile. Scrie A dacă virgula este pusă corect și F dacă virgula este pusă greșit.",
+      "afirmatii": [
+        { "text": "Matei, vino să vezi frunzele!", "corect": true },
+        { "text": "Am adunat frunze roșii, galbene, și ruginii.", "corect": false },
+        { "text": "Bunica, a copt o plăcintă.", "corect": false }
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "A, F, F: toate trei corecte (la a doua nu se pune virgulă înainte de „și”; la a treia nu se pune virgulă între „Bunica” și „a copt”)." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect." }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "propozitie",
+      "competente": ["1.3"],
+      "lectii": ["2-romana-propozitia-creste"],
+      "tip": "raspuns-scurt",
+      "cerinta": "Propoziția „Frunzele cad.” poate să „crească”. Adaugă cuvinte care să arate ce fel de frunze cad și unde cad. Scrie propoziția nouă.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Adaugă ambele informații (cum sunt frunzele și unde cad), într-o propoziție corectă, cu literă mare și punct (de exemplu: „Frunzele galbene cad pe iarbă.”)." },
+        { "puncte": 1, "descriere": "Adaugă doar una dintre informații sau le adaugă pe amândouă, dar lipsește litera mare ori punctul." },
+        { "puncte": 0, "descriere": "Nu adaugă nicio informație potrivită sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "propozitie",
+      "competente": ["1.3", "4.1"],
+      "lectii": ["2-romana-despartirea-capat-de-rand"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "Cuvântul „frunzele” nu mai încape pe rând. Cum îl desparți corect la capăt de rând?",
+      "variante": ["fr-unzele", "frun-zele", "frunz-ele", "frunzel-e"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „frun-zele”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "vocabular",
+      "competente": ["1.3"],
+      "lectii": ["2-romana-sens-opus"],
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Scrie câte un cuvânt cu sens opus pentru fiecare dintre aceste cuvinte din text: încet, a sosit, bucuroși.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Toate trei potrivite: încet – repede; a sosit – a plecat; bucuroși – triști (se acceptă și: supărați, necăjiți)." },
+        { "puncte": 1, "descriere": "Două cuvinte potrivite." },
+        { "puncte": 0, "descriere": "Cel mult un cuvânt potrivit sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "vocabular",
+      "competente": ["1.3"],
+      "lectii": ["2-romana-aceeasi-forma"],
+      "tip": "raspuns-deschis",
+      "cerinta": "Cuvântul „lac” se scrie la fel, dar poate avea înțelesuri diferite. Scrie două propoziții în care cuvântul „lac” să aibă înțelesuri diferite.",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Două propoziții corecte, cu înțelesuri diferite: lac = apă care stă pe loc (de exemplu: „Pe lac plutesc frunze.”) și lac = vopsea lucioasă, pentru lemn sau pentru unghii (de exemplu: „Tata a dat cu lac pe banca de lemn.”)." },
+        { "puncte": 1, "descriere": "O singură propoziție corectă sau două propoziții în care „lac” are același înțeles." },
+        { "puncte": 0, "descriere": "Nicio propoziție potrivită sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "redactare",
+      "competente": ["4.2", "4.3"],
+      "lectii": ["2-romana-compunerea"],
+      "tip": "redactare",
+      "cerinta": "Citește cu atenție descrierea unei imagini: Este toamnă, în parcul din fața școlii. Doi copii, un băiat și o fată, strâng frunze galbene și roșii într-un coș. Pe o bancă stă bunica lor, cu o pungă de castane în brațe. Lângă un copac, o veveriță ronțăie o nucă.\nScrie un text de 4–5 propoziții despre ce se întâmplă în această imagine. Dă un titlu textului tău.",
+      "spatiu": 9,
+      "max": 6,
+      "barem": [
+        { "puncte": 6, "descriere": "Respectă cerința: are un titlu potrivit și 4–5 propoziții legate între ele, care spun ce se întâmplă în imagine (unde, cine, ce fac); începe cu alineat, iar textul este așezat corect în pagină; nicio greșeală de scriere sau de punctuație." },
+        { "puncte": 5, "descriere": "Respectă cerința, dar are 1–2 greșeli de scriere sau de punctuație ori nu începe cu alineat." },
+        { "puncte": 4, "descriere": "Scrie 4–5 propoziții potrivite cu imaginea, dar are 3–4 greșeli de scriere sau de punctuație ori lipsește titlul." },
+        { "puncte": 3, "descriere": "Scrie doar 3 propoziții potrivite cu imaginea sau are 5 ori mai multe greșeli, dar ideile se înțeleg." },
+        { "puncte": 2, "descriere": "Scrie două propoziții potrivite cu imaginea sau propoziții nelegate între ele, cu multe greșeli." },
+        { "puncte": 1, "descriere": "Scrie o singură propoziție potrivită sau doar titlul și câteva cuvinte despre imagine." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau fără legătură cu imaginea." }
+      ]
+    }
+  ]
+}

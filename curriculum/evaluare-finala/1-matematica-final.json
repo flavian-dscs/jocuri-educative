@@ -1,0 +1,245 @@
+{
+  "id": "1-matematica-final",
+  "fel": "final",
+  "clasa": 1,
+  "materie": "matematica",
+  "titlu": "O zi la bunici, la țară",
+  "durata": 40,
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": ["1.1", "1.2"],
+      "lectii": ["1-matematica-numere-31-100", "1-matematica-comparare-0-100"],
+      "nivel": "cunoastere",
+      "tip": "completare",
+      "cerinta": "Completează.\na) Scrie cu cifre numărul șaizeci și opt: ______\nb) Scrie numărul care are 7 zeci și 4 unități: ______\nc) Scrie vecinii numărului 40: ______ 40 ______\nd) Compară, scriind <, > sau =:   47 ___ 74\ne) Compară, scriind <, > sau =:   63 ___ 36",
+      "spatiu": 3,
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "a) 68; b) 74; c) 39 și 41 (ambii vecini); d) 47 < 74; e) 63 > 36 – toate cinci corecte." },
+        { "puncte": 4, "descriere": "Patru răspunsuri corecte." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 2 },
+      "descriptori": {
+        "FB": "Scrie corect numerele cerute, vecinii unui număr și compară corect ambele perechi de numere.",
+        "B": "Rezolvă corect patru dintre cele cinci cerințe.",
+        "S": "Rezolvă corect două sau trei cerințe.",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": ["1.4"],
+      "lectii": ["1-matematica-adunare-0-100-fara", "1-matematica-adunare-0-100-cu", "1-matematica-scadere-0-100-cu"],
+      "nivel": "aplicare",
+      "tip": "exercitii",
+      "cerinta": "Calculează. Poți scrie calculul în coloană.\na) 34 + 25 = ______\nb) 78 − 43 = ______\nc) 46 + 37 = ______\nd) 72 − 28 = ______",
+      "spatiu": 5,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) 59; b) 35; c) 83; d) 44 – toate patru rezultatele corecte." },
+        { "puncte": 3, "descriere": "Trei rezultate corecte." },
+        { "puncte": 2, "descriere": "Două rezultate corecte." },
+        { "puncte": 1, "descriere": "Un rezultat corect." },
+        { "puncte": 0, "descriere": "Niciun rezultat corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Efectuează corect adunări și scăderi până la 100, fără și cu trecere peste ordin (toate patru).",
+        "B": "Efectuează corect trei dintre cele patru calcule.",
+        "S": "Efectuează corect două calcule (de obicei cele fără trecere peste ordin).",
+        "I": "Efectuează corect cel mult un calcul."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": ["1.6"],
+      "lectii": ["1-matematica-termen-necunoscut", "1-matematica-proba"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Află numărul care lipsește.\na) ______ + 6 = 13\nb) 20 − ______ = 12\nc) ______ − 5 = 30",
+      "spatiu": 3,
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "a) 7; b) 8; c) 35 – toate trei corecte." },
+        { "puncte": 2, "descriere": "Două numere aflate corect." },
+        { "puncte": 1, "descriere": "Un număr aflat corect." },
+        { "puncte": 0, "descriere": "Niciun număr corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 3, "B": 2, "S": 1 },
+      "descriptori": {
+        "FB": "Află corect termenul necunoscut în toate cele trei exerciții.",
+        "B": "Află corect termenul necunoscut în două exerciții.",
+        "S": "Află corect termenul necunoscut într-un exercițiu.",
+        "I": "Nu află corect niciun termen necunoscut."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": ["5.2", "1.6"],
+      "lectii": ["1-matematica-probleme-doua-operatii"],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "cerinta": "Rezolvă problema.\nBunicul a cules din livadă 26 de mere roșii și cu 9 mai puține mere galbene. Câte mere a cules bunicul în total?",
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Rezolvare completă: 26 − 9 = 17 (mere galbene); 26 + 17 = 43 (mere în total). Răspuns: bunicul a cules 43 de mere." },
+        { "puncte": 3, "descriere": "Ambele operații sunt alese corect, dar are o greșeală de calcul sau lipsește răspunsul." },
+        { "puncte": 2, "descriere": "Prima operație este aleasă și calculată corect (află că sunt 17 mere galbene), dar a doua operație lipsește sau este greșită." },
+        { "puncte": 1, "descriere": "O singură operație potrivită, dar calculată greșit (de exemplu, 26 − 9 = 18), sau ambele operații alese corect, dar cu greșeli de calcul la amândouă." },
+        { "puncte": 0, "descriere": "Rezolvare greșită sau lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Rezolvă corect problema prin două operații și scrie răspunsul.",
+        "B": "Alege corect ambele operații, dar greșește un calcul sau nu scrie răspunsul.",
+        "S": "Află corect numărul merelor galbene, dar nu ajunge la totalul merelor.",
+        "I": "Nu alege corect operațiile problemei."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": ["6.2", "6.3", "6.4"],
+      "lectii": ["1-matematica-ceasul-ora-fixa", "1-matematica-leul-banul", "1-matematica-centimetrul"],
+      "nivel": "cunoastere",
+      "tip": "alegere-multipla",
+      "cerinta": "Încercuiește răspunsul corect.",
+      "intrebari": [
+        { "text": "Acul mic al ceasului arată 3, iar acul mare arată 12. Ce oră este?", "variante": ["ora 12", "ora 3", "ora 3 și jumătate"], "corect": 1 },
+        { "text": "Câți bani are un leu?", "variante": ["10 bani", "50 de bani", "100 de bani"], "corect": 2 },
+        { "text": "Cu ce măsori lungimea caietului?", "variante": ["cu rigla", "cu paharul", "cu ceasul"], "corect": 0 },
+        { "text": "Câți centimetri are un metru?", "variante": ["10 centimetri", "1000 de centimetri", "100 de centimetri"], "corect": 2 }
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Toate patru corecte: „ora 3”; „100 de bani”; „cu rigla”; „100 de centimetri”." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect, mai multe variante încercuite la fiecare întrebare sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Citește ora fixă pe ceas și cunoaște relațiile 1 leu = 100 de bani, 1 m = 100 cm și instrumentul de măsurat lungimea.",
+        "B": "Răspunde corect la trei dintre cele patru întrebări despre măsurări.",
+        "S": "Răspunde corect la două întrebări despre măsurări.",
+        "I": "Răspunde corect la cel mult o întrebare."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": ["2.2"],
+      "lectii": ["1-matematica-corpuri-fete"],
+      "nivel": "aplicare",
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare obiect cu corpul geometric cu care seamănă.",
+      "perechi": [
+        ["mingea", "sfera"],
+        ["zarul", "cubul"],
+        ["cutia de pantofi", "cuboidul"],
+        ["cutia de conserve", "cilindrul"]
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Toate patru legăturile corecte: mingea – sfera; zarul – cubul; cutia de pantofi – cuboidul; cutia de conserve – cilindrul." },
+        { "puncte": 3, "descriere": "Trei legături corecte." },
+        { "puncte": 2, "descriere": "Două legături corecte." },
+        { "puncte": 1, "descriere": "O legătură corectă." },
+        { "puncte": 0, "descriere": "Nicio legătură corectă sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște în obiecte din jur toate cele patru corpuri geometrice: sfera, cubul, cuboidul și cilindrul.",
+        "B": "Recunoaște corect trei corpuri geometrice.",
+        "S": "Recunoaște corect două corpuri geometrice.",
+        "I": "Recunoaște corect cel mult un corp geometric."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": ["5.1", "1.4"],
+      "lectii": ["1-matematica-date-colectare"],
+      "nivel": "aplicare",
+      "tip": "raspuns-scurt",
+      "cerinta": "Bunica a numărat animalele din curte și a scris numerele în tabel. Citește tabelul și răspunde.\na) Ce animale sunt cele mai multe? ______________\nb) Ce animale sunt cele mai puține? ______________\nc) Cu câte sunt mai multe găini decât rațe? ______________\nd) Câte animale sunt în curte, în total? ______________",
+      "tabel": {
+        "cap": ["Animalele din curte", "Câte sunt"],
+        "randuri": [["găini", "15"], ["rațe", "9"], ["iepuri", "12"], ["capre", "4"]]
+      },
+      "spatiu": 5,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) găinile; b) caprele; c) cu 6 (15 − 9 = 6); d) 40 de animale (15 + 9 + 12 + 4 = 40) – toate patru corecte." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Citește datele din tabel, le compară și calculează corect diferența și totalul.",
+        "B": "Răspunde corect la trei întrebări despre datele din tabel.",
+        "S": "Răspunde corect la două întrebări (de obicei citește și compară datele, dar greșește calculele).",
+        "I": "Răspunde corect la cel mult o întrebare despre tabel."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": ["3.1"],
+      "lectii": ["1-matematica-siruri-reguli"],
+      "nivel": "rationament",
+      "tip": "completare",
+      "cerinta": "Descoperă regula fiecărui șir și scrie încă două numere.\na) 5, 10, 15, ______, ______\nb) 50, 48, 46, ______, ______\nc) 13, 23, 33, ______, ______\nd) 90, 80, 70, ______, ______",
+      "spatiu": 4,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) 20, 25; b) 44, 42; c) 43, 53; d) 60, 50 – toate patru șirurile continuate corect (câte un punct pe șir, numai dacă ambele numere sunt corecte)." },
+        { "puncte": 3, "descriere": "Trei șiruri continuate corect." },
+        { "puncte": 2, "descriere": "Două șiruri continuate corect." },
+        { "puncte": 1, "descriere": "Un șir continuat corect." },
+        { "puncte": 0, "descriere": "Niciun șir continuat corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Descoperă regula (din 5 în 5, din 2 în 2 înapoi, din 10 în 10 înainte și înapoi) și continuă corect toate cele patru șiruri.",
+        "B": "Descoperă regula și continuă corect trei șiruri.",
+        "S": "Descoperă regula și continuă corect două șiruri.",
+        "I": "Continuă corect cel mult un șir."
+      }
+    },
+    {
+      "nr": 9,
+      "competente": ["3.1"],
+      "lectii": ["1-matematica-creierul-inima", "1-matematica-rolul-partilor-plantei", "1-matematica-topire-solidificare"],
+      "nivel": "cunoastere",
+      "tip": "adevarat-fals",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        { "text": "Inima pompează sângele în tot corpul.", "corect": true },
+        { "text": "Rădăcina ține planta în pământ și ia apa din sol.", "corect": true },
+        { "text": "Gheața se topește dacă o lăsăm afară, iarna, la ger.", "corect": false },
+        { "text": "Apa pusă în congelator se transformă în gheață.", "corect": true }
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "A, A, F, A: toate patru răspunsurile corecte (câte un punct pentru fiecare răspuns corect)." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște corect rolul inimii și al rădăcinii și transformările apei (topirea, înghețarea) în toate cele patru afirmații.",
+        "B": "Stabilește corect trei afirmații despre corp, plante și apă.",
+        "S": "Stabilește corect două afirmații.",
+        "I": "Stabilește corect cel mult o afirmație."
+      }
+    }
+  ]
+}

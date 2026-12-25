@@ -1,0 +1,254 @@
+{
+  "id": "en2-citit-2",
+  "clasa": 2,
+  "proba": "citit",
+  "nr": 2,
+  "titlu": "Un prieten cu blană",
+  "durata": 45,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Fulg",
+      "tip": "literar",
+      "paragrafe": [
+        "Matei își dorea de mult un cățel. Într-o duminică de octombrie, mama i-a spus că vor merge împreună la adăpostul de animale din oraș.",
+        "Acolo i-a întâmpinat doamna Irina, îngrijitoarea. Ea le-a arătat cățeii care așteptau o familie. Unul dintre ei, alb ca zăpada, stătea cuminte într-un colț și îl privea pe Matei cu ochi mari și negri.",
+        "– Cum îl cheamă? a întrebat băiatul.",
+        "– Încă nu are nume. Poate i-l dai tu, a zâmbit doamna Irina.",
+        "Matei s-a gândit puțin, apoi a spus:",
+        "– Îl voi numi Fulg, pentru că e alb și pufos!",
+        "Acasă, Fulg era timid. În prima zi a stat ascuns sub masa din bucătărie. Matei nu l-a grăbit. S-a așezat lângă el pe podea și i-a citit cu voce tare dintr-o carte cu povești. După o vreme, cățelul a ieșit încet și și-a pus capul pe genunchiul lui.",
+        "De atunci, cei doi sunt nedespărțiți. Dimineața, înainte de școală, Matei îi umple castronul cu apă proaspătă. După-amiaza, ies împreună în parc, unde Fulg aleargă după mingea roșie. Seara, cățelul doarme pe un covoraș, lângă patul băiatului.",
+        "– Am crezut că eu l-am ales pe Fulg, i-a spus Matei mamei. Dar cred că și el m-a ales pe mine."
+      ]
+    },
+    {
+      "id": "t2",
+      "titlu": "Afiș: Ziua porților deschise la adăpost",
+      "tip": "functional",
+      "paragrafe": [
+        "ZIUA PORȚILOR DESCHISE LA ADĂPOSTUL DE ANIMALE",
+        "Sâmbătă, 9 noiembrie, vă așteptăm să cunoașteți animalele care își caută o familie.",
+        "Intrarea este liberă. Copiii sub 10 ani vin însoțiți de un adult.",
+        "Dacă doriți, puteți aduce o pătură veche sau o jucărie pentru animale.",
+        "Programul zilei:"
+      ],
+      "tabel": {
+        "cap": ["Ora", "Activitatea"],
+        "randuri": [
+          ["10:00", "Plimbare cu cățeii în parc"],
+          ["11:30", "Atelier: cum îngrijim o pisică"],
+          ["13:00", "Concurs de ghicitori despre animale"],
+          ["14:00", "Povești despre animale, citite de voluntari"]
+        ]
+      }
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "informatii",
+      "competente": ["3.2"],
+      "lectii": ["2-romana-textul-narativ-personaje"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "În ce lună au mers Matei și mama la adăpost?",
+      "variante": ["în septembrie", "în octombrie", "în noiembrie", "în decembrie"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „în octombrie”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "informatii",
+      "competente": ["3.1", "3.2"],
+      "lectii": ["2-romana-textul-narativ-personaje", "2-romana-textul-titlu-autor-alineate"],
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Cum arăta cățelul ales de Matei? Scrie două detalii din text.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Două detalii corecte din text, dintre: alb (ca zăpada), pufos, stătea cuminte, avea ochi mari și negri. „Ochi mari și negri” se socotește un singur detaliu." },
+        { "puncte": 1, "descriere": "Un singur detaliu corect." },
+        { "puncte": 0, "descriere": "Niciun detaliu din text sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "informatii",
+      "competente": ["3.2"],
+      "lectii": ["2-romana-textul-narativ-povestirea"],
+      "tip": "adevarat-fals",
+      "text": "t1",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        { "text": "Doamna Irina era îngrijitoarea de la adăpost.", "corect": true },
+        { "text": "În prima zi acasă, Fulg a alergat în parc după mingea roșie.", "corect": false },
+        { "text": "Seara, Fulg doarme pe un covoraș, lângă patul lui Matei.", "corect": true }
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "A, F, A: toate trei corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect." }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "intelegere",
+      "competente": ["3.2"],
+      "lectii": ["2-romana-textul-narativ-personaje"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "De ce i-a dat Matei cățelului numele Fulg?",
+      "variante": ["pentru că s-a născut iarna", "pentru că era alb și pufos", "pentru că așa îl chema la adăpost", "pentru că alerga foarte repede"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „pentru că era alb și pufos”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "intelegere",
+      "competente": ["3.2", "2.2"],
+      "lectii": ["2-romana-textul-narativ-povestirea"],
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "În prima zi, Fulg a stat ascuns sub masă. Ce a făcut Matei ca să-l ajute să iasă?",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Numește ambele fapte: s-a așezat lângă el pe podea și i-a citit (cu voce tare) povești. Se acceptă și „nu l-a grăbit” în locul uneia dintre ele." },
+        { "puncte": 1, "descriere": "Numește o singură faptă corectă." },
+        { "puncte": 0, "descriere": "Răspuns greșit (de exemplu: l-a tras de sub masă) sau lipsă." }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "vocabular",
+      "competente": ["1.3"],
+      "lectii": ["2-romana-sens-asemanator"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "În text, „Fulg era timid”. Cuvântul „timid” înseamnă:",
+      "variante": ["foarte vesel", "care se sfiește, care se rușinează", "flămând", "obraznic"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „care se sfiește, care se rușinează”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "vocabular",
+      "competente": ["1.3", "2.1"],
+      "lectii": ["2-romana-sens-asemanator"],
+      "tip": "potrivire",
+      "text": "t1",
+      "cerinta": "Unește fiecare cuvânt din text (coloana din stânga) cu cuvântul care are sens asemănător (coloana din dreapta).",
+      "perechi": [
+        ["cuminte", "ascultător"],
+        ["privea", "se uita"],
+        ["ascuns", "pitit"]
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Toate trei perechile corecte: cuminte – ascultător, privea – se uita, ascuns – pitit." },
+        { "puncte": 2, "descriere": "Două perechi corecte." },
+        { "puncte": 1, "descriere": "O pereche corectă." },
+        { "puncte": 0, "descriere": "Nicio pereche corectă." }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "interpretare",
+      "competente": ["2.4"],
+      "lectii": ["2-romana-parerea-mea"],
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "Matei spune: „cred că și el m-a ales pe mine”. Ce crezi că a vrut să spună? Scrie o propoziție.",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Idee potrivită cu textul (de exemplu: Fulg s-a apropiat singur de el / și Fulg îl îndrăgește pe Matei / au devenit prieteni), într-o propoziție cu literă mare și punct." },
+        { "puncte": 1, "descriere": "Ideea e potrivită, dar propoziția are greșeli de scriere sau nu e încheiată." },
+        { "puncte": 0, "descriere": "Răspuns nepotrivit cu textul sau lipsă." }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "interpretare",
+      "competente": ["2.4", "3.2"],
+      "lectii": ["2-romana-parerea-mea", "2-romana-textul-narativ-personaje"],
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "Scrie o însușire a lui Matei și o faptă din text care arată această însușire.",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "O însușire potrivită (răbdător, grijuliu, blând, iubitor de animale, harnic) și o faptă din text care o arată (nu l-a grăbit pe Fulg, i-a citit povești, îi pune apă proaspătă dimineața, iese cu el în parc)." },
+        { "puncte": 1, "descriere": "Doar însușirea sau doar fapta, ori o însușire și o faptă care nu se potrivesc între ele." },
+        { "puncte": 0, "descriere": "Răspuns nepotrivit cu textul sau lipsă." }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "functional",
+      "competente": ["3.1", "3.2"],
+      "lectii": ["2-romana-textul-informativ"],
+      "tip": "alegere",
+      "text": "t2",
+      "cerinta": "Citește afișul. La ce oră începe atelierul despre îngrijirea pisicilor?",
+      "variante": ["la ora 10:00", "la ora 11:30", "la ora 13:00", "la ora 14:00"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „la ora 11:30”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 11,
+      "arie": "functional",
+      "competente": ["3.1"],
+      "lectii": ["2-romana-textul-informativ"],
+      "tip": "raspuns-scurt",
+      "text": "t2",
+      "cerinta": "Ce pot aduce vizitatorii pentru animale? Scrie cele două lucruri din afiș.",
+      "spatiu": 1,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "O pătură veche și o jucărie (pentru animale)." },
+        { "puncte": 1, "descriere": "Doar unul dintre cele două lucruri." },
+        { "puncte": 0, "descriere": "Răspuns greșit sau lipsă." }
+      ]
+    },
+    {
+      "nr": 12,
+      "arie": "functional",
+      "competente": ["3.1", "3.2"],
+      "lectii": ["2-romana-textul-informativ"],
+      "tip": "adevarat-fals",
+      "text": "t2",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă, după ce scrie în afiș.",
+      "afirmatii": [
+        { "text": "Un copil de 8 ani poate veni singur la adăpost în această zi.", "corect": false },
+        { "text": "Ultima activitate a zilei este cea cu povești despre animale.", "corect": true }
+      ],
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "F, A: ambele corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect." }
+      ]
+    }
+  ]
+}

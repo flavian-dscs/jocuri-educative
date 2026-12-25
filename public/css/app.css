@@ -1080,6 +1080,42 @@ img.emoji-rezerva { display: inline-block; width: 1.1em; height: 1.1em; margin: 
 .ir-p.da { background: #dcf5e6; color: #146c3a; } .ir-p.nu { background: #fde2e2; color: #9b1c1c; }
 .ir-tema { max-width: 70px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .ir-tipar { width: 100%; height: 62vh; border: 1px solid #d5d9e2; border-radius: 10px; background: #fff; }
+/* 🎯 Evaluarea Națională: testele de antrenament, tabelul de punctaje, raportul */
+.en-teste { display: flex; flex-direction: column; gap: 8px; }
+.en-test { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; padding: 10px 12px; border: 1px solid #e3e7ee; border-radius: 12px; color: inherit; text-decoration: none; }
+a.en-test:hover { background: #faf8f3; }
+.en-butoane { display: flex; flex-wrap: wrap; gap: 6px; }
+.en-sesiune-cap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 12px; }
+.en-sesiune-cap h2 { margin: 0 0 2px; font-size: 1.15rem; }
+.en-sesiune-cap p { margin: 0; }
+.btn-danger-ghost { color: var(--bad); }
+.tabel-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table.grila th, table.grila td { padding: 6px 8px; text-align: center; border: 1px solid var(--line); }
+table.grila th.st, table.grila td.st { text-align: left; }
+table.en-grila th { text-transform: none; letter-spacing: 0; white-space: nowrap; }
+table.en-grila td { padding: 3px 4px; }
+.en-nume { white-space: nowrap; font-weight: 700; position: sticky; left: 0; background: #fff; z-index: 1; }
+.en-punct { min-width: 46px; min-height: 36px; padding: 2px 4px; border: 1px solid #cfd5e0; border-radius: 8px; background: #fff; font: inherit; font-weight: 700; text-align: center; }
+.en-punct.en-max { background: #dcf5e6; border-color: #9fd8b5; }
+.en-punct.en-zero { background: #fde2e2; border-color: #f2b0b0; }
+.en-punct:disabled { opacity: .35; }
+/* evaluarea finală: descriptorul atins la item (FB, B, S, I) și calificativul */
+.en-punct.ef-FB { background: #dcf5e6; border-color: #9fd8b5; } .en-punct.ef-B { background: #e1ecfd; border-color: #a9c4f0; }
+.en-punct.ef-S { background: #fff4d6; border-color: #ecd28a; } .en-punct.ef-I { background: #fde2e2; border-color: #f2b0b0; }
+.ef-calif { min-width: 64px; }
+.ef-stare { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line, #e3e6ee); }
+.ef-masuri { width: 100%; min-height: 150px; font: inherit; line-height: 1.5; padding: 10px; border: 1px solid #cfd5e0; border-radius: 10px; }
+.ef-zi { display: inline-flex; align-items: center; gap: 6px; }
+.en-total { white-space: nowrap; font-weight: 800; }
+.en-bara { display: flex; align-items: center; gap: 6px; min-width: 110px; }
+.en-bara > span { display: block; height: 8px; border-radius: 99px; flex: none; max-width: 70px; }
+.en-bara > span.bun { background: #2e9d5b; } .en-bara > span.mediu { background: #e0a400; } .en-bara > span.slab { background: #d9483b; }
+.en-bara b { font-size: .85rem; }
+.en-lista { margin: 0; padding-left: 18px; } .en-lista li { margin-bottom: 8px; }
+.stack-sm { display: flex; flex-direction: column; gap: 4px; }
+.en-bifa { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.en-text { width: 100%; font: inherit; }
+.en-raport-text textarea { width: 100%; font: inherit; min-height: 120px; }
 
 /* ===== Literație ===== */
 .lit-pasi { margin: 0; padding-left: 20px; line-height: 1.5; }
@@ -1227,3 +1263,27 @@ img.emoji-rezerva { display: inline-block; width: 1.1em; height: 1.1em; margin: 
 .primii-cerere.gata { border-color: var(--good, #16a34a); }
 .primii-nota { margin: 0; white-space: pre-wrap; }
 .primii-admin-cerere .primii-admin-unelte { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; }
+.en-arii { display: flex; flex-direction: column; gap: 4px; margin-top: 8px; }
+.en-masuri { border: 1px solid var(--border, #e3e6ee); border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 10px; }
+.en-masuri-cap { font-weight: 700; }
+.en-masura { border-top: 1px dashed var(--border, #e3e6ee); padding-top: 8px; display: flex; flex-direction: column; gap: 6px; }
+.en-masura:first-of-type { border-top: 0; padding-top: 0; }
+.en-masura-cap { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; } .en-masura-cap select { margin-left: auto; width: auto; min-width: 170px; }
+/* 📋 raportul anual de la clasa pregătitoare */
+.link-btn { background: none; border: 0; padding: 0; color: var(--primary, #2563eb); font: inherit; text-align: left; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.row-wrap { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.cp-grila th { font-size: .8rem; white-space: nowrap; } .cp-grila th .btn-sm { padding: 1px 7px; margin-top: 3px; }
+.cp-grila td { padding: 3px 4px; }
+.cp-casuta { width: auto; min-width: 46px; padding: 3px 4px; font-size: .85rem; border-radius: 6px; text-align: center; }
+.cp-casuta.cp-mare { min-width: 200px; text-align: left; }
+.cp-casuta.cp-propus { border-style: dashed; color: #6b7280; font-style: italic; background: #f8fafc; }
+.cp-casuta.cp-i { background: #e7f6ec; border-color: #7cc596; }
+.cp-casuta.cp-s { background: #fff7e0; border-color: #e3c160; }
+.cp-casuta.cp-n { background: #fdecec; border-color: #e39a9a; }
+.cp-legenda ul { margin: 4px 0 10px; padding-left: 20px; } .cp-legenda li { margin: 2px 0; }
+.cp-domeniu { border: 1px solid var(--line, #e3e6ee); border-radius: 10px; padding: 8px 12px; }
+.cp-domeniu summary { cursor: pointer; padding: 2px 0; }
+.cp-domeniu > .stack-sm { margin-top: 10px; }
+.cp-rand { display: flex; gap: 10px; align-items: center; justify-content: space-between; border-top: 1px dashed var(--line, #e3e6ee); padding-top: 6px; }
+@media (max-width: 640px) { .cp-rand { flex-direction: column; align-items: stretch; } .cp-casuta.cp-mare { min-width: 0; width: 100%; } }
+.cp-grila td.st, .cp-grila th.st { white-space: nowrap; position: sticky; left: 0; background: var(--card, #fff); z-index: 1; }

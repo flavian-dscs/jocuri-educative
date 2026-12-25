@@ -572,6 +572,106 @@ function creeaza() {
         }
       }
 
+      // ---------- Evaluarea Națională (II și IV): câte un test de antrenament dat, cu punctajele pe itemi ----------
+      if (g === 2 || g === 4) {
+        const EN = require('./evaluare-nationala');
+        const probe = EN.probePentru(g).filter((p) => p.teste.length);
+        for (const [k, p] of [...new Set([probe[g === 2 ? 1 : 0], probe[probe.length - 1]].filter(Boolean))].entries()) {
+          const test = EN.testul(p.teste[0].id);
+          const zile = k === 0 ? 16 : 5;
+          const sid = Number(run('INSERT INTO en_sesiuni (class_id, test_id, zi, created_by, created_at) VALUES (?, ?, ?, ?, ?)', cls.id, test.id, ziIso(zileInUrma(zile)), cls.inv, laOra(zileInUrma(zile), 8)).lastInsertRowid);
+          for (const [i, e] of cls.elevi.entries()) {
+            if (i % 12 === 5) {
+              run('INSERT INTO en_punctaje (sesiune_id, student_id, absent, puncte) VALUES (?, ?, 1, ?)', sid, e.id, JSON.stringify(test.itemi.map(() => null)));
+              continue;
+            }
+            const forta = 0.42 + ((e.id * 37) % 50) / 100; // fiecare copil are puterea lui, aceeași la toate testele
+            const puncte = test.itemi.map((it, j) => {
+              const greu = it.tip === 'redactare' || it.tip === 'raspuns-deschis' || j % 5 === 3 ? 0.22 : 0;
+              if (r() < 0.04) return null;
+              return Math.max(0, Math.min(it.max, Math.round(it.max * (forta - greu + (r() - 0.5) * 0.5))));
+            });
+            run('INSERT INTO en_punctaje (sesiune_id, student_id, absent, puncte) VALUES (?, ?, 0, ?)', sid, e.id, JSON.stringify(puncte));
+          }
+        }
+        // după Evaluarea Națională (exemplu): structura fiecărei probe e luată din testul de antrenament 4, ca să nu
+        // inventăm o structură oficială; punctajele, ciornele PII, câteva planuri finale și câțiva părinți informați
+        for (const p of EN.probePentru(g)) {
+          const t4 = p.teste.find((x) => x.nr === 4) || p.teste[0];
+          if (!t4) continue;
+          const test = EN.testul(t4.id);
+          const itemi = test.itemi.map((it) => ({ nr: String(it.nr), max: it.max, arie: it.arie, descriere: 'exemplu (structura testului de antrenament 4)' }));
+          const sid = Number(run("INSERT INTO en_sesiuni (class_id, test_id, zi, created_by, created_at, tip, itemi) VALUES (?, ?, ?, ?, ?, 'real', ?)", cls.id, p.cheie, ziIso(zileInUrma(3)), cls.inv, laOra(zileInUrma(2), 15), JSON.stringify(itemi)).lastInsertRowid);
+          for (const [i, e] of cls.elevi.entries()) {
+            if (i % 13 === 7) {
+              run('INSERT INTO en_punctaje (sesiune_id, student_id, absent, puncte) VALUES (?, ?, 1, ?)', sid, e.id, JSON.stringify(itemi.map(() => null)));
+              continue;
+            }
+            const forta = 0.45 + ((e.id * 37) % 50) / 100;
+            const puncte = test.itemi.map((it, j) => {
+              const greu = it.tip === 'redactare' || it.tip === 'raspuns-deschis' || j % 5 === 3 ? 0.2 : 0;
+              if (r() < 0.03) return null;
+              return Math.max(0, Math.min(it.max, Math.round(it.max * (forta - greu + (r() - 0.5) * 0.45))));
+            });
+            run('INSERT INTO en_punctaje (sesiune_id, student_id, absent, puncte) VALUES (?, ?, 0, ?)', sid, e.id, JSON.stringify(puncte));
+          }
+        }
+        const numeInv = one('SELECT name FROM users WHERE id = ?', cls.inv)?.name || '';
+        EN.faCiorne({ id: cls.id, grade: g }, cls.inv, numeInv);
+        for (const [i, e] of cls.elevi.entries()) {
+          if (i % 3 === 0) run("UPDATE en_pii SET stare = 'final' WHERE student_id = ? AND class_id = ?", e.id, cls.id);
+          if (i % 4 === 0) run('UPDATE en_pii SET informat_la = ? WHERE student_id = ? AND class_id = ?', ziIso(zileInUrma(1)), e.id, cls.id);
+        }
+      }
+
+      // ---------- evaluarea finală (I–IV): testul de matematică dat și trecut, cu calificativele confirmate pe jumătate;
+      // la a IV-a și testul de limba română, cu toate calificativele confirmate și măsurile rescrise de învățător ----------
+      if (g >= 1 && g <= 4) {
+        const EF = require('./evaluare-finala');
+        const materii = g === 4 ? ['matematica', 'romana'] : ['matematica'];
+        for (const [k, m] of materii.entries()) {
+          const test = EF.teste().get(`${g}-${m}-final`);
+          if (!test) continue;
+          const zi = ziIso(zileInUrma(k ? 4 : 9));
+          const sid = Number(run('INSERT INTO ef_sesiuni (class_id, test_id, zi, created_by, created_at) VALUES (?, ?, ?, ?, ?)', cls.id, test.id, zi, cls.inv, laOra(zileInUrma(k ? 4 : 9), 9)).lastInsertRowid);
+          for (const [i, e] of cls.elevi.entries()) {
+            if (i % 11 === 6) {
+              run('INSERT INTO ef_punctaje (sesiune_id, student_id, absent, puncte) VALUES (?, ?, 1, ?)', sid, e.id, JSON.stringify(test.itemi.map(() => null)));
+              continue;
+            }
+            const forta = 0.45 + ((e.id * 37) % 50) / 100;
+            const puncte = test.itemi.map((it) => {
+              const greu = it.nivel === 'rationament' ? 0.2 : 0;
+              if (r() < 0.03) return null;
+              return Math.max(0, Math.min(it.max, Math.round(it.max * (forta - greu + (r() - 0.5) * 0.45))));
+            });
+            const confirmat = k === 1 || i % 2 === 0 ? EF.propune(test, puncte) : null;
+            run('INSERT INTO ef_punctaje (sesiune_id, student_id, absent, puncte, calificativ) VALUES (?, ?, 0, ?, ?)', sid, e.id, JSON.stringify(puncte), confirmat);
+          }
+          if (k === 1) {
+            const sRow = one('SELECT * FROM ef_sesiuni WHERE id = ?', sid);
+            EF.salveazaMasuri(sRow, EF.raport(sRow).ciorna_masuri + '\n(Măsuri discutate în comisia metodică.)');
+          }
+        }
+      }
+
+      // ---------- raportul anual (CP: Anexa 1, clasa I: Anexa 2): limbajul confirmat, la cognitiv propunerile încă de confirmat,
+      // trei rapoarte finale, primele două trimise părinților (primul copil e al părintelui demo al clasei) ----------
+      if (g <= 1) {
+        const CP = require('./raport-cp');
+        const c0 = { id: cls.id, grade: g };
+        CP.confirma(c0, { domeniu: 'limbaj' }, cls.inv);
+        for (const e of cls.elevi.slice(0, 3)) {
+          const prop = CP.propuneri(c0).get(e.id) || {};
+          const niv = {};
+          for (const c of CP.anexa(g).competente) niv[c.cheie] = prop[c.cheie]?.nivel ?? (e.p > 0.66 ? 2 : e.p > 0.33 ? 1 : 0);
+          CP.seteazaNiveluri(c0, e.id, niv, cls.inv);
+          const txt = CP.ciornaAprecieri(niv, {}, g);
+          CP.salveazaElev(c0, e.id, { puncte_tari: txt.puncte_tari || '- Participă cu plăcere la activități.', de_lucrat: txt.de_lucrat || '- Exersarea scrisului de mână, cu sprijin acasă.', stare: 'final' }, cls.inv);
+        }
+        for (const e of cls.elevi.slice(0, 2)) CP.trimite(c0, e.id, true, cls.inv);
+      }
+
       // ---------- testele de unitate (de la clasa I): unitățile terminate, cu calificativele puse ----------
       if (g >= 1) {
         const Ev = require('./evaluare');
@@ -737,6 +837,32 @@ function creeaza() {
         run("INSERT INTO stele_copil (student_id, n, sursa, ref, zi, created_at) VALUES (?, ?, 'lectie', '', ?, ?)", e.id, 3 + Math.floor(r() * 3), ziIso(d), laOra(d, 18));
       }
       run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', n * 25, n * 3, e.id);
+      // 📝 antrenamentul pentru Evaluarea Națională (clasele a II-a și a IV-a): un test corectat de părinte și unul de corectat
+      if (c.grade === 2 || c.grade === 4) {
+        const ENA = require('./en-acasa');
+        const EN = require('./evaluare-nationala');
+        const probe = EN.probePentru(c.grade);
+        const lucreaza = (testId, corecteaza, zile) => {
+          const T = EN.testul(testId);
+          const { incercare } = ENA.porneste(s, testId, { premium: true });
+          const rasp = T.itemi.map((it) => {
+            const bine = r() < 0.75;
+            if (it.tip === 'alegere') return bine ? it.corect : (it.corect + 1) % it.variante.length;
+            if (it.tip === 'adevarat-fals') return it.afirmatii.map((x) => (r() < 0.8 ? x.corect : !x.corect));
+            if (it.tip === 'potrivire') return it.perechi.map((x, k) => (bine || k ? x[1] : it.perechi[(k + 1) % it.perechi.length][1]));
+            return 'Răspunsul scris de copil la acest item.';
+          });
+          ENA.preda(s, incercare.id, rasp, T.durata * 60 - 300);
+          if (corecteaza) ENA.puncteaza(s, incercare.id, T.itemi.map((it) => (ENA.INCHISE.includes(it.tip) ? null : Math.max(0, it.max - (r() < 0.5 ? 1 : 0)))));
+          run('UPDATE en_acasa SET predat_la = ?, corectat_la = CASE WHEN corectat_la IS NULL THEN NULL ELSE ? END WHERE id = ?', laOra(zileInUrma(zile), 17), laOra(zileInUrma(zile - 1), 20), incercare.id);
+        };
+        try {
+          lucreaza(probe[0].teste[0].id, true, 6);
+          lucreaza(probe[probe.length - 1].teste[0].id, false, 1);
+        } catch (err) {
+          console.error('Școala demo: antrenamentul EN acasă', err.message);
+        }
+      }
       familii.push({ elev: one('SELECT * FROM students WHERE id = ?', e.id), parinte: one('SELECT * FROM parents WHERE id = ?', pid), clasa: one('SELECT * FROM classes WHERE id = ?', c.id) });
     }
     const ctx = { org, rng: r, familii, colegi: (classId) => all('SELECT * FROM students WHERE class_id = ? ORDER BY id', classId), ajutor: { ziIso, zileInUrma, laOra, plusZile, lunea } };

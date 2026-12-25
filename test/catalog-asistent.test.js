@@ -112,6 +112,15 @@ test('secțiunile mari: întrebările tipice găsesc articolul potrivit (fără 
     'Cum dau tema de recuperare acasă?': 'Cum dau o temă de recuperare acasă unui copil din ÎR?',
     'Cum fac proba de citire fluentă?': 'Cum fac proba de citire fluentă de un minut?',
     'Unde e raportul ÎR al școlii pentru director?': 'Ce arată Raportul ÎR al școlii și cum îl tipăresc?',
+    // Evaluarea Națională
+    'Cum pregătesc clasa pentru Evaluarea Națională?': 'Cum pregătesc clasa pentru Evaluarea Națională?',
+    'Cum trec punctajele de la Evaluarea Națională propriu-zisă?': 'Cum trec punctajele de la Evaluarea Națională propriu-zisă?',
+    'Cum fac PII după Evaluarea Națională?': 'Cum fac planurile elevilor după Evaluarea Națională (PII)?',
+    'Cum fac procesul-verbal cu părinții după Evaluarea Națională?': 'Cum informez părinții și fac procesul-verbal după Evaluarea Națională?',
+    'Cum fac raportul școlii după Evaluarea Națională?': 'Cum fac raportul școlii după Evaluarea Națională?',
+    'Cum fac raportul anual de evaluare la clasa pregătitoare?': 'Cum fac raportul anual de evaluare de la clasa pregătitoare sau de la clasa I?',
+    'Cum fac raportul de evaluare la clasa I?': 'Cum fac raportul anual de evaluare de la clasa pregătitoare sau de la clasa I?',
+    'Unde bifez competențele din Anexa 1 la CP?': 'Cum fac raportul anual de evaluare de la clasa pregătitoare sau de la clasa I?',
     // PRIMII
     'Ce este PRIMII?': 'Ce găsesc în secțiunea PRIMII?',
     'Cine poate alcătui echipa PRIMII?': 'Cum alcătuiesc echipa de proiect PRIMII?',

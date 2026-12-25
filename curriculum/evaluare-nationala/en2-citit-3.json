@@ -1,0 +1,248 @@
+{
+  "id": "en2-citit-3",
+  "clasa": 2,
+  "proba": "citit",
+  "nr": 3,
+  "titlu": "Iarna la bunici",
+  "durata": 45,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Căsuța pentru vrăbii",
+      "tip": "literar",
+      "paragrafe": [
+        "În vacanța de iarnă, Ilinca a plecat la bunicii ei din satul Valea Brazilor. Când a coborât din autobuz, totul era alb. Zăpada acoperea gardurile, iar acoperișurile caselor păreau niște căciuli pufoase.",
+        "Bunica a așteptat-o la poartă, cu un fular gros pe umeri.",
+        "– Bine ai venit, puișor! Te așteaptă un ceai cald și o surpriză.",
+        "Surpriza era vărul ei, Radu, care sosise cu o zi înainte. Cei doi au ieșit imediat în curte și au făcut un om de zăpadă cu nas de morcov.",
+        "A doua zi dimineață, Ilinca a văzut câteva vrăbii care țopăiau pe zăpadă și căutau ceva de mâncare.",
+        "– Bunicule, ce mănâncă păsările iarna, când totul e acoperit? a întrebat ea.",
+        "– Găsesc foarte puțin. De aceea trebuie să le ajutăm, a răspuns bunicul.",
+        "Împreună cu bunicul, copiii au construit o căsuță din scânduri subțiri. Bunicul a bătut cuiele, Radu a ținut scândurile, iar Ilinca a vopsit acoperișul în verde. Au agățat căsuța în nucul din fața casei și au pus în ea semințe de floarea-soarelui și firimituri de pâine.",
+        "În scurt timp, vrăbiile s-au adunat gălăgioase în jurul căsuței. Copiii le priveau de la fereastră, cu nasul lipit de geam.",
+        "– Acum avem și noi musafiri! a râs Radu.",
+        "În ultima zi de vacanță, Ilinca i-a rugat pe bunici să pună semințe în căsuță în fiecare dimineață, până la venirea primăverii."
+      ]
+    },
+    {
+      "id": "t2",
+      "titlu": "Rețetă: Biscuiți cu miere",
+      "tip": "functional",
+      "paragrafe": [
+        "BISCUIȚI CU MIERE (pentru 20 de biscuiți)",
+        "Ingrediente: 2 căni de făină, 3 linguri de miere, 1 ou, 50 de grame de unt moale, o linguriță de scorțișoară.",
+        "Pregătire:",
+        "1. Amestecă untul cu mierea și cu oul într-un castron.",
+        "2. Adaugă făina și scorțișoara, apoi frământă un aluat moale.",
+        "3. Întinde aluatul și taie biscuiții cu o formă.",
+        "4. Coace biscuiții 15 minute, la foc mic.",
+        "Atenție! Cuptorul se folosește doar împreună cu un adult."
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "informatii",
+      "competente": ["3.2"],
+      "lectii": ["2-romana-textul-narativ-personaje"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "Unde locuiesc bunicii Ilincăi?",
+      "variante": ["într-un bloc din oraș", "în satul Valea Brazilor", "lângă mare", "într-o cabană din pădure"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „în satul Valea Brazilor”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "informatii",
+      "competente": ["3.2"],
+      "lectii": ["2-romana-textul-narativ-povestirea"],
+      "tip": "adevarat-fals",
+      "text": "t1",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        { "text": "Radu a ajuns la bunici cu o zi înaintea Ilincăi.", "corect": true },
+        { "text": "Omul de zăpadă avea nas de morcov.", "corect": true },
+        { "text": "Copiii au agățat căsuța în mărul din fața casei.", "corect": false }
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "A, A, F: toate trei corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect." }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "informatii",
+      "competente": ["3.1", "3.2"],
+      "lectii": ["2-romana-textul-narativ-povestirea", "2-romana-textul-titlu-autor-alineate"],
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Ce au pus copiii în căsuță pentru păsări? Scrie cele două lucruri.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Semințe (de floarea-soarelui) și firimituri (de pâine). Se acceptă și „semințe” fără „de floarea-soarelui”." },
+        { "puncte": 1, "descriere": "Doar unul dintre cele două lucruri." },
+        { "puncte": 0, "descriere": "Răspuns greșit sau lipsă." }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "intelegere",
+      "competente": ["3.2", "2.2"],
+      "lectii": ["2-romana-textul-narativ-povestirea"],
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "Numerotează întâmplările de la 1 la 4, în ordinea în care s-au petrecut.\n___ Copiii au făcut un om de zăpadă.\n___ Ilinca a coborât din autobuz.\n___ Copiii au agățat căsuța în nuc.\n___ Ilinca a văzut vrăbiile țopăind pe zăpadă.",
+      "spatiu": 1,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ordinea corectă: 2, 1, 4, 3." },
+        { "puncte": 1, "descriere": "Două întâmplări sunt așezate corect." },
+        { "puncte": 0, "descriere": "Cel mult o întâmplare la locul ei sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "intelegere",
+      "competente": ["3.2"],
+      "lectii": ["2-romana-textul-narativ-personaje"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "De ce au construit copiii căsuța?",
+      "variante": ["ca să se joace în ea de-a casa", "ca păsările să aibă ce mânca iarna", "ca bunicul să-și țină uneltele în ea", "ca să o ia cu ei acasă, la oraș"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „ca păsările să aibă ce mânca iarna”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "vocabular",
+      "competente": ["1.3"],
+      "lectii": ["2-romana-sens-asemanator"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "În text, „vrăbiile s-au adunat gălăgioase”. Cuvântul „gălăgioase” înseamnă:",
+      "variante": ["care fac mult zgomot", "care stau liniștite", "care sunt foarte mici", "care zboară departe"],
+      "corect": 0,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „care fac mult zgomot”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "vocabular",
+      "competente": ["1.3", "2.1"],
+      "lectii": ["2-romana-sens-opus"],
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Scrie câte un cuvânt cu sens opus pentru fiecare cuvânt din text: gros, cald, ultima.",
+      "spatiu": 2,
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Trei cuvinte potrivite (de exemplu: subțire; rece; prima / întâia)." },
+        { "puncte": 2, "descriere": "Două cuvinte potrivite." },
+        { "puncte": 1, "descriere": "Un cuvânt potrivit." },
+        { "puncte": 0, "descriere": "Niciun cuvânt potrivit sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "interpretare",
+      "competente": ["2.4", "3.2"],
+      "lectii": ["2-romana-parerea-mea", "2-romana-textul-narativ-personaje"],
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "La plecare, Ilinca i-a rugat pe bunici să pună semințe în căsuță în fiecare dimineață. Ce arată asta despre Ilinca? Scrie o propoziție.",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Idee potrivită cu textul (de exemplu: Ilinca este grijulie / îi pasă de păsări / nu vrea ca vrăbiile să rămână flămânde), într-o propoziție cu literă mare și punct." },
+        { "puncte": 1, "descriere": "Ideea e potrivită, dar propoziția are greșeli de scriere sau nu e încheiată." },
+        { "puncte": 0, "descriere": "Răspuns nepotrivit cu textul sau lipsă." }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "interpretare",
+      "competente": ["2.4"],
+      "lectii": ["2-romana-parerea-mea"],
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "Ce ți-ar fi plăcut cel mai mult să faci în vacanța Ilincăi? Scrie o propoziție în care să spui și de ce.",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Numește o activitate din text (omul de zăpadă, construirea căsuței, privitul vrăbiilor etc.) și dă un motiv, într-o propoziție corectă, cu literă mare și punct." },
+        { "puncte": 1, "descriere": "Numește activitatea fără motiv, sau propoziția are greșeli." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau fără legătură cu textul." }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "functional",
+      "competente": ["3.1"],
+      "lectii": ["2-romana-textul-informativ"],
+      "tip": "alegere",
+      "text": "t2",
+      "cerinta": "Citește rețeta. Câte ouă sunt necesare pentru biscuiți?",
+      "variante": ["un ou", "două ouă", "trei ouă", "niciun ou"],
+      "corect": 0,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „un ou”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 11,
+      "arie": "functional",
+      "competente": ["3.1", "3.2"],
+      "lectii": ["2-romana-textul-informativ"],
+      "tip": "completare",
+      "text": "t2",
+      "cerinta": "Completează propozițiile cu informații din rețetă.\nBiscuiții se coc ___ minute.\nCuptorul se folosește doar împreună cu ___.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "15 (cincisprezece) minute; un adult." },
+        { "puncte": 1, "descriere": "O singură completare corectă." },
+        { "puncte": 0, "descriere": "Nicio completare corectă sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 12,
+      "arie": "functional",
+      "competente": ["3.1"],
+      "lectii": ["2-romana-textul-informativ"],
+      "tip": "potrivire",
+      "text": "t2",
+      "cerinta": "Unește fiecare ingredient cu cantitatea scrisă în rețetă.",
+      "perechi": [
+        ["făină", "2 căni"],
+        ["miere", "3 linguri"],
+        ["unt", "50 de grame"]
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Toate trei perechile corecte: făină – 2 căni, miere – 3 linguri, unt – 50 de grame." },
+        { "puncte": 2, "descriere": "Două perechi corecte." },
+        { "puncte": 1, "descriere": "O pereche corectă." },
+        { "puncte": 0, "descriere": "Nicio pereche corectă." }
+      ]
+    }
+  ]
+}

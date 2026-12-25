@@ -283,6 +283,8 @@ function copilOut(s) {
     kooli: require('../kooli').profil(s.id),
     setari: SC.pentru(s.id, F.gradeOf(s)),
     timp_bonus: TB.stare(s.id),
+    rapoarte_anuale: require('../raport-cp').trimiseParintelui(s.id),
+    en_de_corectat: require('../en-acasa').clasaEn(s) ? require('../en-acasa').deCorectat(s.id) : null,
   };
 }
 router.get('/eu', (req, res) => {
@@ -675,6 +677,30 @@ router.post('/copii/:id/promisiune/anuleaza', (req, res) => {
   const p = zonaParinte(req);
   if (!Pr.anuleaza(copilul(req, p))) throw new HttpError(404, 'Nu există o promisiune în curs.');
   res.json({ ok: true, promisiune: null });
+});
+// 📋 Raportul anual de evaluare (CP, clasa I), după ce învățătorul l-a trimis părintelui
+router.get('/copii/:id/raport-anual', (req, res) => {
+  const p = zonaParinte(req);
+  res.json({ rapoarte: require('../raport-cp').pentruParinte(copilul(req, p).id) });
+});
+// 📝 Antrenament pentru Evaluarea Națională (clasele a II-a și a IV-a): copilul lucrează, părintele corectează cu baremul
+const ENA = () => require('../en-acasa');
+router.get('/copii/:id/en', (req, res) => res.json(ENA().lista(copilul(req))));
+router.post('/copii/:id/en/:testId', (req, res) => res.json(ENA().porneste(copilul(req), req.params.testId)));
+router.put('/copii/:id/en/incercari/:aid', (req, res) => res.json(ENA().salveaza(copilul(req), req.params.aid, req.body?.raspunsuri, req.body?.secunde)));
+router.post('/copii/:id/en/incercari/:aid/predau', (req, res) => res.json(ENA().preda(copilul(req), req.params.aid, req.body?.raspunsuri, req.body?.secunde)));
+router.get('/copii/:id/en/incercari/:aid', (req, res) => res.json(ENA().pentruCopil(copilul(req), req.params.aid)));
+router.get('/copii/:id/en-parinte', (req, res) => {
+  const p = zonaParinte(req);
+  res.json(ENA().pentruParinte(copilul(req, p)));
+});
+router.get('/copii/:id/en-parinte/:aid', (req, res) => {
+  const p = zonaParinte(req);
+  res.json(ENA().corectare(copilul(req, p), req.params.aid));
+});
+router.put('/copii/:id/en-parinte/:aid', (req, res) => {
+  const p = zonaParinte(req);
+  res.json(ENA().puncteaza(copilul(req, p), req.params.aid, req.body?.puncte));
 });
 router.get('/copii/:id/raport', (req, res) => {
   const p = zonaParinte(req);
