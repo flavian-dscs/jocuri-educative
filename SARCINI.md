@@ -76,7 +76,8 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
      - [x] Decizii 4 (ale noastre, de confirmat cu o școală): modelele de adeverință sunt ale aplicației, nu formulare oficiale;
        numerotarea pe an calendaristic; la un rând se pot schimba toate în afară de număr, dată și tip; la rândul unei adeverințe
        rămân și emitentul și conținutul; cel mult 40 de adeverințe deodată; nimic nu se șterge.
-     - [ ] De făcut 4: registrul și un model de adeverință de la o școală parteneră, ca să potrivim coloanele și textele.
+     - [ ] De făcut 4: Flavian trimite un model de adeverință (și, dacă are, registrul) de la o școală (25.12: „pune pe listă cu
+       adeverința model, ca să îți trimit”); după el potrivim textele modelelor și coloanele registrului.
      - Nu facem: acte de studii, adeverințe pentru personal (doar după EduSAL, dacă se cere), importul din SIIIR (doar cu
        documentația oficială).
   5. Raportul învățării pentru director (intern + pentru inspectorat, fără nume, grupuri sub 5 ascunse) gata pe 11.06.2027.
