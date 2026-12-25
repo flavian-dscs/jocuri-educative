@@ -2,6 +2,16 @@
 
 Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul lucrurilor de făcut.
 
+## 📣 Planul de marketing (cerut pe 25 decembrie 2026, pornim pe 11 ianuarie 2027)
+- Documentul: „Planul de marketing sKOOLplay, din 11 ianuarie 2027” (https://claude.ai/artifact/1dVKDieLPKH9TwP7qEJiYA).
+- Decizii propuse: intrăm prin învățătoare (45 de zile gratuit), reclame 3.000 lei/lună în ian–feb ca test, campania mare în aug–sep;
+  măsurăm conturile care predau 3 lecții, nu click-urile; fără Pixel/Analytics în aplicație (politica promite „fără cookie-uri de urmărire”),
+  ci coduri UTM salvate la cont + „De unde ați aflat de noi?”; nicio reclamă către copii.
+- [ ] Până pe 10 ianuarie (eu, după OK): robots.txt, sitemap.xml, titlul și descrierea paginii pentru acasă, UTM la crearea contului,
+  întrebarea „De unde ați aflat de noi?” (cu manualul), 10 clipuri de 30 de secunde cu textele postărilor.
+- [ ] Flavian, pe 11 ianuarie: pagina de Facebook, Instagram, TikTok (același nume), Google Search Console, Meta Business; bugetul de reclame.
+- [ ] Mai târziu: paginile publice pe clase, materii și lecții (SEO); adresa principală de marcă; imaginea de distribuire 1200 × 630.
+
 ## 📈 Analiza de piață pentru școli (cerută pe 25 decembrie 2026)
 - Făcută ca document: „sKOOLplay pentru școli: analiză de piață și ce mai putem aduce” (https://claude.ai/artifact/8KJ9nLyZ9GC8tmhDCcHTiD).
 - Concluzia: nu concurăm pe catalog (SIIIR e obligatoriu și gratuit din 2025–2026), ci luăm de pe umerii profesorilor și ai directorului documentele pe care oricum le predau.
