@@ -211,7 +211,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
-### v132 (încă nepublicată)
+### v132 (publicată pe 25 decembrie 2026)
 - **🎯 Evaluarea Națională II și IV: teste de antrenament, barem și raport pe itemi** (modulul 1 din „Cele cinci module pentru
   școli”, OK-ul lui Flavian din 25.12.2026). Pagina `/clasa/:id/evaluare-nationala`, în meniul **Clasa mea**, doar la clasele
   a II-a și a IV-a. Probele după metodologia EN (OME 6.405/2025): la a II-a scris, citit, matematică și explorarea mediului
