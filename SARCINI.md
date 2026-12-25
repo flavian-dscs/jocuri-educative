@@ -2,6 +2,16 @@
 
 Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul lucrurilor de făcut.
 
+## 📈 Analiza de piață pentru școli (cerută pe 25 decembrie 2026)
+- Făcută ca document: „sKOOLplay pentru școli: analiză de piață și ce mai putem aduce” (https://claude.ai/artifact/8KJ9nLyZ9GC8tmhDCcHTiD).
+- Concluzia: nu concurăm pe catalog (SIIIR e obligatoriu și gratuit din 2025–2026), ci luăm de pe umerii profesorilor și ai directorului documentele pe care oricum le predau.
+- [ ] Așteaptă OK-ul lui Flavian pentru primele cinci, în ordine: antrenament Evaluarea Națională II și IV (barem, raport pe itemi, gata în martie 2027);
+  ciorna raportului anual de la CP; evaluarea inițială și finală; registrul de intrări-ieșiri și adeverințele; raportul învățării pentru director.
+- [ ] Mai târziu: planificarea calendaristică (pentru septembrie 2027), calendarul directorului, dosarul pentru evaluare și RAEI,
+  procese-verbale CA/CP, cereri online de la părinți, achiziții directe, inventarul anual, mesaje către părinți, curs de formare acreditat.
+- Reguli: importul în SIIIR doar după documentația oficială; ciornele pe structura încărcată de școală, nu formulare ghicite;
+  prețurile concurenților sunt din rezultatele căutării, de verificat înainte de orice ofertă.
+
 ## 🇷🇴 Povești adevărate (cerute pe 24 decembrie 2026)
 Flavian: „povești din întâmplări reale… despre daci, despre romani… nu ca o lecție, ci ca o poveste… imagini animate…
 de la clasa pregătitoare până la clasa 4… 10 pentru fiecare materie… istorie, geografie, agricultură, păduri, faună, plante”.
