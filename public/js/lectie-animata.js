@@ -40,7 +40,7 @@ let COPIL_OFFLINE = null; // copilul de acasă, când lecția s-a deschis fără
 const apiCopil = (url, body) =>
   fetch(`/api/familie/copii/${COPIL}${url}`, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : undefined).then(async (r) => {
     const d = await r.json().catch(() => ({}));
-    if (!r.ok) throw Object.assign(new Error(d.error || 'A apărut o eroare.'), { status: r.status });
+    if (!r.ok) throw Object.assign(new Error(d.error || ([502, 503, 504].includes(r.status) ? 'Aplicația se actualizează chiar acum. Mai încearcă peste un minut.' : 'A apărut o eroare.')), { status: r.status });
     return d;
   });
 const linkAcasa = () => `/familie?copil=${COPIL}`;

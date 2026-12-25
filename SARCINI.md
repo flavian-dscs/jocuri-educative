@@ -2,6 +2,41 @@
 
 Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul lucrurilor de făcut.
 
+## 🇷🇴 Povești adevărate (cerute pe 24 decembrie 2026)
+Flavian: „povești din întâmplări reale… despre daci, despre romani… nu ca o lecție, ci ca o poveste… imagini animate…
+de la clasa pregătitoare până la clasa 4… 10 pentru fiecare materie… istorie, geografie, agricultură, păduri, faună, plante”.
+Decizii (ale mele, cum a cerut „tu să decizi dificultatea”): 6 teme × 10 povești, câte 2 pe temă la fiecare clasă; CP 5 pagini
+și 3 întrebări → clasa a IV-a 8 pagini și 5 întrebări; totul adevărat (legendele numite legende), fără sânge, bătălii povestite
+blând; scene desenate în cod (fundaluri + personaje emoji animate), fără chipuri de oameni reali; doar acasă, deocamdată.
+- [x] 60 de povești: istorie, geografie, agricultură, păduri, faună, plante (`public/js/adevarate/`)
+- [x] Fila **🇷🇴 Adevărate** la Povești, scene animate, întrebări, steluțe și bănuți, „💡 Știai că?”; test; manual (v131)
+- [ ] (25.12) Extindere cerută: toată istoria românilor în ordinea timpului (40), istoria lumii (30), Biblia și credințele
+  lumii (20), „Cum funcționează?” (20); la final „Răspund la întrebări” sau „Doar am ascultat”. Flavian a dat ca
+  inspirație paginile de Facebook Povăstorie, Paladin și „Stai cum” (Facebook nu se poate deschide de aici: poate trimite
+  capturi; conținutul rămâne scris de noi, original)
+- [ ] (după ce le vede Flavian) desene adevărate pentru scene, în locul celor din cod, dacă le vrea
+- [ ] (de discutat) aceleași povești și la școală, în „Povești” pentru clasă
+- [ ] (după publicare) vocea se face la prima ascultare și costă credite ElevenLabs: de urmărit consumul
+
+## 🎙️ Vocea poveștilor (cerută pe 24 decembrie 2026)
+
+- [ ] Flavian: „vocea lui Kooli din povești e monotonă; trebuie o voce blândă, caldă, mai în vârstă, de femeie și de
+  bărbat”. Poveștile pornesc acum cu vocea lui Kooli (Dede, cu setările vioaie ale replicilor scurte); în cititor se pot
+  alege deja Povestitoarea (Amalia) și Povestitorul (Leon Ciobanu). **Kooli rămâne o alegere și nu se șterge nimic din
+  ce s-a înregistrat** (cerut de Flavian).
+  - [x] Mostre de ~1 min din „Ariciul Tudorel și frunza cea moale”: Leon Ciobanu, Vasile Poenaru, Amalia, Corina Ioana
+    (o generare pe voce, 4 × 380 de credite).
+  - [x] Flavian nu le-a plăcut; i-am trimis 20 de mostre scurte gratuite (10 bărbați, 10 femei) din biblioteca de voci.
+  - [x] Mostre cu povestea pentru alegerea lui: Liliana Pop (femeie), Ciprian Pop, Geo, Daniel (bărbați); 4 × 380 de credite.
+  - [x] **Bărbat: Geo** (`flT7eoDJclYSobTEQL4e`), ales de Flavian pe 24.12.
+  - [x] Femeie: îi place Liliana Pop (`m8sibQncdwugUFYz7HhA`); a cerut 5 voci asemănătoare ca să compare: ElaR, Ioana,
+    Anca, Mădălina, Ama (5 × 380 de credite).
+  - [x] **Femeie: Anca** (`GRHbHyXbUO8nF4YexVTa`), aleasă de Flavian pe 24.12 („îmi place mai mult decât Liliana Pop”).
+  - [x] Anca = Povestitoarea (P), Geo = Povestitorul (B); Povestitoarea citește implicit; Kooli rămâne alegere (v131).
+  - [ ] De verificat pe live, după publicare: dacă cheia serverului nu are vocile în cont, ElevenLabs le refuză
+    („Add to my voices” pentru Anca și Geo).
+  - Limita noastră de credite ElevenLabs: ridicată de Flavian de la 5.950.000 la 6.000.000 (24.12).
+
 ## 🆕 Cerute de Flavian în seara de 23 decembrie (după publicarea v128)
 - [x] **„⬇️ Toate orele” (Plata cu ora) a blocat aplicația** („stă în gând”, apoi „litere chinezești”). Cauza: butoanele
   de descărcare erau linkuri simple spre `/api/…csv`; serverul răspunde în 1–8 ms, dar unde `download` nu e respectat
@@ -62,8 +97,14 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   - [x] Contractul cu școala + anexele GDPR (`docs/contract-scoli/`, arhiva Word cu `scripts/contract-scoli.py`).
   - [ ] Flavian completează formularul „Date de completat” (IBAN, reprezentant, emailuri, prețuri) → `date-furnizor.json`.
   - [ ] Jurist: citește contractul și confirmă citările pe textul oficial (legislatie.just.ro era căzut pe 24.12.2026).
-  - [ ] Înregistrare SEAP/SICAP + catalogul cu pachetele; copie de siguranță în afara serverului (UE); model DPIA și
-    informarea pentru părinți.
+  - [ ] Înainte de primul contract (Flavian, 24.12):
+    - [ ] Înregistrare SEAP/SICAP + pachetele în catalog: o face firma, cu semnătura electronică calificată; pașii, textele
+      de copiat și codurile CPV de confirmat sunt în `docs/contract-scoli/14-intern-catalog-seap.md`.
+    - [x] Copia criptată în alt loc din UE: codul e gata (`server/copie-externa.js`, `docs/copie-externa.md`).
+    - [ ] Flavian alege furnizorul de stocare din UE, face găleata și cheile și pune variabilele `BACKUP_S3_*` și
+      `BACKUP_CHEIE` în Render (eu nu umblu la render.yaml și nu văd chei); apoi furnizorul intră în Anexa 5 și în Politica
+      de confidențialitate.
+    - [x] Model DPIA pentru școli (`12-model-dpia-scoala.md`) și informarea pentru părinți (`13-informare-parinti.md`).
   - [x] Termeni + Politica de confidențialitate: documentele PRIMII pot ajunge la Anthropic (persoană împuternicită
     secundară); de verificat de un jurist și de pus o clauză în contractul cu școala (v130).
   - [x] Sălile pe bucăți de câte 50: primele 50 la deschidere, următoarele la derulare (v130; `scripts/muzeu-bucati.mjs`,
@@ -75,7 +116,9 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     `docs/prompt-muzeu-poze/` (README cu regula de stil și comprimarea: 640×640, WebP, ZIP pe grup; un fișier pe sală,
     grupuri de câte 5), refăcut cu `node scripts/prompt-muzeu-poze.mjs` (sare peste cele care au deja desen).
   - [ ] Desenele, de la Flavian (ChatGPT), puse cu `node scripts/muzeu-importa-poze.mjs <sala> <arhiva.zip>` (verifică
-    WebP, 640×640, sub 250 KB, numele exponatului; reface `imagini.json`).
+    WebP, 640×640, sub 250 KB, numele exponatului; reface `imagini.json` și miniaturile de 160 px).
+    - [x] 🌿 Plante: 192 primite pe 24.12 (39 de arhive), toate bune → 204/204.
+    - [ ] Mai lipsesc 1.307: dinozauri 171, animale 188, spațiu 192, roci 189, invenții 188, arheologie 188, satul 191.
   - [ ] Vocea lui Kooli pentru faptele noi, după 18 ian. (credite). (Înainte: 8 săli, 124 de exponate.) Doar lucruri
   reale, verificabile (la dinozauri doar specii care au existat; unde nu sunt destule reale, nu inventăm). Textele pentru
   copii, ca cele de acum; vocea lui Kooli pentru exponatele noi după 18 ian. (credite).

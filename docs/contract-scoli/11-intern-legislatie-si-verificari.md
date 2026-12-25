@@ -24,10 +24,10 @@ Citările de mai jos au fost verificate pe 24 decembrie 2026 doar din surse secu
 
 ## De făcut de noi, înainte de prima semnare
 
-- [ ] **Catalogul SEAP/SICAP:** ne înregistrăm ca operator economic și publicăm pachetele în catalogul electronic, ca școlile să ne poată cumpăra prin achiziție directă.
-- [ ] **Copia de siguranță în afara serverului:** acum copiile zilnice stau pe același disc cu baza de date. Adăugăm o copie criptată, tot în UE, într-un alt loc.
-- [ ] **Evaluarea de impact (DPIA):** pregătim un model de DPIA pentru școli. Platforma înregistrează sistematic răspunsurile unor minori, deci multe școli vor trebui să o facă (Decizia ANSPDCP nr. 174/2018, lit. d).
-- [ ] **Modelul de informare pentru părinți** (art. 8 pct. 3 din contract): o pagină pe care școala o trimite părinților.
+- [ ] **Catalogul SEAP/SICAP:** ne înregistrăm ca operator economic și publicăm pachetele în catalogul electronic, ca școlile să ne poată cumpăra prin achiziție directă. Pașii și textele pachetelor sunt în nota 14; înregistrarea o face reprezentantul firmei, cu semnătura electronică calificată.
+- [ ] **Copia de siguranță în afara serverului:** platforma o face deja (o copie criptată AES-256 pe zi, trimisă într-o stocare S3 din UE; `docs/copie-externa.md`). Mai rămâne de ales furnizorul, de făcut găleata și cheile, de pus variabilele în Render și de trecut furnizorul în Anexa 5 (formularul 09).
+- [x] **Evaluarea de impact (DPIA):** modelul pentru școli e documentul 12. Platforma înregistrează sistematic răspunsurile unor minori, deci multe școli vor trebui să o facă (Decizia ANSPDCP nr. 174/2018, lit. d).
+- [x] **Modelul de informare pentru părinți** (art. 8 pct. 3 din contract): documentul 13.
 - [ ] **Registrul nostru de prelucrări** ca persoană împuternicită (art. 30 alin. (2) GDPR) și angajamentele de confidențialitate semnate de echipă.
 
 ## De verificat de jurist

@@ -57,6 +57,10 @@ const CSS = `
 .mz { max-width:760px; margin:0 auto; display:flex; flex-direction:column; gap:14px; }
 .mz-sus { display:flex; align-items:center; gap:10px; justify-content:space-between; }
 .mz-sus h1 { margin:0; font-size:1.35rem; }
+.mz-nav { display:flex; align-items:center; justify-content:space-between; gap:10px; margin:-4px 0 12px; }
+.mz-nav .f-btn { min-width:56px; font-size:1.2rem; }
+.mz-nav .mz-urm { margin:0; padding:10px 18px; font-size:1.05rem; width:auto; }
+.mz-nav button:disabled { opacity:.35; }
 .mz-hol { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:12px; }
 .mz-sala { border:0; border-radius:20px; padding:16px 12px; text-align:center; font:inherit; cursor:pointer; color:#fff; background:linear-gradient(160deg,#16a34a,#065f46); box-shadow:0 5px 0 rgba(0,0,0,.2); display:grid; gap:4px; }
 .mz-sala .ic { font-size:2.6rem; }
@@ -263,8 +267,8 @@ const areImagine = (im, sala, id) => im[sala]?.has(id);
 
 // fiecare exponat are ilustrația lui (640×640, webp), în public/img/muzeu/<sala>/<exponat>.webp; altfel emoji-ul
 const cuPoza = (id, im) => (id === 'dinozauri'
-  ? (sp) => ({ img: areImagine(im, 'dinozauri', sp.id) ? `/img/muzeu/dinozauri/${sp.id}.webp` : null, ...sp })
-  : (x) => ({ img: areImagine(im, id, x.id) ? `/img/muzeu/${id}/${x.id}.webp` : null, ...x }));
+  ? (sp) => ({ img: areImagine(im, 'dinozauri', sp.id) ? `/img/muzeu/dinozauri/${sp.id}.webp` : null, mic: areImagine(im, 'dinozauri', sp.id) ? `/img/muzeu/dinozauri/mic/${sp.id}.webp` : null, ...sp })
+  : (x) => ({ img: areImagine(im, id, x.id) ? `/img/muzeu/${id}/${x.id}.webp` : null, mic: areImagine(im, id, x.id) ? `/img/muzeu/${id}/mic/${x.id}.webp` : null, ...x }));
 
 /**
  * Sala, încărcată pe bucăți: { id, info (nume, categorii, total, bucati…), exponate (cele venite până acum, aceeași listă
@@ -290,6 +294,59 @@ async function maiMulte(S) {
     .finally(() => { S.inCurs = null; });
   await S.inCurs;
   return true;
+}
+/** Filtrul ales în fiecare sală (de grila ei), ca butoanele ◀ ▶ de pe fișă să meargă prin aceleași exponate. */
+const FILTRU_NAV = {};
+/** Exponatul de dinainte (pas -1) sau de după (pas 1) x, în ordinea sălii și cu filtrul ales; aduce bucăți dacă e nevoie. */
+async function vecin(S, x, pas) {
+  const ok = FILTRU_NAV[S.id]?.() || (() => true);
+  for (;;) {
+    const lista = S.exponate.filter(ok);
+    const i = lista.findIndex((e) => e.id === x.id);
+    const j = i + pas;
+    if (i >= 0 && j >= 0 && j < lista.length) return lista[j];
+    if (i < 0 || pas < 0 || !S.maiSunt()) return null;
+    await maiMulte(S);
+  }
+}
+/** Rândul ◀ Înapoi · „3 din 204” · Următorul ▶ de pe fișă; se poate și glisa pe fișă, stânga/dreapta. */
+function navFisa(S, x, deschideFisa, inainte = () => {}) {
+  const ok = FILTRU_NAV[S.id]?.() || (() => true);
+  const lista = S.exponate.filter(ok);
+  const i = lista.findIndex((e) => e.id === x.id);
+  const toti = lista.length === S.exponate.length && S.info?.total;
+  const ultim = i < 0 || (i === lista.length - 1 && !S.maiSunt());
+  const mergi = async (pas, btn) => {
+    if (btn) btn.disabled = true;
+    try {
+      const y = await vecin(S, x, pas);
+      if (y) (inainte(), deschideFisa(y));
+      else if (btn) btn.disabled = pas < 0 || !S.maiSunt();
+    } catch {
+      if (btn) btn.disabled = false;
+    }
+  };
+  const inapoi = h('button', { class: 'f-btn alb', disabled: i <= 0 ? '' : null, 'aria-label': 'Exponatul de dinainte', onclick: (e) => mergi(-1, e.currentTarget) }, '◀');
+  const urm = h('button', { class: 'btn-mare mz-urm', disabled: ultim ? '' : null, onclick: (e) => mergi(1, e.currentTarget) }, 'Următorul ▶');
+  const rand = h('div', { class: 'mz-nav' }, inapoi, h('span', { class: 'f-mic' }, i >= 0 ? (toti ? `${i + 1} din ${S.info.total}` : `${i + 1} din ${lista.length}${S.maiSunt() ? '+' : ''}`) : ''), urm);
+  // glisatul pe fișă: cel puțin 60 px pe orizontală, mai mult decât pe verticală
+  let x0 = null;
+  let y0 = 0;
+  const glisa = (card) => {
+    card.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    card.addEventListener('touchend', (e) => {
+      if (x0 == null) return;
+      const dx = e.changedTouches[0].clientX - x0;
+      const dy = e.changedTouches[0].clientY - y0;
+      x0 = null;
+      if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+        if (dx < 0 && !urm.disabled) mergi(1, urm);
+        else if (dx > 0 && !inapoi.disabled) mergi(-1, inapoi);
+      }
+    }, { passive: true });
+    return card;
+  };
+  return { rand, glisa };
 }
 async function toateExponatele(S) {
   while (await maiMulte(S));
@@ -345,7 +402,8 @@ const EMOJI = { teropod: '🦖', 'reptilă marină': '🦎', pterozaur: '🪽' }
 export function poza(sp, px = 64, mare = false) {
   const lat = sp.img && mare ? px * 1.7 : px * 1.15; // ilustrația, pe fișă, mai mare decât emoji-ul
   const el = h('span', { class: `mz-poza ${mare ? 'mare' : ''}`, style: { fontSize: `${px}px`, width: `${sp.img ? lat : px * 1.2}px`, height: `${sp.img ? lat : px * 1.15}px` } });
-  if (sp.img) el.append(h('img', { src: sp.img, alt: sp.nume_scurt || sp.nume, loading: 'lazy', decoding: 'async', style: { width: `${lat}px`, height: `${lat}px`, objectFit: 'cover', borderRadius: `${Math.max(6, Math.round(lat * 0.1))}px`, boxShadow: mare ? '0 4px 14px rgba(0,0,0,.18)' : '' } }));
+  // în grilă (poza mică) e destulă miniatura de 160 px; pe fișă, desenul întreg
+  if (sp.img) el.append(h('img', { src: (!mare && lat <= 110 && sp.mic) || sp.img, alt: sp.nume_scurt || sp.nume, loading: 'lazy', decoding: 'async', style: { width: `${lat}px`, height: `${lat}px`, objectFit: 'cover', borderRadius: `${Math.max(6, Math.round(lat * 0.1))}px`, boxShadow: mare ? '0 4px 14px rgba(0,0,0,.18)' : '' } }));
   else if (sp.emoji) el.append(h('span', {}, sp.emoji)); // exponatele celorlalte săli
   else el.append(h('span', { style: { filter: `hue-rotate(${hash(sp.id) % 360}deg) saturate(1.2)`, transform: sp.grup === 'teropod' || hash(sp.id) % 2 ? 'scaleX(-1)' : '' } }, EMOJI[sp.grup] || '🦕'));
   return el;
@@ -518,6 +576,7 @@ async function salaDinozauri(c, u, s = { id: 'dinozauri', icon: '🦖', nume: 'D
   const vitrina = st.sali.find((s) => s.id === 'dinozauri').vitrina;
   const filtre = h('div', { class: 'mz-filtre' });
   const potrivit = () => (sp) => ({ toti: true, romania: sp.din_romania, carnivor: sp.dinozaur && sp.hrana === 'carnivor', ierbivor: sp.dinozaur && sp.hrana === 'ierbivor', nu: !sp.dinozaur }[filtru]);
+  FILTRU_NAV.dinozauri = potrivit;
   const G = grilaPeBucati(S, potrivit, (sp) => h('button', { class: `mz-exp ${vitrina[sp.id] ? 'vazut' : ''}`, onclick: () => fisa(c, u, sp, toate) },
     sp.din_romania ? h('span', { class: 'ro' }, '🇷🇴') : null, poza(sp, 46), h('small', {}, sp.nume_scurt),
     h('span', { class: 'st' }, vitrina[sp.id] ? '⭐'.repeat(vitrina[sp.id]) : '·')));
@@ -564,9 +623,11 @@ function fisa(c, u, sp, toate) {
     ['⭐ Superputerea', sp.superputere],
   ].filter(Boolean);
   const spune = () => Kooli.spuneText(`${sp.nume}. Numele înseamnă: ${sp.inseamna}.`).catch?.(() => {});
+  const N = navFisa(salaDate('dinozauri'), sp, (y) => fisa(c, u, y, toate), () => (Kooli.cititor.opreste(), opresteSunetSpecie()));
   u.pagina(h('div', { class: 'mz' },
     h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => (Kooli.cititor.opreste(), opresteSunetSpecie(), salaDinozauri(c, u)) }, '← Sala'), h('span', {}), h('button', { class: 'f-btn alb', 'aria-label': 'Ascultă', onclick: spune }, '🔊')),
-    h('section', { class: 'f-card mz-fisa' },
+    N.glisa(h('section', { class: 'f-card mz-fisa' },
+      N.rand,
       h('div', { class: 'mz-cu-sunet', title: 'Atinge-l ca să-l auzi', onclick: () => cantaSpecia(sp) }, poza(sp, 120, true)),
       h('h1', {}, sp.nume_scurt, sp.din_romania ? ' 🇷🇴' : ''),
       h('div', { class: 'pron' }, `${sp.nume} · se citește: ${sp.pronuntie}`),
@@ -578,7 +639,7 @@ function fisa(c, u, sp, toate) {
       h('div', { class: 'f-rand-btn' },
         h('button', { class: 'btn-mare alb', onclick: () => cantaSpecia(sp) }, '🦖 Cum se auzea?'),
         h('button', { class: 'btn-mare', onclick: () => (opresteSunetSpecie(), poveste(c, u, sp, toate)) }, '▶ Povestea lui')),
-      h('p', { class: 'f-mic' }, '👂 Nimeni n-a auzit un dinozaur. Cercetătorii cred că mulți „vorbeau” cu gura închisă, ca păsările și crocodilii de azi; sunetul e închipuit după ei.'))));
+      h('p', { class: 'f-mic' }, '👂 Nimeni n-a auzit un dinozaur. Cercetătorii cred că mulți „vorbeau” cu gura închisă, ca păsările și crocodilii de azi; sunetul e închipuit după ei.')))));
   if (!Kooli.citesteSingur(c)) setTimeout(spune, 400);
 }
 
@@ -649,6 +710,7 @@ async function salaMuzeu(c, u, id, s = null) {
   const optiuni = [['toti', 'Toate'], ...(S.info.din_romania ? [['romania', '🇷🇴 Din România']] : []), ...d.categorii];
   filtruSala[id] ??= 'toti';
   const potrivit = () => (x) => (filtruSala[id] === 'toti' ? true : filtruSala[id] === 'romania' ? x.din_romania : x.categorie === filtruSala[id]);
+  FILTRU_NAV[id] = potrivit;
   const G = grilaPeBucati(S, potrivit, (x) => h('button', { class: `mz-exp ${vitrina[x.id] ? 'vazut' : ''}`, onclick: () => fisaMuzeu(c, u, d, x) },
     x.din_romania ? h('span', { class: 'ro' }, '🇷🇴') : null, poza(x, 46), h('small', {}, x.nume),
     h('span', { class: 'st' }, vitrina[x.id] ? '⭐'.repeat(vitrina[x.id]) : '·')));
@@ -669,16 +731,18 @@ function fisaMuzeu(c, u, d, x) {
   const spune = () => Kooli.spuneText(x.nume).catch?.(() => {});
   const cuSunet = areSunetMuzeu(d.id, x.id);
   const canta = () => cantaExponat(d.id, x);
+  const N = navFisa(salaDate(d.id), x, (y) => fisaMuzeu(c, u, d, y), () => (Kooli.cititor.opreste(), opresteSunetSpecie()));
   u.pagina(h('div', { class: 'mz' },
     h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => (Kooli.cititor.opreste(), opresteSunetSpecie(), salaMuzeu(c, u, d.id)) }, '← Sala'), h('span', {}), h('button', { class: 'f-btn alb', 'aria-label': 'Ascultă', onclick: spune }, '🔊')),
-    h('section', { class: 'f-card mz-fisa' },
+    N.glisa(h('section', { class: 'f-card mz-fisa' },
+      N.rand,
       cuSunet ? h('div', { class: 'mz-cu-sunet', title: 'Atinge ca să-l auzi', onclick: canta }, poza(x, 120, true)) : h('div', {}, poza(x, 120, true)),
       h('h1', {}, x.nume, x.din_romania ? ' 🇷🇴' : ''),
       h('div', { class: 'mz-date' }, ...x.date.map(([t, v]) => h('div', {}, h('b', {}, t), h('span', {}, v)))),
       d.id === 'spatiu' && cuSunet ? h('p', { class: 'f-mic' }, '👂 În spațiu nu se aude nimic, fiindcă acolo nu e aer. Sunetul e de pe Pământ, la plecarea rachetei, sau dinăuntrul stației, unde astronauții au aer.') : null,
       h('div', { class: 'f-rand-btn' },
         cuSunet ? h('button', { class: 'btn-mare alb', onclick: canta }, '🔉 Cum se aude?') : null,
-        h('button', { class: 'btn-mare', onclick: () => (opresteSunetSpecie(), povesteMuzeu(c, u, d, x)) }, '▶ Află mai multe')))));
+        h('button', { class: 'btn-mare', onclick: () => (opresteSunetSpecie(), povesteMuzeu(c, u, d, x)) }, '▶ Află mai multe'))))));
   if (!Kooli.citesteSingur(c)) setTimeout(spune, 400);
 }
 

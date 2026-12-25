@@ -1,4 +1,4 @@
-# 🏛️ Muzeul meu: promptul pentru desenele care lipsesc (1499)
+# 🏛️ Muzeul meu: promptul pentru desenele care lipsesc (1307)
 
 Pentru ChatGPT (cu generare de imagini și cu Python/analiză de date pornite). ChatGPT face desenele **și le comprimă**:
 640×640, WebP, câte o arhivă ZIP pe grup, cu numele exacte ale fișierelor. Le pun în aplicație cu
@@ -8,13 +8,13 @@ Pentru ChatGPT (cu generare de imagini și cu Python/analiză de date pornite). 
 |---|---|---|
 | 🦖 [Lumea dinozaurilor](dinozauri.md) | 171 | 35 |
 | 🐾 [Animalele lumii](animale.md) | 188 | 38 |
-| 🌿 [Lumea plantelor](plante.md) | 192 | 39 |
+| 🌿 [Lumea plantelor](plante.md) | 0 | 0 |
 | 🏺 [Arheologia](arheologie.md) | 188 | 38 |
 | 🚀 [Spațiul](spatiu.md) | 192 | 39 |
 | 💎 [Roci și cristale](roci.md) | 189 | 38 |
 | 🏡 [Satul de demult](satul.md) | 191 | 39 |
 | 💡 [Invențiile](inventii.md) | 188 | 38 |
-| **Total** | **1499** | |
+| **Total** | **1307** | |
 
 ## Pașii
 

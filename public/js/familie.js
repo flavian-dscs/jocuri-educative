@@ -69,16 +69,26 @@ const card = (...k) => h('section', { class: 'f-card' }, ...k);
 const min = (sec) => Math.max(0, Math.ceil(sec / 60));
 Kooli.configureaza({ api: (url, body, method) => api(url, body, method) });
 
+// 502/503/504 fără mesaj de la noi: serverul repornește (o actualizare durează cam un minut)
+const SE_ACTUALIZEAZA = 'Aplicația se actualizează chiar acum. Mai încearcă peste un minut.';
+const inActualizare = (status, d) => [502, 503, 504].includes(status) && !d?.error;
 async function api(url, body, method) {
+  const fel = method || (body ? 'POST' : 'GET');
   let r;
-  try {
-    r = await fetch(`/api/familie${url}`, { method: method || (body ? 'POST' : 'GET'), headers: body ? { 'Content-Type': 'application/json' } : {}, body: body ? JSON.stringify(body) : undefined });
-  } catch {
-    throw new Error('Nu e conexiune la internet. Verifică și încearcă din nou.');
+  let d;
+  // o citire (GET) se reîncearcă singură de câteva ori, cât timp serverul repornește; o trimitere nu, ca să nu se dubleze
+  for (let incercare = 0; ; incercare++) {
+    try {
+      r = await fetch(`/api/familie${url}`, { method: fel, headers: body ? { 'Content-Type': 'application/json' } : {}, body: body ? JSON.stringify(body) : undefined });
+    } catch {
+      throw new Error('Nu e conexiune la internet. Verifică și încearcă din nou.');
+    }
+    d = await r.json().catch(() => ({}));
+    if (!(fel === 'GET' && inActualizare(r.status, d) && incercare < 4)) break;
+    await new Promise((ok) => setTimeout(ok, 1500 * (incercare + 1)));
   }
-  const d = await r.json().catch(() => ({}));
   if (!r.ok) {
-    const e = new Error(d.error || 'A apărut o eroare.');
+    const e = new Error(d.error || (inActualizare(r.status, d) ? SE_ACTUALIZEAZA : 'A apărut o eroare.'));
     e.status = r.status;
     throw e;
   }
@@ -6615,7 +6625,9 @@ async function acasa(c, mesaj, deschideLectia = null, nivel = null) {
   try {
     [d] = await Promise.all([drumul(c), incarcaCufar(c)]);
   } catch (e) {
-    return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: cineInvata }, '← Înapoi'))));
+    return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' },
+      h('button', { class: 'f-btn', onclick: () => acasa(c, mesaj, deschideLectia, nivel) }, '🔄 Încearcă din nou'),
+      h('button', { class: 'f-btn alb', onclick: cineInvata }, '← Înapoi'))));
   }
   c.noapte = d.noapte || null;
   c.ramas = d.ramas; // 0 = s-a terminat timpul de azi: și poveștile, muzeul sau animăluțele așteaptă până mâine

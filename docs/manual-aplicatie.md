@@ -98,6 +98,8 @@ aplicația.”
    - Raportarea
 5. **Biroul școlii (secretariat, contabilitate, personal de proiect)**: vezi articolele de mai jos
    - 💼 Unde sunt în meniu: grupurile „Biroul școlii” și „Contabilitate”, filele de sus (`birou-meniu-grupuri`, v129)
+   - 📚 Cine citește poveștile acasă și cum se schimbă vocea (`familie-povesti-voce`, v131)
+   - 🇷🇴 Poveștile adevărate: istoria românilor și a lumii, natura României, Biblia și credințele, cum funcționează lucrurile (`familie-povesti-adevarate`, v131)
    - 📚 Datele de exemplu din Contabilitate: ce sunt, banda, cine le pune și le șterge (`birou-date-exemplu`, v129)
    - 🗄️ Documentele biroului: încărcarea pe categorii și luni, categoriile proprii (`birou-documente-birou`,
      `birou-documente-categorii`)
@@ -204,6 +206,52 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
      „🏠 Aplicația pentru acasă”.
 
 ## Ce e nou
+
+### v131 (publicată pe 25 decembrie 2026)
+- **🇷🇴🌍 Povești adevărate** (Flavian, 24.12: „povești din întâmplări reale… despre daci, despre romani… geografie, munți,
+  câmpii, agricultură, pădurile, fauna, plantele României… câte 10 pe materie”; 25.12: „cronologic toată istoria noastră”,
+  plus cultură generală despre lume — războaiele mondiale, imperii, colonii, America —, religii și Biblia, explicații de
+  tipul „cum funcționează”, cu întrebări la final sau doar de ascultat): în aplicația de acasă, **📚 Povești → 🇷🇴 Adevărate**,
+  9 teme, 160 de povești: Istoria românilor (40, de la Peștera cu Oase la 1989 și UE), Munți, ape și câmpii, Câmpul și ograda,
+  Pădurile, Animalele, Plantele României (câte 10), Istoria lumii (30), Biblia și credințele lumii (20), Cum funcționează? (20).
+  Mărimea după clasă (CP: 5 pagini, 3 întrebări; I: 6 și 4; II: 7 și 5; III–IV: 8 și 5). Ecranul: temele ca cartonașe; în temă,
+  clasa sau „🕰️ Toate, în ordinea timpului” (istoria are `an` și `ord`). Datele în `public/js/adevarate/` (o temă poate avea
+  mai multe fișiere: `fisiere` în `index.js`, încărcate la cerere). Scenele sunt desenate în cod (`adevarate/scene.js`:
+  21 de fundaluri SVG — munte, mare, cetate, castel, biserică, deșert, spațiu, atelier… — și personaje emoji care se mișcă:
+  `'@munte 🐐^ 🪨'`), stilurile `.ad-*` în `familie.html`. La sfârșit: „💡 Știai că?” și alegerea **❓ Răspund la întrebări**
+  (aceleași steluțe și bănuți ca la cărți, prin `/copii/:id/povesti`) sau **🎧 Doar am ascultat**. Vocea
+  (Povestitoarea/Povestitorul/Kooli) se face pe server la prima ascultare. Cititorul nu mai taie „2.600 de ani” în două
+  propoziții. Testul `test/povesti-adevarate.test.js`. Manual: `familie-povesti-adevarate`.
+- **📚 Povestitori noi la poveștile de acasă** (Flavian, 24.12: „vocea lui Kooli din povești e monotonă”; a ales din
+  mostre): **Povestitoarea = Anca** (`GRHbHyXbUO8nF4YexVTa`), **Povestitorul = Geo** (`flT7eoDJclYSobTEQL4e`), în
+  `server/kooli-voci.json` (P și B), cu setările obișnuite ale vocii, ca în mostre, doar puțin mai rar (0,95). Povestitoarea citește implicit
+  (`public/js/povesti-familie.js`, cheia nouă `je:pov-voce2:<copil>`, ca toți să pornească de la ea); Kooli rămâne
+  alegere. Nimic înregistrat nu s-a șters: cache-ul `voce_text` e pe id-ul vocii, deci înregistrările vechi (Amalia,
+  Leon, Kooli) rămân. Manual: `familie-povesti-voce`.
+- **Copia criptată în alt loc din UE** (pentru primul contract cu o școală): în fiecare zi, după copia de pe disc, platforma
+  trimite o copie comprimată și criptată (AES-256-GCM) într-o stocare compatibilă S3 din UE (`server/copie-externa.js`,
+  semnătură AWS SigV4 fără biblioteci noi; reîncearcă la fiecare oră; nu trimite de două ori aceeași zi). Pornește doar
+  cu variabilele `BACKUP_S3_*` și `BACKUP_CHEIE` puse în Render; pașii și restaurarea (`scripts/copie-decripteaza.mjs`) sunt
+  în `docs/copie-externa.md`. Administratorul platformei vede în **Platformă → Pregătirea pentru lansare** rândul nou
+  **„Copie criptată în alt loc (UE)”** (oprită / ultima copie trimisă / eroarea), iar „Fă o copie acum” o trimite și pe ea.
+  Testul `test/copie-externa.test.js`.
+- **Arhiva contractului cu școala are 15 documente**: în plus, **12 Model DPIA** (evaluarea de impact, completată de noi
+  pentru partea despre platformă), **13 Informarea pentru părinți** și nota internă **14 Catalogul SEAP/SICAP**
+  (înregistrarea și textele pachetelor). Anexa 4 descrie copia criptată, Anexa 5 are rândul pentru furnizorul de stocare.
+- **🌿 Desenele sălii plantelor** (de la Flavian, ChatGPT: 39 de arhive, 192 de desene): toate 640×640, sub 250 KB, cu
+  numele exponatelor; verificate și la ochi (fiecare desen e planta din nume) → 204/204. **Miniaturi**:
+  `scripts/muzeu-miniaturi.py` face `public/img/muzeu/<sala>/mic/<exponat>.webp` (160×160, ~5,6 KB); `poza()` le folosește
+  în grilă (pe fișă, desenul întreg). O grilă de 50 cere ~0,3 MB în loc de ~5 MB. Importul le face singur; testul
+  `test/muzeu.test.js` pică dacă lipsește vreo miniatură. Mai lipsesc 1.307 desene în celelalte 7 săli.
+- **🔄 „A apărut o eroare.” la întoarcerea din Scriem** (Flavian, captură la 13:21): era minutul în care Render instala
+  v130 (502 de la Render, fără JSON). `api()` din `public/js/familie.js`: o citire (GET) cu 502/503/504 fără mesajul
+  nostru se reîncearcă de 4 ori (1,5 s, 3 s, 4,5 s, 6 s); trimiterile nu (să nu se dubleze). Mesajul devine „Aplicația se
+  actualizează chiar acum. Mai încearcă peste un minut.” (și în `lectie-animata.js`); ecranul de eroare de acasă are
+  „🔄 Încearcă din nou”. Manual: nota din `familie-ajutor`.
+- **🏛️ Muzeul: ◀ / Următorul ▶ pe fișa exponatului** (Flavian: „vreau buton de next, să trec la următorul animal, la fel
+  la orice sală din muzeu”). `public/js/muzeu.js`: `navFisa` + `vecin` (ordinea sălii, cu filtrul ales, ținut în
+  `FILTRU_NAV` de grila sălii); „Următorul” aduce singur bucata următoare de 50; poziția „12 din 200”; glisat
+  stânga/dreapta pe fișă (≥60 px). În `fisa` (dinozauri) și `fisaMuzeu` (celelalte săli). Manual: `familie-muzeu`.
 
 ### v130 (publicată pe 24 decembrie 2026)
 - **🏛️ Muzeul: ecran de încărcare pentru fiecare sală** (Flavian: „pui un loader cu animație ceva frumos, ca utilizatorul

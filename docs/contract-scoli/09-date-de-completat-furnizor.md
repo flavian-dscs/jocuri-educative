@@ -26,6 +26,7 @@ Completați coloana „Valoarea” și trimiteți formularul înapoi. Datele se 
 | Responsabilul de incidente: telefonul (răspunde și în weekend) | Anexa 6, litera A | |
 | Persoana pentru protecția datelor la noi: numele | Anexa 1 | |
 | Persoana pentru protecția datelor: emailul | Anexa 1 | |
+| Furnizorul ales pentru copia criptată din UE (firma, țara), vezi `docs/copie-externa.md` | Anexa 5 | |
 
 ## Prețurile și termenele
 
@@ -61,6 +62,7 @@ Valorile propuse sunt cele din model. Schimbați-le dacă vreți altceva.
 | Am acceptat DPA-ul în contul Brevo? | |
 | Am acceptat DPA-ul în contul Anthropic (API)? | |
 | Am acceptat DPA-ul în contul ElevenLabs? Contul e setat pe UE sau pe SUA? | |
-| Suntem înregistrați în SEAP/SICAP ca operator economic? | |
+| Suntem înregistrați în SEAP/SICAP ca operator economic? (pașii: nota 14) | |
+| Copia criptată în alt loc din UE e pornită (rândul verde în Platformă → Pregătirea pentru lansare)? | |
 | Echipa a semnat angajamente de confidențialitate? | |
 | Avem o asigurare de răspundere profesională sau cibernetică? (nu e obligatorie, dar ajută) | |

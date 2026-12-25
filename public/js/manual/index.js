@@ -17,6 +17,16 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 131,
+    puncte: [
+      '🇷🇴🌍 **Povești adevărate**: la **📚 Povești** e o filă nouă, **🇷🇴 Adevărate**, cu 160 de povești pe 9 teme: istoria românilor de la primii oameni până azi (în ordinea timpului, cu anul pe fiecare), istoria lumii, munții, câmpul, pădurile, animalele și plantele României, Biblia și credințele lumii, și „Cum funcționează?”. Au scene animate și o curiozitate „💡 Știai că?”, iar la sfârșit copilul alege: răspunde la întrebări (steluțe și bănuți) sau doar ascultă.',
+      '📚 **Poveștile de acasă au povestitori noi**: implicit citește **Povestitoarea**, o voce caldă de femeie, iar la „Cine citește?” se poate alege **Povestitorul**, o voce caldă de bărbat. **Kooli** rămâne și el o alegere.',
+      '🌿 **Muzeul meu, sala plantelor**: toate cele 204 exponate au acum desenul lor (copacii, florile, legumele, ciupercile, lichenii și algele). În grila sălii se încarcă miniaturi mici, așa că sala se deschide la fel de repede.',
+      '🔄 În aplicația de acasă, în minutul în care instalăm o versiune nouă, ecranul copilului nu mai arată „A apărut o eroare.”: aplicația reîncearcă singură, iar dacă durează, scrie „Aplicația se actualizează chiar acum” și are butonul **🔄 Încearcă din nou**.',
+      '🏛️ **Muzeul meu**: pe fișa fiecărui exponat, în toate sălile, sunt butoanele **◀** și **Următorul ▶** (și se poate glisa fișa pe telefon), ca să treceți de la un exponat la altul fără să vă întoarceți în sală. Merg prin exponatele filtrului ales și arată „12 din 200”.',
+    ],
+  },
+  {
     versiune: 130,
     puncte: [
       '🏛️ Acasă, **Muzeul meu se deschide mult mai repede**: fiecare sală aduce întâi primele 50 de exponate, iar următoarele 50 vin singure când copilul derulează spre capătul listei (jos apare „Se aduc alte exponate…”). Cât se deschide sala, copilul vede ușa muzeului deschizându-se, ghidul sălii, exponatele care plutesc și o bară care arată cât mai e. A doua oară, sala se deschide imediat; „← Muzeul” îl întoarce în hol.',

@@ -116,7 +116,7 @@ router.get('/stare', (_req, res) => {
   const copii = C.lista();
   res.json({
     baza: { fisier: DB_FILE, peDisc: DB_FILE.startsWith('/var/data/') || process.env.DISC_PERMANENT === '1' },
-    copii: { dosar: C.DIR, pastram: C.ZILE, lista: copii.slice(-5).reverse(), ultima: copii.at(-1) || null },
+    copii: { dosar: C.DIR, pastram: C.ZILE, lista: copii.slice(-5).reverse(), ultima: copii.at(-1) || null, externa: C.stareExterna() },
     email: { configurat: E.configurat(), expeditor: process.env.EMAIL_FROM || null },
     adresa: process.env.PUBLIC_URL || null,
     demo: process.env.SEED_DEMO === '1',
@@ -137,10 +137,10 @@ router.get('/copii/descarca', (req, res) => {
   log(req.user.id, null, 'copie de siguranță descărcată');
   res.download(tmp, nume, () => fs.unlink(tmp, () => {}));
 });
-router.post('/copii/acum', (req, res) => {
+router.post('/copii/acum', async (req, res) => {
   const C = require('../copii-siguranta');
-  C.copiaZilnica();
-  res.json({ ok: true, ultima: C.lista().at(-1) || null });
+  await C.trimiteExtern(C.copiaZilnica());
+  res.json({ ok: true, ultima: C.lista().at(-1) || null, externa: C.stareExterna() });
 });
 router.post('/email/test', async (req, res) => {
   const E = require('../email');

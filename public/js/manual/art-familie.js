@@ -218,6 +218,59 @@ export default [
     ],
   },
   {
+    id: 'familie-muzeu',
+    titlu: 'Cum vizitează copilul 🏛️ Muzeul meu și cum trece de la un exponat la altul?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'muzeu muzeul meu sala sali exponat exponate dinozauri animale plante spatiu urmatorul inapoi next fisa vitrina',
+    pasi: [
+      'Pe ecranul copilului apăsați **🏛️ Muzeul meu**, apoi alegeți o sală (de exemplu Dinozaurii sau Animalele lumii).',
+      'Atingeți un exponat ca să-i deschideți fișa: poza, datele principale și, unde există, **🔉 Cum se aude?**',
+      'Cu **Următorul ▶** treceți la exponatul următor din sală, iar cu **◀** la cel de dinainte. Pe telefon puteți și glisa fișa spre stânga sau spre dreapta.',
+      'Cu **▶ Află mai multe** (la dinozauri, **▶ Povestea lui**) copilul ascultă lucrurile adevărate despre exponat, apoi răspunde la întrebări și îl pune în vitrina lui.',
+    ],
+    note: [
+      'Butoanele ◀ și ▶ merg prin exponatele vizibile în sală: dacă ați ales un filtru (de exemplu „🇷🇴 Din România”), trec doar prin acelea. Deasupra scrie la al câtelea exponat sunteți, de exemplu „12 din 200”.',
+      'Exponatele vin câte 50 odată; „Următorul ▶” îl aduce singur și pe cel din grupul următor.',
+    ],
+  },
+  {
+    id: 'familie-povesti-voce',
+    titlu: 'Cine îi citește copilului poveștile și cum schimb vocea?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'povesti poveste voce vocea povestitoare povestitor kooli citeste noapte buna schimb vocea femeie barbat',
+    pasi: [
+      'Pe ecranul copilului apăsați **📚 Povești** (sau, seara, **🌙 Noapte bună**) și alegeți o carte.',
+      'Implicit citește **Povestitoarea**, o voce caldă de femeie. Sus, la „Cine citește?”, puteți alege **Povestitorul** (o voce caldă de bărbat) sau pe **Kooli**.',
+      'Aplicația ține minte vocea aleasă pentru fiecare copil.',
+    ],
+    note: [
+      'Vocea se aude doar dacă aplicația e conectată la internet; altfel povestea rămâne de citit cu ochii.',
+      'La poveștile de noapte bună, vocea citește puțin mai rar, ca să-l liniștească pe copil.',
+    ],
+  },
+  {
+    id: 'familie-povesti-adevarate',
+    titlu: 'Ce sunt „Poveștile adevărate” (istorie, natură, Biblie, cum funcționează lucrurile)?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'povesti adevarate istorie istoria romanilor istoria lumii daci romani stefan cel mare mihai viteazul vlad tepes dracula unirea razboi mondial biblia religii credinte cum functioneaza curcubeu avion frana geografie munti paduri animale plante cultura generala',
+    pasi: [
+      'Pe ecranul copilului apăsați **📚 Povești**, apoi fila **🇷🇴 Adevărate**.',
+      'Alegeți o temă: Istoria românilor, Munți, ape și câmpii, Câmpul și ograda, Pădurile României, Animalele României, Plantele României, Istoria lumii, Biblia și credințele lumii, Cum funcționează?.',
+      'Sus alegeți clasa copilului (CP … a IV-a) sau **🕰️ Toate, în ordinea timpului**: la istorie, poveștile sunt așezate de la cea mai veche la cea mai nouă, cu anul scris pe fiecare.',
+      'Povestea se ascultă pagină cu pagină, cu o scenă animată: munți, mare, cetăți, castele, spațiu, iar personajele se mișcă pe ea.',
+      'La sfârșit copilul află o curiozitate („💡 Știai că?”) și alege: **❓ Răspund la întrebări** (primește steluțe și bănuți, ca la celelalte povești) sau **🎧 Doar am ascultat: altă poveste**.',
+    ],
+    note: [
+      'Sunt 160 de povești: istoria românilor de la primii oameni până azi (dacii, Ștefan cel Mare, Vlad Țepeș, Mihai Viteazul, Unirea, 1989), istoria lumii (piramidele, Roma, Columb, revoluțiile, războaiele mondiale, omul pe Lună), natura României, povești din Biblie și sărbătorile altor credințe, și explicații despre curcubeu, avion, frână, bec sau vulcan.',
+      'Totul este adevărat; legendele sunt spuse ca legende. Bătăliile și războaiele sunt povestite blând, fără sânge și fără scene care să sperie copilul. Poveștile despre războaiele mondiale și comunism sunt doar la clasele a III-a și a IV-a.',
+      'Poveștile din Biblie sunt spuse așa cum le spune Biblia, iar despre celelalte credințe se vorbește cu respect.',
+      'Clasa arată cât de grea e povestea: la CP are 5 pagini și 3 întrebări, la clasa a IV-a 8 pagini și 5 întrebări. Orice copil le poate asculta pe toate.',
+    ],
+  },
+  {
     id: 'familie-promisiune',
     titlu: 'Cum pun o promisiune, un premiu pentru care copilul adună steluțe?',
     roluri: ['parinte'],
@@ -268,12 +321,15 @@ export default [
     titlu: 'Unde găsesc ajutorul în aplicația pentru acasă?',
     roluri: ['parinte'],
     pagini: [],
-    cuvinte: 'ajutor manual cum fac intrebari clip tutorial kooli explicatii',
+    cuvinte: 'ajutor manual cum fac intrebari clip tutorial kooli explicatii eroare a aparut o eroare se actualizeaza incearca din nou',
     pasi: [
       'În **👪 Zona părintelui**, sus, apăsați **📘 Ajutor**. Înainte de a avea cont, apăsați **📘 Cum încep?** pe ecranul de intrare.',
       'Căutați ce vă trebuie sau deschideți întrebarea din listă.',
       'La întrebările importante, apăsați **▶️ Vezi clipul**: un clip scurt cu pașii pe ecran, făcut pe o familie de probă.',
     ],
-    note: ['Îl puteți întreba și pe Kooli, din colțul ecranului, sau ne puteți scrie la contact@digitalitysmart.ro.'],
+    note: [
+      'Îl puteți întreba și pe Kooli, din colțul ecranului, sau ne puteți scrie la contact@digitalitysmart.ro.',
+      'Dacă apare „Aplicația se actualizează chiar acum”, instalăm o versiune nouă (durează cam un minut). Aplicația reîncearcă singură câteva secunde; dacă mesajul rămâne, apăsați „🔄 Încearcă din nou” peste un minut. Nu se pierde nimic din ce a lucrat copilul.',
+    ],
   },
 ];

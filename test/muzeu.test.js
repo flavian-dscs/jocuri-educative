@@ -134,6 +134,12 @@ test('ilustrațiile muzeului: lista e la zi, fișierele sunt mici, exponatele f�
   const { execFileSync } = require('node:child_process');
   execFileSync(process.execPath, [path.join(__dirname, '../scripts/muzeu-imagini.mjs'), '--verifica']);
   const im = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'public', 'img', 'muzeu', 'imagini.json'), 'utf8'));
+  // fiecare desen are miniatura lui pentru grila sălii (scripts/muzeu-miniaturi.py), mică
+  for (const [sala, ids] of Object.entries(im)) for (const id of ids) {
+    const mic = path.join(__dirname, '..', 'public', 'img', 'muzeu', sala, 'mic', `${id}.webp`);
+    assert.ok(fs.existsSync(mic), `lipsește miniatura ${sala}/mic/${id}.webp: rulează python3 scripts/muzeu-miniaturi.py`);
+    assert.ok(fs.statSync(mic).size < 20_000, `miniatura ${sala}/mic/${id}.webp e prea mare`);
+  }
   const { SALI } = require('../server/muzeu');
   for (const s of SALI) {
     const are = new Set(im[s.id] || []);

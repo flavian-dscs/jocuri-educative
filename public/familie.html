@@ -1004,6 +1004,54 @@
   .pov-noapte-buna .ic { font-size: 5rem; animation: pov-respira 4s ease-in-out infinite; }
   .pov-pauza { position: relative; min-height: 100dvh; display: grid; place-items: center; font-size: 3rem; background: linear-gradient(#05091a, #0d1736); }
   body.pov-blocat .kooli-loc, body.pov-blocat .kooli-buton, body.pov-blocat .f-bula-info { display: none !important; }
+  /* 🇷🇴 poveștile adevărate: peisaj desenat + personaje care se mișcă (public/js/adevarate/scene.js) */
+  .ad-teatru { position: relative; width: 100%; max-width: 640px; aspect-ratio: 400 / 240; border-radius: 18px; overflow: hidden; box-shadow: 0 8px 20px rgba(0,0,0,.18); }
+  .ad-fundal { position: absolute; inset: 0; }
+  .ad-fundal svg { display: block; }
+  .ad-actori { position: absolute; left: 0; right: 0; bottom: 6%; display: flex; justify-content: space-around; align-items: flex-end; padding: 0 4%; line-height: 1; }
+  .ad-teatru.a2 .ad-actori { font-size: clamp(54px, 15vw, 96px); }
+  .ad-teatru.a4 .ad-actori { font-size: clamp(42px, 11vw, 76px); }
+  .ad-teatru.a6 .ad-actori { font-size: clamp(32px, 8vw, 58px); }
+  .ad-actor { display: inline-block; filter: drop-shadow(0 6px 6px rgba(0,0,0,.25)); animation: pov-intra .7s cubic-bezier(.2,1.5,.4,1) both, var(--anim) var(--d, 3s) ease-in-out infinite; animation-delay: calc(var(--i) * .15s), calc(.7s + var(--i) * .15s); }
+  .ad-m-pluteste { --anim: pov-pluteste; }
+  .ad-m-dreapta { --anim: ad-dreapta; }
+  .ad-m-stanga { --anim: ad-stanga; }
+  .ad-m-valuri { --anim: ad-valuri; transform-origin: 50% 80%; }
+  .ad-m-lupta { --anim: ad-lupta; --d: 1.1s !important; }
+  .ad-m-urca { --anim: ad-urca; }
+  .ad-m-sclipeste { --anim: pov-sclipeste; }
+  .ad-m-creste { --anim: ad-creste; transform-origin: 50% 100%; }
+  @keyframes ad-dreapta { 0%, 100% { transform: translateX(-.5em); } 50% { transform: translateX(.5em) translateY(-4%); } }
+  @keyframes ad-stanga { 0%, 100% { transform: translateX(.5em); } 50% { transform: translateX(-.5em) translateY(-4%); } }
+  @keyframes ad-valuri { 25% { transform: translateY(-6%) rotate(-6deg); } 75% { transform: translateY(4%) rotate(6deg); } }
+  @keyframes ad-lupta { 0%, 100% { transform: rotate(0); } 30% { transform: rotate(-14deg) translateX(-6%); } 60% { transform: rotate(12deg) translateX(6%) scale(1.08); } }
+  @keyframes ad-urca { 0% { transform: translateY(30%); opacity: .5; } 60%, 100% { transform: translateY(-8%); opacity: 1; } }
+  @keyframes ad-creste { 0% { transform: scale(.35); } 70%, 100% { transform: scale(1); } }
+  .ad-nori { animation: ad-nori 18s ease-in-out infinite alternate; }
+  @keyframes ad-nori { to { transform: translateX(30px); } }
+  .ad-valuri { animation: ad-val 4s ease-in-out infinite alternate; }
+  @keyframes ad-val { to { transform: translateX(28px); } }
+  .ad-stuf { transform-origin: 50% 100%; transform-box: fill-box; animation: pov-leagana 3.5s ease-in-out infinite; animation-delay: calc(var(--i) * -.6s); }
+  .ad-stea { animation: pov-sclipeste 2.4s ease-in-out infinite; }
+  .ad-soare { transform-origin: 345px 45px; animation: pov-respira 5s ease-in-out infinite; }
+  .ad-teme { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+  .ad-tema { border: 0; border-radius: 18px; padding: 14px 12px; text-align: left; cursor: pointer; font: inherit; color: #2b2f45; display: grid; gap: 4px; background: #fff; box-shadow: 0 3px 10px rgba(0,0,0,.1); border-top: 6px solid; border-image: linear-gradient(90deg, #002b7f 0 33%, #fcd116 33% 66%, #ce1126 66%) 1; }
+  .ad-tema:active { transform: scale(.97); }
+  .ad-tema-ic { font-size: 2.2rem; line-height: 1; }
+  .ad-tema small { color: #5d6275; font-size: .82rem; }
+  .ad-tema .ad-tema-nr { color: #6a3fd6; font-weight: 700; }
+  .ad-cap { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .ad-cap .pov-grupa { margin: 0; }
+  .ad-an { font-weight: 800; color: #8a5a00; font-size: .78rem; }
+  .ad-clasa { color: #5d6275; font-size: .78rem; }
+  .ad-gata { font-size: 3.2rem; }
+  .ad-sub { display: block; font-size: .8rem; font-weight: 600; opacity: .9; }
+  .pov-rezultat .f-btn.alb { margin-top: 8px; }
+  .ad-fapt { margin: 0; padding: 10px 12px; border-radius: 14px; background: #fff7d6; color: #5b4a12; font-size: .95rem; }
+  .ad-materii { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 8px; }
+  .pov-carte.adevarata { background: linear-gradient(90deg, #ce1126 0 3px, #fcd116 3px 5px, #002b7f 5px 7px, #fff 7px); }
+  .pov-carte.adevarata.citita { background: linear-gradient(90deg, #ce1126 0 3px, #fcd116 3px 5px, #002b7f 5px 7px, #fffdf3 7px); }
+  @media (prefers-reduced-motion: reduce) { .ad-actor, .ad-nori, .ad-valuri, .ad-stuf, .ad-stea, .ad-soare { animation: none !important; } }
   @media (prefers-reduced-motion: reduce) { .pov-em, .pov-stea, .pov-luna, .pov-pagina { animation: none !important; } }
   /* 🎡 Roata jocurilor */
   .f-roata-intrare { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; border: 0; cursor: pointer; border-radius: 18px; padding: 12px 14px; background: linear-gradient(120deg, #ffe7a3, #ffc8dd 55%, #c8e1ff); color: #2b2f45; font: inherit; box-shadow: 0 3px 0 rgba(0,0,0,.08); }
