@@ -81,6 +81,15 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
      - Nu facem: acte de studii, adeverințe pentru personal (doar după EduSAL, dacă se cere), importul din SIIIR (doar cu
        documentația oficială).
   5. Raportul învățării pentru director (intern + pentru inspectorat, fără nume, grupuri sub 5 ascunse) gata pe 11.06.2027.
+     - [x] 5, partea de aplicație (v133, încă nepublicată; Flavian, 25.12: „hai cu punctul 5”): 🧭 Raportul învățării, pe
+       modul sau pe an; forma pentru consiliu și forma pentru inspectorat (fără nume, „sub 5”, fără activitatea cadrelor);
+       măsurile rescrise de director; număr din registru; tipărire A4 și Excel; învățătorul vede doar clasele lui. Teste în
+       `test/raport-invatare.test.js`.
+     - [x] Decizii 5 (ale noastre): la evaluarea finală se raportează calificativele confirmate, iar până la confirmare cele
+       propuse, cu mențiunea câte sunt neconfirmate; competențele slabe vin din evaluarea finală, altfel din unitățile cu cel
+       puțin 20 de răspunsuri; activitatea cadrelor în ordine alfabetică, fără punctaj; „sub 5” se aplică oricărui număr de
+       copii între 1 și 4, nu și lui 0; comparația inițial–final se adaugă cu 3b.
+     - [ ] De făcut 5: arătat unui director (forma și secțiunile), înainte de primul consiliu.
 - [ ] Ce i-am cerut lui Flavian: o învățătoare de a II-a și una de a IV-a care să citească testele EN; registrul și un model de adeverință
   de la o școală parteneră; dacă adăugăm și raportul de la clasa I (Anexa 2).
 - [ ] Mai târziu: planificarea calendaristică (pentru septembrie 2027), calendarul directorului, dosarul pentru evaluare și RAEI,

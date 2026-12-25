@@ -418,6 +418,11 @@ router.get('/orgs/:orgId/ir/raport', (req, res) => {
   requireOrgMember(req.user, orgId);
   if (!isOrgAdmin(req.user, orgId) && !require('./primii').inEchipa(req.user, orgId)) throw new HttpError(403, 'Raportul îl văd directorul și echipa de proiect.');
   const an = /^\d{4}-\d{4}$/.test(String(req.query.an || '')) ? String(req.query.an) : null;
+  res.json(raportScoalaIR(orgId, an));
+});
+
+/** Raportul ÎR al școlii (folosit și de raportul învățării pentru director). */
+function raportScoalaIR(orgId, an = null) {
   const clase = all('SELECT * FROM classes WHERE org_id = ? AND active = 1 AND grade BETWEEN 0 AND 4 ORDER BY grade, letter', orgId);
   const out = clase.map((cls) => {
     const elevi = eleviClasa(cls);
@@ -466,13 +471,14 @@ router.get('/orgs/:orgId/ir/raport', (req, res) => {
     };
   });
   const sum = (k) => out.reduce((t, c) => t + (c[k] || 0), 0);
-  res.json({
+  return {
     scoala: one('SELECT name FROM organizations WHERE id = ?', orgId)?.name || '',
     an,
     total: { clase: out.length, elevi: sum('elevi'), in_ir: sum('in_ir'), in_grupe: sum('in_grupe'), grupe: sum('grupe'), pii: sum('pii'), sedinte: sum('sedinte'), teme_recuperare: sum('teme_recuperare') },
     clase: out,
     materii: IR.NUME_MATERIE,
-  });
-});
+  };
+}
 
 module.exports = router;
+module.exports.raportScoalaIR = raportScoalaIR;

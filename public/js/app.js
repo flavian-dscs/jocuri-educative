@@ -30,6 +30,7 @@ import { evaluareFinalaPagina } from './views/evaluare-finala.js';
 import { primiiPagina, documentePagina } from './views/primii.js';
 import { birouPagina, pontajPagina, documenteBirouPagina } from './views/birou.js';
 import { registruPagina, adeverinteElevPagina } from './views/secretariat.js';
+import { raportInvatarePagina } from './views/raport-invatare.js';
 import { pcoPagina } from './views/pco.js';
 import { alopPagina } from './views/alop.js';
 import { cabPagina } from './views/cab.js';
@@ -102,6 +103,7 @@ const routes = [
   ['/scoala/:orgId/registru', registruPagina],
   ['/scoala/:orgId/adeverinte-elevi', adeverinteElevPagina],
   ['/scoala/:orgId/raport-ir', raportIrPagina],
+  ['/scoala/:orgId/raport-invatare', raportInvatarePagina],
   ['/scoala/:orgId/raport-en', raportEnPagina],
   ['/clasa/:id', classroom.classPage],
   ['/clasa/:id/joaca/:gameId', classroom.playPage],
@@ -496,6 +498,7 @@ function layout(main, path, routeOrgId) {
               navLink(`${base}/primii`, '🎯', 'PRIMII'),
               isAdmin ? navLink(`${base}/raport-ir`, '📈', 'Raportul ÎR') : null,
               isAdmin ? navLink(`${base}/raport-en`, '🏁', 'Raportul EN') : null,
+              navLink(`${base}/raport-invatare`, '🧭', 'Raportul învățării'),
               isAdmin ? navLink(`${base}/jurnal`, '📜', 'Jurnal') : null,
               // profesorii: doar pontajul și plata cu ora (un singur link în grup = linkul simplu, fără titlu)
               grup('birou', '🗂️', 'Biroul școlii', [

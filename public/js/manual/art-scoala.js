@@ -846,6 +846,33 @@ export default [
       'Tot aici vedeți câte planuri PII s-au făcut, câte sunt finale și câți părinți au fost informați.',
     ],
   },
+  {
+    id: 'scoala-raport-invatare',
+    titlu: 'Cum fac raportul învățării pentru consiliul de administrație și pentru inspectorat?',
+    roluri: ['director', 'profesor'],
+    pagini: ['/scoala/:orgId/raport-invatare'],
+    cuvinte: 'raport invatare raportul invatarii consiliul de administratie ca consiliu profesoral inspectorat isj semestru modul an scolar competente calificative evaluare finala teste de unitate remediala evaluarea nationala masuri activitate profesori tiparesc pdf excel numar registru sub 5 fara nume',
+    pasi: [
+      'Meniu → **🧭 Raportul învățării**.',
+      'Alegeți **Perioada**: un modul sau anul școlar.',
+      'Alegeți **Forma**: „Pentru consiliul de administrație” (cu numele claselor și ale învățătorilor) sau „Pentru inspectorat (fără nume)”.',
+      'Citiți foaia: Pe scurt, Pe clase și materii, Competențele cele mai slabe, Evaluarea Națională, Învățarea remedială și, în forma pentru consiliu, Activitatea cadrelor didactice.',
+      'La **Măsurile propuse (le rescrieți)** schimbați ciorna, câte o măsură pe rând, și apăsați **💾 Salvez măsurile**. **↺ Readuc ciorna** pune la loc textul făcut din cifre.',
+      'Dacă raportul pleacă din școală, apăsați **📒 Iau număr din registru**: raportul primește un număr de ieșire în registrul de intrări-ieșiri.',
+      'Apăsați **🖨️ Tipăresc raportul** sau **⬇️ Excel**.',
+    ],
+    note: [
+      'Raportul doar adună ce există deja în aplicație: evaluarea finală, testele de unitate, exercițiile, învățarea remedială și Evaluarea Națională. Nu calculează nimic nou despre copii.',
+      'La evaluarea finală se raportează calificativele confirmate de învățător. Cât timp unele nu sunt confirmate, apar cele propuse, cu mențiunea câte sunt încă neconfirmate.',
+      'Comparația cu începutul anului apare după evaluarea inițială din septembrie.',
+      'Forma pentru inspectorat nu are numele copiilor și nici ale învățătorilor, nu are activitatea cadrelor didactice, iar orice grup de 1–4 copii apare „sub 5”, ca să nu poată fi recunoscut nimeni.',
+      'Activitatea cadrelor didactice are aceleași cifre ca adeverința de activitate (lecții și jocuri, teste, teme, ore remediale, evaluări finale), în ordine alfabetică. Nu e o notă și nu facem topuri între clase sau între învățători.',
+      'Ciorna măsurilor e făcută din cifre, după reguli fixe: competențele sub 50% primesc ore de recuperare, cele între 50% și 75% consolidare; se adaugă calificativele neconfirmate, reevaluarea ÎR și ariile slabe de la Evaluarea Națională.',
+      'Numărul din registru se ia o singură dată pentru fiecare perioadă și formă; dacă numărul e anulat în registru, se poate lua altul.',
+      'Învățătorul vede raportul doar pentru clasele lui, în forma internă, cu activitatea lui. Secretariatul și contabilitatea nu îl văd.',
+      'Raportul e un document de lucru al școlii, nu o raportare oficială (SIIIR, aplicația Evaluării Naționale).',
+    ],
+  },
   // =====================================================================  ADEVERINȚĂ ȘI INVITAȚII
   {
     id: 'scoala-adeverinta',

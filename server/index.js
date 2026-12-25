@@ -173,6 +173,7 @@ function createApp() {
   app.use('/api', require('./routes/pco').router); // 🕐 plata cu ora (PCO), cu aprobarea directorului și statul pentru salarizare
   const secretariat = require('./routes/secretariat');
   app.use('/api', secretariat.router); // 📒 registrul de intrări-ieșiri și adeverințele elevilor (director, secretariat)
+  app.use('/api', require('./routes/raport-invatare').router); // 📊 raportul învățării pentru director (consiliu și inspectorat)
   app.use('/api', require('./routes/documente-birou').router); // 🗄️ documentele biroului (state de plată, contracte, decizii…)
   app.use('/api', require('./routes/pontaj').router); // ⏱️ pontajul (profesori, personal de proiect, secretariat, contabilitate)
   app.use('/api', require('./routes/rapoarte').router); // 📊 rapoarte pentru contabilitate: pe luni și pe proiect (CSV, de tipărit)

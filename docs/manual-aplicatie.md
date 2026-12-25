@@ -77,7 +77,7 @@ aplicația.”
    - Clasele: crearea, învățătorul/dirigintele, profesorii la clasă
    - Elevii: adăugare, import, coduri de intrare, mutarea între clase
    - Calendarul școlii și vacanțele
-   - Rapoarte: folosirea platformei, Raportul ÎR, Raportul EN (după Evaluarea Națională), Jurnalul
+   - Rapoarte: folosirea platformei, Raportul ÎR, Raportul EN (după Evaluarea Națională), 🧭 Raportul învățării pentru consiliu și inspectorat (`scoala-raport-invatare`, v133), Jurnalul
 3. **Clasa mea (învățător/diriginte)**
    - Clasele mele, elevii, codurile
    - Lecțiile animate: alegerea, nivelurile, pe tablă
@@ -231,6 +231,18 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   `server/routes/secretariat.js`, pagini în `public/js/views/secretariat.js`, test `test/secretariat.test.js`. În școala demo:
   registrul anului cu intrări, ieșiri, un răspuns, un termen apropiat, unul trecut și un număr anulat, plus câteva adeverințe.
   Manual: `birou-registru`, `birou-adeverinte-elevi`.
+- **🧭 Raportul învățării** (modulul 5; Flavian, 25.12.2026: „hai cu punctul 5”). Pagina `/scoala/:orgId/raport-invatare`, în
+  meniul școlii. Perioada: un modul sau anul școlar (aceleași perioade ca la calificative). Secțiuni: Pe scurt (elevi activi,
+  competențe formate la evaluarea finală, copii în ÎR), Pe clase și materii (calificativele de la evaluarea finală, confirmate sau
+  propuse și marcate ca atare; testele de unitate), Competențele cele mai slabe 5 (din evaluarea finală; altfel din unitățile cu
+  cel puțin 20 de răspunsuri), Evaluarea Națională (rezultatele reale și planul școlii), Învățarea remedială (din Raportul ÎR),
+  Activitatea cadrelor didactice (doar forma internă, ordinea alfabetică, cifrele adeverinței de activitate) și Măsurile propuse
+  (ciornă după reguli fixe, rescrisă de director, salvată pe perioadă). Forma pentru inspectorat: fără numele copiilor și ale
+  învățătorilor, fără activitatea cadrelor, grupurile de 1–4 copii apar „sub 5”. Tipărire A4 cu antetul școlii, număr de ieșire
+  din registrul de intrări-ieșiri (o dată pe perioadă și formă) și semnătura directorului; export CSV. Învățătorul vede doar
+  clasele lui (forma internă); secretariatul și contabilitatea nu au acces. Comparația inițial–final vine cu 3b. Rute în
+  `server/routes/raport-invatare.js`, pagina în `public/js/views/raport-invatare.js`, test `test/raport-invatare.test.js`.
+  Manual: `scoala-raport-invatare`.
 
 ### v132 (publicată pe 25 decembrie 2026)
 - **🎯 Evaluarea Națională II și IV: teste de antrenament, barem și raport pe itemi** (modulul 1 din „Cele cinci module pentru

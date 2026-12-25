@@ -21,6 +21,7 @@ export const NOUTATI = [
     puncte: [
       '📒 **Registrul de intrări-ieșiri** (secretariatul și directorul, la **🗂️ Biroul școlii**): un rând pentru fiecare document intrat sau ieșit, cu numărul pus automat, numerotare continuă pe an (sau de la numărul la care a ajuns registrul de hârtie), căutare, termene pe panoul biroului, legătura cu documentul scanat și cu răspunsul, tipărirea pe lună sau pe an și exportul pentru Excel. Nimic nu se șterge: un număr greșit se anulează, cu motivul scris.',
       '📄 **Adeverințe pentru elevi**: alegeți modelul (de elev, de frecvență, pentru transport, sau textul școlii), elevii din lista clasei (și toată clasa deodată) și scopul. Numărul din registru, data, clasa și datele școlii se pun singure; fiecare adeverință are un cod de verificare. Data nașterii, CNP-ul și domiciliul se scriu doar la tipărire și nu se salvează.',
+      '🧭 **Raportul învățării** (meniul școlii, pentru director): alegeți perioada (un modul sau anul școlar) și forma, pentru consiliul de administrație sau pentru inspectorat. Raportul adună evaluarea finală, testele de unitate, exercițiile, învățarea remedială și Evaluarea Națională, arată competențele cele mai slabe și propune măsuri pe care le rescrieți. Forma pentru inspectorat nu are nume, iar grupurile sub 5 copii apar „sub 5”. Se tipărește cu antetul școlii și număr din registru, sau se descarcă pentru Excel. Învățătorul îl vede pentru clasele lui.',
     ],
   },
   {
