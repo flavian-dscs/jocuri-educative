@@ -2,6 +2,18 @@
 
 Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul lucrurilor de făcut.
 
+## 🇷🇴 Povești adevărate (cerute pe 24 decembrie 2026)
+Flavian: „povești din întâmplări reale… despre daci, despre romani… nu ca o lecție, ci ca o poveste… imagini animate…
+de la clasa pregătitoare până la clasa 4… 10 pentru fiecare materie… istorie, geografie, agricultură, păduri, faună, plante”.
+Decizii (ale mele, cum a cerut „tu să decizi dificultatea”): 6 teme × 10 povești, câte 2 pe temă la fiecare clasă; CP 5 pagini
+și 3 întrebări → clasa a IV-a 8 pagini și 5 întrebări; totul adevărat (legendele numite legende), fără sânge, bătălii povestite
+blând; scene desenate în cod (fundaluri + personaje emoji animate), fără chipuri de oameni reali; doar acasă, deocamdată.
+- [x] 60 de povești: istorie, geografie, agricultură, păduri, faună, plante (`public/js/adevarate/`)
+- [x] Fila **🇷🇴 Adevărate** la Povești, scene animate, întrebări, steluțe și bănuți, „💡 Știai că?”; test; manual (v131)
+- [ ] (după ce le vede Flavian) desene adevărate pentru scene, în locul celor din cod, dacă le vrea
+- [ ] (de discutat) aceleași povești și la școală, în „Povești” pentru clasă
+- [ ] (după publicare) vocea se face la prima ascultare și costă credite ElevenLabs: de urmărit consumul
+
 ## 🎙️ Vocea poveștilor (cerută pe 24 decembrie 2026)
 
 - [ ] Flavian: „vocea lui Kooli din povești e monotonă; trebuie o voce blândă, caldă, mai în vârstă, de femeie și de

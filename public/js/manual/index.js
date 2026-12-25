@@ -19,6 +19,7 @@ export const NOUTATI = [
   {
     versiune: 131,
     puncte: [
+      '🇷🇴 **Povești adevărate despre România**: la **📚 Povești** e o filă nouă, **🇷🇴 Adevărate**, cu 60 de povești pe 6 teme (istoria noastră, munți și ape, câmpul și ograda, pădurile, animalele și plantele României), câte 12 pentru fiecare clasă. Au scene animate, întrebări la sfârșit, steluțe și bănuți și o curiozitate „💡 Știai că?”.',
       '📚 **Poveștile de acasă au povestitori noi**: implicit citește **Povestitoarea**, o voce caldă de femeie, iar la „Cine citește?” se poate alege **Povestitorul**, o voce caldă de bărbat. **Kooli** rămâne și el o alegere.',
       '🌿 **Muzeul meu, sala plantelor**: toate cele 204 exponate au acum desenul lor (copacii, florile, legumele, ciupercile, lichenii și algele). În grila sălii se încarcă miniaturi mici, așa că sala se deschide la fel de repede.',
       '🔄 În aplicația de acasă, în minutul în care instalăm o versiune nouă, ecranul copilului nu mai arată „A apărut o eroare.”: aplicația reîncearcă singură, iar dacă durează, scrie „Aplicația se actualizează chiar acum” și are butonul **🔄 Încearcă din nou**.',

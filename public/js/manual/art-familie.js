@@ -251,6 +251,24 @@ export default [
     ],
   },
   {
+    id: 'familie-povesti-adevarate',
+    titlu: 'Ce sunt „Poveștile adevărate” despre România?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'povesti adevarate istorie daci romani decebal traian histria geografie munti carpati dunare delta agricultura padure paduri animale fauna plante flori romania',
+    pasi: [
+      'Pe ecranul copilului apăsați **📚 Povești**, apoi fila **🇷🇴 Adevărate**.',
+      'Alegeți clasa (CP … a IV-a). La fiecare clasă sunt 12 povești, câte două din fiecare temă: Istoria noastră, Munți, ape și câmpii, Câmpul și ograda, Pădurile României, Animalele României, Plantele României.',
+      'Povestea se ascultă pagină cu pagină, cu o scenă animată: munți, mare, cetăți, păduri, iar personajele se mișcă pe ea.',
+      'La sfârșit copilul răspunde la câteva întrebări (3 la CP, până la 5 la clasele mari) și primește steluțe și bănuți, ca la celelalte povești. Apoi află o curiozitate în caseta „💡 Știai că?”.',
+    ],
+    note: [
+      'În total sunt 60 de povești: dacii și romanii, Histria, Columna lui Traian, Carpații, Delta Dunării, grâul și mierea, codrii seculari, ursul brun, zimbrul, floarea-de-colț și altele. Totul este adevărat; legendele sunt numite ca legende.',
+      'Bătăliile sunt povestite blând, fără sânge și fără scene care să sperie copilul.',
+      'Poveștile mai lungi sunt pentru clasele mari; poveștile de CP au 5 pagini și propoziții scurte.',
+    ],
+  },
+  {
     id: 'familie-promisiune',
     titlu: 'Cum pun o promisiune, un premiu pentru care copilul adună steluțe?',
     roluri: ['parinte'],
