@@ -181,6 +181,8 @@ function creeaza() {
     };
     const director = user('Elena Vasilescu', 'director', 'director');
     const engleza = user('Andreea Lungu', 'profesoara.engleza', 'profesor');
+    const secretara = user('Mirela Ionescu', 'secretariat', 'secretariat');
+    run("UPDATE organizations SET address = 'Strada Școlii nr. 1 (adresă de probă)', phone = '0268 000 000' WHERE id = ?", org);
 
     // ---------- clasele și elevii ----------
     const clase = [];
@@ -778,6 +780,38 @@ function creeaza() {
       run('INSERT INTO birou_documente (org_id, categorie, luna, titlu, nume, mime, marime, continut, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
         org, categorie, ziIso(zileInUrma(n)).slice(0, 7), titlu, nume, 'application/pdf', buf.length, buf, director, laOra(zileInUrma(n), 12));
     });
+    // 📒 registrul de intrări-ieșiri (anul calendaristic curent): intrări și ieșiri, un răspuns, un termen apropiat, unul trecut,
+    // un număr anulat, apoi câteva adeverințe de elev emise de secretariat (numerele lor vin tot din registru)
+    {
+      const REG = require('./routes/secretariat');
+      const azi = new Date();
+      const inceputAn = Math.floor((azi - new Date(Date.UTC(azi.getUTCFullYear(), 0, 1))) / 864e5);
+      const zi = (n) => ziIso(zileInUrma(Math.min(n, inceputAn)));
+      const termen = (n) => new Date(Date.now() + n * 864e5).toISOString().slice(0, 10);
+      const adr = one("SELECT id FROM birou_documente WHERE org_id = ? AND titlu LIKE 'Adresă către inspectorat%'", org)?.id || null;
+      const rand = (v) => REG.inregistreaza(org, { repartizat: null, termen: null, dosar: null, raspuns_la: null, document_id: null, ...v }, secretara);
+      const r1 = rand({ tip: 'intrare', data: zi(40), emitent: 'Inspectoratul Școlar Județean (exemplu)', continut: 'Solicitare: situația elevilor înscriși la „Școala după Școală”', repartizat: 'Elena Vasilescu, director', termen: zi(30), dosar: '2-3' });
+      rand({ tip: 'iesire', data: zi(31), emitent: 'Inspectoratul Școlar Județean (exemplu)', continut: 'Răspuns: situația elevilor înscriși la „Școala după Școală”', dosar: '2-3', raspuns_la: r1.id, document_id: adr });
+      rand({ tip: 'intrare', data: zi(26), emitent: 'Primăria (exemplu)', continut: 'Invitație la ședința privind transportul elevilor', repartizat: 'Elena Vasilescu, director', dosar: '1-4' });
+      const r4 = rand({ tip: 'intrare', data: zi(18), emitent: 'Papetăria Exemplu SRL (fictiv)', continut: 'Ofertă de preț pentru rechizite', repartizat: 'Contabilitate' });
+      rand({ tip: 'intrare', data: zi(12), emitent: 'Părintele unui elev din clasa a II-a A (exemplu)', continut: 'Cerere de transfer la altă școală', repartizat: 'Carmen Dobre, învățătoare', termen: termen(4), dosar: '3-1' });
+      rand({ tip: 'intrare', data: zi(9), emitent: 'Inspectoratul Școlar Județean (exemplu)', continut: 'Solicitare: necesarul de manuale pentru anul școlar următor', repartizat: 'Mirela Ionescu, secretariat', termen: termen(-2), dosar: '2-5' });
+      rand({ tip: 'iesire', data: zi(7), emitent: 'Casa de Asigurări de Sănătate (exemplu)', continut: 'Adresă privind cabinetul medical școlar', dosar: '1-2' });
+      run("UPDATE reg_randuri SET anulat_la = datetime('now'), anulat_motiv = 'Înregistrat de două ori (exemplu)' WHERE id = ?", r4.id);
+      const elevi = clase.flatMap((c) => c.elevi.slice(0, 2).map((e) => e.id)).slice(0, 4);
+      const m = REG.modele(org)[0];
+      const sc = { nume: NUME };
+      for (const [k, sid] of elevi.entries()) {
+        const e = one('SELECT s.first_name, s.last_name, s.gender, c.grade, c.letter FROM students s JOIN classes c ON c.id = s.class_id WHERE s.id = ?', sid);
+        const elev = `${e.last_name} ${e.first_name}`;
+        const clasa = className(e);
+        const scop = ['medicul de familie', 'angajatorul părintelui', 'obținerea unei burse', 'clubul sportiv'][k];
+        const text = REG.completeaza(m.text, { elevul: e.gender === 'F' ? 'eleva' : 'elevul', inscris: e.gender === 'F' ? 'înscrisă' : 'înscris', elev, clasa: clasa.replace(/^Clasa /, ''), an_scolar: `${anStart}–${anStart + 1}`, scoala: sc.nume, localitatea: 'Brașov', scop });
+        const reg = rand({ tip: 'iesire', data: zi(5 - k), emitent: `${elev} (${clasa}), la cerere`, continut: `${m.titlu}: ${scop}` });
+        run('INSERT INTO adev_emise (org_id, reg_id, student_id, elev, clasa, model, titlu, scop, text, cod, created_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+          org, reg.id, sid, elev, clasa, m.cheie, m.titlu, scop, text, `AE-${crypto.randomBytes(4).toString('hex').toUpperCase()}`, secretara);
+      }
+    }
     for (const c of clase) {
       const ids = c.elevi.map((e) => e.id);
       const slabi = c.elevi.filter((e) => e.inGrupa).map((e) => e.id);

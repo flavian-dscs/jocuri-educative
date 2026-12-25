@@ -1,7 +1,7 @@
 // 🏷️ Versiunea aplicației, mică, în colțul din dreapta jos: așa știm ce versiune vede fiecare (la o eroare,
 // în capturi). Numărul e cel din sw.js (CACHE = 'jocuri-vNNN'); testul versiune.test.js verifică să fie la fel.
 // Dacă serverul are deja o versiune mai nouă, eticheta o arată și, la atingere, reîncarcă pagina.
-export const VERSIUNE = 132;
+export const VERSIUNE = 133;
 
 let gata = false;
 export function versiune() {

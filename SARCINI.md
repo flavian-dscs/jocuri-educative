@@ -59,7 +59,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
        item, tabelul elev × item, calificativul propus și confirmat, analiza rezultatelor cu măsurile, tipărirea, manualul,
        școala demo. Textele competențelor din programele oficiale (edums.ro) în `curriculum/competente/`.
      - [ ] De făcut 3a: testele citite de câte o învățătoare la fiecare clasă (I–IV), ca la EN.
-     - [ ] Decizii 3a (ale noastre, de confirmat): calificativul propus = media descriptorilor pe itemi (FB 4 … I 1; de la 3,5
+     - [x] Decizii 3a (confirmate de Flavian pe 25.12.2026: „rămânem la regula de acum”; alternativele discutate: procent din punctaj, predominant, prag minim, pe competențe, fără propunere): calificativul propus = media descriptorilor pe itemi (FB 4 … I 1; de la 3,5
        FB, 2,5 B, 1,5 S); un item fără răspuns = I; pragurile descriptorilor scrise pe fiecare item; ponderea unei competențe =
        punctele itemilor ei, împărțite egal când un item are mai multe competențe; testele se dau pe hârtie (varianta pe
        tabletă mai târziu); un singur test final pe clasă și materie; calificativele nu intră singure în catalog; durata 40 de
@@ -67,6 +67,18 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
      - [ ] 3b, evaluarea inițială: aceleași pagini cu `fel: "initial"` (testele din achizițiile anului trecut), comparația
        inițial–final pe competențe și legătura cu evaluarea inițială de la învățarea remedială.
   4. Secretariat: registrul de intrări-ieșiri (coloanele după registrul școlii) și adeverințe de elev; fără CNP salvat; gata pe 21.05.2027.
+     - [x] 4, partea de aplicație (v133, încă nepublicată; Flavian, 25.12: „trecem la pct 4”): 📒 Registrul de intrări-ieșiri
+       (numere continue pe an, primul număr de pe registrul de hârtie, ordinea zilelor, legătura cu răspunsul și cu documentul
+       scanat, termenele pe registru și pe Panoul biroului, căutare, tipărire pe lună/an, Excel, anulare cu motiv) și 📄 Adeverințe
+       pentru elevi (de elev, de frecvență, pentru transport sau textul școlii; toată clasa deodată; număr din registru și cod
+       `AE-…` verificabil fără date despre elev; CNP-ul, data nașterii și domiciliul doar la tipărire). Doar directorul și
+       secretariatul. Teste în `test/secretariat.test.js`; date în școala demo (contul de secretariat „Mirela Ionescu”).
+     - [x] Decizii 4 (ale noastre, de confirmat cu o școală): modelele de adeverință sunt ale aplicației, nu formulare oficiale;
+       numerotarea pe an calendaristic; la un rând se pot schimba toate în afară de număr, dată și tip; la rândul unei adeverințe
+       rămân și emitentul și conținutul; cel mult 40 de adeverințe deodată; nimic nu se șterge.
+     - [ ] De făcut 4: registrul și un model de adeverință de la o școală parteneră, ca să potrivim coloanele și textele.
+     - Nu facem: acte de studii, adeverințe pentru personal (doar după EduSAL, dacă se cere), importul din SIIIR (doar cu
+       documentația oficială).
   5. Raportul învățării pentru director (intern + pentru inspectorat, fără nume, grupuri sub 5 ascunse) gata pe 11.06.2027.
 - [ ] Ce i-am cerut lui Flavian: o învățătoare de a II-a și una de a IV-a care să citească testele EN; registrul și un model de adeverință
   de la o școală parteneră; dacă adăugăm și raportul de la clasa I (Anexa 2).

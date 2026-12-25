@@ -29,6 +29,7 @@ import { raportCpPagina } from './views/raport-cp.js';
 import { evaluareFinalaPagina } from './views/evaluare-finala.js';
 import { primiiPagina, documentePagina } from './views/primii.js';
 import { birouPagina, pontajPagina, documenteBirouPagina } from './views/birou.js';
+import { registruPagina, adeverinteElevPagina } from './views/secretariat.js';
 import { pcoPagina } from './views/pco.js';
 import { alopPagina } from './views/alop.js';
 import { cabPagina } from './views/cab.js';
@@ -98,6 +99,8 @@ const routes = [
   ['/scoala/:orgId/rapoarte', rapoartePagina],
   ['/scoala/:orgId/documente', documentePagina],
   ['/scoala/:orgId/documente-birou', documenteBirouPagina],
+  ['/scoala/:orgId/registru', registruPagina],
+  ['/scoala/:orgId/adeverinte-elevi', adeverinteElevPagina],
   ['/scoala/:orgId/raport-ir', raportIrPagina],
   ['/scoala/:orgId/raport-en', raportEnPagina],
   ['/clasa/:id', classroom.classPage],
@@ -476,6 +479,8 @@ function layout(main, path, routeOrgId) {
                 navLink(`${base}/birou`, '🏠', 'Panoul biroului'),
                 navLink(`${base}/pontaj`, '⏱️', 'Pontaj'),
                 role !== 'proiect' ? navLink(`${base}/documente-birou`, '🗄️', 'Documentele biroului') : null,
+                role === 'secretariat' ? navLink(`${base}/registru`, '📒', 'Registrul de intrări-ieșiri') : null,
+                role === 'secretariat' ? navLink(`${base}/adeverinte-elevi`, '📄', 'Adeverințe pentru elevi') : null,
               ]),
               role !== 'proiect' ? grupContabilitate() : null,
               navLink(`${base}/documente`, '📁', 'Documentele proiectului'),
@@ -497,6 +502,8 @@ function layout(main, path, routeOrgId) {
                 isAdmin ? navLink(`${base}/birou`, '🏠', 'Panoul biroului') : null,
                 navLink(`${base}/pontaj`, '⏱️', 'Pontaj'),
                 isAdmin ? navLink(`${base}/documente-birou`, '🗄️', 'Documentele biroului') : null,
+                isAdmin ? navLink(`${base}/registru`, '📒', 'Registrul de intrări-ieșiri') : null,
+                isAdmin ? navLink(`${base}/adeverinte-elevi`, '📄', 'Adeverințe pentru elevi') : null,
               ]),
               isAdmin ? grupContabilitate() : grup('contabilitate', '💼', 'Contabilitate', [navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora')]),
             ]),

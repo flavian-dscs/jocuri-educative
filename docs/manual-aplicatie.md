@@ -107,6 +107,8 @@ aplicația.”
    - 📚 Datele de exemplu din Contabilitate: ce sunt, banda, cine le pune și le șterge (`birou-date-exemplu`, v129)
    - 🗄️ Documentele biroului: încărcarea pe categorii și luni, categoriile proprii (`birou-documente-birou`,
      `birou-documente-categorii`)
+   - 📒 Registrul de intrări-ieșiri: numerotarea, trecerea de pe hârtie, termenele, anularea, tipărirea și Excel (`birou-registru`, v133)
+   - 📄 Adeverințele pentru elevi: modelele, toată clasa, datele scrise doar la tipărire, codul de verificare (`birou-adeverinte-elevi`, v133)
 6. **Pontajul**: vezi articolele de mai jos
    - ✍️ Semnarea pontajului de director și retragerea semnăturii (`birou-pontaj-semnez`)
 7. **Familia (aplicația de acasă)**: capitolul „Aplicația pentru acasă (părinți)”, `art-familie.js` (v128)
@@ -210,6 +212,25 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
      „🏠 Aplicația pentru acasă”.
 
 ## Ce e nou
+
+### v133 (încă nepublicată)
+- **📒 Registrul de intrări-ieșiri și 📄 adeverințele elevilor** (modulul 4 din „Cele cinci module pentru școli”, Flavian,
+  25.12.2026: „trecem la pct 4”). Paginile `/scoala/:orgId/registru` și `/scoala/:orgId/adeverinte-elevi`, în meniul
+  **🗂️ Biroul școlii** (directorul și secretariatul; contabilitatea, profesorii și personalul de proiect nu le văd).
+  Registrul (`reg_randuri`): numărul pe an calendaristic, continuu, fără goluri, de la 1 sau de la numărul stabilit de școală
+  (`reg_start`, doar cât anul e gol); datele în ordinea zilelor; coloanele obișnuite (data, intrare/ieșire, de la/către,
+  conținutul, repartizat, termen, dosar), legătura cu numărul la care răspunde și cu documentul scanat din Documentele biroului;
+  căutare, filtre pe lună și tip, tipărire A4 pe orizontală pe lună sau an, export CSV pentru Excel; nimic nu se șterge (un număr
+  se anulează cu motiv); termenele din 7 zile sau trecute, fără răspuns și nerezolvate, apar pe registru și pe Panoul biroului.
+  Adeverințele (`adev_emise`, `adev_modele`): trei modele ale noastre (de elev, de frecvență, pentru transport), pe care școala
+  le poate înlocui cu textul ei (câmpuri {elevul}, {inscris}, {elev}, {clasa}, {an_scolar}, {scoala}, {localitatea}, {scop},
+  {identificare}, {domiciliu}); elevii din lista clasei (și toată clasa, cel mult 40 deodată); fiecare primește un număr de ieșire
+  în registru și un cod `AE-…`, verificabil pe `/verifica/<cod>` (școala, numărul, data, starea; fără date despre elev). CNP-ul,
+  data nașterii și domiciliul se scriu doar în fereastra de tipărire și nu ajung pe server. Tipărirea A4: antetul din datele
+  școlii, numărul și data, textul, semnăturile directorului și secretarului, L.S. și codul. Rute în
+  `server/routes/secretariat.js`, pagini în `public/js/views/secretariat.js`, test `test/secretariat.test.js`. În școala demo:
+  registrul anului cu intrări, ieșiri, un răspuns, un termen apropiat, unul trecut și un număr anulat, plus câteva adeverințe.
+  Manual: `birou-registru`, `birou-adeverinte-elevi`.
 
 ### v132 (publicată pe 25 decembrie 2026)
 - **🎯 Evaluarea Națională II și IV: teste de antrenament, barem și raport pe itemi** (modulul 1 din „Cele cinci module pentru
