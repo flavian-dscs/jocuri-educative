@@ -2,6 +2,13 @@
 
 Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul lucrurilor de făcut.
 
+## 🙋 Lista lui Flavian: ce are de făcut și de cerut (notat pe 25.12.2026)
+- [ ] Flavian o să ceară o listă cu tot ce are el de făcut sau de cerut altora („o să îți cer o listă cu ce am eu de făcut / de
+  cerut”). Când o cere, o adunăm din toate punctele „Flavian…”, „de făcut” și „arătat unui director / unei învățătoare” din
+  acest fișier, grupată pe: de trimis, de verificat, de arătat cuiva, de hotărât, de făcut pe 11 ianuarie.
+- [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
+  cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
+
 ## 📣 Planul de marketing (cerut pe 25 decembrie 2026, pornim pe 11 ianuarie 2027)
 - Documentul: „Planul de marketing sKOOLplay, din 11 ianuarie 2027” (https://claude.ai/artifact/1dVKDieLPKH9TwP7qEJiYA).
 - Decizii propuse: intrăm prin învățătoare (45 de zile gratuit), reclame 3.000 lei/lună în ian–feb ca test, campania mare în aug–sep;
