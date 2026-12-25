@@ -15,8 +15,19 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 ## 📈 Analiza de piață pentru școli (cerută pe 25 decembrie 2026)
 - Făcută ca document: „sKOOLplay pentru școli: analiză de piață și ce mai putem aduce” (https://claude.ai/artifact/8KJ9nLyZ9GC8tmhDCcHTiD).
 - Concluzia: nu concurăm pe catalog (SIIIR e obligatoriu și gratuit din 2025–2026), ci luăm de pe umerii profesorilor și ai directorului documentele pe care oricum le predau.
-- [ ] Așteaptă OK-ul lui Flavian pentru primele cinci, în ordine: antrenament Evaluarea Națională II și IV (barem, raport pe itemi, gata în martie 2027);
-  ciorna raportului anual de la CP; evaluarea inițială și finală; registrul de intrări-ieșiri și adeverințele; raportul învățării pentru director.
+- [x] OK primit pe 25.12.2026 („hai să începem”); Flavian a cerut întâi un plan pentru fiecare punct. Planul: documentul
+  „Cele cinci module pentru școli: planul de dezvoltare” (https://claude.ai/artifact/6MXUwwm9V6FvnNz1Zubhvb).
+- [ ] Construim în ordine, câte un modul întreg (cod, teste, manual, școala demo, verificare pe ecran), fiecare publicat doar cu OK:
+  1. Evaluarea Națională II și IV: antrenament (teste originale, barem, raport pe itemi) gata pe 12.02.2027; după proba reală
+     (punctaje pe itemi după Caietul cadrului didactic al școlii, ciorna PII, proces-verbal pentru părinți, raportul școlii) gata pe 12.03.2027.
+     Sursa: metodologia EN II-IV-VI (OME 6.405/2025): II = 3 teste × 45 min, IV = 2 teste × 60 min.
+  2. Raportul anual de la CP (structura din Anexa 1 a metodologiei, 4 domenii, 3 niveluri pe competență) gata pe 09.04.2027;
+     de verificat forma aprobată în Monitorul Oficial (documentul citit e marcat „PROIECT”).
+  3. Evaluarea finală (14 perechi clasă × materie, I–IV) gata pe 07.05.2027; evaluarea inițială gata pe 30.07.2027.
+  4. Secretariat: registrul de intrări-ieșiri (coloanele după registrul școlii) și adeverințe de elev; fără CNP salvat; gata pe 21.05.2027.
+  5. Raportul învățării pentru director (intern + pentru inspectorat, fără nume, grupuri sub 5 ascunse) gata pe 11.06.2027.
+- [ ] Ce i-am cerut lui Flavian: o învățătoare de a II-a și una de a IV-a care să citească testele EN; registrul și un model de adeverință
+  de la o școală parteneră; dacă adăugăm și raportul de la clasa I (Anexa 2).
 - [ ] Mai târziu: planificarea calendaristică (pentru septembrie 2027), calendarul directorului, dosarul pentru evaluare și RAEI,
   procese-verbale CA/CP, cereri online de la părinți, achiziții directe, inventarul anual, mesaje către părinți, curs de formare acreditat.
 - Reguli: importul în SIIIR doar după documentația oficială; ciornele pe structura încărcată de școală, nu formulare ghicite;
