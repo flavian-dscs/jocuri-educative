@@ -33,8 +33,17 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
      - [ ] Decizii 1b: aplicația nu trimite nimic în aplicația națională de colectare (o încarcă informaticianul/secretarul);
        procesul-verbal, PII-ul și raportul școlii sunt modele propuse, nu formulare oficiale; grupele după procent sunt ale
        noastre, nu nivelurile din Caietul cadrului didactic. De arătat unui director și unei învățătoare înainte de mai 2027.
-  2. Raportul anual de la CP (structura din Anexa 1 a metodologiei, 4 domenii, 3 niveluri pe competență) gata pe 09.04.2027;
-     de verificat forma aprobată în Monitorul Oficial (documentul citit e marcat „PROIECT”).
+  2. Raportul anual de la CP (structura din Anexa 1 a metodologiei, 4 domenii, 3 niveluri pe competență) gata pe 09.04.2027.
+     - [x] Partea de aplicație (tot în v132, încă nepublicată): pagina „📋 Raportul anual (CP)”, tabelul elev × competență pe
+       domenii, propunerile din răspunsurile la lecțiile de CP (de la 10 răspunsuri; ≥75% I, 50–74% S, sub 50% N), 15 competențe
+       doar din observație (👁), confirmare pe coloană/domeniu, raportul copilului cu punctele tari și aspectele de remediat,
+       final doar cu toate cele 49 de bife, bifa „comunicat”, tipărirea A4 pe structura anexei, manualul, școala demo.
+     - [ ] De verificat: forma aprobată prin OME nr. 6.583/2024 (Monitorul Oficial nr. 909 bis/09.09.2024). Site-urile oficiale
+       (rocnee.eu, legislatie.just.ro) nu au răspuns pe 25.12; textele competențelor sunt din documentul CNEE din august 2024.
+       Dacă forma aprobată diferă, schimbăm lista din `server/raport-cp.js` (DOMENII).
+     - [ ] Decizii 2: pragurile și minimul de 10 răspunsuri sunt ale noastre; codul SIIIR și numărul de înregistrare se scriu
+       de mână (nu le păstrăm); raportul nu se trimite încă părintelui în aplicația pentru familii (de discutat, e confidențial).
+     - [ ] Mai târziu, cu aceeași mecanică: raportul de la clasa I (Anexa 2), dacă Flavian îl vrea.
   3. Evaluarea finală (14 perechi clasă × materie, I–IV) gata pe 07.05.2027; evaluarea inițială gata pe 30.07.2027.
   4. Secretariat: registrul de intrări-ieșiri (coloanele după registrul școlii) și adeverințe de elev; fără CNP salvat; gata pe 21.05.2027.
   5. Raportul învățării pentru director (intern + pentru inspectorat, fără nume, grupuri sub 5 ascunse) gata pe 11.06.2027.

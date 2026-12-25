@@ -89,6 +89,7 @@ aplicația.”
    - Testele de unitate, calificativele, diplomele
    - Pregătirea pentru Evaluarea Națională (II și IV): testele de antrenament, punctajele pe itemi, raportul
    - După Evaluarea Națională: structura probei, punctajele, PII, procesul-verbal pentru părinți
+   - Raportul anual de evaluare de la clasa pregătitoare (Anexa 1): bifele pe competențe, propunerile, tipărirea
    - Învățarea remedială (ÎR) și literația
    - Ședința cu părinții, fișa elevului, adeverința de portofoliu
 4. **PRIMII (proiectul)**
@@ -242,6 +243,22 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   dezvoltare, menținere, accelerare), de schimbat și salvat în `en_raport_scoala`, apoi tipărite fără nume de elevi.
   Școala demo are un exemplu, cu structura luată din testul de antrenament 4. Manual: `elevi-en-dupa`, `elevi-en-pii`,
   `elevi-en-parinti`, `scoala-raport-en`.
+
+- **📋 Raportul anual de evaluare de la clasa pregătitoare** (modulul 2 din „Cele cinci module pentru școli”). Pagina
+  `/clasa/:id/raport-cp`, în meniul clasei pregătitoare (**Rapoarte și părinți** → **📋 Raportul anual (CP)**). Structura
+  din Anexa nr. 1 la Metodologia de completare și valorificare a rapoartelor descriptive de evaluare (OME nr. 6.583/2024):
+  4 domenii, 49 de competențe, un singur nivel bifat (nerealizată / realizată cu sprijin / realizată independent), punctele
+  tari și aspectele de remediat sau aprofundat, semnătura cadrului didactic. Codurile din anexă sunt cele din programele de
+  la CP (CLR, MEM, DP, EF), deci răspunsurile copiilor la lecțiile din aplicație se leagă de competențe prin
+  `curriculum/programe/0-*.json`. Propunerea (estompată, „I?”) apare doar de la 10 răspunsuri: ≥75% independent, 50–74%
+  cu sprijin, sub 50% nerealizată; 15 competențe (mișcarea, igiena, dialogul, interesul, scrisul de mână) sunt doar din
+  observația învățătorului (👁). Confirmare pe coloană, pe domeniu sau căsuță cu căsuță; se tipărește doar ce e bifat de
+  învățător. Raportul final cere toate cele 49 de bife și textele de la final; o bifă schimbată îl readuce la ciornă. Bifa
+  „comunicat” părinților doar pe raportul final. Tipărire A4 pe structura anexei (județul, localitatea și școala din datele
+  școlii; numărul și codul SIIIR se scriu de mână). Doar învățătorul clasei și directorul. `server/raport-cp.js`,
+  `server/routes/raport-cp.js`, `public/js/views/raport-cp.js`, test `test/raport-cp.test.js`; în școala demo, clasa
+  pregătitoare are bifele confirmate la limbaj, propunerile neconfirmate la cognitiv și trei rapoarte finale. Forma aprobată din Monitorul Oficial
+  n-am putut-o deschide (site-urile oficiale nu au răspuns); textele competențelor sunt din documentul CNEE din 2024.
 
 ### v131 (publicată pe 25 decembrie 2026)
 - **🇷🇴🌍 Povești adevărate** (Flavian, 24.12: „povești din întâmplări reale… despre daci, despre romani… geografie, munți,

@@ -1262,3 +1262,21 @@ table.en-grila td { padding: 3px 4px; }
 .en-masura { border-top: 1px dashed var(--border, #e3e6ee); padding-top: 8px; display: flex; flex-direction: column; gap: 6px; }
 .en-masura:first-of-type { border-top: 0; padding-top: 0; }
 .en-masura-cap { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; } .en-masura-cap select { margin-left: auto; width: auto; min-width: 170px; }
+/* 📋 raportul anual de la clasa pregătitoare */
+.link-btn { background: none; border: 0; padding: 0; color: var(--primary, #2563eb); font: inherit; text-align: left; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.row-wrap { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.cp-grila th { font-size: .8rem; white-space: nowrap; } .cp-grila th .btn-sm { padding: 1px 7px; margin-top: 3px; }
+.cp-grila td { padding: 3px 4px; }
+.cp-casuta { width: auto; min-width: 46px; padding: 3px 4px; font-size: .85rem; border-radius: 6px; text-align: center; }
+.cp-casuta.cp-mare { min-width: 200px; text-align: left; }
+.cp-casuta.cp-propus { border-style: dashed; color: #6b7280; font-style: italic; background: #f8fafc; }
+.cp-casuta.cp-i { background: #e7f6ec; border-color: #7cc596; }
+.cp-casuta.cp-s { background: #fff7e0; border-color: #e3c160; }
+.cp-casuta.cp-n { background: #fdecec; border-color: #e39a9a; }
+.cp-legenda ul { margin: 4px 0 10px; padding-left: 20px; } .cp-legenda li { margin: 2px 0; }
+.cp-domeniu { border: 1px solid var(--line, #e3e6ee); border-radius: 10px; padding: 8px 12px; }
+.cp-domeniu summary { cursor: pointer; padding: 2px 0; }
+.cp-domeniu > .stack-sm { margin-top: 10px; }
+.cp-rand { display: flex; gap: 10px; align-items: center; justify-content: space-between; border-top: 1px dashed var(--line, #e3e6ee); padding-top: 6px; }
+@media (max-width: 640px) { .cp-rand { flex-direction: column; align-items: stretch; } .cp-casuta.cp-mare { min-width: 0; width: 100%; } }
+.cp-grila td.st, .cp-grila th.st { white-space: nowrap; position: sticky; left: 0; background: var(--card, #fff); z-index: 1; }

@@ -25,6 +25,7 @@ import { greseliPagina } from './views/greseli.js';
 import { remedierePagina } from './views/remediere.js';
 import { literatiePagina } from './views/literatie.js';
 import { evaluareNationalaPagina } from './views/evaluare-nationala.js';
+import { raportCpPagina } from './views/raport-cp.js';
 import { primiiPagina, documentePagina } from './views/primii.js';
 import { birouPagina, pontajPagina, documenteBirouPagina } from './views/birou.js';
 import { pcoPagina } from './views/pco.js';
@@ -116,6 +117,7 @@ const routes = [
   ['/clasa/:id/remediere', remedierePagina],
   ['/clasa/:id/literatie', literatiePagina],
   ['/clasa/:id/evaluare-nationala', evaluareNationalaPagina],
+  ['/clasa/:id/raport-cp', raportCpPagina],
   ['/clasa/:id/sedinta', sedintaClasa],
   ['/elev/:id/sedinta', sedintaElev],
   ['/elev/:id', classroom.studentPage],
@@ -628,6 +630,7 @@ function meniuClasa(orgId, path, navLink) {
       titlu('Rapoarte și părinți'),
       navLink(`${b}/raport`, '📊', 'Ce le e greu'),
       navLink(`${b}/greseli`, '🧭', 'Harta greșelilor'),
+      c && c.grade === 0 ? navLink(`${b}/raport-cp`, '📋', 'Raportul anual (CP)') : null,
       navLink(`${b}/calificative`, '🏅', 'Calificative'),
       navLink(`${b}/parinti`, '📬', 'Raport pentru părinți'),
       navLink(`${b}/sedinta`, '🗂️', 'Fișe pentru ședință'),

@@ -118,6 +118,8 @@ test('secțiunile mari: întrebările tipice găsesc articolul potrivit (fără 
     'Cum fac PII după Evaluarea Națională?': 'Cum fac planurile elevilor după Evaluarea Națională (PII)?',
     'Cum fac procesul-verbal cu părinții după Evaluarea Națională?': 'Cum informez părinții și fac procesul-verbal după Evaluarea Națională?',
     'Cum fac raportul școlii după Evaluarea Națională?': 'Cum fac raportul școlii după Evaluarea Națională?',
+    'Cum fac raportul anual de evaluare la clasa pregătitoare?': 'Cum fac raportul anual de evaluare de la clasa pregătitoare?',
+    'Unde bifez competențele din Anexa 1 la CP?': 'Cum fac raportul anual de evaluare de la clasa pregătitoare?',
     // PRIMII
     'Ce este PRIMII?': 'Ce găsesc în secțiunea PRIMII?',
     'Cine poate alcătui echipa PRIMII?': 'Cum alcătuiesc echipa de proiect PRIMII?',

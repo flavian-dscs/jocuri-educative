@@ -158,6 +158,7 @@ function createApp() {
   app.use('/api', require('./routes/evaluare')); // testele de unitate și calificativele
   app.use('/api', require('./routes/remediere')); // învățarea remedială (ÎR): evaluare inițială, grupe, ora remedială, catalog, fișe de progres
   app.use('/api', require('./routes/evaluare-nationala')); // pregătirea Evaluării Naționale II și IV: teste de antrenament, punctaje pe itemi, raport
+  app.use('/api', require('./routes/raport-cp')); // raportul anual de evaluare de la clasa pregătitoare (Anexa 1, OME 6.583/2024)
   app.use('/api', require('./routes/literatie').router); // literație: proba de citire fluentă
   app.use('/api', require('./routes/primii').router); // PRIMII: echipa de proiect
   app.use('/api', require('./routes/primii-cereri').router); // PRIMII: cererile de documente (🤖 Documente generate)
