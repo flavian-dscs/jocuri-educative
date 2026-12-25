@@ -189,30 +189,51 @@ function alegeVoce(c, laSchimbare, mic = false) {
 }
 
 /** Raftul cu povești al copilului. ctx: { pagina, card, api, inapoi, voceKooli, confetti, kooliPoza, laSfarsit } */
-export async function raftPovesti(c, ctx, { tab = 'carti', clasa = null } = {}) {
+export async function raftPovesti(c, ctx, { tab = 'carti', clasa = null, tema = null, toate = false } = {}) {
   pozaKooli = ctx?.kooliPoza || pozaKooli;
   ctx.pagina(ctx.card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
   const cl = clasa ?? Math.max(0, Math.min(4, c.grade ?? 1));
   const [carti, noapte, st] = await Promise.all([cartiPentru(cl), povestiNoapte(cl), ctx.api(`/copii/${c.id}/povesti`).catch(() => ({ carti: {}, noapte: {} }))]);
-  const deschide = async (carte, fel) => citestePoveste(c, await completeaza(carte), ctx, { fel, inapoi: () => raftPovesti(c, ctx, { tab, clasa: cl }) });
+  const deschide = async (carte, fel) => citestePoveste(c, await completeaza(carte), ctx, { fel, inapoi: () => raftPovesti(c, ctx, { tab, clasa: cl, tema, toate }) });
   const tabBtn = (id, text) => h('button', { class: `pov-tab ${tab === id ? 'activ' : ''}`, onclick: () => raftPovesti(c, ctx, { tab: id, clasa: cl }) }, text);
   const stele = (n) => h('span', { class: 'pov-stele' }, '⭐'.repeat(n) + '☆'.repeat(3 - n));
   let continut;
   if (tab === 'adevarate') {
-    // 🇷🇴 poveștile adevărate: istoria, geografia și natura României, câte 2 pe temă la fiecare clasă
+    // 🇷🇴🌍 poveștile adevărate: întâi temele (cartonașe), apoi poveștile temei, pe clasă sau toate; istoria în ordinea timpului
     const { MATERII, povestiMaterie } = await import('./adevarate/index.js');
-    const teme = await Promise.all(MATERII.map(async (m) => [m, (await povestiMaterie(m.id)).filter((x) => x.clasa === cl)]));
-    continut = ctx.card(
-      h('p', { class: 'f-mic' }, '🇷🇴 Povești adevărate despre țara noastră: dacii și romanii, munții și apele, câmpul, pădurile, animalele și plantele. Totul s-a întâmplat sau există cu adevărat.'),
-      h('div', { class: 'pov-clase' }, [0, 1, 2, 3, 4].map((k) => h('button', { class: `f-btn ${k === cl ? '' : 'alb'} mic`, onclick: () => raftPovesti(c, ctx, { tab, clasa: k }) }, k === 0 ? 'CP' : `Clasa ${CLASE[k]}`))),
-      teme.map(([m, l]) => h('div', {},
-        h('h3', { class: 'pov-grupa' }, `${m.ic} ${m.nume}`),
-        h('div', { class: 'pov-raft' }, l.map((p) => {
-          const s = st.carti?.[p.id];
-          return h('button', { class: `pov-carte adevarata ${s ? 'citita' : ''}`, onclick: () => deschide(p, 'carte') },
-            iconCarte(p), h('b', {}, p.titlu), s ? stele(s.stele) : h('small', { class: 'pov-noua' }, 'Nouă'));
-        })))),
-    );
+    const m = MATERII.find((x) => x.id === tema);
+    if (!m) {
+      const liste = await Promise.all(MATERII.map((x) => povestiMaterie(x.id)));
+      continut = ctx.card(
+        h('p', { class: 'f-mic' }, '🇷🇴🌍 Povești adevărate: istoria românilor și a lumii, natura României, Biblia și credințele oamenilor, cum funcționează lucrurile din jur. Totul s-a întâmplat sau există cu adevărat. Alege o temă:'),
+        h('div', { class: 'ad-teme' }, MATERII.map((x, i) => {
+          const ascultate = liste[i].filter((p) => st.carti?.[p.id]).length;
+          return h('button', { class: 'ad-tema', onclick: () => raftPovesti(c, ctx, { tab, clasa: cl, tema: x.id, toate: false }) },
+            h('span', { class: 'ad-tema-ic' }, x.ic), h('b', {}, x.nume), h('small', {}, x.desc),
+            h('small', { class: 'ad-tema-nr' }, ascultate ? `${ascultate} din ${liste[i].length} ascultate` : `${liste[i].length} povești`));
+        })),
+      );
+    } else {
+      const lista = await povestiMaterie(m.id);
+      const l = toate ? lista : lista.filter((p) => p.clasa === cl);
+      const numeClasa = (k) => (k === 0 ? 'CP' : `Clasa ${CLASE[k]}`);
+      continut = ctx.card(
+        h('div', { class: 'ad-cap' }, h('button', { class: 'f-btn alb mic', onclick: () => raftPovesti(c, ctx, { tab, clasa: cl }) }, '← Toate temele'), h('h3', { class: 'pov-grupa' }, `${m.ic} ${m.nume}`)),
+        h('div', { class: 'pov-clase' },
+          [0, 1, 2, 3, 4].map((k) => h('button', { class: `f-btn ${!toate && k === cl ? '' : 'alb'} mic`, onclick: () => raftPovesti(c, ctx, { tab, clasa: k, tema, toate: false }) }, numeClasa(k))),
+          h('button', { class: `f-btn ${toate ? '' : 'alb'} mic`, onclick: () => raftPovesti(c, ctx, { tab, clasa: cl, tema, toate: true }) }, m.cronologic ? '🕰️ Toate, în ordinea timpului' : 'Toate')),
+        l.length
+          ? h('div', { class: 'pov-raft' }, l.map((p) => {
+            const s = st.carti?.[p.id];
+            return h('button', { class: `pov-carte adevarata ${s ? 'citita' : ''}`, onclick: () => deschide(p, 'carte') },
+              m.cronologic && p.an ? h('small', { class: 'ad-an' }, `🕰️ ${p.an}`) : null,
+              iconCarte(p), h('b', {}, p.titlu),
+              toate ? h('small', { class: 'ad-clasa' }, numeClasa(p.clasa)) : null,
+              s ? stele(s.stele) : h('small', { class: 'pov-noua' }, 'Nouă'));
+          }))
+          : h('p', { class: 'f-centru' }, 'La această clasă nu sunt încă povești din tema asta. Apasă „Toate”.'),
+      );
+    }
   } else if (tab === 'noapte') {
     continut = ctx.card(
       h('p', { class: 'f-mic' }, '🌙 Povești liniștite, de ascultat înainte de somn. Mama sau tata le pot porni din „Părinte”: se citesc singure, iar ecranul rămâne blocat până la PIN.'),
@@ -404,7 +425,9 @@ export function citestePoveste(c, carte, ctx, opt = {}) {
       return inapoi?.();
     }
     voce.elibereaza();
-    intrebari(c, carte, ctx, { v, inapoi, dinNou: () => citestePoveste(c, carte, ctx, opt) });
+    const dinNou = () => citestePoveste(c, carte, ctx, opt);
+    if (carte.adevarata) return sfarsitAdevarata(c, carte, ctx, { v, inapoi, dinNou });
+    intrebari(c, carte, ctx, { v, inapoi, dinNou });
   }
   butonPlay.onclick = () => (merge ? opreste() : citeste(0));
   butonAuto.onclick = () => {
@@ -455,6 +478,20 @@ export function citestePoveste(c, carte, ctx, opt = {}) {
 }
 
 // ------------------------------------------------------------------ întrebările de după
+/** La sfârșitul unei povești adevărate copilul alege: răspunde la întrebări (steluțe și bănuți) sau doar a ascultat. */
+function sfarsitAdevarata(c, carte, ctx, { v, inapoi, dinNou }) {
+  ctx.pagina(
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: inapoi }, '←'), h('div', { class: 'nume' }, `${carte.icon} ${carte.titlu}`)),
+    ctx.card(h('div', { class: 'f-centru pov-rezultat' },
+      h('div', { class: 'ad-gata' }, '🎉'),
+      h('h2', {}, 'Ai ascultat povestea!'),
+      carte.fapt ? h('p', { class: 'ad-fapt' }, h('b', {}, '💡 Știai că? '), carte.fapt) : null,
+      carte.intrebari?.length ? h('button', { class: 'btn-mare', onclick: () => intrebari(c, carte, ctx, { v, inapoi, dinNou }) }, '❓ Răspund la întrebări', h('small', { class: 'ad-sub' }, 'și câștig steluțe și bănuți')) : null,
+      h('button', { class: 'f-btn alb', onclick: inapoi }, '🎧 Doar am ascultat: altă poveste'),
+      h('button', { class: 'f-btn alb', onclick: dinNou }, '🔁 Ascult din nou'),
+    )),
+  );
+}
 async function intrebari(c, carte, ctx, { v, inapoi, dinNou }) {
   const lista = carte.intrebari || [];
   const voce = cititor(c, ctx);
@@ -474,7 +511,6 @@ async function intrebari(c, carte, ctx, { v, inapoi, dinNou }) {
         h('p', {}, mesaj),
         r?.banuti ? h('p', { class: 'f-ok' }, `+${r.banuti} bănuți 💰`, r.xp ? ` · +${r.xp} XP` : '') : r?.xp ? h('p', { class: 'f-ok' }, `+${r.xp} XP`) : null,
         r?.plafon ? h('p', { class: 'f-mic' }, 'Ai strâns azi toți bănuții de la povești. Steluțele rămân!') : null,
-        carte.fapt ? h('p', { class: 'ad-fapt' }, h('b', {}, '💡 Știai că? '), carte.fapt) : null,
         h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: inapoi }, carte.adevarata ? '🇷🇴 Altă poveste' : '📚 Altă poveste'), h('button', { class: 'f-btn alb', onclick: dinNou }, '🔁 Citește din nou')))),
     );
   };

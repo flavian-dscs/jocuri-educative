@@ -99,7 +99,7 @@ aplicația.”
 5. **Biroul școlii (secretariat, contabilitate, personal de proiect)**: vezi articolele de mai jos
    - 💼 Unde sunt în meniu: grupurile „Biroul școlii” și „Contabilitate”, filele de sus (`birou-meniu-grupuri`, v129)
    - 📚 Cine citește poveștile acasă și cum se schimbă vocea (`familie-povesti-voce`, v131)
-   - 🇷🇴 Poveștile adevărate despre România: istorie, geografie, câmp, păduri, animale, plante (`familie-povesti-adevarate`, v131)
+   - 🇷🇴 Poveștile adevărate: istoria românilor și a lumii, natura României, Biblia și credințele, cum funcționează lucrurile (`familie-povesti-adevarate`, v131)
    - 📚 Datele de exemplu din Contabilitate: ce sunt, banda, cine le pune și le șterge (`birou-date-exemplu`, v129)
    - 🗄️ Documentele biroului: încărcarea pe categorii și luni, categoriile proprii (`birou-documente-birou`,
      `birou-documente-categorii`)
@@ -208,16 +208,20 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v131 (încă nepublicată)
-- **🇷🇴 Povești adevărate** (Flavian, 24.12: „povești din întâmplări reale… despre daci, despre romani… geografie, munți,
-  câmpii, agricultură, pădurile, fauna, plantele României… de la clasa pregătitoare până la clasa a 4-a, câte 10 pe
-  materie”): în aplicația de acasă, **📚 Povești → 🇷🇴 Adevărate**, 6 teme × 10 = 60 de povești, câte 2 pe temă la fiecare
-  clasă (CP: 5 pagini, 3 întrebări; I: 6 și 4; II: 7 și 5; III–IV: 8 și 5). Datele în `public/js/adevarate/` (`istorie`,
-  `geografie`, `agricultura`, `paduri`, `fauna`, `plante`, încărcate la cerere din `index.js`). Scenele sunt desenate în
-  cod (`adevarate/scene.js`: 15 fundaluri SVG — munte, mare, cetate, deltă, peșteră… — și personaje emoji care se mișcă:
-  `'@munte 🐐^ 🪨'`), stilurile `.ad-*` în `familie.html`. La sfârșit: întrebări (aceleași steluțe și bănuți ca la cărți,
-  prin `/copii/:id/povesti`) și caseta „💡 Știai că?”. Vocea (Povestitoarea/Povestitorul/Kooli) se face pe server la
-  prima ascultare. Cititorul nu mai taie „2.600 de ani” în două propoziții. Testul `test/povesti-adevarate.test.js`.
-  Manual: `familie-povesti-adevarate`.
+- **🇷🇴🌍 Povești adevărate** (Flavian, 24.12: „povești din întâmplări reale… despre daci, despre romani… geografie, munți,
+  câmpii, agricultură, pădurile, fauna, plantele României… câte 10 pe materie”; 25.12: „cronologic toată istoria noastră”,
+  plus cultură generală despre lume — războaiele mondiale, imperii, colonii, America —, religii și Biblia, explicații de
+  tipul „cum funcționează”, cu întrebări la final sau doar de ascultat): în aplicația de acasă, **📚 Povești → 🇷🇴 Adevărate**,
+  9 teme, 160 de povești: Istoria românilor (40, de la Peștera cu Oase la 1989 și UE), Munți, ape și câmpii, Câmpul și ograda,
+  Pădurile, Animalele, Plantele României (câte 10), Istoria lumii (30), Biblia și credințele lumii (20), Cum funcționează? (20).
+  Mărimea după clasă (CP: 5 pagini, 3 întrebări; I: 6 și 4; II: 7 și 5; III–IV: 8 și 5). Ecranul: temele ca cartonașe; în temă,
+  clasa sau „🕰️ Toate, în ordinea timpului” (istoria are `an` și `ord`). Datele în `public/js/adevarate/` (o temă poate avea
+  mai multe fișiere: `fisiere` în `index.js`, încărcate la cerere). Scenele sunt desenate în cod (`adevarate/scene.js`:
+  21 de fundaluri SVG — munte, mare, cetate, castel, biserică, deșert, spațiu, atelier… — și personaje emoji care se mișcă:
+  `'@munte 🐐^ 🪨'`), stilurile `.ad-*` în `familie.html`. La sfârșit: „💡 Știai că?” și alegerea **❓ Răspund la întrebări**
+  (aceleași steluțe și bănuți ca la cărți, prin `/copii/:id/povesti`) sau **🎧 Doar am ascultat**. Vocea
+  (Povestitoarea/Povestitorul/Kooli) se face pe server la prima ascultare. Cititorul nu mai taie „2.600 de ani” în două
+  propoziții. Testul `test/povesti-adevarate.test.js`. Manual: `familie-povesti-adevarate`.
 - **📚 Povestitori noi la poveștile de acasă** (Flavian, 24.12: „vocea lui Kooli din povești e monotonă”; a ales din
   mostre): **Povestitoarea = Anca** (`GRHbHyXbUO8nF4YexVTa`), **Povestitorul = Geo** (`flT7eoDJclYSobTEQL4e`), în
   `server/kooli-voci.json` (P și B), cu setările obișnuite ale vocii, ca în mostre, doar puțin mai rar (0,95). Povestitoarea citește implicit

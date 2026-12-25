@@ -1,7 +1,7 @@
 // 🏛️ Istoria noastră: dacii, grecii de la Histria, romanii și nașterea poporului român (2 povești pe clasă).
 export default [
   // ----- CP
-  { id: 'ad-ist-01', t: 'Dacii, oamenii din munți', i: '🐺', clasa: 0,
+  { id: 'ad-ist-01', t: 'Dacii, oamenii din munți', i: '🐺', clasa: 0, an: 'acum 2.500 de ani', ord: -500,
     p: [
       ['@munte 🏔️ 🏡', 'Demult, demult de tot, în munții și pe câmpiile țării noastre trăiau dacii.'],
       ['@sat 🧔 🐑> 🐎>', 'Dacii aveau case de lemn și grădini. Creșteau oi, vaci și cai și semănau grâu.'],
@@ -15,7 +15,7 @@ export default [
       ['Ce avea steagul dacilor?', 'cap de lup', 'cap de pisică|o floare|o stea', 5],
     ],
     fapt: 'Steagul dacilor se numea „draco”. Îl putem vedea sculptat pe Columna lui Traian, la Roma.' },
-  { id: 'ad-ist-02', t: 'Histria, orașul de lângă mare', i: '⛵', clasa: 0,
+  { id: 'ad-ist-02', t: 'Histria, orașul de lângă mare', i: '⛵', clasa: 0, an: 'anul 630 î.Hr.', ord: -630,
     p: [
       ['@mare ⛵~ ⛵~', 'Acum mai bine de 2.600 de ani, niște corăbii au venit pe Marea Neagră, de foarte departe.'],
       ['@mare 🧑‍🦱 🏺', 'În corăbii erau greci, oameni pricepuți la navigat și la negoț. Au coborât pe țărm.'],
@@ -30,7 +30,7 @@ export default [
     ],
     fapt: 'Histria se află în județul Constanța, lângă lacul Sinoe. Pe vremuri, marea ajungea chiar lângă zidurile orașului.' },
   // ----- clasa I
-  { id: 'ad-ist-03', t: 'Sarmizegetusa, cetatea regilor', i: '🏰', clasa: 1,
+  { id: 'ad-ist-03', t: 'Sarmizegetusa, cetatea regilor', i: '🏰', clasa: 1, an: 'sec. I î.Hr.', ord: -60,
     p: [
       ['@munte 🏔️ 🌲 🌲', 'Sus, în Munții Orăștiei, printre păduri, se afla cea mai importantă cetate a dacilor: Sarmizegetusa.'],
       ['@cetate 🏰 👑', 'Aici locuiau regii dacilor. Cetatea avea ziduri groase, din blocuri mari de piatră.'],
@@ -46,7 +46,7 @@ export default [
       ['Cum se numește discul mare de piatră?', 'Soarele de andezit', 'Luna de aur|Steaua de gheață|Roata de lemn', 5],
     ],
     fapt: 'Cetățile dacilor din Munții Orăștiei sunt în Patrimoniul Mondial UNESCO din anul 1999.' },
-  { id: 'ad-ist-04', t: 'Cloșca cu puii de aur', i: '🐥', clasa: 1,
+  { id: 'ad-ist-04', t: 'Cloșca cu puii de aur', i: '🐥', clasa: 1, an: 'acum 1.600 de ani', ord: 400,
     p: [
       ['@deal ⛰️ 🧑‍🌾 🧑‍🌾', 'În anul 1837, doi țărani scoteau piatră dintr-un deal, lângă satul Pietroasele, în județul Buzău.'],
       ['@deal 🪨! ✨*', 'Deodată, sub o lespede de piatră, au văzut ceva strălucind. Era aur!'],
@@ -63,7 +63,7 @@ export default [
     ],
     fapt: 'Comoara a călătorit mult: în timpul Primului Război Mondial a fost dusă la Moscova și s-a întors acasă abia în 1956.' },
   // ----- clasa a II-a
-  { id: 'ad-ist-05', t: 'Burebista, regele care i-a unit pe daci', i: '👑', clasa: 2,
+  { id: 'ad-ist-05', t: 'Burebista, regele care i-a unit pe daci', i: '👑', clasa: 2, an: 'anul 82 î.Hr.', ord: -82,
     p: [
       ['@munte 🏕️ 🏕️ 🏕️', 'Acum mai bine de 2.000 de ani, dacii trăiau împărțiți în multe triburi, fiecare cu șeful lui.'],
       ['@munte 👑 🧔', 'Un rege înțelept, pe nume Burebista, s-a gândit că dacii ar fi mult mai puternici dacă ar fi uniți.'],
@@ -81,7 +81,7 @@ export default [
       ['De ce au devenit dacii puternici?', 'pentru că erau uniți', 'pentru că aveau corăbii|pentru că erau mulți pescari|pentru că locuiau la mare', 7],
     ],
     fapt: 'Burebista a trăit în aceeași vreme cu Iulius Cezar, cel mai cunoscut conducător roman.' },
-  { id: 'ad-ist-06', t: 'Podul lui Apolodor peste Dunăre', i: '🌉', clasa: 2,
+  { id: 'ad-ist-06', t: 'Podul lui Apolodor peste Dunăre', i: '🏗️', clasa: 2, an: 'anul 105', ord: 105,
     p: [
       ['@rau 🌊~ 🌊~', 'Dunărea este un fluviu lat și adânc. Demult, peste ea nu exista niciun pod.'],
       ['@oras 🦅 👑', 'Împăratul roman Traian voia ca armata lui să poată trece Dunărea oricând, nu doar cu bărcile.'],
@@ -100,7 +100,7 @@ export default [
     ],
     fapt: 'Podul a fost terminat în anul 105. Pe Columna lui Traian, la Roma, podul apare sculptat în piatră.' },
   // ----- clasa a III-a
-  { id: 'ad-ist-07', t: 'Decebal și războaiele cu romanii', i: '🛡️', clasa: 3,
+  { id: 'ad-ist-07', t: 'Decebal și războaiele cu romanii', i: '🛡️', clasa: 3, an: 'anii 101–106', ord: 101,
     p: [
       ['@cetate 👑 🧔', 'Decebal a fost unul dintre cei mai viteji regi ai dacilor. A domnit acum aproape 2.000 de ani.'],
       ['@munte 🧔 🛡️ 🐺', 'Era un conducător isteț: își pregătea bine oastea și cunoștea fiecare cărare din munți.'],
@@ -119,7 +119,7 @@ export default [
       ['Ce a devenit o mare parte din Dacia?', 'provincie romană', 'o insulă|un lac|o țară grecească', 8],
     ],
     fapt: 'La Cazanele Dunării, chipul lui Decebal a fost sculptat într-o stâncă uriașă, înaltă de 55 de metri.' },
-  { id: 'ad-ist-08', t: 'Columna lui Traian, o carte de piatră', i: '🗿', clasa: 3,
+  { id: 'ad-ist-08', t: 'Columna lui Traian, o carte de piatră', i: '🗿', clasa: 3, an: 'anul 113', ord: 113,
     p: [
       ['@oras 🏛️ 🦅', 'După războaiele cu dacii, împăratul Traian a vrut ca toată lumea să afle ce s-a întâmplat.'],
       ['@oras 🗿^ 🏛️', 'La Roma, în anul 113, a fost ridicată o coloană înaltă de piatră: Columna lui Traian.'],
@@ -139,7 +139,7 @@ export default [
     ],
     fapt: 'Columna are aproape 30 de metri înălțime, fără soclu. Înăuntru are o scară în spirală, cu 185 de trepte.' },
   // ----- clasa a IV-a
-  { id: 'ad-ist-09', t: 'Cum s-a născut limba română', i: '🗣️', clasa: 4,
+  { id: 'ad-ist-09', t: 'Cum s-a născut limba română', i: '🗣️', clasa: 4, an: 'după anul 106', ord: 160,
     p: [
       ['@sat 🧔 🦅', 'După ce Dacia a devenit provincie romană, au venit acolo mulți coloniști din tot Imperiul Roman.'],
       ['@sat 🏡 🏡 🌾', 'Romanii și dacii au trăit împreună sute de ani. Au lucrat pământul, au făcut negoț și au clădit orașe.'],
@@ -158,7 +158,7 @@ export default [
       ['Cu ce limbi este soră limba română?', 'cu italiana, franceza și spaniola', 'cu chineza și japoneza|cu engleza și germana|cu rusa și araba', 8],
     ],
     fapt: 'Multe dintre cuvintele pe care le spunem în fiecare zi (om, mână, cap, casă, cer) vin din latină.' },
-  { id: 'ad-ist-10', t: 'Biserica de la Histria', i: '⛪', clasa: 4,
+  { id: 'ad-ist-10', t: 'Biserica de la Histria', i: '⛪', clasa: 4, an: 'acum 1.500 de ani', ord: 520,
     p: [
       ['@oras 🏛️ 🌊~', 'Orașul Histria, de lângă Marea Neagră, a trăit peste o mie de ani. A fost întemeiat de greci, apoi a ajuns sub stăpânirea romanilor.'],
       ['@oras 🧑‍🤝‍🧑 ✝️', 'În vremea romanilor, mulți oameni din Dobrogea au devenit creștini.'],
