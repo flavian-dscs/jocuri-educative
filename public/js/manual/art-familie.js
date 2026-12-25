@@ -101,7 +101,7 @@ export default [
     ],
     note: [
       'Un cont nou primește singur primele 7 zile de Premium, fără card. După ele, contul trece pe planul gratuit dacă nu alegeți un abonament.',
-      'Toate lecțiile, poveștile, Muzeul, Școala de șah și jocurile sunt și în planul gratuit, în limita de timp pe zi. Premium adaugă timp și câteva lucruri în plus (fișele, chatul cu prietenii, mai mulți bănuți pe zi din jocuri).',
+      'Toate lecțiile, poveștile, Muzeul, Școala de șah și jocurile sunt și în planul gratuit, în limita de timp pe zi. Premium adaugă timp și câteva lucruri în plus (fișele, toate testele de antrenament pentru Evaluarea Națională, chatul cu prietenii, mai mulți bănuți pe zi din jocuri).',
       'Un singur abonament pentru toți copiii din familie. Fără reclame, în ambele planuri.',
       'Până pornește plata online, butoanele de abonament scriu „În curând”.',
     ],
@@ -160,6 +160,28 @@ export default [
       'Verde: a terminat unitatea și a luat Bine sau Foarte bine la testul ei. Galben: are lecții cu greșeli sau fără toate stelele.',
       'Cu Premium, pe drum puteți deschide și o lecție blocată (apăsați pe ea), ca s-o facă înaintea celorlalte.',
       'Dacă ați trimis o unitate din greșeală, apăsați **Anulează** lângă „🎯 Trimis lui …”.',
+    ],
+  },
+  {
+    id: 'familie-evaluare-nationala',
+    titlu: 'Cum exersează copilul pentru Evaluarea Națională (clasa a II-a, clasa a IV-a) și cum corectez testul?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'evaluarea nationala en simulare test antrenament clasa a doua clasa a patra citit scris matematica barem corectez punctaj itemi',
+    pasi: [
+      'Pe ecranul de acasă al copilului (clasa a II-a sau a IV-a), cardul **Evaluarea Națională** → **▶ Intră**.',
+      'Copilul alege proba și testul, apoi **▶ Începe**. Citește textele, rezolvă itemii și, la final, apasă **📤 Predau testul**. Poate ieși oricând: ce a scris rămâne salvat și continuă de unde a rămas.',
+      'Întrebările cu variante, cu adevărat/fals și cu unirea perechilor se corectează singure, imediat după predare.',
+      'Răspunsurile scrise le corectați dumneavoastră: în **👪 Zona părintelui**, la copil, **📝 Evaluarea Națională** (cifra arată câte teste așteaptă), apoi **✏️ Corectează**.',
+      'La fiecare item scris vedeți cerința, răspunsul copilului și baremul. Alegeți punctajul, apoi **💾 Salvează punctajul**.',
+      'După corectare, dumneavoastră și copilul vedeți punctele, procentul, starea pe fiecare parte a probei și lecțiile de reluat.',
+    ],
+    note: [
+      'Clasa a II-a are trei probe (scris, citit, matematică și explorarea mediului), clasa a IV-a două (limba română, matematică și științe ale naturii); fiecare probă are patru teste.',
+      'În planul gratuit se poate lucra primul test din fiecare probă; cu Premium, toate. La primul test predat din fiecare, copilul primește 💰 15 bănuți.',
+      'Testele sunt de antrenament, scrise de noi după programa școlară; nu sunt testele oficiale ale Evaluării Naționale.',
+      'Cronometrul arată timpul probei (45 sau 60 de minute). Când trece, copilul e anunțat, dar poate termina; acasă contează exersarea.',
+      'Un răspuns scris lăsat gol primește 0 puncte, fără să mai fie nevoie de corectare.',
     ],
   },
   {

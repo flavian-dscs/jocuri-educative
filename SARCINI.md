@@ -33,9 +33,12 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
      - [ ] Decizii 1b: aplicația nu trimite nimic în aplicația națională de colectare (o încarcă informaticianul/secretarul);
        procesul-verbal, PII-ul și raportul școlii sunt modele propuse, nu formulare oficiale; grupele după procent sunt ale
        noastre, nu nivelurile din Caietul cadrului didactic. De arătat unui director și unei învățătoare înainte de mai 2027.
-     - [ ] Simulările EN acasă, pentru copiii cu abonamentul de familie (Flavian, 25.12: „copilul să poată lucra aceste
+     - [x] Simulările EN acasă, pentru copiii cu abonamentul de familie (Flavian, 25.12: „copilul să poată lucra aceste
        simulări dacă are doar abonamentul de familie”): testele de antrenament ale clasei a II-a și a IV-a, în aplicația
        copilului, cu corectarea itemilor închiși și baremul pentru părinte la cei deschiși.
+       Decizii (ale noastre, de confirmat cu Flavian): gratuit primul test din fiecare probă, Premium toate; 15 bănuți la
+       prima predare a unui test; cronometrul doar anunță sfârșitul timpului (nu închide testul); timpul testului nu intră
+       în limita zilnică.
   2. Raportul anual de la CP (structura din Anexa 1 a metodologiei, 4 domenii, 3 niveluri pe competență) gata pe 09.04.2027.
      - [x] Partea de aplicație (tot în v132, încă nepublicată): pagina „📋 Raportul anual (CP)”, tabelul elev × competență pe
        domenii, propunerile din răspunsurile la lecțiile de CP (de la 10 răspunsuri; ≥75% I, 50–74% S, sub 50% N), 15 competențe

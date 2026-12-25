@@ -806,6 +806,32 @@ function creeaza() {
         run("INSERT INTO stele_copil (student_id, n, sursa, ref, zi, created_at) VALUES (?, ?, 'lectie', '', ?, ?)", e.id, 3 + Math.floor(r() * 3), ziIso(d), laOra(d, 18));
       }
       run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', n * 25, n * 3, e.id);
+      // 📝 antrenamentul pentru Evaluarea Națională (clasele a II-a și a IV-a): un test corectat de părinte și unul de corectat
+      if (c.grade === 2 || c.grade === 4) {
+        const ENA = require('./en-acasa');
+        const EN = require('./evaluare-nationala');
+        const probe = EN.probePentru(c.grade);
+        const lucreaza = (testId, corecteaza, zile) => {
+          const T = EN.testul(testId);
+          const { incercare } = ENA.porneste(s, testId, { premium: true });
+          const rasp = T.itemi.map((it) => {
+            const bine = r() < 0.75;
+            if (it.tip === 'alegere') return bine ? it.corect : (it.corect + 1) % it.variante.length;
+            if (it.tip === 'adevarat-fals') return it.afirmatii.map((x) => (r() < 0.8 ? x.corect : !x.corect));
+            if (it.tip === 'potrivire') return it.perechi.map((x, k) => (bine || k ? x[1] : it.perechi[(k + 1) % it.perechi.length][1]));
+            return 'Răspunsul scris de copil la acest item.';
+          });
+          ENA.preda(s, incercare.id, rasp, T.durata * 60 - 300);
+          if (corecteaza) ENA.puncteaza(s, incercare.id, T.itemi.map((it) => (ENA.INCHISE.includes(it.tip) ? null : Math.max(0, it.max - (r() < 0.5 ? 1 : 0)))));
+          run('UPDATE en_acasa SET predat_la = ?, corectat_la = CASE WHEN corectat_la IS NULL THEN NULL ELSE ? END WHERE id = ?', laOra(zileInUrma(zile), 17), laOra(zileInUrma(zile - 1), 20), incercare.id);
+        };
+        try {
+          lucreaza(probe[0].teste[0].id, true, 6);
+          lucreaza(probe[probe.length - 1].teste[0].id, false, 1);
+        } catch (err) {
+          console.error('Școala demo: antrenamentul EN acasă', err.message);
+        }
+      }
       familii.push({ elev: one('SELECT * FROM students WHERE id = ?', e.id), parinte: one('SELECT * FROM parents WHERE id = ?', pid), clasa: one('SELECT * FROM classes WHERE id = ?', c.id) });
     }
     const ctx = { org, rng: r, familii, colegi: (classId) => all('SELECT * FROM students WHERE class_id = ? ORDER BY id', classId), ajutor: { ziIso, zileInUrma, laOra, plusZile, lunea } };

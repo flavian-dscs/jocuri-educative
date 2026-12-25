@@ -244,6 +244,18 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   Școala demo are un exemplu, cu structura luată din testul de antrenament 4. Manual: `elevi-en-dupa`, `elevi-en-pii`,
   `elevi-en-parinti`, `scoala-raport-en`.
 
+- **📝 Evaluarea Națională, exersată acasă** (aplicația pentru familii; cerută de Flavian pe 25.12.2026: „copilul să poată
+  lucra aceste simulări dacă are doar abonamentul de familie”). Copiii de clasa a II-a și a IV-a au pe ecranul de acasă
+  cardul **Evaluarea Națională**: probele clasei, cu cele patru teste de antrenament ale fiecăreia (aceleași ca la școală,
+  scrise de noi, nu teste oficiale). Testul se lucrează pe ecran, cu textele, cronometrul probei (45 / 60 de minute, doar
+  anunță când trece timpul) și salvare automată; la predare se corectează singure alegerea, adevărat/fals și potrivirea,
+  iar un răspuns scris gol primește 0. Celelalte le corectează părintele cu baremul, în zona părintelui (**📝 Evaluarea
+  Națională**, cu numărul testelor de corectat; **✏️ Corectează**, **💾 Salvează punctajul**). Rezultatul (punctele,
+  procentul, starea pe arii ca la raportul clasei, lecțiile de reluat, care se deschid din drumul copilului) îl văd și
+  copilul, și părintele. Gratuit: primul test din fiecare probă; Premium: toate (rând nou în tabelul planurilor). 💰 15
+  bănuți la prima predare a fiecărui test. `server/en-acasa.js`, rutele `/api/familie/copii/:id/en…` și
+  `/api/familie/copii/:id/en-parinte…`, `public/js/en-acasa.js` (încărcat doar la deschidere), test `test/en-acasa.test.js`;
+  în școala demo, părinții de clasa a II-a și a IV-a au un test corectat și unul de corectat. Manual: `familie-evaluare-nationala`.
 - **📋 Raportul anual de evaluare de la clasa pregătitoare și de la clasa I** (modulul 2 din „Cele cinci module pentru
   școli”; clasa I și trimiterea către părinte cerute de Flavian pe 25.12.2026). Pagina `/clasa/:id/raport-anual`, în meniul
   clasei (**Rapoarte și părinți** → **📋 Raportul anual (CP)** / **(clasa I)**). Structura din Anexele nr. 1 (CP, 49 de

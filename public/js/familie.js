@@ -20,7 +20,7 @@ import { imgEmotie, arataEmotie } from './emotii.js';
 // Modulele mari, deschise rar (poveștile, muzeul, atelierul de pictură), nu se descarcă la pornire, ca drumul copilului
 // să apară mai repede pe internet lent. Se încarcă la prima deschidere sau, în liniște, după ce s-a arătat drumul
 // (ca să meargă apoi și fără internet).
-const MODULE_TARZII = { povesti: () => import('./povesti-familie.js'), muzeu: () => import('./muzeu.js'), atelier: () => import('./atelier-familie.js') };
+const MODULE_TARZII = { povesti: () => import('./povesti-familie.js'), muzeu: () => import('./muzeu.js'), atelier: () => import('./atelier-familie.js'), en: () => import('./en-acasa.js') };
 const modul = (nume) =>
   MODULE_TARZII[nume]().catch((e) => {
     alert('Nu am putut deschide. Verifică internetul și încearcă din nou.');
@@ -627,6 +627,7 @@ async function zonaParinte(mesajSus) {
           h('button', { class: 'btn-mic', onclick: () => promisiuneParinte(c) }, c.promisiune ? `${c.promisiune.emoji} ${c.promisiune.adunate}/${c.promisiune.tinta} ⭐` : '🎁 Promisiunea'),
           h('button', { class: 'btn-mic', onclick: () => raportParinte(c) }, '📊 Săptămâna'),
           c.rapoarte_anuale ? h('button', { class: 'btn-mic', title: 'Raportul anual de evaluare, trimis de învățător', onclick: () => raportAnualParinte(c) }, '📋 Raportul anual') : null,
+          c.en_de_corectat != null ? h('button', { class: 'btn-mic', title: 'Testele de antrenament pentru Evaluarea Națională: rezultatele și corectarea cu baremul', onclick: () => modul('en').then((M) => M.enParinte(c, ctxEn(c))) }, '📝 Evaluarea Națională', c.en_de_corectat ? h('b', { class: 'f-nr' }, c.en_de_corectat) : null) : null,
           h('button', { class: 'btn-mic', onclick: () => modul('povesti').then((P) => P.noapteBunaParinte(ctxNoapte(), { copilId: c.id })) }, '🌙 Noapte bună'),
           h('button', { class: 'btn-mic', onclick: () => hartaMeaParinte(c) }, '🧭 Harta mea'),
           h('button', { class: 'btn-mic', onclick: () => drumParinte(c) }, '🗺️ Drumul'),
@@ -1912,6 +1913,7 @@ const comparatiePlanuri = () => [
   ['⏱️ Timp pe zi', `${min(EU.limita)} minute de copil`, 'Fără limită, sau cât alegeți voi'],
   ['🗺️ Lecțiile', 'Pe rând, în ordinea programei', 'Și în ce ordine vreți voi'],
   ['📝 Fișe de lucru', 'Una pe săptămână', 'Toate, pe tabletă sau tipărite'],
+  ['📝 Antrenament pentru Evaluarea Națională (a II-a, a IV-a)', 'Primul test din fiecare probă', 'Toate testele (4 pe probă)'],
   ['💬 Chat cu prietenii aprobați', '—', 'Între 8:00 și 20:00, cu filtru'],
   ['⚔️ Provocarea săptămânii cu prietenii', '—', '✓'],
   ['🏆 Concursul', 'O încercare pe zi', 'Două pe zi și seturi de antrenament'],
@@ -6695,6 +6697,7 @@ async function acasa(c, mesaj, deschideLectia = null, nivel = null) {
     bannerConcurs(c),
     jocuriCard(c),
     cardRecapitulare(c, d),
+    cardEn(c, d),
     cardProvocare(c, d),
     d.ramas === 0 ? gataPeAzi(c, true) : null,
     card(hartaEl(h, d, {
@@ -7583,6 +7586,19 @@ async function vitrinaTrofee(c) {
 // =================================================================== recapitularea (C2)
 // Pe ecranul de acasă (clasele I–IV): când are lecții parcurse acum o zi, o săptămână sau o lună, un card
 // „🔁 Recapitularea”: 6 întrebări amestecate din lecțiile scadente (+ cel mult 2 greșite recent). O dată pe zi.
+/** 📝 Antrenament pentru Evaluarea Națională (clasele a II-a și a IV-a). */
+const ctxEn = (c) => ({
+  pagina, card, api, acasa, confetti: confettiSimplu, cerePin, inapoi: () => zonaParinte(),
+  // lecțiile de reluat: se deschid din drumul copilului, dacă sunt acolo
+  deschideLectia: (id) => acasa(c, null, id),
+});
+function cardEn(c, d) {
+  if (d.offline || ![2, 4].includes(c.grade)) return null;
+  return card(h('div', { class: 'f-recap' },
+    h('div', { class: 'ic' }, '📝'),
+    h('div', { class: 'txt' }, h('b', {}, 'Evaluarea Națională'), h('div', {}, `Antrenament pentru clasa a ${c.grade === 2 ? 'II' : 'IV'}-a: citit, scris, matematică.`), h('small', {}, 'Ca la test: citești, rezolvi, predai')),
+    h('button', { class: 'btn-mare', onclick: () => modul('en').then((M) => M.enEcran(c, ctxEn(c))) }, '▶ Intră')));
+}
 function cardRecapitulare(c, d) {
   const loc = h('div', { class: 'f-recap-loc' });
   if (d.offline || !(c.grade >= 1) || d.ramas === 0) return loc;
