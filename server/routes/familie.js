@@ -283,6 +283,7 @@ function copilOut(s) {
     kooli: require('../kooli').profil(s.id),
     setari: SC.pentru(s.id, F.gradeOf(s)),
     timp_bonus: TB.stare(s.id),
+    rapoarte_anuale: require('../raport-cp').trimiseParintelui(s.id),
   };
 }
 router.get('/eu', (req, res) => {
@@ -675,6 +676,11 @@ router.post('/copii/:id/promisiune/anuleaza', (req, res) => {
   const p = zonaParinte(req);
   if (!Pr.anuleaza(copilul(req, p))) throw new HttpError(404, 'Nu există o promisiune în curs.');
   res.json({ ok: true, promisiune: null });
+});
+// 📋 Raportul anual de evaluare (CP, clasa I), după ce învățătorul l-a trimis părintelui
+router.get('/copii/:id/raport-anual', (req, res) => {
+  const p = zonaParinte(req);
+  res.json({ rapoarte: require('../raport-cp').pentruParinte(copilul(req, p).id) });
 });
 router.get('/copii/:id/raport', (req, res) => {
   const p = zonaParinte(req);

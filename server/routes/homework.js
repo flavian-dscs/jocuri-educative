@@ -778,6 +778,7 @@ pub.get('/parinte/:token', (req, res) => {
     teme,
     album: { lipite, total: S.ALL.length },
     invatare: answers.profilElev(s.id),
+    rapoarte_anuale: require('../raport-cp').pentruParinte(s.id).map((r) => ({ clasa: r.clasa, an: r.an, nume_clasa: r.nume_clasa, trimis_la: r.trimis_la })),
   });
 });
 

@@ -1,12 +1,14 @@
-// 📋 Raportul anual de evaluare de la finalul clasei pregătitoare (Anexa nr. 1, OME nr. 6.583/2024).
+// 📋 Raportul anual de evaluare de la finalul clasei pregătitoare (Anexa nr. 1) și al clasei I (Anexa nr. 2), OME nr. 6.583/2024.
 // Pe fiecare domeniu: tabelul elev × competență, cu un singur nivel bifat (N, S, I). Aplicația propune nivelul din
-// răspunsurile copilului la lecțiile de la CP (doar unde are destule răspunsuri); învățătorul confirmă sau schimbă.
-// Se tipărește doar ce a bifat învățătorul. Raportul e confidențial și se comunică părinților.
+// răspunsurile copilului la lecțiile clasei (doar unde are destule răspunsuri); învățătorul confirmă sau schimbă.
+// Se tipărește doar ce a bifat învățătorul. Raportul final se trimite părintelui (pagina părinților, aplicația pentru familii).
 import { api } from '../api.js';
 import { h, card, pageHead, modal, toast, fmtDate } from '../ui.js';
+import { documentRaport } from '../raport-anual-tipar.js';
 
-const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-const linii = (s) => esc(s).replace(/\n/g, '<br>');
+/** „clasa pregătitoare” / „clasa I”, după clasă. */
+export const numeRaport = (grade) => (grade === 1 ? 'clasa I' : 'clasa pregătitoare');
+export const eticheta = (grade) => (grade === 1 ? 'Raportul anual (clasa I)' : 'Raportul anual (CP)');
 const azi = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(new Date());
 const COD_NIVEL = ['N', 'S', 'I'];
 const CLS_NIVEL = ['cp-n', 'cp-s', 'cp-i'];
@@ -40,26 +42,28 @@ export async function raportCpPagina({ params, navigate }) {
   try {
     d = await api.get(`/classes/${params.id}/raport-cp`);
   } catch (ex) {
-    return h('div', { class: 'stack' }, pageHead('📋 Raportul anual de evaluare', { crumbs: [{ label: 'Pagina clasei', href: `/clasa/${params.id}` }, { label: 'Raportul anual (CP)' }] }), card('Doar la clasa pregătitoare', h('p', {}, ex.message)));
+    return h('div', { class: 'stack' }, pageHead('📋 Raportul anual de evaluare', { crumbs: [{ label: 'Pagina clasei', href: `/clasa/${params.id}` }, { label: 'Raportul anual' }] }), card('Doar la clasa pregătitoare și la clasa I', h('p', {}, ex.message)));
   }
   const dom = d.domenii.some((x) => x.cheie === q.get('d')) ? q.get('d') : d.domenii[0].cheie;
-  const base = `/clasa/${params.id}/raport-cp`;
+  const base = `/clasa/${params.id}/raport-anual`;
+  const cl = numeRaport(d.grade);
   const total = d.domenii.reduce((a, x) => a + x.generale.reduce((b, g) => b + g.specifice.length, 0), 0);
   const finale = d.elevi.filter((e) => e.stare === 'final').length;
   const informati = d.elevi.filter((e) => e.informat_la).length;
+  const trimise = d.elevi.filter((e) => e.trimis_la).length;
   const reincarca = () => navigate(`${base}?d=${dom}`, { replace: true });
 
   const pasi = card('Cum se face raportul', h('div', { class: 'stack-sm' },
     h('ol', { class: 'stack-sm' },
       h('li', {}, h('b', {}, 'Bifați nivelul fiecărei competențe'), ', domeniu cu domeniu: N (nerealizată), S (realizată cu sprijin) sau I (realizată independent). Un singur nivel pe competență.'),
-      h('li', {}, h('b', {}, 'Propunerile aplicației'), ` apar estompate, cu semnul întrebării (de exemplu „I?”). Vin din răspunsurile copilului la lecțiile de la clasa pregătitoare, doar unde are cel puțin ${d.minim} răspunsuri: de la ${d.praguri.independent}% corecte „independent”, între ${d.praguri.sprijin}% și ${d.praguri.independent - 1}% „cu sprijin”, sub ${d.praguri.sprijin}% „nerealizată”. Le confirmați (butonul ✓ de pe coloană) sau alegeți alt nivel. Ce nu ați confirmat nu se tipărește.`),
+      h('li', {}, h('b', {}, 'Propunerile aplicației'), ` apar estompate, cu semnul întrebării (de exemplu „I?”). Vin din răspunsurile copilului la lecțiile de la ${cl}, doar unde are cel puțin ${d.minim} răspunsuri: de la ${d.praguri.independent}% corecte „independent”, între ${d.praguri.sprijin}% și ${d.praguri.independent - 1}% „cu sprijin”, sub ${d.praguri.sprijin}% „nerealizată”. Le confirmați (butonul ✓ de pe coloană) sau alegeți alt nivel. Ce nu ați confirmat nu se tipărește.`),
       h('li', {}, h('b', {}, 'Competențele cu 👁'), ' (mișcarea, igiena, dialogul, interesul, scrisul de mână) nu se văd din întrebări: le bifați din observațiile de la clasă și din portofoliu.'),
       h('li', {}, h('b', {}, 'Punctele tari și aspectele de remediat sau aprofundat'), ': deschideți raportul copilului. Aplicația propune câteva rânduri din bife; le rescrieți cum doriți, apoi salvați raportul ca final și îl tipăriți.'),
-      h('li', {}, h('b', {}, 'Comunicarea către părinți'), ': raportul e confidențial; după ce l-ați discutat cu părintele, bifați „comunicat”. Raportul intră în portofoliul elevului și stă la baza planului individualizat de învățare de la clasa I.')),
-    h('p', { class: 'muted small' }, 'Structura (domeniile, competențele și cele trei niveluri) este cea din Anexa nr. 1 la Metodologia de completare și valorificare a rapoartelor descriptive de evaluare (OME nr. 6.583/2024). Verificați că formularul primit de școală are aceleași competențe; dacă vedeți o diferență, scrieți-ne.'),
+      h('li', {}, h('b', {}, 'Comunicarea către părinți'), ': raportul e confidențial. Când e final, apăsați „📤 Trimite” în dreptul copilului: părintele îl vede în pagina părinților și în aplicația pentru familii și îl poate tipări. Dacă l-ați discutat doar față în față, bifați „comunicat”. Raportul intră în portofoliul elevului și stă la baza planului individualizat de învățare.')),
+    h('p', { class: 'muted small' }, `Structura (domeniile, competențele și cele trei niveluri) este cea din Anexa nr. ${d.anexa} la Metodologia de completare și valorificare a rapoartelor descriptive de evaluare (OME nr. 6.583/2024). Verificați că formularul primit de școală are aceleași competențe; dacă vedeți o diferență, scrieți-ne.`),
     h('div', { class: 'row-wrap' },
       h('button', { class: 'btn', onclick: () => tipareste(params.id) }, '🖨️ Toate rapoartele'),
-      h('span', { class: 'muted small' }, `${finale} din ${d.elevi.length} rapoarte finale · ${informati} comunicate părinților`))));
+      h('span', { class: 'muted small' }, `${finale} din ${d.elevi.length} rapoarte finale · ${trimise} trimise părinților · ${informati} comunicate`))));
 
   const taburi = h('div', { class: 'eval-taburi' }, d.domenii.map((x) => h('a', { class: `btn ${x.cheie === dom ? 'btn-primary' : ''}`, href: `${base}?d=${x.cheie}`, 'data-link': '' }, x.nume.replace(/, a capacităților.*$/, ' și învățarea'))));
   const D = d.domenii.find((x) => x.cheie === dom);
@@ -83,7 +87,7 @@ export async function raportCpPagina({ params, navigate }) {
   const grila = h('div', { class: 'tabel-scroll' }, h('table', { class: 'grila cp-grila' },
     h('tr', {}, h('th', { class: 'st' }, 'Elevul'),
       ...comp.map((c) => h('th', { title: c.text }, h('div', {}, `${c.cod}${c.obs ? ' 👁' : ''}`), d.poate && !c.obs && arePropuneri(c.cheie) ? confirmaBtn({ cheie: c.cheie }, `Confirmă propunerile la ${c.cod} pentru toată clasa`, '✓') : null)),
-      h('th', {}, 'Bifate'), h('th', {}, 'Raportul'), h('th', {}, 'Comunicat')),
+      h('th', {}, 'Bifate'), h('th', {}, 'Raportul'), h('th', {}, 'Părintele'), h('th', {}, 'Comunicat')),
     ...d.elevi.map((e) => h('tr', {},
       h('td', { class: 'st' }, h('button', { class: 'link-btn', onclick: () => raportModal(params.id, e.id, d, reincarca) }, e.nume)),
       ...comp.map((c) => h('td', {}, casuta({
@@ -92,6 +96,7 @@ export async function raportCpPagina({ params, navigate }) {
       }))),
       h('td', {}, `${e.confirmate}/${total}`),
       h('td', {}, e.stare === 'final' ? '✅ final' : e.stare ? '📝 ciornă' : '—'),
+      h('td', {}, trimiteBtn(params.id, e, d.poate, reincarca)),
       h('td', {}, h('label', { class: 'en-bifa', title: e.stare === 'final' ? '' : 'Salvați întâi raportul ca final' },
         h('input', {
           type: 'checkbox', checked: !!e.informat_la, disabled: !d.poate || e.stare !== 'final',
@@ -121,11 +126,28 @@ export async function raportCpPagina({ params, navigate }) {
     grila, legenda));
 
   return h('div', { class: 'stack' },
-    pageHead('📋 Raportul anual de evaluare (clasa pregătitoare)', {
-      crumbs: [{ label: 'Pagina clasei', href: `/clasa/${params.id}` }, { label: 'Raportul anual (CP)' }],
-      sub: `${d.clasa} · anul școlar ${d.an}. Raportul de la finalul clasei pregătitoare, pe cele patru domenii de dezvoltare, pentru fiecare copil. Se finalizează în mai; aplicația vă propune nivelurile din ce au lucrat copiii, iar dumneavoastră le confirmați.`,
+    pageHead(`📋 Raportul anual de evaluare (${cl})`, {
+      crumbs: [{ label: 'Pagina clasei', href: `/clasa/${params.id}` }, { label: eticheta(d.grade) }],
+      sub: `${d.clasa} · anul școlar ${d.an}. Raportul de la finalul clasei ${d.grade === 1 ? 'I' : 'pregătitoare'}, pe cele patru domenii de dezvoltare, pentru fiecare copil. Se finalizează în mai; aplicația vă propune nivelurile din ce au lucrat copiii, iar dumneavoastră le confirmați.`,
     }),
     pasi, taburi, domCard);
+}
+
+/** Trimiterea către părinte: buton pe raportul final, data după ce a fost trimis (cu „retrage”). */
+function trimiteBtn(classId, e, poate, dupa) {
+  const schimba = async (trimis) => {
+    try {
+      const r = await api.put(`/classes/${classId}/raport-cp/elevi/${e.id}/trimis`, { trimis });
+      toast(trimis ? 'Raportul a fost trimis părintelui.' : 'Am retras raportul: părintele nu-l mai vede.');
+      Object.assign(e, r);
+      dupa?.();
+    } catch (ex) {
+      toast(ex.message, 'error');
+    }
+  };
+  if (e.trimis_la) return h('span', { class: 'small' }, `📤 ${fmtDate(e.trimis_la.slice(0, 10))}`, poate ? h('button', { class: 'link-btn small', style: 'margin-left:6px', onclick: () => schimba(false) }, 'retrage') : null);
+  if (e.stare !== 'final') return h('span', { class: 'muted small', title: 'Se trimite după ce raportul e final' }, '—');
+  return poate ? h('button', { class: 'btn btn-sm', onclick: () => schimba(true) }, '📤 Trimite') : h('span', { class: 'muted small' }, 'netrimis');
 }
 
 /** Raportul unui copil: toate domeniile, textele de la final, salvarea și tipărirea. */
@@ -144,7 +166,7 @@ async function raportModal(classId, studentId, d, laInchidere) {
   const total = d.domenii.reduce((a, x) => a + x.generale.reduce((b, g) => b + g.specifice.length, 0), 0);
   const arataStare = () => {
     const n = Object.keys(r.niveluri).length;
-    stare.textContent = `${r.stare === 'final' ? '✅ Raport final' : '📝 Ciornă'} · ${n} din ${total} competențe bifate${r.informat_la ? ` · comunicat părinților pe ${fmtDate(r.informat_la)}` : ''}.`;
+    stare.textContent = `${r.stare === 'final' ? '✅ Raport final' : '📝 Ciornă'} · ${n} din ${total} competențe bifate${r.trimis_la ? ` · trimis părintelui pe ${fmtDate(r.trimis_la.slice(0, 10))}` : ''}${r.informat_la && !r.trimis_la ? ` · comunicat părinților pe ${fmtDate(r.informat_la)}` : ''}.`;
   };
   arataStare();
   const domenii = d.domenii.map((D) => h('details', { class: 'cp-domeniu', open: D.cheie === d.domenii[0].cheie },
@@ -157,7 +179,10 @@ async function raportModal(classId, studentId, d, laInchidere) {
           cheie: c.cheie, nivel: r.niveluri[c.cheie], prop: r.propuneri[c.cheie], poate: d.poate, mare: true,
           onSchimba: (v) => api.put(`/classes/${classId}/raport-cp/elevi/${studentId}/niveluri`, { niveluri: { [c.cheie]: v } }).then((x) => {
             r.niveluri = x.niveluri;
-            if (r.stare === 'final') r.stare = 'ciorna';
+            if (r.stare === 'final') {
+              r.stare = 'ciorna';
+              r.trimis_la = null;
+            }
             arataStare();
           }),
         })))))));
@@ -165,6 +190,7 @@ async function raportModal(classId, studentId, d, laInchidere) {
     try {
       const x = await api.put(`/classes/${classId}/raport-cp/elevi/${studentId}`, { puncte_tari: tari.value, de_lucrat: lucru.value, ...(st ? { stare: st } : {}) });
       r.stare = x.stare;
+      if (r.stare !== 'final') r.trimis_la = null;
       arataStare();
       toast(st === 'final' ? 'Raportul e salvat ca final.' : 'Am salvat.');
       return true;
@@ -196,48 +222,22 @@ async function raportModal(classId, studentId, d, laInchidere) {
       h('button', { class: 'btn', onclick: async () => { if (!d.poate || (await salveaza())) tipareste(classId, studentId); } }, '🖨️ Tipărește'),
       d.poate ? h('button', { class: 'btn', onclick: () => salveaza() }, '💾 Salvează ciorna') : null,
       d.poate ? h('button', { class: 'btn btn-primary', onclick: async () => { if (await salveaza('final')) m.close(); } }, '✅ Salvează ca final') : null,
+      d.poate ? h('button', {
+        class: 'btn btn-primary',
+        title: 'Salvează raportul ca final și îl trimite părintelui',
+        onclick: async () => {
+          if (!(await salveaza('final'))) return;
+          try {
+            await api.put(`/classes/${classId}/raport-cp/elevi/${studentId}/trimis`, { trimis: true });
+            toast('Raportul e final și a fost trimis părintelui.');
+            m.close();
+          } catch (ex) {
+            toast(ex.message, 'error');
+          }
+        },
+      }, '📤 Final și trimis părintelui') : null,
     ].filter(Boolean),
   });
-}
-
-const CSS = `
-  @page { size: A4; margin: 14mm; }
-  body { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; color: #1d2330; font-size: 12px; line-height: 1.4; margin: 0; }
-  .raport { page-break-after: always; } .raport:last-child { page-break-after: auto; }
-  .antet { font-size: 12px; line-height: 1.9; }
-  h1 { text-align: center; font-size: 18px; margin: 26px 0 4px; letter-spacing: .04em; }
-  .sub { text-align: center; font-weight: 600; margin: 0 0 6px; }
-  .an { text-align: center; margin: 0 0 18px; }
-  .elev { margin: 12px 0 18px; line-height: 2; }
-  table { width: 100%; border-collapse: collapse; margin: 0 0 12px; page-break-inside: auto; }
-  tr { page-break-inside: avoid; }
-  th, td { border: 1px solid #555; padding: 4px 6px; vertical-align: top; }
-  th { background: #eef0f4; font-size: 11px; }
-  td.c { width: 62px; text-align: center; vertical-align: middle; font-size: 14px; }
-  td.g { background: #f6f7f9; font-weight: 600; }
-  h2 { font-size: 13px; margin: 14px 0 6px; }
-  .bloc { min-height: 60px; border-bottom: 1px dotted #999; padding: 4px 0; white-space: normal; }
-  .semn { margin-top: 28px; }
-  .nota { color: #666; font-size: 10px; margin-top: 18px; }
-`;
-
-function raportHtml(t, r) {
-  const x = (k, i) => (r.niveluri[k] === i ? '✕' : '');
-  const tabele = t.domenii.map((D) => `<table><tr><th style="text-align:left">${esc(D.nume.toUpperCase())}<br><span style="font-weight:400">Evaluare finală</span></th>${t.niveluri.map((n) => `<th>${esc(n)}</th>`).join('')}</tr>
-    ${D.generale.map((g) => `<tr><td class="g" colspan="4">${esc(g.cod)}. ${esc(g.nume)}</td></tr>${g.specifice.map((c) => `<tr><td>${esc(c.cod)}. ${esc(c.text)}</td>${[0, 1, 2].map((i) => `<td class="c">${x(c.cheie, i)}</td>`).join('')}</tr>`).join('')}`).join('')}</table>`).join('');
-  return `<section class="raport">
-    <div class="antet">JUDEȚUL ${esc(t.judet) || '..............................'}<br>LOCALITATEA ${esc(t.localitate) || '..............................'}<br>UNITATEA DE ÎNVĂȚĂMÂNT ${esc(t.scoala)}<br>NR. ............ / ..................</div>
-    <h1>RAPORT DE EVALUARE</h1>
-    <p class="sub">Raport anual de evaluare a dezvoltării fizice, socioemoționale, cognitive, a limbajului și a comunicării, a dezvoltării capacităților și atitudinilor de învățare la finalul clasei pregătitoare</p>
-    <p class="an">ANUL ȘCOLAR ${esc(t.an)}</p>
-    <div class="elev">Numele și prenumele elevului: <b>${esc(r.nume)}</b><br>COD SIIIR ..............................</div>
-    ${tabele}
-    <h2>APRECIERI ȘI RECOMANDĂRI FINALE</h2>
-    <b>PUNCTE TARI:</b><div class="bloc">${linii(r.puncte_tari)}</div>
-    <b>ASPECTE CARE NECESITĂ REMEDIERE / APROFUNDARE:</b><div class="bloc">${linii(r.de_lucrat)}</div>
-    <div class="semn">CADRU DIDACTIC,<br>${esc(t.invatator)}<br><br>_______________________________________</div>
-    ${r.stare === 'final' ? '' : '<p class="nota">Ciornă: raportul nu a fost încă salvat ca final.</p>'}
-  </section>`;
 }
 
 async function tipareste(classId, studentId = null) {
@@ -250,6 +250,6 @@ async function tipareste(classId, studentId = null) {
   if (!t.rapoarte.length) return toast('Nu sunt elevi în clasă.', 'error');
   const titlu = studentId ? `Raport de evaluare · ${t.rapoarte[0].nume}` : `Rapoartele de evaluare · ${t.clasa}`;
   const frame = h('iframe', { class: 'ir-tipar', title: titlu });
-  frame.srcdoc = `<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><title>${esc(titlu)}</title><style>${CSS}</style></head><body>${t.rapoarte.map((r) => raportHtml(t, r)).join('')}</body></html>`;
+  frame.srcdoc = documentRaport(titlu, t, t.rapoarte);
   modal({ title: `🖨️ ${titlu}`, wide: true, body: frame, actions: [h('button', { class: 'btn btn-primary', onclick: () => frame.contentWindow?.print() }, '🖨️ Tipărește / PDF')] });
 }

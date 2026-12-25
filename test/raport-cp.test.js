@@ -1,5 +1,6 @@
 'use strict';
-// Raportul anual de evaluare de la clasa pregătitoare (Anexa 1): propunerile din răspunsuri, bifele, finalizarea, accesul.
+// Raportul anual de evaluare de la clasa pregătitoare (Anexa 1) și de la clasa I (Anexa 2): propunerile din răspunsuri,
+// bifele, finalizarea, trimiterea către părinte, accesul.
 process.env.DB_FILE = ':memory:';
 process.env.ADMIN_PASSWORD = 'parola-admin';
 
@@ -20,6 +21,16 @@ test('structura raportului: patru domenii, competențele cu coduri unice, legate
   for (const c of CP.COMPETENTE.filter((x) => !x.obs)) assert.ok(cu.has(c.cheie), `${c.cheie} nu are lecții`);
   for (const k of cu) assert.equal(CP.COMPETENTE.find((c) => c.cheie === k).obs, false, `${k} e de observație, nu se propune`);
   assert.deepEqual([90, 75, 74, 50, 49, 0].map(CP.nivelDin), [2, 2, 1, 1, 0, 0]);
+  // Anexa 2 (clasa I): aceleași domenii, 51 de competențe, legate de lecțiile de clasa I
+  const a1 = CP.anexa(1);
+  assert.equal(a1.nr, 2);
+  assert.deepEqual(a1.domenii.map((d) => d.cheie), ['limbaj', 'cognitiv', 'socio', 'fizic']);
+  assert.equal(a1.competente.length, 51);
+  assert.equal(new Set(a1.competente.map((c) => c.cheie)).size, 51);
+  const cu1 = new Set([...a1.lectii.values()].flat());
+  for (const c of a1.competente.filter((x) => !x.obs)) assert.ok(cu1.has(c.cheie), `clasa I: ${c.cheie} nu are lecții`);
+  for (const id of a1.lectii.keys()) assert.match(id, /^1-/);
+  assert.throws(() => CP.anexa(2), /pregătitoare și la clasa I/);
 });
 
 test('raportul de la CP: propunerile, confirmarea, finalizarea, părinții și cine are acces', async () => {
@@ -71,7 +82,7 @@ test('raportul de la CP: propunerile, confirmarea, finalizarea, părinții și c
 
     assert.equal((await strain('GET', `/classes/${c0}/raport-cp`)).status, 403, 'altă învățătoare nu vede clasa');
     assert.equal((await inv('GET', `/classes/${c2}/raport-cp`)).status, 403, 'nu are acces la clasa a II-a');
-    assert.equal((await director('GET', `/classes/${c2}/raport-cp`)).status, 400, 'raportul e doar la clasa pregătitoare');
+    assert.equal((await director('GET', `/classes/${c2}/raport-cp`)).status, 400, 'raportul e doar la clasa pregătitoare și la clasa I');
     let r = await inv('GET', `/classes/${c0}/raport-cp`);
     assert.equal(r.status, 200);
     assert.equal(r.body.poate, true);
@@ -132,12 +143,50 @@ test('raportul de la CP: propunerile, confirmarea, finalizarea, părinții și c
     assert.equal(t.stare, 'final');
     assert.equal(t.puncte_tari, 'Citește etichete.');
     assert.equal(Object.keys(t.niveluri).length, 49);
-    // o bifă schimbată readuce raportul la ciornă
+    // trimis părintelui: îl vede în pagina părinților (linkul secret)
+    const token = 'p'.repeat(24);
+    run('UPDATE students SET parent_token = ? WHERE id = ?', token, bun);
+    const anonim = sesiune();
+    assert.equal((await anonim('GET', `/parinte/${token}/raport-anual`)).body.rapoarte.length, 0, 'netrimis: părintele nu-l vede');
+    assert.equal((await inv('PUT', `/classes/${c0}/raport-cp/elevi/${slab}/trimis`, { trimis: true })).status, 400, 'ciorna nu se trimite');
+    assert.equal((await strain('PUT', `/classes/${c0}/raport-cp/elevi/${bun}/trimis`, { trimis: true })).status, 403);
+    r = await inv('PUT', `/classes/${c0}/raport-cp/elevi/${bun}/trimis`, { trimis: true });
+    assert.equal(r.status, 200);
+    assert.ok(r.body.trimis_la);
+    r = await anonim('GET', `/parinte/${token}/raport-anual`);
+    assert.equal(r.body.rapoarte.length, 1);
+    assert.equal(r.body.rapoarte[0].anexa, 1);
+    assert.equal(r.body.rapoarte[0].raport.puncte_tari, 'Citește etichete.');
+    assert.equal(Object.keys(r.body.rapoarte[0].raport.niveluri).length, 49);
+    assert.equal((await anonim('GET', `/parinte/${token}`)).body.rapoarte_anuale.length, 1);
+    assert.equal(CP.trimiseParintelui(bun), 1);
+    assert.equal((await anonim('GET', `/parinte/${'x'.repeat(24)}/raport-anual`)).status, 404);
+    assert.ok(one("SELECT 1 FROM activity_log WHERE action = 'raport_anual_trimis'"));
+    // o bifă schimbată readuce raportul la ciornă și părintele nu-l mai vede
     await inv('PUT', `/classes/${c0}/raport-cp/elevi/${bun}/niveluri`, { niveluri: { 'fizic.3.3': 1 } });
     r = await inv('GET', `/classes/${c0}/raport-cp/elevi/${bun}`);
     assert.equal(r.body.stare, 'ciorna');
+    assert.equal(r.body.trimis_la, null);
+    assert.equal((await anonim('GET', `/parinte/${token}/raport-anual`)).body.rapoarte.length, 0);
     assert.equal(r.body.puncte_tari, 'Citește etichete.', 'textele salvate rămân');
     assert.ok(one("SELECT 1 FROM activity_log WHERE action = 'raport_cp_final'"));
+
+    // clasa I: Anexa 2, propunerile din lecțiile de clasa I
+    const c1 = one('SELECT id FROM classes WHERE org_id = ? AND grade = 1', org).id;
+    const e1 = one('SELECT id FROM students WHERE class_id = ? AND active = 1 ORDER BY id LIMIT 1', c1).id;
+    run('DELETE FROM answers WHERE class_id = ?', c1);
+    const L1 = [...CP.anexa(1).lectii].find(([, k]) => k.includes('cognitiv.1.4'))[0];
+    for (let i = 0; i < 12; i++) run("INSERT INTO answers (org_id, class_id, student_id, subject, lesson, cheie, prompt, correct) VALUES (?, ?, ?, 'matematica', ?, 'k', 'p', ?)", org, c1, e1, L1, i < 7 ? 1 : 0);
+    r = await director('GET', `/classes/${c1}/raport-cp`);
+    assert.equal(r.status, 200);
+    assert.equal(r.body.anexa, 2);
+    assert.equal(r.body.nume_clasa, 'clasei întâi');
+    assert.equal(r.body.domenii.reduce((a, d) => a + d.generale.reduce((b, g) => b + g.specifice.length, 0), 0), 51);
+    assert.equal(r.body.elevi.find((e) => e.id === e1).propuneri['cognitiv.1.4'].nivel, 1, '7 din 12: cu sprijin');
+    assert.equal((await director('PUT', `/classes/${c1}/raport-cp/elevi/${e1}/niveluri`, { niveluri: { 'limbaj.2.4': 2 } })).status, 200, 'competență care există doar la clasa I');
+    assert.equal((await director('PUT', `/classes/${c1}/raport-cp/elevi/${e1}/niveluri`, { niveluri: { 'cognitiv.1.1': 2 } })).status, 200);
+    r = await director('PUT', `/classes/${c1}/raport-cp/elevi/${e1}`, { puncte_tari: 'x', de_lucrat: 'y', stare: 'final' });
+    assert.match(r.body.error, /49 competențe/);
   } finally {
     server.close();
   }

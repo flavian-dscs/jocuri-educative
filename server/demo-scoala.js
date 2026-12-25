@@ -624,20 +624,21 @@ function creeaza() {
         }
       }
 
-      // ---------- raportul anual de la CP (Anexa 1): limbajul confirmat, la cognitiv propunerile încă de confirmat, trei rapoarte complete ----------
-      if (g === 0) {
+      // ---------- raportul anual (CP: Anexa 1, clasa I: Anexa 2): limbajul confirmat, la cognitiv propunerile încă de confirmat,
+      // trei rapoarte finale, primele două trimise părinților (primul copil e al părintelui demo al clasei) ----------
+      if (g <= 1) {
         const CP = require('./raport-cp');
-        const c0 = { id: cls.id, grade: 0 };
+        const c0 = { id: cls.id, grade: g };
         CP.confirma(c0, { domeniu: 'limbaj' }, cls.inv);
         for (const e of cls.elevi.slice(0, 3)) {
           const prop = CP.propuneri(c0).get(e.id) || {};
           const niv = {};
-          for (const c of CP.COMPETENTE) niv[c.cheie] = prop[c.cheie]?.nivel ?? (e.p > 0.66 ? 2 : e.p > 0.33 ? 1 : 0);
+          for (const c of CP.anexa(g).competente) niv[c.cheie] = prop[c.cheie]?.nivel ?? (e.p > 0.66 ? 2 : e.p > 0.33 ? 1 : 0);
           CP.seteazaNiveluri(c0, e.id, niv, cls.inv);
-          const txt = CP.ciornaAprecieri(niv);
+          const txt = CP.ciornaAprecieri(niv, {}, g);
           CP.salveazaElev(c0, e.id, { puncte_tari: txt.puncte_tari || '- Participă cu plăcere la activități.', de_lucrat: txt.de_lucrat || '- Exersarea scrisului de mână, cu sprijin acasă.', stare: 'final' }, cls.inv);
         }
-        for (const e of cls.elevi.slice(0, 2)) CP.informat(c0, e.id, ziIso(zileInUrma(2)), cls.inv);
+        for (const e of cls.elevi.slice(0, 2)) CP.trimite(c0, e.id, true, cls.inv);
       }
 
       // ---------- testele de unitate (de la clasa I): unitățile terminate, cu calificativele puse ----------

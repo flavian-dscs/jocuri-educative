@@ -33,6 +33,9 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
      - [ ] Decizii 1b: aplicația nu trimite nimic în aplicația națională de colectare (o încarcă informaticianul/secretarul);
        procesul-verbal, PII-ul și raportul școlii sunt modele propuse, nu formulare oficiale; grupele după procent sunt ale
        noastre, nu nivelurile din Caietul cadrului didactic. De arătat unui director și unei învățătoare înainte de mai 2027.
+     - [ ] Simulările EN acasă, pentru copiii cu abonamentul de familie (Flavian, 25.12: „copilul să poată lucra aceste
+       simulări dacă are doar abonamentul de familie”): testele de antrenament ale clasei a II-a și a IV-a, în aplicația
+       copilului, cu corectarea itemilor închiși și baremul pentru părinte la cei deschiși.
   2. Raportul anual de la CP (structura din Anexa 1 a metodologiei, 4 domenii, 3 niveluri pe competență) gata pe 09.04.2027.
      - [x] Partea de aplicație (tot în v132, încă nepublicată): pagina „📋 Raportul anual (CP)”, tabelul elev × competență pe
        domenii, propunerile din răspunsurile la lecțiile de CP (de la 10 răspunsuri; ≥75% I, 50–74% S, sub 50% N), 15 competențe
@@ -42,8 +45,11 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
        (rocnee.eu, legislatie.just.ro) nu au răspuns pe 25.12; textele competențelor sunt din documentul CNEE din august 2024.
        Dacă forma aprobată diferă, schimbăm lista din `server/raport-cp.js` (DOMENII).
      - [ ] Decizii 2: pragurile și minimul de 10 răspunsuri sunt ale noastre; codul SIIIR și numărul de înregistrare se scriu
-       de mână (nu le păstrăm); raportul nu se trimite încă părintelui în aplicația pentru familii (de discutat, e confidențial).
-     - [ ] Mai târziu, cu aceeași mecanică: raportul de la clasa I (Anexa 2), dacă Flavian îl vrea.
+       de mână (nu le păstrăm); competențele de observație (15 la CP, 18 la clasa I) sunt alese de noi după ce se poate vedea
+       din întrebări.
+     - [x] Raportul de la clasa I (Anexa 2, 51 de competențe), cu aceeași mecanică (Flavian, 25.12: „Da, vreau”).
+     - [x] Raportul final ajunge la părinte (Flavian, 25.12: „Da, ajunge”): **📤 Trimite**, apoi părintele îl vede în pagina
+       părinților și în aplicația pentru familii și îl tipărește. Copilul nu-l vede în aplicația lui.
   3. Evaluarea finală (14 perechi clasă × materie, I–IV) gata pe 07.05.2027; evaluarea inițială gata pe 30.07.2027.
   4. Secretariat: registrul de intrări-ieșiri (coloanele după registrul școlii) și adeverințe de elev; fără CNP salvat; gata pe 21.05.2027.
   5. Raportul învățării pentru director (intern + pentru inspectorat, fără nume, grupuri sub 5 ascunse) gata pe 11.06.2027.

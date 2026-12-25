@@ -1,11 +1,18 @@
 'use strict';
-// 📋 Rutele raportului anual de evaluare de la clasa pregătitoare: ciorna din răspunsuri, bifele confirmate de
-// învățător, punctele tari, tipărirea. Vede raportul cine are acces la clasă; îl completează învățătorul clasei și directorul.
+// 📋 Rutele raportului anual de evaluare (clasa pregătitoare, Anexa 1, și clasa I, Anexa 2): ciorna din răspunsuri, bifele
+// confirmate de învățător, punctele tari, tipărirea, trimiterea către părinte. Vede raportul cine are acces la clasă; îl
+// completează învățătorul clasei și directorul.
 const express = require('express');
-const { one, log } = require('../db');
-const { HttpError, requireUser, getClassOr404, requireClassAccess, requireClassManage } = require('../auth');
-const { className } = require('../domain');
+const { log } = require('../db');
+const { requireUser, getClassOr404, requireClassAccess, requireClassManage } = require('../auth');
 const CP = require('../raport-cp');
+
+// Părinții, cu linkul secret de la învățător: doar rapoartele finale trimise lor.
+const pub = express.Router();
+pub.get('/parinte/:token/raport-anual', (req, res) => {
+  const s = require('./diplome').elevParinte(req.params.token);
+  res.json({ rapoarte: CP.pentruParinte(s.id) });
+});
 
 const router = express.Router();
 router.use(requireUser);
@@ -13,7 +20,7 @@ router.use(requireUser);
 function clasa(req) {
   const cls = getClassOr404(req.params.id);
   requireClassAccess(req.user, cls);
-  if (cls.grade !== 0) throw new HttpError(400, 'Raportul anual de evaluare din Anexa 1 se face la clasa pregătitoare.');
+  CP.anexa(cls.grade); // 400 la alte clase
   return cls;
 }
 function clasaManage(req) {
@@ -29,18 +36,14 @@ const poate = (user, cls) => {
     return false;
   }
 };
-const antet = (cls) => {
-  const org = one('SELECT name, city, county FROM organizations WHERE id = ?', cls.org_id);
-  const inv = cls.homeroom_user_id ? one('SELECT name FROM users WHERE id = ?', cls.homeroom_user_id) : null;
-  return { scoala: org?.name || '', localitate: org?.city || '', judet: org?.county || '', an: cls.school_year, clasa: className(cls), invatator: inv?.name || '' };
-};
+const antet = CP.antet;
 
 router.get('/classes/:id/raport-cp', (req, res) => {
   const cls = clasa(req);
   res.json({
     ...antet(cls), poate: poate(req.user, cls),
     niveluri: CP.NIVELURI, scurt: CP.SCURT, minim: CP.MINIM, praguri: { independent: CP.PRAG_INDEPENDENT, sprijin: CP.PRAG_SPRIJIN },
-    domenii: CP.structura(), elevi: CP.clasa(cls), rezumat: CP.rezumat(cls),
+    domenii: CP.structura(cls.grade), elevi: CP.clasa(cls), rezumat: CP.rezumat(cls),
   });
 });
 
@@ -67,6 +70,14 @@ router.put('/classes/:id/raport-cp/elevi/:sid/informat', (req, res) => {
   res.json({ informat_la: CP.informat(cls, req.params.sid, req.body?.zi ?? null, req.user.id) });
 });
 
+router.put('/classes/:id/raport-cp/elevi/:sid/trimis', (req, res) => {
+  const cls = clasaManage(req);
+  const da = req.body?.trimis !== false;
+  const r = CP.trimite(cls, req.params.sid, da, req.user.id);
+  if (da) log(req.user.id, cls.org_id, 'raport_anual_trimis', { class_id: cls.id, student_id: Number(req.params.sid) });
+  res.json(r);
+});
+
 router.post('/classes/:id/raport-cp/confirma', (req, res) => {
   const cls = clasaManage(req);
   const { cheie, domeniu, student_id } = req.body || {};
@@ -75,7 +86,8 @@ router.post('/classes/:id/raport-cp/confirma', (req, res) => {
 
 router.get('/classes/:id/raport-cp/tipar', (req, res) => {
   const cls = clasa(req);
-  res.json({ ...antet(cls), niveluri: CP.NIVELURI, domenii: CP.structura(), rapoarte: CP.deTiparit(cls, req.query.elev || null) });
+  res.json({ ...antet(cls), niveluri: CP.NIVELURI, domenii: CP.structura(cls.grade), rapoarte: CP.deTiparit(cls, req.query.elev || null) });
 });
 
 module.exports = router;
+module.exports.pub = pub;

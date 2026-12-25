@@ -10,6 +10,7 @@ import { tastaturaNumere, raspunsNumeric } from './tastatura-numere.js';
 import { cardStiaiAzi, fapteLectie } from './stiai-familie.js';
 import * as TimpOffline from './timp-offline.mjs';
 import { imgMascota, srcMascota } from './mascote.js';
+import { documentRaport } from './raport-anual-tipar.js';
 /** Kooli mic, în locul unui emoji (în titluri, mesaje și pe roata jocurilor). */
 const kooliMic = (px = 28) => imgMascota(Kooli.personajKooli(), px, 'f-kooli-mic');
 const cuKooli = (text) => h('span', { class: 'f-cu-kooli' }, kooliMic(24), text);
@@ -625,6 +626,7 @@ async function zonaParinte(mesajSus) {
         h('div', { class: 'act' },
           h('button', { class: 'btn-mic', onclick: () => promisiuneParinte(c) }, c.promisiune ? `${c.promisiune.emoji} ${c.promisiune.adunate}/${c.promisiune.tinta} ⭐` : '🎁 Promisiunea'),
           h('button', { class: 'btn-mic', onclick: () => raportParinte(c) }, '📊 Săptămâna'),
+          c.rapoarte_anuale ? h('button', { class: 'btn-mic', title: 'Raportul anual de evaluare, trimis de învățător', onclick: () => raportAnualParinte(c) }, '📋 Raportul anual') : null,
           h('button', { class: 'btn-mic', onclick: () => modul('povesti').then((P) => P.noapteBunaParinte(ctxNoapte(), { copilId: c.id })) }, '🌙 Noapte bună'),
           h('button', { class: 'btn-mic', onclick: () => hartaMeaParinte(c) }, '🧭 Harta mea'),
           h('button', { class: 'btn-mic', onclick: () => drumParinte(c) }, '🗺️ Drumul'),
@@ -2284,6 +2286,32 @@ async function promisiuneParinte(c) {
 }
 
 /** Zona părintelui: raportul săptămânii (zilele, steluțele, lecțiile, ce a fost greu, ce s-a făcut la școală). */
+/** 📋 Raportul anual de evaluare (CP, clasa I), trimis de învățător: de citit și de tipărit. */
+async function raportAnualParinte(c) {
+  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă raportul…')));
+  let r;
+  try {
+    r = await api(`/copii/${c.id}/raport-anual`);
+  } catch (e) {
+    if (e.status === 403) return cerePin(() => raportAnualParinte(c));
+    return pagina(card(eroare(e.message)));
+  }
+  const inapoi = h('button', { class: 'f-btn alb', onclick: () => zonaParinte() }, '← Înapoi');
+  if (!r.rapoarte.length) return pagina(card(h('h2', {}, '📋 Raportul anual'), h('p', {}, 'Învățătorul nu a trimis încă raportul.'), inapoi));
+  pagina(
+    card(h('h2', {}, `📋 Raportul anual de evaluare · ${c.first_name}`),
+      h('p', { class: 'f-mic' }, 'Pe cele patru domenii de dezvoltare: ce competențe a atins copilul singur, cu sprijin sau încă nu, plus punctele tari și ce e de lucrat. Raportul e confidențial: îl vedeți doar dumneavoastră și școala.'),
+      inapoi),
+    ...r.rapoarte.map((t) => {
+      const titlu = `Raport de evaluare · ${t.raport.nume} · ${t.an}`;
+      const frame = h('iframe', { title: titlu, style: { width: '100%', height: '70vh', border: '1px solid #e5e7eb', borderRadius: '10px', background: '#fff' } });
+      frame.srcdoc = documentRaport(titlu, { ...t, niveluri: t.niveluri_nume }, [t.raport]);
+      return card(h('h2', {}, `Finalul ${t.nume_clasa} · ${t.an}`), h('p', { class: 'f-mic' }, `${t.clasa} · ${t.scoala}`), frame,
+        h('button', { class: 'f-btn', onclick: () => frame.contentWindow?.print() }, '🖨️ Tipărește / PDF'));
+    }),
+  );
+}
+
 async function raportParinte(c, de = '') {
   pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă raportul…')));
   let r;

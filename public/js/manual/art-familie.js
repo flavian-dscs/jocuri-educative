@@ -163,6 +163,24 @@ export default [
     ],
   },
   {
+    id: 'familie-raport-anual',
+    titlu: 'Unde văd raportul anual de evaluare trimis de învățător (clasa pregătitoare, clasa I)?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'raport anual de evaluare clasa pregatitoare clasa intai raport descriptiv competente invatator scoala tiparesc pdf portofoliu',
+    pasi: [
+      'La finalul clasei pregătitoare și al clasei I, învățătorul completează pentru fiecare copil raportul anual de evaluare și vi-l poate trimite din aplicație.',
+      'În aplicația pentru familii: în **👪 Zona părintelui**, la copil, apăsați **📋 Raportul anual**. Butonul apare doar după ce învățătorul a trimis raportul.',
+      'Pe pagina părinților (linkul primit de la învățător), raportul e în cardul „Raportul anual de evaluare”, cu butonul „Deschide raportul”.',
+      'Pentru hârtie sau PDF, apăsați **🖨️ Tipărește / PDF** sub raport.',
+    ],
+    note: [
+      'Raportul arată, pe cele patru domenii de dezvoltare, ce competențe a atins copilul singur, cu sprijin sau încă nu, plus punctele tari și ce e de lucrat. Discutați-l cu învățătorul dacă aveți întrebări.',
+      'Raportul e confidențial: îl vedeți doar dumneavoastră și școala. Copilul nu îl vede în aplicația lui.',
+      'Aplicația pentru familii are nevoie ca profilul copilului să fie legat de clasa de la școală (**🏫 Leagă de școală**, cu linkul de la învățător).',
+    ],
+  },
+  {
     id: 'familie-raport',
     titlu: 'Cum văd ce a învățat copilul săptămâna aceasta?',
     roluri: ['parinte'],

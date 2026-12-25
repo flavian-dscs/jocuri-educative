@@ -89,7 +89,7 @@ aplicația.”
    - Testele de unitate, calificativele, diplomele
    - Pregătirea pentru Evaluarea Națională (II și IV): testele de antrenament, punctajele pe itemi, raportul
    - După Evaluarea Națională: structura probei, punctajele, PII, procesul-verbal pentru părinți
-   - Raportul anual de evaluare de la clasa pregătitoare (Anexa 1): bifele pe competențe, propunerile, tipărirea
+   - Raportul anual de evaluare de la clasa pregătitoare și de la clasa I (Anexele 1 și 2): bifele pe competențe, propunerile, tipărirea, trimiterea către părinte
    - Învățarea remedială (ÎR) și literația
    - Ședința cu părinții, fișa elevului, adeverința de portofoliu
 4. **PRIMII (proiectul)**
@@ -244,21 +244,27 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   Școala demo are un exemplu, cu structura luată din testul de antrenament 4. Manual: `elevi-en-dupa`, `elevi-en-pii`,
   `elevi-en-parinti`, `scoala-raport-en`.
 
-- **📋 Raportul anual de evaluare de la clasa pregătitoare** (modulul 2 din „Cele cinci module pentru școli”). Pagina
-  `/clasa/:id/raport-cp`, în meniul clasei pregătitoare (**Rapoarte și părinți** → **📋 Raportul anual (CP)**). Structura
-  din Anexa nr. 1 la Metodologia de completare și valorificare a rapoartelor descriptive de evaluare (OME nr. 6.583/2024):
-  4 domenii, 49 de competențe, un singur nivel bifat (nerealizată / realizată cu sprijin / realizată independent), punctele
-  tari și aspectele de remediat sau aprofundat, semnătura cadrului didactic. Codurile din anexă sunt cele din programele de
-  la CP (CLR, MEM, DP, EF), deci răspunsurile copiilor la lecțiile din aplicație se leagă de competențe prin
-  `curriculum/programe/0-*.json`. Propunerea (estompată, „I?”) apare doar de la 10 răspunsuri: ≥75% independent, 50–74%
-  cu sprijin, sub 50% nerealizată; 15 competențe (mișcarea, igiena, dialogul, interesul, scrisul de mână) sunt doar din
-  observația învățătorului (👁). Confirmare pe coloană, pe domeniu sau căsuță cu căsuță; se tipărește doar ce e bifat de
-  învățător. Raportul final cere toate cele 49 de bife și textele de la final; o bifă schimbată îl readuce la ciornă. Bifa
-  „comunicat” părinților doar pe raportul final. Tipărire A4 pe structura anexei (județul, localitatea și școala din datele
-  școlii; numărul și codul SIIIR se scriu de mână). Doar învățătorul clasei și directorul. `server/raport-cp.js`,
-  `server/routes/raport-cp.js`, `public/js/views/raport-cp.js`, test `test/raport-cp.test.js`; în școala demo, clasa
-  pregătitoare are bifele confirmate la limbaj, propunerile neconfirmate la cognitiv și trei rapoarte finale. Forma aprobată din Monitorul Oficial
-  n-am putut-o deschide (site-urile oficiale nu au răspuns); textele competențelor sunt din documentul CNEE din 2024.
+- **📋 Raportul anual de evaluare de la clasa pregătitoare și de la clasa I** (modulul 2 din „Cele cinci module pentru
+  școli”; clasa I și trimiterea către părinte cerute de Flavian pe 25.12.2026). Pagina `/clasa/:id/raport-anual`, în meniul
+  clasei (**Rapoarte și părinți** → **📋 Raportul anual (CP)** / **(clasa I)**). Structura din Anexele nr. 1 (CP, 49 de
+  competențe) și nr. 2 (clasa I, 51 de competențe) la Metodologia de completare și valorificare a rapoartelor descriptive
+  de evaluare (OME nr. 6.583/2024): 4 domenii, un singur nivel bifat (nerealizată / realizată cu sprijin / realizată
+  independent), punctele tari și aspectele de remediat sau aprofundat, semnătura cadrului didactic. Codurile din anexe sunt
+  cele din programele clasei (CLR, MEM, DP, EF), deci răspunsurile copiilor se leagă de competențe prin
+  `curriculum/programe/0-*.json` și `1-*.json`. Propunerea (estompată, „I?”) apare doar de la 10 răspunsuri: ≥75%
+  independent, 50–74% cu sprijin, sub 50% nerealizată; competențele de observație (👁: mișcarea, igiena, dialogul,
+  interesul, scrisul de mână) sunt 15 la CP și 18 la clasa I. Confirmare pe coloană, pe domeniu sau căsuță cu căsuță; se
+  tipărește doar ce e bifat de învățător. Raportul final cere toate bifele și textele de la final; o bifă schimbată îl
+  readuce la ciornă. **Trimiterea către părinte**: pe raportul final, **📤 Trimite** (sau **📤 Final și trimis părintelui**
+  în raport); părintele îl vede și îl tipărește în pagina părinților (`/parinte/:token`, cardul „Raportul anual de
+  evaluare”, `GET /api/parinte/:token/raport-anual`) și în aplicația pentru familii (la copil, **📋 Raportul anual**,
+  `GET /api/familie/copii/:id/raport-anual`). Trimiterea pune singură bifa „comunicat”; o bifă schimbată sau **retrage**
+  ascunde raportul de părinte. Tipărire A4 pe structura anexei (`public/js/raport-anual-tipar.js`, aceeași la învățător și
+  la părinte). Doar învățătorul clasei și directorul îl completează. `server/raport-cp.js`, `server/routes/raport-cp.js`,
+  `public/js/views/raport-cp.js`, test `test/raport-cp.test.js`; în școala demo, la CP și la clasa I: limbajul confirmat,
+  propunerile neconfirmate la cognitiv, trei rapoarte finale, două trimise (unul e al copilului părintelui demo). Anexa 1
+  este din documentul CNEE din august 2024 (forma aprobată din Monitorul Oficial n-am putut-o deschide); Anexa 2 este din
+  documentul publicat odată cu ordinul (edupedu.ro, 2024). Manual: `elevi-raport-cp`, `familie-raport-anual`.
 
 ### v131 (publicată pe 25 decembrie 2026)
 - **🇷🇴🌍 Povești adevărate** (Flavian, 24.12: „povești din întâmplări reale… despre daci, despre romani… geografie, munți,

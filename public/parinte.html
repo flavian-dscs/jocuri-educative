@@ -42,6 +42,7 @@ import { avatar } from '/js/avatar.js';
 import { numeMaterie, procentBara } from '/js/materii-nume.js';
 import { catalogLectii } from '/js/lectii.js';
 import { hartaEl } from '/js/harta.js';
+import { documentRaport } from '/js/raport-anual-tipar.js';
 import { asistent } from '/js/asistent.js';
 asistent({ public: 'familie' }).arata(true);
 import { versiune } from '/js/versiune.js';
@@ -88,6 +89,33 @@ try {
       !r.raspunsuri && !r.provocare.zile && !r.teme.length ? h('p', { class: 'muted' }, 'Săptămâna aceasta nu avem încă răspunsuri de la copil.') : null,
     );
   }
+  /** Raportul anual de evaluare (CP, clasa I), după ce învățătorul l-a trimis. */
+  function raportAnual(d) {
+    if (!d.rapoarte_anuale?.length) return null;
+    const loc = h('div', {});
+    const deschide = async () => {
+      loc.replaceChildren(h('p', { class: 'muted' }, 'Se încarcă…'));
+      try {
+        const r = await fetch(`/api/parinte/${encodeURIComponent(token)}/raport-anual`);
+        const x = await r.json();
+        if (!r.ok) throw new Error(x.error || 'Raportul nu poate fi afișat.');
+        loc.replaceChildren(...x.rapoarte.map((t) => {
+          const titlu = `Raport de evaluare · ${t.raport.nume} · ${t.an}`;
+          const frame = h('iframe', { title: titlu, style: { width: '100%', height: '70vh', border: '1px solid #e5e7eb', borderRadius: '10px', background: '#fff' } });
+          frame.srcdoc = documentRaport(titlu, { ...t, niveluri: t.niveluri_nume }, [t.raport]);
+          return h('div', { style: { marginTop: '10px' } }, frame, h('button', { class: 'p-buton', style: { border: 0, cursor: 'pointer' }, onclick: () => frame.contentWindow?.print() }, '🖨️ Tipărește / PDF'));
+        }));
+      } catch (e) {
+        loc.replaceChildren(h('p', {}, e.message));
+      }
+    };
+    return h('section', { class: 'p-card p-sapt' },
+      h('h2', {}, '📋 Raportul anual de evaluare'),
+      ...d.rapoarte_anuale.map((r) => h('p', { style: { margin: '0 0 6px' } }, `Raportul de la finalul ${r.nume_clasa}, anul școlar ${r.an} (${r.clasa}), trimis de învățător pe ${zi(r.trimis_la)}.`)),
+      h('p', { class: 'muted small' }, 'Raportul arată, pe cele patru domenii de dezvoltare, ce competențe a atins copilul singur, cu sprijin sau încă nu, plus punctele tari și ce e de lucrat. Este confidențial: îl vedeți doar dumneavoastră și școala.'),
+      loc.childNodes.length ? null : h('button', { class: 'p-buton', style: { border: 0, cursor: 'pointer' }, onclick: (e) => { e.currentTarget.remove(); deschide(); } }, '📋 Deschide raportul'),
+      loc);
+  }
   const harta = h('section', { class: 'p-card' }, h('h2', {}, '🗺️ Harta lecțiilor'), h('p', { class: 'muted small', style: { marginTop: 0 } }, 'Drumul prin lecțiile clasei, ca într-o aventură. Stelele arată cât de bine știe fiecare lecție; ✓ înseamnă învățată. Apăsați pe o lecție pentru detalii.'), h('p', { class: 'muted' }, 'Se încarcă…'));
   fetch(`/api/parinte/${encodeURIComponent(token)}/harta`).then((r) => (r.ok ? r.json() : null)).then((date) => (date ? harta.lastChild.replaceWith(hartaEl(h, date, { mod: 'parinte' })) : harta.remove())).catch(() => harta.remove());
   app.replaceChildren(
@@ -112,6 +140,7 @@ try {
       h('div', { class: 'p-tile' }, h('span', {}, 'XP'), h('b', {}, s.xp)),
       h('div', { class: 'p-tile' }, h('span', {}, 'Albumul'), h('b', {}, `📒 ${d.album.lipite} / ${d.album.total}`)),
     ),
+    raportAnual(d),
     raportSapt(d),
     harta,
     d.diplome?.length
