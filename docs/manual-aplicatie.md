@@ -87,6 +87,7 @@ aplicația.”
    - Steluțele clasei, planul zilei, provocarea zilnică
    - Tema pentru acasă și legătura cu părinții
    - Testele de unitate, calificativele, diplomele
+   - Pregătirea pentru Evaluarea Națională (II și IV): testele de antrenament, punctajele pe itemi, raportul
    - Învățarea remedială (ÎR) și literația
    - Ședința cu părinții, fișa elevului, adeverința de portofoliu
 4. **PRIMII (proiectul)**
@@ -206,6 +207,21 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
      „🏠 Aplicația pentru acasă”.
 
 ## Ce e nou
+
+### v132 (încă nepublicată)
+- **🎯 Evaluarea Națională II și IV: teste de antrenament, barem și raport pe itemi** (modulul 1 din „Cele cinci module pentru
+  școli”, OK-ul lui Flavian din 25.12.2026). Pagina `/clasa/:id/evaluare-nationala`, în meniul **Clasa mea**, doar la clasele
+  a II-a și a IV-a. Probele după metodologia EN (OME 6.405/2025): la a II-a scris, citit, matematică și explorarea mediului
+  (câte 45 de minute), la a IV-a limba română și matematică cu științe ale naturii (câte 60 de minute). Câte patru teste
+  originale pe probă, în `curriculum/evaluare-nationala/*.json` (texte, itemi pe arii, competențe și lecții din programă,
+  barem cu fiecare punctaj de la maxim la 0), verificate de `server/evaluare-nationala.js` (`verificaToate`). Tipărire A4:
+  broșura (coperta cu numele, clasa, școala, data; căsuța „Punctaj” la fiecare item) și baremul. „▶ Dați testul” face un
+  test dat clasei (`en_sesiuni`); punctajele pe itemi se trec într-un tabel elev × item (0…maxim sau „—”, „a lipsit”),
+  în `en_punctaje`. Raportul: media, nivelurile (✅ 75%+, 🟡 50–74%, 🔴 sub 50%), „De reluat cu toată clasa” (itemii sub 60%,
+  cu lecțiile), pe arii, pe itemi, pe elevi (itemi de reluat, lecții recomandate); se tipăresc fișele elevilor (o pagină
+  pe copil, cu semnătura părintelui) și raportul clasei (fără nume). Testele sunt de antrenament, nu oficiale; rezultatele
+  nu sunt note. Rute în `server/routes/evaluare-nationala.js` (profesorii clasei și directorul; ștergerea unui test dat:
+  cine l-a dat sau învățătorul clasei/directorul). Manual: `elevi-en-antrenament`, `elevi-en-punctaje`, `elevi-en-raport`.
 
 ### v131 (publicată pe 25 decembrie 2026)
 - **🇷🇴🌍 Povești adevărate** (Flavian, 24.12: „povești din întâmplări reale… despre daci, despre romani… geografie, munți,

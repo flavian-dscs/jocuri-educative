@@ -1,0 +1,245 @@
+{
+  "id": "en2-matematica-4",
+  "clasa": 2,
+  "proba": "matematica",
+  "nr": 4,
+  "titlu": "Pregătim serbarea de primăvară",
+  "durata": 45,
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "numere",
+      "competente": ["1.1"],
+      "lectii": ["2-matematica-numere-trei-cifre"],
+      "tip": "completare",
+      "cerinta": "a) Scrie cu cifre numărul opt sute treizeci și doi: ________\nb) Scrie cu litere numărul 507: ______________________",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "a) 832; b) cinci sute șapte, scris corect." },
+        { "puncte": 1, "descriere": "Doar unul dintre cele două răspunsuri este corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "numere",
+      "competente": ["1.3"],
+      "lectii": ["2-matematica-ordonare-0-1000"],
+      "tip": "alegere",
+      "cerinta": "Care șir de numere este ordonat crescător (de la cel mai mic la cel mai mare)?",
+      "variante": ["304, 340, 403, 430", "304, 403, 340, 430", "430, 403, 340, 304", "340, 304, 403, 430"],
+      "corect": 0,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește șirul 304, 340, 403, 430." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "calcul",
+      "competente": ["1.4"],
+      "lectii": ["2-matematica-adunare-0-1000-fara", "2-matematica-adunare-0-1000-cu", "2-matematica-scadere-0-1000-cu"],
+      "tip": "completare",
+      "cerinta": "Calculează:\na) 325 + 154 = ______\nb) 189 + 437 = ______\nc) 714 − 368 = ______",
+      "spatiu": 3,
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Toate trei rezultatele corecte: a) 479; b) 626; c) 346." },
+        { "puncte": 2, "descriere": "Două rezultate corecte." },
+        { "puncte": 1, "descriere": "Un rezultat corect." },
+        { "puncte": 0, "descriere": "Niciun rezultat corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "calcul",
+      "competente": ["1.6", "1.4"],
+      "lectii": ["2-matematica-termen-necunoscut"],
+      "tip": "completare",
+      "cerinta": "Află numărul care lipsește:\na) ______ + 270 = 650\nb) 830 − ______ = 512",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "a) 380 (650 − 270 = 380); b) 318 (830 − 512 = 318)." },
+        { "puncte": 1, "descriere": "Doar unul dintre cele două numere este corect." },
+        { "puncte": 0, "descriere": "Niciun număr corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "probleme",
+      "competente": ["5.2", "1.6"],
+      "lectii": ["2-matematica-probleme-mai-multe-operatii", "2-matematica-probleme-inmultire-impartire"],
+      "tip": "raspuns-deschis",
+      "cerinta": "Rezolvă problema.\nPentru serbare, elevii așază scaunele în 7 rânduri, câte 9 scaune pe fiecare rând. Apoi mai aduc 8 scaune pentru bunici. Câte scaune sunt în sală, în total?",
+      "spatiu": 6,
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Operațiile corecte (7 × 9 = 63 de scaune; 63 + 8 = 71), calculele corecte și răspunsul: în sală sunt 71 de scaune." },
+        { "puncte": 2, "descriere": "Operațiile și calculele sunt corecte, dar lipsește răspunsul; sau operațiile sunt corecte, cu o singură greșeală de calcul." },
+        { "puncte": 1, "descriere": "Doar planul este corect (întâi înmulțire, apoi adunare), dar calculele sunt greșite; sau o singură operație este aleasă și calculată corect." },
+        { "puncte": 0, "descriere": "Rezolvare greșită sau lipsă." }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "probleme",
+      "competente": ["5.2"],
+      "lectii": ["2-matematica-probleme-inmultire-impartire"],
+      "tip": "raspuns-deschis",
+      "cerinta": "Rezolvă problema.\nElevii au făcut 48 de flori din hârtie și le-au împărțit în mod egal în 6 coșulețe. Câte flori sunt în fiecare coșuleț?",
+      "spatiu": 4,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Operația și calculul corecte (48 : 6 = 8) și răspunsul: în fiecare coșuleț sunt 8 flori." },
+        { "puncte": 1, "descriere": "Operația este aleasă corect (împărțire la 6), dar calculul este greșit sau lipsește răspunsul." },
+        { "puncte": 0, "descriere": "Operație greșită sau rezolvare lipsă." }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "geometrie",
+      "competente": ["2.2"],
+      "lectii": ["2-matematica-corpuri-desfasurare"],
+      "tip": "alegere",
+      "cerinta": "Pentru decor, elevii construiesc un corp din hârtie. Desfășurarea lui este formată din două cercuri și un dreptunghi. Ce corp obțin?",
+      "variante": ["cilindrul", "conul", "cubul", "sfera"],
+      "corect": 0,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „cilindrul”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "masurari",
+      "competente": ["6.4", "6.1"],
+      "lectii": ["2-matematica-metrul-cm-mm"],
+      "tip": "alegere",
+      "cerinta": "Doamna învățătoare are o panglică lungă de 1 metru. Taie din ea o bucată de 35 cm. Câți centimetri de panglică au rămas?",
+      "variante": ["65 cm", "75 cm", "35 cm", "135 cm"],
+      "corect": 0,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „65 cm” (1 m = 100 cm; 100 − 35 = 65)." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "masurari",
+      "competente": ["6.2"],
+      "lectii": ["2-matematica-ora-minutul"],
+      "tip": "raspuns-scurt",
+      "cerinta": "Citește programul serbării.\na) Ce moment al serbării începe la ora 10 și 40 de minute?\nb) Câte minute durează poeziile de primăvară, dacă dansul începe imediat după ele?",
+      "tabel": {
+        "cap": ["Momentul serbării", "Începe la ora"],
+        "randuri": [
+          ["corul clasei", "10:00"],
+          ["poezii de primăvară", "10:15"],
+          ["dansul florilor", "10:40"],
+          ["scenetă despre mărțișor", "11:00"],
+          ["încheierea", "11:30"]
+        ]
+      },
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "a) dansul florilor; b) 25 de minute (de la ora 10 și 15 minute la ora 10 și 40 de minute)." },
+        { "puncte": 1, "descriere": "Doar unul dintre cele două răspunsuri este corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "masurari",
+      "competente": ["6.3"],
+      "lectii": ["2-matematica-lei-200-500"],
+      "tip": "alegere",
+      "cerinta": "Școala cumpără pentru serbări o boxă care costă 700 de lei. Cu ce bancnote se poate plăti exact acest preț?",
+      "variante": ["o bancnotă de 500 de lei și una de 200 de lei", "două bancnote de 200 de lei", "o bancnotă de 500 de lei și una de 100 de lei", "trei bancnote de 200 de lei"],
+      "corect": 0,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „o bancnotă de 500 de lei și una de 200 de lei”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 11,
+      "arie": "date",
+      "competente": ["5.1"],
+      "lectii": ["2-matematica-tabele"],
+      "tip": "raspuns-scurt",
+      "cerinta": "Fiecare elev din clasă a votat o singură floare pentru decorul scenei. Citește tabelul.\na) Ce floare a primit cele mai multe voturi?\nb) Câți elevi au votat, în total?",
+      "tabel": {
+        "cap": ["Floarea", "Numărul de voturi"],
+        "randuri": [
+          ["lalele", "9"],
+          ["narcise", "6"],
+          ["ghiocei", "8"],
+          ["zambile", "3"]
+        ]
+      },
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "a) lalelele; b) 26 de elevi (9 + 6 + 8 + 3 = 26)." },
+        { "puncte": 1, "descriere": "Doar unul dintre cele două răspunsuri este corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 12,
+      "arie": "mediu",
+      "competente": ["3.1"],
+      "lectii": ["2-matematica-ce-au-in-comun-vietuitoarele"],
+      "tip": "alegere",
+      "cerinta": "Elevii au plantat flori în ghivece pentru scenă. De ce au nevoie toate viețuitoarele (și plantele, și animalele) ca să trăiască?",
+      "variante": ["de aer, de apă și de hrană", "doar de apă", "doar de hrană"],
+      "corect": 0,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „de aer, de apă și de hrană”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 13,
+      "arie": "mediu",
+      "competente": ["3.1", "4.2"],
+      "lectii": ["2-matematica-sunete-tari-incete", "2-matematica-boli-virusuri"],
+      "tip": "adevarat-fals",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        { "text": "Muzica dată foarte tare, mult timp, poate face rău urechilor.", "corect": true },
+        { "text": "Când strănutăm, ne acoperim gura și nasul cu o batistă sau cu cotul.", "corect": true },
+        { "text": "Gripa nu se poate lua de la o persoană bolnavă.", "corect": false }
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "A, A, F: toate trei corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect." }
+      ]
+    },
+    {
+      "nr": 14,
+      "arie": "mediu",
+      "competente": ["3.1"],
+      "lectii": ["2-matematica-uscat-apa-aer"],
+      "tip": "completare",
+      "cerinta": "Completează: Pământul este alcătuit din uscat, apă și ______________ (stratul de aer care îl înconjoară).",
+      "spatiu": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "atmosferă (se acceptă și „aer”)." },
+        { "puncte": 0, "descriere": "Alt răspuns sau răspuns lipsă." }
+      ]
+    }
+  ]
+}

@@ -21,6 +21,11 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   1. Evaluarea Națională II și IV: antrenament (teste originale, barem, raport pe itemi) gata pe 12.02.2027; după proba reală
      (punctaje pe itemi după Caietul cadrului didactic al școlii, ciorna PII, proces-verbal pentru părinți, raportul școlii) gata pe 12.03.2027.
      Sursa: metodologia EN II-IV-VI (OME 6.405/2025): II = 3 teste × 45 min, IV = 2 teste × 60 min.
+     - [x] 1a, partea de aplicație (v132, încă nepublicată): pagina „🎯 Evaluarea Națională” (II și IV), câte 4 teste originale pe
+       probă (20 de teste), broșura și baremul de tipărit, punctajele pe itemi, raportul pe itemi, arii și elevi, fișele pentru
+       părinți, raportul clasei, manualul, școala demo.
+     - [ ] 1a, de făcut: testele citite de o învățătoare de a II-a și una de a IV-a (le corectăm după observațiile lor).
+     - [ ] Decizie: testele se dau pe hârtie, cum se dă și EN; varianta pe tabletă pentru itemii închiși rămâne pentru mai târziu.
   2. Raportul anual de la CP (structura din Anexa 1 a metodologiei, 4 domenii, 3 niveluri pe competență) gata pe 09.04.2027;
      de verificat forma aprobată în Monitorul Oficial (documentul citit e marcat „PROIECT”).
   3. Evaluarea finală (14 perechi clasă × materie, I–IV) gata pe 07.05.2027; evaluarea inițială gata pe 30.07.2027.

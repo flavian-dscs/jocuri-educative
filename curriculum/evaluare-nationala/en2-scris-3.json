@@ -1,0 +1,204 @@
+{
+  "id": "en2-scris-3",
+  "clasa": 2,
+  "proba": "scris",
+  "nr": 3,
+  "titlu": "O surpriză pentru bunica",
+  "durata": 45,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Surpriza (fără semne de punctuație)",
+      "tip": "literar",
+      "paragrafe": [
+        "Irina a întrebat-o pe mama",
+        "Ce îi dăruim bunicii de ziua ei",
+        "Mama a răspuns",
+        "Să-i facem o prăjitură cu mere"
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "ortografie",
+      "competente": ["4.1"],
+      "lectii": ["2-romana-sa-s-a-sau-s-au"],
+      "tip": "completare",
+      "cerinta": "Completează spațiile libere cu „sa” sau cu „s-a”.\na) Irina ___ trezit devreme duminică.\nb) Bunica își caută cartea ___ preferată.",
+      "spatiu": 1,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ambele corecte: a) s-a (Irina s-a trezit); b) sa (cartea sa preferată)." },
+        { "puncte": 1, "descriere": "Un singur spațiu completat corect." },
+        { "puncte": 0, "descriere": "Niciun spațiu completat corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "ortografie",
+      "competente": ["4.1"],
+      "lectii": ["2-romana-m-inainte-de-p-b"],
+      "tip": "alegere",
+      "cerinta": "În care rând toate cuvintele sunt scrise corect?",
+      "variante": ["înpreună, cumpărături, simplu", "împreună, cunpărături, simplu", "împreună, cumpărături, sinplu", "împreună, cumpărături, simplu"],
+      "corect": 3,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „împreună, cumpărături, simplu”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "ortografie",
+      "competente": ["4.1"],
+      "lectii": ["2-romana-diftongi"],
+      "tip": "completare",
+      "cerinta": "Completează cuvintele cu „oa”, „ea”, „ia” sau „ie”.\ndimin___ță    p___rtă    pr___teni    bă___t",
+      "spatiu": 1,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Toate patru corecte: dimineață, poartă, prieteni, băiat." },
+        { "puncte": 1, "descriere": "Două sau trei cuvinte completate corect." },
+        { "puncte": 0, "descriere": "Cel mult un cuvânt completat corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "ortografie",
+      "competente": ["4.1"],
+      "lectii": ["2-romana-copiere-transcriere-dictare"],
+      "tip": "raspuns-scurt",
+      "cerinta": "Scrie din nou propoziția, folosind litera mare acolo unde trebuie.\nbunicii mei, elena și petre, locuiesc în satul valea mare.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Scrie corect toate cele cinci litere mari: „Bunicii mei, Elena și Petre, locuiesc în satul Valea Mare.” (începutul propoziției, cele două nume de persoane și cele două cuvinte din numele satului)." },
+        { "puncte": 1, "descriere": "Scrie corect trei sau patru dintre literele mari." },
+        { "puncte": 0, "descriere": "Cel mult două litere mari puse corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "punctuatie",
+      "competente": ["4.2", "3.1"],
+      "lectii": ["2-romana-doua-puncte", "2-romana-citim-cu-intonatie"],
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "În textul „Surpriza” lipsesc semnele de punctuație. Scrie textul din nou, pe patru rânduri, punând două puncte, linia de dialog, semnul întrebării și semnul de la sfârșitul ultimei propoziții acolo unde trebuie.",
+      "spatiu": 5,
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Toate cele șase semne sunt puse corect: „Irina a întrebat-o pe mama:” / „– Ce îi dăruim bunicii de ziua ei?” / „Mama a răspuns:” / „– Să-i facem o prăjitură cu mere.” (la final se acceptă și semnul exclamării)." },
+        { "puncte": 2, "descriere": "Patru sau cinci semne puse corect." },
+        { "puncte": 1, "descriere": "Două sau trei semne puse corect." },
+        { "puncte": 0, "descriere": "Cel mult un semn pus corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "punctuatie",
+      "competente": ["4.2"],
+      "lectii": ["2-romana-virgula"],
+      "tip": "alegere",
+      "cerinta": "În care propoziție virgula este pusă corect?",
+      "variante": ["Bunico vino, la masă!", "Bunico, vino la masă!", "Bunico vino la, masă!"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „Bunico, vino la masă!” (virgula după numele celui chemat)." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "propozitie",
+      "competente": ["1.3"],
+      "lectii": ["2-romana-propozitia-creste"],
+      "tip": "raspuns-scurt",
+      "cerinta": "Așază cuvintele în ordinea potrivită și scrie propoziția obținută.\nmere, mama, cu, a copt, prăjitură, o",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Propoziția „Mama a copt o prăjitură cu mere.”, cu literă mare la început și punct la sfârșit." },
+        { "puncte": 1, "descriere": "Ordinea cuvintelor este bună, dar lipsește litera mare sau punctul, ori un cuvânt este scris greșit." },
+        { "puncte": 0, "descriere": "Cuvintele nu formează o propoziție cu sens sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "propozitie",
+      "competente": ["1.3", "4.1"],
+      "lectii": ["2-romana-despartirea-capat-de-rand"],
+      "tip": "adevarat-fals",
+      "cerinta": "Aceste cuvinte au fost despărțite la capăt de rând. Scrie A dacă despărțirea este corectă și F dacă este greșită.",
+      "afirmatii": [
+        { "text": "bu-nica", "corect": true },
+        { "text": "prăj-itură", "corect": false },
+        { "text": "felici-tare", "corect": true }
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "A, F, A: toate trei corecte (corect ar fi: pră-jitură, prăji-tură sau prăjitu-ră)." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect." }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "vocabular",
+      "competente": ["1.3"],
+      "lectii": ["2-romana-sens-opus"],
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare cuvânt din coloana din stânga cu cuvântul cu sens opus din coloana din dreapta.",
+      "perechi": [
+        ["tânăr", "bătrân"],
+        ["a râde", "a plânge"],
+        ["aproape", "departe"]
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Toate trei corecte: tânăr – bătrân; a râde – a plânge; aproape – departe." },
+        { "puncte": 2, "descriere": "Două perechi corecte." },
+        { "puncte": 1, "descriere": "O pereche corectă." },
+        { "puncte": 0, "descriere": "Nicio pereche corectă sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "vocabular",
+      "competente": ["1.3"],
+      "lectii": ["2-romana-sens-asemanator"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "În textul „Surpriza”, cuvântul „dăruim” are sens asemănător cu:",
+      "variante": ["primim", "oferim", "cumpărăm", "ascundem"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „oferim”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 11,
+      "arie": "redactare",
+      "competente": ["4.2", "4.1"],
+      "lectii": ["2-romana-felicitarea", "2-romana-pagina-caietului"],
+      "tip": "redactare",
+      "cerinta": "Bunica Irinei își serbează ziua de naștere. Scrie, în locul Irinei, o felicitare pentru bunica.\nFelicitarea trebuie să aibă: formula de adresare, urarea (2–3 propoziții), formula de încheiere și semnătura.",
+      "spatiu": 7,
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "Respectă cerința (felicitare pentru bunica, de ziua ei); are toate cele patru părți așezate corect în pagină (adresarea sus, urmată de virgulă sau de semnul exclamării; urarea; formula de încheiere; semnătura Irinei în dreapta jos); 2–3 propoziții corecte; nicio greșeală de scriere sau de punctuație." },
+        { "puncte": 4, "descriere": "Respectă cerința și are toate părțile, așezate corect, dar are 1–2 greșeli de scriere sau de punctuație." },
+        { "puncte": 3, "descriere": "Are toate părțile, dar are 3–4 greșeli sau o parte este așezată greșit în pagină; ori lipsește o parte a felicitării, fără alte greșeli." },
+        { "puncte": 2, "descriere": "Lipsește o parte a felicitării și are mai multe greșeli, sau urarea are o singură propoziție." },
+        { "puncte": 1, "descriere": "Scrie doar o urare scurtă, de câteva cuvinte, fără părțile felicitării." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau fără legătură cu cerința." }
+      ]
+    }
+  ]
+}

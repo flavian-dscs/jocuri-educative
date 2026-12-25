@@ -1,0 +1,306 @@
+{
+  "id": "en4-romana-4",
+  "clasa": 4,
+  "proba": "romana",
+  "nr": 4,
+  "titlu": "Bicicleta din boxa blocului",
+  "durata": 60,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Bicicleta din boxa blocului",
+      "tip": "literar",
+      "paragrafe": [
+        "Când s-a mutat cu părinții într-un bloc nou de la marginea orașului, Tudor nu cunoștea pe nimeni. Din fereastra camerei lui se vedea un parc mare, cu o pistă de biciclete care șerpuia printre tei. În fiecare după-amiază, pe pistă treceau copii care pedalau și râdeau.",
+        "Într-o sâmbătă, tata l-a chemat să facă ordine în boxa blocului. Printre cutii și borcane goale, Tudor a zărit o bicicletă albastră, plină de praf, cu roțile dezumflate.",
+        "– Asta a fost bicicleta mea când aveam vârsta ta, a spus tata. Păcat că a ruginit.",
+        "Tocmai atunci trecea pe acolo nea Grigore, vecinul de la parter. Toată lumea din bloc știa că el le meșterește pe toate: ceasuri, aspiratoare, uși care scârțâie. S-a uitat atent la bicicletă și a învârtit roata din față.",
+        "– Nu e pierdută, a zis el. Dacă vrei să înveți, o reparăm împreună. Dar lucrezi tu, eu doar îți arăt.",
+        "Două sâmbete la rând, Tudor a lucrat în fața blocului, lângă nea Grigore. Au curățat rugina cu o perie de sârmă, au umflat roțile și au uns lanțul. La urmă, au strâns frânele.",
+        "– Mai întâi frânele, apoi viteza, îi spunea mereu vecinul.",
+        "Când bicicleta a fost gata, nea Grigore a adus din casă o cască roșie.",
+        "– E un cadou de la mine. Fără ea, nu pleci la plimbare!",
+        "Tudor a pornit spre parc mândru și fericit. Pe pistă, a observat o fetiță mai mică, oprită lângă bicicleta ei. Se uita necăjită la lanțul care ieșise de pe roata dințată.",
+        "– Stai puțin, te ajut eu, i-a spus Tudor.",
+        "Și-a amintit cum îl învățase vecinul: a așezat lanțul pe roata dințată din spate, apoi a învârtit încet pedalele. Lanțul a intrat la locul lui.",
+        "– Mulțumesc! a strigat fetița. Mă cheamă Irina și stau în blocul de lângă tine.",
+        "În câteva zile, Tudor avea deja trei prieteni cu care mergea pe pistă. Uneori, aceștia îl rugau să le verifice frânele sau să le umfle roțile. Într-o seară, Tudor a bătut la ușa lui nea Grigore.",
+        "– Ce-ar fi să facem un atelier de biciclete sâmbăta, în fața blocului? Ne-ați învăța pe toți.",
+        "Bătrânul a râs mulțumit:",
+        "– Văd că ai prins gustul meșteșugului!"
+      ]
+    },
+    {
+      "id": "t2",
+      "titlu": "Regulile pistei de biciclete din Parcul Teilor",
+      "tip": "functional",
+      "paragrafe": [
+        "REGULILE PISTEI DE BICICLETE DIN PARCUL TEILOR",
+        "1. Pista este marcată cu semnul bicicletei, desenat pe asfalt. Pietonii merg pe alei, nu pe pistă.",
+        "2. Copiii mai mici de 10 ani merg pe pistă numai însoțiți de un adult.",
+        "3. Purtați întotdeauna cască de protecție.",
+        "4. Mergeți pe partea dreaptă a pistei. Depășiți pe partea stângă, numai după ce v-ați asigurat că pista este liberă.",
+        "5. Înainte de a schimba direcția, semnalizați cu brațul întins în partea în care vreți să virați.",
+        "6. Bicicleta trebuie să aibă frâne bune și sonerie. Seara, aprindeți farul alb în față și lumina roșie în spate.",
+        "7. Încetiniți lângă locurile de joacă și lângă băncile din parc.",
+        "Pista este deschisă zilnic, între orele 7 și 22."
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "informatii",
+      "competente": ["3.1"],
+      "lectii": ["4-romana-textul-narativ"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "Unde au găsit Tudor și tatăl lui bicicleta?",
+      "variante": ["în parc, lângă pistă", "în boxa blocului", "la bunici, la țară", "în apartamentul lui nea Grigore"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „în boxa blocului”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "informatii",
+      "competente": ["3.1"],
+      "lectii": ["4-romana-textul-narativ"],
+      "tip": "adevarat-fals",
+      "text": "t1",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        { "text": "Bicicleta fusese a tatălui lui Tudor, când acesta era copil.", "corect": true },
+        { "text": "Nea Grigore a reparat singur bicicleta, iar Tudor doar s-a uitat.", "corect": false },
+        { "text": "Nea Grigore i-a dăruit lui Tudor o cască roșie.", "corect": true }
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "A, F, A: toate trei răspunsurile sunt corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "informatii",
+      "competente": ["3.1"],
+      "lectii": ["4-romana-textul-narativ"],
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Scrie trei lucruri pe care le-au făcut Tudor și nea Grigore ca să repare bicicleta.",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Numește trei lucruri dintre: au curățat rugina (cu o perie de sârmă); au umflat roțile; au uns lanțul; au strâns frânele." },
+        { "puncte": 1, "descriere": "Numește corect unul sau două lucruri." },
+        { "puncte": 0, "descriere": "Răspuns greșit sau lipsă." }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "intelegere",
+      "competente": ["1.1", "3.1"],
+      "lectii": ["4-romana-deductii-concluzii"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "De ce îi spunea mereu nea Grigore lui Tudor: „Mai întâi frânele, apoi viteza”?",
+      "variante": ["pentru că frânele erau partea cea mai ieftină", "pentru că o bicicletă trebuie mai întâi să poată opri în siguranță", "pentru că Tudor voia să câștige o întrecere", "pentru că frânele erau noi"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „pentru că o bicicletă trebuie mai întâi să poată opri în siguranță”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "intelegere",
+      "competente": ["3.1", "3.4"],
+      "lectii": ["4-romana-textul-narativ"],
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "Numerotează întâmplările de la 1 la 4, în ordinea în care s-au petrecut.\n___ Tudor a ajutat-o pe Irina să pună lanțul la loc.\n___ Tudor a zărit în boxă o bicicletă albastră.\n___ Tudor i-a propus lui nea Grigore un atelier de biciclete.\n___ Nea Grigore i-a dăruit lui Tudor o cască.",
+      "spatiu": 1,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ordinea corectă: 3, 1, 4, 2." },
+        { "puncte": 1, "descriere": "Două sau trei întâmplări sunt numerotate corect." },
+        { "puncte": 0, "descriere": "Cel mult o întâmplare este la locul ei sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "vocabular",
+      "competente": ["1.2"],
+      "lectii": ["4-romana-sensul-din-context"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "„Toată lumea din bloc știa că el le meșterește pe toate.” În acest text, „a meșteri” înseamnă:",
+      "variante": ["a strica din neatenție", "a repara cu pricepere", "a vinde la piață", "a arunca lucrurile vechi"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „a repara cu pricepere”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "vocabular",
+      "competente": ["1.2"],
+      "lectii": ["4-romana-sensul-din-context"],
+      "tip": "potrivire",
+      "text": "t1",
+      "cerinta": "Unește fiecare cuvânt din text (coloana A) cu cuvântul care are sens asemănător (coloana B).",
+      "perechi": [
+        ["a zărit", "a văzut"],
+        ["necăjită", "supărată"],
+        ["a pornit", "a plecat"]
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Toate trei perechile sunt corecte: a zărit – a văzut; necăjită – supărată; a pornit – a plecat." },
+        { "puncte": 2, "descriere": "Două perechi corecte." },
+        { "puncte": 1, "descriere": "O pereche corectă." },
+        { "puncte": 0, "descriere": "Nicio pereche corectă sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "vocabular",
+      "competente": ["1.3", "3.5"],
+      "lectii": ["4-romana-subiect-predicat"],
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Scrie predicatul (ce face? ce s-a întâmplat?) din fiecare propoziție:\na) „Tudor a zărit o bicicletă albastră.”\nb) „Lanțul a intrat la locul lui.”",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ambele predicate sunt corecte: a) a zărit; b) a intrat." },
+        { "puncte": 1, "descriere": "Un singur predicat este corect." },
+        { "puncte": 0, "descriere": "Niciun predicat corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "vocabular",
+      "competente": ["4.1"],
+      "lectii": ["4-romana-ortografia"],
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "Completează spațiile libere cu „l-a” sau „la”.\nNea Grigore ____ ajutat pe Tudor să repare bicicleta.\nApoi, Tudor a plecat cu bicicleta ____ parc.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ambele completări sunt corecte: „l-a” ajutat; „la” parc." },
+        { "puncte": 1, "descriere": "O completare este corectă." },
+        { "puncte": 0, "descriere": "Nicio completare corectă sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "interpretare",
+      "competente": ["2.1", "3.4"],
+      "lectii": ["4-romana-personajul"],
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "Ce fel de om este nea Grigore? Scrie o însușire a lui și o întâmplare sau o vorbă din text care arată această însușire.",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Numește o însușire potrivită (de exemplu: priceput, săritor, darnic, răbdător, grijuliu) și o dovadă din text (de exemplu: le meșterește pe toate; l-a învățat pe Tudor să repare bicicleta; i-a dăruit o cască; îi amintea mereu de frâne)." },
+        { "puncte": 1, "descriere": "Numește doar însușirea sau doar dovada, ori dovada nu se potrivește cu însușirea." },
+        { "puncte": 0, "descriere": "Răspuns nepotrivit cu textul sau lipsă." }
+      ]
+    },
+    {
+      "nr": 11,
+      "arie": "interpretare",
+      "competente": ["3.3"],
+      "lectii": ["4-romana-opinia-cu-argumente"],
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "Crezi că atelierul de biciclete de sâmbătă, propus de Tudor, este o idee bună? Scrie părerea ta și un argument sprijinit pe text.",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Își spune clar părerea și o susține cu un argument legat de text (de exemplu: prietenii lui Tudor aveau nevoie de ajutor la biciclete; copiii ar învăța ce a învățat și Tudor; vecinii s-ar cunoaște mai bine, așa cum Tudor și-a făcut prieteni)." },
+        { "puncte": 1, "descriere": "Își spune părerea, dar argumentul lipsește sau nu are legătură cu textul." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau fără legătură cu întrebarea." }
+      ]
+    },
+    {
+      "nr": 12,
+      "arie": "functional",
+      "competente": ["3.1"],
+      "lectii": ["4-romana-instructiunile-de-folosire"],
+      "tip": "alegere",
+      "text": "t2",
+      "cerinta": "Citește regulile pistei. Pe ce parte a pistei trebuie să meargă bicicliștii?",
+      "variante": ["pe partea stângă", "pe partea dreaptă", "pe mijlocul pistei", "pe alei, printre pietoni"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „pe partea dreaptă”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 13,
+      "arie": "functional",
+      "competente": ["3.1"],
+      "lectii": ["4-romana-instructiunile-de-folosire"],
+      "tip": "raspuns-scurt",
+      "text": "t2",
+      "cerinta": "Tudor vrea să meargă pe pistă și seara. Ce lumini trebuie să aprindă la bicicletă, după regula 6?",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Farul alb în față și lumina roșie în spate." },
+        { "puncte": 1, "descriere": "Numește doar una dintre cele două lumini sau nu precizează culorile ori locul lor." },
+        { "puncte": 0, "descriere": "Răspuns greșit sau lipsă." }
+      ]
+    },
+    {
+      "nr": 14,
+      "arie": "functional",
+      "competente": ["3.1"],
+      "lectii": ["4-romana-deductii-concluzii"],
+      "tip": "adevarat-fals",
+      "text": "t2",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă, după regulile pistei.",
+      "afirmatii": [
+        { "text": "Un copil de 8 ani poate merge singur pe pistă.", "corect": false },
+        { "text": "Pista poate fi folosită și duminica.", "corect": true }
+      ],
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "F, A: ambele răspunsuri sunt corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 15,
+      "arie": "redactare",
+      "competente": ["4.5"],
+      "lectii": ["4-romana-afisul"],
+      "tip": "redactare",
+      "text": "t1",
+      "cerinta": "Tudor și nea Grigore vor să lipească un afiș la intrarea în bloc, ca să-i cheme pe copii la atelierul de biciclete. Scrie textul afișului, în 3–5 propoziții. Dă-i un titlu și spune ce se face la atelier, când și unde are loc.",
+      "spatiu": 7,
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Îndeplinește toate cele trei criterii: (a) afișul are titlu și spune ce se face la atelier (de exemplu: învățăm să reparăm biciclete, să umflăm roțile, să ungem lanțul); (b) precizează când (sâmbăta, eventual o oră) și unde (în fața blocului) are loc; (c) are 3–5 propoziții scrise corect: literă mare, semne de punctuație, cel mult două greșeli de ortografie." },
+        { "puncte": 2, "descriere": "Îndeplinește două dintre cele trei criterii." },
+        { "puncte": 1, "descriere": "Îndeplinește un singur criteriu." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau fără legătură cu cerința." }
+      ]
+    }
+  ]
+}

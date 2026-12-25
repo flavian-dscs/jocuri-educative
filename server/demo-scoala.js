@@ -572,6 +572,30 @@ function creeaza() {
         }
       }
 
+      // ---------- Evaluarea Națională (II și IV): câte un test de antrenament dat, cu punctajele pe itemi ----------
+      if (g === 2 || g === 4) {
+        const EN = require('./evaluare-nationala');
+        const probe = EN.probePentru(g).filter((p) => p.teste.length);
+        for (const [k, p] of [...new Set([probe[g === 2 ? 1 : 0], probe[probe.length - 1]].filter(Boolean))].entries()) {
+          const test = EN.testul(p.teste[0].id);
+          const zile = k === 0 ? 16 : 5;
+          const sid = Number(run('INSERT INTO en_sesiuni (class_id, test_id, zi, created_by, created_at) VALUES (?, ?, ?, ?, ?)', cls.id, test.id, ziIso(zileInUrma(zile)), cls.inv, laOra(zileInUrma(zile), 8)).lastInsertRowid);
+          for (const [i, e] of cls.elevi.entries()) {
+            if (i % 12 === 5) {
+              run('INSERT INTO en_punctaje (sesiune_id, student_id, absent, puncte) VALUES (?, ?, 1, ?)', sid, e.id, JSON.stringify(test.itemi.map(() => null)));
+              continue;
+            }
+            const forta = 0.42 + ((e.id * 37) % 50) / 100; // fiecare copil are puterea lui, aceeași la toate testele
+            const puncte = test.itemi.map((it, j) => {
+              const greu = it.tip === 'redactare' || it.tip === 'raspuns-deschis' || j % 5 === 3 ? 0.22 : 0;
+              if (r() < 0.04) return null;
+              return Math.max(0, Math.min(it.max, Math.round(it.max * (forta - greu + (r() - 0.5) * 0.5))));
+            });
+            run('INSERT INTO en_punctaje (sesiune_id, student_id, absent, puncte) VALUES (?, ?, 0, ?)', sid, e.id, JSON.stringify(puncte));
+          }
+        }
+      }
+
       // ---------- testele de unitate (de la clasa I): unitățile terminate, cu calificativele puse ----------
       if (g >= 1) {
         const Ev = require('./evaluare');

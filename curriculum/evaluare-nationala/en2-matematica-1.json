@@ -1,0 +1,226 @@
+{
+  "id": "en2-matematica-1",
+  "clasa": 2,
+  "proba": "matematica",
+  "nr": 1,
+  "titlu": "Sâmbătă la piață",
+  "durata": 45,
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "numere",
+      "competente": ["1.1"],
+      "lectii": ["2-matematica-numere-trei-cifre"],
+      "tip": "alegere",
+      "cerinta": "Ce număr are 7 sute, 4 zeci și 8 unități?",
+      "variante": ["478", "748", "847", "708"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta 748." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "numere",
+      "competente": ["1.1"],
+      "lectii": ["2-matematica-numere-trei-cifre"],
+      "tip": "completare",
+      "cerinta": "Scrie numerele cerute.\na) Scrie cu cifre numărul patru sute nouă: ________\nb) Scrie cu litere numărul 650: ______________________",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "a) 409; b) șase sute cincizeci, scris corect." },
+        { "puncte": 1, "descriere": "Doar unul dintre cele două răspunsuri este corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "calcul",
+      "competente": ["1.4"],
+      "lectii": ["2-matematica-adunare-0-1000-cu", "2-matematica-scadere-0-1000-fara", "2-matematica-scadere-0-1000-cu"],
+      "tip": "completare",
+      "cerinta": "Calculează:\na) 467 + 285 = ______\nb) 785 − 362 = ______\nc) 632 − 257 = ______",
+      "spatiu": 3,
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Toate trei rezultatele corecte: a) 752; b) 423; c) 375." },
+        { "puncte": 2, "descriere": "Două rezultate corecte." },
+        { "puncte": 1, "descriere": "Un rezultat corect." },
+        { "puncte": 0, "descriere": "Niciun rezultat corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "calcul",
+      "competente": ["1.5"],
+      "lectii": ["2-matematica-inmultire-6-7", "2-matematica-inmultire-4-5", "2-matematica-impartirea-cu-inmultirea"],
+      "tip": "completare",
+      "cerinta": "Calculează:\na) 6 × 7 = ______\nb) 9 × 4 = ______\nc) 56 : 8 = ______\nd) 45 : 5 = ______",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Toate patru rezultatele corecte: a) 42; b) 36; c) 7; d) 9." },
+        { "puncte": 1, "descriere": "Două sau trei rezultate corecte." },
+        { "puncte": 0, "descriere": "Cel mult un rezultat corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "probleme",
+      "competente": ["5.2", "1.6"],
+      "lectii": ["2-matematica-probleme-mai-multe-operatii"],
+      "tip": "raspuns-deschis",
+      "cerinta": "Rezolvă problema.\nMama a cumpărat de la piață 2 kilograme de roșii, câte 6 lei kilogramul, și un pepene de 15 lei. A plătit cu o bancnotă de 50 de lei. Câți lei a primit rest?",
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Rezolvare completă: 2 × 6 = 12 (lei, roșiile); 12 + 15 = 27 (lei, toate cumpărăturile); 50 − 27 = 23 (lei). Răspuns: mama a primit 23 de lei rest." },
+        { "puncte": 3, "descriere": "Toate cele trei operații sunt alese corect, dar are o greșeală de calcul sau lipsește răspunsul." },
+        { "puncte": 2, "descriere": "Primele două operații sunt alese și calculate corect (află că toate cumpărăturile costă 27 de lei), dar ultima operație lipsește sau este greșită." },
+        { "puncte": 1, "descriere": "O singură operație este aleasă și calculată corect (de exemplu, 2 × 6 = 12)." },
+        { "puncte": 0, "descriere": "Rezolvare greșită sau lipsă." }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "geometrie",
+      "competente": ["2.2"],
+      "lectii": ["2-matematica-corpuri-desfasurare"],
+      "tip": "alegere",
+      "cerinta": "Un corp geometric are 6 fețe. Toate fețele lui sunt pătrate la fel de mari. Ce corp este?",
+      "variante": ["sfera", "cubul", "cilindrul", "conul"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „cubul”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "masurari",
+      "competente": ["6.3"],
+      "lectii": ["2-matematica-lei-200-500"],
+      "tip": "alegere",
+      "cerinta": "La piață, un covrig costă 2 lei și 50 de bani. Cât costă 2 covrigi?",
+      "variante": ["4 lei și 50 de bani", "5 lei", "5 lei și 50 de bani", "4 lei"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „5 lei”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "masurari",
+      "competente": ["6.4"],
+      "lectii": ["2-matematica-metrul-cm-mm", "2-matematica-kilogramul-gramul", "2-matematica-litrul-mililitrul"],
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare lucru cu măsura lui potrivită.",
+      "perechi": [
+        ["lungimea unui creion", "15 cm"],
+        ["masa unui pepene", "3 kg"],
+        ["apa dintr-o sticlă mică", "500 ml"]
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Toate trei corecte: creionul – 15 cm; pepenele – 3 kg; apa din sticlă – 500 ml." },
+        { "puncte": 2, "descriere": "Două legături corecte." },
+        { "puncte": 1, "descriere": "O legătură corectă." },
+        { "puncte": 0, "descriere": "Nicio legătură corectă sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "masurari",
+      "competente": ["6.2"],
+      "lectii": ["2-matematica-jumatate-sfert-ora"],
+      "tip": "alegere",
+      "cerinta": "Mama și Ioana au ajuns la piață la ora 9 și 15 minute. Au stat acolo o jumătate de oră. La ce oră au plecat?",
+      "variante": ["la ora 9 și 30 de minute", "la ora 9 și 45 de minute", "la ora 10 și 15 minute", "la ora 9 și 50 de minute"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „la ora 9 și 45 de minute”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "date",
+      "competente": ["5.1"],
+      "lectii": ["2-matematica-tabele"],
+      "tip": "raspuns-scurt",
+      "cerinta": "Tabelul arată câte kilograme de fructe a vândut un vânzător la piață, vineri și sâmbătă.\na) În ce zi a vândut mai multe kilograme de prune?\nb) Câte kilograme de mere a vândut în cele două zile, împreună?",
+      "tabel": {
+        "cap": ["Fructele", "Vineri", "Sâmbătă"],
+        "randuri": [
+          ["mere", "24 kg", "38 kg"],
+          ["pere", "15 kg", "27 kg"],
+          ["prune", "52 kg", "45 kg"]
+        ]
+      },
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "a) vineri; b) 62 de kilograme (24 + 38 = 62)." },
+        { "puncte": 1, "descriere": "Doar unul dintre cele două răspunsuri este corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 11,
+      "arie": "mediu",
+      "competente": ["3.1"],
+      "lectii": ["2-matematica-padurea"],
+      "tip": "alegere",
+      "cerinta": "Care dintre aceste animale trăiește în pădure?",
+      "variante": ["delfinul", "căprioara", "cămila", "pinguinul"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „căprioara”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 12,
+      "arie": "mediu",
+      "competente": ["3.2", "4.2"],
+      "lectii": ["2-matematica-alimentatie-sanatoasa", "2-matematica-igiena-miscare"],
+      "tip": "adevarat-fals",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        { "text": "Ne spălăm pe mâini cu apă și săpun înainte de masă.", "corect": true },
+        { "text": "Este sănătos să mâncăm dulciuri în loc de fructe și legume.", "corect": false },
+        { "text": "Mișcarea în aer liber ne ajută să fim sănătoși.", "corect": true }
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "A, F, A: toate trei corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect." }
+      ]
+    },
+    {
+      "nr": 13,
+      "arie": "mediu",
+      "competente": ["3.1"],
+      "lectii": ["2-matematica-magnetii"],
+      "tip": "alegere",
+      "cerinta": "Ioana apropie un magnet de o agrafă de fier. Ce se întâmplă?",
+      "variante": ["Magnetul atrage agrafa.", "Magnetul respinge agrafa.", "Agrafa nu se mișcă, oricât de aproape ar fi magnetul."],
+      "corect": 0,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „Magnetul atrage agrafa.”" },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    }
+  ]
+}

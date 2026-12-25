@@ -1,0 +1,526 @@
+{
+  "id": "en4-matematica-4",
+  "clasa": 4,
+  "proba": "matematica",
+  "nr": 4,
+  "titlu": "Săptămâna verde la școală",
+  "durata": 60,
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "numere",
+      "competente": [
+        "1.1",
+        "2.1"
+      ],
+      "lectii": [
+        "4-matematica-siruri-regularitati"
+      ],
+      "tip": "completare",
+      "cerinta": "În Săptămâna verde, elevii strâng dopuri de plastic. La sfârșitul fiecărei zile notează câte dopuri au în total: 1.250, 1.500, 1.750, ____________, ____________\nScrie următoarele două numere din șir și regula după care crește șirul.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "Numerele 2.000 și 2.250; regula: se adună 250."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur număr corect sau doar regula corectă."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "calcul",
+      "competente": [
+        "2.4",
+        "2.5"
+      ],
+      "lectii": [
+        "4-matematica-adunare-scadere-cu-trecere",
+        "4-matematica-inmultire-trei-cifre",
+        "4-matematica-impartire-doua-cifre"
+      ],
+      "tip": "completare",
+      "cerinta": "Calculează:\na) 405.638 − 197.849 = ____________\nb) 136 × 125 = ____________\nc) 2.436 : 12 = ____________",
+      "spatiu": 6,
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "Toate trei corecte: a) 207.789; b) 17.000; c) 203."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două rezultate corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un rezultat corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun rezultat corect."
+        }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "calcul",
+      "competente": [
+        "2.4"
+      ],
+      "lectii": [
+        "4-matematica-numar-necunoscut"
+      ],
+      "tip": "alegere",
+      "cerinta": "Care este numărul a, dacă a − 1.475 = 3.525?",
+      "variante": [
+        "2.050",
+        "4.000",
+        "5.000",
+        "1.950"
+      ],
+      "corect": 2,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „5.000”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "fractii",
+      "competente": [
+        "2.1"
+      ],
+      "lectii": [
+        "4-matematica-fractii-sub-echi-supraunitare"
+      ],
+      "tip": "alegere",
+      "cerinta": "Care dintre fracțiile următoare este echiunitară?",
+      "variante": [
+        "5/6",
+        "7/6",
+        "6/6",
+        "1/6"
+      ],
+      "corect": 2,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „6/6”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "fractii",
+      "competente": [
+        "2.1"
+      ],
+      "lectii": [
+        "4-matematica-sutimea"
+      ],
+      "tip": "raspuns-scurt",
+      "cerinta": "Elevii au pus la încolțit 100 de semințe de floarea-soarelui. Au încolțit 87 de semințe.\na) Ce fracție din semințe a încolțit?\nb) Ce fracție din semințe nu a încolțit?",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "a) 87/100; b) 13/100."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "geometrie",
+      "competente": [
+        "3.2",
+        "4.1"
+      ],
+      "lectii": [
+        "4-matematica-aria-retea",
+        "4-matematica-perimetrul"
+      ],
+      "tip": "raspuns-scurt",
+      "cerinta": "Pe o foaie cu pătrățele cu latura de 1 cm, Sara a desenat planul unui strat de flori în formă de dreptunghi: 7 pătrățele pe lungime și 4 pătrățele pe lățime.\na) Câte pătrățele de 1 cm acoperă dreptunghiul?\nb) Care este perimetrul dreptunghiului desenat, în centimetri?",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "a) 7 × 4 = 28 de pătrățele; b) 2 × (7 cm + 4 cm) = 22 cm."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "masurari",
+      "competente": [
+        "4.2"
+      ],
+      "lectii": [
+        "4-matematica-calendar-axa-timpului",
+        "4-matematica-timp-transformari"
+      ],
+      "tip": "raspuns-scurt",
+      "cerinta": "Pe 26 martie, elevii au pus la încolțit semințe de fasole. Primele frunzulițe au apărut la 10 zile după aceea.\na) În ce dată au apărut primele frunzulițe? (Luna martie are 31 de zile.)\nb) Planta a înflorit la 17 zile după ce au apărut frunzulițele. Câte săptămâni și câte zile înseamnă 17 zile?",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "a) 5 aprilie; b) 2 săptămâni și 3 zile."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "date",
+      "competente": [
+        "5.2"
+      ],
+      "lectii": [
+        "4-matematica-grafice-bare-liniare"
+      ],
+      "tip": "raspuns-scurt",
+      "cerinta": "La colectarea de maculatură, școala a făcut un grafic cu bare. Datele din grafic sunt trecute în tabel.\na) Cu câte kilograme a strâns mai mult clasa care a strâns cel mai mult decât clasa care a strâns cel mai puțin?\nb) Câte kilograme de hârtie au strâns cele patru clase împreună?",
+      "tabel": {
+        "cap": [
+          "Clasa",
+          "Hârtie strânsă"
+        ],
+        "randuri": [
+          [
+            "a IV-a A",
+            "145 kg"
+          ],
+          [
+            "a IV-a B",
+            "98 kg"
+          ],
+          [
+            "a III-a A",
+            "120 kg"
+          ],
+          [
+            "a III-a B",
+            "87 kg"
+          ]
+        ]
+      },
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "a) 145 − 87 = 58 kg; b) 145 + 98 + 120 + 87 = 450 kg."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "probleme",
+      "competente": [
+        "2.5",
+        "5.3"
+      ],
+      "lectii": [
+        "4-matematica-metoda-figurativa"
+      ],
+      "tip": "raspuns-deschis",
+      "cerinta": "În curtea școlii s-au plantat 96 de puieți de brad și de stejar. Puieții de brad sunt de 3 ori mai mulți decât puieții de stejar. Câți puieți de fiecare fel s-au plantat?",
+      "spatiu": 8,
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "Rezolvare completă (poate folosi un desen cu segmente: stejarii o parte, brazii 3 părți egale): 1 + 3 = 4 (părți egale); 96 : 4 = 24 (puieți de stejar); 24 × 3 = 72 (puieți de brad) sau 96 − 24 = 72. Răspuns: 24 de stejari și 72 de brazi."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Află corect numărul puieților de stejar (24), dar greșește sau nu află numărul puieților de brad."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Află corect numărul părților egale (4) sau reprezintă corect datele printr-un desen cu segmente."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Rezolvare greșită sau lipsă (de exemplu, împarte 96 la 3)."
+        }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "probleme",
+      "competente": [
+        "2.5",
+        "4.2"
+      ],
+      "lectii": [
+        "4-matematica-inmultire-cu-o-cifra",
+        "4-matematica-banii"
+      ],
+      "tip": "raspuns-deschis",
+      "cerinta": "Pentru grădina școlii, clasa cumpără 6 saci cu pământ de flori, a câte 18 lei sacul, și 4 stropitori, a câte 27 de lei stropitoarea. Copiii au strâns 250 de lei. Câți lei le rămân după cumpărături?",
+      "spatiu": 7,
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "Rezolvare completă: 6 × 18 = 108 (lei sacii); 4 × 27 = 108 (lei stropitorile); 108 + 108 = 216 (lei în total); 250 − 216 = 34 (lei). Răspuns: le rămân 34 de lei."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Află corect costul total (216 lei), dar greșește sau nu face scăderea; ori alege toate operațiile potrivite, cu o singură greșeală de calcul."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Află corect doar costul sacilor sau doar costul stropitorilor (108 lei)."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Rezolvare greșită sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 11,
+      "arie": "stiinte",
+      "competente": [
+        "1.1"
+      ],
+      "lectii": [
+        "4-stiinte-sistemul-solar"
+      ],
+      "tip": "alegere",
+      "cerinta": "Care planetă a Sistemului Solar este cea mai apropiată de Soare?",
+      "variante": [
+        "Venus",
+        "Marte",
+        "Mercur",
+        "Pământul"
+      ],
+      "corect": 2,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „Mercur”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 12,
+      "arie": "stiinte",
+      "competente": [
+        "3.2"
+      ],
+      "lectii": [
+        "4-stiinte-disparitia-speciilor",
+        "4-stiinte-protejarea-mediului"
+      ],
+      "tip": "adevarat-fals",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        {
+          "text": "Pescuitul excesiv poate face să scadă foarte mult numărul peștilor dintr-un râu.",
+          "corect": true
+        },
+        {
+          "text": "Dacă stingem lumina când ieșim din clasă, economisim energie electrică.",
+          "corect": true
+        },
+        {
+          "text": "Hârtia și sticla nu se pot recicla.",
+          "corect": false
+        }
+      ],
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "A, A, F: toate trei corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două răspunsuri corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect."
+        }
+      ]
+    },
+    {
+      "nr": 13,
+      "arie": "stiinte",
+      "competente": [
+        "1.1"
+      ],
+      "lectii": [
+        "4-stiinte-circuite-electrice"
+      ],
+      "tip": "alegere",
+      "cerinta": "Într-un circuit electric simplu sunt o baterie, un bec și fire de legătură. Becul luminează atunci când:",
+      "variante": [
+        "un fir este desprins de baterie",
+        "circuitul este deschis",
+        "bateria este scoasă din circuit",
+        "circuitul este închis: firele leagă becul de ambele capete ale bateriei"
+      ],
+      "corect": 3,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „circuitul este închis: firele leagă becul de ambele capete ale bateriei”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 14,
+      "arie": "stiinte",
+      "competente": [
+        "1.2",
+        "2.5"
+      ],
+      "lectii": [
+        "4-stiinte-lumina",
+        "4-stiinte-investigatie-plan-propriu"
+      ],
+      "tip": "raspuns-scurt",
+      "cerinta": "Într-o zi senină, copiii au înfipt un băț în curtea școlii și au măsurat lungimea umbrei lui de trei ori.\na) În ce moment al zilei a fost umbra cea mai scurtă?\nb) De ce are bățul umbră? Scrie ce face bățul cu lumina Soarelui.",
+      "tabel": {
+        "cap": [
+          "Momentul zilei",
+          "Lungimea umbrei"
+        ],
+        "randuri": [
+          [
+            "dimineața",
+            "120 cm"
+          ],
+          [
+            "la amiază",
+            "40 cm"
+          ],
+          [
+            "după-amiaza târziu",
+            "110 cm"
+          ]
+        ]
+      },
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "a) la amiază; b) bățul oprește lumina Soarelui, nu o lasă să treacă prin el (este un corp opac)."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 15,
+      "arie": "stiinte",
+      "competente": [
+        "1.1"
+      ],
+      "lectii": [
+        "4-stiinte-ciclul-viata-animale"
+      ],
+      "tip": "alegere",
+      "cerinta": "Care este ordinea corectă a etapelor din viața unei broaște?",
+      "variante": [
+        "mormoloc, ou, broască adultă, broscuță",
+        "broască adultă, mormoloc, ou, broscuță",
+        "ou, broscuță, mormoloc, broască adultă",
+        "ou, mormoloc, broscuță, broască adultă"
+      ],
+      "corect": 3,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „ou, mormoloc, broscuță, broască adultă”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    }
+  ]
+}

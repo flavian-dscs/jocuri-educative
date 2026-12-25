@@ -17,6 +17,12 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 132,
+    puncte: [
+      '🎯 **Evaluarea Națională, clasele a II-a și a IV-a**: în meniul **Clasa mea** e pagina nouă **🎯 Evaluarea Națională**, cu teste de antrenament pentru fiecare probă (patru teste pe probă), scrise după structura probelor din metodologie. Pentru fiecare test se tipăresc **📄 Broșura** elevului și **✅ Baremul**. După test, treceți punctajul fiecărui elev pe itemi și vedeți raportul: pe itemi, pe arii și pe elevi, cu itemii de reluat cu toată clasa și lecțiile din aplicație care îi exersează. Fișele elevilor pentru părinți și raportul clasei se tipăresc dintr-un clic. Rezultatele nu sunt note și nu intră în catalog.',
+    ],
+  },
+  {
     versiune: 131,
     puncte: [
       '🇷🇴🌍 **Povești adevărate**: la **📚 Povești** e o filă nouă, **🇷🇴 Adevărate**, cu 160 de povești pe 9 teme: istoria românilor de la primii oameni până azi (în ordinea timpului, cu anul pe fiecare), istoria lumii, munții, câmpul, pădurile, animalele și plantele României, Biblia și credințele lumii, și „Cum funcționează?”. Au scene animate și o curiozitate „💡 Știai că?”, iar la sfârșit copilul alege: răspunde la întrebări (steluțe și bănuți) sau doar ascultă.',

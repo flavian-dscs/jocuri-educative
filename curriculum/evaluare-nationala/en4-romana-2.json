@@ -1,0 +1,280 @@
+{
+  "id": "en4-romana-2",
+  "clasa": 4,
+  "proba": "romana",
+  "nr": 2,
+  "titlu": "Craterele de pe Lună",
+  "durata": 60,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Craterele de pe Lună",
+      "tip": "literar",
+      "paragrafe": [
+        "Când doamna învățătoare a anunțat proiectul despre Lună, Ilinca s-a bucurat. Îi plăcea să privească cerul și citise deja două cărți despre planete. Bucuria i-a trecut însă repede: colegul ei de proiect era Victor, băiatul cel nou, care venise în clasă de o lună și abia dacă vorbea cu cineva.",
+        "„Cum o să facem un proiect împreună, dacă el nu scoate nicio vorbă?” se gândea fetița în drum spre casă.",
+        "A doua zi, Victor s-a apropiat de banca ei și i-a întins un bilet. Pe el scria, cu litere mici și ordonate: „Bunicul meu are un telescop. Vrei să ne uităm la Lună sâmbătă seara?”",
+        "Ilinca a ezitat puțin, apoi a acceptat. Sâmbătă, mama a dus-o până la blocul vecin, unde locuia Victor. Bunicul lui așezase telescopul pe balcon și îi aștepta zâmbind.",
+        "– Luna nu strălucește singură, le-a explicat el. Ea este luminată de Soare, așa cum o lanternă luminează o minge.",
+        "Ilinca s-a aplecat peste telescop și a rămas cu gura căscată. Luna nu era netedă, cum crezuse ea. Era plină de gropi rotunde, mari și mici.",
+        "– Se numesc cratere, a spus Victor încet. Unele sunt atât de mari, încât ar încăpea în ele un oraș întreg.",
+        "– De unde știi atâtea? l-a întrebat Ilinca, uimită.",
+        "– Bunicul îmi arată cerul de când eram mic. Doar că nu prea știu să vorbesc în fața clasei, a recunoscut băiatul, roșind.",
+        "Atunci Ilinca a avut o idee. Victor avea să deseneze craterele, iar ea avea să le prezinte colegilor. Toată săptămâna au lucrat împreună în pauze. Au râs, s-au mai contrazis puțin din cauza culorilor și au terminat un afiș mare, cu Luna în mijloc.",
+        "În ziua prezentării, Ilinca a vorbit despre fazele Lunii, iar la final i-a făcut semn lui Victor. Băiatul a ridicat desenul și a spus o singură propoziție: „Craterele s-au format atunci când pietre venite din spațiu au lovit Luna.” Colegii au aplaudat.",
+        "Seara, Ilinca i-a scris bunicii ei: „Am un prieten nou. Uneori, cei care vorbesc puțin au cele mai multe lucruri de spus.”"
+      ]
+    },
+    {
+      "id": "t2",
+      "titlu": "Luna, vecina noastră din cer",
+      "tip": "informativ",
+      "paragrafe": [
+        "Luna este satelitul natural al Pământului. Ea se rotește în jurul planetei noastre și face un ocol complet în aproximativ o lună. Nu întâmplător, în limba română, același cuvânt, „lună”, denumește și o parte a anului.",
+        "Luna nu are lumină proprie. O vedem strălucind pentru că este luminată de Soare. Pe măsură ce Luna se rotește în jurul Pământului, noi vedem o parte mai mare sau mai mică din fața ei luminată. Așa apar fazele Lunii: luna nouă, primul pătrar, luna plină și ultimul pătrar.",
+        "Pe Lună nu există aer pe care să-l putem respira. Acolo nu plouă și nu bate vântul. De aceea, urmele lăsate de pași rămân neschimbate foarte mult timp.",
+        "Primii oameni au pășit pe Lună în anul 1969. Ei au purtat costume speciale, care îi ajutau să respire. Pe Lună, corpurile cântăresc mult mai puțin decât pe Pământ, așa că astronauții puteau face salturi mari."
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "informatii",
+      "competente": ["3.1"],
+      "lectii": ["4-romana-textul-narativ"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "Ce i-a dat Victor Ilincăi a doua zi după anunțarea proiectului?",
+      "variante": ["un desen cu Luna", "un bilet", "o carte despre planete", "o lanternă"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „un bilet”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "informatii",
+      "competente": ["3.1"],
+      "lectii": ["4-romana-textul-narativ"],
+      "tip": "adevarat-fals",
+      "text": "t1",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        { "text": "Ilinca citise deja două cărți despre planete.", "corect": true },
+        { "text": "Telescopul era al tatălui lui Victor.", "corect": false },
+        { "text": "Ilinca credea că Luna este netedă.", "corect": true },
+        { "text": "Victor a prezentat singur tot proiectul în fața clasei.", "corect": false }
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "A, F, A, F: toate patru răspunsurile sunt corecte." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "intelegere",
+      "competente": ["2.1", "3.4"],
+      "lectii": ["4-romana-personajul"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "De ce i-a trecut Ilincăi bucuria, la începutul povestirii?",
+      "variante": ["pentru că nu-i plăcea să afle lucruri despre Lună", "pentru că urma să lucreze la proiect cu un coleg care vorbea foarte puțin", "pentru că proiectul trebuia terminat într-o singură zi", "pentru că nu avea un telescop"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „pentru că urma să lucreze la proiect cu un coleg care vorbea foarte puțin”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "intelegere",
+      "competente": ["1.1", "3.1"],
+      "lectii": ["4-romana-deductii-concluzii"],
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "Bunicul lui Victor spune despre Lună: „Ea este luminată de Soare, așa cum o lanternă luminează o minge.” Completează:\nÎn această comparație, lanterna este ca ____________, iar mingea este ca ____________.",
+      "spatiu": 1,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ambele completări sunt corecte: lanterna – Soarele; mingea – Luna." },
+        { "puncte": 1, "descriere": "O singură completare este corectă." },
+        { "puncte": 0, "descriere": "Completările sunt inversate, greșite sau lipsesc." }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "intelegere",
+      "competente": ["1.1", "3.1"],
+      "lectii": ["4-romana-deductii-concluzii"],
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Explică, cu propriile cuvinte, ce a vrut să spună Ilinca prin propoziția: „Uneori, cei care vorbesc puțin au cele mai multe lucruri de spus.” La cine se gândea ea?",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Explică ideea (o persoană tăcută poate ști multe lucruri interesante / nu trebuie să judecăm pe cineva după cât vorbește) și precizează că se gândea la Victor." },
+        { "puncte": 1, "descriere": "Explică ideea, dar nu-l pomenește pe Victor, sau spune doar că se gândea la Victor, fără explicație." },
+        { "puncte": 0, "descriere": "Răspuns greșit, repetă propoziția fără explicație sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "vocabular",
+      "competente": ["1.2"],
+      "lectii": ["4-romana-sensul-din-context"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "În propoziția „Ilinca a ezitat puțin, apoi a acceptat”, cuvântul „a ezitat” înseamnă:",
+      "variante": ["a refuzat imediat", "a stat puțin pe gânduri", "a plecat în grabă", "a strigat de bucurie"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „a stat puțin pe gânduri”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "vocabular",
+      "competente": ["1.2"],
+      "lectii": ["4-romana-sensul-din-context"],
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Scrie câte un cuvânt cu sens opus pentru fiecare cuvânt luat din text:\na) „netedă” (din propoziția „Luna nu era netedă.”)\nb) „încet” (din propoziția „Se numesc cratere, a spus Victor încet.”)",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Două cuvinte potrivite: a) aspră / zgrunțuroasă / denivelată / plină de gropi; b) tare / cu voce tare (se acceptă și „repede”)." },
+        { "puncte": 1, "descriere": "Un singur cuvânt potrivit." },
+        { "puncte": 0, "descriere": "Niciun cuvânt potrivit sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "vocabular",
+      "competente": ["1.3", "3.5"],
+      "lectii": ["4-romana-persoana"],
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Citește propoziția: „Nu prea știu să vorbesc în fața clasei.”\na) Cine rostește aceste cuvinte în text?\nb) La ce persoană este verbul „știu”?",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ambele răspunsuri sunt corecte: a) Victor; b) persoana I (eu)." },
+        { "puncte": 1, "descriere": "Un singur răspuns este corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "vocabular",
+      "competente": ["4.1"],
+      "lectii": ["4-romana-ortografia"],
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "Completează spațiile libere cu „i-a” sau „ia”.\nVictor ____ arătat Ilincăi craterele.\nBunicul ____ telescopul și îl duce pe balcon.",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ambele completări sunt corecte: „i-a” arătat; „ia” telescopul." },
+        { "puncte": 1, "descriere": "O completare este corectă." },
+        { "puncte": 0, "descriere": "Nicio completare corectă sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "interpretare",
+      "competente": ["2.1", "3.4"],
+      "lectii": ["4-romana-personajul"],
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "Scrie două însușiri ale lui Victor. Pentru fiecare însușire, scrie o faptă sau o vorbă din text care o arată.",
+      "spatiu": 4,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Două însușiri potrivite, fiecare cu o dovadă din text (de exemplu: timid / rușinos – abia vorbea cu cineva, a roșit; prietenos – a invitat-o pe Ilinca să privească Luna; pasionat de stele / priceput – știa ce sunt craterele; talentat la desen – a desenat craterele)." },
+        { "puncte": 1, "descriere": "O însușire cu dovadă din text, sau două însușiri potrivite fără dovezi." },
+        { "puncte": 0, "descriere": "Însușiri nepotrivite cu textul sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 11,
+      "arie": "interpretare",
+      "competente": ["3.2"],
+      "lectii": ["4-romana-textul-si-viata-mea"],
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "Ilinca și-a schimbat părerea despre Victor după ce l-a cunoscut mai bine. Ți s-a întâmplat și ție ceva asemănător? Scrie, în 2–3 propoziții, despre o persoană pe care ai cunoscut-o mai bine și ce ai descoperit despre ea.",
+      "spatiu": 4,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Descrie o situație concretă din viața lui și spune ce a descoperit despre persoana respectivă (ce credea la început și ce a aflat apoi), în propoziții clare." },
+        { "puncte": 1, "descriere": "Situația este prea vagă (de exemplu: „Da, mi s-a întâmplat.”) sau lipsește ce a descoperit." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau fără legătură cu cerința." }
+      ]
+    },
+    {
+      "nr": 12,
+      "arie": "functional",
+      "competente": ["3.1"],
+      "lectii": ["4-romana-deductii-concluzii"],
+      "tip": "alegere",
+      "text": "t2",
+      "cerinta": "Citește textul „Luna, vecina noastră din cer”. De ce rămân urmele de pași neschimbate pe Lună foarte mult timp?",
+      "variante": ["pentru că astronauții le-au acoperit", "pentru că pe Lună nu plouă și nu bate vântul", "pentru că Luna nu are lumină proprie", "pentru că pe Lună corpurile cântăresc mai puțin"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „pentru că pe Lună nu plouă și nu bate vântul”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 13,
+      "arie": "functional",
+      "competente": ["3.1"],
+      "lectii": ["4-romana-deductii-concluzii"],
+      "tip": "adevarat-fals",
+      "text": "t2",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă, după textul „Luna, vecina noastră din cer”.",
+      "afirmatii": [
+        { "text": "Primii oameni au pășit pe Lună în anul 1969.", "corect": true },
+        { "text": "Luna are lumină proprie, ca Soarele.", "corect": false },
+        { "text": "Pe Lună, astronauții puteau face salturi mari.", "corect": true }
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "A, F, A: toate trei răspunsurile sunt corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 14,
+      "arie": "redactare",
+      "competente": ["2.2", "4.4"],
+      "lectii": ["4-romana-intamplarea-imaginata", "4-romana-povestirea-scrisa"],
+      "tip": "redactare",
+      "text": "t1",
+      "cerinta": "Scrie o continuare a povestirii, de 3–5 propoziții: ce s-a întâmplat la următoarea întâlnire a celor doi prieteni? Spune și ce au simțit Ilinca sau Victor.",
+      "spatiu": 7,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Îndeplinește toate cele patru criterii: (a) continuarea se leagă de text (apar Ilinca și Victor, prietenia lor, cerul sau Luna); (b) cel puțin o propoziție spune ce simte un personaj; (c) are 3–5 propoziții, în ordine logică; (d) scrie corect: literă mare, semne de punctuație, cel mult două greșeli de ortografie." },
+        { "puncte": 3, "descriere": "Îndeplinește trei dintre cele patru criterii." },
+        { "puncte": 2, "descriere": "Îndeplinește două dintre cele patru criterii." },
+        { "puncte": 1, "descriere": "Îndeplinește un singur criteriu (de exemplu, scrie o singură propoziție potrivită cu textul)." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau fără legătură cu cerința." }
+      ]
+    }
+  ]
+}

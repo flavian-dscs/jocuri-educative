@@ -1,0 +1,228 @@
+{
+  "id": "en2-matematica-3",
+  "clasa": 2,
+  "proba": "matematica",
+  "nr": 3,
+  "titlu": "O zi la biblioteca școlii",
+  "durata": 45,
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "numere",
+      "competente": ["1.1"],
+      "lectii": ["2-matematica-numere-trei-cifre"],
+      "tip": "alegere",
+      "cerinta": "Cartea pe care o citește Mara are 538 de pagini. În numărul 538, cifra 3 arată:",
+      "variante": ["3 unități", "3 zeci", "3 sute", "5 sute"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „3 zeci”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "numere",
+      "competente": ["3.1", "1.3"],
+      "lectii": ["2-matematica-siruri-reguli", "2-matematica-pare-impare"],
+      "tip": "completare",
+      "cerinta": "a) Continuă șirul, respectând regula: 150, 200, 250, ______, ______, ______\nb) Scrie toate numerele pare mai mari decât 395 și mai mici decât 403: ______________________",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "a) 300, 350, 400; b) 396, 398, 400, 402." },
+        { "puncte": 1, "descriere": "Doar unul dintre cele două subpuncte este complet și corect." },
+        { "puncte": 0, "descriere": "Niciun subpunct complet și corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "calcul",
+      "competente": ["1.4"],
+      "lectii": ["2-matematica-adunare-0-1000-fara", "2-matematica-adunare-0-1000-cu", "2-matematica-scadere-0-1000-cu"],
+      "tip": "completare",
+      "cerinta": "Calculează:\na) 263 + 514 = ______\nb) 348 + 276 = ______\nc) 742 − 365 = ______",
+      "spatiu": 3,
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Toate trei rezultatele corecte: a) 777; b) 624; c) 377." },
+        { "puncte": 2, "descriere": "Două rezultate corecte." },
+        { "puncte": 1, "descriere": "Un rezultat corect." },
+        { "puncte": 0, "descriere": "Niciun rezultat corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "calcul",
+      "competente": ["1.5"],
+      "lectii": ["2-matematica-inmultire-8-9-10", "2-matematica-inmultire-2-3", "2-matematica-impartirea-cu-inmultirea"],
+      "tip": "completare",
+      "cerinta": "Calculează:\na) 8 × 6 = ______\nb) 7 × 3 = ______\nc) 63 : 9 = ______\nd) 100 : 10 = ______",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Toate patru rezultatele corecte: a) 48; b) 21; c) 7; d) 10." },
+        { "puncte": 1, "descriere": "Două sau trei rezultate corecte." },
+        { "puncte": 0, "descriere": "Cel mult un rezultat corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "probleme",
+      "competente": ["5.2", "1.6"],
+      "lectii": ["2-matematica-probleme-mai-multe-operatii", "2-matematica-probleme-inmultire-impartire"],
+      "tip": "raspuns-deschis",
+      "cerinta": "Rezolvă problema.\nBiblioteca a primit 6 cutii cu câte 9 cărți noi în fiecare. Doamna bibliotecară a așezat deja 20 dintre ele pe raft. Câte cărți mai are de așezat?",
+      "spatiu": 6,
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Operațiile corecte (6 × 9 = 54 de cărți; 54 − 20 = 34), calculele corecte și răspunsul: mai are de așezat 34 de cărți." },
+        { "puncte": 2, "descriere": "Operațiile și calculele sunt corecte, dar lipsește răspunsul; sau operațiile sunt corecte, cu o singură greșeală de calcul." },
+        { "puncte": 1, "descriere": "Doar planul este corect (întâi înmulțire, apoi scădere), dar calculele sunt greșite; sau o singură operație este aleasă și calculată corect." },
+        { "puncte": 0, "descriere": "Rezolvare greșită sau lipsă." }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "geometrie",
+      "competente": ["2.2"],
+      "lectii": ["2-matematica-figuri-semicerc-simetrie", "2-matematica-corpuri-desfasurare"],
+      "tip": "adevarat-fals",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        { "text": "Triunghiul are 4 vârfuri.", "corect": false },
+        { "text": "Cilindrul are două fețe în formă de cerc.", "corect": true }
+      ],
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "F, A: ambele corecte (triunghiul are 3 vârfuri)." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect." }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "masurari",
+      "competente": ["6.4", "6.1"],
+      "lectii": ["2-matematica-metrul-cm-mm"],
+      "tip": "raspuns-scurt",
+      "cerinta": "Matei a măsurat cu rigla lungimea a trei cărți. Cartea de povești are 24 cm, atlasul are 32 cm, iar dicționarul are 21 cm.\na) Care carte este cea mai lungă?\nb) Cu câți centimetri este mai lung atlasul decât dicționarul?",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "a) atlasul; b) cu 11 cm (32 − 21 = 11)." },
+        { "puncte": 1, "descriere": "Doar unul dintre cele două răspunsuri este corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "masurari",
+      "competente": ["6.3"],
+      "lectii": ["2-matematica-lei-200-500"],
+      "tip": "alegere",
+      "cerinta": "La librăria de lângă școală, un caiet costă 4 lei, iar un creion costă 1 leu și 50 de bani. Cât costă împreună caietul și creionul?",
+      "variante": ["5 lei", "5 lei și 50 de bani", "6 lei și 50 de bani", "4 lei și 50 de bani"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „5 lei și 50 de bani”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "masurari",
+      "competente": ["6.2"],
+      "lectii": ["2-matematica-calendarul"],
+      "tip": "alegere",
+      "cerinta": "Mara a împrumutat o carte de la bibliotecă alaltăieri. Azi este joi. În ce zi a împrumutat Mara cartea?",
+      "variante": ["marți", "miercuri", "vineri", "sâmbătă"],
+      "corect": 0,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „marți”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "date",
+      "competente": ["5.1", "6.2"],
+      "lectii": ["2-matematica-tabele", "2-matematica-ora-minutul"],
+      "tip": "raspuns-scurt",
+      "cerinta": "Citește orarul bibliotecii.\na) În ce zi se deschide biblioteca cel mai târziu?\nb) Câte ore stă deschisă biblioteca marți?",
+      "tabel": {
+        "cap": ["Ziua", "Se deschide la ora", "Se închide la ora"],
+        "randuri": [
+          ["luni", "8:00", "12:00"],
+          ["marți", "10:00", "14:00"],
+          ["miercuri", "8:00", "12:00"],
+          ["joi", "12:00", "16:00"],
+          ["vineri", "8:00", "11:00"]
+        ]
+      },
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "a) joi (la ora 12); b) 4 ore (de la ora 10 la ora 14)." },
+        { "puncte": 1, "descriere": "Doar unul dintre cele două răspunsuri este corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 11,
+      "arie": "mediu",
+      "competente": ["3.1"],
+      "lectii": ["2-matematica-zi-noapte"],
+      "tip": "alegere",
+      "cerinta": "Mara a citit într-o carte despre Pământ. De ce se fac zi și noapte?",
+      "variante": ["pentru că Pământul se rotește în jurul axei sale", "pentru că Soarele se stinge seara", "pentru că norii acoperă Soarele în fiecare seară", "pentru că Luna se mută peste Soare"],
+      "corect": 0,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește „pentru că Pământul se rotește în jurul axei sale”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 12,
+      "arie": "mediu",
+      "competente": ["3.1"],
+      "lectii": ["2-matematica-desertul-polii", "2-matematica-balta-lacul"],
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare viețuitoare cu mediul ei de viață.",
+      "perechi": [
+        ["cămila", "deșertul"],
+        ["ursul polar", "Polul Nord"],
+        ["broasca", "balta"]
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Toate trei corecte: cămila – deșertul; ursul polar – Polul Nord; broasca – balta." },
+        { "puncte": 2, "descriere": "Două legături corecte." },
+        { "puncte": 1, "descriere": "O legătură corectă." },
+        { "puncte": 0, "descriere": "Nicio legătură corectă sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 13,
+      "arie": "mediu",
+      "competente": ["3.1"],
+      "lectii": ["2-matematica-conductori-izolatori"],
+      "tip": "adevarat-fals",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        { "text": "Un cui de fier conduce electricitatea.", "corect": true },
+        { "text": "O riglă de plastic conduce electricitatea.", "corect": false }
+      ],
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "A, F: ambele corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect." }
+      ]
+    }
+  ]
+}

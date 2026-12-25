@@ -1,0 +1,292 @@
+{
+  "id": "en4-romana-3",
+  "clasa": 4,
+  "proba": "romana",
+  "nr": 3,
+  "titlu": "Mărțișorul dăruit",
+  "durata": 60,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Mărțișorul dăruit",
+      "tip": "literar",
+      "paragrafe": [
+        "Era sfârșitul lui februarie, iar în vitrinele magazinelor apăruseră sute de mărțișoare: trifoi, coșari, inimioare și ghiocei, toate legate cu șnur alb și roșu. Sorina se oprea în fața fiecărei vitrine.",
+        "– Bunico, îmi cumperi și mie mărțișoare pentru colegi? a întrebat ea.",
+        "– Mai bine le facem noi, a răspuns bunica. Un lucru făcut cu mâna ta are o poveste.",
+        "Seara, pe masa din bucătărie, bunica a pus un ghem de ață albă, un ghem de ață roșie, nasturi colorați, bucăți de pâslă și o foarfecă. I-a arătat Sorinei cum să răsucească firele împreună, ca să iasă un șnur.",
+        "– De ce alb și roșu? a vrut să știe fetița.",
+        "– Așa spun bătrânii: albul e iarna care pleacă, iar roșul e primăvara care vine. Le purtăm împreună, ca să ne amintim că după frig vine căldura.",
+        "Primele șnururi au ieșit strâmbe și încâlcite. Sorina a vrut să renunțe de două ori, dar bunica îi spunea de fiecare dată: „Încă unul și o să vezi că merge.” Până la urmă, degetele au învățat singure mișcarea. În trei seri, au făcut douăzeci și patru de mărțișoare: câte unul pentru fiecare coleg și unul pentru doamna învățătoare.",
+        "Pe 1 martie, Sorina a intrat în clasă cu o cutiuță în brațe. Le-a împărțit pe toate, iar doamna învățătoare și-a prins mărțișorul în piept. Atunci cineva a bătut la ușă, iar în prag a apărut o fetiță cu ochelari, care ținea strâns de bretelele ghiozdanului.",
+        "– Ea este Daria, colega voastră nouă, a spus învățătoarea.",
+        "Sorina s-a uitat în cutie. Era goală. Daria privea în jur, la colegii care își prindeau mărțișoarele în piept. Atunci Sorina și-a desfăcut de la mână șnurul pe care i-l legase bunica în acea dimineață și i l-a întins.",
+        "– Bine ai venit! Pe acesta l-am făcut eu, a spus ea, roșind puțin.",
+        "Daria a zâmbit pentru prima dată în ziua aceea.",
+        "Acasă, Sorina i-a povestit totul bunicii. Bunica a scos din sertar cele două gheme, unul alb și unul roșu.",
+        "– Atunci mai facem unul, a zis ea. Pentru cea mai darnică fetiță pe care o cunosc."
+      ]
+    },
+    {
+      "id": "t2",
+      "titlu": "Anunț: Atelierul de mărțișoare",
+      "tip": "functional",
+      "paragrafe": [
+        "ATELIERUL DE MĂRȚIȘOARE",
+        "Biblioteca orașului îi invită pe copiii între 8 și 12 ani să învețe să facă mărțișoare.",
+        "Unde: la sala de lectură pentru copii, la etajul 1",
+        "Ce trebuie să aduceți: o foarfecă cu vârful rotunjit și multă voie bună. Ața, pâsla și mărgelele le primiți de la noi.",
+        "Fiecare copil pleacă acasă cu mărțișoarele lucrate de el.",
+        "Participarea este gratuită. La fiecare atelier sunt 15 locuri.",
+        "Înscrierea se face la bibliotecară, până pe 22 februarie.",
+        "Programul atelierelor este în tabelul de mai jos."
+      ],
+      "tabel": {
+        "cap": ["Ziua", "Ora", "Ce învățăm"],
+        "randuri": [
+          ["Luni, 24 februarie", "16:00–17:30", "Răsucim șnurul alb și roșu"],
+          ["Miercuri, 26 februarie", "16:00–17:30", "Facem un ghiocel din pâslă"],
+          ["Vineri, 28 februarie", "15:00–16:30", "Facem un mărțișor din mărgele"]
+        ]
+      }
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "informatii",
+      "competente": ["3.1"],
+      "lectii": ["4-romana-textul-narativ"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "Câte mărțișoare au făcut Sorina și bunica?",
+      "variante": ["douăzeci și trei", "douăzeci și patru", "douăzeci și cinci", "cincisprezece"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „douăzeci și patru”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "informatii",
+      "competente": ["3.1"],
+      "lectii": ["4-romana-textul-narativ"],
+      "tip": "adevarat-fals",
+      "text": "t1",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        { "text": "Sorina a reușit din prima încercare să facă un șnur frumos.", "corect": false },
+        { "text": "Daria, colega cea nouă, purta ochelari.", "corect": true },
+        { "text": "Sorina i-a dat Dariei mărțișorul pe care îl avea la mână.", "corect": true }
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "F, A, A: toate trei răspunsurile sunt corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "intelegere",
+      "competente": ["3.1", "3.4"],
+      "lectii": ["4-romana-textul-narativ"],
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "Numerotează întâmplările de la 1 la 4, în ordinea în care s-au petrecut.\n___ Cineva a bătut la ușa clasei.\n___ Sorina a privit mărțișoarele din vitrine.\n___ Bunica i-a arătat Sorinei cum să răsucească firele.\n___ Sorina și-a desfăcut șnurul de la mână.",
+      "spatiu": 1,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ordinea corectă: 3, 1, 2, 4." },
+        { "puncte": 1, "descriere": "Două sau trei întâmplări sunt numerotate corect." },
+        { "puncte": 0, "descriere": "Cel mult o întâmplare este la locul ei sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "intelegere",
+      "competente": ["1.1", "3.1"],
+      "lectii": ["4-romana-deductii-concluzii"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "De ce a vrut bunica să facă mărțișoarele acasă, în loc să le cumpere?",
+      "variante": ["pentru că magazinele erau închise", "pentru că Sorinei nu-i plăceau mărțișoarele din vitrine", "pentru că un lucru făcut cu mâna ta are o poveste", "pentru că avea prea multă ață în casă"],
+      "corect": 2,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „pentru că un lucru făcut cu mâna ta are o poveste”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "intelegere",
+      "competente": ["2.1", "3.4"],
+      "lectii": ["4-romana-personajul"],
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Daria „a zâmbit pentru prima dată în ziua aceea”.\na) Cum se simțea Daria când a intrat în clasă? Scrie un indiciu din text.\nb) Cum s-a simțit după ce a primit mărțișorul?",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ambele răspunsuri sunt corecte: a) emoționată / timidă / stingherită / singură, cu un indiciu (ținea strâns de bretelele ghiozdanului; privea în jur la colegii cu mărțișoare); b) bucuroasă / primită cu drag / mai liniștită." },
+        { "puncte": 1, "descriere": "Un singur răspuns este corect sau la a) lipsește indiciul din text." },
+        { "puncte": 0, "descriere": "Răspunsuri nepotrivite cu textul sau lipsă." }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "vocabular",
+      "competente": ["1.2"],
+      "lectii": ["4-romana-sensul-din-context"],
+      "tip": "alegere",
+      "text": "t1",
+      "cerinta": "În expresia „cea mai darnică fetiță”, cuvântul „darnică” înseamnă:",
+      "variante": ["care dăruiește cu plăcere", "care primește multe cadouri", "care lucrează foarte repede", "care vorbește mult"],
+      "corect": 0,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „care dăruiește cu plăcere”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "vocabular",
+      "competente": ["1.2"],
+      "lectii": ["4-romana-sensul-din-context"],
+      "tip": "potrivire",
+      "text": "t1",
+      "cerinta": "Unește fiecare cuvânt din text (coloana A) cu cuvântul care are sens opus (coloana B).",
+      "perechi": [
+        ["strâmbe", "drepte"],
+        ["goală", "plină"],
+        ["a intrat", "a ieșit"]
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Toate trei perechile sunt corecte: strâmbe – drepte; goală – plină; a intrat – a ieșit." },
+        { "puncte": 2, "descriere": "Două perechi corecte." },
+        { "puncte": 1, "descriere": "O pereche corectă." },
+        { "puncte": 0, "descriere": "Nicio pereche corectă sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "vocabular",
+      "competente": ["1.3", "3.5"],
+      "lectii": ["4-romana-timpul"],
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "Scrie propoziția „Sorina face un mărțișor.” de două ori, schimbând timpul verbului.\nLa timpul trecut: ________________________\nLa timpul viitor: ________________________",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ambele propoziții sunt corecte: „Sorina a făcut un mărțișor.” (se acceptă și „Sorina făcea un mărțișor.”) și „Sorina va face un mărțișor.” (se acceptă și „Sorina o să facă un mărțișor.”)." },
+        { "puncte": 1, "descriere": "O singură propoziție este corectă." },
+        { "puncte": 0, "descriere": "Nicio propoziție corectă sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "vocabular",
+      "competente": ["4.1"],
+      "lectii": ["4-romana-ortografia"],
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "Completează spațiile libere cu „s-au” sau „sau”.\nColegii ____ bucurat de mărțișoare.\nVrei un ghiocel ____ un trifoi?",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Ambele completări sunt corecte: „s-au” bucurat; ghiocel „sau” trifoi." },
+        { "puncte": 1, "descriere": "O completare este corectă." },
+        { "puncte": 0, "descriere": "Nicio completare corectă sau răspuns lipsă." }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "interpretare",
+      "competente": ["3.3"],
+      "lectii": ["4-romana-opinia-cu-argumente"],
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "La final, bunica spune că Sorina este „cea mai darnică fetiță”. Ești de acord cu ea? Scrie părerea ta și un argument din text.",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Își spune clar părerea și o susține cu un argument din text (de exemplu: a făcut mărțișoare pentru toți colegii și pentru doamna învățătoare; i-a dat Dariei propriul mărțișor, deși rămânea fără)." },
+        { "puncte": 1, "descriere": "Își spune părerea, dar argumentul lipsește sau nu vine din text." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau fără legătură cu întrebarea." }
+      ]
+    },
+    {
+      "nr": 11,
+      "arie": "interpretare",
+      "competente": ["3.2"],
+      "lectii": ["4-romana-textul-si-viata-mea"],
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "Cum l-ai primi tu pe un coleg nou în clasa ta? Scrie, în 2–3 propoziții, ce ai face ca el să se simtă bine în prima zi.",
+      "spatiu": 4,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Propune cel puțin un gest concret și potrivit (de exemplu: îl salut, îi arăt școala, îl chem să se joace cu noi în pauză) și spune de ce l-ar ajuta, în propoziții clare." },
+        { "puncte": 1, "descriere": "Răspunsul este prea general (de exemplu: „Aș fi drăguț.”) sau lipsește explicația." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau fără legătură cu cerința." }
+      ]
+    },
+    {
+      "nr": 12,
+      "arie": "functional",
+      "competente": ["4.5"],
+      "lectii": ["4-romana-afisul"],
+      "tip": "alegere",
+      "text": "t2",
+      "cerinta": "Citește anunțul. Ce trebuie să aducă de acasă un copil care vine la atelier?",
+      "variante": ["ață albă și ață roșie", "o foarfecă cu vârful rotunjit", "pâslă și mărgele", "bani pentru materiale"],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        { "puncte": 1, "descriere": "Încercuiește varianta „o foarfecă cu vârful rotunjit”." },
+        { "puncte": 0, "descriere": "Altă variantă, mai multe variante sau niciuna." }
+      ]
+    },
+    {
+      "nr": 13,
+      "arie": "functional",
+      "competente": ["3.4"],
+      "lectii": ["4-romana-text-si-tabel"],
+      "tip": "raspuns-scurt",
+      "text": "t2",
+      "cerinta": "Uită-te în tabelul cu programul. În ce zi și la ce oră trebuie să vină un copil care vrea să învețe să facă un ghiocel din pâslă?",
+      "spatiu": 1,
+      "max": 2,
+      "barem": [
+        { "puncte": 2, "descriere": "Miercuri, 26 februarie, la ora 16:00 (se acceptă și „între 16:00 și 17:30”)." },
+        { "puncte": 1, "descriere": "Doar ziua sau doar ora este corectă." },
+        { "puncte": 0, "descriere": "Răspuns greșit sau lipsă." }
+      ]
+    },
+    {
+      "nr": 14,
+      "arie": "redactare",
+      "competente": ["4.2"],
+      "lectii": ["4-romana-invitatia"],
+      "tip": "redactare",
+      "text": "t2",
+      "cerinta": "Imaginează-ți că ești Sorina. Scrie un bilet de 3–5 propoziții prin care o inviți pe Daria la unul dintre atelierele de la bibliotecă. Folosește informațiile din anunț.",
+      "spatiu": 7,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Îndeplinește toate cele patru criterii: (a) biletul are formulă de adresare (de exemplu: „Dragă Daria,”) și semnătură; (b) cuprinde corect, din anunț, ziua, ora și locul unuia dintre ateliere; (c) are 3–5 propoziții legate între ele (de exemplu: ce vor face acolo, ce trebuie să aducă); (d) scrie corect: literă mare, semne de punctuație, cel mult două greșeli de ortografie." },
+        { "puncte": 3, "descriere": "Îndeplinește trei dintre cele patru criterii." },
+        { "puncte": 2, "descriere": "Îndeplinește două dintre cele patru criterii." },
+        { "puncte": 1, "descriere": "Îndeplinește un singur criteriu (de exemplu, scrie o singură propoziție de invitație)." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau fără legătură cu cerința." }
+      ]
+    }
+  ]
+}

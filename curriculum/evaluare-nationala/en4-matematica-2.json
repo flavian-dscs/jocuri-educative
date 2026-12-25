@@ -1,0 +1,577 @@
+{
+  "id": "en4-matematica-2",
+  "clasa": 4,
+  "proba": "matematica",
+  "nr": 2,
+  "titlu": "Excursia la munte",
+  "durata": 60,
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "numere",
+      "competente": [
+        "2.1"
+      ],
+      "lectii": [
+        "4-matematica-ordine-cifre-descompunere"
+      ],
+      "tip": "completare",
+      "cerinta": "a) Scrie cu cifre numărul format din 5 sute de mii, 3 zeci de mii, 8 sute și 6 unități: ____________\nb) Care este cifra zecilor de mii în numărul 742.195? ____________",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "a) 530.806; b) 4."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "numere",
+      "competente": [
+        "2.2"
+      ],
+      "lectii": [
+        "4-matematica-comparare-ordonare-1000000"
+      ],
+      "tip": "alegere",
+      "cerinta": "Care șir de numere este ordonat crescător (de la cel mai mic la cel mai mare)?",
+      "variante": [
+        "405.210; 405.120; 450.012",
+        "405.120; 405.210; 450.012",
+        "450.012; 405.210; 405.120",
+        "405.120; 450.012; 405.210"
+      ],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „405.120; 405.210; 450.012”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "calcul",
+      "competente": [
+        "2.4",
+        "2.5"
+      ],
+      "lectii": [
+        "4-matematica-adunare-scadere-cu-trecere",
+        "4-matematica-impartire-o-cifra-rest-zero"
+      ],
+      "tip": "completare",
+      "cerinta": "Calculează:\na) 238.417 + 46.895 = ____________\nb) 600.000 − 158.736 = ____________\nc) 4.536 : 9 = ____________",
+      "spatiu": 5,
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "Toate trei corecte: a) 285.312; b) 441.264; c) 504."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două rezultate corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un rezultat corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun rezultat corect."
+        }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "calcul",
+      "competente": [
+        "2.5"
+      ],
+      "lectii": [
+        "4-matematica-proprietati-inmultire"
+      ],
+      "tip": "alegere",
+      "cerinta": "Calculează în cel mai simplu mod: 25 × 37 × 4 = ?",
+      "variante": [
+        "925",
+        "3.700",
+        "37.000",
+        "370"
+      ],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „3.700”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "fractii",
+      "competente": [
+        "2.2"
+      ],
+      "lectii": [
+        "4-matematica-comparare-fractii"
+      ],
+      "tip": "alegere",
+      "cerinta": "Patru tarte la fel de mari au fost tăiate în bucăți egale. Din prima s-au mâncat 2/5, din a doua 2/9, din a treia 2/3, iar din a patra 2/7. Din care tartă s-a mâncat cel mai mult?",
+      "variante": [
+        "din prima (2/5)",
+        "din a doua (2/9)",
+        "din a treia (2/3)",
+        "din a patra (2/7)"
+      ],
+      "corect": 2,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „din a treia (2/3)”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "fractii",
+      "competente": [
+        "2.4"
+      ],
+      "lectii": [
+        "4-matematica-adunare-scadere-fractii"
+      ],
+      "tip": "raspuns-scurt",
+      "cerinta": "Dimineața, copiii au parcurs 3/10 din traseul excursiei, iar după-amiaza încă 4/10 din traseu.\na) Ce fracție din traseu au parcurs în total?\nb) Ce fracție din traseu le-a mai rămas pentru a doua zi?",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "a) 3/10 + 4/10 = 7/10; b) 10/10 − 7/10 = 3/10."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "geometrie",
+      "competente": [
+        "3.2"
+      ],
+      "lectii": [
+        "4-matematica-poligoane-cerc"
+      ],
+      "tip": "alegere",
+      "cerinta": "Pe harta traseului, o poiană are forma unui poligon cu 4 laturi egale, dar unghiurile lui nu sunt drepte. Ce figură geometrică este?",
+      "variante": [
+        "pătrat",
+        "dreptunghi",
+        "romb",
+        "triunghi"
+      ],
+      "corect": 2,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „romb”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "masurari",
+      "competente": [
+        "4.1",
+        "4.2"
+      ],
+      "lectii": [
+        "4-matematica-timp-transformari"
+      ],
+      "tip": "raspuns-scurt",
+      "cerinta": "Tabelul arată orarul autocarului cu care merge clasa în excursie.\na) Cât durează drumul de la plecarea din oraș până la Lacul Verde?\nb) Câte minute durează drumul de la Cabana Brazilor până la Lacul Verde?",
+      "tabel": {
+        "cap": [
+          "Locul",
+          "Ora"
+        ],
+        "randuri": [
+          [
+            "plecarea din oraș",
+            "7:40"
+          ],
+          [
+            "Cabana Brazilor",
+            "9:15"
+          ],
+          [
+            "Lacul Verde",
+            "10:05"
+          ]
+        ]
+      },
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "a) 2 ore și 25 de minute (de la 7:40 la 10:05); b) 50 de minute."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "date",
+      "competente": [
+        "5.2"
+      ],
+      "lectii": [
+        "4-matematica-grafice-bare-liniare"
+      ],
+      "tip": "raspuns-scurt",
+      "cerinta": "Copiii au desenat un grafic cu bare al temperaturilor măsurate la cabană, la ora 12. Datele din grafic sunt trecute în tabel.\na) În ce zi a fost cel mai cald?\nb) Cu câte grade a fost mai cald vineri decât miercuri?",
+      "tabel": {
+        "cap": [
+          "Ziua",
+          "luni",
+          "marți",
+          "miercuri",
+          "joi",
+          "vineri"
+        ],
+        "randuri": [
+          [
+            "Temperatura (grade)",
+            "14",
+            "17",
+            "12",
+            "15",
+            "19"
+          ]
+        ]
+      },
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "a) vineri (19 grade); b) 19 − 12 = 7 grade."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "probleme",
+      "competente": [
+        "2.4",
+        "4.2"
+      ],
+      "lectii": [
+        "4-matematica-lungime-transformari",
+        "4-matematica-adunare-scadere-cu-trecere"
+      ],
+      "tip": "raspuns-deschis",
+      "cerinta": "De la Lacul Verde, copiii merg pe jos până la Cabana din Poiană, pe un traseu de 12 km. Au mers 3 km și 500 m până la prima pauză, apoi încă 4 km și 800 m până la a doua pauză. Câți metri mai au de mers până la Cabana din Poiană?",
+      "spatiu": 7,
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "Rezolvare completă: 3.500 m + 4.800 m = 8.300 m (au mers); 12 km = 12.000 m; 12.000 m − 8.300 m = 3.700 m. Răspuns: mai au de mers 3.700 m."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Află corect distanța parcursă (8.300 m sau 8 km și 300 m), dar greșește sau nu face scăderea; ori alege toate operațiile potrivite, cu o singură greșeală de calcul."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Transformă corect distanțele în metri sau face corect o singură operație."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Rezolvare greșită sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 11,
+      "arie": "probleme",
+      "competente": [
+        "2.5",
+        "5.3"
+      ],
+      "lectii": [
+        "4-matematica-metoda-comparatiei"
+      ],
+      "tip": "raspuns-deschis",
+      "cerinta": "Pentru excursie, școala cumpără echipament. 3 saci de dormit și 2 rucsacuri costă împreună 690 de lei, iar 3 saci de dormit și 4 rucsacuri, de același fel, costă împreună 930 de lei. Cât costă un sac de dormit și cât costă un rucsac?",
+      "spatiu": 8,
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "Rezolvare completă: 930 − 690 = 240 (lei costă 2 rucsacuri, cele în plus); 240 : 2 = 120 (lei un rucsac); 690 − 240 = 450 (lei 3 saci de dormit); 450 : 3 = 150 (lei un sac). Răspuns: un sac de dormit costă 150 de lei, iar un rucsac 120 de lei."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Află corect prețul unui rucsac (120 de lei), dar greșește sau nu află prețul sacului de dormit."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Face corect doar comparația 930 − 690 = 240 și arată că 240 de lei este prețul a 2 rucsacuri."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Rezolvare greșită sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 12,
+      "arie": "stiinte",
+      "competente": [
+        "1.1"
+      ],
+      "lectii": [
+        "4-stiinte-lanturi-trofice"
+      ],
+      "tip": "alegere",
+      "cerinta": "În pădurea de la munte trăiesc iepuri și vulpi. Care lanț trofic este scris corect? (Săgeata înseamnă „este mâncat de”.)",
+      "variante": [
+        "vulpe → iepure → iarbă",
+        "iepure → iarbă → vulpe",
+        "iarbă → iepure → vulpe",
+        "iarbă → vulpe → iepure"
+      ],
+      "corect": 2,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „iarbă → iepure → vulpe”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 13,
+      "arie": "stiinte",
+      "competente": [
+        "1.1"
+      ],
+      "lectii": [
+        "4-stiinte-adaptari-pajiste-padure",
+        "4-stiinte-ritmuri-vietuitoare"
+      ],
+      "tip": "adevarat-fals",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        {
+          "text": "Toamna, veverița strânge provizii de alune și ghinde pentru iarnă.",
+          "corect": true
+        },
+        {
+          "text": "Ursul brun doarme o mare parte din iarnă, în bârlog.",
+          "corect": true
+        },
+        {
+          "text": "Bradul își pierde toate acele toamna, la fel ca fagul.",
+          "corect": false
+        }
+      ],
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "A, A, F: toate trei corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două răspunsuri corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect."
+        }
+      ]
+    },
+    {
+      "nr": 14,
+      "arie": "stiinte",
+      "competente": [
+        "1.1"
+      ],
+      "lectii": [
+        "4-stiinte-proprietatile-apei"
+      ],
+      "tip": "alegere",
+      "cerinta": "Iarna, apa din pârâul de lângă cabană îngheață. Gheața este apă în stare:",
+      "variante": [
+        "lichidă",
+        "solidă",
+        "gazoasă"
+      ],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „solidă”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 15,
+      "arie": "stiinte",
+      "competente": [
+        "1.2",
+        "2.5"
+      ],
+      "lectii": [
+        "4-stiinte-plutirea-corpurilor",
+        "4-stiinte-investigatie-plan-propriu"
+      ],
+      "tip": "raspuns-scurt",
+      "cerinta": "La cabană, copiii au pus pe rând mai multe obiecte într-un lighean cu apă și au notat ce s-a întâmplat.\na) Scrie obiectele care s-au scufundat.\nb) Un copil vrea să pună în apă un băț uscat de lemn. Ce crezi că se va întâmpla? Folosește rezultatele din tabel.",
+      "tabel": {
+        "cap": [
+          "Obiectul",
+          "Ce s-a întâmplat"
+        ],
+        "randuri": [
+          [
+            "con de brad",
+            "a plutit"
+          ],
+          [
+            "pietricică",
+            "s-a scufundat"
+          ],
+          [
+            "frunză uscată",
+            "a plutit"
+          ],
+          [
+            "cheie de metal",
+            "s-a scufundat"
+          ],
+          [
+            "dop de plută",
+            "a plutit"
+          ]
+        ]
+      },
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "a) pietricica și cheia de metal; b) bățul de lemn va pluti (la fel ca conul de brad și dopul de plută)."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 16,
+      "arie": "stiinte",
+      "competente": [
+        "3.2"
+      ],
+      "lectii": [
+        "4-stiinte-protejarea-mediului"
+      ],
+      "tip": "alegere",
+      "cerinta": "La sfârșitul excursiei, copiii strâng sticlele de plastic goale. Unde este bine să le pună?",
+      "variante": [
+        "în containerul pentru hârtie și carton",
+        "în containerul pentru sticlă",
+        "în containerul pentru plastic și metal",
+        "pe marginea potecii, ca să le ia altcineva"
+      ],
+      "corect": 2,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „în containerul pentru plastic și metal”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    }
+  ]
+}

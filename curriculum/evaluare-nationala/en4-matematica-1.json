@@ -1,0 +1,530 @@
+{
+  "id": "en4-matematica-1",
+  "clasa": 4,
+  "proba": "matematica",
+  "nr": 1,
+  "titlu": "Târgul de toamnă al școlii",
+  "durata": 60,
+  "itemi": [
+    {
+      "nr": 1,
+      "arie": "numere",
+      "competente": [
+        "2.1"
+      ],
+      "lectii": [
+        "4-matematica-numere-0-1000000"
+      ],
+      "tip": "alegere",
+      "cerinta": "Care este numărul „trei sute patru mii cincizeci” scris cu cifre?",
+      "variante": [
+        "340.050",
+        "304.500",
+        "304.050",
+        "30.450"
+      ],
+      "corect": 2,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „304.050”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 2,
+      "arie": "numere",
+      "competente": [
+        "2.3"
+      ],
+      "lectii": [
+        "4-matematica-rotunjire-1000000"
+      ],
+      "tip": "completare",
+      "cerinta": "Orașul în care se află școala are 186.547 de locuitori. Rotunjește acest număr:\na) la mii: ____________\nb) la zeci de mii: ____________",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "a) 187.000; b) 190.000."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 3,
+      "arie": "calcul",
+      "competente": [
+        "2.4",
+        "2.5"
+      ],
+      "lectii": [
+        "4-matematica-adunare-scadere-cu-trecere",
+        "4-matematica-inmultire-doua-cifre"
+      ],
+      "tip": "completare",
+      "cerinta": "Calculează:\na) 47.896 + 35.268 = ____________\nb) 90.000 − 23.467 = ____________\nc) 254 × 36 = ____________",
+      "spatiu": 5,
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "Toate trei corecte: a) 83.164; b) 66.533; c) 9.144."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două rezultate corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un rezultat corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun rezultat corect."
+        }
+      ]
+    },
+    {
+      "nr": 4,
+      "arie": "calcul",
+      "competente": [
+        "2.5"
+      ],
+      "lectii": [
+        "4-matematica-ordinea-operatiilor-paranteze"
+      ],
+      "tip": "alegere",
+      "cerinta": "Care este rezultatul exercițiului 120 − [(45 + 27) : 8 × 6]?",
+      "variante": [
+        "54",
+        "66",
+        "96",
+        "174"
+      ],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „66”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 5,
+      "arie": "fractii",
+      "competente": [
+        "5.1"
+      ],
+      "lectii": [
+        "4-matematica-fractie-din-numar"
+      ],
+      "tip": "raspuns-scurt",
+      "cerinta": "Clasa a IV-a a adus la târg 48 de borcane cu dulceață. În prima oră a vândut trei pătrimi (3/4) din ele.\na) Câte borcane a vândut în prima oră?\nb) Câte borcane au mai rămas?",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "a) 36 de borcane (48 : 4 = 12, 12 × 3 = 36); b) 12 borcane (48 − 36 = 12)."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 6,
+      "arie": "geometrie",
+      "competente": [
+        "1.2",
+        "3.2"
+      ],
+      "lectii": [
+        "4-matematica-perimetrul"
+      ],
+      "tip": "raspuns-scurt",
+      "cerinta": "Grădina școlii are forma unui dreptunghi cu lungimea de 26 m și lățimea de 14 m. Câți metri de gard sunt necesari pentru a împrejmui toată grădina?",
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "Calculează perimetrul: 2 × (26 m + 14 m) = 80 m sau 26 m + 14 m + 26 m + 14 m = 80 m. Răspuns: 80 m de gard."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Adună corect toate cele patru laturi sau scrie formula perimetrului, dar greșește calculul."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă (de exemplu, adună doar două laturi)."
+        }
+      ]
+    },
+    {
+      "nr": 7,
+      "arie": "masurari",
+      "competente": [
+        "4.2"
+      ],
+      "lectii": [
+        "4-matematica-lungime-transformari",
+        "4-matematica-timp-transformari"
+      ],
+      "tip": "completare",
+      "cerinta": "Completează:\na) 3 km și 250 m = ____________ m\nb) 2 ore și 15 minute = ____________ minute",
+      "spatiu": 2,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "a) 3.250 m; b) 135 de minute."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 8,
+      "arie": "date",
+      "competente": [
+        "5.2"
+      ],
+      "lectii": [
+        "4-matematica-date-tabele"
+      ],
+      "tip": "raspuns-scurt",
+      "cerinta": "Tabelul arată câte prăjituri s-au vândut la târg în fiecare zi.\na) În ce zi s-au vândut cele mai multe plăcinte?\nb) Câte cornulețe s-au vândut în total, în cele trei zile?",
+      "tabel": {
+        "cap": [
+          "Ziua",
+          "Brioșe",
+          "Plăcinte",
+          "Cornulețe"
+        ],
+        "randuri": [
+          [
+            "vineri",
+            "36",
+            "24",
+            "40"
+          ],
+          [
+            "sâmbătă",
+            "58",
+            "47",
+            "62"
+          ],
+          [
+            "duminică",
+            "45",
+            "39",
+            "51"
+          ]
+        ]
+      },
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "a) sâmbătă (47 de plăcinte); b) 40 + 62 + 51 = 153 de cornulețe."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 9,
+      "arie": "probleme",
+      "competente": [
+        "2.5",
+        "4.2"
+      ],
+      "lectii": [
+        "4-matematica-inmultire-cu-o-cifra",
+        "4-matematica-banii"
+      ],
+      "tip": "raspuns-deschis",
+      "cerinta": "Ilinca cumpără de la târg 3 borcane cu miere, a câte 24 de lei borcanul, și o lumânare de ceară de 15 lei. Plătește cu o bancnotă de 100 de lei. Câți lei primește rest?",
+      "spatiu": 7,
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "Rezolvare completă: 3 × 24 = 72 (lei costă mierea); 72 + 15 = 87 (lei costă tot); 100 − 87 = 13 (lei). Răspuns: 13 lei rest."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Află corect costul total (87 de lei), dar greșește sau nu face scăderea; ori alege toate operațiile potrivite, cu o singură greșeală de calcul."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Află corect doar cât costă mierea (72 de lei) sau scrie operațiile potrivite, fără calcule corecte."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Rezolvare greșită sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 10,
+      "arie": "probleme",
+      "competente": [
+        "2.5",
+        "5.3"
+      ],
+      "lectii": [
+        "4-matematica-metoda-figurativa"
+      ],
+      "tip": "raspuns-deschis",
+      "cerinta": "La târg s-au strâns 1.250 de lei din vânzarea de prăjituri și de felicitări. Din prăjituri s-au strâns cu 350 de lei mai mult decât din felicitări. Câți lei s-au strâns din felicitări și câți din prăjituri?",
+      "spatiu": 8,
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "Rezolvare completă (poate folosi un desen cu segmente): 1.250 − 350 = 900 (lei, de două ori suma din felicitări); 900 : 2 = 450 (lei din felicitări); 450 + 350 = 800 (lei din prăjituri). Răspuns: 450 de lei din felicitări și 800 de lei din prăjituri."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Află corect suma din felicitări (450 de lei), dar greșește sau nu află suma din prăjituri."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Face corect doar prima operație (1.250 − 350 = 900) sau reprezintă corect datele printr-un desen cu segmente."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Rezolvare greșită sau lipsă."
+        }
+      ]
+    },
+    {
+      "nr": 11,
+      "arie": "stiinte",
+      "competente": [
+        "1.1"
+      ],
+      "lectii": [
+        "4-stiinte-ciclul-viata-plante"
+      ],
+      "tip": "alegere",
+      "cerinta": "Care este ordinea corectă a etapelor din ciclul de viață al unei plante?",
+      "variante": [
+        "plantulă, sămânță, încolțire, plantă adultă",
+        "sămânță, încolțire, plantulă, plantă adultă (cu flori și fructe)",
+        "plantă adultă, încolțire, plantulă, sămânță",
+        "încolțire, sămânță, plantă adultă, plantulă"
+      ],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „sămânță, încolțire, plantulă, plantă adultă (cu flori și fructe)”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 12,
+      "arie": "stiinte",
+      "competente": [
+        "1.1"
+      ],
+      "lectii": [
+        "4-stiinte-soarele-zi-noapte"
+      ],
+      "tip": "adevarat-fals",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        {
+          "text": "Pământul face o rotație completă în jurul axei sale în aproximativ 24 de ore.",
+          "corect": true
+        },
+        {
+          "text": "Pământul face un ocol complet în jurul Soarelui în aproximativ o lună.",
+          "corect": false
+        },
+        {
+          "text": "Când într-o parte a Pământului este zi, în partea opusă este noapte.",
+          "corect": true
+        }
+      ],
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "A, F, A: toate trei corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două răspunsuri corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect."
+        }
+      ]
+    },
+    {
+      "nr": 13,
+      "arie": "stiinte",
+      "competente": [
+        "1.1"
+      ],
+      "lectii": [
+        "4-stiinte-adaptari-rau-mare-desert"
+      ],
+      "tip": "alegere",
+      "cerinta": "Ce o ajută pe cămilă să trăiască în deșert, unde hrana și apa se găsesc greu?",
+      "variante": [
+        "blana albă și deasă",
+        "cocoașa, în care păstrează grăsime ca rezervă de hrană",
+        "membranele dintre degete",
+        "branhiile"
+      ],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „cocoașa, în care păstrează grăsime ca rezervă de hrană”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 14,
+      "arie": "stiinte",
+      "competente": [
+        "1.2"
+      ],
+      "lectii": [
+        "4-stiinte-transferul-caldurii"
+      ],
+      "tip": "alegere",
+      "cerinta": "La standul cu supă caldă de la târg, bucătarul vrea o lingură al cărei mâner să nu se încălzească repede. Din ce material este bine să fie lingura?",
+      "variante": [
+        "fier",
+        "lemn",
+        "aluminiu",
+        "cupru"
+      ],
+      "corect": 1,
+      "max": 1,
+      "barem": [
+        {
+          "puncte": 1,
+          "descriere": "Încercuiește varianta „lemn”."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Altă variantă, mai multe variante sau niciuna."
+        }
+      ]
+    },
+    {
+      "nr": 15,
+      "arie": "stiinte",
+      "competente": [
+        "1.1",
+        "2.5"
+      ],
+      "lectii": [
+        "4-stiinte-dizolvarea",
+        "4-stiinte-investigatie-plan-propriu"
+      ],
+      "tip": "raspuns-scurt",
+      "cerinta": "Elevii au pus câte o linguriță de zahăr în trei pahare cu aceeași cantitate de apă, dar cu temperaturi diferite. Nu au amestecat. Cu un cronometru, au măsurat în cât timp s-a dizolvat tot zahărul. Rezultatele sunt în tabel.\na) În ce pahar s-a dizolvat zahărul cel mai repede?\nb) Scrie concluzia investigației: cum influențează temperatura apei dizolvarea zahărului?",
+      "tabel": {
+        "cap": [
+          "Paharul",
+          "Apa din pahar",
+          "Timpul de dizolvare"
+        ],
+        "randuri": [
+          [
+            "1",
+            "rece",
+            "12 minute"
+          ],
+          [
+            "2",
+            "la temperatura camerei",
+            "7 minute"
+          ],
+          [
+            "3",
+            "caldă",
+            "3 minute"
+          ]
+        ]
+      },
+      "spatiu": 3,
+      "max": 2,
+      "barem": [
+        {
+          "puncte": 2,
+          "descriere": "a) în paharul 3 (cu apă caldă); b) o concluzie de felul: cu cât apa este mai caldă, cu atât zahărul se dizolvă mai repede."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Răspuns greșit sau lipsă."
+        }
+      ]
+    }
+  ]
+}
