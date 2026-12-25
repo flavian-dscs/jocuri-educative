@@ -207,7 +207,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
-### v131 (încă nepublicată)
+### v131 (publicată pe 25 decembrie 2026)
 - **🇷🇴🌍 Povești adevărate** (Flavian, 24.12: „povești din întâmplări reale… despre daci, despre romani… geografie, munți,
   câmpii, agricultură, pădurile, fauna, plantele României… câte 10 pe materie”; 25.12: „cronologic toată istoria noastră”,
   plus cultură generală despre lume — războaiele mondiale, imperii, colonii, America —, religii și Biblia, explicații de
