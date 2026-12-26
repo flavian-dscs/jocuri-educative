@@ -249,6 +249,17 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     trimite titlurile lecțiilor în răspuns (`titluri`); pe internet lent, ~12 s → 2,3 s. În aplicația școlii, profesorii,
     directorii și echipa de proiect primesc catalogul în fundal, imediat după intrare, când browserul e liber, așa că
     raportul, fișa elevului, întrebările și ședința nu-l mai așteaptă (contabilitatea și secretariatul nu-l descarcă).
+  - Portalul școlii la prima intrare (cerut de Flavian: cel mult 3 s; măsurat pe internet lent, 1,6 Mbps / 150 ms, cu procesorul
+    de 4 ori mai lent, cu compresia brotli ca pe live): pagina „Clasele mele” apare în **2,2 s** (înainte 3,4 s), meniul și
+    scheletul paginii la 1,5 s, rotița la 0,8 s. Ce s-a schimbat: portalul platformei (doar administratorii), pagina clasei,
+    a elevului, întrebările, raportul și albumul se încarcă la cerere (`laCerere` în `app.js`), nu la pornire: 20 de module în
+    loc de 43 (76 KB comprimat în loc de 179 KB). Tabelul jurnalului de activitate e în `views/jurnal-tabel.js` (îl folosesc
+    școala și platforma). Contul (`/api/auth/me`) se cere direct din `index.html`, în paralel cu codul aplicației (`api.js`
+    folosește răspunsul o singură dată). Catalogul lecțiilor se aduce în fundal abia după ce prima pagină s-a încărcat de
+    tot (+2,5 s) și deloc pe internet foarte lent sau cu „economisire de date” (vine atunci doar când e deschisă o pagină care
+    îl cere). Sigla din meniu are locul rezervat (nu mai sare când sosește imaginea); siglele ascunse nu se mai descarcă.
+    Măsurătoarea veche (12,3 s) număra până la liniștea completă a rețelei, inclusiv descărcările din fundal (catalogul,
+    animația lui Kooli) și fără compresie: acum 10,6 s pe aceeași măsurătoare, dar pagina e gata de folosit de la 2,2 s.
   - Baza de date (măsurat pe o copie cu 51 de școli, 12.578 de elevi și 2,2 milioane de răspunsuri): 13 indexuri noi în
     `server/db.js` (meniul fiecărei pagini 8 → 0,08 ms; mascota la sfârșitul jocului 459 → 0,01 ms; raportul săptămânal
     pentru părinți 447 s → 7 s; ștergerea unui copil 354 → 15 ms), `journal_size_limit`, `temp_store = MEMORY`, 32 MB cache;

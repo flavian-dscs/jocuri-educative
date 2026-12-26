@@ -2,7 +2,7 @@
 import { api } from '../api.js';
 import { h, card, tile, table, pageHead, modal, fmtDate, fmtNum, timeAgo, fmtDateTime, link, ROLE_LABEL } from '../ui.js';
 import { barChart } from '../charts.js';
-import { activityTable } from './platform.js';
+import { activityTable } from './jurnal-tabel.js';
 
 /** 0 → „—”, 40 s → „sub 1 min”, 4500 s → „1 h 15 min”. */
 export function durata(sec) {

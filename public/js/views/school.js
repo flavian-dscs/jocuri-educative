@@ -24,7 +24,7 @@ import {
 } from '../ui.js';
 import { barChart } from '../charts.js';
 import { avatar } from '../avatar.js';
-import { activityTable } from './platform.js';
+import { activityTable } from './jurnal-tabel.js';
 import { cardLicentaScoala } from './licente.js';
 
 export const GRADES = [

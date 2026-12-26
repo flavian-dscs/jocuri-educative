@@ -13,8 +13,11 @@ async function request(method, url, body) {
     opts.body = JSON.stringify(body);
   }
   let res;
+  // prima cerere a contului a pornit deja din index.html: o folosim o singură dată
+  const dinainte = method === 'GET' && url === '/auth/me' ? window.__contulMeu : null;
+  if (dinainte) window.__contulMeu = null;
   try {
-    res = await fetch('/api' + url, opts);
+    res = (dinainte && (await dinainte)) || (await fetch('/api' + url, opts));
   } catch {
     throw new ApiError(0, 'Nu mă pot conecta la server. Verifică internetul.');
   }

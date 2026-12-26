@@ -19,6 +19,7 @@ export const NOUTATI = [
   {
     versiune: 134,
     puncte: [
+      '⚡ **Portalul școlii pornește mai repede**: la prima intrare se încarcă doar ce trebuie pentru prima pagină, restul vine când îl deschideți. Pe un internet lent, pagina „Clasele mele” apare acum în aproximativ 2 secunde (înainte, aproape 3,5), iar până atunci vedeți meniul și un schelet al paginii.',
       '📝 **Raportul zilei pentru părinți** (în meniul **Clasa mea**, la „Rapoarte și părinți”): la finalul zilei, pentru fiecare elev, bifați starea zilei, masa (tot, o parte, deloc) și comportamentul. Ce a lucrat azi vine din aplicație. **✨ Scrie propunerea** completează „Ce a mers bine”, „Unde mai are nevoie de sprijin” și „Ce puteți face acasă”, iar **✨ Dezvoltă** duce o idee până la capăt; textul propus îl verificați înainte de trimitere. Raportul pleacă doar când apăsați **📤 Trimite familiei** sau **📤 Trimite tuturor**, împreună cu anunțul pentru mâine; vedeți cine l-a citit.',
       '👪 **Pentru familii**: raportul zilei apare pe pagina părinților, la partea **Școala** (și din aplicația pentru familii, butonul **🏫 Școala**), cu notificare. Apăsați **✓ Am citit** după ce îl citiți.',
       '🇷🇴 **Poveștile adevărate și la școală**: în „📚 Cărți de citit” din pagina clasei, fila nouă „🇷🇴 Povești adevărate”, cu aceleași povești ca acasă (istoria românilor și a lumii, natura României, credințele oamenilor, cum funcționează lucrurile), scenele animate, întrebările de la final și „💡 Știați că?”. Răspunsurile corecte hrănesc mascota clasei.',

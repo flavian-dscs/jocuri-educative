@@ -2,12 +2,7 @@
 import { api, stergeMemoria } from './api.js';
 import { semnConexiune, pregatesteAutomat, cardFaraInternet } from './offline.js';
 import { h, toast, ROLE_LABEL, ROLURI_PERSONAL, pageHead, card, fieldEl, formValues } from './ui.js';
-import * as platform from './views/platform.js';
 import * as school from './views/school.js';
-import * as classroom from './views/classroom.js';
-import * as album from './views/album.js';
-import * as questions from './views/questions.js';
-import * as raport from './views/raport.js';
 import { bandaExemplu } from './date-exemplu.js';
 import { leagaDescarcarile } from './descarca.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
@@ -18,6 +13,15 @@ import { versiune, textVersiune } from './versiune.js';
 // paginile se încarcă abia când sunt deschise (prima intrare nu mai descarcă tot codul aplicației, ~1,5 MB):
 // fiecare nume de mai jos e o funcție care aduce modulul la prima folosire și apoi îl ține minte
 const laCerere = (cale, ...nume) => Object.fromEntries(nume.map((n) => [n, (...a) => import(cale).then((m) => m[n](...a))]));
+// portalul platformei (doar administratorii), clasa, întrebările, raportul și albumul: tot la cerere
+const platform = laCerere('./views/platform.js', 'users', 'orgs', 'orgDetail', 'lansare', 'intrebariRaportate', 'dashboard', 'comunitateAdmin');
+const classroom = {
+  ...laCerere('./views/classroom.js', 'studentPage', 'playPage', 'classPage'),
+  sectiuneClasa: (k) => (...a) => import('./views/classroom.js').then((m) => m.sectiuneClasa(k)(...a)),
+};
+const album = laCerere('./views/album.js', 'albumPage');
+const questions = laCerere('./views/questions.js', 'questionsPage');
+const raport = laCerere('./views/raport.js', 'raportPage');
 const { unelte } = laCerere('./views/unelte.js', 'unelte');
 const { mascotaPagina } = laCerere('./views/mascota.js', 'mascotaPagina');
 const { povestiPagina } = laCerere('./views/povesti.js', 'povestiPagina');
@@ -64,8 +68,8 @@ versiune();
 
 // Sigla sKOOLplay (Kooli pe butonul de „play”), cu „by sKOOLvers” dedesubt.
 const sigla = (cls = '') => h('span', { class: `sigla ${cls}`.trim() },
-  h('img', { class: 'sigla-tot', src: '/img/logo/skoolplay.webp', alt: 'sKOOLplay', draggable: 'false' }),
-  h('img', { class: 'sigla-semn', src: '/img/logo/skoolplay-semn-192.webp', alt: '', 'aria-hidden': 'true', draggable: 'false' }),
+  h('img', { class: 'sigla-tot', src: '/img/logo/skoolplay.webp', alt: 'sKOOLplay', draggable: 'false', width: '480', height: '497' }),
+  h('img', { class: 'sigla-semn', src: '/img/logo/skoolplay-semn-192.webp', alt: '', 'aria-hidden': 'true', draggable: 'false', width: '192', height: '192', loading: 'lazy' }),
   h('small', { class: 'sigla-by' }, 'by sKOOLvers'));
 
 const state = { user: null, orgs: [], orgId: null };
@@ -205,14 +209,21 @@ async function loadMe() {
   preincarcaCatalog();
 }
 // Catalogul lecțiilor (~250 KB comprimat) îl cer raportul, fișa elevului, întrebările, ședința, temele: îl aducem în fundal,
-// când browserul e liber, ca prima dintre aceste pagini să nu-l mai aștepte (pe internet lent: câteva secunde câștigate).
+// după prima pagină, când browserul e liber, ca prima dintre aceste pagini să nu-l mai aștepte (pe internet lent: câteva secunde câștigate).
 let catalogCerut = false;
 function preincarcaCatalog() {
   if (catalogCerut || !state.user || !state.orgs?.some((o) => ['profesor', 'director', 'proiect'].includes(o.role))) return;
   catalogCerut = true;
+  // pe internet lent sau cu „economisire date” nu-l aducem dinainte: vine abia când e deschisă o pagină care îl cere
+  try {
+    const c = navigator.connection;
+    if (c && (c.saveData || /(^|-)[23]g$/.test(c.effectiveType || ''))) return;
+  } catch {}
   const porneste = () => import('./lectii.js').then((m) => m.catalogLectii()).catch(() => {});
-  if ('requestIdleCallback' in window) requestIdleCallback(porneste, { timeout: 8000 });
-  else setTimeout(porneste, 3000);
+  // abia după ce prima pagină s-a încărcat de tot și browserul e liber: nu ia din viteza primei afișări
+  const dupa = () => setTimeout(() => ('requestIdleCallback' in window ? requestIdleCallback(porneste, { timeout: 8000 }) : porneste()), 2500);
+  if (document.readyState === 'complete') dupa();
+  else window.addEventListener('load', dupa, { once: true });
 }
 
 export function setOrg(orgId) {
@@ -587,7 +598,7 @@ function layout(main, path, routeOrgId) {
   );
   sidebar.addEventListener('click', (e) => e.target.closest('a') && sidebar.classList.remove('open'));
   const toggle = h('button', { class: 'btn menu-toggle', onclick: () => sidebar.classList.toggle('open') }, '☰ Meniu');
-  return h('div', { class: `layout ${meniuMic() ? 'meniu-mic' : ''}` }, sidebar, h('div', { class: 'coloana-main' }, h('div', { class: 'topbar-mobile' }, toggle, h('a', { href: '/', 'data-link': '', class: 'logo-mobil' }, h('img', { src: '/img/logo/skoolplay-text.webp', alt: 'sKOOLplay' }))), baraSus(path), fileGrup(grupuri.find((g) => g.aici)), bandaExemplu(path), main));
+  return h('div', { class: `layout ${meniuMic() ? 'meniu-mic' : ''}` }, sidebar, h('div', { class: 'coloana-main' }, h('div', { class: 'topbar-mobile' }, toggle, h('a', { href: '/', 'data-link': '', class: 'logo-mobil' }, h('img', { src: '/img/logo/skoolplay-text.webp', alt: 'sKOOLplay', width: '600', height: '122', loading: 'lazy' }))), baraSus(path), fileGrup(grupuri.find((g) => g.aici)), bandaExemplu(path), main));
 }
 
 // ---------- Grupurile din meniu: 🗂️ Biroul școlii și 💼 Contabilitate ----------
