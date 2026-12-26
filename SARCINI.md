@@ -129,6 +129,18 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
      - [ ] De întrebat o învățătoare: dacă vrea și proiectarea pe unități de învățare (activitățile, resursele, evaluarea).
   3. [ ] Pentru director: calendarul directorului, procesele-verbale CA/CP, dosarul pentru evaluare și RAEI, inventarul anual.
   4. [ ] Apoi: „Povești adevărate” și la școală; apoi încercarea cu desene animate pentru povești.
+  5. [ ] **Raportul zilnic pentru părinți** (Flavian, 26.12.2026), după partea din modulul 3 care nu așteaptă modele:
+     la finalul zilei, învățătorul trimite fiecărei familii un raport construit cu AI din activitățile elevului din ziua
+     respectivă, pe care îl dezvoltă tot cu AI până la capăt. Decizii (26.12.2026, prin întrebări):
+     - **AI vizibil** la învățător, doar aici: butonul „✨ Scrie propunerea” și nota „text propus automat; îl verificați
+       înainte de trimitere”. Regula „școlile nu văd AI” rămâne pentru restul aplicației;
+     - secțiuni: ce a lucrat azi (din aplicație), ce a mers bine, unde mai are nevoie de sprijin, ce puteți face acasă,
+       **comportament** (bife + notă scurtă), **masa** (tot / o parte / deloc, doar bife), **starea zilei** (emoticon),
+       **anunț pentru mâine** (același pentru toată clasa);
+     - pleacă **doar când învățătorul apasă Trimite** (pe rând sau „Trimite tuturor”); familia îl vede în „Școala” de pe
+       pagina părinților și în aplicația de acasă, cu notificare;
+     - de făcut odată cu el: numele copilului nu pleacă la furnizorul de AI (se pune după), furnizorul (Anthropic) trecut
+       în politica de confidențialitate pentru acest scop, informarea părinților înainte de folosire (vezi DPIA).
 - [ ] Mai târziu: calendarul directorului, dosarul pentru evaluare și RAEI,
   procese-verbale CA/CP, achiziții directe, inventarul anual, curs de formare acreditat (cererile online și mesajele către părinți: gata în v134).
 - Reguli: importul în SIIIR doar după documentația oficială; ciornele pe structura încărcată de școală, nu formulare ghicite;
