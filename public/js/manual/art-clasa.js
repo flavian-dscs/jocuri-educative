@@ -466,6 +466,7 @@ export default [
     ],
     note: [
       '**„+1 minut”** adaugă un minut, iar **„⏹ De la capăt”** pornește din nou durata aleasă.',
+      'Cronometrul merge mai departe și dacă treceți la Roată sau la Grupe; sună la final.',
       'Cercul se colorează din verde în galben și roșu, iar la final se aude un semnal.',
       'Durata aleasă se ține minte.',
     ],
@@ -718,7 +719,7 @@ export default [
       'Pentru o expoziție pe tablă, apăsați **„🖼️ Expoziție pe tablă”**.',
     ],
     note: [
-      'Butonul de trimitere e inactiv dacă părinții nu au încă aplicația familiei.',
+      'Butonul de trimitere e inactiv dacă părinții nu au încă aplicația familiei; sub pictură scrie atunci „Părinții nu au încă aplicația familiei.”',
       'O pictură deja trimisă are scris „trimisă părinților ✓” și butonul **„📨 Retrimite”**.',
       'Cu ⬇️ descărcați pictura, iar cu 🗑️ o ștergeți din galerie.',
       'În expoziție, picturile se schimbă singure la câteva secunde; ⏸ le oprește, ⏮ și ⏭ le schimbă, ✖ închide expoziția.',

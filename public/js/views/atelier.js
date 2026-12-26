@@ -359,14 +359,21 @@ export async function galeriePagina({ params }) {
             } }, x.trimis ? '📨 Retrimite' : '📨 Trimite părinților');
             return h('figure', { class: 'at-tablou-card' },
               h('img', { src, alt: `${x.titlu} – ${x.nume}`, loading: 'lazy', onclick: () => modal({ title: `${x.titlu} · ${x.nume}`, wide: true, body: h('img', { src, class: 'at-tablou-mare', alt: x.titlu }), actions: [h('a', { class: 'btn', href: src, download: `${x.nume}-${x.desen}.jpg` }, '⬇️ Descarcă')] }) }),
-              h('figcaption', {}, h('b', {}, x.nume), h('small', {}, `${x.titlu} · ${cand(x.created_at)}${x.trimis ? ' · trimisă părinților ✓' : ''}`)),
+              h('figcaption', {}, h('b', {}, x.nume), h('small', {}, `${x.titlu} · ${cand(x.created_at)}${x.trimis ? ' · trimisă părinților ✓' : ''}`),
+                // motivul se vede și pe tablă sau pe telefon, unde nu apare textul la trecerea mouse-ului
+                x.parinti ? null : h('small', { class: 'muted' }, 'Părinții nu au încă aplicația familiei.')),
               h('div', { class: 'at-tablou-btn' },
                 trimite,
                 h('a', { class: 'btn btn-sm', href: src, download: `${x.nume}-${x.desen}.jpg`, title: 'Descarcă' }, '⬇️'),
                 h('button', { class: 'btn btn-sm', title: 'Șterge', onclick: async () => {
                   if (!(await confirmModal({ title: 'Ștergeți pictura?', message: `Pictura „${x.titlu}” a ${x.nume} dispare din galerie.`, confirmLabel: 'Șterge', danger: true }))) return;
-                  await api.del(`/desene/${x.id}`);
+                  try {
+                    await api.del(`/desene/${x.id}`);
+                  } catch (e) {
+                    return toast(e.message, 'error');
+                  }
                   g.desene = g.desene.filter((y) => y.id !== x.id);
+                  toast('Am șters pictura.');
                   deseneaza();
                 } }, '🗑️')));
           })

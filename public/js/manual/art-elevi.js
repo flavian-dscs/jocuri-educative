@@ -297,8 +297,8 @@ export default [
     cuvinte: 'harta clasei drumul lectiilor aventura unde a ajuns fiecare copil',
     pasi: [
       'În meniul **Clasa mea**, apăsați **🗺️ Harta clasei**.',
-      'Apăsați **🗺️ Deschide harta clasei**.',
-      'Pe drumul lecțiilor din programă vedeți pe ce lecție lucrează fiecare copil și câți copii știu fiecare lecție.',
+      'Harta apare direct pe pagină: pe drumul lecțiilor din programă vedeți pe ce lecție lucrează fiecare copil și câți copii știu fiecare lecție.',
+      'Pentru tablă, apăsați **⛶ Harta mare, pe tablă**: harta se deschide mare, peste pagină.',
     ],
     note: [
       'Copiii își văd harta lor din Provocarea zilei, cu butonul „Harta mea”, iar părinții o văd pe pagina lor.',

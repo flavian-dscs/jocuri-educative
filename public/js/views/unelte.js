@@ -200,72 +200,72 @@ export async function unelte({ params }) {
   }
 
   // ================= cronometru =================
+  // starea cronometrului trăiește cât pagina: schimbarea uneltei (Roata, Grupe…) nu-l oprește și nu-l resetează
+  const C = { ales: Number(localStorage.getItem('unelte:ceas') || 300), ramas: 0, total: 0, porneste: null, timer: null, arata: () => {} };
+  C.total = C.ramas = C.ales;
+  function opresteCeas() {
+    clearInterval(C.timer);
+    C.timer = null;
+    C.porneste = null;
+  }
+  function ticCeas() {
+    const acum = performance.now();
+    C.ramas -= (acum - C.porneste) / 1000;
+    C.porneste = acum;
+    const sec = Math.ceil(C.ramas);
+    if (sec <= 3 && sec > 0 && sec !== ticCeas.ultim) ton(660, 0.12);
+    ticCeas.ultim = sec;
+    if (C.ramas <= 0) {
+      C.ramas = 0;
+      opresteCeas();
+      [0, 0.35, 0.7].forEach((t) => ton(880, 0.3, t, 0.3, 'triangle'));
+    }
+    C.arata();
+  }
   function ceas(el) {
-    let total = Number(localStorage.getItem('unelte:ceas') || 300);
-    let ramas = total;
-    let porneste = null; // momentul pornirii (ms), null = oprit
-    let timer = null;
     const cifre = h('div', { class: 'ceas-cifre' });
     const inel = h('div', { class: 'ceas-inel' }, cifre);
     const btnStart = h('button', { class: 'btn btn-accent btn-lg unelte-mare' });
     const fmt = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
     function arataTimp() {
-      const sec = Math.max(0, Math.ceil(ramas));
+      const sec = Math.max(0, Math.ceil(C.ramas));
       cifre.textContent = fmt(sec);
-      const p = total ? ramas / total : 0;
+      const p = C.total ? C.ramas / C.total : 0;
       const culoare = p > 0.5 ? '#1fa463' : p > 0.2 ? '#f59e0b' : '#e5484d';
       inel.style.background = `conic-gradient(${culoare} ${p * 360}deg, #e8eaef 0)`;
       inel.classList.toggle('gata', sec === 0);
-      btnStart.textContent = porneste ? '⏸ Pauză' : ramas <= 0 ? '🔄 Din nou' : ramas < total ? '▶ Continuă' : '▶ Pornește';
+      btnStart.textContent = C.porneste ? '⏸ Pauză' : C.ramas <= 0 ? '🔄 Din nou' : C.ramas < C.total ? '▶ Continuă' : '▶ Pornește';
     }
-    function tic() {
-      const acum = performance.now();
-      ramas -= (acum - porneste) / 1000;
-      porneste = acum;
-      const sec = Math.ceil(ramas);
-      if (sec <= 3 && sec > 0 && sec !== tic.ultim) ton(660, 0.12);
-      tic.ultim = sec;
-      if (ramas <= 0) {
-        ramas = 0;
-        opreste();
-        [0, 0.35, 0.7].forEach((t) => ton(880, 0.3, t, 0.3, 'triangle'));
-      }
-      arataTimp();
-    }
-    function opreste() {
-      clearInterval(timer);
-      timer = null;
-      porneste = null;
-    }
+    C.arata = arataTimp;
     btnStart.onclick = () => {
-      if (porneste) return opreste(), arataTimp();
-      if (ramas <= 0) ramas = total;
-      porneste = performance.now();
-      timer = setInterval(tic, 200);
+      if (C.porneste) return opresteCeas(), arataTimp();
+      if (C.ramas <= 0) C.total = C.ramas = C.ales;
+      C.porneste = performance.now();
+      C.timer = setInterval(ticCeas, 200);
       arataTimp();
     };
     const seteaza = (sec) => {
-      opreste();
-      total = ramas = sec;
+      opresteCeas();
+      C.ales = C.total = C.ramas = sec;
       localStorage.setItem('unelte:ceas', String(sec));
       arataTimp();
     };
-    const minute = h('input', { type: 'number', min: 1, max: 90, value: '', placeholder: 'min', class: 'ceas-alt' });
+    const minute = h('input', { type: 'number', min: 0.5, max: 90, step: 0.5, value: '', placeholder: 'min', class: 'ceas-alt' });
     el.replaceChildren(
       h('div', { class: 'ceas' },
         inel,
         h('div', { class: 'ceas-butoane' },
           btnStart,
-          h('button', { class: 'btn btn-lg', onclick: () => seteaza(total) }, '⏹ De la capăt'),
-          h('button', { class: 'btn btn-lg', onclick: () => { ramas += 60; total = Math.max(total, ramas); arataTimp(); } }, '+1 minut'),
+          h('button', { class: 'btn btn-lg', onclick: () => seteaza(C.ales) }, '⏹ De la capăt'),
+          h('button', { class: 'btn btn-lg', onclick: () => { C.ramas += 60; C.total = Math.max(C.total, C.ramas); arataTimp(); } }, '+1 minut'),
         ),
         h('div', { class: 'ceas-presetari' },
-          [[30, '30 sec'], [60, '1 min'], [120, '2 min'], [180, '3 min'], [300, '5 min'], [600, '10 min'], [900, '15 min']].map(([s, t]) => h('button', { class: `btn ${s === total ? 'btn-primary' : ''}`, onclick: (e) => { seteaza(s); e.target.parentNode.querySelectorAll('.btn').forEach((b) => b.classList.remove('btn-primary')); e.target.classList.add('btn-primary'); } }, t)),
+          [[30, '30 sec'], [60, '1 min'], [120, '2 min'], [180, '3 min'], [300, '5 min'], [600, '10 min'], [900, '15 min']].map(([s, t]) => h('button', { class: `btn ${s === C.ales ? 'btn-primary' : ''}`, onclick: (e) => { seteaza(s); e.target.parentNode.querySelectorAll('.btn').forEach((b) => b.classList.remove('btn-primary')); e.target.classList.add('btn-primary'); } }, t)),
           h('form', { class: 'ceas-form', onsubmit: (e) => { e.preventDefault(); const m = Number(minute.value); if (m > 0) seteaza(Math.round(m * 60)); } }, minute, h('button', { class: 'btn', type: 'submit' }, 'Pune'))),
       ),
     );
     arataTimp();
-    return () => opreste();
+    return () => (C.arata = () => {}); // la altă unealtă, cronometrul merge mai departe (sună la final)
   }
 
   // ================= semaforul zgomotului =================
@@ -399,6 +399,7 @@ export async function unelte({ params }) {
   const paraseste = () => {
     if (!document.body.contains(scena)) {
       oprire();
+      opresteCeas();
       window.removeEventListener('popstate', paraseste);
       clearInterval(veghe);
     }

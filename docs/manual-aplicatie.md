@@ -299,6 +299,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     cere fișiere de voce care nu există, iar la o întrebare fără voce înregistrată butonul e estompat și spune de ce.
   - Atelierul de pictură se deschide imediat (desenele apar când se încarcă pensula); la „+ Diplomă”, fără titlu nu se mai
     deschide o filă goală, iar modelul arată numele clasei; sub ultimul buton al paginii e loc, ca bula lui Kooli să nu-l acopere.
+  - Harta clasei se vede direct pe pagină („⛶ Harta mare, pe tablă” o deschide mare); cronometrul de la Unelte merge mai departe
+    când treceți la altă unealtă, iar „⏹ De la capăt” revine la timpul ales (nu și la minutele adăugate); în galerie, motivul
+    pentru care „📨 Trimite părinților” nu merge e scris sub pictură, iar ștergerea confirmă cu un mesaj.
   - Mesajele serverului pentru adulți (erori, invitații, emailuri, AI-ul pentru întrebări) folosesc „dumneavoastră”;
     la finalul unei lecții animate deschise din clasă, „🎮 Jocul la tablă” pornește jocul în clasă (cu elevii și recompensele).
   - Tabla (ORT, zona A): în „Ce facem azi”, „🎬 O lecție animată…” deschide lista imediat (înainte ~6 s), iar „📚 O poveste…”
