@@ -293,6 +293,8 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   - Prima intrare în portal descarcă doar codul paginii deschise: celelalte pagini (și manualul) se aduc când sunt
     deschise. Codul de la pornire a scăzut de la 98 de fișiere (1,58 MB) la 43 (0,57 MB); pe internet lent, pagina
     învățătoarei e gata în 12,3 s în loc de 17,6 s. Verificat: 284 de pagini din meniu, cu 8 conturi, fără nicio eroare.
+  - Textele pentru adulți rămase la „tu” au trecut la „dumneavoastră”: invitația unui coleg (ambele pagini), „Numele
+    dumneavoastră” la contul de familie, mesajul „Trebuie să vă autentificați”; ✖ din temă are nume pentru cititorul de ecran.
   - Lecțiile acasă pornesc mai repede: întrebările se descarcă în fundal după ce apare drumul, „Știai că?” vine doar
     pentru clasa copilului (nu pentru toate cele cinci), iar „Kooli se gândește” ține cel mult cât e nevoie (de la 2,7 s
     la 1,4 s; măsurat: „Direct la exerciții” → lecția în 1,9 s). O lecție se socotește la timpul zilei cel puțin 30 s,

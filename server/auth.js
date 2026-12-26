@@ -85,7 +85,7 @@ function loadUser(req, _res, next) {
 }
 
 function requireUser(req, _res, next) {
-  if (!req.user) throw new HttpError(401, 'Trebuie să te autentifici.');
+  if (!req.user) throw new HttpError(401, 'Trebuie să vă autentificați.');
   if (req.user.must_change_password && !req.allowPasswordChange) {
     throw new HttpError(403, 'Schimbă parola temporară înainte de a continua.');
   }

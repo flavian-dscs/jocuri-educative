@@ -78,7 +78,7 @@ router.get('/me', (req, res) => {
 });
 
 router.post('/password', (req, res) => {
-  if (!req.user) throw new HttpError(401, 'Trebuie să te autentifici.');
+  if (!req.user) throw new HttpError(401, 'Trebuie să vă autentificați.');
   const { current, password } = req.body || {};
   if (!verifyPassword(String(current || ''), req.user.password_hash)) {
     throw new HttpError(400, 'Parola actuală nu este corectă.');
@@ -91,7 +91,7 @@ router.post('/password', (req, res) => {
 });
 
 router.put('/profile', (req, res) => {
-  if (!req.user) throw new HttpError(401, 'Trebuie să te autentifici.');
+  if (!req.user) throw new HttpError(401, 'Trebuie să vă autentificați.');
   const name = str(req.body?.name, 'Nume', { max: 100 });
   const phone = str(req.body?.phone, 'Telefon', { required: false, max: 30 });
   if (phone && !/^[+0-9 ()./-]{6,30}$/.test(phone)) throw new HttpError(400, 'Numărul de telefon poate avea doar cifre, spații și semnele + ( ) . / -.');
@@ -123,7 +123,7 @@ router.post('/resetare', (req, res) => {
 });
 // acordul cu Termenii și Politica de confidențialitate, dat la prima autentificare
 router.post('/acord', (req, res) => {
-  if (!req.user) throw new HttpError(401, 'Trebuie să te autentifici.');
+  if (!req.user) throw new HttpError(401, 'Trebuie să vă autentificați.');
   run("UPDATE users SET acord_la = datetime('now') WHERE id = ? AND acord_la IS NULL", req.user.id);
   res.json({ ok: true });
 });

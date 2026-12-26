@@ -10,7 +10,7 @@ export default [
     cuvinte: 'cont nou inscriere inregistrare familie parinte copil adaug profil acasa aplicatia familiei email parola',
     pasi: [
       'Deschideți aplicația sKOOLplay pentru acasă și rămâneți la **Cont nou**.',
-      'Scrieți **Numele tău**, **Email** și **Parola** (cel puțin 8 caractere).',
+      'Scrieți **Numele dumneavoastră**, **Email** și **Parola** (cel puțin 8 caractere).',
       'Bifați că sunteți de acord cu Termenii și cu Politica de confidențialitate.',
       'Apăsați **Creează contul**.',
       'Alegeți un PIN de 4 cifre pentru zona părintelui (copiii nu-l știu).',
