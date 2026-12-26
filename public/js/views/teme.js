@@ -379,7 +379,7 @@ export async function rezultateTema(id, onChange) {
 
 /** Cardul „Teme pentru acasă” de pe pagina clasei. */
 export function temeCard(c, licenseOk) {
-  const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const body = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const incarca = async () => {
     try {
       const { homework, students, noutati = [] } = await api.get(`/classes/${c.id}/homework`);

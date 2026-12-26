@@ -241,6 +241,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     telefonul din profil e validat; rândurile din tabele se deschid și de la tastatură; pagina părinților fără derulare
     orizontală pe telefon; bara de sus se împachetează sub 440 px; butoanele mici au 40 px pe ecranele cu degetul; butonul
     lui Kooli se ascunde când e deschisă o fereastră; texte trecute la „dumneavoastră”.
+  - Viteza: în locul textului mic „Se încarcă…”, pagina arată un schelet (titlu și carduri) și o rotiță, după 150 ms
+    (clasa `se-incarca`, în toată aplicația, în aplicația pentru familii și pe pagina părinților); `index.html` arată rotița
+    până pornește aplicația (nu o pagină albă). Catalogul lecțiilor (`public/js/lectii.js`, 20 de fișiere) se descarcă în
+    paralel, nu unul după altul: pe internet lent (1,6 Mbps), „Raport pentru părinți” 11,0 s → 2,7 s, „Fișe pentru ședință”
+    11,6 s → 3,6 s, „Teme” 14,1 s → 3,1 s.
 - **🇷🇴 Poveștile adevărate și la școală** (cerut de Flavian pe 26.12: „da, și la școală”). În „📚 Cărți de citit”
   (`/clasa/:id/povesti`), sus: „📚 Cărți cu întrebări” / „🇷🇴 Povești adevărate” (alegerea rămâne pe dispozitiv). Temele ca
   cartonașe, apoi clasa (CP … a IV-a) sau „Toate” („🕰️ Toate, în ordinea timpului” la temele cronologice); cititorul de pe

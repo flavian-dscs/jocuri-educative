@@ -230,7 +230,7 @@ function rezultateFisa(d, dupa) {
 
 /** Cardul „Fișe de lucru” de pe pagina clasei. */
 export function fisaCard(c, licenseOk) {
-  const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const body = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const incarca = async () => {
     try {
       const { fise, elevi } = await api.get(`/classes/${c.id}/fise`);

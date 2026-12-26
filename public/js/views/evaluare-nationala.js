@@ -99,7 +99,7 @@ export async function evaluareNationalaPagina({ params, navigate }) {
   const sid = Number(q.get('s')) || null;
   const tab = sid ? null : TABURI.some(([k]) => k === q.get('t')) ? q.get('t') : 'teste';
   const titlu = h('div', {});
-  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const base = `/clasa/${params.id}/evaluare-nationala`;
   let d;
   try {

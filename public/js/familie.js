@@ -639,7 +639,7 @@ async function zonaParinte(mesajSus) {
       leaga);
   });
   const adaugaScoala = h('div', {});
-  const cardNotif = card(h('h2', {}, '🔔 Mesaje'), h('p', { class: 'f-mic' }, 'Se încarcă…'));
+  const cardNotif = card(h('h2', {}, '🔔 Mesaje'), h('p', { class: 'f-mic se-incarca' }, 'Se încarcă…'));
   incarcaMesaje(cardNotif);
   const pref = p.email_pref || 'seara';
   const optiune = (v, titlu, desc) => h('label', {}, h('input', { type: 'radio', name: 'email_pref', value: v, checked: pref === v, onchange: async () => {
@@ -656,13 +656,13 @@ async function zonaParinte(mesajSus) {
       optiune('seara', 'Un singur email seara (recomandat)', 'la ora 19, cu tot ce a făcut copilul în ziua aceea'),
       optiune('niciodata', 'Fără emailuri', 'doar în aplicație')));
 
-  const cardPrieteni = card(h('h2', {}, '👫 Prietenii copiilor'), h('p', { class: 'f-mic' }, 'Se încarcă…'));
-  const cardChat = card(h('h2', {}, '💬 Chatul copiilor'), h('p', { class: 'f-mic' }, 'Se încarcă…'));
+  const cardPrieteni = card(h('h2', {}, '👫 Prietenii copiilor'), h('p', { class: 'f-mic se-incarca' }, 'Se încarcă…'));
+  const cardChat = card(h('h2', {}, '💬 Chatul copiilor'), h('p', { class: 'f-mic se-incarca' }, 'Se încarcă…'));
   if (EU.copii.length) chatParinte(cardChat);
   if (EU.copii.length) prieteniParinte(cardPrieteni);
   const cardConcurs = h('div', {});
   if (EU.copii.length) concursParinte(cardConcurs);
-  const cardTelefon = card(h('h2', {}, '📲 Notificări pe telefon'), h('p', { class: 'f-mic' }, 'Se încarcă…'));
+  const cardTelefon = card(h('h2', {}, '📲 Notificări pe telefon'), h('p', { class: 'f-mic se-incarca' }, 'Se încarcă…'));
   telefon(cardTelefon);
 
   const cardCopii = card(h('h2', {}, `👧👦 Copiii (${EU.copii.length})`), EU.copii.length ? listaCopii : h('p', { class: 'f-sub' }, 'Primul pas: adaugă copilul care învață. 👇'), h('h2', { style: { marginTop: '16px' } }, '+ Copil nou'), copilMesaj, copilForm,
@@ -771,7 +771,7 @@ async function prieteniParinte(el) {
 
 /** Ecranul copilului: liga săptămânii și prietenii. */
 async function comunitate(c, tab = 'liga') {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let d;
   let du = { dueluri: [], prieteni: [] };
   try {
@@ -936,7 +936,7 @@ function duelAlege(c, prieten, info, mod = 'live') {
     joc: ['🎲 Un joc', `Alege jocul: ${prieten.first_name} primește invitația și, după ce acceptă, jucați împreună, fiecare pe telefonul lui.`],
   };
   if (mod === 'joc') {
-    const grila = h('div', { class: 'f-joaca jocuri clasice' }, h('p', { class: 'f-centru' }, 'Se încarcă…'));
+    const grila = h('div', { class: 'f-joaca jocuri clasice' }, h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…'));
     // jocurile aplicației (cursa pe traseu), apoi jocurile copilăriei
     const minaBtn = h('button', { class: 'f-joaca-opt clasic', onclick: async () => {
       minaBtn.disabled = true;
@@ -1062,7 +1062,7 @@ async function duelLive(c, id, cum = duelCuPrietenul(c, id)) {
       cheie = k;
       const cu = st?.cu?.first_name || 'prietenul tău';
       const dom = st ? `${st.domeniu.icon} ${st.domeniu.nume}` : '';
-      if (f === 'incarc') pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+      if (f === 'incarc') pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
       else if (f === 'invitat' && st.eu_am_provocat)
         pagina(bara(`⚡ Duel live cu ${cu}`, dom), card(h('div', { class: 'f-intro' }, h('div', { class: 'f-live-astept' }, fataEu(64), h('span', { class: 'puncte' }, '⚡'), fataDuel(st.cu, 64)), h('h1', {}, `Așteptăm să accepte ${cu}…`),
           h('p', { class: 'f-sub' }, `${cu} a primit invitația. Duelul începe când acceptă.`), numar),
@@ -1329,7 +1329,7 @@ async function duelParinteAlege(c) {
 }
 /** Copilul: „👪 Cu mama sau tata” → „📱 Pe telefoane diferite (live)”. */
 async function duelParinteCopil(c, partener) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let info;
   try {
     info = await api(`/copii/${c.id}/duel-parinte`);
@@ -1437,7 +1437,7 @@ function invitatieDuelFamilie({ fata, titlu, sub, expira_la, dif = 0, accepta, r
 
 async function duelJoc(c, id, joc) {
   if (!joc) {
-    pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+    pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
     try {
       joc = await api(`/copii/${c.id}/duel/${id}`);
     } catch (e) {
@@ -1531,7 +1531,7 @@ function bule(mesaje, { numeEu, numeEl, onRaport, parinte = false }) {
 
 /** Ecranul de chat al copilului cu un prieten. */
 async function chat(c, x) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let d;
   const lista = h('div', { class: 'f-chat-lista' });
   const jos = h('div', { class: 'f-chat-jos' });
@@ -1671,7 +1671,7 @@ function bannerConcurs(c) {
 }
 
 async function concursEcran(c) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let d;
   try {
     d = await api(`/copii/${c.id}/concurs`);
@@ -2110,7 +2110,7 @@ function mesajDesen(n, cand) {
 
 /** Galeria copilului: picturile din Atelierul de pictură al clasei. */
 async function galerieDesene(c) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă picturile…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă picturile…')));
   let d;
   try {
     d = await api(`/copii/${c.id}/desene`);
@@ -2241,7 +2241,7 @@ const promisiuneCopil = (c, pr) => baraPromisiune(pr);
 
 /** Zona părintelui: promisiunea copilului (pune, schimbă, „am dat premiul”). */
 async function promisiuneParinte(c) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let d;
   try {
     d = await api(`/copii/${c.id}/promisiune`);
@@ -2304,7 +2304,7 @@ async function promisiuneParinte(c) {
 /** Zona părintelui: raportul săptămânii (zilele, steluțele, lecțiile, ce a fost greu, ce s-a făcut la școală). */
 /** 📋 Raportul anual de evaluare (CP, clasa I), trimis de învățător: de citit și de tipărit. */
 async function raportAnualParinte(c) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă raportul…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă raportul…')));
   let r;
   try {
     r = await api(`/copii/${c.id}/raport-anual`);
@@ -2329,7 +2329,7 @@ async function raportAnualParinte(c) {
 }
 
 async function raportParinte(c, de = '') {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă raportul…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă raportul…')));
   let r;
   try {
     r = await api(`/copii/${c.id}/raport${de ? `?de=${de}` : ''}`);
@@ -2379,7 +2379,7 @@ async function raportParinte(c, de = '') {
 
 /** 🧭 Harta mea: pe fiecare materie, unitățile colorate după cât de bine le știe copilul, cu „Exersează asta”. */
 async function hartaMeaParinte(c, materie = null) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă harta…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă harta…')));
   let d;
   try {
     d = await api(`/copii/${c.id}/harta-mea`);
@@ -2424,7 +2424,7 @@ async function hartaMeaParinte(c, materie = null) {
 
 /** Drumul copilului văzut de părinte (cu deblocare, la Premium). */
 async function drumParinte(c) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă drumul…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă drumul…')));
   let d;
   try {
     d = await api(`/copii/${c.id}/drum`);
@@ -2562,7 +2562,7 @@ const atelier = (c) => modul('atelier').then((A) => A.atelierEcran(unelteAtelier
 // în 5 trepte de câte 10 (la fiecare treaptă, o abilitate nouă; la nivelul 10, 20… „🏆 Tura mare”).
 const steleText = (n) => '⭐'.repeat(n) + '☆'.repeat(3 - n);
 async function meseriiEcran(c) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let d;
   try {
     d = await api(`/copii/${c.id}/meserii`);
@@ -2754,7 +2754,7 @@ async function orasGrup(c, cartierId = 'centru', spre = null) {
   orasEcran(c, cartierId, { grup: cam.id, invita: !spre && !cam.membri.length });
 }
 async function orasEcran(c, cartierId = 'centru', { grup = null, invita = false } = {}) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă orașul… 🏙️')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă orașul… 🏙️')));
   let d;
   let M;
   try {
@@ -3337,7 +3337,7 @@ const domeniuAles = {};
 async function joacaEcran(c, materie) {
   ascultaDueluri(c);
   if (materie) domeniuAles[c.id] = materie;
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let d;
   try {
     d = await api(`/copii/${c.id}/joc-acasa?domeniu=${encodeURIComponent(domeniuAles[c.id] || 'auto')}&n=3`);
@@ -3494,7 +3494,7 @@ function intrebareJoaca(c, q, { sus, laRaspuns, faraTimp: liber = false }) {
 }
 
 async function joacaSingur(c) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let d;
   try {
     d = await api(`/copii/${c.id}/joc-acasa?domeniu=${encodeURIComponent(domeniuAles[c.id] || 'auto')}&n=10`);
@@ -3561,7 +3561,7 @@ function joacaSingurFinal(c, r) {
 
 /** Pe rând, pe același telefon: copilul și partenerul (mama, tata, un frate) răspund alternativ, câte 5 întrebări fiecare. */
 async function joacaFamilie(c, partener) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   const dom = encodeURIComponent(domeniuAles[c.id] || 'auto');
   let eu, el;
   try {
@@ -3762,7 +3762,7 @@ function roataSVG(felii) {
  * Câștigătorul e ales înainte de învârtire; roata doar îl arată. Se poate învârti încă o dată, o singură dată.
  */
 async function roataJocurilor(c, mod = 'oricare', partener = null, incaOData = 1) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   const { pool, inapoi } = await jocuriPentruRoata(c, mod, partener);
   if (!pool.length) return inapoi();
   // nu iese același joc ca data trecută (dacă sunt destule)
@@ -3995,7 +3995,7 @@ function joacaKooliNivel(c) {
 }
 
 async function joacaCuKooli(c, niv) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let d;
   try {
     d = await api(`/copii/${c.id}/joc-acasa?domeniu=${encodeURIComponent(domeniuAles[c.id] || 'auto')}&n=${KOOLI_N}`);
@@ -4230,7 +4230,7 @@ const deschideJocCufar = (c, j) => {
 };
 /** Ecranul cufărului: cheile, următoarea descoperire, jocurile deschise și cele încă închise. */
 async function cufarEcran(c, deschisAcum = null) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   const cf = await incarcaCufar(c);
   if (!cf) return acasa(c);
   const mesaj = h('div');
@@ -4323,7 +4323,7 @@ async function benziFamilie(c) {
   }
 }
 async function scriemFamilie(c) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   try {
     const [{ scriemEcran }, { sunet }] = await Promise.all([import('./scriem-familie.js'), import('./sunete.js')]);
     await scriemEcran(c, { pagina, card, inapoi: () => acasa(c), spune: (t) => Kooli.spuneText(t), confetti: confettiSimplu, sunet, gata: (x) => api(`/copii/${c.id}/scriem`, x).catch(() => null) });
@@ -4393,7 +4393,7 @@ function arataAbtibilduriNoi(lista) {
 }
 const lectiiText = (n) => (n === 1 ? 'o lecție' : `${n}${n >= 20 && (n % 100 === 0 || n % 100 >= 20) ? ' de' : ''} lecții`);
 async function abtibildeEcran(c, { materie = null, tab = null } = {}) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă albumul… 📒')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă albumul… 📒')));
   let d;
   try {
     d = await api(`/copii/${c.id}/abtibilduri`);
@@ -4490,7 +4490,7 @@ function animalEl(a, mare) {
   return h('div', { class: `f-animal ${a.raritate} ${mare ? 'mare' : ''} etapa${a.etapa || 1}` }, h('span', { class: 'em' }, a.emoji || '❓'));
 }
 async function animaleEcran(c) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let d;
   try {
     d = await api(`/copii/${c.id}/animale`);
@@ -4645,7 +4645,7 @@ const timpText = (ms) => {
 };
 /** Traseul cu obstacole: alegerea traseului (Ușor / Mediu / Greu) și clasamentul cu prietenii. */
 async function traseuEcran(c) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let d;
   try {
     d = await api(`/copii/${c.id}/traseu`);
@@ -4718,7 +4718,7 @@ const timpScurt = (sec) => timpText(Math.round(sec * 1000));
 
 /** Alegerea traseului (nivelul) pentru o cursă în doi. */
 async function traseuDoiNivel(c, cum, partener, inapoi) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let d;
   try {
     d = await api(`/copii/${c.id}/traseu`);
@@ -5124,7 +5124,7 @@ async function minaPeRand(c, cum, cine) {
   const cu = kooli ? 'Kooli' : partener.nume;
   const N = MINA_DOI[cum];
   const persK = Kooli.personajKooli(c);
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă mina… ⛏️')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă mina… ⛏️')));
   let lista;
   let ramas = null;
   try {
@@ -5470,7 +5470,7 @@ async function jocTraseu(c, cfg) {
 const pieseMici = (piese, d) => h('div', { class: 'tm-mic' }, '🏁', piese.map((p) => d.piese.find((x) => x.id === p)?.icon || '▫️'), '🏆');
 const steluteMedie = (st) => (st.voturi ? `${'⭐'.repeat(Math.round(st.medie))} ${String(st.medie).replace('.', ',')} (${st.voturi})` : 'fără steluțe încă');
 async function traseeMeleEcran(c, tab = 'mele') {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let d;
   try {
     d = await api(`/copii/${c.id}/trasee-mele`);
@@ -5705,7 +5705,7 @@ function arataInvitatiaLaGrup(c, inv, dif = 0) {
 }
 
 async function lumeEcran(c, altId = null, { mina: cuMina = false } = {}) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă lumea… 🏗️')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă lumea… 🏗️')));
   let d;
   let L;
   try {
@@ -5899,7 +5899,7 @@ function bancnota(b, onclick) {
   return h('button', { class: `f-bani b${b} ${b < 100 ? 'moneda' : ''}`, onclick, title: bancnotaText(b) }, b < 100 ? '50' : String(b / 100), h('small', {}, b < 100 ? 'bani' : b === 100 ? 'leu' : 'lei'));
 }
 async function magazinEcran(c, tab = 'vanzare') {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let d;
   try {
     d = await api(`/copii/${c.id}/magazin`);
@@ -6551,7 +6551,7 @@ async function magazinFamilie(c, partener) {
 // =================================================================== garderoba
 const SLOT_K = { piele: '🙂 Ten', par: '💇 Păr', tricou: '👕 Tricou', cap: '🎩 Cap', fata: '🕶️ Față', spate: '🦋 Spate', efect: '✨ Efecte' };
 async function garderoba(c, slot = 'cap') {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let d;
   try {
     d = await api(`/copii/${c.id}/garderoba`);
@@ -6664,7 +6664,7 @@ async function acasa(c, mesaj, deschideLectia = null, nivel = null) {
   aplicaAccesibilitate(c);
   delete inapoiLa[c.id];
   ascultaDueluri(c);
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let d;
   try {
     [d] = await Promise.all([drumul(c), incarcaCufar(c)]);
@@ -6843,7 +6843,7 @@ const ofertaTimpBonus = (c, b) => h('div', { class: 'f-bonus-oferta' },
 
 // setul de 5 întrebări pentru timp în plus: răspunsurile se verifică pe server, la final
 async function timpBonus(c) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let set;
   try {
     set = await api(`/copii/${c.id}/timp-bonus`, {});
@@ -7575,7 +7575,7 @@ function cufarSaptamana(c, r, lista) {
 }
 
 async function vitrinaTrofee(c) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let v;
   try {
     v = await api(`/copii/${c.id}/trofee`);
@@ -7706,7 +7706,7 @@ function textGratuit(g) {
 }
 
 async function fiseEcran(c) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă fișele…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă fișele…')));
   let d;
   try {
     d = await api(`/copii/${c.id}/fise`);

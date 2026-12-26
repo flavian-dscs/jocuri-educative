@@ -40,7 +40,7 @@ function tiparit(titlu, corp, { mesaj } = {}) {
 export async function remedierePagina({ params }) {
   const q = new URLSearchParams(location.search);
   const tab = TABURI.some(([k]) => k === q.get('t')) ? q.get('t') : 'evaluare';
-  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   let d = null;
   const incarca = async () => {
     try {
@@ -111,7 +111,7 @@ async function evaluare(d, incarca) {
 
 /** Codul, codul QR, foile de tipărit și trecerea răspunsurilor de pe hârtie (ca la testele de unitate). */
 async function evaluareLive(cls, id, laInchidere) {
-  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const actiuni = h('div', { class: 'actions', style: { flexWrap: 'wrap', marginTop: '14px' } });
   let timer = null;
   let d = null;
@@ -355,7 +355,7 @@ async function catalog(d, incarca, q) {
   if (!d.grupe.length) return h('div', { class: 'empty' }, 'Fă întâi o grupă ÎR (fila „Grupele ÎR”).');
   const g = d.grupe.find((x) => x.id === Number(q.get('g'))) || d.grupe[0];
   const luna = /^\d{4}-\d{2}$/.test(q.get('luna') || '') ? q.get('luna') : azi().slice(0, 7);
-  const zona = h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const zona = h('div', { class: 'stack' }, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const merg = (x) => (history.replaceState(null, '', `/clasa/${c.id}/remediere?${new URLSearchParams({ t: 'catalog', g: g.id, luna, ...x })}`), dispatchEvent(new PopStateEvent('popstate')));
   const luniDinApropiere = [...new Set([azi().slice(0, 7), luna])];
   async function deseneaza() {

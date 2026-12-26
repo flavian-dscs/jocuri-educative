@@ -137,7 +137,7 @@ export async function licentePagina() {
   const butoane = h('div', { class: 'segmented', style: { marginBottom: '14px' } });
   const arata = async () => {
     butoane.replaceChildren(...file.map(([k, t]) => h('button', { class: k === fila ? 'on' : '', onclick: () => ((fila = k), history.replaceState(history.state, '', `?fila=${k}`), arata()) }, t)));
-    corp.replaceChildren(h('p', { class: 'muted' }, 'Se încarcă…'));
+    corp.replaceChildren(h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
     corp.replaceChildren(await ({ licente: filaLicente, coduri: filaCoduri, pachete: filaPachete })[fila]());
   };
   await arata();
@@ -342,7 +342,7 @@ async function filaPachete() {
 
 // ---------- Cardul directorului: licența școlii și activarea cu un cod ----------
 export function cardLicentaScoala(orgId, { laActivare } = {}) {
-  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const incarca = async () => {
     const { stare, licente } = await api.get(`/orgs/${orgId}/licenta`);
     const input = h('input', { name: 'cod', placeholder: 'JE-XXXX-XXXX', autocomplete: 'off', class: 'mono', style: { textTransform: 'uppercase', maxWidth: '220px' }, required: true });

@@ -5,7 +5,7 @@ import { hartaEl } from '../harta.js';
 
 export function hartaCard(c) {
   async function deschide() {
-    const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+    const body = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
     modal({ title: `🗺️ Harta clasei ${c.name}`, body, wide: true });
     try {
       const date = await api.get(`/classes/${c.id}/harta`);

@@ -34,7 +34,7 @@ function mesaj(r, titlu) {
 
 /** Cardul „Recapitularea de azi” de pe pagina clasei. */
 export function recapCard(c, licenseOk) {
-  const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const body = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   let L = null;
   const titlu = (id) => L?.gaseste(id)?.titlu || id;
 

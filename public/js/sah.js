@@ -1055,7 +1055,7 @@ const MOD = { live: '⚡ Live', rand: '🐢 Pe rând' };
 
 /** Secțiunea din „Partide de șah”: invitațiile primite, partidele începute, butonul de invitat. */
 function sectiunePrieteni(c, st) {
-  const loc = h('div', { class: 'sah-prieteni' }, h('p', { class: 'sah-zilei-nota mic' }, 'Se încarcă…'));
+  const loc = h('div', { class: 'sah-prieteni' }, h('p', { class: 'sah-zilei-nota mic se-incarca' }, 'Se încarcă…'));
   (async () => {
     let d;
     try {

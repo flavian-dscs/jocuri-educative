@@ -101,7 +101,7 @@ export function alegereLectii(cls, profQuestions) {
   const panouLectii = h('div', { class: 'stack' }, rezumat, h('div', { class: 'muted small' }, 'Alege materia de sus, apoi bifează lecția predată:'), file, continut);
 
   function deseneazaLectii() {
-    if (!L) return rezumat.replaceChildren(h('div', { class: 'muted' }, 'Se încarcă lecțiile…'));
+    if (!L) return rezumat.replaceChildren(h('div', { class: 'muted se-incarca' }, 'Se încarcă lecțiile…'));
     // lecțiile salvate care nu (mai) există sunt ignorate
     for (const id of [...stare.lectii]) if (!L.gaseste(id) && !aleClasei.some((q) => q.lesson === id)) stare.lectii.delete(id);
     const alese = [...stare.lectii].map((id) => L.gaseste(id)).filter(Boolean);

@@ -20,7 +20,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<
 export async function literatiePagina({ params }) {
   const q = new URLSearchParams(location.search);
   const tab = TABURI.some(([k]) => k === q.get('t')) ? q.get('t') : 'fluenta';
-  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const sus = h('div', {});
   const c = (await api.get(`/classes/${params.id}/fluenta`).catch((ex) => ({ eroare: ex.message })));
   if (c.eroare) return h('div', { class: 'form-error' }, c.eroare);

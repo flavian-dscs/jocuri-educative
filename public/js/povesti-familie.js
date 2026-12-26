@@ -191,7 +191,7 @@ function alegeVoce(c, laSchimbare, mic = false) {
 /** Raftul cu povești al copilului. ctx: { pagina, card, api, inapoi, voceKooli, confetti, kooliPoza, laSfarsit } */
 export async function raftPovesti(c, ctx, { tab = 'carti', clasa = null, tema = null, toate = false } = {}) {
   pozaKooli = ctx?.kooliPoza || pozaKooli;
-  ctx.pagina(ctx.card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  ctx.pagina(ctx.card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   const cl = clasa ?? Math.max(0, Math.min(4, c.grade ?? 1));
   const [carti, noapte, st] = await Promise.all([cartiPentru(cl), povestiNoapte(cl), ctx.api(`/copii/${c.id}/povesti`).catch(() => ({ carti: {}, noapte: {} }))]);
   const deschide = async (carte, fel) => citestePoveste(c, await completeaza(carte), ctx, { fel, inapoi: () => raftPovesti(c, ctx, { tab, clasa: cl, tema, toate }) });
@@ -498,7 +498,7 @@ async function intrebari(c, carte, ctx, { v, inapoi, dinNou }) {
   let corecte = 0;
   const fin = async () => {
     voce.elibereaza();
-    ctx.pagina(ctx.card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+    ctx.pagina(ctx.card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
     const r = await ctx.api(`/copii/${c.id}/povesti`, { poveste: carte.id, fel: 'carte', corecte, total: lista.length }).catch(() => null);
     const n = r?.stele ?? (lista.length ? (corecte >= lista.length ? 3 : corecte * 3 >= lista.length * 2 ? 2 : corecte ? 1 : 0) : 1);
     if (corecte === lista.length) ctx.confetti?.();

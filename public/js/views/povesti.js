@@ -97,7 +97,7 @@ export async function povestiPagina({ params }) {
   async function lista() {
     oprireVoce();
     if (mod === 'adevarate') return listaAdevarate();
-    const raft = h('div', { class: 'pov-raft' }, h('p', { class: 'muted' }, 'Se încarcă biblioteca…'));
+    const raft = h('div', { class: 'pov-raft' }, h('p', { class: 'muted se-incarca' }, 'Se încarcă biblioteca…'));
     const numar = h('span', { class: 'muted small' });
     const filtru = (val, eticheta, activ, on, cls = '') => h('button', { class: `carti-filtru ${cls} ${activ ? 'ales' : ''}`, onclick: on }, eticheta);
     const deseneazaFiltre = () =>

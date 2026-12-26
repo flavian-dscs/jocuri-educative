@@ -99,7 +99,7 @@ function statistica(d) {
 
 /** Ecranul învățătorului cu rezultatele care vin pe loc. */
 export async function biletLive(cls, id, onChange, opt = {}) {
-  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const actiuni = h('div', { class: 'actions', style: { flexWrap: 'wrap' } });
   let d = null;
   let timer = null;
@@ -264,7 +264,7 @@ export function hartie(d, dupa) {
 
 /** Cardul „Bilet de ieșire” de pe pagina clasei: butonul, ce e de reluat și istoricul. */
 export function biletCard(c, licenseOk) {
-  const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const body = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const incarca = async () => {
     let r;
     try {

@@ -18,7 +18,7 @@ async function copiaza(text, ce = 'Am copiat.') {
 }
 
 export function ziCard(c, licenseOk) {
-  const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const body = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   let L = null;
   const titlu = (id) => L?.gaseste(id)?.titlu || id;
 

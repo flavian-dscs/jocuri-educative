@@ -181,7 +181,7 @@ export async function dashboard() {
 // ---------- Concursul național ----------
 const FAZA_K = { anuntat: 'Anunțat (înscrieri)', calificare: 'Calificare', dupa_calificare: 'Urmează semifinala', semifinala: 'Semifinala', dupa_semifinala: 'Urmează finala', finala: 'Finala', incheiat: 'Încheiat' };
 function concursCard() {
-  const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const body = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const camp = (label, input) => h('label', { style: { display: 'grid', gap: '4px', fontWeight: 600, fontSize: '.9rem' } }, label, input);
   const local = (iso) => {
     const d = new Date(iso);
@@ -368,7 +368,7 @@ function createOrgModal() {
 
 /** Conturile de părinte din aplicația pentru acasă; Premium dat manual (până vine plata). */
 function familiiCard() {
-  const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const body = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   async function load() {
     const { familii, total, platitori, plata } = await api.get('/platform/familii');
     const premium = async (f, zile) => {
@@ -746,7 +746,7 @@ export async function users({ user: me }) {
 const STARI_RAP = [['noua', 'De verificat'], ['rezolvata', 'Rezolvate'], ['ignorata', 'Ignorate']];
 export async function intrebariRaportate() {
   let stare = 'noua';
-  const lista = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const lista = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const file = h('div', { class: 'pastile-admin' });
   async function load() {
     const { intrebari } = await api.get(`/platform/intrebari-raportate?stare=${stare}`);
@@ -786,7 +786,7 @@ export async function intrebariRaportate() {
 
 // ---------- Pregătirea pentru lansare: verificări, copii de siguranță, email de test ----------
 export async function lansare() {
-  const cont = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const cont = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const mb = (n) => (n > 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
   async function load() {
     const s = await api.get('/platform/stare');
@@ -850,7 +850,7 @@ export async function lansare() {
 
 // ---------- Comunitatea învățătorilor: administratorul vede tot ce e împărtășit și poate scoate ce nu e potrivit ----------
 export async function comunitateAdmin() {
-  const lista = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const lista = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const total = h('span', { class: 'muted small' });
   let cauta = '';
   async function load() {

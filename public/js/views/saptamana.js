@@ -39,7 +39,7 @@ export function mesajParinti(r, prenume, link, titlu, gen) {
 }
 
 export function saptamanaCard(c) {
-  const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const body = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   let L = null;
   let week = null;
   let linkuri = null;

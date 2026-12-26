@@ -36,7 +36,7 @@ export async function evaluarePagina({ params }) {
   const taburi = h('div', { class: 'eval-taburi' },
     h('a', { href: `/clasa/${c.id}/teste`, 'data-link': '', class: `btn ${tab === 'teste' ? 'btn-primary' : ''}` }, '📋 Teste de unitate'),
     c.grade === 0 ? null : h('a', { href: `/clasa/${c.id}/calificative`, 'data-link': '', class: `btn ${tab === 'calificative' ? 'btn-primary' : ''}` }, '🏅 Calificative'));
-  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   if (tab === 'calificative' && c.grade === 0) {
     corp.replaceChildren(h('div', { class: 'empty' }, 'La clasa pregătitoare nu se dau calificative. Progresul copiilor se trece în ', h('a', { href: `/clasa/${c.id}/raport-anual`, 'data-link': '' }, 'raportul anual'), ', pe domenii.'));
   } else (tab === 'teste' ? teste : calificative)(c, corp, licenseOk);
@@ -141,7 +141,7 @@ export function testNou(c, u, onDone) {
 
 /** Testul: codul pentru tablete, foile de tipărit, rezultatele și calificativele fiecărui copil. */
 export async function testul(c, id, onChange) {
-  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const actiuni = h('div', { class: 'actions', style: { flexWrap: 'wrap', marginTop: '14px' } });
   let d = null; // /homework/:id (întrebări, elevi, răspunsuri)
   let r = null; // /teste/:id (procent, propus, calificativ)
@@ -330,7 +330,7 @@ function exportCsv(c, r) {
 
 /** Cardul din raportul clasei: calificativele perioadei, pe materii (puse de învățător sau doar propuse). */
 export function calificativeCard(c) {
-  const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const body = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   api.get(`/classes/${c.id}/calificative`).then((r) => {
     if (!r.materii.length) return body.replaceChildren(h('div', { class: 'muted small' }, `${r.perioada.nume}: încă nu sunt teste sau destule exerciții pentru o propunere.`));
     body.replaceChildren(

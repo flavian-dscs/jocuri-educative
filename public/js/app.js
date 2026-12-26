@@ -356,7 +356,11 @@ async function render() {
     main.append(pageHead('Pagina nu există'), h('p', {}, h('a', { href: homePath(), 'data-link': '' }, 'Înapoi la pagina principală')));
     return;
   }
-  main.append(h('p', { class: 'muted' }, 'Se încarcă…'));
+  // cât vin datele: rotița și un schelet al paginii (apar după 150 ms, ca paginile rapide să nu clipească)
+  main.append(h('div', { class: 'incarca-pagina', role: 'status', 'aria-live': 'polite' },
+    h('div', { class: 'schelet schelet-titlu' }), h('div', { class: 'schelet schelet-sub' }),
+    h('p', { class: 'muted se-incarca' }, 'Se încarcă…'),
+    h('div', { class: 'schelet-carduri' }, h('div', { class: 'schelet schelet-card' }), h('div', { class: 'schelet schelet-card' }), h('div', { class: 'schelet schelet-card' }))));
   try {
     const ctx = { ...state, params: r.params, navigate, refresh: reincarca, setOrg };
     const content = await r.view(ctx);

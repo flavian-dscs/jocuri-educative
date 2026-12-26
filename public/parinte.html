@@ -79,7 +79,7 @@
 <script src="/js/sezon.js" defer></script>
 </head>
 <body>
-<main class="p-wrap" id="app"><div class="p-card">Se încarcă…</div></main>
+<main class="p-wrap" id="app"><div class="p-card se-incarca">Se încarcă…</div></main>
 <script type="module">
 import { h } from '/js/ui.js';
 import { avatar } from '/js/avatar.js';
@@ -138,7 +138,7 @@ try {
     if (!d.rapoarte_anuale?.length) return null;
     const loc = h('div', {});
     const deschide = async () => {
-      loc.replaceChildren(h('p', { class: 'muted' }, 'Se încarcă…'));
+      loc.replaceChildren(h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
       try {
         const r = await fetch(`/api/parinte/${encodeURIComponent(token)}/raport-anual`);
         const x = await r.json();
@@ -162,7 +162,7 @@ try {
   }
   /** 🏫 Școala: anunțurile, mesajele cu învățătorul și cererile (doar adulți; copilul nu le vede în aplicația lui). */
   function scoalaEl() {
-    const loc = h('section', { class: 'p-card p-scoala', id: 'scoala' }, h('h2', {}, '🏫 Școala'), h('p', { class: 'muted' }, 'Se încarcă…'));
+    const loc = h('section', { class: 'p-card p-scoala', id: 'scoala' }, h('h2', {}, '🏫 Școala'), h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
     const T = encodeURIComponent(token);
     const cere = async (url, body) => {
       const r = await fetch(`/api/parinte/${T}${url}`, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {});
@@ -307,7 +307,7 @@ try {
     }).catch(() => loc.remove());
     return loc;
   }
-  const harta = h('section', { class: 'p-card' }, h('h2', {}, '🗺️ Harta lecțiilor'), h('p', { class: 'muted small', style: { marginTop: 0 } }, 'Drumul prin lecțiile clasei, ca într-o aventură. Stelele arată cât de bine știe fiecare lecție; ✓ înseamnă învățată. Apăsați pe o lecție pentru detalii.'), h('p', { class: 'muted' }, 'Se încarcă…'));
+  const harta = h('section', { class: 'p-card' }, h('h2', {}, '🗺️ Harta lecțiilor'), h('p', { class: 'muted small', style: { marginTop: 0 } }, 'Drumul prin lecțiile clasei, ca într-o aventură. Stelele arată cât de bine știe fiecare lecție; ✓ înseamnă învățată. Apăsați pe o lecție pentru detalii.'), h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   fetch(`/api/parinte/${encodeURIComponent(token)}/harta`).then((r) => (r.ok ? r.json() : null)).then((date) => (date ? harta.lastChild.replaceWith(hartaEl(h, date, { mod: 'parinte' })) : harta.remove())).catch(() => harta.remove());
   app.replaceChildren(...[
     h(

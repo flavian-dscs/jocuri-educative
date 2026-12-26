@@ -1519,3 +1519,22 @@ table.en-grila td { padding: 3px 4px; }
   .rz-bife { grid-template-columns: 1fr; }
   .rz-ziua { min-width: 0; flex: 1 1 100%; order: -1; text-align: left; }
 }
+
+/* ---------- indicatorul de încărcare (ORT, v134) ----------
+   Apare abia după 150 ms, ca încărcările rapide să nu clipească. Rotița stă în fața oricărui text „Se încarcă…”
+   (clasa se-incarca); pagina întreagă arată în plus un schelet (titlu + câteva carduri) cât vin datele. */
+.se-incarca { display: flex; align-items: center; gap: 10px; animation: incarca-apare .2s ease .15s both; }
+.se-incarca::before { content: ''; flex: none; width: 1.1em; height: 1.1em; border-radius: 50%; border: 3px solid rgba(37, 99, 201, .18); border-top-color: var(--primary, #2563c9); animation: incarca-roteste .8s linear infinite; }
+.f-centru.se-incarca { justify-content: center; }
+.incarca-pagina { display: grid; gap: 14px; animation: incarca-apare .2s ease .15s both; }
+.incarca-pagina .se-incarca { animation: none; font-weight: 700; color: var(--muted, #6b6457); }
+.schelet { border-radius: 14px; background: linear-gradient(90deg, #ece7dc 25%, #f6f2ea 50%, #ece7dc 75%); background-size: 200% 100%; animation: incarca-luceste 1.3s ease-in-out infinite; }
+.schelet-titlu { height: 34px; width: min(420px, 70%); }
+.schelet-sub { height: 14px; width: min(620px, 90%); }
+.schelet-carduri { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+.schelet-card { height: 132px; }
+@keyframes incarca-roteste { to { transform: rotate(360deg); } }
+@keyframes incarca-apare { from { opacity: 0; } to { opacity: 1; } }
+@keyframes incarca-luceste { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+@media (prefers-reduced-motion: reduce) { .se-incarca::before { animation-duration: 2.4s; } .schelet { animation: none; } }
+.incarca-start { min-height: 60vh; justify-content: center; font-weight: 700; color: var(--muted, #6b6457); }

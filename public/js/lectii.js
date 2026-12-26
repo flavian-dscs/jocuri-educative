@@ -2,10 +2,13 @@
 const FISIERE = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular', 'lectii-cp', 'lectii-stiai', 'lectii-stiai-0', 'lectii-stiai-1', 'lectii-stiai-2', 'lectii-stiai-3', 'lectii-stiai-4', 'plus-matematica', 'plus-romana', 'plus-limbi', 'plus-stiinte', 'plus-arte', 'plus-extra'];
 let incarcare;
 
+// Fișierele se descarcă în paralel, dar rulează în ordinea listei (async = false), ca înainte:
+// primul face window.JOCURI_LECTII, celelalte îl completează. Pe internet lent, de câteva ori mai repede decât unul după altul.
 function script(src) {
   return new Promise((resolve, reject) => {
     const s = document.createElement('script');
     s.src = src;
+    s.async = false;
     s.onload = resolve;
     s.onerror = () => reject(new Error('Nu am putut încărca lista lecțiilor.'));
     document.head.append(s);
@@ -15,7 +18,7 @@ function script(src) {
 /** Încarcă o singură dată fișierele cu lecții și întoarce window.JOCURI_LECTII. */
 export function catalogLectii() {
   incarcare ??= (async () => {
-    if (!window.JOCURI_LECTII) for (const f of FISIERE) await script(`/games/shared/${f}.js`);
+    if (!window.JOCURI_LECTII) await Promise.all(FISIERE.map((f) => script(`/games/shared/${f}.js`)));
     return window.JOCURI_LECTII;
   })().catch((e) => {
     incarcare = null;

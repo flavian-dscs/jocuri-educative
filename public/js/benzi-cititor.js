@@ -402,7 +402,7 @@ export async function raftBenzi(container, opt = {}) {
   const testare = opt.azi ? false : await peTestare();
   const deschise = testare ? EPISOADE : episoadeDeschise(opt.azi);
   const maxVol = opt.toateVolumele ? 5 : clasa + 1;
-  container.replaceChildren(h('p', { class: 'bz-sfat' }, 'Se încarcă…'));
+  container.replaceChildren(h('p', { class: 'bz-sfat se-incarca' }, 'Se încarcă…'));
   const v = await volum(vNr);
   const cit = citite(opt.cine || 'eu');
   const raft = () => raftBenzi(container, { ...opt, volum: vNr });

@@ -38,6 +38,12 @@
 <link rel="stylesheet" href="/games/shared/joc.css">
 <link rel="stylesheet" href="/css/accesibil.css">
 <style>
+  /* indicatorul de încărcare: rotița în fața textului „Se încarcă…” (apare după 150 ms) */
+  .se-incarca { display: flex; align-items: center; justify-content: center; gap: 10px; animation: incarca-apare .2s ease .15s both; }
+  .se-incarca::before { content: ''; flex: none; width: 1.1em; height: 1.1em; border-radius: 50%; border: 3px solid rgba(37, 99, 201, .2); border-top-color: #2563c9; animation: incarca-roteste .8s linear infinite; }
+  @keyframes incarca-roteste { to { transform: rotate(360deg); } }
+  @keyframes incarca-apare { from { opacity: 0; } to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .se-incarca::before { animation-duration: 2.4s; } }
   body { overflow: auto; }
   #app { height: auto; min-height: 100%; overflow: visible; }
   input, select { user-select: text; -webkit-user-select: text; }
@@ -1448,7 +1454,7 @@
 <script src="/js/sezon.js" defer></script>
 </head>
 <body>
-<div id="app"><main class="f-pagina centru"><div class="f-card f-centru">Se încarcă…</div></main></div>
+<div id="app"><main class="f-pagina centru"><div class="f-card f-centru se-incarca">Se încarcă…</div></main></div>
 <script type="module" src="/js/familie.js"></script>
 <script src="/js/demo-bara.js" defer></script>
 </body>
