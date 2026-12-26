@@ -22,10 +22,14 @@ const FOAIE = { id: 'liber', nume: 'Foaie albă', icon: '📄', piese: [], linii
 const numeElev = (s) => `${s.first_name}${s.last_name ? ' ' + s.last_name[0] + '.' : ''}`;
 
 export async function atelierPagina({ params }) {
-  const [d, A] = await Promise.all([api.get(`/classes/${params.id}`), acuarela()]);
+  // pensula (36 KB) nu ține pe loc prima pagină: desenele de colorat apar când sosește, iar „Începem” o așteaptă
+  const vineA = acuarela();
+  vineA.catch(() => {});
+  const d = await api.get(`/classes/${params.id}`);
+  let A = window.Acuarela || null;
   const c = d.class;
   const elevi = [...d.students].sort((a, b) => a.first_name.localeCompare(b.first_name, 'ro'));
-  const sezon = new Set(A.deSezon()); // desenele potrivite lunii: primele, cu „✨ Acum”
+  let sezon = new Set(A ? A.deSezon() : []); // desenele potrivite lunii: primele, cu „✨ Acum”
   let cati = 2;
   let laParinti = true;
 
@@ -42,6 +46,10 @@ export async function atelierPagina({ params }) {
   deseneaza();
   const bifa = h('input', { type: 'checkbox', checked: true, onchange: (e) => (laParinti = e.target.checked) });
 
+  const mostre = h('div', { class: 'at-mostre' }, h('p', { class: 'muted' }, 'Se încarcă desenele…'));
+  const umpleMostre = () => mostre.replaceChildren(...A.inOrdine().map((x) => h('figure', { class: sezon.has(x) ? 'sezon' : '' }, A.miniatura(x, { marime: 120, pictat: true }), h('figcaption', {}, `${x.icon} ${x.nume}`), sezon.has(x) ? h('span', { class: 'at-acum' }, '✨ Acum') : null)));
+  if (A) umpleMostre();
+  else vineA.then((x) => ((A = x), (sezon = new Set(A.deSezon())), umpleMostre())).catch((ex) => mostre.replaceChildren(h('p', { class: 'form-error' }, ex.message)));
   const pagina = h('div', { class: 'atelier-pagina' },
     pageHead('🎨 Atelierul de pictură', {
       crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: 'Atelierul de pictură' }],
@@ -54,10 +62,17 @@ export async function atelierPagina({ params }) {
       h('label', { class: 'at-bifa' }, bifa, ' Trimite picturile și părinților (în aplicația familiei), când copilul apasă „Am terminat”'),
       h('button', { class: 'btn btn-primary btn-lg', onclick: () => porneste() }, '🎨 Începem să pictăm'),
       h('p', { class: 'muted' }, 'Sfat: pe tablă, apăsați „Ecran întreg”. Fiecare copil își alege numele și desenul în colțul lui, apoi pictează cu degetul. „🖍️ Pensula cuminte” nu iese din contur.')),
-    h('section', { class: 'card' }, h('h2', {}, 'Desenele de colorat'), h('div', { class: 'at-mostre' }, A.inOrdine().map((x) => h('figure', { class: sezon.has(x) ? 'sezon' : '' }, A.miniatura(x, { marime: 120, pictat: true }), h('figcaption', {}, `${x.icon} ${x.nume}`), sezon.has(x) ? h('span', { class: 'at-acum' }, '✨ Acum') : null)))),
+    h('section', { class: 'card' }, h('h2', {}, 'Desenele de colorat'), mostre),
   );
 
-  function porneste() {
+  async function porneste() {
+    if (!A) {
+      try {
+        A = await vineA;
+      } catch (ex) {
+        return toast(ex.message, 'error');
+      }
+    }
     const ocupati = new Set();
     const scena = h('div', { class: `atelier-scena n${cati}` });
     const inchide = () => {
