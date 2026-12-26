@@ -95,7 +95,7 @@ export async function aziPagina({ params }) {
         actions: [h('button', { class: 'btn', onclick: () => m.close() }, 'Renunță')],
       });
     };
-    const propriu = h('input', { placeholder: 'Scrie un pas al tău, ex. „Matematică: adunarea până la 100”', maxLength: 80 });
+    const propriu = h('input', { placeholder: 'Scrieți un pas al dumneavoastră, ex. „Matematică: adunarea până la 100”', maxLength: 80 });
     const adaugaPropriu = () => {
       const t = propriu.value.trim();
       if (!t) return propriu.focus();
@@ -108,7 +108,7 @@ export async function aziPagina({ params }) {
           h('div', { class: 'actions' },
             plan.anterior && !pasi.length ? h('button', { class: 'btn', onclick: () => schimba(plan.anterior.pasi) }, `📄 Copiază planul din ${ziFrumoasa(plan.anterior.zi)}`) : null,
             pasi.length ? h('button', { class: 'btn btn-primary', onclick: () => ((modTabla = true), deseneaza()) }, '▶ Arată pe tablă') : null)),
-        pasi.length ? h('div', { class: 'azi-lista' }, pasi.map(rand)) : h('div', { class: 'empty' }, 'Planul e gol. Adaugă pașii zilei din butoanele de mai jos.'),
+        pasi.length ? h('div', { class: 'azi-lista' }, pasi.map(rand)) : h('div', { class: 'empty' }, 'Planul e gol. Adăugați pașii zilei din butoanele de mai jos.'),
         pasi.length ? h('div', { class: 'muted small', style: { marginTop: '8px' } }, `În total: ${pasi.reduce((s, p) => s + (p.minute || 0), 0)} minute. Se salvează singur.`) : null),
       h('div', { class: 'card' },
         h('div', { class: 'card-head' }, h('h2', {}, '➕ Adaugă un pas')),

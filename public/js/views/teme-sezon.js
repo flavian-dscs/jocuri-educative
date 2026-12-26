@@ -27,10 +27,10 @@ export async function temePagina() {
   function arata() {
     corp.replaceChildren(
       card('Cum arată platforma', h('div', { class: 'stack' },
-        optiune('auto', '📅 După calendar (recomandat)', 'Fiecare anotimp are decorul lui și se schimbă singur. Mai jos poți opri anumite teme.'),
-        optiune('oprit', '⛔ Oprite pentru toți', 'Nicio animație, pe niciun calculator, până le pornești din nou.'),
+        optiune('auto', '📅 După calendar (recomandat)', 'Fiecare anotimp are decorul lui și se schimbă singur. Mai jos puteți opri anumite teme.'),
+        optiune('oprit', '⛔ Oprite pentru toți', 'Nicio animație, pe niciun calculator, până le porniți din nou.'),
         h('div', { class: 'tema-mod' + (TEME.some(([id]) => id === s.mod) ? ' ales' : '') },
-          h('span', {}, h('b', {}, '📌 Mereu aceeași temă'), h('div', { class: 'muted small' }, 'Alege una și rămâne așa, oricare ar fi data:'),
+          h('span', {}, h('b', {}, '📌 Mereu aceeași temă'), h('div', { class: 'muted small' }, 'Alegeți una și rămâne așa, oricare ar fi data:'),
             h('div', { class: 'actions', style: { marginTop: '8px' } }, TEME.map(([id, ic, nume]) =>
               h('button', { class: `btn btn-sm ${s.mod === id ? 'btn-primary' : ''}`, onclick: () => salveaza({ ...s, mod: id }) }, `${ic} ${nume}`))))),
       )),

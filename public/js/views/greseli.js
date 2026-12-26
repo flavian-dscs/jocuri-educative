@@ -24,7 +24,7 @@ export async function greseliPagina({ params }) {
   return h('div', { class: 'greseli' },
     pageHead('🧭 Harta greșelilor', {
       crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: 'Harta greșelilor' }],
-      sub: 'Fiecare unitate din programă, pe fiecare copil: verde = știe (80%+), galben = aproape (60–79%), roșu = are nevoie de ajutor. Apasă pe o unitate ca să vezi ce e greu și ce poți face.',
+      sub: 'Fiecare unitate din programă, pe fiecare copil: verde = știe (80%+), galben = aproape (60–79%), roșu = are nevoie de ajutor. Apăsați pe o unitate ca să vedeți ce e greu și ce puteți face.',
     }),
     h('div', { class: 'raport-perioada' }, PERIOADE.map(([z, t]) => h('a', { class: `btn btn-sm ${z === zile ? 'btn-primary' : ''}`, href: `/clasa/${c.id}/greseli?zile=${z}`, 'data-link': '' }, t))),
     lucrate.length

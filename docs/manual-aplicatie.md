@@ -297,6 +297,8 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     dumneavoastră” la contul de familie, mesajul „Trebuie să vă autentificați”; ✖ din temă are nume pentru cititorul de ecran.
   - Tema pentru acasă: întrebările clasei pregătitoare (≈ 145 KB) se descarcă doar la o temă de pregătitoare; 🔊 nu mai
     cere fișiere de voce care nu există, iar la o întrebare fără voce înregistrată butonul e estompat și spune de ce.
+  - Portalul școlii folosește „dumneavoastră” în toate textele pentru adulți (îndrumări, confirmări, mesaje, subtitluri);
+    textele pentru copii (jocuri, fișe, bilet, povești) rămân cu „tu”. Notele informative de la Forexebug și EduSAL nu mai sunt roșii.
   - 🔔 Mesaje (părinte): contorul „(N noi)” scade imediat ce deschideți un mesaj; fiecare mesaj are iconița materiei lui.
   - Pe tablă, butonul lui Kooli (asistentul adulților) nu mai apare peste jocuri, povești, unelte și atelier.
   - Planul zilei: un pas lăsat fără text nu mai blochează salvarea (rămâne „Pas fără nume”).

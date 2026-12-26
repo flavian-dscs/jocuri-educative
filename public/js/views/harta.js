@@ -17,7 +17,7 @@ export function hartaCard(c) {
   return card(
     '🗺️ Harta clasei',
     h('div', {},
-      h('p', { class: 'muted', style: { marginTop: 0 } }, 'Drumul lecțiilor din programă, ca o aventură. Vezi pe ce lecție lucrează fiecare copil și câți știu fiecare lecție. Copiii își văd harta lor din Provocarea zilei (butonul „Harta mea”), iar părinții, pe pagina lor.'),
+      h('p', { class: 'muted', style: { marginTop: 0 } }, 'Drumul lecțiilor din programă, ca o aventură. Vedeți pe ce lecție lucrează fiecare copil și câți știu fiecare lecție. Copiii își văd harta lor din Provocarea zilei (butonul „Harta mea”), iar părinții, pe pagina lor.'),
       h('button', { class: 'btn btn-primary', onclick: deschide }, '🗺️ Deschide harta clasei')),
   );
 }

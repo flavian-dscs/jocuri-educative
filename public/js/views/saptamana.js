@@ -87,7 +87,7 @@ export function saptamanaCard(c) {
             label: '',
             render: (s) =>
               h('div', { class: 'actions', style: { flexWrap: 'nowrap' } },
-                h('button', { class: `btn btn-sm ${s.raport.nota_elev ? 'btn-accent' : ''}`, title: s.raport.nota_elev || 'Scrie un mesaj pentru părinții acestui copil', onclick: () => deschide(s) }, s.raport.nota_elev ? '✏️ Mesaj ✔' : '✏️ Mesaj'),
+                h('button', { class: `btn btn-sm ${s.raport.nota_elev ? 'btn-accent' : ''}`, title: s.raport.nota_elev || 'Scrieți un mesaj pentru părinții acestui copil', onclick: () => deschide(s) }, s.raport.nota_elev ? '✏️ Mesaj ✔' : '✏️ Mesaj'),
                 h('button', { class: 'btn btn-sm', title: 'Copiază mesajul pentru WhatsApp / SMS', onclick: () => copiaza(s) }, '📋 WhatsApp'),
               ),
           },
@@ -108,7 +108,7 @@ export function saptamanaCard(c) {
       await navigator.clipboard.writeText(text);
       toast(`Am copiat mesajul pentru părinții ${alCui(s.first_name, s.gender)}.`);
     } catch {
-      prompt('Copiază mesajul:', text);
+      prompt('Copiați mesajul:', text);
     }
   }
 

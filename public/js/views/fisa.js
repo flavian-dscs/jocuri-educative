@@ -35,11 +35,11 @@ export async function fisaNoua(cls, { lessons, pentruElevi = [], onDone } = {}) 
   try {
     s = JSON.parse(localStorage.getItem(OPTIUNI) || '{}') || {};
   } catch {}
-  const nume = bifa(s.nume !== false, 'Cu numele elevilor tipărite', 'câte o fișă pentru fiecare elev. Dacă debifezi: o fișă cu loc pentru nume, pe care o tipărești de câte ori vrei.');
-  const raspunsuri = bifa(s.raspunsuri !== false, 'Foaia de răspunsuri (pentru tine)', 'se tipărește la final, pe o pagină separată.');
+  const nume = bifa(s.nume !== false, 'Cu numele elevilor tipărite', 'câte o fișă pentru fiecare elev. Dacă debifați: o fișă cu loc pentru nume, pe care o tipăriți de câte ori vreți.');
+  const raspunsuri = bifa(s.raspunsuri !== false, 'Foaia de răspunsuri (pentru dumneavoastră)', 'se tipărește la final, pe o pagină separată.');
   const reflectie = bifa(!!s.reflectie, 'Secțiunea „Spune cu cuvintele tale”', '„Azi am învățat că…”, o căsuță pentru desen și „Cum ți s-a părut?” 😀 🙂 😕');
-  const rezultate = bifa(!!s.rezultate, 'Vreau să trec rezultatele în platformă', 'după corectare bifezi ✓ / ✗ pentru fiecare elev; rezultatele intră în raport, iar greșelile revin în jocuri.');
-  const online = bifa(s.online !== false, 'Elevii o pot completa și online', 'fiecare elev își deschide fișa lui (varianta A sau B) pe tabletă sau telefon, cu codul fișei; se corectează singură și rezultatele intră în platformă. O poți și tipări.');
+  const rezultate = bifa(!!s.rezultate, 'Vreau să trec rezultatele în platformă', 'după corectare bifați ✓ / ✗ pentru fiecare elev; rezultatele intră în raport, iar greșelile revin în jocuri.');
+  const online = bifa(s.online !== false, 'Elevii o pot completa și online', 'fiecare elev își deschide fișa lui (varianta A sau B) pe tabletă sau telefon, cu codul fișei; se corectează singură și rezultatele intră în platformă. O puteți și tipări.');
   const err = h('div', { class: 'form-error' });
   const form = h(
     'form',
@@ -112,7 +112,7 @@ export async function fisaDetalii(cls, id, onChange) {
           h('b', {}, '💻 Fișa online'),
           h('div', {}, 'Elevii intră pe ', h('a', { href: link, target: '_blank', rel: 'noopener' }, link), ' sau scanează codul.'),
           h('div', {}, 'Codul fișei: ', h('b', { style: { fontSize: '1.3em', letterSpacing: '.1em' } }, t.code)),
-          h('div', { class: 'muted small' }, 'Fiecare elev își alege numele și primește varianta lui. Se corectează singură; tu poți schimba oricând ✓ / ✗ la „Rezultatele”.')))
+          h('div', { class: 'muted small' }, 'Fiecare elev își alege numele și primește varianta lui. Se corectează singură; dumneavoastră puteți schimba oricând ✓ / ✗ la „Rezultatele”.')))
     : null;
   const m = modal({
     title: `📄 ${t.title}`,
@@ -141,7 +141,7 @@ export async function fisaDetalii(cls, id, onChange) {
           ? h('button', { class: 'btn', onclick: async () => { try { await api.post(`/homework/${t.id}/regenereaza`, {}); frame.src = src(); } catch (ex) { toast(ex.message, 'error'); } } }, '🔄 Alte exerciții')
           : null,
         o.rezultate ? h('button', { class: 'btn btn-accent', disabled: !d.questions, onclick: () => rezultateFisa(d, async () => ((d = await api.get(`/homework/${id}`)), deseneaza())) }, o.online ? '✍️ Rezultatele' : '✍️ Trec rezultatele') : null,
-        h('button', { class: 'btn btn-danger', onclick: async () => { if (await confirmModal({ title: 'Ștergi fișa?', message: 'Rezultatele trecute rămân în raportul clasei.', confirmLabel: 'Șterge', danger: true })) { await api.del(`/homework/${t.id}`); m.close(); } } }, 'Șterge'),
+        h('button', { class: 'btn btn-danger', onclick: async () => { if (await confirmModal({ title: 'Ștergeți fișa?', message: 'Rezultatele trecute rămân în raportul clasei.', confirmLabel: 'Șterge', danger: true })) { await api.del(`/homework/${t.id}`); m.close(); } } }, 'Șterge'),
       ].filter(Boolean),
     );
   }
@@ -186,7 +186,7 @@ function rezultateFisa(d, dupa) {
               h('td', {}, studentCell(s, 24), st.online ? h('div', { class: 'muted small', title: st.online.reflectie ? `„${st.online.reflectie}”` : '' }, '💻 online', st.online.reflectie ? ' · ✏️' : '') : null),
               variante.length > 1 ? h('td', {}, h('div', { class: 'lit-grup' }, variante.map((v) => h('button', { type: 'button', class: `btn btn-sm lit-btn ${st.varianta === v ? 'btn-primary' : ''}`, onclick: () => schimba(s.id, (x) => (x.varianta = v)) }, v)))) : null,
               st.corecte.map((c, i) =>
-                h('td', { class: 'num' }, h('button', { type: 'button', title: `${st.online && st.online.varianta === st.varianta ? `Răspunsul elevului: ${raspunsOnline(d.questions[st.varianta][i], st.online.raspunsuri?.[i])}\n` : ''}Apasă: ✓ corect → ✗ greșit → gol`, class: `btn btn-sm lit-btn ${c === true ? 'btn-primary' : c === false ? 'lit-gresit' : ''}`, onclick: () => schimba(s.id, (x) => (x.corecte[i] = x.corecte[i] == null ? true : x.corecte[i] ? false : null)) }, c === true ? '✓' : c === false ? '✗' : '·')),
+                h('td', { class: 'num' }, h('button', { type: 'button', title: `${st.online && st.online.varianta === st.varianta ? `Răspunsul elevului: ${raspunsOnline(d.questions[st.varianta][i], st.online.raspunsuri?.[i])}\n` : ''}Apăsați: ✓ corect → ✗ greșit → gol`, class: `btn btn-sm lit-btn ${c === true ? 'btn-primary' : c === false ? 'lit-gresit' : ''}`, onclick: () => schimba(s.id, (x) => (x.corecte[i] = x.corecte[i] == null ? true : x.corecte[i] ? false : null)) }, c === true ? '✓' : c === false ? '✗' : '·')),
               ),
               h('td', { class: 'num' }, total ? h('b', {}, `${ok} / ${total}`) : '—'),
               t.options.reflectie ? h('td', {}, h('div', { class: 'lit-grup' }, Object.entries(FB).map(([k, em]) => h('button', { type: 'button', class: `btn btn-sm lit-btn ${st.feedback === k ? 'btn-primary' : ''}`, onclick: () => schimba(s.id, (x) => (x.feedback = x.feedback === k ? null : k)) }, em)))) : null,
@@ -205,8 +205,8 @@ function rezultateFisa(d, dupa) {
     body: h(
       'div',
       { class: 'stack' },
-      h('p', { class: 'muted' }, 'Apasă pe fiecare exercițiu: o dată ✓ (corect), încă o dată ✗ (greșit), a treia oară se golește. ', t.options.online ? 'Fișele completate online (💻) sunt deja corectate; ține degetul / mouse-ul pe un exercițiu ca să vezi ce a răspuns elevul. ' : '', variante.length > 1 ? 'Verifică varianta (A/B) scrisă pe fișa elevului. ' : '', 'Elevii fără nimic bifat nu sunt socotiți.'),
-      h('div', { class: 'actions' }, h('button', { class: 'btn btn-sm', onclick: () => { for (const s of elevi) { const st = stare.get(s.id); if (st.corecte.every((c) => c == null)) { st.corecte = st.corecte.map(() => true); modificati.add(s.id); } } deseneaza(); } }, '✓ Completează cu „corect” elevii goi'), h('span', { class: 'muted small' }, 'apoi schimbi doar greșelile')),
+      h('p', { class: 'muted' }, 'Apăsați pe fiecare exercițiu: o dată ✓ (corect), încă o dată ✗ (greșit), a treia oară se golește. ', t.options.online ? 'Fișele completate online (💻) sunt deja corectate; țineți degetul / mouse-ul pe un exercițiu ca să vedeți ce a răspuns elevul. ' : '', variante.length > 1 ? 'Verificați varianta (A/B) scrisă pe fișa elevului. ' : '', 'Elevii fără nimic bifat nu sunt socotiți.'),
+      h('div', { class: 'actions' }, h('button', { class: 'btn btn-sm', onclick: () => { for (const s of elevi) { const st = stare.get(s.id); if (st.corecte.every((c) => c == null)) { st.corecte = st.corecte.map(() => true); modificati.add(s.id); } } deseneaza(); } }, '✓ Completează cu „corect” elevii goi'), h('span', { class: 'muted small' }, 'apoi schimbați doar greșelile')),
       tabel,
       err,
     ),
@@ -245,7 +245,7 @@ export function fisaCard(c, licenseOk) {
               fise.slice(0, 10),
               { onRow: (f) => fisaDetalii(c, f.id, incarca) },
             )
-          : h('div', { class: 'empty' }, 'Nicio fișă încă. Alege lecția și primești o fișă gata de tipărit (și de completat online), cu foaia de răspunsuri.'),
+          : h('div', { class: 'empty' }, 'Nicio fișă încă. Alegeți lecția și primiți o fișă gata de tipărit (și de completat online), cu foaia de răspunsuri.'),
       );
     } catch (ex) {
       body.replaceChildren(h('div', { class: 'form-error' }, ex.message));

@@ -32,7 +32,7 @@ export default [
     pasi: [
       'Deschideți emailul cu invitația pe sKOOLplay (uitați-vă și în Spam sau Promoții).',
       'Apăsați butonul **„Alege parola și intră”** din email.',
-      'Pe pagina **„Alege-ți parola”**, scrieți parola nouă (minimum 8 caractere) și repetați-o.',
+      'Pe pagina **„Alegeți-vă parola”**, scrieți parola nouă (minimum 8 caractere) și repetați-o.',
       'Bifați acordul cu Termenii și condițiile și cu Politica de confidențialitate.',
       'Apăsați **„Salvează și intră”**.',
     ],
@@ -240,7 +240,7 @@ export default [
     pasi: ['În partea de jos a meniului, apăsați **„🚪 Ieșire”**.'],
     note: [
       'La ieșire, numele elevilor nu rămân pe calculatorul de la tablă.',
-      'Dacă nu folosiți platforma o vreme, sesiunea expiră și apare mesajul „Sesiunea a expirat. Autentifică-te din nou.”',
+      'Dacă nu folosiți platforma o vreme, sesiunea expiră și apare mesajul „Sesiunea a expirat. Autentificați-vă din nou.”',
     ],
   },
   // =====================================================================  CONTUL MEU
@@ -434,7 +434,7 @@ export default [
     pasi: [
       'Meniu → **🏠 Panoul școlii**.',
       'Coborâți la cardul **🔑 Licența școlii**.',
-      'La **🎟️ Ai un cod de licență?**, scrieți codul primit.',
+      'La **🎟️ Aveți un cod de licență?**, scrieți codul primit.',
       'Apăsați **„Activează”**.',
     ],
     note: [

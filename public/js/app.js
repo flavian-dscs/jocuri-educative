@@ -177,12 +177,12 @@ window.addEventListener('unhandledrejection', (e) => {
   const err = e.reason;
   if (!err || typeof err.status !== 'number' || err.status === 401 || !err.message) return;
   e.preventDefault();
-  toast(err.status === 0 ? 'Nu e conexiune la internet. Încearcă din nou.' : err.message, 'error');
+  toast(err.status === 0 ? 'Nu e conexiune la internet. Încercați din nou.' : err.message, 'error');
 });
 window.addEventListener('auth:expired', () => {
   if (state.user) {
     state.user = null;
-    toast('Sesiunea a expirat. Autentifică-te din nou.', 'error');
+    toast('Sesiunea a expirat. Autentificați-vă din nou.', 'error');
     render();
   }
 });
@@ -289,10 +289,10 @@ async function paginaFaraInternet() {
     api.get('/games').then((r) => r.games).catch(() => []),
   ]);
   return h('div', {},
-    pageHead('📴 Nu e internet', { sub: 'Pagina aceasta are nevoie de internet. Jocurile merg și acum: alege clasa și jocul. Rezultatele se salvează singure când revine conexiunea.' }),
+    pageHead('📴 Nu e internet', { sub: 'Pagina aceasta are nevoie de internet. Jocurile merg și acum: alegeți clasa și jocul. Rezultatele se salvează singure când revine conexiunea.' }),
     clase.length && jocuri.length
       ? clase.map((c) => card(`🏫 ${c.name}`, h('div', { class: 'actions', style: { flexWrap: 'wrap' } }, jocuri.map((g) => h('a', { class: 'btn', href: `/clasa/${c.id}/joaca/${g.id}`, 'data-link': '' }, `${g.icon} ${g.title}`)))))
-      : card(null, h('p', {}, 'Pe acest calculator nu s-au descărcat încă jocurile. Data viitoare când ai internet, deschide platforma o dată: jocurile se descarcă singure.')),
+      : card(null, h('p', {}, 'Pe acest calculator nu s-au descărcat încă jocurile. Data viitoare când aveți internet, deschideți platforma o dată: jocurile se descarcă singure.')),
     h('button', { class: 'btn btn-primary', onclick: () => render() }, '🔄 Încearcă din nou'));
 }
 
@@ -781,7 +781,7 @@ function baraSus(path) {
       h('button', { class: 'btn btn-sm', title: 'Scris mai mare', 'aria-label': 'Scris mai mare', onclick: () => schimba(1) }, 'A+'),
       butoaneAcces(),
       path === '/manual' ? null : h('button', { class: 'btn btn-sm buton-cum-fac', title: 'Cum fac? Articolele din manual pentru pagina aceasta', onclick: () => import('./views/manual.js').then((m) => m.cumFac(match(path)?.pattern, m.ctxManual(state))) }, h('span', { 'aria-hidden': 'true' }, '❔'), h('span', { class: 'acces-text' }, 'Cum fac?')),
-      state.user.is_superadmin ? null : h('button', { class: 'btn btn-sm buton-ghid', title: 'Ghidul de pornire: îți arăt din nou unde sunt lucrurile', onclick: () => pornesteGhid(state.user.id) }, h('span', { 'aria-hidden': 'true' }, '❓'), h('span', { class: 'acces-text' }, 'Ghid'))));
+      state.user.is_superadmin ? null : h('button', { class: 'btn btn-sm buton-ghid', title: 'Ghidul de pornire: vă arăt din nou unde sunt lucrurile', onclick: () => pornesteGhid(state.user.id) }, h('span', { 'aria-hidden': 'true' }, '❓'), h('span', { class: 'acces-text' }, 'Ghid'))));
 }
 
 // Butonul de sunete (pornit/oprit), ținut minte pe acest calculator
@@ -909,7 +909,7 @@ function amUitatPage() {
       await api.post('/auth/am-uitat', { email });
       form.replaceChildren(
         h('p', {}, '✉️ Dacă există un cont cu adresa ', h('b', {}, email), ', am trimis acolo un link pentru o parolă nouă. Linkul merge o oră.'),
-        h('p', { class: 'muted small' }, 'Nu vezi emailul în câteva minute? Uită-te și în dosarul Spam sau Promoții.'),
+        h('p', { class: 'muted small' }, 'Nu vedeți emailul în câteva minute? Uitați-vă și în dosarul Spam sau Promoții.'),
       );
     } catch (ex) {
       err.textContent = ex.message;
@@ -930,7 +930,7 @@ async function resetarePage(token) {
   const form = h(
     'form',
     { class: 'form' },
-    h('p', { class: 'muted' }, invitatie ? `Bun venit, ${info.name}! Alege-ți parola pentru contul ` : 'Alege o parolă nouă pentru contul ', h('b', {}, info.email), '.'),
+    h('p', { class: 'muted' }, invitatie ? `Bun venit, ${info.name}! Alegeți-vă parola pentru contul ` : 'Alegeți o parolă nouă pentru contul ', h('b', {}, info.email), '.'),
     fieldEl({ name: 'password', label: 'Parola nouă (minim 8 caractere)', type: 'password', required: true, autocomplete: 'new-password' }),
     fieldEl({ name: 'confirm', label: 'Repetă parola', type: 'password', required: true, autocomplete: 'new-password' }),
     bifaAcord(),
@@ -946,13 +946,13 @@ async function resetarePage(token) {
       await api.post('/auth/resetare', { token, password: v.password, acord: true });
       state.user = undefined;
       history.replaceState(null, '', '/');
-      toast(invitatie ? 'Contul e gata. Bine ai venit!' : 'Parola a fost schimbată.');
+      toast(invitatie ? 'Contul e gata. Bine ați venit!' : 'Parola a fost schimbată.');
       render();
     } catch (ex) {
       err.textContent = ex.message;
     }
   });
-  return caseta(invitatie ? 'Alege-ți parola' : 'Parolă nouă', form);
+  return caseta(invitatie ? 'Alegeți-vă parola' : 'Parolă nouă', form);
 }
 
 function acordPage() {
@@ -1010,7 +1010,7 @@ function changePasswordPage() {
       { class: 'card auth-card' },
       h('div', { class: 'logo' }, sigla()),
       h('h2', {}, `Bun venit, ${state.user.name}!`),
-      h('p', { class: 'muted', style: { margin: '6px 0 14px' } }, 'Pentru siguranță, alege o parolă nouă în locul celei temporare.'),
+      h('p', { class: 'muted', style: { margin: '6px 0 14px' } }, 'Pentru siguranță, alegeți o parolă nouă în locul celei temporare.'),
       passwordForm(() => {
         state.user = null;
         navigate('/', { replace: true });

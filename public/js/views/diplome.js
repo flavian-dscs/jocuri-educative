@@ -39,7 +39,7 @@ export function alegeModel(curent, onAles) {
       h('button', { type: 'button', class: `dipl-alege ${x.id === curent ? 'ales' : ''}`, onclick: () => (m.close(), onAles(x.id)) }, mic(x.id, 0.19), h('b', {}, `${x.id}. ${x.nume}`)),
     ),
   );
-  m = modal({ title: '🎨 Alege modelul diplomei', wide: true, body: h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Toate modelele se tipăresc pe A4, așezat orizontal.'), grila), actions: [h('button', { class: 'btn', onclick: () => m.close() }, 'Renunță')] });
+  m = modal({ title: '🎨 Alegeți modelul diplomei', wide: true, body: h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Toate modelele se tipăresc pe A4, așezat orizontal.'), grila), actions: [h('button', { class: 'btn', onclick: () => m.close() }, 'Renunță')] });
 }
 
 export function diplomaCard(c) {
@@ -60,7 +60,7 @@ export function diplomaCard(c) {
         mic(model.id, 0.12),
         h('div', { style: { flex: 1 } },
           h('div', {}, h('b', {}, 'Modelul clasei: '), `${model.id}. ${model.nume}`),
-          h('div', { class: 'muted small' }, 'Diplomele vin singure când un copil învață o unitate întreagă, face provocarea zilei în 10, 30 sau 100 de zile (în total, nu neapărat la rând) ori completează o pagină din album. Le poți da și tu, pentru orice motiv.'),
+          h('div', { class: 'muted small' }, 'Diplomele vin singure când un copil învață o unitate întreagă, face provocarea zilei în 10, 30 sau 100 de zile (în total, nu neapărat la rând) ori completează o pagină din album. Le puteți da și dumneavoastră, pentru orice motiv.'),
           h('div', { class: 'actions', style: { marginTop: '8px' } },
             h('button', { class: 'btn btn-sm', onclick: () => alegeModel(d.model, async (id) => (await api.put(`/classes/${c.id}/diplome/model`, { model: id }), toast('Am schimbat modelul clasei.'), incarca())) }, '🎨 Schimbă modelul'),
             h('button', { class: 'btn btn-sm btn-primary', onclick: () => diplomaNoua() }, '+ Diplomă'),
@@ -74,13 +74,13 @@ export function diplomaCard(c) {
               { label: 'Data', render: (x) => h('span', { class: 'small' }, fmtDate(x.created_at)) },
               { label: 'Elev', render: (x) => studentCell(x, 24) },
               { label: 'Diploma', render: (x) => h('div', {}, h('b', {}, x.emoji, ' ', x.title), h('div', { class: 'muted small' }, x.text)) },
-              { label: '', render: (x) => h('span', { class: `badge ${x.auto ? 'good' : ''}` }, x.auto ? 'automată' : 'de la tine') },
+              { label: '', render: (x) => h('span', { class: `badge ${x.auto ? 'good' : ''}` }, x.auto ? 'automată' : 'de la dumneavoastră') },
               {
                 label: '',
                 render: (x) =>
                   h('div', { class: 'actions', style: { flexWrap: 'nowrap' } },
                     h('a', { class: 'btn btn-sm', href: tipar([x.id]), target: '_blank', rel: 'noopener', title: 'Tipărește' }, '🖨️'),
-                    h('button', { class: 'btn btn-sm btn-ghost', title: 'Șterge', onclick: async () => { if (await confirmModal({ title: 'Ștergi diploma?', message: `${x.emoji} ${x.title} – ${x.first_name} ${x.last_name}`, confirmLabel: 'Șterge', danger: true })) { await api.del(`/diplome/${x.id}`); incarca(); } } }, '🗑'),
+                    h('button', { class: 'btn btn-sm btn-ghost', title: 'Șterge', onclick: async () => { if (await confirmModal({ title: 'Ștergeți diploma?', message: `${x.emoji} ${x.title} – ${x.first_name} ${x.last_name}`, confirmLabel: 'Șterge', danger: true })) { await api.del(`/diplome/${x.id}`); incarca(); } } }, '🗑'),
                   ),
               },
             ],
@@ -121,7 +121,7 @@ export function diplomaCard(c) {
         h('div', { class: 'dipl-campuri' }, h('label', {}, 'Semn', emoji), h('label', { style: { flex: 1 } }, 'Titlul diplomei', titlu)),
         h('label', { class: 'dipl-campuri', style: { flexDirection: 'column', alignItems: 'stretch' } }, 'Pentru ce (apare sub titlu)', text),
         h('div', {}, modelBtn),
-        h('b', {}, 'Cui o dai?'),
+        h('b', {}, 'Cui o dați?'),
         elevi,
         err,
       ),
@@ -129,7 +129,7 @@ export function diplomaCard(c) {
     });
     ok.addEventListener('click', async () => {
       err.textContent = '';
-      if (!alesi.size) return (err.textContent = 'Alege cel puțin un copil.');
+      if (!alesi.size) return (err.textContent = 'Alegeți cel puțin un copil.');
       const fer = window.open('about:blank', '_blank');
       try {
         const r = await api.post(`/classes/${c.id}/diplome`, { student_ids: [...alesi], title: titlu.value, text: text.value, emoji: emoji.value, model });

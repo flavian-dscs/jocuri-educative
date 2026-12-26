@@ -30,7 +30,7 @@ export async function acordaLicenta({ org = null, onDone = reincarca } = {}) {
     submitLabel: 'Acordă licența',
     intro: h('p', { class: 'muted small' }, 'Alegeți pachetul: limitele, prețul și perioada se completează singure. Le puteți schimba înainte să salvați. Dacă școala are deja o licență activă, cea nouă începe a doua zi după ea.'),
     fields: [
-      org ? null : { name: 'org_id', label: 'Școala', type: 'select', required: true, options: [['', '— alege școala —'], ...scoli.orgs.filter((o) => o.active).map((o) => [o.id, `${o.name}${o.city ? ` (${o.city})` : ''}`])] },
+      org ? null : { name: 'org_id', label: 'Școala', type: 'select', required: true, options: [['', '— alegeți școala —'], ...scoli.orgs.filter((o) => o.active).map((o) => [o.id, `${o.name}${o.city ? ` (${o.city})` : ''}`])] },
       { name: 'pachet', label: 'Pachet', type: 'select', options: [...active.map((p) => [p.id, `${p.nume} · ${fmtNum(p.max_students)} elevi · ${durata(p.zile)}${p.pret != null ? ` · ${lei(p.pret)}` : ''}`]), ['', 'Personalizat (completez eu)']], value: p0.id ?? '' },
       { row: [
         { name: 'plan', label: 'Plan', type: 'select', options: PLANS, value: p0.plan || 'standard' },
@@ -92,9 +92,9 @@ export async function prelungesteLicenta(l, onDone = reincarca) {
 /** Suspendă / reactivează / anulează o licență (folosește ruta existentă de modificare). */
 async function schimbaStare(l, status, onDone = reincarca) {
   const t = {
-    suspendata: ['Suspenzi licența?', 'Profesorii școlii nu vor mai putea porni jocuri până o reactivezi. Datele școlii rămân.', 'Suspendă', true],
-    anulata: ['Anulezi licența?', 'Licența nu mai poate fi folosită. Dacă a fost greșit acordată, după anulare poți acorda alta.', 'Anulează licența', true],
-    activa: ['Reactivezi licența?', 'Școala poate folosi din nou platforma, în perioada licenței.', 'Reactivează', false],
+    suspendata: ['Suspendați licența?', 'Profesorii școlii nu vor mai putea porni jocuri până o reactivați. Datele școlii rămân.', 'Suspendă', true],
+    anulata: ['Anulați licența?', 'Licența nu mai poate fi folosită. Dacă a fost greșit acordată, după anulare puteți acorda alta.', 'Anulează licența', true],
+    activa: ['Reactivați licența?', 'Școala poate folosi din nou platforma, în perioada licenței.', 'Reactivează', false],
   }[status];
   if (!(await confirmModal({ title: t[0], message: t[1], confirmLabel: t[2], danger: t[3] }))) return;
   await api.put(`/platform/licenses/${l.id}`, { status });
@@ -143,7 +143,7 @@ export async function licentePagina() {
   await arata();
   return h('div', {},
     pageHead('Licențe', {
-      sub: 'Acorzi licențe școlilor, generezi coduri de activare și stabilești pachetele cu prețuri.',
+      sub: 'Acordați licențe școlilor, generați coduri de activare și stabiliți pachetele cu prețuri.',
       actions: [h('button', { class: 'btn btn-primary', onclick: () => acordaLicenta() }, '+ Acordă o licență')],
     }),
     tiles,
@@ -156,7 +156,7 @@ async function filaLicente() {
   let q = '';
   const lista = h('div');
   const filtre = h('div', { class: 'segmented' });
-  const cauta = h('input', { type: 'search', placeholder: 'Caută școala, orașul sau codul…', class: 'cauta-licente', oninput: (e) => ((q = e.target.value), incarca()) });
+  const cauta = h('input', { type: 'search', placeholder: 'Căutați școala, orașul sau codul…', class: 'cauta-licente', oninput: (e) => ((q = e.target.value), incarca()) });
   const csv = h('a', { class: 'btn btn-sm', download: '' }, '⬇️ Descarcă (Excel)');
   const editeaza = (l) =>
     formModal({
@@ -201,7 +201,7 @@ async function filaLicente() {
         { label: '', render: (l) => actiuniLicenta(l, { onEdit: editeaza, onDone: incarca }) },
       ],
       licenses,
-      { empty: q || stare ? 'Nicio licență nu se potrivește.' : 'Nu ai acordat încă nicio licență. Apasă „+ Acordă o licență”.' },
+      { empty: q || stare ? 'Nicio licență nu se potrivește.' : 'Nu ați acordat încă nicio licență. Apăsați „+ Acordă o licență”.' },
     ));
   }
   await incarca();
@@ -217,7 +217,7 @@ async function filaCoduri() {
     formModal({
       title: 'Generează coduri de activare',
       submitLabel: 'Generează',
-      intro: h('p', { class: 'muted small' }, 'Fiecare cod se folosește o singură dată. Directorul îl introduce în pagina școlii și primește licența din pachet, în continuarea celei de acum. Poți folosi și tu un cod direct pentru o școală.'),
+      intro: h('p', { class: 'muted small' }, 'Fiecare cod se folosește o singură dată. Directorul îl introduce în pagina școlii și primește licența din pachet, în continuarea celei de acum. Puteți folosi și dumneavoastră un cod direct pentru o școală.'),
       fields: [
         { name: 'pachet_id', label: 'Pachet', type: 'select', options: pachete.filter((p) => p.activ).map((p) => [p.id, `${p.nume} · ${fmtNum(p.max_students)} elevi · ${durata(p.zile)}`]) },
         { row: [
@@ -238,7 +238,7 @@ async function filaCoduri() {
     const text = coduri.join('\n');
     const mm = modal({
       title: coduri.length === 1 ? 'Codul a fost generat' : `${coduri.length} coduri generate`,
-      body: h('div', { class: 'stack' }, h('div', { class: 'coduri-noi mono' }, coduri.map((c) => h('div', {}, c))), h('p', { class: 'muted small' }, 'Le găsești oricând în lista de coduri. Dă-i fiecărei școli câte un cod.')),
+      body: h('div', { class: 'stack' }, h('div', { class: 'coduri-noi mono' }, coduri.map((c) => h('div', {}, c))), h('p', { class: 'muted small' }, 'Le găsiți oricând în lista de coduri. Dați-i fiecărei școli câte un cod.')),
       actions: [h('button', { class: 'btn', onclick: () => navigator.clipboard.writeText(text).then(() => toast('Codurile au fost copiate.'), () => toast('Nu am putut copia automat.', 'error')) }, '📋 Copiază'), h('button', { class: 'btn btn-primary', onclick: () => mm.close() }, 'Gata')],
     });
   };
@@ -248,7 +248,7 @@ async function filaCoduri() {
       title: `Folosește codul ${c.cod}`,
       submitLabel: 'Activează pentru școală',
       intro: h('p', { class: 'muted small' }, `Școala primește licența „${c.pachet || PLAN_LABEL[c.plan]}” (${fmtNum(c.max_students)} elevi, ${durata(c.zile)}).`),
-      fields: [{ name: 'org_id', label: 'Școala', type: 'select', required: true, options: [['', '— alege școala —'], ...orgs.filter((o) => o.active).map((o) => [o.id, `${o.name}${o.city ? ` (${o.city})` : ''}`])] }],
+      fields: [{ name: 'org_id', label: 'Școala', type: 'select', required: true, options: [['', '— alegeți școala —'], ...orgs.filter((o) => o.active).map((o) => [o.id, `${o.name}${o.city ? ` (${o.city})` : ''}`])] }],
       onSubmit: async (v, m) => {
         await api.post(`/platform/coduri/${c.cod}/aloca`, v);
         m.close();
@@ -258,7 +258,7 @@ async function filaCoduri() {
     });
   };
   const anuleaza = async (c) => {
-    if (!(await confirmModal({ title: 'Anulezi codul?', message: `Codul ${c.cod} nu va mai putea fi folosit.`, confirmLabel: 'Anulează codul', danger: true }))) return;
+    if (!(await confirmModal({ title: 'Anulați codul?', message: `Codul ${c.cod} nu va mai putea fi folosit.`, confirmLabel: 'Anulează codul', danger: true }))) return;
     await api.post(`/platform/coduri/${c.cod}/anuleaza`, {});
     incarca();
   };
@@ -280,7 +280,7 @@ async function filaCoduri() {
           h('button', { class: 'btn btn-sm btn-danger', onclick: () => anuleaza(c) }, 'Anulează')) : null) },
       ],
       coduri,
-      { empty: stare ? 'Niciun cod în această categorie.' : 'Nu ai generat încă niciun cod.' },
+      { empty: stare ? 'Niciun cod în această categorie.' : 'Nu ați generat încă niciun cod.' },
     ));
   }
   await incarca();
@@ -368,7 +368,7 @@ export function cardLicentaScoala(orgId, { laActivare } = {}) {
         { label: 'Perioadă', render: (x) => `${fmtDate(x.starts_on)} – ${fmtDate(x.ends_on)}` },
         { label: 'Stare', render: (x) => licenseBadge(x.state) },
       ], licente)) : null,
-      h('div', {}, h('b', {}, '🎟️ Ai un cod de licență?'), h('div', { class: 'muted small' }, 'Scrie-l aici. Dacă școala are deja o licență activă, cea nouă începe după ea, așa că nu pierzi nicio zi.')),
+      h('div', {}, h('b', {}, '🎟️ Aveți un cod de licență?'), h('div', { class: 'muted small' }, 'Scrieți-l aici. Dacă școala are deja o licență activă, cea nouă începe după ea, așa că nu pierdeți nicio zi.')),
       form,
       h('div', { class: 'muted small' }, 'Pentru o licență nouă sau o ofertă: ', h('a', { href: 'mailto:contact@digitalitysmart.ro' }, 'contact@digitalitysmart.ro')),
     ].filter(Boolean));

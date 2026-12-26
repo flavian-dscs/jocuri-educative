@@ -317,7 +317,7 @@ export default [
       'Apăsați **+ Diplomă**.',
       'Alegeți un model gata făcut (de exemplu „Cel mai bun cititor”) sau scrieți semnul, titlul și textul „Pentru ce”.',
       'Dacă vreți alt model pentru această diplomă, apăsați butonul **🎨 Model**.',
-      'La „Cui o dai?”, bifați unul sau mai mulți copii (sau „Toată clasa”).',
+      'La „Cui o dați?”, bifați unul sau mai mulți copii (sau „Toată clasa”).',
       'Apăsați **🏆 Dă diploma și tipărește**.',
     ],
     note: [
@@ -963,7 +963,7 @@ export default [
       'Pentru un singur copil: pe pagina elevului, apăsați **🗂️ Fișa pentru ședință**.',
       'Alegeți perioada: ultima lună, ultimele 3 luni, ultimele 6 luni sau tot anul.',
       'Scrieți mesajul pentru toți părinții (la clasă) sau observațiile despre copil (la un singur elev).',
-      'Dacă vreți loc pentru notițe de mână, bifați „Lasă rânduri libere pentru notițe de mână”.',
+      'Dacă vreți loc pentru notițe de mână, bifați „Lăsați rânduri libere pentru notițe de mână”.',
       'Apăsați **🖨️ Tipărește** (sau salvați ca PDF din fereastra de tipărire).',
     ],
     note: [

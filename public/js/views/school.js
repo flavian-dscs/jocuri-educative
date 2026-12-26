@@ -72,7 +72,7 @@ function licenseNotice(info) {
   }
   if (st.status === 'activa') return null;
   const msg = {
-    expira_curand: `Licența școlii expiră în ${st.daysLeft} zile (${fmtDate(st.license?.ends_on)}). Pentru reînnoire scrie-ne la contact@digitalitysmart.ro sau introdu un cod de licență în pagina școlii.`,
+    expira_curand: `Licența școlii expiră în ${st.daysLeft} zile (${fmtDate(st.license?.ends_on)}). Pentru reînnoire scrieți-ne la contact@digitalitysmart.ro sau introduceți un cod de licență în pagina școlii.`,
     expirata: `Licența școlii a expirat la ${fmtDate(st.license?.ends_on)}. Jocurile nu mai pot fi pornite până la reînnoire (cod de licență în pagina școlii sau contact@digitalitysmart.ro).`,
     suspendata: 'Licența școlii este suspendată. Jocurile nu pot fi pornite.',
     viitoare: `Licența școlii începe la ${fmtDate(st.license?.starts_on)}.`,
@@ -154,7 +154,7 @@ function setariScoala(org) {
       }
     },
   });
-  return card('⚙️ Setările școlii', h('div', { class: 'stack' }, h('label', { class: 'lectie-opt' }, bifa, h('span', {}, h('b', {}, '🎯 La provocarea zilei, elevii văd obiectivul comun al clasei'), h('div', { class: 'muted small' }, '„Împreună, clasa a făcut 37 de provocări săptămâna aceasta.” Elevii nu văd zilele colegilor, doar ce face clasa împreună. Dacă îl oprești, fiecare copil își vede doar zilele lui; învățătorii văd mereu zilele fiecărui elev.'))), alegereVacanta(org)));
+  return card('⚙️ Setările școlii', h('div', { class: 'stack' }, h('label', { class: 'lectie-opt' }, bifa, h('span', {}, h('b', {}, '🎯 La provocarea zilei, elevii văd obiectivul comun al clasei'), h('div', { class: 'muted small' }, '„Împreună, clasa a făcut 37 de provocări săptămâna aceasta.” Elevii nu văd zilele colegilor, doar ce face clasa împreună. Dacă îl opriți, fiecare copil își vede doar zilele lui; învățătorii văd mereu zilele fiecărui elev.'))), alegereVacanta(org)));
 }
 
 // ---------- Profesori ----------
@@ -215,12 +215,12 @@ export async function teachers({ params, refresh, user }) {
       },
     });
   const resetPw = async (m) => {
-    if (!(await confirmModal({ title: 'Resetezi parola?', message: `${m.name} va primi o parolă temporară nouă, iar cea veche nu va mai funcționa.`, confirmLabel: 'Resetează' }))) return;
+    if (!(await confirmModal({ title: 'Resetați parola?', message: `${m.name} va primi o parolă temporară nouă, iar cea veche nu va mai funcționa.`, confirmLabel: 'Resetează' }))) return;
     const res = await api.post(`/orgs/${orgId}/members/${m.id}/reset-password`);
     showSecret({ title: 'Parolă resetată', who: m.name, email: m.email, password: res.tempPassword });
   };
   const toggle = async (m) => {
-    if (m.active && !(await confirmModal({ title: `Scoți pe ${m.name} din școală?`, message: 'Nu va mai avea acces la clasele școlii. Dacă era diriginte sau învățător, clasa va rămâne fără diriginte până alegi altul.', confirmLabel: 'Scoate din școală', danger: true }))) return;
+    if (m.active && !(await confirmModal({ title: `Scoateți pe ${m.name} din școală?`, message: 'Nu va mai avea acces la clasele școlii. Dacă era diriginte sau învățător, clasa va rămâne fără diriginte până alegeți altul.', confirmLabel: 'Scoate din școală', danger: true }))) return;
     await api.put(`/orgs/${orgId}/members/${m.id}`, { active: !m.active });
     refresh();
   };
@@ -348,7 +348,7 @@ export async function myClasses({ params, user, refresh }) {
     bandaCalendar(orgId),
     gratuit || licenseNotice(info),
     !classes.length
-      ? card(null, h('div', { class: 'empty' }, poateFaceClasa ? 'Începeți prin a vă adăuga clasa: butonul „+ Clasa mea”, sus.' : 'Nu ești încă alocat(ă) la nicio clasă. Directorul școlii sau dirigintele clasei te poate adăuga.'))
+      ? card(null, h('div', { class: 'empty' }, poateFaceClasa ? 'Începeți prin a vă adăuga clasa: butonul „+ Clasa mea”, sus.' : 'Nu sunteți încă alocat(ă) la nicio clasă. Directorul școlii sau dirigintele clasei vă poate adăuga.'))
       : null,
     homeroom.length ? card('Clase la care sunt diriginte / învățător', classesTable(homeroom)) : null,
     teaching.length ? card('Clase la care predau', classesTable(teaching)) : null,
@@ -383,7 +383,7 @@ export async function students({ params }) {
     'div',
     {},
     pageHead('Elevi', { sub: `${fmtNum(info.counts.students)} elevi${lic ? ` din ${fmtNum(lic.max_students)} permiși de licență` : ''}` }),
-    card(null, h('div', {}, h('div', { style: { marginBottom: '12px' } }, searchBox('Caută elev după nume sau cont…', load)), list)),
+    card(null, h('div', {}, h('div', { style: { marginBottom: '12px' } }, searchBox('Căutați elev după nume sau cont…', load)), list)),
   );
 }
 
@@ -445,7 +445,7 @@ export async function games({ params }) {
         h('div', { class: 'small' }, h('b', {}, 'Materii: '), g.subjects.join(', ')),
         classes.length
           ? h('div', { class: 'joaca-cu' }, h('b', {}, 'Joacă cu clasa:'), h('div', { class: 'actions' }, classes.map((c) => h('button', { class: 'btn btn-primary', onclick: () => joaca(c) }, `▶ ${c.name}`))))
-          : h('p', { class: 'muted small' }, 'Ca să joci, trebuie să fii alocat(ă) la o clasă.'),
+          : h('p', { class: 'muted small' }, 'Ca să jucați, trebuie să fiți alocat(ă) la o clasă.'),
       ),
       actions: [h('button', { class: 'btn', onclick: () => comutaFavorit(g).then(() => m.close()) }, fav.has(g.id) ? '♡ Scoate de la favorite' : '♥ Pune la favorite')],
     });
@@ -494,7 +494,7 @@ export async function games({ params }) {
           inima(g),
         ),
       ),
-      ...(vazute.length ? [] : [h('p', { class: 'muted joc-gol' }, doarFav && !fav.size ? 'Nu ai încă jocuri favorite. Apasă pe ♡ de lângă un joc ca să-l adaugi.' : 'Niciun joc nu se potrivește căutării.')]),
+      ...(vazute.length ? [] : [h('p', { class: 'muted joc-gol' }, doarFav && !fav.size ? 'Nu aveți încă jocuri favorite. Apăsați pe ♡ de lângă un joc ca să-l adăugați.' : 'Niciun joc nu se potrivește căutării.')]),
     );
   }
   deseneaza();
@@ -503,8 +503,8 @@ export async function games({ params }) {
     'div',
     {},
     pageHead('Jocuri', {
-      sub: 'Apasă pe un joc pentru detalii și ca să-l pornești cu clasa.',
-      actions: [lista, btnFav, h('input', { class: 'search joc-cauta', type: 'search', placeholder: '🔍 Caută un joc…', 'aria-label': 'Caută un joc', oninput: (e) => ((cauta = e.target.value), deseneaza()) })],
+      sub: 'Apăsați pe un joc pentru detalii și ca să-l porniți cu clasa.',
+      actions: [lista, btnFav, h('input', { class: 'search joc-cauta', type: 'search', placeholder: '🔍 Căutați un joc…', 'aria-label': 'Căutați un joc', oninput: (e) => ((cauta = e.target.value), deseneaza()) })],
     }),
     grila,
   );

@@ -97,7 +97,7 @@ async function echipa(orgId, reincarca) {
   return h('div', { class: 'stack' },
     card('Echipa de implementare a grantului', h('div', { class: 'stack' },
       h('p', { class: 'muted small' }, 'Rolurile din cererea de finanțare (secțiunea H.1). Un om poate avea mai multe roluri, iar învățătorii pot face parte din echipă. Membrii echipei văd în secțiunea PRIMII datele tuturor claselor și documentele proiectului. ',
-        d.pot_edita ? 'Bifează rolurile fiecărui coleg; se salvează imediat. Colegii care nu apar aici îi adaugă întâi directorul, din „Profesori și personal”.' : 'Echipa o alcătuiesc directorul și coordonatorul de grant.'),
+        d.pot_edita ? 'Bifați rolurile fiecărui coleg; se salvează imediat. Colegii care nu apar aici îi adaugă întâi directorul, din „Profesori și personal”.' : 'Echipa o alcătuiesc directorul și coordonatorul de grant.'),
       inEchipa.length ? h('div', { class: 'primii-echipa' }, inEchipa.map((m) => h('div', { class: 'primii-membru' }, h('b', {}, m.nume), h('span', { class: 'muted small' }, m.roluri.map((r) => d.roluri[r]).join(' · '))))) : h('p', { class: 'muted' }, 'Echipa nu are încă membri.'))),
     d.pot_edita ? card('Rolurile colegilor', h('div', { class: 'table-wrap' }, h('table', { class: 'table primii-roluri' },
       h('thead', {}, h('tr', {}, h('th', {}, 'Colegul'), roluri.map(([, t]) => h('th', { class: 'primii-rol' }, t)))),
@@ -293,7 +293,7 @@ async function activitati(orgId, reincarca) {
   const q = new URLSearchParams(location.search);
   const an = q.get('an') || '';
   const d = await api.get(`/orgs/${orgId}/primii/evidenta${an ? `?an=${an}` : ''}`);
-  if (!d.clase.length) return h('div', { class: 'empty' }, 'Nu ai clase de primar în această școală. Evidența o țin învățătorii claselor și echipa de proiect.');
+  if (!d.clase.length) return h('div', { class: 'empty' }, 'Nu aveți clase de primar în această școală. Evidența o țin învățătorii claselor și echipa de proiect.');
   const tagIds = Object.keys(d.taguri);
   const clsSel = q.get('clasa') && d.clase.some((c) => String(c.id) === q.get('clasa')) ? Number(q.get('clasa')) : d.clase.length === 1 ? d.clase[0].id : 0;
   const numeClasa = new Map(d.clase.map((c) => [c.id, c.structura ? `${c.nume} · ${c.structura}` : c.nume]));
@@ -391,7 +391,7 @@ async function activitati(orgId, reincarca) {
         h('td', { class: 'nowrap' }, a.poate_edita ? [
           h('button', { class: 'btn btn-ghost btn-sm', title: 'Schimbă', onclick: () => formular(a) }, '✏️'),
           h('button', { class: 'btn btn-ghost btn-sm', title: 'Șterge', onclick: async () => {
-            if (!(await confirmModal({ title: 'Ștergi activitatea?', message: a.titlu, confirmLabel: 'Șterge', danger: true }))) return;
+            if (!(await confirmModal({ title: 'Ștergeți activitatea?', message: a.titlu, confirmLabel: 'Șterge', danger: true }))) return;
             await api.del(`/primii/activitati/${a.id}`);
             reincarca();
           } }, '🗑️')] : null)))))) : h('p', { class: 'muted' }, 'Nu ați trecut încă activități în acest an școlar. Apăsați „Activitate nouă”.')),

@@ -45,7 +45,7 @@ export async function unelte({ params }) {
   function deseneazaAbsenti() {
     absentiBox.replaceChildren(
       h('summary', {}, `🙋 Prezenți azi: ${prezenti().length} din ${d.students.length}`, absenti.size ? h('span', { class: 'muted' }, ` · lipsesc ${absenti.size}`) : null),
-      h('p', { class: 'muted small' }, 'Apasă pe elevii care lipsesc azi: nu mai apar la roată și la grupe.'),
+      h('p', { class: 'muted small' }, 'Apăsați pe elevii care lipsesc azi: nu mai apar la roată și la grupe.'),
       h('div', { class: 'chips' }, d.students.map((s) =>
         h('button', { class: `chip ${absenti.has(s.id) ? 'off' : ''}`, onclick: () => {
           absenti.has(s.id) ? absenti.delete(s.id) : absenti.add(s.id);
@@ -276,7 +276,7 @@ export async function unelte({ params }) {
     let eraRosu = false;
     let nivelNetezit = 0;
     const lumini = { verde: h('div', { class: 'lumina verde' }), galben: h('div', { class: 'lumina galben' }), rosu: h('div', { class: 'lumina rosu' }) };
-    const mesaj = h('div', { class: 'semafor-mesaj' }, 'Apasă „Pornește” și permite folosirea microfonului.');
+    const mesaj = h('div', { class: 'semafor-mesaj' }, 'Apăsați „Pornește” și permiteți folosirea microfonului.');
     const bara = h('div', { class: 'semafor-bara-plin' });
     const contor = h('div', { class: 'muted' });
     const btn = h('button', { class: 'btn btn-accent btn-lg unelte-mare' }, '🎤 Pornește');
@@ -291,7 +291,7 @@ export async function unelte({ params }) {
       try {
         flux = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
       } catch {
-        mesaj.textContent = 'Nu am primit acces la microfon. Verifică dacă tabla are microfon și apasă pe 🔒 din bara adresei ca să-l permiți.';
+        mesaj.textContent = 'Nu am primit acces la microfon. Verificați dacă tabla are microfon și apăsați pe 🔒 din bara adresei ca să-l permiteți.';
         return;
       }
       audio ||= new (window.AudioContext || window.webkitAudioContext)();

@@ -8,9 +8,9 @@ const STARE = { trimisa: ['⏳', 'Trimisă'], acceptata: ['✅', 'Și-a făcut c
 async function copiaza(text) {
   try {
     await navigator.clipboard.writeText(text);
-    toast('Linkul a fost copiat. Îl poți lipi în WhatsApp, SMS sau email.');
+    toast('Linkul a fost copiat. Îl puteți lipi în WhatsApp, SMS sau email.');
   } catch {
-    prompt('Copiază linkul:', text);
+    prompt('Copiați linkul:', text);
   }
 }
 

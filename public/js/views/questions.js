@@ -68,7 +68,7 @@ export async function questionsPage({ params }) {
                   ? h(
                       'div',
                       { class: 'actions' },
-                      h('button', { class: `btn btn-sm ${q.shared_at ? 'impartasita' : ''}`, title: q.shared_at ? `Împărtășită cu ceilalți învățători (❤️ ${q.likes}). Apasă ca să o retragi.` : 'Împărtășește cu învățătorii din alte școli', onclick: () => impartaseste(q) }, q.shared_at ? `🌍 ${q.likes ? `❤️${q.likes}` : ''}` : '🌍'),
+                      h('button', { class: `btn btn-sm ${q.shared_at ? 'impartasita' : ''}`, title: q.shared_at ? `Împărtășită cu ceilalți învățători (❤️ ${q.likes}). Apăsați ca să o retrageți.` : 'Împărtășește cu învățătorii din alte școli', onclick: () => impartaseste(q) }, q.shared_at ? `🌍 ${q.likes ? `❤️${q.likes}` : ''}` : '🌍'),
                       h('button', { class: 'btn btn-sm', onclick: () => editeaza(q) }, '✏️'),
                       h('button', { class: 'btn btn-sm btn-ghost', title: 'Șterge', onclick: () => sterge(q) }, '🗑️'),
                     )
@@ -76,7 +76,7 @@ export async function questionsPage({ params }) {
             },
           ],
           r.questions,
-          { empty: 'Nu există încă întrebări. Apasă „Adaugă o întrebare” sau „Importă mai multe deodată”.' },
+          { empty: 'Nu există încă întrebări. Apăsați „Adaugă o întrebare” sau „Importă mai multe deodată”.' },
         ),
       );
     } catch (ex) {
@@ -85,7 +85,7 @@ export async function questionsPage({ params }) {
   }
 
   async function sterge(q) {
-    if (!(await confirmModal({ title: 'Ștergi întrebarea?', message: `„${q.prompt}” nu va mai apărea în jocuri.`, confirmLabel: 'Șterge', danger: true }))) return;
+    if (!(await confirmModal({ title: 'Ștergeți întrebarea?', message: `„${q.prompt}” nu va mai apărea în jocuri.`, confirmLabel: 'Șterge', danger: true }))) return;
     try {
       await api.del(`/questions/${q.id}`);
       toast('Întrebarea a fost ștearsă.');
@@ -105,7 +105,7 @@ export async function questionsPage({ params }) {
     subject.addEventListener('change', reface);
     return [
       h('div', { class: 'field-row' }, h('label', { class: 'field' }, h('span', {}, 'Clasa'), grade), h('label', { class: 'field' }, h('span', {}, 'Materia'), subject)),
-      h('label', { class: 'field' }, h('span', {}, 'Lecția din programă (opțional)'), lesson, h('small', { class: 'muted' }, 'Dacă alegi lecția, întrebarea apare când învățătorul pornește un joc pentru acea lecție.')),
+      h('label', { class: 'field' }, h('span', {}, 'Lecția din programă (opțional)'), lesson, h('small', { class: 'muted' }, 'Dacă alegeți lecția, întrebarea apare când învățătorul pornește un joc pentru acea lecție.')),
     ];
   }
 
@@ -286,7 +286,7 @@ export async function questionsPage({ params }) {
         type: 'textarea',
         rows: 3,
         placeholder: 'de exemplu: adunarea și scăderea până la 100 cu trecere peste ordin, probleme scurte din viața de zi cu zi',
-        hint: 'Cu cât scrii mai clar, cu atât întrebările sunt mai potrivite. Nu scrie nume sau date despre elevi.',
+        hint: 'Cu cât scrieți mai clar, cu atât întrebările sunt mai potrivite. Nu scrieți nume sau date despre elevi.',
       }),
       h('div', { class: 'field' }, h('span', {}, 'Tipuri de exerciții'), tipuri),
       h(
@@ -322,8 +322,8 @@ export async function questionsPage({ params }) {
       err.textContent = '';
       const v = formValues(form);
       const kinds = Object.keys(meta.kinds).filter((k) => v[`k_${k}`]);
-      if (!kinds.length) return (err.textContent = 'Bifează cel puțin un tip de exercițiu.');
-      if ((v.topic || '').trim().length < 3) return (err.textContent = 'Scrie despre ce să fie întrebările.');
+      if (!kinds.length) return (err.textContent = 'Bifați cel puțin un tip de exercițiu.');
+      if ((v.topic || '').trim().length < 3) return (err.textContent = 'Scrieți despre ce să fie întrebările.');
       const lectie = v.lesson && L?.gaseste(v.lesson);
       localStorage.setItem(ULTIMELE, JSON.stringify({ grade: Number(v.grade), subject: v.subject, lesson: v.lesson || null, level: v.level }));
       cere({
@@ -385,8 +385,8 @@ export async function questionsPage({ params }) {
         h(
           'div',
           { class: 'card', style: { background: 'var(--bg)', padding: '10px 12px', marginBottom: '10px' } },
-          h('b', {}, '⚠️ Citește fiecare întrebare înainte s-o salvezi.'),
-          ' AI-ul poate greși. Debifează ce nu-ți place sau apasă ✏️ ca să corectezi.',
+          h('b', {}, '⚠️ Citiți fiecare întrebare înainte s-o salvați.'),
+          ' AI-ul poate greși. Debifați ce nu vă place sau apăsați ✏️ ca să corectați.',
           r.skipped ? h('div', { class: 'muted small' }, `Am lăsat deoparte ${r.skipped} ${r.skipped === 1 ? 'întrebare care nu respecta' : 'întrebări care nu respectau'} regulile.`) : null,
         ),
         lista,
@@ -407,13 +407,13 @@ export async function questionsPage({ params }) {
     h('select', { style: { width: 'auto' }, onchange: (e) => ((filtru.grade = e.target.value), incarca()) }, h('option', { value: '' }, 'Toate clasele'), CLASE.map(([v, l]) => h('option', { value: v }, l))),
     h('select', { style: { width: 'auto' }, onchange: (e) => ((filtru.subject = e.target.value), incarca()) }, h('option', { value: '' }, 'Toate materiile'), Object.entries(meta.subjects).map(([v, l]) => h('option', { value: v }, l))),
     h('label', { class: 'actions small' }, h('input', { type: 'checkbox', onchange: (e) => ((filtru.mine = e.target.checked), incarca()) }), 'Doar ale mele'),
-    searchBox('Caută în întrebări…', (t) => ((filtru.q = t.trim()), incarca())),
+    searchBox('Căutați în întrebări…', (t) => ((filtru.q = t.trim()), incarca())),
     total,
   );
 
   async function impartaseste(q) {
     const da = !q.shared_at;
-    if (da && !(await confirmModal({ title: '🌍 Împărtășești întrebarea?', message: 'Învățătorii din alte școli o vor putea vedea, aprecia cu ❤️ și adăuga în școala lor. Apari ca prenumele și inițiala numelui, cu numele școlii. O poți retrage oricând.', confirmLabel: 'Da, împărtășesc' }))) return;
+    if (da && !(await confirmModal({ title: '🌍 Împărtășiți întrebarea?', message: 'Învățătorii din alte școli o vor putea vedea, aprecia cu ❤️ și adăuga în școala lor. Apăreți ca prenumele și inițiala numelui, cu numele școlii. O puteți retrage oricând.', confirmLabel: 'Da, împărtășesc' }))) return;
     try {
       await api.put(`/questions/${q.id}/impartasita`, { da });
       toast(da ? 'Mulțumim! Întrebarea apare acum în Comunitate. 🌍' : 'Întrebarea nu mai e împărtășită.');
@@ -437,7 +437,7 @@ export async function questionsPage({ params }) {
       comTotal.textContent = r.total === 1 ? '1 întrebare împărtășită de învățători' : `${r.total} întrebări împărtășite de învățători`;
       comLista.replaceChildren(r.questions.length
         ? h('div', { class: 'comunitate-grila' }, r.questions.map(cartonas))
-        : h('div', { class: 'empty' }, r.total ? 'Nicio întrebare nu se potrivește cu filtrele.' : 'Încă nu a împărtășit nimeni întrebări. Fii primul: apasă 🌍 lângă o întrebare de-a ta, în fila „Școala mea”.'));
+        : h('div', { class: 'empty' }, r.total ? 'Nicio întrebare nu se potrivește cu filtrele.' : 'Încă nu a împărtășit nimeni întrebări. Fiți primul: apăsați 🌍 lângă o întrebare de-a dumneavoastră, în fila „Școala mea”.'));
     } catch (ex) {
       comLista.replaceChildren(h('div', { class: 'empty' }, ex.message));
     }
@@ -458,12 +458,12 @@ export async function questionsPage({ params }) {
         await api.post(`/comunitate/intrebari/${q.id}/copiaza`, { orgId });
         ia.disabled = true;
         ia.textContent = '✓ Adăugată';
-        toast('Întrebarea e acum în școala ta și apare în jocuri.');
+        toast('Întrebarea e acum în școala dumneavoastră și apare în jocuri.');
         incarca();
       } catch (ex) {
         toast(ex.message, 'error');
       }
-    } }, q.din_scoala_mea ? 'Din școala ta' : q.copiata ? '✓ Adăugată' : '➕ Adaugă în școala mea');
+    } }, q.din_scoala_mea ? 'Din școala dumneavoastră' : q.copiata ? '✓ Adăugată' : '➕ Adaugă în școala mea');
     return h('div', { class: 'comunitate-carte' },
       h('div', { class: 'muted small' }, `Clasa ${ROMAN[q.grade]} · ${meta.subjects[q.subject] || q.subject}`, numeLectie(q.lesson) ? ` · ${numeLectie(q.lesson)}` : q.topic ? ` · ${q.topic}` : ''),
       h('div', { class: 'comunitate-prompt' }, q.visual ? `${q.visual} ` : '', q.prompt),
@@ -476,7 +476,7 @@ export async function questionsPage({ params }) {
     h('select', { style: { width: 'auto' }, onchange: (e) => ((comFiltru.grade = e.target.value), incarcaComunitate()) }, h('option', { value: '' }, 'Toate clasele'), CLASE.map(([v, l]) => h('option', { value: v }, l))),
     h('select', { style: { width: 'auto' }, onchange: (e) => ((comFiltru.subject = e.target.value), incarcaComunitate()) }, h('option', { value: '' }, 'Toate materiile'), Object.entries(meta.subjects).map(([v, l]) => h('option', { value: v }, l))),
     h('select', { style: { width: 'auto' }, onchange: (e) => ((comFiltru.ordine = e.target.value), incarcaComunitate()) }, h('option', { value: 'populare' }, '❤️ Cele mai apreciate'), h('option', { value: 'noi' }, '🆕 Cele mai noi')),
-    searchBox('Caută…', (t) => ((comFiltru.q = t.trim()), incarcaComunitate())),
+    searchBox('Căutați…', (t) => ((comFiltru.q = t.trim()), incarcaComunitate())),
     comTotal);
 
   let fila = 'scoala';
@@ -488,7 +488,7 @@ export async function questionsPage({ params }) {
       h('button', { class: `unelte-fila ${fila === 'comunitate' ? 'aleasa' : ''}`, onclick: () => ((fila = 'comunitate'), arataFila()) }, h('span', {}, '🌍'), 'Comunitatea învățătorilor'));
     if (fila === 'comunitate') {
       incarcaComunitate();
-      continut.replaceChildren(card(null, h('div', {}, h('p', { class: 'muted', style: { marginTop: 0 } }, 'Întrebări împărtășite de învățători din alte școli. Pune ❤️ celor care îți plac și adaugă-le în școala ta: apar apoi în jocuri, la fel ca ale tale.'), comFiltre, comLista)));
+      continut.replaceChildren(card(null, h('div', {}, h('p', { class: 'muted', style: { marginTop: 0 } }, 'Întrebări împărtășite de învățători din alte școli. Puneți ❤️ celor care vă plac și adăugați-le în școala dumneavoastră: apar apoi în jocuri, la fel ca ale dumneavoastră.'), comFiltre, comLista)));
     } else continut.replaceChildren(card(null, h('div', {}, filtre, lista)));
   };
   arataFila();
@@ -498,7 +498,7 @@ export async function questionsPage({ params }) {
     'div',
     {},
     pageHead('❓ Întrebările profesorilor', {
-      sub: 'Adaugă întrebări și exerciții proprii. Apar în toate jocurile, la clasa și materia potrivite — iar dacă alegi lecția, în jocurile pornite pentru acea lecție.',
+      sub: 'Adăugați întrebări și exerciții proprii. Apar în toate jocurile, la clasa și materia potrivite — iar dacă alegeți lecția, în jocurile pornite pentru acea lecție.',
       actions: [
         meta.ai ? h('button', { class: 'btn', onclick: genereazaAI }, '✨ Generează cu AI') : null,
         h('button', { class: 'btn', onclick: importa }, '📋 Importă mai multe deodată'), h('button', { class: 'btn btn-primary', onclick: () => editeaza(null) }, '➕ Adaugă o întrebare')],
@@ -512,8 +512,8 @@ export async function questionsPage({ params }) {
 export function butonRetrage(q, dupa) {
   return h('button', { class: 'btn btn-sm btn-danger', title: q.a_mea ? 'Retrage întrebarea din comunitate' : 'Scoate întrebarea din comunitate (administrator)', onclick: async () => {
     const ok = await confirmModal({
-      title: '🚫 Scoți întrebarea din comunitate?',
-      message: q.a_mea ? 'Nu o vor mai vedea învățătorii din alte școli. Rămâne în școala ta și în jocuri. Școlile care au adăugat-o deja o păstrează.' : `„${q.prompt}” nu va mai apărea în comunitate. Rămâne doar în școala autorului; școlile care au adăugat-o deja o păstrează.`,
+      title: '🚫 Scoateți întrebarea din comunitate?',
+      message: q.a_mea ? 'Nu o vor mai vedea învățătorii din alte școli. Rămâne în școala dumneavoastră și în jocuri. Școlile care au adăugat-o deja o păstrează.' : `„${q.prompt}” nu va mai apărea în comunitate. Rămâne doar în școala autorului; școlile care au adăugat-o deja o păstrează.`,
       confirmLabel: 'Da, o scot', danger: true,
     });
     if (!ok) return;

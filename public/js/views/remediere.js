@@ -53,7 +53,7 @@ export async function remedierePagina({ params }) {
     corp.replaceChildren(await sectiune(d, incarca, q));
     titlu.replaceChildren(pageHead('🧩 Ore remediale (ÎR)', {
       crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: 'Ore remediale' }],
-      sub: 'Învățare remedială: 2 ore pe săptămână, în grupe de 6–12 copii, la limba română și matematică. Evaluezi, formezi grupele, ții ora cu planul gata făcut și urmărești progresul fiecărui copil. Fără note și fără calificative.',
+      sub: 'Învățare remedială: 2 ore pe săptămână, în grupe de 6–12 copii, la limba română și matematică. Evaluați, formați grupele, țineți ora cu planul gata făcut și urmăriți progresul fiecărui copil. Fără note și fără calificative.',
     }), h('div', { class: 'eval-taburi' }, TABURI.map(([k, t]) => h('a', { class: `btn ${k === tab ? 'btn-primary' : ''}`, href: `/clasa/${c.id}/remediere?t=${k}`, 'data-link': '' }, t))));
   };
   const titlu = h('div', {});
@@ -144,7 +144,7 @@ async function evaluareLive(cls, id, laInchidere) {
     actiuni.replaceChildren(
       h('button', { class: 'btn btn-primary', disabled: !gata.length, onclick: () => rezultate(id) }, '📊 Rezultatele pe competențe'),
       h('button', { class: 'btn', onclick: async () => { await api.put(`/homework/${t.id}`, { active: t.closed }); incarca(); } }, t.closed ? '🔓 Redeschide' : '🔒 Închide evaluarea'),
-      h('button', { class: 'btn btn-danger', onclick: async () => { if (await confirmModal({ title: 'Ștergi evaluarea?', message: 'Rezultatele ei dispar din fișele de progres.', confirmLabel: 'Șterge', danger: true })) { await api.del(`/homework/${t.id}`); m.close(); } } }, 'Șterge'),
+      h('button', { class: 'btn btn-danger', onclick: async () => { if (await confirmModal({ title: 'Ștergeți evaluarea?', message: 'Rezultatele ei dispar din fișele de progres.', confirmLabel: 'Șterge', danger: true })) { await api.del(`/homework/${t.id}`); m.close(); } } }, 'Șterge'),
     );
   }
   await incarca();
@@ -183,7 +183,7 @@ async function grupe(d, incarca) {
   const nume = new Map(d.elevi.map((e) => [e.id, e.nume]));
   const propusa = d.propuse.filter((p) => p.elevi.some((id) => !d.elevi.find((e) => e.id === id)?.grupa));
   return h('div', { class: 'stack' },
-    !d.evaluari.length ? h('div', { class: 'empty' }, 'Începe cu evaluarea inițială: din rezultate îți propun grupele. Poți face și grupele de mână, oricând.') : null,
+    !d.evaluari.length ? h('div', { class: 'empty' }, 'Începeți cu evaluarea inițială: din rezultate vă propun grupele. Puteți face și grupele de mână, oricând.') : null,
     propusa.length
       ? card('💡 Grupe propuse din evaluare', h('div', { class: 'stack' },
           h('p', { class: 'muted small' }, 'Copiii cu competențe neformate, completați până la 6 cu cei „în curs de formare”. Peste 12 copii fac două grupe amestecate (în fiecare grupă: copii mai siguri și copii cu mai multe goluri).'),
@@ -195,7 +195,7 @@ async function grupe(d, incarca) {
         ? d.grupe.map((g) => h('div', { class: 'ir-grupa' },
             h('div', {}, h('b', {}, g.nume), h('span', { class: 'muted small' }, ` · ${MATERIE[g.materie]} · ${g.zile.length ? g.zile.map((z) => ZILE[z]).join(' și ') : 'zilele nu sunt alese'}${g.ora ? `, ora ${g.ora}` : ''} · ${g.sedinte} ședințe${g.ultima ? `, ultima pe ${fmtDate(g.ultima)}` : ''}`),
               h('div', { class: 'small' }, g.elevi.map((id) => nume.get(id)).filter(Boolean).join(', ') || h('i', {}, 'fără copii')),
-              g.elevi.length < 6 ? h('div', { class: 'muted small' }, `ℹ️ Metodologia recomandă 6–12 copii; grupa are ${g.elevi.length}. Poți aduce copii din altă clasă prin colegul lor învățător.`) : null),
+              g.elevi.length < 6 ? h('div', { class: 'muted small' }, `ℹ️ Metodologia recomandă 6–12 copii; grupa are ${g.elevi.length}. Puteți aduce copii din altă clasă prin colegul lor învățător.`) : null),
             h('div', { class: 'actions' },
               h('a', { class: 'btn btn-sm btn-primary', href: `/clasa/${c.id}/remediere?t=ora&g=${g.id}`, 'data-link': '' }, '🕘 Ora remedială'),
               h('a', { class: 'btn btn-sm', href: `/clasa/${c.id}/remediere?t=catalog&g=${g.id}`, 'data-link': '' }, '📒 Catalog'),
@@ -245,7 +245,7 @@ function editeazaGrupa(d, g, gata) {
 // =====================================================================  🕘 ORA REMEDIALĂ
 async function ora(d, incarca, q) {
   const c = d.clasa;
-  if (!d.grupe.length) return h('div', { class: 'empty' }, 'Fă întâi o grupă ÎR (fila „Grupele ÎR”).');
+  if (!d.grupe.length) return h('div', { class: 'empty' }, 'Faceți întâi o grupă ÎR (fila „Grupele ÎR”).');
   const g = d.grupe.find((x) => x.id === Number(q.get('g'))) || d.grupe[0];
   const materie = ['romana', 'matematica'].includes(q.get('m')) ? q.get('m') : g.materie !== 'ambele' ? g.materie : 'romana';
   const par = new URLSearchParams({ materie });
@@ -354,7 +354,7 @@ function fisaExersare(p, g, c) {
 // =====================================================================  📒 CATALOGUL ÎR
 async function catalog(d, incarca, q) {
   const c = d.clasa;
-  if (!d.grupe.length) return h('div', { class: 'empty' }, 'Fă întâi o grupă ÎR (fila „Grupele ÎR”).');
+  if (!d.grupe.length) return h('div', { class: 'empty' }, 'Faceți întâi o grupă ÎR (fila „Grupele ÎR”).');
   const g = d.grupe.find((x) => x.id === Number(q.get('g'))) || d.grupe[0];
   const luna = /^\d{4}-\d{2}$/.test(q.get('luna') || '') ? q.get('luna') : azi().slice(0, 7);
   const zona = h('div', { class: 'stack' }, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
@@ -390,12 +390,12 @@ async function catalog(d, incarca, q) {
             h('thead', {}, h('tr', {}, h('th', {}, 'Copilul'), r.sedinte.map((s) => h('th', { title: s.tema || '' }, s.zi.slice(8, 10), h('div', { class: 'muted small' }, ZILE[new Date(s.zi).getDay()]?.slice(0, 2) || ''))), h('th', { class: 'num' }, 'Prezent'), h('th', { class: 'num' }, 'Absențe'))),
             h('tbody', {}, r.elevi.map((e) => h('tr', {},
               h('td', {}, e.nume),
-              r.sedinte.map((s) => h('td', { class: 'ir-cel' }, s.inscrisi.includes(e.id) ? h('button', { class: `ir-p ${s.prezenti.includes(e.id) ? 'da' : 'nu'}`, title: 'Apasă ca să schimbi', onclick: () => comuta(s, e) }, s.prezenti.includes(e.id) ? '✓' : 'a') : h('span', { class: 'muted' }, '–'))),
+              r.sedinte.map((s) => h('td', { class: 'ir-cel' }, s.inscrisi.includes(e.id) ? h('button', { class: `ir-p ${s.prezenti.includes(e.id) ? 'da' : 'nu'}`, title: 'Apăsați ca să schimbați', onclick: () => comuta(s, e) }, s.prezenti.includes(e.id) ? '✓' : 'a') : h('span', { class: 'muted' }, '–'))),
               h('td', { class: 'num' }, `${e.prezent}/${e.sedinte}`),
               h('td', { class: 'num' }, e.absente ? h('b', { class: 'ir-da' }, e.absente) : '0')))),
             h('tfoot', {}, h('tr', {}, h('td', { class: 'muted small' }, 'Ce s-a lucrat'), r.sedinte.map((s) => h('td', { class: 'muted small ir-tema', title: s.tema }, (s.tema || '').slice(0, 18))), h('td', {}), h('td', {})))))
-        : h('div', { class: 'empty' }, `Nicio ședință în ${numeLuna(luna)}. Apasă „➕ Ședință” sau trece ședința din „Ora remedială”.`),
-      h('p', { class: 'muted small' }, '✓ = prezent, a = absent. Apasă pe o căsuță ca să schimbi. Catalogul ÎR e separat de catalogul clasei și nu are note.'),
+        : h('div', { class: 'empty' }, `Nicio ședință în ${numeLuna(luna)}. Apăsați „➕ Ședință” sau treceți ședința din „Ora remedială”.`),
+      h('p', { class: 'muted small' }, '✓ = prezent, a = absent. Apăsați pe o căsuță ca să schimbați. Catalogul ÎR e separat de catalogul clasei și nu are note.'),
     );
   }
   await deseneaza();
@@ -462,7 +462,7 @@ async function fise(d, incarca) {
   return h('div', { class: 'stack' },
     card('Documentele pentru părinți', h('div', { class: 'stack' },
       h('p', { class: 'muted small' }, 'Pentru fiecare copil din ÎR: 📋 planul individualizat de învățare (PII, cu obiective pe domenii, propuse din evaluare), 🏠 tema de recuperare acasă (doar pentru el; părintele o vede în linkul pentru părinți) și 📈 fișa de progres. '),
-      h('p', { class: 'muted small' }, 'Participarea la ÎR se face cu acordul scris al părintelui. Tipărește formularul pentru toți copiii din grupe (sau pentru unul singur, din rândul lui) și notează data la care l-ai primit semnat.'),
+      h('p', { class: 'muted small' }, 'Participarea la ÎR se face cu acordul scris al părintelui. Tipăriți formularul pentru toți copiii din grupe (sau pentru unul singur, din rândul lui) și notați data la care l-ați primit semnat.'),
       h('div', { class: 'actions', style: { flexWrap: 'wrap' } },
         h('button', { class: 'btn', onclick: () => acordDoc(d, d.elevi.filter((e) => e.grupa)) }, '🖨️ Acordurile copiilor din grupe'),
         h('button', { class: 'btn', onclick: () => acordDoc(d, [null]) }, '🖨️ Un formular gol'),
@@ -520,7 +520,7 @@ async function fisaProgres(id) {
     return toast(ex.message, 'error');
   }
   const obiective = h('textarea', { rows: 3, maxlength: 2000, placeholder: 'ex. Să citească fluent propoziții scurte; să adune și să scadă până la 100 cu trecere peste ordin.' }, f.obiective);
-  const observatii = h('textarea', { rows: 3, maxlength: 2000, placeholder: 'Ce ai observat: ce merge, ce îl ajută, ce mai trebuie exersat.' }, f.observatii);
+  const observatii = h('textarea', { rows: 3, maxlength: 2000, placeholder: 'Ce ați observat: ce merge, ce îl ajută, ce mai trebuie exersat.' }, f.observatii);
   obiective.value = f.obiective;
   observatii.value = f.observatii;
   const frame = h('iframe', { class: 'ir-tipar', title: 'Fișa de progres' });
@@ -621,7 +621,7 @@ async function planPii(id) {
     title: `📋 PII: ${f.elev.nume}`,
     wide: true,
     body: h('div', { class: 'stack' },
-      nou ? h('div', { class: 'note' }, f.lucru.length ? 'Planul de mai jos e o propunere făcută din evaluarea copilului. Schimbă ce crezi și salvează.' : 'Planul de mai jos e un punct de plecare (citire și calcul). După evaluarea inițială, platforma propune obiectivele pe domeniile de lucru ale copilului.') : h('p', { class: 'muted small' }, `Salvat ultima dată: ${fmtDate(f.pii.updated_at.slice(0, 10))}`),
+      nou ? h('div', { class: 'note' }, f.lucru.length ? 'Planul de mai jos e o propunere făcută din evaluarea copilului. Schimbați ce credeți și salvați.' : 'Planul de mai jos e un punct de plecare (citire și calcul). După evaluarea inițială, platforma propune obiectivele pe domeniile de lucru ale copilului.') : h('p', { class: 'muted small' }, `Salvat ultima dată: ${fmtDate(f.pii.updated_at.slice(0, 10))}`),
       lucru,
       h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } }, h('label', {}, 'Începe la', inceput), h('label', {}, 'Revizuirea planului', revizuire), h('label', { style: { flex: 1 } }, 'Responsabil', responsabil)),
       h('h3', {}, 'Obiectivele'), lista,
@@ -688,7 +688,7 @@ async function temaRecuperare(e, d) {
   const m = modal({
     title: `🏠 Temă de recuperare: ${e.nume}`,
     body: h('div', { class: 'stack' },
-      h('p', { class: 'muted small' }, 'O temă doar pentru acest copil, cu întrebări din lecțiile clasei, pe domeniile alese. Copilul o face acasă cu linkul temei (are 7 zile); părintele o vede în linkul pentru părinți. Vezi rezultatul în „Teme” și în PII.'),
+      h('p', { class: 'muted small' }, 'O temă doar pentru acest copil, cu întrebări din lecțiile clasei, pe domeniile alese. Copilul o face acasă cu linkul temei (are 7 zile); părintele o vede în linkul pentru părinți. Vedeți rezultatul în „Teme” și în PII.'),
       h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } }, h('label', {}, 'Materia', materie), h('label', {}, 'Câte', count), h('label', {}, 'Nivelul', nivel)),
       h('div', {}, h('b', {}, 'Domeniile'), dom),
       err),
@@ -703,7 +703,7 @@ async function temaRecuperare(e, d) {
             title: '✅ Tema e gata',
             body: h('div', { class: 'stack' },
               h('p', {}, `„${r.homework.title}” pentru ${e.nume}, ${r.homework.count} întrebări, până la ${fmtDate(r.homework.due_on)}.`),
-              h('p', { class: 'muted small' }, 'Trimite linkul părintelui (sau dă-i codul temei). Copilul își alege numele și răspunde; vede explicațiile la greșeli.'),
+              h('p', { class: 'muted small' }, 'Trimiteți linkul părintelui (sau dați-i codul temei). Copilul își alege numele și răspunde; vede explicațiile la greșeli.'),
               h('div', { class: 'actions' }, h('input', { value: link, readonly: true, style: { flex: 1 }, onfocus: (ev) => ev.target.select() }), h('button', { class: 'btn', onclick: () => navigator.clipboard?.writeText(link).then(() => toast('Linkul e copiat.')) }, '📋 Copiază'))),
           });
         } catch (ex) {

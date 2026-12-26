@@ -49,7 +49,7 @@ export async function exerseazaLectia(cls, lessonId, titlu, subject) {
     body: h(
       'div',
       {},
-      h('p', { class: 'muted' }, lessonId ? 'Alege jocul. Toate întrebările vor fi din această lecție, iar cele greșite de elevi revin în joc.' : `Tema nu e legată de o lecție anume: jocul va avea întrebări din toată materia (${numeMaterie(subject)}), iar cele greșite de elevi revin în joc.`),
+      h('p', { class: 'muted' }, lessonId ? 'Alegeți jocul. Toate întrebările vor fi din această lecție, iar cele greșite de elevi revin în joc.' : `Tema nu e legată de o lecție anume: jocul va avea întrebări din toată materia (${numeMaterie(subject)}), iar cele greșite de elevi revin în joc.`),
       h(
         'div',
         { class: 'joc-alege' },

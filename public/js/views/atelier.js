@@ -73,7 +73,7 @@ export async function atelierPagina({ params }) {
           h('button', { class: 'btn', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : scena.requestFullscreen?.().catch(() => {})) }, '⛶ Ecran întreg'),
           h('button', { class: 'btn', onclick: async () => {
             const nesalvate = [...colturi.children].some((k) => k.nesalvat?.());
-            if (nesalvate && !(await confirmModal({ title: 'Închizi atelierul?', message: 'Unele picturi nu sunt terminate. Dacă închizi acum, ele nu se salvează.', confirmLabel: 'Închide', danger: true }))) return;
+            if (nesalvate && !(await confirmModal({ title: 'Închideți atelierul?', message: 'Unele picturi nu sunt terminate. Dacă închideți acum, ele nu se salvează.', confirmLabel: 'Închide', danger: true }))) return;
             inchide();
           } }, '✖ Închide'))),
       colturi,
@@ -349,7 +349,7 @@ export async function galeriePagina({ params }) {
                 trimite,
                 h('a', { class: 'btn btn-sm', href: src, download: `${x.nume}-${x.desen}.jpg`, title: 'Descarcă' }, '⬇️'),
                 h('button', { class: 'btn btn-sm', title: 'Șterge', onclick: async () => {
-                  if (!(await confirmModal({ title: 'Ștergi pictura?', message: `Pictura „${x.titlu}” a ${x.nume} dispare din galerie.`, confirmLabel: 'Șterge', danger: true }))) return;
+                  if (!(await confirmModal({ title: 'Ștergeți pictura?', message: `Pictura „${x.titlu}” a ${x.nume} dispare din galerie.`, confirmLabel: 'Șterge', danger: true }))) return;
                   await api.del(`/desene/${x.id}`);
                   g.desene = g.desene.filter((y) => y.id !== x.id);
                   deseneaza();

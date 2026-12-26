@@ -89,7 +89,7 @@ async function pagina({ url, urlNota, titlu, crumbs, unSingurElev, cheieObs }) {
   let zile = Number(localStorage.getItem('sedinta:zile') || 90);
   let d = await api.get(`${url}?zile=${zile}`);
   const frame = h('iframe', { class: 'sedinta-frame', title: 'Fișa de tipărit' });
-  const obs = h('textarea', { rows: 5, placeholder: unSingurElev ? 'Ce vrei să le spui părinților despre copil (se tipărește pe fișă).' : 'Un mesaj pentru toți părinții (apare pe fiecare fișă).' });
+  const obs = h('textarea', { rows: 5, placeholder: unSingurElev ? 'Ce vreți să le spuneți părinților despre copil (se tipărește pe fișă).' : 'Un mesaj pentru toți părinții (apare pe fiecare fișă).' });
   // observațiile stau pe server (se văd de pe orice calculator); cele scrise înainte doar în browser se urcă o dată
   const stare = h('span', { class: 'muted small sedinta-salvat' });
   const arataStare = (n) => (stare.textContent = n ? `✓ Salvat${n.cine ? `, de ${n.cine}` : ''}, ${new Date(`${n.updated_at.replace(' ', 'T')}Z`).toLocaleString('ro-RO', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}` : '');
@@ -150,7 +150,7 @@ async function pagina({ url, urlNota, titlu, crumbs, unSingurElev, cheieObs }) {
         h('label', {}, 'Perioada', per),
         h('label', {}, unSingurElev ? 'Observațiile dumneavoastră' : 'Mesaj pentru toți părinții', obs),
         stare,
-        h('label', { class: 'acord' }, linii, h('span', {}, 'Lasă rânduri libere pentru notițe de mână')),
+        h('label', { class: 'acord' }, linii, h('span', {}, 'Lăsați rânduri libere pentru notițe de mână')),
         !unSingurElev ? h('p', { class: 'muted small' }, `${d.fise.length} fișe, câte una pe pagină. Observațiile despre un singur copil se scriu pe fișa lui (din profilul copilului) și apar și aici.`) : null),
       frame));
 }

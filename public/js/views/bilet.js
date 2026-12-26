@@ -46,7 +46,7 @@ export async function biletNou(cls, onDone) {
   const form = h(
     'form',
     { class: 'form' },
-    h('p', { class: 'muted' }, 'În ultimele 5 minute din oră, elevii răspund la câteva întrebări din lecția de azi. Tu vezi pe loc cine a înțeles și ce trebuie reluat.'),
+    h('p', { class: 'muted' }, 'În ultimele 5 minute din oră, elevii răspund la câteva întrebări din lecția de azi. Dumneavoastră vedeți pe loc cine a înțeles și ce trebuie reluat.'),
     h('div', { class: 'stack' }, h('b', {}, 'Din ce lecție?'), P.el),
     fieldEl({
       row: [
@@ -54,7 +54,7 @@ export async function biletNou(cls, onDone) {
         { name: 'close_minutes', label: 'Se închide singur după', type: 'select', value: localStorage.getItem('je:bilet-minute') || '30', options: [['10', '10 minute'], ['15', '15 minute'], ['20', '20 minute'], ['30', '30 de minute'], ['45', '45 de minute'], ['60', 'o oră'], ['0', 'nu se închide singur (îl închid eu)']] },
       ],
     }),
-    h('label', { class: 'lectie-opt' }, arata, h('span', {}, h('b', {}, 'La final, elevul vede ce a greșit'), h('div', { class: 'muted small' }, 'cu răspunsul corect și explicația. Dacă debifezi, elevul vede doar „Mulțumesc!”.'))),
+    h('label', { class: 'lectie-opt' }, arata, h('span', {}, h('b', {}, 'La final, elevul vede ce a greșit'), h('div', { class: 'muted small' }, 'cu răspunsul corect și explicația. Dacă debifați, elevul vede doar „Mulțumesc!”.'))),
     h('label', { class: 'lectie-opt' }, parere, h('span', {}, h('b', {}, 'Întrebare la final: „Cum ți s-a părut lecția?” 😀 🙂 😕'))),
     err,
   );
@@ -153,7 +153,7 @@ export async function biletLive(cls, id, onChange, opt = {}) {
         h('div', { class: 'stack', style: { flex: 1 } },
           h('h3', { style: { margin: 0 } }, t.title),
           h('div', { class: 'muted small' }, `${t.count} întrebări · ${t.show_answers ? 'elevii văd la final ce au greșit' : 'elevii nu văd răspunsurile'}${t.feedback ? ' · cu „Cum ți s-a părut lecția?”' : ''}`),
-          t.closed ? h('span', { class: 'badge' }, '🔒 Biletul e închis') : h('div', { class: 'muted small' }, t.closes_at ? `Deschis până la ${new Date(t.closes_at).toLocaleTimeString('ro-RO', { hour: '2-digit', minute: '2-digit' })}, apoi se închide singur.` : 'Deschis până îl închizi tu (🔒 Închide biletul).'),
+          t.closed ? h('span', { class: 'badge' }, '🔒 Biletul e închis') : h('div', { class: 'muted small' }, t.closes_at ? `Deschis până la ${new Date(t.closes_at).toLocaleTimeString('ro-RO', { hour: '2-digit', minute: '2-digit' })}, apoi se închide singur.` : 'Deschis până îl închideți dumneavoastră (🔒 Închide biletul).'),
           h('div', { class: 'stack', style: { gap: '6px' } },
             h('b', {}, '📱 Cu tableta: '),
             h('div', { class: 'tema-cod' }, t.code),
@@ -204,9 +204,9 @@ export async function biletLive(cls, id, onChange, opt = {}) {
       lectie || t.subjects[0] ? h('button', { class: 'btn btn-accent', onclick: () => exerseazaLectia(cls, lectie, t.title, t.subjects[0]) }, '▶ Exersează lecția (joc)') : null,
       slabi.length && t.lessons.length ? h('button', { class: 'btn', onclick: () => fisaNoua(cls, { lessons: t.lessons, pentruElevi: slabi.map((s) => ({ id: s.id, name: numeElev(s) })) }) }, `📄 Fișă pentru 💛🔴 (${slabi.length})`) : null,
       slabi.length ? h('button', { class: 'btn', onclick: () => temaNoua(cls, { lessons: t.lessons, pentruElevi: slabi.map((s) => ({ id: s.id, name: numeElev(s) })) }) }, `📝 Temă pentru 💛🔴 (${slabi.length})`) : null,
-      opt.recap ? null : h('button', { class: `btn ${t.recall ? 'btn-primary' : ''}`, onclick: async () => { await api.put(`/homework/${t.id}`, { recall: !t.recall }); toast(t.recall ? 'Nu mai apare la ora viitoare.' : 'Data viitoare îți amintim pe pagina clasei ce e de reluat.'); incarca(); } }, t.recall ? '🔁 Se reia ora viitoare ✔' : '🔁 Reia ora viitoare'),
+      opt.recap ? null : h('button', { class: `btn ${t.recall ? 'btn-primary' : ''}`, onclick: async () => { await api.put(`/homework/${t.id}`, { recall: !t.recall }); toast(t.recall ? 'Nu mai apare la ora viitoare.' : 'Data viitoare vă amintim pe pagina clasei ce e de reluat.'); incarca(); } }, t.recall ? '🔁 Se reia ora viitoare ✔' : '🔁 Reia ora viitoare'),
       h('button', { class: 'btn', onclick: async () => { await api.put(`/homework/${t.id}`, { active: t.closed }); incarca(); } }, t.closed ? '🔓 Redeschide' : '🔒 Închide biletul'),
-      h('button', { class: 'btn btn-danger', onclick: async () => { if (await confirmModal({ title: 'Ștergi biletul?', message: 'Rezultatele lui dispar din listă. Răspunsurile rămân în raportul clasei.', confirmLabel: 'Șterge', danger: true })) { await api.del(`/homework/${t.id}`); m.close(); } } }, 'Șterge'),
+      h('button', { class: 'btn btn-danger', onclick: async () => { if (await confirmModal({ title: 'Ștergeți biletul?', message: 'Rezultatele lui dispar din listă. Răspunsurile rămân în raportul clasei.', confirmLabel: 'Șterge', danger: true })) { await api.del(`/homework/${t.id}`); m.close(); } } }, 'Șterge'),
     ].filter(Boolean));
   }
 
@@ -242,7 +242,7 @@ export function hartie(d, dupa) {
   const m = modal({
     title: d.homework.kind === 'test' ? '✍️ Răspunsurile de pe foile de test' : '✍️ Răspunsurile de pe bilețele',
     wide: true,
-    body: h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Apasă litera încercuită de fiecare elev (albastru = corect, roșu = greșit). Apasă din nou ca să ștergi. Elevii fără nicio literă nu sunt socotiți.'), tabel, err),
+    body: h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Apăsați litera încercuită de fiecare elev (albastru = corect, roșu = greșit). Apăsați din nou ca să ștergeți. Elevii fără nicio literă nu sunt socotiți.'), tabel, err),
     actions: [h('button', { class: 'btn', onclick: () => m.close() }, 'Renunță'), salveaza],
   });
   salveaza.addEventListener('click', async () => {
@@ -297,7 +297,7 @@ export function biletCard(c, licenseOk) {
             r.bilete.slice(0, 10),
             { onRow: (b) => biletLive(c, b.id, incarca) },
           )
-        : h('div', { class: 'empty' }, 'Niciun bilet încă. La finalul lecției, pornește un bilet de ieșire: 3 întrebări, 3 minute, și știi cine a înțeles.'),
+        : h('div', { class: 'empty' }, 'Niciun bilet încă. La finalul lecției, porniți un bilet de ieșire: 3 întrebări, 3 minute, și știți cine a înțeles.'),
     ].filter(Boolean));
   };
   incarca();

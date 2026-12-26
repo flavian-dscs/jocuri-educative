@@ -81,7 +81,7 @@ export async function stelePagina({ params }) {
         ? h('div', {}, st.recente.map((r) => h('div', { class: 'stele-recent' },
             h('span', {}, icon(M(r.motiv).icon)), h('b', {}, r.first_name), h('span', { class: 'muted' }, M(r.motiv).nume), h('span', { class: 'muted small' }, timeAgo(r.created_at)),
             h('button', { class: 'btn btn-sm', title: 'Anulează steluța', onclick: () => anuleaza([r.id]) }, '↩'))))
-        : h('div', { class: 'muted' }, 'Încă nicio steluță. Alege motivul de sus, apoi apasă pe un copil.'),
+        : h('div', { class: 'muted' }, 'Încă nicio steluță. Alegeți motivul de sus, apoi apăsați pe un copil.'),
     );
   }
 
@@ -158,7 +158,7 @@ export async function stelePagina({ params }) {
   const pagina = h('div', { class: 'stele-pagina' },
     pageHead('⭐ Steluțele clasei', {
       crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: 'Steluțe' }],
-      sub: 'Alege motivul, apoi apasă pe copil. Steluțele se adună pentru toată clasa, spre ținta săptămânii.',
+      sub: 'Alegeți motivul, apoi apăsați pe copil. Steluțele se adună pentru toată clasa, spre ținta săptămânii.',
       actions: [h('button', { class: 'btn', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : pagina.requestFullscreen?.().catch(() => {})) }, '⛶ Ecran întreg')],
     }),
     motivEl,
