@@ -28,12 +28,12 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   1. Evaluarea Națională II și IV: antrenament (teste originale, barem, raport pe itemi) gata pe 12.02.2027; după proba reală
      (punctaje pe itemi după Caietul cadrului didactic al școlii, ciorna PII, proces-verbal pentru părinți, raportul școlii) gata pe 12.03.2027.
      Sursa: metodologia EN II-IV-VI (OME 6.405/2025): II = 3 teste × 45 min, IV = 2 teste × 60 min.
-     - [x] 1a, partea de aplicație (v132, încă nepublicată): pagina „🎯 Evaluarea Națională” (II și IV), câte 4 teste originale pe
+     - [x] 1a, partea de aplicație (v132, publicată pe 25.12.2026): pagina „🎯 Evaluarea Națională” (II și IV), câte 4 teste originale pe
        probă (20 de teste), broșura și baremul de tipărit, punctajele pe itemi, raportul pe itemi, arii și elevi, fișele pentru
        părinți, raportul clasei, manualul, școala demo.
      - [ ] 1a, de făcut: testele citite de o învățătoare de a II-a și una de a IV-a (le corectăm după observațiile lor).
      - [ ] Decizie: testele se dau pe hârtie, cum se dă și EN; varianta pe tabletă pentru itemii închiși rămâne pentru mai târziu.
-     - [x] 1b, partea de aplicație (tot în v132, încă nepublicată): fila „🏁 După Evaluarea Națională”: structura fiecărei probe
+     - [x] 1b, partea de aplicație (tot în v132, publicată pe 25.12.2026): fila „🏁 După Evaluarea Națională”: structura fiecărei probe
        trecută de învățător din Caietul cadrului didactic (preluabilă de la altă clasă), punctajele din fișele de evaluare,
        raportul clasei, tabelul punctajelor, ciorna PII pe arii (remediere / consolidare / aprofundare, reguli fixe), PII final,
        bifa „părinte informat” și procesul-verbal, raportul școlii pentru director („🏁 Raportul EN”), manualul, școala demo.
@@ -47,7 +47,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
        prima predare a unui test; cronometrul doar anunță sfârșitul timpului (nu închide testul); timpul testului nu intră
        în limita zilnică.
   2. Raportul anual de la CP (structura din Anexa 1 a metodologiei, 4 domenii, 3 niveluri pe competență) gata pe 09.04.2027.
-     - [x] Partea de aplicație (tot în v132, încă nepublicată): pagina „📋 Raportul anual (CP)”, tabelul elev × competență pe
+     - [x] Partea de aplicație (tot în v132, publicată pe 25.12.2026): pagina „📋 Raportul anual (CP)”, tabelul elev × competență pe
        domenii, propunerile din răspunsurile la lecțiile de CP (de la 10 răspunsuri; ≥75% I, 50–74% S, sub 50% N), 15 competențe
        doar din observație (👁), confirmare pe coloană/domeniu, raportul copilului cu punctele tari și aspectele de remediat,
        final doar cu toate cele 49 de bife, bifa „comunicat”, tipărirea A4 pe structura anexei, manualul, școala demo.
@@ -61,7 +61,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
      - [x] Raportul final ajunge la părinte (Flavian, 25.12: „Da, ajunge”): **📤 Trimite**, apoi părintele îl vede în pagina
        părinților și în aplicația pentru familii și îl tipărește. Copilul nu-l vede în aplicația lui.
   3. Evaluarea finală (14 perechi clasă × materie, I–IV) gata pe 07.05.2027; evaluarea inițială gata pe 30.07.2027.
-     - [x] 3a, partea de aplicație (tot în v132, încă nepublicată; Flavian, 25.12: „după ce termini treci la modulul 3a”):
+     - [x] 3a, partea de aplicație (tot în v132, publicată pe 25.12.2026; Flavian, 25.12: „după ce termini treci la modulul 3a”):
        pagina „📝 Evaluarea finală” (I–IV), 14 teste finale originale cu matrice de specificații, barem, descriptori FB/B/S/I pe
        item, tabelul elev × item, calificativul propus și confirmat, analiza rezultatelor cu măsurile, tipărirea, manualul,
        școala demo. Textele competențelor din programele oficiale (edums.ro) în `curriculum/competente/`.
