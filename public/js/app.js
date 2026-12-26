@@ -32,6 +32,7 @@ import { birouPagina, pontajPagina, documenteBirouPagina } from './views/birou.j
 import { registruPagina, adeverinteElevPagina } from './views/secretariat.js';
 import { raportInvatarePagina } from './views/raport-invatare.js';
 import { legaturaClasaPagina, legaturaScoalaPagina } from './views/legatura.js';
+import { planificarePagina } from './views/planificare.js';
 import { pcoPagina } from './views/pco.js';
 import { alopPagina } from './views/alop.js';
 import { cabPagina } from './views/cab.js';
@@ -127,6 +128,7 @@ const routes = [
   ['/clasa/:id/evaluare-nationala', evaluareNationalaPagina],
   ['/clasa/:id/evaluare-finala', evaluareFinalaPagina],
   ['/clasa/:id/legatura', legaturaClasaPagina],
+  ['/clasa/:id/planificare', planificarePagina],
   ['/clasa/:id/raport-anual', raportCpPagina],
   ['/clasa/:id/sedinta', sedintaClasa],
   ['/elev/:id/sedinta', sedintaElev],
@@ -640,6 +642,7 @@ function meniuClasa(orgId, path, navLink) {
       navLink(`${b}/unelte`, '🧰', 'Unelte pentru tablă'),
       navLink(`${b}/mascota`, '🐣', 'Mascota clasei'),
       titlu('Lecții și teme'),
+      navLink(`${b}/planificare`, '📅', 'Planificarea calendaristică'),
       navLink(`${b}/recapitulare`, '🔁', 'Recapitularea de azi'),
       navLink(`${b}/teme`, '📝', 'Teme pentru acasă'),
       navLink(`${b}/fise`, '📄', 'Fișe de lucru'),

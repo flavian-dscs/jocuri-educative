@@ -1351,3 +1351,31 @@ table.en-grila td { padding: 3px 4px; }
 .lp-bula.scoala { justify-self: end; background: #dbeafe; }
 .lp-bula.familie { justify-self: start; background: #f1f5f9; }
 .lp-bula .lp-text { margin: 0 0 4px; }
+
+/* 📅 Planificarea calendaristică */
+.pl-materii { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.pl-materie { display: grid; gap: 4px; text-align: left; border: 1px solid var(--line); background: #fff; border-radius: 12px; padding: 10px 12px; font: inherit; cursor: pointer; min-height: 48px; }
+.pl-materie:hover { border-color: #818cf8; }
+.pl-materie-nume { font-weight: 800; }
+.pl-materie .badge { justify-self: start; }
+.pl-setari { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.pl-sus { display: flex; gap: 12px; align-items: end; flex-wrap: wrap; }
+.pl-camp-ore { max-width: 160px; }
+.pl-rezumat { margin: 0; }
+.pl-tabel-loc { overflow-x: auto; }
+.pl-tabel { min-width: 980px; }
+.pl-tabel td { vertical-align: top; }
+.pl-tabel input, .pl-tabel textarea { width: 100%; box-sizing: border-box; font: inherit; }
+.pl-tabel td:nth-child(2) { min-width: 170px; }
+.pl-tabel td:nth-child(3) { width: 90px; }
+.pl-tabel td:nth-child(4) { min-width: 240px; }
+.pl-tabel td:nth-child(7) { min-width: 140px; }
+.pl-tabel textarea { resize: vertical; }
+.pl-tabel .pl-ore { width: 64px; }
+.pl-tabel .pl-sapt { white-space: nowrap; min-width: 110px; }
+.pl-tabel .pl-nr { font-weight: 800; text-align: center; }
+.pl-tabel .pl-act { white-space: nowrap; }
+.pl-tabel tr.pl-recap td { background: #f8fafc; }
+.pl-acum { display: inline-block; margin-top: 2px; background: #fef3c7; border-radius: 99px; padding: 0 8px; font-size: .75rem; font-weight: 800; }
+.pl-butoane { flex-wrap: wrap; }
+.pl-lista { margin: 0; padding-left: 18px; display: grid; gap: 4px; }

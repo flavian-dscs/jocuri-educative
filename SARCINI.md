@@ -120,10 +120,16 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
      - limite: 20 de mesaje și 10 cereri pe zi de la o familie, 3 secunde între mesaje; învățătorul poate opri mesajele și scrie
        când răspunde; totul se șterge după 400 de zile (scris și în politica de confidențialitate);
      - nu facem catalog, absențe oficiale sau note: cererea de absență e doar anunțul familiei.
-  2. [ ] Planificarea calendaristică pentru învățători (gata înainte de septembrie 2027).
+  2. [x] Planificarea calendaristică pentru învățători (gata înainte de septembrie 2027).
+     Gata în v134 (nepublicată), pagina „📅 Planificarea calendaristică”. Decizii luate de mine (de arătat lui Flavian și unei
+     învățătoare): coloanele obișnuite (unitate, competențe, conținuturi, ore, săptămână, observații), nu un formular oficial;
+     orele se împart după numărul de lecții; o săptămână de recapitulare și evaluare inițială (de la clasa I) și una de
+     recapitulare finală; „Școala altfel” și „Săptămâna verde” le alege învățătorul pe clasă; editează și profesorii clasei.
+     - [ ] De făcut când apare ordinul pentru 2027–2028: structura anului în `server/calendar.js` (planificarea o ia singură).
+     - [ ] De întrebat o învățătoare: dacă vrea și proiectarea pe unități de învățare (activitățile, resursele, evaluarea).
   3. [ ] Pentru director: calendarul directorului, procesele-verbale CA/CP, dosarul pentru evaluare și RAEI, inventarul anual.
   4. [ ] Apoi: „Povești adevărate” și la școală; apoi încercarea cu desene animate pentru povești.
-- [ ] Mai târziu: planificarea calendaristică (pentru septembrie 2027), calendarul directorului, dosarul pentru evaluare și RAEI,
+- [ ] Mai târziu: calendarul directorului, dosarul pentru evaluare și RAEI,
   procese-verbale CA/CP, achiziții directe, inventarul anual, curs de formare acreditat (cererile online și mesajele către părinți: gata în v134).
 - Reguli: importul în SIIIR doar după documentația oficială; ciornele pe structura încărcată de școală, nu formulare ghicite;
   prețurile concurenților sunt din rezultatele căutării, de verificat înainte de orice ofertă.

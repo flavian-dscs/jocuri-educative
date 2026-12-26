@@ -744,4 +744,27 @@ export default [
       'Butonul plicului e inactiv dacă elevul nu are destui bănuți sau dacă albumul e complet.',
     ],
   },
+  {
+    id: 'clasa-planificare',
+    titlu: 'Cum fac planificarea calendaristică?',
+    roluri: ['profesor', 'director'],
+    pagini: ['/clasa/:id/planificare'],
+    cuvinte: 'planificare calendaristica planificarea anuala unitati de invatare competente specifice continuturi ore saptamana module vacante scoala altfel saptamana verde programa tiparesc excel proiectare an scolar',
+    pasi: [
+      'În meniul **Clasa mea**, la „Lecții și teme”, apăsați **📅 Planificarea calendaristică**.',
+      'O singură dată pe an: la „🗓️ Săptămânile fără ore obișnuite”, alegeți săptămânile „Școala altfel” și „Săptămâna verde”, cum le-a stabilit școala, și apăsați **💾 Salvează săptămânile**.',
+      'Apăsați pe materie. Aplicația propune planificarea: unitățile de învățare din programă, în ordinea lor, competențele specifice, conținuturile, orele și săptămânile.',
+      'Schimbați ce doriți direct în tabel: titlul, competențele, conținuturile, orele, observațiile. Mutați un rând cu ↑ și ↓, ștergeți-l cu 🗑 sau adăugați unul cu **+ Rând nou**.',
+      'Urmăriți rândul de deasupra tabelului: arată câte ore ați planificat din câte are anul. Săptămânile se mută singure când schimbați orele.',
+      'Apăsați **💾 Salvează ciorna** sau, când e gata, **✅ Salvează ca finală**.',
+      'Apăsați **🖨️ Tipărește** pentru varianta de hârtie sau PDF, ori **⬇️ Excel** ca s-o lucrați mai departe în Excel.',
+    ],
+    note: [
+      'Săptămânile vin din structura anului școlar stabilită prin ordinul ministrului: modulele, vacanțele și vacanța intersemestrială aleasă de școală. Rândul cu „📍 acum” arată unde ar trebui să fiți.',
+      'Orele propuse sunt cele din planul-cadru; le puteți schimba la „Ore pe săptămână”. Orele se împart pe unități după câte lecții are fiecare. De la clasa I, prima săptămână e de recapitulare și evaluare inițială; ultima, de recapitulare finală.',
+      'Nu e un formular oficial: coloanele sunt cele obișnuite ale planificării. Dacă școala cere altă formă, descărcați varianta pentru Excel și potriviți-o.',
+      'Cu **↺ Propune din nou** ștergeți ce ați salvat și reveniți la propunerea aplicației.',
+      'Planificarea o pot face învățătorul clasei și profesorii clasei (de exemplu, la limba modernă). Directorul o poate deschide.',
+    ],
+  },
 ];

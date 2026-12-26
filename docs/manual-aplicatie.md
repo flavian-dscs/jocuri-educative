@@ -214,6 +214,18 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v134 (încă nepublicată)
+- **📅 Planificarea calendaristică** (modulul 2 din cele trei cerute pe 26.12.2026). Pagina `/clasa/:id/planificare`, în meniul
+  **Clasa mea** („Lecții și teme”). Lista materiilor clasei (din `curriculum/programe`), cu starea fiecărei planificări
+  (propunerea aplicației, ciornă, ✅ finală). Pentru o materie: tabelul cu coloanele obișnuite (unitatea de învățare, competențele
+  specifice, conținuturile, nr. ore, săptămâna, observațiile), totul editabil, cu ↑ ↓ 🗑 și „+ Rând nou”; deasupra, orele planificate
+  față de cele disponibile. Propunerea: unitățile programei în ordine, orele planului-cadru × săptămânile cu ore, împărțite după
+  numărul de lecții (cel puțin o oră pe unitate); de la clasa I, o săptămână de recapitulare și evaluare inițială la început; la
+  final, o săptămână de recapitulare finală. Săptămânile: din `server/calendar.js` (Ordinul nr. 3194/2026: 36 de săptămâni, 5
+  module), cu vacanța intersemestrială a școlii (nealeasă = prima săptămână posibilă, cu un avertisment) și fără săptămânile
+  „Școala altfel” și „Săptămâna verde” alese pe clasă. „📍 acum” la rândul săptămânii de azi. Tipărirea pe A4 culcat (antet:
+  școala, învățătorul, clasa, disciplina, orele, anul; „Întocmit” și „Avizat”), exportul pentru Excel, „↺ Propune din nou”.
+  Pot edita învățătorul clasei și profesorii clasei. Nu e un formular oficial. Pentru 2027–2028 se adaugă structura anului în
+  `calendar.js` când apare ordinul. Manual: articolul `clasa-planificare`.
 - **💬 Legătura cu părinții** (modulul 1 din cele trei cerute de Flavian pe 26.12.2026: „Legătura învățător–părinte”).
   Pagina clasei `/clasa/:id/legatura` (meniul **Clasa mea**, „Rapoarte și părinți”, cu numărul mesajelor necitite și al cererilor
   noi) are patru file: **📣 Anunțuri** (cu „❗ Important” = confirmare de citire, „👀 Cine nu l-a citit”), **💬 Mesaje** (un fir
