@@ -30,7 +30,10 @@ export async function documentePagina({ params }) {
 export async function primiiPagina({ params }) {
   const b = `/scoala/${params.orgId}`;
   const q = new URLSearchParams(location.search);
-  const tab = TABURI.some(([k]) => k === q.get('t')) ? q.get('t') : 'despre';
+  // documentele proiectului le văd echipa PRIMII și personalul școlii: ceilalți (de ex. învățătorii) nu au filele lor
+  const eu = (await api.get(`/orgs/${params.orgId}/primii/echipa`).catch(() => null))?.eu;
+  const taburi = eu && !eu.vede_documente ? TABURI.filter(([k]) => !['documente', 'cereri'].includes(k)) : TABURI;
+  const tab = taburi.some(([k]) => k === q.get('t')) ? q.get('t') : 'despre';
   const corp = h('div', { class: 'stack' });
   const deseneaza = async () => {
     try {
@@ -45,7 +48,7 @@ export async function primiiPagina({ params }) {
       crumbs: [{ label: 'Școala', href: b }, { label: 'PRIMII' }],
       sub: 'Programul pentru Reușita Învățământului primar prin Măsuri Integrate de Intervenție. Aici, echipa de proiect și învățătorii urmăresc progresul elevilor și al activităților, documentele proiectului și raportarea.',
     }),
-    h('div', { class: 'eval-taburi' }, TABURI.map(([k, t]) => h('a', { class: `btn ${k === tab ? 'btn-primary' : ''}`, href: `${b}/primii?t=${k}`, 'data-link': '' }, t))),
+    h('div', { class: 'eval-taburi' }, taburi.map(([k, t]) => h('a', { class: `btn ${k === tab ? 'btn-primary' : ''}`, href: `${b}/primii?t=${k}`, 'data-link': '' }, t))),
     corp);
 }
 

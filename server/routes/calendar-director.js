@@ -158,7 +158,12 @@ function icsLinie(l) {
 }
 function ics(orgId, numeScoala, ev) {
   const acum = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+Z$/, 'Z');
-  const linii = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//sKOOLplay//Calendarul directorului//RO', 'CALSCALE:GREGORIAN', `X-WR-CALNAME:${icsText(`Calendarul directorului · ${numeScoala}`)}`];
+  const linii = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//sKOOLplay//Calendarul directorului//RO', 'CALSCALE:GREGORIAN', `X-WR-CALNAME:${icsText(`Calendarul directorului · ${numeScoala}`)}`,
+    // fusul orar folosit la DTSTART;TZID (RFC 5545 cere definiția lui): ora României, cu trecerea la ora de vară
+    'BEGIN:VTIMEZONE', 'TZID:Europe/Bucharest',
+    'BEGIN:DAYLIGHT', 'TZOFFSETFROM:+0200', 'TZOFFSETTO:+0300', 'TZNAME:EEST', 'DTSTART:19700329T030000', 'RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU', 'END:DAYLIGHT',
+    'BEGIN:STANDARD', 'TZOFFSETFROM:+0300', 'TZOFFSETTO:+0200', 'TZNAME:EET', 'DTSTART:19701025T040000', 'RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU', 'END:STANDARD',
+    'END:VTIMEZONE'];
   for (const e of ev) {
     const uid = `${e.sursa}-${e.id || icsZi(e.zi)}-${Buffer.from(e.titlu).toString('base64url').slice(0, 24)}@skoolplay-${orgId}`;
     linii.push('BEGIN:VEVENT', `UID:${uid}`, `DTSTAMP:${acum}`);

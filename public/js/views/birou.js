@@ -72,7 +72,7 @@ export async function birouPagina({ params }) {
             { label: 'Telefon', render: (x) => (x.phone ? h('a', { href: `tel:${x.phone}` }, x.phone) : '') },
           ], membri)
         : h('div', { class: 'empty' }, 'Nimeni încă.')),
-    h('p', { class: 'muted small' }, 'Contul dumneavoastră nu are acces la clase, elevi, jocuri sau lecții. Pentru alte rapoarte, scrieți-ne la ', h('a', { href: 'mailto:contact@digitalitysmart.ro' }, 'contact@digitalitysmart.ro'), '.'),
+    ['director', 'superadmin'].includes(info.role) ? null : h('p', { class: 'muted small' }, 'Contul dumneavoastră nu are acces la clase, elevi, jocuri sau lecții. Pentru alte rapoarte, scrieți-ne la ', h('a', { href: 'mailto:contact@digitalitysmart.ro' }, 'contact@digitalitysmart.ro'), '.'),
   );
 }
 

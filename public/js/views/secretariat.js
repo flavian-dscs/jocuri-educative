@@ -290,8 +290,8 @@ export async function adeverinteElevPagina({ params }) {
       h('span', {}, h('b', {}, x.titlu), x.schimbat ? h('span', { class: 'muted small' }, ' · textul școlii') : null))));
     const previz = h('div', { class: 'adev-previz' }, m0().text);
     const emite = async () => {
-      if (!ales.size) return toast('Alegeți cel puțin un elev.', 'err');
-      if (scop.value.trim().length < 3) return toast('Scrieți la ce îi servește adeverința.', 'err');
+      if (!ales.size) return toast('Alegeți cel puțin un elev.', 'error');
+      if (scop.value.trim().length < 3) return toast('Scrieți la ce îi servește adeverința.', 'error');
       const ok = await confirmModal({ title: 'Emit adeverințele?', message: `Se înregistrează ${ales.size} ${ales.size === 1 ? 'adeverință' : 'adeverințe'} în registru, cu numere noi, apoi se deschide tipărirea. Verificați textul înainte de semnare.`, confirmLabel: 'Emit și tipăresc' });
       if (!ok) return;
       const r = await api.post(`/orgs/${orgId}/adeverinte-elevi`, { model, scop: scop.value.trim(), elevi: [...ales] });
@@ -301,7 +301,7 @@ export async function adeverinteElevPagina({ params }) {
       if (aCererii) {
         api.put(`/orgs/${orgId}/cereri/${dinCerere.cerere}`, { stare: 'rezolvata', raspuns: `Adeverința nr. ${aCererii.numar} este gata. O puteți ridica de la secretariat.`, adeverinta_id: aCererii.id })
           .then(() => toast('Cererea familiei e rezolvată: părintele a aflat că poate ridica adeverința.'))
-          .catch((ex) => toast(ex.message, 'err'));
+          .catch((ex) => toast(ex.message, 'error'));
         dinCerere.cerere = null;
         dinCerere.scop = '';
       }

@@ -282,6 +282,14 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     fără service worker (după 3 s spune ce e de făcut); fontul pentru dislexie și contrastul copilului nu se mai aplică în
     zona părintelui; după ștergerea contului, butonul „← Înapoi la început”; la chat, „Salvat ✓” lângă comutator; orele de
     culcare și de trezire se salvează doar dintre cele din listă; exemplul de cod de prieten din manual e ca unul real.
+  - Conducerea și biroul (zona C, 156 de rute citite și 207 de scriere încercate cu 10 roluri: nicio scurgere de date):
+    planificarea salvată a unei materii o schimbă sau o șterge doar cine a făcut-o, profesorul materiei, învățătorul sau
+    directorul (înainte, profesorul de engleză putea șterge planificarea de română); la Salarii, un tabel gol nu mai
+    șterge statul lunii (400); jocurile pentru „Tabla fără internet” (~150 MB) se descarcă singure doar la profesori și
+    director, pe ecran mare, nu pe date mobile (cardul nu mai apare la secretariat și contabilitate); mesajele părinților
+    devin „citite” doar când le deschide învățătorul; dublul clic în Calendarul directorului nu mai face două evenimente;
+    erorile de la Adeverințe apar cu roșu; pe PRIMII, filele de documente apar doar la echipa PRIMII și la personal;
+    calendarul descărcat (.ics) are fusul orar al României; mesajul pentru un fișier prea mare e în română.
   - Mici: fereastra „🚩 Raportează întrebarea” are ✕ și se închide cu Escape; ghidul de pornire nu mai apare peste manual,
     peste o fereastră sau peste un clip (așteaptă să se închidă); Ore remediale: „▶ Pornește la …” cere confirmare înainte
     să creeze evaluarea; pluralele cu „de” („25 de elevi”, „47 de competențe”); tabelul raportului anual încape pe telefon;

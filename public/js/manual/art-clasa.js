@@ -767,7 +767,7 @@ export default [
       'Orele propuse sunt cele din planul-cadru; le puteți schimba la „Ore pe săptămână”. Orele se împart pe unități după câte lecții are fiecare. De la clasa I, prima săptămână e de recapitulare și evaluare inițială; ultima, de recapitulare finală.',
       'Nu e un formular oficial: coloanele sunt cele obișnuite ale planificării. Dacă școala cere altă formă, descărcați varianta pentru Excel și potriviți-o.',
       'Cu **↺ Propune din nou** ștergeți ce ați salvat și reveniți la propunerea aplicației.',
-      'Planificarea o pot face învățătorul clasei și profesorii clasei (de exemplu, la limba modernă). Directorul o poate deschide.',
+      'Planificarea o pot face învățătorul clasei și profesorii clasei (de exemplu, la limba modernă). O planificare salvată o schimbă sau o șterge doar cine a făcut-o, profesorul care predă materia, învățătorul clasei sau directorul; ceilalți profesori ai clasei o pot doar deschide.',
     ],
   },
 ];

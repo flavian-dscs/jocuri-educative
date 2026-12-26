@@ -235,10 +235,12 @@ function createApp() {
     // erorile noastre (HttpError) au mesaje scrise pentru oameni; restul rămân ascunse
     const message =
       status >= 500 && !(err instanceof HttpError) && !err.expose
-        ? 'A apărut o eroare pe server. Încearcă din nou.'
+        ? 'A apărut o eroare pe server. Încercați din nou.'
         : err.type === 'entity.parse.failed'
           ? 'Datele trimise nu sunt valide.'
-          : err.message;
+          : err.type === 'entity.too.large' || status === 413
+            ? 'Fișierul sau textul trimis e prea mare.'
+            : err.message;
     res.status(status).json({ error: message });
   });
 

@@ -142,6 +142,19 @@ test('planificarea în aplicație: cine o vede, salvarea, săptămânile special
     r = await inv('DELETE', `/classes/${c2}/planificare/matematica`);
     assert.equal(r.body.stare, 'propunere');
     assert.notEqual(r.body.randuri[1].titlu, 'Numerele până la 1000 (cu jocuri)');
+
+    // profesorul de engleză al clasei nu schimbă și nu șterge planificarea de matematică a învățătoarei
+    const { hashPassword } = require('../server/auth');
+    const eng = Number(run("INSERT INTO users (email, name, password_hash, must_change_password) VALUES ('engleza@scoala-demo.ro', 'Prof. Engleză', ?, 0)", hashPassword('demo1234')).lastInsertRowid);
+    run("INSERT INTO org_members (org_id, user_id, role) VALUES (?, ?, 'profesor')", org, eng);
+    run("INSERT INTO class_teachers (class_id, user_id, subject) VALUES (?, ?, 'Limba engleză')", c2, eng);
+    const profEng = await login('engleza@scoala-demo.ro');
+    const gata = (await inv('GET', `/classes/${c2}/planificare/matematica`)).body;
+    assert.equal((await inv('PUT', `/classes/${c2}/planificare/matematica`, { ore_sapt: gata.ore_sapt || 4, randuri: gata.randuri, stare: 'finala' })).status, 200);
+    assert.equal((await profEng('GET', `/classes/${c2}/planificare/matematica`)).status, 200, 'o vede');
+    assert.equal((await profEng('DELETE', `/classes/${c2}/planificare/matematica`)).status, 403, 'nu o șterge');
+    assert.equal((await profEng('PUT', `/classes/${c2}/planificare/matematica`, { ore_sapt: 4, randuri: [], stare: 'ciorna' })).status, 403, 'nu o schimbă');
+    assert.equal((await inv('GET', `/classes/${c2}/planificare/matematica`)).body.stare, 'finala');
   } finally {
     server.close();
   }

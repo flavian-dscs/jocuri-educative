@@ -368,7 +368,9 @@ router.get('/classes/:id/legatura', (req, res) => {
 router.get('/classes/:id/legatura/elevi/:sid', (req, res) => {
   const cls = clasaMesaje(req);
   const s = elevulClasei(cls, req.params.sid);
-  run("UPDATE lp_mesaje SET citit_la = datetime('now') WHERE student_id = ? AND din = 'familie' AND citit_la IS NULL", s.id);
+  // mesajele familiei devin „citite” doar când le deschide învățătorul/dirigintele (sau, la o clasă fără el, oricine o
+  // conduce): un alt profesor al clasei care se uită la fir nu le scoate din „noi” ale învățătoarei
+  if (!cls.homeroom_user_id || cls.homeroom_user_id === req.user.id) run("UPDATE lp_mesaje SET citit_la = datetime('now') WHERE student_id = ? AND din = 'familie' AND citit_la IS NULL", s.id);
   res.json({ elev: { id: s.id, nume: numeElev(s), are_link: !!s.parent_token }, mesaje: firul(s.id), cereri: all(`${CERERE_SQL} WHERE c.student_id = ? ORDER BY c.id DESC LIMIT 30`, s.id).map(cerereOut) });
 });
 

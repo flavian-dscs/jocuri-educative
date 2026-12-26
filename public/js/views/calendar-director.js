@@ -95,7 +95,13 @@ export async function calendarDirectorPagina({ params }) {
       body: f.corp,
       actions: [
         h('button', { class: 'btn', onclick: () => m.close() }, 'Renunță'),
-        h('button', { class: 'btn btn-primary', onclick: async () => { if (await f.salveaza()) m.close(); } }, '💾 Salvează'),
+        // dublul clic nu face două evenimente: butonul e oprit cât se salvează
+        h('button', { class: 'btn btn-primary', onclick: async (ev) => {
+          const b = ev.currentTarget;
+          if (b.disabled) return;
+          b.disabled = true;
+          try { if (await f.salveaza()) m.close(); } finally { b.disabled = false; }
+        } }, '💾 Salvează'),
       ],
     });
   }

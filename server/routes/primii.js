@@ -42,7 +42,7 @@ router.get('/orgs/:orgId/primii/echipa', (req, res) => {
   res.json({
     roluri: ROLURI,
     pot_edita: conduce,
-    eu: { in_echipa: inEchipa(req.user, orgId), roluri: roluriUser(orgId, req.user.id) },
+    eu: { in_echipa: inEchipa(req.user, orgId), vede_documente: inEchipa(req.user, orgId) || ePersonal(req.user, orgId), roluri: roluriUser(orgId, req.user.id) },
     membri: membri.map((m) => ({ id: m.id, nume: m.name, email: conduce ? m.email : undefined, rol_scoala: m.role, roluri: roluri.get(m.id) || [] })),
   });
 });

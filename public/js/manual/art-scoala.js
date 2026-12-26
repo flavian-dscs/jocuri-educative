@@ -287,7 +287,7 @@ export default [
       'Așteptați până când scrie că jocurile sunt descărcate pe acest dispozitiv.',
     ],
     note: [
-      'Platforma descarcă jocurile și singură, în fiecare zi, dacă o deschideți o dată cu internet pe acel calculator.',
+      'Platforma descarcă jocurile și singură, în fiecare zi, dacă o deschideți o dată cu internet pe acel calculator (doar pe un calculator sau un ecran mare, nu pe telefon și nu pe date mobile; sunt aproximativ 150 MB). Pe telefon le puteți descărca doar cu butonul.',
       'Fără internet merg clasele și jocurile deschise înainte pe acel calculator, cu întrebările lor. Rezultatele, bănuții și XP-ul se salvează singure când revine internetul.',
       'Rapoartele, temele și paginile noi au nevoie de internet.',
       'Când pică internetul, în bara de sus apare „📴 Fără internet: jocurile merg, rezultatele se salvează mai târziu”.',

@@ -32,6 +32,12 @@ De hotărât de Flavian (nu le schimb până nu spune):
   schimbare în `render.yaml`: doar cu OK-ul tău.
 - [ ] **Cât păstrăm datele** (răspunsurile din jocuri, notificările vechi, jurnalul): propunerea, 2 ani pentru răspunsuri,
   1 an pentru notificări; trebuie trecută și în politica de confidențialitate.
+- [ ] **PRIMII „🤖 Documente generate”**: pe paginile școlii scrie „cu ajutorul inteligenței artificiale”, iar regula e că
+  școlile nu văd butoane AI (singura excepție: raportul zilei). Schimbăm textul (de ex. „📄 Documente pregătite de echipă”)
+  sau rămâne așa?
+- [ ] **Ce poate face orice profesor al clasei**: setările planificării („Școala altfel”, „Săptămâna verde”) și trimiterea
+  Raportului zilei merg pentru orice profesor al clasei (nu doar pentru învățătoare). Le lăsăm sau le restrângem la
+  învățător și director?
 - [ ] **Cufărul treptat la lansare**: copiii care au jucat deja toate jocurile în perioada de test le-ar pierde la
   `CUFAR_TREPTAT=1`. Propunerea: conturile existente rămân cu toate jocurile deschise, doar cele noi încep treptat.
 

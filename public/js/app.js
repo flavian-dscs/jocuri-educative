@@ -350,7 +350,11 @@ async function render() {
   }
   if (!state.user.acord) return root.replaceChildren(acordPage());
   if (path === '/' || path === '/autentificare' || path === '/schimba-parola') return navigate(homePath(), { replace: true });
-  if (!state.user.is_superadmin) (pregatesteAutomat(), pastreazaClasele(), ghidLaPrimaIntrare(state.user.id), pornesteContor(() => state.orgId));
+  // jocurile pentru „Tabla fără internet” (~150 MB) se descarcă singure doar la cine predă (profesori, director),
+  // pe un ecran mare (tabla, laptopul): nu pe telefonul secretarei sau al contabilei
+  const preda = state.orgs?.some((o) => ['profesor', 'director'].includes(o.role));
+  const ecranMare = matchMedia('(min-width: 900px) and (pointer: fine), (min-width: 1200px)').matches;
+  if (!state.user.is_superadmin) ((preda && ecranMare) && pregatesteAutomat(), pastreazaClasele(), ghidLaPrimaIntrare(state.user.id), pornesteContor(() => state.orgId));
 
   const r = match(path);
   if (r?.params.orgId) setOrg(Number(r.params.orgId));
@@ -1044,7 +1048,7 @@ function profilePage() {
       card('Date personale', form),
       card('Schimbă parola', passwordForm()),
     ),
-    u.is_superadmin ? null : card('📴 Tabla fără internet', cardFaraInternet()),
+    u.is_superadmin || !state.orgs?.some((o) => ['profesor', 'director'].includes(o.role)) ? null : card('📴 Tabla fără internet', cardFaraInternet()),
     state.orgs.length
       ? card(
           'Școlile mele',

@@ -10,7 +10,7 @@ const express = require('express');
 const fs = require('fs');
 const path = require('path');
 const { db, one, all, run, log } = require('../db');
-const { HttpError, requireUser, getClassOr404, requireClassAccess } = require('../auth');
+const { HttpError, requireUser, getClassOr404, requireClassAccess, classRights } = require('../auth');
 const { className } = require('../domain');
 const C = require('../calendar');
 const { str, int, oneOf } = require('../validate');
@@ -264,6 +264,7 @@ router.put('/classes/:id/planificare/:materie', (req, res) => {
   const anNume = anDin(req.body?.an);
   const p = programa(cls.grade, req.params.materie);
   if (!p) throw new HttpError(404, 'Nu avem programa acestei materii pentru clasa aceasta.');
+  requirePlanMaterie(req.user, cls, p.materie, anNume, p.disciplina);
   const oreSapt = int(req.body?.ore_sapt, 'Orele pe săptămână', { min: 1, max: 10 });
   const randuri = curata(req.body?.randuri);
   const stare = oneOf(req.body?.stare ?? 'ciorna', 'Starea', ['ciorna', 'finala']);
@@ -274,11 +275,28 @@ router.put('/classes/:id/planificare/:materie', (req, res) => {
   res.json(detaliu(cls, anNume, p.materie));
 });
 
+/**
+ * Cine poate schimba sau șterge planificarea unei materii deja salvate: învățătorul/dirigintele, directorul,
+ * cine a salvat-o, sau profesorul care predă acea materie la clasă. Ceilalți profesori ai clasei o văd, dar nu o schimbă
+ * (ca profesorul de engleză să nu poată șterge planificarea de română a învățătoarei).
+ */
+const fara = (t) => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+function requirePlanMaterie(user, cls, materie, anNume, disciplina) {
+  requireClassAccess(user, cls);
+  if (classRights(user, cls).manage) return;
+  const x = one('SELECT updated_by FROM plan_cal WHERE class_id = ? AND materie = ? AND an = ?', cls.id, materie, anNume);
+  if (!x || x.updated_by === user.id) return;
+  const sub = fara(one('SELECT subject FROM class_teachers WHERE class_id = ? AND user_id = ?', cls.id, user.id)?.subject);
+  const d = fara(disciplina);
+  if (sub && d && (d.includes(sub) || sub.includes(d) || sub.includes(fara(materie)))) return;
+  throw new HttpError(403, 'Planificarea acestei materii o poate schimba doar cine o predă, învățătorul clasei sau directorul.');
+}
+
 // „Propune din nou”: șterge planificarea salvată, rămâne propunerea aplicației
 router.delete('/classes/:id/planificare/:materie', (req, res) => {
   const cls = getClassOr404(req.params.id);
-  requireClassAccess(req.user, cls);
   const anNume = anDin(req.query.an);
+  requirePlanMaterie(req.user, cls, req.params.materie, anNume, programa(cls.grade, req.params.materie)?.disciplina);
   run('DELETE FROM plan_cal WHERE class_id = ? AND materie = ? AND an = ?', cls.id, req.params.materie, anNume);
   res.json(detaliu(cls, anNume, req.params.materie));
 });
