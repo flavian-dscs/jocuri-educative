@@ -626,6 +626,7 @@ async function zonaParinte(mesajSus) {
         h('div', { class: 'act' },
           h('button', { class: 'btn-mic', onclick: () => promisiuneParinte(c) }, c.promisiune ? `${c.promisiune.emoji} ${c.promisiune.adunate}/${c.promisiune.tinta} ⭐` : '🎁 Promisiunea'),
           h('button', { class: 'btn-mic', onclick: () => raportParinte(c) }, '📊 Săptămâna'),
+          c.scoala ? h('a', { class: 'btn-mic', href: c.scoala.pagina, target: '_blank', rel: 'noopener', style: { textDecoration: 'none' }, title: 'Anunțurile școlii, mesajele cu învățătorul și cererile (învoire, absență, adeverință)' }, '🏫 Școala', c.scoala.noi ? h('b', { class: 'f-nr' }, c.scoala.noi) : null) : null,
           c.rapoarte_anuale ? h('button', { class: 'btn-mic', title: 'Raportul anual de evaluare, trimis de învățător', onclick: () => raportAnualParinte(c) }, '📋 Raportul anual') : null,
           c.en_de_corectat != null ? h('button', { class: 'btn-mic', title: 'Testele de antrenament pentru Evaluarea Națională: rezultatele și corectarea cu baremul', onclick: () => modul('en').then((M) => M.enParinte(c, ctxEn(c))) }, '📝 Evaluarea Națională', c.en_de_corectat ? h('b', { class: 'f-nr' }, c.en_de_corectat) : null) : null,
           h('button', { class: 'btn-mic', onclick: () => modul('povesti').then((P) => P.noapteBunaParinte(ctxNoapte(), { copilId: c.id })) }, '🌙 Noapte bună'),
@@ -2146,6 +2147,19 @@ async function incarcaMesaje(cardNotif) {
   const element = (n) => {
     const x = n.data;
     if (n.kind === 'desen') return mesajDesen(n, cand);
+    if (n.kind === 'scoala') {
+      const copil = EU.copii.find((c) => c.id === n.student_id);
+      return h('div', { class: `f-notif ${n.citita ? '' : 'noua'}` },
+        h('button', { onclick: () => {
+          if (!n.citita) api('/notificari/citite', { ids: [n.id] }).then((r) => (EU.necitite = r.necitite)).catch(() => {});
+          n.citita = true;
+          if (copil?.scoala) window.open(copil.scoala.pagina, '_blank', 'noopener');
+          incarcaMesaje(cardNotif);
+        } },
+          h('span', { class: 'ic' }, '🏫'),
+          h('span', { class: 't' }, h('b', {}, n.title), h('small', {}, `${x.text || ''} · ${cand(n.created_at)}`)),
+          h('span', {}, '')));
+    }
     if (n.kind === 'premium') {
       return h('div', { class: `f-notif ${n.citita ? '' : 'noua'}` },
         h('button', { onclick: () => {

@@ -267,16 +267,20 @@ export async function adeverinteElevPagina({ params }) {
   const corp = h('div', {});
   const ales = new Set();
   let model = 'elev';
+  // venit din „💬 Legătura cu părinții”: elevul și scopul din cererea familiei; după emitere, cererea se rezolvă singură
+  const q = new URLSearchParams(location.search);
+  const dinCerere = { elev: Number(q.get('elev')) || null, scop: q.get('scop') || '', cerere: Number(q.get('cerere')) || null };
+  if (dinCerere.elev) ales.add(dinCerere.elev);
 
   async function incarca() {
     const d = await api.get(`/orgs/${orgId}/adeverinte-elevi`);
     const m0 = () => d.modele.find((x) => x.cheie === model) || d.modele[0];
-    const scop = h('input', { value: m0().scop, placeholder: 'de exemplu: medicul de familie, angajator, bursă…' });
-    const numar = h('b', {}, '0');
+    const scop = h('input', { value: dinCerere.scop || m0().scop, placeholder: 'de exemplu: medicul de familie, angajator, bursă…' });
+    const numar = h('b', {}, String(ales.size));
     const actualizeaza = () => { numar.textContent = String(ales.size); };
     const clase = h('div', { class: 'adev-clase' }, d.clase.map((c) => {
       const boxes = c.elevi.map((e) => h('input', { type: 'checkbox', checked: ales.has(e.id), onchange: (ev) => { ev.target.checked ? ales.add(e.id) : ales.delete(e.id); actualizeaza(); } }));
-      return h('details', { class: 'adev-clasa' },
+      return h('details', { class: 'adev-clasa', open: c.elevi.some((e) => e.id === dinCerere.elev && ales.has(e.id)) },
         h('summary', {}, h('b', {}, c.nume), h('span', { class: 'muted small' }, ` · ${c.elevi.length} elevi`),
           h('button', { class: 'btn btn-sm', type: 'button', onclick: (ev) => { ev.preventDefault(); const toti = c.elevi.every((e) => ales.has(e.id)); c.elevi.forEach((e, i) => { toti ? ales.delete(e.id) : ales.add(e.id); boxes[i].checked = !toti; }); actualizeaza(); } }, 'toată clasa')),
         h('div', { class: 'adev-elevi' }, c.elevi.map((e, i) => h('label', { class: 'adev-elev' }, boxes[i], e.nume))));
@@ -293,6 +297,14 @@ export async function adeverinteElevPagina({ params }) {
       const r = await api.post(`/orgs/${orgId}/adeverinte-elevi`, { model, scop: scop.value.trim(), elevi: [...ales] });
       ales.clear();
       toast(`${r.adeverinte.length === 1 ? `Adeverința are nr. ${r.adeverinte[0].numar}` : `Numerele ${r.adeverinte[0].nr}–${r.adeverinte.at(-1).nr}`}.`);
+      const aCererii = dinCerere.cerere && r.adeverinte.find((a) => a.student_id === dinCerere.elev);
+      if (aCererii) {
+        api.put(`/orgs/${orgId}/cereri/${dinCerere.cerere}`, { stare: 'rezolvata', raspuns: `Adeverința nr. ${aCererii.numar} este gata. O puteți ridica de la secretariat.`, adeverinta_id: aCererii.id })
+          .then(() => toast('Cererea familiei e rezolvată: părintele a aflat că poate ridica adeverința.'))
+          .catch((ex) => toast(ex.message, 'err'));
+        dinCerere.cerere = null;
+        dinCerere.scop = '';
+      }
       tiparesteAdeverinte(r);
       incarca();
     };

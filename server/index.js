@@ -141,6 +141,7 @@ function createApp() {
   const adeverinta = require('./adeverinta');
   app.use('/api', adeverinta.pub); // fără cont: verificarea unei adeverințe după cod
   app.use('/api', require('./routes/secretariat').pub); // fără cont: verificarea unei adeverințe de elev după cod (fără date despre elev)
+  app.use('/api', require('./routes/legatura').pub); // fără cont (linkul pentru părinți): anunțuri, mesaje și cereri către școală
   app.use('/api', adeverinta.prof);
   const scoli = require('./scoli');
   app.use('/api', scoli.pub); // fără cont: lista școlilor, „Încercați gratuit”, linkul de invitație al colegului
@@ -174,6 +175,7 @@ function createApp() {
   const secretariat = require('./routes/secretariat');
   app.use('/api', secretariat.router); // 📒 registrul de intrări-ieșiri și adeverințele elevilor (director, secretariat)
   app.use('/api', require('./routes/raport-invatare').router); // 📊 raportul învățării pentru director (consiliu și inspectorat)
+  app.use('/api', require('./routes/legatura').router); // 💬 legătura cu părinții: anunțuri, mesaje, cereri (învățător, director, secretariat)
   app.use('/api', require('./routes/documente-birou').router); // 🗄️ documentele biroului (state de plată, contracte, decizii…)
   app.use('/api', require('./routes/pontaj').router); // ⏱️ pontajul (profesori, personal de proiect, secretariat, contabilitate)
   app.use('/api', require('./routes/rapoarte').router); // 📊 rapoarte pentru contabilitate: pe luni și pe proiect (CSV, de tipărit)

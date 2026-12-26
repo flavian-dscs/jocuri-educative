@@ -345,6 +345,30 @@ export default [
 
   // ---------------------------------------------------------------- Părinți
   {
+    id: 'elevi-legatura-parinti',
+    titlu: 'Cum comunic cu părinții: anunțuri, mesaje și cereri?',
+    roluri: ['profesor', 'director'],
+    pagini: ['/clasa/:id/legatura'],
+    cuvinte: 'parinti parinte familie familii mesaj mesaje anunt anunturi sedinta cerere cereri invoire absenta absente motivare scutire adeverinta discutie intalnire comunicare whatsapp confirmare citit notificare legatura',
+    pasi: [
+      'În meniul **Clasa mea**, la „Rapoarte și părinți”, apăsați **💬 Legătura cu părinții**. Numărul roșu din meniu arată mesajele necitite și cererile noi.',
+      'Pentru un anunț: la fila **📣 Anunțuri**, scrieți titlul și textul. Bifați „❗ Important” dacă vreți ca familiile să confirme că l-au citit, apoi apăsați **📣 Trimite anunțul**.',
+      'Sub fiecare anunț vedeți câte familii l-au citit. Apăsați **👀 Cine nu l-a citit** ca să vedeți numele.',
+      'Pentru mesaje: la fila **💬 Mesaje**, apăsați pe numele elevului. Discuțiile cu mesaje necitite sunt primele. Scrieți răspunsul și apăsați **➤ Trimite**.',
+      'Pentru cereri: la fila **📝 Cereri** vedeți anunțurile de absență, cererile de învoire, cererile pentru o discuție și altele. Scrieți răspunsul în căsuță și apăsați **✅ Rezolvată**, **⏳ În lucru** sau **✋ Nu se poate**.',
+      'Dacă o cerere ține de secretariat (de exemplu un transfer), apăsați **➡️ La secretariat**. Ce ați scris în căsuță ajunge la secretariat ca notă.',
+      'La fila **⚙️ Setări** alegeți dacă familiile vă pot scrie mesaje și scrieți când răspundeți (de exemplu „în zilele de școală, între 8 și 16”). Apăsați **💾 Salvează**.',
+    ],
+    note: [
+      'Familiile scriu de pe pagina părinților, cu linkul din **📬 Raport pentru părinți**, sau din aplicația pentru familii (butonul 🏫 Școala de la copil, în zona părintelui). Pagina arată câte familii au linkul.',
+      'Doar adulți: copiii nu văd și nu scriu nimic aici.',
+      'Mesajele și cererile le văd învățătorul clasei și profesorii clasei. Directorul le vede doar dacă clasa nu are învățător. Anunțurile le trimit învățătorul și directorul.',
+      'Familiile din aplicație primesc o notificare pe telefon și un email (dacă nu le-au oprit). Cele care au doar linkul văd noutățile când îl deschid.',
+      'Cererile de adeverință ajung direct la secretariat. Cererile nu sunt formulare oficiale: hotărâți după regulamentul școlii. Actul medical se predă tot pe hârtie.',
+      'Familia poate trimite cel mult 20 de mesaje și 10 cereri pe zi. Mesajele, anunțurile și cererile se șterg singure după 400 de zile.',
+    ],
+  },
+  {
     id: 'elevi-raport-parinti',
     titlu: 'Cum trimit părinților raportul săptămânii?',
     roluri: ['profesor', 'director'],

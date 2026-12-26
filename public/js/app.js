@@ -31,6 +31,7 @@ import { primiiPagina, documentePagina } from './views/primii.js';
 import { birouPagina, pontajPagina, documenteBirouPagina } from './views/birou.js';
 import { registruPagina, adeverinteElevPagina } from './views/secretariat.js';
 import { raportInvatarePagina } from './views/raport-invatare.js';
+import { legaturaClasaPagina, legaturaScoalaPagina } from './views/legatura.js';
 import { pcoPagina } from './views/pco.js';
 import { alopPagina } from './views/alop.js';
 import { cabPagina } from './views/cab.js';
@@ -104,6 +105,7 @@ const routes = [
   ['/scoala/:orgId/adeverinte-elevi', adeverinteElevPagina],
   ['/scoala/:orgId/raport-ir', raportIrPagina],
   ['/scoala/:orgId/raport-invatare', raportInvatarePagina],
+  ['/scoala/:orgId/legatura', legaturaScoalaPagina],
   ['/scoala/:orgId/raport-en', raportEnPagina],
   ['/clasa/:id', classroom.classPage],
   ['/clasa/:id/joaca/:gameId', classroom.playPage],
@@ -124,6 +126,7 @@ const routes = [
   ['/clasa/:id/literatie', literatiePagina],
   ['/clasa/:id/evaluare-nationala', evaluareNationalaPagina],
   ['/clasa/:id/evaluare-finala', evaluareFinalaPagina],
+  ['/clasa/:id/legatura', legaturaClasaPagina],
   ['/clasa/:id/raport-anual', raportCpPagina],
   ['/clasa/:id/sedinta', sedintaClasa],
   ['/elev/:id/sedinta', sedintaElev],
@@ -381,6 +384,14 @@ function badgeCereriPrimii(link) {
   }).catch(() => {});
   return link;
 }
+// 💬 Legătura cu părinții: mesaje necitite și cereri noi (în clasă) sau cereri noi pentru secretariat (în școală)
+function badgeLegatura(link, url) {
+  api.get(url).then((r) => {
+    link.querySelector('.nav-badge')?.remove();
+    if (r.noi > 0) link.append(h('span', { class: 'nav-badge', title: `${r.noi} noi` }, String(r.noi)));
+  }).catch(() => {});
+  return link;
+}
 function badgeRaportari(link) {
   puneNumar(link);
   api.get('/platform/intrebari-raportate/numar').then((r) => ((raportariNoi = r.noi), puneNumar(link))).catch(() => {});
@@ -483,6 +494,7 @@ function layout(main, path, routeOrgId) {
                 role !== 'proiect' ? navLink(`${base}/documente-birou`, '🗄️', 'Documentele biroului') : null,
                 role === 'secretariat' ? navLink(`${base}/registru`, '📒', 'Registrul de intrări-ieșiri') : null,
                 role === 'secretariat' ? navLink(`${base}/adeverinte-elevi`, '📄', 'Adeverințe pentru elevi') : null,
+                role === 'secretariat' ? badgeLegatura(navLink(`${base}/legatura`, '💬', 'Cereri de la părinți'), `/orgs/${orgId}/legatura/noi`) : null,
               ]),
               role !== 'proiect' ? grupContabilitate() : null,
               navLink(`${base}/documente`, '📁', 'Documentele proiectului'),
@@ -499,6 +511,7 @@ function layout(main, path, routeOrgId) {
               isAdmin ? navLink(`${base}/raport-ir`, '📈', 'Raportul ÎR') : null,
               isAdmin ? navLink(`${base}/raport-en`, '🏁', 'Raportul EN') : null,
               navLink(`${base}/raport-invatare`, '🧭', 'Raportul învățării'),
+              isAdmin ? badgeLegatura(navLink(`${base}/legatura`, '💬', 'Legătura cu părinții'), `/orgs/${orgId}/legatura/noi`) : null,
               isAdmin ? navLink(`${base}/jurnal`, '📜', 'Jurnal') : null,
               // profesorii: doar pontajul și plata cu ora (un singur link în grup = linkul simplu, fără titlu)
               grup('birou', '🗂️', 'Biroul școlii', [
@@ -641,6 +654,7 @@ function meniuClasa(orgId, path, navLink) {
       navLink(`${b}/remediere`, '🧩', 'Ore remediale (ÎR)'),
       navLink(`${b}/literatie`, '📖', 'Literație'),
       titlu('Rapoarte și părinți'),
+      badgeLegatura(navLink(`${b}/legatura`, '💬', 'Legătura cu părinții'), `/classes/${id}/legatura/noi`),
       navLink(`${b}/raport`, '📊', 'Ce le e greu'),
       navLink(`${b}/greseli`, '🧭', 'Harta greșelilor'),
       c && (c.grade === 0 || c.grade === 1) ? navLink(`${b}/raport-anual`, '📋', c.grade === 1 ? 'Raportul anual (clasa I)' : 'Raportul anual (CP)') : null,

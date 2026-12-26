@@ -372,4 +372,25 @@ export default [
       'Dacă apare „Aplicația se actualizează chiar acum”, instalăm o versiune nouă (durează cam un minut). Aplicația reîncearcă singură câteva secunde; dacă mesajul rămâne, apăsați „🔄 Încearcă din nou” peste un minut. Nu se pierde nimic din ce a lucrat copilul.',
     ],
   },
+  {
+    id: 'familie-scoala',
+    titlu: 'Cum îi scriu învățătorului sau trimit o cerere (absență, învoire, adeverință)?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'scoala invatator invatatoare mesaj mesaje scriu anunt anunturi sedinta cerere invoire absenta lipseste bolnav motivare adeverinta discutie intalnire secretariat raspuns',
+    pasi: [
+      'În zona părintelui, la copilul legat de clasa de la școală, apăsați **🏫 Școala**. Se deschide pagina părinților, la partea „Școala”. (Cine are doar linkul de la învățător o găsește pe aceeași pagină.)',
+      'La „📣 Anunțuri” citiți anunțurile clasei și ale școlii. La cele importante apăsați **✅ Am citit (confirm)**: învățătorul vede că ați aflat.',
+      'Ca să-i scrieți învățătorului: la „💬 Mesaje”, scrieți mesajul și, dacă vreți, semnătura (de exemplu „mama lui Andrei”). Apăsați **➤ Trimite**.',
+      'Pentru o cerere: la „📝 Cereri către școală”, alegeți felul ei (anunț de absență, cerere de învoire, o discuție cu învățătorul, adeverință de elev sau altă cerere). La absență și învoire alegeți zilele.',
+      'Scrieți motivul pe scurt și apăsați **➤ Trimite cererea**. Răspunsul apare sub cerere, iar starea arată dacă e nouă, în lucru, rezolvată sau nu se poate.',
+    ],
+    note: [
+      'Când învățătorul sau școala vă scrie, primiți o notificare în aplicație și pe telefon (dacă sunt pornite) și un email (dacă nu l-ați oprit).',
+      'Mesajele le văd doar învățătorul și profesorii clasei. Copilul nu vede mesajele și nu poate scrie.',
+      'Cererea de adeverință ajunge la secretariat. Adeverința o ridicați de la secretariat, semnată și ștampilată.',
+      'Cererile nu înlocuiesc actele cerute de regulamentul școlii (de exemplu actul medical, care se predă învățătorului).',
+      'Puteți trimite cel mult 20 de mesaje și 10 cereri pe zi. Mesajele și cererile se șterg după 400 de zile.',
+    ],
+  },
 ];

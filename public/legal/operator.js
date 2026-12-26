@@ -8,7 +8,7 @@ const OPERATOR = {
   email: 'contact@digitalitysmart.ro',
   telefon: '+40 748 089 687',
   site: 'https://www.digitalitysmart.ro',
-  actualizat: '24 decembrie 2026',
+  actualizat: '26 decembrie 2026',
 };
 document.querySelectorAll('[data-op]').forEach((el) => {
   const v = OPERATOR[el.dataset.op];

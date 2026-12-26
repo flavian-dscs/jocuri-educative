@@ -17,6 +17,14 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 134,
+    puncte: [
+      '💬 **Legătura cu părinții** (în meniul **Clasa mea**, la „Rapoarte și părinți”): trimiteți anunțuri clasei, cu confirmarea de citire la cele importante, și vedeți cine nu le-a citit. Răspundeți la mesajele familiilor, pe fiecare elev, și rezolvați cererile lor: anunț de absență, cerere de învoire, o discuție cu învățătorul. Numărul roșu din meniu arată ce e nou. La **⚙️ Setări** alegeți dacă familiile vă pot scrie și când răspundeți.',
+      '👪 **Pentru familii**: pe pagina părinților (linkul de la învățător) e partea nouă **Școala**, cu anunțurile, mesajele cu învățătorul și cererile către școală. În aplicația pentru familii, la copil, butonul **🏫 Școala** duce acolo și arată câte lucruri noi sunt. Familia primește notificare și email la fiecare anunț și răspuns. Copiii nu văd nimic din toate acestea.',
+      '🏫 **Pentru director și secretariat**: directorul trimite anunțuri pentru toată școala (meniu → **💬 Legătura cu părinții**). Cererile de adeverință ajung la secretariat (**🗂️ Biroul școlii** → **💬 Cereri de la părinți**). Cu **📄 Fă adeverința** se deschide pagina adeverințelor cu elevul ales, iar după tipărire familia află singură că adeverința e gata. Învățătorul poate trimite orice cerere mai departe, la secretariat.',
+    ],
+  },
+  {
     versiune: 133,
     puncte: [
       '📒 **Registrul de intrări-ieșiri** (secretariatul și directorul, la **🗂️ Biroul școlii**): un rând pentru fiecare document intrat sau ieșit, cu numărul pus automat, numerotare continuă pe an (sau de la numărul la care a ajuns registrul de hârtie), căutare, termene pe panoul biroului, legătura cu documentul scanat și cu răspunsul, tipărirea pe lună sau pe an și exportul pentru Excel. Nimic nu se șterge: un număr greșit se anulează, cu motivul scris.',

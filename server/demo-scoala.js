@@ -925,6 +925,31 @@ function creeaza() {
       }
       familii.push({ elev: one('SELECT * FROM students WHERE id = ?', e.id), parinte: one('SELECT * FROM parents WHERE id = ?', pid), clasa: one('SELECT * FROM classes WHERE id = ?', c.id) });
     }
+    // ---------- 💬 legătura cu părinții: un anunț al școlii, anunțurile clasei, mesaje și cereri (de probă) ----------
+    require('./routes/legatura'); // tabelele
+    const anuntScoala = Number(run('INSERT INTO lp_anunturi (org_id, class_id, titlu, text, important, created_by, created_at) VALUES (?, NULL, ?, ?, 1, ?, ?)', org,
+      'Vacanța de iarnă', 'Cursurile se încheie vineri. Revenim la școală luni, 11 ianuarie. Vă dorim sărbători liniștite!', director, laOra(zileInUrma(3), 10)).lastInsertRowid);
+    for (const f of familii) {
+      const c = clase.find((x) => x.id === f.clasa.id);
+      const altii = c.elevi.slice(1);
+      const aid = Number(run('INSERT INTO lp_anunturi (org_id, class_id, titlu, text, important, created_by, created_at) VALUES (?, ?, ?, ?, 0, ?, ?)', org, c.id,
+        'Serbarea de Crăciun', 'Serbarea clasei este joi, la ora 11:00, în sala de festivități. Copiii vin îmbrăcați în alb, iar părinții sunt bineveniți.', c.inv, laOra(zileInUrma(6), 15)).lastInsertRowid);
+      for (const e of [c.elevi[0], ...altii.slice(0, 15)]) run('INSERT OR IGNORE INTO lp_anunt_citit (anunt_id, student_id, at) VALUES (?, ?, ?)', aid, e.id, laOra(zileInUrma(5), 19));
+      for (const e of altii.slice(0, 12)) run('INSERT OR IGNORE INTO lp_anunt_citit (anunt_id, student_id, at) VALUES (?, ?, ?)', anuntScoala, e.id, laOra(zileInUrma(2), 20));
+      const prenume = c.elevi[0].first;
+      const mesaj = (e, din, text, zile, ora, citit = true) => run(
+        'INSERT INTO lp_mesaje (student_id, class_id, din, user_id, semnatura, text, citit_la, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+        e.id, c.id, din, din === 'scoala' ? c.inv : null, din === 'familie' ? `Părintele lui ${e.first}` : '', text, citit ? laOra(zileInUrma(zile), ora + 1) : null, laOra(zileInUrma(zile), ora));
+      mesaj(c.elevi[0], 'familie', `Bună ziua! ${prenume} a lucrat acasă la înmulțire și i-a plăcut mult. Ce ne recomandați să exersăm în vacanță?`, 4, 19);
+      mesaj(c.elevi[0], 'scoala', 'Bună seara! Mă bucur. În vacanță, 10 minute pe zi de citit cu voce tare și drumul de acasă ajung. Vă mulțumesc!', 3, 8);
+      mesaj(altii[2], 'familie', 'Bună ziua! Mâine ajungem cu 15 minute mai târziu, avem o programare. Mulțumesc!', 0, 7, false);
+      const cerere = (e, tip, catre, text, stare, raspuns, zile, de = null, pana = null) => run(
+        'INSERT INTO lp_cereri (org_id, student_id, class_id, tip, catre, de, pana, text, semnatura, stare, raspuns, raspuns_de, raspuns_la, vazut_familie, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+        org, e.id, c.id, tip, catre, de, pana, text, `Părintele lui ${e.first}`, stare, raspuns, raspuns ? (catre === 'secretariat' ? secretara : c.inv) : null, raspuns ? laOra(zileInUrma(Math.max(0, zile - 1)), 12) : null, raspuns ? 1 : 0, laOra(zileInUrma(zile), 20));
+      cerere(altii[4], 'absenta', 'invatator', 'Are febră și rămâne acasă. Aducem scutirea de la medic când revine.', 'rezolvata', 'Însănătoșire grabnică! Vă trimit tema prin aplicație.', 8, ziIso(zileInUrma(8)), ziIso(zileInUrma(7)));
+      cerere(altii[6], 'invoire', 'invatator', 'Plecăm la bunici pentru sărbători și am vrea să plecăm joi după serbare.', 'noua', null, 1, plusZile(ziIso(acum()), 1), plusZile(ziIso(acum()), 1));
+      cerere(altii[8], 'adeverinta', 'secretariat', 'Pentru medicul de familie.', 'noua', null, 2);
+    }
     const ctx = { org, rng: r, familii, colegi: (classId) => all('SELECT * FROM students WHERE class_id = ? ORDER BY id', classId), ajutor: { ziIso, zileInUrma, laOra, plusZile, lunea } };
     for (const F of FAMILIE) F.populeaza(ctx);
     return org;

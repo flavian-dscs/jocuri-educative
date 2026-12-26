@@ -108,12 +108,23 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [ ] Ce i-am cerut lui Flavian: o învățătoare de a II-a și una de a IV-a care să citească testele EN; registrul și un model de adeverință
   de la o școală parteneră; dacă adăugăm și raportul de la clasa I (Anexa 2).
 - [ ] **În ordine (Flavian, 26.12.2026: „facem asta în ordine”):**
-  1. [ ] Legătura învățător–părinte: anunțuri pentru clasă, mesaje între adulți (fără chat pentru copii), cereri online de la părinți.
+  1. [x] Legătura învățător–părinte: anunțuri pentru clasă, mesaje între adulți (fără chat pentru copii), cereri online de la părinți.
+     Gata în v134 (nepublicată), pagina „💬 Legătura cu părinții”. Decizii luate de mine (de arătat lui Flavian):
+     - doar adulți: aplicația copilului nu arată nimic; familia scrie de pe linkul pentru părinți sau din aplicația familiei (🏫 Școala);
+     - firul de mesaje e pe elev, nu pe link (rămâne când linkul se reface); semnătura o scrie părintele („mama lui Andrei”);
+     - mesajele și cererile le văd învățătorul și profesorii clasei; directorul doar la o clasă fără învățător; personalul niciodată;
+     - anunțurile clasei: învățătorul și directorul; anunțurile școlii: doar directorul; „❗ Important” cere confirmare de citire;
+     - cererea de adeverință merge direct la secretariat; învățătorul poate trimite orice cerere la secretariat, cu o notă;
+       după „📄 Fă adeverința”, cererea se rezolvă singură și familia află că o poate ridica (adeverința nu se trimite pe internet);
+     - un refuz („Nu se poate”) cere un răspuns scris; cererile nu sunt formulare oficiale, actul medical rămâne pe hârtie;
+     - limite: 20 de mesaje și 10 cereri pe zi de la o familie, 3 secunde între mesaje; învățătorul poate opri mesajele și scrie
+       când răspunde; totul se șterge după 400 de zile (scris și în politica de confidențialitate);
+     - nu facem catalog, absențe oficiale sau note: cererea de absență e doar anunțul familiei.
   2. [ ] Planificarea calendaristică pentru învățători (gata înainte de septembrie 2027).
   3. [ ] Pentru director: calendarul directorului, procesele-verbale CA/CP, dosarul pentru evaluare și RAEI, inventarul anual.
   4. [ ] Apoi: „Povești adevărate” și la școală; apoi încercarea cu desene animate pentru povești.
 - [ ] Mai târziu: planificarea calendaristică (pentru septembrie 2027), calendarul directorului, dosarul pentru evaluare și RAEI,
-  procese-verbale CA/CP, cereri online de la părinți, achiziții directe, inventarul anual, mesaje către părinți, curs de formare acreditat.
+  procese-verbale CA/CP, achiziții directe, inventarul anual, curs de formare acreditat (cererile online și mesajele către părinți: gata în v134).
 - Reguli: importul în SIIIR doar după documentația oficială; ciornele pe structura încărcată de școală, nu formulare ghicite;
   prețurile concurenților sunt din rezultatele căutării, de verificat înainte de orice ofertă.
 

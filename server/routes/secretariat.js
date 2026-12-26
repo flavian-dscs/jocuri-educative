@@ -402,9 +402,9 @@ router.post('/orgs/:orgId/adeverinte-elevi', (req, res) => {
     const text = completeaza(m.text, { elevul: f ? 'eleva' : 'elevul', inscris: f ? 'înscrisă' : 'înscris', elev, clasa: clasa.replace(/^Clasa /, ''), an_scolar, scoala: sc.nume, localitatea: sc.localitatea, scop });
     const reg = inregistreaza(orgId, { tip: 'iesire', data, emitent: `${elev} (${clasa}), la cerere`, continut: `${m.titlu}: ${scop}`.slice(0, 500), repartizat: null, termen: null, dosar: null, raspuns_la: null, document_id: null }, req.user.id);
     const cod = `AE-${crypto.randomBytes(4).toString('hex').toUpperCase()}`;
-    run('INSERT INTO adev_emise (org_id, reg_id, student_id, elev, clasa, model, titlu, scop, text, cod, created_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
-      orgId, reg.id, e.id, elev, clasa, m.cheie, m.titlu, scop, text, cod, req.user.id);
-    return { elev, clasa, gen: e.gender, titlu: m.titlu, text, cod, nr: reg.nr, data: reg.data, numar: nrText(reg) };
+    const id = Number(run('INSERT INTO adev_emise (org_id, reg_id, student_id, elev, clasa, model, titlu, scop, text, cod, created_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+      orgId, reg.id, e.id, elev, clasa, m.cheie, m.titlu, scop, text, cod, req.user.id).lastInsertRowid);
+    return { id, student_id: e.id, elev, clasa, gen: e.gender, titlu: m.titlu, text, cod, nr: reg.nr, data: reg.data, numar: nrText(reg) };
   }));
   log(req.user.id, orgId, 'adeverințe emise', { model: m.cheie, cate: emise.length, numere: emise.map((x) => x.numar).join(', ') });
   const secretar = orgRole(req.user, orgId) === 'secretariat' ? req.user.name : '';

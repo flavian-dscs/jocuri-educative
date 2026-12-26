@@ -285,6 +285,8 @@ function copilOut(s) {
     timp_bonus: TB.stare(s.id),
     rapoarte_anuale: require('../raport-cp').trimiseParintelui(s.id),
     en_de_corectat: require('../en-acasa').clasaEn(s) ? require('../en-acasa').deCorectat(s.id) : null,
+    // 🏫 legătura cu școala (anunțuri, mesaje, cereri): doar pentru copiii dintr-o clasă, în zona părintelui
+    scoala: cls && s.parent_token ? { pagina: `/parinte/${s.parent_token}#scoala`, noi: require('./legatura').noiFamilie(s) } : null,
   };
 }
 router.get('/eu', (req, res) => {

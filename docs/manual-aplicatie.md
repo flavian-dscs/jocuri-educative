@@ -213,6 +213,29 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v134 (încă nepublicată)
+- **💬 Legătura cu părinții** (modulul 1 din cele trei cerute de Flavian pe 26.12.2026: „Legătura învățător–părinte”).
+  Pagina clasei `/clasa/:id/legatura` (meniul **Clasa mea**, „Rapoarte și părinți”, cu numărul mesajelor necitite și al cererilor
+  noi) are patru file: **📣 Anunțuri** (cu „❗ Important” = confirmare de citire, „👀 Cine nu l-a citit”), **💬 Mesaje** (un fir
+  pe fiecare elev; firul rămâne și dacă linkul părinților e refăcut), **📝 Cereri** (absență și învoire cu perioada, discuție, altă
+  cerere; stările Nouă, În lucru, Rezolvată, Nu se poate; un refuz cere răspuns; „➡️ La secretariat”) și **⚙️ Setări** (mesajele
+  pornite sau oprite, programul de răspuns).
+  Cine vede: mesajele și cererile, învățătorul clasei și profesorii clasei; directorul doar dacă clasa nu are învățător; personalul
+  (secretariat, contabilitate, proiect) niciodată. Anunțurile clasei le trimit învățătorul și directorul.
+  Școala: `/scoala/:orgId/legatura`, la director în meniul școlii („💬 Legătura cu părinții”: anunțuri pentru toată școala și
+  cererile pentru secretariat) și la secretariat în **🗂️ Biroul școlii** („💬 Cereri de la părinți”). Cererea de adeverință merge
+  direct la secretariat; **📄 Fă adeverința** deschide `/scoala/:orgId/adeverinte-elevi` cu elevul și scopul completate, iar după
+  emitere cererea devine „Rezolvată”, legată de adeverința din registru.
+  Familia: pe pagina părinților (`/parinte/:token#scoala`), partea **Școala**: anunțurile („✓ Am citit”, „✅ Am citit (confirm)”),
+  mesajele cu învățătorul (semnătura părintelui, ținută în browser) și cererile către școală. În aplicația pentru familii, la copilul
+  legat de clasă, butonul **🏫 Școala** cu numărul noutăților; notificările de tip „Școala” în zona părintelui, push și email (după
+  preferința de email a părintelui).
+  Limite: 20 de mesaje și 10 cereri pe zi de la o familie, cel puțin 3 secunde între mesaje, 2.000 de caractere pe mesaj, 5.000
+  pe anunț, o perioadă de cel mult 60 de zile. Totul se șterge după 400 de zile (`PASTRARE_ZILE`). Doar adulți: aplicația copilului nu
+  arată nimic. Cererile nu sunt formulare oficiale (decide regulamentul școlii; actul medical se predă pe hârtie).
+  Manual: articolele `elevi-legatura-parinti`, `birou-legatura-parinti` și `familie-scoala`. Politica de confidențialitate: datele noi
+  și păstrarea de 400 de zile. Școala demo: un anunț al școlii, anunțul serbării în fiecare clasă, mesaje și câte trei cereri.
+
 ### v133 (publicată pe 26 decembrie 2026)
 - **📒 Registrul de intrări-ieșiri și 📄 adeverințele elevilor** (modulul 4 din „Cele cinci module pentru școli”, Flavian,
   25.12.2026: „trecem la pct 4”). Paginile `/scoala/:orgId/registru` și `/scoala/:orgId/adeverinte-elevi`, în meniul

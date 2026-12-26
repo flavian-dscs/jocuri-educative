@@ -139,6 +139,7 @@ function blocHtml(n) {
   if (n.kind === 'promisiune') return `<h3 style="margin:18px 0 4px;font-size:17px">🎉 ${E.esc(n.title)}</h3><div style="color:#667085">Promisiunea s-a împlinit! Lăudați copilul pentru efort și dați-i premiul promis. Apoi, în zona părintelui, apăsați „Am dat premiul” și puneți o promisiune nouă.</div>`;
   if (n.kind === 'saptamana') return raportHtml(d);
   if (n.kind === 'animata') return `<h3 style="margin:18px 0 4px;font-size:17px">${d.icon || '🎬'} ${E.esc(n.title)}</h3><div style="color:#667085">${E.esc(d.materie)} · ${steleText(d.stele)} ${d.correct} din ${d.total} răspunsuri corecte. Rugați copilul să vă povestească ce a învățat.</div>`;
+  if (n.kind === 'scoala') return `<h3 style="margin:18px 0 4px;font-size:17px">${E.esc(n.title)}</h3><div style="color:#344054;white-space:pre-line">${E.esc(d.text || '')}</div><div style="color:#667085;margin-top:6px">Răspunsul și tot ce v-a scris școala sunt în aplicația pentru familii (zona părintelui, butonul 🏫 Școala) și pe pagina părinților.</div>`;
   if (n.kind === 'desen') return `<h3 style="margin:18px 0 4px;font-size:17px">🎨 ${E.esc(n.title)}</h3><div style="color:#667085">Pictura a fost făcută la școală, în Atelierul de pictură. O găsiți în aplicația familiei, la mesaje și în galeria copilului.</div>`;
   const sus = `<h3 style="margin:18px 0 4px;font-size:17px">${n.kind === 'fisa' ? '📝' : d.subject === 'romana' ? '📖' : '🔢'} ${E.esc(n.title)}</h3>
 <div style="color:#667085">${E.esc(d.materie)} · ${steleText(d.stele)} ${d.correct} din ${d.total} răspunsuri corecte</div>`;
@@ -153,6 +154,7 @@ function textSimplu(n) {
   if (n.kind === 'promisiune') return `${n.title}\nPromisiunea s-a împlinit: dați-i premiul promis!`;
   if (n.kind === 'saptamana') return raportText(d);
   if (n.kind === 'animata') return `${n.title}\n${d.materie} · ${d.correct} din ${d.total} corecte`;
+  if (n.kind === 'scoala') return `${n.title}\n${d.text || ''}`;
   if (n.kind === 'desen') return `${n.title}\nPictura o găsiți în aplicația familiei.`;
   return [n.title, `${d.materie} · ${d.correct} din ${d.total} corecte`, ...(d.idei || []).map((x) => `- ${x.nume}: ${x.text}${x.raspuns ? ` (Răspuns: ${x.raspuns})` : ''}`)].join('\n');
 }
