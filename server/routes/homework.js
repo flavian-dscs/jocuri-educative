@@ -772,7 +772,7 @@ pub.get('/parinte/:token', (req, res) => {
   const Z = require('./zi');
   const ziAzi = Z.ziRo();
   const zile = Z.zileFacute([s.id], ziAzi).get(s.id);
-  res.json({
+  const raspuns = {
     saptamana: cls ? require('./saptamana').pentruParinti(cls, s) : null,
     diplome: require('./diplome').lista(all('SELECT * FROM diplomas WHERE student_id = ? ORDER BY id DESC', s.id)).map(({ id, emoji, title, text, created_at }) => ({ id, emoji, title, text, created_at })),
     zi: cls ? (() => { const lunea = require('../calendar').mobilaScolii(cls.org_id); return { link: `/zi/p/${Z.tokenElev(s)}`, sapt: Z.saptamanaElev(zile, ziAzi, lunea), total: Z.totalZile(s.id), azi: zile.has(ziAzi), deScoala: Z.deScoala(ziAzi, lunea), facute: zile.size }; })() : null,
@@ -783,7 +783,28 @@ pub.get('/parinte/:token', (req, res) => {
     album: { lipite, total: S.ALL.length },
     invatare: answers.profilElev(s.id),
     rapoarte_anuale: require('../raport-cp').pentruParinte(s.id).map((r) => ({ clasa: r.clasa, an: r.an, nume_clasa: r.nume_clasa, trimis_la: r.trimis_la })),
-  });
+  };
+  raspuns.titluri = titluriLectii(raspuns);
+  res.json(raspuns);
 });
+
+/**
+ * Titlurile lecțiilor pomenite în răspuns (câmpurile `lesson` și lista lecțiilor de la școală din săptămână).
+ * Pagina părinților le afișează direct, fără să mai descarce tot catalogul (~900 KB) pe telefon.
+ */
+function titluriLectii(obiect) {
+  const C = require('../catalog').catalog();
+  const id = new Set();
+  (function strange(x) {
+    if (Array.isArray(x)) return x.forEach(strange);
+    if (!x || typeof x !== 'object') return;
+    for (const [k, v] of Object.entries(x)) {
+      if (k === 'lesson' && typeof v === 'string') id.add(v);
+      else if (k === 'lectii' && Array.isArray(v)) v.forEach((l) => typeof l === 'string' && id.add(l));
+      else strange(v);
+    }
+  })(obiect);
+  return Object.fromEntries([...id].map((l) => [l, C.lectie(l)?.titlu]).filter(([, t]) => t));
+}
 
 module.exports = { prof, pub, recompensaTema, codNou, temaOut };

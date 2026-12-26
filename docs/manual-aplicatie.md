@@ -245,7 +245,10 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     (clasa `se-incarca`, în toată aplicația, în aplicația pentru familii și pe pagina părinților); `index.html` arată rotița
     până pornește aplicația (nu o pagină albă). Catalogul lecțiilor (`public/js/lectii.js`, 20 de fișiere) se descarcă în
     paralel, nu unul după altul: pe internet lent (1,6 Mbps), „Raport pentru părinți” 11,0 s → 2,7 s, „Fișe pentru ședință”
-    11,6 s → 3,6 s, „Teme” 14,1 s → 3,1 s.
+    11,6 s → 3,6 s, „Teme” 14,1 s → 3,1 s. Pagina părinților (`/parinte/:token`) nu mai descarcă deloc catalogul: serverul
+    trimite titlurile lecțiilor în răspuns (`titluri`); pe internet lent, ~12 s → 2,3 s. În aplicația școlii, profesorii,
+    directorii și echipa de proiect primesc catalogul în fundal, imediat după intrare, când browserul e liber, așa că
+    raportul, fișa elevului, întrebările și ședința nu-l mai așteaptă (contabilitatea și secretariatul nu-l descarcă).
   - Baza de date (măsurat pe o copie cu 51 de școli, 12.578 de elevi și 2,2 milioane de răspunsuri): 13 indexuri noi în
     `server/db.js` (meniul fiecărei pagini 8 → 0,08 ms; mascota la sfârșitul jocului 459 → 0,01 ms; raportul săptămânal
     pentru părinți 447 s → 7 s; ștergerea unui copil 354 → 15 ms), `journal_size_limit`, `temp_store = MEMORY`, 32 MB cache;

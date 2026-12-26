@@ -199,6 +199,17 @@ async function loadMe() {
   state.orgs = me.orgs;
   const saved = Number(localStorage.getItem('je:org'));
   state.orgId = state.orgs.some((o) => o.id === saved) ? saved : state.orgs[0]?.id ?? null;
+  preincarcaCatalog();
+}
+// Catalogul lecțiilor (~250 KB comprimat) îl cer raportul, fișa elevului, întrebările, ședința, temele: îl aducem în fundal,
+// când browserul e liber, ca prima dintre aceste pagini să nu-l mai aștepte (pe internet lent: câteva secunde câștigate).
+let catalogCerut = false;
+function preincarcaCatalog() {
+  if (catalogCerut || !state.user || !state.orgs?.some((o) => ['profesor', 'director', 'proiect'].includes(o.role))) return;
+  catalogCerut = true;
+  const porneste = () => import('./lectii.js').then((m) => m.catalogLectii()).catch(() => {});
+  if ('requestIdleCallback' in window) requestIdleCallback(porneste, { timeout: 8000 });
+  else setTimeout(porneste, 3000);
 }
 
 export function setOrg(orgId) {

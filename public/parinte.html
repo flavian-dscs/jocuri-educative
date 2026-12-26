@@ -84,7 +84,6 @@
 import { h } from '/js/ui.js';
 import { avatar } from '/js/avatar.js';
 import { numeMaterie, procentBara } from '/js/materii-nume.js';
-import { catalogLectii } from '/js/lectii.js';
 import { hartaEl } from '/js/harta.js';
 import { documentRaport } from '/js/raport-anual-tipar.js';
 import { asistent } from '/js/asistent.js';
@@ -106,8 +105,9 @@ try {
   const r = await fetch(`/api/parinte/${encodeURIComponent(token)}`);
   const d = await r.json();
   if (!r.ok) throw new Error(d.error || 'Pagina nu poate fi afișată.');
-  const L = await catalogLectii().catch(() => null);
-  const titlu = (g) => (g.lesson && L?.gaseste(g.lesson)?.titlu) || g.topic || numeMaterie(g.subject);
+  // titlurile lecțiilor vin de la server (d.titluri): pagina nu mai așteaptă catalogul întreg al lecțiilor
+  const T = d.titluri || {};
+  const titlu = (g) => (g.lesson && T[g.lesson]) || g.topic || numeMaterie(g.subject);
   const s = d.student;
   const inv = d.invatare;
   const lec = (lista, gol) =>
@@ -125,7 +125,7 @@ try {
       r.nota_clasa || r.nota_elev ? h('div', { class: 'p-nota' }, h('b', {}, '✏️ De la învățător'), r.nota_elev ? h('p', {}, r.nota_elev) : null, r.nota_clasa ? h('p', {}, r.nota_clasa) : null) : null,
       rand('🔥', 'Provocarea zilei', `${r.provocare.zile} din ${r.provocare.din} zile`, r.provocare.total ? ` · în total: ${r.provocare.total === 1 ? 'o zi' : `${r.provocare.total} zile`}` : ''),
       r.teme.length ? rand('📝', 'Teme', `${facute} din ${r.teme.length} făcute`, ...r.teme.map((t) => h('div', { class: 'muted' }, t.facuta ? '✅ ' : '⬜ ', t.title, t.facuta && t.total ? ` (${t.corecte} / ${t.total})` : ''))) : null,
-      r.lectii.length ? rand('📚', 'Am lucrat la școală', r.lectii.map((l) => L?.gaseste(l)?.titlu).filter(Boolean).join(', ')) : null,
+      r.lectii.length ? rand('📚', 'Am lucrat la școală', r.lectii.map((l) => T[l]).filter(Boolean).join(', ')) : null,
       r.bine.length ? rand('⭐', 'Îi merge bine', r.bine.map(titlu).join(', ')) : null,
       r.exersat.length ? rand('🎯', 'Merită exersat acasă', r.exersat.map(titlu).join(', '), d.zi ? h('div', {}, h('a', { class: 'p-buton', href: d.zi.link, style: { marginTop: '6px' } }, '▶ Exersează')) : null) : null,
       r.comparatie ? rand('✓', 'Răspunsuri corecte săptămâna aceasta', `${r.comparatie.elev}% (media clasei: ${r.comparatie.clasa}%)`) : null,
