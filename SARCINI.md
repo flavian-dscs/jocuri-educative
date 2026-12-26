@@ -133,7 +133,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
        nu le pune aplicația; repetarea lunară mută o zi de weekend sau liberă pe următoarea zi lucrătoare; export .ics.
      - [ ] Procesele-verbale CA/CP, dosarul pentru evaluare și RAEI, inventarul: **aștept modelele de la Flavian** (structura RAEI
        din platforma ARACIP, fișele de evaluare anuală, formularele de inventariere, un proces-verbal de la o școală parteneră).
-  4. [ ] Apoi: „Povești adevărate” și la școală; apoi încercarea cu desene animate pentru povești.
+  4. [ ] Apoi: „Povești adevărate” și la școală (✅ gata în v134; vocea așteaptă OK); apoi încercarea cu desene animate pentru povești.
   5. [ ] **Raportul zilnic pentru părinți** (Flavian, 26.12.2026), după partea din modulul 3 care nu așteaptă modele:
      la finalul zilei, învățătorul trimite fiecărei familii un raport construit cu AI din activitățile elevului din ziua
      respectivă, pe care îl dezvoltă tot cu AI până la capăt. Decizii (26.12.2026, prin întrebări):
@@ -165,7 +165,10 @@ blând; scene desenate în cod (fundaluri + personaje emoji animate), fără chi
   capturi; conținutul rămâne scris de noi, original)
 - [ ] Desene animate pentru scene, în locul celor din cod (Flavian, 26.12: „păstrăm așa deocamdată, dar după ce finalizăm
   vreau să încercăm să facem cu desene animate”): de încercat după cele trei module de mai jos (legătura cu părinții etc.).
-- [ ] Aceleași povești și la școală, în „Povești” pentru clasă (Flavian, 26.12: „da, și la școală”): după cele trei module.
+- [x] Aceleași povești și la școală, în „Cărți de citit” pentru clasă (Flavian, 26.12: „da, și la școală”): gata în v134
+  (nepublicată), fila „🇷🇴 Povești adevărate”, cu scenele animate, întrebările și „Știați că?”.
+  - [ ] Vocea înregistrată pentru ele la școală: 5.341 de propoziții, ~192.000 de caractere (≈192.000 de credite ElevenLabs);
+    **aștept OK-ul lui Flavian** înainte de generare. Până atunci, „🔊 Citește” spune că vocea nu e gata.
 - [ ] (după publicare) vocea se face la prima ascultare și costă credite ElevenLabs: de urmărit consumul
 
 ## 🎙️ Vocea poveștilor (cerută pe 24 decembrie 2026)

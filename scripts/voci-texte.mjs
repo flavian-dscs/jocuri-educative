@@ -2,7 +2,7 @@
 // Fiecare propoziție devine un mp3 în public/audio/kooli/texte/M/<xx>/<cheie>.mp3 (cheia: public/js/voce-inregistrata.mjs),
 // publicat cu site-ul, așa că nu mai e nevoie de vocea dispozitivului și nici de ElevenLabs când copilul folosește aplicația.
 //
-//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|scriem|benzi|clipuri> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
+//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|adevarate|scriem|benzi|clipuri> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
 //       → propozițiile de rostit ({ limba, text, sursa }), exact cum le caută aplicația
 //   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json> [--litere]
 //       (--litere: și propozițiile deja înregistrate cu o literă singură, de refăcut cu litera spusă românește)
@@ -239,6 +239,18 @@ function colecteazaPovesti(C) {
     for (const c of dateJs(`public/js/carti/${f}`).__D) carti.push(c.p.map(([, text]) => text));
   for (const pagini of carti) for (const text of pagini) for (const p of propP(text)) C.pune(faraP(p), 'ro', 'povesti');
 }
+/** 🇷🇴 Poveștile adevărate citite la școală (public/js/adevarate, în views/povesti.js): paginile, întrebările, variantele, „Știați că?”. */
+function colecteazaAdevarate(C, { clase = null } = {}) {
+  const faraP = (t) => t.replace(/\p{Extended_Pictographic}|\uFE0F|\u200D/gu, ' ').replace(/[„”«»"]/g, '').replace(/\s+/g, ' ').trim();
+  const propP = (t) => t.match(/(?:[^.!?…]|(?<=\d)\.(?=\d))+[.!?…]+[”"]?|(?:[^.!?…]|(?<=\d)\.(?=\d))+$/g)?.map((x) => x.trim()).filter(Boolean) || [t];
+  const dosar = path.join(RADACINA, 'public/js/adevarate');
+  for (const f of require('node:fs').readdirSync(dosar).filter((x) => x.endsWith('.js') && !['index.js', 'scene.js'].includes(x)).sort())
+    for (const x of dateJs(`public/js/adevarate/${f}`).__D) {
+      if (clase && !clase.includes(x.clasa)) continue;
+      for (const [, text] of x.p) for (const p of propP(text)) C.pune(faraP(p), 'ro', 'adevarate');
+      for (const [q, corect, gresite] of x.q) for (const t of [q, corect, ...gresite.split('|')]) C.pune(faraP(t), 'ro', 'adevarate');
+    }
+}
 /** ⚡ Kooli Fulger (public/js/benzi/v*.js): casetele, textul de jos și baloanele, propoziție cu propoziție, ca în benzi-cititor.js. */
 async function colecteazaBenzi(C, { volume = null } = {}) {
   const dosar = path.join(RADACINA, 'public/js/benzi');
@@ -418,6 +430,7 @@ if (comanda === 'colecteaza') {
   else if (sectiune === 'aplicatie') colecteazaAplicatie(C);
   else if (sectiune === 'sah') await colecteazaSah(C);
   else if (sectiune === 'povesti') colecteazaPovesti(C);
+  else if (sectiune === 'adevarate') colecteazaAdevarate(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null });
   else if (sectiune === 'scriem') colecteazaScriem(C);
   else if (sectiune === 'clipuri') await colecteazaClipuri(C);
   else if (sectiune === 'benzi') await colecteazaBenzi(C, { volume: a.volume ? String(a.volume).split(',').map(Number) : null });

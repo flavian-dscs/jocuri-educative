@@ -1431,3 +1431,53 @@ table.en-grila td { padding: 3px 4px; }
   .cd-rand { grid-template-columns: 1fr; }
   .cd-ev { flex-wrap: wrap; }
 }
+
+/* 🇷🇴 poveștile adevărate și la școală (scenele, copiate din familie.html) */
+.ad-teatru { position: relative; width: 100%; max-width: 640px; aspect-ratio: 400 / 240; border-radius: 18px; overflow: hidden; box-shadow: 0 8px 20px rgba(0,0,0,.18); }
+.ad-fundal { position: absolute; inset: 0; }
+.ad-fundal svg { display: block; }
+.ad-actori { position: absolute; left: 0; right: 0; bottom: 6%; display: flex; justify-content: space-around; align-items: flex-end; padding: 0 4%; line-height: 1; }
+.ad-teatru.a2 .ad-actori { font-size: clamp(54px, 15vw, 96px); }
+.ad-teatru.a4 .ad-actori { font-size: clamp(42px, 11vw, 76px); }
+.ad-teatru.a6 .ad-actori { font-size: clamp(32px, 8vw, 58px); }
+.ad-actor { display: inline-block; filter: drop-shadow(0 6px 6px rgba(0,0,0,.25)); animation: sc-intra .7s cubic-bezier(.2,1.5,.4,1) both, var(--anim) var(--d, 3s) ease-in-out infinite; animation-delay: calc(var(--i) * .15s), calc(.7s + var(--i) * .15s); }
+.ad-m-pluteste { --anim: sc-pluteste; }
+.ad-m-dreapta { --anim: ad-dreapta; }
+.ad-m-stanga { --anim: ad-stanga; }
+.ad-m-valuri { --anim: ad-valuri; transform-origin: 50% 80%; }
+.ad-m-lupta { --anim: ad-lupta; --d: 1.1s !important; }
+.ad-m-urca { --anim: ad-urca; }
+.ad-m-sclipeste { --anim: sc-sclipeste; }
+.ad-m-creste { --anim: ad-creste; transform-origin: 50% 100%; }
+@keyframes ad-dreapta { 0%, 100% { transform: translateX(-.5em); } 50% { transform: translateX(.5em) translateY(-4%); } }
+@keyframes ad-stanga { 0%, 100% { transform: translateX(.5em); } 50% { transform: translateX(-.5em) translateY(-4%); } }
+@keyframes ad-valuri { 25% { transform: translateY(-6%) rotate(-6deg); } 75% { transform: translateY(4%) rotate(6deg); } }
+@keyframes ad-lupta { 0%, 100% { transform: rotate(0); } 30% { transform: rotate(-14deg) translateX(-6%); } 60% { transform: rotate(12deg) translateX(6%) scale(1.08); } }
+@keyframes ad-urca { 0% { transform: translateY(30%); opacity: .5; } 60%, 100% { transform: translateY(-8%); opacity: 1; } }
+@keyframes ad-creste { 0% { transform: scale(.35); } 70%, 100% { transform: scale(1); } }
+.ad-nori { animation: ad-nori 18s ease-in-out infinite alternate; }
+@keyframes ad-nori { to { transform: translateX(30px); } }
+.ad-valuri { animation: ad-val 4s ease-in-out infinite alternate; }
+@keyframes ad-val { to { transform: translateX(28px); } }
+.ad-stuf { transform-origin: 50% 100%; transform-box: fill-box; animation: sc-leagana 3.5s ease-in-out infinite; animation-delay: calc(var(--i) * -.6s); }
+.ad-stea { animation: sc-sclipeste 2.4s ease-in-out infinite; }
+.ad-soare { transform-origin: 345px 45px; animation: sc-respira 5s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .ad-actor, .ad-nori, .ad-valuri, .ad-stuf, .ad-stea, .ad-soare { animation: none !important; } }
+@keyframes sc-intra { from { transform: scale(.2) translateY(40px); opacity: 0; } }
+@keyframes sc-pluteste { 50% { transform: translateY(-10%); } }
+@keyframes sc-sclipeste { 50% { opacity: .15; transform: scale(.7); } }
+@keyframes sc-leagana { 25% { transform: rotate(-7deg); } 75% { transform: rotate(7deg); } }
+@keyframes sc-respira { 50% { transform: scale(1.08); } }
+
+.ad-scena-scoala { display: flex; justify-content: center; }
+.ad-scena-scoala .ad-teatru { max-width: 760px; }
+.pov-ilustratie.adevarata { background: none; padding: 0; letter-spacing: 0; }
+.ad-teme-scoala { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+.ad-tema-scoala { all: unset; box-sizing: border-box; cursor: pointer; border: 1px solid #e5e7eb; border-radius: 16px; padding: 14px; background: #fff; display: grid; gap: 4px; }
+.ad-tema-scoala:hover { border-color: #93c5fd; box-shadow: 0 4px 12px rgba(37,99,235,.12); }
+.ad-tema-scoala:focus-visible { outline: 3px solid #2563eb; }
+.ad-tema-scoala .ic { font-size: 2.2rem; line-height: 1; }
+.ad-tema-scoala small { color: #64748b; }
+.carti-moduri { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+.ad-fapt-scoala { margin: 8px auto; max-width: 640px; padding: 10px 14px; border-radius: 14px; background: #fff7d6; color: #5b4a12; }
+.ad-an-scoala { font-weight: 800; color: #8a5a00; font-size: .78rem; }

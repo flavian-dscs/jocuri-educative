@@ -214,6 +214,13 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v134 (încă nepublicată)
+- **🇷🇴 Poveștile adevărate și la școală** (cerut de Flavian pe 26.12: „da, și la școală”). În „📚 Cărți de citit”
+  (`/clasa/:id/povesti`), sus: „📚 Cărți cu întrebări” / „🇷🇴 Povești adevărate” (alegerea rămâne pe dispozitiv). Temele ca
+  cartonașe, apoi clasa (CP … a IV-a) sau „Toate” („🕰️ Toate, în ordinea timpului” la temele cronologice); cititorul de pe
+  tablă cu scenele animate din `public/js/adevarate/scene.js` (stilurile copiate în `app.css`), întrebările, „💡 Știați că?” la
+  final, mascota clasei. Vocea înregistrată pentru ele: încă nu (5.341 de propoziții, ~192.000 de caractere; colecția
+  `node scripts/voci-texte.mjs colecteaza adevarate`); până atunci, „🔊 Citește” explică faptul că vocea nu e gata.
+  Manual: `clasa-povesti` (actualizat).
 - **🗓️ Calendarul directorului** (modulul 3, prima parte). Pagina `/scoala/:orgId/calendar-director` (director: sub „Panoul
   școlii”; secretariat: la „Biroul școlii”). Luna pe zile (grila luni–duminică; pe telefon doar iconițe), „În următoarele două
   săptămâni”, ziua aleasă cu tot ce are, lista lunii. Adună singur: structura anului școlar din `server/calendar.js` (module,
