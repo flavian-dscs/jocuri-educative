@@ -258,7 +258,29 @@ export function citesteEpisod(container, ep, opt = {}) {
     if (grup.length > 1) curente.forEach((c, i) => c.el.classList.add(i ? 'urmeaza' : 'acum'));
     pagEl.replaceChildren(...curente.map((c) => c.el));
     actualizeaza();
+    requestAnimationFrame(potriveste);
   }
+  // la tablă: banda se micșorează cât să încapă pe ecran cu textul și cu ◀ ⏸ ▶ (fără derulare)
+  function potriveste() {
+    if (!pagEl.isConnected) return;
+    radacina.style.maxWidth = '';
+    const cutie = document.fullscreenElement;
+    const sus = pagEl.getBoundingClientRect().top + (cutie ? cutie.scrollTop : window.scrollY);
+    const comenzi = radacina.querySelector('.bz-comenzi');
+    const demo = document.querySelector('.demo-bara') ? 56 : 0; // bara școlii demo, jos
+    const loc = window.innerHeight - sus - demo - (comenzi ? comenzi.offsetHeight + 44 : 100); // + spațiul dintre rânduri și o margine jos
+    const scene = [...pagEl.querySelectorAll('.bz-scena')];
+    const stanga = Math.min(...scene.map((x) => x.offsetLeft));
+    const inaltScene = scene.filter((x) => x.offsetLeft === stanga).reduce((t, x) => t + x.offsetHeight, 0);
+    const rest = pagEl.offsetHeight - inaltScene; // textul și marginile, care nu se micșorează
+    if (!inaltScene || pagEl.offsetHeight <= loc || loc - rest < 150) return;
+    const lat = (pagEl.offsetWidth * (loc - rest)) / inaltScene;
+    radacina.style.maxWidth = `${Math.max(480, Math.round(lat))}px`;
+  }
+  const laSchimbare = () => (pagEl.isConnected ? potriveste() : (window.removeEventListener('resize', laSchimbare), document.removeEventListener('fullscreenchange', laEcran)));
+  const laEcran = () => setTimeout(laSchimbare, 60);
+  window.addEventListener('resize', laSchimbare);
+  document.addEventListener('fullscreenchange', laEcran);
   function marcheaza(el, on) {
     if (!el) return;
     el.classList.toggle('acum', on);
@@ -356,7 +378,7 @@ export function citesteEpisod(container, ep, opt = {}) {
     bara(),
     moduri,
     pagEl,
-    h('div', { class: 'bz-bara', style: { justifyContent: 'center' } }, btnInapoi, btnPlay, btnInainte, nr),
+    h('div', { class: 'bz-bara bz-comenzi', style: { justifyContent: 'center' } }, btnInapoi, btnPlay, btnInainte, nr),
     mod === 'singur' ? h('div', { class: 'bz-sfat' }, '🖼️ Uită-te la imagini și spune tu ce se întâmplă. Apoi treci mai departe cu ▶.') : null,
     nota,
   ];

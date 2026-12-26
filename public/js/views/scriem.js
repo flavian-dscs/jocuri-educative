@@ -61,7 +61,7 @@ export async function scriemPagina({ params }) {
       cv.height = H * dpr;
     }
     panza.style.aspectRatio = `${W} / ${H}`;
-    panza.style.width = `min(100%, calc((100vh - 230px) * ${W} / ${H}))`;
+    potriveste();
     marime = 400;
     creion = pagina === 1 ? 15 : 13;
   }
@@ -359,6 +359,21 @@ export async function scriemPagina({ params }) {
     h('option', { value: 'plin' }, 'Model plin'), h('option', { value: 'punctat' }, 'Model punctat'), h('option', { value: 'fara' }, 'Fără model'));
   const btnVerifica = h('button', { class: 'btn btn-accent btn-lg', onclick: arataRezultat }, '✅ Verifică');
   const btnPagina = h('button', { class: 'btn btn-lg', onclick: schimbaPagina }, '');
+
+  // foaia ia cât loc rămâne sub ea pe ecran, ca butoanele de dedesubt („Verifică”, „Următoarea ▶”) să se vadă fără derulare
+  function potriveste() {
+    const cutie = document.fullscreenElement || null;
+    const sus = panza.isConnected ? panza.getBoundingClientRect().top + (cutie ? cutie.scrollTop : window.scrollY) : 330;
+    const jos = (panza.nextElementSibling?.offsetHeight || 64) + 30; // rândul de butoane (pe un ecran mai îngust are două rânduri)
+    const loc = Math.max(320, window.innerHeight - sus - jos - (document.querySelector('.demo-bara') ? 56 : 0));
+    panza.style.width = `min(100%, ${Math.round((loc * W) / H)}px)`;
+  }
+  const laEcran = () => setTimeout(laSchimbare, 60);
+  const laSchimbare = () => (panza.isConnected ? potriveste() : (window.removeEventListener('resize', laSchimbare), document.removeEventListener('fullscreenchange', laEcran)));
+  window.addEventListener('resize', laSchimbare);
+  document.addEventListener('fullscreenchange', laEcran);
+  const candApare = () => (panza.isConnected ? potriveste() : requestAnimationFrame(candApare));
+  requestAnimationFrame(candApare);
 
   pregateste();
   deseneazaFile();
