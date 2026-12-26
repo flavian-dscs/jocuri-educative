@@ -27,7 +27,7 @@ function creeaza(tip, contId, motiv = 'resetare') {
 async function cere(req, tip) {
   const email = String(req.body?.email || '').trim().toLowerCase();
   if (!email) throw new HttpError(400, 'Scrie adresa de email.');
-  if (!E.configurat()) throw new HttpError(503, 'Trimiterea emailurilor nu este pornită încă. Cere administratorului să-ți reseteze parola.');
+  if (!E.configurat()) throw new HttpError(503, 'Trimiterea emailurilor nu este pornită încă. Cereți administratorului să vă reseteze parola.');
   const cont = one(`SELECT id, name, email FROM ${TABEL[tip]} WHERE email = ?${tip === 'profesor' ? ' AND active = 1' : ''}`, email);
   if (!cont) return;
   const link = `${adresa(req)}${pagina(tip)}?resetare=${creeaza(tip, cont.id)}`;

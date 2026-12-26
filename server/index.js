@@ -58,12 +58,16 @@ function createApp() {
   app.disable('x-powered-by');
   app.set('trust proxy', 1);
 
-  app.use((_req, res, next) => {
+  app.use((req, res, next) => {
     res.set({
       'X-Content-Type-Options': 'nosniff',
       'Referrer-Policy': 'same-origin',
       'X-Frame-Options': 'SAMEORIGIN',
+      // microfonul doar pentru aplicația noastră (citirea cu voce, repetarea la limbi străine); fără cameră și locație
+      'Permissions-Policy': 'camera=(), geolocation=(), microphone=(self), payment=()',
     });
+    // pe HTTPS (live, în spatele proxy-ului): browserul ține minte să vină doar pe HTTPS
+    if ((req.get('x-forwarded-proto') || req.protocol).split(',')[0] === 'https') res.set('Strict-Transport-Security', 'max-age=31536000');
     next();
   });
 

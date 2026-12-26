@@ -42,7 +42,7 @@ export async function exerseazaLectia(cls, lessonId, titlu, subject) {
   } catch (e) {
     return toast(e.message, 'error');
   }
-  // jocurile care folosesc lecțiile alese (Țări-orașe și Spânzurătoarea au întrebările lor)
+  // jocurile care folosesc lecțiile alese (Țări-orașe și Ghicește cuvântul au întrebările lor)
   const lista = games.filter((g) => g.family === 'copilarie' && !['tari-orase', 'spanzuratoarea', 'atelierul-logicii'].includes(g.id) && (DOAR[g.id] ? DOAR[g.id] === (subject || lessonId?.split('-')[1]) : true));
   const m = modal({
     title: `▶ Exersăm: ${titlu}`,

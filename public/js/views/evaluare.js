@@ -2,7 +2,7 @@
 // Testul: aceleași întrebări pentru toți, din lecțiile unei unități, pe tabletă (cod / QR) sau pe foi tipărite.
 // Calificativele (FB, B, S, I): platforma le PROPUNE din teste și exerciții; învățătorul le confirmă sau le schimbă.
 import { api } from '../api.js';
-import { h, card, pageHead, modal, toast, confirmModal, fmtDate } from '../ui.js';
+import { h, card, pageHead, modal, toast, confirmModal, fmtDate, cate } from '../ui.js';
 import { procentBara } from '../materii-nume.js';
 import { hartie } from './bilet.js';
 
@@ -90,7 +90,7 @@ async function teste(c, corp, licenseOk) {
             ? h('div', { class: 'eval-teste' }, u.teste.map((t) =>
                 h('button', { class: 'eval-test', onclick: () => testul(c, t.id, reincarca) },
                   h('span', {}, t.closed ? '🔒 ' : '🟢 ', fmtDate(t.created_at)),
-                  h('span', { class: 'muted small' }, `${t.trimise} rezultate`),
+                  h('span', { class: 'muted small' }, cate(t.trimise, 'rezultat', 'rezultate')),
                   h('span', { class: 'eval-distrib' }, CALIF.map((k) => (t.distributie[k] ? h('span', {}, calif(k, { mic: true, propus: t.confirmate < t.trimise }), `×${t.distributie[k]}`) : null))),
                   t.trimise && t.confirmate < t.trimise ? h('span', { class: 'badge warn' }, 'de confirmat') : t.trimise ? h('span', { class: 'badge good' }, '✔ confirmate') : null)))
             : null,

@@ -54,13 +54,13 @@ router.post('/login', (req, res) => {
   const email = String(req.body?.email || '').trim().toLowerCase();
   const password = String(req.body?.password || '');
   const key = `${email.slice(0, 254)}|${req.ip}`;
-  if (tooMany(key)) throw new HttpError(429, 'Prea multe încercări greșite. Încearcă din nou peste 15 minute.');
+  if (tooMany(key)) throw new HttpError(429, 'Prea multe încercări greșite. Încercați din nou peste 15 minute.');
   const user = one('SELECT * FROM users WHERE email = ?', email);
   if (!user || !verifyPassword(password, user.password_hash)) {
     failed(key);
     throw new HttpError(401, 'Email sau parolă greșită.');
   }
-  if (!user.active) throw new HttpError(403, 'Contul este dezactivat. Contactează administratorul.');
+  if (!user.active) throw new HttpError(403, 'Contul este dezactivat. Contactați administratorul.');
   attempts.delete(key);
   createSession(res, user.id);
   log(user.id, null, 'autentificare');
@@ -103,7 +103,7 @@ router.put('/profile', (req, res) => {
 const R = () => require('../resetare');
 router.post('/am-uitat', async (req, res) => {
   const key = `uitat|${req.ip}`;
-  if (tooMany(key)) throw new HttpError(429, 'Prea multe cereri. Încearcă din nou peste 15 minute.');
+  if (tooMany(key)) throw new HttpError(429, 'Prea multe cereri. Încercați din nou peste 15 minute.');
   failed(key);
   await R().cere(req, 'profesor');
   res.json({ ok: true });
@@ -115,7 +115,7 @@ router.get('/resetare/:token', (req, res) => {
 });
 router.post('/resetare', (req, res) => {
   let user = R().foloseste('profesor', String(req.body?.token || ''), req.body?.password);
-  if (!user.active) throw new HttpError(403, 'Contul este dezactivat. Contactează administratorul.');
+  if (!user.active) throw new HttpError(403, 'Contul este dezactivat. Contactați administratorul.');
   if (req.body?.acord) run("UPDATE users SET acord_la = datetime('now') WHERE id = ? AND acord_la IS NULL", user.id);
   user = one('SELECT * FROM users WHERE id = ?', user.id);
   createSession(res, user.id);

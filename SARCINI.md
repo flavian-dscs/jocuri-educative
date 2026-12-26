@@ -14,6 +14,25 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
+## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
+Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
+De hotărât de Flavian (nu le schimb până nu spune):
+- [ ] **Invitațiile de învățători când înscrierea școlilor e oprită.** Un link de invitație creează încă școala/contul, chiar
+  cu înscrierea oprită din platformă. Le oprim și pe ele odată cu comutatorul, sau le lăsăm (invitațiile le trimitem noi)?
+- [ ] **Chatul copiilor de clasa a III-a și a IV-a**: acum doar mesaje alese din listă. Propunerea agentului: text scurt
+  (200 de caractere), filtrat. Regula actuală („fără chat pentru copii”) rămâne până spui altfel.
+- [ ] **Mesajul către copil „Roagă-ți mama… Premium”**: îl lăsăm, sau îl scoatem (să nu ceară copilului să convingă părinții
+  să plătească)? Propunerea mea: scos, iar Premium apare doar în zona părintelui.
+- [ ] **Întrebări de clasa pregătitoare scrise de învățător**: acum învățătorul CP nu poate adăuga întrebări pentru CP
+  (lista începe de la clasa I). Le deschidem?
+- [ ] **Discul serverului** (1 GB, 14 copii de siguranță zilnice): pe o bază de câteva sute de MB se umple. Variante: mai
+  puține copii păstrate pe disc (de ex. 5, restul doar în copia externă) sau un disc mai mare (cost lunar Render). Cere
+  schimbare în `render.yaml`: doar cu OK-ul tău.
+- [ ] **Cât păstrăm datele** (răspunsurile din jocuri, notificările vechi, jurnalul): propunerea, 2 ani pentru răspunsuri,
+  1 an pentru notificări; trebuie trecută și în politica de confidențialitate.
+- [ ] **Cufărul treptat la lansare**: copiii care au jucat deja toate jocurile în perioada de test le-ar pierde la
+  `CUFAR_TREPTAT=1`. Propunerea: conturile existente rămân cu toate jocurile deschise, doar cele noi încep treptat.
+
 ## 📣 Planul de marketing (cerut pe 25 decembrie 2026, pornim pe 11 ianuarie 2027)
 - Documentul: „Planul de marketing sKOOLplay, din 11 ianuarie 2027” (https://claude.ai/artifact/1dVKDieLPKH9TwP7qEJiYA).
 - Decizii propuse: intrăm prin învățătoare (45 de zile gratuit), reclame 3.000 lei/lună în ian–feb ca test, campania mare în aug–sep;

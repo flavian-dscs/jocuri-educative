@@ -337,9 +337,11 @@ export default [
       'Cereți-i învățătorului linkul pentru părinți al copilului (îl trimite din pagina elevului).',
       'În **👪 Zona părintelui**, la copil, apăsați **🏫 Leagă de școală**.',
       'Lipiți linkul în căsuța **Linkul pentru părinți, primit de la învățător** și apăsați **🏫 Leagă**.',
+      'Aplicația vă arată al cui e linkul (prenumele, clasa și școala). Verificați că e copilul dumneavoastră și confirmați. Dacă numele diferă de cel din aplicație, vă atenționează: apăsați „Anulează” dacă nu e același copil.',
     ],
     note: [
-      'Tot ce a făcut copilul în aplicație rămâne. După legare, în raportul săptămânii apare și ce a făcut la școală (lecțiile de la tablă, steluțele de la învățător).',
+      'Legarea nu se poate anula, de aceea vă cere confirmarea.',
+      'Tot ce a făcut copilul în aplicație rămâne, inclusiv setările alese de dumneavoastră: limita de timp, ora de culcare, microfonul, jocul online, chatul. După legare, în raportul săptămânii apare și ce a făcut la școală (lecțiile de la tablă, steluțele de la învățător).',
       'Pentru un copil care nu are încă profil acasă, apăsați **Adaugă-l cu linkul de la învățător**, sub formularul „+ Copil nou”.',
     ],
   },

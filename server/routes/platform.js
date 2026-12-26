@@ -126,20 +126,20 @@ router.get('/stare', (_req, res) => {
   });
 });
 // o copie proaspătă a bazei de date, descărcată de administrator
-router.get('/copii/descarca', (req, res) => {
+router.get('/copii/descarca', async (req, res) => {
   const C = require('../copii-siguranta');
   const os = require('node:os');
   const path = require('node:path');
   const fs = require('node:fs');
   const nume = `platforma-${new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-')}.db`;
   const tmp = path.join(os.tmpdir(), `${Date.now()}-${nume}`);
-  C.copiaza(tmp);
+  await C.copiaza(tmp);
   log(req.user.id, null, 'copie de siguranță descărcată');
   res.download(tmp, nume, () => fs.unlink(tmp, () => {}));
 });
 router.post('/copii/acum', async (req, res) => {
   const C = require('../copii-siguranta');
-  await C.trimiteExtern(C.copiaZilnica());
+  await C.trimiteExtern(await C.copiaZilnica());
   res.json({ ok: true, ultima: C.lista().at(-1) || null, externa: C.stareExterna() });
 });
 router.post('/email/test', async (req, res) => {

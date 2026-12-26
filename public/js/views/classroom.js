@@ -142,10 +142,10 @@ function bannerIarna() {
 }
 
 export async function classPage({ params, refresh }) {
-  const d = await api.get(`/classes/${params.id}`);
+  // cele două cereri pleacă împreună (pe internet lent, un drum dus-întors mai puțin)
+  const [d, { games }] = await Promise.all([api.get(`/classes/${params.id}`), api.get('/games')]);
   const c = d.class;
   const manage = d.rights.manage;
-  const { games } = await api.get('/games');
 
   const addTeacher = async () => {
     const { members } = await api.get(`/orgs/${c.org_id}/members`);

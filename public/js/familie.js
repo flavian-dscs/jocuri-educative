@@ -607,8 +607,19 @@ async function zonaParinte(mesajSus) {
       h('button', { class: 'f-btn albastru', type: 'submit' }, '🏫 Leagă'));
     f.onsubmit = async (ev) => {
       ev.preventDefault();
+      const link = new FormData(f).get('link');
       try {
-        const r = await api(`/copii/${id}/leaga`, { link: new FormData(f).get('link') });
+        // 1. al cui e linkul? 2. părintele confirmă (mai ales dacă numele diferă) 3. abia apoi legăm (nu se poate anula)
+        const v = await api(`/copii/${id}/leaga`, { link, doar_verifica: 1 });
+        const eu = EU.copii.find((x) => String(x.id) === String(id));
+        const altNume = eu && v.copil.first_name.trim().toLowerCase() !== String(eu.first_name || '').trim().toLowerCase();
+        const unde = [v.copil.clasa && `clasa ${v.copil.clasa}`, v.copil.scoala].filter(Boolean).join(', ');
+        const text = `Linkul este pentru ${v.copil.first_name} ${v.copil.last_initial ? `${v.copil.last_initial}.` : ''}${unde ? ` (${unde})` : ''}.`
+          + (altNume ? `\n\n⚠️ Atenție: în aplicație copilul se numește ${eu.first_name}. Dacă nu e același copil, apăsați „Anulează”.` : '')
+          + (eu ? `\n\nDupă legare, tot ce a făcut ${eu.first_name} în aplicație trece la contul de la școală. Legarea nu se mai poate anula.` : '')
+          + '\n\nContinuați?';
+        if (!confirm(text)) return;
+        const r = await api(`/copii/${id}/leaga`, { link });
         zonaParinte(r.unit ? `Gata! ${r.copil.first_name} e legat de clasa de la școală. Tot ce a făcut în aplicație a fost păstrat.` : `${r.copil.first_name} a fost adăugat din clasa de la școală.`);
       } catch (e) {
         m.replaceChildren(eroare(e.message));

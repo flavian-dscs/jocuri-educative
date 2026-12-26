@@ -321,6 +321,12 @@ router.post('/copii/:id/leaga', (req, res) => {
   const m = String(req.body?.link || '').trim().match(/([A-Za-z0-9_-]{20,40})\/?\s*$/);
   const scoala = m ? one('SELECT * FROM students WHERE parent_token = ? AND active = 1', m[1]) : null;
   if (!scoala) throw new HttpError(404, 'Nu am găsit copilul. Lipește linkul întreg primit de la învățător pentru pagina părinților.');
+  // întâi doar vedem al cui e linkul (numele, clasa, școala), ca părintele să confirme înainte de legare
+  if (req.body?.doar_verifica) {
+    const cls = F.clasaCopilului(scoala);
+    const scoalaNume = cls ? one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name || null : null;
+    return res.json({ copil: { first_name: scoala.first_name, last_initial: (scoala.last_name || '').charAt(0), clasa: cls ? className(cls) : null, scoala: scoalaNume } });
+  }
   const deja = one('SELECT 1 AS x FROM family_children WHERE parent_id = ? AND student_id = ?', p.id, scoala.id);
   if (req.params.id === 'nou') {
     if (deja) throw new HttpError(409, 'Copilul este deja în contul tău.');

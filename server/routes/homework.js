@@ -499,14 +499,18 @@ prof.post('/students/:id/parent-link', (req, res) => {
 // ---------- public: elevii (tema) și părinții ----------
 const pub = express.Router();
 
-// limită simplă pe IP, ca un cod să nu poată fi ghicit încercând la nesfârșit
+// limită pe IP, ca un cod să nu poată fi ghicit încercând la nesfârșit. Se numără doar codurile GREȘITE (404):
+// o școală întreagă iese pe internet cu același IP (și, în spatele unui proxy, IP-ul poate fi comun multor școli),
+// așa că elevii și părinții cu linkuri bune nu trebuie să se blocheze unii pe alții.
 const incercari = new Map();
-pub.use(['/tema', '/parinte'], (req, _res, next) => {
+const GRESELI_PE_MINUT = 60;
+pub.use(['/tema', '/parinte'], (req, res, next) => {
   const k = req.ip;
   const now = Date.now();
-  const e = incercari.get(k);
-  if (!e || now - e.t > 60_000) incercari.set(k, { t: now, n: 1 });
-  else if (++e.n > 90) throw new HttpError(429, 'Prea multe cereri. Mai încearcă peste un minut.');
+  let e = incercari.get(k);
+  if (!e || now - e.t > 60_000) incercari.set(k, (e = { t: now, n: 0 }));
+  if (e.n >= GRESELI_PE_MINUT) throw new HttpError(429, 'Prea multe coduri greșite. Mai încercați peste un minut.');
+  res.on('finish', () => { if (res.statusCode === 404) e.n++; });
   // doar intrările expirate se șterg (un clear() ar reseta și limita celor care încearcă acum coduri)
   if (incercari.size > 5000) for (const [ip, x] of incercari) if (now - x.t > 60_000) incercari.delete(ip);
   next();

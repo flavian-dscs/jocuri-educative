@@ -24,15 +24,33 @@ export function felLocal(R = SR) {
 export const existaMicrofon = () => !!felLocal() && globalThis.isSecureContext !== false && !!globalThis.navigator?.mediaDevices;
 
 const stari = new Map(); // lang → Promise<'available'|'downloadable'|'downloading'|'unavailable'>
+// 🛡️ Pe unele browsere, întrebarea „ai limba pe dispozitiv?” a închis cu totul fila (văzut în testarea dinaintea
+// lansării, în Chromium fără ecran). Ca să nu se repete la fiecare lecție: înainte de întrebare punem un semn, după
+// răspuns îl scoatem. Dacă fila a căzut între timp, semnul rămâne, iar data viitoare nu mai întrebăm deloc (butonul
+// nu apare pe acel dispozitiv). Și nu așteptăm la nesfârșit un răspuns: după 4 s socotim că nu merge.
+const SEMN = 'je:microfon-verificare';
+const PICAT = 'je:microfon-picat';
+const citeste = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
+const scrieCheie = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch {} };
+if (citeste(SEMN)) {
+  scrieCheie(PICAT, '1'); // ultima verificare nu s-a mai terminat: fila a căzut
+  scrieCheie(SEMN, null);
+}
+// închiderea obișnuită a paginii în timpul verificării nu e o cădere
+globalThis.addEventListener?.('pagehide', () => scrieCheie(SEMN, null));
 function stareLimba(lang) {
   const fel = felLocal();
-  if (!fel) return Promise.resolve('unavailable');
+  if (!fel || citeste(PICAT)) return Promise.resolve('unavailable');
   if (!stari.has(lang))
     stari.set(lang, (async () => {
+      scrieCheie(SEMN, lang);
       try {
-        return String(fel === 'nou' ? await SR.available({ langs: [lang], processLocally: true }) : await SR.availableOnDevice(lang));
+        const intrebare = fel === 'nou' ? SR.available({ langs: [lang], processLocally: true }) : SR.availableOnDevice(lang);
+        return String(await Promise.race([intrebare, new Promise((r) => setTimeout(() => r('unavailable'), 4000))]));
       } catch {
         return 'unavailable';
+      } finally {
+        scrieCheie(SEMN, null);
       }
     })());
   return stari.get(lang);

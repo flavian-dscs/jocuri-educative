@@ -21,6 +21,9 @@
 .raport-strat { position: fixed; inset: 0; z-index: 2147483000; background: rgba(15, 23, 42, .55); display: grid; place-items: center; padding: 16px; }
 .rap-cutie { background: #fff; border-radius: 20px; padding: clamp(14px, 3vmin, 28px); width: min(640px, 100%); max-height: 100%; overflow: auto; box-shadow: 0 20px 50px rgba(0,0,0,.3); display: flex; flex-direction: column; gap: 12px; text-align: left; }
 .rap-cutie h2 { margin: 0; font-size: clamp(1.2rem, 3.2vmin, 1.7rem); }
+.rap-cutie { position: relative; }
+.rap-x { position: absolute; top: 8px; right: 8px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: #f1f3f7; font-size: 1.2rem; cursor: pointer; }
+.rap-cutie h2 { padding-right: 48px; }
 .rap-intrebare { background: #f6f7fb; border-radius: 12px; padding: 10px 14px; font-weight: 700; }
 .rap-corect { font-weight: 600; color: #475569; margin-top: 4px; }
 .rap-motive { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; }
@@ -86,15 +89,19 @@
       };
       return b;
     });
+    const laTasta = (e) => e.key === 'Escape' && inchide();
     const inchide = () => {
+      document.removeEventListener('keydown', laTasta);
       if (!strat.isConnected) return;
       strat.remove();
       if (pusPauza && Pz.activ) Pz.continua();
     };
+    document.addEventListener('keydown', laTasta);
     const d = dateRaport(ex);
     const cutie = el(
       'div',
       { class: 'rap-cutie', role: 'dialog', 'aria-label': 'Raportează întrebarea' },
+      el('button', { class: 'rap-x', type: 'button', 'aria-label': 'Închide', onclick: () => inchide() }, '✕'),
       el('h2', {}, '🚩 Ceva nu e în regulă la întrebare?'),
       el('div', { class: 'rap-intrebare' }, d.visual ? `${d.visual} ` : '', d.prompt, d.corect && !ex.potrivire ? el('div', { class: 'rap-corect' }, 'Răspunsul socotit corect: ', el('b', {}, d.corect)) : null),
       el('div', { class: 'rap-motive' }, motive),

@@ -1,6 +1,6 @@
 // Temele pentru acasă: profesorul alege lecțiile, elevii o fac acasă cu un link / cod.
 import { api } from '../api.js';
-import { h, card, table, modal, toast, confirmModal, fmtDate, fieldEl } from '../ui.js';
+import { h, card, table, modal, toast, confirmModal, fmtDate, fieldEl, cate } from '../ui.js';
 import { catalogLectii, lectiiPeMaterii } from '../lectii.js';
 import { NUME_MATERII } from '../materii-nume.js';
 import { studentCell } from './school.js';
@@ -390,7 +390,7 @@ export function temeCard(c, licenseOk) {
         homework.length
           ? table(
               [
-                { label: 'Tema', render: (t) => h('div', {}, h('b', {}, t.title), h('div', { class: 'muted small' }, `${t.count} întrebări · cod ${t.code}`, t.only_students.length ? ` · 👥 pentru ${t.only_students.length} elevi` : '')) },
+                { label: 'Tema', render: (t) => h('div', {}, h('b', {}, t.title), h('div', { class: 'muted small' }, `${cate(t.count, 'întrebare', 'întrebări')} · cod ${t.code}`, t.only_students.length ? ` · 👥 pentru ${cate(t.only_students.length, 'elev', 'elevi')}` : '')) },
                 { label: 'Termen', render: (t) => (t.closed ? h('span', { class: 'badge' }, 'închisă') : t.due_on ? fmtDate(t.due_on) : '—') },
                 { label: 'Au făcut-o', class: 'num', render: (t) => `${t.done} / ${t.only_students.length || students}` },
                 { label: 'Media', class: 'num', render: (t) => (t.procent == null ? '—' : `${t.procent}%`) },

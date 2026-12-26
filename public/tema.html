@@ -2,6 +2,7 @@
 <html lang="ro">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <script src="/js/fara-zoom.js"></script>
 <title>Tema pentru acasă – sKOOLplay</title>
@@ -175,7 +176,9 @@
 
   function cereCod(mesaj) {
     const inp = e('input', { maxlength: 10, placeholder: 'COD', value: cod, autocomplete: 'off', 'aria-label': 'Codul temei' });
-    const mergi = () => inp.value.trim() && (location.href = `/${ZI ? 'zi' : 'tema'}/${encodeURIComponent(inp.value.trim().toUpperCase())}`);
+    // codul fără spații sau cratime („z6p 5u56” → „Z6P5U56”); altfel adresa nu se potrivește și ajunge la autentificarea profesorilor
+    const curat = () => inp.value.replace(/[^a-z0-9]/gi, '').toUpperCase();
+    const mergi = () => curat() && (location.href = `/${ZI ? 'zi' : 'tema'}/${encodeURIComponent(curat())}`);
     inp.addEventListener('keydown', (ev) => ev.key === 'Enter' && mergi());
     arata(card(e('div', { class: 'icon-mare centru' }, ZI ? '🔥' : '📝'), e('h1', {}, ZI ? 'Provocarea zilei' : 'Tema pentru acasă'), e('p', { class: 'sub' }, ZI ? 'Scrie codul clasei, primit de la învățător.' : 'Scrie codul primit de la învățător.'), mesaj ? e('p', { class: 'eroare' }, mesaj) : null, e('div', { class: 'cod' }, inp, e('button', { class: 'btn-mare', onclick: mergi }, 'Intră ▶'))));
     inp.focus();
@@ -539,8 +542,9 @@
     const zona = e('div', { class: 'zona-tema' });
     app.replaceChildren(bara(d, elev), e('main', { class: 'tema' }, card(progres, zona)));
 
-    function deseneazaProgres() {
-      progres.replaceChildren(e('span', {}, `Întrebarea ${Math.min(i + 1, N)} din ${N}`), e('div', { class: 'bara-p' }, e('i', { style: { width: `${(100 * i) / N}%` } })), e('span', {}, `⭐ ${raspunsuri.filter((r) => r.correct).length}`));
+    // după un răspuns, contorul rămâne la întrebarea la care s-a răspuns până la „Următoarea”
+    function deseneazaProgres(dupaRaspuns = false) {
+      progres.replaceChildren(e('span', {}, `Întrebarea ${dupaRaspuns ? i : Math.min(i + 1, N)} din ${N}`), e('div', { class: 'bara-p' }, e('i', { style: { width: `${(100 * i) / N}%` } })), e('span', {}, `⭐ ${raspunsuri.filter((r) => r.correct).length}`));
     }
     function urmatoarea() {
       deseneazaProgres();
@@ -553,7 +557,7 @@
           raspunsuri.push({ ...J.inregistrare(ex, corect), ales: ex.choices?.[ales] ?? null });
           corect ? J.sunet.ok() : J.sunet.gresit();
           i++;
-          deseneazaProgres();
+          deseneazaProgres(true);
           btn = e('button', { class: 'btn-mare urmatoarea', onclick: urmatoarea }, i >= N ? 'Gata! ✔' : 'Următoarea ▶');
           zona.append(btn);
           btn.focus();

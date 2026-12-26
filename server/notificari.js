@@ -173,6 +173,8 @@ const acumRo = () => {
   return { zi: process.env.ZI_AZI || `${g('year')}-${g('month')}-${g('day')}`, ora: process.env.ZI_ORA != null ? Number(process.env.ZI_ORA) : Number(g('hour')) };
 };
 
+const pauza = () => new Promise((r) => setImmediate(r));
+
 /** Rezumatul de seară: un singur email cu tot ce a făcut copilul azi (pentru cei care au ales „seara”). */
 async function rezumatSeara({ fortat = false } = {}) {
   const { zi, ora } = acumRo();
@@ -180,6 +182,7 @@ async function rezumatSeara({ fortat = false } = {}) {
   let trimise = 0;
   const parinti = all("SELECT DISTINCT p.* FROM parents p JOIN notificari n ON n.parent_id = p.id WHERE p.email_pref = 'seara' AND n.emailed = 0 AND (p.rezumat_la IS NULL OR p.rezumat_la < ?)", zi);
   for (const p of parinti) {
+    await pauza(); // între părinți, serverul răspunde și altor cereri (pe o bază mare, bucla durează)
     const ns = all('SELECT * FROM notificari WHERE parent_id = ? AND emailed = 0 AND created_at >= datetime(\'now\', \'-2 days\') ORDER BY id', p.id).map(out);
     run('UPDATE parents SET rezumat_la = ? WHERE id = ?', zi, p.id);
     if (!ns.length) continue;
@@ -237,6 +240,7 @@ async function raportSaptamanal({ fortat = false } = {}) {
   let trimise = 0;
   const parinti = all('SELECT DISTINCT p.* FROM parents p JOIN family_children f ON f.parent_id = p.id WHERE p.raport_sapt_la IS NULL OR p.raport_sapt_la < ?', luni);
   for (const p of parinti) {
+    await pauza();
     run('UPDATE parents SET raport_sapt_la = ? WHERE id = ?', luni, p.id);
     const copii = all('SELECT s.* FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ? AND s.active = 1', p.id);
     const rapoarte = copii.map((s) => Pr.raport(s, luni)).filter((r) => r.zile_active || r.stele);

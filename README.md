@@ -147,7 +147,7 @@ mai mult timp, iar la recapitulare au doar 3 perechi.
 - Profesorii pot scrie propriile exerciții (tipul „Unește coloana A cu coloana B”): câte o pereche pe rând,
   `termen = definiție`, sau la import: `Cerința | termen = definiție | termen = definiție | …`.
 
-Jocurile care nu pot afișa două coloane (Țară, țară, vrem ostași!; Statuile; Spânzurătoarea; Șarpele) primesc aceeași
+Jocurile care nu pot afișa două coloane (Țară, țară, vrem ostași!; Statuile; Ghicește cuvântul; Șarpele) primesc aceeași
 întrebare în forma simplă, cu variante: „Ce se potrivește cu …?”.
 
 ## Întrebările profesorilor
@@ -194,7 +194,7 @@ Fiecare elev are un album cu 6 pagini a câte 10 abțibilduri: eroi și domnitor
   - **Nu te supăra, frate!** 🎲: dai cu zarul doar după un răspuns corect. Fiecare jucător are 2 pioni, iar pionul celuilalt poate fi trimis înapoi la start.
   - **Șarpele** 🐍: ca pe telefoanele de altădată, fiecare elev își conduce șarpele spre fructul cu răspunsul corect.
   - **Vapoare** 🚢: bătălie navală pe coordonate (A–F, 1–6). Elevul trage doar dacă răspunde corect.
-  - **Spânzurătoarea** 🔤: ghicești cuvântul literă cu literă. Indiciul este o întrebare din lecții.
+  - **Ghicește cuvântul** 🔤 (fost „Spânzurătoarea”; desenul e un om de zăpadă): ghicești cuvântul literă cu literă. Indiciul este o întrebare din lecții.
   - **Țări, orașe, ape, munți** 🗺️: elevii aleg răspunsul care începe cu litera dată, la fiecare categorie. Cine termină primul strigă STOP!
   - **Statuile** 🗿: joc de mișcare pentru toată clasa. Toți elevii prezenți primesc XP și bănuți pentru participare.
 

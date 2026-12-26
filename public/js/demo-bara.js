@@ -63,13 +63,16 @@
       class: `demo-actiune ${cls}`.trim(), type: 'button',
       onclick: async (ev) => {
         if (intrebare && !confirm(intrebare)) return;
-        ev.currentTarget.disabled = true;
-        ev.currentTarget.textContent = 'Un moment…';
+        const btn = ev.currentTarget;
+        btn.disabled = true;
+        btn.textContent = 'Un moment…';
         try {
           const r = await cere(url, {});
           await mergiLa(r.url);
         } catch (e) {
           alert(e.message);
+          btn.disabled = false;
+          btn.textContent = text;
         }
       },
     }, text);

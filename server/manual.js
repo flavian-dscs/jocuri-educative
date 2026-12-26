@@ -36,7 +36,7 @@ const STOP = new Set('care este sunt pentru cum unde cand cine ceva mai foarte p
 const cuvinte = (s) => fara(s).split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !STOP.has(w)).map((w) => w.slice(0, 5));
 
 /** Cele mai potrivite articole pentru o întrebare: [{ articol, scor }]. */
-function cauta(intrebare, max = 3) {
+function cauta(intrebare, max = 3, { rol = null } = {}) {
   const q = [...new Set(cuvinte(intrebare))];
   if (!q.length) return [];
   return articole()
@@ -47,6 +47,8 @@ function cauta(intrebare, max = 3) {
       let scor = 0;
       let inTitlu = 0;
       for (const w of q) scor += (t.has(w) ? (inTitlu++, 4) : 0) + (k.has(w) ? 2 : 0) + (c.has(w) ? 1 : 0);
+      // cine întreabă: un învățător primește întâi articolul pentru învățători, nu pe cel pentru părinți
+      if (rol && scor) scor += a.roluri.includes(rol) ? 3 : a.roluri.length === 1 && a.roluri[0] === 'parinte' ? -3 : 0;
       // la egalitate: titlul cel mai „la obiect” (cât din titlu e chiar întrebarea)
       return { articol: a, scor, precizie: t.size ? inTitlu / t.size : 0 };
     })

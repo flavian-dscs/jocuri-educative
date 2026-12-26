@@ -466,7 +466,7 @@ function salveazaElev(cls, studentId, { puncte_tari, de_lucrat, stare } = {}, us
     if (!['ciorna', 'final'].includes(stare)) throw new HttpError(400, 'Starea e „ciorna” sau „final”.');
     if (stare === 'final') {
       const lipsa = A(cls).competente.filter((c) => !(c.cheie in r.niveluri)).length;
-      if (lipsa) throw new HttpError(400, `Mai sunt ${lipsa} competențe fără nivel bifat. Bifați-le pe toate înainte de a salva raportul ca final.`);
+      if (lipsa) throw new HttpError(400, `Mai ${lipsa === 1 ? 'este o competență' : `sunt ${lipsa}${lipsa >= 20 ? ' de' : ''} competențe`} fără nivel bifat. Bifați-le pe toate înainte de a salva raportul ca final.`);
       if (!r.puncte_tari.trim() || !r.de_lucrat.trim()) throw new HttpError(400, 'Completați punctele tari și aspectele care necesită remediere sau aprofundare.');
     }
     if (stare === 'ciorna') r.trimis_la = null;

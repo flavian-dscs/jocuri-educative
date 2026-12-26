@@ -22,6 +22,13 @@ export const CSS = `
   .bloc { min-height: 60px; border-bottom: 1px dotted #999; padding: 4px 0; white-space: normal; }
   .semn { margin-top: 28px; }
   .nota { color: #666; font-size: 10px; margin-top: 18px; }
+  /* pe telefon (doar pe ecran, nu la tipar): coloanele de bifat se strâng, textul lung se rupe */
+  @media screen and (max-width: 480px) {
+    body { font-size: 11px; }
+    th, td { padding: 3px 4px; overflow-wrap: anywhere; }
+    th { font-size: 9.5px; hyphens: auto; }
+    td.c { width: 34px; font-size: 13px; }
+  }
 `;
 
 export function raportHtml(t, r) {

@@ -19,7 +19,10 @@ function salutaCand(...imgs) {
   } catch {}
   const a = new Image();
   a.onload = () => imgs.forEach((i) => (i.src = IMG_SALUT));
-  a.src = IMG_SALUT;
+  // animația (~330 KB) vine abia după ce s-a încărcat pagina și browserul e liber: nu încetinește prima afișare
+  const porneste = () => (window.requestIdleCallback || ((f) => setTimeout(f, 1500)))(() => { a.src = IMG_SALUT; }, { timeout: 4000 });
+  if (document.readyState === 'complete') porneste();
+  else window.addEventListener('load', porneste, { once: true });
 }
 
 function el(tag, props = {}, ...copii) {

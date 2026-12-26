@@ -3,9 +3,11 @@
 //   - în fiecare zi, o copie în BACKUP_DIR (implicit: dosarul „copii” de lângă baza de date);
 //   - păstrăm ultimele BACKUP_ZILE copii (implicit 14);
 //   - administratorul platformei poate descărca oricând o copie proaspătă.
-// Copia se face cu „VACUUM INTO”, care e sigur chiar dacă serverul scrie în acel moment.
+// Copia se face cu backup() din node:sqlite: pe bucăți, cu pauze, așa că serverul răspunde în timpul copiei
+// (VACUUM INTO, folosit înainte, oprea totul câteva secunde pe o bază mare). E sigur chiar dacă serverul scrie atunci.
 const fs = require('node:fs');
 const path = require('node:path');
+const { backup } = require('node:sqlite');
 const { db, DB_FILE } = require('./db');
 
 const DIR = process.env.BACKUP_DIR || path.join(path.dirname(DB_FILE), 'copii');
@@ -14,10 +16,10 @@ const ZILE = Math.max(1, Number(process.env.BACKUP_ZILE) || 14);
 const ziua = (d = new Date()) => d.toISOString().slice(0, 10);
 
 /** Scrie o copie a bazei de date în fișierul dat (care nu trebuie să existe). */
-function copiaza(fisier) {
+async function copiaza(fisier) {
   fs.mkdirSync(path.dirname(fisier), { recursive: true });
   if (fs.existsSync(fisier)) fs.unlinkSync(fisier);
-  db.exec(`VACUUM INTO '${fisier.replace(/'/g, "''")}'`);
+  await backup(db, fisier, { rate: 200 }); // 200 de pagini (~800 KB) pe pas, apoi serverul își vede de cereri
   return fisier;
 }
 
@@ -34,12 +36,18 @@ function lista() {
 }
 
 /** Copia zilei de azi (dacă nu există deja) și ștergerea celor vechi. */
-function copiaZilnica() {
-  if (DB_FILE === ':memory:') return null;
+let copiaInLucru = false;
+async function copiaZilnica() {
+  if (DB_FILE === ':memory:' || copiaInLucru) return null;
   const fisier = path.join(DIR, `platforma-${ziua()}.db`);
   if (!fs.existsSync(fisier)) {
     const tmp = `${fisier}.tmp`;
-    copiaza(tmp);
+    copiaInLucru = true;
+    try {
+      await copiaza(tmp);
+    } finally {
+      copiaInLucru = false;
+    }
     fs.renameSync(tmp, fisier);
     console.log(`[copii] copie de siguranță: ${path.basename(fisier)}`);
   }
@@ -94,10 +102,12 @@ function curatenie() {
   run("DELETE FROM mesaje WHERE created_at < datetime('now', '-365 days') AND id NOT IN (SELECT mesaj_id FROM raportari WHERE stare = 'deschisa')");
   // linkurile pentru parolă folosite sau expirate
   run("DELETE FROM reset_tokens WHERE expires_at < ? OR folosit_la < datetime('now', '-1 day')", new Date().toISOString());
+  // sesiunile de autentificare expirate (nu mai folosesc la nimic, dar rămâneau în bază)
+  run('DELETE FROM sessions WHERE expires_at < ?', new Date().toISOString());
 }
 
 function porneste() {
-  const fa = () => {
+  const fa = async () => {
     try {
       curatenie();
     } catch (e) {
@@ -105,7 +115,7 @@ function porneste() {
     }
     let fisier = null;
     try {
-      fisier = copiaZilnica();
+      fisier = await copiaZilnica();
     } catch (e) {
       console.error('[copii] nu am putut face copia de siguranță:', e.message);
     }

@@ -123,7 +123,7 @@ export async function dashboard() {
       ],
     }),
     d.intrebariRaportate
-      ? h('a', { href: '/platforma/intrebari-raportate', 'data-link': '', class: 'alerta-raport' }, h('span', { class: 'alerta-ico' }, '🚩'), h('span', {}, h('b', {}, d.intrebariRaportate === 1 ? '1 întrebare raportată' : `${d.intrebariRaportate} întrebări raportate`), ' ca greșite de cei care joacă. Verifică-le →'))
+      ? h('a', { href: '/platforma/intrebari-raportate', 'data-link': '', class: 'alerta-raport' }, h('span', { class: 'alerta-ico' }, '🚩'), h('span', {}, h('b', {}, d.intrebariRaportate === 1 ? '1 întrebare raportată' : `${d.intrebariRaportate} întrebări raportate`), d.intrebariRaportate === 1 ? ' ca greșită de cei care joacă. Verificați-o →' : ' ca greșite de cei care joacă. Verificați-le →'))
       : null,
     h(
       'div',

@@ -2,7 +2,7 @@
 // tipărit), testele date clasei, trecerea punctajelor pe itemi și raportul pe itemi, pe arii și pe elevi.
 // Testele sunt scrise de noi, în structura probelor din metodologie; nu sunt testele oficiale. Rezultatele nu sunt note.
 import { api } from '../api.js';
-import { h, card, pageHead, modal, toast, confirmModal, fmtDate } from '../ui.js';
+import { h, card, pageHead, modal, toast, confirmModal, fmtDate, cate } from '../ui.js';
 
 const TABURI = [
   ['teste', '📄 Testele de antrenament'],
@@ -182,7 +182,7 @@ function teste(d, classId, base, navigate) {
 function rezultate(d, base) {
   if (!d.sesiuni.length) return card('Încă nu ați dat niciun test', h('p', {}, 'Alegeți un test din „Testele de antrenament” și apăsați „▶ Dați testul”. După ce elevii îl rezolvă, treceți aici punctajele din barem.'));
   return card('Testele date clasei', h('div', { class: 'en-teste' }, d.sesiuni.map((s) => h('a', { class: 'en-test link-card', href: `${base}?s=${s.id}`, 'data-link': '' },
-    h('div', {}, h('b', {}, `${s.proba}: testul ${s.nr ?? ''} „${s.titlu}”`), h('div', { class: 'muted small' }, `${fmtDate(s.zi)} · punctaje trecute pentru ${s.trecuti} elevi`)),
+    h('div', {}, h('b', {}, `${s.proba}: testul ${s.nr ?? ''} „${s.titlu}”`), h('div', { class: 'muted small' }, `${fmtDate(s.zi)} · punctaje trecute pentru ${cate(s.trecuti, 'elev', 'elevi')}`)),
     h('span', { class: 'btn btn-sm' }, 'Deschide')))));
 }
 
@@ -287,7 +287,7 @@ function grila(classId, sid, test, d, laSalvare) {
         const r = await api.put(`/classes/${classId}/en/sesiuni/${sid}/punctaje`, { rezultate });
         for (const [, s] of stare) s.schimbat = false;
         laSalvare(r.raport);
-        toast(`Am salvat punctajele pentru ${r.salvate} elevi.`);
+        toast(`Am salvat punctajele pentru ${cate(r.salvate, 'elev', 'elevi')}.`);
       } catch (ex) {
         toast(ex.message, 'error');
       } finally {
@@ -393,7 +393,7 @@ function dupa(d, classId, base, navigate) {
     const total = s ? s.itemi.reduce((a, it) => a + it.max, 0) : 0;
     return h('div', { class: 'en-test' },
       h('div', {}, h('b', {}, p.nume), h('div', { class: 'muted small' }, s
-        ? `Proba din ${fmtDate(s.zi)} · ${s.itemi.length} itemi · ${total} de puncte · punctaje trecute pentru ${s.trecuti} elevi${s.absenti ? ` · ${s.absenti} absenți` : ''}`
+        ? `Proba din ${fmtDate(s.zi)} · ${s.itemi.length} itemi · ${cate(total, 'punct', 'puncte')} · punctaje trecute pentru ${cate(s.trecuti, 'elev', 'elevi')}${s.absenti ? ` · ${cate(s.absenti, 'absent', 'absenți')}` : ''}`
         : 'Structura probei nu e trecută încă.')),
       h('div', { class: 'en-butoane' },
         s ? h('a', { class: 'btn btn-sm btn-primary', href: `${base}?s=${s.id}`, 'data-link': '' }, s.trecuti ? '📊 Punctaje și raport' : '✏️ Trec punctajele') : null,

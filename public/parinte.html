@@ -186,8 +186,9 @@ try {
             a.citit
               ? h('div', { class: 'small p-ok' }, '✓ Citit')
               : h('button', { class: 'p-buton p-buton-mic', onclick: async (e) => {
-                  e.currentTarget.disabled = true;
-                  try { await cere(`/anunturi/${a.id}/citit`, {}); a.citit = true; deseneaza(); } catch (err) { alert(err.message); e.currentTarget.disabled = false; }
+                  const btn = e.currentTarget; // după await, e.currentTarget nu mai există
+                  btn.disabled = true;
+                  try { const x = await cere(`/anunturi/${a.id}/citit`, {}); a.citit = true; D.noi = x.noi; deseneaza(); } catch (err) { alert(err.message); btn.disabled = false; }
                 } }, a.important ? '✅ Am citit (confirm)' : '✓ Am citit')))
         : h('p', { class: 'muted' }, 'Niciun anunț deocamdată.'));
 
@@ -213,8 +214,9 @@ try {
           r.citit_la
             ? h('div', { class: 'small p-ok' }, '✓ Citit')
             : h('button', { class: 'p-buton p-buton-mic', onclick: async (e) => {
-                e.currentTarget.disabled = true;
-                try { const x = await cere(`/rapoarte/${r.id}/citit`, {}); r.citit_la = 'acum'; D.noi = x.noi; deseneaza(); } catch (err) { alert(err.message); e.currentTarget.disabled = false; }
+                const btn = e.currentTarget;
+                btn.disabled = true;
+                try { const x = await cere(`/rapoarte/${r.id}/citit`, {}); r.citit_la = 'acum'; D.noi = x.noi; deseneaza(); } catch (err) { alert(err.message); btn.disabled = false; }
               } }, '✓ Am citit'));
         const cap = h('summary', { class: 'p-rz-cap' }, h('b', {}, `📅 ${r.data.charAt(0).toUpperCase()}${r.data.slice(1)}`), r.citit_la ? null : h('span', { class: 'badge warn', style: { marginLeft: '8px' } }, 'nou'));
         return h('details', { class: `p-rz ${r.citit_la ? '' : 'nou'}`, open: deschis || !r.citit_la }, cap, corp);
@@ -303,7 +305,7 @@ try {
       deseneaza();
       if (location.hash === '#scoala') loc.scrollIntoView({ block: 'start' });
       // mesajele școlii și răspunsurile la cereri devin „văzute” după ce pagina a stat deschisă câteva secunde
-      if (D.mesaje.some((m) => m.din === 'scoala' && !m.citit) || D.cereri.some((c) => !c.vazut_familie)) setTimeout(() => cere('/scoala/vazut', {}).catch(() => {}), 4000);
+      if (D.mesaje.some((m) => m.din === 'scoala' && !m.citit) || D.cereri.some((c) => !c.vazut_familie)) setTimeout(() => cere('/scoala/vazut', {}).then((y) => { D.noi = y.noi; deseneaza(); }).catch(() => {}), 4000);
     }).catch(() => loc.remove());
     return loc;
   }

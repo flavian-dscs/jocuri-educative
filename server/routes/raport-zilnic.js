@@ -222,6 +222,13 @@ const cuvant = (nume) => new RegExp(`(?<![\\p{L}\\p{N}])(?:${nume.map(scapa).joi
 function faraNume(text, s) {
   let t = String(text || '');
   const al = [s.first_name, s.last_name].filter((x) => x && x.length > 1);
+  // întâi numele întregi ale colegilor („Ion Popescu”): un coleg poate avea același nume de familie ca elevul,
+  // iar atunci „Ion Popescu” trebuie să devină „un coleg”, nu „un coleg «COPILUL»”
+  const intregi = all('SELECT first_name, last_name FROM students WHERE class_id = ? AND id != ?', s.class_id, s.id)
+    .filter((c) => c.first_name && c.last_name && c.first_name.toLowerCase() !== String(s.first_name || '').toLowerCase())
+    .flatMap((c) => [[c.first_name, c.last_name], [c.last_name, c.first_name]])
+    .map((pereche) => pereche.map(scapa).join('\\s+'));
+  if (intregi.length) t = t.replace(new RegExp(`(?<![\\p{L}\\p{N}])(?:${intregi.join('|')})(?![\\p{L}\\p{N}])`, 'giu'), 'un coleg');
   if (al.length) t = t.replace(new RegExp(`${cuvant(al).source}(?:\\s+${cuvant(al).source})?`, 'giu'), '«COPILUL»');
   const colegi = [...new Set(all('SELECT first_name, last_name FROM students WHERE class_id = ? AND id != ?', s.class_id, s.id)
     .flatMap((c) => [c.first_name, c.last_name]).filter((x) => x && x.length > 2 && !al.some((a) => a.toLowerCase() === x.toLowerCase())))];

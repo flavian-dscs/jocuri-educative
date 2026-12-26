@@ -154,9 +154,21 @@ export function pornesteGhid(userId) {
   });
 }
 
+let asteaptaGhid = false;
 /** La prima intrare: pornește singur după ce s-a încărcat meniul clasei. */
 export function ghidLaPrimaIntrare(userId) {
   if (ghidVazut(userId) || turActiv()) return;
   // nu peste un joc pornit la tablă: ghidul apare la următoarea intrare, când nu se joacă
-  setTimeout(() => !ghidVazut(userId) && !turActiv() && document.querySelector('.sidebar') && !document.querySelector('.play-stage') && pornesteGhid(userId), 1500);
+  // nici peste manual, o fereastră deschisă sau un clip: atunci așteaptă până se închid (cel mult câteva minute)
+  const ocupat = () => location.pathname.startsWith('/manual') || document.querySelector('.modal-back, .ghid-vitrina, video, .play-stage');
+  if (asteaptaGhid) return; // o singură așteptare, oricâte pagini se deschid între timp
+  asteaptaGhid = true;
+  let incercari = 0;
+  const incearca = () => {
+    if (ghidVazut(userId) || turActiv() || !document.querySelector('.sidebar')) return (asteaptaGhid = false);
+    if (ocupat()) return ++incercari < 120 ? setTimeout(incearca, 3000) : (asteaptaGhid = false);
+    asteaptaGhid = false;
+    pornesteGhid(userId);
+  };
+  setTimeout(incearca, 1500);
 }

@@ -225,7 +225,9 @@ test('serverul: regulile, partida rejucată, răspunsurile, bănuții cu plafon,
     assert.strictEqual(g.rezultat.rezultat, 'renunt');
     assert.strictEqual(g.rezultat.bani, 0);
 
-    // 7️⃣ Șeptică: punctele numărate corect aduc bănuți
+    // 7️⃣ Șeptică: punctele numărate corect aduc bănuți. Partidele de mai sus (cu rezultate întâmplătoare) pot atinge
+    // plafonul zilnic de partide plătite; le mutăm pe ieri, ca Șeptica să înceapă de la zero.
+    require('../server/db').run("UPDATE cartile_partide SET zi = date(zi, '-1 day')");
     s = (await p('POST', `${u}/start`, { joc: 'septica', nivel: 'istet', incepe: 1 })).body;
     const { st: sp, mutari: ms } = joacaSeptica(s.seed, 'istet', 1);
     g = (await p('POST', `${u}/gata`, { id: s.id, mutari: ms, puncte: sp.puncte[0] })).body;

@@ -68,6 +68,8 @@ async function evaluare(d, incarca) {
   const tip = h('select', {}, h('option', { value: 'initiala' }, `Inițială (achizițiile din ${sursa})`), h('option', { value: 'progres' }, `De progres (clasa ${clasaNume(c.grade)})`));
   const nr = h('select', {}, [10, 15, 20].map((n) => h('option', { value: n, selected: n === (c.grade === 0 ? 10 : 15) }, `${n} întrebări`)));
   const porneste = async (materie) => {
+    const numeTip = tip.selectedOptions?.[0]?.textContent || tip.value;
+    if (!(await confirmModal({ title: 'Porniți evaluarea?', message: `Se creează evaluarea la ${materie === 'romana' ? 'limba română' : 'matematică'} (${numeTip}, ${nr.selectedOptions?.[0]?.textContent || nr.value}), cu cod pentru copii.`, confirmLabel: '▶ Pornește' }))) return;
     try {
       const r = await api.post(`/classes/${c.id}/ir/evaluare`, { materie, tip: tip.value, count: Number(nr.value) });
       toast('Evaluarea e gata. Copiii intră cu codul sau scanează codul QR.');
@@ -83,9 +85,9 @@ async function evaluare(d, incarca) {
       h('p', {}, 'Întrebările sunt alese din programă, pe domenii (citire, scriere, comunicare, calcul, probleme…). Copiii răspund pe tabletă sau pe foi tipărite; dumneavoastră vedeți pentru fiecare copil ce competențe sunt formate și ce trebuie recuperat.'),
       h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } },
         h('label', {}, 'Tipul', tip), h('label', {}, 'Lungimea', nr),
-        h('button', { class: 'btn btn-primary', onclick: () => porneste('romana') }, '📖 Limba română'),
-        h('button', { class: 'btn btn-primary', onclick: () => porneste('matematica') }, '🔢 Matematică')),
-      h('p', { class: 'muted small' }, c.grade <= 1 ? 'La CP și clasa I, întrebările se citesc cu voce pe tabletă. Pe hârtie, citește-le tu, pe rând.' : 'Sfat: dați evaluarea în prima săptămână de ÎR, apoi o evaluare de progres la jumătatea și la sfârșitul semestrului.'))),
+        h('button', { class: 'btn btn-primary', onclick: () => porneste('romana') }, '▶ Pornește la 📖 limba română'),
+        h('button', { class: 'btn btn-primary', onclick: () => porneste('matematica') }, '▶ Pornește la 🔢 matematică')),
+      h('p', { class: 'muted small' }, c.grade <= 1 ? 'La CP și clasa I, întrebările se citesc cu voce pe tabletă. Pe hârtie, citiți-le dumneavoastră, pe rând.' : 'Sfat: dați evaluarea în prima săptămână de ÎR, apoi o evaluare de progres la jumătatea și la sfârșitul semestrului.'))),
     d.evaluari.length
       ? card('Evaluările clasei', h('div', { class: 'table-wrap' }, h('table', { class: 'table' },
           h('thead', {}, h('tr', {}, h('th', {}, 'Evaluarea'), h('th', {}, 'Data'), h('th', { class: 'num' }, 'Au răspuns'), h('th', {}, ''))),

@@ -923,6 +923,9 @@ function open(file = DB_FILE) {
   // synchronous = NORMAL: în modul WAL baza rămâne mereu întreagă; doar ultimele scrieri dinaintea unei căderi de curent
   // pot lipsi. Fără el, fiecare scriere așteaptă discul (fsync), iar serverul stă pe loc la fiecare răspuns salvat.
   db.exec('PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 5000; PRAGMA synchronous = NORMAL;');
+  // jurnalul WAL nu rămâne mare pe disc după scrieri multe (de ex. crearea școlii demo); tabelele temporare în memorie;
+  // 32 MB de cache pentru pagini (sigur pe planul cu 512 MB RAM). Măsurat în ORT: −12% pe interogările paginilor.
+  db.exec('PRAGMA journal_size_limit = 67108864; PRAGMA temp_store = MEMORY; PRAGMA cache_size = -32000;');
   db.exec(SCHEMA);
   // rolurile noi (secretariat, contabilitate, personal de proiect): tabela veche avea CHECK doar pentru director/profesor
   if (!(db.prepare("SELECT sql FROM sqlite_master WHERE name = 'org_members'").get()?.sql || '').includes('secretariat')) {
@@ -1132,6 +1135,33 @@ COMMIT;`);
   // școala demo pentru prezentări (server/demo-scoala.js) și sesiunile deschise în ea de administratorul platformei
   if (!coloane('organizations').includes('demo')) db.exec('ALTER TABLE organizations ADD COLUMN demo INTEGER NOT NULL DEFAULT 0');
   if (!coloane('sessions').includes('demo_admin')) db.exec('ALTER TABLE sessions ADD COLUMN demo_admin INTEGER');
+  // ⚡ indexuri măsurate în testarea dinaintea lansării (ORT, zona G), pe o bază de 51 de școli, 12.578 de elevi și
+  // 2,2 milioane de răspunsuri. Între paranteze: interogarea ajutată și timpul înainte → după.
+  db.exec(`
+    -- meniul fiecărei pagini (lista claselor, ultimul joc), panoul școlii, pagina clasei (8 → 0,08 ms)
+    CREATE INDEX IF NOT EXISTS idx_sessions_class ON game_sessions(class_id, started_at);
+    -- mascota clasei la sfârșitul fiecărui joc pe tablă (459 → 0,01 ms)
+    CREATE INDEX IF NOT EXISTS idx_answers_sesiune ON answers(session_id) WHERE session_id IS NOT NULL;
+    -- după fiecare lecție acasă și raportul săptămânal pentru părinți (112 → 0,002 ms; raportul: 447 s → 7 s)
+    CREATE INDEX IF NOT EXISTS idx_notificari_copil ON notificari(student_id, kind, created_at);
+    -- părinții unui copil (la fiecare lecție acasă) și ștergerea copilului
+    CREATE INDEX IF NOT EXISTS idx_family_copil ON family_children(student_id);
+    -- rezumatul de seară trimis părinților (71 → 1,7 ms)
+    CREATE INDEX IF NOT EXISTS idx_notificari_netrimise ON notificari(parent_id) WHERE emailed = 0;
+    -- săptămâna copilului, legătura cu părinții (13 → 0,01 ms pe fiecare elev)
+    CREATE INDEX IF NOT EXISTS idx_hw_results_elev ON homework_results(student_id);
+    -- calificativele unui test (raportul învățării, evaluarea) și ștergerea unui test sau a unui copil
+    CREATE INDEX IF NOT EXISTS idx_calificative_test ON calificative(homework_id) WHERE homework_id IS NOT NULL;
+    CREATE INDEX IF NOT EXISTS idx_calificative_elev ON calificative(student_id);
+    -- raportul învățării pe profesor și adeverința profesorului (13 → 0,01 ms)
+    CREATE INDEX IF NOT EXISTS idx_homework_autor ON homework(created_by, created_at);
+    CREATE INDEX IF NOT EXISTS idx_homework_org ON homework(org_id, created_at);
+    CREATE INDEX IF NOT EXISTS idx_class_stele_autor ON class_stele(user_id, created_at);
+    -- fluența citirii pe clasă (remediere)
+    CREATE INDEX IF NOT EXISTS idx_fluenta_clasa ON lectura_fluenta(class_id, zi);
+    -- sesiunile expirate se șterg zilnic
+    CREATE INDEX IF NOT EXISTS idx_sessions_expira ON sessions(expires_at);
+  `);
   return db;
 }
 

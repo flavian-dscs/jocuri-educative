@@ -128,7 +128,7 @@ test('raportul de la CP: propunerile, confirmarea, finalizarea, părinții și c
     // final: doar cu toate competențele bifate și cu textele completate
     r = await inv('PUT', `/classes/${c0}/raport-cp/elevi/${bun}`, { puncte_tari: 'Citește etichete.', de_lucrat: 'Numărarea.', stare: 'final' });
     assert.equal(r.status, 400);
-    assert.match(r.body.error, /47 competențe/);
+    assert.match(r.body.error, /47 de competențe/);
     assert.equal((await inv('PUT', `/classes/${c0}/raport-cp/elevi/${bun}/informat`, { zi: '2027-06-01' })).status, 400, 'se comunică doar raportul final');
     const toate = Object.fromEntries(CP.COMPETENTE.map((c) => [c.cheie, 2]));
     assert.equal((await inv('PUT', `/classes/${c0}/raport-cp/elevi/${bun}/niveluri`, { niveluri: toate })).status, 200);
@@ -186,7 +186,7 @@ test('raportul de la CP: propunerile, confirmarea, finalizarea, părinții și c
     assert.equal((await director('PUT', `/classes/${c1}/raport-cp/elevi/${e1}/niveluri`, { niveluri: { 'limbaj.2.4': 2 } })).status, 200, 'competență care există doar la clasa I');
     assert.equal((await director('PUT', `/classes/${c1}/raport-cp/elevi/${e1}/niveluri`, { niveluri: { 'cognitiv.1.1': 2 } })).status, 200);
     r = await director('PUT', `/classes/${c1}/raport-cp/elevi/${e1}`, { puncte_tari: 'x', de_lucrat: 'y', stare: 'final' });
-    assert.match(r.body.error, /49 competențe/);
+    assert.match(r.body.error, /49 de competențe/);
   } finally {
     server.close();
   }

@@ -43,6 +43,8 @@ function parseDate(s) {
 export const fmtDate = (s) => (s ? dtf.format(parseDate(s)) : '—');
 export const fmtDateTime = (s) => (s ? dtfTime.format(parseDate(s)) : '—');
 export const fmtNum = (n) => nf.format(n ?? 0);
+/** „1 elev”, „5 elevi”, „25 de elevi” (de la 20 în sus, „de”, ca în română). */
+export const cate = (n, unu, multe) => (Number(n) === 1 ? `1 ${unu}` : `${n}${Number(n) % 100 >= 20 || (Number(n) && Number(n) % 100 === 0) ? ' de' : ''} ${multe}`);
 
 const BAIETI_IN_A = new Set(['luca', 'toma', 'mihnea', 'mircea', 'horea', 'costea', 'sava', 'nicola']);
 
@@ -188,7 +190,7 @@ export function cuOchi(input) {
     title: 'Arată parola',
     'aria-label': 'Arată parola',
     'aria-pressed': 'false',
-    style: { position: 'absolute', right: '6px', top: '50%', transform: 'translateY(-50%)', background: 'none', border: '0', padding: '4px 6px', cursor: 'pointer', fontSize: '1.15rem', lineHeight: '1', opacity: '.75' },
+    style: { position: 'absolute', right: '2px', top: '50%', transform: 'translateY(-50%)', background: 'none', border: '0', padding: '0', width: '40px', height: '40px', cursor: 'pointer', fontSize: '1.15rem', lineHeight: '1', opacity: '.75' },
   }, '👁');
   ochi.onclick = () => {
     const arata = input.type === 'password';

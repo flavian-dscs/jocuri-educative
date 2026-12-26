@@ -246,6 +246,33 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     până pornește aplicația (nu o pagină albă). Catalogul lecțiilor (`public/js/lectii.js`, 20 de fișiere) se descarcă în
     paralel, nu unul după altul: pe internet lent (1,6 Mbps), „Raport pentru părinți” 11,0 s → 2,7 s, „Fișe pentru ședință”
     11,6 s → 3,6 s, „Teme” 14,1 s → 3,1 s.
+  - Baza de date (măsurat pe o copie cu 51 de școli, 12.578 de elevi și 2,2 milioane de răspunsuri): 13 indexuri noi în
+    `server/db.js` (meniul fiecărei pagini 8 → 0,08 ms; mascota la sfârșitul jocului 459 → 0,01 ms; raportul săptămânal
+    pentru părinți 447 s → 7 s; ștergerea unui copil 354 → 15 ms), `journal_size_limit`, `temp_store = MEMORY`, 32 MB cache;
+    rezumatul de seară și raportul săptămânal fac o pauză între părinți (serverul răspunde între timp); copia de siguranță
+    zilnică se face cu `backup()` din `node:sqlite`, pe bucăți (în locul lui `VACUUM INTO`, care oprea serverul ~10 s pe o
+    bază mare); copia externă se criptează și se trimite pe fluxuri (nu mai citește toată baza în memorie); sesiunile de
+    autentificare expirate se șterg zilnic. Pagina clasei face cele două cereri împreună.
+  - Siguranța copiilor: jocul „Spânzurătoarea” se numește acum **„Ghicește cuvântul”** și, la fiecare literă greșită, se
+    construiește un om de zăpadă (nu mai e nicio spânzurătoare); verificarea microfonului pentru „🎤 Spune și tu” nu mai poate
+    bloca lecțiile: dacă o verificare a închis pagina, pe acel dispozitiv nu se mai încearcă, iar după 4 s se renunță.
+  - Familia: la **🏫 Leagă de școală**, aplicația arată întâi al cui e linkul (prenumele, clasa, școala) și cere confirmarea,
+    cu avertisment dacă numele diferă; setările alese de părinte (limita, ora de culcare, microfonul, online-ul, chatul,
+    timpul bonus, dislexia, contrastul) trec acum la contul de la școală (înainte se pierdeau).
+  - Pagina părinților: insigna „N noi” scade după „✓ Am citit” și după ce mesajele devin văzute; butonul revine după o
+    eroare. Tema: un cod scris cu spațiu sau cratimă („Z6P 5U56”) intră la temă (nu mai duce la autentificarea
+    profesorilor); contorul rămâne la întrebarea la care s-a răspuns până la „Următoarea”. Limita de pe IP pentru teme și
+    pagina părinților numără doar codurile greșite (o școală întreagă iese pe internet cu același IP).
+  - Autentificare: linkul deschis fără cont (de ex. `/manual`) se deschide după autentificare; mesajele de autentificare și
+    acordul trecute la „dumneavoastră”; ochiul parolei are 40 px. Antete noi: `Permissions-Policy` (microfonul doar pentru
+    aplicație, fără cameră și locație) și `Strict-Transport-Security` pe HTTPS; `noindex` pe temă, diplomă și lecția animată.
+  - Kooli fără AI: la cererile de poezii sau compuneri spune că ajută doar cu sKOOLplay (nu mai dă un articol la
+    întâmplare); învățătorul primește întâi articolele pentru învățători, nu pe cele pentru părinți; votul 👍/👎 doar pe
+    întrebarea proprie. Animația de salut a lui Kooli (330 KB) se descarcă după ce s-a încărcat pagina.
+  - Mici: fereastra „🚩 Raportează întrebarea” are ✕ și se închide cu Escape; ghidul de pornire nu mai apare peste manual,
+    peste o fereastră sau peste un clip (așteaptă să se închidă); Ore remediale: „▶ Pornește la …” cere confirmare înainte
+    să creeze evaluarea; pluralele cu „de” („25 de elevi”, „47 de competențe”); tabelul raportului anual încape pe telefon;
+    „1 întrebare raportată ca greșită”; bara demo își revine după o eroare.
 - **🇷🇴 Poveștile adevărate și la școală** (cerut de Flavian pe 26.12: „da, și la școală”). În „📚 Cărți de citit”
   (`/clasa/:id/povesti`), sus: „📚 Cărți cu întrebări” / „🇷🇴 Povești adevărate” (alegerea rămâne pe dispozitiv). Temele ca
   cartonașe, apoi clasa (CP … a IV-a) sau „Toate” („🕰️ Toate, în ordinea timpului” la temele cronologice); cititorul de pe

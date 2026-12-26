@@ -218,7 +218,7 @@ const JOCURI_OFFLINE = [
   ['nu-te-supara-frate', '🎲 Nu te supăra, frate!'],
   ['sarpele', '🐍 Șarpele'],
   ['vapoare', '🚢 Vapoare'],
-  ['spanzuratoarea', '🔤 Spânzurătoarea'],
+  ['spanzuratoarea', '🔤 Ghicește cuvântul'],
   ['tari-orase', '🗺️ Țări, orașe'],
   ['statuile', '🗿 Statuile'],
   ['quiz-arena', '🏟️ Quiz Arena'],
@@ -326,6 +326,10 @@ async function render() {
     return;
   }
   if (!state.user) {
+    // linkul deschis fără cont (de ex. dintr-un email) se ține minte și se deschide după autentificare
+    if (path !== '/autentificare' && path !== '/' && path.startsWith('/') && !path.startsWith('//')) {
+      try { sessionStorage.setItem('dupaAutentificare', path + location.search); } catch {}
+    }
     if (path !== '/autentificare') history.replaceState(null, '', '/autentificare');
     return root.replaceChildren(loginPage());
   }
@@ -832,7 +836,9 @@ function loginPage() {
       state.user = res.user;
       state.orgs = res.orgs;
       await loadMe();
-      navigate('/', { replace: true });
+      let tinta = '/';
+      try { tinta = sessionStorage.getItem('dupaAutentificare') || '/'; sessionStorage.removeItem('dupaAutentificare'); } catch {}
+      navigate(/^\/(?!\/)/.test(tinta) ? tinta : '/', { replace: true });
     } catch (ex) {
       err.textContent = ex.message;
     }
@@ -872,7 +878,7 @@ function amUitatPage() {
   const form = h(
     'form',
     { class: 'form' },
-    h('p', { class: 'muted' }, 'Scrie adresa de email a contului. Îți trimitem un link cu care îți alegi o parolă nouă.'),
+    h('p', { class: 'muted' }, 'Scrieți adresa de email a contului. Vă trimitem un link cu care vă alegeți o parolă nouă.'),
     fieldEl({ name: 'email', label: 'Email', type: 'email', required: true, autocomplete: 'username' }),
     err,
     h('button', { class: 'btn btn-primary btn-lg', type: 'submit' }, 'Trimite linkul'),
@@ -934,7 +940,7 @@ async function resetarePage(token) {
 function acordPage() {
   const err = h('div', { class: 'form-error' });
   const form = h('form', { class: 'form' },
-    h('p', { class: 'muted' }, 'Înainte să continui, te rugăm să citești cum folosim datele tale și ale elevilor.'),
+    h('p', { class: 'muted' }, 'Înainte să continuați, vă rugăm să citiți cum folosim datele dumneavoastră și ale elevilor.'),
     bifaAcord(), err, h('button', { class: 'btn btn-primary btn-lg', type: 'submit' }, 'Continuă'));
   form.addEventListener('submit', async (e) => {
     e.preventDefault();

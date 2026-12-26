@@ -47,7 +47,7 @@ const GAMES = [
   copilarie('nu-te-supara-frate', 'Nu te supăra, frate!', '🎲', 'Răspunzi corect și dai cu zarul. Poți trimite pionul celuilalt înapoi la start! Primul cu ambii pioni acasă câștigă.'),
   copilarie('sarpele', 'Șarpele', '🐍', 'Ca pe telefoanele de altădată: fiecare elev își conduce șarpele spre fructul cu răspunsul corect.'),
   copilarie('vapoare', 'Vapoare', '🚢', 'Bătălia navală pe coordonate (A–F, 1–6): tragi doar dacă răspunzi corect. Cine scufundă primul flota câștigă.'),
-  copilarie('spanzuratoarea', 'Spânzurătoarea', '🔤', 'Ghicește cuvântul literă cu literă. Indiciul este o întrebare din lecții.'),
+  copilarie('spanzuratoarea', 'Ghicește cuvântul', '🔤', 'Ghicește cuvântul literă cu literă. Indiciul este o întrebare din lecții.'),
   copilarie('tari-orase', 'Țări, orașe, ape, munți', '🗺️', 'Se alege o literă și completezi categoriile: țară, oraș, apă, munte, animal, plantă. Cine termină primul strigă STOP!', {
     subjects: ['Geografie', 'Științe', 'Limba română'],
   }),
