@@ -6,6 +6,11 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [ ] Flavian o să ceară o listă cu tot ce are el de făcut sau de cerut altora („o să îți cer o listă cu ce am eu de făcut / de
   cerut”). Când o cere, o adunăm din toate punctele „Flavian…”, „de făcut” și „arătat unui director / unei învățătoare” din
   acest fișier, grupată pe: de trimis, de verificat, de arătat cuiva, de hotărât, de făcut pe 11 ianuarie. Prima listă dată pe 26.12.2026; se reface la fiecare cerere.
+- [ ] **De făcut de Flavian (26.12.2026): modelul pentru raportul zilei.** Acum propunerile („✨ Scrie propunerea”,
+  „✨ Dezvoltă”) le scrie Opus 5.6 (aprox. 2 cenți pe raport, ~50 de cenți pe zi pentru o clasă de 25; estimare, nu măsurată).
+  Dacă vrei Haiku, mai ieftin (de vreo 40 de ori), dar cu un text mai simplu: pe Render → Environment, adaugi variabila
+  `RAPORT_ZILNIC_MODEL` = `claude-haiku-5-5` și salvezi (serverul repornește singur). Fără schimbări în cod; ca să revii,
+  ștergi variabila. Verificare: în școala demo, „📝 Raportul zilei” → un elev → „✨ Scrie propunerea”.
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
