@@ -105,7 +105,8 @@ const lunea = (d) => {
 };
 const plusZile = (zi, n) => ziIso(new Date(Date.parse(`${zi}T12:00:00Z`) + n * 864e5));
 const parolaNefolosibila = () => hashPassword(crypto.randomBytes(24).toString('hex'));
-const cod = () => crypto.randomBytes(5).toString('hex').toUpperCase();
+// codul de prieten în același format ca al copiilor reali (server/comunitate.js): PRENUME-6 cifre
+const cod = (prenume) => `${prenume.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Za-z]/g, '').toUpperCase().slice(0, 8) || 'COPIL'}-${crypto.randomInt(100000, 1000000)}`;
 
 /** Școala demo, dacă există. */
 const scoala = () => one('SELECT * FROM organizations WHERE demo = 1 ORDER BY id LIMIT 1');
@@ -206,7 +207,7 @@ function creeaza() {
         const p = i === 0 ? 0.78 : Math.min(0.96, Math.max(0.28, 0.42 + r() * 0.55 - (i % 6 === 1 ? 0.18 : 0)));
         const id = Number(run(
           'INSERT INTO students (org_id, class_id, first_name, last_name, gender, username, created_by, parent_token, cod_prieten) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
-          org, cid, first, last, g, makeStudentUsername(first, last), inv, crypto.randomBytes(18).toString('base64url'), cod(),
+          org, cid, first, last, g, makeStudentUsername(first, last), inv, crypto.randomBytes(18).toString('base64url'), cod(first),
         ).lastInsertRowid);
         // pe fiecare domeniu, copilul e puțin mai bun sau mai slab decât nivelul lui
         const dom = Object.fromEntries(Object.keys(IR.DOMENIU).map((k) => [k, (r() - 0.5) * 0.36]));
