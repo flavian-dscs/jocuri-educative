@@ -19,6 +19,10 @@ export const NOUTATI = [
   {
     versiune: 134,
     puncte: [
+      '❓ **Întrebări pentru clasa pregătitoare**: în **❓ Întrebări**, la **Clasa**, alegeți acum și **Clasa pregătitoare**, cu lecțiile CP. Întrebările apar în jocurile clasei.',
+      '🤝 **Invitațiile pentru colegi** merg doar cât este pornită înscrierea gratuită a școlilor. Când e oprită, cardul perioadei gratuite vă spune acest lucru.',
+      '👪 **Pentru familii**: de la clasa a II-a, copiii pot scrie și mesaje scurte prietenilor (cel mult 200 de caractere, filtrate), dacă ați pornit chatul; la pregătitoare și în clasa I rămân frazele gata făcute și emoji. Copiilor nu li se mai cere să vă roage pentru Premium.',
+      '📱 Pe telefon, ochiul parolei și linkul **Am uitat parola** sunt mai mari, ușor de atins cu degetul.',
       '⚡ **Portalul școlii pornește mai repede**: la prima intrare se încarcă doar ce trebuie pentru prima pagină, restul vine când îl deschideți. Pe un internet lent, pagina „Clasele mele” apare acum în aproximativ 2 secunde (înainte, aproape 3,5), iar până atunci vedeți meniul și un schelet al paginii.',
       '📝 **Raportul zilei pentru părinți** (în meniul **Clasa mea**, la „Rapoarte și părinți”): la finalul zilei, pentru fiecare elev, bifați starea zilei, masa (tot, o parte, deloc) și comportamentul. Ce a lucrat azi vine din aplicație. **✨ Scrie propunerea** completează „Ce a mers bine”, „Unde mai are nevoie de sprijin” și „Ce puteți face acasă”, iar **✨ Dezvoltă** duce o idee până la capăt; textul propus îl verificați înainte de trimitere. Raportul pleacă doar când apăsați **📤 Trimite familiei** sau **📤 Trimite tuturor**, împreună cu anunțul pentru mâine; vedeți cine l-a citit.',
       '👪 **Pentru familii**: raportul zilei apare pe pagina părinților, la partea **Școala** (și din aplicația pentru familii, butonul **🏫 Școala**), cu notificare. Apăsați **✓ Am citit** după ce îl citiți.',

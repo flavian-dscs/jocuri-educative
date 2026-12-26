@@ -69,6 +69,8 @@ p { margin: 0; }
 .logo:hover { text-decoration: none; }
 .logo-mobil { display: inline-flex; align-items: center; margin-left: 12px; vertical-align: middle; }
 .logo-mobil img { height: 30px; width: auto; }
+/* linkuri de sine stătătoare („Am uitat parola”): pe telefon, ținta are cel puțin 44 px */
+.link-deget { display: inline-flex; align-items: center; min-height: 44px; padding: 0 10px; }
 .nav-section { display: flex; flex-direction: column; gap: 2px; }
 .nav-title { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: #93a0c0; padding: 0 10px 6px; font-weight: 800; }
 .nav-link {

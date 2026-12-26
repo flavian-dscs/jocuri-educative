@@ -1,7 +1,8 @@
 'use strict';
 // Chatul dintre prieteni, în aplicația pentru familii.
 //  - doar între prieteni aprobați de ambii părinți, doar cu Premium (pentru cine scrie), între 8:00 și 20:00;
-//  - clasele I–II: doar fraze gata făcute și emoji; clasele III–IV: și text scurt (cel mult 200 de caractere);
+//  - pregătitoare și clasa I: doar fraze gata făcute și emoji; de la clasa a II-a: și text scurt (cel mult 200 de caractere;
+//    decizia lui Flavian, 26.12.2026);
 //  - filtru: cuvinte urâte, amenințări, linkuri, numere de telefon, emailuri, conturi de pe alte aplicații,
 //    cereri de adresă, parolă sau poze. Mesajul oprit nu ajunge la prieten, iar părintele e anunțat;
 //  - părintele citește tot și poate opri chatul; „Raportează” oprește conversația până o verifică administratorul.
@@ -131,7 +132,7 @@ const ora = () => {
 };
 const deschis = () => ora() >= ORE.de_la && ora() < ORE.pana_la;
 const pereche = (a, b) => one("SELECT * FROM prietenii WHERE stare = 'prieteni' AND ((din = ? AND spre = ?) OR (din = ? AND spre = ?))", a, b, b, a);
-const modul = (s) => ((F().gradeOf(s) || 0) <= 2 ? 'fraze' : 'text');
+const modul = (s) => ((F().gradeOf(s) || 0) < 2 ? 'fraze' : 'text');
 
 /** Poate `s` să-i scrie lui `alt`? Întoarce { poate, motiv }. */
 function stare(s, alt) {
@@ -140,7 +141,7 @@ function stare(s, alt) {
   if (p.chat_blocat) return { poate: false, motiv: 'raportat', text: 'Chatul e oprit până îl verificăm. Părinții voștri știu.' };
   if (one('SELECT chat_oprit FROM students WHERE id = ?', s.id).chat_oprit) return { poate: false, motiv: 'oprit', text: 'Chatul e oprit de părinte.' };
   if (one('SELECT chat_oprit FROM students WHERE id = ?', alt.id).chat_oprit) return { poate: false, motiv: 'oprit-alt', text: `${alt.first_name} nu poate folosi chatul acum.` };
-  if (!F().premiumCopil(s.id)) return { poate: false, motiv: 'premium', text: 'Chatul cu prietenii e în Premium. Roagă-ți părintele să încerce Premium! ⭐' };
+  if (!F().premiumCopil(s.id)) return { poate: false, motiv: 'premium', text: 'Chatul cu prietenii nu e deschis încă. ⭐' };
   if (!deschis()) return { poate: false, motiv: 'ora', text: `Chatul e deschis între ${ORE.de_la}:00 și ${ORE.pana_la}:00. Ne vedem mâine! 🌙` };
   return { poate: true };
 }
@@ -181,7 +182,7 @@ const anunta = (studentId, mesaj) => {
   for (const p of parintiiCopilului(studentId)) require('./push').laParinte(p.id, mesaj).catch(() => {});
 };
 
-/** Trimite un mesaj: { fraza: index } sau { emoji } sau { text } (doar clasele III–IV). */
+/** Trimite un mesaj: { fraza: index } sau { emoji } sau { text } (de la clasa a II-a). */
 function trimite(s, altId, body) {
   const alt = one('SELECT * FROM students WHERE id = ? AND active = 1', altId);
   if (!alt) return { cod: 404, eroare: 'Nu am găsit prietenul.' };

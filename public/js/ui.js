@@ -190,7 +190,7 @@ export function cuOchi(input) {
     title: 'Arată parola',
     'aria-label': 'Arată parola',
     'aria-pressed': 'false',
-    style: { position: 'absolute', right: '2px', top: '50%', transform: 'translateY(-50%)', background: 'none', border: '0', padding: '0', width: '40px', height: '40px', cursor: 'pointer', fontSize: '1.15rem', lineHeight: '1', opacity: '.75' },
+    style: { position: 'absolute', right: '2px', top: '50%', transform: 'translateY(-50%)', background: 'none', border: '0', padding: '0', width: '44px', height: '44px', cursor: 'pointer', fontSize: '1.15rem', lineHeight: '1', opacity: '.75' },
   }, '👁');
   ochi.onclick = () => {
     const arata = input.type === 'password';

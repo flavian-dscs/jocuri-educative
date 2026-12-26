@@ -680,7 +680,7 @@
   }
 
   const NAMES_ALL = ['matematica', 'romana', ...Object.keys(NAMES)];
-  const PROFESOR = (citeste('jocuri:intrebari-profesor')?.items || []).filter((q) => q && NAMES_ALL.includes(q.subject) && [1, 2, 3, 4].includes(q.grade));
+  const PROFESOR = (citeste('jocuri:intrebari-profesor')?.items || []).filter((q) => q && NAMES_ALL.includes(q.subject) && [0, 1, 2, 3, 4].includes(q.grade));
   const generatoareProfesor = [...new Set(PROFESOR.map((q) => q.subject))].map((subject) => {
     const ale = PROFESOR.filter((q) => q.subject === subject);
     return {

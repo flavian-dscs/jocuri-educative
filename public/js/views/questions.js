@@ -3,8 +3,8 @@ import { api } from '../api.js';
 import { h, card, table, pageHead, modal, confirmModal, searchBox, toast, fieldEl, formValues, fmtDate } from '../ui.js';
 import { catalogLectii } from '../lectii.js';
 
-const CLASE = [[1, 'Clasa I'], [2, 'Clasa a II-a'], [3, 'Clasa a III-a'], [4, 'Clasa a IV-a']];
-const ROMAN = ['', 'I', 'II', 'III', 'IV'];
+const CLASE = [[0, 'Clasa pregătitoare'], [1, 'Clasa I'], [2, 'Clasa a II-a'], [3, 'Clasa a III-a'], [4, 'Clasa a IV-a']];
+const ROMAN = ['pregătitoare', 'I', 'II', 'III', 'IV'];
 const ULTIMELE = 'jocuri:ultima-intrebare';
 
 const citeste = (k) => {
@@ -97,7 +97,7 @@ export async function questionsPage({ params }) {
 
   /** Câmpurile comune (clasă, materie, lecție) pentru adăugare și import. */
   function campuriBaza(val) {
-    const grade = selectEl('grade', CLASE, val.grade || 2);
+    const grade = selectEl('grade', CLASE, val.grade ?? 2);
     const subject = selectEl('subject', Object.entries(meta.subjects), val.subject || 'matematica');
     const lesson = selectEl('lesson', optiuniLectii(L, grade.value, subject.value), val.lesson);
     const reface = () => lesson.replaceChildren(...optiuniLectii(L, grade.value, subject.value).map(([v, label]) => h('option', { value: v }, label)));

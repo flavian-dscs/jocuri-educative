@@ -157,7 +157,7 @@ const PROMISIUNI = [
   ['un puzzle cu 500 de piese', '🧩', 'o seară de film în familie', '🎬'],
   ['o carte cu povești despre animale', '📚', 'o pizza făcută împreună', '🍕'],
 ];
-// conversațiile dintre prieteni: [cine scrie ('eu' / 'el'), text (doar clasele III–IV), fraza gata făcută (index în chat.FRAZE) sau emoji]
+// conversațiile dintre prieteni: [cine scrie ('eu' / 'el'), text (de la clasa a II-a), fraza gata făcută (index în chat.FRAZE) sau emoji]
 const CONVERSATII = [
   [
     ['el', 'Salut! Ce faci?', 0],
@@ -606,7 +606,7 @@ function populeaza(ctx) {
     const scrie = (din, spre, linie, t, citit) => {
       const [, text, fraza] = linie;
       const g0 = (din.id === s.id ? g : kids.find((x) => x.s.id === din.id)?.grade ?? g);
-      let mesaj = g0 >= 3 && text ? text : typeof fraza === 'number' ? FRAZE[fraza] : fraza;
+      let mesaj = g0 >= 2 && text ? text : typeof fraza === 'number' ? FRAZE[fraza] : fraza;
       if (Chat.verifica(mesaj)) mesaj = typeof fraza === 'number' ? FRAZE[fraza] : '👍';
       run("INSERT INTO mesaje (din, spre, text, stare, citit, created_at) VALUES (?, ?, ?, 'trimis', ?, ?)", din.id, spre.id, mesaj, citit ? 1 : 0, sql(t));
     };
@@ -622,7 +622,7 @@ function populeaza(ctx) {
     };
     conversatie(altul, CONVERSATII[ki % 2], 0);
     if (f1) conversatie(f1, CONVERSATII[(ki + 1) % 2], 1);
-    // un mesaj oprit de filtru (clasele III–IV scriu text liber): părintele îl vede în zona lui
+    // un mesaj oprit de filtru (de la clasa a II-a se scrie și text scurt): părintele îl vede în zona lui
     if (g >= 3 && f1) {
       const text = 'Hai să vorbim pe whatsapp după teme!';
       const motiv = Chat.verifica(text);

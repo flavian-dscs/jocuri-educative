@@ -103,6 +103,7 @@ export default [
       'Un cont nou primește singur primele 7 zile de Premium, fără card. După ele, contul trece pe planul gratuit dacă nu alegeți un abonament.',
       'Toate lecțiile, poveștile, Muzeul, Școala de șah și jocurile sunt și în planul gratuit, în limita de timp pe zi. Premium adaugă timp și câteva lucruri în plus (fișele, toate testele de antrenament pentru Evaluarea Națională, chatul cu prietenii, mai mulți bănuți pe zi din jocuri).',
       'Un singur abonament pentru toți copiii din familie. Fără reclame, în ambele planuri.',
+      'Copilului nu i se cere niciodată să vă roage pentru Premium: pe ecranul lui scrie doar că un lucru nu e deschis încă. Premium se vede și se alege doar în zona părinților.',
       'Până pornește plata online, butoanele de abonament scriu „În curând”.',
     ],
   },
@@ -140,7 +141,7 @@ export default [
       'Dacă și colegii de clasă ai copilului folosesc aplicația, apar la „🏫 Colegi de clasă care folosesc aplicația”: apăsați **+ Cerere** lângă coleg.',
       'Copiii devin prieteni doar dacă aprobă ambii părinți. Codul copilului dumneavoastră e scris la **Codul de prieten** (cu **Copiază**).',
       'Prietenii își văd doar prenumele, avatarul și progresul și își trimit reacții gata scrise (👏 🔥 💪 ⭐).',
-      'Chatul dintre prieteni îl porniți sau îl opriți din cardul **💬 Chatul copiilor**, de dedesubt (cu Premium, între 8:00 și 20:00, cu filtru).',
+      'Chatul dintre prieteni îl porniți sau îl opriți din cardul **💬 Chatul copiilor**, de dedesubt (cu Premium, între 8:00 și 20:00, cu filtru). La pregătitoare și în clasa I, copiii trimit doar fraze gata făcute și emoji; de la clasa a II-a pot scrie și mesaje scurte, de cel mult 200 de caractere, filtrate.',
     ],
   },
   {

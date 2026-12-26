@@ -260,6 +260,20 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     îl cere). Sigla din meniu are locul rezervat (nu mai sare când sosește imaginea); siglele ascunse nu se mai descarcă.
     Măsurătoarea veche (12,3 s) număra până la liniștea completă a rețelei, inclusiv descărcările din fundal (catalogul,
     animația lui Kooli) și fără compresie: acum 10,6 s pe aceeași măsurătoare, dar pagina e gata de folosit de la 2,2 s.
+  - Hotărâte de Flavian pe 26.12 (`SARCINI.md`): **linkurile de invitație** (`/alatura-te/:token`) nu mai merg cât înscrierea
+    gratuită a școlilor e oprită (`pornit()` în `invitatieValida` și la crearea linkului; `/orgs/:id/gratuit` dă
+    `invitatii_pornite`, iar cardul perioadei gratuite spune că invitațiile sunt oprite). **Chatul copiilor**: text scurt
+    filtrat de la clasa a II-a (înainte de la a III-a); CP și clasa I doar fraze și emoji (`chat.js` `modul`, confidențialitate,
+    siguranță, zona părintelui). **Fără „Roagă-ți părinții… Premium”** pe ecranele copilului („Gata pe azi”, provocări, chat,
+    garderobă, fișe, mină); Premium doar la părinte. **Întrebări de clasa pregătitoare**: în formular „Clasa pregătitoare”, cu
+    lecțiile CP (`cp-…`); validarea primește clasa 0, iar tabela `questions` (CHECK 1–4 în bazele vechi) se reface singură la
+    pornire, cu toate coloanele și indecșii; jocurile primesc întrebările de CP. **Cufărul treptat la lansare**: la prima
+    pornire cu `CUFAR_TREPTAT=1` se ține minte cel mai mare id de copil (`setari.cufar_treptat_prag`); copiii de până atunci
+    păstrează toate jocurile cufărului deschise, cei noi încep treptat.
+  - Mărunte din ORT: ochiul parolei 44×44 și linkurile „Am uitat parola” / „Înapoi la autentificare” de 44 px (`link-deget`);
+    pe pagina părintelui, pe ecrane tactile, „✓ Am citit”, „Vezi răspunsul” și butoanele mici de 44 px. Școala demo are și
+    Gabriela Munteanu (contabilitate, PRIMII financiar) și Ioana Rusu (personal de proiect, PRIMII raportare și administrativ).
+    Imaginea „Ghicește cuvântul” din prezentare (`prezentare/img/jocuri/spanzuratoarea.webp`) e acum cea cu omul de zăpadă.
   - Baza de date (măsurat pe o copie cu 51 de școli, 12.578 de elevi și 2,2 milioane de răspunsuri): 13 indexuri noi în
     `server/db.js` (meniul fiecărei pagini 8 → 0,08 ms; mascota la sfârșitul jocului 459 → 0,01 ms; raportul săptămânal
     pentru părinți 447 s → 7 s; ștergerea unui copil 354 → 15 ms), `journal_size_limit`, `temp_store = MEMORY`, 32 MB cache;

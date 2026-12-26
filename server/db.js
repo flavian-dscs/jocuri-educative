@@ -145,7 +145,7 @@ CREATE TABLE IF NOT EXISTS questions (
   id          INTEGER PRIMARY KEY,
   org_id      INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
   created_by  INTEGER REFERENCES users(id) ON DELETE SET NULL,
-  grade       INTEGER NOT NULL CHECK (grade BETWEEN 1 AND 4),
+  grade       INTEGER NOT NULL CHECK (grade BETWEEN 0 AND 4),
   subject     TEXT NOT NULL,
   topic       TEXT,
   kind        TEXT NOT NULL,
@@ -1100,6 +1100,30 @@ COMMIT;`);
   // întrebări împărtășite cu învățătorii din alte școli (❤️ și copiere în școala ta)
   if (!coloane('questions').includes('shared_at')) db.exec('ALTER TABLE questions ADD COLUMN shared_at TEXT');
   if (!coloane('questions').includes('copiata_din')) db.exec('ALTER TABLE questions ADD COLUMN copiata_din INTEGER');
+  // întrebările clasei pregătitoare (grade 0, decizia lui Flavian, 26.12.2026): bazele vechi aveau CHECK doar pentru I–IV.
+  // Refacem tabela din propria ei definiție (cu toate coloanele adăugate între timp), doar cu regula clasei schimbată.
+  {
+    const veche = db.prepare("SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'questions'").get()?.sql || '';
+    if (/grade BETWEEN 1 AND 4/.test(veche)) {
+      const noua = veche.replace(/grade BETWEEN 1 AND 4/, 'grade BETWEEN 0 AND 4').replace(/^CREATE TABLE\s+"?questions"?/, 'CREATE TABLE questions_nou');
+      const indecsi = db.prepare("SELECT sql FROM sqlite_master WHERE type = 'index' AND tbl_name = 'questions' AND sql IS NOT NULL").all().map((r) => r.sql);
+      db.exec('PRAGMA foreign_keys = OFF');
+      try {
+        db.exec('BEGIN');
+        db.exec(noua);
+        db.exec('INSERT INTO questions_nou SELECT * FROM questions');
+        db.exec('DROP TABLE questions');
+        db.exec('ALTER TABLE questions_nou RENAME TO questions');
+        for (const x of indecsi) db.exec(x);
+        db.exec('COMMIT');
+      } catch (e) {
+        db.exec('ROLLBACK');
+        throw e;
+      } finally {
+        db.exec('PRAGMA foreign_keys = ON');
+      }
+    }
+  }
   db.exec(`CREATE TABLE IF NOT EXISTS question_likes (
     question_id INTEGER NOT NULL REFERENCES questions(id) ON DELETE CASCADE,
     user_id     INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,

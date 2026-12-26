@@ -16,20 +16,24 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
-De hotărât de Flavian (nu le schimb până nu spune):
-- [ ] **Invitațiile de învățători când înscrierea școlilor e oprită.** Un link de invitație creează încă școala/contul, chiar
-  cu înscrierea oprită din platformă. Le oprim și pe ele odată cu comutatorul, sau le lăsăm (invitațiile le trimitem noi)?
-- [ ] **Chatul copiilor de clasa a III-a și a IV-a**: acum, cu Premium și cu acordul părintelui, la III–IV se poate scrie și
-  text scurt (cel mult 200 de caractere, filtrat), pe lângă frazele gata făcute și emoji; CP–II au doar fraze și emoji.
-  Regula din planul de siguranță spune „copiii nu au chat liber”. Îl lăsăm așa (ca excepție notată) sau trecem și III–IV
-  doar la fraze și emoji?
-- [ ] **Mesajul către copil „Roagă-ți mama… Premium”**: îl lăsăm, sau îl scoatem (să nu ceară copilului să convingă părinții
-  să plătească)? Propunerea mea: scos, iar Premium apare doar în zona părintelui.
-- [ ] **Întrebări de clasa pregătitoare scrise de învățător**: acum învățătorul CP nu poate adăuga întrebări pentru CP
-  (lista începe de la clasa I). Le deschidem?
+Hotărâte de Flavian pe 26.12.2026 (făcute în v134, nepublicat):
+- [x] **Invitațiile de învățători când înscrierea școlilor e oprită** (Flavian: „DA”): linkurile nu mai merg cât înscrierea
+  gratuită e oprită (nici cele făcute înainte); în cardul perioadei gratuite apare că invitațiile sunt oprite.
+- [x] **Chatul copiilor** (Flavian: „De la clasa a 2 a le dăm voie să scrie ei”): CP și clasa I doar fraze gata făcute și emoji;
+  de la clasa a II-a și text scurt (cel mult 200 de caractere, filtrat), cu Premium și acordul părintelui, ca până acum.
+  Trecut în confidențialitate, siguranță, zona părintelui și manual.
+- [x] **Mesajul către copil „Roagă-ți mama… Premium”** (Flavian: „DA”, scos): copilului nu i se mai cere nicăieri să-și roage
+  părinții pentru Premium (ecranul „Gata pe azi”, provocări, chat, garderobă, fișe, mină); Premium apare doar la părinte.
+- [x] **Întrebări de clasa pregătitoare scrise de învățător** (Flavian: „DA NORMAL”): clasa pregătitoare e în formular, cu
+  lecțiile CP; jocurile CP le primesc. Bazele vechi primesc regula nouă singure (tabela întrebărilor refăcută la pornire).
+- [x] **Cufărul treptat la lansare** (Flavian: „Da, rămâne așa”): la prima pornire cu `CUFAR_TREPTAT=1`, copiii care au deja
+  cont păstrează toate jocurile cufărului deschise; doar copiii adăugați după încep treptat. Nivelurile din interiorul
+  jocurilor (lecțiile de șah, cartierele Orașului etc.) se deschid după progres, ca înainte.
+
+## 🗂️ De discutat ulterior (Flavian: „reține-le și le discutăm când te mai întreb ce mai e de făcut”)
 - [ ] **Discul serverului** (1 GB, 14 copii de siguranță zilnice): pe o bază de câteva sute de MB se umple. Variante: mai
   puține copii păstrate pe disc (de ex. 5, restul doar în copia externă) sau un disc mai mare (cost lunar Render). Cere
-  schimbare în `render.yaml`: doar cu OK-ul tău.
+  schimbare în `render.yaml`: doar cu OK-ul lui Flavian.
 - [ ] **Cât păstrăm datele** (răspunsurile din jocuri, notificările vechi, jurnalul): propunerea, 2 ani pentru răspunsuri,
   1 an pentru notificări; trebuie trecută și în politica de confidențialitate.
 - [ ] **PRIMII „🤖 Documente generate”**: pe paginile școlii scrie „cu ajutorul inteligenței artificiale”, iar regula e că
@@ -38,16 +42,17 @@ De hotărât de Flavian (nu le schimb până nu spune):
 - [ ] **Ce poate face orice profesor al clasei**: setările planificării („Școala altfel”, „Săptămâna verde”) și trimiterea
   Raportului zilei merg pentru orice profesor al clasei (nu doar pentru învățătoare). Le lăsăm sau le restrângem la
   învățător și director?
-- [ ] **Cufărul treptat la lansare**: copiii care au jucat deja toate jocurile în perioada de test le-ar pierde la
-  `CUFAR_TREPTAT=1`. Propunerea: conturile existente rămân cu toate jocurile deschise, doar cele noi încep treptat.
 
 Rămase din ORT (mărunte, nu opresc lansarea; le fac la cerere sau după):
 - [ ] „✍️ Scriem”: literele Q, W, Y lipsesc (cer înregistrări cu vocea lui Kooli: după credite).
-- [ ] Ținte de atingere mici pe telefon (ochiul parolei, „Am uitat parola”, „✓ Am citit”, „Vezi răspunsul”).
+- [x] Ținte de atingere mici pe telefon: ochiul parolei 44×44, „Am uitat parola” și „Înapoi la autentificare” de 44 px
+  înălțime; în pagina părintelui „✓ Am citit” și „Vezi răspunsul” de 44 px pe ecranele tactile (26.12.2026).
 - [ ] Paginile școlii deschise după adresă de un rol fără drept (profesor la `/scoala/1/profesori`): arată date goale în loc
   de „nu aveți acces”; din meniu nu se ajunge acolo.
-- [ ] Școala demo: câte un cont de contabilitate și de personal de proiect (acum doar director, secretariat, profesoară).
-- [ ] Imaginea de prezentare `prezentare/img/jocuri/spanzuratoarea.webp` încă arată spânzurătoarea veche.
+- [x] Școala demo: Gabriela Munteanu (contabilitate, PRIMII financiar) și Ioana Rusu (personal de proiect, PRIMII raportare
+  și administrativ), în lista „Schimbă contul” (26.12.2026).
+- [x] Imaginea de prezentare `prezentare/img/jocuri/spanzuratoarea.webp`: acum „Ghicește cuvântul” cu omul de zăpadă; în
+  prezentarea pentru parteneri jocul se numește tot așa (26.12.2026).
 
 ## 📣 Planul de marketing (cerut pe 25 decembrie 2026, pornim pe 11 ianuarie 2027)
 - Documentul: „Planul de marketing sKOOLplay, din 11 ianuarie 2027” (https://claude.ai/artifact/1dVKDieLPKH9TwP7qEJiYA).

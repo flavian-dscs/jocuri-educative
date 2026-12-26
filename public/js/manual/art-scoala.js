@@ -476,6 +476,7 @@ export default [
     note: [
       'Cardul apare doar în perioada gratuită a școlii.',
       'Linkul merge o singură dată. Un link nou îl înlocuiește pe cel vechi.',
+      'Cât timp înscrierea gratuită a școlilor este oprită din platformă, linkurile de invitație nu funcționează (nici cele trimise înainte). Cardul vă spune acest lucru.',
       'Colegul își face contul cu linkul și își adaugă clasa. Fiecare învățător nou aduce locuri în plus pentru elevi.',
       'În perioada gratuită, școala poate avea cel mult 6 învățători. După perioada gratuită, colegii noi îi adaugă directorul, din **🎓 Profesori și personal**.',
     ],
@@ -605,7 +606,7 @@ export default [
       'Întrebarea apare imediat în jocurile școlii, la clasa și materia alese. Dacă ați ales lecția, apare când se pornește un joc pentru acea lecție.',
       'Tipurile: variante de răspuns, adevărat / fals, răspuns cu număr, ordonarea cuvintelor în propoziție, cuvântul din silabe, unirea coloanei A cu coloana B.',
       'Opțional: o imagine (emoji), tema și o explicație care apare după răspuns.',
-      'Întrebările sunt pentru clasele I–IV. O școală poate avea cel mult 5.000 de întrebări proprii.',
+      'Întrebările sunt pentru clasele pregătitoare–IV. La clasa pregătitoare, alegeți **Clasa pregătitoare** și lecția CP: întrebările apar în jocurile clasei. O școală poate avea cel mult 5.000 de întrebări proprii.',
     ],
   },
   {

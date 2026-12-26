@@ -65,7 +65,7 @@ const pieces = (s) => String(s || '').split('/').map((x) => x.trim()).filter(Boo
 function lessonId(v) {
   if (v == null || v === '') return null;
   const s = String(v).trim();
-  if (!/^[1-4]-[a-z]+-[a-z0-9-]{1,60}$/.test(s)) throw new HttpError(400, 'Lecția aleasă nu este validă.');
+  if (!/^[1-4]-[a-z]+-[a-z0-9-]{1,60}$/.test(s) && !/^cp-[a-z0-9-]{1,60}$/.test(s)) throw new HttpError(400, 'Lecția aleasă nu este validă.');
   return s;
 }
 
@@ -73,7 +73,7 @@ function lessonId(v) {
 function questionFields(b) {
   const kind = oneOf(b.kind, 'Tipul exercițiului', Object.keys(KINDS));
   const q = {
-    grade: int(b.grade, 'Clasa', { min: 1, max: 4 }),
+    grade: int(b.grade, 'Clasa', { min: 0, max: 4 }), // 0 = clasa pregătitoare (decizia lui Flavian, 26.12.2026)
     subject: oneOf(b.subject, 'Materia', Object.keys(SUBJECTS)),
     topic: str(b.topic, 'Tema', { required: false, max: 60 }),
     kind,

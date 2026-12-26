@@ -880,7 +880,7 @@ function loginPage() {
       { class: 'card auth-card' },
       h('div', { class: 'logo' }, sigla()),
       form,
-      h('p', { style: { marginTop: '14px', textAlign: 'center' } }, h('a', { href: '#', onclick: (e) => (e.preventDefault(), root.replaceChildren(amUitatPage())) }, 'Am uitat parola')),
+      h('p', { style: { marginTop: '14px', textAlign: 'center' } }, h('a', { href: '#', class: 'link-deget', onclick: (e) => (e.preventDefault(), root.replaceChildren(amUitatPage())) }, 'Am uitat parola')),
       // Conturile de aici sunt ale școlilor (create de director/administrator); părinții își fac singuri cont în aplicația pentru acasă.
       h('div', { class: 'auth-familie' },
         h('b', {}, '👨‍👩‍👧 Sunteți părinte?'),
@@ -926,7 +926,7 @@ function amUitatPage() {
       err.textContent = ex.message;
     }
   });
-  return caseta('Am uitat parola', form, h('p', { style: { marginTop: '14px', textAlign: 'center' } }, h('a', { href: '/autentificare', 'data-link': '' }, '← Înapoi la autentificare')));
+  return caseta('Am uitat parola', form, h('p', { style: { marginTop: '14px', textAlign: 'center' } }, h('a', { href: '/autentificare', 'data-link': '', class: 'link-deget' }, '← Înapoi la autentificare')));
 }
 
 async function resetarePage(token) {

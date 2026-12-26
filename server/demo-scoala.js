@@ -183,6 +183,9 @@ function creeaza() {
     const director = user('Elena Vasilescu', 'director', 'director');
     const engleza = user('Andreea Lungu', 'profesoara.engleza', 'profesor');
     const secretara = user('Mirela Ionescu', 'secretariat', 'secretariat');
+    // contabilitatea și personalul de proiect (PRIMII), ca bara 🎬 să arate și meniurile lor
+    const contabila = user('Gabriela Munteanu', 'contabilitate', 'contabilitate');
+    const proiect = user('Ioana Rusu', 'proiect', 'proiect');
     run("UPDATE organizations SET address = 'Strada Școlii nr. 1 (adresă de probă)', phone = '0268 000 000' WHERE id = ?", org);
 
     // ---------- clasele și elevii ----------
@@ -778,7 +781,7 @@ function creeaza() {
       run("INSERT INTO questions (org_id, created_by, grade, subject, kind, prompt, answer, wrong, level, created_at) VALUES (?, ?, ?, 'engleza', 'alegere', ?, ?, ?, 'normal', ?)", org, engleza, g, prompt, answer, JSON.stringify(wrong), laOra(zileInUrma(11), 18));
 
     // ---------- PRIMII: echipa, activitățile și structura arondată ----------
-    const roluri = [[director, ['coordonator']], [engleza, ['consilier']]];
+    const roluri = [[director, ['coordonator']], [engleza, ['consilier']], [contabila, ['financiar']], [proiect, ['raportare', 'administrativ']], [secretara, ['administrativ']]];
     for (const c of clase) roluri.push([c.inv, c.grade === 2 ? ['cadru_didactic', 'raportare'] : c.grade === 3 ? ['cadru_didactic', 'mate'] : ['cadru_didactic']]);
     for (const [uid, rs] of roluri) for (const rol of rs) run('INSERT INTO primii_echipa (org_id, user_id, rol, created_by) VALUES (?, ?, ?, ?)', org, uid, rol, director);
     run("INSERT INTO primii_structuri (class_id, structura) VALUES (?, 'Școala Primară Sânpetru (structură arondată)')", clase[4].id);

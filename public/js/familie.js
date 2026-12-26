@@ -929,7 +929,7 @@ async function comunitate(c, tab = 'liga') {
             : h('div', { class: 'f-reactii' }, Object.entries(d.reactii).map(([tip, text]) => h('button', { title: text, onclick: () => api(`/copii/${c.id}/reactie`, { spre: x.id, tip }).then(() => comunitate(c, 'prieteni'), greseala) }, text.split(' ')[0])))),
         dx ? h('button', { class: 'f-btn duel', title: `Duel cu ${x.first_name}: live sau pe rând, tu alegi domeniul`, onclick: () => duelAlege(c, x, dx) }, '⚔️ Duel', dx.scor.jucate ? h('small', {}, ` ${dx.scor.eu}–${dx.scor.el}`) : null) : null,
         h('button', { class: 'btn-mic', title: `Chat cu ${x.first_name}`, onclick: () => chat(c, x) }, '💬', x.mesaje_noi ? h('b', { class: 'f-nr' }, x.mesaje_noi) : null),
-        activa ? null : h('button', { class: `btn-mic ${d.premium ? '' : 'blocat'}`, title: d.premium ? 'Provocarea săptămânii: cine termină mai multe lecții până duminică' : 'Provocările sunt în Premium', onclick: () => (d.premium ? api(`/copii/${c.id}/marea-provocare`, { spre: x.id }).then(() => comunitate(c, 'prieteni'), greseala) : mesaj.replaceChildren(h('div', { class: 'f-ok galben' }, '⭐ Provocările sunt în Premium. Roagă-ți părintele să încerce Premium!'))) }, d.premium ? '📚' : '📚⭐'));
+        activa ? null : h('button', { class: `btn-mic ${d.premium ? '' : 'blocat'}`, title: d.premium ? 'Provocarea săptămânii: cine termină mai multe lecții până duminică' : 'Provocările nu sunt deschise încă', onclick: () => (d.premium ? api(`/copii/${c.id}/marea-provocare`, { spre: x.id }).then(() => comunitate(c, 'prieteni'), greseala) : mesaj.replaceChildren(h('div', { class: 'f-ok galben' }, '⭐ Provocările nu sunt deschise încă.'))) }, d.premium ? '📚' : '📚⭐'));
     });
     return [
       d.primite.length ? h('div', { class: 'f-primite' }, h('h3', { class: 'f-h3' }, '💌 De la prieteni'), d.primite.slice(0, 6).map((r) => h('div', { class: `f-reactie ${r.noua ? 'noua' : ''}` }, mic(r.de_la, 30), h('span', {}, h('b', {}, r.de_la.first_name), ` ți-a trimis: ${r.text}`)))) : null,
@@ -1654,7 +1654,7 @@ async function chatParinte(el) {
         e.target.checked = !e.target.checked;
         alert(err.message);
       }
-    } }), h('span', {}, `${c.first_name} poate folosi chatul`, h('small', {}, c.mod === 'text' ? 'Clasele III–IV: fraze gata făcute, emoji și text scurt (filtrat).' : 'Pregătitoare – clasa a II-a: doar fraze gata făcute și emoji.')));
+    } }), h('span', {}, `${c.first_name} poate folosi chatul`, h('small', {}, c.mod === 'text' ? 'De la clasa a II-a: fraze gata făcute, emoji și text scurt (filtrat).' : 'Pregătitoare și clasa I: doar fraze gata făcute și emoji.')));
     const conv = c.conversatii.map((v) => {
       const corp = h('div', { class: 'f-chat-lista parinte', hidden: true });
       return h('div', { class: 'f-conv' },
@@ -5900,7 +5900,7 @@ async function lumeEcran(c, altId = null, { mina: cuMina = false } = {}) {
         return panou.replaceChildren(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: inchideStrat }, 'Închide')));
       }
       if (q.gata) {
-        return panou.replaceChildren(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '⛏️'), h('h2', {}, 'Mina s-a închis pe azi'), h('p', { class: 'f-sub' }, `Ai dat azi ${q.mina.azi} răspunsuri bune din ${q.mina.max}. Revino mâine pentru cuburi noi!${d.mina.premium_max > d.mina.max ? ` Cu Premium poți săpa de ${d.mina.premium_max} de ori pe zi (până la ${d.mina.premium_max * d.mina.pe_raspuns} de cuburi). ⭐` : ''}`)), h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: inchideStrat }, '🏗️ Construiește')));
+        return panou.replaceChildren(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '⛏️'), h('h2', {}, 'Mina s-a închis pe azi'), h('p', { class: 'f-sub' }, `Ai dat azi ${q.mina.azi} răspunsuri bune din ${q.mina.max}. Revino mâine pentru cuburi noi!`)), h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: inchideStrat }, '🏗️ Construiește')));
       }
       const pastila = h('span', { class: 'f-pill' }, `${d.mina.azi}/${d.mina.max} azi`);
       const variante = q.choices.map((t, k) => h('button', { class: 'f-varianta', onclick: async () => {
@@ -6629,7 +6629,7 @@ async function garderoba(c, slot = 'cap') {
     bani.textContent = `💰 ${d.bani}`;
     if (proba) {
       const lipsa = proba.pret - d.bani;
-      const blocat = proba.meserie ? '🏅 Uniforma se câștigă în „De-a meseriile”: fă o tură cu toate sarcinile corecte!' : proba.premium && !d.premium ? '⭐ Doar cu Premium. Roagă-ți părinții!' : d.nivel < proba.nivel ? `🔒 Se deblochează la nivelul ${proba.nivel}.` : null;
+      const blocat = proba.meserie ? '🏅 Uniforma se câștigă în „De-a meseriile”: fă o tură cu toate sarcinile corecte!' : proba.premium && !d.premium ? '⭐ Nu e deschis încă.' : d.nivel < proba.nivel ? `🔒 Se deblochează la nivelul ${proba.nivel}.` : null;
       jos.replaceChildren(h('div', { class: 'f-cumpara' },
         h('b', {}, proba.nume),
         blocat ? h('p', { class: 'f-mic' }, blocat)
@@ -6837,8 +6837,7 @@ function gataPeAzi(c, mic) {
   if (c?.noapte && !mic) return ecranNoapte(c);
   // poate că tocmai a venit ora de culcare (în timpul unui joc): verificăm și, dacă da, arătăm „Noapte bună”
   if (c?.id && !mic) api(`/copii/${c.id}/noapte`).then((r) => { if (r.noapte) (c.noapte = r.noapte), ecranNoapte(c); }).catch(() => {});
-  // limita a fost pusă de părinte (sau e Premium): nu-i propunem copilului Premium
-  const pusaDeParinte = c?.setari?.limita_min != null || EU?.parinte?.premium;
+  // copilului nu-i cerem să-și convingă părinții să plătească (decizia lui Flavian, 26.12.2026): Premium apare doar în zona părintelui
   const continut = [
     h('div', { class: 'f-luna' }, '🌙'),
     h('h1', {}, 'Gata pe azi!'),
@@ -6846,7 +6845,6 @@ function gataPeAzi(c, mic) {
     h('div', { class: 'f-mic' }, h('p', {}, 'Până mâine, poți încerca și ceva fără ecran:'),
       h('p', {}, '🗣️ Povestește-i cuiva ce ai învățat azi.'),
       h('p', {}, '🖍️ Desenează pe o foaie ce ți-a plăcut cel mai mult.')),
-    pusaDeParinte ? null : h('p', { class: 'f-mic f-centru' }, 'Vrei să mai înveți? Roagă-ți mama sau tatăl să încerce Premium: poți învăța cât vrei. ⭐'),
   ];
   // timpul câștigat cu întrebări: doar dacă l-a pornit părintele
   const bonus = h('div', {});
@@ -7780,11 +7778,11 @@ function mulberry(seed) {
   };
 }
 function textGratuit(g) {
-  if (!g) return 'Cu Premium, fișele se deschid imediat.';
-  if (g.folosita) return 'Fișa gratuită a săptămânii a fost folosită. Cu Premium, le ai pe toate.';
+  if (!g) return 'Fișa e încă închisă.';
+  if (g.folosita) return 'Fișa gratuită a săptămânii a fost folosită. Săptămâna viitoare primești alta.';
   if (g.poate) return '🎁 Poți deschide fișa gratuită a săptămânii!';
   const rest = g.trebuie - g.zile;
-  return `Învață ${g.trebuie} zile săptămâna aceasta (oricare) și primești o fișă gratuită (mai ai ${rest === 1 ? 'o zi' : `${rest} zile`}). Cu Premium, le ai pe toate.`;
+  return `Învață ${g.trebuie} zile săptămâna aceasta (oricare) și primești o fișă gratuită (mai ai ${rest === 1 ? 'o zi' : `${rest} zile`}).`;
 }
 
 async function fiseEcran(c) {

@@ -238,7 +238,10 @@ export async function cardGratuit(orgId) {
       h('code', { class: 'invitatie-link' }, r.link),
       h('button', { class: 'btn btn-sm', type: 'button', onclick: () => copiaza(r.link) }, '📋 Copiază'),
       navigator.share ? h('button', { class: 'btn btn-sm', type: 'button', onclick: () => navigator.share({ title: 'Invitație sKOOLplay', text: 'Te invit să folosim sKOOLplay la școală:', url: r.link }).catch(() => {}) }, '📤 Trimite') : null));
-  if (!d.platita && d.stare !== 'expirata' && d.invatatori.libere > 0) {
+  if (!d.platita && d.stare !== 'expirata' && d.invitatii_pornite === false) {
+    // înscrierea gratuită e oprită din platformă: linkurile de invitație nu merg nici ele
+    zona.append(h('p', { class: 'small muted' }, 'Invitațiile pentru colegi sunt oprite acum, odată cu înscrierea gratuită a școlilor. Pentru un coleg nou, scrieți-ne la contact@digitalitysmart.ro.'));
+  } else if (!d.platita && d.stare !== 'expirata' && d.invatatori.libere > 0) {
     zona.append(
       d.invitatie_activa ? h('p', { class: 'muted small' }, `Ați creat deja un link, valabil până pe ${fmtDate(d.invitatie_activa)}. Unul nou îl înlocuiește pe cel vechi.`) : h('p', { class: 'small' }, `Chemați un coleg din școală: își face contul cu linkul și își adaugă clasa. Fiecare învățător aduce încă ${d.elevi.pe_invatator || 30} de locuri pentru elevi și își poate chema, la rândul lui, un coleg.`),
       h('button', { class: 'btn btn-primary', type: 'button', onclick: async (e) => {
