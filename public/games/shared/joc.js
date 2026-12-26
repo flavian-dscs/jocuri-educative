@@ -998,6 +998,7 @@
           ? el('button', {
               class: `btn-mic ${citireAuto() ? 'activ' : ''}`,
               title: 'Citește automat fiecare întrebare cu voce tare',
+              'aria-label': 'Citește automat fiecare întrebare cu voce tare',
               onclick: (e) => {
                 localStorage.setItem('jocuri:citire', citireAuto() ? '0' : '1');
                 e.currentTarget.classList.toggle('activ', citireAuto());
