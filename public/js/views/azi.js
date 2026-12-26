@@ -5,8 +5,8 @@ import { bandaCalendar } from '../calendar-ui.js';
 import { h, pageHead, toast, modal } from '../ui.js';
 import { POVESTI } from '../povesti-date.js';
 import { sunet, confetti } from '../sunete.js';
-import { LISTA as LECTII_ANIMATE } from '../lectii-animate/index.mjs';
 import { numeMaterie } from '../materii-nume.js';
+import { iconMaterie } from '../harta.js';
 
 function go(path) {
   // lecțiile animate sunt o pagină separată (Modul Predare, pe tot ecranul)
@@ -55,7 +55,9 @@ export async function aziPagina({ params }) {
 
   // ---------- pregătirea planului ----------
   function editor() {
-    const adauga = (p) => (pasi.length >= 20 ? toast('Planul poate avea cel mult 20 de pași.', 'error') : (sunet('pop'), schimba([...pasi, { ...p, gata: false }])));
+    let ultimulAviz = 0;
+    // la 20 de pași, apăsările repetate nu adună zeci de mesaje identice
+    const adauga = (p) => (pasi.length >= 20 ? (Date.now() - ultimulAviz > 4000 && ((ultimulAviz = Date.now()), toast('Planul poate avea cel mult 20 de pași.', 'error'))) : (sunet('pop'), schimba([...pasi, { ...p, gata: false }])));
     const rand = (p, i) => {
       const text = h('input', { value: p.text, maxLength: 80, oninput: (e) => ((p.text = e.target.value), salveaza()) });
       const min = h('input', { type: 'number', min: 0, max: 120, value: p.minute, class: 'azi-min', oninput: (e) => ((p.minute = Math.max(0, Math.min(120, Number(e.target.value) || 0))), salveaza()) });
@@ -77,8 +79,16 @@ export async function aziPagina({ params }) {
         actions: [h('button', { class: 'btn', onclick: () => m.close() }, 'Renunță')],
       });
     };
-    const alegePoveste = () => {
-      const lista = POVESTI.filter((p) => p.clasa === c.grade);
+    const alegePoveste = async () => {
+      // toate cărțile clasei din „📚 Cărți de citit” (CP: cele de clasa I), de la cele mai ușoare
+      const asteapta = modal({ title: '📖 Ce poveste citim?', body: h('div', { class: 'muted' }, 'Se încarcă cărțile…') });
+      let lista = [];
+      try {
+        lista = await import('../carti/index.js').then((M) => M.cartiClasa(Math.min(4, Math.max(1, c.grade || 1))));
+      } catch {
+        lista = POVESTI.filter((p) => p.clasa === c.grade);
+      }
+      asteapta.close();
       const m = modal({
         title: '📖 Ce poveste citim?',
         body: h('div', { class: 'azi-jocuri' }, (lista.length ? lista : POVESTI).map((p) => h('button', { class: 'btn', onclick: () => (m.close(), adauga({ icon: p.icon, text: `Poveste: ${p.titlu}`, minute: 15, link: `/clasa/${c.id}/povesti` })) }, `${p.icon} ${p.titlu}`))),
@@ -86,12 +96,21 @@ export async function aziPagina({ params }) {
       });
     };
     const alegeLectie = async () => {
-      const lectii = await Promise.all(LECTII_ANIMATE.map((id) => import(`../lectii-animate/${id}.mjs`).then((x) => x.LECTIE)));
+      // titlurile vin dintr-un singur fișier (nu câte un modul pe lecție: 1.300 de cereri, ~6 s)
+      const asteapta = modal({ title: '🎬 Ce lecție animată predăm?', body: h('div', { class: 'muted' }, 'Se încarcă lecțiile…') });
+      let lectii;
+      try {
+        lectii = await fetch('/js/lectii-animate/titluri.json').then((r) => (r.ok ? r.json() : Promise.reject(new Error('Lista lecțiilor nu s-a încărcat.'))));
+      } catch (ex) {
+        asteapta.close();
+        return toast(ex.message, 'error');
+      }
+      asteapta.close();
       const ale = lectii.filter((l) => l.clasa === c.grade);
       const m = modal({
         title: '🎬 Ce lecție animată predăm?',
         wide: true,
-        body: h('div', { class: 'azi-jocuri' }, (ale.length ? ale : lectii).map((l) => h('button', { class: 'btn', title: numeMaterie(l.materie), onclick: () => (m.close(), adauga({ icon: '🎬', text: `Lecție: ${l.titlu}`.slice(0, 80), minute: 10, link: `/lectie-animata.html?l=${l.id}&mod=predare&clasa=${c.id}` })) }, `${l.icon} ${l.titlu}`))),
+        body: h('div', { class: 'azi-jocuri' }, (ale.length ? ale : lectii).map((l) => h('button', { class: 'btn', title: numeMaterie(l.materie), onclick: () => (m.close(), adauga({ icon: '🎬', text: `Lecție: ${l.titlu}`.slice(0, 80), minute: 10, link: `/lectie-animata.html?l=${l.id}&mod=predare&clasa=${c.id}` })) }, `${l.icon || iconMaterie(l.materie)} ${l.titlu}`))),
         actions: [h('button', { class: 'btn', onclick: () => m.close() }, 'Renunță')],
       });
     };

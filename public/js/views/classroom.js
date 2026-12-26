@@ -171,6 +171,7 @@ export async function classPage({ params, refresh }) {
   const removeTeacher = async (t) => {
     if (!(await confirmModal({ title: 'Scoateți profesorul de la clasă?', message: `${t.name} nu va mai avea acces la elevii acestei clase.`, confirmLabel: 'Scoate', danger: true }))) return;
     await api.del(`/classes/${c.id}/teachers/${t.id}`);
+    toast(`${t.name} a fost scos(ă) de la clasă.`);
     refresh();
   };
   const editClass = async () => {

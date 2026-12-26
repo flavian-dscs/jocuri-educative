@@ -141,7 +141,8 @@ export async function unelte({ params }) {
     }
 
     function invarte() {
-      if (seInvarte || !activi().length) return;
+      if (seInvarte) return;
+      if (!activi().length) return rezultat.replaceChildren(h('p', { class: 'muted' }, prezenti().length ? 'Au ieșit toți la roată. Apăsați „🔄 Pune-i pe toți înapoi”.' : 'Nu sunt elevi prezenți. Bifați prezența mai sus.'));
       if (scoateBifa.checked && rezultat.dataset.ales) scoase.add(Number(rezultat.dataset.ales));
       const n = activi().length;
       if (!n) return deseneaza();

@@ -236,6 +236,7 @@ export function fieldEl(f) {
       min: f.min,
       max: f.max,
       step: f.step,
+      maxLength: f.maxLength, // câmpul nu lasă să se scrie mai mult decât primește serverul
       autocomplete: f.autocomplete || 'off',
       disabled: f.disabled,
       list: f.list,

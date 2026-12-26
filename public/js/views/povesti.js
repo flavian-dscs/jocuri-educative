@@ -112,8 +112,10 @@ export async function povestiPagina({ params }) {
     const toate = await cartiClasa(clasaAleasa);
     function umple() {
       const cit = citite();
-      const q = cauta.trim().toLowerCase();
-      const vazute = toate.filter((p) => (!difAleasa || p.dificultate === difAleasa) && (!q || p.titlu.toLowerCase().includes(q)));
+      // căutarea nu ține cont de diacritice: „soarecele” găsește „Șoarecele”
+      const simplu = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      const q = simplu(cauta.trim());
+      const vazute = toate.filter((p) => (!difAleasa || p.dificultate === difAleasa) && (!q || simplu(p.titlu).includes(q)));
       numar.textContent = `${vazute.length} ${vazute.length === 1 ? 'carte' : 'cărți'} · ${toate.filter((p) => cit.has(p.id)).length} citite`;
       raft.replaceChildren(...(vazute.length ? vazute.map((p) => {
         const d = DIFICULTATI[p.dificultate];

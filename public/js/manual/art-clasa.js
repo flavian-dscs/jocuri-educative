@@ -29,9 +29,10 @@ export default [
     pasi: [],
     note: [
       '**Pe tablă**: „📋 Ce facem azi”, „🎬 Lecții animate”, „⭐ Steluțele clasei”, „📚 Cărți de citit”, „✍️ Scriem literele”, „🎨 Atelierul de pictură”, „🧰 Unelte pentru tablă” și „🐣 Mascota clasei”.',
-      '**Lecții și teme**: recapitularea de azi, temele pentru acasă, fișele de lucru, biletul de ieșire, testele de unitate, provocarea zilei, harta clasei și diplomele.',
+      '**Lecții și teme**: planificarea calendaristică, recapitularea de azi, temele pentru acasă, fișele de lucru, biletul de ieșire, testele de unitate, evaluările (inițială, finală; la clasele a II-a și a IV-a și Evaluarea Națională), provocarea zilei, harta clasei și diplomele.',
       '**Remediere**: orele remediale (ÎR) și literația.',
-      '**Rapoarte și părinți**: „📊 Ce le e greu”, harta greșelilor, calificativele, raportul pentru părinți și fișele pentru ședință.',
+      '**Rapoarte și părinți**: „💬 Legătura cu părinții”, „📝 Raportul zilei”, „📊 Ce le e greu”, harta greșelilor, raportul anual (CP și clasa I), calificativele (nu și la CP), raportul pentru părinți și fișele pentru ședință.',
+      'Galeria picturilor clasei se deschide din „🎨 Atelierul de pictură”.',
       '„🎬 Lecții animate” se deschide într-o filă nouă, pe tot ecranul.',
       'Conturile de secretariat, contabilitate și personal de proiect nu au meniul „Clasa mea”.',
     ],

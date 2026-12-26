@@ -36,7 +36,7 @@ export function arataLink(t) {
  * Alegerea lecțiilor (sau a unei materii întregi), folosită la teme și la biletul de ieșire.
  * Întoarce {el, alese, materii}; onChange() e chemat la fiecare schimbare.
  */
-export function pickerLectii(cls, L, lessons, onChange) {
+export function pickerLectii(cls, L, lessons, onChange, { faraMaterie = false } = {}) {
   const alese = new Set(lessons);
   const materii = new Set();
   const grupe = L && cls.grade >= 0 && cls.grade <= 4 ? lectiiPeMaterii(L, cls.grade) : []; // 0 = clasa pregătitoare
@@ -46,7 +46,7 @@ export function pickerLectii(cls, L, lessons, onChange) {
   const lista = h('div', { class: 'lectii-lista', style: { maxHeight: '300px', overflow: 'auto' } });
   function deseneaza() {
     const lec = [...alese].map((id) => L?.gaseste(id)).filter(Boolean);
-    rezumat.replaceChildren(lec.length ? `${lec.length === 1 ? 'Lecția aleasă' : `${lec.length} lecții alese`}: ${lec.map((l) => l.titlu).join(', ')}` : materii.size ? `Fără lecție anume: întrebări din ${[...materii].map((m) => NUME_MATERII[m]).join(', ')}.` : 'Alegeți lecțiile (sau bifați o materie întreagă).');
+    rezumat.replaceChildren(lec.length ? `${lec.length === 1 ? 'Lecția aleasă' : `${lec.length} lecții alese`}: ${lec.map((l) => l.titlu).join(', ')}` : materii.size ? `Fără lecție anume: întrebări din ${[...materii].map((m) => NUME_MATERII[m]).join(', ')}.` : faraMaterie ? 'Alegeți lecțiile.' : 'Alegeți lecțiile (sau bifați o materie întreagă).');
     taburi.replaceChildren(
       ...grupe.map((g) => {
         const n = [...g.unitati.values()].flat().filter((l) => alese.has(l.id)).length;
@@ -57,7 +57,7 @@ export function pickerLectii(cls, L, lessons, onChange) {
     lista.replaceChildren(
       ...(g
         ? [
-            h('label', { class: 'lectie-opt' }, h('input', { type: 'checkbox', checked: materii.has(g.subject), onchange: (e) => (e.target.checked ? materii.add(g.subject) : materii.delete(g.subject), deseneaza()) }), h('b', {}, `Toată materia (${g.nume}), fără lecție anume`)),
+            faraMaterie ? null : h('label', { class: 'lectie-opt' }, h('input', { type: 'checkbox', checked: materii.has(g.subject), onchange: (e) => (e.target.checked ? materii.add(g.subject) : materii.delete(g.subject), deseneaza()) }), h('b', {}, `Toată materia (${g.nume}), fără lecție anume`)),
             ...[...g.unitati].map(([unitate, ls]) =>
               h(
                 'div',
