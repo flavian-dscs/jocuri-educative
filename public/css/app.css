@@ -774,6 +774,8 @@ body:has(.modal-back) .ka-btn { display: none; }
 /* nici peste jocurile, poveștile, uneltele și atelierul de pe tablă: acolo apasă copiii (asistentul e doar pentru adulți) */
 body:has(.play-stage, .atelier-scena, .expozitie, .pov-scena, .unelte-scena) :is(.ka-btn, .ka-panou) { display: none; }
 :fullscreen :is(.ka-btn, .ka-panou) { display: none; }
+/* loc sub ultimul buton al paginii, ca bula lui Kooli (jos-dreapta) să nu-l acopere */
+body:has(.ka-btn) .main { padding-bottom: 150px; }
 
 /* ---------- grupurile din meniu (🗂️ Biroul școlii, 💼 Contabilitate): se deschid în jos; sus, filele grupului ---------- */
 .nav-grup { display: flex; flex-direction: column; }

@@ -297,6 +297,8 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     dumneavoastră” la contul de familie, mesajul „Trebuie să vă autentificați”; ✖ din temă are nume pentru cititorul de ecran.
   - Tema pentru acasă: întrebările clasei pregătitoare (≈ 145 KB) se descarcă doar la o temă de pregătitoare; 🔊 nu mai
     cere fișiere de voce care nu există, iar la o întrebare fără voce înregistrată butonul e estompat și spune de ce.
+  - Atelierul de pictură se deschide imediat (desenele apar când se încarcă pensula); la „+ Diplomă”, fără titlu nu se mai
+    deschide o filă goală, iar modelul arată numele clasei; sub ultimul buton al paginii e loc, ca bula lui Kooli să nu-l acopere.
   - Mesajele serverului pentru adulți (erori, invitații, emailuri, AI-ul pentru întrebări) folosesc „dumneavoastră”;
     la finalul unei lecții animate deschise din clasă, „🎮 Jocul la tablă” pornește jocul în clasă (cu elevii și recompensele).
   - Tabla (ORT, zona A): în „Ce facem azi”, „🎬 O lecție animată…” deschide lista imediat (înainte ~6 s), iar „📚 O poveste…”

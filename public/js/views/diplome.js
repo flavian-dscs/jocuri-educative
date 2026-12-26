@@ -57,7 +57,7 @@ export function diplomaCard(c) {
     const arata = toate ? d.diplome : d.diplome.slice(0, 12);
     body.replaceChildren(...[
       h('div', { class: 'dipl-sus' },
-        mic(model.id, 0.12),
+        mic(model.id, 0.12, { ...EXEMPLU, clasa: c.name }),
         h('div', { style: { flex: 1 } },
           h('div', {}, h('b', {}, 'Modelul clasei: '), `${model.id}. ${model.nume}`),
           h('div', { class: 'muted small' }, 'Diplomele vin singure când un copil învață o unitate întreagă, face provocarea zilei în 10, 30 sau 100 de zile (în total, nu neapărat la rând) ori completează o pagină din album. Le puteți da și dumneavoastră, pentru orice motiv.'),
@@ -130,6 +130,8 @@ export function diplomaCard(c) {
     ok.addEventListener('click', async () => {
       err.textContent = '';
       if (!alesi.size) return (err.textContent = 'Alegeți cel puțin un copil.');
+      // verificăm înainte să deschidem fila de tipar, ca să nu apară și să dispară o filă goală
+      if (!titlu.value.trim()) return (err.textContent = 'Scrieți titlul diplomei.');
       const fer = window.open('about:blank', '_blank');
       try {
         const r = await api.post(`/classes/${c.id}/diplome`, { student_ids: [...alesi], title: titlu.value, text: text.value, emoji: emoji.value, model });
