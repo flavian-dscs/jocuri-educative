@@ -295,6 +295,8 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     învățătoarei e gata în 12,3 s în loc de 17,6 s. Verificat: 284 de pagini din meniu, cu 8 conturi, fără nicio eroare.
   - Textele pentru adulți rămase la „tu” au trecut la „dumneavoastră”: invitația unui coleg (ambele pagini), „Numele
     dumneavoastră” la contul de familie, mesajul „Trebuie să vă autentificați”; ✖ din temă are nume pentru cititorul de ecran.
+  - Tema pentru acasă: întrebările clasei pregătitoare (≈ 145 KB) se descarcă doar la o temă de pregătitoare; 🔊 nu mai
+    cere fișiere de voce care nu există, iar la o întrebare fără voce înregistrată butonul e estompat și spune de ce.
   - Lecțiile acasă pornesc mai repede: întrebările se descarcă în fundal după ce apare drumul, „Știai că?” vine doar
     pentru clasa copilului (nu pentru toate cele cinci), iar „Kooli se gândește” ține cel mult cât e nevoie (de la 2,7 s
     la 1,4 s; măsurat: „Direct la exerciții” → lecția în 1,9 s). O lecție se socotește la timpul zilei cel puțin 30 s,

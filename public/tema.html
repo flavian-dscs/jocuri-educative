@@ -209,7 +209,9 @@
     localStorage.setItem('jocuri:mod-intrebari', JSON.stringify({ nivel: t.level, profesor: 'amestecat', lectii: t.lessons }));
     localStorage.setItem('jocuri:intrebari-profesor', JSON.stringify({ items: d.questions }));
     try {
-      await Promise.all(SCRIPTURI.map((f) => incarca(`/games/shared/${f}.js`)));
+      // întrebările clasei pregătitoare (≈ 145 KB) se aduc doar pentru o temă de la pregătitoare
+      const cp = Number(t.grade) === 0;
+      await Promise.all(SCRIPTURI.filter((f) => f !== 'banca-cp' || cp).map((f) => incarca(`/games/shared/${f}.js`)));
     } catch (err) {
       return arata(card(e('p', { class: 'eroare' }, err.message)));
     }

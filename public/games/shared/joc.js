@@ -554,14 +554,20 @@
     } catch {
       return;
     }
+    // indexul vocii (dacă s-a încărcat) spune ce propoziții au fișier: nu cerem mp3-uri care nu există
+    const V = window.JOCURI_VOCE;
     for (const [t, lang] of parti)
-      for (const url of await M.caiText(lang, t)) {
+      for (const p of M.propozitii(t)) {
+        if (V?.gata?.() && !V.are(lang, p)) continue;
         if (id !== citireVoce || (nod && (!nod.isConnected || nod.classList.contains('raspuns-dat')))) return;
-        await redaFisier(url, id);
+        await redaFisier(await M.cale(lang, p), id);
       }
   }
-  const butonCitire = (ex) =>
-    el('button', { class: 'citeste', type: 'button', title: 'Citește cu voce tare', 'aria-label': 'Citește cu voce tare', onpointerdown: (e) => (e.preventDefault(), e.stopPropagation(), citesteCuVoce(ex, e.currentTarget.closest('.intrebare'))) }, '🔊');
+  const butonCitire = (ex) => {
+    // o întrebare fără nicio propoziție înregistrată: butonul rămâne, dar spune de ce tace
+    const fara = window.JocCititor ? false : window.JOCURI_VOCE?.acoperire?.(ex) === 0;
+    return el('button', { class: `citeste${fara ? ' fara-voce' : ''}`, type: 'button', title: fara ? 'Întrebarea aceasta nu are încă voce înregistrată' : 'Citește cu voce tare', 'aria-label': 'Citește cu voce tare', style: fara ? { opacity: '.45' } : undefined, onpointerdown: (e) => (e.preventDefault(), e.stopPropagation(), citesteCuVoce(ex, e.currentTarget.closest('.intrebare'))) }, '🔊');
+  };
 
   // ---------- 🚩 raportează o întrebare greșită (fereastra e în raport.js) ----------
   function deschideRaport(ex) {
