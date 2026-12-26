@@ -214,6 +214,15 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v134 (încă nepublicată)
+- **🗓️ Calendarul directorului** (modulul 3, prima parte). Pagina `/scoala/:orgId/calendar-director` (director: sub „Panoul
+  școlii”; secretariat: la „Biroul școlii”). Luna pe zile (grila luni–duminică; pe telefon doar iconițe), „În următoarele două
+  săptămâni”, ziua aleasă cu tot ce are, lista lunii. Adună singur: structura anului școlar din `server/calendar.js` (module,
+  vacanțe, zile libere, vacanța intersemestrială a școlii sau cele trei săptămâni posibile, dacă nu e aleasă), termenele
+  nerezolvate din registru, evaluările inițiale/finale și testele EN programate la clase. Evenimentele școlii (tabelul
+  `dir_evenimente`): consiliul de administrație, consiliul profesoral, ședință, inspecție, termen, activitate, altceva; zi, oră,
+  „până la” (cel mult 60 de zile), loc, note; „🔁 lunar” (aceeași zi, ultima zi la lunile scurte, până la sfârșitul anului
+  școlar); ✅ făcut, ✏️, 🗑 (și repetările de după). „🖨️ Tipărește luna”, „📲 Pentru calendarul telefonului” (.ics, ora
+  României, fără ce e făcut). Termenele oficiale nu sunt puse de aplicație. Manual: `scoala-calendar-director`.
 - **📅 Planificarea calendaristică** (modulul 2 din cele trei cerute pe 26.12.2026). Pagina `/clasa/:id/planificare`, în meniul
   **Clasa mea** („Lecții și teme”). Lista materiilor clasei (din `curriculum/programe`), cu starea fiecărei planificări
   (propunerea aplicației, ciornă, ✅ finală). Pentru o materie: tabelul cu coloanele obișnuite (unitatea de învățare, competențele

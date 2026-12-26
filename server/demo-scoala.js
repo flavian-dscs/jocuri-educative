@@ -950,6 +950,24 @@ function creeaza() {
       cerere(altii[6], 'invoire', 'invatator', 'Plecăm la bunici pentru sărbători și am vrea să plecăm joi după serbare.', 'noua', null, 1, plusZile(ziIso(acum()), 1), plusZile(ziIso(acum()), 1));
       cerere(altii[8], 'adeverinta', 'secretariat', 'Pentru medicul de familie.', 'noua', null, 2);
     }
+    // ---------- 🗓️ calendarul directorului: câteva evenimente de probă în anul școlar 2026–2027 ----------
+    try {
+      const K = require('./routes/calendar-director');
+      const ev = (tip, titlu, zi, ora = null, loc = null, note = null, lunar = false) => {
+        const serie = lunar ? `demo-${tip}` : null;
+        for (const z of lunar ? K.zileLunare(zi) : [zi]) run('INSERT INTO dir_evenimente (org_id, serie, titlu, tip, zi, ora, loc, note, created_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)', org, serie, titlu, tip, z, ora, loc, note, director);
+      };
+      ev('ca', 'Ședința consiliului de administrație', '2026-09-10', '14:00', 'cancelaria', 'Exemplu de eveniment lunar.', true);
+      ev('cp', 'Ședința consiliului profesoral', '2026-10-01', '13:00', 'sala profesorală');
+      ev('cp', 'Ședința consiliului profesoral: încheierea modulului 2', '2026-12-18', '12:00', 'sala profesorală');
+      ev('sedinta', 'Ședința cu părinții reprezentanți ai claselor', '2027-01-21', '17:30', 'sala de festivități');
+      ev('inspectie', 'Vizită de la inspectorat (exemplu)', '2027-01-26', '09:00');
+      ev('activitate', 'Săptămâna lecturii', '2027-02-08', null, null, 'Fiecare clasă citește o carte și o prezintă colegilor.');
+      run("UPDATE dir_evenimente SET pana = '2027-02-12' WHERE org_id = ? AND titlu = 'Săptămâna lecturii'", org);
+      ev('termen', 'Termen intern: propunerile pentru opționalele anului viitor', '2027-02-26');
+    } catch (err) {
+      console.error('Școala demo: calendarul directorului', err.message);
+    }
     const ctx = { org, rng: r, familii, colegi: (classId) => all('SELECT * FROM students WHERE class_id = ? ORDER BY id', classId), ajutor: { ziIso, zileInUrma, laOra, plusZile, lunea } };
     for (const F of FAMILIE) F.populeaza(ctx);
     return org;

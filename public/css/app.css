@@ -1379,3 +1379,55 @@ table.en-grila td { padding: 3px 4px; }
 .pl-acum { display: inline-block; margin-top: 2px; background: #fef3c7; border-radius: 99px; padding: 0 8px; font-size: .75rem; font-weight: 800; }
 .pl-butoane { flex-wrap: wrap; }
 .pl-lista { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+
+/* 🗓️ calendarul directorului */
+.cd-nav { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.cd-nav b { font-size: 1.15rem; min-width: 150px; text-align: center; text-transform: capitalize; }
+.cd-grila { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+.cd-cap { text-align: center; font-size: .75rem; font-weight: 800; text-transform: uppercase; color: var(--muted, #6b7280); padding: 2px 0; }
+.cd-zi { all: unset; box-sizing: border-box; cursor: pointer; min-height: 92px; border: 1px solid #e5e7eb; border-radius: 10px; padding: 4px 5px; background: #fff; display: flex; flex-direction: column; gap: 2px; overflow: hidden; }
+.cd-zi:focus-visible { outline: 3px solid #2563eb; }
+.cd-zi:hover { border-color: #93c5fd; }
+.cd-zi.alta { opacity: .45; }
+.cd-zi.weekend { background: #f8fafc; }
+.cd-zi.vacanta { background: #ecfdf5; border-color: #a7f3d0; }
+.cd-zi.libera { background: #fef3c7; border-color: #fcd34d; }
+.cd-zi.azi { border: 2px solid #2563eb; }
+.cd-zi.aleasa { box-shadow: 0 0 0 3px #bfdbfe; }
+.cd-nr { font-weight: 800; font-size: .85rem; }
+.cd-ics { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.cd-pastila { display: flex; gap: 3px; align-items: center; font-size: .72rem; line-height: 1.2; background: #eff6ff; border-radius: 6px; padding: 1px 4px; min-width: 0; }
+.cd-pastila i { font-style: normal; }
+.cd-pastila em { font-style: normal; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cd-pastila.cd-termen { background: #fee2e2; }
+.cd-pastila.cd-evaluare { background: #ede9fe; }
+.cd-pastila.cd-an { background: #f1f5f9; }
+.cd-mai { font-size: .7rem; font-weight: 700; color: #475569; }
+.cd-legenda { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.cd-l { padding: 1px 8px; border-radius: 6px; border: 1px solid #e5e7eb; }
+.cd-l.vacanta { background: #ecfdf5; } .cd-l.libera { background: #fef3c7; } .cd-l.azi { border: 2px solid #2563eb; }
+.cd-lista { display: flex; flex-direction: column; gap: 6px; }
+.cd-ev { display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border-radius: 10px; background: #f8fafc; border-left: 4px solid #cbd5e1; }
+.cd-ev.cd-ca, .cd-ev.cd-cp { border-left-color: #2563eb; }
+.cd-ev.cd-termen { border-left-color: #dc2626; }
+.cd-ev.cd-inspectie { border-left-color: #d97706; }
+.cd-ev.cd-evaluare { border-left-color: #7c3aed; }
+.cd-ev.cd-vacanta { border-left-color: #10b981; }
+.cd-ev.rezolvat b { text-decoration: line-through; color: #64748b; }
+.cd-ic { font-size: 1.3rem; line-height: 1.2; }
+.cd-txt { flex: 1; min-width: 0; }
+.cd-note { white-space: pre-wrap; margin-top: 2px; }
+.cd-act { display: flex; gap: 4px; flex-shrink: 0; }
+.cd-form { display: flex; flex-direction: column; gap: 10px; min-width: min(520px, 80vw); }
+.cd-camp { display: flex; flex-direction: column; gap: 3px; font-weight: 700; font-size: .9rem; }
+.cd-camp input, .cd-camp select, .cd-camp textarea { font-weight: 400; width: 100%; box-sizing: border-box; }
+.cd-rand { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.cd-bifa { display: flex; gap: 6px; align-items: center; }
+@media (max-width: 700px) {
+  .cd-zi { min-height: 54px; padding: 3px; }
+  .cd-pastila { padding: 0 2px; background: none; }
+  .cd-pastila em { display: none; }
+  .cd-ics { flex-direction: row; flex-wrap: wrap; }
+  .cd-rand { grid-template-columns: 1fr; }
+  .cd-ev { flex-wrap: wrap; }
+}

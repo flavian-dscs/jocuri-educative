@@ -33,6 +33,7 @@ import { registruPagina, adeverinteElevPagina } from './views/secretariat.js';
 import { raportInvatarePagina } from './views/raport-invatare.js';
 import { legaturaClasaPagina, legaturaScoalaPagina } from './views/legatura.js';
 import { planificarePagina } from './views/planificare.js';
+import { calendarDirectorPagina } from './views/calendar-director.js';
 import { pcoPagina } from './views/pco.js';
 import { alopPagina } from './views/alop.js';
 import { cabPagina } from './views/cab.js';
@@ -107,6 +108,7 @@ const routes = [
   ['/scoala/:orgId/raport-ir', raportIrPagina],
   ['/scoala/:orgId/raport-invatare', raportInvatarePagina],
   ['/scoala/:orgId/legatura', legaturaScoalaPagina],
+  ['/scoala/:orgId/calendar-director', calendarDirectorPagina],
   ['/scoala/:orgId/raport-en', raportEnPagina],
   ['/clasa/:id', classroom.classPage],
   ['/clasa/:id/joaca/:gameId', classroom.playPage],
@@ -492,6 +494,7 @@ function layout(main, path, routeOrgId) {
           ? [
               grup('birou', '🗂️', 'Biroul școlii', [
                 navLink(`${base}/birou`, '🏠', 'Panoul biroului'),
+                role === 'secretariat' ? navLink(`${base}/calendar-director`, '🗓️', 'Calendarul directorului') : null,
                 navLink(`${base}/pontaj`, '⏱️', 'Pontaj'),
                 role !== 'proiect' ? navLink(`${base}/documente-birou`, '🗄️', 'Documentele biroului') : null,
                 role === 'secretariat' ? navLink(`${base}/registru`, '📒', 'Registrul de intrări-ieșiri') : null,
@@ -503,6 +506,7 @@ function layout(main, path, routeOrgId) {
             ]
           : [
               isAdmin ? navLink(base, '🏠', 'Panoul școlii', true) : null,
+              isAdmin ? navLink(`${base}/calendar-director`, '🗓️', 'Calendarul directorului') : null,
               navLink(`${base}/clasele-mele`, '⭐', 'Clasele mele'),
               isAdmin ? navLink(`${base}/clase`, '🏷️', 'Toate clasele') : null,
               isAdmin ? navLink(`${base}/profesori`, '🎓', 'Profesori și personal') : null,

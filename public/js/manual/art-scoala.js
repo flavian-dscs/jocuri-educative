@@ -913,4 +913,26 @@ export default [
       'Un coleg care are deja cont pe platformă nu poate fi invitat: îl adaugă directorul școlii lui.',
     ],
   },
+  {
+    id: 'scoala-calendar-director',
+    titlu: 'Cum folosesc calendarul directorului?',
+    roluri: ['director', 'secretariat'],
+    pagini: ['/scoala/:orgId/calendar-director'],
+    cuvinte: 'calendar director agenda consiliu de administratie consiliul profesoral sedinta inspectie control termen termene registru evaluari vacante zile libere module ics google calendar outlook telefon lunar repetare',
+    pasi: [
+      'În meniu, apăsați **🗓️ Calendarul directorului** (directorul îl are sub „Panoul școlii”; secretariatul, la „Biroul școlii”).',
+      'Sus vedeți ce urmează în următoarele două săptămâni. Dedesubt e luna, pe zile: vacanțele sunt verzi, zilele libere galbene, iar ziua de azi are chenar albastru.',
+      'Apăsați pe o zi ca să vedeți tot ce e în ea. Cu ← și → schimbați luna; cu **Azi** vă întoarceți la luna de acum.',
+      'Apăsați **➕ Eveniment nou** (sau **➕ Eveniment în această zi**). Alegeți felul (consiliul de administrație, consiliul profesoral, ședință, inspecție, termen, activitate a școlii), scrieți titlul, ziua și, dacă vreți, ora, locul și notele. Apăsați **💾 Salvează**.',
+      'Pentru ce se repetă, de exemplu consiliul profesoral lunar, bifați **🔁 Se repetă în fiecare lună**: evenimentul se pune în aceeași zi din fiecare lună, până la sfârșitul anului școlar.',
+      'La evenimentele școlii: ✅ le marcați ca făcute, ✏️ le schimbați, 🗑 le ștergeți (la cele lunare puteți șterge și repetările de după).',
+      'Cu **🖨️ Tipărește luna** obțineți lista lunii pe hârtie sau PDF. Cu **📲 Pentru calendarul telefonului** descărcați anul școlar într-un fișier .ics, pe care îl deschideți în Google Calendar, Outlook sau calendarul telefonului.',
+    ],
+    note: [
+      'Calendarul adună singur: structura anului școlar (modulele, vacanțele, zilele libere și vacanța intersemestrială aleasă de școală), termenele încă nerezolvate din registrul de intrări-ieșiri (📒) și evaluările programate de învățători la clase (📝).',
+      'Termenele oficiale (raportările, RAEI, situațiile cerute de inspectorat) le adăugați dumneavoastră, după adresele primite: aplicația nu le ghicește.',
+      'Fișierul .ics e o copie: după schimbări, îl descărcați din nou. Evenimentele marcate ca făcute nu mai intră în el.',
+      'Calendarul îl văd și îl completează directorul și secretariatul. Învățătorii nu îl văd.',
+    ],
+  },
 ];

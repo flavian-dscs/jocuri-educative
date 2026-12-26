@@ -106,7 +106,7 @@ test('planificarea în aplicație: cine o vede, salvarea, săptămânile special
     assert.equal(r.body.disponibile, 34);
     assert.equal(r.body.ore_disponibile, 4 * 34);
     assert.equal(r.body.saptamani[12].speciala, 'Școala altfel');
-    assert.ok(!r.body.randuri.some((x) => x.sapt.de <= 13 && 13 <= x.sapt.pana && x.sapt.de === 13 && x.sapt.pana === 13), 'săptămâna 13 nu primește ore singură');
+    assert.ok(!r.body.randuri.some((x) => x.sapt.de === 13 && x.sapt.pana === 13), 'săptămâna 13 (Școala altfel) nu primește ore singură');
 
     // salvarea: o schimbare a învățătoarei rămâne
     const randuri = r.body.randuri.map(({ sapt: _s, ...x }) => x);

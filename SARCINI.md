@@ -128,6 +128,11 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
      - [ ] De făcut când apare ordinul pentru 2027–2028: structura anului în `server/calendar.js` (planificarea o ia singură).
      - [ ] De întrebat o învățătoare: dacă vrea și proiectarea pe unități de învățare (activitățile, resursele, evaluarea).
   3. [ ] Pentru director: calendarul directorului, procesele-verbale CA/CP, dosarul pentru evaluare și RAEI, inventarul anual.
+     - [x] Calendarul directorului: gata în v134 (nepublicată). Decizii: îl văd și îl completează directorul și secretariatul
+       (nu învățătorii); adună singur anul școlar, termenele deschise din registru și evaluările claselor; termenele oficiale
+       nu le pune aplicația; repetarea lunară mută o zi de weekend sau liberă pe următoarea zi lucrătoare; export .ics.
+     - [ ] Procesele-verbale CA/CP, dosarul pentru evaluare și RAEI, inventarul: **aștept modelele de la Flavian** (structura RAEI
+       din platforma ARACIP, fișele de evaluare anuală, formularele de inventariere, un proces-verbal de la o școală parteneră).
   4. [ ] Apoi: „Povești adevărate” și la școală; apoi încercarea cu desene animate pentru povești.
   5. [ ] **Raportul zilnic pentru părinți** (Flavian, 26.12.2026), după partea din modulul 3 care nu așteaptă modele:
      la finalul zilei, învățătorul trimite fiecărei familii un raport construit cu AI din activitățile elevului din ziua
