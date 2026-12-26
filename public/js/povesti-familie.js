@@ -502,14 +502,14 @@ async function intrebari(c, carte, ctx, { v, inapoi, dinNou }) {
     const r = await ctx.api(`/copii/${c.id}/povesti`, { poveste: carte.id, fel: 'carte', corecte, total: lista.length }).catch(() => null);
     const n = r?.stele ?? (lista.length ? (corecte >= lista.length ? 3 : corecte * 3 >= lista.length * 2 ? 2 : corecte ? 1 : 0) : 1);
     if (corecte === lista.length) ctx.confetti?.();
-    const mesaj = corecte === lista.length ? 'Ai fost foarte atent(ă)! 🎉' : corecte ? 'Bravo! Data viitoare poți lua toate steluțele.' : 'Mai citește povestea o dată, sigur o să știi!';
+    const mesaj = corecte === lista.length ? `Ai fost foarte ${c.gender === 'F' ? 'atentă' : 'atent'}! 🎉` : corecte ? 'Bravo! Data viitoare poți lua toate steluțele.' : 'Mai citește povestea o dată, sigur o să știi!';
     ctx.pagina(
       h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: inapoi }, '←'), h('div', { class: 'nume' }, `${carte.icon} ${carte.titlu}`)),
       ctx.card(h('div', { class: 'f-centru pov-rezultat' },
         h('div', { class: 'pov-stele-mari' }, [0, 1, 2].map((i) => h('span', { class: i < n ? 'da' : '', style: { '--i': String(i) } }, '⭐'))),
         h('h2', {}, lista.length ? `${corecte} din ${lista.length} răspunsuri corecte` : 'Ai terminat povestea!'),
         h('p', {}, mesaj),
-        r?.banuti ? h('p', { class: 'f-ok' }, `+${r.banuti} bănuți 💰`, r.xp ? ` · +${r.xp} XP` : '') : r?.xp ? h('p', { class: 'f-ok' }, `+${r.xp} XP`) : null,
+        r?.banuti ? h('p', { class: 'f-ok' }, `+${r.banuti} bănuți 💰`) : null,
         r?.plafon ? h('p', { class: 'f-mic' }, 'Ai strâns azi toți bănuții de la povești. Steluțele rămân!') : null,
         h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: inapoi }, carte.adevarata ? '🇷🇴 Altă poveste' : '📚 Altă poveste'), h('button', { class: 'f-btn alb', onclick: dinNou }, '🔁 Citește din nou')))),
     );

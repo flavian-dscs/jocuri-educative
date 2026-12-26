@@ -19,8 +19,10 @@ Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/ma
 De hotărât de Flavian (nu le schimb până nu spune):
 - [ ] **Invitațiile de învățători când înscrierea școlilor e oprită.** Un link de invitație creează încă școala/contul, chiar
   cu înscrierea oprită din platformă. Le oprim și pe ele odată cu comutatorul, sau le lăsăm (invitațiile le trimitem noi)?
-- [ ] **Chatul copiilor de clasa a III-a și a IV-a**: acum doar mesaje alese din listă. Propunerea agentului: text scurt
-  (200 de caractere), filtrat. Regula actuală („fără chat pentru copii”) rămâne până spui altfel.
+- [ ] **Chatul copiilor de clasa a III-a și a IV-a**: acum, cu Premium și cu acordul părintelui, la III–IV se poate scrie și
+  text scurt (cel mult 200 de caractere, filtrat), pe lângă frazele gata făcute și emoji; CP–II au doar fraze și emoji.
+  Regula din planul de siguranță spune „copiii nu au chat liber”. Îl lăsăm așa (ca excepție notată) sau trecem și III–IV
+  doar la fraze și emoji?
 - [ ] **Mesajul către copil „Roagă-ți mama… Premium”**: îl lăsăm, sau îl scoatem (să nu ceară copilului să convingă părinții
   să plătească)? Propunerea mea: scos, iar Premium apare doar în zona părintelui.
 - [ ] **Întrebări de clasa pregătitoare scrise de învățător**: acum învățătorul CP nu poate adăuga întrebări pentru CP

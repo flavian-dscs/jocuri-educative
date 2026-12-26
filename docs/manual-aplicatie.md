@@ -269,6 +269,16 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   - Kooli fără AI: la cererile de poezii sau compuneri spune că ajută doar cu sKOOLplay (nu mai dă un articol la
     întâmplare); învățătorul primește întâi articolele pentru învățători, nu pe cele pentru părinți; votul 👍/👎 doar pe
     întrebarea proprie. Animația de salut a lui Kooli (330 KB) se descarcă după ce s-a încărcat pagina.
+  - Copilul acasă: după „🔑 Deschide-l!” jocul ales apare imediat la „Jocurile tale” (înainte rămânea închis 5 s și a doua
+    alegere dădea eroare); jocurile secrete din cufăr sunt în ordine (18, 20, 22, 24 de lecții); rândul prietenului din Ligă
+    încape pe telefon (butoanele trec dedesubt); fără „null” sub reacțiile din Oraș; „Următoarea ▶” se vede și pe telefonul
+    ținut orizontal; cu timpul terminat, „Gata pe azi!” e primul pe ecranul de acasă, iar drumul e estompat; la povești doar
+    bănuții (fără XP) și „atent/atentă” după gen; „Steluțele acestei lecții…”.
+  - Zona părintelui: confirmarea (copil legat, PIN nou) se vede și pe telefon (pagina urcă la ea); PIN-ul se poate tasta pe
+    calculator (cifre, Backspace, Escape); cardul „📲 Notificări pe telefon” nu mai rămâne la „Se încarcă…” într-un browser
+    fără service worker (după 3 s spune ce e de făcut); fontul pentru dislexie și contrastul copilului nu se mai aplică în
+    zona părintelui; după ștergerea contului, butonul „← Înapoi la început”; la chat, „Salvat ✓” lângă comutator; orele de
+    culcare și de trezire se salvează doar dintre cele din listă; exemplul de cod de prieten din manual e ca unul real.
   - Mici: fereastra „🚩 Raportează întrebarea” are ✕ și se închide cu Escape; ghidul de pornire nu mai apare peste manual,
     peste o fereastră sau peste un clip (așteaptă să se închidă); Ore remediale: „▶ Pornește la …” cere confirmare înainte
     să creeze evaluarea; pluralele cu „de” („25 de elevi”, „47 de competențe”); tabelul raportului anual încape pe telefon;

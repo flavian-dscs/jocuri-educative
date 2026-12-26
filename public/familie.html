@@ -78,6 +78,8 @@
   .f-form input, .f-form select { font: inherit; font-size: 1.05rem; padding: 11px 12px; border: 2px solid #e3e7ef; border-radius: 12px; background: #fff; }
   .f-form input:focus, .f-form select:focus { outline: none; border-color: var(--verde); }
   .f-btn { border: 0; background: var(--verde); color: #fff; font-weight: 900; font-size: 1.1rem; padding: 13px 18px; border-radius: 14px; box-shadow: 0 4px 0 #137a48; }
+  a.f-btn { display: inline-block; text-decoration: none; } /* un link-buton are loc sub el în card */
+  .f-salvat { display: block; color: #137a48; font-weight: 700; }
   .f-btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #137a48; }
   .f-btn.alb { background: #fff; color: var(--text); border: 2px solid #e3e7ef; box-shadow: 0 3px 0 #e3e7ef; }
   .f-btn.albastru { background: var(--albastru); box-shadow: 0 4px 0 #1d5fb5; }
@@ -856,9 +858,13 @@
   .f-cod .f-link { margin-left: auto; }
   .f-cereri { background: #fffbeb; border-radius: 12px; padding: 8px 12px; display: grid; gap: 6px; }
   .f-prieten { display: flex; align-items: center; gap: 10px; }
+  .f-estompat { opacity: .55; filter: grayscale(.4); } /* drumul, când timpul de azi s-a terminat */
   .f-prieten .n { flex: 1; font-weight: 700; }
-  .f-prieten.mare { padding: 10px 0; border-bottom: 1px solid #f1f3f7; }
-  .f-prieten .info { flex: 1; display: grid; gap: 3px; }
+  .f-prieten.mare { padding: 10px 0; border-bottom: 1px solid #f1f3f7; flex-wrap: wrap; }
+  .f-prieten .info { flex: 1; display: grid; gap: 3px; min-width: 0; }
+  .f-prieten .n, .f-prieten .info b, .f-prieten .info small { min-width: 0; overflow-wrap: anywhere; }
+  /* pe telefon, butoanele prietenului (Duel, 💬, 📚) trec pe al doilea rând, ca să nu iasă din ecran */
+  @media (max-width: 520px) { .f-prieten.mare .info { flex: 1 1 calc(100% - 60px); } }
   .f-prieten .info small { color: #5b6573; }
   .f-prieten .btn-mic.blocat { opacity: .6; }
   .btn-mic.verde { background: #1fa463; color: #fff; }

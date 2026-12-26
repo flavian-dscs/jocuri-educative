@@ -36,7 +36,7 @@ export default [
     cuvinte: 'pin cod parinte zona parintelui blocare copil setari schimb pin am uitat pinul',
     pasi: [
       'Pe ecranul **Cine învață azi?**, apăsați **Părinte**.',
-      'Scrieți PIN-ul de 4 cifre pe tastele de pe ecran: se deschide **👪 Zona părintelui**.',
+      'Scrieți PIN-ul de 4 cifre pe tastele de pe ecran (pe calculator, și de la tastatură): se deschide **👪 Zona părintelui**.',
       'Ca să-l schimbați, coborâți la cardul **🔒 PIN-ul părintelui** și scrieți PIN-ul nou.',
       'Apăsați **Schimbă PIN-ul**.',
       'Când ați terminat, apăsați **Gata ✓**: zona se închide.',
@@ -62,7 +62,7 @@ export default [
       'Apăsați **← Înapoi**.',
     ],
     note: [
-      'Cu 2 minute înainte de final, copilul e anunțat, iar ce a început termină liniștit. Apoi apare „Gata pe azi!”.',
+      'Cu 2 minute înainte de final, copilul e anunțat, iar ce a început termină liniștit. Apoi apare „Gata pe azi!”; și pe ecranul de acasă, „Gata pe azi!” apare primul, iar drumul lecțiilor se vede mai șters.',
       'În zona părintelui, la fiecare copil, vedeți cât timp i-a mai rămas azi.',
       'În planul gratuit, limita e cea a planului; cu Premium alegeți orice limită sau „Fără limită”.',
       'De la ora de culcare și până dimineață, în loc de lecții și jocuri apare „Noapte bună”, cu Kooli care doarme.',
@@ -133,7 +133,7 @@ export default [
     pasi: [
       'În **👪 Zona părintelui**, coborâți la cardul **👫 Prietenii copiilor**.',
       'La „🔔 Vor să fie prieteni cu …”, apăsați **✓ Aprob** (sau **Nu**).',
-      'Ca să trimiteți o cerere, scrieți codul primit de la părintele prietenului (de exemplu DAN-4821) și apăsați **Trimite**.',
+      'Ca să trimiteți o cerere, scrieți codul primit de la părintele prietenului (de exemplu DAN-482153: prenumele copilului și 6 cifre) și apăsați **Trimite**.',
       'Ca să scoateți o prietenie, apăsați **Scoate** lângă prieten.',
     ],
     note: [
