@@ -41,6 +41,14 @@ De hotărât de Flavian (nu le schimb până nu spune):
 - [ ] **Cufărul treptat la lansare**: copiii care au jucat deja toate jocurile în perioada de test le-ar pierde la
   `CUFAR_TREPTAT=1`. Propunerea: conturile existente rămân cu toate jocurile deschise, doar cele noi încep treptat.
 
+Rămase din ORT (mărunte, nu opresc lansarea; le fac la cerere sau după):
+- [ ] „✍️ Scriem”: literele Q, W, Y lipsesc (cer înregistrări cu vocea lui Kooli: după credite).
+- [ ] Ținte de atingere mici pe telefon (ochiul parolei, „Am uitat parola”, „✓ Am citit”, „Vezi răspunsul”).
+- [ ] Paginile școlii deschise după adresă de un rol fără drept (profesor la `/scoala/1/profesori`): arată date goale în loc
+  de „nu aveți acces”; din meniu nu se ajunge acolo.
+- [ ] Școala demo: câte un cont de contabilitate și de personal de proiect (acum doar director, secretariat, profesoară).
+- [ ] Imaginea de prezentare `prezentare/img/jocuri/spanzuratoarea.webp` încă arată spânzurătoarea veche.
+
 ## 📣 Planul de marketing (cerut pe 25 decembrie 2026, pornim pe 11 ianuarie 2027)
 - Documentul: „Planul de marketing sKOOLplay, din 11 ianuarie 2027” (https://claude.ai/artifact/1dVKDieLPKH9TwP7qEJiYA).
 - Decizii propuse: intrăm prin învățătoare (45 de zile gratuit), reclame 3.000 lei/lună în ian–feb ca test, campania mare în aug–sep;
