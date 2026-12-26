@@ -261,7 +261,7 @@ async function pictezCuIntrebari(c, desen, d, lectii) {
   const A = window.Acuarela;
   U.paginaCentrata(U.card(h('p', { class: 'f-centru' }, '❓ Pregătim întrebările…')));
   try {
-    await U.incarcaMotor();
+    await U.incarcaMotor(c?.grade);
   } catch (e) {
     return U.pagina(U.card(U.eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => atelierEcran(U, c) }, '← Înapoi'))));
   }

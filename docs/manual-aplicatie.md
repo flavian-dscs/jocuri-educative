@@ -290,6 +290,10 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     devin „citite” doar când le deschide învățătorul; dublul clic în Calendarul directorului nu mai face două evenimente;
     erorile de la Adeverințe apar cu roșu; pe PRIMII, filele de documente apar doar la echipa PRIMII și la personal;
     calendarul descărcat (.ics) are fusul orar al României; mesajul pentru un fișier prea mare e în română.
+  - Lecțiile acasă pornesc mai repede: întrebările se descarcă în fundal după ce apare drumul, „Știai că?” vine doar
+    pentru clasa copilului (nu pentru toate cele cinci), iar „Kooli se gândește” ține cel mult cât e nevoie (de la 2,7 s
+    la 1,4 s; măsurat: „Direct la exerciții” → lecția în 1,9 s). O lecție se socotește la timpul zilei cel puțin 30 s,
+    oricât de repede ar apăsa copilul.
   - Mici: fereastra „🚩 Raportează întrebarea” are ✕ și se închide cu Escape; ghidul de pornire nu mai apare peste manual,
     peste o fereastră sau peste un clip (așteaptă să se închidă); Ore remediale: „▶ Pornește la …” cere confirmare înainte
     să creeze evaluarea; pluralele cu „de” („25 de elevi”, „47 de competențe”); tabelul raportului anual încape pe telefon;

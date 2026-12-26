@@ -392,7 +392,7 @@ function secundeLectie(studentId, lessonId, secTelefon) {
   const telefon = Math.max(0, Math.min(MAX_SEC_LECTIE, Math.round(Number(secTelefon) || 0)));
   // cel puțin cât a trecut de la start (cel mult 15 minute) și cel puțin 30 de secunde: 10 întrebări nu durează mai puțin
   const server = t && acum - t < 60 * 60e3 ? Math.min(MAX_SEC_LECTIE, Math.round((acum - t) / 1000)) : 30;
-  return Math.max(telefon, server);
+  return Math.max(telefon, server, 30);
 }
 // reluările aceleiași lecții în aceeași zi: steluțele promisiunii doar la prima reușită, XP doar la primele 3
 db.exec('CREATE TABLE IF NOT EXISTS lectie_reluari (student_id INTEGER NOT NULL, lesson TEXT NOT NULL, zi TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (student_id, lesson, zi))');

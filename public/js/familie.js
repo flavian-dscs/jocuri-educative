@@ -45,7 +45,7 @@ const noapteBlocataAici = () => {
 const app = document.getElementById('app');
 versiune();
 const CLASE = { 0: 'Clasa pregătitoare', 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
-const SCRIPTURI = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular', 'lectii-cp', 'lectii-stiai', 'lectii-stiai-0', 'lectii-stiai-1', 'lectii-stiai-2', 'lectii-stiai-3', 'lectii-stiai-4', 'plus-matematica', 'plus-romana', 'plus-limbi', 'plus-stiinte', 'plus-arte', 'plus-extra', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'banca-extracurricular', 'banca-cp', 'materii', 'banca-lectii', 'vizual', 'intrebari', 'raport', 'joc'];
+const SCRIPTURI = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular', 'lectii-cp', 'lectii-stiai', 'plus-matematica', 'plus-romana', 'plus-limbi', 'plus-stiinte', 'plus-arte', 'plus-extra', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'banca-extracurricular', 'banca-cp', 'materii', 'banca-lectii', 'vizual', 'intrebari', 'raport', 'joc'];
 let EU = null; // răspunsul de la /eu
 const PRAG = 8; // răspunsuri corecte din 10 ca să deschidă lecția următoare (la fel ca pe server)
 let materieAleasa = {}; // pe copil: ultima materie deschisă
@@ -6761,6 +6761,8 @@ async function acasa(c, mesaj, deschideLectia = null, nivel = null) {
     })),
     Kooli.colt(c, 'acasa'),
   );
+  // întrebările lecțiilor se descarcă în fundal, ca lecția să pornească imediat (nu pe date mobile economice)
+  if (!d.offline && d.ramas !== 0 && !navigator.connection?.saveData) preincarcaMotor(c.grade);
   // ne ducem la lecția de acum; la prima intrare, Kooli face turul (altfel, o dată pe zi: „Bine ai revenit!”)
   if (!d.offline) avertismentTimp(c, d.ramas);
   setTimeout(() => {
@@ -6933,7 +6935,30 @@ async function timpBonus(c) {
 
 // =================================================================== întrebările
 let motor = null;
-function incarcaMotor() {
+// „Știai că?” pe clase (≈ 65 KB fiecare): se încarcă doar clasa copilului, după motor
+const stiaiIncarcat = new Map();
+function incarcaMotor(clasa) {
+  const g = Number(clasa);
+  if (!Number.isInteger(g) || g < 0 || g > 4) return motorDeBaza();
+  if (!stiaiIncarcat.has(g)) {
+    const p = motorDeBaza().then(() => new Promise((ok, nu) => {
+      const s = document.createElement('script');
+      s.src = `/games/shared/lectii-stiai-${g}.js`;
+      s.onload = ok;
+      s.onerror = () => nu(new Error('Nu am putut încărca întrebările. Verifică internetul.'));
+      document.head.append(s);
+    }));
+    stiaiIncarcat.set(g, p.catch((e) => { stiaiIncarcat.delete(g); throw e; }));
+  }
+  return stiaiIncarcat.get(g);
+}
+// după ce s-a desenat drumul, motorul se descarcă în liniște: lecția pornește apoi fără așteptare
+function preincarcaMotor(clasa) {
+  const porneste = () => incarcaMotor(clasa).catch(() => {});
+  if ('requestIdleCallback' in window) requestIdleCallback(porneste, { timeout: 4000 });
+  else setTimeout(porneste, 1500);
+}
+function motorDeBaza() {
   if (motor) return motor;
   // toate deodată (se descarcă în paralel), dar cu async = false: se execută tot în ordinea din listă
   const una = (f) =>
@@ -7181,8 +7206,8 @@ async function kooliGandeste(c, munca, { ce = 'lecția' } = {}) {
   const ceas = setInterval(schimba, 2600);
   Kooli.spuneText(VORBE_GAND[Math.floor(Math.random() * VORBE_GAND.length)]).catch(() => {});
   try {
-    // cel puțin o clipă, ca să se vadă (și să se audă) gândul lui Kooli
-    const [r] = await Promise.all([munca(), new Promise((ok) => setTimeout(ok, 1800))]);
+    // cel puțin o clipă, ca să se vadă gândul lui Kooli (scurt: copilul nu așteaptă degeaba dacă lecția e gata)
+    const [r] = await Promise.all([munca(), new Promise((ok) => setTimeout(ok, 900))]);
     clearInterval(ceas);
     if (cap.isConnected) {
       cap.classList.add('idee');
@@ -7190,7 +7215,7 @@ async function kooliGandeste(c, munca, { ce = 'lecția' } = {}) {
       void text.offsetWidth;
       text.textContent = 'Am o idee! Hai să începem! 🎉';
       text.classList.add('nou');
-      await new Promise((ok) => setTimeout(ok, 900));
+      await new Promise((ok) => setTimeout(ok, 500));
     }
     return r;
   } finally {
@@ -7200,7 +7225,7 @@ async function kooliGandeste(c, munca, { ce = 'lecția' } = {}) {
 
 async function pregateste(c, url, body) {
   try {
-    const [r] = await kooliGandeste(c, () => Promise.all([api(url, body), incarcaMotor()]));
+    const [r] = await kooliGandeste(c, () => Promise.all([api(url, body), incarcaMotor(c?.grade)]));
     return r;
   } catch (e) {
     if (e.status === 429) return gataPeAzi(c), null;
@@ -7213,6 +7238,9 @@ async function pregateste(c, url, body) {
 async function lectie(c, l, m, nivel = null, reia = null) {
   const st = await pregateste(c, `/copii/${c.id}/lectie/${encodeURIComponent(l.id)}/start`, {});
   if (!st) return;
+  // o lecție „Știai că?” din altă clasă decât a copilului (rar): îi aducem și clasa ei
+  const clasaStiai = /^(\d)-stiai-/.exec(l.id)?.[1];
+  if (clasaStiai && Number(clasaStiai) !== Number(c.grade)) await incarcaMotor(clasaStiai).catch(() => {});
   await bancile([l.id]);
   if (!window.JOCURI_LECTII.gaseste(l.id)) return paginaCentrata(card(eroare('Nu am putut aduce întrebările lecției. Verifică internetul și încearcă din nou.'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Înapoi'))));
   const L = window.JOCURI_LECTII.gaseste(l.id);
@@ -7779,7 +7807,7 @@ async function fiseEcran(c) {
 /** O fișă: 6 exerciții din lecție, pe tabletă sau tipărite. */
 async function fisa(c, f) {
   try {
-    await kooliGandeste(c, incarcaMotor, { ce: 'fișa' });
+    await kooliGandeste(c, () => incarcaMotor(c?.grade), { ce: 'fișa' });
   } catch (e) {
     return pagina(card(eroare(e.message)));
   }
