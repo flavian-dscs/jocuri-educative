@@ -509,7 +509,7 @@ function creeaza() {
       const urm = animate[pred.length] || animate[0];
       const plan = (gata) => [
         { icon: '🔁', text: 'Recapitularea de azi (5 minute)', minute: 5, link: `/clasa/${cls.id}/recapitulare`, gata },
-        ...(urm ? [{ icon: '🎬', text: 'Lecția animată nouă', minute: 15, link: `/lectie-animata.html?l=${urm}&mod=predare&clasa=${g}`, gata }] : []),
+        ...(urm ? [{ icon: '🎬', text: 'Lecția animată nouă', minute: 15, link: `/lectie-animata.html?l=${urm}&mod=predare&clasa=${cls.id}`, gata }] : []),
         { icon: '🎮', text: 'Joc la tablă pe lecția de azi', minute: 10, link: null, gata },
         { icon: '🎟️', text: 'Biletul de ieșire', minute: 3, link: `/clasa/${cls.id}/bilet`, gata: false },
       ];

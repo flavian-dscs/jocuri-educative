@@ -67,7 +67,8 @@ function pasDin(p, i) {
   if (link && !bun) throw new HttpError(400, `Pasul ${i + 1}: linkul nu este bun.`);
   return {
     icon: str(p.icon, 'Iconița', { required: false, max: 12 }) || '📌',
-    text: str(p.text, `Pasul ${i + 1}`, { max: 80 }),
+    // un pas golit în timp ce învățătoarea scrie nu blochează salvarea întregului plan
+    text: str(p.text, `Pasul ${i + 1}`, { required: false, max: 80 }) || 'Pas fără nume',
     minute: int(p.minute ?? 0, 'Minutele', { min: 0, max: 120 }),
     link,
     gata: p.gata === true,

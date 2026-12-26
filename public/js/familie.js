@@ -2140,7 +2140,7 @@ function mesajDesen(n, cand) {
       if (!n.citita) {
         n.citita = true;
         el.classList.remove('noua');
-        api('/notificari/citite', { ids: [n.id] }).then((r) => (EU.necitite = r.necitite)).catch(() => {});
+        api('/notificari/citite', { ids: [n.id] }).then(noiCitite).catch(() => {});
       }
     } },
       h('span', { class: 'ic' }, '🎨'),
@@ -2177,6 +2177,12 @@ async function galerieDesene(c) {
 }
 
 /** Mesajele pentru părinte: după fiecare lecție, cu ce să discute acasă. */
+/** După ce un mesaj e citit: contorul din titlul „🔔 Mesaje (N noi)” scade pe loc. */
+function noiCitite(r) {
+  EU.necitite = r.necitite;
+  document.querySelectorAll('.f-noi-nr').forEach((e) => (e.textContent = r.necitite ? ` (${r.necitite} noi)` : ''));
+}
+
 async function incarcaMesaje(cardNotif) {
   let d;
   try {
@@ -2193,7 +2199,7 @@ async function incarcaMesaje(cardNotif) {
       const copil = EU.copii.find((c) => c.id === n.student_id);
       return h('div', { class: `f-notif ${n.citita ? '' : 'noua'}` },
         h('button', { onclick: () => {
-          if (!n.citita) api('/notificari/citite', { ids: [n.id] }).then((r) => (EU.necitite = r.necitite)).catch(() => {});
+          if (!n.citita) api('/notificari/citite', { ids: [n.id] }).then(noiCitite).catch(() => {});
           n.citita = true;
           if (copil?.scoala) window.open(copil.scoala.pagina, '_blank', 'noopener');
           incarcaMesaje(cardNotif);
@@ -2205,7 +2211,7 @@ async function incarcaMesaje(cardNotif) {
     if (n.kind === 'premium') {
       return h('div', { class: `f-notif ${n.citita ? '' : 'noua'}` },
         h('button', { onclick: () => {
-          if (!n.citita) api('/notificari/citite', { ids: [n.id] }).then((r) => (EU.necitite = r.necitite)).catch(() => {});
+          if (!n.citita) api('/notificari/citite', { ids: [n.id] }).then(noiCitite).catch(() => {});
           n.citita = true;
           incarcaMesaje(cardNotif);
         } },
@@ -2219,12 +2225,12 @@ async function incarcaMesaje(cardNotif) {
       const sub = n.kind === 'saptamana' ? `${x.minute} minute · ${x.lectii.length + x.animate.length} lecții · ${cand(n.created_at)}` : n.kind === 'animata' ? `${stele(x.stele)} ${x.correct} din ${x.total} · ${x.materie} · ${cand(n.created_at)}` : `Promisiunea s-a împlinit · ${cand(n.created_at)}`;
       return h('div', { class: `f-notif ${n.citita ? '' : 'noua'}` },
         h('button', { onclick: () => {
-          if (!n.citita) api('/notificari/citite', { ids: [n.id] }).then((r) => (EU.necitite = r.necitite)).catch(() => {});
+          if (!n.citita) api('/notificari/citite', { ids: [n.id] }).then(noiCitite).catch(() => {});
           if (n.kind === 'saptamana' && copil) return raportParinte(copil, x.de);
           if (n.kind === 'promisiune' && copil) return promisiuneParinte(copil);
           n.citita = true;
           incarcaMesaje(cardNotif);
-        } },
+        }, ...(n.kind === 'animata' ? { style: { cursor: 'default' }, title: 'Lecția animată a fost terminată; detaliile sunt pe rând.' } : {}) },
           h('span', { class: 'ic' }, ic),
           h('span', { class: 't' }, h('b', {}, n.title), h('small', {}, sub)),
           h('span', {}, n.kind === 'animata' ? '' : '›')));
@@ -2242,17 +2248,17 @@ async function incarcaMesaje(cardNotif) {
         if (!n.citita) {
           n.citita = true;
           el.classList.remove('noua');
-          api('/notificari/citite', { ids: [n.id] }).then((r) => (EU.necitite = r.necitite)).catch(() => {});
+          api('/notificari/citite', { ids: [n.id] }).then(noiCitite).catch(() => {});
         }
       } },
-        h('span', { class: 'ic' }, n.kind === 'fisa' ? '📝' : x.subject === 'romana' ? '📖' : '🔢'),
+        h('span', { class: 'ic' }, n.kind === 'fisa' ? '📝' : iconMaterie(x.subject)),
         h('span', { class: 't' }, h('b', {}, n.title), h('small', {}, `${stele(x.stele)} ${x.correct} din ${x.total} · ${cand(n.created_at)}`)),
         h('span', {}, '▾')),
       corp);
     return el;
   };
   cardNotif.replaceChildren(h('div', {},
-    h('h2', {}, '🔔 Mesaje', d.necitite ? ` (${d.necitite} noi)` : ''),
+    h('h2', {}, '🔔 Mesaje', h('span', { class: 'f-noi-nr' }, d.necitite ? ` (${d.necitite} noi)` : '')),
     d.notificari.length
       ? [h('p', { class: 'f-mic' }, 'După fiecare lecție: cum a mers și ce puteți discuta acasă. Apăsați pe un mesaj.'), d.notificari.map(element), d.necitite ? h('button', { class: 'f-link', onclick: async () => (await api('/notificari/citite', {}), (EU.necitite = 0), incarcaMesaje(cardNotif)) }, 'Marchează toate ca citite') : null]
       : h('p', { class: 'f-mic' }, 'Aici apar mesajele după fiecare lecție terminată de copil, cu idei despre ce să discutați acasă.'),
