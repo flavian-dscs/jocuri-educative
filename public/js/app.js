@@ -8,55 +8,58 @@ import * as classroom from './views/classroom.js';
 import * as album from './views/album.js';
 import * as questions from './views/questions.js';
 import * as raport from './views/raport.js';
-import { unelte } from './views/unelte.js';
-import { mascotaPagina } from './views/mascota.js';
-import { povestiPagina } from './views/povesti.js';
-import { stelePagina } from './views/stele.js';
-import { aziPagina } from './views/azi.js';
-import { scriemPagina } from './views/scriem.js';
-import { atelierPagina, galeriePagina } from './views/atelier.js';
-import { sedintaElev, sedintaClasa } from './views/sedinta.js';
-import { adeverintaPagina } from './views/adeverinta.js';
-import { licentePagina } from './views/licente.js';
-import { jurnalPagina, utilizareScoala } from './views/utilizare.js';
-import { temePagina } from './views/teme-sezon.js';
-import { evaluarePagina } from './views/evaluare.js';
-import { greseliPagina } from './views/greseli.js';
-import { remedierePagina } from './views/remediere.js';
-import { literatiePagina } from './views/literatie.js';
-import { evaluareNationalaPagina } from './views/evaluare-nationala.js';
-import { raportCpPagina } from './views/raport-cp.js';
-import { evaluareFinalaPagina } from './views/evaluare-finala.js';
-import { primiiPagina, documentePagina } from './views/primii.js';
-import { birouPagina, pontajPagina, documenteBirouPagina } from './views/birou.js';
-import { registruPagina, adeverinteElevPagina } from './views/secretariat.js';
-import { raportInvatarePagina } from './views/raport-invatare.js';
-import { legaturaClasaPagina, legaturaScoalaPagina } from './views/legatura.js';
-import { planificarePagina } from './views/planificare.js';
-import { raportZilnicPagina } from './views/raport-zilnic.js';
-import { calendarDirectorPagina } from './views/calendar-director.js';
-import { pcoPagina } from './views/pco.js';
-import { alopPagina } from './views/alop.js';
-import { cabPagina } from './views/cab.js';
-import { opmePagina } from './views/opme.js';
-import { forexebugPagina } from './views/forexebug.js';
-import { edusalPagina } from './views/edusal.js';
-import { rapoartePagina } from './views/rapoarte.js';
-import { raportIrPagina } from './views/raport-ir.js';
-import { raportEnPagina } from './views/raport-en.js';
-import { invitaPagina, invitatiePagina } from './views/invita.js';
-import { inscrierePagina, alaturaPagina, confirmaPagina, configScoli } from './views/inscriere-scoala.js';
-import { scoliGratuitePagina } from './views/scoli-gratuite.js';
-import { asistentIntrebariPagina } from './views/asistent-intrebari.js';
 import { bandaExemplu } from './date-exemplu.js';
 import { leagaDescarcarile } from './descarca.js';
-import { cereriPrimiiPagina } from './views/primii-admin.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
 import { pornesteContor, opresteContor } from './activitate.js';
 import { asistent } from './asistent.js';
-import { manualPagina, cumFac, ctxManual } from './views/manual.js';
 import { versiune, textVersiune } from './versiune.js';
+// paginile se încarcă abia când sunt deschise (prima intrare nu mai descarcă tot codul aplicației, ~1,5 MB):
+// fiecare nume de mai jos e o funcție care aduce modulul la prima folosire și apoi îl ține minte
+const laCerere = (cale, ...nume) => Object.fromEntries(nume.map((n) => [n, (...a) => import(cale).then((m) => m[n](...a))]));
+const { unelte } = laCerere('./views/unelte.js', 'unelte');
+const { mascotaPagina } = laCerere('./views/mascota.js', 'mascotaPagina');
+const { povestiPagina } = laCerere('./views/povesti.js', 'povestiPagina');
+const { stelePagina } = laCerere('./views/stele.js', 'stelePagina');
+const { aziPagina } = laCerere('./views/azi.js', 'aziPagina');
+const { scriemPagina } = laCerere('./views/scriem.js', 'scriemPagina');
+const { atelierPagina, galeriePagina } = laCerere('./views/atelier.js', 'atelierPagina', 'galeriePagina');
+const { sedintaElev, sedintaClasa } = laCerere('./views/sedinta.js', 'sedintaElev', 'sedintaClasa');
+const { adeverintaPagina } = laCerere('./views/adeverinta.js', 'adeverintaPagina');
+const { licentePagina } = laCerere('./views/licente.js', 'licentePagina');
+const { jurnalPagina, utilizareScoala } = laCerere('./views/utilizare.js', 'jurnalPagina', 'utilizareScoala');
+const { temePagina } = laCerere('./views/teme-sezon.js', 'temePagina');
+const { evaluarePagina } = laCerere('./views/evaluare.js', 'evaluarePagina');
+const { greseliPagina } = laCerere('./views/greseli.js', 'greseliPagina');
+const { remedierePagina } = laCerere('./views/remediere.js', 'remedierePagina');
+const { literatiePagina } = laCerere('./views/literatie.js', 'literatiePagina');
+const { evaluareNationalaPagina } = laCerere('./views/evaluare-nationala.js', 'evaluareNationalaPagina');
+const { raportCpPagina } = laCerere('./views/raport-cp.js', 'raportCpPagina');
+const { evaluareFinalaPagina } = laCerere('./views/evaluare-finala.js', 'evaluareFinalaPagina');
+const { primiiPagina, documentePagina } = laCerere('./views/primii.js', 'primiiPagina', 'documentePagina');
+const { birouPagina, pontajPagina, documenteBirouPagina } = laCerere('./views/birou.js', 'birouPagina', 'pontajPagina', 'documenteBirouPagina');
+const { registruPagina, adeverinteElevPagina } = laCerere('./views/secretariat.js', 'registruPagina', 'adeverinteElevPagina');
+const { raportInvatarePagina } = laCerere('./views/raport-invatare.js', 'raportInvatarePagina');
+const { legaturaClasaPagina, legaturaScoalaPagina } = laCerere('./views/legatura.js', 'legaturaClasaPagina', 'legaturaScoalaPagina');
+const { planificarePagina } = laCerere('./views/planificare.js', 'planificarePagina');
+const { raportZilnicPagina } = laCerere('./views/raport-zilnic.js', 'raportZilnicPagina');
+const { calendarDirectorPagina } = laCerere('./views/calendar-director.js', 'calendarDirectorPagina');
+const { pcoPagina } = laCerere('./views/pco.js', 'pcoPagina');
+const { alopPagina } = laCerere('./views/alop.js', 'alopPagina');
+const { cabPagina } = laCerere('./views/cab.js', 'cabPagina');
+const { opmePagina } = laCerere('./views/opme.js', 'opmePagina');
+const { forexebugPagina } = laCerere('./views/forexebug.js', 'forexebugPagina');
+const { edusalPagina } = laCerere('./views/edusal.js', 'edusalPagina');
+const { rapoartePagina } = laCerere('./views/rapoarte.js', 'rapoartePagina');
+const { raportIrPagina } = laCerere('./views/raport-ir.js', 'raportIrPagina');
+const { raportEnPagina } = laCerere('./views/raport-en.js', 'raportEnPagina');
+const { invitaPagina, invitatiePagina } = laCerere('./views/invita.js', 'invitaPagina', 'invitatiePagina');
+const { inscrierePagina, alaturaPagina, confirmaPagina, configScoli } = laCerere('./views/inscriere-scoala.js', 'inscrierePagina', 'alaturaPagina', 'confirmaPagina', 'configScoli');
+const { scoliGratuitePagina } = laCerere('./views/scoli-gratuite.js', 'scoliGratuitePagina');
+const { asistentIntrebariPagina } = laCerere('./views/asistent-intrebari.js', 'asistentIntrebariPagina');
+const { cereriPrimiiPagina } = laCerere('./views/primii-admin.js', 'cereriPrimiiPagina');
+const { manualPagina } = laCerere('./views/manual.js', 'manualPagina');
 versiune();
 
 // Sigla sKOOLplay (Kooli pe butonul de „play”), cu „by sKOOLvers” dedesubt.
@@ -777,7 +780,7 @@ function baraSus(path) {
       procent,
       h('button', { class: 'btn btn-sm', title: 'Scris mai mare', 'aria-label': 'Scris mai mare', onclick: () => schimba(1) }, 'A+'),
       butoaneAcces(),
-      path === '/manual' ? null : h('button', { class: 'btn btn-sm buton-cum-fac', title: 'Cum fac? Articolele din manual pentru pagina aceasta', onclick: () => cumFac(match(path)?.pattern, ctxManual(state)) }, h('span', { 'aria-hidden': 'true' }, '❔'), h('span', { class: 'acces-text' }, 'Cum fac?')),
+      path === '/manual' ? null : h('button', { class: 'btn btn-sm buton-cum-fac', title: 'Cum fac? Articolele din manual pentru pagina aceasta', onclick: () => import('./views/manual.js').then((m) => m.cumFac(match(path)?.pattern, m.ctxManual(state))) }, h('span', { 'aria-hidden': 'true' }, '❔'), h('span', { class: 'acces-text' }, 'Cum fac?')),
       state.user.is_superadmin ? null : h('button', { class: 'btn btn-sm buton-ghid', title: 'Ghidul de pornire: îți arăt din nou unde sunt lucrurile', onclick: () => pornesteGhid(state.user.id) }, h('span', { 'aria-hidden': 'true' }, '❓'), h('span', { class: 'acces-text' }, 'Ghid'))));
 }
 
