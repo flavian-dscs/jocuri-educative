@@ -33,6 +33,7 @@ import { registruPagina, adeverinteElevPagina } from './views/secretariat.js';
 import { raportInvatarePagina } from './views/raport-invatare.js';
 import { legaturaClasaPagina, legaturaScoalaPagina } from './views/legatura.js';
 import { planificarePagina } from './views/planificare.js';
+import { raportZilnicPagina } from './views/raport-zilnic.js';
 import { calendarDirectorPagina } from './views/calendar-director.js';
 import { pcoPagina } from './views/pco.js';
 import { alopPagina } from './views/alop.js';
@@ -131,6 +132,7 @@ const routes = [
   ['/clasa/:id/evaluare-finala', evaluareFinalaPagina],
   ['/clasa/:id/legatura', legaturaClasaPagina],
   ['/clasa/:id/planificare', planificarePagina],
+  ['/clasa/:id/raportul-zilei', raportZilnicPagina],
   ['/clasa/:id/raport-anual', raportCpPagina],
   ['/clasa/:id/sedinta', sedintaClasa],
   ['/elev/:id/sedinta', sedintaElev],
@@ -662,6 +664,7 @@ function meniuClasa(orgId, path, navLink) {
       navLink(`${b}/literatie`, '📖', 'Literație'),
       titlu('Rapoarte și părinți'),
       badgeLegatura(navLink(`${b}/legatura`, '💬', 'Legătura cu părinții'), `/classes/${id}/legatura/noi`),
+      navLink(`${b}/raportul-zilei`, '📝', 'Raportul zilei'),
       navLink(`${b}/raport`, '📊', 'Ce le e greu'),
       navLink(`${b}/greseli`, '🧭', 'Harta greșelilor'),
       c && (c.grade === 0 || c.grade === 1) ? navLink(`${b}/raport-anual`, '📋', c.grade === 1 ? 'Raportul anual (clasa I)' : 'Raportul anual (CP)') : null,

@@ -214,6 +214,19 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v134 (încă nepublicată)
+- **📝 Raportul zilei pentru părinți** (cerut de Flavian pe 26.12; decizii în `SARCINI.md`). Pagina `/clasa/:id/raportul-zilei`
+  (meniul clasei, „Rapoarte și părinți”), pentru învățătorul și profesorii clasei. Ziua de azi sau una din ultimele 14; elevii
+  ca butoane cu starea raportului (nescris, ciornă, trimis, citit de familie). Fereastra elevului: starea zilei (4 emoticoane),
+  masa (tot / o parte / deloc, fără alte date de sănătate), comportamentul (9 bife + o notă scurtă), „Ce a lucrat azi” din
+  aplicație (lecțiile de la tablă, răspunsurile pe materii, jocurile, steluțele; „↻ Ia din aplicație”), „✨ Scrie propunerea”
+  (cu ideile învățătorului) și „✨ Dezvoltă” la fiecare secțiune. AI-ul e vizibil doar aici (decizia lui Flavian), cu nota
+  „text propus automat… îl verificați înainte de trimitere”; fără cheia `ANTHROPIC_API_KEY`, propunerea se face din bife, cu
+  șabloane, iar „Dezvoltă” nu apare. Numele copilului și ale colegilor sunt scoase înainte de cerere (`faraNume`), prenumele se
+  pune la loc după. Limita: 120 de propuneri pe zi de învățător. Anunțul pentru mâine e același pentru toată clasa. Raportul
+  pleacă doar la „📤 Trimite familiei” / „📤 Trimite tuturor”: notificare `scoala` (aplicație, telefon, email) și blocul
+  „📝 Raportul zilei de la învățător” pe pagina părinților, cu „✓ Am citit”. Tabelele `rz_rapoarte`, `rz_anunt`; se șterg după
+  400 de zile. Politica de confidențialitate: rândul nou la date și la Anthropic. Manual: `elevi-raportul-zilei`,
+  `familie-raportul-zilei`.
 - **🇷🇴 Poveștile adevărate și la școală** (cerut de Flavian pe 26.12: „da, și la școală”). În „📚 Cărți de citit”
   (`/clasa/:id/povesti`), sus: „📚 Cărți cu întrebări” / „🇷🇴 Povești adevărate” (alegerea rămâne pe dispozitiv). Temele ca
   cartonașe, apoi clasa (CP … a IV-a) sau „Toate” („🕰️ Toate, în ordinea timpului” la temele cronologice); cititorul de pe

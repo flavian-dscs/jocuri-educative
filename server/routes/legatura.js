@@ -170,7 +170,7 @@ function noiFamilie(s) {
     s.org_id, s.class_id, s.id,
   ).n;
   const c = one('SELECT COUNT(*) AS n FROM lp_cereri WHERE student_id = ? AND vazut_familie = 0', s.id).n;
-  return m + a + c;
+  return m + a + c + require('./raport-zilnic').necititeFamilie(s);
 }
 
 /** Câte lucruri noi are școala într-o clasă (pentru cine vede mesajele): mesaje necitite și cereri noi. */
@@ -231,8 +231,16 @@ pub.get('/parinte/:token/scoala', (req, res) => {
     mesaje: firul(s.id),
     cereri: all(`${CERERE_SQL} WHERE c.student_id = ? ORDER BY c.id DESC LIMIT 30`, s.id).map(cerereOut),
     tipuri: Object.entries(TIPURI).map(([cheie, t]) => ({ cheie, ...t })),
+    rapoarte: require('./raport-zilnic').rapoarteFamilie(s),
     noi: noiFamilie(s),
   });
+});
+
+// 📝 raportul zilei: „Am citit”
+pub.post('/parinte/:token/rapoarte/:id/citit', (req, res) => {
+  const { s } = familia(req);
+  require('./raport-zilnic').citeste(s, req.params.id);
+  res.json({ ok: true, noi: noiFamilie(s) });
 });
 
 pub.post('/parinte/:token/anunturi/:id/citit', (req, res) => {

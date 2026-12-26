@@ -968,6 +968,47 @@ function creeaza() {
     } catch (err) {
       console.error('Școala demo: calendarul directorului', err.message);
     }
+    // ---------- 📝 raportul zilei: rapoarte trimise în ultimele zile de școală și câteva ciorne pentru azi ----------
+    try {
+      require('./routes/raport-zilnic'); // tabelele
+      const zileScoala = [];
+      for (let n = 1; zileScoala.length < 2 && n < 10; n++) {
+        const d = zileInUrma(n);
+        if (d.getUTCDay() !== 0 && d.getUTCDay() !== 6) zileScoala.push(ziIso(d));
+      }
+      const azi = ziIso(acum());
+      const rap = (cid, sid, zi, x, trimis, citit) => run(
+        `INSERT OR IGNORE INTO rz_rapoarte (class_id, student_id, zi, lucrat, bine, sprijin, acasa, comportament, nota, masa, stare, ai, trimis_la, citit_la, updated_by, updated_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1, ?, ?, ?, ?)`,
+        cid, sid, zi, x.lucrat, x.bine, x.sprijin, x.acasa, JSON.stringify(x.comp), x.nota || '', x.masa, x.stare,
+        trimis ? `${zi} 16:30:00` : null, citit ? `${zi} 19:45:00` : null, clase.find((k) => k.id === cid)?.inv || null, `${zi} 16:25:00`);
+      for (const f of familii) {
+        const c = clase.find((x) => x.id === f.clasa.id);
+        const e = c.elevi[0];
+        const [ieri, alaltaieri] = zileScoala;
+        rap(c.id, e.id, ieri, {
+          lucrat: 'La tablă: adunarea și scăderea până la 100, cu trecere peste ordin.\nA răspuns la întrebări: Matematică (8 din 10 corecte); Limba română (5 din 6 corecte).',
+          bine: `${e.first} a lucrat atent la matematică și a rezolvat singur exercițiile de la tablă. A ajutat un coleg să termine fișa.`,
+          sprijin: 'La citire se grăbește și sare peste cuvintele mai lungi. Ajută mult să citească mai rar, cu degetul pe rând.',
+          acasa: 'Citiți împreună 10 minute din cartea preferată, cu voce tare, pe rând câte o propoziție.',
+          comp: ['atent', 'ajutat', 'terminat'], masa: 'tot', stare: 'bucuros',
+        }, true, true);
+        if (alaltaieri) rap(c.id, e.id, alaltaieri, {
+          lucrat: 'La tablă: anotimpurile (Dezvoltare personală și Explorarea mediului).',
+          bine: `${e.first} a povestit frumos despre iarnă și a desenat un om de zăpadă.`,
+          sprijin: 'A avut nevoie de câteva atenționări după pauza mare, ca să revină la lucru.',
+          acasa: 'Întrebați ce i-a plăcut cel mai mult azi la școală.',
+          comp: ['activ', 'atentionari'], masa: 'parte', stare: 'linistit',
+        }, true, false);
+        for (const x of c.elevi.slice(1, 4)) rap(c.id, x.id, azi, {
+          lucrat: 'La tablă: adunarea și scăderea până la 100.', bine: '', sprijin: '', acasa: '',
+          comp: ['atent'], masa: 'tot', stare: 'bucuros',
+        }, false, false);
+        run('INSERT OR IGNORE INTO rz_anunt (class_id, zi, text) VALUES (?, ?, ?)', c.id, ieri, 'Mâine avem ora de arte: aduceți acuarele și un pahar pentru apă.');
+      }
+    } catch (err) {
+      console.error('Școala demo: raportul zilei', err.message);
+    }
     const ctx = { org, rng: r, familii, colegi: (classId) => all('SELECT * FROM students WHERE class_id = ? ORDER BY id', classId), ajutor: { ziIso, zileInUrma, laOra, plusZile, lunea } };
     for (const F of FAMILIE) F.populeaza(ctx);
     return org;

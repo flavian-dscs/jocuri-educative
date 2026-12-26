@@ -134,7 +134,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
      - [ ] Procesele-verbale CA/CP, dosarul pentru evaluare și RAEI, inventarul: **aștept modelele de la Flavian** (structura RAEI
        din platforma ARACIP, fișele de evaluare anuală, formularele de inventariere, un proces-verbal de la o școală parteneră).
   4. [ ] Apoi: „Povești adevărate” și la școală (✅ gata în v134; vocea așteaptă OK); apoi încercarea cu desene animate pentru povești.
-  5. [ ] **Raportul zilnic pentru părinți** (Flavian, 26.12.2026), după partea din modulul 3 care nu așteaptă modele:
+  5. [x] **Raportul zilnic pentru părinți** (Flavian, 26.12.2026; gata în v134, nepublicat), după partea din modulul 3 care nu așteaptă modele:
      la finalul zilei, învățătorul trimite fiecărei familii un raport construit cu AI din activitățile elevului din ziua
      respectivă, pe care îl dezvoltă tot cu AI până la capăt. Decizii (26.12.2026, prin întrebări):
      - **AI vizibil** la învățător, doar aici: butonul „✨ Scrie propunerea” și nota „text propus automat; îl verificați
@@ -146,6 +146,10 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
        pagina părinților și în aplicația de acasă, cu notificare;
      - de făcut odată cu el: numele copilului nu pleacă la furnizorul de AI (se pune după), furnizorul (Anthropic) trecut
        în politica de confidențialitate pentru acest scop, informarea părinților înainte de folosire (vezi DPIA).
+     - făcut: pagina „📝 Raportul zilei” (meniul clasei), propunerea și „Dezvoltă” fără nume (nici ale colegilor), șablon
+       fără cheie, trimiterea pe rând sau tuturor, „Școala” pe pagina părinților cu „✓ Am citit”, politica de confidențialitate,
+       manualul. Rămâne la Flavian: informarea părinților înainte de prima folosire într-o școală (DPIA, punctul de dinainte
+       de primul contract). Modelul AI se poate schimba din `RAPORT_ZILNIC_MODEL` pe Render (de exemplu unul mai ieftin).
 - [ ] Mai târziu: calendarul directorului, dosarul pentru evaluare și RAEI,
   procese-verbale CA/CP, achiziții directe, inventarul anual, curs de formare acreditat (cererile online și mesajele către părinți: gata în v134).
 - Reguli: importul în SIIIR doar după documentația oficială; ciornele pe structura încărcată de școală, nu formulare ghicite;

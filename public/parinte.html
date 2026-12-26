@@ -37,6 +37,17 @@
 .p-anunt, .p-cerere { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin-bottom: 8px; }
 .p-anunt.nou, .p-cerere.nou { border-color: #818cf8; background: #eef2ff; }
 .p-anunt.important { border-left: 5px solid #e5484d; }
+.p-rz { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin-bottom: 8px; }
+.p-rz.nou { border-color: #818cf8; background: #eef2ff; }
+.p-rz-cap { cursor: pointer; }
+.p-rz-corp { margin-top: 8px; }
+.p-rz-sec { margin: 8px 0; }
+.p-rz-sec > b { display: block; margin-bottom: 2px; }
+.p-rz-bife { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0; }
+.p-rz-bifa { padding: 3px 10px; border-radius: 99px; background: #f2f4f7; font-size: .9rem; }
+.p-rz-bifa.bun { background: #e7f7ec; }
+.p-rz-bifa.atentie { background: #fff4e0; }
+.p-rz-anunt { padding: 8px 10px; border-radius: 10px; background: #fffbea; }
 .p-anunt-cap { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; align-items: baseline; }
 .p-text { white-space: pre-line; margin: 6px 0; overflow-wrap: anywhere; }
 .p-ok { color: #15803d; font-weight: 800; }
@@ -179,6 +190,39 @@ try {
                 } }, a.important ? '✅ Am citit (confirm)' : '✓ Am citit')))
         : h('p', { class: 'muted' }, 'Niciun anunț deocamdată.'));
 
+    // 📝 raportul zilei de la învățător (cel mai nou deschis; cele mai vechi, la un clic)
+    const rapoarte = () => {
+      if (!D.rapoarte || !D.rapoarte.length) return null;
+      const unul = (r, deschis) => {
+        const sec = (titlu, text) => (text ? h('div', { class: 'p-rz-sec' }, h('b', {}, titlu), h('div', { class: 'p-text' }, text)) : null);
+        const bife = [
+          r.stare ? `${r.stare.ic} ${r.stare.nume}` : null,
+          r.masa ? `🍽️ ${r.masa.text}` : null,
+        ].filter(Boolean);
+        const corp = h('div', { class: 'p-rz-corp' },
+          bife.length ? h('div', { class: 'p-rz-bife' }, bife.map((b) => h('span', { class: 'p-rz-bifa' }, b))) : null,
+          sec('📚 Ce a lucrat azi', r.lucrat),
+          sec('🌟 Ce a mers bine', r.bine),
+          sec('🤝 Unde mai are nevoie de sprijin', r.sprijin),
+          sec('🏠 Ce puteți face acasă', r.acasa),
+          r.comportament.length || r.nota ? h('div', { class: 'p-rz-sec' }, h('b', {}, '🙋 Comportament'),
+            h('div', { class: 'p-rz-bife' }, r.comportament.map((c) => h('span', { class: `p-rz-bifa ${c.bun ? 'bun' : 'atentie'}` }, `${c.ic} ${c.nume}`))),
+            r.nota ? h('div', { class: 'p-text' }, r.nota) : null) : null,
+          r.anunt ? h('div', { class: 'p-rz-sec p-rz-anunt' }, h('b', {}, '📣 Pentru mâine'), h('div', { class: 'p-text' }, r.anunt)) : null,
+          r.citit_la
+            ? h('div', { class: 'small p-ok' }, '✓ Citit')
+            : h('button', { class: 'p-buton p-buton-mic', onclick: async (e) => {
+                e.currentTarget.disabled = true;
+                try { const x = await cere(`/rapoarte/${r.id}/citit`, {}); r.citit_la = 'acum'; D.noi = x.noi; deseneaza(); } catch (err) { alert(err.message); e.currentTarget.disabled = false; }
+              } }, '✓ Am citit'));
+        const cap = h('summary', { class: 'p-rz-cap' }, h('b', {}, `📅 ${r.data.charAt(0).toUpperCase()}${r.data.slice(1)}`), r.citit_la ? null : h('span', { class: 'badge warn', style: { marginLeft: '8px' } }, 'nou'));
+        return h('details', { class: `p-rz ${r.citit_la ? '' : 'nou'}`, open: deschis || !r.citit_la }, cap, corp);
+      };
+      return h('div', { class: 'p-bloc' },
+        h('h3', {}, '📝 Raportul zilei de la învățător'),
+        D.rapoarte.map((r, i) => unul(r, i === 0)));
+    };
+
     const mesaje = () => {
       const text = h('textarea', { rows: 3, maxlength: 2000, placeholder: 'Scrieți un mesaj pentru învățător…', class: 'p-camp' });
       const semn = h('input', { class: 'p-camp', maxlength: 60, placeholder: 'Semnătura (de exemplu: mama lui Andrei)', value: semnatura() });
@@ -251,7 +295,7 @@ try {
     function deseneaza() {
       loc.replaceChildren(
         h('h2', {}, '🏫 Școala', D.noi ? h('span', { class: 'badge warn', style: { marginLeft: '8px' } }, `${D.noi} noi`) : null),
-        anunturi(), mesaje(), cereri());
+        rapoarte(), anunturi(), mesaje(), cereri());
     }
     cere('/scoala').then((x) => {
       D = x;

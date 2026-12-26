@@ -178,6 +178,7 @@ function createApp() {
   app.use('/api', require('./routes/legatura').router); // 💬 legătura cu părinții: anunțuri, mesaje, cereri (învățător, director, secretariat)
   app.use('/api', require('./routes/planificare').router); // 📅 planificarea calendaristică (învățători)
   app.use('/api', require('./routes/calendar-director').router); // 🗓️ calendarul directorului (director, secretariat)
+  app.use('/api', require('./routes/raport-zilnic').router); // 📝 raportul zilei pentru părinți (învățători)
   app.use('/api', require('./routes/documente-birou').router); // 🗄️ documentele biroului (state de plată, contracte, decizii…)
   app.use('/api', require('./routes/pontaj').router); // ⏱️ pontajul (profesori, personal de proiect, secretariat, contabilitate)
   app.use('/api', require('./routes/rapoarte').router); // 📊 rapoarte pentru contabilitate: pe luni și pe proiect (CSV, de tipărit)

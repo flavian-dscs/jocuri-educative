@@ -1481,3 +1481,34 @@ table.en-grila td { padding: 3px 4px; }
 .carti-moduri { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
 .ad-fapt-scoala { margin: 8px auto; max-width: 640px; padding: 10px 14px; border-radius: 14px; background: #fff7d6; color: #5b4a12; }
 .ad-an-scoala { font-weight: 800; color: #8a5a00; font-size: .78rem; }
+
+/* 📝 Raportul zilei */
+.rz-sus { margin: 4px 0 14px; }
+.rz-zile { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.rz-ziua { font-size: 1.05rem; min-width: 210px; text-align: center; }
+.rz-zile input[type=date] { width: auto; }
+.rz-elevi { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 8px; }
+.rz-elev { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 10px 12px; border: 1px solid var(--line, #e5e7eb); border-radius: 10px; background: #fff; text-align: left; cursor: pointer; font: inherit; min-height: 48px; }
+.rz-elev:hover { border-color: var(--primary); }
+.rz-elev.trimis { background: #f3f7ff; }
+.rz-elev.citit { background: #effaf2; }
+.rz-nume { font-weight: 800; flex: 1 1 auto; }
+.rz-semne { font-size: 1.1rem; }
+.rz-editor b { display: block; margin-bottom: 6px; }
+.rz-bife { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.rz-optiuni { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+.rz-opt { padding: 7px 12px; border: 1px solid #d0d5dd; border-radius: 99px; background: #fff; font: inherit; font-size: .92rem; cursor: pointer; min-height: 40px; }
+.rz-opt.ales { background: var(--info-bg); border-color: var(--primary); color: var(--primary); font-weight: 800; }
+.rz-opt.atentie.ales { background: var(--warn-bg); border-color: var(--warn); color: var(--warn); }
+.rz-sectiune textarea, .rz-propunere textarea { width: 100%; resize: vertical; }
+.rz-sectiune-cap { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
+.rz-sectiune-cap b { margin: 0; flex: 1 1 auto; }
+.rz-propunere { padding: 12px; border: 1px dashed var(--accent, #f5b301); border-radius: 12px; background: #fffbea; }
+.rz-propunere p { margin: 0 0 8px; }
+.rz-propunere textarea { margin-bottom: 8px; }
+.rz-info { margin: 0; padding: 8px 12px; border-radius: 8px; background: var(--info-bg); }
+.rz-info.warn { background: var(--warn-bg); }
+@media (max-width: 640px) {
+  .rz-bife { grid-template-columns: 1fr; }
+  .rz-ziua { min-width: 0; flex: 1 1 100%; order: -1; text-align: left; }
+}

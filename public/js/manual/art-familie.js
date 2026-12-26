@@ -373,6 +373,23 @@ export default [
     ],
   },
   {
+    id: 'familie-raportul-zilei',
+    titlu: 'Unde văd raportul zilei de la învățător (ce a făcut copilul la școală)?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'raport zilnic raportul zilei azi la scoala invatator ce a lucrat bine sprijin acasa comportament masa a mancat stare anunt maine citit',
+    pasi: [
+      'Când învățătorul vă trimite raportul zilei, primiți o notificare. În zona părintelui, la copilul legat de clasa de la școală, apăsați **🏫 Școala**. (Cine are doar linkul de la învățător îl găsește pe aceeași pagină, la partea „Școala”.)',
+      'La „📝 Raportul zilei de la învățător” e deschis raportul cel mai nou: ce a lucrat copilul, ce a mers bine, unde mai are nevoie de sprijin, ce puteți face acasă, starea zilei, masa, comportamentul și anunțul pentru a doua zi.',
+      'După ce l-ați citit, apăsați **✓ Am citit**: învățătorul vede că l-ați primit. Rapoartele mai vechi se deschid cu un clic pe dată.',
+    ],
+    note: [
+      'Raportul îl scrie învățătorul clasei. Textul poate fi propus automat, dar îl verifică învățătorul înainte să-l trimită. Numele copilului nu pleacă la furnizorul de inteligență artificială.',
+      'Dacă aveți întrebări despre raport, scrieți-i învățătorului la „💬 Mesaje”, pe aceeași pagină.',
+      'Rapoartele se șterg singure după 400 de zile. Copilul nu le vede.',
+    ],
+  },
+  {
     id: 'familie-scoala',
     titlu: 'Cum îi scriu învățătorului sau trimit o cerere (absență, învoire, adeverință)?',
     roluri: ['parinte'],
