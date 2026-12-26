@@ -32,7 +32,8 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
        probă (20 de teste), broșura și baremul de tipărit, punctajele pe itemi, raportul pe itemi, arii și elevi, fișele pentru
        părinți, raportul clasei, manualul, școala demo.
      - [ ] 1a, de făcut: testele citite de o învățătoare de a II-a și una de a IV-a (le corectăm după observațiile lor).
-     - [ ] Decizie: testele se dau pe hârtie, cum se dă și EN; varianta pe tabletă pentru itemii închiși rămâne pentru mai târziu.
+     - [x] Decizie (confirmată de Flavian pe 26.12.2026): testele se dau pe hârtie, cum se dă și EN; varianta pe tabletă pentru
+       itemii închiși rămâne pentru mai târziu.
      - [x] 1b, partea de aplicație (tot în v132, publicată pe 25.12.2026): fila „🏁 După Evaluarea Națională”: structura fiecărei probe
        trecută de învățător din Caietul cadrului didactic (preluabilă de la altă clasă), punctajele din fișele de evaluare,
        raportul clasei, tabelul punctajelor, ciorna PII pe arii (remediere / consolidare / aprofundare, reguli fixe), PII final,
@@ -43,7 +44,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
      - [x] Simulările EN acasă, pentru copiii cu abonamentul de familie (Flavian, 25.12: „copilul să poată lucra aceste
        simulări dacă are doar abonamentul de familie”): testele de antrenament ale clasei a II-a și a IV-a, în aplicația
        copilului, cu corectarea itemilor închiși și baremul pentru părinte la cei deschiși.
-       Decizii (ale noastre, de confirmat cu Flavian): gratuit primul test din fiecare probă, Premium toate; 15 bănuți la
+       Decizii (confirmate de Flavian pe 26.12.2026): gratuit primul test din fiecare probă, Premium toate; 15 bănuți la
        prima predare a unui test; cronometrul doar anunță sfârșitul timpului (nu închide testul); timpul testului nu intră
        în limita zilnică.
   2. Raportul anual de la CP (structura din Anexa 1 a metodologiei, 4 domenii, 3 niveluri pe competență) gata pe 09.04.2027.
@@ -106,6 +107,11 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
      - [ ] De făcut 5: arătat unui director (forma și secțiunile), înainte de primul consiliu.
 - [ ] Ce i-am cerut lui Flavian: o învățătoare de a II-a și una de a IV-a care să citească testele EN; registrul și un model de adeverință
   de la o școală parteneră; dacă adăugăm și raportul de la clasa I (Anexa 2).
+- [ ] **În ordine (Flavian, 26.12.2026: „facem asta în ordine”):**
+  1. [ ] Legătura învățător–părinte: anunțuri pentru clasă, mesaje între adulți (fără chat pentru copii), cereri online de la părinți.
+  2. [ ] Planificarea calendaristică pentru învățători (gata înainte de septembrie 2027).
+  3. [ ] Pentru director: calendarul directorului, procesele-verbale CA/CP, dosarul pentru evaluare și RAEI, inventarul anual.
+  4. [ ] Apoi: „Povești adevărate” și la școală; apoi încercarea cu desene animate pentru povești.
 - [ ] Mai târziu: planificarea calendaristică (pentru septembrie 2027), calendarul directorului, dosarul pentru evaluare și RAEI,
   procese-verbale CA/CP, cereri online de la părinți, achiziții directe, inventarul anual, mesaje către părinți, curs de formare acreditat.
 - Reguli: importul în SIIIR doar după documentația oficială; ciornele pe structura încărcată de școală, nu formulare ghicite;
@@ -123,8 +129,9 @@ blând; scene desenate în cod (fundaluri + personaje emoji animate), fără chi
   lumii (20), „Cum funcționează?” (20); la final „Răspund la întrebări” sau „Doar am ascultat”. Flavian a dat ca
   inspirație paginile de Facebook Povăstorie, Paladin și „Stai cum” (Facebook nu se poate deschide de aici: poate trimite
   capturi; conținutul rămâne scris de noi, original)
-- [ ] (după ce le vede Flavian) desene adevărate pentru scene, în locul celor din cod, dacă le vrea
-- [ ] (de discutat) aceleași povești și la școală, în „Povești” pentru clasă
+- [ ] Desene animate pentru scene, în locul celor din cod (Flavian, 26.12: „păstrăm așa deocamdată, dar după ce finalizăm
+  vreau să încercăm să facem cu desene animate”): de încercat după cele trei module de mai jos (legătura cu părinții etc.).
+- [ ] Aceleași povești și la școală, în „Povești” pentru clasă (Flavian, 26.12: „da, și la școală”): după cele trei module.
 - [ ] (după publicare) vocea se face la prima ascultare și costă credite ElevenLabs: de urmărit consumul
 
 ## 🎙️ Vocea poveștilor (cerută pe 24 decembrie 2026)
