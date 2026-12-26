@@ -124,6 +124,9 @@ function campuri(orgId, b, { nou }) {
     if (!eData(v.data)) throw new HttpError(400, 'Data nu este validă.');
     if (v.data > azi()) throw new HttpError(400, 'Data nu poate fi în viitor.');
   }
+  // textul prea lung se refuză cu un mesaj (nu se taie pe tăcute: în registru ar rămâne o denumire ciuntită)
+  for (const [camp, max, nume] of [['emitent', 200, 'Emitentul / destinatarul'], ['continut', 500, 'Conținutul'], ['repartizat', 120, 'Repartizarea'], ['dosar', 60, 'Dosarul']])
+    if (curat(b[camp], 10_000).length > max) throw new HttpError(400, `${nume} are mai mult de ${max} de caractere. Scurtați textul.`);
   v.emitent = curat(b.emitent, 200);
   if (v.emitent.length < 2) throw new HttpError(400, 'Scrieți de unde vine documentul sau unde pleacă.');
   v.continut = curat(b.continut, 500);

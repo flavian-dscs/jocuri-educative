@@ -972,9 +972,11 @@ function creeaza() {
     try {
       require('./routes/raport-zilnic'); // tabelele
       const zileScoala = [];
-      for (let n = 1; zileScoala.length < 2 && n < 10; n++) {
-        const d = zileInUrma(n);
-        if (d.getUTCDay() !== 0 && d.getUTCDay() !== 6) zileScoala.push(ziIso(d));
+      // zile de școală adevărate (fără weekend, vacanțe și zile libere), ca rapoartele demo să nu fie de Crăciun
+      const { deScoala } = require('./calendar');
+      for (let n = 1; zileScoala.length < 2 && n < 40; n++) {
+        const z = ziIso(zileInUrma(n));
+        if (deScoala(z)) zileScoala.push(z);
       }
       const azi = ziIso(acum());
       const rap = (cid, sid, zi, x, trimis, citit) => run(

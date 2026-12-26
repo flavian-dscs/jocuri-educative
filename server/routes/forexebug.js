@@ -195,7 +195,8 @@ router.delete('/orgs/:orgId/forexebug/formulare/:id', (req, res) => {
   const orgId = Number(req.params.orgId);
   cereAcces(req, orgId);
   cereContabil(req, orgId);
-  run('UPDATE fx_formulare SET activ = 0 WHERE id = ? AND org_id = ?', Number(req.params.id), orgId);
+  const r = run('UPDATE fx_formulare SET activ = 0 WHERE id = ? AND org_id = ? AND activ = 1', Number(req.params.id), orgId);
+  if (!r.changes) throw new HttpError(404, 'Formularul nu mai există în listă.');
   res.json({ ok: true });
 });
 
