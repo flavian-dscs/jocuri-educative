@@ -809,6 +809,10 @@
   .f-copil .info b { font-size: 1.1rem; }
   .f-copil .info div { color: var(--muted); font-size: .88rem; font-weight: 700; }
   .f-copil .act { display: flex; gap: 6px; flex-wrap: wrap; }
+  /* ținte de atingere de cel puțin 44 px în cardul copilului (zona părintelui) */
+  .f-copil .act > * { min-height: 44px; }
+  .f-copil .act a.btn-mic { color: inherit; text-decoration: none; display: inline-flex; align-items: center; }
+  .f-bara .nume small { overflow-wrap: anywhere; }
   .f-ok.galben { background: #fff6dc; color: #8a5a00; }
   .f-instaleaza { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; background: #fff; border: 2px solid #c9ecd9; border-radius: 18px; padding: 10px 12px; margin-bottom: 12px; box-shadow: 0 4px 14px rgba(0,0,0,.06); }
   .f-instaleaza[hidden] { display: none; }

@@ -93,10 +93,10 @@ export default [
     pagini: [],
     cuvinte: 'premium abonament plata pret lunar anual gratuit proba incercare card planul tau anulare',
     pasi: [
-      'În **👪 Zona părintelui**, găsiți cardul **⭐ Planul tău**.',
+      'În **👪 Zona părintelui**, găsiți cardul **⭐ Planul dumneavoastră**.',
       'Ca să vedeți ce adaugă Premium față de planul gratuit, deschideți **Ce rămâne după, fără abonament?** (sau citiți tabelul, în planul gratuit).',
       'Dacă nu ați încercat încă Premium, apăsați butonul „🎁 Încearcă … zile gratuit”: pornește fără card și nu se plătește nimic la final.',
-      'Pentru abonament, apăsați **Alege lunar** sau **Alege anual** și plătiți cu cardul, Apple Pay sau Google Pay.',
+      'Pentru abonament, apăsați **Aleg lunar** sau **Aleg anual** și plătiți cu cardul, Apple Pay sau Google Pay.',
       'Abonamentul se oprește oricând, cu **⚙️ Gestionează abonamentul**.',
     ],
     note: [

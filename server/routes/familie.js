@@ -63,13 +63,13 @@ router.use((req, _res, next) => {
   next();
 });
 function cont(req) {
-  if (!req.parinte) throw new HttpError(401, 'Intră în cont.');
+  if (!req.parinte) throw new HttpError(401, 'Intrați în cont.');
   return req.parinte;
 }
 const zonaDeschisa = (p) => !p.pin_hash || (p.parinte_pana && p.parinte_pana > new Date().toISOString());
 function zonaParinte(req) {
   const p = cont(req);
-  if (!zonaDeschisa(p)) throw new HttpError(403, 'Scrie PIN-ul părintelui.');
+  if (!zonaDeschisa(p)) throw new HttpError(403, 'Scrieți PIN-ul părintelui.');
   return p;
 }
 function copilul(req, p = cont(req), id = req.params.id) {
@@ -84,7 +84,7 @@ db.exec(`CREATE TABLE IF NOT EXISTS incercari_gresite (cheie TEXT PRIMARY KEY, n
 CREATE INDEX IF NOT EXISTS incercari_gresite_t ON incercari_gresite (t);`);
 const FEREASTRA = 15 * 60e3;
 const ZI_MS = 24 * 60 * 60e3; // cea mai lungă fereastră: rândurile mai vechi se șterg
-function verificaIncercari(k, max = 8, fereastra = FEREASTRA, mesaj = 'Prea multe încercări greșite. Mai încearcă peste 15 minute.') {
+function verificaIncercari(k, max = 8, fereastra = FEREASTRA, mesaj = 'Prea multe încercări greșite. Mai încercați peste 15 minute.') {
   const g = one('SELECT n, t FROM incercari_gresite WHERE cheie = ?', k);
   if (g && Date.now() - g.t < fereastra && g.n >= max) throw new HttpError(429, mesaj);
 }
@@ -113,8 +113,8 @@ router.post('/inscriere', (req, res) => {
   const e = email(req.body?.email);
   const name = str(req.body?.name, 'Numele', { required: false, max: 80 }) || '';
   validatePassword(req.body?.password);
-  if (!req.body?.acord) throw new HttpError(400, 'Bifează că ești de acord cu Termenii și Politica de confidențialitate.');
-  if (one('SELECT 1 AS x FROM parents WHERE email = ?', e)) throw new HttpError(409, 'Există deja un cont cu acest email. Intră în cont.');
+  if (!req.body?.acord) throw new HttpError(400, 'Bifați că sunteți de acord cu Termenii și Politica de confidențialitate.');
+  if (one('SELECT 1 AS x FROM parents WHERE email = ?', e)) throw new HttpError(409, 'Există deja un cont cu acest email. Intrați în cont.');
   const id = Number(run("INSERT INTO parents (email, name, password_hash, acord_la) VALUES (?, ?, ?, datetime('now'))", e, name, hashPassword(req.body.password)).lastInsertRowid);
   Pl.probaLaInscriere(id); // 🎁 7 zile de Premium gratuit (doar după lansare)
   gresit(ki, 60 * 60e3); // numărăm conturile făcute, nu doar încercările greșite
@@ -150,7 +150,7 @@ router.post('/am-uitat', async (req, res) => {
 });
 router.get('/resetare/:token', (req, res) => {
   const c = R().verifica('parinte', req.params.token);
-  if (!c) throw new HttpError(400, 'Linkul nu mai este valabil. Cere unul nou cu „Am uitat parola”.');
+  if (!c) throw new HttpError(400, 'Linkul nu mai este valabil. Cereți unul nou cu „Am uitat parola”.');
   res.json(c);
 });
 router.post('/resetare', (req, res) => {
@@ -162,9 +162,9 @@ router.post('/resetare', (req, res) => {
 // ---------- ștergerea contului (dreptul la ștergere, GDPR) ----------
 router.post('/cont/sterge', (req, res) => {
   const p = zonaParinte(req);
-  if (String(req.body?.confirmare || '').trim().toUpperCase() !== 'STERGE' && String(req.body?.confirmare || '').trim().toUpperCase() !== 'ȘTERGE') throw new HttpError(400, 'Scrie ȘTERGE ca să confirmi.');
+  if (String(req.body?.confirmare || '').trim().toUpperCase() !== 'STERGE' && String(req.body?.confirmare || '').trim().toUpperCase() !== 'ȘTERGE') throw new HttpError(400, 'Scrieți ȘTERGE ca să confirmați.');
   if (p.password_hash && !verifyPassword(String(req.body?.password || ''), p.password_hash)) throw new HttpError(400, 'Parola nu este corectă.');
-  if (Pl.stare(p).abonament && !Pl.stare(p).abonament.anulat) throw new HttpError(400, 'Ai un abonament Premium activ. Anulează-l mai întâi din „Gestionează abonamentul”, apoi șterge contul.');
+  if (Pl.stare(p).abonament && !Pl.stare(p).abonament.anulat) throw new HttpError(400, 'Aveți un abonament Premium activ. Anulați-l mai întâi din „Gestionează abonamentul”, apoi ștergeți contul.');
   const org = F.orgFamilii();
   require('../db').tx(() => {
     for (const c of all('SELECT s.id, s.org_id FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ?', p.id)) {
@@ -306,7 +306,7 @@ router.get('/eu', (req, res) => {
 
 router.post('/copii', (req, res) => {
   const p = zonaParinte(req);
-  if (one('SELECT COUNT(*) AS n FROM family_children WHERE parent_id = ?', p.id).n >= 8) throw new HttpError(400, 'Poți avea cel mult 8 copii în cont.');
+  if (one('SELECT COUNT(*) AS n FROM family_children WHERE parent_id = ?', p.id).n >= 8) throw new HttpError(400, 'Puteți avea cel mult 8 copii în cont.');
   const s = F.copilNou(p.id, {
     first_name: str(req.body?.first_name, 'Prenumele', { max: 40 }),
     grade: int(req.body?.grade, 'Clasa', { min: 0, max: 4 }),
@@ -329,7 +329,7 @@ router.post('/copii/:id/leaga', (req, res) => {
   }
   const deja = one('SELECT 1 AS x FROM family_children WHERE parent_id = ? AND student_id = ?', p.id, scoala.id);
   if (req.params.id === 'nou') {
-    if (deja) throw new HttpError(409, 'Copilul este deja în contul tău.');
+    if (deja) throw new HttpError(409, 'Copilul este deja în contul dumneavoastră.');
     run('INSERT INTO family_children (parent_id, student_id) VALUES (?, ?)', p.id, scoala.id);
     return res.status(201).json({ copil: copilOut(scoala) });
   }

@@ -297,6 +297,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     dumneavoastră” la contul de familie, mesajul „Trebuie să vă autentificați”; ✖ din temă are nume pentru cititorul de ecran.
   - Tema pentru acasă: întrebările clasei pregătitoare (≈ 145 KB) se descarcă doar la o temă de pregătitoare; 🔊 nu mai
     cere fișiere de voce care nu există, iar la o întrebare fără voce înregistrată butonul e estompat și spune de ce.
+  - Zona părintelui vorbește cu „dumneavoastră” peste tot (intrarea, „Am uitat parola”, PIN-ul, planul, notificările,
+    ștergerea contului, duelul, mesajele serverului); bara promisiunii spune părintelui „mai are N steluțe” (copilului,
+    „mai ai”); la Prietenii copiilor, mesajul apare sub formularul copilului; butoanele din cardul copilului au 44 px.
   - Lecțiile acasă pornesc mai repede: întrebările se descarcă în fundal după ce apare drumul, „Știai că?” vine doar
     pentru clasa copilului (nu pentru toate cele cinci), iar „Kooli se gândește” ține cel mult cât e nevoie (de la 2,7 s
     la 1,4 s; măsurat: „Direct la exerciții” → lecția în 1,9 s). O lecție se socotește la timpul zilei cel puțin 30 s,
