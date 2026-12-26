@@ -1,4 +1,5 @@
-// 📝 Evaluarea finală la clasele I–IV, pe materiile cu test scris: dosarul fiecărui test (matricea de specificații,
+// 📝 Evaluarea inițială și evaluarea finală la clasele I–IV, pe materiile cu test scris (cea inițială, din materia anului
+// trecut, la începutul anului; comparația inițial–final pe clasă, cu legătura spre învățarea remedială): dosarul fiecărui test (matricea de specificații,
 // testul de tipărit, baremul cu descriptorii de performanță), trecerea punctajelor pe itemi, calificativul propus după o
 // regulă fixă și confirmat de învățător, analiza rezultatelor cu măsurile (de predat comisiei metodice).
 // Testele sunt scrise de noi, pe competențele specifice din programele școlare.
@@ -26,7 +27,7 @@ export function matriceHtml(t) {
   const sursa = t.sursa_programa?.act ? `Competențele specifice sunt din programa școlară (${esc(t.sursa_programa.act)}).` : 'Competențele specifice sunt din programa școlară în vigoare.';
   return `${antet(t, 'matricea de specificații')}
   <h1>Matricea de specificații: ${esc(t.titlu)}</h1>
-  <p class="sub">${t.itemi.length} itemi · ${t.total} de puncte · ${t.durata} de minute. În celule: numerele itemilor.</p>
+  <p class="sub">${t.itemi.length} itemi · ${t.total} de puncte · ${t.durata} de minute.${t.fel === 'initial' ? ` Din programa de ${esc(t.din_clasa_nume)} (${esc(t.disciplina_programa)}).` : ''} În celule: numerele itemilor.</p>
   <table class="grila"><tr><th class="st">Competențe specifice</th>${niv.map((k) => `<th>${esc(t.niveluri_cognitive[k])}</th>`).join('')}<th>Puncte</th><th>Pondere</th></tr>
   ${m.randuri.map((r) => `<tr><td class="st"><b>${esc(r.cod)}</b> ${esc(r.text)}</td>${niv.map((k) => `<td>${r[k].join(', ') || ''}</td>`).join('')}<td>${String(r.puncte).replace('.', ',')}</td><td>${r.pondere}%</td></tr>`).join('')}
   <tr><th class="st">Total</th>${niv.map((k) => `<th>${m.coloane[k].puncte} p · ${m.coloane[k].pondere}%</th>`).join('')}<th>${m.total}</th><th>100%</th></tr></table>
@@ -77,7 +78,7 @@ export function baremHtml(t) {
 }
 
 /** Analiza rezultatelor, de predat comisiei metodice: fără numele elevilor. */
-function analizaHtml(d, t, r, masuri) {
+function analizaHtml(d, t, r, masuri, cmp) {
   const cal = r.toate_confirmate ? r.confirmate_dist : null;
   const dist = cal || r.propuse;
   const pr = (n) => (r.prezenti ? `${Math.round((100 * n) / r.prezenti)}%` : '—');
@@ -94,9 +95,20 @@ function analizaHtml(d, t, r, masuri) {
   <h2>4. Competențele</h2>
   <table class="grila"><tr><th class="st">Competența specifică</th><th>Itemi</th><th>Din puncte</th><th>Starea</th></tr>${r.competente.map((c) => `<tr><td class="st"><b>${esc(c.cod)}</b> ${esc(c.text)}</td><td>${c.itemi.join(', ')}</td><td>${c.procent ?? '—'}%</td><td>${c.nivel ? NIVEL_COMP[c.nivel][1] : '—'}</td></tr>`).join('')}</table>
   <p>Formate (75% sau mai mult): ${esc(grup('formata').map((c) => c.cod).join(', ') || '—')}. În curs de formare (50–74%): ${esc(grup('in_curs').map((c) => c.cod).join(', ') || '—')}. De recuperat (sub 50%): ${esc(grup('de_recuperat').map((c) => c.cod).join(', ') || '—')}.</p>
-  <h2>5. Măsuri</h2><p>${linii(masuri || '—')}</p>
+  ${t.fel === 'final' && cmp ? `<h2>5. Comparația cu evaluarea inițială</h2>${comparatieHtml(cmp)}` : ''}
+  <h2>${t.fel === 'final' && cmp ? 6 : 5}. Măsuri</h2><p>${linii(masuri || '—')}</p>
   <div class="semn"><span>Învățător: ____________________</span><span>Data: ____________</span></div>
   <p class="nota">Document de lucru pentru comisia metodică. ${esc(REGULA)}</p>`;
+}
+
+/** Comparația evaluare inițială – evaluare finală (fără numele elevilor). */
+function comparatieHtml(c) {
+  const pr = (d, k, n) => (n ? `${d[k]} (${Math.round((100 * d[k]) / n)}%)` : '—');
+  return `<table class="grila"><tr><th class="st"></th><th>Data</th><th>Au susținut</th><th>Media</th>${CALIF.map((k) => `<th>${k}</th>`).join('')}</tr>
+  ${[['Evaluarea inițială', c.initial], ['Evaluarea finală', c.final]].map(([n, x]) => `<tr><td class="st">${n}${x.doar_propuse ? ' <small>(propuse)</small>' : ''}</td><td>${esc(fmtDate(x.zi))}</td><td>${x.prezenti}</td><td>${x.media}%</td>${CALIF.map((k) => `<td>${pr(x.distributie, k, x.prezenti)}</td>`).join('')}</tr>`).join('')}</table>
+  <p>Elevii care au dat ambele teste: <b>${c.elevi.comparati}</b> · au urcat cel puțin un calificativ: <b>${c.elevi.au_urcat}</b> · au rămas la același: <b>${c.elevi.la_fel}</b> · au coborât: <b>${c.elevi.au_coborat}</b>.</p>
+  ${c.generale ? `<table class="grila"><tr><th class="st">Competența generală</th><th>Inițial</th><th>Final</th><th>Diferența</th></tr>${c.generale.map((g) => `<tr><td class="st"><b>${esc(g.cod)}</b> ${esc(g.text)}</td><td>${g.initial ?? '—'}%</td><td>${g.final ?? '—'}%</td><td>${g.initial != null && g.final != null ? `${g.final - g.initial > 0 ? '+' : ''}${g.final - g.initial}` : '—'}</td></tr>`).join('')}</table>` : ''}
+  <p class="nota">${c.nota ? `${esc(c.nota)} ` : ''}Testul inițial verifică materia anului trecut, cel final materia anului acesta: comparația arată tendința clasei, nu o măsură exactă a progresului.</p>`;
 }
 
 /** Tabelul rezultatelor, cu numele elevilor: document intern al învățătorului. */
@@ -119,14 +131,35 @@ export async function evaluareFinalaPagina({ params, navigate }) {
   } catch (ex) {
     return h('div', { class: 'form-error' }, ex.message);
   }
-  const head = pageHead('📝 Evaluarea finală', {
-    crumbs: [{ label: 'Pagina clasei', href: `/clasa/${params.id}` }, sid ? { label: 'Evaluarea finală', href: base } : { label: 'Evaluarea finală' }],
-    sub: 'Pentru fiecare materie cu test scris: dosarul testului (matricea de specificații, testul, baremul cu descriptorii de performanță), apoi rezultatele pe itemi, calificativele și analiza rezultatelor pentru comisia metodică.',
+  const head = pageHead('📝 Evaluarea inițială și finală', {
+    crumbs: [{ label: 'Pagina clasei', href: `/clasa/${params.id}` }, sid ? { label: 'Evaluările', href: base } : { label: 'Evaluările' }],
+    sub: 'Evaluarea inițială la începutul anului (din materia anului trecut) și evaluarea finală la sfârșitul anului. Pentru fiecare materie cu test scris: dosarul testului (matricea de specificații, testul, baremul cu descriptorii de performanță), apoi rezultatele pe itemi, calificativele, analiza pentru comisia metodică și comparația inițial–final.',
   });
   if (!d.are) return h('div', {}, head, card('Doar la clasele I–IV', h('p', {}, 'La clasa pregătitoare nu se dau calificative: evaluarea de la sfârșitul anului se face prin raportul anual de evaluare.')));
   if (sid) return h('div', {}, head, await sesiune(d, params.id, sid, base, navigate));
   return h('div', {}, head, lista(d, params.id, base, navigate));
 }
+
+/** Rândul unei comparații inițial–final, pe ecran: media, barele calificativelor, câți elevi au urcat. */
+function comparatieCard(c, classId) {
+  const bare = (x) => h('div', { class: 'ef-cmp-bara', title: CALIF.map((k) => `${k}: ${x.distributie[k]}`).join(', ') },
+    ...CALIF.filter((k) => x.distributie[k]).map((k) => h('span', { class: `ef-${k}`, style: `flex:${x.distributie[k]}` }, `${k} ${x.distributie[k]}`)));
+  return card(`📈 ${c.materie_nume}: inițial → final`, h('div', {},
+    h('div', { class: 'ef-cmp' },
+      h('span', { class: 'muted small' }, 'Inițial'), h('b', {}, `${c.initial.media}%`), bare(c.initial),
+      h('span', { class: 'muted small' }, 'Final'), h('b', {}, `${c.final.media}%`), bare(c.final)),
+    h('p', { class: 'small' }, `Din ${c.elevi.comparati} elevi care au dat ambele teste: ${c.elevi.au_urcat} au urcat cel puțin un calificativ, ${c.elevi.la_fel} au rămas la același, ${c.elevi.au_coborat} au coborât.`),
+    c.generale ? h('div', { class: 'tabel-scroll' }, h('table', { class: 'grila' },
+      h('tr', {}, h('th', { class: 'st' }, 'Competența generală'), h('th', {}, 'Inițial'), h('th', {}, 'Final')),
+      ...c.generale.map((g) => h('tr', {}, h('td', { class: 'st' }, h('b', {}, g.cod), ` ${g.text}`), h('td', {}, g.initial == null ? '—' : `${g.initial}%`), h('td', {}, g.final == null ? '—' : `${g.final}%`))))) : null,
+    h('p', { class: 'muted small' }, `${c.nota ? `${c.nota} ` : ''}Testul inițial verifică materia anului trecut, cel final materia anului acesta: comparația arată tendința clasei.`),
+    h('div', { class: 'en-butoane' },
+      h('a', { class: 'btn btn-sm', href: `/clasa/${classId}/evaluare-finala?s=${c.initial.sesiune_id}`, 'data-link': '' }, '📊 Evaluarea inițială'),
+      h('a', { class: 'btn btn-sm', href: `/clasa/${classId}/evaluare-finala?s=${c.final.sesiune_id}`, 'data-link': '' }, '📊 Evaluarea finală')),
+  ));
+}
+
+
 
 async function dosar(classId, testId, fel) {
   try {
@@ -150,9 +183,7 @@ function lista(d, classId, base, navigate) {
       toast(ex.message, 'error');
     }
   };
-  return h('div', { class: 'stack' },
-    h('p', { class: 'muted' }, `Testele finale pentru ${d.clasa}, câte unul pe materie. Tipăriți dosarul, dați testul la clasă, apoi treceți punctajele: aplicația propune calificativele și face analiza rezultatelor.`),
-    ...d.materii.map((m) => {
+  const carduri = (materii) => materii.map((m) => {
       if (!m.test) return card(m.nume, h('p', { class: 'muted' }, 'Testul pentru această materie e în pregătire.'));
       const s = sesiuneDe(m.test.id);
       return card(m.nume, h('div', {},
@@ -169,7 +200,15 @@ function lista(d, classId, base, navigate) {
               ? h('button', { class: 'btn btn-primary btn-sm', onclick: () => incepe(m.test.id) }, '✏️ Trec rezultatele')
               : h('span', { class: 'muted small' }, 'Rezultatele le trece învățătorul clasei.')),
       ));
-    }),
+    });
+  return h('div', { class: 'stack' },
+    ...(d.comparatii || []).map((c) => comparatieCard(c, classId)),
+    h('h2', { class: 'ef-titlu' }, '🌱 Evaluarea inițială'),
+    h('p', { class: 'muted' }, `La începutul anului, din materia anului trecut: arată de unde pornește clasa. Câte un test pe materie; ${d.clasa === 'clasa I' ? 'la clasa I, din clasa pregătitoare (învățătorul citește cerințele cu voce tare)' : 'materiile noi din acest an nu au test inițial'}.`),
+    ...carduri(d.materii_initial || []),
+    h('h2', { class: 'ef-titlu' }, '🏁 Evaluarea finală'),
+    h('p', { class: 'muted' }, `Testele finale pentru ${d.clasa}, câte unul pe materie. Tipăriți dosarul, dați testul la clasă, apoi treceți punctajele: aplicația propune calificativele și face analiza rezultatelor.`),
+    ...carduri(d.materii),
     h('p', { class: 'muted small' }, `${REGULA} Testele sunt scrise de sKOOLplay pe competențele specifice din programele școlare; nu sunt teste oficiale. Calificativele de aici nu se trec singure în catalog.`),
   );
 }
@@ -183,7 +222,12 @@ async function sesiune(d, classId, sid, base, navigate) {
   }
   const { test } = date;
   const zona = h('div', { class: 'stack' });
-  const deseneaza = (r) => zona.replaceChildren(grila(classId, sid, test, r, date.poate, deseneaza), analiza(d, classId, sid, test, r, date.poate, deseneaza));
+  const deseneaza = (r) => zona.replaceChildren(...[
+    grila(classId, sid, test, r, date.poate, deseneaza),
+    analiza(d, classId, sid, test, r, date.poate, deseneaza, date.comparatie),
+    r.remediala ? remedialaCard(r.remediala, classId) : null,
+    date.comparatie ? comparatieCard(date.comparatie, classId) : null,
+  ].filter(Boolean));
   deseneaza(date.raport);
   const ziEl = h('input', { type: 'date', value: date.raport.sesiune.zi, disabled: !date.poate, 'aria-label': 'Data testului' });
   ziEl.onchange = async () => {
@@ -196,7 +240,7 @@ async function sesiune(d, classId, sid, base, navigate) {
   };
   return h('div', { class: 'stack' },
     card(`${test.materie_nume}: ${test.titlu}`, h('div', {},
-      h('p', { class: 'muted' }, `${test.fel_nume} · ${test.clasa_nume} · ${test.itemi.length} itemi · ${test.total} de puncte · ${test.durata} de minute`),
+      h('p', { class: 'muted' }, `${test.fel_nume}${test.fel === 'initial' ? ` (din materia de ${test.din_clasa_nume})` : ''} · ${test.clasa_nume} · ${test.itemi.length} itemi · ${test.total} de puncte · ${test.durata} de minute`),
       h('div', { class: 'en-butoane' },
         h('label', { class: 'ef-zi' }, 'Data testului: ', ziEl),
         h('button', { class: 'btn btn-sm', onclick: () => tiparit(`Dosarul testului: ${test.materie_nume}`, `<div class="pagina">${matriceHtml(test)}</div><div class="pagina">${testHtml(test)}</div><div class="pagina">${baremHtml(test)}</div>`) }, '🗂️ Dosarul testului'),
@@ -319,7 +363,22 @@ function bulina(nivel, procent) {
 }
 
 /** Analiza: calificativele, itemii, competențele și măsurile (ciorna aplicației, rescrisă de învățător). */
-function analiza(d, classId, sid, test, r, poate, deseneaza) {
+/** Evaluarea inițială la română și matematică: elevii cu S sau I și grupele de învățare remedială. */
+function remedialaCard(x, classId) {
+  return card('🧩 Legătura cu învățarea remedială', h('div', {},
+    x.elevi.length
+      ? h('div', {},
+          h('p', { class: 'small' }, `${x.propusi} ${x.propusi === 1 ? 'elev are' : 'elevi au'} I (propuși pentru grupele ÎR) și ${x.elevi.length - x.propusi} au S (de urmărit). ${x.in_grupe} ${x.in_grupe === 1 ? 'este' : 'sunt'} deja într-o grupă ÎR.`),
+          h('div', { class: 'tabel-scroll' }, h('table', { class: 'grila' },
+            h('tr', {}, h('th', { class: 'st' }, 'Elevul'), h('th', {}, 'Calificativ'), h('th', {}, 'În grupă ÎR')),
+            ...x.elevi.map((e) => h('tr', {}, h('td', { class: 'st' }, e.nume), h('td', {}, h('b', {}, e.calificativ)), h('td', {}, e.in_grupa ? '✅ da' : e.calificativ === 'I' ? 'propus' : '—'))))))
+      : h('p', {}, 'Niciun elev nu are S sau I la acest test.'),
+    h('p', { class: 'muted small' }, 'Decizia de a include un copil într-o grupă ÎR e a învățătorului, după evaluarea inițială ÎR și cu acordul părintelui.'),
+    h('a', { class: 'btn btn-sm', href: `/clasa/${classId}/remediere`, 'data-link': '' }, '🧩 Ore remediale (ÎR)'),
+  ));
+}
+
+function analiza(d, classId, sid, test, r, poate, deseneaza, cmp) {
   if (!r.prezenti) return card('📊 Analiza rezultatelor', h('p', {}, 'Analiza apare după ce treceți rezultatele cel puțin unui elev.'));
   const dist = r.toate_confirmate ? r.confirmate_dist : r.propuse;
   const masuri = h('textarea', { rows: 8, class: 'ef-masuri', disabled: !poate, 'aria-label': 'Măsurile' });
@@ -354,7 +413,7 @@ function analiza(d, classId, sid, test, r, poate, deseneaza) {
         h('button', { class: 'btn btn-primary btn-sm', onclick: () => salveaza(masuri.value) }, '💾 Salvează măsurile'),
         h('button', { class: 'btn btn-sm', onclick: () => { masuri.value = r.ciorna_masuri; } }, '↺ Ciorna aplicației')) : null)),
     card('De tipărit', h('div', { class: 'en-butoane' },
-      h('button', { class: 'btn', onclick: () => tiparit(`Analiza rezultatelor: ${test.materie_nume}`, analizaHtml(d, test, r, masuri.value)) }, '🖨️ Analiza rezultatelor (pentru comisie)'),
+      h('button', { class: 'btn', onclick: () => tiparit(`Analiza rezultatelor: ${test.materie_nume}`, analizaHtml(d, test, r, masuri.value, cmp)) }, '🖨️ Analiza rezultatelor (pentru comisie)'),
       h('button', { class: 'btn', onclick: () => tiparit(`Tabelul rezultatelor: ${test.materie_nume}`, tabelRezultateHtml(d, test, r)) }, '🖨️ Tabelul rezultatelor (cu numele elevilor)'))),
   );
 }

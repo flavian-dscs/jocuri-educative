@@ -1,0 +1,240 @@
+{
+  "id": "3-romana-initial",
+  "fel": "initial",
+  "clasa": 3,
+  "materie": "romana",
+  "titlu": "Zmeul din vacanța de vară",
+  "durata": 45,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Vara la bunici",
+      "autor": "",
+      "paragrafe": [
+        "În vacanța de vară, Andrei a plecat la bunicii lui, într-un sat de lângă munte. Casa bunicilor avea o curte mare, cu un nuc bătrân și o fântână cu cumpănă.",
+        "În prima seară, bunica i-a dat un coș mic de nuiele.",
+        "– Mâine dimineață mergem împreună în grădină, i-a spus ea. Roșiile s-au copt și trebuie culese.",
+        "A doua zi, Andrei s-a trezit devreme. Iarba era încă udă de rouă. Băiatul a cules roșii mari și ardei galbeni, apoi a dus coșul plin în bucătărie.",
+        "După-amiază, bunicul l-a învățat să facă un zmeu din hârtie colorată și din bețe subțiri. L-au înălțat pe dealul din spatele casei. Zmeul s-a ridicat sus, deasupra livezii, ca o pasăre cu coada lungă.",
+        "– Bunicule, zmeul nostru zboară mai sus decât rândunelele! a strigat Andrei, bucuros.",
+        "Seara, Andrei îi ajuta pe bunici să dea grăunțe găinilor și apă cățelului Grivei. Înainte de culcare, bunicul îi citea o poveste din cartea cu coperte verzi.",
+        "Când vacanța s-a terminat, Andrei a luat zmeul cu el, în oraș. L-a agățat pe peretele camerei sale. De fiecare dată când îl privește, își amintește de vara petrecută la bunici și de dealul plin de soare."
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": ["3.2"],
+      "lectii": ["2-romana-textul-narativ-personaje", "2-romana-textul-narativ-povestirea"],
+      "nivel": "cunoastere",
+      "tip": "alegere-multipla",
+      "text": "t1",
+      "cerinta": "Citește textul „Vara la bunici”. Încercuiește răspunsul corect.",
+      "intrebari": [
+        { "text": "Unde a plecat Andrei în vacanța de vară?", "variante": ["la mare, cu părinții", "la bunicii lui, într-un sat de lângă munte", "într-o tabără, cu colegii"], "corect": 1 },
+        { "text": "Ce i-a dat bunica în prima seară?", "variante": ["un coș mic de nuiele", "o carte cu coperte verzi", "un zmeu de hârtie"], "corect": 0 },
+        { "text": "Din ce a făcut bunicul zmeul?", "variante": ["din pânză și sârmă", "din carton gros", "din hârtie colorată și bețe subțiri"], "corect": 2 },
+        { "text": "Cum se numește cățelul bunicilor?", "variante": ["Grivei", "Azor", "Lăbuș"], "corect": 0 }
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Toate patru corecte: „la bunicii lui, într-un sat de lângă munte”; „un coș mic de nuiele”; „din hârtie colorată și bețe subțiri”; „Grivei”." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect, mai multe variante încercuite la fiecare întrebare sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Identifică în text toate cele patru informații cerute (locul, obiectul primit, materialele zmeului, numele cățelului).",
+        "B": "Identifică în text trei dintre informațiile cerute.",
+        "S": "Identifică în text două informații cerute.",
+        "I": "Identifică în text cel mult o informație."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": ["3.2"],
+      "lectii": ["2-romana-textul-narativ-povestirea"],
+      "nivel": "cunoastere",
+      "tip": "adevarat-fals",
+      "text": "t1",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă, după text.",
+      "afirmatii": [
+        { "text": "A doua zi, Andrei s-a trezit târziu.", "corect": false },
+        { "text": "În curtea bunicilor era un nuc bătrân.", "corect": true },
+        { "text": "Zmeul a fost înălțat pe dealul din spatele casei.", "corect": true },
+        { "text": "La sfârșitul vacanței, Andrei a lăsat zmeul la bunici.", "corect": false }
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "F, A, A, F: toate patru răspunsurile corecte (câte un punct pentru fiecare răspuns corect)." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Stabilește corect, după text, dacă toate cele patru afirmații sunt adevărate sau false.",
+        "B": "Stabilește corect trei afirmații.",
+        "S": "Stabilește corect două afirmații.",
+        "I": "Stabilește corect cel mult o afirmație."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": ["3.1"],
+      "lectii": ["2-romana-biletul", "2-romana-felicitarea", "2-romana-afisul", "2-romana-cuprinsul-cartii"],
+      "nivel": "cunoastere",
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare mesaj scris cu ceea ce ne spune el.",
+      "perechi": [
+        ["biletul", "un mesaj scurt prin care anunțăm, rugăm sau mulțumim cuiva"],
+        ["felicitarea", "un mesaj prin care îi urăm cuiva drag „La mulți ani!”, de ziua lui sau de sărbători"],
+        ["afișul", "un anunț pus la vedere, care ne spune ce eveniment are loc, unde și când"],
+        ["cuprinsul cărții", "lista textelor dintr-o carte, cu pagina la care începe fiecare"]
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Toate patru legăturile corecte: biletul – mesaj scurt prin care anunțăm, rugăm sau mulțumim; felicitarea – urarea „La mulți ani!”; afișul – anunțul despre un eveniment, cu locul și data; cuprinsul cărții – lista textelor, cu paginile lor." },
+        { "puncte": 3, "descriere": "Trei legături corecte." },
+        { "puncte": 2, "descriere": "Două legături corecte." },
+        { "puncte": 1, "descriere": "O legătură corectă." },
+        { "puncte": 0, "descriere": "Nicio legătură corectă sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște rostul tuturor celor patru mesaje scrise: biletul, felicitarea, afișul și cuprinsul cărții.",
+        "B": "Recunoaște rostul a trei dintre mesajele scrise.",
+        "S": "Recunoaște rostul a două mesaje scrise.",
+        "I": "Recunoaște rostul a cel mult un mesaj scris."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": ["1.3"],
+      "lectii": ["2-romana-sens-asemanator", "2-romana-sens-opus", "2-romana-despartirea-capat-de-rand", "2-romana-alfabetul-ordinea-alfabetica"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "Completează, pornind de la cuvinte din text.\na) Scrie un cuvânt cu sens asemănător pentru „bucuros”: ______________\nb) Scrie un cuvânt cu sens opus pentru „devreme”: ______________\nc) Desparte în silabe cuvântul „rândunelele”: ______________\nd) Scrie în ordine alfabetică cuvintele: nuc, coș, zmeu, bunic: ______________",
+      "spatiu": 4,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) vesel (se acceptă și: fericit, voios); b) târziu; c) rân-du-ne-le-le; d) bunic, coș, nuc, zmeu – toate patru corecte." },
+        { "puncte": 3, "descriere": "Trei cerințe rezolvate corect." },
+        { "puncte": 2, "descriere": "Două cerințe rezolvate corect." },
+        { "puncte": 1, "descriere": "O cerință rezolvată corect." },
+        { "puncte": 0, "descriere": "Nicio cerință rezolvată corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Găsește un cuvânt cu sens asemănător și unul cu sens opus, desparte corect în silabe și ordonează alfabetic cuvintele.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe.",
+        "S": "Rezolvă corect două cerințe.",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": ["4.1"],
+      "lectii": ["2-romana-sa-s-a-sau-s-au", "2-romana-intr-un-dintr-un"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Completează spațiile libere cu unul dintre cuvintele: sa, s-a, sau, s-au, într-o.\na) Bunicii ______ bucurat când a venit Andrei.\nb) Zmeul ______ ridicat deasupra livezii.\nc) Andrei și-a agățat zmeul în camera ______.\nd) Vrei să culegem roșii ______ ardei?\ne) Bunica a pus ouăle ______ cutie.",
+      "spatiu": 3,
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "a) s-au; b) s-a; c) sa; d) sau; e) într-o – toate cinci corecte." },
+        { "puncte": 4, "descriere": "Patru completări corecte." },
+        { "puncte": 3, "descriere": "Trei completări corecte." },
+        { "puncte": 2, "descriere": "Două completări corecte." },
+        { "puncte": 1, "descriere": "O completare corectă." },
+        { "puncte": 0, "descriere": "Nicio completare corectă sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 2 },
+      "descriptori": {
+        "FB": "Scrie corect toate ortogramele: sa/s-a, sau/s-au și într-o.",
+        "B": "Scrie corect patru dintre cele cinci completări.",
+        "S": "Scrie corect două sau trei completări.",
+        "I": "Scrie corect cel mult o completare."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": ["4.2"],
+      "lectii": ["2-romana-semnul-exclamarii", "2-romana-virgula", "2-romana-doua-puncte"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Scrie în fiecare căsuță semnul de punctuație potrivit: semnul întrebării (?), semnul exclamării (!), virgula (,) sau două puncte (:).\na) Unde ai pus coșul cu roșii□\nb) Vai, ce frumos zboară zmeul□\nc) În livadă cresc meri□ peri și pruni.\nd) Bunica l-a întrebat pe Andrei□\n– Ai dat apă cățelului?",
+      "spatiu": 2,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) ? (semnul întrebării); b) ! (semnul exclamării); c) , (virgula, la enumerare); d) : (două puncte, înainte de întrebarea bunicii) – toate patru corecte." },
+        { "puncte": 3, "descriere": "Trei semne puse corect." },
+        { "puncte": 2, "descriere": "Două semne puse corect." },
+        { "puncte": 1, "descriere": "Un semn pus corect." },
+        { "puncte": 0, "descriere": "Niciun semn pus corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Folosește corect semnul întrebării, semnul exclamării, virgula la enumerare și două puncte înaintea vorbirii unui personaj.",
+        "B": "Pune corect trei dintre cele patru semne de punctuație.",
+        "S": "Pune corect două semne de punctuație.",
+        "I": "Pune corect cel mult un semn de punctuație."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": ["3.2"],
+      "lectii": ["2-romana-textul-narativ-personaje", "2-romana-raspundem-in-scris"],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "Răspunde în scris, cu câte o propoziție.\na) De ce crezi că Andrei a agățat zmeul pe peretele camerei sale?\nb) Scrie un lucru pe care l-a învățat Andrei de la bunici în vacanță.",
+      "spatiu": 5,
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Se dau 3 puncte, câte unul pentru: idee potrivită la a), de exemplu: „Zmeul îi amintește de vara frumoasă petrecută la bunici.”; idee potrivită la b), de exemplu: „Andrei a învățat de la bunic să facă un zmeu.” (se acceptă și: să culeagă legume, să hrănească animalele); ambele răspunsuri scrise ca propoziții, cu literă mare la început și semn de punctuație la sfârșit. Toate trei criteriile sunt îndeplinite." },
+        { "puncte": 2, "descriere": "Două criterii îndeplinite: ambele idei sunt potrivite, dar scrierea are greșeli de majusculă sau de punctuație; sau o singură idee potrivită, scrisă corect." },
+        { "puncte": 1, "descriere": "O singură idee potrivită, scrisă fără literă mare sau fără semn de punctuație la sfârșit." },
+        { "puncte": 0, "descriere": "Nicio idee potrivită cu textul sau răspuns lipsă. Punctul pentru scriere se dă numai împreună cu o idee potrivită." }
+      ],
+      "praguri": { "FB": 3, "B": 2, "S": 1 },
+      "descriptori": {
+        "FB": "Explică de ce zmeul este important pentru Andrei și găsește în text un lucru învățat de la bunici, în propoziții scrise corect.",
+        "B": "Dă ambele răspunsuri, dar cu greșeli de scriere, sau dă un răspuns potrivit, scris corect.",
+        "S": "Dă un singur răspuns potrivit, cu greșeli de scriere.",
+        "I": "Nu dă niciun răspuns potrivit cu textul."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": ["4.2", "4.1"],
+      "lectii": ["2-romana-compunerea", "2-romana-pagina-caietului"],
+      "nivel": "rationament",
+      "tip": "redactare",
+      "cerinta": "Scrie o compunere de 4–6 propoziții cu titlul „O zi din vacanța mea”. Ajută-te de întrebări: Unde ai fost? Cu cine ai fost? Ce ai făcut? Ce ți-a plăcut cel mai mult?",
+      "spatiu": 10,
+      "max": 6,
+      "barem": [
+        { "puncte": 6, "descriere": "Criterii: titlul scris corect, pe mijlocul rândului – 1 punct; conținutul: răspunde la cel puțin trei dintre cele patru întrebări, cu idei legate între ele – 2 puncte (răspunde doar la una sau două întrebări – 1 punct); 4–6 propoziții – 1 punct; alineatul la începutul compunerii – 1 punct; scrierea corectă, cu majuscule și semne de punctuație, cu cel mult trei greșeli – 1 punct. Exemplu: „O zi din vacanța mea / Într-o zi de iulie, am mers la lac cu părinții mei. Tata a pregătit undițele. Eu și mama am adunat pietricele colorate. Seara am prins un pește mic și l-am dat înapoi în apă. Mi-a plăcut cel mai mult să privesc apusul de soare.” Toate criteriile sunt îndeplinite." },
+        { "puncte": 5, "descriere": "Cinci puncte după criterii (de exemplu, lipsește alineatul sau scrierea are mai mult de trei greșeli)." },
+        { "puncte": 4, "descriere": "Patru puncte după criterii (de exemplu, conținutul este bun, dar lipsesc titlul și alineatul)." },
+        { "puncte": 3, "descriere": "Trei puncte după criterii (de exemplu, răspunde doar la două întrebări, are titlu și alineat, dar sunt mai puțin de 4 propoziții și multe greșeli)." },
+        { "puncte": 2, "descriere": "Două puncte după criterii (de exemplu, răspunde la trei întrebări, dar fără titlu, fără alineat, cu mai puțin de 4 propoziții și multe greșeli)." },
+        { "puncte": 1, "descriere": "Un punct: una sau două propoziții potrivite temei, fără celelalte cerințe, sau doar titlul scris corect." },
+        { "puncte": 0, "descriere": "Textul nu are legătură cu tema sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 6, "B": 4, "S": 2 },
+      "descriptori": {
+        "FB": "Scrie o compunere cu titlu și alineat, de 4–6 propoziții legate între ele, care răspunde la întrebări, corect scrisă.",
+        "B": "Scrie o compunere potrivită temei, căreia îi lipsesc una sau două dintre cerințe (titlul, alineatul, numărul de propoziții) sau are mai multe greșeli.",
+        "S": "Scrie câteva propoziții potrivite temei, dar compunerea nu respectă cele mai multe dintre cerințe.",
+        "I": "Scrie cel mult o propoziție potrivită temei sau un text fără legătură cu tema."
+      }
+    }
+  ]
+}

@@ -22,6 +22,9 @@ export async function birouPagina({ params }) {
   const zile = Array.isArray(u?.usage) ? u.usage : u?.usage?.days || u?.usage?.perDay || [];
   const sesiuni = u ? (u.usage?.totals?.sessions ?? zile.reduce((t, z) => t + (z.sessions || 0), 0)) : null;
   const membri = m.members.filter((x) => x.active !== 0);
+  // registrul de intrări-ieșiri: termenele care se apropie apar aici (doar directorul și secretariatul)
+  const secretariat = ['secretariat', 'director', 'superadmin'].includes(info.role);
+  const reg = secretariat ? await api.get(`/orgs/${orgId}/registru`).catch(() => null) : null;
   return h('div', {},
     pageHead('🗂️ Biroul școlii', { sub: `${info.org.name} · ${ROLE_LABEL[info.role] || ''}. Aici găsiți licența, cifrele școlii, pontajul și documentele.` }),
     h('div', { class: 'tiles' },
@@ -35,6 +38,8 @@ export async function birouPagina({ params }) {
       h('b', { class: 'muted small' }, '🗂️ Biroul școlii:'),
       h('a', { class: 'btn btn-primary', href: `/scoala/${orgId}/pontaj`, 'data-link': '' }, '⏱️ Pontajul'),
       info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/documente-birou`, 'data-link': '' }, '🗄️ Documentele biroului') : null,
+      secretariat ? h('a', { class: 'btn', href: `/scoala/${orgId}/registru`, 'data-link': '' }, '📒 Registrul de intrări-ieșiri') : null,
+      secretariat ? h('a', { class: 'btn', href: `/scoala/${orgId}/adeverinte-elevi`, 'data-link': '' }, '📄 Adeverințe pentru elevi') : null,
       h('a', { class: 'btn', href: `/scoala/${orgId}/documente`, 'data-link': '' }, '📁 Documentele proiectului')),
     info.role !== 'proiect'
       ? h('div', { class: 'actions', style: { margin: '0 0 12px' } },
@@ -46,6 +51,15 @@ export async function birouPagina({ params }) {
           h('a', { class: 'btn', href: `/scoala/${orgId}/forexebug`, 'data-link': '' }, '📅 Forexebug'),
           h('a', { class: 'btn', href: `/scoala/${orgId}/salarii`, 'data-link': '' }, '💶 Salarii (EduSAL)'),
           h('a', { class: 'btn', href: `/scoala/${orgId}/rapoarte`, 'data-link': '' }, '📊 Rapoarte'))
+      : null,
+    reg && reg.termene.length
+      ? card('⏰ Termene din registru', table([
+          { label: 'Nr.', render: (t) => t.numar },
+          { label: 'De la', render: (t) => t.emitent },
+          { label: 'Conținutul', render: (t) => t.continut },
+          { label: 'Repartizat', render: (t) => t.repartizat || '—' },
+          { label: 'Termen', render: (t) => h('span', { class: t.depasit ? 'reg-depasit' : '' }, `${fmtDate(t.termen)}${t.depasit ? ' (a trecut)' : ''}`) },
+        ], reg.termene), [h('a', { class: 'btn btn-sm', href: `/scoala/${orgId}/registru`, 'data-link': '' }, '📒 Registrul')])
       : null,
     u && u.topClasses.length
       ? card('Cele mai active clase (30 de zile)', table([{ label: 'Clasa', render: (c) => c.name }, { label: 'Sesiuni', class: 'num', render: (c) => fmtNum(c.sessions) }], u.topClasses))

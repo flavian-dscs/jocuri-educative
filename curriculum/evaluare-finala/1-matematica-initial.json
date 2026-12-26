@@ -1,0 +1,440 @@
+{
+  "id": "1-matematica-initial",
+  "fel": "initial",
+  "clasa": 1,
+  "materie": "matematica",
+  "titlu": "Numere și jocuri la început de an",
+  "durata": 35,
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": [
+        "1.1"
+      ],
+      "lectii": [
+        "0-matematica-cifrele-0-9",
+        "0-matematica-numere-10-20",
+        "0-matematica-numere-20-31"
+      ],
+      "nivel": "cunoastere",
+      "tip": "completare",
+      "cerinta": "Ascultă numărul. Scrie-l cu cifre.\na) șapte: ______\nb) doisprezece: ______\nc) douăzeci: ______\nd) douăzeci și opt: ______",
+      "spatiu": 2,
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "a) 7; b) 12; c) 20; d) 28 – toate patru numerele scrise corect cu cifre (o cifră scrisă în oglindă, dar care se recunoaște, se primește)."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei numere scrise corect."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două numere scrise corect."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un număr scris corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun număr scris corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Scrie corect cu cifre toate cele patru numere auzite, până la 31.",
+        "B": "Scrie corect cu cifre trei dintre numerele auzite.",
+        "S": "Scrie corect cu cifre două numere, de obicei pe cele mai mici de 20.",
+        "I": "Scrie corect cu cifre cel mult un număr."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": [
+        "1.2",
+        "1.3"
+      ],
+      "lectii": [
+        "0-matematica-comparare-ordonare-0-10",
+        "0-matematica-numere-10-20",
+        "0-matematica-numere-20-31"
+      ],
+      "nivel": "cunoastere",
+      "tip": "completare",
+      "cerinta": "Completează.\na) Scrie vecinii numărului 9: ______ 9 ______\nb) Scrie vecinii numărului 20: ______ 20 ______\nc) Compară, scriind <, > sau =:   15 ___ 13\nd) Compară, scriind <, > sau =:   18 ___ 24",
+      "spatiu": 4,
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "a) 8 și 10; b) 19 și 21; c) 15 > 13; d) 18 < 24 – toate patru corecte. La a) și b), punctul se dă numai dacă ambii vecini sunt corecți și așezați la locul lor."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei cerințe rezolvate corect."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două cerințe rezolvate corect."
+        },
+        {
+          "puncte": 1,
+          "descriere": "O cerință rezolvată corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Nicio cerință rezolvată corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Scrie corect vecinii unui număr și compară corect numerele până la 31, folosind semnele < și >.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe despre vecini și comparare.",
+        "S": "Rezolvă corect două cerințe, de obicei vecinii numerelor.",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": [
+        "1.3"
+      ],
+      "lectii": [
+        "0-matematica-axa-numerelor-0-31"
+      ],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "a) Scrie numerele care lipsesc:   14, 15, ___, 17, ___\nb) Scrie numerele care lipsesc:   26, ___, 28, ___, 30\nc) Scrie numerele în ordine, de la cel mai mic la cel mai mare:   17, 4, 31, 22, 9\n______________________________",
+      "spatiu": 3,
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "a) 16 și 18; b) 27 și 29; c) 4, 9, 17, 22, 31 – toate trei cerințele corecte. Fiecare cerință primește punctul numai dacă toate numerele ei sunt corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două cerințe rezolvate corect."
+        },
+        {
+          "puncte": 1,
+          "descriere": "O cerință rezolvată corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Nicio cerință rezolvată corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 3,
+        "B": 2,
+        "S": 1
+      },
+      "descriptori": {
+        "FB": "Completează corect cele două șiruri de numere și ordonează crescător cinci numere până la 31.",
+        "B": "Rezolvă corect două dintre cele trei cerințe de ordonare.",
+        "S": "Rezolvă corect o singură cerință, de obicei un șir de numere consecutive.",
+        "I": "Nu completează corect niciun șir și nu ordonează numerele."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": [
+        "1.4"
+      ],
+      "lectii": [
+        "0-matematica-adunarea-0-10",
+        "0-matematica-scaderea-0-10",
+        "0-matematica-adunare-scadere-0-31-fara"
+      ],
+      "nivel": "aplicare",
+      "tip": "exercitii",
+      "cerinta": "Calculează. Poți să numeri pe degete sau cu bețișoare.\na) 4 + 3 = ______\nb) 9 − 5 = ______\nc) 12 + 3 = ______\nd) 16 − 2 = ______\ne) 20 + 5 = ______\nf) 27 − 4 = ______",
+      "spatiu": 3,
+      "max": 6,
+      "barem": [
+        {
+          "puncte": 6,
+          "descriere": "a) 7; b) 4; c) 15; d) 14; e) 25; f) 23 – toate șase rezultatele corecte (câte un punct pentru fiecare rezultat corect)."
+        },
+        {
+          "puncte": 5,
+          "descriere": "Cinci rezultate corecte."
+        },
+        {
+          "puncte": 4,
+          "descriere": "Patru rezultate corecte."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei rezultate corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două rezultate corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un rezultat corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun rezultat corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 6,
+        "B": 4,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Adună și scade corect 1–5 unități, până la 31, în toate cele șase exerciții.",
+        "B": "Calculează corect patru sau cinci exerciții.",
+        "S": "Calculează corect două sau trei exerciții, de obicei cele până la 10.",
+        "I": "Calculează corect cel mult un exercițiu."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": [
+        "5.2",
+        "1.6",
+        "6.3"
+      ],
+      "lectii": [
+        "0-matematica-probleme-1-5",
+        "0-matematica-bancnotele-1-5-10-lei"
+      ],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "cerinta": "Rezolvă problemele. Scrie calculul și răspunsul.\na) Ioana are o bancnotă de 10 lei și o bancnotă de 5 lei. Câți lei are Ioana în total?\nb) Pe o creangă stau 9 vrăbii. Zboară 4 vrăbii. Câte vrăbii rămân pe creangă?",
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "a) 10 + 5 = 15 (lei); b) 9 − 4 = 5 (vrăbii). La fiecare problemă: 2 puncte pentru operația potrivită cu rezultatul corect; 1 punct pentru operația potrivită cu rezultat greșit sau pentru rezultatul corect fără calcul. Ambele probleme sunt rezolvate complet."
+        },
+        {
+          "puncte": 3,
+          "descriere": "O problemă rezolvată complet și la cealaltă doar operația potrivită (rezultat greșit) sau doar rezultatul corect, fără calcul."
+        },
+        {
+          "puncte": 2,
+          "descriere": "O singură problemă rezolvată complet, cealaltă greșită sau lipsă; sau la ambele probleme doar câte 1 punct (operația potrivită cu rezultat greșit sau rezultatul fără calcul)."
+        },
+        {
+          "puncte": 1,
+          "descriere": "La o singură problemă, operația potrivită cu rezultat greșit sau rezultatul corect fără calcul."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Operații nepotrivite la ambele probleme sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Alege corect adunarea și scăderea, calculează corect și rezolvă ambele probleme, inclusiv cea cu bani.",
+        "B": "Rezolvă complet o problemă și o alege corect pe cealaltă, dar greșește calculul sau nu scrie operația.",
+        "S": "Rezolvă complet o singură problemă sau găsește operația potrivită la ambele, fără rezultate corecte.",
+        "I": "Nu găsește operația potrivită la nicio problemă."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": [
+        "2.2"
+      ],
+      "lectii": [
+        "0-matematica-figuri-plane",
+        "0-matematica-corpuri"
+      ],
+      "nivel": "aplicare",
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare obiect cu forma cu care seamănă.",
+      "perechi": [
+        [
+          "portocala",
+          "sfera"
+        ],
+        [
+          "cubul de gheață",
+          "cubul"
+        ],
+        [
+          "cărămida",
+          "cuboidul"
+        ],
+        [
+          "farfuria (privită de sus)",
+          "cercul"
+        ]
+      ],
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "Toate patru legăturile corecte: portocala – sfera; cubul de gheață – cubul; cărămida – cuboidul; farfuria – cercul."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei legături corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două legături corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "O legătură corectă."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Nicio legătură corectă sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Recunoaște în obiecte cunoscute toate cele patru forme: sfera, cubul, cuboidul și cercul.",
+        "B": "Recunoaște corect trei forme.",
+        "S": "Recunoaște corect două forme.",
+        "I": "Recunoaște corect cel mult o formă."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": [
+        "6.2",
+        "3.1"
+      ],
+      "lectii": [
+        "0-matematica-zilele-saptamanii",
+        "0-matematica-conditii-de-viata",
+        "0-matematica-simturile"
+      ],
+      "nivel": "cunoastere",
+      "tip": "adevarat-fals",
+      "cerinta": "Ascultă propozițiile. Încercuiește A dacă este adevărat. Încercuiește F dacă nu este adevărat.",
+      "afirmatii": [
+        {
+          "text": "Săptămâna are 7 zile.",
+          "corect": true
+        },
+        {
+          "text": "După luni urmează miercuri.",
+          "corect": false
+        },
+        {
+          "text": "Plantele au nevoie de apă și de lumină ca să crească.",
+          "corect": true
+        },
+        {
+          "text": "Omul are numai trei simțuri.",
+          "corect": false
+        }
+      ],
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "A, F, A, F: toate patru răspunsurile corecte (câte un punct pentru fiecare răspuns corect)."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei răspunsuri corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două răspunsuri corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect, ambele litere încercuite la fiecare propoziție sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Știe zilele săptămânii și ordinea lor, ce le trebuie plantelor ca să crească și că omul are cinci simțuri.",
+        "B": "Stabilește corect trei dintre cele patru propoziții.",
+        "S": "Stabilește corect două propoziții.",
+        "I": "Stabilește corect cel mult o propoziție."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": [
+        "3.1",
+        "1.5"
+      ],
+      "lectii": [
+        "0-matematica-modele-repetitive",
+        "0-matematica-adunari-repetate"
+      ],
+      "nivel": "rationament",
+      "tip": "completare",
+      "cerinta": "Descoperă regula. Scrie ce urmează.\na) 2, 4, 6, ______, ______\nb) 10, 9, 8, ______, ______\nc) roșu, albastru, albastru, roșu, albastru, albastru, ______\nd) cerc, pătrat, triunghi, cerc, pătrat, ______",
+      "spatiu": 4,
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "a) 8, 10; b) 7, 6; c) roșu; d) triunghi – toate patru șirurile continuate corect. La a) și b), punctul se dă numai dacă ambele numere sunt corecte."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei șiruri continuate corect."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două șiruri continuate corect."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un șir continuat corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun șir continuat corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Descoperă regula în toate cele patru șiruri (numărare din 2 în 2, numărare înapoi, culori și forme care se repetă) și le continuă corect.",
+        "B": "Descoperă regula și continuă corect trei șiruri.",
+        "S": "Descoperă regula și continuă corect două șiruri.",
+        "I": "Continuă corect cel mult un șir."
+      }
+    }
+  ]
+}

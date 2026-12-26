@@ -2,6 +2,13 @@
 
 Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul lucrurilor de făcut.
 
+## 🙋 Lista lui Flavian: ce are de făcut și de cerut (notat pe 25.12.2026)
+- [ ] Flavian o să ceară o listă cu tot ce are el de făcut sau de cerut altora („o să îți cer o listă cu ce am eu de făcut / de
+  cerut”). Când o cere, o adunăm din toate punctele „Flavian…”, „de făcut” și „arătat unui director / unei învățătoare” din
+  acest fișier, grupată pe: de trimis, de verificat, de arătat cuiva, de hotărât, de făcut pe 11 ianuarie.
+- [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
+  cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
+
 ## 📣 Planul de marketing (cerut pe 25 decembrie 2026, pornim pe 11 ianuarie 2027)
 - Documentul: „Planul de marketing sKOOLplay, din 11 ianuarie 2027” (https://claude.ai/artifact/1dVKDieLPKH9TwP7qEJiYA).
 - Decizii propuse: intrăm prin învățătoare (45 de zile gratuit), reclame 3.000 lei/lună în ian–feb ca test, campania mare în aug–sep;
@@ -21,12 +28,12 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   1. Evaluarea Națională II și IV: antrenament (teste originale, barem, raport pe itemi) gata pe 12.02.2027; după proba reală
      (punctaje pe itemi după Caietul cadrului didactic al școlii, ciorna PII, proces-verbal pentru părinți, raportul școlii) gata pe 12.03.2027.
      Sursa: metodologia EN II-IV-VI (OME 6.405/2025): II = 3 teste × 45 min, IV = 2 teste × 60 min.
-     - [x] 1a, partea de aplicație (v132, încă nepublicată): pagina „🎯 Evaluarea Națională” (II și IV), câte 4 teste originale pe
+     - [x] 1a, partea de aplicație (v132, publicată pe 25.12.2026): pagina „🎯 Evaluarea Națională” (II și IV), câte 4 teste originale pe
        probă (20 de teste), broșura și baremul de tipărit, punctajele pe itemi, raportul pe itemi, arii și elevi, fișele pentru
        părinți, raportul clasei, manualul, școala demo.
      - [ ] 1a, de făcut: testele citite de o învățătoare de a II-a și una de a IV-a (le corectăm după observațiile lor).
      - [ ] Decizie: testele se dau pe hârtie, cum se dă și EN; varianta pe tabletă pentru itemii închiși rămâne pentru mai târziu.
-     - [x] 1b, partea de aplicație (tot în v132, încă nepublicată): fila „🏁 După Evaluarea Națională”: structura fiecărei probe
+     - [x] 1b, partea de aplicație (tot în v132, publicată pe 25.12.2026): fila „🏁 După Evaluarea Națională”: structura fiecărei probe
        trecută de învățător din Caietul cadrului didactic (preluabilă de la altă clasă), punctajele din fișele de evaluare,
        raportul clasei, tabelul punctajelor, ciorna PII pe arii (remediere / consolidare / aprofundare, reguli fixe), PII final,
        bifa „părinte informat” și procesul-verbal, raportul școlii pentru director („🏁 Raportul EN”), manualul, școala demo.
@@ -40,7 +47,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
        prima predare a unui test; cronometrul doar anunță sfârșitul timpului (nu închide testul); timpul testului nu intră
        în limita zilnică.
   2. Raportul anual de la CP (structura din Anexa 1 a metodologiei, 4 domenii, 3 niveluri pe competență) gata pe 09.04.2027.
-     - [x] Partea de aplicație (tot în v132, încă nepublicată): pagina „📋 Raportul anual (CP)”, tabelul elev × competență pe
+     - [x] Partea de aplicație (tot în v132, publicată pe 25.12.2026): pagina „📋 Raportul anual (CP)”, tabelul elev × competență pe
        domenii, propunerile din răspunsurile la lecțiile de CP (de la 10 răspunsuri; ≥75% I, 50–74% S, sub 50% N), 15 competențe
        doar din observație (👁), confirmare pe coloană/domeniu, raportul copilului cu punctele tari și aspectele de remediat,
        final doar cu toate cele 49 de bife, bifa „comunicat”, tipărirea A4 pe structura anexei, manualul, școala demo.
@@ -54,20 +61,49 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
      - [x] Raportul final ajunge la părinte (Flavian, 25.12: „Da, ajunge”): **📤 Trimite**, apoi părintele îl vede în pagina
        părinților și în aplicația pentru familii și îl tipărește. Copilul nu-l vede în aplicația lui.
   3. Evaluarea finală (14 perechi clasă × materie, I–IV) gata pe 07.05.2027; evaluarea inițială gata pe 30.07.2027.
-     - [x] 3a, partea de aplicație (tot în v132, încă nepublicată; Flavian, 25.12: „după ce termini treci la modulul 3a”):
+     - [x] 3a, partea de aplicație (tot în v132, publicată pe 25.12.2026; Flavian, 25.12: „după ce termini treci la modulul 3a”):
        pagina „📝 Evaluarea finală” (I–IV), 14 teste finale originale cu matrice de specificații, barem, descriptori FB/B/S/I pe
        item, tabelul elev × item, calificativul propus și confirmat, analiza rezultatelor cu măsurile, tipărirea, manualul,
        școala demo. Textele competențelor din programele oficiale (edums.ro) în `curriculum/competente/`.
      - [ ] De făcut 3a: testele citite de câte o învățătoare la fiecare clasă (I–IV), ca la EN.
-     - [ ] Decizii 3a (ale noastre, de confirmat): calificativul propus = media descriptorilor pe itemi (FB 4 … I 1; de la 3,5
+     - [x] Decizii 3a (confirmate de Flavian pe 25.12.2026: „rămânem la regula de acum”; alternativele discutate: procent din punctaj, predominant, prag minim, pe competențe, fără propunere): calificativul propus = media descriptorilor pe itemi (FB 4 … I 1; de la 3,5
        FB, 2,5 B, 1,5 S); un item fără răspuns = I; pragurile descriptorilor scrise pe fiecare item; ponderea unei competențe =
        punctele itemilor ei, împărțite egal când un item are mai multe competențe; testele se dau pe hârtie (varianta pe
        tabletă mai târziu); un singur test final pe clasă și materie; calificativele nu intră singure în catalog; durata 40 de
        minute la clasa I, 45 la II–IV. Competența 3.3 de la educație civică e opțională în programă.
-     - [ ] 3b, evaluarea inițială: aceleași pagini cu `fel: "initial"` (testele din achizițiile anului trecut), comparația
-       inițial–final pe competențe și legătura cu evaluarea inițială de la învățarea remedială.
+     - [x] 3b, evaluarea inițială (v133; Flavian, 25.12: „începe cu 3b și apoi pune totul pe live”): 10 teste inițiale originale
+       din materia anului trecut (română și matematică la I–IV; științe și educație civică la a IV-a), comparația inițial → final
+       pe clasă și materie, legătura cu grupele ÎR, comparația în raportul învățării, școala demo.
+     - [x] Decizii 3b (ale noastre): fără test inițial la materiile care încep în acel an (istorie, geografie la a IV-a; științe și
+       educație civică la a III-a); la clasa I testul e din clasa pregătitoare și învățătorul citește cerințele; comparația pe
+       competențe generale doar când programele au aceleași competențe generale (nu între a II-a și a III-a); un elev „a urcat”
+       când calificativul final e mai mare decât cel inițial (confirmat sau, până la confirmare, propus); elevii cu I la română și
+       matematică sunt doar propuși pentru ÎR, decizia e a învățătorului.
+     - [ ] De făcut 3b: testele inițiale citite de câte o învățătoare la fiecare clasă, odată cu cele finale.
   4. Secretariat: registrul de intrări-ieșiri (coloanele după registrul școlii) și adeverințe de elev; fără CNP salvat; gata pe 21.05.2027.
+     - [x] 4, partea de aplicație (v133, publicată pe 26.12.2026; Flavian, 25.12: „trecem la pct 4”): 📒 Registrul de intrări-ieșiri
+       (numere continue pe an, primul număr de pe registrul de hârtie, ordinea zilelor, legătura cu răspunsul și cu documentul
+       scanat, termenele pe registru și pe Panoul biroului, căutare, tipărire pe lună/an, Excel, anulare cu motiv) și 📄 Adeverințe
+       pentru elevi (de elev, de frecvență, pentru transport sau textul școlii; toată clasa deodată; număr din registru și cod
+       `AE-…` verificabil fără date despre elev; CNP-ul, data nașterii și domiciliul doar la tipărire). Doar directorul și
+       secretariatul. Teste în `test/secretariat.test.js`; date în școala demo (contul de secretariat „Mirela Ionescu”).
+     - [x] Decizii 4 (ale noastre, de confirmat cu o școală): modelele de adeverință sunt ale aplicației, nu formulare oficiale;
+       numerotarea pe an calendaristic; la un rând se pot schimba toate în afară de număr, dată și tip; la rândul unei adeverințe
+       rămân și emitentul și conținutul; cel mult 40 de adeverințe deodată; nimic nu se șterge.
+     - [ ] De făcut 4: Flavian trimite un model de adeverință (și, dacă are, registrul) de la o școală (25.12: „pune pe listă cu
+       adeverința model, ca să îți trimit”); după el potrivim textele modelelor și coloanele registrului.
+     - Nu facem: acte de studii, adeverințe pentru personal (doar după EduSAL, dacă se cere), importul din SIIIR (doar cu
+       documentația oficială).
   5. Raportul învățării pentru director (intern + pentru inspectorat, fără nume, grupuri sub 5 ascunse) gata pe 11.06.2027.
+     - [x] 5, partea de aplicație (v133, publicată pe 26.12.2026; Flavian, 25.12: „hai cu punctul 5”): 🧭 Raportul învățării, pe
+       modul sau pe an; forma pentru consiliu și forma pentru inspectorat (fără nume, „sub 5”, fără activitatea cadrelor);
+       măsurile rescrise de director; număr din registru; tipărire A4 și Excel; învățătorul vede doar clasele lui. Teste în
+       `test/raport-invatare.test.js`.
+     - [x] Decizii 5 (ale noastre): la evaluarea finală se raportează calificativele confirmate, iar până la confirmare cele
+       propuse, cu mențiunea câte sunt neconfirmate; competențele slabe vin din evaluarea finală, altfel din unitățile cu cel
+       puțin 20 de răspunsuri; activitatea cadrelor în ordine alfabetică, fără punctaj; „sub 5” se aplică oricărui număr de
+       copii între 1 și 4, nu și lui 0; comparația inițial–final se adaugă cu 3b.
+     - [ ] De făcut 5: arătat unui director (forma și secțiunile), înainte de primul consiliu.
 - [ ] Ce i-am cerut lui Flavian: o învățătoare de a II-a și una de a IV-a care să citească testele EN; registrul și un model de adeverință
   de la o școală parteneră; dacă adăugăm și raportul de la clasa I (Anexa 2).
 - [ ] Mai târziu: planificarea calendaristică (pentru septembrie 2027), calendarul directorului, dosarul pentru evaluare și RAEI,

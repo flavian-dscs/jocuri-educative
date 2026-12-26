@@ -29,6 +29,8 @@ import { raportCpPagina } from './views/raport-cp.js';
 import { evaluareFinalaPagina } from './views/evaluare-finala.js';
 import { primiiPagina, documentePagina } from './views/primii.js';
 import { birouPagina, pontajPagina, documenteBirouPagina } from './views/birou.js';
+import { registruPagina, adeverinteElevPagina } from './views/secretariat.js';
+import { raportInvatarePagina } from './views/raport-invatare.js';
 import { pcoPagina } from './views/pco.js';
 import { alopPagina } from './views/alop.js';
 import { cabPagina } from './views/cab.js';
@@ -98,7 +100,10 @@ const routes = [
   ['/scoala/:orgId/rapoarte', rapoartePagina],
   ['/scoala/:orgId/documente', documentePagina],
   ['/scoala/:orgId/documente-birou', documenteBirouPagina],
+  ['/scoala/:orgId/registru', registruPagina],
+  ['/scoala/:orgId/adeverinte-elevi', adeverinteElevPagina],
   ['/scoala/:orgId/raport-ir', raportIrPagina],
+  ['/scoala/:orgId/raport-invatare', raportInvatarePagina],
   ['/scoala/:orgId/raport-en', raportEnPagina],
   ['/clasa/:id', classroom.classPage],
   ['/clasa/:id/joaca/:gameId', classroom.playPage],
@@ -476,6 +481,8 @@ function layout(main, path, routeOrgId) {
                 navLink(`${base}/birou`, '🏠', 'Panoul biroului'),
                 navLink(`${base}/pontaj`, '⏱️', 'Pontaj'),
                 role !== 'proiect' ? navLink(`${base}/documente-birou`, '🗄️', 'Documentele biroului') : null,
+                role === 'secretariat' ? navLink(`${base}/registru`, '📒', 'Registrul de intrări-ieșiri') : null,
+                role === 'secretariat' ? navLink(`${base}/adeverinte-elevi`, '📄', 'Adeverințe pentru elevi') : null,
               ]),
               role !== 'proiect' ? grupContabilitate() : null,
               navLink(`${base}/documente`, '📁', 'Documentele proiectului'),
@@ -491,12 +498,15 @@ function layout(main, path, routeOrgId) {
               navLink(`${base}/primii`, '🎯', 'PRIMII'),
               isAdmin ? navLink(`${base}/raport-ir`, '📈', 'Raportul ÎR') : null,
               isAdmin ? navLink(`${base}/raport-en`, '🏁', 'Raportul EN') : null,
+              navLink(`${base}/raport-invatare`, '🧭', 'Raportul învățării'),
               isAdmin ? navLink(`${base}/jurnal`, '📜', 'Jurnal') : null,
               // profesorii: doar pontajul și plata cu ora (un singur link în grup = linkul simplu, fără titlu)
               grup('birou', '🗂️', 'Biroul școlii', [
                 isAdmin ? navLink(`${base}/birou`, '🏠', 'Panoul biroului') : null,
                 navLink(`${base}/pontaj`, '⏱️', 'Pontaj'),
                 isAdmin ? navLink(`${base}/documente-birou`, '🗄️', 'Documentele biroului') : null,
+                isAdmin ? navLink(`${base}/registru`, '📒', 'Registrul de intrări-ieșiri') : null,
+                isAdmin ? navLink(`${base}/adeverinte-elevi`, '📄', 'Adeverințe pentru elevi') : null,
               ]),
               isAdmin ? grupContabilitate() : grup('contabilitate', '💼', 'Contabilitate', [navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora')]),
             ]),
@@ -623,7 +633,7 @@ function meniuClasa(orgId, path, navLink) {
       navLink(`${b}/bilet`, '🎟️', 'Bilet de ieșire'),
       navLink(`${b}/teste`, '📋', 'Teste de unitate'),
       c && [2, 4].includes(c.grade) ? navLink(`${b}/evaluare-nationala`, '🎯', 'Evaluarea Națională') : null,
-      c && c.grade >= 1 && c.grade <= 4 ? navLink(`${b}/evaluare-finala`, '📝', 'Evaluarea finală') : null,
+      c && c.grade >= 1 && c.grade <= 4 ? navLink(`${b}/evaluare-finala`, '📝', 'Evaluări (inițială, finală)') : null,
       navLink(`${b}/provocarea-zilei`, '🔥', 'Provocarea zilei'),
       navLink(`${b}/harta`, '🗺️', 'Harta clasei'),
       navLink(`${b}/diplome`, '🏆', 'Diplome'),

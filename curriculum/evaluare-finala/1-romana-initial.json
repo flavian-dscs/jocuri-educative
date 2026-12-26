@@ -1,0 +1,501 @@
+{
+  "id": "1-romana-initial",
+  "fel": "initial",
+  "clasa": 1,
+  "materie": "romana",
+  "titlu": "Ana pleacă la școală",
+  "durata": 35,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Spre școală",
+      "autor": "",
+      "paragrafe": [
+        "Ana merge la școală. Are un ghiozdan nou, roșu.",
+        "În ghiozdan are o carte și un penar.",
+        "Pe drum, Ana vede un cățel."
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": [
+        "1.2"
+      ],
+      "lectii": [
+        "0-romana-cine-ce-unde-cum"
+      ],
+      "nivel": "cunoastere",
+      "tip": "alegere-multipla",
+      "text": "t1",
+      "cerinta": "Ascultă textul „Spre școală”. Învățătorul îl citește de două ori. Încercuiește răspunsul corect.",
+      "intrebari": [
+        {
+          "text": "Unde merge Ana?",
+          "variante": [
+            "la școală",
+            "la bunica",
+            "în parc"
+          ],
+          "corect": 0
+        },
+        {
+          "text": "Ce culoare are ghiozdanul?",
+          "variante": [
+            "verde",
+            "roșu",
+            "albastru"
+          ],
+          "corect": 1
+        },
+        {
+          "text": "Ce vede Ana pe drum?",
+          "variante": [
+            "o pisică",
+            "o vrabie",
+            "un cățel"
+          ],
+          "corect": 2
+        }
+      ],
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "Toate trei răspunsurile corecte: „la școală”; „roșu”; „un cățel”."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două răspunsuri corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect, mai multe variante încercuite la fiecare întrebare sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 3,
+        "B": 2,
+        "S": 1
+      },
+      "descriptori": {
+        "FB": "Reține din textul ascultat toate cele trei informații cerute (unde merge Ana, culoarea ghiozdanului, ce vede pe drum).",
+        "B": "Reține din textul ascultat două dintre cele trei informații cerute.",
+        "S": "Reține din textul ascultat o singură informație cerută.",
+        "I": "Nu reține din textul ascultat nicio informație cerută."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": [
+        "1.1"
+      ],
+      "lectii": [
+        "0-romana-despre-ce-este-vorba"
+      ],
+      "nivel": "cunoastere",
+      "tip": "adevarat-fals",
+      "text": "t1",
+      "cerinta": "Ascultă propozițiile. Încercuiește A dacă este adevărat. Încercuiește F dacă nu este adevărat.",
+      "afirmatii": [
+        {
+          "text": "Ghiozdanul Anei este nou.",
+          "corect": true
+        },
+        {
+          "text": "Ana are în ghiozdan o minge.",
+          "corect": false
+        },
+        {
+          "text": "În ghiozdan este un penar.",
+          "corect": true
+        }
+      ],
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "A, F, A: toate trei răspunsurile corecte (câte un punct pentru fiecare răspuns corect)."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două răspunsuri corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un răspuns corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun răspuns corect, ambele litere încercuite la fiecare propoziție sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 3,
+        "B": 2,
+        "S": 1
+      },
+      "descriptori": {
+        "FB": "Stabilește corect, după textul ascultat, dacă toate cele trei propoziții sunt adevărate sau nu.",
+        "B": "Stabilește corect două dintre cele trei propoziții.",
+        "S": "Stabilește corect o singură propoziție.",
+        "I": "Nu stabilește corect nicio propoziție."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": [
+        "1.3"
+      ],
+      "lectii": [
+        "0-romana-sunetul-initial",
+        "0-romana-sunetul-final"
+      ],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Ascultă cuvântul. Scrie litera potrivită.\nCu ce sunet începe cuvântul?\na) SOARE: ___\nb) LUNĂ: ___\nCu ce sunet se termină cuvântul?\nc) NOR: ___\nd) BALON: ___",
+      "spatiu": 2,
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "a) S; b) L; c) R; d) N – toate patru literele corecte (se primește litera mare sau mică de tipar, sau de mână, dacă se recunoaște)."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei litere corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două litere corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "O literă corectă."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Nicio literă corectă sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Recunoaște sunetul de la începutul și de la sfârșitul cuvintelor și scrie corect litera pentru toate cele patru cuvinte.",
+        "B": "Recunoaște sunetul cerut și scrie litera corectă pentru trei cuvinte.",
+        "S": "Recunoaște sunetul cerut și scrie litera corectă pentru două cuvinte.",
+        "I": "Recunoaște sunetul cerut pentru cel mult un cuvânt."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": [
+        "1.3"
+      ],
+      "lectii": [
+        "0-romana-silabe",
+        "0-romana-una-doua-trei-silabe"
+      ],
+      "nivel": "aplicare",
+      "tip": "exercitii",
+      "cerinta": "Bate din palme și desparte cuvântul în silabe. Trage o liniuță între silabe. În paranteză, scrie câte silabe are.\na) URS ( ___ )\nb) RAȚĂ ( ___ )\nc) PĂPUȘĂ ( ___ )\nd) MAȘINĂ ( ___ )",
+      "spatiu": 4,
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "a) URS (1); b) RA-ȚĂ (2); c) PĂ-PU-ȘĂ (3); d) MA-ȘI-NĂ (3) – toate patru corecte. Un cuvânt primește punctul dacă numărul silabelor este corect și liniuțele, dacă sunt trase, sunt puse corect."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei cuvinte corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două cuvinte corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un cuvânt corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun cuvânt corect sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Desparte corect în silabe toate cele patru cuvinte și spune câte silabe are fiecare.",
+        "B": "Desparte corect în silabe trei cuvinte.",
+        "S": "Desparte corect în silabe două cuvinte.",
+        "I": "Desparte corect în silabe cel mult un cuvânt."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": [
+        "3.1"
+      ],
+      "lectii": [
+        "0-romana-litere-tipar-vocale",
+        "0-romana-litere-tipar-consoane-1",
+        "0-romana-litere-tipar-consoane-2"
+      ],
+      "nivel": "cunoastere",
+      "tip": "potrivire",
+      "cerinta": "Citește cuvântul scris cu litere mari. Unește-l cu același cuvânt scris cu litere mici.",
+      "perechi": [
+        [
+          "CAL",
+          "cal"
+        ],
+        [
+          "LAC",
+          "lac"
+        ],
+        [
+          "SAC",
+          "sac"
+        ],
+        [
+          "NOR",
+          "nor"
+        ]
+      ],
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "Toate patru legăturile corecte: CAL – cal; LAC – lac; SAC – sac; NOR – nor."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei legături corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două legături corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "O legătură corectă."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Nicio legătură corectă sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Recunoaște toate cele patru cuvinte scrise cu litere mari și cu litere mici de tipar.",
+        "B": "Recunoaște trei cuvinte scrise cu litere mari și cu litere mici de tipar.",
+        "S": "Recunoaște două cuvinte scrise cu litere mari și cu litere mici de tipar.",
+        "I": "Recunoaște cel mult un cuvânt."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": [
+        "1.3",
+        "2.1"
+      ],
+      "lectii": [
+        "0-romana-rime"
+      ],
+      "nivel": "aplicare",
+      "tip": "potrivire",
+      "cerinta": "Spune cuvintele cu voce tare. Unește cuvintele care rimează.",
+      "perechi": [
+        [
+          "CASĂ",
+          "MASĂ"
+        ],
+        [
+          "FLOARE",
+          "SOARE"
+        ],
+        [
+          "CĂȚEL",
+          "VIȚEL"
+        ],
+        [
+          "PISICĂ",
+          "FURNICĂ"
+        ]
+      ],
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "Toate patru legăturile corecte: CASĂ – MASĂ; FLOARE – SOARE; CĂȚEL – VIȚEL; PISICĂ – FURNICĂ."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei legături corecte."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două legături corecte."
+        },
+        {
+          "puncte": 1,
+          "descriere": "O legătură corectă."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Nicio legătură corectă sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Găsește perechea care rimează pentru toate cele patru cuvinte.",
+        "B": "Găsește perechea care rimează pentru trei cuvinte.",
+        "S": "Găsește perechea care rimează pentru două cuvinte.",
+        "I": "Găsește perechea care rimează pentru cel mult un cuvânt."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": [
+        "1.1"
+      ],
+      "lectii": [
+        "0-romana-ghicitori"
+      ],
+      "nivel": "rationament",
+      "tip": "alegere-multipla",
+      "cerinta": "Ascultă ghicitoarea. Încercuiește răspunsul.",
+      "intrebari": [
+        {
+          "text": "Are blăniță moale, toarce și prinde șoareci. Cine este?",
+          "variante": [
+            "câinele",
+            "pisica",
+            "vaca"
+          ],
+          "corect": 1
+        },
+        {
+          "text": "Crește în pom. Toamna e roșu sau galben. Îl mâncăm cu poftă. Ce este?",
+          "variante": [
+            "frunza",
+            "ploaia",
+            "mărul"
+          ],
+          "corect": 2
+        },
+        {
+          "text": "Strălucește sus pe cer, ziua. Ne dă lumină și căldură. Ce este?",
+          "variante": [
+            "soarele",
+            "luna",
+            "norul"
+          ],
+          "corect": 0
+        }
+      ],
+      "max": 3,
+      "barem": [
+        {
+          "puncte": 3,
+          "descriere": "Toate trei ghicitorile rezolvate: „pisica”; „mărul”; „soarele”."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două ghicitori rezolvate corect."
+        },
+        {
+          "puncte": 1,
+          "descriere": "O ghicitoare rezolvată corect."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Nicio ghicitoare rezolvată, mai multe variante încercuite la fiecare ghicitoare sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 3,
+        "B": 2,
+        "S": 1
+      },
+      "descriptori": {
+        "FB": "Leagă indiciile din fiecare ghicitoare și descoperă toate cele trei răspunsuri.",
+        "B": "Descoperă răspunsul la două ghicitori.",
+        "S": "Descoperă răspunsul la o singură ghicitoare.",
+        "I": "Nu descoperă răspunsul la nicio ghicitoare."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": [
+        "4.2",
+        "4.1",
+        "1.3"
+      ],
+      "lectii": [
+        "0-romana-locul-cuvintelor",
+        "0-romana-propozitia-cuvinte",
+        "0-romana-desenam-litere-tipar",
+        "0-romana-etichete"
+      ],
+      "nivel": "rationament",
+      "tip": "completare",
+      "cerinta": "a) Așază cuvintele în ordine, ca să spună ceva. Scrie propoziția cu litere de tipar.\nARE     MINGE     ANA     O\n________________________________\nb) Câte cuvinte are propoziția? ___\nc) Scrie prenumele tău cu litere de tipar: ______________",
+      "spatiu": 4,
+      "max": 4,
+      "barem": [
+        {
+          "puncte": 4,
+          "descriere": "Se dau 4 puncte, câte unul pentru: cuvintele sunt așezate într-o ordine cu înțeles („ANA ARE O MINGE”; se primește și „O MINGE ARE ANA”); toate cele patru cuvinte sunt scrise, cu literele lor, cu litere de tipar care se recunosc; la b) scrie 4; la c) își scrie prenumele cu litere de tipar care se recunosc. Toate patru criteriile sunt îndeplinite."
+        },
+        {
+          "puncte": 3,
+          "descriere": "Trei criterii îndeplinite (de exemplu, propoziția este corectă și prenumele este scris, dar numără greșit cuvintele)."
+        },
+        {
+          "puncte": 2,
+          "descriere": "Două criterii îndeplinite (de exemplu, copiază corect cuvintele, dar nu în ordinea cu înțeles, își scrie prenumele, dar numără greșit cuvintele)."
+        },
+        {
+          "puncte": 1,
+          "descriere": "Un singur criteriu îndeplinit."
+        },
+        {
+          "puncte": 0,
+          "descriere": "Niciun criteriu îndeplinit sau răspuns lipsă."
+        }
+      ],
+      "praguri": {
+        "FB": 4,
+        "B": 3,
+        "S": 2
+      },
+      "descriptori": {
+        "FB": "Ordonează cuvintele într-o propoziție cu înțeles, o scrie cu litere de tipar, numără cuvintele și își scrie prenumele.",
+        "B": "Rezolvă trei dintre cele patru cerințe (ordinea cuvintelor, scrierea lor, numărarea, prenumele).",
+        "S": "Rezolvă două dintre cele patru cerințe, de obicei copierea cuvintelor și scrierea prenumelui.",
+        "I": "Rezolvă cel mult o cerință."
+      }
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "id": "4-matematica-initial",
+  "fel": "initial",
+  "clasa": 4,
+  "materie": "matematica",
+  "titlu": "Toamna în livada bunicilor",
+  "durata": 45,
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": ["2.1"],
+      "lectii": ["3-matematica-numere-0-10000", "3-matematica-ordine-cifre-descompunere"],
+      "nivel": "cunoastere",
+      "tip": "completare",
+      "cerinta": "Completează:\na) Scrie cu cifre numărul patru mii două sute treizeci: ______\nb) Scrie cu litere numărul 5 017: ______\nc) 3 000 + 60 + 8 = ______\nd) Descompune numărul: 6 925 = ______ + ______ + ______ + ______",
+      "spatiu": 4,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) 4 230; b) cinci mii șaptesprezece; c) 3 068; d) 6 000 + 900 + 20 + 5: toate patru răspunsurile corecte (câte un punct pentru fiecare). La b) se acceptă greșeli mărunte de ortografie dacă numărul se citește corect." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Scrie, citește, compune și descompune corect numerele până la 10 000 în toate cele patru cerințe.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe.",
+        "S": "Rezolvă corect două cerințe.",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": ["2.2", "2.3", "1.2"],
+      "lectii": ["3-matematica-comparare-ordonare-10000", "3-matematica-rotunjire-10000", "3-matematica-siruri-reguli"],
+      "nivel": "cunoastere",
+      "tip": "completare",
+      "cerinta": "Completează:\na) Scrie semnul potrivit (<, = sau >): 2 705 ___ 2 750\nb) Ordonează descrescător numerele 1 469, 1 946, 1 694: ______\nc) Rotunjește la zeci numărul 3 487: ______\nd) Continuă șirul cu încă două numere, după aceeași regulă: 250, 300, 350, ______, ______",
+      "spatiu": 4,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) 2 705 < 2 750; b) 1 946, 1 694, 1 469; c) 3 490; d) 400, 450 (regula: se adaugă 50): toate patru răspunsurile corecte (câte un punct pentru fiecare; la d) punctul se dă numai dacă ambele numere sunt corecte)." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Compară, ordonează și rotunjește corect numerele până la 10 000 și continuă corect șirul după regulă.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe.",
+        "S": "Rezolvă corect două cerințe.",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": ["2.4"],
+      "lectii": ["3-matematica-adunare-scadere-cu-trecere-10000", "3-matematica-proprietati-adunare-proba"],
+      "nivel": "aplicare",
+      "tip": "exercitii",
+      "cerinta": "Așază în coloană și calculează:\na) 2 456 + 3 278\nb) 6 003 − 2 715\nc) 1 895 + 4 106\nd) 8 000 − 4 572",
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) 5 734; b) 3 288; c) 6 001; d) 3 428: toate patru rezultatele corecte (câte un punct pentru fiecare calcul corect)." },
+        { "puncte": 3, "descriere": "Trei calcule corecte." },
+        { "puncte": 2, "descriere": "Două calcule corecte." },
+        { "puncte": 1, "descriere": "Un calcul corect." },
+        { "puncte": 0, "descriere": "Niciun calcul corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Efectuează corect toate cele patru adunări și scăderi cu trecere peste ordin până la 10 000.",
+        "B": "Efectuează corect trei dintre cele patru calcule.",
+        "S": "Efectuează corect două calcule.",
+        "I": "Efectuează corect cel mult un calcul."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": ["2.5"],
+      "lectii": ["3-matematica-tabla-inmultirii-6-9", "3-matematica-tabla-impartirii", "3-matematica-inmultire-cu-o-cifra", "3-matematica-inmultire-doua-cifre", "3-matematica-ordinea-operatiilor"],
+      "nivel": "aplicare",
+      "tip": "exercitii",
+      "cerinta": "Calculează:\na) 6 × 9 = ______\nb) 63 : 7 = ______\nc) 126 × 4 = ______\nd) 14 × 12 = ______\ne) 50 − 4 × 8 = ______\nf) (45 − 9) : 4 = ______",
+      "spatiu": 8,
+      "max": 6,
+      "barem": [
+        { "puncte": 6, "descriere": "a) 54; b) 9; c) 504; d) 168; e) 50 − 32 = 18; f) 36 : 4 = 9: toate șase rezultatele corecte (câte un punct pentru fiecare). La e) și f) punctul se dă numai dacă ordinea operațiilor este respectată." },
+        { "puncte": 5, "descriere": "Cinci rezultate corecte." },
+        { "puncte": 4, "descriere": "Patru rezultate corecte." },
+        { "puncte": 3, "descriere": "Trei rezultate corecte." },
+        { "puncte": 2, "descriere": "Două rezultate corecte." },
+        { "puncte": 1, "descriere": "Un rezultat corect." },
+        { "puncte": 0, "descriere": "Niciun rezultat corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 6, "B": 4, "S": 2 },
+      "descriptori": {
+        "FB": "Efectuează corect toate înmulțirile și împărțirile și respectă ordinea operațiilor și rolul parantezelor.",
+        "B": "Efectuează corect patru sau cinci dintre cele șase calcule.",
+        "S": "Efectuează corect două sau trei calcule (de obicei cele din tabla înmulțirii și a împărțirii).",
+        "I": "Efectuează corect cel mult un calcul."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": ["2.1", "2.2"],
+      "lectii": ["3-matematica-diviziuni-intreg", "3-matematica-fractia-numarator-numitor", "3-matematica-comparare-fractii-acelasi-numitor"],
+      "nivel": "cunoastere",
+      "tip": "adevarat-fals",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        { "text": "3/8 > 5/8", "corect": false },
+        { "text": "Fracția 7/7 este o fracție echiunitară.", "corect": true },
+        { "text": "Bunica a tăiat o plăcintă cu mere în 4 părți egale. O parte din plăcintă este un sfert, adică 1/4.", "corect": true },
+        { "text": "În fracția 4/9, numitorul este 4.", "corect": false }
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "F, A, A, F: câte un punct pentru fiecare răspuns corect; toate patru corecte (3/8 < 5/8; 7/7 este echiunitară; o parte din 4 părți egale este 1/4; în 4/9 numitorul este 9)." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște corect fracțiile echiunitare, numărătorul și numitorul, sfertul unui întreg și compară corect fracții cu același numitor.",
+        "B": "Recunoaște corect trei dintre cele patru afirmații despre fracții.",
+        "S": "Recunoaște corect două afirmații despre fracții.",
+        "I": "Recunoaște corect cel mult o afirmație."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": ["3.2", "4.2"],
+      "lectii": ["3-matematica-perimetrul", "3-matematica-corpuri-geometrice", "3-matematica-ceasul", "3-matematica-volum-litrul"],
+      "nivel": "aplicare",
+      "tip": "exercitii",
+      "cerinta": "Rezolvă:\na) Grădina bunicii are forma unui dreptunghi cu lungimea de 12 m și lățimea de 5 m. Calculează perimetrul grădinii.\nb) Bunicul a făcut din lemn o cutie în formă de cub. Câte fețe are cubul?\nc) Mihai pleacă spre livadă la ora 7:15. Drumul durează 20 de minute. La ce oră ajunge Mihai în livadă?\nd) Într-o sticlă sunt 2 litri de suc de mere. Câți litri de suc sunt în 4 astfel de sticle?",
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) 12 + 5 + 12 + 5 = 34 m (sau 2 × 12 + 2 × 5 = 34 m); b) 6 fețe; c) ora 7:35; d) 4 × 2 = 8 litri: toate patru răspunsurile corecte (câte un punct pentru fiecare)." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Calculează corect perimetrul dreptunghiului, recunoaște numărul fețelor cubului, află ora de sosire și cantitatea de suc.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe.",
+        "S": "Rezolvă corect două cerințe.",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": ["5.2", "5.1"],
+      "lectii": ["3-matematica-tabelul", "3-matematica-comparare-ordonare-10000"],
+      "nivel": "rationament",
+      "tip": "raspuns-scurt",
+      "cerinta": "Bunicii au cules mere din livadă trei zile la rând. În tabel este scris câte lădițe cu mere au umplut în fiecare zi.\na) În ce zi au umplut cele mai multe lădițe?\nb) Cu câte lădițe au umplut miercuri mai puțin decât marți?\nc) Câte lădițe au umplut în cele trei zile, în total?\nd) Matei spune: „Luni și miercuri, împreună, s-au umplut mai multe lădițe decât marți.” Are dreptate Matei? Explică.",
+      "tabel": {
+        "cap": ["Ziua", "Numărul de lădițe"],
+        "randuri": [["Luni", "14"], ["Marți", "19"], ["Miercuri", "11"]]
+      },
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) marți; b) 19 − 11 = 8 lădițe; c) 14 + 19 + 11 = 44 de lădițe; d) Matei are dreptate: luni și miercuri s-au umplut 14 + 11 = 25 de lădițe, iar 25 > 19. Câte un punct pentru fiecare răspuns corect; la d) punctul se dă numai cu explicație (calculul și comparația sau o propoziție echivalentă)." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte (de obicei a, b și c, fără explicația de la d)." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Citește corect datele din tabel, le compară și le adună și verifică o afirmație despre date, explicând de ce este adevărată.",
+        "B": "Citește și folosește corect datele din tabel la trei cerințe (de obicei fără explicația de la d).",
+        "S": "Citește și folosește corect datele din tabel la două cerințe.",
+        "I": "Folosește corect datele din tabel la cel mult o cerință."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": ["5.3", "5.1"],
+      "lectii": ["3-matematica-probleme-mai-multe-operatii", "3-matematica-inmultire-cu-o-cifra"],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "cerinta": "Bunica a dus la piață 6 lădițe cu mere, cu câte 12 kg în fiecare lădiță, și 3 coșuri cu pere, cu câte 8 kg în fiecare coș. Până la prânz a vândut 50 kg de fructe. Câte kilograme de fructe i-au rămas?\nScrie rezolvarea, cu plan sau cu întrebări, și răspunsul problemei.",
+      "spatiu": 10,
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "Rezolvarea completă și corectă (câte un punct pentru fiecare pas): 1) merele: 6 × 12 = 72 (kg); 2) perele: 3 × 8 = 24 (kg); 3) toate fructele: 72 + 24 = 96 (kg); 4) fructele rămase: 96 − 50 = 46 (kg); 5) răspunsul scris: „Bunicii i-au rămas 46 kg de fructe.” Se acceptă și rezolvarea într-un singur exercițiu: 6 × 12 + 3 × 8 − 50 = 46, punctată cu câte un punct pentru fiecare operație corectă și un punct pentru răspuns." },
+        { "puncte": 4, "descriere": "Patru pași corecți (de exemplu, calculele sunt corecte, dar lipsește răspunsul scris, sau o greșeală de calcul la un pas, cu pașii următori corect gândiți)." },
+        { "puncte": 3, "descriere": "Trei pași corecți (de exemplu, află toate fructele, 96 kg, dar nu află cât a rămas)." },
+        { "puncte": 2, "descriere": "Doi pași corecți (de exemplu, află doar câte kilograme de mere și câte kilograme de pere a dus bunica)." },
+        { "puncte": 1, "descriere": "Un pas corect (de exemplu, doar 6 × 12 = 72)." },
+        { "puncte": 0, "descriere": "Niciun pas corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 2 },
+      "descriptori": {
+        "FB": "Rezolvă corect problema cu mai multe operații: alege toate operațiile potrivite, calculează corect și formulează răspunsul.",
+        "B": "Rezolvă problema aproape complet: un singur pas lipsește sau este greșit (de obicei răspunsul nu este scris sau o greșeală de calcul).",
+        "S": "Rezolvă corect doar o parte a problemei (doi sau trei pași), de obicei fără ultima operație.",
+        "I": "Rezolvă corect cel mult un pas al problemei."
+      }
+    }
+  ]
+}

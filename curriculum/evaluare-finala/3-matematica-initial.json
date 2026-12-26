@@ -1,0 +1,217 @@
+{
+  "id": "3-matematica-initial",
+  "fel": "initial",
+  "clasa": 3,
+  "materie": "matematica",
+  "titlu": "Toamna la școală",
+  "durata": 45,
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": ["1.1", "1.2", "1.3"],
+      "lectii": ["2-matematica-numere-trei-cifre", "2-matematica-comparare-0-1000", "2-matematica-ordonare-0-1000"],
+      "nivel": "cunoastere",
+      "tip": "completare",
+      "cerinta": "Completează.\na) Scrie cu cifre numărul trei sute nouăzeci și opt: ______\nb) Scrie cu litere numărul 740: ________________________\nc) Scrie numărul care are 5 sute, 2 zeci și 0 unități: ______\nd) Compară, scriind <, > sau =:   709 ___ 790\ne) Scrie vecinii numărului 600:   ______, 600, ______",
+      "spatiu": 3,
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "a) 398; b) șapte sute patruzeci (scris corect); c) 520; d) 709 < 790; e) 599 și 601 (punctul se dă numai dacă ambii vecini sunt corecți) – toate cinci corecte." },
+        { "puncte": 4, "descriere": "Patru răspunsuri corecte." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 2 },
+      "descriptori": {
+        "FB": "Scrie corect cu cifre și cu litere numere de trei cifre, formează un număr din sute, zeci și unități, compară și găsește vecinii unui număr.",
+        "B": "Rezolvă corect patru dintre cele cinci cerințe.",
+        "S": "Rezolvă corect două sau trei cerințe.",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": ["1.4"],
+      "lectii": ["2-matematica-adunare-0-1000-fara", "2-matematica-adunare-0-1000-cu", "2-matematica-scadere-0-1000-fara", "2-matematica-scadere-0-1000-cu"],
+      "nivel": "aplicare",
+      "tip": "exercitii",
+      "cerinta": "Calculează. Poți scrie calculul în coloană.\na) 423 + 154 = ______\nb) 368 + 247 = ______\nc) 785 − 342 = ______\nd) 600 − 256 = ______",
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) 577; b) 615; c) 443; d) 344 – toate patru rezultatele corecte." },
+        { "puncte": 3, "descriere": "Trei rezultate corecte." },
+        { "puncte": 2, "descriere": "Două rezultate corecte." },
+        { "puncte": 1, "descriere": "Un rezultat corect." },
+        { "puncte": 0, "descriere": "Niciun rezultat corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Efectuează corect adunări și scăderi până la 1000, fără și cu trecere peste ordin (toate patru).",
+        "B": "Efectuează corect trei dintre cele patru calcule.",
+        "S": "Efectuează corect două calcule (de obicei cele fără trecere peste ordin).",
+        "I": "Efectuează corect cel mult un calcul."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": ["1.5"],
+      "lectii": ["2-matematica-inmultire-4-5", "2-matematica-inmultire-2-3", "2-matematica-impartirea-cu-inmultirea", "2-matematica-ordinea-operatiilor"],
+      "nivel": "aplicare",
+      "tip": "exercitii",
+      "cerinta": "Calculează. La c) și d), ai grijă la ordinea efectuării operațiilor.\na) 6 × 4 = ______\nb) 45 : 5 = ______\nc) 8 × 3 + 16 = ______\nd) 50 − 36 : 6 = ______",
+      "spatiu": 4,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) 24; b) 9; c) 40 (8 × 3 = 24; 24 + 16 = 40); d) 44 (36 : 6 = 6; 50 − 6 = 44) – toate patru corecte." },
+        { "puncte": 3, "descriere": "Trei rezultate corecte." },
+        { "puncte": 2, "descriere": "Două rezultate corecte." },
+        { "puncte": 1, "descriere": "Un rezultat corect." },
+        { "puncte": 0, "descriere": "Niciun rezultat corect sau răspuns lipsă (la d), rezultatul obținut din ordinea greșită a operațiilor nu se punctează)." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Înmulțește și împarte corect și respectă ordinea efectuării operațiilor în ambele exerciții.",
+        "B": "Rezolvă corect trei exerciții (de obicei greșește ordinea operațiilor la d).",
+        "S": "Rezolvă corect două exerciții (de obicei înmulțirea și împărțirea simple).",
+        "I": "Rezolvă corect cel mult un exercițiu."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": ["6.4", "6.2"],
+      "lectii": ["2-matematica-kilogramul-gramul", "2-matematica-ora-minutul", "2-matematica-litrul-mililitrul", "2-matematica-anotimpuri-luni"],
+      "nivel": "cunoastere",
+      "tip": "alegere-multipla",
+      "cerinta": "Încercuiește răspunsul corect.",
+      "intrebari": [
+        { "text": "Câte grame are un kilogram?", "variante": ["10 grame", "100 de grame", "1000 de grame"], "corect": 2 },
+        { "text": "Câte minute are o oră?", "variante": ["30 de minute", "60 de minute", "100 de minute"], "corect": 1 },
+        { "text": "Câți mililitri are un litru?", "variante": ["1000 de mililitri", "100 de mililitri", "10 mililitri"], "corect": 0 },
+        { "text": "Școala începe în septembrie. Ce lună urmează după septembrie?", "variante": ["august", "octombrie", "decembrie"], "corect": 1 }
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Toate patru corecte: „1000 de grame”; „60 de minute”; „1000 de mililitri”; „octombrie”." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect, mai multe variante încercuite la fiecare întrebare sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Cunoaște relațiile 1 kg = 1000 g, 1 oră = 60 de minute, 1 l = 1000 ml și ordinea lunilor anului.",
+        "B": "Răspunde corect la trei dintre cele patru întrebări despre măsurări.",
+        "S": "Răspunde corect la două întrebări despre măsurări.",
+        "I": "Răspunde corect la cel mult o întrebare."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": ["1.6"],
+      "lectii": ["2-matematica-termen-necunoscut", "2-matematica-jumatate-sfert"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Află numărul care lipsește.\na) ______ + 320 = 750\nb) 500 − ______ = 175\nc) Dublul lui 35 este ______.\nd) Sfertul lui 28 este ______.",
+      "spatiu": 4,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) 430; b) 325; c) 70; d) 7 – toate patru corecte." },
+        { "puncte": 3, "descriere": "Trei numere aflate corect." },
+        { "puncte": 2, "descriere": "Două numere aflate corect." },
+        { "puncte": 1, "descriere": "Un număr aflat corect." },
+        { "puncte": 0, "descriere": "Niciun număr aflat corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Află corect termenul necunoscut în ambele exerciții și află corect dublul și sfertul unui număr.",
+        "B": "Află corect trei dintre cele patru numere.",
+        "S": "Află corect două numere.",
+        "I": "Află corect cel mult un număr."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": ["2.2"],
+      "lectii": ["2-matematica-figuri-semicerc-simetrie"],
+      "nivel": "cunoastere",
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare figură geometrică cu descrierea ei.",
+      "perechi": [
+        ["triunghiul", "are 3 laturi și 3 colțuri"],
+        ["pătratul", "are 4 laturi egale și 4 colțuri drepte"],
+        ["dreptunghiul", "are 4 colțuri drepte, două laturi mai lungi și două laturi mai scurte"],
+        ["cercul", "nu are nicio latură și niciun colț"]
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Toate patru legăturile corecte: triunghiul – 3 laturi și 3 colțuri; pătratul – 4 laturi egale și 4 colțuri drepte; dreptunghiul – două laturi mai lungi și două mai scurte; cercul – nicio latură și niciun colț." },
+        { "puncte": 3, "descriere": "Trei legături corecte." },
+        { "puncte": 2, "descriere": "Două legături corecte." },
+        { "puncte": 1, "descriere": "O legătură corectă." },
+        { "puncte": 0, "descriere": "Nicio legătură corectă sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște după laturi și colțuri toate cele patru figuri plane: triunghiul, pătratul, dreptunghiul și cercul.",
+        "B": "Recunoaște corect trei figuri geometrice după descriere.",
+        "S": "Recunoaște corect două figuri geometrice după descriere.",
+        "I": "Recunoaște corect cel mult o figură geometrică."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": ["5.2", "1.6"],
+      "lectii": ["2-matematica-probleme-inmultire-impartire", "2-matematica-probleme-adunare-scadere"],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "cerinta": "Rezolvă problema.\nPentru serbarea toamnei, Elena a adus 3 coșulețe cu câte 8 mere în fiecare. Mihai a adus cu 6 mere mai puține decât Elena. Câte mere a adus Mihai?",
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Rezolvare completă: 3 × 8 = 24 (mere a adus Elena); 24 − 6 = 18 (mere a adus Mihai). Răspuns: Mihai a adus 18 mere. (Se acceptă și 8 + 8 + 8 = 24 pentru prima operație.)" },
+        { "puncte": 3, "descriere": "Ambele operații sunt alese corect, dar are o greșeală de calcul sau lipsește răspunsul." },
+        { "puncte": 2, "descriere": "Prima operație este aleasă și calculată corect (află că Elena a adus 24 de mere), dar a doua operație lipsește sau este greșită (de exemplu, 24 + 6)." },
+        { "puncte": 1, "descriere": "O singură operație potrivită, dar calculată greșit, sau ambele operații alese corect, dar cu greșeli de calcul la amândouă." },
+        { "puncte": 0, "descriere": "Rezolvare greșită (de exemplu, 8 − 6 sau 3 + 8 − 6) sau lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Rezolvă corect problema prin două operații (înmulțire și scădere, „cu … mai puțin”) și scrie răspunsul.",
+        "B": "Alege corect ambele operații, dar greșește un calcul sau nu scrie răspunsul.",
+        "S": "Află corect câte mere a adus Elena, dar nu află câte mere a adus Mihai.",
+        "I": "Nu alege corect operațiile problemei."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": ["5.1", "1.2", "1.4"],
+      "lectii": ["2-matematica-tabele", "2-matematica-comparare-0-1000"],
+      "nivel": "rationament",
+      "tip": "raspuns-scurt",
+      "cerinta": "Patru colegi au scris în tabel câte cărți au citit în vacanța de vară. Citește tabelul și răspunde.\na) Cine a citit cele mai multe cărți? ______________\nb) Cu câte cărți a citit Radu mai mult decât Matei? ______________\nc) Câte cărți au citit cei patru colegi în total? ______________\nd) Ioana spune: „Eu și Ana am citit împreună mai multe cărți decât Radu.” Are dreptate Ioana? Scrie calculul și răspunsul. ______________",
+      "tabel": {
+        "cap": ["Copilul", "Cărți citite"],
+        "randuri": [["Ana", "7"], ["Radu", "12"], ["Ioana", "9"], ["Matei", "4"]]
+      },
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) Radu; b) cu 8 (12 − 4 = 8); c) 32 (7 + 12 + 9 + 4 = 32); d) Da, Ioana are dreptate: 9 + 7 = 16, iar 16 > 12 (punctul se dă numai cu calculul și răspunsul) – toate patru corecte." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Citește datele din tabel, le compară, calculează diferența și totalul și verifică printr-un calcul dacă o afirmație este adevărată.",
+        "B": "Răspunde corect la trei întrebări despre datele din tabel.",
+        "S": "Răspunde corect la două întrebări despre datele din tabel.",
+        "I": "Răspunde corect la cel mult o întrebare despre tabel."
+      }
+    }
+  ]
+}

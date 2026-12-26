@@ -21,7 +21,7 @@
 <body>
 <header><div class="in"><a class="sigla-dscs" href="https://www.digitalitysmart.ro" target="_blank" rel="noopener"><img src="/img/dscs-logo.webp" alt="DIGITALITY Smart Creative Solutions"></a><a href="/">🎲 sKOOLplay</a><h1>Verificarea unei adeverințe</h1></div></header>
 <main>
-  <p>Scrie codul de pe adeverință (de forma <b>JE-…</b>) ca să vezi dacă a fost emisă de platformă și ce cifre conține.</p>
+  <p>Scrie codul de pe adeverință (de forma <b>JE-…</b> sau <b>AE-…</b>) ca să vezi dacă a fost emisă prin platformă.</p>
   <form id="f"><input id="cod" placeholder="JE-1A2B3C4D" maxlength="20" required><button>Verifică</button></form>
   <div id="rez"></div>
 </main>
@@ -35,6 +35,17 @@
     rez.replaceChildren(el('p', null, 'Se verifică…'));
     history.replaceState(null, '', `/verifica/${encodeURIComponent(cod)}`);
     try {
+      if (cod.startsWith('AE-')) {
+        // adeverința unui elev, emisă de secretariatul școlii: doar școala, numărul și data (fără date despre elev)
+        const r = await fetch(`/api/adeverinte-scoala/${encodeURIComponent(cod)}`);
+        const d = await r.json();
+        if (!r.ok) throw new Error(d.error || 'Codul nu a putut fi verificat.');
+        const box = el('div', d.anulata ? 'rez rau' : 'rez ok');
+        box.append(el('b', null, d.anulata ? `⚠️ Adeverința nr. ${d.numar} a fost anulată în registrul școlii.` : `✅ Adeverința nr. ${d.numar} este înregistrată.`),
+          el('p', null, `${d.titlu}, emisă de ${d.scoala}${d.localitatea ? `, ${d.localitatea}` : ''}, pe ${data(d.data)}, cu codul ${d.cod}. Din motive de confidențialitate, aici nu apar date despre elev: comparați numărul și data cu cele de pe adeverință.`));
+        rez.replaceChildren(box);
+        return;
+      }
       const r = await fetch(`/api/adeverinte/${encodeURIComponent(cod)}`);
       const d = await r.json();
       if (!r.ok) throw new Error(d.error || 'Codul nu a putut fi verificat.');

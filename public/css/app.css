@@ -1106,6 +1106,27 @@ table.en-grila td { padding: 3px 4px; }
 .ef-stare { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line, #e3e6ee); }
 .ef-masuri { width: 100%; min-height: 150px; font: inherit; line-height: 1.5; padding: 10px; border: 1px solid #cfd5e0; border-radius: 10px; }
 .ef-zi { display: inline-flex; align-items: center; gap: 6px; }
+/* 📒 registrul de intrări-ieșiri și 📄 adeverințele elevilor (secretariat) */
+.reg-filtre { flex-wrap: wrap; align-items: flex-end; gap: 10px; margin-bottom: 10px; }
+.reg-filtre .field { margin: 0; min-width: 120px; }
+.reg-filtre .reg-cauta { flex: 1 1 220px; }
+.reg-anulat { text-decoration: line-through; color: #8a8f99; }
+.reg-motiv { color: #b42318; }
+.reg-depasit { color: #b42318; font-weight: 600; }
+.adev-modele { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.adev-model { display: flex; align-items: center; gap: 8px; border: 1px solid #d5d9e2; border-radius: 10px; padding: 10px 12px; cursor: pointer; min-height: 44px; }
+.adev-model.activ { border-color: #2563eb; background: #eef4ff; }
+.adev-previz { white-space: pre-wrap; background: #fafbfd; border: 1px dashed #cfd5e0; border-radius: 10px; padding: 10px 12px; font-family: Georgia, serif; font-size: .95rem; margin-bottom: 8px; }
+.adev-clase { display: grid; gap: 6px; }
+.adev-clasa { border: 1px solid #e2e6ee; border-radius: 10px; padding: 6px 10px; }
+.adev-clasa summary { display: flex; align-items: center; gap: 8px; cursor: pointer; min-height: 40px; }
+.adev-clasa summary .btn { margin-left: auto; }
+.adev-elevi { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 4px 12px; padding: 6px 0; }
+.adev-elev { display: flex; align-items: center; gap: 8px; min-height: 36px; }
+.adev-extra { margin-bottom: 10px; }
+.adev-extra-lista { display: grid; gap: 6px; max-height: 30vh; overflow: auto; }
+.adev-extra-rand { display: grid; grid-template-columns: minmax(140px, 1fr) 2fr 2fr; gap: 6px; align-items: center; }
+@media (max-width: 640px) { .adev-extra-rand { grid-template-columns: 1fr; } .adev-model { flex: 1 1 100%; } }
 .en-total { white-space: nowrap; font-weight: 800; }
 .en-bara { display: flex; align-items: center; gap: 6px; min-width: 110px; }
 .en-bara > span { display: block; height: 8px; border-radius: 99px; flex: none; max-width: 70px; }
@@ -1287,3 +1308,16 @@ table.en-grila td { padding: 3px 4px; }
 .cp-rand { display: flex; gap: 10px; align-items: center; justify-content: space-between; border-top: 1px dashed var(--line, #e3e6ee); padding-top: 6px; }
 @media (max-width: 640px) { .cp-rand { flex-direction: column; align-items: stretch; } .cp-casuta.cp-mare { min-width: 0; width: 100%; } }
 .cp-grila td.st, .cp-grila th.st { white-space: nowrap; position: sticky; left: 0; background: var(--card, #fff); z-index: 1; }
+
+/* 🧭 raportul învățării */
+.ri-alegeri { flex-wrap: wrap; align-items: flex-end; gap: 10px; margin-bottom: 12px; }
+.ri-alegeri .field { margin: 0; min-width: 200px; }
+.ri-text { width: 100%; font: inherit; line-height: 1.45; padding: 10px; border-radius: 10px; border: 1px solid #cfd5e0; }
+.ri-foaie.card { padding: 22px; overflow-x: auto; }
+
+/* 📝 evaluarea inițială → finală */
+.ef-titlu { font-size: 1.15rem; margin: 10px 0 0; }
+.ef-cmp { display: grid; grid-template-columns: auto auto 1fr; gap: 6px 10px; align-items: center; margin-bottom: 8px; }
+.ef-cmp-bara { display: flex; height: 20px; border-radius: 6px; overflow: hidden; font-size: .72rem; }
+.ef-cmp-bara span { display: flex; align-items: center; justify-content: center; white-space: nowrap; overflow: hidden; color: #fff; }
+.ef-cmp-bara .ef-FB { background: #1b8a4b; } .ef-cmp-bara .ef-B { background: #4f9dde; } .ef-cmp-bara .ef-S { background: #e0a526; } .ef-cmp-bara .ef-I { background: #d0463b; }

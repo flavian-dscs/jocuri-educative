@@ -17,6 +17,15 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 133,
+    puncte: [
+      '📒 **Registrul de intrări-ieșiri** (secretariatul și directorul, la **🗂️ Biroul școlii**): un rând pentru fiecare document intrat sau ieșit, cu numărul pus automat, numerotare continuă pe an (sau de la numărul la care a ajuns registrul de hârtie), căutare, termene pe panoul biroului, legătura cu documentul scanat și cu răspunsul, tipărirea pe lună sau pe an și exportul pentru Excel. Nimic nu se șterge: un număr greșit se anulează, cu motivul scris.',
+      '📄 **Adeverințe pentru elevi**: alegeți modelul (de elev, de frecvență, pentru transport, sau textul școlii), elevii din lista clasei (și toată clasa deodată) și scopul. Numărul din registru, data, clasa și datele școlii se pun singure; fiecare adeverință are un cod de verificare. Data nașterii, CNP-ul și domiciliul se scriu doar la tipărire și nu se salvează.',
+      '🧭 **Raportul învățării** (meniul școlii, pentru director): alegeți perioada (un modul sau anul școlar) și forma, pentru consiliul de administrație sau pentru inspectorat. Raportul adună evaluarea finală, testele de unitate, exercițiile, învățarea remedială și Evaluarea Națională, arată competențele cele mai slabe și propune măsuri pe care le rescrieți. Forma pentru inspectorat nu are nume, iar grupurile sub 5 copii apar „sub 5”. Se tipărește cu antetul școlii și număr din registru, sau se descarcă pentru Excel. Învățătorul îl vede pentru clasele lui.',
+      '🌱 **Evaluarea inițială** (în pagina clasei, la **📝 Evaluări (inițială, finală)**): 10 teste noi pentru începutul anului, din materia anului trecut (clasa I din clasa pregătitoare, a II-a din clasa I și așa mai departe), cu matrice, barem și descriptori. După testul final la aceeași materie apare comparația inițial → final (media, calificativele, câți elevi au urcat). La română și matematică, elevii cu S și I sunt legați de grupele de învățare remedială. Comparația intră și în raportul învățării.',
+    ],
+  },
+  {
     versiune: 132,
     puncte: [
       '🎯 **Evaluarea Națională, clasele a II-a și a IV-a**: în meniul **Clasa mea** e pagina nouă **🎯 Evaluarea Națională**, cu teste de antrenament pentru fiecare probă (patru teste pe probă), scrise după structura probelor din metodologie. Pentru fiecare test se tipăresc **📄 Broșura** elevului și **✅ Baremul**. După test, treceți punctajul fiecărui elev pe itemi și vedeți raportul: pe itemi, pe arii și pe elevi, cu itemii de reluat cu toată clasa și lecțiile din aplicație care îi exersează. Fișele elevilor pentru părinți și raportul clasei se tipăresc dintr-un clic. Rezultatele nu sunt note și nu intră în catalog.',
