@@ -90,7 +90,7 @@ aplicația.”
    - Pregătirea pentru Evaluarea Națională (II și IV): testele de antrenament, punctajele pe itemi, raportul
    - După Evaluarea Națională: structura probei, punctajele, PII, procesul-verbal pentru părinți
    - Raportul anual de evaluare de la clasa pregătitoare și de la clasa I (Anexele 1 și 2): bifele pe competențe, propunerile, tipărirea, trimiterea către părinte
-   - Evaluarea finală (I–IV): dosarul testului (matrice, test, barem și descriptori), rezultatele pe itemi, calificativele, analiza pentru comisie
+   - Evaluarea inițială și finală (I–IV): dosarul testului (matrice, test, barem și descriptori), rezultatele pe itemi, calificativele, analiza pentru comisie, comparația inițial → final, legătura cu ÎR (v133)
    - Învățarea remedială (ÎR) și literația
    - Ședința cu părinții, fișa elevului, adeverința de portofoliu
 4. **PRIMII (proiectul)**
@@ -243,6 +243,15 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   clasele lui (forma internă); secretariatul și contabilitatea nu au acces. Comparația inițial–final vine cu 3b. Rute în
   `server/routes/raport-invatare.js`, pagina în `public/js/views/raport-invatare.js`, test `test/raport-invatare.test.js`.
   Manual: `scoala-raport-invatare`.
+- **🌱 Evaluarea inițială** (modulul 3b; Flavian, 25.12.2026: „începe cu 3b și apoi pune totul pe live”). Pe aceeași pagină
+  `/clasa/:id/evaluare-finala`, în meniu „📝 Evaluări (inițială, finală)”. 10 teste inițiale originale
+  (`curriculum/evaluare-finala/<clasa>-<materie>-initial.json`): română și matematică la I–IV, plus științe și educație civică
+  la a IV-a; fiecare pe programa clasei de anul trecut (`dinClasa`: la clasa I, programa clasei pregătitoare; competențele CP
+  extrase din programele oficiale în `curriculum/competente/0-*.json`). Analiza pe competențe specifice și generale; ciorna
+  măsurilor pentru început de an. Comparația inițial → final pe clasă și materie (`comparatie`): media, calificativele, elevii
+  care au urcat / au rămas / au coborât și competențele generale când programele au aceleași competențe generale (nu între a II-a
+  și a III-a). Legătura cu ÎR la română și matematică: elevii cu S și I, cine e deja în grupă. Raportul învățării: tabelul
+  evaluării inițiale, coloana „La evaluarea inițială” la evaluarea finală, fraza din „Pe scurt”. Manual: `elevi-evaluare-finala`.
 
 ### v132 (publicată pe 25 decembrie 2026)
 - **🎯 Evaluarea Națională II și IV: teste de antrenament, barem și raport pe itemi** (modulul 1 din „Cele cinci module pentru

@@ -121,6 +121,9 @@ test('școala demo: raportul are date în fiecare secțiune, iar forma pentru in
   const r = RI.raport(org, { forma: 'intern' });
   assert.ok(r.pe_scurt[0].cifra > 0, 'elevi activi');
   assert.ok(r.pe_clase.some((c) => c.finale.length), 'evaluarea finală');
+  assert.ok(r.pe_clase.some((c) => c.initiale.length), 'evaluarea inițială');
+  assert.ok(r.pe_clase.some((c) => c.finale.some((f) => f.initiala)), 'comparația inițial → final');
+  assert.match(r.pe_scurt[1].sens, /media a trecut de la/);
   assert.ok(r.competente.lista.length >= 3, 'competențele slabe');
   assert.ok(r.remediere.clase.length, 'învățarea remedială');
   assert.ok(r.profesori.length, 'activitatea cadrelor');
@@ -129,7 +132,7 @@ test('școala demo: raportul are date în fiecare secțiune, iar forma pentru in
 
   const i = RI.raport(org, { forma: 'inspectorat' });
   // nicio celulă cu un număr de copii între 1 și 4 în distribuții și în numărările de copii
-  const campuriCopii = /\.(distributie\.\w+|prezenti|evaluati|in_grupe|pii|pii\.\w+|au_crescut|din|masurati|sub_reper|lucrari)$/;
+  const campuriCopii = /\.(distributie\.\w+|prezenti|evaluati|in_grupe|pii|pii\.\w+|au_crescut|au_urcat|comparati|din|masurati|sub_reper|lucrari)$/;
   for (const [drum, v] of valori(i)) if (campuriCopii.test(drum)) assert.ok(!(typeof v === 'number' && v > 0 && v < RI.PRAG), `${drum} = ${v}`);
   assert.ok(JSON.stringify(i).includes('sub 5'), 'în școala demo există grupuri mici, care apar „sub 5”');
   assert.equal(i.profesori, null);

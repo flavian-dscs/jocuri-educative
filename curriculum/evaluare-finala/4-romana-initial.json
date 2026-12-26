@@ -1,0 +1,246 @@
+{
+  "id": "4-romana-initial",
+  "fel": "initial",
+  "clasa": 4,
+  "materie": "romana",
+  "titlu": "Ariciul din grădina bunicilor",
+  "durata": 45,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Prietenul grădinii",
+      "autor": "",
+      "paragrafe": [
+        "În vacanța de vară, Luca a stat o lună la bunicii lui, în satul Poiana Verde. Casa bunicilor are o grădină mare, cu pruni, roșii și un strat de căpșuni.",
+        "Într-o seară, Luca a auzit un foșnet printre frunze. S-a apropiat încet cu lanterna și a văzut o minge mică, plină de țepi.",
+        "– Bunico, vino repede! Am găsit o minge vie! a strigat băiatul.",
+        "Bunica a venit și a zâmbit.",
+        "– Este un arici, Luca. Vine în fiecare seară să caute gândaci și melci. Este un prieten al grădinii.",
+        "A doua zi, Luca a pregătit pentru arici o farfurioară cu apă. Lângă gard a așezat o grămăjoară de frunze uscate, ca ariciul să aibă unde să se ascundă. De atunci, în fiecare seară îl aștepta cu nerăbdare. Ariciul venea pe la ora nouă, adulmeca farfurioara, bea apă și apoi pleca agale spre stratul de roșii.",
+        "La sfârșitul vacanței, Luca a desenat ariciul pe o foaie și i-a lăsat bunicii desenul.",
+        "– Ai grijă de el până vin iar, te rog! a spus Luca.",
+        "Bunica a lipit desenul pe ușa cămării și i-a promis că îi va scrie despre arici în fiecare lună."
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": ["3.1"],
+      "lectii": ["3-romana-informatii-de-detaliu", "3-romana-harta-textului"],
+      "nivel": "cunoastere",
+      "tip": "alegere-multipla",
+      "text": "t1",
+      "cerinta": "Citește textul „Prietenul grădinii”. Încercuiește litera din fața răspunsului corect.",
+      "intrebari": [
+        { "text": "Unde și-a petrecut Luca o parte din vacanța de vară?", "variante": ["la mare, cu părinții", "la bunici, în satul Poiana Verde", "într-o tabără la munte"], "corect": 1 },
+        { "text": "Ce a folosit Luca ca să vadă în întuneric?", "variante": ["lanterna", "o lumânare", "felinarul bunicului"], "corect": 0 },
+        { "text": "Ce caută ariciul în grădină?", "variante": ["mere și prune", "frunze verzi", "gândaci și melci"], "corect": 2 },
+        { "text": "Pe la ce oră venea ariciul în fiecare seară?", "variante": ["pe la ora șapte", "pe la ora nouă", "pe la miezul nopții"], "corect": 1 }
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "1 – b) la bunici, în satul Poiana Verde; 2 – a) lanterna; 3 – c) gândaci și melci; 4 – b) pe la ora nouă: toate patru răspunsurile corecte (câte un punct pentru fiecare)." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect, mai multe variante încercuite la fiecare întrebare sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Găsește în text toate cele patru informații cerute.",
+        "B": "Găsește în text trei dintre cele patru informații.",
+        "S": "Găsește în text două informații.",
+        "I": "Găsește în text cel mult o informație."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": ["3.1"],
+      "lectii": ["3-romana-textul-narativ", "3-romana-personajele"],
+      "nivel": "cunoastere",
+      "tip": "adevarat-fals",
+      "text": "t1",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă, după textul „Prietenul grădinii”.",
+      "afirmatii": [
+        { "text": "Bunica s-a speriat când a văzut ariciul.", "corect": false },
+        { "text": "Luca a stat la bunici o lună.", "corect": true },
+        { "text": "La început, Luca a crezut că a găsit o minge vie.", "corect": true },
+        { "text": "Luca i-a pregătit ariciului o farfurioară cu lapte.", "corect": false }
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "F, A, A, F: câte un punct pentru fiecare răspuns corect; toate patru corecte." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște corect, după text, toate cele patru afirmații adevărate și false.",
+        "B": "Recunoaște corect trei afirmații.",
+        "S": "Recunoaște corect două afirmații.",
+        "I": "Recunoaște corect cel mult o afirmație."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": ["1.2"],
+      "lectii": ["3-romana-sensul-cuvantului"],
+      "nivel": "cunoastere",
+      "tip": "potrivire",
+      "text": "t1",
+      "cerinta": "Unește fiecare cuvânt sau grup de cuvinte din text cu înțelesul lui.",
+      "perechi": [
+        ["foșnet", "zgomot ușor, ca al frunzelor mișcate"],
+        ["adulmeca", "mirosea ca să afle ce este acolo"],
+        ["agale", "încet, fără grabă"],
+        ["cu nerăbdare", "abia așteptând să vină"]
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "foșnet – zgomot ușor, ca al frunzelor mișcate; adulmeca – mirosea ca să afle ce este acolo; agale – încet, fără grabă; cu nerăbdare – abia așteptând să vină: toate patru legăturile corecte (câte un punct pentru fiecare)." },
+        { "puncte": 3, "descriere": "Trei legături corecte." },
+        { "puncte": 2, "descriere": "Două legături corecte." },
+        { "puncte": 1, "descriere": "O legătură corectă." },
+        { "puncte": 0, "descriere": "Nicio legătură corectă sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Stabilește corect înțelesul tuturor celor patru cuvinte din text.",
+        "B": "Stabilește corect înțelesul a trei cuvinte.",
+        "S": "Stabilește corect înțelesul a două cuvinte.",
+        "I": "Stabilește corect înțelesul a cel mult un cuvânt."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": ["3.5"],
+      "lectii": ["3-romana-substantivul", "3-romana-adjectivul", "3-romana-pronumele-personal", "3-romana-verbul"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Scrie fiecare cuvânt de mai jos în coloana potrivită a tabelului (câte două cuvinte în fiecare coloană):\narici, mică, el, bea, lanternă, uscate, ea, așteaptă",
+      "tabel": {
+        "cap": ["Substantive (numesc ființe, lucruri)", "Adjective (arată cum este)", "Pronume personale", "Verbe (arată ce face)"],
+        "randuri": [["", "", "", ""], ["", "", "", ""]]
+      },
+      "spatiu": 2,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Substantive: arici, lanternă; adjective: mică, uscate; pronume personale: el, ea; verbe: bea, așteaptă. Câte un punct pentru fiecare coloană în care sunt scrise ambele cuvinte potrivite și niciun cuvânt greșit; toate patru coloanele corecte." },
+        { "puncte": 3, "descriere": "Trei coloane completate corect." },
+        { "puncte": 2, "descriere": "Două coloane completate corect." },
+        { "puncte": 1, "descriere": "O coloană completată corect." },
+        { "puncte": 0, "descriere": "Nicio coloană completată corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște corect substantivele, adjectivele, pronumele personale și verbele date (toate cele patru grupe).",
+        "B": "Recunoaște corect cuvintele din trei grupe.",
+        "S": "Recunoaște corect cuvintele din două grupe.",
+        "I": "Recunoaște corect cuvintele din cel mult o grupă."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": ["4.1"],
+      "lectii": ["3-romana-ortografia", "3-romana-punctuatia"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "a) Alege dintre cuvintele din paranteză forma corectă și scrie-o pe linie:\nLuca ______ apropiat încet de gard. (s-a / sa)\nBunica ______ promis că îi va scrie. (i-a / ia)\nb) Scrie în locul fiecărei linii numerotate semnul de punctuație potrivit:\nLuca a strigat cât a putut de tare:\n– Bunico (1) ___ vino repede (2) ___",
+      "spatiu": 2,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) s-a; i-a; b) (1) virgulă (,); (2) semnul exclamării (!): toate patru răspunsurile corecte (câte un punct pentru fiecare). Forma cu cratimă se punctează doar dacă cratima este scrisă." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Scrie corect ambele forme cu cratimă și folosește corect virgula la adresare și semnul exclamării.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe de ortografie și punctuație.",
+        "S": "Rezolvă corect două cerințe.",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": ["3.4", "3.1"],
+      "lectii": ["3-romana-ordinea-intamplarilor", "3-romana-textul-narativ"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "text": "t1",
+      "cerinta": "Scrie pe linie numerele de la 1 la 4, în ordinea în care s-au petrecut întâmplările în text:\n___ Luca a pregătit o farfurioară cu apă pentru arici.\n___ Luca a auzit un foșnet printre frunze.\n___ Luca i-a lăsat bunicii un desen cu ariciul.\n___ Bunica i-a spus lui Luca că a găsit un arici.",
+      "spatiu": 1,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Ordinea corectă: 3 – farfurioara cu apă; 1 – foșnetul printre frunze; 4 – desenul lăsat bunicii; 2 – bunica spune că este un arici. Câte un punct pentru fiecare întâmplare numerotată corect; toate patru corecte." },
+        { "puncte": 3, "descriere": "Trei întâmplări numerotate corect." },
+        { "puncte": 2, "descriere": "Două întâmplări numerotate corect." },
+        { "puncte": 1, "descriere": "O întâmplare numerotată corect." },
+        { "puncte": 0, "descriere": "Nicio întâmplare numerotată corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Așază corect în ordine toate cele patru întâmplări din text.",
+        "B": "Așază corect trei întâmplări.",
+        "S": "Așază corect două întâmplări.",
+        "I": "Așază corect cel mult o întâmplare."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": ["3.3", "3.1"],
+      "lectii": ["3-romana-parerea-mea", "3-romana-personajele"],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "a) De ce spune bunica despre arici că „este un prieten al grădinii”? Explică.\nb) Ce părere ai despre felul în care s-a purtat Luca cu ariciul? Scrie părerea ta și un motiv.",
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Răspunsul are toate cele patru elemente (câte un punct pentru fiecare): a1) spune ce face ariciul în grădină: caută și mănâncă gândaci și melci; a2) explică de ce asta ajută: gândacii și melcii strică plantele (roșiile, căpșunile), deci ariciul apără grădina; b1) își spune clar părerea despre purtarea lui Luca (de exemplu: s-a purtat frumos / cu grijă); b2) dă un motiv potrivit, sprijinit pe text (de exemplu: i-a pus apă și frunze ca să se ascundă, nu l-a speriat și nu l-a luat acasă). Se acceptă orice părere susținută de un motiv potrivit." },
+        { "puncte": 3, "descriere": "Trei dintre cele patru elemente (de exemplu, a1, a2 și părerea, fără motiv)." },
+        { "puncte": 2, "descriere": "Două dintre cele patru elemente (de exemplu, numai partea a) rezolvată corect)." },
+        { "puncte": 1, "descriere": "Un singur element (de exemplu, doar „Mănâncă melci.” sau doar „S-a purtat frumos.”)." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau fără legătură cu textul și cu cerința." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Explică de ce ariciul este un prieten al grădinii și își exprimă părerea despre purtarea lui Luca, susținută de un motiv din text.",
+        "B": "Rezolvă trei dintre cele patru cerințe (explicația este incompletă sau lipsește motivul părerii).",
+        "S": "Rezolvă două dintre cele patru cerințe (de exemplu, numai partea a) sau numai partea b)).",
+        "I": "Rezolvă cel mult una dintre cerințe sau răspunde fără legătură cu textul."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": ["4.2", "4.1"],
+      "lectii": ["3-romana-cartea-postala", "3-romana-ortografia"],
+      "nivel": "rationament",
+      "tip": "redactare",
+      "text": "t1",
+      "cerinta": "Imaginează-ți că ești Luca. A început școala și îi scrii bunicii o carte poștală de 4–6 propoziții. Întreab-o ce mai face ariciul și povestește-i ceva despre prima ta zi de școală. Nu uita formula de adresare, formula de încheiere și semnătura.",
+      "spatiu": 8,
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "Îndeplinește toate cele cinci criterii (câte un punct pentru fiecare): (a) are formulă de adresare (de exemplu: „Dragă bunico,”), formulă de încheiere (de exemplu: „Te îmbrățișez!”) și semnătură (de exemplu: „Luca”); (b) întreabă despre arici (de exemplu: dacă mai vine seara la farfurioara cu apă); (c) povestește ceva despre prima zi de școală (colegi, învățătoare, clasă, flori); (d) are 4–6 propoziții legate între ele, potrivite pentru o carte poștală; (e) scrie corect: literă mare la începutul propoziției și la nume, semne de punctuație potrivite, cel mult două greșeli de ortografie. Exemplu: „Dragă bunico, Ce mai face ariciul nostru? Mai vine seara să bea apă? Ieri a început școala. Doamna învățătoare ne-a primit cu baloane, iar eu stau în bancă tot cu Matei. Te îmbrățișez! Luca”" },
+        { "puncte": 4, "descriere": "Îndeplinește patru dintre cele cinci criterii." },
+        { "puncte": 3, "descriere": "Îndeplinește trei dintre cele cinci criterii." },
+        { "puncte": 2, "descriere": "Îndeplinește două dintre cele cinci criterii." },
+        { "puncte": 1, "descriere": "Îndeplinește un singur criteriu (de exemplu, scrie doar una-două propoziții potrivite cu cerința)." },
+        { "puncte": 0, "descriere": "Răspuns lipsă sau fără legătură cu cerința." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 2 },
+      "descriptori": {
+        "FB": "Scrie o carte poștală completă (adresare, întrebare despre arici, întâmplare de la școală, încheiere, semnătură), în 4–6 propoziții legate, corect scrise.",
+        "B": "Scrie o carte poștală căreia îi lipsește un singur element cerut (de exemplu, semnătura) sau care are mai multe greșeli de scriere.",
+        "S": "Scrie o carte poștală incompletă, care îndeplinește două sau trei dintre criterii.",
+        "I": "Scrie cel mult una-două propoziții potrivite cu cerința sau nu scrie cartea poștală."
+      }
+    }
+  ]
+}

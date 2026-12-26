@@ -1,0 +1,235 @@
+{
+  "id": "2-romana-initial",
+  "fel": "initial",
+  "clasa": 2,
+  "materie": "romana",
+  "titlu": "Pufi, prietenul din vacanță",
+  "durata": 40,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Pufi, prietenul din vacanță",
+      "autor": "",
+      "paragrafe": [
+        "În vacanța de vară, Ilinca a stat la bunici, într-un sat de lângă munte.",
+        "Într-o dimineață, fetița a auzit un mieunat lângă fântână. Acolo era un pisoi gri, cu o pată albă pe nas.",
+        "– Bunico, pot să-l păstrez? a întrebat Ilinca.",
+        "– Da, dacă ai grijă de el, a răspuns bunica.",
+        "Ilinca i-a dat lapte și i-a făcut un culcuș dintr-un coș cu o pernuță. L-a numit Pufi.",
+        "În toamnă, Ilinca a plecat acasă, la școală, iar Pufi a rămas la bunici. Acum fetița abia așteaptă vacanța de iarnă."
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": ["3.2"],
+      "lectii": ["1-romana-textul-cine-unde-cand"],
+      "nivel": "cunoastere",
+      "tip": "alegere-multipla",
+      "text": "t1",
+      "cerinta": "Citește textul „Pufi, prietenul din vacanță”. Încercuiește răspunsul corect.",
+      "intrebari": [
+        { "text": "Unde a stat Ilinca în vacanța de vară?", "variante": ["la mare", "la bunici, într-un sat", "într-o tabără"], "corect": 1 },
+        { "text": "Cum arăta pisoiul?", "variante": ["era negru, cu lăbuțe albe", "era alb, cu pete negre", "era gri, cu o pată albă pe nas"], "corect": 2 },
+        { "text": "Ce i-a dat Ilinca pisoiului?", "variante": ["lapte", "pâine", "un pește"], "corect": 0 }
+      ],
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Toate trei răspunsurile corecte: „la bunici, într-un sat”; „era gri, cu o pată albă pe nas”; „lapte”." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect, mai multe variante încercuite la fiecare întrebare sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 3, "B": 2, "S": 1 },
+      "descriptori": {
+        "FB": "Găsește în text toate cele trei informații cerute (locul, cum arăta pisoiul, ce i-a dat Ilinca).",
+        "B": "Găsește în text două dintre cele trei informații cerute.",
+        "S": "Găsește în text o singură informație cerută.",
+        "I": "Nu găsește în text nicio informație cerută."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": ["3.2"],
+      "lectii": ["1-romana-textul-cine-unde-cand"],
+      "nivel": "cunoastere",
+      "tip": "adevarat-fals",
+      "text": "t1",
+      "cerinta": "Scrie A dacă afirmația este adevărată și F dacă este falsă, după text.",
+      "afirmatii": [
+        { "text": "Pisoiul a primit numele Pufi.", "corect": true },
+        { "text": "Ilinca a găsit pisoiul într-o seară, în grădină.", "corect": false },
+        { "text": "Bunica i-a dat voie Ilincăi să păstreze pisoiul.", "corect": true },
+        { "text": "În toamnă, Pufi a plecat cu Ilinca la școală.", "corect": false }
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "A, F, A, F: toate patru răspunsurile corecte (câte un punct pentru fiecare răspuns corect)." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Stabilește corect, după text, dacă toate cele patru afirmații sunt adevărate sau false.",
+        "B": "Stabilește corect trei afirmații.",
+        "S": "Stabilește corect două afirmații.",
+        "I": "Stabilește corect cel mult o afirmație."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": ["1.3"],
+      "lectii": ["1-romana-sens-asemanator"],
+      "nivel": "cunoastere",
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare cuvânt din stânga cu cuvântul care are sens asemănător, din dreapta.",
+      "perechi": [
+        ["bucuros", "vesel"],
+        ["a privi", "a se uita"],
+        ["mic", "mititel"],
+        ["a spus", "a zis"]
+      ],
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Toate patru legăturile corecte: bucuros – vesel; a privi – a se uita; mic – mititel; a spus – a zis." },
+        { "puncte": 3, "descriere": "Trei legături corecte." },
+        { "puncte": 2, "descriere": "Două legături corecte." },
+        { "puncte": 1, "descriere": "O legătură corectă." },
+        { "puncte": 0, "descriere": "Nicio legătură corectă sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Recunoaște cuvântul cu sens asemănător pentru toate cele patru cuvinte.",
+        "B": "Recunoaște cuvântul cu sens asemănător pentru trei cuvinte.",
+        "S": "Recunoaște cuvântul cu sens asemănător pentru două cuvinte.",
+        "I": "Recunoaște cuvântul cu sens asemănător pentru cel mult un cuvânt."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": ["1.3"],
+      "lectii": ["1-romana-silaba"],
+      "nivel": "aplicare",
+      "tip": "exercitii",
+      "cerinta": "Desparte în silabe cuvintele din text. În paranteză, scrie câte silabe are fiecare cuvânt.\na) pisoi: ____________________ ( ___ )\nb) fântână: ____________________ ( ___ )\nc) dimineață: ____________________ ( ___ )\nd) lapte: ____________________ ( ___ )",
+      "spatiu": 4,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) pi-soi (2); b) fân-tâ-nă (3); c) di-mi-nea-ță (4); d) lap-te (2) – toate patru cuvintele despărțite corect, cu numărul corect de silabe. Un cuvânt primește punctul numai dacă despărțirea și numărul silabelor sunt amândouă corecte." },
+        { "puncte": 3, "descriere": "Trei cuvinte despărțite corect, cu numărul corect de silabe." },
+        { "puncte": 2, "descriere": "Două cuvinte despărțite corect, cu numărul corect de silabe." },
+        { "puncte": 1, "descriere": "Un cuvânt despărțit corect, cu numărul corect de silabe." },
+        { "puncte": 0, "descriere": "Niciun cuvânt despărțit corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Desparte corect în silabe toate cele patru cuvinte, inclusiv cele cu „oi” și „ea”, și numără corect silabele.",
+        "B": "Desparte corect în silabe trei cuvinte, cu numărul corect de silabe.",
+        "S": "Desparte corect în silabe două cuvinte, cu numărul corect de silabe.",
+        "I": "Desparte corect în silabe cel mult un cuvânt."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": ["4.1", "4.2"],
+      "lectii": ["1-romana-majuscula-propozitie-titlu", "1-romana-majuscula-nume", "1-romana-punctul-semnul-intrebarii"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Transcrie propozițiile cu litere de mână. Scrie cu literă mare unde trebuie și pune la sfârșit semnul potrivit: punct (.) sau semnul întrebării (?).\na) pisoiul se numește pufi\nb) unde doarme pufi",
+      "spatiu": 4,
+      "max": 6,
+      "barem": [
+        { "puncte": 6, "descriere": "a) Pisoiul se numește Pufi. b) Unde doarme Pufi? Se punctează 6 elemente, câte 1 punct: majuscula de la începutul fiecărei propoziții (Pisoiul, Unde), majuscula de la numele Pufi în fiecare propoziție și semnul de la sfârșit (punct la a), semnul întrebării la b). Toate cele 6 elemente sunt corecte." },
+        { "puncte": 5, "descriere": "Cinci din cele șase elemente sunt corecte (de exemplu, pune punct în loc de semnul întrebării la b)." },
+        { "puncte": 4, "descriere": "Patru din cele șase elemente sunt corecte." },
+        { "puncte": 3, "descriere": "Trei din cele șase elemente sunt corecte." },
+        { "puncte": 2, "descriere": "Două din cele șase elemente sunt corecte." },
+        { "puncte": 1, "descriere": "Un singur element corect." },
+        { "puncte": 0, "descriere": "Niciun element corect sau propozițiile nu sunt transcrise." }
+      ],
+      "praguri": { "FB": 6, "B": 4, "S": 2 },
+      "descriptori": {
+        "FB": "Transcrie corect ambele propoziții: literă mare la început și la numele animalului, punct după propoziția care spune și semnul întrebării după cea care întreabă.",
+        "B": "Transcrie propozițiile cu una sau două greșeli de majusculă sau de punctuație.",
+        "S": "Transcrie propozițiile cu trei sau patru greșeli de majusculă sau de punctuație.",
+        "I": "Folosește corect cel mult o majusculă sau un semn de punctuație."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": ["4.1", "3.1"],
+      "lectii": ["1-romana-ce-ci-ge-gi", "1-romana-che-chi-ghe-ghi"],
+      "nivel": "aplicare",
+      "tip": "completare",
+      "cerinta": "Completează cuvintele cu grupul de litere potrivit. Alege din: ce, ci, ge, gi, che, chi, ghe, ghi.\na) ure______\nb) ______ozdan\nc) ______amantan\nd) ve______ni",
+      "spatiu": 2,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) ureche (che); b) ghiozdan (ghi); c) geamantan (ge); d) vecini (ci) – toate patru corecte." },
+        { "puncte": 3, "descriere": "Trei cuvinte completate corect." },
+        { "puncte": 2, "descriere": "Două cuvinte completate corect." },
+        { "puncte": 1, "descriere": "Un cuvânt completat corect." },
+        { "puncte": 0, "descriere": "Niciun cuvânt completat corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Completează corect toate cele patru cuvinte cu grupurile de litere che, ghi, ge, ci.",
+        "B": "Completează corect trei cuvinte.",
+        "S": "Completează corect două cuvinte.",
+        "I": "Completează corect cel mult un cuvânt."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": ["3.2"],
+      "lectii": ["1-romana-textul-cine-unde-cand"],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "Răspunde în scris, cu câte o propoziție.\na) Scrie un lucru pe care l-a făcut Ilinca pentru ca Pufi să se simtă bine.\nb) De ce crezi că Ilinca abia așteaptă vacanța de iarnă?",
+      "spatiu": 4,
+      "max": 3,
+      "barem": [
+        { "puncte": 3, "descriere": "Se dau 3 puncte, câte unul pentru: idee corectă la a), de exemplu: „Ilinca i-a dat lapte.” sau „I-a făcut un culcuș dintr-un coș.”; idee potrivită la b), de exemplu: „Ilinca vrea să se joace iar cu Pufi.” sau „Îi este dor de Pufi și de bunici.”; ambele răspunsuri scrise ca propoziții, cu literă mare la început și punct la sfârșit. Toate trei criteriile sunt îndeplinite." },
+        { "puncte": 2, "descriere": "Două criterii îndeplinite: ambele idei sunt potrivite, dar propozițiile nu au literă mare sau punct; sau o singură idee potrivită, scrisă ca propoziție corectă." },
+        { "puncte": 1, "descriere": "O singură idee potrivită, scrisă fără literă mare sau fără punct." },
+        { "puncte": 0, "descriere": "Nicio idee potrivită cu textul sau răspuns lipsă. Punctul pentru scrierea propoziției se dă numai împreună cu o idee potrivită." }
+      ],
+      "praguri": { "FB": 3, "B": 2, "S": 1 },
+      "descriptori": {
+        "FB": "Găsește în text o faptă prin care Ilinca are grijă de pisoi și explică de ce fetița așteaptă vacanța, în propoziții scrise corect.",
+        "B": "Dă ambele răspunsuri, dar nu scrie corect propozițiile, sau dă un răspuns potrivit, scris corect.",
+        "S": "Dă un singur răspuns potrivit, scris cu greșeli de majusculă sau de punctuație.",
+        "I": "Nu dă niciun răspuns potrivit cu textul."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": ["4.2", "4.3"],
+      "lectii": ["1-romana-biletul", "1-romana-majuscula-propozitie-titlu"],
+      "nivel": "rationament",
+      "tip": "redactare",
+      "cerinta": "Imaginează-ți că ești Ilinca. Scrie un bilet scurt pentru bunica, în care o rogi să aibă grijă de Pufi cât ești la școală. Biletul trebuie să aibă: cui îi scrii, mesajul (una sau două propoziții) și cine semnează.",
+      "spatiu": 6,
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "Criterii: 1 punct pentru adresare (de exemplu, „Dragă bunico,”); 2 puncte pentru mesaj: rugămintea despre Pufi, cu înțeles (1 punct), și încă o idee potrivită, de exemplu ce să-i dea pisoiului sau o mulțumire (1 punct); 1 punct pentru semnătură (Ilinca); 1 punct dacă propozițiile încep cu literă mare și au semnul potrivit la sfârșit. Exemplu: „Dragă bunico, / Te rog să ai grijă de Pufi. Dă-i lapte în fiecare dimineață. / Ilinca” Toate criteriile sunt îndeplinite." },
+        { "puncte": 4, "descriere": "Lipsește un singur element: adresarea, semnătura, a doua idee din mesaj sau scrierea corectă (majuscule și semne de punctuație)." },
+        { "puncte": 3, "descriere": "Biletul are rugămintea despre Pufi și încă două dintre elementele cerute." },
+        { "puncte": 2, "descriere": "Biletul are rugămintea despre Pufi și încă un element (de exemplu, numai adresarea sau numai semnătura)." },
+        { "puncte": 1, "descriere": "Scrie numai rugămintea despre Pufi, fără celelalte elemente; sau nu are mesaj, dar scrie adresarea și/sau semnătura (fără mesaj cu înțeles se dă cel mult 1 punct)." },
+        { "puncte": 0, "descriere": "Nu scrie niciun element potrivit al biletului sau răspuns lipsă. Punctul pentru scrierea corectă se dă numai dacă biletul are un mesaj." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 2 },
+      "descriptori": {
+        "FB": "Scrie un bilet complet: adresare, mesaj cu rugămintea și încă o idee, semnătură, cu majuscule și semne de punctuație corecte.",
+        "B": "Scrie un bilet cu mesaj potrivit, căruia îi lipsește un singur element sau care are greșeli de scriere.",
+        "S": "Scrie rugămintea despre Pufi, dar biletul nu are cele mai multe dintre părțile cerute.",
+        "I": "Nu scrie un mesaj potrivit pentru bilet."
+      }
+    }
+  ]
+}

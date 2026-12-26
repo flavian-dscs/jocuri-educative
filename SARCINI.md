@@ -71,8 +71,15 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
        punctele itemilor ei, împărțite egal când un item are mai multe competențe; testele se dau pe hârtie (varianta pe
        tabletă mai târziu); un singur test final pe clasă și materie; calificativele nu intră singure în catalog; durata 40 de
        minute la clasa I, 45 la II–IV. Competența 3.3 de la educație civică e opțională în programă.
-     - [ ] 3b, evaluarea inițială: aceleași pagini cu `fel: "initial"` (testele din achizițiile anului trecut), comparația
-       inițial–final pe competențe și legătura cu evaluarea inițială de la învățarea remedială.
+     - [x] 3b, evaluarea inițială (v133; Flavian, 25.12: „începe cu 3b și apoi pune totul pe live”): 10 teste inițiale originale
+       din materia anului trecut (română și matematică la I–IV; științe și educație civică la a IV-a), comparația inițial → final
+       pe clasă și materie, legătura cu grupele ÎR, comparația în raportul învățării, școala demo.
+     - [x] Decizii 3b (ale noastre): fără test inițial la materiile care încep în acel an (istorie, geografie la a IV-a; științe și
+       educație civică la a III-a); la clasa I testul e din clasa pregătitoare și învățătorul citește cerințele; comparația pe
+       competențe generale doar când programele au aceleași competențe generale (nu între a II-a și a III-a); un elev „a urcat”
+       când calificativul final e mai mare decât cel inițial (confirmat sau, până la confirmare, propus); elevii cu I la română și
+       matematică sunt doar propuși pentru ÎR, decizia e a învățătorului.
+     - [ ] De făcut 3b: testele inițiale citite de câte o învățătoare la fiecare clasă, odată cu cele finale.
   4. Secretariat: registrul de intrări-ieșiri (coloanele după registrul școlii) și adeverințe de elev; fără CNP salvat; gata pe 21.05.2027.
      - [x] 4, partea de aplicație (v133, încă nepublicată; Flavian, 25.12: „trecem la pct 4”): 📒 Registrul de intrări-ieșiri
        (numere continue pe an, primul număr de pe registrul de hârtie, ordinea zilelor, legătura cu răspunsul și cu documentul

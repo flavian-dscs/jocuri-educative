@@ -633,7 +633,7 @@ function meniuClasa(orgId, path, navLink) {
       navLink(`${b}/bilet`, '🎟️', 'Bilet de ieșire'),
       navLink(`${b}/teste`, '📋', 'Teste de unitate'),
       c && [2, 4].includes(c.grade) ? navLink(`${b}/evaluare-nationala`, '🎯', 'Evaluarea Națională') : null,
-      c && c.grade >= 1 && c.grade <= 4 ? navLink(`${b}/evaluare-finala`, '📝', 'Evaluarea finală') : null,
+      c && c.grade >= 1 && c.grade <= 4 ? navLink(`${b}/evaluare-finala`, '📝', 'Evaluări (inițială, finală)') : null,
       navLink(`${b}/provocarea-zilei`, '🔥', 'Provocarea zilei'),
       navLink(`${b}/harta`, '🗺️', 'Harta clasei'),
       navLink(`${b}/diplome`, '🏆', 'Diplome'),

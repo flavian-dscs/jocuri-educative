@@ -657,6 +657,32 @@ function creeaza() {
         }
       }
 
+      // ---------- evaluarea inițială (I–IV), la începutul anului, din materia anului trecut: toate materiile cu test inițial,
+      // cu rezultate ceva mai slabe decât la final (ca să se vadă comparația), calificativele confirmate ----------
+      if (g >= 1 && g <= 4) {
+        const EF = require('./evaluare-finala');
+        const ziInit = [`${an.slice(0, 4)}-09-16`, ziIso(zileInUrma(1))].sort()[0];
+        for (const m of Object.keys(EF.MATERII_INITIAL[g])) {
+          const test = EF.teste().get(`${g}-${m}-initial`);
+          if (!test) continue;
+          const sid = Number(run('INSERT INTO ef_sesiuni (class_id, test_id, zi, created_by, created_at) VALUES (?, ?, ?, ?, ?)', cls.id, test.id, ziInit, cls.inv, `${ziInit} 10:00:00`).lastInsertRowid);
+          for (const [i, e] of cls.elevi.entries()) {
+            if (i % 13 === 4) {
+              run('INSERT INTO ef_punctaje (sesiune_id, student_id, absent, puncte) VALUES (?, ?, 1, ?)', sid, e.id, JSON.stringify(test.itemi.map(() => null)));
+              continue;
+            }
+            const forta = 0.36 + ((e.id * 37) % 50) / 100;
+            const puncte = test.itemi.map((it) => {
+              const greu = it.nivel === 'rationament' ? 0.2 : 0;
+              return Math.max(0, Math.min(it.max, Math.round(it.max * (forta - greu + (r() - 0.5) * 0.45))));
+            });
+            run('INSERT INTO ef_punctaje (sesiune_id, student_id, absent, puncte, calificativ) VALUES (?, ?, 0, ?, ?)', sid, e.id, JSON.stringify(puncte), EF.propune(test, puncte));
+          }
+          const sRow = one('SELECT * FROM ef_sesiuni WHERE id = ?', sid);
+          EF.salveazaMasuri(sRow, EF.raport(sRow).ciorna_masuri);
+        }
+      }
+
       // ---------- raportul anual (CP: Anexa 1, clasa I: Anexa 2): limbajul confirmat, la cognitiv propunerile încă de confirmat,
       // trei rapoarte finale, primele două trimise părinților (primul copil e al părintelui demo al clasei) ----------
       if (g <= 1) {

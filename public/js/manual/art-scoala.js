@@ -864,9 +864,9 @@ export default [
     note: [
       'Raportul doar adună ce există deja în aplicație: evaluarea finală, testele de unitate, exercițiile, învățarea remedială și Evaluarea Națională. Nu calculează nimic nou despre copii.',
       'La evaluarea finală se raportează calificativele confirmate de învățător. Cât timp unele nu sunt confirmate, apar cele propuse, cu mențiunea câte sunt încă neconfirmate.',
-      'Comparația cu începutul anului apare după evaluarea inițială din septembrie.',
+      'Când o clasă are la aceeași materie și evaluarea inițială, și pe cea finală, tabelul evaluării finale arată alături rezultatul de la evaluarea inițială și câți elevi au urcat un calificativ, iar „Pe scurt” spune cum s-a schimbat media. Înainte de evaluarea finală (de exemplu, în primul modul), raportul arată evaluarea inițială, iar competențele slabe vin din ea.',
       'Forma pentru inspectorat nu are numele copiilor și nici ale învățătorilor, nu are activitatea cadrelor didactice, iar orice grup de 1–4 copii apare „sub 5”, ca să nu poată fi recunoscut nimeni.',
-      'Activitatea cadrelor didactice are aceleași cifre ca adeverința de activitate (lecții și jocuri, teste, teme, ore remediale, evaluări finale), în ordine alfabetică. Nu e o notă și nu facem topuri între clase sau între învățători.',
+      'Activitatea cadrelor didactice are aceleași cifre ca adeverința de activitate (lecții și jocuri, teste, teme, ore remediale, evaluări inițiale și finale), în ordine alfabetică. Nu e o notă și nu facem topuri între clase sau între învățători.',
       'Ciorna măsurilor e făcută din cifre, după reguli fixe: competențele sub 50% primesc ore de recuperare, cele între 50% și 75% consolidare; se adaugă calificativele neconfirmate, reevaluarea ÎR și ariile slabe de la Evaluarea Națională.',
       'Numărul din registru se ia o singură dată pentru fiecare perioadă și formă; dacă numărul e anulat în registru, se poate lua altul.',
       'Învățătorul vede raportul doar pentru clasele lui, în forma internă, cu activitatea lui. Secretariatul și contabilitatea nu îl văd.',

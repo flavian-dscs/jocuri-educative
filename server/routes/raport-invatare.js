@@ -78,18 +78,25 @@ function raport(orgId, { perioada, forma = 'intern', vede = null, userId = null 
             WHERE class_id ${IN} AND student_id IS NOT NULL AND created_at >= ? AND created_at < date(?, '+1 day')`, ...ids, de, pana)
     : { n: 0, ok: 0, activi: 0 };
 
-  // ---------- evaluarea finală (punctul 3), în perioadă ----------
-  const finale = [];
+  // ---------- evaluarea inițială și cea finală (punctul 3), în perioadă ----------
+  const evaluari = [];
   for (const c of clase)
     for (const s of all('SELECT * FROM ef_sesiuni WHERE class_id = ? AND zi BETWEEN ? AND ? ORDER BY zi', c.id, de, pana)) {
       const t = EF.teste().get(s.test_id);
       if (!t) continue;
       const r = EF.raport(s);
       if (!r.prezenti) continue;
-      finale.push({ c, t, r });
+      evaluari.push({ c, t, r });
     }
-  const compEval = finale.flatMap(({ c, r }) => r.competente.filter((x) => x.procent != null).map((x) => ({ ...x, c, materie: r.test.materie_nume })));
+  const finale = evaluari.filter((x) => x.t.fel === 'final');
+  const initiale = evaluari.filter((x) => x.t.fel === 'initial');
+  // competențele: din evaluarea finală; dacă nu e încă dată în perioadă, din cea inițială
+  const dinFinala = finale.length > 0;
+  const compEval = (dinFinala ? finale : initiale).flatMap(({ c, r }) => r.competente.filter((x) => x.procent != null).map((x) => ({ ...x, c, materie: r.test.materie_nume })));
   const formate = compEval.filter((x) => x.nivel === 'formata').length;
+  // comparațiile inițial → final (clasele cu ambele teste la aceeași materie)
+  const comparatii = finale.map(({ c, t }) => EF.comparatie(c, t.materie)).filter(Boolean);
+  const medie = (xs) => (xs.length ? Math.round(xs.reduce((a, x) => a + x, 0) / xs.length) : null);
 
   // ---------- învățarea remedială ----------
   const IR = require('./remediere').raportScoalaIR(orgId);
@@ -104,10 +111,13 @@ function raport(orgId, { perioada, forma = 'intern', vede = null, userId = null 
       sens: elevi ? `${procent(ans.activi, elevi)}% dintre elevii claselor CP–IV au răspuns la cel puțin o întrebare în perioadă (${ans.n} răspunsuri, ${procent(ans.ok, ans.n) ?? 0}% corecte).` : 'Școala nu are încă elevi în clase.',
     },
     {
-      cifra: formate, din: compEval.length, eticheta: 'competențe formate la evaluarea finală',
+      cifra: formate, din: compEval.length, eticheta: `competențe formate la evaluarea ${dinFinala ? 'finală' : 'inițială'}`,
       sens: compEval.length
-        ? `Din ${compEval.length} competențe evaluate (pe clase și materii), ${formate} au cel puțin 75% din punctaj. Comparația cu începutul anului apare după evaluarea inițială din septembrie.`
-        : 'Evaluarea finală nu a fost încă dată în această perioadă; secțiunea se completează după ea.',
+        ? `Din ${compEval.length} competențe evaluate (pe clase și materii), ${formate} au cel puțin 75% din punctaj. ${
+          comparatii.length
+            ? `La ${comparatii.length} ${comparatii.length === 1 ? 'clasă și materie' : 'clase și materii'} cu ambele evaluări, media a trecut de la ${medie(comparatii.map((x) => x.initial.media))}% (inițial) la ${medie(comparatii.map((x) => x.final.media))}% (final); ${n(comparatii.reduce((a, x) => a + x.elevi.au_urcat, 0))} din ${n(comparatii.reduce((a, x) => a + x.elevi.comparati, 0))} elevi au urcat cel puțin un calificativ.`
+            : dinFinala ? 'Comparația cu începutul anului apare când clasa are și evaluarea inițială la aceeași materie.' : 'Evaluarea finală vine la sfârșitul anului.'}`
+        : 'Evaluările inițială și finală nu au fost date în această perioadă; secțiunea se completează după ele.',
     },
     {
       cifra: n(irSum('in_grupe')), eticheta: 'copii în grupele de învățare remedială',
@@ -133,24 +143,30 @@ function raport(orgId, { perioada, forma = 'intern', vede = null, userId = null 
     }
     return { teste: lista.length, lucrari: trimise, distributie: d };
   };
+  const scurt = (r) => ({ zi: r.sesiune.zi, prezenti: n(r.prezenti), media: r.media, distributie: dist(r.toate_confirmate ? r.confirmate_dist : r.propuse), doar_propuse: !r.toate_confirmate });
   const pe_clase = clase.map((c) => {
+    const ini = initiale.filter((x) => x.c.id === c.id).map(({ t, r }) => ({ materie: r.test.materie_nume, ...scurt(r), neconfirmate: r.prezenti - r.confirmate, t: t.id }));
     const f = finale.filter((x) => x.c.id === c.id).map(({ t, r }) => ({
       materie: r.test.materie_nume, zi: r.sesiune.zi, prezenti: n(r.prezenti), media: r.media,
       confirmate: r.confirmate, neconfirmate: r.prezenti - r.confirmate,
       // ce se raportează: calificativele confirmate de învățător; până la confirmare, cele propuse, marcate ca atare
       distributie: dist(r.toate_confirmate ? r.confirmate_dist : r.propuse), doar_propuse: !r.toate_confirmate,
-      initiala: null, // evaluarea inițială (3b) vine în septembrie
+      // evaluarea inițială a clasei la aceeași materie (de la începutul anului, chiar dacă e în altă perioadă)
+      initiala: (() => {
+        const cmp = EF.comparatie(c, t.materie);
+        return cmp ? { zi: cmp.initial.zi, prezenti: n(cmp.initial.prezenti), media: cmp.initial.media, distributie: dist(cmp.initial.distributie), au_urcat: n(cmp.elevi.au_urcat), comparati: n(cmp.elevi.comparati) } : null;
+      })(),
       t: t.id,
     }));
     const u = teste(c);
-    return { id: c.id, clasa: numeClasa(c), grade: c.grade, invatator: insp ? null : c.inv || null, finale: f, teste: { ...u, lucrari: n(u.lucrari), distributie: dist(u.distributie) } };
+    return { id: c.id, clasa: numeClasa(c), grade: c.grade, invatator: insp ? null : c.inv || null, initiale: ini, finale: f, teste: { ...u, lucrari: n(u.lucrari), distributie: dist(u.distributie) } };
   });
 
   // ---------- 3. competențele cele mai slabe (din evaluarea finală; altfel din exercițiile pe unități) ----------
   let competente;
   let sursa;
   if (compEval.length) {
-    sursa = 'evaluarea finală';
+    sursa = dinFinala ? 'evaluarea finală' : 'evaluarea inițială';
     competente = [...compEval].sort((a, b) => a.procent - b.procent).slice(0, 5).map((x) => ({
       clasa: numeClasa(x.c), class_id: x.c.id, materie: x.materie, cod: x.cod, text: x.text, procent: x.procent, lectii: x.lectii.map((l) => l.titlu),
     }));
@@ -219,8 +235,8 @@ function raport(orgId, { perioada, forma = 'intern', vede = null, userId = null 
   for (const x of competente.filter((c) => c.procent >= 50 && c.procent < 75).slice(0, 2))
     ciorna.push(`La ${mic(x.clasa)}, ${x.materie}: ${x.cod ? `competența ${x.cod}` : x.text} este în curs de formare (${x.procent}%). Măsură: exerciții de consolidare în orele obișnuite și ca temă.`);
   if (elevi && procent(ans.activi, elevi) < 60) ciorna.push(`Doar ${procent(ans.activi, elevi)}% dintre elevi au lucrat în aplicație în perioadă. Măsură: câte o lecție sau un joc pe săptămână la fiecare clasă și tema de acasă din aplicație.`);
-  const neconf = pe_clase.reduce((t, c) => t + c.finale.reduce((a, f) => a + f.neconfirmate, 0), 0);
-  if (neconf) ciorna.push(`La evaluarea finală sunt ${n(neconf)} calificative încă neconfirmate de învățători. Măsură: confirmarea lor înainte de consiliul profesoral.`);
+  const neconf = pe_clase.reduce((t, c) => t + (dinFinala ? c.finale : c.initiale).reduce((a, f) => a + f.neconfirmate, 0), 0);
+  if (neconf) ciorna.push(`La evaluarea ${dinFinala ? 'finală' : 'inițială'} sunt ${n(neconf)} calificative încă neconfirmate de învățători. Măsură: confirmarea lor înainte de consiliul profesoral.`);
   if (irSum('in_grupe') && irProgres.reevaluati === 0) ciorna.push('La învățarea remedială nu s-a făcut încă reevaluarea de progres. Măsură: evaluarea de progres pentru copiii din grupe, ca să se vadă cine poate ieși din ÎR.');
   if (en) for (const nv of en.niveluri) for (const p of nv.probe) for (const a of p.arii.filter((x) => x.procent < 50))
     ciorna.push(`Evaluarea Națională, ${nv.nume}, ${p.nume}: aria „${a.nume}” are ${a.procent}%. Măsură: inclusă în planul de acțiune al școlii.`);
@@ -297,8 +313,10 @@ router.get('/orgs/:orgId/raport-invatare.csv', (req, res) => {
   const rows = [[`Raportul învățării · ${r.scoala.nume} · ${r.perioada.nume} · forma ${r.forma_nume}`], []];
   rows.push(['Pe scurt']);
   for (const x of r.pe_scurt) rows.push([x.eticheta, x.din != null ? `${x.cifra} din ${x.din}` : x.cifra, x.sens]);
-  rows.push([], ['Evaluarea finală', 'Clasa', 'Materia', 'Prezenți', 'Media %', 'FB', 'B', 'S', 'I', 'Calificative']);
-  for (const c of r.pe_clase) for (const f of c.finale) rows.push(['', c.clasa, f.materie, f.prezenti, f.media, f.distributie.FB, f.distributie.B, f.distributie.S, f.distributie.I, f.doar_propuse ? 'propuse (neconfirmate toate)' : 'confirmate']);
+  rows.push([], ['Evaluarea inițială', 'Clasa', 'Materia', 'Prezenți', 'Media %', 'FB', 'B', 'S', 'I', 'Calificative']);
+  for (const c of r.pe_clase) for (const f of c.initiale) rows.push(['', c.clasa, f.materie, f.prezenti, f.media, f.distributie.FB, f.distributie.B, f.distributie.S, f.distributie.I, f.doar_propuse ? 'propuse (neconfirmate toate)' : 'confirmate']);
+  rows.push([], ['Evaluarea finală', 'Clasa', 'Materia', 'Prezenți', 'Media %', 'FB', 'B', 'S', 'I', 'Calificative', 'Media la evaluarea inițială %', 'Au urcat un calificativ']);
+  for (const c of r.pe_clase) for (const f of c.finale) rows.push(['', c.clasa, f.materie, f.prezenti, f.media, f.distributie.FB, f.distributie.B, f.distributie.S, f.distributie.I, f.doar_propuse ? 'propuse (neconfirmate toate)' : 'confirmate', f.initiala?.media ?? '', f.initiala ? `${f.initiala.au_urcat} din ${f.initiala.comparati}` : '']);
   rows.push([], ['Testele de unitate', 'Clasa', 'Teste', 'Lucrări', 'FB', 'B', 'S', 'I']);
   for (const c of r.pe_clase) rows.push(['', c.clasa, c.teste.teste, c.teste.lucrari, c.teste.distributie.FB, c.teste.distributie.B, c.teste.distributie.S, c.teste.distributie.I]);
   rows.push([], [`Competențele cele mai slabe (din ${r.competente.sursa})`, 'Clasa', 'Materia', 'Competența', 'Procent', 'Ore remediale', 'Teme']);
@@ -306,7 +324,7 @@ router.get('/orgs/:orgId/raport-invatare.csv', (req, res) => {
   rows.push([], ['Învățarea remedială', 'Clasa', 'Elevi', 'În grupe', 'Grupe', 'PII', 'Ore', 'Prezență %']);
   for (const c of r.remediere.clase) rows.push(['', c.clasa, c.elevi, c.in_grupe, c.grupe, c.pii, c.sedinte, c.prezenta]);
   if (r.profesori) {
-    rows.push([], ['Activitatea cadrelor didactice', 'Numele', 'Lecții și jocuri', 'Teste', 'Teme', 'Ore remediale', 'Evaluări finale']);
+    rows.push([], ['Activitatea cadrelor didactice', 'Numele', 'Lecții și jocuri', 'Teste', 'Teme', 'Ore remediale', 'Evaluări (inițiale și finale)']);
     for (const p of r.profesori) rows.push(['', p.nume, p.lectii, p.teste, p.teme, p.ore_remediale, p.evaluari_finale]);
   }
   rows.push([], ['Măsurile propuse'], ...String(r.masuri.text || r.masuri.ciorna).split('\n').map((l) => ['', l]));

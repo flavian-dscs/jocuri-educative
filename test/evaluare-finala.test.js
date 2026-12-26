@@ -33,6 +33,31 @@ test('testele finale: câte unul pentru fiecare clasă × materie (14), toate tr
   assert.deepEqual(EF.materiiPentru(0), []);
 });
 
+test('testele inițiale: din materia anului trecut, câte unul pe materie (10), toate trec verificarea', () => {
+  let n = 0;
+  for (const [g, materii] of Object.entries(EF.MATERII_INITIAL))
+    for (const m of Object.keys(materii)) {
+      const t = EF.teste().get(`${g}-${m}-initial`);
+      assert.ok(t, `lipsește testul inițial ${g}-${m}`);
+      n++;
+      assert.equal(EF.dinClasa(t), Number(g) - 1, 'programa e cea de anul trecut');
+      const total = EF.totalTest(t);
+      assert.ok(total >= 20 && total <= 45, `${t.id}: ${total} puncte`);
+      assert.ok(!/test oficial/i.test(JSON.stringify(t).replace(/nu (este|e) (un )?test(ul)? oficial/gi, '')), `${t.id}: nu se prezintă ca test oficial`);
+      assert.ok(!/[şţŞŢ]/.test(JSON.stringify(t)), `${t.id}: diacritice cu sedilă`);
+      for (const r of EF.matrice(t).randuri) assert.ok(r.text, `${t.id}: competența ${r.cod} nu are text`);
+      const tip = EF.testPentruTipar(t.id);
+      assert.equal(tip.din_clasa_nume, EF.NUME_CLASA[Number(g) - 1]);
+    }
+  assert.equal(n, 10);
+  assert.deepEqual(EF.materiiPentru(4, 'initial').map((x) => x.materie), ['romana', 'matematica', 'stiinte', 'civica']);
+  assert.deepEqual(EF.materiiPentru(3, 'initial').map((x) => x.materie), ['romana', 'matematica'], 'științele și educația civică încep la a III-a');
+  // un test inițial de clasa I verifică lecțiile clasei pregătitoare, nu pe cele de clasa I
+  const t1 = JSON.parse(JSON.stringify(EF.testul('1-matematica-initial')));
+  t1.itemi[0].lectii = ['1-matematica-numere-0-100'];
+  assert.match(EF.probleme(t1, '1-matematica-initial.json').join(' '), /clasa pregătitoare/);
+});
+
 test('descriptorii, calificativul propus și matricea de specificații', () => {
   const it = { max: 4, praguri: { FB: 4, B: 3, S: 2 } };
   assert.deepEqual([4, 3, 2, 1, 0, null].map((p) => EF.nivelItem(it, p)), ['FB', 'B', 'S', 'I', 'I', null]);
@@ -180,6 +205,34 @@ test('evaluarea finală: dosarul, testul dat, punctajele, calificativele, măsur
     assert.equal(r.body.raport.sesiune.zi, '2027-06-04');
     r = await inv('GET', `/classes/${c2}/ef`);
     assert.deepEqual(r.body.sesiuni.map((s) => [s.test_id, s.trecuti, s.confirmate]), [['2-matematica-final', 3, 3]]);
+
+    // evaluarea inițială: comparația inițial → final și legătura cu ÎR
+    r = await inv('GET', `/classes/${c2}/ef`);
+    assert.deepEqual(r.body.materii_initial.map((x) => x.materie), ['romana', 'matematica']);
+    assert.deepEqual(r.body.comparatii, [], 'fără test inițial nu e comparație');
+    r = await inv('POST', `/classes/${c2}/ef/sesiuni`, { test_id: '2-matematica-initial', zi: '2026-09-15' });
+    assert.equal(r.status, 201);
+    const sidI = r.body.id;
+    const ti = EF.testul('2-matematica-initial');
+    r = await inv('PUT', `/classes/${c2}/ef/sesiuni/${sidI}/punctaje`, {
+      rezultate: [
+        { student_id: elevi[0], puncte: ti.itemi.map((it) => it.praguri.B) }, // B, apoi FB la final: a urcat
+        { student_id: elevi[1], puncte: ti.itemi.map(() => 0) }, // I, apoi I: la fel
+        { student_id: elevi[2], puncte: ti.itemi.map((it) => it.max) }, // FB, apoi B: a coborât
+      ],
+    });
+    assert.equal(r.status, 200);
+    assert.equal(r.body.raport.test.fel, 'initial');
+    assert.equal(r.body.raport.din_clasa, 'clasa I');
+    assert.ok(r.body.raport.generale.length >= 2);
+    assert.deepEqual(r.body.raport.remediala.elevi.map((x) => [x.id, x.calificativ]), [[elevi[1], 'I']]);
+    assert.equal(r.body.raport.remediala.propusi, 1);
+    r = await inv('GET', `/classes/${c2}/ef/sesiuni/${sid}`);
+    const cmp = r.body.comparatie;
+    assert.ok(cmp, 'testul final are comparația cu cel inițial');
+    assert.deepEqual(cmp.elevi, { comparati: 3, au_urcat: 1, la_fel: 1, au_coborat: 1 });
+    assert.ok(cmp.generale?.length, 'clasa I și a II-a au aceleași competențe generale');
+    assert.equal((await inv('GET', `/classes/${c2}/ef`)).body.comparatii.length, 1);
 
     assert.equal((await profesor('DELETE', `/classes/${c2}/ef/sesiuni/${sid}`)).status, 403);
     assert.equal((await director('DELETE', `/classes/${c2}/ef/sesiuni/${sid}`)).status, 200, 'directorul poate șterge');

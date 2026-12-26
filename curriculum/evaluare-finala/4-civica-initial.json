@@ -1,0 +1,243 @@
+{
+  "id": "4-civica-initial",
+  "fel": "initial",
+  "clasa": 4,
+  "materie": "civica",
+  "titlu": "Amintiri din tabăra de vară",
+  "durata": 45,
+  "texte": [
+    {
+      "id": "t1",
+      "titlu": "Brădușii",
+      "autor": "",
+      "paragrafe": [
+        "În vacanța de vară, Irina a mers pentru o săptămână într-o tabără la munte, împreună cu alți copii. Acolo, copiii au fost împărțiți în patru grupe. Grupa Irinei s-a numit „Brădușii”. În prima seară, toți au stabilit împreună regulile taberei: ne trezim la timp, păstrăm curățenia în căsuțe, nu plecăm singuri în pădure și ne ascultăm unii pe alții.",
+        "Într-o dimineață, „Brădușii” au avut de făcut o căsuță pentru păsări. Radu a măsurat bucățile de lemn, Irina și Ilinca au asamblat pereții, ajutate de instructor, iar Costin a vopsit acoperișul în verde. Când au terminat, toți s-au bucurat de căsuța lor și au agățat-o într-un brad.",
+        "Pe drumul spre lac, Costin a zărit o broscuță pe cărare. A luat-o cu grijă în palme și a dus-o în iarba de lângă apă, ca să nu fie călcată. Matei, în schimb, rupea flori și crenguțe și le arunca apoi pe drum.",
+        "Ilinca își uitase acasă pelerina de ploaie. Când a început să plouă, Radu i-a împrumutat pelerina lui de rezervă. La întoarcere, Ilinca i-a dat-o înapoi, curată și împăturită, și i-a mulțumit.",
+        "În ultima seară, la focul de tabără, fiecare copil a spus ce a învățat în acea săptămână. Matei a recunoscut că nu s-a purtat frumos cu florile și a promis că data viitoare va fi mai atent."
+      ]
+    }
+  ],
+  "itemi": [
+    {
+      "nr": 1,
+      "competente": ["1.1"],
+      "lectii": ["3-civica-ce-inseamna-persoana", "3-civica-persoana-mea-persoana-lui"],
+      "nivel": "cunoastere",
+      "tip": "adevarat-fals",
+      "cerinta": "Citește afirmațiile despre persoane. Încercuiește A dacă afirmația este adevărată și F dacă este falsă.",
+      "afirmatii": [
+        { "text": "Toți oamenii sunt persoane, oricât de mari sau de mici ar fi și oriunde ar locui.", "corect": true },
+        { "text": "Un bebeluș nu este încă o persoană.", "corect": false },
+        { "text": "Doi colegi pot avea aceeași culoare a ochilor, dar gânduri și sentimente diferite.", "corect": true },
+        { "text": "Persoanele se deosebesc doar prin felul în care arată, nu și prin ce gândesc sau ce simt.", "corect": false },
+        { "text": "Îi putem cunoaște mai bine pe colegi dacă vorbim cu ei despre ce le place.", "corect": true }
+      ],
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "A, F, A, F, A: câte un punct pentru fiecare răspuns corect; toate cele cinci răspunsuri sunt corecte." },
+        { "puncte": 4, "descriere": "Patru răspunsuri corecte." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect, ambele litere încercuite sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 3 },
+      "descriptori": {
+        "FB": "Recunoaște corect, în toate cele cinci afirmații, ce înseamnă să fii persoană și prin ce se aseamănă și se deosebesc oamenii.",
+        "B": "Recunoaște corect patru afirmații adevărate sau false despre persoane.",
+        "S": "Recunoaște corect trei afirmații.",
+        "I": "Recunoaște corect cel mult două afirmații."
+      }
+    },
+    {
+      "nr": 2,
+      "competente": ["1.2"],
+      "lectii": ["3-civica-bunatatea", "3-civica-respectul", "3-civica-sinceritatea", "3-civica-curajul", "3-civica-modestia"],
+      "nivel": "cunoastere",
+      "tip": "potrivire",
+      "cerinta": "Unește fiecare trăsătură morală cu opusul ei. Scrie pe linie litera potrivită.",
+      "perechi": [
+        ["bunătate", "răutate"],
+        ["respect", "lipsă de respect"],
+        ["sinceritate", "minciună (nesinceritate)"],
+        ["curaj", "lașitate"],
+        ["modestie", "lăudăroșenie (lipsă de modestie)"]
+      ],
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "bunătate – răutate; respect – lipsă de respect; sinceritate – minciună (nesinceritate); curaj – lașitate; modestie – lăudăroșenie (lipsă de modestie): toate cele cinci potriviri corecte (câte un punct pentru fiecare)." },
+        { "puncte": 4, "descriere": "Patru potriviri corecte." },
+        { "puncte": 3, "descriere": "Trei potriviri corecte." },
+        { "puncte": 2, "descriere": "Două potriviri corecte." },
+        { "puncte": 1, "descriere": "O potrivire corectă." },
+        { "puncte": 0, "descriere": "Nicio potrivire corectă sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 3 },
+      "descriptori": {
+        "FB": "Recunoaște opusul fiecăreia dintre cele cinci trăsături morale.",
+        "B": "Recunoaște opusul a patru trăsături morale.",
+        "S": "Recunoaște opusul a trei trăsături morale.",
+        "I": "Recunoaște opusul a cel mult două trăsături morale."
+      }
+    },
+    {
+      "nr": 3,
+      "competente": ["1.2", "2.1"],
+      "lectii": ["3-civica-bunatatea", "3-civica-atitudini-plante-animale", "3-civica-grija-fata-de-lucruri", "3-civica-sinceritatea"],
+      "nivel": "aplicare",
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Citește textul „Brădușii” și răspunde.\na) Ce trăsătură morală a arătat Radu când i-a împrumutat Ilincăi pelerina? ______________________\nb) Cum s-a purtat Costin cu broscuța de pe cărare? ______________________\nc) Ce atitudine a avut Matei față de flori, pe drumul spre lac? ______________________\nd) Cum s-a purtat Ilinca cu pelerina împrumutată? ______________________\ne) Ce trăsătură morală a arătat Matei când și-a recunoscut greșeala la focul de tabără? ______________________",
+      "spatiu": 2,
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "a) bunătate (se acceptă „generozitate”, „a fost săritor”); b) cu grijă (se acceptă „delicatețe”, „compasiune”, „blândețe”); c) nepăsare (se acceptă „neglijență”, „lipsă de grijă”, „lipsă de respect față de plante”); d) a avut grijă de lucrul altcuiva (se acceptă „a păstrat-o curată și a dat-o înapoi”, „respect față de lucrurile altora”); e) sinceritate (se acceptă „curaj”) – toate cele cinci răspunsuri corecte (câte un punct pentru fiecare)." },
+        { "puncte": 4, "descriere": "Patru răspunsuri corecte." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 3 },
+      "descriptori": {
+        "FB": "Recunoaște în text trăsăturile morale ale copiilor și atitudinea lor față de animale, plante și lucruri, în toate cele cinci situații.",
+        "B": "Recunoaște corect trăsătura sau atitudinea în patru situații.",
+        "S": "Recunoaște corect trăsătura sau atitudinea în trei situații.",
+        "I": "Recunoaște corect trăsătura sau atitudinea în cel mult două situații."
+      }
+    },
+    {
+      "nr": 4,
+      "competente": ["1.3", "2.1", "2.3"],
+      "lectii": ["3-civica-grupuri-mici", "3-civica-lucrurile-care-ne-exprima", "3-civica-grija-fata-de-lucruri", "3-civica-plante-animale-nevoia", "3-civica-relatii-in-grup"],
+      "nivel": "cunoastere",
+      "tip": "alegere-multipla",
+      "text": "t1",
+      "cerinta": "Încercuiește litera răspunsului corect. La fiecare întrebare este un singur răspuns corect.",
+      "intrebari": [
+        { "text": "Grupa „Brădușii” din tabără este:", "variante": ["toți locuitorii unui oraș", "un grup mic", "o țară întreagă"], "corect": 1 },
+        { "text": "Care dintre acestea este un lucru care spune ceva despre tine și despre ce îți place?", "variante": ["nisipul de pe plajă", "norii de pe cer", "colecția ta de timbre"], "corect": 2 },
+        { "text": "O minge pe care ți-au dăruit-o părinții de ziua ta este:", "variante": ["proprietatea ta", "a tuturor copiilor din parc", "a nimănui"], "corect": 0 },
+        { "text": "Avem nevoie de animale pentru că:", "variante": ["nu ne ajută cu nimic", "ne dau hrană, ne ajută la muncă și ne țin companie", "le putem necăji când ne plictisim"], "corect": 1 },
+        { "text": "Într-un grup, relațiile dintre membri sunt bune atunci când:", "variante": ["se ajută și se ascultă unii pe alții", "se ceartă pentru orice", "fiecare face doar ce vrea el"], "corect": 0 }
+      ],
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "1 – b) un grup mic; 2 – c) colecția ta de timbre; 3 – a) proprietatea ta; 4 – b) ne dau hrană, ne ajută la muncă și ne țin companie; 5 – a) se ajută și se ascultă unii pe alții: toate cele cinci răspunsuri corecte (câte un punct pentru fiecare)." },
+        { "puncte": 4, "descriere": "Patru răspunsuri corecte." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect, mai multe variante încercuite la aceeași întrebare sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 3 },
+      "descriptori": {
+        "FB": "Alege corect răspunsul la toate cele cinci întrebări despre grupuri mici, lucruri, proprietate, animale și relațiile din grup.",
+        "B": "Alege corect răspunsul la patru întrebări.",
+        "S": "Alege corect răspunsul la trei întrebări.",
+        "I": "Alege corect răspunsul la cel mult două întrebări."
+      }
+    },
+    {
+      "nr": 5,
+      "competente": ["1.3", "3.1"],
+      "lectii": ["3-civica-grupuri-mici", "3-civica-relatii-in-grup", "3-civica-reguli-drepturi-indatoriri"],
+      "nivel": "aplicare",
+      "tip": "raspuns-scurt",
+      "text": "t1",
+      "cerinta": "Răspunde pe baza textului „Brădușii”.\na) În câte grupe au fost împărțiți copiii din tabără?\nb) Scrie două reguli ale taberei.\nc) Ce sarcină a avut Costin când grupa a făcut căsuța pentru păsări?\nd) De ce crezi că „Brădușii” au reușit să termine căsuța?",
+      "spatiu": 5,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) în patru grupe – 1 p; b) două reguli din text (ne trezim la timp; păstrăm curățenia în căsuțe; nu plecăm singuri în pădure; ne ascultăm unii pe alții); se punctează doar dacă sunt scrise două reguli – 1 p; c) a vopsit acoperișul – 1 p; d) pentru că au cooperat: fiecare și-a făcut partea lui de lucru și s-au ajutat (se acceptă „au lucrat în echipă”, „au colaborat”) – 1 p. Toate cerințele rezolvate corect." },
+        { "puncte": 3, "descriere": "Trei răspunsuri corecte." },
+        { "puncte": 2, "descriere": "Două răspunsuri corecte." },
+        { "puncte": 1, "descriere": "Un răspuns corect." },
+        { "puncte": 0, "descriere": "Niciun răspuns corect sau răspuns lipsă. La d) nu se acceptă un răspuns care nu privește lucrul împreună (de exemplu, „pentru că aveau vopsea verde”)." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Găsește în text informațiile despre grupe, reguli și sarcini și explică reușita grupului prin cooperare.",
+        "B": "Rezolvă corect trei dintre cele patru cerințe.",
+        "S": "Rezolvă corect două cerințe (de exemplu, găsește în text numărul grupelor și sarcina lui Costin).",
+        "I": "Rezolvă corect cel mult o cerință."
+      }
+    },
+    {
+      "nr": 6,
+      "competente": ["3.2", "1.3"],
+      "lectii": ["3-civica-reguli-drepturi-indatoriri"],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "text": "t1",
+      "cerinta": "Gândește-te la regulile taberei și la regulile clasei tale.\na) Una dintre regulile taberei este „Nu plecăm singuri în pădure”. Explică de ce este importantă această regulă.\nb) Scrie un drept și o îndatorire pe care le ai ca elev în clasa ta.\nc) Propune o regulă nouă pentru clasa ta, la început de an școlar, și explică de ce ar fi bună pentru toți colegii.",
+      "spatiu": 7,
+      "max": 5,
+      "barem": [
+        { "puncte": 5, "descriere": "a) o explicație legată de siguranță, de exemplu: „Copilul s-ar putea rătăci sau s-ar putea lovi și nu ar avea cine să-l ajute.” – 1 p; b) un drept potrivit (de exemplu, dreptul de a învăța, de a fi ascultat, de a-și spune părerea, de a se juca în pauză) – 1 p și o îndatorire potrivită (de exemplu, să vină pregătit la ore, să păstreze curățenia, să-și respecte colegii) – 1 p; c) o regulă potrivită pentru clasă, formulată clar (de exemplu, „Ridicăm mâna când vrem să vorbim.”) – 1 p și o explicație legată de binele grupului (de exemplu, „Așa ne putem auzi și asculta unii pe alții.”) – 1 p. Toate cerințele rezolvate corect." },
+        { "puncte": 4, "descriere": "Patru puncte din cele cinci (de exemplu, regula nouă este potrivită, dar nu este explicată)." },
+        { "puncte": 3, "descriere": "Trei puncte din cele cinci (de exemplu, un drept, o îndatorire și o regulă nouă, fără explicații)." },
+        { "puncte": 2, "descriere": "Două puncte din cele cinci (de exemplu, doar dreptul și îndatorirea)." },
+        { "puncte": 1, "descriere": "Un singur punct (de exemplu, doar un drept sau doar o regulă potrivită)." },
+        { "puncte": 0, "descriere": "Niciun răspuns potrivit sau răspuns lipsă. Nu se punctează o îndatorire scrisă în locul dreptului (sau invers) ori o regulă care nu ajută grupul." }
+      ],
+      "praguri": { "FB": 5, "B": 4, "S": 2 },
+      "descriptori": {
+        "FB": "Explică rostul unei reguli, deosebește un drept de o îndatorire și propune o regulă nouă, explicând de ce este bună pentru grup.",
+        "B": "Rezolvă aproape toată sarcina (4 puncte): de exemplu, propune o regulă potrivită, dar nu explică rostul ei.",
+        "S": "Rezolvă o parte a sarcinii (2–3 puncte): de exemplu, scrie un drept și o îndatorire potrivite.",
+        "I": "Rezolvă cel mult o cerință (0–1 puncte)."
+      }
+    },
+    {
+      "nr": 7,
+      "competente": ["1.2", "2.3"],
+      "lectii": ["3-civica-respectul", "3-civica-bunatatea", "3-civica-relatii-in-grup"],
+      "nivel": "rationament",
+      "tip": "raspuns-deschis",
+      "cerinta": "Citește situația și răspunde.\nÎn prima zi de școală, în clasa ta vine o colegă nouă, Daria. În pauză, ea stă singură în bancă. Câțiva colegi râd de ghiozdanul ei, pentru că e vechi.\na) Ce părere ai despre purtarea colegilor care râd de ghiozdanul Dariei? Ce trăsătură arată ei?\nb) Scrie două fapte prin care tu o poți ajuta pe Daria să se simtă bine în clasă.\nc) Ce trăsătură morală ai arăta tu dacă ai face aceste fapte?",
+      "spatiu": 6,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "a) o părere potrivită, de exemplu: „Nu se poartă frumos, pentru că o rănesc pe Daria; o persoană nu valorează după lucrurile pe care le are.”, cu numirea trăsăturii: lipsă de respect (se acceptă „răutate”) – 1 p; b) două fapte potrivite, de exemplu: „o invit să se joace cu noi în pauză”, „îi arăt școala”, „stau cu ea în bancă”, „le spun colegilor să nu mai râdă” – câte 1 p pentru fiecare faptă (2 p); c) bunătate (se acceptă „respect”, „curaj”, dacă fapta o susține) – 1 p. Toate cerințele rezolvate corect." },
+        { "puncte": 3, "descriere": "Trei puncte din cele patru (de exemplu, o singură faptă potrivită la b))." },
+        { "puncte": 2, "descriere": "Două puncte din cele patru (de exemplu, doar cele două fapte de la b))." },
+        { "puncte": 1, "descriere": "Un singur punct (de exemplu, doar o faptă potrivită)." },
+        { "puncte": 0, "descriere": "Niciun răspuns potrivit sau răspuns lipsă. Nu se acceptă la a) o părere care aprobă râsul colegilor și nici la b) fapte care repetă aceeași idee." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Judecă lipsa de respect a colegilor, propune două fapte prin care o colegă nouă este primită în grup și numește trăsătura morală pe care o arată.",
+        "B": "Rezolvă trei dintre cele patru cerințe (de exemplu, propune o singură faptă potrivită).",
+        "S": "Rezolvă două cerințe (de exemplu, propune două fapte potrivite, fără să judece purtarea colegilor).",
+        "I": "Rezolvă cel mult o cerință."
+      }
+    },
+    {
+      "nr": 8,
+      "competente": ["2.2"],
+      "lectii": ["3-civica-atitudini-plante-animale", "3-civica-plante-animale-nevoia"],
+      "nivel": "aplicare",
+      "tip": "redactare",
+      "cerinta": "Scrie 4–5 propoziții despre un animal sau o plantă de care ai grijă (sau de care ai vrea să ai grijă). Spune:\n– ce animal sau ce plantă este;\n– de ce are nevoie ca să trăiască;\n– ce faci tu ca să îl (să o) îngrijești;\n– de ce este important să ne purtăm frumos cu animalele și cu plantele.",
+      "spatiu": 7,
+      "max": 4,
+      "barem": [
+        { "puncte": 4, "descriere": "Text de 4–5 propoziții care respectă toate cerințele: numește animalul sau planta – 1 p; spune de ce are nevoie (de exemplu, hrană, apă, lumină, un loc curat) – 1 p; descrie cel puțin o faptă de îngrijire potrivită – 1 p; explică de ce este important să ne purtăm frumos cu viețuitoarele – 1 p. Exemplu: „Am un cățel pe care îl cheamă Bobiță. El are nevoie de hrană, de apă proaspătă și de plimbări. În fiecare seară îi umplu castronul cu apă și îl scot la plimbare cu tata. Animalele simt durerea și bucuria, de aceea trebuie să ne purtăm cu ele cu blândețe.”" },
+        { "puncte": 3, "descriere": "Trei dintre cele patru cerințe sunt rezolvate (de exemplu, lipsește explicația de la final)." },
+        { "puncte": 2, "descriere": "Două dintre cerințe sunt rezolvate (de exemplu, numește animalul și spune de ce are nevoie)." },
+        { "puncte": 1, "descriere": "O singură cerință rezolvată sau o singură propoziție potrivită." },
+        { "puncte": 0, "descriere": "Răspuns care nu respectă cerința sau răspuns lipsă." }
+      ],
+      "praguri": { "FB": 4, "B": 3, "S": 2 },
+      "descriptori": {
+        "FB": "Scrie 4–5 propoziții în care numește o viețuitoare, nevoile ei, faptele prin care o îngrijește și de ce este important să ne purtăm frumos cu animalele și cu plantele.",
+        "B": "Scrie un text care respectă trei dintre cele patru cerințe.",
+        "S": "Scrie un text care respectă două cerințe (de exemplu, numește viețuitoarea și nevoile ei, fără fapte de îngrijire).",
+        "I": "Respectă cel mult o cerință a textului."
+      }
+    }
+  ]
+}

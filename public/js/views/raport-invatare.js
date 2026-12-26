@@ -37,10 +37,12 @@ export function foaieRaport(r, { masuri, numar } = {}) {
   out.push(sectiune('1. Pe scurt', `<div class="ri-cifre">${r.pe_scurt.map((x) => `<div class="ri-cifra"><b>${esc(x.cifra)}${x.din != null ? ` <small>din ${esc(x.din)}</small>` : ''}</b><span>${esc(x.eticheta)}</span><p>${esc(x.sens)}</p></div>`).join('')}</div>`));
 
   // 2. pe clase și materii
-  const rf = r.pe_clase.flatMap((c) => c.finale.map((f) => `<tr><td>${esc(c.clasa)}${c.invatator ? `<div class="ri-mic">${esc(c.invatator)}</div>` : ''}</td><td>${esc(f.materie)}<div class="ri-mic">${zi(f.zi)}</div></td><td class="ri-n">${esc(f.prezenti)}</td><td class="ri-n">${pct(f.media)}</td><td class="ri-bc">${bara(f.distributie, CAL)}${f.doar_propuse ? `<div class="ri-mic">propuse; ${esc(f.neconfirmate)} neconfirmate încă</div>` : ''}</td><td class="ri-mic">după evaluarea inițială</td></tr>`));
+  const rf = r.pe_clase.flatMap((c) => c.finale.map((f) => `<tr><td>${esc(c.clasa)}${c.invatator ? `<div class="ri-mic">${esc(c.invatator)}</div>` : ''}</td><td>${esc(f.materie)}<div class="ri-mic">${zi(f.zi)}</div></td><td class="ri-n">${esc(f.prezenti)}</td><td class="ri-n">${pct(f.media)}</td><td class="ri-bc">${bara(f.distributie, CAL)}${f.doar_propuse ? `<div class="ri-mic">propuse; ${esc(f.neconfirmate)} neconfirmate încă</div>` : ''}</td><td class="ri-bc">${f.initiala ? `${bara(f.initiala.distributie, CAL)}<div class="ri-mic">media ${pct(f.initiala.media)}; ${esc(f.initiala.au_urcat)} din ${esc(f.initiala.comparati)} au urcat un calificativ</div>` : '<span class="ri-mic">nu a fost dată</span>'}</td></tr>`));
+  const ri0 = r.pe_clase.flatMap((c) => (c.initiale || []).map((f) => `<tr><td>${esc(c.clasa)}${c.invatator ? `<div class="ri-mic">${esc(c.invatator)}</div>` : ''}</td><td>${esc(f.materie)}<div class="ri-mic">${zi(f.zi)}</div></td><td class="ri-n">${esc(f.prezenti)}</td><td class="ri-n">${pct(f.media)}</td><td class="ri-bc">${bara(f.distributie, CAL)}${f.doar_propuse ? `<div class="ri-mic">propuse; ${esc(f.neconfirmate)} neconfirmate încă</div>` : ''}</td></tr>`));
   const rt = r.pe_clase.map((c) => `<tr><td>${esc(c.clasa)}</td><td class="ri-n">${c.teste.teste}</td><td class="ri-n">${esc(c.teste.lucrari)}</td><td class="ri-bc">${bara(c.teste.distributie, CAL)}</td></tr>`);
   out.push(sectiune('2. Pe clase și materii',
-    `<h3>Evaluarea finală</h3>${tabel(['Clasa', 'Materia', 'Prezenți', 'Media', 'Calificativele', 'Evaluarea inițială'], rf, 'Evaluarea finală nu a fost dată în această perioadă.')}
+    `${ri0.length ? `<h3>Evaluarea inițială (din materia anului trecut)</h3>${tabel(['Clasa', 'Materia', 'Prezenți', 'Media', 'Calificativele'], ri0, '')}` : ''}
+     <h3>Evaluarea finală</h3>${tabel(['Clasa', 'Materia', 'Prezenți', 'Media', 'Calificativele', 'La evaluarea inițială'], rf, 'Evaluarea finală nu a fost dată în această perioadă.')}
      <h3>Testele de unitate</h3>${tabel(['Clasa', 'Teste', 'Lucrări', 'Calificativele (confirmate sau propuse)'], rt, 'Nicio clasă.')}`));
 
   // 3. competențele
@@ -64,7 +66,7 @@ export function foaieRaport(r, { masuri, numar } = {}) {
   let k = 6;
   if (r.profesori) {
     out.push(sectiune(`${k++}. Activitatea cadrelor didactice`, `<p class="ri-mic">Cifre de activitate din aplicație (la fel ca în adeverința de activitate), nu o notă. Ordinea e alfabetică.</p>
-      ${tabel(['Numele', 'Lecții și jocuri', 'Teste', 'Teme', 'Ore remediale', 'Evaluări finale'], r.profesori.map((p) => `<tr><td>${esc(p.nume)}</td><td class="ri-n">${p.lectii}</td><td class="ri-n">${p.teste}</td><td class="ri-n">${p.teme}</td><td class="ri-n">${p.ore_remediale}</td><td class="ri-n">${p.evaluari_finale}</td></tr>`), 'Nicio activitate în perioadă.')}`));
+      ${tabel(['Numele', 'Lecții și jocuri', 'Teste', 'Teme', 'Ore remediale', 'Evaluări inițiale și finale'], r.profesori.map((p) => `<tr><td>${esc(p.nume)}</td><td class="ri-n">${p.lectii}</td><td class="ri-n">${p.teste}</td><td class="ri-n">${p.teme}</td><td class="ri-n">${p.ore_remediale}</td><td class="ri-n">${p.evaluari_finale}</td></tr>`), 'Nicio activitate în perioadă.')}`));
   }
   // 7. măsurile
   const text = masuri ?? r.masuri.text ?? r.masuri.ciorna;
