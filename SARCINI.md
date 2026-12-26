@@ -81,7 +81,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
        matematică sunt doar propuși pentru ÎR, decizia e a învățătorului.
      - [ ] De făcut 3b: testele inițiale citite de câte o învățătoare la fiecare clasă, odată cu cele finale.
   4. Secretariat: registrul de intrări-ieșiri (coloanele după registrul școlii) și adeverințe de elev; fără CNP salvat; gata pe 21.05.2027.
-     - [x] 4, partea de aplicație (v133, încă nepublicată; Flavian, 25.12: „trecem la pct 4”): 📒 Registrul de intrări-ieșiri
+     - [x] 4, partea de aplicație (v133, publicată pe 26.12.2026; Flavian, 25.12: „trecem la pct 4”): 📒 Registrul de intrări-ieșiri
        (numere continue pe an, primul număr de pe registrul de hârtie, ordinea zilelor, legătura cu răspunsul și cu documentul
        scanat, termenele pe registru și pe Panoul biroului, căutare, tipărire pe lună/an, Excel, anulare cu motiv) și 📄 Adeverințe
        pentru elevi (de elev, de frecvență, pentru transport sau textul școlii; toată clasa deodată; număr din registru și cod
@@ -95,7 +95,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
      - Nu facem: acte de studii, adeverințe pentru personal (doar după EduSAL, dacă se cere), importul din SIIIR (doar cu
        documentația oficială).
   5. Raportul învățării pentru director (intern + pentru inspectorat, fără nume, grupuri sub 5 ascunse) gata pe 11.06.2027.
-     - [x] 5, partea de aplicație (v133, încă nepublicată; Flavian, 25.12: „hai cu punctul 5”): 🧭 Raportul învățării, pe
+     - [x] 5, partea de aplicație (v133, publicată pe 26.12.2026; Flavian, 25.12: „hai cu punctul 5”): 🧭 Raportul învățării, pe
        modul sau pe an; forma pentru consiliu și forma pentru inspectorat (fără nume, „sub 5”, fără activitatea cadrelor);
        măsurile rescrise de director; număr din registru; tipărire A4 și Excel; învățătorul vede doar clasele lui. Teste în
        `test/raport-invatare.test.js`.

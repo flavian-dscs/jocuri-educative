@@ -213,7 +213,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
-### v133 (încă nepublicată)
+### v133 (publicată pe 26 decembrie 2026)
 - **📒 Registrul de intrări-ieșiri și 📄 adeverințele elevilor** (modulul 4 din „Cele cinci module pentru școli”, Flavian,
   25.12.2026: „trecem la pct 4”). Paginile `/scoala/:orgId/registru` și `/scoala/:orgId/adeverinte-elevi`, în meniul
   **🗂️ Biroul școlii** (directorul și secretariatul; contabilitatea, profesorii și personalul de proiect nu le văd).
