@@ -30,9 +30,9 @@ const plusZile = (n) => new Date(Date.now() + n * 864e5).toISOString().slice(0, 
 
 function valida(token) {
   const i = one('SELECT * FROM invitatii WHERE token = ?', String(token || ''));
-  if (!i) throw new HttpError(404, 'Invitația nu există. Verifică linkul primit.');
-  if (i.folosita_la) throw new HttpError(410, 'Invitația a fost deja folosită. Intră în cont cu emailul și parola alese.');
-  if (i.expira_la < azi()) throw new HttpError(410, 'Invitația a expirat. Roagă-l pe colegul tău să-ți trimită alta.');
+  if (!i) throw new HttpError(404, 'Invitația nu există. Verificați linkul primit.');
+  if (i.folosita_la) throw new HttpError(410, 'Invitația a fost deja folosită. Intrați în cont cu emailul și parola alese.');
+  if (i.expira_la < azi()) throw new HttpError(410, 'Invitația a expirat. Rugați-l pe colegul dumneavoastră să vă trimită alta.');
   return i;
 }
 
@@ -53,9 +53,9 @@ prof.post('/invitatii', requireUser, async (req, res) => {
   const nume = str(req.body?.nume, 'Numele colegului', { required: false, max: 100 }) || null;
   if (one('SELECT id FROM users WHERE email = ?', email)) throw new HttpError(409, 'Colegul are deja cont pe platformă. Îl poate adăuga directorul școlii lui.');
   const recente = one("SELECT COUNT(*) AS n FROM invitatii WHERE de_la = ? AND creata_la >= datetime('now', '-30 days')", req.user.id).n;
-  if (recente >= MAX_PE_LUNA) throw new HttpError(429, `Poți trimite cel mult ${MAX_PE_LUNA} invitații în 30 de zile.`);
+  if (recente >= MAX_PE_LUNA) throw new HttpError(429, `Puteți trimite cel mult ${MAX_PE_LUNA} invitații în 30 de zile.`);
   if (one("SELECT token FROM invitatii WHERE de_la = ? AND email = ? AND folosita_la IS NULL AND expira_la >= ?", req.user.id, email, azi())) {
-    throw new HttpError(409, 'I-ai trimis deja o invitație acestui coleg. O găsești mai jos, în lista invitațiilor.');
+    throw new HttpError(409, 'I-ați trimis deja o invitație acestui coleg. O găsiți mai jos, în lista invitațiilor.');
   }
   const org = one('SELECT o.id, o.name FROM org_members m JOIN organizations o ON o.id = m.org_id WHERE m.user_id = ? AND m.active = 1 ORDER BY m.org_id LIMIT 1', req.user.id);
   const token = crypto.randomBytes(18).toString('base64url');
@@ -68,15 +68,15 @@ prof.post('/invitatii', requireUser, async (req, res) => {
     try {
       await E.trimite({
         to: email,
-        subject: `${req.user.name} te invită pe platforma sKOOLplay`,
-        html: E.sablon('Te invită un coleg', `<p>${salut}</p><p><b>${E.esc(req.user.name)}</b>${org ? ` (${E.esc(org.name)})` : ''} folosește la clasă <b>sKOOLplay</b>: jocuri pe tabla interactivă pentru ultimele 5–10 minute ale orei, cu lecțiile din programa claselor 0–IV.</p><p>Te invită să le încerci și tu: școala ta primește gratuit <b>${ZILE_INCERCARE} de zile</b>, pentru tine și pentru colegii pe care îi chemi (până la 6 învățători), fiecare cu clasa lui. Linkul e valabil ${ZILE_VALABILA} de zile.</p>`, link, 'Încep perioada gratuită'),
-        text: `${req.user.name} te invită pe platforma sKOOLplay (${ZILE_INCERCARE} de zile gratuite pentru școala ta): ${link}`,
+        subject: `${req.user.name} vă invită pe platforma sKOOLplay`,
+        html: E.sablon('Vă invită un coleg', `<p>${salut}</p><p><b>${E.esc(req.user.name)}</b>${org ? ` (${E.esc(org.name)})` : ''} folosește la clasă <b>sKOOLplay</b>: jocuri pe tabla interactivă pentru ultimele 5–10 minute ale orei, cu lecțiile din programa claselor 0–IV.</p><p>Vă invită să le încercați și dumneavoastră: școala dumneavoastră primește gratuit <b>${ZILE_INCERCARE} de zile</b>, pentru dumneavoastră și pentru colegii pe care îi chemați (până la 6 învățători), fiecare cu clasa lui. Linkul e valabil ${ZILE_VALABILA} de zile.</p>`, link, 'Încep perioada gratuită'),
+        text: `${req.user.name} vă invită pe platforma sKOOLplay (${ZILE_INCERCARE} de zile gratuite pentru școala dumneavoastră): ${link}`,
       });
       trimis = true;
     } catch {
       // fără email trimis, invitația nu folosește la nimic: o ștergem, ca profesorul să poată încerca din nou
       run('DELETE FROM invitatii WHERE token = ?', token);
-      throw new HttpError(502, 'Nu am putut trimite emailul cu invitația. Verifică adresa și încearcă din nou peste câteva minute.');
+      throw new HttpError(502, 'Nu am putut trimite emailul cu invitația. Verificați adresa și încercați din nou peste câteva minute.');
     }
     // linkul nu se întoarce profesorului: altfel și-ar putea face singur cont cu emailul altcuiva
     return res.status(201).json({ link: null, trimis });
@@ -97,11 +97,11 @@ pub.get('/invitatie/:token', (req, res) => {
 pub.post('/invitatie/:token', (req, res) => {
   const i = valida(req.params.token);
   const b = req.body || {};
-  const nume = str(b.nume, 'Numele tău', { max: 100 });
+  const nume = str(b.nume, 'Numele dumneavoastră', { max: 100 });
   // școala aleasă din lista oficială (județ → localitate → școală) sau scrisă de mână, dacă nu e în listă
   const S = require('./scoli');
   const dinLista = b.cod ? S.lista().dupaCod.get(String(b.cod)) : null;
-  if (b.cod && !dinLista) throw new HttpError(400, 'Școala aleasă nu mai e în listă. Alege-o din nou.');
+  if (b.cod && !dinLista) throw new HttpError(400, 'Școala aleasă nu mai e în listă. Alegeți-o din nou.');
   const scoala = dinLista ? dinLista.n : str(b.scoala, 'Numele școlii', { max: 150 });
   const localitate = dinLista ? dinLista.l : str(b.localitate, 'Localitatea', { max: 80 });
   const judet = dinLista ? dinLista.j : str(b.judet, 'Județul', { required: false, max: 40 }) || null;
@@ -109,8 +109,8 @@ pub.post('/invitatie/:token', (req, res) => {
   const privata = dinLista ? !!dinLista.pr : !!b.privata;
   const tel = b.telefon ? String(b.telefon).replace(/[^\d+]/g, '').slice(0, 15) : null;
   validatePassword(b.parola);
-  if (!b.acord) throw new HttpError(400, 'Ca să continui, bifează acordul cu Termenii și Politica de confidențialitate.');
-  if (one('SELECT id FROM users WHERE email = ?', i.email)) throw new HttpError(409, 'Există deja un cont cu acest email. Intră în cont din pagina de autentificare.');
+  if (!b.acord) throw new HttpError(400, 'Ca să continuați, bifați acordul cu Termenii și Politica de confidențialitate.');
+  if (one('SELECT id FROM users WHERE email = ?', i.email)) throw new HttpError(409, 'Există deja un cont cu acest email. Intrați în cont din pagina de autentificare.');
   if (dinLista) S.scoalaPlina(dinLista.c, { req, nume, email: i.email, tel: tel || '' });
   const userId = tx(() => {
     const o = run(

@@ -44,7 +44,7 @@ async function stripe(metoda, cale, date) {
   const d = await res.json().catch(() => ({}));
   if (!res.ok) {
     console.error('[stripe]', res.status, d.error?.message);
-    throw Object.assign(new Error('Plata nu a putut fi pornită acum. Încearcă din nou peste puțin timp.'), { status: 502, expose: true });
+    throw Object.assign(new Error('Plata nu a putut fi pornită acum. Încercați din nou peste puțin timp.'), { status: 502, expose: true });
   }
   return d;
 }

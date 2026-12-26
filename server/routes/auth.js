@@ -84,7 +84,7 @@ router.post('/password', (req, res) => {
     throw new HttpError(400, 'Parola actuală nu este corectă.');
   }
   validatePassword(password);
-  if (password === current) throw new HttpError(400, 'Alege o parolă diferită de cea actuală.');
+  if (password === current) throw new HttpError(400, 'Alegeți o parolă diferită de cea actuală.');
   run('UPDATE users SET password_hash = ?, must_change_password = 0 WHERE id = ?', hashPassword(password), req.user.id);
   log(req.user.id, null, 'parolă schimbată');
   res.json({ ok: true });
@@ -110,7 +110,7 @@ router.post('/am-uitat', async (req, res) => {
 });
 router.get('/resetare/:token', (req, res) => {
   const c = R().verifica('profesor', req.params.token);
-  if (!c) throw new HttpError(400, 'Linkul nu mai este valabil. Cere unul nou cu „Am uitat parola”.');
+  if (!c) throw new HttpError(400, 'Linkul nu mai este valabil. Cereți unul nou cu „Am uitat parola”.');
   res.json(c);
 });
 router.post('/resetare', (req, res) => {

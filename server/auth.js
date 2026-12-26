@@ -87,7 +87,7 @@ function loadUser(req, _res, next) {
 function requireUser(req, _res, next) {
   if (!req.user) throw new HttpError(401, 'Trebuie să vă autentificați.');
   if (req.user.must_change_password && !req.allowPasswordChange) {
-    throw new HttpError(403, 'Schimbă parola temporară înainte de a continua.');
+    throw new HttpError(403, 'Schimbați parola temporară înainte de a continua.');
   }
   next();
 }
@@ -162,7 +162,7 @@ function getClassOr404(classId) {
 }
 
 function requireClassAccess(user, cls) {
-  if (!classRights(user, cls).access) throw new HttpError(403, 'Nu ai acces la această clasă.');
+  if (!classRights(user, cls).access) throw new HttpError(403, 'Nu aveți acces la această clasă.');
 }
 
 function requireClassManage(user, cls) {

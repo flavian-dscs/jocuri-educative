@@ -35,7 +35,7 @@ function dupaLectie(s, lessonId, { correct, total, greseli = [] }) {
   return parintii(s.id).map((p) => {
     const id = Number(run("INSERT INTO notificari (parent_id, student_id, kind, title, data) VALUES (?, ?, 'lectie', ?, ?)", p.id, s.id, title, JSON.stringify(data)).lastInsertRowid);
     if (p.email_pref === 'fiecare') trimiteAcum(p, id);
-    if (p.push_lectii) P.laParinte(p.id, { title: `🎉 ${title}`, body: `${steleText(data.stele)} ${correct} din ${total} corecte. Vezi ce puteți discuta acasă.`, tag: `lectie-${s.id}` }).catch(() => {});
+    if (p.push_lectii) P.laParinte(p.id, { title: `🎉 ${title}`, body: `${steleText(data.stele)} ${correct} din ${total} corecte. Vedeți ce puteți discuta acasă.`, tag: `lectie-${s.id}` }).catch(() => {});
     return id;
   });
 }

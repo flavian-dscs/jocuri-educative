@@ -33,7 +33,7 @@ async function cere(req, tip) {
   const link = `${adresa(req)}${pagina(tip)}?resetare=${creeaza(tip, cont.id)}`;
   await E.trimite({
     to: cont.email,
-    subject: 'Alege o parolă nouă',
+    subject: 'Alegeți o parolă nouă',
     html: E.sablon('Parolă nouă', `<p>Bună${cont.name ? `, ${E.esc(cont.name)}` : ''}!</p><p>Cineva (probabil chiar dumneavoastră) a cerut o parolă nouă pentru contul <b>${E.esc(cont.email)}</b>. Apăsați butonul de mai jos ca s-o alegeți. Linkul merge o singură dată, timp de o oră.</p><p>Dacă nu ați cerut asta, ignorați emailul: parola rămâne aceeași.</p>`, link, 'Alege parola nouă'),
     text: `Pentru a alege o parolă nouă, deschideți (o singură dată, timp de o oră): ${link}\nDacă nu ați cerut asta, ignorați emailul.`,
   });

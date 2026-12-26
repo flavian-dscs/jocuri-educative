@@ -152,7 +152,7 @@ router.post('/email/test', async (req, res) => {
     html: E.sablon('Emailurile funcționează', '<p>Dacă citiți acest mesaj, platforma poate trimite emailuri (resetarea parolei, invitații, rezumate pentru părinți).</p>', link, 'Deschide platforma'),
     text: 'Dacă citiți acest mesaj, platforma poate trimite emailuri.',
   });
-  if (!ok) throw new HttpError(502, 'Brevo nu a acceptat emailul. Verifică cheia și adresa expeditorului (trebuie confirmată în Brevo).');
+  if (!ok) throw new HttpError(502, 'Brevo nu a acceptat emailul. Verificați cheia și adresa expeditorului (trebuie confirmată în Brevo).');
   res.json({ ok: true, catre: req.user.email });
 });
 
@@ -366,7 +366,7 @@ router.put('/users/:id', (req, res) => {
   if (!user) throw new HttpError(404, 'Utilizatorul nu există.');
   const body = req.body || {};
   if (user.id === req.user.id && (('active' in body && !bool(body.active)) || ('is_superadmin' in body && !bool(body.is_superadmin)))) {
-    throw new HttpError(400, 'Nu îți poți dezactiva propriul cont sau propriile drepturi de administrator.');
+    throw new HttpError(400, 'Nu vă puteți dezactiva propriul cont sau propriile drepturi de administrator.');
   }
   const name = 'name' in body ? str(body.name, 'Nume', { max: 100 }) : user.name;
   const active = 'active' in body ? (bool(body.active) ? 1 : 0) : user.active;

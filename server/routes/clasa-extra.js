@@ -25,7 +25,7 @@ router.post('/classes/:id/stele', (req, res) => {
   const cls = clasa(req);
   const motiv = oneOf(req.body?.motiv, 'Motivul', stele.ID_MOTIVE);
   const elevi = Array.isArray(req.body?.elevi) ? req.body.elevi.slice(0, 60) : [];
-  if (!elevi.length) throw new HttpError(400, 'Alege cel puțin un copil.');
+  if (!elevi.length) throw new HttpError(400, 'Alegeți cel puțin un copil.');
   const inainte = stele.stare(cls.id).clasa;
   const ids = stele.da(cls.id, req.user.id, elevi, motiv);
   if (!ids.length) throw new HttpError(400, 'Copiii aleși nu sunt în această clasă.');

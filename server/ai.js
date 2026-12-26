@@ -32,8 +32,8 @@ function verificaLimita(userId, orgId) {
   const k1 = `${zi}|u${userId}`;
   const k2 = `${zi}|o${orgId}`;
   for (const k of folosire.keys()) if (!k.startsWith(zi)) folosire.delete(k);
-  if ((folosire.get(k1) || 0) >= LIMITA_ZI_PROFESOR) throw new HttpError(429, `Ai folosit azi toate cele ${LIMITA_ZI_PROFESOR} generări cu AI. Mai încearcă mâine.`);
-  if ((folosire.get(k2) || 0) >= LIMITA_ZI_SCOALA) throw new HttpError(429, 'Școala a folosit azi toate generările cu AI. Mai încearcă mâine.');
+  if ((folosire.get(k1) || 0) >= LIMITA_ZI_PROFESOR) throw new HttpError(429, `Ați folosit azi toate cele ${LIMITA_ZI_PROFESOR} generări cu AI. Mai încercați mâine.`);
+  if ((folosire.get(k2) || 0) >= LIMITA_ZI_SCOALA) throw new HttpError(429, 'Școala a folosit azi toate generările cu AI. Mai încercați mâine.');
   folosire.set(k1, (folosire.get(k1) || 0) + 1);
   folosire.set(k2, (folosire.get(k2) || 0) + 1);
 }
@@ -86,15 +86,15 @@ Formatul fiecărui tip (câmpul „kind”):
 /** Datele cererii, validate. */
 function cerere(b) {
   const grade = Number(b.grade);
-  if (!(grade >= 1 && grade <= 4)) throw new HttpError(400, 'Alege clasa.');
-  if (!SUBJECTS[b.subject]) throw new HttpError(400, 'Alege materia.');
+  if (!(grade >= 1 && grade <= 4)) throw new HttpError(400, 'Alegeți clasa.');
+  if (!SUBJECTS[b.subject]) throw new HttpError(400, 'Alegeți materia.');
   const tema = String(b.topic || '').trim();
-  if (tema.length < 3) throw new HttpError(400, 'Scrie despre ce să fie întrebările (de exemplu: „adunarea până la 100 cu trecere peste ordin”).');
+  if (tema.length < 3) throw new HttpError(400, 'Scrieți despre ce să fie întrebările (de exemplu: „adunarea până la 100 cu trecere peste ordin”).');
   if (tema.length > 400) throw new HttpError(400, 'Descrierea poate avea cel mult 400 de caractere.');
   const kinds = (Array.isArray(b.kinds) ? b.kinds : [b.kinds]).filter((k) => TIPURI.includes(k));
-  if (!kinds.length) throw new HttpError(400, 'Alege cel puțin un tip de exercițiu.');
+  if (!kinds.length) throw new HttpError(400, 'Alegeți cel puțin un tip de exercițiu.');
   const count = Number(b.count || 10);
-  if (![5, 10, 15].includes(count)) throw new HttpError(400, 'Poți genera 5, 10 sau 15 întrebări odată.');
+  if (![5, 10, 15].includes(count)) throw new HttpError(400, 'Puteți genera 5, 10 sau 15 întrebări odată.');
   const level = LEVELS[b.level] ? b.level : 'normal';
   const lectie = String(b.lessonTitle || '').trim().slice(0, 160);
   return { grade, subject: b.subject, tema, kinds, count, level, lectie, lesson: b.lesson || null };
@@ -138,25 +138,25 @@ async function genereaza(body, { userId, orgId }) {
   } catch (ex) {
     if (ex instanceof Anthropic.AuthenticationError || ex instanceof Anthropic.PermissionDeniedError) {
       console.error('AI: cheia ANTHROPIC_API_KEY nu este validă.', ex.message);
-      throw new HttpError(503, 'Generarea cu AI nu funcționează acum (cheia serverului nu este validă). Anunță administratorul.');
+      throw new HttpError(503, 'Generarea cu AI nu funcționează acum (cheia serverului nu este validă). Anunțați administratorul.');
     }
-    if (ex instanceof Anthropic.RateLimitError || ex instanceof Anthropic.OverloadedError) throw new HttpError(503, 'Serviciul AI este foarte aglomerat acum. Mai încearcă peste un minut.');
+    if (ex instanceof Anthropic.RateLimitError || ex instanceof Anthropic.OverloadedError) throw new HttpError(503, 'Serviciul AI este foarte aglomerat acum. Mai încercați peste un minut.');
     if (ex instanceof Anthropic.APIError) {
       console.error('AI: eroare de la Anthropic', ex.status, ex.message);
-      throw new HttpError(502, 'Serviciul AI a răspuns cu o eroare. Mai încearcă o dată.');
+      throw new HttpError(502, 'Serviciul AI a răspuns cu o eroare. Mai încercați o dată.');
     }
-    if (ex instanceof Anthropic.APIConnectionError) throw new HttpError(503, 'Nu ne-am putut conecta la serviciul AI. Mai încearcă o dată.');
+    if (ex instanceof Anthropic.APIConnectionError) throw new HttpError(503, 'Nu ne-am putut conecta la serviciul AI. Mai încercați o dată.');
     throw ex;
   }
 
-  if (r.stop_reason === 'refusal') throw new HttpError(422, 'AI-ul nu a vrut să scrie întrebări pentru această temă. Încearcă o descriere mai clară.');
-  if (r.stop_reason === 'max_tokens') throw new HttpError(502, 'Răspunsul AI a fost prea lung. Încearcă mai puține întrebări odată.');
+  if (r.stop_reason === 'refusal') throw new HttpError(422, 'AI-ul nu a vrut să scrie întrebări pentru această temă. Încercați o descriere mai clară.');
+  if (r.stop_reason === 'max_tokens') throw new HttpError(502, 'Răspunsul AI a fost prea lung. Încercați mai puține întrebări odată.');
   const text = r.content.filter((b) => b.type === 'text').map((b) => b.text).join('');
   let date;
   try {
     date = JSON.parse(text);
   } catch {
-    throw new HttpError(502, 'AI-ul a trimis un răspuns pe care nu l-am putut citi. Mai încearcă o dată.');
+    throw new HttpError(502, 'AI-ul a trimis un răspuns pe care nu l-am putut citi. Mai încercați o dată.');
   }
 
   const questions = [];
@@ -185,7 +185,7 @@ async function genereaza(body, { userId, orgId }) {
       skipped++;
     }
   }
-  if (!questions.length) throw new HttpError(502, 'AI-ul nu a scris întrebări bune de data asta. Mai încearcă o dată sau descrie tema altfel.');
+  if (!questions.length) throw new HttpError(502, 'AI-ul nu a scris întrebări bune de data asta. Mai încercați o dată sau descrieți tema altfel.');
   return { questions: questions.slice(0, c.count), skipped, usage: { input: r.usage?.input_tokens || 0, output: r.usage?.output_tokens || 0 } };
 }
 

@@ -297,6 +297,8 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     dumneavoastră” la contul de familie, mesajul „Trebuie să vă autentificați”; ✖ din temă are nume pentru cititorul de ecran.
   - Tema pentru acasă: întrebările clasei pregătitoare (≈ 145 KB) se descarcă doar la o temă de pregătitoare; 🔊 nu mai
     cere fișiere de voce care nu există, iar la o întrebare fără voce înregistrată butonul e estompat și spune de ce.
+  - Mesajele serverului pentru adulți (erori, invitații, emailuri, AI-ul pentru întrebări) folosesc „dumneavoastră”;
+    la finalul unei lecții animate deschise din clasă, „🎮 Jocul la tablă” pornește jocul în clasă (cu elevii și recompensele).
   - Tabla (ORT, zona A): în „Ce facem azi”, „🎬 O lecție animată…” deschide lista imediat (înainte ~6 s), iar „📚 O poveste…”
     oferă toate cărțile clasei; la Provocarea zilei, fereastra lecțiilor nu mai arată „Toată materia” (provocarea ia cel mult
     12 lecții anume), în vacanță scrie „E vacanța…” (nu „weekend”), iar 🔄 lângă un copil cere confirmare; căutarea cărților

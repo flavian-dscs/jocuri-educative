@@ -15,7 +15,7 @@ function getQuestion(req) {
   const q = one('SELECT * FROM questions WHERE id = ? AND active = 1', Number(req.params.id));
   if (!q) throw new HttpError(404, 'Întrebarea nu există.');
   requireOrgMember(req.user, q.org_id);
-  if (q.created_by !== req.user.id && !isOrgAdmin(req.user, q.org_id)) throw new HttpError(403, 'Poți modifica doar întrebările adăugate de tine.');
+  if (q.created_by !== req.user.id && !isOrgAdmin(req.user, q.org_id)) throw new HttpError(403, 'Puteți modifica doar întrebările adăugate de dumneavoastră.');
   return q;
 }
 
@@ -53,8 +53,8 @@ router.post('/orgs/:orgId/questions/bulk', (req, res) => {
   const orgId = Number(req.params.orgId);
   requireOrgMember(req.user, orgId);
   const list = Array.isArray(req.body?.questions) ? req.body.questions : [];
-  if (!list.length) throw new HttpError(400, 'Alege cel puțin o întrebare.');
-  if (list.length > 50) throw new HttpError(400, 'Poți salva cel mult 50 de întrebări odată.');
+  if (!list.length) throw new HttpError(400, 'Alegeți cel puțin o întrebare.');
+  if (list.length > 50) throw new HttpError(400, 'Puteți salva cel mult 50 de întrebări odată.');
   const qs = list.map((b, i) => {
     try {
       return questionFields(b || {});
@@ -192,8 +192,8 @@ router.post('/comunitate/intrebari/:id/copiaza', (req, res) => {
   const q = intrebareImpartasita(req.params.id);
   const orgId = Number(req.body?.orgId);
   requireOrgMember(req.user, orgId);
-  if (q.org_id === orgId) throw new HttpError(400, 'Întrebarea e deja în școala ta.');
-  if (one('SELECT 1 AS x FROM questions WHERE org_id = ? AND copiata_din = ? AND active = 1', orgId, q.id)) throw new HttpError(400, 'Ai adăugat-o deja în școala ta.');
+  if (q.org_id === orgId) throw new HttpError(400, 'Întrebarea e deja în școala dumneavoastră.');
+  if (one('SELECT 1 AS x FROM questions WHERE org_id = ? AND copiata_din = ? AND active = 1', orgId, q.id)) throw new HttpError(400, 'Ați adăugat-o deja în școala dumneavoastră.');
   checkLimit(orgId, 1);
   const id = insert(orgId, req.user.id, questionFields(rowOut(q)), q.id);
   log(req.user.id, orgId, 'întrebare luată din comunitate', { materie: SUBJECTS[q.subject], clasa: q.grade });

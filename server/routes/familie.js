@@ -109,7 +109,7 @@ router.post('/inscriere', (req, res) => {
   // cel mult 60 de conturi noi pe oră de pe aceeași adresă (altfel, conturi gratuite fără număr).
   // Nu mai puțin: la o ședință cu părinții, o clasă întreagă se înscrie de pe wifi-ul școlii.
   const ki = `inscriere|${req.ip}`;
-  verificaIncercari(ki, 60, 60 * 60e3, 'Prea multe conturi noi de pe această rețea. Mai încearcă peste o oră.');
+  verificaIncercari(ki, 60, 60 * 60e3, 'Prea multe conturi noi de pe această rețea. Mai încercați peste o oră.');
   const e = email(req.body?.email);
   const name = str(req.body?.name, 'Numele', { required: false, max: 80 }) || '';
   validatePassword(req.body?.password);
@@ -197,7 +197,7 @@ router.get('/google', (req, res) => {
 router.get('/google/callback', async (req, res) => {
   const inapoi = (eroare) => res.redirect(`/familie${eroare ? `?eroare=${encodeURIComponent(eroare)}` : ''}`);
   if (!googleConfigurat()) return inapoi('Intrarea cu Google nu este activată.');
-  if (!req.query.code || !req.query.state || req.query.state !== req.cookies?.je_google) return inapoi('Intrarea cu Google n-a mers. Mai încearcă o dată.');
+  if (!req.query.code || !req.query.state || req.query.state !== req.cookies?.je_google) return inapoi('Intrarea cu Google n-a mers. Mai încercați o dată.');
   res.clearCookie('je_google', { path: '/' });
   let info;
   try {
@@ -212,7 +212,7 @@ router.get('/google/callback', async (req, res) => {
     info = JSON.parse(Buffer.from(t.id_token.split('.')[1], 'base64url').toString('utf8'));
     if (info.aud !== process.env.GOOGLE_CLIENT_ID || !info.sub || !info.email || info.email_verified === false) throw new Error('cont');
   } catch {
-    return inapoi('Intrarea cu Google n-a mers. Mai încearcă o dată.');
+    return inapoi('Intrarea cu Google n-a mers. Mai încercați o dată.');
   }
   const e = String(info.email).toLowerCase();
   let p = one('SELECT * FROM parents WHERE google_sub = ?', info.sub) || one('SELECT * FROM parents WHERE email = ?', e);
@@ -241,7 +241,7 @@ router.post('/pin/verifica', (req, res) => {
   const k = `pin|${p.id}`;
   const kz = `pinzi|${p.id}`; // și pe zi: un PIN de 4 cifre nu se poate ghici încercând câte puțin, zile la rând
   verificaIncercari(k);
-  verificaIncercari(kz, 30, ZI_MS, 'Prea multe încercări greșite azi. Ai uitat PIN-ul? Ieși din cont și intră din nou cu parola.');
+  verificaIncercari(kz, 30, ZI_MS, 'Prea multe încercări greșite azi. Ați uitat PIN-ul? Ieșiți din cont și intrați din nou cu parola.');
   if (!p.pin_hash) return res.json({ ok: true });
   if (!verifyPassword(String(req.body?.pin ?? ''), p.pin_hash)) {
     gresit(k);
@@ -320,7 +320,7 @@ router.post('/copii/:id/leaga', (req, res) => {
   const p = zonaParinte(req);
   const m = String(req.body?.link || '').trim().match(/([A-Za-z0-9_-]{20,40})\/?\s*$/);
   const scoala = m ? one('SELECT * FROM students WHERE parent_token = ? AND active = 1', m[1]) : null;
-  if (!scoala) throw new HttpError(404, 'Nu am găsit copilul. Lipește linkul întreg primit de la învățător pentru pagina părinților.');
+  if (!scoala) throw new HttpError(404, 'Nu am găsit copilul. Lipiți linkul întreg primit de la învățător pentru pagina părinților.');
   // întâi doar vedem al cui e linkul (numele, clasa, școala), ca părintele să confirme înainte de legare
   if (req.body?.doar_verifica) {
     const cls = F.clasaCopilului(scoala);
