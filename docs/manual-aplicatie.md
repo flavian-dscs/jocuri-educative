@@ -304,6 +304,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     pentru care „📨 Trimite părinților” nu merge e scris sub pictură, iar ștergerea confirmă cu un mesaj.
   - La tablă, „✍️ Scriem” și banda „⚡ Kooli Fulger” se potrivesc la înălțimea ecranului: „Verifică”, „Următoarea ▶” și ◀ ⏸ ▶
     se văd fără derulare; în jocuri, pe telefon, bara de sus trece pe două rânduri în loc să acopere „🏠 Acasă”.
+  - Mărunte (telefon): numele lungi din Muzeu se rup frumos, bara Lumii Cuburilor trece pe două rânduri, „Nivelul · 💰 · 🔥”
+    nu se mai rupe în mijloc; fulgii de sezon sunt mai discreți peste text; o pagină doar pentru director spune „Doar
+    directorul școlii are acces aici.”
   - Mesajele serverului pentru adulți (erori, invitații, emailuri, AI-ul pentru întrebări) folosesc „dumneavoastră”;
     la finalul unei lecții animate deschise din clasă, „🎮 Jocul la tablă” pornește jocul în clasă (cu elevii și recompensele).
   - Tabla (ORT, zona A): în „Ce facem azi”, „🎬 O lecție animată…” deschide lista imediat (înainte ~6 s), iar „📚 O poveste…”

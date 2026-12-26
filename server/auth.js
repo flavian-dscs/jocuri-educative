@@ -112,7 +112,7 @@ function isOrgAdmin(user, orgId) {
 }
 
 function requireOrgAdmin(user, orgId) {
-  if (!isOrgAdmin(user, orgId)) throw new HttpError(403, 'Doar directorul școlii poate face asta.');
+  if (!isOrgAdmin(user, orgId)) throw new HttpError(403, 'Doar directorul școlii are acces aici.');
 }
 
 /** Personalul fără acces la clase, elevi, jocuri și lecții: vede doar biroul școlii, pontajul și documentele. */

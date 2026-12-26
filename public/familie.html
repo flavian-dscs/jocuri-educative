@@ -543,6 +543,8 @@
   .lume-titlu { font-weight: 900; line-height: 1.1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .lume-titlu small { display: block; font-size: .75rem; color: #64748b; font-weight: 700; }
   .lume-dreapta { margin-left: auto; display: flex; gap: 6px; }
+  /* pe telefoane înguste, pastilele din dreapta trec pe rândul al doilea (nu mai ies din ecran) */
+  @media (max-width: 420px) { .lume-sus { flex-wrap: wrap; row-gap: 6px; } .lume-dreapta { flex-wrap: wrap; justify-content: flex-end; } .lume-btn { padding: 8px; } }
   .lume-btn { border: 0; background: #f1f3f7; border-radius: 12px; padding: 9px 10px; font: inherit; font-weight: 900; cursor: pointer; white-space: nowrap; }
   .lume-btn.timp { background: #e8f2fe; color: #1d5fb5; }
   .lume-btn.timp.putin { background: #fee2e2; color: #b91c1c; }
