@@ -345,7 +345,7 @@ function rezumat(K) {
   // întrebările
   const toate = K.discipline.flatMap((d) => d.lectii);
   const niv = (k) => toate.reduce((s, l) => s + l.intrebari[k], 0);
-  r.push(`\n## Banca de întrebări (exercițiile de după lecții și din jocuri)\n${nr(sumaIntrebari(toate))} de întrebări pe lecțiile din programă: ${nr(niv('usor'))} ușoare, ${nr(niv('normal'))} normale, ${nr(niv('greu'))} grele. Pe clase: ${[0, 1, 2, 3, 4].map((c) => `${CLASE_SCURT[c]} ${nr(sumaIntrebari(K.discipline.filter((d) => d.clasa === c).flatMap((d) => d.lectii)))}`).join(', ')}. Pe fiecare clasă și materie: unealta statistici_intrebari. Separat, fiecare profesor își poate adăuga întrebările lui (❓ Întrebări), iar „✨ Generează cu AI” face ciorne de întrebări.`);
+  r.push(`\n## Banca de întrebări (exercițiile de după lecții și din jocuri)\n${nr(sumaIntrebari(toate))} de întrebări pe lecțiile din programă: ${nr(niv('usor'))} ușoare, ${nr(niv('normal'))} normale, ${nr(niv('greu'))} grele. Pe clase: ${[0, 1, 2, 3, 4].map((c) => `${CLASE_SCURT[c]} ${nr(sumaIntrebari(K.discipline.filter((d) => d.clasa === c).flatMap((d) => d.lectii)))}`).join(', ')}. Pe fiecare clasă și materie: unealta statistici_intrebari. Separat, fiecare profesor își poate adăuga întrebările lui (❓ Întrebări).`);
   // jocurile
   const J = K.jocuri;
   r.push(`\n## Jocurile la clasă (🎮 Jocuri, pe tablă): ${J.scoala.length}\n${J.scoala.map((g) => `${g.icon} ${g.titlu} (${g.mod === 'toată clasa' ? 'toată clasa' : 'duel'})`).join(', ')}. Toate folosesc banca de întrebări a lecțiilor alese. ${J.scoala.filter((g) => g.acasa.length).length} dintre ele se joacă și acasă, în aplicația familiei.`);

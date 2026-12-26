@@ -10,6 +10,7 @@ const ETICHETA = {
   nou: ['', 'nescris'],
   ciorna: ['warn', 'ciornă'],
   trimis: ['info', '📤 trimis'],
+  modificat: ['warn', '✏️ schimbat, netrimis'],
   citit: ['good', '✓ citit de familie'],
 };
 const dataLunga = (z) => new Date(`${z}T12:00:00`).toLocaleDateString('ro-RO', { weekday: 'long', day: 'numeric', month: 'long' });
@@ -64,23 +65,27 @@ export async function raportZilnicPagina({ params }) {
     // anunțul pentru mâine: același pentru toată clasa, apare în fiecare raport al zilei
     const anunt = h('textarea', { rows: 2, maxlength: 1000, placeholder: 'De exemplu: Mâine avem ora de arte: aduceți acuarele și un pahar pentru apă.' }, d.anunt);
     const salveazaAnunt = h('button', { class: 'btn btn-sm', onclick: async (e) => {
-      e.currentTarget.disabled = true;
+      const b = e.currentTarget;
+      b.disabled = true;
       try { await api.put(`${base}/anunt`, { zi, text: anunt.value }); toast('Anunțul a fost salvat; pleacă împreună cu rapoartele zilei.'); } catch (ex) { toast(ex.message, 'error'); }
-      e.currentTarget.disabled = false;
+      b.disabled = false;
     } }, '💾 Salvează anunțul');
     const cardAnunt = card('📣 Anunț pentru mâine (pentru toată clasa)', h('div', { class: 'stack' },
       h('p', { class: 'muted small' }, 'Se adaugă la sfârșitul fiecărui raport trimis în această zi.'), anunt, h('div', {}, salveazaAnunt)));
 
-    const deTrimis = d.elevi.filter((e) => e.gata && (e.stare === 'ciorna')).length;
-    const trimiseAzi = d.elevi.filter((e) => e.stare === 'trimis' || e.stare === 'citit').length;
+    // de trimis: ciornele completate și rapoartele schimbate după trimitere (la fel ca pe server)
+    const deTrimis = d.elevi.filter((e) => e.gata && (e.stare === 'ciorna' || e.stare === 'modificat')).length;
+    const trimiseAzi = d.elevi.filter((e) => e.stare === 'trimis' || e.stare === 'citit' || e.stare === 'modificat').length;
     const citite = d.elevi.filter((e) => e.stare === 'citit').length;
-    const trimiteTot = h('button', { class: 'btn btn-primary', disabled: !deTrimis, onclick: async () => {
+    const trimiteTot = h('button', { class: 'btn btn-primary', disabled: !deTrimis, onclick: async (ev) => {
+      const b = ev.currentTarget;
       if (!(await confirmModal({ title: 'Trimiteți rapoartele?', message: `Pleacă ${deTrimis} ${deTrimis === 1 ? 'raport' : 'rapoarte'} la familii (pe pagina părinților și în aplicația pentru familii, cu notificare). Le-ați citit pe toate?`, confirmLabel: '📤 Trimite tuturor' }))) return;
+      b.disabled = true;
       try {
         const r = await api.post(`${base}/trimite`, { zi });
         toast(`Au plecat ${r.trimise} ${r.trimise === 1 ? 'raport' : 'rapoarte'}.`);
         deseneaza();
-      } catch (ex) { toast(ex.message, 'error'); }
+      } catch (ex) { toast(ex.message, 'error'); b.disabled = false; }
     } }, `📤 Trimite tuturor${deTrimis ? ` (${deTrimis})` : ''}`);
 
     const lista = h('div', { class: 'rz-elevi' }, d.elevi.map((e, i) => {
@@ -129,9 +134,10 @@ export async function raportZilnicPagina({ params }) {
 
     const ocupat = (b, t) => { b.disabled = true; const v = b.textContent; b.textContent = t; return () => { b.disabled = false; b.textContent = v; }; };
     const propune = h('button', { type: 'button', class: 'btn btn-accent', onclick: async (ev) => {
+      const btn = ev.currentTarget; // după confirmare, ev.currentTarget nu mai există
       err.textContent = '';
       if ((bine.value || sprijin.value || acasa.value) && !(await confirmModal({ title: 'Înlocuiți textul?', message: 'Propunerea nouă înlocuiește ce ați scris la „Ce a mers bine”, „Unde mai are nevoie de sprijin” și „Ce puteți face acasă”.', confirmLabel: '✨ Scrie propunerea' }))) return;
-      const gata = ocupat(ev.currentTarget, '✨ Se scrie…');
+      const gata = ocupat(btn, '✨ Se scrie…');
       try {
         const p = await api.post(`${base}/elevi/${e.id}/propune`, { ...valori(), idei: idei.value });
         if (!lucrat.value.trim()) lucrat.value = p.lucrat || '';
@@ -158,6 +164,8 @@ export async function raportZilnicPagina({ params }) {
     const sectiune = (titlu, camp, cheie, extra) => h('div', { class: 'rz-sectiune' },
       h('div', { class: 'rz-sectiune-cap' }, h('b', {}, titlu), extra || null, cheie ? dezvolta(cheie, camp) : null), camp);
 
+    // un singur salvat odată: dublul clic nu trimite de două ori
+    let lucreaza = false;
     const salveaza = async (trimite) => {
       err.textContent = '';
       const rez = await api.put(`${base}/elevi/${e.id}`, { ...valori(), trimite });
@@ -165,24 +173,34 @@ export async function raportZilnicPagina({ params }) {
       d.elevi[idx] = { ...e, stare: rez.stare, raport: rez.raport, gata: true };
       return rez;
     };
+    const actiune = (fn) => async () => {
+      if (lucreaza) return;
+      lucreaza = true;
+      butoane.forEach((b) => { b.disabled = true; });
+      try { await fn(); } catch (ex) { err.textContent = ex.message; }
+      lucreaza = false;
+      butoane.forEach((b) => { b.disabled = false; });
+    };
+    const trimisDeja = ['trimis', 'citit', 'modificat'].includes(x.stare);
     const urmatorul = d.elevi.findIndex((y, i) => i > idx);
     const butoane = [
-      h('button', { class: 'btn', onclick: async () => { try { await salveaza(false); toast('Salvat (încă netrimis).'); } catch (ex) { err.textContent = ex.message; } } }, '💾 Salvează'),
-      urmatorul >= 0 ? h('button', { class: 'btn', onclick: async () => { try { await salveaza(false); m.close(); editor(d, urmatorul); } catch (ex) { err.textContent = ex.message; } } }, `Salvează, apoi ${d.elevi[urmatorul].prenume} →`) : null,
-      h('button', { class: 'btn btn-primary', onclick: async () => {
-        try {
-          await salveaza(true);
-          toast(`Raportul lui ${e.prenume} a plecat la familie.`);
-          m.close();
-        } catch (ex) { err.textContent = ex.message; }
-      } }, x.stare === 'trimis' || x.stare === 'citit' ? '📤 Trimite din nou' : '📤 Trimite familiei'),
+      h('button', { class: 'btn', onclick: actiune(async () => { await salveaza(false); toast(trimisDeja ? 'Salvat. Familia vede varianta trimisă până apăsați „Trimite din nou”.' : 'Salvat (încă netrimis).'); }) }, '💾 Salvează'),
+      urmatorul >= 0 ? h('button', { class: 'btn', onclick: actiune(async () => { await salveaza(false); m.close(); editor(d, urmatorul); }) }, `Salvează, apoi ${d.elevi[urmatorul].prenume} →`) : null,
+      h('button', { class: 'btn btn-primary', onclick: actiune(async () => {
+        await salveaza(true);
+        toast(`Raportul lui ${e.prenume} a plecat la familie.`);
+        m.close();
+      }) }, trimisDeja ? '📤 Trimite din nou' : '📤 Trimite familiei'),
     ].filter(Boolean);
 
     const a = x.activitati;
     const nimic = !a.lectii.length && !a.jocuri.length && !a.intrebari.length && !a.stele.length;
     const body = h('div', { class: 'stack rz-editor' },
-      x.stare === 'trimis' || x.stare === 'citit'
-        ? h('p', { class: 'rz-info' }, x.stare === 'citit' ? `✓ Familia a citit raportul (${fmtDateTime(r.citit_la)}).` : `📤 Trimis la ${fmtDateTime(r.trimis_la)}.`, ' Dacă îl schimbați, apăsați „Trimite din nou”.')
+      trimisDeja
+        ? h('p', { class: `rz-info${x.stare === 'modificat' ? ' warn' : ''}` },
+          x.stare === 'modificat' ? `✏️ L-ați schimbat după ce l-ați trimis (${fmtDateTime(r.trimis_la)}): familia vede încă varianta trimisă.`
+            : x.stare === 'citit' ? `✓ Familia a citit raportul (${fmtDateTime(r.citit_la)}).` : `📤 Trimis la ${fmtDateTime(r.trimis_la)}.`,
+          ' Dacă îl schimbați, apăsați „Trimite din nou”: până atunci, familia vede varianta trimisă.')
         : null,
       !e.are_familie ? h('p', { class: 'rz-info warn' }, 'Familia nu are încă linkul pentru părinți: raportul se păstrează și îl vede când primește linkul (din „📬 Raport pentru părinți”).') : null,
       h('div', { class: 'rz-bife' },
@@ -200,10 +218,8 @@ export async function raportZilnicPagina({ params }) {
       err);
     const m = modal({
       title: `📝 ${e.prenume} ${e.nume} · ${dataLunga(zi)}`, body, wide: true, actions: butoane,
-      onClose: () => {
-        if (schimbat) toast('Ce nu ați salvat s-a pierdut.', 'error');
-        deseneaza();
-      },
+      inainteDeInchidere: async () => !schimbat || confirmModal({ title: 'Închideți fără să salvați?', message: 'Ce ați scris în acest raport de la ultima salvare se pierde.', confirmLabel: 'Închide fără să salvez', danger: true }),
+      onClose: () => { deseneaza(); },
     });
   }
 

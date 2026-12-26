@@ -44,7 +44,7 @@ function materieCard(c, r, m) {
       h('th', { class: 'greseli-unitate' }, 'Unitatea'),
       h('th', { class: 'greseli-clasa' }, 'Clasa'),
       elevi.map((e) => h('th', { class: 'greseli-elev', title: e.nume }, h('span', {}, initiale(e)))))),
-    h('tbody', {}, m.unitati.map((u) => h('tr', { class: u.n ? '' : 'nelucrat', onclick: () => detalii(c, r, u), title: 'Ce e greu și ce poți face' },
+    h('tbody', {}, m.unitati.map((u) => h('tr', { class: `clickable ${u.n ? '' : 'nelucrat'}`, tabindex: '0', role: 'button', onclick: () => detalii(c, r, u), onkeydown: (e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), detalii(c, r, u)), title: 'Ce e greu și ce puteți face (apăsați pentru detalii)' },
       h('td', { class: 'greseli-unitate' }, h('b', {}, u.unitate), h('div', { class: 'muted small' }, u.grade === c.grade ? `${u.lectii.length} lecții` : `recapitulare din clasa ${u.grade || 'pregătitoare'}`, u.deAjutat.length ? ` · 🔴 ${u.deAjutat.length} de ajutat` : '', u.lectii.some((l) => l.animata) ? ' · 🎬' : '')),
       h('td', { class: 'greseli-clasa' }, u.n ? procentBara(h, u.procent) : h('span', { class: 'muted small' }, 'nelucrat')),
       elevi.map((e) => {

@@ -747,7 +747,7 @@ pub.post('/tema/:code/reparare', (req, res) => {
 pub.get('/parinte/:token', (req, res) => {
   const token = String(req.params.token || '');
   const s = token.length >= 20 && token.length <= 40 ? one('SELECT * FROM students WHERE parent_token = ? AND active = 1', token) : null;
-  if (!s) throw new HttpError(404, 'Linkul nu mai este valabil. Cere un link nou de la învățător.');
+  if (!s) throw new HttpError(404, 'Linkul nu mai este valabil. Cereți un link nou de la învățător.');
   const cls = s.class_id ? one('SELECT * FROM classes WHERE id = ?', s.class_id) : null;
   const elev = withProgress(s);
   const jocuri = all(

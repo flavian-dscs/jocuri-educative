@@ -136,7 +136,7 @@ test('raportul zilei: activitățile din aplicație, propunerea (șablon și AI 
     assert.equal(rap.anunt, 'Mâine aduceți acuarele.');
     assert.equal(rap.masa.text, 'a mâncat tot');
     assert.equal(rap.stare.ic, '😄');
-    assert.equal(rap.comportament[0].nume, 'a fost atent');
+    assert.equal(rap.comportament[0].nume, s.gender === 'F' ? 'a fost atentă' : 'a fost atent', 'forma de feminin pentru fete');
     assert.equal(rap.citit_la, null);
     const noi = r.body.noi;
     r = await pub('POST', `/rapoarte/${rap.id}/citit`, {});
@@ -145,9 +145,19 @@ test('raportul zilei: activitățile din aplicație, propunerea (șablon și AI 
     r = await inv('GET', b);
     assert.equal(r.body.elevi.find((e) => e.id === s.id).stare, 'citit');
 
-    // schimbat după trimitere: devine din nou de trimis
-    await inv('PUT', `${b}/elevi/${s.id}`, { bine: 'A fost foarte atent.' });
+    // schimbat după trimitere, doar salvat: familia vede tot varianta trimisă; învățătoarea vede „modificat”
+    r = await inv('PUT', `${b}/elevi/${s.id}`, { bine: 'A fost foarte atent.' });
+    assert.equal(r.body.stare, 'modificat');
+    assert.equal((await pub('GET', '/scoala')).body.rapoarte.find((x) => x.zi === '2026-11-10').bine, 'A fost atent.', 'familia vede varianta trimisă');
+    assert.equal((await inv('GET', b)).body.elevi.find((e) => e.id === s.id).stare, 'modificat');
+    assert.equal((await inv('POST', `${b}/trimite`, {})).body.trimise, 1, 'trimite tuturor ia și raportul schimbat');
+    assert.equal((await pub('GET', '/scoala')).body.rapoarte.find((x) => x.zi === '2026-11-10').bine, 'A fost foarte atent.');
+    r = await inv('PUT', `${b}/elevi/${s.id}`, { bine: 'A fost foarte, foarte atent.' });
     r = await inv('PUT', `${b}/elevi/${s.id}`, { trimite: true });
+    assert.equal(r.body.stare, 'trimis');
+    // înapoi la textul trimis = nu mai e „modificat”
+    r = await inv('PUT', `${b}/elevi/${s.id}`, { bine: 'Altceva.' });
+    r = await inv('PUT', `${b}/elevi/${s.id}`, { bine: 'A fost foarte, foarte atent.' });
     assert.equal(r.body.stare, 'trimis');
     assert.equal((await inv('PUT', `${b}/elevi/${s2.id}`, { bine: '', trimite: true, zi: '2026-11-09' })).status, 400, 'raport gol');
   } finally {

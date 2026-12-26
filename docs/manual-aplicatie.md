@@ -227,6 +227,20 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   „📝 Raportul zilei de la învățător” pe pagina părinților, cu „✓ Am citit”. Tabelele `rz_rapoarte`, `rz_anunt`; se șterg după
   400 de zile. Politica de confidențialitate: rândul nou la date și la Anthropic. Manual: `elevi-raportul-zilei`,
   `familie-raportul-zilei`.
+- **🧪 Testarea generală înainte de lansare (ORT)**, planul pentru agenți în `docs/plan-testare-ort.md`. Reparații din ea:
+  - Întrebări: „✨ Generează cu AI” doar pentru administratorii platformei (școlile nu văd butoane AI); articolul
+    `scoala-intrebari-ai` a fost scos din manual.
+  - Raportul zilei: familia vede varianta trimisă (`trimis_json`) până la „Trimite din nou”; starea nouă „✏️ schimbat,
+    netrimis”, numărată la „📤 Trimite tuturor”; fereastra elevului întreabă înainte să se închidă fără salvare (opțiunea
+    `inainteDeInchidere` la `modal()`; Escape închide doar fereastra de deasupra); dublul clic nu mai trimite de două ori;
+    formele de feminin („a fost atentă”, „obosită”); „💾 Salvează anunțul” și „✨ Scrie propunerea” a doua oară nu mai dau eroare.
+  - Calificative: nu mai apar la CP (meniu, filă, cardul din „Ce le e greu”, ruta răspunde 400); din exerciții intră doar
+    materiile din programa clasei.
+  - Raportul anual CP/I: întrebare înainte de a schimba un raport final (redevine ciornă și e retras de la părinte).
+  - Mici: „De rezolvat (N)” la cereri numără doar ce e la învățător; exportul unei clase fără elevi nu mai dă eroare;
+    telefonul din profil e validat; rândurile din tabele se deschid și de la tastatură; pagina părinților fără derulare
+    orizontală pe telefon; bara de sus se împachetează sub 440 px; butoanele mici au 40 px pe ecranele cu degetul; butonul
+    lui Kooli se ascunde când e deschisă o fereastră; texte trecute la „dumneavoastră”.
 - **🇷🇴 Poveștile adevărate și la școală** (cerut de Flavian pe 26.12: „da, și la școală”). În „📚 Cărți de citit”
   (`/clasa/:id/povesti`), sus: „📚 Cărți cu întrebări” / „🇷🇴 Povești adevărate” (alegerea rămâne pe dispozitiv). Temele ca
   cartonașe, apoi clasa (CP … a IV-a) sau „Toate” („🕰️ Toate, în ordinea timpului” la temele cronologice); cititorul de pe

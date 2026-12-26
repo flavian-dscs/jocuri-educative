@@ -28,7 +28,7 @@ export async function acordaLicenta({ org = null, onDone = reincarca } = {}) {
     title: org ? `Licență nouă · ${org.name}` : 'Acordă o licență',
     wide: true,
     submitLabel: 'Acordă licența',
-    intro: h('p', { class: 'muted small' }, 'Alege pachetul: limitele, prețul și perioada se completează singure. Le poți schimba înainte să salvezi. Dacă școala are deja o licență activă, cea nouă începe a doua zi după ea.'),
+    intro: h('p', { class: 'muted small' }, 'Alegeți pachetul: limitele, prețul și perioada se completează singure. Le puteți schimba înainte să salvați. Dacă școala are deja o licență activă, cea nouă începe a doua zi după ea.'),
     fields: [
       org ? null : { name: 'org_id', label: 'Școala', type: 'select', required: true, options: [['', '— alege școala —'], ...scoli.orgs.filter((o) => o.active).map((o) => [o.id, `${o.name}${o.city ? ` (${o.city})` : ''}`])] },
       { name: 'pachet', label: 'Pachet', type: 'select', options: [...active.map((p) => [p.id, `${p.nume} · ${fmtNum(p.max_students)} elevi · ${durata(p.zile)}${p.pret != null ? ` · ${lei(p.pret)}` : ''}`]), ['', 'Personalizat (completez eu)']], value: p0.id ?? '' },

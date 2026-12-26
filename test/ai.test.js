@@ -34,7 +34,7 @@ test('AI: ciorne validate, nimic salvat până la alegere; fără cheie răspund
 
     // fără cheie: butonul nu apare, iar cererea e refuzată clar
     assert.equal((await cere('GET', '/questions/meta')).body.ai, false);
-    assert.equal((await cere('POST', `/orgs/${org}/questions/ai`, cerere)).status, 503);
+    assert.equal((await cere('POST', `/orgs/${org}/questions/ai`, cerere)).status, 403);
 
     let primit = null;
     ai.setClient({
@@ -65,6 +65,13 @@ test('AI: ciorne validate, nimic salvat până la alegere; fără cheie răspund
         },
       },
     });
+    // școlile nu văd butoane AI: cu cheia pusă, învățătoarea tot nu are butonul, iar cererea e refuzată
+    assert.equal((await cere('GET', '/questions/meta')).body.ai, false);
+    assert.equal((await cere('POST', `/orgs/${org}/questions/ai`, cerere)).status, 403);
+    assert.equal(primit, null, 'nimic trimis la AI');
+    await cere('POST', '/auth/logout');
+    cookie = '';
+    await cere('POST', '/auth/login', { email: 'admin@jocuri-educative.ro', password: 'parola-admin' });
     assert.equal((await cere('GET', '/questions/meta')).body.ai, true);
     assert.equal((await cere('POST', `/orgs/${org}/questions/ai`, { ...cerere, topic: '' })).status, 400);
     assert.equal((await cere('POST', `/orgs/${org}/questions/ai`, { ...cerere, kinds: [] })).status, 400);

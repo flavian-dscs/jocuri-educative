@@ -109,21 +109,34 @@ export function toast(message, type = 'ok') {
 }
 
 // ---------- Ferestre modale ----------
-export function modal({ title, body, actions = [], wide = false, onClose }) {
+export function modal({ title, body, actions = [], wide = false, onClose, inainteDeInchidere }) {
   const close = () => {
     back.remove();
     document.removeEventListener('keydown', onKey);
     onClose?.();
   };
-  const onKey = (e) => e.key === 'Escape' && close();
+  // ✕, Escape și clicul în afară: întâi întreabă (de exemplu „Închideți fără să salvați?”); m.close() din cod închide direct
+  let intreaba = false;
+  const cereInchiderea = async () => {
+    if (intreaba) return;
+    if (inainteDeInchidere) {
+      intreaba = true;
+      const da = await inainteDeInchidere().catch(() => false);
+      intreaba = false;
+      if (!da) return;
+    }
+    close();
+  };
+  // Escape închide doar fereastra de deasupra (nu și pe cea de sub o confirmare)
+  const onKey = (e) => e.key === 'Escape' && [...document.querySelectorAll('.modal-back')].pop() === back && cereInchiderea();
   const foot = actions.length ? h('div', { class: 'modal-foot' }, actions) : null;
   const back = h(
     'div',
-    { class: 'modal-back', onmousedown: (e) => e.target === back && close() },
+    { class: 'modal-back', onmousedown: (e) => e.target === back && cereInchiderea() },
     h(
       'div',
       { class: `modal ${wide ? 'wide' : ''}`, role: 'dialog', 'aria-modal': 'true' },
-      h('div', { class: 'modal-head' }, h('h2', {}, title), h('button', { class: 'btn btn-ghost btn-sm', onclick: close, 'aria-label': 'Închide' }, '✕')),
+      h('div', { class: 'modal-head' }, h('h2', {}, title), h('button', { class: 'btn btn-ghost btn-sm', onclick: cereInchiderea, 'aria-label': 'Închide' }, '✕')),
       h('div', { class: 'modal-body' }, body),
       foot,
     ),
@@ -303,7 +316,14 @@ export function table(columns, rows, { onRow, empty = 'Nu există înregistrări
         rows.map((r) =>
           h(
             'tr',
-            { class: onRow ? 'clickable' : '', onclick: onRow ? (e) => !e.target.closest('button, a, select, input') && onRow(r) : null },
+            onRow
+              ? {
+                class: 'clickable', tabindex: '0', role: 'button',
+                onclick: (e) => !e.target.closest('button, a, select, input') && onRow(r),
+                // de la tastatură: Enter sau Space deschid rândul
+                onkeydown: (e) => (e.key === 'Enter' || e.key === ' ') && e.target === e.currentTarget && (e.preventDefault(), onRow(r)),
+              }
+              : { class: '' },
             columns.map((c) => h('td', { class: c.class || '' }, c.render(r))),
           ),
         ),

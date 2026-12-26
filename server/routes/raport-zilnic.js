@@ -42,22 +42,24 @@ CREATE TABLE IF NOT EXISTS rz_anunt (
   PRIMARY KEY (class_id, zi)
 );
 `);
+// varianta trimisă familiei: părintele o vede pe ea până la „Trimite din nou” (schimbările doar salvate rămân la învățător)
+if (!db.prepare('PRAGMA table_info(rz_rapoarte)').all().some((c) => c.name === 'trimis_json')) db.exec('ALTER TABLE rz_rapoarte ADD COLUMN trimis_json TEXT');
 
 const PASTRARE_ZILE = 400;
 const ZILE_INAPOI = 14; // un raport se poate scrie sau trimite pentru azi și cele 14 zile de dinainte
 const STARI = {
-  bucuros: { ic: '😄', nume: 'bucuros' },
-  linistit: { ic: '🙂', nume: 'liniștit' },
-  obosit: { ic: '😴', nume: 'obosit' },
-  suparat: { ic: '😟', nume: 'supărat' },
+  bucuros: { ic: '😄', nume: 'bucuros', f: 'bucuroasă' },
+  linistit: { ic: '🙂', nume: 'liniștit', f: 'liniștită' },
+  obosit: { ic: '😴', nume: 'obosit', f: 'obosită' },
+  suparat: { ic: '😟', nume: 'supărat', f: 'supărată' },
 };
 const MASA = { tot: 'a mâncat tot', parte: 'a mâncat o parte', deloc: 'nu a mâncat' };
 const COMPORTAMENT = {
-  atent: { ic: '👂', nume: 'a fost atent', bun: true },
+  atent: { ic: '👂', nume: 'a fost atent', f: 'a fost atentă', bun: true },
   activ: { ic: '🙋', nume: 'a participat activ', bun: true },
   ajutat: { ic: '🤝', nume: 'și-a ajutat colegii', bun: true },
   terminat: { ic: '🎯', nume: 'și-a terminat sarcinile', bun: true },
-  politicos: { ic: '🌷', nume: 'a fost politicos', bun: true },
+  politicos: { ic: '🌷', nume: 'a fost politicos', f: 'a fost politicoasă', bun: true },
   atentionari: { ic: '⏰', nume: 'a avut nevoie de atenționări', bun: false },
   vorbit: { ic: '💬', nume: 'a vorbit neîntrebat', bun: false },
   neterminat: { ic: '📝', nume: 'nu și-a terminat sarcinile', bun: false },
@@ -129,6 +131,12 @@ function textLucrat(a) {
   return r.join('\n');
 }
 
+/** Forma potrivită pentru fată / băiat („a fost atentă”, „obosită”). */
+const deGen = (o, s) => (s?.gender === 'F' && o.f) || o.nume;
+
+/** Ce vede familia: conținutul raportului (comparat cu varianta trimisă, ca să știm dacă s-a schimbat după trimitere). */
+const continut = (r) => JSON.stringify({ lucrat: r.lucrat, bine: r.bine, sprijin: r.sprijin, acasa: r.acasa, comportament: JSON.parse(r.comportament || '[]'), nota: r.nota, masa: r.masa, stare: r.stare });
+
 const raportOut = (r) => r && ({
   id: r.id, zi: r.zi, lucrat: r.lucrat, bine: r.bine, sprijin: r.sprijin, acasa: r.acasa,
   comportament: JSON.parse(r.comportament || '[]'), nota: r.nota, masa: r.masa, stare: r.stare, ai: !!r.ai,
@@ -137,17 +145,21 @@ const raportOut = (r) => r && ({
 
 function stareRaport(r) {
   if (!r) return 'nou';
-  if (r.citit_la) return 'citit';
-  if (r.trimis_la) return 'trimis';
-  return 'ciorna';
+  if (!r.trimis_la) return 'ciorna';
+  if (schimbatDupaTrimitere(r)) return 'modificat';
+  return r.citit_la ? 'citit' : 'trimis';
+}
+function schimbatDupaTrimitere(r) {
+  if (!r?.trimis_la) return false;
+  return r.trimis_json ? r.trimis_json !== continut(r) : r.updated_at > r.trimis_la;
 }
 const areContinut = (r) => Boolean(r && (r.lucrat || r.bine || r.sprijin || r.acasa || r.nota || r.masa || r.stare || JSON.parse(r.comportament || '[]').length));
 
 // ---------------------------------------------------------------- propunerea
 function sablon(s, v, idei = '') {
   const fata = s.gender === 'F';
-  const bune = v.comportament.filter((k) => COMPORTAMENT[k]?.bun).map((k) => COMPORTAMENT[k].nume);
-  const rele = v.comportament.filter((k) => COMPORTAMENT[k] && !COMPORTAMENT[k].bun).map((k) => COMPORTAMENT[k].nume);
+  const bune = v.comportament.filter((k) => COMPORTAMENT[k]?.bun).map((k) => deGen(COMPORTAMENT[k], s));
+  const rele = v.comportament.filter((k) => COMPORTAMENT[k] && !COMPORTAMENT[k].bun).map((k) => deGen(COMPORTAMENT[k], s));
   const prenume = s.first_name;
   const bine = [];
   const ideea = String(idei || '').trim().replace(/[.!]+$/, '');
@@ -290,10 +302,6 @@ function valori(b, vechi = {}) {
 
 function salveaza(cls, s, zi, v, userId, { ai = null } = {}) {
   const vechi = one('SELECT * FROM rz_rapoarte WHERE student_id = ? AND zi = ?', s.id, zi);
-  if (vechi?.trimis_la) {
-    // schimbat după trimitere: se trimite din nou (familia vede varianta nouă)
-    run('UPDATE rz_rapoarte SET citit_la = NULL WHERE id = ?', vechi.id);
-  }
   run(`INSERT INTO rz_rapoarte (class_id, student_id, zi, lucrat, bine, sprijin, acasa, comportament, nota, masa, stare, ai, updated_by, updated_at)
        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, datetime('now'))
        ON CONFLICT (student_id, zi) DO UPDATE SET lucrat = excluded.lucrat, bine = excluded.bine, sprijin = excluded.sprijin, acasa = excluded.acasa,
@@ -307,7 +315,7 @@ const dataRo = (z) => new Date(`${z}T12:00:00Z`).toLocaleDateString('ro-RO', { w
 
 /** Trimite raportul: îl marchează și anunță familia (aplicația pentru familii, telefon, email). */
 function trimite(cls, s, r) {
-  run("UPDATE rz_rapoarte SET trimis_la = datetime('now'), citit_la = NULL WHERE id = ?", r.id);
+  run("UPDATE rz_rapoarte SET trimis_la = datetime('now'), citit_la = NULL, trimis_json = ? WHERE id = ?", continut(r), r.id);
   const { anuntaFamilia } = require('./legatura');
   const bucati = [r.bine, r.sprijin].filter(Boolean).join(' ');
   anuntaFamilia([s.id], { title: `📝 Ziua lui ${s.first_name} la școală (${dataRo(r.zi)})`, text: bucati || r.lucrat || 'Învățătorul v-a trimis raportul zilei.', tag: 'raport-zilnic' });
@@ -371,8 +379,8 @@ router.put('/classes/:id/raport-zilnic/anunt', (req, res) => {
 router.post('/classes/:id/raport-zilnic/trimite', (req, res) => {
   const cls = clasa(req);
   const zi = ziua(req.body?.zi);
-  const lista = all('SELECT r.*, s.first_name FROM rz_rapoarte r JOIN students s ON s.id = r.student_id WHERE r.class_id = ? AND r.zi = ? AND s.active = 1 AND (r.trimis_la IS NULL OR r.updated_at > r.trimis_la)', cls.id, zi)
-    .filter(areContinut);
+  const lista = all('SELECT r.* FROM rz_rapoarte r JOIN students s ON s.id = r.student_id WHERE r.class_id = ? AND r.zi = ? AND s.active = 1', cls.id, zi)
+    .filter((r) => areContinut(r) && (!r.trimis_la || schimbatDupaTrimitere(r)));
   for (const r of lista) trimite(cls, one('SELECT * FROM students WHERE id = ?', r.student_id), r);
   if (lista.length) log(req.user.id, cls.org_id, 'raportul zilei trimis', { clasa: className(cls), zi, elevi: lista.length });
   res.json({ trimise: lista.length });
@@ -407,14 +415,20 @@ router.post('/classes/:id/raport-zilnic/elevi/:sid/propune', async (req, res) =>
 
 // ---------------------------------------------------------------- familia (linkul pentru părinți, prin legatura.js)
 function rapoarteFamilie(s, limit = 20) {
-  return all('SELECT * FROM rz_rapoarte WHERE student_id = ? AND trimis_la IS NOT NULL ORDER BY zi DESC LIMIT ?', s.id, limit).map((r) => ({
-    ...raportOut(r),
-    data: dataRo(r.zi),
-    anunt: one('SELECT text FROM rz_anunt WHERE class_id = ? AND zi = ?', r.class_id, r.zi)?.text || '',
-    comportament: JSON.parse(r.comportament || '[]').map((k) => COMPORTAMENT[k]).filter(Boolean).map(({ ic, nume, bun }) => ({ ic, nume, bun })),
-    stare: r.stare ? STARI[r.stare] : null,
-    masa: r.masa ? { cheie: r.masa, text: MASA[r.masa] } : null,
-  }));
+  return all('SELECT * FROM rz_rapoarte WHERE student_id = ? AND trimis_la IS NOT NULL ORDER BY zi DESC LIMIT ?', s.id, limit).map((rand) => {
+    // familia vede varianta trimisă, nu schimbările doar salvate
+    let t = null;
+    try { t = rand.trimis_json && JSON.parse(rand.trimis_json); } catch { t = null; }
+    const r = t ? { ...rand, ...t, comportament: JSON.stringify(t.comportament || []) } : rand;
+    return {
+      ...raportOut(r),
+      data: dataRo(r.zi),
+      anunt: one('SELECT text FROM rz_anunt WHERE class_id = ? AND zi = ?', r.class_id, r.zi)?.text || '',
+      comportament: JSON.parse(r.comportament || '[]').map((k) => COMPORTAMENT[k]).filter(Boolean).map((c) => ({ ic: c.ic, nume: deGen(c, s), bun: c.bun })),
+      stare: r.stare ? { ic: STARI[r.stare].ic, nume: deGen(STARI[r.stare], s) } : null,
+      masa: r.masa ? { cheie: r.masa, text: MASA[r.masa] } : null,
+    };
+  });
 }
 const necititeFamilie = (s) => one('SELECT COUNT(*) AS n FROM rz_rapoarte WHERE student_id = ? AND trimis_la IS NOT NULL AND citit_la IS NULL', s.id).n;
 function citeste(s, id) {

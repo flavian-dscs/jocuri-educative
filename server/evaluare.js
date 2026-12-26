@@ -3,7 +3,7 @@
 // Platforma PROPUNE calificativul (din procentul la test sau din teste și exerciții, pe o perioadă);
 // învățătorul îl confirmă sau îl schimbă. Doar ce a confirmat învățătorul e „pus”.
 const { one, all, run, tx } = require('./db');
-const { catalog } = require('./catalog');
+const { catalog, programa } = require('./catalog');
 const Cal = require('./calendar');
 
 const CALIFICATIVE = ['FB', 'B', 'S', 'I'];
@@ -137,8 +137,11 @@ function calificativePerioada(cls, perioadaId) {
   const C = catalog();
   const elevi = elevii(cls.id);
   const teste = all("SELECT * FROM homework WHERE class_id = ? AND kind = 'test' AND json_extract(options, '$.ir') IS NULL AND date(created_at) BETWEEN ? AND ? ORDER BY id", cls.id, per.de, per.pana);
-  const rezTeste = new Map();
-  for (const h of teste) rezTeste.set(h.id, new Map(all('SELECT student_id, correct, total FROM homework_results WHERE homework_id = ?', h.id).map((r) => [r.student_id, r])));
+  // rezultatele tuturor testelor dintr-o singură interogare (nu câte una pe test)
+  const rezTeste = new Map(teste.map((h) => [h.id, new Map()]));
+  if (teste.length) {
+    for (const r of all(`SELECT homework_id, student_id, correct, total FROM homework_results WHERE homework_id IN (${teste.map(() => '?').join(',')})`, ...teste.map((h) => h.id))) rezTeste.get(r.homework_id).set(r.student_id, r);
+  }
   const puseTeste = new Map(all(`SELECT homework_id || ':' || student_id AS k, calificativ FROM calificative WHERE class_id = ? AND homework_id IS NOT NULL`, cls.id).map((r) => [r.k, r.calificativ]));
   const ex = all(
     `SELECT student_id, subject, COUNT(*) AS n, SUM(correct) AS ok FROM answers WHERE class_id = ? AND student_id IS NOT NULL AND created_at >= ? AND created_at < date(?, '+1 day') GROUP BY student_id, subject`,
@@ -147,7 +150,9 @@ function calificativePerioada(cls, perioadaId) {
   const exMap = new Map(ex.map((r) => [`${r.student_id}:${r.subject}`, r]));
   const puse = new Map(all('SELECT student_id, subject, calificativ FROM calificative WHERE class_id = ? AND perioada = ?', cls.id, per.id).map((r) => [`${r.student_id}:${r.subject}`, r.calificativ]));
   const materiiTeste = teste.map((h) => json(h.options, {}).subject).filter(Boolean);
-  const materii = [...new Set([...materiiTeste, ...ex.filter((r) => r.n >= 5).map((r) => r.subject), ...[...puse.keys()].map((k) => k.split(':')[1])])];
+  // exercițiile (jocuri, lecții) intră doar la materiile din programa clasei; testele și calificativele puse, la orice materie
+  const dinPrograma = new Set((programa().materii.get(Number(cls.grade)) || []).map((m) => m.subject));
+  const materii = [...new Set([...materiiTeste, ...ex.filter((r) => r.n >= 5 && dinPrograma.has(r.subject)).map((r) => r.subject), ...[...puse.keys()].map((k) => k.split(':')[1])])];
   const ordine = [...new Set([...C.unitati.keys()].filter((k) => k.startsWith(`${cls.grade}|`)).map((k) => k.split('|')[1]))];
   materii.sort((a, b) => (ordine.indexOf(a) + 1 || 99) - (ordine.indexOf(b) + 1 || 99));
   return {

@@ -108,7 +108,7 @@ export async function raportPage({ params }) {
       head,
       card('Perioada', perioada),
     biletCard(c, true),
-    calificativeCard(c),
+    c.grade === 0 ? null : calificativeCard(c),
     exportEleviCard(c),
       card(
         'Încă nu sunt răspunsuri',
@@ -132,7 +132,7 @@ export async function raportPage({ params }) {
     head,
     card('Perioada', perioada),
     biletCard(c, true),
-    calificativeCard(c),
+    c.grade === 0 ? null : calificativeCard(c),
     exportEleviCard(c),
     h(
       'div',

@@ -136,7 +136,7 @@ export async function temaNoua(cls, { lessons = [], onDone, pentruElevi = [] } =
         try {
           await api.put(`/homework/${r.homework.id}/intrebari`, { questions: intrebari });
         } catch {}
-        editorIntrebari({ ...r.homework, count: intrebari.length }, intrebari, { titlu: '📝 Iată întrebările temei. Le poți schimba.', onSave: () => arataLink(r.homework) });
+        editorIntrebari({ ...r.homework, count: intrebari.length }, intrebari, { titlu: '📝 Iată întrebările temei. Le puteți schimba.', onSave: () => arataLink(r.homework) });
       } else arataLink(r.homework);
     } catch (ex) {
       err.textContent = ex.message;
@@ -331,7 +331,7 @@ export async function rezultateTema(id, onChange) {
         elevi,
         { onRow: (s) => s.result && detaliiElev(s, incercari(s.id)) },
       ),
-      h('p', { class: 'muted small' }, 'Apasă pe un elev ca să vezi fiecare încercare: întrebările, ce a ales și răspunsul corect.'),
+      h('p', { class: 'muted small' }, 'Apăsați pe un elev ca să vedeți fiecare încercare: întrebările, ce a ales și răspunsul corect.'),
       t.kind === 'tema'
         ? h('div', {},
             h('h3', {}, `Întrebările temei${intrebariTema ? ` (${intrebariTema.length})` : ''}`),
@@ -357,7 +357,7 @@ export async function rezultateTema(id, onChange) {
         : null,
     ),
     actions: [
-      h('button', { class: 'btn btn-danger', onclick: () => incearca(async () => { if (await confirmModal({ title: 'Ștergi tema?', message: 'Linkul nu va mai merge. Răspunsurile elevilor rămân în raportul clasei.', confirmLabel: 'Șterge', danger: true })) { await api.del(`/homework/${t.id}`); m.close(); onChange?.(); } }) }, 'Șterge'),
+      h('button', { class: 'btn btn-danger', onclick: () => incearca(async () => { if (await confirmModal({ title: 'Ștergeți tema?', message: 'Linkul nu va mai merge. Răspunsurile elevilor rămân în raportul clasei.', confirmLabel: 'Șterge', danger: true })) { await api.del(`/homework/${t.id}`); m.close(); onChange?.(); } }) }, 'Șterge'),
       h('button', { class: 'btn', onclick: () => incearca(async () => { await api.put(`/homework/${t.id}`, { active: !t.active }); m.close(); onChange?.(); }) }, t.active ? '🔒 Închide tema' : '🔓 Redeschide'),
       t.kind === 'tema'
         ? h('button', { class: 'btn', onclick: async () => {

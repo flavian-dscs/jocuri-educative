@@ -92,7 +92,7 @@ const pub = express.Router();
 const elevParinte = (token) => {
   const t = String(token || '');
   const s = t.length >= 20 && t.length <= 40 ? one('SELECT * FROM students WHERE parent_token = ? AND active = 1', t) : null;
-  if (!s) throw new HttpError(404, 'Linkul nu mai este valabil. Cere un link nou de la învățător.');
+  if (!s) throw new HttpError(404, 'Linkul nu mai este valabil. Cereți un link nou de la învățător.');
   return s;
 };
 pub.get('/parinte/:token/diplome/tipar', (req, res) => {

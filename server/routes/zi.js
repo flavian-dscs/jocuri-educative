@@ -208,7 +208,7 @@ function clasaDupaCod(code) {
 function elevDupaToken(token) {
   const t = String(token || '');
   const s = t.length >= 12 && t.length <= 40 ? one('SELECT * FROM students WHERE zi_token = ? AND active = 1', t) : null;
-  if (!s || !s.class_id) throw new HttpError(404, 'Linkul nu mai este valabil. Cere un link nou de la învățător.');
+  if (!s || !s.class_id) throw new HttpError(404, 'Linkul nu mai este valabil. Cereți un link nou de la învățător.');
   return { s, cls: getClassOr404(s.class_id) };
 }
 const elevulClasei = (cls, id) => {

@@ -388,7 +388,8 @@ export default [
       'Propunerea e text scris automat (cu inteligență artificială), din bife, din ce a lucrat elevul și din ideile dumneavoastră. Verificați-o înainte de trimitere: răspunderea pentru ce pleacă la familie e a celui care trimite.',
       'Numele copilului și ale colegilor nu pleacă din aplicație: le scoatem înainte și punem prenumele la loc după. Nu scrieți în raport diagnostice sau alte date despre sănătate; la masă se notează doar cât a mâncat.',
       'Raportul pleacă doar când apăsați **📤 Trimite familiei** sau **📤 Trimite tuturor**. Familia îl vede pe pagina părinților (partea „Școala”) și în aplicația pentru familii (butonul 🏫 Școala), cu notificare pe telefon și pe email, dacă nu le-a oprit.',
-      'Lângă fiecare elev vedeți dacă raportul e nescris, ciornă, trimis sau citit de familie. Dacă schimbați un raport trimis, apăsați **📤 Trimite din nou**.',
+      'Lângă fiecare elev vedeți dacă raportul e nescris, ciornă, trimis, citit de familie sau **✏️ schimbat, netrimis**. Dacă schimbați un raport trimis și doar îl salvați, familia vede în continuare varianta trimisă; apăsați **📤 Trimite din nou** (sau **📤 Trimite tuturor**) ca să plece varianta nouă.',
+      'Dacă închideți fereastra unui elev (✕, Escape sau clic în afara ei) fără să salvați, aplicația vă întreabă întâi.',
       'Pagina o folosesc învățătorul și profesorii clasei. Copiii nu o văd. Rapoartele se șterg singure după 400 de zile.',
     ],
   },
@@ -401,7 +402,7 @@ export default [
     pasi: [
       'În meniul **Clasa mea**, apăsați **📬 Raport pentru părinți**.',
       'Alegeți săptămâna cu săgețile ◀ și ▶.',
-      'Dacă vreți, scrieți la „✏️ Mesajul tău pentru toată clasa” și apăsați **💾 Salvează**.',
+      'Dacă vreți, scrieți la „✏️ Mesajul dumneavoastră pentru toată clasa” și apăsați **💾 Salvează**.',
       'La un elev, apăsați **✏️ Mesaj** ca să scrieți ceva doar pentru părinții lui.',
       'Apăsați **💾 Salvează și copiază**, apoi lipiți mesajul în WhatsApp sau SMS. Puteți apăsa și **💬 Deschide WhatsApp**.',
       'Pentru mesajul unui elev fără să-l deschideți, apăsați **📋 WhatsApp** pe rândul lui.',
@@ -705,7 +706,8 @@ export default [
       'Pentru o listă pe hârtie, apăsați **🖨️ Tipărește**; pentru Excel, apăsați **⬇️ Excel (CSV)**.',
     ],
     note: [
-      'Propunerea este media calificativelor de la testele din perioadă. Fără test, vine din exercițiile din jocuri și teme, dacă sunt cel puțin 20 de răspunsuri.',
+      'Propunerea este media calificativelor de la testele din perioadă. Fără test, vine din exercițiile din jocuri și teme, dacă sunt cel puțin 20 de răspunsuri. Din exerciții apar doar materiile din programa clasei (nu și Șah, Știai că? sau limbile străine de acasă); o materie cu test de unitate apare mereu.',
+      'La clasa pregătitoare nu se dau calificative: pagina nu apare în meniu, iar progresul se trece în raportul anual, pe domenii.',
       'Calificativul propus are conturul punctat; cel pus de dumneavoastră e plin.',
       'Dacă nu apare nicio materie, dați un test de unitate sau lăsați copiii să exerseze.',
     ],

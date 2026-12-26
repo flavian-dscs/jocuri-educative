@@ -94,6 +94,7 @@ router.put('/profile', (req, res) => {
   if (!req.user) throw new HttpError(401, 'Trebuie să te autentifici.');
   const name = str(req.body?.name, 'Nume', { max: 100 });
   const phone = str(req.body?.phone, 'Telefon', { required: false, max: 30 });
+  if (phone && !/^[+0-9 ()./-]{6,30}$/.test(phone)) throw new HttpError(400, 'Numărul de telefon poate avea doar cifre, spații și semnele + ( ) . / -.');
   run('UPDATE users SET name = ?, phone = ? WHERE id = ?', name, phone, req.user.id);
   res.json({ user: publicUser({ ...req.user, name, phone }) });
 });

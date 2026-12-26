@@ -35,15 +35,17 @@ export async function evaluarePagina({ params }) {
   const titlu = tab === 'teste' ? '📋 Teste de unitate' : '🏅 Calificative';
   const taburi = h('div', { class: 'eval-taburi' },
     h('a', { href: `/clasa/${c.id}/teste`, 'data-link': '', class: `btn ${tab === 'teste' ? 'btn-primary' : ''}` }, '📋 Teste de unitate'),
-    h('a', { href: `/clasa/${c.id}/calificative`, 'data-link': '', class: `btn ${tab === 'calificative' ? 'btn-primary' : ''}` }, '🏅 Calificative'));
+    c.grade === 0 ? null : h('a', { href: `/clasa/${c.id}/calificative`, 'data-link': '', class: `btn ${tab === 'calificative' ? 'btn-primary' : ''}` }, '🏅 Calificative'));
   const corp = h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Se încarcă…'));
-  (tab === 'teste' ? teste : calificative)(c, corp, licenseOk);
+  if (tab === 'calificative' && c.grade === 0) {
+    corp.replaceChildren(h('div', { class: 'empty' }, 'La clasa pregătitoare nu se dau calificative. Progresul copiilor se trece în ', h('a', { href: `/clasa/${c.id}/raport-anual`, 'data-link': '' }, 'raportul anual'), ', pe domenii.'));
+  } else (tab === 'teste' ? teste : calificative)(c, corp, licenseOk);
   return h('div', { class: 'sectiune-clasa evaluare' },
     pageHead(titlu, {
       crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: titlu.replace(/^\S+\s/, '') }],
       sub: tab === 'teste'
         ? 'La finalul unei unități: un test cu aceleași întrebări pentru toți, pe tabletă sau pe hârtie. Vezi pe loc rezultatul fiecărui copil și calificativul propus.'
-        : 'Platforma propune calificativul din teste și exerciții. Tu decizi: confirmi propunerea sau alegi alt calificativ.',
+        : 'Platforma propune calificativul din teste și din exercițiile la materiile din programă. Dumneavoastră decideți: confirmați propunerea sau alegeți alt calificativ.',
     }),
     taburi,
     corp);
@@ -186,7 +188,7 @@ export async function testul(c, id, onChange) {
         h('div', { class: 'stack', style: { flex: 1 } },
           h('h3', { style: { margin: 0 } }, t.title),
           h('div', { class: 'muted small' }, `${r.test.materie} · ${r.test.unitate} · ${t.count} întrebări · ${t.show_answers ? 'copiii văd la final ce au greșit' : 'copiii nu văd răspunsurile'}`),
-          t.closed ? h('span', { class: 'badge' }, '🔒 Testul e închis') : h('div', { class: 'muted small' }, 'Deschis până îl închizi tu.'),
+          t.closed ? h('span', { class: 'badge' }, '🔒 Testul e închis') : h('div', { class: 'muted small' }, 'Deschis până îl închideți dumneavoastră.'),
           t.closed ? null : h('div', { class: 'stack', style: { gap: '6px' } }, h('b', {}, '📱 Cu tableta: '), h('div', { class: 'tema-cod' }, t.code), h('div', { class: 'muted small' }, `${location.host}/tema → codul ${t.code}`)),
           h('b', { style: { marginTop: '6px' } }, '📄 Pe hârtie:'),
           h('div', { class: 'actions' },
@@ -332,7 +334,7 @@ export function calificativeCard(c) {
   api.get(`/classes/${c.id}/calificative`).then((r) => {
     if (!r.materii.length) return body.replaceChildren(h('div', { class: 'muted small' }, `${r.perioada.nume}: încă nu sunt teste sau destule exerciții pentru o propunere.`));
     body.replaceChildren(
-      h('p', { class: 'muted small' }, `${r.perioada.nume} · conturat punctat = doar propus, plin = pus de tine`),
+      h('p', { class: 'muted small' }, `${r.perioada.nume} · conturat punctat = doar propus, plin = pus de dumneavoastră`),
       h('div', { class: 'stack', style: { gap: '6px' } }, r.materii.map((m) => {
         const puse = m.elevi.filter((e) => e.calificativ);
         const n = (k, pus) => m.elevi.filter((e) => (pus ? e.calificativ === k : !e.calificativ && e.propus === k)).length;

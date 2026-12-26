@@ -80,7 +80,7 @@ async function evaluare(d, incarca) {
   const cuRez = d.elevi.filter((e) => e.initiala.romana || e.initiala.matematica);
   return h('div', { class: 'stack' },
     card('Pornește o evaluare', h('div', { class: 'stack' },
-      h('p', {}, 'Întrebările sunt alese din programă, pe domenii (citire, scriere, comunicare, calcul, probleme…). Copiii răspund pe tabletă sau pe foi tipărite; tu vezi pentru fiecare copil ce competențe sunt formate și ce trebuie recuperat.'),
+      h('p', {}, 'Întrebările sunt alese din programă, pe domenii (citire, scriere, comunicare, calcul, probleme…). Copiii răspund pe tabletă sau pe foi tipărite; dumneavoastră vedeți pentru fiecare copil ce competențe sunt formate și ce trebuie recuperat.'),
       h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } },
         h('label', {}, 'Tipul', tip), h('label', {}, 'Lungimea', nr),
         h('button', { class: 'btn btn-primary', onclick: () => porneste('romana') }, '📖 Limba română'),
@@ -541,7 +541,7 @@ async function fisaProgres(id) {
   modal({
     title: `📈 Fișa de progres: ${f.elev.nume}`,
     wide: true,
-    body: h('div', { class: 'stack' }, h('label', {}, 'Obiectivele de învățare (planul copilului)', obiective), h('label', {}, 'Observațiile tale', observatii), h('p', { class: 'muted small' }, 'Se salvează singure. Fișa se tipărește pe A4 sau „Salvează ca PDF”.'), frame),
+    body: h('div', { class: 'stack' }, h('label', {}, 'Obiectivele de învățare (planul copilului)', obiective), h('label', {}, 'Observațiile dumneavoastră', observatii), h('p', { class: 'muted small' }, 'Se salvează singure. Fișa se tipărește pe A4 sau „Salvează ca PDF”.'), frame),
     actions: [h('button', { class: 'btn btn-primary', onclick: () => frame.contentWindow?.print() }, '🖨️ Tipărește / PDF')],
   });
 }

@@ -199,11 +199,11 @@ export async function legaturaClasaPagina({ params }) {
   }
 
   function cereri(d) {
-    const deschise = d.cereri.filter((c) => c.stare === 'noua' || c.stare === 'in_lucru');
+    const deschise = d.cereri.filter((c) => (c.stare === 'noua' || c.stare === 'in_lucru') && c.catre === 'invatator'); // cele trimise la secretariat apar mai jos
     const inchise = d.cereri.filter((c) => c.stare === 'rezolvata' || c.stare === 'respinsa');
     const una = (c) => cerereCard(c, { url: `${base}/cereri/${c.id}`, stari: d.stari, dupa: deseneaza, laSecretariat: c.catre === 'invatator' && c.stare !== 'rezolvata' });
     return h('div', { class: 'stack' },
-      card(`📝 De rezolvat (${deschise.length})`, deschise.length ? h('div', {}, deschise.filter((c) => c.catre === 'invatator').map(una)) : h('p', { class: 'muted' }, 'Nicio cerere deschisă. 👏')),
+      card(`📝 De rezolvat (${deschise.length})`, deschise.length ? h('div', {}, deschise.map(una)) : h('p', { class: 'muted' }, 'Nicio cerere deschisă. 👏')),
       inchise.length || d.cereri.some((c) => c.catre === 'secretariat')
         ? card('Rezolvate și trimise la secretariat', h('div', {},
             d.cereri.filter((c) => c.catre === 'secretariat').map((c) => h('div', { class: 'lp-cerere mic' }, h('b', {}, c.ic, ' ', c.tip_nume, ' · ', c.elev), h('span', { class: 'muted small' }, ` · la secretariat · ${d.stari[c.stare]}`))),

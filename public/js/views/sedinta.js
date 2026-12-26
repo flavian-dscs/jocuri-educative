@@ -148,7 +148,7 @@ async function pagina({ url, urlNota, titlu, crumbs, unSingurElev, cheieObs }) {
     h('div', { class: 'sedinta-zona' },
       h('div', { class: 'card sedinta-setari' },
         h('label', {}, 'Perioada', per),
-        h('label', {}, unSingurElev ? 'Observațiile tale' : 'Mesaj pentru toți părinții', obs),
+        h('label', {}, unSingurElev ? 'Observațiile dumneavoastră' : 'Mesaj pentru toți părinții', obs),
         stare,
         h('label', { class: 'acord' }, linii, h('span', {}, 'Lasă rânduri libere pentru notițe de mână')),
         !unSingurElev ? h('p', { class: 'muted small' }, `${d.fise.length} fișe, câte una pe pagină. Observațiile despre un singur copil se scriu pe fișa lui (din profilul copilului) și apar și aici.`) : null),

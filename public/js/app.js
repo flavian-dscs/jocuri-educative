@@ -668,7 +668,7 @@ function meniuClasa(orgId, path, navLink) {
       navLink(`${b}/raport`, '📊', 'Ce le e greu'),
       navLink(`${b}/greseli`, '🧭', 'Harta greșelilor'),
       c && (c.grade === 0 || c.grade === 1) ? navLink(`${b}/raport-anual`, '📋', c.grade === 1 ? 'Raportul anual (clasa I)' : 'Raportul anual (CP)') : null,
-      navLink(`${b}/calificative`, '🏅', 'Calificative'),
+      c && c.grade === 0 ? null : navLink(`${b}/calificative`, '🏅', 'Calificative'), // la CP nu se dau calificative
       navLink(`${b}/parinti`, '📬', 'Raport pentru părinți'),
       navLink(`${b}/sedinta`, '🗂️', 'Fișe pentru ședință'),
     ].filter(Boolean));

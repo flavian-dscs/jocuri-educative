@@ -35,11 +35,13 @@ function checkLimit(orgId, extra) {
 
 const listQuery = `SELECT q.*, u.name AS author, (SELECT COUNT(*) FROM question_likes l WHERE l.question_id = q.id) AS likes FROM questions q LEFT JOIN users u ON u.id = q.created_by WHERE q.active = 1`;
 
-router.get('/questions/meta', (_req, res) => res.json({ subjects: SUBJECTS, kinds: KINDS, levels: LEVELS, ai: ai.disponibil() }));
+// generarea cu AI e doar pentru administratorii platformei: școlile nu văd butoane AI (singura excepție: Raportul zilei)
+router.get('/questions/meta', (req, res) => res.json({ subjects: SUBJECTS, kinds: KINDS, levels: LEVELS, ai: ai.disponibil() && !!req.user?.is_superadmin }));
 
 /** Ciorne generate cu AI: nu se salvează nimic până nu le alege profesorul. */
 router.post('/orgs/:orgId/questions/ai', async (req, res) => {
   const orgId = Number(req.params.orgId);
+  if (!req.user?.is_superadmin) throw new HttpError(403, 'Doar administratorii platformei au acces aici.');
   requireOrgMember(req.user, orgId);
   const r = await ai.genereaza(req.body, { userId: req.user.id, orgId });
   log(req.user.id, orgId, 'întrebări generate cu AI', { numar: r.questions.length, materie: SUBJECTS[req.body.subject], clasa: Number(req.body.grade) });

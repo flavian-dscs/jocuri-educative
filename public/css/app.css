@@ -154,6 +154,8 @@ p { margin: 0; }
 .btn-danger { color: var(--bad); }
 .btn-danger:hover { background: var(--bad-bg); }
 .btn-sm { padding: 4px 10px; font-size: .85rem; border-radius: 7px; }
+/* pe ecranele cu degetul (telefon, tabletă), butoanele mici au totuși cel puțin 40 px */
+@media (pointer: coarse) { .btn-sm { min-height: 40px; padding: 8px 12px; } }
 .btn-lg { padding: 12px 22px; font-size: 1.1rem; border-radius: 12px; }
 .btn-ghost { border-color: transparent; background: transparent; }
 /* pe telefon, un buton cu text lung (de ex. numele unei lecții) trece pe două rânduri în loc să iasă din ecran */
@@ -758,12 +760,17 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 @media (max-width: 900px) { .bara-sus { padding: 10px 14px 0; } .scris-et { display: none; } .meniu-mic .nav-sub { display: none; } }
 /* ecrane foarte înguste (telefon mic, ecranul din față al unui pliabil): bara scrisului trece pe rândul ei,
    echipele una sub alta */
-@media (max-width: 380px) {
+@media (max-width: 440px) {
   .bara-sus { flex-wrap: wrap; padding-inline: 10px; }
   .bara-sus .scris { flex-wrap: wrap; gap: 4px; justify-content: flex-end; }
+}
+@media (max-width: 380px) {
   .team-cols { grid-template-columns: minmax(0, 1fr); }
 }
 .meniu-mic .nav-sub { display: none; }
+
+/* butonul lui Kooli (asistentul adulților) nu stă peste o fereastră deschisă */
+body:has(.modal-back) .ka-btn { display: none; }
 
 /* ---------- grupurile din meniu (🗂️ Biroul școlii, 💼 Contabilitate): se deschid în jos; sus, filele grupului ---------- */
 .nav-grup { display: flex; flex-direction: column; }

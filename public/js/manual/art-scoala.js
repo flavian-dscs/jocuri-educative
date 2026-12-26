@@ -628,28 +628,6 @@ export default [
     ],
   },
   {
-    id: 'scoala-intrebari-ai',
-    titlu: 'Cum generez întrebări cu AI?',
-    roluri: ['director', 'profesor'],
-    pagini: ['/scoala/:orgId/intrebari'],
-    cuvinte: 'ai inteligenta artificiala genereaza intrebari automat ciorne idei',
-    pasi: [
-      'Meniu → **❓ Întrebări**.',
-      'Apăsați **„✨ Generează cu AI”**.',
-      'Alegeți clasa, materia și, dacă vreți, lecția.',
-      'Scrieți despre ce să fie întrebările, bifați tipurile de exerciții și alegeți câte vreți (5, 10 sau 15).',
-      'Apăsați **„✨ Generează”** și așteptați (de obicei între 20 de secunde și un minut).',
-      'Citiți fiecare întrebare. Debifați ce nu vă place sau apăsați **✏️** ca să corectați.',
-      'Apăsați **„💾 Salvează”**, jos (pe buton scrie câte întrebări sunt bifate).',
-    ],
-    note: [
-      'Butonul apare doar când AI-ul este pornit pe platformă.',
-      'AI-ul poate greși: nimic nu se salvează până nu alegeți dumneavoastră.',
-      'Nu scrieți nume sau date despre elevi în cerere.',
-      'Cu **„🔄 Generează altele”** primiți alte întrebări; cu **„↩️ Schimbă cererea”** vă întoarceți la formular.',
-    ],
-  },
-  {
     id: 'scoala-intrebari-modific',
     titlu: 'Cum modific sau șterg o întrebare?',
     roluri: ['director', 'profesor'],
