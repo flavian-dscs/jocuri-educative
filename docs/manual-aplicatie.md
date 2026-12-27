@@ -122,6 +122,8 @@ aplicația.”
 8. **Invită un coleg** și perioada gratuită a școlii
 9. **Contul meu**: date, parolă, notificări
 10. **Ce e nou** (pe versiuni)
+11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
+    cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță
 
 ## Unde stau articolele (sursa unică)
 
@@ -134,6 +136,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 | `art-elevi.js` | Elevii: evaluare, teme, ÎR, părinți, fișa elevului |
 | `art-familie.js` | Aplicația pentru acasă (părinți): roluri `['parinte']`, fără pagini din platformă |
 | `art-birou.js` | Biroul școlii: pontaj (și semnarea lui), plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, salariile EduSAL, rapoartele, documentele proiectului și ale biroului |
+| `art-gradinita.js` | Portalul grădiniței (director, educatoare, secretariat, contabilitate) și pagina părinților de la grădiniță. Nu e în manualul școlii și nici în Kooli: se deschide din portal, cu **❔ Cum fac?** (v135) |
 
 - Fiecare articol are: `id`, `titlu` (o întrebare), `roluri`, `pagini` (rutele din `public/js/app.js` unde apare la
   „❔ Cum fac?”), `cuvinte` (sinonime pentru căutare), `pasi` și `note`. Butoanele se scriu **îngroșat**, cu „…”.
@@ -224,8 +227,8 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     din `familie-cont-nou` pomenește vârsta.
   - **Portalul grădiniței** (`/gradinita`, fișierele din `public/js/gradinita/` și `css/gradinita.css`, rutele `/api/gradinita`):
     pentru director și educatoare, cu intrarea lui. O grădiniță este o organizație de tip „gradinita”; nu apare printre școlile din
-    portalul școlii, iar cine are doar grădinițe este dus direct în portalul grădiniței (după parola nouă și acord). Deocamdată arată
-    doar pagina de bun venit; o grădiniță demo se deschide și cu comutatorul oprit. Paginile lui vor avea articolele lor în manual.
+    portalul școlii, iar cine are doar grădinițe este dus direct în portalul grădiniței (după parola nouă și acord). O grădiniță demo
+    se deschide și cu comutatorul oprit.
   - **Acasă 3–6 ani, faza 0 (fără voce nouă)**: ecranul copilului (`public/js/mici/`): Kooli salută după ora zilei, 👂 repetă,
     🔒 ținut apăsat 3 secunde duce la PIN. ☀️ Soarele coboară cât se folosesc minutele (puls la 20 s pe `/mici/timp`); la final,
     activitatea începută se încheie, apoi „Gata! La revedere!” cu apus (titlul „Gata pe azi!” e pentru părinte). ▶ Drumul zilei
@@ -240,6 +243,26 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     părintelui deschisă): vârsta, minutele, joaca liberă, povestea de noapte, ora de culcare, cardul Premium (doar pentru părinte).
     Kooli spune doar propoziții deja înregistrate: `test/mici.test.js` verifică fiecare text din `public/js/mici/date.mjs`, regulile
     de pe server (minute, Premium, săptămâna poveștii, PIN, fără bănuți). Articolul `familie-mici` descrie tot.
+  - **Portalul grădiniței, luna 1** (`server/gradinita.js`, tabelele `gr_*`, rutele din `server/routes/gradinita.js`, paginile din
+    `public/js/gradinita/`). Pe prima pagină: grupele (câți copii, dacă prezența de azi e notată, câte cereri noi), **🍽️ Meniul
+    săptămânii**, **🧩 Grupele și educatoarele** (director, secretariat), **👥 Personalul** (director: invită educatoare, secretariat,
+    contabilitate, director; **Scoate** / **Readu**), anunțul pentru toată grădinița (director) și, pentru administratorul
+    platformei, **🧪 Fă grădinița demo** / **🔄 Refă datele demo** (3 grupe a câte 12 copii inventați, prezența ultimelor 10 zile,
+    alergii, meniul pe două săptămâni, anunțuri, cereri; `server/demo-gradinita.js`). Grupa are filele **📋 Prezența** (**✓ Toți
+    prezenți**, apoi atingeți copiii absenți, motivul; absențele anunțate de familie vin deja trecute; „🩺 cereți avizul
+    epidemiologic” la revenirea după mai mult de 3 zile de grădiniță la rând absent; corectări cel mult 60 de zile în urmă, nimic
+    dinainte), **👧 Copiii** (adăugare, **📥 Din Excel** cu previzualizare: Tab, „;” sau „,”, rând de titlu opțional, data nașterii
+    devine vârstă și nu se păstrează, CNP-urile se ignoră; **⚠️ Alergii** cu cei 14 alergeni și o notă, văzute doar de director și
+    educatoarele grupei; **🔗 Linkul părintelui**, **♻️ Link nou**; **🎟️ Biletele pentru părinți (de tipărit)**, cu cod QR; mutare în
+    altă grupă; **🗑️ A plecat din grădiniță** șterge prezența, cererile și alergiile), **📣 Anunțuri** (cu „Important” se vede cine
+    nu l-a citit), **✉️ Cereri** (absență, învoire, cine îl ia azi, alt mesaj; **✓ Rezolvată** trece absențele încă nenotate) și
+    **📅 Pe lună** (tabel de lucru P/A, totaluri pentru hrană, tipărire, CSV pentru Excel; contabilitatea vede doar acest tabel, pe
+    toate grupele). Sus, la grupă: „⚠️ Alergii la meniul de azi” când meniul zilei are un alergen al unui copil. Meniul: patru mese
+    pe zi, alergenii bifați, **📋 Copiază din săptămâna trecută**; în weekend se deschide săptămâna care vine.
+    **Pagina părinților** (`/gradinita/p/<cod>`, `public/js/gradinita/parinte.js`, fără cont): anunțurile (**✓ Am citit**), cererile
+    către educatoare (**📤 Trimite**, cu răspunsul ei sub cerere), meniul săptămânii, câte zile a fost copilul la grădiniță în ultimele
+    30 de zile. Despre copil se păstrează doar prenumele, numele și vârsta. Ajutorul portalului: **❔ Cum fac?** (articolele
+    `gradinita-*` din `public/js/manual/art-gradinita.js`, separate de manualul școlii). Teste: `test/gradinita.test.js`.
   - Separarea e verificată de `test/produse-gradinita.test.js`: școala și familia nu importă nimic din `js/mici/` sau
     `js/gradinita/`, iar acestea nu importă nimic din școală; tabletele școlii nu le descarcă; pornirea fiecăreia are sub 150 KB.
 

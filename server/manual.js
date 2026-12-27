@@ -20,7 +20,8 @@ function articole() {
   if (ARTICOLE) return ARTICOLE;
   ARTICOLE = [];
   const cap = capitole();
-  for (const f of fs.readdirSync(DIR).filter((x) => /^art-.*\.js$/.test(x)).sort()) {
+  // art-gradinita.js e al portalului grădiniței (produs separat): nu intră în manualul școlii și nici în ce știe Kooli acolo
+  for (const f of fs.readdirSync(DIR).filter((x) => /^art-.*\.js$/.test(x) && x !== 'art-gradinita.js').sort()) {
     const text = fs.readFileSync(path.join(DIR, f), 'utf8');
     const i = text.indexOf('export default');
     if (i < 0) continue;

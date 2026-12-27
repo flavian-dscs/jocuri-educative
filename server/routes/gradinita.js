@@ -1,27 +1,281 @@
 'use strict';
-// 🧸 Portalul grădiniței (director și educatoare): un produs separat de școală, cu pagina lui (/gradinita) și rutele lui.
-// Grădinița e o organizație cu type = 'gradinita'. Tabelele ei sunt separate (server/gradinita.js); nimic din școală
-// (clase, calificative, rapoarte, ligi) nu le folosește.
+// 🧸 Portalul grădiniței (director, educatoare, secretariat): un produs separat de școală, cu pagina lui (/gradinita) și
+// rutele lui. Grădinița e o organizație cu type = 'gradinita'. Tabelele ei sunt separate (server/gradinita.js).
+// Pagina părintelui (/gradinita/p/<cod>) intră fără cont, cu codul personal al copilului.
 const express = require('express');
+const QRCode = require('qrcode');
 const { HttpError, requireUser } = require('../auth');
+const { all, one, run, log } = require('../db');
 const Produse = require('../produse');
 const G = require('../gradinita');
 
 const router = express.Router();
+const deschis = (org) => Produse.pornit('gradinita') || !!org.demo;
+
+// ---------------------------------------------------------------- pagina părintelui (fără cont)
+function copilParinte(req) {
+  const c = G.copilDupaToken(req.params.cod);
+  if (!c) throw new HttpError(404, 'Linkul nu este valid. Cereți-l din nou educatoarei.');
+  if (!deschis(c)) throw new HttpError(403, 'Pagina grădiniței nu este deschisă încă.');
+  return c;
+}
+router.get('/p/:cod', (req, res) => res.json(G.paginaParinte(copilParinte(req))));
+router.post('/p/:cod/citit/:id', (req, res) => {
+  const c = copilParinte(req);
+  const a = one('SELECT id FROM gr_anunturi WHERE id = ? AND org_id = ? AND (grupa_id = ? OR grupa_id IS NULL)', Number(req.params.id), c.org_id, c.grupa_id || 0);
+  if (!a) throw new HttpError(404, 'Anunțul nu există.');
+  run('INSERT OR IGNORE INTO gr_anunt_citit (anunt_id, copil_id) VALUES (?, ?)', a.id, c.id);
+  res.json({ ok: true });
+});
+router.post('/p/:cod/cereri', (req, res) => res.status(201).json({ cerere: G.cerereNoua(copilParinte(req), req.body || {}) }));
+
+// ---------------------------------------------------------------- de aici: doar cu cont
 router.use(requireUser);
 
 /** Grădinițele utilizatorului și dacă produsul e deschis pentru el (pornit, sau o grădiniță demo, sau administratorul). */
 router.get('/eu', (req, res) => {
   const pornit = Produse.pornit('gradinita');
-  const gradinite = G.gradiniteleMele(req.user).map((o) => ({ ...o, deschisa: pornit || !!o.demo || !!req.user.is_superadmin }));
+  const gradinite = G.gradiniteleMele(req.user).map((o) => ({ ...o, eticheta: G.ETICHETA_ROL[o.role] || o.role, deschisa: pornit || !!o.demo || !!req.user.is_superadmin }));
   res.json({ user: { id: req.user.id, name: req.user.name, email: req.user.email, is_superadmin: !!req.user.is_superadmin, acord: !!req.user.acord_la }, pornit, gradinite });
+});
+
+/** Grădinița demo (doar administratorul platformei): o face sau îi reface datele. */
+router.post('/demo', (req, res) => {
+  if (!req.user.is_superadmin) throw new HttpError(403, 'Grădinița demo o face administratorul platformei.');
+  res.json({ org: require('../demo-gradinita').refa(req.user) });
 });
 
 /** Orice rută de mai jos: grădinița trebuie să fie a utilizatorului și deschisă. */
 router.param('orgId', (req, _res, next, id) => {
   req.gradinita = G.accesGradinita(req.user, Number(id));
-  if (!Produse.pornit('gradinita') && !req.gradinita.demo && !req.user.is_superadmin) throw new HttpError(403, 'Portalul grădiniței nu este deschis încă.');
+  if (!deschis(req.gradinita) && !req.user.is_superadmin) throw new HttpError(403, 'Portalul grădiniței nu este deschis încă.');
   next();
+});
+const doarAdmin = (g) => { if (!G.eAdmin(g)) throw new HttpError(403, 'Doar directorul și secretariatul pot face asta.'); };
+const doarConducere = (g) => { if (!G.eConducere(g)) throw new HttpError(403, 'Doar directorul poate face asta.'); };
+
+/** Prima pagină: grupele văzute, ce e nou (cereri), dacă azi s-a notat prezența, ziua de azi. */
+router.get('/:orgId', (req, res) => {
+  const g = req.gradinita;
+  const zi = G.azi();
+  const grupe = G.grupeleVazute(req.user, g).map((x) => ({
+    ...G.grupaOut(x),
+    cereri_noi: one("SELECT COUNT(*) AS n FROM gr_cereri WHERE grupa_id = ? AND stare = 'noua'", x.id).n,
+    notata_azi: !!one('SELECT 1 AS x FROM gr_zi_notata WHERE grupa_id = ? AND zi = ?', x.id, zi),
+    prezenti_azi: one('SELECT COUNT(*) AS n FROM gr_prezenta p JOIN gr_copii c ON c.id = p.copil_id WHERE c.grupa_id = ? AND c.activ = 1 AND p.zi = ? AND p.prezent = 1', x.id, zi).n,
+  }));
+  res.json({
+    gradinita: { id: g.id, name: g.name, city: g.city, demo: !!g.demo, role: g.role, eticheta: G.ETICHETA_ROL[g.role] || g.role },
+    poate: { grupe: G.eAdmin(g), personal: G.eConducere(g), meniu: G.eAdmin(g), anunt_toata: G.eConducere(g), prezenta_luna: G.eAdmin(g) || g.role === 'contabilitate' || g.role === 'profesor' },
+    zi, grupe, niveluri: G.NIVELURI, programe: G.PROGRAME, alergeni: G.ALERGENI, mese: G.MESE, motive: G.MOTIVE, tipuri: G.TIPURI, stari: G.STARI, zile_aviz: G.ZILE_AVIZ,
+    toate_grupele: G.eAdmin(g) || g.role === 'contabilitate' ? all('SELECT id, nume FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY nume', g.id) : undefined,
+  });
+});
+
+// ---------------------------------------------------------------- personalul (directorul): educatoare, secretariat, contabilitate
+const ROLURI_PERSONAL_GR = ['profesor', 'secretariat', 'contabilitate', 'director'];
+router.get('/:orgId/personal', (req, res) => {
+  doarConducere(req.gradinita);
+  res.json({ personal: all('SELECT u.id, u.name, u.email, u.last_login_at, u.must_change_password, m.role, m.active FROM org_members m JOIN users u ON u.id = m.user_id WHERE m.org_id = ? ORDER BY m.active DESC, m.role, u.name', req.gradinita.id).map((p) => ({ ...p, eticheta: G.ETICHETA_ROL[p.role] || p.role })) });
+});
+router.post('/:orgId/personal', async (req, res) => {
+  const g = req.gradinita;
+  doarConducere(g);
+  const { str, email, oneOf } = require('../validate');
+  const role = oneOf(req.body?.role || 'profesor', 'Rol', ROLURI_PERSONAL_GR);
+  const { user, tempPassword } = require('../members').addMember({ orgId: g.id, name: str(req.body?.name, 'Nume', { max: 100 }), email: email(req.body?.email), role, actorId: req.user.id });
+  const invitatie = tempPassword ? await require('../resetare').invita(req, user, { scoala: g.name, rol: G.ETICHETA_ROL[role], deCine: req.user.name }) : false;
+  res.status(201).json({ persoana: { id: user.id, name: user.name, email: user.email, role }, tempPassword, invitatie });
+});
+router.put('/:orgId/personal/:userId', (req, res) => {
+  const g = req.gradinita;
+  doarConducere(g);
+  const userId = Number(req.params.userId);
+  const m = one('SELECT * FROM org_members WHERE org_id = ? AND user_id = ?', g.id, userId);
+  if (!m) throw new HttpError(404, 'Persoana nu face parte din grădiniță.');
+  const activ = req.body?.active ? 1 : 0;
+  if (!activ && m.role === 'director' && one("SELECT COUNT(*) AS n FROM org_members WHERE org_id = ? AND role = 'director' AND active = 1", g.id).n <= 1) throw new HttpError(400, 'Grădinița trebuie să aibă cel puțin un director activ.');
+  if (!activ && userId === req.user.id) throw new HttpError(400, 'Nu vă puteți scoate singur din grădiniță.');
+  run('UPDATE org_members SET active = ? WHERE org_id = ? AND user_id = ?', activ, g.id, userId);
+  if (!activ) run('DELETE FROM gr_grupa_educatoare WHERE user_id = ? AND grupa_id IN (SELECT id FROM gr_grupe WHERE org_id = ?)', userId, g.id);
+  log(req.user.id, g.id, activ ? 'cont reactivat (grădiniță)' : 'cont scos (grădiniță)', { user_id: userId });
+  res.json({ ok: true });
+});
+
+// ---------------------------------------------------------------- grupele
+router.get('/:orgId/educatoare', (req, res) => {
+  doarAdmin(req.gradinita);
+  res.json({ educatoare: all("SELECT u.id, u.name, m.role FROM org_members m JOIN users u ON u.id = m.user_id WHERE m.org_id = ? AND m.active = 1 AND m.role IN ('profesor','director') ORDER BY u.name", req.gradinita.id) });
+});
+router.post('/:orgId/grupe', (req, res) => {
+  doarAdmin(req.gradinita);
+  const n = one('SELECT COUNT(*) AS n FROM gr_grupe WHERE org_id = ? AND activ = 1', req.gradinita.id).n;
+  if (n >= 60) throw new HttpError(400, 'O grădiniță are cel mult 60 de grupe.');
+  const gr = G.salveazaGrupa(req.gradinita, req.body || {});
+  log(req.user.id, req.gradinita.id, 'grupă nouă (grădiniță)', { grupa: gr.nume });
+  res.status(201).json({ grupa: gr });
+});
+router.put('/:orgId/grupe/:gid', (req, res) => {
+  doarAdmin(req.gradinita);
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  res.json({ grupa: G.salveazaGrupa(req.gradinita, req.body || {}, gr.id) });
+});
+router.delete('/:orgId/grupe/:gid', (req, res) => {
+  doarAdmin(req.gradinita);
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  if (one('SELECT COUNT(*) AS n FROM gr_copii WHERE grupa_id = ? AND activ = 1', gr.id).n) throw new HttpError(400, 'Grupa mai are copii: mutați-i sau scoateți-i întâi.');
+  run('UPDATE gr_grupe SET activ = 0 WHERE id = ?', gr.id);
+  res.json({ ok: true });
+});
+
+/** O grupă: copiii (cu alergiile, pentru cine are voie), educatoarele, cererile noi, atenționările de azi. */
+router.get('/:orgId/grupe/:gid', (req, res) => {
+  const g = req.gradinita;
+  const gr = G.grupa(req.user, g, req.params.gid);
+  const alergii = G.veziAlergii(req.user, g, gr);
+  res.json({
+    grupa: G.grupaOut(gr), alergii,
+    copii: G.copiiGrupei(gr.id).map((c) => G.copilOut(c, alergii)),
+    atentionari: alergii ? G.atentionari(gr, G.azi()) : null,
+  });
+});
+
+// ---------------------------------------------------------------- copiii
+router.post('/:orgId/grupe/:gid/copii', (req, res) => {
+  doarAdmin(req.gradinita);
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  res.status(201).json({ copil: G.copilOut(G.adaugaCopil(req.gradinita, gr, req.body || {}), false) });
+});
+router.post('/:orgId/grupe/:gid/import', (req, res) => {
+  doarAdmin(req.gradinita);
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  const r = G.citesteImport(req.body?.text);
+  if (!req.body?.confirm) return res.json(r); // întâi previzualizarea
+  const loc = 40 - one('SELECT COUNT(*) AS n FROM gr_copii WHERE grupa_id = ? AND activ = 1', gr.id).n;
+  if (r.copii.length > loc) throw new HttpError(400, `În grupă mai sunt locuri pentru ${Math.max(0, loc)} copii (cel mult 40).`);
+  for (const c of r.copii) G.adaugaCopil(req.gradinita, gr, c);
+  log(req.user.id, req.gradinita.id, 'import copii (grădiniță)', { grupa: gr.nume, n: r.copii.length });
+  res.status(201).json({ adaugati: r.copii.length });
+});
+router.put('/:orgId/grupe/:gid/copii/:cid', (req, res) => {
+  const g = req.gradinita;
+  const gr = G.grupa(req.user, g, req.params.gid);
+  const c = G.copilDinGrupa(gr, req.params.cid);
+  const b = req.body || {};
+  if ('alergii' in b) {
+    if (!G.veziAlergii(req.user, g, gr)) throw new HttpError(403, 'Alergiile le trec directorul și educatoarele grupei.');
+    const a = b.alergii || {};
+    run(`INSERT INTO gr_alergii (copil_id, alergeni, nota, actualizat_de) VALUES (?, ?, ?, ?)
+         ON CONFLICT (copil_id) DO UPDATE SET alergeni = excluded.alergeni, nota = excluded.nota, actualizat_de = excluded.actualizat_de, actualizat_la = datetime('now')`,
+    c.id, G.listaAlergeni((a.alergeni || []).join(',')).join(','), G.curat(a.nota, 500), req.user.id);
+  }
+  if (['prenume', 'nume', 'varsta', 'grupa_id'].some((k) => k in b)) {
+    doarAdmin(g);
+    const prenume = 'prenume' in b ? G.nume1(b.prenume, 40) : c.prenume;
+    if (!prenume) throw new HttpError(400, 'Scrieți prenumele copilului.');
+    let grupaId = c.grupa_id;
+    if ('grupa_id' in b) grupaId = G.grupa(req.user, g, b.grupa_id).id; // mutat în altă grupă
+    run('UPDATE gr_copii SET prenume = ?, nume = ?, varsta = ?, grupa_id = ? WHERE id = ?', prenume, 'nume' in b ? G.nume1(b.nume, 40) : c.nume, 'varsta' in b ? G.varstaValida(b.varsta) : c.varsta, grupaId, c.id);
+  }
+  res.json({ copil: G.copilOut(one('SELECT * FROM gr_copii WHERE id = ?', c.id), G.veziAlergii(req.user, g, gr)) });
+});
+/** Scos din grupă (a plecat din grădiniță): datele lui se șterg, linkul părintelui nu mai merge. */
+router.delete('/:orgId/grupe/:gid/copii/:cid', (req, res) => {
+  doarAdmin(req.gradinita);
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  const c = G.copilDinGrupa(gr, req.params.cid);
+  run('DELETE FROM gr_copii WHERE id = ?', c.id);
+  log(req.user.id, req.gradinita.id, 'copil scos (grădiniță)', { grupa: gr.nume });
+  res.json({ ok: true });
+});
+/** Un link nou pentru părinte (cel vechi nu mai merge): când linkul a ajuns la cine nu trebuie. */
+router.post('/:orgId/grupe/:gid/copii/:cid/link-nou', (req, res) => {
+  doarAdmin(req.gradinita);
+  const c = G.copilDinGrupa(G.grupa(req.user, req.gradinita, req.params.gid), req.params.cid);
+  run('UPDATE gr_copii SET token = ? WHERE id = ?', G.tokenNou(), c.id);
+  res.json({ copil: G.copilOut(one('SELECT * FROM gr_copii WHERE id = ?', c.id), false) });
+});
+/** Biletele pentru părinți: numele copilului, linkul și codul QR, de tipărit și împărțit. */
+router.get('/:orgId/grupe/:gid/bilete', async (req, res) => {
+  doarAdmin(req.gradinita);
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  const baza = `${req.protocol}://${req.get('host')}`;
+  const bilete = [];
+  for (const c of G.copiiGrupei(gr.id)) {
+    const link = `${baza}/gradinita/p/${c.token}`;
+    bilete.push({ copil: `${c.prenume} ${c.nume}`.trim(), link, qr: await QRCode.toString(link, { type: 'svg', margin: 1, errorCorrectionLevel: 'M' }) });
+  }
+  res.json({ grupa: gr.nume, gradinita: req.gradinita.name, bilete });
+});
+
+// ---------------------------------------------------------------- prezența
+router.get('/:orgId/grupe/:gid/prezenta', (req, res) => {
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  const zi = G.eData(req.query.zi) ? req.query.zi : G.azi();
+  res.json(G.prezentaZi(gr, zi));
+});
+router.put('/:orgId/grupe/:gid/prezenta', (req, res) => {
+  const g = req.gradinita;
+  if (!['director', 'profesor', 'secretariat'].includes(g.role)) throw new HttpError(403, 'Prezența o notează educatoarea.');
+  const gr = G.grupa(req.user, g, req.params.gid);
+  res.json(G.noteazaPrezenta(req.user, gr, req.body?.zi || G.azi(), req.body?.copii));
+});
+router.get('/:orgId/grupe/:gid/prezenta-luna', (req, res) => {
+  const g = req.gradinita;
+  const gr = g.role === 'contabilitate' ? one('SELECT * FROM gr_grupe WHERE id = ? AND org_id = ? AND activ = 1', Number(req.params.gid), g.id) : G.grupa(req.user, g, req.params.gid);
+  if (!gr) throw new HttpError(404, 'Grupa nu există.');
+  res.json({ grupa: gr.nume, ...G.prezentaLuna(gr, req.query.luna || G.azi().slice(0, 7)) });
+});
+
+// ---------------------------------------------------------------- anunțurile și cererile
+router.get('/:orgId/grupe/:gid/anunturi', (req, res) => {
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  res.json({ anunturi: G.anunturiGrupa(req.gradinita, gr) });
+});
+router.post('/:orgId/anunturi', (req, res) => {
+  const g = req.gradinita;
+  const b = req.body || {};
+  let grupaId = null;
+  if (b.grupa_id) grupaId = G.grupa(req.user, g, b.grupa_id).id;
+  else doarConducere(g); // anunțul pentru toată grădinița îl dă directorul
+  if (!['director', 'profesor', 'secretariat'].includes(g.role)) throw new HttpError(403, 'Anunțurile le trimit educatoarele și directorul.');
+  const n = one("SELECT COUNT(*) AS n FROM gr_anunturi WHERE created_by = ? AND created_at > datetime('now', '-1 day')", req.user.id).n;
+  if (n >= 20) throw new HttpError(429, 'Ați trimis 20 de anunțuri azi. Mai trimiteți mâine.');
+  res.status(201).json({ id: G.anuntNou(req.user, g, grupaId, b) });
+});
+router.delete('/:orgId/anunturi/:id', (req, res) => {
+  const g = req.gradinita;
+  const a = one('SELECT * FROM gr_anunturi WHERE id = ? AND org_id = ?', Number(req.params.id), g.id);
+  if (!a) throw new HttpError(404, 'Anunțul nu există.');
+  if (a.created_by !== req.user.id && !G.eConducere(g)) throw new HttpError(403, 'Doar cine l-a scris (sau directorul) îl poate șterge.');
+  run('DELETE FROM gr_anunturi WHERE id = ?', a.id);
+  res.json({ ok: true });
+});
+router.get('/:orgId/grupe/:gid/cereri', (req, res) => {
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  res.json({ cereri: all("SELECT r.*, (c.prenume || ' ' || c.nume) AS copil FROM gr_cereri r JOIN gr_copii c ON c.id = r.copil_id WHERE r.grupa_id = ? ORDER BY (r.stare = 'noua') DESC, r.id DESC LIMIT 100", gr.id).map(G.cerereOut) });
+});
+router.put('/:orgId/grupe/:gid/cereri/:id', (req, res) => {
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  const r = one('SELECT * FROM gr_cereri WHERE id = ? AND grupa_id = ?', Number(req.params.id), gr.id);
+  if (!r) throw new HttpError(404, 'Cererea nu există.');
+  const stare = G.STARI[req.body?.stare] ? req.body.stare : r.stare;
+  const raspuns = 'raspuns' in (req.body || {}) ? G.curat(req.body.raspuns, 1000) : r.raspuns;
+  run("UPDATE gr_cereri SET stare = ?, raspuns = ?, raspuns_de = ?, raspuns_la = datetime('now') WHERE id = ?", stare, raspuns || null, req.user.id, r.id);
+  // o absență anunțată de familie se trece singură în prezență (doar zilele încă nenotate, până azi)
+  if (r.tip !== 'alta' && r.tip !== 'preluare' && stare === 'rezolvata' && r.de) {
+    for (let z = r.de; z <= r.pana && z <= G.azi(); z = G.ziPlus(z, 1)) {
+      run('INSERT OR IGNORE INTO gr_prezenta (copil_id, zi, prezent, motiv) VALUES (?, ?, 0, ?)', r.copil_id, z, r.tip === 'invoire' ? 'invoire' : 'boala');
+    }
+  }
+  res.json({ cerere: G.cerereOut(one("SELECT r.*, (c.prenume || ' ' || c.nume) AS copil FROM gr_cereri r JOIN gr_copii c ON c.id = r.copil_id WHERE r.id = ?", r.id)) });
+});
+
+// ---------------------------------------------------------------- meniul
+router.get('/:orgId/meniu', (req, res) => res.json(G.meniuSaptamana(req.gradinita.id, req.query.zi)));
+router.put('/:orgId/meniu', (req, res) => {
+  doarAdmin(req.gradinita);
+  res.json(G.salveazaMeniu(req.gradinita.id, req.body || {}));
 });
 
 module.exports = router;

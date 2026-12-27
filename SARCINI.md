@@ -44,8 +44,13 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
 - [ ] Acasă 3–6 ani, fazele 1–6 după ce vin creditele de voce. Lista de înregistrat: `docs/gradinita/voce-faza-1.md`.
 - [ ] Înainte să pornim `ACASA_MICI` pe live: politica de confidențialitate pomenește copiii de 3–6 ani (doar prenume și vârstă)
   și o educatoare verifică textele (hotărârea 7).
-- [ ] Grădinița: luna 1 (grupe, import, prezență, comunicare, meniu și alergii, demo), luna 2 (hrana și restituirile,
-  jurnalul de observații), luna 3 (planificare, portofoliu, ciorna Raportului descriptiv, înscrieri, pilot).
+- [x] Grădinița, luna 1: grupe, personalul (invitații), copiii (și din Excel), biletele cu QR pentru părinți, prezența cu avizul
+  epidemiologic, anunțuri cu confirmarea citirii, cererile familiilor (absență, învoire, cine îl ia azi), meniul cu alergeni,
+  alergiile cu acces restrâns, tabelul lunar pentru hrană, pagina părinților fără cont, grădinița demo, „❔ Cum fac?”.
+  Hotărâri mele, de confirmat cu Flavian: părinții intră cu linkul copilului (fără cont, ca la școală); contabilitatea vede doar
+  tabelul lunar de prezență; secretariatul nu vede alergiile; absența rezolvată se trece singură la prezență.
+- [ ] Grădinița: luna 2 (hrana și restituirile, jurnalul de observații), luna 3 (planificare, portofoliu, ciorna Raportului
+  descriptiv, înscrieri, pilot).
 - [ ] De verificat pe teren (secțiunea 7 din analiză): cele 18 documente, banii de hrană și DAS, ROFUIP pentru preșcolar.
 
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)

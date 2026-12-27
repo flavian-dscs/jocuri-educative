@@ -1,23 +1,41 @@
-// 🧸 Portalul grădiniței (director și educatoare). Produs separat de școală: nu importă nimic din portalul școlii
-// (app.js, views/), doar uneltele comune (ui.js). Paginile lui sunt în public/js/gradinita/.
+// 🧸 Portalul grădiniței (director, educatoare, secretariat). Produs separat de școală: nu importă nimic din portalul
+// școlii (app.js, views/), doar uneltele comune (ui.js). Paginile lui sunt în public/js/gradinita/.
+// Adresele: /gradinita (prima pagină), /gradinita/grupa/<id>/<fila>, /gradinita/meniu, /gradinita/grupe,
+// /gradinita/ajutor și /gradinita/p/<cod> (pagina părintelui, fără cont: parinte.js).
 import { h } from '../ui.js';
 import { api } from './api.js';
 
 const app = document.getElementById('app');
-const stare = { eu: null, org: null };
+const stare = { eu: null, org: null, info: null };
 const ETICHETA_ROL = { director: 'Director', profesor: 'Educatoare', secretariat: 'Secretariat', contabilitate: 'Contabilitate', proiect: 'Personal proiect' };
+const ZILE = ['duminică', 'luni', 'marți', 'miercuri', 'joi', 'vineri', 'sâmbătă'];
+const LUNI = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
+const data = (zi) => { const d = new Date(`${zi}T12:00:00Z`); return `${ZILE[d.getUTCDay()]}, ${d.getUTCDate()} ${LUNI[d.getUTCMonth()]}`; };
+const scurt = (zi) => { const d = new Date(`${zi}T12:00:00Z`); return `${d.getUTCDate()}.${String(d.getUTCMonth() + 1).padStart(2, '0')}`; };
+const ziPlus = (zi, n) => { const d = new Date(`${zi}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+const numeCopil = (c) => `${c.prenume} ${c.nume || ''}`.trim();
 
-const pagina = (...copii) => app.replaceChildren(h('div', { class: 'g-layout' }, bara(), h('main', { class: 'g-pagina' }, ...copii)));
-const card = (titlu, ...continut) => h('section', { class: 'g-card' }, titlu ? h('h2', {}, titlu) : null, ...continut);
+const pune = (loc, ...copii) => loc.replaceChildren(...copii.filter(Boolean));
+const pagina = (...copii) => app.replaceChildren(h('div', { class: 'g-layout' }, bara(), h('main', { class: 'g-pagina' }, ...copii.filter(Boolean))));
+const card = (titlu, ...continut) => h('section', { class: 'g-card' }, titlu ? h('h2', {}, titlu) : null, ...continut.filter(Boolean));
 const eroare = (m) => h('p', { class: 'g-eroare', role: 'alert' }, m);
+const nota = (m) => h('p', { class: 'g-nota' }, m);
+const btn = (text, onclick, cls = '') => h('button', { class: `g-btn ${cls}`.trim(), type: 'button', onclick }, text);
+const link = (text, href, cls = 'g-btn alb') => h('a', { class: cls, href, onclick: (e) => { e.preventDefault(); mergi(href); } }, text);
+function mesaj(loc, text, ok = true) {
+  pune(loc, h('p', { class: ok ? 'g-ok' : 'g-eroare', role: ok ? 'status' : 'alert' }, text));
+  if (ok) setTimeout(() => loc.replaceChildren(), 3500);
+}
+const roleAdmin = () => ['director', 'secretariat'].includes(stare.info?.gradinita.role);
 
 function bara() {
   return h('header', { class: 'g-bara' },
-    h('a', { class: 'g-logo', href: '/gradinita' }, '🧸 ', h('b', {}, 'sKOOLplay'), ' Grădinița'),
+    h('a', { class: 'g-logo', href: '/gradinita', onclick: (e) => { e.preventDefault(); mergi('/gradinita'); } }, '🧸 ', h('b', {}, 'sKOOLplay'), ' Grădinița'),
     stare.org ? h('span', { class: 'g-org' }, stare.org.name) : null,
     h('span', { class: 'g-spatiu' }),
-    stare.eu?.user ? h('span', { class: 'g-muted' }, stare.eu.user.name, stare.org ? ` · ${ETICHETA_ROL[stare.org.role] || ''}` : '') : null,
-    stare.eu?.user ? h('button', { class: 'g-btn alb', onclick: iesi }, 'Ieșire') : null);
+    stare.info ? link('❔ Cum fac?', '/gradinita/ajutor', 'g-btn alb mic') : null,
+    stare.eu?.user ? h('span', { class: 'g-muted g-cine' }, stare.eu.user.name, stare.org ? ` · ${ETICHETA_ROL[stare.org.role] || ''}` : '') : null,
+    stare.eu?.user ? h('button', { class: 'g-btn alb mic', onclick: iesi }, 'Ieșire') : null);
 }
 
 async function iesi() {
@@ -25,8 +43,14 @@ async function iesi() {
   location.replace('/gradinita');
 }
 
-function intrare(mesaj) {
-  const err = h('div', {}, mesaj ? eroare(mesaj) : null);
+function mergi(url, inlocuieste = false) {
+  history[inlocuieste ? 'replaceState' : 'pushState'](null, '', url);
+  ruta();
+}
+window.addEventListener('popstate', () => ruta());
+
+function intrare(mesajText) {
+  const err = h('div', {}, mesajText ? eroare(mesajText) : null);
   const f = h('form', { class: 'g-form' },
     h('label', {}, 'Email', h('input', { name: 'email', type: 'email', required: true, autocomplete: 'username' })),
     h('label', {}, 'Parolă', h('input', { name: 'password', type: 'password', required: true, autocomplete: 'current-password' })),
@@ -41,34 +65,538 @@ function intrare(mesaj) {
       err.replaceChildren(eroare(ex.message));
     }
   };
-  app.replaceChildren(h('main', { class: 'g-pagina g-centru' }, card('🧸 Portalul grădiniței', h('p', { class: 'g-muted' }, 'Pentru director și educatoare. Intrați cu contul primit de la grădiniță.'), f,
+  app.replaceChildren(h('main', { class: 'g-pagina g-centru' }, card('🧸 Portalul grădiniței', h('p', { class: 'g-muted' }, 'Pentru director, educatoare și secretariat. Intrați cu contul primit de la grădiniță.'), f,
     h('p', { class: 'g-mic' }, 'Ați uitat parola? ', h('a', { href: '/' }, 'O puteți schimba din pagina de intrare a platformei.')))));
 }
 
 async function porneste() {
+  if (/^\/gradinita\/p\//.test(location.pathname)) return (await import('./parinte.js')).parinte(app, location.pathname.split('/')[3]);
   try {
     stare.eu = await api.get('/gradinita/eu');
   } catch (e) {
     if (e.status === 401) return intrare();
     if (e.status === 403 && /parola/i.test(e.message)) return location.replace('/schimba-parola'); // parola temporară se schimbă în pagina de intrare a platformei
-    return app.replaceChildren(h('main', { class: 'g-pagina g-centru' }, card(null, eroare(e.message), h('button', { class: 'g-btn', onclick: porneste }, 'Încearcă din nou'))));
+    return app.replaceChildren(h('main', { class: 'g-pagina g-centru' }, card(null, eroare(e.message), btn('Încearcă din nou', porneste))));
   }
   if (!stare.eu.user.acord) return location.replace('/'); // acordul cu termenii se dă o dată, în pagina de intrare a platformei
   const deschise = stare.eu.gradinite.filter((o) => o.deschisa);
-  if (!stare.eu.gradinite.length) return pagina(card('🧸 Nicio grădiniță', h('p', {}, 'Contul dumneavoastră nu face parte încă dintr-o grădiniță. Cereți directorului o invitație.'), h('p', {}, h('a', { href: '/' }, '← Portalul școlii'))));
-  if (!deschise.length) return pagina(card('🧸 În curând', h('p', {}, 'Portalul grădiniței nu este deschis încă. Vă anunțăm când îl puteți folosi.')));
+  if (!stare.eu.gradinite.length && !stare.eu.user.is_superadmin) return pagina(card('🧸 Nicio grădiniță', h('p', {}, 'Contul dumneavoastră nu face parte încă dintr-o grădiniță. Cereți directorului o invitație.'), h('p', {}, h('a', { href: '/' }, '← Portalul școlii'))));
+  if (!deschise.length) {
+    if (stare.eu.user.is_superadmin) return pagina(cardDemo());
+    return pagina(card('🧸 În curând', h('p', {}, 'Portalul grădiniței nu este deschis încă. Vă anunțăm când îl puteți folosi.')));
+  }
   const salvat = Number(localStorage.getItem('je:gradinita'));
   stare.org = deschise.find((o) => o.id === salvat) || deschise[0];
-  acasa();
+  await incarcaInfo();
+  ruta();
+}
+async function incarcaInfo() {
+  stare.info = await api.get(`/gradinita/${stare.org.id}`);
 }
 
+function cardDemo() {
+  const loc = h('div');
+  return card('🧪 Grădinița demo', h('p', {}, 'Pentru prezentări: trei grupe cu copii inventați, prezența ultimelor zile, alergii, meniul, anunțuri și cereri de la părinți. Se deschide și cât portalul e oprit pentru grădinițe.'), loc,
+    btn(stare.eu.gradinite.some((o) => o.demo) ? '🔄 Refă datele demo' : '🧪 Fă grădinița demo', async (e) => {
+      e.target.disabled = true;
+      try {
+        const r = await api.post('/gradinita/demo');
+        localStorage.setItem('je:gradinita', r.org.id);
+        porneste();
+      } catch (ex) { mesaj(loc, ex.message, false); e.target.disabled = false; }
+    }));
+}
+
+async function ruta() {
+  if (!stare.info) return;
+  const p = location.pathname.replace(/\/+$/, '');
+  window.scrollTo(0, 0);
+  try {
+    let m;
+    if ((m = p.match(/^\/gradinita\/grupa\/(\d+)(?:\/([a-z]+))?$/))) return await grupaPagina(Number(m[1]), m[2] || 'prezenta');
+    if ((m = p.match(/^\/gradinita\/luna\/(\d+)$/))) return await lunaContabilitate(Number(m[1]));
+    if (p === '/gradinita/meniu') return await meniuPagina();
+    if (p === '/gradinita/grupe' && roleAdmin()) return await grupePagina();
+    if (p === '/gradinita/personal' && stare.info.poate.personal) return await personalPagina();
+    if (p === '/gradinita/ajutor') return await ajutorPagina();
+    return acasa();
+  } catch (e) {
+    pagina(card(null, eroare(e.message), link('← Prima pagină', '/gradinita')));
+  }
+}
+
+// ---------------------------------------------------------------- prima pagină
 function acasa() {
+  const { info } = stare;
+  const multe = stare.eu.gradinite.filter((o) => o.deschisa);
+  const grupe = info.grupe;
   pagina(
-    h('h1', {}, `Bun venit, ${stare.eu.user.name.split(' ')[0]}!`),
-    stare.eu.gradinite.filter((o) => o.deschisa).length > 1
-      ? h('label', { class: 'g-form' }, 'Grădinița', h('select', { onchange: (e) => (localStorage.setItem('je:gradinita', e.target.value), porneste()) }, stare.eu.gradinite.filter((o) => o.deschisa).map((o) => h('option', { value: o.id, selected: o.id === stare.org.id }, o.name))))
+    h('div', { class: 'g-titlu' }, h('h1', {}, `Bun venit, ${stare.eu.user.name.split(' ')[0]}!`), h('p', { class: 'g-muted' }, `Azi: ${data(info.zi)}`)),
+    multe.length > 1
+      ? h('label', { class: 'g-form g-alege' }, 'Grădinița', h('select', { onchange: (e) => (localStorage.setItem('je:gradinita', e.target.value), porneste()) }, multe.map((o) => h('option', { value: o.id, selected: o.id === stare.org.id }, o.name))))
       : null,
-    card('🧸 Portalul grădiniței', h('p', {}, 'Aici vor fi grupele, prezența, mesajele către părinți, meniul și observațiile.')),
+    info.gradinita.demo ? nota('🧪 Este grădinița demo: copiii, părinții și cererile sunt inventate.') : null,
+    h('div', { class: 'g-scurtaturi' },
+      link('🍽️ Meniul săptămânii', '/gradinita/meniu'),
+      roleAdmin() ? link('🧩 Grupele și educatoarele', '/gradinita/grupe') : null,
+      stare.info.poate.personal ? link('👥 Personalul', '/gradinita/personal') : null),
+    grupe.length
+      ? h('div', { class: 'g-grila' }, ...grupe.map((g) => h('a', { class: 'g-grupa', href: `/gradinita/grupa/${g.id}`, onclick: (e) => { e.preventDefault(); mergi(`/gradinita/grupa/${g.id}`); } },
+        h('b', {}, g.nume),
+        h('span', { class: 'g-muted' }, `${g.nivel_text} · ${g.program_text}`),
+        h('span', {}, `👧 ${g.copii} copii`),
+        g.educatoare.length ? h('span', { class: 'g-mic' }, g.educatoare.map((e) => e.name).join(', ')) : h('span', { class: 'g-mic' }, 'Fără educatoare'),
+        h('span', { class: g.notata_azi ? 'g-eticheta verde' : 'g-eticheta galben' }, g.notata_azi ? `✓ Prezența de azi: ${g.prezenti_azi} prezenți` : '📋 Prezența de azi nu e notată'),
+        g.cereri_noi ? h('span', { class: 'g-eticheta rosu' }, `✉️ ${g.cereri_noi} ${g.cereri_noi === 1 ? 'cerere nouă' : 'cereri noi'}`) : null)))
+      : info.gradinita.role === 'contabilitate'
+        ? card('📅 Prezența pe lună, pentru hrană', h('p', { class: 'g-mic' }, 'Alegeți grupa: vedeți tabelul de lucru al lunii, de tipărit sau pentru Excel.'), h('div', { class: 'g-scurtaturi' }, ...(info.toate_grupele || []).map((x) => link(x.nume, `/gradinita/luna/${x.id}`))))
+        : card('🧩 Nicio grupă încă', h('p', {}, roleAdmin() ? 'Începeți cu grupele: apăsați „🧩 Grupele și educatoarele”, faceți grupele și alegeți educatoarele. Apoi adăugați copiii, cu mâna sau din Excel.' : 'Directorul nu v-a trecut încă la o grupă. Când o face, grupa apare aici.')),
+    stare.info.poate.anunt_toata ? anuntToata() : null,
+    stare.eu.user.is_superadmin ? cardDemo() : null,
+  );
+}
+
+function anuntToata() {
+  const loc = h('div');
+  const f = formAnunt(async (b) => {
+    await api.post(`/gradinita/${stare.org.id}/anunturi`, b);
+    mesaj(loc, '✓ Anunțul a ajuns la toate familiile.');
+  });
+  return card('📣 Anunț pentru toată grădinița', h('p', { class: 'g-mic' }, 'Îl văd părinții tuturor grupelor, pe pagina lor.'), f, loc);
+}
+function formAnunt(trimite) {
+  const err = h('div');
+  const f = h('form', { class: 'g-form' },
+    h('label', {}, 'Titlul', h('input', { name: 'titlu', maxLength: 120, required: true, placeholder: 'De exemplu: Serbarea de iarnă' })),
+    h('label', {}, 'Textul', h('textarea', { name: 'text', rows: 4, maxLength: 5000, required: true })),
+    h('label', { class: 'g-bifa' }, h('input', { type: 'checkbox', name: 'important' }), ' Important: vreau să văd cine l-a citit'),
+    err,
+    h('button', { class: 'g-btn', type: 'submit' }, '📤 Trimite părinților'));
+  f.onsubmit = async (e) => {
+    e.preventDefault();
+    const d = new FormData(f);
+    try {
+      await trimite({ titlu: d.get('titlu'), text: d.get('text'), important: d.get('important') === 'on' });
+      f.reset();
+      err.replaceChildren();
+    } catch (ex) { err.replaceChildren(eroare(ex.message)); }
+  };
+  return f;
+}
+
+// ---------------------------------------------------------------- grupa
+const FILE = [
+  ['prezenta', '📋 Prezența'],
+  ['copii', '👧 Copiii'],
+  ['anunturi', '📣 Anunțuri'],
+  ['cereri', '✉️ Cereri'],
+  ['luna', '📅 Pe lună'],
+];
+async function grupaPagina(id, fila) {
+  const d = await api.get(`/gradinita/${stare.org.id}/grupe/${id}`);
+  const g = d.grupa;
+  const info = stare.info.grupe.find((x) => x.id === id);
+  const continut = h('div', { class: 'g-continut' }, h('p', { class: 'g-muted' }, 'Se încarcă…'));
+  pagina(
+    h('div', { class: 'g-titlu' }, link('← Grupele', '/gradinita', 'g-inapoi'), h('h1', {}, g.nume), h('p', { class: 'g-muted' }, `${g.nivel_text} · ${g.program_text} · ${g.copii} copii${g.educatoare.length ? ' · ' + g.educatoare.map((e) => e.name).join(', ') : ''}`)),
+    d.atentionari?.length ? h('div', { class: 'g-alerta', role: 'alert' }, h('b', {}, '⚠️ Alergii la meniul de azi'), h('ul', {}, ...d.atentionari.map((a) => h('li', {}, `${a.copil}: ${a.masa} (${a.fel}) are ${a.alergeni.join(', ').toLowerCase()}.`)))) : null,
+    h('nav', { class: 'g-file', role: 'tablist' }, ...FILE.map(([k, t]) => h('a', { role: 'tab', class: k === fila ? 'activ' : '', 'aria-selected': k === fila ? 'true' : 'false', href: `/gradinita/grupa/${id}/${k}`, onclick: (e) => { e.preventDefault(); mergi(`/gradinita/grupa/${id}/${k}`, true); } }, t, k === 'cereri' && info?.cereri_noi ? h('span', { class: 'g-bulina' }, String(info.cereri_noi)) : null))),
+    continut,
+  );
+  const fn = { prezenta: filaPrezenta, copii: filaCopii, anunturi: filaAnunturi, cereri: filaCereri, luna: filaLuna }[fila] || filaPrezenta;
+  try { await fn(continut, g, d); } catch (e) { continut.replaceChildren(eroare(e.message)); }
+}
+
+// prezența zilei: „Toți prezenți”, apoi atingeți copiii care lipsesc
+async function filaPrezenta(loc, g, _d, zi = stare.info.zi) {
+  const p = await api.get(`/gradinita/${stare.org.id}/grupe/${g.id}/prezenta?zi=${zi}`);
+  const alegeri = new Map(p.copii.map((c) => [c.id, { prezent: c.prezent ?? (c.anuntat ? false : null), motiv: c.motiv || (c.anuntat === 'invoire' ? 'invoire' : c.anuntat ? 'boala' : null) }]));
+  const mesajLoc = h('div');
+  const lista = h('div', { class: 'g-prezenta' });
+  const numar = h('p', { class: 'g-muted' });
+  const deseneaza = () => {
+    const pr = [...alegeri.values()].filter((x) => x.prezent === true).length;
+    const ab = [...alegeri.values()].filter((x) => x.prezent === false).length;
+    numar.textContent = `${pr} prezenți · ${ab} absenți · ${p.copii.length - pr - ab} nenotați`;
+    lista.replaceChildren(...p.copii.map((c) => {
+      const a = alegeri.get(c.id);
+      const aviz = a.prezent === true && c.zile_absent > stare.info.zile_aviz;
+      return h('div', { class: `g-copil ${a.prezent === true ? 'prezent' : a.prezent === false ? 'absent' : ''}` },
+        h('button', { type: 'button', class: 'g-comuta', 'aria-pressed': a.prezent === true ? 'true' : 'false', onclick: () => { a.prezent = a.prezent === true ? false : true; if (a.prezent) a.motiv = null; deseneaza(); } },
+          h('span', { class: 'g-semn' }, a.prezent === true ? '✓' : a.prezent === false ? '✗' : '·'), h('span', {}, numeCopil(c))),
+        a.prezent === false ? h('select', { 'aria-label': `Motivul absenței: ${numeCopil(c)}`, onchange: (e) => { a.motiv = e.target.value || null; } }, h('option', { value: '' }, 'Motivul…'), ...Object.entries(stare.info.motive).map(([k, t]) => h('option', { value: k, selected: a.motiv === k }, t))) : null,
+        c.anuntat ? h('span', { class: 'g-eticheta' }, c.anuntat === 'invoire' ? '🗓️ învoit de familie' : '🤒 anunțat de familie') : null,
+        aviz ? h('span', { class: 'g-eticheta rosu', title: 'A lipsit mai mult de 3 zile la rând' }, `🩺 cereți avizul epidemiologic (a lipsit ${c.zile_absent} zile)`) : null);
+    }));
+  };
+  deseneaza();
+  const viitor = zi >= stare.info.zi;
+  pune(loc, card(null,
+    h('div', { class: 'g-rand' },
+      btn('◀', () => filaPrezenta(loc, g, _d, ziPlus(zi, -1)), 'alb mic'),
+      h('b', { class: 'g-zi' }, data(zi)),
+      !viitor ? btn('▶', () => filaPrezenta(loc, g, _d, ziPlus(zi, 1)), 'alb mic') : null,
+      h('span', { class: 'g-spatiu' }),
+      p.notata ? h('span', { class: 'g-mic' }, `Notată de ${p.notata.de}`) : null),
+    p.weekend ? nota('E zi de weekend. Dacă grădinița are program și azi, notați prezența ca de obicei.') : null,
+    h('div', { class: 'g-rand' }, btn('✓ Toți prezenți', () => { for (const c of p.copii) { const a = alegeri.get(c.id); if (!c.anuntat || a.prezent === null) { a.prezent = true; a.motiv = null; } } deseneaza(); }, 'alb'), numar),
+    h('p', { class: 'g-mic' }, 'Atingeți numele unui copil ca să-l treceți absent (✗) sau prezent (✓).'),
+    lista,
+    mesajLoc,
+    btn('💾 Salvează prezența', async (e) => {
+      e.target.disabled = true;
+      try {
+        await api.put(`/gradinita/${stare.org.id}/grupe/${g.id}/prezenta`, { zi, copii: [...alegeri].filter(([, a]) => a.prezent !== null).map(([id, a]) => ({ id, prezent: a.prezent, motiv: a.motiv })) });
+        await incarcaInfo();
+        mesaj(mesajLoc, '✓ Prezența e salvată.');
+      } catch (ex) { mesaj(mesajLoc, ex.message, false); }
+      e.target.disabled = false;
+    })));
+}
+
+// copiii grupei: adăugare, import din Excel, alergii, linkul pentru părinți, biletele
+async function filaCopii(loc, g, d) {
+  const admin = roleAdmin();
+  const mesajLoc = h('div');
+  const rand = (c) => h('tr', {},
+    h('td', {}, h('b', {}, numeCopil(c)), c.varsta ? h('span', { class: 'g-mic' }, ` · ${c.varsta} ani`) : null),
+    d.alergii ? h('td', {}, c.alergii?.alergeni?.length ? h('span', { class: 'g-eticheta rosu' }, '⚠️ ' + c.alergii.alergeni.map((a) => stare.info.alergeni[a]).join(', ')) : h('span', { class: 'g-mic' }, '—'), c.alergii?.nota ? h('div', { class: 'g-mic' }, c.alergii.nota) : null) : null,
+    h('td', { class: 'g-actiuni' },
+      d.alergii ? btn('⚠️ Alergii', () => alergii(c), 'alb mic') : null,
+      btn('🔗 Linkul părintelui', () => linkParinte(c), 'alb mic'),
+      admin ? btn('✏️', () => editeaza(c), 'alb mic') : null));
+  const tabel = h('table', { class: 'g-tabel' },
+    h('thead', {}, h('tr', {}, h('th', {}, 'Copilul'), d.alergii ? h('th', {}, 'Alergii') : null, h('th', {}, ''))),
+    h('tbody', {}, ...d.copii.map(rand)));
+  const reincarca = async () => grupaPagina(g.id, 'copii');
+  const dialog = (titlu, ...corp) => {
+    const dl = h('dialog', { class: 'g-dialog' }, h('h2', {}, titlu), ...corp.filter(Boolean), h('div', { class: 'g-rand' }, h('span', { class: 'g-spatiu' }), btn('Închide', () => dl.close(), 'alb')));
+    dl.addEventListener('close', () => dl.remove());
+    document.body.append(dl);
+    dl.showModal();
+    return dl;
+  };
+  function alergii(c) {
+    const ales = new Set(c.alergii?.alergeni || []);
+    const notaIn = h('textarea', { rows: 3, maxLength: 500, placeholder: 'De exemplu: lapte vegetal la micul dejun; tratamentul de urgență e la cabinet.' }, c.alergii?.nota || '');
+    const err = h('div');
+    const dl = dialog(`⚠️ Alergiile lui ${c.prenume}`,
+      h('p', { class: 'g-mic' }, 'Le văd doar directorul și educatoarele grupei. Treceți doar ce a scris familia sau medicul.'),
+      h('div', { class: 'g-bife' }, ...Object.entries(stare.info.alergeni).map(([k, t]) => h('label', { class: 'g-bifa' }, h('input', { type: 'checkbox', checked: ales.has(k), onchange: (e) => (e.target.checked ? ales.add(k) : ales.delete(k)) }), ` ${t}`))),
+      h('label', { class: 'g-form' }, 'Ce trebuie să știe cine are grijă de copil', notaIn),
+      err,
+      btn('💾 Salvează', async () => {
+        try {
+          await api.put(`/gradinita/${stare.org.id}/grupe/${g.id}/copii/${c.id}`, { alergii: { alergeni: [...ales], nota: notaIn.value } });
+          dl.close();
+          reincarca();
+        } catch (ex) { err.replaceChildren(eroare(ex.message)); }
+      }));
+  }
+  function linkParinte(c) {
+    const url = `${location.origin}${c.link}`;
+    const dl = dialog(`🔗 Pagina părinților lui ${c.prenume}`,
+      h('p', {}, 'Pe pagina aceasta familia vede anunțurile, meniul și prezența copilului și vă trimite cereri (absență, învoire, cine îl ia azi). Nu are nevoie de cont.'),
+      h('input', { value: url, readOnly: true, onclick: (e) => e.target.select(), 'aria-label': 'Linkul pentru părinte' }),
+      h('div', { class: 'g-rand' },
+        btn('📋 Copiază', async () => { try { await navigator.clipboard.writeText(url); mesaj(mLoc, '✓ Copiat.'); } catch { mesaj(mLoc, 'Selectați linkul și copiați-l.', false); } }, 'alb'),
+        admin ? btn('♻️ Link nou', async () => {
+          if (!confirm('Linkul vechi nu va mai merge. Faceți unul nou?')) return;
+          await api.post(`/gradinita/${stare.org.id}/grupe/${g.id}/copii/${c.id}/link-nou`);
+          dl.close();
+          reincarca();
+        }, 'alb') : null),
+      h('p', { class: 'g-mic' }, 'Linkul e personal: dați-l doar familiei copilului. Dacă a ajuns la cine nu trebuie, faceți un link nou.'));
+    const mLoc = h('div');
+    dl.insertBefore(mLoc, dl.lastChild);
+  }
+  function editeaza(c) {
+    const err = h('div');
+    const f = h('form', { class: 'g-form' },
+      h('label', {}, 'Prenumele', h('input', { name: 'prenume', value: c.prenume, required: true, maxLength: 40 })),
+      h('label', {}, 'Numele', h('input', { name: 'nume', value: c.nume || '', maxLength: 40 })),
+      h('label', {}, 'Vârsta (ani)', h('input', { name: 'varsta', type: 'number', min: 2, max: 7, value: c.varsta ?? '' })),
+      (stare.info.toate_grupele || []).length > 1 ? h('label', {}, 'Grupa', h('select', { name: 'grupa_id' }, ...stare.info.toate_grupele.map((x) => h('option', { value: x.id, selected: x.id === g.id }, x.nume)))) : null,
+      err);
+    const dl = dialog(`✏️ ${numeCopil(c)}`, f,
+      btn('💾 Salvează', async () => {
+        const b = Object.fromEntries(new FormData(f));
+        try {
+          await api.put(`/gradinita/${stare.org.id}/grupe/${g.id}/copii/${c.id}`, { ...b, grupa_id: Number(b.grupa_id || g.id) });
+          dl.close();
+          await incarcaInfo();
+          reincarca();
+        } catch (ex) { err.replaceChildren(eroare(ex.message)); }
+      }),
+      btn('🗑️ A plecat din grădiniță', async () => {
+        if (!confirm(`Scoateți-l pe ${numeCopil(c)}? Se șterg prezența, cererile și alergiile lui, iar linkul părintelui nu mai merge.`)) return;
+        await api.del(`/gradinita/${stare.org.id}/grupe/${g.id}/copii/${c.id}`);
+        dl.close();
+        await incarcaInfo();
+        reincarca();
+      }, 'alb'));
+  }
+  // adăugarea
+  const adauga = h('form', { class: 'g-form g-rand-form' },
+    h('label', {}, 'Prenumele', h('input', { name: 'prenume', required: true, maxLength: 40 })),
+    h('label', {}, 'Numele', h('input', { name: 'nume', maxLength: 40 })),
+    h('label', {}, 'Vârsta', h('input', { name: 'varsta', type: 'number', min: 2, max: 7, inputMode: 'numeric' })),
+    h('button', { class: 'g-btn', type: 'submit' }, '+ Adaugă'));
+  adauga.onsubmit = async (e) => {
+    e.preventDefault();
+    try {
+      await api.post(`/gradinita/${stare.org.id}/grupe/${g.id}/copii`, Object.fromEntries(new FormData(adauga)));
+      await incarcaInfo();
+      reincarca();
+    } catch (ex) { mesaj(mesajLoc, ex.message, false); }
+  };
+  const text = h('textarea', { rows: 6, placeholder: 'Nume\tPrenume\tVârsta\nPopescu\tAna\t4\nIonescu\tMatei\t5' });
+  const previz = h('div');
+  const importa = h('div', { class: 'g-form' },
+    h('p', { class: 'g-mic' }, 'Copiați din Excel coloanele cu numele, prenumele și vârsta (sau data nașterii) și lipiți-le aici. CNP-ul, data nașterii și adresa nu se păstrează: o dată a nașterii devine vârstă.'),
+    text,
+    btn('👀 Vezi ce se adaugă', async () => {
+      try {
+        const r = await api.post(`/gradinita/${stare.org.id}/grupe/${g.id}/import`, { text: text.value });
+        previz.replaceChildren(...[
+          r.cnp ? nota(`Am găsit ${r.cnp} CNP-uri: nu le păstrăm.`) : null,
+          ...r.erori.map((x) => h('p', { class: 'g-mic g-rosu' }, x)),
+          r.copii.length ? h('p', {}, `Se adaugă ${r.copii.length} copii: `, r.copii.map((c) => `${numeCopil(c)}${c.varsta ? ` (${c.varsta})` : ''}`).join(', ')) : h('p', {}, 'Nu am găsit niciun copil în text.'),
+          r.copii.length ? btn(`✓ Adaugă ${r.copii.length} copii`, async () => {
+            try {
+              await api.post(`/gradinita/${stare.org.id}/grupe/${g.id}/import`, { text: text.value, confirm: true });
+              await incarcaInfo();
+              reincarca();
+            } catch (ex) { previz.append(eroare(ex.message)); }
+          }) : null].filter(Boolean));
+      } catch (ex) { previz.replaceChildren(eroare(ex.message)); }
+    }, 'alb'),
+    previz);
+  pune(loc, 
+    card(`👧 Copiii (${d.copii.length})`, d.copii.length ? tabel : h('p', {}, admin ? 'Adăugați copiii mai jos, cu mâna sau din Excel.' : 'Secretariatul sau directorul adaugă copiii grupei.'), mesajLoc,
+      admin && d.copii.length ? btn('🎟️ Biletele pentru părinți (de tipărit)', () => bilete(g), 'alb') : null),
+    admin ? card('+ Copil nou', adauga) : null,
+    admin ? card('📥 Din Excel', importa) : null,
+    !d.alergii ? nota('Alergiile copiilor le văd doar directorul și educatoarele grupei.') : null,
+  );
+}
+
+async function bilete(g) {
+  const r = await api.get(`/gradinita/${stare.org.id}/grupe/${g.id}/bilete`);
+  const tip = h('div', { class: 'g-bilete' }, ...r.bilete.map((b) => {
+    const qr = h('div', { class: 'g-qr' });
+    qr.innerHTML = b.qr; // SVG făcut de server (qrcode), fără text de la utilizator
+    return h('div', { class: 'g-bilet' },
+      h('b', {}, `🧸 ${r.gradinita}`),
+      h('span', {}, r.grupa),
+      h('p', {}, 'Pagina pentru familia lui ', h('b', {}, b.copil), ': anunțurile, meniul și cererile către educatoare (absență, învoire, cine îl ia azi).'),
+      qr,
+      h('span', { class: 'g-link-bilet' }, b.link),
+      h('span', { class: 'g-mic' }, 'Scanați codul cu camera telefonului. Linkul e doar pentru familia copilului.'));
+  }));
+  app.replaceChildren(h('div', { class: 'g-tipar' },
+    h('div', { class: 'g-rand nu-tipari' }, btn('← Înapoi', () => grupaPagina(g.id, 'copii'), 'alb'), btn('🖨️ Tipărește', () => print())),
+    tip));
+}
+
+async function filaAnunturi(loc, g) {
+  const r = await api.get(`/gradinita/${stare.org.id}/grupe/${g.id}/anunturi`);
+  const mLoc = h('div');
+  const f = formAnunt(async (b) => {
+    await api.post(`/gradinita/${stare.org.id}/anunturi`, { ...b, grupa_id: g.id });
+    mesaj(mLoc, '✓ Anunțul a ajuns la familiile grupei.');
+    setTimeout(() => grupaPagina(g.id, 'anunturi'), 900);
+  });
+  pune(loc, 
+    ['director', 'profesor', 'secretariat'].includes(stare.info.gradinita.role) ? card('📣 Anunț nou pentru părinții grupei', f, mLoc) : null,
+    card('Anunțurile trimise', r.anunturi.length ? h('div', { class: 'g-lista' }, ...r.anunturi.map((a) => h('article', { class: 'g-anunt' },
+      h('div', { class: 'g-rand' }, h('b', {}, (a.important ? '⭐ ' : '') + a.titlu), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-mic' }, `${a.autor}${a.toata ? ' · toată grădinița' : ''} · ${scurt(a.created_at.slice(0, 10))}`)),
+      h('p', { class: 'g-text' }, a.text),
+      h('p', { class: 'g-mic' }, `👁 Citit de ${a.citite} din ${a.total} familii`),
+      a.important && a.necitit.length ? h('details', {}, h('summary', {}, `Cine nu l-a citit (${a.necitit.length})`), h('p', { class: 'g-mic' }, a.necitit.join(', '))) : null,
+      !a.toata || stare.info.gradinita.role === 'director' ? h('button', { class: 'g-link-btn', type: 'button', onclick: async () => { if (confirm('Ștergeți anunțul?')) { await api.del(`/gradinita/${stare.org.id}/anunturi/${a.id}`); grupaPagina(g.id, 'anunturi'); } } }, 'Șterge') : null,
+))) : h('p', { class: 'g-muted' }, 'Niciun anunț încă.')),
+  );
+}
+
+async function filaCereri(loc, g) {
+  const r = await api.get(`/gradinita/${stare.org.id}/grupe/${g.id}/cereri`);
+  const perioada = (c) => (c.de ? (c.de === c.pana ? data(c.de) : `${scurt(c.de)} – ${scurt(c.pana)} (${c.zile} ${c.zile === 1 ? 'zi' : 'zile'} de grădiniță)`) : '');
+  pune(loc, card('✉️ Cererile familiilor',
+    h('p', { class: 'g-mic' }, 'Familiile le trimit de pe pagina lor. Absențele anunțate apar la prezență; când rezolvați o absență, zilele ei încă nenotate se trec absent.'),
+    r.cereri.length ? h('div', { class: 'g-lista' }, ...r.cereri.map((c) => {
+      const raspuns = h('textarea', { rows: 2, maxLength: 1000, placeholder: 'Răspunsul pentru familie (opțional)' }, c.raspuns || '');
+      const m = h('div');
+      const salveaza = async (st) => {
+        try {
+          await api.put(`/gradinita/${stare.org.id}/grupe/${g.id}/cereri/${c.id}`, { stare: st, raspuns: raspuns.value });
+          await incarcaInfo();
+          grupaPagina(g.id, 'cereri');
+        } catch (ex) { mesaj(m, ex.message, false); }
+      };
+      return h('article', { class: `g-cerere ${c.stare}` },
+        h('div', { class: 'g-rand' }, h('b', {}, `${c.ic} ${c.tip_text}: ${c.copil}`), h('span', { class: 'g-spatiu' }), h('span', { class: `g-eticheta ${c.stare === 'noua' ? 'rosu' : c.stare === 'rezolvata' ? 'verde' : ''}` }, c.stare_text)),
+        c.de ? h('p', {}, perioada(c)) : null,
+        c.aviz ? h('p', { class: 'g-eticheta rosu' }, '🩺 Peste 3 zile: la revenire, cereți avizul epidemiologic de la medicul de familie.') : null,
+        h('p', { class: 'g-text' }, c.text),
+        h('p', { class: 'g-mic' }, `${c.semnatura ? c.semnatura + ' · ' : ''}${scurt(c.created_at.slice(0, 10))} ${c.created_at.slice(11, 16)}`),
+        raspuns,
+        h('div', { class: 'g-rand' },
+          c.stare === 'noua' ? btn('👁 Am văzut', () => salveaza('vazuta'), 'alb mic') : null,
+          btn('✓ Rezolvată', () => salveaza('rezolvata'), 'mic'),
+          btn('Nu se poate', () => salveaza('respinsa'), 'alb mic')),
+        m);
+    })) : h('p', { class: 'g-muted' }, 'Nicio cerere încă.')));
+}
+
+async function filaLuna(loc, g, _d, luna = stare.info.zi.slice(0, 7)) {
+  const r = await api.get(`/gradinita/${stare.org.id}/grupe/${g.id}/prezenta-luna?luna=${luna}`);
+  const [an, l] = luna.split('-').map(Number);
+  const alta = (n) => { const d = new Date(Date.UTC(an, l - 1 + n, 15)); return d.toISOString().slice(0, 7); };
+  const total = r.copii.reduce((s, c) => s + c.prezente, 0);
+  const csv = () => {
+    const randuri = [['Copilul', ...r.zile.map(scurt), 'Prezențe', 'Absențe'], ...r.copii.map((c) => [numeCopil(c), ...c.zile, c.prezente, c.absente])];
+    const text = '\ufeff' + randuri.map((x) => x.map((v) => `"${String(v).replace(/"/g, '""')}"`).join(';')).join('\r\n');
+    const a = h('a', { href: URL.createObjectURL(new Blob([text], { type: 'text/csv;charset=utf-8' })), download: `prezenta-${g.nume}-${luna}.csv`.replace(/[^\w.-]+/g, '-') });
+    document.body.append(a);
+    a.click();
+    a.remove();
+  };
+  pune(loc, card(null,
+    h('div', { class: 'g-rand' }, btn('◀', () => filaLuna(loc, g, _d, alta(-1)), 'alb mic'), h('b', {}, `${LUNI[l - 1]} ${an}`), luna < stare.info.zi.slice(0, 7) ? btn('▶', () => filaLuna(loc, g, _d, alta(1)), 'alb mic') : null, h('span', { class: 'g-spatiu' }),
+      btn('🖨️ Tipărește', () => print(), 'alb mic'), btn('⬇️ Pentru Excel', csv, 'alb mic')),
+    h('p', { class: 'g-mic' }, `Tabel de lucru: ${r.notate.length} din ${r.zile.length} zile de grădiniță notate · ${total} prezențe în total (pentru calculul hranei). Nu este un document oficial; registrul grădiniței rămâne cel folosit de dumneavoastră.`),
+    h('div', { class: 'g-scroll' }, h('table', { class: 'g-tabel g-luna' },
+      h('thead', {}, h('tr', {}, h('th', {}, 'Copilul'), ...r.zile.map((z) => h('th', {}, String(Number(z.slice(8))))), h('th', {}, 'P'), h('th', {}, 'A'))),
+      h('tbody', {}, ...r.copii.map((c) => h('tr', {}, h('td', {}, numeCopil(c)), ...c.zile.map((x) => h('td', { class: x === 'A' ? 'g-rosu' : '' }, x)), h('td', {}, h('b', {}, String(c.prezente))), h('td', {}, String(c.absente)))))))));
+}
+
+async function lunaContabilitate(id) {
+  const g = (stare.info.toate_grupele || []).find((x) => x.id === id);
+  if (!g) return acasa();
+  const loc = h('div', { class: 'g-continut' });
+  pagina(h('div', { class: 'g-titlu' }, link('← Prima pagină', '/gradinita', 'g-inapoi'), h('h1', {}, `📅 ${g.nume}`)), loc);
+  await filaLuna(loc, g);
+}
+
+// ---------------------------------------------------------------- meniul săptămânii
+async function meniuPagina(zi) {
+  const r = await api.get(`/gradinita/${stare.org.id}/meniu${zi ? `?zi=${zi}` : ''}`);
+  const poate = stare.info.poate.meniu;
+  const m = h('div');
+  const celule = r.zile.map((z) => ({ zi: z.zi, mese: z.mese.map((x) => ({ ...x, alergeni: new Set(x.alergeni) })) }));
+  const al = stare.info.alergeni;
+  const tabel = h('div', { class: 'g-meniu' }, ...celule.map((z) => h('div', { class: 'g-meniu-zi' },
+    h('h3', {}, data(z.zi)),
+    ...z.mese.map((x) => h('div', { class: 'g-masa' },
+      h('span', { class: 'g-mic' }, x.masa_text),
+      poate ? h('textarea', { rows: 2, maxLength: 300, 'aria-label': `${x.masa_text}, ${data(z.zi)}`, oninput: (e) => { x.fel = e.target.value; } }, x.fel) : h('span', {}, x.fel || '—'),
+      poate
+        ? h('details', { class: 'g-alergeni' }, h('summary', {}, x.alergeni.size ? [...x.alergeni].map((a) => al[a]).join(', ') : 'Alergeni…'),
+          h('div', { class: 'g-bife' }, ...Object.entries(al).map(([k, t]) => h('label', { class: 'g-bifa' }, h('input', { type: 'checkbox', checked: x.alergeni.has(k), onchange: (e) => { e.target.checked ? x.alergeni.add(k) : x.alergeni.delete(k); e.target.closest('details').querySelector('summary').textContent = x.alergeni.size ? [...x.alergeni].map((a) => al[a]).join(', ') : 'Alergeni…'; } }), ` ${t}`))))
+        : x.alergeni.size ? h('span', { class: 'g-mic' }, '⚠️ ' + [...x.alergeni].map((a) => al[a]).join(', ')) : null)))));
+  pagina(
+    h('div', { class: 'g-titlu' }, link('← Prima pagină', '/gradinita', 'g-inapoi'), h('h1', {}, '🍽️ Meniul săptămânii')),
+    card(null,
+      h('div', { class: 'g-rand nu-tipari' }, btn('◀ Săptămâna trecută', () => meniuPagina(ziPlus(r.luni, -7)), 'alb mic'), h('b', {}, `${scurt(r.luni)} – ${scurt(ziPlus(r.luni, 4))}`), btn('Săptămâna viitoare ▶', () => meniuPagina(ziPlus(r.luni, 7)), 'alb mic'), h('span', { class: 'g-spatiu' }),
+        btn('🖨️ Tipărește', () => print(), 'alb mic'),
+        poate ? btn('📋 Copiază din săptămâna trecută', async () => {
+          const v = await api.get(`/gradinita/${stare.org.id}/meniu?zi=${ziPlus(r.luni, -7)}`);
+          v.zile.forEach((z, i) => z.mese.forEach((x, j) => { if (x.fel && !celule[i].mese[j].fel) { celule[i].mese[j].fel = x.fel; celule[i].mese[j].alergeni = new Set(x.alergeni); } }));
+          salveaza();
+        }, 'alb mic') : null),
+      h('p', { class: 'g-mic' }, 'Părinții îl văd pe pagina lor. Alergenii sunt cei 14 care se declară în meniuri; educatoarele văd la grupă copiii cu alergii la meniul zilei.'),
+      tabel, m,
+      poate ? btn('💾 Salvează meniul', () => salveaza()) : null));
+  async function salveaza() {
+    try {
+      await api.put(`/gradinita/${stare.org.id}/meniu`, { luni: r.luni, zile: celule.map((z) => ({ zi: z.zi, mese: z.mese.map((x) => ({ masa: x.masa, fel: x.fel, alergeni: [...x.alergeni] })) })) });
+      await meniuPagina(r.luni);
+    } catch (ex) { mesaj(m, ex.message, false); }
+  }
+}
+
+// ---------------------------------------------------------------- grupele și educatoarele (director, secretariat)
+async function grupePagina() {
+  const [{ educatoare }] = await Promise.all([api.get(`/gradinita/${stare.org.id}/educatoare`), incarcaInfo()]);
+  const { niveluri, programe } = stare.info;
+  const form = (g = null) => {
+    const ales = new Set((g?.educatoare || []).map((e) => e.id));
+    const err = h('div');
+    const f = h('form', { class: 'g-form' },
+      h('label', {}, 'Numele grupei', h('input', { name: 'nume', value: g?.nume || '', required: true, maxLength: 60, placeholder: 'De exemplu: Grupa mijlocie „Fluturașii”' })),
+      h('div', { class: 'g-rand-form' },
+        h('label', {}, 'Nivelul', h('select', { name: 'nivel' }, ...Object.entries(niveluri).map(([k, t]) => h('option', { value: k, selected: (g?.nivel || 'mijlocie') === k }, t)))),
+        h('label', {}, 'Programul', h('select', { name: 'program' }, ...Object.entries(programe).map(([k, t]) => h('option', { value: k, selected: (g?.program || 'normal') === k }, t))))),
+      h('fieldset', { class: 'g-bife' }, h('legend', {}, 'Educatoarele grupei'),
+        educatoare.length ? educatoare.map((e) => h('label', { class: 'g-bifa' }, h('input', { type: 'checkbox', checked: ales.has(e.id), onchange: (ev) => (ev.target.checked ? ales.add(e.id) : ales.delete(e.id)) }), ` ${e.name}${e.role === 'director' ? ' (director)' : ''}`)) : h('p', { class: 'g-mic' }, 'Nicio educatoare în cont încă. Directorul le invită din „👥 Personalul”.')),
+      err,
+      h('div', { class: 'g-rand' },
+        h('button', { class: 'g-btn', type: 'submit' }, g ? '💾 Salvează' : '+ Fă grupa'),
+        g && !g.copii ? btn('🗑️ Șterge grupa', async () => { if (confirm('Ștergeți grupa?')) { await api.del(`/gradinita/${stare.org.id}/grupe/${g.id}`); grupePagina(); } }, 'alb') : null));
+    f.onsubmit = async (e) => {
+      e.preventDefault();
+      const b = { ...Object.fromEntries(new FormData(f)), educatoare: [...ales] };
+      try {
+        if (g) await api.put(`/gradinita/${stare.org.id}/grupe/${g.id}`, b);
+        else await api.post(`/gradinita/${stare.org.id}/grupe`, b);
+        grupePagina();
+      } catch (ex) { err.replaceChildren(eroare(ex.message)); }
+    };
+    return f;
+  };
+  pagina(
+    h('div', { class: 'g-titlu' }, link('← Prima pagină', '/gradinita', 'g-inapoi'), h('h1', {}, '🧩 Grupele și educatoarele')),
+    ...stare.info.grupe.map((g) => h('details', { class: 'g-card' }, h('summary', {}, h('b', {}, g.nume), h('span', { class: 'g-mic' }, ` · ${g.nivel_text} · ${g.copii} copii · ${g.educatoare.map((e) => e.name).join(', ') || 'fără educatoare'}`)), form(g))),
+    card('+ Grupă nouă', form()),
+  );
+}
+
+// ---------------------------------------------------------------- personalul (directorul)
+async function personalPagina() {
+  const { personal } = await api.get(`/gradinita/${stare.org.id}/personal`);
+  const err = h('div');
+  const f = h('form', { class: 'g-form' },
+    h('div', { class: 'g-rand-form' },
+      h('label', {}, 'Numele', h('input', { name: 'name', required: true, maxLength: 100 })),
+      h('label', {}, 'Email', h('input', { name: 'email', type: 'email', required: true })),
+      h('label', {}, 'Rolul', h('select', { name: 'role' }, h('option', { value: 'profesor' }, 'Educatoare'), h('option', { value: 'secretariat' }, 'Secretariat'), h('option', { value: 'contabilitate' }, 'Contabilitate'), h('option', { value: 'director' }, 'Director')))),
+    err,
+    h('button', { class: 'g-btn', type: 'submit' }, '✉️ Trimite invitația'));
+  f.onsubmit = async (e) => {
+    e.preventDefault();
+    try {
+      const r = await api.post(`/gradinita/${stare.org.id}/personal`, Object.fromEntries(new FormData(f)));
+      await personalPagina();
+      const info = document.querySelector('.g-continut-personal');
+      info?.prepend(h('p', { class: 'g-ok', role: 'status' }, r.invitatie ? `✓ ${r.persoana.name} a primit pe email linkul pentru parolă.` : r.tempPassword ? `✓ Contul e gata. Parola temporară: ${r.tempPassword} (dați-o persoanei; o schimbă la prima intrare).` : `✓ ${r.persoana.name} a fost adăugat(ă).`));
+    } catch (ex) { err.replaceChildren(eroare(ex.message)); }
+  };
+  pagina(
+    h('div', { class: 'g-titlu' }, link('← Prima pagină', '/gradinita', 'g-inapoi'), h('h1', {}, '👥 Personalul')),
+    h('div', { class: 'g-continut g-continut-personal' },
+      card('✉️ Invitați o persoană', h('p', { class: 'g-mic' }, 'Persoana primește pe email un link ca să-și aleagă parola, apoi intră în portalul grădiniței. Educatoarele le treceți apoi la grupe, din „🧩 Grupele și educatoarele”.'), f),
+      card(`Conturile grădiniței (${personal.filter((p) => p.active).length})`, h('table', { class: 'g-tabel' },
+        h('tbody', {}, ...personal.map((p) => h('tr', { class: p.active ? '' : 'g-muted' },
+          h('td', {}, h('b', {}, p.name), h('div', { class: 'g-mic' }, p.email)),
+          h('td', {}, p.eticheta, p.active ? (p.last_login_at ? null : h('div', { class: 'g-mic' }, 'Nu a intrat încă')) : h('div', { class: 'g-mic' }, 'Scos din grădiniță')),
+          h('td', { class: 'g-actiuni' }, p.id === stare.eu.user.id ? null : btn(p.active ? 'Scoate' : 'Readu', async () => {
+            if (p.active && !confirm(`Scoateți-l pe ${p.name} din grădiniță? Nu mai poate intra în portal.`)) return;
+            try { await api.put(`/gradinita/${stare.org.id}/personal/${p.id}`, { active: !p.active }); personalPagina(); } catch (ex) { alert(ex.message); }
+          }, 'alb mic')))))))));
+}
+
+// ---------------------------------------------------------------- ajutorul („❔ Cum fac?”)
+async function ajutorPagina() {
+  const { default: articole } = await import('../manual/art-gradinita.js');
+  const rol = stare.info.gradinita.role;
+  const ale = articole.filter((a) => a.roluri.includes(rol) || stare.eu.user.is_superadmin);
+  const fmt = (t) => t.split(/\*\*(.+?)\*\*/g).map((x, i) => (i % 2 ? h('b', {}, x) : x));
+  pagina(
+    h('div', { class: 'g-titlu' }, link('← Prima pagină', '/gradinita', 'g-inapoi'), h('h1', {}, '❔ Cum fac?')),
+    ...ale.map((a) => h('details', { class: 'g-card g-articol', id: a.id }, h('summary', {}, h('b', {}, a.titlu)),
+      a.pasi.length ? h('ol', {}, ...a.pasi.map((p) => h('li', {}, ...fmt(p)))) : null,
+      a.note.length ? h('ul', { class: 'g-note' }, ...a.note.map((p) => h('li', {}, ...fmt(p)))) : null)),
   );
 }
 
