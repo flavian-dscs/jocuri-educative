@@ -124,7 +124,7 @@ aplicația.”
 10. **Ce e nou** (pe versiuni)
 11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
     cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță
-12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), temele pe copil, raportul de seară,
+12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, linkul părinților, pagina părinților de la after-school
 
 ## Unde stau articolele (sursa unică)
@@ -325,6 +325,13 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - 🌙 After-school: **Raportul de seară** (fila grupei): animatorul bifează cum a fost (concentrat la teme, a citit cu plăcere,
   s-a grăbit…), temele notate intră singure, **✨ Scrie propunerea** face 3–5 rânduri, două întrebări pentru drum și
   „🏡 Seara, 10 minute acasă”; animatorul citește și trimite. Familia îl vede pe pagina ei. Numele copiilor nu pleacă la AI.
+- 🎒➜🏠 After-school: **puntea spre acasă**. Fiecare after-school are un cod (de exemplu GHIOZDANUL30) care dă familiei
+  30 de zile de Premium, o singură dată, fără card. Pe pagina părintelui: „📲 Și acasă, în aplicația sKOOLplay” (aplicația
+  gratuită, codul, butonul; fără preț). În aplicația familiei: cardul „🎒 Copilul de la after-school” (copil nou cu clasa de
+  la centru sau unul existent), butonul **🎒 After-school** și ultimul raport de seară la copil, „🎒 Aveți un cod de la un
+  after-school?” la „Planul dumneavoastră”. Administratorul centrului vede doar cifre (familii conectate, aduse, credite:
+  o familie adusă cu abonament plătit = un credit; 10 credite = o lună gratuită din abonamentul centrului). Panoul
+  platformei: tabelul codurilor (zilele, oprirea). Copiii nu văd nimic din toate acestea.
 - 🍲 Grădinița: **Porțiile pentru mâine** (director, secretariat, contabilitate): pe fiecare grupă înscrișii, absențele anunțate
   de părinți și porțiile, plus meniul zilei și porțiile separate pentru alergii (numele copiilor doar la director).
 - 💰 Grădinița: **Hrana pe lună**: regulile puse de grădiniță (tariful pe zi pe program, ce absențe se scad, ora-limită,

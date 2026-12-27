@@ -1,7 +1,8 @@
 // 🧸 Pagina părinților unui copil de la grădiniță (/gradinita/p/<cod>) sau de la after-school (/after-school/p/<cod>):
 // fără cont, cu linkul personal primit de la centru. Familia vede raportul de seară, anunțurile (și confirmă că le-a citit),
 // meniul săptămânii, ce are de plată (doar la grădiniță) și trimite cereri educatoarei sau animatorului: absență, învoire,
-// cine îl ia azi. Nimic de vânzare, nimic despre alți copii.
+// cine îl ia azi. Nimic de vânzare, nimic despre alți copii. La after-school, jos, doar invitația la aplicația gratuită
+// pentru familii, cu codul centrului (zile de Premium, fără preț).
 import { h } from '../ui.js';
 import { api } from './api.js';
 import CUVINTE from './cuvinte.js';
@@ -39,6 +40,7 @@ export async function parinte(app, cod) {
       plata(d),
       cereri(d, cod, reia),
       meniu(d),
+      acasa(d),
       h('p', { class: 'g-mic' }, tx('Linkul acestei pagini e doar pentru familia copilului: nu îl dați mai departe. Dacă l-ați pierdut sau a ajuns la altcineva, cereți grădiniței un link nou.')))));
 }
 
@@ -124,6 +126,17 @@ function teme(d) {
   return card('📚 Temele de azi',
     h('ul', { class: 'g-lista g-teme' }, ...x.map((t) => h('li', {}, h('b', {}, `${t.materie_text}: `), `${t.stare_text}`, t.ajutor ? ` · ${t.ajutor_text.toLowerCase()}` : '', t.nota ? h('div', { class: 'g-mic' }, t.nota) : null))),
     x.some((t) => t.stare === 'acasa' || t.stare === 'partial') ? h('p', { class: 'g-mic' }, 'Ce a rămas „pentru acasă” sau „parțial” se termină acasă, în seara aceasta.') : null);
+}
+
+/** 📲 After-school: invitația la aplicația pentru familii (gratuită), cu codul centrului; fără preț. */
+function acasa(d) {
+  const a = d.acasa;
+  if (!a) return null;
+  return card('📲 Și acasă, în aplicația sKOOLplay',
+    h('p', {}, `Aplicația pentru familii este gratuită. Raportul de seară și anunțurile vin și pe telefon, iar ${d.copil.prenume} are lecții și jocuri pentru clasa lui, de făcut acasă.`),
+    h('p', {}, 'Codul after-school-ului: ', h('b', { class: 'g-cod' }, a.cod), a.demo ? ' (centru demo: codul arată doar cum funcționează)' : ` · ${a.zile} de zile de Premium, o singură dată pe familie, fără card.`),
+    h('a', { class: 'g-btn', href: a.link }, '📲 Deschide aplicația pentru familii'),
+    h('p', { class: 'g-mic' }, 'Linkul leagă copilul de contul dumneavoastră și pune codul singur. Animatorul nu vede nimic din ce face copilul acasă.'));
 }
 
 function plata(d) {

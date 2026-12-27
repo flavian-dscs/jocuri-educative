@@ -199,6 +199,12 @@ async function drumul(c) {
 
 async function porneste() {
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
+  // 🎒 venit de pe pagina after-school-ului („Deschide aplicația pentru familii”): ținem minte copilul până după intrarea în cont
+  const centru = new URLSearchParams(location.search).get('centru');
+  if (centru && /^[A-Za-z0-9_-]{20,40}$/.test(centru)) {
+    try { sessionStorage.setItem(CHEIE_CENTRU, centru); } catch {}
+    history.replaceState(null, '', '/familie');
+  }
   trimiteCoada().catch(() => {});
   try {
     // cererea pornită devreme din pagină (o singură dată); dacă n-a mers, o facem din nou aici
@@ -218,7 +224,7 @@ async function porneste() {
     if (plata === 'ok') return cerePinDacaTrebuie(() => asteaptaPremium(0));
     return cerePinDacaTrebuie(() => zonaParinte('Plata a fost anulată. Nu s-a plătit nimic.'));
   }
-  if (!EU.copii.length) return zonaParinte();
+  if (!EU.copii.length || centruDeLegat()) return cerePinDacaTrebuie(() => zonaParinte());
   // din pagina celor mici (/mici), „👪 Părinte”: direct la zona părintelui (cu PIN, dacă e pus)
   if (new URLSearchParams(location.search).get('zona') === '1') {
     history.replaceState(null, '', '/familie');
@@ -679,6 +685,7 @@ async function zonaParinte(mesajSus) {
         h('div', { class: 'act' },
           h('button', { class: 'btn-mic', onclick: () => promisiuneParinte(c) }, c.promisiune ? `${c.promisiune.emoji} ${c.promisiune.adunate}/${c.promisiune.tinta} ⭐` : '🎁 Promisiunea'),
           h('button', { class: 'btn-mic', onclick: () => raportParinte(c) }, '📊 Săptămâna'),
+          ...(c.centre || []).map((x) => h('a', { class: 'btn-mic', href: x.pagina, target: '_blank', rel: 'noopener', style: { textDecoration: 'none' }, title: `Pagina copilului la ${x.centru}: raportul de seară, temele, anunțurile, cererile` }, '🎒 After-school', x.raport && !x.raport.citit ? h('b', { class: 'f-nr' }, 1) : null)),
           c.scoala ? h('a', { class: 'btn-mic', href: c.scoala.pagina, target: '_blank', rel: 'noopener', style: { textDecoration: 'none' }, title: 'Anunțurile școlii, mesajele cu învățătorul și cererile (învoire, absență, adeverință)' }, '🏫 Școala', c.scoala.noi ? h('b', { class: 'f-nr' }, c.scoala.noi) : null) : null,
           c.rapoarte_anuale ? h('button', { class: 'btn-mic', title: 'Raportul anual de evaluare, trimis de învățător', onclick: () => raportAnualParinte(c) }, '📋 Raportul anual') : null,
           c.en_de_corectat != null ? h('button', { class: 'btn-mic', title: 'Testele de antrenament pentru Evaluarea Națională: rezultatele și corectarea cu baremul', onclick: () => modul('en').then((M) => M.enParinte(c, ctxEn(c))) }, '📝 Evaluarea Națională', c.en_de_corectat ? h('b', { class: 'f-nr' }, c.en_de_corectat) : null) : null,
@@ -689,9 +696,13 @@ async function zonaParinte(mesajSus) {
           h('button', { class: 'btn-mic', onclick: () => setariCopil(c) }, '⚙️ Setări'),
           h('button', { class: 'btn-mic', title: 'Duel live: dumneavoastră pe telefonul dumneavoastră, copilul pe al lui', onclick: () => duelParinteAlege(c) }, `⚔️ ${c.gender === 'F' ? 'Provoac-o' : 'Provoacă-l'} pe ${c.first_name} la duel`),
           c.clasa ? null : h('button', { class: 'btn-mic', onclick: () => leaga.replaceChildren(...legaForm(c.id)) }, '🏫 Leagă de școală'))),
+      ...(c.centre || []).filter((x) => x.raport).map((x) => h('div', { class: 'f-centru-raport' },
+        h('b', {}, `🎒 ${x.centru} · ${dataRo(`${x.raport.zi}T12:00:00Z`)}`), h('p', {}, x.raport.text),
+        x.raport.joc ? h('p', { class: 'f-mic' }, h('b', {}, '🏡 Seara, 10 minute acasă: '), x.raport.joc) : null)),
       leaga);
   });
   const adaugaScoala = h('div', {});
+  const adaugaCentru = h('div', {});
   const cardNotif = card(h('h2', {}, '🔔 Mesaje'), h('p', { class: 'f-mic se-incarca' }, 'Se încarcă…'));
   incarcaMesaje(cardNotif);
   const pref = p.email_pref || 'seara';
@@ -719,10 +730,12 @@ async function zonaParinte(mesajSus) {
   telefon(cardTelefon);
 
   const cardCopii = card(h('h2', {}, `👧👦 Copiii (${EU.copii.length})`), EU.copii.length ? listaCopii : h('p', { class: 'f-sub' }, 'Primul pas: adăugați copilul care învață. 👇'), h('h2', { style: { marginTop: '16px' } }, '+ Copil nou'), copilMesaj, copilForm,
-    h('p', { class: 'f-mic', style: { marginTop: '14px' } }, 'Copilul are deja cont la școală? ', h('button', { class: 'f-link', onclick: () => adaugaScoala.replaceChildren(...legaForm('nou')) }, 'Adaugă-l cu linkul de la învățător')), adaugaScoala);
+    h('p', { class: 'f-mic', style: { marginTop: '14px' } }, 'Copilul are deja cont la școală? ', h('button', { class: 'f-link', onclick: () => adaugaScoala.replaceChildren(...legaForm('nou')) }, 'Adaugă-l cu linkul de la învățător')), adaugaScoala,
+    h('p', { class: 'f-mic' }, 'Merge la un after-school cu sKOOLplay? ', h('button', { class: 'f-link', onclick: () => adaugaCentru.replaceChildren(formCentru()) }, 'Leagă-l cu linkul de la after-school')), adaugaCentru);
   pagina(
     h('div', { class: 'f-bara' }, h('div', { class: 'nume' }, '👪 Zona părintelui', h('small', {}, p.email)), h('div', { class: 'dreapta' }, h('button', { class: 'btn-mic', title: 'Cum fac? Ajutorul aplicației, pas cu pas, cu clipuri', onclick: () => ajutor(() => zonaParinte()) }, '📘 Ajutor'), h('button', { class: 'f-btn', onclick: inchideZona }, 'Gata ✓'))),
     sus,
+    legareCentru(centruDeLegat(), true),
     // părinte nou: întâi adaugă copilul, restul după
     EU.copii.length ? null : cardCopii,
     bannerInstalare(),
@@ -2003,6 +2016,84 @@ function tabelPlanuri() {
       h('tbody', {}, comparatiePlanuri().map(([ce, g, p]) => h('tr', {}, h('th', { scope: 'row' }, ce), h('td', {}, g), h('td', { class: 'premium' }, p))))),
     h('p', { class: 'f-mic' }, 'Un singur abonament pentru toți copiii din familie. Fără reclame în ambele planuri.'));
 }
+// 🎒 Puntea cu after-school-ul: copilul de la centru (linkul de pe bilet sau butonul de pe pagina centrului) și codul centrului
+const CHEIE_CENTRU = 'je_centru';
+function centruDeLegat() {
+  try { return sessionStorage.getItem(CHEIE_CENTRU); } catch { return null; }
+}
+function uitaCentru() {
+  try { sessionStorage.removeItem(CHEIE_CENTRU); } catch {}
+}
+/** Formularul „Leagă-l cu linkul de la after-school”: întâi linkul, apoi confirmarea. */
+function formCentru() {
+  const loc = h('div', {});
+  const f = h('form', { class: 'f-form' },
+    h('label', {}, 'Linkul copilului, primit de la after-school (e și pe bilet)', h('input', { name: 'link', required: true, placeholder: 'https://…/after-school/p/…', autocomplete: 'off' })),
+    h('button', { class: 'f-btn albastru', type: 'submit' }, '🎒 Mai departe'));
+  f.onsubmit = (ev) => {
+    ev.preventDefault();
+    loc.replaceChildren(legareCentru(new FormData(f).get('link'), false));
+  };
+  return h('div', {}, f, loc);
+}
+/** Cardul de legare: al cui e linkul, cu ce copil din cont îl legăm (sau unul nou, cu clasa de la centru). */
+function legareCentru(link, sus) {
+  if (!link) return null;
+  const loc = h('div', {}, h('p', { class: 'f-mic se-incarca' }, 'Se încarcă…'));
+  const gata = () => { if (sus) uitaCentru(); };
+  api('/copii/nou/leaga-centru', { link, doar_verifica: 1 }).then((v) => {
+    const mari = EU.copii.filter((c) => !esteMic(c));
+    const alege = h('div', { class: 'f-alege' },
+      ...mari.map((c, i) => h('label', {}, h('input', { type: 'radio', name: 'cine', value: c.id, checked: i === 0 }), h('span', {}, `Este ${c.first_name}`, h('small', {}, `${CLASE[c.grade]} în aplicație`)))),
+      h('label', {}, h('input', { type: 'radio', name: 'cine', value: 'nou', checked: !mari.length }), h('span', {}, `Adaugă-l pe ${v.copil.prenume} ca un copil nou`, h('small', {}, `cu clasa de la after-school${v.copil.clasa ? ` (${v.copil.clasa})` : ''}`))));
+    const gen = h('div', { class: 'f-gen' }, h('label', {}, h('input', { type: 'radio', name: 'gender', value: 'F' }), '👧 Fată'), h('label', {}, h('input', { type: 'radio', name: 'gender', value: 'M' }), '👦 Băiat'));
+    const err = h('div', {});
+    const f = h('form', { class: 'f-form' }, alege, gen, err,
+      h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', type: 'submit' }, '🔗 Leagă'), sus ? h('button', { class: 'f-btn alb', type: 'button', onclick: () => (uitaCentru(), loc.closest('.f-card')?.remove()) }, 'Nu acum') : null));
+    const arataGen = () => { gen.style.display = new FormData(f).get('cine') === 'nou' ? '' : 'none'; };
+    f.onchange = arataGen;
+    arataGen();
+    f.onsubmit = async (ev) => {
+      ev.preventDefault();
+      const d = new FormData(f);
+      const cine = d.get('cine');
+      const btn = f.querySelector('button[type=submit]');
+      btn.disabled = true;
+      try {
+        const r = await api(`/copii/${cine}/leaga-centru`, { link, gender: d.get('gender') || undefined });
+        gata();
+        zonaParinte(`🎒 Gata! ${r.copil.first_name} e legat${r.copil.gender === 'F' ? 'ă' : ''} de ${r.centru}: raportul de seară apare la copil, în zona părintelui.`
+          + (r.premium ? ` 🎁 Cu codul after-school-ului ați primit ${r.premium.zile} de zile de Premium, până pe ${dataRo(r.premium.premium_until)}. Fără card: la final nu se plătește nimic.` : ''));
+      } catch (e) {
+        btn.disabled = false;
+        err.replaceChildren(eroare(e.message));
+      }
+    };
+    loc.replaceChildren(...[
+      h('p', {}, `Linkul este pentru ${v.copil.prenume}${v.copil.initiala ? ` ${v.copil.initiala}.` : ''}${v.copil.clasa ? `, ${v.copil.clasa}` : ''}, ${v.copil.grupa || 'after-school'} · ${v.copil.centru}.`),
+      v.zile ? h('p', { class: 'f-ok' }, `🎁 La legare primiți și ${v.zile} de zile de Premium din partea after-school-ului, fără card.`) : null,
+      h('p', { class: 'f-mic' }, 'Legarea nu mută nimic: after-school-ul nu vede ce face copilul acasă, iar dumneavoastră vedeți aici raportul de seară și pagina copilului de la after-school.'),
+      f].filter(Boolean));
+  }).catch((e) => loc.replaceChildren(...[eroare(e.message), sus ? h('button', { class: 'f-btn alb', onclick: () => (uitaCentru(), loc.closest('.f-card')?.remove()) }, 'Închide') : null].filter(Boolean)));
+  return sus ? card(h('h2', {}, '🎒 Copilul de la after-school'), loc) : loc;
+}
+/** „Aveți un cod de la un after-school?”: zile de Premium, o singură dată pe familie. */
+function formCodCentru(greseala) {
+  const f = h('form', { class: 'f-form' },
+    h('label', {}, 'Codul primit de la after-school', h('input', { name: 'cod', required: true, maxLength: 24, autocomplete: 'off', autocapitalize: 'characters' })),
+    h('button', { class: 'f-btn alb', type: 'submit' }, 'Folosește codul'));
+  f.onsubmit = async (ev) => {
+    ev.preventDefault();
+    try {
+      const r = await api('/plan/cod', { cod: new FormData(f).get('cod') });
+      zonaParinte(`🎁 Codul de la ${r.centru} a mers: Premium e activ până pe ${dataRo(r.premium_until)}. Fără card: la final nu se plătește nimic.`);
+    } catch (e) {
+      greseala(e);
+    }
+  };
+  return h('details', { class: 'f-cod-centru' }, h('summary', { class: 'f-mic' }, '🎒 Aveți un cod de la un after-school?'), f);
+}
+
 function cardPlan() {
   const p = EU.parinte;
   const pl = p.plan;
@@ -2092,7 +2183,7 @@ function cardPlan() {
     ];
   }
   if (!p.premium) carligPremium('card_plan'); // 📊 cardul văzut de o familie fără Premium
-  return card(h('h2', { id: 'f-planul' }, '⭐ Planul dumneavoastră'), mesaj, ...continut);
+  return card(h('h2', { id: 'f-planul' }, '⭐ Planul dumneavoastră'), mesaj, ...continut, pl.abonament ? null : formCodCentru(greseala));
 }
 
 /** Cardul „Notificări pe telefon”: pornirea pe acest telefon, mesaje după lecții și mementoul zilnic al copiilor. */

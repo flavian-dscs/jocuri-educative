@@ -182,8 +182,26 @@ function acasa() {
         ? card('📅 Prezența pe lună, pentru hrană', h('p', { class: 'g-mic' }, 'Alegeți grupa: vedeți tabelul de lucru al lunii, de tipărit sau pentru Excel.'), h('div', { class: 'g-scurtaturi' }, ...(info.toate_grupele || []).map((x) => link(x.nume, `${B}/luna/${x.id}`))))
         : card('🧩 Nicio grupă încă', h('p', {}, roleAdmin() ? t('Începeți cu grupele: apăsați „🧩 Grupele și educatoarele”, faceți grupele și alegeți educatoarele. Apoi adăugați copiii, cu mâna sau din Excel.') : t('Directorul nu v-a trecut încă la o grupă. Când o face, grupa apare aici.'))),
     stare.info.poate.anunt_toata ? anuntToata() : null,
+    AS && stare.info.poate.personal ? familiiAcasa() : null,
     stare.eu.user.is_superadmin ? cardDemo() : null,
   );
+}
+
+/** 📲 After-school: codul centrului pentru aplicația de acasă și cifrele (fără nume, fără cine plătește). */
+function familiiAcasa() {
+  const loc = card('📲 Familiile acasă, în aplicația sKOOLplay', h('p', { class: 'g-mic' }, 'Se încarcă…'));
+  api.get(`${B}/${stare.org.id}/familii`).then((x) => {
+    if (!x) return loc.remove();
+    pune(loc, h('h2', {}, '📲 Familiile acasă, în aplicația sKOOLplay'),
+      h('p', {}, 'Codul after-school-ului: ', h('b', { class: 'g-cod' }, x.cod), x.activ ? ` · ${x.zile} de zile de Premium pentru fiecare familie nouă, o singură dată.` : ' · oprit deocamdată.'),
+      h('p', { class: 'g-mic' }, 'Codul și butonul către aplicație apar singure pe pagina fiecărui părinte. Copiii nu văd nimic din toate acestea.'),
+      h('div', { class: 'g-cifre' },
+        h('div', {}, h('b', {}, x.conectate), h('span', {}, x.conectate === 1 ? 'familie conectată' : 'familii conectate')),
+        h('div', {}, h('b', {}, x.aduse), h('span', {}, 'familii venite prin after-school')),
+        h('div', {}, h('b', {}, x.credite), h('span', {}, x.credite === 1 ? 'credit' : 'credite'))),
+      h('p', { class: 'g-mic' }, `Un credit = o familie venită prin after-school care are abonament Premium. ${x.credite_pe_luna} credite = o lună gratuită din abonamentul after-school-ului${x.luni_gratuite ? `: până acum, ${x.luni_gratuite} ${x.luni_gratuite === 1 ? 'lună' : 'luni'}` : ''}. Nu vedeți cine sunt familiile și nici cine plătește.`));
+  }).catch(() => loc.remove());
+  return loc;
 }
 
 // 🗂️ Biroul și contabilitatea (registrul, pontajul, ALOP, CAB, OPME, Forexebug, EduSAL) sunt aceleași ca la școală:

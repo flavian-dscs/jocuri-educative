@@ -39,6 +39,7 @@ const PRODUSE = { scoala: '🏫 Școala (portalul profesorilor)', familie: '👪
 const CARLIGE = {
   timp_gata: 'Fereastra „Vrei să petreci mai mult timp?” (s-au terminat minutele gratuite)',
   card_plan: 'Cardul „⭐ Planul dumneavoastră” din zona părintelui',
+  centru_cod: 'Cod sau link de la un centru (after-school) folosit în aplicația pentru familii',
   mici_setari: 'Cardul Premium din setările celor mici (3–6 ani)',
   mici_noapte: 'Povestea de noapte refuzată (cei mici, fără Premium)',
   plata: 'A început plata (a ales lunar sau anual)',

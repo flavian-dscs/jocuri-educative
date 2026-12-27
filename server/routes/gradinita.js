@@ -12,6 +12,7 @@ const Produse = require('../produse');
 const G = require('../gradinita');
 const H = require('../gradinita-hrana');
 const S = require('../gradinita-seara');
+const CC = require('../centru-cod'); // 🎒➜🏠 codul centrului și familiile conectate
 const A = require('../after-school');
 
 function faRuter(tip = 'gradinita') {
@@ -33,7 +34,7 @@ function copilParinte(req) {
 }
 router.get('/p/:cod', (req, res) => {
   const c = copilParinte(req);
-  res.json({ ...G.paginaParinte(c), plata: AS ? null : H.plataParinte(c), seara: S.pentruParinte(c), preluare: AS ? A.pentruParinte(c) : null }); // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 doar la after-school
+  res.json({ ...G.paginaParinte(c), plata: AS ? null : H.plataParinte(c), seara: S.pentruParinte(c), preluare: AS ? A.pentruParinte(c) : null, acasa: AS ? CC.pentruParinte(c) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 doar la after-school
 });
 router.post('/p/:cod/seara/:id/citit', (req, res) => {
   S.citit(copilParinte(req), req.params.id);
@@ -252,6 +253,11 @@ router.get('/:orgId/grupe/:gid/prezenta-luna', (req, res) => {
 
 // ---------------------------------------------------------------- 🚪 sosirea și plecarea, 📚 temele (doar after-school)
 if (AS) {
+  // 🎒➜🏠 codul centrului și familiile conectate în aplicația pentru acasă: doar cifre, doar pentru conducere
+  router.get('/:orgId/familii', (req, res) => {
+    if (!G.eConducere(req.gradinita)) throw new HttpError(403, 'Cifrele familiilor le vede administratorul.');
+    res.json(CC.pentruCentru({ id: req.gradinita.id, name: req.gradinita.name, type: 'after_school' }));
+  });
   router.get('/:orgId/grupe/:gid/preluare', (req, res) => {
     const gr = G.grupa(req.user, req.gradinita, req.params.gid);
     res.json(A.ziua(gr, G.eData(req.query.zi) ? req.query.zi : G.azi()));

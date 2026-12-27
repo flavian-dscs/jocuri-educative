@@ -411,7 +411,38 @@ function familiiCard() {
     );
   }
   raportari().catch(() => {});
-  return card('👪 Familii (aplicația pentru acasă)', h('div', {}, body, disc, push, rap));
+  // 🎒 codurile after-school-urilor: zilele de Premium pe care le dau familiilor și creditele fiecărui centru
+  const coduri = h('div', { style: { marginTop: '14px' } });
+  async function centre() {
+    const { coduri: l, credite_pe_luna } = await api.get('/platform/coduri-centre');
+    if (!l.length) return coduri.replaceChildren();
+    const schimba = async (k, b) => {
+      try {
+        await api.put(`/platform/coduri-centre/${encodeURIComponent(k.cod)}`, b);
+        toast(`Codul ${k.cod} a fost schimbat.`);
+        centre();
+      } catch (e) { toast(e.message); }
+    };
+    coduri.replaceChildren(
+      h('b', {}, '🎒 Codurile after-school-urilor'),
+      h('p', { class: 'muted small' }, `Codul dă familiei zile de Premium, o singură dată, fără card. Un credit = o familie venită prin centru care are abonament plătit; ${credite_pe_luna} credite = o lună gratuită din abonamentul centrului.`),
+      table(
+        [
+          { label: 'Centrul', render: (k) => h('div', {}, h('b', {}, k.centru), k.demo ? h('div', { class: 'muted small' }, 'demo: codul nu dă zile') : null) },
+          { label: 'Codul', render: (k) => h('code', {}, k.cod) },
+          { label: 'Zile', class: 'num', render: (k) => k.zile },
+          { label: 'Familii', render: (k) => h('div', { class: 'small' }, `${k.conectate} conectate · ${k.aduse} aduse · ${k.coduri} coduri folosite`) },
+          { label: 'Credite', class: 'num', render: (k) => `${k.credite}${k.luni_gratuite ? ` (${k.luni_gratuite} luni)` : ''}` },
+          { label: '', render: (k) => h('div', { class: 'actions' },
+            h('button', { class: 'btn btn-sm', onclick: () => { const z = prompt(`Câte zile de Premium dă codul ${k.cod}? (7–90)`, String(k.zile)); if (z) schimba(k, { zile: Number(z) }); } }, 'Zilele'),
+            h('button', { class: 'btn btn-sm', onclick: () => schimba(k, { activ: !k.activ }) }, k.activ ? 'Oprește' : 'Pornește')) },
+        ],
+        l,
+      ),
+    );
+  }
+  centre().catch(() => {});
+  return card('👪 Familii (aplicația pentru acasă)', h('div', {}, body, disc, push, rap, coduri));
 }
 
 export async function orgs() {

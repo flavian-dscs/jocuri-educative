@@ -373,6 +373,27 @@ export default [
     ],
   },
   {
+    id: 'familie-after-school',
+    titlu: 'Cum leg copilul de after-school și cum folosesc codul primit de acolo?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'after school afterschool centru leaga link bilet cod centru premium gratuit zile raport seara animator',
+    pasi: [
+      'Pe pagina copilului de la after-school (linkul de pe bilet), jos, la „📲 Și acasă, în aplicația sKOOLplay”, apăsați „📲 Deschide aplicația pentru familii”.',
+      'Intrați în cont sau faceți unul nou, apoi scrieți PIN-ul.',
+      'În zona părintelui apare cardul „🎒 Copilul de la after-school”: verificați prenumele, clasa și grupa.',
+      'Alegeți „Este …” pentru un copil care are deja profil acasă, sau „Adaugă-l … ca un copil nou” (cu clasa de la after-school) și alegeți **👧 Fată** sau **👦 Băiat**.',
+      'Apăsați **🔗 Leagă**.',
+    ],
+    note: [
+      'La prima legare, familia primește zilele de Premium ale after-school-ului (de obicei 30), o singură dată, fără card. La final nu se plătește nimic: contul trece singur pe planul gratuit.',
+      'Fără butonul de pe pagina centrului: în zona părintelui, sub „+ Copil nou”, apăsați **Leagă-l cu linkul de la after-school** și lipiți linkul de pe bilet.',
+      'Aveți doar codul (de exemplu GHIOZDANUL30)? La „⭐ Planul dumneavoastră”, deschideți „🎒 Aveți un cod de la un after-school?”, scrieți codul și apăsați **Folosește codul**.',
+      'După legare, la copil apar butonul **🎒 After-school** (pagina copilului de la centru) și ultimul raport de seară, cu „🏡 Seara, 10 minute acasă”.',
+      'After-school-ul nu vede nimic din ce face copilul în aplicație și nici dacă aveți Premium.',
+    ],
+  },
+  {
     id: 'familie-mesaje',
     titlu: 'Cum aflu ce face copilul: mesaje, emailuri și notificări pe telefon?',
     roluri: ['parinte'],

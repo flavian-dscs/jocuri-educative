@@ -290,6 +290,8 @@ function copilOut(s) {
     en_de_corectat: require('../en-acasa').clasaEn(s) ? require('../en-acasa').deCorectat(s.id) : null,
     // 🏫 legătura cu școala (anunțuri, mesaje, cereri): doar pentru copiii dintr-o clasă, în zona părintelui
     scoala: cls && s.parent_token ? { pagina: `/parinte/${s.parent_token}#scoala`, noi: require('./legatura').noiFamilie(s) } : null,
+    // 🎒 centrele (after-school) de care e legat copilul: raportul de seară și pagina centrului, în zona părintelui
+    centre: require('../centru-cod').pentruCopil(s.id),
   };
 }
 router.get('/eu', (req, res) => {
@@ -346,6 +348,15 @@ router.post('/copii/:id/leaga', (req, res) => {
   if (org?.type !== 'familie') throw new HttpError(400, 'Acest copil este deja legat de o clasă.');
   F.unesteCopii(s, scoala);
   res.json({ copil: copilOut(one('SELECT * FROM students WHERE id = ?', scoala.id)), unit: true });
+});
+
+/** 🎒 Legătura cu after-school-ul: linkul copilului de la centru (de pe bilet). Prima dată aduce și zilele de Premium ale centrului. */
+router.post('/copii/:id/leaga-centru', (req, res) => {
+  const p = zonaParinte(req);
+  const r = require('../centru-cod').leaga(p, req.params.id, req.body || {}, F.copilNou);
+  if (req.body?.doar_verifica) return res.json(r);
+  if (r.premium) require('../statistici').premium(p.id, 'centru_cod', 'apasat');
+  res.status(req.params.id === 'nou' ? 201 : 200).json({ ...r, copil: copilOut(one('SELECT * FROM students WHERE id = ?', r.student_id)) });
 });
 
 // ---------- drumul ----------
@@ -823,6 +834,13 @@ router.post('/plan/proba', (req, res) => {
   const pana = Pl.incepeProba(p);
   if (!pana) throw new HttpError(409, 'Ați folosit deja cele 7 zile gratuite.');
   res.json({ premium_until: pana });
+});
+// 🎒 codul primit de la un centru (after-school): zile de Premium, o singură dată pe familie, fără card
+router.post('/plan/cod', (req, res) => {
+  const p = zonaParinte(req);
+  const r = require('../centru-cod').aplica(p, req.body?.cod);
+  require('../statistici').premium(p.id, 'centru_cod', 'apasat');
+  res.json(r);
 });
 router.post('/plan/plata', async (req, res) => {
   const p = zonaParinte(req);

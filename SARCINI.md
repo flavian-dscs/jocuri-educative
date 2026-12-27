@@ -102,7 +102,13 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
     (concentrat la teme, a citit cu plăcere, s-a grăbit, a avut nevoie de o pauză…), temele notate intră singure în propunere,
     două întrebări pentru drum și „🏡 Seara, 10 minute acasă” (activități fără ecran, separate pentru CP–II și III–IV). AI-ul e
     modelul ieftin al centrelor; fără nume, fără note și comparații; animatorul citește și trimite. Fără cheie: șablon.
-  - [ ] AS5. Puntea spre acasă: codul centrului → credite (reducere la abonamentul centrului).
+  - [x] AS5. Puntea spre acasă: codul centrului (zile de Premium pentru familie, o singură dată, fără Stripe), legarea copilului
+    de la centru în aplicația familiei (cardul cu raportul de seară), cifrele și creditele pentru administratorul centrului,
+    tabelul codurilor în panoul platformei. Decizii luate de mine: **30 de zile** implicit (7–90 din panou); codul centrului
+    demo începe cu DEMO și nu dă zile; doar after-school-ul are cod (grădinițele de stat nu); un credit = o familie adusă cu
+    abonament plătit. **De confirmat de Flavian: 10 credite = o lună gratuită** (`CREDITE_PE_LUNA` în `server/centru-cod.js`).
+    Rămân pentru mai târziu: reducerea în procente prin Stripe, notificările „centru” pe email și telefon, „Continuați acasă”
+    cu lecția potrivită temei de la after-school.
 - [ ] C. Grădinița privată (setarea „privat”), D. jocurile „după teme” și codurile de la centru, E. situația lunară de plată.
 
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)

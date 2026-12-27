@@ -432,6 +432,13 @@ router.put('/familii/:id/premium', (req, res) => {
 });
 
 // „Ce discutați cu copilul”: ideile scrise cu AI, o dată pe lecție
+// 🎒➜🏠 codurile centrelor (after-school): zilele de Premium, familiile aduse și creditele fiecărui centru
+router.get('/coduri-centre', (_req, res) => res.json({ coduri: require('../centru-cod').lista(), credite_pe_luna: require('../centru-cod').CREDITE_PE_LUNA }));
+router.put('/coduri-centre/:cod', (req, res) => {
+  const c = require('../centru-cod').schimba(req.params.cod, req.body || {});
+  log(req.user.id, null, 'cod de centru schimbat', { cod: c.cod, zile: c.zile, activ: !!c.activ });
+  res.json({ cod: c });
+});
 router.get('/discutii', (_req, res) => res.json(require('../discutii').stareLot()));
 router.post('/discutii/genereaza', (req, res) => {
   const D = require('../discutii');

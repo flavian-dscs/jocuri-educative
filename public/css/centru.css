@@ -146,3 +146,10 @@ details.g-card[open] > summary { margin-bottom: 8px; }
   .g-pagina { padding: 0; max-width: none; }
   .g-bilete { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* 📲 codul centrului pentru aplicația de acasă (pagina părintelui de la after-school) */
+.g-cod { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: .06em; background: #f3f0ff; padding: 2px 8px; border-radius: 6px; }
+.g-cifre { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin: 10px 0; }
+.g-cifre > div { background: #f8f7ff; border: 1px solid #e9e5ff; border-radius: 12px; padding: 10px 12px; display: flex; flex-direction: column; }
+.g-cifre b { font-size: 1.6rem; }
+.g-cifre span { font-size: .9rem; color: #555; }
