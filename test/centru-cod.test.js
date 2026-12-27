@@ -84,6 +84,10 @@ test('puntea spre acasă: codul, legarea, cardul din contul familiei, cifrele ce
     assert.equal((await f('POST', '/plan/cod', { cod: 'ghiozdanul30' })).status, 409, 'o singură dată pe familie');
     // cardul centrului, în contul familiei
     const eu = (await f('GET', '/eu')).body;
+    assert.equal(eu.parinte.plan.cod_centru, true, 'formularul codului apare cât e pornit after-school-ul');
+    Produse.seteaza('after_school', false);
+    assert.equal((await f('GET', '/eu')).body.parinte.plan.cod_centru, false, 'oprit: familia nu vede formularul');
+    Produse.seteaza('after_school', true);
     assert.deepEqual(eu.copii[0].centre, [{ centru: 'After-school Ghiozdanul vesel', grupa: 'Grupa III–IV', pagina: `/after-school/p/${tokenAna}`, raport: { zi: G.azi(), text: 'Ana a lucrat concentrat.', joc: 'Citiți 10 minute.', citit: false } }]);
 
     // o altă familie: codul scris de mână; codul demo nu dă zile; cod greșit

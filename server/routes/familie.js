@@ -299,7 +299,7 @@ router.get('/eu', (req, res) => {
   const p = req.parinte;
   const copii = all('SELECT s.*, f.memento_ora FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ? AND s.active = 1 ORDER BY f.created_at', p.id);
   res.json({
-    parinte: { name: p.name, email: p.email, premium: F.premium(p.id), premium_until: p.premium_until, are_pin: !!p.pin_hash, are_parola: !!p.password_hash, email_pref: p.email_pref, push_lectii: !!p.push_lectii, telefoane: P.abonamente(p.id), plan: Pl.stare(p) },
+    parinte: { name: p.name, email: p.email, premium: F.premium(p.id), premium_until: p.premium_until, are_pin: !!p.pin_hash, are_parola: !!p.password_hash, email_pref: p.email_pref, push_lectii: !!p.push_lectii, telefoane: P.abonamente(p.id), plan: { ...Pl.stare(p), cod_centru: Produse.pornit('after_school') } },
     necitite: N.necitite(p.id),
     cereri_prieteni: C.cereriNoi(p.id),
     zona: zonaDeschisa(p),

@@ -250,6 +250,10 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   În portal văd „🏫 Intrați din contul școlii coordonatoare” și „🗂️ Biroul școlii coordonatoare”. Legătura o desface oricare
   director; demo doar cu demo (grădinița demo e structura școlii demo). Articole noi: `gradinita-scoala-coordonatoare`
   (manualul grădiniței) și `birou-structuri-gradinita` (manualul biroului școlii).
+- 🎒 În aplicația pentru familii, formularul „Codul primit de la after-school” (la „⭐ Planul dumneavoastră”) apare doar cât
+  after-school-ul e pornit (pe live e oprit, deci familiile nu-l văd).
+- „Ce e nou” în manualul școlii (NOUTATI v135): manualele separate și grădinițele-structură (deocamdată în școala demo).
+  Restul (grădinița, after-school-ul, Acasă 3–6 ani) e oprit pe live din comutatoare și nu apare școlilor.
 - **🎲 Jocul „după teme” (after-school)**: fila nouă a grupei. Echipe (2–4: 🦊 Vulpițele, 🦉 Bufnițele, 🐻 Ursuleții,
   🐝 Albinuțele), 15 minute pe tabletă; la fiecare rând animatorul atinge clasa copilului care răspunde, iar întrebarea e de clasa
   lui (din lecțiile animate, pe materiile temelor notate azi; altfel matematică și română; sau aleasă de animator). Răspunsul bun

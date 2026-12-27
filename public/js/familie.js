@@ -2183,7 +2183,7 @@ function cardPlan() {
     ];
   }
   if (!p.premium) carligPremium('card_plan'); // 📊 cardul văzut de o familie fără Premium
-  return card(h('h2', { id: 'f-planul' }, '⭐ Planul dumneavoastră'), mesaj, ...continut, pl.abonament ? null : formCodCentru(greseala));
+  return card(h('h2', { id: 'f-planul' }, '⭐ Planul dumneavoastră'), mesaj, ...continut, pl.abonament || !pl.cod_centru ? null : formCodCentru(greseala)); // codul apare doar cât e pornit after-school-ul
 }
 
 /** Cardul „Notificări pe telefon”: pornirea pe acest telefon, mesaje după lecții și mementoul zilnic al copiilor. */

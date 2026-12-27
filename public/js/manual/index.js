@@ -17,6 +17,13 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 135,
+    puncte: [
+      '📘 **Manualul aplicației are acum trei părți separate**: școala, aplicația pentru familii și grădinița. Aici găsiți doar ce privește școala; părinții au manualul lor în aplicația pentru acasă. Butonul „❔ Cum fac?” și Kooli răspund din manualul locului în care sunteți. Un articol nou vă spune unde găsesc părinții ajutorul.',
+      '🧸 **Grădinițele-structură** (în **🗂️ Biroul școlii**, deocamdată în școala demo): directorul leagă de școală o grădiniță arondată, cu codul primit de la directorul grădiniței. Apoi directorul, secretariatul și contabilitatea școlii intră în portalul grădiniței din contul lor, fără conturi noi.',
+    ],
+  },
+  {
     versiune: 134,
     puncte: [
       '❓ **Întrebări pentru clasa pregătitoare**: în **❓ Întrebări**, la **Clasa**, alegeți acum și **Clasa pregătitoare**, cu lecțiile CP. Întrebările apar în jocurile clasei.',
