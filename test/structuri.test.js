@@ -117,9 +117,14 @@ test('grădinița-structură: codul, legarea din biroul școlii, accesul oamenil
     const cod2 = (await dirG('GET', `/api/gradinita/${grad}/scoala`)).body.cod;
     assert.notEqual(cod2, cod);
     assert.equal((await dirS('POST', `/api/orgs/${scoala}/structuri`, { cod: cod2 })).status, 201);
+    assert.equal((await dirG('PUT', `/api/gradinita/${grad}/setari`, { privat: true })).status, 409, 'o structură nu devine privată');
+    assert.equal((await secS('PUT', `/api/gradinita/${grad}/setari`, { privat: true })).status, 403);
     assert.equal((await dirG('DELETE', `/api/gradinita/${grad}/scoala`)).status, 200);
     assert.deepEqual((await ctS('GET', `/api/orgs/${scoala}/structuri`)).body.structuri, []);
 
+    // o grădiniță privată nu se leagă
+    const priv = Number(run("INSERT INTO organizations (name, type, privat) VALUES ('Grădinița Piticot', 'gradinita', 1)").lastInsertRowid);
+    assert.equal((await dirS('POST', `/api/orgs/${scoala}/structuri`, { cod: require('../server/structuri').codLegare(priv) })).status, 400);
     // demo doar cu demo; comutatorul oprit ascunde totul în biroul școlii
     const demoG = Number(run("INSERT INTO organizations (name, type, demo) VALUES ('Grădinița demo', 'gradinita', 1)").lastInsertRowid);
     const codDemo = require('../server/structuri').codLegare(demoG);

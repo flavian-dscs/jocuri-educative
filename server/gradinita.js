@@ -131,6 +131,9 @@ for (const [col, def] of [['clasa', 'INTEGER'], ['scoala', "TEXT NOT NULL DEFAUL
   if (!db.prepare('PRAGMA table_info(gr_copii)').all().some((c) => c.name === col)) db.exec(`ALTER TABLE gr_copii ADD COLUMN ${col} ${def}`);
 }
 
+// 🏡 grădinița privată (organizations.privat = 1): fără biroul bugetar și fără legătura cu o școală; plata lunară cu taxa
+if (!db.prepare('PRAGMA table_info(organizations)').all().some((c) => c.name === 'privat')) db.exec('ALTER TABLE organizations ADD COLUMN privat INTEGER NOT NULL DEFAULT 0');
+
 // ---------------------------------------------------------------- liste fixe
 const NIVELURI = { mica: 'Grupa mică', mijlocie: 'Grupa mijlocie', mare: 'Grupa mare', combinata: 'Grupă combinată' };
 const PROGRAME = { normal: 'Program normal', prelungit: 'Program prelungit', saptamanal: 'Program săptămânal' };
@@ -188,7 +191,7 @@ function prinScoala(user) {
 /** Grădinița cu acest id, dacă utilizatorul are acces la ea (altfel 404/403). */
 function accesGradinita(user, orgId, tip = 'gradinita') {
   const t = tipValid(tip);
-  const o = one('SELECT id, name, city, county, demo, type FROM organizations WHERE id = ? AND type = ? AND active = 1', orgId, t);
+  const o = one('SELECT id, name, city, county, demo, type, privat FROM organizations WHERE id = ? AND type = ? AND active = 1', orgId, t);
   if (!o) throw new HttpError(404, t === 'after_school' ? 'After-school-ul nu există.' : 'Grădinița nu există.');
   if (user.is_superadmin) return { ...o, tip: t, role: 'director' };
   const m = one('SELECT role FROM org_members WHERE org_id = ? AND user_id = ? AND active = 1', orgId, user.id);

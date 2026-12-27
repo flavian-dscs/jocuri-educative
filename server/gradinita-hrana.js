@@ -10,6 +10,8 @@
 // Calculul (contribuția se plătește în avans, pe luna care începe):
 //   de plată în luna L = zilele de grădiniță din L × tariful − zilele absente din L-1 (după regulă) × tariful lui L-1,
 //   apoi scutirea (procent, pusă de grădiniță). Un rezultat negativ rămâne în favoarea familiei.
+// 🏡 La grădinița privată (organizations.privat) se adună și taxa lunară a programului: (masa − report + taxa) × (100 − reducere) %.
+//   La stat taxa e 0, deci calculul nu se schimbă.
 const { all, one, run, tx } = require('./db');
 const { db } = require('./db');
 const { HttpError } = require('./auth');
@@ -73,12 +75,18 @@ CREATE TABLE IF NOT EXISTS gr_hrana_plata (
 CREATE INDEX IF NOT EXISTS idx_gr_hrana_plata ON gr_hrana_plata(org_id, luna);
 `);
 
+// 🏡 taxa lunară (doar la grădinița privată), pe program, în bani
+for (const [t, c] of [['gr_hrana_setari', 'taxa_normal'], ['gr_hrana_setari', 'taxa_prelungit'], ['gr_hrana_setari', 'taxa_saptamanal'], ['gr_hrana_plata', 'taxa']]) {
+  if (!db.prepare(`PRAGMA table_info(${t})`).all().some((x) => x.name === c)) db.exec(`ALTER TABLE ${t} ADD COLUMN ${c} INTEGER NOT NULL DEFAULT 0`);
+}
+
 const REGULI_REPORT = {
   anuntate: 'Se reportează zilele de absență anunțate de familie la timp (cererea de absență sau de învoire).',
   toate: 'Se reportează toate zilele de absență.',
   niciuna: 'Zilele de absență nu se reportează.',
 };
 const PROGRAM_TARIF = { normal: 'tarif_normal', prelungit: 'tarif_prelungit', saptamanal: 'tarif_saptamanal' };
+const PROGRAM_TAXA = { normal: 'taxa_normal', prelungit: 'taxa_prelungit', saptamanal: 'taxa_saptamanal' };
 
 // ---------------------------------------------------------------- unelte
 const eLuna = (l) => /^\d{4}-(0[1-9]|1[0-2])$/.test(String(l || ''));
@@ -104,11 +112,18 @@ function bani(v) {
   return Math.round(Number(s) * 100);
 }
 
+/** O sumă lunară: „1.800” și „1 800” sunt 1.800 lei (punctul desparte miile), „1800,50” are bani. */
+function baniMari(v) {
+  const t = String(v ?? '').trim().replace(/\s/g, '');
+  return /^\d{1,3}(\.\d{3})+(,\d{1,2})?$/.test(t) ? bani(t.replace(/\./g, '')) : bani(t);
+}
+
 // ---------------------------------------------------------------- setările
 function setari(orgId) {
   const s = one('SELECT * FROM gr_hrana_setari WHERE org_id = ?', orgId);
   return {
     tarif_normal: s?.tarif_normal || 0, tarif_prelungit: s?.tarif_prelungit || 0, tarif_saptamanal: s?.tarif_saptamanal || 0,
+    taxa_normal: s?.taxa_normal || 0, taxa_prelungit: s?.taxa_prelungit || 0, taxa_saptamanal: s?.taxa_saptamanal || 0,
     report: s?.report || 'anuntate', ora_limita: s?.ora_limita || '09:00', nota: s?.nota || '', salvate: !!s,
   };
 }
@@ -119,6 +134,11 @@ function salveazaSetari(user, orgId, b) {
     if (x == null || x > 20000) throw new HttpError(400, 'Scrieți tariful pe zi în lei (de exemplu 18,50).');
     v[k] = x;
   }
+  for (const k of Object.values(PROGRAM_TAXA)) { // la stat câmpurile nu apar: rămân 0
+    const x = b[k] === '' || b[k] == null ? 0 : baniMari(b[k]);
+    if (x == null) throw new HttpError(400, 'Scrieți taxa lunară în lei (de exemplu 1.800 sau 1800).');
+    v[k] = x;
+  }
   const report = REGULI_REPORT[b.report] ? b.report : 'anuntate';
   const ora = /^([01]\d|2[0-3]):[0-5]\d$/.test(String(b.ora_limita || '')) ? b.ora_limita : '09:00';
   run(`INSERT INTO gr_hrana_setari (org_id, tarif_normal, tarif_prelungit, tarif_saptamanal, report, ora_limita, nota, actualizat_de, actualizat_la)
@@ -127,6 +147,7 @@ function salveazaSetari(user, orgId, b) {
          tarif_saptamanal = excluded.tarif_saptamanal, report = excluded.report, ora_limita = excluded.ora_limita, nota = excluded.nota,
          actualizat_de = excluded.actualizat_de, actualizat_la = excluded.actualizat_la`,
   orgId, v.tarif_normal, v.tarif_prelungit, v.tarif_saptamanal, report, ora, G.curat(b.nota, 300), user.id);
+  run('UPDATE gr_hrana_setari SET taxa_normal = ?, taxa_prelungit = ?, taxa_saptamanal = ? WHERE org_id = ?', v.taxa_normal, v.taxa_prelungit, v.taxa_saptamanal, orgId);
   return setari(orgId);
 }
 
@@ -243,7 +264,7 @@ function calculLuna(g, luna) {
   const { zile, libere } = zileGradinita(g.id, luna);
   const inch = inchisa(g.id, luna);
   const anterioara = lunaPlus(luna, -1);
-  const baza = { luna, anterioara, setari: s, regula_text: REGULI_REPORT[s.report], zile: zile.length, libere, luna_curenta: G.azi().slice(0, 7) };
+  const baza = { luna, anterioara, setari: s, privat: !!g.privat, regula_text: REGULI_REPORT[s.report], zile: zile.length, libere, luna_curenta: G.azi().slice(0, 7) };
   if (inch) {
     const randuri = all('SELECT p.*, c.activ FROM gr_hrana_plata p LEFT JOIN gr_copii c ON c.id = p.copil_id WHERE p.org_id = ? AND p.luna = ? ORDER BY p.grupa, p.copil', g.id, luna);
     return { ...baza, inchisa: { la: inch.inchis_la, de: inch.de_cine || '', nota: inch.nota }, randuri: randuri.map(randOut), totaluri: totaluri(randuri) };
@@ -257,7 +278,8 @@ function calculLuna(g, luna) {
   const randuri = [];
   for (const c of copii) {
     const tarif = s[PROGRAM_TARIF[c.program]] || 0;
-    if (!tarif) continue; // programul grupei nu are hrană plătită
+    const taxa = g.privat ? s[PROGRAM_TAXA[c.program]] || 0 : 0;
+    if (!tarif && !taxa) continue; // programul grupei nu are nimic de plată
     const z = c.zile_corectate ?? zile.length;
     const rz = report.get(c.id) || 0;
     const tarifAnt = rz ? tarifulLunii(g.id, anterioara, c.id, c.program, s) : 0;
@@ -265,17 +287,18 @@ function calculLuna(g, luna) {
     const rb = rz * tarifAnt;
     const scutire = c.scutire || 0;
     randuri.push({
-      copil_id: c.id, copil: `${c.prenume} ${c.nume}`.trim(), grupa: c.grupa, zile: z, tarif, brut, report_zile: rz, report_bani: rb, scutire,
-      de_plata: Math.round(((brut - rb) * (100 - scutire)) / 100), platit_la: null,
+      copil_id: c.id, copil: `${c.prenume} ${c.nume}`.trim(), grupa: c.grupa, zile: z, tarif, brut, report_zile: rz, report_bani: rb, scutire, taxa,
+      de_plata: Math.round(((brut - rb + taxa) * (100 - scutire)) / 100), platit_la: null,
       corectat: c.zile_corectate != null, corectie_nota: c.corectie_nota || '', scutire_nota: c.scutire_nota || '',
     });
   }
-  return { ...baza, inchisa: null, randuri: randuri.map(randOut), totaluri: totaluri(randuri), fara_tarif: !s.tarif_normal && !s.tarif_prelungit && !s.tarif_saptamanal };
+  const faraTaxa = !g.privat || (!s.taxa_normal && !s.taxa_prelungit && !s.taxa_saptamanal);
+  return { ...baza, inchisa: null, randuri: randuri.map(randOut), totaluri: totaluri(randuri), fara_tarif: !s.tarif_normal && !s.tarif_prelungit && !s.tarif_saptamanal && faraTaxa };
 }
 function randOut(r) {
   return {
     copil_id: r.copil_id, copil: r.copil, grupa: r.grupa, zile: r.zile, tarif: lei(r.tarif), brut: lei(r.brut), report_zile: r.report_zile, report_bani: lei(r.report_bani),
-    scutire: r.scutire, de_plata: lei(r.de_plata), platit: !!r.platit_la, platit_la: r.platit_la || null,
+    scutire: r.scutire, taxa: lei(r.taxa), de_plata: lei(r.de_plata), platit: !!r.platit_la, platit_la: r.platit_la || null,
     corectat: !!r.corectat, corectie_nota: r.corectie_nota || '', scutire_nota: r.scutire_nota || '',
   };
 }
@@ -317,8 +340,8 @@ function inchide(user, g, luna, nota) {
   tx(() => {
     run('INSERT INTO gr_hrana_luna (org_id, luna, nota, inchis_de) VALUES (?, ?, ?, ?)', g.id, luna, G.curat(nota, 300), user.id);
     for (const r of c.randuri) {
-      run(`INSERT INTO gr_hrana_plata (org_id, luna, copil_id, grupa, copil, zile, tarif, brut, report_zile, report_bani, scutire, de_plata)
-           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`, g.id, luna, r.copil_id, r.grupa, r.copil, r.zile, r.tarif, r.brut, r.report_zile, r.report_bani, r.scutire, r.de_plata);
+      run(`INSERT INTO gr_hrana_plata (org_id, luna, copil_id, grupa, copil, zile, tarif, brut, report_zile, report_bani, scutire, taxa, de_plata)
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`, g.id, luna, r.copil_id, r.grupa, r.copil, r.zile, r.tarif, r.brut, r.report_zile, r.report_bani, r.scutire, r.taxa, r.de_plata);
     }
   });
   return calculLuna(g, luna);
@@ -347,7 +370,7 @@ function plataParinte(c) {
   if (!randuri.length) return null;
   const s = setari(c.org_id);
   return {
-    luni: randuri.map((r) => ({ luna: r.luna, zile: r.zile, tarif: lei(r.tarif), brut: lei(r.brut), report_zile: r.report_zile, report_bani: lei(r.report_bani), scutire: r.scutire, de_plata: lei(r.de_plata), platit: !!r.platit_la, nota: r.nota_luna || '' })),
+    luni: randuri.map((r) => ({ luna: r.luna, zile: r.zile, tarif: lei(r.tarif), brut: lei(r.brut), report_zile: r.report_zile, report_bani: lei(r.report_bani), scutire: r.scutire, taxa: lei(r.taxa), de_plata: lei(r.de_plata), platit: !!r.platit_la, nota: r.nota_luna || '' })),
     regula: REGULI_REPORT[s.report], ora_limita: s.report === 'anuntate' ? s.ora_limita : null, nota: s.nota,
   };
 }

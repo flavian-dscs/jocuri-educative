@@ -16,6 +16,7 @@ export default [
     ],
     note: [
       'Educatoarele au pe prima pagină **⏱️ Pontajul meu**: își trec orele, iar secretariatul și directorul văd pontajul tuturor. Ele văd și plata cu ora, dacă au ore plătite așa.',
+      'La o grădiniță privată biroul are doar **⏱️ Pontajul** (fără contabilitatea bugetară).',
       'Biroul e gândit pentru grădinițele cu personalitate juridică, care au contabilitatea lor. O grădiniță arondată unei școli are de obicei biroul la școala coordonatoare: legați-o de școală (vedeți articolul despre școala coordonatoare). Oamenii școlii au atunci pe prima pagină **🗂️ Biroul școlii coordonatoare**.',
       'Datele biroului (registrul, plățile, salariile) sunt ale grădiniței: nu le vede nicio școală.',
     ],
@@ -36,6 +37,25 @@ export default [
       'Profesorii școlii nu văd grădinița. Educatoarele rămân în contul lor, ca până acum.',
       'Legătura o desfaceți oricând cu **Desface legătura** (sau o desface directorul școlii). Datele grădiniței rămân; oamenii școlii nu mai intră.',
       'O grădiniță cu personalitate juridică nu are nevoie de legătură: are biroul ei.',
+    ],
+  },
+  {
+    id: 'gradinita-privata',
+    titlu: 'Grădinița noastră e privată: ce schimb în portal?',
+    roluri: ['director'],
+    pagini: [],
+    cuvinte: 'gradinita privata particulara taxa lunara taxa de scolarizare contract familie stat tipul gradinitei setare reducere frati',
+    pasi: [
+      'Pe prima pagină a portalului, la „⚙️ Tipul grădiniței”, apăsați **Este grădiniță privată**.',
+      'Pe prima pagină apare **💰 Situația lunară de plată** în locul hranei pe lună. Deschideți „⚙️ Regulile plății” și scrieți taxa lunară pentru fiecare program și, dacă masa se plătește pe zi, tariful mesei pe zi. Apăsați **💾 Salvează regulile**.',
+      'Tabelul lunii arată, pentru fiecare copil: masa (zilele × tariful), minus zilele de absență reportate, plus taxa lunară, apoi reducerea în procente (de exemplu, pentru frați). Restul pașilor sunt ca la hrana pe lună: închideți luna, tipăriți biletele, bifați „Plătit”.',
+      'Părinții văd pe pagina lor, la „💰 Cât aveți de plată”, taxa lunară, masa și suma de plată, după ce închideți luna.',
+    ],
+    note: [
+      'Biroul are doar **⏱️ Pontajul**: contabilitatea bugetară (ALOP, CAB, OPME, Forexebug, EduSAL) este pentru grădinițele de stat și nu apare la privată. Nici legătura cu o școală coordonatoare nu apare.',
+      'Dacă masa e inclusă în taxă, lăsați tariful pe zi gol: rămâne doar taxa lunară.',
+      'Taxa o scrieți în lei, de exemplu 1.800 sau 1800. Tabelul e un tabel de lucru: nu e factură și nu înlocuiește evidența contabilă a grădiniței.',
+      'Butonul **Este grădiniță de stat** vă duce înapoi; lunile închise rămân cum au fost. Setarea o schimbă doar directorul grădiniței. O grădiniță legată de o școală trebuie întâi desfăcută de ea.',
     ],
   },
   {
@@ -212,7 +232,7 @@ export default [
     pagini: [],
     cuvinte: 'hrana contributie parinti alocatie masa luna tarif pe zi report zile absente scutire inchide luna plata platit bilete casierie',
     pasi: [
-      'Pe prima pagină apăsați **💰 Hrana pe lună**.',
+      'Pe prima pagină apăsați **💰 Hrana pe lună** (la grădinița privată: „💰 Situația lunară de plată”; vedeți articolul despre grădinița privată).',
       'Prima dată deschideți „⚙️ Regulile hranei”: scrieți tariful pe zi pentru fiecare program, alegeți ce zile de absență se scad (doar cele anunțate la timp, toate sau niciuna) și ora până la care se anunță absența. Apăsați **💾 Salvează regulile**.',
       'La „📅 Zile libere” treceți vacanțele, sărbătorile legale și zilele în care grădinița e închisă (butonul **+ Zi liberă**).',
       'Tabelul arată, pentru fiecare copil: zilele de grădiniță din lună × tariful, minus zilele de absență din luna trecută, apoi scutirea. Puteți schimba zilele unui copil (de exemplu, venit la mijlocul lunii) și scutirea, în procente.',
@@ -258,7 +278,7 @@ export default [
     ],
     note: [
       'Mai jos e meniul săptămânii, cu alergenii fiecărei mese.',
-      'La „💰 Cât aveți de plată” vedeți contribuția pentru hrană a lunii, după ce grădinița a închis luna: zilele, tariful, zilele de absență scăzute și dacă grădinița a primit plata. Plata se face la grădiniță.',
+      'La „💰 Cât aveți de plată” vedeți contribuția pentru hrană a lunii, după ce grădinița a închis luna: zilele, tariful, zilele de absență scăzute și dacă grădinița a primit plata. La o grădiniță privată vedeți și taxa lunară. Plata se face la grădiniță.',
       'Ca zilele de absență să se scadă, anunțați absența aici, la „🤒 Anunț de absență”, până la ora stabilită de grădiniță.',
       'Dacă copilul lipsește mai mult de 3 zile, la revenire grădinița vă cere avizul epidemiologic de la medicul de familie.',
       'Nu dați linkul mai departe: este doar pentru familia copilului.',

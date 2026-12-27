@@ -250,6 +250,12 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   În portal văd „🏫 Intrați din contul școlii coordonatoare” și „🗂️ Biroul școlii coordonatoare”. Legătura o desface oricare
   director; demo doar cu demo (grădinița demo e structura școlii demo). Articole noi: `gradinita-scoala-coordonatoare`
   (manualul grădiniței) și `birou-structuri-gradinita` (manualul biroului școlii).
+- **🏡 Grădinița privată**: directorul are pe prima pagină „⚙️ Tipul grădiniței”, cu **Este grădiniță privată** / **Este
+  grădiniță de stat**. La privată: „💰 Hrana pe lună” devine **„💰 Situația lunară de plată”**, cu taxa lunară pe program (normal,
+  prelungit, săptămânal) adunată la masă: (masa − zilele reportate + taxa) × (100 − reducerea) %. Masa poate lipsi (inclusă în
+  taxă). Biletele și pagina părintelui („💰 Cât aveți de plată”) arată taxa. Biroul are doar „⏱️ Pontajul” (fără contabilitatea
+  bugetară), iar legătura cu o școală nu apare (o grădiniță legată nu devine privată până nu se desface). La stat calculul nu se
+  schimbă. Articol nou: `gradinita-privata` (manualul grădiniței).
 - **📈 Statistici de utilizare în panoul platformei** (cerut de Flavian pe 27.12): pagina nouă „📈 Statistici de utilizare” din
   meniul Platformă (doar echipa). Pentru fiecare produs (școala, aplicația de acasă, Acasă 3–6 ani, portalul grădiniței):
   câte conturi diferite l-au folosit, graficul pe zile și secțiunile cele mai deschise, cu persoanele unice (aceeași persoană în

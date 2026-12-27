@@ -86,7 +86,7 @@ router.get('/:orgId', (req, res) => {
     prezenti_azi: one('SELECT COUNT(*) AS n FROM gr_prezenta p JOIN gr_copii c ON c.id = p.copil_id WHERE c.grupa_id = ? AND c.activ = 1 AND p.zi = ? AND p.prezent = 1', x.id, zi).n,
   }));
   res.json({
-    gradinita: { id: g.id, name: g.name, city: g.city, demo: !!g.demo, role: g.role, eticheta: ET[g.role] || g.role, tip, scoala: AS ? null : ST.scoalaDe(g.id), prin_scoala: g.prin_scoala || null }, clase: AS ? G.CLASE : undefined,
+    gradinita: { id: g.id, name: g.name, city: g.city, demo: !!g.demo, role: g.role, eticheta: ET[g.role] || g.role, tip, privat: !AS && !!g.privat, scoala: AS ? null : ST.scoalaDe(g.id), prin_scoala: g.prin_scoala || null }, clase: AS ? G.CLASE : undefined,
     poate: { grupe: G.eAdmin(g), personal: G.eConducere(g), meniu: G.eAdmin(g), anunt_toata: G.eConducere(g), prezenta_luna: G.eAdmin(g) || g.role === 'contabilitate' || g.role === 'profesor' },
     zi, grupe, niveluri: AS ? { combinata: 'Grupa after-school' } : G.NIVELURI, programe: AS ? {} : G.PROGRAME, alergeni: G.ALERGENI, mese: AS ? MESE_AS : G.MESE, motive: G.MOTIVE, tipuri: G.tipuriPentru(tip), stari: G.STARI, zile_aviz: G.ZILE_AVIZ,
     toate_grupele: G.eAdmin(g) || g.role === 'contabilitate' ? all('SELECT id, nume FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY nume', g.id) : undefined,
@@ -97,7 +97,19 @@ router.get('/:orgId', (req, res) => {
 if (!AS) {
   router.get('/:orgId/scoala', (req, res) => {
     doarConducere(req.gradinita);
-    res.json(ST.pentruGradinita(req.gradinita));
+    res.json(req.gradinita.privat ? { scoala: null, cod: null, privat: true } : ST.pentruGradinita(req.gradinita));
+  });
+  // 🏡 de stat sau privată (directorul): privata nu are biroul bugetar și legătura cu o școală; are taxa lunară la plată
+  router.put('/:orgId/setari', (req, res) => {
+    const g = req.gradinita;
+    doarConducere(g);
+    if (g.prin_scoala) throw new HttpError(403, 'Setările le schimbă directorul grădiniței.');
+    const privat = !!req.body?.privat;
+    if (privat && ST.scoalaDe(g.id)) throw new HttpError(409, 'Grădinița este structură a unei școli. Desfaceți întâi legătura cu școala.');
+    run('UPDATE organizations SET privat = ? WHERE id = ?', privat ? 1 : 0, g.id);
+    if (privat) run('DELETE FROM gr_cod_legare WHERE gradinita_id = ?', g.id);
+    log(req.user.id, g.id, 'setările grădiniței', { tip: privat ? 'privată' : 'de stat' });
+    res.json({ privat });
   });
   router.post('/:orgId/scoala/cod-nou', (req, res) => {
     doarConducere(req.gradinita);
@@ -395,7 +407,7 @@ router.get('/:orgId/hrana/luna/:luna', (req, res) => {
 router.put('/:orgId/hrana/setari', (req, res) => {
   editHrana(req.gradinita);
   const s = H.salveazaSetari(req.user, req.gradinita.id, req.body || {});
-  log(req.user.id, req.gradinita.id, 'grădiniță: tarifele hranei', { normal: s.tarif_normal / 100, prelungit: s.tarif_prelungit / 100, saptamanal: s.tarif_saptamanal / 100, report: s.report });
+  log(req.user.id, req.gradinita.id, 'grădiniță: tarifele hranei', { normal: s.tarif_normal / 100, prelungit: s.tarif_prelungit / 100, saptamanal: s.tarif_saptamanal / 100, report: s.report, ...(req.gradinita.privat ? { taxa_normal: s.taxa_normal / 100, taxa_prelungit: s.taxa_prelungit / 100, taxa_saptamanal: s.taxa_saptamanal / 100 } : {}) });
   res.json({ setari: s });
 });
 router.post('/:orgId/hrana/zile-libere', (req, res) => {

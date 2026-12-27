@@ -86,9 +86,10 @@ function structurileScolii(scoalaId) {
 function leaga(user, scoala, cod) {
   const text = String(cod || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
   if (!/^GR[A-Z0-9]{8}$/.test(text)) throw new HttpError(400, 'Codul are forma GR-XXXX-XXXX. Îl găsiți în portalul grădiniței, la „🏫 Școala coordonatoare”.');
-  const v = one(`SELECT k.gradinita_id, o.name, o.demo FROM gr_cod_legare k JOIN organizations o ON o.id = k.gradinita_id
+  const v = one(`SELECT k.gradinita_id, o.name, o.demo, o.privat FROM gr_cod_legare k JOIN organizations o ON o.id = k.gradinita_id
                  WHERE k.cod = ? AND o.type = 'gradinita' AND o.active = 1`, `GR-${text.slice(2, 6)}-${text.slice(6)}`);
   if (!v) throw new HttpError(404, 'Codul nu este bun sau a fost schimbat. Cereți-l din nou directorului grădiniței.');
+  if (v.privat) throw new HttpError(400, 'O grădiniță privată nu se leagă de o școală.');
   if (!!v.demo !== !!scoala.demo) throw new HttpError(400, 'O grădiniță demo se leagă doar de școala demo (și invers).');
   const acum = scoalaDe(v.gradinita_id);
   if (acum?.id === scoala.id) throw new HttpError(409, 'Grădinița este deja legată de școala dumneavoastră.');

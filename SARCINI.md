@@ -112,7 +112,14 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
     abonament plătit. **De confirmat de Flavian: 10 credite = o lună gratuită** (`CREDITE_PE_LUNA` în `server/centru-cod.js`).
     Rămân pentru mai târziu: reducerea în procente prin Stripe, notificările „centru” pe email și telefon, „Continuați acasă”
     cu lecția potrivită temei de la after-school.
-- [ ] C. Grădinița privată (setarea „privat”), D. jocurile „după teme” și codurile de la centru, E. situația lunară de plată.
+- [x] C. Grădinița privată: setarea „⚙️ Tipul grădiniței” (doar directorul grădiniței; nu și cine intră prin școala
+  coordonatoare; o structură legată nu devine privată), biroul doar cu pontajul, fără legătura cu școala. Decizii luate de mine:
+  **puntea spre acasă (codul centrului) nu se dă încă grădinițelor private**, pentru că aplicația de acasă pentru 3–6 ani
+  (ACASA_MICI) e oprită pe live; masa și somnul sunt deja în raportul de seară; **„pachetul pentru angajator” rămâne pentru mai
+  târziu** (are nevoie de facturi și e-Factura, adică documente oficiale).
+- [x] E. Situația lunară de plată (privat): taxa lunară pe program, adunată la masă, cu reducerea în procente pe tot; biletele și
+  pagina părintelui arată taxa. Tabel de lucru, nu factură. **Plata lunară la after-school rămâne pentru mai târziu.**
+- [ ] D. Jocurile „după teme” pe grupe combinate (codurile de la centru sunt gata în AS5).
 
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
