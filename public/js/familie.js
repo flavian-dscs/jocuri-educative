@@ -1,6 +1,7 @@
 // Aplicația pentru familii: contul părintelui, profilurile copiilor, zona părintelui (cu PIN),
 // drumul lecțiilor (deblocate pe rând) și lecțiile propriu-zise.
 import { h, cuOchi, alCui } from './ui.js';
+import { carligPremium } from './stat.js';
 import { avatar, avatarSVG } from './avatar.js';
 import { hartaEl, iconMaterie } from './harta.js';
 import * as Kooli from './kooli.js';
@@ -2090,6 +2091,7 @@ function cardPlan() {
       oferte,
     ];
   }
+  if (!p.premium) carligPremium('card_plan'); // 📊 cardul văzut de o familie fără Premium
   return card(h('h2', { id: 'f-planul' }, '⭐ Planul dumneavoastră'), mesaj, ...continut);
 }
 
@@ -6883,9 +6885,10 @@ function ferestraPremium(c) {
     h('p', {}, `Azi ai folosit cele ${minute} minute gratuite. Cu pachetul ⭐ Premium poți învăța și te poți juca cât vrei, în fiecare zi.`),
     h('small', {}, 'Premium îl alege mama sau tata, în zona părinților.'),
     h('div', { class: 'f-rand-btn' },
-      h('button', { class: 'btn-mare', onclick: () => (inchide(), cerePinDacaTrebuie(laPlanulFamiliei)) }, '👪 Da! Cheamă un părinte'),
+      h('button', { class: 'btn-mare', onclick: () => (inchide(), carligPremium('timp_gata', 'apasat'), cerePinDacaTrebuie(laPlanulFamiliei)) }, '👪 Da! Cheamă un părinte'),
       h('button', { class: 'f-btn alb', onclick: inchide }, 'Nu acum'))));
   document.body.append(strat);
+  carligPremium('timp_gata'); // 📊 oferta văzută (statisticile platformei)
 }
 /** Zona părinților, cu cardul „⭐ Planul dumneavoastră” adus în ecran. */
 async function laPlanulFamiliei() {

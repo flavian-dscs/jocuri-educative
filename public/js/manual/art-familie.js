@@ -130,6 +130,7 @@ export default [
       'Un singur abonament pentru toți copiii din familie. Fără reclame, în ambele planuri.',
       'Când copilul termină minutele planului gratuit, vede o dată pe zi întrebarea „Vrei să petreci mai mult timp în sKOOLplay?”. Butonul **„👪 Da! Cheamă un părinte”** deschide zona părinților (cu PIN-ul dumneavoastră), la **⭐ Planul dumneavoastră**; copilul nu poate alege singur. Fereastra nu apare dacă ați ales dumneavoastră timpul pe zi sau dacă aveți Premium.',
       'Până pornește plata online, butoanele de abonament scriu „În curând”.',
+      'Ca să facem aplicația mai bună, numărăm ce secțiuni se deschid (de exemplu „Muzeul”, „Șahul”) și de câte ori ați văzut sau ați apăsat oferta Premium. Nu păstrăm ce face copilul acolo și nici numele lui, iar numărătorile se șterg după 120 de zile. Nimic din ele nu ajunge la alte firme.',
     ],
   },
   {

@@ -217,6 +217,14 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v135 (nepublicată)
+- **📈 Statistici de utilizare în panoul platformei** (cerut de Flavian pe 27.12): pagina nouă „📈 Statistici de utilizare” din
+  meniul Platformă (doar echipa). Pentru fiecare produs (școala, aplicația de acasă, Acasă 3–6 ani, portalul grădiniței):
+  câte conturi diferite l-au folosit, graficul pe zile și secțiunile cele mai deschise, cu persoanele unice (aceeași persoană în
+  aceeași secțiune se numără o dată la 10 minute). Ofertele Premium: pentru fiecare loc (fereastra „Vrei să petreci mai mult
+  timp?”, cardul „⭐ Planul dumneavoastră”, cardul din setările celor mici, povestea de noapte refuzată, plata începută) de câte
+  ori a fost văzută și apăsată, de câte familii, câte au acum Premium; apoi primele 100 de familii, cu locurile văzute. Se aleg
+  7, 30 sau 90 de zile. Nu se păstrează nume de copii și nici ce face copilul: doar numărări, iar pentru persoanele unice un cod
+  scurt al contului; totul se șterge după 120 de zile. În manualul familiei, articolul despre Premium spune asta părinților.
 - **🧸 Fundația pentru grădiniță: două produse noi, separate de școală** (cerut de Flavian pe 27.12; analiza în
   `docs/gradinita/analiza.md`). Ambele au comutatorul lor, oprit pe live: „🚀 Pregătire lansare” → cardul „🧸 Produsele pentru
   grădiniță” (▶️ Pornește / ⏸️ Oprește), sau variabilele Render `ACASA_MICI` și `GRADINITA` (`da`/`nu`), care au întâietate.

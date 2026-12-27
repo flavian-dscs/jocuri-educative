@@ -866,3 +866,78 @@ export async function comunitateAdmin() {
     pageHead('🌍 Comunitatea învățătorilor', { sub: 'Întrebările împărtășite între școli. Dacă vedeți una nepotrivită sau greșită, o scoateți din comunitate; rămâne doar în școala autorului.' }),
     card(null, h('div', {}, h('div', { class: 'actions', style: { marginBottom: '12px' } }, searchBox('Căutați…', (t) => ((cauta = t.trim()), load())), total), lista)));
 }
+
+// ---------- 📊 Statistici de utilizare (server/statistici.js) ----------
+// ce secțiuni se folosesc cel mai mult în fiecare produs și ofertele Premium văzute/apăsate de fiecare familie
+const NUME_SECTIUNI = {
+  drum: '🗺️ Drumul', sah: '♟️ Șahul', muzeu: '🏛️ Muzeul', oras: '🏙️ Orașul Isteț', povesti: '📖 Poveștile', gradina: '🌱 Grădina',
+  culori: '🎨 Bătălia Culorilor', cartile: '🃏 Jocurile de cărți', duel: '⚔️ Duelul', 'duel-live': '⚔️ Duelul live', dueluri: '⚔️ Dueluri',
+  'duel-parinte': '⚔️ Duel cu părintele', magazin: '🛒 Magazinul', garderoba: '👕 Garderoba', cufar: '🧰 Cufărul', meserii: '👷 Meseriile',
+  sporturi: '⚽ Sporturile', 'stiai-azi': '💡 Știai că?', animale: '🐾 Animalele', desene: '🖌️ Desenele', traseu: '🧭 Traseul',
+  'trasee-mele': '🧭 Traseele mele', en: '📝 Simulări EN', 'en-parinte': '📝 EN (părinte)', trofee: '🏆 Trofeele', abtibilduri: '🌟 Abțibildurile',
+  'harta-mea': '🗺️ Harta mea', raport: '📊 Raportul părintelui', 'raport-anual': '📄 Raportul anual', fise: '📄 Fișele', kooli: '🦉 Kooli',
+  recapitulare: '🔁 Recapitularea', 'marea-provocare': '🏁 Marea provocare', concurs: '🏆 Concursul', comunitate: '🌍 Comunitatea', lume: '🌍 Lumea',
+  'joc-online': '🎮 Joc online', 'joc-acasa': '🎮 Jocurile clasei', 'lectie-joc': '🎮 Lecția-joc', 'lectie-animata': '🎬 Lecția animată',
+  'jocuri-clasice': '🎲 Jocuri clasice', promisiune: '🤝 Promisiunea', 'duel-parinte/copil': '⚔️ Duel cu părintele',
+  acasa: '🏠 Pagina de start', gandesc: '🤔 Gândesc', numaram: '🔢 Numărăm', noapte: '🌙 Povestea de noapte',
+  prezenta: '✅ Prezența', copii: '👧 Copiii', anunturi: '📣 Anunțurile', cereri: '✉️ Cererile', 'prezenta-luna': '📅 Tabelul lunii',
+  meniu: '🍽️ Meniul', personal: '👥 Personalul', grupe: '🧸 Grupele', grupa: '🧸 Grupa', bilete: '🎟️ Biletele', educatoare: '👩‍🏫 Educatoarele',
+};
+const SCURT_CARLIG = { timp_gata: '⏰ minutele gata', card_plan: '⭐ cardul planului', mici_setari: '🧸 setările celor mici', mici_noapte: '🌙 povestea de noapte', plata: '💳 plata' };
+const numeSectiune = (s) => NUME_SECTIUNI[s] || (s.includes('/') ? h('code', {}, '/' + s) : s);
+const ascunde = (e) => String(e || '').replace(/^(.{2})[^@]*(@.*)$/, '$1***$2');
+
+export async function statistici() {
+  const cont = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
+  let zile = 30;
+  const alege = h('div', { class: 'actions' }, ...[7, 30, 90].map((z) => h('button', { class: `btn btn-sm ${z === zile ? 'btn-primary' : ''}`, onclick: () => ((zile = z), load()) }, `Ultimele ${z} zile`)));
+  async function load() {
+    alege.querySelectorAll('button').forEach((b) => b.classList.toggle('btn-primary', b.textContent.includes(` ${zile} `)));
+    const r = await api.get(`/platform/statistici?zile=${zile}`);
+    const pr = r.produse.map((p) =>
+      card(p.nume, h('div', {},
+        h('div', { class: 'tiles' }, tile('Utilizatori activi', fmtNum(p.activi), 'conturi diferite în perioadă'), tile('Deschideri', fmtNum(p.deschideri), 'aceeași persoană: o dată la 10 minute')),
+        p.pe_zile.length > 1 ? barChart(p.pe_zile.map((d) => ({ day: d.zi, value: d.activi })), { label: 'activi pe zi', height: 140 }) : null,
+        table(
+          [
+            { label: 'Secțiunea', render: (s) => numeSectiune(s.sectiune) },
+            { label: 'Deschideri', class: 'num', render: (s) => fmtNum(s.deschideri) },
+            { label: 'Persoane', class: 'num', render: (s) => fmtNum(s.unici) },
+            { label: '', render: (s) => h('div', { class: 'stat-bara' }, h('span', { style: { width: `${Math.round((100 * s.deschideri) / (p.sectiuni[0]?.deschideri || 1))}%` } })) },
+          ],
+          p.sectiuni,
+          { empty: 'Nicio deschidere în perioada aleasă.' },
+        ))));
+    const carlige = card('⭐ Ofertele Premium (doar părinții le văd)', h('div', {},
+      h('p', { class: 'muted' }, 'Pentru fiecare loc unde apare oferta: de câte ori a fost văzută și apăsată, de câte familii, și câte dintre ele au acum Premium. Familiile care au deja Premium nu se numără.'),
+      table(
+        [
+          { label: 'Locul', render: (c) => c.nume },
+          { label: 'Văzută', class: 'num', render: (c) => fmtNum(c.vazut) },
+          { label: 'Apăsată', class: 'num', render: (c) => fmtNum(c.apasat) },
+          { label: 'Familii', class: 'num', render: (c) => fmtNum(c.familii) },
+          { label: 'Au Premium acum', class: 'num', render: (c) => fmtNum(c.premium_acum) },
+        ],
+        r.carlige,
+      )));
+    const familii = card('👪 Ofertele Premium, pe familii', h('div', {},
+      h('p', { class: 'muted' }, 'Primele 100 de familii după interes (o apăsare cântărește cât trei vizualizări).'),
+      table(
+        [
+          { label: 'Părinte', render: (f) => h('div', {}, h('b', {}, f.name || '—'), h('div', { class: 'muted small' }, ascunde(f.email))) },
+          { label: 'Văzute', class: 'num', render: (f) => fmtNum(f.vazut) },
+          { label: 'Apăsate', class: 'num', render: (f) => fmtNum(f.apasat) },
+          { label: 'Unde', render: (f) => h('div', { class: 'muted small', style: { minWidth: '150px' } }, f.carlige.map((c) => SCURT_CARLIG[c] || c).join(' · ')) },
+          { label: 'Când', render: (f) => (f.prima === f.ultima ? fmtDate(f.prima) : `${fmtDate(f.prima)} – ${fmtDate(f.ultima)}`) },
+          { label: 'Acum', render: (f) => (f.premium ? '⭐ Premium' : f.plati ? '💳 a început plata' : 'Gratuit') },
+        ],
+        r.familii,
+        { empty: 'Nicio familie nu a văzut încă o ofertă în perioada aleasă.' },
+      )));
+    cont.replaceChildren(...pr, carlige, familii);
+  }
+  load().catch((e) => cont.replaceChildren(h('p', { class: 'muted' }, `Nu s-au putut încărca: ${e.message}`)));
+  return h('div', {},
+    pageHead('📊 Statistici de utilizare', { sub: 'Ce secțiuni se folosesc cel mai mult în fiecare produs și ce oferte Premium văd familiile. Fără nume de copii și fără ce face fiecare copil: doar numărări, păstrate 120 de zile.' }),
+    alege, cont);
+}

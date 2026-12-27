@@ -132,6 +132,13 @@ function createApp() {
   app.use('/api', exemplu.scoala); // are școala date de exemplu? (banda de pe paginile contabilității)
   app.use('/api/platform', require('./routes/platform'));
   app.use('/api/orgs', require('./routes/orgs'));
+  // 📊 statisticile de utilizare (server/statistici.js): secțiunile deschise și raportul pentru panoul platformei
+  const Stat = require('./statistici');
+  app.use('/api/familie', Stat.urmareste('familie'));
+  app.use('/api/gradinita', Stat.urmareste('gradinita'));
+  const statR = require('./routes/statistici');
+  app.use('/api', statR.pub);
+  app.use('/api/platform', statR.admin);
   app.use('/api/familie', require('./routes/familie').router); // aplicația pentru familii (cont de părinte)
   app.use('/api/gradinita', require('./routes/gradinita')); // 🧸 portalul grădiniței (produs separat de școală)
   app.use('/api/demo', require('./routes/demo')); // școala demo pentru prezentări (doar administratorul platformei)
@@ -285,6 +292,7 @@ if (require.main === module) {
   setInterval(() => { try { N.mementouriPremium(); } catch (e) { console.error('Mementouri Premium:', e.message); } }, 30 * 60e3).unref();
   require('./cp-exercitii').incarca(); // întrebările de la pregătitoare (Mina, traseul, concursul)
   require('./lectii-animate').incarca(); // titlurile lecțiilor animate, pentru mesaje și raport
+  setInterval(() => { try { require('./statistici').curata(); } catch (e) { console.error('Statistici:', e.message); } }, 12 * 3600e3).unref(); // 📊 mai vechi de 120 de zile
   setInterval(() => require('./comunitate').incheie(), 30 * 60e3).unref(); // liga: încheie săptămâna trecută
   setInterval(() => require('./push').mementouri().catch((e) => console.error('Memento:', e.message)), 10 * 60e3).unref();
 }

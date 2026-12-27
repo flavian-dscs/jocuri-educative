@@ -1,4 +1,5 @@
 // Aplicația portalului: autentificare, navigare și meniu.
+import { stat } from './stat.js';
 import { api, stergeMemoria } from './api.js';
 import { semnConexiune, pregatesteAutomat, cardFaraInternet } from './offline.js';
 import { h, toast, ROLE_LABEL, ROLURI_PERSONAL, pageHead, card, fieldEl, formValues } from './ui.js';
@@ -14,7 +15,7 @@ import { versiune, textVersiune } from './versiune.js';
 // fiecare nume de mai jos e o funcție care aduce modulul la prima folosire și apoi îl ține minte
 const laCerere = (cale, ...nume) => Object.fromEntries(nume.map((n) => [n, (...a) => import(cale).then((m) => m[n](...a))]));
 // portalul platformei (doar administratorii), clasa, întrebările, raportul și albumul: tot la cerere
-const platform = laCerere('./views/platform.js', 'users', 'orgs', 'orgDetail', 'lansare', 'intrebariRaportate', 'dashboard', 'comunitateAdmin');
+const platform = laCerere('./views/platform.js', 'users', 'orgs', 'orgDetail', 'lansare', 'intrebariRaportate', 'dashboard', 'comunitateAdmin', 'statistici');
 const classroom = {
   ...laCerere('./views/classroom.js', 'studentPage', 'playPage', 'classPage'),
   sectiuneClasa: (k) => (...a) => import('./views/classroom.js').then((m) => m.sectiuneClasa(k)(...a)),
@@ -91,6 +92,7 @@ const routes = [
   ['/platforma/comunitate', platform.comunitateAdmin, 'superadmin'],
   ['/platforma/lansare', platform.lansare, 'superadmin'],
   ['/platforma/teme', temePagina, 'superadmin'],
+  ['/platforma/statistici', platform.statistici, 'superadmin'],
   ['/scoala/:orgId', school.dashboard],
   ['/scoala/:orgId/profesori', school.teachers],
   ['/scoala/:orgId/clase', school.classes],
@@ -393,6 +395,7 @@ async function render() {
     main.append(pageHead('Pagina nu există'), h('p', {}, h('a', { href: homePath(), 'data-link': '' }, 'Înapoi la pagina principală')));
     return;
   }
+  if (!state.user.is_superadmin) stat('scoala', r.pattern.slice(1) || 'acasa'); // 📊 ce pagini se folosesc (server/statistici.js)
   // cât vin datele: rotița și un schelet al paginii (apar după 150 ms, ca paginile rapide să nu clipească)
   main.append(h('div', { class: 'incarca-pagina', role: 'status', 'aria-live': 'polite' },
     h('div', { class: 'schelet schelet-titlu' }), h('div', { class: 'schelet schelet-sub' }),
@@ -487,6 +490,7 @@ function layout(main, path, routeOrgId) {
         navLink('/platforma/intrebari-chat', '💬', 'Întrebări din chat'),
         badgeCereriPrimii(navLink('/platforma/primii', '🎯', 'Cereri PRIMII')),
         navLink('/platforma/utilizatori', '👥', 'Utilizatori'),
+        navLink('/platforma/statistici', '📈', 'Statistici de utilizare'),
         navLink('/platforma/jurnal', '📜', 'Jurnal activitate'),
         badgeRaportari(navLink('/platforma/intrebari-raportate', '🚩', 'Întrebări raportate')),
         navLink('/platforma/comunitate', '🌍', 'Comunitatea învățătorilor'),

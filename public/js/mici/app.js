@@ -17,6 +17,7 @@ import { SPUNE } from './date.mjs';
 import { spune, opreste, vorbitor, ton } from './voce.js';
 import { joc } from './jocuri.js';
 import { tineApasat } from './noapte.js';
+import { stat, carligPremium } from '../stat.js';
 
 const app = document.getElementById('app');
 let EU = null;
@@ -160,6 +161,7 @@ function activitate(construieste) {
 async function deschide(id, laFinal = () => acasa()) {
   ton('atinge');
   if (!maiPoate()) return gataPeAzi();
+  stat('mici', id); // 📊 ce căsuțe se folosesc (fără ce face copilul acolo)
   if (id === 'gandesc' || id === 'numaram') {
     return activitate((loc, o) => {
       const j = joc(loc, { ...o, fel: id, n: 5, laFinal });
@@ -189,6 +191,7 @@ const gataPas = (pas) => { try { localStorage.setItem(cheieDrum(), String(pas + 
 async function pasDrum(pas) {
   ton('atinge');
   if (!maiPoate()) return gataPeAzi();
+  stat('mici', 'drum');
   if (pas >= DRUM.length) pas = 0; // drumul de azi e gata: îl poate lua de la capăt
   const urm = () => (gataPas(pas), pas + 1 < DRUM.length && maiPoate() ? pasDrum(pas + 1) : finalDrum());
   const d = DRUM[pas].id;
@@ -242,6 +245,7 @@ function seara() {
 }
 async function noapte() {
   ton('atinge');
+  stat('mici', 'noapte');
   inActivitate = false;
   const { noapteEcran } = await import('./noapte.js');
   pagina();
@@ -274,6 +278,7 @@ async function setariParinte(mesaj = null) {
   const ora = (t) => t.replace(/^0/, '');
   const s = STARE;
   const nume = COPIL.first_name;
+  if (!s.premium && !mesaj) carligPremium('mici_setari'); // 📊 cardul Premium văzut de părinte
   const salveaza = async (b) => {
     try {
       STARE = await api(`/copii/${COPIL.id}/mici/setari`, b, 'PUT');
@@ -331,7 +336,7 @@ async function setariParinte(mesaj = null) {
           h('li', {}, 'o poveste de noapte în fiecare seară (în loc de una pe săptămână)'),
           h('li', {}, 'în pregătire: săptămânile tematice și fișele de lucru de tipărit')),
         h('p', { class: 'm-mic' }, 'Copilul nu vede niciodată oferte: doar dumneavoastră, aici.'),
-        h('button', { class: 'm-btn', type: 'button', onclick: () => laFamilie('?zona=1') }, '⭐ Vedeți abonamentele')),
+        h('button', { class: 'm-btn', type: 'button', onclick: () => (carligPremium('mici_setari', 'apasat'), laFamilie('?zona=1')) }, '⭐ Vedeți abonamentele')),
   ));
 }
 

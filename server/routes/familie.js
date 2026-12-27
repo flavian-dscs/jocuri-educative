@@ -827,9 +827,16 @@ router.post('/plan/proba', (req, res) => {
 router.post('/plan/plata', async (req, res) => {
   const p = zonaParinte(req);
   const plan = oneOf(req.body?.plan, 'Planul', ['luna', 'an']);
+  require('../statistici').premium(p.id, 'plata', 'apasat');
   if (!Pl.configurat()) throw new HttpError(503, 'Plata online va fi disponibilă în curând.');
   if (Pl.stare(p).abonament) throw new HttpError(409, 'Aveți deja un abonament activ. Îl puteți schimba din „Gestionează abonamentul”.');
   res.json({ url: await Pl.pornestePlata(p, plan) });
+});
+// 📊 o ofertă Premium văzută sau apăsată (pentru statisticile platformei; doar locurile din lista server/statistici.js)
+router.post('/stat/premium', (req, res) => {
+  const p = cont(req);
+  if (p.premium_until && p.premium_until > new Date().toISOString()) return res.json({ ok: false }); // are deja Premium
+  res.json({ ok: require('../statistici').premium(p.id, String(req.body?.carlig || ''), req.body?.ce === 'apasat' ? 'apasat' : 'vazut') });
 });
 router.post('/plan/portal', async (req, res) => {
   const p = zonaParinte(req);
@@ -1084,6 +1091,7 @@ router.post('/copii/:id/mici/noapte', (req, res) => {
   const s = copilMic(req);
   const poveste = str(req.body?.poveste, 'Povestea', { max: 40 });
   const n = M.ascultaNoapte(s.id, poveste);
+  if (!n.poate && n.motiv !== 'oprita') require('../statistici').premium(req.parinte?.id, 'mici_noapte'); // o limită a planului gratuit, atinsă
   if (!n.poate) throw new HttpError(403, n.motiv === 'oprita' ? 'Povestea de noapte este oprită din setări.' : 'Povestea de noapte din această săptămână a fost ascultată.');
   res.json({ noapte: n });
 });

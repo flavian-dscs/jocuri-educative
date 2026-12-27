@@ -31,9 +31,13 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
   7. Clipurile „De ce?” și textele de siguranță le verifică o educatoare.
   8. Prețul pentru grădinițe: nehotărât încă.
   9. Pilotul: Flavian are grădinițe pentru februarie–martie.
-- [ ] **Statistici de utilizare foarte detaliate în panoul platformei** (Flavian, 27.12): ce secțiune e cea mai folosită și ce
+- [x] **Statistici de utilizare foarte detaliate în panoul platformei** (Flavian, 27.12): ce secțiune e cea mai folosită și ce
   „hook” putem folosi pentru fiecare familie din planul gratuit ca să treacă la Premium. De ținut: oferta merge doar la părinte;
   datele copiilor sunt agregate și doar cât trebuie; trecute în politica de confidențialitate.
+  Gata (v135, nepublicat): „📈 Statistici de utilizare” în meniul Platformă (`server/statistici.js`): secțiunile pe produse, cu
+  persoanele unice pe zi (cod scurt, nu id), ofertele Premium pe locuri și pe familii; 120 de zile; în politica de
+  confidențialitate (3, 4, 7) și în articolul Premium din manualul familiei. Hotărâre a mea, de confirmat: copilul nu e numărat
+  separat (doar prin contul familiei), iar aplicația elevilor de la școală nu trimite nimic.
 - [x] Fundația comună (1d70676): `nivel` + `varsta` la copil și „Câți ani are?” la adăugare; tipul organizației la autentificare;
   paginile separate `/mici` și `/gradinita` (service worker, lista fără internet, teste că un produs nu încarcă fișierele
   celuilalt); comutatoarele `ACASA_MICI` și `GRADINITA`, oprite pe live.
