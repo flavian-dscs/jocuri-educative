@@ -13,7 +13,7 @@ const B = AS ? '/after-school' : '/gradinita'; // și pagina, și rutele serveru
 const CHEIE = AS ? 'je:after-school' : 'je:gradinita';
 /** Textele noastre (nu datele oamenilor) cu cuvintele after-school-ului. */
 const t = (x) => (AS ? CUVINTE.reduce((s, [a, b]) => s.split(a).join(b), String(x)) : x);
-const MODULE = { hrana: !AS, birou: !AS, seara: true, varsta: !AS, clasa: AS, nivel: !AS, aviz: !AS, preluare: AS, teme: AS, joc: AS }; // aviz: avizul epidemiologic (grădinița)
+const MODULE = { hrana: !AS, birou: !AS, seara: true, varsta: !AS, clasa: AS, nivel: !AS, aviz: !AS, preluare: AS, teme: AS, joc: AS, idei: !AS }; // aviz: avizul epidemiologic (grădinița)
 
 const app = document.getElementById('app');
 const stare = { eu: null, org: null, info: null };
@@ -144,6 +144,7 @@ async function ruta() {
     if ((m = p.match(/^\/grupa\/(\d+)(?:\/([a-z]+))?$/))) return await grupaPagina(Number(m[1]), m[2] || 'prezenta');
     if ((m = p.match(/^\/luna\/(\d+)$/))) return await lunaContabilitate(Number(m[1]));
     if (p === '/meniu') return await meniuPagina();
+    if (p === '/idei' && MODULE.idei) return await ideiPagina();
     if (p === '/portii' && birouHrana()) return await portiiPagina();
     if (p === '/hrana' && birouHrana()) return await hranaPagina();
     if (p === '/grupe' && roleAdmin()) return await grupePagina();
@@ -169,6 +170,7 @@ function acasa() {
     info.gradinita.prin_scoala ? nota(`🏫 Intrați din contul școlii coordonatoare (${info.gradinita.prin_scoala.name}), ca ${info.gradinita.eticheta.toLowerCase()}.`) : null,
     h('div', { class: 'g-scurtaturi' },
       link('🍽️ Meniul săptămânii', `${B}/meniu`),
+      MODULE.idei ? link('💡 Idei de activități', `${B}/idei`) : null,
       roleAdmin() ? link(t('🧩 Grupele și educatoarele'), `${B}/grupe`) : null,
       stare.info.poate.personal ? link('👥 Personalul', `${B}/personal`) : null,
       birouHrana() ? link('🍲 Porțiile pentru mâine', `${B}/portii`) : null,
@@ -525,6 +527,62 @@ async function filaTeme(loc, g, _d, zi = stare.info.zi) {
         btn('+ Temă', () => tema(c), 'mic'),
         !c.teme.length ? btn('— Nu are teme', async (e) => { e.target.disabled = true; try { await api.put(url(c), { zi, materie: 'toate', stare: 'fara' }); reia(); } catch (ex) { mesaj(mesajLoc, ex.message, false); e.target.disabled = false; } }, 'alb mic') : null,
         c.teme.some((x) => x.materie === 'toate') ? btn('↩︎', async () => { await api.put(url(c), { zi, materie: 'toate', stare: 'sterge' }); reia(); }, 'alb mic') : null) : null)))));
+}
+
+// 💡 idei de activități: banca de activități pe teme anuale, domenii și grupe, plus întâlnirea de dimineață
+// și tranzițiile. Sunt idei de adaptat, nu documente oficiale; nu se salvează nimic.
+async function ideiPagina(ales = {}) {
+  const q = new URLSearchParams(Object.entries(ales).filter(([, v]) => v)).toString();
+  const r = await api.get(`${B}/${stare.org.id}/idei${q ? `?${q}` : ''}`);
+  const alege = (camp, v) => ideiPagina({ ...ales, [camp]: ales[camp] === v ? '' : v });
+  const chips = (titlu, camp, optiuni) => h('fieldset', { class: 'g-alegeri' }, h('legend', {}, titlu),
+    h('button', { type: 'button', class: `g-chip ${!ales[camp] ? 'activ' : ''}`, 'aria-pressed': !ales[camp] ? 'true' : 'false', onclick: () => alege(camp, '') }, 'Toate'),
+    ...Object.entries(optiuni).map(([k, v]) => h('button', { type: 'button', class: `g-chip ${ales[camp] === k ? 'activ' : ''}`, 'aria-pressed': ales[camp] === k ? 'true' : 'false', onclick: () => alege(camp, k) }, v)));
+  const cauta = h('input', { type: 'search', value: r.ales.cauta, placeholder: 'de exemplu: frunze, apă, numărat', 'aria-label': 'Caută în activități' });
+  const formCauta = h('form', { class: 'g-rand nu-tipari', onsubmit: (e) => { e.preventDefault(); ideiPagina({ ...ales, cauta: cauta.value.trim() }); } }, cauta, h('button', { class: 'g-btn alb', type: 'submit' }, '🔍 Caută'));
+  pagina(
+    h('div', { class: 'g-titlu' }, link('← Prima pagină', B, 'g-inapoi'), h('h1', {}, '💡 Idei de activități')),
+    card(null,
+      h('p', {}, `${r.total} de activități originale, pe cele 6 teme anuale și cele 5 domenii experiențiale, pentru grupa mică, mijlocie și mare. Sunt idei de pornire: le alegeți și le adaptați grupei dumneavoastră.`),
+      chips('Tema anuală', 'tema', r.teme),
+      chips('Domeniul', 'domeniu', r.domenii),
+      chips('Categoria', 'categorie', r.categorii),
+      chips('Grupa', 'nivel', r.niveluri),
+      formCauta,
+      h('div', { class: 'g-rand' }, btn('🌅 Întâlnirea de dimineață și tranzițiile', () => ideiDimineata()), h('span', { class: 'g-spatiu' }), btn('🖨️ Tipărește lista', () => window.print(), 'alb'))),
+    h('p', { class: 'g-muted' }, r.activitati.length === r.total ? `Toate cele ${r.total} de activități.` : `${r.activitati.length} ${r.activitati.length === 1 ? 'activitate' : 'activități'} din ${r.total}.`),
+    r.activitati.length ? h('div', { class: 'g-idei' }, ...r.activitati.map((a) => ideeCard(a, r))) : card(null, h('p', {}, 'Nicio activitate pentru alegerea aceasta. Încercați „Toate” la unul dintre filtre.')));
+}
+function ideeCard(a, r) {
+  const sec = (titlu, ...x) => h('div', { class: 'g-idee-sec' }, h('b', {}, titlu), ...x);
+  return h('details', { class: 'g-card g-idee' },
+    h('summary', {}, h('span', { class: 'g-idee-titlu' }, a.titlu),
+      h('span', { class: 'g-idee-etichete' },
+        h('span', { class: 'g-eticheta' }, r.domenii[a.domeniu] || a.domeniu),
+        h('span', { class: 'g-eticheta' }, a.categorie),
+        h('span', { class: 'g-eticheta' }, a.tip),
+        h('span', { class: 'g-eticheta' }, `⏱️ ${a.durata}`))),
+    h('p', { class: 'g-mic' }, `Tema: ${r.teme[a.tema]} · ${a.nivel.map((n) => r.niveluri[n]).join(', ')}${a.centru ? ` · centrul ${a.centru}` : ''}`),
+    sec('🎯 Ce urmărim', h('p', {}, a.ce_urmarim)),
+    sec('🧺 Materiale', h('ul', {}, ...a.materiale.map((m) => h('li', {}, m)))),
+    sec('👣 Pașii', h('ol', {}, ...a.pasi.map((p) => h('li', {}, p)))),
+    sec('🐣 Mai ușor', h('p', {}, a.mai_usor)),
+    sec('🚀 Mai greu', h('p', {}, a.mai_greu)),
+    sec('👀 Ce puteți observa', h('p', {}, a.observare)),
+    sec('🏠 Pentru părinți, acasă', h('p', {}, a.acasa)));
+}
+async function ideiDimineata() {
+  const r = await api.get(`${B}/${stare.org.id}/idei/dimineata`);
+  pagina(
+    h('div', { class: 'g-titlu' }, link('← Ideile de activități', `${B}/idei`, 'g-inapoi'), h('h1', {}, '🌅 Întâlnirea de dimineață și tranzițiile')),
+    card('🌅 Pentru întâlnirea de dimineață',
+      h('p', { class: 'g-mic' }, 'Salutul, prezența și calendarul naturii rămân ca de obicei. Aici sunt idei pentru partea care se schimbă în fiecare zi. Nu e o verificare de cunoștințe: copiii povestesc, ascultă și fac ceva împreună.'),
+      ...Object.entries(r.tipuri).map(([k, v]) => h('div', { class: 'g-idee-sec' }, h('h3', {}, v),
+        h('ul', { class: 'g-lista' }, ...r.intalnire.filter((x) => x.tip === k).map((x) => h('li', {}, h('b', {}, x.titlu), `: ${x.cum}`)))))),
+    card('🔔 Tranziții: numărători și jocuri scurte',
+      h('p', { class: 'g-mic' }, 'Pentru trecerea de la o activitate la alta, la strânsul jucăriilor sau la așezatul în cerc. Toate sunt scrise de noi.'),
+      h('div', { class: 'g-idei' }, ...r.tranzitii.map((x) => h('div', { class: 'g-card g-tranzitie' }, h('b', {}, x.titlu), h('p', { class: 'g-vers' }, x.text))))),
+    h('div', { class: 'g-rand' }, btn('🖨️ Tipărește', () => window.print(), 'alb')));
 }
 
 // 🎲 jocul „după teme”: echipe, fiecare copil răspunde la o întrebare de clasa lui, steluțele merg la echipă;

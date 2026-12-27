@@ -139,7 +139,21 @@ details.g-card[open] > summary { margin-bottom: 8px; }
   .g-luna td { display: table-cell; } .g-luna tr { display: table-row; } .g-luna thead { display: table-header-group; }
   .g-actiuni { justify-content: flex-start; }
 }
+/* 💡 idei de activități */
+.g-idei { display: grid; gap: 10px; }
+.g-idee > summary { cursor: pointer; display: grid; gap: 6px; list-style: none; }
+.g-idee > summary::-webkit-details-marker { display: none; }
+.g-idee-titlu::before { content: '▸ '; color: var(--g-mov); }
+.g-idee[open] .g-idee-titlu::before { content: '▾ '; }
+.g-idee-titlu { font-weight: 700; font-size: 1.05rem; }
+.g-idee-etichete { display: flex; flex-wrap: wrap; gap: 6px; }
+.g-idee-sec { display: grid; gap: 2px; margin-top: 8px; }
+.g-idee-sec p, .g-idee-sec ul, .g-idee-sec ol { margin: 0; }
+.g-idee-sec ul, .g-idee-sec ol { padding-left: 1.3em; }
+.g-tranzitie p.g-vers { white-space: pre-line; margin: 6px 0 0; }
 @media print {
+  .g-idee-titlu::before, .g-alegeri, .g-idee-etichete { display: none !important; }
+  .g-idee { break-inside: avoid; }
   .g-bara, .g-file, .nu-tipari, .g-btn, .g-inapoi, .g-alerta { display: none !important; }
   body { background: #fff; }
   .g-card { border: 0; padding: 0; }

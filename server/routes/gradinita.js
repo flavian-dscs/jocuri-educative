@@ -398,6 +398,10 @@ router.post('/:orgId/grupe/:gid/seara/trimite', (req, res) => {
 });
 
 if (!AS) {
+// ---------------------------------------------------------------- 💡 idei de activități (pentru toată echipa grădiniței)
+router.get('/:orgId/idei', (req, res) => res.json(require('../idei-gradinita').lista(req.query)));
+router.get('/:orgId/idei/dimineata', (req, res) => res.json(require('../idei-gradinita').dimineata()));
+
 // ---------------------------------------------------------------- 🍲 hrana: porțiile, contribuția pe lună, zilele libere
 const BIROU_HRANA = ['director', 'secretariat', 'contabilitate'];
 const veziHrana = (g) => { if (!BIROU_HRANA.includes(g.role) && g.role !== 'superadmin') throw new HttpError(403, 'Hrana o văd directorul, secretariatul și contabilitatea.'); };

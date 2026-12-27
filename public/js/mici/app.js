@@ -260,6 +260,12 @@ async function noapte() {
 }
 
 // ------------------------------------------------------------------ ⚙️ setările părintelui (după PIN, în zona părintelui)
+// 📚 „Împreună”: conținutul de citit de părinte cu copilul (se încarcă doar când e deschis)
+async function deschideImpreuna() {
+  const { impreuna } = await import('./impreuna.js');
+  impreuna({ copil: COPIL, inapoi: () => setariParinte(), arata: (el) => (pagina(el), document.body.classList.add('m-adult')) });
+}
+
 async function setariParinte(mesaj = null) {
   document.body.classList.add('m-adult');
   let culcare = null; // ora de culcare: aceeași setare ca la școlari (server/setari-copil.js)
@@ -304,6 +310,10 @@ async function setariParinte(mesaj = null) {
       h('button', { class: 'm-btn', type: 'button', onclick: () => location.assign(`/mici?copil=${COPIL.id}`) }, `🧸 Deschideți pentru ${nume}`)),
     h('h1', {}, `Setările pentru ${nume}`),
     mesaj,
+    h('section', { class: 'm-set' },
+      h('h2', {}, `📚 Împreună cu ${nume}`),
+      h('p', {}, 'Ideea zilei pe săptămâni, povești de citit cu voce tare, rutinele, emoțiile și siguranța. Le citiți dumneavoastră, copilul ascultă și arată răspunsul.'),
+      h('button', { class: 'm-btn', type: 'button', onclick: () => deschideImpreuna() }, '📚 Deschideți')),
     h('section', { class: 'm-set' },
       h('h2', {}, 'Vârsta'),
       h('p', {}, 'Jocurile se potrivesc vârstei: câte imagini sunt de ales, până la cât se numără, ce întrebări apar.'),

@@ -162,3 +162,22 @@ body.m-adult { user-select: text; -webkit-user-select: text; font-size: 17px; ba
 .m-eroare { background: #ffe3e3; color: #8a1c1c; border-radius: 12px; padding: 10px 14px; font-weight: 700; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition: none !important; } }
+
+/* 📚 Împreună (zona părintelui): de citit cu copilul */
+.m-impreuna .m-alegeri { gap: 8px; }
+.m-impreuna .m-alege { min-width: 0; padding: 8px 12px; }
+.m-idee { font-size: 1.25rem; font-weight: 700; color: #4b2fb8; }
+.m-citeste { font-size: 1.12rem; line-height: 1.55; }
+.m-pauza { font-style: italic; color: #4b2fb8; }
+.m-vers { white-space: pre-line; font-size: 1.08rem; line-height: 1.6; }
+.m-ordine { font-size: 2rem; }
+.m-emo-mic { font-size: 1.6rem; line-height: 1; }
+.m-variante-mici { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0; }
+.m-varianta-mica { display: grid; justify-items: center; gap: 4px; min-width: 96px; min-height: 96px; padding: 10px; border: 2px solid #d7d3ef; border-radius: 16px; background: #fff; cursor: pointer; font: inherit; }
+.m-varianta-mica .m-emo-mic { font-size: 2.6rem; }
+.m-varianta-mica.bun { border-color: #2f9e44; background: #e9f9ee; }
+.m-varianta-mica.arata { border-color: #2f9e44; box-shadow: 0 0 0 4px #2f9e4433; }
+.m-intrebare-mica + .m-intrebare-mica { border-top: 1px solid #eee; margin-top: 10px; padding-top: 6px; }
+.m-lista-povesti { display: grid; gap: 10px; }
+.m-poveste-btn { display: flex; gap: 12px; align-items: center; text-align: left; padding: 12px 14px; border: 0; border-radius: 16px; background: #fff; box-shadow: 0 2px 0 #0000000f; cursor: pointer; font: inherit; }
+.m-pasi { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }

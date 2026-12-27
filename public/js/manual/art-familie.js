@@ -54,6 +54,26 @@ export default [
     ],
   },
   {
+    id: 'familie-mici-impreuna',
+    titlu: 'Ce citesc împreună cu copilul de 3–6 ani?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'impreuna citit cu voce tare ideea zilei saptamana tematica de ce povesti 3 ani 4 ani rutine spalat pe maini dinti emotii furie respiratia balon siguranta strada m-am pierdut intrebarea de seara gradinita mici',
+    pasi: [
+      'În zona părintelui, la copilul de 3–6 ani, apăsați **⚙️ Setări**.',
+      'La „📚 Împreună cu” copilul, apăsați **📚 Deschideți**.',
+      'Sus alegeți ce citiți: ☀️ Ideea zilei, 📖 Povești, 🧼 Rutine, 😊 Emoții sau 🚦 Siguranță.',
+      'La ☀️ Ideea zilei alegeți săptămâna (de exemplu „Iarna”) și ziua. Citiți rar întrebarea „De ce?” și răspunsul, faceți mișcarea, apoi jocul: copilul arată cu degetul, iar dumneavoastră atingeți imaginea.',
+      'Seara găsiți o întrebare de pus copilului și un sfat de un minut. Vineri e recapitularea săptămânii, iar în weekend o joacă fără ecran.',
+    ],
+    note: [
+      'Sunt 8 săptămâni tematice (40 de zile), 40 de povești noi (20 pentru 3 ani, 20 pentru 4 ani), 6 rutine, 7 emoții și 7 reguli de siguranță, toate scrise de noi.',
+      'Le citiți dumneavoastră: la vârsta aceasta, ecranul e mai bun împreună cu un adult. În curând le va spune și Kooli, cu vocea lui, pe ecranul copilului.',
+      'La 3 ani, ideea zilei apare în varianta scurtă. Săptămâna aleasă se ține minte pe acest dispozitiv.',
+      'La greșeală nu apare niciun X: doar „Mai încearcă!”, apoi un indiciu, apoi răspunsul.',
+    ],
+  },
+  {
     id: 'familie-pin',
     titlu: 'Ce este PIN-ul părintelui și cum îl schimb?',
     roluri: ['parinte'],

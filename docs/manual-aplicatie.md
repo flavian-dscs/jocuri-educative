@@ -122,7 +122,7 @@ aplicația.”
 8. **Invită un coleg** și perioada gratuită a școlii
 9. **Contul meu**: date, parolă, notificări
 10. **Ce e nou** (pe versiuni)
-11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
+11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, ideile de activități, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
     cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, linkul părinților, pagina părinților de la after-school
@@ -265,6 +265,17 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   taxă). Biletele și pagina părintelui („💰 Cât aveți de plată”) arată taxa. Biroul are doar „⏱️ Pontajul” (fără contabilitatea
   bugetară), iar legătura cu o școală nu apare (o grădiniță legată nu devine privată până nu se desface). La stat calculul nu se
   schimbă. Articol nou: `gradinita-privata` (manualul grădiniței).
+- **📚 Conținut nou pentru cei mici și pentru grădiniță** (cerut de Flavian pe 27.12: „acum hai să facem și conținut”; planul
+  în `docs/gradinita/continut-plan.md`). Totul scris de noi, fără voce nouă încă (vocea după 18.01):
+  - **💡 Idei de activități** în portalul grădiniței (prima pagină, toată echipa): 108 activități pe cele 6 teme anuale
+    (15 pe domenii experiențiale, 3 pe fiecare domeniu, 2 pe centre, una de dezvoltare personală), cu filtre (temă, domeniu,
+    categorie, grupă), căutare și tipărire; plus **🌅 Întâlnirea de dimineață și tranzițiile** (30 de idei, 20 de numărători și
+    jocuri scurte). Idei de adaptat, nu documente oficiale. Articol nou: `gradinita-idei` (manualul grădiniței).
+  - **📚 Împreună** pentru părintele unui copil de 3–6 ani (setările celor mici → „📚 Împreună cu …” → **📚 Deschideți**):
+    ☀️ Ideea zilei pe 8 săptămâni tematice (40 de zile: ideea, „De ce?”, varianta de 3 ani, mișcarea, jocul, întrebarea de
+    dimineață, seara pentru părinte; vineri recapitularea, weekend o joacă fără ecran), 📖 40 de povești noi (20 pentru 3 ani,
+    20 pentru 4 ani), 🧼 6 rutine cu cântec, 😊 7 emoții, 🚦 7 reguli de siguranță. Le citește părintele; ecranul copilului nu
+    le folosește până nu au vocea lui Kooli. Articol nou: `familie-mici-impreuna` (manualul de acasă).
 - **📈 Statistici de utilizare în panoul platformei** (cerut de Flavian pe 27.12): pagina nouă „📈 Statistici de utilizare” din
   meniul Platformă (doar echipa). Pentru fiecare produs (școala, aplicația de acasă, Acasă 3–6 ani, portalul grădiniței):
   câte conturi diferite l-au folosit, graficul pe zile și secțiunile cele mai deschise, cu persoanele unice (aceeași persoană în

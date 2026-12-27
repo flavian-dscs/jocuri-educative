@@ -47,6 +47,14 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
   Hotărâri mele, de confirmat cu Flavian: la cei mici timpul e **mereu** limitat (și cu Premium: 15 sau 20 de minute); 🔒 se
   ține apăsat 3 secunde, apoi PIN-ul; ora de culcare se alege și din setările celor mici.
 - [ ] Acasă 3–6 ani, fazele 1–6 după ce vin creditele de voce. Lista de înregistrat: `docs/gradinita/voce-faza-1.md`.
+- [x] **Conținutul** (Flavian, 27.12: „acum hai să facem și conținut, ca la conținut nu am lucrat absolut deloc”; ales: toate
+  patru). Planul și regulile: `docs/gradinita/continut-plan.md`. Gata (v135, nepublicat), doar text, fără voce nouă:
+  ☀️ ideea zilei pe 8 săptămâni (40 de zile), 💡 108 activități pentru educatoare + întâlnirea de dimineață și tranzițiile,
+  🧼😊🚦 rutine, emoții, siguranță, 📖 40 de povești noi (20 la 3 ani, 20 la 4 ani). Activitățile: „💡 Idei de activități” în
+  portalul grădiniței. Restul: „📚 Împreună” în zona părintelui (le citește părintele), până vine vocea.
+  Hotărâri mele, de confirmat cu Flavian: „📚 Împreună” e deocamdată **gratuit în întregime** (textul citit de părinte); diferența
+  Premium o facem la varianta cu voce de pe ecranul copilului. Săptămâna de început: iarna, toamna, altfel prima.
+- [ ] Conținutul de mai sus: verificat de o educatoare (hotărârea 7), apoi lista de voce (`voce-faza-2.md`) și ecranele copilului.
 - [ ] Înainte să pornim `ACASA_MICI` pe live: politica de confidențialitate pomenește copiii de 3–6 ani (doar prenume și vârstă)
   și o educatoare verifică textele (hotărârea 7).
 - [x] Grădinița, luna 1: grupe, personalul (invitații), copiii (și din Excel), biletele cu QR pentru părinți, prezența cu avizul

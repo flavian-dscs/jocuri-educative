@@ -188,6 +188,25 @@ export default [
     ],
   },
   {
+    id: 'gradinita-idei',
+    titlu: 'Unde găsesc idei de activități pentru grupă?',
+    roluri: ['profesor', 'director', 'secretariat'],
+    pagini: [],
+    cuvinte: 'idei activitati planificare saptamana tema anuala domenii experientiale ADE ALA ADP DLC DS DEC DOS DPM centre intalnirea de dimineata tranzitii numaratori framantari joc didactic grupa mica mijlocie mare',
+    pasi: [
+      'Pe prima pagină apăsați **💡 Idei de activități**.',
+      'Alegeți tema anuală, domeniul, categoria (pe domenii experiențiale, liber-alese sau dezvoltare personală) și grupa. „Toate” scoate filtrul. Puteți și căuta un cuvânt, de exemplu „frunze”, cu **🔍 Caută**.',
+      'Atingeți o activitate ca să o deschideți: ce urmărim, materialele, pașii, varianta mai ușoară și cea mai grea, ce puteți observa și o idee pentru părinți.',
+      'Pentru partea de zi cu zi a întâlnirii de dimineață și pentru trecerile dintre activități, apăsați **🌅 Întâlnirea de dimineață și tranzițiile**.',
+      'Ca să le aveți pe hârtie, deschideți activitățile dorite și apăsați **🖨️ Tipărește lista**.',
+    ],
+    note: [
+      'Sunt 108 activități scrise de noi, câte 18 pe fiecare temă anuală: 15 pe domenii experiențiale (3 pe fiecare domeniu), 2 pe centre și una de dezvoltare personală. Plus 30 de idei pentru întâlnirea de dimineață și 20 de numărători și jocuri scurte de tranziție.',
+      'Sunt idei de pornire, nu documente oficiale: le alegeți și le adaptați grupei. Planificarea și proiectele rămân ale educatoarei.',
+      'Nu se salvează nimic și nu se trimite nimic părinților din această pagină.',
+    ],
+  },
+  {
     id: 'gradinita-seara',
     titlu: 'Cum trimit părinților raportul de seară?',
     roluri: ['profesor', 'director'],
