@@ -401,6 +401,12 @@ if (!AS) {
 // ---------------------------------------------------------------- 💡 idei de activități (pentru toată echipa grădiniței)
 router.get('/:orgId/idei', (req, res) => res.json(require('../idei-gradinita').lista(req.query)));
 router.get('/:orgId/idei/dimineata', (req, res) => res.json(require('../idei-gradinita').dimineata()));
+router.get('/:orgId/saptamani', (req, res) => res.json(require('../idei-gradinita').saptamani()));
+router.get('/:orgId/saptamani/:id', (req, res) => {
+  const s = require('../idei-gradinita').saptamana(req.params.id);
+  if (!s) throw new HttpError(404, 'Săptămâna nu există.');
+  res.json(s);
+});
 
 // ---------------------------------------------------------------- 🍲 hrana: porțiile, contribuția pe lună, zilele libere
 const BIROU_HRANA = ['director', 'secretariat', 'contabilitate'];

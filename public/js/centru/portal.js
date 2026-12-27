@@ -145,6 +145,8 @@ async function ruta() {
     if ((m = p.match(/^\/luna\/(\d+)$/))) return await lunaContabilitate(Number(m[1]));
     if (p === '/meniu') return await meniuPagina();
     if (p === '/idei' && MODULE.idei) return await ideiPagina();
+    if (p === '/saptamani' && MODULE.idei) return await saptamaniPagina();
+    if ((m = p.match(/^\/saptamani\/([a-z-]+)$/)) && MODULE.idei) return await saptamanaPagina(m[1]);
     if (p === '/portii' && birouHrana()) return await portiiPagina();
     if (p === '/hrana' && birouHrana()) return await hranaPagina();
     if (p === '/grupe' && roleAdmin()) return await grupePagina();
@@ -170,6 +172,7 @@ function acasa() {
     info.gradinita.prin_scoala ? nota(`🏫 Intrați din contul școlii coordonatoare (${info.gradinita.prin_scoala.name}), ca ${info.gradinita.eticheta.toLowerCase()}.`) : null,
     h('div', { class: 'g-scurtaturi' },
       link('🍽️ Meniul săptămânii', `${B}/meniu`),
+      MODULE.idei ? link('📅 Programul pe 13 săptămâni', `${B}/saptamani`) : null,
       MODULE.idei ? link('💡 Idei de activități', `${B}/idei`) : null,
       roleAdmin() ? link(t('🧩 Grupele și educatoarele'), `${B}/grupe`) : null,
       stare.info.poate.personal ? link('👥 Personalul', `${B}/personal`) : null,
@@ -562,7 +565,7 @@ function ideeCard(a, r) {
         h('span', { class: 'g-eticheta' }, a.categorie),
         h('span', { class: 'g-eticheta' }, a.tip),
         h('span', { class: 'g-eticheta' }, `⏱️ ${a.durata}`))),
-    h('p', { class: 'g-mic' }, `Tema: ${r.teme[a.tema]} · ${a.nivel.map((n) => r.niveluri[n]).join(', ')}${a.centru ? ` · centrul ${a.centru}` : ''}`),
+    h('p', { class: 'g-mic' }, `Tema: ${r.teme[a.tema]} · ${a.nivel.map((n) => r.niveluri[n]).join(', ')}${a.centru ? ` · centrul ${a.centru}` : ''}${a.saptamana && r.saptamani ? ` · din săptămâna „${r.saptamani[a.saptamana]}”, ziua ${a.zi}` : ''}`),
     sec('🎯 Ce urmărim', h('p', {}, a.ce_urmarim)),
     sec('🧺 Materiale', h('ul', {}, ...a.materiale.map((m) => h('li', {}, m)))),
     sec('👣 Pașii', h('ol', {}, ...a.pasi.map((p) => h('li', {}, p)))),
@@ -583,6 +586,60 @@ async function ideiDimineata() {
       h('p', { class: 'g-mic' }, 'Pentru trecerea de la o activitate la alta, la strânsul jucăriilor sau la așezatul în cerc. Toate sunt scrise de noi.'),
       h('div', { class: 'g-idei' }, ...r.tranzitii.map((x) => h('div', { class: 'g-card g-tranzitie' }, h('b', {}, x.titlu), h('p', { class: 'g-vers' }, x.text))))),
     h('div', { class: 'g-rand' }, btn('🖨️ Tipărește', () => window.print(), 'alb')));
+}
+
+// 📅 programul pe 13 săptămâni (3 luni): aceeași temă și aceleași subiecte, zi de zi, ca „Ideea zilei” din aplicația
+// de acasă. Pe zi: întâlnirea, 2 activități, mișcarea, încheierea; mesajul săptămânii poate pleca la părinți ca anunț.
+const ZILE_SAPT = ['Luni', 'Marți', 'Miercuri', 'Joi', 'Vineri'];
+const CHEIE_SAPT = 'gradinita:saptamana';
+async function saptamaniPagina() {
+  const r = await api.get(`${B}/${stare.org.id}/saptamani`);
+  const ultima = localStorage.getItem(CHEIE_SAPT);
+  pagina(
+    h('div', { class: 'g-titlu' }, link('← Prima pagină', B, 'g-inapoi'), h('h1', {}, '📅 Programul pe 13 săptămâni')),
+    card(null,
+      h('p', {}, '13 săptămâni tematice gata pregătite, adică 3 luni: pentru fiecare zi, noutatea de la întâlnirea de dimineață, două activități pe domenii diferite, un joc de mișcare și încheierea zilei. Pentru fiecare săptămână: scopul, cuvintele noi, centrele și mesajul pentru părinți.'),
+      h('p', { class: 'g-mic' }, '🏠 Familiile care folosesc sKOOLplay acasă (3–6 ani) găsesc la „📚 Împreună” aceeași temă, cu același subiect în aceeași zi. Ordinea e o propunere: alegeți săptămâna potrivită grupei și anotimpului.')),
+    h('div', { class: 'g-grila' }, ...r.saptamani.map((s) => h('a', { class: `g-grupa${s.id === ultima ? ' g-ales' : ''}`, href: `${B}/saptamani/${s.id}`, onclick: (e) => { e.preventDefault(); mergi(`${B}/saptamani/${s.id}`); } },
+      h('span', { class: 'g-mic' }, `Săptămâna ${s.nr}${s.id === ultima ? ' · deschisă ultima dată' : ''}`),
+      h('b', {}, `${s.emoji} ${s.titlu}`),
+      h('span', { class: 'g-muted' }, s.tema_text),
+      h('span', { class: 'g-mic' }, s.scop)))));
+}
+async function saptamanaPagina(id) {
+  const s = await api.get(`${B}/${stare.org.id}/saptamani/${id}`);
+  localStorage.setItem(CHEIE_SAPT, id);
+  const sec = (titlu, ...x) => h('div', { class: 'g-idee-sec' }, h('b', {}, titlu), ...x);
+  const vecin = (v, sageata) => (v ? link(sageata === '←' ? `← ${v.emoji} ${v.titlu}` : `${v.emoji} ${v.titlu} →`, `${B}/saptamani/${v.id}`, 'g-link-btn') : h('span'));
+  const roluri = ['director', 'profesor', 'secretariat'].includes(stare.info.gradinita.role);
+  const grupe = stare.info.grupe || [];
+  const mLoc = h('div');
+  const textParinti = `${s.parinti}\n\nPentru weekend: ${s.weekend}`;
+  const alegGrupa = h('select', {}, ...grupe.map((g) => h('option', { value: g.id }, g.nume)));
+  const trimite = roluri && grupe.length ? h('div', { class: 'g-rand nu-tipari' }, grupe.length > 1 ? alegGrupa : null,
+    btn('📣 Trimite părinților grupei', async (e) => {
+      const gid = Number(alegGrupa.value || grupe[0].id);
+      if (!confirm(`Trimiteți mesajul săptămânii „${s.titlu}” familiilor grupei ${grupe.find((g) => g.id === gid)?.nume || ''}?`)) return;
+      e.target.disabled = true;
+      try {
+        await api.post(`${B}/${stare.org.id}/anunturi`, { grupa_id: gid, titlu: `Săptămâna aceasta: ${s.emoji} ${s.titlu}`, text: textParinti });
+        mesaj(mLoc, '✓ Mesajul a ajuns la familiile grupei, la „📣 Anunțuri”.');
+      } catch (ex) { mesaj(mLoc, ex.message, false); e.target.disabled = false; }
+    })) : null;
+  pagina(
+    h('div', { class: 'g-titlu' }, link('← Programul pe 13 săptămâni', `${B}/saptamani`, 'g-inapoi'), h('h1', {}, `${s.emoji} Săptămâna ${s.nr}: ${s.titlu}`), h('p', { class: 'g-muted' }, `Tema anuală: „${s.tema_text}”`)),
+    card('🎯 Ce urmărim săptămâna aceasta', h('p', {}, s.scop),
+      sec('🔤 Cuvintele noi', h('p', {}, s.cuvinte.join(', '))),
+      sec('🧩 Centrele deschise toată săptămâna', h('ul', {}, ...s.centre.map((c) => h('li', {}, h('b', {}, c.centru), `: ${c.ce_pregatim}`)))),
+      h('div', { class: 'g-rand nu-tipari' }, btn('🖨️ Tipărește săptămâna', () => { document.querySelectorAll('.g-idee').forEach((d) => (d.open = true)); window.print(); }, 'alb'))),
+    ...s.zile.map((z) => card(`${ZILE_SAPT[z.zi - 1]}${z.zi === 5 ? ': ce am aflat săptămâna aceasta' : ''}`,
+      sec('🌅 La întâlnirea de dimineață', h('p', {}, z.intalnire)),
+      h('div', { class: 'g-idei' }, ...z.activitati.map((a) => ideeCard(a, s))),
+      sec('🤸 Mișcare', h('p', {}, z.miscare)),
+      sec('👋 La sfârșitul zilei', h('p', {}, z.final)))),
+    card('🏠 Mesajul săptămânii pentru părinți', h('p', { class: 'g-text' }, textParinti), trimite, mLoc,
+      h('p', { class: 'g-mic' }, 'Îl puteți și copia în grupul părinților. Familiile cu sKOOLplay acasă găsesc tema la „📚 Împreună”.')),
+    h('div', { class: 'g-rand nu-tipari' }, vecin(s.inainte, '←'), h('span', { class: 'g-spatiu' }), vecin(s.dupa, '→')));
 }
 
 // 🎲 jocul „după teme”: echipe, fiecare copil răspunde la o întrebare de clasa lui, steluțele merg la echipă;

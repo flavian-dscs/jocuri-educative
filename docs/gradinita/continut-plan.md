@@ -184,3 +184,59 @@ Fișierele de mai sus sunt scrise și trec `test/continut-mici.test.js`. Puncte 
   o mamă cu copii; 112 doar în textele pentru părinte.
 - **Emoji mai noi** (🪥, 🩲, 🧍, 🦺, 🕳️, 🟡, 🟣): de văzut pe un telefon vechi.
 - La activități, ALA are un câmp în plus, `centru` (arătat în portal).
+
+---
+
+# Partea a doua: material pentru 3 luni de pilot (cerut pe 27.12.2026)
+Flavian: „hai să avem material în sKOOLplay pentru grădiniță pentru 3 luni, ca să o pot da 3 luni la testare”.
+3 luni = **13 săptămâni**. Aceeași temă pe săptămână **la grădiniță și acasă** (copilul aude acasă ce aude la grupă).
+
+## Cele 13 săptămâni
+Săptămânile 1–8 sunt cele de mai sus. Se adaugă:
+
+| Săpt. | id | Tema | Tema anuală (cheie) | Zilele 1–4 (vineri: recapitulare) |
+|---|---|---|---|---|
+| 9 | `primavara` | 🌷 Primăvara | Când, cum și de ce se întâmplă? (`cand-cum-de-ce`) | de ce se încălzește primăvara (soarele stă mai sus, ziua e mai lungă), mugurii și primele flori, păsările se întorc, ploaia de primăvară și curcubeul |
+| 10 | `plantele` | 🌱 Plantele cresc | Cum este, a fost și va fi aici pe pământ? (`pe-pamant`) | sămânța are nevoie de apă, lumină și căldură; rădăcina, tulpina, frunza, floarea; din floare se face fructul (albina ajută); legumele din grădină |
+| 11 | `gazele` | 🐞 Gâzele | Cum este, a fost și va fi aici pe pământ? (`pe-pamant`) | fluturele (ou, omidă, crisalidă, fluture); albina și mierea; furnica lucrează în echipă; buburuza și râma (râma afânează pământul). Fără gâze mâncate de alte animale |
+| 12 | `transport` | 🚌 Cum călătorim | Cine și cum planifică/organizează o activitate? (`cine-planifica`) | pe drum (mașina, autobuzul; în mașină stăm în scaunul de copil, cu centura); pe șine (trenul); pe apă (barca plutește); prin aer (avionul) |
+| 13 | `cerul` | 🌙 Ziua și noaptea | Când, cum și de ce se întâmplă? (`cand-cum-de-ce`) | de ce e zi și noapte (Pământul se rotește); soarele ne dă lumină și căldură (nu ne uităm direct la soare); luna își schimbă forma; stelele sunt sori foarte departe |
+
+Temele anuale ale săptămânilor 1–8: `corpul-meu` → `cine-sunt`, `familia` → `cine-sunt`, `toamna` → `cand-cum-de-ce`, `apa` →
+`cand-cum-de-ce`, `ferma` → `pe-pamant`, `padurea` → `pe-pamant`, `iarna` → `cand-cum-de-ce`, `meserii` → `ce-vreau-sa-fiu`.
+
+## Fișiere noi
+- `public/js/mici/continut/ideea-zilei-3.mjs`: săptămânile 9–13, aceeași formă ca `ideea-zilei-1.mjs` (`export const SAPTAMANI`, `nr` 9–13).
+- `public/js/mici/continut/povesti-3-ani-2.mjs` și `povesti-4-ani-2.mjs`: câte 12 povești noi (`export const POVESTI`), aceeași formă
+  și lungimi ca prima serie, pentru săptămânile 9–13 (câte 2–3 pe săptămână). id-uri noi, diferite de prima serie.
+- `server/date/saptamani-gradinita-N.js`: **planul săptămânii pentru educatoare**, CommonJS, câte un fișier pe lot:
+
+```js
+module.exports = [
+  {
+    id: 'iarna',                    // același id ca săptămâna din „Ideea zilei”
+    tema: 'cand-cum-de-ce',         // cheia temei anuale (tabelul de mai sus)
+    scop: '2–3 propoziții pentru educatoare: ce urmărim săptămâna aceasta, pe înțeles.',
+    cuvinte: ['5–8 cuvinte noi ale săptămânii'],
+    centre: [                       // 4 centre deschise toată săptămâna (din: Bibliotecă, Joc de rol, Construcții, Știință, Arte, Nisip și apă)
+      { centru: 'Știință', ce_pregatim: 'Ce punem la centru și ce pot face copiii singuri (1–3 propoziții).' },
+    ],
+    zile: [                         // 5 zile, aceleași subiecte ca zilele 1–5 din „Ideea zilei” (ziua 5 = recapitulare)
+      {
+        zi: 1,
+        intalnire: 'Noutatea zilei la întâlnirea de dimineață: 1–3 propoziții, legată de subiectul zilei (fără verificare de cunoștințe).',
+        activitati: [ ACTIVITATE, ACTIVITATE ],   // 2 activități ADE pe zi, forma din secțiunea 2 (banca de activități)
+        miscare: 'Un joc de mișcare de 5–10 minute (în sală sau afară), legat de temă.',
+        final: 'Cum se încheie ziua: o propoziție de spus copiilor, ca să ducă ideea acasă.',
+      },
+    ],
+    parinti: 'Mesajul săptămânii pentru părinți („dumneavoastră”), 3–5 propoziții: tema, ce facem, o întrebare de pus copilului. De copiat la „📣 Anunțuri”.',
+    weekend: 'O activitate de weekend pentru familie, fără ecran.',
+  },
+];
+```
+Reguli pentru activitățile din plan: aceeași formă ca în banca de activități (secțiunea 2), `categorie: 'ADE'`, `tema` = tema
+săptămânii, id-uri cu prefixul `sapt-<id săptămână>-` (de exemplu `sapt-iarna-fulgi-de-hartie`). **Pe săptămână: 10 activități,
+exact 2 pe fiecare domeniu (DLC, DS, DEC, DOS, DPM)**, cele două dintr-o zi pe domenii diferite. Vinerea: activități de
+recapitulare (joc, expoziție, convorbire). Originale, cu materiale ieftine; la grupa mică, fără obiecte mici care se pot înghiți.
+Nu repetăm activitățile din banca deja scrisă (`server/date/activitati-gradinita-1.js`, `-2.js`): le citiți ca să nu le dublați.

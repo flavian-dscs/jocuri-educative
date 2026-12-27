@@ -201,9 +201,29 @@ export default [
       'Ca să le aveți pe hârtie, deschideți activitățile dorite și apăsați **🖨️ Tipărește lista**.',
     ],
     note: [
-      'Sunt 108 activități scrise de noi, câte 18 pe fiecare temă anuală: 15 pe domenii experiențiale (3 pe fiecare domeniu), 2 pe centre și una de dezvoltare personală. Plus 30 de idei pentru întâlnirea de dimineață și 20 de numărători și jocuri scurte de tranziție.',
+      'Sunt 108 activități scrise de noi, câte 18 pe fiecare temă anuală: 15 pe domenii experiențiale (3 pe fiecare domeniu), 2 pe centre și una de dezvoltare personală. În listă apar și cele 130 de activități din „📅 Programul pe 13 săptămâni”, cu săptămâna și ziua lor. Plus 30 de idei pentru întâlnirea de dimineață și 20 de numărători și jocuri scurte de tranziție.',
       'Sunt idei de pornire, nu documente oficiale: le alegeți și le adaptați grupei. Planificarea și proiectele rămân ale educatoarei.',
       'Nu se salvează nimic și nu se trimite nimic părinților din această pagină.',
+    ],
+  },
+  {
+    id: 'gradinita-saptamani',
+    titlu: 'Unde găsesc programul pe 13 săptămâni, zi de zi, pentru grupă?',
+    roluri: ['profesor', 'director', 'secretariat'],
+    pagini: [],
+    cuvinte: 'program saptamani 13 trei luni pilot planificare saptamanala tema saptamanii zi cu zi luni vineri intalnirea de dimineata activitati miscare centre cuvinte noi mesaj parinti anunt tiparit impreuna acasa',
+    pasi: [
+      'Pe prima pagină apăsați **📅 Programul pe 13 săptămâni**.',
+      'Alegeți săptămâna, de exemplu „❄️ Iarna”. Ordinea e o propunere: puteți porni de la tema potrivită anotimpului.',
+      'Sus găsiți ce urmărim săptămâna aceasta, cuvintele noi și ce pregătiți la cele 4 centre.',
+      'Pentru fiecare zi, de luni până vineri: noutatea de la întâlnirea de dimineață, două activități (atingeți-le ca să le deschideți), un joc de mișcare și încheierea zilei. Vinerea e recapitularea.',
+      'Jos e mesajul săptămânii pentru părinți. Apăsați **📣 Trimite părinților grupei** ca să ajungă la familii la „📣 Anunțuri”, sau copiați-l în grupul părinților.',
+      'Pentru hârtie apăsați **🖨️ Tipărește săptămâna**: se tipăresc toate activitățile, deschise. Cu săgețile de jos treceți la săptămâna următoare.',
+    ],
+    note: [
+      '13 săptămâni înseamnă 3 luni: 65 de zile și 130 de activități, câte 2 pe fiecare domeniu experiențial în fiecare săptămână.',
+      'Copiii aud același lucru și acasă: familiile cu sKOOLplay Acasă 3–6 ani găsesc la „📚 Împreună” aceeași temă, cu același subiect în aceeași zi.',
+      'Sunt propuneri scrise de noi, nu documente oficiale: le adaptați grupei. Mesajul pentru părinți pleacă doar când apăsați butonul și confirmați.',
     ],
   },
   {

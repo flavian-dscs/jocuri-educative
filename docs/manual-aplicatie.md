@@ -122,7 +122,7 @@ aplicația.”
 8. **Invită un coleg** și perioada gratuită a școlii
 9. **Contul meu**: date, parolă, notificări
 10. **Ce e nou** (pe versiuni)
-11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, ideile de activități, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
+11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, programul pe 13 săptămâni, ideile de activități, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
     cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, linkul părinților, pagina părinților de la after-school
@@ -230,6 +230,16 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
      „🏠 Aplicația pentru acasă”.
 
 ## Ce e nou
+
+### v136 (nepublicată)
+- **📅 Material pentru 3 luni de pilot în grădiniță** (cerut de Flavian pe 27.12: „material pentru 3 luni, ca să o pot da
+  3 luni la testare”). În portalul grădiniței, **📅 Programul pe 13 săptămâni**: pentru fiecare săptămână scopul, cuvintele
+  noi, cele 4 centre, apoi zi de zi noutatea de la întâlnirea de dimineață, 2 activități (câte 2 pe fiecare domeniu pe
+  săptămână, 130 în total), mișcarea și încheierea; mesajul săptămânii pleacă la părinți ca anunț, cu
+  **📣 Trimite părinților grupei** (articolul `gradinita-saptamani`). Cele 130 de activități apar și în **💡 Idei de activități**.
+- 🏠 Acasă 3–6 ani, la **📚 Împreună**: „Ideea zilei” are acum 13 săptămâni (65 de zile), cu aceleași subiecte în aceleași
+  zile ca la grădiniță (noi: primăvara, plantele, gâzele, cum călătorim, ziua și noaptea), și 24 de povești noi (64 în total).
+  Primăvara se deschide singură săptămâna „Primăvara”.
 
 ### v135 (publicată pe 27.12.2026)
 - **📘 Trei manuale separate: școala, acasă, grădinița** (cerut de Flavian pe 27.12). Manualul școlii nu mai are capitolul

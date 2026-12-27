@@ -54,6 +54,11 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
   portalul grădiniței. Restul: „📚 Împreună” în zona părintelui (le citește părintele), până vine vocea.
   Hotărâri mele, de confirmat cu Flavian: „📚 Împreună” e deocamdată **gratuit în întregime** (textul citit de părinte); diferența
   Premium o facem la varianta cu voce de pe ecranul copilului. Săptămâna de început: iarna, toamna, altfel prima.
+- [x] **Material pentru 3 luni de pilot** (Flavian, 27.12: „hai să avem material în sKOOLplay pentru grădiniță pentru 3 luni,
+  ca să o pot da 3 luni la testare”): 13 săptămâni, aceeași temă și același subiect în aceeași zi la grădiniță și acasă.
+  Portalul: **📅 Programul pe 13 săptămâni** (scop, cuvinte, 4 centre, zi de zi întâlnirea + 2 activități + mișcarea + încheierea,
+  mesajul pentru părinți trimis ca anunț). Acasă: „Ideea zilei” 13 săptămâni, 24 de povești noi. Decizii: ordinea săptămânilor
+  e o propunere, educatoarea alege; primăvara, „Împreună” deschide singur săptămâna „Primăvara”. Plan: `docs/gradinita/continut-plan.md`.
 - [ ] Conținutul de mai sus: verificat de o educatoare (hotărârea 7), apoi lista de voce (`voce-faza-2.md`) și ecranele copilului.
 - [ ] Înainte să pornim `ACASA_MICI` pe live: politica de confidențialitate pomenește copiii de 3–6 ani (doar prenume și vârstă)
   și o educatoare verifică textele (hotărârea 7).
