@@ -5,6 +5,7 @@
 const crypto = require('node:crypto');
 const { one, run } = require('./db');
 const G = require('./gradinita');
+const H = require('./gradinita-hrana');
 const { hashPassword } = require('./auth');
 
 const NUME_ORG = 'Grădinița demo „Ursuleții”';
@@ -44,6 +45,7 @@ function refa(admin) {
   run('DELETE FROM gr_anunturi WHERE org_id = ?', org.id);
   run('DELETE FROM gr_meniu WHERE org_id = ?', org.id);
   run('DELETE FROM gr_cereri WHERE org_id = ?', org.id);
+  for (const t of ['gr_hrana_plata', 'gr_hrana_luna', 'gr_hrana_corectie', 'gr_zile_libere', 'gr_hrana_setari']) run(`DELETE FROM ${t} WHERE org_id = ?`, org.id);
   const azi = G.azi();
   const zile = [];
   for (let d = G.ziPlus(azi, -1); zile.length < 10; d = G.ziPlus(d, -1)) if (![0, 6].includes(new Date(`${d}T12:00:00Z`).getUTCDay())) zile.push(d);
@@ -69,6 +71,9 @@ function refa(admin) {
     for (const c of copii.slice(0, 7)) run('INSERT INTO gr_anunt_citit (anunt_id, copil_id) VALUES (?, ?)', a1, c.id);
     const absent = one('SELECT * FROM gr_copii WHERE id = ?', copii[2].id);
     G.cerereNoua(absent, { tip: 'absenta', de: zile[3], pana: azi, text: 'Are febră, stă acasă câteva zile. Vă anunțăm când revine.', semnatura: 'Mama' });
+    // o învoire pentru următoarea zi de grădiniță (se vede la „🍲 Porțiile pentru mâine”)
+    const maine = H.urmatoareaZi(org.id, azi);
+    G.cerereNoua(one('SELECT * FROM gr_copii WHERE id = ?', copii[8].id), { tip: 'invoire', de: maine, pana: maine, text: 'Mergem la controlul medical, vine poimâine.', semnatura: 'Mama' });
     G.cerereNoua(one('SELECT * FROM gr_copii WHERE id = ?', copii[5].id), { tip: 'preluare', text: 'Azi îl ia bunica, Maria Rusu, la ora 16.', semnatura: 'Tata' });
   });
   run("UPDATE gr_cereri SET created_at = datetime('now', '-1 hour') WHERE org_id = ?", org.id);
@@ -88,6 +93,12 @@ function refa(admin) {
       const zi = G.ziPlus(luni, i);
       [['mic_dejun', 0], ['gustare', 2], ['pranz', 4], ['gustare_dupa', 6]].forEach(([masa, j]) => run('INSERT INTO gr_meniu (org_id, zi, masa, fel, alergeni) VALUES (?, ?, ?, ?, ?)', org.id, zi, masa, m[j], m[j + 1]));
     });
+  }
+  // 🍲 hrana: tarifele (doar programul prelungit are masa de prânz în demo), regula reportului și o zi liberă
+  H.salveazaSetari(admin || ed1, org.id, { tarif_normal: '', tarif_prelungit: '18,00', tarif_saptamanal: '', report: 'anuntate', ora_limita: '09:00', nota: 'Hotărârea CA nr. 4 din 10 septembrie (demo)' });
+  const an = Number(azi.slice(0, 4));
+  for (const [zi, motiv] of [[`${an}-12-01`, 'Ziua Națională'], [`${an}-12-25`, 'Crăciunul'], [`${an}-12-26`, 'Crăciunul'], [`${an}-01-01`, 'Anul Nou'], [`${an}-01-02`, 'Anul Nou'], [`${an}-06-01`, 'Ziua Copilului']]) {
+    if (![0, 6].includes(new Date(`${zi}T12:00:00Z`).getUTCDay())) run('INSERT OR IGNORE INTO gr_zile_libere (org_id, zi, motiv) VALUES (?, ?, ?)', org.id, zi, motiv);
   }
   return { id: org.id, name: org.name };
 }

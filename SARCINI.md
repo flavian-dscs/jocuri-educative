@@ -63,14 +63,26 @@ Flavian: „să te uiți și la partea de contabilitate… facturi… ce-au de t
 grădinițele private și after-school-uri (comun/diferit, avantaje, hook-uri, raportul zilei cu AI, jocuri, vânzarea aplicației
 de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (after-school), G (biroul de stat), H (codul).
 - [x] Analiza (4 cercetări, cu surse; site-urile de presă și instituții au fost blocate de rețea, cifrele sunt din căutare).
-- [ ] **Hotărârile lui Flavian** (secțiunea 11 din sinteză): ordinea, modelul AI pentru rapoartele centrelor, codul de la
-  centru (zile Premium + credit sau comision), prețul pentru centre, încasările în primul pachet, piloții, contabilul de grădiniță.
+- [x] **Hotărârile lui Flavian** (27.12.2026, la secțiunea 11 din sinteză):
+  - Ordinea: biroul grădinițelor de stat și after-school-ul în paralel („DA”).
+  - Raportul de seară cu AI (educatoarea/animatorul bifează, AI scrie 3–5 rânduri, omul verifică și trimite, plus 2 întrebări
+    pentru drum și un joc de 5 minute acasă): „îmi place direcția”.
+  - Modelul AI pentru rapoartele centrelor: cel mai ieftin recomandat („nu avem nevoie de putere mare”) → Haiku 5.5
+    (`claude-haiku-5-5`). La școală rămâne cum e (RAPORT_ZILNIC_MODEL).
+  - Codul de la centru: „credite pentru centru, care se traduc în reducere la abonament” (nu comision în bani).
+  - Prețul pentru centre: pachet, cel puțin la început, până încep să-l folosească.
+  - Piloții (after-school, grădinițe private) și contabilul de grădiniță: le caută Flavian („încă nu am”).
+  - Calculul hranei: „hai să-l facem” acum, fără contabil: reguli puse de grădiniță, tabel de lucru, luna închisă de contabil.
 - [x] **Biroul școlii deschis grădinițelor de stat** (Flavian, 27.12: „să adaugi asta și la grădinițele de stat”), v135:
   „🗂️ Biroul și contabilitatea” în portal → registru, pontaj, documente, ALOP/CFP, CAB, OPME, Forexebug, EduSAL, rapoarte;
   educatoarele: pontajul și plata cu ora. Hotărâre a mea, de confirmat: îl văd toate grădinițele (și cele arondate, care de obicei
   țin biroul la școala coordonatoare); legătura structură–școală vine separat.
-- [ ] A. Biroul grădinițelor de stat, mai departe: porțiile pentru mâine, „cât aveți de plată” (după discuția cu un contabil:
-  calculul hranei cu reportul zilelor absente), legătura structură–școală coordonatoare.
+- [x] A1–A3 (v135): **🍲 Porțiile pentru mâine**, **💰 Hrana pe lună** (tarif pe zi pe program, reportul zilelor absente:
+  anunțate la timp / toate / niciuna, ora-limită, zile libere, scutire %, corecția zilelor, închiderea lunii de contabil,
+  bilete de plată, bifa „Plătit”) și **💰 Cât aveți de plată** pe pagina părintelui (doar lunile închise).
+  De verificat cu un contabil de grădiniță, când îl găsește Flavian: regula reportului (luna următoare, cum e acum),
+  rotunjirea, tariful diferit pe grupă, alocația de hrană de la stat (nu e în calcul).
+- [ ] A. Mai departe: legătura structură–școală coordonatoare.
 - [ ] B. After-school, pachetul 1: fundația (produs separat, comutator oprit pe live, manual separat), prezența și preluarea,
   temele pe copil, raportul de seară cu AI, puntea spre acasă.
 - [ ] C. Grădinița privată (setarea „privat”), D. jocurile „după teme” și codurile de la centru, E. situația lunară de plată.

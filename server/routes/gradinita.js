@@ -8,6 +8,7 @@ const { HttpError, requireUser } = require('../auth');
 const { all, one, run, log } = require('../db');
 const Produse = require('../produse');
 const G = require('../gradinita');
+const H = require('../gradinita-hrana');
 
 const router = express.Router();
 const deschis = (org) => Produse.pornit('gradinita') || !!org.demo;
@@ -19,7 +20,10 @@ function copilParinte(req) {
   if (!deschis(c)) throw new HttpError(403, 'Pagina grădiniței nu este deschisă încă.');
   return c;
 }
-router.get('/p/:cod', (req, res) => res.json(G.paginaParinte(copilParinte(req))));
+router.get('/p/:cod', (req, res) => {
+  const c = copilParinte(req);
+  res.json({ ...G.paginaParinte(c), plata: H.plataParinte(c) }); // 💰 doar lunile închise de grădiniță
+});
 router.post('/p/:cod/citit/:id', (req, res) => {
   const c = copilParinte(req);
   const a = one('SELECT id FROM gr_anunturi WHERE id = ? AND org_id = ? AND (grupa_id = ? OR grupa_id IS NULL)', Number(req.params.id), c.org_id, c.grupa_id || 0);
@@ -276,6 +280,56 @@ router.get('/:orgId/meniu', (req, res) => res.json(G.meniuSaptamana(req.gradinit
 router.put('/:orgId/meniu', (req, res) => {
   doarAdmin(req.gradinita);
   res.json(G.salveazaMeniu(req.gradinita.id, req.body || {}));
+});
+
+// ---------------------------------------------------------------- 🍲 hrana: porțiile, contribuția pe lună, zilele libere
+const BIROU_HRANA = ['director', 'secretariat', 'contabilitate'];
+const veziHrana = (g) => { if (!BIROU_HRANA.includes(g.role) && g.role !== 'superadmin') throw new HttpError(403, 'Hrana o văd directorul, secretariatul și contabilitatea.'); };
+const editHrana = (g) => { if (!['director', 'contabilitate', 'superadmin'].includes(g.role)) throw new HttpError(403, 'Tarifele, scutirile și închiderea lunii le fac directorul și contabilitatea.'); };
+router.get('/:orgId/hrana/portii', (req, res) => {
+  veziHrana(req.gradinita);
+  res.json(H.portii(req.user, req.gradinita, req.query.zi));
+});
+router.get('/:orgId/hrana/luna/:luna', (req, res) => {
+  veziHrana(req.gradinita);
+  res.json({ ...H.calculLuna(req.gradinita, req.params.luna), poate_modifica: ['director', 'contabilitate', 'superadmin'].includes(req.gradinita.role) });
+});
+router.put('/:orgId/hrana/setari', (req, res) => {
+  editHrana(req.gradinita);
+  const s = H.salveazaSetari(req.user, req.gradinita.id, req.body || {});
+  log(req.user.id, req.gradinita.id, 'grădiniță: tarifele hranei', { normal: s.tarif_normal / 100, prelungit: s.tarif_prelungit / 100, saptamanal: s.tarif_saptamanal / 100, report: s.report });
+  res.json({ setari: s });
+});
+router.post('/:orgId/hrana/zile-libere', (req, res) => {
+  veziHrana(req.gradinita);
+  res.json({ zile: H.salveazaZiLibera(req.gradinita.id, req.body || {}) });
+});
+router.put('/:orgId/hrana/copii/:cid', (req, res) => {
+  editHrana(req.gradinita);
+  H.scutire(req.gradinita, Number(req.params.cid), req.body || {});
+  res.json({ ok: true });
+});
+router.put('/:orgId/hrana/luna/:luna/corectie/:cid', (req, res) => {
+  editHrana(req.gradinita);
+  H.corecteaza(req.gradinita, req.params.luna, Number(req.params.cid), req.body || {});
+  res.json({ ok: true });
+});
+router.post('/:orgId/hrana/luna/:luna/inchide', (req, res) => {
+  editHrana(req.gradinita);
+  const r = H.inchide(req.user, req.gradinita, req.params.luna, (req.body || {}).nota);
+  log(req.user.id, req.gradinita.id, 'grădiniță: luna hranei închisă', { luna: req.params.luna, copii: r.totaluri.copii });
+  res.json(r);
+});
+router.post('/:orgId/hrana/luna/:luna/redeschide', (req, res) => {
+  editHrana(req.gradinita);
+  const r = H.redeschide(req.gradinita, req.params.luna);
+  log(req.user.id, req.gradinita.id, 'grădiniță: luna hranei redeschisă', { luna: req.params.luna });
+  res.json(r);
+});
+router.put('/:orgId/hrana/luna/:luna/platit/:cid', (req, res) => {
+  editHrana(req.gradinita);
+  H.marcheazaPlata(req.gradinita, req.params.luna, Number(req.params.cid), !!(req.body || {}).platit);
+  res.json({ ok: true });
 });
 
 module.exports = router;

@@ -27,6 +27,7 @@ export async function parinte(app, cod) {
     h('main', { class: 'g-pagina' },
       h('div', { class: 'g-titlu' }, h('h1', {}, `Bună ziua! Pagina lui ${copil.prenume}`), h('p', { class: 'g-muted' }, `În ultimele 30 de zile: ${d.prezenta.prezente} zile la grădiniță${d.prezenta.absente ? `, ${d.prezenta.absente} ${d.prezenta.absente === 1 ? 'zi' : 'zile'} absent` : ''}.`)),
       anunturi(d, cod, necitite, reia),
+      plata(d),
       cereri(d, cod, reia),
       meniu(d),
       h('p', { class: 'g-mic' }, 'Linkul acestei pagini e doar pentru familia copilului: nu îl dați mai departe. Dacă l-ați pierdut sau a ajuns la altcineva, cereți grădiniței un link nou.'))));
@@ -72,6 +73,26 @@ function cereri(d, cod, reia) {
       c.aviz ? h('p', { class: 'g-mic' }, '🩺 Copilul lipsește mai mult de 3 zile: la revenire, aduceți avizul epidemiologic de la medicul de familie.') : null,
       h('p', { class: 'g-text' }, c.text),
       c.raspuns ? h('p', { class: 'g-raspuns' }, '💬 ', c.raspuns) : null))) : null);
+}
+
+// 💰 Cât aveți de plată: doar lunile închise de grădiniță (contribuția pentru hrană); plata se face la grădiniță
+const lei = (b) => `${(Number(b || 0) / 100).toLocaleString('ro-RO', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} lei`;
+const numeLuna = (l) => `${LUNI[Number(l.slice(5, 7)) - 1]} ${l.slice(0, 4)}`;
+const lunaAnt = (l) => { const [a, m] = l.split('-').map(Number); return new Date(Date.UTC(a, m - 2, 15)).toISOString().slice(0, 7); };
+function plata(d) {
+  if (!d.plata) return null;
+  const [x, ...vechi] = d.plata.luni;
+  return card('💰 Cât aveți de plată',
+    h('div', { class: 'g-plata' },
+      h('span', {}, `Contribuția pentru hrană, ${numeLuna(x.luna)}:`),
+      h('span', { class: 'g-suma' }, h('b', {}, x.de_plata < 0 ? '0 lei' : lei(x.de_plata)), ' ', x.platit ? h('span', { class: 'g-eticheta verde' }, '✓ Plătit') : null),
+      h('span', { class: 'g-mic' }, `${x.zile} zile de grădiniță × ${lei(x.tarif)} = ${lei(x.brut)}`),
+      x.report_zile ? h('span', { class: 'g-mic' }, `Minus ${x.report_zile} ${x.report_zile === 1 ? 'zi' : 'zile'} de absență din ${numeLuna(lunaAnt(x.luna))}: −${lei(x.report_bani)}`) : null,
+      x.scutire ? h('span', { class: 'g-mic' }, `Scutire: ${x.scutire}%`) : null,
+      x.de_plata < 0 ? h('span', { class: 'g-mic' }, `Rămân ${lei(-x.de_plata)} în avans, pentru luna următoare.`) : null),
+    h('p', { class: 'g-mic' }, `${d.plata.regula}${d.plata.ora_limita ? ` Absența se anunță aici, la „🤒 Anunț de absență”, până la ora ${d.plata.ora_limita} în ziua respectivă.` : ''}${d.plata.nota ? ` ${d.plata.nota.replace(/\.$/, '')}.` : ''} Plata se face la grădiniță, cum v-a spus secretariatul; pentru întrebări, vorbiți cu secretariatul sau cu contabilitatea.`),
+    vechi.length ? h('details', {}, h('summary', { class: 'g-mic' }, 'Lunile dinainte'),
+      h('ul', { class: 'g-lista' }, ...vechi.map((v) => h('li', {}, `${numeLuna(v.luna)}: ${v.de_plata < 0 ? '0 lei' : lei(v.de_plata)}${v.platit ? ' · ✓ plătit' : ''}`)))) : null);
 }
 
 function meniu(d) {

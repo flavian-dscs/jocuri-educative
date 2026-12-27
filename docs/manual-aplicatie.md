@@ -122,7 +122,7 @@ aplicația.”
 8. **Invită un coleg** și perioada gratuită a școlii
 9. **Contul meu**: date, parolă, notificări
 10. **Ce e nou** (pe versiuni)
-11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
+11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
     cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță
 
 ## Unde stau articolele (sursa unică)
@@ -296,6 +296,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     `gradinita-*` din `public/js/manual/art-gradinita.js`, separate de manualul școlii). Teste: `test/gradinita.test.js`.
   - Separarea e verificată de `test/produse-gradinita.test.js`: școala și familia nu importă nimic din `js/mici/` sau
     `js/gradinita/`, iar acestea nu importă nimic din școală; tabletele școlii nu le descarcă; pornirea fiecăreia are sub 150 KB.
+- 🍲 Grădinița: **Porțiile pentru mâine** (director, secretariat, contabilitate): pe fiecare grupă înscrișii, absențele anunțate
+  de părinți și porțiile, plus meniul zilei și porțiile separate pentru alergii (numele copiilor doar la director).
+- 💰 Grădinița: **Hrana pe lună**: regulile puse de grădiniță (tariful pe zi pe program, ce absențe se scad, ora-limită,
+  zilele libere), tabelul pe copii (zile × tarif − absențele lunii trecute, scutire %), **🔒 Închide luna**, biletele de plată
+  și bifa „Plătit”. Tabel de lucru, nu chitanță. Pe pagina părintelui: **💰 Cât aveți de plată**, doar pentru lunile închise.
 
 ### v134 (publicată pe 27 decembrie 2026)
 - **📝 Raportul zilei pentru părinți** (cerut de Flavian pe 26.12; decizii în `SARCINI.md`). Pagina `/clasa/:id/raportul-zilei`
