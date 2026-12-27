@@ -14,6 +14,22 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
+## 🧸 Grădinița: două produse noi, separate de școală (cerut pe 27.12.2026)
+Flavian: „școala și grădinița sunt 2 entități total diferite… odată ce ți-ai ales un branch, să se încarce branch-ul ăla”.
+Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D în același dosar.
+- [x] Analiza: curriculumul și evaluarea oficială, conducerea și piața, aplicația de acasă 3–6 ani, codul existent.
+- [ ] **Așteaptă hotărârile lui Flavian** (lista din `docs/gradinita/analiza.md`, secțiunea 6): ordinea de lucru, Premium la
+  3–6 ani (oferta doar la părinte), fereastra Premium de la CP–IV (rămâne la copil sau trece la părinte), povestea de noapte
+  în timpul zilnic sau separată, același Kooli, cântecele, cine verifică științific „De ce?”, numele, prețul pentru grădinițe,
+  pilotul.
+- [ ] Fundația comună: `nivel` + `varsta` la copil și „Câți ani are?” la adăugare; tipul organizației la autentificare;
+  paginile separate `/mici` și `/gradinita` (service worker, lista fără internet, teste că un produs nu încarcă fișierele
+  celuilalt); comutatoarele `ACASA_MICI` și `GRADINITA`, oprite pe live.
+- [ ] Acasă 3–6 ani, faza 0 (fără voce nouă), apoi fazele 1–6 după 18.01.2027 (creditele de voce).
+- [ ] Grădinița: luna 1 (grupe, import, prezență, comunicare, meniu și alergii, demo), luna 2 (hrana și restituirile,
+  jurnalul de observații), luna 3 (planificare, portofoliu, ciorna Raportului descriptiv, înscrieri, pilot).
+- [ ] De verificat pe teren (secțiunea 7 din analiză): cele 18 documente, banii de hrană și DAS, ROFUIP pentru preșcolar.
+
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
 Hotărâte de Flavian pe 26.12.2026 (făcute în v134, publicată pe 27.12.2026):
