@@ -1,0 +1,15 @@
+/* 🧸 Acasă 3–6 ani: stilul paginii celor mici (ținte mari, fără text de citit pe butoane). Separat de familie.html. */
+:root { --m-soare: #ffb84d; --m-cer: #e8f6ff; --m-iarba: #7ed957; --m-text: #2b2b3a; --m-umbra: 0 6px 0 #0000001a; }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; }
+body { font: 20px/1.35 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: var(--m-text); background: linear-gradient(#e8f6ff, #fff8e6); overscroll-behavior: none; user-select: none; -webkit-user-select: none; }
+.m-pagina { min-height: 100dvh; display: grid; align-content: start; justify-items: center; gap: 18px; padding: max(14px, env(safe-area-inset-top)) max(14px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left)); }
+.m-incarca { font-size: 80px; margin-top: 30vh; animation: m-leagan 1.6s ease-in-out infinite; }
+@keyframes m-leagan { 50% { transform: rotate(-8deg) translateY(-6px); } }
+.m-card { background: #fff; border-radius: 28px; padding: 24px; box-shadow: var(--m-umbra); display: grid; gap: 14px; justify-items: center; text-align: center; max-width: 520px; margin-top: 12vh; }
+.m-mare { font-size: 72px; }
+.m-btn { font: inherit; font-weight: 800; border: 0; border-radius: 22px; padding: 14px 24px; min-height: 72px; min-width: 72px; background: var(--m-soare); color: #3a2500; box-shadow: var(--m-umbra); cursor: pointer; }
+.m-sus { width: 100%; display: flex; justify-content: space-between; align-items: center; }
+.m-lacat { width: 44px; height: 44px; border: 0; border-radius: 12px; background: #ffffffaa; font-size: 20px; opacity: .55; cursor: pointer; }
+.m-kooli img { width: min(46vw, 220px); height: auto; display: block; }
+.m-salut { font-size: 1.6rem; font-weight: 800; margin: 0; }

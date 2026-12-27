@@ -427,10 +427,10 @@ function unesteCopii(din, spre) {
   });
 }
 
-function copilNou(parentId, { first_name, grade, gender }) {
+function copilNou(parentId, { first_name, grade, gender, varsta = null }) {
   const org = orgFamilii();
   const username = `familie.${crypto.randomBytes(5).toString('hex')}`;
-  const id = Number(run('INSERT INTO students (org_id, class_id, first_name, last_name, gender, username, grade) VALUES (?, NULL, ?, ?, ?, ?, ?)', org, first_name, '', gender, username, grade).lastInsertRowid);
+  const id = Number(run('INSERT INTO students (org_id, class_id, first_name, last_name, gender, username, grade, nivel, varsta) VALUES (?, NULL, ?, ?, ?, ?, ?, ?, ?)', org, first_name, '', gender, username, grade, varsta ? 'gradinita' : null, varsta).lastInsertRowid);
   run('INSERT INTO family_children (parent_id, student_id) VALUES (?, ?)', parentId, id);
   return one('SELECT * FROM students WHERE id = ?', id);
 }

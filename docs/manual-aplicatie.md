@@ -213,6 +213,22 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v135 (nepublicată)
+- **🧸 Fundația pentru grădiniță: două produse noi, separate de școală** (cerut de Flavian pe 27.12; analiza în
+  `docs/gradinita/analiza.md`). Ambele au comutatorul lor, oprit pe live: „🚀 Pregătire lansare” → cardul „🧸 Produsele pentru
+  grădiniță” (▶️ Pornește / ⏸️ Oprește), sau variabilele Render `ACASA_MICI` și `GRADINITA` (`da`/`nu`), care au întâietate.
+  - **Acasă 3–6 ani**: când e pornit, la „+ Copil nou” întrebarea devine „Câți ani are sau în ce clasă e?”, cu vârstele 3–6
+    (grădiniță) și clasele CP–IV. Copilul mic are `nivel = 'gradinita'` și vârsta (fără clasă, fără dată de naștere). Profilul lui
+    deschide pagina separată `/mici` (fișierele din `public/js/mici/` și `css/mici.css`), care nu încarcă nimic din aplicația
+    școlarilor. În zona părintelui, copilul mic are **🧸 Deschide** și **⚙️ Setări**. Articol nou: `familie-mici`; pasul cu clasa
+    din `familie-cont-nou` pomenește vârsta.
+  - **Portalul grădiniței** (`/gradinita`, fișierele din `public/js/gradinita/` și `css/gradinita.css`, rutele `/api/gradinita`):
+    pentru director și educatoare, cu intrarea lui. O grădiniță este o organizație de tip „gradinita”; nu apare printre școlile din
+    portalul școlii, iar cine are doar grădinițe este dus direct în portalul grădiniței (după parola nouă și acord). Deocamdată arată
+    doar pagina de bun venit; o grădiniță demo se deschide și cu comutatorul oprit. Paginile lui vor avea articolele lor în manual.
+  - Separarea e verificată de `test/produse-gradinita.test.js`: școala și familia nu importă nimic din `js/mici/` sau
+    `js/gradinita/`, iar acestea nu importă nimic din școală; tabletele școlii nu le descarcă; pornirea fiecăreia are sub 150 KB.
+
 ### v134 (publicată pe 27 decembrie 2026)
 - **📝 Raportul zilei pentru părinți** (cerut de Flavian pe 26.12; decizii în `SARCINI.md`). Pagina `/clasa/:id/raportul-zilei`
   (meniul clasei, „Rapoarte și părinți”), pentru învățătorul și profesorii clasei. Ziua de azi sau una din ultimele 14; elevii

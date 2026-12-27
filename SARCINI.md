@@ -18,10 +18,22 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 Flavian: „școala și grădinița sunt 2 entități total diferite… odată ce ți-ai ales un branch, să se încarce branch-ul ăla”.
 Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D în același dosar.
 - [x] Analiza: curriculumul și evaluarea oficială, conducerea și piața, aplicația de acasă 3–6 ani, codul existent.
-- [ ] **Așteaptă hotărârile lui Flavian** (lista din `docs/gradinita/analiza.md`, secțiunea 6): ordinea de lucru, Premium la
-  3–6 ani (oferta doar la părinte), fereastra Premium de la CP–IV (rămâne la copil sau trece la părinte), povestea de noapte
-  în timpul zilnic sau separată, același Kooli, cântecele, cine verifică științific „De ce?”, numele, prețul pentru grădinițe,
-  pilotul.
+- [x] Hotărârile lui Flavian (27.12.2026), răspunsuri la secțiunea 6 din analiză:
+  1. Ordinea: fundația, apoi Acasă faza 0 în paralel cu Grădinița luna 1 („DA”). Fazele cu voce după ce vin creditele: Flavian
+     încarcă un cont nou, tot cu 6 milioane de credite („mâine o să încarc alt cont”).
+  2. Premium la 3–6 ani: 10 minute gratuite, Premium 15–20 de minute + povestea de noapte + săptămânile tematice + fișele.
+     Gratuitul primește și **o poveste pe săptămână (sau altceva) din Premium**, „ca să vadă ce pierde”. Oferta merge doar la părinte.
+  3. Fereastra Premium de la CP–IV rămâne cum e („o lăsăm așa”).
+  4. Povestea de noapte: separată, doar audio, „pentru început”. Separat: o secțiune de statistici foarte detaliată în panoul
+     de administrare (vezi mai jos).
+  5. Același Kooli; pentru cei mici „putem să-l facem mai mic” (Kooli mai mic la înfățișare). Numele produselor rămân de lucru.
+  6. Cântecele: încercăm întâi cu ce avem (muzică generată); dacă nu-i place, voce înregistrată de un om.
+  7. Clipurile „De ce?” și textele de siguranță le verifică o educatoare.
+  8. Prețul pentru grădinițe: nehotărât încă.
+  9. Pilotul: Flavian are grădinițe pentru februarie–martie.
+- [ ] **Statistici de utilizare foarte detaliate în panoul platformei** (Flavian, 27.12): ce secțiune e cea mai folosită și ce
+  „hook” putem folosi pentru fiecare familie din planul gratuit ca să treacă la Premium. De ținut: oferta merge doar la părinte;
+  datele copiilor sunt agregate și doar cât trebuie; trecute în politica de confidențialitate.
 - [ ] Fundația comună: `nivel` + `varsta` la copil și „Câți ani are?” la adăugare; tipul organizației la autentificare;
   paginile separate `/mici` și `/gradinita` (service worker, lista fără internet, teste că un produs nu încarcă fișierele
   celuilalt); comutatoarele `ACASA_MICI` și `GRADINITA`, oprite pe live.

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<script src="/js/nativ.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<script src="/js/fara-zoom.js"></script>
+<!-- 🧸 Acasă 3–6 ani: pagina celor mici. Nu încarcă nimic din aplicația de școală (familie.js, jocurile claselor). -->
+<script>window.EU_DEVREME = fetch('/api/familie/eu').then((r) => (r.ok ? r.json() : null)).catch(() => null);</script>
+<!-- modulepreload: generat de scripts/modulepreload.mjs -->
+<link rel="modulepreload" href="/js/mici/app.js">
+<link rel="modulepreload" href="/js/emotii-replici.mjs">
+<link rel="modulepreload" href="/js/emotii.js">
+<link rel="modulepreload" href="/js/kooli-replici.mjs">
+<link rel="modulepreload" href="/js/kooli.js">
+<link rel="modulepreload" href="/js/mascote.js">
+<link rel="modulepreload" href="/js/mici/api.js">
+<link rel="modulepreload" href="/js/ui.js">
+<link rel="modulepreload" href="/js/voce-inregistrata.mjs">
+<!-- /modulepreload -->
+<meta name="theme-color" content="#ffb84d">
+<title>sKOOLplay – pentru cei mici</title>
+<link rel="manifest" href="/familie.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="sKOOLplay">
+<link rel="stylesheet" href="/css/mici.css">
+</head>
+<body>
+<div id="app"><main class="m-pagina"><div class="m-incarca">🧸</div></main></div>
+<script type="module" src="/js/mici/app.js"></script>
+</body>
+</html>

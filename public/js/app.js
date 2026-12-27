@@ -203,7 +203,9 @@ const acasaScoala = (o) => (o.role === 'director' ? `/scoala/${o.id}` : ROLURI_P
 async function loadMe() {
   const me = await api.get('/auth/me');
   state.user = me.user;
-  state.orgs = me.orgs;
+  // 🧸 grădinițele au portalul lor (/gradinita): nu apar printre școli, iar cine are doar grădinițe merge direct acolo
+  state.gradinite = me.orgs.filter((o) => o.type === 'gradinita');
+  state.orgs = me.orgs.filter((o) => o.type !== 'gradinita');
   const saved = Number(localStorage.getItem('je:org'));
   state.orgId = state.orgs.some((o) => o.id === saved) ? saved : state.orgs[0]?.id ?? null;
   preincarcaCatalog();
@@ -363,6 +365,8 @@ async function render() {
     return root.replaceChildren(changePasswordPage(true));
   }
   if (!state.user.acord) return root.replaceChildren(acordPage());
+  // 🧸 cine are doar grădinițe merge în portalul grădiniței (după parola nouă și acord, care se fac aici)
+  if (!state.user.is_superadmin && !state.orgs.length && state.gradinite?.length) return location.replace('/gradinita');
   if (path === '/' || path === '/autentificare' || path === '/schimba-parola') return navigate(homePath(), { replace: true });
   // jocurile pentru „Tabla fără internet” (~150 MB) se descarcă singure doar la cine predă (profesori, director),
   // pe un ecran mare (tabla, laptopul): nu pe telefonul secretarei sau al contabilei
@@ -491,6 +495,10 @@ function layout(main, path, routeOrgId) {
       ),
     );
   }
+  // 🧸 portalul grădiniței e o pagină separată (fără data-link: se încarcă alt cod, nu o pagină a școlii)
+  if (state.gradinite?.length || u.is_superadmin)
+    sections.push(h('nav', { class: 'nav-section' }, h('div', { class: 'nav-title' }, 'Grădinița'),
+      h('a', { href: '/gradinita', title: 'Portalul grădiniței', class: 'nav-link' }, h('span', { class: 'ico' }, '🧸'), h('span', { class: 'nav-text' }, 'Portalul grădiniței'))));
 
   const orgId = routeOrgId || state.orgId;
   const org = state.orgs.find((o) => o.id === orgId);
@@ -863,7 +871,6 @@ function loginPage() {
       const v = formValues(form);
       const res = await api.post('/auth/login', v);
       state.user = res.user;
-      state.orgs = res.orgs;
       await loadMe();
       let tinta = '/';
       try { tinta = sessionStorage.getItem('dupaAutentificare') || '/'; sessionStorage.removeItem('dupaAutentificare'); } catch {}

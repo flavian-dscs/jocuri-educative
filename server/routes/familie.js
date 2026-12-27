@@ -18,6 +18,7 @@ const { className } = require('../domain');
 const Pr = require('../promisiune');
 const LA = require('../lectii-animate');
 const SC = require('../setari-copil');
+const Produse = require('../produse');
 const TB = require('../timp-bonus');
 const TS = require('../test-saptamana');
 
@@ -273,6 +274,8 @@ function copilOut(s) {
     xp: s.xp,
     coins: s.coins,
     grade: F.gradeOf(s),
+    nivel: Produse.esteMic(s) ? 'gradinita' : null, // 🧸 Acasă 3–6 ani (pagina /mici)
+    varsta: Produse.esteMic(s) ? s.varsta : null,
     clasa: cls ? `${className(cls)} · ${one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name || ''}` : null,
     ramas: F.ramas(s.id),
     limita_sec: F.limitaSec(s.id), // limita efectivă pe zi (null = fără limită)
@@ -301,17 +304,21 @@ router.get('/eu', (req, res) => {
     copii: copii.map(copilOut),
     limita: F.LIMITA_SEC,
     google: googleConfigurat(),
+    mici: Produse.pornit('acasa_mici'), // 🧸 se poate adăuga un copil de 3–6 ani
   });
 });
 
 router.post('/copii', (req, res) => {
   const p = zonaParinte(req);
   if (one('SELECT COUNT(*) AS n FROM family_children WHERE parent_id = ?', p.id).n >= 8) throw new HttpError(400, 'Puteți avea cel mult 8 copii în cont.');
-  const s = F.copilNou(p.id, {
-    first_name: str(req.body?.first_name, 'Prenumele', { max: 40 }),
-    grade: int(req.body?.grade, 'Clasa', { min: 0, max: 4 }),
-    gender: oneOf(req.body?.gender, 'Fată sau băiat', ['F', 'M']),
-  });
+  const first_name = str(req.body?.first_name, 'Prenumele', { max: 40 });
+  const gender = oneOf(req.body?.gender, 'Fată sau băiat', ['F', 'M']);
+  // 🧸 3–6 ani: părintele alege vârsta (Acasă 3–6 ani, doar cât e pornit); altfel clasa, ca până acum
+  const mic = req.body?.varsta != null && req.body?.varsta !== '';
+  if (mic && !Produse.pornit('acasa_mici')) throw new HttpError(400, 'Varianta pentru 3–6 ani nu este deschisă încă.');
+  const s = mic
+    ? F.copilNou(p.id, { first_name, gender, grade: 0, varsta: oneOf(Number(req.body.varsta), 'Vârsta', Produse.VARSTE) })
+    : F.copilNou(p.id, { first_name, gender, grade: int(req.body?.grade, 'Clasa', { min: 0, max: 4 }) });
   res.status(201).json({ copil: copilOut(s) });
 });
 

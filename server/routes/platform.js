@@ -123,7 +123,17 @@ router.get('/stare', (_req, res) => {
     cookieSigur: process.env.COOKIE_SECURE === '1',
     parolaAdmin: Boolean(process.env.ADMIN_PASSWORD),
     plata: require('../plata').configurat(),
+    produse: require('../produse').stare(),
   });
+});
+/** 🧸 Produsele pentru grădiniță: pornite sau oprite din platformă (fără ACASA_MICI / GRADINITA pe Render, care au întâietate). */
+router.post('/produse/:cheie', (req, res) => {
+  const Pr = require('../produse');
+  if (!Pr.PRODUSE[req.params.cheie]) throw new HttpError(404, 'Produsul nu există.');
+  const da = !!req.body?.pornit;
+  Pr.seteaza(req.params.cheie, da);
+  log(req.user.id, null, `${Pr.PRODUSE[req.params.cheie].nume}: ${da ? 'pornit' : 'oprit'}`);
+  res.json({ produse: Pr.stare() });
 });
 // o copie proaspătă a bazei de date, descărcată de administrator
 router.get('/copii/descarca', async (req, res) => {

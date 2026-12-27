@@ -12,6 +12,9 @@ const RADACINA = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '
 export const PAGINI = [
   { html: 'familie.html', intrare: '/js/familie.js' },
   { html: 'index.html', intrare: '/js/app.js' },
+  // 🧸 produsele grădiniței: paginile lor, cu modulele lor
+  { html: 'mici.html', intrare: '/js/mici/app.js' },
+  { html: 'gradinita.html', intrare: '/js/gradinita/app.js' },
 ];
 const INCEPUT = '<!-- modulepreload: generat de scripts/modulepreload.mjs -->';
 const SFARSIT = '<!-- /modulepreload -->';

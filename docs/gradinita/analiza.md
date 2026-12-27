@@ -257,6 +257,17 @@ Detaliile tehnice și riscurile sunt în raportul D.
 9. **Prețul pentru grădinițe:** pe grădiniță, pe grupă sau pe copil? Structurile de grădiniță ale școlilor care sunt deja clienți intră în licența școlii sau se plătesc separat?
 10. **Pilotul:** ai grădinițe (de stat, structură a unei școli, privată) cu care putem testa în februarie–martie?
 
+### Răspunsurile lui Flavian (27.12.2026)
+1. Ordinea: DA (fundația, Acasă faza 0, Grădinița luna 1). Vocea: un cont nou, tot cu 6 milioane de credite.
+2. Premium la 3–6 ani: da; gratuitul primește și **o poveste pe săptămână din Premium**, ca să vadă ce pierde. Oferta doar la părinte.
+3. Fereastra Premium de la CP–IV rămâne cum e.
+4. Povestea de noapte: separată, doar audio, la început. În plus: statistici detaliate de utilizare în panoul platformei.
+5. Același Kooli, care poate apărea „mai mic” pentru cei mici.
+6. Cântecele: întâi muzică generată; dacă nu e bună, voce de om.
+7. Verificarea: o educatoare.
+8. Prețul pentru grădinițe: nehotărât.
+9. Pilot: da, Flavian are grădinițe.
+
 ## 7. Ce rămâne de verificat pe teren
 - Lista completă a celor „18 documente” ale educatoarei (scrisoarea metodică 2025–2026) și ce s-a schimbat în 2026–2027.
 - Cine strânge azi banii de hrană la stat și pe ce cale (numerar, POS, Ghișeul.ro); ce format cer DAS-urile pentru stimulentul educațional.

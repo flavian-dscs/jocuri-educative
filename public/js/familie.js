@@ -45,6 +45,10 @@ const noapteBlocataAici = () => {
 const app = document.getElementById('app');
 versiune();
 const CLASE = { 0: 'Clasa pregătitoare', 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
+// 🧸 copiii de 3–6 ani (Acasă 3–6 ani) au pagina lor, /mici: nimic din ce urmează nu se încarcă pentru ei
+const esteMic = (c) => c?.nivel === 'gradinita';
+const clasaText = (c) => (esteMic(c) ? `${c.varsta} ani · grădiniță` : CLASE[c.grade] || '');
+const laMici = (c, ce = '') => location.assign(`/mici?copil=${c.id}${ce}`);
 const SCRIPTURI = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular', 'lectii-cp', 'lectii-stiai', 'plus-matematica', 'plus-romana', 'plus-limbi', 'plus-stiinte', 'plus-arte', 'plus-extra', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'banca-extracurricular', 'banca-cp', 'materii', 'banca-lectii', 'vizual', 'intrebari', 'raport', 'joc'];
 let EU = null; // răspunsul de la /eu
 const PRAG = 8; // răspunsuri corecte din 10 ca să deschidă lecția următoare (la fel ca pe server)
@@ -214,6 +218,11 @@ async function porneste() {
     return cerePinDacaTrebuie(() => zonaParinte('Plata a fost anulată. Nu s-a plătit nimic.'));
   }
   if (!EU.copii.length) return zonaParinte();
+  // din pagina celor mici (/mici), „👪 Părinte”: direct la zona părintelui (cu PIN, dacă e pus)
+  if (new URLSearchParams(location.search).get('zona') === '1') {
+    history.replaceState(null, '', '/familie');
+    return cerePinDacaTrebuie(() => zonaParinte());
+  }
   // 🌙 povestea de noapte bună blocată rămâne blocată și după o reîncărcare a paginii
   if (noapteBlocataAici()) {
     const P = await modul('povesti').catch(() => null);
@@ -222,6 +231,7 @@ async function porneste() {
   }
   // întoarcerea din lecția animată: direct la copil
   const inapoi = EU.copii.find((c) => String(c.id) === new URLSearchParams(location.search).get('copil'));
+  if (inapoi && esteMic(inapoi)) return laMici(inapoi);
   if (inapoi) {
     await incarcaCufar(inapoi); // ce jocuri are deschise (și dacă intră direct la „Hai la joacă”)
     const q = new URLSearchParams(location.search);
@@ -366,7 +376,7 @@ function cineInvata() {
     card(
       h('h1', {}, 'Cine învață azi?'),
       h('div', { class: 'f-profiluri' },
-        EU.copii.map((c) => h('button', { class: 'f-profil', onclick: () => acasa(c) }, c.fise_noi ? h('span', { class: 'f-insigna', title: 'Fișe de făcut' }, `📝 ${c.fise_noi}`) : c.comunitate_noi ? h('span', { class: 'f-insigna', title: 'De la prieteni' }, `🏆 ${c.comunitate_noi}`) : null, avatar(c, 70), c.first_name, h('small', {}, CLASE[c.grade] || ''))),
+        EU.copii.map((c) => h('button', { class: 'f-profil', onclick: () => (esteMic(c) ? laMici(c) : acasa(c)) }, c.fise_noi ? h('span', { class: 'f-insigna', title: 'Fișe de făcut' }, `📝 ${c.fise_noi}`) : c.comunitate_noi ? h('span', { class: 'f-insigna', title: 'De la prieteni' }, `🏆 ${c.comunitate_noi}`) : null, avatar(c, 70), c.first_name, h('small', {}, clasaText(c)))),
         h('button', { class: 'f-profil', onclick: () => cerePin(zonaParinte) }, EU.necitite || EU.cereri_prieteni ? h('span', { class: 'f-insigna rosu', title: 'Mesaje și cereri noi' }, `🔔 ${EU.necitite + (EU.cereri_prieteni || 0)}`) : null, h('span', { class: 'parinte' }, '👪'), 'Părinte', h('small', {}, EU.parinte.are_pin ? '🔒 cu PIN' : 'setări'))),
     ),
     EU.copii.length ? Kooli.colt(null, 'cine') : null,
@@ -446,6 +456,16 @@ function butonCitit(c) {
 }
 
 /** Setările de siguranță și accesibilitate ale unui copil (zona părintelui). */
+/** 🧸 Un copil de 3–6 ani în zona părintelui: setările lui sunt în pagina celor mici (/mici), după poarta părintelui. */
+function copilMicInZona(c) {
+  return h('div', { class: 'f-copil' },
+    avatar(c, 52),
+    h('div', { class: 'info' }, h('b', {}, c.first_name), h('div', {}, `🧸 ${clasaText(c)}`), h('div', { class: 'f-mic' }, 'Interfața celor mici: totul e citit cu voce.')),
+    h('div', { class: 'act' },
+      h('button', { class: 'btn-mic', onclick: () => laMici(c) }, '🧸 Deschide'),
+      h('button', { class: 'btn-mic', onclick: () => laMici(c, '&parinte=1') }, '⚙️ Setări')));
+}
+
 async function setariCopil(c) {
   let d;
   try {
@@ -597,7 +617,12 @@ async function zonaParinte(mesajSus) {
   const copilMesaj = h('div', {});
   const copilForm = h('form', { class: 'f-form' },
     h('label', {}, 'Prenumele copilului', h('input', { name: 'first_name', required: true, maxLength: 40, autocomplete: 'off' })),
-    h('label', {}, 'Clasa', h('select', { name: 'grade' }, [0, 1, 2, 3, 4].map((g) => h('option', { value: g, selected: g === 1 }, CLASE[g])))),
+    EU.mici
+      // 🧸 întâi vârsta: 3–6 ani primesc interfața celor mici, în care totul e citit; de la clasa pregătitoare, clasa
+      ? h('label', {}, 'Câți ani are sau în ce clasă e?', h('select', { name: 'grade' },
+        h('optgroup', { label: 'Grădiniță (totul e citit cu voce)' }, [3, 4, 5, 6].map((v) => h('option', { value: `v${v}` }, v === 6 ? '6 ani, la grădiniță (grupa mare)' : `${v} ani`))),
+        h('optgroup', { label: 'Școală' }, [0, 1, 2, 3, 4].map((g) => h('option', { value: g, selected: g === 1 }, CLASE[g])))))
+      : h('label', {}, 'Clasa', h('select', { name: 'grade' }, [0, 1, 2, 3, 4].map((g) => h('option', { value: g, selected: g === 1 }, CLASE[g])))),
     h('div', { class: 'f-gen' }, h('label', {}, h('input', { type: 'radio', name: 'gender', value: 'F', required: true }), '👧 Fată'), h('label', {}, h('input', { type: 'radio', name: 'gender', value: 'M' }), '👦 Băiat')),
     h('button', { class: 'f-btn', type: 'submit' }, '+ Adaugă copilul'));
   copilForm.onsubmit = async (ev) => {
@@ -607,7 +632,9 @@ async function zonaParinte(mesajSus) {
     if (btn.disabled) return;
     btn.disabled = true;
     try {
-      const r = await api('/copii', Object.fromEntries(new FormData(copilForm)));
+      const date = Object.fromEntries(new FormData(copilForm));
+      if (/^v\d$/.test(date.grade)) (date.varsta = Number(date.grade.slice(1)), delete date.grade);
+      const r = await api('/copii', date);
       zonaParinte(`${r.copil.first_name} a fost adăugat${r.copil.gender === 'F' ? 'ă' : ''}. Apăsați „Gata” și alegeți-i profilul.`);
     } catch (e) {
       btn.disabled = false;
@@ -645,9 +672,9 @@ async function zonaParinte(mesajSus) {
   const listaCopii = EU.copii.map((c) => {
     const leaga = h('div', {});
     return h('div', {},
-      h('div', { class: 'f-copil' },
+      esteMic(c) ? copilMicInZona(c) : h('div', { class: 'f-copil' },
         avatar(c, 52),
-        h('div', { class: 'info' }, h('b', {}, c.first_name), h('div', {}, CLASE[c.grade], ` · Nivelul ${c.level} · 💰 ${c.coins}`), h('div', {}, c.clasa ? `🏫 ${c.clasa}` : 'Nelegat de o clasă'), limitaCopil(c, p) == null || c.ramas == null ? null : h('div', {}, `⏱️ azi: ${min(c.ramas)} din ${min(limitaCopil(c, p))} minute rămase`)),
+        h('div', { class: 'info' }, h('b', {}, c.first_name), h('div', {}, esteMic(c) ? `🧸 ${clasaText(c)}` : [CLASE[c.grade], ` · Nivelul ${c.level} · 💰 ${c.coins}`]), h('div', {}, c.clasa ? `🏫 ${c.clasa}` : 'Nelegat de o clasă'), limitaCopil(c, p) == null || c.ramas == null ? null : h('div', {}, `⏱️ azi: ${min(c.ramas)} din ${min(limitaCopil(c, p))} minute rămase`)),
         h('div', { class: 'act' },
           h('button', { class: 'btn-mic', onclick: () => promisiuneParinte(c) }, c.promisiune ? `${c.promisiune.emoji} ${c.promisiune.adunate}/${c.promisiune.tinta} ⭐` : '🎁 Promisiunea'),
           h('button', { class: 'btn-mic', onclick: () => raportParinte(c) }, '📊 Săptămâna'),

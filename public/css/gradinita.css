@@ -1,0 +1,24 @@
+/* 🧸 Portalul grădiniței: stilul lui, separat de portalul școlii (css/app.css). */
+:root { --g-mov: #7c3aed; --g-mov-inchis: #5b21b6; --g-fond: #faf7ff; --g-text: #1f2937; --g-gri: #6b7280; --g-linie: #e9e3f7; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.45 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: var(--g-text); background: var(--g-fond); }
+a { color: var(--g-mov-inchis); }
+.g-bara { display: flex; align-items: center; gap: 12px; padding: 10px max(16px, env(safe-area-inset-left)); background: #fff; border-bottom: 1px solid var(--g-linie); position: sticky; top: 0; z-index: 10; flex-wrap: wrap; }
+.g-logo { text-decoration: none; color: var(--g-text); font-size: 1.1rem; }
+.g-org { font-weight: 600; color: var(--g-mov-inchis); }
+.g-spatiu { flex: 1; }
+.g-pagina { max-width: 1100px; margin: 0 auto; padding: 20px 16px 60px; display: grid; gap: 16px; }
+.g-centru { max-width: 460px; min-height: 80vh; align-content: center; }
+.g-card { background: #fff; border: 1px solid var(--g-linie); border-radius: 16px; padding: 18px; display: grid; gap: 12px; }
+.g-card h2 { margin: 0; font-size: 1.15rem; }
+h1 { margin: 0; font-size: 1.5rem; }
+.g-form { display: grid; gap: 12px; }
+.g-form label { display: grid; gap: 4px; font-weight: 600; }
+input, select, textarea { font: inherit; padding: 10px 12px; border: 1px solid #d6cdea; border-radius: 10px; background: #fff; min-height: 44px; }
+.g-btn { font: inherit; font-weight: 700; border: 0; border-radius: 12px; padding: 10px 16px; min-height: 44px; background: var(--g-mov); color: #fff; cursor: pointer; }
+.g-btn:hover { background: var(--g-mov-inchis); }
+.g-btn.alb { background: #fff; color: var(--g-mov-inchis); border: 1px solid var(--g-linie); }
+.g-btn:disabled { opacity: .55; cursor: default; }
+.g-muted { color: var(--g-gri); }
+.g-mic { font-size: .9rem; color: var(--g-gri); margin: 0; }
+.g-eroare { color: #b91c1c; background: #fef2f2; border-radius: 10px; padding: 8px 12px; margin: 0; }
