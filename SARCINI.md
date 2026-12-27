@@ -58,6 +58,19 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
   descriptiv, înscrieri, pilot).
 - [ ] De verificat pe teren (secțiunea 7 din analiză): cele 18 documente, banii de hrană și DAS, ROFUIP pentru preșcolar.
 
+## 🏫 Grădinițe private, after-school și biroul grădinițelor de stat (cerut pe 27.12.2026)
+Flavian: „să te uiți și la partea de contabilitate… facturi… ce-au de trimis la ISJ-uri” și o analiză exhaustivă pentru
+grădinițele private și after-school-uri (comun/diferit, avantaje, hook-uri, raportul zilei cu AI, jocuri, vânzarea aplicației
+de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (after-school), G (biroul de stat), H (codul).
+- [x] Analiza (4 cercetări, cu surse; site-urile de presă și instituții au fost blocate de rețea, cifrele sunt din căutare).
+- [ ] **Hotărârile lui Flavian** (secțiunea 11 din sinteză): ordinea, modelul AI pentru rapoartele centrelor, codul de la
+  centru (zile Premium + credit sau comision), prețul pentru centre, încasările în primul pachet, piloții, contabilul de grădiniță.
+- [ ] A. Biroul grădinițelor de stat: porțiile pentru mâine, biroul școlii deschis grădinițelor cu personalitate juridică,
+  „cât aveți de plată” (după discuția cu un contabil: calculul hranei cu reportul zilelor absente).
+- [ ] B. After-school, pachetul 1: fundația (produs separat, comutator oprit pe live, manual separat), prezența și preluarea,
+  temele pe copil, raportul de seară cu AI, puntea spre acasă.
+- [ ] C. Grădinița privată (setarea „privat”), D. jocurile „după teme” și codurile de la centru, E. situația lunară de plată.
+
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
 Hotărâte de Flavian pe 26.12.2026 (făcute în v134, publicată pe 27.12.2026):

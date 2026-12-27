@@ -233,6 +233,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   „Aplicația pentru acasă (părinți)”: părinții au manualul lor în aplicația pentru acasă („📘 Ajutor”, „📘 Cum încep?”), iar
   grădinițele în portalul lor („❔ Cum fac?”). Kooli răspunde din manualul locului: la școală din cel al școlii, părintelui din
   cel de acasă. La școală, un articol nou spune unde găsesc părinții ajutorul (`elevi-ajutor-parinti`).
+- 🏫 Analiză pentru grădinițe private, after-school-uri și biroul grădinițelor de stat (doar documente, nimic nou în aplicație).
 - **📈 Statistici de utilizare în panoul platformei** (cerut de Flavian pe 27.12): pagina nouă „📈 Statistici de utilizare” din
   meniul Platformă (doar echipa). Pentru fiecare produs (școala, aplicația de acasă, Acasă 3–6 ani, portalul grădiniței):
   câte conturi diferite l-au folosit, graficul pe zile și secțiunile cele mai deschise, cu persoanele unice (aceeași persoană în
