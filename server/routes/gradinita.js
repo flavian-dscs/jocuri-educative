@@ -14,6 +14,7 @@ const H = require('../gradinita-hrana');
 const S = require('../gradinita-seara');
 const CC = require('../centru-cod'); // 🎒➜🏠 codul centrului și familiile conectate
 const A = require('../after-school');
+const AJ = require('../as-joc');
 const ST = require('../structuri'); // 🏫 grădinița-structură și școala coordonatoare
 
 function faRuter(tip = 'gradinita') {
@@ -296,6 +297,11 @@ if (AS) {
     A.poateNota(req.gradinita);
     const gr = G.grupa(req.user, req.gradinita, req.params.gid);
     res.json(A.noteaza(req.user, gr, G.copilDinGrupa(gr, req.params.cid), req.body || {}));
+  });
+  // 🎲 jocul „după teme”: întrebări pe clasa fiecărui copil, steluțe pe echipe; nu se salvează nimic
+  router.get('/:orgId/grupe/:gid/joc', async (req, res) => {
+    const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+    res.json(await AJ.pentruGrupa(gr, String(req.query.materie || 'teme')));
   });
   // 📚 temele pe copil
   router.get('/:orgId/grupe/:gid/teme', (req, res) => {

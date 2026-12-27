@@ -153,3 +153,17 @@ details.g-card[open] > summary { margin-bottom: 8px; }
 .g-cifre > div { background: #f8f7ff; border: 1px solid #e9e5ff; border-radius: 12px; padding: 10px 12px; display: flex; flex-direction: column; }
 .g-cifre b { font-size: 1.6rem; }
 .g-cifre span { font-size: .9rem; color: #555; }
+
+/* 🎲 jocul „după teme” (after-school): mare, pentru tableta din mijlocul grupei */
+.g-btn.mare { min-height: 64px; padding: 14px 20px; font-size: 1.2rem; }
+.g-joc-ceas { font-size: 1.3rem; font-variant-numeric: tabular-nums; }
+.g-joc-echipe { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.g-joc-echipa { border: 2px solid var(--g-linie); border-radius: 999px; padding: 8px 14px; font-size: 1.05rem; background: #fff; }
+.g-joc-echipa.activ { border-color: var(--g-mov); background: #ede9fe; }
+.g-joc-scena { display: grid; gap: 12px; }
+.g-joc-rand { font-size: 1.3rem; font-weight: 700; margin: 0; }
+.g-joc-intrebare { font-size: 1.7rem; font-weight: 700; line-height: 1.3; margin: 4px 0; overflow-wrap: anywhere; }
+.g-joc-variante { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.g-joc-variante .g-btn.bun { background: #16a34a; color: #fff; border-color: #16a34a; }
+.g-joc-variante .g-btn.gresit { background: #fee2e2; color: #991b1b; }
+.g-joc-variante .g-btn:disabled { cursor: default; opacity: 1; }

@@ -119,7 +119,11 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
   târziu** (are nevoie de facturi și e-Factura, adică documente oficiale).
 - [x] E. Situația lunară de plată (privat): taxa lunară pe program, adunată la masă, cu reducerea în procente pe tot; biletele și
   pagina părintelui arată taxa. Tabel de lucru, nu factură. **Plata lunară la after-school rămâne pentru mai târziu.**
-- [ ] D. Jocurile „după teme” pe grupe combinate (codurile de la centru sunt gata în AS5).
+- [x] D. Jocul „după teme” pe grupe amestecate (fila „🎲 După teme” la after-school; codurile de la centru sunt gata în AS5).
+  Decizii luate de mine: steluțele sunt ale echipei și nu se salvează (fără clasamente, fără date noi despre copii); 15 minute
+  pe tabletă, apoi un joc fără ecran; întrebările doar din lecțiile De bază, fără cele cu sunet; fără vocea dispozitivului
+  (animatorul citește la CP și clasa I). **Doar la after-school**: pentru grădiniță (3–6 ani) nu avem încă întrebări potrivite.
+  Rămân pentru mai târziu: „mesajele” din pachetul D (notificările centrului către familii, pe email și telefon).
 
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).

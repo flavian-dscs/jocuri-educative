@@ -102,6 +102,25 @@ export default [
     ],
   },
   {
+    id: 'after-school-dupa-teme',
+    titlu: 'Cum pornesc jocul pe echipe de după teme?',
+    roluri: ['profesor', 'director', 'secretariat'],
+    pagini: [],
+    cuvinte: 'dupa teme joc echipe intrebari tableta plictiseala timp liber grupa amestecata clase diferite stelute fara ecran joc de miscare',
+    pasi: [
+      'Deschideți grupa și fila **🎲 După teme**.',
+      'Alegeți câte echipe faceți (2, 3 sau 4) și de unde vin întrebările: din temele de azi (materiile notate în fila „📚 Temele”), matematică, limba română, științe sau amestecat.',
+      'Apăsați **▶ Pornește jocul**. Ceasul numără 15 minute.',
+      'La rândul fiecărei echipe, atingeți clasa copilului care răspunde: întrebarea e de clasa lui. Copilul atinge răspunsul; dacă e bun, echipa primește o ⭐. Apoi **Mai departe ➜**.',
+      'La final (sau mai devreme, cu **⏹ Gata, terminăm**) apare un joc fără ecran pentru toată grupa. **🔀 Alt joc** arată altul, **↺ Încă o rundă** pornește din nou.',
+    ],
+    note: [
+      'Așa, un copil de la CP și unul de clasa a IV-a joacă în aceeași echipă, fiecare la nivelul lui. La CP și clasa I, citiți întrebarea cu voce tare.',
+      'Întrebările sunt din lecțiile sKOOLplay pentru clasele primare. Steluțele sunt ale echipei, nu ale copilului, și nu se salvează nicăieri: nu e un clasament.',
+      'Recomandăm cel mult 15–20 de minute pe tabletă, apoi jocul fără ecran. Jocurile fără ecran nu cer materiale (cel mult o minge) și au o variantă pentru cei mici.',
+    ],
+  },
+  {
     id: 'after-school-seara',
     titlu: 'Cum trimit familiei raportul de seară?',
     roluri: ['profesor', 'director'],

@@ -250,6 +250,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   În portal văd „🏫 Intrați din contul școlii coordonatoare” și „🗂️ Biroul școlii coordonatoare”. Legătura o desface oricare
   director; demo doar cu demo (grădinița demo e structura școlii demo). Articole noi: `gradinita-scoala-coordonatoare`
   (manualul grădiniței) și `birou-structuri-gradinita` (manualul biroului școlii).
+- **🎲 Jocul „după teme” (after-school)**: fila nouă a grupei. Echipe (2–4: 🦊 Vulpițele, 🦉 Bufnițele, 🐻 Ursuleții,
+  🐝 Albinuțele), 15 minute pe tabletă; la fiecare rând animatorul atinge clasa copilului care răspunde, iar întrebarea e de clasa
+  lui (din lecțiile animate, pe materiile temelor notate azi; altfel matematică și română; sau aleasă de animator). Răspunsul bun
+  dă o ⭐ echipei. La final, un joc fără ecran pentru toată grupa (10 jocuri originale, fără materiale, cu varianta pentru cei
+  mici). Nu se salvează nimic (nici scoruri, nici răspunsuri). Articol nou: `after-school-dupa-teme` (manualul after-school).
 - **🏡 Grădinița privată**: directorul are pe prima pagină „⚙️ Tipul grădiniței”, cu **Este grădiniță privată** / **Este
   grădiniță de stat**. La privată: „💰 Hrana pe lună” devine **„💰 Situația lunară de plată”**, cu taxa lunară pe program (normal,
   prelungit, săptămânal) adunată la masă: (masa − zilele reportate + taxa) × (100 − reducerea) %. Masa poate lipsi (inclusă în
