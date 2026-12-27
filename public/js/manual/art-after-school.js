@@ -84,6 +84,24 @@ export default [
     ],
   },
   {
+    id: 'after-school-teme',
+    titlu: 'Cum notez temele fiecărui copil?',
+    roluri: ['profesor', 'director', 'secretariat'],
+    pagini: [],
+    cuvinte: 'teme tema lectii materie gata partial acasa ajutor matematica romana citit nu are teme',
+    pasi: [
+      'Deschideți grupa și fila **📚 Temele**.',
+      'La copil, apăsați **+ Temă**, alegeți materia, cum a rămas tema (gata, parțial, rămâne pentru acasă) și cât ajutor i-a trebuit.',
+      'Dacă vreți, scrieți o notă scurtă pentru familie (de exemplu ce rămâne de făcut acasă), apoi **💾 Salvează**.',
+      'Un copil care nu are teme azi: **— Nu are teme**.',
+    ],
+    note: [
+      'Materiile sunt după clasa copilului: la CP–II „Comunicare în limba română” și „Matematică și explorarea mediului”, la III–IV „Limba și literatura română”, „Matematică”, „Științe ale naturii” și celelalte.',
+      'Ca să schimbați sau să ștergeți o temă, atingeți-o în dreptul copilului.',
+      'Familia vede temele de azi pe pagina ei, la „📚 Temele de azi”. Nu e catalog: nu se dau note și nu se compară copiii.',
+    ],
+  },
+  {
     id: 'after-school-anunturi-cereri',
     titlu: 'Cum trimit anunțuri părinților și cum răspund la cererile lor?',
     roluri: ['profesor', 'director', 'secretariat'],
@@ -139,7 +157,7 @@ export default [
     titlu: 'Ce găsesc pe pagina de la after-school a copilului meu?',
     roluri: ['parinte'],
     pagini: [],
-    cuvinte: 'parinte after school pagina anunturi meniu absenta invoire cine il ia azi animator cerere sosit plecat ora lista',
+    cuvinte: 'parinte after school pagina anunturi meniu absenta invoire cine il ia azi animator cerere sosit plecat ora lista teme',
     pasi: [
       'Deschideți linkul primit de la after-school (sau scanați codul QR de pe bilet).',
       'La „📣 Anunțuri”, citiți anunțurile și apăsați **✓ Am citit**.',
@@ -149,6 +167,7 @@ export default [
     note: [
       'Sus, la „🚪 Azi la after-school”, vedeți la ce oră a ajuns copilul azi, când a plecat și cu cine, și cine e pe lista celor care pot veni după el.',
       'Dacă vine altcineva după copil, trimiteți „Cine îl ia azi” cu numele și prenumele persoanei.',
+      'La „📚 Temele de azi” vedeți ce teme a făcut copilul la after-school, ce a rămas pentru acasă și cât ajutor i-a trebuit.',
       'Mai jos e meniul săptămânii (prânzul și gustarea), cu alergenii fiecărei mese.',
       'Nu dați linkul mai departe: este doar pentru familia copilului.',
     ],

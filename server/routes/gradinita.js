@@ -250,7 +250,7 @@ router.get('/:orgId/grupe/:gid/prezenta-luna', (req, res) => {
   res.json({ grupa: gr.nume, ...G.prezentaLuna(gr, req.query.luna || G.azi().slice(0, 7)) });
 });
 
-// ---------------------------------------------------------------- 🚪 sosirea, plecarea și cine îl ia (doar after-school)
+// ---------------------------------------------------------------- 🚪 sosirea și plecarea, 📚 temele (doar after-school)
 if (AS) {
   router.get('/:orgId/grupe/:gid/preluare', (req, res) => {
     const gr = G.grupa(req.user, req.gradinita, req.params.gid);
@@ -260,6 +260,16 @@ if (AS) {
     A.poateNota(req.gradinita);
     const gr = G.grupa(req.user, req.gradinita, req.params.gid);
     res.json(A.noteaza(req.user, gr, G.copilDinGrupa(gr, req.params.cid), req.body || {}));
+  });
+  // 📚 temele pe copil
+  router.get('/:orgId/grupe/:gid/teme', (req, res) => {
+    const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+    res.json(A.teme(gr, G.eData(req.query.zi) ? req.query.zi : G.azi()));
+  });
+  router.put('/:orgId/grupe/:gid/teme/:cid', (req, res) => {
+    if (!['director', 'profesor', 'secretariat'].includes(req.gradinita.role)) throw new HttpError(403, 'Temele le notează animatorul.');
+    const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+    res.json(A.salveazaTema(req.user, gr, G.copilDinGrupa(gr, req.params.cid), req.body || {}));
   });
   router.post('/:orgId/grupe/:gid/copii/:cid/persoane', (req, res) => {
     A.poateNota(req.gradinita);

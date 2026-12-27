@@ -182,6 +182,33 @@ test('portalul after-school-ului: comutatorul, rolurile, copiii cu clasa și șc
     const pid = r.body.preluare.persoane[0].id;
     assert.deepEqual((await an('DELETE', `${L}/${pid}`)).body.persoane, []);
 
+    // 📚 temele pe copil: materiile după clasă, gata / parțial / pentru acasă, ajutorul, „nu are teme”, părintele
+    const T = `/api/after-school/${orgId}/grupe/${gid}/teme`;
+    r = await an('GET', T);
+    assert.equal(r.status, 200, r.text);
+    const ct3 = r.body.copii.find((c) => c.id === copil.id); // clasa a III-a
+    assert.deepEqual(ct3.materii.slice(0, 3).map((m) => m.nume), ['Limba și literatura română', 'Matematică', 'Științe ale naturii']);
+    const luca = r.body.copii.find((c) => c.prenume === 'Luca'); // CP
+    assert.equal(luca.materii[1].nume, 'Matematică și explorarea mediului');
+    assert.ok(!luca.materii.some((m) => m.id === 'istorie'));
+    assert.equal((await an('PUT', `${T}/${copil.id}`, { materie: 'desen', stare: 'gata' })).status, 400);
+    assert.equal((await an('PUT', `${T}/${copil.id}`, { materie: 'matematica', stare: 'nu' })).status, 400);
+    assert.equal((await ct('PUT', `${T}/${copil.id}`, { materie: 'matematica', stare: 'gata' })).status, 403);
+    r = await an('PUT', `${T}/${copil.id}`, { materie: 'matematica', stare: 'gata', ajutor: 'putin' });
+    assert.equal(r.status, 200, r.text);
+    r = await an('PUT', `${T}/${copil.id}`, { materie: 'romana', stare: 'acasa', nota: 'Mai are de citit textul.' });
+    assert.deepEqual(r.body.teme.map((x) => [x.materie_text, x.stare, x.ajutor]), [['Matematică', 'gata', 'putin'], ['Limba și literatura română', 'acasa', '']]);
+    r = await an('PUT', `${T}/${copil.id}`, { materie: 'matematica', stare: 'partial', ajutor: 'mult' });
+    assert.equal(r.body.teme.find((x) => x.materie === 'matematica').stare, 'partial', 'se schimbă, nu se dublează');
+    r = await p('GET', `/api/after-school/p/${token}`);
+    assert.deepEqual(r.body.preluare.teme.map((x) => [x.materie_text, x.stare_text, x.nota]), [['Matematică', '½ Parțial', ''], ['Limba și literatura română', '🏠 Rămâne pentru acasă', 'Mai are de citit textul.']]);
+    r = await an('PUT', `${T}/${luca.id}`, { materie: 'toate', stare: 'fara' });
+    assert.deepEqual(r.body.teme.map((x) => x.materie_text), ['Toate temele']);
+    r = await an('PUT', `${T}/${luca.id}`, { materie: 'romana', stare: 'gata' });
+    assert.deepEqual(r.body.teme.map((x) => x.materie), ['romana'], 'o temă scoate „nu are teme”');
+    r = await an('PUT', `${T}/${luca.id}`, { materie: 'romana', stare: 'sterge' });
+    assert.deepEqual(r.body.teme, []);
+
     // paginile
     for (const url of ['/after-school', '/after-school/grupa/3', `/after-school/p/${token}`]) {
       const pg = await p('GET', url);
@@ -204,6 +231,7 @@ test('portalul after-school-ului: comutatorul, rolurile, copiii cu clasa și șc
     assert.ok(r.body.grupe.every((g) => g.copii === 12));
     assert.ok(one('SELECT COUNT(*) AS n FROM as_persoane p JOIN gr_copii c ON c.id = p.copil_id WHERE c.org_id = ?', demo).n >= 48, 'lista persoanelor la fiecare copil');
     assert.ok(one('SELECT COUNT(*) AS n FROM as_preluare p JOIN gr_copii c ON c.id = p.copil_id WHERE c.org_id = ? AND p.plecat_la IS NOT NULL', demo).n > 100, 'orele din zilele trecute');
+    assert.ok(one('SELECT COUNT(*) AS n FROM as_teme t JOIN gr_copii c ON c.id = t.copil_id WHERE c.org_id = ?', demo).n > 50, 'temele din ultimele zile');
     assert.equal((await admin('POST', '/api/after-school/demo')).status, 200, 'se reface');
     assert.equal(one("SELECT COUNT(*) AS n FROM organizations WHERE type = 'after_school' AND demo = 1").n, 1);
   } finally {

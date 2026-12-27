@@ -95,7 +95,9 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
     plecare, pe pagina părintelui orele de azi și lista. Decizii luate de mine: aplicația atenționează, nu blochează plecarea
     (decizia rămâne a omului de la after-school); telefonul persoanei îl vede doar personalul; corecturi cel mult 7 zile în
     urmă; sosirea îl trece și prezent. Doar la after-school deocamdată (se poate deschide și grădinițelor, dacă vreți).
-  - [ ] AS3. Temele pe copil.
+  - [x] AS3. Temele pe copil: fila „📚 Temele”, materiile după clasă, gata/parțial/rămâne pentru acasă, ajutorul, nota pentru
+    familie, „Nu are teme”; pe pagina părintelui „📚 Temele de azi”. Decizii luate de mine: fără note și fără comparații (nu e
+    catalog); cardul copilului se face verde doar când toate temele sunt gata, altfel rămâne neutru (fără roșu pentru „parțial”).
   - [ ] AS4. Raportul de seară after-school (temele + 10 minute acasă), cu Haiku.
   - [ ] AS5. Puntea spre acasă: codul centrului → credite (reducere la abonamentul centrului).
 - [ ] C. Grădinița privată (setarea „privat”), D. jocurile „după teme” și codurile de la centru, E. situația lunară de plată.

@@ -1,12 +1,13 @@
 'use strict';
 // 🎒 After-school-ul demo, pentru prezentări: două grupe cu copii inventați de la CP la clasa a IV-a (cu clasa și școala),
-// prezența ultimelor două săptămâni (cu orele de sosire și plecare și cine a venit după copil), lista persoanelor autorizate, alergii, prânzul și gustarea, anunțuri și cereri de la părinți. Îl face (sau îi
+// prezența ultimelor două săptămâni (cu orele de sosire și plecare și cine a venit după copil), lista persoanelor autorizate,
+// temele din ultimele zile, alergii, prânzul și gustarea, anunțuri și cereri de la părinți. Îl face (sau îi
 // reface datele) administratorul platformei, din portalul after-school-ului. Se deschide și cu comutatorul AFTER_SCHOOL
 // oprit (organizația are demo = 1). Numele de copii, de animatori și de școli sunt inventate.
 const crypto = require('node:crypto');
 const { one, run } = require('./db');
 const G = require('./gradinita');
-require('./after-school'); // tabelele sosirii și plecării
+const A = require('./after-school'); // tabelele sosirii, plecării și temelor
 const { hashPassword } = require('./auth');
 
 const NUME_ORG = 'After-school demo „Ghiozdanul vesel”';
@@ -68,6 +69,14 @@ function refa(admin) {
         const lipsa = (c === copii[2] && zi_i < 2) || rnd() < 0.07;
         run('INSERT INTO gr_prezenta (copil_id, zi, prezent, motiv) VALUES (?, ?, ?, ?)', c.id, zi, lipsa ? 0 : 1, lipsa ? (c === copii[2] ? 'boala' : 'familie') : null);
         if (!lipsa) run('INSERT INTO as_preluare (copil_id, zi, sosit_la, plecat_la, luat_de, autorizat, notat_de) VALUES (?, ?, ?, ?, ?, 1, ?)', c.id, zi, hh(750 + Math.floor(rnd() * 45)), hh(990 + Math.floor(rnd() * 90)), pers[Math.floor(rnd() * pers.length)][0], an.id);
+        if (!lipsa && zi_i < 4) { // temele din ultimele patru zile: două materii, de cele mai multe ori gata
+          const m = A.materiiPentru(c.clasa).map((x) => x.id).filter((x) => x !== 'alta');
+          for (const mat of [m[0], m[1 + Math.floor(rnd() * (m.length - 1))]]) {
+            const x = rnd();
+            run('INSERT OR IGNORE INTO as_teme (copil_id, zi, materie, stare, ajutor, nota, actualizat_de) VALUES (?, ?, ?, ?, ?, ?, ?)', c.id, zi, mat,
+              x < 0.7 ? 'gata' : x < 0.88 ? 'partial' : 'acasa', rnd() < 0.6 ? '' : rnd() < 0.7 ? 'putin' : 'mult', x >= 0.88 ? 'Mai are de citit textul o dată, cu voce tare.' : '', an.id);
+          }
+        }
       }
       // azi (dacă e zi de școală): cei mai mulți au sosit, doi au și plecat
       if (![0, 6].includes(new Date(`${azi}T12:00:00Z`).getUTCDay()) && c !== copii[2] && ci < 10) {

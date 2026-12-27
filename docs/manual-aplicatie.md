@@ -124,7 +124,7 @@ aplicația.”
 10. **Ce e nou** (pe versiuni)
 11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
     cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță
-12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil),
+12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), temele pe copil,
     anunțurile și cererile, prânzul, gustarea și alergiile, linkul părinților, pagina părinților de la after-school
 
 ## Unde stau articolele (sursa unică)
@@ -317,6 +317,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   nici familia n-a anunțat-o azi la „Cine îl ia azi”, apare o atenționare (verificați actul, sunați părintele); plecarea nu e
   blocată. Se corectează cel mult 7 zile în urmă. Părintele vede pe pagina lui „🚪 Azi la after-school” (orele și cine a venit)
   și lista, fără telefoane. Nu se păstrează CNP sau seria buletinului.
+- 📚 After-school: **Temele** (fila grupei): la fiecare copil, **+ Temă** cu materia (după clasa lui: la CP–II „Comunicare în
+  limba română” și „Matematică și explorarea mediului”, la III–IV „Limba și literatura română”, „Matematică”, „Științe ale
+  naturii”, Istorie și Geografie la a IV-a…), cum a rămas (gata, parțial, rămâne pentru acasă), cât ajutor i-a trebuit și o
+  notă scurtă; **— Nu are teme** pentru zilele fără teme. Familia vede „📚 Temele de azi” pe pagina ei. Nu e catalog: fără note,
+  fără comparații între copii.
 - 🍲 Grădinița: **Porțiile pentru mâine** (director, secretariat, contabilitate): pe fiecare grupă înscrișii, absențele anunțate
   de părinți și porțiile, plus meniul zilei și porțiile separate pentru alergii (numele copiilor doar la director).
 - 💰 Grădinița: **Hrana pe lună**: regulile puse de grădiniță (tariful pe zi pe program, ce absențe se scad, ora-limită,

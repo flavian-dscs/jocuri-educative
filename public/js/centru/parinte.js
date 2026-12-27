@@ -33,6 +33,7 @@ export async function parinte(app, cod) {
     h('main', { class: 'g-pagina' },
       h('div', { class: 'g-titlu' }, h('h1', {}, `Bună ziua! Pagina lui ${copil.prenume}`), h('p', { class: 'g-muted' }, tx(`În ultimele 30 de zile: ${d.prezenta.prezente} zile la grădiniță${d.prezenta.absente ? `, ${d.prezenta.absente} ${d.prezenta.absente === 1 ? 'zi' : 'zile'} absent` : ''}.`))),
       preluare(d),
+      teme(d),
       seara(d, cod),
       anunturi(d, cod, necitite, reia),
       plata(d),
@@ -42,7 +43,7 @@ export async function parinte(app, cod) {
 }
 
 function anunturi(d, cod, necitite, reia) {
-  return card(`📣 Anunțuri${necitite ? ` (${necitite} noi)` : ''}`,
+  return card(`📣 Anunțuri${necitite ? ` (${necitite} ${necitite === 1 ? 'nou' : 'noi'})` : ''}`,
     d.anunturi.length ? h('div', { class: 'g-lista' }, ...d.anunturi.map((a) => h('article', { class: `g-anunt ${a.citit ? '' : 'nou'}` },
       h('div', { class: 'g-rand' }, h('b', {}, (a.important ? '⭐ ' : '') + a.titlu), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-mic' }, tx(`${a.autor}${a.toata ? ' · toată grădinița' : ''} · ${scurt(a.created_at.slice(0, 10))}`))),
       h('p', { class: 'g-text' }, a.text),
@@ -111,9 +112,18 @@ function preluare(d) {
   if (!p) return null;
   const a = p.azi;
   return card('🚪 Azi la after-school',
-    h('p', {}, !a ? `${d.copil.prenume} nu a ajuns încă azi la after-school.` : a.plecat_la ? `A sosit la ${a.sosit_la} și a plecat la ${a.plecat_la}, cu ${a.luat_de}.` : `A sosit la ${a.sosit_la}. E la after-school.`),
+    !a && [0, 6].includes(new Date().getDay()) ? null : h('p', {}, !a ? `${d.copil.prenume} nu a ajuns încă azi la after-school.` : a.plecat_la ? `A sosit la ${a.sosit_la} și a plecat la ${a.plecat_la}, cu ${a.luat_de}.` : `A sosit la ${a.sosit_la}. E la after-school.`),
     h('p', { class: 'g-mic' }, h('b', {}, '👥 Cine poate veni după copil: '), p.persoane.length ? p.persoane.map((x) => `${x.nume}${x.relatie ? ` (${x.relatie})` : ''}`).join(', ') : 'nu e nimeni pe listă încă.'),
     h('p', { class: 'g-mic' }, 'Dacă vine altcineva după copil, scrieți mai jos, la „🚸 Cine îl ia azi”, numele și prenumele persoanei. Pentru o schimbare pe listă, scrieți animatorului.'));
+}
+/** 📚 After-school: temele de azi, cum au rămas și cât ajutor a trebuit (fără note: nu e catalog). */
+function teme(d) {
+  const x = d.preluare?.teme;
+  if (!x?.length) return null;
+  if (x.some((t) => t.materie === 'toate')) return card('📚 Temele de azi', h('p', {}, 'Azi nu a avut teme de făcut la after-school.'));
+  return card('📚 Temele de azi',
+    h('ul', { class: 'g-lista g-teme' }, ...x.map((t) => h('li', {}, h('b', {}, `${t.materie_text}: `), `${t.stare_text}`, t.ajutor ? ` · ${t.ajutor_text.toLowerCase()}` : '', t.nota ? h('div', { class: 'g-mic' }, t.nota) : null))),
+    x.some((t) => t.stare === 'acasa' || t.stare === 'partial') ? h('p', { class: 'g-mic' }, 'Ce a rămas „pentru acasă” sau „parțial” se termină acasă, în seara aceasta.') : null);
 }
 
 function plata(d) {

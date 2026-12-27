@@ -30,6 +30,17 @@ CREATE TABLE IF NOT EXISTS as_preluare (
   notat_de   INTEGER REFERENCES users(id) ON DELETE SET NULL,
   PRIMARY KEY (copil_id, zi)
 );
+CREATE TABLE IF NOT EXISTS as_teme (
+  copil_id      INTEGER NOT NULL REFERENCES gr_copii(id) ON DELETE CASCADE,
+  zi            TEXT NOT NULL,
+  materie       TEXT NOT NULL,
+  stare         TEXT NOT NULL CHECK (stare IN ('gata','partial','acasa','fara')),
+  ajutor        TEXT NOT NULL DEFAULT '' CHECK (ajutor IN ('','putin','mult')),
+  nota          TEXT NOT NULL DEFAULT '',
+  actualizat_de INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  actualizat_la TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (copil_id, zi, materie)
+);
 `);
 
 const MAX_PERSOANE = 8;
@@ -126,11 +137,63 @@ function noteaza(user, gr, copil, b) {
   return { ...ziua(gr, zi), autorizat };
 }
 
-/** Pe pagina părintelui: orele de azi și lista (fără telefoane). */
+/** Pe pagina părintelui: orele de azi, lista (fără telefoane) și temele de azi. */
 function pentruParinte(c) {
   const zi = G.azi();
   const r = one('SELECT sosit_la, plecat_la, luat_de FROM as_preluare WHERE copil_id = ? AND zi = ?', c.id, zi);
-  return { azi: r ? { sosit_la: r.sosit_la, plecat_la: r.plecat_la, luat_de: r.plecat_la ? r.luat_de : '' } : null, persoane: persoaneOut(c.id, false) };
+  return { azi: r ? { sosit_la: r.sosit_la, plecat_la: r.plecat_la, luat_de: r.plecat_la ? r.luat_de : '' } : null, persoane: persoaneOut(c.id, false), teme: temeCopil(c, zi) };
 }
 
-module.exports = { RELATII, MAX_PERSOANE, poateNota, persoaneOut, adaugaPersoana, stergePersoana, eAutorizat, ziua, noteaza, pentruParinte, ora };
+// ---------------------------------------------------------------- AS3. temele pe copil
+// Animatorul notează, la fiecare copil, temele de azi: materia, cum a rămas (gata, parțial, rămâne pentru acasă) și cât
+// ajutor i-a trebuit. „Nu are teme azi” e un rând cu materia „toate”. Nu e catalog și nu se dau note: e pentru familie.
+// Materiile sunt cele din planul-cadru pentru clasele primare; numele diferă la CP–II (de exemplu „Matematică și explorarea mediului”).
+const STARI_TEMA = { gata: '✓ Gata', partial: '½ Parțial', acasa: '🏠 Rămâne pentru acasă', fara: '— Nu are temă' };
+const AJUTOR = { '': 'Singur', putin: 'Cu puțin ajutor', mult: 'Cu mult ajutor' };
+const MATERII = [
+  ['romana', (c) => (c >= 3 ? 'Limba și literatura română' : 'Comunicare în limba română')],
+  ['matematica', (c) => (c >= 3 ? 'Matematică' : 'Matematică și explorarea mediului')],
+  ['stiinte', (c) => (c >= 3 ? 'Științe ale naturii' : null)],
+  ['limba_moderna', () => 'Limba modernă'],
+  ['istorie', (c) => (c === 4 ? 'Istorie' : null)],
+  ['geografie', (c) => (c === 4 ? 'Geografie' : null)],
+  ['civica', (c) => (c >= 3 ? 'Educație civică' : null)],
+  ['lectura', () => 'Lectură'],
+  ['alta', () => 'Altă temă'],
+];
+/** Materiile pentru clasa copilului (fără clasă: toate, cu numele de la III–IV). */
+const materiiPentru = (clasa) => MATERII.map(([id, f]) => ({ id, nume: f(clasa == null ? 3 : clasa) ?? (clasa == null ? f(4) : null) })).filter((m) => m.nume);
+const numeMaterie = (id, clasa) => (id === 'toate' ? 'Toate temele' : (MATERII.find((m) => m[0] === id)?.[1](clasa == null ? 3 : clasa) ?? MATERII.find((m) => m[0] === id)?.[1](4) ?? id));
+const temaOut = (r, clasa) => ({ materie: r.materie, materie_text: numeMaterie(r.materie, clasa), stare: r.stare, stare_text: STARI_TEMA[r.stare], ajutor: r.ajutor, ajutor_text: AJUTOR[r.ajutor], nota: r.nota });
+const temeCopil = (c, zi) => all("SELECT * FROM as_teme WHERE copil_id = ? AND zi = ? ORDER BY CASE materie WHEN 'toate' THEN 0 ELSE 1 END, rowid", c.id, zi).map((r) => temaOut(r, c.clasa));
+
+function teme(gr, zi) {
+  return {
+    zi, azi: G.azi(), stari: STARI_TEMA, ajutor: AJUTOR,
+    copii: G.copiiGrupei(gr.id).map((c) => ({ id: c.id, prenume: c.prenume, nume: c.nume, clasa: c.clasa, clasa_text: G.CLASE[c.clasa] || '', materii: materiiPentru(c.clasa), teme: temeCopil(c, zi) })),
+  };
+}
+/** Salvează (sau șterge, cu stare = 'sterge') tema unui copil la o materie. „toate” + „fara” = nu are teme azi (șterge restul). */
+function salveazaTema(user, gr, copil, b) {
+  const zi = ziValida(b?.zi || G.azi());
+  const materie = String(b?.materie || '');
+  if (b?.stare === 'sterge') {
+    run('DELETE FROM as_teme WHERE copil_id = ? AND zi = ? AND materie = ?', copil.id, zi, materie);
+    return { zi, copil: copil.id, teme: temeCopil(copil, zi) };
+  }
+  if (materie === 'toate') {
+    run('DELETE FROM as_teme WHERE copil_id = ? AND zi = ?', copil.id, zi);
+    run("INSERT INTO as_teme (copil_id, zi, materie, stare, actualizat_de) VALUES (?, ?, 'toate', 'fara', ?)", copil.id, zi, user.id);
+    return { zi, copil: copil.id, teme: temeCopil(copil, zi) };
+  }
+  if (!MATERII.some((m) => m[0] === materie)) throw new HttpError(400, 'Alegeți materia.');
+  if (!STARI_TEMA[b?.stare]) throw new HttpError(400, 'Alegeți cum a rămas tema.');
+  const ajutor = AJUTOR[b.ajutor] !== undefined ? b.ajutor : '';
+  run("DELETE FROM as_teme WHERE copil_id = ? AND zi = ? AND materie = 'toate'", copil.id, zi);
+  run(`INSERT INTO as_teme (copil_id, zi, materie, stare, ajutor, nota, actualizat_de) VALUES (?, ?, ?, ?, ?, ?, ?)
+    ON CONFLICT (copil_id, zi, materie) DO UPDATE SET stare = excluded.stare, ajutor = excluded.ajutor, nota = excluded.nota, actualizat_de = excluded.actualizat_de, actualizat_la = datetime('now')`,
+  copil.id, zi, materie, b.stare, ajutor, G.curat(b.nota, 200), user.id);
+  return { zi, copil: copil.id, teme: temeCopil(copil, zi) };
+}
+
+module.exports = { STARI_TEMA, AJUTOR, MATERII, materiiPentru, numeMaterie, teme, temeCopil, salveazaTema, RELATII, MAX_PERSOANE, poateNota, persoaneOut, adaugaPersoana, stergePersoana, eAutorizat, ziua, noteaza, pentruParinte, ora };
