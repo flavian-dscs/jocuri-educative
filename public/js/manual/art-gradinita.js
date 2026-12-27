@@ -3,6 +3,24 @@
 // dar Kooli le găsește. Butoanele sunt scrise exact ca pe ecran (testul test/gradinita.test.js le caută în portal).
 export default [
   {
+    id: 'gradinita-biroul',
+    titlu: 'Unde găsesc registrul, pontajul și contabilitatea grădiniței?',
+    roluri: ['director', 'secretariat', 'contabilitate', 'profesor'],
+    pagini: [],
+    cuvinte: 'birou secretariat contabilitate registru intrari iesiri pontaj alop cfp cab opme forexebug edusal salarii plata cu ora facturi trezorerie buget personalitate juridica',
+    pasi: [
+      'Pe prima pagină a portalului apăsați **🗂️ Biroul și contabilitatea** (directorul, secretariatul și contabilitatea).',
+      'Se deschide „🗂️ Biroul grădiniței”, cu aceleași module ca biroul școlii: pontajul, documentele biroului, registrul de intrări-ieșiri (directorul și secretariatul) și grupul „💼 Contabilitate”: plata cu ora, ALOP și CFP, bugetul și CAB, plățile (OPME), Forexebug, salariile (EduSAL) și rapoartele.',
+      'Fiecare modul se folosește exact ca la școală: pașii sunt în manualul biroului, la „❔ Cum fac?” de pe pagina modulului.',
+      'Ca să vă întoarceți la grupe și copii, apăsați „🧸 Portalul grădiniței” în meniul din stânga.',
+    ],
+    note: [
+      'Educatoarele au pe prima pagină **⏱️ Pontajul meu**: își trec orele, iar secretariatul și directorul văd pontajul tuturor. Ele văd și plata cu ora, dacă au ore plătite așa.',
+      'Biroul e gândit pentru grădinițele cu personalitate juridică, care au contabilitatea lor. O grădiniță arondată unei școli are de obicei biroul la școala coordonatoare.',
+      'Datele biroului (registrul, plățile, salariile) sunt ale grădiniței: nu le vede nicio școală.',
+    ],
+  },
+  {
     id: 'gradinita-incep',
     titlu: 'Cum încep în portalul grădiniței?',
     roluri: ['director', 'secretariat', 'profesor'],

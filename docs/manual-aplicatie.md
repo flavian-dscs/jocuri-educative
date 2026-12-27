@@ -234,6 +234,12 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   grădinițele în portalul lor („❔ Cum fac?”). Kooli răspunde din manualul locului: la școală din cel al școlii, părintelui din
   cel de acasă. La școală, un articol nou spune unde găsesc părinții ajutorul (`elevi-ajutor-parinti`).
 - 🏫 Analiză pentru grădinițe private, after-school-uri și biroul grădinițelor de stat (doar documente, nimic nou în aplicație).
+- **🗂️ Biroul și contabilitatea pentru grădinițele de stat** (cerut de Flavian pe 27.12): pe prima pagină a portalului
+  grădiniței, directorul, secretariatul și contabilitatea au **🗂️ Biroul și contabilitatea**. Se deschide „🗂️ Biroul grădiniței”,
+  cu aceleași module ca la școală: pontajul, documentele biroului, registrul de intrări-ieșiri și „💼 Contabilitate” (plata cu
+  ora, ALOP și CFP, bugetul și CAB, OPME, Forexebug, EduSAL, rapoartele). Panoul arată copiii, grupele și educatoarele. Meniul
+  arată doar biroul și „🧸 Portalul grădiniței” (fără clase, jocuri sau elevi). Educatoarele au **⏱️ Pontajul meu** (pontajul și
+  plata cu ora). Articol nou în manualul grădiniței: `gradinita-biroul`.
 - **📈 Statistici de utilizare în panoul platformei** (cerut de Flavian pe 27.12): pagina nouă „📈 Statistici de utilizare” din
   meniul Platformă (doar echipa). Pentru fiecare produs (școala, aplicația de acasă, Acasă 3–6 ani, portalul grădiniței):
   câte conturi diferite l-au folosit, graficul pe zile și secțiunile cele mai deschise, cu persoanele unice (aceeași persoană în

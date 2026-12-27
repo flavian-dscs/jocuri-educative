@@ -228,6 +228,13 @@ test('portalul grădiniței: grupe, copii, prezență, comunicare, meniu, alergi
     assert.ok(r.body.copii.some((c) => c.zile_absent >= 4), 'în demo un copil are nevoie de aviz');
     r = await admin('GET', `/api/gradinita/${demo}/grupe/${g0.id}/cereri`);
     assert.ok(r.body.cereri.length >= 2);
+    // 🗂️ biroul școlii merge și la grădiniță: panoul cu copiii și grupele ei, registrul, ALOP, pontajul educatoarei
+    r = await dir('GET', `/api/orgs/${orgId}`);
+    assert.equal(r.status, 200);
+    assert.ok(r.body.gradinita && r.body.gradinita.copii >= 1 && r.body.gradinita.grupe >= 1 && r.body.gradinita.educatoare >= 1, JSON.stringify(r.body.gradinita));
+    assert.equal((await sec('GET', `/api/orgs/${orgId}/registru`)).status, 200);
+    assert.equal((await dir('GET', `/api/orgs/${orgId}/alop`)).status, 200);
+    assert.equal((await e2('GET', `/api/orgs/${orgId}/pontaj`)).status, 200); // ed1 a fost scoasă mai sus
     // refacerea nu dublează
     await admin('POST', '/api/gradinita/demo');
     assert.equal(one("SELECT COUNT(*) AS n FROM organizations WHERE type = 'gradinita' AND demo = 1").n, 1);
@@ -254,6 +261,11 @@ test('ajutorul portalului („❔ Cum fac?”): articole complete, butoanele scr
   }
   assert.deepEqual(lipsa, [], 'butoane din articole care nu sunt în portalul grădiniței');
   assert.match(surse, /import\('\.\.\/manual\/art-gradinita\.js'\)/);
+  // biroul: portalul trimite la paginile de birou ale școlii (link simplu), iar acolo meniul arată doar biroul
+  assert.match(surse, /\/scoala\/\$\{stare\.org\.id\}/);
+  const scoala = fs.readFileSync(path.join(dir, 'js/app.js'), 'utf8');
+  assert.match(scoala, /PAGINI_BIROU_GRADINITA = \[[^\]]*'alop'[^\]]*'salarii'/);
+  assert.ok(!/'clase'|'jocuri'|'elevi'/.test(scoala.match(/PAGINI_BIROU_GRADINITA = \[[^\]]*\]/)[0]), 'fără clase, jocuri sau elevi la grădiniță');
   // manualul școlii (și Kooli de acolo) nu le are
   assert.ok(!/art-gradinita/.test(fs.readFileSync(path.join(dir, 'js/manual/index.js'), 'utf8')));
   assert.ok(!require('../server/manual').articole().some((a) => a.id.startsWith('gradinita-')));

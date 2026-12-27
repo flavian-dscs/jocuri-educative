@@ -65,8 +65,12 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
 - [x] Analiza (4 cercetări, cu surse; site-urile de presă și instituții au fost blocate de rețea, cifrele sunt din căutare).
 - [ ] **Hotărârile lui Flavian** (secțiunea 11 din sinteză): ordinea, modelul AI pentru rapoartele centrelor, codul de la
   centru (zile Premium + credit sau comision), prețul pentru centre, încasările în primul pachet, piloții, contabilul de grădiniță.
-- [ ] A. Biroul grădinițelor de stat: porțiile pentru mâine, biroul școlii deschis grădinițelor cu personalitate juridică,
-  „cât aveți de plată” (după discuția cu un contabil: calculul hranei cu reportul zilelor absente).
+- [x] **Biroul școlii deschis grădinițelor de stat** (Flavian, 27.12: „să adaugi asta și la grădinițele de stat”), v135:
+  „🗂️ Biroul și contabilitatea” în portal → registru, pontaj, documente, ALOP/CFP, CAB, OPME, Forexebug, EduSAL, rapoarte;
+  educatoarele: pontajul și plata cu ora. Hotărâre a mea, de confirmat: îl văd toate grădinițele (și cele arondate, care de obicei
+  țin biroul la școala coordonatoare); legătura structură–școală vine separat.
+- [ ] A. Biroul grădinițelor de stat, mai departe: porțiile pentru mâine, „cât aveți de plată” (după discuția cu un contabil:
+  calculul hranei cu reportul zilelor absente), legătura structură–școală coordonatoare.
 - [ ] B. After-school, pachetul 1: fundația (produs separat, comutator oprit pe live, manual separat), prezența și preluarea,
   temele pe copil, raportul de seară cu AI, puntea spre acasă.
 - [ ] C. Grădinița privată (setarea „privat”), D. jocurile „după teme” și codurile de la centru, E. situația lunară de plată.

@@ -199,6 +199,20 @@ function homePath() {
   if (!org) return '/profil';
   return acasaScoala(org);
 }
+// 🗂️ Biroul pentru grădinițele de stat: registrul, pontajul și contabilitatea sunt aceleași ca la școală. Grădinița nu intră
+// printre școli (n-are clase, jocuri, lecții): pe paginile de mai jos, cu id-ul ei, meniul arată doar biroul.
+const PAGINI_BIROU_GRADINITA = ['birou', 'pontaj', 'documente-birou', 'registru', 'plata-cu-ora', 'alop', 'cab', 'opme', 'forexebug', 'salarii', 'rapoarte'];
+const PAGINI_EDUCATOARE = ['pontaj', 'plata-cu-ora'];
+/** Grădinița cu acest id, dacă omul lucrează acolo (altfel undefined). */
+export const gradinitaBirou = (id) => state.gradinite?.find((o) => o.id === Number(id));
+/** Pagina e voie pentru grădinița cu acest id? (educatoarele: doar pontajul și plata cu ora) */
+function paginaBirouGradinita(path) {
+  const m = path.match(/^\/scoala\/(\d+)\/([a-z-]+)$/);
+  const g = m && gradinitaBirou(m[1]);
+  if (!g) return null;
+  const voie = g.role === 'profesor' ? PAGINI_EDUCATOARE : PAGINI_BIROU_GRADINITA;
+  return { g, voie: voie.includes(m[2]), acasa: `/scoala/${g.id}/${g.role === 'profesor' ? 'pontaj' : 'birou'}` };
+}
 /** Pagina de start a școlii, după rol: directorul în panou, personalul în birou, profesorii la clasele lor. */
 const acasaScoala = (o) => (o.role === 'director' ? `/scoala/${o.id}` : ROLURI_PERSONAL.includes(o.role) ? `/scoala/${o.id}/birou` : `/scoala/${o.id}/clasele-mele`);
 
@@ -368,16 +382,20 @@ async function render() {
   }
   if (!state.user.acord) return root.replaceChildren(acordPage());
   // 🧸 cine are doar grădinițe merge în portalul grădiniței (după parola nouă și acord, care se fac aici)
-  if (!state.user.is_superadmin && !state.orgs.length && state.gradinite?.length) return location.replace('/gradinita');
+  // (în afară de paginile biroului grădiniței, deschise din portal cu „🗂️ Biroul și contabilitatea”)
+  const birouGr = state.user.is_superadmin ? null : paginaBirouGradinita(path);
+  if (birouGr && !birouGr.voie) return navigate(birouGr.acasa, { replace: true });
+  if (!state.user.is_superadmin && !state.orgs.length && state.gradinite?.length && !birouGr) return location.replace('/gradinita');
   if (path === '/' || path === '/autentificare' || path === '/schimba-parola') return navigate(homePath(), { replace: true });
   // jocurile pentru „Tabla fără internet” (~150 MB) se descarcă singure doar la cine predă (profesori, director),
   // pe un ecran mare (tabla, laptopul): nu pe telefonul secretarei sau al contabilei
   const preda = state.orgs?.some((o) => ['profesor', 'director'].includes(o.role));
   const ecranMare = matchMedia('(min-width: 900px) and (pointer: fine), (min-width: 1200px)').matches;
-  if (!state.user.is_superadmin) ((preda && ecranMare) && pregatesteAutomat(), pastreazaClasele(), ghidLaPrimaIntrare(state.user.id), pornesteContor(() => state.orgId));
+  // pe biroul grădiniței nu pornește ghidul școlii (vorbește de clase și jocuri)
+  if (!state.user.is_superadmin) ((preda && ecranMare) && pregatesteAutomat(), pastreazaClasele(), birouGr || ghidLaPrimaIntrare(state.user.id), pornesteContor(() => state.orgId));
 
   const r = match(path);
-  if (r?.params.orgId) setOrg(Number(r.params.orgId));
+  if (r?.params.orgId && !birouGr) setOrg(Number(r.params.orgId));
   const main = h('main', { class: 'main' });
   // meniul din stânga rămâne unde l-a lăsat învățătorul (nu sare sus la fiecare apăsare)
   const meniuVechi = root.querySelector('.sidebar');
@@ -500,14 +518,16 @@ function layout(main, path, routeOrgId) {
     );
   }
   // 🧸 portalul grădiniței e o pagină separată (fără data-link: se încarcă alt cod, nu o pagină a școlii)
-  if (state.gradinite?.length || u.is_superadmin)
+  if ((state.gradinite?.length || u.is_superadmin) && !(routeOrgId && !u.is_superadmin && gradinitaBirou(routeOrgId)))
     sections.push(h('nav', { class: 'nav-section' }, h('div', { class: 'nav-title' }, 'Grădinița'),
       h('a', { href: '/gradinita', title: 'Portalul grădiniței', class: 'nav-link' }, h('span', { class: 'ico' }, '🧸'), h('span', { class: 'nav-text' }, 'Portalul grădiniței'))));
 
   const orgId = routeOrgId || state.orgId;
-  const org = state.orgs.find((o) => o.id === orgId);
+  const gr = routeOrgId && !u.is_superadmin ? gradinitaBirou(routeOrgId) : null;
+  const org = gr || state.orgs.find((o) => o.id === orgId);
   const role = u.is_superadmin && !org ? 'superadmin' : org?.role;
-  if (orgId && (org || (u.is_superadmin && routeOrgId))) {
+  if (gr) sections.push(meniuBirouGradinita(gr, navLink, grup));
+  else if (orgId && (org || (u.is_superadmin && routeOrgId))) {
     const base = `/scoala/${orgId}`;
     const isAdmin = role === 'director' || u.is_superadmin;
     const personal = ROLURI_PERSONAL.includes(role);
@@ -584,7 +604,7 @@ function layout(main, path, routeOrgId) {
     );
   }
 
-  if (orgId && org && !ROLURI_PERSONAL.includes(org.role)) sections.push(meniuClasa(orgId, path, navLink));
+  if (orgId && org && !gr && !ROLURI_PERSONAL.includes(org.role)) sections.push(meniuClasa(orgId, path, navLink));
 
   const sidebar = h(
     'aside',
@@ -599,10 +619,10 @@ function layout(main, path, routeOrgId) {
     h(
       'div',
       { class: 'sidebar-footer' },
-      h('div', { class: 'me' }, h('div', { class: 'me-name' }, u.name), h('div', { class: 'me-role' }, u.is_superadmin ? ROLE_LABEL.superadmin : ROLE_LABEL[org?.role] || '')),
+      h('div', { class: 'me' }, h('div', { class: 'me-name' }, u.name), h('div', { class: 'me-role' }, u.is_superadmin ? ROLE_LABEL.superadmin : gr && org.role === 'profesor' ? 'Educatoare' : ROLE_LABEL[org?.role] || '')),
       butonSunete(),
-      u.is_superadmin || ROLURI_PERSONAL.includes(org?.role) ? null : navLink('/invita', '🤝', 'Invită un coleg'),
-      u.is_superadmin || ROLURI_PERSONAL.includes(org?.role) ? null : navLink('/adeverinta', '🎖️', 'Adeverință portofoliu'),
+      u.is_superadmin || gr || ROLURI_PERSONAL.includes(org?.role) ? null : navLink('/invita', '🤝', 'Invită un coleg'),
+      u.is_superadmin || gr || ROLURI_PERSONAL.includes(org?.role) ? null : navLink('/adeverinta', '🎖️', 'Adeverință portofoliu'),
       navLink('/manual', '📘', 'Manualul aplicației'),
       navLink('/profil', '👤', 'Contul meu'),
       h('a', { href: '#', class: 'nav-link', title: 'Ieșire', onclick: logout }, h('span', { class: 'ico' }, '🚪'), h('span', { class: 'nav-text' }, 'Ieșire')),
@@ -611,6 +631,33 @@ function layout(main, path, routeOrgId) {
   sidebar.addEventListener('click', (e) => e.target.closest('a') && sidebar.classList.remove('open'));
   const toggle = h('button', { class: 'btn menu-toggle', onclick: () => sidebar.classList.toggle('open') }, '☰ Meniu');
   return h('div', { class: `layout ${meniuMic() ? 'meniu-mic' : ''}` }, sidebar, h('div', { class: 'coloana-main' }, h('div', { class: 'topbar-mobile' }, toggle, h('a', { href: '/', 'data-link': '', class: 'logo-mobil' }, h('img', { src: '/img/logo/skoolplay-text.webp', alt: 'sKOOLplay', width: '600', height: '122', loading: 'lazy' }))), baraSus(path), fileGrup(grupuri.find((g) => g.aici)), bandaExemplu(path), main));
+}
+
+/** Meniul pe paginile biroului unei grădinițe: biroul, contabilitatea și drumul înapoi în portalul grădiniței. */
+function meniuBirouGradinita(g, navLink, grup) {
+  const base = `/scoala/${g.id}`;
+  const sec = ['director', 'secretariat'].includes(g.role);
+  const contabil = g.role !== 'profesor';
+  return h('nav', { class: 'nav-section' },
+    h('div', { class: 'nav-title' }, g.name),
+    h('a', { href: '/gradinita', title: 'Înapoi în portalul grădiniței', class: 'nav-link' }, h('span', { class: 'ico' }, '🧸'), h('span', { class: 'nav-text' }, 'Portalul grădiniței')),
+    grup('birou', '🗂️', 'Biroul grădiniței', [
+      contabil ? navLink(`${base}/birou`, '🏠', 'Panoul biroului') : null,
+      navLink(`${base}/pontaj`, '⏱️', 'Pontaj'),
+      contabil ? navLink(`${base}/documente-birou`, '🗄️', 'Documentele biroului') : null,
+      sec ? navLink(`${base}/registru`, '📒', 'Registrul de intrări-ieșiri') : null,
+    ]),
+    contabil
+      ? grup('contabilitate', '💼', 'Contabilitate', [
+          navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora'),
+          navLink(`${base}/alop`, '🧾', 'ALOP și CFP'),
+          navLink(`${base}/cab`, '📑', 'Bugetul și CAB'),
+          navLink(`${base}/opme`, '💸', 'Plăți (OPME)'),
+          navLink(`${base}/forexebug`, '📅', 'Forexebug'),
+          navLink(`${base}/salarii`, '💶', 'Salarii (EduSAL)'),
+          navLink(`${base}/rapoarte`, '📊', 'Rapoarte'),
+        ])
+      : navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora'));
 }
 
 // ---------- Grupurile din meniu: 🗂️ Biroul școlii și 💼 Contabilitate ----------

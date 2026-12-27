@@ -139,7 +139,8 @@ function acasa() {
     h('div', { class: 'g-scurtaturi' },
       link('🍽️ Meniul săptămânii', '/gradinita/meniu'),
       roleAdmin() ? link('🧩 Grupele și educatoarele', '/gradinita/grupe') : null,
-      stare.info.poate.personal ? link('👥 Personalul', '/gradinita/personal') : null),
+      stare.info.poate.personal ? link('👥 Personalul', '/gradinita/personal') : null,
+      ...biroul()),
     grupe.length
       ? h('div', { class: 'g-grila' }, ...grupe.map((g) => h('a', { class: 'g-grupa', href: `/gradinita/grupa/${g.id}`, onclick: (e) => { e.preventDefault(); mergi(`/gradinita/grupa/${g.id}`); } },
         h('b', {}, g.nume),
@@ -154,6 +155,17 @@ function acasa() {
     stare.info.poate.anunt_toata ? anuntToata() : null,
     stare.eu.user.is_superadmin ? cardDemo() : null,
   );
+}
+
+// 🗂️ Biroul și contabilitatea (registrul, pontajul, ALOP, CAB, OPME, Forexebug, EduSAL) sunt aceleași ca la școală:
+// se deschid în aplicația de birou, cu link simplu (se încarcă altă pagină, nu se importă nimic de acolo)
+function biroul() {
+  const r = stare.info.gradinita.role;
+  const baza = `/scoala/${stare.org.id}`;
+  const a = (text, href) => h('a', { class: 'g-btn alb', href }, text);
+  if (['director', 'secretariat', 'contabilitate'].includes(r)) return [a('🗂️ Biroul și contabilitatea', `${baza}/birou`)];
+  if (r === 'profesor') return [a('⏱️ Pontajul meu', `${baza}/pontaj`)];
+  return [];
 }
 
 function anuntToata() {

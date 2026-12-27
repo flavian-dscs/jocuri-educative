@@ -27,6 +27,16 @@ function getOrg(id) {
   return org;
 }
 
+function cifreGradinita(orgId) {
+  try {
+    return one(`SELECT (SELECT COUNT(*) FROM gr_copii WHERE org_id = ? AND activ = 1) AS copii,
+                       (SELECT COUNT(*) FROM gr_grupe WHERE org_id = ? AND activ = 1) AS grupe,
+                       (SELECT COUNT(*) FROM org_members WHERE org_id = ? AND active = 1 AND role = 'profesor') AS educatoare`, orgId, orgId, orgId);
+  } catch {
+    return { copii: 0, grupe: 0, educatoare: 0 }; // tabelele grădiniței nu sunt încă făcute
+  }
+}
+
 function classRow(c, user) {
   return { ...c, name: className(c), homeroom_title: homeroomTitle(c.grade), rights: classRights(user, c) };
 }
@@ -40,6 +50,8 @@ router.get('/:orgId', (req, res) => {
     role: orgRole(req.user, org.id),
     license: licenseState(org.id),
     counts: orgCounts(org.id),
+    // 🗂️ grădinițele folosesc biroul școlii: panoul arată copiii și grupele lor, nu elevi și clase
+    gradinita: org.type === 'gradinita' ? cifreGradinita(org.id) : undefined,
     schoolYear: currentSchoolYear(),
   });
 });
