@@ -124,7 +124,7 @@ aplicația.”
 10. **Ce e nou** (pe versiuni)
 11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
     cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță
-12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența,
+12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil),
     anunțurile și cererile, prânzul, gustarea și alergiile, linkul părinților, pagina părinților de la after-school
 
 ## Unde stau articolele (sursa unică)
@@ -311,6 +311,12 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   Prezența, anunțurile, cererile părinților (absență, învoire, cine îl ia), alergiile, linkurile și biletele pentru părinți
   merg ca la grădiniță. After-school-ul demo „Ghiozdanul vesel”: două grupe (CP–II și III–IV), câte 12 copii.
   Manualul after-school-ului e separat (`art-after-school.js`). Testele: `test/after-school.test.js`.
+- 🚪 After-school: **Sosire și plecare** (fila grupei; animatorii grupei, administratorul și recepția notează, contabilitatea doar vede):
+  **✓ A sosit** dintr-o atingere (ora de acum; copilul e trecut și prezent), **🚪 Pleacă** cu cine a venit după copil, din
+  lista persoanelor autorizate (butonul 👥: numele, cine este, telefonul) sau scris de mână. Dacă persoana nu e pe listă și
+  nici familia n-a anunțat-o azi la „Cine îl ia azi”, apare o atenționare (verificați actul, sunați părintele); plecarea nu e
+  blocată. Se corectează cel mult 7 zile în urmă. Părintele vede pe pagina lui „🚪 Azi la after-school” (orele și cine a venit)
+  și lista, fără telefoane. Nu se păstrează CNP sau seria buletinului.
 - 🍲 Grădinița: **Porțiile pentru mâine** (director, secretariat, contabilitate): pe fiecare grupă înscrișii, absențele anunțate
   de părinți și porțiile, plus meniul zilei și porțiile separate pentru alergii (numele copiilor doar la director).
 - 💰 Grădinița: **Hrana pe lună**: regulile puse de grădiniță (tariful pe zi pe program, ce absențe se scad, ora-limită,

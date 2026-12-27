@@ -32,6 +32,7 @@ export async function parinte(app, cod) {
     h('header', { class: 'g-bara' }, h('span', { class: 'g-logo' }, tx('🧸 '), h('b', {}, copil.gradinita)), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-muted' }, copil.grupa)),
     h('main', { class: 'g-pagina' },
       h('div', { class: 'g-titlu' }, h('h1', {}, `Bună ziua! Pagina lui ${copil.prenume}`), h('p', { class: 'g-muted' }, tx(`În ultimele 30 de zile: ${d.prezenta.prezente} zile la grădiniță${d.prezenta.absente ? `, ${d.prezenta.absente} ${d.prezenta.absente === 1 ? 'zi' : 'zile'} absent` : ''}.`))),
+      preluare(d),
       seara(d, cod),
       anunturi(d, cod, necitite, reia),
       plata(d),
@@ -104,6 +105,17 @@ function seara(d, cod) {
 const lei = (b) => `${(Number(b || 0) / 100).toLocaleString('ro-RO', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} lei`;
 const numeLuna = (l) => `${LUNI[Number(l.slice(5, 7)) - 1]} ${l.slice(0, 4)}`;
 const lunaAnt = (l) => { const [a, m] = l.split('-').map(Number); return new Date(Date.UTC(a, m - 2, 15)).toISOString().slice(0, 7); };
+/** 🚪 After-school: când a sosit și când a plecat azi (cu cine), și cine are voie să-l ia (fără telefoane). */
+function preluare(d) {
+  const p = d.preluare;
+  if (!p) return null;
+  const a = p.azi;
+  return card('🚪 Azi la after-school',
+    h('p', {}, !a ? `${d.copil.prenume} nu a ajuns încă azi la after-school.` : a.plecat_la ? `A sosit la ${a.sosit_la} și a plecat la ${a.plecat_la}, cu ${a.luat_de}.` : `A sosit la ${a.sosit_la}. E la after-school.`),
+    h('p', { class: 'g-mic' }, h('b', {}, '👥 Cine poate veni după copil: '), p.persoane.length ? p.persoane.map((x) => `${x.nume}${x.relatie ? ` (${x.relatie})` : ''}`).join(', ') : 'nu e nimeni pe listă încă.'),
+    h('p', { class: 'g-mic' }, 'Dacă vine altcineva după copil, scrieți mai jos, la „🚸 Cine îl ia azi”, numele și prenumele persoanei. Pentru o schimbare pe listă, scrieți animatorului.'));
+}
+
 function plata(d) {
   if (!d.plata) return null;
   const [x, ...vechi] = d.plata.luni;

@@ -1,11 +1,12 @@
 'use strict';
 // 🎒 After-school-ul demo, pentru prezentări: două grupe cu copii inventați de la CP la clasa a IV-a (cu clasa și școala),
-// prezența ultimelor două săptămâni, alergii, prânzul și gustarea, anunțuri și cereri de la părinți. Îl face (sau îi
+// prezența ultimelor două săptămâni (cu orele de sosire și plecare și cine a venit după copil), lista persoanelor autorizate, alergii, prânzul și gustarea, anunțuri și cereri de la părinți. Îl face (sau îi
 // reface datele) administratorul platformei, din portalul after-school-ului. Se deschide și cu comutatorul AFTER_SCHOOL
 // oprit (organizația are demo = 1). Numele de copii, de animatori și de școli sunt inventate.
 const crypto = require('node:crypto');
 const { one, run } = require('./db');
 const G = require('./gradinita');
+require('./after-school'); // tabelele sosirii și plecării
 const { hashPassword } = require('./auth');
 
 const NUME_ORG = 'After-school demo „Ghiozdanul vesel”';
@@ -15,6 +16,9 @@ const GRUPE = [
   { nume: 'Grupa III–IV', clase: [3, 4], animator: 'Cristian Oprea' },
 ];
 const PRENUME = ['Ana', 'Matei', 'Sofia', 'David', 'Maria', 'Luca', 'Ilinca', 'Tudor', 'Eva', 'Andrei', 'Daria', 'Victor', 'Irina', 'Mihai', 'Clara', 'Radu', 'Ioana', 'Vlad', 'Alesia', 'Ștefan', 'Bianca', 'Rareș', 'Natalia', 'Petru'];
+const MAME = ['Elena', 'Cristina', 'Mihaela', 'Raluca', 'Simona', 'Diana'];
+const TATI = ['Adrian', 'Bogdan', 'Cătălin', 'Florin', 'George', 'Sorin'];
+const BUNICI = [['Maria', 'bunica'], ['Gheorghe', 'bunicul'], ['Ana', 'bunica'], ['Vasile', 'bunicul']];
 const NUME = ['Popa', 'Ionescu', 'Stan', 'Dumitru', 'Moldovan', 'Lungu', 'Barbu', 'Nistor', 'Toma', 'Rusu', 'Marin', 'Ene'];
 
 // numere „aleatoare” care ies la fel la fiecare refacere
@@ -54,9 +58,22 @@ function refa(admin) {
     for (let i = 0; i < 12; i++, k++) {
       copii.push(G.adaugaCopil(g, grupa, { prenume: PRENUME[k % PRENUME.length], nume: NUME[(k * 5) % NUME.length], clasa: x.clase[i % x.clase.length], scoala: SCOLI[rnd() < 0.6 ? 0 : 1] }));
     }
-    for (const c of copii) for (const [zi_i, zi] of zile.entries()) {
-      const lipsa = (c === copii[2] && zi_i < 2) || rnd() < 0.07;
-      run('INSERT INTO gr_prezenta (copil_id, zi, prezent, motiv) VALUES (?, ?, ?, ?)', c.id, zi, lipsa ? 0 : 1, lipsa ? (c === copii[2] ? 'boala' : 'familie') : null);
+    const hh = (m) => `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+    for (const [ci, c] of copii.entries()) {
+      // cine poate veni după copil: mama, tatăl și, la jumătate dintre copii, o bunică sau un bunic
+      const pers = [[`${MAME[ci % MAME.length]} ${c.nume}`, 'mama'], [`${TATI[(ci + 2) % TATI.length]} ${c.nume}`, 'tata']];
+      if (ci % 2 === 0) { const [p, r] = BUNICI[ci % BUNICI.length]; pers.push([`${p} ${c.nume}`, r]); }
+      for (const [nume, rel] of pers) run('INSERT INTO as_persoane (copil_id, nume, relatie, telefon, created_by) VALUES (?, ?, ?, ?, ?)', c.id, nume, rel, `07${String(20000000 + Math.floor(rnd() * 9999999))}`, an.id);
+      for (const [zi_i, zi] of zile.entries()) {
+        const lipsa = (c === copii[2] && zi_i < 2) || rnd() < 0.07;
+        run('INSERT INTO gr_prezenta (copil_id, zi, prezent, motiv) VALUES (?, ?, ?, ?)', c.id, zi, lipsa ? 0 : 1, lipsa ? (c === copii[2] ? 'boala' : 'familie') : null);
+        if (!lipsa) run('INSERT INTO as_preluare (copil_id, zi, sosit_la, plecat_la, luat_de, autorizat, notat_de) VALUES (?, ?, ?, ?, ?, 1, ?)', c.id, zi, hh(750 + Math.floor(rnd() * 45)), hh(990 + Math.floor(rnd() * 90)), pers[Math.floor(rnd() * pers.length)][0], an.id);
+      }
+      // azi (dacă e zi de școală): cei mai mulți au sosit, doi au și plecat
+      if (![0, 6].includes(new Date(`${azi}T12:00:00Z`).getUTCDay()) && c !== copii[2] && ci < 10) {
+        run('INSERT INTO gr_prezenta (copil_id, zi, prezent) VALUES (?, ?, 1) ON CONFLICT DO NOTHING', c.id, azi);
+        run('INSERT INTO as_preluare (copil_id, zi, sosit_la, plecat_la, luat_de, autorizat, notat_de) VALUES (?, ?, ?, ?, ?, ?, ?)', c.id, azi, hh(755 + ci * 3), ci < 2 ? '15:40' : null, ci < 2 ? pers[0][0] : '', ci < 2 ? 1 : null, an.id);
+      }
     }
     for (const zi of zile) run('INSERT INTO gr_zi_notata (grupa_id, zi, notat_de) VALUES (?, ?, ?)', grupa.id, zi, an.id);
     const alergii = [['arahide,nuci', 'Alergie severă: are în ghiozdan tratamentul de urgență, după planul de la medic.'], ['lapte', 'Intoleranță la lactoză.']];

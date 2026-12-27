@@ -142,6 +142,46 @@ test('portalul after-school-ului: comutatorul, rolurile, copiii cu clasa și șc
     r = await p('POST', `/api/after-school/p/${token}/cereri`, { tip: 'preluare', text: 'Azi o ia bunica la 17.', semnatura: 'Mama' });
     assert.equal(r.status, 201);
 
+    // 🚪 sosirea, plecarea și cine poate veni după copil
+    cont('ct@as.ro', 'Ina Contabil', orgId, 'contabilitate');
+    const ct = await intra('ct@as.ro');
+    const P = `/api/after-school/${orgId}/grupe/${gid}/preluare`;
+    r = await an('GET', P);
+    assert.equal(r.status, 200, r.text);
+    let c0 = r.body.copii.find((c) => c.id === copil.id);
+    assert.equal(c0.sosit_la, null);
+    assert.deepEqual(c0.anuntat, ['Azi o ia bunica la 17.'], 'cererea „Cine îl ia azi” de azi');
+    assert.equal((await an('PUT', `${P}/${copil.id}`, { ce: 'plecare', luat_de: 'Maria Popa' })).status, 400, 'întâi sosirea');
+    assert.equal((await ct('PUT', `${P}/${copil.id}`, { ce: 'sosire' })).status, 403, 'contabilitatea doar vede');
+    r = await an('PUT', `${P}/${copil.id}`, { ce: 'sosire', la: '12:30' });
+    assert.equal(r.status, 200, r.text);
+    assert.equal(r.body.copii.find((c) => c.id === copil.id).sosit_la, '12:30');
+    assert.equal(one('SELECT prezent FROM gr_prezenta WHERE copil_id = ? AND zi = ?', copil.id, G.azi()).prezent, 1, 'sosirea îl trece prezent');
+    const L = `/api/after-school/${orgId}/grupe/${gid}/copii/${copil.id}/persoane`;
+    r = await an('POST', L, { nume: 'Maria Popa', relatie: 'mama', telefon: '0722 111 222' });
+    assert.equal(r.status, 201, r.text);
+    assert.deepEqual(r.body.persoane.map((x) => [x.nume, x.relatie, x.telefon]), [['Maria Popa', 'mama', '0722 111 222']]);
+    assert.equal((await an('POST', L, { nume: 'X' })).status, 400);
+    assert.equal((await ct('POST', L, { nume: 'Ion Pop' })).status, 403);
+    r = await an('PUT', `${P}/${copil.id}`, { ce: 'plecare', luat_de: 'popa maria', la: '17:05' });
+    assert.equal(r.status, 200, r.text);
+    assert.equal(r.body.autorizat, true, 'pe listă (fără diacritice, altă ordine)');
+    assert.equal((await an('PUT', `${P}/${copil.id}`, { ce: 'anuleaza_sosirea' })).status, 400, 'întâi se anulează plecarea');
+    assert.equal((await an('PUT', `${P}/${copil.id}`, { ce: 'anuleaza_plecarea' })).status, 200);
+    assert.equal((await an('PUT', `${P}/${copil.id}`, { ce: 'plecare', luat_de: 'Ion Necunoscut', la: '11:00' })).status, 400, 'plecarea înaintea sosirii');
+    r = await an('PUT', `${P}/${copil.id}`, { ce: 'plecare', luat_de: 'Ion Necunoscut', la: '17:10' });
+    assert.equal(r.body.autorizat, false, 'nu e pe listă și nici anunțat azi: atenționare, nu blocare');
+    c0 = r.body.copii.find((c) => c.id === copil.id);
+    assert.deepEqual([c0.plecat_la, c0.luat_de, c0.autorizat], ['17:10', 'Ion Necunoscut', false]);
+    assert.equal((await an('PUT', `${P}/${copil.id}`, { ce: 'sosire', zi: G.ziPlus(G.azi(), 1) })).status, 400, 'nu dinainte');
+    assert.equal((await an('PUT', `${P}/${copil.id}`, { ce: 'sosire', zi: G.ziPlus(G.azi(), -9) })).status, 400, 'cel mult 7 zile în urmă');
+    r = await p('GET', `/api/after-school/p/${token}`);
+    assert.deepEqual(r.body.preluare.azi, { sosit_la: '12:30', plecat_la: '17:10', luat_de: 'Ion Necunoscut' });
+    assert.deepEqual(r.body.preluare.persoane, [{ id: r.body.preluare.persoane[0].id, nume: 'Maria Popa', relatie: 'mama' }]);
+    assert.ok(!r.text.includes('0722'), 'telefoanele nu apar pe pagina deschisă prin link');
+    const pid = r.body.preluare.persoane[0].id;
+    assert.deepEqual((await an('DELETE', `${L}/${pid}`)).body.persoane, []);
+
     // paginile
     for (const url of ['/after-school', '/after-school/grupa/3', `/after-school/p/${token}`]) {
       const pg = await p('GET', url);
@@ -162,6 +202,8 @@ test('portalul after-school-ului: comutatorul, rolurile, copiii cu clasa și șc
     assert.equal(r.status, 200);
     assert.equal(r.body.grupe.length, 2);
     assert.ok(r.body.grupe.every((g) => g.copii === 12));
+    assert.ok(one('SELECT COUNT(*) AS n FROM as_persoane p JOIN gr_copii c ON c.id = p.copil_id WHERE c.org_id = ?', demo).n >= 48, 'lista persoanelor la fiecare copil');
+    assert.ok(one('SELECT COUNT(*) AS n FROM as_preluare p JOIN gr_copii c ON c.id = p.copil_id WHERE c.org_id = ? AND p.plecat_la IS NOT NULL', demo).n > 100, 'orele din zilele trecute');
     assert.equal((await admin('POST', '/api/after-school/demo')).status, 200, 'se reface');
     assert.equal(one("SELECT COUNT(*) AS n FROM organizations WHERE type = 'after_school' AND demo = 1").n, 1);
   } finally {

@@ -13,7 +13,7 @@ const B = AS ? '/after-school' : '/gradinita'; // și pagina, și rutele serveru
 const CHEIE = AS ? 'je:after-school' : 'je:gradinita';
 /** Textele noastre (nu datele oamenilor) cu cuvintele after-school-ului. */
 const t = (x) => (AS ? CUVINTE.reduce((s, [a, b]) => s.split(a).join(b), String(x)) : x);
-const MODULE = { hrana: !AS, birou: !AS, seara: !AS, varsta: !AS, clasa: AS, nivel: !AS, aviz: !AS }; // aviz: avizul epidemiologic (grădinița)
+const MODULE = { hrana: !AS, birou: !AS, seara: !AS, varsta: !AS, clasa: AS, nivel: !AS, aviz: !AS, preluare: AS }; // aviz: avizul epidemiologic (grădinița)
 
 const app = document.getElementById('app');
 const stare = { eu: null, org: null, info: null };
@@ -34,6 +34,14 @@ const eroare = (m) => h('p', { class: 'g-eroare', role: 'alert' }, m);
 const nota = (m) => h('p', { class: 'g-nota' }, m);
 const btn = (text, onclick, cls = '') => h('button', { class: `g-btn ${cls}`.trim(), type: 'button', onclick }, text);
 const link = (text, href, cls = 'g-btn alb') => h('a', { class: cls, href, onclick: (e) => { e.preventDefault(); mergi(href); } }, text);
+/** O fereastră peste pagină, cu butonul „Închide”; se șterge singură la închidere. */
+function dialog(titlu, ...corp) {
+  const dl = h('dialog', { class: 'g-dialog' }, h('h2', {}, titlu), ...corp.filter(Boolean), h('div', { class: 'g-rand' }, h('span', { class: 'g-spatiu' }), btn('Închide', () => dl.close(), 'alb')));
+  dl.addEventListener('close', () => dl.remove());
+  document.body.append(dl);
+  dl.showModal();
+  return dl;
+}
 function mesaj(loc, text, ok = true) {
   pune(loc, h('p', { class: ok ? 'g-ok' : 'g-eroare', role: ok ? 'status' : 'alert' }, text));
   if (ok) setTimeout(() => loc.replaceChildren(), 3500);
@@ -220,6 +228,7 @@ function formAnunt(trimite) {
 // ---------------------------------------------------------------- grupa
 const FILE = [
   ['prezenta', '📋 Prezența'],
+  ...(MODULE.preluare ? [['sosire', '🚪 Sosire și plecare']] : []),
   ['copii', '👧 Copiii'],
   ['anunturi', '📣 Anunțuri'],
   ['cereri', '✉️ Cereri'],
@@ -237,7 +246,7 @@ async function grupaPagina(id, fila) {
     h('nav', { class: 'g-file', role: 'tablist' }, ...FILE.map(([k, t]) => h('a', { role: 'tab', class: k === fila ? 'activ' : '', 'aria-selected': k === fila ? 'true' : 'false', href: `${B}/grupa/${id}/${k}`, onclick: (e) => { e.preventDefault(); mergi(`${B}/grupa/${id}/${k}`, true); } }, t, k === 'cereri' && info?.cereri_noi ? h('span', { class: 'g-bulina' }, String(info.cereri_noi)) : null))),
     continut,
   );
-  const fn = { prezenta: filaPrezenta, copii: filaCopii, anunturi: filaAnunturi, cereri: filaCereri, seara: filaSeara, luna: filaLuna }[fila] || filaPrezenta;
+  const fn = { prezenta: filaPrezenta, sosire: filaSosire, copii: filaCopii, anunturi: filaAnunturi, cereri: filaCereri, seara: filaSeara, luna: filaLuna }[fila] || filaPrezenta;
   try { await fn(continut, g, d); } catch (e) { continut.replaceChildren(eroare(e.message)); }
 }
 
@@ -288,6 +297,108 @@ async function filaPrezenta(loc, g, _d, zi = stare.info.zi) {
     })));
 }
 
+// 🚪 sosirea, plecarea și cine îl ia (after-school): „A sosit” dintr-o atingere; la plecare, cine l-a luat, din lista
+// persoanelor autorizate sau anunțat de familie azi. Pe cineva care nu e pe listă aplicația nu-l oprește: atenționează.
+const oraAcum = () => new Intl.DateTimeFormat('ro-RO', { timeZone: 'Europe/Bucharest', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date());
+const fara = (s) => String(s || '').toLocaleLowerCase('ro').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim();
+/** Ca pe server: numele e pe listă (oricare ordine a cuvintelor) sau apare întreg într-un anunț de azi al familiei. */
+function peLista(c, nume) {
+  const cuv = fara(nume).split(' ').filter(Boolean);
+  if (!cuv.length) return false;
+  const are = (text) => { const a = fara(text).split(' '); return cuv.every((w) => w.length > 1 && a.includes(w)); };
+  return c.persoane.some((p) => fara(p.nume) === cuv.join(' ') || are(p.nume)) || (cuv.length >= 2 && c.anuntat.some(are));
+}
+async function filaSosire(loc, g, _d, zi = stare.info.zi) {
+  const p = await api.get(`${B}/${stare.org.id}/grupe/${g.id}/preluare?zi=${zi}`);
+  const poate = ['director', 'profesor', 'secretariat'].includes(stare.info.gradinita.role);
+  const azi = zi === p.azi;
+  const mesajLoc = h('div');
+  const url = (c) => `${B}/${stare.org.id}/grupe/${g.id}/preluare/${c.id}`;
+  const reia = () => filaSosire(loc, g, _d, zi);
+  async function trimite(c, corp, buton) {
+    if (buton) buton.disabled = true;
+    try { await api.put(url(c), { zi, ...corp }); reia(); } catch (ex) { mesaj(mesajLoc, ex.message, false); if (buton) buton.disabled = false; }
+  }
+  function oraDialog(titlu, ce, c) { // pentru o zi trecută: ora se scrie de mână
+    const ora = h('input', { type: 'time', value: ce === 'sosire' ? '13:00' : '17:00', 'aria-label': 'Ora' });
+    const err = h('div');
+    const dl = dialog(titlu, h('label', { class: 'g-form' }, 'Ora', ora), err,
+      btn('💾 Salvează', async () => { try { await api.put(url(c), { zi, ce, la: ora.value }); dl.close(); reia(); } catch (ex) { err.replaceChildren(eroare(ex.message)); } }));
+  }
+  function pleaca(c) {
+    const cine = h('input', { maxLength: 60, placeholder: 'Numele și prenumele', 'aria-label': 'Cine a venit după copil', autocomplete: 'off' });
+    const ora = h('input', { type: 'time', value: azi ? oraAcum() : '17:00', 'aria-label': 'Ora plecării' });
+    const err = h('div');
+    const atentie = h('div');
+    const verifica = () => {
+      const n = cine.value.trim();
+      pune(atentie, n.length >= 3 && !peLista(c, n) ? h('p', { class: 'g-alerta', role: 'alert' }, `⚠️ ${n} nu e pe lista copilului și familia nu a anunțat această persoană azi. Verificați actul de identitate și sunați părintele înainte ca ${c.prenume} să plece.`) : null);
+    };
+    cine.addEventListener('input', verifica);
+    const dl = dialog(`🚪 Pleacă ${c.prenume}`,
+      c.anuntat.length ? h('div', { class: 'g-nota' }, h('b', {}, '🚸 Familia a anunțat azi: '), c.anuntat.join(' · ')) : null,
+      c.persoane.length
+        ? h('div', {}, h('p', { class: 'g-mic' }, 'Cine a venit? Atingeți numele:'), h('div', { class: 'g-rand' }, ...c.persoane.map((x) => btn(`${x.nume}${x.relatie ? ` (${x.relatie})` : ''}`, () => { cine.value = x.nume; verifica(); }, 'alb mic'))))
+        : nota(`Lista celor care pot veni după ${c.prenume} e goală. Completați-o (👥) cu ce a scris familia.`),
+      h('label', { class: 'g-form' }, 'Cine a venit după copil', cine),
+      h('label', { class: 'g-form' }, 'Ora', ora),
+      atentie, err,
+      btn('🚪 Notează plecarea', async (e) => {
+        e.target.disabled = true;
+        try { await api.put(url(c), { zi, ce: 'plecare', luat_de: cine.value, la: ora.value }); dl.close(); reia(); } catch (ex) { err.replaceChildren(eroare(ex.message)); e.target.disabled = false; }
+      }));
+    setTimeout(() => cine.focus(), 50);
+  }
+  function lista(c) {
+    const loc2 = h('div');
+    const err = h('div');
+    const deseneaza = () => pune(loc2, c.persoane.length
+      ? h('ul', { class: 'g-lista' }, ...c.persoane.map((x) => h('li', {}, h('b', {}, x.nume), x.relatie ? ` · ${x.relatie}` : '', x.telefon ? h('span', { class: 'g-mic' }, ` · ${x.telefon}`) : '',
+        poate ? btn('🗑️', async () => {
+          if (!confirm(`Îl scoateți pe ${x.nume} de pe listă?`)) return;
+          try { c.persoane = (await api.del(`${B}/${stare.org.id}/grupe/${g.id}/copii/${c.id}/persoane/${x.id}`)).persoane; deseneaza(); } catch (ex) { err.replaceChildren(eroare(ex.message)); }
+        }, 'alb mic') : null)))
+      : h('p', { class: 'g-muted' }, 'Nu e nimeni pe listă.'));
+    deseneaza();
+    const f = h('form', { class: 'g-form' },
+      h('label', {}, 'Numele și prenumele', h('input', { name: 'nume', maxLength: 60, required: true })),
+      h('label', {}, 'Cine este', h('select', { name: 'relatie' }, h('option', { value: '' }, '—'), ...p.relatii.map((r) => h('option', { value: r }, r)))),
+      h('label', {}, 'Telefonul (opțional)', h('input', { name: 'telefon', type: 'tel', maxLength: 20 })));
+    dialog(`👥 Cine poate veni după ${c.prenume}`,
+      h('p', { class: 'g-mic' }, 'Treceți doar persoanele scrise de familie (cererea de înscriere sau un mesaj). Telefonul îl vedeți doar dumneavoastră; părintele vede pe pagina lui numele și cine este. Nu treceți CNP sau seria buletinului.'),
+      loc2,
+      poate ? f : null,
+      err,
+      poate ? btn('+ Adaugă pe listă', async () => {
+        try { c.persoane = (await api.post(`${B}/${stare.org.id}/grupe/${g.id}/copii/${c.id}/persoane`, Object.fromEntries(new FormData(f)))).persoane; f.reset(); err.replaceChildren(); deseneaza(); reia(); } catch (ex) { err.replaceChildren(eroare(ex.message)); }
+      }) : null);
+  }
+  const sositi = p.copii.filter((c) => c.sosit_la).length;
+  const plecati = p.copii.filter((c) => c.plecat_la).length;
+  pune(loc, card(null,
+    h('div', { class: 'g-rand' },
+      btn('◀', () => filaSosire(loc, g, _d, ziPlus(zi, -1)), 'alb mic'),
+      h('b', { class: 'g-zi' }, data(zi)),
+      !azi ? btn('▶', () => filaSosire(loc, g, _d, ziPlus(zi, 1)), 'alb mic') : null,
+      h('span', { class: 'g-spatiu' }),
+      h('span', { class: 'g-mic' }, `${sositi} au sosit · ${sositi - plecati} sunt aici · ${plecati} au plecat`)),
+    h('p', { class: 'g-mic' }, azi ? 'Atingeți „A sosit” când copilul ajunge (îl trece și prezent). La plecare, alegeți cine a venit după copil.' : 'O zi trecută: ora se scrie de mână. Se poate corecta cel mult 7 zile în urmă.'),
+    [0, 6].includes(new Date(`${zi}T12:00:00Z`).getUTCDay()) ? nota('E zi de weekend. Dacă after-school-ul are program și azi, notați ca de obicei.') : null,
+    mesajLoc,
+    h('div', { class: 'g-preluare' }, ...p.copii.map((c) => h('div', { class: `g-copil ${c.plecat_la ? 'plecat' : c.sosit_la ? 'prezent' : ''}` },
+      h('div', { class: 'g-nume' }, h('b', {}, numeCopil(c)),
+        h('span', { class: 'g-mic' }, c.plecat_la ? ` · sosit ${c.sosit_la} · plecat ${c.plecat_la} cu ${c.luat_de}` : c.sosit_la ? ` · sosit la ${c.sosit_la}` : ' · nu a sosit')),
+      c.plecat_la && c.autorizat === false ? h('span', { class: 'g-eticheta rosu' }, '⚠️ nu era pe listă') : null,
+      c.anuntat.length && !c.plecat_la ? h('span', { class: 'g-eticheta', title: c.anuntat.join(' · ') }, `🚸 ${c.anuntat[0].slice(0, 60)}`) : null,
+      h('div', { class: 'g-rand' },
+        poate && !c.sosit_la ? btn('✓ A sosit', (e) => (azi ? trimite(c, { ce: 'sosire' }, e.target) : oraDialog(`✓ A sosit ${c.prenume}`, 'sosire', c)), 'mic') : null,
+        poate && c.sosit_la && !c.plecat_la ? btn('🚪 Pleacă', () => pleaca(c), 'mic') : null,
+        poate && c.sosit_la && !c.plecat_la ? btn('↩︎', () => confirm('Anulați sosirea?') && trimite(c, { ce: 'anuleaza_sosirea' }), 'alb mic') : null,
+        poate && c.plecat_la ? btn('↩︎ Anulează plecarea', () => confirm('Anulați plecarea?') && trimite(c, { ce: 'anuleaza_plecarea' }), 'alb mic') : null,
+        btn(`👥 ${c.persoane.length}`, () => lista(c), 'alb mic')))))));
+  for (const b of loc.querySelectorAll('.g-preluare .g-rand button:last-child')) b.setAttribute('aria-label', 'Cine poate veni după copil');
+}
+
 // copiii grupei: adăugare, import din Excel, alergii, linkul pentru părinți, biletele
 async function filaCopii(loc, g, d) {
   const admin = roleAdmin();
@@ -303,13 +414,6 @@ async function filaCopii(loc, g, d) {
     h('thead', {}, h('tr', {}, h('th', {}, 'Copilul'), d.alergii ? h('th', {}, 'Alergii') : null, h('th', {}, ''))),
     h('tbody', {}, ...d.copii.map(rand)));
   const reincarca = async () => grupaPagina(g.id, 'copii');
-  const dialog = (titlu, ...corp) => {
-    const dl = h('dialog', { class: 'g-dialog' }, h('h2', {}, titlu), ...corp.filter(Boolean), h('div', { class: 'g-rand' }, h('span', { class: 'g-spatiu' }), btn('Închide', () => dl.close(), 'alb')));
-    dl.addEventListener('close', () => dl.remove());
-    document.body.append(dl);
-    dl.showModal();
-    return dl;
-  };
   function alergii(c) {
     const ales = new Set(c.alergii?.alergeni || []);
     const notaIn = h('textarea', { rows: 3, maxLength: 500, placeholder: 'De exemplu: lapte vegetal la micul dejun; tratamentul de urgență e la cabinet.' }, c.alergii?.nota || '');

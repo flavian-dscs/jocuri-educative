@@ -12,6 +12,7 @@ const Produse = require('../produse');
 const G = require('../gradinita');
 const H = require('../gradinita-hrana');
 const S = require('../gradinita-seara');
+const A = require('../after-school');
 
 function faRuter(tip = 'gradinita') {
 const AS = tip === 'after_school';
@@ -32,7 +33,7 @@ function copilParinte(req) {
 }
 router.get('/p/:cod', (req, res) => {
   const c = copilParinte(req);
-  res.json({ ...G.paginaParinte(c), plata: AS ? null : H.plataParinte(c), seara: S.pentruParinte(c) }); // 💰 doar lunile închise; 🌙 doar rapoartele trimise
+  res.json({ ...G.paginaParinte(c), plata: AS ? null : H.plataParinte(c), seara: S.pentruParinte(c), preluare: AS ? A.pentruParinte(c) : null }); // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 doar la after-school
 });
 router.post('/p/:cod/seara/:id/citit', (req, res) => {
   S.citit(copilParinte(req), req.params.id);
@@ -248,6 +249,34 @@ router.get('/:orgId/grupe/:gid/prezenta-luna', (req, res) => {
   if (!gr) throw new HttpError(404, 'Grupa nu există.');
   res.json({ grupa: gr.nume, ...G.prezentaLuna(gr, req.query.luna || G.azi().slice(0, 7)) });
 });
+
+// ---------------------------------------------------------------- 🚪 sosirea, plecarea și cine îl ia (doar after-school)
+if (AS) {
+  router.get('/:orgId/grupe/:gid/preluare', (req, res) => {
+    const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+    res.json(A.ziua(gr, G.eData(req.query.zi) ? req.query.zi : G.azi()));
+  });
+  router.put('/:orgId/grupe/:gid/preluare/:cid', (req, res) => {
+    A.poateNota(req.gradinita);
+    const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+    res.json(A.noteaza(req.user, gr, G.copilDinGrupa(gr, req.params.cid), req.body || {}));
+  });
+  router.post('/:orgId/grupe/:gid/copii/:cid/persoane', (req, res) => {
+    A.poateNota(req.gradinita);
+    const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+    const c = G.copilDinGrupa(gr, req.params.cid);
+    const persoane = A.adaugaPersoana(req.user, gr, c, req.body || {});
+    log(req.user.id, req.gradinita.id, 'persoană autorizată adăugată (after-school)', { copil: c.id });
+    res.status(201).json({ persoane });
+  });
+  router.delete('/:orgId/grupe/:gid/copii/:cid/persoane/:pid', (req, res) => {
+    A.poateNota(req.gradinita);
+    const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+    const c = G.copilDinGrupa(gr, req.params.cid);
+    log(req.user.id, req.gradinita.id, 'persoană autorizată ștearsă (after-school)', { copil: c.id });
+    res.json({ persoane: A.stergePersoana(c, req.params.pid) });
+  });
+}
 
 // ---------------------------------------------------------------- anunțurile și cererile
 router.get('/:orgId/grupe/:gid/anunturi', (req, res) => {

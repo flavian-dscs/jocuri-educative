@@ -91,7 +91,10 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
     cu grădinița (`public/js/centru/`, cuvintele în `cuvinte.js`), copiii cu clasa și școala, prânzul și gustarea, manual separat,
     demo „Ghiozdanul vesel”. Decizii luate de mine: fără vârstă la after-school (doar clasa); grupele n-au nivel/program;
     fără hrana pe lună și fără biroul de stat; avizul epidemiologic nu apare (e regula grădinițelor).
-  - [ ] AS2. Sosirea, plecarea și cine îl ia (persoanele autorizate).
+  - [x] AS2. Sosirea, plecarea și cine îl ia: fila „🚪 Sosire și plecare”, lista persoanelor autorizate, atenționarea la
+    plecare, pe pagina părintelui orele de azi și lista. Decizii luate de mine: aplicația atenționează, nu blochează plecarea
+    (decizia rămâne a omului de la after-school); telefonul persoanei îl vede doar personalul; corecturi cel mult 7 zile în
+    urmă; sosirea îl trece și prezent. Doar la after-school deocamdată (se poate deschide și grădinițelor, dacă vreți).
   - [ ] AS3. Temele pe copil.
   - [ ] AS4. Raportul de seară after-school (temele + 10 minute acasă), cu Haiku.
   - [ ] AS5. Puntea spre acasă: codul centrului → credite (reducere la abonamentul centrului).

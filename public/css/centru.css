@@ -63,6 +63,10 @@ a.g-btn { display: inline-flex; align-items: center; text-decoration: none; }
 .prezent .g-semn { background: #22c55e; color: #fff; }
 .absent .g-semn { background: #ef4444; color: #fff; }
 .g-copil select { min-height: 38px; padding: 4px 8px; }
+.g-preluare { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.g-preluare .g-copil { padding: 10px 12px; align-content: start; }
+.g-copil.plecat { border-color: #c4b5fd; background: #f5f3ff; }
+.g-preluare ul.g-lista, .g-dialog ul.g-lista { list-style: none; padding: 0; margin: 0; }
 .g-bife { display: grid; gap: 4px 12px; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); border: 0; padding: 0; margin: 0; }
 .g-bife legend { font-weight: 600; margin-bottom: 4px; }
 .g-bifa { display: flex !important; align-items: center; gap: 8px; font-weight: 400 !important; min-height: 36px; }

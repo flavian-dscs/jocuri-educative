@@ -64,6 +64,26 @@ export default [
     ],
   },
   {
+    id: 'after-school-sosire-plecare',
+    titlu: 'Cum notez când vine copilul, când pleacă și cine vine după el?',
+    roluri: ['profesor', 'director', 'secretariat'],
+    pagini: [],
+    cuvinte: 'sosire plecare preluare cine il ia persoane autorizate lista bunica parinte ora a sosit pleaca predare buletin act identitate',
+    pasi: [
+      'Deschideți grupa și fila **🚪 Sosire și plecare**.',
+      'Când copilul ajunge, apăsați **✓ A sosit**: se notează ora și copilul e trecut și prezent.',
+      'Când vine cineva după el, apăsați **🚪 Pleacă**, atingeți numele persoanei din listă (sau scrieți-l) și apăsați **🚪 Notează plecarea**.',
+      'Lista celor care pot veni după copil e la butonul 👥 din dreptul lui: scrieți numele, cine este (mama, bunicul…) și, dacă vreți, telefonul, apoi **+ Adaugă pe listă**.',
+    ],
+    note: [
+      'Dacă persoana nu e pe listă și nici familia nu a anunțat-o azi (la „Cine îl ia azi”), apare o atenționare: verificați actul de identitate și sunați părintele. Aplicația nu oprește plecarea; decizia e a dumneavoastră.',
+      'Anunțul familiei de azi apare în dreptul copilului, cu 🚸.',
+      'Pe listă treceți doar ce a scris familia. Nu treceți CNP-ul sau seria buletinului. Telefonul îl vede doar personalul; părintele vede pe pagina lui numele și cine este.',
+      'O greșeală se repară cu ↩︎ (anulează sosirea) sau **↩︎ Anulează plecarea**. Cu ◀ mergeți la zilele trecute (cel mult 7), unde ora se scrie de mână.',
+      'Contabilitatea vede fila, dar nu notează.',
+    ],
+  },
+  {
     id: 'after-school-anunturi-cereri',
     titlu: 'Cum trimit anunțuri părinților și cum răspund la cererile lor?',
     roluri: ['profesor', 'director', 'secretariat'],
@@ -119,7 +139,7 @@ export default [
     titlu: 'Ce găsesc pe pagina de la after-school a copilului meu?',
     roluri: ['parinte'],
     pagini: [],
-    cuvinte: 'parinte after school pagina anunturi meniu absenta invoire cine il ia azi animator cerere',
+    cuvinte: 'parinte after school pagina anunturi meniu absenta invoire cine il ia azi animator cerere sosit plecat ora lista',
     pasi: [
       'Deschideți linkul primit de la after-school (sau scanați codul QR de pe bilet).',
       'La „📣 Anunțuri”, citiți anunțurile și apăsați **✓ Am citit**.',
@@ -127,6 +147,8 @@ export default [
       'Completați și apăsați **📤 Trimite**. Răspunsul apare sub cererea dumneavoastră.',
     ],
     note: [
+      'Sus, la „🚪 Azi la after-school”, vedeți la ce oră a ajuns copilul azi, când a plecat și cu cine, și cine e pe lista celor care pot veni după el.',
+      'Dacă vine altcineva după copil, trimiteți „Cine îl ia azi” cu numele și prenumele persoanei.',
       'Mai jos e meniul săptămânii (prânzul și gustarea), cu alergenii fiecărei mese.',
       'Nu dați linkul mai departe: este doar pentru familia copilului.',
     ],
