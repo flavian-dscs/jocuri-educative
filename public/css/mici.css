@@ -1,15 +1,164 @@
-/* 🧸 Acasă 3–6 ani: stilul paginii celor mici (ținte mari, fără text de citit pe butoane). Separat de familie.html. */
-:root { --m-soare: #ffb84d; --m-cer: #e8f6ff; --m-iarba: #7ed957; --m-text: #2b2b3a; --m-umbra: 0 6px 0 #0000001a; }
+/* 🧸 Acasă 3–6 ani: stilul paginii celor mici (ținte mari, cel puțin 2–3 cm; fără text de citit pe butoane).
+   Separat de familie.html: nu încarcă nimic din stilul aplicației de școală. */
+:root { --m-soare: #ffb84d; --m-cer: #e8f6ff; --m-iarba: #7ed957; --m-text: #2b2b3a; --m-umbra: 0 6px 0 #0000001a; --m-intuneric: 0; }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body { margin: 0; height: 100%; }
-body { font: 20px/1.35 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: var(--m-text); background: linear-gradient(#e8f6ff, #fff8e6); overscroll-behavior: none; user-select: none; -webkit-user-select: none; }
-.m-pagina { min-height: 100dvh; display: grid; align-content: start; justify-items: center; gap: 18px; padding: max(14px, env(safe-area-inset-top)) max(14px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left)); }
-.m-incarca { font-size: 80px; margin-top: 30vh; animation: m-leagan 1.6s ease-in-out infinite; }
+body { font: 20px/1.35 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: var(--m-text); background: linear-gradient(#e8f6ff, #fff8e6); overscroll-behavior: none; user-select: none; -webkit-user-select: none; touch-action: manipulation; }
+button { font: inherit; color: inherit; }
+button:focus-visible { outline: 4px solid #1f5fd1; outline-offset: 3px; }
+.m-pagina { min-height: 100dvh; display: grid; grid-template-columns: minmax(0, 1fr); overflow-x: hidden; align-content: start; justify-items: center; gap: 16px; padding: max(12px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left)); }
+.m-incarca { font-size: 80px; margin-top: 20vh; animation: m-leagan 1.6s ease-in-out infinite; }
 @keyframes m-leagan { 50% { transform: rotate(-8deg) translateY(-6px); } }
 .m-card { background: #fff; border-radius: 28px; padding: 24px; box-shadow: var(--m-umbra); display: grid; gap: 14px; justify-items: center; text-align: center; max-width: 520px; margin-top: 12vh; }
-.m-mare { font-size: 72px; }
-.m-btn { font: inherit; font-weight: 800; border: 0; border-radius: 22px; padding: 14px 24px; min-height: 72px; min-width: 72px; background: var(--m-soare); color: #3a2500; box-shadow: var(--m-umbra); cursor: pointer; }
-.m-sus { width: 100%; display: flex; justify-content: space-between; align-items: center; }
-.m-lacat { width: 44px; height: 44px; border: 0; border-radius: 12px; background: #ffffffaa; font-size: 20px; opacity: .55; cursor: pointer; }
-.m-kooli img { width: min(46vw, 220px); height: auto; display: block; }
-.m-salut { font-size: 1.6rem; font-weight: 800; margin: 0; }
+.m-mare { font-size: 84px; line-height: 1.1; }
+.m-mare.stele { font-size: 64px; animation: m-sari 1.2s ease-in-out infinite; }
+.m-btn { border: 0; border-radius: 22px; padding: 12px 22px; min-height: 64px; min-width: 64px; background: var(--m-soare); color: #3a2500; font-weight: 800; box-shadow: var(--m-umbra); cursor: pointer; }
+.m-btn.mare { min-width: 112px; min-height: 112px; font-size: 52px; border-radius: 32px; }
+.m-btn.verde { background: #8fe07a; }
+.m-btn.sageata { min-width: 96px; min-height: 96px; font-size: 40px; }
+.m-btn:disabled { opacity: .35; }
+.m-btn:active, .m-casuta:active, .m-varianta:active { transform: translateY(4px); box-shadow: 0 2px 0 #0000001a; }
+.m-rand { display: flex; gap: 22px; justify-content: center; flex-wrap: wrap; }
+
+/* ---- bara de sus: 🔒 (ținut apăsat), cerul cu soarele, 👂 */
+.m-sus { width: 100%; display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; gap: 10px; }
+.m-lacat { position: relative; width: 48px; height: 48px; border: 0; border-radius: 14px; background: #ffffffaa; font-size: 22px; opacity: .6; cursor: pointer; touch-action: none; }
+.m-lacat::after, .m-lacat-noapte::after { content: ''; position: absolute; inset: -4px; border-radius: 16px; border: 4px solid #1f5fd1; clip-path: inset(0 100% 0 0); }
+.m-lacat.apasat::after, .m-lacat-noapte.apasat::after { animation: m-inel var(--m-tine, 3000ms) linear forwards; }
+@keyframes m-inel { to { clip-path: inset(0 0 0 0); } }
+.m-ureche, .m-acasa { width: 72px; height: 72px; border: 0; border-radius: 22px; background: #fff; font-size: 38px; box-shadow: var(--m-umbra); cursor: pointer; }
+.m-cer { --p: 0; position: relative; height: 60px; border-radius: 30px; background: linear-gradient(90deg, #bfe6ff, #ffe1b3 70%, #ffb07a); overflow: hidden; }
+.m-soare { position: absolute; font-size: 40px; left: calc(4% + var(--p) * 82%); top: calc(2px + var(--p) * var(--p) * 30px); transition: left 1.5s, top 1.5s; filter: saturate(calc(1 + var(--p))); }
+.m-kooli { display: grid; justify-items: center; }
+.m-kooli-img { display: block; height: auto; }
+.m-kooli-img.m-vorbeste { animation: m-vorbeste .5s ease-in-out infinite; }
+@keyframes m-vorbeste { 50% { transform: translateY(-4px) scale(1.03); } }
+
+/* ---- acasă */
+.m-start { display: flex; align-items: center; gap: 14px; border: 0; border-radius: 40px; padding: 14px 18px 14px 22px; background: #fff; box-shadow: var(--m-umbra); cursor: pointer; min-height: 108px; }
+.m-pietre { display: flex; gap: 8px; }
+.m-pietre span { width: 62px; height: 62px; display: grid; place-items: center; font-size: 34px; border-radius: 50%; background: #eef3f7; opacity: .55; }
+.m-pietre span.facut { background: #c9f2bf; opacity: 1; }
+.m-pietre span.acum { background: #ffe9b8; opacity: 1; animation: m-sari 1.4s ease-in-out infinite; }
+.m-play { width: 84px; height: 84px; display: grid; place-items: center; border-radius: 50%; background: #8fe07a; font-size: 44px; }
+@keyframes m-sari { 50% { transform: translateY(-6px); } }
+.m-casute { width: min(100%, 640px); display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 14px; }
+.m-casuta { aspect-ratio: 1; border: 0; border-radius: 30px; font-size: clamp(44px, 12vw, 62px); box-shadow: var(--m-umbra); cursor: pointer; }
+.c-povesti { background: #ffd6e0; } .c-gandesc { background: #d6e8ff; } .c-numaram { background: #fff0b3; } .c-animale { background: #d7f5cf; } .c-colorez { background: #ecdcff; }
+.m-luna { border: 0; border-radius: 50%; width: 92px; height: 92px; font-size: 48px; background: #2d2f6b; box-shadow: var(--m-umbra); cursor: pointer; }
+.m-luna.mare { width: auto; padding: 0 28px; border-radius: 46px; color: #fff; }
+
+@media (max-width: 480px) {
+  .m-start { gap: 8px; padding: 10px 10px 10px 12px; }
+  .m-pietre { gap: 5px; }
+  .m-pietre span { width: 50px; height: 50px; font-size: 28px; }
+  .m-play { width: 70px; height: 70px; font-size: 36px; }
+  .m-ureche, .m-acasa { width: 60px; height: 60px; font-size: 32px; }
+  .m-cer { height: 52px; }
+  .m-soare { font-size: 34px; }
+}
+
+/* ---- activitățile */
+.m-loc { width: min(100%, 760px); display: grid; justify-items: center; gap: 16px; }
+.m-zona-joc { width: 100%; display: grid; justify-items: center; gap: 16px; }
+.m-pasi { display: flex; gap: 8px; }
+.m-pasi span { width: 16px; height: 16px; border-radius: 50%; background: #0000001a; }
+.m-pasi span.facut { background: #8fe07a; } .m-pasi span.acum { background: var(--m-soare); transform: scale(1.3); }
+.m-sus-joc { width: 100%; display: grid; justify-items: center; }
+.m-variante { width: 100%; display: grid; gap: 16px; grid-template-columns: repeat(2, 1fr); }
+.m-variante.n3 { grid-template-columns: repeat(3, 1fr); }
+.m-variante.n4 { grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 700px) { .m-variante.n4 { grid-template-columns: repeat(4, 1fr); } }
+.m-varianta { min-height: 140px; border: 0; border-radius: 30px; background: #fff; box-shadow: var(--m-umbra); display: grid; place-items: center; padding: 10px; cursor: pointer; transition: opacity .3s, transform .2s, background .3s; }
+.m-varianta .m-emo { font-size: 72px; line-height: 1; }
+.m-varianta.bine { background: #c9f2bf; transform: scale(1.06); }
+.m-varianta.nu { opacity: .35; }
+.m-varianta.stins { opacity: .25; }
+.m-varianta.indiciu { animation: m-straluceste 1.6s ease-in-out infinite; }
+.m-varianta.arata { animation: m-straluceste .8s ease-in-out infinite; background: #fff6cc; }
+@keyframes m-straluceste { 50% { box-shadow: 0 0 0 8px #ffd34d, var(--m-umbra); } }
+.m-cifra { font-size: 84px; font-weight: 900; color: #1f5fd1; line-height: 1; }
+.m-forma { width: 96px; height: 96px; display: block; }
+.m-poza { width: 100%; max-width: 160px; aspect-ratio: 1; object-fit: contain; }
+.m-numarat { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; max-width: 560px; }
+.m-obiect { width: 92px; height: 92px; border: 0; border-radius: 24px; background: #ffffffcc; cursor: pointer; }
+.m-obiect .m-emo { font-size: 58px; }
+.m-numarat.multe .m-obiect { width: 76px; height: 76px; } .m-numarat.multe .m-emo { font-size: 46px; }
+.m-obiect.numarat { background: #c9f2bf; transform: scale(.94); }
+.m-sir { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: center; background: #fff; border-radius: 26px; padding: 12px 16px; box-shadow: var(--m-umbra); }
+.m-sir .m-emo { font-size: 52px; }
+.m-loc .m-sir .m-loc, .m-sir .m-loc { width: 64px; height: 64px; display: grid; place-items: center; border-radius: 18px; border: 4px dashed #f0a500; font-size: 36px; font-weight: 900; color: #f0a500; }
+.m-difuzor { width: 120px; height: 120px; border: 0; border-radius: 50%; background: #ffe9b8; font-size: 60px; box-shadow: var(--m-umbra); cursor: pointer; animation: m-sari 1.6s ease-in-out infinite; }
+.m-final { display: grid; justify-items: center; gap: 22px; margin-top: 4vh; }
+
+/* ---- Muzeul cel mic */
+.m-file { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.m-fila { width: 84px; height: 84px; border: 0; border-radius: 24px; background: #fff; font-size: 44px; box-shadow: var(--m-umbra); cursor: pointer; opacity: .7; }
+.m-fila.aleasa { opacity: 1; background: #ffe9b8; }
+.m-fila.joc { background: #d6e8ff; opacity: 1; }
+.m-grila { width: 100%; display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 12px; }
+.m-card-animal { aspect-ratio: 1; border: 0; border-radius: 26px; background: #fff; box-shadow: var(--m-umbra); display: grid; place-items: center; padding: 6px; cursor: pointer; overflow: hidden; }
+.m-card-animal img { width: 100%; height: 100%; object-fit: contain; }
+.m-card-animal .m-emo { font-size: 64px; }
+.m-card-animal.activ { animation: m-sari .6s ease-in-out infinite; background: #fff6cc; }
+
+/* ---- Povești */
+.m-raft { width: 100%; display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 14px; }
+.m-coperta { aspect-ratio: 3 / 4; border: 0; border-radius: 18px 26px 26px 18px; background: linear-gradient(90deg, #f4a259 0 12px, #fff3d6 12px); box-shadow: var(--m-umbra); font-size: 62px; cursor: pointer; }
+.m-carte { width: 100%; display: grid; justify-items: center; gap: 16px; }
+.m-scena { min-height: 200px; width: 100%; display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; background: #fff; border-radius: 32px; box-shadow: var(--m-umbra); padding: 16px; }
+.m-scena .m-emo { font-size: clamp(64px, 16vw, 110px); display: inline-block; }
+.m-text-pagina { margin: 0; font-size: 18px; color: #5b5b6e; text-align: center; max-width: 560px; user-select: text; }
+.m-a-pluteste { animation: m-pluteste 3s ease-in-out infinite; }
+.m-a-leagana { animation: m-leagan 2.4s ease-in-out infinite; }
+.m-a-sare { animation: m-sari 1.8s ease-in-out infinite; }
+@keyframes m-pluteste { 50% { transform: translateY(-10px); } }
+
+/* ---- Colorăm */
+.m-grila.planse { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+.m-plansa { aspect-ratio: 1; border: 0; border-radius: 22px; background: #fff; box-shadow: var(--m-umbra); padding: 6px; cursor: pointer; display: grid; place-items: center; }
+.m-plansa canvas { width: 100%; height: auto; }
+.m-sevalet { width: min(100%, calc(100dvh - 300px), 620px); aspect-ratio: 1; background: #fff; border-radius: 24px; overflow: hidden; box-shadow: var(--m-umbra); touch-action: none; }
+.m-sevalet > * { width: 100% !important; height: 100% !important; }
+.m-paleta { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; max-width: 620px; }
+.m-culoare { width: 64px; height: 64px; border-radius: 50%; border: 5px solid #fff; background: var(--c); box-shadow: var(--m-umbra); cursor: pointer; }
+.m-culoare.aleasa { transform: scale(1.18); border-color: #2b2b3a; }
+
+/* ---- finalul zilei, seara, povestea de noapte */
+.m-apus { position: relative; width: min(100%, 520px); height: 150px; border-radius: 30px; background: linear-gradient(#ffb07a, #ff8a65 60%, #6b4c9a); overflow: hidden; }
+.m-apus .m-soare { left: 50%; top: 20px; font-size: 72px; transform: translateX(-50%); animation: m-apune 6s ease-in forwards; }
+@keyframes m-apune { to { top: 130px; opacity: .3; } }
+.m-titlu-parinte { margin: 0; font-size: 1.5rem; }
+.m-nota-parinte { margin: 0; font-size: 16px; color: #6b6b7e; text-align: center; }
+.m-luna-mare { font-size: 120px; margin-top: 6vh; animation: m-pluteste 4s ease-in-out infinite; }
+body.m-noapte { background: #14163a; color: #f2f0ff; }
+body.m-noapte::after { content: ''; position: fixed; inset: 0; background: #000; opacity: var(--m-intuneric); pointer-events: none; transition: opacity 8s; }
+.m-scena.noapte { background: #22265a; box-shadow: none; }
+.m-a-respira { animation: m-respira 5s ease-in-out infinite; }
+@keyframes m-respira { 50% { transform: scale(1.06); opacity: .85; } }
+.m-noapte-text { font-size: 22px; line-height: 1.5; max-width: 620px; text-align: center; color: #e6e3ff; margin: 0; user-select: text; }
+.m-noapte-text.ascuns { display: none; }
+.m-lacat-noapte { position: relative; margin-top: 18px; width: 64px; height: 64px; border: 0; border-radius: 18px; background: #ffffff22; font-size: 30px; cursor: pointer; touch-action: none; }
+
+/* ---- setările părintelui (text pentru adulți) */
+body.m-adult { user-select: text; -webkit-user-select: text; font-size: 17px; background: #f6f4ff; }
+.m-setari { width: min(100%, 720px); display: grid; gap: 14px; }
+.m-setari h1 { margin: 6px 0 0; font-size: 1.5rem; }
+.m-setari h2 { margin: 0 0 6px; font-size: 1.15rem; }
+.m-setari p { margin: 6px 0; }
+.m-rand-sus { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.m-link { border: 0; background: none; color: #1f5fd1; font-weight: 700; cursor: pointer; padding: 10px 0; }
+.m-set { background: #fff; border-radius: 18px; padding: 16px 18px; box-shadow: 0 2px 0 #0000000f; }
+.m-set.premium { background: #fff8e1; border: 2px solid #ffd54f; }
+.m-set ul { margin: 6px 0; padding-left: 22px; }
+.m-mic { font-size: 15px; color: #66667a; }
+.m-alegeri { display: flex; flex-wrap: wrap; gap: 10px; }
+.m-alege { min-width: 88px; min-height: 52px; border: 2px solid #d7d3ef; border-radius: 14px; background: #fff; font-weight: 700; cursor: pointer; }
+.m-alege.ales { background: #6c4ce0; border-color: #6c4ce0; color: #fff; }
+.m-alege.blocat { opacity: .5; cursor: not-allowed; }
+.m-comutator { display: flex; gap: 12px; align-items: flex-start; cursor: pointer; }
+.m-comutator input { width: 26px; height: 26px; flex: none; margin-top: 2px; }
+.m-ok { background: #e3f8de; color: #1d6b12; border-radius: 12px; padding: 10px 14px; font-weight: 700; }
+.m-eroare { background: #ffe3e3; color: #8a1c1c; border-radius: 12px; padding: 10px 14px; font-weight: 700; }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition: none !important; } }

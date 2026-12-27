@@ -627,6 +627,7 @@ router.post('/copii/:id/desene', (req, res) => {
   const model = Boolean(bani && mod !== 'intrebari' && parte >= 0.9 && caModelul >= 0.7 && iesit < 0.3);
   if (model) bani += 1;
   bani = Math.max(0, Math.min(bani, B.max_zi - azi.bani));
+  if (Produse.esteMic(s)) bani = 0; // 🧸 cei mici nu primesc bănuți: pictura se păstrează doar în galerie
   run('INSERT INTO atelier_bani (student_id, zi, bani, picturi) VALUES (?, ?, ?, 1) ON CONFLICT (student_id, zi) DO UPDATE SET bani = bani + excluded.bani, picturi = picturi + 1', s.id, zi, bani);
   if (bani) run('UPDATE students SET coins = coins + ? WHERE id = ?', bani, s.id);
   const nr = one('SELECT COUNT(*) AS n FROM student_desene WHERE student_id = ?', s.id).n;
@@ -1044,6 +1045,47 @@ router.post('/copii/:id/joc/timp', (req, res) => {
   // la Premium timpul se numără doar când părintele a pus o limită pe zi (altfel nu e nicio limită)
   if (!F.premiumCopil(s.id) || SC.alese(s.id).limita_min != null) F.adaugaTimp(s.id, sec);
   res.json({ ramas: F.ramas(s.id) });
+});
+
+// ---------- 🧸 Acasă 3–6 ani (pagina /mici): minutele, setările, povestea de noapte (server/mici.js) ----------
+const M = require('../mici');
+function copilMic(req, p) {
+  const s = copilul(req, p);
+  if (!Produse.esteMic(s)) throw new HttpError(400, 'Acest profil nu este pentru grădiniță.');
+  return s;
+}
+const deschisMici = () => {
+  if (!Produse.pornit('acasa_mici')) throw new HttpError(403, 'Varianta pentru 3–6 ani nu este deschisă încă.');
+};
+router.get('/copii/:id/mici', (req, res) => res.json(M.stare(copilMic(req))));
+router.post('/copii/:id/mici/timp', (req, res) => {
+  deschisMici();
+  const s = copilMic(req);
+  const acum = Date.now();
+  const ultim = ultimPuls.get(s.id);
+  let sec = Math.max(0, Math.min(30, Number(req.body?.sec) || 0));
+  if (ultim) sec = Math.min(sec, Math.round((acum - ultim) / 1000) + 2);
+  ultimPuls.set(s.id, acum);
+  if (sec > 0) (F.ziActiva(s.id), F.adaugaTimp(s.id, sec)); // la cei mici, timpul se numără mereu (și cu Premium)
+  res.json({ ramas: M.ramas(s.id) });
+});
+router.put('/copii/:id/mici/setari', (req, res) => {
+  const p = zonaParinte(req); // setările le schimbă doar părintele (cu PIN)
+  const s = copilMic(req, p);
+  try {
+    M.salveazaSetari(s, req.body || {});
+  } catch (e) {
+    throw new HttpError(e.status || 400, e.message);
+  }
+  res.json(M.stare(copilMic(req, p)));
+});
+router.post('/copii/:id/mici/noapte', (req, res) => {
+  deschisMici();
+  const s = copilMic(req);
+  const poveste = str(req.body?.poveste, 'Povestea', { max: 40 });
+  const n = M.ascultaNoapte(s.id, poveste);
+  if (!n.poate) throw new HttpError(403, n.motiv === 'oprita' ? 'Povestea de noapte este oprită din setări.' : 'Povestea de noapte din această săptămână a fost ascultată.');
+  res.json({ noapte: n });
 });
 
 // ---------- Lumea Cuburilor ----------

@@ -34,10 +34,16 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
 - [ ] **Statistici de utilizare foarte detaliate în panoul platformei** (Flavian, 27.12): ce secțiune e cea mai folosită și ce
   „hook” putem folosi pentru fiecare familie din planul gratuit ca să treacă la Premium. De ținut: oferta merge doar la părinte;
   datele copiilor sunt agregate și doar cât trebuie; trecute în politica de confidențialitate.
-- [ ] Fundația comună: `nivel` + `varsta` la copil și „Câți ani are?” la adăugare; tipul organizației la autentificare;
+- [x] Fundația comună (1d70676): `nivel` + `varsta` la copil și „Câți ani are?” la adăugare; tipul organizației la autentificare;
   paginile separate `/mici` și `/gradinita` (service worker, lista fără internet, teste că un produs nu încarcă fișierele
   celuilalt); comutatoarele `ACASA_MICI` și `GRADINITA`, oprite pe live.
-- [ ] Acasă 3–6 ani, faza 0 (fără voce nouă), apoi fazele 1–6 după 18.01.2027 (creditele de voce).
+- [x] Acasă 3–6 ani, faza 0 (fără voce nouă): ecranul copilului, drumul zilei, cele 5 căsuțe, soarele care apune, povestea
+  de noapte (gratuit una pe săptămână), setările părintelui; Kooli spune doar propoziții deja înregistrate.
+  Hotărâri mele, de confirmat cu Flavian: la cei mici timpul e **mereu** limitat (și cu Premium: 15 sau 20 de minute); 🔒 se
+  ține apăsat 3 secunde, apoi PIN-ul; ora de culcare se alege și din setările celor mici.
+- [ ] Acasă 3–6 ani, fazele 1–6 după ce vin creditele de voce. Lista de înregistrat: `docs/gradinita/voce-faza-1.md`.
+- [ ] Înainte să pornim `ACASA_MICI` pe live: politica de confidențialitate pomenește copiii de 3–6 ani (doar prenume și vârstă)
+  și o educatoare verifică textele (hotărârea 7).
 - [ ] Grădinița: luna 1 (grupe, import, prezență, comunicare, meniu și alergii, demo), luna 2 (hrana și restituirile,
   jurnalul de observații), luna 3 (planificare, portofoliu, ciorna Raportului descriptiv, înscrieri, pilot).
 - [ ] De verificat pe teren (secțiunea 7 din analiză): cele 18 documente, banii de hrană și DAS, ROFUIP pentru preșcolar.

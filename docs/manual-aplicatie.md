@@ -226,6 +226,20 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     pentru director și educatoare, cu intrarea lui. O grădiniță este o organizație de tip „gradinita”; nu apare printre școlile din
     portalul școlii, iar cine are doar grădinițe este dus direct în portalul grădiniței (după parola nouă și acord). Deocamdată arată
     doar pagina de bun venit; o grădiniță demo se deschide și cu comutatorul oprit. Paginile lui vor avea articolele lor în manual.
+  - **Acasă 3–6 ani, faza 0 (fără voce nouă)**: ecranul copilului (`public/js/mici/`): Kooli salută după ora zilei, 👂 repetă,
+    🔒 ținut apăsat 3 secunde duce la PIN. ☀️ Soarele coboară cât se folosesc minutele (puls la 20 s pe `/mici/timp`); la final,
+    activitatea începută se încheie, apoi „Gata! La revedere!” cu apus (titlul „Gata pe azi!” e pentru părinte). ▶ Drumul zilei
+    (o carte de ascultat → 3 întrebări → „Ce animal este?” → o pictură) și, cu joaca liberă, căsuțele 📖 Povești (cele 12 cărți de
+    ascultat de la CP, citite de Kooli), 🧩 Gândesc (mai mare/mic, fructe și legume, culori, chipuri, forme, ce urmează, intrusul),
+    🔢 Numărăm (atinge și numără, alege cifra), 🐾 Animale (Muzeul cel mic: animale și dinozauri cu poza și sunetul lor, plus
+    „Ce animal este?” după sunet), 🎨 Colorăm (planșele cu cel mult 8 zone, pensula cuminte, 8 culori care își spun numele; picturile
+    în galerie, fără bănuți). Greutatea după vârstă (2/3/3/4 imagini, numărat până la 3/5/10); fără cronometru, fără buzzer: după 2
+    încercări răspunsul bun strălucește, după 3 Kooli îl arată. 🌙 Povestea de noapte: doar sunet (Povestitoarea), ecran care se
+    întunecă; gratuit una pe săptămână, Premium în fiecare seară, nu intră în minute (`server/mici.js`). Minute: gratuit 10 (sau 5),
+    Premium 15/20 (implicit 15), mereu limitat, 0 după ora de culcare. Setările părintelui (`/mici?copil=ID&parinte=1`, doar cu zona
+    părintelui deschisă): vârsta, minutele, joaca liberă, povestea de noapte, ora de culcare, cardul Premium (doar pentru părinte).
+    Kooli spune doar propoziții deja înregistrate: `test/mici.test.js` verifică fiecare text din `public/js/mici/date.mjs`, regulile
+    de pe server (minute, Premium, săptămâna poveștii, PIN, fără bănuți). Articolul `familie-mici` descrie tot.
   - Separarea e verificată de `test/produse-gradinita.test.js`: școala și familia nu importă nimic din `js/mici/` sau
     `js/gradinita/`, iar acestea nu importă nimic din școală; tabletele școlii nu le descarcă; pornirea fiecăreia are sub 150 KB.
 
