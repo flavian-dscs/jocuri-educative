@@ -16,7 +16,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
-Hotărâte de Flavian pe 26.12.2026 (făcute în v134, nepublicat):
+Hotărâte de Flavian pe 26.12.2026 (făcute în v134, publicată pe 27.12.2026):
 - [x] **Invitațiile de învățători când înscrierea școlilor e oprită** (Flavian: „DA”): linkurile nu mai merg cât înscrierea
   gratuită e oprită (nici cele făcute înainte); în cardul perioadei gratuite apare că invitațiile sunt oprite.
 - [x] **Chatul copiilor** (Flavian: „De la clasa a 2 a le dăm voie să scrie ei”): CP și clasa I doar fraze gata făcute și emoji;
@@ -158,7 +158,7 @@ Rămase din ORT (mărunte, nu opresc lansarea; le fac la cerere sau după):
   de la o școală parteneră; dacă adăugăm și raportul de la clasa I (Anexa 2).
 - [ ] **În ordine (Flavian, 26.12.2026: „facem asta în ordine”):**
   1. [x] Legătura învățător–părinte: anunțuri pentru clasă, mesaje între adulți (fără chat pentru copii), cereri online de la părinți.
-     Gata în v134 (nepublicată), pagina „💬 Legătura cu părinții”. Decizii luate de mine (de arătat lui Flavian):
+     Gata în v134 (publicată pe 27.12.2026), pagina „💬 Legătura cu părinții”. Decizii luate de mine (de arătat lui Flavian):
      - doar adulți: aplicația copilului nu arată nimic; familia scrie de pe linkul pentru părinți sau din aplicația familiei (🏫 Școala);
      - firul de mesaje e pe elev, nu pe link (rămâne când linkul se reface); semnătura o scrie părintele („mama lui Andrei”);
      - mesajele și cererile le văd învățătorul și profesorii clasei; directorul doar la o clasă fără învățător; personalul niciodată;
@@ -170,20 +170,20 @@ Rămase din ORT (mărunte, nu opresc lansarea; le fac la cerere sau după):
        când răspunde; totul se șterge după 400 de zile (scris și în politica de confidențialitate);
      - nu facem catalog, absențe oficiale sau note: cererea de absență e doar anunțul familiei.
   2. [x] Planificarea calendaristică pentru învățători (gata înainte de septembrie 2027).
-     Gata în v134 (nepublicată), pagina „📅 Planificarea calendaristică”. Decizii luate de mine (de arătat lui Flavian și unei
+     Gata în v134 (publicată pe 27.12.2026), pagina „📅 Planificarea calendaristică”. Decizii luate de mine (de arătat lui Flavian și unei
      învățătoare): coloanele obișnuite (unitate, competențe, conținuturi, ore, săptămână, observații), nu un formular oficial;
      orele se împart după numărul de lecții; o săptămână de recapitulare și evaluare inițială (de la clasa I) și una de
      recapitulare finală; „Școala altfel” și „Săptămâna verde” le alege învățătorul pe clasă; editează și profesorii clasei.
      - [ ] De făcut când apare ordinul pentru 2027–2028: structura anului în `server/calendar.js` (planificarea o ia singură).
      - [ ] De întrebat o învățătoare: dacă vrea și proiectarea pe unități de învățare (activitățile, resursele, evaluarea).
   3. [ ] Pentru director: calendarul directorului, procesele-verbale CA/CP, dosarul pentru evaluare și RAEI, inventarul anual.
-     - [x] Calendarul directorului: gata în v134 (nepublicată). Decizii: îl văd și îl completează directorul și secretariatul
+     - [x] Calendarul directorului: gata în v134 (publicată pe 27.12.2026). Decizii: îl văd și îl completează directorul și secretariatul
        (nu învățătorii); adună singur anul școlar, termenele deschise din registru și evaluările claselor; termenele oficiale
        nu le pune aplicația; repetarea lunară mută o zi de weekend sau liberă pe următoarea zi lucrătoare; export .ics.
      - [ ] Procesele-verbale CA/CP, dosarul pentru evaluare și RAEI, inventarul: **aștept modelele de la Flavian** (structura RAEI
        din platforma ARACIP, fișele de evaluare anuală, formularele de inventariere, un proces-verbal de la o școală parteneră).
   4. [ ] Apoi: „Povești adevărate” și la școală (✅ gata în v134; vocea așteaptă OK); apoi încercarea cu desene animate pentru povești.
-  5. [x] **Raportul zilnic pentru părinți** (Flavian, 26.12.2026; gata în v134, nepublicat), după partea din modulul 3 care nu așteaptă modele:
+  5. [x] **Raportul zilnic pentru părinți** (Flavian, 26.12.2026; gata în v134, publicată pe 27.12.2026), după partea din modulul 3 care nu așteaptă modele:
      la finalul zilei, învățătorul trimite fiecărei familii un raport construit cu AI din activitățile elevului din ziua
      respectivă, pe care îl dezvoltă tot cu AI până la capăt. Decizii (26.12.2026, prin întrebări):
      - **AI vizibil** la învățător, doar aici: butonul „✨ Scrie propunerea” și nota „text propus automat; îl verificați
@@ -219,7 +219,7 @@ blând; scene desenate în cod (fundaluri + personaje emoji animate), fără chi
 - [ ] Desene animate pentru scene, în locul celor din cod (Flavian, 26.12: „păstrăm așa deocamdată, dar după ce finalizăm
   vreau să încercăm să facem cu desene animate”): de încercat după cele trei module de mai jos (legătura cu părinții etc.).
 - [x] Aceleași povești și la școală, în „Cărți de citit” pentru clasă (Flavian, 26.12: „da, și la școală”): gata în v134
-  (nepublicată), fila „🇷🇴 Povești adevărate”, cu scenele animate, întrebările și „Știați că?”.
+  (publicată pe 27.12.2026), fila „🇷🇴 Povești adevărate”, cu scenele animate, întrebările și „Știați că?”.
   - [ ] Vocea înregistrată pentru ele la școală: 5.341 de propoziții, ~192.000 de caractere (≈192.000 de credite ElevenLabs);
     **aștept OK-ul lui Flavian** înainte de generare. Până atunci, „🔊 Citește” spune că vocea nu e gata.
 - [ ] (după publicare) vocea se face la prima ascultare și costă credite ElevenLabs: de urmărit consumul

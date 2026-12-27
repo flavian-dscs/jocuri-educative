@@ -213,7 +213,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
-### v134 (încă nepublicată)
+### v134 (publicată pe 27 decembrie 2026)
 - **📝 Raportul zilei pentru părinți** (cerut de Flavian pe 26.12; decizii în `SARCINI.md`). Pagina `/clasa/:id/raportul-zilei`
   (meniul clasei, „Rapoarte și părinți”), pentru învățătorul și profesorii clasei. Ziua de azi sau una din ultimele 14; elevii
   ca butoane cu starea raportului (nescris, ciornă, trimis, citit de familie). Fereastra elevului: starea zilei (4 emoticoane),
