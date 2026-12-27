@@ -124,6 +124,8 @@ aplicația.”
 10. **Ce e nou** (pe versiuni)
 11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
     cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță
+12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența,
+    anunțurile și cererile, prânzul, gustarea și alergiile, linkul părinților, pagina părinților de la after-school
 
 ## Unde stau articolele (sursa unică)
 
@@ -149,6 +151,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 | `art-familie.js` | Manualul de acasă (părinți): roluri `['parinte']`, fără pagini din platformă |
 | `art-birou.js` | Biroul școlii: pontaj (și semnarea lui), plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, salariile EduSAL, rapoartele, documentele proiectului și ale biroului |
 | `art-gradinita.js` | Portalul grădiniței (director, educatoare, secretariat, contabilitate) și pagina părinților de la grădiniță. Manualul grădiniței: se deschide din portal, cu **❔ Cum fac?** (v135) |
+| `art-after-school.js` | Portalul after-school-ului (administrator, animatori, recepție, contabilitate) și pagina părinților de la after-school. Al patrulea manual, separat (v135) |
 
 - Fiecare articol are: `id`, `titlu` (o întrebare), `roluri`, `pagini` (rutele din `public/js/app.js` unde apare la
   „❔ Cum fac?”), `cuvinte` (sinonime pentru căutare), `pasi` și `note`. Butoanele se scriu **îngroșat**, cu „…”.
@@ -301,6 +304,13 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   întrebări pentru drumul spre casă și un joc de 5 minute pentru acasă. Educatoarea citește, schimbă și trimite (unul sau toate).
   Propunerea o scrie modelul AI ieftin (Haiku; se schimbă pe Render cu `CENTRE_AI_MODEL`), fără numele copiilor și fără alergii;
   fără cheie, un șablon. Părintele vede „🌙 Ziua de azi la grădiniță” sus pe pagina lui (doar varianta trimisă).
+- 🎒 **After-school** (produs nou, separat de școală și de grădiniță; comutatorul `AFTER_SCHOOL` e oprit pe live): pagina
+  `/after-school`, cu același portal ca grădinița, în cuvintele after-school-ului (administrator, animator, recepție).
+  Copiii au **clasa** (CP–a IV-a) și **școala** de unde vin, nu vârsta; importul din Excel citește și coloanele Clasa și Școala.
+  Grupele n-au nivel și program; masa e prânzul și gustarea (fără hrana pe lună, fără biroul de stat, fără avizul epidemiologic).
+  Prezența, anunțurile, cererile părinților (absență, învoire, cine îl ia), alergiile, linkurile și biletele pentru părinți
+  merg ca la grădiniță. After-school-ul demo „Ghiozdanul vesel”: două grupe (CP–II și III–IV), câte 12 copii.
+  Manualul after-school-ului e separat (`art-after-school.js`). Testele: `test/after-school.test.js`.
 - 🍲 Grădinița: **Porțiile pentru mâine** (director, secretariat, contabilitate): pe fiecare grupă înscrișii, absențele anunțate
   de părinți și porțiile, plus meniul zilei și porțiile separate pentru alergii (numele copiilor doar la director).
 - 💰 Grădinița: **Hrana pe lună**: regulile puse de grădiniță (tariful pe zi pe program, ce absențe se scad, ora-limită,

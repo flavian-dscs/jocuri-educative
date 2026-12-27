@@ -31,6 +31,7 @@ const ORG_TYPES = [
   ['liceu', 'Liceu'],
   ['colegiu', 'Colegiu național'],
   ['gradinita', 'Grădiniță'],
+  ['after_school', 'After-school'],
   ['altele', 'Altele'],
 ];
 const PLANS = Object.entries(PLAN_LABEL);

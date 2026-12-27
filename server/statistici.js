@@ -34,7 +34,7 @@ CREATE TABLE IF NOT EXISTS stat_premium (
 CREATE INDEX IF NOT EXISTS idx_stat_premium_zi ON stat_premium(zi);
 `);
 
-const PRODUSE = { scoala: '🏫 Școala (portalul profesorilor)', familie: '👪 Aplicația de acasă (CP–IV)', mici: '🧸 Acasă 3–6 ani', gradinita: '🧸 Portalul grădiniței' };
+const PRODUSE = { scoala: '🏫 Școala (portalul profesorilor)', familie: '👪 Aplicația de acasă (CP–IV)', mici: '🧸 Acasă 3–6 ani', gradinita: '🧸 Portalul grădiniței', after_school: '🎒 Portalul after-school-ului' };
 /** Locurile unde o familie vede o ofertă Premium (doar părintele: copilului nu i se vinde nimic). */
 const CARLIGE = {
   timp_gata: 'Fereastra „Vrei să petreci mai mult timp?” (s-au terminat minutele gratuite)',
@@ -96,7 +96,7 @@ function urmareste(produs) {
         if (parti[0] === 'copii' && parti[2]) s = parti[2];
         else if (parti[0] !== 'copii') s = parti[0];
         if (s === 'mici') { p = 'mici'; s = 'acasa'; } // ecranul celor mici (starea lui)
-      } else if (produs === 'gradinita') {
+      } else if (produs === 'gradinita' || produs === 'after_school') {
         if (!/^\d+$/.test(parti[0] || '')) return; // eu, demo, pagina părintelui
         s = parti[1] === 'grupe' ? (parti[3] || 'grupa') : (parti[1] || 'acasa');
       }

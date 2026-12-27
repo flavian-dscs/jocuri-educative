@@ -1,0 +1,90 @@
+'use strict';
+// 🎒 After-school-ul demo, pentru prezentări: două grupe cu copii inventați de la CP la clasa a IV-a (cu clasa și școala),
+// prezența ultimelor două săptămâni, alergii, prânzul și gustarea, anunțuri și cereri de la părinți. Îl face (sau îi
+// reface datele) administratorul platformei, din portalul after-school-ului. Se deschide și cu comutatorul AFTER_SCHOOL
+// oprit (organizația are demo = 1). Numele de copii, de animatori și de școli sunt inventate.
+const crypto = require('node:crypto');
+const { one, run } = require('./db');
+const G = require('./gradinita');
+const { hashPassword } = require('./auth');
+
+const NUME_ORG = 'After-school demo „Ghiozdanul vesel”';
+const SCOLI = ['Școala Gimnazială nr. 3 (demo)', 'Școala Gimnazială „Mihai Eminescu” (demo)'];
+const GRUPE = [
+  { nume: 'Grupa CP–II', clase: [0, 1, 2], animator: 'Andreea Pavel' },
+  { nume: 'Grupa III–IV', clase: [3, 4], animator: 'Cristian Oprea' },
+];
+const PRENUME = ['Ana', 'Matei', 'Sofia', 'David', 'Maria', 'Luca', 'Ilinca', 'Tudor', 'Eva', 'Andrei', 'Daria', 'Victor', 'Irina', 'Mihai', 'Clara', 'Radu', 'Ioana', 'Vlad', 'Alesia', 'Ștefan', 'Bianca', 'Rareș', 'Natalia', 'Petru'];
+const NUME = ['Popa', 'Ionescu', 'Stan', 'Dumitru', 'Moldovan', 'Lungu', 'Barbu', 'Nistor', 'Toma', 'Rusu', 'Marin', 'Ene'];
+
+// numere „aleatoare” care ies la fel la fiecare refacere
+let seed = 11;
+const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+
+function organizatia() {
+  let o = one("SELECT * FROM organizations WHERE type = 'after_school' AND demo = 1 AND name = ?", NUME_ORG);
+  if (!o) {
+    const id = Number(run("INSERT INTO organizations (name, city, county, type, demo) VALUES (?, 'Cluj-Napoca', 'Cluj', 'after_school', 1)", NUME_ORG).lastInsertRowid);
+    o = one('SELECT * FROM organizations WHERE id = ?', id);
+  }
+  return o;
+}
+function animator(org, nume, i) {
+  const email = `animator${i + 1}@after-school.demo.skoolplay.ro`;
+  let u = one('SELECT * FROM users WHERE email = ?', email);
+  if (!u) u = one('SELECT * FROM users WHERE id = ?', Number(run('INSERT INTO users (email, name, password_hash, must_change_password) VALUES (?, ?, ?, 0)', email, nume, hashPassword(crypto.randomBytes(18).toString('base64url'))).lastInsertRowid));
+  run("INSERT INTO org_members (org_id, user_id, role) VALUES (?, ?, 'profesor') ON CONFLICT DO UPDATE SET active = 1, role = 'profesor'", org.id, u.id);
+  return u;
+}
+
+function refa(admin) {
+  seed = 11;
+  const org = organizatia();
+  const g = { id: org.id, tip: 'after_school' };
+  for (const t of ['gr_grupe', 'gr_copii', 'gr_anunturi', 'gr_meniu', 'gr_cereri']) run(`DELETE FROM ${t} WHERE org_id = ?`, org.id);
+  const azi = G.azi();
+  const zile = [];
+  for (let d = G.ziPlus(azi, -1); zile.length < 10; d = G.ziPlus(d, -1)) if (![0, 6].includes(new Date(`${d}T12:00:00Z`).getUTCDay())) zile.push(d);
+  let k = 0;
+  GRUPE.forEach((x, gi) => {
+    const an = animator(org, x.animator, gi);
+    const gr = G.salveazaGrupa(g, { nume: x.nume, educatoare: [an.id] });
+    const grupa = one('SELECT * FROM gr_grupe WHERE id = ?', gr.id);
+    const copii = [];
+    for (let i = 0; i < 12; i++, k++) {
+      copii.push(G.adaugaCopil(g, grupa, { prenume: PRENUME[k % PRENUME.length], nume: NUME[(k * 5) % NUME.length], clasa: x.clase[i % x.clase.length], scoala: SCOLI[rnd() < 0.6 ? 0 : 1] }));
+    }
+    for (const c of copii) for (const [zi_i, zi] of zile.entries()) {
+      const lipsa = (c === copii[2] && zi_i < 2) || rnd() < 0.07;
+      run('INSERT INTO gr_prezenta (copil_id, zi, prezent, motiv) VALUES (?, ?, ?, ?)', c.id, zi, lipsa ? 0 : 1, lipsa ? (c === copii[2] ? 'boala' : 'familie') : null);
+    }
+    for (const zi of zile) run('INSERT INTO gr_zi_notata (grupa_id, zi, notat_de) VALUES (?, ?, ?)', grupa.id, zi, an.id);
+    const alergii = [['arahide,nuci', 'Alergie severă: are în ghiozdan tratamentul de urgență, după planul de la medic.'], ['lapte', 'Intoleranță la lactoză.']];
+    run('INSERT INTO gr_alergii (copil_id, alergeni, nota, actualizat_de) VALUES (?, ?, ?, ?)', copii[4].id, alergii[gi][0], alergii[gi][1], an.id);
+    const a1 = G.anuntNou(an, g, grupa.id, { titlu: 'Atelierul de robotică de joi', text: 'Joi, după teme, facem un atelier de robotică cu piese de construcție. Nu e nevoie să aduceți nimic.', important: true });
+    for (const c of copii.slice(0, 8)) run('INSERT INTO gr_anunt_citit (anunt_id, copil_id) VALUES (?, ?)', a1, c.id);
+    G.cerereNoua(one('SELECT * FROM gr_copii WHERE id = ?', copii[2].id), { tip: 'absenta', de: zile[1], pana: azi, text: 'E răcit, stă acasă. Vă anunțăm când revine.', semnatura: 'Mama' });
+    G.cerereNoua(one('SELECT * FROM gr_copii WHERE id = ?', copii[6].id), { tip: 'preluare', text: 'Azi îl ia bunicul, Ion Barbu, la ora 17:30.', semnatura: 'Tata' });
+  });
+  run("UPDATE gr_cereri SET created_at = datetime('now', '-1 hour') WHERE org_id = ?", org.id);
+  const an1 = one("SELECT user_id AS id FROM org_members WHERE org_id = ? AND role = 'profesor' LIMIT 1", org.id);
+  G.anuntNou(admin || an1, g, null, { titlu: 'Programul din vacanță', text: 'În vacanța de iarnă after-school-ul are program de la 8 la 17, cu activități în loc de teme.', important: false });
+  const MENIU = [
+    ['Supă de legume, piept de pui cu orez', 'telina', 'Iaurt cu fructe', 'lapte'],
+    ['Ciorbă de perișoare, piure cu chiftele', 'oua,gluten,telina', 'Măr și biscuiți', 'gluten'],
+    ['Supă cremă de dovleac, paste cu legume', 'gluten,telina', 'Fructe de sezon', ''],
+    ['Ciorbă de legume, pește cu cartofi', 'peste,telina', 'Brioșă', 'gluten,oua,lapte'],
+    ['Supă de găină cu tăiței, mâncare de mazăre', 'gluten,oua,telina', 'Budincă', 'lapte'],
+  ];
+  for (const sapt of [0, 7]) {
+    const luni = G.ziPlus(G.luniDin(azi), sapt);
+    MENIU.forEach((m, i) => {
+      const zi = G.ziPlus(luni, i);
+      run('INSERT INTO gr_meniu (org_id, zi, masa, fel, alergeni) VALUES (?, ?, ?, ?, ?)', org.id, zi, 'pranz', m[0], m[1]);
+      run('INSERT INTO gr_meniu (org_id, zi, masa, fel, alergeni) VALUES (?, ?, ?, ?, ?)', org.id, zi, 'gustare_dupa', m[2], m[3]);
+    });
+  }
+  return { id: org.id, name: org.name };
+}
+
+module.exports = { refa, NUME_ORG };

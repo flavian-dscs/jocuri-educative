@@ -221,7 +221,9 @@ async function loadMe() {
   state.user = me.user;
   // 🧸 grădinițele au portalul lor (/gradinita): nu apar printre școli, iar cine are doar grădinițe merge direct acolo
   state.gradinite = me.orgs.filter((o) => o.type === 'gradinita');
-  state.orgs = me.orgs.filter((o) => o.type !== 'gradinita');
+  // 🎒 la fel after-school-urile (/after-school): nici ele nu apar printre școli
+  state.afterSchool = me.orgs.filter((o) => o.type === 'after_school');
+  state.orgs = me.orgs.filter((o) => o.type !== 'gradinita' && o.type !== 'after_school');
   const saved = Number(localStorage.getItem('je:org'));
   state.orgId = state.orgs.some((o) => o.id === saved) ? saved : state.orgs[0]?.id ?? null;
   preincarcaCatalog();
@@ -386,6 +388,7 @@ async function render() {
   const birouGr = state.user.is_superadmin ? null : paginaBirouGradinita(path);
   if (birouGr && !birouGr.voie) return navigate(birouGr.acasa, { replace: true });
   if (!state.user.is_superadmin && !state.orgs.length && state.gradinite?.length && !birouGr) return location.replace('/gradinita');
+  if (!state.user.is_superadmin && !state.orgs.length && !state.gradinite?.length && state.afterSchool?.length) return location.replace('/after-school');
   if (path === '/' || path === '/autentificare' || path === '/schimba-parola') return navigate(homePath(), { replace: true });
   // jocurile pentru „Tabla fără internet” (~150 MB) se descarcă singure doar la cine predă (profesori, director),
   // pe un ecran mare (tabla, laptopul): nu pe telefonul secretarei sau al contabilei

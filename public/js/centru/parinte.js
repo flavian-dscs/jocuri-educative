@@ -1,8 +1,14 @@
-// 🧸 Pagina părinților unui copil de la grădiniță (/gradinita/p/<cod>): fără cont, cu linkul personal primit de la
-// grădiniță. Familia vede raportul de seară, anunțurile (și confirmă că le-a citit), meniul săptămânii, ce are de plată și trimite
-// cereri educatoarei: absență, învoire, cine îl ia azi. Nimic de vânzare, nimic despre alți copii.
+// 🧸 Pagina părinților unui copil de la grădiniță (/gradinita/p/<cod>) sau de la after-school (/after-school/p/<cod>):
+// fără cont, cu linkul personal primit de la centru. Familia vede raportul de seară, anunțurile (și confirmă că le-a citit),
+// meniul săptămânii, ce are de plată (doar la grădiniță) și trimite cereri educatoarei sau animatorului: absență, învoire,
+// cine îl ia azi. Nimic de vânzare, nimic despre alți copii.
 import { h } from '../ui.js';
 import { api } from './api.js';
+import CUVINTE from './cuvinte.js';
+
+const AS = location.pathname.startsWith('/after-school');
+const B = AS ? '/after-school' : '/gradinita';
+const tx = (x) => (AS ? CUVINTE.reduce((s, [a, b]) => s.split(a).join(b), String(x)) : x);
 
 const ZILE = ['duminică', 'luni', 'marți', 'miercuri', 'joi', 'vineri', 'sâmbătă'];
 const LUNI = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
@@ -14,32 +20,32 @@ const card = (titlu, ...c) => h('section', { class: 'g-card' }, titlu ? h('h2', 
 export async function parinte(app, cod) {
   let d;
   try {
-    d = await api.get(`/gradinita/p/${encodeURIComponent(cod)}`);
+    d = await api.get(`${B}/p/${encodeURIComponent(cod)}`);
   } catch (e) {
-    app.replaceChildren(h('main', { class: 'g-pagina g-centru' }, card('🧸 Pagina părinților', h('p', { class: 'g-eroare', role: 'alert' }, e.message))));
+    app.replaceChildren(h('main', { class: 'g-pagina g-centru' }, card(tx('🧸 Pagina părinților'), h('p', { class: 'g-eroare', role: 'alert' }, e.message))));
     return;
   }
   const reia = () => parinte(app, cod);
   const { copil } = d;
   const necitite = d.anunturi.filter((a) => !a.citit).length;
   app.replaceChildren(h('div', { class: 'g-layout g-parinte' },
-    h('header', { class: 'g-bara' }, h('span', { class: 'g-logo' }, '🧸 ', h('b', {}, copil.gradinita)), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-muted' }, copil.grupa)),
+    h('header', { class: 'g-bara' }, h('span', { class: 'g-logo' }, tx('🧸 '), h('b', {}, copil.gradinita)), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-muted' }, copil.grupa)),
     h('main', { class: 'g-pagina' },
-      h('div', { class: 'g-titlu' }, h('h1', {}, `Bună ziua! Pagina lui ${copil.prenume}`), h('p', { class: 'g-muted' }, `În ultimele 30 de zile: ${d.prezenta.prezente} zile la grădiniță${d.prezenta.absente ? `, ${d.prezenta.absente} ${d.prezenta.absente === 1 ? 'zi' : 'zile'} absent` : ''}.`)),
+      h('div', { class: 'g-titlu' }, h('h1', {}, `Bună ziua! Pagina lui ${copil.prenume}`), h('p', { class: 'g-muted' }, tx(`În ultimele 30 de zile: ${d.prezenta.prezente} zile la grădiniță${d.prezenta.absente ? `, ${d.prezenta.absente} ${d.prezenta.absente === 1 ? 'zi' : 'zile'} absent` : ''}.`))),
       seara(d, cod),
       anunturi(d, cod, necitite, reia),
       plata(d),
       cereri(d, cod, reia),
       meniu(d),
-      h('p', { class: 'g-mic' }, 'Linkul acestei pagini e doar pentru familia copilului: nu îl dați mai departe. Dacă l-ați pierdut sau a ajuns la altcineva, cereți grădiniței un link nou.'))));
+      h('p', { class: 'g-mic' }, tx('Linkul acestei pagini e doar pentru familia copilului: nu îl dați mai departe. Dacă l-ați pierdut sau a ajuns la altcineva, cereți grădiniței un link nou.')))));
 }
 
 function anunturi(d, cod, necitite, reia) {
   return card(`📣 Anunțuri${necitite ? ` (${necitite} noi)` : ''}`,
     d.anunturi.length ? h('div', { class: 'g-lista' }, ...d.anunturi.map((a) => h('article', { class: `g-anunt ${a.citit ? '' : 'nou'}` },
-      h('div', { class: 'g-rand' }, h('b', {}, (a.important ? '⭐ ' : '') + a.titlu), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-mic' }, `${a.autor}${a.toata ? ' · toată grădinița' : ''} · ${scurt(a.created_at.slice(0, 10))}`)),
+      h('div', { class: 'g-rand' }, h('b', {}, (a.important ? '⭐ ' : '') + a.titlu), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-mic' }, tx(`${a.autor}${a.toata ? ' · toată grădinița' : ''} · ${scurt(a.created_at.slice(0, 10))}`))),
       h('p', { class: 'g-text' }, a.text),
-      a.citit ? h('span', { class: 'g-mic' }, '✓ Citit') : h('button', { class: 'g-btn mic', type: 'button', onclick: async (e) => { e.target.disabled = true; await api.post(`/gradinita/p/${encodeURIComponent(cod)}/citit/${a.id}`).catch(() => {}); reia(); } }, '✓ Am citit')))) : h('p', { class: 'g-muted' }, 'Niciun anunț încă.'));
+      a.citit ? h('span', { class: 'g-mic' }, '✓ Citit') : h('button', { class: 'g-btn mic', type: 'button', onclick: async (e) => { e.target.disabled = true; await api.post(`${B}/p/${encodeURIComponent(cod)}/citit/${a.id}`).catch(() => {}); reia(); } }, '✓ Am citit')))) : h('p', { class: 'g-muted' }, 'Niciun anunț încă.'));
 }
 
 function cereri(d, cod, reia) {
@@ -52,26 +58,26 @@ function cereri(d, cod, reia) {
       t.perioada ? h('div', { class: 'g-rand-form' },
         h('label', {}, 'De la', h('input', { type: 'date', name: 'de', value: azi0, required: true })),
         h('label', {}, 'Până la', h('input', { type: 'date', name: 'pana', value: azi0, required: true }))) : null,
-      h('label', {}, t.id === 'preluare' ? 'Cine vine după copil și la ce oră' : 'Mesajul pentru educatoare', h('textarea', { name: 'text', rows: 3, maxLength: 2000, required: t.id !== 'absenta', placeholder: t.id === 'preluare' ? 'De exemplu: azi îl ia bunica, Maria Popescu, la ora 16.' : '' })),
+      h('label', {}, t.id === 'preluare' ? 'Cine vine după copil și la ce oră' : tx('Mesajul pentru educatoare'), h('textarea', { name: 'text', rows: 3, maxLength: 2000, required: t.id !== 'absenta', placeholder: t.id === 'preluare' ? 'De exemplu: azi îl ia bunica, Maria Popescu, la ora 16.' : '' })),
       h('label', {}, 'Semnătura (cine scrie)', h('input', { name: 'semnatura', maxLength: 80, placeholder: 'De exemplu: mama, Ana Popescu' })),
       err,
       h('div', { class: 'g-rand' }, h('button', { class: 'g-btn', type: 'submit' }, '📤 Trimite'), h('button', { class: 'g-btn alb', type: 'button', onclick: () => loc.replaceChildren() }, 'Renunță')));
     f.onsubmit = async (e) => {
       e.preventDefault();
       try {
-        await api.post(`/gradinita/p/${encodeURIComponent(cod)}/cereri`, { tip: t.id, ...Object.fromEntries(new FormData(f)) });
+        await api.post(`${B}/p/${encodeURIComponent(cod)}/cereri`, { tip: t.id, ...Object.fromEntries(new FormData(f)) });
         reia();
       } catch (ex) { err.replaceChildren(h('p', { class: 'g-eroare', role: 'alert' }, ex.message)); }
     };
     loc.replaceChildren(h('h3', {}, `${t.ic} ${t.nume}`), f);
   };
-  return card('✉️ Către educatoare',
+  return card(tx('✉️ Către educatoare'),
     h('div', { class: 'g-scurtaturi' }, ...d.tipuri.map((t) => h('button', { class: 'g-btn alb', type: 'button', onclick: () => alege(t) }, `${t.ic} ${t.nume}`))),
     loc,
     d.cereri.length ? h('div', { class: 'g-lista' }, h('h3', {}, 'Ce ați trimis'), ...d.cereri.map((c) => h('article', { class: `g-cerere ${c.stare}` },
       h('div', { class: 'g-rand' }, h('b', {}, `${c.ic} ${c.tip_text}`), h('span', { class: 'g-spatiu' }), h('span', { class: `g-eticheta ${c.stare === 'rezolvata' ? 'verde' : c.stare === 'respinsa' ? 'rosu' : ''}` }, c.stare_text)),
       c.de ? h('p', {}, c.de === c.pana ? data(c.de) : `${scurt(c.de)} – ${scurt(c.pana)}`) : null,
-      c.aviz ? h('p', { class: 'g-mic' }, '🩺 Copilul lipsește mai mult de 3 zile: la revenire, aduceți avizul epidemiologic de la medicul de familie.') : null,
+      !AS && c.aviz ? h('p', { class: 'g-mic' }, '🩺 Copilul lipsește mai mult de 3 zile: la revenire, aduceți avizul epidemiologic de la medicul de familie.') : null,
       h('p', { class: 'g-text' }, c.text),
       c.raspuns ? h('p', { class: 'g-raspuns' }, '💬 ', c.raspuns) : null))) : null);
 }
@@ -88,8 +94,8 @@ function zi1(r) {
 function seara(d, cod) {
   if (!d.seara?.length) return null;
   const [r, ...vechi] = d.seara;
-  if (!r.citit) api.post(`/gradinita/p/${encodeURIComponent(cod)}/seara/${r.id}/citit`).catch(() => {});
-  return card(`🌙 ${r.zi === azi() ? 'Ziua de azi' : scurt(r.zi)} la grădiniță`,
+  if (!r.citit) api.post(`${B}/p/${encodeURIComponent(cod)}/seara/${r.id}/citit`).catch(() => {});
+  return card(tx(`🌙 ${r.zi === azi() ? 'Ziua de azi' : scurt(r.zi)} la grădiniță`),
     zi1(r),
     vechi.length ? h('details', {}, h('summary', { class: 'g-mic' }, 'Zilele dinainte'), ...vechi.map((x) => h('div', { class: 'g-lista' }, h('h3', {}, data(x.zi)), zi1(x)))) : null);
 }
@@ -105,11 +111,11 @@ function plata(d) {
     h('div', { class: 'g-plata' },
       h('span', {}, `Contribuția pentru hrană, ${numeLuna(x.luna)}:`),
       h('span', { class: 'g-suma' }, h('b', {}, x.de_plata < 0 ? '0 lei' : lei(x.de_plata)), ' ', x.platit ? h('span', { class: 'g-eticheta verde' }, '✓ Plătit') : null),
-      h('span', { class: 'g-mic' }, `${x.zile} zile de grădiniță × ${lei(x.tarif)} = ${lei(x.brut)}`),
+      h('span', { class: 'g-mic' }, tx(`${x.zile} zile de grădiniță × ${lei(x.tarif)} = ${lei(x.brut)}`)),
       x.report_zile ? h('span', { class: 'g-mic' }, `Minus ${x.report_zile} ${x.report_zile === 1 ? 'zi' : 'zile'} de absență din ${numeLuna(lunaAnt(x.luna))}: −${lei(x.report_bani)}`) : null,
       x.scutire ? h('span', { class: 'g-mic' }, `Scutire: ${x.scutire}%`) : null,
       x.de_plata < 0 ? h('span', { class: 'g-mic' }, `Rămân ${lei(-x.de_plata)} în avans, pentru luna următoare.`) : null),
-    h('p', { class: 'g-mic' }, `${d.plata.regula}${d.plata.ora_limita ? ` Absența se anunță aici, la „🤒 Anunț de absență”, până la ora ${d.plata.ora_limita} în ziua respectivă.` : ''}${d.plata.nota ? ` ${d.plata.nota.replace(/\.$/, '')}.` : ''} Plata se face la grădiniță, cum v-a spus secretariatul; pentru întrebări, vorbiți cu secretariatul sau cu contabilitatea.`),
+    h('p', { class: 'g-mic' }, tx(`${d.plata.regula}${d.plata.ora_limita ? ` Absența se anunță aici, la „🤒 Anunț de absență”, până la ora ${d.plata.ora_limita} în ziua respectivă.` : ''}${d.plata.nota ? ` ${d.plata.nota.replace(/\.$/, '')}.` : ''} Plata se face la grădiniță, cum v-a spus secretariatul; pentru întrebări, vorbiți cu secretariatul sau cu contabilitatea.`)),
     vechi.length ? h('details', {}, h('summary', { class: 'g-mic' }, 'Lunile dinainte'),
       h('ul', { class: 'g-lista' }, ...vechi.map((v) => h('li', {}, `${numeLuna(v.luna)}: ${v.de_plata < 0 ? '0 lei' : lei(v.de_plata)}${v.platit ? ' · ✓ plătit' : ''}`)))) : null);
 }
@@ -121,5 +127,5 @@ function meniu(d) {
     zile.length ? h('div', { class: 'g-meniu' }, ...zile.map((z) => h('div', { class: `g-meniu-zi ${z.zi === azi() ? 'azi' : ''}` },
       h('h3', {}, data(z.zi)),
       ...z.mese.filter((m) => m.fel).map((m) => h('div', { class: 'g-masa' }, h('span', { class: 'g-mic' }, m.masa_text), h('span', {}, m.fel), m.alergeni.length ? h('span', { class: 'g-mic' }, '⚠️ ' + m.alergeni.map((a) => al[a]).join(', ')) : null))))) : h('p', { class: 'g-muted' }, 'Meniul acestei săptămâni nu e trecut încă.'),
-    h('p', { class: 'g-mic' }, 'Copilul are o alergie? Spuneți-i educatoarei (sau scrieți-i aici, la „Alt mesaj”): o trece în fișa copilului, pe care o văd doar ea și directorul.'));
+    h('p', { class: 'g-mic' }, tx('Copilul are o alergie? Spuneți-i educatoarei (sau scrieți-i aici, la „Alt mesaj”): o trece în fișa copilului, pe care o văd doar educatoarea și directorul.')));
 }

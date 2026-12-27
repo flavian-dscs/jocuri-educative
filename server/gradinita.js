@@ -15,6 +15,23 @@ const { db, all, one, run } = require('./db');
 const { HttpError } = require('./auth');
 
 const ETICHETA_ROL = { director: 'Director', profesor: 'Educatoare', secretariat: 'Secretariat', contabilitate: 'Contabilitate', proiect: 'Personal proiect' };
+// 🎒 After-school (Flavian, 27.12.2026): același nucleu, alt tip de organizație, alte etichete (rolurile din tabelă rămân).
+const TIPURI_ORG = ['gradinita', 'after_school'];
+const ETICHETE = {
+  gradinita: ETICHETA_ROL,
+  after_school: { director: 'Administrator', profesor: 'Animator', secretariat: 'Recepție', contabilitate: 'Contabilitate', proiect: 'Personal' },
+};
+const BAZA = { gradinita: '/gradinita', after_school: '/after-school' };
+// cuvintele after-school-ului, din aceeași listă ca în browser (public/js/centru/cuvinte.js)
+const CUVINTE_AS = (() => {
+  const src = require('node:fs').readFileSync(require('node:path').join(__dirname, '..', 'public', 'js', 'centru', 'cuvinte.js'), 'utf8');
+  return JSON.parse(src.slice(src.indexOf('export default') + 15).trim().replace(/;$/, '').replace(/'/g, '"').replace(/,\s*\]/g, ']'));
+})();
+const textAS = (t) => CUVINTE_AS.reduce((x, [a, b]) => x.split(a).join(b), String(t ?? ''));
+const eticheta = (tip, rol) => (ETICHETE[tip] || ETICHETA_ROL)[rol] || rol;
+const tipValid = (tip) => (TIPURI_ORG.includes(tip) ? tip : 'gradinita');
+/** Clasa copilului de la after-school: 0 = clasa pregătitoare … 4 = clasa a IV-a. */
+const CLASE = ['clasa pregătitoare', 'clasa I', 'clasa a II-a', 'clasa a III-a', 'clasa a IV-a'];
 
 db.exec(`
 CREATE TABLE IF NOT EXISTS gr_grupe (
@@ -109,6 +126,10 @@ CREATE TABLE IF NOT EXISTS gr_meniu (
   PRIMARY KEY (org_id, zi, masa)
 );
 `);
+// 🎒 after-school: clasa (0 = CP … 4) și școala copilului (text liber, nu o legătură cu organizations)
+for (const [col, def] of [['clasa', 'INTEGER'], ['scoala', "TEXT NOT NULL DEFAULT ''"]]) {
+  if (!db.prepare('PRAGMA table_info(gr_copii)').all().some((c) => c.name === col)) db.exec(`ALTER TABLE gr_copii ADD COLUMN ${col} ${def}`);
+}
 
 // ---------------------------------------------------------------- liste fixe
 const NIVELURI = { mica: 'Grupa mică', mijlocie: 'Grupa mijlocie', mare: 'Grupa mare', combinata: 'Grupă combinată' };
@@ -149,23 +170,25 @@ const luniDin = (zi) => { const d = new Date(`${zi}T12:00:00Z`); d.setUTCDate(d.
 const listaAlergeni = (s) => String(s || '').split(',').map((x) => x.trim()).filter((x) => ALERGENI[x]);
 
 // ---------------------------------------------------------------- grădinițele și accesul
-function gradiniteleMele(user) {
-  if (user.is_superadmin) return all("SELECT o.id, o.name, o.city, o.county, o.demo, 'director' AS role FROM organizations o WHERE o.type = 'gradinita' AND o.active = 1 ORDER BY o.name");
+function gradiniteleMele(user, tip = 'gradinita') {
+  const t = tipValid(tip);
+  if (user.is_superadmin) return all("SELECT o.id, o.name, o.city, o.county, o.demo, 'director' AS role FROM organizations o WHERE o.type = ? AND o.active = 1 ORDER BY o.name", t);
   return all(
     `SELECT o.id, o.name, o.city, o.county, o.demo, m.role FROM org_members m JOIN organizations o ON o.id = m.org_id
-     WHERE m.user_id = ? AND m.active = 1 AND o.active = 1 AND o.type = 'gradinita' ORDER BY o.name`,
-    user.id,
+     WHERE m.user_id = ? AND m.active = 1 AND o.active = 1 AND o.type = ? ORDER BY o.name`,
+    user.id, t,
   );
 }
 
 /** Grădinița cu acest id, dacă utilizatorul are acces la ea (altfel 404/403). */
-function accesGradinita(user, orgId) {
-  const o = one("SELECT id, name, city, county, demo FROM organizations WHERE id = ? AND type = 'gradinita' AND active = 1", orgId);
-  if (!o) throw new HttpError(404, 'Grădinița nu există.');
-  if (user.is_superadmin) return { ...o, role: 'director' };
+function accesGradinita(user, orgId, tip = 'gradinita') {
+  const t = tipValid(tip);
+  const o = one('SELECT id, name, city, county, demo, type FROM organizations WHERE id = ? AND type = ? AND active = 1', orgId, t);
+  if (!o) throw new HttpError(404, t === 'after_school' ? 'After-school-ul nu există.' : 'Grădinița nu există.');
+  if (user.is_superadmin) return { ...o, tip: t, role: 'director' };
   const m = one('SELECT role FROM org_members WHERE org_id = ? AND user_id = ? AND active = 1', orgId, user.id);
-  if (!m) throw new HttpError(403, 'Nu aveți acces la această grădiniță.');
-  return { ...o, role: m.role };
+  if (!m) throw new HttpError(403, t === 'after_school' ? 'Nu aveți acces la acest after-school.' : 'Nu aveți acces la această grădiniță.');
+  return { ...o, tip: t, role: m.role };
 }
 
 const eConducere = (g) => g.role === 'director';
@@ -191,15 +214,17 @@ const veziAlergii = (user, g, gr) => eConducere(g) || (g.role === 'profesor' && 
 function educatoare(grupaId) {
   return all('SELECT u.id, u.name FROM gr_grupa_educatoare e JOIN users u ON u.id = e.user_id WHERE e.grupa_id = ? ORDER BY u.name', grupaId);
 }
-function grupaOut(x) {
+function grupaOut(x, tip = 'gradinita') {
   const n = one('SELECT COUNT(*) AS n FROM gr_copii WHERE grupa_id = ? AND activ = 1', x.id).n;
+  if (tip === 'after_school') return { id: x.id, nume: x.nume, nivel: x.nivel, nivel_text: 'Grupa after-school', program: x.program, program_text: '', copii: n, educatoare: educatoare(x.id) };
   return { id: x.id, nume: x.nume, nivel: x.nivel, nivel_text: NIVELURI[x.nivel], program: x.program, program_text: PROGRAME[x.program], copii: n, educatoare: educatoare(x.id) };
 }
 function salveazaGrupa(g, b, id = null) {
   const nume = nume1(b.nume, 60);
   if (!nume) throw new HttpError(400, 'Scrieți numele grupei (de exemplu „Grupa Fluturașilor”).');
-  const nivel = NIVELURI[b.nivel] ? b.nivel : 'mijlocie';
-  const program = PROGRAME[b.program] ? b.program : 'normal';
+  const as = g.tip === 'after_school'; // la after-school grupele n-au nivel și program de grădiniță
+  const nivel = as ? 'combinata' : NIVELURI[b.nivel] ? b.nivel : 'mijlocie';
+  const program = as ? 'normal' : PROGRAME[b.program] ? b.program : 'normal';
   if (id) run('UPDATE gr_grupe SET nume = ?, nivel = ?, program = ? WHERE id = ? AND org_id = ?', nume, nivel, program, id, g.id);
   else id = Number(run('INSERT INTO gr_grupe (org_id, nume, nivel, program) VALUES (?, ?, ?, ?)', g.id, nume, nivel, program).lastInsertRowid);
   if (Array.isArray(b.educatoare)) {
@@ -207,14 +232,15 @@ function salveazaGrupa(g, b, id = null) {
     run('DELETE FROM gr_grupa_educatoare WHERE grupa_id = ?', id);
     for (const u of b.educatoare.map(Number).filter((u) => ok.has(u)).slice(0, 6)) run('INSERT OR IGNORE INTO gr_grupa_educatoare (grupa_id, user_id) VALUES (?, ?)', id, u);
   }
-  return grupaOut(one('SELECT * FROM gr_grupe WHERE id = ?', id));
+  return grupaOut(one('SELECT * FROM gr_grupe WHERE id = ?', id), g.tip);
 }
 
 // ---------------------------------------------------------------- copiii
-function copilOut(c, cuAlergii) {
+function copilOut(c, cuAlergii, tip = 'gradinita') {
   const a = cuAlergii ? one('SELECT alergeni, nota FROM gr_alergii WHERE copil_id = ?', c.id) : null;
   return {
-    id: c.id, prenume: c.prenume, nume: c.nume, varsta: c.varsta, grupa_id: c.grupa_id, link: `/gradinita/p/${c.token}`,
+    id: c.id, prenume: c.prenume, nume: c.nume, varsta: c.varsta, grupa_id: c.grupa_id, link: `${BAZA[tipValid(tip)]}/p/${c.token}`,
+    ...(tip === 'after_school' ? { clasa: c.clasa, clasa_text: CLASE[c.clasa] || '', scoala: c.scoala || '' } : {}),
     ...(cuAlergii ? { alergii: a ? { alergeni: listaAlergeni(a.alergeni), nota: a.nota } : null } : {}),
   };
 }
@@ -230,12 +256,29 @@ function varstaValida(v) {
   if (!Number.isInteger(n) || n < 2 || n > 7) throw new HttpError(400, 'Vârsta este între 2 și 7 ani.');
   return n;
 }
+/** „CP”, „pregătitoare”, „a II-a”, „III”, „2” → 0–4 (null dacă nu se înțelege). */
+function clasaDinText(t) {
+  const x = String(t || '').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/^clasa\s*/, '').replace(/^a\s+/, '').replace(/-a$/, '');
+  if (!x) return null;
+  if (/^(cp|preg)/.test(x) || x === '0') return 0;
+  const r = { i: 1, ii: 2, iii: 3, iv: 4 }[x];
+  if (r) return r;
+  return /^[1-4]$/.test(x) ? Number(x) : null;
+}
+function clasaValida(v) {
+  if (v === '' || v == null) return null;
+  const n = Number(v);
+  if (!Number.isInteger(n) || n < 0 || n > 4) throw new HttpError(400, 'Clasa este între clasa pregătitoare și clasa a IV-a.');
+  return n;
+}
 function adaugaCopil(g, gr, b) {
   const prenume = nume1(b.prenume, 40);
   if (!prenume) throw new HttpError(400, 'Scrieți prenumele copilului.');
   const n = one('SELECT COUNT(*) AS n FROM gr_copii WHERE grupa_id = ? AND activ = 1', gr.id).n;
   if (n >= 40) throw new HttpError(400, 'O grupă are cel mult 40 de copii.');
-  const id = Number(run('INSERT INTO gr_copii (org_id, grupa_id, prenume, nume, varsta, token) VALUES (?, ?, ?, ?, ?, ?)', g.id, gr.id, prenume, nume1(b.nume, 40), varstaValida(b.varsta), tokenNou()).lastInsertRowid);
+  const as = g.tip === 'after_school';
+  const id = Number(run('INSERT INTO gr_copii (org_id, grupa_id, prenume, nume, varsta, clasa, scoala, token) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+    g.id, gr.id, prenume, nume1(b.nume, 40), as ? null : varstaValida(b.varsta), as ? clasaValida(b.clasa) : null, as ? nume1(b.scoala, 80) : '', tokenNou()).lastInsertRowid);
   return one('SELECT * FROM gr_copii WHERE id = ?', id);
 }
 
@@ -244,17 +287,19 @@ function adaugaCopil(g, gr, b) {
  * Coloane acceptate, în orice ordine dacă există un rând de titlu (Nume, Prenume, Vârsta / Data nașterii):
  * altfel Nume, Prenume, Vârstă. O dată a nașterii devine vârstă (data nu se păstrează); un CNP se ignoră.
  */
-function citesteImport(text) {
+function citesteImport(text, tip = 'gradinita') {
   const randuri = String(text || '').replace(/\r\n?/g, '\n').split('\n').map((r) => r.trim()).filter(Boolean).slice(0, 200);
   if (!randuri.length) return { copii: [], erori: [], cnp: 0 };
   const sep = randuri[0].includes('\t') ? '\t' : randuri[0].includes(';') ? ';' : ',';
   let cols = { nume: 0, prenume: 1, varsta: 2, nastere: -1, intreg: -1 };
   const cap = randuri[0].split(sep).map((x) => x.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''));
   let start = 0;
-  if (cap.some((x) => /nume|prenume|varsta|nastere/.test(x))) {
+  cols.clasa = -1;
+  cols.scoala = -1;
+  if (cap.some((x) => /nume|prenume|varsta|nastere|clasa/.test(x))) {
     start = 1;
     const gaseste = (re) => cap.findIndex((x) => re.test(x));
-    cols = { prenume: gaseste(/^prenum/), nume: gaseste(/^nume(?! si)|^numele$|^nume de familie/), varsta: gaseste(/varst/), nastere: gaseste(/nast/), intreg: gaseste(/nume (si|și) prenume|numele complet|^copil/) };
+    cols = { prenume: gaseste(/^prenum/), nume: gaseste(/^nume(?! si)|^numele$|^nume de familie/), varsta: gaseste(/varst/), nastere: gaseste(/nast/), intreg: gaseste(/nume (si|și) prenume|numele complet|^copil/), clasa: gaseste(/^clas/), scoala: gaseste(/^scoal/) };
   }
   const copii = [];
   const erori = [];
@@ -278,11 +323,15 @@ function citesteImport(text) {
         varsta = ya - Number(an) - ((la < Number(luna) || (la === Number(luna) && za < Number(zi))) ? 1 : 0);
       }
     } else if (v && /^\d{1,2}$/.test(v)) varsta = Number(v);
+    if (tip === 'after_school') varsta = null; // la after-school contează clasa, nu vârsta
     if (varsta != null && (varsta < 2 || varsta > 7)) { erori.push(`Rândul ${i + 1}: vârsta ${varsta} nu este între 2 și 7 ani.`); varsta = null; }
     prenume = nume1(prenume, 40);
     nume = nume1(nume, 40);
     if (!prenume) { erori.push(`Rândul ${i + 1}: lipsește prenumele.`); continue; }
-    copii.push({ nume, prenume, varsta });
+    const rand = { nume, prenume, varsta };
+    if (cols.clasa >= 0) rand.clasa = clasaDinText(c[cols.clasa]);
+    if (cols.scoala >= 0) rand.scoala = nume1(c[cols.scoala] || '', 80);
+    copii.push(rand);
   }
   return { copii, erori, cnp };
 }
@@ -396,15 +445,20 @@ function cerereNoua(c, b) {
 }
 
 // ---------------------------------------------------------------- meniul
-function meniuSaptamana(orgId, zi) {
+/** Meniul săptămânii; la after-school doar prânzul și gustarea (MESE_AS). */
+const MESE_AS = { pranz: 'Prânzul', gustare_dupa: 'Gustarea' };
+/** Felurile cererilor, cu cuvintele centrului (la after-school: animatorul). */
+const tipuriPentru = (tip) => (tip === 'after_school' ? Object.fromEntries(Object.entries(TIPURI).map(([k, x]) => [k, { ...x, nume: textAS(x.nume), ajutor: textAS(x.ajutor.replace(/ Dacă lipsește mai mult de 3 zile[^.]*\./, '')) }])) : TIPURI);
+function meniuSaptamana(orgId, zi, tip = 'gradinita') {
   // fără o zi anume: săptămâna de acum, iar în weekend săptămâna care vine
   let z = eData(zi) ? zi : azi();
   if (!eData(zi) && eWeekend(z)) z = ziPlus(z, 2);
   const luni = luniDin(z);
   const zile = [0, 1, 2, 3, 4].map((i) => ziPlus(luni, i));
   const r = all('SELECT zi, masa, fel, alergeni FROM gr_meniu WHERE org_id = ? AND zi BETWEEN ? AND ?', orgId, zile[0], zile[4]);
+  const lista = tip === 'after_school' ? MESE_AS : MESE;
   return {
-    luni, zile: zile.map((z) => ({ zi: z, mese: Object.keys(MESE).map((m) => { const x = r.find((y) => y.zi === z && y.masa === m); return { masa: m, masa_text: MESE[m], fel: x?.fel || '', alergeni: listaAlergeni(x?.alergeni) }; }) })),
+    luni, zile: zile.map((z) => ({ zi: z, mese: Object.keys(lista).map((m) => { const x = r.find((y) => y.zi === z && y.masa === m); return { masa: m, masa_text: lista[m], fel: x?.fel || '', alergeni: listaAlergeni(x?.alergeni) }; }) })),
   };
 }
 function salveazaMeniu(orgId, b) {
@@ -436,10 +490,10 @@ function atentionari(gr, zi) {
 }
 
 // ---------------------------------------------------------------- pagina părintelui
-function copilDupaToken(t) {
+function copilDupaToken(t, tip = 'gradinita') {
   const s = String(t || '');
   if (!/^[A-Za-z0-9_-]{20,40}$/.test(s)) return null;
-  return one("SELECT c.*, g.nume AS grupa_nume, o.name AS gradinita, o.demo FROM gr_copii c LEFT JOIN gr_grupe g ON g.id = c.grupa_id JOIN organizations o ON o.id = c.org_id WHERE c.token = ? AND c.activ = 1 AND o.active = 1 AND o.type = 'gradinita'", s);
+  return one('SELECT c.*, g.nume AS grupa_nume, o.name AS gradinita, o.demo, o.type AS tip FROM gr_copii c LEFT JOIN gr_grupe g ON g.id = c.grupa_id JOIN organizations o ON o.id = c.org_id WHERE c.token = ? AND c.activ = 1 AND o.active = 1 AND o.type = ?', s, tipValid(tip));
 }
 function paginaParinte(c) {
   const de = ziPlus(azi(), -30);
@@ -448,20 +502,20 @@ function paginaParinte(c) {
     copil: { prenume: c.prenume, grupa: c.grupa_nume || '', gradinita: c.gradinita },
     anunturi: anunturiCopil(c),
     cereri: all('SELECT * FROM gr_cereri WHERE copil_id = ? ORDER BY id DESC LIMIT 30', c.id).map(cerereOut),
-    meniu: meniuSaptamana(c.org_id),
+    meniu: meniuSaptamana(c.org_id, undefined, c.tip),
     prezenta: { de, prezente: p.filter((x) => x.prezent).length, absente: p.filter((x) => !x.prezent).length },
-    tipuri: Object.entries(TIPURI).map(([id, t]) => ({ id, ...t })),
+    tipuri: Object.entries(tipuriPentru(c.tip)).map(([id, t]) => ({ id, ...t })),
     alergeni: ALERGENI,
   };
 }
 
 module.exports = {
-  ETICHETA_ROL, NIVELURI, PROGRAME, ALERGENI, MESE, MOTIVE, TIPURI, STARI, ZILE_AVIZ,
+  ETICHETA_ROL, TIPURI_ORG, ETICHETE, BAZA, CLASE, eticheta, textAS, tipValid, clasaValida, clasaDinText, NIVELURI, PROGRAME, ALERGENI, MESE, MOTIVE, TIPURI, STARI, ZILE_AVIZ,
   azi, eData, ziPlus, luniDin, curat, nume1, tokenNou, listaAlergeni,
   gradiniteleMele, accesGradinita, eConducere, eAdmin, grupeleVazute, grupa, veziAlergii, grupaOut, salveazaGrupa,
   copilOut, copiiGrupei, copilDinGrupa, adaugaCopil, varstaValida, citesteImport,
   prezentaZi, noteazaPrezenta, prezentaLuna, zileAbsentInainte,
   anunturiCopil, anunturiGrupa, anuntNou, cerereOut, cerereNoua,
-  meniuSaptamana, salveazaMeniu, atentionari,
+  meniuSaptamana, salveazaMeniu, atentionari, MESE_AS, tipuriPentru,
   copilDupaToken, paginaParinte,
 };

@@ -19,22 +19,22 @@ const toate = (dir) => fs.readdirSync(path.join(PUBLIC, dir), { recursive: true 
 // toate specificațiile de import (statice și dinamice) dintr-un fișier
 const importuri = (url) => [...citeste(url).replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/(?:import|from)\s*\(?\s*['"`]([^'"`]+)['"`]/g)].map((m) => m[1]);
 
-test('separarea codului: școala și familia nu cer nimic din /js/mici/ sau /js/gradinita/', async () => {
+test('separarea codului: școala și familia nu cer nimic din /js/mici/, /js/gradinita/, /js/after-school/ sau /js/centru/', async () => {
   const { modulePagina } = await import('../scripts/modulepreload.mjs');
   const scoala = [...modulePagina('/js/app.js'), ...modulePagina('/js/familie.js'), ...toate('js/views'), '/js/familie.js', '/js/app.js'];
   for (const f of new Set(scoala)) {
-    for (const spec of importuri(f)) assert.ok(!/(^|\/)(mici|gradinita)\//.test(spec), `${f} importă ${spec}`);
+    for (const spec of importuri(f)) assert.ok(!/(^|\/)(mici|gradinita|after-school|centru)\//.test(spec), `${f} importă ${spec}`);
   }
   const sw = citeste('/sw.js');
   const esentiale = sw.match(/const ESENTIALE = \[([^\]]*)\]/)[1];
-  assert.ok(!/mici|gradinita/.test(esentiale), 'service worker-ul nu pune dinainte fișierele grădiniței');
-  for (const html of ['index.html', 'familie.html']) assert.ok(!/js\/(mici|gradinita)\//.test(citeste(`/${html}`)), html);
+  assert.ok(!/mici|gradinita|after-school|centru/.test(esentiale), 'service worker-ul nu pune dinainte fișierele grădiniței și ale after-school-ului');
+  for (const html of ['index.html', 'familie.html']) assert.ok(!/js\/(mici|gradinita|after-school|centru)\//.test(citeste(`/${html}`)), html);
 });
 
 test('separarea codului: paginile grădiniței nu cer nimic din școală sau din aplicația claselor', async () => {
   const { modulePagina } = await import('../scripts/modulepreload.mjs');
   const INTERZISE = /(^|\/)(app\.js|familie\.js|views\/|games\/|lectii-animate\/|lectie-animata|povesti-familie|harta\.js|asistent\.js)/;
-  for (const [intrare, dir] of [['/js/mici/app.js', 'js/mici'], ['/js/gradinita/app.js', 'js/gradinita']]) {
+  for (const [intrare, dir] of [['/js/mici/app.js', 'js/mici'], ['/js/gradinita/app.js', 'js/gradinita'], ['/js/after-school/app.js', 'js/after-school'], ['/js/centru/portal.js', 'js/centru']]) {
     for (const f of new Set([...modulePagina(intrare), ...toate(dir)])) {
       for (const spec of importuri(f)) if (!spec.startsWith('/api/')) assert.ok(!INTERZISE.test(spec), `${f} importă ${spec}`);
     }
@@ -78,7 +78,7 @@ test('comutatoarele, adăugarea unui copil de 3–6 ani, paginile și lista pent
     r = await admin('POST', '/api/platform/produse/acasa_mici', { pornit: true });
     assert.equal(r.status, 200);
     assert.ok(r.body.produse.find((x) => x.cheie === 'acasa_mici').pornit);
-    assert.ok((await admin('GET', '/api/platform/stare')).body.produse.length === 2);
+    assert.equal((await admin('GET', '/api/platform/stare')).body.produse.length, 3);
 
     assert.equal((await p('GET', '/api/familie/eu')).body.mici, true);
     assert.equal((await p('POST', '/api/familie/copii', { first_name: 'Ilinca', gender: 'F', varsta: 9 })).status, 400, 'vârsta e 3–6');
@@ -102,7 +102,7 @@ test('comutatoarele, adăugarea unui copil de 3–6 ani, paginile și lista pent
     // tabletele școlii nu primesc nimic din produsele grădiniței
     const fis = (await p('GET', '/api/offline/fisiere')).body.fisiere;
     assert.ok(fis.length > 100);
-    assert.deepEqual(fis.filter((u) => /^\/(mici|gradinita)(\.html)?$|^\/(js|css)\/(mici|gradinita)[/.]/.test(u)), []);
+    assert.deepEqual(fis.filter((u) => /^\/(mici|gradinita|after-school)(\.html)?$|^\/(js|css)\/(mici|gradinita|after-school|centru)[/.]/.test(u)), []);
 
     // portalul grădiniței: doar cu cont; o grădiniță demo se vede și cu produsul oprit
     assert.equal((await sesiune()('GET', '/api/gradinita/eu')).status, 401);

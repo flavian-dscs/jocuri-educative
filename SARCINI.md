@@ -86,8 +86,15 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
   cu 3–5 rânduri, 2 întrebări pentru drum și un joc de 5 minute; educatoarea verifică și trimite; pagina părintelui.
   Motorul AI pentru centre e comun (`server/ai-centre.js`): îl folosește și after-school-ul.
 - [ ] A. Mai departe: legătura structură–școală coordonatoare.
-- [ ] B. After-school, pachetul 1: fundația (produs separat, comutator oprit pe live, manual separat), prezența și preluarea,
-  temele pe copil, raportul de seară cu AI, puntea spre acasă.
+- [ ] B. After-school, pachetul 1 (în lucru, v135):
+  - [x] AS1. Fundația: produsul `after_school` (comutator `AFTER_SCHOOL`, oprit pe live), pagina `/after-school`, portalul comun
+    cu grădinița (`public/js/centru/`, cuvintele în `cuvinte.js`), copiii cu clasa și școala, prânzul și gustarea, manual separat,
+    demo „Ghiozdanul vesel”. Decizii luate de mine: fără vârstă la after-school (doar clasa); grupele n-au nivel/program;
+    fără hrana pe lună și fără biroul de stat; avizul epidemiologic nu apare (e regula grădinițelor).
+  - [ ] AS2. Sosirea, plecarea și cine îl ia (persoanele autorizate).
+  - [ ] AS3. Temele pe copil.
+  - [ ] AS4. Raportul de seară after-school (temele + 10 minute acasă), cu Haiku.
+  - [ ] AS5. Puntea spre acasă: codul centrului → credite (reducere la abonamentul centrului).
 - [ ] C. Grădinița privată (setarea „privat”), D. jocurile „după teme” și codurile de la centru, E. situația lunară de plată.
 
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)

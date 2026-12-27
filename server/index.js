@@ -22,7 +22,7 @@ function fisiereOffline() {
         // fără voci (zeci de mii de mp3-uri, câțiva GB) și fără ce ține doar de aplicația familiei sau de teste
         // nici clipurile manualului (mari): se descarcă doar când omul apasă „▶️ Vezi clipul”
         // nici produsele grădiniței (/mici, /gradinita): școala nu primește nimic de la ele
-        if (url === '/sw.js' || /\.(map|md|txt)$/.test(url) || /^\/(familie|parinte|tema|diploma|mici|gradinita|css\/mici|css\/gradinita|js\/mici\/|js\/gradinita\/|audio\/|js\/noapte\/|manual\/clipuri\/|_)/.test(url) || url.startsWith('/img/icon-')) continue;
+        if (url === '/sw.js' || /\.(map|md|txt)$/.test(url) || /^\/(familie|parinte|tema|diploma|mici|gradinita|after-school|css\/mici|css\/gradinita|css\/centru|js\/mici\/|js\/gradinita\/|js\/after-school\/|js\/centru\/|audio\/|js\/noapte\/|manual\/clipuri\/|_)/.test(url) || url.startsWith('/img/icon-')) continue;
         lista.push(url);
       }
     }
@@ -136,11 +136,13 @@ function createApp() {
   const Stat = require('./statistici');
   app.use('/api/familie', Stat.urmareste('familie'));
   app.use('/api/gradinita', Stat.urmareste('gradinita'));
+  app.use('/api/after-school', Stat.urmareste('after_school'));
   const statR = require('./routes/statistici');
   app.use('/api', statR.pub);
   app.use('/api/platform', statR.admin);
   app.use('/api/familie', require('./routes/familie').router); // aplicația pentru familii (cont de părinte)
   app.use('/api/gradinita', require('./routes/gradinita')); // 🧸 portalul grădiniței (produs separat de școală)
+  app.use('/api/after-school', require('./routes/gradinita').faRuter('after_school')); // 🎒 after-school (același nucleu, alt produs)
   app.use('/api/demo', require('./routes/demo')); // școala demo pentru prezentări (doar administratorul platformei)
   const teme = require('./routes/homework');
   app.use('/api', teme.pub); // fără cont: tema (cu cod) și pagina părinților (cu link secret)
@@ -236,6 +238,7 @@ function createApp() {
   // 🧸 produsele grădiniței au paginile lor (nu portalul școlii)
   app.get(/^\/mici(\/.*)?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'mici.html')));
   app.get(/^\/gradinita(\/[A-Za-z0-9_/-]*)?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'gradinita.html')));
+  app.get(/^\/after-school(\/[A-Za-z0-9_/-]*)?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'after-school.html')));
   // Aplicația web (portalul) se ocupă singură de adrese ca /scoli/3
   // un fișier care nu există (are extensie: .txt, .xml, .php…) primește 404 adevărat, nu pagina aplicației
   app.get(/\.[a-z0-9]{2,5}$/i, (_req, res) => res.status(404).type('text/plain').send('Pagina nu există.'));

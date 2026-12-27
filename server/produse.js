@@ -2,6 +2,7 @@
 // Produsele noi pentru grădiniță (Flavian, 27.12.2026): două ramuri separate de școală, care se încarcă doar când sunt alese.
 //  - acasa_mici: „Acasă 3–6 ani”, interfața copiilor mici din aplicația familiei (pagina /mici)
 //  - gradinita:  portalul grădiniței, pentru director și educatoare (pagina /gradinita)
+//  - after_school: portalul after-school-ului, pentru administrator și animatori (pagina /after-school)
 // Comutatoarele: variabila de pe Render (ACASA_MICI / GRADINITA = da sau nu) are întâietate; apoi comutatorul din
 // platformă (tabela setari); altfel sunt OPRITE (pe live rămân oprite până la lansarea lor).
 const { db, one, run } = require('./db');
@@ -9,6 +10,7 @@ const { db, one, run } = require('./db');
 const PRODUSE = {
   acasa_mici: { env: 'ACASA_MICI', nume: 'Acasă 3–6 ani (aplicația familiei)' },
   gradinita: { env: 'GRADINITA', nume: 'Grădinița (director și educatoare)' },
+  after_school: { env: 'AFTER_SCHOOL', nume: 'After-school (administrator și animatori)' },
 };
 db.exec('CREATE TABLE IF NOT EXISTS setari (cheie TEXT PRIMARY KEY, valoare TEXT NOT NULL)');
 

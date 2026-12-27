@@ -252,7 +252,7 @@ test('ajutorul portalului („❔ Cum fac?”): articole complete, butoanele scr
   const text = fs.readFileSync(path.join(dir, 'js/manual/art-gradinita.js'), 'utf8');
   const lista = new Function(`return (${text.slice(text.indexOf('export default') + 14).trim().replace(/;\s*$/, '')});`)();
   assert.ok(lista.length >= 8);
-  const surse = ['js/gradinita/app.js', 'js/gradinita/parinte.js'].map((f) => fs.readFileSync(path.join(dir, f), 'utf8')).join('\n');
+  const surse = ['js/centru/portal.js', 'js/centru/parinte.js'].map((f) => fs.readFileSync(path.join(dir, f), 'utf8')).join('\n');
   const lipsa = [];
   for (const a of lista) {
     assert.ok(/^gradinita-[a-z-]+$/.test(a.id) && /\?$/.test(a.titlu), a.id);
@@ -261,6 +261,7 @@ test('ajutorul portalului („❔ Cum fac?”): articole complete, butoanele scr
   }
   assert.deepEqual(lipsa, [], 'butoane din articole care nu sunt în portalul grădiniței');
   assert.match(surse, /import\('\.\.\/manual\/art-gradinita\.js'\)/);
+  assert.match(fs.readFileSync(path.join(dir, 'js/gradinita/app.js'), 'utf8'), /import '\.\.\/centru\/portal\.js'/);
   // biroul: portalul trimite la paginile de birou ale școlii (link simplu), iar acolo meniul arată doar biroul
   assert.match(surse, /\/scoala\/\$\{stare\.org\.id\}/);
   const scoala = fs.readFileSync(path.join(dir, 'js/app.js'), 'utf8');

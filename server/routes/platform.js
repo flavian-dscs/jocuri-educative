@@ -12,7 +12,7 @@ const { publicUser } = require('./auth');
 const router = express.Router();
 router.use(requireUser, requireSuperadmin);
 
-const ORG_TYPES = ['scoala', 'liceu', 'gradinita', 'colegiu', 'altele'];
+const ORG_TYPES = ['scoala', 'liceu', 'gradinita', 'after_school', 'colegiu', 'altele'];
 const PLANS = ['demo', 'standard', 'premium'];
 const LICENSE_STATUSES = ['activa', 'suspendata', 'anulata'];
 

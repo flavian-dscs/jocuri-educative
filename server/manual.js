@@ -8,8 +8,8 @@ const path = require('node:path');
 const DIR = path.join(__dirname, '..', 'public', 'js', 'manual');
 // 📘 Trei manuale separate, după unde e omul (cerut de Flavian, 27.12.2026): școala, aplicația de acasă, grădinița.
 // Fișierul spune manualul: art-familie.js → acasă, art-gradinita.js → grădinița, restul → școala.
-const PRODUSE = ['scoala', 'familie', 'gradinita'];
-const produsul = (f) => (f === 'art-familie.js' ? 'familie' : f === 'art-gradinita.js' ? 'gradinita' : 'scoala');
+const PRODUSE = ['scoala', 'familie', 'gradinita', 'after_school'];
+const produsul = (f) => (f === 'art-familie.js' ? 'familie' : f === 'art-gradinita.js' ? 'gradinita' : f === 'art-after-school.js' ? 'after_school' : 'scoala');
 const ARTICOLE = new Map();
 const CAPITOL = new Map(); // id articol → titlul capitolului din manual (CAPITOLE din index.js)
 
@@ -19,7 +19,7 @@ function capitole() {
   const fisier = new Map([...idx.matchAll(/^import (\w+) from '\.\/(art-[\w-]+\.js)'/gm)].map((m) => [m[1], m[2]]));
   return new Map([...idx.matchAll(/\{ id: '[\w-]+', titlu: '([^']+)', articole: (\w+) \}/g)].map((m) => [fisier.get(m[2]), m[1]]));
 }
-const TITLU = { 'art-familie.js': 'Aplicația pentru acasă (părinți)', 'art-gradinita.js': 'Portalul grădiniței' };
+const TITLU = { 'art-familie.js': 'Aplicația pentru acasă (părinți)', 'art-gradinita.js': 'Portalul grădiniței', 'art-after-school.js': 'Portalul after-school-ului' };
 
 /** Articolele unui manual: 'scoala' (implicit), 'familie' sau 'gradinita'. */
 function articole(produs = 'scoala') {
