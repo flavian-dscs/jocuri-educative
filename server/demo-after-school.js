@@ -1,0 +1,129 @@
+'use strict';
+// 🎒 After-school-ul demo, pentru prezentări: două grupe cu copii inventați de la CP la clasa a IV-a (cu clasa și școala),
+// prezența ultimelor două săptămâni (cu orele de sosire și plecare și cine a venit după copil), lista persoanelor autorizate,
+// temele din ultimele zile, raportul de seară de ieri, alergii, prânzul și gustarea, anunțuri și cereri de la părinți. Îl face (sau îi
+// reface datele) administratorul platformei, din portalul after-school-ului. Se deschide și cu comutatorul AFTER_SCHOOL
+// oprit (organizația are demo = 1). Numele de copii, de animatori și de școli sunt inventate.
+const crypto = require('node:crypto');
+const { one, run } = require('./db');
+const G = require('./gradinita');
+const A = require('./after-school'); // tabelele sosirii, plecării și temelor
+const S = require('./gradinita-seara'); // raportul de seară (același ca la grădiniță, cu temele)
+const { hashPassword } = require('./auth');
+
+const NUME_ORG = 'After-school demo „Ghiozdanul vesel”';
+const SCOLI = ['Școala Gimnazială nr. 3 (demo)', 'Școala Gimnazială „Mihai Eminescu” (demo)'];
+const GRUPE = [
+  { nume: 'Grupa CP–II', clase: [0, 1, 2], animator: 'Andreea Pavel' },
+  { nume: 'Grupa III–IV', clase: [3, 4], animator: 'Cristian Oprea' },
+];
+const PRENUME = ['Ana', 'Matei', 'Sofia', 'David', 'Maria', 'Luca', 'Ilinca', 'Tudor', 'Eva', 'Andrei', 'Daria', 'Victor', 'Irina', 'Mihai', 'Clara', 'Radu', 'Ioana', 'Vlad', 'Alesia', 'Ștefan', 'Bianca', 'Rareș', 'Natalia', 'Petru'];
+const MAME = ['Elena', 'Cristina', 'Mihaela', 'Raluca', 'Simona', 'Diana'];
+const TATI = ['Adrian', 'Bogdan', 'Cătălin', 'Florin', 'George', 'Sorin'];
+const BUNICI = [['Maria', 'bunica'], ['Gheorghe', 'bunicul'], ['Ana', 'bunica'], ['Vasile', 'bunicul']];
+const NUME = ['Popa', 'Ionescu', 'Stan', 'Dumitru', 'Moldovan', 'Lungu', 'Barbu', 'Nistor', 'Toma', 'Rusu', 'Marin', 'Ene'];
+
+// numere „aleatoare” care ies la fel la fiecare refacere
+let seed = 11;
+const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+
+function organizatia() {
+  let o = one("SELECT * FROM organizations WHERE type = 'after_school' AND demo = 1 AND name = ?", NUME_ORG);
+  if (!o) {
+    const id = Number(run("INSERT INTO organizations (name, city, county, type, demo) VALUES (?, 'Cluj-Napoca', 'Cluj', 'after_school', 1)", NUME_ORG).lastInsertRowid);
+    o = one('SELECT * FROM organizations WHERE id = ?', id);
+  }
+  return o;
+}
+function animator(org, nume, i) {
+  const email = `animator${i + 1}@after-school.demo.skoolplay.ro`;
+  let u = one('SELECT * FROM users WHERE email = ?', email);
+  if (!u) u = one('SELECT * FROM users WHERE id = ?', Number(run('INSERT INTO users (email, name, password_hash, must_change_password) VALUES (?, ?, ?, 0)', email, nume, hashPassword(crypto.randomBytes(18).toString('base64url'))).lastInsertRowid));
+  run("INSERT INTO org_members (org_id, user_id, role) VALUES (?, ?, 'profesor') ON CONFLICT DO UPDATE SET active = 1, role = 'profesor'", org.id, u.id);
+  return u;
+}
+
+function refa(admin) {
+  seed = 11;
+  const org = organizatia();
+  const g = { id: org.id, tip: 'after_school' };
+  for (const t of ['gr_grupe', 'gr_copii', 'gr_anunturi', 'gr_meniu', 'gr_cereri']) run(`DELETE FROM ${t} WHERE org_id = ?`, org.id);
+  const azi = G.azi();
+  const zile = [];
+  for (let d = G.ziPlus(azi, -1); zile.length < 10; d = G.ziPlus(d, -1)) if (![0, 6].includes(new Date(`${d}T12:00:00Z`).getUTCDay())) zile.push(d);
+  let k = 0;
+  GRUPE.forEach((x, gi) => {
+    const an = animator(org, x.animator, gi);
+    const gr = G.salveazaGrupa(g, { nume: x.nume, educatoare: [an.id] });
+    const grupa = one('SELECT * FROM gr_grupe WHERE id = ?', gr.id);
+    const copii = [];
+    for (let i = 0; i < 12; i++, k++) {
+      copii.push(G.adaugaCopil(g, grupa, { prenume: PRENUME[k % PRENUME.length], nume: NUME[(k * 5) % NUME.length], clasa: x.clase[i % x.clase.length], scoala: SCOLI[rnd() < 0.6 ? 0 : 1] }));
+    }
+    const hh = (m) => `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+    for (const [ci, c] of copii.entries()) {
+      // cine poate veni după copil: mama, tatăl și, la jumătate dintre copii, o bunică sau un bunic
+      const pers = [[`${MAME[ci % MAME.length]} ${c.nume}`, 'mama'], [`${TATI[(ci + 2) % TATI.length]} ${c.nume}`, 'tata']];
+      if (ci % 2 === 0) { const [p, r] = BUNICI[ci % BUNICI.length]; pers.push([`${p} ${c.nume}`, r]); }
+      for (const [nume, rel] of pers) run('INSERT INTO as_persoane (copil_id, nume, relatie, telefon, created_by) VALUES (?, ?, ?, ?, ?)', c.id, nume, rel, `07${String(20000000 + Math.floor(rnd() * 9999999))}`, an.id);
+      for (const [zi_i, zi] of zile.entries()) {
+        const lipsa = (c === copii[2] && zi_i < 2) || rnd() < 0.07;
+        run('INSERT INTO gr_prezenta (copil_id, zi, prezent, motiv) VALUES (?, ?, ?, ?)', c.id, zi, lipsa ? 0 : 1, lipsa ? (c === copii[2] ? 'boala' : 'familie') : null);
+        if (!lipsa) run('INSERT INTO as_preluare (copil_id, zi, sosit_la, plecat_la, luat_de, autorizat, notat_de) VALUES (?, ?, ?, ?, ?, 1, ?)', c.id, zi, hh(750 + Math.floor(rnd() * 45)), hh(990 + Math.floor(rnd() * 90)), pers[Math.floor(rnd() * pers.length)][0], an.id);
+        if (!lipsa && zi_i < 4) { // temele din ultimele patru zile: două materii, de cele mai multe ori gata
+          const m = A.materiiPentru(c.clasa).map((x) => x.id).filter((x) => x !== 'alta');
+          for (const mat of [m[0], m[1 + Math.floor(rnd() * (m.length - 1))]]) {
+            const x = rnd();
+            run('INSERT OR IGNORE INTO as_teme (copil_id, zi, materie, stare, ajutor, nota, actualizat_de) VALUES (?, ?, ?, ?, ?, ?, ?)', c.id, zi, mat,
+              x < 0.7 ? 'gata' : x < 0.88 ? 'partial' : 'acasa', rnd() < 0.6 ? '' : rnd() < 0.7 ? 'putin' : 'mult', x >= 0.88 ? 'Mai are de citit textul o dată, cu voce tare.' : '', an.id);
+          }
+        }
+      }
+      // azi (dacă e zi de școală): cei mai mulți au sosit, doi au și plecat
+      if (![0, 6].includes(new Date(`${azi}T12:00:00Z`).getUTCDay()) && c !== copii[2] && ci < 10) {
+        run('INSERT INTO gr_prezenta (copil_id, zi, prezent) VALUES (?, ?, 1) ON CONFLICT DO NOTHING', c.id, azi);
+        run('INSERT INTO as_preluare (copil_id, zi, sosit_la, plecat_la, luat_de, autorizat, notat_de) VALUES (?, ?, ?, ?, ?, ?, ?)', c.id, azi, hh(755 + ci * 3), ci < 2 ? '15:40' : null, ci < 2 ? pers[0][0] : '', ci < 2 ? 1 : null, an.id);
+      }
+    }
+    // 🌙 raportul de seară de ieri, trimis la primii trei copii prezenți (temele lor intră în text)
+    const ieri = zile[0];
+    const zg = { tema: 'Atelier de șah în perechi', activitati: 'Am citit o poveste și am ieșit în curte.' };
+    run('INSERT OR REPLACE INTO gr_seara_grupa (grupa_id, zi, tema, activitati) VALUES (?, ?, ?, ?)', grupa.id, ieri, zg.tema, zg.activitati);
+    const prezenti = copii.filter((c) => one('SELECT prezent FROM gr_prezenta WHERE copil_id = ? AND zi = ?', c.id, ieri)?.prezent === 1).slice(0, 3);
+    for (const [i, c] of prezenti.entries()) {
+      const v = { stare: i === 2 ? 'obosit' : 'vesel', masa: 'tot', somn: null, bife: i === 2 ? ['citit', 'pauza'] : ['concentrat', 'joaca'], nota: '' };
+      const x = S.sablonAS(grupa, c, v, zg, ieri);
+      run(`INSERT INTO gr_seara (org_id, grupa_id, copil_id, zi, stare, masa, bife, text, intrebari, joc, trimis_la, trimis_json)
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, datetime('now', '-14 hours'), ?)`, org.id, grupa.id, c.id, ieri, v.stare, v.masa, JSON.stringify(v.bife), x.text, JSON.stringify(x.intrebari), x.joc,
+      JSON.stringify({ stare: v.stare, masa: v.masa, somn: null, bife: v.bife, nota: '', text: x.text, intrebari: x.intrebari, joc: x.joc }));
+    }
+    for (const zi of zile) run('INSERT INTO gr_zi_notata (grupa_id, zi, notat_de) VALUES (?, ?, ?)', grupa.id, zi, an.id);
+    const alergii = [['arahide,nuci', 'Alergie severă: are în ghiozdan tratamentul de urgență, după planul de la medic.'], ['lapte', 'Intoleranță la lactoză.']];
+    run('INSERT INTO gr_alergii (copil_id, alergeni, nota, actualizat_de) VALUES (?, ?, ?, ?)', copii[4].id, alergii[gi][0], alergii[gi][1], an.id);
+    const a1 = G.anuntNou(an, g, grupa.id, { titlu: 'Atelierul de robotică de joi', text: 'Joi, după teme, facem un atelier de robotică cu piese de construcție. Nu e nevoie să aduceți nimic.', important: true });
+    for (const c of copii.slice(0, 8)) run('INSERT INTO gr_anunt_citit (anunt_id, copil_id) VALUES (?, ?)', a1, c.id);
+    G.cerereNoua(one('SELECT * FROM gr_copii WHERE id = ?', copii[2].id), { tip: 'absenta', de: zile[1], pana: azi, text: 'E răcit, stă acasă. Vă anunțăm când revine.', semnatura: 'Mama' });
+    G.cerereNoua(one('SELECT * FROM gr_copii WHERE id = ?', copii[6].id), { tip: 'preluare', text: 'Azi îl ia bunicul, Ion Barbu, la ora 17:30.', semnatura: 'Tata' });
+  });
+  run("UPDATE gr_cereri SET created_at = datetime('now', '-1 hour') WHERE org_id = ?", org.id);
+  const an1 = one("SELECT user_id AS id FROM org_members WHERE org_id = ? AND role = 'profesor' LIMIT 1", org.id);
+  G.anuntNou(admin || an1, g, null, { titlu: 'Programul din vacanță', text: 'În vacanța de iarnă after-school-ul are program de la 8 la 17, cu activități în loc de teme.', important: false });
+  const MENIU = [
+    ['Supă de legume, piept de pui cu orez', 'telina', 'Iaurt cu fructe', 'lapte'],
+    ['Ciorbă de perișoare, piure cu chiftele', 'oua,gluten,telina', 'Măr și biscuiți', 'gluten'],
+    ['Supă cremă de dovleac, paste cu legume', 'gluten,telina', 'Fructe de sezon', ''],
+    ['Ciorbă de legume, pește cu cartofi', 'peste,telina', 'Brioșă', 'gluten,oua,lapte'],
+    ['Supă de găină cu tăiței, mâncare de mazăre', 'gluten,oua,telina', 'Budincă', 'lapte'],
+  ];
+  for (const sapt of [0, 7]) {
+    const luni = G.ziPlus(G.luniDin(azi), sapt);
+    MENIU.forEach((m, i) => {
+      const zi = G.ziPlus(luni, i);
+      run('INSERT INTO gr_meniu (org_id, zi, masa, fel, alergeni) VALUES (?, ?, ?, ?, ?)', org.id, zi, 'pranz', m[0], m[1]);
+      run('INSERT INTO gr_meniu (org_id, zi, masa, fel, alergeni) VALUES (?, ?, ?, ?, ?)', org.id, zi, 'gustare_dupa', m[2], m[3]);
+    });
+  }
+  return { id: org.id, name: org.name };
+}
+
+module.exports = { refa, NUME_ORG };

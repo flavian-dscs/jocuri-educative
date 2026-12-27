@@ -14,6 +14,125 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
+## 🧸 Grădinița: două produse noi, separate de școală (cerut pe 27.12.2026)
+Flavian: „școala și grădinița sunt 2 entități total diferite… odată ce ți-ai ales un branch, să se încarce branch-ul ăla”.
+Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D în același dosar.
+- [x] Analiza: curriculumul și evaluarea oficială, conducerea și piața, aplicația de acasă 3–6 ani, codul existent.
+- [x] Hotărârile lui Flavian (27.12.2026), răspunsuri la secțiunea 6 din analiză:
+  1. Ordinea: fundația, apoi Acasă faza 0 în paralel cu Grădinița luna 1 („DA”). Fazele cu voce după ce vin creditele: Flavian
+     încarcă un cont nou, tot cu 6 milioane de credite („mâine o să încarc alt cont”).
+  2. Premium la 3–6 ani: 10 minute gratuite, Premium 15–20 de minute + povestea de noapte + săptămânile tematice + fișele.
+     Gratuitul primește și **o poveste pe săptămână (sau altceva) din Premium**, „ca să vadă ce pierde”. Oferta merge doar la părinte.
+  3. Fereastra Premium de la CP–IV rămâne cum e („o lăsăm așa”).
+  4. Povestea de noapte: separată, doar audio, „pentru început”. Separat: o secțiune de statistici foarte detaliată în panoul
+     de administrare (vezi mai jos).
+  5. Același Kooli; pentru cei mici „putem să-l facem mai mic” (Kooli mai mic la înfățișare). Numele produselor rămân de lucru.
+  6. Cântecele: încercăm întâi cu ce avem (muzică generată); dacă nu-i place, voce înregistrată de un om.
+  7. Clipurile „De ce?” și textele de siguranță le verifică o educatoare.
+  8. Prețul pentru grădinițe: nehotărât încă.
+  9. Pilotul: Flavian are grădinițe pentru februarie–martie.
+- [x] **Manualul separat pe produse** (Flavian, 27.12): școala, acasă, grădinița; Kooli răspunde din manualul locului (v135).
+- [x] **Statistici de utilizare foarte detaliate în panoul platformei** (Flavian, 27.12): ce secțiune e cea mai folosită și ce
+  „hook” putem folosi pentru fiecare familie din planul gratuit ca să treacă la Premium. De ținut: oferta merge doar la părinte;
+  datele copiilor sunt agregate și doar cât trebuie; trecute în politica de confidențialitate.
+  Gata (v135, nepublicat): „📈 Statistici de utilizare” în meniul Platformă (`server/statistici.js`): secțiunile pe produse, cu
+  persoanele unice pe zi (cod scurt, nu id), ofertele Premium pe locuri și pe familii; 120 de zile; în politica de
+  confidențialitate (3, 4, 7) și în articolul Premium din manualul familiei. Hotărâre a mea, de confirmat: copilul nu e numărat
+  separat (doar prin contul familiei), iar aplicația elevilor de la școală nu trimite nimic.
+- [x] Fundația comună (1d70676): `nivel` + `varsta` la copil și „Câți ani are?” la adăugare; tipul organizației la autentificare;
+  paginile separate `/mici` și `/gradinita` (service worker, lista fără internet, teste că un produs nu încarcă fișierele
+  celuilalt); comutatoarele `ACASA_MICI` și `GRADINITA`, oprite pe live.
+- [x] Acasă 3–6 ani, faza 0 (fără voce nouă): ecranul copilului, drumul zilei, cele 5 căsuțe, soarele care apune, povestea
+  de noapte (gratuit una pe săptămână), setările părintelui; Kooli spune doar propoziții deja înregistrate.
+  Hotărâri mele, de confirmat cu Flavian: la cei mici timpul e **mereu** limitat (și cu Premium: 15 sau 20 de minute); 🔒 se
+  ține apăsat 3 secunde, apoi PIN-ul; ora de culcare se alege și din setările celor mici.
+- [ ] Acasă 3–6 ani, fazele 1–6 după ce vin creditele de voce. Lista de înregistrat: `docs/gradinita/voce-faza-1.md`.
+- [x] **Conținutul** (Flavian, 27.12: „acum hai să facem și conținut, ca la conținut nu am lucrat absolut deloc”; ales: toate
+  patru). Planul și regulile: `docs/gradinita/continut-plan.md`. Gata (v135, nepublicat), doar text, fără voce nouă:
+  ☀️ ideea zilei pe 8 săptămâni (40 de zile), 💡 108 activități pentru educatoare + întâlnirea de dimineață și tranzițiile,
+  🧼😊🚦 rutine, emoții, siguranță, 📖 40 de povești noi (20 la 3 ani, 20 la 4 ani). Activitățile: „💡 Idei de activități” în
+  portalul grădiniței. Restul: „📚 Împreună” în zona părintelui (le citește părintele), până vine vocea.
+  Hotărâri mele, de confirmat cu Flavian: „📚 Împreună” e deocamdată **gratuit în întregime** (textul citit de părinte); diferența
+  Premium o facem la varianta cu voce de pe ecranul copilului. Săptămâna de început: iarna, toamna, altfel prima.
+- [ ] Conținutul de mai sus: verificat de o educatoare (hotărârea 7), apoi lista de voce (`voce-faza-2.md`) și ecranele copilului.
+- [ ] Înainte să pornim `ACASA_MICI` pe live: politica de confidențialitate pomenește copiii de 3–6 ani (doar prenume și vârstă)
+  și o educatoare verifică textele (hotărârea 7).
+- [x] Grădinița, luna 1: grupe, personalul (invitații), copiii (și din Excel), biletele cu QR pentru părinți, prezența cu avizul
+  epidemiologic, anunțuri cu confirmarea citirii, cererile familiilor (absență, învoire, cine îl ia azi), meniul cu alergeni,
+  alergiile cu acces restrâns, tabelul lunar pentru hrană, pagina părinților fără cont, grădinița demo, „❔ Cum fac?”.
+  Hotărâri mele, de confirmat cu Flavian: părinții intră cu linkul copilului (fără cont, ca la școală); contabilitatea vede doar
+  tabelul lunar de prezență; secretariatul nu vede alergiile; absența rezolvată se trece singură la prezență.
+- [ ] Grădinița: luna 2 (hrana și restituirile, jurnalul de observații), luna 3 (planificare, portofoliu, ciorna Raportului
+  descriptiv, înscrieri, pilot).
+- [ ] De verificat pe teren (secțiunea 7 din analiză): cele 18 documente, banii de hrană și DAS, ROFUIP pentru preșcolar.
+
+## 🏫 Grădinițe private, after-school și biroul grădinițelor de stat (cerut pe 27.12.2026)
+Flavian: „să te uiți și la partea de contabilitate… facturi… ce-au de trimis la ISJ-uri” și o analiză exhaustivă pentru
+grădinițele private și after-school-uri (comun/diferit, avantaje, hook-uri, raportul zilei cu AI, jocuri, vânzarea aplicației
+de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (after-school), G (biroul de stat), H (codul).
+- [x] Analiza (4 cercetări, cu surse; site-urile de presă și instituții au fost blocate de rețea, cifrele sunt din căutare).
+- [x] **Hotărârile lui Flavian** (27.12.2026, la secțiunea 11 din sinteză):
+  - Ordinea: biroul grădinițelor de stat și after-school-ul în paralel („DA”).
+  - Raportul de seară cu AI (educatoarea/animatorul bifează, AI scrie 3–5 rânduri, omul verifică și trimite, plus 2 întrebări
+    pentru drum și un joc de 5 minute acasă): „îmi place direcția”.
+  - Modelul AI pentru rapoartele centrelor: cel mai ieftin recomandat („nu avem nevoie de putere mare”) → Haiku 5.5
+    (`claude-haiku-5-5`). La școală rămâne cum e (RAPORT_ZILNIC_MODEL).
+  - Codul de la centru: „credite pentru centru, care se traduc în reducere la abonament” (nu comision în bani).
+  - Prețul pentru centre: pachet, cel puțin la început, până încep să-l folosească.
+  - Piloții (after-school, grădinițe private) și contabilul de grădiniță: le caută Flavian („încă nu am”).
+  - Calculul hranei: „hai să-l facem” acum, fără contabil: reguli puse de grădiniță, tabel de lucru, luna închisă de contabil.
+- [x] **Biroul școlii deschis grădinițelor de stat** (Flavian, 27.12: „să adaugi asta și la grădinițele de stat”), v135:
+  „🗂️ Biroul și contabilitatea” în portal → registru, pontaj, documente, ALOP/CFP, CAB, OPME, Forexebug, EduSAL, rapoarte;
+  educatoarele: pontajul și plata cu ora. Hotărâre a mea, de confirmat: îl văd toate grădinițele (și cele arondate, care de obicei
+  țin biroul la școala coordonatoare); legătura structură–școală vine separat.
+- [x] A1–A3 (v135): **🍲 Porțiile pentru mâine**, **💰 Hrana pe lună** (tarif pe zi pe program, reportul zilelor absente:
+  anunțate la timp / toate / niciuna, ora-limită, zile libere, scutire %, corecția zilelor, închiderea lunii de contabil,
+  bilete de plată, bifa „Plătit”) și **💰 Cât aveți de plată** pe pagina părintelui (doar lunile închise).
+  De verificat cu un contabil de grădiniță, când îl găsește Flavian: regula reportului (luna următoare, cum e acum),
+  rotunjirea, tariful diferit pe grupă, alocația de hrană de la stat (nu e în calcul).
+- [x] **🌙 Raportul de seară la grădiniță** (v135): ziua grupei + bife la copil → propunere AI (Haiku 5.5, `CENTRE_AI_MODEL`)
+  cu 3–5 rânduri, 2 întrebări pentru drum și un joc de 5 minute; educatoarea verifică și trimite; pagina părintelui.
+  Motorul AI pentru centre e comun (`server/ai-centre.js`): îl folosește și after-school-ul.
+- [x] A. Legătura structură–școală coordonatoare (v135): codul de legare din portalul grădiniței, legarea din biroul școlii,
+  directorul/secretariatul/contabilitatea școlii intră cu același rol. Decizii luate de mine: acordul ambelor părți (codul îl
+  dă grădinița, îl scrie directorul școlii); profesorii școlii nu primesc nimic; oricare director o desface; demo doar cu demo.
+  De confirmat cu un contabil: dacă biroul (registrul, ALOP etc.) al structurii trebuie ținut separat în același cont al școlii.
+- [x] B. After-school, pachetul 1 (v135, gata):
+  - [x] AS1. Fundația: produsul `after_school` (comutator `AFTER_SCHOOL`, oprit pe live), pagina `/after-school`, portalul comun
+    cu grădinița (`public/js/centru/`, cuvintele în `cuvinte.js`), copiii cu clasa și școala, prânzul și gustarea, manual separat,
+    demo „Ghiozdanul vesel”. Decizii luate de mine: fără vârstă la after-school (doar clasa); grupele n-au nivel/program;
+    fără hrana pe lună și fără biroul de stat; avizul epidemiologic nu apare (e regula grădinițelor).
+  - [x] AS2. Sosirea, plecarea și cine îl ia: fila „🚪 Sosire și plecare”, lista persoanelor autorizate, atenționarea la
+    plecare, pe pagina părintelui orele de azi și lista. Decizii luate de mine: aplicația atenționează, nu blochează plecarea
+    (decizia rămâne a omului de la after-school); telefonul persoanei îl vede doar personalul; corecturi cel mult 7 zile în
+    urmă; sosirea îl trece și prezent. Doar la after-school deocamdată (se poate deschide și grădinițelor, dacă vreți).
+  - [x] AS3. Temele pe copil: fila „📚 Temele”, materiile după clasă, gata/parțial/rămâne pentru acasă, ajutorul, nota pentru
+    familie, „Nu are teme”; pe pagina părintelui „📚 Temele de azi”. Decizii luate de mine: fără note și fără comparații (nu e
+    catalog); cardul copilului se face verde doar când toate temele sunt gata, altfel rămâne neutru (fără roșu pentru „parțial”).
+  - [x] AS4. Raportul de seară after-school: aceeași filă „🌙 Raportul de seară” ca la grădiniță, cu bifele after-school-ului
+    (concentrat la teme, a citit cu plăcere, s-a grăbit, a avut nevoie de o pauză…), temele notate intră singure în propunere,
+    două întrebări pentru drum și „🏡 Seara, 10 minute acasă” (activități fără ecran, separate pentru CP–II și III–IV). AI-ul e
+    modelul ieftin al centrelor; fără nume, fără note și comparații; animatorul citește și trimite. Fără cheie: șablon.
+  - [x] AS5. Puntea spre acasă: codul centrului (zile de Premium pentru familie, o singură dată, fără Stripe), legarea copilului
+    de la centru în aplicația familiei (cardul cu raportul de seară), cifrele și creditele pentru administratorul centrului,
+    tabelul codurilor în panoul platformei. Decizii luate de mine: **30 de zile** implicit (7–90 din panou); codul centrului
+    demo începe cu DEMO și nu dă zile; doar after-school-ul are cod (grădinițele de stat nu); un credit = o familie adusă cu
+    abonament plătit. **De confirmat de Flavian: 10 credite = o lună gratuită** (`CREDITE_PE_LUNA` în `server/centru-cod.js`).
+    Rămân pentru mai târziu: reducerea în procente prin Stripe, notificările „centru” pe email și telefon, „Continuați acasă”
+    cu lecția potrivită temei de la after-school.
+- [x] C. Grădinița privată: setarea „⚙️ Tipul grădiniței” (doar directorul grădiniței; nu și cine intră prin școala
+  coordonatoare; o structură legată nu devine privată), biroul doar cu pontajul, fără legătura cu școala. Decizii luate de mine:
+  **puntea spre acasă (codul centrului) nu se dă încă grădinițelor private**, pentru că aplicația de acasă pentru 3–6 ani
+  (ACASA_MICI) e oprită pe live; masa și somnul sunt deja în raportul de seară; **„pachetul pentru angajator” rămâne pentru mai
+  târziu** (are nevoie de facturi și e-Factura, adică documente oficiale).
+- [x] E. Situația lunară de plată (privat): taxa lunară pe program, adunată la masă, cu reducerea în procente pe tot; biletele și
+  pagina părintelui arată taxa. Tabel de lucru, nu factură. **Plata lunară la after-school rămâne pentru mai târziu.**
+- [x] D. Jocul „după teme” pe grupe amestecate (fila „🎲 După teme” la after-school; codurile de la centru sunt gata în AS5).
+  Decizii luate de mine: steluțele sunt ale echipei și nu se salvează (fără clasamente, fără date noi despre copii); 15 minute
+  pe tabletă, apoi un joc fără ecran; întrebările doar din lecțiile De bază, fără cele cu sunet; fără vocea dispozitivului
+  (animatorul citește la CP și clasa I). **Doar la after-school**: pentru grădiniță (3–6 ani) nu avem încă întrebări potrivite.
+  Rămân pentru mai târziu: „mesajele” din pachetul D (notificările centrului către familii, pe email și telefon).
+
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
 Hotărâte de Flavian pe 26.12.2026 (făcute în v134, publicată pe 27.12.2026):

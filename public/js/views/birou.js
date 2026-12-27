@@ -25,22 +25,33 @@ export async function birouPagina({ params }) {
   // registrul de intrări-ieșiri: termenele care se apropie apar aici (doar directorul și secretariatul)
   const secretariat = ['secretariat', 'director', 'superadmin'].includes(info.role);
   const reg = secretariat ? await api.get(`/orgs/${orgId}/registru`).catch(() => null) : null;
+  // 🧸 grădinița de stat folosește același birou: copiii, grupele și educatoarele în loc de elevi, clase și profesori
+  const gr = info.gradinita;
   return h('div', {},
-    pageHead('🗂️ Biroul școlii', { sub: `${info.org.name} · ${ROLE_LABEL[info.role] || ''}. Aici găsiți licența, cifrele școlii, pontajul și documentele.` }),
-    h('div', { class: 'tiles' },
+    pageHead(gr ? '🗂️ Biroul grădiniței' : '🗂️ Biroul școlii', { sub: gr
+      ? `${info.org.name} · ${ROLE_LABEL[info.role] || ''}. Aici găsiți pontajul, registrul, documentele și contabilitatea (ALOP, CAB, OPME, Forexebug, EduSAL), ca la școală.`
+      : `${info.org.name} · ${ROLE_LABEL[info.role] || ''}. Aici găsiți licența, cifrele școlii, pontajul și documentele.` }),
+    gr
+      ? h('div', { class: 'tiles' },
+          tile('Copii', fmtNum(gr.copii), 'înscriși în portalul grădiniței'),
+          tile('Grupe', fmtNum(gr.grupe)),
+          tile('Educatoare', fmtNum(gr.educatoare)),
+          tile('Personal în platformă', fmtNum(membri.length)))
+      : h('div', { class: 'tiles' },
       tile('Licența', h('span', { class: `badge ${stareCls}` }, stareText), lic ? `până pe ${fmtDate(lic.ends_on)}` : null),
       tile('Elevi', fmtNum(info.counts.students), lic ? `din ${fmtNum(lic.max_students)} permiși` : null),
       tile('Clase', fmtNum(info.counts.classes)),
       tile('Profesori', fmtNum(info.counts.teachers), lic ? `licența permite ${fmtNum(lic.max_teachers)}` : null),
       sesiuni != null ? tile('Ore de joc la clasă', fmtNum(sesiuni), 'sesiuni în ultimele 30 de zile') : null),
+    gr ? h('div', { class: 'actions', style: { margin: '12px 0 0' } }, h('a', { class: 'btn', href: '/gradinita' }, '🧸 Înapoi în portalul grădiniței')) : null,
     // scurtăturile, în aceleași grupuri ca meniul: 🗂️ Biroul școlii și 💼 Contabilitate
     h('div', { class: 'actions', style: { margin: '12px 0 8px' } },
-      h('b', { class: 'muted small' }, '🗂️ Biroul școlii:'),
+      h('b', { class: 'muted small' }, gr ? '🗂️ Biroul grădiniței:' : '🗂️ Biroul școlii:'),
       h('a', { class: 'btn btn-primary', href: `/scoala/${orgId}/pontaj`, 'data-link': '' }, '⏱️ Pontajul'),
       info.role !== 'proiect' ? h('a', { class: 'btn', href: `/scoala/${orgId}/documente-birou`, 'data-link': '' }, '🗄️ Documentele biroului') : null,
       secretariat ? h('a', { class: 'btn', href: `/scoala/${orgId}/registru`, 'data-link': '' }, '📒 Registrul de intrări-ieșiri') : null,
-      secretariat ? h('a', { class: 'btn', href: `/scoala/${orgId}/adeverinte-elevi`, 'data-link': '' }, '📄 Adeverințe pentru elevi') : null,
-      h('a', { class: 'btn', href: `/scoala/${orgId}/documente`, 'data-link': '' }, '📁 Documentele proiectului')),
+      secretariat && !gr ? h('a', { class: 'btn', href: `/scoala/${orgId}/adeverinte-elevi`, 'data-link': '' }, '📄 Adeverințe pentru elevi') : null,
+      gr ? null : h('a', { class: 'btn', href: `/scoala/${orgId}/documente`, 'data-link': '' }, '📁 Documentele proiectului')),
     info.role !== 'proiect'
       ? h('div', { class: 'actions', style: { margin: '0 0 12px' } },
           h('b', { class: 'muted small' }, '💼 Contabilitate:'),
@@ -61,19 +72,63 @@ export async function birouPagina({ params }) {
           { label: 'Termen', render: (t) => h('span', { class: t.depasit ? 'reg-depasit' : '' }, `${fmtDate(t.termen)}${t.depasit ? ' (a trecut)' : ''}`) },
         ], reg.termene), [h('a', { class: 'btn btn-sm', href: `/scoala/${orgId}/registru`, 'data-link': '' }, '📒 Registrul')])
       : null,
-    u && u.topClasses.length
+    !gr && ['director', 'secretariat', 'contabilitate', 'superadmin'].includes(info.role) ? structuriCard(orgId) : null,
+    !gr && u && u.topClasses.length
       ? card('Cele mai active clase (30 de zile)', table([{ label: 'Clasa', render: (c) => c.name }, { label: 'Sesiuni', class: 'num', render: (c) => fmtNum(c.sessions) }], u.topClasses))
       : null,
-    card('Personalul școlii în platformă',
+    card(gr ? 'Personalul grădiniței în platformă' : 'Personalul școlii în platformă',
       membri.length
         ? table([
             { label: 'Nume', render: (x) => h('div', {}, h('b', {}, x.name), x.email ? h('div', { class: 'muted small' }, x.email) : null) },
-            { label: 'Rol', render: (x) => ROLE_LABEL[x.role] || x.role },
+            { label: 'Rol', render: (x) => (gr && x.role === 'profesor' ? 'Educatoare' : ROLE_LABEL[x.role] || x.role) },
             { label: 'Telefon', render: (x) => (x.phone ? h('a', { href: `tel:${x.phone}` }, x.phone) : '') },
           ], membri)
         : h('div', { class: 'empty' }, 'Nimeni încă.')),
-    ['director', 'superadmin'].includes(info.role) ? null : h('p', { class: 'muted small' }, 'Contul dumneavoastră nu are acces la clase, elevi, jocuri sau lecții. Pentru alte rapoarte, scrieți-ne la ', h('a', { href: 'mailto:contact@digitalitysmart.ro' }, 'contact@digitalitysmart.ro'), '.'),
+    gr || ['director', 'superadmin'].includes(info.role) ? null : h('p', { class: 'muted small' }, 'Contul dumneavoastră nu are acces la clase, elevi, jocuri sau lecții. Pentru alte rapoarte, scrieți-ne la ', h('a', { href: 'mailto:contact@digitalitysmart.ro' }, 'contact@digitalitysmart.ro'), '.'),
   );
+}
+
+/** 🧸 Grădinițele-structură ale școlii: le văd directorul, secretariatul și contabilitatea; directorul le leagă cu codul primit. */
+function structuriCard(orgId) {
+  const loc = h('div');
+  const desen = async () => {
+    const d = await api.get(`/orgs/${orgId}/structuri`).catch(() => null);
+    if (!d?.deschis) return loc.replaceChildren();
+    const err = h('div', { class: 'form-error', role: 'alert' });
+    const cod = h('input', { name: 'cod', required: true, maxlength: 14, placeholder: 'GR-XXXX-XXXX', autocomplete: 'off', style: { maxWidth: '180px', textTransform: 'uppercase' } });
+    const form = h('form', { class: 'actions', onsubmit: async (e) => {
+      e.preventDefault();
+      err.textContent = '';
+      try {
+        const r = await api.post(`/orgs/${orgId}/structuri`, { cod: cod.value });
+        toast(`${r.gradinita.name} este acum structură a școlii.`);
+        desen();
+      } catch (ex) { err.textContent = ex.message; }
+    } }, cod, h('button', { class: 'btn btn-primary', type: 'submit' }, '🔗 Leagă grădinița'));
+    loc.replaceChildren(card('🧸 Grădinițele-structură', h('div', {},
+      h('p', { class: 'muted small' }, 'Grădinițele arondate școlii. Directorul, secretariatul și contabilitatea școlii intră în portalul lor din acest cont, cu același rol: grupele, prezența, porțiile și hrana pe lună.'),
+      d.structuri.length
+        ? table([
+            { label: 'Grădinița', render: (g) => h('div', {}, h('b', {}, g.name), g.city ? h('div', { class: 'muted small' }, g.city) : null) },
+            { label: 'Grupe', class: 'num', render: (g) => fmtNum(g.grupe) },
+            { label: 'Copii', class: 'num', render: (g) => fmtNum(g.copii) },
+            { label: '', render: (g) => h('div', { class: 'actions' },
+              h('a', { class: 'btn btn-sm btn-primary', href: `/gradinita?org=${g.id}` }, '🧸 Deschide portalul'),
+              d.poate_lega ? h('button', { class: 'btn btn-sm', onclick: async () => {
+                if (!(await confirmModal({ title: 'Desfaceți legătura?', message: `Oamenii școlii nu mai intră în portalul grădiniței ${g.name}. Datele grădiniței rămân.`, confirmLabel: 'Desface', danger: true }))) return;
+                try { await api.del(`/orgs/${orgId}/structuri/${g.id}`); toast('Legătura a fost desfăcută.'); desen(); } catch (ex) { toast(ex.message); }
+              } }, 'Desface') : null) },
+          ], d.structuri)
+        : h('div', { class: 'empty' }, 'Nicio grădiniță legată încă.'),
+      d.poate_lega
+        ? h('div', { style: { marginTop: '12px' } },
+            h('b', {}, 'Leagă o grădiniță'),
+            h('p', { class: 'muted small' }, 'Cereți directorului grădiniței codul de legare: îl vede în portalul grădiniței, la „🏫 Școala coordonatoare”.'),
+            form, err)
+        : null)));
+  };
+  desen();
+  return loc;
 }
 
 /** Pontajul: orele mele pe luna aleasă și, pentru cine are dreptul, pontajul tuturor (cu export pentru Excel). */

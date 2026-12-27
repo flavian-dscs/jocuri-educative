@@ -1,0 +1,111 @@
+'use strict';
+// 🧸 Acasă 3–6 ani: regulile celor mici (minutele pe zi, setările alese de părinte, povestea de noapte, galeria).
+// Sunt separate de cele ale școlarilor (server/familie.js, server/setari-copil.js):
+// - timpul e mereu limitat (o sesiune scurtă, cu final liniștit, e parte din pedagogie, nu doar din plan):
+//   gratuit 10 minute pe zi (sau 5, dacă vrea părintele), cu Premium 15 sau 20 (implicit 15);
+// - 🌙 povestea de noapte nu intră în minute: cu Premium, una în fiecare seară; în planul gratuit, una pe săptămână,
+//   ca părintele să vadă ce primește cu Premium (decizia lui Flavian, 27.12.2026);
+// - fără bănuți, magazin, clasamente sau chat; oferta Premium o vede doar părintele (în spatele PIN-ului).
+const { db, one, run } = require('./db');
+const F = require('./familie');
+const Produse = require('./produse');
+
+db.exec(`CREATE TABLE IF NOT EXISTS mici_setari (
+  student_id   INTEGER PRIMARY KEY,
+  minute       INTEGER,               -- NULL = implicit (10 gratuit, 15 cu Premium)
+  joaca_libera INTEGER NOT NULL DEFAULT 1,
+  noapte       INTEGER NOT NULL DEFAULT 1,
+  updated_at   TEXT NOT NULL DEFAULT (datetime('now'))
+)`);
+db.exec(`CREATE TABLE IF NOT EXISTS mici_noapte (
+  student_id INTEGER NOT NULL,
+  zi         TEXT NOT NULL,           -- ziua (ora României) în care a ascultat povestea
+  poveste    TEXT NOT NULL,
+  PRIMARY KEY (student_id, zi)
+)`);
+
+const MINUTE_GRATUIT = [5, 10];
+const MINUTE_PREMIUM = [5, 10, 15, 20];
+const IMPLICIT = { gratuit: 10, premium: 15 };
+
+function setari(studentId) {
+  const r = one('SELECT minute, joaca_libera, noapte FROM mici_setari WHERE student_id = ?', studentId);
+  return { minute: r?.minute ?? null, joaca_libera: r ? !!r.joaca_libera : true, noapte: r ? !!r.noapte : true };
+}
+/** Minutele de azi: alegerea părintelui, dacă e permisă de plan; altfel cele implicite. */
+function minute(studentId, prem = F.premiumCopil(studentId)) {
+  const ales = setari(studentId).minute;
+  const voie = prem ? MINUTE_PREMIUM : MINUTE_GRATUIT;
+  if (ales != null && voie.includes(ales)) return ales;
+  return prem ? IMPLICIT.premium : IMPLICIT.gratuit; // de exemplu: a ales 20 cu Premium, iar Premium s-a terminat
+}
+function ramas(studentId, prem) {
+  if (require('./setari-copil').noapte(studentId)) return 0; // 🌙 ora de culcare: rămâne doar povestea de noapte
+  return Math.max(0, minute(studentId, prem) * 60 - F.timpAzi(studentId));
+}
+
+// ---------- povestea de noapte
+/** Luni ca început de săptămână (ora României): „2026-12-28”. */
+function luniDin(zi) {
+  const d = new Date(`${zi}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7));
+  return d.toISOString().slice(0, 10);
+}
+function noapte(studentId, prem = F.premiumCopil(studentId)) {
+  const azi = F.ziRo();
+  if (!setari(studentId).noapte) return { pornita: false, poate: false, motiv: 'oprita' };
+  const aziAscultata = one('SELECT poveste FROM mici_noapte WHERE student_id = ? AND zi = ?', studentId, azi)?.poveste || null;
+  if (prem) return { pornita: true, poate: true, azi: aziAscultata, motiv: 'premium' };
+  const sapt = one('SELECT zi, poveste FROM mici_noapte WHERE student_id = ? AND zi >= ? ORDER BY zi LIMIT 1', studentId, luniDin(azi));
+  // în planul gratuit: una pe săptămână (aceeași seară o poate relua, dacă a adormit greu)
+  return { pornita: true, poate: !sapt || sapt.zi === azi, azi: aziAscultata, motiv: !sapt || sapt.zi === azi ? 'saptamana' : 'folosita' };
+}
+function ascultaNoapte(studentId, poveste) {
+  const n = noapte(studentId);
+  if (!n.poate) return n;
+  run('INSERT INTO mici_noapte (student_id, zi, poveste) VALUES (?, ?, ?) ON CONFLICT (student_id, zi) DO UPDATE SET poveste = excluded.poveste', studentId, F.ziRo(), String(poveste).slice(0, 40));
+  return noapte(studentId);
+}
+/** Poveștile ascultate (cele mai noi întâi), ca aplicația să nu repete aceeași poveste prea des. */
+const ascultate = (studentId) => require('./db').all('SELECT poveste FROM mici_noapte WHERE student_id = ? ORDER BY zi DESC LIMIT 60', studentId).map((r) => r.poveste);
+
+// ---------- ce primește pagina /mici
+function stare(s) {
+  const prem = F.premiumCopil(s.id);
+  return {
+    deschis: Produse.pornit('acasa_mici'),
+    varsta: s.varsta,
+    premium: !!prem,
+    minute: minute(s.id, prem),
+    ramas: ramas(s.id, prem),
+    culcare: !!require('./setari-copil').noapte(s.id),
+    setari: setari(s.id),
+    noapte: noapte(s.id, prem),
+    ascultate: ascultate(s.id),
+    minute_voie: prem ? MINUTE_PREMIUM : MINUTE_GRATUIT,
+  };
+}
+
+function salveazaSetari(s, b = {}) {
+  const prem = F.premiumCopil(s.id);
+  const v = setari(s.id);
+  if ('minute' in b) {
+    const n = b.minute == null ? null : Number(b.minute);
+    if (n != null && !MINUTE_PREMIUM.includes(n)) throw Object.assign(new Error('Alegeți 5, 10, 15 sau 20 de minute.'), { status: 400 });
+    if (n != null && !prem && !MINUTE_GRATUIT.includes(n)) throw Object.assign(new Error('15 și 20 de minute pe zi sunt în Premium.'), { status: 403 });
+    v.minute = n;
+  }
+  if ('joaca_libera' in b) v.joaca_libera = !!b.joaca_libera;
+  if ('noapte' in b) v.noapte = !!b.noapte;
+  run(`INSERT INTO mici_setari (student_id, minute, joaca_libera, noapte, updated_at) VALUES (?, ?, ?, ?, datetime('now'))
+       ON CONFLICT (student_id) DO UPDATE SET minute = excluded.minute, joaca_libera = excluded.joaca_libera, noapte = excluded.noapte, updated_at = excluded.updated_at`,
+  s.id, v.minute, v.joaca_libera ? 1 : 0, v.noapte ? 1 : 0);
+  if ('varsta' in b) {
+    const n = Number(b.varsta);
+    if (!Produse.VARSTE.includes(n)) throw Object.assign(new Error('Vârsta este între 3 și 6 ani.'), { status: 400 });
+    run('UPDATE students SET varsta = ? WHERE id = ?', n, s.id);
+  }
+  return setari(s.id);
+}
+
+module.exports = { MINUTE_GRATUIT, MINUTE_PREMIUM, IMPLICIT, setari, minute, ramas, noapte, ascultaNoapte, stare, salveazaSetari, luniDin };

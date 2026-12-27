@@ -31,6 +31,7 @@ const ORG_TYPES = [
   ['liceu', 'Liceu'],
   ['colegiu', 'Colegiu național'],
   ['gradinita', 'Grădiniță'],
+  ['after_school', 'After-school'],
   ['altele', 'Altele'],
 ];
 const PLANS = Object.entries(PLAN_LABEL);
@@ -410,7 +411,38 @@ function familiiCard() {
     );
   }
   raportari().catch(() => {});
-  return card('👪 Familii (aplicația pentru acasă)', h('div', {}, body, disc, push, rap));
+  // 🎒 codurile after-school-urilor: zilele de Premium pe care le dau familiilor și creditele fiecărui centru
+  const coduri = h('div', { style: { marginTop: '14px' } });
+  async function centre() {
+    const { coduri: l, credite_pe_luna } = await api.get('/platform/coduri-centre');
+    if (!l.length) return coduri.replaceChildren();
+    const schimba = async (k, b) => {
+      try {
+        await api.put(`/platform/coduri-centre/${encodeURIComponent(k.cod)}`, b);
+        toast(`Codul ${k.cod} a fost schimbat.`);
+        centre();
+      } catch (e) { toast(e.message); }
+    };
+    coduri.replaceChildren(
+      h('b', {}, '🎒 Codurile after-school-urilor'),
+      h('p', { class: 'muted small' }, `Codul dă familiei zile de Premium, o singură dată, fără card. Un credit = o familie venită prin centru care are abonament plătit; ${credite_pe_luna} credite = o lună gratuită din abonamentul centrului.`),
+      table(
+        [
+          { label: 'Centrul', render: (k) => h('div', {}, h('b', {}, k.centru), k.demo ? h('div', { class: 'muted small' }, 'demo: codul nu dă zile') : null) },
+          { label: 'Codul', render: (k) => h('code', {}, k.cod) },
+          { label: 'Zile', class: 'num', render: (k) => k.zile },
+          { label: 'Familii', render: (k) => h('div', { class: 'small' }, `${k.conectate} conectate · ${k.aduse} aduse · ${k.coduri} coduri folosite`) },
+          { label: 'Credite', class: 'num', render: (k) => `${k.credite}${k.luni_gratuite ? ` (${k.luni_gratuite} luni)` : ''}` },
+          { label: '', render: (k) => h('div', { class: 'actions' },
+            h('button', { class: 'btn btn-sm', onclick: () => { const z = prompt(`Câte zile de Premium dă codul ${k.cod}? (7–90)`, String(k.zile)); if (z) schimba(k, { zile: Number(z) }); } }, 'Zilele'),
+            h('button', { class: 'btn btn-sm', onclick: () => schimba(k, { activ: !k.activ }) }, k.activ ? 'Oprește' : 'Pornește')) },
+        ],
+        l,
+      ),
+    );
+  }
+  centre().catch(() => {});
+  return card('👪 Familii (aplicația pentru acasă)', h('div', {}, body, disc, push, rap, coduri));
 }
 
 export async function orgs() {
@@ -815,6 +847,21 @@ export async function lansare() {
       card('Opțional', h('div', { class: 'lans-lista' },
         rand(s.plata ? true : null, 'Plăți online (Stripe)', s.plata ? 'Configurate.' : 'Neconfigurate: abonamentele Premium pentru familii nu se pot plăti încă. Se pot porni și după lansare.'),
       )),
+      card('🧸 Produsele pentru grădiniță', h('div', { class: 'lans-lista' },
+        (s.produse || []).map((p) => rand(p.pornit ? true : null, p.nume,
+          `${p.pornit ? 'Pornit: se vede pentru toată lumea.' : 'Oprit: nu se vede nicăieri (rămâne oprit până la lansarea lui).'}${p.comutator === 'render' ? ` Comutatorul e pe Render (${p.variabila}).` : ''}`,
+          p.comutator === 'render' ? null : h('button', { class: `btn btn-sm ${p.pornit ? '' : 'btn-primary'}`, onclick: async (e) => {
+            e.target.disabled = true;
+            try {
+              await api.post(`/platform/produse/${p.cheie}`, { pornit: !p.pornit });
+              toast(p.pornit ? `${p.nume}: oprit.` : `${p.nume}: pornit.`);
+              load();
+            } catch (ex) {
+              toast(ex.message, 'error');
+              e.target.disabled = false;
+            }
+          } }, p.pornit ? '⏸️ Oprește' : '▶️ Pornește'))),
+      )),
     );
   }
   await load();
@@ -850,4 +897,79 @@ export async function comunitateAdmin() {
   return h('div', {},
     pageHead('🌍 Comunitatea învățătorilor', { sub: 'Întrebările împărtășite între școli. Dacă vedeți una nepotrivită sau greșită, o scoateți din comunitate; rămâne doar în școala autorului.' }),
     card(null, h('div', {}, h('div', { class: 'actions', style: { marginBottom: '12px' } }, searchBox('Căutați…', (t) => ((cauta = t.trim()), load())), total), lista)));
+}
+
+// ---------- 📊 Statistici de utilizare (server/statistici.js) ----------
+// ce secțiuni se folosesc cel mai mult în fiecare produs și ofertele Premium văzute/apăsate de fiecare familie
+const NUME_SECTIUNI = {
+  drum: '🗺️ Drumul', sah: '♟️ Șahul', muzeu: '🏛️ Muzeul', oras: '🏙️ Orașul Isteț', povesti: '📖 Poveștile', gradina: '🌱 Grădina',
+  culori: '🎨 Bătălia Culorilor', cartile: '🃏 Jocurile de cărți', duel: '⚔️ Duelul', 'duel-live': '⚔️ Duelul live', dueluri: '⚔️ Dueluri',
+  'duel-parinte': '⚔️ Duel cu părintele', magazin: '🛒 Magazinul', garderoba: '👕 Garderoba', cufar: '🧰 Cufărul', meserii: '👷 Meseriile',
+  sporturi: '⚽ Sporturile', 'stiai-azi': '💡 Știai că?', animale: '🐾 Animalele', desene: '🖌️ Desenele', traseu: '🧭 Traseul',
+  'trasee-mele': '🧭 Traseele mele', en: '📝 Simulări EN', 'en-parinte': '📝 EN (părinte)', trofee: '🏆 Trofeele', abtibilduri: '🌟 Abțibildurile',
+  'harta-mea': '🗺️ Harta mea', raport: '📊 Raportul părintelui', 'raport-anual': '📄 Raportul anual', fise: '📄 Fișele', kooli: '🦉 Kooli',
+  recapitulare: '🔁 Recapitularea', 'marea-provocare': '🏁 Marea provocare', concurs: '🏆 Concursul', comunitate: '🌍 Comunitatea', lume: '🌍 Lumea',
+  'joc-online': '🎮 Joc online', 'joc-acasa': '🎮 Jocurile clasei', 'lectie-joc': '🎮 Lecția-joc', 'lectie-animata': '🎬 Lecția animată',
+  'jocuri-clasice': '🎲 Jocuri clasice', promisiune: '🤝 Promisiunea', 'duel-parinte/copil': '⚔️ Duel cu părintele',
+  acasa: '🏠 Pagina de start', gandesc: '🤔 Gândesc', numaram: '🔢 Numărăm', noapte: '🌙 Povestea de noapte',
+  prezenta: '✅ Prezența', copii: '👧 Copiii', anunturi: '📣 Anunțurile', cereri: '✉️ Cererile', 'prezenta-luna': '📅 Tabelul lunii',
+  meniu: '🍽️ Meniul', personal: '👥 Personalul', grupe: '🧸 Grupele', grupa: '🧸 Grupa', bilete: '🎟️ Biletele', educatoare: '👩‍🏫 Educatoarele',
+};
+const SCURT_CARLIG = { timp_gata: '⏰ minutele gata', card_plan: '⭐ cardul planului', mici_setari: '🧸 setările celor mici', mici_noapte: '🌙 povestea de noapte', plata: '💳 plata' };
+const numeSectiune = (s) => NUME_SECTIUNI[s] || (s.includes('/') ? h('code', {}, '/' + s) : s);
+const ascunde = (e) => String(e || '').replace(/^(.{2})[^@]*(@.*)$/, '$1***$2');
+
+export async function statistici() {
+  const cont = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
+  let zile = 30;
+  const alege = h('div', { class: 'actions' }, ...[7, 30, 90].map((z) => h('button', { class: `btn btn-sm ${z === zile ? 'btn-primary' : ''}`, onclick: () => ((zile = z), load()) }, `Ultimele ${z} zile`)));
+  async function load() {
+    alege.querySelectorAll('button').forEach((b) => b.classList.toggle('btn-primary', b.textContent.includes(` ${zile} `)));
+    const r = await api.get(`/platform/statistici?zile=${zile}`);
+    const pr = r.produse.map((p) =>
+      card(p.nume, h('div', {},
+        h('div', { class: 'tiles' }, tile('Utilizatori activi', fmtNum(p.activi), 'conturi diferite în perioadă'), tile('Deschideri', fmtNum(p.deschideri), 'aceeași persoană: o dată la 10 minute')),
+        p.pe_zile.length > 1 ? barChart(p.pe_zile.map((d) => ({ day: d.zi, value: d.activi })), { label: 'activi pe zi', height: 140 }) : null,
+        table(
+          [
+            { label: 'Secțiunea', render: (s) => numeSectiune(s.sectiune) },
+            { label: 'Deschideri', class: 'num', render: (s) => fmtNum(s.deschideri) },
+            { label: 'Persoane', class: 'num', render: (s) => fmtNum(s.unici) },
+            { label: '', render: (s) => h('div', { class: 'stat-bara' }, h('span', { style: { width: `${Math.round((100 * s.deschideri) / (p.sectiuni[0]?.deschideri || 1))}%` } })) },
+          ],
+          p.sectiuni,
+          { empty: 'Nicio deschidere în perioada aleasă.' },
+        ))));
+    const carlige = card('⭐ Ofertele Premium (doar părinții le văd)', h('div', {},
+      h('p', { class: 'muted' }, 'Pentru fiecare loc unde apare oferta: de câte ori a fost văzută și apăsată, de câte familii, și câte dintre ele au acum Premium. Familiile care au deja Premium nu se numără.'),
+      table(
+        [
+          { label: 'Locul', render: (c) => c.nume },
+          { label: 'Văzută', class: 'num', render: (c) => fmtNum(c.vazut) },
+          { label: 'Apăsată', class: 'num', render: (c) => fmtNum(c.apasat) },
+          { label: 'Familii', class: 'num', render: (c) => fmtNum(c.familii) },
+          { label: 'Au Premium acum', class: 'num', render: (c) => fmtNum(c.premium_acum) },
+        ],
+        r.carlige,
+      )));
+    const familii = card('👪 Ofertele Premium, pe familii', h('div', {},
+      h('p', { class: 'muted' }, 'Primele 100 de familii după interes (o apăsare cântărește cât trei vizualizări).'),
+      table(
+        [
+          { label: 'Părinte', render: (f) => h('div', {}, h('b', {}, f.name || '—'), h('div', { class: 'muted small' }, ascunde(f.email))) },
+          { label: 'Văzute', class: 'num', render: (f) => fmtNum(f.vazut) },
+          { label: 'Apăsate', class: 'num', render: (f) => fmtNum(f.apasat) },
+          { label: 'Unde', render: (f) => h('div', { class: 'muted small', style: { minWidth: '150px' } }, f.carlige.map((c) => SCURT_CARLIG[c] || c).join(' · ')) },
+          { label: 'Când', render: (f) => (f.prima === f.ultima ? fmtDate(f.prima) : `${fmtDate(f.prima)} – ${fmtDate(f.ultima)}`) },
+          { label: 'Acum', render: (f) => (f.premium ? '⭐ Premium' : f.plati ? '💳 a început plata' : 'Gratuit') },
+        ],
+        r.familii,
+        { empty: 'Nicio familie nu a văzut încă o ofertă în perioada aleasă.' },
+      )));
+    cont.replaceChildren(...pr, carlige, familii);
+  }
+  load().catch((e) => cont.replaceChildren(h('p', { class: 'muted' }, `Nu s-au putut încărca: ${e.message}`)));
+  return h('div', {},
+    pageHead('📊 Statistici de utilizare', { sub: 'Ce secțiuni se folosesc cel mai mult în fiecare produs și ce oferte Premium văd familiile. Fără nume de copii și fără ce face fiecare copil: doar numărări, păstrate 120 de zile.' }),
+    alege, cont);
 }

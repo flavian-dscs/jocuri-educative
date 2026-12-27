@@ -1,0 +1,153 @@
+// 🧸 „Împreună”: conținutul pentru cei mici, de citit de părinte cu copilul (în zona părintelui, după poarta lui).
+// Textele sunt gata, vocea lui Kooli vine după înregistrare: până atunci, părintele citește, iar copilul ascultă,
+// răspunde arătând cu degetul și face mișcarea. La 2–5 ani, ecranul e mai bun *împreună cu un adult*.
+// Conținutul: public/js/mici/continut/ (ideea zilei pe 8 săptămâni, povești, rutine, emoții, siguranță).
+import { h } from '../ui.js';
+
+const ZILE = ['Luni', 'Marți', 'Miercuri', 'Joi', 'Vineri'];
+const FILE = [['zi', '☀️ Ideea zilei'], ['povesti', '📖 Povești'], ['rutine', '🧼 Rutine'], ['emotii', '😊 Emoții'], ['siguranta', '🚦 Siguranță']];
+let CONTINUT = null;
+
+async function incarca() {
+  if (CONTINUT) return CONTINUT;
+  const [z1, z2, res, p3, p4] = await Promise.all([
+    import('./continut/ideea-zilei-1.mjs'), import('./continut/ideea-zilei-2.mjs'), import('./continut/rutine-emotii-siguranta.mjs'),
+    import('./continut/povesti-3-ani.mjs'), import('./continut/povesti-4-ani.mjs')]);
+  CONTINUT = { saptamani: [...z1.SAPTAMANI, ...z2.SAPTAMANI], rutine: res.RUTINE, emotii: res.EMOTII, siguranta: res.SIGURANTA, povesti: [...p3.POVESTI, ...p4.POVESTI] };
+  return CONTINUT;
+}
+
+/** Săptămâna de început: cea aleasă ultima dată sau, prima oară, cea a anotimpului (iarna, toamna), altfel prima. */
+function saptamanaImplicita(cheie, saptamani) {
+  const salvat = saptamani.findIndex((s) => s.id === localStorage.getItem(cheie));
+  if (salvat >= 0) return salvat;
+  const luna = new Date().getMonth() + 1;
+  const dupaAnotimp = [12, 1, 2].includes(luna) ? 'iarna' : [9, 10, 11].includes(luna) ? 'toamna' : null;
+  return Math.max(0, saptamani.findIndex((s) => s.id === dupaAnotimp));
+}
+const ziImplicita = () => { const z = new Date().getDay(); return z >= 1 && z <= 5 ? z : 'weekend'; };
+
+/** Pagina „Împreună”. arata(...copii) pune pagina pe ecran; inapoi() se întoarce la setări. */
+export async function impreuna({ arata, inapoi, copil }) {
+  arata(h('div', { class: 'm-setari' }, h('p', {}, 'Se încarcă…')));
+  let c;
+  try {
+    c = await incarca();
+  } catch {
+    return arata(h('div', { class: 'm-setari' }, h('p', { class: 'm-eroare' }, 'Nu s-a putut încărca. Verificați internetul.'), h('button', { class: 'm-link', type: 'button', onclick: inapoi }, '← Înapoi la setări')));
+  }
+  const cheie = `mici:impreuna:${copil.id}`;
+  const stare = { fila: 'zi', sapt: saptamanaImplicita(cheie, c.saptamani), zi: ziImplicita(), deschis: null };
+  const varsta = Number(copil.varsta) || 4;
+  const nume = copil.first_name;
+
+  const alegeri = (valori, actual, f, eticheta) => h('div', { class: 'm-alegeri' }, ...valori.map((v) =>
+    h('button', { class: `m-alege ${v === actual ? 'ales' : ''}`, type: 'button', 'aria-pressed': v === actual ? 'true' : 'false', onclick: () => f(v) }, eticheta(v))));
+  const sectiune = (titlu, ...x) => h('section', { class: 'm-set' }, titlu ? h('h2', {}, titlu) : null, ...x.filter(Boolean));
+  const cititi = (text) => h('p', { class: 'm-citeste' }, text);
+
+  /** O întrebare cu imagini: copilul arată, părintele atinge. Fără X roșu: „Mai încearcă!”, apoi răspunsul. */
+  function intrebare(q) {
+    if (!q?.variante?.length) return null;
+    let incercari = 0;
+    const raspuns = h('p', { class: 'm-mic', 'aria-live': 'polite' });
+    const butoane = q.variante.map((v, i) => h('button', { class: 'm-varianta-mica', type: 'button', 'aria-label': v.nume, onclick: (e) => {
+      if (i === q.corect) {
+        e.currentTarget.classList.add('bun');
+        raspuns.textContent = `Bravo! ${v.nume[0].toUpperCase()}${v.nume.slice(1)}.`;
+        butoane.forEach((b) => (b.disabled = true));
+        return;
+      }
+      incercari++;
+      raspuns.textContent = incercari >= 2 && q.indiciu ? `Mai încearcă! ${q.indiciu}` : 'Mai încearcă!';
+      if (incercari >= 3) butoane[q.corect].classList.add('arata');
+    } }, h('span', { class: 'm-emo-mic' }, v.emoji), h('span', {}, v.nume)));
+    return h('div', { class: 'm-intrebare-mica' }, cititi(q.intrebare), h('div', { class: 'm-variante-mici' }, ...butoane), raspuns);
+  }
+
+  function ideeaZilei() {
+    const s = c.saptamani[stare.sapt];
+    const z = stare.zi === 'weekend' ? null : s.zile[stare.zi - 1];
+    const eticheta = (i) => `${c.saptamani[i].emoji} ${c.saptamani[i].titlu}`;
+    const corp = [];
+    if (!z) {
+      corp.push(sectiune(`🏡 ${s.weekend.titlu}`, h('p', {}, s.weekend.cum), h('p', { class: 'm-mic' }, 'O joacă fără ecran, pentru weekend. De luni începe ziua întâi a săptămânii alese.')));
+    } else if (z.recapitulare) {
+      corp.push(sectiune(`${z.emoji} Vineri: ce am aflat săptămâna aceasta`, h('p', { class: 'm-idee' }, z.idee), h('p', { class: 'm-mic' }, 'Puneți-i întrebările de mai jos. Copilul arată cu degetul, dumneavoastră atingeți.'), ...z.intrebari.map(intrebare)));
+      corp.push(seara(z));
+    } else {
+      const mic = varsta <= 3 && z.mic?.length;
+      corp.push(sectiune(`${z.emoji} Ideea zilei`, h('p', { class: 'm-idee' }, z.idee), z.cuvant_nou ? h('p', { class: 'm-mic' }, `Cuvântul nou: „${z.cuvant_nou}”. Spuneți-l de trei ori, în propoziții diferite.`) : null));
+      corp.push(sectiune(`❓ ${z.de_ce.intrebare}`,
+        h('p', { class: 'm-mic' }, mic ? 'Pentru 3 ani, varianta scurtă. Citiți rar, cu pauze.' : 'Citiți rar, cu pauze. După „Ce crezi?”, așteptați răspunsul copilului.'),
+        ...(mic ? z.mic.map(cititi) : [cititi(z.de_ce.legatura), ...z.de_ce.explicatie.map(cititi), h('p', { class: 'm-citeste m-pauza' }, z.de_ce.pauza), cititi(z.de_ce.lumea_reala)])));
+      if (z.miscare) corp.push(sectiune('🎵 Mișcare (un minut)', h('p', {}, z.miscare)));
+      corp.push(sectiune('🧩 Joc', intrebare(z.joc)));
+      if (z.dimineata) corp.push(sectiune('🌅 Mâine dimineață', h('p', { class: 'm-mic' }, 'O întrebare scurtă, ca să-și amintească ideea de azi:'), intrebare(z.dimineata)));
+      corp.push(seara(z));
+    }
+    return [
+      sectiune('Săptămâna', alegeri(c.saptamani.map((_, i) => i), stare.sapt, (i) => { stare.sapt = i; localStorage.setItem(cheie, c.saptamani[i].id); deseneaza(); }, eticheta),
+        h('p', { class: 'm-mic' }, s.pentru_parinte), h('p', { class: 'm-mic' }, `Tema anuală a grădiniței: „${s.tema_anuala}”`),
+        alegeri([1, 2, 3, 4, 5, 'weekend'], stare.zi, (v) => { stare.zi = v; deseneaza(); }, (v) => (v === 'weekend' ? 'Weekend' : ZILE[v - 1]))),
+      ...corp,
+    ];
+  }
+  const seara = (z) => (z.seara ? sectiune('🌙 Seara, pentru dumneavoastră', h('p', {}, h('b', {}, 'Întrebați-l: '), z.seara.intreaba), h('p', {}, h('b', {}, 'Sfat: '), z.seara.sfat)) : null);
+
+  function povesti() {
+    const aVarstei = c.povesti.filter((p) => p.varsta === Math.min(4, Math.max(3, varsta)));
+    const p = aVarstei.find((x) => x.id === stare.deschis);
+    if (p) {
+      return [
+        h('button', { class: 'm-link', type: 'button', onclick: () => { stare.deschis = null; deseneaza(); } }, '← Toate poveștile'),
+        sectiune(`${p.emoji} ${p.titlu}`, h('p', { class: 'm-mic' }, `Ideea poveștii: ${p.idee}`), ...p.text.map(cititi)),
+        sectiune('După poveste', h('p', { class: 'm-mic' }, 'Întrebați-l, iar copilul arată răspunsul:'), ...p.intrebari.map(intrebare)),
+      ];
+    }
+    const sapt = Object.fromEntries(c.saptamani.map((s) => [s.id, `${s.emoji} ${s.titlu}`]));
+    return [
+      sectiune(null, h('p', {}, varsta >= 5 ? `Poveștile de aici sunt scrise pentru 4 ani; la ${varsta} ani le puteți citi și mai repede, cu întrebări în plus. Poveștile pentru 5–6 ani sunt în drumul zilei.` : `Povești scrise pentru ${Math.max(3, varsta)} ani, de citit cu voce tare (${varsta <= 3 ? '2–4' : '4–6'} minute). Fiecare merge cu o săptămână a ideii zilei.`)),
+      h('div', { class: 'm-lista-povesti' }, ...aVarstei.map((x) => h('button', { class: 'm-poveste-btn', type: 'button', onclick: () => { stare.deschis = x.id; deseneaza(); window.scrollTo(0, 0); } },
+        h('span', { class: 'm-emo-mic' }, x.emoji), h('span', {}, h('b', {}, x.titlu), h('br'), h('span', { class: 'm-mic' }, sapt[x.saptamana] || ''))))),
+    ];
+  }
+
+  function lista(elemente, detalii) {
+    const x = elemente.find((e) => e.id === stare.deschis);
+    if (x) return [h('button', { class: 'm-link', type: 'button', onclick: () => { stare.deschis = null; deseneaza(); } }, '← Înapoi la listă'), ...detalii(x)];
+    return [h('div', { class: 'm-lista-povesti' }, ...elemente.map((e) => h('button', { class: 'm-poveste-btn', type: 'button', onclick: () => { stare.deschis = e.id; deseneaza(); window.scrollTo(0, 0); } },
+      h('span', { class: 'm-emo-mic' }, e.emoji), h('span', {}, h('b', {}, e.titlu), h('br'), h('span', { class: 'm-mic' }, e.idee)))))];
+  }
+  const pasi = (titlu, l) => (l?.length ? sectiune(titlu, h('ol', { class: 'm-pasi' }, ...l.map((p) => h('li', {}, h('span', { class: 'm-emo-mic' }, p.emoji), ' ', p.text)))) : null);
+  const vers = (titlu, l) => (l?.length ? sectiune(titlu, h('p', { class: 'm-vers' }, l.join('\n')), h('p', { class: 'm-mic' }, 'Versuri scrise de noi; cântați-le pe ce melodie vă place.')) : null);
+  const ordine = (l) => (l?.length ? sectiune('🔢 În ordine (5–6 ani)', h('p', { class: 'm-mic' }, 'Arătați-i imaginile amestecate și rugați-l să spună ce vine întâi, apoi ce urmează.'), h('p', { class: 'm-ordine' }, l.join('  ➜  '))) : null);
+
+  const detaliiRutina = (x) => [
+    sectiune(`${x.emoji} ${x.titlu}`, h('p', { class: 'm-idee' }, x.idee), h('p', { class: 'm-mic' }, x.cand)),
+    pasi('👣 Pașii', x.pasi), vers('🎵 Cântecul', x.cantec), sectiune('🧩 Joc', intrebare(x.joc)), ordine(x.ordine), seara(x)];
+  const detaliiEmotie = (x) => [
+    sectiune(`${x.emoji} ${x.titlu}`, h('p', { class: 'm-idee' }, x.idee)),
+    x.recunoastem?.length ? sectiune('👀 Cum o recunoaștem', h('ul', {}, ...x.recunoastem.map((r) => h('li', {}, r)))) : null,
+    pasi('💡 Ce putem face', x.ce_facem), x.respiratie?.length ? pasi('🎈 Respirăm împreună', x.respiratie.map((t) => (typeof t === 'string' ? { emoji: '🫧', text: t } : t))) : null,
+    sectiune('🧩 Joc', intrebare(x.joc)), seara(x)];
+  const detaliiSiguranta = (x) => [
+    sectiune(`${x.emoji} ${x.titlu}`, h('p', { class: 'm-idee' }, x.idee), h('p', { class: 'm-mic' }, 'Vorbiți calm, fără să-l speriați: îi arătăm ce facem, nu de ce să-i fie frică.')),
+    pasi('✅ Așa e sigur', x.sigur), pasi('✋ Așa nu', x.nesigur), x.ce_spun ? sectiune('🗣️ Ce spune copilul', h('p', {}, x.ce_spun)) : null,
+    sectiune('🧩 Joc', intrebare(x.joc)), seara(x)];
+
+  function deseneaza() {
+    const corp = stare.fila === 'zi' ? ideeaZilei()
+      : stare.fila === 'povesti' ? povesti()
+        : stare.fila === 'rutine' ? lista(c.rutine, detaliiRutina)
+          : stare.fila === 'emotii' ? lista(c.emotii, detaliiEmotie)
+            : lista(c.siguranta, detaliiSiguranta);
+    arata(h('div', { class: 'm-setari m-impreuna' },
+      h('div', { class: 'm-rand-sus' }, h('button', { class: 'm-link', type: 'button', onclick: inapoi }, '← Înapoi la setări')),
+      h('h1', {}, `📚 Împreună cu ${nume}`),
+      h('p', { class: 'm-mic' }, `Citiți-i lui ${nume} cu voce tare: copilul ascultă, arată cu degetul și face mișcarea. În curând le va spune și Kooli, cu vocea lui.`),
+      alegeri(FILE.map(([k]) => k), stare.fila, (k) => { stare.fila = k; stare.deschis = null; deseneaza(); }, (k) => FILE.find((f) => f[0] === k)[1]),
+      ...corp.filter(Boolean)));
+  }
+  deseneaza();
+}

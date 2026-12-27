@@ -1,6 +1,6 @@
 // Funcționare fără internet: paginile, scripturile și jocurile deschise o dată (sau descărcate dinainte) rămân în cache.
 // Mereu întâi rețeaua (ca să vină ultima versiune), cache-ul doar când nu e conexiune. API-ul nu se pune în cache.
-const CACHE = 'jocuri-v134';
+const CACHE = 'jocuri-v135';
 // Imaginile și vocile (fișiere mari, care se schimbă rar) stau într-un cache separat, care NU se șterge la fiecare
 // versiune nouă: se arată imediat din cache și se verifică în fundal (dacă s-au schimbat, data viitoare vine cea nouă).
 const MEDIA = 'jocuri-media-v1';
@@ -59,7 +59,7 @@ self.addEventListener('fetch', (e) => {
     return;
   }
   // paginile separate (termeni, verificarea adeverințelor…) își păstrează cheia lor, ca să nu înlocuiască portalul
-  const separata = ['/termeni', '/confidentialitate', '/siguranta', '/despre', '/diploma', '/verifica', '/lectie-animata'].find((p) => url.pathname === p || url.pathname.startsWith(p + '/') || url.pathname === p + '.html');
+  const separata = ['/termeni', '/confidentialitate', '/siguranta', '/despre', '/diploma', '/verifica', '/lectie-animata', '/mici', '/gradinita', '/after-school'].find((p) => url.pathname === p || url.pathname.startsWith(p + '/') || url.pathname === p + '.html');
   const cheie = pagina && !url.pathname.startsWith('/games/') ? (separata ? `${separata}.html` : url.pathname.startsWith('/tema') ? '/tema.html' : url.pathname.startsWith('/familie') ? '/familie.html' : url.pathname.startsWith('/parinte/') ? '/parinte.html' : '/index.html') : req;
   // „no-cache”: întrebăm mereu serverul dacă s-a schimbat ceva, ca după o actualizare să vină imediat versiunea nouă
   e.respondWith(

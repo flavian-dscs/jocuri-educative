@@ -14,7 +14,7 @@ const MAX_TOTAL = 40 * 1024 * 1024; // toate clipurile din repo (istoria git e d
 
 test('fiecare clip are fișierul și articolul lui, iar fișierele sunt mici', () => {
   const idx = JSON.parse(fs.readFileSync(path.join(DOSAR, 'index.json'), 'utf8'));
-  const articole = new Map(manual.articole().map((a) => [a.id, a]));
+  const articole = new Map(manual.PRODUSE.flatMap((p) => manual.articole(p)).map((a) => [a.id, a])); // clipuri în toate cele trei manuale
   const intrari = Object.entries(idx.clipuri || {});
   assert.ok(intrari.length >= 1, 'index.json fără clipuri');
   let total = 0;

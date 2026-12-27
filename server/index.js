@@ -21,7 +21,8 @@ function fisiereOffline() {
         const url = '/' + path.relative(PUBLIC, p).split(path.sep).join('/');
         // fără voci (zeci de mii de mp3-uri, câțiva GB) și fără ce ține doar de aplicația familiei sau de teste
         // nici clipurile manualului (mari): se descarcă doar când omul apasă „▶️ Vezi clipul”
-        if (url === '/sw.js' || /\.(map|md|txt)$/.test(url) || /^\/(familie|parinte|tema|diploma|audio\/|js\/noapte\/|manual\/clipuri\/|_)/.test(url) || url.startsWith('/img/icon-')) continue;
+        // nici produsele grădiniței (/mici, /gradinita): școala nu primește nimic de la ele
+        if (url === '/sw.js' || /\.(map|md|txt)$/.test(url) || /^\/(familie|parinte|tema|diploma|mici|gradinita|after-school|css\/mici|css\/gradinita|css\/centru|js\/mici\/|js\/gradinita\/|js\/after-school\/|js\/centru\/|audio\/|js\/noapte\/|manual\/clipuri\/|_)/.test(url) || url.startsWith('/img/icon-')) continue;
         lista.push(url);
       }
     }
@@ -131,7 +132,17 @@ function createApp() {
   app.use('/api', exemplu.scoala); // are școala date de exemplu? (banda de pe paginile contabilității)
   app.use('/api/platform', require('./routes/platform'));
   app.use('/api/orgs', require('./routes/orgs'));
+  // 📊 statisticile de utilizare (server/statistici.js): secțiunile deschise și raportul pentru panoul platformei
+  const Stat = require('./statistici');
+  app.use('/api/familie', Stat.urmareste('familie'));
+  app.use('/api/gradinita', Stat.urmareste('gradinita'));
+  app.use('/api/after-school', Stat.urmareste('after_school'));
+  const statR = require('./routes/statistici');
+  app.use('/api', statR.pub);
+  app.use('/api/platform', statR.admin);
   app.use('/api/familie', require('./routes/familie').router); // aplicația pentru familii (cont de părinte)
+  app.use('/api/gradinita', require('./routes/gradinita')); // 🧸 portalul grădiniței (produs separat de școală)
+  app.use('/api/after-school', require('./routes/gradinita').faRuter('after_school')); // 🎒 after-school (același nucleu, alt produs)
   app.use('/api/demo', require('./routes/demo')); // școala demo pentru prezentări (doar administratorul platformei)
   const teme = require('./routes/homework');
   app.use('/api', teme.pub); // fără cont: tema (cu cod) și pagina părinților (cu link secret)
@@ -224,6 +235,10 @@ function createApp() {
   app.get(/^\/tema(\/[A-Za-z0-9-]{0,12})?\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'tema.html')));
   app.get(/^\/zi(\/p)?(\/[A-Za-z0-9_-]{0,40})?\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'tema.html')));
   app.get(/^\/parinte\/[A-Za-z0-9_-]{10,60}\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'parinte.html')));
+  // 🧸 produsele grădiniței au paginile lor (nu portalul școlii)
+  app.get(/^\/mici(\/.*)?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'mici.html')));
+  app.get(/^\/gradinita(\/[A-Za-z0-9_/-]*)?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'gradinita.html')));
+  app.get(/^\/after-school(\/[A-Za-z0-9_/-]*)?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'after-school.html')));
   // Aplicația web (portalul) se ocupă singură de adrese ca /scoli/3
   // un fișier care nu există (are extensie: .txt, .xml, .php…) primește 404 adevărat, nu pagina aplicației
   app.get(/\.[a-z0-9]{2,5}$/i, (_req, res) => res.status(404).type('text/plain').send('Pagina nu există.'));
@@ -280,6 +295,7 @@ if (require.main === module) {
   setInterval(() => { try { N.mementouriPremium(); } catch (e) { console.error('Mementouri Premium:', e.message); } }, 30 * 60e3).unref();
   require('./cp-exercitii').incarca(); // întrebările de la pregătitoare (Mina, traseul, concursul)
   require('./lectii-animate').incarca(); // titlurile lecțiilor animate, pentru mesaje și raport
+  setInterval(() => { try { require('./statistici').curata(); } catch (e) { console.error('Statistici:', e.message); } }, 12 * 3600e3).unref(); // 📊 mai vechi de 120 de zile
   setInterval(() => require('./comunitate').incheie(), 30 * 60e3).unref(); // liga: încheie săptămâna trecută
   setInterval(() => require('./push').mementouri().catch((e) => console.error('Memento:', e.message)), 10 * 60e3).unref();
 }

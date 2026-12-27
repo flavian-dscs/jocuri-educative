@@ -42,9 +42,16 @@ curata();
 const fara = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const STOP = new Set('care este sunt pentru cum unde cand cine ceva mai foarte poate pot vreau vrea aveti aveți avem asta acest aceasta acolo daca dacă sau prin din dar despre fara fără atunci trebuie face fac facem sa să si și la de pe cu ce nu un o al ale lui lor mea meu mele mei ma mă eu tu el ea noi voi'.split(' ').map(fara));
 const cuvinte = (s) => fara(s).split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !STOP.has(w)).map((w) => w.slice(0, 5));
-let CUNOSTINTE = null;
-function cunostinte() {
-  if (CUNOSTINTE) return CUNOSTINTE;
+const CUNOSTINTE = new Map();
+// 📘 fiecare public are manualul lui (școala, acasă); vizitatorul încă alege, deci le primește pe amândouă
+const MANUALE = {
+  scoala: [['scoala', 'Manualul aplicației (pentru școli)']],
+  familie: [['familie', 'Manualul aplicației pentru acasă (părinți)']],
+  vizitator: [['scoala', 'Manualul aplicației (pentru școli)'], ['familie', 'Manualul aplicației pentru acasă (părinți)']],
+};
+function cunostinte(publicul = 'scoala') {
+  if (!MANUALE[publicul]) publicul = 'vizitator';
+  if (CUNOSTINTE.has(publicul)) return CUNOSTINTE.get(publicul);
   const text = fs.readFileSync(path.join(__dirname, 'date', 'asistent.md'), 'utf8');
   const sectiuni = text.split(/^## /m).slice(1).map((b) => {
     const [titlu, ...rest] = b.split('\n');
@@ -52,15 +59,17 @@ function cunostinte() {
     return { titlu: titlu.trim(), text: corp, cheiTitlu: new Set(cuvinte(titlu)), chei: new Set(cuvinte(corp)) };
   });
   // pentru AI: ghidul lui Kooli + manualul aplicației (pașii exacți de pe fiecare pagină)
-  CUNOSTINTE = { tot: `${text.slice(text.indexOf('\n## ') + 1)}\n\n# Manualul aplicației (pentru școli)\n\n${manual.caCunostinte()}`, sectiuni };
-  return CUNOSTINTE;
+  const manuale = MANUALE[publicul].map(([produs, titlu]) => `# ${titlu}\n\n${manual.caCunostinte(produs)}`).join('\n\n');
+  const c = { tot: `${text.slice(text.indexOf('\n## ') + 1)}\n\n${manuale}`, sectiuni };
+  CUNOSTINTE.set(publicul, c);
+  return c;
 }
 
 /** Chatbotul clasic: secțiunea cu cele mai multe cuvinte comune (titlul contează de trei ori). */
 // cereri pe care Kooli clasic nu le poate face (poezii, compuneri, rezolvări): spune direct, nu dă un articol la întâmplare
 const CERERE_CREATIVA = /(^|[^a-zăâîșț])(scrie[- ]?mi|scrieți[- ]?mi|compune[- ]?mi|o compunere|o poezie|poezie despre|tradu[- ]?mi|deseneaz[aă][- ]?mi|spune[- ]?mi o glum[aă]|un banc)([^a-zăâîșț]|$)/i;
 
-function raspunsClasic(intrebare, { manual: cuManual = true, rol = null } = {}) {
+function raspunsClasic(intrebare, { manual: cuManual = true, rol = null, produs = 'scoala' } = {}) {
   const q = cuvinte(intrebare);
   if (!q.length || /^(salut|buna|bună|hei|hello|neata)\b/i.test(fara(intrebare).trim())) {
     return { text: 'Bună! Sunt Kooli. Vă pot răspunde la întrebări despre sKOOLplay: cum folosiți lecțiile și jocurile la clasă, perioada gratuită pentru școli, contul de acasă și Premium. Ce doriți să aflați?', titlu: null };
@@ -76,7 +85,7 @@ function raspunsClasic(intrebare, { manual: cuManual = true, rol = null } = {}) 
     if (!best || scor > best.scor) best = { scor, s };
   }
   // 📘 pentru școli: articolul din manual, dacă se potrivește clar mai bine decât ghidul general
-  const art = cuManual ? manual.cauta(intrebare, 1, { rol })[0] : null;
+  const art = cuManual ? manual.cauta(intrebare, 1, { rol, produs })[0] : null;
   if (art && (!best || art.scor >= best.scor * 1.5 || best.scor < 2)) return { text: manual.caText(art.articol), titlu: art.articol.titlu };
   if (!best || best.scor < 2) return { text: `Nu sunt sigur că am înțeles întrebarea. O puteți scrie altfel (de exemplu „Cum adaug elevii?”), sau ne scrieți la ${CONTACT} și vă răspunde cineva din echipă.`, titlu: null };
   return { text: best.s.text, titlu: best.s.titlu };
@@ -126,7 +135,7 @@ function contor(cheie, max) {
 // câte cereri la Claude, cel mult, pentru un răspuns (cu uneltele): ultima e fără unelte, ca să vină sigur textul
 const MAX_PASI = 4;
 
-async function raspunsAI(mesaje, cine) {
+async function raspunsAI(mesaje, cine, publicul = 'scoala') {
   const cl = client();
   if (!cl || !contor('ai', LIMITA_AI_ZI)) return null;
   const K = await catalog.construieste();
@@ -137,7 +146,7 @@ async function raspunsAI(mesaje, cine) {
     output_config: { effort: 'low' },
     tools: catalog.UNELTE,
     system: [
-      { type: 'text', text: `${SISTEM}${cunostinte().tot}\n\n${K.rezumat}`, cache_control: { type: 'ephemeral' } },
+      { type: 'text', text: `${SISTEM}${cunostinte(publicul).tot}\n\n${K.rezumat}`, cache_control: { type: 'ephemeral' } },
       { type: 'text', text: `Vorbești acum cu ${cine}.` },
     ],
   };
@@ -206,7 +215,7 @@ pub.post('/asistent', async (req, res) => {
   let raspuns = null;
   let sursa = 'ai';
   try {
-    raspuns = await raspunsAI(mesaje, cine);
+    raspuns = await raspunsAI(mesaje, cine, publicul);
   } catch (e) {
     console.error('Asistent: AI indisponibil.', e?.status || '', e?.message || e);
   }
@@ -214,7 +223,7 @@ pub.post('/asistent', async (req, res) => {
   const rolScoala = req.user && publicul === 'scoala' ? one("SELECT role FROM org_members WHERE user_id = ? AND active = 1 ORDER BY org_id LIMIT 1", req.user.id)?.role : null;
   if (!raspuns) {
     await catalog.construieste().catch((e) => console.error('Catalogul lui Kooli nu s-a putut face:', e?.message || e));
-    ({ text: raspuns, titlu } = raspunsClasic(intrebare, { manual: publicul === 'scoala', rol: rolScoala || null }));
+    ({ text: raspuns, titlu } = raspunsClasic(intrebare, { manual: publicul !== 'vizitator', produs: publicul === 'familie' ? 'familie' : 'scoala', rol: rolScoala || null }));
     sursa = 'clasic';
   }
   const r = run('INSERT INTO asistent_intrebari (user_id, public, intrebare, raspuns, sursa) VALUES (?, ?, ?, ?, ?)', req.user?.id ?? null, publicul, intrebare, raspuns, sursa);

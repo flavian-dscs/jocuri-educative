@@ -18,6 +18,7 @@ const { className } = require('../domain');
 const Pr = require('../promisiune');
 const LA = require('../lectii-animate');
 const SC = require('../setari-copil');
+const Produse = require('../produse');
 const TB = require('../timp-bonus');
 const TS = require('../test-saptamana');
 
@@ -273,6 +274,8 @@ function copilOut(s) {
     xp: s.xp,
     coins: s.coins,
     grade: F.gradeOf(s),
+    nivel: Produse.esteMic(s) ? 'gradinita' : null, // 🧸 Acasă 3–6 ani (pagina /mici)
+    varsta: Produse.esteMic(s) ? s.varsta : null,
     clasa: cls ? `${className(cls)} · ${one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name || ''}` : null,
     ramas: F.ramas(s.id),
     limita_sec: F.limitaSec(s.id), // limita efectivă pe zi (null = fără limită)
@@ -287,6 +290,8 @@ function copilOut(s) {
     en_de_corectat: require('../en-acasa').clasaEn(s) ? require('../en-acasa').deCorectat(s.id) : null,
     // 🏫 legătura cu școala (anunțuri, mesaje, cereri): doar pentru copiii dintr-o clasă, în zona părintelui
     scoala: cls && s.parent_token ? { pagina: `/parinte/${s.parent_token}#scoala`, noi: require('./legatura').noiFamilie(s) } : null,
+    // 🎒 centrele (after-school) de care e legat copilul: raportul de seară și pagina centrului, în zona părintelui
+    centre: require('../centru-cod').pentruCopil(s.id),
   };
 }
 router.get('/eu', (req, res) => {
@@ -294,24 +299,28 @@ router.get('/eu', (req, res) => {
   const p = req.parinte;
   const copii = all('SELECT s.*, f.memento_ora FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ? AND s.active = 1 ORDER BY f.created_at', p.id);
   res.json({
-    parinte: { name: p.name, email: p.email, premium: F.premium(p.id), premium_until: p.premium_until, are_pin: !!p.pin_hash, are_parola: !!p.password_hash, email_pref: p.email_pref, push_lectii: !!p.push_lectii, telefoane: P.abonamente(p.id), plan: Pl.stare(p) },
+    parinte: { name: p.name, email: p.email, premium: F.premium(p.id), premium_until: p.premium_until, are_pin: !!p.pin_hash, are_parola: !!p.password_hash, email_pref: p.email_pref, push_lectii: !!p.push_lectii, telefoane: P.abonamente(p.id), plan: { ...Pl.stare(p), cod_centru: Produse.pornit('after_school') } },
     necitite: N.necitite(p.id),
     cereri_prieteni: C.cereriNoi(p.id),
     zona: zonaDeschisa(p),
     copii: copii.map(copilOut),
     limita: F.LIMITA_SEC,
     google: googleConfigurat(),
+    mici: Produse.pornit('acasa_mici'), // 🧸 se poate adăuga un copil de 3–6 ani
   });
 });
 
 router.post('/copii', (req, res) => {
   const p = zonaParinte(req);
   if (one('SELECT COUNT(*) AS n FROM family_children WHERE parent_id = ?', p.id).n >= 8) throw new HttpError(400, 'Puteți avea cel mult 8 copii în cont.');
-  const s = F.copilNou(p.id, {
-    first_name: str(req.body?.first_name, 'Prenumele', { max: 40 }),
-    grade: int(req.body?.grade, 'Clasa', { min: 0, max: 4 }),
-    gender: oneOf(req.body?.gender, 'Fată sau băiat', ['F', 'M']),
-  });
+  const first_name = str(req.body?.first_name, 'Prenumele', { max: 40 });
+  const gender = oneOf(req.body?.gender, 'Fată sau băiat', ['F', 'M']);
+  // 🧸 3–6 ani: părintele alege vârsta (Acasă 3–6 ani, doar cât e pornit); altfel clasa, ca până acum
+  const mic = req.body?.varsta != null && req.body?.varsta !== '';
+  if (mic && !Produse.pornit('acasa_mici')) throw new HttpError(400, 'Varianta pentru 3–6 ani nu este deschisă încă.');
+  const s = mic
+    ? F.copilNou(p.id, { first_name, gender, grade: 0, varsta: oneOf(Number(req.body.varsta), 'Vârsta', Produse.VARSTE) })
+    : F.copilNou(p.id, { first_name, gender, grade: int(req.body?.grade, 'Clasa', { min: 0, max: 4 }) });
   res.status(201).json({ copil: copilOut(s) });
 });
 
@@ -339,6 +348,15 @@ router.post('/copii/:id/leaga', (req, res) => {
   if (org?.type !== 'familie') throw new HttpError(400, 'Acest copil este deja legat de o clasă.');
   F.unesteCopii(s, scoala);
   res.json({ copil: copilOut(one('SELECT * FROM students WHERE id = ?', scoala.id)), unit: true });
+});
+
+/** 🎒 Legătura cu after-school-ul: linkul copilului de la centru (de pe bilet). Prima dată aduce și zilele de Premium ale centrului. */
+router.post('/copii/:id/leaga-centru', (req, res) => {
+  const p = zonaParinte(req);
+  const r = require('../centru-cod').leaga(p, req.params.id, req.body || {}, F.copilNou);
+  if (req.body?.doar_verifica) return res.json(r);
+  if (r.premium) require('../statistici').premium(p.id, 'centru_cod', 'apasat');
+  res.status(req.params.id === 'nou' ? 201 : 200).json({ ...r, copil: copilOut(one('SELECT * FROM students WHERE id = ?', r.student_id)) });
 });
 
 // ---------- drumul ----------
@@ -620,6 +638,7 @@ router.post('/copii/:id/desene', (req, res) => {
   const model = Boolean(bani && mod !== 'intrebari' && parte >= 0.9 && caModelul >= 0.7 && iesit < 0.3);
   if (model) bani += 1;
   bani = Math.max(0, Math.min(bani, B.max_zi - azi.bani));
+  if (Produse.esteMic(s)) bani = 0; // 🧸 cei mici nu primesc bănuți: pictura se păstrează doar în galerie
   run('INSERT INTO atelier_bani (student_id, zi, bani, picturi) VALUES (?, ?, ?, 1) ON CONFLICT (student_id, zi) DO UPDATE SET bani = bani + excluded.bani, picturi = picturi + 1', s.id, zi, bani);
   if (bani) run('UPDATE students SET coins = coins + ? WHERE id = ?', bani, s.id);
   const nr = one('SELECT COUNT(*) AS n FROM student_desene WHERE student_id = ?', s.id).n;
@@ -816,12 +835,26 @@ router.post('/plan/proba', (req, res) => {
   if (!pana) throw new HttpError(409, 'Ați folosit deja cele 7 zile gratuite.');
   res.json({ premium_until: pana });
 });
+// 🎒 codul primit de la un centru (after-school): zile de Premium, o singură dată pe familie, fără card
+router.post('/plan/cod', (req, res) => {
+  const p = zonaParinte(req);
+  const r = require('../centru-cod').aplica(p, req.body?.cod);
+  require('../statistici').premium(p.id, 'centru_cod', 'apasat');
+  res.json(r);
+});
 router.post('/plan/plata', async (req, res) => {
   const p = zonaParinte(req);
   const plan = oneOf(req.body?.plan, 'Planul', ['luna', 'an']);
+  require('../statistici').premium(p.id, 'plata', 'apasat');
   if (!Pl.configurat()) throw new HttpError(503, 'Plata online va fi disponibilă în curând.');
   if (Pl.stare(p).abonament) throw new HttpError(409, 'Aveți deja un abonament activ. Îl puteți schimba din „Gestionează abonamentul”.');
   res.json({ url: await Pl.pornestePlata(p, plan) });
+});
+// 📊 o ofertă Premium văzută sau apăsată (pentru statisticile platformei; doar locurile din lista server/statistici.js)
+router.post('/stat/premium', (req, res) => {
+  const p = cont(req);
+  if (p.premium_until && p.premium_until > new Date().toISOString()) return res.json({ ok: false }); // are deja Premium
+  res.json({ ok: require('../statistici').premium(p.id, String(req.body?.carlig || ''), req.body?.ce === 'apasat' ? 'apasat' : 'vazut') });
 });
 router.post('/plan/portal', async (req, res) => {
   const p = zonaParinte(req);
@@ -1037,6 +1070,48 @@ router.post('/copii/:id/joc/timp', (req, res) => {
   // la Premium timpul se numără doar când părintele a pus o limită pe zi (altfel nu e nicio limită)
   if (!F.premiumCopil(s.id) || SC.alese(s.id).limita_min != null) F.adaugaTimp(s.id, sec);
   res.json({ ramas: F.ramas(s.id) });
+});
+
+// ---------- 🧸 Acasă 3–6 ani (pagina /mici): minutele, setările, povestea de noapte (server/mici.js) ----------
+const M = require('../mici');
+function copilMic(req, p) {
+  const s = copilul(req, p);
+  if (!Produse.esteMic(s)) throw new HttpError(400, 'Acest profil nu este pentru grădiniță.');
+  return s;
+}
+const deschisMici = () => {
+  if (!Produse.pornit('acasa_mici')) throw new HttpError(403, 'Varianta pentru 3–6 ani nu este deschisă încă.');
+};
+router.get('/copii/:id/mici', (req, res) => res.json(M.stare(copilMic(req))));
+router.post('/copii/:id/mici/timp', (req, res) => {
+  deschisMici();
+  const s = copilMic(req);
+  const acum = Date.now();
+  const ultim = ultimPuls.get(s.id);
+  let sec = Math.max(0, Math.min(30, Number(req.body?.sec) || 0));
+  if (ultim) sec = Math.min(sec, Math.round((acum - ultim) / 1000) + 2);
+  ultimPuls.set(s.id, acum);
+  if (sec > 0) (F.ziActiva(s.id), F.adaugaTimp(s.id, sec)); // la cei mici, timpul se numără mereu (și cu Premium)
+  res.json({ ramas: M.ramas(s.id) });
+});
+router.put('/copii/:id/mici/setari', (req, res) => {
+  const p = zonaParinte(req); // setările le schimbă doar părintele (cu PIN)
+  const s = copilMic(req, p);
+  try {
+    M.salveazaSetari(s, req.body || {});
+  } catch (e) {
+    throw new HttpError(e.status || 400, e.message);
+  }
+  res.json(M.stare(copilMic(req, p)));
+});
+router.post('/copii/:id/mici/noapte', (req, res) => {
+  deschisMici();
+  const s = copilMic(req);
+  const poveste = str(req.body?.poveste, 'Povestea', { max: 40 });
+  const n = M.ascultaNoapte(s.id, poveste);
+  if (!n.poate && n.motiv !== 'oprita') require('../statistici').premium(req.parinte?.id, 'mici_noapte'); // o limită a planului gratuit, atinsă
+  if (!n.poate) throw new HttpError(403, n.motiv === 'oprita' ? 'Povestea de noapte este oprită din setări.' : 'Povestea de noapte din această săptămână a fost ascultată.');
+  res.json({ noapte: n });
 });
 
 // ---------- Lumea Cuburilor ----------

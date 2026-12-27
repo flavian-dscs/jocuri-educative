@@ -1011,4 +1011,18 @@ export default [
       'Elevul scos nu mai apare în clasă și nici în jocuri, dar istoricul lui se păstrează.',
     ],
   },
+  {
+    id: 'elevi-ajutor-parinti',
+    titlu: 'Unde găsesc părinții ajutorul pentru aplicația de acasă?',
+    roluri: ['profesor', 'director'],
+    pagini: ['/clasa/:id/legatura'],
+    cuvinte: 'parinti parinte familie acasa aplicatia pentru acasa ajutor manual premium cont cum fac intrebari parintilor',
+    pasi: [
+      'Spuneți-le părinților să deschidă aplicația pentru acasă (adresa /familie) și să apese „📘 Cum încep?” pe ecranul de intrare sau, după ce au cont, „📘 Ajutor” în zona părintelui.',
+    ],
+    note: [
+      'Manualul acesta este doar pentru școală. Părinții au manualul lor, în aplicația pentru acasă: cont, PIN, timpul pe zi, Premium, prietenii copilului, legătura cu clasa. Acolo îl pot întreba și pe Kooli.',
+      'Grădinițele au și ele manualul lor, în portalul grădiniței, la „❔ Cum fac?”.',
+    ],
+  },
 ];

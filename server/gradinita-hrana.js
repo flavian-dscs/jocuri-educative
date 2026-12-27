@@ -1,0 +1,382 @@
+'use strict';
+// 🍲 Hrana la grădiniță: porțiile pentru mâine, contribuția părinților pe lună (cu reportul zilelor absente) și
+// „💰 Cât aveți de plată” pe pagina părintelui.
+//
+// Toate sunt TABELE DE LUCRU. Regulile le pune grădinița, după hotărârea consiliului de administrație: tariful pe zi
+// (pe program), ce absențe se reportează (doar cele anunțate, toate sau niciuna), ora până la care se anunță absența,
+// zilele libere și scutirile. Luna o închide contabilul (sau directorul): abia atunci suma ajunge la părinte.
+// Noi nu emitem chitanțe, nu încasăm bani și nu trimitem nimic la primărie.
+//
+// Calculul (contribuția se plătește în avans, pe luna care începe):
+//   de plată în luna L = zilele de grădiniță din L × tariful − zilele absente din L-1 (după regulă) × tariful lui L-1,
+//   apoi scutirea (procent, pusă de grădiniță). Un rezultat negativ rămâne în favoarea familiei.
+// 🏡 La grădinița privată (organizations.privat) se adună și taxa lunară a programului: (masa − report + taxa) × (100 − reducere) %.
+//   La stat taxa e 0, deci calculul nu se schimbă.
+const { all, one, run, tx } = require('./db');
+const { db } = require('./db');
+const { HttpError } = require('./auth');
+const G = require('./gradinita');
+
+db.exec(`
+CREATE TABLE IF NOT EXISTS gr_hrana_setari (
+  org_id           INTEGER PRIMARY KEY REFERENCES organizations(id) ON DELETE CASCADE,
+  tarif_normal     INTEGER NOT NULL DEFAULT 0,
+  tarif_prelungit  INTEGER NOT NULL DEFAULT 0,
+  tarif_saptamanal INTEGER NOT NULL DEFAULT 0,
+  report           TEXT NOT NULL DEFAULT 'anuntate' CHECK (report IN ('anuntate','toate','niciuna')),
+  ora_limita       TEXT NOT NULL DEFAULT '09:00',
+  nota             TEXT NOT NULL DEFAULT '',
+  actualizat_de    INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  actualizat_la    TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE TABLE IF NOT EXISTS gr_zile_libere (
+  org_id INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  zi     TEXT NOT NULL,
+  motiv  TEXT NOT NULL DEFAULT '',
+  PRIMARY KEY (org_id, zi)
+);
+CREATE TABLE IF NOT EXISTS gr_hrana_copil (
+  copil_id INTEGER PRIMARY KEY REFERENCES gr_copii(id) ON DELETE CASCADE,
+  scutire  INTEGER NOT NULL DEFAULT 0 CHECK (scutire BETWEEN 0 AND 100),
+  nota     TEXT NOT NULL DEFAULT ''
+);
+CREATE TABLE IF NOT EXISTS gr_hrana_corectie (
+  org_id   INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  luna     TEXT NOT NULL,
+  copil_id INTEGER NOT NULL REFERENCES gr_copii(id) ON DELETE CASCADE,
+  zile     INTEGER NOT NULL,
+  nota     TEXT NOT NULL DEFAULT '',
+  PRIMARY KEY (luna, copil_id)
+);
+CREATE TABLE IF NOT EXISTS gr_hrana_luna (
+  org_id    INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  luna      TEXT NOT NULL,
+  nota      TEXT NOT NULL DEFAULT '',
+  inchis_de INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  inchis_la TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (org_id, luna)
+);
+CREATE TABLE IF NOT EXISTS gr_hrana_plata (
+  org_id      INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  luna        TEXT NOT NULL,
+  copil_id    INTEGER NOT NULL REFERENCES gr_copii(id) ON DELETE CASCADE,
+  grupa       TEXT NOT NULL DEFAULT '',
+  copil       TEXT NOT NULL DEFAULT '',
+  zile        INTEGER NOT NULL,
+  tarif       INTEGER NOT NULL,
+  brut        INTEGER NOT NULL,
+  report_zile INTEGER NOT NULL DEFAULT 0,
+  report_bani INTEGER NOT NULL DEFAULT 0,
+  scutire     INTEGER NOT NULL DEFAULT 0,
+  de_plata    INTEGER NOT NULL,
+  platit_la   TEXT,
+  PRIMARY KEY (luna, copil_id)
+);
+CREATE INDEX IF NOT EXISTS idx_gr_hrana_plata ON gr_hrana_plata(org_id, luna);
+`);
+
+// 🏡 taxa lunară (doar la grădinița privată), pe program, în bani
+for (const [t, c] of [['gr_hrana_setari', 'taxa_normal'], ['gr_hrana_setari', 'taxa_prelungit'], ['gr_hrana_setari', 'taxa_saptamanal'], ['gr_hrana_plata', 'taxa']]) {
+  if (!db.prepare(`PRAGMA table_info(${t})`).all().some((x) => x.name === c)) db.exec(`ALTER TABLE ${t} ADD COLUMN ${c} INTEGER NOT NULL DEFAULT 0`);
+}
+
+const REGULI_REPORT = {
+  anuntate: 'Se reportează zilele de absență anunțate de familie la timp (cererea de absență sau de învoire).',
+  toate: 'Se reportează toate zilele de absență.',
+  niciuna: 'Zilele de absență nu se reportează.',
+};
+const PROGRAM_TARIF = { normal: 'tarif_normal', prelungit: 'tarif_prelungit', saptamanal: 'tarif_saptamanal' };
+const PROGRAM_TAXA = { normal: 'taxa_normal', prelungit: 'taxa_prelungit', saptamanal: 'taxa_saptamanal' };
+
+// ---------------------------------------------------------------- unelte
+const eLuna = (l) => /^\d{4}-(0[1-9]|1[0-2])$/.test(String(l || ''));
+const lunaDin = (zi) => zi.slice(0, 7);
+function lunaPlus(luna, n) {
+  const [a, l] = luna.split('-').map(Number);
+  const d = new Date(Date.UTC(a, l - 1 + n, 1));
+  return d.toISOString().slice(0, 7);
+}
+const ultimaZi = (luna) => G.ziPlus(`${lunaPlus(luna, 1)}-01`, -1);
+const eWeekend = (zi) => [0, 6].includes(new Date(`${zi}T12:00:00Z`).getUTCDay());
+/** „2026-12-27 10:15” la ora României, dintr-un datetime SQLite (UTC). */
+function oraRo(utc) {
+  const d = new Date(`${String(utc).replace(' ', 'T')}Z`);
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(d).map((x) => [x.type, x.value]));
+  return `${p.year}-${p.month}-${p.day} ${p.hour}:${p.minute}`;
+}
+const lei = (bani) => Math.round(Number(bani) || 0);
+/** Un preț scris de om („18,50”, „18.5”, „18”) în bani; null dacă nu e un preț. */
+function bani(v) {
+  const s = String(v ?? '').trim().replace(/\s/g, '').replace(',', '.');
+  if (!/^\d{1,4}(\.\d{1,2})?$/.test(s)) return null;
+  return Math.round(Number(s) * 100);
+}
+
+/** O sumă lunară: „1.800” și „1 800” sunt 1.800 lei (punctul desparte miile), „1800,50” are bani. */
+function baniMari(v) {
+  const t = String(v ?? '').trim().replace(/\s/g, '');
+  return /^\d{1,3}(\.\d{3})+(,\d{1,2})?$/.test(t) ? bani(t.replace(/\./g, '')) : bani(t);
+}
+
+// ---------------------------------------------------------------- setările
+function setari(orgId) {
+  const s = one('SELECT * FROM gr_hrana_setari WHERE org_id = ?', orgId);
+  return {
+    tarif_normal: s?.tarif_normal || 0, tarif_prelungit: s?.tarif_prelungit || 0, tarif_saptamanal: s?.tarif_saptamanal || 0,
+    taxa_normal: s?.taxa_normal || 0, taxa_prelungit: s?.taxa_prelungit || 0, taxa_saptamanal: s?.taxa_saptamanal || 0,
+    report: s?.report || 'anuntate', ora_limita: s?.ora_limita || '09:00', nota: s?.nota || '', salvate: !!s,
+  };
+}
+function salveazaSetari(user, orgId, b) {
+  const v = {};
+  for (const k of Object.values(PROGRAM_TARIF)) {
+    const x = b[k] === '' || b[k] == null ? 0 : bani(b[k]);
+    if (x == null || x > 20000) throw new HttpError(400, 'Scrieți tariful pe zi în lei (de exemplu 18,50).');
+    v[k] = x;
+  }
+  for (const k of Object.values(PROGRAM_TAXA)) { // la stat câmpurile nu apar: rămân 0
+    const x = b[k] === '' || b[k] == null ? 0 : baniMari(b[k]);
+    if (x == null) throw new HttpError(400, 'Scrieți taxa lunară în lei (de exemplu 1.800 sau 1800).');
+    v[k] = x;
+  }
+  const report = REGULI_REPORT[b.report] ? b.report : 'anuntate';
+  const ora = /^([01]\d|2[0-3]):[0-5]\d$/.test(String(b.ora_limita || '')) ? b.ora_limita : '09:00';
+  run(`INSERT INTO gr_hrana_setari (org_id, tarif_normal, tarif_prelungit, tarif_saptamanal, report, ora_limita, nota, actualizat_de, actualizat_la)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, datetime('now'))
+       ON CONFLICT (org_id) DO UPDATE SET tarif_normal = excluded.tarif_normal, tarif_prelungit = excluded.tarif_prelungit,
+         tarif_saptamanal = excluded.tarif_saptamanal, report = excluded.report, ora_limita = excluded.ora_limita, nota = excluded.nota,
+         actualizat_de = excluded.actualizat_de, actualizat_la = excluded.actualizat_la`,
+  orgId, v.tarif_normal, v.tarif_prelungit, v.tarif_saptamanal, report, ora, G.curat(b.nota, 300), user.id);
+  run('UPDATE gr_hrana_setari SET taxa_normal = ?, taxa_prelungit = ?, taxa_saptamanal = ? WHERE org_id = ?', v.taxa_normal, v.taxa_prelungit, v.taxa_saptamanal, orgId);
+  return setari(orgId);
+}
+
+// ---------------------------------------------------------------- zilele libere (vacanțe, sărbători, închideri)
+const zileLibere = (orgId, de, pana) => new Map(all('SELECT zi, motiv FROM gr_zile_libere WHERE org_id = ? AND zi BETWEEN ? AND ? ORDER BY zi', orgId, de, pana).map((r) => [r.zi, r.motiv]));
+function salveazaZiLibera(orgId, b) {
+  const de = b.de || b.zi;
+  const pana = b.pana || de;
+  if (!G.eData(de) || !G.eData(pana) || pana < de) throw new HttpError(400, 'Alegeți ziua (sau perioada).');
+  const zile = [];
+  for (let d = de; d <= pana && zile.length < 120; d = G.ziPlus(d, 1)) if (!eWeekend(d)) zile.push(d);
+  if (b.sterge) for (const z of zile) run('DELETE FROM gr_zile_libere WHERE org_id = ? AND zi = ?', orgId, z);
+  else for (const z of zile) run('INSERT INTO gr_zile_libere (org_id, zi, motiv) VALUES (?, ?, ?) ON CONFLICT (org_id, zi) DO UPDATE SET motiv = excluded.motiv', orgId, z, G.nume1(b.motiv, 80));
+  return zile.length;
+}
+/** Zilele de grădiniță din lună: luni–vineri, fără zilele libere puse de grădiniță. */
+function zileGradinita(orgId, luna) {
+  const de = `${luna}-01`;
+  const pana = ultimaZi(luna);
+  const libere = zileLibere(orgId, de, pana);
+  const z = [];
+  for (let d = de; d <= pana; d = G.ziPlus(d, 1)) if (!eWeekend(d) && !libere.has(d)) z.push(d);
+  return { zile: z, libere: [...libere].map(([zi, motiv]) => ({ zi, motiv })) };
+}
+/** Următoarea zi de grădiniță după ziua dată (sare peste weekend și zilele libere). */
+function urmatoareaZi(orgId, zi) {
+  let d = G.ziPlus(zi, 1);
+  for (let i = 0; i < 30; i++, d = G.ziPlus(d, 1)) if (!eWeekend(d) && !one('SELECT 1 AS x FROM gr_zile_libere WHERE org_id = ? AND zi = ?', orgId, d)) return d;
+  return d;
+}
+
+// ---------------------------------------------------------------- absențele anunțate
+/** Cererile de absență/învoire (nerespinse) care acoperă ziua: copil → ora la care a fost trimisă cererea. */
+function absenteAnuntate(orgId, zi) {
+  const r = all("SELECT copil_id, created_at FROM gr_cereri WHERE org_id = ? AND tip IN ('absenta','invoire') AND stare != 'respinsa' AND de <= ? AND pana >= ? ORDER BY created_at", orgId, zi, zi);
+  const m = new Map();
+  for (const x of r) if (!m.has(x.copil_id)) m.set(x.copil_id, x.created_at);
+  return m;
+}
+
+// ---------------------------------------------------------------- 🍲 porțiile pentru mâine
+/**
+ * Câte porții se gătesc într-o zi: copiii înscriși în fiecare grupă, minus absențele anunțate până acum.
+ * Alergiile apar ca numărări („fără lapte: 2”); numele copiilor le vede doar cine are voie să vadă alergiile.
+ */
+function portii(user, g, zi) {
+  const ziua = G.eData(zi) ? zi : urmatoareaZi(g.id, G.azi());
+  const libera = one('SELECT motiv FROM gr_zile_libere WHERE org_id = ? AND zi = ?', g.id, ziua);
+  const anuntate = absenteAnuntate(g.id, ziua);
+  const cuNume = G.eConducere(g);
+  const grupe = all('SELECT * FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY nume', g.id).map((gr) => {
+    const copii = G.copiiGrupei(gr.id);
+    const lipsesc = copii.filter((c) => anuntate.has(c.id));
+    return {
+      id: gr.id, nume: gr.nume, program: gr.program, program_text: G.PROGRAME[gr.program],
+      inscrisi: copii.length, absenti: lipsesc.length, portii: copii.length - lipsesc.length,
+      lipsesc: cuNume || g.role === 'secretariat' ? lipsesc.map((c) => `${c.prenume} ${c.nume}`.trim()) : undefined,
+    };
+  });
+  const meniu = all('SELECT masa, fel, alergeni FROM gr_meniu WHERE org_id = ? AND zi = ?', g.id, ziua);
+  const ordine = Object.keys(G.MESE);
+  meniu.sort((a, b) => ordine.indexOf(a.masa) - ordine.indexOf(b.masa));
+  // alergiile copiilor care vin (fără cei anunțați absenți), comparate cu meniul zilei
+  const vin = all('SELECT c.id, c.prenume, c.nume, a.alergeni FROM gr_copii c JOIN gr_alergii a ON a.copil_id = c.id JOIN gr_grupe gr ON gr.id = c.grupa_id WHERE c.org_id = ? AND c.activ = 1 AND gr.activ = 1', g.id).filter((c) => !anuntate.has(c.id));
+  const alergii = [];
+  for (const m of meniu) {
+    for (const a of G.listaAlergeni(m.alergeni)) {
+      const copii = vin.filter((c) => G.listaAlergeni(c.alergeni).includes(a));
+      if (copii.length) alergii.push({ masa: G.MESE[m.masa], fel: m.fel, alergen: G.ALERGENI[a], numar: copii.length, copii: cuNume ? copii.map((c) => `${c.prenume} ${c.nume}`.trim()) : undefined });
+    }
+  }
+  return {
+    zi: ziua, libera: libera ? libera.motiv || 'zi liberă' : null,
+    grupe, total: grupe.reduce((t, x) => t + x.portii, 0), inscrisi: grupe.reduce((t, x) => t + x.inscrisi, 0),
+    meniu: meniu.map((m) => ({ masa: G.MESE[m.masa], fel: m.fel, alergeni: G.listaAlergeni(m.alergeni).map((a) => G.ALERGENI[a]) })),
+    alergii, cu_nume: cuNume,
+  };
+}
+
+// ---------------------------------------------------------------- 💰 contribuția pe lună
+/** Zilele de absență din lună care se reportează, după regula grădiniței, pentru fiecare copil. */
+function zileDeReportat(orgId, luna, regula, oraLimita) {
+  const rez = new Map();
+  if (regula === 'niciuna') return rez;
+  const { zile } = zileGradinita(orgId, luna);
+  if (!zile.length) return rez;
+  const absente = all('SELECT p.copil_id, p.zi FROM gr_prezenta p JOIN gr_copii c ON c.id = p.copil_id WHERE c.org_id = ? AND p.prezent = 0 AND p.zi BETWEEN ? AND ?', orgId, zile[0], zile[zile.length - 1]);
+  const lucru = new Set(zile);
+  const cereri = regula === 'anuntate'
+    ? all("SELECT copil_id, de, pana, created_at FROM gr_cereri WHERE org_id = ? AND tip IN ('absenta','invoire') AND stare != 'respinsa' AND pana >= ? AND de <= ?", orgId, zile[0], zile[zile.length - 1])
+    : [];
+  for (const a of absente) {
+    if (!lucru.has(a.zi)) continue;
+    if (regula === 'anuntate') {
+      // anunțată la timp: o cerere care acoperă ziua, trimisă înainte de ora-limită a zilei
+      const ok = cereri.some((c) => c.copil_id === a.copil_id && c.de <= a.zi && c.pana >= a.zi && oraRo(c.created_at) <= `${a.zi} ${oraLimita}`);
+      if (!ok) continue;
+    }
+    rez.set(a.copil_id, (rez.get(a.copil_id) || 0) + 1);
+  }
+  return rez;
+}
+const inchisa = (orgId, luna) => one('SELECT l.*, u.name AS de_cine FROM gr_hrana_luna l LEFT JOIN users u ON u.id = l.inchis_de WHERE l.org_id = ? AND l.luna = ?', orgId, luna);
+/** Tariful pe zi al unui copil într-o lună: din luna închisă, dacă există, altfel din setările de acum. */
+function tarifulLunii(orgId, luna, copilId, program, s) {
+  const x = one('SELECT tarif FROM gr_hrana_plata WHERE org_id = ? AND luna = ? AND copil_id = ?', orgId, luna, copilId);
+  return x ? x.tarif : s[PROGRAM_TARIF[program]] || 0;
+}
+
+/** Calculul lunii (tabel de lucru): pentru o lună închisă, ce s-a închis; altfel, calculul de acum. */
+function calculLuna(g, luna) {
+  if (!eLuna(luna)) throw new HttpError(400, 'Luna nu este validă.');
+  const s = setari(g.id);
+  const { zile, libere } = zileGradinita(g.id, luna);
+  const inch = inchisa(g.id, luna);
+  const anterioara = lunaPlus(luna, -1);
+  const baza = { luna, anterioara, setari: s, privat: !!g.privat, regula_text: REGULI_REPORT[s.report], zile: zile.length, libere, luna_curenta: G.azi().slice(0, 7) };
+  if (inch) {
+    const randuri = all('SELECT p.*, c.activ FROM gr_hrana_plata p LEFT JOIN gr_copii c ON c.id = p.copil_id WHERE p.org_id = ? AND p.luna = ? ORDER BY p.grupa, p.copil', g.id, luna);
+    return { ...baza, inchisa: { la: inch.inchis_la, de: inch.de_cine || '', nota: inch.nota }, randuri: randuri.map(randOut), totaluri: totaluri(randuri) };
+  }
+  const report = zileDeReportat(g.id, anterioara, s.report, s.ora_limita);
+  const copii = all(`SELECT c.id, c.prenume, c.nume, gr.nume AS grupa, gr.program, h.scutire, h.nota AS scutire_nota, k.zile AS zile_corectate, k.nota AS corectie_nota
+                       FROM gr_copii c JOIN gr_grupe gr ON gr.id = c.grupa_id
+                       LEFT JOIN gr_hrana_copil h ON h.copil_id = c.id
+                       LEFT JOIN gr_hrana_corectie k ON k.copil_id = c.id AND k.luna = ?
+                      WHERE c.org_id = ? AND c.activ = 1 AND gr.activ = 1 ORDER BY gr.nume, c.prenume, c.nume`, luna, g.id);
+  const randuri = [];
+  for (const c of copii) {
+    const tarif = s[PROGRAM_TARIF[c.program]] || 0;
+    const taxa = g.privat ? s[PROGRAM_TAXA[c.program]] || 0 : 0;
+    if (!tarif && !taxa) continue; // programul grupei nu are nimic de plată
+    const z = c.zile_corectate ?? zile.length;
+    const rz = report.get(c.id) || 0;
+    const tarifAnt = rz ? tarifulLunii(g.id, anterioara, c.id, c.program, s) : 0;
+    const brut = z * tarif;
+    const rb = rz * tarifAnt;
+    const scutire = c.scutire || 0;
+    randuri.push({
+      copil_id: c.id, copil: `${c.prenume} ${c.nume}`.trim(), grupa: c.grupa, zile: z, tarif, brut, report_zile: rz, report_bani: rb, scutire, taxa,
+      de_plata: Math.round(((brut - rb + taxa) * (100 - scutire)) / 100), platit_la: null,
+      corectat: c.zile_corectate != null, corectie_nota: c.corectie_nota || '', scutire_nota: c.scutire_nota || '',
+    });
+  }
+  const faraTaxa = !g.privat || (!s.taxa_normal && !s.taxa_prelungit && !s.taxa_saptamanal);
+  return { ...baza, inchisa: null, randuri: randuri.map(randOut), totaluri: totaluri(randuri), fara_tarif: !s.tarif_normal && !s.tarif_prelungit && !s.tarif_saptamanal && faraTaxa };
+}
+function randOut(r) {
+  return {
+    copil_id: r.copil_id, copil: r.copil, grupa: r.grupa, zile: r.zile, tarif: lei(r.tarif), brut: lei(r.brut), report_zile: r.report_zile, report_bani: lei(r.report_bani),
+    scutire: r.scutire, taxa: lei(r.taxa), de_plata: lei(r.de_plata), platit: !!r.platit_la, platit_la: r.platit_la || null,
+    corectat: !!r.corectat, corectie_nota: r.corectie_nota || '', scutire_nota: r.scutire_nota || '',
+  };
+}
+function totaluri(randuri) {
+  return {
+    copii: randuri.length,
+    de_plata: randuri.reduce((t, r) => t + Math.max(0, r.de_plata), 0),
+    report: randuri.reduce((t, r) => t + r.report_bani, 0),
+    platite: randuri.filter((r) => r.platit_la).length,
+    incasat: randuri.filter((r) => r.platit_la).reduce((t, r) => t + Math.max(0, r.de_plata), 0),
+  };
+}
+function corecteaza(g, luna, copilId, b) {
+  if (!eLuna(luna)) throw new HttpError(400, 'Luna nu este validă.');
+  if (inchisa(g.id, luna)) throw new HttpError(409, 'Luna e închisă. Redeschideți-o întâi.');
+  const c = one('SELECT id FROM gr_copii WHERE id = ? AND org_id = ?', copilId, g.id);
+  if (!c) throw new HttpError(404, 'Copilul nu există.');
+  if (b.zile === null || b.zile === '' || b.zile === undefined) {
+    run('DELETE FROM gr_hrana_corectie WHERE luna = ? AND copil_id = ?', luna, copilId);
+    return;
+  }
+  const z = Number(b.zile);
+  if (!Number.isInteger(z) || z < 0 || z > 23) throw new HttpError(400, 'Zilele trebuie să fie între 0 și 23.');
+  run('INSERT INTO gr_hrana_corectie (org_id, luna, copil_id, zile, nota) VALUES (?, ?, ?, ?, ?) ON CONFLICT (luna, copil_id) DO UPDATE SET zile = excluded.zile, nota = excluded.nota', g.id, luna, copilId, z, G.nume1(b.nota, 120));
+}
+function scutire(g, copilId, b) {
+  const c = one('SELECT id FROM gr_copii WHERE id = ? AND org_id = ?', copilId, g.id);
+  if (!c) throw new HttpError(404, 'Copilul nu există.');
+  const p = Number(b.scutire);
+  if (!Number.isInteger(p) || p < 0 || p > 100) throw new HttpError(400, 'Scutirea este un procent între 0 și 100.');
+  if (!p) run('DELETE FROM gr_hrana_copil WHERE copil_id = ?', copilId);
+  else run('INSERT INTO gr_hrana_copil (copil_id, scutire, nota) VALUES (?, ?, ?) ON CONFLICT (copil_id) DO UPDATE SET scutire = excluded.scutire, nota = excluded.nota', copilId, p, G.nume1(b.nota, 120));
+}
+/** Închiderea lunii: calculul de acum devine cel oficial al grădiniței și ajunge la părinți. */
+function inchide(user, g, luna, nota) {
+  const c = calculLuna(g, luna);
+  if (c.inchisa) throw new HttpError(409, 'Luna e deja închisă.');
+  if (!c.randuri.length) throw new HttpError(400, 'Nu e nimic de închis: puneți întâi tariful pe zi și verificați grupele.');
+  tx(() => {
+    run('INSERT INTO gr_hrana_luna (org_id, luna, nota, inchis_de) VALUES (?, ?, ?, ?)', g.id, luna, G.curat(nota, 300), user.id);
+    for (const r of c.randuri) {
+      run(`INSERT INTO gr_hrana_plata (org_id, luna, copil_id, grupa, copil, zile, tarif, brut, report_zile, report_bani, scutire, taxa, de_plata)
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`, g.id, luna, r.copil_id, r.grupa, r.copil, r.zile, r.tarif, r.brut, r.report_zile, r.report_bani, r.scutire, r.taxa, r.de_plata);
+    }
+  });
+  return calculLuna(g, luna);
+}
+function redeschide(g, luna) {
+  if (!inchisa(g.id, luna)) throw new HttpError(409, 'Luna nu e închisă.');
+  const n = one('SELECT COUNT(*) AS n FROM gr_hrana_plata WHERE org_id = ? AND luna = ? AND platit_la IS NOT NULL', g.id, luna).n;
+  if (n) throw new HttpError(409, `${n} ${n === 1 ? 'plată e trecută' : 'plăți sunt trecute'} ca primite. Scoateți-le întâi, apoi redeschideți luna.`);
+  tx(() => {
+    run('DELETE FROM gr_hrana_plata WHERE org_id = ? AND luna = ?', g.id, luna);
+    run('DELETE FROM gr_hrana_luna WHERE org_id = ? AND luna = ?', g.id, luna);
+  });
+  return calculLuna(g, luna);
+}
+function marcheazaPlata(g, luna, copilId, platit) {
+  const r = one('SELECT copil_id FROM gr_hrana_plata WHERE org_id = ? AND luna = ? AND copil_id = ?', g.id, luna, copilId);
+  if (!r) throw new HttpError(404, 'Copilul nu e în luna închisă.');
+  run("UPDATE gr_hrana_plata SET platit_la = CASE WHEN ? THEN datetime('now') ELSE NULL END WHERE org_id = ? AND luna = ? AND copil_id = ?", platit ? 1 : 0, g.id, luna, copilId);
+}
+
+// ---------------------------------------------------------------- pentru părinte
+/** Lunile închise ale copilului (ultimele 4): cât are de plată, din ce se compune și dacă grădinița a primit plata. */
+function plataParinte(c) {
+  const randuri = all(`SELECT p.*, l.nota AS nota_luna FROM gr_hrana_plata p JOIN gr_hrana_luna l ON l.org_id = p.org_id AND l.luna = p.luna
+                        WHERE p.copil_id = ? ORDER BY p.luna DESC LIMIT 4`, c.id);
+  if (!randuri.length) return null;
+  const s = setari(c.org_id);
+  return {
+    luni: randuri.map((r) => ({ luna: r.luna, zile: r.zile, tarif: lei(r.tarif), brut: lei(r.brut), report_zile: r.report_zile, report_bani: lei(r.report_bani), scutire: r.scutire, taxa: lei(r.taxa), de_plata: lei(r.de_plata), platit: !!r.platit_la, nota: r.nota_luna || '' })),
+    regula: REGULI_REPORT[s.report], ora_limita: s.report === 'anuntate' ? s.ora_limita : null, nota: s.nota,
+  };
+}
+
+module.exports = {
+  REGULI_REPORT, eLuna, lunaPlus, bani, oraRo,
+  setari, salveazaSetari, salveazaZiLibera, zileGradinita, urmatoareaZi,
+  portii, calculLuna, zileDeReportat, corecteaza, scutire, inchide, redeschide, marcheazaPlata, plataParinte,
+};

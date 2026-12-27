@@ -1,21 +1,28 @@
-// 📘 Manualul aplicației: articolele, căutarea și „Ce e nou”.
+// 📘 Manualul aplicației pentru ȘCOLI: articolele, căutarea și „Ce e nou”.
 // Regula: orice pagină nouă sau schimbare vizibilă intră aici în același commit (testul test/manual.test.js verifică).
+// Trei manuale separate, după unde e omul (Flavian, 27.12.2026): școala (aici), acasă (în aplicația pentru acasă, la
+// „📘 Ajutor”) și grădinița (în portalul grădiniței, la „❔ Cum fac?”). Nu se amestecă: aici nu se importă celelalte două.
 import scoala from './art-scoala.js';
 import clasa from './art-clasa.js';
 import elevi from './art-elevi.js';
 import birou from './art-birou.js';
-import familie from './art-familie.js';
 
 export const CAPITOLE = [
   { id: 'scoala', titlu: 'Primii pași și școala', articole: scoala },
   { id: 'clasa', titlu: 'La clasă: lecții, jocuri, unelte', articole: clasa },
   { id: 'elevi', titlu: 'Elevii: evaluare, teme, ÎR, părinți', articole: elevi },
   { id: 'birou', titlu: 'Biroul școlii: pontaj, plata cu ora, ALOP și CFP, bugetul și CAB, plățile, Forexebug, salariile, documentele', articole: birou },
-  { id: 'familie', titlu: 'Aplicația pentru acasă (părinți)', articole: familie },
 ];
 export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, capitol: c.id })));
 
 export const NOUTATI = [
+  {
+    versiune: 135,
+    puncte: [
+      '📘 **Manualul aplicației are acum trei părți separate**: școala, aplicația pentru familii și grădinița. Aici găsiți doar ce privește școala; părinții au manualul lor în aplicația pentru acasă. Butonul „❔ Cum fac?” și Kooli răspund din manualul locului în care sunteți. Un articol nou vă spune unde găsesc părinții ajutorul.',
+      '🧸 **Grădinițele-structură** (în **🗂️ Biroul școlii**, deocamdată în școala demo): directorul leagă de școală o grădiniță arondată, cu codul primit de la directorul grădiniței. Apoi directorul, secretariatul și contabilitatea școlii intră în portalul grădiniței din contul lor, fără conturi noi.',
+    ],
+  },
   {
     versiune: 134,
     puncte: [

@@ -12,7 +12,7 @@ const { publicUser } = require('./auth');
 const router = express.Router();
 router.use(requireUser, requireSuperadmin);
 
-const ORG_TYPES = ['scoala', 'liceu', 'gradinita', 'colegiu', 'altele'];
+const ORG_TYPES = ['scoala', 'liceu', 'gradinita', 'after_school', 'colegiu', 'altele'];
 const PLANS = ['demo', 'standard', 'premium'];
 const LICENSE_STATUSES = ['activa', 'suspendata', 'anulata'];
 
@@ -123,7 +123,17 @@ router.get('/stare', (_req, res) => {
     cookieSigur: process.env.COOKIE_SECURE === '1',
     parolaAdmin: Boolean(process.env.ADMIN_PASSWORD),
     plata: require('../plata').configurat(),
+    produse: require('../produse').stare(),
   });
+});
+/** 🧸 Produsele pentru grădiniță: pornite sau oprite din platformă (fără ACASA_MICI / GRADINITA pe Render, care au întâietate). */
+router.post('/produse/:cheie', (req, res) => {
+  const Pr = require('../produse');
+  if (!Pr.PRODUSE[req.params.cheie]) throw new HttpError(404, 'Produsul nu există.');
+  const da = !!req.body?.pornit;
+  Pr.seteaza(req.params.cheie, da);
+  log(req.user.id, null, `${Pr.PRODUSE[req.params.cheie].nume}: ${da ? 'pornit' : 'oprit'}`);
+  res.json({ produse: Pr.stare() });
 });
 // o copie proaspătă a bazei de date, descărcată de administrator
 router.get('/copii/descarca', async (req, res) => {
@@ -422,6 +432,13 @@ router.put('/familii/:id/premium', (req, res) => {
 });
 
 // „Ce discutați cu copilul”: ideile scrise cu AI, o dată pe lecție
+// 🎒➜🏠 codurile centrelor (after-school): zilele de Premium, familiile aduse și creditele fiecărui centru
+router.get('/coduri-centre', (_req, res) => res.json({ coduri: require('../centru-cod').lista(), credite_pe_luna: require('../centru-cod').CREDITE_PE_LUNA }));
+router.put('/coduri-centre/:cod', (req, res) => {
+  const c = require('../centru-cod').schimba(req.params.cod, req.body || {});
+  log(req.user.id, null, 'cod de centru schimbat', { cod: c.cod, zile: c.zile, activ: !!c.activ });
+  res.json({ cod: c });
+});
 router.get('/discutii', (_req, res) => res.json(require('../discutii').stareLot()));
 router.post('/discutii/genereaza', (req, res) => {
   const D = require('../discutii');

@@ -1002,6 +1002,8 @@ COMMIT;`);
   if (!coloane('parents').includes('push_lectii')) db.exec('ALTER TABLE parents ADD COLUMN push_lectii INTEGER NOT NULL DEFAULT 1');
   for (const [c, def] of [['memento_ora', 'INTEGER'], ['memento_la', 'TEXT']]) if (!coloane('family_children').includes(c)) db.exec(`ALTER TABLE family_children ADD COLUMN ${c} ${def}`);
   if (!coloane('students').includes('grade')) db.exec('ALTER TABLE students ADD COLUMN grade INTEGER'); // copiii din aplicația pentru familii, fără clasă
+  // copiii de 3–6 ani din aplicația familiei (Acasă 3–6 ani): nivel = 'gradinita' + vârsta (fără data nașterii); vezi server/produse.js
+  for (const [c, def] of [['nivel', 'TEXT'], ['varsta', 'INTEGER']]) if (!coloane('students').includes(c)) db.exec(`ALTER TABLE students ADD COLUMN ${c} ${def}`);
   const hr = coloane('homework_results');
   if (!hr.includes('choices')) db.exec('ALTER TABLE homework_results ADD COLUMN choices TEXT');
   if (!hr.includes('feedback')) db.exec('ALTER TABLE homework_results ADD COLUMN feedback TEXT');

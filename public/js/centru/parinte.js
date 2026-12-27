@@ -1,0 +1,167 @@
+// 🧸 Pagina părinților unui copil de la grădiniță (/gradinita/p/<cod>) sau de la after-school (/after-school/p/<cod>):
+// fără cont, cu linkul personal primit de la centru. Familia vede raportul de seară, anunțurile (și confirmă că le-a citit),
+// meniul săptămânii, ce are de plată (doar la grădiniță) și trimite cereri educatoarei sau animatorului: absență, învoire,
+// cine îl ia azi. Nimic de vânzare, nimic despre alți copii. La after-school, jos, doar invitația la aplicația gratuită
+// pentru familii, cu codul centrului (zile de Premium, fără preț).
+import { h } from '../ui.js';
+import { api } from './api.js';
+import CUVINTE from './cuvinte.js';
+
+const AS = location.pathname.startsWith('/after-school');
+const B = AS ? '/after-school' : '/gradinita';
+const tx = (x) => (AS ? CUVINTE.reduce((s, [a, b]) => s.split(a).join(b), String(x)) : x);
+
+const ZILE = ['duminică', 'luni', 'marți', 'miercuri', 'joi', 'vineri', 'sâmbătă'];
+const LUNI = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
+const data = (zi) => { const d = new Date(`${zi}T12:00:00Z`); return `${ZILE[d.getUTCDay()]}, ${d.getUTCDate()} ${LUNI[d.getUTCMonth()]}`; };
+const scurt = (zi) => { const d = new Date(`${zi}T12:00:00Z`); return `${d.getUTCDate()} ${LUNI[d.getUTCMonth()]}`; };
+const azi = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(new Date());
+const card = (titlu, ...c) => h('section', { class: 'g-card' }, titlu ? h('h2', {}, titlu) : null, ...c.filter(Boolean));
+
+export async function parinte(app, cod) {
+  let d;
+  try {
+    d = await api.get(`${B}/p/${encodeURIComponent(cod)}`);
+  } catch (e) {
+    app.replaceChildren(h('main', { class: 'g-pagina g-centru' }, card(tx('🧸 Pagina părinților'), h('p', { class: 'g-eroare', role: 'alert' }, e.message))));
+    return;
+  }
+  const reia = () => parinte(app, cod);
+  const { copil } = d;
+  const necitite = d.anunturi.filter((a) => !a.citit).length;
+  app.replaceChildren(h('div', { class: 'g-layout g-parinte' },
+    h('header', { class: 'g-bara' }, h('span', { class: 'g-logo' }, tx('🧸 '), h('b', {}, copil.gradinita)), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-muted' }, copil.grupa)),
+    h('main', { class: 'g-pagina' },
+      h('div', { class: 'g-titlu' }, h('h1', {}, `Bună ziua! Pagina lui ${copil.prenume}`), h('p', { class: 'g-muted' }, tx(`În ultimele 30 de zile: ${d.prezenta.prezente} zile la grădiniță${d.prezenta.absente ? `, ${d.prezenta.absente} ${d.prezenta.absente === 1 ? 'zi' : 'zile'} absent` : ''}.`))),
+      preluare(d),
+      teme(d),
+      seara(d, cod),
+      anunturi(d, cod, necitite, reia),
+      plata(d),
+      cereri(d, cod, reia),
+      meniu(d),
+      acasa(d),
+      h('p', { class: 'g-mic' }, tx('Linkul acestei pagini e doar pentru familia copilului: nu îl dați mai departe. Dacă l-ați pierdut sau a ajuns la altcineva, cereți grădiniței un link nou.')))));
+}
+
+function anunturi(d, cod, necitite, reia) {
+  return card(`📣 Anunțuri${necitite ? ` (${necitite} ${necitite === 1 ? 'nou' : 'noi'})` : ''}`,
+    d.anunturi.length ? h('div', { class: 'g-lista' }, ...d.anunturi.map((a) => h('article', { class: `g-anunt ${a.citit ? '' : 'nou'}` },
+      h('div', { class: 'g-rand' }, h('b', {}, (a.important ? '⭐ ' : '') + a.titlu), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-mic' }, tx(`${a.autor}${a.toata ? ' · toată grădinița' : ''} · ${scurt(a.created_at.slice(0, 10))}`))),
+      h('p', { class: 'g-text' }, a.text),
+      a.citit ? h('span', { class: 'g-mic' }, '✓ Citit') : h('button', { class: 'g-btn mic', type: 'button', onclick: async (e) => { e.target.disabled = true; await api.post(`${B}/p/${encodeURIComponent(cod)}/citit/${a.id}`).catch(() => {}); reia(); } }, '✓ Am citit')))) : h('p', { class: 'g-muted' }, 'Niciun anunț încă.'));
+}
+
+function cereri(d, cod, reia) {
+  const loc = h('div');
+  const err = h('div');
+  const alege = (t) => {
+    const azi0 = azi();
+    const f = h('form', { class: 'g-form' },
+      h('p', { class: 'g-mic' }, t.ajutor),
+      t.perioada ? h('div', { class: 'g-rand-form' },
+        h('label', {}, 'De la', h('input', { type: 'date', name: 'de', value: azi0, required: true })),
+        h('label', {}, 'Până la', h('input', { type: 'date', name: 'pana', value: azi0, required: true }))) : null,
+      h('label', {}, t.id === 'preluare' ? 'Cine vine după copil și la ce oră' : tx('Mesajul pentru educatoare'), h('textarea', { name: 'text', rows: 3, maxLength: 2000, required: t.id !== 'absenta', placeholder: t.id === 'preluare' ? 'De exemplu: azi îl ia bunica, Maria Popescu, la ora 16.' : '' })),
+      h('label', {}, 'Semnătura (cine scrie)', h('input', { name: 'semnatura', maxLength: 80, placeholder: 'De exemplu: mama, Ana Popescu' })),
+      err,
+      h('div', { class: 'g-rand' }, h('button', { class: 'g-btn', type: 'submit' }, '📤 Trimite'), h('button', { class: 'g-btn alb', type: 'button', onclick: () => loc.replaceChildren() }, 'Renunță')));
+    f.onsubmit = async (e) => {
+      e.preventDefault();
+      try {
+        await api.post(`${B}/p/${encodeURIComponent(cod)}/cereri`, { tip: t.id, ...Object.fromEntries(new FormData(f)) });
+        reia();
+      } catch (ex) { err.replaceChildren(h('p', { class: 'g-eroare', role: 'alert' }, ex.message)); }
+    };
+    loc.replaceChildren(h('h3', {}, `${t.ic} ${t.nume}`), f);
+  };
+  return card(tx('✉️ Către educatoare'),
+    h('div', { class: 'g-scurtaturi' }, ...d.tipuri.map((t) => h('button', { class: 'g-btn alb', type: 'button', onclick: () => alege(t) }, `${t.ic} ${t.nume}`))),
+    loc,
+    d.cereri.length ? h('div', { class: 'g-lista' }, h('h3', {}, 'Ce ați trimis'), ...d.cereri.map((c) => h('article', { class: `g-cerere ${c.stare}` },
+      h('div', { class: 'g-rand' }, h('b', {}, `${c.ic} ${c.tip_text}`), h('span', { class: 'g-spatiu' }), h('span', { class: `g-eticheta ${c.stare === 'rezolvata' ? 'verde' : c.stare === 'respinsa' ? 'rosu' : ''}` }, c.stare_text)),
+      c.de ? h('p', {}, c.de === c.pana ? data(c.de) : `${scurt(c.de)} – ${scurt(c.pana)}`) : null,
+      !AS && c.aviz ? h('p', { class: 'g-mic' }, '🩺 Copilul lipsește mai mult de 3 zile: la revenire, aduceți avizul epidemiologic de la medicul de familie.') : null,
+      h('p', { class: 'g-text' }, c.text),
+      c.raspuns ? h('p', { class: 'g-raspuns' }, '💬 ', c.raspuns) : null))) : null);
+}
+
+// 🌙 Raportul de seară: ce a făcut copilul azi, două întrebări pentru drum și un joc de 5 minute pentru acasă
+function zi1(r) {
+  return h('div', { class: 'g-seara' },
+    r.tema ? h('p', { class: 'g-mic' }, `${AS ? 'Activitatea zilei' : 'Tema zilei'}: ${r.tema}`) : null,
+    h('p', { class: 'g-text' }, r.text),
+    r.stare || r.masa || r.somn || r.bife.length ? h('div', { class: 'g-rand' }, ...[r.stare ? `${r.stare.ic} ${r.stare.nume}` : null, r.masa ? `🍽️ ${r.masa}` : null, r.somn ? `😴 ${r.somn}` : null, ...r.bife.map((b) => `${b.ic} ${b.nume}`)].filter(Boolean).map((t) => h('span', { class: 'g-eticheta' }, t))) : null,
+    r.intrebari.length ? h('div', {}, h('b', {}, '❓ Pe drum spre casă, întrebați:'), h('ul', { class: 'g-intrebari' }, ...r.intrebari.map((q) => h('li', {}, q)))) : null,
+    r.joc ? h('div', {}, h('b', {}, AS ? '🏡 Seara, 10 minute acasă: ' : '🎲 Un joc de 5 minute acasă: '), r.joc) : null);
+}
+function seara(d, cod) {
+  if (!d.seara?.length) return null;
+  const [r, ...vechi] = d.seara;
+  if (!r.citit) api.post(`${B}/p/${encodeURIComponent(cod)}/seara/${r.id}/citit`).catch(() => {});
+  return card(tx(`🌙 ${r.zi === azi() ? 'Ziua de azi' : scurt(r.zi)} la grădiniță`),
+    zi1(r),
+    vechi.length ? h('details', {}, h('summary', { class: 'g-mic' }, 'Zilele dinainte'), ...vechi.map((x) => h('div', { class: 'g-lista' }, h('h3', {}, data(x.zi)), zi1(x)))) : null);
+}
+
+// 💰 Cât aveți de plată: doar lunile închise de grădiniță (contribuția pentru hrană); plata se face la grădiniță
+const lei = (b) => `${(Number(b || 0) / 100).toLocaleString('ro-RO', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} lei`;
+const numeLuna = (l) => `${LUNI[Number(l.slice(5, 7)) - 1]} ${l.slice(0, 4)}`;
+const lunaAnt = (l) => { const [a, m] = l.split('-').map(Number); return new Date(Date.UTC(a, m - 2, 15)).toISOString().slice(0, 7); };
+/** 🚪 After-school: când a sosit și când a plecat azi (cu cine), și cine are voie să-l ia (fără telefoane). */
+function preluare(d) {
+  const p = d.preluare;
+  if (!p) return null;
+  const a = p.azi;
+  return card('🚪 Azi la after-school',
+    !a && [0, 6].includes(new Date().getDay()) ? null : h('p', {}, !a ? `${d.copil.prenume} nu a ajuns încă azi la after-school.` : a.plecat_la ? `A sosit la ${a.sosit_la} și a plecat la ${a.plecat_la}, cu ${a.luat_de}.` : `A sosit la ${a.sosit_la}. E la after-school.`),
+    h('p', { class: 'g-mic' }, h('b', {}, '👥 Cine poate veni după copil: '), p.persoane.length ? p.persoane.map((x) => `${x.nume}${x.relatie ? ` (${x.relatie})` : ''}`).join(', ') : 'nu e nimeni pe listă încă.'),
+    h('p', { class: 'g-mic' }, 'Dacă vine altcineva după copil, scrieți mai jos, la „🚸 Cine îl ia azi”, numele și prenumele persoanei. Pentru o schimbare pe listă, scrieți animatorului.'));
+}
+/** 📚 After-school: temele de azi, cum au rămas și cât ajutor a trebuit (fără note: nu e catalog). */
+function teme(d) {
+  const x = d.preluare?.teme;
+  if (!x?.length) return null;
+  if (x.some((t) => t.materie === 'toate')) return card('📚 Temele de azi', h('p', {}, 'Azi nu a avut teme de făcut la after-school.'));
+  return card('📚 Temele de azi',
+    h('ul', { class: 'g-lista g-teme' }, ...x.map((t) => h('li', {}, h('b', {}, `${t.materie_text}: `), `${t.stare_text}`, t.ajutor ? ` · ${t.ajutor_text.toLowerCase()}` : '', t.nota ? h('div', { class: 'g-mic' }, t.nota) : null))),
+    x.some((t) => t.stare === 'acasa' || t.stare === 'partial') ? h('p', { class: 'g-mic' }, 'Ce a rămas „pentru acasă” sau „parțial” se termină acasă, în seara aceasta.') : null);
+}
+
+/** 📲 After-school: invitația la aplicația pentru familii (gratuită), cu codul centrului; fără preț. */
+function acasa(d) {
+  const a = d.acasa;
+  if (!a) return null;
+  return card('📲 Și acasă, în aplicația sKOOLplay',
+    h('p', {}, `Aplicația pentru familii este gratuită. Raportul de seară și anunțurile vin și pe telefon, iar ${d.copil.prenume} are lecții și jocuri pentru clasa lui, de făcut acasă.`),
+    h('p', {}, 'Codul after-school-ului: ', h('b', { class: 'g-cod' }, a.cod), a.demo ? ' (centru demo: codul arată doar cum funcționează)' : ` · ${a.zile} de zile de Premium, o singură dată pe familie, fără card.`),
+    h('a', { class: 'g-btn', href: a.link }, '📲 Deschide aplicația pentru familii'),
+    h('p', { class: 'g-mic' }, 'Linkul leagă copilul de contul dumneavoastră și pune codul singur. Animatorul nu vede nimic din ce face copilul acasă.'));
+}
+
+function plata(d) {
+  if (!d.plata) return null;
+  const [x, ...vechi] = d.plata.luni;
+  return card('💰 Cât aveți de plată',
+    h('div', { class: 'g-plata' },
+      h('span', {}, `${x.taxa ? 'De plată' : 'Contribuția pentru hrană'}, ${numeLuna(x.luna)}:`),
+      h('span', { class: 'g-suma' }, h('b', {}, x.de_plata < 0 ? '0 lei' : lei(x.de_plata)), ' ', x.platit ? h('span', { class: 'g-eticheta verde' }, '✓ Plătit') : null),
+      x.brut ? h('span', { class: 'g-mic' }, tx(`${x.taxa ? 'Masa: ' : ''}${x.zile} zile de grădiniță × ${lei(x.tarif)} = ${lei(x.brut)}`)) : null,
+      x.report_zile ? h('span', { class: 'g-mic' }, `Minus ${x.report_zile} ${x.report_zile === 1 ? 'zi' : 'zile'} de absență din ${numeLuna(lunaAnt(x.luna))}: −${lei(x.report_bani)}`) : null,
+      x.taxa ? h('span', { class: 'g-mic' }, `Taxa lunară: ${lei(x.taxa)}`) : null, // 🏡 grădinița privată
+      x.scutire ? h('span', { class: 'g-mic' }, `${x.taxa ? 'Reducere' : 'Scutire'}: ${x.scutire}%`) : null,
+      x.de_plata < 0 ? h('span', { class: 'g-mic' }, `Rămân ${lei(-x.de_plata)} în avans, pentru luna următoare.`) : null),
+    h('p', { class: 'g-mic' }, tx(`${d.plata.regula}${d.plata.ora_limita ? ` Absența se anunță aici, la „🤒 Anunț de absență”, până la ora ${d.plata.ora_limita} în ziua respectivă.` : ''}${d.plata.nota ? ` ${d.plata.nota.replace(/\.$/, '')}.` : ''} Plata se face la grădiniță, cum v-a spus secretariatul; pentru întrebări, vorbiți cu secretariatul sau cu contabilitatea.`)),
+    vechi.length ? h('details', {}, h('summary', { class: 'g-mic' }, 'Lunile dinainte'),
+      h('ul', { class: 'g-lista' }, ...vechi.map((v) => h('li', {}, `${numeLuna(v.luna)}: ${v.de_plata < 0 ? '0 lei' : lei(v.de_plata)}${v.platit ? ' · ✓ plătit' : ''}`)))) : null);
+}
+
+function meniu(d) {
+  const al = d.alergeni;
+  const zile = d.meniu.zile.filter((z) => z.mese.some((m) => m.fel));
+  return card('🍽️ Meniul săptămânii',
+    zile.length ? h('div', { class: 'g-meniu' }, ...zile.map((z) => h('div', { class: `g-meniu-zi ${z.zi === azi() ? 'azi' : ''}` },
+      h('h3', {}, data(z.zi)),
+      ...z.mese.filter((m) => m.fel).map((m) => h('div', { class: 'g-masa' }, h('span', { class: 'g-mic' }, m.masa_text), h('span', {}, m.fel), m.alergeni.length ? h('span', { class: 'g-mic' }, '⚠️ ' + m.alergeni.map((a) => al[a]).join(', ')) : null))))) : h('p', { class: 'g-muted' }, 'Meniul acestei săptămâni nu e trecut încă.'),
+    h('p', { class: 'g-mic' }, tx('Copilul are o alergie? Spuneți-i educatoarei (sau scrieți-i aici, la „Alt mesaj”): o trece în fișa copilului, pe care o văd doar educatoarea și directorul.')));
+}

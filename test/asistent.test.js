@@ -58,7 +58,7 @@ test('asistentul Kooli: AI din ghid, rezerva clasică, limite, lista pentru echi
 
     urmator = { stop_reason: 'refusal', content: [] };
     r = await v('POST', '/asistent', { public: 'familie', mesaje: [{ rol: 'eu', text: 'Ce primesc cu Premium?' }] });
-    assert.deepEqual([r.body.sursa, r.body.titlu], ['clasic', 'Planul gratuit și Premium']);
+    assert.deepEqual([r.body.sursa, r.body.titlu], ['clasic', 'Ce primesc cu Premium și cum îl pornesc?'], 'părintele primește articolul din manualul de acasă');
     urmator = () => { throw Object.assign(new Error('suprasolicitat'), { status: 529 }); };
     r = await v('POST', '/asistent', { mesaje: [{ rol: 'eu', text: 'Am uitat parola' }] });
     assert.deepEqual([r.body.sursa, r.body.titlu], ['clasic', 'Am uitat parola'], 'la o eroare, tot răspunde');
