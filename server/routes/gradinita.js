@@ -9,6 +9,7 @@ const { all, one, run, log } = require('../db');
 const Produse = require('../produse');
 const G = require('../gradinita');
 const H = require('../gradinita-hrana');
+const S = require('../gradinita-seara');
 
 const router = express.Router();
 const deschis = (org) => Produse.pornit('gradinita') || !!org.demo;
@@ -22,7 +23,11 @@ function copilParinte(req) {
 }
 router.get('/p/:cod', (req, res) => {
   const c = copilParinte(req);
-  res.json({ ...G.paginaParinte(c), plata: H.plataParinte(c) }); // 💰 doar lunile închise de grădiniță
+  res.json({ ...G.paginaParinte(c), plata: H.plataParinte(c), seara: S.pentruParinte(c) }); // 💰 doar lunile închise; 🌙 doar rapoartele trimise
+});
+router.post('/p/:cod/seara/:id/citit', (req, res) => {
+  S.citit(copilParinte(req), req.params.id);
+  res.json({ ok: true });
 });
 router.post('/p/:cod/citit/:id', (req, res) => {
   const c = copilParinte(req);
@@ -280,6 +285,22 @@ router.get('/:orgId/meniu', (req, res) => res.json(G.meniuSaptamana(req.gradinit
 router.put('/:orgId/meniu', (req, res) => {
   doarAdmin(req.gradinita);
   res.json(G.salveazaMeniu(req.gradinita.id, req.body || {}));
+});
+
+// ---------------------------------------------------------------- 🌙 raportul de seară
+const grupaSeara = (req) => G.grupa(req.user, req.gradinita, req.params.gid);
+router.get('/:orgId/grupe/:gid/seara', (req, res) => res.json(S.lista(req.user, req.gradinita, grupaSeara(req), req.query.zi)));
+router.put('/:orgId/grupe/:gid/seara/zi', (req, res) => res.json({ zi_grupei: S.salveazaZiGrupei(req.user, req.gradinita, grupaSeara(req), req.body || {}) }));
+router.put('/:orgId/grupe/:gid/seara/copii/:cid', (req, res) => {
+  const r = S.salveaza(req.user, req.gradinita, grupaSeara(req), req.params.cid, req.body || {});
+  if (req.body?.trimite) log(req.user.id, req.gradinita.id, 'grădiniță: raportul de seară trimis', { copii: 1 });
+  res.json(r);
+});
+router.post('/:orgId/grupe/:gid/seara/copii/:cid/propune', async (req, res) => res.json(await S.propune(req.user, req.gradinita, grupaSeara(req), req.params.cid, req.body || {})));
+router.post('/:orgId/grupe/:gid/seara/trimite', (req, res) => {
+  const n = S.trimiteTot(req.user, req.gradinita, grupaSeara(req), (req.body || {}).zi);
+  if (n) log(req.user.id, req.gradinita.id, 'grădiniță: raportul de seară trimis', { copii: n });
+  res.json({ trimise: n });
 });
 
 // ---------------------------------------------------------------- 🍲 hrana: porțiile, contribuția pe lună, zilele libere

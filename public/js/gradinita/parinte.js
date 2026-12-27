@@ -1,5 +1,5 @@
 // 🧸 Pagina părinților unui copil de la grădiniță (/gradinita/p/<cod>): fără cont, cu linkul personal primit de la
-// grădiniță. Familia vede anunțurile (și confirmă că le-a citit), meniul săptămânii și prezența copilului și trimite
+// grădiniță. Familia vede raportul de seară, anunțurile (și confirmă că le-a citit), meniul săptămânii, ce are de plată și trimite
 // cereri educatoarei: absență, învoire, cine îl ia azi. Nimic de vânzare, nimic despre alți copii.
 import { h } from '../ui.js';
 import { api } from './api.js';
@@ -26,6 +26,7 @@ export async function parinte(app, cod) {
     h('header', { class: 'g-bara' }, h('span', { class: 'g-logo' }, '🧸 ', h('b', {}, copil.gradinita)), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-muted' }, copil.grupa)),
     h('main', { class: 'g-pagina' },
       h('div', { class: 'g-titlu' }, h('h1', {}, `Bună ziua! Pagina lui ${copil.prenume}`), h('p', { class: 'g-muted' }, `În ultimele 30 de zile: ${d.prezenta.prezente} zile la grădiniță${d.prezenta.absente ? `, ${d.prezenta.absente} ${d.prezenta.absente === 1 ? 'zi' : 'zile'} absent` : ''}.`)),
+      seara(d, cod),
       anunturi(d, cod, necitite, reia),
       plata(d),
       cereri(d, cod, reia),
@@ -73,6 +74,24 @@ function cereri(d, cod, reia) {
       c.aviz ? h('p', { class: 'g-mic' }, '🩺 Copilul lipsește mai mult de 3 zile: la revenire, aduceți avizul epidemiologic de la medicul de familie.') : null,
       h('p', { class: 'g-text' }, c.text),
       c.raspuns ? h('p', { class: 'g-raspuns' }, '💬 ', c.raspuns) : null))) : null);
+}
+
+// 🌙 Raportul de seară: ce a făcut copilul azi, două întrebări pentru drum și un joc de 5 minute pentru acasă
+function zi1(r) {
+  return h('div', { class: 'g-seara' },
+    r.tema ? h('p', { class: 'g-mic' }, `Tema zilei: ${r.tema}`) : null,
+    h('p', { class: 'g-text' }, r.text),
+    r.stare || r.masa || r.somn || r.bife.length ? h('div', { class: 'g-rand' }, ...[r.stare ? `${r.stare.ic} ${r.stare.nume}` : null, r.masa ? `🍽️ ${r.masa}` : null, r.somn ? `😴 ${r.somn}` : null, ...r.bife.map((b) => `${b.ic} ${b.nume}`)].filter(Boolean).map((t) => h('span', { class: 'g-eticheta' }, t))) : null,
+    r.intrebari.length ? h('div', {}, h('b', {}, '❓ Pe drum spre casă, întrebați-l:'), h('ul', { class: 'g-intrebari' }, ...r.intrebari.map((q) => h('li', {}, q)))) : null,
+    r.joc ? h('div', {}, h('b', {}, '🎲 Un joc de 5 minute acasă: '), r.joc) : null);
+}
+function seara(d, cod) {
+  if (!d.seara?.length) return null;
+  const [r, ...vechi] = d.seara;
+  if (!r.citit) api.post(`/gradinita/p/${encodeURIComponent(cod)}/seara/${r.id}/citit`).catch(() => {});
+  return card(`🌙 ${r.zi === azi() ? 'Ziua de azi' : scurt(r.zi)} la grădiniță`,
+    zi1(r),
+    vechi.length ? h('details', {}, h('summary', { class: 'g-mic' }, 'Zilele dinainte'), ...vechi.map((x) => h('div', { class: 'g-lista' }, h('h3', {}, data(x.zi)), zi1(x)))) : null);
 }
 
 // 💰 Cât aveți de plată: doar lunile închise de grădiniță (contribuția pentru hrană); plata se face la grădiniță

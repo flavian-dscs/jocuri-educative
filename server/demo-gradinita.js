@@ -3,9 +3,10 @@
 // anunțuri și cereri de la părinți. O face (sau îi reface datele) administratorul platformei, din portalul grădiniței.
 // Se deschide și cu comutatorul GRADINITA oprit (organizația are demo = 1). Numele sunt inventate.
 const crypto = require('node:crypto');
-const { one, run } = require('./db');
+const { all, one, run } = require('./db');
 const G = require('./gradinita');
 const H = require('./gradinita-hrana');
+const S = require('./gradinita-seara');
 const { hashPassword } = require('./auth');
 
 const NUME_ORG = 'Grădinița demo „Ursuleții”';
@@ -93,6 +94,18 @@ function refa(admin) {
       const zi = G.ziPlus(luni, i);
       [['mic_dejun', 0], ['gustare', 2], ['pranz', 4], ['gustare_dupa', 6]].forEach(([masa, j]) => run('INSERT INTO gr_meniu (org_id, zi, masa, fel, alergeni) VALUES (?, ?, ?, ?, ?)', org.id, zi, masa, m[j], m[j + 1]));
     });
+  }
+  // 🌙 raportul de seară de ieri, trimis la primii doi copii ai fiecărei grupe
+  const ieri = zile[0];
+  for (const gr of all('SELECT * FROM gr_grupe WHERE org_id = ? AND activ = 1', org.id)) {
+    run('INSERT OR REPLACE INTO gr_seara_grupa (grupa_id, zi, tema, activitati) VALUES (?, ?, ?, ?)', gr.id, ieri, 'Animalele iarna', 'Am citit povestea „Mănușa”, am făcut urme de animale în făină și am cântat „Iarna pe uliță”.');
+    for (const c of G.copiiGrupei(gr.id).slice(0, 2)) {
+      const v = { stare: 'vesel', masa: 'tot', somn: gr.program === 'normal' ? null : 'dormit', bife: ['participat', 'joaca'], nota: '' };
+      const p = S.sablon(gr, c, v, { tema: 'Animalele iarna', activitati: 'am citit povestea „Mănușa” și am făcut urme de animale în făină' });
+      run(`INSERT INTO gr_seara (org_id, grupa_id, copil_id, zi, stare, masa, somn, bife, text, intrebari, joc, trimis_la, trimis_json)
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, datetime('now', '-14 hours'), ?)`, org.id, gr.id, c.id, ieri, v.stare, v.masa, v.somn, JSON.stringify(v.bife), p.text, JSON.stringify(p.intrebari), p.joc,
+      JSON.stringify({ stare: v.stare, masa: v.masa, somn: v.somn, bife: v.bife, nota: '', text: p.text, intrebari: p.intrebari, joc: p.joc }));
+    }
   }
   // 🍲 hrana: tarifele (doar programul prelungit are masa de prânz în demo), regula reportului și o zi liberă
   H.salveazaSetari(admin || ed1, org.id, { tarif_normal: '', tarif_prelungit: '18,00', tarif_saptamanal: '', report: 'anuntate', ora_limita: '09:00', nota: 'Hotărârea CA nr. 4 din 10 septembrie (demo)' });

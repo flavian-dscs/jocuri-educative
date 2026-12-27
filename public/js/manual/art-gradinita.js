@@ -150,6 +150,26 @@ export default [
     ],
   },
   {
+    id: 'gradinita-seara',
+    titlu: 'Cum trimit părinților raportul de seară?',
+    roluri: ['profesor', 'director'],
+    pagini: [],
+    cuvinte: 'raport seara raportul zilei parinti ce a facut azi intrebari drum acasa joc 5 minute ai propunere bife stare masa somn trimite',
+    pasi: [
+      'Deschideți grupa și fila **🌙 Raportul de seară**.',
+      'Sus scrieți tema zilei și, pe scurt, ce ați făcut la grupă, apoi apăsați **💾 Salvează ziua grupei**. Intră în raportul fiecărui copil.',
+      'Deschideți un copil și atingeți ce se potrivește: cum a fost, masa, somnul și bifele zilei („s-a jucat frumos cu colegii”, „a încercat ceva nou”…). Dacă vreți, scrieți o notiță.',
+      'Apăsați **✨ Scrie propunerea**: apar câteva rânduri pentru părinți, două întrebări pentru drumul spre casă și un joc de 5 minute pentru acasă.',
+      'Citiți și schimbați ce nu se potrivește. Apoi **📤 Trimite familiei**, sau **💾 Salvează** și la sfârșit **📤 Trimite toate rapoartele gata**.',
+    ],
+    note: [
+      'Nimic nu pleacă singur: părinții văd doar ce ați trimis. Dacă schimbați după trimitere, raportul apare „Schimbat după trimitere”; trimiteți-l din nou ca familia să vadă varianta nouă.',
+      'Propunerea o scrie un asistent AI. Numele copiilor nu pleacă la el (copilul devine „COPILUL”, ceilalți „un coleg”) și nici alergiile. Pe un server fără AI, butonul se numește „✨ Fă o propunere” și pune bifele în rânduri.',
+      'Raportul îl scriu educatoarele grupei și directorul, pentru azi și pentru cele 7 zile de dinainte. Copiii absenți sunt mai jos, la „Absenți azi”.',
+      'Bifele mai puțin bune (de exemplu „i-a fost dor de casă”) nu apar ca etichete la părinți; le spuneți, dacă vreți, în rânduri, cu blândețe.',
+    ],
+  },
+  {
     id: 'gradinita-portii',
     titlu: 'Cum aflu câte porții se gătesc mâine?',
     roluri: ['director', 'secretariat', 'contabilitate'],
@@ -210,9 +230,10 @@ export default [
     titlu: 'Ce găsesc pe pagina de la grădiniță a copilului meu?',
     roluri: ['parinte'],
     pagini: [],
-    cuvinte: 'parinte gradinita pagina anunturi meniu absenta invoire cine il ia azi educatoare cerere cat am de plata hrana contributie',
+    cuvinte: 'parinte gradinita pagina anunturi meniu absenta invoire cine il ia azi educatoare cerere cat am de plata hrana contributie raport seara ziua de azi intrebari joc',
     pasi: [
       'Deschideți linkul primit de la grădiniță (sau scanați codul QR de pe bilet).',
+      'Sus, la „🌙 Ziua de azi la grădiniță”, citiți ce a făcut copilul, cele două întrebări de pus pe drum spre casă și jocul de 5 minute pentru acasă (când educatoarea a trimis raportul).',
       'La „📣 Anunțuri”, citiți anunțurile și apăsați **✓ Am citit**.',
       'La „✉️ Către educatoare”, alegeți ce vreți să trimiteți: anunț de absență, cerere de învoire, cine îl ia azi sau alt mesaj.',
       'Completați și apăsați **📤 Trimite**. Răspunsul educatoarei apare sub cererea dumneavoastră.',

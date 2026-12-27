@@ -82,6 +82,9 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
   bilete de plată, bifa „Plătit”) și **💰 Cât aveți de plată** pe pagina părintelui (doar lunile închise).
   De verificat cu un contabil de grădiniță, când îl găsește Flavian: regula reportului (luna următoare, cum e acum),
   rotunjirea, tariful diferit pe grupă, alocația de hrană de la stat (nu e în calcul).
+- [x] **🌙 Raportul de seară la grădiniță** (v135): ziua grupei + bife la copil → propunere AI (Haiku 5.5, `CENTRE_AI_MODEL`)
+  cu 3–5 rânduri, 2 întrebări pentru drum și un joc de 5 minute; educatoarea verifică și trimite; pagina părintelui.
+  Motorul AI pentru centre e comun (`server/ai-centre.js`): îl folosește și after-school-ul.
 - [ ] A. Mai departe: legătura structură–școală coordonatoare.
 - [ ] B. After-school, pachetul 1: fundația (produs separat, comutator oprit pe live, manual separat), prezența și preluarea,
   temele pe copil, raportul de seară cu AI, puntea spre acasă.

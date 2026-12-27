@@ -112,6 +112,17 @@ details.g-card > summary { cursor: pointer; padding: 2px 0; list-style-position:
 details.g-card[open] > summary { margin-bottom: 8px; }
 .g-plata { display: grid; gap: 4px; }
 .g-plata .g-suma { font-size: 1.4rem; }
+.g-seara-copil { border: 1px solid var(--g-linie); border-radius: 14px; padding: 10px 14px; background: #fff; }
+.g-seara-copil > summary { display: flex; align-items: center; gap: 6px; cursor: pointer; min-height: 40px; list-style: none; }
+.g-seara-copil > summary::-webkit-details-marker { display: none; }
+.g-seara-copil[open] > summary { margin-bottom: 10px; }
+.g-alegeri { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.g-alegeri legend { font-weight: 600; font-size: .9rem; margin-bottom: 4px; padding: 0; }
+.g-chip { border: 1px solid var(--g-linie); background: #fff; border-radius: 999px; padding: 6px 12px; min-height: 36px; font: inherit; font-size: .92rem; cursor: pointer; color: var(--g-text); }
+.g-chip.activ { background: #ede9fe; border-color: var(--g-mov); color: var(--g-mov-inchis); font-weight: 600; }
+.g-chip:disabled { cursor: default; opacity: .8; }
+.g-seara { display: grid; gap: 8px; }
+.g-seara .g-intrebari { margin: 0; padding-left: 1.2em; }
 @media (max-width: 600px) {
   .g-cine { display: none; }
   .g-tabel td { display: block; border: 0; padding: 4px 8px; }

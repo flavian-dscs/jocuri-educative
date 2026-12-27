@@ -211,6 +211,7 @@ const FILE = [
   ['copii', '👧 Copiii'],
   ['anunturi', '📣 Anunțuri'],
   ['cereri', '✉️ Cereri'],
+  ['seara', '🌙 Raportul de seară'],
   ['luna', '📅 Pe lună'],
 ];
 async function grupaPagina(id, fila) {
@@ -224,7 +225,7 @@ async function grupaPagina(id, fila) {
     h('nav', { class: 'g-file', role: 'tablist' }, ...FILE.map(([k, t]) => h('a', { role: 'tab', class: k === fila ? 'activ' : '', 'aria-selected': k === fila ? 'true' : 'false', href: `/gradinita/grupa/${id}/${k}`, onclick: (e) => { e.preventDefault(); mergi(`/gradinita/grupa/${id}/${k}`, true); } }, t, k === 'cereri' && info?.cereri_noi ? h('span', { class: 'g-bulina' }, String(info.cereri_noi)) : null))),
     continut,
   );
-  const fn = { prezenta: filaPrezenta, copii: filaCopii, anunturi: filaAnunturi, cereri: filaCereri, luna: filaLuna }[fila] || filaPrezenta;
+  const fn = { prezenta: filaPrezenta, copii: filaCopii, anunturi: filaAnunturi, cereri: filaCereri, seara: filaSeara, luna: filaLuna }[fila] || filaPrezenta;
   try { await fn(continut, g, d); } catch (e) { continut.replaceChildren(eroare(e.message)); }
 }
 
@@ -490,6 +491,95 @@ async function filaLuna(loc, g, _d, luna = stare.info.zi.slice(0, 7)) {
     h('div', { class: 'g-scroll' }, h('table', { class: 'g-tabel g-luna' },
       h('thead', {}, h('tr', {}, h('th', {}, 'Copilul'), ...r.zile.map((z) => h('th', {}, String(Number(z.slice(8))))), h('th', {}, 'P'), h('th', {}, 'A'))),
       h('tbody', {}, ...r.copii.map((c) => h('tr', {}, h('td', {}, numeCopil(c)), ...c.zile.map((x) => h('td', { class: x === 'A' ? 'g-rosu' : '' }, x)), h('td', {}, h('b', {}, String(c.prezente))), h('td', {}, String(c.absente)))))))));
+}
+
+// ---------------------------------------------------------------- 🌙 raportul de seară
+const STARE_RAPORT = { gol: ['', 'Necompletat'], netrimis: ['galben', 'Gata de trimis'], schimbat: ['galben', 'Schimbat după trimitere'], trimis: ['verde', '✓ Trimis'] };
+async function filaSeara(loc, g, _d, zi = stare.info.zi) {
+  const r = await api.get(`/gradinita/${stare.org.id}/grupe/${g.id}/seara?zi=${zi}`);
+  const B = `/gradinita/${stare.org.id}/grupe/${g.id}/seara`;
+  const o = r.optiuni;
+  const reia = () => filaSeara(loc, g, _d, r.zi);
+  const sus = h('div');
+  const poate = r.poate_scrie;
+
+  const fZi = h('form', { class: 'g-form' },
+    h('label', {}, 'Tema zilei', h('input', { name: 'tema', maxLength: 120, value: r.zi_grupei.tema, placeholder: 'De exemplu: Animalele iarna', disabled: !poate })),
+    h('label', {}, 'Ce am făcut azi la grupă', h('textarea', { name: 'activitati', rows: 2, maxLength: 1000, placeholder: 'De exemplu: am citit povestea „Mănușa”, am desenat urme în zăpadă, am cântat „Iarna pe uliță”.', disabled: !poate }, r.zi_grupei.activitati)),
+    poate ? h('button', { class: 'g-btn alb', type: 'submit' }, '💾 Salvează ziua grupei') : null);
+  fZi.onsubmit = async (e) => {
+    e.preventDefault();
+    try { await api.put(`${B}/zi`, { zi: r.zi, ...Object.fromEntries(new FormData(fZi)) }); mesaj(sus, '✓ Ziua grupei e salvată. Intră în propunerile tuturor copiilor.'); } catch (ex) { mesaj(sus, ex.message, false); }
+  };
+
+  const alegeri = (titlu, optiuni, ales, cheie) => h('fieldset', { class: 'g-alegeri' }, h('legend', {}, titlu),
+    ...Object.entries(optiuni).map(([k, v]) => h('button', { type: 'button', class: `g-chip ${ales === k ? 'activ' : ''}`, 'aria-pressed': ales === k ? 'true' : 'false', disabled: !poate, onclick: (e) => cheie(k, e.currentTarget) }, typeof v === 'string' ? v : `${v.ic} ${v.nume}`)));
+
+  const copil = (c) => {
+    const rap = c.raport || { bife: [], intrebari: [], text: '', joc: '', nota: '' };
+    const v = { stare: rap.stare, masa: rap.masa, somn: rap.somn, bife: new Set(rap.bife), nota: rap.nota, text: rap.text, intrebari: [...rap.intrebari, '', ''].slice(0, 2), joc: rap.joc, ai: false };
+    const err = h('div');
+    const [cls, txt] = STARE_RAPORT[c.stare_raport];
+    const eticheta = h('span', { class: `g-eticheta ${cls}` }, txt);
+    const comuta = (camp) => (k, el) => { v[camp] = v[camp] === k ? null : k; el.parentElement.querySelectorAll('.g-chip').forEach((b) => { const a = b === el && v[camp] === k; b.classList.toggle('activ', a); b.setAttribute('aria-pressed', a ? 'true' : 'false'); }); };
+    const tText = h('textarea', { rows: 4, maxLength: 1500, 'aria-label': `Raportul pentru familia lui ${c.prenume}`, placeholder: 'Câteva rânduri pentru părinți. Apăsați „✨ Scrie propunerea” sau scrieți dumneavoastră.', disabled: !poate, oninput: (e) => { v.text = e.target.value; } }, v.text);
+    const tI = [0, 1].map((i) => h('input', { maxLength: 200, value: v.intrebari[i], 'aria-label': `Întrebarea ${i + 1} pentru drum`, disabled: !poate, oninput: (e) => { v.intrebari[i] = e.target.value; } }));
+    const tJoc = h('textarea', { rows: 2, maxLength: 600, 'aria-label': 'Jocul de 5 minute pentru acasă', disabled: !poate, oninput: (e) => { v.joc = e.target.value; } }, v.joc);
+    const date = () => ({ zi: r.zi, stare: v.stare || '', masa: v.masa || '', somn: v.somn || '', bife: [...v.bife], nota: v.nota, text: v.text, intrebari: v.intrebari, joc: v.joc, ai: v.ai });
+    const salveaza = async (trimite) => {
+      try {
+        const x = await api.put(`${B}/copii/${c.id}`, { ...date(), trimite });
+        c.raport = x.raport;
+        c.stare_raport = x.stare_raport;
+        const [k, t] = STARE_RAPORT[x.stare_raport];
+        eticheta.className = `g-eticheta ${k}`;
+        eticheta.textContent = t;
+        mesaj(err, trimite ? '✓ Trimis. Familia îl vede pe pagina ei.' : '✓ Salvat.');
+      } catch (ex) { mesaj(err, ex.message, false); }
+    };
+    const propune = async (e) => {
+      const b = e.currentTarget;
+      b.disabled = true;
+      const t0 = b.textContent;
+      b.textContent = '✨ Se scrie…';
+      try {
+        const x = await api.post(`${B}/copii/${c.id}/propune`, date());
+        v.text = x.text; tText.value = x.text;
+        x.intrebari.forEach((q, i) => { if (i < 2) { v.intrebari[i] = q; tI[i].value = q; } });
+        v.joc = x.joc; tJoc.value = x.joc;
+        v.ai = x.sursa === 'ai';
+        mesaj(err, 'Citiți propunerea, schimbați ce nu se potrivește, apoi salvați sau trimiteți.');
+      } catch (ex) { mesaj(err, ex.message, false); } finally { b.disabled = false; b.textContent = t0; }
+    };
+    return h('details', { class: 'g-seara-copil' },
+      h('summary', {}, h('b', {}, numeCopil(c)), c.prezent === false ? h('span', { class: 'g-mic' }, ' · absent azi') : null, h('span', { class: 'g-spatiu' }), eticheta),
+      h('div', { class: 'g-form' },
+        alegeri('Cum a fost', o.stari, v.stare, comuta('stare')),
+        alegeri('Masa de prânz', o.masa, v.masa, comuta('masa')),
+        r.are_somn ? alegeri('Somnul', o.somn, v.somn, comuta('somn')) : null,
+        h('fieldset', { class: 'g-alegeri' }, h('legend', {}, 'Azi'), ...Object.entries(o.bife).map(([k, b]) => h('button', { type: 'button', class: `g-chip ${v.bife.has(k) ? 'activ' : ''}`, 'aria-pressed': v.bife.has(k) ? 'true' : 'false', disabled: !poate, onclick: (e) => { v.bife.has(k) ? v.bife.delete(k) : v.bife.add(k); e.currentTarget.classList.toggle('activ', v.bife.has(k)); e.currentTarget.setAttribute('aria-pressed', v.bife.has(k) ? 'true' : 'false'); } }, `${b.ic} ${b.nume}`))),
+        h('label', {}, 'Notița dumneavoastră (opțional)', h('input', { maxLength: 600, value: v.nota, placeholder: 'De exemplu: a construit cel mai înalt turn din cuburi', disabled: !poate, oninput: (e) => { v.nota = e.target.value; } })),
+        poate ? h('div', { class: 'g-rand' }, btn(r.ai ? '✨ Scrie propunerea' : '✨ Fă o propunere', propune, 'alb')) : null,
+        h('label', {}, 'Pentru părinți (3–5 rânduri)', tText),
+        h('label', {}, '❓ Două întrebări pentru drumul spre casă', tI[0], tI[1]),
+        h('label', {}, '🎲 Un joc de 5 minute pentru acasă', tJoc),
+        err,
+        poate ? h('div', { class: 'g-rand' }, btn('💾 Salvează', () => salveaza(false), 'alb'), btn('📤 Trimite familiei', () => salveaza(true))) : null));
+  };
+  const prezenti = r.copii.filter((c) => c.prezent !== false);
+  const absenti = r.copii.filter((c) => c.prezent === false);
+  pune(loc,
+    card(null,
+      h('div', { class: 'g-rand' }, btn('◀', () => filaSeara(loc, g, _d, ziPlus(r.zi, -1)), 'alb mic'), h('b', {}, data(r.zi)), r.zi < r.azi ? btn('▶', () => filaSeara(loc, g, _d, ziPlus(r.zi, 1)), 'alb mic') : null),
+      h('p', { class: 'g-mic' }, r.ai
+        ? 'Scrieți tema și ce ați făcut azi, bifați la fiecare copil cum a fost, apoi „✨ Scrie propunerea”: AI-ul propune câteva rânduri, două întrebări pentru drum și un joc de acasă. Numele copiilor nu pleacă la AI. Citiți și schimbați înainte să trimiteți: nimic nu pleacă singur.'
+        : 'Scrieți tema și ce ați făcut azi, bifați la fiecare copil cum a fost, apoi „✨ Fă o propunere”: aplicația pune bifele în câteva rânduri. Citiți și schimbați înainte să trimiteți: nimic nu pleacă singur.'),
+      fZi, sus),
+    card(`👧 Copiii (${prezenti.length})`, h('div', { class: 'g-lista' }, ...prezenti.map(copil)),
+      absenti.length ? h('details', {}, h('summary', { class: 'g-mic' }, `Absenți azi (${absenti.length})`), h('div', { class: 'g-lista' }, ...absenti.map(copil))) : null,
+      poate ? h('div', { class: 'g-rand' }, btn('📤 Trimite toate rapoartele gata', async () => {
+        try { const x = await api.post(`${B}/trimite`, { zi: r.zi }); mesaj(sus, x.trimise ? `✓ Am trimis ${x.trimise} ${x.trimise === 1 ? 'raport' : 'rapoarte'}.` : 'Nu e niciun raport gata de trimis.', !!x.trimise); await reia(); } catch (ex) { mesaj(sus, ex.message, false); }
+      })) : null));
 }
 
 async function lunaContabilitate(id) {

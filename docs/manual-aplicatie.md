@@ -122,7 +122,7 @@ aplicația.”
 8. **Invită un coleg** și perioada gratuită a școlii
 9. **Contul meu**: date, parolă, notificări
 10. **Ce e nou** (pe versiuni)
-11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
+11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
     cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță
 
 ## Unde stau articolele (sursa unică)
@@ -296,6 +296,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     `gradinita-*` din `public/js/manual/art-gradinita.js`, separate de manualul școlii). Teste: `test/gradinita.test.js`.
   - Separarea e verificată de `test/produse-gradinita.test.js`: școala și familia nu importă nimic din `js/mici/` sau
     `js/gradinita/`, iar acestea nu importă nimic din școală; tabletele școlii nu le descarcă; pornirea fiecăreia are sub 150 KB.
+- 🌙 Grădinița: **Raportul de seară** (fila grupei, educatoarele grupei și directorul): tema zilei și ce s-a făcut la grupă,
+  apoi la fiecare copil starea, masa, somnul și bifele zilei; **✨ Scrie propunerea** dă 3–5 rânduri pentru părinți, două
+  întrebări pentru drumul spre casă și un joc de 5 minute pentru acasă. Educatoarea citește, schimbă și trimite (unul sau toate).
+  Propunerea o scrie modelul AI ieftin (Haiku; se schimbă pe Render cu `CENTRE_AI_MODEL`), fără numele copiilor și fără alergii;
+  fără cheie, un șablon. Părintele vede „🌙 Ziua de azi la grădiniță” sus pe pagina lui (doar varianta trimisă).
 - 🍲 Grădinița: **Porțiile pentru mâine** (director, secretariat, contabilitate): pe fiecare grupă înscrișii, absențele anunțate
   de părinți și porțiile, plus meniul zilei și porțiile separate pentru alergii (numele copiilor doar la director).
 - 💰 Grădinița: **Hrana pe lună**: regulile puse de grădiniță (tariful pe zi pe program, ce absențe se scad, ora-limită,
