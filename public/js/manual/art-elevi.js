@@ -297,8 +297,8 @@ export default [
     cuvinte: 'harta clasei drumul lectiilor aventura unde a ajuns fiecare copil',
     pasi: [
       'În meniul **Clasa mea**, apăsați **🗺️ Harta clasei**.',
-      'Apăsați **🗺️ Deschide harta clasei**.',
-      'Pe drumul lecțiilor din programă vedeți pe ce lecție lucrează fiecare copil și câți copii știu fiecare lecție.',
+      'Harta apare direct pe pagină: pe drumul lecțiilor din programă vedeți pe ce lecție lucrează fiecare copil și câți copii știu fiecare lecție.',
+      'Pentru tablă, apăsați **⛶ Harta mare, pe tablă**: harta se deschide mare, peste pagină.',
     ],
     note: [
       'Copiii își văd harta lor din Provocarea zilei, cu butonul „Harta mea”, iar părinții o văd pe pagina lor.',
@@ -317,7 +317,7 @@ export default [
       'Apăsați **+ Diplomă**.',
       'Alegeți un model gata făcut (de exemplu „Cel mai bun cititor”) sau scrieți semnul, titlul și textul „Pentru ce”.',
       'Dacă vreți alt model pentru această diplomă, apăsați butonul **🎨 Model**.',
-      'La „Cui o dai?”, bifați unul sau mai mulți copii (sau „Toată clasa”).',
+      'La „Cui o dați?”, bifați unul sau mai mulți copii (sau „Toată clasa”).',
       'Apăsați **🏆 Dă diploma și tipărește**.',
     ],
     note: [
@@ -345,6 +345,55 @@ export default [
 
   // ---------------------------------------------------------------- Părinți
   {
+    id: 'elevi-legatura-parinti',
+    titlu: 'Cum comunic cu părinții: anunțuri, mesaje și cereri?',
+    roluri: ['profesor', 'director'],
+    pagini: ['/clasa/:id/legatura'],
+    cuvinte: 'parinti parinte familie familii mesaj mesaje anunt anunturi sedinta cerere cereri invoire absenta absente motivare scutire adeverinta discutie intalnire comunicare whatsapp confirmare citit notificare legatura',
+    pasi: [
+      'În meniul **Clasa mea**, la „Rapoarte și părinți”, apăsați **💬 Legătura cu părinții**. Numărul roșu din meniu arată mesajele necitite și cererile noi.',
+      'Pentru un anunț: la fila **📣 Anunțuri**, scrieți titlul și textul. Bifați „❗ Important” dacă vreți ca familiile să confirme că l-au citit, apoi apăsați **📣 Trimite anunțul**.',
+      'Sub fiecare anunț vedeți câte familii l-au citit. Apăsați **👀 Cine nu l-a citit** ca să vedeți numele.',
+      'Pentru mesaje: la fila **💬 Mesaje**, apăsați pe numele elevului. Discuțiile cu mesaje necitite sunt primele. Scrieți răspunsul și apăsați **➤ Trimite**.',
+      'Pentru cereri: la fila **📝 Cereri** vedeți anunțurile de absență, cererile de învoire, cererile pentru o discuție și altele. Scrieți răspunsul în căsuță și apăsați **✅ Rezolvată**, **⏳ În lucru** sau **✋ Nu se poate**.',
+      'Dacă o cerere ține de secretariat (de exemplu un transfer), apăsați **➡️ La secretariat**. Ce ați scris în căsuță ajunge la secretariat ca notă.',
+      'La fila **⚙️ Setări** alegeți dacă familiile vă pot scrie mesaje și scrieți când răspundeți (de exemplu „în zilele de școală, între 8 și 16”). Apăsați **💾 Salvează**.',
+    ],
+    note: [
+      'Familiile scriu de pe pagina părinților, cu linkul din **📬 Raport pentru părinți**, sau din aplicația pentru familii (butonul 🏫 Școala de la copil, în zona părintelui). Pagina arată câte familii au linkul.',
+      'Doar adulți: copiii nu văd și nu scriu nimic aici.',
+      'Mesajele și cererile le văd învățătorul clasei și profesorii clasei. Directorul le vede doar dacă clasa nu are învățător. Anunțurile le trimit învățătorul și directorul.',
+      'Familiile din aplicație primesc o notificare pe telefon și un email (dacă nu le-au oprit). Cele care au doar linkul văd noutățile când îl deschid.',
+      'Cererile de adeverință ajung direct la secretariat. Cererile nu sunt formulare oficiale: hotărâți după regulamentul școlii. Actul medical se predă tot pe hârtie.',
+      'Familia poate trimite cel mult 20 de mesaje și 10 cereri pe zi. Mesajele, anunțurile și cererile se șterg singure după 400 de zile.',
+    ],
+  },
+  {
+    id: 'elevi-raportul-zilei',
+    titlu: 'Cum trimit părinților raportul zilei (ce a făcut copilul azi la școală)?',
+    roluri: ['profesor', 'director'],
+    pagini: ['/clasa/:id/raportul-zilei'],
+    cuvinte: 'raport zilnic raportul zilei azi seara finalul zilei parinti familie ce a lucrat bine sprijin acasa comportament masa a mancat stare bucuros obosit suparat anunt maine propunere scrie dezvolta ai automat trimite tuturor citit',
+    pasi: [
+      'În meniul **Clasa mea**, la „Rapoarte și părinți”, apăsați **📝 Raportul zilei**. Se deschide ziua de azi; cu săgețile ← → sau cu data alegeți o zi din ultimele 14.',
+      'Apăsați pe numele unui elev. Se deschide fereastra lui.',
+      'Bifați **Starea zilei** (😄 bucuros, 🙂 liniștit, 😴 obosit, 😟 supărat), **🍽️ Masa** (a mâncat tot, o parte, nu a mâncat) și ce se potrivește la **Comportament**. Dacă vreți, scrieți o notă scurtă.',
+      'La **📚 Ce a lucrat azi** apare ce a făcut elevul în aplicație (lecțiile de la tablă, întrebările, jocurile, steluțele). Îl puteți schimba sau completa; **↻ Ia din aplicație** pune lista la loc.',
+      'Dacă vreți, scrieți în căsuța de idei câteva cuvinte (de exemplu „a citit primul text fără ajutor”), apoi apăsați **✨ Scrie propunerea**. Se completează „Ce a mers bine”, „Unde mai are nevoie de sprijin” și „Ce puteți face acasă”.',
+      'Citiți propunerea și schimbați ce e nevoie. Ca să duceți o idee până la capăt, scrieți-o în câteva cuvinte într-o secțiune și apăsați **✨ Dezvoltă** lângă ea.',
+      'Apăsați **📤 Trimite familiei**, sau **💾 Salvează** dacă vreți să-l trimiteți mai târziu. Butonul **Salvează, apoi …** trece direct la elevul următor.',
+      'La sfârșit, apăsați **📤 Trimite tuturor**: pleacă toate rapoartele salvate și netrimise. La **📣 Anunț pentru mâine** scrieți ce e valabil pentru toată clasa și apăsați **💾 Salvează anunțul**: apare la sfârșitul fiecărui raport al zilei.',
+    ],
+    note: [
+      'Propunerea e text scris automat (cu inteligență artificială), din bife, din ce a lucrat elevul și din ideile dumneavoastră. Verificați-o înainte de trimitere: răspunderea pentru ce pleacă la familie e a celui care trimite.',
+      'Numele copilului și ale colegilor nu pleacă din aplicație: le scoatem înainte și punem prenumele la loc după. Nu scrieți în raport diagnostice sau alte date despre sănătate; la masă se notează doar cât a mâncat.',
+      'Raportul pleacă doar când apăsați **📤 Trimite familiei** sau **📤 Trimite tuturor**. Familia îl vede pe pagina părinților (partea „Școala”) și în aplicația pentru familii (butonul 🏫 Școala), cu notificare pe telefon și pe email, dacă nu le-a oprit.',
+      'Lângă fiecare elev vedeți dacă raportul e nescris, ciornă, trimis, citit de familie sau **✏️ schimbat, netrimis**. Dacă schimbați un raport trimis și doar îl salvați, familia vede în continuare varianta trimisă; apăsați **📤 Trimite din nou** (sau **📤 Trimite tuturor**) ca să plece varianta nouă.',
+      'Dacă închideți fereastra unui elev (✕, Escape sau clic în afara ei) fără să salvați, aplicația vă întreabă întâi.',
+      'Pagina o folosesc învățătorul și profesorii clasei. Copiii nu o văd. Rapoartele se șterg singure după 400 de zile.',
+    ],
+  },
+  {
     id: 'elevi-raport-parinti',
     titlu: 'Cum trimit părinților raportul săptămânii?',
     roluri: ['profesor', 'director'],
@@ -353,7 +402,7 @@ export default [
     pasi: [
       'În meniul **Clasa mea**, apăsați **📬 Raport pentru părinți**.',
       'Alegeți săptămâna cu săgețile ◀ și ▶.',
-      'Dacă vreți, scrieți la „✏️ Mesajul tău pentru toată clasa” și apăsați **💾 Salvează**.',
+      'Dacă vreți, scrieți la „✏️ Mesajul dumneavoastră pentru toată clasa” și apăsați **💾 Salvează**.',
       'La un elev, apăsați **✏️ Mesaj** ca să scrieți ceva doar pentru părinții lui.',
       'Apăsați **💾 Salvează și copiază**, apoi lipiți mesajul în WhatsApp sau SMS. Puteți apăsa și **💬 Deschide WhatsApp**.',
       'Pentru mesajul unui elev fără să-l deschideți, apăsați **📋 WhatsApp** pe rândul lui.',
@@ -657,7 +706,8 @@ export default [
       'Pentru o listă pe hârtie, apăsați **🖨️ Tipărește**; pentru Excel, apăsați **⬇️ Excel (CSV)**.',
     ],
     note: [
-      'Propunerea este media calificativelor de la testele din perioadă. Fără test, vine din exercițiile din jocuri și teme, dacă sunt cel puțin 20 de răspunsuri.',
+      'Propunerea este media calificativelor de la testele din perioadă. Fără test, vine din exercițiile din jocuri și teme, dacă sunt cel puțin 20 de răspunsuri. Din exerciții apar doar materiile din programa clasei (nu și Șah, Știai că? sau limbile străine de acasă); o materie cu test de unitate apare mereu.',
+      'La clasa pregătitoare nu se dau calificative: pagina nu apare în meniu, iar progresul se trece în raportul anual, pe domenii.',
       'Calificativul propus are conturul punctat; cel pus de dumneavoastră e plin.',
       'Dacă nu apare nicio materie, dați un test de unitate sau lăsați copiii să exerseze.',
     ],
@@ -913,7 +963,7 @@ export default [
       'Pentru un singur copil: pe pagina elevului, apăsați **🗂️ Fișa pentru ședință**.',
       'Alegeți perioada: ultima lună, ultimele 3 luni, ultimele 6 luni sau tot anul.',
       'Scrieți mesajul pentru toți părinții (la clasă) sau observațiile despre copil (la un singur elev).',
-      'Dacă vreți loc pentru notițe de mână, bifați „Lasă rânduri libere pentru notițe de mână”.',
+      'Dacă vreți loc pentru notițe de mână, bifați „Lăsați rânduri libere pentru notițe de mână”.',
       'Apăsați **🖨️ Tipărește** (sau salvați ca PDF din fereastra de tipărire).',
     ],
     note: [

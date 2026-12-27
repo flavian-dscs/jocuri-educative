@@ -98,6 +98,9 @@ test('raportul săptămânal: copilul, clasa, mesajele, comparația', async () =
     r = await anonim('GET', `/parinte/${tok}`);
     assert.equal(r.body.saptamana.week, '2026-12-07');
     assert.equal(r.body.saptamana.nota_clasa, 'Săptămâna viitoare avem serbare.');
+    // titlurile lecțiilor vin cu răspunsul: pagina părinților nu mai descarcă tot catalogul
+    assert.equal(typeof r.body.titluri, 'object');
+    for (const l of r.body.saptamana.lectii) assert.ok(r.body.titluri[l], `titlul lecției ${l}`);
     // joi: părinții văd încă săptămâna trecută
     process.env.ZI_AZI = '2026-12-10';
     r = await anonim('GET', `/parinte/${tok}`);

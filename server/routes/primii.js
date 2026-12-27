@@ -42,7 +42,7 @@ router.get('/orgs/:orgId/primii/echipa', (req, res) => {
   res.json({
     roluri: ROLURI,
     pot_edita: conduce,
-    eu: { in_echipa: inEchipa(req.user, orgId), roluri: roluriUser(orgId, req.user.id) },
+    eu: { in_echipa: inEchipa(req.user, orgId), vede_documente: inEchipa(req.user, orgId) || ePersonal(req.user, orgId), roluri: roluriUser(orgId, req.user.id) },
     membri: membri.map((m) => ({ id: m.id, nume: m.name, email: conduce ? m.email : undefined, rol_scoala: m.role, roluri: roluri.get(m.id) || [] })),
   });
 });
@@ -187,7 +187,7 @@ router.delete('/orgs/:orgId/primii/documente/:id', (req, res) => {
   cereEchipa(req, orgId);
   const d = one('SELECT id, created_by, titlu FROM primii_documente WHERE id = ? AND org_id = ? AND sters_la IS NULL', Number(req.params.id), orgId);
   if (!d) throw new HttpError(404, 'Documentul nu există.');
-  if (!poateConduce(req.user, orgId) && d.created_by !== req.user.id) throw new HttpError(403, 'Poți șterge doar documentele încărcate de tine.');
+  if (!poateConduce(req.user, orgId) && d.created_by !== req.user.id) throw new HttpError(403, 'Puteți șterge doar documentele încărcate de dumneavoastră.');
   // ștergem conținutul (ca să elibereze spațiul), păstrăm urma în jurnal
   run("UPDATE primii_documente SET sters_la = datetime('now'), continut = X'', marime = 0 WHERE id = ?", d.id);
   log(req.user.id, orgId, 'document PRIMII șters', { document: d.titlu });
@@ -276,16 +276,16 @@ router.get('/orgs/:orgId/primii/evidenta', (req, res) => {
 function citesteActivitate(req, orgId) {
   const b = req.body || {};
   const cls = one('SELECT * FROM classes WHERE id = ? AND org_id = ? AND active = 1', Number(b.class_id), orgId);
-  if (!cls) throw new HttpError(400, 'Alege clasa.');
-  if (!inEchipa(req.user, orgId) && !classRights(req.user, cls).access) throw new HttpError(403, 'Nu ai acces la această clasă.');
+  if (!cls) throw new HttpError(400, 'Alegeți clasa.');
+  if (!inEchipa(req.user, orgId) && !classRights(req.user, cls).access) throw new HttpError(403, 'Nu aveți acces la această clasă.');
   const tag = String(b.tag || '');
-  if (!TAGURI[tag]) throw new HttpError(400, 'Alege tipul activității.');
+  if (!TAGURI[tag]) throw new HttpError(400, 'Alegeți tipul activității.');
   const zi = date(b.zi, 'Data');
   if (zi > new Date().toISOString().slice(0, 10)) throw new HttpError(400, 'Data nu poate fi în viitor.');
   const elevi = all('SELECT id FROM students WHERE class_id = ? AND active = 1', cls.id).map((x) => x.id);
   const participanti = [...new Set((Array.isArray(b.participanti) ? b.participanti : []).map(Number))].filter((id) => elevi.includes(id));
   const parinti = b.parinti == null || b.parinti === '' ? 0 : int(b.parinti, 'Numărul de părinți', { min: 0, max: 500 });
-  if (!participanti.length && !parinti) throw new HttpError(400, 'Bifează copiii care au participat.');
+  if (!participanti.length && !parinti) throw new HttpError(400, 'Bifați copiii care au participat.');
   return {
     class_id: cls.id, tag, zi, participanti, parinti,
     titlu: str(b.titlu, 'Ce ați făcut', { max: 150 }),
@@ -309,7 +309,7 @@ function activitateaMea(req) {
   const a = one('SELECT * FROM primii_activitati WHERE id = ? AND sters_la IS NULL', Number(req.params.id));
   if (!a) throw new HttpError(404, 'Activitatea nu există.');
   requireOrgMember(req.user, a.org_id);
-  if (!poateConduce(req.user, a.org_id) && a.created_by !== req.user.id) throw new HttpError(403, 'Poți schimba doar activitățile trecute de tine.');
+  if (!poateConduce(req.user, a.org_id) && a.created_by !== req.user.id) throw new HttpError(403, 'Puteți schimba doar activitățile trecute de dumneavoastră.');
   return a;
 }
 router.put('/primii/activitati/:id', (req, res) => {

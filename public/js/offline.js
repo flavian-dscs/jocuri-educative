@@ -44,7 +44,7 @@ export function pregatesteAutomat() {
   if (pornitAutomat || (pregatitLa() || '').slice(0, 10) === azi()) return;
   // pe date mobile sau cu „economisire de date” nu descărcăm singuri
   const net = navigator.connection;
-  if (net?.saveData || /(^|-)2g$/.test(net?.effectiveType || '')) return;
+  if (net?.saveData || /(^|-)2g$|3g$/.test(net?.effectiveType || '') || net?.type === 'cellular') return;
   pornitAutomat = true;
   setTimeout(() => pregateste(), 15000);
 }
@@ -76,10 +76,10 @@ export function cardFaraInternet() {
     bara.hidden = true;
     buton.disabled = false;
     if (ok) scrie();
-    else stare.textContent = navigator.onLine ? 'Nu am putut descărca acum. Încearcă din nou.' : 'Ai nevoie de internet ca să descarci jocurile.';
+    else stare.textContent = navigator.onLine ? 'Nu am putut descărca acum. Încercați din nou.' : 'Aveți nevoie de internet ca să descărcați jocurile.';
   } }, '📥 Descarcă jocurile acum');
   return h('div', { class: 'stack' },
-    h('p', { style: { margin: 0 } }, 'Dacă pică internetul în clasă, jocurile merg mai departe pe tablă. Pentru asta, deschide platforma o dată cu internet pe calculatorul de la tablă: jocurile se descarcă singure, în fiecare zi.'),
+    h('p', { style: { margin: 0 } }, 'Dacă pică internetul în clasă, jocurile merg mai departe pe tablă. Pentru asta, deschideți platforma o dată cu internet pe calculatorul de la tablă: jocurile se descarcă singure, în fiecare zi (aproximativ 150 MB; pe telefon, doar cu butonul de mai jos).'),
     h('ul', { class: 'small', style: { margin: 0 } },
       h('li', {}, 'Merg clasele și jocurile deschise înainte pe acest calculator, cu întrebările lor.'),
       h('li', {}, 'Rezultatele, bănuții și XP-ul se salvează singure când revine internetul.'),

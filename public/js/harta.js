@@ -120,7 +120,7 @@ export function hartaEl(h, date, opt = {}) {
   function rezumat(m) {
     if (clasa) {
       const lucreaza = date.elevi.length - m.neincepute.length;
-      return h('div', { class: 'harta-rezumat' }, `${lucreaza} din ${date.elevi.length} copii au început ${m.nume}. Apasă pe o lecție ca să vezi cine e acolo.`);
+      return h('div', { class: 'harta-rezumat' }, `${lucreaza} din ${date.elevi.length} copii au început ${m.nume}. Apăsați pe o lecție ca să vedeți cine e acolo.`);
     }
     if (opt.drum) {
       const parcurse = m.unitati.reduce((a, u) => a + u.lectii.filter((l) => l.parcursa).length, 0);

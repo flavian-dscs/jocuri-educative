@@ -56,7 +56,7 @@ router.put('/:orgId/setari', (req, res) => {
   if (b.vacanta_mobila !== undefined) {
     const optiuni = require('../calendar').ANI.flatMap((a) => a.mobila);
     const v = b.vacanta_mobila || null;
-    if (v && !optiuni.includes(v)) throw new HttpError(400, 'Alege una dintre săptămânile propuse pentru vacanța intersemestrială.');
+    if (v && !optiuni.includes(v)) throw new HttpError(400, 'Alegeți una dintre săptămânile propuse pentru vacanța intersemestrială.');
     run('UPDATE organizations SET vacanta_mobila = ? WHERE id = ?', v, org.id);
     log(req.user.id, org.id, 'setări școală', { 'vacanța intersemestrială': v || 'nealeasă' });
   }
@@ -177,7 +177,7 @@ router.post('/:orgId/members/:userId/reset-password', (req, res) => {
     userId,
   );
   if (!target) throw new HttpError(404, 'Persoana nu face parte din școală.');
-  if (target.is_superadmin && !req.user.is_superadmin) throw new HttpError(403, 'Nu poți reseta parola acestui cont.');
+  if (target.is_superadmin && !req.user.is_superadmin) throw new HttpError(403, 'Nu puteți reseta parola acestui cont.');
   // parola e a contului, nu a școlii: dacă persoana e și în altă școală, o resetează doar ea („Am uitat parola”)
   const altaScoala = one('SELECT 1 AS da FROM org_members WHERE user_id = ? AND org_id != ? LIMIT 1', userId, org.id);
   if (altaScoala && !req.user.is_superadmin) {

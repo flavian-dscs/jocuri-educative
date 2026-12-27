@@ -43,7 +43,7 @@ const LEVELS = { normal: 'Normal', recapitulare: 'Recapitulare (mai ușor)' };
 /** Perechile „termen = definiție”, câte una pe rând (sau despărțite prin „|” la import). */
 function pairs(text) {
   const rows = (Array.isArray(text) ? text : String(text || '').split(/\r?\n/)).map((x) => String(x).trim()).filter(Boolean);
-  if (rows.length < 2 || rows.length > 8) throw new HttpError(400, 'Scrie între 2 și 8 perechi, câte una pe rând, de forma: termen = definiție.');
+  if (rows.length < 2 || rows.length > 8) throw new HttpError(400, 'Scrieți între 2 și 8 perechi, câte una pe rând, de forma: termen = definiție.');
   const out = rows.map((r, i) => {
     const k = r.indexOf('=');
     if (k < 0) throw new HttpError(400, `Perechea ${i + 1} nu are semnul „=” (scrie: termen = definiție).`);
@@ -65,7 +65,7 @@ const pieces = (s) => String(s || '').split('/').map((x) => x.trim()).filter(Boo
 function lessonId(v) {
   if (v == null || v === '') return null;
   const s = String(v).trim();
-  if (!/^[1-4]-[a-z]+-[a-z0-9-]{1,60}$/.test(s)) throw new HttpError(400, 'Lecția aleasă nu este validă.');
+  if (!/^[1-4]-[a-z]+-[a-z0-9-]{1,60}$/.test(s) && !/^cp-[a-z0-9-]{1,60}$/.test(s)) throw new HttpError(400, 'Lecția aleasă nu este validă.');
   return s;
 }
 
@@ -73,7 +73,7 @@ function lessonId(v) {
 function questionFields(b) {
   const kind = oneOf(b.kind, 'Tipul exercițiului', Object.keys(KINDS));
   const q = {
-    grade: int(b.grade, 'Clasa', { min: 1, max: 4 }),
+    grade: int(b.grade, 'Clasa', { min: 0, max: 4 }), // 0 = clasa pregătitoare (decizia lui Flavian, 26.12.2026)
     subject: oneOf(b.subject, 'Materia', Object.keys(SUBJECTS)),
     topic: str(b.topic, 'Tema', { required: false, max: 60 }),
     kind,
@@ -88,7 +88,7 @@ function questionFields(b) {
   if (kind === 'alegere') {
     q.answer = str(b.answer, 'Răspunsul corect', { max: 80 });
     const wrong = (Array.isArray(b.wrong) ? b.wrong : [b.wrong1, b.wrong2, b.wrong3]).map((w) => (w == null ? '' : String(w).trim())).filter(Boolean);
-    if (!wrong.length) throw new HttpError(400, 'Scrie cel puțin un răspuns greșit.');
+    if (!wrong.length) throw new HttpError(400, 'Scrieți cel puțin un răspuns greșit.');
     if (wrong.length > 3) throw new HttpError(400, 'Pot fi cel mult 3 răspunsuri greșite.');
     for (const w of wrong) if (w.length > 80) throw new HttpError(400, 'Un răspuns poate avea cel mult 80 de caractere.');
     if (new Set([q.answer, ...wrong].map((x) => x.toLowerCase())).size !== wrong.length + 1) throw new HttpError(400, 'Răspunsurile trebuie să fie diferite între ele.');
@@ -97,7 +97,7 @@ function questionFields(b) {
     q.answer = oneOf(b.answer, 'Răspunsul corect', ['Adevărat', 'Fals']);
   } else if (kind === 'numar') {
     // câmpul gol ar deveni 0 (Number('') === 0): un răspuns lipsă nu e „0”
-    if (String(b.answer ?? '').trim() === '') throw new HttpError(400, 'Completează câmpul „Răspunsul corect (număr)”.');
+    if (String(b.answer ?? '').trim() === '') throw new HttpError(400, 'Completați câmpul „Răspunsul corect (număr)”.');
     const n = int(String(b.answer ?? '').replace(/\s|\./g, ''), 'Răspunsul corect (număr)', { min: -1000000, max: 1000000 });
     q.answer = String(n);
   } else if (kind === 'potrivire') {
@@ -105,7 +105,7 @@ function questionFields(b) {
     if (!q.prompt) q.prompt = 'Unește fiecare termen cu definiția lui.';
   } else {
     const p = pieces(b.answer);
-    if (p.length < 2 || p.length > 10) throw new HttpError(400, kind === 'silabe' ? 'Scrie între 2 și 10 silabe, despărțite prin „/” (de exemplu: ma / ri / na).' : 'Scrie între 2 și 10 bucăți, despărțite prin „/” (de exemplu: Ana / are / mere).');
+    if (p.length < 2 || p.length > 10) throw new HttpError(400, kind === 'silabe' ? 'Scrieți între 2 și 10 silabe, despărțite prin „/” (de exemplu: ma / ri / na).' : 'Scrieți între 2 și 10 bucăți, despărțite prin „/” (de exemplu: Ana / are / mere).');
     if (p.some((x) => x.length > 30)) throw new HttpError(400, 'O bucată poate avea cel mult 30 de caractere.');
     q.answer = p.join(' / ');
     if (!q.prompt) q.prompt = kind === 'silabe' ? 'Formează cuvântul din silabe.' : 'Ordonează cuvintele ca să obții o propoziție.';
@@ -123,8 +123,8 @@ function questionFields(b) {
  */
 function parseImport(text, defaults) {
   const lines = String(text || '').split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
-  if (!lines.length) throw new HttpError(400, 'Lipește cel puțin un rând.');
-  if (lines.length > 200) throw new HttpError(400, 'Poți importa cel mult 200 de întrebări odată.');
+  if (!lines.length) throw new HttpError(400, 'Lipiți cel puțin un rând.');
+  if (lines.length > 200) throw new HttpError(400, 'Puteți importa cel mult 200 de întrebări odată.');
   return lines.map((line, i) => {
     const parts = line.split('|').map((x) => x.trim());
     const [prompt, answer, ...wrong] = parts;

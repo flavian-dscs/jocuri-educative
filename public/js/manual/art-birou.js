@@ -498,6 +498,27 @@ export default [
     ],
   },
   {
+    id: 'birou-legatura-parinti',
+    titlu: 'Cum trimit un anunț pentru toată școala și cum rezolv cererile părinților?',
+    roluri: ['director', 'secretariat'],
+    pagini: ['/scoala/:orgId/legatura'],
+    cuvinte: 'parinti familii anunt anunturi toata scoala vacanta zi libera cereri cerere adeverinta transfer secretariat raspuns rezolvata legatura',
+    pasi: [
+      'Directorul: meniul școlii → **💬 Legătura cu părinții**. Secretariatul: **🗂️ Biroul școlii** → **💬 Cereri de la părinți**. Numărul roșu arată cererile noi.',
+      'Anunț pentru toate familiile (doar directorul): la fila **📣 Anunțuri pentru școală**, scrieți titlul și textul, bifați „❗ Important” dacă vreți confirmare, apoi apăsați **📣 Trimite tuturor familiilor**.',
+      'Cererile: la fila **📝 Cereri pentru secretariat** sunt cererile de adeverință și cele trimise mai departe de învățători.',
+      'La o cerere de adeverință, apăsați **📄 Fă adeverința**: se deschide pagina **📄 Adeverințe pentru elevi** cu elevul și scopul completate. Alegeți modelul și apăsați **🖨️ Emit și tipăresc**.',
+      'După tipărire, cererea se marchează singură rezolvată, iar familia află că adeverința e gata și o poate ridica de la secretariat.',
+      'La celelalte cereri, scrieți răspunsul în căsuță și apăsați **✅ Rezolvată**, **⏳ În lucru** sau **✋ Nu se poate**.',
+    ],
+    note: [
+      'Anunțul școlii ajunge la familiile tuturor claselor: pe pagina părinților și în aplicația pentru familii (cu notificare). Îl văd și învățătorii, în pagina clasei.',
+      'Mesajele dintre familii și învățători nu apar aici: sunt ale fiecărei clase.',
+      'Adeverința se semnează și se ștampilează de mână, ca acum. Nu se trimite familiei pe internet.',
+      'Cererile se șterg singure după 400 de zile. Adeverințele emise rămân în registru.',
+    ],
+  },
+  {
     id: 'birou-documente-birou',
     titlu: 'Unde încarc statele de plată, contractele și celelalte documente ale biroului?',
     roluri: ['director', 'secretariat', 'contabilitate'],

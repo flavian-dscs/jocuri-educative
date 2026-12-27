@@ -50,13 +50,18 @@ router.put('/teste/:id/calificative', (req, res) => {
   res.json({ ok: true, puse: n, ...Ev.rezultateTest(h) });
 });
 
+const faraCalificativeLaCP = (cls) => {
+  if (Number(cls.grade) === 0) throw new HttpError(400, 'La clasa pregătitoare nu se dau calificative: progresul se trece în raportul anual, pe domenii.');
+};
 router.get('/classes/:id/calificative', (req, res) => {
   const cls = clasa(req);
+  faraCalificativeLaCP(cls);
   res.json({ clasa: { id: cls.id, name: className(cls), grade: cls.grade }, ...Ev.calificativePerioada(cls, String(req.query.perioada || '')) });
 });
 
 router.put('/classes/:id/calificative', (req, res) => {
   const cls = clasa(req);
+  faraCalificativeLaCP(cls);
   const b = req.body || {};
   const n = prinde(() => Ev.punePePerioada(cls, req.user.id, String(b.perioada || ''), String(b.subject || ''), b.calificative));
   log(req.user.id, cls.org_id, 'calificative pe perioadă', { clasa: className(cls), materie: b.subject, perioada: b.perioada, puse: n });

@@ -5,7 +5,7 @@
 <script src="/js/nativ.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script src="/js/fara-zoom.js"></script>
-<title>Spânzurătoarea</title>
+<title>Ghicește cuvântul</title>
 <link rel="stylesheet" href="../shared/joc.css">
 <style>
   .meci.comun { padding: 10px 14px; gap: 8px; }
@@ -19,6 +19,9 @@
   .desen { height: 100%; max-height: 52vh; aspect-ratio: 1; background: #fff; border-radius: 18px; box-shadow: var(--umbra); flex: 0 0 auto; }
   .desen .p { stroke: #3b4252; stroke-width: 6; stroke-linecap: round; fill: none; opacity: 0; transition: opacity .3s; }
   .desen .p.vizibil { opacity: 1; }
+  .desen .p.z { fill: #eef6ff; stroke-width: 4; }
+  .desen g.p circle { fill: #3b4252; stroke: none; }
+  .desen .p.morcov { fill: #f97316; stroke: #ea580c; stroke-width: 2; }
   .joc { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 12px; align-items: center; }
   .indiciu { font-size: clamp(1rem, 3vmin, 1.9rem); font-weight: 800; text-align: center; color: #374151; }
   .indiciu small { display: block; color: var(--muted); font-size: .6em; }
@@ -121,28 +124,28 @@
     return { cuvant: w.toUpperCase(), indiciu: ind, materie: 'Matematică' };
   }
 
-  // desenul clasic, din 8 bucăți
+  // la fiecare literă greșită, omul de zăpadă primește încă o bucată (8 bucăți); fără spânzurătoare
   const BUCATI = [
-    '<line class="p" x1="15" y1="190" x2="110" y2="190"/>',
-    '<line class="p" x1="45" y1="190" x2="45" y2="15"/>',
-    '<line class="p" x1="45" y1="15" x2="140" y2="15"/>',
-    '<line class="p" x1="140" y1="15" x2="140" y2="40"/>',
-    '<circle class="p" cx="140" cy="57" r="17"/>',
-    '<line class="p" x1="140" y1="74" x2="140" y2="128"/>',
-    '<path class="p" d="M110 96 L140 86 L170 96"/>',
-    '<path class="p" d="M118 168 L140 128 L162 168"/>',
+    '<path class="p" d="M20 186 Q100 172 180 186"/>',
+    '<circle class="p z" cx="100" cy="150" r="34"/>',
+    '<circle class="p z" cx="100" cy="98" r="25"/>',
+    '<circle class="p z" cx="100" cy="58" r="18"/>',
+    '<path class="p" d="M82 40 L118 40 M88 40 L90 20 L110 20 L112 40"/>',
+    '<g class="p"><circle cx="93" cy="54" r="2.5"/><circle cx="107" cy="54" r="2.5"/><circle cx="100" cy="92" r="2.5"/><circle cx="100" cy="104" r="2.5"/></g>',
+    '<path class="p morcov" d="M100 60 L120 64 L100 66 Z"/>',
+    '<path class="p" d="M76 96 L46 78 M52 82 L44 88 M124 96 L154 78 M148 82 L156 88"/>',
   ];
 
   Joc.porneste({
     id: 'spanzuratoarea',
-    titlu: 'Spânzurătoarea',
+    titlu: 'Ghicește cuvântul',
     icon: '🔤',
     ecran: 'comun',
     descriere: 'Ghicește cuvântul literă cu literă. Indiciul vine din lecții!',
     reguli: [
       'Pe ecran apare un indiciu (o întrebare din materiile alese) și liniuțe pentru fiecare literă a răspunsului.',
       'Jucătorii aleg pe rând câte o literă. Literă bună = un punct și mai alegi o dată.',
-      `Literă greșită = se mai desenează o bucată, iar rândul trece la celălalt. După ${GRESELI} greșeli, cuvântul se dezvăluie.`,
+      `Literă greșită = omul de zăpadă primește încă o bucată, iar rândul trece la celălalt. După ${GRESELI} greșeli, cuvântul se dezvăluie.`,
       `Cine completează cuvântul primește încă ${BONUS} puncte.`,
       `Se joacă ${CUVINTE_PE_DUEL} cuvinte (sau, pe timp, câte încap). Câștigă cine are mai multe puncte.`,
     ],
@@ -150,25 +153,25 @@
       singur: [
         'Pe ecran apare un indiciu (o întrebare din lecții) și câte o liniuță pentru fiecare literă a răspunsului.',
         'Alege câte o literă. Dacă e în cuvânt, apare la locul ei.',
-        `Literă greșită = se mai desenează o bucată. Ai voie la ${GRESELI - 1} greșeli la fiecare cuvânt.`,
+        `Literă greșită = omul de zăpadă primește încă o bucată. Ai voie la ${GRESELI - 1} greșeli la fiecare cuvânt.`,
         `Câte cuvinte ghicești din ${CUVINTE_PE_DUEL}? Nu te grăbește nimeni!`,
       ],
       kooli: [
         'Pe ecran apare un indiciu (o întrebare din lecții) și câte o liniuță pentru fiecare literă a răspunsului.',
         'Tu și Kooli alegeți pe rând câte o literă. Literă bună = un punct și mai alegi o dată.',
-        'Literă greșită = se mai desenează o bucată, iar rândul trece la celălalt.',
+        'Literă greșită = omul de zăpadă primește încă o bucată, iar rândul trece la celălalt.',
         `Cine completează cuvântul primește încă ${BONUS} puncte. După ${CUVINTE_PE_DUEL} cuvinte, câștigă cine are mai multe puncte.`,
       ],
       familie: [
         'Pe ecran apare un indiciu (o întrebare din lecții) și câte o liniuță pentru fiecare literă a răspunsului.',
         'Alegeți pe rând câte o literă. Literă bună = un punct și mai alegi o dată.',
-        'Literă greșită = se mai desenează o bucată, iar rândul trece la celălalt.',
+        'Literă greșită = omul de zăpadă primește încă o bucată, iar rândul trece la celălalt.',
         `Cine completează cuvântul primește încă ${BONUS} puncte. După ${CUVINTE_PE_DUEL} cuvinte, câștigă cine are mai multe puncte.`,
       ],
       online: [
         'Amândoi vedeți același indiciu (o întrebare din lecții) și aceleași liniuțe.',
         'Alegeți pe rând câte o literă, fiecare pe telefonul lui. Literă bună = un punct și mai alegi o dată.',
-        'Literă greșită = se mai desenează o bucată, iar rândul trece la celălalt.',
+        'Literă greșită = omul de zăpadă primește încă o bucată, iar rândul trece la celălalt.',
         `Cine completează cuvântul primește încă ${BONUS} puncte. După ${CUVINTE_PE_DUEL} cuvinte, câștigă cine are mai multe puncte.`,
       ],
     },

@@ -39,7 +39,7 @@ export function mesajParinti(r, prenume, link, titlu, gen) {
 }
 
 export function saptamanaCard(c) {
-  const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const body = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   let L = null;
   let week = null;
   let linkuri = null;
@@ -66,7 +66,7 @@ export function saptamanaCard(c) {
         h('span', { class: `badge ${d.vizibil ? 'good' : ''}` }, d.vizibil ? '✅ Se vede pe pagina părinților' : '⏳ Apare la părinți vineri, la 15:00'),
       ),
       h('div', { class: 'stack', style: { gap: '6px', marginTop: '10px' } },
-        h('b', {}, '✏️ Mesajul tău pentru toată clasa'),
+        h('b', {}, '✏️ Mesajul dumneavoastră pentru toată clasa'),
         notaClasa,
         h('div', { class: 'actions' },
           h('button', { class: 'btn btn-sm btn-primary', onclick: async () => (await api.put(`/classes/${c.id}/saptamana`, { week, nota_clasa: notaClasa.value }), toast('Am salvat mesajul pentru clasă.'), incarca()) }, '💾 Salvează'),
@@ -87,7 +87,7 @@ export function saptamanaCard(c) {
             label: '',
             render: (s) =>
               h('div', { class: 'actions', style: { flexWrap: 'nowrap' } },
-                h('button', { class: `btn btn-sm ${s.raport.nota_elev ? 'btn-accent' : ''}`, title: s.raport.nota_elev || 'Scrie un mesaj pentru părinții acestui copil', onclick: () => deschide(s) }, s.raport.nota_elev ? '✏️ Mesaj ✔' : '✏️ Mesaj'),
+                h('button', { class: `btn btn-sm ${s.raport.nota_elev ? 'btn-accent' : ''}`, title: s.raport.nota_elev || 'Scrieți un mesaj pentru părinții acestui copil', onclick: () => deschide(s) }, s.raport.nota_elev ? '✏️ Mesaj ✔' : '✏️ Mesaj'),
                 h('button', { class: 'btn btn-sm', title: 'Copiază mesajul pentru WhatsApp / SMS', onclick: () => copiaza(s) }, '📋 WhatsApp'),
               ),
           },
@@ -108,7 +108,7 @@ export function saptamanaCard(c) {
       await navigator.clipboard.writeText(text);
       toast(`Am copiat mesajul pentru părinții ${alCui(s.first_name, s.gender)}.`);
     } catch {
-      prompt('Copiază mesajul:', text);
+      prompt('Copiați mesajul:', text);
     }
   }
 
@@ -128,7 +128,7 @@ export function saptamanaCard(c) {
       title: `📬 Raportul ${alCui(s.first_name, s.gender)}`,
       wide: true,
       body: h('div', { class: 'stack' },
-        h('b', {}, `✏️ Mesajul tău pentru părinții ${alCui(s.first_name, s.gender)}`),
+        h('b', {}, `✏️ Mesajul dumneavoastră pentru părinții ${alCui(s.first_name, s.gender)}`),
         nota,
         h('div', { class: 'muted small' }, 'Așa arată mesajul de copiat. Pe pagina părinților apare același raport, cu butoane de exersat.'),
         pre,

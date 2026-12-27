@@ -58,12 +58,16 @@ function createApp() {
   app.disable('x-powered-by');
   app.set('trust proxy', 1);
 
-  app.use((_req, res, next) => {
+  app.use((req, res, next) => {
     res.set({
       'X-Content-Type-Options': 'nosniff',
       'Referrer-Policy': 'same-origin',
       'X-Frame-Options': 'SAMEORIGIN',
+      // microfonul doar pentru aplicația noastră (citirea cu voce, repetarea la limbi străine); fără cameră și locație
+      'Permissions-Policy': 'camera=(), geolocation=(), microphone=(self), payment=()',
     });
+    // pe HTTPS (live, în spatele proxy-ului): browserul ține minte să vină doar pe HTTPS
+    if ((req.get('x-forwarded-proto') || req.protocol).split(',')[0] === 'https') res.set('Strict-Transport-Security', 'max-age=31536000');
     next();
   });
 
@@ -141,6 +145,7 @@ function createApp() {
   const adeverinta = require('./adeverinta');
   app.use('/api', adeverinta.pub); // fără cont: verificarea unei adeverințe după cod
   app.use('/api', require('./routes/secretariat').pub); // fără cont: verificarea unei adeverințe de elev după cod (fără date despre elev)
+  app.use('/api', require('./routes/legatura').pub); // fără cont (linkul pentru părinți): anunțuri, mesaje și cereri către școală
   app.use('/api', adeverinta.prof);
   const scoli = require('./scoli');
   app.use('/api', scoli.pub); // fără cont: lista școlilor, „Încercați gratuit”, linkul de invitație al colegului
@@ -174,6 +179,10 @@ function createApp() {
   const secretariat = require('./routes/secretariat');
   app.use('/api', secretariat.router); // 📒 registrul de intrări-ieșiri și adeverințele elevilor (director, secretariat)
   app.use('/api', require('./routes/raport-invatare').router); // 📊 raportul învățării pentru director (consiliu și inspectorat)
+  app.use('/api', require('./routes/legatura').router); // 💬 legătura cu părinții: anunțuri, mesaje, cereri (învățător, director, secretariat)
+  app.use('/api', require('./routes/planificare').router); // 📅 planificarea calendaristică (învățători)
+  app.use('/api', require('./routes/calendar-director').router); // 🗓️ calendarul directorului (director, secretariat)
+  app.use('/api', require('./routes/raport-zilnic').router); // 📝 raportul zilei pentru părinți (învățători)
   app.use('/api', require('./routes/documente-birou').router); // 🗄️ documentele biroului (state de plată, contracte, decizii…)
   app.use('/api', require('./routes/pontaj').router); // ⏱️ pontajul (profesori, personal de proiect, secretariat, contabilitate)
   app.use('/api', require('./routes/rapoarte').router); // 📊 rapoarte pentru contabilitate: pe luni și pe proiect (CSV, de tipărit)
@@ -226,10 +235,12 @@ function createApp() {
     // erorile noastre (HttpError) au mesaje scrise pentru oameni; restul rămân ascunse
     const message =
       status >= 500 && !(err instanceof HttpError) && !err.expose
-        ? 'A apărut o eroare pe server. Încearcă din nou.'
+        ? 'A apărut o eroare pe server. Încercați din nou.'
         : err.type === 'entity.parse.failed'
           ? 'Datele trimise nu sunt valide.'
-          : err.message;
+          : err.type === 'entity.too.large' || status === 413
+            ? 'Fișierul sau textul trimis e prea mare.'
+            : err.message;
     res.status(status).json({ error: message });
   });
 

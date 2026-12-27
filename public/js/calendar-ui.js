@@ -32,7 +32,7 @@ export function bandaCalendar(orgId) {
 
 /** Directorul alege săptămâna vacanței intersemestriale (stabilită de inspectoratul județean). */
 export function alegereVacanta(org) {
-  const cont = h('div', { class: 'stack' }, h('p', { class: 'muted small' }, 'Se încarcă…'));
+  const cont = h('div', { class: 'stack' }, h('p', { class: 'muted small se-incarca' }, 'Se încarcă…'));
   api.get(`/orgs/${org.id}/calendar`).then((c) => {
     if (!c.an) return cont.replaceChildren(h('p', { class: 'muted small' }, 'Calendarul anului școlar următor va fi adăugat după publicarea ordinului ministrului.'));
     const sel = h('select', { style: { width: 'auto' }, onchange: async (e) => {

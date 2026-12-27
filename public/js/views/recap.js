@@ -34,7 +34,7 @@ function mesaj(r, titlu) {
 
 /** Cardul „Recapitularea de azi” de pe pagina clasei. */
 export function recapCard(c, licenseOk) {
-  const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const body = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   let L = null;
   const titlu = (id) => L?.gaseste(id)?.titlu || id;
 
@@ -59,7 +59,7 @@ export function recapCard(c, licenseOk) {
                 ),
                 h('div', { class: 'actions' },
                   h('button', { class: 'btn btn-sm btn-ghost', title: 'Mută recapitularea pe mâine', onclick: () => amana(x, 'maine') }, '⏭ Mâine'),
-                  h('button', { class: 'btn btn-sm btn-ghost', title: 'Clasa știe lecția: treci la următoarea recapitulare', onclick: () => amana(x, 'sari') }, '✓ Sări'),
+                  h('button', { class: 'btn btn-sm btn-ghost', title: 'Clasa știe lecția: treceți la următoarea recapitulare', onclick: () => amana(x, 'sari') }, '✓ Sări'),
                   h('button', { class: 'btn btn-sm btn-ghost', title: 'Scoate lecția din recapitulare', onclick: () => amana(x, 'scoate') }, '✕'),
                 ),
               ),
@@ -68,7 +68,7 @@ export function recapCard(c, licenseOk) {
           )
         : inCurs
           ? null
-          : h('div', { class: 'empty' }, r.total ? '🎉 Nimic de reluat azi.' : 'Când lucrezi o lecție cu clasa (joc, bilet, temă sau fișă) sau apeși „Am predat azi”, îți amintim să o reiei după o zi, o săptămână și o lună.'),
+          : h('div', { class: 'empty' }, r.total ? '🎉 Nimic de reluat azi.' : 'Când lucrați o lecție cu clasa (joc, bilet, temă sau fișă) sau apăsați „Am predat azi”, vă amintim să o reluați după o zi, o săptămână și o lună.'),
       urmeaza.length ? h('p', { class: 'small muted', style: { marginTop: '10px' } }, h('b', {}, 'Urmează: '), urmeaza.map((x) => `${titlu(x.lesson)} (${canda(x.due_on, azi)})`).join(' · ')) : null,
       r.invatate ? h('p', { class: 'small muted' }, `🎓 ${r.invatate} ${r.invatate === 1 ? 'lecție învățată' : 'lecții învățate'} (au trecut toate cele 3 recapitulări).`) : null,
     ].filter(Boolean));
@@ -119,8 +119,8 @@ export function recapCard(c, licenseOk) {
       body: h('div', { class: 'stack' },
         h('p', {}, '5 întrebări din: ', h('b', {}, lessons.map(titlu).join(', ')), '. Dacă clasa a greșit des ceva la lecțiile acestea, întrebarea revine.'),
         h('div', { class: 'recap-moduri' },
-          h('button', { class: 'recap-mod', onclick: () => porneste('tabla') }, h('div', { class: 'recap-mod-ic' }, '📽️'), h('b', {}, 'Pe tablă'), h('div', { class: 'muted small' }, 'Proiectezi întrebările, copiii răspund cu voce tare. La final spui tu cum a mers.')),
-          h('button', { class: 'recap-mod', onclick: () => porneste('tablete') }, h('div', { class: 'recap-mod-ic' }, '📱'), h('b', {}, 'Pe tablete'), h('div', { class: 'muted small' }, 'Fiecare elev răspunde cu codul sau QR-ul. Vezi pe loc cine și-a amintit.')),
+          h('button', { class: 'recap-mod', onclick: () => porneste('tabla') }, h('div', { class: 'recap-mod-ic' }, '📽️'), h('b', {}, 'Pe tablă'), h('div', { class: 'muted small' }, 'Proiectați întrebările, copiii răspund cu voce tare. La final spuneți dumneavoastră cum a mers.')),
+          h('button', { class: 'recap-mod', onclick: () => porneste('tablete') }, h('div', { class: 'recap-mod-ic' }, '📱'), h('b', {}, 'Pe tablete'), h('div', { class: 'muted small' }, 'Fiecare elev răspunde cu codul sau QR-ul. Vedeți pe loc cine și-a amintit.')),
         ),
         err,
       ),
@@ -142,7 +142,7 @@ export function recapCard(c, licenseOk) {
     const m = modal({
       title: '🔁 Cum a mers recapitularea?',
       body: h('div', { class: 'stack' },
-        h('p', { class: 'muted' }, 'După răspunsul tău aflăm când revine lecția: dacă au știut, peste mai mult timp; dacă au uitat, din nou mâine.'),
+        h('p', { class: 'muted' }, 'După răspunsul dumneavoastră aflăm când revine lecția: dacă au știut, peste mai mult timp; dacă au uitat, din nou mâine.'),
         h('div', { class: 'recap-moduri' },
           Object.entries(REZ).map(([k, [em, txt]]) =>
             h('button', {
@@ -175,12 +175,12 @@ export function recapCard(c, licenseOk) {
     const m = modal({
       title: '📅 Am predat azi',
       wide: true,
-      body: h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Alege lecțiile predate azi. Îți amintim să le reiei mâine, peste o săptămână și peste o lună.'), P.el, err),
+      body: h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Alegeți lecțiile predate azi. Vă amintim să le reluați mâine, peste o săptămână și peste o lună.'), P.el, err),
       actions: [h('button', { class: 'btn', onclick: () => m.close() }, 'Renunță'), ok],
     });
     ok.addEventListener('click', async () => {
       err.textContent = '';
-      if (!P.alese.size) return (err.textContent = 'Alege cel puțin o lecție.');
+      if (!P.alese.size) return (err.textContent = 'Alegeți cel puțin o lecție.');
       try {
         await api.post(`/classes/${c.id}/recapitulare/predat`, { lessons: [...P.alese] });
         m.close();

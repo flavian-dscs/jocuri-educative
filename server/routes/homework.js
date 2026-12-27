@@ -150,7 +150,7 @@ prof.post('/classes/:id/homework', (req, res) => {
   if (lessons.length > (b.kind === 'test' ? 40 : 12) || lessons.some((l) => !LECTIE.test(l))) throw new HttpError(400, 'Lecțiile alese nu sunt valide.');
   const subjects = [...new Set(Array.isArray(b.subjects) ? b.subjects.map(String) : [])];
   if (subjects.some((s) => !MATERII.includes(s))) throw new HttpError(400, 'Materiile alese nu sunt valide.');
-  if (!lessons.length && !subjects.length && b.kind !== 'test') throw new HttpError(400, 'Alege cel puțin o lecție sau o materie.');
+  if (!lessons.length && !subjects.length && b.kind !== 'test') throw new HttpError(400, 'Alegeți cel puțin o lecție sau o materie.');
   const grade = cls.grade >= 0 && cls.grade <= 4 ? cls.grade : int(b.grade, 'Clasa', { min: 1, max: 4 }); // 0 = clasa pregătitoare
   const kind = oneOf(b.kind || 'tema', 'Tipul', ['tema', 'bilet', 'fisa', 'test']);
   const bilet = kind === 'bilet';
@@ -162,12 +162,12 @@ prof.post('/classes/:id/homework', (req, res) => {
     const C = require('../catalog').catalog();
     unitate = String(b.unitate || '');
     const din = C.unitati.get(unitate);
-    if (!din || !unitate.startsWith(`${grade}|`)) throw new HttpError(400, 'Alege o unitate a clasei.');
+    if (!din || !unitate.startsWith(`${grade}|`)) throw new HttpError(400, 'Alegeți o unitate a clasei.');
     lessons.splice(0, lessons.length, ...din.filter((id) => !lessons.length || lessons.includes(id)));
   }
   // încălzirea de recapitulare = un bilet cu 5 întrebări din lecțiile de reluat
   const eRecap = bilet && b.recap === true;
-  if (eRecap && !lessons.length) throw new HttpError(400, 'Alege lecțiile de recapitulat.');
+  if (eRecap && !lessons.length) throw new HttpError(400, 'Alegeți lecțiile de recapitulat.');
   const count = test ? oneOf(Number(b.count) || 10, 'Numărul de întrebări', [10, 15, 20]) : eRecap ? 5 : bilet ? oneOf(Number(b.count) || 3, 'Numărul de întrebări', [3, 5]) : fisa ? oneOf(Number(b.count) || 10, 'Numărul de exerciții', [6, 10, 15, 20]) : oneOf(Number(b.count) || 10, 'Numărul de întrebări', [5, 10, 15, 20]);
   const o = b.options || {};
   const options = fisa
@@ -304,7 +304,7 @@ prof.post('/classes/:id/recapitulare/predat', (req, res) => {
   const cls = getClassOr404(req.params.id);
   requireClassAccess(req.user, cls);
   const lessons = [...new Set(Array.isArray(req.body?.lessons) ? req.body.lessons.map(String) : [])];
-  if (!lessons.length || lessons.length > 20 || lessons.some((l) => !LECTIE.test(l))) throw new HttpError(400, 'Alege lecțiile predate azi.');
+  if (!lessons.length || lessons.length > 20 || lessons.some((l) => !LECTIE.test(l))) throw new HttpError(400, 'Alegeți lecțiile predate azi.');
   res.json({ puse: recap.porneste(cls.id, lessons, { manual: true }) });
 });
 
@@ -334,7 +334,7 @@ prof.post('/classes/:id/recapitulare/incheie', (req, res) => {
   const peLectii = new Map();
   if (!dat) {
     const rez = all('SELECT correct, total FROM homework_results WHERE homework_id = ? AND total > 0', h.id);
-    if (!rez.length) throw new HttpError(409, 'Niciun elev nu a răspuns încă. Spune tu cum a mers.');
+    if (!rez.length) throw new HttpError(409, 'Niciun elev nu a răspuns încă. Spuneți dumneavoastră cum a mers.');
     general = recap.rezultatDin(rez.reduce((a, r) => a + r.correct / r.total, 0) / rez.length);
     for (const r of all('SELECT lesson, AVG(correct) AS p, COUNT(*) AS n FROM answers WHERE homework_id = ? AND lesson IS NOT NULL GROUP BY lesson', h.id)) if (r.n >= 3) peLectii.set(r.lesson, recap.rezultatDin(r.p));
   }
@@ -367,7 +367,7 @@ prof.post('/homework/:id/regenereaza', (req, res) => {
   requireClassAccess(req.user, cls);
   if (h.created_by !== req.user.id) requireClassManage(req.user, cls);
   if (h.kind !== 'fisa') throw new HttpError(400, 'Doar fișele se pot regenera.');
-  if (one('SELECT 1 FROM homework_results WHERE homework_id = ?', h.id)) throw new HttpError(409, 'Ai trecut deja rezultate pe această fișă. Fă o fișă nouă.');
+  if (one('SELECT 1 FROM homework_results WHERE homework_id = ?', h.id)) throw new HttpError(409, 'Ați trecut deja rezultate pe această fișă. Faceți o fișă nouă.');
   run('UPDATE homework SET fixed = NULL WHERE id = ?', h.id);
   res.json({ ok: true });
 });
@@ -423,7 +423,7 @@ prof.post('/homework/:id/hartie', (req, res) => {
   if (h.created_by !== req.user.id) requireClassManage(req.user, cls);
   if (!cuIntrebariFixe(h.kind)) throw new HttpError(400, 'Doar biletele de ieșire și testele au variantă pe hârtie.');
   const intrebari = json(h.fixed, null);
-  if (!intrebari) throw new HttpError(409, 'Întrebările biletului nu sunt încă pregătite. Deschide bilețelele sau proiecția și încearcă din nou.');
+  if (!intrebari) throw new HttpError(409, 'Întrebările biletului nu sunt încă pregătite. Deschideți bilețelele sau proiecția și încercați din nou.');
   const lista = Array.isArray(req.body?.rezultate) ? req.body.rezultate.slice(0, 200) : [];
   let salvate = 0;
   tx(() => {
@@ -499,14 +499,18 @@ prof.post('/students/:id/parent-link', (req, res) => {
 // ---------- public: elevii (tema) și părinții ----------
 const pub = express.Router();
 
-// limită simplă pe IP, ca un cod să nu poată fi ghicit încercând la nesfârșit
+// limită pe IP, ca un cod să nu poată fi ghicit încercând la nesfârșit. Se numără doar codurile GREȘITE (404):
+// o școală întreagă iese pe internet cu același IP (și, în spatele unui proxy, IP-ul poate fi comun multor școli),
+// așa că elevii și părinții cu linkuri bune nu trebuie să se blocheze unii pe alții.
 const incercari = new Map();
-pub.use(['/tema', '/parinte'], (req, _res, next) => {
+const GRESELI_PE_MINUT = 60;
+pub.use(['/tema', '/parinte'], (req, res, next) => {
   const k = req.ip;
   const now = Date.now();
-  const e = incercari.get(k);
-  if (!e || now - e.t > 60_000) incercari.set(k, { t: now, n: 1 });
-  else if (++e.n > 90) throw new HttpError(429, 'Prea multe cereri. Mai încearcă peste un minut.');
+  let e = incercari.get(k);
+  if (!e || now - e.t > 60_000) incercari.set(k, (e = { t: now, n: 0 }));
+  if (e.n >= GRESELI_PE_MINUT) throw new HttpError(429, 'Prea multe coduri greșite. Mai încercați peste un minut.');
+  res.on('finish', () => { if (res.statusCode === 404) e.n++; });
   // doar intrările expirate se șterg (un clear() ar reseta și limita celor care încearcă acum coduri)
   if (incercari.size > 5000) for (const [ip, x] of incercari) if (now - x.t > 60_000) incercari.delete(ip);
   next();
@@ -747,7 +751,7 @@ pub.post('/tema/:code/reparare', (req, res) => {
 pub.get('/parinte/:token', (req, res) => {
   const token = String(req.params.token || '');
   const s = token.length >= 20 && token.length <= 40 ? one('SELECT * FROM students WHERE parent_token = ? AND active = 1', token) : null;
-  if (!s) throw new HttpError(404, 'Linkul nu mai este valabil. Cere un link nou de la învățător.');
+  if (!s) throw new HttpError(404, 'Linkul nu mai este valabil. Cereți un link nou de la învățător.');
   const cls = s.class_id ? one('SELECT * FROM classes WHERE id = ?', s.class_id) : null;
   const elev = withProgress(s);
   const jocuri = all(
@@ -768,7 +772,7 @@ pub.get('/parinte/:token', (req, res) => {
   const Z = require('./zi');
   const ziAzi = Z.ziRo();
   const zile = Z.zileFacute([s.id], ziAzi).get(s.id);
-  res.json({
+  const raspuns = {
     saptamana: cls ? require('./saptamana').pentruParinti(cls, s) : null,
     diplome: require('./diplome').lista(all('SELECT * FROM diplomas WHERE student_id = ? ORDER BY id DESC', s.id)).map(({ id, emoji, title, text, created_at }) => ({ id, emoji, title, text, created_at })),
     zi: cls ? (() => { const lunea = require('../calendar').mobilaScolii(cls.org_id); return { link: `/zi/p/${Z.tokenElev(s)}`, sapt: Z.saptamanaElev(zile, ziAzi, lunea), total: Z.totalZile(s.id), azi: zile.has(ziAzi), deScoala: Z.deScoala(ziAzi, lunea), facute: zile.size }; })() : null,
@@ -779,7 +783,28 @@ pub.get('/parinte/:token', (req, res) => {
     album: { lipite, total: S.ALL.length },
     invatare: answers.profilElev(s.id),
     rapoarte_anuale: require('../raport-cp').pentruParinte(s.id).map((r) => ({ clasa: r.clasa, an: r.an, nume_clasa: r.nume_clasa, trimis_la: r.trimis_la })),
-  });
+  };
+  raspuns.titluri = titluriLectii(raspuns);
+  res.json(raspuns);
 });
+
+/**
+ * Titlurile lecțiilor pomenite în răspuns (câmpurile `lesson` și lista lecțiilor de la școală din săptămână).
+ * Pagina părinților le afișează direct, fără să mai descarce tot catalogul (~900 KB) pe telefon.
+ */
+function titluriLectii(obiect) {
+  const C = require('../catalog').catalog();
+  const id = new Set();
+  (function strange(x) {
+    if (Array.isArray(x)) return x.forEach(strange);
+    if (!x || typeof x !== 'object') return;
+    for (const [k, v] of Object.entries(x)) {
+      if (k === 'lesson' && typeof v === 'string') id.add(v);
+      else if (k === 'lectii' && Array.isArray(v)) v.forEach((l) => typeof l === 'string' && id.add(l));
+      else strange(v);
+    }
+  })(obiect);
+  return Object.fromEntries([...id].map((l) => [l, C.lectie(l)?.titlu]).filter(([, t]) => t));
+}
 
 module.exports = { prof, pub, recompensaTema, codNou, temaOut };

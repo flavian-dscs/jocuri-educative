@@ -297,6 +297,8 @@ router.put('/orgs/:orgId/salarii/stat', (req, res) => {
   const randuri = linii.map((l) => l.split(sep(l)).map((c) => c.trim().replace(/^"|"$/g, '')));
   if (randuri.length && /nume/i.test(randuri[0][0] || '')) randuri.shift();
   if (randuri.length > 500) throw new HttpError(400, 'Cel mult 500 de rânduri.');
+  // un tabel gol (doar spații sau doar capul de tabel) ar șterge statul lunii: îl refuzăm înainte de orice ștergere
+  if (!randuri.length) throw new HttpError(400, 'Tabelul nu are niciun rând cu date. Lipiți statul din EduSAL (Nume; Brut; Net; …).');
   const oameni = new Map(persoane(orgId).map((p) => [cheieNume(p.nume), p.cheie]));
   const curate = randuri.map((c, i) => {
     const nr = i + 1;

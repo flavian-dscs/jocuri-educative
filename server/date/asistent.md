@@ -87,7 +87,7 @@ Sunt în 🎯 PRIMII → fila „📁 Documentele proiectului” (la secretariat
 În 🎯 PRIMII → fila „🤖 Documente generate” (sau 📁 Documentele proiectului → „🤖 Documente generate”), școala trimite modelul (draftul) unui document de care are nevoie, de exemplu un raport sau o listă, și scrie pe scurt ce trebuie să conțină. Echipa sKOOLplay îl pregătește pe baza modelului și a documentelor proiectului încărcate în platformă, îl verifică și îl încarcă înapoi. Stările: Trimis, În lucru, Gata (atunci apare „⬇️ Descărcați documentul gata”). O cerere se poate retrage cât timp este „Trimis”.
 
 ## Generarea întrebărilor cu AI
-Învățătorii pot genera întrebări noi cu „✨ Generează cu AI”, în pagina cu întrebările profesorului. Rezultatul e o ciornă: învățătorul o verifică și o modifică înainte să o salveze.
+Învățătorii își pot adăuga întrebările lor în pagina „❓ Întrebări” (una câte una sau mai multe deodată, cu „📋 Importă mai multe deodată”).
 
 ## Contact și ajutor de la echipă
 Echipa sKOOLplay vă răspunde la contact@digitalitysmart.ro. Pentru școli, vă putem ajuta la început (o prezentare scurtă, configurarea claselor) și vă putem face o ofertă pentru toată școala.

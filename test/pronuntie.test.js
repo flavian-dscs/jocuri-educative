@@ -145,7 +145,13 @@ test('siguranța: recunoașterea vocii se face doar pe dispozitiv, nimic nu plea
   assert.match(src, /ondevice-only/);
   assert.match(src, /processLocally: true/);
   // nimic despre trimiterea sau păstrarea sunetului
-  assert.doesNotMatch(src, /fetch\(|XMLHttpRequest|sendBeacon|MediaRecorder|getUserMedia|localStorage|indexedDB|WebSocket/);
+  assert.doesNotMatch(src, /fetch\(|XMLHttpRequest|sendBeacon|MediaRecorder|getUserMedia|indexedDB|WebSocket/);
+  // localStorage: doar cele două semne ale verificării („a căzut fila la verificare?”), nimic din vocea copilului
+  const folosiri = src.match(/localStorage\.\w+\([^)]*\)/g) || [];
+  assert.deepEqual(folosiri.map((f) => f.replace(/\(.*$/, '')).sort(), ['localStorage.getItem', 'localStorage.removeItem', 'localStorage.setItem']);
+  assert.match(src, /const SEMN = 'je:microfon-verificare';/);
+  assert.match(src, /const PICAT = 'je:microfon-picat';/);
+  assert.doesNotMatch(src, /scrieCheie\((?!SEMN|PICAT)/);
   const P2 = fs.readFileSync(path.join(__dirname, '../public/js/pronuntie.mjs'), 'utf8');
   assert.doesNotMatch(P2, /document\.|window\.|fetch\(/);
 });

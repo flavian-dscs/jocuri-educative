@@ -3,7 +3,7 @@
 // răspunsurile copilului la lecțiile clasei (doar unde are destule răspunsuri); învățătorul confirmă sau schimbă.
 // Se tipărește doar ce a bifat învățătorul. Raportul final se trimite părintelui (pagina părinților, aplicația pentru familii).
 import { api } from '../api.js';
-import { h, card, pageHead, modal, toast, fmtDate } from '../ui.js';
+import { h, card, pageHead, modal, toast, fmtDate, confirmModal } from '../ui.js';
 import { documentRaport } from '../raport-anual-tipar.js';
 
 /** „clasa pregătitoare” / „clasa I”, după clasă. */
@@ -14,19 +14,37 @@ const COD_NIVEL = ['N', 'S', 'I'];
 const CLS_NIVEL = ['cp-n', 'cp-s', 'cp-i'];
 
 /** Căsuța unei competențe: bifa confirmată sau, estompat, propunerea aplicației. */
-function casuta({ cheie, nivel, prop, poate, onSchimba, mare = false }) {
+/** Un raport final (poate trimis părintelui) redevine ciornă la orice schimbare: întâi întrebăm. */
+async function poateSchimba(stare) {
+  if (stare !== 'final') return true;
+  return confirmModal({
+    title: 'Schimbați un raport final?',
+    message: 'Raportul redevine ciornă și părintele nu-l mai vede până îl salvați din nou ca final.',
+    confirmLabel: 'Schimbă',
+  });
+}
+
+function casuta({ cheie, nivel, prop, poate, onSchimba, mare = false, stare = () => null }) {
   const propus = nivel == null && prop?.nivel != null;
+  let acum = nivel;
   const s = h('select', {
     class: `cp-casuta ${nivel != null ? CLS_NIVEL[nivel] : propus ? 'cp-propus' : ''} ${mare ? 'cp-mare' : ''}`,
     disabled: !poate,
     title: prop ? `Propunere din ${prop.raspunsuri} răspunsuri (${prop.procent}% corecte)${prop.nivel == null ? ': prea puține pentru o propunere' : ''}` : 'Fără răspunsuri în aplicație: observația dumneavoastră',
     'aria-label': `Nivelul la ${cheie.split('.').slice(1).join('.')}`,
     onchange: async (e) => {
-      const v = e.target.value === '' ? null : Number(e.target.value);
+      const sel = e.target;
+      const v = sel.value === '' ? null : Number(sel.value);
+      if (!(await poateSchimba(stare()))) {
+        sel.value = acum == null ? '' : String(acum);
+        return;
+      }
       try {
         await onSchimba(v);
-        e.target.className = `cp-casuta ${v != null ? CLS_NIVEL[v] : ''} ${mare ? 'cp-mare' : ''}`;
+        acum = v;
+        sel.className = `cp-casuta ${v != null ? CLS_NIVEL[v] : ''} ${mare ? 'cp-mare' : ''}`;
       } catch (ex) {
+        sel.value = acum == null ? '' : String(acum);
         toast(ex.message, 'error');
       }
     },
@@ -91,8 +109,11 @@ export async function raportCpPagina({ params, navigate }) {
     ...d.elevi.map((e) => h('tr', {},
       h('td', { class: 'st' }, h('button', { class: 'link-btn', onclick: () => raportModal(params.id, e.id, d, reincarca) }, e.nume)),
       ...comp.map((c) => h('td', {}, casuta({
-        cheie: c.cheie, nivel: e.niveluri[c.cheie], prop: e.propuneri[c.cheie], poate: d.poate,
-        onSchimba: (v) => api.put(`/classes/${params.id}/raport-cp/elevi/${e.id}/niveluri`, { niveluri: { [c.cheie]: v } }).then((r) => { e.niveluri = r.niveluri; }),
+        cheie: c.cheie, nivel: e.niveluri[c.cheie], prop: e.propuneri[c.cheie], poate: d.poate, stare: () => e.stare,
+        onSchimba: (v) => api.put(`/classes/${params.id}/raport-cp/elevi/${e.id}/niveluri`, { niveluri: { [c.cheie]: v } }).then((r) => {
+          e.niveluri = r.niveluri;
+          if (e.stare === 'final') reincarca(); // a redevenit ciornă (și retras de la părinte): rândul arată starea nouă
+        }),
       }))),
       h('td', {}, `${e.confirmate}/${total}`),
       h('td', {}, e.stare === 'final' ? '✅ final' : e.stare ? '📝 ciornă' : '—'),
@@ -176,7 +197,7 @@ async function raportModal(classId, studentId, d, laInchidere) {
       ...g.specifice.map((c) => h('div', { class: 'cp-rand' },
         h('span', { class: 'small' }, h('b', {}, `${c.cod}. `), c.text, c.obs ? ' 👁' : ''),
         casuta({
-          cheie: c.cheie, nivel: r.niveluri[c.cheie], prop: r.propuneri[c.cheie], poate: d.poate, mare: true,
+          cheie: c.cheie, nivel: r.niveluri[c.cheie], prop: r.propuneri[c.cheie], poate: d.poate, mare: true, stare: () => r.stare,
           onSchimba: (v) => api.put(`/classes/${classId}/raport-cp/elevi/${studentId}/niveluri`, { niveluri: { [c.cheie]: v } }).then((x) => {
             r.niveluri = x.niveluri;
             if (r.stare === 'final') {

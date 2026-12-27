@@ -2,7 +2,7 @@
 // Testul: aceleași întrebări pentru toți, din lecțiile unei unități, pe tabletă (cod / QR) sau pe foi tipărite.
 // Calificativele (FB, B, S, I): platforma le PROPUNE din teste și exerciții; învățătorul le confirmă sau le schimbă.
 import { api } from '../api.js';
-import { h, card, pageHead, modal, toast, confirmModal, fmtDate } from '../ui.js';
+import { h, card, pageHead, modal, toast, confirmModal, fmtDate, cate } from '../ui.js';
 import { procentBara } from '../materii-nume.js';
 import { hartie } from './bilet.js';
 
@@ -35,15 +35,17 @@ export async function evaluarePagina({ params }) {
   const titlu = tab === 'teste' ? '📋 Teste de unitate' : '🏅 Calificative';
   const taburi = h('div', { class: 'eval-taburi' },
     h('a', { href: `/clasa/${c.id}/teste`, 'data-link': '', class: `btn ${tab === 'teste' ? 'btn-primary' : ''}` }, '📋 Teste de unitate'),
-    h('a', { href: `/clasa/${c.id}/calificative`, 'data-link': '', class: `btn ${tab === 'calificative' ? 'btn-primary' : ''}` }, '🏅 Calificative'));
-  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Se încarcă…'));
-  (tab === 'teste' ? teste : calificative)(c, corp, licenseOk);
+    c.grade === 0 ? null : h('a', { href: `/clasa/${c.id}/calificative`, 'data-link': '', class: `btn ${tab === 'calificative' ? 'btn-primary' : ''}` }, '🏅 Calificative'));
+  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
+  if (tab === 'calificative' && c.grade === 0) {
+    corp.replaceChildren(h('div', { class: 'empty' }, 'La clasa pregătitoare nu se dau calificative. Progresul copiilor se trece în ', h('a', { href: `/clasa/${c.id}/raport-anual`, 'data-link': '' }, 'raportul anual'), ', pe domenii.'));
+  } else (tab === 'teste' ? teste : calificative)(c, corp, licenseOk);
   return h('div', { class: 'sectiune-clasa evaluare' },
     pageHead(titlu, {
       crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: titlu.replace(/^\S+\s/, '') }],
       sub: tab === 'teste'
-        ? 'La finalul unei unități: un test cu aceleași întrebări pentru toți, pe tabletă sau pe hârtie. Vezi pe loc rezultatul fiecărui copil și calificativul propus.'
-        : 'Platforma propune calificativul din teste și exerciții. Tu decizi: confirmi propunerea sau alegi alt calificativ.',
+        ? 'La finalul unei unități: un test cu aceleași întrebări pentru toți, pe tabletă sau pe hârtie. Vedeți pe loc rezultatul fiecărui copil și calificativul propus.'
+        : 'Platforma propune calificativul din teste și din exercițiile la materiile din programă. Dumneavoastră decideți: confirmați propunerea sau alegeți alt calificativ.',
     }),
     taburi,
     corp);
@@ -88,7 +90,7 @@ async function teste(c, corp, licenseOk) {
             ? h('div', { class: 'eval-teste' }, u.teste.map((t) =>
                 h('button', { class: 'eval-test', onclick: () => testul(c, t.id, reincarca) },
                   h('span', {}, t.closed ? '🔒 ' : '🟢 ', fmtDate(t.created_at)),
-                  h('span', { class: 'muted small' }, `${t.trimise} rezultate`),
+                  h('span', { class: 'muted small' }, cate(t.trimise, 'rezultat', 'rezultate')),
                   h('span', { class: 'eval-distrib' }, CALIF.map((k) => (t.distributie[k] ? h('span', {}, calif(k, { mic: true, propus: t.confirmate < t.trimise }), `×${t.distributie[k]}`) : null))),
                   t.trimise && t.confirmate < t.trimise ? h('span', { class: 'badge warn' }, 'de confirmat') : t.trimise ? h('span', { class: 'badge good' }, '✔ confirmate') : null)))
             : null,
@@ -106,7 +108,7 @@ export function testNou(c, u, onDone) {
   const count = h('select', { class: 'input' }, [10, 15, 20].map((n) => h('option', { value: n, selected: n === (u.lectii.length > 4 ? 15 : 10) }, `${n} întrebări`)));
   const arata = h('input', { type: 'checkbox' });
   const form = h('form', { class: 'form' },
-    h('p', { class: 'muted' }, `${u.materie} · ${u.unitate}. Toți copiii primesc aceleași întrebări, din lecțiile bifate. Nu se închide singur: îl închizi tu când au terminat toți.`),
+    h('p', { class: 'muted' }, `${u.materie} · ${u.unitate}. Toți copiii primesc aceleași întrebări, din lecțiile bifate. Nu se închide singur: îl închideți dumneavoastră când au terminat toți.`),
     h('label', { class: 'field' }, h('span', {}, 'Titlul'), titlu),
     h('label', { class: 'field' }, h('span', {}, 'Câte întrebări'), count),
     h('div', { class: 'stack', style: { gap: '4px' } }, h('b', {}, 'Din lecțiile:'),
@@ -122,7 +124,7 @@ export function testNou(c, u, onDone) {
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     err.textContent = '';
-    if (!alese.size) return (err.textContent = 'Bifează cel puțin o lecție.');
+    if (!alese.size) return (err.textContent = 'Bifați cel puțin o lecție.');
     submit.disabled = true;
     try {
       const r = await api.post(`/classes/${c.id}/homework`, { kind: 'test', unitate: u.cheie, lessons: [...alese], count: Number(count.value), title: titlu.value.trim() || `Test: ${u.unitate}`, show_answers: arata.checked });
@@ -139,7 +141,7 @@ export function testNou(c, u, onDone) {
 
 /** Testul: codul pentru tablete, foile de tipărit, rezultatele și calificativele fiecărui copil. */
 export async function testul(c, id, onChange) {
-  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const actiuni = h('div', { class: 'actions', style: { flexWrap: 'wrap', marginTop: '14px' } });
   let d = null; // /homework/:id (întrebări, elevi, răspunsuri)
   let r = null; // /teste/:id (procent, propus, calificativ)
@@ -186,7 +188,7 @@ export async function testul(c, id, onChange) {
         h('div', { class: 'stack', style: { flex: 1 } },
           h('h3', { style: { margin: 0 } }, t.title),
           h('div', { class: 'muted small' }, `${r.test.materie} · ${r.test.unitate} · ${t.count} întrebări · ${t.show_answers ? 'copiii văd la final ce au greșit' : 'copiii nu văd răspunsurile'}`),
-          t.closed ? h('span', { class: 'badge' }, '🔒 Testul e închis') : h('div', { class: 'muted small' }, 'Deschis până îl închizi tu.'),
+          t.closed ? h('span', { class: 'badge' }, '🔒 Testul e închis') : h('div', { class: 'muted small' }, 'Deschis până îl închideți dumneavoastră.'),
           t.closed ? null : h('div', { class: 'stack', style: { gap: '6px' } }, h('b', {}, '📱 Cu tableta: '), h('div', { class: 'tema-cod' }, t.code), h('div', { class: 'muted small' }, `${location.host}/tema → codul ${t.code}`)),
           h('b', { style: { marginTop: '6px' } }, '📄 Pe hârtie:'),
           h('div', { class: 'actions' },
@@ -210,7 +212,7 @@ export async function testul(c, id, onChange) {
               h('td', {}, e.trimis ? alegeCalif(final(e), e.propus, (v) => (alegeri.set(e.id, v), deseneaza())) : null),
             )))))
         : h('div', { class: 'empty' }, 'Încă nu a terminat nimeni.'),
-      cu.length ? h('p', { class: 'muted small' }, `Propunerea vine din procentul de răspunsuri corecte (${pragText(r.praguri)}). Apasă un calificativ ca să-l schimbi; „✔ Confirmă” le pune pe toate.`) : null,
+      cu.length ? h('p', { class: 'muted small' }, `Propunerea vine din procentul de răspunsuri corecte (${pragText(r.praguri)}). Apăsați un calificativ ca să-l schimbați; „✔ Confirmă” le pune pe toate.`) : null,
       r.grele.length
         ? h('div', { class: 'bilet-grea' }, h('b', {}, '⚠️ Unde au greșit cei mai mulți:'), h('ul', {}, r.grele.map((g) => h('li', {}, `„${g.prompt}” – ${g.gresite} din ${g.total} au greșit`))))
         : null,
@@ -219,7 +221,7 @@ export async function testul(c, id, onChange) {
     actiuni.replaceChildren(...[
       cu.length ? h('button', { class: 'btn btn-primary', disabled: !deConfirmat.length, onclick: confirma }, deConfirmat.length ? `✔ Confirmă calificativele (${deConfirmat.length})` : '✔ Calificative confirmate') : null,
       h('button', { class: 'btn', onclick: async () => { await api.put(`/homework/${t.id}`, { active: t.closed }); incarca(); } }, t.closed ? '🔓 Redeschide' : '🔒 Închide testul'),
-      h('button', { class: 'btn btn-danger', onclick: async () => { if (await confirmModal({ title: 'Ștergi testul?', message: 'Rezultatele și calificativele lui dispar. Răspunsurile rămân în raportul clasei.', confirmLabel: 'Șterge', danger: true })) { await api.del(`/homework/${t.id}`); m.close(); } } }, 'Șterge'),
+      h('button', { class: 'btn btn-danger', onclick: async () => { if (await confirmModal({ title: 'Ștergeți testul?', message: 'Rezultatele și calificativele lui dispar. Răspunsurile rămân în raportul clasei.', confirmLabel: 'Șterge', danger: true })) { await api.del(`/homework/${t.id}`); m.close(); } } }, 'Șterge'),
     ].filter(Boolean));
   }
 
@@ -261,10 +263,10 @@ async function calificative(c, corp, licenseOk, perioada = sessionStorage.getIte
     h('button', { class: 'btn', onclick: () => exportCsv(c, r) }, '⬇️ Excel (CSV)'));
   const tiparCap = h('div', { class: 'doar-tipar' }, h('h2', {}, `Calificative · ${c.name} · ${r.perioada.nume}`));
   if (!r.materii.length) {
-    return corp.replaceChildren(sus, h('div', { class: 'empty' }, 'În perioada aceasta nu există încă teste sau destule exerciții. Dă un test de unitate (📋 Teste de unitate) sau lasă copiii să exerseze, și aici apar propunerile.'));
+    return corp.replaceChildren(sus, h('div', { class: 'empty' }, 'În perioada aceasta nu există încă teste sau destule exerciții. Dați un test de unitate (📋 Teste de unitate) sau lăsați copiii să exerseze, și aici apar propunerile.'));
   }
   corp.replaceChildren(sus, tiparCap,
-    h('p', { class: 'muted small nu-tipari' }, `Propunerea: media calificativelor de la testele din perioadă. Fără test, din exercițiile făcute în joc și la teme (cel puțin 20 de răspunsuri), după procentul de corecte: ${pragText(r.praguri)}. Calificativul pus de tine e cel care contează.`),
+    h('p', { class: 'muted small nu-tipari' }, `Propunerea: media calificativelor de la testele din perioadă. Fără test, din exercițiile făcute în joc și la teme (cel puțin 20 de răspunsuri), după procentul de corecte: ${pragText(r.praguri)}. Calificativul pus de dumneavoastră e cel care contează.`),
     ...r.materii.map((mat) => materieCard(c, r, mat, () => calificative(c, corp, licenseOk, r.perioada.id))));
 }
 
@@ -328,11 +330,11 @@ function exportCsv(c, r) {
 
 /** Cardul din raportul clasei: calificativele perioadei, pe materii (puse de învățător sau doar propuse). */
 export function calificativeCard(c) {
-  const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const body = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   api.get(`/classes/${c.id}/calificative`).then((r) => {
     if (!r.materii.length) return body.replaceChildren(h('div', { class: 'muted small' }, `${r.perioada.nume}: încă nu sunt teste sau destule exerciții pentru o propunere.`));
     body.replaceChildren(
-      h('p', { class: 'muted small' }, `${r.perioada.nume} · conturat punctat = doar propus, plin = pus de tine`),
+      h('p', { class: 'muted small' }, `${r.perioada.nume} · conturat punctat = doar propus, plin = pus de dumneavoastră`),
       h('div', { class: 'stack', style: { gap: '6px' } }, r.materii.map((m) => {
         const puse = m.elevi.filter((e) => e.calificativ);
         const n = (k, pus) => m.elevi.filter((e) => (pus ? e.calificativ === k : !e.calificativ && e.propus === k)).length;

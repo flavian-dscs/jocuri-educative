@@ -306,3 +306,10 @@ html.acasa .bara .titlu { white-space: nowrap; overflow: hidden; text-overflow: 
 /* Kooli cu poza lui (în locul unui emoji), cât textul din jur */
 .kooli-poza { display: inline-block; width: 1.35em; height: 1.35em; object-fit: contain; vertical-align: -0.35em; }
 .kooli-poza.cat-emoji { width: 1.1em; height: 1.1em; vertical-align: -0.15em; }
+/* bara de sus pe telefon: titlul se scurtează, iar butoanele trec pe rândul doi în loc să acopere „🏠 Acasă” */
+@media (max-width: 520px) {
+  .bara { flex-wrap: wrap; row-gap: 6px; padding: 6px 10px; }
+  .bara .titlu { font-size: 1rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .bara-stanga { flex: 1 1 auto; }
+  .bara-dreapta { flex-wrap: wrap; justify-content: flex-end; margin-left: auto; }
+}

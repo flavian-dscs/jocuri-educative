@@ -63,6 +63,8 @@ test('Salarii EduSAL: variabile, flux, verificarea statului, ALOP, drepturi', as
     assert.equal(r.body.nepotrivite, 1);
     assert.equal(r.body.erori, 0);
     assert.equal((await cont('PUT', `/orgs/${org}/salarii/stat`, { luna: L1, text: 'Ana;abc;1;0;0;0' })).status, 400);
+    assert.equal((await cont('PUT', `/orgs/${org}/salarii/stat`, { luna: L1, text: '   \n  \n' })).status, 400, 'un tabel gol nu șterge statul');
+    assert.equal((await cont('PUT', `/orgs/${org}/salarii/stat`, { luna: L1, text: 'Nume;Brut;Net' })).status, 400, 'nici doar capul de tabel');
     r = await cont('POST', `/orgs/${org}/salarii/alop`, { luna: L1, sursa: 'buget_stat', suma: '50.000,00' });
     assert.equal(r.status, 201);
     const d = one('SELECT * FROM alop_dosare WHERE id = ?', r.body.dosar_id);

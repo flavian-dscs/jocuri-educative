@@ -123,6 +123,16 @@ test('gratuitatea pentru școli: înscriere, invitația colegului, limite și me
     const coleg = sesiune();
     assert.equal((await intra(coleg, a, 'Dan Matei', 'dan@scoala.ro')).de_la, 'Ana Pop');
     assert.equal((await coleg('GET', '/auth/me')).body.orgs[0].role, 'profesor');
+    // cu înscrierea gratuită oprită, linkurile de invitație nu mai merg (nici cele făcute înainte)
+    {
+      const inv = await a('POST', `/orgs/${org.id}/invitatie-coleg`, {});
+      const token = inv.body.link.split('/alatura-te/')[1];
+      process.env.SCOLI_GRATUIT = 'nu';
+      assert.equal((await sesiune()('GET', `/alatura-te/${token}`)).status, 403);
+      assert.equal((await a('POST', `/orgs/${org.id}/invitatie-coleg`, {})).status, 403);
+      assert.equal((await a('GET', `/orgs/${org.id}/gratuit`)).body.invitatii_pornite, false);
+      process.env.SCOLI_GRATUIT = 'da';
+    }
 
     // Dan își face singur clasa și adaugă elevi; cu 2 învățători, limita e de 60
     const cl = await coleg('POST', `/orgs/${org.id}/classes`, { grade: 2, letter: 'B' });

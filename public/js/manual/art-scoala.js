@@ -32,7 +32,7 @@ export default [
     pasi: [
       'Deschideți emailul cu invitația pe sKOOLplay (uitați-vă și în Spam sau Promoții).',
       'Apăsați butonul **„Alege parola și intră”** din email.',
-      'Pe pagina **„Alege-ți parola”**, scrieți parola nouă (minimum 8 caractere) și repetați-o.',
+      'Pe pagina **„Alegeți-vă parola”**, scrieți parola nouă (minimum 8 caractere) și repetați-o.',
       'Bifați acordul cu Termenii și condițiile și cu Politica de confidențialitate.',
       'Apăsați **„Salvează și intră”**.',
     ],
@@ -240,7 +240,7 @@ export default [
     pasi: ['În partea de jos a meniului, apăsați **„🚪 Ieșire”**.'],
     note: [
       'La ieșire, numele elevilor nu rămân pe calculatorul de la tablă.',
-      'Dacă nu folosiți platforma o vreme, sesiunea expiră și apare mesajul „Sesiunea a expirat. Autentifică-te din nou.”',
+      'Dacă nu folosiți platforma o vreme, sesiunea expiră și apare mesajul „Sesiunea a expirat. Autentificați-vă din nou.”',
     ],
   },
   // =====================================================================  CONTUL MEU
@@ -287,7 +287,7 @@ export default [
       'Așteptați până când scrie că jocurile sunt descărcate pe acest dispozitiv.',
     ],
     note: [
-      'Platforma descarcă jocurile și singură, în fiecare zi, dacă o deschideți o dată cu internet pe acel calculator.',
+      'Platforma descarcă jocurile și singură, în fiecare zi, dacă o deschideți o dată cu internet pe acel calculator (doar pe un calculator sau un ecran mare, nu pe telefon și nu pe date mobile; sunt aproximativ 150 MB). Pe telefon le puteți descărca doar cu butonul.',
       'Fără internet merg clasele și jocurile deschise înainte pe acel calculator, cu întrebările lor. Rezultatele, bănuții și XP-ul se salvează singure când revine internetul.',
       'Rapoartele, temele și paginile noi au nevoie de internet.',
       'Când pică internetul, în bara de sus apare „📴 Fără internet: jocurile merg, rezultatele se salvează mai târziu”.',
@@ -434,7 +434,7 @@ export default [
     pasi: [
       'Meniu → **🏠 Panoul școlii**.',
       'Coborâți la cardul **🔑 Licența școlii**.',
-      'La **🎟️ Ai un cod de licență?**, scrieți codul primit.',
+      'La **🎟️ Aveți un cod de licență?**, scrieți codul primit.',
       'Apăsați **„Activează”**.',
     ],
     note: [
@@ -476,6 +476,7 @@ export default [
     note: [
       'Cardul apare doar în perioada gratuită a școlii.',
       'Linkul merge o singură dată. Un link nou îl înlocuiește pe cel vechi.',
+      'Cât timp înscrierea gratuită a școlilor este oprită din platformă, linkurile de invitație nu funcționează (nici cele trimise înainte). Cardul vă spune acest lucru.',
       'Colegul își face contul cu linkul și își adaugă clasa. Fiecare învățător nou aduce locuri în plus pentru elevi.',
       'În perioada gratuită, școala poate avea cel mult 6 învățători. După perioada gratuită, colegii noi îi adaugă directorul, din **🎓 Profesori și personal**.',
     ],
@@ -605,7 +606,7 @@ export default [
       'Întrebarea apare imediat în jocurile școlii, la clasa și materia alese. Dacă ați ales lecția, apare când se pornește un joc pentru acea lecție.',
       'Tipurile: variante de răspuns, adevărat / fals, răspuns cu număr, ordonarea cuvintelor în propoziție, cuvântul din silabe, unirea coloanei A cu coloana B.',
       'Opțional: o imagine (emoji), tema și o explicație care apare după răspuns.',
-      'Întrebările sunt pentru clasele I–IV. O școală poate avea cel mult 5.000 de întrebări proprii.',
+      'Întrebările sunt pentru clasele pregătitoare–IV. La clasa pregătitoare, alegeți **Clasa pregătitoare** și lecția CP: întrebările apar în jocurile clasei. O școală poate avea cel mult 5.000 de întrebări proprii.',
     ],
   },
   {
@@ -625,28 +626,6 @@ export default [
       'Exemple: „Cât face 7 + 5? | 12 | 11 | 13” (primul răspuns e cel corect), „Balena este un pește. | Fals”, „Câte zile are o săptămână? | 7”.',
       'Pentru rândurile cu „/” alegeți dacă sunt propoziții de ordonat sau cuvinte din silabe.',
       'Puteți importa cel mult 200 de rânduri odată.',
-    ],
-  },
-  {
-    id: 'scoala-intrebari-ai',
-    titlu: 'Cum generez întrebări cu AI?',
-    roluri: ['director', 'profesor'],
-    pagini: ['/scoala/:orgId/intrebari'],
-    cuvinte: 'ai inteligenta artificiala genereaza intrebari automat ciorne idei',
-    pasi: [
-      'Meniu → **❓ Întrebări**.',
-      'Apăsați **„✨ Generează cu AI”**.',
-      'Alegeți clasa, materia și, dacă vreți, lecția.',
-      'Scrieți despre ce să fie întrebările, bifați tipurile de exerciții și alegeți câte vreți (5, 10 sau 15).',
-      'Apăsați **„✨ Generează”** și așteptați (de obicei între 20 de secunde și un minut).',
-      'Citiți fiecare întrebare. Debifați ce nu vă place sau apăsați **✏️** ca să corectați.',
-      'Apăsați **„💾 Salvează”**, jos (pe buton scrie câte întrebări sunt bifate).',
-    ],
-    note: [
-      'Butonul apare doar când AI-ul este pornit pe platformă.',
-      'AI-ul poate greși: nimic nu se salvează până nu alegeți dumneavoastră.',
-      'Nu scrieți nume sau date despre elevi în cerere.',
-      'Cu **„🔄 Generează altele”** primiți alte întrebări; cu **„↩️ Schimbă cererea”** vă întoarceți la formular.',
     ],
   },
   {
@@ -911,6 +890,28 @@ export default [
       'Puteți trimite cel mult 10 invitații în 30 de zile; pagina arată câte vă mai rămân.',
       'La **Invitațiile tale** vedeți starea fiecăreia: ⏳ Trimisă, ✅ Și-a făcut cont sau ⌛ Expirată.',
       'Un coleg care are deja cont pe platformă nu poate fi invitat: îl adaugă directorul școlii lui.',
+    ],
+  },
+  {
+    id: 'scoala-calendar-director',
+    titlu: 'Cum folosesc calendarul directorului?',
+    roluri: ['director', 'secretariat'],
+    pagini: ['/scoala/:orgId/calendar-director'],
+    cuvinte: 'calendar director agenda consiliu de administratie consiliul profesoral sedinta inspectie control termen termene registru evaluari vacante zile libere module ics google calendar outlook telefon lunar repetare',
+    pasi: [
+      'În meniu, apăsați **🗓️ Calendarul directorului** (directorul îl are sub „Panoul școlii”; secretariatul, la „Biroul școlii”).',
+      'Sus vedeți ce urmează în următoarele două săptămâni. Dedesubt e luna, pe zile: vacanțele sunt verzi, zilele libere galbene, iar ziua de azi are chenar albastru.',
+      'Apăsați pe o zi ca să vedeți tot ce e în ea. Cu ← și → schimbați luna; cu **Azi** vă întoarceți la luna de acum.',
+      'Apăsați **➕ Eveniment nou** (sau **➕ Eveniment în această zi**). Alegeți felul (consiliul de administrație, consiliul profesoral, ședință, inspecție, termen, activitate a școlii), scrieți titlul, ziua și, dacă vreți, ora, locul și notele. Apăsați **💾 Salvează**.',
+      'Pentru ce se repetă, de exemplu consiliul profesoral lunar, bifați **🔁 Se repetă în fiecare lună**: evenimentul se pune în aceeași zi din fiecare lună, până la sfârșitul anului școlar.',
+      'La evenimentele școlii: ✅ le marcați ca făcute, ✏️ le schimbați, 🗑 le ștergeți (la cele lunare puteți șterge și repetările de după).',
+      'Cu **🖨️ Tipărește luna** obțineți lista lunii pe hârtie sau PDF. Cu **📲 Pentru calendarul telefonului** descărcați anul școlar într-un fișier .ics, pe care îl deschideți în Google Calendar, Outlook sau calendarul telefonului.',
+    ],
+    note: [
+      'Calendarul adună singur: structura anului școlar (modulele, vacanțele, zilele libere și vacanța intersemestrială aleasă de școală), termenele încă nerezolvate din registrul de intrări-ieșiri (📒) și evaluările programate de învățători la clase (📝).',
+      'Termenele oficiale (raportările, RAEI, situațiile cerute de inspectorat) le adăugați dumneavoastră, după adresele primite: aplicația nu le ghicește.',
+      'Fișierul .ics e o copie: după schimbări, îl descărcați din nou. Evenimentele marcate ca făcute nu mai intră în el.',
+      'Calendarul îl văd și îl completează directorul și secretariatul. Învățătorii nu îl văd.',
     ],
   },
 ];

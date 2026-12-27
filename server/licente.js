@@ -124,9 +124,9 @@ function stareCod(c, d = today()) {
 function folosesteCod(cod, orgId, userId) {
   return tx(() => {
     const c = one('SELECT * FROM coduri_licenta WHERE cod = ?', normCod(cod));
-    if (!c) throw new HttpError(404, 'Codul nu există. Verifică literele și cifrele.');
+    if (!c) throw new HttpError(404, 'Codul nu există. Verificați literele și cifrele.');
     const st = stareCod(c);
-    if (st === 'folosit') throw new HttpError(409, c.folosit_org === orgId ? 'Codul a fost deja folosit pentru școala ta.' : 'Codul a fost deja folosit.');
+    if (st === 'folosit') throw new HttpError(409, c.folosit_org === orgId ? 'Codul a fost deja folosit pentru școala dumneavoastră.' : 'Codul a fost deja folosit.');
     if (st === 'anulat') throw new HttpError(410, 'Codul a fost anulat.');
     if (st === 'expirat') throw new HttpError(410, 'Codul a expirat.');
     const p = perioada(c.zile, startPentruScoala(orgId));
@@ -212,7 +212,7 @@ admin.get('/licente/rezumat', (_req, res) => {
 admin.post('/licente/acorda', (req, res) => {
   const b = req.body || {};
   const org = one('SELECT * FROM organizations WHERE id = ?', Number(b.org_id));
-  if (!org) throw new HttpError(400, 'Alege școala.');
+  if (!org) throw new HttpError(400, 'Alegeți școala.');
   const pret = b.price === '' || b.price == null ? null : Number(b.price);
   if (pret != null && (!Number.isFinite(pret) || pret < 0)) throw new HttpError(400, 'Prețul nu este valid.');
   const l = {
@@ -299,7 +299,7 @@ admin.get('/coduri.csv', (_req, res) => {
 admin.post('/coduri', (req, res) => {
   const b = req.body || {};
   const p = one('SELECT * FROM pachete_licenta WHERE id = ?', Number(b.pachet_id));
-  if (!p) throw new HttpError(400, 'Alege pachetul.');
+  if (!p) throw new HttpError(400, 'Alegeți pachetul.');
   const n = int(b.numar ?? 1, 'Câte coduri', { min: 1, max: 500 });
   const nota = str(b.nota, 'Notă', { required: false, max: 200 });
   const valabil = b.valabil_pana ? date(b.valabil_pana, 'Codul e valabil până la') : null;
@@ -325,7 +325,7 @@ admin.post('/coduri/:cod/anuleaza', (req, res) => {
 /** Administratorul folosește un cod direct pentru o școală. */
 admin.post('/coduri/:cod/aloca', (req, res) => {
   const org = one('SELECT * FROM organizations WHERE id = ?', Number(req.body?.org_id));
-  if (!org) throw new HttpError(400, 'Alege școala.');
+  if (!org) throw new HttpError(400, 'Alegeți școala.');
   res.status(201).json({ license: folosesteCod(req.params.cod, org.id, req.user.id) });
 });
 
@@ -348,7 +348,7 @@ scoala.post('/orgs/:orgId/activeaza-cod', requireUser, (req, res) => {
   if (!one('SELECT 1 AS x FROM organizations WHERE id = ?', orgId)) throw new HttpError(404, 'Școala nu există.');
   // ca să nu se poată ghici coduri: cel mult 10 încercări greșite pe oră pentru o școală
   const gresite = one("SELECT COUNT(*) AS n FROM activity_log WHERE org_id = ? AND action = 'cod de licență greșit' AND created_at >= datetime('now', '-1 hour')", orgId)?.n || 0;
-  if (gresite >= 10) throw new HttpError(429, 'Prea multe încercări. Mai încearcă peste o oră.');
+  if (gresite >= 10) throw new HttpError(429, 'Prea multe încercări. Mai încercați peste o oră.');
   try {
     const license = folosesteCod(req.body?.cod, orgId, req.user.id);
     res.status(201).json({ license, stare: licenseState(orgId) });

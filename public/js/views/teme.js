@@ -1,6 +1,6 @@
 // Temele pentru acasă: profesorul alege lecțiile, elevii o fac acasă cu un link / cod.
 import { api } from '../api.js';
-import { h, card, table, modal, toast, confirmModal, fmtDate, fieldEl } from '../ui.js';
+import { h, card, table, modal, toast, confirmModal, fmtDate, fieldEl, cate } from '../ui.js';
 import { catalogLectii, lectiiPeMaterii } from '../lectii.js';
 import { NUME_MATERII } from '../materii-nume.js';
 import { studentCell } from './school.js';
@@ -10,9 +10,9 @@ export const linkTema = (code) => `${location.origin}/tema/${code}`;
 async function copiaza(text) {
   try {
     await navigator.clipboard.writeText(text);
-    toast('Linkul a fost copiat. Trimite-l părinților (WhatsApp, e-mail…).');
+    toast('Linkul a fost copiat. Trimiteți-l părinților (WhatsApp, e-mail…).');
   } catch {
-    prompt('Copiază linkul:', text);
+    prompt('Copiați linkul:', text);
   }
 }
 
@@ -24,7 +24,7 @@ export function arataLink(t) {
     body: h(
       'div',
       { class: 'stack' },
-      h('p', {}, 'Trimite linkul părinților sau scrie codul pe tablă. Elevii își aleg numele și rezolvă tema, fără cont și fără parolă.'),
+      h('p', {}, 'Trimiteți linkul părinților sau scrieți codul pe tablă. Elevii își aleg numele și rezolvă tema, fără cont și fără parolă.'),
       h('div', { class: 'tema-cod' }, t.code),
       h('div', { class: 'actions' }, h('input', { class: 'mono', value: url, readonly: true, style: { flex: 1 }, onclick: (e) => e.target.select() }), h('button', { class: 'btn btn-primary', onclick: () => copiaza(url) }, '📋 Copiază linkul')),
       h('p', { class: 'muted small' }, `Pe orice telefon sau calculator: ${location.host}/tema → codul ${t.code}`),
@@ -36,7 +36,7 @@ export function arataLink(t) {
  * Alegerea lecțiilor (sau a unei materii întregi), folosită la teme și la biletul de ieșire.
  * Întoarce {el, alese, materii}; onChange() e chemat la fiecare schimbare.
  */
-export function pickerLectii(cls, L, lessons, onChange) {
+export function pickerLectii(cls, L, lessons, onChange, { faraMaterie = false } = {}) {
   const alese = new Set(lessons);
   const materii = new Set();
   const grupe = L && cls.grade >= 0 && cls.grade <= 4 ? lectiiPeMaterii(L, cls.grade) : []; // 0 = clasa pregătitoare
@@ -46,7 +46,7 @@ export function pickerLectii(cls, L, lessons, onChange) {
   const lista = h('div', { class: 'lectii-lista', style: { maxHeight: '300px', overflow: 'auto' } });
   function deseneaza() {
     const lec = [...alese].map((id) => L?.gaseste(id)).filter(Boolean);
-    rezumat.replaceChildren(lec.length ? `${lec.length === 1 ? 'Lecția aleasă' : `${lec.length} lecții alese`}: ${lec.map((l) => l.titlu).join(', ')}` : materii.size ? `Fără lecție anume: întrebări din ${[...materii].map((m) => NUME_MATERII[m]).join(', ')}.` : 'Alege lecțiile (sau bifează o materie întreagă).');
+    rezumat.replaceChildren(lec.length ? `${lec.length === 1 ? 'Lecția aleasă' : `${lec.length} lecții alese`}: ${lec.map((l) => l.titlu).join(', ')}` : materii.size ? `Fără lecție anume: întrebări din ${[...materii].map((m) => NUME_MATERII[m]).join(', ')}.` : faraMaterie ? 'Alegeți lecțiile.' : 'Alegeți lecțiile (sau bifați o materie întreagă).');
     taburi.replaceChildren(
       ...grupe.map((g) => {
         const n = [...g.unitati.values()].flat().filter((l) => alese.has(l.id)).length;
@@ -57,7 +57,7 @@ export function pickerLectii(cls, L, lessons, onChange) {
     lista.replaceChildren(
       ...(g
         ? [
-            h('label', { class: 'lectie-opt' }, h('input', { type: 'checkbox', checked: materii.has(g.subject), onchange: (e) => (e.target.checked ? materii.add(g.subject) : materii.delete(g.subject), deseneaza()) }), h('b', {}, `Toată materia (${g.nume}), fără lecție anume`)),
+            faraMaterie ? null : h('label', { class: 'lectie-opt' }, h('input', { type: 'checkbox', checked: materii.has(g.subject), onchange: (e) => (e.target.checked ? materii.add(g.subject) : materii.delete(g.subject), deseneaza()) }), h('b', {}, `Toată materia (${g.nume}), fără lecție anume`)),
             ...[...g.unitati].map(([unitate, ls]) =>
               h(
                 'div',
@@ -136,7 +136,7 @@ export async function temaNoua(cls, { lessons = [], onDone, pentruElevi = [] } =
         try {
           await api.put(`/homework/${r.homework.id}/intrebari`, { questions: intrebari });
         } catch {}
-        editorIntrebari({ ...r.homework, count: intrebari.length }, intrebari, { titlu: '📝 Iată întrebările temei. Le poți schimba.', onSave: () => arataLink(r.homework) });
+        editorIntrebari({ ...r.homework, count: intrebari.length }, intrebari, { titlu: '📝 Iată întrebările temei. Le puteți schimba.', onSave: () => arataLink(r.homework) });
       } else arataLink(r.homework);
     } catch (ex) {
       err.textContent = ex.message;
@@ -197,7 +197,7 @@ function formIntrebare(q, implicit, gata) {
         const v = Object.fromEntries(new FormData(f));
         const gr = [v.gresit0, v.gresit1, v.gresit2].map((x) => (x || '').trim()).filter(Boolean);
         const c = (v.corect || '').trim();
-        if (!v.prompt.trim() || !c || !gr.length) return (err.textContent = 'Scrie întrebarea, răspunsul corect și cel puțin o variantă greșită.');
+        if (!v.prompt.trim() || !c || !gr.length) return (err.textContent = 'Scrieți întrebarea, răspunsul corect și cel puțin o variantă greșită.');
         if (new Set([c, ...gr]).size !== gr.length + 1) return (err.textContent = 'Variantele trebuie să fie diferite între ele.');
         const choices = amesteca([c, ...gr]);
         const nou = { ...(q || implicit), prompt: v.prompt.trim(), choices, correctIndex: choices.indexOf(c) };
@@ -331,13 +331,13 @@ export async function rezultateTema(id, onChange) {
         elevi,
         { onRow: (s) => s.result && detaliiElev(s, incercari(s.id)) },
       ),
-      h('p', { class: 'muted small' }, 'Apasă pe un elev ca să vezi fiecare încercare: întrebările, ce a ales și răspunsul corect.'),
+      h('p', { class: 'muted small' }, 'Apăsați pe un elev ca să vedeți fiecare încercare: întrebările, ce a ales și răspunsul corect.'),
       t.kind === 'tema'
         ? h('div', {},
             h('h3', {}, `Întrebările temei${intrebariTema ? ` (${intrebariTema.length})` : ''}`),
             intrebariTema
               ? h('ol', { class: 'tema-q-lista' }, intrebariTema.map((q) => h('li', {}, q.visual ? `${q.visual} ` : '', q.prompt, ' → ', h('b', {}, q.choices[q.correctIndex]))))
-              : h('p', { class: 'muted' }, 'Tema aceasta alege întrebările la deschidere. Apasă „Întrebările temei” ca să le fixezi și să le vezi.'),
+              : h('p', { class: 'muted' }, 'Tema aceasta alege întrebările la deschidere. Apăsați „Întrebările temei” ca să le fixați și să le vedeți.'),
           )
         : null,
       d.grele.length
@@ -357,7 +357,7 @@ export async function rezultateTema(id, onChange) {
         : null,
     ),
     actions: [
-      h('button', { class: 'btn btn-danger', onclick: () => incearca(async () => { if (await confirmModal({ title: 'Ștergi tema?', message: 'Linkul nu va mai merge. Răspunsurile elevilor rămân în raportul clasei.', confirmLabel: 'Șterge', danger: true })) { await api.del(`/homework/${t.id}`); m.close(); onChange?.(); } }) }, 'Șterge'),
+      h('button', { class: 'btn btn-danger', onclick: () => incearca(async () => { if (await confirmModal({ title: 'Ștergeți tema?', message: 'Linkul nu va mai merge. Răspunsurile elevilor rămân în raportul clasei.', confirmLabel: 'Șterge', danger: true })) { await api.del(`/homework/${t.id}`); m.close(); onChange?.(); } }) }, 'Șterge'),
       h('button', { class: 'btn', onclick: () => incearca(async () => { await api.put(`/homework/${t.id}`, { active: !t.active }); m.close(); onChange?.(); }) }, t.active ? '🔒 Închide tema' : '🔓 Redeschide'),
       t.kind === 'tema'
         ? h('button', { class: 'btn', onclick: async () => {
@@ -379,7 +379,7 @@ export async function rezultateTema(id, onChange) {
 
 /** Cardul „Teme pentru acasă” de pe pagina clasei. */
 export function temeCard(c, licenseOk) {
-  const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const body = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const incarca = async () => {
     try {
       const { homework, students, noutati = [] } = await api.get(`/classes/${c.id}/homework`);
@@ -390,7 +390,7 @@ export function temeCard(c, licenseOk) {
         homework.length
           ? table(
               [
-                { label: 'Tema', render: (t) => h('div', {}, h('b', {}, t.title), h('div', { class: 'muted small' }, `${t.count} întrebări · cod ${t.code}`, t.only_students.length ? ` · 👥 pentru ${t.only_students.length} elevi` : '')) },
+                { label: 'Tema', render: (t) => h('div', {}, h('b', {}, t.title), h('div', { class: 'muted small' }, `${cate(t.count, 'întrebare', 'întrebări')} · cod ${t.code}`, t.only_students.length ? ` · 👥 pentru ${cate(t.only_students.length, 'elev', 'elevi')}` : '')) },
                 { label: 'Termen', render: (t) => (t.closed ? h('span', { class: 'badge' }, 'închisă') : t.due_on ? fmtDate(t.due_on) : '—') },
                 { label: 'Au făcut-o', class: 'num', render: (t) => `${t.done} / ${t.only_students.length || students}` },
                 { label: 'Media', class: 'num', render: (t) => (t.procent == null ? '—' : `${t.procent}%`) },
@@ -398,7 +398,7 @@ export function temeCard(c, licenseOk) {
               homework,
               { onRow: (t) => rezultateTema(t.id, incarca) },
             )
-          : h('div', { class: 'empty' }, 'Nicio temă încă. Alege lecția predată și primești un link pe care îl trimiți părinților.'),
+          : h('div', { class: 'empty' }, 'Nicio temă încă. Alegeți lecția predată și primiți un link pe care îl trimiteți părinților.'),
       );
     } catch (ex) {
       body.replaceChildren(h('div', { class: 'form-error' }, ex.message));

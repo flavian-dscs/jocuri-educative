@@ -105,7 +105,8 @@ const lunea = (d) => {
 };
 const plusZile = (zi, n) => ziIso(new Date(Date.parse(`${zi}T12:00:00Z`) + n * 864e5));
 const parolaNefolosibila = () => hashPassword(crypto.randomBytes(24).toString('hex'));
-const cod = () => crypto.randomBytes(5).toString('hex').toUpperCase();
+// codul de prieten în același format ca al copiilor reali (server/comunitate.js): PRENUME-6 cifre
+const cod = (prenume) => `${prenume.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Za-z]/g, '').toUpperCase().slice(0, 8) || 'COPIL'}-${crypto.randomInt(100000, 1000000)}`;
 
 /** Școala demo, dacă există. */
 const scoala = () => one('SELECT * FROM organizations WHERE demo = 1 ORDER BY id LIMIT 1');
@@ -182,6 +183,9 @@ function creeaza() {
     const director = user('Elena Vasilescu', 'director', 'director');
     const engleza = user('Andreea Lungu', 'profesoara.engleza', 'profesor');
     const secretara = user('Mirela Ionescu', 'secretariat', 'secretariat');
+    // contabilitatea și personalul de proiect (PRIMII), ca bara 🎬 să arate și meniurile lor
+    const contabila = user('Gabriela Munteanu', 'contabilitate', 'contabilitate');
+    const proiect = user('Ioana Rusu', 'proiect', 'proiect');
     run("UPDATE organizations SET address = 'Strada Școlii nr. 1 (adresă de probă)', phone = '0268 000 000' WHERE id = ?", org);
 
     // ---------- clasele și elevii ----------
@@ -206,7 +210,7 @@ function creeaza() {
         const p = i === 0 ? 0.78 : Math.min(0.96, Math.max(0.28, 0.42 + r() * 0.55 - (i % 6 === 1 ? 0.18 : 0)));
         const id = Number(run(
           'INSERT INTO students (org_id, class_id, first_name, last_name, gender, username, created_by, parent_token, cod_prieten) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
-          org, cid, first, last, g, makeStudentUsername(first, last), inv, crypto.randomBytes(18).toString('base64url'), cod(),
+          org, cid, first, last, g, makeStudentUsername(first, last), inv, crypto.randomBytes(18).toString('base64url'), cod(first),
         ).lastInsertRowid);
         // pe fiecare domeniu, copilul e puțin mai bun sau mai slab decât nivelul lui
         const dom = Object.fromEntries(Object.keys(IR.DOMENIU).map((k) => [k, (r() - 0.5) * 0.36]));
@@ -509,7 +513,7 @@ function creeaza() {
       const urm = animate[pred.length] || animate[0];
       const plan = (gata) => [
         { icon: '🔁', text: 'Recapitularea de azi (5 minute)', minute: 5, link: `/clasa/${cls.id}/recapitulare`, gata },
-        ...(urm ? [{ icon: '🎬', text: 'Lecția animată nouă', minute: 15, link: `/lectie-animata.html?l=${urm}&mod=predare&clasa=${g}`, gata }] : []),
+        ...(urm ? [{ icon: '🎬', text: 'Lecția animată nouă', minute: 15, link: `/lectie-animata.html?l=${urm}&mod=predare&clasa=${cls.id}`, gata }] : []),
         { icon: '🎮', text: 'Joc la tablă pe lecția de azi', minute: 10, link: null, gata },
         { icon: '🎟️', text: 'Biletul de ieșire', minute: 3, link: `/clasa/${cls.id}/bilet`, gata: false },
       ];
@@ -777,7 +781,7 @@ function creeaza() {
       run("INSERT INTO questions (org_id, created_by, grade, subject, kind, prompt, answer, wrong, level, created_at) VALUES (?, ?, ?, 'engleza', 'alegere', ?, ?, ?, 'normal', ?)", org, engleza, g, prompt, answer, JSON.stringify(wrong), laOra(zileInUrma(11), 18));
 
     // ---------- PRIMII: echipa, activitățile și structura arondată ----------
-    const roluri = [[director, ['coordonator']], [engleza, ['consilier']]];
+    const roluri = [[director, ['coordonator']], [engleza, ['consilier']], [contabila, ['financiar']], [proiect, ['raportare', 'administrativ']], [secretara, ['administrativ']]];
     for (const c of clase) roluri.push([c.inv, c.grade === 2 ? ['cadru_didactic', 'raportare'] : c.grade === 3 ? ['cadru_didactic', 'mate'] : ['cadru_didactic']]);
     for (const [uid, rs] of roluri) for (const rol of rs) run('INSERT INTO primii_echipa (org_id, user_id, rol, created_by) VALUES (?, ?, ?, ?)', org, uid, rol, director);
     run("INSERT INTO primii_structuri (class_id, structura) VALUES (?, 'Școala Primară Sânpetru (structură arondată)')", clase[4].id);
@@ -924,6 +928,92 @@ function creeaza() {
         }
       }
       familii.push({ elev: one('SELECT * FROM students WHERE id = ?', e.id), parinte: one('SELECT * FROM parents WHERE id = ?', pid), clasa: one('SELECT * FROM classes WHERE id = ?', c.id) });
+    }
+    // ---------- 💬 legătura cu părinții: un anunț al școlii, anunțurile clasei, mesaje și cereri (de probă) ----------
+    require('./routes/legatura'); // tabelele
+    const anuntScoala = Number(run('INSERT INTO lp_anunturi (org_id, class_id, titlu, text, important, created_by, created_at) VALUES (?, NULL, ?, ?, 1, ?, ?)', org,
+      'Vacanța de iarnă', 'Cursurile se încheie vineri. Revenim la școală luni, 11 ianuarie. Vă dorim sărbători liniștite!', director, laOra(zileInUrma(3), 10)).lastInsertRowid);
+    for (const f of familii) {
+      const c = clase.find((x) => x.id === f.clasa.id);
+      const altii = c.elevi.slice(1);
+      const aid = Number(run('INSERT INTO lp_anunturi (org_id, class_id, titlu, text, important, created_by, created_at) VALUES (?, ?, ?, ?, 0, ?, ?)', org, c.id,
+        'Serbarea de Crăciun', 'Serbarea clasei este joi, la ora 11:00, în sala de festivități. Copiii vin îmbrăcați în alb, iar părinții sunt bineveniți.', c.inv, laOra(zileInUrma(6), 15)).lastInsertRowid);
+      for (const e of [c.elevi[0], ...altii.slice(0, 15)]) run('INSERT OR IGNORE INTO lp_anunt_citit (anunt_id, student_id, at) VALUES (?, ?, ?)', aid, e.id, laOra(zileInUrma(5), 19));
+      for (const e of altii.slice(0, 12)) run('INSERT OR IGNORE INTO lp_anunt_citit (anunt_id, student_id, at) VALUES (?, ?, ?)', anuntScoala, e.id, laOra(zileInUrma(2), 20));
+      const prenume = c.elevi[0].first;
+      const mesaj = (e, din, text, zile, ora, citit = true) => run(
+        'INSERT INTO lp_mesaje (student_id, class_id, din, user_id, semnatura, text, citit_la, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+        e.id, c.id, din, din === 'scoala' ? c.inv : null, din === 'familie' ? `Părintele lui ${e.first}` : '', text, citit ? laOra(zileInUrma(zile), ora + 1) : null, laOra(zileInUrma(zile), ora));
+      mesaj(c.elevi[0], 'familie', `Bună ziua! ${prenume} a lucrat acasă la înmulțire și i-a plăcut mult. Ce ne recomandați să exersăm în vacanță?`, 4, 19);
+      mesaj(c.elevi[0], 'scoala', 'Bună seara! Mă bucur. În vacanță, 10 minute pe zi de citit cu voce tare și drumul de acasă ajung. Vă mulțumesc!', 3, 8);
+      mesaj(altii[2], 'familie', 'Bună ziua! Mâine ajungem cu 15 minute mai târziu, avem o programare. Mulțumesc!', 0, 7, false);
+      const cerere = (e, tip, catre, text, stare, raspuns, zile, de = null, pana = null) => run(
+        'INSERT INTO lp_cereri (org_id, student_id, class_id, tip, catre, de, pana, text, semnatura, stare, raspuns, raspuns_de, raspuns_la, vazut_familie, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+        org, e.id, c.id, tip, catre, de, pana, text, `Părintele lui ${e.first}`, stare, raspuns, raspuns ? (catre === 'secretariat' ? secretara : c.inv) : null, raspuns ? laOra(zileInUrma(Math.max(0, zile - 1)), 12) : null, raspuns ? 1 : 0, laOra(zileInUrma(zile), 20));
+      cerere(altii[4], 'absenta', 'invatator', 'Are febră și rămâne acasă. Aducem scutirea de la medic când revine.', 'rezolvata', 'Însănătoșire grabnică! Vă trimit tema prin aplicație.', 8, ziIso(zileInUrma(8)), ziIso(zileInUrma(7)));
+      cerere(altii[6], 'invoire', 'invatator', 'Plecăm la bunici pentru sărbători și am vrea să plecăm joi după serbare.', 'noua', null, 1, plusZile(ziIso(acum()), 1), plusZile(ziIso(acum()), 1));
+      cerere(altii[8], 'adeverinta', 'secretariat', 'Pentru medicul de familie.', 'noua', null, 2);
+    }
+    // ---------- 🗓️ calendarul directorului: câteva evenimente de probă în anul școlar 2026–2027 ----------
+    try {
+      const K = require('./routes/calendar-director');
+      const ev = (tip, titlu, zi, ora = null, loc = null, note = null, lunar = false) => {
+        const serie = lunar ? `demo-${tip}` : null;
+        for (const z of lunar ? K.zileLunare(zi) : [zi]) run('INSERT INTO dir_evenimente (org_id, serie, titlu, tip, zi, ora, loc, note, created_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)', org, serie, titlu, tip, z, ora, loc, note, director);
+      };
+      ev('ca', 'Ședința consiliului de administrație', '2026-09-10', '14:00', 'cancelaria', 'Exemplu de eveniment lunar.', true);
+      ev('cp', 'Ședința consiliului profesoral', '2026-10-01', '13:00', 'sala profesorală');
+      ev('cp', 'Ședința consiliului profesoral: încheierea modulului 2', '2026-12-18', '12:00', 'sala profesorală');
+      ev('sedinta', 'Ședința cu părinții reprezentanți ai claselor', '2027-01-21', '17:30', 'sala de festivități');
+      ev('inspectie', 'Vizită de la inspectorat (exemplu)', '2027-01-26', '09:00');
+      ev('activitate', 'Săptămâna lecturii', '2027-02-08', null, null, 'Fiecare clasă citește o carte și o prezintă colegilor.');
+      run("UPDATE dir_evenimente SET pana = '2027-02-12' WHERE org_id = ? AND titlu = 'Săptămâna lecturii'", org);
+      ev('termen', 'Termen intern: propunerile pentru opționalele anului viitor', '2027-02-26');
+    } catch (err) {
+      console.error('Școala demo: calendarul directorului', err.message);
+    }
+    // ---------- 📝 raportul zilei: rapoarte trimise în ultimele zile de școală și câteva ciorne pentru azi ----------
+    try {
+      require('./routes/raport-zilnic'); // tabelele
+      const zileScoala = [];
+      // zile de școală adevărate (fără weekend, vacanțe și zile libere), ca rapoartele demo să nu fie de Crăciun
+      const { deScoala } = require('./calendar');
+      for (let n = 1; zileScoala.length < 2 && n < 40; n++) {
+        const z = ziIso(zileInUrma(n));
+        if (deScoala(z)) zileScoala.push(z);
+      }
+      const azi = ziIso(acum());
+      const rap = (cid, sid, zi, x, trimis, citit) => run(
+        `INSERT OR IGNORE INTO rz_rapoarte (class_id, student_id, zi, lucrat, bine, sprijin, acasa, comportament, nota, masa, stare, ai, trimis_la, citit_la, updated_by, updated_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1, ?, ?, ?, ?)`,
+        cid, sid, zi, x.lucrat, x.bine, x.sprijin, x.acasa, JSON.stringify(x.comp), x.nota || '', x.masa, x.stare,
+        trimis ? `${zi} 16:30:00` : null, citit ? `${zi} 19:45:00` : null, clase.find((k) => k.id === cid)?.inv || null, `${zi} 16:25:00`);
+      for (const f of familii) {
+        const c = clase.find((x) => x.id === f.clasa.id);
+        const e = c.elevi[0];
+        const [ieri, alaltaieri] = zileScoala;
+        rap(c.id, e.id, ieri, {
+          lucrat: 'La tablă: adunarea și scăderea până la 100, cu trecere peste ordin.\nA răspuns la întrebări: Matematică (8 din 10 corecte); Limba română (5 din 6 corecte).',
+          bine: `${e.first} a lucrat atent la matematică și a rezolvat singur exercițiile de la tablă. A ajutat un coleg să termine fișa.`,
+          sprijin: 'La citire se grăbește și sare peste cuvintele mai lungi. Ajută mult să citească mai rar, cu degetul pe rând.',
+          acasa: 'Citiți împreună 10 minute din cartea preferată, cu voce tare, pe rând câte o propoziție.',
+          comp: ['atent', 'ajutat', 'terminat'], masa: 'tot', stare: 'bucuros',
+        }, true, true);
+        if (alaltaieri) rap(c.id, e.id, alaltaieri, {
+          lucrat: 'La tablă: anotimpurile (Dezvoltare personală și Explorarea mediului).',
+          bine: `${e.first} a povestit frumos despre iarnă și a desenat un om de zăpadă.`,
+          sprijin: 'A avut nevoie de câteva atenționări după pauza mare, ca să revină la lucru.',
+          acasa: 'Întrebați ce i-a plăcut cel mai mult azi la școală.',
+          comp: ['activ', 'atentionari'], masa: 'parte', stare: 'linistit',
+        }, true, false);
+        for (const x of c.elevi.slice(1, 4)) rap(c.id, x.id, azi, {
+          lucrat: 'La tablă: adunarea și scăderea până la 100.', bine: '', sprijin: '', acasa: '',
+          comp: ['atent'], masa: 'tot', stare: 'bucuros',
+        }, false, false);
+        run('INSERT OR IGNORE INTO rz_anunt (class_id, zi, text) VALUES (?, ?, ?)', c.id, ieri, 'Mâine avem ora de arte: aduceți acuarele și un pahar pentru apă.');
+      }
+    } catch (err) {
+      console.error('Școala demo: raportul zilei', err.message);
     }
     const ctx = { org, rng: r, familii, colegi: (classId) => all('SELECT * FROM students WHERE class_id = ? ORDER BY id', classId), ajutor: { ziIso, zileInUrma, laOra, plusZile, lunea } };
     for (const F of FAMILIE) F.populeaza(ctx);

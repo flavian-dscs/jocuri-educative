@@ -2,6 +2,7 @@
 <html lang="ro">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <script src="/js/fara-zoom.js"></script>
 <title>Tema pentru acasă – sKOOLplay</title>
@@ -175,7 +176,9 @@
 
   function cereCod(mesaj) {
     const inp = e('input', { maxlength: 10, placeholder: 'COD', value: cod, autocomplete: 'off', 'aria-label': 'Codul temei' });
-    const mergi = () => inp.value.trim() && (location.href = `/${ZI ? 'zi' : 'tema'}/${encodeURIComponent(inp.value.trim().toUpperCase())}`);
+    // codul fără spații sau cratime („z6p 5u56” → „Z6P5U56”); altfel adresa nu se potrivește și ajunge la autentificarea profesorilor
+    const curat = () => inp.value.replace(/[^a-z0-9]/gi, '').toUpperCase();
+    const mergi = () => curat() && (location.href = `/${ZI ? 'zi' : 'tema'}/${encodeURIComponent(curat())}`);
     inp.addEventListener('keydown', (ev) => ev.key === 'Enter' && mergi());
     arata(card(e('div', { class: 'icon-mare centru' }, ZI ? '🔥' : '📝'), e('h1', {}, ZI ? 'Provocarea zilei' : 'Tema pentru acasă'), e('p', { class: 'sub' }, ZI ? 'Scrie codul clasei, primit de la învățător.' : 'Scrie codul primit de la învățător.'), mesaj ? e('p', { class: 'eroare' }, mesaj) : null, e('div', { class: 'cod' }, inp, e('button', { class: 'btn-mare', onclick: mergi }, 'Intră ▶'))));
     inp.focus();
@@ -206,7 +209,9 @@
     localStorage.setItem('jocuri:mod-intrebari', JSON.stringify({ nivel: t.level, profesor: 'amestecat', lectii: t.lessons }));
     localStorage.setItem('jocuri:intrebari-profesor', JSON.stringify({ items: d.questions }));
     try {
-      await Promise.all(SCRIPTURI.map((f) => incarca(`/games/shared/${f}.js`)));
+      // întrebările clasei pregătitoare (≈ 145 KB) se aduc doar pentru o temă de la pregătitoare
+      const cp = Number(t.grade) === 0;
+      await Promise.all(SCRIPTURI.filter((f) => f !== 'banca-cp' || cp).map((f) => incarca(`/games/shared/${f}.js`)));
     } catch (err) {
       return arata(card(e('p', { class: 'eroare' }, err.message)));
     }
@@ -512,7 +517,7 @@
   function bara(d, elev) {
     const J = window.Joc;
     const btnCitire = e('button', { class: `btn-mic ${citireAuto(d.homework.grade) ? 'activ' : ''}`, title: 'Citește automat întrebările', onclick: (ev) => { localStorage.setItem('jocuri:citire', citireAuto(d.homework.grade) ? '0' : '1'); ev.currentTarget.classList.toggle('activ', citireAuto(d.homework.grade)); if (!citireAuto(d.homework.grade)) J.opresteVocea(); } }, '📢');
-    return e('header', { class: 'bara' }, e('div', { class: 'titlu' }, iconTema(d.homework), elev ? elev.name : d.homework.title), e('div', { class: 'bara-dreapta' }, btnCitire, J.butonEcranMare(), e('button', { class: 'btn-mic', onclick: () => confirm('Ieși din temă? Răspunsurile de acum nu se salvează.') && alegeNume(d) }, '✖')));
+    return e('header', { class: 'bara' }, e('div', { class: 'titlu' }, iconTema(d.homework), elev ? elev.name : d.homework.title), e('div', { class: 'bara-dreapta' }, btnCitire, J.butonEcranMare(), e('button', { class: 'btn-mic', title: 'Ieși din temă', 'aria-label': 'Ieși din temă', onclick: () => confirm('Ieși din temă? Răspunsurile de acum nu se salvează.') && alegeNume(d) }, '✖')));
   }
 
   function intrebari(d, elev, zi = null) {
@@ -539,8 +544,9 @@
     const zona = e('div', { class: 'zona-tema' });
     app.replaceChildren(bara(d, elev), e('main', { class: 'tema' }, card(progres, zona)));
 
-    function deseneazaProgres() {
-      progres.replaceChildren(e('span', {}, `Întrebarea ${Math.min(i + 1, N)} din ${N}`), e('div', { class: 'bara-p' }, e('i', { style: { width: `${(100 * i) / N}%` } })), e('span', {}, `⭐ ${raspunsuri.filter((r) => r.correct).length}`));
+    // după un răspuns, contorul rămâne la întrebarea la care s-a răspuns până la „Următoarea”
+    function deseneazaProgres(dupaRaspuns = false) {
+      progres.replaceChildren(e('span', {}, `Întrebarea ${dupaRaspuns ? i : Math.min(i + 1, N)} din ${N}`), e('div', { class: 'bara-p' }, e('i', { style: { width: `${(100 * i) / N}%` } })), e('span', {}, `⭐ ${raspunsuri.filter((r) => r.correct).length}`));
     }
     function urmatoarea() {
       deseneazaProgres();
@@ -553,7 +559,7 @@
           raspunsuri.push({ ...J.inregistrare(ex, corect), ales: ex.choices?.[ales] ?? null });
           corect ? J.sunet.ok() : J.sunet.gresit();
           i++;
-          deseneazaProgres();
+          deseneazaProgres(true);
           btn = e('button', { class: 'btn-mare urmatoarea', onclick: urmatoarea }, i >= N ? 'Gata! ✔' : 'Următoarea ▶');
           zona.append(btn);
           btn.focus();

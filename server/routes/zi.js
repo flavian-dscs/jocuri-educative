@@ -201,14 +201,14 @@ const pub = express.Router();
 function clasaDupaCod(code) {
   const c = String(code || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
   const cls = c.length === 7 ? one('SELECT * FROM classes WHERE zi_code = ?', c) : null;
-  if (!cls) throw new HttpError(404, 'Nu am găsit provocarea. Verifică linkul primit de la învățător.');
-  if (cls.zi_mod === 'personal') throw new HttpError(403, 'Clasa folosește linkuri personale. Deschide linkul primit pentru copilul tău.');
+  if (!cls) throw new HttpError(404, 'Nu am găsit provocarea. Verificați linkul primit de la învățător.');
+  if (cls.zi_mod === 'personal') throw new HttpError(403, 'Clasa folosește linkuri personale. Deschideți linkul primit pentru copilul dumneavoastră.');
   return cls;
 }
 function elevDupaToken(token) {
   const t = String(token || '');
   const s = t.length >= 12 && t.length <= 40 ? one('SELECT * FROM students WHERE zi_token = ? AND active = 1', t) : null;
-  if (!s || !s.class_id) throw new HttpError(404, 'Linkul nu mai este valabil. Cere un link nou de la învățător.');
+  if (!s || !s.class_id) throw new HttpError(404, 'Linkul nu mai este valabil. Cereți un link nou de la învățător.');
   return { s, cls: getClassOr404(s.class_id) };
 }
 const elevulClasei = (cls, id) => {
@@ -266,6 +266,8 @@ prof.get('/classes/:id/zi', (req, res) => {
     azi,
     deScoala: deScoala(azi, lunea),
     pauza: deScoala(azi, lunea) ? null : motivPauza(azi, lunea),
+    // pentru învățătoare: de ce nu e provocare azi (weekend, vacanță sau zi liberă), cu numele perioadei
+    pauzaZi: deScoala(azi, lunea) ? null : (({ tip, nume }) => ({ tip, nume: nume || null }))(C.zi(azi, lunea)),
     lessons: L.lessons,
     alese: L.alese,
     clasament: clasamentOrg(cls.org_id),

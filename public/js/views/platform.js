@@ -61,35 +61,8 @@ function licenseFields(l = {}) {
   ];
 }
 
-function activityText(a) {
-  let details = '';
-  if (a.details) {
-    try {
-      const d = JSON.parse(a.details);
-      details = Object.entries(d)
-        .filter(([, v]) => v != null && v !== '')
-        .map(([k, v]) => `${k}: ${v}`)
-        .join(', ');
-    } catch {
-      details = a.details;
-    }
-  }
-  return details;
-}
-
-export function activityTable(rows, { showOrg = true } = {}) {
-  return table(
-    [
-      { label: 'Când', render: (a) => h('span', { class: 'nowrap', title: fmtDateTime(a.created_at) }, timeAgo(a.created_at)) },
-      { label: 'Cine', render: (a) => a.user_name || '—' },
-      showOrg ? { label: 'Școala', render: (a) => a.org_name || '—' } : null,
-      { label: 'Ce', render: (a) => h('b', {}, a.action) },
-      { label: 'Detalii', render: (a) => h('span', { class: 'muted small' }, activityText(a)) },
-    ].filter(Boolean),
-    rows,
-    { empty: 'Nicio activitate încă.' },
-  );
-}
+import { activityTable } from './jurnal-tabel.js';
+export { activityTable };
 
 // ---------- Panou general ----------
 /** Intră în școala demo (o creează la prima intrare) ca director; bara 🎬 de jos schimbă apoi contul. */
@@ -118,12 +91,12 @@ export async function dashboard() {
     pageHead('Panou general', {
       sub: 'Situația tuturor școlilor de pe platformă',
       actions: [
-        h('button', { class: 'btn', title: 'Școala demo pentru prezentări: CP–IV, 25 de elevi pe clasă, cu învățătorii, directorul și părinții. Treci de la un cont la altul din butonul 🎬 de jos.', onclick: intraInDemo }, '🎬 Școala demo'),
+        h('button', { class: 'btn', title: 'Școala demo pentru prezentări: CP–IV, 25 de elevi pe clasă, cu învățătorii, directorul și părinții. Treceți de la un cont la altul din butonul 🎬 de jos.', onclick: intraInDemo }, '🎬 Școala demo'),
         h('button', { class: 'btn btn-primary', onclick: () => createOrgModal() }, '+ Școală nouă'),
       ],
     }),
     d.intrebariRaportate
-      ? h('a', { href: '/platforma/intrebari-raportate', 'data-link': '', class: 'alerta-raport' }, h('span', { class: 'alerta-ico' }, '🚩'), h('span', {}, h('b', {}, d.intrebariRaportate === 1 ? '1 întrebare raportată' : `${d.intrebariRaportate} întrebări raportate`), ' ca greșite de cei care joacă. Verifică-le →'))
+      ? h('a', { href: '/platforma/intrebari-raportate', 'data-link': '', class: 'alerta-raport' }, h('span', { class: 'alerta-ico' }, '🚩'), h('span', {}, h('b', {}, d.intrebariRaportate === 1 ? '1 întrebare raportată' : `${d.intrebariRaportate} întrebări raportate`), d.intrebariRaportate === 1 ? ' ca greșită de cei care joacă. Verificați-o →' : ' ca greșite de cei care joacă. Verificați-le →'))
       : null,
     h(
       'div',
@@ -181,7 +154,7 @@ export async function dashboard() {
 // ---------- Concursul național ----------
 const FAZA_K = { anuntat: 'Anunțat (înscrieri)', calificare: 'Calificare', dupa_calificare: 'Urmează semifinala', semifinala: 'Semifinala', dupa_semifinala: 'Urmează finala', finala: 'Finala', incheiat: 'Încheiat' };
 function concursCard() {
-  const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const body = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const camp = (label, input) => h('label', { style: { display: 'grid', gap: '4px', fontWeight: 600, fontSize: '.9rem' } }, label, input);
   const local = (iso) => {
     const d = new Date(iso);
@@ -301,7 +274,7 @@ async function cuContExistent(trimite, email) {
     if (ex.status !== 409 || !/Există deja un cont/.test(ex.message)) throw ex;
     const da = await confirmModal({
       title: 'Contul există deja',
-      message: `Adresa ${email} are deja un cont sKOOLplay (poate fi la altă școală). Adaugi acest cont existent? Fă asta doar dacă persoana ți-a cerut-o: directorul școlii nu îi va putea reseta parola.`,
+      message: `Adresa ${email} are deja un cont sKOOLplay (poate fi la altă școală). Adăugați acest cont existent? Faceți asta doar dacă persoana v-a cerut-o: directorul școlii nu îi va putea reseta parola.`,
       confirmLabel: 'Da, folosește contul existent',
     });
     return da ? trimite(true) : null;
@@ -368,7 +341,7 @@ function createOrgModal() {
 
 /** Conturile de părinte din aplicația pentru acasă; Premium dat manual (până vine plata). */
 function familiiCard() {
-  const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const body = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   async function load() {
     const { familii, total, platitori, plata } = await api.get('/platform/familii');
     const premium = async (f, zile) => {
@@ -401,7 +374,7 @@ function familiiCard() {
         d.ruleaza ? ` Se scriu acum: ${d.gata} gata, ${d.esuate} nereușite, din ${d.total}.` : ''),
       d.disponibil
         ? h('button', { class: 'btn btn-sm', disabled: d.ruleaza, onclick: async () => (await api.post('/platform/discutii/genereaza'), toast('Am pornit scrierea ideilor pentru toate lecțiile.'), stare()) }, d.ruleaza ? 'Se scriu…' : '✨ Scrie acum pentru toate lecțiile')
-        : h('p', { class: 'muted small' }, 'Pentru AI, pune cheia ANTHROPIC_API_KEY în Render.'),
+        : h('p', { class: 'muted small' }, 'Pentru AI, puneți cheia ANTHROPIC_API_KEY în Render.'),
     );
     if (d.ruleaza) setTimeout(() => disc.isConnected && stare(), 5000);
   }
@@ -411,7 +384,7 @@ function familiiCard() {
     push.replaceChildren(
       h('b', {}, '📲 Notificări pe telefon'),
       h('p', { class: 'muted small' }, `${k.telefoane} telefoane abonate. `,
-        k.sursa === 'env' ? 'Cheile sunt puse în Render. Totul e în regulă.' : 'Cheile au fost create de server. Copiază-le în Render (Environment), altfel la o bază de date nouă telefoanele trebuie să se aboneze din nou:'),
+        k.sursa === 'env' ? 'Cheile sunt puse în Render. Totul e în regulă.' : 'Cheile au fost create de server. Copiați-le în Render (Environment), altfel la o bază de date nouă telefoanele trebuie să se aboneze din nou:'),
       k.privateKey ? h('pre', { class: 'small', style: { whiteSpace: 'pre-wrap', wordBreak: 'break-all', background: 'var(--bg-soft, #f4f6f8)', padding: '8px', borderRadius: '8px' } }, `VAPID_PUBLIC_KEY=${k.publicKey}\nVAPID_PRIVATE_KEY=${k.privateKey}`) : null,
     );
   }).catch(() => {});
@@ -456,7 +429,7 @@ export async function orgs() {
           { label: 'Ultima activitate', render: (o) => h('span', { class: 'muted small nowrap' }, timeAgo(o.counts.last_session_at)) },
         ],
         orgs,
-        { onRow: (o) => go(`/platforma/scoli/${o.id}`), empty: q ? 'Nicio școală nu se potrivește căutării.' : 'Nu există încă nicio școală. Adaugă prima școală.' },
+        { onRow: (o) => go(`/platforma/scoli/${o.id}`), empty: q ? 'Nicio școală nu se potrivește căutării.' : 'Nu există încă nicio școală. Adăugați prima școală.' },
       ),
     );
   };
@@ -465,7 +438,7 @@ export async function orgs() {
     'div',
     {},
     pageHead('Școli', { sub: 'Toate școlile de pe platformă', actions: [h('button', { class: 'btn btn-primary', onclick: createOrgModal }, '+ Școală nouă')] }),
-    card(null, h('div', {}, h('div', { style: { marginBottom: '12px' } }, searchBox('Caută după nume, localitate, județ…', load)), list)),
+    card(null, h('div', {}, h('div', { style: { marginBottom: '12px' } }, searchBox('Căutați după nume, localitate, județ…', load)), list)),
   );
 }
 
@@ -510,7 +483,7 @@ export async function orgDetail({ params, refresh }) {
 
   const toggleActive = async () => {
     const ok = await confirmModal({
-      title: o.active ? 'Dezactivezi școala?' : 'Reactivezi școala?',
+      title: o.active ? 'Dezactivați școala?' : 'Reactivați școala?',
       message: o.active
         ? 'Profesorii școlii nu vor mai vedea școala în cont. Datele (clase, elevi, progres) se păstrează.'
         : 'Școala va fi din nou vizibilă pentru profesorii ei.',
@@ -557,7 +530,7 @@ export async function orgDetail({ params, refresh }) {
     });
 
   const resetPw = async (m) => {
-    if (!(await confirmModal({ title: 'Resetezi parola?', message: `${m.name} va primi o parolă temporară nouă, iar cea veche nu va mai funcționa.`, confirmLabel: 'Resetează' }))) return;
+    if (!(await confirmModal({ title: 'Resetați parola?', message: `${m.name} va primi o parolă temporară nouă, iar cea veche nu va mai funcționa.`, confirmLabel: 'Resetează' }))) return;
     const res = await api.post(`/platform/users/${m.id}/reset-password`);
     showSecret({ title: 'Parolă resetată', who: m.name, email: m.email, password: res.tempPassword });
   };
@@ -707,12 +680,12 @@ export async function users({ user: me }) {
     );
   };
   const resetPw = async (u) => {
-    if (!(await confirmModal({ title: 'Resetezi parola?', message: `${u.name} va primi o parolă temporară nouă.`, confirmLabel: 'Resetează' }))) return;
+    if (!(await confirmModal({ title: 'Resetați parola?', message: `${u.name} va primi o parolă temporară nouă.`, confirmLabel: 'Resetează' }))) return;
     const res = await api.post(`/platform/users/${u.id}/reset-password`);
     showSecret({ title: 'Parolă resetată', who: u.name, email: u.email, password: res.tempPassword });
   };
   const toggle = async (u) => {
-    if (u.active && !(await confirmModal({ title: 'Dezactivezi contul?', message: `${u.name} nu se va mai putea autentifica.`, confirmLabel: 'Dezactivează', danger: true }))) return;
+    if (u.active && !(await confirmModal({ title: 'Dezactivați contul?', message: `${u.name} nu se va mai putea autentifica.`, confirmLabel: 'Dezactivează', danger: true }))) return;
     await api.put(`/platform/users/${u.id}`, { active: !u.active });
     load();
   };
@@ -736,7 +709,7 @@ export async function users({ user: me }) {
     'div',
     {},
     pageHead('Utilizatori', { sub: 'Toate conturile de pe platformă', actions: [h('button', { class: 'btn btn-primary', onclick: addAdmin }, '+ Administrator platformă')] }),
-    card(null, h('div', {}, h('div', { style: { marginBottom: '12px' } }, searchBox('Caută după nume sau email…', (v) => ((q = v), load()))), list)),
+    card(null, h('div', {}, h('div', { style: { marginBottom: '12px' } }, searchBox('Căutați după nume sau email…', (v) => ((q = v), load()))), list)),
   );
 }
 
@@ -746,7 +719,7 @@ export async function users({ user: me }) {
 const STARI_RAP = [['noua', 'De verificat'], ['rezolvata', 'Rezolvate'], ['ignorata', 'Ignorate']];
 export async function intrebariRaportate() {
   let stare = 'noua';
-  const lista = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const lista = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const file = h('div', { class: 'pastile-admin' });
   async function load() {
     const { intrebari } = await api.get(`/platform/intrebari-raportate?stare=${stare}`);
@@ -786,7 +759,7 @@ export async function intrebariRaportate() {
 
 // ---------- Pregătirea pentru lansare: verificări, copii de siguranță, email de test ----------
 export async function lansare() {
-  const cont = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const cont = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const mb = (n) => (n > 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
   async function load() {
     const s = await api.get('/platform/stare');
@@ -799,7 +772,7 @@ export async function lansare() {
       e.target.disabled = true;
       try {
         const r = await api.post('/platform/email/test');
-        toast(`Email trimis la ${r.catre}. Verifică și dosarul Spam.`);
+        toast(`Email trimis la ${r.catre}. Verificați și dosarul Spam.`);
       } catch (ex) {
         toast(ex.message, 'error');
       } finally {
@@ -823,21 +796,21 @@ export async function lansare() {
       card('Datele platformei', h('div', { class: 'lans-lista' },
         rand(s.baza.peDisc, 'Baza de date pe un disc permanent', s.baza.peDisc ? `Fișierul: ${s.baza.fisier}` : 'Acum datele se pot pierde la fiecare publicare. În Render: plan Starter, apoi Disks → Add disk (cale /var/data), iar DB_FILE = /var/data/platforma.db.'),
         rand(!!s.copii.externa?.pornita && !s.copii.externa.eroare, 'Copie criptată în alt loc (UE)', !s.copii.externa?.pornita
-          ? (s.copii.externa?.eroare ? `Setările nu sunt bune: ${s.copii.externa.eroare}` : 'Nu e pornită. Copiile stau acum doar pe discul serverului. Se pornește din Render cu variabilele BACKUP_S3_ENDPOINT, BACKUP_S3_REGIUNE, BACKUP_S3_GALEATA, BACKUP_S3_CHEIE_ID, BACKUP_S3_SECRET și BACKUP_CHEIE (vezi docs/copie-externa.md).')
+          ? (s.copii.externa?.eroare ? `Setările nu sunt bune: ${s.copii.externa.eroare}` : 'Nu e pornită. Copiile stau acum doar pe discul serverului. Se pornește din Render cu variabilele BACKUP_S3_ENDPOINT, BACKUP_S3_REGIUNE, BACKUP_S3_GALEATA, BACKUP_S3_CHEIE_ID, BACKUP_S3_SECRET și BACKUP_CHEIE (vedeți docs/copie-externa.md).')
           : s.copii.externa.eroare ? `Ultima încercare n-a mers: ${s.copii.externa.eroare}. Se reîncearcă singură la fiecare oră.`
             : s.copii.externa.la ? `Ultima copie trimisă: ${fmtDateTime(s.copii.externa.la)} (${s.copii.externa.ultima}), criptată.` : 'Pornită. Copia zilei pleacă la următoarea verificare (în cel mult o oră).'),
-        rand(!!s.copii.ultima, 'Copii de siguranță zilnice', s.copii.ultima ? `Ultima: ${fmtDateTime(s.copii.ultima.data)} (${mb(s.copii.ultima.marime)}). Păstrăm ultimele ${s.copii.pastram} zile, în ${s.copii.dosar}.` : 'Încă nu există nicio copie. Prima se face singură la un minut după pornire; o poți face și acum.', h('div', { class: 'actions' }, copieAcum, h('a', { class: 'btn btn-sm btn-primary', href: '/api/platform/copii/descarca', download: '' }, '⬇️ Descarcă o copie'))),
+        rand(!!s.copii.ultima, 'Copii de siguranță zilnice', s.copii.ultima ? `Ultima: ${fmtDateTime(s.copii.ultima.data)} (${mb(s.copii.ultima.marime)}). Păstrăm ultimele ${s.copii.pastram} zile, în ${s.copii.dosar}.` : 'Încă nu există nicio copie. Prima se face singură la un minut după pornire; o puteți face și acum.', h('div', { class: 'actions' }, copieAcum, h('a', { class: 'btn btn-sm btn-primary', href: '/api/platform/copii/descarca', download: '' }, '⬇️ Descarcă o copie'))),
         s.copii.lista.length > 1 ? h('div', { class: 'muted small lans-copii' }, 'Copii recente: ', s.copii.lista.map((c) => `${c.nume.slice(10, 20)} (${mb(c.marime)})`).join(' · ')) : null,
-        h('p', { class: 'muted small' }, 'Sfat: descarcă o copie o dată pe săptămână și păstreaz-o și pe calculatorul tău sau în Google Drive.'),
+        h('p', { class: 'muted small' }, 'Sfat: descărcați o copie o dată pe săptămână și păstrați-o și pe calculatorul dumneavoastră sau în Google Drive.'),
       )),
       card('Emailuri', h('div', { class: 'lans-lista' },
         rand(s.email.configurat, 'Trimiterea emailurilor (Brevo)', s.email.configurat ? `Expeditor: ${s.email.expeditor}` : 'Lipsesc BREVO_API_KEY și EMAIL_FROM în Render → Environment. Fără ele nu merg „Am uitat parola”, invitațiile și rezumatele pentru părinți.', testEmail),
-        rand(!!s.adresa, 'Adresa platformei în linkuri', s.adresa ? s.adresa : 'Pune PUBLIC_URL (de ex. https://jocuri.dscs.ro) în Render, ca linkurile din emailuri să ducă la adresa corectă.'),
+        rand(!!s.adresa, 'Adresa platformei în linkuri', s.adresa ? s.adresa : 'Puneți PUBLIC_URL (de ex. https://jocuri.dscs.ro) în Render, ca linkurile din emailuri să ducă la adresa corectă.'),
       )),
       card('Siguranță', h('div', { class: 'lans-lista' },
-        rand(!s.demo, 'Școala demo oprită', s.demo ? 'SEED_DEMO = 1: se creează „Școala Gimnazială Demo” cu parola cunoscută demo1234. Pune SEED_DEMO = 0 și dezactivează conturile demo din Utilizatori.' : 'Nu se mai creează conturi demo.'),
-        rand(s.cookieSigur, 'Conexiune sigură (HTTPS)', s.cookieSigur ? 'Sesiunile merg doar prin HTTPS.' : 'Pune COOKIE_SECURE = 1 în Render.'),
-        rand(s.parolaAdmin ? null : false, 'Parola administratorului', 'Schimbă din „Contul meu” parola contului tău de administrator cu una lungă, pe care n-o mai folosești în altă parte. Cheile vechi trimise pe chat sau email trebuie înlocuite (Render → Account → API keys).'),
+        rand(!s.demo, 'Școala demo oprită', s.demo ? 'SEED_DEMO = 1: se creează „Școala Gimnazială Demo” cu parola cunoscută demo1234. Puneți SEED_DEMO = 0 și dezactivați conturile demo din Utilizatori.' : 'Nu se mai creează conturi demo.'),
+        rand(s.cookieSigur, 'Conexiune sigură (HTTPS)', s.cookieSigur ? 'Sesiunile merg doar prin HTTPS.' : 'Puneți COOKIE_SECURE = 1 în Render.'),
+        rand(s.parolaAdmin ? null : false, 'Parola administratorului', 'Schimbați din „Contul meu” parola contului dumneavoastră de administrator cu una lungă, pe care n-o mai folosiți în altă parte. Cheile vechi trimise pe chat sau email trebuie înlocuite (Render → Account → API keys).'),
       )),
       card('Opțional', h('div', { class: 'lans-lista' },
         rand(s.plata ? true : null, 'Plăți online (Stripe)', s.plata ? 'Configurate.' : 'Neconfigurate: abonamentele Premium pentru familii nu se pot plăti încă. Se pot porni și după lansare.'),
@@ -850,7 +823,7 @@ export async function lansare() {
 
 // ---------- Comunitatea învățătorilor: administratorul vede tot ce e împărtășit și poate scoate ce nu e potrivit ----------
 export async function comunitateAdmin() {
-  const lista = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const lista = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const total = h('span', { class: 'muted small' });
   let cauta = '';
   async function load() {
@@ -875,6 +848,6 @@ export async function comunitateAdmin() {
   }
   load().catch((ex) => lista.replaceChildren(h('div', { class: 'empty' }, ex.message)));
   return h('div', {},
-    pageHead('🌍 Comunitatea învățătorilor', { sub: 'Întrebările împărtășite între școli. Dacă vezi una nepotrivită sau greșită, o scoți din comunitate; rămâne doar în școala autorului.' }),
-    card(null, h('div', {}, h('div', { class: 'actions', style: { marginBottom: '12px' } }, searchBox('Caută…', (t) => ((cauta = t.trim()), load())), total), lista)));
+    pageHead('🌍 Comunitatea învățătorilor', { sub: 'Întrebările împărtășite între școli. Dacă vedeți una nepotrivită sau greșită, o scoateți din comunitate; rămâne doar în școala autorului.' }),
+    card(null, h('div', {}, h('div', { class: 'actions', style: { marginBottom: '12px' } }, searchBox('Căutați…', (t) => ((cauta = t.trim()), load())), total), lista)));
 }

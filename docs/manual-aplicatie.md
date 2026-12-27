@@ -213,6 +213,201 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v134 (publicată pe 27 decembrie 2026)
+- **📝 Raportul zilei pentru părinți** (cerut de Flavian pe 26.12; decizii în `SARCINI.md`). Pagina `/clasa/:id/raportul-zilei`
+  (meniul clasei, „Rapoarte și părinți”), pentru învățătorul și profesorii clasei. Ziua de azi sau una din ultimele 14; elevii
+  ca butoane cu starea raportului (nescris, ciornă, trimis, citit de familie). Fereastra elevului: starea zilei (4 emoticoane),
+  masa (tot / o parte / deloc, fără alte date de sănătate), comportamentul (9 bife + o notă scurtă), „Ce a lucrat azi” din
+  aplicație (lecțiile de la tablă, răspunsurile pe materii, jocurile, steluțele; „↻ Ia din aplicație”), „✨ Scrie propunerea”
+  (cu ideile învățătorului) și „✨ Dezvoltă” la fiecare secțiune. AI-ul e vizibil doar aici (decizia lui Flavian), cu nota
+  „text propus automat… îl verificați înainte de trimitere”; fără cheia `ANTHROPIC_API_KEY`, propunerea se face din bife, cu
+  șabloane, iar „Dezvoltă” nu apare. Numele copilului și ale colegilor sunt scoase înainte de cerere (`faraNume`), prenumele se
+  pune la loc după. Limita: 120 de propuneri pe zi de învățător. Anunțul pentru mâine e același pentru toată clasa. Raportul
+  pleacă doar la „📤 Trimite familiei” / „📤 Trimite tuturor”: notificare `scoala` (aplicație, telefon, email) și blocul
+  „📝 Raportul zilei de la învățător” pe pagina părinților, cu „✓ Am citit”. Tabelele `rz_rapoarte`, `rz_anunt`; se șterg după
+  400 de zile. Politica de confidențialitate: rândul nou la date și la Anthropic. Manual: `elevi-raportul-zilei`,
+  `familie-raportul-zilei`.
+- **🧪 Testarea generală înainte de lansare (ORT)**, planul pentru agenți în `docs/plan-testare-ort.md`. Reparații din ea:
+  - Întrebări: „✨ Generează cu AI” doar pentru administratorii platformei (școlile nu văd butoane AI); articolul
+    `scoala-intrebari-ai` a fost scos din manual.
+  - Raportul zilei: familia vede varianta trimisă (`trimis_json`) până la „Trimite din nou”; starea nouă „✏️ schimbat,
+    netrimis”, numărată la „📤 Trimite tuturor”; fereastra elevului întreabă înainte să se închidă fără salvare (opțiunea
+    `inainteDeInchidere` la `modal()`; Escape închide doar fereastra de deasupra); dublul clic nu mai trimite de două ori;
+    formele de feminin („a fost atentă”, „obosită”); „💾 Salvează anunțul” și „✨ Scrie propunerea” a doua oară nu mai dau eroare.
+  - Calificative: nu mai apar la CP (meniu, filă, cardul din „Ce le e greu”, ruta răspunde 400); din exerciții intră doar
+    materiile din programa clasei.
+  - Raportul anual CP/I: întrebare înainte de a schimba un raport final (redevine ciornă și e retras de la părinte).
+  - Mici: „De rezolvat (N)” la cereri numără doar ce e la învățător; exportul unei clase fără elevi nu mai dă eroare;
+    telefonul din profil e validat; rândurile din tabele se deschid și de la tastatură; pagina părinților fără derulare
+    orizontală pe telefon; bara de sus se împachetează sub 440 px; butoanele mici au 40 px pe ecranele cu degetul; butonul
+    lui Kooli se ascunde când e deschisă o fereastră; texte trecute la „dumneavoastră”.
+  - Viteza: în locul textului mic „Se încarcă…”, pagina arată un schelet (titlu și carduri) și o rotiță, după 150 ms
+    (clasa `se-incarca`, în toată aplicația, în aplicația pentru familii și pe pagina părinților); `index.html` arată rotița
+    până pornește aplicația (nu o pagină albă). Catalogul lecțiilor (`public/js/lectii.js`, 20 de fișiere) se descarcă în
+    paralel, nu unul după altul: pe internet lent (1,6 Mbps), „Raport pentru părinți” 11,0 s → 2,7 s, „Fișe pentru ședință”
+    11,6 s → 3,6 s, „Teme” 14,1 s → 3,1 s. Pagina părinților (`/parinte/:token`) nu mai descarcă deloc catalogul: serverul
+    trimite titlurile lecțiilor în răspuns (`titluri`); pe internet lent, ~12 s → 2,3 s. În aplicația școlii, profesorii,
+    directorii și echipa de proiect primesc catalogul în fundal, imediat după intrare, când browserul e liber, așa că
+    raportul, fișa elevului, întrebările și ședința nu-l mai așteaptă (contabilitatea și secretariatul nu-l descarcă).
+  - Portalul școlii la prima intrare (cerut de Flavian: cel mult 3 s; măsurat pe internet lent, 1,6 Mbps / 150 ms, cu procesorul
+    de 4 ori mai lent, cu compresia brotli ca pe live): pagina „Clasele mele” apare în **2,2 s** (înainte 3,4 s), meniul și
+    scheletul paginii la 1,5 s, rotița la 0,8 s. Ce s-a schimbat: portalul platformei (doar administratorii), pagina clasei,
+    a elevului, întrebările, raportul și albumul se încarcă la cerere (`laCerere` în `app.js`), nu la pornire: 20 de module în
+    loc de 43 (76 KB comprimat în loc de 179 KB). Tabelul jurnalului de activitate e în `views/jurnal-tabel.js` (îl folosesc
+    școala și platforma). Contul (`/api/auth/me`) se cere direct din `index.html`, în paralel cu codul aplicației (`api.js`
+    folosește răspunsul o singură dată). Catalogul lecțiilor se aduce în fundal abia după ce prima pagină s-a încărcat de
+    tot (+2,5 s) și deloc pe internet foarte lent sau cu „economisire de date” (vine atunci doar când e deschisă o pagină care
+    îl cere). Sigla din meniu are locul rezervat (nu mai sare când sosește imaginea); siglele ascunse nu se mai descarcă.
+    Măsurătoarea veche (12,3 s) număra până la liniștea completă a rețelei, inclusiv descărcările din fundal (catalogul,
+    animația lui Kooli) și fără compresie: acum 10,6 s pe aceeași măsurătoare, dar pagina e gata de folosit de la 2,2 s.
+  - Hotărâte de Flavian pe 26.12 (`SARCINI.md`): **linkurile de invitație** (`/alatura-te/:token`) nu mai merg cât înscrierea
+    gratuită a școlilor e oprită (`pornit()` în `invitatieValida` și la crearea linkului; `/orgs/:id/gratuit` dă
+    `invitatii_pornite`, iar cardul perioadei gratuite spune că invitațiile sunt oprite). **Chatul copiilor**: text scurt
+    filtrat de la clasa a II-a (înainte de la a III-a); CP și clasa I doar fraze și emoji (`chat.js` `modul`, confidențialitate,
+    siguranță, zona părintelui). **Fără „Roagă-ți părinții… Premium”** pe ecranele copilului („Gata pe azi”, provocări, chat,
+    garderobă, fișe, mină). În locul lui (Flavian, 27.12): când s-au terminat minutele planului gratuit, o fereastră o dată
+    pe zi, pe copil (`ferestraPremium` în `familie.js`): „Vrei să petreci mai mult timp în sKOOLplay?”, cu „👪 Da! Cheamă un
+    părinte” (zona părinților, cu PIN, la cardul planului `#f-planul`) și „Nu acum”. Nu apare dacă limita e pusă de părinte,
+    dacă familia are Premium sau la ora de culcare. **Întrebări de clasa pregătitoare**: în formular „Clasa pregătitoare”, cu
+    lecțiile CP (`cp-…`); validarea primește clasa 0, iar tabela `questions` (CHECK 1–4 în bazele vechi) se reface singură la
+    pornire, cu toate coloanele și indecșii; jocurile primesc întrebările de CP. **Cufărul treptat la lansare**: la prima
+    pornire cu `CUFAR_TREPTAT=1` se ține minte cel mai mare id de copil (`setari.cufar_treptat_prag`); copiii de până atunci
+    păstrează toate jocurile cufărului deschise, cei noi încep treptat.
+  - Mărunte din ORT: ochiul parolei 44×44 și linkurile „Am uitat parola” / „Înapoi la autentificare” de 44 px (`link-deget`);
+    pe pagina părintelui, pe ecrane tactile, „✓ Am citit”, „Vezi răspunsul” și butoanele mici de 44 px. Școala demo are și
+    Gabriela Munteanu (contabilitate, PRIMII financiar) și Ioana Rusu (personal de proiect, PRIMII raportare și administrativ).
+    Imaginea „Ghicește cuvântul” din prezentare (`prezentare/img/jocuri/spanzuratoarea.webp`) e acum cea cu omul de zăpadă.
+  - Baza de date (măsurat pe o copie cu 51 de școli, 12.578 de elevi și 2,2 milioane de răspunsuri): 13 indexuri noi în
+    `server/db.js` (meniul fiecărei pagini 8 → 0,08 ms; mascota la sfârșitul jocului 459 → 0,01 ms; raportul săptămânal
+    pentru părinți 447 s → 7 s; ștergerea unui copil 354 → 15 ms), `journal_size_limit`, `temp_store = MEMORY`, 32 MB cache;
+    rezumatul de seară și raportul săptămânal fac o pauză între părinți (serverul răspunde între timp); copia de siguranță
+    zilnică se face cu `backup()` din `node:sqlite`, pe bucăți (în locul lui `VACUUM INTO`, care oprea serverul ~10 s pe o
+    bază mare); copia externă se criptează și se trimite pe fluxuri (nu mai citește toată baza în memorie); sesiunile de
+    autentificare expirate se șterg zilnic. Pagina clasei face cele două cereri împreună.
+  - Siguranța copiilor: jocul „Spânzurătoarea” se numește acum **„Ghicește cuvântul”** și, la fiecare literă greșită, se
+    construiește un om de zăpadă (nu mai e nicio spânzurătoare); verificarea microfonului pentru „🎤 Spune și tu” nu mai poate
+    bloca lecțiile: dacă o verificare a închis pagina, pe acel dispozitiv nu se mai încearcă, iar după 4 s se renunță.
+  - Familia: la **🏫 Leagă de școală**, aplicația arată întâi al cui e linkul (prenumele, clasa, școala) și cere confirmarea,
+    cu avertisment dacă numele diferă; setările alese de părinte (limita, ora de culcare, microfonul, online-ul, chatul,
+    timpul bonus, dislexia, contrastul) trec acum la contul de la școală (înainte se pierdeau).
+  - Pagina părinților: insigna „N noi” scade după „✓ Am citit” și după ce mesajele devin văzute; butonul revine după o
+    eroare. Tema: un cod scris cu spațiu sau cratimă („Z6P 5U56”) intră la temă (nu mai duce la autentificarea
+    profesorilor); contorul rămâne la întrebarea la care s-a răspuns până la „Următoarea”. Limita de pe IP pentru teme și
+    pagina părinților numără doar codurile greșite (o școală întreagă iese pe internet cu același IP).
+  - Autentificare: linkul deschis fără cont (de ex. `/manual`) se deschide după autentificare; mesajele de autentificare și
+    acordul trecute la „dumneavoastră”; ochiul parolei are 40 px. Antete noi: `Permissions-Policy` (microfonul doar pentru
+    aplicație, fără cameră și locație) și `Strict-Transport-Security` pe HTTPS; `noindex` pe temă, diplomă și lecția animată.
+  - Kooli fără AI: la cererile de poezii sau compuneri spune că ajută doar cu sKOOLplay (nu mai dă un articol la
+    întâmplare); învățătorul primește întâi articolele pentru învățători, nu pe cele pentru părinți; votul 👍/👎 doar pe
+    întrebarea proprie. Animația de salut a lui Kooli (330 KB) se descarcă după ce s-a încărcat pagina.
+  - Copilul acasă: după „🔑 Deschide-l!” jocul ales apare imediat la „Jocurile tale” (înainte rămânea închis 5 s și a doua
+    alegere dădea eroare); jocurile secrete din cufăr sunt în ordine (18, 20, 22, 24 de lecții); rândul prietenului din Ligă
+    încape pe telefon (butoanele trec dedesubt); fără „null” sub reacțiile din Oraș; „Următoarea ▶” se vede și pe telefonul
+    ținut orizontal; cu timpul terminat, „Gata pe azi!” e primul pe ecranul de acasă, iar drumul e estompat; la povești doar
+    bănuții (fără XP) și „atent/atentă” după gen; „Steluțele acestei lecții…”.
+  - Zona părintelui: confirmarea (copil legat, PIN nou) se vede și pe telefon (pagina urcă la ea); PIN-ul se poate tasta pe
+    calculator (cifre, Backspace, Escape); cardul „📲 Notificări pe telefon” nu mai rămâne la „Se încarcă…” într-un browser
+    fără service worker (după 3 s spune ce e de făcut); fontul pentru dislexie și contrastul copilului nu se mai aplică în
+    zona părintelui; după ștergerea contului, butonul „← Înapoi la început”; la chat, „Salvat ✓” lângă comutator; orele de
+    culcare și de trezire se salvează doar dintre cele din listă; exemplul de cod de prieten din manual e ca unul real.
+  - Conducerea și biroul (zona C, 156 de rute citite și 207 de scriere încercate cu 10 roluri: nicio scurgere de date):
+    planificarea salvată a unei materii o schimbă sau o șterge doar cine a făcut-o, profesorul materiei, învățătorul sau
+    directorul (înainte, profesorul de engleză putea șterge planificarea de română); la Salarii, un tabel gol nu mai
+    șterge statul lunii (400); jocurile pentru „Tabla fără internet” (~150 MB) se descarcă singure doar la profesori și
+    director, pe ecran mare, nu pe date mobile (cardul nu mai apare la secretariat și contabilitate); mesajele părinților
+    devin „citite” doar când le deschide învățătorul; dublul clic în Calendarul directorului nu mai face două evenimente;
+    erorile de la Adeverințe apar cu roșu; pe PRIMII, filele de documente apar doar la echipa PRIMII și la personal;
+    calendarul descărcat (.ics) are fusul orar al României; mesajul pentru un fișier prea mare e în română.
+  - Prima intrare în portal descarcă doar codul paginii deschise: celelalte pagini (și manualul) se aduc când sunt
+    deschise. Codul de la pornire a scăzut de la 98 de fișiere (1,58 MB) la 43 (0,57 MB); pe internet lent, pagina
+    învățătoarei e gata în 12,3 s în loc de 17,6 s. Verificat: 284 de pagini din meniu, cu 8 conturi, fără nicio eroare.
+  - Textele pentru adulți rămase la „tu” au trecut la „dumneavoastră”: invitația unui coleg (ambele pagini), „Numele
+    dumneavoastră” la contul de familie, mesajul „Trebuie să vă autentificați”; ✖ din temă are nume pentru cititorul de ecran.
+  - Tema pentru acasă: întrebările clasei pregătitoare (≈ 145 KB) se descarcă doar la o temă de pregătitoare; 🔊 nu mai
+    cere fișiere de voce care nu există, iar la o întrebare fără voce înregistrată butonul e estompat și spune de ce.
+  - Atelierul de pictură se deschide imediat (desenele apar când se încarcă pensula); la „+ Diplomă”, fără titlu nu se mai
+    deschide o filă goală, iar modelul arată numele clasei; sub ultimul buton al paginii e loc, ca bula lui Kooli să nu-l acopere.
+  - Harta clasei se vede direct pe pagină („⛶ Harta mare, pe tablă” o deschide mare); cronometrul de la Unelte merge mai departe
+    când treceți la altă unealtă, iar „⏹ De la capăt” revine la timpul ales (nu și la minutele adăugate); în galerie, motivul
+    pentru care „📨 Trimite părinților” nu merge e scris sub pictură, iar ștergerea confirmă cu un mesaj.
+  - La tablă, „✍️ Scriem” și banda „⚡ Kooli Fulger” se potrivesc la înălțimea ecranului: „Verifică”, „Următoarea ▶” și ◀ ⏸ ▶
+    se văd fără derulare; în jocuri, pe telefon, bara de sus trece pe două rânduri în loc să acopere „🏠 Acasă”.
+  - Mărunte (telefon): numele lungi din Muzeu se rup frumos, bara Lumii Cuburilor trece pe două rânduri, „Nivelul · 💰 · 🔥”
+    nu se mai rupe în mijloc; fulgii de sezon sunt mai discreți peste text; o pagină doar pentru director spune „Doar
+    directorul școlii are acces aici.”
+  - Mesajele serverului pentru adulți (erori, invitații, emailuri, AI-ul pentru întrebări) folosesc „dumneavoastră”;
+    la finalul unei lecții animate deschise din clasă, „🎮 Jocul la tablă” pornește jocul în clasă (cu elevii și recompensele).
+  - Tabla (ORT, zona A): în „Ce facem azi”, „🎬 O lecție animată…” deschide lista imediat (înainte ~6 s), iar „📚 O poveste…”
+    oferă toate cărțile clasei; la Provocarea zilei, fereastra lecțiilor nu mai arată „Toată materia” (provocarea ia cel mult
+    12 lecții anume), în vacanță scrie „E vacanța…” (nu „weekend”), iar 🔄 lângă un copil cere confirmare; căutarea cărților
+    nu ține cont de diacritice; la Steluțe, prenumele repetate primesc inițiala numelui, un dublu-clic dă o singură steluță,
+    iar premiul are cel mult 80 de caractere; Roata spune de ce nu se învârte; scoaterea unui profesor confirmă cu un mesaj.
+  - Portalul școlii folosește „dumneavoastră” în toate textele pentru adulți (îndrumări, confirmări, mesaje, subtitluri);
+    textele pentru copii (jocuri, fișe, bilet, povești) rămân cu „tu”. Notele informative de la Forexebug și EduSAL nu mai sunt roșii.
+  - 🔔 Mesaje (părinte): contorul „(N noi)” scade imediat ce deschideți un mesaj; fiecare mesaj are iconița materiei lui.
+  - Pe tablă, butonul lui Kooli (asistentul adulților) nu mai apare peste jocuri, povești, unelte și atelier.
+  - Planul zilei: un pas lăsat fără text nu mai blochează salvarea (rămâne „Pas fără nume”).
+  - Zona părintelui vorbește cu „dumneavoastră” peste tot (intrarea, „Am uitat parola”, PIN-ul, planul, notificările,
+    ștergerea contului, duelul, mesajele serverului); bara promisiunii spune părintelui „mai are N steluțe” (copilului,
+    „mai ai”); la Prietenii copiilor, mesajul apare sub formularul copilului; butoanele din cardul copilului au 44 px.
+  - Lecțiile acasă pornesc mai repede: întrebările se descarcă în fundal după ce apare drumul, „Știai că?” vine doar
+    pentru clasa copilului (nu pentru toate cele cinci), iar „Kooli se gândește” ține cel mult cât e nevoie (de la 2,7 s
+    la 1,4 s; măsurat: „Direct la exerciții” → lecția în 1,9 s). O lecție se socotește la timpul zilei cel puțin 30 s,
+    oricât de repede ar apăsa copilul.
+  - Mici: fereastra „🚩 Raportează întrebarea” are ✕ și se închide cu Escape; ghidul de pornire nu mai apare peste manual,
+    peste o fereastră sau peste un clip (așteaptă să se închidă); Ore remediale: „▶ Pornește la …” cere confirmare înainte
+    să creeze evaluarea; pluralele cu „de” („25 de elevi”, „47 de competențe”); tabelul raportului anual încape pe telefon;
+    „1 întrebare raportată ca greșită”; bara demo își revine după o eroare.
+- **🇷🇴 Poveștile adevărate și la școală** (cerut de Flavian pe 26.12: „da, și la școală”). În „📚 Cărți de citit”
+  (`/clasa/:id/povesti`), sus: „📚 Cărți cu întrebări” / „🇷🇴 Povești adevărate” (alegerea rămâne pe dispozitiv). Temele ca
+  cartonașe, apoi clasa (CP … a IV-a) sau „Toate” („🕰️ Toate, în ordinea timpului” la temele cronologice); cititorul de pe
+  tablă cu scenele animate din `public/js/adevarate/scene.js` (stilurile copiate în `app.css`), întrebările, „💡 Știați că?” la
+  final, mascota clasei. Vocea înregistrată pentru ele: încă nu (5.341 de propoziții, ~192.000 de caractere; colecția
+  `node scripts/voci-texte.mjs colecteaza adevarate`); până atunci, „🔊 Citește” explică faptul că vocea nu e gata.
+  Manual: `clasa-povesti` (actualizat).
+- **🗓️ Calendarul directorului** (modulul 3, prima parte). Pagina `/scoala/:orgId/calendar-director` (director: sub „Panoul
+  școlii”; secretariat: la „Biroul școlii”). Luna pe zile (grila luni–duminică; pe telefon doar iconițe), „În următoarele două
+  săptămâni”, ziua aleasă cu tot ce are, lista lunii. Adună singur: structura anului școlar din `server/calendar.js` (module,
+  vacanțe, zile libere, vacanța intersemestrială a școlii sau cele trei săptămâni posibile, dacă nu e aleasă), termenele
+  nerezolvate din registru, evaluările inițiale/finale și testele EN programate la clase. Evenimentele școlii (tabelul
+  `dir_evenimente`): consiliul de administrație, consiliul profesoral, ședință, inspecție, termen, activitate, altceva; zi, oră,
+  „până la” (cel mult 60 de zile), loc, note; „🔁 lunar” (aceeași zi, ultima zi la lunile scurte, până la sfârșitul anului
+  școlar); ✅ făcut, ✏️, 🗑 (și repetările de după). „🖨️ Tipărește luna”, „📲 Pentru calendarul telefonului” (.ics, ora
+  României, fără ce e făcut). Termenele oficiale nu sunt puse de aplicație. Manual: `scoala-calendar-director`.
+- **📅 Planificarea calendaristică** (modulul 2 din cele trei cerute pe 26.12.2026). Pagina `/clasa/:id/planificare`, în meniul
+  **Clasa mea** („Lecții și teme”). Lista materiilor clasei (din `curriculum/programe`), cu starea fiecărei planificări
+  (propunerea aplicației, ciornă, ✅ finală). Pentru o materie: tabelul cu coloanele obișnuite (unitatea de învățare, competențele
+  specifice, conținuturile, nr. ore, săptămâna, observațiile), totul editabil, cu ↑ ↓ 🗑 și „+ Rând nou”; deasupra, orele planificate
+  față de cele disponibile. Propunerea: unitățile programei în ordine, orele planului-cadru × săptămânile cu ore, împărțite după
+  numărul de lecții (cel puțin o oră pe unitate); de la clasa I, o săptămână de recapitulare și evaluare inițială la început; la
+  final, o săptămână de recapitulare finală. Săptămânile: din `server/calendar.js` (Ordinul nr. 3194/2026: 36 de săptămâni, 5
+  module), cu vacanța intersemestrială a școlii (nealeasă = prima săptămână posibilă, cu un avertisment) și fără săptămânile
+  „Școala altfel” și „Săptămâna verde” alese pe clasă. „📍 acum” la rândul săptămânii de azi. Tipărirea pe A4 culcat (antet:
+  școala, învățătorul, clasa, disciplina, orele, anul; „Întocmit” și „Avizat”), exportul pentru Excel, „↺ Propune din nou”.
+  Pot edita învățătorul clasei și profesorii clasei. Nu e un formular oficial. Pentru 2027–2028 se adaugă structura anului în
+  `calendar.js` când apare ordinul. Manual: articolul `clasa-planificare`.
+- **💬 Legătura cu părinții** (modulul 1 din cele trei cerute de Flavian pe 26.12.2026: „Legătura învățător–părinte”).
+  Pagina clasei `/clasa/:id/legatura` (meniul **Clasa mea**, „Rapoarte și părinți”, cu numărul mesajelor necitite și al cererilor
+  noi) are patru file: **📣 Anunțuri** (cu „❗ Important” = confirmare de citire, „👀 Cine nu l-a citit”), **💬 Mesaje** (un fir
+  pe fiecare elev; firul rămâne și dacă linkul părinților e refăcut), **📝 Cereri** (absență și învoire cu perioada, discuție, altă
+  cerere; stările Nouă, În lucru, Rezolvată, Nu se poate; un refuz cere răspuns; „➡️ La secretariat”) și **⚙️ Setări** (mesajele
+  pornite sau oprite, programul de răspuns).
+  Cine vede: mesajele și cererile, învățătorul clasei și profesorii clasei; directorul doar dacă clasa nu are învățător; personalul
+  (secretariat, contabilitate, proiect) niciodată. Anunțurile clasei le trimit învățătorul și directorul.
+  Școala: `/scoala/:orgId/legatura`, la director în meniul școlii („💬 Legătura cu părinții”: anunțuri pentru toată școala și
+  cererile pentru secretariat) și la secretariat în **🗂️ Biroul școlii** („💬 Cereri de la părinți”). Cererea de adeverință merge
+  direct la secretariat; **📄 Fă adeverința** deschide `/scoala/:orgId/adeverinte-elevi` cu elevul și scopul completate, iar după
+  emitere cererea devine „Rezolvată”, legată de adeverința din registru.
+  Familia: pe pagina părinților (`/parinte/:token#scoala`), partea **Școala**: anunțurile („✓ Am citit”, „✅ Am citit (confirm)”),
+  mesajele cu învățătorul (semnătura părintelui, ținută în browser) și cererile către școală. În aplicația pentru familii, la copilul
+  legat de clasă, butonul **🏫 Școala** cu numărul noutăților; notificările de tip „Școala” în zona părintelui, push și email (după
+  preferința de email a părintelui).
+  Limite: 20 de mesaje și 10 cereri pe zi de la o familie, cel puțin 3 secunde între mesaje, 2.000 de caractere pe mesaj, 5.000
+  pe anunț, o perioadă de cel mult 60 de zile. Totul se șterge după 400 de zile (`PASTRARE_ZILE`). Doar adulți: aplicația copilului nu
+  arată nimic. Cererile nu sunt formulare oficiale (decide regulamentul școlii; actul medical se predă pe hârtie).
+  Manual: articolele `elevi-legatura-parinti`, `birou-legatura-parinti` și `familie-scoala`. Politica de confidențialitate: datele noi
+  și păstrarea de 400 de zile. Școala demo: un anunț al școlii, anunțul serbării în fiecare clasă, mesaje și câte trei cereri.
+
 ### v133 (publicată pe 26 decembrie 2026)
 - **📒 Registrul de intrări-ieșiri și 📄 adeverințele elevilor** (modulul 4 din „Cele cinci module pentru școli”, Flavian,
   25.12.2026: „trecem la pct 4”). Paginile `/scoala/:orgId/registru` și `/scoala/:orgId/adeverinte-elevi`, în meniul

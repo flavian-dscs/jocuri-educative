@@ -92,3 +92,17 @@ test('povești adevărate: raftul din aplicația de acasă și scenele animate',
   for (const m of ['dreapta', 'stanga', 'valuri', 'lupta', 'urca', 'sclipeste', 'creste', 'pluteste']) assert.ok(html.includes(`.ad-m-${m}`), `lipsește stilul .ad-m-${m}`);
   assert.match(html, /\.ad-teatru/);
 });
+
+test('povești adevărate și la școală: „Cărți de citit” are fila lor, cu scenele animate și „Știați că?”', () => {
+  const src = fs.readFileSync(path.join(__dirname, '..', 'public', 'js', 'views', 'povesti.js'), 'utf8');
+  assert.match(src, /import \{ scenaAdevarata \} from '\.\.\/adevarate\/scene\.js'/);
+  assert.match(src, /'🇷🇴 Povești adevărate'/);
+  assert.match(src, /'🕰️ Toate, în ordinea timpului'/);
+  assert.match(src, /p\.fapt \? h\('p', \{ class: 'ad-fapt-scoala' \}/);
+  const css = fs.readFileSync(path.join(__dirname, '..', 'public', 'css', 'app.css'), 'utf8');
+  for (const k of ['.ad-teatru', '.ad-actor', '@keyframes sc-intra', '@keyframes ad-dreapta']) assert.ok(css.includes(k), `app.css: ${k}`);
+  // cititorul de la școală nu taie „2.600 de ani” în două
+  const f = src.match(/const propozitiiAdevarate = .*$/m)[0];
+  const propozitiiAdevarate = new Function(`${f}; return propozitiiAdevarate;`)();
+  assert.deepEqual(propozitiiAdevarate('Acum mai bine de 2.600 de ani, au venit corăbii. Apoi au plecat!'), ['Acum mai bine de 2.600 de ani, au venit corăbii.', 'Apoi au plecat!']);
+});

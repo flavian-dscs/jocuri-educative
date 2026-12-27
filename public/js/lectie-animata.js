@@ -208,6 +208,9 @@ const tacere = () => {
 /** Jocul de la tablă al lecției, deschis direct la clasa și materia ei (ex. clasa pregătitoare). */
 function linkJocTabla() {
   const u = LECTIE.joc || '/games/quiz-arena/';
+  // deschisă din clasa învățătoarei (Modul Predare): jocul pornește în clasă, cu elevii, XP-ul și mascota
+  const joc = u.match(/^\/games\/([\w-]+)\/?/)?.[1];
+  if (PREDARE && CLASA && joc) return `/clasa/${CLASA}/joaca/${joc}`;
   if (LECTIE.clasa == null) return u;
   return `${u}${u.includes('?') ? '&' : '?'}clasa=${encodeURIComponent(LECTIE.clasa)}${LECTIE.materie ? `&materie=${encodeURIComponent(LECTIE.materie)}` : ''}`;
 }

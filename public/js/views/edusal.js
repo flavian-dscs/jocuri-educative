@@ -121,7 +121,7 @@ export async function edusalPagina({ params, refresh }) {
       d.preluata_la ? h('span', { class: 'muted small' }, `preluată ${zi(d.preluata_la.slice(0, 10))}`) : null,
       ...butoane,
     ),
-    d.pco_neaprobate ? h('p', { class: 'form-error' }, `⏳ ${d.pco_neaprobate} persoane au ore plătite cu ora încă neaprobate în luna aceasta. Intră în listă doar după aprobarea directorului (🕐 Plata cu ora).`) : null,
+    d.pco_neaprobate ? h('p', { class: 'muted small' }, `⏳ ${d.pco_neaprobate} persoane au ore plătite cu ora încă neaprobate în luna aceasta. Intră în listă doar după aprobarea directorului (🕐 Plata cu ora).`) : null,
     card(`Variabilele lunii (${d.variabile.length})`,
       table([
         { label: 'Persoana', render: (x) => h('b', {}, x.nume) },

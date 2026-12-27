@@ -193,6 +193,15 @@ test('familie: cont, drum, limită, premium, școală', async () => {
     run('UPDATE students SET parent_token = ? WHERE id = ?', tok, sc.id);
     const xpAna = one('SELECT xp FROM students WHERE id = ?', ana.id).xp;
     assert.equal((await p('POST', `/copii/${ana.id}/leaga`, { link: 'https://x.ro/parinte/gresit' })).status, 404);
+    // întâi previzualizarea (părintele vede al cui e linkul), fără nicio legare
+    r = await p('POST', `/copii/${ana.id}/leaga`, { link: tok, doar_verifica: 1 });
+    assert.equal(r.status, 200);
+    assert.equal(r.body.copil.first_name, sc.first_name);
+    assert.match(r.body.copil.clasa, /a II-a/);
+    assert.equal(one('SELECT active FROM students WHERE id = ?', ana.id).active, 1, 'previzualizarea nu leagă');
+    // setările de siguranță ale părintelui trebuie să treacă și ele la contul de la școală
+    run("INSERT INTO setari_copil (student_id, limita_min, culcare, microfon, online) VALUES (?, 20, '20:30', 0, 0) ON CONFLICT (student_id) DO UPDATE SET limita_min = 20, culcare = '20:30', microfon = 0, online = 0", ana.id);
+    run('UPDATE students SET chat_oprit = 1 WHERE id = ?', ana.id);
     r = await p('POST', `/copii/${ana.id}/leaga`, { link: `https://jocuri.dscs.ro/parinte/${tok}` });
     assert.equal(r.status, 200);
     assert.equal(r.body.unit, true);
@@ -200,6 +209,9 @@ test('familie: cont, drum, limită, premium, școală', async () => {
     assert.match(r.body.copil.clasa, /a II-a/);
     assert.equal(one('SELECT active FROM students WHERE id = ?', ana.id).active, 0);
     assert.equal(one('SELECT xp FROM students WHERE id = ?', sc.id).xp, sc.xp + xpAna);
+    const st = one('SELECT limita_min, culcare, microfon, online FROM setari_copil WHERE student_id = ?', sc.id);
+    assert.deepEqual({ ...st }, { limita_min: 20, culcare: '20:30', microfon: 0, online: 0 }, 'setările părintelui au trecut la contul școlii');
+    assert.equal(one('SELECT chat_oprit FROM students WHERE id = ?', sc.id).chat_oprit, 1);
     assert.equal(one('SELECT COUNT(*) AS n FROM answers WHERE student_id = ?', ana.id).n, 0);
     assert.ok(one('SELECT COUNT(*) AS n FROM drum WHERE student_id = ?', sc.id).n > 0);
     eu = (await p('GET', '/eu')).body;

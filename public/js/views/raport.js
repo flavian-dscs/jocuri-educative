@@ -42,14 +42,14 @@ export async function exerseazaLectia(cls, lessonId, titlu, subject) {
   } catch (e) {
     return toast(e.message, 'error');
   }
-  // jocurile care folosesc lecțiile alese (Țări-orașe și Spânzurătoarea au întrebările lor)
+  // jocurile care folosesc lecțiile alese (Țări-orașe și Ghicește cuvântul au întrebările lor)
   const lista = games.filter((g) => g.family === 'copilarie' && !['tari-orase', 'spanzuratoarea', 'atelierul-logicii'].includes(g.id) && (DOAR[g.id] ? DOAR[g.id] === (subject || lessonId?.split('-')[1]) : true));
   const m = modal({
     title: `▶ Exersăm: ${titlu}`,
     body: h(
       'div',
       {},
-      h('p', { class: 'muted' }, lessonId ? 'Alege jocul. Toate întrebările vor fi din această lecție, iar cele greșite de elevi revin în joc.' : `Tema nu e legată de o lecție anume: jocul va avea întrebări din toată materia (${numeMaterie(subject)}), iar cele greșite de elevi revin în joc.`),
+      h('p', { class: 'muted' }, lessonId ? 'Alegeți jocul. Toate întrebările vor fi din această lecție, iar cele greșite de elevi revin în joc.' : `Tema nu e legată de o lecție anume: jocul va avea întrebări din toată materia (${numeMaterie(subject)}), iar cele greșite de elevi revin în joc.`),
       h(
         'div',
         { class: 'joc-alege' },
@@ -108,7 +108,7 @@ export async function raportPage({ params }) {
       head,
       card('Perioada', perioada),
     biletCard(c, true),
-    calificativeCard(c),
+    c.grade === 0 ? null : calificativeCard(c),
     exportEleviCard(c),
       card(
         'Încă nu sunt răspunsuri',
@@ -132,7 +132,7 @@ export async function raportPage({ params }) {
     head,
     card('Perioada', perioada),
     biletCard(c, true),
-    calificativeCard(c),
+    c.grade === 0 ? null : calificativeCard(c),
     exportEleviCard(c),
     h(
       'div',

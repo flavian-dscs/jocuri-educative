@@ -145,7 +145,7 @@ router.post('/classes/:id/students', (req, res) => {
   const cls = getClassOr404(req.params.id);
   requireClassManage(req.user, cls);
   const list = Array.isArray(req.body?.students) ? req.body.students : [req.body || {}];
-  if (!list.length || list.length > 60) throw new HttpError(400, 'Poți adăuga între 1 și 60 de elevi odată.');
+  if (!list.length || list.length > 60) throw new HttpError(400, 'Puteți adăuga între 1 și 60 de elevi odată.');
   const fields = list.map((s, i) => {
     try {
       return studentFields(s);
@@ -158,7 +158,7 @@ router.post('/classes/:id/students', (req, res) => {
   if (used + fields.length > license.max_students) {
     throw new HttpError(
       409,
-      `Licența permite ${license.max_students} elevi, iar școala are deja ${used}. Mai poți adăuga ${Math.max(0, license.max_students - used)}.`,
+      `Licența permite ${license.max_students} elevi, iar școala are deja ${used}. Mai puteți adăuga ${Math.max(0, license.max_students - used)}.`,
     );
   }
   const created = tx(() =>
@@ -389,7 +389,7 @@ router.post('/sessions/:id/class-reward', (req, res) => {
   if (one('SELECT COUNT(*) AS n FROM game_results WHERE session_id = ?', gs.id).n > 0) throw new HttpError(409, 'Recompensele pentru acest joc au fost deja date.');
   const body = req.body || {};
   const ids = [...new Set((Array.isArray(body.student_ids) ? body.student_ids : []).map(Number).filter((x) => Number.isInteger(x) && x > 0))];
-  if (!ids.length || ids.length > 60) throw new HttpError(400, 'Alege elevii prezenți.');
+  if (!ids.length || ids.length > 60) throw new HttpError(400, 'Alegeți elevii prezenți.');
   const reward = classReward({ rounds: body.rounds });
   if (!reward.xp) throw new HttpError(400, 'Nu s-a jucat nicio rundă.');
   const students = ids.map((id) => {

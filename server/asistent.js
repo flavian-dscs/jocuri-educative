@@ -57,7 +57,10 @@ function cunostinte() {
 }
 
 /** Chatbotul clasic: secțiunea cu cele mai multe cuvinte comune (titlul contează de trei ori). */
-function raspunsClasic(intrebare, { manual: cuManual = true } = {}) {
+// cereri pe care Kooli clasic nu le poate face (poezii, compuneri, rezolvări): spune direct, nu dă un articol la întâmplare
+const CERERE_CREATIVA = /(^|[^a-zăâîșț])(scrie[- ]?mi|scrieți[- ]?mi|compune[- ]?mi|o compunere|o poezie|poezie despre|tradu[- ]?mi|deseneaz[aă][- ]?mi|spune[- ]?mi o glum[aă]|un banc)([^a-zăâîșț]|$)/i;
+
+function raspunsClasic(intrebare, { manual: cuManual = true, rol = null } = {}) {
   const q = cuvinte(intrebare);
   if (!q.length || /^(salut|buna|bună|hei|hello|neata)\b/i.test(fara(intrebare).trim())) {
     return { text: 'Bună! Sunt Kooli. Vă pot răspunde la întrebări despre sKOOLplay: cum folosiți lecțiile și jocurile la clasă, perioada gratuită pentru școli, contul de acasă și Premium. Ce doriți să aflați?', titlu: null };
@@ -65,6 +68,7 @@ function raspunsClasic(intrebare, { manual: cuManual = true } = {}) {
   // „Câte lecții / jocuri / întrebări … sunt?”: cifra exactă, din catalog
   const numar = catalog.raspunsNumar(intrebare, catalog.dacaGata());
   if (numar) return { text: numar, titlu: null };
+  if (CERERE_CREATIVA.test(intrebare)) return { text: `Aici vă pot ajuta doar cu întrebări despre sKOOLplay: cum folosiți lecțiile, jocurile, temele și rapoartele. Poezii, compuneri sau alte texte nu scriu. Pentru altceva, ne scrieți la ${CONTACT}.`, titlu: null };
   let best = null;
   for (const s of cunostinte().sectiuni) {
     let scor = 0;
@@ -72,7 +76,7 @@ function raspunsClasic(intrebare, { manual: cuManual = true } = {}) {
     if (!best || scor > best.scor) best = { scor, s };
   }
   // 📘 pentru școli: articolul din manual, dacă se potrivește clar mai bine decât ghidul general
-  const art = cuManual ? manual.cauta(intrebare, 1)[0] : null;
+  const art = cuManual ? manual.cauta(intrebare, 1, { rol })[0] : null;
   if (art && (!best || art.scor >= best.scor * 1.5 || best.scor < 2)) return { text: manual.caText(art.articol), titlu: art.articol.titlu };
   if (!best || best.scor < 2) return { text: `Nu sunt sigur că am înțeles întrebarea. O puteți scrie altfel (de exemplu „Cum adaug elevii?”), sau ne scrieți la ${CONTACT} și vă răspunde cineva din echipă.`, titlu: null };
   return { text: best.s.text, titlu: best.s.titlu };
@@ -207,9 +211,10 @@ pub.post('/asistent', async (req, res) => {
     console.error('Asistent: AI indisponibil.', e?.status || '', e?.message || e);
   }
   let titlu = null;
+  const rolScoala = req.user && publicul === 'scoala' ? one("SELECT role FROM org_members WHERE user_id = ? AND active = 1 ORDER BY org_id LIMIT 1", req.user.id)?.role : null;
   if (!raspuns) {
     await catalog.construieste().catch((e) => console.error('Catalogul lui Kooli nu s-a putut face:', e?.message || e));
-    ({ text: raspuns, titlu } = raspunsClasic(intrebare, { manual: publicul === 'scoala' }));
+    ({ text: raspuns, titlu } = raspunsClasic(intrebare, { manual: publicul === 'scoala', rol: rolScoala || null }));
     sursa = 'clasic';
   }
   const r = run('INSERT INTO asistent_intrebari (user_id, public, intrebare, raspuns, sursa) VALUES (?, ?, ?, ?, ?)', req.user?.id ?? null, publicul, intrebare, raspuns, sursa);
@@ -227,7 +232,8 @@ pub.post('/asistent/manual-negasit', requireUser, (req, res) => {
 
 /** 👍 / 👎 la un răspuns (ajută echipa să îmbunătățească ce știe Kooli). */
 pub.post('/asistent/:id/util', (req, res) => {
-  run('UPDATE asistent_intrebari SET util = ? WHERE id = ? AND util IS NULL', req.body?.util > 0 ? 1 : -1, Number(req.params.id));
+  // doar pe întrebarea proprie (vizitatorii fără cont: doar pe întrebările fără cont)
+  run('UPDATE asistent_intrebari SET util = ? WHERE id = ? AND util IS NULL AND user_id IS ?', req.body?.util > 0 ? 1 : -1, Number(req.params.id), req.user?.id ?? null);
   res.json({ ok: true });
 });
 

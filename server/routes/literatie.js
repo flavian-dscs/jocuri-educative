@@ -54,12 +54,12 @@ router.post('/classes/:id/fluenta', (req, res) => {
   const cls = clasa(req);
   const b = req.body || {};
   const s = one('SELECT * FROM students WHERE id = ? AND class_id = ? AND active = 1', Number(b.student_id), cls.id);
-  if (!s) throw new HttpError(400, 'Alege copilul.');
+  if (!s) throw new HttpError(400, 'Alegeți copilul.');
   const cuvinte = int(b.cuvinte, 'Cuvintele textului', { min: 1, max: 2000 });
   const citite = int(b.citite, 'Cuvintele citite', { min: 0, max: cuvinte });
   const gresite = int(b.gresite, 'Greșelile', { min: 0, max: citite });
   const secunde = int(b.secunde, 'Timpul', { min: 10, max: 300 });
-  if (!citite) throw new HttpError(400, 'Copilul nu a citit niciun cuvânt. Încearcă un text mai ușor.');
+  if (!citite) throw new HttpError(400, 'Copilul nu a citit niciun cuvânt. Încercați un text mai ușor.');
   const cpm = Math.round(((citite - gresite) * 60) / secunde);
   const acuratete = Math.round((100 * (citite - gresite)) / citite);
   const greseli = [...new Set((Array.isArray(b.greseli) ? b.greseli : []).map(Number).filter((i) => Number.isInteger(i) && i >= 0 && i < cuvinte))].slice(0, 300);
@@ -116,7 +116,7 @@ router.post('/classes/:id/lectura/bilet', (req, res) => {
     const choices = amesteca([corect, ...gresite]);
     return { subject: 'romana', topic: `Lectură: ${titlu}`.slice(0, 80), prompt, choices, correctIndex: choices.indexOf(corect), nivel };
   });
-  if (fixed.length < 3) throw new HttpError(400, 'Alege cel puțin 3 întrebări.');
+  if (fixed.length < 3) throw new HttpError(400, 'Alegeți cel puțin 3 întrebări.');
   const elevi = all('SELECT id FROM students WHERE class_id = ? AND active = 1', cls.id).map((x) => x.id);
   const doar = (Array.isArray(b.prezenti) ? b.prezenti.map(Number) : []).filter((id) => elevi.includes(id));
   run("UPDATE homework SET active = 0 WHERE class_id = ? AND kind = 'bilet' AND active = 1 AND COALESCE(json_extract(options, '$.recap'), 0) = 0", cls.id);

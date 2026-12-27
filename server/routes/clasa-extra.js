@@ -25,7 +25,7 @@ router.post('/classes/:id/stele', (req, res) => {
   const cls = clasa(req);
   const motiv = oneOf(req.body?.motiv, 'Motivul', stele.ID_MOTIVE);
   const elevi = Array.isArray(req.body?.elevi) ? req.body.elevi.slice(0, 60) : [];
-  if (!elevi.length) throw new HttpError(400, 'Alege cel puțin un copil.');
+  if (!elevi.length) throw new HttpError(400, 'Alegeți cel puțin un copil.');
   const inainte = stele.stare(cls.id).clasa;
   const ids = stele.da(cls.id, req.user.id, elevi, motiv);
   if (!ids.length) throw new HttpError(400, 'Copiii aleși nu sunt în această clasă.');
@@ -67,7 +67,8 @@ function pasDin(p, i) {
   if (link && !bun) throw new HttpError(400, `Pasul ${i + 1}: linkul nu este bun.`);
   return {
     icon: str(p.icon, 'Iconița', { required: false, max: 12 }) || '📌',
-    text: str(p.text, `Pasul ${i + 1}`, { max: 80 }),
+    // un pas golit în timp ce învățătoarea scrie nu blochează salvarea întregului plan
+    text: str(p.text, `Pasul ${i + 1}`, { required: false, max: 80 }) || 'Pas fără nume',
     minute: int(p.minute ?? 0, 'Minutele', { min: 0, max: 120 }),
     link,
     gata: p.gata === true,

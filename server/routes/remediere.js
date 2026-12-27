@@ -54,7 +54,7 @@ function validGrupa(cls, b) {
   const zile = [...new Set((Array.isArray(b.zile) ? b.zile : []).map(Number))].filter((z) => z >= 1 && z <= 5).sort();
   const ora = b.ora ? str(b.ora, 'Ora', { max: 20 }) : null;
   const ids = [...new Set((Array.isArray(b.elevi) ? b.elevi : []).map(Number))];
-  if (!ids.length) throw new HttpError(400, 'Alege copiii grupei.');
+  if (!ids.length) throw new HttpError(400, 'Alegeți copiii grupei.');
   if (ids.length > 12) throw new HttpError(400, 'O grupă ÎR are cel mult 12 copii.');
   const buni = all(`SELECT id FROM students WHERE class_id = ? AND active = 1 AND id IN (${ids.map(() => '?').join(',')})`, cls.id, ...ids).map((x) => x.id);
   if (buni.length !== ids.length) throw new HttpError(400, 'Unii copii aleși nu sunt în această clasă.');
@@ -99,7 +99,7 @@ router.post('/classes/:id/ir/evaluare', (req, res) => {
   const tip = oneOf(b.tip || 'initiala', 'Tipul evaluării', ['initiala', 'progres']);
   const count = oneOf(Number(b.count) || (cls.grade === 0 ? 10 : 15), 'Numărul de întrebări', [10, 15, 20]);
   const { sursa, intrebari } = IR.intrebariEvaluare(cls.grade, materie, tip, count);
-  if (intrebari.length < Math.min(count, 8)) throw new HttpError(409, `Întrebările pentru ${sursa ? `clasa a ${['', 'I', 'II-a', 'III-a', 'IV-a'][sursa]}` : 'clasa pregătitoare'} la ${IR.NUME_MATERIE[materie]} sunt încă în pregătire. Încearcă evaluarea de alt tip sau revino peste câteva zile.`);
+  if (intrebari.length < Math.min(count, 8)) throw new HttpError(409, `Întrebările pentru ${sursa ? `clasa a ${['', 'I', 'II-a', 'III-a', 'IV-a'][sursa]}` : 'clasa pregătitoare'} la ${IR.NUME_MATERIE[materie]} sunt încă în pregătire. Încercați evaluarea de alt tip sau reveniți peste câteva zile.`);
   const lessons = [...new Set(intrebari.map((q) => q.lectie))];
   const title = str(b.title || `${tip === 'initiala' ? 'Evaluare inițială' : 'Evaluare de progres'} · ${IR.NUME_MATERIE[materie]}`, 'Titlul', { max: 80 });
   const r = run(
@@ -181,7 +181,7 @@ router.post('/ir/grupe/:gid/bilet', (req, res) => {
   const { g, cls } = grupa(req);
   if (!licentaOk(cls.org_id)) throw new HttpError(402, 'Licența școlii nu este activă.');
   const l = IR.lectiaProgramei(String(req.body?.lectie || ''));
-  if (!l) throw new HttpError(400, 'Alege lecția orei.');
+  if (!l) throw new HttpError(400, 'Alegeți lecția orei.');
   const intrebari = IR.intrebariBilet(l.id);
   if (intrebari.length < 3) throw new HttpError(409, 'Lecția nu are destule întrebări pentru bilet.');
   const elevi = json(g.elevi, []);
@@ -394,11 +394,11 @@ router.post('/ir/elevi/:sid/tema', (req, res) => {
   const materie = oneOf(b.materie, 'Materia', IR.MATERII);
   const chei = IR.DOMENII[materie].map(([k]) => k);
   const domenii = [...new Set((Array.isArray(b.domenii) ? b.domenii : []).map(String))].filter((d) => chei.includes(d));
-  if (!domenii.length) throw new HttpError(400, 'Alege domeniile de lucru.');
+  if (!domenii.length) throw new HttpError(400, 'Alegeți domeniile de lucru.');
   const count = oneOf(Number(b.count) || 10, 'Numărul de întrebări', [5, 10, 15]);
   const nivel = oneOf(b.nivel || 'usor', 'Nivelul', ['usor', 'normal']);
   const intrebari = IR.intrebariRecuperare(cls.grade, materie, domenii, count, nivel);
-  if (intrebari.length < Math.min(count, 5)) throw new HttpError(409, 'Nu am destule întrebări pentru domeniile alese. Alege și alt domeniu.');
+  if (intrebari.length < Math.min(count, 5)) throw new HttpError(409, 'Nu am destule întrebări pentru domeniile alese. Alegeți și alt domeniu.');
   if (one("SELECT COUNT(*) AS n FROM homework WHERE class_id = ? AND active = 1 AND kind = 'tema'", cls.id).n >= 30) throw new HttpError(409, 'Clasa are deja 30 de teme deschise. Închide-le pe cele vechi.');
   const numeDom = domenii.map((d) => IR.DOMENIU[d].nume.split(/[ /(]/)[0]).join(', ');
   const title = str(b.title || `Tema de recuperare · ${IR.NUME_MATERIE[materie]} · ${numeDom}`, 'Titlul', { max: 80 });

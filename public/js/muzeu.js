@@ -75,7 +75,7 @@ const CSS = `
 .mz-grila { display:grid; grid-template-columns:repeat(auto-fill,minmax(104px,1fr)); gap:10px; }
 .mz-exp { border:3px solid #e5e7eb; border-radius:18px; background:#fff; padding:10px 6px 8px; font:inherit; cursor:pointer; display:grid; justify-items:center; gap:2px; position:relative; }
 .mz-exp.vazut { border-color:#f5b301; background:linear-gradient(180deg,#fffbeb,#fff); }
-.mz-exp small { font-weight:800; font-size:.82rem; line-height:1.15; }
+.mz-exp small { font-weight:800; font-size:.82rem; line-height:1.15; overflow-wrap:anywhere; min-width:0; }
 .mz-exp .st { font-size:.75rem; letter-spacing:1px; }
 .mz-exp .ro { position:absolute; top:4px; left:6px; font-size:.85rem; }
 .mz-poza { display:inline-grid; place-items:center; line-height:1; }

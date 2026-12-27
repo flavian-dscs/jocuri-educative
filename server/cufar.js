@@ -41,9 +41,9 @@ const DESCOPERIRI = [
   [14, 'culori'],
   [16, 'escape-classroom'],
   [18, 'cartile'],
+  [20, 'traseu-meu'],
   [22, 'gradina'],
   [24, 'sporturi'],
-  [20, 'traseu-meu'],
   [25, 'quiz-arena'],
   [30, 'tara-tara'],
   [40, 'edu-olympics'],
@@ -93,7 +93,17 @@ function cheiTeste(studentId) {
 // 🧪 Pe perioada testării (înainte de lansare), toate jocurile sunt deschise pentru toți copiii, din prima.
 // La lansare: CUFAR_TREPTAT=1 (sau schimbă valoarea de aici), ca jocurile să se deschidă iar treptat.
 const PENTRU_TESTARE = process.env.CUFAR_TREPTAT !== '1';
-const toateDeschise = (studentId) => PENTRU_TESTARE || !!one('SELECT toate_jocurile FROM setari_copil WHERE student_id = ?', studentId)?.toate_jocurile;
+// La lansare, conturile care existau deja păstrează toate jocurile deschise (decizia lui Flavian, 26.12.2026): la prima
+// pornire cu CUFAR_TREPTAT=1 se ține minte cel mai mare id de copil de atunci; doar copiii adăugați după pornesc treptat.
+// Se scrie o singură dată (oprirea și repornirea comutatorului nu-l mută).
+let PRAG_VECHI = 0;
+if (!PENTRU_TESTARE) {
+  db.exec('CREATE TABLE IF NOT EXISTS setari (cheie TEXT PRIMARY KEY, valoare TEXT NOT NULL)');
+  run("INSERT OR IGNORE INTO setari (cheie, valoare) VALUES ('cufar_treptat_prag', (SELECT CAST(COALESCE(MAX(id), 0) AS TEXT) FROM students))");
+  PRAG_VECHI = Number(one("SELECT valoare FROM setari WHERE cheie = 'cufar_treptat_prag'")?.valoare) || 0;
+}
+const toateDeschise = (studentId) =>
+  PENTRU_TESTARE || studentId <= PRAG_VECHI || !!one('SELECT toate_jocurile FROM setari_copil WHERE student_id = ?', studentId)?.toate_jocurile;
 
 /**
  * Starea cufărului: ce e deschis, ce se descoperă și când, ce se poate alege cu chei.

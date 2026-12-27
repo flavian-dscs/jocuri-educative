@@ -252,11 +252,14 @@ pub.post('/confirma-email', (req, res) => {
 });
 
 // ---------- colegii: linkul de invitație, până la 6 învățători pe școală ----------
+const INVITATII_OPRITE = `Înscrierea gratuită a școlilor este oprită acum, așa că linkurile de invitație nu funcționează. Ne puteți scrie la ${CONTACT}.`;
 function invitatieValida(token) {
   const i = one('SELECT * FROM invitatii_scoala WHERE token_hash = ?', amprenta(token));
   if (!i) throw new HttpError(404, 'Invitația nu există. Verificați linkul primit.');
   if (i.folosita_la) throw new HttpError(410, 'Invitația a fost deja folosită. Intrați în cont cu emailul și parola alese.');
   if (i.expira_la < new Date().toISOString()) throw new HttpError(410, 'Invitația a expirat. Rugați colegul să vă trimită un link nou din aplicație.');
+  // linkurile de invitație se opresc odată cu înscrierea gratuită a școlilor (decizia lui Flavian, 26.12.2026)
+  if (!pornit()) throw new HttpError(403, INVITATII_OPRITE);
   return i;
 }
 /** Școala e (încă) în perioada gratuită: înscrisă gratuit și fără nicio licență plătită. */
@@ -332,6 +335,7 @@ prof.get('/orgs/:orgId/gratuit', requireUser, (req, res) => {
     elevi: { folosite: elevi, max: st.license?.max_students ?? MAX_ELEVI, pe_invatator: ELEVI_PE_INVATATOR },
     platita: fiPlatita(orgId),
     invitatie_activa: inv ? inv.expira_la : null,
+    invitatii_pornite: pornit(),
     admin: isOrgAdmin(req.user, orgId),
     email_confirmat: !!req.user.email_confirmat_la,
   });
@@ -342,6 +346,7 @@ prof.post('/orgs/:orgId/invitatie-coleg', requireUser, (req, res) => {
   const orgId = Number(req.params.orgId);
   requireOrgMember(req.user, orgId);
   if (!inProba(orgId)) throw new HttpError(403, 'Colegii noi îi adaugă administratorul școlii, din pagina Profesori.');
+  if (!pornit()) throw new HttpError(403, INVITATII_OPRITE);
   if (locuriInvatatori(orgId).libere < 1) throw new HttpError(409, `Școala are deja ${MAX_INVATATORI} învățători în perioada gratuită (numărul maxim). Pentru mai mulți, scrieți-ne la ${CONTACT}.`);
   limita(`inv-scoala|${orgId}`, 20, 864e5, 'Ați creat prea multe linkuri azi. Mai încercați mâine.');
   const token = crypto.randomBytes(18).toString('base64url');

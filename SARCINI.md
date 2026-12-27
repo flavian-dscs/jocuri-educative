@@ -5,9 +5,58 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 ## 🙋 Lista lui Flavian: ce are de făcut și de cerut (notat pe 25.12.2026)
 - [ ] Flavian o să ceară o listă cu tot ce are el de făcut sau de cerut altora („o să îți cer o listă cu ce am eu de făcut / de
   cerut”). Când o cere, o adunăm din toate punctele „Flavian…”, „de făcut” și „arătat unui director / unei învățătoare” din
-  acest fișier, grupată pe: de trimis, de verificat, de arătat cuiva, de hotărât, de făcut pe 11 ianuarie.
+  acest fișier, grupată pe: de trimis, de verificat, de arătat cuiva, de hotărât, de făcut pe 11 ianuarie. Prima listă dată pe 26.12.2026; se reface la fiecare cerere.
+- [ ] **De făcut de Flavian (26.12.2026): modelul pentru raportul zilei.** Acum propunerile („✨ Scrie propunerea”,
+  „✨ Dezvoltă”) le scrie Opus 5.6 (aprox. 2 cenți pe raport, ~50 de cenți pe zi pentru o clasă de 25; estimare, nu măsurată).
+  Dacă vrei Haiku, mai ieftin (de vreo 40 de ori), dar cu un text mai simplu: pe Render → Environment, adaugi variabila
+  `RAPORT_ZILNIC_MODEL` = `claude-haiku-5-5` și salvezi (serverul repornește singur). Fără schimbări în cod; ca să revii,
+  ștergi variabila. Verificare: în școala demo, „📝 Raportul zilei” → un elev → „✨ Scrie propunerea”.
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
+
+## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
+Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
+Hotărâte de Flavian pe 26.12.2026 (făcute în v134, publicată pe 27.12.2026):
+- [x] **Invitațiile de învățători când înscrierea școlilor e oprită** (Flavian: „DA”): linkurile nu mai merg cât înscrierea
+  gratuită e oprită (nici cele făcute înainte); în cardul perioadei gratuite apare că invitațiile sunt oprite.
+- [x] **Chatul copiilor** (Flavian: „De la clasa a 2 a le dăm voie să scrie ei”): CP și clasa I doar fraze gata făcute și emoji;
+  de la clasa a II-a și text scurt (cel mult 200 de caractere, filtrat), cu Premium și acordul părintelui, ca până acum.
+  Trecut în confidențialitate, siguranță, zona părintelui și manual.
+- [x] **Mesajul către copil „Roagă-ți mama… Premium”** (Flavian: „DA”, scos): copilului nu i se mai cere nicăieri să-și roage
+  părinții pentru Premium (ecranul „Gata pe azi”, provocări, chat, garderobă, fișe, mină).
+  În locul lui (Flavian, 27.12: „când expiră cele 10 minute să primească un pop up… alege pachetul Premium”): o fereastră
+  o dată pe zi, când s-au terminat minutele planului gratuit, „Vrei să petreci mai mult timp în sKOOLplay?”; butonul cheamă
+  părintele în zona părinților (cu PIN), la cardul planului. Copilul nu poate cumpăra singur. Nu apare dacă limita e pusă
+  de părinte, dacă familia are Premium sau la ora de culcare.
+- [x] **Întrebări de clasa pregătitoare scrise de învățător** (Flavian: „DA NORMAL”): clasa pregătitoare e în formular, cu
+  lecțiile CP; jocurile CP le primesc. Bazele vechi primesc regula nouă singure (tabela întrebărilor refăcută la pornire).
+- [x] **Cufărul treptat la lansare** (Flavian: „Da, rămâne așa”): la prima pornire cu `CUFAR_TREPTAT=1`, copiii care au deja
+  cont păstrează toate jocurile cufărului deschise; doar copiii adăugați după încep treptat. Nivelurile din interiorul
+  jocurilor (lecțiile de șah, cartierele Orașului etc.) se deschid după progres, ca înainte.
+
+## 🗂️ De discutat ulterior (Flavian: „reține-le și le discutăm când te mai întreb ce mai e de făcut”)
+- [ ] **Discul serverului** (1 GB, 14 copii de siguranță zilnice): pe o bază de câteva sute de MB se umple. Variante: mai
+  puține copii păstrate pe disc (de ex. 5, restul doar în copia externă) sau un disc mai mare (cost lunar Render). Cere
+  schimbare în `render.yaml`: doar cu OK-ul lui Flavian.
+- [ ] **Cât păstrăm datele** (răspunsurile din jocuri, notificările vechi, jurnalul): propunerea, 2 ani pentru răspunsuri,
+  1 an pentru notificări; trebuie trecută și în politica de confidențialitate.
+- [ ] **PRIMII „🤖 Documente generate”**: pe paginile școlii scrie „cu ajutorul inteligenței artificiale”, iar regula e că
+  școlile nu văd butoane AI (singura excepție: raportul zilei). Schimbăm textul (de ex. „📄 Documente pregătite de echipă”)
+  sau rămâne așa?
+- [ ] **Ce poate face orice profesor al clasei**: setările planificării („Școala altfel”, „Săptămâna verde”) și trimiterea
+  Raportului zilei merg pentru orice profesor al clasei (nu doar pentru învățătoare). Le lăsăm sau le restrângem la
+  învățător și director?
+
+Rămase din ORT (mărunte, nu opresc lansarea; le fac la cerere sau după):
+- [ ] „✍️ Scriem”: literele Q, W, Y lipsesc (cer înregistrări cu vocea lui Kooli: după credite).
+- [x] Ținte de atingere mici pe telefon: ochiul parolei 44×44, „Am uitat parola” și „Înapoi la autentificare” de 44 px
+  înălțime; în pagina părintelui „✓ Am citit” și „Vezi răspunsul” de 44 px pe ecranele tactile (26.12.2026).
+- [ ] Paginile școlii deschise după adresă de un rol fără drept (profesor la `/scoala/1/profesori`): arată date goale în loc
+  de „nu aveți acces”; din meniu nu se ajunge acolo.
+- [x] Școala demo: Gabriela Munteanu (contabilitate, PRIMII financiar) și Ioana Rusu (personal de proiect, PRIMII raportare
+  și administrativ), în lista „Schimbă contul” (26.12.2026).
+- [x] Imaginea de prezentare `prezentare/img/jocuri/spanzuratoarea.webp`: acum „Ghicește cuvântul” cu omul de zăpadă; în
+  prezentarea pentru parteneri jocul se numește tot așa (26.12.2026).
 
 ## 📣 Planul de marketing (cerut pe 25 decembrie 2026, pornim pe 11 ianuarie 2027)
 - Documentul: „Planul de marketing sKOOLplay, din 11 ianuarie 2027” (https://claude.ai/artifact/1dVKDieLPKH9TwP7qEJiYA).
@@ -32,7 +81,8 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
        probă (20 de teste), broșura și baremul de tipărit, punctajele pe itemi, raportul pe itemi, arii și elevi, fișele pentru
        părinți, raportul clasei, manualul, școala demo.
      - [ ] 1a, de făcut: testele citite de o învățătoare de a II-a și una de a IV-a (le corectăm după observațiile lor).
-     - [ ] Decizie: testele se dau pe hârtie, cum se dă și EN; varianta pe tabletă pentru itemii închiși rămâne pentru mai târziu.
+     - [x] Decizie (confirmată de Flavian pe 26.12.2026): testele se dau pe hârtie, cum se dă și EN; varianta pe tabletă pentru
+       itemii închiși rămâne pentru mai târziu.
      - [x] 1b, partea de aplicație (tot în v132, publicată pe 25.12.2026): fila „🏁 După Evaluarea Națională”: structura fiecărei probe
        trecută de învățător din Caietul cadrului didactic (preluabilă de la altă clasă), punctajele din fișele de evaluare,
        raportul clasei, tabelul punctajelor, ciorna PII pe arii (remediere / consolidare / aprofundare, reguli fixe), PII final,
@@ -43,7 +93,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
      - [x] Simulările EN acasă, pentru copiii cu abonamentul de familie (Flavian, 25.12: „copilul să poată lucra aceste
        simulări dacă are doar abonamentul de familie”): testele de antrenament ale clasei a II-a și a IV-a, în aplicația
        copilului, cu corectarea itemilor închiși și baremul pentru părinte la cei deschiși.
-       Decizii (ale noastre, de confirmat cu Flavian): gratuit primul test din fiecare probă, Premium toate; 15 bănuți la
+       Decizii (confirmate de Flavian pe 26.12.2026): gratuit primul test din fiecare probă, Premium toate; 15 bănuți la
        prima predare a unui test; cronometrul doar anunță sfârșitul timpului (nu închide testul); timpul testului nu intră
        în limita zilnică.
   2. Raportul anual de la CP (structura din Anexa 1 a metodologiei, 4 domenii, 3 niveluri pe competență) gata pe 09.04.2027.
@@ -106,8 +156,51 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
      - [ ] De făcut 5: arătat unui director (forma și secțiunile), înainte de primul consiliu.
 - [ ] Ce i-am cerut lui Flavian: o învățătoare de a II-a și una de a IV-a care să citească testele EN; registrul și un model de adeverință
   de la o școală parteneră; dacă adăugăm și raportul de la clasa I (Anexa 2).
-- [ ] Mai târziu: planificarea calendaristică (pentru septembrie 2027), calendarul directorului, dosarul pentru evaluare și RAEI,
-  procese-verbale CA/CP, cereri online de la părinți, achiziții directe, inventarul anual, mesaje către părinți, curs de formare acreditat.
+- [ ] **În ordine (Flavian, 26.12.2026: „facem asta în ordine”):**
+  1. [x] Legătura învățător–părinte: anunțuri pentru clasă, mesaje între adulți (fără chat pentru copii), cereri online de la părinți.
+     Gata în v134 (publicată pe 27.12.2026), pagina „💬 Legătura cu părinții”. Decizii luate de mine (de arătat lui Flavian):
+     - doar adulți: aplicația copilului nu arată nimic; familia scrie de pe linkul pentru părinți sau din aplicația familiei (🏫 Școala);
+     - firul de mesaje e pe elev, nu pe link (rămâne când linkul se reface); semnătura o scrie părintele („mama lui Andrei”);
+     - mesajele și cererile le văd învățătorul și profesorii clasei; directorul doar la o clasă fără învățător; personalul niciodată;
+     - anunțurile clasei: învățătorul și directorul; anunțurile școlii: doar directorul; „❗ Important” cere confirmare de citire;
+     - cererea de adeverință merge direct la secretariat; învățătorul poate trimite orice cerere la secretariat, cu o notă;
+       după „📄 Fă adeverința”, cererea se rezolvă singură și familia află că o poate ridica (adeverința nu se trimite pe internet);
+     - un refuz („Nu se poate”) cere un răspuns scris; cererile nu sunt formulare oficiale, actul medical rămâne pe hârtie;
+     - limite: 20 de mesaje și 10 cereri pe zi de la o familie, 3 secunde între mesaje; învățătorul poate opri mesajele și scrie
+       când răspunde; totul se șterge după 400 de zile (scris și în politica de confidențialitate);
+     - nu facem catalog, absențe oficiale sau note: cererea de absență e doar anunțul familiei.
+  2. [x] Planificarea calendaristică pentru învățători (gata înainte de septembrie 2027).
+     Gata în v134 (publicată pe 27.12.2026), pagina „📅 Planificarea calendaristică”. Decizii luate de mine (de arătat lui Flavian și unei
+     învățătoare): coloanele obișnuite (unitate, competențe, conținuturi, ore, săptămână, observații), nu un formular oficial;
+     orele se împart după numărul de lecții; o săptămână de recapitulare și evaluare inițială (de la clasa I) și una de
+     recapitulare finală; „Școala altfel” și „Săptămâna verde” le alege învățătorul pe clasă; editează și profesorii clasei.
+     - [ ] De făcut când apare ordinul pentru 2027–2028: structura anului în `server/calendar.js` (planificarea o ia singură).
+     - [ ] De întrebat o învățătoare: dacă vrea și proiectarea pe unități de învățare (activitățile, resursele, evaluarea).
+  3. [ ] Pentru director: calendarul directorului, procesele-verbale CA/CP, dosarul pentru evaluare și RAEI, inventarul anual.
+     - [x] Calendarul directorului: gata în v134 (publicată pe 27.12.2026). Decizii: îl văd și îl completează directorul și secretariatul
+       (nu învățătorii); adună singur anul școlar, termenele deschise din registru și evaluările claselor; termenele oficiale
+       nu le pune aplicația; repetarea lunară mută o zi de weekend sau liberă pe următoarea zi lucrătoare; export .ics.
+     - [ ] Procesele-verbale CA/CP, dosarul pentru evaluare și RAEI, inventarul: **aștept modelele de la Flavian** (structura RAEI
+       din platforma ARACIP, fișele de evaluare anuală, formularele de inventariere, un proces-verbal de la o școală parteneră).
+  4. [ ] Apoi: „Povești adevărate” și la școală (✅ gata în v134; vocea așteaptă OK); apoi încercarea cu desene animate pentru povești.
+  5. [x] **Raportul zilnic pentru părinți** (Flavian, 26.12.2026; gata în v134, publicată pe 27.12.2026), după partea din modulul 3 care nu așteaptă modele:
+     la finalul zilei, învățătorul trimite fiecărei familii un raport construit cu AI din activitățile elevului din ziua
+     respectivă, pe care îl dezvoltă tot cu AI până la capăt. Decizii (26.12.2026, prin întrebări):
+     - **AI vizibil** la învățător, doar aici: butonul „✨ Scrie propunerea” și nota „text propus automat; îl verificați
+       înainte de trimitere”. Regula „școlile nu văd AI” rămâne pentru restul aplicației;
+     - secțiuni: ce a lucrat azi (din aplicație), ce a mers bine, unde mai are nevoie de sprijin, ce puteți face acasă,
+       **comportament** (bife + notă scurtă), **masa** (tot / o parte / deloc, doar bife), **starea zilei** (emoticon),
+       **anunț pentru mâine** (același pentru toată clasa);
+     - pleacă **doar când învățătorul apasă Trimite** (pe rând sau „Trimite tuturor”); familia îl vede în „Școala” de pe
+       pagina părinților și în aplicația de acasă, cu notificare;
+     - de făcut odată cu el: numele copilului nu pleacă la furnizorul de AI (se pune după), furnizorul (Anthropic) trecut
+       în politica de confidențialitate pentru acest scop, informarea părinților înainte de folosire (vezi DPIA).
+     - făcut: pagina „📝 Raportul zilei” (meniul clasei), propunerea și „Dezvoltă” fără nume (nici ale colegilor), șablon
+       fără cheie, trimiterea pe rând sau tuturor, „Școala” pe pagina părinților cu „✓ Am citit”, politica de confidențialitate,
+       manualul. Rămâne la Flavian: informarea părinților înainte de prima folosire într-o școală (DPIA, punctul de dinainte
+       de primul contract). Modelul AI se poate schimba din `RAPORT_ZILNIC_MODEL` pe Render (de exemplu unul mai ieftin).
+- [ ] Mai târziu: calendarul directorului, dosarul pentru evaluare și RAEI,
+  procese-verbale CA/CP, achiziții directe, inventarul anual, curs de formare acreditat (cererile online și mesajele către părinți: gata în v134).
 - Reguli: importul în SIIIR doar după documentația oficială; ciornele pe structura încărcată de școală, nu formulare ghicite;
   prețurile concurenților sunt din rezultatele căutării, de verificat înainte de orice ofertă.
 
@@ -123,8 +216,12 @@ blând; scene desenate în cod (fundaluri + personaje emoji animate), fără chi
   lumii (20), „Cum funcționează?” (20); la final „Răspund la întrebări” sau „Doar am ascultat”. Flavian a dat ca
   inspirație paginile de Facebook Povăstorie, Paladin și „Stai cum” (Facebook nu se poate deschide de aici: poate trimite
   capturi; conținutul rămâne scris de noi, original)
-- [ ] (după ce le vede Flavian) desene adevărate pentru scene, în locul celor din cod, dacă le vrea
-- [ ] (de discutat) aceleași povești și la școală, în „Povești” pentru clasă
+- [ ] Desene animate pentru scene, în locul celor din cod (Flavian, 26.12: „păstrăm așa deocamdată, dar după ce finalizăm
+  vreau să încercăm să facem cu desene animate”): de încercat după cele trei module de mai jos (legătura cu părinții etc.).
+- [x] Aceleași povești și la școală, în „Cărți de citit” pentru clasă (Flavian, 26.12: „da, și la școală”): gata în v134
+  (publicată pe 27.12.2026), fila „🇷🇴 Povești adevărate”, cu scenele animate, întrebările și „Știați că?”.
+  - [ ] Vocea înregistrată pentru ele la școală: 5.341 de propoziții, ~192.000 de caractere (≈192.000 de credite ElevenLabs);
+    **aștept OK-ul lui Flavian** înainte de generare. Până atunci, „🔊 Citește” spune că vocea nu e gata.
 - [ ] (după publicare) vocea se face la prima ascultare și costă credite ElevenLabs: de urmărit consumul
 
 ## 🎙️ Vocea poveștilor (cerută pe 24 decembrie 2026)

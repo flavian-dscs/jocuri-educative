@@ -62,7 +62,7 @@ export function adeverintaHtml(d, { cod, emisa_la, origine = location.origin } =
   ${r.length ? `<table>${r.map(([a, b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</table>` : '<p class="gol">Nu există încă activitate înregistrată în această perioadă.</p>'}
   <p>Cifrele provin din înregistrările automate ale platformei${emisa_la ? `, la data de ${data(emisa_la)}` : ''}. Adeverința se eliberează la cererea titularului, pentru portofoliul profesional, și nu conține date despre elevi.</p>
   <div class="semn"><div>Emis de platformă, în format electronic<br><b>DIGITALITY SMART CREATIVE SOLUTIONS S.R.L.</b></div><div>Viza conducerii unității de învățământ (opțional)<div class="linie"></div></div></div>
-  ${cod ? `<div class="cod">Cod de verificare: <b>${esc(cod)}</b>. Oricine poate verifica autenticitatea adeverinței la <b>${esc(origine)}/verifica/${esc(cod)}</b>.</div>` : '<div class="cod">Previzualizare. Apasă „Emite adeverința” ca să primească număr și cod de verificare.</div>'}
+  ${cod ? `<div class="cod">Cod de verificare: <b>${esc(cod)}</b>. Oricine poate verifica autenticitatea adeverinței la <b>${esc(origine)}/verifica/${esc(cod)}</b>.</div>` : '<div class="cod">Previzualizare. Apăsați „Emite adeverința” ca să primească număr și cod de verificare.</div>'}
 </div></body></html>`;
 }
 
@@ -86,7 +86,7 @@ export async function adeverintaPagina() {
       emisa = { cod: x.cod, emisa_la: x.emisa_la };
       r.date = x.date;
       randeaza();
-      toast(`Adeverința nr. ${x.cod} a fost emisă. Acum o poți tipări sau salva ca PDF.`);
+      toast(`Adeverința nr. ${x.cod} a fost emisă. Acum o puteți tipări sau salva ca PDF.`);
       setTimeout(() => frame.contentWindow?.print(), 500);
     } catch (ex) {
       toast(ex.message, 'error');
@@ -95,7 +95,7 @@ export async function adeverintaPagina() {
   randeaza();
   return h('div', {},
     pageHead('🎖️ Adeverință pentru portofoliu', {
-      sub: 'Activitatea ta pe platformă într-un an școlar, pe o pagină A4: pentru portofoliul profesional, evaluarea anuală sau dosarul de gradație. Nu conține date despre elevi.',
+      sub: 'Activitatea dumneavoastră pe platformă într-un an școlar, pe o pagină A4: pentru portofoliul profesional, evaluarea anuală sau dosarul de gradație. Nu conține date despre elevi.',
       actions: [emite],
     }),
     card(null, h('div', { class: 'actions', style: { flexWrap: 'wrap' } }, an,

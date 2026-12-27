@@ -33,7 +33,7 @@ function premiumEcran(c, ctx) {
 /** Lista probelor și a testelor clasei copilului. */
 export async function enEcran(c, ctx) {
   const { pagina, card, api, acasa } = ctx;
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let d;
   try {
     d = await api(`/copii/${c.id}/en`);
@@ -171,7 +171,7 @@ async function ruleaza(c, testId, ctx) {
 }
 
 async function rezultatCopil(c, id, ctx) {
-  ctx.pagina(ctx.card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  ctx.pagina(ctx.card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   try {
     arataRezultat(c, await ctx.api(`/copii/${c.id}/en/incercari/${id}`), ctx);
   } catch (e) {
@@ -244,7 +244,7 @@ function arataRezultat(c, r, ctx) {
 
 export async function enParinte(c, ctx) {
   const { pagina, card, api } = ctx;
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let d;
   try {
     d = await api(`/copii/${c.id}/en-parinte`);
@@ -268,7 +268,7 @@ export async function enParinte(c, ctx) {
 
 async function corecteaza(c, id, ctx) {
   const { pagina, card, api } = ctx;
-  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let d;
   try {
     d = await api(`/copii/${c.id}/en-parinte/${id}`);

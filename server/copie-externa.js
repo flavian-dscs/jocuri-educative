@@ -68,18 +68,51 @@ function semneaza({ metoda, url, regiune, cheieId, secret, corpSha, data = new D
   return { ...toate, authorization: `AWS4-HMAC-SHA256 Credential=${cheieId}/${scop}, SignedHeaders=${chei.join(';')}, Signature=${semnatura}` };
 }
 
+/**
+ * Ca `cripteaza`, dar pe fluxuri, într-un fișier: baza nu se citește toată în memorie și comprimarea nu oprește serverul
+ * (pe o bază de câțiva GB, varianta din memorie ar fi blocat serverul zeci de secunde și ar fi cerut GB de RAM).
+ * Același format: antet, IV, tag (scris la final, la locul lui), apoi datele.
+ */
+async function cripteazaFisier(sursa, dest, cheie) {
+  const { pipeline } = require('node:stream/promises');
+  const iv = crypto.randomBytes(12);
+  const c = crypto.createCipheriv('aes-256-gcm', cheie, iv);
+  fs.writeFileSync(dest, Buffer.concat([ANTET, iv, Buffer.alloc(16)]));
+  await pipeline(fs.createReadStream(sursa), zlib.createGzip({ level: 6 }), c, fs.createWriteStream(dest, { flags: 'a' }));
+  const fd = fs.openSync(dest, 'r+');
+  try {
+    fs.writeSync(fd, c.getAuthTag(), 0, 16, 16);
+  } finally {
+    fs.closeSync(fd);
+  }
+  return dest;
+}
+
+async function sha256Fisier(fisier) {
+  const h = crypto.createHash('sha256');
+  for await (const b of fs.createReadStream(fisier)) h.update(b);
+  return h.digest('hex');
+}
+
 /** Criptează fișierul și îl trimite în găleată, ca <prefix>/<nume>.enc. Întoarce cheia obiectului. */
 async function trimite(fisier, c = config()) {
   if (!c) throw new Error('Copia externă nu e configurată');
-  const corp = cripteaza(fs.readFileSync(fisier), c.cheie);
-  const cheieObiect = `copii/${require('node:path').basename(fisier)}.enc`;
-  const url = `${c.endpoint}/${c.galeata}/${cheieObiect}`;
-  const corpSha = sha256(corp);
-  const antete = semneaza({ metoda: 'PUT', url, regiune: c.regiune, cheieId: c.cheieId, secret: c.secret, corpSha, antete: { 'content-type': 'application/octet-stream' } });
-  delete antete.host; // îl pune fetch
-  const r = await fetch(url, { method: 'PUT', headers: antete, body: corp });
-  if (!r.ok) throw new Error(`stocarea a răspuns ${r.status}: ${(await r.text()).slice(0, 200)}`);
-  return cheieObiect;
+  const enc = `${fisier}.enc.tmp`;
+  try {
+    await cripteazaFisier(fisier, enc, c.cheie);
+    const cheieObiect = `copii/${require('node:path').basename(fisier)}.enc`;
+    const url = `${c.endpoint}/${c.galeata}/${cheieObiect}`;
+    const corpSha = await sha256Fisier(enc);
+    const antete = semneaza({ metoda: 'PUT', url, regiune: c.regiune, cheieId: c.cheieId, secret: c.secret, corpSha, antete: { 'content-type': 'application/octet-stream' } });
+    delete antete.host; // îl pune fetch
+    antete['content-length'] = String(fs.statSync(enc).size);
+    const { Readable } = require('node:stream');
+    const r = await fetch(url, { method: 'PUT', headers: antete, body: Readable.toWeb(fs.createReadStream(enc)), duplex: 'half' });
+    if (!r.ok) throw new Error(`stocarea a răspuns ${r.status}: ${(await r.text()).slice(0, 200)}`);
+    return cheieObiect;
+  } finally {
+    fs.rmSync(enc, { force: true });
+  }
 }
 
-module.exports = { config, cripteaza, decripteaza, semneaza, trimite };
+module.exports = { config, cripteaza, cripteazaFisier, decripteaza, semneaza, trimite };

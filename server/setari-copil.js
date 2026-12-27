@@ -152,7 +152,9 @@ function salveaza(studentId, b = {}) {
   for (const c of ['culcare', 'trezire']) {
     if (!(c in b)) continue;
     const v = b[c] === null || b[c] === '' || b[c] === 'nu' ? null : String(b[c]);
-    if (v === null || ORA.test(v)) { sets.push(`${c} = ?`); vals.push(v); }
+    // doar orele din listă (aceleași ca în ecranul părintelui); restul se ignoră, ca la limita de timp
+    const permise = c === 'culcare' ? CULCARE_OPT : TREZIRE_OPT;
+    if (v === null || (ORA.test(v) && permise.includes(v))) { sets.push(`${c} = ?`); vals.push(v); }
   }
   if (sets.length) run(`UPDATE setari_copil SET ${sets.join(', ')}, updated_at = datetime('now') WHERE student_id = ?`, ...vals, studentId);
   return alese(studentId);

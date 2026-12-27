@@ -40,6 +40,14 @@ test('profesorii adaugă, importă și modifică întrebări; jocurile clasei le
     const id = r.body.question.id;
     assert.deepEqual(r.body.question.wrong, ['12', '14']);
     assert.equal(r.body.question.lesson, '2-matematica-adunare-0-100-cu');
+    // clasa pregătitoare: învățătorii de CP își scriu și ei întrebările, legate de lecțiile CP
+    {
+      const cp = await inv('POST', `/orgs/${org}/questions`, { grade: 0, subject: 'matematica', kind: 'alegere', prompt: 'Câte mere sunt? 🍎🍎🍎', answer: '3', wrong: ['2', '4'], lesson: 'cp-numaram-10' });
+      assert.equal(cp.status, 201, JSON.stringify(cp.body));
+      assert.deepEqual([cp.body.question.grade, cp.body.question.lesson], [0, 'cp-numaram-10']);
+      assert.equal((await inv('POST', `/orgs/${org}/questions`, { grade: -1, subject: 'matematica', kind: 'alegere', prompt: 'x?', answer: '1', wrong: ['2'] })).status, 400);
+      assert.equal((await inv('DELETE', `/questions/${cp.body.question.id}`)).status < 300, true);
+    }
 
     for (const [b, mesaj] of [
       [{ kind: 'alegere', prompt: 'x?', answer: 'a', wrong: [] }, 'fără răspuns greșit'],

@@ -1,6 +1,6 @@
 // Provocarea zilei (acasă): cum intră copiii (link comun sau personal), lecțiile săptămânii și seriile 🔥.
 import { api } from '../api.js';
-import { h, card, table, modal, toast, alCui } from '../ui.js';
+import { h, card, table, modal, toast, alCui, confirmModal } from '../ui.js';
 import { catalogLectii } from '../lectii.js';
 import { studentCell } from './school.js';
 import { pickerLectii } from './teme.js';
@@ -13,12 +13,12 @@ async function copiaza(text, ce = 'Am copiat.') {
     await navigator.clipboard.writeText(text);
     toast(ce);
   } catch {
-    prompt('Copiază textul:', text);
+    prompt('Copiați textul:', text);
   }
 }
 
 export function ziCard(c, licenseOk) {
-  const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const body = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   let L = null;
   const titlu = (id) => L?.gaseste(id)?.titlu || id;
 
@@ -44,7 +44,7 @@ export function ziCard(c, licenseOk) {
       d.mod === 'comun'
         ? h('div', { class: 'zi-link' },
             h('div', { style: { flex: 1 } },
-              h('div', { class: 'muted small' }, 'Trimite părinților o singură dată. Copilul deschide linkul și își alege numele.'),
+              h('div', { class: 'muted small' }, 'Trimiteți părinților o singură dată. Copilul deschide linkul și își alege numele.'),
               h('div', { class: 'tema-cod', style: { fontSize: '1.6rem' } }, d.code),
               h('div', { class: 'small' }, h('a', { href: link, target: '_blank', rel: 'noopener' }, link)),
               h('div', { class: 'actions', style: { marginTop: '6px' } },
@@ -63,12 +63,14 @@ export function ziCard(c, licenseOk) {
         h('div', { style: { flex: 1 } },
           h('b', {}, 'Lecțiile săptămânii: '),
           d.lessons.length ? d.lessons.map(titlu).join(', ') : 'toate materiile clasei',
-          h('div', { class: 'muted small' }, d.alese ? 'alese de tine, până duminică' : 'alese automat: ce e de recapitulat și ce ați lucrat în ultima săptămână. Fiecare copil primește și 1–2 din greșelile lui.'),
+          h('div', { class: 'muted small' }, d.alese ? 'alese de dumneavoastră, până duminică' : 'alese automat: ce e de recapitulat și ce ați lucrat în ultima săptămână. Fiecare copil primește și 1–2 din greșelile lui.'),
         ),
         h('button', { class: 'btn btn-sm', disabled: !licenseOk, onclick: () => alegeLectii(d) }, '✏️ Alege lecțiile'),
       ),
       h('p', { style: { margin: '12px 0 6px' } },
-        d.deScoala ? [h('b', {}, `Azi: ${facut} din ${d.elevi.length}`), ' copii au făcut provocarea.'] : '🌞 Azi e weekend: provocarea revine luni, iar zilele făcute rămân.',
+        d.deScoala ? [h('b', {}, `Azi: ${facut} din ${d.elevi.length}`), ' copii au făcut provocarea.'] : (d.pauzaZi?.tip === 'vacanta' ? `🌞 E ${d.pauzaZi.nume || 'vacanță'}: provocarea revine după vacanță, iar zilele făcute rămân.`
+          : d.pauzaZi?.tip === 'libera' ? `🌞 Azi e zi liberă${d.pauzaZi.nume ? ` (${d.pauzaZi.nume})` : ''}: provocarea revine la următoarea zi de școală, iar zilele făcute rămân.`
+          : '🌞 Azi e weekend: provocarea revine luni, iar zilele făcute rămân.'),
         d.obiectiv ? h('span', {}, ` 🎯 Săptămâna aceasta, clasa a făcut ${d.obiectiv.facute} din ${d.obiectiv.tinta} provocări.`) : null,
         h('span', { class: 'muted small' }, d.clasament ? ' · Copiii văd obiectivul comun al clasei (fără zilele colegilor).' : ' · Copiii își văd doar zilele lor (setarea școlii).'),
       ),
@@ -82,7 +84,7 @@ export function ziCard(c, licenseOk) {
             ],
             elevi,
           )
-        : h('div', { class: 'empty' }, 'Adaugă elevii clasei ca să poată face provocarea.'),
+        : h('div', { class: 'empty' }, 'Adăugați elevii clasei ca să poată face provocarea.'),
     ].filter(Boolean));
   }
 
@@ -97,14 +99,14 @@ export function ziCard(c, licenseOk) {
   }
 
   async function alegeLectii(d) {
-    const P = pickerLectii(c, L, d.alese ? d.lessons : []);
+    const P = pickerLectii(c, L, d.alese ? d.lessons : [], null, { faraMaterie: true }); // provocarea ia cel mult 12 lecții anume
     const err = h('div', { class: 'form-error' });
     const ok = h('button', { class: 'btn btn-primary' }, '✓ Salvează');
     const auto = h('button', { class: 'btn' }, '↺ Automat');
     const m = modal({
       title: '✏️ Lecțiile provocării, săptămâna aceasta',
       wide: true,
-      body: h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Copiii primesc întrebări din lecțiile alese până duminică. Apoi revine alegerea automată (ce e de recapitulat și ce ați lucrat recent), dacă nu alegi din nou.'), P.el, err),
+      body: h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Copiii primesc întrebări din lecțiile alese până duminică. Apoi revine alegerea automată (ce e de recapitulat și ce ați lucrat recent), dacă nu alegeți din nou.'), P.el, err),
       actions: [h('button', { class: 'btn', onclick: () => m.close() }, 'Renunță'), auto, ok],
     });
     const salveaza = async (lessons) => {
@@ -118,7 +120,7 @@ export function ziCard(c, licenseOk) {
         err.textContent = ex.message;
       }
     };
-    ok.addEventListener('click', () => (P.alese.size ? salveaza([...P.alese]) : (err.textContent = 'Alege cel puțin o lecție (sau apasă „Automat”).')));
+    ok.addEventListener('click', () => (P.alese.size ? salveaza([...P.alese]) : (err.textContent = 'Alegeți cel puțin o lecție (sau apăsați „Automat”).')));
     auto.addEventListener('click', () => salveaza([]));
   }
 
@@ -146,6 +148,7 @@ export function ziCard(c, licenseOk) {
                     class: 'btn btn-sm btn-ghost',
                     title: 'Link nou (cel vechi nu mai merge)',
                     onclick: async () => {
+                      if (!(await confirmModal({ title: `Link nou pentru ${s.first_name}?`, message: 'Linkul vechi nu va mai merge: părintele trebuie să primească linkul nou.', confirmLabel: 'Fă link nou' }))) return;
                       s.token = (await api.post(`/classes/${c.id}/zi/linkuri/${s.id}/nou`)).token;
                       toast(`Link nou pentru ${s.first_name}. Cel vechi nu mai merge.`);
                       deseneaza();
@@ -158,7 +161,7 @@ export function ziCard(c, licenseOk) {
         ),
       );
     deseneaza();
-    const m = modal({ title: '👤 Linkurile copiilor', wide: true, body: h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Trimite fiecărui părinte linkul copilului lui. 🔄 face un link nou, dacă cel vechi a ajuns unde nu trebuia.'), lista), actions: [h('button', { class: 'btn', onclick: () => m.close() }, 'Închide')] });
+    const m = modal({ title: '👤 Linkurile copiilor', wide: true, body: h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Trimiteți fiecărui părinte linkul copilului lui. 🔄 face un link nou, dacă cel vechi a ajuns unde nu trebuia.'), lista), actions: [h('button', { class: 'btn', onclick: () => m.close() }, 'Închide')] });
   }
 
   async function tipareste() {
@@ -170,7 +173,7 @@ export function ziCard(c, licenseOk) {
       fer?.close();
       return toast(ex.message, 'error');
     }
-    if (!fer) return toast('Browserul a blocat fereastra. Permite ferestrele noi pentru acest site.', 'error');
+    if (!fer) return toast('Browserul a blocat fereastra. Permiteți ferestrele noi pentru acest site.', 'error');
     const esc = (x) => String(x).replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]);
     const bilet = (s) => {
       const u = `${location.origin}/zi/p/${s.token}`;

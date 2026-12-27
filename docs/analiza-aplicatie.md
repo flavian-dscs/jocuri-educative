@@ -58,7 +58,7 @@ Unde scriu „verificat” am văzut lucrul respectiv pe ecran sau în cod. Nu a
   Bătălia Culorilor (etapa 1), Școala de șah cu Poni (centuri, probleme, partide), Cărțile lui Kooli, Grădina mea,
   „Ești arbitru!” (regulile sporturilor), De-a meseriile, Animăluțele, Magazinul meu, Atelierul de pictură.
 - Motivație: bănuți, garderoba avatarului, albumul de abțibilduri, cufărul cu chei, liga (oprită implicit), prieteni aprobați
-  de părinți, reacții din listă, chat filtrat (doar III–IV scriu text).
+  de părinți, reacții din listă, chat filtrat (de la clasa a II-a scriu și text scurt; din 26.12.2026).
 
 **Părintele**
 - Zona cu PIN; timpul pe zi și ora de culcare; „fără cronometru”, scris pentru dislexie, contrast, voce mai lentă.

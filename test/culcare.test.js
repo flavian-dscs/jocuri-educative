@@ -33,6 +33,9 @@ test('ora de culcare: fereastra peste miezul nopții, timpul 0, drumul și setă
     assert.equal(r.body.alese.trezire, '07:00');
     r = await p('PUT', `/copii/${c.id}/setari`, { culcare: '25:99' });
     assert.equal(r.body.alese.culcare, '20:30', 'ora greșită se ignoră');
+    r = await p('PUT', `/copii/${c.id}/setari`, { culcare: '18:00', trezire: '05:00' });
+    assert.equal(r.body.alese.culcare, '20:30', 'doar orele din listă');
+    assert.equal(r.body.alese.trezire, '07:00');
 
     // fereastra 20:30 → 07:00
     for (const [ora, doarme] of [['20:29', false], ['20:30', true], ['23:59', true], ['00:10', true], ['06:59', true], ['07:00', false], ['12:00', false]])

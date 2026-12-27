@@ -10,7 +10,7 @@ export default [
     cuvinte: 'cont nou inscriere inregistrare familie parinte copil adaug profil acasa aplicatia familiei email parola',
     pasi: [
       'Deschideți aplicația sKOOLplay pentru acasă și rămâneți la **Cont nou**.',
-      'Scrieți **Numele tău**, **Email** și **Parola** (cel puțin 8 caractere).',
+      'Scrieți **Numele dumneavoastră**, **Email** și **Parola** (cel puțin 8 caractere).',
       'Bifați că sunteți de acord cu Termenii și cu Politica de confidențialitate.',
       'Apăsați **Creează contul**.',
       'Alegeți un PIN de 4 cifre pentru zona părintelui (copiii nu-l știu).',
@@ -36,7 +36,7 @@ export default [
     cuvinte: 'pin cod parinte zona parintelui blocare copil setari schimb pin am uitat pinul',
     pasi: [
       'Pe ecranul **Cine învață azi?**, apăsați **Părinte**.',
-      'Scrieți PIN-ul de 4 cifre pe tastele de pe ecran: se deschide **👪 Zona părintelui**.',
+      'Scrieți PIN-ul de 4 cifre pe tastele de pe ecran (pe calculator, și de la tastatură): se deschide **👪 Zona părintelui**.',
       'Ca să-l schimbați, coborâți la cardul **🔒 PIN-ul părintelui** și scrieți PIN-ul nou.',
       'Apăsați **Schimbă PIN-ul**.',
       'Când ați terminat, apăsați **Gata ✓**: zona se închide.',
@@ -62,7 +62,7 @@ export default [
       'Apăsați **← Înapoi**.',
     ],
     note: [
-      'Cu 2 minute înainte de final, copilul e anunțat, iar ce a început termină liniștit. Apoi apare „Gata pe azi!”.',
+      'Cu 2 minute înainte de final, copilul e anunțat, iar ce a început termină liniștit. Apoi apare „Gata pe azi!”; și pe ecranul de acasă, „Gata pe azi!” apare primul, iar drumul lecțiilor se vede mai șters.',
       'În zona părintelui, la fiecare copil, vedeți cât timp i-a mai rămas azi.',
       'În planul gratuit, limita e cea a planului; cu Premium alegeți orice limită sau „Fără limită”.',
       'De la ora de culcare și până dimineață, în loc de lecții și jocuri apare „Noapte bună”, cu Kooli care doarme.',
@@ -93,16 +93,17 @@ export default [
     pagini: [],
     cuvinte: 'premium abonament plata pret lunar anual gratuit proba incercare card planul tau anulare',
     pasi: [
-      'În **👪 Zona părintelui**, găsiți cardul **⭐ Planul tău**.',
+      'În **👪 Zona părintelui**, găsiți cardul **⭐ Planul dumneavoastră**.',
       'Ca să vedeți ce adaugă Premium față de planul gratuit, deschideți **Ce rămâne după, fără abonament?** (sau citiți tabelul, în planul gratuit).',
       'Dacă nu ați încercat încă Premium, apăsați butonul „🎁 Încearcă … zile gratuit”: pornește fără card și nu se plătește nimic la final.',
-      'Pentru abonament, apăsați **Alege lunar** sau **Alege anual** și plătiți cu cardul, Apple Pay sau Google Pay.',
+      'Pentru abonament, apăsați **Aleg lunar** sau **Aleg anual** și plătiți cu cardul, Apple Pay sau Google Pay.',
       'Abonamentul se oprește oricând, cu **⚙️ Gestionează abonamentul**.',
     ],
     note: [
       'Un cont nou primește singur primele 7 zile de Premium, fără card. După ele, contul trece pe planul gratuit dacă nu alegeți un abonament.',
       'Toate lecțiile, poveștile, Muzeul, Școala de șah și jocurile sunt și în planul gratuit, în limita de timp pe zi. Premium adaugă timp și câteva lucruri în plus (fișele, toate testele de antrenament pentru Evaluarea Națională, chatul cu prietenii, mai mulți bănuți pe zi din jocuri).',
       'Un singur abonament pentru toți copiii din familie. Fără reclame, în ambele planuri.',
+      'Când copilul termină minutele planului gratuit, vede o dată pe zi întrebarea „Vrei să petreci mai mult timp în sKOOLplay?”. Butonul **„👪 Da! Cheamă un părinte”** deschide zona părinților (cu PIN-ul dumneavoastră), la **⭐ Planul dumneavoastră**; copilul nu poate alege singur. Fereastra nu apare dacă ați ales dumneavoastră timpul pe zi sau dacă aveți Premium.',
       'Până pornește plata online, butoanele de abonament scriu „În curând”.',
     ],
   },
@@ -133,14 +134,14 @@ export default [
     pasi: [
       'În **👪 Zona părintelui**, coborâți la cardul **👫 Prietenii copiilor**.',
       'La „🔔 Vor să fie prieteni cu …”, apăsați **✓ Aprob** (sau **Nu**).',
-      'Ca să trimiteți o cerere, scrieți codul primit de la părintele prietenului (de exemplu DAN-4821) și apăsați **Trimite**.',
+      'Ca să trimiteți o cerere, scrieți codul primit de la părintele prietenului (de exemplu DAN-482153: prenumele copilului și 6 cifre) și apăsați **Trimite**.',
       'Ca să scoateți o prietenie, apăsați **Scoate** lângă prieten.',
     ],
     note: [
       'Dacă și colegii de clasă ai copilului folosesc aplicația, apar la „🏫 Colegi de clasă care folosesc aplicația”: apăsați **+ Cerere** lângă coleg.',
       'Copiii devin prieteni doar dacă aprobă ambii părinți. Codul copilului dumneavoastră e scris la **Codul de prieten** (cu **Copiază**).',
       'Prietenii își văd doar prenumele, avatarul și progresul și își trimit reacții gata scrise (👏 🔥 💪 ⭐).',
-      'Chatul dintre prieteni îl porniți sau îl opriți din cardul **💬 Chatul copiilor**, de dedesubt (cu Premium, între 8:00 și 20:00, cu filtru).',
+      'Chatul dintre prieteni îl porniți sau îl opriți din cardul **💬 Chatul copiilor**, de dedesubt (cu Premium, între 8:00 și 20:00, cu filtru). La pregătitoare și în clasa I, copiii trimit doar fraze gata făcute și emoji; de la clasa a II-a pot scrie și mesaje scurte, de cel mult 200 de caractere, filtrate.',
     ],
   },
   {
@@ -337,9 +338,11 @@ export default [
       'Cereți-i învățătorului linkul pentru părinți al copilului (îl trimite din pagina elevului).',
       'În **👪 Zona părintelui**, la copil, apăsați **🏫 Leagă de școală**.',
       'Lipiți linkul în căsuța **Linkul pentru părinți, primit de la învățător** și apăsați **🏫 Leagă**.',
+      'Aplicația vă arată al cui e linkul (prenumele, clasa și școala). Verificați că e copilul dumneavoastră și confirmați. Dacă numele diferă de cel din aplicație, vă atenționează: apăsați „Anulează” dacă nu e același copil.',
     ],
     note: [
-      'Tot ce a făcut copilul în aplicație rămâne. După legare, în raportul săptămânii apare și ce a făcut la școală (lecțiile de la tablă, steluțele de la învățător).',
+      'Legarea nu se poate anula, de aceea vă cere confirmarea.',
+      'Tot ce a făcut copilul în aplicație rămâne, inclusiv setările alese de dumneavoastră: limita de timp, ora de culcare, microfonul, jocul online, chatul. După legare, în raportul săptămânii apare și ce a făcut la școală (lecțiile de la tablă, steluțele de la învățător).',
       'Pentru un copil care nu are încă profil acasă, apăsați **Adaugă-l cu linkul de la învățător**, sub formularul „+ Copil nou”.',
     ],
   },
@@ -370,6 +373,44 @@ export default [
     note: [
       'Îl puteți întreba și pe Kooli, din colțul ecranului, sau ne puteți scrie la contact@digitalitysmart.ro.',
       'Dacă apare „Aplicația se actualizează chiar acum”, instalăm o versiune nouă (durează cam un minut). Aplicația reîncearcă singură câteva secunde; dacă mesajul rămâne, apăsați „🔄 Încearcă din nou” peste un minut. Nu se pierde nimic din ce a lucrat copilul.',
+    ],
+  },
+  {
+    id: 'familie-raportul-zilei',
+    titlu: 'Unde văd raportul zilei de la învățător (ce a făcut copilul la școală)?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'raport zilnic raportul zilei azi la scoala invatator ce a lucrat bine sprijin acasa comportament masa a mancat stare anunt maine citit',
+    pasi: [
+      'Când învățătorul vă trimite raportul zilei, primiți o notificare. În zona părintelui, la copilul legat de clasa de la școală, apăsați **🏫 Școala**. (Cine are doar linkul de la învățător îl găsește pe aceeași pagină, la partea „Școala”.)',
+      'La „📝 Raportul zilei de la învățător” e deschis raportul cel mai nou: ce a lucrat copilul, ce a mers bine, unde mai are nevoie de sprijin, ce puteți face acasă, starea zilei, masa, comportamentul și anunțul pentru a doua zi.',
+      'După ce l-ați citit, apăsați **✓ Am citit**: învățătorul vede că l-ați primit. Rapoartele mai vechi se deschid cu un clic pe dată.',
+    ],
+    note: [
+      'Raportul îl scrie învățătorul clasei. Textul poate fi propus automat, dar îl verifică învățătorul înainte să-l trimită. Numele copilului nu pleacă la furnizorul de inteligență artificială.',
+      'Dacă aveți întrebări despre raport, scrieți-i învățătorului la „💬 Mesaje”, pe aceeași pagină.',
+      'Rapoartele se șterg singure după 400 de zile. Copilul nu le vede.',
+    ],
+  },
+  {
+    id: 'familie-scoala',
+    titlu: 'Cum îi scriu învățătorului sau trimit o cerere (absență, învoire, adeverință)?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'scoala invatator invatatoare mesaj mesaje scriu anunt anunturi sedinta cerere invoire absenta lipseste bolnav motivare adeverinta discutie intalnire secretariat raspuns',
+    pasi: [
+      'În zona părintelui, la copilul legat de clasa de la școală, apăsați **🏫 Școala**. Se deschide pagina părinților, la partea „Școala”. (Cine are doar linkul de la învățător o găsește pe aceeași pagină.)',
+      'La „📣 Anunțuri” citiți anunțurile clasei și ale școlii. La cele importante apăsați **✅ Am citit (confirm)**: învățătorul vede că ați aflat.',
+      'Ca să-i scrieți învățătorului: la „💬 Mesaje”, scrieți mesajul și, dacă vreți, semnătura (de exemplu „mama lui Andrei”). Apăsați **➤ Trimite**.',
+      'Pentru o cerere: la „📝 Cereri către școală”, alegeți felul ei (anunț de absență, cerere de învoire, o discuție cu învățătorul, adeverință de elev sau altă cerere). La absență și învoire alegeți zilele.',
+      'Scrieți motivul pe scurt și apăsați **➤ Trimite cererea**. Răspunsul apare sub cerere, iar starea arată dacă e nouă, în lucru, rezolvată sau nu se poate.',
+    ],
+    note: [
+      'Când învățătorul sau școala vă scrie, primiți o notificare în aplicație și pe telefon (dacă sunt pornite) și un email (dacă nu l-ați oprit).',
+      'Mesajele le văd doar învățătorul și profesorii clasei. Copilul nu vede mesajele și nu poate scrie.',
+      'Cererea de adeverință ajunge la secretariat. Adeverința o ridicați de la secretariat, semnată și ștampilată.',
+      'Cererile nu înlocuiesc actele cerute de regulamentul școlii (de exemplu actul medical, care se predă învățătorului).',
+      'Puteți trimite cel mult 20 de mesaje și 10 cereri pe zi. Mesajele și cererile se șterg după 400 de zile.',
     ],
   },
 ];

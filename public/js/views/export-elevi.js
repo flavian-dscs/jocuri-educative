@@ -6,7 +6,7 @@ import { descarcaFisier } from '../descarca.js';
 export function exportEleviCard(c) {
   // fișierul vine de la server (cu toate coloanele); îl salvăm cu numele dat de server
   const descarca = (btn, perioada) => descarcaFisier(`/api/classes/${c.id}/export-elevi.csv?perioada=${encodeURIComponent(perioada)}`, { buton: btn });
-  const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const body = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const arata = (perioada = '') => api.get(`/classes/${c.id}/export-elevi${perioada ? `?perioada=${encodeURIComponent(perioada)}` : ''}`).then((r) => {
     const col = (nume) => r.coloane.indexOf(nume);
     const [iNume, iPren, iZile, iEx, iProc] = ['Nume', 'Prenume', 'Zile cu activitate', 'Exerciții rezolvate', '% corecte'].map(col);

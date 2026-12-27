@@ -23,3 +23,5 @@ body:has(.play-stage) .demo-bara { left: 12px; transform: none; }
 body:has(.play-stage) .demo-buton span { display: none; }
 body:has(.play-stage) .demo-panou { left: 0; transform: none; }
 @media print { .demo-bara { display: none; } }
+/* în demo, barele de jos ale aplicației (ex. „↩ Anulează” la Steluțe) urcă deasupra butonului demo */
+body:has(.demo-bara) .stele-anulare { bottom: 72px; }

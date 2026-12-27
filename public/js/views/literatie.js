@@ -20,7 +20,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<
 export async function literatiePagina({ params }) {
   const q = new URLSearchParams(location.search);
   const tab = TABURI.some(([k]) => k === q.get('t')) ? q.get('t') : 'fluenta';
-  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const corp = h('div', { class: 'stack' }, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   const sus = h('div', {});
   const c = (await api.get(`/classes/${params.id}/fluenta`).catch((ex) => ({ eroare: ex.message })));
   if (c.eroare) return h('div', { class: 'form-error' }, c.eroare);
@@ -56,11 +56,11 @@ async function fluenta(cls, q, reincarca) {
   return h('div', { class: 'stack' },
     card('Cum se face proba (1 minut)', h('div', { class: 'stack' },
       h('ol', { class: 'lit-pasi' },
-        h('li', {}, 'Alegi un text potrivit (o carte a clasei sau a clasei anterioare) și i-l dai copilului: pe hârtie sau pe un al doilea ecran.'),
-        h('li', {}, 'Apeși ▶ și copilul citește cu voce tare. Tu atingi pe ecran fiecare cuvânt citit greșit, sărit sau citit după mai mult de 3 secunde.'),
-        h('li', {}, 'După un minut, atingi ultimul cuvânt citit. Platforma calculează cuvintele citite corect pe minut și acuratețea.')),
+        h('li', {}, 'Alegeți un text potrivit (o carte a clasei sau a clasei anterioare) și i-l dați copilului: pe hârtie sau pe un al doilea ecran.'),
+        h('li', {}, 'Apăsați ▶ și copilul citește cu voce tare. Dumneavoastră atingeți pe ecran fiecare cuvânt citit greșit, sărit sau citit după mai mult de 3 secunde.'),
+        h('li', {}, 'După un minut, atingeți ultimul cuvânt citit. Platforma calculează cuvintele citite corect pe minut și acuratețea.')),
       h('p', { class: 'muted small' }, reper ? `Repere orientative pentru clasa ${CLASE[cls.grade]}, spre finalul anului: ${reper[0]}–${reper[1]} cuvinte corecte pe minut, cu acuratețe de cel puțin ${d.acurateteBuna}%. Nu sunt norme oficiale; contează progresul fiecărui copil. Repetă proba o dată pe lună, cu texte de același nivel.` : 'La clasa pregătitoare, proba se poate face spre finalul anului, cu cărțile ușoare de clasa I. Contează progresul fiecărui copil.'))),
-    sub.length ? h('div', { class: 'bilet-grea' }, h('b', {}, `📌 Sub reper la ultima probă (${sub.length}): `), sub.map((e) => `${e.nume} (${ultima(e).cpm})`).join(', '), h('div', { class: 'muted small' }, 'Îi poți include în grupele de la orele remediale.')) : null,
+    sub.length ? h('div', { class: 'bilet-grea' }, h('b', {}, `📌 Sub reper la ultima probă (${sub.length}): `), sub.map((e) => `${e.nume} (${ultima(e).cpm})`).join(', '), h('div', { class: 'muted small' }, 'Îi puteți include în grupele de la orele remediale.')) : null,
     card(`Copiii clasei (${masurati.length} din ${d.elevi.length} au cel puțin o probă)`, h('div', { class: 'table-wrap' }, h('table', { class: 'table' },
       h('thead', {}, h('tr', {}, h('th', {}, 'Copilul'), h('th', { class: 'num' }, 'Cuvinte/minut'), h('th', { class: 'num' }, 'Acuratețe'), h('th', {}, 'Evoluție'), h('th', {}, 'Ultima probă'), h('th', {}, ''))),
       h('tbody', {}, d.elevi.map((e) => {
@@ -89,7 +89,7 @@ function istoric(e, reincarca) {
         h('td', {}, fmtDate(x.zi)), h('td', {}, x.titlu, x.nivel != null ? h('span', { class: 'muted small' }, ` · cl. ${CLASE[x.nivel]}`) : null),
         h('td', { class: 'num' }, x.citite), h('td', { class: 'num' }, x.gresite), h('td', { class: 'num' }, x.secunde), h('td', { class: 'num' }, h('b', {}, x.cpm)), h('td', { class: 'num' }, `${x.acuratete}%`),
         h('td', {}, h('button', { class: 'btn btn-ghost btn-sm', title: 'Șterge', onclick: async () => {
-          if (!(await confirmModal({ title: 'Ștergi proba?', message: `${fmtDate(x.zi)} · ${x.cpm} cuvinte/minut`, confirmLabel: 'Șterge', danger: true }))) return;
+          if (!(await confirmModal({ title: 'Ștergeți proba?', message: `${fmtDate(x.zi)} · ${x.cpm} cuvinte/minut`, confirmLabel: 'Șterge', danger: true }))) return;
           await api.del(`/fluenta/${x.id}`);
           m.close();
           reincarca();
@@ -127,7 +127,7 @@ async function proba(cls, elev, reincarca) {
     let secunde = 60;
     let ultimul = null;
     const ceas = h('div', { class: 'lit-ceas' }, '1:00');
-    const info = h('div', { class: 'muted small' }, 'Apasă ▶ când copilul începe să citească. Atinge cuvintele greșite.');
+    const info = h('div', { class: 'muted small' }, 'Apăsați ▶ când copilul începe să citească. Atingeți cuvintele greșite.');
     const spans = cuv.map((w, i) => h('span', { class: 'lit-cuv', onclick: () => atinge(i) }, w));
     const text = h('div', { class: 'lit-text' }, spans.flatMap((s) => [s, ' ']));
     const butoane = h('div', { class: 'actions', style: { flexWrap: 'wrap' } });
@@ -145,7 +145,7 @@ async function proba(cls, elev, reincarca) {
     function porneste() {
       stare = 'citeste';
       inceput = Date.now();
-      info.textContent = 'Copilul citește. Atinge cuvintele greșite (încă o atingere anulează).';
+      info.textContent = 'Copilul citește. Atingeți cuvintele greșite (încă o atingere anulează).';
       timer = setInterval(() => {
         ramas = Math.max(0, 60 - Math.floor((Date.now() - inceput) / 1000));
         ceas.textContent = `${Math.floor(ramas / 60)}:${String(ramas % 60).padStart(2, '0')}`;
@@ -163,7 +163,7 @@ async function proba(cls, elev, reincarca) {
         return calculeaza();
       }
       stare = 'final';
-      info.textContent = '⏹ Timpul a expirat. Atinge ultimul cuvânt citit de copil.';
+      info.textContent = '⏹ Timpul a expirat. Atingeți ultimul cuvânt citit de copil.';
       text.classList.add('alege-final');
       deseneazaButoane();
     }
@@ -174,14 +174,14 @@ async function proba(cls, elev, reincarca) {
       const gr = [...gresite].filter((i) => i <= ultimul).length;
       const cpm = Math.round(((citite - gr) * 60) / secunde);
       const acc = citite ? Math.round((100 * (citite - gr)) / citite) : 0;
-      info.textContent = 'Poți atinge alt cuvânt ca ultim citit, dacă te-ai înșelat.';
+      info.textContent = 'Puteți atinge alt cuvânt ca ultim citit, dacă v-ați înșelat.';
       stare = 'final';
       rezultat.replaceChildren(h('div', { class: 'lit-rezultat' },
         h('div', {}, h('b', {}, cpm), h('span', {}, 'cuvinte corecte pe minut')),
         h('div', {}, h('b', {}, `${acc}%`), h('span', {}, 'acuratețe')),
         h('div', {}, h('b', {}, `${citite}`), h('span', {}, `cuvinte citite în ${secunde} s`)),
         h('div', {}, h('b', {}, gr), h('span', {}, 'greșeli'))),
-        ...(acc < 90 ? [h('p', { class: 'muted small' }, 'ℹ️ Sub 90% acuratețe, textul e greu pentru copil acum: data viitoare alege unul mai ușor.')] : []));
+        ...(acc < 90 ? [h('p', { class: 'muted small' }, 'ℹ️ Sub 90% acuratețe, textul e greu pentru copil acum: data viitoare alegeți unul mai ușor.')] : []));
       const nota = h('input', { maxlength: 300, placeholder: 'Observații (opțional): silabisește, sare rândul, citește fără intonație…' });
       butoane.replaceChildren(nota, h('button', { class: 'btn btn-primary', onclick: async () => {
         try {
@@ -255,7 +255,7 @@ async function intelegere(cls, q, reincarca) {
       h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'center' } }, numar,
         h('button', { class: 'btn btn-primary', onclick: async () => {
           const alese = [...ales].sort((a, b) => ordine[toate[a].nivel] - ordine[toate[b].nivel] || a - b).map((i) => toate[i]);
-          if (alese.length < 3) return toast('Alege cel puțin 3 întrebări.', 'error');
+          if (alese.length < 3) return toast('Alegeți cel puțin 3 întrebări.', 'error');
           if (alese.length > 8) return toast('Cel mult 8 întrebări pe bilet.', 'error');
           try {
             const r = await api.post(`/classes/${cls.id}/lectura/bilet`, { titlu: carte.titlu, sursa: carte.id, intrebari: alese.map(({ prompt, corect, gresite, nivel: n }) => ({ prompt, corect, gresite, nivel: n })) });
@@ -396,7 +396,7 @@ async function texte(cls, q) {
   }
   return h('div', { class: 'stack' },
     h('div', { class: 'actions', style: { flexWrap: 'wrap' } }, [0, 1, 2, 3, 4].map((k) => h('a', { class: `btn btn-sm ${k === g ? 'btn-primary' : ''}`, href: `/clasa/${cls.id}/literatie?t=texte&c=${k}`, 'data-link': '' }, `Clasa ${CLASE[k]}`))),
-    h('p', { class: 'muted small' }, 'Texte pe care copiii le întâlnesc în viața de zi cu zi. Întrebările sunt pe trei niveluri: ', Object.values(NIVEL).map(([ic, n, t]) => h('span', { title: t }, `${ic} ${n}  `)), '. Le poți arăta pe tablă sau tipări ca fișă.'),
+    h('p', { class: 'muted small' }, 'Texte pe care copiii le întâlnesc în viața de zi cu zi. Întrebările sunt pe trei niveluri: ', Object.values(NIVEL).map(([ic, n, t]) => h('span', { title: t }, `${ic} ${n}  `)), '. Le puteți arăta pe tablă sau tipări ca fișă.'),
     lista.length
       ? h('div', { class: 'lit-grila' }, lista.map((t) => h('button', { class: 'lit-carte', onclick: () => deschideText(t, cls) }, h('span', { class: 'lit-icon' }, t.icon), h('b', {}, t.titlu), h('span', { class: 'muted small' }, TIP[t.tip] || t.tip))))
       : h('div', { class: 'empty' }, 'Textele pentru această clasă sunt în pregătire.'),
@@ -484,6 +484,6 @@ async function resurse(cls) {
     r(`${b}/literatie?t=fluenta`, '⏱️', 'Citire fluentă', 'Proba de un minut: cuvinte corecte pe minut și acuratețe.'),
     r(`/lectie-animata.html?mod=predare&clasa=${cls.id}`, '🎬', 'Lecțiile animate de limba română', 'Toate competențele de citire și scriere din programă.', true),
     r(`${b}/remediere`, '🧩', 'Ore remediale (ÎR)', 'Evaluare pe competențe, grupe și ora de 45 de minute gata pregătită.'),
-    r(`${b}/bilet`, '🎟️', 'Bilet de ieșire', 'Verifici în 3 minute ce au înțeles copiii din lecția de azi.'),
+    r(`${b}/bilet`, '🎟️', 'Bilet de ieșire', 'Verificați în 3 minute ce au înțeles copiii din lecția de azi.'),
   );
 }

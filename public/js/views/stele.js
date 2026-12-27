@@ -12,6 +12,13 @@ export async function stelePagina({ params }) {
   const [d, s0] = await Promise.all([api.get(`/classes/${params.id}`), api.get(`/classes/${params.id}/stele`)]);
   const c = d.class;
   const elevi = [...d.students].sort((a, b) => a.first_name.localeCompare(b.first_name, 'ro'));
+  // prenumele care se repetă în clasă primesc inițiala numelui („Eva P.”, „Eva M.”), ca să se poată deosebi
+  const repetate = new Set(elevi.map((e) => e.first_name).filter((n, i, t) => t.indexOf(n) !== i));
+  const numeAfisat = (id, prenume) => {
+    const e = elevi.find((x) => x.id === id);
+    const p = e?.first_name ?? prenume;
+    return e && repetate.has(p) && e.last_name ? `${p} ${e.last_name[0]}.` : p;
+  };
   let st = s0;
   let motiv = localStorage.getItem('stele:motiv') || 'efort';
   let multi = false;
@@ -68,7 +75,7 @@ export async function stelePagina({ params }) {
         },
       },
       avatar(e, 64),
-      h('span', { class: 'stele-nume' }, e.first_name),
+      h('span', { class: 'stele-nume' }, numeAfisat(e.id, e.first_name)),
       h('span', { class: 'stele-numar' }, '⭐ ', h('b', {}, x.saptamana)),
       x.azi ? h('span', { class: 'stele-azi' }, `+${x.azi} azi`) : null);
     }));
@@ -79,9 +86,9 @@ export async function stelePagina({ params }) {
       h('h3', {}, 'Ultimele steluțe'),
       st.recente.length
         ? h('div', {}, st.recente.map((r) => h('div', { class: 'stele-recent' },
-            h('span', {}, icon(M(r.motiv).icon)), h('b', {}, r.first_name), h('span', { class: 'muted' }, M(r.motiv).nume), h('span', { class: 'muted small' }, timeAgo(r.created_at)),
+            h('span', {}, icon(M(r.motiv).icon)), h('b', {}, numeAfisat(r.student_id, r.first_name)), h('span', { class: 'muted' }, M(r.motiv).nume), h('span', { class: 'muted small' }, timeAgo(r.created_at)),
             h('button', { class: 'btn btn-sm', title: 'Anulează steluța', onclick: () => anuleaza([r.id]) }, '↩'))))
-        : h('div', { class: 'muted' }, 'Încă nicio steluță. Alege motivul de sus, apoi apasă pe un copil.'),
+        : h('div', { class: 'muted' }, 'Încă nicio steluță. Alegeți motivul de sus, apoi apăsați pe un copil.'),
     );
   }
 
@@ -109,8 +116,12 @@ export async function stelePagina({ params }) {
     ascunde = setTimeout(() => (bara.hidden = true), 7000);
   }
 
+  let ultimaSteluta = 0;
   async function da(ids) {
     if (!ids.length) return;
+    // dublu-clic (sau o atingere prea lungă pe tablă): o singură steluță
+    if (Date.now() - ultimaSteluta < 600) return;
+    ultimaSteluta = Date.now();
     try {
       const r = await api.post(`/classes/${c.id}/stele`, { elevi: ids, motiv });
       st = r;
@@ -119,7 +130,7 @@ export async function stelePagina({ params }) {
       alesi.clear();
       deseneaza();
       ids.forEach(zboara);
-      const nume = ids.length === 1 ? elevi.find((e) => e.id === ids[0])?.first_name : `${ids.length} copii`;
+      const nume = ids.length === 1 ? numeAfisat(ids[0]) : `${ids.length} copii`;
       arataAnulare(r.date, `⭐ ${nume}: ${M(motiv).nume}`);
       if (r.tinta_atinsa_acum) setTimeout(() => (sunet('fanfara'), confetti(120), toast(`🎉 Bravo, clasa! Ați atins ținta de ${r.clasa.tinta} steluțe!${r.clasa.premiu ? ` Premiul: ${r.clasa.premiu}` : ''}`)), 500);
     } catch (ex) {
@@ -144,7 +155,7 @@ export async function stelePagina({ params }) {
       intro: 'Când clasa strânge împreună atâtea steluțe într-o săptămână, primește premiul. Ținta pornește de la zero în fiecare luni.',
       fields: [
         { name: 'tinta', label: 'Câte steluțe', type: 'number', value: st.clasa.tinta, required: true, min: 5, max: 1000 },
-        { name: 'premiu', label: 'Premiul (opțional)', value: st.clasa.premiu, placeholder: 'ex. 10 minute de joacă în plus, o poveste aleasă de ei' },
+        { name: 'premiu', label: 'Premiul (opțional)', maxLength: 80, value: st.clasa.premiu, placeholder: 'ex. 10 minute de joacă în plus, o poveste aleasă de ei' },
       ],
       onSubmit: async (v, m) => {
         st = await api.put(`/classes/${c.id}/stele/tinta`, { tinta: Number(v.tinta), premiu: v.premiu });
@@ -158,7 +169,7 @@ export async function stelePagina({ params }) {
   const pagina = h('div', { class: 'stele-pagina' },
     pageHead('⭐ Steluțele clasei', {
       crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: 'Steluțe' }],
-      sub: 'Alege motivul, apoi apasă pe copil. Steluțele se adună pentru toată clasa, spre ținta săptămânii.',
+      sub: 'Alegeți motivul, apoi apăsați pe copil. Steluțele se adună pentru toată clasa, spre ținta săptămânii.',
       actions: [h('button', { class: 'btn', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : pagina.requestFullscreen?.().catch(() => {})) }, '⛶ Ecran întreg')],
     }),
     motivEl,

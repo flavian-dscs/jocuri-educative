@@ -30,7 +30,7 @@ function addMember({ orgId, name, email, role, actorId, enforceLimit = true, all
     if (license) {
       const count = profesoriInLicenta(orgId);
       if (count >= license.max_teachers) {
-        throw new HttpError(409, `Licența școlii permite cel mult ${license.max_teachers} profesori. Cere o licență mai mare.`);
+        throw new HttpError(409, `Licența școlii permite cel mult ${license.max_teachers} profesori. Cereți o licență mai mare.`);
       }
     }
   }

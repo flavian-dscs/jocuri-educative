@@ -108,7 +108,7 @@ function bulkAddModal(classId, onDone) {
     body: h(
       'div',
       { class: 'stack' },
-      h('p', {}, 'Scrie câte un elev pe rând: ', h('b', {}, 'Nume Prenume, F'), ' sau ', h('b', {}, 'Nume Prenume, M'), '. Poți lipi lista direct din catalog sau din Excel.'),
+      h('p', {}, 'Scrieți câte un elev pe rând: ', h('b', {}, 'Nume Prenume, F'), ' sau ', h('b', {}, 'Nume Prenume, M'), '. Puteți lipi lista direct din catalog sau din Excel.'),
       area,
       preview,
       err,
@@ -142,10 +142,10 @@ function bannerIarna() {
 }
 
 export async function classPage({ params, refresh }) {
-  const d = await api.get(`/classes/${params.id}`);
+  // cele două cereri pleacă împreună (pe internet lent, un drum dus-întors mai puțin)
+  const [d, { games }] = await Promise.all([api.get(`/classes/${params.id}`), api.get('/games')]);
   const c = d.class;
   const manage = d.rights.manage;
-  const { games } = await api.get('/games');
 
   const addTeacher = async () => {
     const { members } = await api.get(`/orgs/${c.org_id}/members`);
@@ -169,8 +169,9 @@ export async function classPage({ params, refresh }) {
     });
   };
   const removeTeacher = async (t) => {
-    if (!(await confirmModal({ title: 'Scoți profesorul de la clasă?', message: `${t.name} nu va mai avea acces la elevii acestei clase.`, confirmLabel: 'Scoate', danger: true }))) return;
+    if (!(await confirmModal({ title: 'Scoateți profesorul de la clasă?', message: `${t.name} nu va mai avea acces la elevii acestei clase.`, confirmLabel: 'Scoate', danger: true }))) return;
     await api.del(`/classes/${c.id}/teachers/${t.id}`);
+    toast(`${t.name} a fost scos(ă) de la clasă.`);
     refresh();
   };
   const editClass = async () => {
@@ -189,7 +190,7 @@ export async function classPage({ params, refresh }) {
       {
         class: `btn ${playable.includes(g) ? 'btn-accent' : ''}`,
         disabled: !licenseOk || d.students.length < 2,
-        title: !licenseOk ? 'Licența școlii nu este activă' : d.students.length < 2 ? 'Adaugă cel puțin 2 elevi' : playable.includes(g) ? '' : 'Jocul e gândit pentru alte clase',
+        title: !licenseOk ? 'Licența școlii nu este activă' : d.students.length < 2 ? 'Adăugați cel puțin 2 elevi' : playable.includes(g) ? '' : 'Jocul e gândit pentru alte clase',
         onclick: () => go(`/clasa/${c.id}/joaca/${g.id}`),
       },
       `${g.icon} ${g.title}`,
@@ -227,7 +228,7 @@ export async function classPage({ params, refresh }) {
               ),
             ),
           )
-        : h('div', { class: 'empty' }, manage ? 'Clasa nu are încă elevi. Adaugă-i cu butoanele de sus.' : 'Clasa nu are încă elevi. Dirigintele/învățătorul îi poate adăuga.'),
+        : h('div', { class: 'empty' }, manage ? 'Clasa nu are încă elevi. Adăugați-i cu butoanele de sus.' : 'Clasa nu are încă elevi. Dirigintele/învățătorul îi poate adăuga.'),
       manage
         ? [
             h('button', { class: 'btn btn-sm', onclick: () => addStudentModal(c.id, refresh) }, '+ Elev'),
@@ -350,9 +351,9 @@ async function linkParinti(s, nou = false, poateSchimba = true) {
     body: h(
       'div',
       { class: 'stack' },
-      h('p', {}, 'Trimite linkul părinților. Ei văd nivelul, temele, jocurile și ce merită exersat acasă, fără cont și fără parolă.'),
-      h('div', { class: 'actions' }, h('input', { class: 'mono', value: url, readonly: true, style: { flex: 1 }, onclick: (e) => e.target.select() }), h('button', { class: 'btn btn-primary', onclick: () => navigator.clipboard?.writeText(url).then(() => toast('Linkul a fost copiat.'), () => prompt('Copiază linkul:', url)) }, '📋 Copiază')),
-      h('p', { class: 'muted small' }, poateSchimba ? 'Linkul e privat. Dacă a ajuns la cine nu trebuie, generează altul: cel vechi nu mai merge.' : 'Linkul e privat. Dacă a ajuns la cine nu trebuie, învățătorul clasei poate genera altul.'),
+      h('p', {}, 'Trimiteți linkul părinților. Ei văd nivelul, temele, jocurile și ce merită exersat acasă, fără cont și fără parolă.'),
+      h('div', { class: 'actions' }, h('input', { class: 'mono', value: url, readonly: true, style: { flex: 1 }, onclick: (e) => e.target.select() }), h('button', { class: 'btn btn-primary', onclick: () => navigator.clipboard?.writeText(url).then(() => toast('Linkul a fost copiat.'), () => prompt('Copiați linkul:', url)) }, '📋 Copiază')),
+      h('p', { class: 'muted small' }, poateSchimba ? 'Linkul e privat. Dacă a ajuns la cine nu trebuie, generați altul: cel vechi nu mai merge.' : 'Linkul e privat. Dacă a ajuns la cine nu trebuie, învățătorul clasei poate genera altul.'),
     ),
     actions: [
       h('a', { class: 'btn', href: r.url, target: '_blank', rel: 'noopener' }, 'Deschide pagina'),
@@ -385,7 +386,7 @@ export async function studentPage({ params, refresh }) {
       },
     });
   const remove = async () => {
-    if (!(await confirmModal({ title: `Scoți pe ${s.first_name} din clasă?`, message: 'Elevul nu va mai apărea în clasă și nici în jocuri. Istoricul lui se păstrează.', confirmLabel: 'Scoate elevul', danger: true }))) return;
+    if (!(await confirmModal({ title: `Scoateți pe ${s.first_name} din clasă?`, message: 'Elevul nu va mai apărea în clasă și nici în jocuri. Istoricul lui se păstrează.', confirmLabel: 'Scoate elevul', danger: true }))) return;
     await api.del(`/students/${s.id}`);
     toast('Elevul a fost scos din clasă.');
     go(d.class ? `/clasa/${d.class.id}` : '/');
@@ -524,7 +525,7 @@ export async function playPage({ params }) {
     modBox.replaceChildren(
       ...[
         ['echipe', '👥 Echipă contra echipă', 'Clasa se împarte în două echipe; elevii intră pe rând în dueluri.'],
-        ['unu', '👤 1 la 1', 'Alegi doi elevi care joacă unul împotriva celuilalt.'],
+        ['unu', '👤 1 la 1', 'Alegeți doi elevi care joacă unul împotriva celuilalt.'],
       ].map(([v, titlu, desc]) =>
         h(
           'button',
@@ -541,7 +542,7 @@ export async function playPage({ params }) {
   const chip = (s) =>
     h(
       'span',
-      { class: `chip ${assign.get(s.id) === 'absent' ? 'off' : ''}`, title: 'Apasă ca să muți elevul', onclick: () => (assign.set(s.id, cycle[assign.get(s.id)]), draw()) },
+      { class: `chip ${assign.get(s.id) === 'absent' ? 'off' : ''}`, title: 'Apăsați ca să mutați elevul', onclick: () => (assign.set(s.id, cycle[assign.get(s.id)]), draw()) },
       avatar(s, 22),
       `${s.first_name} ${s.last_name.slice(0, 1)}.`,
     );
@@ -572,7 +573,7 @@ export async function playPage({ params }) {
     if (clasa) {
       cols.replaceChildren(h('div', { class: 'team-col left', style: { gridColumn: '1 / -1' } }, h('b', {}, `Prezenți: ${by('left').length} elevi`), h('div', {}, by('left').map(chip))));
       const absent = by('absent');
-      absentBox.replaceChildren(absent.length ? h('div', {}, h('b', {}, 'Absenți: '), absent.map(chip)) : h('span', { class: 'muted small' }, 'Apasă pe un elev ca să-l marchezi absent. Toți elevii prezenți primesc recompensa la final.'));
+      absentBox.replaceChildren(absent.length ? h('div', {}, h('b', {}, 'Absenți: '), absent.map(chip)) : h('span', { class: 'muted small' }, 'Apăsați pe un elev ca să-l marcați absent. Toți elevii prezenți primesc recompensa la final.'));
       return;
     }
     cols.replaceChildren(
@@ -587,7 +588,7 @@ export async function playPage({ params }) {
       ),
     );
     const absent = by('absent');
-    absentBox.replaceChildren(absent.length ? h('div', {}, h('b', {}, 'Absenți: '), absent.map(chip)) : h('span', { class: 'muted small' }, 'Apasă pe un elev ca să-l muți în cealaltă echipă; încă o dată îl marchează absent.'));
+    absentBox.replaceChildren(absent.length ? h('div', {}, h('b', {}, 'Absenți: '), absent.map(chip)) : h('span', { class: 'muted small' }, 'Apăsați pe un elev ca să-l mutați în cealaltă echipă; încă o dată îl marcați absent.'));
   };
   deseneazaMod();
   draw();
@@ -604,8 +605,8 @@ export async function playPage({ params }) {
     const unu = !clasa && mod === 'unu';
     const left = unu ? d.students.filter((s) => s.id === duo.left) : d.students.filter((s) => assign.get(s.id) === 'left');
     const right = unu ? d.students.filter((s) => s.id === duo.right) : d.students.filter((s) => assign.get(s.id) === 'right');
-    if (unu && (!left.length || !right.length || duo.left === duo.right)) return (err.textContent = 'Alege doi elevi diferiți.');
-    if (clasa && !left.length) return (err.textContent = 'Marchează cel puțin un elev prezent.');
+    if (unu && (!left.length || !right.length || duo.left === duo.right)) return (err.textContent = 'Alegeți doi elevi diferiți.');
+    if (clasa && !left.length) return (err.textContent = 'Marcați cel puțin un elev prezent.');
     if (!clasa && (!left.length || !right.length)) return (err.textContent = 'Fiecare echipă are nevoie de cel puțin un elev.');
     let res;
     try {
@@ -709,7 +710,7 @@ export async function playPage({ params }) {
         const ramase = await trimiteAsteptate();
         return ramase
           ? toast('Nu e internet: rezultatele și recompensele se salvează singure când revine conexiunea.', 'error')
-          : (toast('Jocul a fost salvat. Recompensele le vezi la elevi.'), go(`/clasa/${c.id}`));
+          : (toast('Jocul a fost salvat. Recompensele le vedeți la elevi.'), go(`/clasa/${c.id}`));
       }
       // rezultatele rămase fără internet: încheierea așteaptă după ele
       if (asteapta(sesiune) && (await trimiteAsteptate())) {

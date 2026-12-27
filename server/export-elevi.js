@@ -24,7 +24,7 @@ function exportElevi(cls, perioadaId = '') {
     for (const r of rows) m.set(r.student_id, r);
     return m;
   };
-  const inClasa = ids.length ? `student_id IN (${ids.map(() => '?').join(',')})` : '0';
+  const inClasa = ids.length ? `student_id IN (${ids.map(() => '?').join(',')})` : 'student_id IN (NULL)'; // clasă fără elevi: condiție mereu falsă (merge și cu prefixul r.)
 
   // răspunsurile (jocuri la clasă, dueluri, teme, teste) pe elev și pe materie
   const raspunsuri = all(`SELECT student_id, subject, COUNT(*) AS n, SUM(correct) AS ok FROM answers WHERE ${inClasa} AND ${PERIOADA} GROUP BY student_id, subject`, ...ids, per.de, per.pana);

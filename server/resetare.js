@@ -26,14 +26,14 @@ function creeaza(tip, contId, motiv = 'resetare') {
 /** „Am uitat parola”: trimite linkul dacă există contul; răspunsul e același oricum (nu dezvăluim cine are cont). */
 async function cere(req, tip) {
   const email = String(req.body?.email || '').trim().toLowerCase();
-  if (!email) throw new HttpError(400, 'Scrie adresa de email.');
-  if (!E.configurat()) throw new HttpError(503, 'Trimiterea emailurilor nu este pornită încă. Cere administratorului să-ți reseteze parola.');
+  if (!email) throw new HttpError(400, 'Scrieți adresa de email.');
+  if (!E.configurat()) throw new HttpError(503, 'Trimiterea emailurilor nu este pornită încă. Cereți administratorului școlii să vă reseteze parola sau scrieți-ne la contact@digitalitysmart.ro.');
   const cont = one(`SELECT id, name, email FROM ${TABEL[tip]} WHERE email = ?${tip === 'profesor' ? ' AND active = 1' : ''}`, email);
   if (!cont) return;
   const link = `${adresa(req)}${pagina(tip)}?resetare=${creeaza(tip, cont.id)}`;
   await E.trimite({
     to: cont.email,
-    subject: 'Alege o parolă nouă',
+    subject: 'Alegeți o parolă nouă',
     html: E.sablon('Parolă nouă', `<p>Bună${cont.name ? `, ${E.esc(cont.name)}` : ''}!</p><p>Cineva (probabil chiar dumneavoastră) a cerut o parolă nouă pentru contul <b>${E.esc(cont.email)}</b>. Apăsați butonul de mai jos ca s-o alegeți. Linkul merge o singură dată, timp de o oră.</p><p>Dacă nu ați cerut asta, ignorați emailul: parola rămâne aceeași.</p>`, link, 'Alege parola nouă'),
     text: `Pentru a alege o parolă nouă, deschideți (o singură dată, timp de o oră): ${link}\nDacă nu ați cerut asta, ignorați emailul.`,
   });
@@ -44,7 +44,7 @@ async function cere(req, tip) {
 function foloseste(tip, token, parola) {
   validatePassword(parola);
   const t = one('SELECT * FROM reset_tokens WHERE token_hash = ? AND tip = ?', amprenta(token), tip);
-  if (!t || t.folosit_la || t.expires_at < new Date().toISOString()) throw new HttpError(400, 'Linkul nu mai este valabil. Cere unul nou cu „Am uitat parola”.');
+  if (!t || t.folosit_la || t.expires_at < new Date().toISOString()) throw new HttpError(400, 'Linkul nu mai este valabil. Cereți unul nou cu „Am uitat parola”.');
   run("UPDATE reset_tokens SET folosit_la = datetime('now') WHERE token_hash = ?", t.token_hash);
   if (tip === 'profesor') {
     run('UPDATE users SET password_hash = ?, must_change_password = 0 WHERE id = ?', hashPassword(parola), t.cont_id);

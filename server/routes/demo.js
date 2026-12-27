@@ -18,7 +18,7 @@ function admin(req) {
   return a;
 }
 const inDemo = (req) => {
-  if (!req.demoAdmin) throw new HttpError(403, 'Nu ești în școala demo.');
+  if (!req.demoAdmin) throw new HttpError(403, 'Nu sunteți în școala demo.');
   return admin(req);
 };
 const membruDemo = (userId) => {

@@ -844,11 +844,11 @@
   },
   "clasa-povesti": {
    "fisier": "clasa-povesti.webm",
-   "hash": "cd8e9b4b1c29fea7",
-   "durata": 16.7,
-   "marime": 425908,
+   "hash": "a95b7b81245694c2",
+   "durata": 20,
+   "marime": 548961,
    "rol": "profesor",
-   "facut": "2026-12-23",
+   "facut": "2026-12-26",
    "voce": "",
    "pasi": [
     {
@@ -857,22 +857,26 @@
     },
     {
      "t": 2.5,
-     "text": "Alegeți clasa și dificultatea (Ușor, Normal, Greu) sau căutați cartea după titlu."
+     "text": "Sus alegeți **„📚 Cărți cu întrebări”** sau **„🇷🇴 Povești adevărate”**."
     },
     {
-     "t": 5.5,
-     "text": "Apăsați pe carte."
+     "t": 5.1,
+     "text": "La cărți: alegeți clasa și dificultatea (Ușor, Normal, Greu) sau căutați cartea după titlu. La poveștile adevărate: alegeți tema (de exemplu Istoria românilor, Animalele României, Cum funcționează?), apoi clasa sau „Toate”."
     },
     {
-     "t": 8,
-     "text": "Citiți pagina împreună. **„🔊 Citește”** o citește cu voce tare și evidențiază propoziția citită."
+     "t": 9.3,
+     "text": "Apăsați pe carte sau pe poveste."
     },
     {
      "t": 11.3,
+     "text": "Citiți pagina împreună. **„🔊 Citește”** o citește cu voce tare și evidențiază propoziția citită."
+    },
+    {
+     "t": 14.6,
      "text": "Treceți la pagina următoare cu **„Mai departe ▶”**."
     },
     {
-     "t": 13.4,
+     "t": 16.7,
      "text": "La ultima pagină, apăsați **„❓ Ce am înțeles?”** și răspundeți la întrebări."
     }
    ]
@@ -1104,11 +1108,11 @@
   },
   "elevi-diploma-noua": {
    "fisier": "elevi-diploma-noua.webm",
-   "hash": "3809294b7cf810ea",
-   "durata": 17.2,
-   "marime": 430047,
+   "hash": "f21c513c8449e1de",
+   "durata": 16.5,
+   "marime": 397389,
    "rol": "profesor",
-   "facut": "2026-12-23",
+   "facut": "2026-12-26",
    "voce": "",
    "pasi": [
     {
@@ -1116,23 +1120,23 @@
      "text": "În meniul **Clasa mea**, apăsați **🏆 Diplome**."
     },
     {
-     "t": 2.7,
+     "t": 2.8,
      "text": "Apăsați **+ Diplomă**."
     },
     {
-     "t": 4.9,
+     "t": 4.8,
      "text": "Alegeți un model gata făcut (de exemplu „Cel mai bun cititor”) sau scrieți semnul, titlul și textul „Pentru ce”."
     },
     {
-     "t": 8.7,
+     "t": 8.6,
      "text": "Dacă vreți alt model pentru această diplomă, apăsați butonul **🎨 Model**."
     },
     {
-     "t": 11.4,
-     "text": "La „Cui o dai?”, bifați unul sau mai mulți copii (sau „Toată clasa”)."
+     "t": 11.3,
+     "text": "La „Cui o dați?”, bifați unul sau mai mulți copii (sau „Toată clasa”)."
     },
     {
-     "t": 14.2,
+     "t": 14,
      "text": "Apăsați **🏆 Dă diploma și tipărește**."
     }
    ]
@@ -1182,11 +1186,11 @@
   },
   "elevi-harta-clasei": {
    "fisier": "elevi-harta-clasei.webm",
-   "hash": "a596cf4d84d257cb",
-   "durata": 9.9,
-   "marime": 180009,
+   "hash": "46cb5a1c5266345c",
+   "durata": 10.5,
+   "marime": 201690,
    "rol": "profesor",
-   "facut": "2026-12-23",
+   "facut": "2026-12-26",
    "voce": "",
    "pasi": [
     {
@@ -1194,12 +1198,12 @@
      "text": "În meniul **Clasa mea**, apăsați **🗺️ Harta clasei**."
     },
     {
-     "t": 3,
-     "text": "Apăsați **🗺️ Deschide harta clasei**."
+     "t": 2.7,
+     "text": "Harta apare direct pe pagină: pe drumul lecțiilor din programă vedeți pe ce lecție lucrează fiecare copil și câți copii știu fiecare lecție."
     },
     {
-     "t": 5.5,
-     "text": "Pe drumul lecțiilor din programă vedeți pe ce lecție lucrează fiecare copil și câți copii știu fiecare lecție."
+     "t": 6.9,
+     "text": "Pentru tablă, apăsați **⛶ Harta mare, pe tablă**: harta se deschide mare, peste pagină."
     }
    ]
   },
@@ -1352,11 +1356,11 @@
   },
   "elevi-raport-parinti": {
    "fisier": "elevi-raport-parinti.webm",
-   "hash": "4af0416831feeff7",
+   "hash": "034cd2dcbf10db7e",
    "durata": 19.7,
-   "marime": 508692,
+   "marime": 457386,
    "rol": "profesor",
-   "facut": "2026-12-23",
+   "facut": "2026-12-26",
    "voce": "",
    "pasi": [
     {
@@ -1364,12 +1368,12 @@
      "text": "În meniul **Clasa mea**, apăsați **📬 Raport pentru părinți**."
     },
     {
-     "t": 2.8,
+     "t": 2.9,
      "text": "Alegeți săptămâna cu săgețile ◀ și ▶."
     },
     {
-     "t": 4.8,
-     "text": "Dacă vreți, scrieți la „✏️ Mesajul tău pentru toată clasa” și apăsați **💾 Salvează**."
+     "t": 4.9,
+     "text": "Dacă vreți, scrieți la „✏️ Mesajul dumneavoastră pentru toată clasa” și apăsați **💾 Salvează**."
     },
     {
      "t": 9.6,
@@ -1414,11 +1418,11 @@
   },
   "elevi-sedinta-fise": {
    "fisier": "elevi-sedinta-fise.webm",
-   "hash": "f98cecca0c9f6cd3",
-   "durata": 22.3,
-   "marime": 536164,
+   "hash": "35216cbbcd0f7b42",
+   "durata": 19.7,
+   "marime": 497751,
    "rol": "profesor",
-   "facut": "2026-12-23",
+   "facut": "2026-12-26",
    "voce": "",
    "pasi": [
     {
@@ -1426,23 +1430,23 @@
      "text": "Pentru toată clasa: în meniul **Clasa mea**, apăsați **🗂️ Fișe pentru ședință**."
     },
     {
-     "t": 3,
+     "t": 2.8,
      "text": "Pentru un singur copil: pe pagina elevului, apăsați **🗂️ Fișa pentru ședință**."
     },
     {
-     "t": 5.8,
+     "t": 5.7,
      "text": "Alegeți perioada: ultima lună, ultimele 3 luni, ultimele 6 luni sau tot anul."
     },
     {
-     "t": 8.8,
+     "t": 8.6,
      "text": "Scrieți mesajul pentru toți părinții (la clasă) sau observațiile despre copil (la un singur elev)."
     },
     {
-     "t": 15.6,
-     "text": "Dacă vreți loc pentru notițe de mână, bifați „Lasă rânduri libere pentru notițe de mână”."
+     "t": 13.2,
+     "text": "Dacă vreți loc pentru notițe de mână, bifați „Lăsați rânduri libere pentru notițe de mână”."
     },
     {
-     "t": 18.8,
+     "t": 16.5,
      "text": "Apăsați **🖨️ Tipărește** (sau salvați ca PDF din fereastra de tipărire)."
     }
    ]
@@ -1589,11 +1593,11 @@
   },
   "familie-cont-nou": {
    "fisier": "familie-cont-nou.webm",
-   "hash": "5a91d4db4bf26193",
-   "durata": 30.4,
-   "marime": 585058,
+   "hash": "2830f8e3c4a6fa02",
+   "durata": 29.2,
+   "marime": 570038,
    "rol": "familie-nou",
-   "facut": "2026-12-23",
+   "facut": "2026-12-26",
    "voce": "",
    "pasi": [
     {
@@ -1602,42 +1606,42 @@
     },
     {
      "t": 2.7,
-     "text": "Scrieți **Numele tău**, **Email** și **Parola** (cel puțin 8 caractere)."
+     "text": "Scrieți **Numele dumneavoastră**, **Email** și **Parola** (cel puțin 8 caractere)."
     },
     {
-     "t": 7.6,
+     "t": 7,
      "text": "Bifați că sunteți de acord cu Termenii și cu Politica de confidențialitate."
     },
     {
-     "t": 10.4,
+     "t": 9.9,
      "text": "Apăsați **Creează contul**."
     },
     {
-     "t": 12.6,
+     "t": 11.9,
      "text": "Alegeți un PIN de 4 cifre pentru zona părintelui (copiii nu-l știu)."
     },
     {
-     "t": 15.2,
+     "t": 14.5,
      "text": "Apăsați **Salvează PIN-ul**."
     },
     {
-     "t": 17.3,
+     "t": 16.5,
      "text": "La „+ Copil nou”, scrieți **Prenumele copilului**."
     },
     {
-     "t": 19.4,
+     "t": 18.6,
      "text": "Alegeți **Clasa** în care este copilul."
     },
     {
-     "t": 21.6,
+     "t": 20.8,
      "text": "Alegeți **👧 Fată** sau **👦 Băiat**."
     },
     {
-     "t": 24,
+     "t": 23,
      "text": "Apăsați **+ Adaugă copilul**."
     },
     {
-     "t": 26.3,
+     "t": 25.2,
      "text": "Apăsați **Gata ✓**, apoi profilul copilului: copilul învață din profilul lui, fără email și fără parolă."
     }
    ]
@@ -1706,11 +1710,11 @@
   },
   "familie-pin": {
    "fisier": "familie-pin.webm",
-   "hash": "130d1bfe90bcff0a",
-   "durata": 15.9,
-   "marime": 309272,
+   "hash": "a5b737dcb179ba0c",
+   "durata": 15.4,
+   "marime": 315090,
    "rol": "parinte",
-   "facut": "2026-12-23",
+   "facut": "2026-12-26",
    "voce": "",
    "pasi": [
     {
@@ -1718,61 +1722,61 @@
      "text": "Pe ecranul **Cine învață azi?**, apăsați **Părinte**."
     },
     {
-     "t": 2.2,
-     "text": "Scrieți PIN-ul de 4 cifre pe tastele de pe ecran: se deschide **👪 Zona părintelui**."
+     "t": 2.1,
+     "text": "Scrieți PIN-ul de 4 cifre pe tastele de pe ecran (pe calculator, și de la tastatură): se deschide **👪 Zona părintelui**."
     },
     {
-     "t": 7.9,
+     "t": 7.6,
      "text": "Ca să-l schimbați, coborâți la cardul **🔒 PIN-ul părintelui** și scrieți PIN-ul nou."
     },
     {
-     "t": 11,
+     "t": 10.7,
      "text": "Apăsați **Schimbă PIN-ul**."
     },
     {
-     "t": 13.1,
+     "t": 12.7,
      "text": "Când ați terminat, apăsați **Gata ✓**: zona se închide."
     }
    ]
   },
   "familie-premium": {
    "fisier": "familie-premium.webm",
-   "hash": "cc66e8b63b5cdeea",
-   "durata": 17.2,
-   "marime": 366636,
+   "hash": "a0383d9e83ff09ea",
+   "durata": 17.4,
+   "marime": 408369,
    "rol": "parinte",
-   "facut": "2026-12-23",
+   "facut": "2026-12-26",
    "voce": "",
    "pasi": [
     {
      "t": 0,
-     "text": "În **👪 Zona părintelui**, găsiți cardul **⭐ Planul tău**."
+     "text": "În **👪 Zona părintelui**, găsiți cardul **⭐ Planul dumneavoastră**."
     },
     {
-     "t": 2.2,
+     "t": 2.5,
      "text": "Ca să vedeți ce adaugă Premium față de planul gratuit, deschideți **Ce rămâne după, fără abonament?** (sau citiți tabelul, în planul gratuit)."
     },
     {
-     "t": 6.4,
+     "t": 6.7,
      "text": "Dacă nu ați încercat încă Premium, apăsați butonul „🎁 Încearcă … zile gratuit”: pornește fără card și nu se plătește nimic la final."
     },
     {
-     "t": 10.6,
-     "text": "Pentru abonament, apăsați **Alege lunar** sau **Alege anual** și plătiți cu cardul, Apple Pay sau Google Pay."
+     "t": 10.9,
+     "text": "Pentru abonament, apăsați **Aleg lunar** sau **Aleg anual** și plătiți cu cardul, Apple Pay sau Google Pay."
     },
     {
-     "t": 14.2,
+     "t": 14.4,
      "text": "Abonamentul se oprește oricând, cu **⚙️ Gestionează abonamentul**."
     }
    ]
   },
   "familie-prieteni": {
    "fisier": "familie-prieteni.webm",
-   "hash": "a47a67f3323ee20a",
-   "durata": 12.7,
-   "marime": 344350,
+   "hash": "3d015cb17358e111",
+   "durata": 12.1,
+   "marime": 290889,
    "rol": "parinte",
-   "facut": "2026-12-23",
+   "facut": "2026-12-26",
    "voce": "",
    "pasi": [
     {
@@ -1784,11 +1788,11 @@
      "text": "La „🔔 Vor să fie prieteni cu …”, apăsați **✓ Aprob** (sau **Nu**)."
     },
     {
-     "t": 5.7,
-     "text": "Ca să trimiteți o cerere, scrieți codul primit de la părintele prietenului (de exemplu DAN-4821) și apăsați **Trimite**."
+     "t": 5,
+     "text": "Ca să trimiteți o cerere, scrieți codul primit de la părintele prietenului (de exemplu DAN-482153: prenumele copilului și 6 cifre) și apăsați **Trimite**."
     },
     {
-     "t": 9.6,
+     "t": 9.2,
      "text": "Ca să scoateți o prietenie, apăsați **Scoate** lângă prieten."
     }
    ]
@@ -1954,11 +1958,11 @@
   },
   "scoala-cod-licenta": {
    "fisier": "scoala-cod-licenta.webm",
-   "hash": "d4c580aa249bb1b2",
-   "durata": 9.1,
-   "marime": 213721,
+   "hash": "da9107efe567f9a6",
+   "durata": 9,
+   "marime": 235571,
    "rol": "director",
-   "facut": "2026-12-23",
+   "facut": "2026-12-26",
    "voce": "",
    "pasi": [
     {
@@ -1970,8 +1974,8 @@
      "text": "Coborâți la cardul **🔑 Licența școlii**."
     },
     {
-     "t": 4.3,
-     "text": "La **🎟️ Ai un cod de licență?**, scrieți codul primit."
+     "t": 4.2,
+     "text": "La **🎟️ Aveți un cod de licență?**, scrieți codul primit."
     },
     {
      "t": 6.5,

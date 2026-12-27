@@ -35,7 +35,7 @@ function dupaLectie(s, lessonId, { correct, total, greseli = [] }) {
   return parintii(s.id).map((p) => {
     const id = Number(run("INSERT INTO notificari (parent_id, student_id, kind, title, data) VALUES (?, ?, 'lectie', ?, ?)", p.id, s.id, title, JSON.stringify(data)).lastInsertRowid);
     if (p.email_pref === 'fiecare') trimiteAcum(p, id);
-    if (p.push_lectii) P.laParinte(p.id, { title: `🎉 ${title}`, body: `${steleText(data.stele)} ${correct} din ${total} corecte. Vezi ce puteți discuta acasă.`, tag: `lectie-${s.id}` }).catch(() => {});
+    if (p.push_lectii) P.laParinte(p.id, { title: `🎉 ${title}`, body: `${steleText(data.stele)} ${correct} din ${total} corecte. Vedeți ce puteți discuta acasă.`, tag: `lectie-${s.id}` }).catch(() => {});
     return id;
   });
 }
@@ -139,6 +139,7 @@ function blocHtml(n) {
   if (n.kind === 'promisiune') return `<h3 style="margin:18px 0 4px;font-size:17px">🎉 ${E.esc(n.title)}</h3><div style="color:#667085">Promisiunea s-a împlinit! Lăudați copilul pentru efort și dați-i premiul promis. Apoi, în zona părintelui, apăsați „Am dat premiul” și puneți o promisiune nouă.</div>`;
   if (n.kind === 'saptamana') return raportHtml(d);
   if (n.kind === 'animata') return `<h3 style="margin:18px 0 4px;font-size:17px">${d.icon || '🎬'} ${E.esc(n.title)}</h3><div style="color:#667085">${E.esc(d.materie)} · ${steleText(d.stele)} ${d.correct} din ${d.total} răspunsuri corecte. Rugați copilul să vă povestească ce a învățat.</div>`;
+  if (n.kind === 'scoala') return `<h3 style="margin:18px 0 4px;font-size:17px">${E.esc(n.title)}</h3><div style="color:#344054;white-space:pre-line">${E.esc(d.text || '')}</div><div style="color:#667085;margin-top:6px">Răspunsul și tot ce v-a scris școala sunt în aplicația pentru familii (zona părintelui, butonul 🏫 Școala) și pe pagina părinților.</div>`;
   if (n.kind === 'desen') return `<h3 style="margin:18px 0 4px;font-size:17px">🎨 ${E.esc(n.title)}</h3><div style="color:#667085">Pictura a fost făcută la școală, în Atelierul de pictură. O găsiți în aplicația familiei, la mesaje și în galeria copilului.</div>`;
   const sus = `<h3 style="margin:18px 0 4px;font-size:17px">${n.kind === 'fisa' ? '📝' : d.subject === 'romana' ? '📖' : '🔢'} ${E.esc(n.title)}</h3>
 <div style="color:#667085">${E.esc(d.materie)} · ${steleText(d.stele)} ${d.correct} din ${d.total} răspunsuri corecte</div>`;
@@ -153,6 +154,7 @@ function textSimplu(n) {
   if (n.kind === 'promisiune') return `${n.title}\nPromisiunea s-a împlinit: dați-i premiul promis!`;
   if (n.kind === 'saptamana') return raportText(d);
   if (n.kind === 'animata') return `${n.title}\n${d.materie} · ${d.correct} din ${d.total} corecte`;
+  if (n.kind === 'scoala') return `${n.title}\n${d.text || ''}`;
   if (n.kind === 'desen') return `${n.title}\nPictura o găsiți în aplicația familiei.`;
   return [n.title, `${d.materie} · ${d.correct} din ${d.total} corecte`, ...(d.idei || []).map((x) => `- ${x.nume}: ${x.text}${x.raspuns ? ` (Răspuns: ${x.raspuns})` : ''}`)].join('\n');
 }
@@ -171,6 +173,8 @@ const acumRo = () => {
   return { zi: process.env.ZI_AZI || `${g('year')}-${g('month')}-${g('day')}`, ora: process.env.ZI_ORA != null ? Number(process.env.ZI_ORA) : Number(g('hour')) };
 };
 
+const pauza = () => new Promise((r) => setImmediate(r));
+
 /** Rezumatul de seară: un singur email cu tot ce a făcut copilul azi (pentru cei care au ales „seara”). */
 async function rezumatSeara({ fortat = false } = {}) {
   const { zi, ora } = acumRo();
@@ -178,6 +182,7 @@ async function rezumatSeara({ fortat = false } = {}) {
   let trimise = 0;
   const parinti = all("SELECT DISTINCT p.* FROM parents p JOIN notificari n ON n.parent_id = p.id WHERE p.email_pref = 'seara' AND n.emailed = 0 AND (p.rezumat_la IS NULL OR p.rezumat_la < ?)", zi);
   for (const p of parinti) {
+    await pauza(); // între părinți, serverul răspunde și altor cereri (pe o bază mare, bucla durează)
     const ns = all('SELECT * FROM notificari WHERE parent_id = ? AND emailed = 0 AND created_at >= datetime(\'now\', \'-2 days\') ORDER BY id', p.id).map(out);
     run('UPDATE parents SET rezumat_la = ? WHERE id = ?', zi, p.id);
     if (!ns.length) continue;
@@ -235,6 +240,7 @@ async function raportSaptamanal({ fortat = false } = {}) {
   let trimise = 0;
   const parinti = all('SELECT DISTINCT p.* FROM parents p JOIN family_children f ON f.parent_id = p.id WHERE p.raport_sapt_la IS NULL OR p.raport_sapt_la < ?', luni);
   for (const p of parinti) {
+    await pauza();
     run('UPDATE parents SET raport_sapt_la = ? WHERE id = ?', luni, p.id);
     const copii = all('SELECT s.* FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ? AND s.active = 1', p.id);
     const rapoarte = copii.map((s) => Pr.raport(s, luni)).filter((r) => r.zile_active || r.stele);

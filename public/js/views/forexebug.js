@@ -128,7 +128,7 @@ export async function forexebugPagina({ params, refresh }) {
       h('button', { class: 'btn btn-sm', disabled: an > new Date().getFullYear(), onclick: anul(an + 1) }, '›'),
     ),
     d.formulare.some((f) => f.de_verificat)
-      ? h('p', { class: 'form-error' }, 'ℹ️ Formularele marcate „de verificat” vin din lista obișnuită. Verificați cu contabilul denumirea și termenul și corectați-le cu „✏️”.')
+      ? h('p', { class: 'muted small' }, 'ℹ️ Formularele marcate „de verificat” vin din lista obișnuită. Verificați cu contabilul denumirea și termenul și corectați-le cu „✏️”.')
       : null,
     card(`⚠️ De urmărit (${d.alerte.length})`,
       table([

@@ -4,7 +4,7 @@ const { HttpError } = require('./auth');
 
 function str(value, label, { required = true, max = 200 } = {}) {
   const v = value == null ? '' : String(value).trim();
-  if (!v && required) throw new HttpError(400, `Completează câmpul „${label}”.`);
+  if (!v && required) throw new HttpError(400, `Câmpul „${label}” trebuie completat.`);
   if (v.length > max) throw new HttpError(400, `„${label}” poate avea cel mult ${max} caractere.`);
   return v || null;
 }

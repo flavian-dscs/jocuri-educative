@@ -78,9 +78,9 @@ const azi = (studentId, sursa, ref) => !!one('SELECT 1 AS x FROM stele_copil WHE
 // ---------- părintele: pune, schimbă, anulează, „am dat premiul” ----------
 function valideaza({ tinta, premiu, emoji }) {
   const t = Math.round(Number(tinta));
-  if (!Number.isFinite(t) || t < TINTA.min || t > TINTA.max) return { eroare: `Alege între ${TINTA.min} și ${TINTA.max} de steluțe.` };
+  if (!Number.isFinite(t) || t < TINTA.min || t > TINTA.max) return { eroare: `Alegeți între ${TINTA.min} și ${TINTA.max} de steluțe.` };
   const pr = String(premiu || '').trim().replace(/\s+/g, ' ');
-  if (pr.length < 2 || pr.length > 60) return { eroare: 'Scrie premiul (cel mult 60 de litere), de exemplu „bicicleta”.' };
+  if (pr.length < 2 || pr.length > 60) return { eroare: 'Scrieți premiul (cel mult 60 de litere), de exemplu „bicicleta”.' };
   return { tinta: t, premiu: pr, emoji: EMOJI.includes(emoji) ? emoji : '🎁' };
 }
 

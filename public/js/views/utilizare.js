@@ -2,7 +2,7 @@
 import { api } from '../api.js';
 import { h, card, tile, table, pageHead, modal, fmtDate, fmtNum, timeAgo, fmtDateTime, link, ROLE_LABEL } from '../ui.js';
 import { barChart } from '../charts.js';
-import { activityTable } from './platform.js';
+import { activityTable } from './jurnal-tabel.js';
 
 /** 0 → „—”, 40 s → „sub 1 min”, 4500 s → „1 h 15 min”. */
 export function durata(sec) {
@@ -40,7 +40,7 @@ export async function jurnalPagina() {
         tile('Profesori activi', fmtNum(scoli.reduce((s, x) => s + x.utilizatori, 0))),
         tile('Azi', durata(scoli.reduce((s, x) => s + x.secundeAzi, 0)))),
       card(null, h('div', {},
-        h('div', { class: 'licente-filtre' }, alegePerioada(zile, (z) => ((zile = z), arata())), h('span', { class: 'muted small' }, 'Apasă pe o școală ca să vezi fiecare profesor.')),
+        h('div', { class: 'licente-filtre' }, alegePerioada(zile, (z) => ((zile = z), arata())), h('span', { class: 'muted small' }, 'Apăsați pe o școală ca să vedeți fiecare profesor.')),
         table(
           [
             { label: 'Școala', render: (o) => h('div', {}, link(`/platforma/jurnal/scoala/${o.id}`, o.name), h('div', { class: 'muted small' }, o.city || '')) },
@@ -114,7 +114,7 @@ export async function utilizareScoala({ params }) {
           d.utilizatori,
           { onRow: detaliiUtilizator, empty: 'Școala nu are încă profesori.' },
         ),
-        h('p', { class: 'muted small' }, 'Apasă pe un profesor ca să vezi timpul pe fiecare zi.'),
+        h('p', { class: 'muted small' }, 'Apăsați pe un profesor ca să vedeți timpul pe fiecare zi.'),
         nota)),
       card('Ce s-a făcut în școală (ultimele 300 de acțiuni)', activityTable(activity, { showOrg: false })),
     );

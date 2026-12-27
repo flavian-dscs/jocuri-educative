@@ -2,63 +2,74 @@
 import { api, stergeMemoria } from './api.js';
 import { semnConexiune, pregatesteAutomat, cardFaraInternet } from './offline.js';
 import { h, toast, ROLE_LABEL, ROLURI_PERSONAL, pageHead, card, fieldEl, formValues } from './ui.js';
-import * as platform from './views/platform.js';
 import * as school from './views/school.js';
-import * as classroom from './views/classroom.js';
-import * as album from './views/album.js';
-import * as questions from './views/questions.js';
-import * as raport from './views/raport.js';
-import { unelte } from './views/unelte.js';
-import { mascotaPagina } from './views/mascota.js';
-import { povestiPagina } from './views/povesti.js';
-import { stelePagina } from './views/stele.js';
-import { aziPagina } from './views/azi.js';
-import { scriemPagina } from './views/scriem.js';
-import { atelierPagina, galeriePagina } from './views/atelier.js';
-import { sedintaElev, sedintaClasa } from './views/sedinta.js';
-import { adeverintaPagina } from './views/adeverinta.js';
-import { licentePagina } from './views/licente.js';
-import { jurnalPagina, utilizareScoala } from './views/utilizare.js';
-import { temePagina } from './views/teme-sezon.js';
-import { evaluarePagina } from './views/evaluare.js';
-import { greseliPagina } from './views/greseli.js';
-import { remedierePagina } from './views/remediere.js';
-import { literatiePagina } from './views/literatie.js';
-import { evaluareNationalaPagina } from './views/evaluare-nationala.js';
-import { raportCpPagina } from './views/raport-cp.js';
-import { evaluareFinalaPagina } from './views/evaluare-finala.js';
-import { primiiPagina, documentePagina } from './views/primii.js';
-import { birouPagina, pontajPagina, documenteBirouPagina } from './views/birou.js';
-import { registruPagina, adeverinteElevPagina } from './views/secretariat.js';
-import { raportInvatarePagina } from './views/raport-invatare.js';
-import { pcoPagina } from './views/pco.js';
-import { alopPagina } from './views/alop.js';
-import { cabPagina } from './views/cab.js';
-import { opmePagina } from './views/opme.js';
-import { forexebugPagina } from './views/forexebug.js';
-import { edusalPagina } from './views/edusal.js';
-import { rapoartePagina } from './views/rapoarte.js';
-import { raportIrPagina } from './views/raport-ir.js';
-import { raportEnPagina } from './views/raport-en.js';
-import { invitaPagina, invitatiePagina } from './views/invita.js';
-import { inscrierePagina, alaturaPagina, confirmaPagina, configScoli } from './views/inscriere-scoala.js';
-import { scoliGratuitePagina } from './views/scoli-gratuite.js';
-import { asistentIntrebariPagina } from './views/asistent-intrebari.js';
 import { bandaExemplu } from './date-exemplu.js';
 import { leagaDescarcarile } from './descarca.js';
-import { cereriPrimiiPagina } from './views/primii-admin.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
 import { pornesteContor, opresteContor } from './activitate.js';
 import { asistent } from './asistent.js';
-import { manualPagina, cumFac, ctxManual } from './views/manual.js';
 import { versiune, textVersiune } from './versiune.js';
+// paginile se încarcă abia când sunt deschise (prima intrare nu mai descarcă tot codul aplicației, ~1,5 MB):
+// fiecare nume de mai jos e o funcție care aduce modulul la prima folosire și apoi îl ține minte
+const laCerere = (cale, ...nume) => Object.fromEntries(nume.map((n) => [n, (...a) => import(cale).then((m) => m[n](...a))]));
+// portalul platformei (doar administratorii), clasa, întrebările, raportul și albumul: tot la cerere
+const platform = laCerere('./views/platform.js', 'users', 'orgs', 'orgDetail', 'lansare', 'intrebariRaportate', 'dashboard', 'comunitateAdmin');
+const classroom = {
+  ...laCerere('./views/classroom.js', 'studentPage', 'playPage', 'classPage'),
+  sectiuneClasa: (k) => (...a) => import('./views/classroom.js').then((m) => m.sectiuneClasa(k)(...a)),
+};
+const album = laCerere('./views/album.js', 'albumPage');
+const questions = laCerere('./views/questions.js', 'questionsPage');
+const raport = laCerere('./views/raport.js', 'raportPage');
+const { unelte } = laCerere('./views/unelte.js', 'unelte');
+const { mascotaPagina } = laCerere('./views/mascota.js', 'mascotaPagina');
+const { povestiPagina } = laCerere('./views/povesti.js', 'povestiPagina');
+const { stelePagina } = laCerere('./views/stele.js', 'stelePagina');
+const { aziPagina } = laCerere('./views/azi.js', 'aziPagina');
+const { scriemPagina } = laCerere('./views/scriem.js', 'scriemPagina');
+const { atelierPagina, galeriePagina } = laCerere('./views/atelier.js', 'atelierPagina', 'galeriePagina');
+const { sedintaElev, sedintaClasa } = laCerere('./views/sedinta.js', 'sedintaElev', 'sedintaClasa');
+const { adeverintaPagina } = laCerere('./views/adeverinta.js', 'adeverintaPagina');
+const { licentePagina } = laCerere('./views/licente.js', 'licentePagina');
+const { jurnalPagina, utilizareScoala } = laCerere('./views/utilizare.js', 'jurnalPagina', 'utilizareScoala');
+const { temePagina } = laCerere('./views/teme-sezon.js', 'temePagina');
+const { evaluarePagina } = laCerere('./views/evaluare.js', 'evaluarePagina');
+const { greseliPagina } = laCerere('./views/greseli.js', 'greseliPagina');
+const { remedierePagina } = laCerere('./views/remediere.js', 'remedierePagina');
+const { literatiePagina } = laCerere('./views/literatie.js', 'literatiePagina');
+const { evaluareNationalaPagina } = laCerere('./views/evaluare-nationala.js', 'evaluareNationalaPagina');
+const { raportCpPagina } = laCerere('./views/raport-cp.js', 'raportCpPagina');
+const { evaluareFinalaPagina } = laCerere('./views/evaluare-finala.js', 'evaluareFinalaPagina');
+const { primiiPagina, documentePagina } = laCerere('./views/primii.js', 'primiiPagina', 'documentePagina');
+const { birouPagina, pontajPagina, documenteBirouPagina } = laCerere('./views/birou.js', 'birouPagina', 'pontajPagina', 'documenteBirouPagina');
+const { registruPagina, adeverinteElevPagina } = laCerere('./views/secretariat.js', 'registruPagina', 'adeverinteElevPagina');
+const { raportInvatarePagina } = laCerere('./views/raport-invatare.js', 'raportInvatarePagina');
+const { legaturaClasaPagina, legaturaScoalaPagina } = laCerere('./views/legatura.js', 'legaturaClasaPagina', 'legaturaScoalaPagina');
+const { planificarePagina } = laCerere('./views/planificare.js', 'planificarePagina');
+const { raportZilnicPagina } = laCerere('./views/raport-zilnic.js', 'raportZilnicPagina');
+const { calendarDirectorPagina } = laCerere('./views/calendar-director.js', 'calendarDirectorPagina');
+const { pcoPagina } = laCerere('./views/pco.js', 'pcoPagina');
+const { alopPagina } = laCerere('./views/alop.js', 'alopPagina');
+const { cabPagina } = laCerere('./views/cab.js', 'cabPagina');
+const { opmePagina } = laCerere('./views/opme.js', 'opmePagina');
+const { forexebugPagina } = laCerere('./views/forexebug.js', 'forexebugPagina');
+const { edusalPagina } = laCerere('./views/edusal.js', 'edusalPagina');
+const { rapoartePagina } = laCerere('./views/rapoarte.js', 'rapoartePagina');
+const { raportIrPagina } = laCerere('./views/raport-ir.js', 'raportIrPagina');
+const { raportEnPagina } = laCerere('./views/raport-en.js', 'raportEnPagina');
+const { invitaPagina, invitatiePagina } = laCerere('./views/invita.js', 'invitaPagina', 'invitatiePagina');
+const { inscrierePagina, alaturaPagina, confirmaPagina, configScoli } = laCerere('./views/inscriere-scoala.js', 'inscrierePagina', 'alaturaPagina', 'confirmaPagina', 'configScoli');
+const { scoliGratuitePagina } = laCerere('./views/scoli-gratuite.js', 'scoliGratuitePagina');
+const { asistentIntrebariPagina } = laCerere('./views/asistent-intrebari.js', 'asistentIntrebariPagina');
+const { cereriPrimiiPagina } = laCerere('./views/primii-admin.js', 'cereriPrimiiPagina');
+const { manualPagina } = laCerere('./views/manual.js', 'manualPagina');
 versiune();
 
 // Sigla sKOOLplay (Kooli pe butonul de „play”), cu „by sKOOLvers” dedesubt.
 const sigla = (cls = '') => h('span', { class: `sigla ${cls}`.trim() },
-  h('img', { class: 'sigla-tot', src: '/img/logo/skoolplay.webp', alt: 'sKOOLplay', draggable: 'false' }),
-  h('img', { class: 'sigla-semn', src: '/img/logo/skoolplay-semn-192.webp', alt: '', 'aria-hidden': 'true', draggable: 'false' }),
+  h('img', { class: 'sigla-tot', src: '/img/logo/skoolplay.webp', alt: 'sKOOLplay', draggable: 'false', width: '480', height: '497' }),
+  h('img', { class: 'sigla-semn', src: '/img/logo/skoolplay-semn-192.webp', alt: '', 'aria-hidden': 'true', draggable: 'false', width: '192', height: '192', loading: 'lazy' }),
   h('small', { class: 'sigla-by' }, 'by sKOOLvers'));
 
 const state = { user: null, orgs: [], orgId: null };
@@ -104,6 +115,8 @@ const routes = [
   ['/scoala/:orgId/adeverinte-elevi', adeverinteElevPagina],
   ['/scoala/:orgId/raport-ir', raportIrPagina],
   ['/scoala/:orgId/raport-invatare', raportInvatarePagina],
+  ['/scoala/:orgId/legatura', legaturaScoalaPagina],
+  ['/scoala/:orgId/calendar-director', calendarDirectorPagina],
   ['/scoala/:orgId/raport-en', raportEnPagina],
   ['/clasa/:id', classroom.classPage],
   ['/clasa/:id/joaca/:gameId', classroom.playPage],
@@ -124,6 +137,9 @@ const routes = [
   ['/clasa/:id/literatie', literatiePagina],
   ['/clasa/:id/evaluare-nationala', evaluareNationalaPagina],
   ['/clasa/:id/evaluare-finala', evaluareFinalaPagina],
+  ['/clasa/:id/legatura', legaturaClasaPagina],
+  ['/clasa/:id/planificare', planificarePagina],
+  ['/clasa/:id/raportul-zilei', raportZilnicPagina],
   ['/clasa/:id/raport-anual', raportCpPagina],
   ['/clasa/:id/sedinta', sedintaClasa],
   ['/elev/:id/sedinta', sedintaElev],
@@ -165,12 +181,12 @@ window.addEventListener('unhandledrejection', (e) => {
   const err = e.reason;
   if (!err || typeof err.status !== 'number' || err.status === 401 || !err.message) return;
   e.preventDefault();
-  toast(err.status === 0 ? 'Nu e conexiune la internet. Încearcă din nou.' : err.message, 'error');
+  toast(err.status === 0 ? 'Nu e conexiune la internet. Încercați din nou.' : err.message, 'error');
 });
 window.addEventListener('auth:expired', () => {
   if (state.user) {
     state.user = null;
-    toast('Sesiunea a expirat. Autentifică-te din nou.', 'error');
+    toast('Sesiunea a expirat. Autentificați-vă din nou.', 'error');
     render();
   }
 });
@@ -190,6 +206,24 @@ async function loadMe() {
   state.orgs = me.orgs;
   const saved = Number(localStorage.getItem('je:org'));
   state.orgId = state.orgs.some((o) => o.id === saved) ? saved : state.orgs[0]?.id ?? null;
+  preincarcaCatalog();
+}
+// Catalogul lecțiilor (~250 KB comprimat) îl cer raportul, fișa elevului, întrebările, ședința, temele: îl aducem în fundal,
+// după prima pagină, când browserul e liber, ca prima dintre aceste pagini să nu-l mai aștepte (pe internet lent: câteva secunde câștigate).
+let catalogCerut = false;
+function preincarcaCatalog() {
+  if (catalogCerut || !state.user || !state.orgs?.some((o) => ['profesor', 'director', 'proiect'].includes(o.role))) return;
+  catalogCerut = true;
+  // pe internet lent sau cu „economisire date” nu-l aducem dinainte: vine abia când e deschisă o pagină care îl cere
+  try {
+    const c = navigator.connection;
+    if (c && (c.saveData || /(^|-)[23]g$/.test(c.effectiveType || ''))) return;
+  } catch {}
+  const porneste = () => import('./lectii.js').then((m) => m.catalogLectii()).catch(() => {});
+  // abia după ce prima pagină s-a încărcat de tot și browserul e liber: nu ia din viteza primei afișări
+  const dupa = () => setTimeout(() => ('requestIdleCallback' in window ? requestIdleCallback(porneste, { timeout: 8000 }) : porneste()), 2500);
+  if (document.readyState === 'complete') dupa();
+  else window.addEventListener('load', dupa, { once: true });
 }
 
 export function setOrg(orgId) {
@@ -209,7 +243,7 @@ const JOCURI_OFFLINE = [
   ['nu-te-supara-frate', '🎲 Nu te supăra, frate!'],
   ['sarpele', '🐍 Șarpele'],
   ['vapoare', '🚢 Vapoare'],
-  ['spanzuratoarea', '🔤 Spânzurătoarea'],
+  ['spanzuratoarea', '🔤 Ghicește cuvântul'],
   ['tari-orase', '🗺️ Țări, orașe'],
   ['statuile', '🗿 Statuile'],
   ['quiz-arena', '🏟️ Quiz Arena'],
@@ -266,10 +300,10 @@ async function paginaFaraInternet() {
     api.get('/games').then((r) => r.games).catch(() => []),
   ]);
   return h('div', {},
-    pageHead('📴 Nu e internet', { sub: 'Pagina aceasta are nevoie de internet. Jocurile merg și acum: alege clasa și jocul. Rezultatele se salvează singure când revine conexiunea.' }),
+    pageHead('📴 Nu e internet', { sub: 'Pagina aceasta are nevoie de internet. Jocurile merg și acum: alegeți clasa și jocul. Rezultatele se salvează singure când revine conexiunea.' }),
     clase.length && jocuri.length
       ? clase.map((c) => card(`🏫 ${c.name}`, h('div', { class: 'actions', style: { flexWrap: 'wrap' } }, jocuri.map((g) => h('a', { class: 'btn', href: `/clasa/${c.id}/joaca/${g.id}`, 'data-link': '' }, `${g.icon} ${g.title}`)))))
-      : card(null, h('p', {}, 'Pe acest calculator nu s-au descărcat încă jocurile. Data viitoare când ai internet, deschide platforma o dată: jocurile se descarcă singure.')),
+      : card(null, h('p', {}, 'Pe acest calculator nu s-au descărcat încă jocurile. Data viitoare când aveți internet, deschideți platforma o dată: jocurile se descarcă singure.')),
     h('button', { class: 'btn btn-primary', onclick: () => render() }, '🔄 Încearcă din nou'));
 }
 
@@ -317,6 +351,10 @@ async function render() {
     return;
   }
   if (!state.user) {
+    // linkul deschis fără cont (de ex. dintr-un email) se ține minte și se deschide după autentificare
+    if (path !== '/autentificare' && path !== '/' && path.startsWith('/') && !path.startsWith('//')) {
+      try { sessionStorage.setItem('dupaAutentificare', path + location.search); } catch {}
+    }
     if (path !== '/autentificare') history.replaceState(null, '', '/autentificare');
     return root.replaceChildren(loginPage());
   }
@@ -326,7 +364,11 @@ async function render() {
   }
   if (!state.user.acord) return root.replaceChildren(acordPage());
   if (path === '/' || path === '/autentificare' || path === '/schimba-parola') return navigate(homePath(), { replace: true });
-  if (!state.user.is_superadmin) (pregatesteAutomat(), pastreazaClasele(), ghidLaPrimaIntrare(state.user.id), pornesteContor(() => state.orgId));
+  // jocurile pentru „Tabla fără internet” (~150 MB) se descarcă singure doar la cine predă (profesori, director),
+  // pe un ecran mare (tabla, laptopul): nu pe telefonul secretarei sau al contabilei
+  const preda = state.orgs?.some((o) => ['profesor', 'director'].includes(o.role));
+  const ecranMare = matchMedia('(min-width: 900px) and (pointer: fine), (min-width: 1200px)').matches;
+  if (!state.user.is_superadmin) ((preda && ecranMare) && pregatesteAutomat(), pastreazaClasele(), ghidLaPrimaIntrare(state.user.id), pornesteContor(() => state.orgId));
 
   const r = match(path);
   if (r?.params.orgId) setOrg(Number(r.params.orgId));
@@ -347,7 +389,11 @@ async function render() {
     main.append(pageHead('Pagina nu există'), h('p', {}, h('a', { href: homePath(), 'data-link': '' }, 'Înapoi la pagina principală')));
     return;
   }
-  main.append(h('p', { class: 'muted' }, 'Se încarcă…'));
+  // cât vin datele: rotița și un schelet al paginii (apar după 150 ms, ca paginile rapide să nu clipească)
+  main.append(h('div', { class: 'incarca-pagina', role: 'status', 'aria-live': 'polite' },
+    h('div', { class: 'schelet schelet-titlu' }), h('div', { class: 'schelet schelet-sub' }),
+    h('p', { class: 'muted se-incarca' }, 'Se încarcă…'),
+    h('div', { class: 'schelet-carduri' }, h('div', { class: 'schelet schelet-card' }), h('div', { class: 'schelet schelet-card' }), h('div', { class: 'schelet schelet-card' }))));
   try {
     const ctx = { ...state, params: r.params, navigate, refresh: reincarca, setOrg };
     const content = await r.view(ctx);
@@ -378,6 +424,14 @@ function badgeCereriPrimii(link) {
   api.get('/platform/primii/cereri/numar').then((r) => {
     link.querySelector('.nav-badge')?.remove();
     if (r.noi > 0) link.append(h('span', { class: 'nav-badge', title: `${r.noi} de pregătit` }, String(r.noi)));
+  }).catch(() => {});
+  return link;
+}
+// 💬 Legătura cu părinții: mesaje necitite și cereri noi (în clasă) sau cereri noi pentru secretariat (în școală)
+function badgeLegatura(link, url) {
+  api.get(url).then((r) => {
+    link.querySelector('.nav-badge')?.remove();
+    if (r.noi > 0) link.append(h('span', { class: 'nav-badge', title: `${r.noi} noi` }, String(r.noi)));
   }).catch(() => {});
   return link;
 }
@@ -479,16 +533,19 @@ function layout(main, path, routeOrgId) {
           ? [
               grup('birou', '🗂️', 'Biroul școlii', [
                 navLink(`${base}/birou`, '🏠', 'Panoul biroului'),
+                role === 'secretariat' ? navLink(`${base}/calendar-director`, '🗓️', 'Calendarul directorului') : null,
                 navLink(`${base}/pontaj`, '⏱️', 'Pontaj'),
                 role !== 'proiect' ? navLink(`${base}/documente-birou`, '🗄️', 'Documentele biroului') : null,
                 role === 'secretariat' ? navLink(`${base}/registru`, '📒', 'Registrul de intrări-ieșiri') : null,
                 role === 'secretariat' ? navLink(`${base}/adeverinte-elevi`, '📄', 'Adeverințe pentru elevi') : null,
+                role === 'secretariat' ? badgeLegatura(navLink(`${base}/legatura`, '💬', 'Cereri de la părinți'), `/orgs/${orgId}/legatura/noi`) : null,
               ]),
               role !== 'proiect' ? grupContabilitate() : null,
               navLink(`${base}/documente`, '📁', 'Documentele proiectului'),
             ]
           : [
               isAdmin ? navLink(base, '🏠', 'Panoul școlii', true) : null,
+              isAdmin ? navLink(`${base}/calendar-director`, '🗓️', 'Calendarul directorului') : null,
               navLink(`${base}/clasele-mele`, '⭐', 'Clasele mele'),
               isAdmin ? navLink(`${base}/clase`, '🏷️', 'Toate clasele') : null,
               isAdmin ? navLink(`${base}/profesori`, '🎓', 'Profesori și personal') : null,
@@ -499,6 +556,7 @@ function layout(main, path, routeOrgId) {
               isAdmin ? navLink(`${base}/raport-ir`, '📈', 'Raportul ÎR') : null,
               isAdmin ? navLink(`${base}/raport-en`, '🏁', 'Raportul EN') : null,
               navLink(`${base}/raport-invatare`, '🧭', 'Raportul învățării'),
+              isAdmin ? badgeLegatura(navLink(`${base}/legatura`, '💬', 'Legătura cu părinții'), `/orgs/${orgId}/legatura/noi`) : null,
               isAdmin ? navLink(`${base}/jurnal`, '📜', 'Jurnal') : null,
               // profesorii: doar pontajul și plata cu ora (un singur link în grup = linkul simplu, fără titlu)
               grup('birou', '🗂️', 'Biroul școlii', [
@@ -540,7 +598,7 @@ function layout(main, path, routeOrgId) {
   );
   sidebar.addEventListener('click', (e) => e.target.closest('a') && sidebar.classList.remove('open'));
   const toggle = h('button', { class: 'btn menu-toggle', onclick: () => sidebar.classList.toggle('open') }, '☰ Meniu');
-  return h('div', { class: `layout ${meniuMic() ? 'meniu-mic' : ''}` }, sidebar, h('div', { class: 'coloana-main' }, h('div', { class: 'topbar-mobile' }, toggle, h('a', { href: '/', 'data-link': '', class: 'logo-mobil' }, h('img', { src: '/img/logo/skoolplay-text.webp', alt: 'sKOOLplay' }))), baraSus(path), fileGrup(grupuri.find((g) => g.aici)), bandaExemplu(path), main));
+  return h('div', { class: `layout ${meniuMic() ? 'meniu-mic' : ''}` }, sidebar, h('div', { class: 'coloana-main' }, h('div', { class: 'topbar-mobile' }, toggle, h('a', { href: '/', 'data-link': '', class: 'logo-mobil' }, h('img', { src: '/img/logo/skoolplay-text.webp', alt: 'sKOOLplay', width: '600', height: '122', loading: 'lazy' }))), baraSus(path), fileGrup(grupuri.find((g) => g.aici)), bandaExemplu(path), main));
 }
 
 // ---------- Grupurile din meniu: 🗂️ Biroul școlii și 💼 Contabilitate ----------
@@ -627,6 +685,7 @@ function meniuClasa(orgId, path, navLink) {
       navLink(`${b}/unelte`, '🧰', 'Unelte pentru tablă'),
       navLink(`${b}/mascota`, '🐣', 'Mascota clasei'),
       titlu('Lecții și teme'),
+      navLink(`${b}/planificare`, '📅', 'Planificarea calendaristică'),
       navLink(`${b}/recapitulare`, '🔁', 'Recapitularea de azi'),
       navLink(`${b}/teme`, '📝', 'Teme pentru acasă'),
       navLink(`${b}/fise`, '📄', 'Fișe de lucru'),
@@ -641,10 +700,12 @@ function meniuClasa(orgId, path, navLink) {
       navLink(`${b}/remediere`, '🧩', 'Ore remediale (ÎR)'),
       navLink(`${b}/literatie`, '📖', 'Literație'),
       titlu('Rapoarte și părinți'),
+      badgeLegatura(navLink(`${b}/legatura`, '💬', 'Legătura cu părinții'), `/classes/${id}/legatura/noi`),
+      navLink(`${b}/raportul-zilei`, '📝', 'Raportul zilei'),
       navLink(`${b}/raport`, '📊', 'Ce le e greu'),
       navLink(`${b}/greseli`, '🧭', 'Harta greșelilor'),
       c && (c.grade === 0 || c.grade === 1) ? navLink(`${b}/raport-anual`, '📋', c.grade === 1 ? 'Raportul anual (clasa I)' : 'Raportul anual (CP)') : null,
-      navLink(`${b}/calificative`, '🏅', 'Calificative'),
+      c && c.grade === 0 ? null : navLink(`${b}/calificative`, '🏅', 'Calificative'), // la CP nu se dau calificative
       navLink(`${b}/parinti`, '📬', 'Raport pentru părinți'),
       navLink(`${b}/sedinta`, '🗂️', 'Fișe pentru ședință'),
     ].filter(Boolean));
@@ -730,8 +791,8 @@ function baraSus(path) {
       procent,
       h('button', { class: 'btn btn-sm', title: 'Scris mai mare', 'aria-label': 'Scris mai mare', onclick: () => schimba(1) }, 'A+'),
       butoaneAcces(),
-      path === '/manual' ? null : h('button', { class: 'btn btn-sm buton-cum-fac', title: 'Cum fac? Articolele din manual pentru pagina aceasta', onclick: () => cumFac(match(path)?.pattern, ctxManual(state)) }, h('span', { 'aria-hidden': 'true' }, '❔'), h('span', { class: 'acces-text' }, 'Cum fac?')),
-      state.user.is_superadmin ? null : h('button', { class: 'btn btn-sm buton-ghid', title: 'Ghidul de pornire: îți arăt din nou unde sunt lucrurile', onclick: () => pornesteGhid(state.user.id) }, h('span', { 'aria-hidden': 'true' }, '❓'), h('span', { class: 'acces-text' }, 'Ghid'))));
+      path === '/manual' ? null : h('button', { class: 'btn btn-sm buton-cum-fac', title: 'Cum fac? Articolele din manual pentru pagina aceasta', onclick: () => import('./views/manual.js').then((m) => m.cumFac(match(path)?.pattern, m.ctxManual(state))) }, h('span', { 'aria-hidden': 'true' }, '❔'), h('span', { class: 'acces-text' }, 'Cum fac?')),
+      state.user.is_superadmin ? null : h('button', { class: 'btn btn-sm buton-ghid', title: 'Ghidul de pornire: vă arăt din nou unde sunt lucrurile', onclick: () => pornesteGhid(state.user.id) }, h('span', { 'aria-hidden': 'true' }, '❓'), h('span', { class: 'acces-text' }, 'Ghid'))));
 }
 
 // Butonul de sunete (pornit/oprit), ținut minte pe acest calculator
@@ -804,7 +865,9 @@ function loginPage() {
       state.user = res.user;
       state.orgs = res.orgs;
       await loadMe();
-      navigate('/', { replace: true });
+      let tinta = '/';
+      try { tinta = sessionStorage.getItem('dupaAutentificare') || '/'; sessionStorage.removeItem('dupaAutentificare'); } catch {}
+      navigate(/^\/(?!\/)/.test(tinta) ? tinta : '/', { replace: true });
     } catch (ex) {
       err.textContent = ex.message;
     }
@@ -817,7 +880,7 @@ function loginPage() {
       { class: 'card auth-card' },
       h('div', { class: 'logo' }, sigla()),
       form,
-      h('p', { style: { marginTop: '14px', textAlign: 'center' } }, h('a', { href: '#', onclick: (e) => (e.preventDefault(), root.replaceChildren(amUitatPage())) }, 'Am uitat parola')),
+      h('p', { style: { marginTop: '14px', textAlign: 'center' } }, h('a', { href: '#', class: 'link-deget', onclick: (e) => (e.preventDefault(), root.replaceChildren(amUitatPage())) }, 'Am uitat parola')),
       // Conturile de aici sunt ale școlilor (create de director/administrator); părinții își fac singuri cont în aplicația pentru acasă.
       h('div', { class: 'auth-familie' },
         h('b', {}, '👨‍👩‍👧 Sunteți părinte?'),
@@ -844,7 +907,7 @@ function amUitatPage() {
   const form = h(
     'form',
     { class: 'form' },
-    h('p', { class: 'muted' }, 'Scrie adresa de email a contului. Îți trimitem un link cu care îți alegi o parolă nouă.'),
+    h('p', { class: 'muted' }, 'Scrieți adresa de email a contului. Vă trimitem un link cu care vă alegeți o parolă nouă.'),
     fieldEl({ name: 'email', label: 'Email', type: 'email', required: true, autocomplete: 'username' }),
     err,
     h('button', { class: 'btn btn-primary btn-lg', type: 'submit' }, 'Trimite linkul'),
@@ -857,13 +920,13 @@ function amUitatPage() {
       await api.post('/auth/am-uitat', { email });
       form.replaceChildren(
         h('p', {}, '✉️ Dacă există un cont cu adresa ', h('b', {}, email), ', am trimis acolo un link pentru o parolă nouă. Linkul merge o oră.'),
-        h('p', { class: 'muted small' }, 'Nu vezi emailul în câteva minute? Uită-te și în dosarul Spam sau Promoții.'),
+        h('p', { class: 'muted small' }, 'Nu vedeți emailul în câteva minute? Uitați-vă și în dosarul Spam sau Promoții.'),
       );
     } catch (ex) {
       err.textContent = ex.message;
     }
   });
-  return caseta('Am uitat parola', form, h('p', { style: { marginTop: '14px', textAlign: 'center' } }, h('a', { href: '/autentificare', 'data-link': '' }, '← Înapoi la autentificare')));
+  return caseta('Am uitat parola', form, h('p', { style: { marginTop: '14px', textAlign: 'center' } }, h('a', { href: '/autentificare', 'data-link': '', class: 'link-deget' }, '← Înapoi la autentificare')));
 }
 
 async function resetarePage(token) {
@@ -878,7 +941,7 @@ async function resetarePage(token) {
   const form = h(
     'form',
     { class: 'form' },
-    h('p', { class: 'muted' }, invitatie ? `Bun venit, ${info.name}! Alege-ți parola pentru contul ` : 'Alege o parolă nouă pentru contul ', h('b', {}, info.email), '.'),
+    h('p', { class: 'muted' }, invitatie ? `Bun venit, ${info.name}! Alegeți-vă parola pentru contul ` : 'Alegeți o parolă nouă pentru contul ', h('b', {}, info.email), '.'),
     fieldEl({ name: 'password', label: 'Parola nouă (minim 8 caractere)', type: 'password', required: true, autocomplete: 'new-password' }),
     fieldEl({ name: 'confirm', label: 'Repetă parola', type: 'password', required: true, autocomplete: 'new-password' }),
     bifaAcord(),
@@ -894,19 +957,19 @@ async function resetarePage(token) {
       await api.post('/auth/resetare', { token, password: v.password, acord: true });
       state.user = undefined;
       history.replaceState(null, '', '/');
-      toast(invitatie ? 'Contul e gata. Bine ai venit!' : 'Parola a fost schimbată.');
+      toast(invitatie ? 'Contul e gata. Bine ați venit!' : 'Parola a fost schimbată.');
       render();
     } catch (ex) {
       err.textContent = ex.message;
     }
   });
-  return caseta(invitatie ? 'Alege-ți parola' : 'Parolă nouă', form);
+  return caseta(invitatie ? 'Alegeți-vă parola' : 'Parolă nouă', form);
 }
 
 function acordPage() {
   const err = h('div', { class: 'form-error' });
   const form = h('form', { class: 'form' },
-    h('p', { class: 'muted' }, 'Înainte să continui, te rugăm să citești cum folosim datele tale și ale elevilor.'),
+    h('p', { class: 'muted' }, 'Înainte să continuați, vă rugăm să citiți cum folosim datele dumneavoastră și ale elevilor.'),
     bifaAcord(), err, h('button', { class: 'btn btn-primary btn-lg', type: 'submit' }, 'Continuă'));
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -958,7 +1021,7 @@ function changePasswordPage() {
       { class: 'card auth-card' },
       h('div', { class: 'logo' }, sigla()),
       h('h2', {}, `Bun venit, ${state.user.name}!`),
-      h('p', { class: 'muted', style: { margin: '6px 0 14px' } }, 'Pentru siguranță, alege o parolă nouă în locul celei temporare.'),
+      h('p', { class: 'muted', style: { margin: '6px 0 14px' } }, 'Pentru siguranță, alegeți o parolă nouă în locul celei temporare.'),
       passwordForm(() => {
         state.user = null;
         navigate('/', { replace: true });
@@ -999,7 +1062,7 @@ function profilePage() {
       card('Date personale', form),
       card('Schimbă parola', passwordForm()),
     ),
-    u.is_superadmin ? null : card('📴 Tabla fără internet', cardFaraInternet()),
+    u.is_superadmin || !state.orgs?.some((o) => ['profesor', 'director'].includes(o.role)) ? null : card('📴 Tabla fără internet', cardFaraInternet()),
     state.orgs.length
       ? card(
           'Școlile mele',

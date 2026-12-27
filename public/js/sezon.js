@@ -66,7 +66,7 @@
       f.textContent = p.semne[i % p.semne.length];
       f.style.left = `${Math.random() * 100}%`;
       f.style.fontSize = `${12 + Math.random() * (p.mare ? 20 : 16)}px`;
-      f.style.opacity = String(p.mare ? 0.55 + Math.random() * 0.4 : 0.75);
+      f.style.opacity = String(p.mare ? 0.4 + Math.random() * 0.3 : 0.5); // discreți: trec și peste text
       if (p.culoare) {
         f.style.color = p.culoare;
         f.style.textShadow = '0 0 2px #fff, 0 0 6px #fff';

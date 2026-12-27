@@ -410,6 +410,15 @@ function unesteCopii(din, spre) {
     run('UPDATE jocuri_acasa SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     run('UPDATE stele_copil SET student_id = ? WHERE student_id = ?', spre.id, din.id); // steluțele și Promisiunea merg cu copilul
     run('UPDATE promisiuni SET student_id = ? WHERE student_id = ?', spre.id, din.id);
+    // 🛡️ setările de siguranță alese de părinte merg cu copilul: limita de timp, ora de culcare, microfonul, jocul
+    // online, timpul bonus, dislexia, contrastul. (Înainte se pierdeau la legarea de școală.) Alegerile părintelui
+    // care leagă contul au întâietate; chatul rămâne oprit dacă era oprit în oricare dintre conturi.
+    require('./setari-copil');
+    if (one('SELECT 1 AS x FROM setari_copil WHERE student_id = ?', din.id)) {
+      run('DELETE FROM setari_copil WHERE student_id = ?', spre.id);
+      run('UPDATE setari_copil SET student_id = ? WHERE student_id = ?', spre.id, din.id);
+    }
+    run('UPDATE students SET chat_oprit = MAX(chat_oprit, ?) WHERE id = ?', din.chat_oprit ? 1 : 0, spre.id);
     run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', din.xp, din.coins, spre.id);
     require('./comunitate').muta(din.id, spre.id);
     run('UPDATE OR IGNORE family_children SET student_id = ? WHERE student_id = ?', spre.id, din.id);
