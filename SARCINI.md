@@ -31,6 +31,7 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
   7. Clipurile „De ce?” și textele de siguranță le verifică o educatoare.
   8. Prețul pentru grădinițe: nehotărât încă.
   9. Pilotul: Flavian are grădinițe pentru februarie–martie.
+- [x] **Manualul separat pe produse** (Flavian, 27.12): școala, acasă, grădinița; Kooli răspunde din manualul locului (v135).
 - [x] **Statistici de utilizare foarte detaliate în panoul platformei** (Flavian, 27.12): ce secțiune e cea mai folosită și ce
   „hook” putem folosi pentru fiecare familie din planul gratuit ca să treacă la Premium. De ținut: oferta merge doar la părinte;
   datele copiilor sunt agregate și doar cât trebuie; trecute în politica de confidențialitate.

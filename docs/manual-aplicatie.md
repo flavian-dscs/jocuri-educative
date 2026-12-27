@@ -111,7 +111,7 @@ aplicația.”
    - 📄 Adeverințele pentru elevi: modelele, toată clasa, datele scrise doar la tipărire, codul de verificare (`birou-adeverinte-elevi`, v133)
 6. **Pontajul**: vezi articolele de mai jos
    - ✍️ Semnarea pontajului de director și retragerea semnăturii (`birou-pontaj-semnez`)
-7. **Familia (aplicația de acasă)**: capitolul „Aplicația pentru acasă (părinți)”, `art-familie.js` (v128)
+7. **Familia (aplicația de acasă)**: manualul de acasă, separat (`art-familie.js`, din v128; din v135 nu mai e în manualul școlii)
    - Contul de familie și primul copil; PIN-ul părintelui
    - Timpul pe zi și ora de culcare
    - Setările copilului (jocul în direct cu prietenii, 🎤 Repetarea la microfon)
@@ -127,6 +127,18 @@ aplicația.”
 
 ## Unde stau articolele (sursa unică)
 
+**Trei manuale separate, după unde e omul** (cerut de Flavian pe 27.12.2026, din v135): nu un manual enorm cu tot.
+
+| Manualul | Unde îl vede omul | Fișierele | Kooli |
+|---|---|---|---|
+| Școala | pagina „📘 Manualul aplicației” și „❔ Cum fac?” din portalul școlii | `art-scoala.js`, `art-clasa.js`, `art-elevi.js`, `art-birou.js` (prin `index.js`) | la școală știe doar manualul școlii |
+| Acasă | „📘 Ajutor” în zona părintelui, „📘 Cum încep?” pe ecranul de intrare (`public/js/ajutor-familie.js`) | `art-familie.js` | părintele primește doar manualul de acasă |
+| Grădinița | „❔ Cum fac?” în portalul grădiniței (`/gradinita/ajutor`) | `art-gradinita.js` | (Kooli nu e încă în portalul grădiniței) |
+
+Vizitatorul fără cont (pagina de start) îl întreabă pe Kooli despre școală sau despre acasă, deci Kooli are acolo
+manualele școlii și de acasă. `server/manual.js`: `articole(produs)`, `cauta(…, { produs })`, `caCunostinte(produs)`, cu
+`produs` = `scoala` (implicit), `familie` sau `gradinita`. `index.js` (manualul școlii) nu importă celelalte două: testul verifică.
+
 Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 | Fișier | Capitol |
@@ -134,9 +146,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 | `art-scoala.js` | Primii pași și școala (director, profesori) |
 | `art-clasa.js` | La clasă: lecții, jocuri, unelte |
 | `art-elevi.js` | Elevii: evaluare, teme, ÎR, părinți, fișa elevului |
-| `art-familie.js` | Aplicația pentru acasă (părinți): roluri `['parinte']`, fără pagini din platformă |
+| `art-familie.js` | Manualul de acasă (părinți): roluri `['parinte']`, fără pagini din platformă |
 | `art-birou.js` | Biroul școlii: pontaj (și semnarea lui), plata cu ora, ALOP și CFP, bugetul și CAB, plățile OPME, Forexebug, salariile EduSAL, rapoartele, documentele proiectului și ale biroului |
-| `art-gradinita.js` | Portalul grădiniței (director, educatoare, secretariat, contabilitate) și pagina părinților de la grădiniță. Nu e în manualul școlii și nici în Kooli: se deschide din portal, cu **❔ Cum fac?** (v135) |
+| `art-gradinita.js` | Portalul grădiniței (director, educatoare, secretariat, contabilitate) și pagina părinților de la grădiniță. Manualul grădiniței: se deschide din portal, cu **❔ Cum fac?** (v135) |
 
 - Fiecare articol are: `id`, `titlu` (o întrebare), `roluri`, `pagini` (rutele din `public/js/app.js` unde apare la
   „❔ Cum fac?”), `cuvinte` (sinonime pentru căutare), `pasi` și `note`. Butoanele se scriu **îngroșat**, cu „…”.
@@ -217,6 +229,10 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v135 (nepublicată)
+- **📘 Trei manuale separate: școala, acasă, grădinița** (cerut de Flavian pe 27.12). Manualul școlii nu mai are capitolul
+  „Aplicația pentru acasă (părinți)”: părinții au manualul lor în aplicația pentru acasă („📘 Ajutor”, „📘 Cum încep?”), iar
+  grădinițele în portalul lor („❔ Cum fac?”). Kooli răspunde din manualul locului: la școală din cel al școlii, părintelui din
+  cel de acasă. La școală, un articol nou spune unde găsesc părinții ajutorul (`elevi-ajutor-parinti`).
 - **📈 Statistici de utilizare în panoul platformei** (cerut de Flavian pe 27.12): pagina nouă „📈 Statistici de utilizare” din
   meniul Platformă (doar echipa). Pentru fiecare produs (școala, aplicația de acasă, Acasă 3–6 ani, portalul grădiniței):
   câte conturi diferite l-au folosit, graficul pe zile și secțiunile cele mai deschise, cu persoanele unice (aceeași persoană în

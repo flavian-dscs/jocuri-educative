@@ -51,11 +51,39 @@ test('fiecare pagină din meniu are cel puțin un articol', () => {
   assert.deepEqual(lipsa, [], `pagini din meniu fără articol în manual: ${lipsa.join(', ')}`);
 });
 
-test('capitolul pentru părinți: articolele aplicației de acasă, butoanele ca pe ecran, ajutorul din zona părintelui', () => {
+test('trei manuale separate: școala, acasă, grădinița; niciunul nu le conține pe celelalte (Flavian, 27.12)', () => {
   const idx = fs.readFileSync(path.join(__dirname, '..', 'public', 'js', 'manual', 'index.js'), 'utf8');
-  assert.match(idx, /import familie from '\.\/art-familie\.js'/);
-  assert.match(idx, /id: 'familie', titlu: 'Aplicația pentru acasă \(părinți\)'/);
-  const ale = manual.articole().filter((a) => a.id.startsWith('familie-'));
+  assert.ok(!/art-familie|art-gradinita/.test(idx), 'manualul școlii nu încarcă manualele de acasă și de la grădiniță');
+  const scoala = manual.articole('scoala');
+  const familie = manual.articole('familie');
+  const gradinita = manual.articole('gradinita');
+  assert.ok(!scoala.some((a) => a.id.startsWith('familie-') || a.id.startsWith('gradinita-')));
+  assert.ok(familie.length >= 10 && familie.every((a) => a.id.startsWith('familie-')));
+  assert.ok(gradinita.length >= 5 && gradinita.every((a) => a.id.startsWith('gradinita-')));
+  assert.deepEqual(manual.articole(), scoala, 'implicit: manualul școlii');
+  // fiecare manual: articole complete, id-uri unice în toate trei
+  const ids = new Set();
+  for (const x of [...scoala, ...familie, ...gradinita]) {
+    assert.ok(!ids.has(x.id), `id dublu: ${x.id}`);
+    ids.add(x.id);
+    assert.ok(/\?$/.test(x.titlu) && x.pasi.length + x.note.length > 0, x.id);
+  }
+  // căutarea rămâne în manualul cerut
+  assert.ok(manual.cauta('PIN-ul părintelui', 3, { produs: 'familie' }).every((r) => r.articol.id.startsWith('familie-')));
+  assert.ok(manual.cauta('PIN-ul părintelui', 3).every((r) => !r.articol.id.startsWith('familie-')));
+  // Kooli: școala știe manualul școlii, părintele pe al lui; vizitatorul (încă fără cont) pe amândouă
+  const asistent = require('../server/asistent');
+  const k = (p) => asistent.cunostinte(p).tot;
+  assert.ok(k('scoala').includes('# Manualul aplicației (pentru școli)') && !k('scoala').includes('pentru acasă (părinți)'));
+  assert.ok(k('familie').includes('pentru acasă (părinți)') && !k('familie').includes('(pentru școli)'));
+  assert.ok(k('vizitator').includes('(pentru școli)') && k('vizitator').includes('pentru acasă (părinți)'));
+  assert.ok(!k('vizitator').includes('Portalul grădiniței'));
+  // la școală, un articol spune unde e ajutorul părinților
+  assert.ok(scoala.some((a) => a.id === 'elevi-ajutor-parinti'));
+});
+
+test('manualul de acasă: articolele aplicației pentru acasă, butoanele ca pe ecran, ajutorul din zona părintelui', () => {
+  const ale = manual.articole('familie');
   assert.ok(ale.length >= 10, `doar ${ale.length} articole pentru părinți`);
   for (const a of ale) {
     assert.deepEqual(a.roluri, ['parinte'], `${a.id}: e doar pentru părinți`);
