@@ -13,7 +13,7 @@ const B = AS ? '/after-school' : '/gradinita'; // și pagina, și rutele serveru
 const CHEIE = AS ? 'je:after-school' : 'je:gradinita';
 /** Textele noastre (nu datele oamenilor) cu cuvintele after-school-ului. */
 const t = (x) => (AS ? CUVINTE.reduce((s, [a, b]) => s.split(a).join(b), String(x)) : x);
-const MODULE = { hrana: !AS, birou: !AS, seara: !AS, varsta: !AS, clasa: AS, nivel: !AS, aviz: !AS, preluare: AS, teme: AS }; // aviz: avizul epidemiologic (grădinița)
+const MODULE = { hrana: !AS, birou: !AS, seara: true, varsta: !AS, clasa: AS, nivel: !AS, aviz: !AS, preluare: AS, teme: AS }; // aviz: avizul epidemiologic (grădinița)
 
 const app = document.getElementById('app');
 const stare = { eu: null, org: null, info: null };
@@ -682,8 +682,8 @@ async function filaSeara(loc, g, _d, zi = stare.info.zi) {
   const poate = r.poate_scrie;
 
   const fZi = h('form', { class: 'g-form' },
-    h('label', {}, 'Tema zilei', h('input', { name: 'tema', maxLength: 120, value: r.zi_grupei.tema, placeholder: 'De exemplu: Animalele iarna', disabled: !poate })),
-    h('label', {}, 'Ce am făcut azi la grupă', h('textarea', { name: 'activitati', rows: 2, maxLength: 1000, placeholder: 'De exemplu: am citit povestea „Mănușa”, am desenat urme în zăpadă, am cântat „Iarna pe uliță”.', disabled: !poate }, r.zi_grupei.activitati)),
+    h('label', {}, AS ? 'Activitatea zilei, după teme' : 'Tema zilei', h('input', { name: 'tema', maxLength: 120, value: r.zi_grupei.tema, placeholder: AS ? 'De exemplu: atelier de robotică' : 'De exemplu: Animalele iarna', disabled: !poate })),
+    h('label', {}, AS ? 'Ce am mai făcut azi' : 'Ce am făcut azi la grupă', h('textarea', { name: 'activitati', rows: 2, maxLength: 1000, placeholder: AS ? 'De exemplu: am jucat șah în perechi, am citit o poveste, am ieșit în curte.' : 'De exemplu: am citit povestea „Mănușa”, am desenat urme în zăpadă, am cântat „Iarna pe uliță”.', disabled: !poate }, r.zi_grupei.activitati)),
     poate ? h('button', { class: 'g-btn alb', type: 'submit' }, '💾 Salvează ziua grupei') : null);
   fZi.onsubmit = async (e) => {
     e.preventDefault();
@@ -702,7 +702,7 @@ async function filaSeara(loc, g, _d, zi = stare.info.zi) {
     const comuta = (camp) => (k, el) => { v[camp] = v[camp] === k ? null : k; el.parentElement.querySelectorAll('.g-chip').forEach((b) => { const a = b === el && v[camp] === k; b.classList.toggle('activ', a); b.setAttribute('aria-pressed', a ? 'true' : 'false'); }); };
     const tText = h('textarea', { rows: 4, maxLength: 1500, 'aria-label': `Raportul pentru familia lui ${c.prenume}`, placeholder: 'Câteva rânduri pentru părinți. Apăsați „✨ Scrie propunerea” sau scrieți dumneavoastră.', disabled: !poate, oninput: (e) => { v.text = e.target.value; } }, v.text);
     const tI = [0, 1].map((i) => h('input', { maxLength: 200, value: v.intrebari[i], 'aria-label': `Întrebarea ${i + 1} pentru drum`, disabled: !poate, oninput: (e) => { v.intrebari[i] = e.target.value; } }));
-    const tJoc = h('textarea', { rows: 2, maxLength: 600, 'aria-label': 'Jocul de 5 minute pentru acasă', disabled: !poate, oninput: (e) => { v.joc = e.target.value; } }, v.joc);
+    const tJoc = h('textarea', { rows: 2, maxLength: 600, 'aria-label': AS ? 'Seara, 10 minute acasă' : 'Jocul de 5 minute pentru acasă', disabled: !poate, oninput: (e) => { v.joc = e.target.value; } }, v.joc);
     const date = () => ({ zi: r.zi, stare: v.stare || '', masa: v.masa || '', somn: v.somn || '', bife: [...v.bife], nota: v.nota, text: v.text, intrebari: v.intrebari, joc: v.joc, ai: v.ai });
     const salveaza = async (trimite) => {
       try {
@@ -732,15 +732,16 @@ async function filaSeara(loc, g, _d, zi = stare.info.zi) {
     return h('details', { class: 'g-seara-copil' },
       h('summary', {}, h('b', {}, numeCopil(c)), c.prezent === false ? h('span', { class: 'g-mic' }, ' · absent azi') : null, h('span', { class: 'g-spatiu' }), eticheta),
       h('div', { class: 'g-form' },
+        c.teme ? h('p', { class: 'g-mic' }, h('b', {}, '📚 Temele: '), c.teme.length ? c.teme.map((x) => (x.materie === 'toate' ? 'nu a avut teme' : `${x.materie_text} (${x.stare_text.replace(/^\S+ /, '').toLowerCase()}${x.ajutor ? `, ${x.ajutor_text.toLowerCase()}` : ''})`)).join(' · ') : 'nenotate încă (fila „📚 Temele”); intră singure în propunere.') : null,
         alegeri('Cum a fost', o.stari, v.stare, comuta('stare')),
         alegeri('Masa de prânz', o.masa, v.masa, comuta('masa')),
         r.are_somn ? alegeri('Somnul', o.somn, v.somn, comuta('somn')) : null,
         h('fieldset', { class: 'g-alegeri' }, h('legend', {}, 'Azi'), ...Object.entries(o.bife).map(([k, b]) => h('button', { type: 'button', class: `g-chip ${v.bife.has(k) ? 'activ' : ''}`, 'aria-pressed': v.bife.has(k) ? 'true' : 'false', disabled: !poate, onclick: (e) => { v.bife.has(k) ? v.bife.delete(k) : v.bife.add(k); e.currentTarget.classList.toggle('activ', v.bife.has(k)); e.currentTarget.setAttribute('aria-pressed', v.bife.has(k) ? 'true' : 'false'); } }, `${b.ic} ${b.nume}`))),
-        h('label', {}, 'Notița dumneavoastră (opțional)', h('input', { maxLength: 600, value: v.nota, placeholder: 'De exemplu: a construit cel mai înalt turn din cuburi', disabled: !poate, oninput: (e) => { v.nota = e.target.value; } })),
+        h('label', {}, 'Notița dumneavoastră (opțional)', h('input', { maxLength: 600, value: v.nota, placeholder: AS ? 'De exemplu: a rezolvat fără ajutor problema cea mai grea' : 'De exemplu: a construit cel mai înalt turn din cuburi', disabled: !poate, oninput: (e) => { v.nota = e.target.value; } })),
         poate ? h('div', { class: 'g-rand' }, btn(r.ai ? '✨ Scrie propunerea' : '✨ Fă o propunere', propune, 'alb')) : null,
         h('label', {}, 'Pentru părinți (3–5 rânduri)', tText),
         h('label', {}, '❓ Două întrebări pentru drumul spre casă', tI[0], tI[1]),
-        h('label', {}, '🎲 Un joc de 5 minute pentru acasă', tJoc),
+        h('label', {}, AS ? '🏡 Seara, 10 minute acasă' : '🎲 Un joc de 5 minute pentru acasă', tJoc),
         err,
         poate ? h('div', { class: 'g-rand' }, btn('💾 Salvează', () => salveaza(false), 'alb'), btn('📤 Trimite familiei', () => salveaza(true))) : null));
   };
@@ -749,7 +750,9 @@ async function filaSeara(loc, g, _d, zi = stare.info.zi) {
   pune(loc,
     card(null,
       h('div', { class: 'g-rand' }, btn('◀', () => filaSeara(loc, g, _d, ziPlus(r.zi, -1)), 'alb mic'), h('b', {}, data(r.zi)), r.zi < r.azi ? btn('▶', () => filaSeara(loc, g, _d, ziPlus(r.zi, 1)), 'alb mic') : null),
-      h('p', { class: 'g-mic' }, r.ai
+      h('p', { class: 'g-mic' }, AS ? (r.ai
+        ? 'Scrieți activitatea zilei, bifați la fiecare copil cum a fost (temele notate la „📚 Temele” intră singure), apoi „✨ Scrie propunerea”: AI-ul propune câteva rânduri, două întrebări pentru drum și ceva de 10 minute pentru acasă. Numele copiilor nu pleacă la AI. Citiți și schimbați înainte să trimiteți: nimic nu pleacă singur.'
+        : 'Scrieți activitatea zilei, bifați la fiecare copil cum a fost (temele notate la „📚 Temele” intră singure), apoi „✨ Fă o propunere”: aplicația pune temele și bifele în câteva rânduri. Citiți și schimbați înainte să trimiteți: nimic nu pleacă singur.') : r.ai
         ? 'Scrieți tema și ce ați făcut azi, bifați la fiecare copil cum a fost, apoi „✨ Scrie propunerea”: AI-ul propune câteva rânduri, două întrebări pentru drum și un joc de acasă. Numele copiilor nu pleacă la AI. Citiți și schimbați înainte să trimiteți: nimic nu pleacă singur.'
         : 'Scrieți tema și ce ați făcut azi, bifați la fiecare copil cum a fost, apoi „✨ Fă o propunere”: aplicația pune bifele în câteva rânduri. Citiți și schimbați înainte să trimiteți: nimic nu pleacă singur.'),
       fZi, sus),

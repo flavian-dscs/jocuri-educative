@@ -102,6 +102,26 @@ export default [
     ],
   },
   {
+    id: 'after-school-seara',
+    titlu: 'Cum trimit familiei raportul de seară?',
+    roluri: ['profesor', 'director'],
+    pagini: [],
+    cuvinte: 'raport seara raportul zilei parinti ce a facut azi teme intrebari drum acasa 10 minute acasa ai propunere bife trimite',
+    pasi: [
+      'Deschideți grupa și fila **🌙 Raportul de seară**.',
+      'Sus, scrieți activitatea zilei, după teme (de exemplu „Atelier de șah”), și ce ați mai făcut, apoi **💾 Salvează ziua grupei**.',
+      'Deschideți copilul și bifați cum a fost: starea, prânzul și ce s-a întâmplat azi (a lucrat concentrat, a citit cu plăcere, a avut nevoie de încurajare…).',
+      'Apăsați **✨ Scrie propunerea**: apar câteva rânduri pentru părinți, două întrebări pentru drumul spre casă și „Seara, 10 minute acasă”.',
+      'Citiți, schimbați ce nu se potrivește, apoi **📤 Trimite familiei** (sau, la final, **📤 Trimite toate rapoartele gata**).',
+    ],
+    note: [
+      'Temele notate la „📚 Temele” intră singure în propunere: notați-le întâi.',
+      'Numele copiilor nu pleacă la AI, iar nimic nu se trimite singur: raportul pleacă doar după ce apăsați „Trimite”.',
+      'Raportul nu dă note și nu compară copiii. Bifele mai grele (de exemplu „s-a grăbit la teme”) ajung în text spuse blând, dar nu apar ca etichete pe pagina familiei.',
+      'Se poate scrie pentru azi sau pentru cele 7 zile de dinainte. Dacă schimbați un raport trimis, apare „Schimbat după trimitere”: trimiteți-l din nou.',
+    ],
+  },
+  {
     id: 'after-school-anunturi-cereri',
     titlu: 'Cum trimit anunțuri părinților și cum răspund la cererile lor?',
     roluri: ['profesor', 'director', 'secretariat'],
@@ -157,7 +177,7 @@ export default [
     titlu: 'Ce găsesc pe pagina de la after-school a copilului meu?',
     roluri: ['parinte'],
     pagini: [],
-    cuvinte: 'parinte after school pagina anunturi meniu absenta invoire cine il ia azi animator cerere sosit plecat ora lista teme',
+    cuvinte: 'parinte after school pagina anunturi meniu absenta invoire cine il ia azi animator cerere sosit plecat ora lista teme raport seara ziua de azi intrebari 10 minute acasa',
     pasi: [
       'Deschideți linkul primit de la after-school (sau scanați codul QR de pe bilet).',
       'La „📣 Anunțuri”, citiți anunțurile și apăsați **✓ Am citit**.',
@@ -168,6 +188,7 @@ export default [
       'Sus, la „🚪 Azi la after-school”, vedeți la ce oră a ajuns copilul azi, când a plecat și cu cine, și cine e pe lista celor care pot veni după el.',
       'Dacă vine altcineva după copil, trimiteți „Cine îl ia azi” cu numele și prenumele persoanei.',
       'La „📚 Temele de azi” vedeți ce teme a făcut copilul la after-school, ce a rămas pentru acasă și cât ajutor i-a trebuit.',
+      'Seara, la „🌙 Ziua de azi la after-school”, citiți câteva rânduri de la animator, două întrebări de pus copilului pe drum și ceva de făcut împreună 10 minute acasă.',
       'Mai jos e meniul săptămânii (prânzul și gustarea), cu alergenii fiecărei mese.',
       'Nu dați linkul mai departe: este doar pentru familia copilului.',
     ],

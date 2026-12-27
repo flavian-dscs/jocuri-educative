@@ -1,13 +1,14 @@
 'use strict';
 // 🎒 After-school-ul demo, pentru prezentări: două grupe cu copii inventați de la CP la clasa a IV-a (cu clasa și școala),
 // prezența ultimelor două săptămâni (cu orele de sosire și plecare și cine a venit după copil), lista persoanelor autorizate,
-// temele din ultimele zile, alergii, prânzul și gustarea, anunțuri și cereri de la părinți. Îl face (sau îi
+// temele din ultimele zile, raportul de seară de ieri, alergii, prânzul și gustarea, anunțuri și cereri de la părinți. Îl face (sau îi
 // reface datele) administratorul platformei, din portalul after-school-ului. Se deschide și cu comutatorul AFTER_SCHOOL
 // oprit (organizația are demo = 1). Numele de copii, de animatori și de școli sunt inventate.
 const crypto = require('node:crypto');
 const { one, run } = require('./db');
 const G = require('./gradinita');
 const A = require('./after-school'); // tabelele sosirii, plecării și temelor
+const S = require('./gradinita-seara'); // raportul de seară (același ca la grădiniță, cu temele)
 const { hashPassword } = require('./auth');
 
 const NUME_ORG = 'After-school demo „Ghiozdanul vesel”';
@@ -83,6 +84,18 @@ function refa(admin) {
         run('INSERT INTO gr_prezenta (copil_id, zi, prezent) VALUES (?, ?, 1) ON CONFLICT DO NOTHING', c.id, azi);
         run('INSERT INTO as_preluare (copil_id, zi, sosit_la, plecat_la, luat_de, autorizat, notat_de) VALUES (?, ?, ?, ?, ?, ?, ?)', c.id, azi, hh(755 + ci * 3), ci < 2 ? '15:40' : null, ci < 2 ? pers[0][0] : '', ci < 2 ? 1 : null, an.id);
       }
+    }
+    // 🌙 raportul de seară de ieri, trimis la primii trei copii prezenți (temele lor intră în text)
+    const ieri = zile[0];
+    const zg = { tema: 'Atelier de șah în perechi', activitati: 'Am citit o poveste și am ieșit în curte.' };
+    run('INSERT OR REPLACE INTO gr_seara_grupa (grupa_id, zi, tema, activitati) VALUES (?, ?, ?, ?)', grupa.id, ieri, zg.tema, zg.activitati);
+    const prezenti = copii.filter((c) => one('SELECT prezent FROM gr_prezenta WHERE copil_id = ? AND zi = ?', c.id, ieri)?.prezent === 1).slice(0, 3);
+    for (const [i, c] of prezenti.entries()) {
+      const v = { stare: i === 2 ? 'obosit' : 'vesel', masa: 'tot', somn: null, bife: i === 2 ? ['citit', 'pauza'] : ['concentrat', 'joaca'], nota: '' };
+      const x = S.sablonAS(grupa, c, v, zg, ieri);
+      run(`INSERT INTO gr_seara (org_id, grupa_id, copil_id, zi, stare, masa, bife, text, intrebari, joc, trimis_la, trimis_json)
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, datetime('now', '-14 hours'), ?)`, org.id, grupa.id, c.id, ieri, v.stare, v.masa, JSON.stringify(v.bife), x.text, JSON.stringify(x.intrebari), x.joc,
+      JSON.stringify({ stare: v.stare, masa: v.masa, somn: null, bife: v.bife, nota: '', text: x.text, intrebari: x.intrebari, joc: x.joc }));
     }
     for (const zi of zile) run('INSERT INTO gr_zi_notata (grupa_id, zi, notat_de) VALUES (?, ?, ?)', grupa.id, zi, an.id);
     const alergii = [['arahide,nuci', 'Alergie severă: are în ghiozdan tratamentul de urgență, după planul de la medic.'], ['lapte', 'Intoleranță la lactoză.']];

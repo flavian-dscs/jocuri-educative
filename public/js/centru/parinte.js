@@ -87,11 +87,11 @@ function cereri(d, cod, reia) {
 // 🌙 Raportul de seară: ce a făcut copilul azi, două întrebări pentru drum și un joc de 5 minute pentru acasă
 function zi1(r) {
   return h('div', { class: 'g-seara' },
-    r.tema ? h('p', { class: 'g-mic' }, `Tema zilei: ${r.tema}`) : null,
+    r.tema ? h('p', { class: 'g-mic' }, `${AS ? 'Activitatea zilei' : 'Tema zilei'}: ${r.tema}`) : null,
     h('p', { class: 'g-text' }, r.text),
     r.stare || r.masa || r.somn || r.bife.length ? h('div', { class: 'g-rand' }, ...[r.stare ? `${r.stare.ic} ${r.stare.nume}` : null, r.masa ? `🍽️ ${r.masa}` : null, r.somn ? `😴 ${r.somn}` : null, ...r.bife.map((b) => `${b.ic} ${b.nume}`)].filter(Boolean).map((t) => h('span', { class: 'g-eticheta' }, t))) : null,
-    r.intrebari.length ? h('div', {}, h('b', {}, '❓ Pe drum spre casă, întrebați-l:'), h('ul', { class: 'g-intrebari' }, ...r.intrebari.map((q) => h('li', {}, q)))) : null,
-    r.joc ? h('div', {}, h('b', {}, '🎲 Un joc de 5 minute acasă: '), r.joc) : null);
+    r.intrebari.length ? h('div', {}, h('b', {}, '❓ Pe drum spre casă, întrebați:'), h('ul', { class: 'g-intrebari' }, ...r.intrebari.map((q) => h('li', {}, q)))) : null,
+    r.joc ? h('div', {}, h('b', {}, AS ? '🏡 Seara, 10 minute acasă: ' : '🎲 Un joc de 5 minute acasă: '), r.joc) : null);
 }
 function seara(d, cod) {
   if (!d.seara?.length) return null;

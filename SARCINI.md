@@ -98,7 +98,10 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
   - [x] AS3. Temele pe copil: fila „📚 Temele”, materiile după clasă, gata/parțial/rămâne pentru acasă, ajutorul, nota pentru
     familie, „Nu are teme”; pe pagina părintelui „📚 Temele de azi”. Decizii luate de mine: fără note și fără comparații (nu e
     catalog); cardul copilului se face verde doar când toate temele sunt gata, altfel rămâne neutru (fără roșu pentru „parțial”).
-  - [ ] AS4. Raportul de seară after-school (temele + 10 minute acasă), cu Haiku.
+  - [x] AS4. Raportul de seară after-school: aceeași filă „🌙 Raportul de seară” ca la grădiniță, cu bifele after-school-ului
+    (concentrat la teme, a citit cu plăcere, s-a grăbit, a avut nevoie de o pauză…), temele notate intră singure în propunere,
+    două întrebări pentru drum și „🏡 Seara, 10 minute acasă” (activități fără ecran, separate pentru CP–II și III–IV). AI-ul e
+    modelul ieftin al centrelor; fără nume, fără note și comparații; animatorul citește și trimite. Fără cheie: șablon.
   - [ ] AS5. Puntea spre acasă: codul centrului → credite (reducere la abonamentul centrului).
 - [ ] C. Grădinița privată (setarea „privat”), D. jocurile „după teme” și codurile de la centru, E. situația lunară de plată.
 

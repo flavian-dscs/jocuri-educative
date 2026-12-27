@@ -345,13 +345,13 @@ router.get('/:orgId/grupe/:gid/seara', (req, res) => res.json(S.lista(req.user, 
 router.put('/:orgId/grupe/:gid/seara/zi', (req, res) => res.json({ zi_grupei: S.salveazaZiGrupei(req.user, req.gradinita, grupaSeara(req), req.body || {}) }));
 router.put('/:orgId/grupe/:gid/seara/copii/:cid', (req, res) => {
   const r = S.salveaza(req.user, req.gradinita, grupaSeara(req), req.params.cid, req.body || {});
-  if (req.body?.trimite) log(req.user.id, req.gradinita.id, 'grădiniță: raportul de seară trimis', { copii: 1 });
+  if (req.body?.trimite) log(req.user.id, req.gradinita.id, `${CE}: raportul de seară trimis`, { copii: 1 });
   res.json(r);
 });
 router.post('/:orgId/grupe/:gid/seara/copii/:cid/propune', async (req, res) => res.json(await S.propune(req.user, req.gradinita, grupaSeara(req), req.params.cid, req.body || {})));
 router.post('/:orgId/grupe/:gid/seara/trimite', (req, res) => {
   const n = S.trimiteTot(req.user, req.gradinita, grupaSeara(req), (req.body || {}).zi);
-  if (n) log(req.user.id, req.gradinita.id, 'grădiniță: raportul de seară trimis', { copii: n });
+  if (n) log(req.user.id, req.gradinita.id, `${CE}: raportul de seară trimis`, { copii: n });
   res.json({ trimise: n });
 });
 

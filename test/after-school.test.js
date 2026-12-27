@@ -15,6 +15,7 @@ const { one, run } = require('../server/db');
 const { hashPassword } = require('../server/auth');
 const G = require('../server/gradinita');
 const Produse = require('../server/produse');
+const AI = require('../server/ai-centre');
 
 const PUBLIC = path.join(__dirname, '..', 'public');
 const citeste = (f) => fs.readFileSync(path.join(PUBLIC, f), 'utf8');
@@ -209,6 +210,50 @@ test('portalul after-school-ului: comutatorul, rolurile, copiii cu clasa și șc
     r = await an('PUT', `${T}/${luca.id}`, { materie: 'romana', stare: 'sterge' });
     assert.deepEqual(r.body.teme, []);
 
+    // 🌙 raportul de seară: bifele after-school-ului, temele intră singure, „Seara, 10 minute acasă”, fără nume la AI
+    const S = `/api/after-school/${orgId}/grupe/${gid}/seara`;
+    r = await an('GET', S);
+    assert.equal(r.status, 200, r.text);
+    assert.ok(r.body.optiuni.bife.concentrat && !r.body.optiuni.bife.dor, 'bifele after-school-ului, nu ale grădiniței');
+    assert.equal(r.body.copii.find((c) => c.id === copil.id).teme.length, 2, 'temele de azi, lângă raport');
+    assert.equal((await an('PUT', `${S}/zi`, { tema: 'Atelier de șah', activitati: 'Am jucat în perechi.' })).status, 200);
+    assert.equal((await an('PUT', `${S}/copii/${copil.id}`, { bife: ['dor'], text: 'x' })).body.raport.bife.length, 0, 'bifa grădiniței nu trece');
+    AI.setClient(null);
+    const cheie = process.env.ANTHROPIC_API_KEY;
+    delete process.env.ANTHROPIC_API_KEY;
+    r = await an('POST', `${S}/copii/${copil.id}/propune`, { bife: ['concentrat', 'graba'] });
+    assert.equal(r.status, 200, r.text);
+    assert.equal(r.body.sursa, 'sablon');
+    assert.match(r.body.text, /Matematică/);
+    assert.match(r.body.text, /rămas de lucru pentru acasă/);
+    assert.match(r.body.text, /a lucrat concentrat/);
+    assert.match(r.body.text, /Atelier de șah/);
+    assert.match(r.body.intrebari[0], /rămas de făcut/);
+    assert.ok(r.body.joc.length > 40);
+    if (cheie) process.env.ANTHROPIC_API_KEY = cheie;
+    let cerere = null;
+    AI.setClient({ messages: { create: async (q) => {
+      cerere = q;
+      return { stop_reason: 'end_turn', content: [{ type: 'text', text: JSON.stringify({ text: '«COPILUL» a lucrat bine la matematică.', intrebari: ['Ce problemă a fost grea?', 'Ce ai jucat la șah?'], joc: 'Zece minute de citit cu «COPILUL».' }) }] };
+    } } });
+    r = await an('POST', `${S}/copii/${copil.id}/propune`, { bife: ['concentrat'], nota: 'Ana Popa l-a ajutat pe Luca.' });
+    assert.equal(r.body.sursa, 'ai');
+    assert.equal(cerere.model, 'claude-haiku-5-5');
+    const trimis = JSON.stringify(cerere);
+    assert.ok(!/Ana|Popa|Luca/.test(trimis), 'niciun nume la AI');
+    assert.match(trimis, /animator de after-school/);
+    assert.match(trimis, /Temele de azi: Matematică/);
+    assert.match(trimis, /clasa a III-a/);
+    assert.equal(r.body.text, 'Ana a lucrat bine la matematică.');
+    AI.setClient(null);
+    r = await an('PUT', `${S}/copii/${copil.id}`, { bife: ['concentrat', 'graba'], text: 'Ana a lucrat bine.', intrebari: ['Ce a fost greu?', 'Ce ai jucat?'], joc: 'Citiți împreună 10 minute.', trimite: true });
+    assert.equal(r.body.stare_raport, 'trimis');
+    r = await p('GET', `/api/after-school/p/${token}`);
+    assert.equal(r.body.seara.length, 1);
+    assert.deepEqual(r.body.seara[0].bife.map((b) => b.nume), ['a lucrat concentrat la teme'], 'doar bifele bune, cu numele after-school-ului');
+    assert.equal(r.body.seara[0].tema, 'Atelier de șah');
+    assert.notEqual((await ct('GET', S)).body?.poate_scrie, true, 'contabilitatea nu scrie rapoarte');
+
     // paginile
     for (const url of ['/after-school', '/after-school/grupa/3', `/after-school/p/${token}`]) {
       const pg = await p('GET', url);
@@ -232,6 +277,7 @@ test('portalul after-school-ului: comutatorul, rolurile, copiii cu clasa și șc
     assert.ok(one('SELECT COUNT(*) AS n FROM as_persoane p JOIN gr_copii c ON c.id = p.copil_id WHERE c.org_id = ?', demo).n >= 48, 'lista persoanelor la fiecare copil');
     assert.ok(one('SELECT COUNT(*) AS n FROM as_preluare p JOIN gr_copii c ON c.id = p.copil_id WHERE c.org_id = ? AND p.plecat_la IS NOT NULL', demo).n > 100, 'orele din zilele trecute');
     assert.ok(one('SELECT COUNT(*) AS n FROM as_teme t JOIN gr_copii c ON c.id = t.copil_id WHERE c.org_id = ?', demo).n > 50, 'temele din ultimele zile');
+    assert.equal(one('SELECT COUNT(*) AS n FROM gr_seara WHERE org_id = ? AND trimis_la IS NOT NULL', demo).n, 6, 'raportul de seară de ieri');
     assert.equal((await admin('POST', '/api/after-school/demo')).status, 200, 'se reface');
     assert.equal(one("SELECT COUNT(*) AS n FROM organizations WHERE type = 'after_school' AND demo = 1").n, 1);
   } finally {
