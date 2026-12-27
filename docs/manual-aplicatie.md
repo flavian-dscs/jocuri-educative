@@ -231,7 +231,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
-### v135 (nepublicată)
+### v135 (publicată pe 27.12.2026)
 - **📘 Trei manuale separate: școala, acasă, grădinița** (cerut de Flavian pe 27.12). Manualul școlii nu mai are capitolul
   „Aplicația pentru acasă (părinți)”: părinții au manualul lor în aplicația pentru acasă („📘 Ajutor”, „📘 Cum încep?”), iar
   grădinițele în portalul lor („❔ Cum fac?”). Kooli răspunde din manualul locului: la școală din cel al școlii, părintelui din
