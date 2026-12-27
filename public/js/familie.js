@@ -2063,7 +2063,7 @@ function cardPlan() {
       oferte,
     ];
   }
-  return card(h('h2', {}, '⭐ Planul dumneavoastră'), mesaj, ...continut);
+  return card(h('h2', { id: 'f-planul' }, '⭐ Planul dumneavoastră'), mesaj, ...continut);
 }
 
 /** Cardul „Notificări pe telefon”: pornirea pe acest telefon, mesaje după lecții și mementoul zilnic al copiilor. */
@@ -6833,11 +6833,44 @@ function avertismentTimp(c, ramas) {
   } catch {}
   bulaTimp('Mai ai timp de vreo 2 întrebări. Termină liniștit ce ai început! ⏳');
 }
+/**
+ * ⭐ Când s-au terminat minutele planului gratuit (cerut de Flavian, 27.12.2026): „Vrei să petreci mai mult timp în
+ * sKOOLplay?”. Doar dacă limita e a planului (nu pusă de părinte) și familia nu are Premium; o dată pe zi, pe copil.
+ * Copilul nu alege nimic singur: butonul deschide zona părinților (cu PIN), la cardul planului.
+ */
+function ferestraPremium(c) {
+  if (!c?.id || c.setari?.limita_min != null || EU?.parinte?.premium || document.querySelector('.f-descoperire')) return;
+  const cheie = `je:premium-gata:${c.id}`;
+  const azi = new Date().toLocaleDateString('en-CA');
+  try {
+    if (localStorage.getItem(cheie) === azi) return;
+    localStorage.setItem(cheie, azi);
+  } catch {}
+  const strat = h('div', { class: 'f-descoperire f-premium-gata', role: 'dialog', 'aria-label': 'Mai mult timp cu Premium' });
+  const inchide = () => strat.remove();
+  const minute = EU?.limita ? min(EU.limita) : 10;
+  strat.append(h('div', { class: 'f-descoperire-in' },
+    h('div', { class: 'f-descoperire-raze' }),
+    h('div', { class: 'ic' }, '⭐'),
+    h('h2', {}, 'Vrei să petreci mai mult timp în sKOOLplay?'),
+    h('p', {}, `Azi ai folosit cele ${minute} minute gratuite. Cu pachetul ⭐ Premium poți învăța și te poți juca cât vrei, în fiecare zi.`),
+    h('small', {}, 'Premium îl alege mama sau tata, în zona părinților.'),
+    h('div', { class: 'f-rand-btn' },
+      h('button', { class: 'btn-mare', onclick: () => (inchide(), cerePinDacaTrebuie(laPlanulFamiliei)) }, '👪 Da! Cheamă un părinte'),
+      h('button', { class: 'f-btn alb', onclick: inchide }, 'Nu acum'))));
+  document.body.append(strat);
+}
+/** Zona părinților, cu cardul „⭐ Planul dumneavoastră” adus în ecran. */
+async function laPlanulFamiliei() {
+  await zonaParinte();
+  setTimeout(() => document.getElementById('f-planul')?.scrollIntoView({ block: 'start', behavior: 'smooth' }), 250);
+}
 function gataPeAzi(c, mic) {
   if (c?.noapte && !mic) return ecranNoapte(c);
   // poate că tocmai a venit ora de culcare (în timpul unui joc): verificăm și, dacă da, arătăm „Noapte bună”
   if (c?.id && !mic) api(`/copii/${c.id}/noapte`).then((r) => { if (r.noapte) (c.noapte = r.noapte), ecranNoapte(c); }).catch(() => {});
-  // copilului nu-i cerem să-și convingă părinții să plătească (decizia lui Flavian, 26.12.2026): Premium apare doar în zona părintelui
+  // s-au terminat minutele planului gratuit: o fereastră cu Premium, o dată pe zi (decizia lui Flavian, 27.12.2026)
+  ferestraPremium(c);
   const continut = [
     h('div', { class: 'f-luna' }, '🌙'),
     h('h1', {}, 'Gata pe azi!'),
@@ -6865,6 +6898,7 @@ function oraRostita(t) {
 const kooliDoarme = (c) => imgEmotie(Kooli.personajKooli(c), 'doarme', 150);
 
 function ecranNoapte(c) {
+  document.querySelector('.f-premium-gata')?.remove(); // la ora de culcare nu mai propunem nimic
   const n = c.noapte;
   const ramase = Math.max(0, (n.max_povesti ?? 0) - (n.povesti ?? 0));
   const stele = h('div', { class: 'f-noapte-stele', 'aria-hidden': 'true' }, ...Array.from({ length: 14 }, (_, i) => h('span', { style: { left: `${(i * 37) % 100}%`, top: `${(i * 23) % 22}%`, animationDelay: `${(i % 5) * 0.6}s` } }, i % 3 ? '✦' : '⭐')));

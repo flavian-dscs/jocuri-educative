@@ -265,7 +265,10 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     `invitatii_pornite`, iar cardul perioadei gratuite spune că invitațiile sunt oprite). **Chatul copiilor**: text scurt
     filtrat de la clasa a II-a (înainte de la a III-a); CP și clasa I doar fraze și emoji (`chat.js` `modul`, confidențialitate,
     siguranță, zona părintelui). **Fără „Roagă-ți părinții… Premium”** pe ecranele copilului („Gata pe azi”, provocări, chat,
-    garderobă, fișe, mină); Premium doar la părinte. **Întrebări de clasa pregătitoare**: în formular „Clasa pregătitoare”, cu
+    garderobă, fișe, mină). În locul lui (Flavian, 27.12): când s-au terminat minutele planului gratuit, o fereastră o dată
+    pe zi, pe copil (`ferestraPremium` în `familie.js`): „Vrei să petreci mai mult timp în sKOOLplay?”, cu „👪 Da! Cheamă un
+    părinte” (zona părinților, cu PIN, la cardul planului `#f-planul`) și „Nu acum”. Nu apare dacă limita e pusă de părinte,
+    dacă familia are Premium sau la ora de culcare. **Întrebări de clasa pregătitoare**: în formular „Clasa pregătitoare”, cu
     lecțiile CP (`cp-…`); validarea primește clasa 0, iar tabela `questions` (CHECK 1–4 în bazele vechi) se reface singură la
     pornire, cu toate coloanele și indecșii; jocurile primesc întrebările de CP. **Cufărul treptat la lansare**: la prima
     pornire cu `CUFAR_TREPTAT=1` se ține minte cel mai mare id de copil (`setari.cufar_treptat_prag`); copiii de până atunci

@@ -23,7 +23,11 @@ Hotărâte de Flavian pe 26.12.2026 (făcute în v134, nepublicat):
   de la clasa a II-a și text scurt (cel mult 200 de caractere, filtrat), cu Premium și acordul părintelui, ca până acum.
   Trecut în confidențialitate, siguranță, zona părintelui și manual.
 - [x] **Mesajul către copil „Roagă-ți mama… Premium”** (Flavian: „DA”, scos): copilului nu i se mai cere nicăieri să-și roage
-  părinții pentru Premium (ecranul „Gata pe azi”, provocări, chat, garderobă, fișe, mină); Premium apare doar la părinte.
+  părinții pentru Premium (ecranul „Gata pe azi”, provocări, chat, garderobă, fișe, mină).
+  În locul lui (Flavian, 27.12: „când expiră cele 10 minute să primească un pop up… alege pachetul Premium”): o fereastră
+  o dată pe zi, când s-au terminat minutele planului gratuit, „Vrei să petreci mai mult timp în sKOOLplay?”; butonul cheamă
+  părintele în zona părinților (cu PIN), la cardul planului. Copilul nu poate cumpăra singur. Nu apare dacă limita e pusă
+  de părinte, dacă familia are Premium sau la ora de culcare.
 - [x] **Întrebări de clasa pregătitoare scrise de învățător** (Flavian: „DA NORMAL”): clasa pregătitoare e în formular, cu
   lecțiile CP; jocurile CP le primesc. Bazele vechi primesc regula nouă singure (tabela întrebărilor refăcută la pornire).
 - [x] **Cufărul treptat la lansare** (Flavian: „Da, rămâne așa”): la prima pornire cu `CUFAR_TREPTAT=1`, copiii care au deja

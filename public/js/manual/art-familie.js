@@ -103,7 +103,7 @@ export default [
       'Un cont nou primește singur primele 7 zile de Premium, fără card. După ele, contul trece pe planul gratuit dacă nu alegeți un abonament.',
       'Toate lecțiile, poveștile, Muzeul, Școala de șah și jocurile sunt și în planul gratuit, în limita de timp pe zi. Premium adaugă timp și câteva lucruri în plus (fișele, toate testele de antrenament pentru Evaluarea Națională, chatul cu prietenii, mai mulți bănuți pe zi din jocuri).',
       'Un singur abonament pentru toți copiii din familie. Fără reclame, în ambele planuri.',
-      'Copilului nu i se cere niciodată să vă roage pentru Premium: pe ecranul lui scrie doar că un lucru nu e deschis încă. Premium se vede și se alege doar în zona părinților.',
+      'Când copilul termină minutele planului gratuit, vede o dată pe zi întrebarea „Vrei să petreci mai mult timp în sKOOLplay?”. Butonul **„👪 Da! Cheamă un părinte”** deschide zona părinților (cu PIN-ul dumneavoastră), la **⭐ Planul dumneavoastră**; copilul nu poate alege singur. Fereastra nu apare dacă ați ales dumneavoastră timpul pe zi sau dacă aveți Premium.',
       'Până pornește plata online, butoanele de abonament scriu „În curând”.',
     ],
   },
