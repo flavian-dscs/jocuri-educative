@@ -16,8 +16,26 @@ export default [
     ],
     note: [
       'Educatoarele au pe prima pagină **⏱️ Pontajul meu**: își trec orele, iar secretariatul și directorul văd pontajul tuturor. Ele văd și plata cu ora, dacă au ore plătite așa.',
-      'Biroul e gândit pentru grădinițele cu personalitate juridică, care au contabilitatea lor. O grădiniță arondată unei școli are de obicei biroul la școala coordonatoare.',
+      'Biroul e gândit pentru grădinițele cu personalitate juridică, care au contabilitatea lor. O grădiniță arondată unei școli are de obicei biroul la școala coordonatoare: legați-o de școală (vedeți articolul despre școala coordonatoare). Oamenii școlii au atunci pe prima pagină **🗂️ Biroul școlii coordonatoare**.',
       'Datele biroului (registrul, plățile, salariile) sunt ale grădiniței: nu le vede nicio școală.',
+    ],
+  },
+  {
+    id: 'gradinita-scoala-coordonatoare',
+    titlu: 'Cum leg grădinița de școala coordonatoare (structură arondată)?',
+    roluri: ['director'],
+    pagini: [],
+    cuvinte: 'structura arondata scoala coordonatoare legatura cod de legare fara personalitate juridica secretariat contabilitate scoala',
+    pasi: [
+      'Pe prima pagină a portalului, la „🏫 Școala coordonatoare”, găsiți codul de legare (de forma GR-XXXX-XXXX).',
+      'Dați codul directorului școlii. El îl scrie în biroul școlii, la „🧸 Grădinițele-structură”, și apasă „🔗 Leagă grădinița”.',
+      'După legare, cardul arată numele școlii. Directorul, secretariatul și contabilitatea școlii intră în portalul grădiniței din contul lor, cu același rol: grupele și copiii, prezența, porțiile și hrana pe lună.',
+    ],
+    note: [
+      'Codul merge o singură dată. Dacă l-ați dat cui nu trebuia, apăsați **Fă alt cod**: cel vechi nu mai merge.',
+      'Profesorii școlii nu văd grădinița. Educatoarele rămân în contul lor, ca până acum.',
+      'Legătura o desfaceți oricând cu **Desface legătura** (sau o desface directorul școlii). Datele grădiniței rămân; oamenii școlii nu mai intră.',
+      'O grădiniță cu personalitate juridică nu are nevoie de legătură: are biroul ei.',
     ],
   },
   {

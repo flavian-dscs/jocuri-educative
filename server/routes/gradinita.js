@@ -14,6 +14,7 @@ const H = require('../gradinita-hrana');
 const S = require('../gradinita-seara');
 const CC = require('../centru-cod'); // 🎒➜🏠 codul centrului și familiile conectate
 const A = require('../after-school');
+const ST = require('../structuri'); // 🏫 grădinița-structură și școala coordonatoare
 
 function faRuter(tip = 'gradinita') {
 const AS = tip === 'after_school';
@@ -85,12 +86,29 @@ router.get('/:orgId', (req, res) => {
     prezenti_azi: one('SELECT COUNT(*) AS n FROM gr_prezenta p JOIN gr_copii c ON c.id = p.copil_id WHERE c.grupa_id = ? AND c.activ = 1 AND p.zi = ? AND p.prezent = 1', x.id, zi).n,
   }));
   res.json({
-    gradinita: { id: g.id, name: g.name, city: g.city, demo: !!g.demo, role: g.role, eticheta: ET[g.role] || g.role, tip }, clase: AS ? G.CLASE : undefined,
+    gradinita: { id: g.id, name: g.name, city: g.city, demo: !!g.demo, role: g.role, eticheta: ET[g.role] || g.role, tip, scoala: AS ? null : ST.scoalaDe(g.id), prin_scoala: g.prin_scoala || null }, clase: AS ? G.CLASE : undefined,
     poate: { grupe: G.eAdmin(g), personal: G.eConducere(g), meniu: G.eAdmin(g), anunt_toata: G.eConducere(g), prezenta_luna: G.eAdmin(g) || g.role === 'contabilitate' || g.role === 'profesor' },
     zi, grupe, niveluri: AS ? { combinata: 'Grupa after-school' } : G.NIVELURI, programe: AS ? {} : G.PROGRAME, alergeni: G.ALERGENI, mese: AS ? MESE_AS : G.MESE, motive: G.MOTIVE, tipuri: G.tipuriPentru(tip), stari: G.STARI, zile_aviz: G.ZILE_AVIZ,
     toate_grupele: G.eAdmin(g) || g.role === 'contabilitate' ? all('SELECT id, nume FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY nume', g.id) : undefined,
   });
 });
+
+// ---------------------------------------------------------------- 🏫 școala coordonatoare (doar grădinița, directorul ei)
+if (!AS) {
+  router.get('/:orgId/scoala', (req, res) => {
+    doarConducere(req.gradinita);
+    res.json(ST.pentruGradinita(req.gradinita));
+  });
+  router.post('/:orgId/scoala/cod-nou', (req, res) => {
+    doarConducere(req.gradinita);
+    if (ST.scoalaDe(req.gradinita.id)) throw new HttpError(409, 'Grădinița este deja legată de o școală.');
+    res.json({ cod: ST.codLegare(req.gradinita.id, true) });
+  });
+  router.delete('/:orgId/scoala', (req, res) => {
+    doarConducere(req.gradinita);
+    res.json(ST.desface(req.user, req.gradinita.id));
+  });
+}
 
 // ---------------------------------------------------------------- personalul (directorul): educatoare, secretariat, contabilitate
 const ROLURI_PERSONAL_GR = ['profesor', 'secretariat', 'contabilitate', 'director'];

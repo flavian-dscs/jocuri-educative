@@ -56,6 +56,36 @@ router.get('/:orgId', (req, res) => {
   });
 });
 
+// ---------- 🧸 Grădinițele-structură (server/structuri.js): le văd directorul, secretariatul și contabilitatea; le leagă directorul ----------
+function structuriScoala(req) {
+  const org = getOrg(req.params.orgId);
+  const role = orgRole(req.user, org.id);
+  if (!['superadmin', ...require('../structuri').ROLURI_SCOALA].includes(role)) throw new HttpError(403, 'Grădinițele-structură le văd directorul, secretariatul și contabilitatea școlii.');
+  if (org.type !== 'scoala') throw new HttpError(400, 'Doar o școală are grădinițe-structură.');
+  return { org, role };
+}
+router.get('/:orgId/structuri', (req, res) => {
+  const { org, role } = structuriScoala(req);
+  const ST = require('../structuri');
+  const structuri = ST.structurileScolii(org.id);
+  const deschis = require('../produse').pornit('gradinita') || !!org.demo || role === 'superadmin';
+  res.json({ deschis, structuri: deschis ? structuri : [], poate_lega: ['director', 'superadmin'].includes(role) });
+});
+router.post('/:orgId/structuri', (req, res) => {
+  const { org, role } = structuriScoala(req);
+  if (!['director', 'superadmin'].includes(role)) throw new HttpError(403, 'Grădinița o leagă directorul școlii.');
+  if (!require('../produse').pornit('gradinita') && !org.demo && role !== 'superadmin') throw new HttpError(403, 'Portalul grădiniței nu este deschis încă.');
+  res.status(201).json({ gradinita: require('../structuri').leaga(req.user, org, req.body?.cod) });
+});
+router.delete('/:orgId/structuri/:gradinitaId', (req, res) => {
+  const { org, role } = structuriScoala(req);
+  if (!['director', 'superadmin'].includes(role)) throw new HttpError(403, 'Legătura o desface directorul școlii.');
+  const ST = require('../structuri');
+  const gid = Number(req.params.gradinitaId);
+  if (ST.scoalaDe(gid)?.id !== org.id) throw new HttpError(404, 'Grădinița nu este legată de această școală.');
+  res.json(ST.desface(req.user, gid));
+});
+
 /** Setările școlii (doar directorul): ex. dacă elevii văd seriile colegilor la provocarea zilei. */
 router.put('/:orgId/setari', (req, res) => {
   const org = getOrg(req.params.orgId);

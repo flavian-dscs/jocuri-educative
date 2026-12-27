@@ -41,6 +41,7 @@ function educatoare(org, nume, i) {
 function refa(admin) {
   seed = 7;
   const org = organizatia();
+  require('./structuri').leagaDemo(org.id); // 🏫 structura școlii demo: directorul și secretariatul ei o văd din contul lor
   run('DELETE FROM gr_grupe WHERE org_id = ?', org.id);
   run('DELETE FROM gr_copii WHERE org_id = ?', org.id);
   run('DELETE FROM gr_anunturi WHERE org_id = ?', org.id);

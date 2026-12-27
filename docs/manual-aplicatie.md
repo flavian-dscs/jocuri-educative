@@ -243,6 +243,13 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   ora, ALOP și CFP, bugetul și CAB, OPME, Forexebug, EduSAL, rapoartele). Panoul arată copiii, grupele și educatoarele. Meniul
   arată doar biroul și „🧸 Portalul grădiniței” (fără clase, jocuri sau elevi). Educatoarele au **⏱️ Pontajul meu** (pontajul și
   plata cu ora). Articol nou în manualul grădiniței: `gradinita-biroul`.
+- **🏫 Grădinița-structură și școala coordonatoare**: directorul grădiniței are pe prima pagină „🏫 Școala coordonatoare”, cu un
+  cod de legare (GR-XXXX-XXXX, merge o singură dată, „Fă alt cod”). Directorul școlii îl scrie în „🗂️ Biroul școlii” →
+  „🧸 Grădinițele-structură” → „🔗 Leagă grădinița”. Apoi directorul, secretariatul și contabilitatea școlii intră în portalul
+  grădiniței din contul lor, cu același rol (grupele, prezența, porțiile, hrana pe lună), fără conturi noi; profesorii școlii nu.
+  În portal văd „🏫 Intrați din contul școlii coordonatoare” și „🗂️ Biroul școlii coordonatoare”. Legătura o desface oricare
+  director; demo doar cu demo (grădinița demo e structura școlii demo). Articole noi: `gradinita-scoala-coordonatoare`
+  (manualul grădiniței) și `birou-structuri-gradinita` (manualul biroului școlii).
 - **📈 Statistici de utilizare în panoul platformei** (cerut de Flavian pe 27.12): pagina nouă „📈 Statistici de utilizare” din
   meniul Platformă (doar echipa). Pentru fiecare produs (școala, aplicația de acasă, Acasă 3–6 ani, portalul grădiniței):
   câte conturi diferite l-au folosit, graficul pe zile și secțiunile cele mai deschise, cu persoanele unice (aceeași persoană în

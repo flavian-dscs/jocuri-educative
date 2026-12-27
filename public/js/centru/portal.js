@@ -110,6 +110,9 @@ async function porneste() {
     if (stare.eu.user.is_superadmin) return pagina(cardDemo());
     return pagina(card(t('🧸 În curând'), h('p', {}, t('Portalul grădiniței nu este deschis încă. Vă anunțăm când îl puteți folosi.'))));
   }
+  // 🏫 din biroul școlii coordonatoare: /gradinita?org=<id> deschide structura aleasă
+  const dinLink = Number(new URLSearchParams(location.search).get('org'));
+  if (dinLink) { localStorage.setItem(CHEIE, dinLink); history.replaceState(null, '', location.pathname); }
   const salvat = Number(localStorage.getItem(CHEIE));
   stare.org = deschise.find((o) => o.id === salvat) || deschise[0];
   await incarcaInfo();
@@ -163,6 +166,7 @@ function acasa() {
       ? h('label', { class: 'g-form g-alege' }, t('Grădinița'), h('select', { onchange: (e) => (localStorage.setItem(CHEIE, e.target.value), porneste()) }, multe.map((o) => h('option', { value: o.id, selected: o.id === stare.org.id }, o.name))))
       : null,
     info.gradinita.demo ? nota(t('🧪 Este grădinița demo: copiii, părinții și cererile sunt inventate.')) : null,
+    info.gradinita.prin_scoala ? nota(`🏫 Intrați din contul școlii coordonatoare (${info.gradinita.prin_scoala.name}), ca ${info.gradinita.eticheta.toLowerCase()}.`) : null,
     h('div', { class: 'g-scurtaturi' },
       link('🍽️ Meniul săptămânii', `${B}/meniu`),
       roleAdmin() ? link(t('🧩 Grupele și educatoarele'), `${B}/grupe`) : null,
@@ -183,6 +187,7 @@ function acasa() {
         : card('🧩 Nicio grupă încă', h('p', {}, roleAdmin() ? t('Începeți cu grupele: apăsați „🧩 Grupele și educatoarele”, faceți grupele și alegeți educatoarele. Apoi adăugați copiii, cu mâna sau din Excel.') : t('Directorul nu v-a trecut încă la o grupă. Când o face, grupa apare aici.'))),
     stare.info.poate.anunt_toata ? anuntToata() : null,
     AS && stare.info.poate.personal ? familiiAcasa() : null,
+    !AS && stare.info.poate.personal ? scoalaCoordonatoare() : null,
     stare.eu.user.is_superadmin ? cardDemo() : null,
   );
 }
@@ -210,9 +215,40 @@ function biroul() {
   const r = stare.info.gradinita.role;
   const baza = `/scoala/${stare.org.id}`;
   const a = (text, href) => h('a', { class: 'g-btn alb', href }, text);
+  const ps = stare.info.gradinita.prin_scoala; // structura: biroul e al școlii coordonatoare
+  if (ps) return [a('🗂️ Biroul școlii coordonatoare', `/scoala/${ps.id}/birou`)];
   if (['director', 'secretariat', 'contabilitate'].includes(r)) return [a('🗂️ Biroul și contabilitatea', `${baza}/birou`)];
   if (r === 'profesor') return [a('⏱️ Pontajul meu', `${baza}/pontaj`)];
   return [];
+}
+
+// 🏫 Școala coordonatoare (directorul grădiniței): codul de legare sau școala de care e legată structura
+function scoalaCoordonatoare() {
+  const loc = h('div', {}, h('p', { class: 'g-mic' }, 'Se încarcă…'));
+  const msg = h('div');
+  const c = card('🏫 Școala coordonatoare', loc, msg);
+  const deseneaza = (x) => {
+    if (x.scoala) {
+      return loc.replaceChildren(
+        h('p', {}, 'Grădinița este structură a școlii ', h('b', {}, x.scoala.name), '.'),
+        h('p', { class: 'g-mic' }, 'Directorul, secretariatul și contabilitatea școlii intră aici din contul lor, cu același rol: grupele, prezența, porțiile și hrana pe lună. Profesorii școlii nu văd nimic.'),
+        btn('Desface legătura', async (e) => {
+          if (!confirm(`Desfaceți legătura cu ${x.scoala.name}? Oamenii școlii nu mai intră în portalul grădiniței (datele grădiniței rămân).`)) return;
+          e.target.disabled = true;
+          try { await api.del(`${B}/${stare.org.id}/scoala`); await incarcaInfo(); acasa(); } catch (ex) { mesaj(msg, ex.message, false); e.target.disabled = false; }
+        }, 'alb'));
+    }
+    loc.replaceChildren(
+      h('p', {}, 'Grădinița este structură a unei școli (fără personalitate juridică)? Dați codul de mai jos directorului școlii. El îl scrie în biroul școlii, la „🧸 Grădinițele-structură”.'),
+      h('p', {}, 'Codul de legare: ', h('b', { class: 'g-cod' }, x.cod)),
+      h('p', { class: 'g-mic' }, 'După legare, directorul, secretariatul și contabilitatea școlii văd grădinița din contul lor, fără conturi noi. Codul merge o singură dată.'),
+      btn('Fă alt cod', async (e) => {
+        e.target.disabled = true;
+        try { deseneaza({ cod: (await api.post(`${B}/${stare.org.id}/scoala/cod-nou`)).cod }); } catch (ex) { mesaj(msg, ex.message, false); e.target.disabled = false; }
+      }, 'alb'));
+  };
+  api.get(`${B}/${stare.org.id}/scoala`).then(deseneaza).catch((e) => mesaj(loc, e.message, false));
+  return c;
 }
 
 function anuntToata() {

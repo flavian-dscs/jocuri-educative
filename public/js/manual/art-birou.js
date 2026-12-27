@@ -16,6 +16,25 @@ export default [
     ],
   },
   {
+    id: 'birou-structuri-gradinita',
+    titlu: 'Cum leg grădinițele arondate școlii (structurile) și cum le văd?',
+    roluri: ['director', 'secretariat', 'contabilitate'],
+    pagini: ['/scoala/:orgId/birou'],
+    cuvinte: 'gradinita structura arondata gradinite structura cod de legare portalul gradinitei hrana prezenta copii prescolar',
+    pasi: [
+      'Directorul grădiniței vă dă codul de legare (de forma GR-XXXX-XXXX), din portalul grădiniței, de la „🏫 Școala coordonatoare”.',
+      'Meniu → **🗂️ Biroul școlii** → **🏠 Panoul biroului**, la „🧸 Grădinițele-structură”.',
+      'Directorul școlii scrie codul și apasă „🔗 Leagă grădinița”.',
+      'Grădinița apare în listă, cu numărul de grupe și de copii. Apăsați „🧸 Deschide portalul” ca să intrați în ea.',
+    ],
+    note: [
+      'Directorul, secretariatul și contabilitatea școlii intră cu același rol: grupele și copiii, prezența, porțiile pentru mâine și hrana pe lună. Nu trebuie conturi noi.',
+      'Profesorii școlii nu văd grădinițele. Lista din birou nu arată nume de copii.',
+      'Legătura o desface directorul școlii („Desface”) sau directorul grădiniței. Datele grădiniței rămân.',
+      'Cardul apare doar cât portalul grădinițelor e deschis.',
+    ],
+  },
+  {
     id: 'birou-pagina',
     titlu: 'Ce găsesc în Biroul școlii?',
     roluri: ['director', 'secretariat', 'contabilitate', 'proiect'],

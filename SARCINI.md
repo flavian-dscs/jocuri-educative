@@ -85,8 +85,11 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
 - [x] **🌙 Raportul de seară la grădiniță** (v135): ziua grupei + bife la copil → propunere AI (Haiku 5.5, `CENTRE_AI_MODEL`)
   cu 3–5 rânduri, 2 întrebări pentru drum și un joc de 5 minute; educatoarea verifică și trimite; pagina părintelui.
   Motorul AI pentru centre e comun (`server/ai-centre.js`): îl folosește și after-school-ul.
-- [ ] A. Mai departe: legătura structură–școală coordonatoare.
-- [ ] B. After-school, pachetul 1 (în lucru, v135):
+- [x] A. Legătura structură–școală coordonatoare (v135): codul de legare din portalul grădiniței, legarea din biroul școlii,
+  directorul/secretariatul/contabilitatea școlii intră cu același rol. Decizii luate de mine: acordul ambelor părți (codul îl
+  dă grădinița, îl scrie directorul școlii); profesorii școlii nu primesc nimic; oricare director o desface; demo doar cu demo.
+  De confirmat cu un contabil: dacă biroul (registrul, ALOP etc.) al structurii trebuie ținut separat în același cont al școlii.
+- [x] B. After-school, pachetul 1 (v135, gata):
   - [x] AS1. Fundația: produsul `after_school` (comutator `AFTER_SCHOOL`, oprit pe live), pagina `/after-school`, portalul comun
     cu grădinița (`public/js/centru/`, cuvintele în `cuvinte.js`), copiii cu clasa și școala, prânzul și gustarea, manual separat,
     demo „Ghiozdanul vesel”. Decizii luate de mine: fără vârstă la after-school (doar clasa); grupele n-au nivel/program;

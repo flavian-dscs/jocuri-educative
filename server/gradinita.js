@@ -177,7 +177,12 @@ function gradiniteleMele(user, tip = 'gradinita') {
     `SELECT o.id, o.name, o.city, o.county, o.demo, m.role FROM org_members m JOIN organizations o ON o.id = m.org_id
      WHERE m.user_id = ? AND m.active = 1 AND o.active = 1 AND o.type = ? ORDER BY o.name`,
     user.id, t,
-  );
+  ).concat(t === 'gradinita' ? prinScoala(user) : []);
+}
+// 🏫 grădinița-structură: directorul, secretariatul și contabilitatea școlii coordonatoare intră din contul lor (server/structuri.js)
+function prinScoala(user) {
+  const directe = new Set(all('SELECT org_id FROM org_members WHERE user_id = ? AND active = 1', user.id).map((x) => x.org_id));
+  return require('./structuri').gradinitePrinScoala(user).filter((o) => !directe.has(o.id));
 }
 
 /** Grădinița cu acest id, dacă utilizatorul are acces la ea (altfel 404/403). */
@@ -187,6 +192,8 @@ function accesGradinita(user, orgId, tip = 'gradinita') {
   if (!o) throw new HttpError(404, t === 'after_school' ? 'After-school-ul nu există.' : 'Grădinița nu există.');
   if (user.is_superadmin) return { ...o, tip: t, role: 'director' };
   const m = one('SELECT role FROM org_members WHERE org_id = ? AND user_id = ? AND active = 1', orgId, user.id);
+  const ps = !m && t === 'gradinita' ? require('./structuri').rolPrinScoala(user, orgId) : null;
+  if (ps) return { ...o, tip: t, role: ps.role, prin_scoala: { id: ps.scoala_id, name: ps.scoala } };
   if (!m) throw new HttpError(403, t === 'after_school' ? 'Nu aveți acces la acest after-school.' : 'Nu aveți acces la această grădiniță.');
   return { ...o, tip: t, role: m.role };
 }
