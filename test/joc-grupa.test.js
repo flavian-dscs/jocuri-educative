@@ -68,7 +68,8 @@ test('🎲 jocul grupei: 36 de săptămâni, 5 zile × 8 întrebări, în forma 
 });
 
 test('🎲 jocul grupei: pe ecran (portal, „Arată copiilor”, manualul)', () => {
-  const portal = fs.readFileSync(path.join(__dirname, '..', 'public', 'js', 'centru', 'portal.js'), 'utf8');
+  // „🗓️ Anul grupei” e în an-grupa.js (încărcat la nevoie din portal.js)
+  const portal = ['portal.js', 'an-grupa.js'].map((f) => fs.readFileSync(path.join(__dirname, '..', 'public', 'js', 'centru', f), 'utf8')).join('\n');
   const arata = fs.readFileSync(path.join(__dirname, '..', 'public', 'js', 'centru', 'arata.js'), 'utf8');
   const joc = fs.readFileSync(path.join(__dirname, '..', 'public', 'js', 'centru', 'joc-grupa.js'), 'utf8');
   assert.ok((portal.match(/🎲 Jocul grupei/g) || []).length >= 3, 'în „Azi la grupă”, în programul săptămânii și în „Anul grupei”');

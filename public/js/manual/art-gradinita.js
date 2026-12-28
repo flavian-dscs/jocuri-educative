@@ -67,7 +67,7 @@ export default [
     cuvinte: 'gradinita portal incep primii pasi educatoare director grupa grupe cont intrare',
     pasi: [
       'Intrați la adresa portalului grădiniței (/gradinita) cu emailul și parola primite.',
-      'Paginile portalului sunt în meniul din stânga, la fel ca în platforma școlii: prima pagină, grupele, meniul săptămânii, programul, ideile, personalul, porțiile, hrana, biroul și contabilitatea (fiecare vede doar ce ține de rolul lui). Butonul **«** strânge meniul la iconițe; pe telefon îl deschideți cu **☰ Meniu**.',
+      'Paginile portalului sunt în meniul din stânga, la fel ca în platforma școlii: prima pagină, grupele, meniul săptămânii, programul, ideile, personalul, porțiile, hrana, biroul și contabilitatea (fiecare vede doar ce ține de rolul lui). Butonul **«** strânge meniul la iconițe; pe telefon îl deschideți cu **☰ Meniu** și se închide când alegeți o pagină, când atingeți partea întunecată din dreapta sau cu Esc.',
       'Directorul apasă în meniul din stânga **👥 Personalul** și invită educatoarele (și, dacă e cazul, secretariatul și contabilitatea): numele, emailul, rolul, apoi **✉️ Trimite invitația**.',
       'Directorul sau secretariatul apasă în meniul din stânga **🧩 Grupele și educatoarele** și face grupele: numele, nivelul (mică, mijlocie, mare sau combinată) și programul.',
       'La fiecare grupă bifați educatoarele (pot fi două sau mai multe). La „Ajutorul grupei” apăsați **+ Adaugă o persoană** pentru îngrijitoare, profesorul de sprijin sau alt ajutor: scrieți numele și alegeți rolul (nu au nevoie de cont). Apoi apăsați **+ Fă grupa**.',
@@ -77,6 +77,8 @@ export default [
     ],
     note: [
       'Parola și numele le schimbați la **Contul meu** (👤), jos în meniul din stânga.',
+      'Pe telefon, filele grupei (📋 Prezența, 🚪 Sosire și plecare, 👧 Copiii…) se derulează la stânga și la dreapta; fila deschisă se vede mereu. Pe telefon și pe tabletă butoanele sunt mai înalte, ca să le atingeți ușor cu degetul.',
+      'După ce salvați o grupă în **🧩 Grupele și educatoarele**, sus apare „✓ Am salvat grupa” (sau „✓ Am făcut grupa”, pentru una nouă).',
       'Contul grădiniței și al directorului îl face administratorul platformei. Un cont scos din **👥 Personalul** (butonul **Scoate**) nu mai poate intra; îl aduceți înapoi cu **Readu**.',
       'Părinții văd pe pagina lor „👥 Echipa grupei”: educatoarele și ajutorul grupei, cu numele și rolul. Îngrijitoarea și profesorul de sprijin nu intră în portal; schimbați echipa oricând din **🧩 Grupele și educatoarele**, apoi **💾 Salvează**.',
       'În portal, rolul „profesor” se numește „Educatoare”. Educatoarea vede doar grupele la care e trecută; directorul și secretariatul văd toată grădinița.',
@@ -203,7 +205,7 @@ export default [
     pasi: [
       'În meniul din stânga apăsați **🍽️ Meniul săptămânii**.',
       'Directorul sau secretariatul scrie felurile la fiecare masă și deschide „Alergeni…” ca să-i bifeze.',
-      'Apăsați **💾 Salvează meniul**. Cu **📋 Copiază din săptămâna trecută** completați zilele goale.',
+      'Apăsați **💾 Salvează meniul**: sub meniu apare „✓ Meniul e salvat”. Cu **📋 Copiază din săptămâna trecută** completați căsuțele goale (cele scrise deja nu se schimbă); meniul se salvează singur și vedeți câte mese s-au copiat, iar dacă nu e nimic de copiat, vi se spune.',
       'Alergiile unui copil le trece educatoarea grupei (sau directorul): fila **👧 Copiii**, butonul **⚠️ Alergii**, bifați alergenii, scrieți ce trebuie știut și apăsați **💾 Salvează**.',
     ],
     note: [
@@ -341,7 +343,7 @@ export default [
       'Doar administratorul platformei: deschideți grădinița demo. Jos, pe mijloc, apare bara 🎬 cu contul în care sunteți.',
       'Apăsați bara și alegeți contul: o educatoare (de exemplu cea de la grupa mică) sau, la grădinița-structură, directorul școlii coordonatoare. Intrați fără parolă și vedeți exact ce vede acel cont.',
       'La „Părinții” deschideți, într-o filă nouă, pagina părintelui unui copil din fiecare grupă.',
-      'Ca să refaceți datele de la capăt, apăsați **↻ Reîncarcă datele demo**. Ca să vă întoarceți în contul dumneavoastră, apăsați **Ieși din demo**.',
+      'Ca să refaceți datele de la capăt, apăsați **↻ Reîncarcă datele demo** (sau, pe prima pagină, **🔄 Refă datele demo**) și confirmați: ce s-a schimbat în timpul prezentării se pierde. Ca să vă întoarceți în contul dumneavoastră, apăsați **Ieși din demo**.',
     ],
     note: [
       'Copiii, părinții și educatoarele din demo sunt inventați. Sesiunea demo ține cel mult 12 ore.',
@@ -358,7 +360,7 @@ export default [
       'Sus scrieți tema zilei și, pe scurt, ce ați făcut la grupă, apoi apăsați **💾 Salvează ziua grupei**. Intră în raportul fiecărui copil.',
       'Deschideți un copil și atingeți ce se potrivește: cum a fost, masa, somnul și bifele zilei („s-a jucat frumos cu colegii”, „a încercat ceva nou”…). Dacă vreți, scrieți o notiță.',
       'Apăsați **✨ Scrie propunerea**: apar câteva rânduri pentru părinți, două întrebări pentru drumul spre casă și un joc de 5 minute pentru acasă.',
-      'Citiți și schimbați ce nu se potrivește. Apoi **📤 Trimite familiei**, sau **💾 Salvează** și la sfârșit **📤 Trimite toate rapoartele gata**.',
+      'Citiți și schimbați ce nu se potrivește. Apoi **📤 Trimite familiei**, sau **💾 Salvează** și la sfârșit **📤 Trimite toate rapoartele gata**: sus apare câte rapoarte au plecat.',
     ],
     note: [
       'Nimic nu pleacă singur: părinții văd doar ce ați trimis. Dacă schimbați după trimitere, raportul apare „Schimbat după trimitere”; trimiteți-l din nou ca familia să vadă varianta nouă.',
@@ -434,7 +436,7 @@ export default [
       'Sus, la „🌙 Ziua de azi la grădiniță”, citiți ce a făcut copilul, cele două întrebări de pus pe drum spre casă și jocul de 5 minute pentru acasă (când educatoarea a trimis raportul).',
       'La „📣 Anunțuri”, citiți anunțurile și apăsați **✓ Am citit**.',
       'La „✉️ Către educatoare”, alegeți ce vreți să trimiteți: anunț de absență, cerere de învoire, cine îl ia azi sau alt mesaj.',
-      'Completați și apăsați **📤 Trimite**. Răspunsul educatoarei apare sub cererea dumneavoastră.',
+      'Completați și apăsați **📤 Trimite**. Apare „✓ Am trimis”, iar cererea se vede la „Ce ați trimis”; răspunsul educatoarei apare sub ea.',
       'La „🚪 Azi la grădiniță” vedeți la ce oră a ajuns copilul azi, când a plecat și cu cine. Pentru a trece pe cineva pe lista celor care pot veni după copil, apăsați **+ Adaugă o persoană**, scrieți numele și prenumele, cine este și, dacă vreți, telefonul, apoi **+ Adaugă pe listă**.',
     ],
     note: [

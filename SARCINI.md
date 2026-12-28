@@ -29,6 +29,22 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [ ] Publicarea pe Render oprește site-ul ~3 minute (28.12, 11:48–11:51, v137). Cu disc atașat, Render nu poate porni
   noua versiune înainte s-o oprească pe cea veche: publicăm seara, când nu sunt copii la lecții.
 
+## 🧸 Portalul grădiniței, fiecare buton (Flavian, 28.12.2026: „testează toate butoanele și vezi ce putem optimiza”)
+- [x] Verificat de un agent, cu Playwright, pe telefon (390 px) și pe tabletă/proiector (1280 px): director (grădinița reală și
+  cea demo), secretariat, contabilitate, educatoare, educatoare fără grupă, pagina părintelui. Fără erori în pagină, fără cereri
+  eșuate, fără debordări orizontale, fără diacritice cu sedilă în loc de virgulă; fiecare pagină e gata în sub 0,2 s pe serverul local.
+- [x] Îndreptat (v138): meniul de pe telefon se închide atingând în afară sau cu Esc; fila deschisă a grupei se vede pe telefon;
+  ținte de 44 px pe ecranele tactile; mesaje după „Salvează meniul”, „Copiază din săptămâna trecută”, salvarea grupei, „Trimite
+  toate rapoartele gata” și după cererile părinților; confirmare la „🔄 Refă datele demo”; ziua României la „Arată copiilor” și
+  „Jocul grupei”; numele fișierului „Pentru Excel”; erorile de rețea afișate; „🗓️ Anul grupei” încărcat la nevoie (−8 KB la pornire).
+- [ ] **De hotărât (Flavian)**, propuneri neimplementate: pe pagina părintelui, butoanele „✉️ Către educatoare” (absență,
+  învoire, cine îl ia) mai sus, chiar sub titlu (acum sunt după anunțuri, la ~2 ecrane pe telefon); grupele în ordinea mică →
+  mijlocie → mare (acum alfabetic: „mare” e prima); eticheta „✉️ N cereri noi” de pe prima pagină să deschidă direct fila
+  Cereri; „Pagina lui Ana” / „Alergiile lui Ana” sună nefiresc la fete (ar trebui „Pagina Anei”): o formulă fără genitiv
+  („Pagina copilului: Ana”), la fel „Scoateți-l pe …” la o educatoare; bifa „Am terminat” și „✕” din „Anul grupei” fără
+  confirmare/anulare; serverul nu comprimă fișierele JS/CSS (portal.js pleacă întreg, ~120 KB): de verificat dacă Render le
+  comprimă, altfel compresie gzip/brotli în Express.
+
 ## 🎬 Grădinița demo ca școala demo (Flavian, 28.12.2026)
 - [x] Bara de jos: aleg educatoarea (grupa mică/mijlocie/mare), directorul școlii coordonatoare, părinții; reîncarc; ies.
 - [x] Educatoarea vede sus, la grupă, săptămâna în curs, „📖 Programul zilei” și „🖥️ Arată copiilor azi” (ideea zilei

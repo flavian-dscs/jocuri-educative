@@ -379,3 +379,11 @@ ul.g-persoane li { padding: 4px 0; border-bottom: 1px solid #eee; }
 .g-predare summary { cursor: pointer; }
 /* 💳 încasările after-school-ului: masa pe un rând (zile × preț = sumă) */
 .g-masa-luna, .g-nowrap { white-space: nowrap; }
+/* 👆 Pe ecranele atinse cu degetul (telefon, tabletă), butoanele și linkurile mici au cel puțin 44 px înălțime;
+   pe calculator și pe videoproiector rămân strânse. Între paragrafele unui card ajunge spațiul cardului. */
+.g-card > p { margin: 0; }
+@media (pointer: coarse) {
+  .g-btn.mic, .g-chip, .g-bifa, .g-bifa-act { min-height: 44px; }
+  .g-inapoi, .g-link-btn { display: inline-flex; align-items: center; min-height: 44px; }
+  .g-alergeni summary, .g-anunt summary, details.g-card > summary, .g-predare summary { padding-block: 12px; }
+}

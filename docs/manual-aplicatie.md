@@ -315,6 +315,20 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   arată doar pontajul. Ghidul școlii nu mai apare peste biroul grădiniței.
 - **Școala demo** se poate face și când există deja grădinița sau after-school-ul demo; reîncărcarea școlii demo nu le mai
   șterge, iar grădinița demo rămâne structura școlii demo.
+- **🧸 Portalul grădiniței, verificat buton cu buton** (agent, 28.12; telefon 390 px și tabletă/proiector 1280 px; director,
+  secretariat, contabilitate, educatoare, educatoare fără grupă, pagina părintelui). Ce s-a îndreptat: pe telefon, meniul deschis cu „☰ Meniu” se închide și atingând partea întunecată sau cu Esc (înainte se închidea doar alegând o pagină, iar atingerea apăsa butonul de dedesubt); fila deschisă
+  a grupei (de exemplu „🌙 Raportul de seară”) se vede mereu, nu mai rămâne ascunsă în dreapta; pe telefon și tabletă butoanele
+  mici, filtrele, „← Prima pagină” și „Șterge” au cel puțin 44 px, ca să se atingă ușor cu degetul; mai puțin spațiu gol între
+  paragrafele cardurilor (pagina părintelui e mai scurtă). **💾 Salvează meniul** spune acum „✓ Meniul e salvat”; **📋 Copiază din
+  săptămâna trecută** spune câte mese a copiat (sau că nu e nimic de copiat); după salvarea unei grupe apare „✓ Am salvat grupa”;
+  **📤 Trimite toate rapoartele gata** arată câte rapoarte au plecat (mesajul se pierdea). **🔄 Refă datele demo** de pe prima
+  pagină cere confirmare, ca bara demo. „🖥️ Arată copiilor azi” și „🎲 Jocul grupei” pornesc pe ziua de azi la grădiniță (ora
+  României), ca „☀️ Dimineața grupei”. Săptămâna dinainte și cea de după, jos în programul săptămânii, sunt butoane (nu mai sunt
+  roșii, ca „Șterge”). Pe pagina părintelui, după **📤 Trimite** apare „✓ Am trimis…” (înainte formularul doar dispărea). Data din raportul de seară și din porții începe cu literă mare. Fișierul „⬇️ Pentru Excel” de la „📅 Pe lună”
+  păstrează literele numelui grupei (fără diacritice: „Albinutele”, nu „Albinu-ele”). În fila Copiii, „fără alergii trecute” în
+  loc de o liniuță. Butoanele fără text (◀ ▶ ✏️ ↩︎ 🗑️) au nume pentru cititorul de ecran. Erorile de rețea la „♻️ Link nou”,
+  „A plecat din grădiniță”, „Șterge” (anunț, grupă) apar pe ecran, nu se pierd. „🗓️ Anul grupei” se încarcă la nevoie
+  (`an-grupa.js`): pornirea portalului are cu 8 KB mai puțin cod.
 
 ### v137 (publicată pe 28.12.2026)
 - **🧸 Portalul grădiniței arată ca platforma școlii** (cerut de Flavian pe 28.12: „același UI UX și într-o parte și în

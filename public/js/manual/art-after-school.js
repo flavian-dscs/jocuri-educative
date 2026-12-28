@@ -23,6 +23,7 @@ export default [
       'Rolurile din portal: Administrator, Animator, Recepție și Contabilitate. Animatorul vede doar grupele la care e trecut; administratorul și recepția văd tot after-school-ul.',
       'Despre copil păstrăm doar prenumele, numele, clasa și școala. Nu cerem și nu păstrăm CNP-ul, data nașterii sau adresa.',
       'Portalul after-school-ului e separat de școală: nu vede catalogul, notele sau temele date de învățătoare, iar școala nu vede nimic din after-school.',
+      'Pe telefon, filele grupei se derulează la stânga și la dreapta; fila deschisă se vede mereu. Pe telefon și pe tabletă butoanele sunt mai înalte, ca să le atingeți ușor cu degetul.',
     ],
   },
   {
@@ -173,7 +174,7 @@ export default [
       'Sus, scrieți activitatea zilei, după teme (de exemplu „Atelier de șah”), și ce ați mai făcut, apoi **💾 Salvează ziua grupei**.',
       'Deschideți copilul și bifați cum a fost: starea, prânzul și ce s-a întâmplat azi (a lucrat concentrat, a citit cu plăcere, a avut nevoie de încurajare…).',
       'Apăsați **✨ Scrie propunerea**: apar câteva rânduri pentru părinți, două întrebări pentru drumul spre casă și „Seara, 10 minute acasă”.',
-      'Citiți, schimbați ce nu se potrivește, apoi **📤 Trimite familiei** (sau, la final, **📤 Trimite toate rapoartele gata**).',
+      'Citiți, schimbați ce nu se potrivește, apoi **📤 Trimite familiei** (sau, la final, **📤 Trimite toate rapoartele gata**: sus apare câte rapoarte au plecat).',
     ],
     note: [
       'Temele notate la „📚 Temele” intră singure în propunere: notați-le întâi.',
@@ -208,7 +209,7 @@ export default [
     pasi: [
       'În meniul din stânga apăsați **🍽️ Meniul săptămânii**.',
       'Administratorul sau recepția scrie prânzul și gustarea fiecărei zile și deschide „Alergeni…” ca să-i bifeze.',
-      'Apăsați **💾 Salvează meniul**. Cu **📋 Copiază din săptămâna trecută** completați zilele goale.',
+      'Apăsați **💾 Salvează meniul**: sub meniu apare „✓ Meniul e salvat”. Cu **📋 Copiază din săptămâna trecută** completați căsuțele goale (cele scrise deja nu se schimbă); meniul se salvează singur și vedeți câte mese s-au copiat.',
       'Alergiile unui copil le trece animatorul grupei (sau administratorul): fila **👧 Copiii**, butonul **⚠️ Alergii**, bifați alergenii și apăsați **💾 Salvează**.',
     ],
     note: [
@@ -304,7 +305,7 @@ export default [
       'Deschideți linkul primit de la after-school (sau scanați codul QR de pe bilet).',
       'La „📣 Anunțuri”, citiți anunțurile și apăsați **✓ Am citit**.',
       'La „✉️ Către animator”, alegeți ce vreți să trimiteți: anunț de absență, cerere de învoire, cine îl ia azi sau alt mesaj.',
-      'Completați și apăsați **📤 Trimite**. Răspunsul apare sub cererea dumneavoastră.',
+      'Completați și apăsați **📤 Trimite**. Apare „✓ Am trimis”, iar cererea se vede la „Ce ați trimis”; răspunsul apare sub ea.',
     ],
     note: [
       'Sus, la „🚪 Azi la after-school”, vedeți la ce oră a ajuns copilul azi, când a plecat și cu cine, și cine e pe lista celor care pot veni după el.',

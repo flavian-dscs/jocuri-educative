@@ -20,7 +20,7 @@ const scurt = (zi) => { const d = new Date(`${zi}T12:00:00Z`); return `${d.getUT
 const azi = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(new Date());
 const card = (titlu, ...c) => h('section', { class: 'g-card' }, titlu ? h('h2', {}, titlu) : null, ...c.filter(Boolean));
 
-export async function parinte(app, cod) {
+export async function parinte(app, cod, trimis = null) {
   let d;
   try {
     d = await api.get(`${B}/p/${encodeURIComponent(cod)}`);
@@ -28,7 +28,7 @@ export async function parinte(app, cod) {
     app.replaceChildren(h('main', { class: 'g-pagina g-centru' }, card(tx('🧸 Pagina părinților'), h('p', { class: 'g-eroare', role: 'alert' }, e.message))));
     return;
   }
-  const reia = () => parinte(app, cod);
+  const reia = (ok) => parinte(app, cod, typeof ok === 'string' ? ok : null);
   const { copil } = d;
   const necitite = d.anunturi.filter((a) => !a.citit).length;
   app.replaceChildren(h('div', { class: 'g-layout g-parinte' },
@@ -42,7 +42,7 @@ export async function parinte(app, cod) {
       seara(d, cod),
       anunturi(d, cod, necitite, reia),
       plata(d),
-      cereri(d, cod, reia),
+      cereri(d, cod, reia, trimis),
       meniu(d),
       acasa(d),
       h('p', { class: 'g-mic' }, tx('Linkul acestei pagini e doar pentru familia copilului: nu îl dați mai departe. Dacă l-ați pierdut sau a ajuns la altcineva, cereți grădiniței un link nou.')))));
@@ -56,7 +56,7 @@ function anunturi(d, cod, necitite, reia) {
       a.citit ? h('span', { class: 'g-mic' }, '✓ Citit') : h('button', { class: 'g-btn mic', type: 'button', onclick: async (e) => { e.target.disabled = true; await api.post(`${B}/p/${encodeURIComponent(cod)}/citit/${a.id}`).catch(() => {}); reia(); } }, '✓ Am citit')))) : h('p', { class: 'g-muted' }, 'Niciun anunț încă.'));
 }
 
-function cereri(d, cod, reia) {
+function cereri(d, cod, reia, trimis) {
   const loc = h('div');
   const err = h('div');
   const alege = (t) => {
@@ -74,13 +74,14 @@ function cereri(d, cod, reia) {
       e.preventDefault();
       try {
         await api.post(`${B}/p/${encodeURIComponent(cod)}/cereri`, { tip: t.id, ...Object.fromEntries(new FormData(f)) });
-        reia();
+        reia(tx(`✓ Am trimis: ${t.nume}. Îl vedeți mai jos, la „Ce ați trimis”; răspunsul educatoarei apare tot acolo.`));
       } catch (ex) { err.replaceChildren(h('p', { class: 'g-eroare', role: 'alert' }, ex.message)); }
     };
     loc.replaceChildren(h('h3', {}, `${t.ic} ${t.nume}`), f);
   };
   return card(tx('✉️ Către educatoare'),
     h('div', { class: 'g-scurtaturi' }, ...d.tipuri.map((t) => h('button', { class: 'g-btn alb', type: 'button', onclick: () => alege(t) }, `${t.ic} ${t.nume}`))),
+    trimis ? h('p', { class: 'g-ok', role: 'status' }, trimis) : null,
     loc,
     d.cereri.length ? h('div', { class: 'g-lista' }, h('h3', {}, 'Ce ați trimis'), ...d.cereri.map((c) => h('article', { class: `g-cerere ${c.stare}` },
       h('div', { class: 'g-rand' }, h('b', {}, `${c.ic} ${c.tip_text}`), h('span', { class: 'g-spatiu' }), h('span', { class: `g-eticheta ${c.stare === 'rezolvata' ? 'verde' : c.stare === 'respinsa' ? 'rosu' : ''}` }, c.stare_text)),
@@ -142,7 +143,7 @@ function preluare(d, cod, reia) {
     try { await api.del(`${url}/${x.id}`); reia(); } catch (ex) { err.replaceChildren(h('p', { class: 'g-eroare', role: 'alert' }, ex.message)); buton.disabled = false; }
   };
   return card(tx('🚪 Azi la grădiniță'),
-    !a && [0, 6].includes(new Date().getDay()) ? null : h('p', {}, tx(!a ? `${d.copil.prenume} nu a ajuns încă azi la grădiniță.` : a.plecat_la ? `A sosit la ${a.sosit_la} și a plecat la ${a.plecat_la}, cu ${a.luat_de}.` : `A sosit la ${a.sosit_la}. E la grădiniță.`)),
+    !a && [0, 6].includes(new Date(`${azi()}T12:00:00Z`).getUTCDay()) ? null : h('p', {}, tx(!a ? `${d.copil.prenume} nu a ajuns încă azi la grădiniță.` : a.plecat_la ? `A sosit la ${a.sosit_la} și a plecat la ${a.plecat_la}, cu ${a.luat_de}.` : `A sosit la ${a.sosit_la}. E la grădiniță.`)),
     h('h3', {}, '👥 Cine poate veni după copil'),
     p.persoane.length
       ? h('ul', { class: 'g-lista g-persoane' }, ...p.persoane.map((x) => h('li', { class: 'g-rand' },
