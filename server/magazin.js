@@ -4,7 +4,7 @@
 // se socotește; nu se strâng. Clientul servit perfect aduce un bănuț 💰 (singura monedă a copilului), iar cu
 // bănuții se cumpără produse noi, decor și magazine noi. Comenzile și răspunsurile se verifică pe server.
 // Sumele din comenzi sunt în bani (100 bani = 1 leu). Leii strânși până în v128 au devenit bănuți (20 lei = 1 bănuț).
-const { one, run, db } = require('./db');
+const { one, run, db, tx } = require('./db');
 const { HttpError } = require('./auth');
 const F = require('./familie');
 
@@ -32,11 +32,11 @@ const CLIENTI = [['👧', 'Ioana'], ['👦', 'Matei'], ['👩', 'Doamna Elena'],
 
 // o singură monedă: leii strânși înainte devin bănuți (20 lei = 1 bănuț, rotunjit în sus, ca nimeni să nu piardă)
 function mutaLei() {
-  db.exec(`BEGIN;
+  // tx: dacă modulul e încărcat prima oară dintr-o tranzacție (școala demo), face parte din ea
+  tx(() => db.exec(`
 UPDATE students SET coins = coins + (SELECT (lei + ${LEI_PE_BANUT - 1}) / ${LEI_PE_BANUT} FROM magazin WHERE student_id = students.id)
   WHERE id IN (SELECT student_id FROM magazin WHERE lei > 0);
-UPDATE magazin SET lei = 0 WHERE lei > 0;
-COMMIT;`);
+UPDATE magazin SET lei = 0 WHERE lei > 0;`));
 }
 mutaLei();
 const bani = (id) => one('SELECT coins FROM students WHERE id = ?', id)?.coins || 0;

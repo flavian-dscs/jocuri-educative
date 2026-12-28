@@ -7,7 +7,7 @@
 //  - Cu bănuții (singura monedă a copilului) se deblochează, pentru totdeauna, stropitori, abilități și costume
 //    (public/js/culori-date.mjs). Până în v128 jocul avea cristalele lui; cele strânse au devenit bănuți, 1 la 1.
 const crypto = require('node:crypto');
-const { one, all, run, db } = require('./db');
+const { one, all, run, db, tx } = require('./db');
 const { HttpError } = require('./auth');
 const D = require('../public/js/culori-date.mjs');
 
@@ -53,11 +53,11 @@ for (const [col, tip] of [['costum', 'TEXT'], ['pict_runde', 'INTEGER NOT NULL D
 
 // o singură monedă: cristalele strânse înainte devin bănuți, 1 la 1 (o singură dată: după asta rămân 0)
 function mutaCristale() {
-  db.exec(`BEGIN;
+  // tx: dacă modulul e încărcat prima oară dintr-o tranzacție (școala demo), face parte din ea
+  tx(() => db.exec(`
 UPDATE students SET coins = coins + (SELECT cristale FROM culori_stare WHERE student_id = students.id)
   WHERE id IN (SELECT student_id FROM culori_stare WHERE cristale > 0);
-UPDATE culori_stare SET cristale = 0 WHERE cristale > 0;
-COMMIT;`);
+UPDATE culori_stare SET cristale = 0 WHERE cristale > 0;`));
 }
 mutaCristale();
 
