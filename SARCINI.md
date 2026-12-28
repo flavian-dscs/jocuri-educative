@@ -85,6 +85,16 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   variantele greșite de siguranță arătate ca greșite („o gust” la pastila de pe jos, „gătește la aragaz”); pauzele cu
   un picior ridicat sau cu palmele pe podea (spațiu între copii). Emoji din 2018–2019 (🪁 🩰 🧊 🦺 🩺 🪑) pot lipsi pe
   televizoare foarte vechi.
+- [ ] **Analiza pieței (Flavian 28.12)**: aplicațiile din România și din străinătate pentru grădinițe, after-school și jocuri
+  3–6 ani; lista de ce putem dezvolta în plus, apoi dezvoltăm în paralel. În lucru: 3 analize (agenți).
+- [ ] **Jocurile clasei acasă**: Flavian nu găsește acasă cele 19 jocuri pentru școlari; le facem ușor de găsit (copil + părinte).
+- [ ] **Orașul mai mare și mai viu** (un copil de clasa I s-a plictisit: „harta e prea mică”) și **Lumea Cuburilor mai
+  interactivă** (i-a plăcut mult, dar s-a plictisit): cartiere noi, misiuni, provocări de construit.
+- [ ] **Joc de cărți cu culori și numere** (cerut ca „Uno”): îl facem original, cu alt nume și alt aspect, pentru că numele și
+  cărțile acelui joc sunt marcă înregistrată; regulile de gen (culoare sau număr, Stai o tură, Schimbă sensul, Ia două) rămân.
+- [ ] **🎓 Școala jocurilor lui Kooli**: ca la șah, Kooli îi învață pe copii jocuri clasice (grădiniță și școală), nu părintele.
+  Primul: dominoul. Lista de jocuri propuse: în analiză.
+- [ ] După analize: **test UI/UX pe fiecare buton la grădiniță** și optimizări.
 - [ ] Povești noi pentru săptămânile 14–36 (acum: povești doar pentru cele 13 săptămâni ale pilotului).
 - [x] **After-school demo + activități CP–IV**: demo-ul există („🧪 Fă after-school-ul demo” pe /after-school, cu bara de jos);
   **💡 Idei după teme** (gata, v138): 120 de activități fără ecran pentru grupa amestecată CP–IV, pe 6 domenii (citim, numere,
