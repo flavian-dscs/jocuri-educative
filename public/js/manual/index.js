@@ -17,6 +17,12 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 136,
+    puncte: [
+      'În aplicația școlii nu s-a schimbat nimic. Versiunea aduce material pentru grădinițe: un program pe 13 săptămâni pentru educatoare și „Ideea zilei” pentru acasă, la copiii de 3–6 ani.',
+    ],
+  },
+  {
     versiune: 135,
     puncte: [
       '📘 **Manualul aplicației are acum trei părți separate**: școala, aplicația pentru familii și grădinița. Aici găsiți doar ce privește școala; părinții au manualul lor în aplicația pentru acasă. Butonul „❔ Cum fac?” și Kooli răspund din manualul locului în care sunteți. Un articol nou vă spune unde găsesc părinții ajutorul.',

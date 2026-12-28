@@ -231,7 +231,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
-### v136 (nepublicată)
+### v136 (publicată pe 28.12.2026)
 - **📅 Material pentru 3 luni de pilot în grădiniță** (cerut de Flavian pe 27.12: „material pentru 3 luni, ca să o pot da
   3 luni la testare”). În portalul grădiniței, **📅 Programul pe 13 săptămâni**: pentru fiecare săptămână scopul, cuvintele
   noi, cele 4 centre, apoi zi de zi noutatea de la întâlnirea de dimineață, 2 activități (câte 2 pe fiecare domeniu pe
