@@ -1,7 +1,7 @@
 // 🧸 „Împreună”: conținutul pentru cei mici, de citit de părinte cu copilul (în zona părintelui, după poarta lui).
 // Textele sunt gata, vocea lui Kooli vine după înregistrare: până atunci, părintele citește, iar copilul ascultă,
 // răspunde arătând cu degetul și face mișcarea. La 2–5 ani, ecranul e mai bun *împreună cu un adult*.
-// Conținutul: public/js/mici/continut/ (ideea zilei pe 8 săptămâni, povești, rutine, emoții, siguranță).
+// Conținutul: public/js/mici/continut/ (ideea zilei pe 13 săptămâni, povești, rutine, emoții, siguranță).
 import { h } from '../ui.js';
 
 const ZILE = ['Luni', 'Marți', 'Miercuri', 'Joi', 'Vineri'];
@@ -10,19 +10,24 @@ let CONTINUT = null;
 
 async function incarca() {
   if (CONTINUT) return CONTINUT;
-  const [z1, z2, res, p3, p4] = await Promise.all([
-    import('./continut/ideea-zilei-1.mjs'), import('./continut/ideea-zilei-2.mjs'), import('./continut/rutine-emotii-siguranta.mjs'),
-    import('./continut/povesti-3-ani.mjs'), import('./continut/povesti-4-ani.mjs')]);
-  CONTINUT = { saptamani: [...z1.SAPTAMANI, ...z2.SAPTAMANI], rutine: res.RUTINE, emotii: res.EMOTII, siguranta: res.SIGURANTA, povesti: [...p3.POVESTI, ...p4.POVESTI] };
+  const [z1, z2, z3, res, p3, p4, p3b, p4b] = await Promise.all([
+    import('./continut/ideea-zilei-1.mjs'), import('./continut/ideea-zilei-2.mjs'), import('./continut/ideea-zilei-3.mjs'),
+    import('./continut/rutine-emotii-siguranta.mjs'),
+    import('./continut/povesti-3-ani.mjs'), import('./continut/povesti-4-ani.mjs'),
+    import('./continut/povesti-3-ani-2.mjs'), import('./continut/povesti-4-ani-2.mjs')]);
+  CONTINUT = {
+    saptamani: [...z1.SAPTAMANI, ...z2.SAPTAMANI, ...z3.SAPTAMANI], rutine: res.RUTINE, emotii: res.EMOTII, siguranta: res.SIGURANTA,
+    povesti: [...p3.POVESTI, ...p3b.POVESTI, ...p4.POVESTI, ...p4b.POVESTI],
+  };
   return CONTINUT;
 }
 
-/** Săptămâna de început: cea aleasă ultima dată sau, prima oară, cea a anotimpului (iarna, toamna), altfel prima. */
+/** Săptămâna de început: cea aleasă ultima dată sau, prima oară, cea a anotimpului (iarna, primăvara, toamna), altfel prima. */
 function saptamanaImplicita(cheie, saptamani) {
   const salvat = saptamani.findIndex((s) => s.id === localStorage.getItem(cheie));
   if (salvat >= 0) return salvat;
   const luna = new Date().getMonth() + 1;
-  const dupaAnotimp = [12, 1, 2].includes(luna) ? 'iarna' : [9, 10, 11].includes(luna) ? 'toamna' : null;
+  const dupaAnotimp = [12, 1, 2].includes(luna) ? 'iarna' : [3, 4, 5].includes(luna) ? 'primavara' : [9, 10, 11].includes(luna) ? 'toamna' : null;
   return Math.max(0, saptamani.findIndex((s) => s.id === dupaAnotimp));
 }
 const ziImplicita = () => { const z = new Date().getDay(); return z >= 1 && z <= 5 ? z : 'weekend'; };

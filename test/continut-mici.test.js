@@ -1,7 +1,7 @@
 'use strict';
 // 🧸📚 Conținutul pentru cei mici (3–6 ani) și pentru grădiniță (docs/gradinita/continut-plan.md):
-// - forma fișierelor: ideea zilei (8 săptămâni × 5 zile, vinerea recapitulare), rutine/emoții/siguranță, povești de 3 și 4 ani,
-//   activitățile educatoarei (6 teme × 18) și întâlnirea de dimineață;
+// - forma fișierelor: ideea zilei (13 săptămâni × 5 zile, vinerea recapitulare), rutine/emoții/siguranță, povești de 3 și 4 ani,
+//   activitățile educatoarei (6 teme × 18), întâlnirea de dimineață și programul pe 13 săptămâni (planul educatoarei, zi de zi);
 // - lungimile (propoziții scurte la copil, poveștile pe vârstă), răspunsul bun în listă, id-uri unice, ș/ț cu virgulă;
 // - fără cuvintele interzise (sânge, moarte, bani, Premium) și fără coduri „oficiale” inventate;
 // - ecranul copilului nu citește încă aceste texte (nu au voce înregistrată): doar „Împreună”, în zona părintelui;
@@ -31,10 +31,13 @@ function intrebareBuna(q, unde) {
 }
 const seara = (s, unde) => assert.ok(s && s.intreaba && s.sfat, `${unde}: seara, pentru părinte`);
 
-test('☀️ ideea zilei: 8 săptămâni pe temele din plan, 5 zile, vinerea recapitulare; propoziții scurte', async () => {
-  const S = [...(await imp('ideea-zilei-1.mjs')).SAPTAMANI, ...(await imp('ideea-zilei-2.mjs')).SAPTAMANI];
-  assert.deepEqual(S.map((s) => s.id), ['corpul-meu', 'familia', 'toamna', 'apa', 'ferma', 'padurea', 'iarna', 'meserii']);
-  assert.deepEqual(S.map((s) => s.nr), [1, 2, 3, 4, 5, 6, 7, 8]);
+const SAPT = ['corpul-meu', 'familia', 'toamna', 'apa', 'ferma', 'padurea', 'iarna', 'meserii', 'primavara', 'plantele', 'gazele', 'transport', 'cerul'];
+const ideeaZilei = async () => [1, 2, 3].reduce(async (acc, n) => [...(await acc), ...(await imp(`ideea-zilei-${n}.mjs`)).SAPTAMANI], []);
+
+test('☀️ ideea zilei: 13 săptămâni (3 luni) pe temele din plan, 5 zile, vinerea recapitulare; propoziții scurte', async () => {
+  const S = await ideeaZilei();
+  assert.deepEqual(S.map((s) => s.id), SAPT);
+  assert.deepEqual(S.map((s) => s.nr), SAPT.map((_, i) => i + 1));
   const ids = new Set();
   const corecte = [];
   for (const s of S) {
@@ -63,7 +66,7 @@ test('☀️ ideea zilei: 8 săptămâni pe temele din plan, 5 zile, vinerea rec
       corecte.push(z.joc.corect, z.dimineata.corect);
     }
   }
-  assert.equal(ids.size, 40);
+  assert.equal(ids.size, 65);
   assert.ok(corecte.filter((c) => c === 0).length < corecte.length * 0.7, 'răspunsul bun nu e mereu primul');
   const text = JSON.stringify(S);
   assert.ok(!SEDILA.test(text), 'ș/ț cu virgulă');
@@ -92,12 +95,11 @@ test('🧼😊🚦 rutine, emoții, siguranță: complete, calme, cu jocul și s
   assert.ok(/de mana/.test(strada), 'pe stradă: de mână cu un adult');
 });
 
-test('📖 povești noi: 20 la 3 ani (250–450 de cuvinte), 20 la 4 ani (450–700), câte 2+ pe săptămână', async () => {
-  const SAPT = ['corpul-meu', 'familia', 'toamna', 'apa', 'ferma', 'padurea', 'iarna', 'meserii'];
-  for (const [f, varsta, min, max] of [['povesti-3-ani.mjs', 3, 250, 450], ['povesti-4-ani.mjs', 4, 450, 700]]) {
-    const { POVESTI } = await imp(f);
-    assert.equal(POVESTI.length, 20, f);
-    assert.equal(new Set(POVESTI.map((p) => p.id)).size, 20, `${f}: id-uri unice`);
+test('📖 povești noi: 32 la 3 ani (250–450 de cuvinte), 32 la 4 ani (450–700), câte 2+ pe fiecare din cele 13 săptămâni', async () => {
+  for (const [f, varsta, min, max] of [['povesti-3-ani', 3, 250, 450], ['povesti-4-ani', 4, 450, 700]]) {
+    const POVESTI = [...(await imp(`${f}.mjs`)).POVESTI, ...(await imp(`${f}-2.mjs`)).POVESTI];
+    assert.equal(POVESTI.length, 32, f);
+    assert.equal(new Set(POVESTI.map((p) => p.id)).size, 32, `${f}: id-uri unice`);
     for (const p of POVESTI) {
       assert.equal(p.varsta, varsta, p.id);
       assert.ok(p.titlu && p.emoji && p.idee && SAPT.includes(p.saptamana), `${p.id}: antetul`);
@@ -115,10 +117,11 @@ test('📖 povești noi: 20 la 3 ani (250–450 de cuvinte), 20 la 4 ani (450–
 
 test('💡 activitățile educatoarei: 6 teme × (15 ADE pe 5 domenii + 2 ALA + 1 ADP), complete, fără coduri inventate', () => {
   const I = require('../server/idei-gradinita');
-  assert.equal(I.ACTIVITATI.length, 108);
-  assert.equal(new Set(I.ACTIVITATI.map((a) => a.id)).size, 108, 'id-uri unice');
+  assert.equal(I.BANCA.length, 108);
+  assert.equal(I.ACTIVITATI.length, 108 + 130, 'banca + activitățile din programul pe 13 săptămâni');
+  assert.equal(new Set(I.ACTIVITATI.map((a) => a.id)).size, I.ACTIVITATI.length, 'id-uri unice');
   for (const tema of Object.keys(I.TEME)) {
-    const t = I.ACTIVITATI.filter((a) => a.tema === tema);
+    const t = I.BANCA.filter((a) => a.tema === tema);
     assert.equal(t.length, 18, tema);
     for (const d of Object.keys(I.DOMENII)) assert.equal(t.filter((a) => a.categorie === 'ADE' && a.domeniu === d).length, 3, `${tema}/${d}`);
     assert.equal(t.filter((a) => a.categorie === 'ALA').length, 2, `${tema}/ALA`);
@@ -140,7 +143,49 @@ test('💡 activitățile educatoarei: 6 teme × (15 ADE pe 5 domenii + 2 ALA + 
   // filtrele
   assert.equal(I.lista({ tema: 'ce-simtim', domeniu: 'DEC' }).activitati.length, 3);
   assert.ok(I.lista({ nivel: 'mica' }).activitati.every((a) => a.nivel.includes('mica')));
-  assert.equal(I.lista({ tema: 'nu-exista' }).activitati.length, 108, 'o temă necunoscută nu filtrează');
+  assert.equal(I.lista({ tema: 'nu-exista' }).activitati.length, 238, 'o temă necunoscută nu filtrează');
+});
+
+test('📅 programul pe 13 săptămâni: aceleași săptămâni ca acasă, 5 zile × 2 activități, câte 2 pe fiecare domeniu', async () => {
+  const I = require('../server/idei-gradinita');
+  assert.deepEqual(I.SAPTAMANI.map((s) => s.id), SAPT, 'aceeași ordine ca „Ideea zilei” de acasă');
+  const acasa = await ideeaZilei();
+  for (const s of I.SAPTAMANI) {
+    const p = I.PLANURI[s.id];
+    assert.ok(p, `${s.id}: planul există`);
+    assert.equal(acasa.find((x) => x.id === s.id).titlu, s.titlu, `${s.id}: același titlu ca acasă`);
+    assert.ok(I.TEME[p.tema], `${s.id}: tema anuală`);
+    assert.ok(p.scop && p.parinti && p.weekend, `${s.id}: scopul, mesajul pentru părinți, weekendul`);
+    assert.ok(p.cuvinte.length >= 5 && p.cuvinte.length <= 8, `${s.id}: 5–8 cuvinte noi`);
+    assert.equal(p.centre.length, 4, `${s.id}: 4 centre`);
+    assert.ok(p.centre.every((c) => c.centru && c.ce_pregatim), `${s.id}: centrele complete`);
+    assert.deepEqual(p.zile.map((z) => z.zi), [1, 2, 3, 4, 5], `${s.id}: luni–vineri`);
+    const pe = {};
+    for (const z of p.zile) {
+      assert.ok(z.intalnire && z.miscare && z.final, `${s.id}/${z.zi}: întâlnirea, mișcarea, încheierea`);
+      assert.equal(z.activitati.length, 2, `${s.id}/${z.zi}: 2 activități`);
+      assert.notEqual(z.activitati[0].domeniu, z.activitati[1].domeniu, `${s.id}/${z.zi}: pe domenii diferite`);
+      for (const a of z.activitati) {
+        pe[a.domeniu] = (pe[a.domeniu] || 0) + 1;
+        assert.equal(a.categorie, 'ADE', a.id);
+        assert.ok(a.id.startsWith(`sapt-${s.id}-`), `${a.id}: prefixul săptămânii`);
+        assert.ok(I.DOMENII[a.domeniu] && I.TEME[a.tema] && a.nivel.length && a.nivel.every((n) => I.NIVELURI[n]), `${a.id}: domeniu, temă, grupe`);
+        for (const f of ['titlu', 'durata', 'tip', 'ce_urmarim', 'mai_usor', 'mai_greu', 'observare', 'acasa']) assert.ok(typeof a[f] === 'string' && a[f].trim(), `${a.id}: ${f}`);
+        assert.ok(a.materiale.length && a.pasi.length >= 3, `${a.id}: materiale și pași`);
+      }
+    }
+    for (const d of Object.keys(I.DOMENII)) assert.equal(pe[d], 2, `${s.id}/${d}: 2 activități pe săptămână`);
+  }
+  const text = JSON.stringify(I.PLANURI);
+  assert.ok(!SEDILA.test(text), 'ș/ț cu virgulă');
+  assert.ok(!INTERZIS_ADULT.test(fara(text)), `cuvânt interzis: ${fara(text).match(INTERZIS_ADULT)?.[0]}`);
+  assert.ok(!/\b[A-E]\.\d(\.\d)?\b/.test(text), 'fără coduri de tipul „A.3.1”');
+  const s = I.saptamana('iarna');
+  assert.equal(s.inainte.id, 'padurea');
+  assert.equal(s.dupa.id, 'meserii');
+  assert.equal(I.saptamana('corpul-meu').inainte, null);
+  assert.equal(I.saptamana('cerul').dupa, null);
+  assert.equal(I.saptamana('nu-exista'), null);
 });
 
 test('🔇 ecranul copilului nu citește încă textele noi (fără voce): doar „Împreună”, în zona părintelui', () => {
@@ -182,14 +227,24 @@ test('💡 „Idei de activități”: la grădiniță, pentru echipă, cu filtr
     assert.equal((await cere('POST', '/api/auth/login', { email: 'ed@a.ro', password: 'parola123' })).status, 200);
     let r = await cere('GET', `/api/gradinita/${org}/idei`);
     assert.equal(r.status, 200);
-    assert.equal(r.body.total, 108);
-    assert.equal(r.body.activitati.length, 108);
+    assert.equal(r.body.total, 238);
+    assert.equal(r.body.activitati.length, 238);
     r = await cere('GET', `/api/gradinita/${org}/idei?tema=pe-pamant&categorie=ALA`);
     assert.equal(r.body.activitati.length, 2);
     assert.equal(r.body.ales.tema, 'pe-pamant');
     r = await cere('GET', `/api/gradinita/${org}/idei/dimineata`);
     assert.ok(r.body.intalnire.length >= 30 && r.body.tipuri.impartasire);
+    r = await cere('GET', `/api/gradinita/${org}/saptamani`);
+    assert.equal(r.status, 200);
+    assert.equal(r.body.saptamani.length, 13);
+    assert.ok(r.body.saptamani.every((s) => s.scop && s.tema_text));
+    r = await cere('GET', `/api/gradinita/${org}/saptamani/plantele`);
+    assert.equal(r.status, 200);
+    assert.equal(r.body.zile.length, 5);
+    assert.equal(r.body.dupa.id, 'gazele');
+    assert.equal((await cere('GET', `/api/gradinita/${org}/saptamani/nu-exista`)).status, 404);
     assert.equal((await cere('GET', `/api/after-school/${as}/idei`)).status, 404, 'nu la after-school');
+    assert.equal((await cere('GET', `/api/after-school/${as}/saptamani`)).status, 404, 'programul nu e la after-school');
   } finally {
     server.close();
   }

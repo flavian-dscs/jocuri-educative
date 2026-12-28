@@ -67,7 +67,7 @@ export default [
       'Seara găsiți o întrebare de pus copilului și un sfat de un minut. Vineri e recapitularea săptămânii, iar în weekend o joacă fără ecran.',
     ],
     note: [
-      'Sunt 8 săptămâni tematice (40 de zile), 40 de povești noi (20 pentru 3 ani, 20 pentru 4 ani), 6 rutine, 7 emoții și 7 reguli de siguranță, toate scrise de noi.',
+      'Sunt 13 săptămâni tematice (65 de zile, adică 3 luni), 64 de povești noi (32 pentru 3 ani, 32 pentru 4 ani), 6 rutine, 7 emoții și 7 reguli de siguranță, toate scrise de noi.',
       'Le citiți dumneavoastră: la vârsta aceasta, ecranul e mai bun împreună cu un adult. În curând le va spune și Kooli, cu vocea lui, pe ecranul copilului.',
       'La 3 ani, ideea zilei apare în varianta scurtă. Săptămâna aleasă se ține minte pe acest dispozitiv.',
       'La greșeală nu apare niciun X: doar „Mai încearcă!”, apoi un indiciu, apoi răspunsul.',

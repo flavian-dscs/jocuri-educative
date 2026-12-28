@@ -181,3 +181,5 @@ details.g-card[open] > summary { margin-bottom: 8px; }
 .g-joc-variante .g-btn.bun { background: #16a34a; color: #fff; border-color: #16a34a; }
 .g-joc-variante .g-btn.gresit { background: #fee2e2; color: #991b1b; }
 .g-joc-variante .g-btn:disabled { cursor: default; opacity: 1; }
+/* 📅 programul pe 13 săptămâni */
+.g-grupa.g-ales { border-color: var(--g-mov); box-shadow: 0 0 0 2px var(--g-mov) inset; }
