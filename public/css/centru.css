@@ -152,6 +152,8 @@ details.g-card[open] > summary { margin-bottom: 8px; }
 .g-idee-sec ul, .g-idee-sec ol { padding-left: 1.3em; }
 .g-tranzitie p.g-vers { white-space: pre-line; margin: 6px 0 0; }
 @media print {
+  .g-sidebar, .g-bara-sus { display: none !important; }
+  .g-cadru { display: block !important; }
   .g-idee-titlu::before, .g-alegeri, .g-idee-etichete { display: none !important; }
   .g-idee { break-inside: avoid; }
   .g-bara, .g-file, .nu-tipari, .g-btn, .g-inapoi, .g-alerta { display: none !important; }
@@ -183,3 +185,65 @@ details.g-card[open] > summary { margin-bottom: 8px; }
 .g-joc-variante .g-btn:disabled { cursor: default; opacity: 1; }
 /* 📅 programul pe 13 săptămâni */
 .g-grupa.g-ales { border-color: var(--g-mov); box-shadow: 0 0 0 2px var(--g-mov) inset; }
+
+/* ---------- Cadrul: meniul din stânga, ca în platforma școlii (aceeași așezare), în tema mov a portalului ---------- */
+.g-cadru { display: grid; grid-template-columns: 250px 1fr; min-height: 100vh; }
+.g-sidebar { background: #3b0f80; color: #ede9fe; padding: 18px 14px; display: flex; flex-direction: column; gap: 18px; position: sticky; top: 0; height: 100vh; overflow-y: auto; }
+.g-sidebar-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 6px; }
+.g-sidebar .g-logo { flex: 1; min-width: 0; display: flex; text-decoration: none; }
+.sigla { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.sigla.in-bara { background: #fff; border-radius: 16px; padding: 10px 12px 6px; width: 100%; box-shadow: 0 0 0 2px #c4b5fd; }
+.sigla-tot { display: block; width: 100%; height: auto; }
+.sigla-semn { display: none; width: 52px; height: 52px; }
+.sigla-by { font-size: .7rem; font-weight: 800; color: var(--g-mov-inchis); letter-spacing: .03em; }
+.g-meniu-strange { flex: none; width: 32px; height: 32px; border-radius: 8px; border: 0; cursor: pointer; background: rgb(255 255 255 / 12%); color: #fff; font: inherit; font-weight: 900; font-size: 1.1rem; }
+.g-meniu-strange:hover { background: rgb(255 255 255 / 22%); }
+.g-meniu-strange span { display: inline-block; transition: transform .2s; }
+.g-nav-section { display: flex; flex-direction: column; gap: 2px; }
+.g-nav-title { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: #c4b5fd; padding: 0 10px 6px; font-weight: 800; }
+.g-nav-link { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 8px; color: #ede9fe; font-weight: 700; text-decoration: none; min-height: 40px; }
+.g-nav-link:hover { background: rgb(255 255 255 / 10%); }
+.g-nav-link.active { background: rgb(255 255 255 / 18%); color: #fff; }
+.g-nav-link .ico { width: 20px; text-align: center; flex: none; }
+.g-nav-link:focus-visible, .g-meniu-strange:focus-visible { outline: 2px solid #fde68a; outline-offset: 1px; }
+.g-org-switch { width: 100%; min-height: 40px; background: rgb(255 255 255 / 12%); color: #fff; border: 1px solid rgb(255 255 255 / 22%); border-radius: 8px; padding: 7px 8px; font-weight: 700; margin-bottom: 4px; }
+.g-org-switch option { color: var(--g-text); }
+.g-nav-grup { display: flex; flex-direction: column; }
+.g-nav-grup-cap { width: 100%; border: 0; background: none; font: inherit; font-weight: 700; cursor: pointer; text-align: left; position: relative; }
+.g-nav-sageata { margin-left: auto; font-size: .8rem; opacity: .75; transform: rotate(-90deg); transition: transform .2s; }
+.g-nav-grup.deschis .g-nav-sageata { transform: none; }
+.g-nav-grup:not(.deschis) .g-nav-grup-cap.are-activ { background: rgb(255 255 255 / 18%); color: #fff; }
+.g-nav-grup-copii { display: none; flex-direction: column; gap: 2px; margin: 2px 0 6px 18px; padding-left: 8px; border-left: 2px solid rgb(255 255 255 / 18%); }
+.g-nav-grup.deschis .g-nav-grup-copii { display: flex; }
+.g-nav-grup-copii .g-nav-link { padding-top: 6px; padding-bottom: 6px; font-weight: 600; }
+.g-sidebar-footer { margin-top: auto; border-top: 1px solid rgb(255 255 255 / 14%); padding-top: 12px; display: flex; flex-direction: column; gap: 2px; }
+.g-me { padding: 4px 10px 8px; }
+.g-me-nume { color: #fff; font-weight: 800; }
+.g-me-rol { font-size: .8rem; color: #c4b5fd; }
+.g-coloana { min-width: 0; }
+.g-bara-sus { display: flex; align-items: center; gap: 10px; padding: 12px 32px 0; max-width: 1164px; margin: 0 auto; }
+.g-meniu-telefon { display: none; }
+@media (min-width: 901px) {
+  .g-cadru { transition: grid-template-columns .2s; }
+  .g-cadru.meniu-mic { grid-template-columns: 76px 1fr; }
+  .meniu-mic .g-sidebar { padding: 18px 10px; align-items: center; }
+  .meniu-mic .g-sidebar-top { flex-direction: column; align-items: center; }
+  .meniu-mic .g-meniu-strange span { transform: rotate(180deg); }
+  .meniu-mic .nav-text, .meniu-mic .g-nav-title, .meniu-mic .g-org-switch, .meniu-mic .g-me, .meniu-mic .sigla-tot, .meniu-mic .sigla-by { display: none; }
+  .meniu-mic .g-logo { flex: none; }
+  .meniu-mic .sigla.in-bara { padding: 4px; border-radius: 12px; width: auto; }
+  .meniu-mic .sigla-semn { display: block; }
+  .meniu-mic .g-nav-section, .meniu-mic .g-sidebar-footer, .meniu-mic .g-nav-grup { align-items: center; width: 100%; }
+  .meniu-mic .g-nav-link { justify-content: center; padding: 10px 0; width: 48px; font-size: 1.25rem; }
+  .meniu-mic .g-nav-sageata { position: absolute; right: 1px; bottom: 1px; font-size: .62rem; margin: 0; }
+  .meniu-mic .g-nav-grup-copii { margin: 2px 0 6px; padding: 3px 0; border-left: 0; border-radius: 12px; background: rgb(255 255 255 / 8%); align-items: center; }
+  .meniu-mic .g-nav-grup-copii .g-nav-link { width: 44px; font-size: 1.1rem; }
+}
+@media (max-width: 900px) {
+  .g-cadru { grid-template-columns: 1fr; }
+  .g-sidebar { position: fixed; z-index: 30; inset: 0 auto 0 0; width: 270px; transform: translateX(-100%); transition: transform .2s; }
+  .g-sidebar.open { transform: none; box-shadow: 0 0 0 100vmax rgb(0 0 0 / 35%); }
+  .g-meniu-strange { display: none; }
+  .g-meniu-telefon { display: inline-flex; }
+  .g-bara-sus { padding: 12px 14px 0; }
+}

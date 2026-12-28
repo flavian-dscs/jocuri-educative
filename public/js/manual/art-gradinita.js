@@ -9,15 +9,15 @@ export default [
     pagini: [],
     cuvinte: 'birou secretariat contabilitate registru intrari iesiri pontaj alop cfp cab opme forexebug edusal salarii plata cu ora facturi trezorerie buget personalitate juridica',
     pasi: [
-      'Pe prima pagină a portalului apăsați **🗂️ Biroul și contabilitatea** (directorul, secretariatul și contabilitatea).',
-      'Se deschide „🗂️ Biroul grădiniței”, cu aceleași module ca biroul școlii: pontajul, documentele biroului, registrul de intrări-ieșiri (directorul și secretariatul) și grupul „💼 Contabilitate”: plata cu ora, ALOP și CFP, bugetul și CAB, plățile (OPME), Forexebug, salariile (EduSAL) și rapoartele.',
+      'În meniul din stânga deschideți **Biroul grădiniței** (🗂️) sau **💼 Contabilitate** (directorul, secretariatul și contabilitatea): fiecare grup se deschide în jos cu paginile lui.',
+      'Biroul are aceleași module ca biroul școlii: pontajul, documentele biroului, registrul de intrări-ieșiri (directorul și secretariatul) și grupul „💼 Contabilitate”: plata cu ora, ALOP și CFP, bugetul și CAB, plățile (OPME), Forexebug, salariile (EduSAL) și rapoartele.',
       'Fiecare modul se folosește exact ca la școală: pașii sunt în manualul biroului, la „❔ Cum fac?” de pe pagina modulului.',
-      'Ca să vă întoarceți la grupe și copii, apăsați „🧸 Portalul grădiniței” în meniul din stânga.',
+      'Meniul din stânga rămâne același și pe paginile biroului: apăsați „🏠 Prima pagină”, „📅 Programul pe 13 săptămâni” sau altă pagină a grădiniței ca să vă întoarceți la grupe și copii.',
     ],
     note: [
-      'Educatoarele au pe prima pagină **⏱️ Pontajul meu**: își trec orele, iar secretariatul și directorul văd pontajul tuturor. Ele văd și plata cu ora, dacă au ore plătite așa.',
-      'La o grădiniță privată biroul are doar **⏱️ Pontajul** (fără contabilitatea bugetară).',
-      'Biroul e gândit pentru grădinițele cu personalitate juridică, care au contabilitatea lor. O grădiniță arondată unei școli are de obicei biroul la școala coordonatoare: legați-o de școală (vedeți articolul despre școala coordonatoare). Oamenii școlii au atunci pe prima pagină **🗂️ Biroul școlii coordonatoare**.',
+      'Educatoarele au în meniul din stânga **Pontajul meu** (⏱️): își trec orele, iar secretariatul și directorul văd pontajul tuturor. Ele văd și plata cu ora, dacă au ore plătite așa.',
+      'La o grădiniță privată biroul are doar **Pontajul** (⏱️) (fără contabilitatea bugetară).',
+      'Biroul e gândit pentru grădinițele cu personalitate juridică, care au contabilitatea lor. O grădiniță arondată unei școli are de obicei biroul la școala coordonatoare: legați-o de școală (vedeți articolul despre școala coordonatoare). Oamenii școlii au atunci în meniul din stânga **Biroul școlii coordonatoare** (🗂️).',
       'Datele biroului (registrul, plățile, salariile) sunt ale grădiniței: nu le vede nicio școală.',
     ],
   },
@@ -47,12 +47,12 @@ export default [
     cuvinte: 'gradinita privata particulara taxa lunara taxa de scolarizare contract familie stat tipul gradinitei setare reducere frati',
     pasi: [
       'Pe prima pagină a portalului, la „⚙️ Tipul grădiniței”, apăsați **Este grădiniță privată**.',
-      'Pe prima pagină apare **💰 Situația lunară de plată** în locul hranei pe lună. Deschideți „⚙️ Regulile plății” și scrieți taxa lunară pentru fiecare program și, dacă masa se plătește pe zi, tariful mesei pe zi. Apăsați **💾 Salvează regulile**.',
+      'În meniul din stânga apare **💰 Situația lunară de plată** în locul hranei pe lună. Deschideți „⚙️ Regulile plății” și scrieți taxa lunară pentru fiecare program și, dacă masa se plătește pe zi, tariful mesei pe zi. Apăsați **💾 Salvează regulile**.',
       'Tabelul lunii arată, pentru fiecare copil: masa (zilele × tariful), minus zilele de absență reportate, plus taxa lunară, apoi reducerea în procente (de exemplu, pentru frați). Restul pașilor sunt ca la hrana pe lună: închideți luna, tipăriți biletele, bifați „Plătit”.',
       'Părinții văd pe pagina lor, la „💰 Cât aveți de plată”, taxa lunară, masa și suma de plată, după ce închideți luna.',
     ],
     note: [
-      'Biroul are doar **⏱️ Pontajul**: contabilitatea bugetară (ALOP, CAB, OPME, Forexebug, EduSAL) este pentru grădinițele de stat și nu apare la privată. Nici legătura cu o școală coordonatoare nu apare.',
+      'Biroul are doar **Pontajul** (⏱️): contabilitatea bugetară (ALOP, CAB, OPME, Forexebug, EduSAL) este pentru grădinițele de stat și nu apare la privată. Nici legătura cu o școală coordonatoare nu apare.',
       'Dacă masa e inclusă în taxă, lăsați tariful pe zi gol: rămâne doar taxa lunară.',
       'Taxa o scrieți în lei, de exemplu 1.800 sau 1800. Tabelul e un tabel de lucru: nu e factură și nu înlocuiește evidența contabilă a grădiniței.',
       'Butonul **Este grădiniță de stat** vă duce înapoi; lunile închise rămân cum au fost. Setarea o schimbă doar directorul grădiniței. O grădiniță legată de o școală trebuie întâi desfăcută de ea.',
@@ -66,8 +66,9 @@ export default [
     cuvinte: 'gradinita portal incep primii pasi educatoare director grupa grupe cont intrare',
     pasi: [
       'Intrați la adresa portalului grădiniței (/gradinita) cu emailul și parola primite.',
-      'Directorul apasă **👥 Personalul** și invită educatoarele (și, dacă e cazul, secretariatul și contabilitatea): numele, emailul, rolul, apoi **✉️ Trimite invitația**.',
-      'Directorul sau secretariatul apasă **🧩 Grupele și educatoarele** și face grupele: numele, nivelul (mică, mijlocie, mare sau combinată) și programul.',
+      'Paginile portalului sunt în meniul din stânga, la fel ca în platforma școlii: prima pagină, grupele, meniul săptămânii, programul, ideile, personalul, porțiile, hrana, biroul și contabilitatea (fiecare vede doar ce ține de rolul lui). Butonul **«** strânge meniul la iconițe; pe telefon îl deschideți cu **☰ Meniu**.',
+      'Directorul apasă în meniul din stânga **👥 Personalul** și invită educatoarele (și, dacă e cazul, secretariatul și contabilitatea): numele, emailul, rolul, apoi **✉️ Trimite invitația**.',
+      'Directorul sau secretariatul apasă în meniul din stânga **🧩 Grupele și educatoarele** și face grupele: numele, nivelul (mică, mijlocie, mare sau combinată) și programul.',
       'La fiecare grupă bifați educatoarele, apoi apăsați **+ Fă grupa**.',
       'Deschideți grupa, fila **👧 Copiii**, și adăugați copiii: cu mâna sau din Excel.',
       'Tipăriți **🎟️ Biletele pentru părinți (de tipărit)** și împărțiți-le familiilor: fiecare bilet are linkul și codul QR al paginii lor.',
@@ -175,7 +176,7 @@ export default [
     pagini: [],
     cuvinte: 'meniu meniul saptamanii mancare masa pranz gustare alergeni alergii lapte gluten oua alergie',
     pasi: [
-      'Pe prima pagină apăsați **🍽️ Meniul săptămânii**.',
+      'În meniul din stânga apăsați **🍽️ Meniul săptămânii**.',
       'Directorul sau secretariatul scrie felurile la fiecare masă și deschide „Alergeni…” ca să-i bifeze.',
       'Apăsați **💾 Salvează meniul**. Cu **📋 Copiază din săptămâna trecută** completați zilele goale.',
       'Alergiile unui copil le trece educatoarea grupei (sau directorul): fila **👧 Copiii**, butonul **⚠️ Alergii**, bifați alergenii, scrieți ce trebuie știut și apăsați **💾 Salvează**.',
@@ -194,7 +195,7 @@ export default [
     pagini: [],
     cuvinte: 'idei activitati planificare saptamana tema anuala domenii experientiale ADE ALA ADP DLC DS DEC DOS DPM centre intalnirea de dimineata tranzitii numaratori framantari joc didactic grupa mica mijlocie mare',
     pasi: [
-      'Pe prima pagină apăsați **💡 Idei de activități**.',
+      'În meniul din stânga apăsați **💡 Idei de activități**.',
       'Alegeți tema anuală, domeniul, categoria (pe domenii experiențiale, liber-alese sau dezvoltare personală) și grupa. „Toate” scoate filtrul. Puteți și căuta un cuvânt, de exemplu „frunze”, cu **🔍 Caută**.',
       'Atingeți o activitate ca să o deschideți: ce urmărim, materialele, pașii, varianta mai ușoară și cea mai grea, ce puteți observa și o idee pentru părinți.',
       'Pentru partea de zi cu zi a întâlnirii de dimineață și pentru trecerile dintre activități, apăsați **🌅 Întâlnirea de dimineață și tranzițiile**.',
@@ -213,7 +214,7 @@ export default [
     pagini: [],
     cuvinte: 'program saptamani 13 trei luni pilot planificare saptamanala tema saptamanii zi cu zi luni vineri intalnirea de dimineata activitati miscare centre cuvinte noi mesaj parinti anunt tiparit impreuna acasa',
     pasi: [
-      'Pe prima pagină apăsați **📅 Programul pe 13 săptămâni**.',
+      'În meniul din stânga apăsați **📅 Programul pe 13 săptămâni**.',
       'Alegeți săptămâna, de exemplu „❄️ Iarna”. Ordinea e o propunere: puteți porni de la tema potrivită anotimpului.',
       'Sus găsiți ce urmărim săptămâna aceasta, cuvintele noi și ce pregătiți la cele 4 centre.',
       'Pentru fiecare zi, de luni până vineri: noutatea de la întâlnirea de dimineață, două activități (atingeți-le ca să le deschideți), un joc de mișcare și încheierea zilei. Vinerea e recapitularea.',
@@ -253,7 +254,7 @@ export default [
     pagini: [],
     cuvinte: 'portii portiile maine bucatarie bucatareasa hrana masa cate portii absente anuntate alergii meniu fara lapte',
     pasi: [
-      'Pe prima pagină a portalului apăsați **🍲 Porțiile pentru mâine**.',
+      'În meniul din stânga apăsați **🍲 Porțiile pentru mâine**.',
       'Vedeți câte porții se gătesc în următoarea zi de grădiniță: pe fiecare grupă, câți copii sunt înscriși, câți au fost anunțați absenți de familie și câte porții rămân.',
       'Mai jos e meniul zilei și porțiile separate pentru alergii (de exemplu „fără lapte: 2 porții”).',
       'Cu săgețile ◀ ▶ treceți la altă zi; cu **🖨️ Tipărește** dați foaia la bucătărie.',
@@ -271,7 +272,7 @@ export default [
     pagini: [],
     cuvinte: 'hrana contributie parinti alocatie masa luna tarif pe zi report zile absente scutire inchide luna plata platit bilete casierie',
     pasi: [
-      'Pe prima pagină apăsați **💰 Hrana pe lună** (la grădinița privată: „💰 Situația lunară de plată”; vedeți articolul despre grădinița privată).',
+      'În meniul din stânga apăsați **💰 Hrana pe lună** (la grădinița privată: „💰 Situația lunară de plată”; vedeți articolul despre grădinița privată).',
       'Prima dată deschideți „⚙️ Regulile hranei”: scrieți tariful pe zi pentru fiecare program, alegeți ce zile de absență se scad (doar cele anunțate la timp, toate sau niciuna) și ora până la care se anunță absența. Apăsați **💾 Salvează regulile**.',
       'La „📅 Zile libere” treceți vacanțele, sărbătorile legale și zilele în care grădinița e închisă (butonul **+ Zi liberă**).',
       'Tabelul arată, pentru fiecare copil: zilele de grădiniță din lună × tariful, minus zilele de absență din luna trecută, apoi scutirea. Puteți schimba zilele unui copil (de exemplu, venit la mijlocul lunii) și scutirea, în procente.',

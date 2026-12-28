@@ -611,7 +611,7 @@ function layout(main, path, routeOrgId) {
 
   const sidebar = h(
     'aside',
-    { class: 'sidebar' },
+    { class: gr ? 'sidebar tema-gradinita' : 'sidebar' },
     h(
       'div',
       { class: 'sidebar-top' },
@@ -641,9 +641,20 @@ function meniuBirouGradinita(g, navLink, grup) {
   const base = `/scoala/${g.id}`;
   const sec = ['director', 'secretariat'].includes(g.role);
   const contabil = g.role !== 'profesor';
+  const hrana = ['director', 'secretariat', 'contabilitate'].includes(g.role);
   return h('nav', { class: 'nav-section' },
     h('div', { class: 'nav-title' }, g.name),
-    h('a', { href: '/gradinita', title: 'Înapoi în portalul grădiniței', class: 'nav-link' }, h('span', { class: 'ico' }, '🧸'), h('span', { class: 'nav-text' }, 'Portalul grădiniței')),
+    // același meniu ca în portalul grădiniței (Flavian, 28.12): paginile portalului se deschid acolo, cu grădinița aleasă (?org=)
+    ...[
+      ['', '🏠', 'Prima pagină', true],
+      ['/meniu', '🍽️', 'Meniul săptămânii', true],
+      ['/saptamani', '📅', 'Programul pe 13 săptămâni', true],
+      ['/idei', '💡', 'Idei de activități', true],
+      ['/grupe', '🧩', 'Grupele și educatoarele', sec],
+      ['/personal', '👥', 'Personalul', g.role === 'director'],
+      ['/portii', '🍲', 'Porțiile pentru mâine', hrana],
+      ['/hrana', '💰', 'Hrana pe lună', hrana],
+    ].filter((x) => x[3]).map(([cale, ico, text]) => h('a', { href: `/gradinita${cale}?org=${g.id}`, title: text, class: 'nav-link' }, h('span', { class: 'ico' }, ico), h('span', { class: 'nav-text' }, text))),
     grup('birou', '🗂️', 'Biroul grădiniței', [
       contabil ? navLink(`${base}/birou`, '🏠', 'Panoul biroului') : null,
       navLink(`${base}/pontaj`, '⏱️', 'Pontaj'),

@@ -11,7 +11,7 @@ export default [
     cuvinte: 'after school afterschool portal incep primii pasi animator administrator receptie grupa grupe cont intrare',
     pasi: [
       'Intrați la adresa portalului (/after-school) cu emailul și parola primite.',
-      'Administratorul apasă **👥 Personalul** și invită animatorii (și, dacă e cazul, recepția și contabilitatea): numele, emailul, rolul, apoi **✉️ Trimite invitația**.',
+      'Administratorul apasă în meniul din stânga **👥 Personalul** și invită animatorii (și, dacă e cazul, recepția și contabilitatea): numele, emailul, rolul, apoi **✉️ Trimite invitația**.',
       'Administratorul sau recepția apasă **🧩 Grupele și animatorii** și face grupele (de exemplu „Grupa CP–II” și „Grupa III–IV”).',
       'La fiecare grupă bifați animatorii, apoi apăsați **+ Fă grupa**.',
       'Deschideți grupa, fila **👧 Copiii**, și adăugați copiii, cu clasa și școala lor: cu mâna sau din Excel.',
@@ -164,7 +164,7 @@ export default [
     pagini: [],
     cuvinte: 'meniu pranz gustare mancare masa catering alergeni alergii lapte gluten oua alergie',
     pasi: [
-      'Pe prima pagină apăsați **🍽️ Meniul săptămânii**.',
+      'În meniul din stânga apăsați **🍽️ Meniul săptămânii**.',
       'Administratorul sau recepția scrie prânzul și gustarea fiecărei zile și deschide „Alergeni…” ca să-i bifeze.',
       'Apăsați **💾 Salvează meniul**. Cu **📋 Copiază din săptămâna trecută** completați zilele goale.',
       'Alergiile unui copil le trece animatorul grupei (sau administratorul): fila **👧 Copiii**, butonul **⚠️ Alergii**, bifați alergenii și apăsați **💾 Salvează**.',

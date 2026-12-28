@@ -1547,3 +1547,9 @@ table.en-grila td { padding: 3px 4px; }
 .incarca-start { min-height: 60vh; justify-content: center; font-weight: 700; color: var(--muted, #6b6457); }
 .stat-bara { min-width: 80px; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
 .stat-bara > span { display: block; height: 100%; background: var(--primary, #4f46e5); border-radius: 4px; }
+
+/* 🧸 Biroul unei grădinițe: același meniu, în tema mov a portalului grădiniței */
+.sidebar.tema-gradinita { background: #3b0f80; color: #ede9fe; }
+.sidebar.tema-gradinita .nav-title, .sidebar.tema-gradinita .me-role { color: #c4b5fd; }
+.sidebar.tema-gradinita .nav-link { color: #ede9fe; }
+.sidebar.tema-gradinita .sigla.in-bara { box-shadow: 0 0 0 2px #c4b5fd; }

@@ -231,6 +231,15 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v137 (nepublicată încă)
+- **🧸 Portalul grădiniței arată ca platforma școlii** (cerut de Flavian pe 28.12: „același UI UX și într-o parte și în
+  alta”). Meniul e în stânga, cu sigla, numele grădiniței, paginile (prima pagină, grupele, meniul săptămânii, programul
+  pe 13 săptămâni, ideile, grupele și educatoarele, personalul, porțiile, hrana) și grupurile **🗂️ Biroul grădiniței** și
+  **💼 Contabilitate**, care se deschid în jos; jos contul, manualul și ieșirea. Se strânge la iconițe cu **«**, iar pe
+  telefon se deschide cu **☰ Meniu**. Rămâne tema mov a portalului; pe paginile biroului, meniul din stânga e același și
+  tot mov. La after-school, același meniu. Manualul: articolele grădiniței și ale after-school-ului spun „în meniul din
+  stânga” în loc de „pe prima pagină”.
+
 ### v136 (publicată pe 28.12.2026)
 - **📅 Material pentru 3 luni de pilot în grădiniță** (cerut de Flavian pe 27.12: „material pentru 3 luni, ca să o pot da
   3 luni la testare”). În portalul grădiniței, **📅 Programul pe 13 săptămâni**: pentru fiecare săptămână scopul, cuvintele
@@ -277,7 +286,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   schimbă. Articol nou: `gradinita-privata` (manualul grădiniței).
 - **📚 Conținut nou pentru cei mici și pentru grădiniță** (cerut de Flavian pe 27.12: „acum hai să facem și conținut”; planul
   în `docs/gradinita/continut-plan.md`). Totul scris de noi, fără voce nouă încă (vocea după 18.01):
-  - **💡 Idei de activități** în portalul grădiniței (prima pagină, toată echipa): 108 activități pe cele 6 teme anuale
+  - **💡 Idei de activități** în portalul grădiniței (meniul din stânga, toată echipa): 108 activități pe cele 6 teme anuale
     (15 pe domenii experiențiale, 3 pe fiecare domeniu, 2 pe centre, una de dezvoltare personală), cu filtre (temă, domeniu,
     categorie, grupă), căutare și tipărire; plus **🌅 Întâlnirea de dimineață și tranzițiile** (30 de idei, 20 de numărători și
     jocuri scurte). Idei de adaptat, nu documente oficiale. Articol nou: `gradinita-idei` (manualul grădiniței).
