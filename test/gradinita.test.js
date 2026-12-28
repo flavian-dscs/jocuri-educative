@@ -74,6 +74,12 @@ test('portalul grădiniței: grupe, copii, prezență, comunicare, meniu, alergi
     assert.equal(r.status, 201);
     const gid = r.body.grupa.id;
     assert.equal(r.body.grupa.educatoare[0].id, ed1);
+    // 👥 echipa grupei: ajutorul (îngrijitoarea, profesorul de sprijin), doar nume și rol; rol necunoscut → îngrijitoare
+    r = await dir('PUT', `/api/gradinita/${orgId}/grupe/${gid}`, { nume: 'Grupa mică Buburuzele', nivel: 'mica', program: 'prelungit', educatoare: [ed1], ajutor: [{ nume: 'Doina Rusu', rol: 'ingrijitoare' }, { nume: 'Andrei Vlad', rol: 'sprijin' }, { nume: 'X', rol: 'altceva' }, { nume: '  ' }] });
+    assert.equal(r.status, 200);
+    assert.deepEqual(r.body.grupa.ajutor.map((a) => [a.nume, a.rol]), [['Doina Rusu', 'ingrijitoare'], ['Andrei Vlad', 'sprijin'], ['X', 'ingrijitoare']]);
+    r = await dir('PUT', `/api/gradinita/${orgId}/grupe/${gid}`, { nume: 'Grupa mică Buburuzele', nivel: 'mica', program: 'prelungit', educatoare: [ed1], ajutor: [{ nume: 'Doina Rusu', rol: 'ingrijitoare' }, { nume: 'Andrei Vlad', rol: 'sprijin' }] });
+    assert.equal(r.body.grupa.ajutor.length, 2);
     const gid2 = (await sec('POST', `/api/gradinita/${orgId}/grupe`, { nume: 'Grupa mare', nivel: 'mare' })).body.grupa.id;
     assert.equal((await e1('GET', `/api/gradinita/${orgId}`)).body.grupe.length, 1, 'educatoarea își vede doar grupa ei');
     assert.equal((await e2('GET', `/api/gradinita/${orgId}/grupe/${gid}`)).status, 403);
@@ -140,10 +146,39 @@ test('portalul grădiniței: grupe, copii, prezență, comunicare, meniu, alergi
     const aid = r.body.id;
     assert.equal((await dir('POST', `/api/gradinita/${orgId}/anunturi`, { titlu: 'Vacanța', text: 'Program redus.' })).status, 201);
 
+    // 🗓️ anul grupei: 36 de săptămâni, ordinea propusă, schimbată de educatoarea grupei; bifele; săptămâna în curs la părinte
+    r = await e1('GET', `/api/gradinita/${orgId}/grupe/${gid}/plan`);
+    assert.equal(r.status, 200);
+    assert.equal(r.body.sloturi.length, 36);
+    assert.equal(r.body.propusa, true);
+    assert.equal(r.body.sloturi[0].saptamana.id, 'corpul-meu');
+    assert.equal(r.body.curenta, 1);
+    assert.equal(r.body.poate_schimba, true);
+    assert.equal((await e1('PUT', `/api/gradinita/${orgId}/grupe/${gid2}/plan`, { ordine: [] })).status, 403, 'nu la grupa altcuiva');
+    const ord = r.body.sloturi.map((x) => x.saptamana?.id || null);
+    r = await e1('PUT', `/api/gradinita/${orgId}/grupe/${gid}/plan`, { ordine: ['toamna', 'toamna', 'nu-exista', ...ord.filter((x) => x !== 'toamna')] });
+    assert.equal(r.status, 200);
+    assert.equal(r.body.sloturi[0].saptamana.id, 'toamna');
+    assert.equal(r.body.sloturi[1].saptamana, null, 'dublura se scoate');
+    assert.equal(r.body.sloturi[2].saptamana, null, 'săptămâna necunoscută se scoate');
+    assert.equal(r.body.sloturi.filter((x) => x.saptamana?.id === 'toamna').length, 1);
+    r = await e1('POST', `/api/gradinita/${orgId}/grupe/${gid}/plan/1/facut`, { facut: true });
+    assert.equal(r.body.sloturi[0].facut, true);
+    assert.equal(r.body.curenta, 4, 'trece la următoarea săptămână cu temă');
+    assert.equal((await e1('POST', `/api/gradinita/${orgId}/grupe/${gid}/plan/2/facut`, { facut: true })).status, 400, 'loc fără temă');
+    const act = r.body.sloturi[0].saptamana.activitati[0];
+    r = await e1('POST', `/api/gradinita/${orgId}/grupe/${gid}/bife`, { activitate_id: act, facut: true });
+    assert.deepEqual(r.body.bife, [act]);
+    assert.equal((await e1('POST', `/api/gradinita/${orgId}/grupe/${gid}/bife`, { activitate_id: 'nu-exista', facut: true })).status, 404);
+
     // pagina părintelui (fără cont): vede anunțurile, meniul, confirmă citirea, trimite cereri
     const tokenAna = ana.link.split('/').pop();
     const p = sesiune();
     r = await p('GET', `/api/gradinita/p/${tokenAna}`);
+    assert.deepEqual(r.body.echipa, { educatoare: [r.body.echipa.educatoare[0]], ajutor: [{ nume: 'Doina Rusu', rol: 'ingrijitoare', rol_text: 'Îngrijitoare' }, { nume: 'Andrei Vlad', rol: 'sprijin', rol_text: 'Profesor de sprijin' }] }, 'părintele vede echipa grupei');
+    assert.equal(r.body.echipa.educatoare.length, 1);
+    assert.equal(r.body.saptamana?.slot, 4, 'părintele vede săptămâna în curs a grupei');
+    assert.ok(r.body.saptamana.parinti && r.body.saptamana.titlu);
     assert.equal(r.status, 200);
     assert.equal(r.body.copil.prenume, 'Ana');
     assert.equal(r.body.anunturi.length, 2);
@@ -245,6 +280,48 @@ test('portalul grădiniței: grupe, copii, prezență, comunicare, meniu, alergi
   }
 });
 
+test('centrul demo: bara de jos trece în contul educatoarei (fără parolă) și înapoi la administrator', async () => {
+  const { createApp } = require('../server/index');
+  const server = createApp().listen(0);
+  const port = server.address().port;
+  const sesiune = () => { let cookie = ''; return async (metoda, url, body) => {
+    const r = await fetch(`http://127.0.0.1:${port}${url}`, { method: metoda, headers: { 'Content-Type': 'application/json', Cookie: cookie }, body: body ? JSON.stringify(body) : undefined });
+    for (const c of r.headers.getSetCookie()) { const v = c.split(';')[0]; if (!/=$/.test(v)) cookie = v; } // ultima sesiune (după ștergerea celei vechi)
+    return { status: r.status, body: await r.json().catch(() => ({})) };
+  }; };
+  try {
+    const { run, one } = require('../server/db');
+    const { hashPassword } = require('../server/auth');
+    run("INSERT INTO users (email, name, password_hash, must_change_password, is_superadmin, acord_la) VALUES ('adm-demo@t.ro', 'Admin', ?, 0, 1, datetime('now'))", hashPassword('parola123'));
+    const a = sesiune();
+    assert.equal((await a('POST', '/api/auth/login', { email: 'adm-demo@t.ro', password: 'parola123' })).status, 200);
+    const rd = await a('POST', '/api/gradinita/demo');
+    assert.equal(rd.status, 200, JSON.stringify(rd.body));
+    const org = rd.body.org;
+    let r = await a('GET', '/api/gradinita/demo/stare');
+    assert.equal(r.body.activ, true);
+    assert.equal(r.body.org.id, org.id);
+    const ed = r.body.conturi.find((c) => /Educatoare · Grupa mică/.test(c.rol));
+    assert.ok(ed, 'educatoarea grupei mici e în listă');
+    assert.equal(r.body.parinti.length, 3);
+    assert.equal((await a('POST', '/api/gradinita/demo/schimba', { id: 999999 })).status, 404);
+    r = await a('POST', '/api/gradinita/demo/schimba', { id: ed.id });
+    assert.equal(r.status, 200);
+    r = await a('GET', '/api/gradinita/eu');
+    assert.equal(r.body.user.id, ed.id);
+    assert.equal(r.body.user.acord, true);
+    assert.equal(r.body.demo_admin, true);
+    r = await a('GET', '/api/gradinita/demo/stare');
+    assert.equal(r.body.eu, ed.id);
+    await a('POST', '/api/gradinita/demo/schimba', { id: r.body.admin_id });
+    assert.equal((await a('GET', '/api/gradinita/eu')).body.user.is_superadmin, true, 'înapoi la administrator');
+    const e = sesiune();
+    run("UPDATE users SET password_hash = ? WHERE id = ?", hashPassword('parola123'), ed.id);
+    await e('POST', '/api/auth/login', { email: one('SELECT email FROM users WHERE id = ?', ed.id).email, password: 'parola123' });
+    assert.equal((await e('POST', '/api/gradinita/demo/schimba', { id: ed.id })).status, 403, 'educatoarea singură nu folosește bara');
+  } finally { server.close(); }
+});
+
 test('ajutorul portalului („❔ Cum fac?”): articole complete, butoanele scrise ca pe ecran, separat de manualul școlii', async () => {
   const fs = require('node:fs');
   const path = require('node:path');
@@ -252,7 +329,7 @@ test('ajutorul portalului („❔ Cum fac?”): articole complete, butoanele scr
   const text = fs.readFileSync(path.join(dir, 'js/manual/art-gradinita.js'), 'utf8');
   const lista = new Function(`return (${text.slice(text.indexOf('export default') + 14).trim().replace(/;\s*$/, '')});`)();
   assert.ok(lista.length >= 8);
-  const surse = ['js/centru/portal.js', 'js/centru/parinte.js'].map((f) => fs.readFileSync(path.join(dir, f), 'utf8')).join('\n');
+  const surse = ['js/centru/portal.js', 'js/centru/parinte.js', 'js/centru/arata.js'].map((f) => fs.readFileSync(path.join(dir, f), 'utf8')).join('\n');
   const lipsa = [];
   for (const a of lista) {
     assert.ok(/^gradinita-[a-z-]+$/.test(a.id) && /\?$/.test(a.titlu), a.id);

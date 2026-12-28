@@ -11,9 +11,9 @@ const { hashPassword } = require('./auth');
 
 const NUME_ORG = 'Grădinița demo „Ursuleții”';
 const GRUPE = [
-  { nume: 'Grupa mică „Buburuzele”', nivel: 'mica', program: 'prelungit', varsta: 3, educatoare: 'Elena Mureșan' },
-  { nume: 'Grupa mijlocie „Fluturașii”', nivel: 'mijlocie', program: 'normal', varsta: 4, educatoare: 'Ioana Dobre' },
-  { nume: 'Grupa mare „Albinuțele”', nivel: 'mare', program: 'prelungit', varsta: 5, educatoare: 'Maria Stancu' },
+  { nume: 'Grupa mică „Buburuzele”', nivel: 'mica', program: 'prelungit', varsta: 3, educatoare: 'Elena Mureșan', ajutor: [{ nume: 'Doina Rusu', rol: 'ingrijitoare' }] },
+  { nume: 'Grupa mijlocie „Fluturașii”', nivel: 'mijlocie', program: 'normal', varsta: 4, educatoare: 'Ioana Dobre', ajutor: [{ nume: 'Mariana Tudor', rol: 'ingrijitoare' }, { nume: 'Andrei Vlad', rol: 'sprijin' }] },
+  { nume: 'Grupa mare „Albinuțele”', nivel: 'mare', program: 'prelungit', varsta: 5, educatoare: 'Maria Stancu', ajutor: [{ nume: 'Florica Neagu', rol: 'ingrijitoare' }] },
 ];
 const PRENUME = ['Ana', 'Matei', 'Sofia', 'David', 'Maria', 'Luca', 'Ilinca', 'Tudor', 'Eva', 'Andrei', 'Daria', 'Victor', 'Irina', 'Mihai', 'Clara', 'Radu', 'Ioana', 'Vlad', 'Alesia', 'Ștefan', 'Bianca', 'Rareș', 'Natalia', 'Petru', 'Carla', 'Sebastian', 'Emma', 'Toma', 'Yasmina', 'Filip', 'Alma', 'Bogdan', 'Sara', 'Cristian', 'Iris', 'Teodor'];
 const NUME = ['Popa', 'Ionescu', 'Stan', 'Dumitru', 'Moldovan', 'Lungu', 'Barbu', 'Nistor', 'Toma', 'Rusu', 'Marin', 'Ene'];
@@ -33,7 +33,8 @@ function organizatia() {
 function educatoare(org, nume, i) {
   const email = `educatoare${i + 1}@gradinita.demo.skoolplay.ro`;
   let u = one('SELECT * FROM users WHERE email = ?', email);
-  if (!u) u = one('SELECT * FROM users WHERE id = ?', Number(run('INSERT INTO users (email, name, password_hash, must_change_password) VALUES (?, ?, ?, 0)', email, nume, hashPassword(crypto.randomBytes(18).toString('base64url'))).lastInsertRowid));
+  if (!u) u = one('SELECT * FROM users WHERE id = ?', Number(run("INSERT INTO users (email, name, password_hash, must_change_password, acord_la) VALUES (?, ?, ?, 0, datetime('now'))", email, nume, hashPassword(crypto.randomBytes(18).toString('base64url'))).lastInsertRowid));
+  run("UPDATE users SET acord_la = COALESCE(acord_la, datetime('now')) WHERE id = ?", u.id); // cont inventat, ca la școala demo: intră din bara demo fără pagina de acord
   run("INSERT INTO org_members (org_id, user_id, role) VALUES (?, ?, 'profesor') ON CONFLICT DO UPDATE SET active = 1, role = 'profesor'", org.id, u.id);
   return u;
 }
@@ -54,7 +55,7 @@ function refa(admin) {
   let k = 0;
   GRUPE.forEach((x, gi) => {
     const ed = educatoare(org, x.educatoare, gi);
-    const gr = G.salveazaGrupa({ id: org.id }, { nume: x.nume, nivel: x.nivel, program: x.program, educatoare: [ed.id] });
+    const gr = G.salveazaGrupa({ id: org.id }, { nume: x.nume, nivel: x.nivel, program: x.program, educatoare: [ed.id], ajutor: x.ajutor || [] }); // 👥 echipa grupei: și îngrijitoarea (și profesorul de sprijin)
     const grupa = one('SELECT * FROM gr_grupe WHERE id = ?', gr.id);
     const copii = [];
     for (let i = 0; i < 12; i++, k++) copii.push(G.adaugaCopil({ id: org.id }, grupa, { prenume: PRENUME[k % PRENUME.length], nume: NUME[(k * 5) % NUME.length], varsta: x.varsta + (rnd() < 0.3 ? 1 : 0) }));

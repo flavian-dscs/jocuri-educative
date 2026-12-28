@@ -213,6 +213,22 @@ function paginaBirouGradinita(path) {
   const voie = g.role === 'profesor' ? PAGINI_EDUCATOARE : PAGINI_BIROU_GRADINITA;
   return { g, voie: voie.includes(m[2]), acasa: `/scoala/${g.id}/${g.role === 'profesor' ? 'pontaj' : 'birou'}` };
 }
+// 🧸 Grădinița-structură: biroul ei e al școlii coordonatoare. Venit din portalul grădiniței (?gradinita=<id>&nume=…),
+// omul rămâne cu meniul grădiniței pe paginile biroului școlii (Flavian, 28.12: „trebuie să rămânem tot la grădiniță”).
+const CHEIE_STRUCTURA = 'je:birou-din-gradinita';
+function birouDinGradinita(path, routeOrgId) {
+  const m = path.match(/^\/scoala\/(\d+)\/([a-z-]+)$/);
+  const q = new URLSearchParams(location.search);
+  try {
+    if (m && q.get('gradinita')) sessionStorage.setItem(CHEIE_STRUCTURA, JSON.stringify({ scoala: Number(m[1]), gid: Number(q.get('gradinita')), nume: String(q.get('nume') || 'Grădinița').slice(0, 120) }));
+    const x = JSON.parse(sessionStorage.getItem(CHEIE_STRUCTURA) || 'null');
+    if (!x) return null;
+    if (!m || Number(m[1]) !== x.scoala || !PAGINI_BIROU_GRADINITA.includes(m[2])) { sessionStorage.removeItem(CHEIE_STRUCTURA); return null; } // altă pagină: înapoi la școală
+    return Number(routeOrgId) === x.scoala ? x : null;
+  } catch {
+    return null;
+  }
+}
 /** Pagina de start a școlii, după rol: directorul în panou, personalul în birou, profesorii la clasele lor. */
 const acasaScoala = (o) => (o.role === 'director' ? `/scoala/${o.id}` : ROLURI_PERSONAL.includes(o.role) ? `/scoala/${o.id}/birou` : `/scoala/${o.id}/clasele-mele`);
 
@@ -521,7 +537,8 @@ function layout(main, path, routeOrgId) {
     );
   }
   // 🧸 portalul grădiniței e o pagină separată (fără data-link: se încarcă alt cod, nu o pagină a școlii)
-  if ((state.gradinite?.length || u.is_superadmin) && !(routeOrgId && !u.is_superadmin && gradinitaBirou(routeOrgId)))
+  const structura = birouDinGradinita(path, routeOrgId);
+  if ((state.gradinite?.length || u.is_superadmin) && !structura && !(routeOrgId && !u.is_superadmin && gradinitaBirou(routeOrgId)))
     sections.push(h('nav', { class: 'nav-section' }, h('div', { class: 'nav-title' }, 'Grădinița'),
       h('a', { href: '/gradinita', title: 'Portalul grădiniței', class: 'nav-link' }, h('span', { class: 'ico' }, '🧸'), h('span', { class: 'nav-text' }, 'Portalul grădiniței'))));
 
@@ -529,7 +546,8 @@ function layout(main, path, routeOrgId) {
   const gr = routeOrgId && !u.is_superadmin ? gradinitaBirou(routeOrgId) : null;
   const org = gr || state.orgs.find((o) => o.id === orgId);
   const role = u.is_superadmin && !org ? 'superadmin' : org?.role;
-  if (gr) sections.push(meniuBirouGradinita(gr, navLink, grup));
+  const grMeniu = gr || (structura && (org || u.is_superadmin) ? { id: structura.scoala, gid: structura.gid, name: structura.nume, role: org?.role || 'director', structura: true } : null);
+  if (grMeniu) sections.push(meniuBirouGradinita(grMeniu, navLink, grup));
   else if (orgId && (org || (u.is_superadmin && routeOrgId))) {
     const base = `/scoala/${orgId}`;
     const isAdmin = role === 'director' || u.is_superadmin;
@@ -607,11 +625,11 @@ function layout(main, path, routeOrgId) {
     );
   }
 
-  if (orgId && org && !gr && !ROLURI_PERSONAL.includes(org.role)) sections.push(meniuClasa(orgId, path, navLink));
+  if (orgId && org && !grMeniu && !ROLURI_PERSONAL.includes(org.role)) sections.push(meniuClasa(orgId, path, navLink));
 
   const sidebar = h(
     'aside',
-    { class: 'sidebar' },
+    { class: grMeniu ? 'sidebar tema-gradinita' : 'sidebar' },
     h(
       'div',
       { class: 'sidebar-top' },
@@ -624,8 +642,8 @@ function layout(main, path, routeOrgId) {
       { class: 'sidebar-footer' },
       h('div', { class: 'me' }, h('div', { class: 'me-name' }, u.name), h('div', { class: 'me-role' }, u.is_superadmin ? ROLE_LABEL.superadmin : gr && org.role === 'profesor' ? 'Educatoare' : ROLE_LABEL[org?.role] || '')),
       butonSunete(),
-      u.is_superadmin || gr || ROLURI_PERSONAL.includes(org?.role) ? null : navLink('/invita', '🤝', 'Invită un coleg'),
-      u.is_superadmin || gr || ROLURI_PERSONAL.includes(org?.role) ? null : navLink('/adeverinta', '🎖️', 'Adeverință portofoliu'),
+      u.is_superadmin || grMeniu || ROLURI_PERSONAL.includes(org?.role) ? null : navLink('/invita', '🤝', 'Invită un coleg'),
+      u.is_superadmin || grMeniu || ROLURI_PERSONAL.includes(org?.role) ? null : navLink('/adeverinta', '🎖️', 'Adeverință portofoliu'),
       navLink('/manual', '📘', 'Manualul aplicației'),
       navLink('/profil', '👤', 'Contul meu'),
       h('a', { href: '#', class: 'nav-link', title: 'Ieșire', onclick: logout }, h('span', { class: 'ico' }, '🚪'), h('span', { class: 'nav-text' }, 'Ieșire')),
@@ -641,10 +659,21 @@ function meniuBirouGradinita(g, navLink, grup) {
   const base = `/scoala/${g.id}`;
   const sec = ['director', 'secretariat'].includes(g.role);
   const contabil = g.role !== 'profesor';
+  const hrana = ['director', 'secretariat', 'contabilitate'].includes(g.role);
   return h('nav', { class: 'nav-section' },
     h('div', { class: 'nav-title' }, g.name),
-    h('a', { href: '/gradinita', title: 'Înapoi în portalul grădiniței', class: 'nav-link' }, h('span', { class: 'ico' }, '🧸'), h('span', { class: 'nav-text' }, 'Portalul grădiniței')),
-    grup('birou', '🗂️', 'Biroul grădiniței', [
+    // același meniu ca în portalul grădiniței (Flavian, 28.12): paginile portalului se deschid acolo, cu grădinița aleasă (?org=)
+    ...[
+      ['', '🏠', 'Prima pagină', true],
+      ['/meniu', '🍽️', 'Meniul săptămânii', true],
+      ['/saptamani', '📅', 'Programul pe 13 săptămâni', true],
+      ['/idei', '💡', 'Idei de activități', true],
+      ['/grupe', '🧩', 'Grupele și educatoarele', sec],
+      ['/personal', '👥', 'Personalul', g.role === 'director'],
+      ['/portii', '🍲', 'Porțiile pentru mâine', hrana],
+      ['/hrana', '💰', 'Hrana pe lună', hrana],
+    ].filter((x) => x[3]).map(([cale, ico, text]) => h('a', { href: `/gradinita${cale}?org=${g.gid || g.id}`, title: text, class: 'nav-link' }, h('span', { class: 'ico' }, ico), h('span', { class: 'nav-text' }, text))),
+    grup('birou', '🗂️', g.structura ? 'Biroul școlii coordonatoare' : 'Biroul grădiniței', [
       contabil ? navLink(`${base}/birou`, '🏠', 'Panoul biroului') : null,
       navLink(`${base}/pontaj`, '⏱️', 'Pontaj'),
       contabil ? navLink(`${base}/documente-birou`, '🗄️', 'Documentele biroului') : null,

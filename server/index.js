@@ -108,7 +108,7 @@ function createApp() {
     next();
   });
 
-  app.get('/api/health', (_req, res) => res.json({ ok: true }));
+  app.get('/api/health', (_req, res) => res.json({ ok: true, pornit_de_min: Math.round(process.uptime() / 60) })); // de cât timp merge serverul (după o cădere, Render îl repornește)
   // perioada de testare (CUFAR_TREPTAT nepornit): ce se deschide treptat (de ex. episoadele benzilor) e deschis tot
   app.get('/api/testare', (_req, res) => res.json({ testare: require('./cufar').PENTRU_TESTARE }));
   app.use('/api', require('./auth').blocheazaPersonal); // secretariatul, contabilitatea, personalul de proiect: fără jocuri, lecții, întrebări
@@ -277,6 +277,12 @@ if (require.main === module) {
   if (process.env.SEED_DEMO === '0') require('./seed-demo').stergeDemo();
   const port = Number(process.env.PORT) || 3000;
   createApp().listen(port, () => console.log(`Platforma rulează la http://localhost:${port}`));
+  // 🩺 memoria serverului în jurnal (Render → Logs), la 15 minute: după o cădere („Exited with status 134”, de obicei memoria
+  // plină) se vede cum a crescut înainte. Doar cifre, fără date ale oamenilor.
+  const mb = (x) => Math.round(x / 1048576);
+  const memorie = (cand) => { const m = process.memoryUsage(); console.log(`[memorie] ${cand}: rss=${mb(m.rss)}MB heap=${mb(m.heapUsed)}/${mb(m.heapTotal)}MB extern=${mb(m.external)}MB`); };
+  memorie('la pornire');
+  setInterval(() => memorie(`după ${Math.round(process.uptime() / 60)} min`), 15 * 60e3).unref();
   // 📚 catalogul conținutului pentru Kooli: îl numărăm din timp, ca prima întrebare să nu aștepte
   setTimeout(() => require('./catalog-asistent').construieste().catch((e) => console.error('Catalogul lui Kooli:', e.message)), 15_000).unref();
   // rezumatul de seară pentru părinți (aplicația pentru familii): verificăm la fiecare 10 minute

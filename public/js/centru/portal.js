@@ -20,6 +20,7 @@ const stare = { eu: null, org: null, info: null };
 const ETICHETA_ROL = AS
   ? { director: 'Administrator', profesor: 'Animator', secretariat: 'Recepție', contabilitate: 'Contabilitate', proiect: 'Personal' }
   : { director: 'Director', profesor: 'Educatoare', secretariat: 'Secretariat', contabilitate: 'Contabilitate', proiect: 'Personal proiect' };
+const ROLURI_AJUTOR = { ingrijitoare: 'Îngrijitoare', sprijin: 'Profesor de sprijin', ajutor: 'Ajutor la grupă' }; // ca pe server (gradinita.js)
 const ZILE = ['duminică', 'luni', 'marți', 'miercuri', 'joi', 'vineri', 'sâmbătă'];
 const LUNI = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
 const data = (zi) => { const d = new Date(`${zi}T12:00:00Z`); return `${ZILE[d.getUTCDay()]}, ${d.getUTCDate()} ${LUNI[d.getUTCMonth()]}`; };
@@ -28,7 +29,7 @@ const ziPlus = (zi, n) => { const d = new Date(`${zi}T12:00:00Z`); d.setUTCDate(
 const numeCopil = (c) => `${c.prenume} ${c.nume || ''}`.trim();
 
 const pune = (loc, ...copii) => loc.replaceChildren(...copii.filter(Boolean));
-const pagina = (...copii) => app.replaceChildren(h('div', { class: 'g-layout' }, bara(), h('main', { class: 'g-pagina' }, ...copii.filter(Boolean))));
+const pagina = (...copii) => app.replaceChildren(cadru(h('main', { class: 'g-pagina' }, ...copii.filter(Boolean))));
 const card = (titlu, ...continut) => h('section', { class: 'g-card' }, titlu ? h('h2', {}, titlu) : null, ...continut.filter(Boolean));
 const eroare = (m) => h('p', { class: 'g-eroare', role: 'alert' }, m);
 const nota = (m) => h('p', { class: 'g-nota' }, m);
@@ -53,14 +54,117 @@ const lei = (b) => `${(Number(b || 0) / 100).toLocaleString('ro-RO', { minimumFr
 const numeLuna = (l) => `${LUNI[Number(l.slice(5, 7)) - 1]} ${l.slice(0, 4)}`;
 const lunaPlus = (l, n) => { const [a, m] = l.split('-').map(Number); return new Date(Date.UTC(a, m - 1 + n, 15)).toISOString().slice(0, 7); };
 
-function bara() {
-  return h('header', { class: 'g-bara' },
-    h('a', { class: 'g-logo', href: B, onclick: (e) => { e.preventDefault(); mergi(B); } }, t('🧸 '), h('b', {}, 'sKOOLplay'), AS ? ' After-school' : ' Grădinița'),
-    stare.org ? h('span', { class: 'g-org' }, stare.org.name) : null,
+// ---------------------------------------------------------------- cadrul: meniul din stânga, ca în platforma școlii
+// Aceeași așezare ca școala (Flavian, 28.12: „același UI UX și într-o parte și în alta”): meniul în stânga, cu sigla,
+// numele grădiniței, paginile și grupurile care se deschid în jos (🗂️ Biroul, 💼 Contabilitate), jos contul și ieșirea;
+// se strânge la iconițe (« ) și, pe telefon, se deschide cu „☰ Meniu”. Tema rămâne cea mov a portalului.
+const sigla = () => h('span', { class: 'sigla in-bara' },
+  h('img', { class: 'sigla-tot', src: '/img/logo/skoolplay.webp', alt: 'sKOOLplay', draggable: 'false', width: '480', height: '497' }),
+  h('img', { class: 'sigla-semn', src: '/img/logo/skoolplay-semn-192.webp', alt: '', 'aria-hidden': 'true', draggable: 'false', width: '192', height: '192', loading: 'lazy' }),
+  h('small', { class: 'sigla-by' }, AS ? 'After-school' : 'Grădinița'));
+const CHEIE_MIC = `${CHEIE}:meniu-mic`;
+const meniuMic = () => { try { return localStorage.getItem(CHEIE_MIC) === '1'; } catch { return false; } };
+const cheieGrup = (k) => `${CHEIE}:meniu-grup:${k}`;
+
+function cadru(main) {
+  const aside = h('aside', { class: 'g-sidebar' },
+    h('div', { class: 'g-sidebar-top' },
+      h('a', { class: 'g-logo', href: B, title: 'Prima pagină', onclick: (e) => { e.preventDefault(); mergi(B); } }, sigla()),
+      h('button', { class: 'g-meniu-strange', type: 'button', title: 'Micșorează / mărește meniul', 'aria-label': 'Micșorează sau mărește meniul', onclick: (e) => {
+        const mic = e.currentTarget.closest('.g-cadru').classList.toggle('meniu-mic');
+        try { localStorage.setItem(CHEIE_MIC, mic ? '1' : '0'); } catch { /* rămâne doar pe pagina aceasta */ }
+      } }, h('span', { 'aria-hidden': 'true' }, '«'))),
+    ...meniu(),
+    h('div', { class: 'g-sidebar-footer' },
+      stare.eu?.user ? h('div', { class: 'g-me' }, h('div', { class: 'g-me-nume' }, stare.eu.user.name), h('div', { class: 'g-me-rol' }, stare.org ? ETICHETA_ROL[stare.org.role] || '' : stare.eu.user.is_superadmin ? 'Administrator platformă' : '')) : null,
+      stare.eu?.user?.is_superadmin ? navAfara('/platforma', '📊', 'Panoul platformei') : null,
+      stare.info ? navLink(`${B}/ajutor`, '📘', t('Manualul grădiniței')) : null,
+      stare.eu?.user ? h('a', { href: '#', class: 'g-nav-link', title: 'Ieșire', onclick: (e) => { e.preventDefault(); iesi(); } }, h('span', { class: 'ico' }, '🚪'), h('span', { class: 'nav-text' }, 'Ieșire')) : null));
+  aside.addEventListener('click', (e) => e.target.closest('a') && aside.classList.remove('open'));
+  const sus = h('div', { class: 'g-bara-sus' },
+    h('button', { class: 'g-btn alb mic g-meniu-telefon', type: 'button', onclick: () => aside.classList.toggle('open') }, '☰ Meniu'),
     h('span', { class: 'g-spatiu' }),
-    stare.info ? link('❔ Cum fac?', `${B}/ajutor`, 'g-btn alb mic') : null,
-    stare.eu?.user ? h('span', { class: 'g-muted g-cine' }, stare.eu.user.name, stare.org ? ` · ${ETICHETA_ROL[stare.org.role] || ''}` : '') : null,
-    stare.eu?.user ? h('button', { class: 'g-btn alb mic', onclick: iesi }, 'Ieșire') : null);
+    stare.info ? link('❔ Cum fac?', `${B}/ajutor`, 'g-btn alb mic') : null);
+  return h('div', { class: `g-cadru ${meniuMic() ? 'meniu-mic' : ''}` }, aside, h('div', { class: 'g-coloana' }, sus, main));
+}
+
+/** Un link din meniu; activ pe pagina lui (și pe paginile de sub ea, dacă nu e „exact”). */
+function navLink(href, ico, text, exact = false) {
+  const p = location.pathname.replace(/\/+$/, '') || B;
+  const activ = exact ? p === href : p === href || p.startsWith(`${href}/`);
+  return h('a', { class: `g-nav-link ${activ ? 'active' : ''}`, href, title: text, 'aria-current': activ ? 'page' : null, onclick: (e) => { e.preventDefault(); mergi(href); } },
+    h('span', { class: 'ico' }, ico), h('span', { class: 'nav-text' }, text));
+}
+/** Link spre biroul și contabilitatea din aplicația de birou (altă pagină, se încarcă de la capăt). */
+const navAfara = (href, ico, text) => h('a', { class: 'g-nav-link', href, title: text }, h('span', { class: 'ico' }, ico), h('span', { class: 'nav-text' }, text));
+/** Grup care se deschide în jos (▾), ca la școală; ține minte cum l-a lăsat omul. Un singur link = linkul simplu. */
+function grup(cheie, ico, text, linkuri) {
+  const l = linkuri.filter(Boolean);
+  if (l.length < 2) return l[0] || null;
+  const aici = l.some((x) => x.classList.contains('active'));
+  let tinut = false;
+  try { tinut = localStorage.getItem(cheieGrup(cheie)) === '1'; } catch { /* fără localStorage */ }
+  const copii = h('div', { class: 'g-nav-grup-copii', role: 'group', 'aria-label': text }, ...l);
+  const el = h('div', { class: 'g-nav-grup' });
+  const cap = h('button', { type: 'button', class: `g-nav-link g-nav-grup-cap ${aici ? 'are-activ' : ''}`, title: text, onclick: () => pune(!el.classList.contains('deschis'), true) },
+    h('span', { class: 'ico' }, ico), h('span', { class: 'nav-text' }, text), h('span', { class: 'g-nav-sageata', 'aria-hidden': 'true' }, '▾'));
+  const pune = (deschis, tine) => {
+    el.classList.toggle('deschis', deschis);
+    cap.setAttribute('aria-expanded', String(deschis));
+    if (tine) try { localStorage.setItem(cheieGrup(cheie), deschis ? '1' : '0'); } catch { /* fără localStorage */ }
+  };
+  el.append(cap, copii);
+  pune(aici || tinut, false);
+  return el;
+}
+
+/** Paginile din meniu, după rol. Biroul și contabilitatea se deschid în aplicația de birou (aceleași ca la școală). */
+function meniu() {
+  const info = stare.info;
+  if (!info) return [];
+  const g = info.gradinita;
+  const r = g.role;
+  const multe = stare.eu.gradinite.filter((o) => o.deschisa);
+  const grupe = (info.grupe || []).map((x) => navLink(`${B}/grupa/${x.id}`, AS ? '🎒' : '🧸', x.nume));
+  const luna = r === 'contabilitate' && !grupe.length ? (info.toate_grupele || []).map((x) => navLink(`${B}/luna/${x.id}`, '📅', `Prezența: ${x.nume}`)) : [];
+  const baza = `/scoala/${stare.org.id}`;
+  const sec = ['director', 'secretariat'].includes(r);
+  const birou = [];
+  if (MODULE.birou) {
+    if (g.prin_scoala) birou.push(navAfara(`/scoala/${g.prin_scoala.id}/birou?gradinita=${stare.org.id}&nume=${encodeURIComponent(stare.org.name)}`, '🗂️', 'Biroul școlii coordonatoare')); // rămâne cu meniul grădiniței
+    else if (g.privat) { if (['director', 'secretariat', 'contabilitate', 'profesor'].includes(r)) birou.push(navAfara(`${baza}/pontaj`, '⏱️', r === 'profesor' ? 'Pontajul meu' : 'Pontajul')); }
+    else if (['director', 'secretariat', 'contabilitate'].includes(r)) {
+      birou.push(grup('birou', '🗂️', 'Biroul grădiniței', [
+        navAfara(`${baza}/birou`, '🏠', 'Panoul biroului'),
+        navAfara(`${baza}/pontaj`, '⏱️', 'Pontaj'),
+        navAfara(`${baza}/documente-birou`, '🗄️', 'Documentele biroului'),
+        sec ? navAfara(`${baza}/registru`, '📒', 'Registrul de intrări-ieșiri') : null,
+      ]));
+      birou.push(grup('contabilitate', '💼', 'Contabilitate', [
+        navAfara(`${baza}/plata-cu-ora`, '🕐', 'Plata cu ora'),
+        navAfara(`${baza}/alop`, '🧾', 'ALOP și CFP'),
+        navAfara(`${baza}/cab`, '📑', 'Bugetul și CAB'),
+        navAfara(`${baza}/opme`, '💸', 'Plăți (OPME)'),
+        navAfara(`${baza}/forexebug`, '📅', 'Forexebug'),
+        navAfara(`${baza}/salarii`, '💶', 'Salarii (EduSAL)'),
+        navAfara(`${baza}/rapoarte`, '📊', 'Rapoarte'),
+      ]));
+    } else if (r === 'profesor') birou.push(navAfara(`${baza}/pontaj`, '⏱️', 'Pontajul meu'));
+  }
+  return [h('nav', { class: 'g-nav-section' },
+    h('div', { class: 'g-nav-title' }, stare.org.name),
+    multe.length > 1 ? h('select', { class: 'g-org-switch', 'aria-label': t('Grădinița'), onchange: (e) => (localStorage.setItem(CHEIE, e.target.value), mergi(B, true), porneste()) }, multe.map((o) => h('option', { value: o.id, selected: o.id === stare.org.id }, o.name))) : null,
+    navLink(B, '🏠', 'Prima pagină', true),
+    grup('grupe', AS ? '🎒' : '🧸', grupe.length === 1 ? t('Grupa mea') : t('Grupele mele'), grupe),
+    ...luna,
+    navLink(`${B}/meniu`, '🍽️', 'Meniul săptămânii'),
+    MODULE.idei ? navLink(`${B}/saptamani`, '📅', 'Programul pe 13 săptămâni') : null,
+    MODULE.idei ? navLink(`${B}/idei`, '💡', 'Idei de activități') : null,
+    roleAdmin() ? navLink(`${B}/grupe`, '🧩', t('Grupele și educatoarele')) : null,
+    info.poate.personal ? navLink(`${B}/personal`, '👥', 'Personalul') : null,
+    birouHrana() ? navLink(`${B}/portii`, '🍲', 'Porțiile pentru mâine') : null,
+    birouHrana() ? navLink(`${B}/hrana`, '💰', g.privat ? 'Situația lunară de plată' : 'Hrana pe lună') : null,
+    ...birou)];
 }
 
 async function iesi() {
@@ -117,6 +221,45 @@ async function porneste() {
   stare.org = deschise.find((o) => o.id === salvat) || deschise[0];
   await incarcaInfo();
   ruta();
+  baraDemo();
+}
+
+// 🎬 bara de jos a centrului demo, ca la școala demo: în ce cont sunteți acum și trecerea, fără parole, la director,
+// la oricare educatoare (animator) sau la pagina unui părinte. Doar administratorul platformei, doar la centrul demo.
+async function baraDemo() {
+  document.querySelector('.demo-bara')?.remove();
+  if (!stare.org?.demo || !(stare.eu.user.is_superadmin || stare.eu.demo_admin)) return;
+  let s;
+  try { s = await api.get(`${B}/demo/stare`); } catch { return; }
+  if (!s.activ || s.org.id !== stare.org.id) return;
+  if (!document.querySelector('link[href="/css/demo-bara.css"]')) document.head.append(h('link', { rel: 'stylesheet', href: '/css/demo-bara.css' }));
+  const curent = s.conturi.find((c) => c.id === s.eu);
+  const mergiLa = async (url) => { try { if (window.caches) await caches.delete('je-api-v1'); } catch {} location.href = url; };
+  const schimba = async (ev, id) => {
+    ev.currentTarget.disabled = true;
+    try { mergiLa((await api.post(`${B}/demo/schimba`, { id })).url); }
+    catch (e) { alert(e.message); ev.currentTarget.disabled = false; }
+  };
+  const panou = h('div', { class: 'demo-panou', hidden: '' },
+    h('div', { class: 'demo-cap' }, h('b', {}, t('🎬 Grădinița demo')), h('small', {}, t('Alegeți contul în care arătați grădinița. Copiii și părinții sunt inventați.'))),
+    h('div', { class: 'demo-sectiune' }, h('div', { class: 'demo-titlu' }, t('La grădiniță')),
+      ...s.conturi.map((c) => h('button', { class: `demo-cont${c === curent ? ' acum' : ''}`, type: 'button', onclick: (ev) => schimba(ev, c.id) }, h('b', {}, c.nume), h('span', {}, c.rol)))),
+    s.parinti.length ? h('div', { class: 'demo-sectiune' }, h('div', { class: 'demo-titlu' }, 'Părinții (pagina lor, fără cont, se deschide într-o filă nouă)'),
+      ...s.parinti.map((p) => h('a', { class: 'demo-cont', href: p.link, target: '_blank', rel: 'noopener' }, h('b', {}, p.nume), h('span', {}, p.rol)))) : null,
+    h('div', { class: 'demo-jos' },
+      h('button', { class: 'demo-actiune', type: 'button', onclick: async (ev) => {
+        if (!confirm(t('Datele grădiniței demo se refac de la capăt. Ce s-a schimbat în timpul prezentării se pierde. Continuați?'))) return;
+        ev.currentTarget.disabled = true;
+        try { await api.post(`${B}/demo`); mergiLa(B); } catch (e) { alert(e.message); ev.currentTarget.disabled = false; }
+      } }, '↻ Reîncarcă datele demo'),
+      s.eu !== s.admin_id ? h('button', { class: 'demo-actiune demo-iesi', type: 'button', onclick: (ev) => schimba(ev, s.admin_id) }, 'Ieși din demo') : null));
+  const buton = h('button', { class: 'demo-buton', type: 'button', 'aria-expanded': 'false', onclick: () => {
+    const deschis = panou.hidden;
+    panou.hidden = !deschis;
+    buton.setAttribute('aria-expanded', String(deschis));
+  } }, '🎬 ', h('span', {}, curent ? `${curent.nume} · ${curent.rol.split(' · ')[0]}` : 'Administratorul platformei'), ' ▾');
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panou.hidden) buton.click(); });
+  document.body.append(h('div', { class: 'demo-bara' }, panou, buton));
 }
 async function incarcaInfo() {
   stare.info = await api.get(`${B}/${stare.org.id}`);
@@ -161,30 +304,18 @@ async function ruta() {
 // ---------------------------------------------------------------- prima pagină
 function acasa() {
   const { info } = stare;
-  const multe = stare.eu.gradinite.filter((o) => o.deschisa);
   const grupe = info.grupe;
   pagina(
     h('div', { class: 'g-titlu' }, h('h1', {}, `Bun venit, ${stare.eu.user.name.split(' ')[0]}!`), h('p', { class: 'g-muted' }, `Azi: ${data(info.zi)}`)),
-    multe.length > 1
-      ? h('label', { class: 'g-form g-alege' }, t('Grădinița'), h('select', { onchange: (e) => (localStorage.setItem(CHEIE, e.target.value), porneste()) }, multe.map((o) => h('option', { value: o.id, selected: o.id === stare.org.id }, o.name))))
-      : null,
     info.gradinita.demo ? nota(t('🧪 Este grădinița demo: copiii, părinții și cererile sunt inventate.')) : null,
     info.gradinita.prin_scoala ? nota(`🏫 Intrați din contul școlii coordonatoare (${info.gradinita.prin_scoala.name}), ca ${info.gradinita.eticheta.toLowerCase()}.`) : null,
-    h('div', { class: 'g-scurtaturi' },
-      link('🍽️ Meniul săptămânii', `${B}/meniu`),
-      MODULE.idei ? link('📅 Programul pe 13 săptămâni', `${B}/saptamani`) : null,
-      MODULE.idei ? link('💡 Idei de activități', `${B}/idei`) : null,
-      roleAdmin() ? link(t('🧩 Grupele și educatoarele'), `${B}/grupe`) : null,
-      stare.info.poate.personal ? link('👥 Personalul', `${B}/personal`) : null,
-      birouHrana() ? link('🍲 Porțiile pentru mâine', `${B}/portii`) : null,
-      birouHrana() ? link(info.gradinita.privat ? '💰 Situația lunară de plată' : '💰 Hrana pe lună', `${B}/hrana`) : null,
-      ...(MODULE.birou ? biroul() : [])),
     grupe.length
       ? h('div', { class: 'g-grila' }, ...grupe.map((g) => h('a', { class: 'g-grupa', href: `${B}/grupa/${g.id}`, onclick: (e) => { e.preventDefault(); mergi(`${B}/grupa/${g.id}`); } },
         h('b', {}, g.nume),
         h('span', { class: 'g-muted' }, [g.nivel_text, g.program_text].filter(Boolean).join(' · ')),
         h('span', {}, `👧 ${g.copii} copii`),
         g.educatoare.length ? h('span', { class: 'g-mic' }, g.educatoare.map((e) => e.name).join(', ')) : h('span', { class: 'g-mic' }, t('Fără educatoare')),
+        (g.ajutor || []).length ? h('span', { class: 'g-mic' }, g.ajutor.map((a) => `${a.nume} (${t(ROLURI_AJUTOR[a.rol] || '').toLowerCase()})`).join(', ')) : null,
         h('span', { class: g.notata_azi ? 'g-eticheta verde' : 'g-eticheta galben' }, g.notata_azi ? `✓ Prezența de azi: ${g.prezenti_azi} prezenți` : '📋 Prezența de azi nu e notată'),
         g.cereri_noi ? h('span', { class: 'g-eticheta rosu' }, `✉️ ${g.cereri_noi} ${g.cereri_noi === 1 ? 'cerere nouă' : 'cereri noi'}`) : null)))
       : info.gradinita.role === 'contabilitate'
@@ -213,20 +344,6 @@ function familiiAcasa() {
       h('p', { class: 'g-mic' }, `Un credit = o familie venită prin after-school care are abonament Premium. ${x.credite_pe_luna} credite = o lună gratuită din abonamentul after-school-ului${x.luni_gratuite ? `: până acum, ${x.luni_gratuite} ${x.luni_gratuite === 1 ? 'lună' : 'luni'}` : ''}. Nu vedeți cine sunt familiile și nici cine plătește.`));
   }).catch(() => loc.remove());
   return loc;
-}
-
-// 🗂️ Biroul și contabilitatea (registrul, pontajul, ALOP, CAB, OPME, Forexebug, EduSAL) sunt aceleași ca la școală:
-// se deschid în aplicația de birou, cu link simplu (se încarcă altă pagină, nu se importă nimic de acolo)
-function biroul() {
-  const r = stare.info.gradinita.role;
-  const baza = `/scoala/${stare.org.id}`;
-  const a = (text, href) => h('a', { class: 'g-btn alb', href }, text);
-  const ps = stare.info.gradinita.prin_scoala; // structura: biroul e al școlii coordonatoare
-  if (ps) return [a('🗂️ Biroul școlii coordonatoare', `/scoala/${ps.id}/birou`)];
-  if (stare.info.gradinita.privat) return ['director', 'secretariat', 'contabilitate', 'profesor'].includes(r) ? [a(r === 'profesor' ? '⏱️ Pontajul meu' : '⏱️ Pontajul', `${baza}/pontaj`)] : []; // 🏡 privată: fără contabilitatea bugetară
-  if (['director', 'secretariat', 'contabilitate'].includes(r)) return [a('🗂️ Biroul și contabilitatea', `${baza}/birou`)];
-  if (r === 'profesor') return [a('⏱️ Pontajul meu', `${baza}/pontaj`)];
-  return [];
 }
 
 // 🏡 De stat sau privată (directorul grădiniței). Privata nu are contabilitatea bugetară (ALOP, CAB, OPME, Forexebug, EduSAL)
@@ -314,19 +431,30 @@ const FILE = [
   ['cereri', '✉️ Cereri'],
   ...(MODULE.seara ? [['seara', '🌙 Raportul de seară']] : []),
   ['luna', '📅 Pe lună'],
+  ...(MODULE.idei ? [['an', '🗓️ Anul grupei']] : []),
 ];
 async function grupaPagina(id, fila) {
   const d = await api.get(`${B}/${stare.org.id}/grupe/${id}`);
   const g = d.grupa;
   const info = stare.info.grupe.find((x) => x.id === id);
   const continut = h('div', { class: 'g-continut' }, h('p', { class: 'g-muted' }, 'Se încarcă…'));
+  // ▶ azi la grupă: săptămâna în curs din „🗓️ Anul grupei”, programul zilei și „Arată copiilor”
+  const aziLaGrupa = h('div', { class: 'g-azi-grupa nu-tipari' });
+  if (MODULE.idei) api.get(`${B}/${stare.org.id}/grupe/${id}/plan`).then((pl) => {
+    const c = pl.sloturi.find((x) => x.slot === pl.curenta)?.saptamana;
+    if (!c) return;
+    pune(aziLaGrupa, h('span', {}, h('b', {}, `▶ Săptămâna aceasta: ${c.emoji} ${c.titlu}`)),
+      link('📖 Programul zilei', `${B}/saptamani/${c.id}?grupa=${id}`, 'g-btn alb mic'),
+      btn('🖥️ Arată copiilor azi', () => arataCopiilor(c.id), 'mic'));
+  }).catch(() => {});
   pagina(
     h('div', { class: 'g-titlu' }, link('← Grupele', B, 'g-inapoi'), h('h1', {}, g.nume), h('p', { class: 'g-muted' }, [g.nivel_text, g.program_text, `${g.copii} copii`, g.educatoare.map((e) => e.name).join(', ')].filter(Boolean).join(' · '))),
     d.atentionari?.length ? h('div', { class: 'g-alerta', role: 'alert' }, h('b', {}, '⚠️ Alergii la meniul de azi'), h('ul', {}, ...d.atentionari.map((a) => h('li', {}, `${a.copil}: ${a.masa} (${a.fel}) are ${a.alergeni.join(', ').toLowerCase()}.`)))) : null,
+    MODULE.idei ? aziLaGrupa : null,
     h('nav', { class: 'g-file', role: 'tablist' }, ...FILE.map(([k, t]) => h('a', { role: 'tab', class: k === fila ? 'activ' : '', 'aria-selected': k === fila ? 'true' : 'false', href: `${B}/grupa/${id}/${k}`, onclick: (e) => { e.preventDefault(); mergi(`${B}/grupa/${id}/${k}`, true); } }, t, k === 'cereri' && info?.cereri_noi ? h('span', { class: 'g-bulina' }, String(info.cereri_noi)) : null))),
     continut,
   );
-  const fn = { prezenta: filaPrezenta, sosire: filaSosire, teme: filaTeme, joc: filaJoc, copii: filaCopii, anunturi: filaAnunturi, cereri: filaCereri, seara: filaSeara, luna: filaLuna }[fila] || filaPrezenta;
+  const fn = { prezenta: filaPrezenta, sosire: filaSosire, teme: filaTeme, joc: filaJoc, copii: filaCopii, anunturi: filaAnunturi, cereri: filaCereri, seara: filaSeara, luna: filaLuna, an: filaAn }[fila] || filaPrezenta;
   try { await fn(continut, g, d); } catch (e) { continut.replaceChildren(eroare(e.message)); }
 }
 
@@ -616,6 +744,19 @@ async function saptamanaPagina(id) {
   const mLoc = h('div');
   const textParinti = `${s.parinti}\n\nPentru weekend: ${s.weekend}`;
   const alegGrupa = h('select', {}, ...grupe.map((g) => h('option', { value: g.id }, g.nume)));
+  // ✓ bifele activităților făcute, pe grupă (din „🗓️ Anul grupei” sau grupa educatoarei)
+  const gidBife = Number(new URLSearchParams(location.search).get('grupa')) || (grupe.length === 1 ? grupe[0].id : 0);
+  const grupaBife = grupe.find((g) => g.id === gidBife);
+  let bife = null;
+  if (roluri && grupaBife) {
+    try { const pl = await api.get(`${B}/${stare.org.id}/grupe/${grupaBife.id}/plan`); if (pl.poate_schimba) bife = new Set(pl.bife); } catch { bife = null; }
+  }
+  if (grupaBife) alegGrupa.value = String(grupaBife.id);
+  const bifa = (a) => (bife ? h('label', { class: 'g-bifa-act nu-tipari' },
+    h('input', { type: 'checkbox', checked: bife.has(a.id), onchange: async (e) => {
+      try { const r = await api.post(`${B}/${stare.org.id}/grupe/${grupaBife.id}/bife`, { activitate_id: a.id, facut: e.target.checked }); bife = new Set(r.bife); }
+      catch (ex) { e.target.checked = !e.target.checked; alert(ex.message); }
+    } }), `Am făcut-o cu grupa ${grupaBife.nume}`) : null);
   const trimite = roluri && grupe.length ? h('div', { class: 'g-rand nu-tipari' }, grupe.length > 1 ? alegGrupa : null,
     btn('📣 Trimite părinților grupei', async (e) => {
       const gid = Number(alegGrupa.value || grupe[0].id);
@@ -627,19 +768,151 @@ async function saptamanaPagina(id) {
       } catch (ex) { mesaj(mLoc, ex.message, false); e.target.disabled = false; }
     })) : null;
   pagina(
-    h('div', { class: 'g-titlu' }, link('← Programul pe 13 săptămâni', `${B}/saptamani`, 'g-inapoi'), h('h1', {}, `${s.emoji} Săptămâna ${s.nr}: ${s.titlu}`), h('p', { class: 'g-muted' }, `Tema anuală: „${s.tema_text}”`)),
+    h('div', { class: 'g-titlu' }, grupaBife && new URLSearchParams(location.search).get('grupa') ? link(`← Anul grupei ${grupaBife.nume}`, `${B}/grupa/${grupaBife.id}/an`, 'g-inapoi') : link('← Programul pe 13 săptămâni', `${B}/saptamani`, 'g-inapoi'), h('h1', {}, `${s.emoji} Săptămâna ${s.nr}: ${s.titlu}`), h('p', { class: 'g-muted' }, `Tema anuală: „${s.tema_text}”`)),
     card('🎯 Ce urmărim săptămâna aceasta', h('p', {}, s.scop),
       sec('🔤 Cuvintele noi', h('p', {}, s.cuvinte.join(', '))),
       sec('🧩 Centrele deschise toată săptămâna', h('ul', {}, ...s.centre.map((c) => h('li', {}, h('b', {}, c.centru), `: ${c.ce_pregatim}`)))),
       h('div', { class: 'g-rand nu-tipari' }, btn('🖨️ Tipărește săptămâna', () => { document.querySelectorAll('.g-idee').forEach((d) => (d.open = true)); window.print(); }, 'alb'))),
     ...s.zile.map((z) => card(`${ZILE_SAPT[z.zi - 1]}${z.zi === 5 ? ': ce am aflat săptămâna aceasta' : ''}`,
+      h('div', { class: 'g-rand nu-tipari' }, btn('🖥️ Arată copiilor', () => arataCopiilor(s.id, z.zi), 'alb mic'), h('span', { class: 'g-mic' }, 'Ideea zilei pe tot ecranul, pentru tablă sau proiector')),
       sec('🌅 La întâlnirea de dimineață', h('p', {}, z.intalnire)),
-      h('div', { class: 'g-idei' }, ...z.activitati.map((a) => ideeCard(a, s))),
+      h('div', { class: 'g-idei' }, ...z.activitati.flatMap((a) => [ideeCard(a, s), bifa(a)].filter(Boolean))),
       sec('🤸 Mișcare', h('p', {}, z.miscare)),
       sec('👋 La sfârșitul zilei', h('p', {}, z.final)))),
     card('🏠 Mesajul săptămânii pentru părinți', h('p', { class: 'g-text' }, textParinti), trimite, mLoc,
       h('p', { class: 'g-mic' }, 'Îl puteți și copia în grupul părinților. Familiile cu sKOOLplay acasă găsesc tema la „📚 Împreună”.')),
     h('div', { class: 'g-rand nu-tipari' }, vecin(s.inainte, '←'), h('span', { class: 'g-spatiu' }), vecin(s.dupa, '→')));
+}
+
+/** 🖥️ Arată copiilor (ideea zilei pe tot ecranul); ziua implicită: azi (luni–vineri), altfel luni. */
+async function arataCopiilor(saptamana, zi) {
+  const azi = new Date().getDay();
+  try { (await import('./arata.js')).arataCopiilor({ saptamana, zi: zi || (azi >= 1 && azi <= 5 ? azi : 1) }); }
+  catch (e) { alert(e.message); }
+}
+
+// ---------------------------------------------------------------- 🗓️ anul grupei: 36 de săptămâni, trase în ordinea dorită
+// Propunerea noastră e ordinea programului; educatoarea trage săptămânile (⠿) cu degetul sau mouse-ul, ori le mută cu ↑ ↓.
+// Locurile goale sunt săptămâni libere (de exemplu „Școala altfel”, „Săptămâna verde” sau o temă a grădiniței).
+// Bifa „✓ Am terminat” trece la săptămâna următoare; părinții grupei o văd pe pagina lor.
+async function filaAn(loc, g, _d, r = null) {
+  if (!r) r = await api.get(`${B}/${stare.org.id}/grupe/${g.id}/plan`);
+  const bife = new Set(r.bife);
+  const mLoc = h('div', { 'aria-live': 'polite' });
+  const poate = r.poate_schimba;
+  const curenta = r.sloturi.find((s) => s.slot === r.curenta);
+  const salveaza = async (ordine) => {
+    try { await filaAn(loc, g, _d, await api.put(`${B}/${stare.org.id}/grupe/${g.id}/plan`, { ordine })); }
+    catch (e) { mesaj(mLoc, e.message, false); }
+  };
+  const ordine = () => r.sloturi.map((s) => s.saptamana?.id || null);
+  const muta = (de, la) => {
+    if (de === la || la < 0 || la >= r.sloturi.length) return;
+    const o = ordine();
+    const [x] = o.splice(de, 1);
+    o.splice(la, 0, x);
+    salveaza(o);
+  };
+  const puse = new Set(ordine().filter(Boolean));
+  const libere = r.saptamani.filter((s) => !puse.has(s.id));
+  const facute = r.sloturi.filter((s) => s.facut).length;
+  const cuTema = r.sloturi.filter((s) => s.saptamana).length;
+
+  const cardSlot = (s, i) => {
+    const w = s.saptamana;
+    const nrBife = w ? w.activitati.filter((a) => bife.has(a)).length : 0;
+    const el = h('li', { class: `g-an-slot${w ? '' : ' gol'}${s.facut ? ' facut' : ''}${s.slot === r.curenta ? ' curenta' : ''}`, 'data-i': String(i) },
+      poate && w ? h('span', { class: 'g-an-trage', title: 'Trageți ca să mutați săptămâna', 'aria-hidden': 'true' }, '⠿') : h('span', { class: 'g-an-trage gol', 'aria-hidden': 'true' }),
+      h('span', { class: 'g-an-nr' }, String(s.slot)),
+      w ? h('div', { class: 'g-an-corp' },
+        h('a', { href: `${B}/saptamani/${w.id}`, onclick: (e) => { e.preventDefault(); mergi(`${B}/saptamani/${w.id}?grupa=${g.id}`); } }, h('b', {}, `${w.emoji} ${w.titlu}`)),
+        h('span', { class: `g-an-tema tema-${w.tema}` }, w.tema_text),
+        h('span', { class: 'g-mic' }, `${s.facut ? '✓ Făcută' : s.slot === r.curenta ? '▶ În curs' : 'Urmează'} · ${nrBife}/${w.activitati.length} activități bifate`))
+        : h('div', { class: 'g-an-corp' }, h('span', { class: 'g-muted' }, 'Săptămână liberă'),
+          poate && libere.length ? h('select', { 'aria-label': `Puneți o temă la săptămâna ${s.slot}`, onchange: (e) => { const o = ordine(); o[i] = e.target.value; salveaza(o); } },
+            h('option', { value: '' }, '+ Puneți o temă…'), ...libere.map((x) => h('option', { value: x.id }, `${x.emoji} ${x.titlu}`))) : null),
+      poate && w ? h('span', { class: 'g-an-butoane' },
+        btn(s.facut ? '↺' : '✓', async () => {
+          try { await filaAn(loc, g, _d, await api.post(`${B}/${stare.org.id}/grupe/${g.id}/plan/${s.slot}/facut`, { facut: !s.facut })); }
+          catch (e) { mesaj(mLoc, e.message, false); }
+        }, s.facut ? 'alb mic' : 'mic'),
+        btn('↑', () => muta(i, i - 1), 'alb mic'), btn('↓', () => muta(i, i + 1), 'alb mic'),
+        btn('✕', () => { const o = ordine(); o[i] = null; salveaza(o); }, 'alb mic')) : null);
+    for (const b of el.querySelectorAll('.g-an-butoane button')) {
+      const t0 = b.textContent;
+      b.setAttribute('aria-label', { '✓': `Am terminat săptămâna ${s.slot}`, '↺': `Săptămâna ${s.slot} nu e terminată`, '↑': `Mută săptămâna ${s.slot} mai sus`, '↓': `Mută săptămâna ${s.slot} mai jos`, '✕': `Scoate tema de la săptămâna ${s.slot}` }[t0] || t0);
+    }
+    return el;
+  };
+  const lista = h('ol', { class: 'g-an-lista' }, ...r.sloturi.map(cardSlot));
+  if (poate) tragere(lista, muta);
+
+  // tot anul dintr-o privire: temele anuale × domeniile experiențiale, câte activități are planul în fiecare
+  const dom = Object.entries(r.domenii);
+  const tabel = h('table', { class: 'g-tabel g-an-tabel' },
+    h('thead', {}, h('tr', {}, h('th', {}, 'Tema anuală'), h('th', {}, 'Săpt.'), ...dom.map(([k, v]) => h('th', { title: v }, k)))),
+    h('tbody', {}, ...Object.entries(r.teme).map(([k, v]) => h('tr', {},
+      h('th', {}, h('span', { class: `g-an-tema tema-${k}` }, v)),
+      h('td', {}, String(r.acoperire.saptamani_pe_tema[k])),
+      ...dom.map(([d]) => { const n = r.acoperire.tabel[k][d]; return h('td', { class: n ? '' : 'g-an-lipsa' }, n ? String(n) : '—'); })))));
+  const fara = Object.entries(r.acoperire.saptamani_pe_tema).filter(([, n]) => !n).map(([k]) => `„${r.teme[k]}”`);
+
+  pune(loc,
+    card(`🗓️ Anul grupei ${g.nume}: 36 de săptămâni`,
+      h('p', {}, `Anul școlar 2026–2027 are 36 de săptămâni de cursuri (Ordinul 3.194/2026), cu „Școala altfel” și „Săptămâna verde”. Ordinea de mai jos e propunerea noastră; ${poate ? 'o puteți schimba trăgând de ⠿ sau cu ↑ ↓' : 'o schimbă educatoarele grupei'}.`),
+      h('p', { class: 'g-mic' }, `${facute} din ${cuTema} săptămâni cu temă sunt făcute · ${r.sloturi.length - cuTema} săptămâni libere${r.propusa ? ' · ordinea propusă (încă neschimbată)' : ''}`),
+      curenta ? h('div', { class: 'g-an-acum' }, h('b', {}, `▶ Săptămâna aceasta (${curenta.slot}): ${curenta.saptamana.emoji} ${curenta.saptamana.titlu}`),
+        h('span', { class: 'g-mic' }, 'Părinții grupei o văd pe pagina lor, cu mesajul săptămânii.'),
+        h('div', { class: 'g-rand' }, link('📖 Deschide programul săptămânii', `${B}/saptamani/${curenta.saptamana.id}?grupa=${g.id}`, 'g-btn'),
+          btn('🖥️ Arată copiilor azi', () => arataCopiilor(curenta.saptamana.id), 'alb'))) : null,
+      mLoc),
+    card(null, lista),
+    card('🧭 Tot anul dintr-o privire',
+      h('p', { class: 'g-mic' }, 'Câte activități din planul grupei cad pe fiecare temă anuală și pe fiecare domeniu experiențial (DLC limbă și comunicare, DS științe, DOS om și societate, DEC estetic și creativ, DPM psihomotric). Liniuța arată ce lipsește.'),
+      h('div', { class: 'g-tabel-loc' }, tabel),
+      fara.length ? nota(`Fără nicio săptămână încă: ${fara.join(', ')}. Pregătim materialul pentru tot anul.`) : null));
+}
+
+/** Tragere cu degetul sau cu mouse-ul (⠿): elementul urmează degetul, iar la ridicare se mută acolo. */
+function tragere(lista, muta) {
+  lista.addEventListener('pointerdown', (e) => {
+    const maner = e.target.closest('.g-an-trage:not(.gol)');
+    if (!maner) return;
+    const el = maner.closest('.g-an-slot');
+    const de = Number(el.dataset.i);
+    e.preventDefault();
+    maner.setPointerCapture(e.pointerId);
+    const y0 = e.clientY;
+    let tinta = de;
+    el.classList.add('trag');
+    const peste = (y) => {
+      const sub = [...lista.children].filter((x) => x !== el);
+      let i = sub.findIndex((x) => { const b = x.getBoundingClientRect(); return y < b.top + b.height / 2; });
+      if (i < 0) i = sub.length;
+      return i;
+    };
+    const misca = (ev) => {
+      el.style.transform = `translateY(${ev.clientY - y0}px)`;
+      tinta = peste(ev.clientY);
+      [...lista.children].forEach((x) => x.classList.remove('aici'));
+      const ref = [...lista.children].filter((x) => x !== el)[tinta];
+      if (ref) ref.classList.add('aici');
+      if (ev.clientY < 60) window.scrollBy(0, -12);
+      else if (ev.clientY > window.innerHeight - 60) window.scrollBy(0, 12);
+    };
+    const gata = () => {
+      maner.removeEventListener('pointermove', misca);
+      maner.removeEventListener('pointerup', gata);
+      maner.removeEventListener('pointercancel', gata);
+      el.classList.remove('trag');
+      el.style.transform = '';
+      [...lista.children].forEach((x) => x.classList.remove('aici'));
+      muta(de, tinta);
+    };
+    maner.addEventListener('pointermove', misca);
+    maner.addEventListener('pointerup', gata);
+    maner.addEventListener('pointercancel', gata);
+  });
 }
 
 // 🎲 jocul „după teme”: echipe, fiecare copil răspunde la o întrebare de clasa lui, steluțele merg la echipă;
@@ -1219,20 +1492,35 @@ async function grupePagina() {
   const form = (g = null) => {
     const ales = new Set((g?.educatoare || []).map((e) => e.id));
     const err = h('div');
+    // 👥 ajutorul grupei: îngrijitoarea, profesorul de sprijin sau alt ajutor (doar numele și rolul, fără cont)
+    const randuri = h('div', { class: 'g-ajutor' });
+    const rand = (a = {}) => {
+      const r = h('div', { class: 'g-rand-form g-ajutor-rand' },
+        h('label', {}, 'Numele', h('input', { 'data-camp': 'nume', value: a.nume || '', maxLength: 80, placeholder: 'De exemplu: Ana Pop' })),
+        h('label', {}, 'Rolul', h('select', { 'data-camp': 'rol' }, ...Object.entries(ROLURI_AJUTOR).map(([k, x]) => h('option', { value: k, selected: (a.rol || 'ingrijitoare') === k }, t(x))))),
+        h('button', { class: 'g-btn alb mic', type: 'button', title: 'Scoate persoana', onclick: () => r.remove() }, '✕ Scoate'));
+      randuri.append(r);
+    };
+    (g?.ajutor || []).forEach(rand);
     const f = h('form', { class: 'g-form' },
       h('label', {}, 'Numele grupei', h('input', { name: 'nume', value: g?.nume || '', required: true, maxLength: 60, placeholder: AS ? 'De exemplu: Grupa de după-amiază CP–II' : 'De exemplu: Grupa mijlocie „Fluturașii”' })),
       !MODULE.nivel ? null : h('div', { class: 'g-rand-form' },
         h('label', {}, 'Nivelul', h('select', { name: 'nivel' }, ...Object.entries(niveluri).map(([k, t]) => h('option', { value: k, selected: (g?.nivel || 'mijlocie') === k }, t)))),
         h('label', {}, 'Programul', h('select', { name: 'program' }, ...Object.entries(programe).map(([k, t]) => h('option', { value: k, selected: (g?.program || 'normal') === k }, t))))),
       h('fieldset', { class: 'g-bife' }, h('legend', {}, t('Educatoarele grupei')),
+        h('p', { class: 'g-mic' }, t('Bifați toate educatoarele care lucrează la grupă: pot fi două sau mai multe.')),
         educatoare.length ? educatoare.map((e) => h('label', { class: 'g-bifa' }, h('input', { type: 'checkbox', checked: ales.has(e.id), onchange: (ev) => (ev.target.checked ? ales.add(e.id) : ales.delete(e.id)) }), t(` ${e.name}${e.role === 'director' ? ' (director)' : ''}`))) : h('p', { class: 'g-mic' }, t('Nicio educatoare în cont încă. Directorul le invită din „👥 Personalul”.'))),
+      h('fieldset', { class: 'g-bife' }, h('legend', {}, t('Ajutorul grupei')),
+        h('p', { class: 'g-mic' }, t('Îngrijitoarea grupei, profesorul de sprijin sau altă persoană care ajută la grupă (nu asistenta medicală). Scrieți doar numele: nu are nevoie de cont. Părinții văd pe pagina lor toată echipa grupei.')),
+        h('div', { class: 'g-ajutor-zona' }, randuri, h('button', { class: 'g-btn alb mic', type: 'button', onclick: () => rand() }, '+ Adaugă o persoană'))),
       err,
       h('div', { class: 'g-rand' },
         h('button', { class: 'g-btn', type: 'submit' }, g ? '💾 Salvează' : '+ Fă grupa'),
         g && !g.copii ? btn('🗑️ Șterge grupa', async () => { if (confirm('Ștergeți grupa?')) { await api.del(`${B}/${stare.org.id}/grupe/${g.id}`); grupePagina(); } }, 'alb') : null));
     f.onsubmit = async (e) => {
       e.preventDefault();
-      const b = { ...Object.fromEntries(new FormData(f)), educatoare: [...ales] };
+      const b = { ...Object.fromEntries(new FormData(f)), educatoare: [...ales],
+        ajutor: [...randuri.querySelectorAll('.g-ajutor-rand')].map((r) => ({ nume: r.querySelector('[data-camp=nume]').value.trim(), rol: r.querySelector('[data-camp=rol]').value })).filter((a) => a.nume) };
       try {
         if (g) await api.put(`${B}/${stare.org.id}/grupe/${g.id}`, b);
         else await api.post(`${B}/${stare.org.id}/grupe`, b);
@@ -1243,7 +1531,7 @@ async function grupePagina() {
   };
   pagina(
     h('div', { class: 'g-titlu' }, link('← Prima pagină', B, 'g-inapoi'), h('h1', {}, t('🧩 Grupele și educatoarele'))),
-    ...stare.info.grupe.map((g) => h('details', { class: 'g-card' }, h('summary', {}, h('b', {}, g.nume), h('span', { class: 'g-mic' }, t(` · ${g.nivel_text} · ${g.copii} copii · ${g.educatoare.map((e) => e.name).join(', ') || 'fără educatoare'}`))), form(g))),
+    ...stare.info.grupe.map((g) => h('details', { class: 'g-card' }, h('summary', {}, h('b', {}, g.nume), h('span', { class: 'g-mic' }, t(` · ${g.nivel_text} · ${g.copii} copii · ${g.educatoare.map((e) => e.name).join(', ') || 'fără educatoare'}${(g.ajutor || []).length ? ` · ajutor: ${g.ajutor.map((a) => a.nume).join(', ')}` : ''}`))), form(g))),
     card('+ Grupă nouă', form()),
   );
 }

@@ -616,7 +616,12 @@ export async function orgDetail({ params, refresh }) {
       crumbs: [{ label: 'Școli', href: '/platforma/scoli' }, { label: o.name }],
       sub: h('span', {}, [o.city, o.county].filter(Boolean).join(', ') || '', ' ', licenseBadge(st.status, st.daysLeft), o.active ? null : h('span', { class: 'badge bad', style: { marginLeft: '6px' } }, 'Dezactivată')),
       actions: [
-        h('a', { class: 'btn', href: `/scoala/${o.id}`, 'data-link': '' }, '🏫 Deschide portalul școlii'),
+        // portalul organizației, după tip (Flavian, 28.12): grădinița și after-school-ul au portalul lor, școala pe al ei
+        o.type === 'gradinita'
+          ? h('a', { class: 'btn', href: `/gradinita?org=${o.id}` }, '🧸 Deschide portalul grădiniței')
+          : o.type === 'after_school'
+            ? h('a', { class: 'btn', href: `/after-school?org=${o.id}` }, '🎒 Deschide portalul after-school-ului')
+            : h('a', { class: 'btn', href: `/scoala/${o.id}`, 'data-link': '' }, '🏫 Deschide portalul școlii'),
         h('button', { class: 'btn', onclick: editOrg }, '✏️ Modifică'),
         h('button', { class: `btn ${o.active ? 'btn-danger' : ''}`, onclick: toggleActive }, o.active ? 'Dezactivează' : 'Reactivează'),
       ],
