@@ -121,6 +121,26 @@ export default [
     ],
   },
   {
+    id: 'after-school-idei',
+    titlu: 'Ce facem cu copiii după teme, fără ecran?',
+    roluri: ['profesor', 'director', 'secretariat'],
+    pagini: [],
+    cuvinte: 'idei activitati dupa teme fara ecran joc miscare afara experiment atelier lucru manual poveste citit numere logica emotii prietenie grupa amestecata ploaie curte club',
+    pasi: [
+      'În meniul din stânga apăsați **💡 Idei după teme**.',
+      'Alegeți domeniul (citim, numere, experimente, atelier, mișcare, împreună), clasa, locul (**În sală** sau **Afară**) și cât timp aveți. **🙌 Fără materiale** arată doar ce se poate face pe loc.',
+      'Căutați un cuvânt (de exemplu „minge” sau „carton”) și apăsați **🔍 Caută**.',
+      'Atingeți o activitate: vedeți materialele, pașii, cum joacă împreună cei mici și cei mari, varianta mai ușoară și mai grea și „5 minute acasă”.',
+      'Pentru panou sau pentru colegi, apăsați **🖨️ Tipărește lista**.',
+    ],
+    note: [
+      'Activitățile sunt scrise de noi, fără ecran, cu materiale care se găsesc în orice sală. Sunt idei de pornire: le adaptați grupei.',
+      'Varianta „5 minute acasă” o puteți copia în raportul de seară, la jocul de acasă: o poate face oricine stă cu copilul.',
+      'Din fila **🎲 După teme**, după jocul pe tabletă, butonul **💡 Mai multe idei după teme** deschide aceeași pagină.',
+      'Nu există clasamente: dacă e concurs, câștigă echipa sau toată grupa.',
+    ],
+  },
+  {
     id: 'after-school-seara',
     titlu: 'Cum trimit familiei raportul de seară?',
     roluri: ['profesor', 'director'],

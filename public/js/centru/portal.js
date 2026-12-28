@@ -167,7 +167,7 @@ function meniu() {
     ...luna,
     navLink(`${B}/meniu`, '🍽️', 'Meniul săptămânii'),
     MODULE.idei ? navLink(`${B}/saptamani`, '📅', 'Programul pe tot anul') : null,
-    MODULE.idei ? navLink(`${B}/idei`, '💡', 'Idei de activități') : null,
+    MODULE.idei || AS ? navLink(`${B}/idei`, '💡', AS ? 'Idei după teme' : 'Idei de activități') : null,
     roleAdmin() ? navLink(`${B}/grupe`, '🧩', t('Grupele și educatoarele')) : null,
     info.poate.personal ? navLink(`${B}/personal`, '👥', 'Personalul') : null,
     birouHrana() ? navLink(`${B}/portii`, '🍲', 'Porțiile pentru mâine') : null,
@@ -296,6 +296,7 @@ async function ruta() {
     if ((m = p.match(/^\/luna\/(\d+)$/))) return await lunaContabilitate(Number(m[1]));
     if (p === '/meniu') return await meniuPagina();
     if (p === '/idei' && MODULE.idei) return await ideiPagina();
+    if (p === '/idei' && AS) return await ideiAS();
     if (p === '/saptamani' && MODULE.idei) return await saptamaniPagina();
     if ((m = p.match(/^\/saptamani\/([a-z-]+)$/)) && MODULE.idei) return await saptamanaPagina(m[1]);
     if (p === '/portii' && birouHrana()) return await portiiPagina();
@@ -710,6 +711,50 @@ function ideeCard(a, r) {
     sec('👀 Ce puteți observa', h('p', {}, a.observare)),
     sec('🏠 Pentru părinți, acasă', h('p', {}, a.acasa)));
 }
+// 💡 Idei după teme (after-school, CP–IV): activități fără ecran pentru grupa amestecată, cu filtre.
+async function ideiAS(ales = {}) {
+  const q = new URLSearchParams(Object.entries(ales).filter(([, v]) => v)).toString();
+  const r = await api.get(`${B}/${stare.org.id}/idei${q ? `?${q}` : ''}`);
+  const alege = (camp, v) => ideiAS({ ...ales, [camp]: ales[camp] === v ? '' : v });
+  const chips = (titlu, camp, optiuni) => h('fieldset', { class: 'g-alegeri' }, h('legend', {}, titlu),
+    h('button', { type: 'button', class: `g-chip ${!ales[camp] ? 'activ' : ''}`, 'aria-pressed': !ales[camp] ? 'true' : 'false', onclick: () => alege(camp, '') }, 'Toate'),
+    ...Object.entries(optiuni).map(([k, v]) => h('button', { type: 'button', class: `g-chip ${ales[camp] === k ? 'activ' : ''}`, 'aria-pressed': ales[camp] === k ? 'true' : 'false', onclick: () => alege(camp, k) }, v)));
+  const cauta = h('input', { type: 'search', value: r.ales.cauta, placeholder: 'de exemplu: minge, bani, poveste, carton', 'aria-label': 'Caută în activități' });
+  const formCauta = h('form', { class: 'g-rand nu-tipari', onsubmit: (e) => { e.preventDefault(); ideiAS({ ...ales, cauta: cauta.value.trim() }); } }, cauta, h('button', { class: 'g-btn alb', type: 'submit' }, '🔍 Caută'));
+  const n = r.activitati.length;
+  pagina(
+    h('div', { class: 'g-titlu' }, link('← Prima pagină', B, 'g-inapoi'), h('h1', {}, '💡 Idei după teme')),
+    card(null,
+      h('p', {}, `${r.total} de activități originale pentru după teme, fără ecran, gândite pentru o grupă amestecată (de la CP la clasa a IV-a): cum joacă împreună cei mici și cei mari, varianta mai ușoară și mai grea, și 5 minute pentru acasă, de pus în raportul de seară.`),
+      chips('Domeniul', 'domeniu', r.domenii),
+      chips('Clasa', 'clasa', r.clase),
+      chips('Unde', 'loc', { sala: 'În sală', afara: 'Afară' }),
+      chips('Cât durează', 'durata', r.durate),
+      h('div', { class: 'g-rand' }, h('button', { type: 'button', class: `g-chip ${ales.fara_materiale ? 'activ' : ''}`, 'aria-pressed': ales.fara_materiale ? 'true' : 'false', onclick: () => alege('fara_materiale', '1') }, '🙌 Fără materiale')),
+      formCauta,
+      h('div', { class: 'g-rand' }, h('span', { class: 'g-spatiu' }), btn('🖨️ Tipărește lista', () => window.print(), 'alb'))),
+    h('p', { class: 'g-muted' }, n === r.total ? `Toate cele ${r.total} de activități.` : `${n} ${n === 1 ? 'activitate' : 'activități'} din ${r.total}.`),
+    n ? h('div', { class: 'g-idei' }, ...r.activitati.map((a) => ideeASCard(a, r))) : card(null, h('p', {}, 'Nicio activitate pentru alegerea aceasta. Încercați „Toate” la unul dintre filtre.')));
+}
+function ideeASCard(a, r) {
+  const sec = (titlu, ...x) => h('div', { class: 'g-idee-sec' }, h('b', {}, titlu), ...x);
+  const clase = a.clase.length === 5 ? 'CP–IV' : a.clase.join(', ');
+  return h('details', { class: 'g-card g-idee' },
+    h('summary', {}, h('span', { class: 'g-idee-titlu' }, a.titlu),
+      h('span', { class: 'g-idee-etichete' },
+        h('span', { class: 'g-eticheta' }, r.domenii[a.domeniu] || a.domeniu),
+        h('span', { class: 'g-eticheta' }, a.tip),
+        h('span', { class: 'g-eticheta' }, `⏱️ ${a.durata}`),
+        h('span', { class: 'g-eticheta' }, clase))),
+    h('p', { class: 'g-mic' }, `${r.grupari[a.grupare] || a.grupare} · ${r.locuri[a.loc] || a.loc}${a.materiale.length ? '' : ' · fără materiale'}`),
+    sec('🎯 Ce exersează', h('p', {}, a.ce_exerseaza)),
+    a.materiale.length ? sec('🧺 Materiale', h('ul', {}, ...a.materiale.map((m) => h('li', {}, m)))) : null,
+    sec('👣 Pașii', h('ol', {}, ...a.pasi.map((p) => h('li', {}, p)))),
+    sec('👫 Cei mici și cei mari împreună', h('p', {}, a.grupa_mixta)),
+    sec('🐣 Mai ușor', h('p', {}, a.mai_usor)),
+    sec('🚀 Mai greu', h('p', {}, a.mai_greu)),
+    sec('🏠 5 minute acasă', h('p', {}, a.acasa)));
+}
 async function ideiDimineata() {
   const r = await api.get(`${B}/${stare.org.id}/idei/dimineata`);
   pagina(
@@ -995,7 +1040,7 @@ function jocFinal(loc, g, _d, r, ales, echipe) {
   pune(loc,
     card(null, h('h2', {}, '🎉 Bravo tuturor!'), h('div', { class: 'g-joc-echipe' }, ...echipe.map((e) => h('span', { class: 'g-joc-echipa' }, `${e.nume} `, h('b', {}, `${e.stele} ⭐`)))),
       h('p', { class: 'g-mic' }, 'Steluțele rămân aici: nu se salvează și nu ajung la nimeni.')),
-    card('Acum, un joc fără ecran', joc, h('div', { class: 'g-rand' }, btn('🔀 Alt joc', () => { k += 1; arata(); }, 'alb'), btn('↺ Încă o rundă', () => filaJoc(loc, g, _d, ales), 'alb'))));
+    card('Acum, un joc fără ecran', joc, h('div', { class: 'g-rand' }, btn('🔀 Alt joc', () => { k += 1; arata(); }, 'alb'), btn('↺ Încă o rundă', () => filaJoc(loc, g, _d, ales), 'alb'), link('💡 Mai multe idei după teme', `${B}/idei`, 'g-btn alb'))));
 }
 
 // copiii grupei: adăugare, import din Excel, alergii, linkul pentru părinți, biletele

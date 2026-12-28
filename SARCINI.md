@@ -64,8 +64,13 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   `server/idei-gradinita.js` (ORDINEA_ANULUI). Ce verifică educatoarea întâi: `docs/gradinita/continut-plan.md`, partea a treia.
 - [ ] Etichetarea activităților pe cele 5 domenii de dezvoltare (A–E) și mai multe activități ALA (pe centre) și ADP.
 - [ ] Povești noi pentru săptămânile 14–36 (acum: povești doar pentru cele 13 săptămâni ale pilotului).
-- [ ] **After-school demo + activități CP–IV**: demo-ul există („🧪 Fă after-school-ul demo” pe /after-school); de propus o
-  bancă de activități pentru after-school, ca „Idei” la grădiniță.
+- [x] **After-school demo + activități CP–IV**: demo-ul există („🧪 Fă after-school-ul demo” pe /after-school, cu bara de jos);
+  **💡 Idei după teme** (gata, v138): 120 de activități fără ecran pentru grupa amestecată CP–IV, pe 6 domenii (citim, numere,
+  experimente, atelier, mișcare, împreună), câte 20; fiecare cu „cei mici și cei mari împreună”, mai ușor/mai greu și „5 minute
+  acasă” (pentru raportul de seară). Filtre: domeniu, clasă, afară/în sală, durată, fără materiale. Date:
+  `server/date/activitati-after-school-1…3.js`. De verificat de un om: siguranța la jocurile cu atingere (nodul mâinilor, spate
+  în spate), „Cutia cu griji” (biletul care arată un copil în pericol merge la coordonator, după regulile centrului), vulcanul
+  (adultul toarnă), magneții doar mari.
 
 ## 🧸 Grădinița: două produse noi, separate de școală (cerut pe 27.12.2026)
 Flavian: „școala și grădinița sunt 2 entități total diferite… odată ce ți-ai ales un branch, să se încarce branch-ul ăla”.

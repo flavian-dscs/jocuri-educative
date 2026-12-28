@@ -232,6 +232,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v138 (nepublicată încă)
+- **💡 Idei după teme** (after-school): 120 de activități originale, fără ecran, pentru grupa amestecată de la CP la clasa a IV-a,
+  pe 6 domenii (citim și povestim, numere și logică, experimente și natură, atelier de creație, mișcare și jocurile copilăriei,
+  împreună: emoții și prietenie). Fiecare are pașii, cum joacă împreună cei mici și cei mari, varianta mai ușoară și mai grea și
+  „5 minute acasă”. Filtre: domeniul, clasa, afară sau în sală, cât durează, fără materiale. Din fila **🎲 După teme**, butonul
+  **💡 Mai multe idei după teme** (articolul `after-school-idei`).
 - **📅 Programul pe tot anul**: 36 de săptămâni gata pregătite (era 13), câte 6 pe fiecare temă anuală, cu 360 de activități
   (câte 2 pe fiecare domeniu experiențial în fiecare săptămână). Teme noi: La grădiniță, Emoțiile mele, Bunătatea, Casa mea,
   Mâncăm sănătos, Hainele mele, Cresc și învăț, Cum e vremea?, Pregătim o petrecere, Cărți și povești, Sunete și muzică,

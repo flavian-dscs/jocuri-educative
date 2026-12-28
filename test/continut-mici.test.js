@@ -205,7 +205,7 @@ test('🔇 ecranul copilului nu citește încă textele noi (fără voce): doar 
   assert.ok(unde > 0 && app.lastIndexOf('function deschideImpreuna', unde) > 0, '„Împreună” se deschide din setările părintelui');
 });
 
-test('💡 „Idei de activități”: la grădiniță, pentru echipă, cu filtre; nu la after-school', async () => {
+test('💡 „Idei de activități”: la grădiniță, pentru echipă, cu filtre; after-school-ul are banca lui', async () => {
   const { createApp, ensureSuperadmin } = require('../server/index');
   const { run } = require('../server/db');
   const { hashPassword } = require('../server/auth');
@@ -248,7 +248,9 @@ test('💡 „Idei de activități”: la grădiniță, pentru echipă, cu filtr
     assert.equal(r.body.zile.length, 5);
     assert.equal(r.body.dupa.id, 'gazele');
     assert.equal((await cere('GET', `/api/gradinita/${org}/saptamani/nu-exista`)).status, 404);
-    assert.equal((await cere('GET', `/api/after-school/${as}/idei`)).status, 404, 'nu la after-school');
+    const ia = await cere('GET', `/api/after-school/${as}/idei`);
+    assert.equal(ia.status, 200, 'after-school-ul are banca lui');
+    assert.ok(ia.body.domenii.miscare && !ia.body.teme, 'nu banca grădiniței');
     assert.equal((await cere('GET', `/api/after-school/${as}/saptamani`)).status, 404, 'programul nu e la after-school');
   } finally {
     server.close();

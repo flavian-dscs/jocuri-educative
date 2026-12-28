@@ -446,6 +446,9 @@ router.post('/:orgId/grupe/:gid/seara/trimite', (req, res) => {
   res.json({ trimise: n });
 });
 
+// ---------------------------------------------------------------- 💡 idei de activități după teme (doar after-school, CP–IV)
+if (AS) router.get('/:orgId/idei', (req, res) => res.json(require('../idei-after-school').lista(req.query)));
+
 if (!AS) {
 // ---------------------------------------------------------------- 💡 idei de activități (pentru toată echipa grădiniței)
 router.get('/:orgId/idei', (req, res) => res.json(require('../idei-gradinita').lista(req.query)));
