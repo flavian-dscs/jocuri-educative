@@ -79,6 +79,7 @@ export default [
       'Dacă persoana nu e pe listă și nici familia nu a anunțat-o azi (la „Cine îl ia azi”), apare o atenționare: verificați actul de identitate și sunați părintele. Aplicația nu oprește plecarea; decizia e a dumneavoastră.',
       'Anunțul familiei de azi apare în dreptul copilului, cu 🚸.',
       'Pe listă treceți doar ce a scris familia. Nu treceți CNP-ul sau seria buletinului. Telefonul îl vede doar personalul; părintele vede pe pagina lui numele și cine este.',
+      'Familia poate adăuga și ea persoane pe listă, de pe pagina părinților; le vedeți cu „✍️ de la familie”. Familia scoate doar persoanele adăugate de ea; pe celelalte le scoateți dumneavoastră.',
       'O greșeală se repară cu ↩︎ (anulează sosirea) sau **↩︎ Anulează plecarea**. Cu ◀ mergeți la zilele trecute (cel mult 7), unde ora se scrie de mână.',
       'Contabilitatea vede fila, dar nu notează.',
     ],
@@ -244,7 +245,8 @@ export default [
     ],
     note: [
       'Sus, la „🚪 Azi la after-school”, vedeți la ce oră a ajuns copilul azi, când a plecat și cu cine, și cine e pe lista celor care pot veni după el.',
-      'Dacă vine altcineva după copil, trimiteți „Cine îl ia azi” cu numele și prenumele persoanei.',
+      'Pentru a trece pe cineva pe listă, apăsați **+ Adaugă o persoană**, apoi **+ Adaugă pe listă**. Persoanele adăugate de dumneavoastră le scoateți cu 🗑️; pe cele trecute de after-school le scoate animatorul.',
+      'Dacă azi, o singură dată, vine altcineva după copil, trimiteți „Cine îl ia azi” cu numele și prenumele persoanei.',
       'La „📚 Temele de azi” vedeți ce teme a făcut copilul la after-school, ce a rămas pentru acasă și cât ajutor i-a trebuit.',
       'Seara, la „🌙 Ziua de azi la after-school”, citiți câteva rânduri de la animator, două întrebări de pus copilului pe drum și ceva de făcut împreună 10 minute acasă.',
       'Mai jos e meniul săptămânii (prânzul și gustarea), cu alergenii fiecărei mese.',

@@ -7,6 +7,7 @@ const { all, one, run } = require('./db');
 const G = require('./gradinita');
 const H = require('./gradinita-hrana');
 const S = require('./gradinita-seara');
+require('./after-school'); // 🚪 tabelele sosirii și plecării (as_persoane), comune cu after-school-ul
 const { hashPassword } = require('./auth');
 
 const NUME_ORG = 'Grădinița demo „Ursuleții”';
@@ -16,6 +17,8 @@ const GRUPE = [
   { nume: 'Grupa mare „Albinuțele”', nivel: 'mare', program: 'prelungit', varsta: 5, educatoare: 'Maria Stancu', ajutor: [{ nume: 'Florica Neagu', rol: 'ingrijitoare' }] },
 ];
 const PRENUME = ['Ana', 'Matei', 'Sofia', 'David', 'Maria', 'Luca', 'Ilinca', 'Tudor', 'Eva', 'Andrei', 'Daria', 'Victor', 'Irina', 'Mihai', 'Clara', 'Radu', 'Ioana', 'Vlad', 'Alesia', 'Ștefan', 'Bianca', 'Rareș', 'Natalia', 'Petru', 'Carla', 'Sebastian', 'Emma', 'Toma', 'Yasmina', 'Filip', 'Alma', 'Bogdan', 'Sara', 'Cristian', 'Iris', 'Teodor'];
+const MAME = ['Andreea', 'Cristina', 'Raluca', 'Simona', 'Oana', 'Laura'];
+const TATI = ['Mihai', 'Adrian', 'Cosmin', 'Dan', 'Florin', 'Sorin'];
 const NUME = ['Popa', 'Ionescu', 'Stan', 'Dumitru', 'Moldovan', 'Lungu', 'Barbu', 'Nistor', 'Toma', 'Rusu', 'Marin', 'Ene'];
 
 // numere „aleatoare” care ies la fel la fiecare refacere
@@ -59,6 +62,11 @@ function refa(admin) {
     const grupa = one('SELECT * FROM gr_grupe WHERE id = ?', gr.id);
     const copii = [];
     for (let i = 0; i < 12; i++, k++) copii.push(G.adaugaCopil({ id: org.id }, grupa, { prenume: PRENUME[k % PRENUME.length], nume: NUME[(k * 5) % NUME.length], varsta: x.varsta + (rnd() < 0.3 ? 1 : 0) }));
+    // 🚪 cine poate veni după copil: mama și tatăl (numele inventate); la un copil, și bunica, adăugată de familie
+    copii.forEach((c, ci) => {
+      run("INSERT INTO as_persoane (copil_id, nume, relatie, telefon, created_by) VALUES (?, ?, 'mama', '', ?), (?, ?, 'tata', '', ?)", c.id, `${MAME[ci % MAME.length]} ${c.nume}`, ed.id, c.id, `${TATI[(ci + 3) % TATI.length]} ${c.nume}`, ed.id);
+      if (ci === 0) run("INSERT INTO as_persoane (copil_id, nume, relatie, de_familie) VALUES (?, ?, 'bunica', 1)", c.id, `Elena ${c.nume}`);
+    });
     // prezența: cele mai multe zile prezenți; un copil din fiecare grupă lipsește ultimele 4 zile (aviz la revenire)
     for (const c of copii) for (const [zi_i, zi] of zile.entries()) {
       const lipsa = (c === copii[2] && zi_i < 4) || rnd() < 0.08;

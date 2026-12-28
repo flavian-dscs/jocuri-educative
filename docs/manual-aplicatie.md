@@ -123,7 +123,7 @@ aplicația.”
 9. **Contul meu**: date, parolă, notificări
 10. **Ce e nou** (pe versiuni)
 11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, programul pe 13 săptămâni, ideile de activități, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
-    cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță
+    cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță, sosirea și plecarea (v138), dimineața grupei (v138)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, linkul părinților, pagina părinților de la after-school
 
@@ -232,6 +232,19 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v138 (nepublicată încă)
+- **🚪 Sosirea, plecarea și „cine îl ia” la grădiniță** (de stat și privată; analiza pieței, propunerea 4): aceeași filă ca
+  la after-school, **🚪 Sosire și plecare**. **✓ A sosit** notează ora și trece copilul prezent (prezența se notează o
+  singură dată); la **🚪 Pleacă** educatoarea alege cine a venit din lista 👥 a copilului; dacă persoana nu e pe listă și
+  nici familia n-a anunțat-o azi („🚸 Cine îl ia azi”), apare o atenționare, fără să oprească plecarea. Nou și pentru
+  after-school: familia adaugă persoane pe listă de pe pagina ei (**+ Adaugă o persoană**: numele, cine este, telefonul
+  opțional) și le scoate doar pe cele adăugate de ea (personalul le vede cu „✍️ de la familie”); pe cele trecute de
+  centru le scoate doar centrul. Fără CNP, dată de naștere sau serie de buletin. Grădinița demo are lista la fiecare copil
+  (articolele `gradinita-sosire-plecare`, `gradinita-pagina-parinte`, `after-school-sosire-plecare`).
+- **☀️ Dimineața grupei (grădinița)**: întâlnirea de dimineață pe videoproiector, din „Azi la grupă”: ce zi e azi (cu ieri
+  și mâine), data, luna și anotimpul, vremea aleasă de copii prin atingere (☀️ ⛅ 🌧️ ❄️ 💨, fără internet), „Câți suntem
+  azi?” (atâtea 🙂 câți copii sunt prezenți azi în 📋 Prezența, de atins și numărat împreună; fără nume sau fotografii),
+  emoția grupei (copiii arată o față, educatoarea atinge; nu se salvează nimic) și ideea zilei, cu **🖥️ Arată copiilor**
+  și **🎲 Jocul grupei** (articolul `gradinita-dimineata`).
 - **🎲 Jocul grupei (grădinița)**: pe videoproiector sau pe display, educatoarea joacă cu toată grupa sau cu două
   echipe (🐻 Ursuleții și 🐰 Iepurașii) 8 întrebări pe zi, pentru fiecare zi a celor 36 de săptămâni, pe subiectul
   „Ideii zilei”: recunoaștere cu imagini mari, „adevărat sau nu” cu 👍/👎, o întrebare mai grea pentru grupa mare,

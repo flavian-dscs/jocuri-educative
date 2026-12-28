@@ -1,7 +1,8 @@
 // 🧸 Pagina părinților unui copil de la grădiniță (/gradinita/p/<cod>) sau de la after-school (/after-school/p/<cod>):
 // fără cont, cu linkul personal primit de la centru. Familia vede raportul de seară, anunțurile (și confirmă că le-a citit),
-// meniul săptămânii, ce are de plată (doar la grădiniță) și trimite cereri educatoarei sau animatorului: absență, învoire,
-// cine îl ia azi. Nimic de vânzare, nimic despre alți copii. La after-school, jos, doar invitația la aplicația gratuită
+// meniul săptămânii, ce are de plată (doar la grădiniță), când a sosit și când a plecat azi, lista celor care pot veni după
+// copil (familia adaugă persoane și le scoate pe cele adăugate de ea) și trimite cereri educatoarei sau animatorului:
+// absență, învoire, cine îl ia azi. Nimic de vânzare, nimic despre alți copii. La after-school, jos, doar invitația la aplicația gratuită
 // pentru familii, cu codul centrului (zile de Premium, fără preț).
 import { h } from '../ui.js';
 import { api } from './api.js';
@@ -35,7 +36,7 @@ export async function parinte(app, cod) {
       h('div', { class: 'g-titlu' }, h('h1', {}, `Bună ziua! Pagina lui ${copil.prenume}`), h('p', { class: 'g-muted' }, tx(`În ultimele 30 de zile: ${d.prezenta.prezente} zile la grădiniță${d.prezenta.absente ? `, ${d.prezenta.absente} ${d.prezenta.absente === 1 ? 'zi' : 'zile'} absent` : ''}.`))),
       saptamana(d),
       echipa(d),
-      preluare(d),
+      preluare(d, cod, reia),
       teme(d),
       seara(d, cod),
       anunturi(d, cod, necitite, reia),
@@ -110,15 +111,48 @@ function seara(d, cod) {
 const lei = (b) => `${(Number(b || 0) / 100).toLocaleString('ro-RO', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} lei`;
 const numeLuna = (l) => `${LUNI[Number(l.slice(5, 7)) - 1]} ${l.slice(0, 4)}`;
 const lunaAnt = (l) => { const [a, m] = l.split('-').map(Number); return new Date(Date.UTC(a, m - 2, 15)).toISOString().slice(0, 7); };
-/** 🚪 After-school: când a sosit și când a plecat azi (cu cine), și cine are voie să-l ia (fără telefoane). */
-function preluare(d) {
+/** 🚪 Când a sosit și când a plecat azi (cu cine), și cine are voie să-l ia (fără telefoane). Familia adaugă persoane
+ * pe listă și le scoate doar pe cele adăugate de ea; pe cele trecute de grădiniță le scoate grădinița. */
+function preluare(d, cod, reia) {
   const p = d.preluare;
   if (!p) return null;
   const a = p.azi;
-  return card('🚪 Azi la after-school',
-    !a && [0, 6].includes(new Date().getDay()) ? null : h('p', {}, !a ? `${d.copil.prenume} nu a ajuns încă azi la after-school.` : a.plecat_la ? `A sosit la ${a.sosit_la} și a plecat la ${a.plecat_la}, cu ${a.luat_de}.` : `A sosit la ${a.sosit_la}. E la after-school.`),
-    h('p', { class: 'g-mic' }, h('b', {}, '👥 Cine poate veni după copil: '), p.persoane.length ? p.persoane.map((x) => `${x.nume}${x.relatie ? ` (${x.relatie})` : ''}`).join(', ') : 'nu e nimeni pe listă încă.'),
-    h('p', { class: 'g-mic' }, 'Dacă vine altcineva după copil, scrieți mai jos, la „🚸 Cine îl ia azi”, numele și prenumele persoanei. Pentru o schimbare pe listă, scrieți animatorului.'));
+  const err = h('div');
+  const loc = h('div');
+  const url = `${B}/p/${encodeURIComponent(cod)}/persoane`;
+  const deschide = h('button', { class: 'g-btn alb', type: 'button', onclick: () => { deschide.style.display = 'none'; formular(); } }, '+ Adaugă o persoană');
+  const formular = () => {
+    const f = h('form', { class: 'g-form' },
+      h('label', {}, 'Numele și prenumele', h('input', { name: 'nume', maxLength: 60, required: true, autocomplete: 'off', placeholder: 'De exemplu: Elena Popescu' })),
+      h('label', {}, 'Cine este', h('select', { name: 'relatie' }, h('option', { value: '' }, '—'), ...(p.relatii || []).map((r) => h('option', { value: r }, r)))),
+      h('label', {}, tx('Telefonul (opțional, îl vede doar grădinița)'), h('input', { name: 'telefon', type: 'tel', maxLength: 20 })),
+      h('p', { class: 'g-mic' }, 'Nu scrieți CNP-ul, data nașterii sau seria buletinului: la plecare, educatoarea verifică actul de identitate.'),
+      err,
+      h('div', { class: 'g-rand' }, h('button', { class: 'g-btn', type: 'submit' }, '+ Adaugă pe listă'), h('button', { class: 'g-btn alb', type: 'button', onclick: () => { loc.replaceChildren(); deschide.style.display = ''; } }, 'Renunță')));
+    f.onsubmit = async (e) => {
+      e.preventDefault();
+      try { await api.post(url, Object.fromEntries(new FormData(f))); reia(); } catch (ex) { err.replaceChildren(h('p', { class: 'g-eroare', role: 'alert' }, ex.message)); }
+    };
+    loc.replaceChildren(f);
+  };
+  const scoate = async (x, buton) => {
+    if (!confirm(`Scoateți de pe listă: ${x.nume}?`)) return;
+    buton.disabled = true;
+    try { await api.del(`${url}/${x.id}`); reia(); } catch (ex) { err.replaceChildren(h('p', { class: 'g-eroare', role: 'alert' }, ex.message)); buton.disabled = false; }
+  };
+  return card(tx('🚪 Azi la grădiniță'),
+    !a && [0, 6].includes(new Date().getDay()) ? null : h('p', {}, tx(!a ? `${d.copil.prenume} nu a ajuns încă azi la grădiniță.` : a.plecat_la ? `A sosit la ${a.sosit_la} și a plecat la ${a.plecat_la}, cu ${a.luat_de}.` : `A sosit la ${a.sosit_la}. E la grădiniță.`)),
+    h('h3', {}, '👥 Cine poate veni după copil'),
+    p.persoane.length
+      ? h('ul', { class: 'g-lista g-persoane' }, ...p.persoane.map((x) => h('li', { class: 'g-rand' },
+        h('span', {}, h('b', {}, x.nume), x.relatie ? ` (${x.relatie})` : ''),
+        h('span', { class: 'g-spatiu' }),
+        x.de_familie ? h('span', { class: 'g-mic' }, 'adăugată de dumneavoastră') : h('span', { class: 'g-mic' }, tx('trecută de grădiniță')),
+        x.de_familie ? h('button', { class: 'g-btn alb mic', type: 'button', 'aria-label': `Scoate de pe listă: ${x.nume}`, onclick: (e) => scoate(x, e.currentTarget) }, '🗑️') : null)))
+      : h('p', { class: 'g-muted' }, 'Nu e nimeni pe listă încă.'),
+    err,
+    p.persoane.length < (p.max || 8) ? h('div', {}, deschide, loc) : h('p', { class: 'g-mic' }, `Pe listă pot fi cel mult ${p.max} persoane.`),
+    h('p', { class: 'g-mic' }, tx('Dacă azi vine altcineva, o singură dată, scrieți mai jos, la „🚸 Cine îl ia azi”, numele și prenumele persoanei. Pe cineva trecut de grădiniță îl scoate de pe listă doar educatoarea: scrieți-i la „✉️ Alt mesaj pentru educatoare”.')));
 }
 /** 📚 After-school: temele de azi, cum au rămas și cât ajutor a trebuit (fără note: nu e catalog). */
 function teme(d) {

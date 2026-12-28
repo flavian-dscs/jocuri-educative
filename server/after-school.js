@@ -1,9 +1,12 @@
 'use strict';
-// 🎒 After-school: ce are doar after-school-ul (nu și grădinița). Pachetul 1 (Flavian, 27.12.2026).
+// 🎒 After-school: ce are after-school-ul (pachetul 1, Flavian, 27.12.2026); sosirea și plecarea sunt acum și la grădiniță.
 // AS2. Sosirea, plecarea și cine îl ia: la fiecare copil, ora la care a sosit, ora la care a plecat și cine
-// l-a luat. Lista persoanelor care au voie să-l ia o țin administratorul, recepția și animatorii grupei. La plecare, dacă
+// l-a luat. Din 28.12.2026 (analiza pieței, propunerea 4) e și la grădiniță (de stat și privată), cu același cod.
+// Lista persoanelor care au voie să-l ia o țin directorul (administratorul), secretariatul (recepția) și educatoarele
+// (animatorii) grupei; familia adaugă și ea persoane de pe pagina ei și le poate scoate doar pe cele adăugate de ea
+// (pe cele trecute de grădiniță le scoate doar grădinița: un părinte nu-l poate scoate pe celălalt). La plecare, dacă
 // persoana nu e pe listă și nici familia n-a anunțat-o azi („Cine îl ia azi”), aplicația atenționează: nu oprește nimic,
-// omul de la after-school verifică actul și sună părintele. Nu se păstrează CNP sau serie de buletin.
+// omul de la centru verifică actul și sună părintele. Nu se păstrează CNP, dată de naștere sau serie de buletin.
 // Părintele vede pe pagina lui orele de azi și lista (numele și legătura; telefonul nu apare pe pagina deschisă prin link).
 const { db, all, one, run } = require('./db');
 const { HttpError } = require('./auth');
@@ -42,6 +45,8 @@ CREATE TABLE IF NOT EXISTS as_teme (
   PRIMARY KEY (copil_id, zi, materie)
 );
 `);
+// persoanele adăugate de familie, de pe pagina ei (le poate scoate tot ea)
+if (!db.prepare('PRAGMA table_info(as_persoane)').all().some((c) => c.name === 'de_familie')) db.exec('ALTER TABLE as_persoane ADD COLUMN de_familie INTEGER NOT NULL DEFAULT 0');
 
 const MAX_PERSOANE = 8;
 const RELATII = ['mama', 'tata', 'bunica', 'bunicul', 'mătușa', 'unchiul', 'fratele', 'sora', 'bona', 'altcineva'];
@@ -50,25 +55,44 @@ const eOra = (s) => /^([01]\d|2[0-3]):[0-5]\d$/.test(String(s || ''));
 const normal = (s) => String(s || '').toLocaleLowerCase('ro').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim();
 
 /** Cine notează sosirea și plecarea și ține lista: administratorul, recepția și animatorii grupei (grupa e deja verificată). */
+// (mesajele sunt scrise pentru grădiniță; la after-school ruterul le schimbă cuvintele: educatoarea → animatorul)
 function poateNota(g) {
-  if (!['director', 'profesor', 'secretariat'].includes(g.role)) throw new HttpError(403, 'Sosirea și plecarea le notează animatorul sau recepția.');
+  if (!['director', 'profesor', 'secretariat'].includes(g.role)) throw new HttpError(403, 'Sosirea și plecarea le notează educatoarea sau secretariatul.');
 }
 
-const persoaneOut = (copilId, cuTelefon) => all('SELECT id, nume, relatie, telefon FROM as_persoane WHERE copil_id = ? ORDER BY id', copilId)
-  .map((p) => ({ id: p.id, nume: p.nume, relatie: p.relatie, ...(cuTelefon ? { telefon: p.telefon } : {}) }));
+const persoaneOut = (copilId, cuTelefon) => all('SELECT id, nume, relatie, telefon, de_familie FROM as_persoane WHERE copil_id = ? ORDER BY id', copilId)
+  .map((p) => ({ id: p.id, nume: p.nume, relatie: p.relatie, ...(cuTelefon ? { telefon: p.telefon } : {}), ...(p.de_familie ? { de_familie: true } : {}) }));
 
-function adaugaPersoana(user, gr, copil, b) {
+function pune(copilId, b, userId, deFamilie) {
   const nume = G.nume1(b?.nume, 60);
-  if (nume.length < 3) throw new HttpError(400, 'Scrieți numele și prenumele persoanei.');
+  if (nume.length < 3 || !/\s/.test(nume)) throw new HttpError(400, 'Scrieți numele și prenumele persoanei.');
   const relatie = RELATII.includes(b?.relatie) ? b.relatie : '';
   const telefon = String(b?.telefon || '').replace(/[^\d+ ]/g, '').trim().slice(0, 20);
-  if (one('SELECT COUNT(*) AS n FROM as_persoane WHERE copil_id = ?', copil.id).n >= MAX_PERSOANE) throw new HttpError(400, `Pe listă pot fi cel mult ${MAX_PERSOANE} persoane.`);
-  run('INSERT INTO as_persoane (copil_id, nume, relatie, telefon, created_by) VALUES (?, ?, ?, ?, ?)', copil.id, nume, relatie, telefon, user.id);
+  if (one('SELECT COUNT(*) AS n FROM as_persoane WHERE copil_id = ?', copilId).n >= MAX_PERSOANE) throw new HttpError(400, `Pe listă pot fi cel mult ${MAX_PERSOANE} persoane.`);
+  const cheie = (x) => normal(x).split(' ').sort().join(' '); // aceeași persoană, oricare ordine a numelor
+  if (all('SELECT nume FROM as_persoane WHERE copil_id = ?', copilId).some((p) => cheie(p.nume) === cheie(nume))) throw new HttpError(400, `${nume} este deja pe listă.`);
+  run('INSERT INTO as_persoane (copil_id, nume, relatie, telefon, created_by, de_familie) VALUES (?, ?, ?, ?, ?, ?)', copilId, nume, relatie, telefon, userId, deFamilie ? 1 : 0);
+}
+function adaugaPersoana(user, gr, copil, b) {
+  pune(copil.id, b, user.id, false);
   return persoaneOut(copil.id, true);
 }
 function stergePersoana(copil, pid) {
   run('DELETE FROM as_persoane WHERE id = ? AND copil_id = ?', Number(pid), copil.id);
   return persoaneOut(copil.id, true);
+}
+/** Familia, de pe pagina ei: adaugă o persoană (numele, cine este, telefonul opțional). */
+function adaugaDeFamilie(copil, b) {
+  pune(copil.id, b, null, true);
+  return persoaneOut(copil.id, false);
+}
+/** Familia scoate doar persoanele adăugate de ea; pe cele trecute de grădiniță le scoate grădinița. */
+function stergeDeFamilie(copil, pid) {
+  const p = one('SELECT id, de_familie FROM as_persoane WHERE id = ? AND copil_id = ?', Number(pid), copil.id);
+  if (!p) throw new HttpError(404, 'Persoana nu mai este pe listă.');
+  if (!p.de_familie) throw new HttpError(403, 'Pe această persoană a trecut-o grădinița: pentru a o scoate de pe listă, scrieți-i educatoarei.');
+  run('DELETE FROM as_persoane WHERE id = ?', p.id);
+  return persoaneOut(copil.id, false);
 }
 
 /** Cererile „Cine îl ia azi” ale familiei trimise în ziua dată (ora României), fără cele respinse. */
@@ -137,11 +161,11 @@ function noteaza(user, gr, copil, b) {
   return { ...ziua(gr, zi), autorizat };
 }
 
-/** Pe pagina părintelui: orele de azi, lista (fără telefoane) și temele de azi. */
-function pentruParinte(c) {
+/** Pe pagina părintelui: orele de azi, lista (fără telefoane), relațiile pentru formular și (la after-school) temele de azi. */
+function pentruParinte(c, cuTeme = true) {
   const zi = G.azi();
   const r = one('SELECT sosit_la, plecat_la, luat_de FROM as_preluare WHERE copil_id = ? AND zi = ?', c.id, zi);
-  return { azi: r ? { sosit_la: r.sosit_la, plecat_la: r.plecat_la, luat_de: r.plecat_la ? r.luat_de : '' } : null, persoane: persoaneOut(c.id, false), teme: temeCopil(c, zi) };
+  return { azi: r ? { sosit_la: r.sosit_la, plecat_la: r.plecat_la, luat_de: r.plecat_la ? r.luat_de : '' } : null, persoane: persoaneOut(c.id, false), relatii: RELATII, max: MAX_PERSOANE, teme: cuTeme ? temeCopil(c, zi) : [] };
 }
 
 // ---------------------------------------------------------------- AS3. temele pe copil
@@ -196,4 +220,4 @@ function salveazaTema(user, gr, copil, b) {
   return { zi, copil: copil.id, teme: temeCopil(copil, zi) };
 }
 
-module.exports = { STARI_TEMA, AJUTOR, MATERII, materiiPentru, numeMaterie, teme, temeCopil, salveazaTema, RELATII, MAX_PERSOANE, poateNota, persoaneOut, adaugaPersoana, stergePersoana, eAutorizat, ziua, noteaza, pentruParinte, ora };
+module.exports = { STARI_TEMA, AJUTOR, MATERII, materiiPentru, numeMaterie, teme, temeCopil, salveazaTema, RELATII, MAX_PERSOANE, poateNota, persoaneOut, adaugaPersoana, stergePersoana, adaugaDeFamilie, stergeDeFamilie, eAutorizat, ziua, noteaza, pentruParinte, ora };

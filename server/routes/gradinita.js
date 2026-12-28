@@ -36,7 +36,20 @@ function copilParinte(req) {
 }
 router.get('/p/:cod', (req, res) => {
   const c = copilParinte(req);
-  res.json({ ...G.paginaParinte(c), plata: AS ? null : H.plataParinte(c), seara: S.pentruParinte(c), preluare: AS ? A.pentruParinte(c) : null, acasa: AS ? CC.pentruParinte(c) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 doar la after-school
+  res.json({ ...G.paginaParinte(c), plata: AS ? null : H.plataParinte(c), seara: S.pentruParinte(c), preluare: A.pentruParinte(c, AS), acasa: AS ? CC.pentruParinte(c) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 sosirea, plecarea și lista (la grădiniță și la after-school; temele doar la after-school)
+});
+// 👥 familia ține și ea lista celor care pot veni după copil: adaugă persoane și le scoate doar pe cele adăugate de ea
+router.post('/p/:cod/persoane', (req, res) => {
+  const c = copilParinte(req);
+  const persoane = A.adaugaDeFamilie(c, req.body || {});
+  log(null, c.org_id, `persoană autorizată adăugată de familie (${CE})`, { copil: c.id });
+  res.status(201).json({ persoane });
+});
+router.delete('/p/:cod/persoane/:pid', (req, res) => {
+  const c = copilParinte(req);
+  const persoane = A.stergeDeFamilie(c, req.params.pid);
+  log(null, c.org_id, `persoană autorizată ștearsă de familie (${CE})`, { copil: c.id });
+  res.json({ persoane });
 });
 router.post('/p/:cod/seara/:id/citit', (req, res) => {
   S.citit(copilParinte(req), req.params.id);
@@ -331,21 +344,38 @@ router.get('/:orgId/grupe/:gid/prezenta-luna', (req, res) => {
   res.json({ grupa: gr.nume, ...G.prezentaLuna(gr, req.query.luna || G.azi().slice(0, 7)) });
 });
 
-// ---------------------------------------------------------------- 🚪 sosirea și plecarea, 📚 temele (doar after-school)
+// ---------------------------------------------------------------- 🚪 sosirea, plecarea și cine îl ia (grădinița și after-school-ul)
+router.get('/:orgId/grupe/:gid/preluare', (req, res) => {
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  res.json(A.ziua(gr, G.eData(req.query.zi) ? req.query.zi : G.azi()));
+});
+router.put('/:orgId/grupe/:gid/preluare/:cid', (req, res) => {
+  A.poateNota(req.gradinita);
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  res.json(A.noteaza(req.user, gr, G.copilDinGrupa(gr, req.params.cid), req.body || {}));
+});
+router.post('/:orgId/grupe/:gid/copii/:cid/persoane', (req, res) => {
+  A.poateNota(req.gradinita);
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  const c = G.copilDinGrupa(gr, req.params.cid);
+  const persoane = A.adaugaPersoana(req.user, gr, c, req.body || {});
+  log(req.user.id, req.gradinita.id, `persoană autorizată adăugată (${CE})`, { copil: c.id });
+  res.status(201).json({ persoane });
+});
+router.delete('/:orgId/grupe/:gid/copii/:cid/persoane/:pid', (req, res) => {
+  A.poateNota(req.gradinita);
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  const c = G.copilDinGrupa(gr, req.params.cid);
+  log(req.user.id, req.gradinita.id, `persoană autorizată ștearsă (${CE})`, { copil: c.id });
+  res.json({ persoane: A.stergePersoana(c, req.params.pid) });
+});
+
+// ---------------------------------------------------------------- 📚 temele, 🎲 jocul după teme, familiile (doar after-school)
 if (AS) {
   // 🎒➜🏠 codul centrului și familiile conectate în aplicația pentru acasă: doar cifre, doar pentru conducere
   router.get('/:orgId/familii', (req, res) => {
     if (!G.eConducere(req.gradinita)) throw new HttpError(403, 'Cifrele familiilor le vede administratorul.');
     res.json(CC.pentruCentru({ id: req.gradinita.id, name: req.gradinita.name, type: 'after_school' }));
-  });
-  router.get('/:orgId/grupe/:gid/preluare', (req, res) => {
-    const gr = G.grupa(req.user, req.gradinita, req.params.gid);
-    res.json(A.ziua(gr, G.eData(req.query.zi) ? req.query.zi : G.azi()));
-  });
-  router.put('/:orgId/grupe/:gid/preluare/:cid', (req, res) => {
-    A.poateNota(req.gradinita);
-    const gr = G.grupa(req.user, req.gradinita, req.params.gid);
-    res.json(A.noteaza(req.user, gr, G.copilDinGrupa(gr, req.params.cid), req.body || {}));
   });
   // 🎲 jocul „după teme”: întrebări pe clasa fiecărui copil, steluțe pe echipe; nu se salvează nimic
   router.get('/:orgId/grupe/:gid/joc', async (req, res) => {
@@ -361,21 +391,6 @@ if (AS) {
     if (!['director', 'profesor', 'secretariat'].includes(req.gradinita.role)) throw new HttpError(403, 'Temele le notează animatorul.');
     const gr = G.grupa(req.user, req.gradinita, req.params.gid);
     res.json(A.salveazaTema(req.user, gr, G.copilDinGrupa(gr, req.params.cid), req.body || {}));
-  });
-  router.post('/:orgId/grupe/:gid/copii/:cid/persoane', (req, res) => {
-    A.poateNota(req.gradinita);
-    const gr = G.grupa(req.user, req.gradinita, req.params.gid);
-    const c = G.copilDinGrupa(gr, req.params.cid);
-    const persoane = A.adaugaPersoana(req.user, gr, c, req.body || {});
-    log(req.user.id, req.gradinita.id, 'persoană autorizată adăugată (after-school)', { copil: c.id });
-    res.status(201).json({ persoane });
-  });
-  router.delete('/:orgId/grupe/:gid/copii/:cid/persoane/:pid', (req, res) => {
-    A.poateNota(req.gradinita);
-    const gr = G.grupa(req.user, req.gradinita, req.params.gid);
-    const c = G.copilDinGrupa(gr, req.params.cid);
-    log(req.user.id, req.gradinita.id, 'persoană autorizată ștearsă (after-school)', { copil: c.id });
-    res.json({ persoane: A.stergePersoana(c, req.params.pid) });
   });
 }
 

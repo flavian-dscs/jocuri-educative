@@ -352,3 +352,24 @@ body.ac-deschis .demo-bara { display: none; }
 .jg-numara { font-size: clamp(2.4rem, 9vh, 5.5rem); line-height: 1.2; letter-spacing: .12em; margin: 1vh 0 0; word-break: break-all; }
 .ac-varianta.arata { border-color: #7c3aed; background: #f5f0ff; }
 .jg-cifra { min-height: clamp(120px, 20vh, 220px); }
+/* ☀️ dimineața grupei (același ecran ca „Arată copiilor”) */
+.dm-ecran .ac-sus { background: #b45309; }
+.dm-ecran .ac-mic { color: #92400e; }
+.dm-ecran { background: #fffbeb; }
+.dm-pas { display: grid; justify-items: center; gap: 1.6vh; width: 100%; max-width: 1200px; }
+.dm-zi { font-size: clamp(2.6rem, 10vh, 6.5rem); font-weight: 900; line-height: 1.1; margin: 0; color: #b45309; }
+.dm-data { font-size: clamp(1.8rem, 6vh, 4rem); font-weight: 800; margin: 0; color: #1f2937; }
+.dm-fete { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(6px, 1.2vw, 14px); max-width: 1100px; }
+.dm-fata { position: relative; display: grid; place-items: center; width: clamp(64px, 9vh, 104px); height: clamp(64px, 9vh, 104px); border: 3px solid #fde68a; border-radius: 999px; background: #fff; font-size: clamp(2.4rem, 6vh, 4rem); line-height: 1; cursor: pointer; touch-action: manipulation; padding: 0; }
+.dm-fata.numarat { border-color: #16a34a; background: #ecfdf3; }
+.dm-fata b { position: absolute; right: -6px; bottom: -6px; min-width: 1.6em; padding: 2px 6px; border-radius: 999px; background: #15803d; color: #fff; font-size: clamp(.9rem, 2.2vh, 1.3rem); }
+.dm-adult { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; margin-top: 1vh; color: #6b7280; font-size: clamp(.9rem, 2vh, 1.1rem); }
+.dm-adult .ac-mic { border: 2px solid #fde68a; }
+.dm-cate { min-height: 1.2em; font-size: clamp(1.6rem, 5vh, 3rem); font-weight: 900; color: #b45309; }
+.dm-butoane { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
+.ac-mic.dm-mare { font-size: clamp(1.2rem, 3.2vh, 2rem); min-height: 70px; padding: 12px 28px; background: #7c3aed; color: #fff; }
+.dm-ecran .ac-variante { gap: 2vw; }
+.dm-ecran .ac-varianta { min-width: clamp(110px, 15vw, 230px); min-height: clamp(120px, 24vh, 250px); padding: 10px; }
+.dm-ecran .ac-varianta .ac-emoji { font-size: clamp(3rem, 10vh, 6.5rem); }
+ul.g-persoane { list-style: none; padding: 0; margin: 0 0 8px; }
+ul.g-persoane li { padding: 4px 0; border-bottom: 1px solid #eee; }

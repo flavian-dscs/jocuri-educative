@@ -87,6 +87,14 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   televizoare foarte vechi.
 - [ ] **Analiza pieței (Flavian 28.12)**: aplicațiile din România și din străinătate pentru grădinițe, after-school și jocuri
   3–6 ani; lista de ce putem dezvolta în plus, apoi dezvoltăm în paralel. În lucru: 3 analize (agenți).
+  - [x] **🚪 Sosirea, plecarea și „cine îl ia” la grădiniță** (grădinițe #4): aceeași filă și același cod ca la after-school
+    (`server/after-school.js`, rutele comune în `server/routes/gradinita.js`). Decizie: familia adaugă persoane pe listă de
+    pe pagina ei, la ambele produse, dar scoate doar ce a adăugat ea (un părinte nu-l poate scoate pe celălalt de pe listă);
+    persoana din afara listei dă doar atenționare, nu blochează. Fără CNP, dată de naștere sau serie de buletin.
+  - [x] **☀️ Dimineața grupei** pe videoproiector (grădinițe #5, jocuri 3–6 #11): ziua, data, anotimpul, vremea prin
+    atingere, „Câți suntem azi?” (doar numărul din prezență, ca 🙂 de numărat), emoția grupei (nu se salvează), ideea
+    zilei cu „Arată copiilor” și „Jocul grupei” (`public/js/centru/dimineata.js`). Simbolurile alese de copii pentru
+    „Cine e azi la grădiniță?” (din analiză) rămân pentru mai târziu: acum doar numărul, fără nume.
 - [ ] **Jocurile clasei acasă**: Flavian nu găsește acasă cele 19 jocuri pentru școlari; le facem ușor de găsit (copil + părinte).
 - [ ] **Orașul mai mare și mai viu** (un copil de clasa I s-a plictisit: „harta e prea mică”) și **Lumea Cuburilor mai
   interactivă** (i-a plăcut mult, dar s-a plictisit): cartiere noi, misiuni, provocări de construit.
