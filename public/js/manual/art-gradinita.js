@@ -204,27 +204,27 @@ export default [
       'Ca să le aveți pe hârtie, deschideți activitățile dorite și apăsați **🖨️ Tipărește lista**.',
     ],
     note: [
-      'Sunt 108 activități scrise de noi, câte 18 pe fiecare temă anuală: 15 pe domenii experiențiale (3 pe fiecare domeniu), 2 pe centre și una de dezvoltare personală. În listă apar și cele 130 de activități din „📅 Programul pe 13 săptămâni”, cu săptămâna și ziua lor. Plus 30 de idei pentru întâlnirea de dimineață și 20 de numărători și jocuri scurte de tranziție.',
+      'Sunt 108 activități scrise de noi, câte 18 pe fiecare temă anuală: 15 pe domenii experiențiale (3 pe fiecare domeniu), 2 pe centre și una de dezvoltare personală. În listă apar și cele 360 de activități din „📅 Programul pe tot anul”, cu săptămâna și ziua lor. Plus 30 de idei pentru întâlnirea de dimineață și 20 de numărători și jocuri scurte de tranziție.',
       'Sunt idei de pornire, nu documente oficiale: le alegeți și le adaptați grupei. Planificarea și proiectele rămân ale educatoarei.',
       'Nu se salvează nimic și nu se trimite nimic părinților din această pagină.',
     ],
   },
   {
     id: 'gradinita-saptamani',
-    titlu: 'Unde găsesc programul pe 13 săptămâni, zi de zi, pentru grupă?',
+    titlu: 'Unde găsesc programul pe tot anul, zi de zi, pentru grupă?',
     roluri: ['profesor', 'director', 'secretariat'],
     pagini: [],
-    cuvinte: 'program saptamani 13 trei luni pilot planificare saptamanala tema saptamanii zi cu zi luni vineri intalnirea de dimineata activitati miscare centre cuvinte noi mesaj parinti anunt tiparit impreuna acasa',
+    cuvinte: 'program saptamani 36 tot anul an scolar 13 trei luni pilot planificare saptamanala tema saptamanii zi cu zi luni vineri intalnirea de dimineata activitati miscare centre cuvinte noi mesaj parinti anunt tiparit impreuna acasa',
     pasi: [
-      'În meniul din stânga apăsați **📅 Programul pe 13 săptămâni**.',
-      'Alegeți săptămâna, de exemplu „❄️ Iarna”. Ordinea e o propunere: puteți porni de la tema potrivită anotimpului.',
+      'În meniul din stânga apăsați **📅 Programul pe tot anul**.',
+      'Alegeți săptămâna, de exemplu „❄️ Iarna”. Lista e numerotată 1–36; ordinea pe anul grupei o alegeți la „🗓️ Anul grupei”.',
       'Sus găsiți ce urmărim săptămâna aceasta, cuvintele noi și ce pregătiți la cele 4 centre.',
       'Pentru fiecare zi, de luni până vineri: noutatea de la întâlnirea de dimineață, două activități (atingeți-le ca să le deschideți), un joc de mișcare și încheierea zilei. Vinerea e recapitularea.',
       'Jos e mesajul săptămânii pentru părinți. Apăsați **📣 Trimite părinților grupei** ca să ajungă la familii la „📣 Anunțuri”, sau copiați-l în grupul părinților.',
       'Pentru hârtie apăsați **🖨️ Tipărește săptămâna**: se tipăresc toate activitățile, deschise. Cu săgețile de jos treceți la săptămâna următoare.',
     ],
     note: [
-      '13 săptămâni înseamnă 3 luni: 65 de zile și 130 de activități, câte 2 pe fiecare domeniu experiențial în fiecare săptămână.',
+      'Sunt 36 de săptămâni, tot anul școlar: 180 de zile și 360 de activități, câte 2 pe fiecare domeniu experiențial în fiecare săptămână și câte 6 săptămâni pe fiecare temă anuală.',
       'Copiii aud același lucru și acasă: familiile cu sKOOLplay Acasă 3–6 ani găsesc la „📚 Împreună” aceeași temă, cu același subiect în aceeași zi.',
       'Ordinea săptămânilor pentru grupa dumneavoastră o alegeți la fila „🗓️ Anul grupei” a grupei.',
       'Sunt propuneri scrise de noi, nu documente oficiale: le adaptați grupei. Mesajul pentru părinți pleacă doar când apăsați butonul și confirmați.',
@@ -238,8 +238,8 @@ export default [
     cuvinte: 'anul grupei planificare anuala 36 saptamani ordine trag muta reordonez bifez am terminat facut activitati bifate saptamana in curs parinti curriculum teme anuale domenii experientiale imagine de ansamblu scoala altfel saptamana verde',
     pasi: [
       'În meniul din stânga apăsați grupa, apoi fila **🗓️ Anul grupei**.',
-      'Vedeți cele 36 de săptămâni ale anului școlar. Ordinea e propunerea noastră; o schimbați trăgând de ⠿ (cu degetul sau cu mouse-ul) sau cu butoanele ↑ și ↓.',
-      'Locurile fără temă sunt săptămâni libere, de exemplu „Școala altfel”, „Săptămâna verde” sau o temă a grădiniței. Cu ✕ scoateți o temă, iar din **+ Puneți o temă…** o puneți la loc într-o săptămână liberă.',
+      'Vedeți cele 36 de săptămâni ale anului școlar. Ordinea e propunerea noastră, după anotimpuri: în septembrie adaptarea („🧸 La grădiniță”), în iunie „🎒 Mergem la școală”. O schimbați trăgând de ⠿ (cu degetul sau cu mouse-ul) sau cu butoanele ↑ și ↓.',
+      'Pentru „Școala altfel”, „Săptămâna verde” sau o temă a grădiniței, scoateți o temă cu ✕: locul rămâne liber. Din **+ Puneți o temă…** puneți o temă la loc într-o săptămână liberă.',
       'Când ați terminat o săptămână, apăsați ✓. Săptămâna următoare devine „▶ Săptămâna aceasta”, iar părinții grupei o văd pe pagina lor, cu mesajul săptămânii și ideea pentru weekend.',
       'Apăsați **📖 Deschide programul săptămânii**. Sub fiecare activitate bifați „Am făcut-o cu grupa”: în anul grupei apare câte activități ați bifat din fiecare săptămână.',
       'Jos, la **🧭 Tot anul dintr-o privire**, vedeți câte activități are planul pe fiecare temă anuală și pe fiecare domeniu experiențial. Liniuța arată ce lipsește.',
@@ -247,7 +247,7 @@ export default [
     note: [
       'Anul școlar 2026–2027 are 36 de săptămâni de cursuri (Ordinul 3.194/2026), cu „Școala altfel” și „Săptămâna verde” incluse.',
       'Ordinea și bifele le schimbă educatoarele grupei și directorul; ceilalți le văd. Fiecare grupă are planul ei.',
-      'Deocamdată avem material gata pentru 13 săptămâni; pregătim restul anului.',
+      'Pentru „Săptămâna verde” se potrivește tema „♻️ Ocrotim natura”.',
     ],
   },
   {

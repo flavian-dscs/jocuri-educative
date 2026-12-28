@@ -58,10 +58,12 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] **Planificarea anului trasă cu degetul** (gata: fila „🗓️ Anul grupei”, bife pe activități, părinții văd săptămâna în curs): săptămânile 1…36 ale grupei, ordinea aleasă de educatoare (trage și lasă),
   bifat „am făcut”, iar familia vede ce face grupa săptămâna aceasta (corelat cu „📚 Împreună” acasă). Imaginea de ansamblu a
   curriculumului pe an.
-- [ ] **Tot curriculumul pe an** (36 de săptămâni: Ordinul 3.194/2026 dă 36 de săptămâni de cursuri în 2026–2027, cu
-  „Școala altfel” și „Săptămâna verde” incluse): de la 13 la 36 de săptămâni de material, toate cele 6 teme anuale echilibrate
-  (azi „Ce simțim?” are doar 18 activități), cele 5 domenii experiențiale, plus etichetarea pe cele 5 domenii de dezvoltare
-  (A–E) și pe categoriile de activități (ADE, ALA, ADP). De confirmat de Flavian înainte de lucru (e mult material).
+- [x] **Tot anul: 36 de săptămâni de material** (Flavian, 28.12: „fă materialul pentru tot anul”): 23 de săptămâni noi
+  (14–36), câte 6 pe fiecare temă anuală, câte 12 activități pe fiecare domeniu experiențial în fiecare temă; 360 de
+  activități în program + 108 în bancă; „Ideea zilei” acasă pe 180 de zile. Ordinea propusă pe an (septembrie–iunie) în
+  `server/idei-gradinita.js` (ORDINEA_ANULUI). Ce verifică educatoarea întâi: `docs/gradinita/continut-plan.md`, partea a treia.
+- [ ] Etichetarea activităților pe cele 5 domenii de dezvoltare (A–E) și mai multe activități ALA (pe centre) și ADP.
+- [ ] Povești noi pentru săptămânile 14–36 (acum: povești doar pentru cele 13 săptămâni ale pilotului).
 - [ ] **After-school demo + activități CP–IV**: demo-ul există („🧪 Fă after-school-ul demo” pe /after-school); de propus o
   bancă de activități pentru after-school, ca „Idei” la grădiniță.
 

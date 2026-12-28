@@ -240,3 +240,64 @@ săptămânii, id-uri cu prefixul `sapt-<id săptămână>-` (de exemplu `sapt-i
 exact 2 pe fiecare domeniu (DLC, DS, DEC, DOS, DPM)**, cele două dintr-o zi pe domenii diferite. Vinerea: activități de
 recapitulare (joc, expoziție, convorbire). Originale, cu materiale ieftine; la grupa mică, fără obiecte mici care se pot înghiți.
 Nu repetăm activitățile din banca deja scrisă (`server/date/activitati-gradinita-1.js`, `-2.js`): le citiți ca să nu le dublați.
+
+
+---
+
+# Partea a treia: tot anul școlar, 36 de săptămâni (cerut pe 28.12.2026)
+Flavian: „fă materialul pentru tot anul”. Anul 2026–2027 are 36 de săptămâni de cursuri (Ordinul 3.194/2026). Cele 13
+săptămâni ale pilotului rămân 1–13; se adaugă 14–36, alese ca fiecare temă anuală să aibă **6 săptămâni**.
+
+| Nr | id | Tema | Tema anuală |
+|---|---|---|---|
+| 14 | `la-gradinita` | 🧸 La grădiniță | cine-planifica |
+| 15 | `emotiile` | 😊 Emoțiile mele | ce-simtim |
+| 16 | `bunatatea` | 🤗 Bunătatea | ce-simtim |
+| 17 | `casa` | 🏡 Casa mea | cine-sunt |
+| 18 | `hrana` | 🍎 Mâncăm sănătos | cine-sunt |
+| 19 | `hainele` | 👕 Hainele mele | cine-sunt |
+| 20 | `cresc` | 📏 Cresc și învăț | cine-sunt |
+| 21 | `vremea` | ☀️ Cum e vremea? | cand-cum-de-ce |
+| 22 | `petrecerea` | 🎂 Pregătim o petrecere | cine-planifica |
+| 23 | `povestile` | 📚 Cărți și povești | ce-simtim |
+| 24 | `muzica` | 🎵 Sunete și muzică | ce-simtim |
+| 25 | `culorile` | 🎨 Culori și pictură | ce-simtim |
+| 26 | `timpul` | ⏰ Ziua, săptămâna, anotimpurile | cine-planifica |
+| 27 | `constructii` | 🧱 Construim împreună | cine-planifica |
+| 28 | `teatrul` | 🎭 Teatru și dans | ce-simtim |
+| 29 | `exploratori` | 🔍 Micii exploratori | ce-vreau-sa-fiu |
+| 30 | `strada` | 🚦 Pe stradă | cine-planifica |
+| 31 | `oameni-munca` | 🚜 Oameni care muncesc | ce-vreau-sa-fiu |
+| 32 | `natura` | ♻️ Ocrotim natura | pe-pamant |
+| 33 | `animale-departe` | 🐘 Animale din țări îndepărtate | pe-pamant |
+| 34 | `sportul` | ⚽ Sportul și sănătatea | ce-vreau-sa-fiu |
+| 35 | `ce-vreau-sa-fiu` | 🚀 Ce vreau să fiu când voi fi mare | ce-vreau-sa-fiu |
+| 36 | `scoala` | 🎒 Mergem la școală | ce-vreau-sa-fiu |
+
+Fișiere: `public/js/mici/continut/ideea-zilei-4…9.mjs` (încărcate toate prin `ideea-zilei-toate.mjs`) și
+`server/date/saptamani-gradinita-5…10.js`. Ordinea propusă pe an: `ORDINEA_ANULUI` în `server/idei-gradinita.js`.
+
+## Ce verifică educatoarea întâi (semnalat la scriere)
+- **Simplificări științifice:** inima trimite „aer și hrană” (fără „sânge”, ca în săptămâna 1); norii sunt „picături foarte
+  mici de apă”; vântul e „aer care se mișcă”; lichidul termometrului urcă la cald; cărămida „din lut copt în cuptor”;
+  arcul podului „duce greutatea spre maluri”; plutește/se scufundă „ușor sau greu pentru mărimea lui”; lupa „îndoaie
+  lumina”; cămila are în cocoașă **grăsime, nu apă**; „unii pinguini” își țin oul pe labe; culorile primare roșu, galben,
+  albastru „în pictură”; „copacii ne dau aer bun” (oxigenul, simplu).
+- **Siguranță:** strada (nu trece singur, de mână cu adultul, „ne uităm întâi” și la verde; „în stânga și în dreapta” —
+  de ales dacă predăm „stânga–dreapta–stânga”); înotul doar cu un adult; acasă: prize, aragaz, medicamente, detergenți
+  („chem un adult”), fără accidente descrise; magneți doar mari, ținuți de adult, niciodată la grupa mică; lupa nu se
+  îndreaptă spre soare; adresa și telefonul nu se spun în fața grupei („telefonul secret”, biletul completat de părinți).
+- **Grupa mică (înghițire, strangulare):** sticlele cu orez lipite de adult, fără nasturi și ochi mobili la păpuși, fără
+  baloane de cauciuc, medalii lipite pe tricou (fără panglică la gât), fără sfori la gât.
+- **Alergii:** fără nuci și arahide; strugurii tăiați în patru pe lung; niciun copil nu e obligat să guste; lista de alergii
+  a grupei înainte de orice gustare.
+- **Subiecte delicate:** pozele de bebeluș opționale (copii adoptați sau în plasament); fără comparații de înălțime între
+  copii; fără clasamente la ziua sportului (aceeași medalie pentru toți); hainele copiilor nu se comentează; „părinții, frații,
+  bunicii sau alți oameni dragi” pentru copiii care nu locuiesc cu părinții.
+- **La emoții:** variantele greșite „🤜 lovesc” și „💥 arunc jucăria” la întrebarea despre furie (răspunsul bun: respir
+  adânc). De hotărât dacă le păstrăm.
+- **Personaje și cântece originale** de verificat să nu semene cu unele cunoscute: melcul Lin, ursulețul Somnorel, bursucul
+  Bubu, veverița Ria, Puf, câinele Tropăilă, Pantoful Șiretel, iedul Zburdel, vrabia Țupi, Ariciul Ghem, buburuza Bulina,
+  iepurele Urechiușă, Roșica/Gălbenuș/Albăstrel, Tufi, Bobo, Lulu, ursulețul Tobi, antrenoarea Lia, școlarul Pic; cântecele
+  au doar versuri (fără melodie dată).
+- **Emoji mai noi** (Unicode 10–12: 🧱 🧲 🧦 🧺 🧸 🧊 🤫 🧒 🦒 🟢 ș.a.): de văzut pe un telefon vechi.

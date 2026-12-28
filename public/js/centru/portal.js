@@ -166,7 +166,7 @@ function meniu() {
     grup('grupe', AS ? '🎒' : '🧸', grupe.length === 1 ? t('Grupa mea') : t('Grupele mele'), grupe),
     ...luna,
     navLink(`${B}/meniu`, '🍽️', 'Meniul săptămânii'),
-    MODULE.idei ? navLink(`${B}/saptamani`, '📅', 'Programul pe 13 săptămâni') : null,
+    MODULE.idei ? navLink(`${B}/saptamani`, '📅', 'Programul pe tot anul') : null,
     MODULE.idei ? navLink(`${B}/idei`, '💡', 'Idei de activități') : null,
     roleAdmin() ? navLink(`${B}/grupe`, '🧩', t('Grupele și educatoarele')) : null,
     info.poate.personal ? navLink(`${B}/personal`, '👥', 'Personalul') : null,
@@ -724,7 +724,7 @@ async function ideiDimineata() {
     h('div', { class: 'g-rand' }, btn('🖨️ Tipărește', () => window.print(), 'alb')));
 }
 
-// 📅 programul pe 13 săptămâni (3 luni): aceeași temă și aceleași subiecte, zi de zi, ca „Ideea zilei” din aplicația
+// 📅 programul pe tot anul (36 de săptămâni): aceeași temă și aceleași subiecte, zi de zi, ca „Ideea zilei” din aplicația
 // de acasă. Pe zi: întâlnirea, 2 activități, mișcarea, încheierea; mesajul săptămânii poate pleca la părinți ca anunț.
 const ZILE_SAPT = ['Luni', 'Marți', 'Miercuri', 'Joi', 'Vineri'];
 const CHEIE_SAPT = 'gradinita:saptamana';
@@ -732,9 +732,9 @@ async function saptamaniPagina() {
   const r = await api.get(`${B}/${stare.org.id}/saptamani`);
   const ultima = localStorage.getItem(CHEIE_SAPT);
   pagina(
-    h('div', { class: 'g-titlu' }, link('← Prima pagină', B, 'g-inapoi'), h('h1', {}, '📅 Programul pe 13 săptămâni')),
+    h('div', { class: 'g-titlu' }, link('← Prima pagină', B, 'g-inapoi'), h('h1', {}, '📅 Programul pe tot anul')),
     card(null,
-      h('p', {}, '13 săptămâni tematice gata pregătite, adică 3 luni: pentru fiecare zi, noutatea de la întâlnirea de dimineață, două activități pe domenii diferite, un joc de mișcare și încheierea zilei. Pentru fiecare săptămână: scopul, cuvintele noi, centrele și mesajul pentru părinți.'),
+      h('p', {}, '36 de săptămâni tematice gata pregătite, tot anul școlar (câte 6 pe fiecare temă anuală): pentru fiecare zi, noutatea de la întâlnirea de dimineață, două activități pe domenii diferite, un joc de mișcare și încheierea zilei. Pentru fiecare săptămână: scopul, cuvintele noi, centrele și mesajul pentru părinți.'),
       h('p', { class: 'g-mic' }, '🏠 Familiile care folosesc sKOOLplay acasă (3–6 ani) găsesc la „📚 Împreună” aceeași temă, cu același subiect în aceeași zi. Ordinea e o propunere: alegeți săptămâna potrivită grupei și anotimpului.')),
     h('div', { class: 'g-grila' }, ...r.saptamani.map((s) => h('a', { class: `g-grupa${s.id === ultima ? ' g-ales' : ''}`, href: `${B}/saptamani/${s.id}`, onclick: (e) => { e.preventDefault(); mergi(`${B}/saptamani/${s.id}`); } },
       h('span', { class: 'g-mic' }, `Săptămâna ${s.nr}${s.id === ultima ? ' · deschisă ultima dată' : ''}`),
@@ -776,7 +776,7 @@ async function saptamanaPagina(id) {
       } catch (ex) { mesaj(mLoc, ex.message, false); e.target.disabled = false; }
     })) : null;
   pagina(
-    h('div', { class: 'g-titlu' }, grupaBife && new URLSearchParams(location.search).get('grupa') ? link(`← Anul grupei ${grupaBife.nume}`, `${B}/grupa/${grupaBife.id}/an`, 'g-inapoi') : link('← Programul pe 13 săptămâni', `${B}/saptamani`, 'g-inapoi'), h('h1', {}, `${s.emoji} Săptămâna ${s.nr}: ${s.titlu}`), h('p', { class: 'g-muted' }, `Tema anuală: „${s.tema_text}”`)),
+    h('div', { class: 'g-titlu' }, grupaBife && new URLSearchParams(location.search).get('grupa') ? link(`← Anul grupei ${grupaBife.nume}`, `${B}/grupa/${grupaBife.id}/an`, 'g-inapoi') : link('← Programul pe tot anul', `${B}/saptamani`, 'g-inapoi'), h('h1', {}, `${s.emoji} Săptămâna ${s.nr}: ${s.titlu}`), h('p', { class: 'g-muted' }, `Tema anuală: „${s.tema_text}”`)),
     card('🎯 Ce urmărim săptămâna aceasta', h('p', {}, s.scop),
       sec('🔤 Cuvintele noi', h('p', {}, s.cuvinte.join(', '))),
       sec('🧩 Centrele deschise toată săptămâna', h('ul', {}, ...s.centre.map((c) => h('li', {}, h('b', {}, c.centru), `: ${c.ce_pregatim}`)))),

@@ -678,7 +678,7 @@ function meniuBirouGradinita(g, navLink, grup) {
     ...[
       ['', '🏠', 'Prima pagină', true],
       ['/meniu', '🍽️', 'Meniul săptămânii', true],
-      ['/saptamani', '📅', 'Programul pe 13 săptămâni', true],
+      ['/saptamani', '📅', 'Programul pe tot anul', true],
       ['/idei', '💡', 'Idei de activități', true],
       ['/grupe', '🧩', 'Grupele și educatoarele', sec],
       ['/personal', '👥', 'Personalul', g.role === 'director'],

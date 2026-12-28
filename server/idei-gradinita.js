@@ -4,15 +4,36 @@
 const BANCA = [...require('./date/activitati-gradinita-1'), ...require('./date/activitati-gradinita-2')];
 const DIMINEATA = require('./date/activitati-gradinita-dimineata');
 
-// 📅 Programul pe 13 săptămâni (3 luni de pilot): aceeași temă și aceleași subiecte, zi de zi, ca „Ideea zilei” de acasă
-// (public/js/mici/continut/ideea-zilei-*.mjs). Planul educatoarei: server/date/saptamani-gradinita-*.js.
+// 📅 Programul pe tot anul: 36 de săptămâni (1–13: pilotul de 3 luni, 14–36: restul anului școlar), câte 6 pe fiecare
+// temă anuală. Aceeași temă și aceleași subiecte, zi de zi, ca „Ideea zilei” de acasă (public/js/mici/continut/ideea-zilei-*.mjs).
+// Planul educatoarei: server/date/saptamani-gradinita-*.js. Numărul săptămânii e al catalogului; ordinea propusă pe anul
+// școlar (septembrie–iunie, după anotimpuri) e ORDINEA_ANULUI, iar fiecare grupă și-o schimbă în „🗓️ Anul grupei”.
 const SAPTAMANI = [
   ['corpul-meu', '🧒', 'Eu și corpul meu'], ['familia', '🏠', 'Familia și prietenii mei'], ['toamna', '🍂', 'Toamna'],
   ['apa', '💧', 'Apa'], ['ferma', '🐄', 'Animalele de la fermă'], ['padurea', '🌲', 'Animalele pădurii'], ['iarna', '❄️', 'Iarna'],
   ['meserii', '🩺', 'Meserii'], ['primavara', '🌷', 'Primăvara'], ['plantele', '🌱', 'Plantele cresc'], ['gazele', '🐞', 'Gâzele'],
   ['transport', '🚌', 'Cum călătorim'], ['cerul', '🌙', 'Ziua și noaptea'],
+  ['la-gradinita', '🧸', 'La grădiniță'], ['emotiile', '😊', 'Emoțiile mele'], ['bunatatea', '🤗', 'Bunătatea'], ['casa', '🏡', 'Casa mea'],
+  ['hrana', '🍎', 'Mâncăm sănătos'], ['hainele', '👕', 'Hainele mele'], ['cresc', '📏', 'Cresc și învăț'], ['vremea', '☀️', 'Cum e vremea?'],
+  ['petrecerea', '🎂', 'Pregătim o petrecere'], ['povestile', '📚', 'Cărți și povești'], ['muzica', '🎵', 'Sunete și muzică'], ['culorile', '🎨', 'Culori și pictură'],
+  ['timpul', '⏰', 'Ziua, săptămâna, anotimpurile'], ['constructii', '🧱', 'Construim împreună'], ['teatrul', '🎭', 'Teatru și dans'], ['exploratori', '🔍', 'Micii exploratori'],
+  ['strada', '🚦', 'Pe stradă'], ['oameni-munca', '🚜', 'Oameni care muncesc'], ['natura', '♻️', 'Ocrotim natura'], ['animale-departe', '🐘', 'Animale din țări îndepărtate'],
+  ['sportul', '⚽', 'Sportul și sănătatea'], ['ce-vreau-sa-fiu', '🚀', 'Ce vreau să fiu când voi fi mare'], ['scoala', '🎒', 'Mergem la școală'],
 ].map(([id, emoji, titlu], i) => ({ nr: i + 1, id, emoji, titlu }));
-const PLANURI = Object.fromEntries([1, 2, 3, 4].flatMap((n) => require(`./date/saptamani-gradinita-${n}`)).map((p) => [p.id, p]));
+const PLANURI = Object.fromEntries([1, 2, 3, 4, 5, 6, 7, 8, 9, 10].flatMap((n) => require(`./date/saptamani-gradinita-${n}`)).map((p) => [p.id, p]));
+/** Ordinea propusă pe anul școlar: adaptarea în septembrie, anotimpurile la timpul lor, pregătirea pentru școală în iunie. */
+const ORDINEA_ANULUI = [
+  'la-gradinita', 'corpul-meu', 'emotiile', 'familia', // septembrie
+  'toamna', 'hrana', 'ferma', 'casa', // octombrie
+  'hainele', 'padurea', 'apa', 'vremea', // noiembrie
+  'bunatatea', 'iarna', 'petrecerea', // decembrie
+  'timpul', 'povestile', 'cresc', // ianuarie
+  'meserii', 'oameni-munca', 'muzica', 'culorile', // februarie
+  'primavara', 'plantele', 'teatrul', 'constructii', // martie
+  'gazele', 'natura', 'exploratori', 'strada', // aprilie
+  'transport', 'animale-departe', 'cerul', 'sportul', // mai
+  'ce-vreau-sa-fiu', 'scoala', // iunie
+];
 const DIN_SAPTAMANI = SAPTAMANI.flatMap((s) => (PLANURI[s.id]?.zile || []).flatMap((z) => z.activitati.map((a) => ({ ...a, saptamana: s.id, zi: z.zi }))));
 const ACTIVITATI = [...BANCA, ...DIN_SAPTAMANI];
 
@@ -53,7 +74,7 @@ function lista(q = {}) {
   };
 }
 
-/** Lista celor 13 săptămâni, cu scopul fiecăreia. */
+/** Lista celor 36 de săptămâni, cu scopul fiecăreia. */
 const saptamani = () => ({
   saptamani: SAPTAMANI.map((s) => ({ ...s, tema: PLANURI[s.id]?.tema, tema_text: TEME[PLANURI[s.id]?.tema] || '', scop: PLANURI[s.id]?.scop || '' })),
 });
@@ -72,4 +93,4 @@ function saptamana(id) {
 
 const dimineata = () => ({ tipuri: TIPURI_DIMINEATA, ...DIMINEATA });
 
-module.exports = { BANCA, ACTIVITATI, SAPTAMANI, PLANURI, saptamani, saptamana, DIMINEATA, TEME, DOMENII, CATEGORII, NIVELURI, TIPURI_DIMINEATA, lista, dimineata };
+module.exports = { BANCA, ACTIVITATI, SAPTAMANI, PLANURI, ORDINEA_ANULUI, saptamani, saptamana, DIMINEATA, TEME, DOMENII, CATEGORII, NIVELURI, TIPURI_DIMINEATA, lista, dimineata };

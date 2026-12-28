@@ -35,8 +35,8 @@ const scurta = (id) => {
   return { id, nr: s.nr, emoji: s.emoji, titlu: s.titlu, tema: p.tema, tema_text: I.TEME[p.tema] || '', scop: p.scop || '', activitati };
 };
 
-/** Ordinea propusă: săptămânile programului, una după alta; restul locurilor goale. */
-const ordinePropusa = () => Array.from({ length: SLOTURI }, (_, i) => I.SAPTAMANI[i]?.id || null);
+/** Ordinea propusă: cele 36 de săptămâni pe anul școlar (ORDINEA_ANULUI din idei-gradinita.js). */
+const ordinePropusa = () => Array.from({ length: SLOTURI }, (_, i) => I.ORDINEA_ANULUI[i] || null); // septembrie–iunie, după anotimpuri
 
 /** Cele 36 de locuri ale grupei (cu ordinea propusă până când educatoarea o schimbă). */
 function sloturi(grupaId) {

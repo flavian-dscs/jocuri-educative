@@ -232,6 +232,13 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v138 (nepublicată încă)
+- **📅 Programul pe tot anul**: 36 de săptămâni gata pregătite (era 13), câte 6 pe fiecare temă anuală, cu 360 de activități
+  (câte 2 pe fiecare domeniu experiențial în fiecare săptămână). Teme noi: La grădiniță, Emoțiile mele, Bunătatea, Casa mea,
+  Mâncăm sănătos, Hainele mele, Cresc și învăț, Cum e vremea?, Pregătim o petrecere, Cărți și povești, Sunete și muzică,
+  Culori și pictură, Ziua/săptămâna/anotimpurile, Construim împreună, Teatru și dans, Micii exploratori, Pe stradă, Oameni
+  care muncesc, Ocrotim natura, Animale din țări îndepărtate, Sportul și sănătatea, Ce vreau să fiu, Mergem la școală.
+  „🗓️ Anul grupei” propune ordinea pe anul școlar (septembrie: adaptarea, iunie: școala); „☀️ Ideea zilei” acasă are tot
+  anul (180 de zile), la fel „🖥️ Arată copiilor”.
 - **🧸 Rămâneți în grădiniță și pe paginile biroului** (verificat de un agent pe toate rolurile, 28.12): administratorul
   platformei, deschizând biroul din grădinița demo, ajunge la biroul școlii coordonatoare cu meniul grădiniței; sigla,
   „← Înapoi” și „Manualul grădiniței” duc înapoi în portal; „Contul meu” (nou în meniul portalului) păstrează meniul

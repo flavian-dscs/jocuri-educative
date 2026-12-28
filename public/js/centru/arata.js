@@ -8,8 +8,7 @@ import { h } from '../ui.js';
 let continut = null;
 async function incarca() {
   if (!continut) {
-    const fisiere = await Promise.all([1, 2, 3].map((n) => import(`/js/mici/continut/ideea-zilei-${n}.mjs`)));
-    continut = fisiere.flatMap((f) => f.SAPTAMANI);
+    continut = await (await import('/js/mici/continut/ideea-zilei-toate.mjs')).saptamani();
   }
   return continut;
 }

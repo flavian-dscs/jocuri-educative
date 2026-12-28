@@ -1,7 +1,7 @@
 // 🧸 „Împreună”: conținutul pentru cei mici, de citit de părinte cu copilul (în zona părintelui, după poarta lui).
 // Textele sunt gata, vocea lui Kooli vine după înregistrare: până atunci, părintele citește, iar copilul ascultă,
 // răspunde arătând cu degetul și face mișcarea. La 2–5 ani, ecranul e mai bun *împreună cu un adult*.
-// Conținutul: public/js/mici/continut/ (ideea zilei pe 13 săptămâni, povești, rutine, emoții, siguranță).
+// Conținutul: public/js/mici/continut/ (ideea zilei pe 36 de săptămâni, tot anul școlar, povești, rutine, emoții, siguranță).
 import { h } from '../ui.js';
 
 const ZILE = ['Luni', 'Marți', 'Miercuri', 'Joi', 'Vineri'];
@@ -10,13 +10,13 @@ let CONTINUT = null;
 
 async function incarca() {
   if (CONTINUT) return CONTINUT;
-  const [z1, z2, z3, res, p3, p4, p3b, p4b] = await Promise.all([
-    import('./continut/ideea-zilei-1.mjs'), import('./continut/ideea-zilei-2.mjs'), import('./continut/ideea-zilei-3.mjs'),
+  const [zile, res, p3, p4, p3b, p4b] = await Promise.all([
+    import('./continut/ideea-zilei-toate.mjs').then((m) => m.saptamani()),
     import('./continut/rutine-emotii-siguranta.mjs'),
     import('./continut/povesti-3-ani.mjs'), import('./continut/povesti-4-ani.mjs'),
     import('./continut/povesti-3-ani-2.mjs'), import('./continut/povesti-4-ani-2.mjs')]);
   CONTINUT = {
-    saptamani: [...z1.SAPTAMANI, ...z2.SAPTAMANI, ...z3.SAPTAMANI], rutine: res.RUTINE, emotii: res.EMOTII, siguranta: res.SIGURANTA,
+    saptamani: zile, rutine: res.RUTINE, emotii: res.EMOTII, siguranta: res.SIGURANTA,
     povesti: [...p3.POVESTI, ...p3b.POVESTI, ...p4.POVESTI, ...p4b.POVESTI],
   };
   return CONTINUT;

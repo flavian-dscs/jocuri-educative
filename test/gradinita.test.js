@@ -151,7 +151,7 @@ test('portalul grădiniței: grupe, copii, prezență, comunicare, meniu, alergi
     assert.equal(r.status, 200);
     assert.equal(r.body.sloturi.length, 36);
     assert.equal(r.body.propusa, true);
-    assert.equal(r.body.sloturi[0].saptamana.id, 'corpul-meu');
+    assert.equal(r.body.sloturi[0].saptamana.id, 'la-gradinita', 'anul începe cu adaptarea la grădiniță');
     assert.equal(r.body.curenta, 1);
     assert.equal(r.body.poate_schimba, true);
     assert.equal((await e1('PUT', `/api/gradinita/${orgId}/grupe/${gid2}/plan`, { ordine: [] })).status, 403, 'nu la grupa altcuiva');
