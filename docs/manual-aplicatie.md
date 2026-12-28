@@ -232,6 +232,10 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v138 (nepublicată încă)
+- **💡 Idei de activități (grădinița)**: fiecare activitate arată cele 1–3 **domenii de dezvoltare** din curriculum (A–E) și
+  se poate filtra după ele; „🧭 Tot anul dintr-o privire” are și tabelul A–E. Banca are 66 de activități noi: câte una pe
+  fiecare centru (joc de rol, bibliotecă, știință, arte, construcții, nisip și apă) și câte 5 de dezvoltare personală
+  (rutine și tranziții) pe fiecare temă anuală: 174 în bancă, 534 cu programul pe tot anul (articolul `gradinita-idei`).
 - Grădinița privată: și serverul refuză contabilitatea bugetară (ALOP, CFP, CAB, OPME, Forexebug, EduSAL, plata cu ora,
   rapoartele), nu doar meniul; biroul ei are doar pontajul.
 - **Pontajul grădiniței-structură la școala coordonatoare**: educatoarele unei grădinițe legate de școală își trec orele din

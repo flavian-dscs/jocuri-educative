@@ -65,7 +65,12 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   (14–36), câte 6 pe fiecare temă anuală, câte 12 activități pe fiecare domeniu experiențial în fiecare temă; 360 de
   activități în program + 108 în bancă; „Ideea zilei” acasă pe 180 de zile. Ordinea propusă pe an (septembrie–iunie) în
   `server/idei-gradinita.js` (ORDINEA_ANULUI). Ce verifică educatoarea întâi: `docs/gradinita/continut-plan.md`, partea a treia.
-- [ ] Etichetarea activităților pe cele 5 domenii de dezvoltare (A–E) și mai multe activități ALA (pe centre) și ADP.
+- [x] Domeniile de dezvoltare A–E pe toate activitățile (v138): activitățile noi au eticheta scrisă de autor, celelalte o
+  primesc din domeniul experiențial și din cuvintele din titlu și „ce urmărim” (`etichetaDezvoltare` în
+  `server/idei-gradinita.js`); filtrul „Domeniul de dezvoltare”, rândul „🧭 Domeniile de dezvoltare” pe fiecare activitate
+  și tabelul A–E în „🧭 Tot anul dintr-o privire”. Plus 36 de activități liber-alese (câte una pe fiecare centru, pe fiecare
+  temă) și 30 de ADP (sosirea și plecarea, igiena, masa, tranziții, dezvoltare personală): banca are acum 174.
+  De verificat de o educatoare: etichetele puse automat (sunt propuneri).
 - [ ] Povești noi pentru săptămânile 14–36 (acum: povești doar pentru cele 13 săptămâni ale pilotului).
 - [x] **After-school demo + activități CP–IV**: demo-ul există („🧪 Fă after-school-ul demo” pe /after-school, cu bara de jos);
   **💡 Idei după teme** (gata, v138): 120 de activități fără ecran pentru grupa amestecată CP–IV, pe 6 domenii (citim, numere,

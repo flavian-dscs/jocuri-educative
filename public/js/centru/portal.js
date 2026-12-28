@@ -690,12 +690,15 @@ async function ideiPagina(ales = {}) {
       chips('Tema anuală', 'tema', r.teme),
       chips('Domeniul', 'domeniu', r.domenii),
       chips('Categoria', 'categorie', r.categorii),
+      chips('Domeniul de dezvoltare', 'dezvoltare', Object.fromEntries(Object.entries(r.dezvoltari).map(([k, v]) => [k, `${k}. ${DEZV_SCURT[k] || v}`]))),
       chips('Grupa', 'nivel', r.niveluri),
       formCauta,
       h('div', { class: 'g-rand' }, btn('🌅 Întâlnirea de dimineață și tranzițiile', () => ideiDimineata()), h('span', { class: 'g-spatiu' }), btn('🖨️ Tipărește lista', () => window.print(), 'alb'))),
     h('p', { class: 'g-muted' }, r.activitati.length === r.total ? `Toate cele ${r.total} de activități.` : `${r.activitati.length} ${r.activitati.length === 1 ? 'activitate' : 'activități'} din ${r.total}.`),
     r.activitati.length ? h('div', { class: 'g-idei' }, ...r.activitati.map((a) => ideeCard(a, r))) : card(null, h('p', {}, 'Nicio activitate pentru alegerea aceasta. Încercați „Toate” la unul dintre filtre.')));
 }
+// 🧭 domeniile de dezvoltare A–E, pe scurt (pe butoane); numele întregi vin de la server
+const DEZV_SCURT = { A: 'Fizică și sănătate', B: 'Socio-emoțională', C: 'Atitudini în învățare', D: 'Limbaj și comunicare', E: 'Cognitivă, cunoașterea lumii' };
 function ideeCard(a, r) {
   const sec = (titlu, ...x) => h('div', { class: 'g-idee-sec' }, h('b', {}, titlu), ...x);
   return h('details', { class: 'g-card g-idee' },
@@ -707,6 +710,7 @@ function ideeCard(a, r) {
         h('span', { class: 'g-eticheta' }, `⏱️ ${a.durata}`))),
     h('p', { class: 'g-mic' }, `Tema: ${r.teme[a.tema]} · ${a.nivel.map((n) => r.niveluri[n]).join(', ')}${a.centru ? ` · centrul ${a.centru}` : ''}${a.saptamana && r.saptamani ? ` · din săptămâna „${r.saptamani[a.saptamana]}”, ziua ${a.zi}` : ''}`),
     sec('🎯 Ce urmărim', h('p', {}, a.ce_urmarim)),
+    a.dezvoltare?.length && r.dezvoltari ? sec('🧭 Domeniile de dezvoltare', h('p', {}, a.dezvoltare.map((k) => `${k}. ${r.dezvoltari[k]}`).join(' · '))) : null,
     sec('🧺 Materiale', h('ul', {}, ...a.materiale.map((m) => h('li', {}, m)))),
     sec('👣 Pașii', h('ol', {}, ...a.pasi.map((p) => h('li', {}, p)))),
     sec('🐣 Mai ușor', h('p', {}, a.mai_usor)),
@@ -911,6 +915,12 @@ async function filaAn(loc, g, _d, r = null) {
       h('th', {}, h('span', { class: `g-an-tema tema-${k}` }, v)),
       h('td', {}, String(r.acoperire.saptamani_pe_tema[k])),
       ...dom.map(([d]) => { const n = r.acoperire.tabel[k][d]; return h('td', { class: n ? '' : 'g-an-lipsa' }, n ? String(n) : '—'); })))));
+  const dz = Object.entries(r.dezvoltari || {});
+  const tabelDz = dz.length ? h('table', { class: 'g-tabel g-an-tabel' },
+    h('thead', {}, h('tr', {}, h('th', {}, 'Tema anuală'), ...dz.map(([k, v]) => h('th', { title: v }, k)))),
+    h('tbody', {}, ...Object.entries(r.teme).map(([k, v]) => h('tr', {},
+      h('th', {}, h('span', { class: `g-an-tema tema-${k}` }, v)),
+      ...dz.map(([d]) => { const n = r.acoperire.dezvoltare[k][d]; return h('td', { class: n ? '' : 'g-an-lipsa' }, n ? String(n) : '—'); }))))) : null;
   const fara = Object.entries(r.acoperire.saptamani_pe_tema).filter(([, n]) => !n).map(([k]) => `„${r.teme[k]}”`);
 
   pune(loc,
@@ -926,6 +936,8 @@ async function filaAn(loc, g, _d, r = null) {
     card('🧭 Tot anul dintr-o privire',
       h('p', { class: 'g-mic' }, 'Câte activități din planul grupei cad pe fiecare temă anuală și pe fiecare domeniu experiențial (DLC limbă și comunicare, DS științe, DOS om și societate, DEC estetic și creativ, DPM psihomotric). Liniuța arată ce lipsește.'),
       h('div', { class: 'g-tabel-loc' }, tabel),
+      tabelDz ? h('p', { class: 'g-mic' }, `Și pe cele 5 domenii de dezvoltare din curriculum: ${dz.map(([k, v]) => `${k}. ${v}`).join('; ')}. O activitate susține de obicei 2–3 domenii; etichetele sunt propunerile noastre.`) : null,
+      tabelDz ? h('div', { class: 'g-tabel-loc' }, tabelDz) : null,
       fara.length ? nota(`Fără nicio săptămână încă: ${fara.join(', ')}. Pregătim materialul pentru tot anul.`) : null));
 }
 
