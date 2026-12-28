@@ -232,6 +232,8 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v138 (nepublicată încă)
+- Grădinița privată: și serverul refuză contabilitatea bugetară (ALOP, CFP, CAB, OPME, Forexebug, EduSAL, plata cu ora,
+  rapoartele), nu doar meniul; biroul ei are doar pontajul.
 - **Pontajul grădiniței-structură la școala coordonatoare**: educatoarele unei grădinițe legate de școală își trec orele din
   **⏱️ Pontajul meu** direct în pontajul școlii; directorul, secretariatul și contabilitatea școlii le văd cu numele grădiniței
   (și în fișierul descărcat), iar directorul școlii le semnează (articolul `gradinita-biroul`).

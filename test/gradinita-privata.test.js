@@ -59,6 +59,15 @@ test('grădinița privată: setarea, taxa lunară în plata lunii, pagina părin
     assert.equal(r.body.gradinita.privat, true);
     assert.deepEqual((await dir('GET', `${B}/scoala`)).body, { scoala: null, cod: null, privat: true });
 
+    // contabilitatea bugetară nu e la privată: serverul o refuză (meniul n-o arată); pontajul rămâne
+    for (const u of ['alop', 'cab', 'opme', 'forexebug', 'salarii', 'pco', 'rapoarte', 'cab.csv']) {
+      const x = await con('GET', `/api/orgs/${org}/${u}`);
+      assert.equal(x.status, 403, u);
+      assert.match(x.body.error, /grădinițele de stat/, u);
+    }
+    assert.equal((await con('POST', `/api/orgs/${org}/alop`, {})).status, 403);
+    assert.equal((await con('GET', `/api/orgs/${org}/pontaj`)).status, 200, 'pontajul rămâne');
+
     // plata lunii: masa + taxa, reducerea pe tot
     r = await con('GET', `${B}/hrana/luna/2026-12`);
     assert.equal(r.body.privat, true);
@@ -84,6 +93,7 @@ test('grădinița privată: setarea, taxa lunară în plata lunii, pagina părin
 
     // înapoi la stat: lunile închise rămân, calculul nou nu mai are taxă
     assert.equal((await dir('PUT', `${B}/setari`, { privat: false })).status, 200);
+    assert.notEqual((await con('GET', `/api/orgs/${org}/cab`)).status, 403, 'de stat din nou: contabilitatea bugetară se deschide');
     r = await con('GET', `${B}/hrana/luna/2027-01`);
     assert.equal(r.body.privat, false);
     assert.equal(r.body.randuri.length, 0, 'fără tarif pe zi și fără taxă la stat: nimic de plată');

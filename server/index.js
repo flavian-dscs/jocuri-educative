@@ -181,6 +181,16 @@ function createApp() {
   app.use('/api', require('./routes/literatie').router); // literație: proba de citire fluentă
   app.use('/api', require('./routes/primii').router); // PRIMII: echipa de proiect
   app.use('/api', require('./routes/primii-cereri').router); // PRIMII: cererile de documente (🤖 Documente generate)
+  // 🧸 grădinița privată n-are contabilitate bugetară (ALOP, CFP, CAB, OPME, Forexebug, EduSAL, plata cu ora, rapoartele):
+  // meniul nu le arată, iar serverul le refuză (biroul ei are doar pontajul)
+  const BUGETAR = /^\/orgs\/(\d+)\/(alop|alop-setari|cfp|cfp\.csv|cab|cab\.csv|opme|opme-lot|forexebug|forexebug-csv|salarii|salarii-csv|pco|pco\.csv|rapoarte)(\/|$)/;
+  app.use('/api', (req, _res, next) => {
+    const m = req.path.match(BUGETAR);
+    if (m && one("SELECT 1 AS x FROM organizations WHERE id = ? AND type = 'gradinita' AND privat = 1", Number(m[1]))) {
+      throw new HttpError(403, 'Contabilitatea bugetară (ALOP, CAB, OPME, Forexebug, EduSAL, plata cu ora) este pentru grădinițele de stat; la o grădiniță privată biroul are doar pontajul.');
+    }
+    next();
+  });
   app.use('/api', require('./routes/alop').router); // 🧾 ALOP + CFP: angajare, lichidare, ordonanțare, plată, cu viza CFP
   app.use('/api', require('./routes/cab').router); // 📑 Bugetul pe articole și datele din CAB (codul angajamentului, recepții)
   app.use('/api', require('./routes/opme').router); // 💸 Plățile (OPME): loturi din ordonanțările aprobate, verificate înainte de Forexebug
