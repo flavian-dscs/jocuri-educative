@@ -6,7 +6,7 @@
 // Un after-school nu se deschide prin /api/gradinita și invers. Hrana și biroul sunt doar la grădiniță.
 const express = require('express');
 const QRCode = require('qrcode');
-const { HttpError, requireUser } = require('../auth');
+const { HttpError, requireUser, createSession, destroySession } = require('../auth');
 const { all, one, run, log } = require('../db');
 const Produse = require('../produse');
 const G = require('../gradinita');
@@ -58,13 +58,62 @@ router.use(requireUser);
 router.get('/eu', (req, res) => {
   const pornit = Produse.pornit(tip);
   const gradinite = G.gradiniteleMele(req.user, tip).map((o) => ({ ...o, eticheta: ET[o.role] || o.role, deschisa: pornit || !!o.demo || !!req.user.is_superadmin }));
-  res.json({ user: { id: req.user.id, name: req.user.name, email: req.user.email, is_superadmin: !!req.user.is_superadmin, acord: !!req.user.acord_la }, pornit, gradinite });
+  res.json({ user: { id: req.user.id, name: req.user.name, email: req.user.email, is_superadmin: !!req.user.is_superadmin, acord: !!req.user.acord_la }, pornit, gradinite, demo_admin: !!req.demoAdmin });
 });
 
 /** Grădinița demo (doar administratorul platformei): o face sau îi reface datele. */
 router.post('/demo', (req, res) => {
-  if (!req.user.is_superadmin) throw new HttpError(403, 'Centrul demo îl face administratorul platformei.');
-  res.json({ org: require(AS ? '../demo-after-school' : '../demo-gradinita').refa(req.user) });
+  const a = adminDemo(req); // și din bara demo, dintr-un cont al centrului demo
+  res.json({ org: require(AS ? '../demo-after-school' : '../demo-gradinita').refa(a) });
+});
+
+// 🎬 bara demo a centrului (ca la școala demo, Flavian 28.12): administratorul platformei trece, fără parole, în contul
+// directorului (la grădinița-structură: directorul și secretariatul școlii coordonatoare), al unei educatoare (animator)
+// sau deschide pagina părintelui unui copil; „Ieși din demo” îl întoarce în contul lui. Sesiunea demo ține 12 ore.
+function adminDemo(req) {
+  const id = req.demoAdmin ?? (req.user.is_superadmin ? req.user.id : null);
+  const a = id ? one('SELECT * FROM users WHERE id = ? AND is_superadmin = 1 AND active = 1', id) : null;
+  if (!a) throw new HttpError(403, `${AS ? 'After-school-ul' : 'Grădinița'} demo se deschide din contul de administrator al platformei.`);
+  return a;
+}
+const orgDemo = () => one('SELECT * FROM organizations WHERE type = ? AND demo = 1 AND active = 1 ORDER BY id LIMIT 1', tip);
+const ROL_DEMO = AS ? { director: 'Administrator', secretariat: 'Recepție', contabilitate: 'Contabilitate', profesor: 'Animator' } : { director: 'Director', secretariat: 'Secretariat', contabilitate: 'Contabilitate', profesor: 'Educatoare' };
+function conturiDemo(org) {
+  const ordine = "CASE m.role WHEN 'director' THEN 0 WHEN 'secretariat' THEN 1 WHEN 'contabilitate' THEN 2 ELSE 3 END, u.name";
+  const grupaDe = (uid) => all('SELECT g.nume FROM gr_grupa_educatoare e JOIN gr_grupe g ON g.id = e.grupa_id WHERE e.user_id = ? AND g.org_id = ? AND g.activ = 1 ORDER BY g.id', uid, org.id).map((x) => x.nume).join(', ');
+  const membri = all(`SELECT u.id, u.name, m.role FROM org_members m JOIN users u ON u.id = m.user_id WHERE m.org_id = ? AND m.active = 1 AND u.active = 1 ORDER BY ${ordine}`, org.id)
+    .map((x) => ({ id: x.id, nume: x.name, rol: [ROL_DEMO[x.role] || x.role, x.role === 'profesor' ? grupaDe(x.id) : ''].filter(Boolean).join(' · ') }));
+  const scoala = AS ? [] : all(`SELECT u.id, u.name, m.role FROM gr_structuri s JOIN org_members m ON m.org_id = s.scoala_id JOIN users u ON u.id = m.user_id
+                                WHERE s.gradinita_id = ? AND m.active = 1 AND u.active = 1 AND m.role IN ('director', 'secretariat', 'contabilitate') ORDER BY ${ordine}`, org.id)
+    .map((x) => ({ id: x.id, nume: x.name, rol: `${ROL_DEMO[x.role]} · școala coordonatoare` }));
+  const parinti = all('SELECT g.nume AS grupa, (SELECT c.id FROM gr_copii c WHERE c.grupa_id = g.id AND c.activ = 1 ORDER BY c.id LIMIT 1) AS copil FROM gr_grupe g WHERE g.org_id = ? AND g.activ = 1 ORDER BY g.id', org.id)
+    .filter((x) => x.copil).map((x) => { const c = one('SELECT prenume, token FROM gr_copii WHERE id = ?', x.copil); return { nume: `Părintele lui ${c.prenume}`, rol: x.grupa, link: `${AS ? '/after-school' : '/gradinita'}/p/${c.token}` }; });
+  return { conturi: [...scoala, ...membri], parinti };
+}
+const inContDemo = (org, uid) => conturiDemo(org).conturi.some((c) => c.id === uid);
+
+router.get('/demo/stare', (req, res) => {
+  const org = orgDemo();
+  const admin = req.demoAdmin || req.user.is_superadmin;
+  if (!org || !admin) return res.json({ activ: false });
+  res.json({ activ: true, org: { id: org.id, name: org.name }, eu: req.user.id, admin_id: req.demoAdmin || req.user.id, ...conturiDemo(org) });
+});
+router.post('/demo/schimba', (req, res) => {
+  const a = adminDemo(req);
+  const org = orgDemo();
+  const id = Number((req.body || {}).id);
+  if (!org) throw new HttpError(404, 'Nu există încă centrul demo.');
+  if (id === a.id) {
+    destroySession(req, res);
+    createSession(res, a.id);
+  } else {
+    if (!inContDemo(org, id)) throw new HttpError(404, 'Contul nu este în centrul demo.');
+    run("UPDATE users SET acord_la = COALESCE(acord_la, datetime('now')) WHERE id = ? AND email LIKE '%.demo.skoolplay.ro'", id); // conturile inventate ale demo-ului
+    destroySession(req, res);
+    createSession(res, id, { demoAdmin: a.id });
+  }
+  log(a.id, org.id, `${CE} demo: schimbarea contului`, { user_id: id });
+  res.json({ ok: true, url: `${AS ? '/after-school' : '/gradinita'}?org=${org.id}` });
 });
 
 /** Orice rută de mai jos: grădinița trebuie să fie a utilizatorului și deschisă. */

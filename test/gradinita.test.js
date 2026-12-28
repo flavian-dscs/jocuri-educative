@@ -280,6 +280,48 @@ test('portalul grădiniței: grupe, copii, prezență, comunicare, meniu, alergi
   }
 });
 
+test('centrul demo: bara de jos trece în contul educatoarei (fără parolă) și înapoi la administrator', async () => {
+  const { createApp } = require('../server/index');
+  const server = createApp().listen(0);
+  const port = server.address().port;
+  const sesiune = () => { let cookie = ''; return async (metoda, url, body) => {
+    const r = await fetch(`http://127.0.0.1:${port}${url}`, { method: metoda, headers: { 'Content-Type': 'application/json', Cookie: cookie }, body: body ? JSON.stringify(body) : undefined });
+    for (const c of r.headers.getSetCookie()) { const v = c.split(';')[0]; if (!/=$/.test(v)) cookie = v; } // ultima sesiune (după ștergerea celei vechi)
+    return { status: r.status, body: await r.json().catch(() => ({})) };
+  }; };
+  try {
+    const { run, one } = require('../server/db');
+    const { hashPassword } = require('../server/auth');
+    run("INSERT INTO users (email, name, password_hash, must_change_password, is_superadmin, acord_la) VALUES ('adm-demo@t.ro', 'Admin', ?, 0, 1, datetime('now'))", hashPassword('parola123'));
+    const a = sesiune();
+    assert.equal((await a('POST', '/api/auth/login', { email: 'adm-demo@t.ro', password: 'parola123' })).status, 200);
+    const rd = await a('POST', '/api/gradinita/demo');
+    assert.equal(rd.status, 200, JSON.stringify(rd.body));
+    const org = rd.body.org;
+    let r = await a('GET', '/api/gradinita/demo/stare');
+    assert.equal(r.body.activ, true);
+    assert.equal(r.body.org.id, org.id);
+    const ed = r.body.conturi.find((c) => /Educatoare · Grupa mică/.test(c.rol));
+    assert.ok(ed, 'educatoarea grupei mici e în listă');
+    assert.equal(r.body.parinti.length, 3);
+    assert.equal((await a('POST', '/api/gradinita/demo/schimba', { id: 999999 })).status, 404);
+    r = await a('POST', '/api/gradinita/demo/schimba', { id: ed.id });
+    assert.equal(r.status, 200);
+    r = await a('GET', '/api/gradinita/eu');
+    assert.equal(r.body.user.id, ed.id);
+    assert.equal(r.body.user.acord, true);
+    assert.equal(r.body.demo_admin, true);
+    r = await a('GET', '/api/gradinita/demo/stare');
+    assert.equal(r.body.eu, ed.id);
+    await a('POST', '/api/gradinita/demo/schimba', { id: r.body.admin_id });
+    assert.equal((await a('GET', '/api/gradinita/eu')).body.user.is_superadmin, true, 'înapoi la administrator');
+    const e = sesiune();
+    run("UPDATE users SET password_hash = ? WHERE id = ?", hashPassword('parola123'), ed.id);
+    await e('POST', '/api/auth/login', { email: one('SELECT email FROM users WHERE id = ?', ed.id).email, password: 'parola123' });
+    assert.equal((await e('POST', '/api/gradinita/demo/schimba', { id: ed.id })).status, 403, 'educatoarea singură nu folosește bara');
+  } finally { server.close(); }
+});
+
 test('ajutorul portalului („❔ Cum fac?”): articole complete, butoanele scrise ca pe ecran, separat de manualul școlii', async () => {
   const fs = require('node:fs');
   const path = require('node:path');
@@ -287,7 +329,7 @@ test('ajutorul portalului („❔ Cum fac?”): articole complete, butoanele scr
   const text = fs.readFileSync(path.join(dir, 'js/manual/art-gradinita.js'), 'utf8');
   const lista = new Function(`return (${text.slice(text.indexOf('export default') + 14).trim().replace(/;\s*$/, '')});`)();
   assert.ok(lista.length >= 8);
-  const surse = ['js/centru/portal.js', 'js/centru/parinte.js'].map((f) => fs.readFileSync(path.join(dir, f), 'utf8')).join('\n');
+  const surse = ['js/centru/portal.js', 'js/centru/parinte.js', 'js/centru/arata.js'].map((f) => fs.readFileSync(path.join(dir, f), 'utf8')).join('\n');
   const lipsa = [];
   for (const a of lista) {
     assert.ok(/^gradinita-[a-z-]+$/.test(a.id) && /\?$/.test(a.titlu), a.id);

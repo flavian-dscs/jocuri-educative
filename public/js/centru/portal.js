@@ -221,6 +221,45 @@ async function porneste() {
   stare.org = deschise.find((o) => o.id === salvat) || deschise[0];
   await incarcaInfo();
   ruta();
+  baraDemo();
+}
+
+// 🎬 bara de jos a centrului demo, ca la școala demo: în ce cont sunteți acum și trecerea, fără parole, la director,
+// la oricare educatoare (animator) sau la pagina unui părinte. Doar administratorul platformei, doar la centrul demo.
+async function baraDemo() {
+  document.querySelector('.demo-bara')?.remove();
+  if (!stare.org?.demo || !(stare.eu.user.is_superadmin || stare.eu.demo_admin)) return;
+  let s;
+  try { s = await api.get(`${B}/demo/stare`); } catch { return; }
+  if (!s.activ || s.org.id !== stare.org.id) return;
+  if (!document.querySelector('link[href="/css/demo-bara.css"]')) document.head.append(h('link', { rel: 'stylesheet', href: '/css/demo-bara.css' }));
+  const curent = s.conturi.find((c) => c.id === s.eu);
+  const mergiLa = async (url) => { try { if (window.caches) await caches.delete('je-api-v1'); } catch {} location.href = url; };
+  const schimba = async (ev, id) => {
+    ev.currentTarget.disabled = true;
+    try { mergiLa((await api.post(`${B}/demo/schimba`, { id })).url); }
+    catch (e) { alert(e.message); ev.currentTarget.disabled = false; }
+  };
+  const panou = h('div', { class: 'demo-panou', hidden: '' },
+    h('div', { class: 'demo-cap' }, h('b', {}, t('🎬 Grădinița demo')), h('small', {}, t('Alegeți contul în care arătați grădinița. Copiii și părinții sunt inventați.'))),
+    h('div', { class: 'demo-sectiune' }, h('div', { class: 'demo-titlu' }, t('La grădiniță')),
+      ...s.conturi.map((c) => h('button', { class: `demo-cont${c === curent ? ' acum' : ''}`, type: 'button', onclick: (ev) => schimba(ev, c.id) }, h('b', {}, c.nume), h('span', {}, c.rol)))),
+    s.parinti.length ? h('div', { class: 'demo-sectiune' }, h('div', { class: 'demo-titlu' }, 'Părinții (pagina lor, fără cont, se deschide într-o filă nouă)'),
+      ...s.parinti.map((p) => h('a', { class: 'demo-cont', href: p.link, target: '_blank', rel: 'noopener' }, h('b', {}, p.nume), h('span', {}, p.rol)))) : null,
+    h('div', { class: 'demo-jos' },
+      h('button', { class: 'demo-actiune', type: 'button', onclick: async (ev) => {
+        if (!confirm(t('Datele grădiniței demo se refac de la capăt. Ce s-a schimbat în timpul prezentării se pierde. Continuați?'))) return;
+        ev.currentTarget.disabled = true;
+        try { await api.post(`${B}/demo`); mergiLa(B); } catch (e) { alert(e.message); ev.currentTarget.disabled = false; }
+      } }, '↻ Reîncarcă datele demo'),
+      s.eu !== s.admin_id ? h('button', { class: 'demo-actiune demo-iesi', type: 'button', onclick: (ev) => schimba(ev, s.admin_id) }, 'Ieși din demo') : null));
+  const buton = h('button', { class: 'demo-buton', type: 'button', 'aria-expanded': 'false', onclick: () => {
+    const deschis = panou.hidden;
+    panou.hidden = !deschis;
+    buton.setAttribute('aria-expanded', String(deschis));
+  } }, '🎬 ', h('span', {}, curent ? `${curent.nume} · ${curent.rol.split(' · ')[0]}` : 'Administratorul platformei'), ' ▾');
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panou.hidden) buton.click(); });
+  document.body.append(h('div', { class: 'demo-bara' }, panou, buton));
 }
 async function incarcaInfo() {
   stare.info = await api.get(`${B}/${stare.org.id}`);
@@ -399,9 +438,19 @@ async function grupaPagina(id, fila) {
   const g = d.grupa;
   const info = stare.info.grupe.find((x) => x.id === id);
   const continut = h('div', { class: 'g-continut' }, h('p', { class: 'g-muted' }, 'Se încarcă…'));
+  // ▶ azi la grupă: săptămâna în curs din „🗓️ Anul grupei”, programul zilei și „Arată copiilor”
+  const aziLaGrupa = h('div', { class: 'g-azi-grupa nu-tipari' });
+  if (MODULE.idei) api.get(`${B}/${stare.org.id}/grupe/${id}/plan`).then((pl) => {
+    const c = pl.sloturi.find((x) => x.slot === pl.curenta)?.saptamana;
+    if (!c) return;
+    pune(aziLaGrupa, h('span', {}, h('b', {}, `▶ Săptămâna aceasta: ${c.emoji} ${c.titlu}`)),
+      link('📖 Programul zilei', `${B}/saptamani/${c.id}?grupa=${id}`, 'g-btn alb mic'),
+      btn('🖥️ Arată copiilor azi', () => arataCopiilor(c.id), 'mic'));
+  }).catch(() => {});
   pagina(
     h('div', { class: 'g-titlu' }, link('← Grupele', B, 'g-inapoi'), h('h1', {}, g.nume), h('p', { class: 'g-muted' }, [g.nivel_text, g.program_text, `${g.copii} copii`, g.educatoare.map((e) => e.name).join(', ')].filter(Boolean).join(' · '))),
     d.atentionari?.length ? h('div', { class: 'g-alerta', role: 'alert' }, h('b', {}, '⚠️ Alergii la meniul de azi'), h('ul', {}, ...d.atentionari.map((a) => h('li', {}, `${a.copil}: ${a.masa} (${a.fel}) are ${a.alergeni.join(', ').toLowerCase()}.`)))) : null,
+    MODULE.idei ? aziLaGrupa : null,
     h('nav', { class: 'g-file', role: 'tablist' }, ...FILE.map(([k, t]) => h('a', { role: 'tab', class: k === fila ? 'activ' : '', 'aria-selected': k === fila ? 'true' : 'false', href: `${B}/grupa/${id}/${k}`, onclick: (e) => { e.preventDefault(); mergi(`${B}/grupa/${id}/${k}`, true); } }, t, k === 'cereri' && info?.cereri_noi ? h('span', { class: 'g-bulina' }, String(info.cereri_noi)) : null))),
     continut,
   );
@@ -725,6 +774,7 @@ async function saptamanaPagina(id) {
       sec('🧩 Centrele deschise toată săptămâna', h('ul', {}, ...s.centre.map((c) => h('li', {}, h('b', {}, c.centru), `: ${c.ce_pregatim}`)))),
       h('div', { class: 'g-rand nu-tipari' }, btn('🖨️ Tipărește săptămâna', () => { document.querySelectorAll('.g-idee').forEach((d) => (d.open = true)); window.print(); }, 'alb'))),
     ...s.zile.map((z) => card(`${ZILE_SAPT[z.zi - 1]}${z.zi === 5 ? ': ce am aflat săptămâna aceasta' : ''}`,
+      h('div', { class: 'g-rand nu-tipari' }, btn('🖥️ Arată copiilor', () => arataCopiilor(s.id, z.zi), 'alb mic'), h('span', { class: 'g-mic' }, 'Ideea zilei pe tot ecranul, pentru tablă sau proiector')),
       sec('🌅 La întâlnirea de dimineață', h('p', {}, z.intalnire)),
       h('div', { class: 'g-idei' }, ...z.activitati.flatMap((a) => [ideeCard(a, s), bifa(a)].filter(Boolean))),
       sec('🤸 Mișcare', h('p', {}, z.miscare)),
@@ -732,6 +782,13 @@ async function saptamanaPagina(id) {
     card('🏠 Mesajul săptămânii pentru părinți', h('p', { class: 'g-text' }, textParinti), trimite, mLoc,
       h('p', { class: 'g-mic' }, 'Îl puteți și copia în grupul părinților. Familiile cu sKOOLplay acasă găsesc tema la „📚 Împreună”.')),
     h('div', { class: 'g-rand nu-tipari' }, vecin(s.inainte, '←'), h('span', { class: 'g-spatiu' }), vecin(s.dupa, '→')));
+}
+
+/** 🖥️ Arată copiilor (ideea zilei pe tot ecranul); ziua implicită: azi (luni–vineri), altfel luni. */
+async function arataCopiilor(saptamana, zi) {
+  const azi = new Date().getDay();
+  try { (await import('./arata.js')).arataCopiilor({ saptamana, zi: zi || (azi >= 1 && azi <= 5 ? azi : 1) }); }
+  catch (e) { alert(e.message); }
 }
 
 // ---------------------------------------------------------------- 🗓️ anul grupei: 36 de săptămâni, trase în ordinea dorită
@@ -806,7 +863,8 @@ async function filaAn(loc, g, _d, r = null) {
       h('p', { class: 'g-mic' }, `${facute} din ${cuTema} săptămâni cu temă sunt făcute · ${r.sloturi.length - cuTema} săptămâni libere${r.propusa ? ' · ordinea propusă (încă neschimbată)' : ''}`),
       curenta ? h('div', { class: 'g-an-acum' }, h('b', {}, `▶ Săptămâna aceasta (${curenta.slot}): ${curenta.saptamana.emoji} ${curenta.saptamana.titlu}`),
         h('span', { class: 'g-mic' }, 'Părinții grupei o văd pe pagina lor, cu mesajul săptămânii.'),
-        link('📖 Deschide programul săptămânii', `${B}/saptamani/${curenta.saptamana.id}?grupa=${g.id}`, 'g-btn')) : null,
+        h('div', { class: 'g-rand' }, link('📖 Deschide programul săptămânii', `${B}/saptamani/${curenta.saptamana.id}?grupa=${g.id}`, 'g-btn'),
+          btn('🖥️ Arată copiilor azi', () => arataCopiilor(curenta.saptamana.id), 'alb'))) : null,
       mLoc),
     card(null, lista),
     card('🧭 Tot anul dintr-o privire',

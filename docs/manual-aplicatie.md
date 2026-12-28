@@ -246,6 +246,14 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   temele anuale × domeniile experiențiale, cu golurile marcate. Părinții văd pe pagina lor „🗓️ Săptămâna aceasta la
   grupă”, cu tema, cuvintele, mesajul și ideea de weekend, și ce săptămână să aleagă la „📚 Împreună” acasă. Manualul:
   articolul nou „Cum îmi fac planificarea anului pentru grupă…”.
+- **🎬 Bara demo la grădinița demo și la after-school-ul demo** (Flavian, 28.12: „exact cum îmi aleg la școala demo ce
+  învățător vreau să fiu”). Administratorul platformei vede jos bara 🎬: trece fără parolă în contul unei educatoare
+  (animator), al directorului școlii coordonatoare (la grădinița-structură), deschide pagina părintelui unui copil din
+  fiecare grupă, reîncarcă datele demo și iese din demo. Manualul: „Cum prezint grădinița demo…”.
+- **🖥️ Arată copiilor**: ideea zilei pe tot ecranul (tablă, televizor, videoproiector), pas cu pas: întrebarea,
+  explicația, o întrebare pentru copii, mișcarea și jocul cu imagini mari, jos, la îndemâna copiilor. Se pornește din
+  grupă („▶ Săptămâna aceasta” → „🖥️ Arată copiilor azi”) sau din programul săptămânii, la fiecare zi. Manualul:
+  „Cum le arăt copiilor ideea zilei…”.
 - **👥 Echipa grupei** (Flavian, 28.12: „să-și facă echipa completă”). La **🧩 Grupele și educatoarele**, pe lângă
   educatoare (se pot bifa două sau mai multe), „Ajutorul grupei”: îngrijitoarea (personal didactic auxiliar în educația
   timpurie, Legea 198/2023), profesorul de sprijin sau alt ajutor, doar cu numele și rolul, fără cont. Părinții văd pe

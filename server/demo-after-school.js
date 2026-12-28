@@ -38,7 +38,8 @@ function organizatia() {
 function animator(org, nume, i) {
   const email = `animator${i + 1}@after-school.demo.skoolplay.ro`;
   let u = one('SELECT * FROM users WHERE email = ?', email);
-  if (!u) u = one('SELECT * FROM users WHERE id = ?', Number(run('INSERT INTO users (email, name, password_hash, must_change_password) VALUES (?, ?, ?, 0)', email, nume, hashPassword(crypto.randomBytes(18).toString('base64url'))).lastInsertRowid));
+  if (!u) u = one('SELECT * FROM users WHERE id = ?', Number(run("INSERT INTO users (email, name, password_hash, must_change_password, acord_la) VALUES (?, ?, ?, 0, datetime('now'))", email, nume, hashPassword(crypto.randomBytes(18).toString('base64url'))).lastInsertRowid));
+  run("UPDATE users SET acord_la = COALESCE(acord_la, datetime('now')) WHERE id = ?", u.id); // cont inventat, ca la școala demo: intră din bara demo fără pagina de acord
   run("INSERT INTO org_members (org_id, user_id, role) VALUES (?, ?, 'profesor') ON CONFLICT DO UPDATE SET active = 1, role = 'profesor'", org.id, u.id);
   return u;
 }

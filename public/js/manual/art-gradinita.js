@@ -250,6 +250,40 @@ export default [
     ],
   },
   {
+    id: 'gradinita-arata-copiilor',
+    titlu: 'Cum le arăt copiilor ideea zilei pe tablă, pe televizor sau pe videoproiector?',
+    roluri: ['profesor', 'director'],
+    pagini: [],
+    cuvinte: 'arata copiilor ecran mare tabla interactiva televizor videoproiector proiector tot ecranul ideea zilei intrebare joc miscare prezentare grupa azi',
+    pasi: [
+      'Deschideți grupa. Sus, la „▶ Săptămâna aceasta”, apăsați **🖥️ Arată copiilor azi**. Sau, în programul săptămânii, apăsați **🖥️ Arată copiilor** la ziua dorită.',
+      'Apăsați **⛶ Tot ecranul**, ca imaginea să umple tabla sau peretele.',
+      'Treceți mai departe cu săgeata mare → (sau tasta săgeată la dreapta): întrebarea zilei, explicația pe rânduri scurte, o întrebare pentru copii, mișcarea pe care o faceți împreună și jocul.',
+      'La joc, copiii aleg imaginea corectă atingând-o pe ecran. Imaginile sunt mari și stau jos, la îndemâna lor. La o alegere greșită apare un indiciu: „Mai încercăm!”',
+      'Din lista de sus alegeți altă zi a săptămânii. Închideți cu **✕ Închide** (sau tasta Esc).',
+    ],
+    note: [
+      'E aceeași idee a zilei pe care familiile cu sKOOLplay acasă (3–6 ani) o găsesc la „☀️ Ideea zilei”, în aceeași zi.',
+      'Textele le citiți dumneavoastră: ecranul nu vorbește. Nu se salvează nimic despre copii.',
+    ],
+  },
+  {
+    id: 'gradinita-demo',
+    titlu: 'Cum prezint grădinița demo, ca educatoare sau ca director?',
+    roluri: ['director'],
+    pagini: [],
+    cuvinte: 'demo prezentare grădinița demo ursuletii schimb contul educatoare director parinte bara de jos iesi din demo reincarca administrator platforma',
+    pasi: [
+      'Doar administratorul platformei: deschideți grădinița demo. Jos, pe mijloc, apare bara 🎬 cu contul în care sunteți.',
+      'Apăsați bara și alegeți contul: o educatoare (de exemplu cea de la grupa mică) sau, la grădinița-structură, directorul școlii coordonatoare. Intrați fără parolă și vedeți exact ce vede acel cont.',
+      'La „Părinții” deschideți, într-o filă nouă, pagina părintelui unui copil din fiecare grupă.',
+      'Ca să refaceți datele de la capăt, apăsați **↻ Reîncarcă datele demo**. Ca să vă întoarceți în contul dumneavoastră, apăsați **Ieși din demo**.',
+    ],
+    note: [
+      'Copiii, părinții și educatoarele din demo sunt inventați. Sesiunea demo ține cel mult 12 ore.',
+    ],
+  },
+  {
     id: 'gradinita-seara',
     titlu: 'Cum trimit părinților raportul de seară?',
     roluri: ['profesor', 'director'],

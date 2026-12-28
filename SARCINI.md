@@ -14,6 +14,11 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
+## 🎬 Grădinița demo ca școala demo (Flavian, 28.12.2026)
+- [x] Bara de jos: aleg educatoarea (grupa mică/mijlocie/mare), directorul școlii coordonatoare, părinții; reîncarc; ies.
+- [x] Educatoarea vede sus, la grupă, săptămâna în curs, „📖 Programul zilei” și „🖥️ Arată copiilor azi” (ideea zilei
+  pe tot ecranul, cu jocul jos, la îndemâna copiilor; bun și pentru videoproiector).
+
 ## 📽️ Videoproiectoare interactive în loc de display înalt (Flavian, 28.12.2026)
 - [x] Analiza, cu surse: `docs/analiza-videoproiectoare-gradinita.md` (tipuri, siguranță, piața din România, PNRR, ce
   schimbăm în aplicație, kit-pilot propus). Prețurile din analiză sunt din rezultate de căutare: se confirmă la furnizori.
