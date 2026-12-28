@@ -232,6 +232,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v138 (nepublicată încă)
+- **Pontajul grădiniței-structură la școala coordonatoare**: educatoarele unei grădinițe legate de școală își trec orele din
+  **⏱️ Pontajul meu** direct în pontajul școlii; directorul, secretariatul și contabilitatea școlii le văd cu numele grădiniței
+  (și în fișierul descărcat), iar directorul școlii le semnează (articolul `gradinita-biroul`).
 - **💡 Idei după teme** (after-school): 120 de activități originale, fără ecran, pentru grupa amestecată de la CP la clasa a IV-a,
   pe 6 domenii (citim și povestim, numere și logică, experimente și natură, atelier de creație, mișcare și jocurile copilăriei,
   împreună: emoții și prietenie). Fiecare are pașii, cum joacă împreună cei mici și cei mari, varianta mai ușoară și mai grea și

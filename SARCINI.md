@@ -20,8 +20,10 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Sigla, „← Înapoi”, manualul și „Contul meu” păstrează grădinița; ghidul școlii nu apare peste biroul grădiniței.
 - [x] Grădinița privată: meniul de pe pontaj nu mai arată contabilitatea bugetară.
 - [x] Școala demo nu se mai încurcă cu grădinița/after-school-ul demo (`type = 'scoala'`).
-- [ ] Pontajul educatoarelor unei grădinițe-structură e la grădiniță, nu la școala coordonatoare: secretariatul școlii nu-l
-  vede. De hotărât: pontajul lor merge la școală?
+- [x] Pontajul educatoarelor unei grădinițe-structură merge la școala coordonatoare (Flavian, 28.12: „Da”): „⏱️ Pontajul meu”
+  deschide pontajul școlii; rândurile țin minte grădinița (`pontaj.structura_id`); școala le vede cu „🧸 numele grădiniței”, în
+  CSV „Educatoare · grădinița”, iar directorul școlii le semnează. La grădiniță nu se mai trec ore cât e legată. Orele trecute
+  înainte de legare rămân la grădiniță (pe live grădinițele sunt încă oprite).
 - [ ] Serverul nu oprește încă paginile de contabilitate bugetară la o grădiniță privată (meniul nu le mai arată).
 - [ ] Publicarea pe Render oprește site-ul ~3 minute (28.12, 11:48–11:51, v137). Cu disc atașat, Render nu poate porni
   noua versiune înainte s-o oprească pe cea veche: publicăm seara, când nu sunt copii la lecții.

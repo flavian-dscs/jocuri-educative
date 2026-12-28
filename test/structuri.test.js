@@ -137,3 +137,84 @@ test('grădinița-structură: codul, legarea din biroul școlii, accesul oamenil
     server.close();
   }
 });
+
+test('⏱️ pontajul grădiniței-structură: educatoarele îl trec la școala coordonatoare, școala îl vede și îl semnează', async () => {
+  ensureSuperadmin();
+  Produse.seteaza('gradinita', true);
+  require('../server/structuri');
+  const server = createApp().listen(0);
+  await new Promise((r) => server.once('listening', r));
+  const root = `http://localhost:${server.address().port}`;
+  const parola = hashPassword('parola123');
+  const intra = async (email, org, rol) => {
+    const id = Number(run("INSERT INTO users (email, name, password_hash, must_change_password, acord_la) VALUES (?, ?, ?, 0, datetime('now'))", email, email.split('@')[0], parola).lastInsertRowid);
+    run('INSERT INTO org_members (org_id, user_id, role) VALUES (?, ?, ?)', org, id, rol);
+    let cookie = '';
+    const s = async (method, url, body) => {
+      const res = await fetch(root + url, { method, headers: { 'Content-Type': 'application/json', cookie, 'X-Forwarded-For': '10.6.0.' + Math.floor(Math.random() * 250) }, body: body && JSON.stringify(body) });
+      const set = res.headers.get('set-cookie');
+      if (set) cookie = set.split(';')[0];
+      const text = await res.text();
+      let json = null;
+      try { json = JSON.parse(text); } catch {}
+      return { status: res.status, body: json, text };
+    };
+    assert.equal((await s('POST', '/api/auth/login', { email, password: 'parola123' })).status, 200);
+    s.id = id;
+    return s;
+  };
+  try {
+    const scoala = Number(run("INSERT INTO organizations (name, type) VALUES ('Școala nr. 9', 'scoala')").lastInsertRowid);
+    const grad = Number(run("INSERT INTO organizations (name, type) VALUES ('Grădinița Licurici', 'gradinita')").lastInsertRowid);
+    const libera = Number(run("INSERT INTO organizations (name, type) VALUES ('Grădinița Fluturaș', 'gradinita')").lastInsertRowid);
+    run('INSERT INTO gr_structuri (gradinita_id, scoala_id) VALUES (?, ?)', grad, scoala);
+    const ed = await intra('ed.licurici@t.ro', grad, 'profesor');
+    const edLibera = await intra('ed.fluturas@t.ro', libera, 'profesor');
+    const sec = await intra('sec.sc9@t.ro', scoala, 'secretariat');
+    const dir = await intra('dir.sc9@t.ro', scoala, 'director');
+    const zi = new Date().toISOString().slice(0, 10);
+    const luna = zi.slice(0, 7);
+
+    // /auth/me spune unde e școala coordonatoare (meniul și linkul „⏱️ Pontajul meu”)
+    const me = (await ed('GET', '/api/auth/me')).body;
+    assert.equal(me.orgs.find((o) => o.id === grad).scoala_coord, scoala);
+
+    // la grădiniță nu se mai trece: se trece la școală
+    const laGr = await ed('POST', `/api/orgs/${grad}/pontaj`, { zi, ore: 4, activitate: 'Activități cu grupa mică' });
+    assert.equal(laGr.status, 409);
+    assert.match(laGr.body.error, /structură a școlii „Școala nr\. 9”/);
+    assert.equal((await ed('GET', `/api/orgs/${grad}/pontaj`)).body.la_scoala.id, scoala);
+
+    const r = await ed('POST', `/api/orgs/${scoala}/pontaj`, { zi, ore: 4, activitate: 'Activități cu grupa mică' });
+    assert.equal(r.status, 201);
+    const eu = (await ed('GET', `/api/orgs/${scoala}/pontaj?luna=${luna}`)).body;
+    assert.equal(eu.eu.length, 1);
+    assert.equal(eu.structura.name, 'Grădinița Licurici');
+    assert.equal(eu.vede_tot, false, 'educatoarea vede doar orele ei');
+    assert.equal(eu.poate_semna, false);
+    assert.equal(eu.persoane, null);
+
+    // altă grădiniță (nelegată) nu poate trece ore la școală; nici educatoarea nu șterge orele altcuiva
+    assert.equal((await edLibera('POST', `/api/orgs/${scoala}/pontaj`, { zi, ore: 2, activitate: 'x' })).status, 403);
+    assert.equal((await edLibera('GET', `/api/orgs/${scoala}/pontaj`)).status, 403);
+
+    // secretariatul școlii vede orele educatoarei, cu grădinița ei; CSV-ul o arată la fel
+    const tot = (await sec('GET', `/api/orgs/${scoala}/pontaj?luna=${luna}`)).body;
+    const p = tot.persoane.find((x) => x.id === ed.id);
+    assert.ok(p && p.ore === 4 && p.structura === 'Grădinița Licurici' && p.rol === 'profesor');
+    const csv = await sec('GET', `/api/orgs/${scoala}/pontaj.csv?luna=${luna}`);
+    assert.match(csv.text, /Educatoare · Grădinița Licurici/);
+
+    // directorul școlii semnează; luna e blocată și pentru educatoare
+    assert.equal((await dir('POST', `/api/orgs/${scoala}/pontaj/semnaturi`, { luna, user_id: ed.id })).status, 201);
+    assert.equal((await ed('POST', `/api/orgs/${scoala}/pontaj`, { zi, ore: 1, activitate: 'încă o oră' })).status, 409);
+    assert.equal((await ed('DELETE', `/api/orgs/${scoala}/pontaj/${r.body.intrare.id}`)).status, 409);
+
+    // fără legătură (desfăcută): educatoarea nu mai trece ore la școală
+    run('DELETE FROM gr_structuri WHERE gradinita_id = ?', grad);
+    assert.equal((await ed('POST', `/api/orgs/${scoala}/pontaj`, { zi, ore: 1, activitate: 'x' })).status, 403);
+    assert.equal((await ed('POST', `/api/orgs/${grad}/pontaj`, { zi, ore: 1, activitate: 'la grădiniță, din nou' })).status, 201);
+  } finally {
+    server.close();
+  }
+});

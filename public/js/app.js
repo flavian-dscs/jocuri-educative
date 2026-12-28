@@ -204,13 +204,18 @@ function homePath() {
 const PAGINI_BIROU_GRADINITA = ['birou', 'pontaj', 'documente-birou', 'registru', 'plata-cu-ora', 'alop', 'cab', 'opme', 'forexebug', 'salarii', 'rapoarte'];
 const PAGINI_EDUCATOARE = ['pontaj', 'plata-cu-ora'];
 /** Grădinița cu acest id, dacă omul lucrează acolo (altfel undefined). */
-export const gradinitaBirou = (id) => state.gradinite?.find((o) => o.id === Number(id));
+export const gradinitaBirou = (id) => state.gradinite?.find((o) => o.id === Number(id)) || structuraLaScoala(id);
+/** 🧸 Grădinița-structură a școlii cu acest id: educatoarele ei își trec pontajul la școală (doar pagina de pontaj). */
+function structuraLaScoala(id) {
+  const o = state.gradinite?.find((x) => x.scoala_coord === Number(id));
+  return o ? { ...o, id: Number(id), gid: o.id, role: 'profesor', structura: true, doarPontaj: true } : undefined;
+}
 /** Pagina e voie pentru grădinița cu acest id? (educatoarele: doar pontajul și plata cu ora) */
 function paginaBirouGradinita(path) {
   const m = path.match(/^\/scoala\/(\d+)\/([a-z-]+)$/);
   const g = m && gradinitaBirou(m[1]);
   if (!g) return null;
-  const voie = g.role === 'profesor' ? PAGINI_EDUCATOARE : PAGINI_BIROU_GRADINITA;
+  const voie = g.doarPontaj ? ['pontaj'] : g.role === 'profesor' ? PAGINI_EDUCATOARE : PAGINI_BIROU_GRADINITA;
   return { g, voie: voie.includes(m[2]), acasa: `/scoala/${g.id}/${g.role === 'profesor' ? 'pontaj' : 'birou'}` };
 }
 // 🧸 Grădinița-structură: biroul ei e al școlii coordonatoare. Venit din portalul grădiniței (?gradinita=<id>&nume=…),
@@ -692,7 +697,7 @@ function meniuBirouGradinita(g, navLink, grup) {
       contabil ? navLink(`${base}/documente-birou`, '🗄️', 'Documentele biroului') : null,
       sec ? navLink(`${base}/registru`, '📒', 'Registrul de intrări-ieșiri') : null,
     ]),
-    g.privat ? null : contabil
+    g.privat || g.doarPontaj ? null : contabil
       ? grup('contabilitate', '💼', 'Contabilitate', [
           navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora'),
           navLink(`${base}/alop`, '🧾', 'ALOP și CFP'),

@@ -138,8 +138,11 @@ function meniu() {
   const coord = scoalaCoord();
   const dinGr = `gradinita=${stare.org.id}&nume=${encodeURIComponent(stare.org.name)}${g.privat ? '&privat=1' : ''}`;
   const navAfara = (href, ico, text) => navAfaraSimplu(href.startsWith('/scoala/') ? `${href}${href.includes('?') ? '&' : '?'}${dinGr}` : href, ico, text);
+  // 🧸 grădinița-structură: educatoarele (și ceilalți oameni ai grădiniței) își trec pontajul la școala coordonatoare
+  const pontajStructura = !coord && g.scoala ? `/scoala/${g.scoala.id}/pontaj` : null;
   if (MODULE.birou) {
     if (coord) birou.push(navAfara(`/scoala/${coord.id}/birou`, '🗂️', 'Biroul școlii coordonatoare'));
+    else if (pontajStructura) birou.push(navAfara(pontajStructura, '⏱️', 'Pontajul meu'));
     else if (g.privat) { if (['director', 'secretariat', 'contabilitate', 'profesor'].includes(r)) birou.push(navAfara(`${baza}/pontaj`, '⏱️', r === 'profesor' ? 'Pontajul meu' : 'Pontajul')); }
     else if (['director', 'secretariat', 'contabilitate'].includes(r)) {
       birou.push(grup('birou', '🗂️', 'Biroul grădiniței', [

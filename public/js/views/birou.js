@@ -146,7 +146,7 @@ export async function pontajPagina({ params, refresh }) {
   };
   const zi = h('input', { type: 'date', name: 'zi', required: true, max: d.azi, value: d.luna === d.azi.slice(0, 7) ? d.azi : `${d.luna}-01` });
   const nrOre = h('input', { type: 'number', name: 'ore', required: true, min: '0.25', max: '12', step: '0.25', value: '2', inputmode: 'decimal', style: { maxWidth: '110px' } });
-  const activitate = h('input', { name: 'activitate', required: true, maxlength: 200, placeholder: 'de ex. Activitate remedială, clasa a II-a A' });
+  const activitate = h('input', { name: 'activitate', required: true, maxlength: 200, placeholder: d.structura ? 'de ex. Activități cu grupa mare' : 'de ex. Activitate remedială, clasa a II-a A' });
   const err = h('div', { class: 'form-error', role: 'alert' });
   const form = h('form', { class: 'form pontaj-form' },
     h('div', { class: 'field-row' },
@@ -219,7 +219,10 @@ export async function pontajPagina({ params, refresh }) {
         h('button', { class: 'btn', disabled: d.luna >= d.azi.slice(0, 7), onclick: () => mergiLa(plus(d.luna, 1)) }, '›'),
       ],
     }),
-    card('Adaug ore', form),
+    // 🧸 grădinița-structură: pontajul educatoarelor e la școala coordonatoare
+    d.structura ? h('div', { class: 'note' }, `🧸 Orele de la ${d.structura.name} se trec aici, la școala coordonatoare: le văd și le semnează directorul, secretariatul și contabilitatea școlii.`) : null,
+    d.la_scoala ? h('div', { class: 'note' }, `🧸 Grădinița e structură a școlii „${d.la_scoala.name}”: pontajul se trece la școală. `, h('a', { href: `/scoala/${d.la_scoala.id}/pontaj`, 'data-link': '' }, '⏱️ Deschide pontajul școlii')) : null,
+    d.la_scoala ? null : card('Adaug ore', form),
     card(`Orele mele în ${numeLuna(d.luna)}: ${ore(totalEu)}`,
       h('div', {},
         semnataMea
@@ -237,7 +240,7 @@ export async function pontajPagina({ params, refresh }) {
       ? card(`Pontajul tuturor · ${numeLuna(d.luna)}`,
           d.persoane.length
             ? table([
-                { label: 'Persoana', render: (p) => h('details', {}, h('summary', {}, h('b', {}, p.nume), h('span', { class: 'muted small' }, ` · ${ROLE_LABEL[p.rol] || ''}`)),
+                { label: 'Persoana', render: (p) => h('details', {}, h('summary', {}, h('b', {}, p.nume), h('span', { class: 'muted small' }, p.structura ? ` · ${p.rol === 'profesor' ? 'Educatoare' : ROLE_LABEL[p.rol] || ''} · 🧸 ${p.structura}` : ` · ${ROLE_LABEL[p.rol] || ''}`)),
                     h('ul', { class: 'small' }, p.intrari.map((x) => h('li', {}, `${fmtDate(x.zi)} · ${ore(x.ore)} · ${x.activitate}`)))) },
                 { label: 'Zile', class: 'num', render: (p) => fmtNum(p.zile) },
                 { label: 'Total', class: 'num', render: (p) => ore(p.ore) },
