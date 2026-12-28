@@ -274,6 +274,13 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   potrivește, apare numele persoanei; dacă nu, atenționare (nu blocare), iar încercarea se notează în jurnal. După 5 coduri
   greșite pe zi la un copil, verificarea se oprește până a doua zi. Personalul nu vede codurile (articolele
   `after-school-cod-predare` și `after-school-coduri-parinte`).
+- **🎪 Joacă (Acasă 3–6 ani)**: o căsuță nouă pe ecranul copilului, cu 7 jocuri originale, fără citit: 🧩 **Puzzle-ul care
+  sună** (4, 6 sau 9 piese după vârstă; poze din Muzeu, scene cu animale sau picturile copilului; la final animalul își face
+  sunetul), 🌑 **Umbra cui e?** (2–4 desene de ales), 🃏 **Perechi cu sunet** (4–12 cărți; poză + poză sau poză + sunet),
+  🥁 **Orchestra** (7 instrumente și „ecoul”: un ritm de 2–4 bătăi de repetat), 🐸 Mișcă-te ca… și 🗿 **Statuile** (jocuri
+  de mișcare, cu 🖥️ „pe proiector” pentru grupă) și 🔍 **Misiuni prin casă** (copilul caută ceva roșu, ceva rotund, 3 linguri;
+  timpul petrecut prin casă nu intră în minutele zilei). Fără cronometru, fără sunet de greșeală, fără bănuți; Kooli spune doar
+  cuvinte deja înregistrate (articolul nou `familie-mici-joaca`, manualul de acasă).
 - **🎲 Jocul grupei (grădinița)**: pe videoproiector sau pe display, educatoarea joacă cu toată grupa sau cu două
   echipe (🐻 Ursuleții și 🐰 Iepurașii) 8 întrebări pe zi, pentru fiecare zi a celor 36 de săptămâni, pe subiectul
   „Ideii zilei”: recunoaștere cu imagini mari, „adevărat sau nu” cu 👍/👎, o întrebare mai grea pentru grupa mare,
