@@ -14,6 +14,13 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
+## 📽️ Videoproiectoare interactive în loc de display înalt (Flavian, 28.12.2026)
+- [x] Analiza, cu surse: `docs/analiza-videoproiectoare-gradinita.md` (tipuri, siguranță, piața din România, PNRR, ce
+  schimbăm în aplicație, kit-pilot propus). Prețurile din analiză sunt din rezultate de căutare: se confirmă la furnizori.
+- [ ] **Flavian**: decide dacă cerem oferte (Epson, BenQ, Waterboyz) și un aparat de probă pentru testul cu aplicația.
+- [ ] După decizie: „mod perete” în aplicație (ținte mari jos, fără hover, contrast mare, 1–2 copii odată, ecran de calibrare);
+  jocurile cu tot corpul (cameră + recunoașterea mișcării în browser) sunt o etapă separată.
+
 ## 🩺 Căderea serverului din 28.12.2026 („Exited with status 134”, email de la Render)
 - [x] Verificat: site-ul live a revenit singur (200 pe toate paginile, sub 1,2 s). Codul 134 înseamnă că procesul s-a oprit
   singur (abort), de obicei memoria plină a programului; cauza exactă se vede doar în jurnalul Render.
