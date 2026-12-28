@@ -229,7 +229,15 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
   (ACASA_MICI) e oprită pe live; masa și somnul sunt deja în raportul de seară; **„pachetul pentru angajator” rămâne pentru mai
   târziu** (are nevoie de facturi și e-Factura, adică documente oficiale).
 - [x] E. Situația lunară de plată (privat): taxa lunară pe program, adunată la masă, cu reducerea în procente pe tot; biletele și
-  pagina părintelui arată taxa. Tabel de lucru, nu factură. **Plata lunară la after-school rămâne pentru mai târziu.**
+  pagina părintelui arată taxa. Tabel de lucru, nu factură. ~~Plata lunară la after-school rămâne pentru mai târziu.~~
+  **Făcută în v138 („💳 Încasările”, P1-4 din `docs/analiza-piata/after-school.md`)**: abonamentul pe programul copilului
+  (complet / scurt / doar teme), masa din prezență cu reportul de la grădiniță, opționalele cu preț pe lună, reducerea pentru
+  frați, „Cât aveți de plată” la familie și CSV-ul pentru facturare (SmartBill, Oblio). Decizii luate de mine: reducerea pentru
+  frați se scade doar din abonament (nu din masă și opționale) și se bifează la copil („are frate înscris”), pentru că nu avem
+  familii legate între copii; fără plată online, fără e-Factura și fără remindere (P1-1, notificările, nu sunt gata).
+  Tot în v138, **🔐 codul de predare** (P1-3): cod de 4 cifre pe persoană + cod de o zi de la părinte; codul e păstrat pe
+  server (ca să-l poată vedea familia oricând), dar nu ajunge niciodată la personal. Rămâne pentru mai târziu: QR-ul pe
+  pagina familiei (are nevoie de un cititor în portal) și trimiterea codului de o zi prin notificare.
 - [x] D. Jocul „după teme” pe grupe amestecate (fila „🎲 După teme” la after-school; codurile de la centru sunt gata în AS5).
   Decizii luate de mine: steluțele sunt ale echipei și nu se salvează (fără clasamente, fără date noi despre copii); 15 minute
   pe tabletă, apoi un joc fără ecran; întrebările doar din lecțiile De bază, fără cele cu sunet; fără vocea dispozitivului

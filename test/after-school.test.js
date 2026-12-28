@@ -1,7 +1,7 @@
 'use strict';
 // 🎒 After-school-ul: produs separat (tipul after_school, comutatorul AFTER_SCHOOL, pagina /after-school), pe același
-// nucleu ca grădinița, cu cuvintele lui (administrator, animator, recepție), clasa și școala copilului, fără hrana pe
-// lună și fără biroul școlii. Un after-school nu se deschide prin rutele grădiniței și nici invers. Manualul lui e separat.
+// nucleu ca grădinița, cu cuvintele lui (administrator, animator, recepție), clasa și școala copilului, fără porțiile
+// și fără biroul școlii (plata lunii e „💳 Încasările”). Un after-school nu se deschide prin rutele grădiniței și nici invers. Manualul lui e separat.
 process.env.DB_FILE = ':memory:';
 process.env.ADMIN_PASSWORD = 'parola-admin';
 delete process.env.AFTER_SCHOOL;
@@ -35,7 +35,7 @@ test('manualul after-school-ului: separat, articole complete, butoanele scrise c
   for (const p of ['scoala', 'familie', 'gradinita']) assert.ok(!manual.articole(p).some((a) => a.id.startsWith('after-school-')), p);
   assert.ok(!/art-after-school/.test(citeste('js/manual/index.js')), 'manualul școlii nu îl încarcă');
   const tx = G.textAS; // aceeași listă ca în browser (public/js/centru/cuvinte.js)
-  const surse = tx(['js/centru/portal.js', 'js/centru/parinte.js'].map(citeste).join('\n'));
+  const surse = tx(['js/centru/portal.js', 'js/centru/plata.js', 'js/centru/parinte.js'].map(citeste).join('\n'));
   const lipsa = [];
   for (const a of as) {
     assert.ok(/^after-school-[a-z-]+$/.test(a.id) && /\?$/.test(a.titlu), a.id);
@@ -178,7 +178,8 @@ test('portalul after-school-ului: comutatorul, rolurile, copiii cu clasa și șc
     assert.equal((await an('PUT', `${P}/${copil.id}`, { ce: 'sosire', zi: G.ziPlus(G.azi(), -9) })).status, 400, 'cel mult 7 zile în urmă');
     r = await p('GET', `/api/after-school/p/${token}`);
     assert.deepEqual(r.body.preluare.azi, { sosit_la: '12:30', plecat_la: '17:10', luat_de: 'Ion Necunoscut' });
-    assert.deepEqual(r.body.preluare.persoane, [{ id: r.body.preluare.persoane[0].id, nume: 'Maria Popa', relatie: 'mama' }]);
+    assert.deepEqual(r.body.preluare.persoane, [{ id: r.body.preluare.persoane[0].id, nume: 'Maria Popa', relatie: 'mama', cod: r.body.preluare.persoane[0].cod }]);
+    assert.match(r.body.preluare.persoane[0].cod, /^\d{4}$/, '🔐 codul de predare, doar pe pagina familiei');
     assert.ok(!r.text.includes('0722'), 'telefoanele nu apar pe pagina deschisă prin link');
     const pid = r.body.preluare.persoane[0].id;
     assert.deepEqual((await an('DELETE', `${L}/${pid}`)).body.persoane, []);
@@ -281,6 +282,243 @@ test('portalul after-school-ului: comutatorul, rolurile, copiii cu clasa și șc
     assert.equal((await admin('POST', '/api/after-school/demo')).status, 200, 'se reface');
     assert.equal(one("SELECT COUNT(*) AS n FROM organizations WHERE type = 'after_school' AND demo = 1").n, 1);
   } finally {
+    server.close();
+  }
+});
+
+// 💳 Încasările after-school-ului (P1-4) și 🔐 codul de predare (P1-3)
+test('încasările: abonamentul pe program, masa din prezență, opționalele, reducerea pentru frați, CSV-ul pentru facturare', async () => {
+  const H = require('../server/gradinita-hrana');
+  const { all } = require('../server/db');
+  const server = createApp().listen(0);
+  await new Promise((r) => server.once('listening', r));
+  const root = `http://localhost:${server.address().port}`;
+  const sesiune = () => {
+    let cookie = '';
+    return async (method, url, body) => {
+      const res = await fetch(root + url, { method, headers: { 'Content-Type': 'application/json', cookie, 'X-Forwarded-For': '10.4.0.' + Math.floor(Math.random() * 250) }, body: body && JSON.stringify(body) });
+      const set = res.headers.get('set-cookie');
+      if (set) cookie = set.split(';')[0];
+      const text = await res.text();
+      let json = null;
+      try { json = JSON.parse(text); } catch {}
+      return { status: res.status, body: json, text, tip: res.headers.get('content-type') };
+    };
+  };
+  const intra = async (email, org, rol) => {
+    const id = Number(run("INSERT INTO users (email, name, password_hash, must_change_password, acord_la) VALUES (?, ?, ?, 0, datetime('now'))", email, email, hashPassword('parola123')).lastInsertRowid);
+    run('INSERT INTO org_members (org_id, user_id, role) VALUES (?, ?, ?)', org, id, rol);
+    const s = sesiune();
+    assert.equal((await s('POST', '/api/auth/login', { email, password: 'parola123' })).status, 200);
+    return s;
+  };
+  try {
+    Produse.seteaza('after_school', true);
+    const org = Number(run("INSERT INTO organizations (name, type) VALUES ('After-school Bufnița', 'after_school')").lastInsertRowid);
+    const adm = await intra('adm@bufnita.ro', org, 'director');
+    const ct = await intra('ct@bufnita.ro', org, 'contabilitate');
+    const rec = await intra('rec@bufnita.ro', org, 'secretariat');
+    const an = await intra('an@bufnita.ro', org, 'profesor');
+    const gid = Number(run("INSERT INTO gr_grupe (org_id, nume, nivel, program) VALUES (?, 'Grupa III–IV', 'combinata', 'normal')", org).lastInsertRowid);
+    const copil = (p, n, t) => Number(run('INSERT INTO gr_copii (org_id, grupa_id, prenume, nume, token, clasa) VALUES (?, ?, ?, ?, ?, 3)', org, gid, p, n, t).lastInsertRowid);
+    const ana = copil('Ana', 'Pop', 'tokenIncasariAnaxxxxxxxxx');
+    const ion = copil('Ion', 'Pop', 'tokenIncasariIonxxxxxxxxx');
+    const eva = copil('Eva', 'Rusu', 'tokenIncasariEvaxxxxxxxxx');
+    const B = `/api/after-school/${org}`;
+    const L = '2026-11';
+    const zile = H.zileGradinita(org, L).zile.length;
+
+    // cine vede și cine schimbă
+    assert.equal((await an('GET', `${B}/hrana/luna/${L}`)).status, 403, 'animatorul nu vede încasările');
+    assert.equal((await rec('GET', `${B}/hrana/luna/${L}`)).status, 200, 'recepția vede');
+    assert.equal((await rec('PUT', `${B}/hrana/setari`, { taxa_normal: '600' })).status, 403, 'recepția nu schimbă prețurile');
+    assert.match((await rec('PUT', `${B}/hrana/setari`, { taxa_normal: '600' })).body.error, /administratorul/);
+
+    // prețurile: complet 650 lei + masa 20 lei/zi, scurt 450 lei + gustarea 8 lei/zi, doar teme 300 lei; frați 10%
+    let r = await ct('PUT', `${B}/hrana/setari`, { taxa_normal: '650', tarif_normal: '20', taxa_prelungit: '450', tarif_prelungit: '8', taxa_saptamanal: '300', tarif_saptamanal: '', report: 'toate', reducere_frati: '10', cont_plata: 'RO49 AAAA 1B31 0075 9384 0000 · Bufnița SRL' });
+    assert.equal(r.status, 200, r.text);
+    assert.equal(r.body.setari.reducere_frati, 10);
+    assert.equal((await ct('PUT', `${B}/hrana/setari`, { reducere_frati: '150' })).status, 400);
+
+    // opționalele
+    assert.equal((await rec('POST', `${B}/cluburi`, { nume: 'Engleză', pret: '150' })).status, 403);
+    assert.equal((await adm('POST', `${B}/cluburi`, { nume: 'E', pret: '150' })).status, 400);
+    r = await adm('POST', `${B}/cluburi`, { nume: 'Engleză', pret: '150' });
+    assert.equal(r.status, 201, r.text);
+    r = await adm('POST', `${B}/cluburi`, { nume: 'Șah', pret: '120,50' });
+    const [eng, sah] = ['Engleză', 'Șah'].map((n) => r.body.cluburi.find((c) => c.nume === n));
+    assert.equal(sah.pret, 12050);
+
+    // copiii: Ana complet + engleză și șah; Ion (fratele ei) scurt, cu reducere; Eva doar teme, plătitorul pe factură
+    assert.equal((await adm('PUT', `${B}/hrana/copii/${ana}`, { program: 'complet', cluburi: [eng.id, sah.id], platitor: 'Maria Pop' })).status, 200);
+    assert.equal((await adm('PUT', `${B}/hrana/copii/${ion}`, { program: 'scurt', frate: true })).status, 200);
+    assert.equal((await adm('PUT', `${B}/hrana/copii/${eva}`, { program: 'teme', scutire: 20 })).status, 200);
+    assert.equal((await adm('PUT', `${B}/hrana/copii/${eva}`, { program: 'nu' })).status, 400);
+    assert.equal((await adm('PUT', `${B}/hrana/copii/${eva}`, { cluburi: [99999] })).status, 400);
+
+    // masa din prezență: Ana a lipsit 2 zile în octombrie (se reportează toate)
+    for (const zi of H.zileGradinita(org, '2026-10').zile.slice(0, 2)) run('INSERT INTO gr_prezenta (copil_id, zi, prezent) VALUES (?, ?, 0)', ana, zi);
+    r = await ct('GET', `${B}/hrana/luna/${L}`);
+    assert.equal(r.status, 200, r.text);
+    assert.equal(r.body.as, true);
+    assert.deepEqual(Object.keys(r.body.programe), ['complet', 'scurt', 'teme']);
+    const rand = (id) => r.body.randuri.find((x) => x.copil_id === id);
+    const a = rand(ana);
+    assert.deepEqual([a.program, a.taxa, a.brut, a.report_zile, a.report_bani, a.cluburi, a.cluburi_text, a.frati], ['complet', 65000, zile * 2000, 2, 4000, 27050, 'Engleză, Șah', 0]);
+    assert.equal(a.de_plata, 65000 + zile * 2000 - 4000 + 27050, 'abonament + masă − report + opționale');
+    const i = rand(ion);
+    assert.deepEqual([i.program_text, i.taxa, i.frati, i.frate], ['Program scurt', 45000, 4500, true], 'reducerea pentru frați: 10% din abonament');
+    assert.equal(i.de_plata, 45000 - 4500 + zile * 800);
+    const e = rand(eva);
+    assert.equal(e.de_plata, Math.round(30000 * 0.8), 'doar teme, fără masă, cu reducere 20%');
+    assert.equal(r.body.totaluri.de_plata, a.de_plata + i.de_plata + e.de_plata);
+
+    // CSV pentru facturare: un rând pe poziție; rândurile fiecărui copil dau exact „De plată”
+    r = await ct('GET', `${B}/hrana/luna/${L}/facturare.csv`);
+    assert.equal(r.status, 200);
+    assert.match(r.tip, /text\/csv/);
+    const linii = r.text.replace(/^\ufeff/, '').split('\r\n').map((l) => l.split(';').map((x) => x.replace(/^"|"$/g, '')));
+    assert.deepEqual(linii[0], H.COLOANE_FACTURARE);
+    assert.deepEqual(H.COLOANE_FACTURARE, ['Luna', 'Client', 'Copilul', 'Grupa', 'Produs', 'Cantitate', 'UM', 'Pret unitar', 'Valoare', 'Moneda', 'Referinta']);
+    const aleAnei = linii.filter((l) => l[2] === 'Ana Pop');
+    assert.ok(aleAnei.every((l) => l[1] === 'Maria Pop' && l[9] === 'RON'), 'plătitorul pe factură');
+    assert.deepEqual(aleAnei.map((l) => l[4].split(',')[0]), ['Abonament after-school', 'Masa', 'Report masă', 'Opțional Engleză', 'Opțional Șah']);
+    for (const [nume, x] of [['Ana Pop', a], ['Ion Pop', i], ['Eva Rusu', e]]) {
+      const suma = linii.filter((l) => l[2] === nume).reduce((t, l) => t + Math.round(Number(l[8]) * 100), 0);
+      assert.equal(suma, x.de_plata, nume);
+    }
+    assert.ok(linii.some((l) => l[2] === 'Ion Pop' && /Reducere pentru frați/.test(l[4]) && Number(l[8]) === -45));
+    assert.ok(linii.some((l) => l[2] === 'Eva Rusu' && l[1] === 'Familia Eva Rusu' && l[4] === 'Reducere 20%'));
+    assert.equal((await an('GET', `${B}/hrana/luna/${L}/facturare.csv`)).status, 403);
+
+    // închiderea: părintele vede „Cât aveți de plată”, cu programul, opționalele și contul; luna închisă păstrează sumele
+    assert.equal((await sesiune()('GET', '/api/after-school/p/tokenIncasariAnaxxxxxxxxx')).body.plata, null, 'nimic înainte de închidere');
+    assert.equal((await ct('POST', `${B}/hrana/luna/${L}/inchide`, {})).status, 200);
+    assert.equal((await adm('POST', `${B}/cluburi`, { nume: 'Robotică', pret: '200' })).status, 201);
+    assert.equal((await adm('DELETE', `${B}/cluburi/${eng.id}`)).status, 200);
+    r = await ct('GET', `${B}/hrana/luna/${L}`);
+    assert.equal(rand(ana).cluburi, 27050, 'luna închisă nu se schimbă');
+    assert.equal(rand(ana).cluburi_text, 'Engleză, Șah');
+    r = await ct('GET', `${B}/hrana/luna/${L}/facturare.csv`);
+    assert.ok(r.text.includes('Opționale (Engleză, Șah)'));
+    r = await sesiune()('GET', '/api/after-school/p/tokenIncasariAnaxxxxxxxxx');
+    const pl = r.body.plata;
+    assert.equal(pl.luni[0].de_plata, a.de_plata);
+    assert.deepEqual([pl.luni[0].program_text, pl.luni[0].cluburi_text, pl.luni[0].cluburi], ['Program complet', 'Engleză, Șah', 27050]);
+    assert.match(pl.cont, /RO49/);
+    assert.equal(pl.referinta, `${L} Ana Pop`);
+    assert.equal((await sesiune()('GET', '/api/after-school/p/tokenIncasariIonxxxxxxxxx')).body.plata.luni[0].frati, 4500);
+    // după închidere, opționalele de acum: șah și robotică (engleza a fost scoasă)
+    r = await ct('GET', `${B}/hrana/luna/2026-12`);
+    assert.equal(rand(ana).cluburi_text, 'Șah');
+    assert.equal(all('SELECT * FROM as_club_copil WHERE club_id = ?', eng.id).length, 0);
+  } finally {
+    Produse.seteaza('after_school', false);
+    server.close();
+  }
+});
+
+test('codul de predare: fiecare persoană are cod (doar familia îl vede), codul de o zi, potrivirea la plecare, limita', async () => {
+  const A = require('../server/after-school');
+  const server = createApp().listen(0);
+  await new Promise((r) => server.once('listening', r));
+  const root = `http://localhost:${server.address().port}`;
+  const sesiune = () => {
+    let cookie = '';
+    return async (method, url, body) => {
+      const res = await fetch(root + url, { method, headers: { 'Content-Type': 'application/json', cookie, 'X-Forwarded-For': '10.5.0.' + Math.floor(Math.random() * 250) }, body: body && JSON.stringify(body) });
+      const set = res.headers.get('set-cookie');
+      if (set) cookie = set.split(';')[0];
+      const text = await res.text();
+      let json = null;
+      try { json = JSON.parse(text); } catch {}
+      return { status: res.status, body: json, text };
+    };
+  };
+  try {
+    Produse.seteaza('after_school', true);
+    const org = Number(run("INSERT INTO organizations (name, type) VALUES ('After-school Coduri', 'after_school')").lastInsertRowid);
+    const uid = Number(run("INSERT INTO users (email, name, password_hash, must_change_password, acord_la) VALUES ('an@coduri.ro', 'Ana Animator', ?, 0, datetime('now'))", hashPassword('parola123')).lastInsertRowid);
+    run("INSERT INTO org_members (org_id, user_id, role) VALUES (?, ?, 'profesor')", org, uid);
+    const gid = Number(run("INSERT INTO gr_grupe (org_id, nume, nivel, program) VALUES (?, 'Grupa CP', 'combinata', 'normal')", org).lastInsertRowid);
+    run('INSERT INTO gr_grupa_educatoare (grupa_id, user_id) VALUES (?, ?)', gid, uid);
+    const cid = Number(run("INSERT INTO gr_copii (org_id, grupa_id, prenume, nume, token, clasa) VALUES (?, ?, 'Luca', 'Stan', 'tokenCoduriLucaxxxxxxxxxx', 0)", org, gid).lastInsertRowid);
+    const an = sesiune();
+    assert.equal((await an('POST', '/api/auth/login', { email: 'an@coduri.ro', password: 'parola123' })).status, 200);
+    const P = `/api/after-school/${org}/grupe/${gid}/preluare`;
+    const L = `/api/after-school/${org}/grupe/${gid}/copii/${cid}/persoane`;
+    let r = await an('POST', L, { nume: 'Maria Stan', relatie: 'mama' });
+    assert.equal(r.status, 201, r.text);
+    await an('POST', L, { nume: 'Ion Stan', relatie: 'bunicul' });
+    // personalul nu vede codurile, nicăieri
+    assert.ok(r.body.persoane.every((p) => p.are_cod && !('cod' in p)));
+    const coduri = one('SELECT GROUP_CONCAT(cod) AS c FROM as_persoane WHERE copil_id = ?', cid).c.split(',');
+    assert.equal(coduri.length, 2);
+    assert.ok(coduri.every((c) => /^\d{4}$/.test(c)) && coduri[0] !== coduri[1]);
+    r = await an('GET', P);
+    for (const c of coduri) assert.ok(!r.text.includes(`"${c}"`), 'codul nu apare la personal');
+
+    // familia vede codurile pe pagina ei și le poate schimba
+    const p = sesiune();
+    const PP = '/api/after-school/p/tokenCoduriLucaxxxxxxxxxx';
+    r = await p('GET', PP);
+    const maria = r.body.preluare.persoane.find((x) => x.nume === 'Maria Stan');
+    assert.equal(maria.cod, coduri[0]);
+    r = await p('POST', `${PP}/predare/${maria.id}/cod-nou`);
+    assert.equal(r.status, 200, r.text);
+    const codMaria = r.body.preluare.persoane.find((x) => x.id === maria.id).cod;
+    assert.notEqual(codMaria, coduri[0], 'cod nou');
+    assert.equal((await p('POST', `${PP}/predare/99999/cod-nou`)).status, 404);
+    // codul de o zi, pentru cineva care vine o singură dată
+    assert.equal((await p('POST', `${PP}/predare/zi`, { nume: 'Dan' })).status, 400, 'numele și prenumele');
+    r = await p('POST', `${PP}/predare/zi`, { nume: 'Dan Vecinul', relatie: 'altcineva' });
+    assert.equal(r.status, 201, r.text);
+    const zi1 = r.body.preluare.coduri_zi[0];
+    assert.ok(/^\d{4}$/.test(zi1.cod) && zi1.cod !== codMaria);
+    r = await an('GET', P);
+    assert.deepEqual(r.body.copii[0].coduri_zi.map((x) => [x.nume, x.cod]), [['Dan Vecinul', undefined]], 'personalul vede numele, nu codul');
+
+    // la plecare: codul bun arată numele; cel greșit atenționează și se notează; plecarea nu e oprită
+    assert.equal((await an('PUT', `${P}/${cid}`, { ce: 'sosire', la: '12:00' })).status, 200);
+    r = await an('POST', `${P}/${cid}/cod`, { cod: codMaria });
+    assert.deepEqual(r.body, { potrivit: true, nume: 'Maria Stan', relatie: 'mama', de_o_zi: false });
+    r = await an('POST', `${P}/${cid}/cod`, { cod: zi1.cod });
+    assert.deepEqual([r.body.potrivit, r.body.nume, r.body.de_o_zi], [true, 'Dan Vecinul', true]);
+    assert.equal((await an('POST', `${P}/${cid}/cod`, { cod: coduri[0] })).body.potrivit, false, 'codul vechi nu mai merge');
+    const gresit = ['0000', '1111', '2222', '3333', '4444', '5555', '6666', '7777', '8888', '9999'].find((c) => ![codMaria, zi1.cod, coduri[1]].includes(c));
+    r = await an('PUT', `${P}/${cid}`, { ce: 'plecare', cod: gresit, luat_de: 'Cineva Necunoscut', la: '17:00' });
+    assert.equal(r.status, 200, r.text);
+    assert.deepEqual([r.body.cod.potrivit, r.body.autorizat, r.body.copii[0].cod, r.body.copii[0].luat_de], [false, false, 'gresit', 'Cineva Necunoscut'], 'atenționare, nu blocare');
+    assert.ok(one("SELECT COUNT(*) AS n FROM activity_log WHERE org_id = ? AND action LIKE 'cod de predare greșit%'", org).n >= 2, 'se notează în jurnal');
+    assert.equal((await an('PUT', `${P}/${cid}`, { ce: 'anuleaza_plecarea' })).status, 200);
+    r = await an('PUT', `${P}/${cid}`, { ce: 'plecare', cod: codMaria, luat_de: '', la: '17:05' });
+    assert.deepEqual([r.body.autorizat, r.body.copii[0].cod, r.body.copii[0].luat_de], [true, 'ok', 'Maria Stan'], 'codul bun pune numele');
+    // limita: după 5 coduri greșite azi, verificarea se oprește (plecarea tot se poate nota, cu numele)
+    for (let k = 0; k < 5; k++) await an('POST', `${P}/${cid}/cod`, { cod: gresit });
+    r = await an('POST', `${P}/${cid}/cod`, { cod: codMaria });
+    assert.equal(r.status, 429);
+    assert.match(r.body.error, /sunați părintele/);
+    assert.equal((await an('PUT', `${P}/${cid}`, { ce: 'anuleaza_plecarea' })).status, 200);
+    r = await an('PUT', `${P}/${cid}`, { ce: 'plecare', cod: codMaria, luat_de: 'Maria Stan', la: '17:10' });
+    assert.equal(r.status, 200, 'limita nu oprește plecarea');
+    assert.equal(r.body.cod.oprit, true);
+
+    // codul de o zi merge doar azi; a doua zi nu mai e în listă și nu se mai potrivește
+    run("UPDATE as_cod_zi SET zi = '2020-01-01' WHERE copil_id = ?", cid);
+    run('DELETE FROM as_cod_gresit WHERE copil_id = ?', cid);
+    assert.equal(A.verificaCod({ id: uid }, { id: cid, org_id: org, prenume: 'Luca' }, require('../server/gradinita').azi(), zi1.cod).potrivit, false, 'codul de ieri nu mai merge');
+    r = await p('GET', PP);
+    assert.deepEqual(r.body.preluare.coduri_zi, []);
+    // familia își șterge codul de o zi
+    r = await p('POST', `${PP}/predare/zi`, { nume: 'Dan Vecinul' });
+    r = await p('DELETE', `${PP}/predare/zi/${r.body.preluare.coduri_zi[0].id}`);
+    assert.deepEqual(r.body.preluare.coduri_zi, []);
+    // persoanele vechi (fără cod) primesc cod când familia își deschide pagina
+    run('UPDATE as_persoane SET cod = NULL WHERE copil_id = ?', cid);
+    r = await p('GET', PP);
+    assert.ok(r.body.preluare.persoane.every((x) => /^\d{4}$/.test(x.cod)));
+  } finally {
+    Produse.seteaza('after_school', false);
     server.close();
   }
 });

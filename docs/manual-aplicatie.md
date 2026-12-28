@@ -124,8 +124,8 @@ aplicația.”
 10. **Ce e nou** (pe versiuni)
 11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, programul pe 13 săptămâni, ideile de activități, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
     cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță, sosirea și plecarea (v138), dimineața grupei (v138)
-12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
-    anunțurile și cererile, prânzul, gustarea și alergiile, linkul părinților, pagina părinților de la after-school
+12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
+    anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138)
 
 ## Unde stau articolele (sursa unică)
 
@@ -260,6 +260,20 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   azi?” (atâtea 🙂 câți copii sunt prezenți azi în 📋 Prezența, de atins și numărat împreună; fără nume sau fotografii),
   emoția grupei (copiii arată o față, educatoarea atinge; nu se salvează nimic) și ideea zilei, cu **🖥️ Arată copiilor**
   și **🎲 Jocul grupei** (articolul `gradinita-dimineata`).
+- **💳 Încasările (after-school)**: pagina nouă din meniu (administrator, recepție, contabilitate), pe același calcul ca
+  situația lunară a grădiniței private. Abonamentul lunar pe programul copilului (complet / scurt / doar teme), masa pe zile
+  (cu reportul zilelor de absență, după regulă), **🎨 Opționalele** (cluburi cu preț pe lună, alese la fiecare copil cu ✏️),
+  reducerea pentru frați (procent din abonament) și reducerea în procente. **🔒 Închide luna** trimite suma familiilor
+  („💰 Cât aveți de plată”, cu abonamentul, opționalele, contul pentru plată și textul de la detaliile plății).
+  **🧾 Pentru facturare (SmartBill, Oblio)** descarcă un CSV cu un rând pe fiecare poziție de factură (Luna, Client, Copilul,
+  Grupa, Produs, Cantitate, UM, Pret unitar, Valoare, Moneda, Referinta), de importat în programul de facturare. Fără plată
+  online și fără e-Factura: e un tabel de lucru (articolul `after-school-incasari`).
+- **🔐 Codul de predare (after-school)**: fiecare persoană de pe lista celor care pot veni după copil primește un cod de
+  4 cifre, pe care îl vede doar familia (pe pagina ei, cu **🔄 Cod nou**); părintele poate face și un cod de o zi
+  (**+ Fă un cod de o zi**) pentru cineva care vine o singură dată. La **🚪 Pleacă**, animatorul tastează codul: dacă se
+  potrivește, apare numele persoanei; dacă nu, atenționare (nu blocare), iar încercarea se notează în jurnal. După 5 coduri
+  greșite pe zi la un copil, verificarea se oprește până a doua zi. Personalul nu vede codurile (articolele
+  `after-school-cod-predare` și `after-school-coduri-parinte`).
 - **🎲 Jocul grupei (grădinița)**: pe videoproiector sau pe display, educatoarea joacă cu toată grupa sau cu două
   echipe (🐻 Ursuleții și 🐰 Iepurașii) 8 întrebări pe zi, pentru fiecare zi a celor 36 de săptămâni, pe subiectul
   „Ideii zilei”: recunoaștere cu imagini mari, „adevărat sau nu” cu 👍/👎, o întrebare mai grea pentru grupa mare,
