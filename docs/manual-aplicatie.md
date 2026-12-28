@@ -231,6 +231,15 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v138 (nepublicată încă)
+- **🧸 Rămâneți în grădiniță și pe paginile biroului** (verificat de un agent pe toate rolurile, 28.12): administratorul
+  platformei, deschizând biroul din grădinița demo, ajunge la biroul școlii coordonatoare cu meniul grădiniței; sigla,
+  „← Înapoi” și „Manualul grădiniței” duc înapoi în portal; „Contul meu” (nou în meniul portalului) păstrează meniul
+  grădiniței; prima pagină a școlii (/) arată din nou meniul școlii. La grădinița privată, meniul de pe pagina pontajului
+  arată doar pontajul. Ghidul școlii nu mai apare peste biroul grădiniței.
+- **Școala demo** se poate face și când există deja grădinița sau after-school-ul demo; reîncărcarea școlii demo nu le mai
+  șterge, iar grădinița demo rămâne structura școlii demo.
+
 ### v137 (publicată pe 28.12.2026)
 - **🧸 Portalul grădiniței arată ca platforma școlii** (cerut de Flavian pe 28.12: „același UI UX și într-o parte și în
   alta”). Meniul e în stânga, cu sigla, numele grădiniței, paginile (prima pagină, grupele, meniul săptămânii, programul

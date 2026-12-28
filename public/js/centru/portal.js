@@ -77,8 +77,10 @@ function cadru(main) {
     ...meniu(),
     h('div', { class: 'g-sidebar-footer' },
       stare.eu?.user ? h('div', { class: 'g-me' }, h('div', { class: 'g-me-nume' }, stare.eu.user.name), h('div', { class: 'g-me-rol' }, stare.org ? ETICHETA_ROL[stare.org.role] || '' : stare.eu.user.is_superadmin ? 'Administrator platformă' : '')) : null,
-      stare.eu?.user?.is_superadmin ? navAfara('/platforma', '📊', 'Panoul platformei') : null,
+      stare.eu?.user?.is_superadmin ? navAfaraSimplu('/platforma', '📊', 'Panoul platformei') : null,
       stare.info ? navLink(`${B}/ajutor`, '📘', t('Manualul grădiniței')) : null,
+      // contul (parola, numele) e pagina comună a platformei; din grădiniță se deschide cu meniul grădiniței
+      stare.eu?.user && stare.info ? navAfaraSimplu(AS ? '/profil' : `/profil?gradinita=${stare.org.id}&scoala=${scoalaCoord()?.id || stare.org.id}&nume=${encodeURIComponent(stare.org.name)}${stare.info.gradinita.privat ? '&privat=1' : ''}`, '👤', 'Contul meu') : null,
       stare.eu?.user ? h('a', { href: '#', class: 'g-nav-link', title: 'Ieșire', onclick: (e) => { e.preventDefault(); iesi(); } }, h('span', { class: 'ico' }, '🚪'), h('span', { class: 'nav-text' }, 'Ieșire')) : null));
   aside.addEventListener('click', (e) => e.target.closest('a') && aside.classList.remove('open'));
   const sus = h('div', { class: 'g-bara-sus' },
@@ -96,7 +98,7 @@ function navLink(href, ico, text, exact = false) {
     h('span', { class: 'ico' }, ico), h('span', { class: 'nav-text' }, text));
 }
 /** Link spre biroul și contabilitatea din aplicația de birou (altă pagină, se încarcă de la capăt). */
-const navAfara = (href, ico, text) => h('a', { class: 'g-nav-link', href, title: text }, h('span', { class: 'ico' }, ico), h('span', { class: 'nav-text' }, text));
+const navAfaraSimplu = (href, ico, text) => h('a', { class: 'g-nav-link', href, title: text }, h('span', { class: 'ico' }, ico), h('span', { class: 'nav-text' }, text));
 /** Grup care se deschide în jos (▾), ca la școală; ține minte cum l-a lăsat omul. Un singur link = linkul simplu. */
 function grup(cheie, ico, text, linkuri) {
   const l = linkuri.filter(Boolean);
@@ -118,6 +120,8 @@ function grup(cheie, ico, text, linkuri) {
   return el;
 }
 
+/** Școala coordonatoare a grădiniței-structură (și pentru administratorul platformei, care intră direct). */
+const scoalaCoord = () => { const g = stare.info?.gradinita; return g ? g.prin_scoala || (stare.eu?.user?.is_superadmin && g.scoala) || null : null; };
 /** Paginile din meniu, după rol. Biroul și contabilitatea se deschid în aplicația de birou (aceleași ca la școală). */
 function meniu() {
   const info = stare.info;
@@ -130,8 +134,12 @@ function meniu() {
   const baza = `/scoala/${stare.org.id}`;
   const sec = ['director', 'secretariat'].includes(r);
   const birou = [];
+  // pe paginile biroului rămâne meniul grădiniței (Flavian, 28.12): linkul spune de unde venim, și pentru administratorul platformei
+  const coord = scoalaCoord();
+  const dinGr = `gradinita=${stare.org.id}&nume=${encodeURIComponent(stare.org.name)}${g.privat ? '&privat=1' : ''}`;
+  const navAfara = (href, ico, text) => navAfaraSimplu(href.startsWith('/scoala/') ? `${href}${href.includes('?') ? '&' : '?'}${dinGr}` : href, ico, text);
   if (MODULE.birou) {
-    if (g.prin_scoala) birou.push(navAfara(`/scoala/${g.prin_scoala.id}/birou?gradinita=${stare.org.id}&nume=${encodeURIComponent(stare.org.name)}`, '🗂️', 'Biroul școlii coordonatoare')); // rămâne cu meniul grădiniței
+    if (coord) birou.push(navAfara(`/scoala/${coord.id}/birou`, '🗂️', 'Biroul școlii coordonatoare'));
     else if (g.privat) { if (['director', 'secretariat', 'contabilitate', 'profesor'].includes(r)) birou.push(navAfara(`${baza}/pontaj`, '⏱️', r === 'profesor' ? 'Pontajul meu' : 'Pontajul')); }
     else if (['director', 'secretariat', 'contabilitate'].includes(r)) {
       birou.push(grup('birou', '🗂️', 'Biroul grădiniței', [

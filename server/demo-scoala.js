@@ -109,7 +109,7 @@ const parolaNefolosibila = () => hashPassword(crypto.randomBytes(24).toString('h
 const cod = (prenume) => `${prenume.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Za-z]/g, '').toUpperCase().slice(0, 8) || 'COPIL'}-${crypto.randomInt(100000, 1000000)}`;
 
 /** Școala demo, dacă există. */
-const scoala = () => one('SELECT * FROM organizations WHERE demo = 1 ORDER BY id LIMIT 1');
+const scoala = () => one("SELECT * FROM organizations WHERE demo = 1 AND type = 'scoala' ORDER BY id LIMIT 1"); // nu grădinița sau after-school-ul demo
 
 /** Conturile școlii demo, pentru bara de schimbare: directorul, învățătorii, profesoara, părinții. */
 function conturi() {
@@ -138,10 +138,10 @@ const FAMILIE = ['./demo-familie-parinte', './demo-familie-copil'].map((f) => re
 
 function sterge() {
   tx(() => {
-    const elevi = all('SELECT s.id FROM students s JOIN organizations o ON o.id = s.org_id WHERE o.demo = 1').map((x) => x.id);
+    const elevi = all('SELECT s.id FROM students s JOIN organizations o ON o.id = s.org_id WHERE o.demo = 1 AND o.type = \'scoala\'').map((x) => x.id);
     const parinti = all('SELECT id FROM parents WHERE email LIKE ?', `%@${DOMENIU}`).map((x) => x.id);
     for (const F of FAMILIE) F.sterge({ elevi, parinti });
-    for (const o of all('SELECT id FROM organizations WHERE demo = 1')) run('DELETE FROM organizations WHERE id = ?', o.id);
+    for (const o of all("SELECT id FROM organizations WHERE demo = 1 AND type = 'scoala'")) run('DELETE FROM organizations WHERE id = ?', o.id);
     for (const u of all('SELECT id FROM users WHERE email LIKE ?', `%@${DOMENIU}`)) {
       run('UPDATE licenses SET created_by = NULL WHERE created_by = ?', u.id);
       run('UPDATE students SET created_by = NULL WHERE created_by = ?', u.id);
@@ -153,7 +153,7 @@ function sterge() {
 }
 
 /** Creează școala demo de la zero (o șterge întâi pe cea veche, dacă există). Întoarce id-ul școlii. */
-function creeaza() {
+function creeazaScoala() {
   sterge();
   const r = rng(2026);
   const alege = (a) => a[Math.floor(r() * a.length)];
@@ -1019,6 +1019,13 @@ function creeaza() {
     for (const F of FAMILIE) F.populeaza(ctx);
     return org;
   });
+}
+
+/** Școala demo de la capăt; grădinița demo rămâne structura ei (legătura se reface cu școala nouă). */
+function creeaza() {
+  const id = creeazaScoala();
+  for (const g of all("SELECT id FROM organizations WHERE type = 'gradinita' AND demo = 1 AND active = 1")) require('./structuri').leagaDemo(g.id);
+  return id;
 }
 
 module.exports = { DOMENIU, NUME, PIN, eDemo, scoala, conturi, creeaza, sterge };

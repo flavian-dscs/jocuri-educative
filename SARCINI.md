@@ -14,6 +14,18 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
+## 🧭 Testul navigării grădiniței (agent, 28.12.2026)
+- [x] Administratorul: biroul din grădinița demo → meniul grădiniței (nu meniul mare al școlii).
+- [x] Secretariatul școlii: după biroul grădiniței, prima pagină a școlii are din nou meniul școlii.
+- [x] Sigla, „← Înapoi”, manualul și „Contul meu” păstrează grădinița; ghidul școlii nu apare peste biroul grădiniței.
+- [x] Grădinița privată: meniul de pe pontaj nu mai arată contabilitatea bugetară.
+- [x] Școala demo nu se mai încurcă cu grădinița/after-school-ul demo (`type = 'scoala'`).
+- [ ] Pontajul educatoarelor unei grădinițe-structură e la grădiniță, nu la școala coordonatoare: secretariatul școlii nu-l
+  vede. De hotărât: pontajul lor merge la școală?
+- [ ] Serverul nu oprește încă paginile de contabilitate bugetară la o grădiniță privată (meniul nu le mai arată).
+- [ ] Publicarea pe Render oprește site-ul ~3 minute (28.12, 11:48–11:51, v137). Cu disc atașat, Render nu poate porni
+  noua versiune înainte s-o oprească pe cea veche: publicăm seara, când nu sunt copii la lecții.
+
 ## 🎬 Grădinița demo ca școala demo (Flavian, 28.12.2026)
 - [x] Bara de jos: aleg educatoarea (grupa mică/mijlocie/mare), directorul școlii coordonatoare, părinții; reîncarc; ies.
 - [x] Educatoarea vede sus, la grupă, săptămâna în curs, „📖 Programul zilei” și „🖥️ Arată copiilor azi” (ideea zilei

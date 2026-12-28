@@ -12,7 +12,7 @@ export default [
       'În meniul din stânga deschideți **Biroul grădiniței** (🗂️) sau **💼 Contabilitate** (directorul, secretariatul și contabilitatea): fiecare grup se deschide în jos cu paginile lui.',
       'Biroul are aceleași module ca biroul școlii: pontajul, documentele biroului, registrul de intrări-ieșiri (directorul și secretariatul) și grupul „💼 Contabilitate”: plata cu ora, ALOP și CFP, bugetul și CAB, plățile (OPME), Forexebug, salariile (EduSAL) și rapoartele.',
       'Fiecare modul se folosește exact ca la școală: pașii sunt în manualul biroului, la „❔ Cum fac?” de pe pagina modulului.',
-      'Meniul din stânga rămâne același și pe paginile biroului: apăsați „🏠 Prima pagină”, „📅 Programul pe 13 săptămâni” sau altă pagină a grădiniței ca să vă întoarceți la grupe și copii.',
+      'Meniul din stânga rămâne cel al grădiniței și pe paginile biroului (și la biroul școlii coordonatoare): apăsați „🏠 Prima pagină”, sigla de sus sau „← Înapoi” ca să vă întoarceți în portalul grădiniței.',
     ],
     note: [
       'Educatoarele au în meniul din stânga **Pontajul meu** (⏱️): își trec orele, iar secretariatul și directorul văd pontajul tuturor. Ele văd și plata cu ora, dacă au ore plătite așa.',
@@ -75,6 +75,7 @@ export default [
       'De a doua zi, educatoarea notează prezența la fila **📋 Prezența**.',
     ],
     note: [
+      'Parola și numele le schimbați la **Contul meu** (👤), jos în meniul din stânga.',
       'Contul grădiniței și al directorului îl face administratorul platformei. Un cont scos din **👥 Personalul** (butonul **Scoate**) nu mai poate intra; îl aduceți înapoi cu **Readu**.',
       'Părinții văd pe pagina lor „👥 Echipa grupei”: educatoarele și ajutorul grupei, cu numele și rolul. Îngrijitoarea și profesorul de sprijin nu intră în portal; schimbați echipa oricând din **🧩 Grupele și educatoarele**, apoi **💾 Salvează**.',
       'În portal, rolul „profesor” se numește „Educatoare”. Educatoarea vede doar grupele la care e trecută; directorul și secretariatul văd toată grădinița.',
