@@ -408,6 +408,28 @@ router.get('/:orgId/saptamani/:id', (req, res) => {
   res.json(s);
 });
 
+// ---------------------------------------------------------------- 🗓️ planificarea anului pe grupă (36 de săptămâni)
+const P = require('../plan-gradinita');
+const grupaPlan = (req) => G.grupa(req.user, req.gradinita, req.params.gid);
+router.get('/:orgId/grupe/:gid/plan', (req, res) => {
+  const gr = grupaPlan(req);
+  res.json({ ...P.plan(gr), grupa: { id: gr.id, nume: gr.nume, nivel: gr.nivel }, poate_schimba: P.poateSchimba(req.user, req.gradinita, gr) });
+});
+router.put('/:orgId/grupe/:gid/plan', (req, res) => {
+  const gr = grupaPlan(req);
+  const r = P.ordine(req.user, req.gradinita, gr, (req.body || {}).ordine);
+  log(req.user.id, req.gradinita.id, `${CE}: planificarea anului schimbată`, { grupa: gr.id });
+  res.json({ ...r, grupa: { id: gr.id, nume: gr.nume, nivel: gr.nivel }, poate_schimba: true });
+});
+router.post('/:orgId/grupe/:gid/plan/:slot/facut', (req, res) => {
+  const gr = grupaPlan(req);
+  res.json({ ...P.bifeazaSaptamana(req.user, req.gradinita, gr, req.params.slot, !!(req.body || {}).facut), grupa: { id: gr.id, nume: gr.nume, nivel: gr.nivel }, poate_schimba: true });
+});
+router.post('/:orgId/grupe/:gid/bife', (req, res) => {
+  const gr = grupaPlan(req);
+  res.json(P.bifeazaActivitate(req.user, req.gradinita, gr, (req.body || {}).activitate_id, !!(req.body || {}).facut));
+});
+
 // ---------------------------------------------------------------- 🍲 hrana: porțiile, contribuția pe lună, zilele libere
 const BIROU_HRANA = ['director', 'secretariat', 'contabilitate'];
 const veziHrana = (g) => { if (!BIROU_HRANA.includes(g.role) && g.role !== 'superadmin') throw new HttpError(403, 'Hrana o văd directorul, secretariatul și contabilitatea.'); };

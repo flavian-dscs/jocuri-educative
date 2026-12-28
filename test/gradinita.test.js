@@ -146,12 +146,39 @@ test('portalul grădiniței: grupe, copii, prezență, comunicare, meniu, alergi
     const aid = r.body.id;
     assert.equal((await dir('POST', `/api/gradinita/${orgId}/anunturi`, { titlu: 'Vacanța', text: 'Program redus.' })).status, 201);
 
+    // 🗓️ anul grupei: 36 de săptămâni, ordinea propusă, schimbată de educatoarea grupei; bifele; săptămâna în curs la părinte
+    r = await e1('GET', `/api/gradinita/${orgId}/grupe/${gid}/plan`);
+    assert.equal(r.status, 200);
+    assert.equal(r.body.sloturi.length, 36);
+    assert.equal(r.body.propusa, true);
+    assert.equal(r.body.sloturi[0].saptamana.id, 'corpul-meu');
+    assert.equal(r.body.curenta, 1);
+    assert.equal(r.body.poate_schimba, true);
+    assert.equal((await e1('PUT', `/api/gradinita/${orgId}/grupe/${gid2}/plan`, { ordine: [] })).status, 403, 'nu la grupa altcuiva');
+    const ord = r.body.sloturi.map((x) => x.saptamana?.id || null);
+    r = await e1('PUT', `/api/gradinita/${orgId}/grupe/${gid}/plan`, { ordine: ['toamna', 'toamna', 'nu-exista', ...ord.filter((x) => x !== 'toamna')] });
+    assert.equal(r.status, 200);
+    assert.equal(r.body.sloturi[0].saptamana.id, 'toamna');
+    assert.equal(r.body.sloturi[1].saptamana, null, 'dublura se scoate');
+    assert.equal(r.body.sloturi[2].saptamana, null, 'săptămâna necunoscută se scoate');
+    assert.equal(r.body.sloturi.filter((x) => x.saptamana?.id === 'toamna').length, 1);
+    r = await e1('POST', `/api/gradinita/${orgId}/grupe/${gid}/plan/1/facut`, { facut: true });
+    assert.equal(r.body.sloturi[0].facut, true);
+    assert.equal(r.body.curenta, 4, 'trece la următoarea săptămână cu temă');
+    assert.equal((await e1('POST', `/api/gradinita/${orgId}/grupe/${gid}/plan/2/facut`, { facut: true })).status, 400, 'loc fără temă');
+    const act = r.body.sloturi[0].saptamana.activitati[0];
+    r = await e1('POST', `/api/gradinita/${orgId}/grupe/${gid}/bife`, { activitate_id: act, facut: true });
+    assert.deepEqual(r.body.bife, [act]);
+    assert.equal((await e1('POST', `/api/gradinita/${orgId}/grupe/${gid}/bife`, { activitate_id: 'nu-exista', facut: true })).status, 404);
+
     // pagina părintelui (fără cont): vede anunțurile, meniul, confirmă citirea, trimite cereri
     const tokenAna = ana.link.split('/').pop();
     const p = sesiune();
     r = await p('GET', `/api/gradinita/p/${tokenAna}`);
     assert.deepEqual(r.body.echipa, { educatoare: [r.body.echipa.educatoare[0]], ajutor: [{ nume: 'Doina Rusu', rol: 'ingrijitoare', rol_text: 'Îngrijitoare' }, { nume: 'Andrei Vlad', rol: 'sprijin', rol_text: 'Profesor de sprijin' }] }, 'părintele vede echipa grupei');
     assert.equal(r.body.echipa.educatoare.length, 1);
+    assert.equal(r.body.saptamana?.slot, 4, 'părintele vede săptămâna în curs a grupei');
+    assert.ok(r.body.saptamana.parinti && r.body.saptamana.titlu);
     assert.equal(r.status, 200);
     assert.equal(r.body.copil.prenume, 'Ana');
     assert.equal(r.body.anunturi.length, 2);

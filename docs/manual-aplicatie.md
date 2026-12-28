@@ -239,6 +239,13 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   telefon se deschide cu **☰ Meniu**. Rămâne tema mov a portalului; pe paginile biroului, meniul din stânga e același și
   tot mov. La after-school, același meniu. Manualul: articolele grădiniței și ale after-school-ului spun „în meniul din
   stânga” în loc de „pe prima pagină”.
+- **🗓️ Anul grupei** (Flavian, 28.12: „să pot să trag de ele… să și pot bifa că am făcut… să se știe ce grupă ce face
+  săptămâna asta”). Fila nouă a grupei: cele 36 de săptămâni ale anului școlar 2026–2027 (Ordinul 3.194/2026), în ordinea
+  propusă de noi; educatoarea le trage cu degetul (⠿) sau le mută cu ↑ ↓, pune sau scoate teme, bifează ✓ săptămâna
+  terminată și, în programul săptămânii, fiecare activitate făcută („Am făcut-o cu grupa”). „🧭 Tot anul dintr-o privire”:
+  temele anuale × domeniile experiențiale, cu golurile marcate. Părinții văd pe pagina lor „🗓️ Săptămâna aceasta la
+  grupă”, cu tema, cuvintele, mesajul și ideea de weekend, și ce săptămână să aleagă la „📚 Împreună” acasă. Manualul:
+  articolul nou „Cum îmi fac planificarea anului pentru grupă…”.
 - **👥 Echipa grupei** (Flavian, 28.12: „să-și facă echipa completă”). La **🧩 Grupele și educatoarele**, pe lângă
   educatoare (se pot bifa două sau mai multe), „Ajutorul grupei”: îngrijitoarea (personal didactic auxiliar în educația
   timpurie, Legea 198/2023), profesorul de sprijin sau alt ajutor, doar cu numele și rolul, fără cont. Părinții văd pe

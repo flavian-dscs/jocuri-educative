@@ -225,7 +225,28 @@ export default [
     note: [
       '13 săptămâni înseamnă 3 luni: 65 de zile și 130 de activități, câte 2 pe fiecare domeniu experiențial în fiecare săptămână.',
       'Copiii aud același lucru și acasă: familiile cu sKOOLplay Acasă 3–6 ani găsesc la „📚 Împreună” aceeași temă, cu același subiect în aceeași zi.',
+      'Ordinea săptămânilor pentru grupa dumneavoastră o alegeți la fila „🗓️ Anul grupei” a grupei.',
       'Sunt propuneri scrise de noi, nu documente oficiale: le adaptați grupei. Mesajul pentru părinți pleacă doar când apăsați butonul și confirmați.',
+    ],
+  },
+  {
+    id: 'gradinita-anul-grupei',
+    titlu: 'Cum îmi fac planificarea anului pentru grupă și cum bifez ce am făcut?',
+    roluri: ['profesor', 'director', 'secretariat'],
+    pagini: [],
+    cuvinte: 'anul grupei planificare anuala 36 saptamani ordine trag muta reordonez bifez am terminat facut activitati bifate saptamana in curs parinti curriculum teme anuale domenii experientiale imagine de ansamblu scoala altfel saptamana verde',
+    pasi: [
+      'În meniul din stânga apăsați grupa, apoi fila **🗓️ Anul grupei**.',
+      'Vedeți cele 36 de săptămâni ale anului școlar. Ordinea e propunerea noastră; o schimbați trăgând de ⠿ (cu degetul sau cu mouse-ul) sau cu butoanele ↑ și ↓.',
+      'Locurile fără temă sunt săptămâni libere, de exemplu „Școala altfel”, „Săptămâna verde” sau o temă a grădiniței. Cu ✕ scoateți o temă, iar din **+ Puneți o temă…** o puneți la loc într-o săptămână liberă.',
+      'Când ați terminat o săptămână, apăsați ✓. Săptămâna următoare devine „▶ Săptămâna aceasta”, iar părinții grupei o văd pe pagina lor, cu mesajul săptămânii și ideea pentru weekend.',
+      'Apăsați **📖 Deschide programul săptămânii**. Sub fiecare activitate bifați „Am făcut-o cu grupa”: în anul grupei apare câte activități ați bifat din fiecare săptămână.',
+      'Jos, la **🧭 Tot anul dintr-o privire**, vedeți câte activități are planul pe fiecare temă anuală și pe fiecare domeniu experiențial. Liniuța arată ce lipsește.',
+    ],
+    note: [
+      'Anul școlar 2026–2027 are 36 de săptămâni de cursuri (Ordinul 3.194/2026), cu „Școala altfel” și „Săptămâna verde” incluse.',
+      'Ordinea și bifele le schimbă educatoarele grupei și directorul; ceilalți le văd. Fiecare grupă are planul ei.',
+      'Deocamdată avem material gata pentru 13 săptămâni; pregătim restul anului.',
     ],
   },
   {
@@ -318,6 +339,7 @@ export default [
       'Completați și apăsați **📤 Trimite**. Răspunsul educatoarei apare sub cererea dumneavoastră.',
     ],
     note: [
+      'Sus vedeți și „🗓️ Săptămâna aceasta la grupă”: tema săptămânii, cuvintele noi și o idee pentru weekend. Dacă folosiți sKOOLplay acasă, la „📚 Împreună” alegeți aceeași săptămână.',
       'Mai jos e meniul săptămânii, cu alergenii fiecărei mese.',
       'La „💰 Cât aveți de plată” vedeți contribuția pentru hrană a lunii, după ce grădinița a închis luna: zilele, tariful, zilele de absență scăzute și dacă grădinița a primit plata. La o grădiniță privată vedeți și taxa lunară. Plata se face la grădiniță.',
       'Ca zilele de absență să se scadă, anunțați absența aici, la „🤒 Anunț de absență”, până la ora stabilită de grădiniță.',

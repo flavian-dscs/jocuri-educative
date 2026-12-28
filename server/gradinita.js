@@ -528,6 +528,7 @@ function paginaParinte(c) {
   const p = all('SELECT zi, prezent FROM gr_prezenta WHERE copil_id = ? AND zi >= ? ORDER BY zi', c.id, de);
   return {
     copil: { prenume: c.prenume, grupa: c.grupa_nume || '', gradinita: c.gradinita },
+    saptamana: c.tip === 'gradinita' ? require('./plan-gradinita').pentruParinte(c.grupa_id) : null, // 🗓️ ce face grupa săptămâna aceasta
     echipa: c.grupa_id ? { educatoare: educatoare(c.grupa_id).map((e) => e.name), ajutor: ajutorGrupei(c.grupa_id) } : null, // 👥 cine lucrează cu copilul
     anunturi: anunturiCopil(c),
     cereri: all('SELECT * FROM gr_cereri WHERE copil_id = ? ORDER BY id DESC LIMIT 30', c.id).map(cerereOut),

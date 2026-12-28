@@ -257,3 +257,41 @@ details.g-card[open] > summary { margin-bottom: 8px; }
 .g-ajutor-zona .g-ajutor { width: 100%; }
 .g-ajutor-rand { grid-template-columns: 2fr 1.4fr auto; }
 @media (max-width: 600px) { .g-ajutor-rand { grid-template-columns: 1fr; } }
+
+/* 🗓️ anul grupei: 36 de săptămâni, trase cu degetul (⠿) */
+.g-an-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.g-an-slot { display: grid; grid-template-columns: 34px 40px 1fr auto; align-items: center; gap: 8px; padding: 10px; border: 1px solid var(--g-linie); border-radius: 12px; background: #fff; }
+.g-an-slot.gol { background: #faf7ff; border-style: dashed; padding: 4px 10px; min-height: 40px; }
+.g-an-slot.facut { background: #f1fbf4; }
+.g-an-slot.curenta { border: 2px solid #6d28d9; box-shadow: 0 0 0 3px #ede4ff; }
+.g-an-slot.trag { position: relative; z-index: 5; box-shadow: 0 10px 24px rgba(59, 15, 128, .25); opacity: .95; }
+.g-an-slot.aici { border-top: 4px solid #6d28d9; }
+.g-an-trage { cursor: grab; touch-action: none; user-select: none; font-size: 1.5rem; line-height: 1; text-align: center; color: #6d28d9; padding: 8px 0; }
+.g-an-trage.gol { cursor: default; }
+.g-an-nr { font-weight: 700; text-align: center; color: #3b0f80; background: #ede4ff; border-radius: 999px; padding: 4px 0; }
+.g-an-corp { display: grid; gap: 2px; min-width: 0; }
+.g-an-corp a { color: inherit; text-decoration: none; }
+.g-an-corp a:hover b { text-decoration: underline; }
+.g-an-corp select { max-width: 320px; }
+.g-an-butoane { display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+.g-an-butoane .g-btn.mic { min-width: 40px; }
+.g-an-tema { display: inline-block; width: fit-content; font-size: .8rem; padding: 2px 8px; border-radius: 999px; background: #eee; }
+.tema-cine-sunt { background: #ffe8d6; } .tema-cand-cum-de-ce { background: #dff3ff; } .tema-pe-pamant { background: #e3f7df; }
+.tema-cine-planifica { background: #fff4c7; } .tema-ce-simtim { background: #ffe0ec; } .tema-ce-vreau-sa-fiu { background: #ece3ff; }
+.g-an-acum { display: grid; gap: 6px; padding: 12px; border-radius: 12px; background: #ede4ff; margin-top: 8px; }
+.g-an-acum .g-btn { width: fit-content; }
+.g-tabel-loc { overflow-x: auto; }
+.g-an-tabel td, .g-an-tabel th { text-align: center; }
+.g-an-tabel tbody th { text-align: left; }
+.g-an-lipsa { color: #b91c1c; background: #fff1f1; }
+.g-bifa-act { display: flex; align-items: center; gap: 8px; margin: 6px 0; font-weight: 600; }
+.g-bifa-act input { width: 22px; height: 22px; }
+@media (max-width: 640px) {
+  .g-an-slot { grid-template-columns: 30px 34px 1fr; }
+  .g-an-butoane { grid-column: 1 / -1; justify-content: flex-start; }
+  .g-an-tabel { display: table; }
+  .g-an-tabel thead { display: table-header-group; }
+  .g-an-tabel tr { display: table-row; border: 0; padding: 0; }
+  .g-an-tabel td, .g-an-tabel th { display: table-cell; padding: 6px; border-bottom: 1px solid var(--g-linie); }
+}
+@media print { .g-an-trage, .g-an-butoane { display: none; } }

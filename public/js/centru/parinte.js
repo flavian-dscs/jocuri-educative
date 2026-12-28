@@ -33,6 +33,7 @@ export async function parinte(app, cod) {
     h('header', { class: 'g-bara' }, h('span', { class: 'g-logo' }, tx('🧸 '), h('b', {}, copil.gradinita)), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-muted' }, copil.grupa)),
     h('main', { class: 'g-pagina' },
       h('div', { class: 'g-titlu' }, h('h1', {}, `Bună ziua! Pagina lui ${copil.prenume}`), h('p', { class: 'g-muted' }, tx(`În ultimele 30 de zile: ${d.prezenta.prezente} zile la grădiniță${d.prezenta.absente ? `, ${d.prezenta.absente} ${d.prezenta.absente === 1 ? 'zi' : 'zile'} absent` : ''}.`))),
+      saptamana(d),
       echipa(d),
       preluare(d),
       teme(d),
@@ -168,6 +169,18 @@ function meniu(d) {
 }
 
 /** 👥 Echipa grupei: educatoarele și ajutorul (îngrijitoarea, profesorul de sprijin), ca familia să știe cine e cu copilul. */
+/** 🗓️ Ce face grupa săptămâna aceasta (din planificarea anului a educatoarei). */
+function saptamana(d) {
+  const s = d.saptamana;
+  if (!s) return null;
+  return card(`🗓️ Săptămâna aceasta la grupă: ${s.emoji} ${s.titlu}`,
+    h('p', { class: 'g-muted' }, `Tema anuală: „${s.tema_text}”`),
+    s.parinti ? h('p', {}, s.parinti) : null,
+    s.cuvinte.length ? h('p', {}, h('b', {}, 'Cuvintele noi: '), s.cuvinte.join(', ')) : null,
+    s.weekend ? h('p', {}, h('b', {}, 'Pentru weekend: '), s.weekend) : null,
+    h('p', { class: 'g-mic' }, `Dacă folosiți sKOOLplay acasă (3–6 ani), la „📚 Împreună” alegeți săptămâna „${s.emoji} ${s.titlu}”: același subiect, în aceeași zi.`));
+}
+
 function echipa(d) {
   const e = d.echipa;
   if (!e || (!e.educatoare.length && !e.ajutor.length)) return null;
