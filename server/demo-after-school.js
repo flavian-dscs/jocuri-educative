@@ -4,11 +4,14 @@
 // temele din ultimele zile, raportul de seară de ieri, alergii, prânzul și gustarea, anunțuri și cereri de la părinți. Îl face (sau îi
 // reface datele) administratorul platformei, din portalul after-school-ului. Se deschide și cu comutatorul AFTER_SCHOOL
 // oprit (organizația are demo = 1). Numele de copii, de animatori și de școli sunt inventate.
+// 💳 Încasările: prețurile celor trei programe, trei opționale, programul și opționalele copiilor, doi frați.
+// 🔐 Fiecare persoană de pe listă are codul ei de predare (îl vede doar pagina familiei).
 const crypto = require('node:crypto');
 const { one, run } = require('./db');
 const G = require('./gradinita');
 const A = require('./after-school'); // tabelele sosirii, plecării și temelor
 const S = require('./gradinita-seara'); // raportul de seară (același ca la grădiniță, cu temele)
+const H = require('./gradinita-hrana'); // 💳 încasările: prețurile, opționalele, programul copiilor
 const { hashPassword } = require('./auth');
 
 const NUME_ORG = 'After-school demo „Ghiozdanul vesel”';
@@ -48,7 +51,11 @@ function refa(admin) {
   seed = 11;
   const org = organizatia();
   const g = { id: org.id, tip: 'after_school' };
-  for (const t of ['gr_grupe', 'gr_copii', 'gr_anunturi', 'gr_meniu', 'gr_cereri']) run(`DELETE FROM ${t} WHERE org_id = ?`, org.id);
+  for (const t of ['gr_grupe', 'gr_copii', 'gr_anunturi', 'gr_meniu', 'gr_cereri', 'gr_hrana_plata', 'gr_hrana_luna', 'gr_hrana_corectie', 'gr_zile_libere', 'gr_hrana_setari', 'as_cluburi']) run(`DELETE FROM ${t} WHERE org_id = ?`, org.id);
+  // 💳 prețurile (inventate, de exemplu): complet cu prânz și gustare, scurt cu gustare, doar teme fără masă
+  H.salveazaSetari(admin || { id: null }, org.id, { taxa_normal: '650', tarif_normal: '22', taxa_prelungit: '450', tarif_prelungit: '8', taxa_saptamanal: '300', tarif_saptamanal: '', report: 'anuntate', ora_limita: '09:00', reducere_frati: '10', cont_plata: 'RO00 DEMO 0000 0000 0000 0000 · Ghiozdanul vesel SRL (cont inventat, pentru demo)', nota: 'Plata până pe 5 ale lunii, în contul de mai jos sau la recepție.' });
+  const cluburi = ['Engleză', 'Șah', 'Robotică'].map((nume, i) => H.salveazaClub({ id: org.id }, null, { nume, pret: ['150', '120', '200'][i] }).find((c) => c.nume === nume).id);
+  const toti = [];
   const azi = G.azi();
   const zile = [];
   for (let d = G.ziPlus(azi, -1); zile.length < 10; d = G.ziPlus(d, -1)) if (![0, 6].includes(new Date(`${d}T12:00:00Z`).getUTCDay())) zile.push(d);
@@ -61,12 +68,14 @@ function refa(admin) {
     for (let i = 0; i < 12; i++, k++) {
       copii.push(G.adaugaCopil(g, grupa, { prenume: PRENUME[k % PRENUME.length], nume: NUME[(k * 5) % NUME.length], clasa: x.clase[i % x.clase.length], scoala: SCOLI[rnd() < 0.6 ? 0 : 1] }));
     }
+    toti.push(...copii);
     const hh = (m) => `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
     for (const [ci, c] of copii.entries()) {
       // cine poate veni după copil: mama, tatăl și, la jumătate dintre copii, o bunică sau un bunic
       const pers = [[`${MAME[ci % MAME.length]} ${c.nume}`, 'mama'], [`${TATI[(ci + 2) % TATI.length]} ${c.nume}`, 'tata']];
       if (ci % 2 === 0) { const [p, r] = BUNICI[ci % BUNICI.length]; pers.push([`${p} ${c.nume}`, r]); }
       for (const [nume, rel] of pers) run('INSERT INTO as_persoane (copil_id, nume, relatie, telefon, created_by) VALUES (?, ?, ?, ?, ?)', c.id, nume, rel, `07${String(20000000 + Math.floor(rnd() * 9999999))}`, an.id);
+      A.asiguraCoduri(c.id); // 🔐 codurile de predare
       for (const [zi_i, zi] of zile.entries()) {
         const lipsa = (c === copii[2] && zi_i < 2) || rnd() < 0.07;
         run('INSERT INTO gr_prezenta (copil_id, zi, prezent, motiv) VALUES (?, ?, ?, ?)', c.id, zi, lipsa ? 0 : 1, lipsa ? (c === copii[2] ? 'boala' : 'familie') : null);
@@ -107,6 +116,12 @@ function refa(admin) {
     G.cerereNoua(one('SELECT * FROM gr_copii WHERE id = ?', copii[6].id), { tip: 'preluare', text: 'Azi îl ia bunicul, Ion Barbu, la ora 17:30.', semnatura: 'Tata' });
   });
   run("UPDATE gr_cereri SET created_at = datetime('now', '-1 hour') WHERE org_id = ?", org.id);
+  // 💳 programul și opționalele copiilor: cei mai mulți complet, câțiva scurt sau doar teme; doi frați (același nume, grupe diferite)
+  toti.forEach((c, i) => {
+    const program = i % 6 === 4 ? 'scurt' : i % 8 === 7 ? 'teme' : 'complet';
+    const ale = [i % 3 === 0 ? cluburi[0] : null, i % 4 === 1 ? cluburi[1] : null, i % 7 === 2 ? cluburi[2] : null].filter(Boolean);
+    H.scutire(g, c.id, { program, cluburi: ale, frate: i === 12 || i === 13 });
+  });
   const an1 = one("SELECT user_id AS id FROM org_members WHERE org_id = ? AND role = 'profesor' LIMIT 1", org.id);
   G.anuntNou(admin || an1, g, null, { titlu: 'Programul din vacanță', text: 'În vacanța de iarnă after-school-ul are program de la 8 la 17, cu activități în loc de teme.', important: false });
   const MENIU = [

@@ -352,3 +352,9 @@ body.ac-deschis .demo-bara { display: none; }
 .jg-numara { font-size: clamp(2.4rem, 9vh, 5.5rem); line-height: 1.2; letter-spacing: .12em; margin: 1vh 0 0; word-break: break-all; }
 .ac-varianta.arata { border-color: #7c3aed; background: #f5f0ff; }
 .jg-cifra { min-height: clamp(120px, 20vh, 220px); }
+/* 🔐 codul de predare (after-school): tastat la plecare, văzut de familie */
+.g-cod-in { font-size: 1.4rem; letter-spacing: .4em; width: 7.5em; font-family: ui-monospace, Menlo, Consolas, monospace; }
+.g-predare { margin-top: 8px; }
+.g-predare summary { cursor: pointer; }
+/* 💳 încasările after-school-ului: masa pe un rând (zile × preț = sumă) */
+.g-masa-luna, .g-nowrap { white-space: nowrap; }
