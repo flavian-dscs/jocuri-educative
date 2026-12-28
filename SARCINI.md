@@ -71,6 +71,20 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   și tabelul A–E în „🧭 Tot anul dintr-o privire”. Plus 36 de activități liber-alese (câte una pe fiecare centru, pe fiecare
   temă) și 30 de ADP (sosirea și plecarea, igiena, masa, tranziții, dezvoltare personală): banca are acum 174.
   De verificat de o educatoare: etichetele puse automat (sunt propuneri).
+- [x] **🎲 Jocul grupei la grădiniță** (cerut de Flavian 28.12: „jocuri adaptate pe cele 6 categorii… pe proiector sau
+  display… exact cum am făcut la școală”; „categoriile” = cele 6 teme anuale). Gata în v138: 8 întrebări pe zi pentru toate
+  cele 36 de săptămâni (1.440), pe subiectul „Ideii zilei”: 2 foarte ușoare (2 imagini), 2 cu 3 imagini, „adevărat sau nu”
+  (👍/👎), una mai grea pentru grupa mare (ce nu se potrivește, ce urmează, sunetul de început, de ce), una de numărat și o
+  pauză de mișcare; vinerea recapitulare. Toată grupa sau două echipe (🐻 Ursuleții / 🐰 Iepurașii), fără câștigători.
+  La grupa mică nu apare întrebarea grea. Butonul **🎲 Jocul grupei**: în „Azi la grupă”, în programul săptămânii la
+  fiecare zi și în „Anul grupei”; **🎲 Jocul zilei** în „Arată copiilor”. Fișierele: `public/js/centru/joc-grupa.js`,
+  `public/js/mici/continut/jocuri-grupa-*.mjs`, test `test/joc-grupa.test.js`.
+  De verificat de o educatoare: întrebările de sunet (se spune sunetul, nu litera); imaginile aproximative (🕳️ bârlog,
+  🌰 ghinde, 🟫 lut, 🎁 mugur, 👩‍🏫 educatoarea); răspunsurile discutabile (roz din roșu și alb; „ce faci întâi” la furie
+  și la prietenul trist; girafa care bea; cămila cu una sau două cocoașe; conserva și coaja de banană la reciclare);
+  variantele greșite de siguranță arătate ca greșite („o gust” la pastila de pe jos, „gătește la aragaz”); pauzele cu
+  un picior ridicat sau cu palmele pe podea (spațiu între copii). Emoji din 2018–2019 (🪁 🩰 🧊 🦺 🩺 🪑) pot lipsi pe
+  televizoare foarte vechi.
 - [ ] Povești noi pentru săptămânile 14–36 (acum: povești doar pentru cele 13 săptămâni ale pilotului).
 - [x] **After-school demo + activități CP–IV**: demo-ul există („🧪 Fă after-school-ul demo” pe /after-school, cu bara de jos);
   **💡 Idei după teme** (gata, v138): 120 de activități fără ecran pentru grupa amestecată CP–IV, pe 6 domenii (citim, numere,

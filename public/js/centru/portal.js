@@ -457,7 +457,8 @@ async function grupaPagina(id, fila) {
     if (!c) return;
     pune(aziLaGrupa, h('span', {}, h('b', {}, `▶ Săptămâna aceasta: ${c.emoji} ${c.titlu}`)),
       link('📖 Programul zilei', `${B}/saptamani/${c.id}?grupa=${id}`, 'g-btn alb mic'),
-      btn('🖥️ Arată copiilor azi', () => arataCopiilor(c.id), 'mic'));
+      btn('🖥️ Arată copiilor azi', () => arataCopiilor(c.id), 'mic'),
+      btn('🎲 Jocul grupei', () => jocGrupa(c.id, 0, info?.nivel || g.nivel), 'mic'));
   }).catch(() => {});
   pagina(
     h('div', { class: 'g-titlu' }, link('← Grupele', B, 'g-inapoi'), h('h1', {}, g.nume), h('p', { class: 'g-muted' }, [g.nivel_text, g.program_text, `${g.copii} copii`, g.educatoare.map((e) => e.name).join(', ')].filter(Boolean).join(' · '))),
@@ -834,7 +835,9 @@ async function saptamanaPagina(id) {
       sec('🧩 Centrele deschise toată săptămâna', h('ul', {}, ...s.centre.map((c) => h('li', {}, h('b', {}, c.centru), `: ${c.ce_pregatim}`)))),
       h('div', { class: 'g-rand nu-tipari' }, btn('🖨️ Tipărește săptămâna', () => { document.querySelectorAll('.g-idee').forEach((d) => (d.open = true)); window.print(); }, 'alb'))),
     ...s.zile.map((z) => card(`${ZILE_SAPT[z.zi - 1]}${z.zi === 5 ? ': ce am aflat săptămâna aceasta' : ''}`,
-      h('div', { class: 'g-rand nu-tipari' }, btn('🖥️ Arată copiilor', () => arataCopiilor(s.id, z.zi), 'alb mic'), h('span', { class: 'g-mic' }, 'Ideea zilei pe tot ecranul, pentru tablă sau proiector')),
+      h('div', { class: 'g-rand nu-tipari' }, btn('🖥️ Arată copiilor', () => arataCopiilor(s.id, z.zi), 'alb mic'),
+        btn('🎲 Jocul grupei', () => jocGrupa(s.id, z.zi, grupaBife?.nivel), 'alb mic'),
+        h('span', { class: 'g-mic' }, 'Ideea zilei și jocul cu 8 întrebări, pe tot ecranul, pentru tablă sau proiector')),
       sec('🌅 La întâlnirea de dimineață', h('p', {}, z.intalnire)),
       h('div', { class: 'g-idei' }, ...z.activitati.flatMap((a) => [ideeCard(a, s), bifa(a)].filter(Boolean))),
       sec('🤸 Mișcare', h('p', {}, z.miscare)),
@@ -845,6 +848,12 @@ async function saptamanaPagina(id) {
 }
 
 /** 🖥️ Arată copiilor (ideea zilei pe tot ecranul); ziua implicită: azi (luni–vineri), altfel luni. */
+// 🎲 jocul grupei: 8 întrebări pe zi, toată grupa sau două echipe (public/js/centru/joc-grupa.js)
+async function jocGrupa(saptamana, zi, nivel) {
+  const azi = new Date().getDay();
+  try { (await import('./joc-grupa.js')).jocGrupa({ saptamana, zi: zi || (azi >= 1 && azi <= 5 ? azi : 1), nivel }); }
+  catch (e) { alert(e.message); }
+}
 async function arataCopiilor(saptamana, zi) {
   const azi = new Date().getDay();
   try { (await import('./arata.js')).arataCopiilor({ saptamana, zi: zi || (azi >= 1 && azi <= 5 ? azi : 1) }); }
@@ -930,7 +939,8 @@ async function filaAn(loc, g, _d, r = null) {
       curenta ? h('div', { class: 'g-an-acum' }, h('b', {}, `▶ Săptămâna aceasta (${curenta.slot}): ${curenta.saptamana.emoji} ${curenta.saptamana.titlu}`),
         h('span', { class: 'g-mic' }, 'Părinții grupei o văd pe pagina lor, cu mesajul săptămânii.'),
         h('div', { class: 'g-rand' }, link('📖 Deschide programul săptămânii', `${B}/saptamani/${curenta.saptamana.id}?grupa=${g.id}`, 'g-btn'),
-          btn('🖥️ Arată copiilor azi', () => arataCopiilor(curenta.saptamana.id), 'alb'))) : null,
+          btn('🖥️ Arată copiilor azi', () => arataCopiilor(curenta.saptamana.id), 'alb'),
+          btn('🎲 Jocul grupei', () => jocGrupa(curenta.saptamana.id, 0, g.nivel), 'alb'))) : null,
       mLoc),
     card(null, lista),
     card('🧭 Tot anul dintr-o privire',

@@ -334,3 +334,21 @@ body.ac-deschis { overflow: hidden; }
 .ac-ecran :focus-visible { outline: 4px solid #f5a524; outline-offset: 3px; }
 .ac-scena.joc { align-content: space-between; }
 body.ac-deschis .demo-bara { display: none; }
+/* 🎲 jocul grupei (peste ecranul „Arată copiilor”) */
+.jg-scor { display: flex; gap: 8px; flex-wrap: wrap; }
+.jg-echipa { background: rgba(255,255,255,.15); border-radius: 999px; padding: 6px 14px; font-weight: 800; }
+.jg-echipa.acum { background: #fde68a; color: #3b0f80; }
+.jg-alegeri { border: 0; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 0; padding: 0; }
+.jg-alegeri legend { width: 100%; font-weight: 800; font-size: clamp(1rem, 2.4vh, 1.4rem); margin-bottom: 6px; color: #4b5563; }
+.jg-chip { font: inherit; font-size: clamp(1rem, 2.6vh, 1.5rem); font-weight: 700; min-height: 56px; padding: 10px 20px; border-radius: 999px; border: 3px solid #e9e3f7; background: #fff; cursor: pointer; }
+.jg-chip.activ { border-color: #7c3aed; background: #ede4ff; color: #3b0f80; }
+.jg-start, .jg-urm { font: inherit; font-size: clamp(1.3rem, 3.4vh, 2rem); font-weight: 800; min-height: 70px; padding: 12px 32px; border: 0; border-radius: 22px; background: #7c3aed; color: #fff; cursor: pointer; }
+.jg-educatoare { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; align-items: center; margin-top: 1.5vh; }
+.jg-mic { border: 2px solid #e9e3f7; }
+.jg-rand { display: inline-block; font-size: clamp(1.1rem, 3vh, 1.8rem); font-weight: 800; padding: 6px 18px; border-radius: 999px; margin: 0 0 1vh; }
+.jg-rand.echipa-0 { background: #fde2c8; color: #7c2d12; }
+.jg-rand.echipa-1 { background: #dbeafe; color: #1e3a8a; }
+.jg-eticheta { font-size: clamp(1.1rem, 3vh, 1.8rem); font-weight: 800; color: #6d28d9; margin: 0; }
+.jg-numara { font-size: clamp(2.4rem, 9vh, 5.5rem); line-height: 1.2; letter-spacing: .12em; margin: 1vh 0 0; word-break: break-all; }
+.ac-varianta.arata { border-color: #7c3aed; background: #f5f0ff; }
+.jg-cifra { min-height: clamp(120px, 20vh, 220px); }

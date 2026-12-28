@@ -264,10 +264,29 @@ export default [
       'Treceți mai departe cu săgeata mare → (sau tasta săgeată la dreapta): întrebarea zilei, explicația pe rânduri scurte, o întrebare pentru copii, mișcarea pe care o faceți împreună și jocul.',
       'La joc, copiii aleg imaginea corectă atingând-o pe ecran. Imaginile sunt mari și stau jos, la îndemâna lor. La o alegere greșită apare un indiciu: „Mai încercăm!”',
       'Din lista de sus alegeți altă zi a săptămânii. Închideți cu **✕ Închide** (sau tasta Esc).',
+      'Pentru mai multe întrebări, apăsați sus **🎲 Jocul zilei**: se deschide jocul grupei pentru aceeași zi.',
     ],
     note: [
       'E aceeași idee a zilei pe care familiile cu sKOOLplay acasă (3–6 ani) o găsesc la „☀️ Ideea zilei”, în aceeași zi.',
       'Textele le citiți dumneavoastră: ecranul nu vorbește. Nu se salvează nimic despre copii.',
+    ],
+  },
+  {
+    id: 'gradinita-jocul-grupei',
+    titlu: 'Cum joc cu toată grupa, pe videoproiector, întrebări despre tema zilei?',
+    roluri: ['profesor', 'director'],
+    pagini: [],
+    cuvinte: 'joc jocul grupei intrebari quiz videoproiector proiector tabla interactiva display televizor echipe ursuletii iepurasii stele ridica mana adevarat fals numaram miscare tema zilei',
+    pasi: [
+      'Deschideți grupa și apăsați **🎲 Jocul grupei** lângă „🖥️ Arată copiilor azi”. Îl găsiți și în programul săptămânii, la fiecare zi, și în „🗓️ Anul grupei”.',
+      'Alegeți cine joacă: **👫 Toată grupa** (strângeți stele împreună) sau cele două echipe, 🐻 Ursuleții și 🐰 Iepurașii, care răspund pe rând. Alegeți grupa (mică, mijlocie sau mare) și apăsați **▶ Începem**. Apoi apăsați **⛶ Tot ecranul**.',
+      'Citiți întrebarea cu voce tare. Copiii răspund atingând imaginea mare de jos, arătând 👍 sau 👎 la „adevărat sau nu” ori numărând cu voce tare imaginile. Dacă un copil a răspuns bine din bancă, ridicând mâna, apăsați **✓ Au răspuns bine**.',
+      'La o greșeală apare un indiciu, iar copiii mai încearcă. **👁 Arată răspunsul** arată varianta bună fără stea. Treceți mai departe cu **Următoarea →**.',
+      'A opta întrebare e o pauză de mișcare pentru toată grupa; la final, toți primesc aplauze, iar **🔁 Încă o dată** reia jocul cu imaginile așezate altfel.',
+    ],
+    note: [
+      'Fiecare zi a celor 36 de săptămâni are 8 întrebări pe subiectul „Ideii zilei”: patru de recunoaștere (două foarte ușoare, cu două imagini), una „adevărat sau nu”, una mai grea pentru grupa mare (ce nu se potrivește, ce urmează, cu ce sunet începe), una de numărat și o mișcare. Vinerea e recapitularea săptămânii.',
+      'La grupa mică, întrebările mai grele nu apar. Textele le citiți dumneavoastră: ecranul nu vorbește. Nu se salvează nimic despre copii, iar echipele nu au câștigători sau pierzători: la final se aplaudă amândouă.',
     ],
   },
   {

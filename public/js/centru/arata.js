@@ -46,6 +46,7 @@ export async function arataCopiilor({ saptamana, zi = 1, inchide }) {
     h('div', { class: 'ac-sus' },
       h('span', { class: 'ac-titlu' }, `${s.emoji} ${s.titlu}`), alegZi, h('span', { class: 'ac-spatiu' }),
       h('button', { class: 'ac-mic', type: 'button', onclick: () => { const r = document.fullscreenElement ? document.exitFullscreen() : ecran.requestFullscreen?.(); r?.catch?.(() => {}); } }, '⛶ Tot ecranul'),
+      h('button', { class: 'ac-mic', type: 'button', onclick: async () => { gata(); (await import('./joc-grupa.js')).jocGrupa({ saptamana, zi: ziua }).catch((e) => alert(e.message)); } }, '🎲 Jocul zilei'),
       h('button', { class: 'ac-mic', type: 'button', onclick: () => gata() }, '✕ Închide')),
     scena,
     h('div', { class: 'ac-jos' }, inapoi, progres, inainte));

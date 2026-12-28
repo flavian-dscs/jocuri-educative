@@ -232,6 +232,12 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v138 (nepublicată încă)
+- **🎲 Jocul grupei (grădinița)**: pe videoproiector sau pe display, educatoarea joacă cu toată grupa sau cu două
+  echipe (🐻 Ursuleții și 🐰 Iepurașii) 8 întrebări pe zi, pentru fiecare zi a celor 36 de săptămâni, pe subiectul
+  „Ideii zilei”: recunoaștere cu imagini mari, „adevărat sau nu” cu 👍/👎, o întrebare mai grea pentru grupa mare,
+  una de numărat și o pauză de mișcare. Copiii ating imaginea sau răspund din bancă (**✓ Au răspuns bine**); stelele
+  se adună pe echipă, iar la final se aplaudă amândouă. Butonul **🎲 Jocul grupei** e în „Azi la grupă”, în programul
+  săptămânii și în „Anul grupei”, iar în „Arată copiilor” e **🎲 Jocul zilei** (articolul `gradinita-jocul-grupei`).
 - **💡 Idei de activități (grădinița)**: fiecare activitate arată cele 1–3 **domenii de dezvoltare** din curriculum (A–E) și
   se poate filtra după ele; „🧭 Tot anul dintr-o privire” are și tabelul A–E. Banca are 66 de activități noi: câte una pe
   fiecare centru (joc de rol, bibliotecă, știință, arte, construcții, nisip și apă) și câte 5 de dezvoltare personală
