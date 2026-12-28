@@ -17,6 +17,13 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 137,
+    puncte: [
+      '🧸 **Grădinița-structură**: când directorul, secretariatul sau contabilitatea școlii deschid biroul școlii din portalul grădiniței, meniul din stânga rămâne cel al grădiniței. Nu mai ajungeți în meniul mare al școlii și vă întoarceți la grădiniță dintr-un clic.',
+      'Restul noutăților sunt pentru grădinițe: portalul lor are acum meniul în stânga, ca platforma școlii, iar educatoarele au planificarea anului, echipa grupei și un ecran „Arată copiilor”.',
+    ],
+  },
+  {
     versiune: 136,
     puncte: [
       'În aplicația școlii nu s-a schimbat nimic. Versiunea aduce material pentru grădinițe: un program pe 13 săptămâni pentru educatoare și „Ideea zilei” pentru acasă, la copiii de 3–6 ani.',

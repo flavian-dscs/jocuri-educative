@@ -231,7 +231,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
-### v137 (nepublicată încă)
+### v137 (publicată pe 28.12.2026)
 - **🧸 Portalul grădiniței arată ca platforma școlii** (cerut de Flavian pe 28.12: „același UI UX și într-o parte și în
   alta”). Meniul e în stânga, cu sigla, numele grădiniței, paginile (prima pagină, grupele, meniul săptămânii, programul
   pe 13 săptămâni, ideile, grupele și educatoarele, personalul, porțiile, hrana) și grupurile **🗂️ Biroul grădiniței** și
