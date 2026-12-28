@@ -14,6 +14,25 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
+## 🧸 Grădinița, 28.12.2026: ce a cerut Flavian după ce a văzut grădinița demo
+- [x] **Același UI ca platforma școlii** („nu poți să-mi faci cu totul alt UI UX”): meniul în stânga, cu grupurile Biroul și
+  Contabilitate; tema mov rămâne (i-a plăcut tema aleasă, nu „doar mov”). Și la after-school. v137.
+- [x] **Rămânem la grădiniță**: din grădinița-structură, „Biroul școlii coordonatoare” se deschide cu meniul grădiniței, nu
+  cu meniul mare al școlii; în panoul platformei, „Deschide portalul…” după tipul organizației (grădiniță / after-school / școală).
+  Un agent verifică toate drumurile din portal, pe roluri (raportul vine în sesiune).
+- [x] **Echipa grupei**: mai multe educatoare + „Ajutorul grupei” (îngrijitoare, profesor de sprijin, ajutor la grupă), doar
+  nume și rol, fără cont; părinții văd „👥 Echipa grupei”. Termenul oficial: „îngrijitoare în educația timpurie” (personal
+  didactic auxiliar, Legea 198/2023).
+- [ ] **Planificarea anului trasă cu degetul**: săptămânile 1…36 ale grupei, ordinea aleasă de educatoare (trage și lasă),
+  bifat „am făcut”, iar familia vede ce face grupa săptămâna aceasta (corelat cu „📚 Împreună” acasă). Imaginea de ansamblu a
+  curriculumului pe an.
+- [ ] **Tot curriculumul pe an** (36 de săptămâni: Ordinul 3.194/2026 dă 36 de săptămâni de cursuri în 2026–2027, cu
+  „Școala altfel” și „Săptămâna verde” incluse): de la 13 la 36 de săptămâni de material, toate cele 6 teme anuale echilibrate
+  (azi „Ce simțim?” are doar 18 activități), cele 5 domenii experiențiale, plus etichetarea pe cele 5 domenii de dezvoltare
+  (A–E) și pe categoriile de activități (ADE, ALA, ADP). De confirmat de Flavian înainte de lucru (e mult material).
+- [ ] **After-school demo + activități CP–IV**: demo-ul există („🧪 Fă after-school-ul demo” pe /after-school); de propus o
+  bancă de activități pentru after-school, ca „Idei” la grădiniță.
+
 ## 🧸 Grădinița: două produse noi, separate de școală (cerut pe 27.12.2026)
 Flavian: „școala și grădinița sunt 2 entități total diferite… odată ce ți-ai ales un branch, să se încarce branch-ul ăla”.
 Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D în același dosar.

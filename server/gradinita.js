@@ -44,6 +44,13 @@ CREATE TABLE IF NOT EXISTS gr_grupe (
   created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 CREATE INDEX IF NOT EXISTS idx_gr_grupe ON gr_grupe(org_id, activ);
+CREATE TABLE IF NOT EXISTS gr_grupa_ajutor (
+  id       INTEGER PRIMARY KEY,
+  grupa_id INTEGER NOT NULL REFERENCES gr_grupe(id) ON DELETE CASCADE,
+  nume     TEXT NOT NULL,
+  rol      TEXT NOT NULL DEFAULT 'ingrijitoare' CHECK (rol IN ('ingrijitoare','sprijin','ajutor'))
+);
+CREATE INDEX IF NOT EXISTS idx_gr_grupa_ajutor ON gr_grupa_ajutor(grupa_id);
 CREATE TABLE IF NOT EXISTS gr_grupa_educatoare (
   grupa_id INTEGER NOT NULL REFERENCES gr_grupe(id) ON DELETE CASCADE,
   user_id  INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
@@ -224,10 +231,14 @@ const veziAlergii = (user, g, gr) => eConducere(g) || (g.role === 'profesor' && 
 function educatoare(grupaId) {
   return all('SELECT u.id, u.name FROM gr_grupa_educatoare e JOIN users u ON u.id = e.user_id WHERE e.grupa_id = ? ORDER BY u.name', grupaId);
 }
+// 👥 Echipa grupei (Flavian, 28.12): pe lângă educatoare (cu cont), îngrijitoarea (personal didactic auxiliar, Legea 198/2023:
+// „îngrijitoare în educația timpurie”), profesorul de sprijin sau alt ajutor. Doar numele și rolul; nu au cont în portal.
+const ROLURI_AJUTOR = { ingrijitoare: 'Îngrijitoare', sprijin: 'Profesor de sprijin', ajutor: 'Ajutor la grupă' };
+const ajutorGrupei = (grupaId) => all('SELECT nume, rol FROM gr_grupa_ajutor WHERE grupa_id = ? ORDER BY id', grupaId).map((a) => ({ ...a, rol_text: ROLURI_AJUTOR[a.rol] }));
 function grupaOut(x, tip = 'gradinita') {
   const n = one('SELECT COUNT(*) AS n FROM gr_copii WHERE grupa_id = ? AND activ = 1', x.id).n;
-  if (tip === 'after_school') return { id: x.id, nume: x.nume, nivel: x.nivel, nivel_text: 'Grupa after-school', program: x.program, program_text: '', copii: n, educatoare: educatoare(x.id) };
-  return { id: x.id, nume: x.nume, nivel: x.nivel, nivel_text: NIVELURI[x.nivel], program: x.program, program_text: PROGRAME[x.program], copii: n, educatoare: educatoare(x.id) };
+  if (tip === 'after_school') return { id: x.id, nume: x.nume, nivel: x.nivel, nivel_text: 'Grupa after-school', program: x.program, program_text: '', copii: n, educatoare: educatoare(x.id), ajutor: ajutorGrupei(x.id) };
+  return { id: x.id, nume: x.nume, nivel: x.nivel, nivel_text: NIVELURI[x.nivel], program: x.program, program_text: PROGRAME[x.program], copii: n, educatoare: educatoare(x.id), ajutor: ajutorGrupei(x.id) };
 }
 function salveazaGrupa(g, b, id = null) {
   const nume = nume1(b.nume, 60);
@@ -241,6 +252,13 @@ function salveazaGrupa(g, b, id = null) {
     const ok = new Set(all("SELECT user_id FROM org_members WHERE org_id = ? AND active = 1 AND role IN ('profesor','director')", g.id).map((r) => r.user_id));
     run('DELETE FROM gr_grupa_educatoare WHERE grupa_id = ?', id);
     for (const u of b.educatoare.map(Number).filter((u) => ok.has(u)).slice(0, 6)) run('INSERT OR IGNORE INTO gr_grupa_educatoare (grupa_id, user_id) VALUES (?, ?)', id, u);
+  }
+  if (Array.isArray(b.ajutor)) {
+    run('DELETE FROM gr_grupa_ajutor WHERE grupa_id = ?', id);
+    for (const a of b.ajutor.slice(0, 6)) {
+      const n = nume1(a?.nume, 80);
+      if (n) run('INSERT INTO gr_grupa_ajutor (grupa_id, nume, rol) VALUES (?, ?, ?)', id, n, ROLURI_AJUTOR[a.rol] ? a.rol : 'ingrijitoare');
+    }
   }
   return grupaOut(one('SELECT * FROM gr_grupe WHERE id = ?', id), g.tip);
 }
@@ -510,6 +528,7 @@ function paginaParinte(c) {
   const p = all('SELECT zi, prezent FROM gr_prezenta WHERE copil_id = ? AND zi >= ? ORDER BY zi', c.id, de);
   return {
     copil: { prenume: c.prenume, grupa: c.grupa_nume || '', gradinita: c.gradinita },
+    echipa: c.grupa_id ? { educatoare: educatoare(c.grupa_id).map((e) => e.name), ajutor: ajutorGrupei(c.grupa_id) } : null, // 👥 cine lucrează cu copilul
     anunturi: anunturiCopil(c),
     cereri: all('SELECT * FROM gr_cereri WHERE copil_id = ? ORDER BY id DESC LIMIT 30', c.id).map(cerereOut),
     meniu: meniuSaptamana(c.org_id, undefined, c.tip),
@@ -520,7 +539,7 @@ function paginaParinte(c) {
 }
 
 module.exports = {
-  ETICHETA_ROL, TIPURI_ORG, ETICHETE, BAZA, CLASE, eticheta, textAS, tipValid, clasaValida, clasaDinText, NIVELURI, PROGRAME, ALERGENI, MESE, MOTIVE, TIPURI, STARI, ZILE_AVIZ,
+  ETICHETA_ROL, ROLURI_AJUTOR, TIPURI_ORG, ETICHETE, BAZA, CLASE, eticheta, textAS, tipValid, clasaValida, clasaDinText, NIVELURI, PROGRAME, ALERGENI, MESE, MOTIVE, TIPURI, STARI, ZILE_AVIZ,
   azi, eData, ziPlus, luniDin, curat, nume1, tokenNou, listaAlergeni,
   gradiniteleMele, accesGradinita, eConducere, eAdmin, grupeleVazute, grupa, veziAlergii, grupaOut, salveazaGrupa,
   copilOut, copiiGrupei, copilDinGrupa, adaugaCopil, varstaValida, citesteImport,

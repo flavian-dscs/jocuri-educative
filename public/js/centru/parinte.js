@@ -33,6 +33,7 @@ export async function parinte(app, cod) {
     h('header', { class: 'g-bara' }, h('span', { class: 'g-logo' }, tx('🧸 '), h('b', {}, copil.gradinita)), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-muted' }, copil.grupa)),
     h('main', { class: 'g-pagina' },
       h('div', { class: 'g-titlu' }, h('h1', {}, `Bună ziua! Pagina lui ${copil.prenume}`), h('p', { class: 'g-muted' }, tx(`În ultimele 30 de zile: ${d.prezenta.prezente} zile la grădiniță${d.prezenta.absente ? `, ${d.prezenta.absente} ${d.prezenta.absente === 1 ? 'zi' : 'zile'} absent` : ''}.`))),
+      echipa(d),
       preluare(d),
       teme(d),
       seara(d, cod),
@@ -164,4 +165,13 @@ function meniu(d) {
       h('h3', {}, data(z.zi)),
       ...z.mese.filter((m) => m.fel).map((m) => h('div', { class: 'g-masa' }, h('span', { class: 'g-mic' }, m.masa_text), h('span', {}, m.fel), m.alergeni.length ? h('span', { class: 'g-mic' }, '⚠️ ' + m.alergeni.map((a) => al[a]).join(', ')) : null))))) : h('p', { class: 'g-muted' }, 'Meniul acestei săptămâni nu e trecut încă.'),
     h('p', { class: 'g-mic' }, tx('Copilul are o alergie? Spuneți-i educatoarei (sau scrieți-i aici, la „Alt mesaj”): o trece în fișa copilului, pe care o văd doar educatoarea și directorul.')));
+}
+
+/** 👥 Echipa grupei: educatoarele și ajutorul (îngrijitoarea, profesorul de sprijin), ca familia să știe cine e cu copilul. */
+function echipa(d) {
+  const e = d.echipa;
+  if (!e || (!e.educatoare.length && !e.ajutor.length)) return null;
+  const oameni = [...e.educatoare.map((n) => [n, tx('Educatoare')]), ...e.ajutor.map((a) => [a.nume, tx(a.rol_text)])];
+  return card(tx(`👥 Echipa grupei (${oameni.length} ${oameni.length === 1 ? 'persoană' : 'persoane'})`),
+    h('ul', { class: 'g-echipa' }, ...oameni.map(([n, r]) => h('li', {}, h('b', {}, n), h('span', { class: 'g-mic' }, ` · ${r}`)))));
 }

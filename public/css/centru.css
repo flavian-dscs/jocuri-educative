@@ -247,3 +247,13 @@ details.g-card[open] > summary { margin-bottom: 8px; }
   .g-meniu-telefon { display: inline-flex; }
   .g-bara-sus { padding: 12px 14px 0; }
 }
+
+/* 👥 Echipa grupei: ajutorul grupei în formular, echipa pe pagina părinților */
+.g-ajutor { display: grid; gap: 8px; }
+.g-ajutor-rand { align-items: end; }
+.g-echipa { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+.g-ajutor-zona { display: grid; gap: 8px; justify-items: start; min-width: 0; grid-column: 1 / -1; }
+.g-bife > .g-mic { grid-column: 1 / -1; }
+.g-ajutor-zona .g-ajutor { width: 100%; }
+.g-ajutor-rand { grid-template-columns: 2fr 1.4fr auto; }
+@media (max-width: 600px) { .g-ajutor-rand { grid-template-columns: 1fr; } }

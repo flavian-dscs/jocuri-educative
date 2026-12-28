@@ -239,6 +239,15 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   telefon se deschide cu **☰ Meniu**. Rămâne tema mov a portalului; pe paginile biroului, meniul din stânga e același și
   tot mov. La after-school, același meniu. Manualul: articolele grădiniței și ale after-school-ului spun „în meniul din
   stânga” în loc de „pe prima pagină”.
+- **👥 Echipa grupei** (Flavian, 28.12: „să-și facă echipa completă”). La **🧩 Grupele și educatoarele**, pe lângă
+  educatoare (se pot bifa două sau mai multe), „Ajutorul grupei”: îngrijitoarea (personal didactic auxiliar în educația
+  timpurie, Legea 198/2023), profesorul de sprijin sau alt ajutor, doar cu numele și rolul, fără cont. Părinții văd pe
+  pagina lor „👥 Echipa grupei”; echipa apare și pe cardul grupei de pe prima pagină. Grădinița demo are îngrijitoare la
+  fiecare grupă și un profesor de sprijin la grupa mijlocie.
+- **Fiecare organizație își deschide portalul ei** (Flavian, 28.12). În panoul platformei, la o grădiniță butonul e
+  **🧸 Deschide portalul grădiniței**, la un after-school **🎒 Deschide portalul after-school-ului**, la o școală
+  **🏫 Deschide portalul școlii**. La o grădiniță-structură, **🗂️ Biroul școlii coordonatoare** se deschide cu meniul
+  grădiniței (mov), nu cu meniul mare al școlii: omul rămâne la grădinița la care lucrează.
 
 ### v136 (publicată pe 28.12.2026)
 - **📅 Material pentru 3 luni de pilot în grădiniță** (cerut de Flavian pe 27.12: „material pentru 3 luni, ca să o pot da

@@ -74,6 +74,12 @@ test('portalul grădiniței: grupe, copii, prezență, comunicare, meniu, alergi
     assert.equal(r.status, 201);
     const gid = r.body.grupa.id;
     assert.equal(r.body.grupa.educatoare[0].id, ed1);
+    // 👥 echipa grupei: ajutorul (îngrijitoarea, profesorul de sprijin), doar nume și rol; rol necunoscut → îngrijitoare
+    r = await dir('PUT', `/api/gradinita/${orgId}/grupe/${gid}`, { nume: 'Grupa mică Buburuzele', nivel: 'mica', program: 'prelungit', educatoare: [ed1], ajutor: [{ nume: 'Doina Rusu', rol: 'ingrijitoare' }, { nume: 'Andrei Vlad', rol: 'sprijin' }, { nume: 'X', rol: 'altceva' }, { nume: '  ' }] });
+    assert.equal(r.status, 200);
+    assert.deepEqual(r.body.grupa.ajutor.map((a) => [a.nume, a.rol]), [['Doina Rusu', 'ingrijitoare'], ['Andrei Vlad', 'sprijin'], ['X', 'ingrijitoare']]);
+    r = await dir('PUT', `/api/gradinita/${orgId}/grupe/${gid}`, { nume: 'Grupa mică Buburuzele', nivel: 'mica', program: 'prelungit', educatoare: [ed1], ajutor: [{ nume: 'Doina Rusu', rol: 'ingrijitoare' }, { nume: 'Andrei Vlad', rol: 'sprijin' }] });
+    assert.equal(r.body.grupa.ajutor.length, 2);
     const gid2 = (await sec('POST', `/api/gradinita/${orgId}/grupe`, { nume: 'Grupa mare', nivel: 'mare' })).body.grupa.id;
     assert.equal((await e1('GET', `/api/gradinita/${orgId}`)).body.grupe.length, 1, 'educatoarea își vede doar grupa ei');
     assert.equal((await e2('GET', `/api/gradinita/${orgId}/grupe/${gid}`)).status, 403);
@@ -144,6 +150,8 @@ test('portalul grădiniței: grupe, copii, prezență, comunicare, meniu, alergi
     const tokenAna = ana.link.split('/').pop();
     const p = sesiune();
     r = await p('GET', `/api/gradinita/p/${tokenAna}`);
+    assert.deepEqual(r.body.echipa, { educatoare: [r.body.echipa.educatoare[0]], ajutor: [{ nume: 'Doina Rusu', rol: 'ingrijitoare', rol_text: 'Îngrijitoare' }, { nume: 'Andrei Vlad', rol: 'sprijin', rol_text: 'Profesor de sprijin' }] }, 'părintele vede echipa grupei');
+    assert.equal(r.body.echipa.educatoare.length, 1);
     assert.equal(r.status, 200);
     assert.equal(r.body.copil.prenume, 'Ana');
     assert.equal(r.body.anunturi.length, 2);
