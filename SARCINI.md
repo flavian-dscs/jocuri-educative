@@ -87,6 +87,10 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   televizoare foarte vechi.
 - [ ] **Analiza pieței (Flavian 28.12)**: aplicațiile din România și din străinătate pentru grădinițe, after-school și jocuri
   3–6 ani; lista de ce putem dezvolta în plus, apoi dezvoltăm în paralel. În lucru: 3 analize (agenți).
+- [x] **🎪 Joacă la Acasă 3–6 ani** (din analiza pieței, propunerile #4–#9, v138): 7 jocuri originale fără voce nouă: puzzle
+  (și din pictura copilului), umbre, perechi cu sunet, orchestra cu „ecoul”, Mișcă-te ca…, Statuile (🖥️ pe proiector), Misiuni
+  prin casă (timpul de căutat nu intră în minute). Hotărâri mele, de confirmat: o singură căsuță nouă (🎪) în loc de 7 pe ecranul
+  principal; jocurile nu intră (încă) în drumul zilei; în portalul grădiniței, Mișcă-te ca… și Statuile încă nu au buton.
 - [ ] **Jocurile clasei acasă**: Flavian nu găsește acasă cele 19 jocuri pentru școlari; le facem ușor de găsit (copil + părinte).
 - [ ] **Orașul mai mare și mai viu** (un copil de clasa I s-a plictisit: „harta e prea mică”) și **Lumea Cuburilor mai
   interactivă** (i-a plăcut mult, dar s-a plictisit): cartiere noi, misiuni, provocări de construit.

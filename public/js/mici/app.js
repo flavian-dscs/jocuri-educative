@@ -6,7 +6,8 @@
 //   👂 repetă ce a spus Kooli; 🔒 (ținut apăsat 3 secunde, apoi PIN-ul) duce la părinte;
 // - ☀️ soarele coboară pe cer cât se folosesc minutele zilei; la final, activitatea începută se termină,
 //   apoi soarele apune: „Gata! La revedere!” (un ritual, nu o tăiere bruscă);
-// - ▶ drumul zilei (poveste → joc → animale → pictură) și, dacă părintele lasă joaca liberă, cele 5 căsuțe;
+// - ▶ drumul zilei (poveste → joc → animale → pictură) și, dacă părintele lasă joaca liberă, cele 6 căsuțe
+//   (🎪 Joacă are 7 jocuri: puzzle, umbre, perechi, orchestra, mișcare, statuile, misiuni prin casă; joaca.js);
 // - 🌙 povestea de noapte (doar sunet), după regulile de pe server.
 // Fără bănuți, magazin, clasamente, chat sau reclame: oferta Premium o vede doar părintele, în setări.
 import { h } from '../ui.js';
@@ -63,8 +64,9 @@ function pagina(...copii) {
   opreste();
   urechea = null;
   laTimpGata = null;
-  document.body.classList.remove('m-noapte');
+  document.body.classList.remove('m-noapte', 'm-proiector');
   document.body.style.removeProperty('--m-intuneric');
+  if (document.fullscreenElement) document.exitFullscreen?.()?.catch?.(() => {}); // 🖥️ „pe proiector” se termină cu ecranul
   app.replaceChildren(h('main', { class: 'm-pagina' }, ...copii));
 }
 const faraInternet = (reia) => pagina(h('div', { class: 'm-card' }, h('div', { class: 'm-mare' }, '📡'), h('button', { class: 'm-btn mare', type: 'button', 'aria-label': 'Încearcă din nou', onclick: reia }, '🔄')));
@@ -116,6 +118,7 @@ const CASUTE = [
   ['numaram', '🔢', 'Numărăm'],
   ['animale', '🐾', 'Animale'],
   ['colorez', '🎨', 'Colorăm'],
+  ['joaca', '🎪', 'Joacă'],
 ];
 
 function acasa(prima = false) {
@@ -155,6 +158,8 @@ function activitate(construieste) {
   construieste(loc, {
     copil: COPIL.id, varsta: COPIL.varsta || STARE.varsta || 5, api, maiPoate, bucurie,
     urechea: (f) => (urechea = f), laTimpGata: (f) => (laTimpGata = f),
+    // 🔍 Misiuni prin casă: cât timp copilul caută prin casă, minutele zilei nu curg (pulsul nu numără)
+    pauzaMinute: (da) => (inActivitate = !da),
   });
 }
 
@@ -179,6 +184,10 @@ async function deschide(id, laFinal = () => acasa()) {
   if (id === 'colorez') {
     const { colorezEcran } = await import('./colorez.js');
     return activitate((loc, o) => colorezEcran(loc, { ...o, laFinal }));
+  }
+  if (id === 'joaca') {
+    const { joacaEcran } = await import('./joaca.js');
+    return activitate((loc, o) => joacaEcran(loc, { ...o, laFinal }));
   }
 }
 
@@ -325,7 +334,7 @@ async function setariParinte(mesaj = null) {
       s.premium ? null : h('p', { class: 'm-mic' }, '15 și 20 de minute pe zi sunt în Premium.')),
     h('section', { class: 'm-set' },
       h('h2', {}, 'Joaca liberă'),
-      comutator('joaca_libera', s.setari.joaca_libera, `${nume} poate alege singur(ă) căsuțele: Povești, Gândesc, Numărăm, Animale, Colorăm.`),
+      comutator('joaca_libera', s.setari.joaca_libera, `${nume} poate alege singur(ă) căsuțele: Povești, Gândesc, Numărăm, Animale, Colorăm și Joacă (puzzle, umbre, perechi, orchestra, jocuri de mișcare și misiuni prin casă).`),
       h('p', { class: 'm-mic' }, 'Dacă o opriți, rămâne doar drumul zilei: o poveste, un joc, animalele și o pictură, în această ordine.')),
     h('section', { class: 'm-set' },
       h('h2', {}, '🌙 Povestea de noapte'),
