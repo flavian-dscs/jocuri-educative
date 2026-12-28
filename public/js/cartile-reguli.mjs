@@ -1,4 +1,4 @@
-// 🃏 Cărțile lui Kooli: regulile celor trei jocuri (Războiul cu socoteli, Macao, Șeptică), aceleași în aplicație și
+// 🃏 Cărțile lui Kooli: regulile celor patru jocuri (Războiul cu socoteli, Macao, Șeptică, Patru culori), aceleași în aplicație și
 // pe server. Partida pornește dintr-un număr (seed) dat de server; amestecul cărților și mutările personajelor sunt
 // deterministe, așa că serverul poate rejuca partida de la început, din mutările copilului, ca la șah.
 // O carte e un text: rangul + culoarea, de ex. '10i' (10 de inimă roșie), 'Ar' (As de romb), 'Qt' (Damă de treflă).
@@ -42,6 +42,7 @@ export const JOCURI = {
   razboi: { id: 'razboi', nume: 'Războiul cu socoteli', icon: '⚔️', scurt: 'Cine are cartea mai mare? Compari, aduni sau înmulțești.' },
   macao: { id: 'macao', nume: 'Macao', icon: '🎴', scurt: 'Pui carte peste carte: aceeași culoare sau același număr. Cine scapă primul de cărți câștigă.' },
   septica: { id: 'septica', nume: 'Șeptică', icon: '7️⃣', scurt: 'Tai cu 7 și strângi zecii și așii. Cine adună mai multe puncte câștigă.' },
+  patru: { id: 'patru', nume: 'Patru culori', icon: '🌈', scurt: 'Pui o carte de aceeași culoare sau cu același număr. Cine scapă primul de cărți câștigă.' },
 };
 export const JUCATORI = ['Kooli', 'Bipo', 'Sclipi']; // personajele care joacă alături de copil (în ordine)
 export const MAX_MUTARI = 600;
@@ -376,10 +377,207 @@ export function septicaAI(st) {
   return { t: 'pune', c: ieftine(alte.length ? alte : mana)[0] };
 }
 
+// ================================================================== 🌈 Patru culori
+// Jocul nostru cu cărți colorate (pachetul lui Kooli, nu cel al unui joc din magazin). 2–4 jucători (copilul e 0).
+// Cărțile: patru culori (roșu, galben, verde, albastru), fiecare cu un semn (● ★ ▲ ■, ca să le deosebească și cine
+// nu vede bine culorile) și numere. Pui o carte de aceeași culoare SAU cu același număr (sau semn) cu cea de jos.
+//  - pachetul „Pentru cei mici” (grădiniță, clasa pregătitoare): doar numere de la 0 la 5, fără cărți cu semne
+//    (44 de cărți, câte 5 în mână). Kooli întreabă din două în două ture ce culoare / ce număr are cartea de jos.
+//  - pachetul „Pentru școlari”: numere de la 0 la 9 și cărțile cu semne (108 cărți, câte 7 în mână):
+//    S = Stai o tură (următorul sare peste rând), R = Schimbă sensul (în doi, e ca Stai o tură),
+//    D = Ia două (următorul ia 2 și pierde rândul; se adună dacă pune și el Ia două sau Ia patru),
+//    cărțile curcubeu (culoarea 'x'): C = Schimbă culoarea, P = Ia patru (alegi culoarea și următorul ia 4).
+// Când îți rămâne o singură carte strigi „Ultima carte!”; dacă uiți, iei 2. Cine rămâne primul fără cărți câștigă.
+// La final copilul numără: cei mici câte cărți au rămas, școlarii punctele lor (numerele cât scrie pe ele, cărțile
+// cu semne 10, cele curcubeu 20) — în mâna lui Kooli dacă a câștigat copilul, altfel în mâna lui.
+// O carte e un text: valoarea + culoarea, de ex. '7r' (7 roșu), 'Dv' (Ia două verde), 'Cx' (Schimbă culoarea).
+export const PATRU_CULORI = {
+  r: { nume: 'roșu', semn: '●' },
+  g: { nume: 'galben', semn: '★' },
+  v: { nume: 'verde', semn: '▲' },
+  a: { nume: 'albastru', semn: '■' },
+};
+export const PATRU_ORDINE = ['r', 'g', 'v', 'a'];
+export const PATRU_FELURI = {
+  mici: { nume: 'Pentru cei mici', icon: '🧸', pentru: 'grădiniță (5–6 ani) și clasa pregătitoare', numere: 5, carti: 5, semne: false },
+  scoala: { nume: 'Pentru școlari', icon: '🎒', pentru: 'clasele I–IV', numere: 9, carti: 7, semne: true },
+};
+export const PATRU_SEMNE = { S: 'Stai o tură', R: 'Schimbă sensul', D: 'Ia două', C: 'Schimbă culoarea', P: 'Ia patru' };
+export const PATRU_UITAT = 2;
+export const patruFelPentru = (clasa) => (clasa <= 0 ? 'mici' : 'scoala');
+export const pVal = (c) => c.slice(0, -1);
+export const pCul = (c) => c.slice(-1);
+export const esteCurcubeu = (c) => pCul(c) === 'x';
+export const patruNume = (c) => (esteCurcubeu(c) ? `„${PATRU_SEMNE[pVal(c)]}”` : `${PATRU_SEMNE[pVal(c)] ? `„${PATRU_SEMNE[pVal(c)]}”` : pVal(c)} ${PATRU_CULORI[pCul(c)].nume}`);
+/** Punctele unei cărți rămase în mână la final. */
+export const patruPuncte = (c) => (esteCurcubeu(c) ? 20 : PATRU_SEMNE[pVal(c)] ? 10 : Number(pVal(c)));
+
+/** Pachetul: la fiecare culoare un 0 și câte două din celelalte (numere și semne), plus cărțile curcubeu. */
+export function patruPachet(fel = 'scoala') {
+  const f = PATRU_FELURI[fel];
+  if (!f) throw new Error('pachet necunoscut');
+  const p = [];
+  for (const k of PATRU_ORDINE) {
+    p.push(`0${k}`);
+    for (let x = 1; x <= f.numere; x++) p.push(`${x}${k}`, `${x}${k}`);
+    if (f.semne) for (const s of ['S', 'R', 'D']) p.push(`${s}${k}`, `${s}${k}`);
+  }
+  if (f.semne) for (let x = 0; x < 4; x++) p.push('Cx', 'Px');
+  return p;
+}
+export function patruNou(seed, jucatori = 2, nivel = 'usor', fel = 'scoala') {
+  const n = Math.max(2, Math.min(4, Math.floor(jucatori) || 2));
+  const f = PATRU_FELURI[fel] ? fel : 'scoala';
+  const r = rng(seed);
+  let p = amesteca(patruPachet(f), r);
+  const k0 = PATRU_FELURI[f].carti;
+  const maini = [];
+  for (let i = 0; i < n; i++) maini.push(p.slice(i * k0, (i + 1) * k0));
+  p = p.slice(n * k0);
+  // prima carte de jos e un număr: cele cu semne trec sub teanc
+  const k = p.findIndex((c) => /^\d$/.test(pVal(c)));
+  const jos = [p[k]];
+  p = [...p.slice(0, k), ...p.slice(k + 1)];
+  return { joc: 'patru', n, nivel, fel: f, seed, pas: 0, maini, talon: p, jos, cul: null, penal: 0, dir: 1, rand: 0, tura0: 0, gata: false, castigator: null, corecte: 0, intrebari: 0, ultima: null };
+}
+export const patruSus = (st) => st.jos[st.jos.length - 1];
+export const patruCuloare = (st) => st.cul || pCul(patruSus(st));
+/** Se poate pune cartea c acum? */
+export function patruMerge(st, c) {
+  const v = pVal(c);
+  if (st.penal > 0) return v === 'D' || v === 'P';
+  if (esteCurcubeu(c)) return true;
+  return pCul(c) === patruCuloare(st) || v === pVal(patruSus(st));
+}
+/** Următorul jucător, în sensul jocului. */
+export const patruUrm = (st, i = st.rand) => (i + st.dir + st.n) % st.n;
+/** La cei mici, din două în două ture ale copilului, Kooli întreabă ce culoare sau ce număr are cartea de jos. */
+export function patruIntrebare(st) {
+  if (st.fel !== 'mici' || st.rand !== 0 || st.gata || st.tura0 % 2) return null;
+  return (st.tura0 / 2) % 2 === 0 ? { fel: 'culoare', corect: patruCuloare(st) } : { fel: 'numar', corect: pVal(patruSus(st)) };
+}
+function patruTrage(st, i, k) {
+  for (let x = 0; x < k; x++) {
+    if (!st.talon.length) {
+      const sus = st.jos.pop();
+      st.talon = amesteca(st.jos, rng((st.seed ^ (st.pas * 7919)) >>> 0));
+      st.jos = [sus];
+    }
+    if (!st.talon.length) return;
+    st.maini[i].push(st.talon.shift());
+  }
+}
+/**
+ * O mutare a jucătorului de la rând (q = răspunsul copilului la întrebarea celor mici, dacă e una):
+ *  { t: 'pune', c, cul?, strig? } — pune cartea c (cul = culoarea aleasă la cărțile curcubeu; strig = „Ultima carte!”);
+ *  { t: 'trage' }                 — ia o carte din teanc (și trece rândul);
+ *  { t: 'ia', r? }                — ia cărțile de luat (r = câte a spus copilul că ia) și pierde rândul.
+ */
+export function patruMuta(st, m) {
+  if (st.gata) throw new Error('Partida s-a terminat.');
+  const i = st.rand;
+  const mana = st.maini[i];
+  // întâi verificăm mutarea, ca o mutare greșită să nu schimbe nimic
+  if (m?.t === 'pune') {
+    if (mana.indexOf(m.c) < 0 || !patruMerge(st, m.c)) throw new Error('Cartea nu se poate pune.');
+    if (esteCurcubeu(m.c) && !PATRU_CULORI[m.cul]) throw new Error('Alege culoarea.');
+  } else if (m?.t === 'ia') {
+    if (st.penal <= 0) throw new Error('Nu ai cărți de luat.');
+  } else if (m?.t === 'trage') {
+    if (st.penal > 0) throw new Error('Întâi ia cărțile.');
+  } else throw new Error('Mutare necunoscută.');
+  const q = i === 0 ? patruIntrebare(st) : null;
+  st.pas++;
+  st.ultima = { i, t: m.t };
+  if (q) {
+    st.intrebari++;
+    const bine = String(m.q) === q.corect;
+    if (bine) st.corecte++;
+    st.ultima.intrebare = { ...q, raspuns: m.q, bine };
+  }
+  if (i === 0) st.tura0++;
+  if (m.t === 'pune') {
+    mana.splice(mana.indexOf(m.c), 1);
+    st.jos.push(m.c);
+    st.ultima.c = m.c;
+    st.cul = esteCurcubeu(m.c) ? m.cul : null;
+    if (st.cul) st.ultima.cul = m.cul;
+    const v = pVal(m.c);
+    if (v === 'D') st.penal += 2;
+    if (v === 'P') st.penal += 4;
+    if (v === 'R') (st.dir = -st.dir), (st.ultima.sens = true);
+    if (!mana.length) {
+      st.gata = true;
+      st.castigator = i;
+      return st;
+    }
+    if (mana.length === 1) {
+      st.ultima.strig = !!m.strig;
+      if (!m.strig) patruTrage(st, i, PATRU_UITAT), (st.ultima.uitat = true);
+    }
+    const sare = v === 'S' || (v === 'R' && st.n === 2);
+    if (sare) st.ultima.sare = patruUrm(st, i);
+    st.rand = sare ? patruUrm(st, patruUrm(st, i)) : patruUrm(st, i);
+    return st;
+  }
+  if (m.t === 'ia') {
+    if (i === 0) {
+      st.intrebari++;
+      if (Number(m.r) === st.penal) st.corecte++;
+      st.ultima.raspuns = Number(m.r);
+    }
+    st.ultima.k = st.penal;
+    patruTrage(st, i, st.penal);
+    st.penal = 0;
+    st.rand = patruUrm(st, i);
+    return st;
+  }
+  patruTrage(st, i, 1);
+  st.rand = patruUrm(st, i);
+  return st;
+}
+/** Mutarea unui personaj: la „ușor” prima carte bună, la „isteț” cu socoteală (păstrează cărțile curcubeu). */
+export function patruAI(st) {
+  const i = st.rand;
+  const mana = st.maini[i];
+  const bune = mana.filter((c) => patruMerge(st, c));
+  const cuStrig = (m) => (mana.length === 2 ? { ...m, strig: true } : m);
+  const culoareaMea = () => {
+    const f = {};
+    for (const c of mana) if (!esteCurcubeu(c)) f[pCul(c)] = (f[pCul(c)] || 0) + 1;
+    return PATRU_ORDINE.slice().sort((a, b) => (f[b] || 0) - (f[a] || 0))[0];
+  };
+  const pune = (c) => cuStrig({ t: 'pune', c, ...(esteCurcubeu(c) ? { cul: culoareaMea() } : {}) });
+  if (st.penal > 0) {
+    if (!bune.length) return { t: 'ia', r: st.penal };
+    return pune(st.nivel === 'istet' ? bune.find((c) => pVal(c) === 'D') || bune[0] : bune[0]);
+  }
+  if (!bune.length) return { t: 'trage' };
+  let c = bune[0];
+  if (st.nivel === 'istet') {
+    const urmMana = st.maini[patruUrm(st, i)].length;
+    const scor = (x) => {
+      if (esteCurcubeu(x)) return urmMana <= 2 && pVal(x) === 'P' ? 8 : -5; // păstrează-le pentru la nevoie
+      let s = mana.filter((y) => pCul(y) === pCul(x)).length;
+      if (PATRU_SEMNE[pVal(x)] && urmMana <= 2) s += 6; // vecinul e aproape să termine
+      return s;
+    };
+    c = bune.slice().sort((a, b) => scor(b) - scor(a))[0];
+  }
+  return pune(c);
+}
+/** Ce numără copilul la final: cărțile (cei mici) sau punctele (școlarii) din mâna lui Kooli, dacă a câștigat, altfel din mâna lui. */
+export function patruNumarare(st) {
+  if (!st.gata) return null;
+  const cui = st.castigator === 0 ? 1 : 0;
+  const carti = st.maini[cui].slice();
+  return { cui, fel: st.fel === 'mici' ? 'carti' : 'puncte', carti, valoare: st.fel === 'mici' ? carti.length : carti.reduce((s, c) => s + patruPuncte(c), 0) };
+}
+
 // ================================================================== rejucarea (pe server și în teste)
 /**
  * Rejoacă o partidă din mutările copilului; mutările personajelor le calculează singur.
- * opt: razboi { mod }, macao { jucatori, nivel }, septica { nivel }. Întoarce starea de la final.
+ * opt: razboi { mod }, macao { jucatori, nivel }, septica { nivel }, patru { jucatori, nivel, fel }. Întoarce starea de la final.
  */
 export function rejoaca(joc, seed, opt, mutari) {
   if (!Array.isArray(mutari) || mutari.length > MAX_MUTARI) throw new Error('Partida lipsește.');
@@ -407,6 +605,17 @@ export function rejoaca(joc, seed, opt, mutari) {
         if (k >= mutari.length) break;
         septicaMuta(st, mutari[k++]);
       } else septicaMuta(st, septicaAI(st));
+    }
+    if (k < mutari.length) throw new Error('Prea multe mutări.');
+    return st;
+  }
+  if (joc === 'patru') {
+    const st = patruNou(seed, opt.jucatori, opt.nivel, opt.fel);
+    for (let pasi = 0; !st.gata && pasi < MAX_MUTARI * 4; pasi++) {
+      if (st.rand === 0) {
+        if (k >= mutari.length) break;
+        patruMuta(st, mutari[k++]);
+      } else patruMuta(st, patruAI(st));
     }
     if (k < mutari.length) throw new Error('Prea multe mutări.');
     return st;

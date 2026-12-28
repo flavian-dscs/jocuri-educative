@@ -180,6 +180,8 @@ const JOCURI = [
   ['lume-500', 'lume', '🏰', '500 de cuburi', 'ai construit cu 500 de cuburi', (id) => n('SELECT puse AS n FROM lumi WHERE student_id = ?', id), 500],
   ['mina-aur', 'lume', '🥇', 'Primul aur', 'ai săpat primul aur în mină (10 răspunsuri bune)', (id) => n('SELECT mina_tot AS n FROM lumi WHERE student_id = ?', id), 10],
   ['mina-diamant', 'lume', '💎', 'Primul diamant', 'ai săpat primul diamant în mină (20 de răspunsuri bune)', (id) => n('SELECT mina_tot AS n FROM lumi WHERE student_id = ?', id), 20],
+  ['lume-provocare', 'lume', '📜', 'Primul plan', 'ai construit prima provocare din Lumea Cuburilor', (id) => n('SELECT (SELECT COUNT(*) FROM json_each(provocari)) AS n FROM lumi WHERE student_id = ?', id), 1],
+  ['lume-provocari-5', 'lume', '🏗️', 'Meșter constructor', 'ai construit 5 provocări din Lumea Cuburilor', (id) => n('SELECT (SELECT COUNT(*) FROM json_each(provocari)) AS n FROM lumi WHERE student_id = ?', id), 5],
   ['animal-primul', 'animale', '🐣', 'Primul animăluț', 'ai clocit primul animăluț', animale, 1],
   ['animal-mare', 'animale', '🦁', 'Animăluț crescut mare', 'ai crescut un animăluț până la ultima etapă', (id) => n('SELECT COUNT(*) AS n FROM animale WHERE student_id = ? AND xp >= ?', id, require('./animale').PRAG[2]), 1],
   ['animale-5', 'animale', '🐾', '5 animăluțe', 'ai 5 animăluțe', animale, 5],
@@ -241,11 +243,19 @@ const JOCURI = [
   ['culori-luna', 'culori', '🌙', 'Curat și pe Lună', 'ai curățat toate valurile din Baza de pe Lună', (id) => n("SELECT val_max AS n FROM culori_lumi WHERE student_id = ? AND lume = 'luna'", id), 10],
   // 🃏 Cărțile lui Kooli
   ['cartile-prima', 'cartile', '🃏', 'Prima partidă de cărți', 'ai jucat prima partidă cu Kooli', (id) => n('SELECT SUM(jucate) AS n FROM cartile_stare WHERE student_id = ?', id), 1],
-  ['cartile-reguli', 'cartile', '📜', 'Știu regulile', 'ai învățat regulile tuturor celor 3 jocuri de cărți', (id) => n('SELECT COUNT(*) AS n FROM cartile_stare WHERE student_id = ? AND reguli = 1', id), 3],
+  ['cartile-reguli', 'cartile', '📜', 'Știu regulile', 'ai învățat regulile tuturor celor 4 jocuri de cărți', (id) => n('SELECT COUNT(*) AS n FROM cartile_stare WHERE student_id = ? AND reguli = 1', id), 4],
   ['cartile-socoteli', 'cartile', '🧮', 'Socotitorul cărților', 'ai spus corect de 50 de ori cine câștigă la Războiul cu socoteli', (id) => n("SELECT bune AS n FROM cartile_stare WHERE student_id = ? AND joc = 'razboi'", id), 50],
   ['cartile-macao', 'cartile', '🎴', 'Macao!', 'ai câștigat o partidă de Macao', (id) => n("SELECT castigate AS n FROM cartile_stare WHERE student_id = ? AND joc = 'macao'", id), 1],
   ['cartile-septica', 'cartile', '7️⃣', 'Maestrul Șepticii', 'ai câștigat o partidă de Șeptică', (id) => n("SELECT castigate AS n FROM cartile_stare WHERE student_id = ? AND joc = 'septica'", id), 1],
+  ['cartile-patru', 'cartile', '🌈', 'Ultima carte!', 'ai câștigat o partidă de Patru culori', (id) => n("SELECT castigate AS n FROM cartile_stare WHERE student_id = ? AND joc = 'patru'", id), 1],
   ['cartile-10', 'cartile', '🏆', '10 partide de cărți', 'ai terminat 10 partide de cărți', (id) => n('SELECT SUM(jucate) AS n FROM cartile_stare WHERE student_id = ?', id), 10],
+  // 🎓 Școala jocurilor lui Kooli: 🁫 Domino
+  ['domino-reguli', 'scoala-jocuri', '📜', 'Știu să joc domino', 'ai învățat cu Kooli cum se joacă domino', (id) => n("SELECT reguli AS n FROM jocuri_scoala_stare WHERE student_id = ? AND joc = 'domino'", id), 1],
+  ['domino-prima', 'scoala-jocuri', '🎲', 'Prima partidă de domino', 'ai terminat prima partidă de domino', (id) => n("SELECT jucate + familie AS n FROM jocuri_scoala_stare WHERE student_id = ? AND joc = 'domino'", id), 1],
+  ['domino-castig', 'scoala-jocuri', '🏆', 'Am câștigat la domino', 'ai câștigat o partidă de domino cu Kooli', (id) => n("SELECT castigate AS n FROM jocuri_scoala_stare WHERE student_id = ? AND joc = 'domino'", id), 1],
+  ['domino-buline', 'scoala-jocuri', '🧮', 'Socotitorul bulinelor', 'ai numărat sau adunat corect bulinele de 20 de ori', (id) => n("SELECT bune AS n FROM jocuri_scoala_stare WHERE student_id = ? AND joc = 'domino'", id), 20],
+  ['domino-familie', 'scoala-jocuri', '👨‍👩‍👧', 'Domino în familie', 'ai jucat domino cu familia', (id) => n("SELECT familie AS n FROM jocuri_scoala_stare WHERE student_id = ? AND joc = 'domino'", id), 1],
+  ['domino-maestru', 'scoala-jocuri', '🥇', 'Maestru la domino', 'l-ai învins pe Kooli isteț la domino', (id) => n(`SELECT COUNT(*) AS n FROM jocuri_scoala_partide WHERE student_id = ? AND joc = 'domino' AND rezultat = 'castig' AND json_extract(opt, '$.nivel') = 'istet'`, id), 1],
   // 🌱 Grădina mea
   ['gradina-prima', 'gradina', '🌱', 'Prima recoltă', 'ai cules prima plantă din grădina ta', (id) => n('SELECT recolte AS n FROM gradina_stare WHERE student_id = ?', id), 1],
   ['gradina-10', 'gradina', '🧺', 'Coșul plin', 'ai cules 10 plante din grădină', (id) => n('SELECT recolte AS n FROM gradina_stare WHERE student_id = ?', id), 10],
@@ -312,7 +322,7 @@ function verificaJocuri(studentId, grupuri = null) {
 const RUTE = {
   meserii: ['meserii'], traseu: ['traseu'], 'trasee-mele': ['traseu', 'trasee-mele'], lume: ['lume'], animale: ['animale'],
   magazin: ['magazin'], desene: ['desene'], duel: ['duel'], 'duel-live': ['duel'], recapitulare: ['recapitulare'],
-  'stiai-azi': ['stiai'], lectie: ['stiai'], muzeu: ['muzeu'], oras: ['oras'], sah: ['sah'], culori: ['culori'], cartile: ['cartile'], gradina: ['gradina'], sporturi: ['sporturi'],
+  'stiai-azi': ['stiai'], lectie: ['stiai'], muzeu: ['muzeu'], oras: ['oras'], sah: ['sah'], culori: ['culori'], cartile: ['cartile'], 'scoala-jocuri': ['scoala-jocuri'], gradina: ['gradina'], sporturi: ['sporturi'],
 };
 const grupRuta = (cale) => RUTE[String(cale || '').split('/').filter(Boolean)[0]] || null;
 

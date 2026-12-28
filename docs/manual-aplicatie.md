@@ -232,6 +232,21 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v138 (nepublicată încă)
+- **🎲 Jocurile clasei** (acasă): toate cele 19 jocuri de la școală, într-un singur loc pe ecranul copilului, cu modurile
+  fiecăruia (singur, cu Kooli, cu familia, cu un prieten) și cu explicația celor care se deschid mai târziu; pentru părinte,
+  **🎲 Jocurile acasă** în Zona părintelui (articolul `familie-jocurile-clasei`).
+- **🎓 Școala jocurilor**: Kooli îi învață pe copii jocuri clasice, ca la șah: „📜 Cum se joacă?”, joc cu Kooli pe 3
+  niveluri, joc cu familia, insignă. Primul joc: **dominoul** (piese până la 4–4 cu număratul punctelor pentru cei mici,
+  setul întreg cu adunarea punctelor pentru școlari). Urmează Moara, Mancala, Pătrățelele, Damele (articolul `familie-scoala-jocuri`).
+- **🌈 Patru culori** în „🃏 Cărțile lui Kooli”: joc de cărți cu culori și numere (pachetul „Pentru cei mici”, 0–5, și
+  „Pentru școlari”, cu Stai o tură, Schimbă sensul, Ia două, Schimbă culoarea, Ia patru), cu „📣 Ultima carte!” și
+  număratul punctelor la final (articolul `familie-cartile`).
+- **🏗️ Lumea Cuburilor**: 11 provocări de construit cu planul transparent pe insulă (turn, căsuță, steag, pod, fluture
+  în oglindă…), animăluțe care se plimbă, ziua și noaptea, comoara zilei, uneltele Înapoi, Linie, Vopsește și Poză,
+  cuburi noi (trambulină, ușă, flori) (articolul `familie-lume-cuburi`).
+- **🏙️ Orașul mai mare**: Drumul mare în jurul fiecărui cartier, cu poduri, tunel, rampe, tren cu barieră, Târgul,
+  Cariera și Cabana de la munte; misiuni (coletul, pasagerul, cursa, parcarea, săriturile, piesele de puzzle, trenul),
+  harta mică, claxonul, noaptea; vehicule noi: tractorul și mașina de curse (articolul `familie-oras`).
 - **🚪 Sosirea, plecarea și „cine îl ia” la grădiniță** (de stat și privată; analiza pieței, propunerea 4): aceeași filă ca
   la after-school, **🚪 Sosire și plecare**. **✓ A sosit** notează ora și trece copilul prezent (prezența se notează o
   singură dată); la **🚪 Pleacă** educatoarea alege cine a venit din lista 👥 a copilului; dacă persoana nu e pe listă și

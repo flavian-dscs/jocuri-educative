@@ -221,6 +221,7 @@
   .f-joc.sah { background: linear-gradient(135deg, #334155, #16a34a); }
   .f-joc.culori { background: linear-gradient(135deg, #0ea5e9, #a855f7 60%, #f97316); }
   .f-joc.cartile { background: linear-gradient(135deg, #2563eb, #dc2626); }
+  .f-joc.scoala-jocuri { background: linear-gradient(135deg, #0d9488, #2563eb); }
   .f-joc.sporturi { background: linear-gradient(135deg, #0891b2, #16a34a 55%, #facc15); }
   .f-joc.gradina { background: linear-gradient(135deg, #16a34a, #84cc16 60%, #f59e0b); }
   .f-meserii { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
@@ -907,6 +908,33 @@
   .f-cufar-intrare { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; border: 0; cursor: pointer; border-radius: 16px; padding: 12px 14px; background: linear-gradient(120deg, #fff1c7, #ffe0a3); color: #5b3b00; font: inherit; }
   .f-cufar-intrare .ic { font-size: 2.2rem; }
   .f-cufar-intrare b, .f-cufar-intrare small { display: block; }
+  /* 🎲 Jocurile clasei, acasă: intrarea, plăcuțele cu modurile și lista din zona părintelui */
+  .f-joc.clasa { background: linear-gradient(135deg, #0ea5e9, #6366f1); }
+  .f-jc-intrare { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; border: 0; cursor: pointer; border-radius: 18px; padding: 14px 16px; font: inherit; color: #fff; background: linear-gradient(120deg, #0ea5e9, #6366f1); box-shadow: 0 5px 0 #0002; }
+  .f-jc-intrare:active { transform: translateY(3px); box-shadow: 0 2px 0 #0002; }
+  .f-jc-intrare .ic { font-size: 2.4rem; }
+  .f-jc-intrare b { display: block; font-size: 1.25rem; }
+  .f-jc-intrare small { display: block; font-weight: 700; opacity: .92; }
+  .f-jc-grila { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 8px; }
+  .f-jc-joc { border: 0; border-radius: 18px; padding: 12px 8px; display: grid; justify-items: center; align-content: start; gap: 5px; text-align: center; font: inherit; cursor: pointer; color: #fff; background: linear-gradient(135deg, #0ea5e9, #6366f1); box-shadow: 0 4px 0 #0002; }
+  .f-jc-joc:active { transform: translateY(3px); box-shadow: 0 1px 0 #0002; }
+  .f-jc-joc .ic { font-size: 2.3rem; line-height: 1.1; }
+  .f-jc-joc b { font-size: .98rem; line-height: 1.15; }
+  .f-jc-joc.inchis { background: #eef0f6; color: #4b5068; box-shadow: none; }
+  .f-jc-joc.inchis .ic { filter: grayscale(1); opacity: .55; }
+  .f-jc-lacat { font-size: .75rem; font-weight: 800; }
+  .f-jc-moduri { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; }
+  .f-jc-moduri span { display: inline-flex; align-items: center; background: #ffffff33; border-radius: 999px; padding: 2px 7px; font-size: .7rem; font-weight: 800; white-space: nowrap; }
+  .f-jc-moduri span img { width: 14px; height: 14px; }
+  .f-jc-joc.inchis .f-jc-moduri span { background: #dde0ea; }
+  .f-jc-lista { display: grid; gap: 6px; }
+  .f-jc-rand { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 12px; background: #f6f7fb; }
+  .f-jc-rand .ic { font-size: 1.6rem; }
+  .f-jc-rand b, .f-jc-rand small { display: block; }
+  .f-jc-rand small { opacity: .75; font-size: .78rem; }
+  .f-jc-stare { font-size: .8rem; font-weight: 800; text-align: right; max-width: 190px; }
+  .f-jc-stare.deschis { color: #0e9f6e; }
+  @media (max-width: 480px) { .f-jc-rand { grid-template-columns: auto 1fr; } .f-jc-stare { grid-column: 2; text-align: left; max-width: none; } }
   .f-cufar-cap { display: flex; gap: 14px; align-items: center; }
   .f-cufar-mare { font-size: 4rem; animation: f-cufar-tremura 2.4s ease-in-out infinite; }
   .f-cufar-mare.deschis { animation: f-roata-pop .7s cubic-bezier(.2,1.6,.4,1); }

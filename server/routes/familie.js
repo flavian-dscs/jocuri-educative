@@ -1128,6 +1128,8 @@ router.get('/copii/:id/lume/intrebare', (req, res) => {
 });
 router.post('/copii/:id/lume/raspuns', (req, res) => res.json(Lu.raspunde(copilul(req), req.body?.ales)));
 router.post('/copii/:id/lume/magazin', (req, res) => res.json(Lu.cumpara(copilul(req), { tip: req.body?.tip, pachete: req.body?.pachete }))); // cuburi pe bănuți
+router.post('/copii/:id/lume/provocare', (req, res) => res.json(Lu.provocare(copilul(req), req.body || {}))); // 📜 planul construit (verificat pe insula salvată)
+router.post('/copii/:id/lume/comoara', (req, res) => res.json(Lu.comoara(copilul(req), req.body || {}))); // 🗝️ comoara zilei
 // albumul cu abțibilduri al copilului (fără noroc: lecțiile și plicurile dau abțibildurile lipsă, în ordine)
 // albumul copilului: lecțiile pe clase (câte un abțibild pentru fiecare lecție din drum), jocurile și colecțiile
 const colectii = (s) => ({ ...require('./album').albumState(s.id), reguli: { plic: require('../stickers').PACK_PRICE, marime: require('../stickers').PACK_SIZE } });
@@ -1207,6 +1209,20 @@ router.post('/copii/:id/oras/raspuns', (req, res) => {
   res.json(Or.raspunde(copilul(req), String(req.body?.tura || ''), Number(req.body?.i), Number.isInteger(ales) ? ales : -1));
 });
 router.post('/copii/:id/oras/semafor', (req, res) => res.json(Or.semafor(copilul(req), req.body?.opriri)));
+// 📋 misiunile de pe Drumul mare (o întrebare la final, bănuți cu plafon pe zi) și 🧩 piesele de puzzle
+const OM = require('../oras-misiuni');
+router.get('/copii/:id/oras/misiuni', (req, res) => res.json(OM.stare(copilul(req), req.query.cartier)));
+router.post('/copii/:id/oras/misiune/start', (req, res) => {
+  const s = copilul(req);
+  if (F.ramas(s.id) === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
+  res.status(201).json(OM.start(s, req.body || {}));
+});
+router.post('/copii/:id/oras/misiune/gata', (req, res) => res.json(OM.gata(copilul(req), req.body?.misiune)));
+router.post('/copii/:id/oras/misiune/raspuns', (req, res) => {
+  const ales = Number(req.body?.ales);
+  res.json(OM.raspunde(copilul(req), String(req.body?.misiune || ''), Number.isInteger(ales) ? ales : -1));
+});
+router.post('/copii/:id/oras/piesa', (req, res) => res.json(OM.piesa(copilul(req), req.body || {})));
 // 🏡 casele personajelor (Strada personajelor): intră (salutul și o întrebare din materia personajului), apoi răspunde
 router.post('/copii/:id/oras/casa', (req, res) => {
   const s = copilul(req);
@@ -1254,6 +1270,12 @@ router.get('/copii/:id/cartile', (req, res) => res.json(Cartile.pentruCopil(copi
 router.post('/copii/:id/cartile/reguli', (req, res) => res.json(Cartile.reguli(copilul(req), req.body || {})));
 router.post('/copii/:id/cartile/start', (req, res) => res.json(Cartile.start(copilul(req), req.body || {})));
 router.post('/copii/:id/cartile/gata', (req, res) => res.json(Cartile.gata(copilul(req), req.body || {})));
+// 🎓 Școala jocurilor lui Kooli: 🁫 Domino (partida se rejoacă pe server, ca la cărți)
+const ScoalaJocuri = require('../scoala-jocuri');
+router.get('/copii/:id/scoala-jocuri', (req, res) => res.json(ScoalaJocuri.pentruCopil(copilul(req))));
+for (const f of ['reguli', 'start', 'gata']) {
+  router.post(`/copii/:id/scoala-jocuri/${f}`, (req, res) => res.json(ScoalaJocuri[f](copilul(req), req.body || {})));
+}
 
 // 🏅 Ești arbitru! (regulile sporturilor)
 const Sporturi = require('../sporturi');

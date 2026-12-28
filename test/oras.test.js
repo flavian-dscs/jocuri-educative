@@ -371,3 +371,122 @@ test('🏡 vizita la casa unui personaj: salutul, întrebarea din materia lui, b
     server.close();
   }
 });
+
+test('📋 misiunile de pe Drumul mare și 🧩 piesele de puzzle: start, întrebarea, bănuții cu plafon, insignele', async () => {
+  const OM = require('../server/oras-misiuni');
+  const server = createApp().listen(0);
+  await new Promise((r) => server.once('listening', r));
+  const root = `http://localhost:${server.address().port}`;
+  let cookie = '';
+  const p = async (method, url, body) => {
+    const res = await fetch(root + '/api/familie' + url, { method, headers: { 'Content-Type': 'application/json', cookie }, body: body && JSON.stringify(body) });
+    const set = res.headers.get('set-cookie');
+    if (set) cookie = set.split(';')[0];
+    return { status: res.status, body: await res.json() };
+  };
+  try {
+    await p('POST', '/inscriere', { email: 'oras-misiuni@ex.ro', password: 'parola123', acord: true });
+    const c = (await p('POST', '/copii', { first_name: 'Matei', grade: 1, gender: 'M' })).body.copil;
+    const u = `/copii/${c.id}/oras`;
+    let st = (await p('GET', `${u}/misiuni?cartier=centru`)).body;
+    assert.deepEqual(st.piese, []);
+    assert.equal(st.piese_total, 20);
+    assert.equal(st.total, 0);
+    assert.equal(st.banuti.ramase_azi, OM.BANUTI.misiuni_pe_zi);
+    assert.equal((await p('GET', `${u}/misiuni?cartier=luna`)).status, 404);
+    assert.equal((await p('POST', `${u}/misiune/start`, { tip: 'zbor-pe-luna', cartier: 'centru' })).status, 404);
+
+    // o misiune: nu se termină mai repede de câteva secunde; întrebarea vine fără răspunsul corect
+    let m = (await p('POST', `${u}/misiune/start`, { tip: 'livrare', cartier: 'centru' })).body.misiune;
+    assert.equal((await p('POST', `${u}/misiune/gata`, { misiune: m })).status, 409, 'prea repede');
+    assert.equal((await p('POST', `${u}/misiune/raspuns`, { misiune: m, ales: 0 })).status, 404, 'întâi drumul, apoi întrebarea');
+    OM.__vechi(m);
+    const q = (await p('POST', `${u}/misiune/gata`, { misiune: m })).body;
+    assert.ok(q.intrebare.text && q.intrebare.choices.length >= 2);
+    assert.equal(q.intrebare.corect, undefined, 'răspunsul corect nu pleacă la telefon');
+    const bani = one('SELECT coins FROM students WHERE id = ?', c.id).coins;
+    let r = (await p('POST', `${u}/misiune/raspuns`, { misiune: m, ales: OM.__corect(m) })).body;
+    assert.equal(r.corect, true);
+    assert.equal(r.bani, OM.BANUTI.pe_misiune);
+    assert.equal(one('SELECT coins FROM students WHERE id = ?', c.id).coins, bani + OM.BANUTI.pe_misiune);
+    assert.equal((await p('POST', `${u}/misiune/raspuns`, { misiune: m, ales: 0 })).status, 404, 'o singură dată');
+
+    // o singură misiune o dată: una nouă o anulează pe cea veche
+    const veche = (await p('POST', `${u}/misiune/start`, { tip: 'cursa', cartier: 'centru' })).body.misiune;
+    m = (await p('POST', `${u}/misiune/start`, { tip: 'tren', cartier: 'centru' })).body.misiune;
+    OM.__vechi(veche);
+    assert.equal((await p('POST', `${u}/misiune/gata`, { misiune: veche })).status, 404);
+
+    // un răspuns greșit: fără bănuți; apoi plafonul pe zi și insigna de explorator după 10 misiuni
+    const tipuri = Object.keys(OM.TIPURI);
+    for (let i = 0; i < 9; i++) {
+      if (i) m = (await p('POST', `${u}/misiune/start`, { tip: tipuri[i % tipuri.length], cartier: 'centru' })).body.misiune;
+      OM.__vechi(m);
+      const n = (await p('POST', `${u}/misiune/gata`, { misiune: m })).body.intrebare.choices.length;
+      r = (await p('POST', `${u}/misiune/raspuns`, { misiune: m, ales: i === 0 ? (OM.__corect(m) + 1) % n : OM.__corect(m) })).body;
+      if (i === 0) assert.equal(r.bani, 0, 'greșit: fără bănuți');
+    }
+    assert.equal(r.total, 10);
+    assert.equal(r.insigna, OM.INSIGNA);
+    assert.equal(r.banuti.ramase_azi, 0);
+    assert.equal(r.bani, 0, 'după 5 misiuni răsplătite azi, misiunile sunt de plăcere');
+    assert.equal(one('SELECT coins FROM students WHERE id = ?', c.id).coins, bani + OM.BANUTI.pe_misiune * OM.BANUTI.misiuni_pe_zi);
+    assert.ok(one("SELECT 1 AS x FROM insigne WHERE student_id = ? AND cod = 'oras-explorator'", c.id));
+
+    // 🧩 piesele: rămân strânse, fără dubluri; puzzle-ul complet aduce bănuții o singură dată
+    assert.equal((await p('POST', `${u}/piesa`, { cartier: 'centru', i: 20 })).status, 400);
+    assert.equal((await p('POST', `${u}/piesa`, { cartier: 'centru', i: 'x' })).status, 400);
+    let pc = (await p('POST', `${u}/piesa`, { cartier: 'centru', i: 3 })).body;
+    assert.deepEqual(pc.piese, [3]);
+    assert.equal(pc.nou, true);
+    pc = (await p('POST', `${u}/piesa`, { cartier: 'centru', i: 3 })).body;
+    assert.equal(pc.nou, false);
+    const b2 = one('SELECT coins FROM students WHERE id = ?', c.id).coins;
+    for (let i = 0; i < 20; i++) pc = (await p('POST', `${u}/piesa`, { cartier: 'centru', i })).body;
+    assert.equal(pc.gata, true);
+    assert.equal(pc.bani, OM.BANUTI.puzzle, 'ultima piesă completează puzzle-ul');
+    pc = (await p('POST', `${u}/piesa`, { cartier: 'centru', i: 5 })).body;
+    assert.equal(pc.bani, 0, 'o singură dată');
+    assert.equal(one('SELECT coins FROM students WHERE id = ?', c.id).coins, b2 + OM.BANUTI.puzzle);
+    assert.ok(one("SELECT 1 AS x FROM insigne WHERE student_id = ? AND cod = 'oras-puzzle-centru'", c.id));
+    st = (await p('GET', `${u}/misiuni?cartier=centru`)).body;
+    assert.equal(st.piese.length, 20);
+    assert.equal(st.puzzle_gata, true);
+    assert.equal(st.puzzle.centru, 20);
+    assert.equal(st.total, 10);
+  } finally {
+    server.close();
+  }
+});
+
+test('🛣️ Drumul mare: harta e mai mare decât orașul, drumurile se leagă, piesele și rampele sunt pe drum', async () => {
+  const fs2 = require('node:fs');
+  const os = require('node:os');
+  // oras-lume.js importă three.js din /vendor: îl încărcăm cu un THREE gol, doar pentru planul lumii (funcții pure)
+  const src = fs2.readFileSync(path.join(__dirname, '..', 'public', 'js', 'oras-lume.js'), 'utf8').replace(/^import .*three.*$/m, "const THREE = new Proxy({}, { get: () => function () { return new Proxy(this, { get: (t, k) => (k in t ? t[k] : () => {}) }); } });");
+  const f = path.join(os.tmpdir(), `oras-lume-${process.pid}.mjs`);
+  fs2.writeFileSync(f, src);
+  try {
+    const { lumeMare, PIESE } = await import('file://' + f);
+    for (const [cols, rows, cartier] of [[4, 5, 'centru'], [4, 2, 'port'], [4, 2, 'sat'], [4, 2, 'parc'], [4, 6, 'personaje']]) {
+      // ca plan() din oras.js: străzile la 24 m, drumul de 9 m
+      const XS = Array.from({ length: cols + 1 }, (_, k) => (k - cols / 2) * 24);
+      const ZS = Array.from({ length: rows + 1 }, (_, k) => (k - rows / 2) * 24);
+      const g = { cols, rows, cartier, XS, ZS, MX: XS[cols] + 4.5, MZ: ZS[rows] + 4.5 };
+      const L = lumeMare(g);
+      assert.ok(L.RX > g.MX + 20 && L.RZ > g.MZ + 20, 'inelul e în afara orașului');
+      assert.equal(L.piete.length, 4);
+      for (const pt of L.piete) assert.ok(L.peDrum(pt.x, pt.z), 'piața e pe drum');
+      assert.equal(L.piese.length, PIESE);
+      for (const pc of L.piese) assert.ok(L.peDrum(pc.x, pc.z) || (Math.abs(pc.x) <= g.MX && Math.abs(pc.z) <= g.MZ), 'piesa e pe drum');
+      for (const q of L.rampe) assert.ok(L.peDrum(q.x, q.z), 'rampa e pe drum');
+      // pe inel se poate merge de jur împrejur
+      for (let s = 0; s < L.traseuInel.L; s += 3) {
+        const pt = L.traseuInel.punct(s);
+        assert.ok(L.peDrum(pt.x, pt.z), `inelul e continuu la ${s}`);
+      }
+    }
+  } finally {
+    fs2.unlinkSync(f);
+  }
+});

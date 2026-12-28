@@ -95,12 +95,12 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     atingere, „Câți suntem azi?” (doar numărul din prezență, ca 🙂 de numărat), emoția grupei (nu se salvează), ideea
     zilei cu „Arată copiilor” și „Jocul grupei” (`public/js/centru/dimineata.js`). Simbolurile alese de copii pentru
     „Cine e azi la grădiniță?” (din analiză) rămân pentru mai târziu: acum doar numărul, fără nume.
-- [ ] **Jocurile clasei acasă**: Flavian nu găsește acasă cele 19 jocuri pentru școlari; le facem ușor de găsit (copil + părinte).
-- [ ] **Orașul mai mare și mai viu** (un copil de clasa I s-a plictisit: „harta e prea mică”) și **Lumea Cuburilor mai
+- [x] **Jocurile clasei acasă** (gata, v138: „🎲 Jocurile clasei” la copil, „🎲 Jocurile acasă” la părinte): Flavian nu găsește acasă cele 19 jocuri pentru școlari; le facem ușor de găsit (copil + părinte).
+- [x] (gata, v138, runda 1) **Orașul mai mare și mai viu** (un copil de clasa I s-a plictisit: „harta e prea mică”) și **Lumea Cuburilor mai
   interactivă** (i-a plăcut mult, dar s-a plictisit): cartiere noi, misiuni, provocări de construit.
-- [ ] **Joc de cărți cu culori și numere** (cerut ca „Uno”): îl facem original, cu alt nume și alt aspect, pentru că numele și
+- [x] **Joc de cărți cu culori și numere** (gata, v138: „🌈 Patru culori”) (cerut ca „Uno”): îl facem original, cu alt nume și alt aspect, pentru că numele și
   cărțile acelui joc sunt marcă înregistrată; regulile de gen (culoare sau număr, Stai o tură, Schimbă sensul, Ia două) rămân.
-- [ ] **🎓 Școala jocurilor lui Kooli**: ca la șah, Kooli îi învață pe copii jocuri clasice (grădiniță și școală), nu părintele.
+- [x] **🎓 Școala jocurilor lui Kooli** (gata, v138, cu dominoul; următoarele: Moara, Mancala, Pătrățelele, Damele, Cinci la rând, Perechi; lista: `docs/analiza-piata/scoala-jocurilor.md`): ca la șah, Kooli îi învață pe copii jocuri clasice (grădiniță și școală), nu părintele.
   Primul: dominoul. Lista de jocuri propuse: în analiză.
 - [ ] După analize: **test UI/UX pe fiecare buton la grădiniță** și optimizări.
 - [ ] Povești noi pentru săptămânile 14–36 (acum: povești doar pentru cele 13 săptămâni ale pilotului).
