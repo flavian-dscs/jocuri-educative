@@ -14,6 +14,14 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
+## 🩺 Căderea serverului din 28.12.2026 („Exited with status 134”, email de la Render)
+- [x] Verificat: site-ul live a revenit singur (200 pe toate paginile, sub 1,2 s). Codul 134 înseamnă că procesul s-a oprit
+  singur (abort), de obicei memoria plină a programului; cauza exactă se vede doar în jurnalul Render.
+- [x] Pentru data viitoare: serverul scrie memoria în jurnal la pornire și la 15 minute (`[memorie] …`), iar `/api/health`
+  arată de câte minute merge (`pornit_de_min`). Intră pe live cu următoarea publicare (v137).
+- [ ] **Flavian**: în Render → jocuri-educative → Logs, la ora căderii, caută rândurile de dinainte de „Exited with status 134”
+  (de exemplu „FATAL ERROR: … heap out of memory” sau „Assertion failed”) și trimite-le; după ele știm ce reparăm.
+
 ## 🧸 Grădinița, 28.12.2026: ce a cerut Flavian după ce a văzut grădinița demo
 - [x] **Același UI ca platforma școlii** („nu poți să-mi faci cu totul alt UI UX”): meniul în stânga, cu grupurile Biroul și
   Contabilitate; tema mov rămâne (i-a plăcut tema aleasă, nu „doar mov”). Și la after-school. v137.
