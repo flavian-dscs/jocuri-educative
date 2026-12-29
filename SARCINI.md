@@ -549,6 +549,31 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
   materie cu întrebările rapide) sau separat? Pastila de peste jocurile clasei stă jos în stânga: o lăsăm vizibilă tot jocul
   sau o ascundem după câteva secunde?
 
+### F2. Lumea Cuburilor: 60 de provocări pe 6 insule (v139)
+- [x] 60 de provocări pe 6 insule, câte 10, de la ușor la greu, cu clasa pe fiecare: 🔢 Numărăm (CP–II), 🔷 Forme și simetrie
+  (CP–III), 📐 Arii și perimetre (III–IV), 🍕 Fracții colorate (II–IV), 🏰 România în cuburi (I–IV: cetatea dacică, casa de
+  lemn din Maramureș fără simboluri religioase, farul, casa țărănească, podul, fântâna, poarta, moara) și 🐾 Case pentru
+  animale (CP–III). Cele 11 provocări vechi au rămas (cu id-urile lor), pe insulele potrivite.
+- [x] Reguli generale, aceleași pe telefon și pe server (`public/js/lume-reguli.mjs`): număr de cuburi (pe culori),
+  înălțime, dimensiuni, arie, perimetru, forme (pătrat, dreptunghi, ramă, linie, perete, plin), fracții de culoare,
+  oglindă, bucăți separate (cu „aceeași arie, perimetre diferite”), vârf, cameră cu acoperiș, loc pe sub, trepte, culori,
+  apă închisă, copie (rotită), doar anumite cuburi, straturi, dungi. Orice construcție care respectă regulile e bună.
+- [x] Serverul verifică pe insula salvată, într-un loc ales de copil (plăcuțele galbene, `lume_zona`); fiecare provocare are
+  un exemplu de soluție, desenat pe plan (din colț) și arătat cub cu cub pe insulă (👻), pentru cei mici.
+- [x] ⭐ „Cu mai puține cuburi” la 14 provocări: +1 bănuț, o singură dată; soluția există (verificată în teste), dar nu e arătată.
+- [x] 📜 Planul meu: copilul construiește ceva mic (2–40 de cuburi), alege regula din listă (fără text liber) și un semn, îl
+  trimite prietenilor aprobați (`lume_planuri`); prietenul îl construiește, serverul verifică, autorul vede doar
+  „a construit planul tău ✓” (fără timpi, fără clasament). Altcineva primește 404.
+- [x] Premiile: cuburi și 1–2 bănuți, ca până acum; animăluțe noi la unele case; legătura spre 🏛️ Muzeul meu (sala și
+  exponatul, scrise pe plan) la 17 provocări. Manual: `familie-lume-cuburi`.
+- [ ] Legătura cu Muzeul e doar text: nu deschide direct exponatul (Muzeul nu are încă adresă pentru un exponat).
+- [ ] Provocările nu au voce (fără credite pentru voce): cei mici se uită la planul desenat și la exemplul 👻.
+- [ ] Provocările mari (casa de lemn, grajdul, cetatea) cer 20–40 de cuburi de același fel: copiii le strâng din Mină și
+  din magazin; poate e nevoie de un premiu mai mare în cuburi la insulele grele.
+- [ ] **De hotărât (Flavian)**: planurile prietenilor aduc câte 1 bănuț celui care le construiește, cel mult 2 pe zi, iar un
+  copil trimite cel mult 10 planuri pe zi; rămâne așa? Casa de lemn e legată de exponatul „Șindrila” din sala „Satul”, nu de
+  o biserică (fără simboluri religioase); e bine?
+
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
 Hotărâte de Flavian pe 26.12.2026 (făcute în v134, publicată pe 27.12.2026):

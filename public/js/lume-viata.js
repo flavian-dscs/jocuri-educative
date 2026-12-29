@@ -180,8 +180,8 @@ export class Viata {
     for (const p of lista) {
       const f = facute[p.id];
       if (!f || !p.animale) continue;
-      // în țarc, în iaz, în căsuță: lângă locul construit
-      const mijloc = p.id === 'tarc' ? loc(f.x + 2.5, f.z + 2.5) : p.id === 'iaz' ? loc(f.x + 1, f.z + 1) : p.id === 'casuta' ? loc(f.x + 1.5, f.z + 1.5) : null;
+      // în țarc, în iaz, în căsuță, în coteț: lângă locul construit (colțul locului de construit + jumătate din el)
+      const mijloc = Number.isFinite(f.x) && Number.isFinite(f.z) ? loc(f.x + (p.zona?.w || 3) / 2, f.z + (p.zona?.d || 3) / 2) : null;
       p.animale.forEach((a, k) => vin.push([a, mijloc ? { x: mijloc.x + (k ? 0.6 : -0.6), z: mijloc.z } : null]));
     }
     vin.forEach(([tip, unde], k) => this.adaugaAnimal(tip, unde, k));
