@@ -7,6 +7,9 @@
 import { h } from '../ui.js';
 import { api } from './api.js';
 import CUVINTE from './cuvinte.js';
+import { unSingurClic, oData } from '../o-data.js';
+
+unSingurClic(); // 🛡️ un formular nu se trimite de două ori la un dublu clic (testarea v139)
 
 const AS = location.pathname.startsWith('/after-school');
 const B = AS ? '/after-school' : '/gradinita'; // și pagina, și rutele serverului (/api/gradinita, /api/after-school)
@@ -38,7 +41,7 @@ const card = (titlu, ...continut) => h('section', { class: 'g-card' }, titlu ? h
 const eroare = (m) => h('p', { class: 'g-eroare', role: 'alert' }, m);
 const nota = (m) => h('p', { class: 'g-nota' }, m);
 const SEMNE = { '◀': 'Înapoi', '▶': 'Înainte', '✏️': 'Schimbă', '↩︎': 'Anulează', '🗑️': 'Scoate' }; // nume pentru cititorul de ecran
-const btn = (text, onclick, cls = '') => h('button', { class: `g-btn ${cls}`.trim(), type: 'button', onclick, 'aria-label': SEMNE[text] }, text);
+const btn = (text, onclick, cls = '') => h('button', { class: `g-btn ${cls}`.trim(), type: 'button', onclick: onclick && oData(onclick), 'aria-label': SEMNE[text] }, text); // 🛡️ cât lucrează, al doilea clic nu face nimic
 const link = (text, href, cls = 'g-btn alb') => h('a', { class: cls, href, onclick: (e) => { e.preventDefault(); mergi(href); } }, text);
 /** O fereastră peste pagină, cu butonul „Închide”; se șterge singură la închidere. */
 function dialog(titlu, ...corp) {
@@ -341,6 +344,10 @@ async function ruta() {
     if (/^\/cluburi(\/|$)/.test(p) && AS) return await (await import('./cluburi.js')).cluburi(p.slice(8), unelte());
     if (p === '/tura' && AS) return await turaAS('tura');
     if (p === '/tura/orele' && AS && roleAdmin()) return await turaAS('orar');
+    // 🔒 o pagină cunoscută, deschisă din adresă, pentru care rolul nu are drept: spunem asta, nu trecem tăcut la prima pagină (testarea v139)
+    if (/^\/(meniu|idei|saptamani|portii|hrana|incasari|grupe|personal|acorduri|stimulent|pornire|inscrieri|cluburi|tura|luna)(\/|$)/.test(p)) {
+      return pagina(card('🔒 Nu aveți acces la această pagină', nota(t('Pagina aceasta e pentru alt rol din grădiniță. Dacă aveți nevoie de ea, vorbiți cu directorul.')), link('⬅ Înapoi la prima pagină', B)));
+    }
     return acasa();
   } catch (e) {
     pagina(card(null, eroare(e.message), link('← Prima pagină', B)));
@@ -414,6 +421,9 @@ function tipGradinita() {
   const privat = !!stare.info.gradinita.privat;
   const msg = h('div');
   const schimba = async (e, v) => {
+    if (!confirm(v
+      ? 'Treceți grădinița la privată? În lunile deschise se adaugă taxa lunară, apar opționalele și înscrierile online, iar contabilitatea bugetară (ALOP, CAB, OPME, Forexebug, EduSAL) și legătura cu o școală nu mai apar.'
+      : 'Treceți grădinița la stat? Taxa lunară nu se mai adaugă în lunile deschise, înscrierile online se opresc, iar contabilitatea bugetară și legătura cu o școală apar din nou. Lunile închise rămân cum sunt.')) return;
     e.target.disabled = true;
     try { await api.put(`${B}/${stare.org.id}/setari`, { privat: v }); await incarcaInfo(); acasa(); } catch (ex) { mesaj(msg, ex.message, false); e.target.disabled = false; }
   };

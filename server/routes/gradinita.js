@@ -118,8 +118,12 @@ function centruInscriere(req) {
   return c;
 }
 router.get('/inscriere/:cod', (req, res) => res.json(I.formular(centruInscriere(req))));
-router.post('/inscriere/:cod', (req, res) => res.status(201).json({ cod: I.trimite(centruInscriere(req), req.body || {}, req.ip).cod }));
-router.get('/inscriere-stare/:cod', (req, res) => res.json(I.stare(req.params.cod, tip, req.ip)));
+// la grădiniță, familia citește „grădinița”, nu „centrul” (mesajele de eroare și pagina stării; testarea v139)
+const textFamilie = (o) => (AS ? o : JSON.parse(JSON.stringify(o), (k, v) => (typeof v === 'string' && !['cod', 'centru', 'mesaj'].includes(k) ? I.laGradinita(v) : v)));
+router.post('/inscriere/:cod', (req, res) => {
+  try { res.status(201).json({ cod: I.trimite(centruInscriere(req), req.body || {}, req.ip).cod }); } catch (e) { if (!AS && e?.message) e.message = I.laGradinita(e.message); throw e; }
+});
+router.get('/inscriere-stare/:cod', (req, res) => res.json(textFamilie(I.stare(req.params.cod, tip, req.ip))));
 
 // ---------------------------------------------------------------- de aici: doar cu cont
 router.use(requireUser);
@@ -679,7 +683,7 @@ router.get('/:orgId/hrana/portii', (req, res) => {
 // ---------------------------------------------------------------- 🍲 hrana: contribuția pe lună, zilele libere
 // 🎒 la after-school, aceleași rute sunt „💳 Încasările”: abonamentul pe program, masa, opționalele, reducerea pentru frați
 const BIROU_HRANA = ['director', 'secretariat', 'contabilitate'];
-function veziHrana(g) { if (!BIROU_HRANA.includes(g.role) && g.role !== 'superadmin') throw new HttpError(403, AS ? 'Încasările le văd administratorul, recepția și contabilitatea.' : 'Hrana o văd directorul, secretariatul și contabilitatea.'); }
+function veziHrana(g) { if (!BIROU_HRANA.includes(g.role) && g.role !== 'superadmin') throw new HttpError(403, AS ? 'Încasările le văd administratorul, recepția și contabilitatea.' : g.privat ? 'Situația lunară de plată și opționalele le văd directorul, secretariatul și contabilitatea.' : 'Hrana o văd directorul, secretariatul și contabilitatea.'); }
 const editHrana = (g) => { if (!['director', 'contabilitate', 'superadmin'].includes(g.role)) throw new HttpError(403, AS ? 'Prețurile, reducerile și închiderea lunii le fac administratorul și contabilitatea.' : 'Tarifele, scutirile și închiderea lunii le fac directorul și contabilitatea.'); };
 router.get('/:orgId/hrana/luna/:luna', (req, res) => {
   veziHrana(req.gradinita);

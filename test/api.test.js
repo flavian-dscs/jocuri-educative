@@ -172,3 +172,14 @@ test('nume unice în joc', () => {
   assert.equal(names.get(3), 'Dan I.');
   assert.notEqual(names.get(1), names.get(2));
 });
+
+test('platforma: grădinița privată se poate bifa de la creare (doar la tipul grădiniță)', async () => {
+  const admin = client();
+  await admin.login('admin@test.ro', 'parola-admin');
+  const { one } = require('../server/db');
+  const g = await admin.post('/platform/orgs', { name: 'Grădinița Albinuța', type: 'gradinita', privat: true });
+  assert.equal(g.status, 201);
+  assert.equal(one('SELECT privat FROM organizations WHERE id = ?', g.body.org.id).privat, 1);
+  const s = await admin.post('/platform/orgs', { name: 'Școala cu bifa', type: 'scoala', privat: true });
+  assert.equal(one('SELECT privat FROM organizations WHERE id = ?', s.body.org.id).privat, 0, 'o școală nu devine „privată” din bifă');
+});

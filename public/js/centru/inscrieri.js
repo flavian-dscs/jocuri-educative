@@ -116,9 +116,11 @@ export async function inscrieriPagina(u) {
     const err = h('div');
     const grupe = r.locuri.grupe;
     if (!grupe.length) return alert(t('Faceți întâi o grupă, din „🧩 Grupele și educatoarele”.'));
-    const alege = h('select', { name: 'grupa_id' }, ...grupe.map((x) => h('option', { value: x.id, disabled: x.libere === 0 }, `${x.nume}${x.libere == null ? '' : x.libere ? ` (${x.libere} libere)` : ' (plin)'}`)));
+    const alege = h('select', { name: 'grupa_id' }, ...grupe.map((x) => h('option', { value: x.id, disabled: x.libere === 0 }, `${x.nume}${x.libere == null ? '' : x.libere ? ` (${x.libere === 1 ? '1 loc liber' : `${x.libere} locuri libere`})` : ' (plin)'}`)));
     const prima = grupe.find((x) => x.libere !== 0);
     if (prima) alege.value = String(prima.id);
+    // toate grupele pline: spunem asta, nu lăsăm serverul să răspundă „Grupa nu există.” (testarea v139)
+    if (!prima) return alert(t('Toate grupele sunt pline. Măriți numărul de locuri al unei grupe (din „🧩 Grupele și educatoarele”) sau puneți cererea pe lista de așteptare.'));
     const msg = h('textarea', { rows: 2, maxLength: 500, placeholder: 'De exemplu: Vă așteptăm luni, 1 septembrie, de la ora 12.' });
     const dl = dialog(`✓ Acceptă: ${c.prenume} ${c.nume}`,
       h('label', {}, t('Grupa în care intră copilul'), alege),

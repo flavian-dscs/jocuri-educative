@@ -239,6 +239,20 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v140 (nepublicată încă): reparațiile din testarea buton cu buton a v139
+- 🏡 Grădinița privată (testerul H, 19 probleme, niciuna blocantă; toate cele 17 calcule de bani corecte):
+  - un clic dublu nu mai trimite de două ori: butoanele portalului se blochează cât lucrează, iar un formular nu se trimite de două ori în 1,5 secunde. Aceeași plată (suma, ziua, metoda, documentul) nu se trece din nou în 2 minute;
+  - reducerea apare și în lei, pe biletul de plată și la părinte, ca rândurile să dea totalul;
+  - tabelul lunii se tipărește pe lat (A4 landscape), cu toate coloanele;
+  - trecerea între privată și de stat cere o confirmare;
+  - cu contul de plată completat, părintele citește „Plătiți în contul de mai sus sau la grădiniță, cum ați stabilit”;
+  - „plătit în plus”: părintele află că suma nu se scade singură din luna următoare;
+  - înscrierile: „1 loc liber”/„N locuri libere”; dacă toate grupele sunt pline, un mesaj clar (în locul „Grupa nu există.”); pe formularul public și pe pagina stării, la grădiniță scrie „grădinița”, nu „centrul”; prețurile cu două zecimale;
+  - o pagină deschisă din adresă fără drept arată „🔒 Nu aveți acces la această pagină”, nu trece tăcut la prima pagină;
+  - administratorul platformei poate bifa „Grădiniță privată” chiar când face grădinița; formularul se numește „Unitate nouă”; trusa de pornire spune tipul grădiniței;
+  - texte: „Reducerea” la privată; „nu participă la niciun opțional”;
+  - manualul: articolul despre grădinița privată e și pentru contabilitate și secretariat și descrie „🧾 Pentru facturare”; secretariatul poate trece zilele libere.
+
 ### v139 (publicată pe 29.12.2026)
 - Primele 10 propuneri din `docs/analiza-piata/continut-jocuri-2027.md` (Ș1, G1, F1, Ș2, Ș4 + G3, G2, F2, A2, M1 + M4, F4):
 - **🏗️ Lumea Cuburilor: 60 de provocări pe 6 insule** (F2, acasă 6–10 ani): 🔢 Numărăm, 🔷 Forme și simetrie, 📐 Arii și

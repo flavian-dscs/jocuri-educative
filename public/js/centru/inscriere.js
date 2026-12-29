@@ -9,7 +9,7 @@ const AS = location.pathname.startsWith('/after-school');
 const B = AS ? '/after-school' : '/gradinita';
 const LUNI = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
 const numeLuna = (l) => `${LUNI[Number(l.slice(5, 7)) - 1]} ${l.slice(0, 4)}`;
-const lei = (b) => `${(Number(b || 0) / 100).toLocaleString('ro-RO', { maximumFractionDigits: 2 })} lei`;
+const lei = (b) => `${(Number(b || 0) / 100).toLocaleString('ro-RO', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} lei`;
 const card = (titlu, ...c) => h('section', { class: 'g-card' }, titlu ? h('h2', {}, titlu) : null, ...c.filter(Boolean));
 const cadru = (app, cap, ...corp) => app.replaceChildren(h('div', { class: 'g-layout g-inscriere' },
   h('header', { class: 'g-bara' }, h('span', { class: 'g-logo' }, AS ? '🎒 ' : '🧸 ', h('b', {}, cap))),
@@ -57,7 +57,7 @@ function formular(app, cod, d) {
         h('label', {}, 'Telefon', h('input', { name: 'telefon', type: 'tel', inputmode: 'tel', maxLength: 20, autocomplete: 'tel', placeholder: '07xx xxx xxx' })),
         h('label', {}, 'Email', h('input', { name: 'email', type: 'email', maxLength: 160, autocomplete: 'email' }))),
       h('p', { class: 'g-mic' }, 'Scrieți cel puțin unul: telefonul sau emailul.')),
-    h('label', {}, 'Mesaj pentru centru (opțional)', h('textarea', { name: 'mesaj', rows: 3, maxLength: 500, placeholder: 'De exemplu: are un frate la centru, ora la care îl puteți lua de la școală, întrebări despre program.' })),
+    h('label', {}, `Mesaj pentru ${AS ? 'centru' : 'grădiniță'} (opțional)`, h('textarea', { name: 'mesaj', rows: 3, maxLength: 500, placeholder: AS ? 'De exemplu: are un frate la centru, ora la care îl puteți lua de la școală, întrebări despre program.' : 'De exemplu: are un frate la grădiniță, programul dorit, întrebări despre masă sau opționale.' })),
     // 🪤 capcana pentru roboți: un om nu o vede și nu o completează
     h('div', { class: 'g-capcana', 'aria-hidden': 'true' }, h('label', {}, 'Nu completați acest câmp', h('input', { name: 'site_web', tabindex: '-1', autocomplete: 'off' }))),
     h('label', { class: 'g-bifa g-acord' }, h('input', { type: 'checkbox', name: 'acord', required: true }),
@@ -86,7 +86,7 @@ function formular(app, cod, d) {
     c.demo ? h('p', { class: 'g-nota' }, '🧪 Centru demo: ce trimiteți aici e doar pentru prezentare.') : null,
     c.descriere || c.contact ? card(null, c.descriere ? h('p', { class: 'g-text' }, c.descriere) : null, c.contact ? h('p', { class: 'g-mic' }, `📞 ${c.contact}`) : null) : null,
     programe.length ? card('🗓️ Programele', h('ul', { class: 'g-lista' }, ...programe)) : null,
-    optionale.length ? card('📚 Opționalele', h('p', { class: 'g-mic' }, 'Doar ca informație: opționalele le alegeți împreună cu centrul, după înscriere.'), h('ul', { class: 'g-lista' }, ...optionale)) : null,
+    optionale.length ? card('📚 Opționalele', h('p', { class: 'g-mic' }, `Doar ca informație: opționalele le alegeți împreună cu ${AS ? 'centrul' : 'grădinița'}, după înscriere.`), h('ul', { class: 'g-lista' }, ...optionale)) : null,
     card('✍️ Datele pentru cerere', f),
     h('p', { class: 'g-mic' }, 'Ați trimis deja o cerere? ', h('a', { href: `${B}/inscriere/stare` }, 'Vedeți starea ei cu codul primit.')));
 }
@@ -96,7 +96,7 @@ function gata(app, cod, c, codCerere) {
     card('✅ Cererea a fost trimisă',
       h('p', {}, `Mulțumim! ${c.name} a primit cererea și vă contactează în curând.`),
       h('p', {}, 'Codul cererii: ', h('b', { class: 'g-cod g-cod-mare' }, codCerere)),
-      h('p', { class: 'g-mic' }, 'Păstrați codul (o poză a ecranului ajunge): cu el vedeți oricând starea cererii și mesajul centrului.'),
+      h('p', { class: 'g-mic' }, `Păstrați codul (o poză a ecranului ajunge): cu el vedeți oricând starea cererii și mesajul ${AS ? 'centrului' : 'grădiniței'}.`),
       h('div', { class: 'g-rand' },
         h('a', { class: 'g-btn', href: `${B}/inscriere/stare/${codCerere}` }, '🔎 Vezi starea cererii'),
         h('a', { class: 'g-btn alb', href: `${B}/inscriere/${cod}` }, '+ Cerere pentru alt copil'))));
@@ -114,7 +114,7 @@ async function stare(app, cod) {
       rez.replaceChildren(card(r.titlu,
         h('p', { class: 'g-mic' }, r.centru),
         h('p', {}, r.explicatie),
-        r.mesaj ? h('div', { class: 'g-nota' }, h('b', {}, 'Mesajul centrului: '), h('span', { class: 'g-text' }, r.mesaj)) : null));
+        r.mesaj ? h('div', { class: 'g-nota' }, h('b', {}, AS ? 'Mesajul centrului: ' : 'Mesajul grădiniței: '), h('span', { class: 'g-text' }, r.mesaj)) : null));
     } catch (e) { rez.replaceChildren(h('p', { class: 'g-eroare', role: 'alert' }, e.message)); }
   };
   f.onsubmit = (e) => {

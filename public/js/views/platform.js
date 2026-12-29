@@ -284,26 +284,27 @@ async function cuContExistent(trimite, email) {
 
 function createOrgModal() {
   formModal({
-    title: 'Școală nouă',
+    title: 'Unitate nouă (școală, grădiniță, after-school)',
     wide: true,
-    submitLabel: 'Creează școala',
+    submitLabel: 'Creează',
     fields: [
-      { legend: 'Date despre școală', fields: [
-        { name: 'name', label: 'Numele școlii', required: true, placeholder: 'ex. Școala Gimnazială nr. 1' },
+      { legend: 'Date despre unitate', fields: [
+        { name: 'name', label: 'Numele unității', required: true, placeholder: 'ex. Școala Gimnazială nr. 1 sau Grădinița „Albinuța”' },
         { row: [
           { name: 'type', label: 'Tip', type: 'select', options: ORG_TYPES },
           { name: 'cui', label: 'CUI / CIF' },
         ] },
+        { name: 'privat', label: 'Grădiniță privată (doar la tipul „Grădiniță”: taxa lunară, opționalele, înscrierile online)', type: 'checkbox' },
         { row: [
           { name: 'city', label: 'Localitate' },
           { name: 'county', label: 'Județ' },
         ] },
         { row: [
-          { name: 'email', label: 'Email școală', type: 'email' },
+          { name: 'email', label: 'Email', type: 'email' },
           { name: 'phone', label: 'Telefon' },
         ] },
       ] },
-      { legend: 'Director (va primi cont de administrator al școlii)', fields: [
+      { legend: 'Directorul sau administratorul (primește contul de administrator al unității)', fields: [
         { row: [
           { name: 'director_name', label: 'Nume și prenume' },
           { name: 'director_email', label: 'Email', type: 'email' },
@@ -320,6 +321,7 @@ function createOrgModal() {
         county: v.county,
         email: v.email,
         phone: v.phone,
+        ...(v.type === 'gradinita' && v.privat ? { privat: true } : {}),
       };
       if (v.director_email) body.director = { name: v.director_name, email: v.director_email };
       if (v.with_license) {
@@ -328,7 +330,7 @@ function createOrgModal() {
       const res = await cuContExistent((foloseste) => api.post('/platform/orgs', foloseste ? { ...body, director: { ...body.director, foloseste_contul: true } } : body), v.director_email);
       if (!res) return;
       m.close();
-      toast(`Școala „${res.org.name}” a fost creată.`);
+      toast(`„${res.org.name}” a fost creată.`);
       if (res.director?.tempPassword) {
         showSecret({ title: 'Contul directorului', who: res.director.name, email: res.director.email, password: res.director.tempPassword, emailTrimis: res.director.invitatie });
       } else if (res.director) {

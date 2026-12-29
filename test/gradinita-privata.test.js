@@ -77,6 +77,7 @@ test('grădinița privată: setarea, taxa lunară în plata lunii, pagina părin
     assert.equal((await con('PUT', `${B}/hrana/copii/${ana}`, { scutire: 10 })).status, 200);
     r = await con('GET', `${B}/hrana/luna/2026-12`);
     assert.equal(r.body.randuri[0].de_plata, Math.round((zile * 2000 + 180000) * 0.9));
+    assert.equal(r.body.randuri[0].reducere, (zile * 2000 + 180000) - Math.round((zile * 2000 + 180000) * 0.9), 'reducerea în bani, ca rândurile să dea totalul');
     // doar taxă, fără masă: rândul rămâne
     assert.equal((await con('PUT', `${B}/hrana/setari`, { tarif_prelungit: '', taxa_prelungit: '1500' })).status, 200);
     r = await con('GET', `${B}/hrana/luna/2026-12`);
@@ -90,6 +91,7 @@ test('grădinița privată: setarea, taxa lunară în plata lunii, pagina părin
     assert.equal(r.status, 200);
     assert.equal(r.body.plata.luni[0].taxa, 150000);
     assert.equal(r.body.plata.luni[0].de_plata, 135000);
+    assert.equal(r.body.plata.luni[0].reducere, 15000, 'părintele vede reducerea și în lei');
 
     // înapoi la stat: lunile închise rămân, calculul nou nu mai are taxă
     assert.equal((await dir('PUT', `${B}/setari`, { privat: false })).status, 200);
