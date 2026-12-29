@@ -297,6 +297,21 @@ export default [
     ],
   },
   {
+    id: 'familie-traseu-prieteni',
+    titlu: 'Ce vede copilul la Traseul cu obstacole despre prietenii lui?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'traseu obstacole prieteni record timp clasament medalii cei mai rapizi traseul meu',
+    pasi: [
+      'Pe fiecare traseu (Ușor, Mediu, Greu), copilul își vede **recordul lui** (⏱️ cel mai bun timp al lui din săptămâna asta).',
+      'Dedesubt apare **👋 Prietenii care l-au terminat săptămâna asta**: doar prenumele și avatarul lor, în ordine alfabetică.',
+      'La traseele construite de prieteni („Traseul meu”), după sosire apare **👋 L-au terminat și**, cu aceiași prieteni.',
+    ],
+    note: [
+      'Nu există clasament: nu se arată timpii prietenilor, nici locuri sau medalii. Copilul se întrece doar cu el însuși.',
+    ],
+  },
+  {
     id: 'familie-prieteni',
     titlu: 'Cum aprob prietenii copilului?',
     roluri: ['parinte'],

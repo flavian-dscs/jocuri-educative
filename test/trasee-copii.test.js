@@ -99,7 +99,8 @@ test('Traseul meu: construiesc, verific, public, prietenii joacă', async () => 
     assert.equal(r.bani, TC.BANI.prima_sosire);
     assert.equal(one('SELECT coins FROM students WHERE id = ?', dan.id).coins, coinsD + TC.BANI.prima_sosire);
     assert.equal(one('SELECT coins FROM students WHERE id = ?', ana.id).coins, coinsA + TC.BANI.autor);
-    assert.deepEqual(r.clasament.map((k) => [k.loc, k.eu]), [[1, true], [2, false]], 'Dan e mai rapid decât Ana');
+    assert.equal(r.clasament, undefined, 'fără clasament pe timp');
+    assert.ok(r.prieteni_gata.length >= 1 && r.prieteni_gata.every((k) => !('loc' in k) && !('timp_ms' in k)), 'doar cine a terminat, fără locuri și fără timpi');
     r = await joaca(pb, dan, tr.id, 25);
     assert.equal(r.bani, 0, 'bănuții doar la prima sosire');
     assert.equal(r.record_nou, true);

@@ -1,7 +1,7 @@
 'use strict';
 // Traseul cu obstacole: în fiecare săptămână, 3 trasee noi (Ușor, Mediu, Greu).
 // La fiecare punct de salvare (🚩) copilul răspunde la o întrebare; trece mai departe doar cu răspunsul corect.
-// Timpul se măsoară pe server (de la start până la sosire), deci clasamentul cu prietenii e corect.
+// Timpul se măsoară pe server (de la start până la sosire), deci recordul fiecăruia e corect. Fără clasament: prietenii care au terminat se arată doar cu numele.
 const { one, all, run } = require('./db');
 const { HttpError } = require('./auth');
 const F = require('./familie');
@@ -26,17 +26,18 @@ const permis = (n, premium) => !n.premium || premium;
 function record(studentId, sapt, nivelId) {
   return one('SELECT MIN(timp_ms) AS t FROM traseu_ture WHERE student_id = ? AND saptamana = ? AND nivel = ? AND timp_ms IS NOT NULL', studentId, sapt, nivelId)?.t ?? null;
 }
-function clasament(s, sapt, nivelId) {
+/** 👋 Prietenii care au terminat traseul săptămâna asta: doar numele, în ordine alfabetică, fără timpi și fără locuri (fără clasament). */
+function prieteniGata(s, sapt, nivelId) {
   const C = require('./comunitate');
-  const ids = [s.id, ...C.prieteniDe(s.id).map((p) => p.id)];
-  const rows = all(
-    `SELECT student_id, MIN(timp_ms) AS t FROM traseu_ture WHERE saptamana = ? AND nivel = ? AND timp_ms IS NOT NULL AND student_id IN (${ids.map(() => '?').join(',')}) GROUP BY student_id ORDER BY t`,
-    sapt, nivelId, ...ids,
-  );
-  return rows.map((r, i) => {
-    const st = one('SELECT * FROM students WHERE id = ?', r.student_id);
-    return { loc: i + 1, ...C.public_(st), timp_ms: r.t, eu: r.student_id === s.id };
-  });
+  const prieteni = C.prieteniDe(s.id);
+  if (!prieteni.length) return [];
+  const gata = new Set(all(
+    `SELECT DISTINCT student_id FROM traseu_ture WHERE saptamana = ? AND nivel = ? AND timp_ms IS NOT NULL AND student_id IN (${prieteni.map(() => '?').join(',')})`,
+    sapt, nivelId, ...prieteni.map((p) => p.id),
+  ).map((r) => r.student_id));
+  return prieteni.filter((p) => gata.has(p.id))
+    .map((p) => C.public_(one('SELECT * FROM students WHERE id = ?', p.id)))
+    .sort((x, y) => String(x.first_name).localeCompare(String(y.first_name), 'ro'));
 }
 
 function pentruCopil(s) {
@@ -45,7 +46,7 @@ function pentruCopil(s) {
   return {
     saptamana: sapt,
     premium,
-    niveluri: NIVELURI.map((n) => ({ ...n, seed: seedDin(`${sapt}|${n.id}`), blocat: !permis(n, premium), record: record(s.id, sapt, n.id), clasament: clasament(s, sapt, n.id) })),
+    niveluri: NIVELURI.map((n) => ({ ...n, seed: seedDin(`${sapt}|${n.id}`), blocat: !permis(n, premium), record: record(s.id, sapt, n.id), prieteni_gata: prieteniGata(s, sapt, n.id) })),
     eu: { first_name: s.first_name, gender: s.gender, level: require('./domain').withProgress(s).level, tinuta: require('./garderoba').tinutaDe(s), animal: require('./animale').companion(s) },
     ramas: F.ramas(s.id, premium),
   };
@@ -116,7 +117,7 @@ function gata(s, id) {
     record: recordVechi == null ? timp : Math.min(recordVechi, timp),
     record_nou: recordVechi == null || timp < recordVechi,
     bani,
-    clasament: clasament(s, t.saptamana, t.nivel),
+    prieteni_gata: prieteniGata(s, t.saptamana, t.nivel),
   };
 }
 

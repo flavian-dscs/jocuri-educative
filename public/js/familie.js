@@ -4963,7 +4963,13 @@ const timpText = (ms) => {
   const s = ms / 1000;
   return `${Math.floor(s / 60)}:${(s % 60).toFixed(1).padStart(4, '0')}`;
 };
-/** Traseul cu obstacole: alegerea traseului (Ușor / Mediu / Greu) și clasamentul cu prietenii. */
+/** 👋 Prietenii care au terminat un traseu: doar numele lor, fără timpi și fără locuri (regula: fără clasament). */
+function prieteniGata(lista, titlu) {
+  if (!lista || !lista.length) return null;
+  return h('div', { class: 'traseu-clasament' }, h('b', {}, titlu), h('div', { class: 'traseu-prieteni' }, lista.slice(0, 12).map((r) => h('span', { class: 'rand' }, avatar(r, 26), h('span', { class: 'nume' }, r.nume)))));
+}
+
+/** Traseul cu obstacole: alegerea traseului (Ușor / Mediu / Greu), recordul tău și prietenii care l-au terminat. */
 async function traseuEcran(c) {
   pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   let d;
@@ -4988,9 +4994,7 @@ async function traseuEcran(c) {
             mesaj.replaceChildren(eroare(e.message));
           }
         } }, '▶ Start')),
-    n.clasament.length
-      ? h('div', { class: 'traseu-clasament' }, h('b', {}, '🏅 Cei mai rapizi dintre prieteni'), n.clasament.slice(0, 10).map((r) => h('div', { class: `rand ${r.eu ? 'eu' : ''}` }, h('span', { class: 'loc' }, r.loc <= 3 ? ['🥇', '🥈', '🥉'][r.loc - 1] : `${r.loc}.`), avatar(r, 26), h('span', { class: 'nume' }, r.eu ? 'Tu' : r.nume), h('span', { class: 'timp' }, timpText(r.timp_ms)))))
-      : h('p', { class: 'f-mic' }, 'Fii primul dintre prietenii tăi care termină traseul săptămâna asta!'));
+    prieteniGata(n.prieteni_gata, '👋 Prietenii care l-au terminat săptămâna asta'));
   pagina(
     h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => inapoiSau(c) }, '←'), h('div', { class: 'nume' }, '🏃 Traseul cu obstacole', h('small', {}, 'Trasee noi în fiecare luni')), h('div', { class: 'dreapta' }, mic(c, 40))),
     card(h('p', { class: 'f-sub f-centru' }, 'Sari din platformă în platformă peste lavă. La fiecare 🚩 răspunzi la o întrebare. Prima sosire din săptămână: 💰 +10 bănuți!')),
@@ -5131,7 +5135,7 @@ async function traseuCuKooli(c, d, n) {
   }));
 }
 
-/** 👪 Cursa cu familia: întâi copilul (tura lui, cu timpul în clasament), apoi partenerul. */
+/** 👪 Cursa cu familia: întâi copilul (tura lui, cu timpul oficial, pentru recordul lui), apoi partenerul. */
 async function traseuFamilie(c, d, n, partener) {
   const t = await api(`/copii/${c.id}/traseu/start`, { nivel: n.id });
   const drum = [];
@@ -5141,7 +5145,7 @@ async function traseuFamilie(c, d, n, partener) {
     dinNou: async () => () => traseuFamilie(c, d, n, partener),
     motor: { seed: t.seed, puncte: t.puncte, dificultate: t.dificultate, pasPozitie: 0.12, laPozitie: (p) => drum.length < 4000 && drum.push(p) },
     dupaSosire: (r, iesi) => {
-      const timpCopil = r.timp_ms / 1000; // timpul oficial (cel din clasament)
+      const timpCopil = r.timp_ms / 1000; // timpul oficial (cel care intră în recordul copilului)
       return h('div', { class: 'f-cursa-rez' },
         h('div', {}, h('b', {}, `Acum aleargă ${partener.nume}!`), h('div', { class: 'f-mic' }, `Timpul tău de bătut: ⏱️ ${timpScurt(timpCopil)}`)),
         h('button', { class: 'btn-mare', onclick: () => iesi(() => traseuPartener(c, d, n, t, partener, drum, timpCopil)) }, `▶ ${partener.nume} pornește`));
@@ -5149,7 +5153,7 @@ async function traseuFamilie(c, d, n, partener) {
   }));
 }
 
-/** Tura partenerului (mama, tata, fratele): întrebările vin de pe telefon, timpul nu intră în clasament. */
+/** Tura partenerului (mama, tata, fratele): întrebările vin de pe telefon, timpul nu intră în recordul copilului. */
 async function traseuPartener(c, d, n, t, partener, drum, timpCopil) {
   const pentru = partener.copil || c;
   let rez;
@@ -5671,7 +5675,7 @@ async function minaOnline(c, st) {
   }
 }
 
-/** Jocul pe un traseu 3D (al săptămânii sau construit de un copil): întrebări la 🚩, sosire, clasament. */
+/** Jocul pe un traseu 3D (al săptămânii sau construit de un copil): întrebări la 🚩, sosire, recordul și prietenii care l-au terminat. */
 async function jocTraseu(c, cfg) {
   let M;
   try {
@@ -5772,7 +5776,7 @@ async function jocTraseu(c, cfg) {
       h('p', { class: 'f-sub' }, r.record_nou ? `${cfg.recordText || 'Cel mai bun timp al tău pe traseul ăsta!'} 🎉` : `Recordul tău: ${timpText(r.record)}`),
       r.bani ? h('div', { class: 'f-recompensa' }, h('span', {}, `💰 +${r.bani} bănuți`)) : null),
       ...(cfg.dupaSosire ? [cfg.dupaSosire(r, iesi, joc)] : []),
-      r.clasament.length > 1 ? h('div', { class: 'traseu-clasament' }, h('b', {}, '🏅 Clasamentul prietenilor'), r.clasament.slice(0, 8).map((x) => h('div', { class: `rand ${x.eu ? 'eu' : ''}` }, h('span', { class: 'loc' }, x.loc <= 3 ? ['🥇', '🥈', '🥉'][x.loc - 1] : `${x.loc}.`), avatar(x, 26), h('span', { class: 'nume' }, x.eu ? 'Tu' : x.nume), h('span', { class: 'timp' }, timpText(x.timp_ms))))) : null,
+      (r.prieteni_gata || []).length ? prieteniGata(r.prieteni_gata, '👋 L-au terminat și') : null,
       h('div', { class: 'f-rand-btn' }, dinNou, h('button', { class: 'f-btn alb', onclick: () => iesi(cfg.inapoi) }, cfg.inapoiText || 'Înapoi'))));
   }
 

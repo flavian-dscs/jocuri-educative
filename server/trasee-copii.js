@@ -2,7 +2,7 @@
 // „Traseul meu”: copilul își construiește traseul cu obstacole din piese (platformă, treaptă, punte îngustă,
 // trambulină, platformă mobilă, cuburi care dispar, bară rotitoare, 🚩 cu întrebare), îl încearcă și, după ce
 // l-a terminat o dată (deci se poate trece), îl publică pentru prietenii lui. Prietenii îl joacă, cu întrebări
-// pe măsura clasei LOR la fiecare 🚩, au clasament pe timp și îi dau steluțe. Autorul primește bănuți când
+// pe măsura clasei LOR la fiecare 🚩, își văd recordul (fără clasament: doar cine a terminat) și îi dau steluțe. Autorul primește bănuți când
 // prietenii îi termină traseul.
 // Siguranță: numele traseului se alege din liste (nu se scrie liber); traseele se văd doar la prietenii
 // aprobați de părinți.
@@ -58,12 +58,15 @@ function deJucat(s, id) {
 }
 
 const recordul = (traseuId, studentId) => one('SELECT MIN(timp_ms) AS t FROM trasee_copii_ture WHERE traseu_id = ? AND student_id = ? AND timp_ms IS NOT NULL', traseuId, studentId)?.t ?? null;
-function clasament(s, t) {
-  const ids = [...new Set([s.id, t.student_id, ...C().prieteniDe(s.id).map((p) => p.id)])];
+/** 👋 Cine dintre prieteni (și autorul) a terminat traseul: doar numele, alfabetic, fără timpi și fără locuri. */
+function prieteniGata(s, t) {
+  const ids = [...new Set([t.student_id, ...C().prieteniDe(s.id).map((p) => p.id)])].filter((id) => id !== s.id);
+  if (!ids.length) return [];
   return all(
-    `SELECT student_id, MIN(timp_ms) AS t FROM trasee_copii_ture WHERE traseu_id = ? AND timp_ms IS NOT NULL AND student_id IN (${ids.map(() => '?').join(',')}) GROUP BY student_id ORDER BY t LIMIT 10`,
+    `SELECT DISTINCT student_id FROM trasee_copii_ture WHERE traseu_id = ? AND timp_ms IS NOT NULL AND student_id IN (${ids.map(() => '?').join(',')})`,
     t.id, ...ids,
-  ).map((r, i) => ({ loc: i + 1, ...C().public_(one('SELECT * FROM students WHERE id = ?', r.student_id)), timp_ms: r.t, eu: r.student_id === s.id }));
+  ).map((r) => C().public_(one('SELECT * FROM students WHERE id = ?', r.student_id)))
+    .sort((x, y) => String(x.first_name).localeCompare(String(y.first_name), 'ro'));
 }
 function steleTraseu(t) {
   const r = one('SELECT COUNT(*) AS n, AVG(stele) AS m FROM trasee_copii_stele WHERE traseu_id = ?', t.id);
@@ -210,7 +213,7 @@ function gata(s, id) {
     autor,
     verificat: verificatAcum || !!one('SELECT verificat FROM trasee_copii WHERE id = ?', tr.id).verificat,
     verificat_acum: verificatAcum,
-    clasament: clasament(s, tr),
+    prieteni_gata: prieteniGata(s, tr),
   };
 }
 /** Steluțe (1–3) pentru traseul unui prieten, după ce l-a terminat. */
