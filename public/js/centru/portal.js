@@ -13,7 +13,7 @@ const B = AS ? '/after-school' : '/gradinita'; // și pagina, și rutele serveru
 const CHEIE = AS ? 'je:after-school' : 'je:gradinita';
 /** Textele noastre (nu datele oamenilor) cu cuvintele after-school-ului. */
 const t = (x) => (AS ? CUVINTE.reduce((s, [a, b]) => s.split(a).join(b), String(x)) : x);
-const MODULE = { hrana: !AS, incasari: AS, birou: !AS, seara: true, varsta: !AS, clasa: AS, nivel: !AS, aviz: !AS, preluare: true, teme: AS, joc: AS, idei: !AS }; // aviz: avizul epidemiologic (grădinița)
+const MODULE = { hrana: !AS, incasari: AS, birou: !AS, seara: true, varsta: !AS, clasa: AS, nivel: !AS, aviz: !AS, preluare: true, teme: AS, joc: AS, idei: !AS, observatii: !AS }; // aviz: avizul epidemiologic (grădinița)
 
 const app = document.getElementById('app');
 const stare = { eu: null, org: null, info: null };
@@ -457,12 +457,19 @@ const FILE = [
   ...(MODULE.seara ? [['seara', '🌙 Raportul de seară']] : []),
   ['luna', '📅 Pe lună'],
   ...(MODULE.idei ? [['an', '🗓️ Anul grupei']] : []),
+  ...(MODULE.observatii ? [['observatii', '📓 Observații'], ['fisa', '📋 Fișa de apreciere'], ['raport', '📝 Raportul descriptiv']] : []),
 ];
+// 📓 observațiile, fișa și ciorna: doar educatoarele grupei și directorul; ciorna raportului doar la grupa mare (și combinată)
+const OBS = new Set(['observatii', 'fisa', 'raport']);
+const fileGrupei = (g) => FILE.filter(([k]) => !OBS.has(k) || (['director', 'profesor'].includes(stare.info.gradinita.role) && (k !== 'raport' || ['mare', 'combinata'].includes(g.nivel))));
 async function grupaPagina(id, fila) {
   if (!FILE.some(([k]) => k === fila)) fila = 'prezenta'; // o filă care nu e a produsului (de exemplu /an la after-school): prezența
   if (fila === 'an') import('./an-grupa.js').catch(() => {}); // modulul filei pornește odată cu datele grupei, nu după ele
+  if (OBS.has(fila)) import('./observatii.js').catch(() => {});
   const d = await api.get(`${B}/${stare.org.id}/grupe/${id}`);
   const g = d.grupa;
+  const FG = fileGrupei(g);
+  if (!FG.some(([k]) => k === fila)) fila = 'prezenta';
   const info = stare.info.grupe.find((x) => x.id === id);
   const continut = h('div', { class: 'g-continut' }, h('p', { class: 'g-muted' }, 'Se încarcă…'));
   // ▶ azi la grupă: săptămâna în curs din „🗓️ Anul grupei”, programul zilei și „Arată copiilor”
@@ -481,12 +488,12 @@ async function grupaPagina(id, fila) {
     h('div', { class: 'g-titlu' }, link('← Grupele', B, 'g-inapoi'), h('h1', {}, g.nume), h('p', { class: 'g-muted' }, [g.nivel_text, g.program_text, `${g.copii} copii`, g.educatoare.map((e) => e.name).join(', ')].filter(Boolean).join(' · '))),
     d.atentionari?.length ? h('div', { class: 'g-alerta', role: 'alert' }, h('b', {}, '⚠️ Alergii la meniul de azi'), h('ul', {}, ...d.atentionari.map((a) => h('li', {}, `${a.copil}: ${a.masa} (${a.fel}) are ${a.alergeni.join(', ').toLowerCase()}.`)))) : null,
     MODULE.idei ? aziLaGrupa : null,
-    h('nav', { class: 'g-file', role: 'tablist' }, ...FILE.map(([k, t]) => h('a', { role: 'tab', class: k === fila ? 'activ' : '', 'aria-selected': k === fila ? 'true' : 'false', href: `${B}/grupa/${id}/${k}`, onclick: (e) => { e.preventDefault(); mergi(`${B}/grupa/${id}/${k}`, true); } }, t, k === 'cereri' && info?.cereri_noi ? h('span', { class: 'g-bulina' }, String(info.cereri_noi)) : null))),
+    h('nav', { class: 'g-file', role: 'tablist' }, ...FG.map(([k, t]) => h('a', { role: 'tab', class: k === fila ? 'activ' : '', 'aria-selected': k === fila ? 'true' : 'false', href: `${B}/grupa/${id}/${k}`, onclick: (e) => { e.preventDefault(); mergi(`${B}/grupa/${id}/${k}`, true); } }, t, k === 'cereri' && info?.cereri_noi ? h('span', { class: 'g-bulina' }, String(info.cereri_noi)) : null))),
     continut,
   );
   const activa = app.querySelector('.g-file a.activ'); // pe telefon, fila deschisă (de exemplu „🌙 Raportul de seară”) ar rămâne în dreapta, ascunsă
   if (activa) activa.parentElement.scrollLeft += activa.getBoundingClientRect().left - activa.parentElement.getBoundingClientRect().left - 16;
-  const fn = { prezenta: filaPrezenta, sosire: filaSosire, teme: filaTeme, joc: filaJoc, copii: filaCopii, anunturi: filaAnunturi, cereri: filaCereri, seara: filaSeara, luna: filaLuna, an: filaAn }[fila] || filaPrezenta;
+  const fn = { prezenta: filaPrezenta, sosire: filaSosire, teme: filaTeme, joc: filaJoc, copii: filaCopii, anunturi: filaAnunturi, cereri: filaCereri, seara: filaSeara, luna: filaLuna, an: filaAn, observatii: filaObs, fisa: filaFisa, raport: filaRaport }[fila] || filaPrezenta;
   try { await fn(continut, g, d); } catch (e) { continut.replaceChildren(eroare(e.message)); }
 }
 
@@ -907,6 +914,11 @@ async function arataCopiilor(saptamana, zi) {
 
 // ---------------------------------------------------------------- 🗓️ anul grupei (an-grupa.js, încărcat la nevoie)
 const filaAn = async (loc, g, _d) => (await import('./an-grupa.js')).filaAn(loc, g, _d, null, { stare, B, card, btn, link, mesaj, nota, mergi, pune, arataCopiilor, jocGrupa });
+// ---------------------------------------------------------------- 📓 observații, 📋 fișa de apreciere, 📝 ciorna raportului (observatii.js, la nevoie)
+const uObs = () => ({ stare, B, card, btn, mesaj, nota, pune, dialog });
+const filaObs = async (loc, g, d) => (await import('./observatii.js')).filaObservatii(loc, g, d, uObs());
+const filaFisa = async (loc, g, d) => (await import('./observatii.js')).filaFisa(loc, g, d, uObs());
+const filaRaport = async (loc, g, d) => (await import('./observatii.js')).filaRaport(loc, g, d, uObs());
 
 // 🎲 jocul „după teme”: echipe, fiecare copil răspunde la o întrebare de clasa lui, steluțele merg la echipă;
 // 15 minute pe tabletă, apoi un joc fără ecran. Nu se salvează nimic.

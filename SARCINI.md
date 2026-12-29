@@ -132,6 +132,35 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   în spate), „Cutia cu griji” (biletul care arată un copil în pericol merge la coordonator, după regulile centrului), vulcanul
   (adultul toarnă), magneții doar mari.
 
+## 📓 Grădinița: jurnalul de observații, fișa de apreciere, ciorna raportului (G3, G4, G8 din analiza de piață, 29.12.2026)
+- [x] 📓 Jurnalul de observații (fila „📓 Observații” a grupei): notă de 10–20 s de pe telefon (≤500 de caractere), unul sau
+  mai mulți copii, domeniile A–E (aceleași ca la activități), opțional activitatea din săptămâna grupei sau tema; lista pe grupă
+  și pe copil, filtru pe domeniu; „🕳️ Golurile” (numere pe copil și domeniu, în ordinea grupei; luna, 3 luni, anul). v138, nepublicat.
+- [x] 📋 Fișa de apreciere A / D / Ns în 3 momente (inițială, intermediară, finală), cu observațiile copilului lângă indicatori,
+  progresul doar față de copilul însuși, „discutat cu familia”, tipărire pe copil și „toată grupa” (un copil pe pagină).
+- [x] 📝 Ciorna Raportului descriptiv (grupa mare și combinată): propoziții fixe pe domeniu și nivel, fără AI, din fișa finală
+  (până e completată, din cea mai nouă, spus pe ecran) și din observațiile bifate; text editabil, salvat pe copil; „Ciornă, nu
+  este documentul oficial”; tipărire. Demo: 12 observații la grupa mare (+2 la mijlocie), fișa inițială la fiecare copil al
+  grupei mari, o ciornă salvată (totul inventat).
+- [ ] **De verificat cu o educatoare (structură propusă)**: cei 28 de indicatori ai fișei (scriși de noi după rezumatul Anexei 4
+  din `docs/gradinita/A-curriculum-evaluare.md`; textul oficial al anexei nu e în depozit) și propozițiile-tip ale ciornei
+  (`server/gradinita-observatii.js`: `INDICATORI`, `construieste`). Aceiași indicatori la toate grupele; la grupa mică și
+  mijlocie educatoarea lasă fără nivel ce nu urmărește. De hotărât dacă la mică/mijlocie vrem alt set (Anexa 3 e pentru creșă).
+- [ ] **De hotărât (Flavian)**: legăm ciorna de cei 50 de indicatori Realizat/Nerealizat ai formularului CNPEE când avem textul
+  oficial al Anexei 1 (acum ciorna urmează doar secțiunile B.1–B.3.2 și „Observații, aprecieri, recomandări”).
+- Hotărârile mele (de confirmat cu Flavian):
+  - Văd: doar educatoarele grupei și directorul (și directorul școlii coordonatoare, care intră ca director). Nu văd:
+    secretariatul, contabilitatea, educatoarele altor grupe, părinții (nicio rută pe pagina părintelui).
+  - Scriu (observații, fișă, ciornă): doar educatoarele trecute la grupă; directorul citește (un director trecut la grupă ca
+    educatoare scrie). O observație o schimbă sau o șterge doar autoarea.
+  - Nimic nu se bifează automat: nici domeniile observației (la o activitate arătăm doar ce domenii susține), nici nivelurile.
+  - Golurile sunt despre caiet, nu despre copil: fără ordonare după număr, fără „sub media grupei”.
+  - Fișa se ține pe an școlar (septembrie–august); observațiile intră lângă indicatori din anul școlar curent.
+- [ ] **Păstrarea datelor (de hotărât)**: acum observațiile, fișele și ciornele rămân cât copilul e în grădiniță și se șterg
+  când copilul e scos (ștergerea copilului le ia cu ea). Propunere: ștergere automată după sfârșitul anului școlar următor celui
+  în care copilul a plecat la școală (raportul oficial se arhivează de grădiniță 2 ani, OME 6.584/2024 art. 6, dar acela e pe
+  hârtie/CNPEE, nu la noi); de trecut și în politica de confidențialitate (date despre dezvoltarea copilului, acces restrâns).
+
 ## 🧸 Grădinița: două produse noi, separate de școală (cerut pe 27.12.2026)
 Flavian: „școala și grădinița sunt 2 entități total diferite… odată ce ți-ai ales un branch, să se încarce branch-ul ăla”.
 Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D în același dosar.
@@ -185,8 +214,8 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
   alergiile cu acces restrâns, tabelul lunar pentru hrană, pagina părinților fără cont, grădinița demo, „❔ Cum fac?”.
   Hotărâri mele, de confirmat cu Flavian: părinții intră cu linkul copilului (fără cont, ca la școală); contabilitatea vede doar
   tabelul lunar de prezență; secretariatul nu vede alergiile; absența rezolvată se trece singură la prezență.
-- [ ] Grădinița: luna 2 (hrana și restituirile, jurnalul de observații), luna 3 (planificare, portofoliu, ciorna Raportului
-  descriptiv, înscrieri, pilot).
+- [ ] Grădinița: luna 2 (hrana și restituirile; jurnalul de observații făcut în v138), luna 3 (planificare, portofoliu,
+  înscrieri, pilot; ciorna Raportului descriptiv făcută în v138).
 - [ ] De verificat pe teren (secțiunea 7 din analiză): cele 18 documente, banii de hrană și DAS, ROFUIP pentru preșcolar.
 
 ## 🏫 Grădinițe private, after-school și biroul grădinițelor de stat (cerut pe 27.12.2026)

@@ -509,6 +509,9 @@ router.post('/:orgId/grupe/:gid/bife', (req, res) => {
   res.json(P.bifeazaActivitate(req.user, req.gradinita, gr, (req.body || {}).activitate_id, !!(req.body || {}).facut));
 });
 
+// ---------------------------------------------------------------- 📓 observații, 📋 fișa de apreciere, 📝 ciorna raportului
+require('./gradinita-observatii')(router);
+
 router.get('/:orgId/hrana/portii', (req, res) => {
   veziHrana(req.gradinita);
   res.json(H.portii(req.user, req.gradinita, req.query.zi));

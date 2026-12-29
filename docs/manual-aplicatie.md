@@ -123,7 +123,8 @@ aplicația.”
 9. **Contul meu**: date, parolă, notificări
 10. **Ce e nou** (pe versiuni)
 11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, programul pe 13 săptămâni, ideile de activități, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
-    cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță, sosirea și plecarea (v138), dimineața grupei (v138), opționalele la grădinița privată și plățile primite (v138)
+    cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță, sosirea și plecarea (v138), dimineața grupei (v138), opționalele la grădinița privată și plățile primite (v138),
+    jurnalul de observații, fișa de apreciere și ciorna Raportului descriptiv (v138)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138)
 
@@ -343,6 +344,16 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   loc de o liniuță. Butoanele fără text (◀ ▶ ✏️ ↩︎ 🗑️) au nume pentru cititorul de ecran. Erorile de rețea la „♻️ Link nou”,
   „A plecat din grădiniță”, „Șterge” (anunț, grupă) apar pe ecran, nu se pierd. „🗓️ Anul grupei” se încarcă la nevoie
   (`an-grupa.js`): pornirea portalului are cu 8 KB mai puțin cod.
+- **📓 Jurnalul de observații** (grădinița, fila grupei): educatoarea notează de pe telefon, în câteva secunde, ce a
+  văzut la unul sau mai mulți copii, cu domeniile A–E, data și, opțional, activitatea din săptămâna grupei; lista pe grupă
+  și pe copil, filtru pe domeniu, **🕳️ Golurile** (câte observații are fiecare copil la fiecare domeniu, fără clasament).
+  Le văd doar educatoarele grupei și directorul (articolul `gradinita-observatii`).
+- **📋 Fișa de apreciere** (A / D / Ns, în 3 momente): observațiile copilului stau lângă indicatorii domeniului, educatoarea
+  alege fiecare nivel; progresul copilului față de el însuși; „discutat cu familia”; tipărire pe copil și pentru toată grupa.
+  Indicatorii sunt o structură propusă, de verificat cu o educatoare (articolul `gradinita-fisa-apreciere`).
+- **📝 Ciorna Raportului descriptiv** (grupa mare): propoziții fixe, fără AI, din fișă și din observațiile alese; textul se
+  schimbă și se salvează; marcată „Ciornă, nu este documentul oficial”; tipărire (articolul `gradinita-raport-descriptiv`).
+  În grădinița demo: observații, fișa inițială la grupa mare și o ciornă.
 
 ### v137 (publicată pe 28.12.2026)
 - **🧸 Portalul grădiniței arată ca platforma școlii** (cerut de Flavian pe 28.12: „același UI UX și într-o parte și în

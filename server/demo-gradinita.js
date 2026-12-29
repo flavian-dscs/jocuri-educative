@@ -123,6 +123,7 @@ function refa(admin) {
   for (const [zi, motiv] of [[`${an}-12-01`, 'Ziua Națională'], [`${an}-12-25`, 'Crăciunul'], [`${an}-12-26`, 'Crăciunul'], [`${an}-01-01`, 'Anul Nou'], [`${an}-01-02`, 'Anul Nou'], [`${an}-06-01`, 'Ziua Copilului']]) {
     if (![0, 6].includes(new Date(`${zi}T12:00:00Z`).getUTCDay())) run('INSERT OR IGNORE INTO gr_zile_libere (org_id, zi, motiv) VALUES (?, ?, ?)', org.id, zi, motiv);
   }
+  require('./gradinita-observatii').demo(org); // 📓 observații, 📋 fișa inițială la grupa mare, 📝 o ciornă de raport
   return { id: org.id, name: org.name };
 }
 
