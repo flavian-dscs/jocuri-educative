@@ -8,11 +8,12 @@
 // opționalele copiilor, doi frați; luna trecută e închisă, cu plăți inventate: plătite, parțial și neplătite.
 // 🔐 Fiecare persoană de pe listă are codul ei de predare (îl vede doar pagina familiei).
 const crypto = require('node:crypto');
-const { one, run } = require('./db');
+const { all, one, run } = require('./db');
 const G = require('./gradinita');
 const A = require('./after-school'); // tabelele sosirii, plecării și temelor
 const S = require('./gradinita-seara'); // raportul de seară (același ca la grădiniță, cu temele)
 const H = require('./gradinita-hrana'); // 💳 încasările: prețurile, opționalele, programul copiilor
+const AC = require('./gradinita-acorduri'); // ✍️ acordurile părinților
 const { hashPassword } = require('./auth');
 
 const NUME_ORG = 'After-school demo „Ghiozdanul vesel”';
@@ -52,7 +53,7 @@ function refa(admin) {
   seed = 11;
   const org = organizatia();
   const g = { id: org.id, tip: 'after_school' };
-  for (const t of ['gr_grupe', 'gr_copii', 'gr_anunturi', 'gr_meniu', 'gr_cereri', 'gr_hrana_plata', 'gr_hrana_luna', 'gr_hrana_corectie', 'gr_zile_libere', 'gr_hrana_setari', 'as_cluburi', 'gr_plati']) run(`DELETE FROM ${t} WHERE org_id = ?`, org.id);
+  for (const t of ['gr_grupe', 'gr_copii', 'gr_anunturi', 'gr_meniu', 'gr_cereri', 'gr_hrana_plata', 'gr_hrana_luna', 'gr_hrana_corectie', 'gr_zile_libere', 'gr_hrana_setari', 'as_cluburi', 'gr_plati', 'gr_acorduri']) run(`DELETE FROM ${t} WHERE org_id = ?`, org.id);
   // 💳 prețurile (inventate, de exemplu): complet cu prânz și gustare, scurt cu gustare, doar teme fără masă
   H.salveazaSetari(admin || { id: null }, org.id, { taxa_normal: '650', tarif_normal: '22', taxa_prelungit: '450', tarif_prelungit: '8', taxa_saptamanal: '300', tarif_saptamanal: '', report: 'anuntate', ora_limita: '09:00', reducere_frati: '10', cont_plata: 'RO00 DEMO 0000 0000 0000 0000 · Ghiozdanul vesel SRL (cont inventat, pentru demo)', nota: 'Plata până pe 5 ale lunii, în contul de mai jos sau la recepție.' });
   const OPTIONALE = [ // inventate, ca exemplu
@@ -158,6 +159,12 @@ function refa(admin) {
       run('INSERT INTO gr_meniu (org_id, zi, masa, fel, alergeni) VALUES (?, ?, ?, ?, ?)', org.id, zi, 'gustare_dupa', m[2], m[3]);
     });
   }
+  // ✍️ acordurile: drumul de la școală, ieșirile, fotografiile din album; răspunsuri amestecate (unele nedate)
+  const ids = ['preluare_scoala', 'iesiri', 'foto_grup'].map((cheie) => AC.salveaza(admin || { id: null }, g, null, { cheie }).acord.id);
+  all('SELECT id, nume FROM gr_copii WHERE org_id = ? ORDER BY id', org.id).forEach((c, i) => {
+    if (i % 5 === 4) return;
+    ids.forEach((a, j) => { if (j < 2 || i % 3) run("INSERT INTO gr_acord_raspunsuri (acord_id, copil_id, versiune, da, semnatura, la) VALUES (?, ?, 1, ?, ?, datetime('now', ?))", a, c.id, j === 2 && i % 4 === 1 ? 0 : 1, `${MAME[i % MAME.length]} ${c.nume}, mama`, `-${10 - (i % 7)} days`); });
+  });
   return { id: org.id, name: org.name };
 }
 

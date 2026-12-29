@@ -65,6 +65,38 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [ ] **Flavian**: în Render → jocuri-educative → Logs, la ora căderii, caută rândurile de dinainte de „Exited with status 134”
   (de exemplu „FATAL ERROR: … heap out of memory” sau „Assertion failed”) și trimite-le; după ele știm ce reparăm.
 
+## ✍️ Grădinița G6 + G7 (analiza pieței, `docs/analiza-piata/README.md`; făcute pe 29.12.2026, v138)
+- [x] **G6 ✍️ Acordurile semnate de părinte** (grădinița și after-school-ul, pe pagina familiei `/p/<cod>`). Decizii luate de mine:
+  - Lista o face doar directorul/administratorul; o văd secretariatul/recepția și educatoarele/animatorii (doar grupele lor);
+    contabilitatea nu. Modele propuse: fotografii în albumul grupei, fotografii pe pagina publică, ieșirile, informarea despre
+    rapoarte (la after-school doar raportul de seară), crema de soare; la after-school și drumul de la școală. Plus acorduri scrise de centru.
+  - Semnătura = numele scris de părinte (respins dacă are 3 cifre la rând: fără CNP / serie); păstrăm data și ora. Fiecare
+    răspuns e un rând nou (istoricul nu se șterge); textele fiecărei versiuni se păstrează (`gr_acord_versiuni`).
+  - Textul schimbat = versiune nouă: răspunsurile de dinainte apar „pentru textul vechi”, iar serverul nu mai primește
+    răspunsuri la versiunea veche (409). Doar titlul schimbat nu cere din nou răspunsul.
+  - Nimic nu se presupune: fără răspuns, „Nu” sau răspuns la textul vechi = fără acord (`areAcord(copil, cheie)`, de folosit la album).
+  - „Scoate din listă” ascunde acordul de părinți dacă are răspunsuri (istoricul rămâne); fără răspunsuri îl șterge.
+  - [ ] **De verificat cu un jurist**: textele modelelor sunt un *model propus, de verificat cu un jurist* (GDPR, regulamentul
+    intern); pe ecran scrie la fel. Nu sunt formulare oficiale.
+  - [ ] **Albumul și fotografiile rămân blocate** până hotărăște Flavian unde se păstrează fișierele (server în UE, ștergerea);
+    acordul pentru fotografii se poate cere de acum.
+- [x] **G7 💶 Tabelul pentru stimulentul educațional și „Masă sănătoasă”** (doar grădinița de stat; meniul „💶 Stimulentul și
+  „Masă sănătoasă””: directorul, secretariatul, contabilitatea). Decizii luate de mine:
+  - Despre familie păstrăm doar bifa „stimulent” (și bifa „Masă sănătoasă”), puse de director; nimic despre venituri sau ancheta socială.
+  - Aplicația nu are „absență motivată” (are motivul notat: boală, învoire, familie, alt motiv): tabelul arată „absent: boală”,
+    „absent: alt motiv notat”, „absent: fără motiv notat” și o coloană goală „Absențe motivate (de completat)”. Nu aplicăm
+    reguli de acordare (nici pragul de absențe): aplicația nu hotărăște cine primește stimulentul.
+  - Porțiile „Masă sănătoasă” = zilele prezent ale copiilor bifați, pe zi și pe lună. Zilele libere trecute la hrană ies din zilele lunii.
+  - Eticheta „Tabel de lucru, nu documentul oficial; verificați formatul cerut de primărie/ISJ” e pe ecran, la tipar și în CSV.
+  - [ ] De cerut 2–3 formate reale de la DAS/primării și ISJ, ca să potrivim coloanele (acum sunt ale noastre).
+- [x] **🚀 Trusa de pornire pentru director** (grădinița; nu și la after-school deocamdată): opt pași bifați din datele reale
+  (datele grădiniței, grupele, educatoarele, copiii, linkurile părinților, meniul, acordurile, prima zi). La prima intrare
+  fără grupe se deschide singură (o dată pe sesiune); pe prima pagină e un card cât mai sunt pași, apoi doar un link.
+  Pasul „linkurile” e făcut când biletele au fost deschise pentru tipar la toate grupele sau jumătate din familii au deschis
+  pagina (am adăugat doar data ultimei deschideri a paginii, `gr_copii.vazut_la`). Datele grădiniței (adresa, telefonul
+  grădiniței, nu ale copiilor) se scriu în trusă și apar pe scrisoarea pentru părinți (o pagină, formală, fără nimic de vânzare).
+  - [ ] Rămân din propunerea 12: prezentarea de 5 minute pentru consiliul profesoral și afișul cu QR pentru avizier; trusa și la after-school.
+
 ## 🧸 Grădinița, 28.12.2026: ce a cerut Flavian după ce a văzut grădinița demo
 - [x] **Același UI ca platforma școlii** („nu poți să-mi faci cu totul alt UI UX”): meniul în stânga, cu grupurile Biroul și
   Contabilitate; tema mov rămâne (i-a plăcut tema aleasă, nu „doar mov”). Și la after-school. v137.

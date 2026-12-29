@@ -7,6 +7,8 @@ const { all, one, run } = require('./db');
 const G = require('./gradinita');
 const H = require('./gradinita-hrana');
 const S = require('./gradinita-seara');
+const AC = require('./gradinita-acorduri'); // ✍️ acordurile părinților
+const SM = require('./gradinita-stimulent'); // 💶 stimulentul, „Masă sănătoasă”, 🚀 trusa de pornire
 require('./after-school'); // 🚪 tabelele sosirii și plecării (as_persoane), comune cu after-school-ul
 const { hashPassword } = require('./auth');
 
@@ -51,6 +53,8 @@ function refa(admin) {
   run('DELETE FROM gr_anunturi WHERE org_id = ?', org.id);
   run('DELETE FROM gr_meniu WHERE org_id = ?', org.id);
   run('DELETE FROM gr_cereri WHERE org_id = ?', org.id);
+  run('DELETE FROM gr_acorduri WHERE org_id = ?', org.id);
+  run('DELETE FROM gr_pornire WHERE org_id = ?', org.id);
   for (const t of ['gr_hrana_plata', 'gr_hrana_luna', 'gr_hrana_corectie', 'gr_zile_libere', 'gr_hrana_setari']) run(`DELETE FROM ${t} WHERE org_id = ?`, org.id);
   const azi = G.azi();
   const zile = [];
@@ -123,7 +127,45 @@ function refa(admin) {
   for (const [zi, motiv] of [[`${an}-12-01`, 'Ziua Națională'], [`${an}-12-25`, 'Crăciunul'], [`${an}-12-26`, 'Crăciunul'], [`${an}-01-01`, 'Anul Nou'], [`${an}-01-02`, 'Anul Nou'], [`${an}-06-01`, 'Ziua Copilului']]) {
     if (![0, 6].includes(new Date(`${zi}T12:00:00Z`).getUTCDay())) run('INSERT OR IGNORE INTO gr_zile_libere (org_id, zi, motiv) VALUES (?, ?, ?)', org.id, zi, motiv);
   }
+  acorduriDemo(admin || ed1, org);
   return { id: org.id, name: org.name };
+}
+
+// ✍️ acordurile (răspunsuri amestecate: da, nu, nedate; la ieșiri textul s-a schimbat după primele răspunsuri),
+// 💶 copiii bifați pentru stimulent și „Masă sănătoasă”, 🚀 trusa de pornire aproape gata (linkurile: două grupe din trei)
+function acorduriDemo(user, org) {
+  run("UPDATE organizations SET address = 'Strada Florilor nr. 1 (adresă de probă)', phone = '0268 000 000' WHERE id = ?", org.id);
+  const g = { id: org.id, tip: 'gradinita' };
+  const ids = {};
+  for (const cheie of ['foto_grup', 'iesiri', 'raport', 'crema']) ids[cheie] = AC.salveaza(user, g, null, { cheie }).acord.id;
+  ids.stomatolog = AC.salveaza(user, g, null, { titlu: 'Controlul stomatologic la grădiniță', text: 'Sunt de acord ca medicul stomatolog al cabinetului școlar să facă un control gratuit al dinților copilului meu, la grădiniță, în prezența educatoarei. Rezultatul îl primesc în scris.' }).acord.id;
+  const copii = all('SELECT c.*, g.nume AS grupa FROM gr_copii c JOIN gr_grupe g ON g.id = c.grupa_id WHERE c.org_id = ? ORDER BY c.id', org.id);
+  const raspuns = (acord, c, da, zile, versiune = 1) => run(`INSERT INTO gr_acord_raspunsuri (acord_id, copil_id, versiune, da, semnatura, la) VALUES (?, ?, ?, ?, ?, datetime('now', ?))`,
+    acord, c.id, versiune, da ? 1 : 0, `${MAME[c.id % MAME.length]} ${c.nume}, mama`, `-${zile} days`);
+  copii.forEach((c, i) => {
+    if (i % 6 === 5) return; // câteva familii n-au răspuns încă la nimic
+    raspuns(ids.foto_grup, c, i % 9 !== 3, 20 - (i % 10));
+    raspuns(ids.raport, c, true, 19 - (i % 10));
+    if (i % 4 !== 1) raspuns(ids.crema, c, i % 7 !== 2, 18 - (i % 10));
+    if (i % 3 === 0) raspuns(ids.stomatolog, c, i % 2 === 0, 6);
+    if (i % 4 === 0) raspuns(ids.iesiri, c, true, 25); // răspunsuri pentru textul vechi al ieșirilor
+  });
+  // o familie și-a schimbat răspunsul la fotografii (istoricul rămâne)
+  raspuns(ids.foto_grup, copii[0], false, 2);
+  // textul ieșirilor s-a schimbat (s-a adăugat parcul): primele răspunsuri sunt acum „pentru textul vechi”
+  const ies = one('SELECT text FROM gr_acorduri WHERE id = ?', ids.iesiri).text;
+  run("UPDATE gr_acorduri SET text = ?, created_at = datetime('now', '-30 days') WHERE id = ?", ies.replace('(plimbări, parcul, biblioteca, vizite la școală)', '(plimbări, biblioteca, vizite la școală)'), ids.iesiri);
+  run("UPDATE gr_acord_versiuni SET text = (SELECT text FROM gr_acorduri WHERE id = ?), la = datetime('now', '-30 days') WHERE acord_id = ?", ids.iesiri, ids.iesiri);
+  AC.salveaza(user, g, ids.iesiri, { text: ies });
+  run("UPDATE gr_acorduri SET schimbat_la = datetime('now', '-10 days') WHERE id = ?", ids.iesiri);
+  run("UPDATE gr_acord_versiuni SET la = datetime('now', '-10 days') WHERE acord_id = ? AND versiune = 2", ids.iesiri);
+  copii.forEach((c, i) => { if (i % 3 === 1 || (i % 4 === 0 && i % 8 === 0)) raspuns(ids.iesiri, c, i % 10 !== 7, 1 + (i % 8), 2); });
+  // 💶 stimulentul (doar bifa) și „Masă sănătoasă” (toți copiii, mai puțin unul)
+  copii.forEach((c, i) => SM.bifeaza(user, g, c.id, { stimulent: [3, 10, 17, 22, 29].includes(i), masa: i !== 7 }));
+  // 🚀 biletele tipărite la două grupe din trei; 14 familii au deschis pagina
+  const grupe = all('SELECT id FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY id', org.id);
+  for (const gr of grupe.slice(0, 2)) SM.biletTiparit(gr.id);
+  for (const c of copii.slice(0, 14)) run("UPDATE gr_copii SET vazut_la = datetime('now', '-2 days') WHERE id = ?", c.id);
 }
 
 module.exports = { refa, NUME_ORG };

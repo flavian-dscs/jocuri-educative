@@ -16,6 +16,8 @@ const CC = require('../centru-cod'); // 🎒➜🏠 codul centrului și familiil
 const A = require('../after-school');
 const AJ = require('../as-joc');
 const ST = require('../structuri'); // 🏫 grădinița-structură și școala coordonatoare
+const AC = require('../gradinita-acorduri'); // ✍️ acordurile părinților
+const SM = require('../gradinita-stimulent'); // 💶 stimulentul și „Masă sănătoasă”; 🚀 trusa de pornire
 
 function faRuter(tip = 'gradinita') {
 const AS = tip === 'after_school';
@@ -36,7 +38,8 @@ function copilParinte(req) {
 }
 router.get('/p/:cod', (req, res) => {
   const c = copilParinte(req);
-  res.json({ ...G.paginaParinte(c), plata: H.plataParinte(c), optionale: H.optionaleParinte(c), seara: S.pentruParinte(c), preluare: A.pentruParinte(c, AS), acasa: AS ? CC.pentruParinte(c) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 sosirea, plecarea și lista (la grădiniță și la after-school; temele doar la after-school)
+  SM.vazut(c.id); // 👀 doar data (trusa de pornire: câte familii au deschis linkul)
+  res.json({ ...G.paginaParinte(c), acorduri: AC.pentruParinte(c), plata: H.plataParinte(c), optionale: H.optionaleParinte(c), seara: S.pentruParinte(c), preluare: A.pentruParinte(c, AS), acasa: AS ? CC.pentruParinte(c) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 sosirea, plecarea și lista (la grădiniță și la after-school; temele doar la after-school)
 });
 // 👥 familia ține și ea lista celor care pot veni după copil: adaugă persoane și le scoate doar pe cele adăugate de ea
 router.post('/p/:cod/persoane', (req, res) => {
@@ -61,6 +64,13 @@ router.post('/p/:cod/citit/:id', (req, res) => {
   if (!a) throw new HttpError(404, 'Anunțul nu există.');
   run('INSERT OR IGNORE INTO gr_anunt_citit (anunt_id, copil_id) VALUES (?, ?)', a.id, c.id);
   res.json({ ok: true });
+});
+// ✍️ răspunsul familiei la un acord (Da / Nu, numele ca semnătură); se poate schimba oricând, istoricul rămâne
+router.post('/p/:cod/acorduri/:id', (req, res) => {
+  const c = copilParinte(req);
+  const acorduri = AC.raspunde(c, req.params.id, req.body || {});
+  log(null, c.org_id, `acord ${req.body?.raspuns === 'da' ? 'dat' : 'refuzat'} de familie (${CE})`, { copil: c.id, acord: Number(req.params.id) });
+  res.status(201).json({ acorduri });
 });
 router.post('/p/:cod/cereri', (req, res) => res.status(201).json({ cerere: G.cerereNoua(copilParinte(req), req.body || {}) }));
 if (AS) {
@@ -142,6 +152,7 @@ router.param('orgId', (req, _res, next, id) => {
   next();
 });
 const doarAdmin = (g) => { if (!G.eAdmin(g)) throw new HttpError(403, AS ? 'Doar administratorul și recepția pot face asta.' : 'Doar directorul și secretariatul pot face asta.'); };
+const veziAcorduri = (g) => ['director', 'secretariat', 'profesor'].includes(g.role);
 const doarConducere = (g) => { if (!G.eConducere(g)) throw new HttpError(403, AS ? 'Doar administratorul poate face asta.' : 'Doar directorul poate face asta.'); };
 
 /** Prima pagină: grupele văzute, ce e nou (cereri), dacă azi s-a notat prezența, ziua de azi. */
@@ -156,7 +167,8 @@ router.get('/:orgId', (req, res) => {
   }));
   res.json({
     gradinita: { id: g.id, name: g.name, city: g.city, demo: !!g.demo, role: g.role, eticheta: ET[g.role] || g.role, tip, privat: !AS && !!g.privat, scoala: AS ? null : ST.scoalaDe(g.id), prin_scoala: g.prin_scoala || null }, clase: AS ? G.CLASE : undefined,
-    poate: { grupe: G.eAdmin(g), personal: G.eConducere(g), meniu: G.eAdmin(g), anunt_toata: G.eConducere(g), prezenta_luna: G.eAdmin(g) || g.role === 'contabilitate' || g.role === 'profesor' },
+    poate: { grupe: G.eAdmin(g), personal: G.eConducere(g), meniu: G.eAdmin(g), anunt_toata: G.eConducere(g), prezenta_luna: G.eAdmin(g) || g.role === 'contabilitate' || g.role === 'profesor', acorduri: veziAcorduri(g), stimulent: !AS && !g.privat && ['director', 'secretariat', 'contabilitate'].includes(g.role) },
+    pornire: !AS && G.eConducere(g) ? SM.rezumatPornire(g) : undefined, // 🚀 trusa de pornire (directorul)
     zi, grupe, niveluri: AS ? { combinata: 'Grupa after-school' } : G.NIVELURI, programe: AS ? {} : G.PROGRAME, alergeni: G.ALERGENI, mese: AS ? MESE_AS : G.MESE, motive: G.MOTIVE, tipuri: G.tipuriPentru(tip), stari: G.STARI, zile_aviz: G.ZILE_AVIZ,
     toate_grupele: G.eAdmin(g) || g.role === 'contabilitate' ? all('SELECT id, nume FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY nume', g.id) : undefined,
   });
@@ -323,6 +335,7 @@ router.get('/:orgId/grupe/:gid/bilete', async (req, res) => {
   doarAdmin(req.gradinita);
   const gr = G.grupa(req.user, req.gradinita, req.params.gid);
   const baza = `${req.protocol}://${req.get('host')}`;
+  SM.biletTiparit(gr.id); // 🚀 pentru trusa de pornire: biletele grupei au fost deschise pentru tipar
   const bilete = [];
   for (const c of G.copiiGrupei(gr.id)) {
     const link = `${baza}${BAZA}/p/${c.token}`;
@@ -450,6 +463,37 @@ router.put('/:orgId/grupe/:gid/cereri/:id', (req, res) => {
   res.json({ cerere: G.cerereOut(one("SELECT r.*, (c.prenume || ' ' || c.nume) AS copil FROM gr_cereri r JOIN gr_copii c ON c.id = r.copil_id WHERE r.id = ?", r.id)) });
 });
 
+// ---------------------------------------------------------------- ✍️ acordurile părinților (grădinița și after-school-ul)
+const doarAcorduri = (g) => { if (!veziAcorduri(g)) throw new HttpError(403, 'Acordurile le văd directorul, secretariatul și educatoarele.'); };
+router.get('/:orgId/acorduri', (req, res) => { doarAcorduri(req.gradinita); res.json(AC.lista(req.user, req.gradinita)); });
+router.post('/:orgId/acorduri', (req, res) => {
+  doarConducere(req.gradinita);
+  const r = AC.salveaza(req.user, req.gradinita, null, req.body || {});
+  log(req.user.id, req.gradinita.id, `${CE}: acord adăugat`, { acord: r.acord.id, titlu: r.acord.titlu });
+  res.status(201).json(r);
+});
+router.put('/:orgId/acorduri/:id', (req, res) => {
+  doarConducere(req.gradinita);
+  const r = AC.salveaza(req.user, req.gradinita, Number(req.params.id), req.body || {});
+  log(req.user.id, req.gradinita.id, `${CE}: acord ${r.versiune_noua ? 'cu text nou (părinții sunt întrebați din nou)' : 'schimbat'}`, { acord: r.acord.id, versiune: r.acord.versiune, activ: r.acord.activ });
+  res.json(r);
+});
+router.delete('/:orgId/acorduri/:id', (req, res) => {
+  doarConducere(req.gradinita);
+  const r = AC.scoate(req.gradinita, Number(req.params.id));
+  log(req.user.id, req.gradinita.id, `${CE}: acord scos din listă`, { acord: Number(req.params.id), sters: r.sters });
+  res.json(r);
+});
+router.get('/:orgId/grupe/:gid/acorduri', (req, res) => {
+  doarAcorduri(req.gradinita);
+  res.json(AC.grupa(req.gradinita, G.grupa(req.user, req.gradinita, req.params.gid)));
+});
+router.get('/:orgId/grupe/:gid/acorduri/copii/:cid', (req, res) => {
+  doarAcorduri(req.gradinita);
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  res.json(AC.istoric(req.gradinita, G.copilDinGrupa(gr, req.params.cid)));
+});
+
 // ---------------------------------------------------------------- meniul
 router.get('/:orgId/meniu', (req, res) => res.json(G.meniuSaptamana(req.gradinita.id, req.query.zi, tip)));
 router.put('/:orgId/meniu', (req, res) => {
@@ -507,6 +551,52 @@ router.post('/:orgId/grupe/:gid/plan/:slot/facut', (req, res) => {
 router.post('/:orgId/grupe/:gid/bife', (req, res) => {
   const gr = grupaPlan(req);
   res.json(P.bifeazaActivitate(req.user, req.gradinita, gr, (req.body || {}).activitate_id, !!(req.body || {}).facut));
+});
+
+// ---------------------------------------------------------------- 💶 stimulentul educațional și „Masă sănătoasă” (grădinița de stat)
+router.get('/:orgId/stimulent', (req, res) => {
+  const g = req.gradinita;
+  SM.doarStat(g);
+  SM.veziTabel(g);
+  const luna = req.query.luna || G.azi().slice(0, 7);
+  const grupe = SM.grupeleOrg(g);
+  const gr = req.query.grupa ? SM.grupaOrg(g, req.query.grupa) : grupe[0];
+  res.json({ grupe: grupe.map((x) => ({ id: x.id, nume: x.nume })), tabel: gr ? SM.tabel(gr, luna) : null, luna, eticheta: SM.ETICHETA, poate_bifa: G.eConducere(g) });
+});
+router.put('/:orgId/stimulent/copii/:cid', (req, res) => {
+  const g = req.gradinita;
+  SM.doarStat(g);
+  doarConducere(g);
+  const r = SM.bifeaza(req.user, g, req.params.cid, req.body || {});
+  log(req.user.id, g.id, 'grădiniță: bifele pentru stimulent / Masă sănătoasă', { copil: r.id, stimulent: r.stimulent, masa: r.masa });
+  res.json(r);
+});
+router.put('/:orgId/stimulent/grupe/:gid/masa', (req, res) => {
+  const g = req.gradinita;
+  SM.doarStat(g);
+  doarConducere(g);
+  const gr = SM.grupaOrg(g, req.params.gid);
+  SM.masaGrupa(req.user, g, gr, !!req.body?.masa);
+  log(req.user.id, g.id, 'grădiniță: Masă sănătoasă pentru toată grupa', { grupa: gr.id, masa: !!req.body?.masa });
+  res.json({ ok: true });
+});
+router.get('/:orgId/stimulent/luna/:luna/tabel.csv', (req, res) => {
+  const g = req.gradinita;
+  SM.doarStat(g);
+  SM.veziTabel(g);
+  const f = SM.csv(g, req.params.luna, req.query.grupa ? Number(req.query.grupa) : null);
+  log(req.user.id, g.id, 'grădiniță: tabelul pentru stimulent și Masă sănătoasă descărcat', { luna: req.params.luna });
+  res.set('Content-Type', 'text/csv; charset=utf-8').set('Content-Disposition', `attachment; filename="${f.nume}"`).send(f.text);
+});
+
+// ---------------------------------------------------------------- 🚀 trusa de pornire (directorul)
+router.get('/:orgId/pornire', (req, res) => { doarConducere(req.gradinita); res.json({ ...SM.pornire(req.gradinita, BAZA), director: req.user.name }); });
+router.put('/:orgId/pornire', (req, res) => { doarConducere(req.gradinita); SM.ascunde(req.gradinita, !!req.body?.ascunsa); res.json({ ascunsa: !!req.body?.ascunsa }); });
+router.put('/:orgId/date', (req, res) => {
+  doarConducere(req.gradinita);
+  const d = SM.salveazaDatele(req.gradinita, req.body || {});
+  log(req.user.id, req.gradinita.id, 'datele grădiniței', { nume: d.name });
+  res.json({ date: d });
 });
 
 router.get('/:orgId/hrana/portii', (req, res) => {

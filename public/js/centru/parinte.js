@@ -20,7 +20,7 @@ const scurt = (zi) => { const d = new Date(`${zi}T12:00:00Z`); return `${d.getUT
 const azi = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(new Date());
 const card = (titlu, ...c) => h('section', { class: 'g-card' }, titlu ? h('h2', {}, titlu) : null, ...c.filter(Boolean));
 
-export async function parinte(app, cod, trimis = null) {
+export async function parinte(app, cod, trimis = null, acordOk = null) {
   let d;
   try {
     d = await api.get(`${B}/p/${encodeURIComponent(cod)}`);
@@ -29,12 +29,15 @@ export async function parinte(app, cod, trimis = null) {
     return;
   }
   const reia = (ok) => parinte(app, cod, typeof ok === 'string' ? ok : null);
+  const reiaAcord = (ok) => parinte(app, cod, null, ok);
   const { copil } = d;
   const necitite = d.anunturi.filter((a) => !a.citit).length;
+  const deRaspuns = (d.acorduri || []).some((a) => a.stare === 'nedat' || a.stare === 'vechi'); // ✍️ sus, cât timp sunt acorduri fără răspuns
   app.replaceChildren(h('div', { class: 'g-layout g-parinte' },
     h('header', { class: 'g-bara' }, h('span', { class: 'g-logo' }, tx('🧸 '), h('b', {}, copil.gradinita)), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-muted' }, copil.grupa)),
     h('main', { class: 'g-pagina' },
       h('div', { class: 'g-titlu' }, h('h1', {}, `Bună ziua! Pagina lui ${copil.prenume}`), h('p', { class: 'g-muted' }, tx(`În ultimele 30 de zile: ${d.prezenta.prezente} zile la grădiniță${d.prezenta.absente ? `, ${d.prezenta.absente} ${d.prezenta.absente === 1 ? 'zi' : 'zile'} absent` : ''}.`))),
+      deRaspuns ? acorduri(d, cod, reiaAcord, acordOk) : null,
       saptamana(d),
       echipa(d),
       preluare(d, cod, reia),
@@ -43,10 +46,65 @@ export async function parinte(app, cod, trimis = null) {
       anunturi(d, cod, necitite, reia),
       plata(d),
       optionale(d),
+      deRaspuns ? null : acorduri(d, cod, reiaAcord, acordOk),
       cereri(d, cod, reia, trimis),
       meniu(d),
       acasa(d),
       h('p', { class: 'g-mic' }, tx('Linkul acestei pagini e doar pentru familia copilului: nu îl dați mai departe. Dacă l-ați pierdut sau a ajuns la altcineva, cereți grădiniței un link nou.')))));
+}
+
+// ✍️ Acordurile cerute de centru: tot textul, „Da” sau „Nu” cu numele ca semnătură; se pot schimba oricând (istoricul rămâne).
+// Cât timp nu e răspuns (sau textul s-a schimbat), centrul îl socotește „Nu”.
+const cand = (la) => (la ? new Date(`${la.replace(' ', 'T')}Z`).toLocaleString('ro-RO', { timeZone: 'Europe/Bucharest', day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '');
+const CHEIE_SEMN = 'je:centru:semnatura';
+function acorduri(d, cod, reia, ok) {
+  const lista = d.acorduri || [];
+  if (!lista.length) return null;
+  const n = lista.filter((a) => a.stare === 'nedat' || a.stare === 'vechi').length;
+  const c = card(`✍️ Acordurile${n ? ` (${n} de răspuns)` : ''}`,
+    ok ? h('p', { class: 'g-ok', role: 'status' }, ok) : null,
+    h('p', { class: 'g-mic' }, tx('Citiți fiecare acord și răspundeți „Da” sau „Nu”, cu numele dumneavoastră ca semnătură. Răspunsul îl puteți schimba oricând, de aici. Cât timp nu răspundeți, grădinița îl socotește „Nu”.')),
+    h('div', { class: 'g-lista' }, ...lista.map((a) => unAcord(a, cod, reia))));
+  if (ok) requestAnimationFrame(() => c.scrollIntoView({ block: 'start' }));
+  return c;
+}
+function unAcord(a, cod, reia) {
+  const STARE = { da: ['verde', '✅ Ați răspuns: Da'], nu: ['rosu', '❌ Ați răspuns: Nu'], vechi: ['galben', '⚠️ Textul s-a schimbat: vă rugăm să răspundeți din nou'], nedat: ['galben', 'Fără răspuns încă (se socotește „Nu”)'] }[a.stare];
+  const loc = h('div');
+  const err = h('div', { 'aria-live': 'polite' });
+  let semnTinut = '';
+  try { semnTinut = localStorage.getItem(CHEIE_SEMN) || ''; } catch { /* fără localStorage */ }
+  const formular = () => {
+    const nume = h('input', { name: 'semnatura', maxLength: 80, required: true, autocomplete: 'name', value: a.ultim?.semnatura || semnTinut, placeholder: 'De exemplu: Ana Popescu, mama' });
+    const trimite = async (raspuns, buton) => {
+      if (!nume.reportValidity()) return;
+      buton.disabled = true;
+      try {
+        await api.post(`${B}/p/${encodeURIComponent(cod)}/acorduri/${a.id}`, { raspuns, semnatura: nume.value, versiune: a.versiune });
+        try { localStorage.setItem(CHEIE_SEMN, nume.value); } catch { /* fără localStorage */ }
+        reia(`✓ Am primit răspunsul „${raspuns === 'da' ? 'Da' : 'Nu'}” la „${a.titlu}”.`);
+      } catch (ex) { err.replaceChildren(h('p', { class: 'g-eroare', role: 'alert' }, ex.message)); buton.disabled = false; }
+    };
+    loc.replaceChildren(h('form', { class: 'g-form', onsubmit: (e) => e.preventDefault() },
+      h('label', {}, 'Numele dumneavoastră (semnătura)', nume),
+      h('p', { class: 'g-mic' }, 'Doar numele, fără CNP sau serie de buletin. Păstrăm data și ora răspunsului.'),
+      h('div', { class: 'g-acord-butoane' },
+        h('button', { class: 'g-btn', type: 'button', onclick: (e) => trimite('da', e.currentTarget) }, '✅ Da, sunt de acord'),
+        h('button', { class: 'g-btn alb', type: 'button', onclick: (e) => trimite('nu', e.currentTarget) }, '❌ Nu sunt de acord'),
+        a.stare === 'da' || a.stare === 'nu' ? h('button', { class: 'g-btn alb', type: 'button', onclick: () => loc.replaceChildren() }, 'Renunță') : null),
+      err));
+  };
+  const el = h('article', { class: `g-acord ${a.stare}` },
+    h('div', { class: 'g-rand' }, h('b', {}, a.titlu), h('span', { class: 'g-spatiu' }), h('span', { class: `g-eticheta ${STARE[0]}` }, STARE[1])),
+    h('p', { class: 'g-text' }, a.text),
+    a.stare === 'vechi' ? h('p', { class: 'g-mic' }, `Textul s-a schimbat pe ${cand(a.schimbat_la)}. Răspunsul dat înainte era pentru textul vechi și nu mai contează.`) : null,
+    a.stare === 'da' || a.stare === 'nu' ? h('div', { class: 'g-rand' }, h('span', { class: 'g-mic' }, `Semnat: ${a.ultim.semnatura}, ${cand(a.ultim.la)}.`), h('span', { class: 'g-spatiu' }),
+      h('button', { class: 'g-btn alb mic', type: 'button', onclick: formular }, '✏️ Schimbă răspunsul')) : null,
+    loc,
+    a.istoric.length > 1 || a.stare === 'vechi' ? h('details', {}, h('summary', { class: 'g-mic' }, `Răspunsurile de până acum (${a.istoric.length})`),
+      h('ul', { class: 'g-lista g-linii' }, ...a.istoric.map((x) => h('li', {}, `${cand(x.la)} · ${x.da ? 'Da' : 'Nu'} · ${x.semnatura}${x.pentru_textul_vechi ? ' · pentru textul vechi' : ''}`)))) : null);
+  if (a.stare === 'nedat' || a.stare === 'vechi') formular();
+  return el;
 }
 
 function anunturi(d, cod, necitite, reia) {

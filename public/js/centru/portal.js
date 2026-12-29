@@ -176,16 +176,19 @@ function meniu() {
     h('div', { class: 'g-nav-title' }, stare.org.name),
     multe.length > 1 ? h('select', { class: 'g-org-switch', 'aria-label': t('Grădinița'), onchange: (e) => (localStorage.setItem(CHEIE, e.target.value), mergi(B, true), porneste()) }, multe.map((o) => h('option', { value: o.id, selected: o.id === stare.org.id }, o.name))) : null,
     navLink(B, '🏠', 'Prima pagină', true),
+    info.pornire ? navLink(`${B}/pornire`, '🚀', 'Trusa de pornire') : null,
     grup('grupe', AS ? '🎒' : '🧸', grupe.length === 1 ? t('Grupa mea') : t('Grupele mele'), grupe),
     ...luna,
     navLink(`${B}/meniu`, '🍽️', 'Meniul săptămânii'),
     MODULE.idei ? navLink(`${B}/saptamani`, '📅', 'Programul pe tot anul') : null,
     MODULE.idei || AS ? navLink(`${B}/idei`, '💡', AS ? 'Idei după teme' : 'Idei de activități') : null,
     roleAdmin() ? navLink(`${B}/grupe`, '🧩', t('Grupele și educatoarele')) : null,
+    info.poate.acorduri ? navLink(`${B}/acorduri`, '✍️', 'Acordurile părinților') : null,
     info.poate.personal ? navLink(`${B}/personal`, '👥', 'Personalul') : null,
     birouHrana() ? navLink(`${B}/portii`, '🍲', 'Porțiile pentru mâine') : null,
     birouHrana() ? navLink(`${B}/hrana`, '💰', g.privat ? 'Situația lunară de plată' : 'Hrana pe lună') : null,
     MODULE.incasari && birouPlata() ? navLink(`${B}/incasari`, '💳', 'Încasările') : null,
+    info.poate.stimulent ? navLink(`${B}/stimulent`, '💶', 'Stimulentul și „Masă sănătoasă”') : null,
     ...birou)];
 }
 
@@ -319,6 +322,9 @@ async function ruta() {
     if (p === '/incasari' && MODULE.incasari && birouPlata()) return await hranaPagina(stare.info.zi.slice(0, 7));
     if (p === '/grupe' && roleAdmin()) return await grupePagina();
     if (p === '/personal' && stare.info.poate.personal) return await personalPagina();
+    if (p === '/acorduri' && stare.info.poate.acorduri) return await acorduriPagina();
+    if (p === '/stimulent' && stare.info.poate.stimulent) return await stimulentPagina();
+    if (p === '/pornire' && stare.info.pornire) return await pornirePagina();
     if (p === '/ajutor') return await ajutorPagina();
     return acasa();
   } catch (e) {
@@ -330,8 +336,12 @@ async function ruta() {
 function acasa() {
   const { info } = stare;
   const grupe = info.grupe;
+  // 🚀 la prima folosire (nicio grupă încă), directorul începe cu trusa de pornire; o dată pe sesiune
+  const cheiePornire = `${CHEIE}:pornire:${stare.org.id}`;
+  if (info.pornire && !info.pornire.ascunsa && !grupe.length && !sessionStorage.getItem(cheiePornire)) { sessionStorage.setItem(cheiePornire, '1'); return mergi(`${B}/pornire`, true); }
   pagina(
     h('div', { class: 'g-titlu' }, h('h1', {}, `Bun venit, ${stare.eu.user.name.split(' ')[0]}!`), h('p', { class: 'g-muted' }, `Azi: ${data(info.zi)}`)),
+    cardPornire(),
     info.gradinita.demo ? nota(t('🧪 Este grădinița demo: copiii, părinții și cererile sunt inventate.')) : null,
     info.gradinita.prin_scoala ? nota(`🏫 Intrați din contul școlii coordonatoare (${info.gradinita.prin_scoala.name}), ca ${info.gradinita.eticheta.toLowerCase()}.`) : null,
     grupe.length
@@ -352,6 +362,17 @@ function acasa() {
     !AS && stare.info.poate.personal && !info.gradinita.prin_scoala ? tipGradinita() : null,
     stare.eu.user.is_superadmin ? cardDemo() : null,
   );
+}
+
+/** 🚀 Trusa de pornire pe prima pagină (directorul): mare cât mai sunt pași, apoi doar un link. */
+function cardPornire() {
+  const p = stare.info.pornire;
+  if (!p) return null;
+  if (p.ascunsa || p.facuti === p.total) return h('p', { class: 'g-mic' }, link(`🚀 Trusa de pornire (${p.facuti} din ${p.total} pași)`, `${B}/pornire`, 'g-btn alb mic'));
+  return card('🚀 Trusa de pornire',
+    h('p', {}, `${p.facuti} din ${p.total} pași făcuți: datele grădiniței, grupele, educatoarele, copiii, linkurile părinților, meniul, acordurile și prima zi.`),
+    h('progress', { class: 'g-progres', max: p.total, value: p.facuti, 'aria-label': `${p.facuti} din ${p.total} pași` }),
+    link('🚀 Deschide trusa de pornire', `${B}/pornire`, 'g-btn'));
 }
 
 /** 📲 After-school: codul centrului pentru aplicația de acasă și cifrele (fără nume, fără cine plătește). */
@@ -456,6 +477,7 @@ const FILE = [
   ['cereri', '✉️ Cereri'],
   ...(MODULE.seara ? [['seara', '🌙 Raportul de seară']] : []),
   ['luna', '📅 Pe lună'],
+  ['acorduri', '✍️ Acordurile'],
   ...(MODULE.idei ? [['an', '🗓️ Anul grupei']] : []),
 ];
 async function grupaPagina(id, fila) {
@@ -486,7 +508,7 @@ async function grupaPagina(id, fila) {
   );
   const activa = app.querySelector('.g-file a.activ'); // pe telefon, fila deschisă (de exemplu „🌙 Raportul de seară”) ar rămâne în dreapta, ascunsă
   if (activa) activa.parentElement.scrollLeft += activa.getBoundingClientRect().left - activa.parentElement.getBoundingClientRect().left - 16;
-  const fn = { prezenta: filaPrezenta, sosire: filaSosire, teme: filaTeme, joc: filaJoc, copii: filaCopii, anunturi: filaAnunturi, cereri: filaCereri, seara: filaSeara, luna: filaLuna, an: filaAn }[fila] || filaPrezenta;
+  const fn = { prezenta: filaPrezenta, sosire: filaSosire, teme: filaTeme, joc: filaJoc, copii: filaCopii, anunturi: filaAnunturi, cereri: filaCereri, seara: filaSeara, luna: filaLuna, an: filaAn, acorduri: filaAcorduri }[fila] || filaPrezenta;
   try { await fn(continut, g, d); } catch (e) { continut.replaceChildren(eroare(e.message)); }
 }
 
@@ -1331,6 +1353,13 @@ async function portiiPagina(zi) {
 const hranaPagina = async (luna) => (await import('./plata.js')).hranaPagina(luna, {
   stare, B, app, t, LUNI, data, lei, numeLuna, lunaPlus, pagina, card, nota, eroare, btn, link, dialog, mesaj,
 });
+
+// ---------------------------------------------------------------- ✍️ acordurile, 💶 stimulentul, 🚀 trusa (module încărcate la nevoie)
+const unelte = () => ({ stare, B, app, t, LUNI, data, scurt, lei, numeLuna, lunaPlus, pagina, card, nota, eroare, btn, link, dialog, mesaj, mergi, pune, numeCopil, incarcaInfo, grupaPagina });
+const acorduriPagina = async () => (await import('./acorduri.js')).acorduriPagina(unelte());
+const filaAcorduri = async (loc, g, d) => (await import('./acorduri.js')).filaAcorduri(loc, g, d, unelte());
+const stimulentPagina = async () => (await import('./stimulent.js')).stimulentPagina(unelte());
+const pornirePagina = async () => (await import('./pornire.js')).pornirePagina(unelte());
 
 // ---------------------------------------------------------------- meniul săptămânii
 async function meniuPagina(zi, dupa = null) {
