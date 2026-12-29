@@ -508,8 +508,8 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
   prietenilor). Basmele populare din domeniul public: **„Da, le repovestim”** (cu cuvintele noastre, fără sânge sau moarte,
   păstrând doar firul poveștii; intră la G1/M3/F5). Concursul național: **„Rămâne cum e acum”**: excepție de la regula „fără clasament” (concurs anunțat, cu premii):
   primii 10% trec în semifinală, primii 50 în finală, clasamentul finalei rămâne.
-- [ ] **De hotărât (Flavian)**: sărbătorile religioase în pachetele de sezon (pe partea de tradiții, cu varianta fără);
-  ce platformă era „Edus” (căutarea nu a găsit-o); ordinea vocii când vin creditele (propunerea: poveștile de 5–6 ani).
+- [x] Sărbătorile religioase în pachetele de sezon: rămân deoparte deocamdată (Flavian, 29.12.2026: „Da”).
+- [ ] **De hotărât (Flavian)**: ce platformă era „Edus” (căutarea nu a găsit-o); ordinea vocii când vin creditele (propunerea: poveștile de 5–6 ani).
 
 ### Ș2. 🔁 Amestecul săptămânii (v139)
 - [x] Butonul **„🔁 Amestecul săptămânii”** pe pagina clasei (cardul „▶ Joacă cu clasa”), mereu acolo; vinerea evidențiat,
@@ -586,9 +586,10 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
 - [x] Acasă: materia „🌸 De sezon: …” în Hai la joacă (școlari), butonul sărbătorii la cei mici (întrebări cu imagini, apoi
   planșa de colorat, fără voce nouă), categoria „🌸 De sezon” în Atelierul de pictură (8 planșe noi).
 - [ ] Vocea lui Kooli pentru întrebările de sezon la cei mici (când vin creditele); acum părintele citește întrebarea.
-- [ ] **De hotărât (Flavian)**: sărbătorile religioase (Crăciunul, Paștele) rămân afară până hotărâți; perioadele și locul
-  implicit în anul grupei (de ex. Mărțișorul după săptămâna 21) sunt propunerea noastră; pachetele stau la „Tradiții
-  românești” (nu ca materie nouă); testele de unitate nu iau întrebări din pachete.
+- [x] **Hotărât de Flavian (29.12.2026)**: Crăciunul și Paștele rămân deoparte deocamdată: **„Da”**. Perioadele pachetelor și
+  locurile din anul grupei (de ex. Mărțișorul după săptămâna 21) sunt bune: **„Da”**.
+- [ ] **De hotărât (Flavian)**: pachetele stau la „Tradiții românești” (nu ca materie nouă); testele de unitate nu iau
+  întrebări din pachete.
 
 ### Ș1. Formate noi derivate din banca de întrebări (v139)
 Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.js`, nu în prima încărcare), face din
