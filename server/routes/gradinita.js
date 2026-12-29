@@ -36,7 +36,8 @@ function copilParinte(req) {
 }
 router.get('/p/:cod', (req, res) => {
   const c = copilParinte(req);
-  res.json({ ...G.paginaParinte(c), plata: H.plataParinte(c), optionale: H.optionaleParinte(c), seara: S.pentruParinte(c), preluare: A.pentruParinte(c, AS), acasa: AS ? CC.pentruParinte(c) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 sosirea, plecarea și lista (la grădiniță și la after-school; temele doar la after-school)
+  // 🌉 azi_acasa: invitația „Azi la grădiniță, și acasă” (doar cu ACASA_MICI pornit; familia leagă din aplicația ei)
+  res.json({ ...G.paginaParinte(c), plata: H.plataParinte(c), optionale: H.optionaleParinte(c), seara: S.pentruParinte(c), preluare: A.pentruParinte(c, AS), acasa: AS ? CC.pentruParinte(c) : null, azi_acasa: !AS && Produse.pornit('acasa_mici') }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 sosirea, plecarea și lista (la grădiniță și la after-school; temele doar la after-school)
 });
 // 👥 familia ține și ea lista celor care pot veni după copil: adaugă persoane și le scoate doar pe cele adăugate de ea
 router.post('/p/:cod/persoane', (req, res) => {

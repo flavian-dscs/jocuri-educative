@@ -164,6 +164,24 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
   de noapte (gratuit una pe săptămână), setările părintelui; Kooli spune doar propoziții deja înregistrate.
   Hotărâri mele, de confirmat cu Flavian: la cei mici timpul e **mereu** limitat (și cu Premium: 15 sau 20 de minute); 🔒 se
   ține apăsat 3 secunde, apoi PIN-ul; ora de culcare se alege și din setările celor mici.
+- [x] **J2 🧱 Atelierul de construit** (v138, nepublicat; `docs/analiza-piata/jocuri-3-6.md` #3): căsuța 🧱 Construim, cu
+  „Construiesc liber”, „Fă ca mine” (10 modele) și „Construcțiile mele”. Hotărâri ale mele, de confirmat cu Flavian:
+  **căsuță separată, nu în 🎪 Joacă** (e o joacă deschisă cu galerie, ca 🎨 Colorăm, nu un joc scurt; se încarcă separat);
+  fizica e făcută de noi, 2D și deterministă (piesele cad încet, se răstoarnă moale peste muchie, alunecă de pe vârfuri;
+  fără bibliotecă și fără WebGL; desenul se oprește când nimic nu se mișcă); la „Fă ca mine” **culoarea nu contează**, doar forma
+  și locul, iar construcția întreagă poate fi mutată; la 3–4 ani piesele vin deja întoarse și se lipesc de mai departe;
+  construcțiile se păstrează ca date (nu poze), **cele mai noi 30 pe copil** (cea mai veche iese singură, fără să-l întrebăm
+  pe copil), iar la sfârșitul minutelor construcția începută se păstrează singură (ca la 🎨). Arcul nu are încă nume rostit
+  (de pus „arcul” pe lista de voce). Rămâne: varianta 3D (#25), animalul din album care se mută în casă (după J1).
+- [x] **J6 🌉 „Azi la grădiniță”** (v138, nepublicat; #10): părintele leagă copilul mic de grupa de la grădiniță (linkul
+  paginii copilului + acordul bifat), ecranul copilului arată tema de azi a grupei, jocul zilei din „Ideea zilei” și 1–2 jocuri
+  pe aceeași temă; pagina părinților de la grădiniță are invitația. Hotărâri ale mele, de confirmat cu Flavian: am refolosit
+  linkul personal al copilului (ca la puntea after-school-ului), dar **fără codul de Premium** (decizia de mai jos, „puntea nu se
+  dă încă grădinițelor private”, rămâne) și într-o tabelă separată (`mici_gradinita`), ca acasă să nu ajungă raportul de seară
+  sau altceva; spre acasă merg **doar** tema săptămânii din „🗓️ Anul grupei” (prima săptămână nebifată) și ziua (1–5);
+  merge la orice grădiniță (de stat sau privată), pentru că nu vinde nimic; jocurile de pe card se deschid doar cu joaca liberă
+  pornită; totul e ascuns cât `ACASA_MICI` e oprit. Rămâne: ziua exactă din program (dacă educatoarea a sărit o zi) și
+  „Continuați acasă” pentru after-school.
 - [ ] Acasă 3–6 ani, fazele 1–6 după ce vin creditele de voce. Lista de înregistrat: `docs/gradinita/voce-faza-1.md`.
 - [x] **Conținutul** (Flavian, 27.12: „acum hai să facem și conținut, ca la conținut nu am lucrat absolut deloc”; ales: toate
   patru). Planul și regulile: `docs/gradinita/continut-plan.md`. Gata (v135, nepublicat), doar text, fără voce nouă:

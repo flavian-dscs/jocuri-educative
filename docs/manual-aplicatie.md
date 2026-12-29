@@ -119,6 +119,8 @@ aplicația.”
    - „🧭 Harta mea”, „📊 Săptămâna”, bănuții, promisiunea, legarea de școală, mesajele
    - 🏙️ Orașul sKOOLplay și casele personajelor de pe Strada personajelor (`familie-oras`, v129)
    - Unde e ajutorul: **📘 Ajutor** în zona părintelui, **📘 Cum încep?** pe ecranul de intrare
+   - 🧱 Atelierul de construit al copilului de 3–6 ani: liber, „Fă ca mine”, construcțiile păstrate (`familie-mici-atelier`, v138)
+   - 🌉 „Azi la grădiniță”: legarea copilului mic de grupa lui, ce trece spre acasă, desfacerea (`familie-mici-gradinita`, v138)
 8. **Invită un coleg** și perioada gratuită a școlii
 9. **Contul meu**: date, parolă, notificări
 10. **Ce e nou** (pe versiuni)
@@ -232,6 +234,14 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v138 (nepublicată încă)
+- **🧱 Atelierul de construit** (Acasă 3–6 ani, căsuța nouă 🧱 Construim): piese mari (cubul, dreptunghiul, triunghiul,
+  arcul, cilindrul, acoperișul, roata) trase din tavă, cu fizică blândă (se așază, se răstoarnă moale, alunecă de pe vârfuri,
+  nimic nu se strică); „Fă ca mine” cu 10 modele (3–4 piese la 3 ani, până la 9 la 6 ani), confetti și laudă înregistrată;
+  construcțiile păstrate ca date, în galerie (articolul `familie-mici-atelier`).
+- **🌉 „Azi la grădiniță”** (Acasă 3–6 ani, cu `ACASA_MICI` pornit): părintele leagă copilul mic de grupa lui (linkul paginii
+  de la grădiniță + acordul); pe ecranul copilului apare tema de azi a grupei, jocul zilei și 1–2 jocuri pe aceeași temă.
+  De la grădiniță vin doar tema săptămânii și ziua. Pagina părinților de la grădiniță are invitația „🌉 Azi la grădiniță, și
+  acasă” (articolele `familie-mici-gradinita`, `gradinita-pagina-parinte`, `gradinita-anul-grupei`).
 - **🎲 Jocurile clasei** (acasă): toate cele 19 jocuri de la școală, într-un singur loc pe ecranul copilului, cu modurile
   fiecăruia (singur, cu Kooli, cu familia, cu un prieten) și cu explicația celor care se deschid mai târziu; pentru părinte,
   **🎲 Jocurile acasă** în Zona părintelui (articolul `familie-jocurile-clasei`).

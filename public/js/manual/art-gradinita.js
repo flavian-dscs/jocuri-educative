@@ -276,6 +276,7 @@ export default [
       'Anul școlar 2026–2027 are 36 de săptămâni de cursuri (Ordinul 3.194/2026), cu „Școala altfel” și „Săptămâna verde” incluse.',
       'Ordinea și bifele le schimbă educatoarele grupei și directorul; ceilalți le văd. Fiecare grupă are planul ei.',
       'Pentru „Săptămâna verde” se potrivește tema „♻️ Ocrotim natura”.',
+      'Familiile care și-au legat aplicația sKOOLplay de acasă (3–6 ani) de grupă primesc doar săptămâna în curs din acest plan și ziua: copilul găsește acasă aceeași temă, cu jocuri pe ea. Nu primesc bifele, activitățile sau altceva despre grupă.',
     ],
   },
   {
@@ -492,6 +493,7 @@ export default [
       'Ca zilele de absență să se scadă, anunțați absența aici, la „🤒 Anunț de absență”, până la ora stabilită de grădiniță.',
       'Dacă copilul lipsește mai mult de 3 zile, la revenire grădinița vă cere avizul epidemiologic de la medicul de familie.',
       'Nu dați linkul mai departe: este doar pentru familia copilului.',
+      'Dacă folosiți aplicația sKOOLplay pentru acasă (3–6 ani), la „🌉 Azi la grădiniță, și acasă” vedeți cum o legați de grupă: în aplicație, la setările copilului, lipiți linkul acestei pagini și bifați acordul. Acasă ajunge doar tema săptămânii și ziua (pentru jocurile pe aceeași temă); nimic despre prezență, rapoarte sau alți copii, iar grădinița nu vede ce face copilul acasă.',
     ],
   },
 ];
