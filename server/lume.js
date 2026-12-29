@@ -234,7 +234,7 @@ function intrebare(s) {
   let x = LJ.urmatoarea(s, 'mina');
   if (!x) {
     let q = coada.get(s.id) || [];
-    if (!q.length) q = require('./concurs').setIntrebari(F.gradeOf(s), 10, (Date.now() ^ (s.id * 7919)) >>> 0);
+    if (!q.length) q = require('./concurs').setIntrebari(F.gradeOf(s), 10, (Date.now() ^ (s.id * 7919)) >>> 0, require('./nivel-potrivit').pentru(s.id));
     x = q.shift();
     coada.set(s.id, q);
   }
@@ -276,6 +276,8 @@ function raspunde(s, ales) {
     primit = { id: t, nume: BLOCURI[t][1], n: PE_RASPUNS + efort };
     azi++;
   }
+  // 🎯 nivelul potrivit (pe materie): 4 bune la rând urcă, 2 greșeli coboară
+  require('./nivel-potrivit').dupaIntrebare(s.id, p.q, corect, coada);
   // greșeala nu se pierde: întrebarea revine după alte 2 (o singură dată)
   if (!corect && !p.reluata) reluare.set(s.id, { q: p.q, peste: 3 });
   run('UPDATE lumi SET inventar = ?, mina_zi = ?, mina_n = ?, mina_tot = ? WHERE student_id = ?', JSON.stringify(inv), F.ziRo(), azi, tot, s.id);

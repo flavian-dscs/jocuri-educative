@@ -48,7 +48,8 @@ function amesteca(arr, r) {
   return a;
 }
 /** n întrebări cu variante, din lecțiile de Matematică și Română ale clasei, generate din `seed`. */
-function setIntrebari(grade, n, seed) {
+/** nivel (opțional, acasă: nivel-potrivit.js): materie → 'usor' | 'normal' | 'greu'. La concursul clasei nu se dă. */
+function setIntrebari(grade, n, seed, nivel = null) {
   if (grade === 0) return setCP(n, seed);
   const C = require('./catalog').catalog();
   const lectii = [...C.lectii.values()].filter((l) => l.grade === grade && MATERII.includes(l.subject));
@@ -62,7 +63,7 @@ function setIntrebari(grade, n, seed) {
     const l = pe[materie][Math.floor(r() * pe[materie].length)];
     let ex;
     try {
-      ex = C.L.exercitiu(C.L.gaseste(l.id), r);
+      ex = nivel ? require('./nivel-potrivit').exercitiu(C, l, r, nivel(l.subject)) : C.L.exercitiu(C.L.gaseste(l.id), r);
     } catch {
       continue;
     }
@@ -70,7 +71,7 @@ function setIntrebari(grade, n, seed) {
     const cheie = `${ex.visual || ''}|${ex.prompt}`;
     if (vazute.has(cheie)) continue;
     vazute.add(cheie);
-    out.push({ prompt: String(ex.prompt), visual: ex.visual ? String(ex.visual) : null, choices: ex.choices.map(String), corect: ex.correctIndex, materie: l.subject });
+    out.push({ prompt: String(ex.prompt), visual: ex.visual ? String(ex.visual) : null, choices: ex.choices.map(String), corect: ex.correctIndex, materie: l.subject, ...(nivel ? { nivel: nivel(l.subject) } : {}) });
   }
   return out;
 }

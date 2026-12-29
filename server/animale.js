@@ -151,7 +151,7 @@ function intrebare(s, aid) {
   let z = require('./lectie-joc').urmatoarea(s, 'animale'); // după o lecție: întrebările lecției
   if (!z) {
     let q = coada.get(s.id) || [];
-    if (!q.length) q = require('./concurs').setIntrebari(F.gradeOf(s), 8, (Date.now() ^ (s.id * 31337)) >>> 0);
+    if (!q.length) q = require('./concurs').setIntrebari(F.gradeOf(s), 8, (Date.now() ^ (s.id * 31337)) >>> 0, require('./nivel-potrivit').pentru(s.id));
     z = q.shift();
     coada.set(s.id, q);
   }
@@ -166,6 +166,7 @@ function raspunde(s, aid, ales) {
   const a = animalul(s, aid);
   const x = elev(s);
   const corect = Number(ales) === p.q.corect;
+  require('./nivel-potrivit').dupaIntrebare(s.id, p.q, corect, coada); // 🎯 nivelul potrivit
   const inainte = etapa(a.xp);
   const xp = Math.min(XP_MAX, a.xp + (corect ? XP_CORECT : XP_GRESIT));
   run('UPDATE animale SET xp = ? WHERE id = ?', xp, a.id);
