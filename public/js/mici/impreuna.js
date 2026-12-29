@@ -13,8 +13,8 @@ async function incarca() {
   const [zile, res, povesti] = await Promise.all([
     import('./continut/ideea-zilei-toate.mjs').then((m) => m.saptamani()),
     import('./continut/rutine-emotii-siguranta.mjs'),
-    import('./continut/povesti-toate.mjs').then((m) => m.toate())]); // 📖 cele 36 de săptămâni, la 3 și la 4 ani
-  CONTINUT = { saptamani: zile, rutine: res.RUTINE, emotii: res.EMOTII, siguranta: res.SIGURANTA, povesti };
+    import('./continut/povesti-toate.mjs').then(async (m) => ({ lista: await m.toate(), aZilei: m.aZilei }))]); // 📖 cele 36 de săptămâni, la 3 și la 4 ani
+  CONTINUT = { saptamani: zile, rutine: res.RUTINE, emotii: res.EMOTII, siguranta: res.SIGURANTA, povesti: povesti.lista, aZilei: povesti.aZilei };
   return CONTINUT;
 }
 
@@ -107,14 +107,25 @@ export async function impreuna({ arata, inapoi, copil }) {
         cartonase(p),
       ];
     }
-    const sapt = Object.fromEntries(c.saptamani.map((s) => [s.id, `${s.emoji} ${s.titlu}`]));
-    // întâi poveștile săptămânii alese la „☀️ Ideea zilei” (aceleași ca la grupă), apoi celelalte, în ordinea anului
-    const aleasa = c.saptamani[stare.sapt]?.id;
-    const ordonate = [...aVarstei.filter((x) => x.saptamana === aleasa), ...aVarstei.filter((x) => x.saptamana !== aleasa)];
+    // sus, poveștile săptămânii alese la „☀️ Ideea zilei” (aceleași ca la grupă), cu povestea zilei întâi (⭐, aceeași
+    // rotație ca în „🎲 Jocul grupei”); dedesubt, celelalte săptămâni, strânse: se deschid la atingere
+    const v = Math.min(4, Math.max(3, varsta));
+    const aleasa = c.saptamani[stare.sapt];
+    const ale = aVarstei.filter((x) => x.saptamana === aleasa?.id);
+    const zi = stare.zi === 'weekend' ? null : stare.zi;
+    const deAzi = zi ? c.aZilei(ale, v, zi) : null;
+    const nr = (n) => `${n} ${n === 1 ? 'poveste' : 'povești'}`;
+    const buton = (x, sub) => h('button', { class: 'm-poveste-btn', type: 'button', onclick: () => { stare.deschis = x.id; deseneaza(); window.scrollTo(0, 0); } },
+      h('span', { class: 'm-emo-mic' }, x.emoji), h('span', {}, h('b', {}, x.titlu), h('br'), h('span', { class: 'm-mic' }, sub)));
+    const altele = c.saptamani.filter((s) => s.id !== aleasa?.id).map((s) => [s, aVarstei.filter((x) => x.saptamana === s.id)]).filter(([, l]) => l.length);
     return [
       sectiune(null, h('p', {}, varsta >= 5 ? `Poveștile de aici sunt scrise pentru 4 ani; la ${varsta} ani le puteți citi și mai repede, cu întrebări în plus. Poveștile pentru 5–6 ani sunt în drumul zilei.` : `Povești scrise pentru ${Math.max(3, varsta)} ani, de citit cu voce tare (${varsta <= 3 ? '2–4' : '4–6'} minute). Fiecare merge cu o săptămână a ideii zilei; sus sunt cele ale săptămânii alese.`)),
-      h('div', { class: 'm-lista-povesti' }, ...ordonate.map((x) => h('button', { class: 'm-poveste-btn', type: 'button', onclick: () => { stare.deschis = x.id; deseneaza(); window.scrollTo(0, 0); } },
-        h('span', { class: 'm-emo-mic' }, x.emoji), h('span', {}, h('b', {}, x.titlu), h('br'), h('span', { class: 'm-mic' }, sapt[x.saptamana] || ''))))),
+      ale.length ? sectiune(`📅 ${aleasa.emoji} ${aleasa.titlu}: ${nr(ale.length)}`,
+        h('p', { class: 'm-mic' }, deAzi ? `⭐ Povestea zilei (${ZILE[zi - 1].toLowerCase()}) e aceeași pe care o propune „🎲 Jocul grupei” la grădiniță. Ziua o schimbați la „☀️ Ideea zilei”.` : 'Săptămâna și ziua le schimbați la „☀️ Ideea zilei”.'),
+        h('div', { class: 'm-lista-povesti' }, ...[deAzi, ...ale.filter((x) => x !== deAzi)].filter(Boolean).map((x) => buton(x, x === deAzi ? `⭐ Povestea zilei · ${x.idee}` : x.idee)))) : null,
+      altele.length ? sectiune('📚 Celelalte săptămâni', h('p', { class: 'm-mic' }, 'Atingeți o săptămână ca să-i vedeți poveștile.'),
+        ...altele.map(([s, l]) => h('details', { class: 'm-sapt-povesti' }, h('summary', {}, `${s.emoji} ${s.titlu} · ${nr(l.length)}`),
+          h('div', { class: 'm-lista-povesti' }, ...l.map((x) => buton(x, x.idee)))))) : null,
     ];
   }
 

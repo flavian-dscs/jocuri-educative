@@ -4,7 +4,8 @@
 // iar educatoarea apasă „✓ Au răspuns bine”. Toată grupa strânge stele împreună sau joacă în două echipe, pe rând.
 // Versiunea 2: pe lângă cele 8 întrebări, în fiecare zi „Ordonează povestea”, „Sortează” și „Continuă modelul”,
 // iar pe săptămână o rundă separată de „🃏 Memorie” (perechi; echipele întorc cărțile pe rând) și „📖 Povestea săptămânii”
-// (educatoarea citește povestea, grupa îi ordonează cartonașele; povestea de 3 ani la grupa mică, cea de 4 ani la celelalte).
+// (educatoarea citește povestea, grupa îi ordonează cartonașele; povestea de 3 ani la grupa mică, cea de 4 ani la celelalte;
+// cu mai multe povești pe vârstă, povestea zilei se schimbă de la o zi la alta, celelalte rămân de ales).
 // Versiunea 3: în fiecare zi încă două jocuri, după grupă: 🔍 Ce lipsește?, 🍎 Câte puneți?, ⚖️ Unde sunt mai multe?,
 // 🌀 Labirintul, 🔊 Al cui e sunetul?, 🤔 Ce facem când…? (joc-grupa-v3.mjs, pe ecran joc-grupa-v3-ecran.js); la început,
 // educatoarea poate alege și o rundă dintr-un singur fel.
@@ -13,6 +14,7 @@ import { h } from '../ui.js';
 import { ETICHETE, pregateste, pregatesteMemorie, pregatesteNou } from './joc-grupa-reguli.mjs';
 import { ETICHETE_V3, fondSaptamana, rundaV3 } from './joc-grupa-v3.mjs';
 import { arataV3, opresteV3 } from './joc-grupa-v3-ecran.js';
+import { pentruGrupa } from '/js/mici/continut/povesti-toate.mjs';
 
 export { pregateste, pregatesteMemorie };
 
@@ -157,23 +159,35 @@ export async function jocGrupa({ saptamana, zi = 1, nivel = '', poveste = '', in
         povesti.length ? h('button', { class: 'jg-start jg-alt', type: 'button', onclick: () => porneste(() => alegePovestea()) }, '📖 Povestea săptămânii') : null)));
   }
 
-  // 📖 Povestea săptămânii: educatoarea alege povestea (cea potrivită grupei e prima), o citește, apoi grupa ordonează cartonașele
+  // 📖 Povestea săptămânii: sus, povestea zilei pentru grupa aleasă (pe rând, după zi: pentruGrupa din povesti-toate.mjs),
+  // apoi celelalte, pe vârste, doar cu titlul (textul se deschide la nevoie): și cu 5 povești pe vârstă rămâne ușor de citit
   function alegePovestea() {
     clearTimeout(ceas);
     runda = 'poveste'; inJoc = false;
     progres.replaceChildren(); scor.replaceChildren();
     scena.classList.remove('joc');
-    const potrivita = povesti.find((p) => p.varsta === (st.nivel === 'mica' ? 3 : 4)) || povesti[0];
-    const ordonate = [potrivita, ...povesti.filter((p) => p !== potrivita)];
+    const potrivita = pentruGrupa(povesti, st.nivel, ziua) || povesti[0];
+    const v = potrivita.varsta;
+    const pentru = (x) => (x === 3 ? 'grupa mică (3 ani)' : 'grupa mijlocie și mare (4–5 ani)');
+    const text = (p, eticheta) => h('details', { class: 'jg-text-poveste' }, h('summary', {}, eticheta), ...p.text.map((t) => h('p', {}, t)));
+    const alta = (p) => h('div', { class: 'jg-poveste-mica' }, text(p, `${p.emoji} ${p.titlu}`),
+      h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => povestea(p) }, '🧩 Ordonăm'));
+    const grup = (eticheta, l) => (l.length ? h('div', { class: 'jg-povesti-alte' }, h('p', { class: 'jg-eticheta' }, eticheta), ...l.map(alta)) : null);
+    const aceeasi = povesti.filter((p) => p !== potrivita && p.varsta === v);
+    const cealalta = povesti.filter((p) => p !== potrivita && p.varsta !== v);
     scena.replaceChildren(h('div', { class: 'ac-cadru jg-povesti' },
       h('p', { class: 'jg-eticheta' }, `📖 Povestea săptămânii · ${emoji} ${titlu}`),
       h('p', { class: 'ac-mic-text' }, 'Citiți povestea cu voce tare (textul e mai jos sau în programul săptămânii), apoi copiii pun cartonașele în ordine.'),
-      ...ordonate.map((p) => h('div', { class: `jg-poveste${p === potrivita ? ' activ' : ''}` },
-        h('p', { class: 'ac-mare' }, `${p.emoji} ${p.titlu}`),
-        h('p', { class: 'ac-mic-text' }, `${p.varsta === 3 ? 'Pentru grupa mică (3 ani)' : 'Pentru grupa mijlocie și mare (4–5 ani)'} · ${p.cartonase.length} cartonașe`),
-        h('details', { class: 'jg-text-poveste' }, h('summary', {}, '📄 Textul poveștii, de citit cu voce tare'), ...p.text.map((t) => h('p', {}, t))),
-        h('button', { class: 'jg-start', type: 'button', onclick: () => povestea(p) }, '🧩 Ordonăm cartonașele'))),
+      h('div', { class: 'jg-poveste activ' },
+        h('p', { class: 'jg-eticheta' }, `⭐ Povestea zilei: ${ZILE[ziua - 1] || `ziua ${ziua}`}`),
+        h('p', { class: 'ac-mare' }, `${potrivita.emoji} ${potrivita.titlu}`),
+        h('p', { class: 'ac-mic-text' }, `Pentru ${pentru(v)} · ${potrivita.cartonase.length} cartonașe`),
+        text(potrivita, '📄 Textul poveștii, de citit cu voce tare'),
+        h('button', { class: 'jg-start', type: 'button', onclick: () => povestea(potrivita) }, '🧩 Ordonăm cartonașele')),
+      grup(`Alte povești pentru ${pentru(v)}: ${aceeasi.length}`, aceeasi),
+      grup(`Pentru ${pentru(v === 3 ? 4 : 3)}: ${cealalta.length}`, cealalta),
       h('div', { class: 'jg-educatoare' }, h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => start(false) }, '← Înapoi'))));
+    scena.scrollTop = 0; // lista e lungă: începe de sus, cu povestea zilei
   }
   function povestea(p) {
     clearTimeout(ceas);
@@ -456,6 +470,7 @@ export async function jocGrupa({ saptamana, zi = 1, nivel = '', poveste = '', in
         pov && povesti.length > 1 ? h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: alegePovestea }, '📖 Altă poveste') : null,
         pov || unFel ? h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => start(false) }, '🎲 Jocul zilei') : null,
         !mem && !pov && !unFel && noi?.memorie ? h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: memorie }, '🃏 Memorie') : null,
+        !mem && !pov && povesti.length ? h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: alegePovestea }, '📖 Povestea zilei') : null,
         mem ? h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => start(false) }, '🎲 Jocul zilei') : null,
         !mem && !pov && !unFel && ziua < zile.length ? h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => { ziua += 1; alegZi.value = String(ziua); start(true); } }, `${ZILE[ziua] || 'Ziua următoare'} →`) : null,
         h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => gata() }, '✕ Închide'))));

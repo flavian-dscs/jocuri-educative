@@ -595,7 +595,19 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
   care culege fructe (săpt. 33). Personaje noi de verificat să nu semene cu unele cunoscute: Cuburel, Picurel, Lipa, Catifea,
   Ghiduș, Moțat, Fulguț, Pămătuf, Ronțăilă, Bârnuț, Ciupi, Ruța, Morcoveț, Trâmbiță, Salt, Pena, Buzunărel, Zbârlici, Frac,
   Verzișoara.
-- [ ] Cartonașe și pentru poveștile săptămânilor 1–13 (seriile 1–2 nu le au încă; acolo rămâne „🧩 Ordonează povestea” zilnic).
+- [x] **Hotărât de Flavian (29.12.2026)**: cartonașe și pentru cele 64 de povești din săptămânile 1–13 („DA”). Făcut: câte 3 la
+  3 ani și 4 la 4 ani, în ordinea întâmplărilor (`povesti-3-ani.mjs`, `povesti-4-ani.mjs`, `povesti-3-ani-2.mjs`,
+  `povesti-4-ani-2.mjs`). „📖 Povestea săptămânii” din 🎲 Jocul grupei, „🧩 Ordonați povestea pe tablă” din program și
+  „🧩 Ce s-a întâmplat întâi?” de acasă merg acum în toate cele 36 de săptămâni. „🧩 Ordonează povestea” din jocul zilei
+  rămâne neschimbat (întâmplări scurte pe tema zilei); după jocul zilei, **📖 Povestea zilei** duce la cartonașele poveștii.
+- [x] Mai multe povești pe vârstă și săptămână (Flavian: „cel puțin 5”): povestea zilei se ia pe rând, după zi
+  (`aZilei` / `pentruGrupa(povesti, nivel, zi)` în `povesti-toate.mjs`: luni prima, marți a doua…; cu 2 povești, luni,
+  miercuri, vineri prima). Jocul grupei: sus „⭐ Povestea zilei”, dedesubt celelalte, pe vârste, doar cu titlul. Programul:
+  poveștile pe vârste, cu ziua lor (🎲). Acasă: săptămâna aleasă sus (⭐ povestea zilei), celelalte săptămâni strânse.
+  Părintele: numărul pe vârste și câte un titlu. Testele nu mai cer un număr fix de povești pe săptămână.
+- [ ] Seriile 4 și 5 (câte 4 povești în plus pe vârstă în săptămânile 14–36) se leagă în `povesti-toate.mjs` (`sufix`/`serie`)
+  când sunt gata; consumatorii le iau deja.
+- [ ] **De verificat de o educatoare**: ordinea cartonașelor celor 64 de povești din săptămânile 1–13 (scrise pe 29.12.2026).
 - [ ] Vocea (când vin creditele): poveștile se leagă de ecranul copilului doar după înregistrare.
 
 ### Ș4 + G3. Pachete de sezon și zile de sărbătoare (v139)
