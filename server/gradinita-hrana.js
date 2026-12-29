@@ -476,10 +476,10 @@ function adaugaPlata(user, g, luna, copilId, b = {}) {
   if (!METODE[metoda] || metoda === 'nespecificat') throw new HttpError(400, 'Alegeți cum s-a plătit: numerar, card sau transfer bancar.');
   // 🛡️ aceeași plată trimisă de două ori la rând (dublu clic, rețea care retrimite): o refuzăm (testarea v139)
   if (one("SELECT id FROM gr_plati WHERE org_id = ? AND luna = ? AND copil_id = ? AND suma = ? AND zi = ? AND metoda = ? AND document = ? AND created_at >= datetime('now', '-2 minutes')",
-    g.id, luna, copilId, suma, zi, metoda, G.nume1(b.document, 40))) throw new HttpError(409, 'Plata aceasta tocmai a fost trecută. Dacă familia a plătit de două ori aceeași sumă, treceți-o din nou peste două minute sau scrieți numărul chitanței.');
+    g.id, luna, copilId, suma, zi, metoda, G.curat(b.document, 40).replace(/\s+/g, ' '))) throw new HttpError(409, 'Plata aceasta tocmai a fost trecută. Dacă familia a plătit de două ori aceeași sumă, treceți-o din nou peste două minute sau scrieți numărul chitanței.');
   if (one('SELECT COUNT(*) AS n FROM gr_plati WHERE org_id = ? AND luna = ? AND copil_id = ?', g.id, luna, copilId).n >= 20) throw new HttpError(400, 'Pot fi cel mult 20 de plăți pe lună pentru un copil.');
   const id = Number(run('INSERT INTO gr_plati (org_id, luna, copil_id, suma, zi, metoda, document, nota, creat_de) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
-    g.id, luna, copilId, suma, zi, metoda, G.nume1(b.document, 40), G.nume1(b.nota, 200), user?.id || null).lastInsertRowid);
+    g.id, luna, copilId, suma, zi, metoda, G.curat(b.document, 40).replace(/\s+/g, ' '), G.nume1(b.nota, 200), user?.id || null).lastInsertRowid);
   sincronizeaza(g.id, luna, r.copil_id);
   return { id, suma: lei(suma), zi, metoda, ...situatieCopil(g, luna, copilId) };
 }

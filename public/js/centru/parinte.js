@@ -238,7 +238,7 @@ function preluare(d, cod, reia) {
     try { await api.del(`${url}/${x.id}`); reia(); } catch (ex) { err.replaceChildren(h('p', { class: 'g-eroare', role: 'alert' }, ex.message)); buton.disabled = false; }
   };
   return card(tx('🚪 Azi la grădiniță'),
-    !a && [0, 6].includes(new Date(`${azi()}T12:00:00Z`).getUTCDay()) ? null : h('p', {}, tx(!a ? `${d.copil.prenume} nu a ajuns încă azi la grădiniță.` : a.plecat_la ? `A sosit la ${a.sosit_la} și a plecat la ${a.plecat_la}, cu ${a.luat_de}.` : `A sosit la ${a.sosit_la}. E la grădiniță.`)),
+    !a && [0, 6].includes(new Date(`${azi()}T12:00:00Z`).getUTCDay()) ? null : h('p', {}, tx(!a ? (p.absent_azi ? `Pentru azi, grădinița a notat o absență pentru ${d.copil.prenume}.` : `${d.copil.prenume} nu a ajuns încă azi la grădiniță.`) : a.plecat_la ? `A sosit la ${a.sosit_la} și a plecat la ${a.plecat_la}, cu ${a.luat_de}.` : `A sosit la ${a.sosit_la}. E la grădiniță.`)),
     h('h3', {}, '👥 Cine poate veni după copil'),
     p.persoane.length
       ? h('ul', { class: 'g-lista g-persoane' }, ...p.persoane.map((x) => h('li', { class: 'g-rand' },

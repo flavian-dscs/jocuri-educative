@@ -11,6 +11,10 @@ export function unSingurClic(doc = document) {
     const acum = Date.now();
     if (f.__trimisLa && acum - f.__trimisLa < PAUZA) { e.preventDefault(); e.stopImmediatePropagation(); return; }
     f.__trimisLa = acum;
+    // butoanele de trimitere arată că se lucrează (dezactivate) cât ține pauza
+    const butoane = [...f.querySelectorAll('button[type="submit"], button:not([type])')].filter((b) => !b.disabled);
+    butoane.forEach((b) => { b.disabled = true; });
+    setTimeout(() => butoane.forEach((b) => { if (b.isConnected) b.disabled = false; }), PAUZA);
   }, true);
 }
 

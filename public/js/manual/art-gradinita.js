@@ -87,7 +87,7 @@ export default [
       'Contul grădiniței și al directorului îl face administratorul platformei. Un cont scos din **👥 Personalul** (butonul **Scoate**) nu mai poate intra; îl aduceți înapoi cu **Readu**.',
       'Părinții văd pe pagina lor „👥 Echipa grupei”: educatoarele și ajutorul grupei, cu numele și rolul. Îngrijitoarea și profesorul de sprijin nu intră în portal; schimbați echipa oricând din **🧩 Grupele și educatoarele**, apoi **💾 Salvează**.',
       'În portal, rolul „profesor” se numește „Educatoare”. Educatoarea vede doar grupele la care e trecută; directorul și secretariatul văd toată grădinița.',
-      'Despre copil păstrăm doar prenumele, numele și vârsta. Nu cerem și nu păstrăm CNP-ul, data nașterii sau adresa.',
+      'Despre copil păstrăm doar prenumele, numele și vârsta. Nu cerem și nu păstrăm CNP-ul, data nașterii sau adresa: un CNP scris din greșeală lângă nume (la import sau la „+ Copil nou”) se scoate. Un copil, un anunț sau un acord trimis de două ori la rând (dublu clic) se păstrează o singură dată.',
     ],
   },
   {

@@ -259,6 +259,13 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   - legarea de after-school bifează dinainte doar copilul cu același prenume și întreabă la un prenume diferit; nu mai scrie „clasa Clasa pregătitoare”;
   - „Salvat ✓” și după ora de culcare sau timpul în plus; pe calculator, materiile din 🧭 Harta mea se văd toate;
   - manualul: „Ieșiți din cont”, prietenii își văd „progresul”.
+- 🏫 Grădinița de stat (testerul G, 18 probleme) și 🎒 after-school (testerul I, 20 probleme):
+  - un CNP scris în celula cu numele (import sau „+ Copil nou”) nu mai rămâne în numele copilului; semnătura cu cifre la acorduri se refuză ca înainte;
+  - dublu clic: anunțul (și notificarea), acordul, cererea părintelui, copilul și importul se păstrează o singură dată, și pe server; „➕ Adaugă pașii” la Expediție la fel;
+  - jocul „După teme” ia doar exercițiile lecțiilor, nu întrebările din pașii desenului animat (care cereau scena lecției);
+  - prima pagină nu mai scrie „Prezența de azi nu e notată” când sosirile i-au trecut pe copii prezenți; părintele vede „grădinița a notat o absență” în loc de „nu a ajuns încă”;
+  - creditul centrului vine doar din abonamente plătite (nu și din perioada de probă); textul-exemplu de la înscrieri e potrivit after-school-ului; labirintul de pe proiector încape în ecran;
+  - datele demo: „Sărbătoare legală” și „Serbarea de iarnă” în loc de numele sărbătorilor religioase.
 - 🧸 Acasă 3–6 ani (testerul F, 17 probleme, 3 majore):
   - pe ecranul copilului, zona părintelui se închide: lacătul 🔒 cere din nou PIN-ul (înainte, copilul ajungea la setări și la abonamente fără PIN);
   - 📚 Împreună se deschide pe săptămâna din calendar (aceeași temă ca pe Fișa de frigider); o săptămână aleasă se ține minte până la sfârșitul ei;

@@ -937,7 +937,7 @@ function creeazaScoala() {
       const c = clase.find((x) => x.id === f.clasa.id);
       const altii = c.elevi.slice(1);
       const aid = Number(run('INSERT INTO lp_anunturi (org_id, class_id, titlu, text, important, created_by, created_at) VALUES (?, ?, ?, ?, 0, ?, ?)', org, c.id,
-        'Serbarea de Crăciun', 'Serbarea clasei este joi, la ora 11:00, în sala de festivități. Copiii vin îmbrăcați în alb, iar părinții sunt bineveniți.', c.inv, laOra(zileInUrma(6), 15)).lastInsertRowid);
+        'Serbarea de iarnă', 'Serbarea clasei este joi, la ora 11:00, în sala de festivități. Copiii vin îmbrăcați în alb, iar părinții sunt bineveniți.', c.inv, laOra(zileInUrma(6), 15)).lastInsertRowid);
       for (const e of [c.elevi[0], ...altii.slice(0, 15)]) run('INSERT OR IGNORE INTO lp_anunt_citit (anunt_id, student_id, at) VALUES (?, ?, ?)', aid, e.id, laOra(zileInUrma(5), 19));
       for (const e of altii.slice(0, 12)) run('INSERT OR IGNORE INTO lp_anunt_citit (anunt_id, student_id, at) VALUES (?, ?, ?)', anuntScoala, e.id, laOra(zileInUrma(2), 20));
       const prenume = c.elevi[0].first;

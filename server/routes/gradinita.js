@@ -207,7 +207,8 @@ router.get('/:orgId', (req, res) => {
   const grupe = G.grupeleVazute(req.user, g).map((x) => ({
     ...G.grupaOut(x, tip),
     cereri_noi: one("SELECT COUNT(*) AS n FROM gr_cereri WHERE grupa_id = ? AND stare = 'noua'", x.id).n,
-    notata_azi: !!one('SELECT 1 AS x FROM gr_zi_notata WHERE grupa_id = ? AND zi = ?', x.id, zi),
+    // sosirile notate (after-school, „🚪 Sosiri”) trec copiii prezenți: ziua contează ca notată (testarea v139)
+    notata_azi: !!one('SELECT 1 AS x FROM gr_zi_notata WHERE grupa_id = ? AND zi = ?', x.id, zi) || !!one('SELECT 1 AS x FROM gr_prezenta p JOIN gr_copii c ON c.id = p.copil_id WHERE c.grupa_id = ? AND c.activ = 1 AND p.zi = ?', x.id, zi),
     prezenti_azi: one('SELECT COUNT(*) AS n FROM gr_prezenta p JOIN gr_copii c ON c.id = p.copil_id WHERE c.grupa_id = ? AND c.activ = 1 AND p.zi = ? AND p.prezent = 1', x.id, zi).n,
   }));
   res.json({
@@ -330,9 +331,10 @@ router.post('/:orgId/grupe/:gid/import', (req, res) => {
   if (!req.body?.confirm) return res.json(r); // întâi previzualizarea
   const loc = 40 - one('SELECT COUNT(*) AS n FROM gr_copii WHERE grupa_id = ? AND activ = 1', gr.id).n;
   if (r.copii.length > loc) throw new HttpError(400, `În grupă mai sunt locuri pentru ${Math.max(0, loc)} copii (cel mult 40).`);
-  for (const c of r.copii) G.adaugaCopil(req.gradinita, gr, c);
-  log(req.user.id, req.gradinita.id, 'import copii (' + CE + ')', { grupa: gr.nume, n: r.copii.length });
-  res.status(201).json({ adaugati: r.copii.length });
+  let adaugati = 0; // 🛡️ „✓ Adaugă N copii” apăsat de două ori: copiii adăugați tocmai acum se sar (testarea v139)
+  for (const c of r.copii) { try { G.adaugaCopil(req.gradinita, gr, c); adaugati++; } catch (e) { if (e.status !== 409) throw e; } }
+  log(req.user.id, req.gradinita.id, 'import copii (' + CE + ')', { grupa: gr.nume, n: adaugati });
+  res.status(201).json({ adaugati });
 });
 router.put('/:orgId/grupe/:gid/copii/:cid', (req, res) => {
   const g = req.gradinita;

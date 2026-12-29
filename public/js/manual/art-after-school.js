@@ -141,7 +141,7 @@ export default [
     ],
     note: [
       'Așa, un copil de la CP și unul de clasa a IV-a joacă în aceeași echipă, fiecare la nivelul lui. La CP și clasa I, citiți întrebarea cu voce tare.',
-      'Întrebările sunt din lecțiile sKOOLplay pentru clasele primare. Steluțele sunt ale echipei, nu ale copilului, și nu se salvează nicăieri: nu e un clasament. Se ține minte doar câte runde a jucat grupa în ziua aceea (pentru raportul lunii și pentru 🗺️ Expediția grupei).',
+      'Întrebările sunt din exercițiile lecțiilor sKOOLplay pentru clasele primare (doar cele care se înțeleg fără desenul lecției). Steluțele sunt ale echipei, nu ale copilului, și nu se salvează nicăieri: nu e un clasament. Se ține minte doar câte runde a jucat grupa în ziua aceea (pentru raportul lunii și pentru 🗺️ Expediția grupei).',
       'Recomandăm cel mult 15–20 de minute pe tabletă, apoi jocul fără ecran. Jocurile fără ecran nu cer materiale (cel mult o minge) și au o variantă pentru cei mici.',
     ],
   },
@@ -300,7 +300,7 @@ export default [
       'Tot acolo vedeți câte familii s-au conectat, câte au venit prin after-school și câte credite aveți.',
     ],
     note: [
-      'Un credit = o familie venită prin after-school care are abonament Premium plătit. Creditele se scad din abonamentul after-school-ului (de exemplu, 10 credite = o lună gratuită).',
+      'Un credit = o familie venită prin after-school care are abonament Premium plătit (perioada de probă nu se numără). Creditele se scad din abonamentul after-school-ului (de exemplu, 10 credite = o lună gratuită).',
       'Nu vedeți numele familiilor și nici cine plătește: doar cifrele.',
       'Copiii nu văd nimic din toate acestea: nici pe tableta after-school-ului, nici în raportul de seară. Oferta apare doar pe pagina părintelui.',
       'Animatorii nu văd cifrele; le vede administratorul.',

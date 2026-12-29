@@ -29,7 +29,7 @@ export async function inscrieriPagina(u) {
 
   // ⚙️ pornit / oprit, linkul, afișul, descrierea
   const fSet = h('form', { class: 'g-form' },
-    h('label', {}, 'Descrierea scurtă (apare pe formular)', h('textarea', { name: 'descriere', rows: 3, maxLength: 600, disabled: !director, placeholder: t('De exemplu: Grădinița noastră are trei grupe, curte proprie și program de la 7:30 la 17:30.') }, s.descriere)),
+    h('label', {}, 'Descrierea scurtă (apare pe formular)', h('textarea', { name: 'descriere', rows: 3, maxLength: 600, disabled: !director, placeholder: stare.info.gradinita.tip === 'after_school' ? 'De exemplu: Centrul nostru are trei grupe, teme cu animator și program de la 12:00 la 18:00.' : 'De exemplu: Grădinița noastră are trei grupe, curte proprie și program de la 7:30 la 17:30.' }, s.descriere)),
     h('label', {}, 'Contactul centrului (telefon, program de lucru)', h('input', { name: 'contact', maxLength: 120, value: s.contact, disabled: !director, placeholder: '0722 000 000 · luni–vineri, 9–17' })),
     director ? h('button', { class: 'g-btn alb', type: 'submit' }, '💾 Salvează descrierea') : null);
   fSet.onsubmit = (e) => { e.preventDefault(); incearca(() => api.put(`${baza}/setari`, Object.fromEntries(new FormData(fSet))), '✓ Descrierea e salvată.'); };
