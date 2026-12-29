@@ -62,18 +62,23 @@ async function ideea(saptamana, zi) {
 
 /** Din „Azi la grupă”: ia din 📋 Prezența doar câți copii sunt prezenți azi (numărul, fără nume), apoi deschide ecranul. */
 export async function pentruGrupa(url, zi, saptamana, nivel, arata, joc) {
-  const c = (await api.get(`${url}/prezenta?zi=${zi}`).catch(() => null))?.copii || [];
+  // prezența (doar numărul copiilor prezenți) și planul grupei (doar ce zile de sărbătoare au rămas în an: nimic despre copii)
+  const [p, pl] = await Promise.all([`${url}/prezenta?zi=${zi}`, `${url}/plan`].map((u) => api.get(u).catch(() => null)));
+  const c = p?.copii || [];
   const prezenti = c.some((x) => x.prezent !== null) ? c.filter((x) => x.prezent).length : null;
-  return dimineataGrupei({ zi, prezenti, total: c.length, saptamana, nivel, arata, joc });
+  const sarbatori = pl?.sarbatori ? pl.sarbatori.filter((x) => x.dupa > 0).map((x) => x.id) : null; // 🌟 cele rămase în anul grupei
+  return dimineataGrupei({ zi, prezenti, total: c.length, saptamana, nivel, arata, joc, sarbatori });
 }
 
 /**
  * Deschide ecranul peste pagină. `prezenti`: câți copii sunt prezenți azi (null: prezența nu e notată încă), `total`:
  * câți copii are grupa; `arata`/`joc`: cum se deschid „Arată copiilor” și „Jocul grupei” (din portal).
  */
-export async function dimineataGrupei({ zi, prezenti = null, total = 0, saptamana = null, nivel = '', arata, joc, inchide }) {
+export async function dimineataGrupei({ zi, prezenti = null, total = 0, saptamana = null, nivel = '', arata, joc, inchide, sarbatori = null }) {
   const cal = calendar(zi);
   const id = await ideea(saptamana, cal.zi_scoala).catch(() => null);
+  // 🌟 în perioada unei zile de sărbătoare (Mărțișorul, 1 Iunie…), ideea ei vine înaintea ideii săptămânii (sezon/gradinita.mjs)
+  const sz = await import('/js/sezon/gradinita.mjs').then((m) => m.pachetAzi(zi, sarbatori)).catch(() => null);
   const st = { vremea: [], numar: Math.min(MAX_COPII, prezenti ?? total), numarate: 0, emotii: Object.fromEntries(EMOTII.map((e) => [e.id, 0])) };
   const PASI = ['ziua', 'anotimp', 'vremea', 'numar', 'emotii', 'idee'];
   let i = 0;
@@ -179,6 +184,15 @@ export async function dimineataGrupei({ zi, prezenti = null, total = 0, saptaman
   }
   // 6. ideea zilei, cu „Arată copiilor” și „Jocul grupei”
   function idee() {
+    if (sz) {
+      return cadru(
+        h('div', { class: 'ac-emoji-mare', 'aria-hidden': 'true' }, sz.ziua.emoji),
+        h('p', { class: 'ac-mic-text' }, `🌟 Zi de sărbătoare: ${sz.icon} ${sz.nume}${id ? ` · Săptămâna aceasta: ${id.s.emoji} ${id.s.titlu}` : ''}`),
+        h('p', { class: 'ac-mare' }, `Ideea zilei: ${sz.ziua.idee}`),
+        h('div', { class: 'dm-butoane' },
+          h('button', { class: 'ac-mic dm-mare', type: 'button', onclick: async () => { gata(); (await import('./joc-grupa.js')).jocGrupa({ continut: (await import('/js/sezon/gradinita.mjs')).jocul(sz.id), nivel }); } }, `🎲 Jocul grupei: ${sz.nume}`),
+          id && joc ? h('button', { class: 'ac-mic dm-mare', type: 'button', onclick: () => { gata(); joc(id.s.id, cal.zi_scoala, nivel); } }, `🎲 Jocul săptămânii`) : null));
+    }
     if (!id) {
       return cadru(h('div', { class: 'ac-emoji-mare', 'aria-hidden': 'true' }, '🌈'),
         h('p', { class: 'ac-mare' }, 'Azi ne jucăm și învățăm împreună!'),

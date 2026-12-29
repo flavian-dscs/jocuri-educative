@@ -18,7 +18,8 @@ function script(src) {
 /** Încarcă o singură dată fișierele cu lecții și întoarce window.JOCURI_LECTII. */
 export function catalogLectii() {
   incarcare ??= (async () => {
-    if (!window.JOCURI_LECTII) await Promise.all(FISIERE.map((f) => script(`/games/shared/${f}.js`)));
+    // la urmă, 🗓️ pachetele de sezon (Ș4): fiecare pachet e o lecție în „Tradiții românești” (public/js/sezon/scoala.js)
+    if (!window.JOCURI_LECTII) await Promise.all([...FISIERE.map((f) => `/games/shared/${f}.js`), '/js/sezon/pachete.js', '/js/sezon/scoala.js'].map(script));
     return window.JOCURI_LECTII;
   })().catch((e) => {
     incarcare = null;

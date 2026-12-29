@@ -3,6 +3,7 @@ import { h, toast } from '../ui.js';
 import { catalogLectii, lectiiPeMaterii } from '../lectii.js';
 import { numeMaterie } from '../materii-nume.js';
 import { imgMascotaMaterie } from '../mascote.js';
+import { cardSezon, pentruJoc } from '../sezon/alegere.js'; // 🗓️ pachetele de sezon (Ș4)
 
 /** Materiile cu întrebări în jocuri, pe clase (aceleași ca Q.disponibile din jocuri; verificat în test/materii.test.js). */
 export const MATERII_CLASA = {
@@ -42,6 +43,10 @@ export function alegereLectii(cls, profQuestions) {
     nivel: ['recapitulare', 'avansat'].includes(salvat.nivel) ? salvat.nivel : 'normal',
     profesor: ['doar', 'fara'].includes(salvat.profesor) ? salvat.profesor : 'amestecat',
     lectii: new Set(Array.isArray(salvat.lectii) ? salvat.lectii : []),
+    // 🔁 Amestecul săptămânii (views/amestec.js): lecțiile din programă pe care lista de aici nu le are (id → {titlu, materie})
+    titluri: salvat.titluri && typeof salvat.titluri === 'object' ? salvat.titluri : {},
+    // ziua amestecului: eticheta „🔁 Amestecul săptămânii” rămâne doar în ziua în care a fost făcut
+    amestec: salvat.amestec === new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(new Date()) ? salvat.amestec : null,
   };
   stare.sursa = !cuLectii ? 'materii' : ['lectie', 'materii'].includes(salvat.sursa) ? salvat.sursa : stare.lectii.size ? 'lectie' : 'materii';
   const toate = grade != null ? MATERII_CLASA[grade] : [];
@@ -103,17 +108,18 @@ export function alegereLectii(cls, profQuestions) {
   function deseneazaLectii() {
     if (!L) return rezumat.replaceChildren(h('div', { class: 'muted se-incarca' }, 'Se încarcă lecțiile…'));
     // lecțiile salvate care nu (mai) există sunt ignorate
-    for (const id of [...stare.lectii]) if (!L.gaseste(id) && !aleClasei.some((q) => q.lesson === id)) stare.lectii.delete(id);
-    const alese = [...stare.lectii].map((id) => L.gaseste(id)).filter(Boolean);
+    for (const id of [...stare.lectii]) if (!L.gaseste(id) && !aleClasei.some((q) => q.lesson === id) && !stare.titluri[id]) stare.lectii.delete(id);
+    const dinAmestec = (id) => (stare.titluri[id] ? { id, titlu: stare.titluri[id].titlu, subject: stare.titluri[id].materie } : null);
+    const alese = [...stare.lectii].map((id) => L.gaseste(id) || dinAmestec(id)).filter(Boolean);
     const schimba = () => (salveaza(), deseneazaSursa());
     rezumat.replaceChildren(
       alese.length
         ? h(
             'div',
             {},
-            h('b', {}, alese.length === 1 ? '✅ Lecția aleasă: ' : `✅ ${alese.length} lecții alese: `),
+            h('b', {}, stare.amestec ? `🔁 Amestecul săptămânii, ${alese.length} lecții: ` : alese.length === 1 ? '✅ Lecția aleasă: ' : `✅ ${alese.length} lecții alese: `),
             alese.map((l) => h('span', { class: 'chip lectie-aleasa', title: 'Apăsați ca s-o scoateți', onclick: () => (stare.lectii.delete(l.id), schimba()) }, `${l.titlu} ✕`)),
-            h('button', { class: 'btn btn-sm btn-ghost', onclick: () => (stare.lectii.clear(), schimba()) }, 'Scoate toate'),
+            h('button', { class: 'btn btn-sm btn-ghost', onclick: () => (stare.lectii.clear(), (stare.amestec = null), schimba()) }, 'Scoate toate'),
           )
         : h('div', { class: 'aviz' }, '👉 Bifați mai jos lecția predată azi.'),
     );
@@ -228,6 +234,27 @@ export function alegereLectii(cls, profQuestions) {
     ].map(([v, t]) => h('option', { value: v, selected: v === stare.profesor }, t)),
   );
 
+  // 🗓️ pachetul de sezon: o apăsare îl face lecția jocului; „Pachete de sezon” deschide fila lor (Tradiții românești)
+  const laPachete = () => { stare.sursa = 'lectie'; materieActiva = 'traditii'; salveaza(); deseneazaSursa(); file.scrollIntoView?.({ block: 'nearest', behavior: 'smooth' }); };
+  const sezon = cardSezon({ grade, ales: (id) => stare.sursa === 'lectie' && stare.lectii.has(id), lista: laPachete, alege: (id) => { stare.lectii = new Set([id]); laPachete(); } });
+
+  // ---------- 4. Formatele întrebărilor (Ș1): doar clasice sau amestecate cu cele noi; se ține minte pe dispozitiv ----------
+  const formateAlese = () => {
+    try {
+      return localStorage.getItem('jocuri:formate') === 'clasice' ? 'clasice' : 'amestecate';
+    } catch {
+      return 'amestecate';
+    }
+  };
+  const selFormate = h(
+    'select',
+    { onchange: (e) => localStorage.setItem('jocuri:formate', e.target.value) },
+    [
+      ['amestecate', 'Amestecate (recomandat)'],
+      ['clasice', 'Doar clasice'],
+    ].map(([v, t]) => h('option', { value: v, selected: v === formateAlese() }, t)),
+  );
+
   const el = h(
     'section',
     { class: 'card' },
@@ -237,13 +264,20 @@ export function alegereLectii(cls, profQuestions) {
       { class: 'stack' },
       h('div', { class: 'field' }, h('span', {}, '1. Nivelul'), nivelBox),
       cuLectii
-        ? h('div', { class: 'field' }, h('span', {}, '2. Din ce punem întrebări?'), sursaBox, panou)
+        ? h('div', { class: 'field' }, h('span', {}, '2. Din ce punem întrebări?'), sezon, sursaBox, panou)
         : h('p', { class: 'muted' }, 'Lecțiile din programă sunt disponibile pentru clasele CP–IV.'),
       h(
         'label',
         { class: 'field field-ingust' },
         h('span', {}, `3. Întrebările profesorilor${grade != null ? ` (${aleClasei.length} pentru ${['clasa pregătitoare', 'clasa I', 'clasa a II-a', 'clasa a III-a', 'clasa a IV-a'][grade]})` : ''}`),
         selProf,
+      ),
+      h(
+        'label',
+        { class: 'field field-ingust' },
+        h('span', {}, '4. Formate'),
+        selFormate,
+        h('small', { class: 'muted' }, 'Amestecate: printre întrebările cu variante apar și Adevărat sau nu?, Unește perechile, Ordonează, Sortează în coșuri, Dreapta numerelor și Scrie răspunsul.'),
       ),
     ),
   );
@@ -258,6 +292,8 @@ export function alegereLectii(cls, profQuestions) {
   return {
     el,
     valori: () => ({ nivel: stare.nivel, profesor: stare.profesor, lectii: cuLectii && stare.sursa === 'lectie' ? [...stare.lectii] : [], materii: [...stare.materii] }),
+    /** Ce scriem pentru joc: alegerea și întrebările (cu ale pachetelor de sezon alese, legate de lecția lor). */
+    pentruJoc: (profQuestions) => pentruJoc({ nivel: stare.nivel, profesor: stare.profesor, lectii: cuLectii && stare.sursa === 'lectie' ? [...stare.lectii] : [], materii: [...stare.materii] }, profQuestions, grade),
     /** Mesaj dacă alegerea nu e completă (de ex. „Lecția predată” fără nicio lecție bifată). */
     eroare: () => (cuLectii && stare.sursa === 'lectie' && !stare.lectii.size ? 'Bifați lecția predată azi sau alegeți „🔀 Amestec din materii”.' : ''),
   };

@@ -1,7 +1,7 @@
 'use strict';
 // Setările de siguranță și de accesibilitate ale unui copil, puse de părinte în zona părintelui (cu PIN).
 // Implicit sunt alese după vârstă, ca recomandările din analiza psihologică:
-// - liga săptămânală: oprită (o pornește doar părintele); fără retrogradare până în clasa a II-a;
+// - (liga săptămânală a fost scoasă pe 29.12.2026: fără clasamente; coloana `liga` rămâne în tabelă, nefolosită);
 // - fără cronometru: implicit la pregătitoare și clasa I; părintele îl poate porni pentru orice copil
 //   (dislexie, ADHD, anxietate) sau îl poate opri;
 // - limita pe zi: aleasă de părinte (și la Premium); la contul gratuit nu poate trece de limita contului;
@@ -12,7 +12,7 @@ const { one, run, db } = require('./db');
 
 db.exec(`CREATE TABLE IF NOT EXISTS setari_copil (
   student_id  INTEGER PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
-  liga        INTEGER NOT NULL DEFAULT 0,
+  liga        INTEGER NOT NULL DEFAULT 0, -- veche (liga scoasă), nefolosită
   fara_timp   INTEGER,              -- NULL = după clasă (CP și clasa I fără cronometru); 0/1 = ales de părinte
   limita_min  INTEGER,              -- NULL = implicit (contul gratuit: limita contului; Premium: fără limită); 0 = fără limită
   dislexie    INTEGER NOT NULL DEFAULT 0,
@@ -92,7 +92,6 @@ const bool = (v) => (v === true || v === 1 || v === '1' ? 1 : v === false || v =
 function alese(studentId) {
   const r = one('SELECT * FROM setari_copil WHERE student_id = ?', studentId);
   return {
-    liga: r?.liga ?? 0,
     fara_timp: r?.fara_timp ?? null,
     limita_min: r?.limita_min ?? null,
     dislexie: r?.dislexie ?? 0,
@@ -114,9 +113,6 @@ function pentru(studentId, grade = 1) {
   const a = alese(studentId);
   const g = Number(grade) || 0;
   return {
-    liga: !!a.liga,
-    // fără retrogradare în ligă la pregătitoare, clasa I și clasa a II-a
-    liga_fara_coborare: g <= 2,
     fara_timp: a.fara_timp == null ? g <= 1 : !!a.fara_timp,
     fara_timp_ales: a.fara_timp, // null = după clasă
     limita_min: a.limita_min,
@@ -137,7 +133,7 @@ function salveaza(studentId, b = {}) {
   run('INSERT INTO setari_copil (student_id) VALUES (?) ON CONFLICT (student_id) DO NOTHING', studentId);
   const sets = [];
   const vals = [];
-  for (const c of ['liga', 'dislexie', 'contrast', 'voce_lenta', 'toate_jocurile', 'microfon', 'online']) {
+  for (const c of ['dislexie', 'contrast', 'voce_lenta', 'toate_jocurile', 'microfon', 'online']) {
     const v = bool(b[c]);
     if (v !== undefined) { sets.push(`${c} = ?`); vals.push(v); }
   }
@@ -163,7 +159,4 @@ function salveaza(studentId, b = {}) {
 /** Copilul poate juca în direct cu prietenii? (părintele poate opri; jocurile pe rând și cu familia rămân) */
 const poateOnline = (studentId) => (one('SELECT online FROM setari_copil WHERE student_id = ?', studentId)?.online ?? 1) === 1;
 
-/** Liga e pornită de părinte pentru copil? */
-const ligaPornita = (studentId) => !!one('SELECT liga FROM setari_copil WHERE student_id = ?', studentId)?.liga;
-
-module.exports = { pentru, alese, salveaza, ligaPornita, poateOnline, noapte, povesteNoapte, oraRo, POVESTI_NOAPTE, LIMITE_MIN, CULCARE_OPT, TREZIRE_OPT, recomandare };
+module.exports = { pentru, alese, salveaza, poateOnline, noapte, povesteNoapte, oraRo, POVESTI_NOAPTE, LIMITE_MIN, CULCARE_OPT, TREZIRE_OPT, recomandare };

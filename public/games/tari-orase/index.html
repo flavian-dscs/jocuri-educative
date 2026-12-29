@@ -407,7 +407,8 @@
             parte.replaceChildren(el('div', { class: 'gata-mesaj' }, 'Gata! ✋'));
             return aTerminat(side);
           }
-          const ex = intrebare(catsLitera[pas], litera, rnd);
+          // uneori în format nou (Ș1): ✅ Adevărat sau nu? sau 🔤 Scrie răspunsul (e bun orice cuvânt din categorie, cu litera cerută)
+          const ex = ctx.formeaza(intrebare(catsLitera[pas], litera, rnd), { permise: ['adevarat', 'scrie'], acceptate: CATEGORII[catsLitera[pas]].lista.filter((w) => prima(w) === litera) });
           const g = gen;
           parte.replaceChildren(
             (nod = ctx.raspunsuri(ex, {

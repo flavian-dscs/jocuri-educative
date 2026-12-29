@@ -625,3 +625,24 @@ ol.g-pasi li p { margin: 0; }
 .g-qr-mare svg { width: 300px; height: 300px; }
 .g-rand-form select, .g-rand-form input:not([type=checkbox]):not([type=radio]) { width: 100%; min-width: 0; }
 @media (max-width: 600px) { .g-tabel td .g-locuri-in { width: 90px; display: inline-block; } }
+/* 📖 povestea săptămânii în jocul grupei (alegerea poveștii) și în programul săptămânii */
+.jg-povesti { width: min(100%, 1000px); }
+.jg-scena { align-content: safe center; } /* lista poveștilor e mai lungă decât ecranul: se derulează de sus, nu se taie */
+.jg-poveste { display: grid; justify-items: center; gap: 1vh; width: 100%; box-sizing: border-box; padding: 2vh 3vw; border: 4px solid #e9e3f7; border-radius: 28px; background: #fff; }
+.jg-poveste.activ { border-color: #7c3aed; }
+.jg-text-poveste { width: 100%; text-align: left; font-size: clamp(1rem, 2.4vh, 1.4rem); line-height: 1.5; }
+.jg-text-poveste summary { cursor: pointer; font-weight: 700; color: #3b0f80; text-align: center; min-height: 44px; display: flex; align-items: center; justify-content: center; }
+.jg-povesti-alte { display: grid; gap: 1vh; width: 100%; }
+.jg-povesti-alte > .jg-eticheta { margin: 1vh 0 0; }
+.jg-poveste-mica { display: flex; gap: 12px; align-items: flex-start; width: 100%; box-sizing: border-box; padding: 1vh 2vw; border: 3px solid #e9e3f7; border-radius: 20px; background: #fff; }
+.jg-poveste-mica .jg-text-poveste { flex: 1; min-width: 0; }
+.jg-poveste-mica .jg-text-poveste summary { justify-content: flex-start; text-align: left; }
+.jg-poveste-mica .jg-mic { flex: none; }
+.g-povesti-varsta { margin: 1em 0 .4em; font-size: 1.05rem; }
+.g-poveste-sapt .g-zile-joc { font-size: .85rem; color: #6d28d9; }
+.g-poveste-sapt { padding: 12px 16px; margin-bottom: 8px; }
+.g-poveste-sapt:not([open]) { gap: 0; }
+.g-poveste-sapt .g-citeste { font-size: 1.05rem; line-height: 1.6; margin: .5em 0; }
+.g-poveste-sapt .g-cartonase { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: .5em 0; list-style: none; counter-reset: c; }
+.g-poveste-sapt .g-cartonase li { counter-increment: c; background: #f5f0ff; border-radius: 12px; padding: 6px 12px; }
+.g-poveste-sapt .g-cartonase li::before { content: counter(c) ". "; font-weight: 800; color: #6d28d9; }

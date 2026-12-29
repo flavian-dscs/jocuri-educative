@@ -381,7 +381,25 @@ function saptamana(d) {
     s.parinti ? h('p', {}, s.parinti) : null,
     s.cuvinte.length ? h('p', {}, h('b', {}, 'Cuvintele noi: '), s.cuvinte.join(', ')) : null,
     s.weekend ? h('p', {}, h('b', {}, 'Pentru weekend: '), s.weekend) : null,
-    h('p', { class: 'g-mic' }, `Dacă folosiți sKOOLplay acasă (3–6 ani), la „📚 Împreună” alegeți săptămâna „${s.emoji} ${s.titlu}”: același subiect, în aceeași zi.`));
+    povestiSaptamanii(s.id),
+    h('p', { class: 'g-mic' }, `Dacă folosiți sKOOLplay acasă (3–6 ani), la „📚 Împreună” alegeți săptămâna „${s.emoji} ${s.titlu}”: același subiect, în aceeași zi, și aceleași povești.`));
+}
+/** 📖 Titlurile poveștilor pe care le citește educatoarea săptămâna aceasta (textele întregi sunt acasă, la „📚 Împreună”). */
+function povestiSaptamanii(id) {
+  const loc = h('p');
+  if (id) {
+    import('/js/mici/continut/povesti-toate.mjs').then((m) => m.aleSaptamanii(id)).then((l) => {
+      if (!l.length) return;
+      // cu multe povești (până la 5 pe vârstă), doar numărul și primele titluri: textele sunt acasă, la „📚 Împreună”
+      const n3 = l.filter((p) => p.varsta === 3).length;
+      const titluri = (x, si = ', ') => x.map((p) => `${p.emoji} „${p.titlu}”`).join(si);
+      const exemple = [l.find((p) => p.varsta === 3), l.find((p) => p.varsta !== 3)].filter(Boolean); // câte una pe vârstă
+      const cate = l.length <= 3 ? `${titluri(l)}.`
+        : `${l.length} (${n3} pentru grupa mică, ${l.length - n3} pentru grupa mijlocie și mare), printre ele ${titluri(exemple, ' și ')}. Toate sunt și acasă, la „📚 Împreună”.`;
+      loc.replaceChildren(h('b', {}, '📖 Poveștile săptămânii: '), cate, ' Întrebați-l pe copil ce s-a întâmplat în poveste, la început, la mijloc și la sfârșit.');
+    }).catch(() => {});
+  }
+  return loc;
 }
 
 function echipa(d) {

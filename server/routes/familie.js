@@ -543,10 +543,10 @@ router.get('/copii/:id/timp-bonus', (req, res) => {
 router.post('/copii/:id/timp-bonus', (req, res) => res.json(TB.porneste(copilul(req))));
 // ---------- Marea provocare a săptămânii (testul de recapitulare) ----------
 router.get('/copii/:id/marea-provocare', (req, res) => res.json(TS.stare(copilul(req))));
-router.post('/copii/:id/marea-provocare', (req, res) => {
+router.post('/copii/:id/marea-provocare', async (req, res) => {
   const s = copilul(req);
   if (F.ramas(s.id) === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
-  res.json(TS.porneste(s));
+  res.json(await TS.porneste(s));
 });
 router.post('/copii/:id/marea-provocare/:tid', (req, res) => res.json(TS.raspunde(copilul(req), req.params.tid, req.body?.raspunsuri)));
 // ---------- 🎓 Testul unității: 10 întrebări după ultima lecție a unității, cu calificativ și diplomă ----------
@@ -864,7 +864,7 @@ router.post('/plan/portal', async (req, res) => {
   res.json({ url });
 });
 
-// ---------- comunitatea: prieteni (aprobați de părinți), reacții, liga, provocări ----------
+// ---------- comunitatea: prieteni (aprobați de părinți), reacții, provocări (fără clasament) ----------
 router.get('/copii/:id/comunitate', (req, res) => {
   const s = copilul(req);
   res.json(C.pentruCopil(s, { premium: F.premiumCopil(s.id) }));
@@ -909,6 +909,43 @@ router.get('/copii/:id/joc-acasa', (req, res) => {
   const ramas = F.ramas(s.id);
   if (ramas === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
   res.json({ ...D.deAcasa(s, String(req.query.domeniu || 'auto'), Number(req.query.n) || 10), ramas });
+});
+// 🎯 Nivelul potrivit (F1): Ușor / Normal / Greu pe copil și pe materie, după răspunsuri (nivel-potrivit.js)
+const NP = require('../nivel-potrivit');
+const materieNP = (m) => {
+  const v = NP.materieValida(m);
+  if (!v) throw new HttpError(400, 'Materia nu există.');
+  return v;
+};
+router.get('/copii/:id/nivel-potrivit', (req, res) => res.json(NP.pentruCopil(copilul(req).id)));
+router.post('/copii/:id/nivel-potrivit/raspuns', (req, res) => {
+  const s = copilul(req);
+  const b = req.body || {};
+  if (Array.isArray(b.raspunsuri)) return res.json({ materii: NP.raspunsuri(s.id, b.raspunsuri) });
+  res.json(NP.raspuns(s.id, materieNP(b.materie), b.corect === true || b.corect === 1));
+});
+router.post('/copii/:id/nivel-potrivit/mai-greu', (req, res) => res.json(NP.maiGreu(copilul(req).id, materieNP(req.body?.materie))));
+// întrebări noi la o materie, la nivelul de acum (Întrebările rapide le schimbă pe cele rămase când urcă sau coboară)
+router.get('/copii/:id/nivel-potrivit/intrebari', (req, res) => {
+  const s = copilul(req);
+  if (F.ramas(s.id) === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
+  const clasa = F.gradeOf(s);
+  const m = materieNP(req.query.materie);
+  if (!D.domenii(clasa).some((d) => d.id === m)) throw new HttpError(400, 'Materia nu e la clasa copilului.');
+  const n = Math.max(1, Math.min(15, Number(req.query.n) || 5));
+  const q = D.intrebari(clasa, m, require('node:crypto').randomInt(1, 2 ** 31), n, NP.pentru(s.id));
+  res.json({ intrebari: q.map((x) => ({ prompt: x.prompt, rostit: x.rostit || undefined, visual: x.visual, choices: x.choices, corect: x.corect, materie: x.materie, nivel: x.nivel })) });
+});
+// zona părintelui: „exersează la nivelul potrivit” pe materie; potrivit singur (recomandat) sau ales de părinte
+router.get('/copii/:id/nivel-potrivit/parinte', (req, res) => {
+  const p = zonaParinte(req);
+  res.json(NP.pentruParinte(copilul(req, p).id));
+});
+router.put('/copii/:id/nivel-potrivit', (req, res) => {
+  const p = zonaParinte(req);
+  const r = NP.alege(copilul(req, p).id, req.body?.nivel ?? null);
+  if (!r) throw new HttpError(400, 'Alegeți Ușor, Normal sau Greu.');
+  res.json(r);
 });
 // „Din lecția de azi”: lecția aleasă pentru jocuri și comoara ei (bănuți)
 const LJ = require('../lectie-joc');
@@ -1191,7 +1228,11 @@ router.get('/copii/:id/lume/intrebare', (req, res) => {
 });
 router.post('/copii/:id/lume/raspuns', (req, res) => res.json(Lu.raspunde(copilul(req), req.body?.ales)));
 router.post('/copii/:id/lume/magazin', (req, res) => res.json(Lu.cumpara(copilul(req), { tip: req.body?.tip, pachete: req.body?.pachete }))); // cuburi pe bănuți
-router.post('/copii/:id/lume/provocare', (req, res) => res.json(Lu.provocare(copilul(req), req.body || {}))); // 📜 planul construit (verificat pe insula salvată)
+router.post('/copii/:id/lume/provocare', (req, res) => res.json(Lu.provocare(copilul(req), req.body || {}))); // 📜 provocarea (sau planul unui prieten) construită: regulile verificate pe insula salvată
+router.post('/copii/:id/lume/zona', (req, res) => res.json(Lu.zona(copilul(req), req.body || {}))); // 📜 locul de construit
+router.post('/copii/:id/lume/zona/renunt', (req, res) => res.json(Lu.renunta(copilul(req))));
+router.post('/copii/:id/lume/planuri', (req, res) => res.status(201).json(Lu.trimitePlan(copilul(req), req.body || {}))); // 📜 „Planul meu”, doar pentru prieteni
+router.get('/copii/:id/lume/planuri/:pid', (req, res) => res.json(Lu.unPlan(copilul(req), req.params.pid)));
 router.post('/copii/:id/lume/comoara', (req, res) => res.json(Lu.comoara(copilul(req), req.body || {}))); // 🗝️ comoara zilei
 // albumul cu abțibilduri al copilului (fără noroc: lecțiile și plicurile dau abțibildurile lipsă, în ordine)
 // albumul copilului: lecțiile pe clase (câte un abțibild pentru fiecare lecție din drum), jocurile și colecțiile
@@ -1306,6 +1347,7 @@ router.post('/copii/:id/sah/colectie', (req, res) => res.json(Sah.colectie(copil
 router.post('/copii/:id/sah/problema', (req, res) => res.json(Sah.rezolva(copilul(req), req.body || {})));
 router.post('/copii/:id/sah/indiciu', (req, res) => res.json(Sah.indiciu(copilul(req), req.body || {})));
 router.post('/copii/:id/sah/partida', (req, res) => res.json(Sah.partida(copilul(req), req.body || {})));
+router.post('/copii/:id/sah/mic', (req, res) => res.json(Sah.mic(copilul(req), req.body || {})));
 // ♟️ șah cu prietenii: live sau pe rând, doar cu reacții din listă
 const SP = require('../sah-prieteni');
 router.get('/copii/:id/sah/prieteni', (req, res) => res.json(SP.pentruCopil(copilul(req))));

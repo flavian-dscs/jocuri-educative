@@ -315,7 +315,7 @@ if (require.main === module) {
   require('./cp-exercitii').incarca(); // întrebările de la pregătitoare (Mina, traseul, concursul)
   require('./lectii-animate').incarca(); // titlurile lecțiilor animate, pentru mesaje și raport
   setInterval(() => { try { require('./statistici').curata(); } catch (e) { console.error('Statistici:', e.message); } }, 12 * 3600e3).unref(); // 📊 mai vechi de 120 de zile
-  setInterval(() => require('./comunitate').incheie(), 30 * 60e3).unref(); // liga: încheie săptămâna trecută
+  setInterval(() => require('./comunitate').incheie(), 30 * 60e3).unref(); // provocările dintre prieteni: încheie săptămâna trecută
   setInterval(() => { try { require('./inscrieri').curata(); } catch (e) { console.error('Înscrieri:', e.message); } }, 12 * 3600e3).unref(); // 📝 cererile închise de peste 6 luni
   setInterval(() => require('./push').mementouri().catch((e) => console.error('Memento:', e.message)), 10 * 60e3).unref();
 }

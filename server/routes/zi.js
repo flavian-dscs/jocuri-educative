@@ -146,7 +146,8 @@ function pagina(cls, elevi, { personal = false } = {}) {
   const clasament = clasamentOrg(cls.org_id);
   const prof = all('SELECT * FROM questions WHERE org_id = ? AND active = 1 AND grade = ?', cls.org_id, cls.grade)
     .map(rowOut)
-    .filter((q) => !lessons.length || lessons.includes(q.lesson));
+    .filter((q) => !lessons.length || lessons.includes(q.lesson))
+    .concat(require('../pachete-sezon').caProfesor(lessons, cls.grade)); // 🗓️ pachetele de sezon alese ca lecții
   return {
     homework: { kind: 'zi', code: personal ? null : cls.zi_code, title: 'Provocarea zilei', grade: cls.grade, lessons, subjects: [], level: 'normal', count: INTREBARI, closed: !licentaOk(cls.org_id) },
     class: { name: className(cls), school: one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name },

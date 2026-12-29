@@ -32,6 +32,7 @@ import { diplomaCard } from './diplome.js';
 import { hartaCard } from './harta.js';
 import { dupaJoc as mascotaDupaJoc } from './mascota.js';
 import { postSauAsteapta, trimite as trimiteAsteptate, asteapta, pune, esteLocala } from '../outbox.js';
+import { amestecRand, faraGrabaAmestec } from './amestec.js';
 
 function go(path) {
   history.pushState(null, '', path);
@@ -180,6 +181,8 @@ export async function classPage({ params, refresh }) {
   };
 
   const ranked = [...d.students].sort((a, b) => b.xp - a.xp);
+  const comutaClasament = (activ) =>
+    api.put(`/classes/${c.id}/clasament`, { activ }).then(() => { toast(activ ? 'Clasamentul e pornit.' : 'Clasamentul e oprit.'); refresh(); }, (e) => toast(e.message, 'bad'));
   const playable = games.filter((g) => g.grades.includes(c.grade));
   const otherGames = games.filter((g) => !g.grades.includes(c.grade));
   const licenseOk = ['activa', 'expira_curand'].includes(d.license.status);
@@ -207,7 +210,12 @@ export async function classPage({ params, refresh }) {
     }),
     card(
       '▶ Joacă cu clasa',
-      h('div', { class: 'actions' }, playButtons, !licenseOk ? h('span', { class: 'badge bad' }, 'Licența școlii nu este activă') : null),
+      h(
+        'div',
+        {},
+        amestecRand(c, games, { disabled: !licenseOk || d.students.length < 2, title: !licenseOk ? 'Licența școlii nu este activă' : d.students.length < 2 ? 'Adăugați cel puțin 2 elevi' : '' }),
+        h('div', { class: 'actions' }, playButtons, !licenseOk ? h('span', { class: 'badge bad' }, 'Licența școlii nu este activă') : null),
+      ),
     ),
     bannerIarna(),
     h('p', { class: 'muted small indiciu-meniu' }, '👈 Temele, fișele, poveștile, steluțele, mascota și celelalte sunt în meniul din stânga, la „Clasa mea”.'),
@@ -239,7 +247,12 @@ export async function classPage({ params, refresh }) {
     h(
       'div',
       { class: 'grid grid-2', style: { marginTop: '16px' } },
-      card(
+      // 🏆 clasamentul: oprit implicit; îl pornește învățătorul clasei (Flavian, 29.12.2026). Fără el, nu apare nimic la ceilalți.
+      !c.clasament && !manage ? null : !c.clasament
+        ? card('🏆 Clasament', h('div', {},
+            h('p', { class: 'muted' }, 'Clasamentul elevilor după XP este oprit. Dacă vreți, îl puteți porni pentru clasa dumneavoastră: arată primii 10 elevi după XP.'),
+            h('button', { class: 'btn btn-sm', onclick: () => comutaClasament(true) }, '🏆 Pornește clasamentul')))
+        : card(
         '🏆 Clasament',
         table(
           [
@@ -252,6 +265,7 @@ export async function classPage({ params, refresh }) {
           ranked.slice(0, 10),
           { onRow: (s) => go(`/elev/${s.id}`), empty: 'Clasamentul apare după ce elevii joacă.' },
         ),
+        manage ? h('button', { class: 'btn btn-sm', onclick: () => comutaClasament(false) }, 'Oprește clasamentul') : null,
       ),
       h(
         'div',
@@ -667,8 +681,12 @@ export async function playPage({ params }) {
     const byName = new Map(res.players.map((p) => [p.name, p]));
     const nameOf = new Map(res.players.map((p) => [p.id, p.name]));
     // ce exersăm: lecțiile alese, nivelul și întrebările profesorilor (citite de shared/materii.js)
-    localStorage.setItem('jocuri:mod-intrebari', JSON.stringify(alegere.valori()));
-    localStorage.setItem('jocuri:intrebari-profesor', JSON.stringify({ items: profQuestions }));
+    // (un pachet de sezon ales ajunge în joc ca întrebări legate de lecția lui: sezon/alegere.js)
+    const pj = alegere.pentruJoc(profQuestions);
+    // 🔁 pornit din „Amestecul săptămânii” (views/amestec.js): jocul începe „Fără grabă”, o singură dată
+    const faraGraba = faraGrabaAmestec(c.id, game.id);
+    localStorage.setItem('jocuri:mod-intrebari', JSON.stringify(faraGraba ? { ...pj.valori, faraGraba } : pj.valori));
+    localStorage.setItem('jocuri:intrebari-profesor', JSON.stringify({ items: pj.items }));
     // întrebările greșite de fiecare elev în jocurile trecute revin în duel (după numele din joc)
     localStorage.setItem('jocuri:reluari', JSON.stringify(Object.fromEntries(res.players.filter((p) => p.reluari?.length).map((p) => [p.name, p.reluari]))));
     const key = settingsKey(game);

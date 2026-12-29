@@ -285,6 +285,7 @@ export default [
       'Lecțiile alese de dumneavoastră sunt valabile până duminică.',
       'Fără alegerea dumneavoastră, lecțiile se aleg automat: ce e de recapitulat și ce ați lucrat în ultima săptămână.',
       'Fiecare copil primește în plus 1–2 întrebări din greșelile lui.',
+      'Cât ține perioada unei sărbători, la „Lecțiile săptămânii” apare și butonul „🌸 Pune Mărțișorul în provocare” (la fel pentru celelalte pachete de sezon): o apăsare pune pachetul ca lecție a săptămânii.',
     ],
   },
 
@@ -485,6 +486,7 @@ export default [
     ],
     note: [
       'Toți copiii primesc aceleași întrebări. Testul nu se închide singur.',
+      'La „Tradiții românești” există și unitatea „🗓️ Pachete de sezon” (Mărțișorul, 1 Decembrie, 1 Iunie…): testul ia întrebări din pachetele bifate. Implicit sunt bifate cele a căror perioadă a început în anul școlar de acum.',
       'Testele deschise apar sus, la **🟢 Teste deschise acum**, cu butonul **Deschide**.',
       'Pentru foile de hârtie, apăsați **✍️ Trec răspunsurile de pe foi** și apăsați litera încercuită de fiecare copil.',
     ],

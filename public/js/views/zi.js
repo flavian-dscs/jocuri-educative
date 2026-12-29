@@ -4,6 +4,7 @@ import { h, card, table, modal, toast, alCui, confirmModal } from '../ui.js';
 import { catalogLectii } from '../lectii.js';
 import { studentCell } from './school.js';
 import { pickerLectii } from './teme.js';
+import { activeLaClasa } from '../sezon/alegere.js'; // 🗓️ pachetul de sezon în provocare (Ș4)
 
 const ZILE = ['D', 'L', 'Ma', 'Mi', 'J', 'V', 'S'];
 const ziScurta = (z) => ZILE[new Date(`${z}T12:00`).getDay()];
@@ -66,6 +67,8 @@ export function ziCard(c, licenseOk) {
           h('div', { class: 'muted small' }, d.alese ? 'alese de dumneavoastră, până duminică' : 'alese automat: ce e de recapitulat și ce ați lucrat în ultima săptămână. Fiecare copil primește și 1–2 din greșelile lui.'),
         ),
         h('button', { class: 'btn btn-sm', disabled: !licenseOk, onclick: () => alegeLectii(d) }, '✏️ Alege lecțiile'),
+        ...activeLaClasa(c.grade).filter((p) => !(d.alese && d.lessons.includes(p.lectie))).map((p) =>
+          h('button', { class: 'btn btn-sm', disabled: !licenseOk, title: 'Copiii primesc până duminică întrebări din pachetul de sezon.', onclick: () => puneSezon(p) }, `${p.icon} Pune ${p.nume} în provocare`)),
       ),
       h('p', { style: { margin: '12px 0 6px' } },
         d.deScoala ? [h('b', {}, `Azi: ${facut} din ${d.elevi.length}`), ' copii au făcut provocarea.'] : (d.pauzaZi?.tip === 'vacanta' ? `🌞 E ${d.pauzaZi.nume || 'vacanță'}: provocarea revine după vacanță, iar zilele făcute rămân.`
@@ -92,6 +95,16 @@ export function ziCard(c, licenseOk) {
     try {
       await api.put(`/classes/${c.id}/zi`, { mod });
       toast(mod === 'comun' ? 'Copiii intră pe linkul comun și își aleg numele.' : 'Fiecare copil intră pe linkul lui. Linkul comun nu mai merge.');
+    } catch (ex) {
+      toast(ex.message, 'error');
+    }
+    incarca();
+  }
+
+  async function puneSezon(p) {
+    try {
+      await api.put(`/classes/${c.id}/zi`, { lessons: [p.lectie] });
+      toast(`Gata! Până duminică, provocarea are întrebări din pachetul de sezon „${p.nume}”.`);
     } catch (ex) {
       toast(ex.message, 'error');
     }

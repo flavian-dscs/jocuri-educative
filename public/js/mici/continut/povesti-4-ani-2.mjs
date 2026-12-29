@@ -1,6 +1,7 @@
 // Povești originale pentru 4 ani (450–700 de cuvinte), seria a doua: săptămânile 9–13 ale pilotului de 3 luni.
 // Forma: docs/gradinita/continut-plan.md, §4 și „Partea a doua”. Textele se citesc de un adult acum; se înregistrează
-// după 18.01.2027. Nu se leagă încă de ecranul copilului.
+// după 18.01.2027. Nu se leagă încă de ecranul copilului. `cartonase`: 4 × '🧱 propoziție', în ordinea întâmplărilor
+// („🧩 Ordonează povestea”, adăugate pe 29.12.2026).
 
 export const POVESTI = [
   // ───────────── 🌷 primavara ─────────────
@@ -29,6 +30,7 @@ export const POVESTI = [
       { intrebare: 'Ce era ascuns în mugurașul Tic?', variante: [{ emoji: '🍂', nume: 'o frunză uscată' }, { emoji: '🌸', nume: 'o floare' }, { emoji: '🐛', nume: 'o omidă' }], corect: 1 },
       { intrebare: 'De ce se încălzește primăvara?', variante: [{ emoji: '☀️', nume: 'soarele stă mai sus pe cer' }, { emoji: '❄️', nume: 'cade multă zăpadă' }], corect: 0 },
     ],
+    cartonase: ['☀️ Tic vrea să se deschidă, dar e încă frig.', '🌬️ Bate un vânt rece, iar Tic stă strâns.', '🌱 Zăpada se topește și ies ghioceii.', '🌸 Tic se deschide într-o floare albă.'],
   },
   {
     id: 'mara-si-berzele-de-pe-stalp', varsta: 4, titlu: 'Mara și berzele de pe stâlp', emoji: '🐦',
@@ -54,6 +56,7 @@ export const POVESTI = [
       { intrebare: 'Cum vorbesc berzele?', variante: [{ emoji: '🐶', nume: 'latră' }, { emoji: '🥁', nume: 'clămpănesc din cioc' }], corect: 1 },
       { intrebare: 'Cine a reparat cuibul?', variante: [{ emoji: '👴', nume: 'bunicul' }, { emoji: '🧒', nume: 'Mara' }, { emoji: '🐦', nume: 'berzele' }], corect: 2 },
     ],
+    cartonase: ['🪹 Cuibul de pe stâlp e gol și stricat.', '✏️ Mara face câte o liniuță în fiecare zi.', '🐦 O barză vine și clămpănește pe cuib.', '🪵 Berzele repară cuibul cu crenguțe noi.'],
   },
   {
     id: 'bianca-si-podul-de-culori', varsta: 4, titlu: 'Bianca și podul de culori', emoji: '🌈',
@@ -78,6 +81,7 @@ export const POVESTI = [
       { intrebare: 'Ce trebuie ca să apară curcubeul?', variante: [{ emoji: '🌙', nume: 'luna și stelele' }, { emoji: '🌦️', nume: 'soare și picături de ploaie' }, { emoji: '⛄', nume: 'zăpadă' }], corect: 1 },
       { intrebare: 'Cu ce a făcut tata un curcubeu mic?', variante: [{ emoji: '💦', nume: 'cu stropi de apă' }, { emoji: '🎨', nume: 'cu vopsea' }, { emoji: '🔦', nume: 'cu o lanternă' }], corect: 0 },
     ],
+    cartonase: ['⛺ Bianca și tata fac un cort din pături.', '🌈 Bianca vede un curcubeu peste acoperișuri.', '👢 Bianca fuge spre capătul curcubeului.', '💦 Tata face un curcubeu mic din stropi.'],
   },
 
   // ───────────── 🌱 plantele ─────────────
@@ -104,6 +108,7 @@ export const POVESTI = [
       { intrebare: 'Ce îi lipsea plantei din dulap?', variante: [{ emoji: '💧', nume: 'apa' }, { emoji: '☀️', nume: 'lumina' }], corect: 1 },
       { intrebare: 'Ce a ieșit întâi din sămânță?', variante: [{ emoji: '🌱', nume: 'un colț mic' }, { emoji: '🌻', nume: 'o floare mare' }], corect: 0 },
     ],
+    cartonase: ['🪴 Cristi pune un ghiveci pe fereastră și unul în dulap.', '🌱 Amândouă semințele încolțesc.', '🚪 Planta din dulap e lungă și palidă.', '🌻 Vara, amândouă fac flori mari și galbene.'],
   },
   {
     id: 'dalia-floarea-de-mar', varsta: 4, titlu: 'Dalia, floarea de măr', emoji: '🍎',
@@ -128,6 +133,7 @@ export const POVESTI = [
       { intrebare: 'Ce duce albina din floare în floare?', variante: [{ emoji: '💧', nume: 'apă rece' }, { emoji: '🍯', nume: 'un borcan de miere' }, { emoji: '🌼', nume: 'polen galben' }], corect: 2 },
       { intrebare: 'Ce a crescut în locul florii?', variante: [{ emoji: '🍎', nume: 'un măr' }, { emoji: '🥕', nume: 'un morcov' }], corect: 0 },
     ],
+    cartonase: ['🐝 Albina Zumzi bea apă dulce din Dalia.', '🍃 Dalia își pierde petalele.', '🍏 În mijlocul Daliei crește un măr mic.', '🍎 Toamna, mărul se înroșește.'],
   },
   {
     id: 'radu-si-comoara-din-straturi', varsta: 4, titlu: 'Radu și comoara din straturi', emoji: '🥕',
@@ -152,6 +158,7 @@ export const POVESTI = [
       { intrebare: 'Ce parte a plantei este morcovul?', variante: [{ emoji: '🍃', nume: 'frunza' }, { emoji: '🌸', nume: 'floarea' }, { emoji: '🥕', nume: 'rădăcina' }], corect: 2 },
       { intrebare: 'Ce mâncăm din salată?', variante: [{ emoji: '🌼', nume: 'florile' }, { emoji: '🥬', nume: 'frunzele' }], corect: 1 },
     ],
+    cartonase: ['🥕 Bunica scoate un morcov din pământ.', '🥬 Radu gustă o frunză de salată.', '🫛 Radu desface o păstaie de mazăre.', '🍲 Seara, bunica face o supă cu morcovi și mazăre.'],
   },
 
   // ───────────── 🐞 gazele ─────────────
@@ -179,6 +186,7 @@ export const POVESTI = [
       { intrebare: 'Ce a ieșit din crisalidă?', variante: [{ emoji: '🐞', nume: 'o buburuză' }, { emoji: '🦋', nume: 'un fluture' }, { emoji: '🐜', nume: 'o furnică' }], corect: 1 },
       { intrebare: 'Ce mânca Dodo când era omidă?', variante: [{ emoji: '🍃', nume: 'frunze' }, { emoji: '🍦', nume: 'înghețată' }], corect: 0 },
     ],
+    cartonase: ['🥚 Din ou iese omida Dodo: „Mi-e foame!”', '🌿 Dodo se învelește într-o crisalidă.', '🐞 Iris vine în fiecare zi la crisalidă.', '🦋 Dodo iese fluture și zboară cu Iris.'],
   },
   {
     id: 'furnica-mica-si-boaba-de-porumb', varsta: 4, titlu: 'Furnica Mica și boaba de porumb', emoji: '🐜',
@@ -204,6 +212,7 @@ export const POVESTI = [
       { intrebare: 'Cum au dus furnicile boaba?', variante: [{ emoji: '🐜🐜🐜', nume: 'toate împreună' }, { emoji: '🐜', nume: 'Mica, singură' }], corect: 0 },
       { intrebare: 'Ce a găsit Mica lângă picnic?', variante: [{ emoji: '🍎', nume: 'un măr întreg' }, { emoji: '🌽', nume: 'o boabă de porumb' }, { emoji: '🍬', nume: 'o bomboană' }], corect: 1 },
     ],
+    cartonase: ['🌽 Mica găsește o boabă de porumb prea mare.', '🐜 Mica cheamă furnicile din furnicar.', '🪨 Furnicile ocolesc o pietricică.', '🏠 Boaba intră în furnicar.'],
   },
 
   // ───────────── 🚌 transport ─────────────
@@ -230,6 +239,7 @@ export const POVESTI = [
       { intrebare: 'Ce îl ține pe Tudor bine în scaun?', variante: [{ emoji: '💺', nume: 'centura scaunului' }, { emoji: '🧣', nume: 'un fular' }], corect: 0 },
       { intrebare: 'Ce a văzut Tudor la semafor?', variante: [{ emoji: '✈️', nume: 'un avion' }, { emoji: '🚌', nume: 'un autobuz' }, { emoji: '🚂', nume: 'un tren' }], corect: 1 },
     ],
+    cartonase: ['🚗 Mama îi prinde lui Tudor centura: clic!', '🎒 Puf stă în rucsac, la picioarele lui Tudor.', '🍎 La pauză, Tudor mănâncă mărul în parc.', '👵 Tudor aleargă în brațele bunicii.'],
   },
   {
     id: 'irina-si-trenul-care-merge-drept', varsta: 4, titlu: 'Irina și trenul care merge drept', emoji: '🚆',
@@ -254,6 +264,7 @@ export const POVESTI = [
       { intrebare: 'Pe ce merge trenul?', variante: [{ emoji: '🌊', nume: 'pe apă' }, { emoji: '☁️', nume: 'prin nori' }, { emoji: '🛤️', nume: 'pe șine' }], corect: 2 },
       { intrebare: 'Ce a văzut Irina plutind pe lac?', variante: [{ emoji: '⛵', nume: 'o barcă' }, { emoji: '✈️', nume: 'un avion' }], corect: 0 },
     ],
+    cartonase: ['🚂 Trenulețul Irinei se strâmbă pe covor.', '🛤️ Tata îi arată Irinei șinele trenului.', '⛵ Pe lac, Irina vede o barcă albă.', '📦 Pe covor, trenulețul merge drept între benzi de carton.'],
   },
 
   // ───────────── 🌙 cerul ─────────────
@@ -280,6 +291,7 @@ export const POVESTI = [
       { intrebare: 'De ce vine noaptea?', variante: [{ emoji: '🌍', nume: 'Pământul se rotește' }, { emoji: '☀️', nume: 'soarele se stinge' }, { emoji: '☁️', nume: 'un nor acoperă tot' }], corect: 0 },
       { intrebare: 'Ce a folosit bunica în loc de soare?', variante: [{ emoji: '🍊', nume: 'o portocală' }, { emoji: '💡', nume: 'o lampă' }], corect: 1 },
     ],
+    cartonase: ['⚽ Andi se joacă cu mingea până se face seară.', '💡 Bunica aprinde o lampă: e soarele.', '🌍 Bunica rotește globul și la noi e noapte.', '🌅 Andi rotește globul și se face dimineață.'],
   },
   {
     id: 'stela-si-luna-de-la-fereastra', varsta: 4, titlu: 'Stela și luna de la fereastră', emoji: '🌙',
@@ -304,5 +316,6 @@ export const POVESTI = [
       { intrebare: 'Ce sunt stelele?', variante: [{ emoji: '💎', nume: 'pietre strălucitoare' }, { emoji: '🕯️', nume: 'lumânări' }, { emoji: '☀️', nume: 'sori foarte departe' }], corect: 2 },
       { intrebare: 'De ce luna pare uneori doar o felie?', variante: [{ emoji: '🔦', nume: 'o vedem luminată altfel' }, { emoji: '🍪', nume: 'a mușcat cineva din ea' }], corect: 0 },
     ],
+    cartonase: ['🌙 Luna e o felie subțire, ca o unghie.', '🔦 Bunicul luminează o minge cu lanterna.', '🌕 Luna e rotundă: lună plină!', '🔭 Stela privește luna prin telescop.'],
   },
 ];

@@ -25,18 +25,16 @@ test('setările copilului: implicite după clasă, doar cu PIN, limita pe zi', a
     const mic = (await p('POST', '/copii', { first_name: 'Ilie', grade: 0, gender: 'M' })).body.copil;
     const mare = (await p('POST', '/copii', { first_name: 'Ioana', grade: 3, gender: 'F' })).body.copil;
 
-    // implicit: liga oprită; CP fără cronometru, clasa a III-a cu cronometru; fără coborâre în ligă până în clasa a II-a
-    assert.equal(mic.setari.liga, false);
+    // implicit: CP fără cronometru, clasa a III-a cu cronometru; liga nu mai există (scoasă pe 29.12.2026)
     assert.equal(mic.setari.fara_timp, true);
-    assert.equal(mic.setari.liga_fara_coborare, true);
     assert.equal(mare.setari.fara_timp, false);
-    assert.equal(mare.setari.liga_fara_coborare, false);
+    assert.ok(!Object.keys(mic.setari).some((k) => k.startsWith('liga')));
 
     // părintele alege
     let r = await p('PUT', `/copii/${mare.id}/setari`, { fara_timp: 1, liga: 1, dislexie: 1, limita_min: 10 });
     assert.equal(r.status, 200);
     assert.equal(r.body.setari.fara_timp, true);
-    assert.equal(r.body.setari.liga, true);
+    assert.equal(r.body.setari.liga, undefined, '„liga” trimisă de o aplicație veche se ignoră');
     assert.equal(r.body.setari.dislexie, true);
     assert.equal(r.body.setari.limita_min, 10);
     // înapoi la „după vârstă”
@@ -56,11 +54,11 @@ test('setările copilului: implicite după clasă, doar cu PIN, limita pe zi', a
     // cu PIN, zona închisă nu lasă schimbarea setărilor
     assert.equal((await p('PUT', '/pin', { pin: '4321' })).status, 200);
     await p('POST', '/pin/inchide', {});
-    assert.equal((await p('PUT', `/copii/${mare.id}/setari`, { liga: 0 })).status, 403);
+    assert.equal((await p('PUT', `/copii/${mare.id}/setari`, { dislexie: 0 })).status, 403);
     assert.equal((await p('GET', `/copii/${mare.id}/setari`)).status, 403);
     // dar copilul își vede setările în /eu
     const eu = (await p('GET', '/eu')).body;
-    assert.equal(eu.copii.find((c) => c.id === mare.id).setari.liga, true);
+    assert.equal(eu.copii.find((c) => c.id === mare.id).setari.dislexie, true);
   } finally {
     server.close();
   }

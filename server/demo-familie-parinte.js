@@ -2,7 +2,7 @@
 // Școala demo: datele de acasă ale familiilor demo (parinte). Apelat din server/demo-scoala.js, în aceeași tranzacție.
 // Ce vede părintele: mesajele de după lecții (cu idei de discutat acasă), raportul săptămânii (săptămâna asta și
 // cea trecută), harta cu recomandarea, Promisiunea (în curs și istoricul), fișele, timpul câștigat cu întrebări,
-// setările; și partea socială: prieteni (ceilalți copii demo și colegi de clasă), cereri, reacții, liga săptămânii,
+// setările; și partea socială: prieteni (ceilalți copii demo și colegi de clasă), cereri, reacții,
 // provocări, insigne, dueluri, șah cu prietenii și chatul dintre prieteni.
 // Totul e relativ la „acum”, ca datele să arate proaspete la orice prezentare.
 const fs = require('node:fs');
@@ -427,10 +427,10 @@ function populeaza(ctx) {
       run('INSERT INTO recomandare_parinte (student_id, materie, unitate, la) VALUES (?, ?, ?, ?) ON CONFLICT (student_id) DO UPDATE SET materie = excluded.materie, unitate = excluded.unitate, la = excluded.la', s.id, alesU.m.subject, alesU.u.titlu, la);
     }
 
-    // 11) setările: liga pornită și timpul câștigat cu întrebări (cu istoricul ultimelor zile)
+    // 11) setările: timpul câștigat cu întrebări (cu istoricul ultimelor zile)
     run(
-      `INSERT INTO setari_copil (student_id, liga, bonus, bonus_prag, bonus_min, bonus_seturi) VALUES (?, 1, 1, 4, 10, 2)
-       ON CONFLICT (student_id) DO UPDATE SET liga = 1, bonus = 1, bonus_prag = 4, bonus_min = 10, bonus_seturi = 2, updated_at = datetime('now')`,
+      `INSERT INTO setari_copil (student_id, bonus, bonus_prag, bonus_min, bonus_seturi) VALUES (?, 1, 4, 10, 2)
+       ON CONFLICT (student_id) DO UPDATE SET bonus = 1, bonus_prag = 4, bonus_min = 10, bonus_seturi = 2, updated_at = datetime('now')`,
       s.id,
     );
     const qBonus = JSON.stringify(Du.intrebari(grade, 'amestec', 1000 + s.id, 5));
@@ -489,20 +489,6 @@ function populeaza(ctx) {
       sapt(c.id, luni, intre(30, 180), intre(1, 4));
       sapt(c.id, luniTrecut, intre(40, 200), intre(1, 5));
     }
-
-    // liga săptămânii: grupa plină (20 de copii din aceeași clasă), ca să nu intre în ea copii din afara școlii demo
-    const nivel = [0, 1, 1, 2, 1][g] ?? 0;
-    const membri = [s, ...col.filter((c) => c.id !== s.id).slice(0, 19)];
-    const gid = Number(run('INSERT INTO liga_grupe (saptamana, nivel, grade) VALUES (?, ?, ?)', luni, nivel, g).lastInsertRowid);
-    const xpEu = Math.max(60, one('SELECT xp FROM sapt_copil WHERE student_id = ? AND saptamana = ?', s.id, luni)?.xp || 0);
-    // copilul e pe locul 3 (urcă dacă rămâne în primii 5); câțiva colegi nu au jucat încă săptămâna asta
-    const altii = membri.slice(1).map((_, i) => (i === 0 ? xpEu + intre(25, 70) : i === 1 ? xpEu + intre(4, 20) : rng() < 0.15 ? 0 : Math.max(0, xpEu - intre(3, 15) - i * intre(2, 6))));
-    membri.forEach((m, i) => {
-      const xp = i === 0 ? xpEu : altii[i - 1];
-      run('INSERT OR IGNORE INTO liga_membri (grupa, student_id, saptamana, xp, lectii) VALUES (?, ?, ?, ?, ?)', gid, m.id, luni, xp, Math.round(xp / 35));
-      run('INSERT INTO setari_copil (student_id, liga) VALUES (?, 1) ON CONFLICT (student_id) DO UPDATE SET liga = 1', m.id);
-      run('UPDATE students SET liga = ? WHERE id = ?', nivel, m.id);
-    });
 
     // provocări: cea de săptămâna trecută (câștigată), una acceptată acum și una primită
     const [f1, f2, f3] = ai;

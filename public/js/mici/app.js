@@ -6,7 +6,8 @@
 //   👂 repetă ce a spus Kooli; 🔒 (ținut apăsat 3 secunde, apoi PIN-ul) duce la părinte;
 // - ☀️ soarele coboară pe cer cât se folosesc minutele zilei; la final, activitatea începută se termină,
 //   apoi soarele apune: „Gata! La revedere!” (un ritual, nu o tăiere bruscă);
-// - ▶ drumul zilei (poveste → joc → animale → pictură) și, dacă părintele lasă joaca liberă, cele 7 căsuțe
+// - ▶ drumul zilei: 6 trasee de câte 4 pași, câte unul pe zi (o poveste, jocuri din 🎪, o construcție din 🧱…;
+//   drum-date.mjs; pe tema grupei, dacă e legat de grădiniță) și, dacă părintele lasă joaca liberă, cele 7 căsuțe
 //   (🎪 Joacă are 7 jocuri: puzzle, umbre, perechi, orchestra, mișcare, statuile, misiuni prin casă; joaca.js;
 //   🧱 Construim e Atelierul de construit: liber, „Fă ca mine” și construcțiile păstrate; atelier.js);
 // - 🌉 „Azi la grădiniță”: dacă părintele a legat copilul de grupa lui de la grădiniță, tema de azi a grupei și 1–2 jocuri
@@ -20,6 +21,7 @@ import * as Kooli from '../kooli.js';
 import { arataEmotie } from '../emotii.js';
 import { api } from './api.js';
 import { SPUNE } from './date.mjs';
+import { drumulZilei, ziRo, descrieDrum } from './drum-date.mjs';
 import { spune, opreste, vorbitor, ton } from './voce.js';
 import { joc } from './jocuri.js';
 import { tineApasat } from './noapte.js';
@@ -141,9 +143,11 @@ function acasa(prima = false) {
       h('button', { class: `m-poienita-btn ${noi ? 'nou' : ''}`, type: 'button', 'aria-label': 'Poienița lui Kooli', onclick: () => deschidePoienita() }, '🌼'),
       kooli(120), h('span')),
     STARE.gradinita ? cardGradinita() : null,
+    butonSezon(), // 🌸 sărbătoarea care vine (Mărțișorul, 1 Iunie…): sezon/mici.js, la nevoie
     h('button', { class: 'm-start', type: 'button', 'aria-label': 'Drumul zilei', onclick: () => pasDrum(drum.pas) },
-      h('span', { class: 'm-pietre' }, ...DRUM.map((d, i) => h('span', { class: i < drum.pas ? 'facut' : i === drum.pas ? 'acum' : '' }, d.ic))),
-      h('span', { class: 'm-play' }, drum.pas >= DRUM.length ? '🌟' : '▶')),
+      drum.tema ? h('span', { class: 'm-drum-tema', 'aria-hidden': 'true' }, drum.tema.emoji || '🌉') : null,
+      h('span', { class: 'm-pietre' }, ...drum.pasi.map((d, i) => h('span', { class: `${i < drum.pas ? 'facut' : i === drum.pas ? 'acum' : ''} ${d.tema ? 'tema' : ''}` }, d.ic))),
+      h('span', { class: 'm-play' }, drum.pas >= drum.pasi.length ? '🌟' : '▶')),
     STARE.setari.joaca_libera ? h('nav', { class: 'm-casute' }, ...CASUTE.map(([id, ic, nume]) =>
       h('button', { class: `m-casuta c-${id}`, type: 'button', 'aria-label': nume, onclick: () => deschide(id) }, ic))) : null,
     STARE.noapte?.pornita && STARE.noapte.poate ? h('button', { class: 'm-luna', type: 'button', 'aria-label': 'Povestea de noapte', onclick: noapte }, '🌙') : null,
@@ -155,6 +159,13 @@ function acasa(prima = false) {
       document.addEventListener('pointerdown', () => setTimeout(() => !inActivitate && urechea?.(), 50), { once: true });
     } else urechea();
   }
+}
+
+/** 🌸 Locul butonului de sezon: rămâne gol în afara perioadei unui pachet (modulul se încarcă după ecran). */
+function butonSezon() {
+  const loc = h('div', { class: 'm-sezon-loc' });
+  import('../sezon/mici.js').then((m) => m.butonSezon(loc, { activitate, ton, spune, maiPoate, gataPeAzi, acasa: () => acasa(), stat })).catch(() => {});
+  return loc;
 }
 
 // ------------------------------------------------------------------ 🌉 Azi la grădiniță
@@ -292,30 +303,45 @@ async function deschide(id, laFinal = () => acasa(), extra = {}) {
   }
 }
 
-// ------------------------------------------------------------------ ▶ drumul zilei: poveste → joc → animale → pictură
-const DRUM = [{ id: 'carte', ic: '📖' }, { id: 'joc', ic: '🧩' }, { id: 'animal', ic: '🐾' }, { id: 'pictura', ic: '🎨' }];
-const cheieDrum = () => `mici:drum:${COPIL.id}:${new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Bucharest' })}`;
-const drumAzi = () => ({ pas: Math.min(DRUM.length, Number(localStorage.getItem(cheieDrum())) || 0) });
+// ------------------------------------------------------------------ ▶ drumul zilei: 6 trasee, câte unul pe zi (drum-date.mjs)
+// Traseul vine din ziua de azi (la fel pentru frați și pe orice dispozitiv) și, dacă e legat copilul, din tema grupei.
+const drumulDeAzi = () => drumulZilei(ziRo(), STARE?.gradinita?.saptamana || null);
+const cheieDrum = () => `mici:drum:${COPIL.id}:${ziRo()}`;
+const drumAzi = () => {
+  const d = drumulDeAzi();
+  return { ...d, pas: Math.min(d.pasi.length, Number(localStorage.getItem(cheieDrum())) || 0) };
+};
 const gataPas = (pas) => { try { localStorage.setItem(cheieDrum(), String(pas + 1)); } catch { /* nimic */ } };
 
 async function pasDrum(pas) {
   ton('atinge');
   if (!maiPoate()) return gataPeAzi();
   stat('mici', 'drum');
-  if (pas >= DRUM.length) pas = 0; // drumul de azi e gata: îl poate lua de la capăt
-  const urm = () => (gataPas(pas), pas + 1 < DRUM.length && maiPoate() ? pasDrum(pas + 1) : finalDrum());
-  const d = DRUM[pas].id;
-  if (d === 'carte') {
+  const { pasi } = drumulDeAzi();
+  if (pas >= pasi.length) pas = 0; // drumul de azi e gata: îl poate lua de la capăt
+  const urm = () => (gataPas(pas), pas + 1 < pasi.length && maiPoate() ? pasDrum(pas + 1) : finalDrum(pasi.length));
+  const p = pasi[pas];
+  if (p.id === 'povesti') {
     const { cartiEcran } = await import('./carti.js');
     return activitate((loc, o) => cartiEcran(loc, { ...o, una: true, laFinal: urm }));
   }
-  if (d === 'joc') return activitate((loc, o) => { urechea = joc(loc, { ...o, fel: 'gandesc', n: 3, faraReluare: true, laFinal: urm }).urechea; });
-  if (d === 'animal') return activitate((loc, o) => { urechea = joc(loc, { ...o, fel: 'animal', n: 3, faraReluare: true, laFinal: urm }).urechea; });
+  if (p.id === 'gandesc' || p.id === 'numaram' || p.id === 'animale') {
+    const fel = p.id === 'animale' ? 'animal' : p.id;
+    return activitate((loc, o) => { urechea = joc(loc, { ...o, fel, n: 3, faraReluare: true, laFinal: urm }).urechea; });
+  }
+  if (p.fel === 'joaca') {
+    const { joacaEcran } = await import('./joaca.js');
+    return activitate((loc, o) => joacaEcran(loc, { ...o, deschide: p.deschide, inDrum: true, laFinal: urm }));
+  }
+  if (p.fel === 'atelier') {
+    const { atelierEcran } = await import('./atelier.js');
+    return activitate((loc, o) => atelierEcran(loc, { ...o, deschide: p.deschide, inDrum: true, laFinal: urm }));
+  }
   const { colorezEcran } = await import('./colorez.js');
   return activitate((loc, o) => colorezEcran(loc, { ...o, laFinal: urm }));
 }
-function finalDrum() {
-  gataPas(DRUM.length - 1);
+function finalDrum(n) {
+  gataPas(n - 1);
   inActivitate = false;
   pagina(h('div', { class: 'm-final' }, h('div', { class: 'm-mare stele' }, '🌟🌟🌟'), kooli(140),
     h('button', { class: 'm-btn mare verde', type: 'button', 'aria-label': 'Acasă', onclick: () => acasa() }, '🏠')));
@@ -502,7 +528,8 @@ async function setariParinte(mesaj = null) {
     h('section', { class: 'm-set' },
       h('h2', {}, 'Joaca liberă'),
       comutator('joaca_libera', s.setari.joaca_libera, `${nume} poate alege singur(ă) căsuțele: Povești, Gândesc, Numărăm, Animale, Colorăm, Joacă (puzzle, umbre, perechi, orchestra, jocuri de mișcare și misiuni prin casă) și Construim (atelierul cu piese).`),
-      h('p', { class: 'm-mic' }, 'Dacă o opriți, rămâne doar drumul zilei: o poveste, un joc, animalele și o pictură, în această ordine.')),
+      h('p', { class: 'm-mic' }, 'Dacă o opriți, rămâne doar ▶ drumul zilei: 4 pași, alt traseu în fiecare zi (6 trasee care se rotesc), mereu cu o poveste, un joc din 🎪 Joacă și o construcție din 🧱 Construim. Dacă ați legat copilul de grădiniță, drumul ia jocurile temei săptămânii.'),
+      h('p', { class: 'm-mic m-drum-azi' }, `Drumul de azi: ${descrieDrum(drumulDeAzi())}.`)),
     h('section', { class: 'm-set' },
       h('h2', {}, '🌙 Povestea de noapte'),
       comutator('noapte', s.setari.noapte, 'Povestea de noapte este pornită.'),

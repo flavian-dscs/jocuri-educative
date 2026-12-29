@@ -370,7 +370,7 @@
         };
         function urmatoarea() {
           if (gata || s.oprit) return;
-          nod = ctx.raspunsuri(logica[side](ctx.setari.grade), {
+          nod = ctx.raspunsuri(ctx.formeaza(logica[side](ctx.setari.grade)), {
             side,
             taste: ctx.online ? ['1', '2', '3', '4'] : ctx.tasteFor(side), // online: fiecare are telefonul lui
             onRaspuns(corect) {

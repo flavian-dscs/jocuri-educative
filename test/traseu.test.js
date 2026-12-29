@@ -1,5 +1,5 @@
 'use strict';
-// Traseul cu obstacole: start, puncte de salvare cu întrebări, timp măsurat pe server, bănuți, clasament.
+// Traseul cu obstacole: start, puncte de salvare cu întrebări, timp măsurat pe server, bănuți, prietenii care au terminat (fără clasament).
 // Plus: timpul petrecut în jocuri intră în limita zilnică a contului gratuit.
 process.env.DB_FILE = ':memory:';
 process.env.LIMITA_ZILNICA = 'da'; // testele verifică și limita de timp (oprită în perioada de test)
@@ -62,7 +62,10 @@ test('traseul cu obstacole și timpul în jocuri', async () => {
     run("INSERT INTO prietenii (din, spre, stare) VALUES (?, ?, 'prieteni')", ana.id, dan.id);
     run('INSERT INTO traseu_ture (student_id, saptamana, nivel, start_at, puncte, timp_ms, zi) VALUES (?, ?, ?, 0, 3, 30000, ?)', dan.id, d.saptamana, 'usor', '2027-03-03');
     d = (await p('GET', `/copii/${ana.id}/traseu`)).body;
-    assert.deepEqual(d.niveluri[0].clasament.map((x) => [x.first_name, x.loc, x.eu]), [['Dan', 1, false], ['Ana', 2, true]]);
+    // fără clasament: doar prietenii care au terminat, cu numele, fără timpi și fără locuri
+    assert.deepEqual(d.niveluri[0].prieteni_gata.map((x) => x.first_name), ['Dan']);
+    assert.ok(d.niveluri[0].prieteni_gata.every((x) => !('loc' in x) && !('timp_ms' in x)), 'fără locuri și fără timpi');
+    assert.equal(d.niveluri[0].clasament, undefined, 'nu mai există clasamentul');
     assert.equal(d.niveluri[0].record, r.timp_ms);
 
     // timpul în jocuri

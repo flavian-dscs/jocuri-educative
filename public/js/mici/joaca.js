@@ -4,11 +4,14 @@
 // la greșeală nimic care sună a greșeală (doar „Mai încearcă!” și, după 2 încercări, un indiciu). Fără cronometru,
 // fără bănuți, fără serii de zile, fără oferte. Datele și greutatea după vârstă: joaca-date.mjs.
 // La 🔍 Misiuni, cât timp copilul caută prin casă, minutele zilei nu curg (o.pauzaMinute).
+// Pe ▶ drumul zilei (o.inDrum): jocul se deschide direct, iar la final ➡️ duce la pasul următor (în loc de 🎪);
+// 🥁 Orchestra se deschide la 🎼 cântecele de urmat.
 import { h } from '../ui.js';
 import { SPUNE, LAUDE, NUMERE } from './date.mjs';
 import {
   SPUNE_JOACA as SJ, JOCURI_JOACA, PUZZLE_POZE, SCENE, piesePuzzle, amestecaPiese, toleranta,
   intrebareUmbra, cartiPerechi, impartePerechi, INSTRUMENTE, setariEcou, ritm, rundaMiscari, setariStatui, misiuniAzi,
+  CANTECE, cantecPeVarsta,
 } from './joaca-date.mjs';
 import { spune, sunet, ton, opreste } from './voce.js';
 
@@ -187,11 +190,13 @@ function finalJoc(loc, o, reia, mare = '🌟') {
     h('div', { class: 'm-mare stele' }, mare),
     h('div', { class: 'm-rand' },
       o.maiPoate() ? h('button', { class: 'm-btn mare', type: 'button', 'aria-label': 'Încă o dată', onclick: () => (ton('atinge'), reia()) }, '🔁') : null,
-      h('button', { class: 'm-btn mare verde', type: 'button', 'aria-label': 'Înapoi la jocuri', onclick: () => (ton('atinge'), o.laFinal()) }, '🎪')));
+      butonInapoi(o)));
   loc.replaceChildren(f);
   confetti(f);
   spune(SPUNE.felicitari);
 }
+/** Butonul verde de la final: 🎪 înapoi la jocuri sau, pe drumul zilei, ➡️ mai departe. */
+const butonInapoi = (o) => h('button', { class: 'm-btn mare verde', type: 'button', 'aria-label': o.inDrum ? 'Mai departe' : 'Înapoi la jocuri', onclick: () => (ton('atinge'), o.laFinal()) }, o.inDrum ? '➡️' : '🎪');
 /** 🌼 Un joc terminat intră în jurnalul zilei (de acolo vin lucrurile noi din Poieniță și rezumatul pentru părinte). */
 function terminat(o) {
   o.facut?.('joaca', o.joc || '', JOCURI_JOACA.find((j) => j.id === o.joc)?.eticheta || '');
@@ -228,7 +233,7 @@ export function joacaEcran(loc, o) {
     if (!o.maiPoate()) return o.laFinal();
     const zona = h('div', { class: 'm-zona-joc' });
     loc.replaceChildren(zona);
-    JOCURI[id](zona, { ...o, joc: id, laFinal: meniu });
+    JOCURI[id](zona, { ...o, joc: id, laFinal: o.inDrum ? o.laFinal : meniu });
   };
   if (o.deschide && JOCURI[o.deschide]) porneste(o.deschide);
   else meniu();
@@ -460,7 +465,7 @@ async function puzzle(loc, o) {
       if (!loc.isConnected) return;
       butoane.replaceChildren(
         o.maiPoate() ? h('button', { class: 'm-btn mare', type: 'button', 'aria-label': 'Încă un puzzle', onclick: () => (ton('atinge'), alege()) }, '🧩') : null,
-        h('button', { class: 'm-btn mare verde', type: 'button', 'aria-label': 'Înapoi la jocuri', onclick: () => (ton('atinge'), o.laFinal()) }, '🎪'),
+        butonInapoi(o),
       );
     }
   }
@@ -468,7 +473,7 @@ async function puzzle(loc, o) {
 }
 
 // ------------------------------------------------------------------ 🌑 Umbra cui e?
-function umbra(loc, o, N = 5) {
+function umbra(loc, o, N = o.inDrum ? 3 : 5) {
   let i = 0;
   const urmatoarea = async () => {
     if (!loc.isConnected) return;
@@ -581,7 +586,8 @@ function orchestra(loc, o) {
     o.urechea(() => spune(SJ.asculta));
     loc.replaceChildren(h('div', { class: 'm-rand m-alege-fel' },
       h('button', { class: 'm-joc-joaca', type: 'button', 'aria-label': 'Cântă liber', style: { background: '#fff0b3' }, onclick: () => (ton('atinge'), liber()) }, '🎶'),
-      h('button', { class: 'm-joc-joaca', type: 'button', 'aria-label': 'Repetă ritmul', style: { background: '#d6e8ff' }, onclick: () => (ton('atinge'), ecou()) }, '👂🔁')));
+      h('button', { class: 'm-joc-joaca', type: 'button', 'aria-label': 'Repetă ritmul', style: { background: '#d6e8ff' }, onclick: () => (ton('atinge'), ecou()) }, '👂🔁'),
+      h('button', { class: 'm-joc-joaca', type: 'button', 'aria-label': 'Cântece de urmat', style: { background: '#d7f5cf' }, onclick: () => (ton('atinge'), cantece()) }, '🎼')));
   };
   const butonInstrument = (x, laAtingere) => {
     const b = h('button', { class: `m-instrument i-${x.id}`, type: 'button', 'aria-label': x.nume, style: { background: x.culoare } }, desenInstrument(x));
@@ -689,7 +695,119 @@ function orchestra(loc, o) {
     o.urechea(() => stare === 'tu' && canta_ritmul());
     urmatoarea();
   }
-  alegeFel();
+
+  // ---------------------------------------------------------------- 🎼 Cântecele de urmat
+  // Copilul alege un cântec după desen; Kooli spune „Ascultă!” și cântecul se aude întreg (bulinele se aprind pe rând),
+  // apoi „Rândul tău!”: bulina următoare clipește, iar copilul atinge instrumentul ei, în ritmul lui. Altă atingere
+  // cântă și ea (e muzică), fără nimic de greșeală; după 2 atingeri pe alături, instrumentul bun se luminează.
+  // La sfârșit, cântecul cântat de el se aude din nou, întreg, în tempoul lui.
+  function cantece() {
+    opreste();
+    o.urechea(() => spune(SJ.asculta));
+    loc.replaceChildren(h('div', { class: 'm-grila m-cantece' }, ...CANTECE.map((c) => h('button', {
+      class: 'm-card-animal m-cantec-card', type: 'button', 'aria-label': c.eticheta, onclick: () => (ton('atinge'), cantec(c)),
+    }, emo(c.ic), h('span', { class: 'm-cantec-note', 'aria-hidden': 'true' }, '🎵')))));
+    spune(SJ.asculta);
+  }
+  function cantec(c0) {
+    opreste();
+    const c = cantecPeVarsta(c0, o.varsta);
+    const pas = 60000 / c.tempo;
+    const instr = c.instrumente.map((id) => INSTRUMENTE.find((x) => x.id === id));
+    instr.forEach((x) => x.sunet && incarcaSunet(x.sunet));
+    let stare = 'asculta';
+    let k = 0; // bătaia de cântat acum (sare peste pauze)
+    let alaturi = 0;
+    const buline = c.batai.map((id) => {
+      const x = INSTRUMENTE.find((y) => y.id === id);
+      return h('span', { class: `m-bataie ${id === '_' ? 'pauza' : ''}` }, x ? desenInstrument(x) : '');
+    });
+    const masuri = [];
+    for (let i = 0; i < buline.length; i += 4) masuri.push(h('div', { class: 'm-masura' }, ...buline.slice(i, i + 4)));
+    const butoane = new Map();
+    const tabla = h('div', { class: 'm-orchestra ecou m-cantec' }, ...instr.map((x) => {
+      const b = butonInstrument(x, apasat);
+      butoane.set(x.id, b);
+      return b;
+    }));
+    const sari = () => { while (k < c.batai.length && c.batai[k] === '_') buline[k++].classList.add('facut'); };
+    const arataAcum = () => {
+      buline.forEach((b, i) => b.classList.toggle('acum', i === k && stare === 'tu'));
+      butoane.forEach((b) => b.classList.remove('indiciu'));
+      if (stare === 'tu' && alaturi >= 2) butoane.get(c.batai[k])?.classList.add('indiciu');
+    };
+    async function canta_tot(dupa) {
+      stare = 'asculta';
+      tabla.classList.add('asculta');
+      buline.forEach((b) => b.classList.remove('acum', 'canta'));
+      for (let i = 0; i < c.batai.length; i++) {
+        if (!loc.isConnected) return;
+        const id = c.batai[i];
+        buline[i].classList.add('canta');
+        if (id !== '_') {
+          lumineaza(butoane.get(id));
+          canta(INSTRUMENTE.find((y) => y.id === id), Math.min(0.9, pas / 1000 * 0.9));
+        }
+        await pauza(pas);
+        buline[i].classList.remove('canta');
+      }
+      tabla.classList.remove('asculta');
+      if (loc.isConnected) dupa();
+    }
+    async function asculta() {
+      buline.forEach((b) => b.classList.remove('facut'));
+      if (!(await spune(SJ.asculta)) || !loc.isConnected) return;
+      await pauza(250);
+      canta_tot(() => {
+        stare = 'tu';
+        k = 0;
+        alaturi = 0;
+        sari();
+        arataAcum();
+        spune(SJ.randulTau);
+      });
+    }
+    async function apasat(x) {
+      if (stare !== 'tu') return;
+      if (x.id !== c.batai[k]) { // altfel: se aude și el, dar bulina așteaptă
+        alaturi++;
+        arataAcum();
+        return;
+      }
+      buline[k].classList.add('facut');
+      k++;
+      alaturi = 0;
+      sari();
+      if (k < c.batai.length) return arataAcum();
+      stare = 'gata';
+      arataAcum();
+      await pauza(500);
+      if (!loc.isConnected) return;
+      ton('bine');
+      o.bucurie?.(true);
+      await spune(SJ.uau);
+      // cântecul lui, întreg, în tempo
+      canta_tot(async () => {
+        confetti(tabla);
+        await spune(lauda());
+        if (loc.isConnected) finalJoc(loc, o, () => cantece(), `${c.ic}🌟`);
+      });
+    }
+    o.urechea(() => { // 👂 cântecul se aude din nou, apoi copilul îl ia de la capăt
+      if (stare !== 'tu') return;
+      stare = 'asculta';
+      arataAcum();
+      asculta();
+    });
+    loc.replaceChildren(
+      h('div', { class: 'm-cantec-sus' }, emo(c.ic, 'm-cantec-ic')),
+      h('div', { class: `m-masuri n${masuri.length}` }, ...masuri),
+      tabla);
+    asculta();
+  }
+
+  if (o.inDrum || o.mod === 'cantec') cantece();
+  else alegeFel();
 }
 
 // ------------------------------------------------------------------ 🐸 Mișcă-te ca…

@@ -4,10 +4,35 @@
 // într-o ordine fixă, știută dinainte (fără noroc și fără bonus de viteză/serie), sau se cumpără cu bănuți
 // în magazinul de cuburi. Bănuții 💰 sunt singura monedă pe care o vede copilul; cuburile sunt material de construcție.
 // Când copilul salvează, serverul verifică diferența: nu poți pune mai multe cuburi decât ai.
-const { one, all, run } = require('./db');
+// 📜 Provocările (60, pe 6 insule) și planurile prietenilor se verifică aici, pe insula salvată, cu regulile din
+// `public/js/lume-reguli.mjs` (aceleași ca pe telefon), în locul de construit ales de copil.
+const { one, all, run, db } = require('./db');
 const { HttpError } = require('./auth');
 const F = require('./familie');
 const P = require('./lume-provocari');
+const R = require('../public/js/lume-reguli.mjs');
+
+// 📜 locul de construit al provocării începute (unul pe copil): colțul, mărimea și unde era pământul în fiecare coloană
+db.exec(`CREATE TABLE IF NOT EXISTS lume_zona (
+  student_id INTEGER PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
+  tinta      TEXT NOT NULL,             -- 'p:<provocare>', 'plan:<id>' sau 'nou' (planul meu, în lucru)
+  x INTEGER NOT NULL, z INTEGER NOT NULL, w INTEGER NOT NULL, d INTEGER NOT NULL,
+  baza       TEXT NOT NULL              -- JSON: primul loc liber din fiecare coloană (w × d)
+)`);
+// 📜 „Planul meu”: planurile trimise prietenilor aprobați (o construcție mică + o regulă aleasă din listă, fără text)
+db.exec(`CREATE TABLE IF NOT EXISTS lume_planuri (
+  id         INTEGER PRIMARY KEY AUTOINCREMENT,
+  autor_id   INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  pentru_id  INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  icon       TEXT NOT NULL,
+  celule     TEXT NOT NULL,             -- JSON [[x, y, z, cub]]
+  reguli     TEXT NOT NULL,             -- JSON, din public/js/lume-reguli.mjs
+  zi         TEXT NOT NULL,
+  construit  INTEGER NOT NULL DEFAULT 0,
+  rasplata_zi TEXT                      -- ziua în care prietenul a primit bănuțul pentru plan
+)`);
+db.exec('CREATE INDEX IF NOT EXISTS lume_planuri_pentru ON lume_planuri (pentru_id)');
+db.exec('CREATE INDEX IF NOT EXISTS lume_planuri_autor ON lume_planuri (autor_id)');
 
 const X = 24;
 const Z = 24;
@@ -33,7 +58,7 @@ const EFORT = 1; // cub în plus când răspunzi bine la o întrebare la care gr
 // magazinul de cuburi: 1 bănuț = 3 cuburi obișnuite sau 1 cub de aur / diamant
 const MAGAZIN = { pret: 1, cuburi: 3, pretioase: 1, max_pachete: 10 };
 const MAX_ZI = { gratuit: 15, premium: 80 }; // răspunsuri corecte care aduc cuburi, pe zi
-const START = { 2: 10, 7: 12, 9: 6, 12: 4, 13: 4 };
+const START = { 2: 10, 7: 12, 9: 6, 12: 4, 13: 4, 14: 4 }; // cuburile unui copil nou (cele 3 culori: steagul, fracțiile)
 
 const idx = (x, y, z) => x + z * X + y * X * Z;
 
@@ -122,7 +147,7 @@ function pentruCopil(s) {
     magazin: { pret: MAGAZIN.pret, cuburi: MAGAZIN.cuburi, pretioase: MAGAZIN.pretioase, max_pachete: MAGAZIN.max_pachete },
     eu: { first_name: s.first_name, gender: s.gender, level: require('./domain').withProgress(s).level, tinuta: G.tinutaDe(s), animal: require('./animale').companion(s) },
     prieteni,
-    provocari: { lista: P.pentruTelefon(), facute: provocariDe(row) },
+    provocari: { insule: P.INSULE, lista: P.pentruTelefon(), facute: provocariDe(row), zona: zonaPublica(s.id), planuri: planuriDe(s) },
     comoara: comoaraAzi(s, row),
   };
 }
@@ -135,24 +160,189 @@ const provocariDe = (row) => {
     return {};
   }
 };
-/** Copilul a terminat planul: serverul verifică insula salvată și dă recompensa (o singură dată pe provocare). */
-function provocare(s, { id, x, y, z } = {}) {
+// Locul de construit: copilul (telefonul) alege colțul, serverul ține minte unde era pământul în fiecare coloană.
+// Construcția = tot ce e pus deasupra pământului de atunci, în acel loc; înălțimile se numără de la pământ.
+const PLAN_NOU = { w: 6, d: 6, h: 6 }; // locul pentru „Planul meu”
+const PLAN_MAX = 40; // cuburi într-un plan
+const PLAN_ZI = 10; // planuri trimise pe zi
+const PLAN_BANI = 1; // bănuțul pentru planul unui prieten (o dată pe plan)
+const PLAN_BANI_ZI = 2; // câte planuri ale prietenilor aduc bănuți pe zi (să nu fie o fabrică de bănuți)
+
+const zonaRow = (id) => one('SELECT * FROM lume_zona WHERE student_id = ?', id);
+function zonaPublica(id) {
+  const z = zonaRow(id);
+  if (!z) return null;
+  return { tinta: z.tinta, x: z.x, z: z.z, w: z.w, d: z.d, baza: JSON.parse(z.baza) };
+}
+/** Cuburile din locul de construit, cu y numărat de la pământul din fiecare coloană. */
+function celuleZona(b, z) {
+  const baza = typeof z.baza === 'string' ? JSON.parse(z.baza) : z.baza;
+  const out = [];
+  for (let dz = 0; dz < z.d; dz++)
+    for (let dx = 0; dx < z.w; dx++) {
+      const jos = baza[dx + dz * z.w];
+      for (let y = jos; y < Y; y++) {
+        const v = b[idx(z.x + dx, y, z.z + dz)];
+        if (v) out.push([dx, y - jos, dz, v]);
+      }
+    }
+  return out;
+}
+/** Planul unui prieten: doar pentru cel care l-a primit sau l-a făcut, și doar cât sunt prieteni (altfel: 404). */
+function planul(s, pid, { doarPrimit = false } = {}) {
+  const C = require('./comunitate');
+  const p = one('SELECT * FROM lume_planuri WHERE id = ?', Number(pid));
+  const eAl = p && (p.pentru_id === s.id || (!doarPrimit && p.autor_id === s.id));
+  if (!eAl || !C.suntPrieteni(p.autor_id, p.pentru_id)) throw new HttpError(404, 'Planul nu există.');
+  return p;
+}
+const reguliDin = (p) => JSON.parse(p.reguli);
+
+/** Copilul alege locul de construit pentru o provocare (`id`), pentru planul unui prieten (`plan`) sau pentru planul lui (`nou`). */
+function zona(s, { id, plan, nou, x, z, w, d } = {}) {
+  let tinta;
+  let m;
+  if (nou) {
+    tinta = 'nou';
+    m = PLAN_NOU;
+  } else if (plan != null) {
+    const p = planul(s, plan, { doarPrimit: true });
+    tinta = `plan:${p.id}`;
+    m = P.zonaPentru(JSON.parse(p.celule));
+  } else {
+    const p = P.DEF.get(String(id || ''));
+    if (!p) throw new HttpError(400, 'Provocare necunoscută.');
+    tinta = `p:${p.id}`;
+    m = p.zona;
+  }
+  const [ax, az] = [x, z].map((n) => Math.floor(Number(n)));
+  if (![ax, az].every(Number.isFinite)) throw new HttpError(400, 'Locul lipsește.');
+  // locul se poate și roti (lățimea cu adâncimea)
+  const [lw, ld] = Number(w) === m.d && Number(d) === m.w ? [m.d, m.w] : [m.w, m.d];
+  if (ax < 0 || az < 0 || ax + lw > X || az + ld > Z) throw new HttpError(400, 'Locul iese din insulă.');
+  const b = Buffer.from(lumea(s).blocuri, 'base64');
+  const baza = [];
+  for (let dz = 0; dz < ld; dz++)
+    for (let dx = 0; dx < lw; dx++) {
+      let y = Y - 1;
+      while (y > 0 && !b[idx(ax + dx, y, az + dz)]) y--;
+      baza.push(y + 1);
+    }
+  if (Math.max(...baza) + m.h > Y) throw new HttpError(409, 'Aici nu e destul loc în sus. Alege alt loc! 🔄');
+  run('INSERT INTO lume_zona (student_id, tinta, x, z, w, d, baza) VALUES (?, ?, ?, ?, ?, ?, ?) ON CONFLICT (student_id) DO UPDATE SET tinta = excluded.tinta, x = excluded.x, z = excluded.z, w = excluded.w, d = excluded.d, baza = excluded.baza',
+    s.id, tinta, ax, az, lw, ld, JSON.stringify(baza));
+  return { zona: zonaPublica(s.id) };
+}
+function renunta(s) {
+  run('DELETE FROM lume_zona WHERE student_id = ?', s.id);
+  return { zona: null };
+}
+const bani = (s) => one('SELECT coins FROM students WHERE id = ?', s.id).coins;
+/** Ce lipsește: prima regulă care nu e respectată, ca text pentru copil. */
+function ceLipseste(rez) {
+  const r = rez.find((x) => !x.ok);
+  return `Mai e puțin! Încă nu e: ${r.text}${r.acum != null && r.acum !== '' ? ` (acum: ${r.acum})` : ''}. 🧱`;
+}
+
+/** Copilul a terminat: serverul verifică regulile pe insula salvată și dă recompensa (o singură dată pe provocare). */
+function provocare(s, { id, plan } = {}) {
+  if (plan != null) return planConstruit(s, plan);
   const p = P.DEF.get(String(id || ''));
   if (!p) throw new HttpError(400, 'Provocare necunoscută.');
-  const [ax, ay, az] = [x, y, z].map((n) => Math.floor(Number(n)));
-  if (![ax, ay, az].every(Number.isFinite)) throw new HttpError(400, 'Locul planului lipsește.');
+  const z = zonaRow(s.id);
+  if (!z || z.tinta !== `p:${p.id}`) throw new HttpError(409, 'Alege întâi locul de construit pentru provocarea asta. 📜');
   const row = lumea(s);
+  const c = celuleZona(Buffer.from(row.blocuri, 'base64'), z);
+  const rez = R.verifica(p.reguli, c);
+  if (!c.length || !rez.every((x) => x.ok)) throw new HttpError(409, c.length ? ceLipseste(rez) : 'Încă nu ai pus niciun cub în locul de construit. 🧱');
   const facute = provocariDe(row);
-  const b = Buffer.from(row.blocuri, 'base64');
-  if (!P.eGata(b, { X, Y, Z }, p.id, ax, ay, az)) throw new HttpError(409, 'Planul nu e gata încă. Mai lipsesc cuburi! 🧱');
   const inv = inventarDe(row);
-  if (facute[p.id]) return { deja: true, premiu: null, inventar: inv, bani: one('SELECT coins FROM students WHERE id = ?', s.id).coins, facute };
-  facute[p.id] = { zi: F.ziRo(), x: ax, y: ay, z: az };
-  for (const [t, n] of Object.entries(p.premiu.cuburi || {})) inv[t] = (inv[t] || 0) + n;
+  const deja = !!facute[p.id];
+  // ⭐ a doua stea: aceleași reguli, cu cel mult atâtea cuburi
+  const steaAcum = !!p.stea && c.length <= p.stea;
+  const steaNoua = steaAcum && !facute[p.id]?.stea;
+  facute[p.id] = { ...(facute[p.id] || {}), zi: facute[p.id]?.zi || F.ziRo(), x: z.x, z: z.z, ...(steaAcum || facute[p.id]?.stea ? { stea: 1 } : {}) };
+  let baniPrimiti = 0;
+  if (!deja) {
+    for (const [t, n] of Object.entries(p.premiu.cuburi || {})) inv[t] = (inv[t] || 0) + n;
+    baniPrimiti += p.premiu.bani || 0;
+  }
+  if (steaNoua) baniPrimiti += 1;
   run("UPDATE lumi SET provocari = ?, inventar = ?, updated_at = datetime('now') WHERE student_id = ?", JSON.stringify(facute), JSON.stringify(inv), s.id);
-  if (p.premiu.bani) run('UPDATE students SET coins = coins + ? WHERE id = ?', p.premiu.bani, s.id);
-  const cuburi = Object.entries(p.premiu.cuburi || {}).map(([t, n]) => ({ id: Number(t), nume: BLOCURI[t][1], n }));
-  return { deja: false, premiu: { bani: p.premiu.bani || 0, cuburi, animale: p.animale || [] }, inventar: inv, bani: one('SELECT coins FROM students WHERE id = ?', s.id).coins, facute };
+  if (baniPrimiti) run('UPDATE students SET coins = coins + ? WHERE id = ?', baniPrimiti, s.id);
+  renunta(s);
+  const cuburi = deja ? [] : Object.entries(p.premiu.cuburi || {}).map(([t, n]) => ({ id: Number(t), nume: BLOCURI[t][1], n }));
+  return {
+    deja,
+    n: c.length,
+    premiu: deja && !steaNoua ? null : { bani: baniPrimiti, cuburi, animale: deja ? [] : p.animale || [] },
+    stea: p.stea ? { max: p.stea, acum: steaAcum, noua: steaNoua, are: !!facute[p.id].stea } : null,
+    inventar: inv,
+    bani: bani(s),
+    facute,
+  };
+}
+
+// ---------- 📜 „Planul meu”: planuri pentru prietenii aprobați ----------
+function planuriDe(s) {
+  const C = require('./comunitate');
+  const prieteni = new Map(C.prieteniDe(s.id).map((p) => [p.id, p]));
+  const primite = all('SELECT * FROM lume_planuri WHERE pentru_id = ? ORDER BY id DESC LIMIT 40', s.id)
+    .filter((p) => prieteni.has(p.autor_id))
+    .map((p) => ({ id: p.id, icon: p.icon, de_la: C.public_(prieteni.get(p.autor_id)), celule: JSON.parse(p.celule), reguli: reguliDin(p), construit: !!p.construit }));
+  // la planurile trimise, copilul vede doar dacă prietenul l-a construit (fără timpi, fără clasament)
+  const trimise = all('SELECT * FROM lume_planuri WHERE autor_id = ? ORDER BY id DESC LIMIT 40', s.id)
+    .filter((p) => prieteni.has(p.pentru_id))
+    .map((p) => ({ id: p.id, icon: p.icon, pentru: C.public_(prieteni.get(p.pentru_id)), celule: JSON.parse(p.celule), reguli: reguliDin(p), construit: !!p.construit }));
+  return { primite, trimise };
+}
+/** Copilul trimite planul lui (ce a construit în locul „Planul meu”) unuia sau mai multor prieteni aprobați. */
+function trimitePlan(s, { regula, pentru, icon } = {}) {
+  const C = require('./comunitate');
+  const z = zonaRow(s.id);
+  if (!z || z.tinta !== 'nou') throw new HttpError(409, 'Construiește întâi planul în locul de construit. 📜');
+  const c = R.normal(celuleZona(Buffer.from(lumea(s).blocuri, 'base64'), z));
+  if (c.length < 2) throw new HttpError(400, 'Planul are nevoie de cel puțin 2 cuburi.');
+  if (c.length > PLAN_MAX) throw new HttpError(400, `Un plan are cel mult ${PLAN_MAX} de cuburi. Fă-l mai mic!`);
+  const reguli = R.reguliPlan(String(regula || ''), c);
+  if (!reguli) throw new HttpError(400, 'Regula asta nu se potrivește cu planul tău. Alege alta.');
+  const ids = [...new Set((Array.isArray(pentru) ? pentru : [pentru]).map(Number).filter(Number.isInteger))];
+  if (!ids.length || ids.length > 5) throw new HttpError(400, 'Alege de la 1 la 5 prieteni.');
+  for (const id of ids) if (id === s.id || !C.suntPrieteni(s.id, id)) throw new HttpError(404, 'Poți trimite planuri doar prietenilor.');
+  const azi = one('SELECT COUNT(*) AS n FROM lume_planuri WHERE autor_id = ? AND zi = ?', s.id, F.ziRo()).n;
+  if (azi + ids.length > PLAN_ZI) throw new HttpError(409, 'Ai trimis destule planuri azi. Mâine poți trimite altele! 📜');
+  const ic = R.ICONURI_PLAN.includes(icon) ? icon : R.ICONURI_PLAN[0];
+  for (const id of ids) run('INSERT INTO lume_planuri (autor_id, pentru_id, icon, celule, reguli, zi) VALUES (?, ?, ?, ?, ?, ?)', s.id, id, ic, JSON.stringify(c), JSON.stringify(reguli), F.ziRo());
+  renunta(s);
+  return { trimise: ids.length, planuri: planuriDe(s) };
+}
+/** Un plan (pentru cel care l-a primit sau l-a făcut). */
+function unPlan(s, pid) {
+  const C = require('./comunitate');
+  const p = planul(s, pid);
+  const alt = one('SELECT * FROM students WHERE id = ?', p.autor_id === s.id ? p.pentru_id : p.autor_id);
+  return { id: p.id, icon: p.icon, al_meu: p.autor_id === s.id, cu: C.public_(alt), celule: JSON.parse(p.celule), reguli: reguliDin(p), construit: !!p.construit };
+}
+/** Prietenul a construit planul: serverul îl verifică; autorul vede doar „a construit planul tău ✓”. */
+function planConstruit(s, pid) {
+  const p = planul(s, pid, { doarPrimit: true });
+  const z = zonaRow(s.id);
+  if (!z || z.tinta !== `plan:${p.id}`) throw new HttpError(409, 'Alege întâi locul de construit pentru planul ăsta. 📜');
+  const c = celuleZona(Buffer.from(lumea(s).blocuri, 'base64'), z);
+  const rez = R.verifica(reguliDin(p), c);
+  if (!c.length || !rez.every((x) => x.ok)) throw new HttpError(409, c.length ? ceLipseste(rez) : 'Încă nu ai pus niciun cub în locul de construit. 🧱');
+  const deja = !!p.construit;
+  let primit = 0;
+  if (!deja) {
+    const azi = one('SELECT COUNT(*) AS n FROM lume_planuri WHERE pentru_id = ? AND rasplata_zi = ?', s.id, F.ziRo()).n;
+    if (azi < PLAN_BANI_ZI) {
+      primit = PLAN_BANI;
+      run('UPDATE students SET coins = coins + ? WHERE id = ?', primit, s.id);
+    }
+    run('UPDATE lume_planuri SET construit = 1, rasplata_zi = ? WHERE id = ?', primit ? F.ziRo() : null, p.id);
+  }
+  renunta(s);
+  return { deja, plan: p.id, premiu: deja ? null : { bani: primit, cuburi: [], animale: [] }, bani: bani(s), inventar: inventarDe(lumea(s)), planuri: planuriDe(s) };
 }
 
 // ---------- 🗝️ comoara zilei ----------
@@ -234,7 +424,7 @@ function intrebare(s) {
   let x = LJ.urmatoarea(s, 'mina');
   if (!x) {
     let q = coada.get(s.id) || [];
-    if (!q.length) q = require('./concurs').setIntrebari(F.gradeOf(s), 10, (Date.now() ^ (s.id * 7919)) >>> 0);
+    if (!q.length) q = require('./concurs').setIntrebari(F.gradeOf(s), 10, (Date.now() ^ (s.id * 7919)) >>> 0, require('./nivel-potrivit').pentru(s.id));
     x = q.shift();
     coada.set(s.id, q);
   }
@@ -276,6 +466,8 @@ function raspunde(s, ales) {
     primit = { id: t, nume: BLOCURI[t][1], n: PE_RASPUNS + efort };
     azi++;
   }
+  // 🎯 nivelul potrivit (pe materie): 4 bune la rând urcă, 2 greșeli coboară
+  require('./nivel-potrivit').dupaIntrebare(s.id, p.q, corect, coada);
   // greșeala nu se pierde: întrebarea revine după alte 2 (o singură dată)
   if (!corect && !p.reluata) reluare.set(s.id, { q: p.q, peste: 3 });
   run('UPDATE lumi SET inventar = ?, mina_zi = ?, mina_n = ?, mina_tot = ? WHERE student_id = ?', JSON.stringify(inv), F.ziRo(), azi, tot, s.id);
@@ -323,4 +515,4 @@ function inima(s, altId) {
   return { inimi: one('SELECT inimi FROM lumi WHERE student_id = ?', Number(altId)).inimi, dat_inima: true };
 }
 
-module.exports = { X, Y, Z, BLOCURI, MAX_ZI, PE_RASPUNS, EFORT, MAGAZIN, ORDINE, AUR, DIAMANT, lumea, inventarDe, cubNr, genereaza, pentruCopil, salveaza, intrebare, raspunde, cumpara, vizita, inima, provocare, comoara, _asteapta: asteapta, _reluare: reluare };
+module.exports = { X, Y, Z, BLOCURI, START, MAX_ZI, PE_RASPUNS, EFORT, MAGAZIN, ORDINE, AUR, DIAMANT, PLAN_NOU, PLAN_BANI_ZI, lumea, inventarDe, cubNr, genereaza, pentruCopil, salveaza, intrebare, raspunde, cumpara, vizita, inima, provocare, comoara, zona, renunta, celuleZona, trimitePlan, unPlan, planuriDe, _asteapta: asteapta, _reluare: reluare };

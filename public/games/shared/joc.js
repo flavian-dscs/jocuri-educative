@@ -34,6 +34,33 @@
   }
   const Q = window.JOCURI_INTREBARI;
   const MAT = window.JOCURI_MATERII || {};
+  // formatele noi de întrebări (Ș1): modulul se aduce doar când pornește jocul, ca să nu îngreuneze prima încărcare
+  const ADRESA_FORMATE = (() => {
+    try {
+      return new URL('formate.js', document.currentScript?.src || location.href).href;
+    } catch {
+      return '/games/shared/formate.js';
+    }
+  })();
+  let formateP = null;
+  function incarcaFormate() {
+    if (window.JOCURI_FORMATE) return Promise.resolve(window.JOCURI_FORMATE);
+    return (formateP ||= new Promise((ok) => {
+      const sc = document.createElement('script');
+      sc.src = ADRESA_FORMATE;
+      sc.onload = () => ok(window.JOCURI_FORMATE || null);
+      sc.onerror = () => ((formateP = null), ok(null));
+      document.head.append(sc);
+    }));
+  }
+  /** Profesorul alege în setările jocului: „Doar clasice” sau „Amestecate (recomandat)”, pentru toate jocurile clasei. */
+  const formateAmestecate = () => {
+    try {
+      return localStorage.getItem('jocuri:formate') !== 'clasice';
+    } catch {
+      return true;
+    }
+  };
   const KEY = 'jocuri:setari';
   const CLASE = { 0: 'Clasa pregătitoare', 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
   const SIDES = ['left', 'right'];
@@ -539,7 +566,11 @@
     const strain = { engleza: 'en-GB', franceza: 'fr-FR', germana: 'de-DE', spaniola: 'es-ES', italiana: 'it-IT' }[ex.subject];
     const limba = (lista) => (strain && !lista.some((c) => DIACRITICE.test(c)) ? strain : 'ro-RO');
     const P = ex.potrivire;
-    if (P) {
+    if (Array.isArray(ex.vorbire)) {
+      // formatele noi: doar textele exacte (întrebarea din bancă, răspunsul propus, cuvintele butoanelor)
+      const lang = limba(ex.vorbire);
+      ex.vorbire.forEach((t) => spune(t, lang));
+    } else if (P) {
       spune(P.enunt);
       P.perechi.forEach((p) => spune(p[0], limba(P.perechi.map((x) => x[0]))));
     } else {
@@ -575,7 +606,7 @@
     window.JocRaport?.deschide(ex);
   }
   const butonRaport = (ex) =>
-    window.JocRaport ? el('button', { class: 'raporteaza', type: 'button', title: 'Raportează o greșeală la această întrebare', 'aria-label': 'Raportează o greșeală la această întrebare', onpointerdown: (e) => (e.preventDefault(), e.stopPropagation(), deschideRaport(ex)) }, '🚩') : null;
+    window.JocRaport ? el('button', { class: 'raporteaza', type: 'button', title: 'Raportează o greșeală la această întrebare', 'aria-label': 'Raportează o greșeală la această întrebare', onpointerdown: (e) => (e.preventDefault(), e.stopPropagation(), deschideRaport(ex.baza || ex)) }, '🚩') : null;
 
   // „ecran mare”: textul întrebărilor mai mare, pentru tabla interactivă văzută din fundul clasei
   const ecranMare = () => localStorage.getItem('jocuri:ecran-mare') === '1';
@@ -690,10 +721,7 @@
     const nod = el(
       'div',
       { class: 'intrebare potrivire' },
-      el('div', { class: 'materie' }, [Q.nume[ex.subject], ex.topic].filter((x, i, a) => x && a.indexOf(x) === i).join(' · ')),
-      butonCitire(ex),
-      butonRaport(ex),
-      ex.revine ? el('div', { class: 'revine' }, '🔁 Revine o întrebare greșită') : null,
+      ...antet(ex),
       el('div', { class: `enunt ${promptLung(P.enunt)}` }, '🔗 ', P.enunt),
       el(
         'div',
@@ -720,12 +748,29 @@
     return nod;
   }
 
+  /** Antetul unei întrebări: materia și tema, 🔊, 🚩, „revine”, eticheta formatului nou. */
+  const antet = (ex) => [
+    el('div', { class: 'materie' }, [Q.nume[ex.subject], ex.topic].filter((x, i, a) => x && a.indexOf(x) === i).join(' · ')),
+    butonCitire(ex),
+    butonRaport(ex),
+    ex.revine ? el('div', { class: 'revine' }, '🔁 Revine o întrebare greșită') : null,
+    ex.formatNume ? el('div', { class: 'f-eticheta' }, ex.formatNume) : null,
+  ];
+  // uneltele motorului pentru formatele noi (formate.js)
+  const UNELTE = { el, ton, taste, antet, opresteVocea, explicatie: (nod, t) => nod.append(el('div', { class: 'explicatie' }, '💡 ', t)) };
+
   /** Afișează o întrebare cu variante. opts: {onRaspuns(corect, index), taste:['1','2','3','4'], blocat, simplu} */
   function raspunsuri(ex, opts = {}) {
+    // formatele noi (ordonează, coșuri, dreapta numerelor, scrie); cu „simplu”, ca alegere între variante
+    if (ex.format && !opts.simplu && window.JOCURI_FORMATE) {
+      const nod = window.JOCURI_FORMATE.randeaza(ex, opts, UNELTE);
+      if (nod) return nod;
+    }
     if (ex.potrivire && !opts.simplu) return potrivire(ex, opts);
     let gata = false;
+    const semn = ex.format === 'adevarat' ? ['✅ ', '❌ '] : [];
     const butoane = ex.choices.map((c, i) =>
-      el('button', { class: `varianta ${clsMarime(c)}`, onpointerdown: (e) => (e.preventDefault(), alege(i)) }, opts.taste ? el('span', { class: 'tasta' }, opts.taste[i]) : null, c),
+      el('button', { class: `varianta ${clsMarime(c)}`, onpointerdown: (e) => (e.preventDefault(), alege(i)) }, opts.taste ? el('span', { class: 'tasta' }, opts.taste[i]) : null, semn[i] || null, c),
     );
     const tasteFolosite = [];
     (opts.taste || []).forEach((k, i) => {
@@ -752,15 +797,15 @@
       if (expl && !opts.faraExplicatie) nod.append(el('div', { class: 'explicatie' }, '💡 ', expl));
       opts.onRaspuns?.(corect, i);
     }
+    const A = ex.format === 'adevarat' && !opts.simplu ? ex.adevarat : null;
     const nod = el(
       'div',
-      { class: 'intrebare' },
-      el('div', { class: 'materie' }, [Q.nume[ex.subject], ex.topic].filter((x, i, a) => x && a.indexOf(x) === i).join(' · ')),
-      butonCitire(ex),
-      butonRaport(ex),
-      ex.revine ? el('div', { class: 'revine' }, '🔁 Revine o întrebare greșită') : null,
+      { class: `intrebare${A ? ' f-adevarat' : ''}` },
+      ...antet(ex),
       ex.visual ? el('div', { class: 'vizual' }, ex.visual) : null,
-      el('div', { class: `enunt ${promptLung(ex.prompt)}` }, ex.prompt),
+      // ✅ Adevărat sau nu?: întrebarea din bancă și, sub ea, răspunsul propus (sau întrebarea completată: „3 + 4 = 8”)
+      A ? el('div', { class: `enunt ${promptLung(A.enunt)}` }, A.enunt) : el('div', { class: `enunt ${promptLung(ex.prompt)}` }, ex.prompt),
+      A && !A.umplut ? el('div', { class: 'f-propus' }, el('small', {}, 'Răspunsul propus'), A.propus) : null,
       el('div', { class: `variante n${butoane.length}` }, butoane),
     );
     nod.ex = ex;
@@ -784,14 +829,15 @@
   }
   function inregistrare(ex, corect) {
     const P = ex.potrivire;
-    const prompt = P ? `${P.enunt} ${P.perechi.map((p) => p[0]).join(', ')}` : ex.visual ? `${ex.visual} · ${ex.prompt}` : ex.prompt;
-    const answer = P ? P.perechi.map((p) => `${p[0]} = ${p[1]}`).join('; ') : ex.choices[ex.correctIndex];
-    return { subject: ex.subject, topic: ex.topic, lesson: ex.lectie, prompt, answer, correct: !!corect, ...(corect ? {} : { ex: compact(ex) }) };
+    const R = ex.format && !P ? window.JOCURI_FORMATE?.rezumat?.(ex) : null;
+    const prompt = R ? R.prompt : P ? `${P.enunt} ${P.perechi.map((p) => p[0]).join(', ')}` : ex.visual ? `${ex.visual} · ${ex.prompt}` : ex.prompt;
+    const answer = R ? R.answer : P ? P.perechi.map((p) => `${p[0]} = ${p[1]}`).join('; ') : ex.choices[ex.correctIndex];
+    return { subject: ex.subject, topic: ex.topic, lesson: ex.lectie, prompt, answer, correct: !!corect, ...(corect ? {} : { ex: compact(ex.baza || ex) }) };
   }
   /** O copie a întrebării greșite, cu variantele amestecate altfel. */
   function reia(ex, amesteca = shuffle) {
     const c = { ...ex, revine: (ex.revine || 0) + 1 };
-    if (Array.isArray(ex.choices)) {
+    if (Array.isArray(ex.choices) && ex.format !== 'adevarat') {
       const ord = amesteca(ex.choices.map((_, i) => i));
       c.choices = ord.map((i) => ex.choices[i]);
       c.correctIndex = ord.indexOf(ex.correctIndex);
@@ -965,6 +1011,9 @@
       const [st, dr] = RETEA && ACASA.parte === 'right' ? [altul, ACASA.eu] : [ACASA.eu, altul];
       setari = { ...setari, grade: g, subjects: subjects.length ? subjects : setari.subjects, teams: { left: { name: st, players: [st] }, right: { name: dr, players: [dr] } } };
     }
+    // formatele noi: online (două telefoane cu aceleași întrebări) rămân doar cele clasice
+    const cuFormate = () => joc.formate !== false && !RETEA && formateAmestecate();
+    if (cuFormate()) incarcaFormate();
     const salveaza = () => !ACASA && localStorage.setItem(KEY, JSON.stringify(joc.materii ? { ...setari, subjects: normalizeaza(citeste()).subjects } : setari));
     const ordine = { left: 0, right: 0 };
     const victorii = { left: 0, right: 0 };
@@ -1029,8 +1078,20 @@
 
     // ---- cât durează jocul: până la capăt sau un anumit număr de minute (alege profesorul) ----
     const DURATE = [0, 5, 10, 15];
+    // 🔁 pornit din „Amestecul săptămânii” (platforma pune faraGraba în jocuri:mod-intrebari, o singură dată):
+    // jocul începe „Fără grabă” (până la capăt, fără ceas). O durată aleasă aici e doar pentru jocul acesta:
+    // alegerea obișnuită a profesorului (jocuri:durata), pentru celelalte jocuri, rămâne neatinsă.
+    const faraGraba = !ACASA && location.hash === '#platforma' && (() => {
+      try {
+        return JSON.parse(localStorage.getItem('jocuri:mod-intrebari') || '{}')?.faraGraba === true;
+      } catch {
+        return false;
+      }
+    })();
+    let durataAmestec = 0;
     const durataAleasa = () => {
       if (ACASA) return 0;
+      if (faraGraba) return durataAmestec;
       const v = Number(localStorage.getItem('jocuri:durata') || 0);
       return DURATE.includes(v) ? v : 0;
     };
@@ -1052,7 +1113,8 @@
         el('button', {
           class: `pastila ${durataAleasa() === m ? 'activ' : ''}`,
           onclick: () => {
-            localStorage.setItem('jocuri:durata', String(m));
+            if (faraGraba) durataAmestec = m;
+            else localStorage.setItem('jocuri:durata', String(m));
             butoane.forEach((b, i) => b.classList.toggle('activ', DURATE[i] === m));
           },
         }, m ? `⏱ ${m} minute` : '🔁 Până la capăt'),
@@ -1068,11 +1130,32 @@
       );
       // la schimbarea clasei, implicitul se poate schimba (pregătitoare și clasa I: fără limită)
       reimprospateazaGandire = () => gand.forEach((b, i) => b.classList.toggle('activ', GANDIRE[i][0] === gandireAleasa()));
-      return el('section', { class: 'card durata' }, el('h2', {}, '⏱ Cât durează jocul?'), el('div', { class: 'pastile' }, butoane),
+      return el('section', { class: 'card durata' }, el('h2', {}, '⏱ Cât durează jocul?'),
+        faraGraba ? el('p', { class: 'muted amestec-fara-graba' }, '🔁 Amestecul săptămânii: jocul pornește fără grabă, fără ceas. Dacă alegeți o durată, ea rămâne doar pentru jocul acesta.') : null,
+        el('div', { class: 'pastile' }, butoane),
         // la jocurile cu toată clasa nu e nicio țintă și niciun câștigător pe puncte
         el('p', { class: 'muted' }, joc.mod === 'clasa' ? 'Până la capăt: se joacă tot jocul. Pe timp: jocul se oprește când se termină timpul.' : 'Până la capăt: jocul se termină când cineva atinge ținta. Pe timp: la final câștigă cine are mai multe puncte.'),
         el('h2', { class: 'h-gandire' }, '🐢 Cât timp au copiii la fiecare întrebare?'), el('div', { class: 'pastile' }, gand),
         el('p', { class: 'muted' }, 'Recomandat fără limită la pregătitoare și clasa I.'));
+    }
+
+    // ---- formatele întrebărilor: doar clasice („alege din 3”) sau amestecate cu cele noi (implicit) ----
+    function alegereFormate() {
+      if (joc.formate === false || ACASA) return null;
+      const OPT = [['clasice', 'Doar clasice'], ['amestecate', 'Amestecate (recomandat)']];
+      const ales = () => (formateAmestecate() ? 'amestecate' : 'clasice');
+      const butoane = OPT.map(([v, txt]) =>
+        el('button', {
+          class: `pastila ${ales() === v ? 'activ' : ''}`,
+          onclick: () => {
+            localStorage.setItem('jocuri:formate', v);
+            butoane.forEach((b, i) => b.classList.toggle('activ', OPT[i][0] === v));
+            if (v === 'amestecate') incarcaFormate();
+          },
+        }, txt),
+      );
+      return el('section', { class: 'card formate' }, el('h2', {}, '🧩 Formate'), el('div', { class: 'pastile' }, butoane),
+        el('p', { class: 'muted' }, 'Amestecate: printre întrebările cu variante apar și ✅ Adevărat sau nu?, 🔗 Unește perechile, 🔢 Ordonează, 🧺 Sortează în coșuri, 📏 Dreapta numerelor și 🔤 Scrie răspunsul. Fără cronometru la pregătitoare și clasa I.'));
     }
 
     // ---- ecranul de setări ----
@@ -1134,6 +1217,7 @@
           el('section', { class: 'card reguli' }, el('h2', {}, 'Cum se joacă'), el('ul', {}, joc.reguli.map((r) => el('li', {}, r)))),
           el('section', { class: 'card' }, el('h2', {}, 'Clasa'), clase, el('h2', {}, 'Materii'), pastile),
           alegereDurata(),
+          alegereFormate(),
           joc.mod === 'clasa' ? null : el('section', { class: 'card' }, el('h2', {}, 'Echipele'), elevi.el, el('div', { class: 'echipe' }, echipa('left'), echipa('right'))),
           el('button', { class: 'btn-mare', onclick: () => (salveaza(), joc.mod === 'clasa' ? ecranMeci() : ecranLobby()) }, '▶ Începe jocul'),
         ),
@@ -1160,6 +1244,7 @@
           el('div', { class: 'erou' }, el('div', { class: 'icon-mare' }, joc.icon), el('h1', {}, joc.titlu), el('p', {}, descriereAlegere())),
           el('section', { class: 'card reguli' }, el('h2', {}, 'Cum se joacă'), el('ul', {}, joc.reguli.map((r) => el('li', {}, r)))),
           alegereDurata(),
+          alegereFormate(),
           el('button', { class: 'btn-mare', onclick: ecranMeci }, '▶ Începe jocul'),
         ),
       );
@@ -1193,6 +1278,7 @@
           dinPlatforma ? reguliPliate() : null,
           el('div', { class: 'fata-in-fata' }, alegere('left'), el('div', { class: 'vs' }, '🆚'), alegere('right')),
           alegereDurata(),
+          alegereFormate(),
           el('button', { class: 'btn-mare', onclick: ecranMeci }, '▶ Pornește duelul'),
           istoric.length
             ? el(
@@ -1234,10 +1320,49 @@
       const latura = new WeakMap();
       const numar = { left: 0, right: 0, comun: 0 };
       const coada = joc.mod === 'clasa' || ACASA ? { left: [], right: [], comun: [] } : { left: reluariPentru(nume.left, setari.subjects), right: reluariPentru(nume.right, setari.subjects), comun: [] };
+      // ---- formatele noi (Ș1): din întrebarea din bancă se face uneori „adevărat sau nu”, perechi, ordonare, coșuri… ----
+      const amestec = cuFormate();
+      let genMeci = null;
+      const generatorul = (id) => {
+        try {
+          genMeci ||= MAT.filtreaza ? MAT.filtreaza(Q.generatoare, setari.grade, setari.subjects) : Q.generatoare;
+        } catch {
+          genMeci = [];
+        }
+        return genMeci.find((g) => g.id === id) || null;
+      };
+      // „altă întrebare din aceeași lecție”, pentru perechi și coșuri
+      const altePentru = (ex) => {
+        const BL = window.JOCURI_BANCA_LECTII;
+        const nivel = { recapitulare: 'usor', avansat: 'greu' }[MAT.config?.().nivel] || 'normal';
+        if (ex.banca && BL?.dinBanca) return () => BL.dinBanca(ex.banca, nivel, Math.random, ex.subject, ex.topic);
+        const g = ex.gen && generatorul(ex.gen);
+        return g ? () => g.generate(MAT.clasaPentru ? MAT.clasaPentru(g, setari.grade) : setari.grade, Math.random) : null;
+      };
+      let ultimFormat = null;
+      /** Uneori (sau mereu, cu o.mereu) o întrebare în format nou; o = {permise, acceptate, mereu}. */
+      function formeaza(ex, o = {}) {
+        const F = window.JOCURI_FORMATE;
+        if (!amestec || !F || !ex || ex.format || ex.revine) return ex;
+        // pentru verificare: jocuri:debug-format = numele unui format → mereu acela, unde se poate
+        const forta = localStorage.getItem('jocuri:debug-format');
+        if (!o.mereu && !forta && Math.random() >= F.PONDERE) return ex;
+        let permise = (o.permise || joc.formate || F.TOATE).filter((f) => !Array.isArray(joc.formate) || joc.formate.includes(f));
+        if (forta && permise.includes(forta)) permise = [forta];
+        const d = F.deriva(ex, { grade: setari.grade, rng: Math.random, permise, alte: altePentru(ex), ultim: ultimFormat, acceptate: o.acceptate, doarLectie: (MAT.config?.().lectii || []).length > 0 });
+        if (!d) return o.mereu ? null : ex;
+        ultimFormat = d.format;
+        return d;
+      }
+      // pregătitoare și clasa I: formatele noi n-au cronometru (indiferent de timpul ales)
+      const faraCeas = (ex) => !!ex?.format && setari.grade <= 1;
+      const multTimp = (ex) => (ex?.potrivire || (ex?.format && ex.format !== 'adevarat') ? 2 : 1);
       function noteaza(ex, corect, side) {
         if (terminat || !ex) return;
         const lista = side ? jurnal[side] : jurnal.clasa;
         if (lista.length < 120) lista.push(inregistrare(ex, corect));
+        // acasă: 🎯 nivelul potrivit (aplicația familiei) primește fiecare răspuns al copilului, pe materie
+        if (ACASA && window.parent !== window && side === (RETEA ? ACASA.parte : 'left') && ex.subject && !ex.prof) window.parent.postMessage({ type: 'jocuri:raspuns', materie: ex.subject, corect: !!corect }, location.origin);
         // o întrebare greșită revine după alte 3 (de cel mult două ori)
         const k = side || 'comun';
         if (!corect && (ex.revine || 0) < 2 && ex.choices?.length > 1) coada[k].push({ ex: reia(ex, RETEA ? shuffleCu(rngQ[k]) : shuffle), la: numar[k] + 3 });
@@ -1307,13 +1432,28 @@
         stanga: { side: 'left', nume: nume.left, echipa: setari.teams.left.name, bot: esteBot('left'), departe: laDistanta('left') },
         dreapta: { side: 'right', nume: nume.right, echipa: setari.teams.right.name, bot: esteBot('right'), departe: laDistanta('right'), absent: MOD === 'singur' },
         jucator: (side) => (side === 'left' ? ctx.stanga : ctx.dreapta),
-        intrebare(side) {
+        /** O întrebare pentru jucător (sau pentru toți); o.clasic: fără formatele noi (ex. indiciul de la Ghicește cuvântul). */
+        intrebare(side, o = {}) {
           const k = side || 'comun';
           numar[k]++;
           const i = coada[k].findIndex((r) => r.la <= numar[k]);
-          const ex = i >= 0 ? coada[k].splice(i, 1)[0].ex : (side ? generatoare[side] : comun).next();
+          let ex = i >= 0 ? coada[k].splice(i, 1)[0].ex : (side ? generatoare[side] : comun).next();
+          if (i < 0 && !o.clasic) ex = formeaza(ex, o);
           if (side) latura.set(ex, side);
           return ex;
+        },
+        /** Jocurile cu întrebări proprii (Atelierul logicii, Țări și orașe): uneori le joacă într-un format nou. */
+        formeaza: (ex, o) => formeaza(ex, o),
+        /** O întrebare sigur într-un format nou (sau null, dacă formatele sunt oprite). */
+        intrebareFormat(side, o = {}) {
+          for (let t = 0; t < 6; t++) {
+            const ex = formeaza((side ? generatoare[side] : comun).next(), { ...o, mereu: true });
+            if (ex) {
+              if (side) latura.set(ex, side);
+              return ex;
+            }
+          }
+          return null;
         },
         /** Afișează întrebarea și notează răspunsul (al cui e: după jumătatea de ecran sau tastele ei). */
         raspunsuri(ex, opts = {}) {
@@ -1347,6 +1487,12 @@
             RETEA.asteapta(`${side}|raspuns`, (d) => nod.aplica(d));
             return nod;
           }
+          // pregătitoare și clasa I: la formatele noi, bara de timp a jumătății se ascunde (nu e cronometru)
+          requestAnimationFrame(() => {
+            const cutie = nod.closest('.jumatate') || zona;
+            cutie.querySelectorAll('.cronometru').forEach((c) => (c.style.visibility = faraCeas(ex) ? 'hidden' : ''));
+          });
+          if (!(joc.ecran !== 'comun' && joc.mod !== 'clasa') && !bot && !departe) setTimeout(() => nod.isConnected && nod.focusCamp?.(), 60);
           if (citireAuto() && (joc.ecran === 'comun' || joc.mod === 'clasa')) {
             timere.push(setTimeout(() => nod.isConnected && !nod.classList.contains('raspuns-dat') && !nod.classList.contains('blocat') && citesteCuVoce(ex, nod), 350));
           }
@@ -1357,10 +1503,11 @@
         citeste: citesteCuVoce,
         tasteFor: (side) => (side === 'right' ? ['7', '8', '9', '0'] : ['1', '2', '3', '4']),
         factor,
-        // exercițiile de potrivire primesc de două ori mai mult timp
-        timp: (sec, ex) => sec * factor * (ex?.potrivire ? 2 : 1),
+        // exercițiile de potrivire și formatele noi (în afară de „adevărat sau nu”) primesc de două ori mai mult timp;
+        // la pregătitoare și clasa I, formatele noi n-au limită de timp
+        timp: (sec, ex) => (faraCeas(ex) ? 86400 : sec * factor * multTimp(ex)),
         // cu ex (sau true): e timpul unei întrebări, deci primește și timpul de gândire ales; fără: o pauză obișnuită
-        dupa: (ms, f, ex) => (timere.push(setTimeout(() => !terminat && f(), ms * (ex ? factor * (ex.potrivire ? 2 : 1) : factorNivel))), timere.at(-1)),
+        dupa: (ms, f, ex) => (faraCeas(ex) ? undefined : (timere.push(setTimeout(() => !terminat && f(), ms * (ex ? factor * multTimp(ex) : factorNivel))), timere.at(-1))),
         interval: (ms, f) => (timere.push(setInterval(() => !terminat && f(), ms)), timere.at(-1)),
         /** Durata aleasă de profesor, în secunde (0 = până la capăt). */
         durata,

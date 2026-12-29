@@ -15,6 +15,9 @@
   .panou.right { background: var(--albastru); }
   .panou.activ { opacity: 1; transform: scale(1.05); box-shadow: 0 0 0 4px #ffe58a; }
   .runda-info { font-weight: 800; color: var(--muted); }
+  .bonus-cutie { position: absolute; inset: 0; z-index: 20; display: flex; flex-direction: column; gap: 8px; padding: clamp(8px, 2vmin, 20px); background: #fff8ecf2; border-radius: 20px; overflow: auto; }
+  .bonus-titlu { text-align: center; font-weight: 900; font-size: clamp(1.1rem, 3.4vmin, 2.2rem); color: #5b3fd1; }
+  .bonus-rez { text-align: center; font-weight: 900; font-size: clamp(1.1rem, 3.4vmin, 2.2rem); }
   .centru { flex: 1; min-height: 0; display: flex; gap: 20px; align-items: center; position: relative; }
   .desen { height: 100%; max-height: 52vh; aspect-ratio: 1; background: #fff; border-radius: 18px; box-shadow: var(--umbra); flex: 0 0 auto; }
   .desen .p { stroke: #3b4252; stroke-width: 6; stroke-linecap: round; fill: none; opacity: 0; transition: opacity .3s; }
@@ -111,7 +114,7 @@
 
   function cuvantNou(ctx, folosite) {
     for (let t = 0; t < 80; t++) {
-      const ex = ctx.intrebare();
+      const ex = ctx.intrebare(undefined, { clasic: true }); // indiciul e o întrebare clasică: răspunsul ei e cuvântul
       const r = String(ex.choices[ex.correctIndex]).trim();
       if (!BUN.test(r) || folosite.has(r.toLowerCase())) continue;
       if (ex.prompt.toLowerCase().includes(r.toLowerCase()) || /liter|silab/i.test(ex.prompt)) continue;
@@ -148,6 +151,7 @@
       `Literă greșită = omul de zăpadă primește încă o bucată, iar rândul trece la celălalt. După ${GRESELI} greșeli, cuvântul se dezvăluie.`,
       `Cine completează cuvântul primește încă ${BONUS} puncte.`,
       `Se joacă ${CUVINTE_PE_DUEL} cuvinte (sau, pe timp, câte încap). Câștigă cine are mai multe puncte.`,
+      'După fiecare al doilea cuvânt vine o întrebare bonus într-un format nou (de exemplu Adevărat sau nu?, Ordonează sau Sortează în coșuri): răspuns bun = încă un punct.',
     ],
     reguliAcasa: {
       singur: [
@@ -155,18 +159,21 @@
         'Alege câte o literă. Dacă e în cuvânt, apare la locul ei.',
         `Literă greșită = omul de zăpadă primește încă o bucată. Ai voie la ${GRESELI - 1} greșeli la fiecare cuvânt.`,
         `Câte cuvinte ghicești din ${CUVINTE_PE_DUEL}? Nu te grăbește nimeni!`,
+        'După fiecare al doilea cuvânt vine o întrebare bonus, altfel decât cu variante (Adevărat sau nu?, Ordonează…).',
       ],
       kooli: [
         'Pe ecran apare un indiciu (o întrebare din lecții) și câte o liniuță pentru fiecare literă a răspunsului.',
         'Tu și Kooli alegeți pe rând câte o literă. Literă bună = un punct și mai alegi o dată.',
         'Literă greșită = omul de zăpadă primește încă o bucată, iar rândul trece la celălalt.',
         `Cine completează cuvântul primește încă ${BONUS} puncte. După ${CUVINTE_PE_DUEL} cuvinte, câștigă cine are mai multe puncte.`,
+        'După fiecare al doilea cuvânt vine o întrebare bonus într-un format nou: răspuns bun = încă un punct.',
       ],
       familie: [
         'Pe ecran apare un indiciu (o întrebare din lecții) și câte o liniuță pentru fiecare literă a răspunsului.',
         'Alegeți pe rând câte o literă. Literă bună = un punct și mai alegi o dată.',
         'Literă greșită = omul de zăpadă primește încă o bucată, iar rândul trece la celălalt.',
         `Cine completează cuvântul primește încă ${BONUS} puncte. După ${CUVINTE_PE_DUEL} cuvinte, câștigă cine are mai multe puncte.`,
+        'După fiecare al doilea cuvânt vine o întrebare bonus într-un format nou: răspuns bun = încă un punct.',
       ],
       online: [
         'Amândoi vedeți același indiciu (o întrebare din lecții) și aceleași liniuțe.',
@@ -354,11 +361,35 @@
         deseneazaPanouri();
         if (!ctx.durata && nr >= CUVINTE_PE_DUEL) return ctx.dupa(2200, () => (solo ? finalSolo() : final(ctx.acasa ? `Gata, ați jucat toate cele ${CUVINTE_PE_DUEL} cuvinte!` : `S-au ghicit ${CUVINTE_PE_DUEL} cuvinte.`)));
         if (!solo) cine = nr % 2 ? alt(cine) : cine;
-        ctx.dupa(2600, porneste);
+        // după fiecare al doilea cuvânt: o întrebare bonus într-un format nou (adevărat sau nu, ordonează, coșuri…)
+        ctx.dupa(2600, () => (nr % 2 === 0 ? bonus(porneste) : porneste()));
+      }
+
+      /** Întrebarea bonus: răspuns bun = încă un punct (singur: doar „bravo”). Fără formatele noi, se trece mai departe. */
+      function bonus(apoi) {
+        const ex = ctx.intrebareFormat(solo ? 'left' : cine);
+        if (!ex) return apoi();
+        const j = ctx.jucator(cine);
+        const cutie = el('div', { class: 'bonus-cutie' }, el('div', { class: 'bonus-titlu' }, solo ? '🎁 Întrebarea bonus' : ['🎁 Întrebarea bonus pentru ', Joc.numeCuPoza(j)]));
+        const nod = ctx.raspunsuri(ex, {
+          side: solo ? 'left' : cine,
+          onRaspuns(bine) {
+            if (bine) {
+              if (!solo) puncte[cine]++;
+              ctx.sunet.ok();
+              deseneazaPanouri();
+            } else ctx.sunet.gresit();
+            cutie.append(el('div', { class: 'bonus-rez' }, bine ? (solo ? 'Bravo! ⭐' : `+1 punct pentru ${j.nume} ⭐`) : 'Data viitoare! 💪'));
+            ctx.dupa(2200, () => (cutie.remove(), apoi()));
+          },
+        });
+        cutie.append(nod);
+        centru.append(cutie);
       }
 
       // tastatura fizică
       const onKey = (e) => {
+        if (e.target.matches?.('input, textarea')) return; // la întrebarea bonus „Scrie răspunsul”
         const l = e.key.toUpperCase();
         if (butoane?.[l]) (e.preventDefault(), apasa(l));
       };

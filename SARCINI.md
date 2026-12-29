@@ -494,12 +494,387 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
 Cerut: o analiză nouă (România și internațional) și lista cu ce mai putem îmbunătăți, cu accent pe conținutul jocurilor și
 activităților existente. Gata: `docs/analiza-piata/continut-jocuri-2027.md` (inventarul numărat, 20 de aplicații
 internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ramuri).
-- [ ] Flavian alege ce pornim din cele 25 (propunerea: Ș1 formatele noi din bancă, G1 poveștile săptămânilor 14–36, F1 nivelul
-  potrivit ales singur, Ș2 amestecul săptămânii, Ș4 + G3 pachetele de sezon, întâi Mărțișorul, gata până pe 20 februarie 2027).
-- [ ] **De hotărât (Flavian)**: clasamentul live din finala Concursului național (excepție sau praguri cu diplome);
-  scoaterea clasamentului „🏅 Cei mai rapizi dintre prieteni” de la Traseul cu obstacole (propunerea: da); basmele populare
-  repovestite de noi (da/nu); sărbătorile religioase în pachetele de sezon (pe partea de tradiții, cu varianta fără);
-  ce platformă era „Edus” (căutarea nu a găsit-o); ordinea vocii când vin creditele (propunerea: poveștile de 5–6 ani).
+- [x] Flavian alege ce pornim: **„Hai să începem cu primele 10 propuneri în ordinea aleasă de tine”** (29.12.2026, după v138).
+  Ordinea: 1. Ș1 formatele noi din bancă · 2. G1 poveștile săptămânilor 14–36 · 3. F1 nivelul potrivit, singur · 4. Ș2 amestecul
+  săptămânii · 5. Ș4 + G3 pachetele de sezon (întâi Mărțișorul) · 6. G2 Jocul grupei v3 · 7. F2 Lumea Cuburilor, 60 de provocări ·
+  8. A2 primul kit de club (șahul) · 9. M1 + M4 Joacă mai bogat și drumul zilei variat · 10. F4 șah, centurile 6–8.
+  Lucrate în două valuri de câte 5 (v139, nepublicată). Până hotărăște Flavian: poveștile sunt inventate de noi (fără basme
+  repovestite), pachetele de sezon încep cu sărbătorile fără caracter religios (Mărțișorul, 1 Decembrie, 24 Ianuarie, 8 Martie,
+  Ziua Pământului, 1 Iunie, Ziua Recoltei), fără voce nouă (nu avem credite), clasamentele rămân cum sunt.
+- [x] **Toate cele 10 gata** (29.12.2026), adunate pe ramura de lucru, `npm test` 458/458; secțiunile de mai jos
+  (Ș2, F1, G1, Ș4 + G3, Ș1, A2, G2, F2, F4, M1 + M4) au detaliile și ce rămâne de hotărât. Nepublicate.
+- [x] **Hotărât de Flavian (29.12.2026)**: „🏅 Cei mai rapizi dintre prieteni” de la Traseul cu obstacole: **„Da, scoatem”**
+  (făcut în v139: recordul tău + „👋 Prietenii care l-au terminat săptămâna asta”, fără timpi și locuri; la fel la traseele
+  prietenilor). Basmele populare din domeniul public: **„Da, le repovestim”** (cu cuvintele noastre, fără sânge sau moarte,
+  păstrând doar firul poveștii; intră la G1/M3/F5). Concursul național: **„Rămâne cum e acum”**: excepție de la regula „fără clasament” (concurs anunțat, cu premii):
+  primii 10% trec în semifinală, primii 50 în finală, clasamentul finalei rămâne.
+- [x] Sărbătorile religioase în pachetele de sezon: rămân deoparte deocamdată (Flavian, 29.12.2026: „Da”).
+- [ ] **De hotărât (Flavian)**: ce platformă era „Edus” (căutarea nu a găsit-o); ordinea vocii când vin creditele (propunerea: poveștile de 5–6 ani).
+- [x] **Răspunsurile lui Flavian la întrebările celor 10 propuneri (29.12.2026, al doilea rând)**:
+  - G1: cartonașe și pentru cele 64 de povești din săptămânile 1–13: **„DA”** (de făcut, v139). Mai multe povești în
+    săptămânile 14–36: **„MAI MULTE, cel puțin 5 ca să avem conținut”**: luat ca cel puțin 5 pe vârstă (3 ani și 4 ani) în
+    fiecare săptămână 14–36, adică 4 noi pe vârstă pe săptămână (184 de povești; făcut, v139: vezi G1).
+  - Ș1: formatele noi rămân ~40%: **„Da, hai să testăm să vedem cum este”**; bonusul de +1 la Spânzurătoare: **„Da”**.
+    Ordonarea propozițiilor (doar ordinea din bancă e bună): „Nu înțeleg întrebarea”, lămurit în chat, apoi: **„Da, dar și
+    propoziții mai complexe, tot așa cu literă mare la primul cuvânt și punct la ultimul, ca să fie mai ușor”**. Făcut (v139):
+    propoziții mai lungi pe clase (CP până la 5 cuvinte, clasa a IV-a până la 12), sub cuvinte scrie „💡 Începe cu cuvântul
+    cu literă mare. Termină cu cuvântul cu punct.” și nu se mai iau din bancă propoziții cu un alt cuvânt cu literă mare
+    (un nume la mijloc ar încurca indiciul). Se socotește tot ordinea din propoziție.
+  - A2: cele 4 kituri scurte trec la 8 ședințe: **„Tot de 8”** (de făcut). Diploma doar după ultima ședință: **„Da”**.
+  - G2: butoanele de mișcare și la grupele fără programul pe an: **„Da”** (de făcut).
+  - F2: planurile prietenilor (1 bănuț, cel mult 2 pe zi, 10 planuri pe zi): **„Da”**; căsuța de lemn legată de „Șindrila”:
+    **„Da”**; cuburile primite ca premiu pe insulele grele: **„Da, mărim”** (făcut în v139, vezi F2).
+  - F4: centurile mov, maro, neagră: **„Da”**.
+  - Ș4 + G3: fără Crăciun și Paște deocamdată: **„Da”**; pachetele stau la „Tradiții românești”: **„Da”**; testele de unitate
+    nu iau întrebări din pachete, rămâne așa?: **„Nu”**: testele de unitate iau și întrebări din pachete (făcut în v139,
+    vezi Ș4 + G3).
+  - „🏆 Liga săptămânii” (clasamentul pe puncte din grupul de prieteni): scoatem? **„Perfect”**: se scoate (făcut în v139,
+    vezi „🏆 Liga săptămânii scoasă” mai jos).
+
+### Ș2. 🔁 Amestecul săptămânii (v139)
+- [x] Butonul **„🔁 Amestecul săptămânii”** pe pagina clasei (cardul „▶ Joacă cu clasa”), mereu acolo; vinerea evidențiat,
+  cu „Vineri e ziua amestecului” (fără presiune, fără serii).
+- [x] Lecțiile (`server/amestec.js`, `GET /api/classes/:id/amestec`): predate acum ~1 săptămână (4–10 zile), ~3 săptămâni
+  (17–25 zile), ~2 luni (49–63 zile), din lecțiile animate predate la tablă, „Am predat azi”, lecțiile folosite cu clasa în
+  jocuri/teme/fișe și planificarea calendaristică salvată (lecțiile unității împărțite pe săptămânile ei); plus lecțiile grele
+  (sub 70% corecte în ultimele 90 de zile, aceleași date ca „Ce le e greu elevilor”). Ținta 14: 4 + 4 + 3 + 3, materiile
+  amestecate. Istoric subțire: completează cu alte lecții predate (cu vechimea lor); sub 4 lecții, amestec din materii.
+- [x] Fereastra cu motivul fiecărei lecții, fără nume de copii; doar profesorii clasei și directorul (testul
+  `test/amestec-saptamanii.test.js`).
+- [x] Jocul: unul din cele 13 care folosesc lecțiile alese (implicit Escape Classroom, toată clasa); lecțiile trec prin
+  „Ce exersăm azi?” (lecțiile din programă fără loc în lista de acolo se păstrează cu titlul lor). Reparat în treacăt:
+  „▶ Exersează” din raport nu mai pierde lecția când ultima alegere a clasei era „Amestec din materii”.
+- [x] **Hotărât (Flavian, 29.12.2026)**: la „Tu ce ai alege?” → rămâne **Escape Classroom, pornit „Fără grabă”**; la
+  „Ce facem azi” de vineri + Testul săptămânii → **„da”**. Făcut:
+  - jocul pornit din amestec începe cu durata 0 („🔁 Fără grabă”, fără ceas), la orice joc din listă (durata e comună, în
+    `public/games/shared/joc.js`): un semn de o singură dată (`jocuri:amestec-fara-graba`: clasa, jocul, ziua), pus de
+    „▶ Mai departe” și consumat la „▶ Pornește jocul” (`faraGraba` în `jocuri:mod-intrebari`); o durată aleasă pe ecranul
+    jocului rămâne doar pentru jocul acela, iar `jocuri:durata` (alegerea obișnuită) nu se schimbă;
+  - „📋 Ce facem azi”, vinerea: butonul „➕ Adaugă amestecul săptămânii” (nu se pune singur, nu se bifează singur) adaugă
+    pasul „🔁 Amestecul săptămânii” (15 min, link `/clasa/:id/amestec`); pe tablă, „▶ Deschide” deschide fereastra amestecului;
+  - „🏆 Marea provocare a săptămânii” (`server/test-saptamana.js`, singurul test al săptămânii; expediția clasei doar îl
+    numără): la copilul legat de o clasă, 3 din 10 întrebări din lecțiile amestecului clasei (`lectiiAmestec`, doar id-urile
+    lecțiilor; „🔁 Din recapitularea clasei tale” pe ecran); fără clasă sau cu amestecul în rezervă, ca înainte; medaliile,
+    recompensele și încercările neschimbate.
+- [ ] Jocurile nu au un număr fix de întrebări: ținta de 12–16 întrebări e aproximată prin 14 lecții (o întrebare din fiecare,
+  pe rând); Escape Classroom are 9 răspunsuri corecte de dat, Statuile 8 runde.
+
+### F1. Nivelul potrivit, singur (v139)
+- [x] Nivelul întrebărilor (🌱 Ușor / 🌿 Normal / 🌳 Greu) se potrivește singur, pe copil și pe materie, pe server
+  (`server/nivel-potrivit.js`, tabelele `nivel_potrivit` și `nivel_potrivit_ales`): pornește de la clasa copilului, la Normal;
+  4 bune la rând → un nivel mai sus, 2 greșeli la rând → un nivel mai jos. Ușor = ca „recapitularea” de la școală (numere mai
+  mici, 3 variante, câteva întrebări din clasa de dinainte); Greu = ca „avansat” (banca mare, câteva din clasa următoare).
+- [x] Copilul: doar cuvântul nivelului și „💪 Vreau mai greu” (urcă pe loc); la urcare „Bravo!”, la coborâre nimic (fără roșu,
+  fără „slab”). La ⚡ Întrebări rapide, întrebările rămase din materia aceea se schimbă pe loc cu altele, la noul nivel.
+- [x] Unde merge: ⚡ Întrebări rapide (și cu familia pe același telefon: contează doar răspunsurile copilului / fratelui),
+  🎲 jocurile clasei acasă (singur, cu Kooli, cu familia; nivelul pe materie trimis jocului și schimbat din mers; online rămâne
+  Normal, ca să aibă amândoi aceleași întrebări), ⛏️ Mina, 🏃 Traseul, 🥚 Animăluțele, 👷 De-a meseriile (numerele de la
+  3 niveluri mai jos / mai sus, la matematică; nivelul se vede sus în tură, „Vreau mai greu” la sfârșitul turei).
+- [x] Zona părintelui (⚙️ Setări → 🎯 Nivelul întrebărilor): „exersează la nivelul potrivit” pe materie, cu nivelul de acum;
+  „Potrivit singur (recomandat)” sau „Ales de mine: Ușor / Normal / Greu” (același la toate materiile). Manual: `familie-nivel-potrivit`.
+- [x] În `public/games/shared/` doar cârlige mici: `config(materie)` în `materii.js` (nivelul pe materie acasă),
+  `nivelJoc(materie)` în `banca-lectii.js`, un `postMessage` „jocuri:raspuns” în `joc.js`.
+- [ ] Neatinse încă: „Întrebări cu Kooli” (primesc întrebările la nivel, dar răspunsurile nu se numără), 💦 Bătălia
+  Culorilor, 🌱 Grădina, timpul câștigat cu întrebări, testul săptămânii, Orașul (casele cu întrebări); clasa pregătitoare
+  (exercițiile CP nu au trei niveluri).
+- [x] **Hotărât de Flavian (29.12.2026)**: pragurile rămân 4 bune la rând / 2 greșeli la rând („Da”). Pastila de peste jocurile
+  clasei: „le ascundem după câteva secunde”: se vede întreagă 5 secunde (la început și la fiecare schimbare de nivel), apoi
+  rămâne doar semnul nivelului (🌱 / 🌿 / 🌳), mic; o atingere o arată din nou.
+- [ ] **De lămurit cu Flavian**: la 👷 meserii, nivelul numerelor e același cu nivelul de la matematică (urcă și coboară
+  împreună cu întrebările rapide) sau separat (un nivel doar pentru meserii)? Acum e același; propunerea: rămâne așa.
+
+### G1. Poveștile săptămânilor 14–36 (v139)
+- [x] 46 de povești noi, scrise de noi: câte una la 3 ani (250–330 de cuvinte, formulă repetată, onomatopee) și una la 4 ani
+  (450–560 de cuvinte, o mică problemă rezolvată cu blândețe) pentru fiecare săptămână 14–36, pe tema și subiectele ei
+  (`public/js/mici/continut/povesti-3-ani-3.mjs`, `povesti-4-ani-3.mjs`). Aceeași formă ca seriile 1–2, plus `cartonase`:
+  3 la 3 ani, 4 la 4 ani, în ordinea întâmplărilor. Fără basme repovestite (Flavian le-a aprobat între timp; rămân opționale).
+- [x] Indexul `povesti-toate.mjs` (toate cele 36 de săptămâni, încarcă doar seria nevoită): „📚 Împreună” arată sus
+  poveștile săptămânii alese și, după întrebări, „🧩 Ce s-a întâmplat întâi?” cu cartonașele amestecate.
+- [x] Portalul: „📖 Poveștile săptămânii” în programul săptămânii (textul, cartonașele în ordine, întrebările cu răspuns,
+  **🧩 Ordonați povestea pe tablă**; modul `public/js/centru/povesti-saptamanii.js`, încărcat la nevoie); în 🎲 Jocul grupei,
+  runda **📖 Povestea săptămânii** (povestea de 3 ani la grupa mică, cea de 4 ani la celelalte); pe pagina părintelui,
+  titlurile poveștilor săptămânii. Test: `test/continut-mici.test.js` (G1).
+- [ ] **De verificat de o educatoare** (hotărârea 7): limbajul și lungimea pe vârstă, ordinea cartonașelor, plus punctele
+  semnalate la scriere: albumul cu poze de bebeluș (săpt. 20; copiii adoptați sau în plasament), ștafeta cu o echipă care
+  pierde (săpt. 34; la final aceeași medalie pentru toți), supa care dă în foc și cutia cu pastile (săpt. 17, fără accident),
+  furia și „miroși floarea, sufli păpădia” (săpt. 15), mărul care plutește „pentru că are aer în el” (săpt. 29), elefantul
+  care culege fructe (săpt. 33). Personaje noi de verificat să nu semene cu unele cunoscute: Cuburel, Picurel, Lipa, Catifea,
+  Ghiduș, Moțat, Fulguț, Pămătuf, Ronțăilă, Bârnuț, Ciupi, Ruța, Morcoveț, Trâmbiță, Salt, Pena, Buzunărel, Zbârlici, Frac,
+  Verzișoara.
+- [x] **Hotărât de Flavian (29.12.2026)**: cartonașe și pentru cele 64 de povești din săptămânile 1–13 („DA”). Făcut: câte 3 la
+  3 ani și 4 la 4 ani, în ordinea întâmplărilor (`povesti-3-ani.mjs`, `povesti-4-ani.mjs`, `povesti-3-ani-2.mjs`,
+  `povesti-4-ani-2.mjs`). „📖 Povestea săptămânii” din 🎲 Jocul grupei, „🧩 Ordonați povestea pe tablă” din program și
+  „🧩 Ce s-a întâmplat întâi?” de acasă merg acum în toate cele 36 de săptămâni. „🧩 Ordonează povestea” din jocul zilei
+  rămâne neschimbat (întâmplări scurte pe tema zilei); după jocul zilei, **📖 Povestea zilei** duce la cartonașele poveștii.
+- [x] Mai multe povești pe vârstă și săptămână (Flavian: „cel puțin 5”): povestea zilei se ia pe rând, după zi
+  (`aZilei` / `pentruGrupa(povesti, nivel, zi)` în `povesti-toate.mjs`: luni prima, marți a doua…; cu 2 povești, luni,
+  miercuri, vineri prima). Jocul grupei: sus „⭐ Povestea zilei”, dedesubt celelalte, pe vârste, doar cu titlul. Programul:
+  poveștile pe vârste, cu ziua lor (🎲). Acasă: săptămâna aleasă sus (⭐ povestea zilei), celelalte săptămâni strânse.
+  Părintele: numărul pe vârste și câte un titlu. Testele nu mai cer un număr fix de povești pe săptămână.
+- [x] **Mai multe povești în săptămânile 14–36** (Flavian, 29.12.2026: **„MAI MULTE, cel puțin 5 ca să avem conținut”**): 184 de
+  povești noi, câte 4 pe vârstă pe săptămână: seria 4 (săptămânile 14–25: `povesti-3-ani-4.mjs`, `povesti-4-ani-4.mjs`, 48 + 48)
+  și seria 5 (26–36: `povesti-3-ani-5.mjs`, `povesti-4-ani-5.mjs`, 44 + 44). Acum fiecare săptămână 14–36 are **5 povești pe
+  vârstă, câte una pe zi** (luni povestea din seria 3, marți–vineri cele noi); în total 294 de povești (147 la 3 ani, 147 la
+  4 ani; 2–3 pe vârstă în săptămânile 1–13). 3 ani: 250–330 de cuvinte și 3 cartonașe; 4 ani: 450–560 de cuvinte și 4 cartonașe.
+- [x] Legate în `povesti-toate.mjs`: o săptămână 14–25 încarcă seriile 3 și 4, una 26–36 seriile 3 și 5 (`seriile`), doar
+  fișierele ei; „📚 Împreună” încarcă doar poveștile vârstei copilului (`toate(varsta)`). Portalul grădiniței nu crește la
+  prima încărcare (`test/produse-gradinita.test.js`).
+- [x] Dubluri scoase: fiecare basm popular o singură dată pe vârstă. Căsuța animalelor și napul / ridichea rămân în seria 4
+  (3 ani: `p3s4-casuta-din-camp`, `p3s4-napul-cel-mare`; 4 ani: `p4s4-casuta-din-camp`, `p4s4-ridichea-cea-mare`). În locul
+  celor din seria 5, povești originale noi, pe aceeași idee: `p3s5-casuta-din-perne` („Căsuța din perne”, construcții),
+  `p3s5-rosiile-lui-tanti-gheorghita` (oameni care muncesc), `p4s5-adapostul-de-sub-stejar` (construcții, cu Bobo, Codiță și
+  Spinel din seria 5), `p4s5-claca-din-livada` („Clacă în livada lui moș Zamfir”, oameni care muncesc). Titluri diferite la
+  4 ani: „Căsuța din câmp și ursul cel mare”, „Cearta celor trei culori”; „Orchestra din bucătărie” de 4 ani era aceeași
+  întâmplare ca cea de 3 ani, așa că a fost rescrisă: `p4s4-trei-cosuri-pentru-instrumente` (grupa sortează instrumentele
+  în trei coșuri și descoperă naiul). Niciun titlu nu se repetă în toate poveștile.
+- [x] În seria 4 de 4 ani, răspunsul bun era pe primul loc la 98% din întrebări (acasă variantele nu se amestecă): mutat pe
+  poziții diferite. O imagine dublă în săptămâna hainelor (3 ani) schimbată. Testele seriilor 4 și 5 sunt acum în
+  `test/continut-mici.test.js` (G1), o singură dată: numărul pe săptămână, forma, cartonașele, cuvintele interzise, titluri
+  și id-uri unice în toate seriile, câte 5 pe vârstă cu imagini diferite, fiecare basm o dată pe vârstă, ordinea pe zile.
+- [ ] **De verificat de o educatoare** (seriile 4 și 5), mai ales poveștile semnalate la scriere:
+  - 3 ani: `p3s4-fiecare-are-o-casa`, `p3s4-albisoara-si-fratiorul`, `p3s4-mielusul-flocos-si-tunetul`, `p3s4-fluierasul-pierdut`,
+    `p3s4-iepurasul-fuguta-are-sete`, `p3s4-catelusa-pufita-si-furia`; scenele de siguranță din seria 5:
+    `p3s5-purcelusul-guita-si-mingea`, `p3s5-malina-si-aripioarele-portocalii`, `p3s5-cosmin-si-tricicleta`,
+    `p3s5-danut-si-cheita-pierduta`, `p3s5-mieluselul-bebe-cere-ajutor`, `p3s5-edi-la-frizerie`,
+    `p3s5-paianjenul-firicel-incearca-iar`, `p3s5-catelusa-bila-si-inelele`;
+  - 4 ani: `p4s4-remus-si-scrisoarea-pentru-bunica`, `p4s4-silviu-si-ghiveciul-de-pe-scari`, `p4s4-simona-si-piperul-fugar`,
+    `p4s4-cezar-si-verisorul-danut`, `p4s4-pietrele-cu-fete`, `p4s4-iulian-si-umbra-de-pe-perete`; `p4s5-strada-de-creta`,
+    `p4s5-sapca-luata-de-vant`, `p4s5-tomberoanele-colorate`, `p4s5-kira-si-placa-de-inot`, `p4s5-magnetul-si-agrafele`,
+    `p4s5-ultima-zi-la-gradinita` (`p4s4-orchestra-din-bucatarie`, semnalată și ea, a fost rescrisă);
+  - cele 5 povești scrise la integrare: `p3s5-casuta-din-perne`, `p3s5-rosiile-lui-tanti-gheorghita`,
+    `p4s5-adapostul-de-sub-stejar`, `p4s5-claca-din-livada` (scările le urcă doar adulții), `p4s4-trei-cosuri-pentru-instrumente`.
+- [x] **Hotărât (Flavian, 29.12)**: fabula veche „Vântul și Soarele” (`p4s4-vantul-si-soarele`) rămâne: **„Păstrăm ambele”**
+  (basme populare și fabule vechi repovestite).
+- [ ] **De verificat de o educatoare**: ordinea cartonașelor celor 64 de povești din săptămânile 1–13 (scrise pe 29.12.2026).
+- [ ] Vocea (când vin creditele): poveștile se leagă de ecranul copilului doar după înregistrare.
+
+### Ș4 + G3. Pachete de sezon și zile de sărbătoare (v139)
+- [x] O singură listă de pachete, cu perioadele lor (`public/js/sezon/pachete.js`): 🍎 Ziua Recoltei (20.09–25.10),
+  🇷🇴 1 Decembrie (20.11–3.12), 🤝 24 Ianuarie (15–26.01), 🌸 Mărțișorul (20.02–10.03), 💐 8 Martie (2–10.03),
+  🌍 Ziua Pământului (14–26.04), 🎈 1 Iunie (24.05–5.06).
+- [x] Școala (CP–IV): întrebări originale pe clasă (Mărțișorul 38–51, celelalte 21–30), în „Tradiții românești” →
+  „🗓️ Pachete de sezon”; la jocuri, în perioadă, „🌸 Pachetul de sezon: Mărțișorul” (o apăsare); Provocarea zilei
+  („🌸 Pune Mărțișorul în provocare”) și temele iau întrebările pachetului.
+- [x] Grădinița: „🌟 Zile de sărbătoare” în Anul grupei, câte 2–3 zile „după săptămâna N” (nu se sare nicio săptămână;
+  se mută sau se scoate), cu ideea fiecărei zile, 8 întrebări în Jocul grupei, sortarea în coșuri, activitatea de arte;
+  la Mărțișor povestea „Mira și ghiocelul” cu 4 cartonașe de ordonat. Steluță pe Harta anului (fără puncte), ideea
+  zilei în Dimineața grupei.
+- [x] Acasă: materia „🌸 De sezon: …” în Hai la joacă (școlari), butonul sărbătorii la cei mici (întrebări cu imagini, apoi
+  planșa de colorat, fără voce nouă), categoria „🌸 De sezon” în Atelierul de pictură (8 planșe noi).
+- [ ] Vocea lui Kooli pentru întrebările de sezon la cei mici (când vin creditele); acum părintele citește întrebarea.
+- [x] **Hotărât de Flavian (29.12.2026)**: Crăciunul și Paștele rămân deoparte deocamdată: **„Da”**. Perioadele pachetelor și
+  locurile din anul grupei (de ex. Mărțișorul după săptămâna 21) sunt bune: **„Da”**.
+- [x] **Hotărât de Flavian (29.12.2026)**: pachetele stau la „Tradiții românești” (nu ca materie nouă): **„Da”**. Testele de
+  unitate nu iau întrebări din pachete, rămâne așa?: **„Nu”**.
+- [x] **Testul de unitate din pachete** (v139). Cum alegeau testele întrebările: testul de unitate al clasei (📋 Teste de
+  unitate) se face dintr-o unitate a catalogului de pe server, iar serverul nu avea pachetele în catalog (ele se adaugă doar
+  în browser, ca unitatea „🗓️ Pachete de sezon” a materiei „Tradiții românești”); de aceea nu apăreau. Ce am ales: aceeași
+  unitate, „Tradiții românești → 🗓️ Pachete de sezon” (fiecare pachet o lecție, ca în jocuri), apare acum și la 📋 Teste de
+  unitate, după celelalte unități de la Tradiții; la testul nou sunt bifate pachetele a căror perioadă a început în anul
+  școlar de acum (1 septembrie – 31 august; în decembrie: Ziua Recoltei și 1 Decembrie), iar celelalte se pot bifa de mână.
+  Întrebările ajung la test pe aceeași cale ca la teme (`caProfesor`). Celelalte materii și unitățile „Tradiții românești”
+  de până acum nu se schimbă. Testul de unitate de acasă (drumul I–IV) nu are „Tradiții românești”, deci nu se schimbă.
+  Cod: `server/pachete-sezon.js` (`unitate`, `lectiiUnitate`), `server/evaluare.js`, `server/routes/homework.js`,
+  `public/js/views/evaluare.js`; test în `test/evaluare.test.js`. Manual: `clasa-pachete-sezon`, `elevi-test-unitate`.
+- [ ] Unitatea pachetelor nu apare (încă) în 🧭 Harta greșelilor: acolo sunt doar unitățile din catalogul serverului.
+
+### Ș1. Formate noi derivate din banca de întrebări (v139)
+Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.js`, nu în prima încărcare), face din
+întrebările existente șase formate noi; fără bancă nouă scrisă de mână. Testul: `test/formate-intrebari.test.js`.
+- [x] ✅ Adevărat sau nu? (răspunsul bun sau o variantă greșită, pus în locul gol când întrebarea are unul).
+- [x] 🔗 Unește perechile: 4 întrebări scurte din aceeași lecție; se sare dacă un răspuns s-ar potrivi la două întrebări.
+- [x] 🔢 Ordonează: numere pe clasă (CP 0–10/0–20 doar crescător, I până la 100, II până la 1000, III–IV mai mari), pași,
+  propoziții din locul gol completat al întrebărilor de română sau dintr-o listă mică originală; întrebările profesorului
+  „ordonează cuvintele” devin și ele piese.
+- [x] 🧺 Sortează în coșuri: par/impar, mai mic/mai mare decât N (CP: 5 sau 10), viețuitoare/obiecte, vocale/consoane,
+  substantiv/verb și categorii sigure scoase din bancă (același tip de întrebare, cel puțin 3 termeni pe coș, fără conflicte).
+- [x] 📏 Dreapta numerelor (I–IV): cursor sau atingere pe dreaptă, toleranță 5% din lungime.
+- [x] 🔤 Scrie răspunsul: un număr sau un cuvânt, cu tastele de pe ecran; fără diacritice, fără litere mari, „1.000” = „1000”,
+  cuvântul fără articol e bun; la CP–I doar numere și o literă.
+- [x] Toate cele 19 jocuri: întrebarea trece prin `ctx.intrebare` (cam 40% formate noi). Unde jocul se bazează pe alegerea
+  unei variante (Statuile, Șarpele, Țară, țară — pachetul compilat), formatele apar în forma cu variante. Ghicește cuvântul:
+  întrebare bonus după fiecare al doilea cuvânt (+1 punct). Atelierul logicii și Țări, orașe: Adevărat sau nu? și Scrie
+  răspunsul (orice cuvânt bun din categorie).
+- [x] „🧩 Formate: Doar clasice / Amestecate (recomandat)” pe ecranele de pornire ale jocului și la „📚 Ce exersăm azi?”
+  (4. Formate); implicit amestecate; se ține minte pe dispozitiv (`jocuri:formate`).
+- [x] Fără cronometru la formatele noi la CP–I; nimic punctat pe viteză în jocurile cu toată clasa.
+- [x] Acasă („🎲 Jocurile clasei”): aceleași formate (singur, cu Kooli, cu familia); online rămân clasice.
+- [x] Vocea: doar propozițiile cu înregistrare exactă (fără vocea dispozitivului, fără voice.mp3 de pe server).
+- [x] Manualul: `clasa-formate-intrebari`, nota din `familie-jocurile-clasei`.
+- [ ] Online (fiecare elev pe telefonul lui): formatele noi nu sunt sincronizate între dispozitive, deci rămân clasice.
+- [ ] Propozițiile din cele 372 de cărți nu se folosesc (cărțile nu sunt încărcate în jocuri); propozițiile vin din bancă.
+- [ ] Duelurile pe ecran împărțit la lățimea unui telefon (390) sunt înghesuite și la întrebările clasice (era așa și înainte).
+- [ ] Vocea pentru „Adevărat sau nu?” și pentru instrucțiunile noi („Pune numerele în ordine…”) când vin creditele.
+- [x] **Hotărât (Flavian, 29.12)**: formatele noi rămân ~40% (de văzut cum merge); la Ordonează propoziția rămâne ordinea
+  propoziției, cu propoziții și mai lungi și indiciul „literă mare la început, punct la sfârșit”; întrebarea bonus de la Ghicește
+  cuvântul (+1 punct) rămâne așa; Quiz Arena își păstrează bonusul de viteză (e un duel, nu joc cu toată clasa).
+
+- [x] **📚 Provocarea săptămânii devine țel comun** (Flavian, 29.12: „Da”): doi prieteni adună împreună 10 lecții până
+  duminică; o singură bară, fără „Tu 3 – 2”, fără câștigător; la țintă, insigna „🤝 Țelul atins împreună cu …” pentru
+  amândoi. Reparat și butonul 📚, care trimitea cererea la Marea provocare în loc de provocarea cu prietenul (v139).
+- [x] **🏆 Clasament** de pe pagina clasei, la școală (primii 10 elevi după XP): Flavian, 29.12: **„Nu [îl scoatem], dar să fie la
+  alegerea învățătorului dacă îl activează”**. Făcut (v139): oprit implicit pentru toate clasele, butonul **🏆 Pornește
+  clasamentul** / **Oprește clasamentul** la învățătorul clasei și la director.
+- [x] **Fabulele vechi repovestite** (ca „Vântul și Soarele”, `p4s4-vantul-si-soarele`): Flavian, 29.12: **„Păstrăm ambele”**
+  (și basme populare, și fabule vechi), tot blânde și cu `sursa` scrisă.
+
+### A2. 🎓 Kituri de club pe săptămâni (v139)
+- [x] Secțiunea **🎓 Cluburi** în portalul after-school-ului (doar administratorul și animatorii; recepția, contabilitatea și
+  alt after-school: 403). Un kit se pornește pentru o grupă, pentru copii aleși din grupele animatorului sau (administratorul)
+  pentru copiii unui opțional; se poate lega de un opțional existent. Modulele `public/js/centru/cluburi.js` și
+  `cluburi-ecran.js` (încărcate la nevoie), serverul `server/as-cluburi.js`, rutele `server/routes/as-cluburi.js`, datele
+  `server/date/kituri-club.js`. Test: `test/cluburi.test.js`.
+- [x] ♟️ *Clubul de șah*, complet: 8 ședințe (tabla și turnul · nebunul și regina · regele și calul · pionul și Războiul
+  pionilor · toate piesele pe tabla mare · șahul și cum scapi de el · mat într-o mutare · mini-turneul prietenos). Fiecare:
+  scopul, materialele, planul de 45–60 de minute (încălzire, activitate, joc, încheiere), pe ecran / fără ecran, CP–I și
+  III–IV, mesajul pentru familii. Pe proiector: lecțiile Școlii de șah și problemele zilei pe nivel, pe tabla mare, cu
+  „👀 Arată răspunsul” (mutarea bună calculată cu regulile aplicației). Turneul final: „roata prietenilor”, fără rezultate
+  notate, aceeași diplomă pentru toți.
+- [x] Celelalte 4 kituri: 🔬 Micii exploratori, 🎭 Povești și teatru, 🏗️ Micii ingineri, 🎲 Jocurile bunicilor, legate de
+  activitățile din „💡 Idei după teme”; întâi câte 6 ședințe, acum câte 8 (vezi mai jos).
+- [x] „✓ Am făcut ședința” (doar ziua și cine a bifat), săptămâna de acum, „✉️ Trimite familiilor” (o dată pe ședință: anunțul
+  grupei sau notificarea copiilor aleși), diplomele de participare de tipărit după ultima ședință, „⏹️ Oprește clubul”.
+- [x] Pagina familiei: „♟️ Clubul de șah · săptămâna 3 din 8” și ultimul mesaj. Demo-ul: șahul la „Grupa III–IV”,
+  săptămâna 3 din 8. Manualul: articolul `after-school-cluburi`.
+- [x] **Hotărât de Flavian (29.12.2026)**: kiturile 🔬 🎭 🏗️ 🎲 trec la 8 ședințe: **„Tot de 8”**. Diplomele doar după ultima
+  ședință: **„Da”** (rămâne așa). Făcut:
+  - Ședințele 1–5 au rămas pe locul lor (mici retușuri: 🔬 paharele cu semințe urmărite săptămânal, 🎭 „Prima repetiție”, mesajele
+    care spuneau „săptămâna viitoare jucăm” sau „expoziția de săptămâna viitoare” nu mai spun asta); 6 și 7 sunt noi, a 8-a e
+    încheierea pentru familii, fără câștigători. 🔬 6 *Sunetele din jurul nostru* (harta sunetelor, firul care duce vorbele, orga
+    din sticle), 7 *Spațiul și umbrele* (planetele în pași, umbra cu creta, alegem experimentul pentru expoziție), 8 *Expoziția
+    exploratorilor* (fiecare pereche își arată experimentul vizitatorilor, întâi „Ce credeți că se va întâmpla?”). 🎭 6 *Decorul și
+    orchestra din cutii*, 7 *Repetiția generală* (public mic, plecăciunea, tunelul de aplauze), 8 *Spectacolul pentru familii*.
+    🏗️ 6 *Măsurăm și cântărim* (palma, pasul, balanța din umeraș), 7 *Salvați cubul de gheață!* (comparăm cu cubul martor, nu
+    echipele între ele), 8 *Expoziția inginerilor* (cu o demonstrație mică). 🎲 6 *Numărătorile și Podul de piatră* (și
+    Baba-oarba, cu eșarfa doar pentru cine vrea; cel prins face și el podul, nimeni nu iese), 7 *Pietricele și ținte* (cinci
+    pietricele, ținta comună cu șosete, invitațiile), 8 *Ziua jocurilor de demult* (copiii îi învață pe familii jocurile, la stații).
+    Mesajul săptămânii a 7-a e invitația pentru familii. Toate ideile legate există în „💡 Idei după teme” (verificat în test).
+  - Cluburile deja pornite: coloana nouă `as_kit_club.sedinte` (câte ședințe a avut clubul la pornire). Varianta mai sigură:
+    **un club pornit cu 6 rămâne cu 6** (primele 5 și încheierea kitului, renumerotate 1–6), ca să nu se schimbe nimic sub
+    animator (săptămâna de pe pagina familiei, „s-a încheiat”, diplomele unui club încheiat). Pagina clubului scrie asta sub
+    săptămâni. Cluburile noi au 8. (v139 nu e publicată, deci astfel de cluburi există doar în bazele de test.)
+  - Test: `test/cluburi.test.js` (8 ședințe la fiecare kit, încheierea fără concurs și fără trimiteri la 6–7, clubul vechi de 6).
+- [ ] Muzeul, Lumea Cuburilor, Școala jocurilor și cărțile nu se pot deschide pe proiector din portal (sunt în aplicația
+  copilului): kiturile 🔬 🎭 🏗️ 🎲 le pomenesc doar ca „opțional, din aplicația pentru acasă”. Dacă vrem, un mod „pe ecranul
+  mare” pentru ele, ca la șah.
+- [ ] De verificat de un animator: lungimea planurilor, jocul „Rațele și vânătorii” (numele tradițional) și materialele; din
+  ședințele noi: „Baba-oarba” și „Podul de piatră” (numele tradiționale), „Cinci pietricele” la cei mici, cubul de gheață (timpul).
+
+### G2. Jocul grupei v3 (v139)
+- [x] Șase jocuri noi în 🎲 Jocul grupei (`public/js/centru/joc-grupa-v3.mjs` regulile și conținutul, `joc-grupa-v3-ecran.js`
+  ecranul, încărcate odată cu jocul, nu la pornirea portalului): **🔍 Ce lipsește?** (5 / 6 / 7 imagini din săptămână, „🙈 Închideți
+  ochii”, una dispare; variantele sunt imaginea lipsă și altele care nu erau pe ecran), **🍎 Câte puneți?** (zar 1–6 sau două rânduri
+  de câte 5 buline; mică 1–4, mijlocie 2–5, mare 3–10, cu cifra), **⚖️ Unde sunt mai multe?** (și „mai puține” la mijlocie și mare;
+  la mică diferența e de cel puțin 2), **🌀 Labirintul** (generat, „perfect”, mereu rezolvabil; 4×3 / 5×4 / 7×5; drumul se trage
+  cu degetul sau se atinge căsuță cu căsuță; animalul și casa după săptămână), **🔊 Al cui e sunetul?** (22 de sunete existente în
+  `public/audio/sunete`: animale, instrumente, clopoțelul, ceasul, ploaia, tunetul, vântul, avionul, bicicleta, telefonul; 3 imagini,
+  la mică din grupe diferite), **🤔 Ce facem când…?** (15 situații de grupă scrise de noi, 3 variante, grupa votează cu mâna;
+  nimic „greșit”: fiecare variantă are o întrebare de discutat și nota cu varianta cea mai blândă; steaua e pentru discuție).
+- [x] În runda zilei: câte două pe zi, după grupă (`PROGRAM_V3`), toate șase în fiecare săptămână; la „Scurt (8)” iau locul
+  întrebării a treia și al numărătorii, la „Lung” se adaugă (13). La început, „Sau doar un fel de joc”: o rundă de 4 (3 labirinturi
+  sau 3 situații). Fără cronometru; stelele merg la grupă sau la echipă, ca până acum.
+- [x] „Azi la grupă”: **🐸 Mișcă-te ca…** (animalele de acasă, cu rândul pentru educatoare, toba generată în ritmul lor, sunetul
+  real unde există) și **🗿 Statuile** (muzică generată, se oprește singură de 6 ori sau la „✋ Stați!”; nimeni nu iese din joc),
+  în `public/js/centru/miscare-grupa.js`, încărcat la nevoie; datele copiate în `joc-grupa-v3.mjs` (fără importuri din `continut/`).
+- [x] Manualul: `gradinita-jocul-grupei` (pașii noi) și articolul nou `gradinita-miscare-grupa`. Test: `test/joc-grupa-v3.test.js`.
+- [ ] **De verificat de o educatoare**: cele 15 situații din „Ce facem când…?” (formulările, notele „cel mai blând”; „gustarea uitată”
+  spune explicit că întrebăm educatoarea înainte să împărțim mâncare, din cauza alergiilor) și dacă 5 imagini la „Ce lipsește?”
+  nu sunt prea multe pentru grupa mică.
+- [ ] Sunetele: fișierele din `public/audio/sunete/animale` au aceeași mărime (36.621 de octeți) și aceeași durată; de ascultat o dată
+  că fiecare (mai ales `cuc.mp3` și `ceas.mp3`) sună ce scrie pe el. Jocul le folosește doar pe cele 22 din `SUNETE`.
+- [x] **Hotărât de Flavian (29.12.2026)**: butoanele de mișcare și fără programul pe an: **„Da”**. Făcut: pe pagina grupei,
+  banda **🤸 Pauză de mișcare** (🐸 Mișcă-te ca…, 🗿 Statuile) apare imediat, la orice grupă, și e înlocuită de „Azi la grupă”
+  când se încarcă programul (care are aceleași butoane); dacă programul nu se încarcă, banda rămâne. La after-school, aceleași două
+  jocuri în fila „🎲 După teme”, cardul **🤸 Pauză de mișcare**, pentru 6–10 ani (toate animalele și statuile ca la grupa mare,
+  fără alegerea grupei de grădiniță). Modulul rămâne încărcat doar la apăsare (nu intră în cei 150 KB de la pornire).
+  Manual: `gradinita-miscare-grupa`, `after-school-dupa-teme`. Test: `test/joc-grupa-v3.test.js`.
+
+### F2. Lumea Cuburilor: 60 de provocări pe 6 insule (v139)
+- [x] 60 de provocări pe 6 insule, câte 10, de la ușor la greu, cu clasa pe fiecare: 🔢 Numărăm (CP–II), 🔷 Forme și simetrie
+  (CP–III), 📐 Arii și perimetre (III–IV), 🍕 Fracții colorate (II–IV), 🏰 România în cuburi (I–IV: cetatea dacică, casa de
+  lemn din Maramureș fără simboluri religioase, farul, casa țărănească, podul, fântâna, poarta, moara) și 🐾 Case pentru
+  animale (CP–III). Cele 11 provocări vechi au rămas (cu id-urile lor), pe insulele potrivite.
+- [x] Reguli generale, aceleași pe telefon și pe server (`public/js/lume-reguli.mjs`): număr de cuburi (pe culori),
+  înălțime, dimensiuni, arie, perimetru, forme (pătrat, dreptunghi, ramă, linie, perete, plin), fracții de culoare,
+  oglindă, bucăți separate (cu „aceeași arie, perimetre diferite”), vârf, cameră cu acoperiș, loc pe sub, trepte, culori,
+  apă închisă, copie (rotită), doar anumite cuburi, straturi, dungi. Orice construcție care respectă regulile e bună.
+- [x] Serverul verifică pe insula salvată, într-un loc ales de copil (plăcuțele galbene, `lume_zona`); fiecare provocare are
+  un exemplu de soluție, desenat pe plan (din colț) și arătat cub cu cub pe insulă (👻), pentru cei mici.
+- [x] ⭐ „Cu mai puține cuburi” la 14 provocări: +1 bănuț, o singură dată; soluția există (verificată în teste), dar nu e arătată.
+- [x] 📜 Planul meu: copilul construiește ceva mic (2–40 de cuburi), alege regula din listă (fără text liber) și un semn, îl
+  trimite prietenilor aprobați (`lume_planuri`); prietenul îl construiește, serverul verifică, autorul vede doar
+  „a construit planul tău ✓” (fără timpi, fără clasament). Altcineva primește 404.
+- [x] Premiile: cuburi și 1–2 bănuți, ca până acum; animăluțe noi la unele case; legătura spre 🏛️ Muzeul meu (sala și
+  exponatul, scrise pe plan) la 17 provocări. Manual: `familie-lume-cuburi`.
+- [ ] Legătura cu Muzeul e doar text: nu deschide direct exponatul (Muzeul nu are încă adresă pentru un exponat).
+- [ ] Provocările nu au voce (fără credite pentru voce): cei mici se uită la planul desenat și la exemplul 👻.
+- [x] **Premii mai mari pe insulele grele** (Flavian, 29.12.2026: „Da, mărim”; v139): cuburile primite cresc spre ultimele
+  provocări ale fiecărei insule (ultimele 3 dau cel puțin 10 cuburi; finalurile 18–30) și pe insulele grele (Arii, Fracții,
+  România, Animale dau în total 97–151 de cuburi, față de 76 la Numărăm). Bănuții au rămas aceiași; copiii noi încep și cu
+  4 cuburi albastre (`START` din `server/lume.js`), ca prima provocare de la Fracții și steagul să se poată face din prima.
+  Testul nou din `test/lume-provocari.test.js` face fiecare insulă în ordine, pornind de la cuburile unui copil nou:
+  înainte de fiecare provocare, copilul are toate cuburile anume (pe fel) cerute de exemplul ei, iar cuburile puse rămân
+  în construcție. Ce vine de pe insulă, prin design (nu din premii): iarba, pământul, piatra, nisipul și apa (pe insulă sunt
+  peste 70 din fiecare; cetatea cere 23 de pietre) și pătrățelele „orice cub” din plan (le umplem cu pământ săpat; exemplul
+  trece și așa de reguli). Trunchiurile și frunzele nu sunt socotite de pe insulă (copacul are doar 3 trunchiuri).
+  Ce a făcut copilul înainte rămâne: premiul se dă o singură dată, deci provocările deja făcute nu se mai plătesc.
+- [x] **Hotărât de Flavian (29.12.2026)**: planurile prietenilor (1 bănuț, cel mult 2 pe zi, 10 planuri pe zi): **„Da”**;
+  casa de lemn legată de exponatul „Șindrila” din sala „Satul”: **„Da”**.
+
+### F4. Șah: centurile 6–8, ~1.200 de probleme, șahul mic (v139)
+- [x] Trei centuri noi în Școala de șah (lecții de citit, cu tabla interactivă, fără voce): 🥋 mov, Tactici (țintuirea,
+  frigarea, atacul dublu, piesa neapărată), 🥋 maro, Mat în 2 (3 lecții), 🥋 neagră, Finaluri (regina, turnul, pătratul).
+  La CP–I, notă pentru părinte să citească lecția cu voce tare. ID-urile vechi de lecții și probleme nu s-au schimbat.
+- [x] Problemele zilei: 450 → 1.200 (3 niveluri noi × 250: Tactici, Mat în 2, Finaluri), generate și verificate de
+  `scripts/sah-probleme.mjs` cu `public/js/sah-tactici.mjs` (legalitate, rezolvare unică, mat după orice apărare).
+- [x] „🐣 Șahul mic” (5–7 ani): Războiul pionilor și șahul pe tabla de 6×6, cu Kooli, cu Poni sau cu familia; fără ceas de
+  joc, fără clasament; mutările rejucate pe server; bănuții din limita zilnică a Războiului pionilor.
+- [ ] Vocea lui Poni și Kooli pentru lecțiile treptelor 6–8 (când vin creditele); până atunci, citește copilul sau părintele.
+- [ ] **De hotărât (Flavian)**: numele și culorile centurilor (mov, maro, neagră); nivelurile de probleme 6–8 se deschid cu
+  centura mov/maro/neagră (nu toate după albastră); butonul vechi „Războiul pionilor” din Școala de șah rămâne legat de
+  lecția lui, deși în Șahul mic jocul e deschis de la început; pastila cu timpul pe zi rămâne vizibilă în Șahul mic
+  (e limita părintelui, nu un ceas de joc).
+
+### M1 + M4. 🎪 Joacă mai bogat și ▶ drumul zilei variat (v139)
+- [x] 🧩 Puzzle-ul care sună: 15 → 60 de poze, toate cu sunet adevărat (Muzeul: animale, 14 dinozauri, invenții, satul,
+  plante, roci, Stația Spațială; scene desenate în cod: pădurea, casa, norii, vântul, scena cu instrumente). Fără poze noi.
+- [x] 🌑 Umbra cui e?: 3 → 10 grupe (ferma, pădurea, departe, gâze, fructe și legume, jucării, vehicule, cerul, acasă,
+  flori și copaci), câte cel puțin 4, toate numele înregistrate.
+- [x] 🃏 Perechi cu sunet: 14 → 40 (animale, instrumente, vremea, ceasul, cucul, invențiile și satul din Muzeu, 4 dinozauri);
+  la „Poza și sunetul ei” nu apar doi dinozauri deodată.
+- [x] 🥁 Orchestra: **🎼 Cântece de urmat**, 10 cântece ritmate inventate de noi (bulinele cu desenul instrumentului, copilul
+  le cântă în ritmul lui, la final își aude cântecul întreg); 2 măsuri la 3–4 ani, 3 la 5, 4 la 6.
+- [x] 🔍 Misiuni prin casă: 23 → 60. Toate cele 37 noi se spun cu cuvinte deja înregistrate de Kooli (culori, lucruri,
+  haine, locuri din casă, „mic / tare / lung / ușor”, numere, mișcări), deci **nu e nevoie de înregistrări noi**
+  (nu a mai trebuit lista de misiuni „în așteptarea vocii”).
+- [x] ▶ Drumul zilei: 6 trasee de câte 4 pași, rotite după zi (aceeași zi, același drum pentru frați și pe orice dispozitiv),
+  fiecare cu o poveste, un joc din 🎪 și o construcție din 🧱 (`public/js/mici/drum-date.mjs`); la final ➡️ „Mai departe”.
+  Cu copilul legat de grădiniță, activitățile temei săptămânii (ca în „Azi la grădiniță”) iau locul pașilor de același fel.
+  În setări, rândul „Drumul de azi”. Manualul: articolul nou `familie-mici-drum`, plus `familie-mici-joaca`, `-atelier`, `-gradinita`.
+- [ ] Numele dinozaurilor nu au voce (la puzzle și perechi se aude doar sunetul): de înregistrat când vin creditele.
+- [ ] Planșele din Atelier (`games/shared/planse`) nu au sunet, așa că nu au intrat în puzzle-ul „care sună”; se pot adăuga
+  dacă acceptăm poze fără sunet (doar cu numele rostit).
+- [ ] **De hotărât (Flavian)**: cele 6 trasee și ordinea lor (propunerea noastră); drumul rămâne de 4 pași (cât încap în
+  10 minute); unde a ajuns copilul pe drum se ține pe dispozitiv (pe alt telefon, drumul e același, dar pornește de la început).
+
+### 🏆 Liga săptămânii scoasă (v139)
+Flavian, 29.12.2026, la „Scoatem și 🏆 Liga săptămânii?”: **„Perfect”**.
+- [x] Scos clasamentul: grupele de până la 20 de copii după XP, locurile, 🥇🥈🥉, zonele de urcare / coborâre, nivelurile
+  Bronz–Diamant, rezultatul săptămânii trecute și insigna „🏆 Locul 1 în Liga …” (cele vechi nu se mai arată).
+  Comutatorul „🏆 Liga săptămânală” din ⚙️ Setări a dispărut; `liga` trimis de o aplicație veche se ignoră.
+- [x] Ce rămâne (fără clasament): pe ecranul copilului (butonul 👫, „Recordul și prietenii”), **🏅 Recordul meu** (cea mai
+  bună săptămână a lui), ținta comună cu prietenii și, nou, **👋 Prietenii care au jucat săptămâna asta**: doar numele, în
+  ordine alfabetică, fără cifre (ca la Traseul cu obstacole). Lista prietenilor nu mai arată lecțiile săptămânii ale fiecăruia
+  (doar nivelul), iar răspunsul serverului nu mai are `xp_sapt`.
+- [x] Ce depindea de ligă: fraza gata scrisă din chat „Am urcat în ligă! 🏆” (scoasă), datele demo (nu mai pun copiii în ligă),
+  încheierea săptămânii (rămâne doar pentru provocările dintre prieteni). Raportul săptămânii și notificările nu foloseau liga.
+- [x] Baza de date: tabelele `liga_grupe`, `liga_membri`, coloanele `students.liga` și `setari_copil.liga` rămân, nefolosite
+  (fără migrare care șterge). Teste: `test/comunitate.test.js` (nicio rută, niciun câmp de ligă sau clasament),
+  `test/setari-copil.test.js`. Manual: `familie-prieteni`, `familie-setari-joc`.
+- [ ] **De hotărât (Flavian)**: „📚 Provocarea săptămânii (lecții)” dintre doi prieteni (Premium) compară tot lecțiile
+  („Tu 3 vs 2”, cine câștigă, insigna „⚔️ A câștigat provocarea”). Nu e un clasament, dar e o comparație pe cifre: o lăsăm,
+  sau o facem „împreună” (o țintă comună pentru amândoi)? La fel, pe pagina clasei de la școală, „🏆 Clasament” arată primii
+  10 elevi după XP (articolul `clasa-xp-banuti`): rămâne sau îl scoatem, ca la ligă?
 
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).

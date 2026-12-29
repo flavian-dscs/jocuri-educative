@@ -29,6 +29,24 @@ function intrebareBuna(q, unde) {
   for (const v of q.variante) assert.ok(v.emoji && v.nume, `${unde}: fiecare variantă are imagine și nume`);
   assert.equal(new Set(q.variante.map((v) => v.nume)).size, q.variante.length, `${unde}: variante diferite`);
 }
+
+// 🧩 cartonașele unei povești: `carti` bucăți, în ordinea întâmplărilor, fiecare cu o imagine și o propoziție scurtă,
+// toate diferite, din poveste (măcar un cuvânt comun cu textul)
+const EMOJI = /^\p{Extended_Pictographic}[\uFE0F\u200D\p{Extended_Pictographic}\p{Emoji_Modifier}]*$/u;
+const radacini = (t) => fara(t).split(/[^a-z]+/).filter((w) => w.length >= 4).map((w) => w.slice(0, 4));
+function cartonaseBune(p, carti) {
+  assert.equal(p.cartonase?.length, carti, `${p.id}: ${carti} cartonașe`);
+  const text = new Set(radacini(p.text.join(' ')));
+  for (const c of p.cartonase) {
+    const k = c.indexOf(' ');
+    assert.ok(k > 0 && EMOJI.test(c.slice(0, k)), `${p.id}: „${c}” începe cu o imagine`);
+    const t = c.slice(k + 1);
+    assert.ok(/^\p{Lu}|^„/u.test(t) && /[.!?”]$/.test(t) && t.length <= 70, `${p.id}: „${c}” e o propoziție scurtă`);
+    assert.ok(radacini(t).some((w) => text.has(w)), `${p.id}: „${c}” vine din poveste`);
+  }
+  assert.equal(new Set(p.cartonase.map((c) => c.split(' ')[0])).size, carti, `${p.id}: imagini diferite pe cartonașe`);
+  assert.equal(new Set(p.cartonase).size, carti, `${p.id}: cartonașe diferite`);
+}
 const seara = (s, unde) => assert.ok(s && s.intreaba && s.sfat, `${unde}: seara, pentru părinte`);
 
 const PILOT = ['corpul-meu', 'familia', 'toamna', 'apa', 'ferma', 'padurea', 'iarna', 'meserii', 'primavara', 'plantele', 'gazele', 'transport', 'cerul'];
@@ -97,8 +115,8 @@ test('🧼😊🚦 rutine, emoții, siguranță: complete, calme, cu jocul și s
   assert.ok(/de mana/.test(strada), 'pe stradă: de mână cu un adult');
 });
 
-test('📖 povești noi: 32 la 3 ani (250–450 de cuvinte), 32 la 4 ani (450–700), câte 2+ pe fiecare din cele 13 săptămâni ale pilotului', async () => {
-  for (const [f, varsta, min, max] of [['povesti-3-ani', 3, 250, 450], ['povesti-4-ani', 4, 450, 700]]) {
+test('📖 povești noi: 32 la 3 ani (250–450 de cuvinte), 32 la 4 ani (450–700), câte 2+ pe fiecare din cele 13 săptămâni ale pilotului, toate cu cartonașe', async () => {
+  for (const [f, varsta, min, max, carti] of [['povesti-3-ani', 3, 250, 450, 3], ['povesti-4-ani', 4, 450, 700, 4]]) {
     const POVESTI = [...(await imp(`${f}.mjs`)).POVESTI, ...(await imp(`${f}-2.mjs`)).POVESTI];
     assert.equal(POVESTI.length, 32, f);
     assert.equal(new Set(POVESTI.map((p) => p.id)).size, 32, `${f}: id-uri unice`);
@@ -109,12 +127,174 @@ test('📖 povești noi: 32 la 3 ani (250–450 de cuvinte), 32 la 4 ani (450–
       assert.ok(n >= min && n <= max, `${p.id}: ${n} cuvinte (${min}–${max})`);
       assert.ok(p.intrebari.length >= 1 && p.intrebari.length <= 2, `${p.id}: 1–2 întrebări`);
       p.intrebari.forEach((q, i) => intrebareBuna(q, `${p.id}#${i}`));
+      cartonaseBune(p, carti); // 🧩 adăugate pe 29.12.2026: „📖 Povestea săptămânii” merge tot anul
     }
     for (const s of PILOT) assert.ok(POVESTI.filter((p) => p.saptamana === s).length >= 2, `${f}: săptămâna ${s}`);
     const text = JSON.stringify(POVESTI);
     assert.ok(!SEDILA.test(text), f);
     assert.ok(!INTERZIS_COPIL.test(fara(text)), `${f}: cuvânt interzis: ${fara(text).match(INTERZIS_COPIL)?.[0]}`);
   }
+});
+
+// 📖 G1: săptămânile 14–36 au câte 5 povești pe vârstă (Flavian, 29.12.2026: „MAI MULTE, cel puțin 5”): seria 3 (una pe
+// vârstă, povestea de luni) și seriile 4 (14–25) și 5 (26–36), câte 4 pe vârstă. Aici sunt toate verificările lor
+// (au fost în test/p3a, p3b, p4a, p4b-povesti.test.js).
+const S4 = SAPT.slice(13, 25);
+const S5 = SAPT.slice(25);
+const SERII_G1 = [
+  // [fișier, vârsta, cuvinte min–max, cartonașe, săptămânile, povești pe săptămână, prefixul id-ului]
+  ['povesti-3-ani-3', 3, 250, 450, 3, [...S4, ...S5], 1, /^[a-z0-9-]+$/],
+  ['povesti-4-ani-3', 4, 450, 700, 4, [...S4, ...S5], 1, /^[a-z0-9-]+$/],
+  ['povesti-3-ani-4', 3, 250, 330, 3, S4, 4, /^p3s4-[a-z0-9-]+$/],
+  ['povesti-3-ani-5', 3, 250, 330, 3, S5, 4, /^p3s5-[a-z0-9-]+$/],
+  ['povesti-4-ani-4', 4, 450, 560, 4, S4, 4, /^p4s4-[a-z0-9-]+$/],
+  ['povesti-4-ani-5', 4, 450, 560, 4, S5, 4, /^p4s5-[a-z0-9-]+$/],
+];
+// cuvintele interzise în poveștile seriilor 4 și 5 (în plus față de INTERZIS_COPIL): foc, medicamente, răniri, accidente, „mâncat de lup”
+const INTERZIS_POVESTI = /\b(ucis\w*|moare|sangera\w*|ranit\w*|raneste|accident\w*|pastil\w*|medicament\w*|injectie|foc|focul|flacar\w*|incendiu|chibrit\w*|bricheta|mancat de lup|l-a mancat|i-a mancat)\b/;
+const RELIGIOS = /craciun|paste(le|lui)?\b|biseric|rugaciun|\bdumnezeu|\bingeri?\b|\bsfant|mos craciun/;
+// basmele populare repovestite: fiecare cel mult o dată pe vârstă (căsuța animalelor, napul / ridichea, mănușa, ...)
+const BASME = [/casut/, /\bnap|ridiche/, /manus/, /turtit/, /supa din piatra/, /vantul si soarele/];
+
+test('📖 G1: săptămânile 14–36 au câte 5 povești pe vârstă (seria 3 + seriile 4 și 5), toate cu cartonașe', async () => {
+  const { saptamani } = await imp('ideea-zilei-toate.mjs');
+  const S = await saptamani();
+  assert.deepEqual(S.slice(13).map((s) => s.id), [...S4, ...S5], 'săptămânile 14–36 din „Ideea zilei”');
+  const idei = new Map(S.map((s) => [s.id, s.zile.map((z) => z.idee)]));
+  const toatePovestile = [];
+  for (const [f, varsta, min, max, carti, saptamani14, pe, prefix] of SERII_G1) {
+    const { POVESTI } = await imp(`${f}.mjs`);
+    assert.deepEqual(POVESTI.map((p) => p.saptamana), saptamani14.flatMap((s) => Array(pe).fill(s)), `${f}: câte ${pe} pe săptămână, în ordinea anului`);
+    for (const p of POVESTI) {
+      assert.equal(p.varsta, varsta, p.id);
+      assert.ok(prefix.test(p.id) && p.titlu && EMOJI.test(p.emoji) && p.idee, `${p.id}: antetul`);
+      assert.ok(Array.isArray(p.text) && p.text.length >= 8 && p.text.every((t) => typeof t === 'string' && t.trim()), `${p.id}: textul, în paragrafe`);
+      const n = cuvinte(p.text.join(' '));
+      assert.ok(n >= min && n <= max, `${p.id}: ${n} cuvinte (${min}–${max})`);
+      assert.ok(p.intrebari.length >= 1 && p.intrebari.length <= 2, `${p.id}: 1–2 întrebări`);
+      p.intrebari.forEach((q, i) => intrebareBuna(q, `${p.id}#${i}`));
+      cartonaseBune(p, carti);
+      assert.ok(!p.text.join(' ').includes('"'), `${p.id}: ghilimele românești „…”`);
+      for (const t of p.text) assert.equal((t.match(/„/g) || []).length, (t.match(/”/g) || []).length, `${p.id}: ghilimele pereche în „${t.slice(0, 40)}…”`);
+      if (p.sursa) assert.match(p.sursa, /^(basm popular|fabulă veche) \(repovestit[ă]?\)$/, `${p.id}: de unde e povestea`);
+    }
+    if (f === 'povesti-3-ani-5') {
+      // la 3 ani: o formulă (3 cuvinte la rând) care revine de cel puțin 3 ori
+      for (const p of POVESTI) {
+        const w = fara(p.text.join(' ')).split(/[^a-z0-9-]+/).filter(Boolean);
+        const fraze = new Map();
+        for (let i = 0; i + 2 < w.length; i++) { const k = w.slice(i, i + 3).join(' '); fraze.set(k, (fraze.get(k) || 0) + 1); }
+        assert.ok([...fraze.values()].some((c) => c >= 3), `${p.id}: o formulă care revine de 3 ori`);
+      }
+    }
+    if (f === 'povesti-4-ani-4') for (const p of POVESTI) assert.ok(idei.get(p.saptamana).includes(p.idee), `${p.id}: ideea e una din ideile zilelor săptămânii`);
+    if (pe > 1) {
+      // în seriile noi, răspunsul bun nu stă mereu pe primul loc (acasă variantele nu se amestecă)
+      const corecte = POVESTI.flatMap((p) => p.intrebari.map((q) => q.corect));
+      assert.ok(corecte.filter((c) => c === 0).length < corecte.length * 0.7, `${f}: răspunsul bun e amestecat`);
+    }
+    const tot = fara(JSON.stringify(POVESTI));
+    assert.ok(!SEDILA.test(JSON.stringify(POVESTI)), `${f}: ș/ț cu virgulă`);
+    assert.ok(!INTERZIS_COPIL.test(tot), `${f}: cuvânt interzis: ${tot.match(INTERZIS_COPIL)?.[0]}`);
+    // seria 3 are o poveste de siguranță acasă („Prizele, aragazul și medicamentele nu se ating”); seriile noi nu
+    if (pe > 1) assert.ok(!INTERZIS_POVESTI.test(tot), `${f}: cuvânt interzis: ${tot.match(INTERZIS_POVESTI)?.[0]}`);
+    assert.ok(!RELIGIOS.test(tot), `${f}: fără sărbători religioase: ${tot.match(RELIGIOS)?.[0]}`);
+    assert.ok(!/\b(cnp|adresa ta|data nasterii|poza de bebelus)\b/.test(tot), `${f}: fără date personale`);
+    toatePovestile.push(...POVESTI);
+  }
+  // pe fiecare săptămână 14–36 și vârstă: 5 povești, cu titluri și imagini diferite, cel mult un basm repovestit
+  for (const s of [...S4, ...S5]) for (const v of [3, 4]) {
+    const l = toatePovestile.filter((p) => p.saptamana === s && p.varsta === v);
+    assert.equal(l.length, 5, `${s}/${v} ani: 5 povești`);
+    assert.equal(new Set(l.map((p) => p.emoji)).size, 5, `${s}/${v} ani: imagini diferite`);
+    assert.ok(l.filter((p) => p.sursa).length <= 1, `${s}/${v} ani: cel mult un basm repovestit`);
+  }
+  // fiecare basm popular, cel mult o dată pe vârstă, în tot anul
+  for (const v of [3, 4]) {
+    const basme = toatePovestile.filter((p) => p.sursa && p.varsta === v).map((p) => fara(p.titlu));
+    for (const b of BASME) assert.ok(basme.filter((t) => b.test(t)).length <= 1, `${v} ani: basmul ${b} o singură dată (${basme.join(', ')})`);
+  }
+  // id-uri și titluri unice în toate fișierele cu povești (toate seriile, 3 și 4 ani)
+  const fisiere = fs.readdirSync(DIR).filter((f) => /^povesti-[34]-ani.*\.mjs$/.test(f));
+  assert.equal(fisiere.length, 10, 'cinci serii la 3 ani și cinci la 4 ani');
+  const T0 = (await Promise.all(fisiere.map((f) => imp(f)))).flatMap((m) => m.POVESTI);
+  const dubla = (l) => l.filter((x, i) => l.indexOf(x) !== i);
+  assert.deepEqual(dubla(T0.map((p) => p.id)), [], 'id-uri unice în toate seriile');
+  assert.deepEqual(dubla(T0.map((p) => fara(p.titlu))), [], 'titluri unice în toate seriile');
+  // indexul: toate cele 36 de săptămâni, id-uri unice în toate seriile, povestea potrivită grupei
+  const { toate, aleSaptamanii, pentruGrupa, aZilei, zileleLui } = await imp('povesti-toate.mjs');
+  const T = await toate();
+  assert.equal(T.length, 32 + 32 + 46 + 4 * 46, `${T.length} povești`); // seriile 1–2, seria 3, seriile 4–5 (câte 4 × 23 × 2)
+  assert.deepEqual((await toate(3)).map((p) => p.id), T.filter((p) => p.varsta === 3).map((p) => p.id), 'doar cele de 3 ani (Împreună)');
+  assert.equal((await toate(4)).length, T.length / 2, 'doar cele de 4 ani');
+  assert.equal(new Set(T.map((p) => p.id)).size, T.length, 'id-uri unice în toate seriile');
+  assert.ok(T.every((p) => p.cartonase?.length === (p.varsta === 3 ? 3 : 4)), 'toate poveștile au cartonașe: 3 la 3 ani, 4 la 4 ani');
+  // pe fiecare săptămână: 2+ povești (oricâte pe vârstă); povestea zilei e a vârstei grupei și se ia pe rând, după zi
+  for (const s of SAPT) {
+    const l = await aleSaptamanii(s);
+    assert.ok(l.length >= 2 && l.some((p) => p.varsta === 3) && l.some((p) => p.varsta === 4), `săptămâna ${s}: 2+ povești, la 3 și la 4 ani`);
+    assert.deepEqual(l.map((p) => p.varsta), [...l.map((p) => p.varsta)].sort(), `săptămâna ${s}: întâi cele de 3 ani`);
+    for (const [nivel, v] of [['mica', 3], ['mijlocie', 4], ['mare', 4]]) {
+      const ale = l.filter((p) => p.varsta === v);
+      const pe5 = [1, 2, 3, 4, 5].map((zi) => pentruGrupa(l, nivel, zi));
+      assert.ok(pe5.every((p) => p.varsta === v), `${s}/${nivel}: povestea vârstei grupei`);
+      assert.equal(new Set(pe5).size, Math.min(5, ale.length), `${s}/${nivel}: zilele iau pe rând poveștile vârstei`);
+      assert.equal(pentruGrupa(l, nivel), pe5[0], `${s}/${nivel}: fără zi, luni`);
+      for (const p of ale) assert.ok(zileleLui(l, p).every((zi) => pentruGrupa(l, nivel, zi) === p), `${s}/${p.id}: zilele lui`);
+      if (ale.length <= 5) assert.ok(ale.every((p) => zileleLui(l, p).length >= 1), `${s}/${nivel}: fiecare poveste are o zi`);
+    }
+    if (S4.includes(s) || S5.includes(s)) {
+      // 14–36: 5 pe vârstă, câte una pe zi; luni, povestea din seria 3; marți–vineri, cele din seria 4 sau 5, în ordine
+      assert.equal(l.length, 10, `${s}: 5 + 5 povești`);
+      for (const [nivel, v] of [['mica', 3], ['mare', 4]]) {
+        const pe5 = [1, 2, 3, 4, 5].map((zi) => pentruGrupa(l, nivel, zi).id);
+        assert.ok(!/^p[34]s[45]-/.test(pe5[0]), `${s}/${nivel}: luni, povestea din seria 3 (${pe5[0]})`);
+        assert.ok(pe5.slice(1).every((id) => id.startsWith(`p${v}s${S4.includes(s) ? 4 : 5}-`)), `${s}/${nivel}: marți–vineri, cele noi`);
+      }
+    }
+  }
+  // doar fișierele săptămânii: 1–13 o serie, 14–25 seriile 3 și 4, 26–36 seriile 3 și 5
+  const { seriile } = await imp('povesti-toate.mjs');
+  assert.deepEqual([seriile('corpul-meu'), seriile('cerul'), seriile('la-gradinita'), seriile('culorile'), seriile('timpul'), seriile('scoala')],
+    [[''], ['-2'], ['-3', '-4'], ['-3', '-4'], ['-3', '-5'], ['-3', '-5']]);
+  // cu 5 povești pe vârstă (săptămânile 14–36, când vin seriile 4 și 5): fiecare zi are povestea ei; cu 7, se reiau
+  const fals = (v, n) => Array.from({ length: n }, (_, k) => ({ id: `p${v}-${k}`, varsta: v, cartonase: ['🅰️ A.', '🅱️ B.', '🆎 C.'] }));
+  const cinci = [...fals(3, 5), ...fals(4, 5), { id: 'fara', varsta: 3 }];
+  assert.deepEqual([1, 2, 3, 4, 5].map((zi) => pentruGrupa(cinci, 'mica', zi).id), ['p3-0', 'p3-1', 'p3-2', 'p3-3', 'p3-4']);
+  assert.deepEqual([1, 2, 3, 4, 5].map((zi) => aZilei(cinci, 4, zi).id), ['p4-0', 'p4-1', 'p4-2', 'p4-3', 'p4-4']);
+  assert.deepEqual(zileleLui(cinci, cinci[10]), [], 'fără cartonașe nu intră în rotație');
+  assert.deepEqual(zileleLui([...fals(3, 2)], fals(3, 2)[0]), [], 'altă poveste, nu cea din listă');
+  const doua = fals(3, 2);
+  assert.deepEqual(zileleLui(doua, doua[0]), [1, 3, 5]);
+  assert.deepEqual(zileleLui(doua, doua[1]), [2, 4]);
+  assert.equal(pentruGrupa(fals(4, 2), 'mica', 2).id, 'p4-1', 'vârsta fără povești: celelalte cu cartonașe');
+  assert.equal(pentruGrupa([{ id: 'x', varsta: 3 }], 'mica'), null);
+  // 🎲 Jocul grupei: poveștile săptămânii intră în joc (acum și în săptămânile 1–13), iar cartonașele se amestecă (3 la grupa mică)
+  const { jocul } = await imp('jocuri-grupa-toate.mjs');
+  for (const s of ['scoala', 'corpul-meu', 'toamna', 'cerul']) {
+    const j = await jocul(s);
+    assert.ok(j.povesti.length >= 2 && j.povesti.length === (await aleSaptamanii(s)).length, `${s}: toate poveștile săptămânii, cu cartonașe`);
+  }
+  assert.equal((await jocul('scoala')).povesti.length, 10, 'școala: 5 la 3 ani și 5 la 4 ani');
+  assert.equal((await jocul('casa')).povesti.length, 10, 'casa: 5 la 3 ani și 5 la 4 ani');
+  const { pregatesteNou } = await import(path.join(__dirname, '..', 'public', 'js', 'centru', 'joc-grupa-reguli.mjs'));
+  const p4 = (await aleSaptamanii('cresc')).find((p) => p.varsta === 4);
+  for (const [nivel, n] of [['mica', 3], ['mijlocie', 4], ['mare', 4]]) {
+    const q = pregatesteNou('ordoneaza', { intrebare: p4.titlu, pasi: p4.cartonase }, nivel);
+    assert.equal(q.pasi.length, n, nivel);
+    assert.deepEqual([...q.ordine].sort(), q.pasi.map((_, k) => k), `${nivel}: toate cartonașele, o dată`);
+    assert.ok(q.ordine.some((x, k) => x !== k), `${nivel}: amestecate`);
+  }
+  // legăturile: Împreună (acasă), programul săptămânii (portal), Jocul grupei, pagina părintelui
+  const citeste = (...f) => fs.readFileSync(path.join(__dirname, '..', 'public', 'js', ...f), 'utf8');
+  assert.ok(citeste('mici', 'impreuna.js').includes("import('./continut/povesti-toate.mjs')"), 'Împreună încarcă toate poveștile');
+  assert.ok(citeste('mici', 'impreuna.js').includes('m.toate(v)'), 'Împreună: doar poveștile vârstei copilului');
+  assert.ok(/import\('\.\/povesti-saptamanii\.js'\)/.test(citeste('centru', 'portal.js')), 'programul săptămânii are poveștile (încărcate la nevoie)');
+  assert.ok(citeste('centru', 'joc-grupa.js').includes('📖 Povestea săptămânii'), 'Jocul grupei are runda poveștii');
+  assert.ok(citeste('centru', 'joc-grupa.js').includes('pentruGrupa(povesti, st.nivel, ziua)'), 'Jocul grupei: povestea zilei, pe rând');
+  assert.ok(citeste('mici', 'impreuna.js').includes('c.aZilei(ale, v, zi)'), 'Împreună: aceeași poveste a zilei ca la grupă');
+  assert.ok(citeste('centru', 'povesti-saptamanii.js').includes('zileleLui(povesti, p)'), 'programul: ziua fiecărei povești');
+  assert.ok(citeste('centru', 'parinte.js').includes('povesti-toate.mjs'), 'părintele vede titlurile poveștilor săptămânii');
 });
 
 test('💡 activitățile educatoarei: 6 teme × (15 ADE pe 5 domenii + 8 ALA pe centre + 6 ADP), complete, fără coduri inventate', () => {

@@ -17,7 +17,6 @@ const FRAZE = [
   'Hai să facem o lecție! 📚',
   'Am terminat o lecție! ✅',
   'Sunt la o unitate nouă! 🗺️',
-  'Am urcat în ligă! 🏆',
   'Ești în formă! 🔥',
   'Te provoc săptămâna asta! ⚔️',
   'Hai că poți! 💪',

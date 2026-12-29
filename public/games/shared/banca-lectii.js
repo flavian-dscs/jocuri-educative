@@ -105,8 +105,8 @@
     return b;
   };
 
-  function nivelJoc() {
-    const n = W.JOCURI_MATERII && W.JOCURI_MATERII.config ? W.JOCURI_MATERII.config().nivel : 'normal';
+  function nivelJoc(subject) {
+    const n = W.JOCURI_MATERII && W.JOCURI_MATERII.config ? W.JOCURI_MATERII.config(subject).nivel : 'normal';
     return n === 'recapitulare' ? 'usor' : n === 'avansat' ? 'greu' : 'normal';
   }
 
@@ -137,7 +137,7 @@
     if (aici.length < leg.length) pregateste(leg.filter((id) => !banci.has(id)));
     if (!aici.length) return null;
     const id = aici[Math.floor(rng() * aici.length)];
-    return dinBanca(id, nivel || nivelJoc(), rng, subject || (index.lectii[id] || [])[1], topic);
+    return dinBanca(id, nivel || nivelJoc(subject || (index.lectii[id] || [])[1]), rng, subject || (index.lectii[id] || [])[1], topic);
   }
 
   /** Jocul liber al unei clase: câte un generator pe materie, din băncile aduse ale clasei. */
@@ -158,7 +158,7 @@
     },
     generate(grade, rng) {
       const ale = [...banci.keys()].filter((id) => index.lectii[id] && index.lectii[id][0] === grade && index.lectii[id][1] === subject);
-      return dinBanca(ale[Math.floor(rng() * ale.length)], nivelJoc(), rng, subject);
+      return dinBanca(ale[Math.floor(rng() * ale.length)], nivelJoc(subject), rng, subject);
     },
   }));
   if (W.JOCURI_MATERII && Array.isArray(W.JOCURI_MATERII.generators)) W.JOCURI_MATERII.generators.push(...generatoare);

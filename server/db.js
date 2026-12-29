@@ -977,6 +977,8 @@ COMMIT;`);
   db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_classes_zi ON classes(zi_code)');
   if (!coloane('classes').includes('diploma_model')) db.exec('ALTER TABLE classes ADD COLUMN diploma_model INTEGER NOT NULL DEFAULT 1');
   if (!coloane('classes').includes('rap_comparatie')) db.exec('ALTER TABLE classes ADD COLUMN rap_comparatie INTEGER NOT NULL DEFAULT 0');
+  // 🏆 clasamentul clasei (primii 10 după XP): oprit, până îl pornește învățătorul (Flavian, 29.12.2026)
+  if (!coloane('classes').includes('clasament')) db.exec('ALTER TABLE classes ADD COLUMN clasament INTEGER NOT NULL DEFAULT 0');
   if (!coloane('students').includes('zi_token')) db.exec('ALTER TABLE students ADD COLUMN zi_token TEXT');
   if (!coloane('students').includes('tinuta')) db.exec('ALTER TABLE students ADD COLUMN tinuta TEXT');
   for (const [c, def] of [['animal_ales', 'INTEGER'], ['ou_caldura', 'INTEGER NOT NULL DEFAULT 0'], ['hrana_zi', 'TEXT'], ['hrana_n', 'INTEGER NOT NULL DEFAULT 0']]) {

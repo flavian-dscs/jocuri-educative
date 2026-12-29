@@ -13,14 +13,17 @@ export const temaDe = (saptamana) => Object.keys(TEME).find((t) => TEME[t].inclu
 
 /**
  * Săptămâna cu titlul ei (din „Ideea zilei”), cele 5 zile de întrebări și jocurile noi:
- * `noi.zile[z]` = { ordoneaza, sorteaza, model } pentru fiecare zi, `noi.memorie` = perechile săptămânii.
+ * `noi.zile[z]` = { ordoneaza, sorteaza, model } pentru fiecare zi, `noi.memorie` = perechile săptămânii,
+ * `povesti` = poveștile săptămânii cu cartonașe (povesti-toate.mjs).
  */
 export async function jocul(saptamana) {
   const tema = temaDe(saptamana);
   if (!tema) return {};
-  const [{ JOCURI }, { NOI }, { saptamani }] = await Promise.all([import(`./jocuri-grupa-${tema}.mjs`), import(`./jocuri-grupa-noi-${tema}.mjs`), import('./ideea-zilei-toate.mjs')]);
+  const [{ JOCURI }, { NOI }, { saptamani }, povesti] = await Promise.all([import(`./jocuri-grupa-${tema}.mjs`), import(`./jocuri-grupa-noi-${tema}.mjs`), import('./ideea-zilei-toate.mjs'),
+    import('./povesti-toate.mjs').then((m) => m.aleSaptamanii(saptamana)).catch(() => [])]);
   const s = (await saptamani()).find((x) => x.id === saptamana) || {};
   const n = NOI[saptamana];
   const noi = n ? { zile: n.ordoneaza.map((_, z) => ({ ordoneaza: n.ordoneaza[z], sorteaza: n.sorteaza[z], model: n.model[z] && { piese: n.model[z] } })), memorie: n.memorie } : null;
-  return { titlu: s.titlu || saptamana, emoji: s.emoji || '🎲', zile: JOCURI[saptamana], noi };
+  // 📖 poveștile săptămânii care au cartonașe: runda „Povestea săptămânii” (educatoarea citește, grupa ordonează)
+  return { titlu: s.titlu || saptamana, emoji: s.emoji || '🎲', zile: JOCURI[saptamana], noi, povesti: povesti.filter((p) => p.cartonase?.length) };
 }

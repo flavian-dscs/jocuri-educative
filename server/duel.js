@@ -47,8 +47,9 @@ function domenii(clasa) {
   return ['amestec', ...lista].map((id) => ({ id, icon: numeLa(id, clasa)[0], nume: numeLa(id, clasa)[1] }));
 }
 
-/** Cele N întrebări ale duelului, generate din seed (aceleași pentru amândoi). */
-function intrebari(clasa, materie, seed, N = DUEL_N) {
+/** Cele N întrebări ale duelului, generate din seed (aceleași pentru amândoi).
+ * nivel (doar acasă, un singur copil; nivel-potrivit.js): materie → 'usor' | 'normal' | 'greu'; implicit Normal. */
+function intrebari(clasa, materie, seed, N = DUEL_N, nivel = null) {
   const { rng, amesteca } = require('./concurs');
   const r = rng(seed);
   const materii = materie === 'amestec' ? domenii(clasa).map((d) => d.id).filter((x) => x !== 'amestec') : [materie];
@@ -71,7 +72,7 @@ function intrebari(clasa, materie, seed, N = DUEL_N) {
     const l = lectii[Math.floor(r() * lectii.length)];
     let ex;
     try {
-      ex = C.L.exercitiu(C.L.gaseste(l.id), r);
+      ex = nivel ? require('./nivel-potrivit').exercitiu(C, l, r, nivel(l.subject)) : C.L.exercitiu(C.L.gaseste(l.id), r);
     } catch {
       continue;
     }
@@ -79,7 +80,7 @@ function intrebari(clasa, materie, seed, N = DUEL_N) {
     const cheie = `${ex.visual || ''}|${ex.prompt}`;
     if (vazute.has(cheie)) continue;
     vazute.add(cheie);
-    out.push({ prompt: String(ex.prompt), rostit: ex.rostit ? String(ex.rostit) : null, visual: ex.visual ? String(ex.visual) : null, choices: ex.choices.map(String), corect: ex.correctIndex, materie: l.subject });
+    out.push({ prompt: String(ex.prompt), rostit: ex.rostit ? String(ex.rostit) : null, visual: ex.visual ? String(ex.visual) : null, choices: ex.choices.map(String), corect: ex.correctIndex, materie: l.subject, ...(nivel ? { nivel: nivel(l.subject) } : {}) });
   }
   return out;
 }
@@ -130,17 +131,22 @@ function deAcasa(s, materie, n = 10) {
   const LJ = require('./lectie-joc');
   const lectie = LJ.focus(s);
   // după o lecție, primul domeniu e „Din lecția de azi” (și e ales singur, dacă nu s-a ales altul)
-  const dom = [...(lectie ? [{ id: 'lectie', icon: lectie.icon, nume: `Din lecția de azi: ${lectie.titlu}`, lectie: true }] : []), ...domenii(clasa)];
+  const PS = require('./pachete-sezon'); // 🗓️ runda de sezon (Mărțișorul, 1 Decembrie…), cât ține fereastra pachetului
+  const sezon = PS.domeniuAcasa(clasa);
+  const dom = [...(lectie ? [{ id: 'lectie', icon: lectie.icon, nume: `Din lecția de azi: ${lectie.titlu}`, lectie: true }] : []), ...(sezon ? [{ ...sezon, lectie: true }] : []), ...domenii(clasa)];
   const cate = Math.max(3, Math.min(15, n));
-  const curat = (x) => ({ prompt: x.prompt, rostit: x.rostit || undefined, visual: x.visual, choices: x.choices, corect: x.corect, sunet: x.sunet || undefined });
+  // materia și nivelul fiecărei întrebări: pentru 🎯 nivelul potrivit (nivel-potrivit.js), pe materie
+  const curat = (x) => ({ prompt: x.prompt, rostit: x.rostit || undefined, visual: x.visual, choices: x.choices, corect: x.corect, sunet: x.sunet || undefined, materie: x.lectie ? undefined : x.materie, nivel: x.nivel || undefined });
+  if (sezon && materie === 'sezon') return { clasa, domeniu: { id: 'sezon', icon: sezon.icon, nume: sezon.nume }, lectie, domenii: dom, intrebari: PS.intrebariAcasa(clasa, cate).map(curat) };
   if (lectie && (materie === 'lectie' || materie === 'auto' || !materie)) {
     const q = LJ.intrebari(s, cate);
     if (cate >= 5) LJ.dateInJocAcasa(s, q.length); // cele 3 de pe ecranul „Cu cine joci?” nu se joacă
-    return { clasa, domeniu: { id: 'lectie', icon: lectie.icon, nume: lectie.titlu }, lectie, comoara: LJ.stare(s).comoara, domenii: dom, intrebari: q.map(curat) };
+    return { clasa, domeniu: { id: 'lectie', icon: lectie.icon, nume: lectie.titlu }, lectie, comoara: LJ.stare(s).comoara, domenii: dom, intrebari: q.map((x) => curat({ ...x, lectie: true })) };
   }
   const m = dom.some((d) => d.id === materie && !d.lectie) ? materie : 'amestec';
-  const q = intrebari(clasa, m, crypto.randomInt(1, 2 ** 31), cate);
-  return { clasa, domeniu: { id: m, icon: numeLa(m, clasa)[0], nume: numeLa(m, clasa)[1] }, lectie, domenii: dom, intrebari: q.map(curat) };
+  const NP = require('./nivel-potrivit');
+  const q = intrebari(clasa, m, crypto.randomInt(1, 2 ** 31), cate, NP.pentru(s.id));
+  return { clasa, domeniu: { id: m, icon: numeLa(m, clasa)[0], nume: numeLa(m, clasa)[1] }, lectie, domenii: dom, intrebari: q.map(curat), nivel_potrivit: NP.pentruCopil(s.id) };
 }
 
 /** Ce primește telefonul ca să joace: enunțurile și variantele, fără răspunsurile corecte. */

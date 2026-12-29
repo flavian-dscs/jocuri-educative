@@ -161,7 +161,7 @@ prof.post('/classes/:id/homework', (req, res) => {
   if (test) {
     const C = require('../catalog').catalog();
     unitate = String(b.unitate || '');
-    const din = C.unitati.get(unitate);
+    const din = C.unitati.get(unitate) || require('../pachete-sezon').lectiiUnitate(unitate); // și 🗓️ pachetele de sezon
     if (!din || !unitate.startsWith(`${grade}|`)) throw new HttpError(400, 'Alegeți o unitate a clasei.');
     lessons.splice(0, lessons.length, ...din.filter((id) => !lessons.length || lessons.includes(id)));
   }
@@ -561,7 +561,8 @@ pub.get('/tema/:code', (req, res) => {
   // întrebările profesorilor din școală, pentru lecțiile / materiile temei
   const prof = all('SELECT * FROM questions WHERE org_id = ? AND active = 1 AND grade = ?', cls.org_id, h.grade)
     .map(rowOut)
-    .filter((q) => (t.lessons.length ? t.lessons.includes(q.lesson) : t.subjects.includes(q.subject)));
+    .filter((q) => (t.lessons.length ? t.lessons.includes(q.lesson) : t.subjects.includes(q.subject)))
+    .concat(require('../pachete-sezon').caProfesor(t.lessons, h.grade)); // 🗓️ pachetele de sezon alese ca lecții
   res.json({
     homework: { code: t.code, title: t.title, grade: t.grade, lessons: t.lessons, subjects: t.subjects, level: t.level, count: t.count, due_on: t.due_on, closed: t.closed || !licentaOk(h.org_id), kind: t.kind, show_answers: t.show_answers, feedback: t.feedback, options: t.options },
     class: { name: className(cls), school: one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name },

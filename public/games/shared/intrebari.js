@@ -52,7 +52,8 @@ function rostiri(ex){
   const out=[];const spune=(t,lang='ro-RO')=>{const v=vorbit(t);if(v)for(const p of propozitii(v))out.push([lang,p])};
   const strain=STRAINE[ex.subject];const limba=l=>(strain&&!l.some(c=>DIA.test(c))?strain:'ro-RO');
   const P=ex.potrivire;
-  if(P){spune(P.enunt);const lg=limba(P.perechi.map(x=>x[0]));P.perechi.forEach(p=>spune(p[0],lg))}
+  if(Array.isArray(ex.vorbire)){const lg=limba(ex.vorbire);ex.vorbire.forEach(t=>spune(t,lg))}
+  else if(P){spune(P.enunt);const lg=limba(P.perechi.map(x=>x[0]));P.perechi.forEach(p=>spune(p[0],lg))}
   else{if(ex.visual)spune(ex.visual);spune(ex.prompt);const lg=limba(ex.choices||[]);(ex.choices||[]).forEach(c=>spune(c,lg))}
   return out;
 }
