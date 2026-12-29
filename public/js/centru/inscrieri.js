@@ -9,7 +9,7 @@ let stare, B, app, t, pagina, card, nota, eroare, btn, link, dialog, mesaj, merg
 let deAratat = null; // mesajul de după o salvare, arătat pe pagina reîncărcată
 const filtru = { stare: '', program: '', nivel: '', luna: '' };
 const ETICHETA = { noua: 'rosu', contactata: 'galben', asteptare: 'galben', acceptata: 'verde', respinsa: '', retrasa: '' };
-const zi = (s) => { const [a, l, z] = String(s).slice(0, 10).split('-'); return `${Number(z)}.${l}.${a}`; };
+const zi = (s) => { const t = String(s); const [a, l, z] = (t.length > 10 ? new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(new Date(`${t.replace(' ', 'T')}Z`)) : t).slice(0, 10).split('-'); return `${Number(z)}.${l}.${a}`; }; // momentele din bază sunt în UTC: ziua României
 
 export async function inscrieriPagina(u) {
   if (u) ({ stare, B, app, t, pagina, card, nota, eroare, btn, link, dialog, mesaj, mergi, numeLuna } = u);
@@ -170,6 +170,7 @@ export async function inscrieriPagina(u) {
     const a = await api.get(`${baza}/afis`);
     const qr = h('div', { class: 'g-qr g-qr-mare' });
     qr.innerHTML = a.qr; // SVG făcut de server (qrcode), fără text de la utilizator
+    window.scrollTo(0, 0); // vederea de tipărit pornește de sus (butoanele ← Înapoi și 🖨️ Tipărește), nu de unde era pagina
     app.replaceChildren(h('div', { class: 'g-tipar' },
       h('div', { class: 'g-rand nu-tipari' }, btn('← Înapoi', () => inscrieriPagina(), 'alb'), btn('🖨️ Tipărește', () => print())),
       a.pornit ? null : h('p', { class: 'g-nota nu-tipari' }, 'Atenție: înscrierile sunt oprite. Porniți-le înainte să puneți afișul.'),

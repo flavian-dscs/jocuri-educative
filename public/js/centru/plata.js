@@ -234,6 +234,7 @@ function optionaleCard(r, { luna, poate, A }) {
 async function grupaOptional(c, luna) {
   const r = await api.get(`${B}/${stare.org.id}/cluburi/${c.id}/copii`);
   const x = r.club;
+  window.scrollTo(0, 0); // vederea de tipărit pornește de sus (butoanele ← Înapoi și 🖨️ Tipărește), nu de unde era pagina
   app.replaceChildren(h('main', { class: 'g-pagina g-tipar' },
     h('div', { class: 'g-rand nu-tipari' }, btn('← Înapoi', () => hranaPagina(luna), 'alb'), btn('🖨️ Tipărește', () => print())),
     card(`📚 ${x.nume}`,
@@ -346,6 +347,7 @@ const incasariReia = (luna) => hranaPagina(luna).catch((e) => pagina(card(null, 
 /** Biletele lunii, de tipărit și împărțit familiilor (după închiderea lunii). */
 function bileteHrana(r) {
   const s = r.setari;
+  window.scrollTo(0, 0); // vederea de tipărit pornește de sus (butoanele ← Înapoi și 🖨️ Tipărește), nu de unde era pagina
   app.replaceChildren(h('div', { class: 'g-tipar' },
     h('div', { class: 'g-rand nu-tipari' }, btn('← Înapoi', () => hranaPagina(r.luna), 'alb'), btn('🖨️ Tipărește', () => print())),
     h('div', { class: 'g-bilete' }, ...r.randuri.map((x) => h('div', { class: 'g-bilet' },

@@ -25,6 +25,10 @@ const ZILE = ['duminică', 'luni', 'marți', 'miercuri', 'joi', 'vineri', 'sâmb
 const LUNI = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
 const data = (zi) => { const d = new Date(`${zi}T12:00:00Z`); return `${ZILE[d.getUTCDay()]}, ${d.getUTCDate()} ${LUNI[d.getUTCMonth()]}`; };
 const scurt = (zi) => { const d = new Date(`${zi}T12:00:00Z`); return `${d.getUTCDate()}.${String(d.getUTCMonth() + 1).padStart(2, '0')}`; };
+// momentele din bază (created_at) sunt în UTC, scrise de SQLite ca „2026-12-29 01:27:47”: pe ecran, ziua și ora României
+const dinUtc = (s) => new Date(`${String(s).replace(' ', 'T')}Z`);
+const ziRo = (s) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(dinUtc(s));
+const oraRo = (s) => new Intl.DateTimeFormat('ro-RO', { timeZone: 'Europe/Bucharest', hour: '2-digit', minute: '2-digit', hour12: false }).format(dinUtc(s));
 const ziPlus = (zi, n) => { const d = new Date(`${zi}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 const numeCopil = (c) => `${c.prenume} ${c.nume || ''}`.trim();
 
@@ -264,9 +268,10 @@ async function baraDemo() {
   const curent = s.conturi.find((c) => c.id === s.eu);
   const mergiLa = async (url) => { try { if (window.caches) await caches.delete('je-api-v1'); } catch {} location.href = url; };
   const schimba = async (ev, id) => {
-    ev.currentTarget.disabled = true;
+    const b = ev.currentTarget; // după await, ev.currentTarget e null: butonul se ține de la început
+    b.disabled = true;
     try { mergiLa((await api.post(`${B}/demo/schimba`, { id })).url); }
-    catch (e) { alert(e.message); ev.currentTarget.disabled = false; }
+    catch (e) { alert(e.message); b.disabled = false; }
   };
   const panou = h('div', { class: 'demo-panou', hidden: '' },
     h('div', { class: 'demo-cap' }, h('b', {}, t('🎬 Grădinița demo')), h('small', {}, t('Alegeți contul în care arătați grădinița. Copiii și părinții sunt inventați.'))),
@@ -277,8 +282,9 @@ async function baraDemo() {
     h('div', { class: 'demo-jos' },
       h('button', { class: 'demo-actiune', type: 'button', onclick: async (ev) => {
         if (!confirm(t('Datele grădiniței demo se refac de la capăt. Ce s-a schimbat în timpul prezentării se pierde. Continuați?'))) return;
-        ev.currentTarget.disabled = true;
-        try { await api.post(`${B}/demo`); mergiLa(B); } catch (e) { alert(e.message); ev.currentTarget.disabled = false; }
+        const b = ev.currentTarget;
+        b.disabled = true;
+        try { await api.post(`${B}/demo`); mergiLa(B); } catch (e) { alert(e.message); b.disabled = false; }
       } }, '↻ Reîncarcă datele demo'),
       s.eu !== s.admin_id ? h('button', { class: 'demo-actiune demo-iesi', type: 'button', onclick: (ev) => schimba(ev, s.admin_id) }, 'Ieși din demo') : null));
   const buton = h('button', { class: 'demo-buton', type: 'button', 'aria-expanded': 'false', onclick: () => {
@@ -1191,6 +1197,7 @@ async function bilete(g) {
       h('span', { class: 'g-link-bilet' }, b.link),
       h('span', { class: 'g-mic' }, 'Scanați codul cu camera telefonului. Linkul e doar pentru familia copilului.'));
   }));
+  window.scrollTo(0, 0); // vederea de tipărit pornește de sus (butoanele ← Înapoi și 🖨️ Tipărește), nu de unde era pagina
   app.replaceChildren(h('div', { class: 'g-tipar' },
     h('div', { class: 'g-rand nu-tipari' }, btn('← Înapoi', () => grupaPagina(g.id, 'copii'), 'alb'), btn('🖨️ Tipărește', () => print())),
     tip));
@@ -1207,7 +1214,7 @@ async function filaAnunturi(loc, g) {
   pune(loc, 
     ['director', 'profesor', 'secretariat'].includes(stare.info.gradinita.role) ? card('📣 Anunț nou pentru părinții grupei', f, mLoc) : null,
     card('Anunțurile trimise', r.anunturi.length ? h('div', { class: 'g-lista' }, ...r.anunturi.map((a) => h('article', { class: 'g-anunt' },
-      h('div', { class: 'g-rand' }, h('b', {}, (a.important ? '⭐ ' : '') + a.titlu), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-mic' }, t(`${a.autor}${a.toata ? ' · toată grădinița' : ''} · ${scurt(a.created_at.slice(0, 10))}`))),
+      h('div', { class: 'g-rand' }, h('b', {}, (a.important ? '⭐ ' : '') + a.titlu), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-mic' }, t(`${a.autor}${a.toata ? ' · toată grădinița' : ''} · ${scurt(ziRo(a.created_at))}`))),
       h('p', { class: 'g-text' }, a.text),
       h('p', { class: 'g-mic' }, `👁 Citit de ${a.citite} din ${a.total} familii`),
       a.important && a.necitit.length ? h('details', {}, h('summary', {}, `Cine nu l-a citit (${a.necitit.length})`), h('p', { class: 'g-mic' }, a.necitit.join(', '))) : null,
@@ -1236,7 +1243,7 @@ async function filaCereri(loc, g) {
         c.de ? h('p', {}, perioada(c)) : null,
         MODULE.aviz && c.aviz ? h('p', { class: 'g-eticheta rosu' }, '🩺 Peste 3 zile: la revenire, cereți avizul epidemiologic de la medicul de familie.') : null,
         h('p', { class: 'g-text' }, c.text),
-        h('p', { class: 'g-mic' }, `${c.semnatura ? c.semnatura + ' · ' : ''}${scurt(c.created_at.slice(0, 10))} ${c.created_at.slice(11, 16)}`),
+        h('p', { class: 'g-mic' }, `${c.semnatura ? c.semnatura + ' · ' : ''}${scurt(ziRo(c.created_at))} ${oraRo(c.created_at)}`),
         raspuns,
         h('div', { class: 'g-rand' },
           c.stare === 'noua' ? btn('👁 Am văzut', () => salveaza('vazuta'), 'alb mic') : null,

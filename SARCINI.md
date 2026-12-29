@@ -510,6 +510,35 @@ Hotărâte de Flavian pe 26.12.2026 (făcute în v134, publicată pe 27.12.2026)
   cont păstrează toate jocurile cufărului deschise; doar copiii adăugați după încep treptat. Nivelurile din interiorul
   jocurilor (lecțiile de șah, cartierele Orașului etc.) se deschid după progres, ca înainte.
 
+### Testarea generală v138 – after-school (agent, 29.12.2026)
+Toate rolurile (administratorul platformei, administrator, recepție, animator, contabilitate), fiecare link din meniu și
+fiecare filă a grupelor la 390 px și 1280 px (ecranul mare al expediției la 1920×1080), pagina familiei `/after-school/p/…`,
+formularul public de înscriere și pagina stării. Fără erori în consolă, fără apeluri eșuate (doar 403 la paginile fără
+drept), fără depășire orizontală la 390 px, fără „grădiniță/educatoare”, fără ş/ţ cu sedilă, fără 🤖. Merg: sosire/plecare
+cu 🔐 codul de predare (cod greșit → avertisment și încercări rămase; cod bun → numele persoanei), tura (pe stradă,
+tipărire, „nu era la școală” cu telefoanele familiei), temele cu 📒 sugestia de la învățătoare, runda „După teme” (pasul la
+expediție), expediția (alegerea hărții, pași de mână cu limita de 2, ecranul mare, sărbătoarea), raportul de seară fără AI
+(propunerea din șablon), raportul lunii (trimis → „✓ Am citit” la familie → „👁️ Citit de familie”), încasările și plățile
+(recepția doar vede), opționalele cu „👥 Copiii înscriși”, acordurile, înscrierile (stări, ▲▼ cu motivul, acceptare în grupă,
+afișul QR, formularul cu validare, câmpul-capcană, cele 4 secunde, starea după cod), notificările și preferințele,
+persoanele și codurile de o zi, legătura cu școala.
+Reparate (v138):
+- [x] Ora cererilor de la familii (fila „✉️ Cereri”) era ora UTC (cu 2 ore în urmă); și ziua anunțurilor (portal și pagina
+  familiei) și a cererilor de înscriere: acum ora/ziua României.
+- [x] „✓ Da, leagă” (🏫 legătura cu școala, pagina familiei): apăsat fără bifa de acord, rămânea blocat (eroare JS în consolă) și
+  adăuga câte o eroare la fiecare apăsare. La fel butoanele barei demo după o eroare (`ev.currentTarget` după `await`).
+- [x] Vederile de tipărit (afișul QR, „👥 Copiii înscriși”, biletele, tabelul acordurilor, trusa de pornire) se deschideau
+  la jumătatea paginii, cu „← Înapoi” și „🖨️ Tipărește” ascunse sus: acum pornesc de sus.
+- [x] Pagina familiei: „lecții și jocuri pentru clasa lui” → „pentru clasa sa” (și la fete).
+Rămase (mărunte, nu opresc lansarea):
+- [ ] Paginile fără drept deschise după adresă (animator la `/after-school/incasari`) arată în tăcere prima pagină, cu adresa
+  neschimbată; la școală apare „🔒 Nu aveți acces”. De făcut la fel?
+- [ ] Datele demo de azi (sosiri 12–13, două plecări la 15:40, bifele turei) sunt scrise pentru toată ziua: o prezentare
+  dimineața arată sosiri „din viitor”, iar o plecare notată acum dă „Ora plecării este înaintea sosirii”.
+- [ ] 📒 Sugestia de la învățătoare rămâne la copil și după ce tema la materia ei e notată (nu se vede că a fost folosită).
+- [ ] Expediția: alegerea hărții scrie „37 de opriri” (cu pornirea), iar pe hartă „Oprirea 14 din 36”.
+- [ ] Zilele libere (25–26 decembrie, 1 decembrie) nu sunt trecute în after-school-ul demo: decembrie are 23 de zile de masă.
+
 ## 🗂️ De discutat ulterior (Flavian: „reține-le și le discutăm când te mai întreb ce mai e de făcut”)
 - [ ] **Discul serverului** (1 GB, 14 copii de siguranță zilnice): pe o bază de câteva sute de MB se umple. Variante: mai
   puține copii păstrate pe disc (de ex. 5, restul doar în copia externă) sau un disc mai mare (cost lunar Render). Cere
