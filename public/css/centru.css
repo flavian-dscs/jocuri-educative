@@ -400,3 +400,28 @@ ul.g-optionale li { border-bottom: 1px solid var(--g-linie); padding-bottom: 8px
 .g-tabel td .g-platit { display: grid; justify-items: start; gap: 4px; }
 @media (max-width: 600px) { .g-tabel td .g-platit { display: inline-flex; } }
 .g-tabel.g-strans th, .g-tabel.g-strans td { padding: 7px 5px; }
+
+/* 📝 înscrierile: formularul public, pagina stării și „📝 Înscrieri” din portal */
+.g-inscriere .g-pagina { max-width: 760px; }
+.g-campuri { border: 1px solid var(--g-linie); border-radius: 12px; padding: 10px 12px 12px; margin: 0; display: grid; gap: 10px; }
+.g-campuri legend { font-weight: 700; padding: 0 4px; }
+.g-capcana { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.g-acord { align-items: flex-start !important; }
+.g-acord input { margin-top: 3px; flex: none; }
+.g-cod-mare { font-size: 1.4rem; }
+.g-cerere > summary { cursor: pointer; list-style-position: outside; }
+.g-cerere > summary .g-mic { margin-top: 4px; }
+.g-cerere-date p { margin: 0 0 6px; }
+.g-citat { border-left: 3px solid var(--g-linie); padding-left: 10px; }
+.g-link-inscriere input { flex: 1 1 260px; min-width: 0; font-family: ui-monospace, monospace; font-size: .85rem; }
+.g-tabel .g-locuri-in { width: 90px; }
+.g-asteptare { margin: 0; padding-left: 1.4em; display: grid; gap: 8px; }
+.g-asteptare li { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.g-sageti { margin-left: auto; }
+.g-istoric ul { margin: 6px 0 0; padding-left: 1.2em; }
+.g-afis { display: grid; justify-items: center; gap: 10px; text-align: center; max-width: 640px; margin: 0 auto; }
+.g-afis h1 { font-size: 2.2rem; }
+.g-afis h2 { margin: 0; font-size: 1.5rem; }
+.g-qr-mare svg { width: 300px; height: 300px; }
+.g-rand-form select, .g-rand-form input:not([type=checkbox]):not([type=radio]) { width: 100%; min-width: 0; }
+@media (max-width: 600px) { .g-tabel td .g-locuri-in { width: 90px; display: inline-block; } }

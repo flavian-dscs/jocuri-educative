@@ -7,12 +7,14 @@
 // 💳 Încasările: prețurile celor trei programe, patru opționale (cu descrierea, orarul și cine le ține), programul și
 // opționalele copiilor, doi frați; luna trecută e închisă, cu plăți inventate: plătite, parțial și neplătite.
 // 🔐 Fiecare persoană de pe listă are codul ei de predare (îl vede doar pagina familiei).
+// 📝 Înscrierile online sunt pornite: 6 cereri inventate în stări diferite, două pe lista de așteptare, locurile grupelor.
 const crypto = require('node:crypto');
-const { one, run } = require('./db');
+const { one, all, run } = require('./db');
 const G = require('./gradinita');
 const A = require('./after-school'); // tabelele sosirii, plecării și temelor
 const S = require('./gradinita-seara'); // raportul de seară (același ca la grădiniță, cu temele)
 const H = require('./gradinita-hrana'); // 💳 încasările: prețurile, opționalele, programul copiilor
+const I = require('./inscrieri'); // 📝 înscrierile online: pornite, 6 cereri, lista de așteptare
 const { hashPassword } = require('./auth');
 
 const NUME_ORG = 'After-school demo „Ghiozdanul vesel”';
@@ -158,6 +160,8 @@ function refa(admin) {
       run('INSERT INTO gr_meniu (org_id, zi, masa, fel, alergeni) VALUES (?, ?, ?, ?, ?)', org.id, zi, 'gustare_dupa', m[2], m[3]);
     });
   }
+  const grupeIds = all('SELECT id FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY id', org.id).map((x) => x.id);
+  I.demo(org, grupeIds, toti[toti.length - 1]);
   return { id: org.id, name: org.name };
 }
 

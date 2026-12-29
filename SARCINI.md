@@ -111,6 +111,23 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     atingere, „Câți suntem azi?” (doar numărul din prezență, ca 🙂 de numărat), emoția grupei (nu se salvează), ideea
     zilei cu „Arată copiilor” și „Jocul grupei” (`public/js/centru/dimineata.js`). Simbolurile alese de copii pentru
     „Cine e azi la grădiniță?” (din analiză) rămân pentru mai târziu: acum doar numărul, fără nume.
+  - [x] **📝 Înscrieri online și lista de așteptare** (A6; after-school și grădinița privată, nu grădinița de stat: acolo e
+    SIIIR) (`server/inscrieri.js`, `public/js/centru/inscriere.js` formularul public, `public/js/centru/inscrieri.js` pagina din
+    portal, `test/inscrieri.test.js`). Decizii luate de mine, de confirmat:
+    - Păstrarea: cererile **acceptate, respinse și retrase** se șterg singure la 6 luni de la închidere (am pus și acceptatele:
+      copilul e deja în grupă, cererea cu telefonul părintelui nu mai trebuie). Cele deschise (nouă, contactată, pe listă) rămân
+      cât sunt deschise. Scris și în pagina de confidențialitate (centrul = operator, noi = împuternicit).
+    - Setările (pornit, descrierea, locurile, linkul nou) și ordinea listei de așteptare: doar directorul (administratorul);
+      cererile le lucrează și secretariatul (recepția). Educatoarele/animatorii și contabilitatea nu le văd.
+    - Lista de așteptare e în ordinea trimiterii cererii (și pentru cine revine pe listă); mutarea cere motiv (istoric + jurnal).
+      Familia nu vede locul pe listă (cerința: doar starea și mesajul centrului).
+    - Locurile: pe grupă (coloana `gr_grupe.locuri`) și pe program (în setări); o grupă plină refuză „✓ Acceptă” (mesaj clar).
+    - Formularul arată doar programele cu preț (din plata lunii); fără prețuri: toate (la grădiniță, programele grupelor).
+      Opționalele sunt doar informație (nu se aleg pe formular). Un CNP scris în mesaj e refuzat.
+    - Spam: câmp-capcană, jeton semnat cu ora deschiderii (min. 4 secunde; cheia în `config`), 5 cereri bune/oră/IP, 60/zi/centru,
+      30 de căutări ale stării la 10 minute/IP. Totul în memorie, fără servicii din afară.
+    - Rămase pentru mai târziu: email/notificare către centru la o cerere nouă și către familie la schimbarea stării (după X1);
+      reînscrierea pentru anul următor; ștergerea automată a cererilor rămase pe listă foarte mult timp (de hotărât un termen).
 - [x] **🎪 Joacă la Acasă 3–6 ani** (din analiza pieței, propunerile #4–#9, v138): 7 jocuri originale fără voce nouă: puzzle
   (și din pictura copilului), umbre, perechi cu sunet, orchestra cu „ecoul”, Mișcă-te ca…, Statuile (🖥️ pe proiector), Misiuni
   prin casă (timpul de căutat nu intră în minute). Hotărâri mele, de confirmat: o singură căsuță nouă (🎪) în loc de 7 pe ecranul
