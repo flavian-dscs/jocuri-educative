@@ -707,6 +707,28 @@ Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.
   lecția lui, deși în Șahul mic jocul e deschis de la început; pastila cu timpul pe zi rămâne vizibilă în Șahul mic
   (e limita părintelui, nu un ceas de joc).
 
+### M1 + M4. 🎪 Joacă mai bogat și ▶ drumul zilei variat (v139)
+- [x] 🧩 Puzzle-ul care sună: 15 → 60 de poze, toate cu sunet adevărat (Muzeul: animale, 14 dinozauri, invenții, satul,
+  plante, roci, Stația Spațială; scene desenate în cod: pădurea, casa, norii, vântul, scena cu instrumente). Fără poze noi.
+- [x] 🌑 Umbra cui e?: 3 → 10 grupe (ferma, pădurea, departe, gâze, fructe și legume, jucării, vehicule, cerul, acasă,
+  flori și copaci), câte cel puțin 4, toate numele înregistrate.
+- [x] 🃏 Perechi cu sunet: 14 → 40 (animale, instrumente, vremea, ceasul, cucul, invențiile și satul din Muzeu, 4 dinozauri);
+  la „Poza și sunetul ei” nu apar doi dinozauri deodată.
+- [x] 🥁 Orchestra: **🎼 Cântece de urmat**, 10 cântece ritmate inventate de noi (bulinele cu desenul instrumentului, copilul
+  le cântă în ritmul lui, la final își aude cântecul întreg); 2 măsuri la 3–4 ani, 3 la 5, 4 la 6.
+- [x] 🔍 Misiuni prin casă: 23 → 60. Toate cele 37 noi se spun cu cuvinte deja înregistrate de Kooli (culori, lucruri,
+  haine, locuri din casă, „mic / tare / lung / ușor”, numere, mișcări), deci **nu e nevoie de înregistrări noi**
+  (nu a mai trebuit lista de misiuni „în așteptarea vocii”).
+- [x] ▶ Drumul zilei: 6 trasee de câte 4 pași, rotite după zi (aceeași zi, același drum pentru frați și pe orice dispozitiv),
+  fiecare cu o poveste, un joc din 🎪 și o construcție din 🧱 (`public/js/mici/drum-date.mjs`); la final ➡️ „Mai departe”.
+  Cu copilul legat de grădiniță, activitățile temei săptămânii (ca în „Azi la grădiniță”) iau locul pașilor de același fel.
+  În setări, rândul „Drumul de azi”. Manualul: articolul nou `familie-mici-drum`, plus `familie-mici-joaca`, `-atelier`, `-gradinita`.
+- [ ] Numele dinozaurilor nu au voce (la puzzle și perechi se aude doar sunetul): de înregistrat când vin creditele.
+- [ ] Planșele din Atelier (`games/shared/planse`) nu au sunet, așa că nu au intrat în puzzle-ul „care sună”; se pot adăuga
+  dacă acceptăm poze fără sunet (doar cu numele rostit).
+- [ ] **De hotărât (Flavian)**: cele 6 trasee și ordinea lor (propunerea noastră); drumul rămâne de 4 pași (cât încap în
+  10 minute); unde a ajuns copilul pe drum se ține pe dispozitiv (pe alt telefon, drumul e același, dar pornește de la început).
+
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
 Hotărâte de Flavian pe 26.12.2026 (făcute în v134, publicată pe 27.12.2026):
