@@ -19,6 +19,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - Numele: „🔧 Piese de construit” (fără numele sau sigla unei mărci: nu avem dreptul să le folosim).
 - ✅ Făcute în v140 (nepublicată): 8 niveluri × 12 fișe (`public/js/piese/fise/`), atelierul 3D (`public/js/piese/atelier.mjs`), fișa de tipărit, pagina adultului (grădiniță/after-school/școală), ecranul copilului acasă cu bănuți (3 pe fișă, max 4/zi, `server/piese.js`), cei mici în „Construim”, clubul after-school „🔧 Atelierul de construit” (8 ședințe). Test: `test/piese.test.js`. Manual: familie-piese, gradinita-piese, after-school-piese, clasa-piese.
 - De văzut mai târziu: voce înregistrată pentru Kooli la cei mici (pașii), când avem credite; mai multe fișe pe nivel, dacă le folosesc copiii.
+- De verificat de un învățător: legăturile fișelor cu programa (scrise de noi, necomparate cu documentele oficiale), mai ales unghiul drept (a III-a, elicopterul), planul înclinat (a II-a, rampa) și pârghia (a IV-a, balansoarul).
 
 ## 🧪 Testarea v139 buton cu buton + analiza pieței (29.12.2026)
 - [ ] Zece testeri (A tabla, B clasa, C conducerea, D familie părinte, E familie copil, F acasă 3–6, G grădinița de stat,

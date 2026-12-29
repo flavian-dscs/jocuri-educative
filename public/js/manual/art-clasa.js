@@ -702,7 +702,7 @@ export default [
     ],
     note: [
       'Nu se salvează nimic despre elevi și nu se dau note.',
-      'Întrebările fișelor merg pe programă: numărat și comparat (CP), adunare și scădere (clasa I), înmulțire și simetrie (clasa a II-a), fracții și perimetru (clasa a III-a), arii, volume și proporții (clasa a IV-a).',
+      'Întrebările fișelor merg pe programă: numărat și comparat (CP), adunare și scădere (clasa I), înmulțire și simetrie (clasa a II-a), fracții și perimetru (clasa a III-a), arii, volume și scara unei hărți (clasa a IV-a).',
       'Acasă, elevii găsesc aceleași fișe la jocuri, cu abonamentul de familie.',
     ],
   },
