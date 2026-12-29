@@ -19,6 +19,7 @@ const LUNI = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iul
 const data = (zi) => { const d = new Date(`${zi}T12:00:00Z`); return `${ZILE[d.getUTCDay()]}, ${d.getUTCDate()} ${LUNI[d.getUTCMonth()]}`; };
 const scurt = (zi) => { const d = new Date(`${zi}T12:00:00Z`); return `${d.getUTCDate()} ${LUNI[d.getUTCMonth()]}`; };
 const azi = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(new Date());
+const ziRo = (s) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(new Date(`${String(s).replace(' ', 'T')}Z`)); // created_at e în UTC
 const card = (titlu, ...c) => h('section', { class: 'g-card' }, titlu ? h('h2', {}, titlu) : null, ...c.filter(Boolean));
 /** Cardul cu un id, ca notificările să ducă la el (#azi, #seara, #anunturi, #cereri, #plata). */
 const cuId = (id, el) => { if (el) el.id = id; return el; };
@@ -144,7 +145,7 @@ function expeditie(d) {
 function anunturi(d, cod, necitite, reia) {
   return card(`📣 Anunțuri${necitite ? ` (${necitite} ${necitite === 1 ? 'nou' : 'noi'})` : ''}`,
     d.anunturi.length ? h('div', { class: 'g-lista' }, ...d.anunturi.map((a) => h('article', { class: `g-anunt ${a.citit ? '' : 'nou'}` },
-      h('div', { class: 'g-rand' }, h('b', {}, (a.important ? '⭐ ' : '') + a.titlu), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-mic' }, tx(`${a.autor}${a.toata ? ' · toată grădinița' : ''} · ${scurt(a.created_at.slice(0, 10))}`))),
+      h('div', { class: 'g-rand' }, h('b', {}, (a.important ? '⭐ ' : '') + a.titlu), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-mic' }, tx(`${a.autor}${a.toata ? ' · toată grădinița' : ''} · ${scurt(ziRo(a.created_at))}`))),
       h('p', { class: 'g-text' }, a.text),
       a.citit ? h('span', { class: 'g-mic' }, '✓ Citit') : h('button', { class: 'g-btn mic', type: 'button', onclick: async (e) => { e.target.disabled = true; await api.post(`${B}/p/${encodeURIComponent(cod)}/citit/${a.id}`).catch(() => {}); reia(); } }, '✓ Am citit')))) : h('p', { class: 'g-muted' }, 'Niciun anunț încă.'));
 }
@@ -291,7 +292,7 @@ function acasa(d) {
   const a = d.acasa;
   if (!a) return null;
   return card('📲 Și acasă, în aplicația sKOOLplay',
-    h('p', {}, `Aplicația pentru familii este gratuită. Raportul de seară și anunțurile vin și pe telefon, iar ${d.copil.prenume} are lecții și jocuri pentru clasa lui, de făcut acasă.`),
+    h('p', {}, `Aplicația pentru familii este gratuită. Raportul de seară și anunțurile vin și pe telefon, iar ${d.copil.prenume} are lecții și jocuri pentru clasa sa, de făcut acasă.`),
     h('p', {}, 'Codul after-school-ului: ', h('b', { class: 'g-cod' }, a.cod), a.demo ? ' (centru demo: codul arată doar cum funcționează)' : ` · ${a.zile} de zile de Premium, o singură dată pe familie, fără card.`),
     h('a', { class: 'g-btn', href: a.link }, '📲 Deschide aplicația pentru familii'),
     h('p', { class: 'g-mic' }, 'Linkul leagă copilul de contul dumneavoastră și pune codul singur. Animatorul nu vede nimic din ce face copilul acasă.'));

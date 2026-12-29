@@ -57,13 +57,15 @@ function scoala(d, B, reia) {
     try {
       const { elev } = (await api.post(`${B}/scoala`, { link: link.value, doar_verifica: true }));
       const acord = h('input', { type: 'checkbox' });
+      const err = h('div', { 'aria-live': 'polite' }); // o singură eroare, nu una nouă la fiecare apăsare
       loc.replaceChildren(h('div', { class: 'g-nota' },
         h('p', {}, 'Linkul este al elevului ', h('b', {}, `${elev.prenume} ${elev.initiala ? `${elev.initiala}.` : ''}`.trim()), `${elev.clasa ? `, ${elev.clasa}` : ''}${elev.scoala ? `, ${elev.scoala}` : ''}.`),
         h('label', { class: 'g-bifa' }, acord, ' Sunt de acord ca after-school-ul să vadă titlurile temelor date prin sKOOLplay, lecțiile și termenul (nu notele, rezultatele sau mesajele).'),
         h('div', { class: 'g-rand' }, h('button', { class: 'g-btn', type: 'button', onclick: async (ev) => {
-          ev.currentTarget.disabled = true;
-          try { await api.post(`${B}/scoala`, { link: link.value, acord: acord.checked }); reia(); } catch (ex) { loc.append(eroare(ex.message)); ev.currentTarget.disabled = false; }
-        } }, '✓ Da, leagă'), h('button', { class: 'g-btn alb', type: 'button', onclick: () => loc.replaceChildren() }, 'Renunță'))));
+          const b = ev.currentTarget; // după await, ev.currentTarget e null: butonul se ține de la început
+          b.disabled = true;
+          try { await api.post(`${B}/scoala`, { link: link.value, acord: acord.checked }); reia(); } catch (ex) { err.replaceChildren(eroare(ex.message)); b.disabled = false; }
+        } }, '✓ Da, leagă'), h('button', { class: 'g-btn alb', type: 'button', onclick: () => loc.replaceChildren() }, 'Renunță')), err));
     } catch (ex) { loc.replaceChildren(eroare(ex.message)); }
   };
   return card('🏫 Temele de la învățătoare (dacă școala folosește sKOOLplay)',

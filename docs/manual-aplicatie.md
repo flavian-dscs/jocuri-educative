@@ -440,6 +440,12 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   mai primește copii). Cererile acceptate, respinse sau retrase se șterg singure după 6 luni. Nu există la grădinița de
   stat (acolo înscrierea e prin SIIIR). After-school-ul demo are înscrierile pornite, 6 cereri și lista de așteptare
   (articolele `after-school-inscrieri`, `after-school-inscriere-familie`, `gradinita-inscrieri`, `gradinita-inscriere-familie`).
+- **🧪 Testarea generală v138 a after-school-ului** (toate rolurile, pagina familiei, formularul de înscriere). Reparate:
+  ora cererilor de la familii (fila „✉️ Cereri”) și ziua anunțurilor și a cererilor de înscriere se arată acum în ora
+  României (înainte, ora UTC: cu 2 ore mai devreme); vederile de tipărit (afișul cu codul QR, „👥 Copiii înscriși” la un
+  opțional, biletele, tabelul acordurilor, trusa de pornire) se deschid de sus, cu **← Înapoi** și **🖨️ Tipărește** la vedere;
+  pe pagina familiei, **✓ Da, leagă** (🏫 legătura cu școala) se poate apăsa din nou după ce bifați acordul (rămânea blocat)
+  și arată o singură eroare; butoanele barei demo nu mai rămân blocate după o eroare; „lecții și jocuri pentru clasa sa”.
 
 ### v137 (publicată pe 28.12.2026)
 - **🧸 Portalul grădiniței arată ca platforma școlii** (cerut de Flavian pe 28.12: „același UI UX și într-o parte și în

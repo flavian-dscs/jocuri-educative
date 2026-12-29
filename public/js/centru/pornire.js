@@ -66,6 +66,7 @@ export async function scrisoarePagina(u) {
   const privat = !!stare.info.gradinita.privat;
   const azi = new Date().toLocaleDateString('ro-RO', { timeZone: 'Europe/Bucharest', day: 'numeric', month: 'long', year: 'numeric' });
   const li = (x) => h('li', {}, x);
+  window.scrollTo(0, 0); // vederea de tipărit pornește de sus (butoanele ← Înapoi și 🖨️ Tipărește), nu de unde era pagina
   app.replaceChildren(h('div', { class: 'g-tipar' },
     h('div', { class: 'g-rand nu-tipari' }, btn('← Înapoi', () => mergi(`${B}/pornire`), 'alb'), btn('🖨️ Tipărește', () => print())),
     h('article', { class: 'g-scrisoare' },
