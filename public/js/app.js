@@ -617,7 +617,7 @@ function layout(main, path, routeOrgId) {
   const role = u.is_superadmin && !org ? 'superadmin' : org?.role;
   const orgS = structura && (state.orgs.find((o) => o.id === structura.scoala) || gradinitaBirou(structura.scoala));
   const grMeniu = gr || (structura && (orgS || u.is_superadmin)
-    ? { id: structura.scoala, gid: structura.gid, name: structura.nume, role: orgS?.role || 'director', structura: structura.scoala !== structura.gid, privat: structura.privat }
+    ? { id: structura.scoala, gid: structura.gid, name: structura.nume, role: orgS?.role || 'director', structura: structura.scoala !== structura.gid, privat: structura.privat, doarPontaj: !!orgS?.doarPontaj }
     : null);
   if (grMeniu) sections.push(meniuBirouGradinita(grMeniu, navLink, grup));
   else if (orgId && (org || (u.is_superadmin && routeOrgId))) {
@@ -739,13 +739,17 @@ function meniuBirouGradinita(g, navLink, grup) {
     // același meniu ca în portalul grădiniței (Flavian, 28.12): paginile portalului se deschid acolo, cu grădinița aleasă (?org=)
     ...[
       ['', '🏠', 'Prima pagină', true],
+      ['/pornire', '🚀', 'Trusa de pornire', g.role === 'director'],
       ['/meniu', '🍽️', 'Meniul săptămânii', true],
       ['/saptamani', '📅', 'Programul pe tot anul', true],
       ['/idei', '💡', 'Idei de activități', true],
       ['/grupe', '🧩', 'Grupele și educatoarele', sec],
+      ['/acorduri', '✍️', 'Acordurile părinților', sec || g.role === 'profesor'],
+      ['/inscrieri', '📝', 'Înscrieri', sec && g.privat],
       ['/personal', '👥', 'Personalul', g.role === 'director'],
       ['/portii', '🍲', 'Porțiile pentru mâine', hrana],
       ['/hrana', '💰', g.privat ? 'Situația lunară de plată' : 'Hrana pe lună', hrana],
+      ['/stimulent', '💶', 'Stimulentul și „Masă sănătoasă”', hrana && !g.privat],
     ].filter((x) => x[3]).map(([cale, ico, text]) => h('a', { href: `/gradinita${cale}?org=${g.gid || g.id}`, title: text, class: 'nav-link' }, h('span', { class: 'ico' }, ico), h('span', { class: 'nav-text' }, text))),
     g.privat ? navLink(`${base}/pontaj`, '⏱️', g.role === 'profesor' ? 'Pontajul meu' : 'Pontajul') : null,
     g.privat ? null : grup('birou', '🗂️', g.structura ? 'Biroul școlii coordonatoare' : 'Biroul grădiniței', [

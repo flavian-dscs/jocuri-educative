@@ -440,6 +440,13 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   mai primește copii). Cererile acceptate, respinse sau retrase se șterg singure după 6 luni. Nu există la grădinița de
   stat (acolo înscrierea e prin SIIIR). After-school-ul demo are înscrierile pornite, 6 cereri și lista de așteptare
   (articolele `after-school-inscrieri`, `after-school-inscriere-familie`, `gradinita-inscrieri`, `gradinita-inscriere-familie`).
+- **🧪 Testarea generală v138 – grădinița** (de stat și privată, toate rolurile, pagina părintelui): pe paginile biroului
+  și la „👤 Contul meu”, deschise din grădiniță, meniul grădiniței are acum și **🚀 Trusa de pornire**, **✍️ Acordurile
+  părinților**, **📝 Înscrieri** (privata) și **💶 Stimulentul și „Masă sănătoasă”** (de stat), ca în portal; educatoarele
+  grădiniței-structură văd la „Contul meu” doar pontajul de la școala coordonatoare (nu și „Plata cu ora” a grădiniței).
+  Ora și ziua cererilor părinților, a anunțurilor și a cererilor de înscriere sunt cele ale României (înainte, ora UTC:
+  o cerere de la 7:30 apărea la 5:30). La importul din Excel: „Am găsit un CNP” (nu „1 CNP-uri”). În programul săptămânii,
+  lângă „🎲 Jocul grupei”: „întrebări, ordonează, sortează, continuă modelul” (nu „8 întrebări”).
 
 ### v137 (publicată pe 28.12.2026)
 - **🧸 Portalul grădiniței arată ca platforma școlii** (cerut de Flavian pe 28.12: „același UI UX și într-o parte și în
