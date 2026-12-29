@@ -1343,6 +1343,7 @@ router.post('/copii/:id/sah/colectie', (req, res) => res.json(Sah.colectie(copil
 router.post('/copii/:id/sah/problema', (req, res) => res.json(Sah.rezolva(copilul(req), req.body || {})));
 router.post('/copii/:id/sah/indiciu', (req, res) => res.json(Sah.indiciu(copilul(req), req.body || {})));
 router.post('/copii/:id/sah/partida', (req, res) => res.json(Sah.partida(copilul(req), req.body || {})));
+router.post('/copii/:id/sah/mic', (req, res) => res.json(Sah.mic(copilul(req), req.body || {})));
 // ♟️ șah cu prietenii: live sau pe rând, doar cu reacții din listă
 const SP = require('../sah-prieteni');
 router.get('/copii/:id/sah/prieteni', (req, res) => res.json(SP.pentruCopil(copilul(req))));

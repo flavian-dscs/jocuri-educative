@@ -588,6 +588,20 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
   implicit în anul grupei (de ex. Mărțișorul după săptămâna 21) sunt propunerea noastră; pachetele stau la „Tradiții
   românești” (nu ca materie nouă); testele de unitate nu iau întrebări din pachete.
 
+### F4. Șah: centurile 6–8, ~1.200 de probleme, șahul mic (v139)
+- [x] Trei centuri noi în Școala de șah (lecții de citit, cu tabla interactivă, fără voce): 🥋 mov, Tactici (țintuirea,
+  frigarea, atacul dublu, piesa neapărată), 🥋 maro, Mat în 2 (3 lecții), 🥋 neagră, Finaluri (regina, turnul, pătratul).
+  La CP–I, notă pentru părinte să citească lecția cu voce tare. ID-urile vechi de lecții și probleme nu s-au schimbat.
+- [x] Problemele zilei: 450 → 1.200 (3 niveluri noi × 250: Tactici, Mat în 2, Finaluri), generate și verificate de
+  `scripts/sah-probleme.mjs` cu `public/js/sah-tactici.mjs` (legalitate, rezolvare unică, mat după orice apărare).
+- [x] „🐣 Șahul mic” (5–7 ani): Războiul pionilor și șahul pe tabla de 6×6, cu Kooli, cu Poni sau cu familia; fără ceas de
+  joc, fără clasament; mutările rejucate pe server; bănuții din limita zilnică a Războiului pionilor.
+- [ ] Vocea lui Poni și Kooli pentru lecțiile treptelor 6–8 (când vin creditele); până atunci, citește copilul sau părintele.
+- [ ] **De hotărât (Flavian)**: numele și culorile centurilor (mov, maro, neagră); nivelurile de probleme 6–8 se deschid cu
+  centura mov/maro/neagră (nu toate după albastră); butonul vechi „Războiul pionilor” din Școala de șah rămâne legat de
+  lecția lui, deși în Șahul mic jocul e deschis de la început; pastila cu timpul pe zi rămâne vizibilă în Șahul mic
+  (e limita părintelui, nu un ceas de joc).
+
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
 Hotărâte de Flavian pe 26.12.2026 (făcute în v134, publicată pe 27.12.2026):

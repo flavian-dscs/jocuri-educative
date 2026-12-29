@@ -241,6 +241,14 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ### v139 (nepublicată încă)
 - (în lucru: primele 10 propuneri din `docs/analiza-piata/continut-jocuri-2027.md`)
+- **♟️ Școala de șah: centurile 6–8, 1.200 de probleme și 🐣 Șahul mic** (F4, acasă): trei trepte noi, „📖 de citit”
+  (fără voce; la CP și clasa I, o notă pentru părinte să citească cu voce tare): 🥋 mov, Tactici (țintuirea, frigarea, atacul
+  dublu, piesa neapărată), 🥋 maro, Mat în 2 (prima mutare, apărarea negrului pe tablă, apoi matul) și 🥋 neagră, Finaluri
+  (regina/turnul cu regele contra regelui, pionul care aleargă și regula pătratului). Problemele zilei: de la 450 la 1.200, pe
+  8 niveluri (noile niveluri 6–8 se deschid cu centurile mov, maro, neagră), fiecare verificată de scriptul
+  `scripts/sah-probleme.mjs` (o singură rezolvare; la mat în 2, mat după orice apărare). „🐣 Șahul mic” (5–7 ani, buton mare
+  la CP–I): Războiul pionilor și șahul pe tabla de 6×6, cu Kooli, cu Poni sau cu familia pe același telefon; fără ceas de
+  joc, fără clasament; victoriile cu Kooli/Poni: 3 bănuți, în aceeași limită zilnică cu Războiul pionilor (articolul `familie-sah`).
 - **🏃 Traseul cu obstacole fără clasament** (hotărârea lui Flavian, 29.12.2026): în locul listei „🏅 Cei mai rapizi dintre
   prieteni” (cu medalii și timpi), copilul își vede recordul și **👋 Prietenii care l-au terminat săptămâna asta** (doar
   prenumele, în ordine alfabetică); la traseele prietenilor, după sosire: **👋 L-au terminat și** (articolul `familie-traseu-prieteni`).

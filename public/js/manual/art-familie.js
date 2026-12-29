@@ -501,6 +501,27 @@ export default [
     ],
   },
   {
+    id: 'familie-sah',
+    titlu: 'Cum învață copilul șah în „♟️ Școala de șah”: centurile, problemele zilei și „🐣 Șahul mic”?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'sah scoala de sah poni kooli centura centuri lectii probleme problemele zilei tactici tintuire frigare atac dublu furculita mat in doi mat in 2 finaluri regina turn pion patratul sahul mic razboiul pionilor tabla mica 6x6 cinci sase sapte ani familie citit',
+    pasi: [
+      'Pe ecranul copilului, la jocuri, apăsați **Școala de șah**. Poni predă, iar Kooli învață alături de copil (și mai greșește, ca să-l corecteze copilul). Lecțiile sunt pe opt trepte, fiecare cu centura ei: albă, galbenă, portocalie, verde, albastră, mov (Tactici: țintuirea, frigarea, atacul dublu, piesa neapărată), maro (Mat în 2) și neagră (Finaluri: regina sau turnul cu regele contra regelui, pionul care aleargă și regula pătratului).',
+      'Lecțiile treptelor 6–8 au eticheta „📖 de citit”: nu au voce, copilul citește ce spune Poni. La clasa pregătitoare și la clasa I apare deasupra lecției o notă pentru dumneavoastră: vă rugăm să-i citiți copilului, cu voce tare, ce spun Poni și Kooli.',
+      'La „🧩 Problemele zilei”, copilul primește în fiecare zi câte 3 probleme pe fiecare nivel deschis, din cele 1.200 ale școlii, pe 8 niveluri. Nivelurile 6 (Tactici), 7 (Mat în 2) și 8 (Finaluri) se deschid odată cu centurile mov, maro și neagră. Dacă se încurcă, apasă **💡 Indiciu**.',
+      'La „Mat în 2”, copilul face prima mutare, apoi negrul se apără singur pe tablă (cu cea mai bună apărare) și copilul dă matul. Dacă prima mutare nu e bună, Poni îi arată cum scapă negrul și problema o ia de la capăt.',
+      'Pentru copiii de 5–7 ani este **Șahul mic**: la clasa pregătitoare și la clasa I butonul e mare, sus, iar la celelalte clase e la jocuri. Sunt două jocuri pe tabla de 6 pe 6: Războiul pionilor (doar pionii; câștigă cine duce primul un pion pe ultimul rând sau cine ia toți pionii celuilalt) și Șahul pe tabla mică (turnuri, cai, regina și regele; câștigă cine dă mat; pionii merg câte o căsuță).',
+      'Copilul alege cu cine joacă: **Cu Kooli** (cel mai ușor), **Cu Poni** (puțin mai atent) sau **Cu familia**, pe rând, pe același telefon (albul mută primul, apoi dați telefonul celuilalt). Cu **↶ Mută înapoi** poate lua o mutare înapoi.',
+    ],
+    note: [
+      'Fără presiune: nu e niciun ceas de joc și niciun clasament. Centurile se deschid ca până acum, în ordine, prin lecții; nu se pierde nimic dacă trec zile fără șah. Singura limită de timp este timpul pe zi pe care l-ați ales dumneavoastră.',
+      'Bănuții sunt aceiași ca până acum: pentru lecții și centuri, 2 bănuți pentru fiecare problemă a zilei rezolvată și 3 bănuți pentru o victorie cu Kooli sau cu Poni la Șahul mic, pentru cel mult 5 victorii pe zi (împreună cu Războiul pionilor din lecții). Partidele cu familia sunt de plăcere, fără bănuți.',
+      'Nimic nu poate fi trișat: aplicația verifică pe server fiecare răspuns și rejoacă toate mutările unei partide din Șahul mic.',
+      'Problemele sunt verificate una câte una de aplicație: fiecare are o singură rezolvare (sau toate mutările primite sunt bune), iar la „Mat în 2” matul iese după orice apărare a negrului.',
+    ],
+  },
+  {
     id: 'familie-oras',
     titlu: 'Ce face copilul în 🏙️ Orașul sKOOLplay (Drumul mare, misiuni, puzzle) și cum vizitează casele personajelor?',
     roluri: ['parinte'],
