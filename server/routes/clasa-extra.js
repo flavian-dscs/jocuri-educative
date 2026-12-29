@@ -176,4 +176,12 @@ router.put('/classes/:id/sedinta-nota', (req, res) => {
   res.json({ nota: sedinta.nota('clasa', cls.id) });
 });
 
+// ---------- 🔁 Amestecul săptămânii: lecțiile de acum 1, 3 și 8 săptămâni + cele grele (server/amestec.js) ----------
+// doar profesorii clasei și directorul (requireClassAccess); fără nume de copii în răspuns
+router.get('/classes/:id/amestec', async (req, res) => {
+  const cls = clasa(req);
+  const a = await require('../amestec').alcatuieste(cls);
+  res.json({ clasa: { id: cls.id, name: className(cls), grade: cls.grade }, ...a });
+});
+
 module.exports = router;

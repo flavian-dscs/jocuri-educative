@@ -242,6 +242,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - **🏃 Traseul cu obstacole fără clasament** (hotărârea lui Flavian, 29.12.2026): în locul listei „🏅 Cei mai rapizi dintre
   prieteni” (cu medalii și timpi), copilul își vede recordul și **👋 Prietenii care l-au terminat săptămâna asta** (doar
   prenumele, în ordine alfabetică); la traseele prietenilor, după sosire: **👋 L-au terminat și** (articolul `familie-traseu-prieteni`).
+- **🔁 Amestecul săptămânii** (Ș2) pe pagina clasei, în „▶ Joacă cu clasa”: un joc de recapitulare din lecțiile predate acum
+  ~1, ~3 și ~8 săptămâni (lecțiile animate predate, „Am predat azi”, jocurile și temele, planificarea salvată) plus cele la care
+  clasa a greșit des; ~14 lecții, amestecate pe materii, cu motivul fiecăreia în fereastră (fără nume de elevi); vinerea,
+  butonul e evidențiat („Vineri e ziua amestecului”). Jocul se alege din cele 13 care folosesc lecțiile (implicit Escape
+  Classroom); lecțiile ajung bifate la „Ce exersăm azi?”. Sub 4 lecții: amestec din materii (articolul `clasa-amestecul-saptamanii`).
 
 ### v138 (publicată pe 29.12.2026)
 - **🚶 Tura de azi** la after-school: rundele zilei pe școală și oră, cine merge, bifele pe stradă „✓ L-am luat” / „nu era
