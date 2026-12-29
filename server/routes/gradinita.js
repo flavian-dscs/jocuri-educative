@@ -42,7 +42,8 @@ function copilParinte(req) {
 router.get('/p/:cod', (req, res) => {
   const c = copilParinte(req);
   SM.vazut(c.id); // 👀 doar data (trusa de pornire: câte familii au deschis linkul)
-  res.json({ ...G.paginaParinte(c), notificari: notificari(c), acorduri: AC.pentruParinte(c), plata: H.plataParinte(c), optionale: H.optionaleParinte(c), seara: S.pentruParinte(c), preluare: A.pentruParinte(c, AS), acasa: AS ? CC.pentruParinte(c) : null, expeditie: AS && c.grupa_id ? require('../expeditie').linie(require('../expeditie').tintaGrupa({ id: c.grupa_id, org_id: c.org_id })) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 sosirea, plecarea și lista (la grădiniță și la after-school; temele doar la after-school)
+  // 🌉 azi_acasa: invitația „Azi la grădiniță, și acasă” (doar cu ACASA_MICI pornit; familia leagă din aplicația ei)
+  res.json({ ...G.paginaParinte(c), notificari: notificari(c), acorduri: AC.pentruParinte(c), plata: H.plataParinte(c), optionale: H.optionaleParinte(c), seara: S.pentruParinte(c), preluare: A.pentruParinte(c, AS), acasa: AS ? CC.pentruParinte(c) : null, azi_acasa: !AS && Produse.pornit('acasa_mici'), expeditie: AS && c.grupa_id ? require('../expeditie').linie(require('../expeditie').tintaGrupa({ id: c.grupa_id, org_id: c.org_id })) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 sosirea, plecarea și lista (la grădiniță și la after-school; temele doar la after-school)
 });
 // 👥 familia ține și ea lista celor care pot veni după copil: adaugă persoane și le scoate doar pe cele adăugate de ea
 router.post('/p/:cod/persoane', (req, res) => {

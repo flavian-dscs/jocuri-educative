@@ -207,8 +207,13 @@ test('🔇 ecranul copilului nu citește încă textele noi (fără voce): doar 
   for (const f of fs.readdirSync(mici).filter((x) => x.endsWith('.js') || x.endsWith('.mjs'))) {
     const s = fs.readFileSync(path.join(mici, f), 'utf8');
     if (f === 'impreuna.js' || f === 'frigider.js') continue; // 📚 Împreună și 🧲 Fișa de frigider: doar în zona părintelui
+    // 🌉 „Azi la grădiniță” (azi-gradinita.mjs) arată pe ecranul copilului ideea zilei de la grupă, ca text pentru părinte,
+    // și jocul zilei cu imagini; Kooli nu le citește (spune doar „Uite!”, „Mai încearcă!” și laudele, verificat mai jos)
+    if (f === 'azi-gradinita.mjs') continue;
     assert.ok(!/continut\//.test(s), `${f} nu încarcă public/js/mici/continut/`);
   }
+  const ecran = fs.readFileSync(path.join(mici, 'app.js'), 'utf8');
+  for (const m of ecran.matchAll(/spune\(([^)]*)\)/g)) assert.ok(!/idee|intrebare|weekend|\.nume|titlu/.test(m[1]), `ecranul copilului nu citește textele fără voce: spune(${m[1]})`);
   const app = fs.readFileSync(path.join(mici, 'app.js'), 'utf8');
   const unde = app.indexOf("import('./impreuna.js')");
   assert.ok(unde > 0 && app.lastIndexOf('function deschideImpreuna', unde) > 0, '„Împreună” se deschide din setările părintelui');

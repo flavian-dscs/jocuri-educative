@@ -58,6 +58,7 @@ export async function parinte(app, cod, trimis = null, acordOk = null) {
       cuId('cereri', cereri(d, cod, reia, trimis)),
       meniu(d),
       acasa(d),
+      aziAcasa(d),
       h('p', { class: 'g-mic' }, tx('Linkul acestei pagini e doar pentru familia copilului: nu îl dați mai departe. Dacă l-ați pierdut sau a ajuns la altcineva, cereți grădiniței un link nou.')))));
   // deschisă dintr-o notificare de pe telefon (…#plata): la prima afișare, pagina merge la cardul potrivit
   if (!sarit && location.hash.length > 1) {
@@ -294,6 +295,16 @@ function acasa(d) {
     h('p', {}, 'Codul after-school-ului: ', h('b', { class: 'g-cod' }, a.cod), a.demo ? ' (centru demo: codul arată doar cum funcționează)' : ` · ${a.zile} de zile de Premium, o singură dată pe familie, fără card.`),
     h('a', { class: 'g-btn', href: a.link }, '📲 Deschide aplicația pentru familii'),
     h('p', { class: 'g-mic' }, 'Linkul leagă copilul de contul dumneavoastră și pune codul singur. Animatorul nu vede nimic din ce face copilul acasă.'));
+}
+
+/** 🌉 Grădiniță: invitația să lege aplicația de acasă (3–6 ani) de tema grupei. Apare doar cu aplicația de acasă pornită. */
+function aziAcasa(d) {
+  if (!d.azi_acasa) return null;
+  return card('🌉 Azi la grădiniță, și acasă',
+    h('p', {}, `În aplicația sKOOLplay pentru acasă (3–6 ani), ${d.copil.prenume} poate găsi în fiecare zi tema de azi a grupei, cu 1–2 jocuri pe aceeași temă: aceeași idee la grădiniță și acasă.`),
+    h('p', {}, 'Cum: în aplicație, la ⚙️ setările copilului, la „🌉 Azi la grădiniță”, lipiți linkul acestei pagini și bifați acordul.'),
+    h('a', { class: 'g-btn', href: '/familie' }, '📲 Deschide aplicația pentru familii'),
+    h('p', { class: 'g-mic' }, 'Spre acasă merge doar tema săptămânii și ziua. Nimic despre prezență, rapoarte sau alți copii; grădinița nu vede nimic din ce face copilul acasă. Legătura se desface oricând, din aceeași setare.'));
 }
 
 /** Din ce se compune suma unei luni închise, plățile primite și restul. */

@@ -1140,6 +1140,43 @@ router.get('/copii/:id/mici/saptamana', (req, res) => {
   res.json(Po.saptamana(copilMic(req, p).id, req.query.luni));
 });
 
+// 🧱 Atelierul de construit: construcțiile copilului mic (galeria lui), ca date
+router.get('/copii/:id/mici/constructii', (req, res) => {
+  deschisMici();
+  res.json({ constructii: M.constructii(copilMic(req).id) });
+});
+router.post('/copii/:id/mici/constructii', (req, res) => {
+  deschisMici();
+  const s = copilMic(req);
+  try {
+    res.status(201).json({ id: M.pastreazaConstructie(s.id, req.body?.date) });
+  } catch (e) {
+    throw new HttpError(e.status || 400, e.message);
+  }
+});
+router.delete('/copii/:id/mici/constructii/:cid', (req, res) => {
+  deschisMici();
+  const s = copilMic(req);
+  if (!M.stergeConstructie(s.id, req.params.cid)) throw new HttpError(404, 'Construcția nu mai există.');
+  res.json({ ok: true });
+});
+// 🌉 „Azi la grădiniță”: legătura cu grupa de la grădiniță (doar părintele, cu PIN; doar tema zilei trece spre acasă)
+const AG = require('../azi-la-gradinita');
+router.get('/copii/:id/mici/gradinita', (req, res) => {
+  const p = zonaParinte(req);
+  deschisMici();
+  res.json({ legat: AG.legatura(copilMic(req, p).id) });
+});
+router.post('/copii/:id/mici/gradinita', (req, res) => {
+  const p = zonaParinte(req);
+  const r = AG.leaga(p, copilMic(req, p), req.body || {});
+  res.status(req.body?.doar_verifica ? 200 : 201).json(r);
+});
+router.delete('/copii/:id/mici/gradinita', (req, res) => {
+  const p = zonaParinte(req);
+  res.json(AG.dezleaga(copilMic(req, p)));
+});
+
 // ---------- Lumea Cuburilor ----------
 const Lu = require('../lume');
 router.get('/copii/:id/lume', (req, res) => {

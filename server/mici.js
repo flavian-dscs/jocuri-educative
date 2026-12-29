@@ -84,6 +84,7 @@ function stare(s) {
     ascultate: ascultate(s.id),
     minute_voie: prem ? MINUTE_PREMIUM : MINUTE_GRATUIT,
     poienita: { noi: require('./poienita').noi(s.id) }, // 🌼 lucruri noi în poieniță, nevăzute încă (butonul strălucește)
+    gradinita: require('./azi-la-gradinita').pentruCopil(s.id), // 🌉 doar tema zilei de la grupa copilului (dacă părintele a legat-o)
   };
 }
 
@@ -109,4 +110,27 @@ function salveazaSetari(s, b = {}) {
   return setari(s.id);
 }
 
-module.exports = { MINUTE_GRATUIT, MINUTE_PREMIUM, IMPLICIT, setari, minute, ramas, noapte, ascultaNoapte, stare, salveazaSetari, luniDin };
+// ---------- 🧱 construcțiile din Atelierul de construit (ca date, nu ca poze: piesele, pozițiile, culorile)
+db.exec(`CREATE TABLE IF NOT EXISTS mici_constructii (
+  id         INTEGER PRIMARY KEY AUTOINCREMENT,
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  date_json  TEXT NOT NULL,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+)`);
+db.exec('CREATE INDEX IF NOT EXISTS idx_mici_constructii_copil ON mici_constructii(student_id, id)');
+const A = require('../public/js/mici/atelier-date.mjs');
+const constructii = (studentId) => require('./db').all('SELECT id, date_json, created_at FROM mici_constructii WHERE student_id = ? ORDER BY id DESC', studentId)
+  .map((r) => ({ id: r.id, date: JSON.parse(r.date_json), created_at: r.created_at }));
+/** Păstrează o construcție; galeria ține cele mai noi MAX_SALVATE (cea mai veche iese singură, fără să-l întrebăm pe copil). */
+function pastreazaConstructie(studentId, date) {
+  const d = A.curataConstructie(date);
+  if (!d) throw Object.assign(new Error('Construcția nu a putut fi citită.'), { status: 400 });
+  const json = JSON.stringify(d);
+  if (json.length > 12000) throw Object.assign(new Error('Construcția este prea mare.'), { status: 413 });
+  const id = Number(run('INSERT INTO mici_constructii (student_id, date_json) VALUES (?, ?)', studentId, json).lastInsertRowid);
+  run(`DELETE FROM mici_constructii WHERE student_id = ? AND id NOT IN (SELECT id FROM mici_constructii WHERE student_id = ? ORDER BY id DESC LIMIT ${A.MAX_SALVATE})`, studentId, studentId);
+  return id;
+}
+const stergeConstructie = (studentId, id) => run('DELETE FROM mici_constructii WHERE id = ? AND student_id = ?', Number(id), studentId).changes > 0;
+
+module.exports = { constructii, pastreazaConstructie, stergeConstructie, MINUTE_GRATUIT, MINUTE_PREMIUM, IMPLICIT, setari, minute, ramas, noapte, ascultaNoapte, stare, salveazaSetari, luniDin };

@@ -43,8 +43,9 @@ button:focus-visible { outline: 4px solid #1f5fd1; outline-offset: 3px; }
 .m-play { width: 84px; height: 84px; display: grid; place-items: center; border-radius: 50%; background: #8fe07a; font-size: 44px; }
 @keyframes m-sari { 50% { transform: translateY(-6px); } }
 .m-casute { width: min(100%, 640px); display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 14px; }
+@media (min-width: 600px) { .m-casute { grid-template-columns: repeat(4, 1fr); } }
 .m-casuta { aspect-ratio: 1; border: 0; border-radius: 30px; font-size: clamp(44px, 12vw, 62px); box-shadow: var(--m-umbra); cursor: pointer; }
-.c-povesti { background: #ffd6e0; } .c-gandesc { background: #d6e8ff; } .c-numaram { background: #fff0b3; } .c-animale { background: #d7f5cf; } .c-colorez { background: #ecdcff; } .c-joaca { background: linear-gradient(135deg, #ffe3c7, #d6f3ff); }
+.c-povesti { background: #ffd6e0; } .c-gandesc { background: #d6e8ff; } .c-numaram { background: #fff0b3; } .c-animale { background: #d7f5cf; } .c-colorez { background: #ecdcff; } .c-joaca { background: linear-gradient(135deg, #ffe3c7, #d6f3ff); } .c-atelier { background: linear-gradient(135deg, #ffd6e0, #fff0b3); }
 .m-luna { border: 0; border-radius: 50%; width: 92px; height: 92px; font-size: 48px; background: #2d2f6b; box-shadow: var(--m-umbra); cursor: pointer; }
 .m-luna.mare { width: auto; padding: 0 28px; border-radius: 46px; color: #fff; }
 
@@ -413,3 +414,37 @@ body.m-proiector .m-proiector-btn { background: #8fe07a; }
   .m-foaie:last-child { break-after: auto; page-break-after: auto; }
 }
 .m-album .m-fila { width: 66px; height: 66px; font-size: 34px; border-radius: 20px; }
+/* 🧱 Atelierul de construit */
+.m-atelier-cadru { position: relative; width: 100%; display: grid; justify-items: center; }
+.m-atelier-scena { display: block; max-width: 100%; border-radius: 26px; box-shadow: var(--m-umbra); touch-action: none; background: #e8f6ff; }
+.m-tava-piese { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; padding: 10px; border-radius: 26px; background: #fff; box-shadow: var(--m-umbra); min-height: 78px; width: min(100%, 760px); transition: background .2s; }
+.m-tava-piese.primeste { background: #fff4c2; }
+.m-piesa-tava { width: 66px; height: 66px; border: 0; border-radius: 20px; background: #f4f7fb; display: grid; place-items: center; cursor: grab; touch-action: none; }
+.m-piesa-tava:active { transform: translateY(3px); }
+.m-tava-gata { font-size: 48px; align-self: center; }
+.m-tava-indemn { animation: m-indemn 1.6s ease-in-out infinite; }
+@keyframes m-indemn { 50% { transform: translateY(-8px); } }
+@media (prefers-reduced-motion: reduce) { .m-tava-indemn { animation: none; } }
+.m-paleta-atelier { gap: 8px; }
+.m-paleta-atelier .m-culoare { width: 38px; height: 38px; border-width: 3px; }
+.m-plutitor { position: fixed; z-index: 60; pointer-events: none; transform: translate(-50%, -50%) scale(1.05); filter: drop-shadow(0 10px 10px rgba(0,0,0,.25)); }
+.m-zbor-galerie { position: absolute; right: 18px; top: 14px; font-size: 54px; animation: m-zbor 1.3s ease-in forwards; pointer-events: none; }
+@keyframes m-zbor { 0% { transform: scale(.4); opacity: 0; } 30% { transform: scale(1.2); opacity: 1; } 100% { transform: translate(0, 220px) scale(.3); opacity: 0; } }
+.m-galerie-atelier { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); width: min(100%, 760px); }
+.m-constructie { position: relative; }
+.m-constructie .m-card-animal { width: 100%; }
+.m-sterge { position: absolute; top: -8px; right: -8px; width: 48px; height: 48px; border: 0; border-radius: 50%; background: #fff; box-shadow: var(--m-umbra); font-size: 22px; cursor: pointer; }
+.m-sterge.sigur { background: #ffd6d6; transform: scale(1.12); }
+body.m-proiector .m-atelier-scena { width: min(100%, calc((100dvh - 250px) * var(--rap))) !important; height: auto !important; }
+
+/* 🌉 Azi la grădiniță (doar când familia a legat copilul de grupa lui) */
+.m-azi-gr { display: flex; align-items: center; gap: 12px; width: min(100%, 640px); border: 0; border-radius: 30px; padding: 12px 18px; background: linear-gradient(135deg, #fff3d6, #e3f3ff); box-shadow: var(--m-umbra); cursor: pointer; text-align: left; color: var(--m-text); }
+.m-azi-gr .m-azi-emo { font-size: 46px; line-height: 1; flex: none; }
+.m-azi-gr .m-azi-text { display: grid; gap: 2px; font-size: 15px; }
+.m-azi-gr .m-azi-text b { font-size: 16px; }
+.m-azi-mare { font-size: clamp(72px, 22vw, 120px); line-height: 1; }
+.m-azi-ecran { display: grid; justify-items: center; gap: 16px; width: min(100%, 640px); }
+.m-azi-ecran .m-text-parinte { text-align: center; font-size: 16px; color: #555; max-width: 520px; }
+.m-azi-activitati { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.m-azi-activitati .m-joc-joaca { width: 120px; }
+.m-camp { width: 100%; padding: 12px 14px; border: 2px solid #d9dee8; border-radius: 14px; font: inherit; }
