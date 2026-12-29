@@ -14,6 +14,22 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
+## 🧪 Testarea v139 buton cu buton + analiza pieței (29.12.2026)
+- [ ] Zece testeri (A tabla, B clasa, C conducerea, D familie părinte, E familie copil, F acasă 3–6, G grădinița de stat,
+  H grădinița privată, I after-school, J paginile publice și platforma). Rapoartele, în afara repo-ului; reparațiile în v140.
+- [x] H, grădinița privată: 19 probleme (0 blocante, 2 majore), toate cele 17 calcule de bani corecte. Reparate în v140 (vezi
+  „Ce e nou”, v140). Rămase ca hotărâre: plata în plus nu se scade singură din luna următoare (acum spunem asta părintelui și
+  în manual; o scădere automată, ca reportul, doar dacă o cere Flavian). Secretariatul poate trece zilele libere (de ele țin porțiile): rămâne, scris în manual.
+- [ ] Analiza pieței: `docs/analiza-piata/analiza-v139.md`. Primele 15 (ordinea recomandată): 1. dosarul de achiziție
+  pentru școli și primării; 2. abonamentul din prima de carieră; 3. tabăra și programul de vacanță (after-school);
+  4. registrul incidentelor, accidentelor și medicamentelor; 5. pachetul „Școala după școală”/PRIMII; 6. profilul de sprijin
+  al elevului și „Fără grabă” în jocuri; 7. poveștile pentru 5 și 6 ani; 8. caietul de vacanță; 9. plata online la grădinița
+  privată și la after-school ⚖️; 10. studiul de eficacitate; 11. „Gata pentru clasa pregătitoare”; 12. panoul primăriei;
+  13. albumul grupei și portofoliul ⚖️; 14. limba familiei (maghiară întâi); 15. „Citesc cu voce tare”, pilot acasă ⚖️.
+- [ ] De hotărât de Flavian (§5.1 din analiză): poveștile din Biblie la școală (rămân, cerute pe 25.12; le poate ascunde
+  directorul?); recunoașterea vocii la citire (acasă întâi?); plata online (Stripe Connect sau doar evidență); albumul foto
+  (stocare în UE, cât păstrăm); traducerea textului liber; ce era „Miniclass”; oferta pentru grădinițele de stat.
+
 ## 🧭 Testul navigării grădiniței (agent, 28.12.2026)
 - [x] Administratorul: biroul din grădinița demo → meniul grădiniței (nu meniul mare al școlii).
 - [x] Secretariatul școlii: după biroul grădiniței, prima pagină a școlii are din nou meniul școlii.
