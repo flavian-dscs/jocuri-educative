@@ -16,6 +16,9 @@ document.head.append(Object.assign(document.createElement('style'), {
 .f-np-anunt{background:#fff6dc;color:#7a4f00;border-radius:12px;padding:6px 12px;font-weight:700;text-align:center}
 .f-np-joc{position:fixed;left:10px;bottom:10px;z-index:30;display:flex;gap:6px;align-items:center;flex-wrap:wrap;max-width:calc(100vw - 20px)}
 .f-np-joc .f-np-nivel,.f-np-joc .f-np-greu{box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.f-np-joc .f-np-nivel{cursor:pointer;border:0;font:inherit;font-weight:800}
+.f-np-joc.mic .f-np-greu{display:none}
+.f-np-joc.mic .f-np-nivel{opacity:.75;padding:5px 9px}
 .f-np-materii{display:grid;gap:6px;margin:8px 0}
 .f-np-materie{display:flex;justify-content:space-between;gap:8px;align-items:center;background:#f7f8fb;border-radius:12px;padding:8px 12px;flex-wrap:wrap}`,
 }));
@@ -111,9 +114,14 @@ export function parametruJoc(c) {
  * serverului și, dacă nivelul s-a schimbat, îi spunem jocului (jocuri:nivel). Întoarce rândul cu nivelul de pus
  * peste joc și funcția care primește mesajele.
  */
+const SECUNDE_PASTILA = 5;
 export function legaJoc(c, cadru) {
   let materie = null;
-  const pastila = h('span', { class: 'f-np-nivel' });
+  // pastila se vede întreagă câteva secunde (la început și când se schimbă nivelul), apoi rămâne doar semnul nivelului
+  // (🌱 / 🌿 / 🌳), mic, ca să nu stea peste joc; o atingere pe el o arată din nou (Flavian, 29.12.2026)
+  let ultim = '';
+  let ceas = null;
+  const pastila = h('button', { class: 'f-np-nivel', type: 'button', title: 'Nivelul întrebărilor (se potrivește singur după răspunsuri)', onclick: () => deschide() });
   const buton = h('button', { class: 'f-np-greu', type: 'button', onclick: async () => {
     if (!materie) return;
     buton.disabled = true;
@@ -128,11 +136,26 @@ export function legaJoc(c, cadru) {
       cadru.contentWindow?.postMessage({ type: 'jocuri:nivel', materie: r.materie, nivel: r.nivel }, location.origin);
     } catch {}
   };
+  const restrange = () => {
+    nod.classList.add('mic');
+    pastila.textContent = [...eticheta(nivelLocal(c, materie))][0];
+    pastila.setAttribute('aria-label', eticheta(nivelLocal(c, materie)));
+  };
+  const deschide = () => {
+    if (!materie) return;
+    nod.classList.remove('mic');
+    pastila.textContent = eticheta(nivelLocal(c, materie));
+    clearTimeout(ceas);
+    ceas = setTimeout(restrange, SECUNDE_PASTILA * 1000);
+  };
   const arata = () => {
     if (!materie) return;
     nod.style.display = '';
-    pastila.textContent = eticheta(nivelLocal(c, materie));
     buton.style.display = poateUrca(c, materie) ? '' : 'none';
+    const acum = `${materie}:${nivelLocal(c, materie)}`;
+    if (acum !== ultim) ((ultim = acum), deschide());
+    else if (nod.classList.contains('mic')) restrange();
+    else pastila.textContent = eticheta(nivelLocal(c, materie));
   };
   const laMesaj = async (m) => {
     if (m?.type !== 'jocuri:raspuns' || !m.materie) return;

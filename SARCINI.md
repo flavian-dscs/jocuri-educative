@@ -547,9 +547,11 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
 - [ ] Neatinse încă: „Întrebări cu Kooli” (primesc întrebările la nivel, dar răspunsurile nu se numără), 💦 Bătălia
   Culorilor, 🌱 Grădina, timpul câștigat cu întrebări, testul săptămânii, Orașul (casele cu întrebări); clasa pregătitoare
   (exercițiile CP nu au trei niveluri).
-- [ ] **De hotărât (Flavian)**: pragurile (4 bune / 2 greșeli) rămân așa? La meserii, nivelul contează la matematică (aceeași
-  materie cu întrebările rapide) sau separat? Pastila de peste jocurile clasei stă jos în stânga: o lăsăm vizibilă tot jocul
-  sau o ascundem după câteva secunde?
+- [x] **Hotărât de Flavian (29.12.2026)**: pragurile rămân 4 bune la rând / 2 greșeli la rând („Da”). Pastila de peste jocurile
+  clasei: „le ascundem după câteva secunde”: se vede întreagă 5 secunde (la început și la fiecare schimbare de nivel), apoi
+  rămâne doar semnul nivelului (🌱 / 🌿 / 🌳), mic; o atingere o arată din nou.
+- [ ] **De lămurit cu Flavian**: la 👷 meserii, nivelul numerelor e același cu nivelul de la matematică (urcă și coboară
+  împreună cu întrebările rapide) sau separat (un nivel doar pentru meserii)? Acum e același; propunerea: rămâne așa.
 
 ### G1. Poveștile săptămânilor 14–36 (v139)
 - [x] 46 de povești noi, scrise de noi: câte una la 3 ani (250–330 de cuvinte, formulă repetată, onomatopee) și una la 4 ani

@@ -267,7 +267,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - **🎯 Nivelul potrivit, singur** (F1, acasă 6–10 ani): nivelul întrebărilor (🌱 Ușor / 🌿 Normal / 🌳 Greu) se potrivește
   după răspunsuri, pe fiecare materie, păstrat pe server (la fel pe orice dispozitiv): pornește de la clasa copilului, la Normal;
   după 4 răspunsuri bune la rând urcă un nivel, după 2 greșeli la rând coboară unul. Copilul vede doar cuvântul nivelului și
-  „💪 Vreau mai greu” (urcă pe loc); la coborâre nu i se spune nimic, la urcare primește un „Bravo!”. Merge la ⚡ Întrebări rapide
+  „💪 Vreau mai greu” (urcă pe loc); la coborâre nu i se spune nimic, la urcare primește un „Bravo!”. Peste jocurile clasei, nivelul și butonul se văd câteva secunde, apoi rămâne doar semnul nivelului (🌱 / 🌿 / 🌳), mic; o atingere le arată din nou. Merge la ⚡ Întrebări rapide
   (și cu familia pe același telefon), la jocurile clasei jucate acasă (fără modul online), la Mină, la traseu, la animăluțe și la
   👷 meserii (numerele de la 3 niveluri mai jos / mai sus). În zona părintelui, la **⚙️ Setări**, cardul **🎯 Nivelul întrebărilor**:
   „exersează la nivelul potrivit” pe materie și alegerea „Potrivit singur (recomandat)” / „Ales de mine” (articolul nou

@@ -283,7 +283,7 @@ export default [
     pasi: [
       'Nu trebuie să faceți nimic: copilul pornește de la clasa lui, la nivelul 🌿 Normal, la fiecare materie.',
       'După 4 răspunsuri bune la rând la o materie, întrebările de la materia aceea devin puțin mai grele (🌳 Greu); după 2 greșeli la rând, puțin mai ușoare (🌱 Ușor). Fiecare materie are nivelul ei: copilul poate fi la 🌳 Greu la matematică și la 🌿 Normal la română.',
-      'La **Întrebări rapide**, copilul vede deasupra întrebării doar cuvântul nivelului (🌱 Ușor, 🌿 Normal sau 🌳 Greu) și butonul **💪 Vreau mai greu**, care urcă nivelul pe loc. La jocurile clasei, aceleași două apar în colțul de jos, după primul răspuns; la meserii, nivelul numerelor apare sus, iar butonul la sfârșitul turei.',
+      'La **Întrebări rapide**, copilul vede deasupra întrebării doar cuvântul nivelului (🌱 Ușor, 🌿 Normal sau 🌳 Greu) și butonul **💪 Vreau mai greu**, care urcă nivelul pe loc. La jocurile clasei, aceleași două apar în colțul de jos, după primul răspuns, câteva secunde (și când se schimbă nivelul); apoi rămâne doar semnul nivelului (🌱, 🌿 sau 🌳), mic, ca să nu stea peste joc, iar o atingere pe el le arată din nou; la meserii, nivelul numerelor apare sus, iar butonul la sfârșitul turei.',
       'Ca să vedeți la ce nivel exersează, în **👪 Zona părintelui**, la copil, apăsați **⚙️ Setări** și mergeți la **🎯 Nivelul întrebărilor**: pe fiecare materie scrie „exersează la nivelul potrivit” și nivelul de acum.',
       'Dacă vreți să alegeți dumneavoastră, tot acolo bifați **Ales de mine: 🌱 Ușor**, **Ales de mine: 🌿 Normal** sau **Ales de mine: 🌳 Greu** (același nivel la toate materiile). Ca să revină potrivirea, bifați **Potrivit singur (recomandat)**.',
     ],
