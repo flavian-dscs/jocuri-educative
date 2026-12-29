@@ -473,12 +473,14 @@ function inchide(user, g, luna, nota) {
       r.program || '', r.cluburi || 0, r.cluburi_text || '', r.frati || 0, r.platitor || '');
     }
   });
+  require('./notificari-familii').plataLuna(g.id, luna); // 🔔 familiile: suma de plată a lunii
   return calculLuna(g, luna);
 }
 function redeschide(g, luna) {
   if (!inchisa(g.id, luna)) throw new HttpError(409, 'Luna nu e închisă.');
   const n = one('SELECT COUNT(*) AS n FROM gr_hrana_plata WHERE org_id = ? AND luna = ? AND platit_la IS NOT NULL', g.id, luna).n;
   if (n) throw new HttpError(409, `${n} ${n === 1 ? 'plată e trecută' : 'plăți sunt trecute'} ca primite. Scoateți-le întâi, apoi redeschideți luna.`);
+  require('./notificari-familii').plataLunaRedeschisa(g.id, luna); // suma veche nu mai e valabilă
   tx(() => {
     run('DELETE FROM gr_hrana_plata WHERE org_id = ? AND luna = ?', g.id, luna);
     run('DELETE FROM gr_hrana_luna WHERE org_id = ? AND luna = ?', g.id, luna);
@@ -489,6 +491,7 @@ function marcheazaPlata(g, luna, copilId, platit) {
   const r = one('SELECT copil_id FROM gr_hrana_plata WHERE org_id = ? AND luna = ? AND copil_id = ?', g.id, luna, copilId);
   if (!r) throw new HttpError(404, 'Copilul nu e în luna închisă.');
   run("UPDATE gr_hrana_plata SET platit_la = CASE WHEN ? THEN datetime('now') ELSE NULL END WHERE org_id = ? AND luna = ? AND copil_id = ?", platit ? 1 : 0, g.id, luna, copilId);
+  require('./notificari-familii').plataPrimita(copilId, luna, platit); // 🔔 familia: „am primit plata”
 }
 
 // ---------------------------------------------------------------- pentru părinte

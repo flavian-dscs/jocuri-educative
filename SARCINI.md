@@ -264,6 +264,28 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
   (animatorul citește la CP și clasa I). **Doar la after-school**: pentru grădiniță (3–6 ani) nu avem încă întrebări potrivite.
   Rămân pentru mai târziu: „mesajele” din pachetul D (notificările centrului către familii, pe email și telefon).
 
+## 🔔 X1. Notificările familiilor (grădinița, after-school-ul, școala), din `docs/analiza-piata/README.md` (v138)
+- [x] Pe pagina părinților cu linkul copilului (`/gradinita/p/…`, `/after-school/p/…`, `/parinte/…`): cardul „🔔 Notificări”,
+  clopoțelul cu necitite, **✓ Marchează citite**, **⚙️ Ce notificări primiți**, **🔔 Primiți notificări pe telefon** (Web Push,
+  mai multe telefoane, **🔕 Opriți pe acest telefon**). Codul: `server/notificari-familii.js`, `public/js/notificari-familie.js`,
+  testul `test/notificari-familii.test.js`.
+- Evenimentele: a sosit (din sosirea cu ora sau din prezența de azi, o dată pe zi), a plecat (ora și cine l-a luat), raportul de
+  seară / al zilei trimis, anunț nou (grupă, clasă, centru, școală), răspuns sau stare nouă la o cerere, mesaj de la învățător
+  (școala), luna închisă cu suma de plată și plata primită (grădinița și after-school-ul). La școală, aceleași vești pleacă și în
+  aplicația pentru familii, ca înainte (`legatura.anuntaFamilia`, acum cu `tip` și `cheie`).
+- Decizii luate de mine: **notificările se șterg după 90 de zile** (trecut și în politica de confidențialitate); preferințele sunt
+  pe link (familia), nu pe telefon, și opresc și lista, și telefonul; o singură notificare pentru același lucru (cheie unică), iar
+  una actualizată (raport retrimis, oră corectată) nu mai sună; ce se anulează (sosire, plecare, anunț șters, lună redeschisă, plată
+  scoasă) se retrage; **cel mult 20 pe telefon pe zi** pe familie (restul doar pe pagină); cel mult 10 telefoane pe link; un link nou
+  oprește telefoanele abonate cu cel vechi; textul de pe telefon e scurt (fără numele de familie al copilului).
+- **Telefonul doar cu cheile VAPID în variabilele serverului** (`VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, opțional `VAPID_SUBJECT`,
+  de forma `mailto:…`): fără ele, butonul nu apare și merge doar lista de pe pagină. Aplicația pentru familii folosește aceleași chei
+  când sunt puse (fără ele își generează cheile în bază, ca până acum). **De făcut de Flavian: cheile puse în Render** (se generează o
+  dată, de exemplu cu `npx web-push generate-vapid-keys`; dacă aplicația de acasă are deja chei în bază, se pun acelea, ca
+  telefoanele abonate să meargă mai departe: le vede administratorul în panou).
+- [ ] Rămân pentru mai târziu: email pentru familiile fără aplicație (n-avem adresa lor), notificări pentru codul de o zi (🔐) și
+  „copilul nu a ajuns încă” (are nevoie de ora obișnuită a fiecărui copil).
+
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
 Hotărâte de Flavian pe 26.12.2026 (făcute în v134, publicată pe 27.12.2026):
@@ -301,8 +323,11 @@ Rămase din ORT (mărunte, nu opresc lansarea; le fac la cerere sau după):
 - [ ] „✍️ Scriem”: literele Q, W, Y lipsesc (cer înregistrări cu vocea lui Kooli: după credite).
 - [x] Ținte de atingere mici pe telefon: ochiul parolei 44×44, „Am uitat parola” și „Înapoi la autentificare” de 44 px
   înălțime; în pagina părintelui „✓ Am citit” și „Vezi răspunsul” de 44 px pe ecranele tactile (26.12.2026).
-- [ ] Paginile școlii deschise după adresă de un rol fără drept (profesor la `/scoala/1/profesori`): arată date goale în loc
-  de „nu aveți acces”; din meniu nu se ajunge acolo.
+- [x] Paginile școlii deschise după adresă de un rol fără drept (profesor la `/scoala/1/profesori`): acum „🔒 Nu aveți acces la
+  această pagină”, cu **⬅ Înapoi la pagina mea** (v138). Tabelul rolurilor `ACCES_SCOALA` din `public/js/app.js` urmează
+  meniul; orice refuz 403 al serverului arată același mesaj; panoul școlii („Școala”) duce în continuare la pagina de start a
+  omului; „Rapoarte” le hotărăște serverul (le vede și conducerea proiectului); PRIMII rămâne deschis tuturor rolurilor (echipa de
+  proiect poate avea și personal). Testul: `test/acces-scoala.test.js` (rute, manual, meniu).
 - [x] Școala demo: Gabriela Munteanu (contabilitate, PRIMII financiar) și Ioana Rusu (personal de proiect, PRIMII raportare
   și administrativ), în lista „Schimbă contul” (26.12.2026).
 - [x] Imaginea de prezentare `prezentare/img/jocuri/spanzuratoarea.webp`: acum „Ghicește cuvântul” cu omul de zăpadă; în

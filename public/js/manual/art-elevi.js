@@ -363,7 +363,7 @@ export default [
       'Familiile scriu de pe pagina părinților, cu linkul din **📬 Raport pentru părinți**, sau din aplicația pentru familii (butonul 🏫 Școala de la copil, în zona părintelui). Pagina arată câte familii au linkul.',
       'Doar adulți: copiii nu văd și nu scriu nimic aici.',
       'Mesajele și cererile le văd învățătorul clasei și profesorii clasei. Directorul le vede doar dacă clasa nu are învățător. Anunțurile le trimit învățătorul și directorul.',
-      'Familiile din aplicație primesc o notificare pe telefon și un email (dacă nu le-au oprit). Cele care au doar linkul văd noutățile când îl deschid.',
+      'Familiile din aplicație primesc o notificare pe telefon și un email (dacă nu le-au oprit). Cele care au doar linkul văd noutățile în cardul „🔔 Notificări” de pe pagina părinților și, dacă au cerut, pe telefon.',
       'Cererile de adeverință ajung direct la secretariat. Cererile nu sunt formulare oficiale: hotărâți după regulamentul școlii. Actul medical se predă tot pe hârtie.',
       'Familia poate trimite cel mult 20 de mesaje și 10 cereri pe zi. Mesajele, anunțurile și cererile se șterg singure după 400 de zile.',
     ],
@@ -461,6 +461,7 @@ export default [
       'Ca să vedeți ce văd ei, apăsați **Deschide pagina**.',
     ],
     note: [
+      '🔔 Pe pagina părinților, familia are cardul „🔔 Notificări”: raportul zilei, anunțurile, mesajele dumneavoastră și răspunsurile la cereri; le poate primi și pe telefon. Un link nou oprește telefoanele abonate cu cel vechi.',
       'Părinții văd nivelul copilului, temele, jocurile și ce merită exersat acasă, fără cont și fără parolă.',
       'Linkul e privat. Dacă a ajuns la cine nu trebuie, apăsați **🔄 Link nou**: cel vechi nu mai merge. Doar învățătorul clasei sau directorul pot face un link nou.',
     ],

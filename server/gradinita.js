@@ -402,6 +402,12 @@ function noteazaPrezenta(user, gr, zi, lista) {
     if (!ids.has(Number(x.id))) continue;
     const motiv = x.prezent ? null : MOTIVE[x.motiv] ? x.motiv : null;
     run('INSERT INTO gr_prezenta (copil_id, zi, prezent, motiv) VALUES (?, ?, ?, ?) ON CONFLICT (copil_id, zi) DO UPDATE SET prezent = excluded.prezent, motiv = excluded.motiv', Number(x.id), zi, x.prezent ? 1 : 0, motiv);
+    // 🔔 familia: „e azi la grădiniță” (o dată pe zi; dacă sosirea are oră, rămâne cea cu ora). Trecut absent din greșeală: se retrage.
+    if (zi === azi()) {
+      const NF = require('./notificari-familii');
+      if (x.prezent) NF.sosire(Number(x.id), { zi });
+      else if (!one('SELECT 1 AS x FROM as_preluare WHERE copil_id = ? AND zi = ? AND sosit_la IS NOT NULL', Number(x.id), zi)) NF.sosireAnulata(Number(x.id), zi);
+    }
   }
   run("INSERT INTO gr_zi_notata (grupa_id, zi, notat_de) VALUES (?, ?, ?) ON CONFLICT (grupa_id, zi) DO UPDATE SET notat_de = excluded.notat_de, notat_la = datetime('now')", gr.id, zi, user.id);
   return prezentaZi(gr, zi);
@@ -446,7 +452,9 @@ function anuntNou(user, g, grupaId, b) {
   const titlu = nume1(b.titlu, 120);
   const text = curat(b.text, 5000);
   if (!titlu || !text) throw new HttpError(400, 'Scrieți titlul și textul anunțului.');
-  return Number(run('INSERT INTO gr_anunturi (org_id, grupa_id, titlu, text, important, created_by) VALUES (?, ?, ?, ?, ?, ?)', g.id, grupaId, titlu, text, b.important ? 1 : 0, user.id).lastInsertRowid);
+  const id = Number(run('INSERT INTO gr_anunturi (org_id, grupa_id, titlu, text, important, created_by) VALUES (?, ?, ?, ?, ?, ?)', g.id, grupaId, titlu, text, b.important ? 1 : 0, user.id).lastInsertRowid);
+  require('./notificari-familii').anuntCentru({ id, org_id: g.id, grupa_id: grupaId, titlu, text, important: !!b.important }); // 🔔 familiile grupei (sau ale centrului)
+  return id;
 }
 function cerereOut(r) {
   const t = TIPURI[r.tip];

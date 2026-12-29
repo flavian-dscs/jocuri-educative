@@ -89,6 +89,7 @@ import { numeMaterie, procentBara } from '/js/materii-nume.js';
 import { hartaEl } from '/js/harta.js';
 import { documentRaport } from '/js/raport-anual-tipar.js';
 import { asistent } from '/js/asistent.js';
+import { notificariFamilie } from '/js/notificari-familie.js';
 asistent({ public: 'familie' }).arata(true);
 import { versiune } from '/js/versiune.js';
 versiune();
@@ -335,6 +336,8 @@ try {
       h('div', { class: 'p-tile' }, h('span', {}, 'XP'), h('b', {}, s.xp)),
       h('div', { class: 'p-tile' }, h('span', {}, 'Albumul'), h('b', {}, `📒 ${d.album.lipite} / ${d.album.total}`)),
     ),
+    // 🔔 notificările familiei: raportul zilei, anunțurile, mesajele, răspunsurile; și pe telefon, dacă familia vrea
+    d.class ? notificariFamilie(h, { baza: `/api/parinte/${encodeURIComponent(token)}`, clasaCard: 'p-card' }) : null,
     d.class ? scoalaEl() : null,
     raportAnual(d),
     raportSapt(d),

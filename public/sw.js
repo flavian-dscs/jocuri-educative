@@ -109,7 +109,7 @@ self.addEventListener('message', (e) => {
   );
 });
 
-// Notificările pe telefon (aplicația pentru familii): mesajul vine de la server, îl arătăm și, la atingere, deschidem aplicația.
+// Notificările pe telefon (aplicația pentru familii și paginile părinților fără cont): mesajul vine de la server, îl arătăm și, la atingere, deschidem aplicația.
 self.addEventListener('push', (e) => {
   let d = {};
   try {
@@ -134,7 +134,9 @@ self.addEventListener('notificationclick', (e) => {
   const url = new URL(e.notification.data?.url || '/familie', location.origin).href;
   e.waitUntil(
     self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((ws) => {
-      const w = ws.find((x) => new URL(x.url).pathname.startsWith('/familie'));
+      // pagina părinților (grădinița, after-school-ul, școala): fereastra deschisă pe același link; altfel aplicația pentru familii
+      const tinta = new URL(url).pathname;
+      const w = ws.find((x) => new URL(x.url).pathname === tinta) || (tinta.startsWith('/familie') ? ws.find((x) => new URL(x.url).pathname.startsWith('/familie')) : null);
       if (w) return w.focus().then(() => w.navigate?.(url).catch(() => {}));
       return self.clients.openWindow(url);
     }),

@@ -123,9 +123,9 @@ aplicația.”
 9. **Contul meu**: date, parolă, notificări
 10. **Ce e nou** (pe versiuni)
 11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, programul pe 13 săptămâni, ideile de activități, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
-    cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță, sosirea și plecarea (v138), dimineața grupei (v138)
+    cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță, sosirea și plecarea (v138), dimineața grupei (v138), notificările familiei (v138)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
-    anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138)
+    anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138), notificările familiei (v138)
 
 ## Unde stau articolele (sursa unică)
 
@@ -232,6 +232,15 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v138 (nepublicată încă)
+- **🔔 Notificările familiilor** (grădinița, after-school-ul și școala, pe pagina părinților cu linkul copilului): cardul
+  „🔔 Notificări” cu ce e nou (copilul a ajuns, a plecat și cu cine, raportul zilei e gata, anunț nou, răspuns la o cerere,
+  mesaj de la învățător, suma de plată a lunii și plata primită), clopoțelul cu câte sunt necitite, **✓ Marchează citite**,
+  **⚙️ Ce notificări primiți** și **🔔 Primiți notificări pe telefon** (pe mai multe telefoane, cu **🔕 Opriți pe acest
+  telefon**; doar când platforma are cheile pentru telefon). „A ajuns” o dată pe zi, cel mult 20 pe zi pe telefon, nimic
+  despre alți copii; se șterg după 90 de zile. Articolele `gradinita-notificari-parinte`, `after-school-notificari-parinte`,
+  `familie-notificari-link` și notele pentru personal (sosirea, prezența, anunțurile, cererile, raportul, închiderea lunii).
+- **🔒 Nu aveți acces la această pagină** (școala): o pagină a școlii deschisă după adresă de un rol fără drept (de exemplu un
+  profesor la „Profesori și personal”) spune asta, cu butonul **⬅ Înapoi la pagina mea**, în loc de o pagină goală.
 - **🎲 Jocurile clasei** (acasă): toate cele 19 jocuri de la școală, într-un singur loc pe ecranul copilului, cu modurile
   fiecăruia (singur, cu Kooli, cu familia, cu un prieten) și cu explicația celor care se deschid mai târziu; pentru părinte,
   **🎲 Jocurile acasă** în Zona părintelui (articolul `familie-jocurile-clasei`).
