@@ -85,6 +85,7 @@ aplicația.”
    - Limbile străine: engleză (programă), franceză, germană, spaniolă, italiană (extracurricular)
    - Întrebările: banca, întrebările mele, împărtășirea
    - Steluțele clasei, planul zilei, provocarea zilnică, 🧭 Expediția clasei pe hartă și pașii adăugați de mână (`clasa-expeditie`, `clasa-expeditie-pasi`, v138)
+   - 🌸 Pachetele de sezon în jocuri, provocare și teme (`clasa-pachete-sezon`, v139)
    - Tema pentru acasă și legătura cu părinții
    - Testele de unitate, calificativele, diplomele
    - Pregătirea pentru Evaluarea Națională (II și IV): testele de antrenament, punctajele pe itemi, raportul
@@ -123,12 +124,13 @@ aplicația.”
    - Unde e ajutorul: **📘 Ajutor** în zona părintelui, **📘 Cum încep?** pe ecranul de intrare
    - 🧱 Atelierul de construit al copilului de 3–6 ani: liber, „Fă ca mine”, construcțiile păstrate (`familie-mici-atelier`, v138)
    - 🌉 „Azi la grădiniță”: legarea copilului mic de grupa lui, ce trece spre acasă, desfacerea (`familie-mici-gradinita`, v138)
+   - 🌸 De sezon acasă: runda din Hai la joacă, butonul celor mici, planșele din Atelier (`familie-sezon`, v139)
 8. **Invită un coleg** și perioada gratuită a școlii
 9. **Contul meu**: date, parolă, notificări
 10. **Ce e nou** (pe versiuni)
 11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, programul pe 13 săptămâni, ideile de activități, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
     cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță, sosirea și plecarea (v138), dimineața grupei (v138), opționalele la grădinița privată și plățile primite (v138), notificările familiei (v138),
-    jurnalul de observații, fișa de apreciere și ciorna Raportului descriptiv (v138), acordurile părinților, stimulentul și „Masă sănătoasă”, trusa de pornire (v138), înscrierile online și lista de așteptare, la grădinița privată (v138)
+    jurnalul de observații, fișa de apreciere și ciorna Raportului descriptiv (v138), acordurile părinților, stimulentul și „Masă sănătoasă”, trusa de pornire (v138), înscrierile online și lista de așteptare, la grădinița privată (v138); 🌟 zilele de sărbătoare în anul grupei (`gradinita-zile-sarbatoare`, v139)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138), notificările familiei (v138),
     tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138), înscrierile online și lista de așteptare (v138)
@@ -239,6 +241,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ### v139 (nepublicată încă)
 - (în lucru: primele 10 propuneri din `docs/analiza-piata/continut-jocuri-2027.md`)
+- **🌸 Pachetele de sezon** (Mărțișorul, 1 Decembrie, 24 Ianuarie, 8 Martie, Ziua Pământului, 1 Iunie, Ziua Recoltei): la școală
+  „🌸 Pachetul de sezon: …” în jocuri și „🗓️ Pachete de sezon” la Tradiții românești, provocare și teme; la grădiniță
+  „🌟 Zile de sărbătoare” în Anul grupei (2–3 zile, poveste, sortare, arte, steluță pe hartă, ideea în Dimineața grupei);
+  acasă runda „De sezon”, butonul celor mici și planșele „🌸 De sezon” (articolele `clasa-pachete-sezon`,
+  `gradinita-zile-sarbatoare`, `familie-sezon`).
 
 ### v138 (publicată pe 29.12.2026)
 - **🚶 Tura de azi** la after-school: rundele zilei pe școală și oră, cine merge, bifele pe stradă „✓ L-am luat” / „nu era

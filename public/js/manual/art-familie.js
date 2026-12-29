@@ -179,6 +179,23 @@ export default [
     ],
   },
   {
+    id: 'familie-sezon',
+    titlu: 'Ce găsește copilul acasă de Mărțișor, de 1 Decembrie sau de 1 Iunie (pachetele de sezon)?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'sezon sarbatori pachete martisor 1 martie 8 martie 1 decembrie ziua nationala 24 ianuarie unirea ziua pamantului 1 iunie ziua copilului ziua recoltei toamna planse colorat intrebari rapide runda',
+    pasi: [
+      'Cât ține perioada unei sărbători (de exemplu, la Mărțișor 20 februarie – 10 martie), copilul de școală găsește în **Hai la joacă** o materie în plus, „🌸 De sezon: Mărțișorul”, înaintea celorlalte: o rundă de întrebări despre sărbătoare, potrivită clasei lui.',
+      'În **Atelierul de pictură**, categoria „🌸 De sezon” are planșele sărbătorilor (mărțișorul, pomul înflorit, lalelele, steagul, hora, Pământul, baloanele, coșul cu roade); cele ale sărbătorii de acum sunt primele.',
+      'Copilul de 3–6 ani găsește pe ecranul lui un buton mare cu sărbătoarea (de exemplu „🌸 Mărțișorul”, cu „Ne jucăm de sărbătoare, apoi colorăm.”): câteva întrebări cu imagini, apoi planșa sărbătorii de colorat.',
+    ],
+    note: [
+      'Sărbătorile de peste an: 🍎 Ziua Recoltei (toamna), 🇷🇴 1 Decembrie, 🤝 24 Ianuarie, 🌸 Mărțișorul, 💐 8 Martie, 🌍 Ziua Pământului și 🎈 1 Iunie. În afara perioadei lor nu apar.',
+      'Sunt aceleași sărbători pe care le fac învățătoarea și educatoarea la școală și la grădiniță. Nu am pus sărbători religioase.',
+      'Fără bănuți în plus, fără clasamente și fără grabă: e doar o rundă de joc ca celelalte. La cei mici, Kooli spune doar laude deja înregistrate; întrebarea o citiți dumneavoastră dacă e nevoie.',
+    ],
+  },
+  {
     id: 'familie-pin',
     titlu: 'Ce este PIN-ul părintelui și cum îl schimb?',
     roluri: ['parinte'],

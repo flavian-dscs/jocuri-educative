@@ -506,6 +506,24 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
   repovestite de noi (da/nu); sărbătorile religioase în pachetele de sezon (pe partea de tradiții, cu varianta fără);
   ce platformă era „Edus” (căutarea nu a găsit-o); ordinea vocii când vin creditele (propunerea: poveștile de 5–6 ani).
 
+### Ș4 + G3. Pachete de sezon și zile de sărbătoare (v139)
+- [x] O singură listă de pachete, cu perioadele lor (`public/js/sezon/pachete.js`): 🍎 Ziua Recoltei (20.09–25.10),
+  🇷🇴 1 Decembrie (20.11–3.12), 🤝 24 Ianuarie (15–26.01), 🌸 Mărțișorul (20.02–10.03), 💐 8 Martie (2–10.03),
+  🌍 Ziua Pământului (14–26.04), 🎈 1 Iunie (24.05–5.06).
+- [x] Școala (CP–IV): întrebări originale pe clasă (Mărțișorul 38–51, celelalte 21–30), în „Tradiții românești” →
+  „🗓️ Pachete de sezon”; la jocuri, în perioadă, „🌸 Pachetul de sezon: Mărțișorul” (o apăsare); Provocarea zilei
+  („🌸 Pune Mărțișorul în provocare”) și temele iau întrebările pachetului.
+- [x] Grădinița: „🌟 Zile de sărbătoare” în Anul grupei, câte 2–3 zile „după săptămâna N” (nu se sare nicio săptămână;
+  se mută sau se scoate), cu ideea fiecărei zile, 8 întrebări în Jocul grupei, sortarea în coșuri, activitatea de arte;
+  la Mărțișor povestea „Mira și ghiocelul” cu 4 cartonașe de ordonat. Steluță pe Harta anului (fără puncte), ideea
+  zilei în Dimineața grupei.
+- [x] Acasă: materia „🌸 De sezon: …” în Hai la joacă (școlari), butonul sărbătorii la cei mici (întrebări cu imagini, apoi
+  planșa de colorat, fără voce nouă), categoria „🌸 De sezon” în Atelierul de pictură (8 planșe noi).
+- [ ] Vocea lui Kooli pentru întrebările de sezon la cei mici (când vin creditele); acum părintele citește întrebarea.
+- [ ] **De hotărât (Flavian)**: sărbătorile religioase (Crăciunul, Paștele) rămân afară până hotărâți; perioadele și locul
+  implicit în anul grupei (de ex. Mărțișorul după săptămâna 21) sunt propunerea noastră; pachetele stau la „Tradiții
+  românești” (nu ca materie nouă); testele de unitate nu iau întrebări din pachete.
+
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
 Hotărâte de Flavian pe 26.12.2026 (făcute în v134, publicată pe 27.12.2026):

@@ -11,7 +11,7 @@ import { ETICHETE, pregateste, pregatesteMemorie } from './joc-grupa-reguli.mjs'
 export { pregateste, pregatesteMemorie };
 
 const NIVELURI = { mica: 'Grupa mică', mijlocie: 'Grupa mijlocie', mare: 'Grupa mare' };
-const ZILE = ['Luni', 'Marți', 'Miercuri', 'Joi', 'Vineri'];
+const ZILE_SAPT = ['Luni', 'Marți', 'Miercuri', 'Joi', 'Vineri'];
 const ECHIPE = [{ emoji: '🐻', nume: 'Ursuleții' }, { emoji: '🐰', nume: 'Iepurașii' }];
 
 /**
@@ -59,9 +59,10 @@ function tragere(el, atinge, lasa) {
 }
 
 /** Deschide jocul peste pagină. `nivel`: mica / mijlocie / mare (grupa din care pornește), dacă îl știm. */
-export async function jocGrupa({ saptamana, zi = 1, nivel = '', inchide }) {
-  const { jocul } = await import('/js/mici/continut/jocuri-grupa-toate.mjs');
-  const { titlu, emoji, zile, noi } = await jocul(saptamana);
+export async function jocGrupa({ saptamana, zi = 1, nivel = '', inchide, continut = null }) {
+  // `continut`: un joc gata pregătit în locul săptămânii (zilele de sărbătoare: public/js/sezon/gradinita.mjs, jocul())
+  const { titlu, emoji, zile, noi, numeZile } = continut || await (await import('/js/mici/continut/jocuri-grupa-toate.mjs')).jocul(saptamana);
+  const ZILE = numeZile || ZILE_SAPT;
   if (!zile) throw new Error('Nu avem încă jocul grupei pentru această săptămână.');
   let ziua = Math.min(Math.max(1, Number(zi) || 1), zile.length);
   const st = {

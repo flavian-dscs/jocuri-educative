@@ -141,6 +141,7 @@ function acasa(prima = false) {
       h('button', { class: `m-poienita-btn ${noi ? 'nou' : ''}`, type: 'button', 'aria-label': 'Poienița lui Kooli', onclick: () => deschidePoienita() }, '🌼'),
       kooli(120), h('span')),
     STARE.gradinita ? cardGradinita() : null,
+    butonSezon(), // 🌸 sărbătoarea care vine (Mărțișorul, 1 Iunie…): sezon/mici.js, la nevoie
     h('button', { class: 'm-start', type: 'button', 'aria-label': 'Drumul zilei', onclick: () => pasDrum(drum.pas) },
       h('span', { class: 'm-pietre' }, ...DRUM.map((d, i) => h('span', { class: i < drum.pas ? 'facut' : i === drum.pas ? 'acum' : '' }, d.ic))),
       h('span', { class: 'm-play' }, drum.pas >= DRUM.length ? '🌟' : '▶')),
@@ -155,6 +156,13 @@ function acasa(prima = false) {
       document.addEventListener('pointerdown', () => setTimeout(() => !inActivitate && urechea?.(), 50), { once: true });
     } else urechea();
   }
+}
+
+/** 🌸 Locul butonului de sezon: rămâne gol în afara perioadei unui pachet (modulul se încarcă după ecran). */
+function butonSezon() {
+  const loc = h('div', { class: 'm-sezon-loc' });
+  import('../sezon/mici.js').then((m) => m.butonSezon(loc, { activitate, ton, spune, maiPoate, gataPeAzi, acasa: () => acasa(), stat })).catch(() => {});
+  return loc;
 }
 
 // ------------------------------------------------------------------ 🌉 Azi la grădiniță

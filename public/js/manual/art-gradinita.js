@@ -384,6 +384,26 @@ export default [
     ],
   },
   {
+    id: 'gradinita-zile-sarbatoare',
+    titlu: 'Cum fac zilele de sărbătoare cu grupa (Mărțișorul, 1 Decembrie, 1 Iunie…)?',
+    roluri: ['profesor', 'director', 'secretariat'],
+    pagini: [],
+    cuvinte: 'zile de sarbatoare pachete de sezon martisor 1 martie 8 martie 1 decembrie ziua nationala 24 ianuarie unirea ziua pamantului 1 iunie ziua copilului ziua recoltei toamna poveste cartonase sortare arte planificare an steluta harta',
+    pasi: [
+      'Deschideți grupa, fila **🗓️ Anul grupei**. Sub cele 36 de săptămâni este cardul **🌟 Zile de sărbătoare**: 🍎 Ziua Recoltei, 🇷🇴 1 Decembrie, 🤝 24 Ianuarie, 🌸 Mărțișorul, 💐 8 Martie, 🌍 Ziua Pământului și 🎈 1 Iunie.',
+      'Fiecare zi de sărbătoare stă „după săptămâna” aleasă de noi, ca o pauză de 2–3 zile: nicio săptămână tematică nu se sare. Din listă o mutați după altă săptămână sau alegeți „— Nu o facem anul acesta”. În lista săptămânilor apare și ea, sub săptămâna după care vine („🌟 Apoi: 🌸 Mărțișorul”).',
+      'Apăsați **📖 Deschide**: vedeți ideea fiecărei zile și ce facem, povestea (la Mărțișor, „Mira și ghiocelul”, cu întrebări după poveste) și activitatea de arte, cu materialele și pașii.',
+      'Apăsați **🎲 Jocul grupei**: 8 întrebări, sortarea în coșuri, „Continuă modelul” și, unde există, cartonașele de pus în ordine (la Mărțișor, cele 4 cartonașe ale poveștii). Se joacă la fel ca Jocul grupei săptămânii.',
+      'Când ați făcut-o cu grupa, apăsați ✓ în listă sau **✓ Am făcut ziua de sărbătoare** în pagina ei.',
+    ],
+    note: [
+      'Cât ține perioada unei sărbători (de exemplu, la Mărțișor 20 februarie – 10 martie), **☀️ Dimineața grupei** arată la sfârșit ideea zilei de sărbătoare, cu **🎲 Jocul grupei** al ei; ideea săptămânii rămâne la un buton distanță. O zi de sărbătoare scoasă din anul grupei nu apare.',
+      'Pe **🗺️ Harta anului**, fiecare zi de sărbătoare e o steluță mică lângă oprirea după care vine; când ați bifat-o, steluța se aprinde. Doar de privit: fără puncte.',
+      'Locul și bifa le schimbă educatoarele grupei și directorul; ceilalți le văd.',
+      'Textele sunt originale, fără sărbători religioase și fără înregistrări de voce: educatoarea citește.',
+    ],
+  },
+  {
     id: 'gradinita-harta-anului',
     titlu: 'Cum le arăt copiilor drumul grupei prin an (harta anului)?',
     roluri: ['profesor', 'director'],
