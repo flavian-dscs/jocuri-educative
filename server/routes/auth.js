@@ -74,7 +74,9 @@ router.post('/logout', (req, res) => {
 
 router.get('/me', (req, res) => {
   if (!req.user) return res.json({ user: null, orgs: [] });
-  res.json({ user: publicUser(req.user), orgs: userOrgs(req.user) });
+  // 🧸 grădinița-structură: id-ul școlii coordonatoare, unde educatoarele își trec pontajul
+  const orgs = userOrgs(req.user).map((o) => (o.type === 'gradinita' ? { ...o, scoala_coord: require('../structuri').scoalaDe(o.id)?.id || null } : o));
+  res.json({ user: publicUser(req.user), orgs });
 });
 
 router.post('/password', (req, res) => {

@@ -198,6 +198,7 @@ function salveaza(user, g, gr, cid, b) {
 function trimite(r) {
   if (!r.text) throw new HttpError(400, 'Raportul e gol: scrieți întâi câteva rânduri (sau apăsați „✨ Scrie propunerea”).');
   run("UPDATE gr_seara SET trimis_la = datetime('now'), trimis_json = ?, citit_la = NULL WHERE id = ?", continut(r), r.id);
+  require('./notificari-familii').raportCentru(r); // 🔔 familia: raportul e gata
   return one('SELECT * FROM gr_seara WHERE id = ?', r.id);
 }
 function trimiteTot(user, g, gr, zi) {

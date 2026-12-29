@@ -151,7 +151,7 @@ test('portalul grădiniței: grupe, copii, prezență, comunicare, meniu, alergi
     assert.equal(r.status, 200);
     assert.equal(r.body.sloturi.length, 36);
     assert.equal(r.body.propusa, true);
-    assert.equal(r.body.sloturi[0].saptamana.id, 'corpul-meu');
+    assert.equal(r.body.sloturi[0].saptamana.id, 'la-gradinita', 'anul începe cu adaptarea la grădiniță');
     assert.equal(r.body.curenta, 1);
     assert.equal(r.body.poate_schimba, true);
     assert.equal((await e1('PUT', `/api/gradinita/${orgId}/grupe/${gid2}/plan`, { ordine: [] })).status, 403, 'nu la grupa altcuiva');
@@ -329,7 +329,7 @@ test('ajutorul portalului („❔ Cum fac?”): articole complete, butoanele scr
   const text = fs.readFileSync(path.join(dir, 'js/manual/art-gradinita.js'), 'utf8');
   const lista = new Function(`return (${text.slice(text.indexOf('export default') + 14).trim().replace(/;\s*$/, '')});`)();
   assert.ok(lista.length >= 8);
-  const surse = ['js/centru/portal.js', 'js/centru/parinte.js', 'js/centru/arata.js'].map((f) => fs.readFileSync(path.join(dir, f), 'utf8')).join('\n');
+  const surse = ['js/centru/portal.js', 'js/centru/plata.js', 'js/centru/parinte.js', 'js/centru/arata.js', 'js/centru/joc-grupa.js', 'js/centru/joc-grupa-reguli.mjs', 'js/centru/dimineata.js', 'js/centru/an-grupa.js', 'js/centru/observatii.js', 'js/notificari-familie.js', 'js/centru/acorduri.js', 'js/centru/pornire.js', 'js/centru/stimulent.js', 'js/centru/inscrieri.js', 'js/centru/inscriere.js'].map((f) => fs.readFileSync(path.join(dir, f), 'utf8')).join('\n');
   const lipsa = [];
   for (const a of lista) {
     assert.ok(/^gradinita-[a-z-]+$/.test(a.id) && /\?$/.test(a.titlu), a.id);

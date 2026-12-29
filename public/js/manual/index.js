@@ -17,6 +17,16 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 138,
+    puncte: [
+      '🧭 **Expediția clasei** (în meniul **Clasa mea**): clasa pornește într-o călătorie pe hartă, „Expediția prin România” sau „În jurul lumii”. Avansează împreună din ce face deja în aplicație (jocurile clasei, lecțiile predate, zilele cu răspunsuri, testul săptămânii), cel mult câțiva pași pe zi. Fără clasament și fără nume de copii. La fiecare oprire nouă: o curiozitate adevărată și o provocare de făcut cu toată clasa, fără ecran. Familiile văd un singur rând: „Clasa a ajuns la …”.',
+      '🔔 **Notificări pe pagina părinților**: familiile văd pe pagina cu linkul copilului ce e nou (raportul zilei, un anunț, mesajul învățătorului, răspunsul la o cerere) și pot alege ce primesc. Pe telefon vin doar după ce platforma are cheile pentru notificări.',
+      '🔒 O pagină a școlii pe care rolul dumneavoastră nu o are (deschisă din adresă) spune acum **„Nu aveți acces la această pagină”**, cu butonul **⬅ Înapoi la pagina mea**, în loc de o pagină goală.',
+      '👪 **Pentru familii**: toate cele 19 jocuri ale clasei sunt acum și acasă, într-un singur loc (🎲 Jocurile clasei). Copiii au în plus Școala jocurilor (domino), un joc nou de cărți („Patru culori”), provocări de construit în Lumea Cuburilor și un oraș mai mare.',
+      'Restul noutăților sunt pentru grădinițe și after-school-uri (observațiile, fișa de apreciere, acordurile părinților, tura de la școli, înscrierile online) și pentru aplicația celor mici; le găsiți în manualele lor.',
+    ],
+  },
+  {
     versiune: 137,
     puncte: [
       '🧸 **Grădinița-structură**: când directorul, secretariatul sau contabilitatea școlii deschid biroul școlii din portalul grădiniței, meniul din stânga rămâne cel al grădiniței. Nu mai ajungeți în meniul mare al școlii și vă întoarceți la grădiniță dintr-un clic.',

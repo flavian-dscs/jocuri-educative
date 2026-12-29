@@ -7,6 +7,7 @@
 const { one, all, run } = require('./db');
 const { HttpError } = require('./auth');
 const F = require('./familie');
+const P = require('./lume-provocari');
 
 const X = 24;
 const Z = 24;
@@ -19,12 +20,14 @@ const BLOCURI = [
   ['frunze', 'Frunze'], ['scanduri', 'Scânduri'], ['caramida', 'Cărămidă'], ['sticla', 'Sticlă'], ['apa', 'Apă'],
   ['zapada', 'Zăpadă'], ['lana-rosie', 'Lână roșie'], ['lana-galbena', 'Lână galbenă'], ['lana-albastra', 'Lână albastră'],
   ['aur', 'Aur'], ['diamant', 'Diamant'], ['lampa', 'Lampă'],
+  // cuburile speciale: trambulina (sari sus), ușa (se deschide singură când treci), florile (pe iarbă)
+  ['trambulina', 'Trambulină'], ['usa', 'Ușă'], ['flori', 'Flori'],
 ];
 const MAX_ID = BLOCURI.length - 1;
 const AUR = 15;
 const DIAMANT = 16;
 // ce sapi la mină, în ordine (se reia de la capăt); la fiecare al 10-lea răspuns bun: aur, la al 20-lea: diamant
-const ORDINE = [2, 7, 3, 5, 4, 8, 9, 6, 1, 12, 13, 14, 11, 10, 17];
+const ORDINE = [2, 7, 3, 5, 4, 8, 9, 6, 1, 12, 13, 14, 11, 10, 17, 20, 18, 19];
 const PE_RASPUNS = 3; // câte cuburi primești la un răspuns corect
 const EFORT = 1; // cub în plus când răspunzi bine la o întrebare la care greșiseși mai devreme
 // magazinul de cuburi: 1 bănuț = 3 cuburi obișnuite sau 1 cub de aur / diamant
@@ -119,7 +122,72 @@ function pentruCopil(s) {
     magazin: { pret: MAGAZIN.pret, cuburi: MAGAZIN.cuburi, pretioase: MAGAZIN.pretioase, max_pachete: MAGAZIN.max_pachete },
     eu: { first_name: s.first_name, gender: s.gender, level: require('./domain').withProgress(s).level, tinuta: G.tinutaDe(s), animal: require('./animale').companion(s) },
     prieteni,
+    provocari: { lista: P.pentruTelefon(), facute: provocariDe(row) },
+    comoara: comoaraAzi(s, row),
   };
+}
+
+// ---------- 📜 provocările de construcție ----------
+const provocariDe = (row) => {
+  try {
+    return JSON.parse(row.provocari || '{}');
+  } catch {
+    return {};
+  }
+};
+/** Copilul a terminat planul: serverul verifică insula salvată și dă recompensa (o singură dată pe provocare). */
+function provocare(s, { id, x, y, z } = {}) {
+  const p = P.DEF.get(String(id || ''));
+  if (!p) throw new HttpError(400, 'Provocare necunoscută.');
+  const [ax, ay, az] = [x, y, z].map((n) => Math.floor(Number(n)));
+  if (![ax, ay, az].every(Number.isFinite)) throw new HttpError(400, 'Locul planului lipsește.');
+  const row = lumea(s);
+  const facute = provocariDe(row);
+  const b = Buffer.from(row.blocuri, 'base64');
+  if (!P.eGata(b, { X, Y, Z }, p.id, ax, ay, az)) throw new HttpError(409, 'Planul nu e gata încă. Mai lipsesc cuburi! 🧱');
+  const inv = inventarDe(row);
+  if (facute[p.id]) return { deja: true, premiu: null, inventar: inv, bani: one('SELECT coins FROM students WHERE id = ?', s.id).coins, facute };
+  facute[p.id] = { zi: F.ziRo(), x: ax, y: ay, z: az };
+  for (const [t, n] of Object.entries(p.premiu.cuburi || {})) inv[t] = (inv[t] || 0) + n;
+  run("UPDATE lumi SET provocari = ?, inventar = ?, updated_at = datetime('now') WHERE student_id = ?", JSON.stringify(facute), JSON.stringify(inv), s.id);
+  if (p.premiu.bani) run('UPDATE students SET coins = coins + ? WHERE id = ?', p.premiu.bani, s.id);
+  const cuburi = Object.entries(p.premiu.cuburi || {}).map(([t, n]) => ({ id: Number(t), nume: BLOCURI[t][1], n }));
+  return { deja: false, premiu: { bani: p.premiu.bani || 0, cuburi, animale: p.animale || [] }, inventar: inv, bani: one('SELECT coins FROM students WHERE id = ?', s.id).coins, facute };
+}
+
+// ---------- 🗝️ comoara zilei ----------
+const comoaraDin = (row) => {
+  try {
+    return JSON.parse(row.comoara || 'null');
+  } catch {
+    return null;
+  }
+};
+/** Comoara de azi (o alege serverul dimineața, pe insula de atunci; nu se mută cât construiește copilul). */
+function comoaraAzi(s, row) {
+  const zi = F.ziRo();
+  let c = comoaraDin(row);
+  if (!c || c.zi !== zi) {
+    const loc = P.locComoara(Buffer.from(row.blocuri, 'base64'), { X, Y, Z }, s.id, zi);
+    if (!loc) return null;
+    c = { zi, ...loc, gasita: false };
+    run('UPDATE lumi SET comoara = ? WHERE student_id = ?', JSON.stringify(c), s.id);
+  }
+  return { x: c.x, y: c.y, z: c.z, gasita: !!c.gasita, cufar: P.cufarZi(zi) };
+}
+/** Copilul a săpat (sau a ajuns) la comoară. */
+function comoara(s, { x, y, z } = {}) {
+  const row = lumea(s);
+  const c = comoaraDin(row);
+  if (!c || c.zi !== F.ziRo()) throw new HttpError(409, 'Comoara de azi nu e încă ascunsă. Deschide insula din nou.');
+  if (c.gasita) throw new HttpError(409, 'Ai găsit deja comoara de azi. Mâine e alta! 🗝️');
+  if ([x, y, z].map(Number).join() !== [c.x, c.y, c.z].join()) throw new HttpError(400, 'Aici nu e comoara. Mai caută! 🔍');
+  const premiu = P.cufarZi(c.zi);
+  const inv = inventarDe(row);
+  inv[premiu.id] = (inv[premiu.id] || 0) + premiu.n;
+  c.gasita = true;
+  run("UPDATE lumi SET comoara = ?, inventar = ?, updated_at = datetime('now') WHERE student_id = ?", JSON.stringify(c), JSON.stringify(inv), s.id);
+  return { primit: { id: premiu.id, nume: BLOCURI[premiu.id][1], n: premiu.n }, inventar: inv };
 }
 
 function salveaza(s, base64) {
@@ -255,4 +323,4 @@ function inima(s, altId) {
   return { inimi: one('SELECT inimi FROM lumi WHERE student_id = ?', Number(altId)).inimi, dat_inima: true };
 }
 
-module.exports = { X, Y, Z, BLOCURI, MAX_ZI, PE_RASPUNS, EFORT, MAGAZIN, ORDINE, AUR, DIAMANT, lumea, inventarDe, cubNr, genereaza, pentruCopil, salveaza, intrebare, raspunde, cumpara, vizita, inima, _asteapta: asteapta, _reluare: reluare };
+module.exports = { X, Y, Z, BLOCURI, MAX_ZI, PE_RASPUNS, EFORT, MAGAZIN, ORDINE, AUR, DIAMANT, lumea, inventarDe, cubNr, genereaza, pentruCopil, salveaza, intrebare, raspunde, cumpara, vizita, inima, provocare, comoara, _asteapta: asteapta, _reluare: reluare };

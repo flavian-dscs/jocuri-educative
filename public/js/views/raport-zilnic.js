@@ -45,6 +45,7 @@ export async function raportZilnicPagina({ params }) {
     try {
       d = await api.get(`${base}${zi ? `?zi=${zi}` : ''}`);
     } catch (ex) {
+      if (ex.status === 403 && !root.childNodes.length) throw ex; // prima deschidere, fără drept: pagina „🔒 Nu aveți acces”
       return root.replaceChildren(h('div', { class: 'form-error' }, ex.message));
     }
     zi = d.zi;

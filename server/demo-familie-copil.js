@@ -19,13 +19,13 @@ const TABELE = [
   'oras_meserii', 'oras_zi', 'oras_stare', 'oras_garaj', 'oras_case', 'oras_case_zi', 'culori_stare', 'culori_obiecte', 'culori_lumi', 'culori_zi',
   'meserii', 'meserii_nivele', 'meserii_zi', 'insigne', 'magazin', 'traseu_ture', 'trasee_copii_stele', 'trasee_copii_ture',
   'trasee_copii', 'student_desene', 'atelier_bani', 'povesti_copil', 'povesti_zi', 'noapte_povesti', 'scriem_copil',
-  'cartile_partide', 'cartile_stare', 'sporturi_stare', 'sporturi_zi', 'lume_inimi', 'lumi', 'test_unitate', 'unitati_copil',
+  'cartile_partide', 'cartile_stare', 'jocuri_scoala_partide', 'jocuri_scoala_stare', 'sporturi_stare', 'sporturi_zi', 'lume_inimi', 'lumi', 'test_unitate', 'unitati_copil',
   'recap_familie', 'recap_familie_zi', 'animata_nivel', 'animata_efort', 'avatar_obiecte', 'stiai_zi',
   'dueluri_parinte',
 ];
 
 // modulele care își creează tabelele la încărcare
-const MODULE = ['./gradina', './sah', './muzeu', './oras', './culori', './meserii', './cartile', './sporturi', './povesti-copil',
+const MODULE = ['./gradina', './sah', './muzeu', './oras', './culori', './meserii', './cartile', './scoala-jocuri', './sporturi', './povesti-copil',
   './test-unitate', './test-saptamana', './recap-familie', './album-copil', './trasee-copii', './stiai', './setari-copil', './magazin',
   './lume', './animale', './garderoba', './traseu', './harta-mea'];
 
@@ -482,7 +482,7 @@ function povesti(c) {
 function cartile(c) {
   const C = require('../public/js/cartile-reguli.mjs');
   const mod = C.modRazboiPentru(c.g);
-  const jocuri = [['razboi', 6 + c.g * 2, 0.6], ...(c.g >= 1 ? [['macao', 3 + c.g, 0.5]] : []), ...(c.g >= 2 ? [['septica', 2 + c.g, 0.45]] : [])];
+  const jocuri = [['razboi', 6 + c.g * 2, 0.6], ...(c.g >= 1 ? [['macao', 3 + c.g, 0.5]] : []), ...(c.g >= 2 ? [['septica', 2 + c.g, 0.45]] : []), ['patru', 3 + c.g, 0.5]];
   let zi = 2;
   for (const [joc, jucate, rata] of jocuri) {
     let castigate = 0;
@@ -493,7 +493,8 @@ function cartile(c) {
       const intrebari = joc === 'razboi' ? c.int(8, 14) : c.int(4, 8);
       const corecte = Math.max(0, intrebari - c.int(0, 2));
       bune += corecte;
-      const opt = joc === 'razboi' ? { mod } : joc === 'macao' ? { jucatori: c.int(2, 3), nivel: 'usor' } : { nivel: 'usor', incepe: 0 };
+      const opt = joc === 'razboi' ? { mod } : joc === 'macao' ? { jucatori: c.int(2, 3), nivel: 'usor' }
+        : joc === 'patru' ? { jucatori: c.int(2, 3), nivel: 'usor', fel: C.patruFelPentru(c.g) } : { nivel: 'usor', incepe: 0 };
       const bani = castig ? (joc === 'razboi' ? 1 : 2 + (joc === 'septica' ? 1 : 0)) : 0;
       run('INSERT INTO cartile_partide (student_id, joc, opt, seed, zi, la, gata, rezultat, corecte, intrebari, bani) VALUES (?, ?, ?, ?, ?, ?, 1, ?, ?, ?, ?)',
         c.id, joc, JSON.stringify(opt), Math.floor(c.r() * 2 ** 31), c.zi(zi), c.la(zi, 17, 30 + k), castig ? 'castig' : 'pierdere', corecte, intrebari, bani);

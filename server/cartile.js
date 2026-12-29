@@ -1,12 +1,15 @@
 'use strict';
-// 🃏 Cărțile lui Kooli: Războiul cu socoteli, Macao și Șeptică, jucate cu Kooli (și, la Macao, cu Bipo și Sclipi).
+// 🃏 Cărțile lui Kooli: Războiul cu socoteli, Macao, Șeptică și Patru culori, jucate cu Kooli (și, la Macao și la
+//    Patru culori, cu Bipo și Sclipi).
 //  - Fiecare joc are regulile explicate pas cu pas în aplicație, înainte de prima partidă.
 //  - Serverul dă la început un număr (seed) din care se amestecă pachetul; la final copilul trimite doar mutările
 //    lui, iar serverul rejoacă partida de la început cu aceleași reguli (public/js/cartile-reguli.mjs). Așa
 //    rezultatul și răspunsurile bune nu pot fi trișate.
 //  - Ce se învață: la Războiul cu socoteli copilul spune la fiecare rundă cine câștigă (compară, adună sau
 //    înmulțește, după clasă); la Macao spune câte cărți ia când i se dau de luat; la Șeptică numără la final
-//    punctele din levatele lui. Bănuții vin din răspunsurile bune și din victorii, cu plafon pe zi.
+//    punctele din levatele lui; la Patru culori spune câte cărți ia, cei mici spun culoarea și numărul cărții de
+//    jos, iar la final numără cărțile (cei mici) sau adună punctele (școlarii) rămase în mână. Bănuții vin din
+//    răspunsurile bune și din victorii, cu plafon pe zi.
 const crypto = require('node:crypto');
 const { one, all, run, db } = require('./db');
 const { HttpError } = require('./auth');
@@ -16,7 +19,7 @@ db.exec(`
 CREATE TABLE IF NOT EXISTS cartile_partide (
   id         INTEGER PRIMARY KEY AUTOINCREMENT,
   student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
-  joc        TEXT NOT NULL,                   -- 'razboi' | 'macao' | 'septica'
+  joc        TEXT NOT NULL,                   -- 'razboi' | 'macao' | 'septica' | 'patru'
   opt        TEXT NOT NULL,                   -- JSON: modul, nivelul, câți jucători
   seed       INTEGER NOT NULL,
   zi         TEXT NOT NULL,
@@ -45,7 +48,7 @@ const testare = () => require('./cufar').PENTRU_TESTARE;
 const PARTIDE_PE_ZI = 60;      // partide începute pe zi (doar ca frână)
 const PLATITE_PE_ZI = 6;       // partide care aduc bănuți, pe zi
 // bănuți: pentru victorie (pe joc și nivel) și pentru toate răspunsurile bune
-const BANI_VICTORIE = { razboi: 1, macao: { usor: 2, istet: 3 }, septica: { usor: 3, istet: 4 } };
+const BANI_VICTORIE = { razboi: 1, macao: { usor: 2, istet: 3 }, septica: { usor: 3, istet: 4 }, patru: { usor: 2, istet: 3 } };
 const BANI_RASPUNSURI = 1;
 const NIVELURI = ['usor', 'istet'];
 
@@ -61,6 +64,11 @@ function opt(joc, o = {}) {
     return { jucatori, nivel };
   }
   if (joc === 'septica') return { nivel, incepe: o.incepe === 1 ? 1 : 0 };
+  if (joc === 'patru') {
+    const jucatori = Math.floor(Number(o.jucatori));
+    if (!(jucatori >= 2 && jucatori <= 4)) throw new HttpError(400, 'Patru culori se joacă în 2, 3 sau 4.');
+    return { jucatori, nivel, fel: Object.hasOwn(C.PATRU_FELURI, String(o.fel)) ? o.fel : 'scoala' };
+  }
   throw new HttpError(400, 'Joc necunoscut.');
 }
 const stari = (id) => new Map(all('SELECT * FROM cartile_stare WHERE student_id = ?', id).map((r) => [r.joc, r]));
@@ -76,6 +84,7 @@ function pentruCopil(s) {
       return { id: j.id, jucate: x.jucate || 0, castigate: x.castigate || 0, bune: x.bune || 0, reguli: !!x.reguli };
     }),
     mod_razboi: C.modRazboiPentru(clasa),
+    fel_patru: s.varsta ? 'mici' : C.patruFelPentru(clasa),
     clasa,
     platite_azi: platiteAzi(s.id),
     pe_zi: PLATITE_PE_ZI,
@@ -109,7 +118,8 @@ function start(s, { joc, ...o } = {}) {
 
 /**
  * Partida s-a terminat (sau copilul a ieșit: `renunt: true`). Rejucăm mutările copilului de la început și
- * socotim rezultatul, răspunsurile bune și bănuții. La Șeptică, `puncte` = câte puncte a spus copilul că are.
+ * socotim rezultatul, răspunsurile bune și bănuții. La Șeptică, `puncte` = câte puncte a spus copilul că are; la
+ * Patru culori, câte cărți / puncte a numărat la final.
  */
 function gata(s, { id, mutari, renunt, puncte } = {}) {
   const p = one('SELECT * FROM cartile_partide WHERE id = ? AND student_id = ?', Number(id), s.id);
@@ -129,6 +139,11 @@ function gata(s, { id, mutari, renunt, puncte } = {}) {
     intrebari = 1;
     corecte = Number(puncte) === st.puncte[0] ? 1 : 0;
   }
+  const numarare = p.joc === 'patru' && st.gata ? C.patruNumarare(st) : null;
+  if (numarare) {
+    intrebari += 1;
+    corecte += Number(puncte) === numarare.valoare ? 1 : 0;
+  }
   const rezultat = !st.gata ? 'renunt' : st.castigator === 0 ? 'castig' : st.castigator === null ? 'egal' : 'pierdere';
   let bani = 0;
   if (st.gata && platiteAzi(s.id) < PLATITE_PE_ZI) {
@@ -143,8 +158,9 @@ function gata(s, { id, mutari, renunt, puncte } = {}) {
   run(`INSERT INTO cartile_stare (student_id, joc, jucate, castigate, bune) VALUES (?, ?, ?, ?, ?)
        ON CONFLICT (student_id, joc) DO UPDATE SET jucate = jucate + excluded.jucate, castigate = castigate + excluded.castigate, bune = bune + excluded.bune`,
   s.id, p.joc, st.gata ? 1 : 0, rezultat === 'castig' ? 1 : 0, corecte);
-  const extra = p.joc === 'septica' ? { puncte: st.puncte } : p.joc === 'razboi' ? { carti: st.gramezi.map((g) => g.length) } : {};
-  return { rezultat: { rezultat, corecte, intrebari, bani, ...extra }, ...pentruCopil(s) };
+  const extra = p.joc === 'septica' ? { puncte: st.puncte } : p.joc === 'razboi' ? { carti: st.gramezi.map((g) => g.length) }
+    : numarare ? { numarare: { cui: numarare.cui, fel: numarare.fel, valoare: numarare.valoare } } : {};
+  return { rezultat: { rezultat, castigator: st.gata ? st.castigator : null, corecte, intrebari, bani, ...extra }, ...pentruCopil(s) };
 }
 
 module.exports = { pentruCopil, reguli, start, gata, PLATITE_PE_ZI, BANI_VICTORIE, BANI_RASPUNSURI };

@@ -1,5 +1,5 @@
 'use strict';
-// 🃏 Cărțile lui Kooli: regulile celor trei jocuri (aceleași în aplicație și pe server) și serverul, care rejoacă
+// 🃏 Cărțile lui Kooli: regulile celor patru jocuri (aceleași în aplicație și pe server) și serverul, care rejoacă
 // partida din mutările copilului și dă bănuții doar pentru ce a făcut cu adevărat.
 process.env.DB_FILE = ':memory:';
 process.env.ADMIN_PASSWORD = 'parola-admin';
@@ -155,6 +155,157 @@ test('Șeptică: tăietura, punctele (8 în tot), rejucarea', () => {
   }
 });
 
+/** Patru culori: o partidă întreagă, copilul mutând ca un personaj și răspunzând bine la întrebările celor mici. */
+function joacaPatru(seed, n, nivel, fel, { greseste = false } = {}) {
+  const st = C.patruNou(seed, n, nivel, fel);
+  const mutari = [];
+  for (let g = 0; !st.gata && g < 5000; g++) {
+    let m = C.patruAI(st);
+    if (st.rand === 0) {
+      const q = C.patruIntrebare(st);
+      if (q) m = { ...m, q: greseste ? 'nu' : q.corect };
+      mutari.push(m);
+    }
+    C.patruMuta(st, m);
+  }
+  return { st, mutari };
+}
+
+test('Patru culori: pachetele (108 și 44 de cărți), cărțile care se pot pune, punctele', () => {
+  const p = C.patruPachet('scoala');
+  assert.strictEqual(p.length, 108);
+  const cate = (f) => p.filter(f).length;
+  assert.strictEqual(cate((c) => C.pVal(c) === '0'), 4);
+  assert.strictEqual(cate((c) => c === '7r'), 2);
+  assert.strictEqual(cate((c) => C.pVal(c) === 'D'), 8);
+  assert.strictEqual(cate((c) => C.pVal(c) === 'S'), 8);
+  assert.strictEqual(cate((c) => C.pVal(c) === 'R'), 8);
+  assert.strictEqual(cate((c) => c === 'Cx'), 4);
+  assert.strictEqual(cate((c) => c === 'Px'), 4);
+  for (const k of C.PATRU_ORDINE) assert.strictEqual(cate((c) => C.pCul(c) === k), 25);
+  const m = C.patruPachet('mici');
+  assert.strictEqual(m.length, 44);
+  assert.ok(m.every((c) => /^[0-5]$/.test(C.pVal(c))), 'cei mici: doar numere de la 0 la 5, fără cărți cu semne');
+  assert.strictEqual(C.patruNume('7r'), '7 roșu');
+  assert.strictEqual(C.patruNume('Dv'), '„Ia două” verde');
+  assert.strictEqual(C.patruNume('Px'), '„Ia patru”');
+  assert.deepStrictEqual(['3r', 'Sg', 'Cx', 'Px', '0a'].map(C.patruPuncte), [3, 10, 20, 20, 0]);
+  assert.strictEqual(C.patruFelPentru(0), 'mici');
+  assert.strictEqual(C.patruFelPentru(2), 'scoala');
+  // împărțirea: 7 cărți (cei mici 5), prima carte de jos e un număr
+  for (let seed = 1; seed < 80; seed++) {
+    const st = C.patruNou(seed, 4, 'usor', seed % 2 ? 'mici' : 'scoala');
+    assert.ok(st.maini.every((x) => x.length === (seed % 2 ? 5 : 7)));
+    assert.match(C.pVal(C.patruSus(st)), /^\d$/);
+  }
+  // ce se poate pune: aceeași culoare sau același număr; cărțile curcubeu oricând
+  const st = C.patruNou(3, 2);
+  st.jos = ['6v'];
+  assert.ok(C.patruMerge(st, '2v') && C.patruMerge(st, '6r') && C.patruMerge(st, 'Cx') && C.patruMerge(st, 'Dv'));
+  assert.ok(!C.patruMerge(st, '2r') && !C.patruMerge(st, 'Sa'));
+  st.jos = ['Sg'];
+  assert.ok(C.patruMerge(st, 'Sr'), 'semn peste același semn');
+});
+
+test('Patru culori: Stai o tură, Schimbă sensul, Ia două / Ia patru (se adună), culoarea aleasă, „Ultima carte!”', () => {
+  // ⛔ Stai o tură, în trei: Bipo sare peste rând
+  let st = C.patruNou(5, 3);
+  st.jos = ['4r'];
+  st.maini = [['Sr', '9g', '1a'], ['2r', '3r'], ['5r', '6r']];
+  C.patruMuta(st, { t: 'pune', c: 'Sr' });
+  assert.strictEqual(st.rand, 2);
+  assert.strictEqual(st.ultima.sare, 1);
+  // 🔄 Schimbă sensul, în trei: după Sclipi vine iar copilul, apoi Sclipi (nu Kooli)
+  st = C.patruNou(5, 3);
+  st.jos = ['4r'];
+  st.maini = [['Rr', '9g', '1a'], ['2g', '3g'], ['5r', '6r']];
+  C.patruMuta(st, { t: 'pune', c: 'Rr' });
+  assert.strictEqual(st.dir, -1);
+  assert.strictEqual(st.rand, 2);
+  // în doi, Schimbă sensul e ca Stai o tură: copilul mai joacă o dată
+  st = C.patruNou(5, 2);
+  st.jos = ['4r'];
+  st.maini = [['Rr', '9g', '1a'], ['2g', '3g']];
+  C.patruMuta(st, { t: 'pune', c: 'Rr' });
+  assert.strictEqual(st.rand, 0);
+  // ➕ Ia două + Ia patru se adună; copilul spune câte cărți ia și pierde rândul
+  st = C.patruNou(5, 2);
+  st.jos = ['4v'];
+  st.maini = [['Dv', '9g', '1a'], ['Px', '3g', '8a']];
+  C.patruMuta(st, { t: 'pune', c: 'Dv' });
+  assert.strictEqual(st.penal, 2);
+  assert.ok(!C.patruMerge(st, '3g') && C.patruMerge(st, 'Px'));
+  assert.throws(() => C.patruMuta(st, { t: 'pune', c: '3g' }), /nu se poate pune/);
+  assert.throws(() => C.patruMuta(st, { t: 'pune', c: 'Px' }), /culoarea/, 'cartea curcubeu cere culoarea');
+  C.patruMuta(st, { t: 'pune', c: 'Px', cul: 'a' });
+  assert.strictEqual(st.penal, 6);
+  assert.strictEqual(C.patruCuloare(st), 'a');
+  assert.throws(() => C.patruMuta(st, { t: 'trage' }), /ia cărțile/);
+  C.patruMuta(st, { t: 'ia', r: 6 });
+  assert.strictEqual(st.maini[0].length, 2 + 6);
+  assert.deepStrictEqual([st.corecte, st.intrebari, st.penal, st.rand], [1, 1, 0, 1]);
+  assert.ok(C.patruMerge(st, '8a') && !C.patruMerge(st, '3g'), 'după Ia patru se joacă culoarea aleasă');
+  // 📣 „Ultima carte!”: uitată → iei două; strigată → rămâi cu una
+  const s2 = C.patruNou(9, 2);
+  s2.jos = ['8r'];
+  s2.maini = [['9r', '5g'], ['5t', '6t', '7t']];
+  C.patruMuta(s2, { t: 'pune', c: '9r' });
+  assert.strictEqual(s2.maini[0].length, 1 + C.PATRU_UITAT);
+  const s3 = C.patruNou(9, 2);
+  s3.jos = ['8r'];
+  s3.maini = [['9r', '5g'], ['5t', '6t', '7t']];
+  C.patruMuta(s3, { t: 'pune', c: '9r', strig: true });
+  assert.strictEqual(s3.maini[0].length, 1);
+  // ultima carte pusă: partida s-a terminat
+  s3.rand = 0;
+  s3.jos.push('5r');
+  C.patruMuta(s3, { t: 'pune', c: '5g' });
+  assert.ok(s3.gata && s3.castigator === 0);
+  assert.deepStrictEqual(C.patruNumarare(s3), { cui: 1, fel: 'puncte', carti: ['5t', '6t', '7t'], valoare: 18 });
+  assert.throws(() => C.patruMuta(s3, { t: 'trage' }));
+});
+
+test('Patru culori: întrebările celor mici, partidele se termină, nu se pierde nicio carte, rejucarea, trișatul', () => {
+  // la cei mici Kooli întreabă din două în două ture: întâi culoarea, apoi numărul
+  const st = C.patruNou(11, 2, 'usor', 'mici');
+  st.jos = ['3g'];
+  assert.deepStrictEqual(C.patruIntrebare(st), { fel: 'culoare', corect: 'g' });
+  st.maini[0] = ['3a', '1r', ...st.maini[0]];
+  C.patruMuta(st, { t: 'pune', c: '3a', q: 'g' });
+  assert.deepStrictEqual([st.corecte, st.intrebari], [1, 1]);
+  assert.strictEqual(C.patruIntrebare(st), null, 'Kooli e la rând');
+  C.patruMuta(st, C.patruAI(st));
+  assert.strictEqual(C.patruIntrebare(st), null, 'tura a doua a copilului: fără întrebare');
+  C.patruMuta(st, C.patruAI(st));
+  C.patruMuta(st, C.patruAI(st));
+  assert.strictEqual(C.patruIntrebare(st)?.fel, 'numar');
+  assert.strictEqual(C.patruIntrebare(C.patruNou(11, 2, 'usor', 'scoala')), null, 'școlarii nu primesc întrebarea');
+  for (let seed = 1; seed <= 300; seed++) {
+    const n = 2 + (seed % 3);
+    const nivel = seed % 2 ? 'istet' : 'usor';
+    const fel = seed % 4 < 2 ? 'mici' : 'scoala';
+    const { st: s, mutari } = joacaPatru(seed, n, nivel, fel);
+    assert.ok(s.gata, `seed ${seed}`);
+    assert.strictEqual(s.maini.flat().length + s.talon.length + s.jos.length, fel === 'mici' ? 44 : 108);
+    assert.strictEqual(s.corecte, s.intrebari, 'a răspuns bine la tot');
+    const r = C.rejoaca('patru', seed, { jucatori: n, nivel, fel }, mutari);
+    assert.strictEqual(r.castigator, s.castigator);
+    assert.deepStrictEqual(C.patruNumarare(r), C.patruNumarare(s));
+  }
+  // trișatul: o carte pe care n-o are, o carte care nu se potrivește, cărți de luat inventate, mutări în plus
+  const { st: s, mutari } = joacaPatru(5, 2, 'usor', 'scoala');
+  assert.throws(() => C.rejoaca('patru', 5, { jucatori: 2, nivel: 'usor', fel: 'scoala' }, mutari.map((m) => (m.t === 'pune' ? { ...m, c: '99x' } : m))));
+  const s0 = C.patruNou(5, 2, 'usor', 'scoala');
+  const nuMerge = s0.maini[0].find((c) => !C.patruMerge(s0, c));
+  if (nuMerge) assert.throws(() => C.rejoaca('patru', 5, { jucatori: 2, nivel: 'usor', fel: 'scoala' }, [{ t: 'pune', c: nuMerge, cul: 'r' }]));
+  assert.throws(() => C.rejoaca('patru', 5, { jucatori: 2, nivel: 'usor', fel: 'scoala' }, [{ t: 'ia', r: 4 }]));
+  assert.throws(() => C.rejoaca('patru', 5, { jucatori: 2, nivel: 'usor', fel: 'scoala' }, [...mutari, { t: 'trage' }]), /Prea multe/);
+  assert.ok(s.gata);
+  // răspunsurile greșite ale celor mici se numără
+  const { st: g } = joacaPatru(8, 2, 'usor', 'mici', { greseste: true });
+  assert.ok(g.intrebari > 0 && g.corecte === 0);
+});
+
 test('serverul: regulile, partida rejucată, răspunsurile, bănuții cu plafon, abțibildurile', async () => {
   const { createApp, ensureSuperadmin } = require('../server/index');
   const K = require('../server/cartile');
@@ -235,8 +386,35 @@ test('serverul: regulile, partida rejucată, răspunsurile, bănuții cu plafon,
     assert.strictEqual(g.rezultat.corecte, 1);
     assert.ok(g.rezultat.bani >= K.BANI_RASPUNSURI);
 
+    // 🌈 Patru culori: rejucată pe server; numărătoarea de la final și răspunsurile bune aduc bănuți
+    require('../server/db').run("UPDATE cartile_partide SET zi = date(zi, '-1 day')");
+    assert.strictEqual(st.fel_patru, 'scoala');
+    assert.strictEqual((await p('POST', `${u}/start`, { joc: 'patru', jucatori: 5 })).status, 400);
+    s = (await p('POST', `${u}/start`, { joc: 'patru', jucatori: 3, nivel: 'usor', fel: 'mici' })).body;
+    assert.deepStrictEqual(s.opt, { jucatori: 3, nivel: 'usor', fel: 'mici' });
+    let pp = joacaPatru(s.seed, 3, 'usor', 'mici');
+    let num = C.patruNumarare(pp.st);
+    g = (await p('POST', `${u}/gata`, { id: s.id, mutari: pp.mutari, puncte: num.valoare })).body;
+    assert.strictEqual(g.rezultat.rezultat, pp.st.castigator === 0 ? 'castig' : 'pierdere');
+    assert.strictEqual(g.rezultat.intrebari, pp.st.intrebari + 1);
+    assert.strictEqual(g.rezultat.corecte, g.rezultat.intrebari);
+    assert.deepStrictEqual(g.rezultat.numarare, { cui: num.cui, fel: 'carti', valoare: num.valoare });
+    assert.strictEqual(g.rezultat.bani, (pp.st.castigator === 0 ? K.BANI_VICTORIE.patru.usor : 0) + K.BANI_RASPUNSURI);
+    // numărătoarea greșită: fără bănuții pentru răspunsuri
+    s = (await p('POST', `${u}/start`, { joc: 'patru', jucatori: 2, nivel: 'istet', fel: 'scoala' })).body;
+    pp = joacaPatru(s.seed, 2, 'istet', 'scoala');
+    num = C.patruNumarare(pp.st);
+    g = (await p('POST', `${u}/gata`, { id: s.id, mutari: pp.mutari, puncte: num.valoare + 1 })).body;
+    assert.strictEqual(g.rezultat.corecte, g.rezultat.intrebari - 1);
+    assert.strictEqual(g.rezultat.bani, pp.st.castigator === 0 ? K.BANI_VICTORIE.patru.istet : 0);
+    // trișatul: o partidă neterminată sau o carte inventată
+    s = (await p('POST', `${u}/start`, { joc: 'patru', jucatori: 2, fel: 'scoala' })).body;
+    assert.strictEqual((await p('POST', `${u}/gata`, { id: s.id, mutari: [{ t: 'pune', c: 'Px', cul: 'r', strig: true }] })).status, 400);
+    pp = joacaPatru(s.seed, 2, 'usor', 'scoala');
+    assert.strictEqual((await p('POST', `${u}/gata`, { id: s.id, mutari: pp.mutari.slice(0, 1) })).status, 400, 'partida neterminată');
+
     // regulile
-    for (const joc of ['razboi', 'macao', 'septica']) st = (await p('POST', `${u}/reguli`, { joc })).body;
+    for (const joc of ['razboi', 'macao', 'septica', 'patru']) st = (await p('POST', `${u}/reguli`, { joc })).body;
     assert.ok(st.jocuri.every((j) => j.reguli));
     assert.ok(noi.has('cartile-prima') && noi.has('cartile-reguli'), [...noi].join());
     if (castigMacao) assert.ok(noi.has('cartile-macao'));

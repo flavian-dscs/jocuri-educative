@@ -36,6 +36,7 @@ export async function calendarDirectorPagina({ params }) {
     try {
       d = await api.get(g ? `${base}?de=${g.de}&pana=${g.pana}` : base);
     } catch (ex) {
+      if (ex.status === 403 && !root.childNodes.length) throw ex; // prima deschidere, fără drept: pagina „🔒 Nu aveți acces”
       return root.replaceChildren(h('div', { class: 'form-error' }, ex.message));
     }
     if (!luna) {

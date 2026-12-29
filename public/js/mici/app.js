@@ -6,8 +6,14 @@
 //   👂 repetă ce a spus Kooli; 🔒 (ținut apăsat 3 secunde, apoi PIN-ul) duce la părinte;
 // - ☀️ soarele coboară pe cer cât se folosesc minutele zilei; la final, activitatea începută se termină,
 //   apoi soarele apune: „Gata! La revedere!” (un ritual, nu o tăiere bruscă);
-// - ▶ drumul zilei (poveste → joc → animale → pictură) și, dacă părintele lasă joaca liberă, cele 5 căsuțe;
-// - 🌙 povestea de noapte (doar sunet), după regulile de pe server.
+// - ▶ drumul zilei (poveste → joc → animale → pictură) și, dacă părintele lasă joaca liberă, cele 7 căsuțe
+//   (🎪 Joacă are 7 jocuri: puzzle, umbre, perechi, orchestra, mișcare, statuile, misiuni prin casă; joaca.js;
+//   🧱 Construim e Atelierul de construit: liber, „Fă ca mine” și construcțiile păstrate; atelier.js);
+// - 🌉 „Azi la grădiniță”: dacă părintele a legat copilul de grupa lui de la grădiniță, tema de azi a grupei și 1–2 jocuri
+//   pe aceeași temă (azi-gradinita.mjs); de la grădiniță vin doar tema și ziua;
+// - 🌙 povestea de noapte (doar sunet), după regulile de pe server;
+// - 🌼 Poienița lui Kooli și 📒 Albumul (poienita.js): după o activitate terminată, uneori apare ceva nou (o surpriză,
+//   nu o plată anunțată); nimic nu se ofilește și nu dispare. Părintele are 🧲 Fișa de frigider (frigider.js).
 // Fără bănuți, magazin, clasamente, chat sau reclame: oferta Premium o vede doar părintele, în setări.
 import { h } from '../ui.js';
 import * as Kooli from '../kooli.js';
@@ -63,8 +69,9 @@ function pagina(...copii) {
   opreste();
   urechea = null;
   laTimpGata = null;
-  document.body.classList.remove('m-noapte');
+  document.body.classList.remove('m-noapte', 'm-proiector');
   document.body.style.removeProperty('--m-intuneric');
+  if (document.fullscreenElement) document.exitFullscreen?.()?.catch?.(() => {}); // 🖥️ „pe proiector” se termină cu ecranul
   app.replaceChildren(h('main', { class: 'm-pagina' }, ...copii));
 }
 const faraInternet = (reia) => pagina(h('div', { class: 'm-card' }, h('div', { class: 'm-mare' }, '📡'), h('button', { class: 'm-btn mare', type: 'button', 'aria-label': 'Încearcă din nou', onclick: reia }, '🔄')));
@@ -116,16 +123,24 @@ const CASUTE = [
   ['numaram', '🔢', 'Numărăm'],
   ['animale', '🐾', 'Animale'],
   ['colorez', '🎨', 'Colorăm'],
+  ['joaca', '🎪', 'Joacă'],
+  ['atelier', '🧱', 'Construim'],
 ];
 
 function acasa(prima = false) {
   inActivitate = false;
   if (STARE.culcare) return seara();
   if (!maiPoate()) return gataPeAzi();
+  // 🌼 s-a ivit ceva nou în poieniță (după activitatea de adineauri): copilul vede sosirea acum, ca o surpriză
+  if (!prima && STARE.poienita?.noi > 0) return deschidePoienita();
   const drum = drumAzi();
+  const noi = STARE.poienita?.noi > 0;
   pagina(
     h('header', { class: 'm-sus' }, lacat(), cer(), btnUreche()),
-    h('div', { class: 'm-kooli' }, kooli(120)),
+    h('div', { class: 'm-kooli m-kooli-rand' },
+      h('button', { class: `m-poienita-btn ${noi ? 'nou' : ''}`, type: 'button', 'aria-label': 'Poienița lui Kooli', onclick: () => deschidePoienita() }, '🌼'),
+      kooli(120), h('span')),
+    STARE.gradinita ? cardGradinita() : null,
     h('button', { class: 'm-start', type: 'button', 'aria-label': 'Drumul zilei', onclick: () => pasDrum(drum.pas) },
       h('span', { class: 'm-pietre' }, ...DRUM.map((d, i) => h('span', { class: i < drum.pas ? 'facut' : i === drum.pas ? 'acum' : '' }, d.ic))),
       h('span', { class: 'm-play' }, drum.pas >= DRUM.length ? '🌟' : '▶')),
@@ -142,6 +157,73 @@ function acasa(prima = false) {
   }
 }
 
+// ------------------------------------------------------------------ 🌉 Azi la grădiniță
+let aziGr = null; // { cheie, zi } ziua de azi, încărcată o dată
+async function ziuaGradinitei() {
+  const g = STARE.gradinita;
+  const cheie = `${g.saptamana.id}:${g.zi}`;
+  if (aziGr?.cheie === cheie) return aziGr.zi;
+  const A = await import('./azi-gradinita.mjs');
+  const sapt = await A.saptamanaDin(g.saptamana.id).catch(() => null);
+  const zi = A.ziuaDeAzi(sapt || { id: g.saptamana.id, titlu: g.saptamana.titlu, emoji: g.saptamana.emoji, zile: [] }, g.zi);
+  aziGr = { cheie, zi: { ...zi, titlu: g.saptamana.titlu, emoji: g.saptamana.emoji }, A };
+  return aziGr.zi;
+}
+function cardGradinita() {
+  const g = STARE.gradinita;
+  const text = h('span', { class: 'm-azi-text' }, h('b', {}, 'Azi la grădiniță'), h('span', {}, `${g.saptamana.emoji} ${g.saptamana.titlu}`));
+  const b = h('button', { class: 'm-azi-gr', type: 'button', 'aria-label': 'Azi la grădiniță', onclick: () => aziLaGradinita() },
+    h('span', { class: 'm-azi-emo', 'aria-hidden': 'true' }, '🌉'), text);
+  ziuaGradinitei().then((z) => { if (z.idee && b.isConnected) text.append(h('span', { class: 'm-mic' }, z.idee)); }).catch(() => {});
+  return b;
+}
+async function aziLaGradinita() {
+  ton('atinge');
+  if (!maiPoate()) return gataPeAzi();
+  stat('mici', 'azi_gradinita');
+  const z = await ziuaGradinitei().catch(() => null);
+  if (!z) return acasa();
+  activitate((loc) => {
+    const parti = [
+      h('div', { class: 'm-azi-mare', 'aria-hidden': 'true' }, z.emoji, z.ziEmoji && !z.joc ? ` ${z.ziEmoji}` : ''), // desenul zilei ar spune răspunsul jocului
+      h('p', { class: 'm-text-parinte' }, z.idee ? `Azi la grădiniță: ${z.titlu}. ${z.idee}` : `Săptămâna aceasta la grădiniță: ${z.titlu}.`),
+    ];
+    if (z.weekend) parti.push(h('p', { class: 'm-text-parinte' }, `Pentru weekend: ${z.weekend.titlu}. ${z.weekend.cum}`));
+    if (z.joc) parti.push(...jocGradinita(z.joc, aziGr.A));
+    if (STARE.setari.joaca_libera && z.activitati.length) {
+      parti.push(h('div', { class: 'm-azi-activitati' }, ...z.activitati.map((a) => h('button', {
+        class: `m-joc-joaca c-${a.casuta}`, type: 'button', 'aria-label': a.eticheta,
+        onclick: () => deschide(a.casuta, () => aziLaGradinita(), a.deschide ? { deschide: a.deschide } : {}),
+      }, a.ic))));
+    }
+    loc.replaceChildren(h('div', { class: 'm-azi-ecran' }, ...parti));
+    urechea = () => spune(aziGr.A.SPUNE_AZI.uite);
+    urechea();
+  });
+}
+/** Jocul zilei (același ca la „📚 Împreună”): părintele citește întrebarea, copilul atinge imaginea. */
+function jocGradinita(q, A) {
+  let incercari = 0;
+  let gata = false;
+  const butoane = q.variante.map((v, i) => h('button', { class: 'm-varianta', type: 'button', 'aria-label': v.nume, onclick: (e) => {
+    if (gata) return;
+    ton('atinge');
+    if (i === q.corect) {
+      gata = true;
+      e.currentTarget.classList.add('bine');
+      butoane.forEach((b, k) => k !== i && b.classList.add('stins'));
+      ton('bine');
+      bucurie(true);
+      return spune(A.LAUDE_AZI[Math.floor(Math.random() * A.LAUDE_AZI.length)]);
+    }
+    incercari++;
+    e.currentTarget.classList.add('nu');
+    spune(A.SPUNE_AZI.maiIncearca);
+    if (incercari >= 2) butoane[q.corect].classList.add('arata');
+  } }, h('span', { class: 'm-emo' }, v.emoji)));
+  return [h('p', { class: 'm-text-parinte' }, `Întrebați: ${q.intrebare}`), h('div', { class: `m-variante n${butoane.length}` }, ...butoane)];
+}
+
 /** Un ecran de activitate: bara (🏠, Kooli mic, 👂) și locul jocului. */
 function activitate(construieste) {
   inActivitate = true;
@@ -155,10 +237,30 @@ function activitate(construieste) {
   construieste(loc, {
     copil: COPIL.id, varsta: COPIL.varsta || STARE.varsta || 5, api, maiPoate, bucurie,
     urechea: (f) => (urechea = f), laTimpGata: (f) => (laTimpGata = f),
+    // 🔍 Misiuni prin casă: cât timp copilul caută prin casă, minutele zilei nu curg (pulsul nu numără)
+    pauzaMinute: (da) => (inActivitate = !da),
+    facut,
   });
 }
 
-async function deschide(id, laFinal = () => acasa()) {
+/** 🌼 O activitate terminată: intră în jurnalul zilei; uneori aduce ceva nou în poieniță (se vede la întoarcerea acasă). */
+async function facut(fel, ce = '', titlu = '') {
+  try {
+    const r = await api(`/copii/${COPIL.id}/mici/facut`, { fel, ce: String(ce || ''), titlu: String(titlu || '') });
+    if (r?.nou) STARE.poienita = { noi: (STARE.poienita?.noi || 0) + 1 };
+  } catch { /* fără internet: activitatea nu se pierde pentru copil, doar nu intră în jurnal */ }
+}
+
+async function deschidePoienita() {
+  ton('atinge');
+  if (!maiPoate()) return gataPeAzi();
+  stat('mici', 'poienita');
+  STARE.poienita = { noi: 0 }; // sosirea se vede o dată (și fără internet nu se repetă la nesfârșit)
+  const { poienitaEcran } = await import('./poienita.js');
+  return activitate((loc, o) => poienitaEcran(loc, { ...o, poza: Kooli.pozaKooli(COPIL) }));
+}
+
+async function deschide(id, laFinal = () => acasa(), extra = {}) {
   ton('atinge');
   if (!maiPoate()) return gataPeAzi();
   stat('mici', id); // 📊 ce căsuțe se folosesc (fără ce face copilul acolo)
@@ -179,6 +281,14 @@ async function deschide(id, laFinal = () => acasa()) {
   if (id === 'colorez') {
     const { colorezEcran } = await import('./colorez.js');
     return activitate((loc, o) => colorezEcran(loc, { ...o, laFinal }));
+  }
+  if (id === 'joaca') {
+    const { joacaEcran } = await import('./joaca.js');
+    return activitate((loc, o) => joacaEcran(loc, { ...o, ...extra, laFinal }));
+  }
+  if (id === 'atelier') {
+    const { atelierEcran } = await import('./atelier.js');
+    return activitate((loc, o) => atelierEcran(loc, { ...o, ...extra, laFinal }));
   }
 }
 
@@ -266,6 +376,67 @@ async function deschideImpreuna() {
   impreuna({ copil: COPIL, inapoi: () => setariParinte(), arata: (el) => (pagina(el), document.body.classList.add('m-adult')) });
 }
 
+// 🧲 Fișa de frigider: rezumatul săptămânii, fișa de tipărit și întrebările de la masă
+async function deschideFrigider() {
+  const { frigider } = await import('./frigider.js');
+  frigider({ copil: COPIL, api, inapoi: () => setariParinte(), arata: (el) => (pagina(el), document.body.classList.add('m-adult')) });
+}
+
+/**
+ * 🌉 Azi la grădiniță: părintele lipește linkul paginii copilului de la grădiniță, vede al cui e și bifează acordul.
+ * De la grădiniță vin doar tema săptămânii și ziua; legătura se desface oricând.
+ */
+function sectiuneGradinita(nume) {
+  const loc = h('section', { class: 'm-set' }, h('h2', {}, '🌉 Azi la grădiniță'));
+  const corp = h('div');
+  loc.append(corp);
+  const eroare = (e) => corp.append(h('div', { class: 'm-eroare' }, e.message));
+  const u = `/copii/${COPIL.id}/mici/gradinita`;
+  const explic = () => h('p', { class: 'm-mic' }, 'Spre acasă vine doar tema săptămânii de la grupă și ziua (luni–vineri). Nimic despre prezență, rapoarte, plăți sau alți copii, iar grădinița nu vede nimic din ce face copilul acasă.');
+  const arata = async () => {
+    let legat = null;
+    try { legat = (await api(u)).legat; } catch (e) { return eroare(e); }
+    if (legat) {
+      corp.replaceChildren(
+        h('p', {}, `Legat de ${legat.grupa || 'grupa'}, ${legat.gradinita} (${legat.prenume}). Pe ecranul copilului apare „Azi la grădiniță”: tema de azi a grupei, cu 1–2 jocuri pe aceeași temă.`),
+        explic(),
+        h('button', { class: 'm-btn', type: 'button', onclick: async () => {
+          try { await api(u, null, 'DELETE'); STARE = await api(`/copii/${COPIL.id}/mici`); aziGr = null; arata(); } catch (e) { eroare(e); }
+        } }, '✂️ Desfaceți legătura'));
+      return;
+    }
+    const link = h('input', { type: 'url', placeholder: 'https://…/gradinita/p/…', 'aria-label': 'Linkul paginii de la grădiniță', class: 'm-camp' });
+    const verifica = h('button', { class: 'm-btn', type: 'button' }, '🔎 Verificați linkul');
+    const rezultat = h('div');
+    verifica.onclick = async () => {
+      rezultat.replaceChildren();
+      try {
+        const { copil } = await api(u, { link: link.value, doar_verifica: true });
+        const acord = h('input', { type: 'checkbox' });
+        const leaga = h('button', { class: 'm-btn verde', type: 'button', disabled: true }, '🌉 Legați');
+        acord.onchange = () => { leaga.disabled = !acord.checked; };
+        leaga.onclick = async () => {
+          try {
+            await api(u, { link: link.value, acord: acord.checked });
+            STARE = await api(`/copii/${COPIL.id}/mici`);
+            aziGr = null;
+            arata();
+          } catch (e) { rezultat.append(h('div', { class: 'm-eroare' }, e.message)); }
+        };
+        rezultat.replaceChildren(
+          h('p', {}, `Am găsit: ${copil.prenume}, ${copil.grupa || 'fără grupă'}, ${copil.gradinita}.`),
+          h('label', { class: 'm-comutator' }, acord, h('span', {}, `Sunt de acord ca aplicația de acasă să primească de la grădiniță tema zilei, pentru ${nume}.`)),
+          leaga);
+      } catch (e) { rezultat.replaceChildren(h('div', { class: 'm-eroare' }, e.message)); }
+    };
+    corp.replaceChildren(
+      h('p', {}, `Dacă ${nume} merge la o grădiniță care folosește sKOOLplay, puteți vedea acasă aceeași temă ca la grupă. Lipiți aici linkul paginii copilului de la grădiniță (cel primit de la educatoare).`),
+      link, verifica, rezultat, explic());
+  };
+  arata();
+  return loc;
+}
+
 async function setariParinte(mesaj = null) {
   document.body.classList.add('m-adult');
   let culcare = null; // ora de culcare: aceeași setare ca la școlari (server/setari-copil.js)
@@ -314,6 +485,11 @@ async function setariParinte(mesaj = null) {
       h('h2', {}, `📚 Împreună cu ${nume}`),
       h('p', {}, 'Ideea zilei pe săptămâni, povești de citit cu voce tare, rutinele, emoțiile și siguranța. Le citiți dumneavoastră, copilul ascultă și arată răspunsul.'),
       h('button', { class: 'm-btn', type: 'button', onclick: () => deschideImpreuna() }, '📚 Deschideți')),
+    sectiuneGradinita(nume),
+    h('section', { class: 'm-set' },
+      h('h2', {}, '🧲 Fișa de frigider'),
+      h('p', {}, `Din fiecare vineri: ce a făcut ${nume} în săptămâna aceasta, o fișă de tipărit legată de tema săptămânii și 3 întrebări de pus la masă.`),
+      h('button', { class: 'm-btn', type: 'button', onclick: () => deschideFrigider() }, '🧲 Deschideți fișa')),
     h('section', { class: 'm-set' },
       h('h2', {}, 'Vârsta'),
       h('p', {}, 'Jocurile se potrivesc vârstei: câte imagini sunt de ales, până la cât se numără, ce întrebări apar.'),
@@ -325,7 +501,7 @@ async function setariParinte(mesaj = null) {
       s.premium ? null : h('p', { class: 'm-mic' }, '15 și 20 de minute pe zi sunt în Premium.')),
     h('section', { class: 'm-set' },
       h('h2', {}, 'Joaca liberă'),
-      comutator('joaca_libera', s.setari.joaca_libera, `${nume} poate alege singur(ă) căsuțele: Povești, Gândesc, Numărăm, Animale, Colorăm.`),
+      comutator('joaca_libera', s.setari.joaca_libera, `${nume} poate alege singur(ă) căsuțele: Povești, Gândesc, Numărăm, Animale, Colorăm, Joacă (puzzle, umbre, perechi, orchestra, jocuri de mișcare și misiuni prin casă) și Construim (atelierul cu piese).`),
       h('p', { class: 'm-mic' }, 'Dacă o opriți, rămâne doar drumul zilei: o poveste, un joc, animalele și o pictură, în această ordine.')),
     h('section', { class: 'm-set' },
       h('h2', {}, '🌙 Povestea de noapte'),

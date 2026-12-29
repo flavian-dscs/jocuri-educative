@@ -84,7 +84,7 @@ aplicația.”
    - Jocurile la clasă: echipe, pornire, rezultate
    - Limbile străine: engleză (programă), franceză, germană, spaniolă, italiană (extracurricular)
    - Întrebările: banca, întrebările mele, împărtășirea
-   - Steluțele clasei, planul zilei, provocarea zilnică
+   - Steluțele clasei, planul zilei, provocarea zilnică, 🧭 Expediția clasei pe hartă și pașii adăugați de mână (`clasa-expeditie`, `clasa-expeditie-pasi`, v138)
    - Tema pentru acasă și legătura cu părinții
    - Testele de unitate, calificativele, diplomele
    - Pregătirea pentru Evaluarea Națională (II și IV): testele de antrenament, punctajele pe itemi, raportul
@@ -118,14 +118,20 @@ aplicația.”
    - Premium; duelul live părinte–copil; prietenii copilului
    - „🧭 Harta mea”, „📊 Săptămâna”, bănuții, promisiunea, legarea de școală, mesajele
    - 🏙️ Orașul sKOOLplay și casele personajelor de pe Strada personajelor (`familie-oras`, v129)
+   - Acasă 3–6 ani: ecranul celor mici (`familie-mici`), 🎪 Joacă (`familie-mici-joaca`), 📚 Împreună (`familie-mici-impreuna`),
+     🌼 Poienița lui Kooli și 📒 Albumul (`familie-mici-poienita`, v138), 🧲 Fișa de frigider (`familie-mici-frigider`, v138)
    - Unde e ajutorul: **📘 Ajutor** în zona părintelui, **📘 Cum încep?** pe ecranul de intrare
+   - 🧱 Atelierul de construit al copilului de 3–6 ani: liber, „Fă ca mine”, construcțiile păstrate (`familie-mici-atelier`, v138)
+   - 🌉 „Azi la grădiniță”: legarea copilului mic de grupa lui, ce trece spre acasă, desfacerea (`familie-mici-gradinita`, v138)
 8. **Invită un coleg** și perioada gratuită a școlii
 9. **Contul meu**: date, parolă, notificări
 10. **Ce e nou** (pe versiuni)
 11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, programul pe 13 săptămâni, ideile de activități, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
-    cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță
-12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
-    anunțurile și cererile, prânzul, gustarea și alergiile, linkul părinților, pagina părinților de la after-school
+    cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță, sosirea și plecarea (v138), dimineața grupei (v138), opționalele la grădinița privată și plățile primite (v138), notificările familiei (v138),
+    jurnalul de observații, fișa de apreciere și ciorna Raportului descriptiv (v138), acordurile părinților, stimulentul și „Masă sănătoasă”, trusa de pornire (v138), înscrierile online și lista de așteptare, la grădinița privată (v138)
+12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
+    anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138), notificările familiei (v138),
+    tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138), înscrierile online și lista de așteptare (v138)
 
 ## Unde stau articolele (sursa unică)
 
@@ -231,6 +237,225 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v138 (publicată pe 29.12.2026)
+- **🚶 Tura de azi** la after-school: rundele zilei pe școală și oră, cine merge, bifele pe stradă „✓ L-am luat” / „nu era
+  la școală” (cu telefoanele familiei), ⏰ când trece ora, „✓ Au sosit toți la centru”, rânduri mari pentru telefon și
+  tipărire; **🗓️ Școlile și orele** pentru fiecare copil (articolele `after-school-tura`, `after-school-orele-scoli`).
+- **📒 Temele de la învățătoare** la after-school: familia leagă singură pagina de școală (cu acordul ei), iar în fila
+  „📚 Temele” apar titlul, lecțiile și termenul ca sugestie (articolele `after-school-teme-invatatoare`, `after-school-legatura-scoala`).
+- **📈 Raportul lunii** la after-school: ciorna din datele lunii (fără AI, fără note), „📤 Trimite” / „📤 Trimite tuturor”,
+  familia „✓ Am citit” (articolul `after-school-raport-lunar`; pagina părintelui: `after-school-pagina-parinte`).
+- **🔔 Notificările familiilor** (grădinița, after-school-ul și școala, pe pagina părinților cu linkul copilului): cardul
+  „🔔 Notificări” cu ce e nou (copilul a ajuns, a plecat și cu cine, raportul zilei e gata, anunț nou, răspuns la o cerere,
+  mesaj de la învățător, suma de plată a lunii și plata primită), clopoțelul cu câte sunt necitite, **✓ Marchează citite**,
+  **⚙️ Ce notificări primiți** și **🔔 Primiți notificări pe telefon** (pe mai multe telefoane, cu **🔕 Opriți pe acest
+  telefon**; doar când platforma are cheile pentru telefon). „A ajuns” o dată pe zi, cel mult 20 pe zi pe telefon, nimic
+  despre alți copii; se șterg după 90 de zile. Articolele `gradinita-notificari-parinte`, `after-school-notificari-parinte`,
+  `familie-notificari-link` și notele pentru personal (sosirea, prezența, anunțurile, cererile, raportul, închiderea lunii).
+- **🔒 Nu aveți acces la această pagină** (școala): o pagină a școlii deschisă după adresă de un rol fără drept (de exemplu un
+  profesor la „Profesori și personal”) spune asta, cu butonul **⬅ Înapoi la pagina mea**, în loc de o pagină goală;
+  la fel paginile clasei altui învățător (și „💬 Legătura cu părinții”, „📝 Raportul zilei”, „📅 Planificarea”, care arătau
+  doar un rând de eroare).
+- **🌼 Poienița lui Kooli și 📒 Albumul cu descoperiri (Acasă 3–6 ani)**: butonul 🌼 de lângă Kooli deschide o poieniță
+  care se umple încet: după o activitate terminată (poveste ascultată, joc dus la capăt, pictură, animalele din Muzeu),
+  la prima și la a treia din zi apare ceva nou (flori, copacul în 3 etape, iazul cu rața și puii, casa lui Kooli în 3 etape,
+  animale, cerul, lucrurile anotimpului), ca o surpriză; la unele copilul alege locul („Unde?” și 3 cercuri ✨). Atingi un
+  lucru: se mișcă, Kooli îi spune numele (doar cuvinte înregistrate) și se aude sunetul lui; florile și animalele se mută cu
+  degetul. Nimic nu se ofilește și nu dispare, fără serii de zile; anotimpul urmează calendarul. 📒 Albumul are pagini pe
+  grupe, cu „A apărut când…” pentru părinte (articolul nou `familie-mici-poienita`).
+- **🧲 Fișa de frigider (Acasă 3–6 ani, pentru părinte)**: în setările celor mici, **🧲 Deschideți fișa**: din fiecare vineri,
+  săptămâna copilului pe scurt (zilele, poveștile, jocurile, picturile, ce a apărut în poieniță), 3 întrebări de pus la masă
+  și **🖨️ Tipăriți fișa**: două pagini A4 (fișa copilului: încercuiește, numără și colorează, unește perechile, după vârstă;
+  pagina pentru frigider). Tema: cea din 📚 Împreună sau din calendarul anului școlar (articolul nou `familie-mici-frigider`).
+- **✍️ Acordurile părinților (grădinița și after-school-ul)**: directorul face lista din modelele propuse (fotografii în
+  albumul grupei, pe pagina publică, ieșirile, informarea despre rapoarte, crema de soare; la after-school și drumul de la
+  școală; textele: model propus, de verificat cu un jurist) sau scrie un acord; părintele răspunde „Da” sau „Nu” cu numele
+  ca semnătură și își poate schimba răspunsul oricând (istoricul rămâne). Textul schimbat cere din nou răspunsul; fără
+  răspuns = „Nu”. Fila grupei „✍️ Acordurile”: fiecare copil, istoricul și lista de tipărit pentru un acord (articolele
+  `gradinita-acorduri`, `gradinita-acorduri-grupa`, `gradinita-acorduri-parinte`, `after-school-acorduri`, `after-school-acorduri-parinte`).
+- **💶 Stimulentul educațional și „Masă sănătoasă” (grădinița de stat)**: tabelul lunii pe grupă, din prezența notată
+  (prezent, absent pentru boală, cu alt motiv, fără motiv, coloana de completat pentru absențele motivate), bifele puse de
+  director, porțiile pe zi; de tipărit și pentru Excel. Tabel de lucru, nu documentul oficial (articolul `gradinita-stimulent`).
+- **🚀 Trusa de pornire (grădinița)**: opt pași bifați singuri din datele reale, datele grădiniței și scrisoarea pentru
+  părinți, de tipărit (articolul `gradinita-pornire`).
+- **🗺️ Expediția grupei** (after-school, fila **🗺️ Expediția**) și **🧭 Expediția clasei** (școala, în meniul „Clasa mea”):
+  o călătorie pe hartă a întregii grupe sau clase, pe tot anul școlar: „Expediția prin România” (36 de opriri) sau
+  „În jurul lumii” (29 de opriri). Pașii vin din ce se face deja în aplicație (after-school: prezența, temele terminate de
+  cel puțin jumătate din grupă, o rundă din „🎲 După teme”; școala: un joc pe tablă, o lecție predată, o zi în care
+  jumătate din clasă a lucrat, testul săptămânii), cel mult 3 pe zi, plus cel mult 2 pași pe zi adăugați de mână, cu motiv
+  și fără numele copiilor. La fiecare 12 pași, o oprire nouă: sărbătoarea pe ecranul mare, cu o informație adevărată despre
+  loc și provocarea opririi (cântec, joc de mișcare, 5 minute de vorbă, desen). Fără clasament și fără nume de copii.
+  Familiile văd un singur rând: „Grupa/Clasa a ajuns la …” (articolele `after-school-expeditie`, `clasa-expeditie`, `clasa-expeditie-pasi`).
+- **🧱 Atelierul de construit** (Acasă 3–6 ani, căsuța nouă 🧱 Construim): piese mari (cubul, dreptunghiul, triunghiul,
+  arcul, cilindrul, acoperișul, roata) trase din tavă, cu fizică blândă (se așază, se răstoarnă moale, alunecă de pe vârfuri,
+  nimic nu se strică); „Fă ca mine” cu 10 modele (3–4 piese la 3 ani, până la 9 la 6 ani), confetti și laudă înregistrată;
+  construcțiile păstrate ca date, în galerie (articolul `familie-mici-atelier`).
+- **🌉 „Azi la grădiniță”** (Acasă 3–6 ani, cu `ACASA_MICI` pornit): părintele leagă copilul mic de grupa lui (linkul paginii
+  de la grădiniță + acordul); pe ecranul copilului apare tema de azi a grupei, jocul zilei și 1–2 jocuri pe aceeași temă.
+  De la grădiniță vin doar tema săptămânii și ziua. Pagina părinților de la grădiniță are invitația „🌉 Azi la grădiniță, și
+  acasă” (articolele `familie-mici-gradinita`, `gradinita-pagina-parinte`, `gradinita-anul-grupei`).
+- **🎲 Jocurile clasei** (acasă): toate cele 19 jocuri de la școală, într-un singur loc pe ecranul copilului, cu modurile
+  fiecăruia (singur, cu Kooli, cu familia, cu un prieten) și cu explicația celor care se deschid mai târziu; pentru părinte,
+  **🎲 Jocurile acasă** în Zona părintelui (articolul `familie-jocurile-clasei`).
+- **🎓 Școala jocurilor**: Kooli îi învață pe copii jocuri clasice, ca la șah: „📜 Cum se joacă?”, joc cu Kooli pe 3
+  niveluri, joc cu familia, insignă. Primul joc: **dominoul** (piese până la 4–4 cu număratul punctelor pentru cei mici,
+  setul întreg cu adunarea punctelor pentru școlari). Urmează Moara, Mancala, Pătrățelele, Damele (articolul `familie-scoala-jocuri`).
+- **🌈 Patru culori** în „🃏 Cărțile lui Kooli”: joc de cărți cu culori și numere (pachetul „Pentru cei mici”, 0–5, și
+  „Pentru școlari”, cu Stai o tură, Schimbă sensul, Ia două, Schimbă culoarea, Ia patru), cu „📣 Ultima carte!” și
+  număratul punctelor la final (articolul `familie-cartile`).
+- **🏗️ Lumea Cuburilor**: 11 provocări de construit cu planul transparent pe insulă (turn, căsuță, steag, pod, fluture
+  în oglindă…), animăluțe care se plimbă, ziua și noaptea, comoara zilei, uneltele Înapoi, Linie, Vopsește și Poză,
+  cuburi noi (trambulină, ușă, flori) (articolul `familie-lume-cuburi`).
+- **🏙️ Orașul mai mare**: Drumul mare în jurul fiecărui cartier, cu poduri, tunel, rampe, tren cu barieră, Târgul,
+  Cariera și Cabana de la munte; misiuni (coletul, pasagerul, cursa, parcarea, săriturile, piesele de puzzle, trenul),
+  harta mică, claxonul, noaptea; vehicule noi: tractorul și mașina de curse (articolul `familie-oras`).
+- **🚪 Sosirea, plecarea și „cine îl ia” la grădiniță** (de stat și privată; analiza pieței, propunerea 4): aceeași filă ca
+  la after-school, **🚪 Sosire și plecare**. **✓ A sosit** notează ora și trece copilul prezent (prezența se notează o
+  singură dată); la **🚪 Pleacă** educatoarea alege cine a venit din lista 👥 a copilului; dacă persoana nu e pe listă și
+  nici familia n-a anunțat-o azi („🚸 Cine îl ia azi”), apare o atenționare, fără să oprească plecarea. Nou și pentru
+  after-school: familia adaugă persoane pe listă de pe pagina ei (**+ Adaugă o persoană**: numele, cine este, telefonul
+  opțional) și le scoate doar pe cele adăugate de ea (personalul le vede cu „✍️ de la familie”); pe cele trecute de
+  centru le scoate doar centrul. Fără CNP, dată de naștere sau serie de buletin. Grădinița demo are lista la fiecare copil
+  (articolele `gradinita-sosire-plecare`, `gradinita-pagina-parinte`, `after-school-sosire-plecare`).
+- **🎲 Jocul grupei v2 (grădinița)**: în fiecare zi a celor 36 de săptămâni, pe lângă întrebări, trei jocuri noi pe tema
+  zilei: **🧩 Ordonează povestea** (3 cartonașe la grupa mică, 4 la mijlocie și mare, atinse în ordine sau trase în căsuțe,
+  apoi povestea spusă de la 1), **🧺 Sortează** (2 coșuri, 3 la grupa mare; imaginea se atinge și apoi coșul, sau se trage)
+  și **🔁 Continuă modelul** (AB la mică, AAB/ABB la mijlocie, ABC la mare); runda **🃏 Memorie** cu 6 perechi pe
+  săptămână (6 / 8 / 12 cărți după grupă, echipele întorc pe rând). Educatoarea alege **Scurt (8)** sau „Lung” (toate
+  jocurile zilei). 180 de povești, 180 de sortări, 180 de modele și 36 de jocuri de memorie, originale (articolul
+  `gradinita-jocul-grupei`).
+- **🗺️ Harta anului grupei (grădinița)**: din „🗓️ Anul grupei” și din „Azi la grupă”, pe videoproiector: cele 36 de
+  săptămâni ca un drum cu 36 de opriri, cu imaginea temei; săptămânile bifate „✓ Am terminat” se aprind în culoarea temei
+  anuale, mascota grupei (aleasă de educatoare) stă pe săptămâna de acum, iar o săptămână nou aprinsă e sărbătorită;
+  insigna „🏅 Am terminat tema!” pentru fiecare dintre cele 6 teme anuale. Doar de privit, fără puncte. Grupele demo au
+  13–15 săptămâni aprinse (articolul `gradinita-harta-anului`).
+- **☀️ Dimineața grupei (grădinița)**: întâlnirea de dimineață pe videoproiector, din „Azi la grupă”: ce zi e azi (cu ieri
+  și mâine), data, luna și anotimpul, vremea aleasă de copii prin atingere (☀️ ⛅ 🌧️ ❄️ 💨, fără internet), „Câți suntem
+  azi?” (atâtea 🙂 câți copii sunt prezenți azi în 📋 Prezența, de atins și numărat împreună; fără nume sau fotografii),
+  emoția grupei (copiii arată o față, educatoarea atinge; nu se salvează nimic) și ideea zilei, cu **🖥️ Arată copiilor**
+  și **🎲 Jocul grupei** (articolul `gradinita-dimineata`).
+- **💳 Încasările (after-school)**: pagina nouă din meniu (administrator, recepție, contabilitate), pe același calcul ca
+  situația lunară a grădiniței private. Abonamentul lunar pe programul copilului (complet / scurt / doar teme), masa pe zile
+  (cu reportul zilelor de absență, după regulă), **🎨 Opționalele** (cluburi cu preț pe lună, alese la fiecare copil cu ✏️),
+  reducerea pentru frați (procent din abonament) și reducerea în procente. **🔒 Închide luna** trimite suma familiilor
+  („💰 Cât aveți de plată”, cu abonamentul, opționalele, contul pentru plată și textul de la detaliile plății).
+  **🧾 Pentru facturare (SmartBill, Oblio)** descarcă un CSV cu un rând pe fiecare poziție de factură (Luna, Client, Copilul,
+  Grupa, Produs, Cantitate, UM, Pret unitar, Valoare, Moneda, Referinta), de importat în programul de facturare. Fără plată
+  online și fără e-Factura: e un tabel de lucru (articolul `after-school-incasari`).
+- **📚 Opționalele și 💵 plățile primite (after-school și grădinița privată; plățile și la grădinița de stat)** (cerut de
+  Flavian): la plata lunii, **📚 Opționalele** au acum descrierea (cel mult 300 de caractere, o văd părinții), orarul
+  („Marți și joi, 16:00–16:45”), cine le ține și pentru ce vârstă sau clase; **✏️ Schimbă**, **Scoate** și **👥 Copiii
+  înscriși** (lista copiilor fiecărui opțional, de tipărit). Le are și grădinița privată, la „💰 Situația lunară de plată”,
+  unde fiecare copil primește cu ✏️ programul lui („Ca grupa” sau normal / prelungit / săptămânal) și opționalele; grădinița
+  de stat nu are opționale. În locul bifei „Plătit”, **💵 Plățile** la fiecare copil dintr-o lună închisă: una sau mai multe
+  plăți (suma, ziua, numerar / card / transfer bancar, numărul chitanței sau al facturii, o notă internă), cu **💾 Trece
+  plata** și ștergerea cu 🗑️ (rămâne în jurnal). Rândul arată „De plată”, „Plătit” (neplătit / parțial / plătit) și „Rest”
+  (sau „plătit în plus”), sus totalurile lunii (de încasat, încasat, rest); **⬇️ Pentru Excel** pune și plățile. Bifele vechi
+  „Plătit” devin o plată cu toată suma, „Fără detalii”. Luna închisă păstrează fiecare opțional cu prețul de atunci. Părinții
+  văd la „💰 Cât aveți de plată” din ce se compune suma (taxa sau abonamentul, masa, fiecare opțional, reducerile), plățile
+  primite, restul și contul, iar la „📚 Opționalele” opționalele copilului (descrierea, orarul, prețul) și, strânse,
+  celelalte, doar ca informație (articolele `after-school-optionale`, `after-school-plati`, `gradinita-optionale`,
+  `gradinita-plati`). Demo-ul after-school-ului are 4 opționale și luna trecută închisă, cu plăți plătite, parțiale și neplătite.
+- **🔐 Codul de predare (after-school)**: fiecare persoană de pe lista celor care pot veni după copil primește un cod de
+  4 cifre, pe care îl vede doar familia (pe pagina ei, cu **🔄 Cod nou**); părintele poate face și un cod de o zi
+  (**+ Fă un cod de o zi**) pentru cineva care vine o singură dată. La **🚪 Pleacă**, animatorul tastează codul: dacă se
+  potrivește, apare numele persoanei; dacă nu, atenționare (nu blocare), iar încercarea se notează în jurnal. După 5 coduri
+  greșite pe zi la un copil, verificarea se oprește până a doua zi. Personalul nu vede codurile (articolele
+  `after-school-cod-predare` și `after-school-coduri-parinte`).
+- **🎪 Joacă (Acasă 3–6 ani)**: o căsuță nouă pe ecranul copilului, cu 7 jocuri originale, fără citit: 🧩 **Puzzle-ul care
+  sună** (4, 6 sau 9 piese după vârstă; poze din Muzeu, scene cu animale sau picturile copilului; la final animalul își face
+  sunetul), 🌑 **Umbra cui e?** (2–4 desene de ales), 🃏 **Perechi cu sunet** (4–12 cărți; poză + poză sau poză + sunet),
+  🥁 **Orchestra** (7 instrumente și „ecoul”: un ritm de 2–4 bătăi de repetat), 🐸 Mișcă-te ca… și 🗿 **Statuile** (jocuri
+  de mișcare, cu 🖥️ „pe proiector” pentru grupă) și 🔍 **Misiuni prin casă** (copilul caută ceva roșu, ceva rotund, 3 linguri;
+  timpul petrecut prin casă nu intră în minutele zilei). Fără cronometru, fără sunet de greșeală, fără bănuți; Kooli spune doar
+  cuvinte deja înregistrate (articolul nou `familie-mici-joaca`, manualul de acasă).
+- **🎲 Jocul grupei (grădinița)**: pe videoproiector sau pe display, educatoarea joacă cu toată grupa sau cu două
+  echipe (🐻 Ursuleții și 🐰 Iepurașii) 8 întrebări pe zi, pentru fiecare zi a celor 36 de săptămâni, pe subiectul
+  „Ideii zilei”: recunoaștere cu imagini mari, „adevărat sau nu” cu 👍/👎, o întrebare mai grea pentru grupa mare,
+  una de numărat și o pauză de mișcare. Copiii ating imaginea sau răspund din bancă (**✓ Au răspuns bine**); stelele
+  se adună pe echipă, iar la final se aplaudă amândouă. Butonul **🎲 Jocul grupei** e în „Azi la grupă”, în programul
+  săptămânii și în „Anul grupei”, iar în „Arată copiilor” e **🎲 Jocul zilei** (articolul `gradinita-jocul-grupei`).
+- **💡 Idei de activități (grădinița)**: fiecare activitate arată cele 1–3 **domenii de dezvoltare** din curriculum (A–E) și
+  se poate filtra după ele; „🧭 Tot anul dintr-o privire” are și tabelul A–E. Banca are 66 de activități noi: câte una pe
+  fiecare centru (joc de rol, bibliotecă, știință, arte, construcții, nisip și apă) și câte 5 de dezvoltare personală
+  (rutine și tranziții) pe fiecare temă anuală: 174 în bancă, 534 cu programul pe tot anul (articolul `gradinita-idei`).
+- Grădinița privată: și serverul refuză contabilitatea bugetară (ALOP, CFP, CAB, OPME, Forexebug, EduSAL, plata cu ora,
+  rapoartele), nu doar meniul; biroul ei are doar pontajul.
+- **Pontajul grădiniței-structură la școala coordonatoare**: educatoarele unei grădinițe legate de școală își trec orele din
+  **⏱️ Pontajul meu** direct în pontajul școlii; directorul, secretariatul și contabilitatea școlii le văd cu numele grădiniței
+  (și în fișierul descărcat), iar directorul școlii le semnează (articolul `gradinita-biroul`).
+- **💡 Idei după teme** (after-school): 120 de activități originale, fără ecran, pentru grupa amestecată de la CP la clasa a IV-a,
+  pe 6 domenii (citim și povestim, numere și logică, experimente și natură, atelier de creație, mișcare și jocurile copilăriei,
+  împreună: emoții și prietenie). Fiecare are pașii, cum joacă împreună cei mici și cei mari, varianta mai ușoară și mai grea și
+  „5 minute acasă”. Filtre: domeniul, clasa, afară sau în sală, cât durează, fără materiale. Din fila **🎲 După teme**, butonul
+  **💡 Mai multe idei după teme** (articolul `after-school-idei`).
+- **📅 Programul pe tot anul**: 36 de săptămâni gata pregătite (era 13), câte 6 pe fiecare temă anuală, cu 360 de activități
+  (câte 2 pe fiecare domeniu experiențial în fiecare săptămână). Teme noi: La grădiniță, Emoțiile mele, Bunătatea, Casa mea,
+  Mâncăm sănătos, Hainele mele, Cresc și învăț, Cum e vremea?, Pregătim o petrecere, Cărți și povești, Sunete și muzică,
+  Culori și pictură, Ziua/săptămâna/anotimpurile, Construim împreună, Teatru și dans, Micii exploratori, Pe stradă, Oameni
+  care muncesc, Ocrotim natura, Animale din țări îndepărtate, Sportul și sănătatea, Ce vreau să fiu, Mergem la școală.
+  „🗓️ Anul grupei” propune ordinea pe anul școlar (septembrie: adaptarea, iunie: școala); „☀️ Ideea zilei” acasă are tot
+  anul (180 de zile), la fel „🖥️ Arată copiilor”.
+- **🧸 Rămâneți în grădiniță și pe paginile biroului** (verificat de un agent pe toate rolurile, 28.12): administratorul
+  platformei, deschizând biroul din grădinița demo, ajunge la biroul școlii coordonatoare cu meniul grădiniței; sigla,
+  „← Înapoi” și „Manualul grădiniței” duc înapoi în portal; „Contul meu” (nou în meniul portalului) păstrează meniul
+  grădiniței; prima pagină a școlii (/) arată din nou meniul școlii. La grădinița privată, meniul de pe pagina pontajului
+  arată doar pontajul. Ghidul școlii nu mai apare peste biroul grădiniței.
+- **Școala demo** se poate face și când există deja grădinița sau after-school-ul demo; reîncărcarea școlii demo nu le mai
+  șterge, iar grădinița demo rămâne structura școlii demo.
+- **🧸 Portalul grădiniței, verificat buton cu buton** (agent, 28.12; telefon 390 px și tabletă/proiector 1280 px; director,
+  secretariat, contabilitate, educatoare, educatoare fără grupă, pagina părintelui). Ce s-a îndreptat: pe telefon, meniul deschis cu „☰ Meniu” se închide și atingând partea întunecată sau cu Esc (înainte se închidea doar alegând o pagină, iar atingerea apăsa butonul de dedesubt); fila deschisă
+  a grupei (de exemplu „🌙 Raportul de seară”) se vede mereu, nu mai rămâne ascunsă în dreapta; pe telefon și tabletă butoanele
+  mici, filtrele, „← Prima pagină” și „Șterge” au cel puțin 44 px, ca să se atingă ușor cu degetul; mai puțin spațiu gol între
+  paragrafele cardurilor (pagina părintelui e mai scurtă). **💾 Salvează meniul** spune acum „✓ Meniul e salvat”; **📋 Copiază din
+  săptămâna trecută** spune câte mese a copiat (sau că nu e nimic de copiat); după salvarea unei grupe apare „✓ Am salvat grupa”;
+  **📤 Trimite toate rapoartele gata** arată câte rapoarte au plecat (mesajul se pierdea). **🔄 Refă datele demo** de pe prima
+  pagină cere confirmare, ca bara demo. „🖥️ Arată copiilor azi” și „🎲 Jocul grupei” pornesc pe ziua de azi la grădiniță (ora
+  României), ca „☀️ Dimineața grupei”. Săptămâna dinainte și cea de după, jos în programul săptămânii, sunt butoane (nu mai sunt
+  roșii, ca „Șterge”). Pe pagina părintelui, după **📤 Trimite** apare „✓ Am trimis…” (înainte formularul doar dispărea). Data din raportul de seară și din porții începe cu literă mare. Fișierul „⬇️ Pentru Excel” de la „📅 Pe lună”
+  păstrează literele numelui grupei (fără diacritice: „Albinutele”, nu „Albinu-ele”). În fila Copiii, „fără alergii trecute” în
+  loc de o liniuță. Butoanele fără text (◀ ▶ ✏️ ↩︎ 🗑️) au nume pentru cititorul de ecran. Erorile de rețea la „♻️ Link nou”,
+  „A plecat din grădiniță”, „Șterge” (anunț, grupă) apar pe ecran, nu se pierd. „🗓️ Anul grupei” se încarcă la nevoie
+  (`an-grupa.js`): pornirea portalului are cu 8 KB mai puțin cod.
+- **📓 Jurnalul de observații** (grădinița, fila grupei): educatoarea notează de pe telefon, în câteva secunde, ce a
+  văzut la unul sau mai mulți copii, cu domeniile A–E, data și, opțional, activitatea din săptămâna grupei; lista pe grupă
+  și pe copil, filtru pe domeniu, **🕳️ Golurile** (câte observații are fiecare copil la fiecare domeniu, fără clasament).
+  Le văd doar educatoarele grupei și directorul (articolul `gradinita-observatii`).
+- **📋 Fișa de apreciere** (A / D / Ns, în 3 momente): observațiile copilului stau lângă indicatorii domeniului, educatoarea
+  alege fiecare nivel; progresul copilului față de el însuși; „discutat cu familia”; tipărire pe copil și pentru toată grupa.
+  Indicatorii sunt o structură propusă, de verificat cu o educatoare (articolul `gradinita-fisa-apreciere`).
+- **📝 Ciorna Raportului descriptiv** (grupa mare): propoziții fixe, fără AI, din fișă și din observațiile alese; textul se
+  schimbă și se salvează; marcată „Ciornă, nu este documentul oficial”; tipărire (articolul `gradinita-raport-descriptiv`).
+  În grădinița demo: observații, fișa inițială la grupa mare și o ciornă.
+- **📝 Înscrieri online și lista de așteptare (after-school și grădinița privată; analiza pieței A6)**: pagina nouă
+  **📝 Înscrieri** din meniu (directorul / administratorul și secretariatul / recepția). **▶️ Pornește înscrierile** dă un link
+  public (**📋 Copiază linkul**) și **🖨️ Afișul cu codul QR** (desenat pe server, fără servicii din afară). Formularul arată
+  numele centrului, descrierea, programele cu prețurile (din plata lunii) și opționalele, doar ca informație, și cere strictul
+  necesar: prenumele și numele copilului, vârsta și grupa dorită (grădinița) sau clasa și școala (after-school), programul,
+  luna de început, părintele, telefonul și/sau emailul, un mesaj și acordul de a fi contactat (fără CNP, dată de naștere sau
+  adresă). Împotriva roboților: câmp ascuns, cel puțin 4 secunde de completare, cel mult 5 cereri pe oră de pe o rețea.
+  Familia primește codul cererii și vede cu el doar starea și mesajul centrului (**🔎 Vezi starea cererii**). Cererile au
+  starea nouă → **💬 Contactată** → **✓ Acceptă** (copilul intră în grupa aleasă, fără cont pentru familie) / **⏳ Pe lista de
+  așteptare** / **✕ Respinge** / **↩︎ Retrasă de familie**, notițe interne și mesajul pentru familie; filtre după stare,
+  program (și grupa dorită) și luna de început. Lista de așteptare e în ordinea cererilor; directorul o schimbă cu ▲ ▼ și
+  motivul, trecut în **🕓 Istoricul cererii**. **🪑 Locurile** pe grupă și pe program arată locurile libere (o grupă plină nu
+  mai primește copii). Cererile acceptate, respinse sau retrase se șterg singure după 6 luni. Nu există la grădinița de
+  stat (acolo înscrierea e prin SIIIR). After-school-ul demo are înscrierile pornite, 6 cereri și lista de așteptare
+  (articolele `after-school-inscrieri`, `after-school-inscriere-familie`, `gradinita-inscrieri`, `gradinita-inscriere-familie`).
+- **🧪 Testarea generală v138 a after-school-ului** (toate rolurile, pagina familiei, formularul de înscriere). Reparate:
+  ora cererilor de la familii (fila „✉️ Cereri”) și ziua anunțurilor și a cererilor de înscriere se arată acum în ora
+  României (înainte, ora UTC: cu 2 ore mai devreme); vederile de tipărit (afișul cu codul QR, „👥 Copiii înscriși” la un
+  opțional, biletele, tabelul acordurilor, trusa de pornire) se deschid de sus, cu **← Înapoi** și **🖨️ Tipărește** la vedere;
+  pe pagina familiei, **✓ Da, leagă** (🏫 legătura cu școala) se poate apăsa din nou după ce bifați acordul (rămânea blocat)
+  și arată o singură eroare; butoanele barei demo nu mai rămân blocate după o eroare; „lecții și jocuri pentru clasa sa”.
+- **🧪 Testarea generală v138 – grădinița** (de stat și privată, toate rolurile, pagina părintelui): pe paginile biroului
+  și la „👤 Contul meu”, deschise din grădiniță, meniul grădiniței are acum și **🚀 Trusa de pornire**, **✍️ Acordurile
+  părinților**, **📝 Înscrieri** (privata) și **💶 Stimulentul și „Masă sănătoasă”** (de stat), ca în portal; educatoarele
+  grădiniței-structură văd la „Contul meu” doar pontajul de la școala coordonatoare (nu și „Plata cu ora” a grădiniței).
+  Ora și ziua cererilor părinților, a anunțurilor și a cererilor de înscriere sunt cele ale României (înainte, ora UTC:
+  o cerere de la 7:30 apărea la 5:30). La importul din Excel: „Am găsit un CNP” (nu „1 CNP-uri”). În programul săptămânii,
+  lângă „🎲 Jocul grupei”: „întrebări, ordonează, sortează, continuă modelul” (nu „8 întrebări”).
+
 ### v137 (publicată pe 28.12.2026)
 - **🧸 Portalul grădiniței arată ca platforma școlii** (cerut de Flavian pe 28.12: „același UI UX și într-o parte și în
   alta”). Meniul e în stânga, cu sigla, numele grădiniței, paginile (prima pagină, grupele, meniul săptămânii, programul
@@ -301,7 +526,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   🐝 Albinuțele), 15 minute pe tabletă; la fiecare rând animatorul atinge clasa copilului care răspunde, iar întrebarea e de clasa
   lui (din lecțiile animate, pe materiile temelor notate azi; altfel matematică și română; sau aleasă de animator). Răspunsul bun
   dă o ⭐ echipei. La final, un joc fără ecran pentru toată grupa (10 jocuri originale, fără materiale, cu varianta pentru cei
-  mici). Nu se salvează nimic (nici scoruri, nici răspunsuri). Articol nou: `after-school-dupa-teme` (manualul after-school).
+  mici). Nu se salvează nici scoruri, nici răspunsuri (din v138 doar câte runde a jucat grupa în ziua aceea, pentru raportul lunii). Articol nou: `after-school-dupa-teme` (manualul after-school).
 - **🏡 Grădinița privată**: directorul are pe prima pagină „⚙️ Tipul grădiniței”, cu **Este grădiniță privată** / **Este
   grădiniță de stat**. La privată: „💰 Hrana pe lună” devine **„💰 Situația lunară de plată”**, cu taxa lunară pe program (normal,
   prelungit, săptămânal) adunată la masă: (masa − zilele reportate + taxa) × (100 − reducerea) %. Masa poate lipsi (inclusă în

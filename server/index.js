@@ -152,6 +152,8 @@ function createApp() {
   app.use('/api', diplome.pub); // fără cont: provocarea zilnică (codul clasei sau linkul personal)
   const harta = require('./routes/harta');
   app.use('/api', harta.pub);
+  const expeditie = require('./routes/expeditie'); // 🗺️ expediția clasei: pentru părinți, un rând (link secret)
+  app.use('/api', expeditie.pub);
   app.use('/api', require('./routes/raport-cp').pub); // fără cont: raportul anual trimis părintelui (link secret)
   const adeverinta = require('./adeverinta');
   app.use('/api', adeverinta.pub); // fără cont: verificarea unei adeverințe după cod
@@ -181,6 +183,16 @@ function createApp() {
   app.use('/api', require('./routes/literatie').router); // literație: proba de citire fluentă
   app.use('/api', require('./routes/primii').router); // PRIMII: echipa de proiect
   app.use('/api', require('./routes/primii-cereri').router); // PRIMII: cererile de documente (🤖 Documente generate)
+  // 🧸 grădinița privată n-are contabilitate bugetară (ALOP, CFP, CAB, OPME, Forexebug, EduSAL, plata cu ora, rapoartele):
+  // meniul nu le arată, iar serverul le refuză (biroul ei are doar pontajul)
+  const BUGETAR = /^\/orgs\/(\d+)\/(alop|alop-setari|cfp|cfp\.csv|cab|cab\.csv|opme|opme-lot|forexebug|forexebug-csv|salarii|salarii-csv|pco|pco\.csv|rapoarte)(\/|$)/;
+  app.use('/api', (req, _res, next) => {
+    const m = req.path.match(BUGETAR);
+    if (m && one("SELECT 1 AS x FROM organizations WHERE id = ? AND type = 'gradinita' AND privat = 1", Number(m[1]))) {
+      throw new HttpError(403, 'Contabilitatea bugetară (ALOP, CAB, OPME, Forexebug, EduSAL, plata cu ora) este pentru grădinițele de stat; la o grădiniță privată biroul are doar pontajul.');
+    }
+    next();
+  });
   app.use('/api', require('./routes/alop').router); // 🧾 ALOP + CFP: angajare, lichidare, ordonanțare, plată, cu viza CFP
   app.use('/api', require('./routes/cab').router); // 📑 Bugetul pe articole și datele din CAB (codul angajamentului, recepții)
   app.use('/api', require('./routes/opme').router); // 💸 Plățile (OPME): loturi din ordonanțările aprobate, verificate înainte de Forexebug
@@ -203,6 +215,7 @@ function createApp() {
   app.use('/api', zi.prof);
   app.use('/api', diplome.prof);
   app.use('/api', harta.prof);
+  app.use('/api', expeditie.prof); // 🗺️ expediția clasei (învățători)
   app.use('/api', require('./routes/saptamana').prof);
   app.use('/api', teme.prof);
 
@@ -303,6 +316,7 @@ if (require.main === module) {
   require('./lectii-animate').incarca(); // titlurile lecțiilor animate, pentru mesaje și raport
   setInterval(() => { try { require('./statistici').curata(); } catch (e) { console.error('Statistici:', e.message); } }, 12 * 3600e3).unref(); // 📊 mai vechi de 120 de zile
   setInterval(() => require('./comunitate').incheie(), 30 * 60e3).unref(); // liga: încheie săptămâna trecută
+  setInterval(() => { try { require('./inscrieri').curata(); } catch (e) { console.error('Înscrieri:', e.message); } }, 12 * 3600e3).unref(); // 📝 cererile închise de peste 6 luni
   setInterval(() => require('./push').mementouri().catch((e) => console.error('Memento:', e.message)), 10 * 60e3).unref();
 }
 

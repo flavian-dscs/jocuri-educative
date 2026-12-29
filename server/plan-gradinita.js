@@ -35,8 +35,8 @@ const scurta = (id) => {
   return { id, nr: s.nr, emoji: s.emoji, titlu: s.titlu, tema: p.tema, tema_text: I.TEME[p.tema] || '', scop: p.scop || '', activitati };
 };
 
-/** Ordinea propusă: săptămânile programului, una după alta; restul locurilor goale. */
-const ordinePropusa = () => Array.from({ length: SLOTURI }, (_, i) => I.SAPTAMANI[i]?.id || null);
+/** Ordinea propusă: cele 36 de săptămâni pe anul școlar (ORDINEA_ANULUI din idei-gradinita.js). */
+const ordinePropusa = () => Array.from({ length: SLOTURI }, (_, i) => I.ORDINEA_ANULUI[i] || null); // septembrie–iunie, după anotimpuri
 
 /** Cele 36 de locuri ale grupei (cu ordinea propusă până când educatoarea o schimbă). */
 function sloturi(grupaId) {
@@ -59,13 +59,17 @@ function curenta(lista) {
 function acoperire(lista) {
   const tabel = Object.fromEntries(Object.keys(I.TEME).map((t) => [t, Object.fromEntries(Object.keys(I.DOMENII).map((d) => [d, 0]))]));
   const saptamaniPeTema = Object.fromEntries(Object.keys(I.TEME).map((t) => [t, 0]));
+  const dezvoltare = Object.fromEntries(Object.keys(I.TEME).map((t) => [t, Object.fromEntries(Object.keys(I.DEZVOLTARE).map((d) => [d, 0]))]));
   for (const s of lista) {
     if (!s.saptamana) continue;
     const p = I.PLANURI[s.saptamana.id];
     if (p?.tema in saptamaniPeTema) saptamaniPeTema[p.tema] += 1;
-    for (const z of p?.zile || []) for (const a of z.activitati || []) if (tabel[a.tema]?.[a.domeniu] !== undefined) tabel[a.tema][a.domeniu] += 1;
+    for (const z of p?.zile || []) for (const a of z.activitati || []) {
+      if (tabel[a.tema]?.[a.domeniu] !== undefined) tabel[a.tema][a.domeniu] += 1;
+      for (const d of a.dezvoltare || []) if (dezvoltare[a.tema]?.[d] !== undefined) dezvoltare[a.tema][d] += 1;
+    }
   }
-  return { tabel, saptamani_pe_tema: saptamaniPeTema };
+  return { tabel, saptamani_pe_tema: saptamaniPeTema, dezvoltare };
 }
 
 function plan(gr) {
@@ -77,6 +81,7 @@ function plan(gr) {
     saptamani: I.SAPTAMANI.map((s) => scurta(s.id)),
     teme: I.TEME,
     domenii: I.DOMENII,
+    dezvoltari: I.DEZVOLTARE,
     acoperire: acoperire(lista),
     bife: all('SELECT activitate_id FROM gr_plan_bife WHERE grupa_id = ?', gr.id).map((r) => r.activitate_id),
     propusa: !one('SELECT 1 AS x FROM gr_plan WHERE grupa_id = ? LIMIT 1', gr.id),

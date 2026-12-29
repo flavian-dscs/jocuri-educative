@@ -168,6 +168,9 @@ const VEHICULE = [
   { id: 'bicicleta', icon: '🚲', nume: 'Bicicleta', pret: 20 },
   { id: 'autobuz', icon: '🚌', nume: 'Autobuzul', pret: 40 },
   { id: 'pompieri', icon: '🚒', nume: 'Mașina de pompieri', pret: 50 },
+  // pentru Drumul mare (rampele, cursa): mașina de curse e cea mai rapidă, tractorul cel mai încet
+  { id: 'tractor', icon: '🚜', nume: 'Tractorul', pret: 30 },
+  { id: 'curse', icon: '🏎️', nume: 'Mașina de curse', pret: 60 },
 ];
 const CULORI = [
   { id: 'rosu', nume: 'Roșu', hex: '#ef4444', pret: 0 },
@@ -234,6 +237,14 @@ function intrebari(m, g, bune, r) {
   });
 }
 
+/** O întrebare din meseria dată, pe clasa copilului (la sfârșitul unei misiuni de pe Drumul mare, oras-misiuni.js). */
+function intrebareMeserie(s, meserieId) {
+  const m = meserie(String(meserieId || '')) || MESERII_ORAS[0];
+  const g = Math.max(0, Math.min(4, F().gradeOf(s) ?? 1));
+  const r = require('./concurs').rng(crypto.randomInt(1, 2 ** 31));
+  return intrebari(m, g, progres(s.id).get(m.id)?.bune || 0, r)[0];
+}
+
 function progres(studentId) {
   return new Map(all('SELECT meserie, stele, ture, bune FROM oras_meserii WHERE student_id = ?', studentId).map((x) => [x.meserie, x]));
 }
@@ -255,6 +266,9 @@ function stareGaraj(studentId) {
     culori: CULORI.map((c) => ({ ...c, are: !c.pret || are.has(`culoare:${c.id}`) })),
   };
 }
+
+/** Cartierul e deschis pentru copil (după stelele de oraș sau în perioada testării)? */
+const deschisPentru = (studentId, k) => cartierDeschis(k, steleOras(progres(studentId)));
 
 /** Ecranul orașului (un cartier): harta lui, meseriile cu stelele lor, cartierele, garajul, bănuții de azi, semafoarele. */
 function pentruCopil(s, cartierId = 'centru') {
@@ -466,4 +480,4 @@ function impreuna(s, jid, { poz, reactie, anunt, dupa } = {}) {
   };
 }
 
-module.exports = { REACTII, impreuna, CLADIRI, CARTIERE, Case, MESERII_ORAS, NOI, SARCINI_NOI, BANUTI, PERMIS, VEHICULE, CULORI, pentruCopil, start, raspunde, semafor, garaj, stele, __corect: (tura, i) => ture.get(tura)?.sarcini[i]?.corect };
+module.exports = { deschisPentru, intrebareMeserie, REACTII, impreuna, CLADIRI, CARTIERE, Case, MESERII_ORAS, NOI, SARCINI_NOI, BANUTI, PERMIS, VEHICULE, CULORI, pentruCopil, start, raspunde, semafor, garaj, stele, __corect: (tura, i) => ture.get(tura)?.sarcini[i]?.corect };

@@ -10,6 +10,7 @@ const express = require('express');
 const { one, all, run, tx, log, db } = require('../db');
 const { HttpError, requireUser, requireOrgMember, orgRole, isOrgAdmin } = require('../auth');
 const { str } = require('../validate');
+require('../structuri'); // tabelul gr_structuri (grădinițele-structură ale școlii)
 
 db.exec(`CREATE TABLE IF NOT EXISTS pontaj (
   id         INTEGER PRIMARY KEY,
@@ -37,6 +38,9 @@ CREATE TABLE IF NOT EXISTS pontaj_semnaturi (
   motiv      TEXT
 );
 CREATE UNIQUE INDEX IF NOT EXISTS idx_pontaj_semn ON pontaj_semnaturi(org_id, user_id, luna) WHERE retras_la IS NULL;`);
+// 🧸 grădinița-structură: educatoarele ei își trec orele la școala coordonatoare (Flavian, 28.12: „Da”); rândul ține minte
+// din ce grădiniță vin, ca școala să le vadă separat
+if (!all('PRAGMA table_info(pontaj)').some((c) => c.name === 'structura_id')) db.exec('ALTER TABLE pontaj ADD COLUMN structura_id INTEGER REFERENCES organizations(id) ON DELETE SET NULL');
 
 const router = express.Router();
 router.use(requireUser);
@@ -51,10 +55,24 @@ function vedeTot(user, orgId) {
   if (['superadmin', 'director', 'secretariat', 'contabilitate'].includes(orgRole(user, orgId))) return true;
   return !!one("SELECT 1 AS x FROM primii_echipa WHERE org_id = ? AND user_id = ? AND rol IN ('coordonator', 'financiar')", orgId, user.id);
 }
+/** Grădinița-structură a școlii `scoalaId` în care lucrează omul (sau null): de acolo își trece pontajul la școală. */
+const structuraLa = (user, scoalaId) => one(
+  `SELECT o.id, o.name, m.role FROM gr_structuri s JOIN organizations o ON o.id = s.gradinita_id AND o.active = 1
+     JOIN org_members m ON m.org_id = o.id AND m.user_id = ? AND m.active = 1 WHERE s.scoala_id = ? ORDER BY o.id LIMIT 1`, user.id, scoalaId) || null;
+/** Școala coordonatoare a unei grădinițe-structură (sau null). */
+const scoalaCoordonatoare = (orgId) => one(`SELECT o.id, o.name FROM gr_structuri s JOIN organizations o ON o.id = s.scoala_id AND o.active = 1 WHERE s.gradinita_id = ?`, orgId) || null;
+/** Cine își trece orele aici: oamenii școlii și educatoarele grădinițelor-structură ale ei. Întoarce structura (sau null). */
+function cerePontaj(user, orgId) {
+  if (orgRole(user, orgId)) return null;
+  const st = structuraLa(user, orgId);
+  if (!st) requireOrgMember(user, orgId, { personal: true }); // aruncă „Nu faci parte din această școală.”
+  return st;
+}
 const intrari = (orgId, luna, userId = null) =>
   all(
-    `SELECT p.id, p.user_id, p.zi, p.ore, p.activitate, u.name, m.role FROM pontaj p
+    `SELECT p.id, p.user_id, p.zi, p.ore, p.activitate, u.name, COALESCE(m.role, gm.role) AS role, g.name AS structura FROM pontaj p
        JOIN users u ON u.id = p.user_id LEFT JOIN org_members m ON m.org_id = p.org_id AND m.user_id = p.user_id
+       LEFT JOIN organizations g ON g.id = p.structura_id LEFT JOIN org_members gm ON gm.org_id = p.structura_id AND gm.user_id = p.user_id
       WHERE p.org_id = ? AND substr(p.zi, 1, 7) = ? ${userId ? 'AND p.user_id = ?' : ''} ORDER BY u.name, p.zi, p.id`,
     ...[orgId, luna, ...(userId ? [userId] : [])],
   );
@@ -110,15 +128,15 @@ const cereDirector = (user, orgId) => {
 
 router.get('/orgs/:orgId/pontaj', (req, res) => {
   const orgId = Number(req.params.orgId);
-  requireOrgMember(req.user, orgId, { personal: true });
+  const st = cerePontaj(req.user, orgId);
   const luna = lunaValida(req.query.luna);
-  const tot = vedeTot(req.user, orgId);
+  const tot = !st && vedeTot(req.user, orgId);
   const out = (r) => ({ id: r.id, zi: r.zi, ore: r.ore, activitate: r.activitate });
   let persoane = null;
   if (tot) {
     const pe = new Map();
     for (const r of intrari(orgId, luna)) {
-      if (!pe.has(r.user_id)) pe.set(r.user_id, { id: r.user_id, nume: r.name, rol: r.role, ore: 0, zile: new Set(), intrari: [] });
+      if (!pe.has(r.user_id)) pe.set(r.user_id, { id: r.user_id, nume: r.name, rol: r.role, structura: r.structura || null, ore: 0, zile: new Set(), intrari: [] });
       const p = pe.get(r.user_id);
       p.ore += r.ore;
       p.zile.add(r.zi);
@@ -130,7 +148,9 @@ router.get('/orgs/:orgId/pontaj', (req, res) => {
     luna,
     azi: azi(),
     vede_tot: tot,
-    poate_semna: isOrgAdmin(req.user, orgId),
+    poate_semna: !st && isOrgAdmin(req.user, orgId),
+    structura: st ? { id: st.id, name: st.name } : null, // pontajul meu, trecut din grădinița-structură
+    la_scoala: st ? null : scoalaCoordonatoare(orgId), // grădinița e structură: pontajul se trece la școală
     eu: intrari(orgId, luna, req.user.id).map(out),
     semnatura_mea: stareSemnatura(orgId, req.user.id, luna),
     persoane,
@@ -139,7 +159,9 @@ router.get('/orgs/:orgId/pontaj', (req, res) => {
 
 router.post('/orgs/:orgId/pontaj', (req, res) => {
   const orgId = Number(req.params.orgId);
-  requireOrgMember(req.user, orgId, { personal: true });
+  const st = cerePontaj(req.user, orgId);
+  const sc = !st && scoalaCoordonatoare(orgId);
+  if (sc) throw new HttpError(409, `Grădinița e structură a școlii „${sc.name}”: pontajul se trece la școală, din „⏱️ Pontajul meu”.`);
   const b = req.body || {};
   const zi = String(b.zi || '');
   if (!/^\d{4}-\d{2}-\d{2}$/.test(zi) || Number.isNaN(Date.parse(zi))) throw new HttpError(400, 'Alegeți ziua.');
@@ -151,14 +173,14 @@ router.post('/orgs/:orgId/pontaj', (req, res) => {
   cereNesemnat(orgId, req.user.id, zi);
   const deja = one('SELECT COALESCE(SUM(ore), 0) AS n FROM pontaj WHERE org_id = ? AND user_id = ? AND zi = ?', orgId, req.user.id, zi).n;
   if (deja + ore > MAX_ORE_ZI) throw new HttpError(400, `În ${zi} aveți deja ${deja} ore; o zi are cel mult ${MAX_ORE_ZI}.`);
-  const r = run('INSERT INTO pontaj (org_id, user_id, zi, ore, activitate) VALUES (?, ?, ?, ?, ?)', orgId, req.user.id, zi, ore, activitate);
+  const r = run('INSERT INTO pontaj (org_id, user_id, zi, ore, activitate, structura_id) VALUES (?, ?, ?, ?, ?, ?)', orgId, req.user.id, zi, ore, activitate, st ? st.id : null);
   log(req.user.id, orgId, 'pontaj', { zi, ore, activitate });
   res.status(201).json({ intrare: { id: Number(r.lastInsertRowid), zi, ore, activitate } });
 });
 
 router.delete('/orgs/:orgId/pontaj/:id', (req, res) => {
   const orgId = Number(req.params.orgId);
-  requireOrgMember(req.user, orgId, { personal: true });
+  cerePontaj(req.user, orgId);
   const p = one('SELECT * FROM pontaj WHERE id = ? AND org_id = ?', Number(req.params.id), orgId);
   if (!p) throw new HttpError(404, 'Rândul nu există.');
   if (p.user_id !== req.user.id) throw new HttpError(403, 'Puteți șterge doar orele trecute de dumneavoastră.');
@@ -215,7 +237,8 @@ router.get('/orgs/:orgId/pontaj.csv', (req, res) => {
   const { csv } = require('../csv');
   const stari = new Map();
   const semn = (uid) => (stari.has(uid) ? stari.get(uid) : stari.set(uid, textSemnatura(stareSemnatura(orgId, uid, luna))).get(uid));
-  const randuri = intrari(orgId, luna).map((r) => [r.name, ROL_TEXT[r.role] || '', r.zi, String(r.ore).replace('.', ','), r.activitate, semn(r.user_id)]);
+  const rol = (r) => (r.structura ? `${r.role === 'profesor' ? 'Educatoare' : ROL_TEXT[r.role] || ''} · ${r.structura}` : ROL_TEXT[r.role] || '');
+  const randuri = intrari(orgId, luna).map((r) => [r.name, rol(r), r.zi, String(r.ore).replace('.', ','), r.activitate, semn(r.user_id)]);
   res.setHeader('Content-Type', 'text/csv; charset=utf-8');
   res.setHeader('Content-Disposition', `attachment; filename="pontaj-${luna}.csv"`);
   res.send(csv([['Persoana', 'Rolul', 'Ziua', 'Ore', 'Activitatea', 'Semnătura directorului (internă, în platformă)'], ...randuri]));

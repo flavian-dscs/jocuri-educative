@@ -3,7 +3,7 @@
 // rutele lui. Grădinița e o organizație cu type = 'gradinita'. Tabelele ei sunt separate (server/gradinita.js).
 // Pagina părintelui (/gradinita/p/<cod>) intră fără cont, cu codul personal al copilului.
 // 🎒 Același nucleu servește și after-school-ul (type = 'after_school', /api/after-school, comutatorul lui): faRuter(tip).
-// Un after-school nu se deschide prin /api/gradinita și invers. Hrana și biroul sunt doar la grădiniță.
+// Un after-school nu se deschide prin /api/gradinita și invers. Porțiile și biroul sunt doar la grădiniță; plata lunii (hrana) e la ambele (la after-school: „💳 Încasările”).
 const express = require('express');
 const QRCode = require('qrcode');
 const { HttpError, requireUser, createSession, destroySession } = require('../auth');
@@ -16,6 +16,11 @@ const CC = require('../centru-cod'); // 🎒➜🏠 codul centrului și familiil
 const A = require('../after-school');
 const AJ = require('../as-joc');
 const ST = require('../structuri'); // 🏫 grădinița-structură și școala coordonatoare
+const ASC = require('./as-centru'); // 🎒 🚶 tura de preluare, 📒 temele de la învățătoare, 📈 raportul lunar (doar after-school)
+const NF = require('../notificari-familii'); // 🔔 notificările familiilor (pagina părinților)
+const AC = require('../gradinita-acorduri'); // ✍️ acordurile părinților
+const SM = require('../gradinita-stimulent'); // 💶 stimulentul și „Masă sănătoasă”; 🚀 trusa de pornire
+const I = require('../inscrieri'); // 📝 înscrierile online și lista de așteptare (after-school și grădinița privată)
 
 function faRuter(tip = 'gradinita') {
 const AS = tip === 'after_school';
@@ -36,7 +41,22 @@ function copilParinte(req) {
 }
 router.get('/p/:cod', (req, res) => {
   const c = copilParinte(req);
-  res.json({ ...G.paginaParinte(c), plata: AS ? null : H.plataParinte(c), seara: S.pentruParinte(c), preluare: AS ? A.pentruParinte(c) : null, acasa: AS ? CC.pentruParinte(c) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 doar la after-school
+  SM.vazut(c.id); // 👀 doar data (trusa de pornire: câte familii au deschis linkul)
+  // 🌉 azi_acasa: invitația „Azi la grădiniță, și acasă” (doar cu ACASA_MICI pornit; familia leagă din aplicația ei)
+  res.json({ ...G.paginaParinte(c), notificari: notificari(c), acorduri: AC.pentruParinte(c), plata: H.plataParinte(c), optionale: H.optionaleParinte(c), seara: S.pentruParinte(c), preluare: A.pentruParinte(c, AS), acasa: AS ? CC.pentruParinte(c) : null, azi_acasa: !AS && Produse.pornit('acasa_mici'), expeditie: AS && c.grupa_id ? require('../expeditie').linie(require('../expeditie').tintaGrupa({ id: c.grupa_id, org_id: c.org_id })) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 sosirea, plecarea și lista (la grădiniță și la after-school; temele doar la after-school)
+});
+// 👥 familia ține și ea lista celor care pot veni după copil: adaugă persoane și le scoate doar pe cele adăugate de ea
+router.post('/p/:cod/persoane', (req, res) => {
+  const c = copilParinte(req);
+  const persoane = A.adaugaDeFamilie(c, req.body || {});
+  log(null, c.org_id, `persoană autorizată adăugată de familie (${CE})`, { copil: c.id });
+  res.status(201).json({ persoane });
+});
+router.delete('/p/:cod/persoane/:pid', (req, res) => {
+  const c = copilParinte(req);
+  const persoane = A.stergeDeFamilie(c, req.params.pid);
+  log(null, c.org_id, `persoană autorizată ștearsă de familie (${CE})`, { copil: c.id });
+  res.json({ persoane });
 });
 router.post('/p/:cod/seara/:id/citit', (req, res) => {
   S.citit(copilParinte(req), req.params.id);
@@ -49,7 +69,57 @@ router.post('/p/:cod/citit/:id', (req, res) => {
   run('INSERT OR IGNORE INTO gr_anunt_citit (anunt_id, copil_id) VALUES (?, ?)', a.id, c.id);
   res.json({ ok: true });
 });
+// ✍️ răspunsul familiei la un acord (Da / Nu, numele ca semnătură); se poate schimba oricând, istoricul rămâne
+router.post('/p/:cod/acorduri/:id', (req, res) => {
+  const c = copilParinte(req);
+  const acorduri = AC.raspunde(c, req.params.id, req.body || {});
+  log(null, c.org_id, `acord ${req.body?.raspuns === 'da' ? 'dat' : 'refuzat'} de familie (${CE})`, { copil: c.id, acord: Number(req.params.id) });
+  res.status(201).json({ acorduri });
+});
 router.post('/p/:cod/cereri', (req, res) => res.status(201).json({ cerere: G.cerereNoua(copilParinte(req), req.body || {}) }));
+// 🔔 notificările familiei: lista, „marchează citite”, ce vrea să primească și telefoanele (doar cu cheile VAPID în variabile)
+const notificari = (c) => NF.pentruPagina(NF.pentruCopil(c.id), tip);
+router.get('/p/:cod/notificari', (req, res) => res.json({ notificari: notificari(copilParinte(req)) }));
+router.post('/p/:cod/notificari/citite', (req, res) => {
+  const c = copilParinte(req);
+  NF.marcheazaCitite(NF.pentruCopil(c.id), (req.body || {}).ids);
+  res.json({ notificari: notificari(c) });
+});
+router.put('/p/:cod/notificari/preferinte', (req, res) => {
+  const c = copilParinte(req);
+  NF.salveazaPreferinte(NF.pentruCopil(c.id), (req.body || {}).tipuri);
+  res.json({ notificari: notificari(c) });
+});
+router.post('/p/:cod/notificari/telefon', async (req, res) => {
+  const c = copilParinte(req);
+  const r = await NF.aboneaza(NF.pentruCopil(c.id), (req.body || {}).abonament);
+  if (!r.ok) throw new HttpError(r.motiv === 'indisponibil' ? 404 : 400, r.motiv === 'indisponibil' ? 'Notificările pe telefon nu sunt pornite pe acest server.' : 'Telefonul nu a putut fi abonat. Încercați din nou.');
+  res.status(201).json({ notificari: notificari(c) });
+});
+router.post('/p/:cod/notificari/telefon/stare', (req, res) => res.json({ abonat: NF.esteAbonat(NF.pentruCopil(copilParinte(req).id), (req.body || {}).endpoint) }));
+router.post('/p/:cod/notificari/telefon/opreste', (req, res) => {
+  const c = copilParinte(req);
+  NF.dezaboneaza(NF.pentruCopil(c.id), (req.body || {}).endpoint);
+  res.json({ notificari: notificari(c) });
+});
+if (AS) {
+  // 🔐 codurile de predare: doar familia le vede și le schimbă (un cod nou pentru o persoană, un cod de o zi)
+  router.post('/p/:cod/predare/:pid/cod-nou', (req, res) => res.json({ preluare: A.codNouPersoana(copilParinte(req), req.params.pid) }));
+  router.post('/p/:cod/predare/zi', (req, res) => res.status(201).json({ preluare: A.codZiNou(copilParinte(req), req.body || {}) }));
+  router.delete('/p/:cod/predare/zi/:id', (req, res) => res.json({ preluare: A.stergeCodZi(copilParinte(req), req.params.id) }));
+  ASC.familie(router, copilParinte); // 🚶 orele de preluare, 📒 legătura cu școala, 📈 rapoartele lunare
+}
+
+// ---------------------------------------------------------------- 📝 înscrierile online (fără cont): formularul și starea cererii
+// Doar la after-school și la grădinița privată, cu înscrierile pornite de centru (server/inscrieri.js).
+function centruInscriere(req) {
+  const c = I.centruDupaCod(req.params.cod, tip);
+  if (!Produse.pornit(tip) && !c.demo) throw new HttpError(403, AS ? 'Pagina after-school-ului nu este deschisă încă.' : 'Pagina grădiniței nu este deschisă încă.');
+  return c;
+}
+router.get('/inscriere/:cod', (req, res) => res.json(I.formular(centruInscriere(req))));
+router.post('/inscriere/:cod', (req, res) => res.status(201).json({ cod: I.trimite(centruInscriere(req), req.body || {}, req.ip).cod }));
+router.get('/inscriere-stare/:cod', (req, res) => res.json(I.stare(req.params.cod, tip, req.ip)));
 
 // ---------------------------------------------------------------- de aici: doar cu cont
 router.use(requireUser);
@@ -123,6 +193,7 @@ router.param('orgId', (req, _res, next, id) => {
   next();
 });
 const doarAdmin = (g) => { if (!G.eAdmin(g)) throw new HttpError(403, AS ? 'Doar administratorul și recepția pot face asta.' : 'Doar directorul și secretariatul pot face asta.'); };
+const veziAcorduri = (g) => ['director', 'secretariat', 'profesor'].includes(g.role);
 const doarConducere = (g) => { if (!G.eConducere(g)) throw new HttpError(403, AS ? 'Doar administratorul poate face asta.' : 'Doar directorul poate face asta.'); };
 
 /** Prima pagină: grupele văzute, ce e nou (cereri), dacă azi s-a notat prezența, ziua de azi. */
@@ -137,8 +208,10 @@ router.get('/:orgId', (req, res) => {
   }));
   res.json({
     gradinita: { id: g.id, name: g.name, city: g.city, demo: !!g.demo, role: g.role, eticheta: ET[g.role] || g.role, tip, privat: !AS && !!g.privat, scoala: AS ? null : ST.scoalaDe(g.id), prin_scoala: g.prin_scoala || null }, clase: AS ? G.CLASE : undefined,
-    poate: { grupe: G.eAdmin(g), personal: G.eConducere(g), meniu: G.eAdmin(g), anunt_toata: G.eConducere(g), prezenta_luna: G.eAdmin(g) || g.role === 'contabilitate' || g.role === 'profesor' },
+    poate: { grupe: G.eAdmin(g), personal: G.eConducere(g), meniu: G.eAdmin(g), anunt_toata: G.eConducere(g), prezenta_luna: G.eAdmin(g) || g.role === 'contabilitate' || g.role === 'profesor', acorduri: veziAcorduri(g), stimulent: !AS && !g.privat && ['director', 'secretariat', 'contabilitate'].includes(g.role) },
+    pornire: !AS && G.eConducere(g) ? SM.rezumatPornire(g) : undefined, // 🚀 trusa de pornire (directorul)
     zi, grupe, niveluri: AS ? { combinata: 'Grupa after-school' } : G.NIVELURI, programe: AS ? {} : G.PROGRAME, alergeni: G.ALERGENI, mese: AS ? MESE_AS : G.MESE, motive: G.MOTIVE, tipuri: G.tipuriPentru(tip), stari: G.STARI, zile_aviz: G.ZILE_AVIZ,
+    inscrieri: I.are(g) && G.eAdmin(g) ? { noi: I.noi(g) } : null,
     toate_grupele: G.eAdmin(g) || g.role === 'contabilitate' ? all('SELECT id, nume FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY nume', g.id) : undefined,
   });
 });
@@ -304,6 +377,7 @@ router.get('/:orgId/grupe/:gid/bilete', async (req, res) => {
   doarAdmin(req.gradinita);
   const gr = G.grupa(req.user, req.gradinita, req.params.gid);
   const baza = `${req.protocol}://${req.get('host')}`;
+  SM.biletTiparit(gr.id); // 🚀 pentru trusa de pornire: biletele grupei au fost deschise pentru tipar
   const bilete = [];
   for (const c of G.copiiGrupei(gr.id)) {
     const link = `${baza}${BAZA}/p/${c.token}`;
@@ -331,21 +405,45 @@ router.get('/:orgId/grupe/:gid/prezenta-luna', (req, res) => {
   res.json({ grupa: gr.nume, ...G.prezentaLuna(gr, req.query.luna || G.azi().slice(0, 7)) });
 });
 
-// ---------------------------------------------------------------- 🚪 sosirea și plecarea, 📚 temele (doar after-school)
+// ---------------------------------------------------------------- 🚪 sosirea, plecarea și cine îl ia (grădinița și after-school-ul)
+router.get('/:orgId/grupe/:gid/preluare', (req, res) => {
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  const z = A.ziua(gr, G.eData(req.query.zi) ? req.query.zi : G.azi());
+  res.json(AS ? ASC.cuTura(z) : z); // 🚶 la after-school: bifa turei de preluare (luat de la școală la …)
+});
+router.put('/:orgId/grupe/:gid/preluare/:cid', (req, res) => {
+  A.poateNota(req.gradinita);
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  res.json(A.noteaza(req.user, gr, G.copilDinGrupa(gr, req.params.cid), req.body || {}));
+});
+router.post('/:orgId/grupe/:gid/copii/:cid/persoane', (req, res) => {
+  A.poateNota(req.gradinita);
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  const c = G.copilDinGrupa(gr, req.params.cid);
+  const persoane = A.adaugaPersoana(req.user, gr, c, req.body || {});
+  log(req.user.id, req.gradinita.id, `persoană autorizată adăugată (${CE})`, { copil: c.id });
+  res.status(201).json({ persoane });
+});
+router.delete('/:orgId/grupe/:gid/copii/:cid/persoane/:pid', (req, res) => {
+  A.poateNota(req.gradinita);
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  const c = G.copilDinGrupa(gr, req.params.cid);
+  log(req.user.id, req.gradinita.id, `persoană autorizată ștearsă (${CE})`, { copil: c.id });
+  res.json({ persoane: A.stergePersoana(c, req.params.pid) });
+});
+
+// ---------------------------------------------------------------- 📚 temele, 🎲 jocul după teme, familiile (doar after-school)
 if (AS) {
   // 🎒➜🏠 codul centrului și familiile conectate în aplicația pentru acasă: doar cifre, doar pentru conducere
   router.get('/:orgId/familii', (req, res) => {
     if (!G.eConducere(req.gradinita)) throw new HttpError(403, 'Cifrele familiilor le vede administratorul.');
     res.json(CC.pentruCentru({ id: req.gradinita.id, name: req.gradinita.name, type: 'after_school' }));
   });
-  router.get('/:orgId/grupe/:gid/preluare', (req, res) => {
-    const gr = G.grupa(req.user, req.gradinita, req.params.gid);
-    res.json(A.ziua(gr, G.eData(req.query.zi) ? req.query.zi : G.azi()));
-  });
-  router.put('/:orgId/grupe/:gid/preluare/:cid', (req, res) => {
+  // 🔐 codul de predare tastat la plecare: numele persoanei sau „nu se potrivește” (niciodată codul)
+  router.post('/:orgId/grupe/:gid/preluare/:cid/cod', (req, res) => {
     A.poateNota(req.gradinita);
     const gr = G.grupa(req.user, req.gradinita, req.params.gid);
-    res.json(A.noteaza(req.user, gr, G.copilDinGrupa(gr, req.params.cid), req.body || {}));
+    res.json(A.verificaCod(req.user, G.copilDinGrupa(gr, req.params.cid), G.azi(), (req.body || {}).cod));
   });
   // 🎲 jocul „după teme”: întrebări pe clasa fiecărui copil, steluțe pe echipe; nu se salvează nimic
   router.get('/:orgId/grupe/:gid/joc', async (req, res) => {
@@ -355,27 +453,30 @@ if (AS) {
   // 📚 temele pe copil
   router.get('/:orgId/grupe/:gid/teme', (req, res) => {
     const gr = G.grupa(req.user, req.gradinita, req.params.gid);
-    res.json(A.teme(gr, G.eData(req.query.zi) ? req.query.zi : G.azi()));
+    res.json(ASC.cuTemeScoala(A.teme(gr, G.eData(req.query.zi) ? req.query.zi : G.azi()))); // 📒 cu temele de la învățătoare (dacă familia a legat copilul)
   });
   router.put('/:orgId/grupe/:gid/teme/:cid', (req, res) => {
     if (!['director', 'profesor', 'secretariat'].includes(req.gradinita.role)) throw new HttpError(403, 'Temele le notează animatorul.');
     const gr = G.grupa(req.user, req.gradinita, req.params.gid);
     res.json(A.salveazaTema(req.user, gr, G.copilDinGrupa(gr, req.params.cid), req.body || {}));
   });
-  router.post('/:orgId/grupe/:gid/copii/:cid/persoane', (req, res) => {
-    A.poateNota(req.gradinita);
+  ASC.personal(router); // 🚶 tura de azi și orele, 🎲 rundele jocului, 📈 raportul lunar
+  // 🗺️ Expediția grupei: harta pe tot anul, pașii grupei (fără nume de copii, fără clasament)
+  const E = require('../expeditie');
+  const expGrupa = (req) => E.tintaGrupa(G.grupa(req.user, req.gradinita, req.params.gid));
+  const expPoate = (req) => ({ schimba: ['director', 'profesor'].includes(req.gradinita.role), pasi: ['director', 'profesor'].includes(req.gradinita.role), sterge_orice: G.eConducere(req.gradinita), user_id: req.user.id });
+  const expSchimba = (req) => { if (!expPoate(req).schimba) throw new HttpError(403, 'Harta și pașii expediției le alege animatorul grupei sau administratorul.'); };
+  router.get('/:orgId/grupe/:gid/expeditie', (req, res) => res.json(E.stare(expGrupa(req), expPoate(req))));
+  router.put('/:orgId/grupe/:gid/expeditie', (req, res) => { const t = expGrupa(req); expSchimba(req); E.alege(req.user, t, req.body || {}); res.json(E.stare(t, expPoate(req))); });
+  router.post('/:orgId/grupe/:gid/expeditie/pasi', (req, res) => { const t = expGrupa(req); expSchimba(req); E.adaugaPasi(req.user, t, req.body || {}); res.status(201).json(E.stare(t, expPoate(req))); });
+  router.delete('/:orgId/grupe/:gid/expeditie/pasi/:id', (req, res) => { const t = expGrupa(req); expSchimba(req); E.stergePasi(req.user, t, req.params.id, expPoate(req).sterge_orice); res.json(E.stare(t, expPoate(req))); });
+  router.post('/:orgId/grupe/:gid/expeditie/vazut', (req, res) => { const t = expGrupa(req); E.vazut(t, (req.body || {}).oprire); res.json({ ok: true }); });
+  // 🎲 o rundă din „După teme” s-a terminat: se notează doar ziua (pentru expediție), apoi spunem dacă e o oprire nouă
+  router.post('/:orgId/grupe/:gid/expeditie/runda', (req, res) => {
     const gr = G.grupa(req.user, req.gradinita, req.params.gid);
-    const c = G.copilDinGrupa(gr, req.params.cid);
-    const persoane = A.adaugaPersoana(req.user, gr, c, req.body || {});
-    log(req.user.id, req.gradinita.id, 'persoană autorizată adăugată (after-school)', { copil: c.id });
-    res.status(201).json({ persoane });
-  });
-  router.delete('/:orgId/grupe/:gid/copii/:cid/persoane/:pid', (req, res) => {
-    A.poateNota(req.gradinita);
-    const gr = G.grupa(req.user, req.gradinita, req.params.gid);
-    const c = G.copilDinGrupa(gr, req.params.cid);
-    log(req.user.id, req.gradinita.id, 'persoană autorizată ștearsă (after-school)', { copil: c.id });
-    res.json({ persoane: A.stergePersoana(c, req.params.pid) });
+    const notata = E.runda(gr, (req.body || {}).raspunsuri);
+    const s = E.stare(E.tintaGrupa(gr), expPoate(req));
+    res.json({ notata, aleasa: s.aleasa, noi: s.noi || [], oprire: s.oprire ?? null });
   });
 }
 
@@ -401,6 +502,7 @@ router.delete('/:orgId/anunturi/:id', (req, res) => {
   if (!a) throw new HttpError(404, 'Anunțul nu există.');
   if (a.created_by !== req.user.id && !G.eConducere(g)) throw new HttpError(403, 'Doar cine l-a scris (sau directorul) îl poate șterge.');
   run('DELETE FROM gr_anunturi WHERE id = ?', a.id);
+  NF.anuntCentruSters(a.id);
   res.json({ ok: true });
 });
 router.get('/:orgId/grupe/:gid/cereri', (req, res) => {
@@ -414,6 +516,7 @@ router.put('/:orgId/grupe/:gid/cereri/:id', (req, res) => {
   const stare = G.STARI[req.body?.stare] ? req.body.stare : r.stare;
   const raspuns = 'raspuns' in (req.body || {}) ? G.curat(req.body.raspuns, 1000) : r.raspuns;
   run("UPDATE gr_cereri SET stare = ?, raspuns = ?, raspuns_de = ?, raspuns_la = datetime('now') WHERE id = ?", stare, raspuns || null, req.user.id, r.id);
+  if (stare !== r.stare || (raspuns || null) !== (r.raspuns || null)) NF.cerereCentru(r, { ...G.cerereOut({ ...r, stare, raspuns }), raspuns }); // 🔔 familia: răspunsul
   // o absență anunțată de familie se trece singură în prezență (doar zilele încă nenotate, până azi)
   if (r.tip !== 'alta' && r.tip !== 'preluare' && stare === 'rezolvata' && r.de) {
     for (let z = r.de; z <= r.pana && z <= G.azi(); z = G.ziPlus(z, 1)) {
@@ -421,6 +524,37 @@ router.put('/:orgId/grupe/:gid/cereri/:id', (req, res) => {
     }
   }
   res.json({ cerere: G.cerereOut(one("SELECT r.*, (c.prenume || ' ' || c.nume) AS copil FROM gr_cereri r JOIN gr_copii c ON c.id = r.copil_id WHERE r.id = ?", r.id)) });
+});
+
+// ---------------------------------------------------------------- ✍️ acordurile părinților (grădinița și after-school-ul)
+const doarAcorduri = (g) => { if (!veziAcorduri(g)) throw new HttpError(403, 'Acordurile le văd directorul, secretariatul și educatoarele.'); };
+router.get('/:orgId/acorduri', (req, res) => { doarAcorduri(req.gradinita); res.json(AC.lista(req.user, req.gradinita)); });
+router.post('/:orgId/acorduri', (req, res) => {
+  doarConducere(req.gradinita);
+  const r = AC.salveaza(req.user, req.gradinita, null, req.body || {});
+  log(req.user.id, req.gradinita.id, `${CE}: acord adăugat`, { acord: r.acord.id, titlu: r.acord.titlu });
+  res.status(201).json(r);
+});
+router.put('/:orgId/acorduri/:id', (req, res) => {
+  doarConducere(req.gradinita);
+  const r = AC.salveaza(req.user, req.gradinita, Number(req.params.id), req.body || {});
+  log(req.user.id, req.gradinita.id, `${CE}: acord ${r.versiune_noua ? 'cu text nou (părinții sunt întrebați din nou)' : 'schimbat'}`, { acord: r.acord.id, versiune: r.acord.versiune, activ: r.acord.activ });
+  res.json(r);
+});
+router.delete('/:orgId/acorduri/:id', (req, res) => {
+  doarConducere(req.gradinita);
+  const r = AC.scoate(req.gradinita, Number(req.params.id));
+  log(req.user.id, req.gradinita.id, `${CE}: acord scos din listă`, { acord: Number(req.params.id), sters: r.sters });
+  res.json(r);
+});
+router.get('/:orgId/grupe/:gid/acorduri', (req, res) => {
+  doarAcorduri(req.gradinita);
+  res.json(AC.grupa(req.gradinita, G.grupa(req.user, req.gradinita, req.params.gid)));
+});
+router.get('/:orgId/grupe/:gid/acorduri/copii/:cid', (req, res) => {
+  doarAcorduri(req.gradinita);
+  const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+  res.json(AC.istoric(req.gradinita, G.copilDinGrupa(gr, req.params.cid)));
 });
 
 // ---------------------------------------------------------------- meniul
@@ -445,6 +579,9 @@ router.post('/:orgId/grupe/:gid/seara/trimite', (req, res) => {
   if (n) log(req.user.id, req.gradinita.id, `${CE}: raportul de seară trimis`, { copii: n });
   res.json({ trimise: n });
 });
+
+// ---------------------------------------------------------------- 💡 idei de activități după teme (doar after-school, CP–IV)
+if (AS) router.get('/:orgId/idei', (req, res) => res.json(require('../idei-after-school').lista(req.query)));
 
 if (!AS) {
 // ---------------------------------------------------------------- 💡 idei de activități (pentru toată echipa grădiniței)
@@ -479,14 +616,66 @@ router.post('/:orgId/grupe/:gid/bife', (req, res) => {
   res.json(P.bifeazaActivitate(req.user, req.gradinita, gr, (req.body || {}).activitate_id, !!(req.body || {}).facut));
 });
 
-// ---------------------------------------------------------------- 🍲 hrana: porțiile, contribuția pe lună, zilele libere
-const BIROU_HRANA = ['director', 'secretariat', 'contabilitate'];
-const veziHrana = (g) => { if (!BIROU_HRANA.includes(g.role) && g.role !== 'superadmin') throw new HttpError(403, 'Hrana o văd directorul, secretariatul și contabilitatea.'); };
-const editHrana = (g) => { if (!['director', 'contabilitate', 'superadmin'].includes(g.role)) throw new HttpError(403, 'Tarifele, scutirile și închiderea lunii le fac directorul și contabilitatea.'); };
+// ---------------------------------------------------------------- 📓 observații, 📋 fișa de apreciere, 📝 ciorna raportului
+require('./gradinita-observatii')(router);
+
+// ---------------------------------------------------------------- 💶 stimulentul educațional și „Masă sănătoasă” (grădinița de stat)
+router.get('/:orgId/stimulent', (req, res) => {
+  const g = req.gradinita;
+  SM.doarStat(g);
+  SM.veziTabel(g);
+  const luna = req.query.luna || G.azi().slice(0, 7);
+  const grupe = SM.grupeleOrg(g);
+  const gr = req.query.grupa ? SM.grupaOrg(g, req.query.grupa) : grupe[0];
+  res.json({ grupe: grupe.map((x) => ({ id: x.id, nume: x.nume })), tabel: gr ? SM.tabel(gr, luna) : null, luna, eticheta: SM.ETICHETA, poate_bifa: G.eConducere(g) });
+});
+router.put('/:orgId/stimulent/copii/:cid', (req, res) => {
+  const g = req.gradinita;
+  SM.doarStat(g);
+  doarConducere(g);
+  const r = SM.bifeaza(req.user, g, req.params.cid, req.body || {});
+  log(req.user.id, g.id, 'grădiniță: bifele pentru stimulent / Masă sănătoasă', { copil: r.id, stimulent: r.stimulent, masa: r.masa });
+  res.json(r);
+});
+router.put('/:orgId/stimulent/grupe/:gid/masa', (req, res) => {
+  const g = req.gradinita;
+  SM.doarStat(g);
+  doarConducere(g);
+  const gr = SM.grupaOrg(g, req.params.gid);
+  SM.masaGrupa(req.user, g, gr, !!req.body?.masa);
+  log(req.user.id, g.id, 'grădiniță: Masă sănătoasă pentru toată grupa', { grupa: gr.id, masa: !!req.body?.masa });
+  res.json({ ok: true });
+});
+router.get('/:orgId/stimulent/luna/:luna/tabel.csv', (req, res) => {
+  const g = req.gradinita;
+  SM.doarStat(g);
+  SM.veziTabel(g);
+  const f = SM.csv(g, req.params.luna, req.query.grupa ? Number(req.query.grupa) : null);
+  log(req.user.id, g.id, 'grădiniță: tabelul pentru stimulent și Masă sănătoasă descărcat', { luna: req.params.luna });
+  res.set('Content-Type', 'text/csv; charset=utf-8').set('Content-Disposition', `attachment; filename="${f.nume}"`).send(f.text);
+});
+
+// ---------------------------------------------------------------- 🚀 trusa de pornire (directorul)
+router.get('/:orgId/pornire', (req, res) => { doarConducere(req.gradinita); res.json({ ...SM.pornire(req.gradinita, BAZA), director: req.user.name }); });
+router.put('/:orgId/pornire', (req, res) => { doarConducere(req.gradinita); SM.ascunde(req.gradinita, !!req.body?.ascunsa); res.json({ ascunsa: !!req.body?.ascunsa }); });
+router.put('/:orgId/date', (req, res) => {
+  doarConducere(req.gradinita);
+  const d = SM.salveazaDatele(req.gradinita, req.body || {});
+  log(req.user.id, req.gradinita.id, 'datele grădiniței', { nume: d.name });
+  res.json({ date: d });
+});
+
 router.get('/:orgId/hrana/portii', (req, res) => {
   veziHrana(req.gradinita);
   res.json(H.portii(req.user, req.gradinita, req.query.zi));
 });
+}
+
+// ---------------------------------------------------------------- 🍲 hrana: contribuția pe lună, zilele libere
+// 🎒 la after-school, aceleași rute sunt „💳 Încasările”: abonamentul pe program, masa, opționalele, reducerea pentru frați
+const BIROU_HRANA = ['director', 'secretariat', 'contabilitate'];
+function veziHrana(g) { if (!BIROU_HRANA.includes(g.role) && g.role !== 'superadmin') throw new HttpError(403, AS ? 'Încasările le văd administratorul, recepția și contabilitatea.' : 'Hrana o văd directorul, secretariatul și contabilitatea.'); }
+const editHrana = (g) => { if (!['director', 'contabilitate', 'superadmin'].includes(g.role)) throw new HttpError(403, AS ? 'Prețurile, reducerile și închiderea lunii le fac administratorul și contabilitatea.' : 'Tarifele, scutirile și închiderea lunii le fac directorul și contabilitatea.'); };
 router.get('/:orgId/hrana/luna/:luna', (req, res) => {
   veziHrana(req.gradinita);
   res.json({ ...H.calculLuna(req.gradinita, req.params.luna), poate_modifica: ['director', 'contabilitate', 'superadmin'].includes(req.gradinita.role) });
@@ -494,7 +683,7 @@ router.get('/:orgId/hrana/luna/:luna', (req, res) => {
 router.put('/:orgId/hrana/setari', (req, res) => {
   editHrana(req.gradinita);
   const s = H.salveazaSetari(req.user, req.gradinita.id, req.body || {});
-  log(req.user.id, req.gradinita.id, 'grădiniță: tarifele hranei', { normal: s.tarif_normal / 100, prelungit: s.tarif_prelungit / 100, saptamanal: s.tarif_saptamanal / 100, report: s.report, ...(req.gradinita.privat ? { taxa_normal: s.taxa_normal / 100, taxa_prelungit: s.taxa_prelungit / 100, taxa_saptamanal: s.taxa_saptamanal / 100 } : {}) });
+  log(req.user.id, req.gradinita.id, `${CE}: ${AS ? 'prețurile încasărilor' : 'tarifele hranei'}`, { normal: s.tarif_normal / 100, prelungit: s.tarif_prelungit / 100, saptamanal: s.tarif_saptamanal / 100, report: s.report, ...(req.gradinita.privat || AS ? { taxa_normal: s.taxa_normal / 100, taxa_prelungit: s.taxa_prelungit / 100, taxa_saptamanal: s.taxa_saptamanal / 100 } : {}), ...(AS ? { reducere_frati: s.reducere_frati } : {}) });
   res.json({ setari: s });
 });
 router.post('/:orgId/hrana/zile-libere', (req, res) => {
@@ -514,21 +703,85 @@ router.put('/:orgId/hrana/luna/:luna/corectie/:cid', (req, res) => {
 router.post('/:orgId/hrana/luna/:luna/inchide', (req, res) => {
   editHrana(req.gradinita);
   const r = H.inchide(req.user, req.gradinita, req.params.luna, (req.body || {}).nota);
-  log(req.user.id, req.gradinita.id, 'grădiniță: luna hranei închisă', { luna: req.params.luna, copii: r.totaluri.copii });
+  log(req.user.id, req.gradinita.id, `${CE}: luna ${AS ? 'încasărilor' : 'hranei'} închisă`, { luna: req.params.luna, copii: r.totaluri.copii });
   res.json(r);
 });
 router.post('/:orgId/hrana/luna/:luna/redeschide', (req, res) => {
   editHrana(req.gradinita);
   const r = H.redeschide(req.gradinita, req.params.luna);
-  log(req.user.id, req.gradinita.id, 'grădiniță: luna hranei redeschisă', { luna: req.params.luna });
+  log(req.user.id, req.gradinita.id, `${CE}: luna ${AS ? 'încasărilor' : 'hranei'} redeschisă`, { luna: req.params.luna });
   res.json(r);
 });
-router.put('/:orgId/hrana/luna/:luna/platit/:cid', (req, res) => {
+router.put('/:orgId/hrana/luna/:luna/platit/:cid', (req, res) => { // bifa de dinainte (da = plată fără detalii cu restul; nu = se șterg plățile)
   editHrana(req.gradinita);
   H.marcheazaPlata(req.gradinita, req.params.luna, Number(req.params.cid), !!(req.body || {}).platit);
+  log(req.user.id, req.gradinita.id, `${CE}: plata trecută ${(req.body || {}).platit ? 'ca primită' : 'ca neprimită'}`, { luna: req.params.luna, copil: Number(req.params.cid) });
   res.json({ ok: true });
 });
-}
+// 💵 plățile primite într-o lună închisă: una sau mai multe pe copil (suma, ziua, numerar / card / transfer, nr. documentului)
+router.post('/:orgId/hrana/luna/:luna/plati/:cid', (req, res) => {
+  editHrana(req.gradinita);
+  const r = H.adaugaPlata(req.user, req.gradinita, req.params.luna, Number(req.params.cid), req.body || {});
+  log(req.user.id, req.gradinita.id, `${CE}: plată trecută`, { luna: req.params.luna, copil: Number(req.params.cid), suma: r.suma / 100, zi: r.zi, metoda: r.metoda });
+  res.status(201).json(r);
+});
+router.delete('/:orgId/hrana/plati/:id', (req, res) => {
+  editHrana(req.gradinita);
+  const r = H.stergePlata(req.gradinita, Number(req.params.id));
+  log(req.user.id, req.gradinita.id, `${CE}: plată ștearsă`, { luna: r.luna, copil: r.copil_id, suma: r.sters.suma / 100, zi: r.sters.zi, metoda: r.sters.metoda, document: r.sters.document });
+  res.json(r);
+});
+// 🧾 exportul pentru facturare: un rând pe fiecare poziție (abonament, masă, report, opționale, reduceri), pentru SmartBill / Oblio
+router.get('/:orgId/hrana/luna/:luna/facturare.csv', (req, res) => {
+  veziHrana(req.gradinita);
+  const f = H.facturare(req.gradinita, req.params.luna);
+  log(req.user.id, req.gradinita.id, `${CE}: exportul pentru facturare`, { luna: req.params.luna });
+  res.set('Content-Type', 'text/csv; charset=utf-8').set('Content-Disposition', `attachment; filename="${f.nume}"`).send(f.text);
+});
+// 📚 opționalele (after-school și grădinița privată): numele, descrierea, prețul pe lună, orarul, cine îl ține, pentru cine;
+// copiii se înscriu din rândul lor, la plata lunii (✏️). La grădinița de stat nu există.
+const cuOptionale = (g) => { if (!H.eOpt(g)) throw new HttpError(404, 'Opționalele sunt la grădinițele private și la after-school.'); };
+const jurnalClub = (req, ce, b = {}) => log(req.user.id, req.gradinita.id, `${CE}: opțional ${ce}`, { nume: b.nume, pret: b.pret });
+router.get('/:orgId/cluburi', (req, res) => { cuOptionale(req.gradinita); veziHrana(req.gradinita); res.json({ cluburi: H.cluburi(req.gradinita.id) }); });
+router.get('/:orgId/cluburi/:id/copii', (req, res) => { cuOptionale(req.gradinita); veziHrana(req.gradinita); res.json(H.copiiClub(req.gradinita, Number(req.params.id))); });
+router.post('/:orgId/cluburi', (req, res) => { cuOptionale(req.gradinita); editHrana(req.gradinita); const c = H.salveazaClub(req.gradinita, null, req.body || {}); jurnalClub(req, 'adăugat', req.body); res.status(201).json({ cluburi: c }); });
+router.put('/:orgId/cluburi/:id', (req, res) => { cuOptionale(req.gradinita); editHrana(req.gradinita); const c = H.salveazaClub(req.gradinita, Number(req.params.id), req.body || {}); jurnalClub(req, 'schimbat', req.body); res.json({ cluburi: c }); });
+router.delete('/:orgId/cluburi/:id', (req, res) => { cuOptionale(req.gradinita); editHrana(req.gradinita); const c = H.stergeClub(req.gradinita, Number(req.params.id)); log(req.user.id, req.gradinita.id, `${CE}: opțional scos`, { id: Number(req.params.id) }); res.json({ cluburi: c }); });
+
+// ---------------------------------------------------------------- 📝 înscrierile (directorul / administratorul și secretariatul / recepția)
+// Setările (pornit, descrierea, locurile) și ordinea listei de așteptare: doar directorul (administratorul).
+const cuInscrieri = (req) => { I.cuInscrieri(req.gradinita); doarAdmin(req.gradinita); return req.gradinita; };
+const linkInscriere = (req, cod) => `${req.protocol}://${req.get('host')}${BAZA}/inscriere/${cod}`;
+router.get('/:orgId/inscrieri', (req, res) => {
+  const g = cuInscrieri(req);
+  const r = I.lista(g);
+  res.json({ ...r, link: linkInscriere(req, r.setari.cod), poate: { setari: G.eConducere(g), ordine: G.eConducere(g) } });
+});
+router.put('/:orgId/inscrieri/setari', (req, res) => {
+  const g = cuInscrieri(req);
+  doarConducere(g);
+  const s = I.salveazaSetari(req.user, g, req.body || {});
+  log(req.user.id, g.id, `${CE}: setările înscrierilor`, { pornit: s.pornit });
+  res.json({ setari: s, link: linkInscriere(req, s.cod) });
+});
+router.post('/:orgId/inscrieri/link-nou', (req, res) => {
+  const g = cuInscrieri(req);
+  doarConducere(g);
+  const s = I.linkNou(g);
+  log(req.user.id, g.id, `${CE}: link nou pentru înscrieri`, {});
+  res.json({ setari: s, link: linkInscriere(req, s.cod) });
+});
+/** 🖨️ Afișul de tipărit: numele centrului, linkul și codul QR (SVG făcut aici, fără servicii din afară). */
+router.get('/:orgId/inscrieri/afis', async (req, res) => {
+  const g = cuInscrieri(req);
+  const s = I.setari(g.id);
+  const link = linkInscriere(req, s.cod);
+  res.json({ centru: g.name, link, pornit: s.pornit, descriere: s.descriere, contact: s.contact, qr: await QRCode.toString(link, { type: 'svg', margin: 1, errorCorrectionLevel: 'M' }) });
+});
+router.put('/:orgId/inscrieri/:id', (req, res) => { const g = cuInscrieri(req); I.schimba(req.user, g, req.params.id, req.body || {}); res.json({ ok: true }); });
+router.post('/:orgId/inscrieri/:id/accepta', (req, res) => { const g = cuInscrieri(req); res.json(I.accepta(req.user, g, req.params.id, req.body || {})); });
+router.post('/:orgId/inscrieri/:id/muta', (req, res) => { const g = cuInscrieri(req); doarConducere(g); I.muta(req.user, g, req.params.id, req.body || {}); res.json({ ok: true }); });
+router.delete('/:orgId/inscrieri/:id', (req, res) => { const g = cuInscrieri(req); I.sterge(req.user, g, req.params.id); res.json({ ok: true }); });
 
 // 🎒 mesajele de eroare ale after-school-ului, cu cuvintele lui (animator, administrator, recepție)
 if (AS) router.use((err, _req, _res, next) => { if (err && typeof err.message === 'string') err.message = G.textAS(err.message); next(err); });

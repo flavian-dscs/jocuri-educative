@@ -43,8 +43,9 @@ button:focus-visible { outline: 4px solid #1f5fd1; outline-offset: 3px; }
 .m-play { width: 84px; height: 84px; display: grid; place-items: center; border-radius: 50%; background: #8fe07a; font-size: 44px; }
 @keyframes m-sari { 50% { transform: translateY(-6px); } }
 .m-casute { width: min(100%, 640px); display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 14px; }
+@media (min-width: 600px) { .m-casute { grid-template-columns: repeat(4, 1fr); } }
 .m-casuta { aspect-ratio: 1; border: 0; border-radius: 30px; font-size: clamp(44px, 12vw, 62px); box-shadow: var(--m-umbra); cursor: pointer; }
-.c-povesti { background: #ffd6e0; } .c-gandesc { background: #d6e8ff; } .c-numaram { background: #fff0b3; } .c-animale { background: #d7f5cf; } .c-colorez { background: #ecdcff; }
+.c-povesti { background: #ffd6e0; } .c-gandesc { background: #d6e8ff; } .c-numaram { background: #fff0b3; } .c-animale { background: #d7f5cf; } .c-colorez { background: #ecdcff; } .c-joaca { background: linear-gradient(135deg, #ffe3c7, #d6f3ff); } .c-atelier { background: linear-gradient(135deg, #ffd6e0, #fff0b3); }
 .m-luna { border: 0; border-radius: 50%; width: 92px; height: 92px; font-size: 48px; background: #2d2f6b; box-shadow: var(--m-umbra); cursor: pointer; }
 .m-luna.mare { width: auto; padding: 0 28px; border-radius: 46px; color: #fff; }
 
@@ -61,9 +62,9 @@ button:focus-visible { outline: 4px solid #1f5fd1; outline-offset: 3px; }
 /* ---- activitățile */
 .m-loc { width: min(100%, 760px); display: grid; justify-items: center; gap: 16px; }
 .m-zona-joc { width: 100%; display: grid; justify-items: center; gap: 16px; }
-.m-pasi { display: flex; gap: 8px; }
-.m-pasi span { width: 16px; height: 16px; border-radius: 50%; background: #0000001a; }
-.m-pasi span.facut { background: #8fe07a; } .m-pasi span.acum { background: var(--m-soare); transform: scale(1.3); }
+div.m-pasi { display: flex; gap: 8px; }
+div.m-pasi > span { width: 16px; height: 16px; border-radius: 50%; background: #0000001a; }
+div.m-pasi > span.facut { background: #8fe07a; } div.m-pasi > span.acum { background: var(--m-soare); transform: scale(1.3); }
 .m-sus-joc { width: 100%; display: grid; justify-items: center; }
 .m-variante { width: 100%; display: grid; gap: 16px; grid-template-columns: repeat(2, 1fr); }
 .m-variante.n3 { grid-template-columns: repeat(3, 1fr); }
@@ -180,4 +181,270 @@ body.m-adult { user-select: text; -webkit-user-select: text; font-size: 17px; ba
 .m-intrebare-mica + .m-intrebare-mica { border-top: 1px solid #eee; margin-top: 10px; padding-top: 6px; }
 .m-lista-povesti { display: grid; gap: 10px; }
 .m-poveste-btn { display: flex; gap: 12px; align-items: center; text-align: left; padding: 12px 14px; border: 0; border-radius: 16px; background: #fff; box-shadow: 0 2px 0 #0000000f; cursor: pointer; font: inherit; }
-.m-pasi { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+ol.m-pasi { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; } /* doar lista din 📚 Împreună: bulinele jocurilor rămân pe un rând */
+
+/* ---- 🎪 Joacă: cele 7 jocuri noi (public/js/mici/joaca.js) */
+.m-joaca { width: min(100%, 640px); display: grid; grid-template-columns: repeat(auto-fit, minmax(104px, 1fr)); gap: 14px; }
+.m-joc-joaca { aspect-ratio: 1; min-width: 104px; border: 0; border-radius: 30px; font-size: clamp(46px, 12vw, 64px); box-shadow: var(--m-umbra); cursor: pointer; }
+.m-joc-joaca:active, .m-instrument:active, .m-carte-joc:active { transform: translateY(4px); box-shadow: 0 2px 0 #0000001a; }
+.m-alege-fel { margin-top: 6vh; }
+.m-alege-fel .m-joc-joaca { width: min(40vw, 200px); font-size: clamp(40px, 10vw, 64px); }
+.m-text-parinte { margin: 0; font-size: 16px; color: #6b6b7e; text-align: center; max-width: 560px; user-select: text; }
+.m-forma.mare { width: min(46vw, 200px); height: min(46vw, 200px); }
+.m-confetti { position: absolute; inset: 0; pointer-events: none; overflow: visible; z-index: 5; }
+.m-confetti span { position: absolute; bottom: 30%; font-size: 34px; opacity: 0; animation: m-confetti 2.4s ease-out forwards; }
+@keyframes m-confetti { 0% { transform: translateY(0) scale(.4) rotate(0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translateY(-260px) scale(1.1) rotate(var(--r)); opacity: 0; } }
+.m-final { position: relative; }
+
+/* 🧩 Puzzle-ul care sună */
+.m-puzzle-alege .m-card-animal { position: relative; padding: 0; }
+.m-puzzle-alege .m-card-animal img, .m-puzzle-alege .m-card-animal canvas { width: 100%; height: 100%; object-fit: cover; border-radius: 22px; }
+.m-card-animal.al-meu { outline: 5px solid #ffd34d; }
+.m-eticheta-mea { position: absolute; right: 6px; bottom: 6px; font-size: 26px; background: #fff; border-radius: 12px; padding: 0 4px; }
+.m-puzzle { display: grid; justify-items: center; gap: 16px; width: 100%; }
+.m-puzzle.lat { grid-template-columns: auto 1fr; align-items: start; }
+.m-loc.lat { width: min(100%, 1000px); }
+.m-tabla { position: relative; background: #fff; border-radius: 18px; box-shadow: var(--m-umbra); overflow: hidden; touch-action: none; }
+.m-fantoma { position: absolute; inset: 0; width: 100%; height: 100%; filter: grayscale(.4); }
+.m-loc-piesa { position: absolute; border: 2px dashed #0000002a; box-sizing: border-box; }
+.m-tava { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; align-content: flex-start; min-height: var(--ph); }
+.m-piesa { width: var(--pw); height: var(--ph); border-radius: 10px; box-shadow: 0 4px 0 #0000002a, 0 0 0 3px #fff; cursor: grab; touch-action: none; background: #fff; }
+.m-piesa.aleasa { box-shadow: 0 0 0 6px #ffd34d, 0 4px 0 #0000002a; transform: scale(1.05); }
+.m-piesa.trag { position: fixed; z-index: 50; cursor: grabbing; box-shadow: 0 12px 24px #0000004d, 0 0 0 3px #fff; pointer-events: auto; }
+.m-piesa.pusa { position: absolute; border-radius: 0; box-shadow: none; cursor: default; animation: m-lipeste .35s ease-out; }
+.m-piesa.inapoi { animation: m-lipeste .4s ease-out; }
+.m-piesa.clatina { animation: m-clatina .45s ease-in-out; }
+@keyframes m-lipeste { from { transform: scale(1.12); } }
+@keyframes m-clatina { 25% { transform: rotate(-6deg); } 75% { transform: rotate(6deg); } }
+.m-tabla.gata { animation: m-gata 1s ease-in-out 2; overflow: visible; }
+.m-tabla.gata .m-loc-piesa { border-color: transparent; }
+@keyframes m-gata { 50% { transform: scale(1.04) rotate(-1deg); } }
+
+/* 🌑 Umbra cui e? */
+.m-perete { position: relative; width: min(100%, 420px); height: clamp(180px, 34vh, 300px); display: grid; place-items: center; border-radius: 30px; background: radial-gradient(circle at 50% 20%, #fffbe6, #e9e3d4 70%); box-shadow: var(--m-umbra); }
+.m-lampa { position: absolute; top: 8px; left: 50%; transform: translateX(-50%); font-size: 30px; }
+.m-silueta { font-size: clamp(110px, 24vh, 190px); line-height: 1; filter: brightness(0) opacity(.85); transition: filter .9s; }
+.m-silueta.intoarsa { transform: rotate(90deg); }
+.m-silueta.colorata { filter: none; animation: m-sari .8s ease-in-out 2; }
+
+/* 🃏 Perechi cu sunet */
+.m-perechi { width: min(100%, 640px); display: grid; gap: 12px; grid-template-columns: repeat(2, 1fr); }
+.m-perechi.c3 { grid-template-columns: repeat(3, 1fr); }
+.m-perechi.c4 { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 480px) { .m-perechi.c4 { grid-template-columns: repeat(3, 1fr); } }
+.m-carte-joc { position: relative; aspect-ratio: 3 / 4; max-height: 34vh; border: 0; padding: 0; background: none; cursor: pointer; perspective: 600px; }
+.m-carte-joc > span { position: absolute; inset: 0; display: grid; place-items: center; border-radius: 20px; backface-visibility: hidden; transition: transform .5s; box-shadow: var(--m-umbra); overflow: hidden; }
+.m-carte-spate { background: repeating-linear-gradient(45deg, #ffb84d 0 14px, #ffc96b 14px 28px); font-size: 40px; }
+.m-carte-fata { background: #fff; transform: rotateY(180deg); }
+.m-carte-joc.sus .m-carte-spate { transform: rotateY(-180deg); }
+.m-carte-joc.sus .m-carte-fata { transform: rotateY(0); }
+.m-carte-fata img { width: 92%; height: 92%; object-fit: contain; }
+.m-carte-fata .m-emo { font-size: clamp(44px, 11vw, 72px); }
+.m-carte-sunet { animation: m-sari 1.4s ease-in-out infinite; }
+.m-carte-joc.aleasa .m-carte-fata { box-shadow: 0 0 0 6px #ffd34d, var(--m-umbra); }
+.m-carte-joc.gasita .m-carte-fata { background: #c9f2bf; animation: m-sari .7s ease-in-out 2; }
+
+/* 🥁 Orchestra */
+.m-orchestra { width: min(100%, 720px); display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); }
+.m-orchestra.asculta { pointer-events: none; }
+.m-instrument { position: relative; aspect-ratio: 1; border: 0; border-radius: 30px; box-shadow: var(--m-umbra); display: grid; place-items: center; cursor: pointer; touch-action: manipulation; overflow: visible; }
+.m-instrument .m-emo { font-size: clamp(54px, 13vw, 76px); }
+.m-instrument .m-forma { width: 70%; height: 70%; }
+.m-instrument.bate { animation: m-bate .35s ease-out; }
+.m-instrument.indiciu { animation: m-straluceste 1.2s ease-in-out infinite; }
+@keyframes m-bate { 40% { transform: scale(1.12) rotate(-3deg); box-shadow: 0 0 0 8px #ffffffcc, var(--m-umbra); } }
+.m-nota-zboara { position: absolute; top: 10%; left: 50%; font-size: 30px; pointer-events: none; animation: m-nota 1.1s ease-out forwards; }
+@keyframes m-nota { to { transform: translate(-30px, -90px) rotate(-20deg); opacity: 0; } }
+.m-batai { display: flex; gap: 12px; justify-content: center; min-height: 64px; }
+.m-bataie { width: 64px; height: 64px; border-radius: 50%; background: #fff; border: 4px dashed #f0a500; display: grid; place-items: center; }
+.m-bataie .m-emo { font-size: 34px; } .m-bataie .m-forma { width: 44px; height: 44px; }
+.m-bataie.facut { background: #c9f2bf; border-style: solid; border-color: #2f9e44; }
+
+/* 🐸 Mișcă-te ca… și 🗿 Statuile (și „pe proiector”) */
+.m-scena-miscare { --bataie: .6s; position: relative; width: min(100%, 620px); height: clamp(220px, 44vh, 420px); display: grid; place-items: center; border-radius: 34px; background: linear-gradient(#e3f6ff, #fff6dc 70%, #c9eeb0 70%); box-shadow: var(--m-umbra); overflow: hidden; }
+.m-animal { font-size: clamp(120px, 26vh, 220px); line-height: 1; display: inline-block; }
+.a-greu { animation: m-greu calc(var(--bataie) * 2) ease-in-out infinite; }
+.a-sare { animation: m-salt calc(var(--bataie) * 2) ease-in-out infinite; }
+.a-zboara { animation: m-zbor calc(var(--bataie) * 4) ease-in-out infinite; }
+.a-topaie { animation: m-salt var(--bataie) ease-in-out infinite; }
+.a-furis { animation: m-furis calc(var(--bataie) * 6) ease-in-out infinite; }
+.a-legana { animation: m-legana-mers calc(var(--bataie) * 2) ease-in-out infinite; }
+.a-serpuieste { animation: m-serpuieste calc(var(--bataie) * 3) ease-in-out infinite; }
+.a-galop { animation: m-galop var(--bataie) ease-in-out infinite; }
+.a-flutura { animation: m-flutura calc(var(--bataie) * 2) ease-in-out infinite; }
+@keyframes m-greu { 0%, 100% { transform: translateX(-12%) rotate(-5deg); } 50% { transform: translateX(12%) rotate(5deg); } }
+@keyframes m-salt { 0%, 100% { transform: translateY(0) scale(1.1, .9); } 45% { transform: translateY(-34%) scale(.95, 1.08); } }
+@keyframes m-zbor { 0%, 100% { transform: translate(-18%, 6%) rotate(-8deg); } 25% { transform: translate(0, -18%) rotate(4deg); } 50% { transform: translate(18%, 0) rotate(8deg); } 75% { transform: translate(0, -10%) rotate(-4deg); } }
+@keyframes m-furis { 0%, 100% { transform: translateX(-22%) scaleY(.92); } 50% { transform: translateX(22%) scaleY(.92); } }
+@keyframes m-legana-mers { 0%, 100% { transform: rotate(-12deg); } 50% { transform: rotate(12deg); } }
+@keyframes m-serpuieste { 0%, 100% { transform: translateX(-18%) skewX(14deg); } 50% { transform: translateX(18%) skewX(-14deg); } }
+@keyframes m-galop { 0%, 100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-14%) rotate(6deg); } }
+@keyframes m-flutura { 0%, 100% { transform: translateY(0) scaleX(1); } 25% { transform: translateY(-10%) scaleX(.55); } 50% { transform: translateY(-16%) scaleX(1); } 75% { transform: translateY(-6%) scaleX(.55); } }
+.m-scena-miscare.statui { background: linear-gradient(135deg, #ffd6e0, #fff0b3 50%, #d6e8ff); }
+.m-dansator { font-size: clamp(120px, 26vh, 220px); line-height: 1; animation: m-dans .55s ease-in-out infinite alternate; }
+@keyframes m-dans { from { transform: rotate(-12deg) translateY(0); } to { transform: rotate(12deg) translateY(-12%); } }
+.m-note-dans { position: absolute; top: 12%; font-size: 40px; animation: m-pluteste 1.2s ease-in-out infinite; }
+.m-scena-miscare.ingheata { background: linear-gradient(#dfe7ee, #c7d3dd); }
+.m-scena-miscare.ingheata .m-dansator { animation: none; transform: scale(1.1); }
+.m-scena-miscare.ingheata .m-note-dans { display: none; }
+.m-proiector-btn { font-size: 34px; }
+body.m-proiector .m-pagina { gap: 6px; padding-top: 6px; padding-bottom: 6px; }
+body.m-proiector .m-loc { width: 100%; gap: 8px; }
+body.m-proiector .m-scena-miscare { width: 100%; height: calc(100dvh - 300px); min-height: 240px; border-radius: 20px; }
+body.m-proiector .m-animal, body.m-proiector .m-dansator { font-size: min(38dvh, 50vw); }
+body.m-proiector .m-text-parinte { font-size: clamp(18px, 2.2vw, 30px); }
+body.m-proiector .m-loc .m-btn.mare { min-width: 88px; min-height: 88px; font-size: 40px; }
+body.m-proiector div.m-pasi > span { width: 26px; height: 26px; }
+body.m-proiector .m-proiector-btn { background: #8fe07a; }
+
+/* 🔍 Misiuni prin casă */
+.m-misiune { position: relative; width: min(100%, 520px); min-height: clamp(220px, 40vh, 380px); display: grid; place-items: center; background: #fff; border-radius: 34px; box-shadow: var(--m-umbra); padding: 18px; }
+.m-misiune-desen { position: relative; display: grid; justify-items: center; gap: 12px; }
+.m-misiune-desen .m-forma.pata svg { filter: drop-shadow(0 6px 0 #0000001a); }
+.m-exemple { display: flex; gap: 14px; } .m-exemple .m-emo { font-size: 46px; }
+.m-multe { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; max-width: 460px; }
+.m-multe .m-emo { font-size: clamp(56px, 14vw, 84px); transition: transform .3s; }
+.m-misiune-desen .unul.mare { font-size: clamp(120px, 26vh, 190px); }
+.m-misiune-desen.misca .unul { animation: m-salt 1.2s ease-in-out infinite; }
+.m-misiune-desen.misca .unul:nth-child(2) { animation-delay: .2s; } .m-misiune-desen.misca .unul:nth-child(3) { animation-delay: .4s; }
+.m-multe .unul.numarat { transform: scale(1.25); filter: drop-shadow(0 0 10px #ffd34d); }
+.m-lupa { position: absolute; right: 14px; top: 10px; font-size: 40px; animation: m-leagan 2.4s ease-in-out infinite; }
+.m-am-gasit { animation: m-sari 1.8s ease-in-out infinite; }
+
+/* ---- 🌼 Poienița lui Kooli și 📒 Albumul (public/js/mici/poienita.js): emoji și CSS, fără canvas; 1em = 1% din lățime */
+.m-kooli-rand { width: min(100%, 640px); grid-template-columns: 1fr auto 1fr; align-items: center; }
+.m-poienita-btn { justify-self: end; margin-right: 10px; width: 92px; height: 92px; border: 0; border-radius: 50%; background: #d7f5cf; font-size: 50px; box-shadow: var(--m-umbra); cursor: pointer; position: relative; }
+.m-poienita-btn.nou { animation: m-sari 1.4s ease-in-out infinite; background: #fff3b0; }
+.m-poienita-btn.nou::after { content: '✨'; position: absolute; top: -8px; right: -6px; font-size: 30px; }
+.m-poienita { position: relative; width: min(100%, 760px); height: clamp(380px, calc(100dvh - 250px), 900px); border-radius: 28px; overflow: hidden; box-shadow: var(--m-umbra); font-size: 3.9px; touch-action: none; }
+@media (min-aspect-ratio: 1/1) { .m-poienita { height: auto; aspect-ratio: 16 / 10; width: min(100%, 760px, calc((100dvh - 230px) * 1.6)); } }
+.m-p-cer { position: absolute; inset: 0 0 50% 0; background: linear-gradient(#8fd3ff, #e2f5ff); }
+.m-p-deal { position: absolute; left: -15%; right: -15%; top: 36%; height: 34%; border-radius: 50% 50% 0 0; background: #a7e07f; box-shadow: 30vw -2.5em 0 -1em #93d06c; }
+.m-p-iarba { position: absolute; left: 0; right: 0; top: 44%; bottom: 0; background: linear-gradient(#8ed65f, #64bb44); }
+.a-iarna .m-p-cer { background: linear-gradient(#a9c9e8, #eef6ff); }
+.a-iarna .m-p-deal { background: #f6fafd; box-shadow: 30vw -2.5em 0 -1em #dbe8f3; }
+.a-iarna .m-p-iarba { background: linear-gradient(#f3f8fb, #cfe1ee); }
+.a-toamna .m-p-cer { background: linear-gradient(#ffd9a6, #fff3df); }
+.a-toamna .m-p-deal { background: #d8b45a; }
+.a-toamna .m-p-iarba { background: linear-gradient(#c9b25a, #a2953f); }
+.a-primavara .m-p-cer { background: linear-gradient(#b5e4ff, #f0faff); }
+.a-primavara .m-p-deal { background: #bdec90; }
+.a-primavara .m-p-iarba { background: linear-gradient(#a2e273, #7cce57); }
+.m-p-particula { position: absolute; top: -8%; font-size: 4.5em; opacity: .8; pointer-events: none; z-index: 90; animation: m-p-cade 10s linear infinite; }
+@keyframes m-p-cade { from { top: -8%; transform: translateX(0) rotate(0); } 50% { transform: translateX(3em) rotate(90deg); } to { top: 104%; transform: translateX(-2em) rotate(200deg); } }
+.m-p-el { position: absolute; translate: -50% -100%; transform-origin: 50% 100%; font-size: calc(var(--s, 1) * 10em); line-height: 1; border: 0; background: none; padding: .08em; margin: 0; cursor: pointer; transition: left .9s ease, top .9s ease, opacity .6s; touch-action: none; }
+.m-p-el.fix { touch-action: manipulation; }
+.m-p-el img { display: block; width: 1.3em; height: auto; pointer-events: none; }
+.m-p-emo { display: block; pointer-events: none; filter: drop-shadow(0 .05em 0 #0000002a); }
+.m-p-peste { position: absolute; left: 50%; top: 38%; font-size: .32em; pointer-events: none; translate: -10% 0; }
+.m-p-el.d-iaz { font-size: 1em; width: 54em; height: 19em; border-radius: 50%; background: radial-gradient(ellipse at 50% 35%, #b9ecff, #56b9ea 62%, #3b9fd6); box-shadow: inset 0 -1.2em 0 #2f8fc4, 0 .6em 0 #5fae3f; }
+.a-iarna .m-p-el.d-iaz { background: radial-gradient(ellipse at 50% 35%, #eefaff, #a9dcf3 62%, #86c7e6); }
+.m-p-el.trage { transition: none; filter: drop-shadow(0 .4em .3em #0000004a); z-index: 99 !important; }
+.m-p-el.ascuns { opacity: 0; pointer-events: none; }
+.m-p-el.soseste { animation: m-p-soseste 1.8s cubic-bezier(.2, .9, .3, 1.3) both; }
+@keyframes m-p-soseste { 0% { transform: scale(0); opacity: 0; filter: drop-shadow(0 0 0 #fff6a8); } 60% { transform: scale(1.18); opacity: 1; filter: drop-shadow(0 0 .3em #fff6a8); } 100% { transform: scale(1); filter: none; } }
+.m-p-el.asteapta { left: 50% !important; top: 30% !important; z-index: 95 !important; animation: m-p-asteapta 1.6s ease-in-out infinite; filter: drop-shadow(0 0 .25em #fff6a8); }
+@keyframes m-p-asteapta { 50% { transform: translateY(-.12em) scale(1.08); } }
+.m-p-loc { position: absolute; translate: -50% -50%; font-size: 7em; width: 2.3em; height: 2.3em; min-width: 64px; min-height: 64px; border-radius: 50%; border: .12em dashed #fff; background: #ffffff66; cursor: pointer; z-index: 96; animation: m-p-loc 1.4s ease-in-out infinite; }
+@keyframes m-p-loc { 50% { transform: scale(1.12); background: #fff6a888; } }
+.m-p-kooli { position: absolute; translate: -50% -100%; width: 20em; border: 0; background: none; padding: 0; cursor: pointer; }
+.m-p-kooli img { display: block; width: 100%; height: auto; pointer-events: none; }
+/* la atingere: o mișcare scurtă (o singură dată), după felul lucrului */
+.m-p-el.joc.an-sare, .m-p-kooli.joc { animation: m-p-sare .7s ease-out; }
+.m-p-el.joc.an-leagana { animation: m-p-leagana 1s ease-in-out; }
+.m-p-el.joc.an-zboara { animation: m-p-zboara 1.6s ease-in-out; }
+.m-p-el.joc.an-pluteste { animation: m-p-pluteste 1.4s ease-in-out; }
+.m-p-el.joc.an-creste { animation: m-p-creste .9s ease-in-out; }
+.m-p-el.joc.an-unda { animation: m-p-unda 1s ease-out; }
+.m-p-el.joc.an-straluceste { animation: m-p-straluceste 1.2s ease-in-out; }
+.m-p-el.joc.an-saritura { animation: m-p-saritura 1.1s ease-in-out; }
+@keyframes m-p-sare { 40% { transform: translateY(-.35em) scale(1.05, .95); } 70% { transform: translateY(0) scale(1.08, .9); } }
+@keyframes m-p-leagana { 25% { transform: rotate(-9deg); } 75% { transform: rotate(9deg); } }
+@keyframes m-p-zboara { 30% { transform: translate(.5em, -.6em) rotate(8deg); } 65% { transform: translate(-.4em, -.3em) rotate(-8deg); } }
+@keyframes m-p-pluteste { 50% { transform: translate(.25em, -.08em); } }
+@keyframes m-p-creste { 50% { transform: scale(1.25); } }
+@keyframes m-p-unda { 40% { transform: scale(1.05, .95); filter: brightness(1.15); } }
+@keyframes m-p-straluceste { 50% { transform: scale(1.12); filter: brightness(1.3) drop-shadow(0 0 .2em #fff6a8); } }
+@keyframes m-p-saritura { 45% { transform: translateY(-.9em) rotate(-25deg); } 70% { transform: translateY(-.4em) rotate(15deg); } }
+/* 📒 albumul */
+.m-album { width: min(100%, 760px); display: grid; gap: 14px; }
+.m-album-pagina { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 16px; background: #fffdf3; border-radius: 24px; padding: 16px; box-shadow: var(--m-umbra); }
+.m-abtibild-loc { margin: 0; display: grid; gap: 6px; align-content: start; }
+.m-abtibild-loc figcaption { text-align: center; }
+.m-abtibild { width: 100%; aspect-ratio: 1; border: 6px solid #fff; border-radius: 26px; background: #eaf7e4; box-shadow: 0 4px 0 #0000001f; cursor: pointer; font-size: 64px; display: grid; place-items: center; position: relative; }
+.m-abtibild:active { transform: translateY(3px); }
+.m-abtibild-poza { position: relative; display: grid; place-items: center; line-height: 1; }
+.m-abtibild-poza img { width: 84px; height: auto; }
+.m-abtibild-iaz { display: block; width: 96px; height: 44px; border-radius: 50%; background: radial-gradient(ellipse at 50% 35%, #b9ecff, #56b9ea 62%, #3b9fd6); }
+.m-abtibild.joc { animation: m-p-sare .7s ease-out; }
+.m-abtibild-loc .m-text-parinte { font-size: 14px; }
+
+/* ---- 🧲 Fișa de frigider (public/js/mici/frigider.js): previzualizare pe ecran, două pagini A4 la tipărire */
+.m-select { font: inherit; padding: 10px 12px; border-radius: 12px; border: 2px solid #d7d3ef; background: #fff; max-width: 100%; }
+.m-tipar { display: grid; gap: 18px; justify-items: center; }
+.m-foaie { width: 100%; max-width: 760px; background: #fff; color: #222; border-radius: 6px; box-shadow: 0 2px 10px #0000001f; padding: 5% 6%; font-size: clamp(11px, 2.6vw, 16px); display: grid; gap: .5em; align-content: start; }
+.m-foaie h3 { margin: .8em 0 .1em; font-size: 1.25em; }
+.m-foaie p { margin: .2em 0; }
+.m-foaie ul, .m-foaie ol { margin: .2em 0; padding-left: 1.4em; }
+.m-foaie-sus { display: flex; gap: 1em; align-items: center; border-bottom: 2px dashed #ccc; padding-bottom: .6em; }
+.m-foaie-kooli { width: 4.5em; height: auto; }
+.m-foaie-titlu { font-size: 1.6em; font-weight: 800; }
+.m-foaie-nume { margin-top: .4em; font-size: 1.1em; }
+.m-foaie-mic { font-size: .85em; color: #555; }
+.m-foaie-intrebare p { font-weight: 600; }
+.m-foaie-variante { display: flex; gap: 2.2em; padding: .2em 0 .4em 1em; }
+.m-foaie-variante span { font-size: 3em; line-height: 1.2; }
+.m-foaie-numara { display: grid; grid-template-columns: 1fr 1fr; gap: 1em; align-items: center; border: 2px solid #eee; border-radius: .8em; padding: .4em .8em; }
+.m-foaie-grup { display: flex; flex-wrap: wrap; gap: .2em; font-size: 2em; line-height: 1.1; }
+.m-foaie-cercuri { display: flex; flex-wrap: wrap; gap: .35em; }
+.m-foaie-cercuri span { width: 1.6em; height: 1.6em; border: 2px solid #555; border-radius: 50%; }
+.m-foaie-uneste { display: grid; grid-template-columns: 1fr 1fr; gap: 4em; padding: 0 1em; }
+.m-foaie-uneste .st, .m-foaie-uneste .dr { display: flex; align-items: center; gap: .6em; font-size: 2.6em; line-height: 1.25; }
+.m-foaie-uneste .st { justify-content: flex-end; }
+.m-foaie-uneste i { width: 0; height: 0; border: .16em solid #333; border-radius: 50%; flex: none; } /* bordură, nu fundal: se tipărește */
+.m-foaie-jos { margin-top: 1em; font-size: .75em; color: #888; text-align: center; }
+@media print {
+  @page { size: A4; margin: 12mm; }
+  body, body.m-adult { background: #fff !important; }
+  .m-nu-tipar, .m-pagina > :not(.m-setari) { display: none !important; }
+  .m-pagina { padding: 0 !important; display: block; min-height: 0; }
+  .m-setari { width: 100%; display: block; }
+  .m-tipar { display: block; }
+  .m-foaie { box-shadow: none; border-radius: 0; max-width: none; padding: 0; font-size: 12pt; break-after: page; page-break-after: always; }
+  .m-foaie:last-child { break-after: auto; page-break-after: auto; }
+}
+.m-album .m-fila { width: 66px; height: 66px; font-size: 34px; border-radius: 20px; }
+/* 🧱 Atelierul de construit */
+.m-atelier-cadru { position: relative; width: 100%; display: grid; justify-items: center; }
+.m-atelier-scena { display: block; max-width: 100%; border-radius: 26px; box-shadow: var(--m-umbra); touch-action: none; background: #e8f6ff; }
+.m-tava-piese { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; padding: 10px; border-radius: 26px; background: #fff; box-shadow: var(--m-umbra); min-height: 78px; width: min(100%, 760px); transition: background .2s; }
+.m-tava-piese.primeste { background: #fff4c2; }
+.m-piesa-tava { width: 66px; height: 66px; border: 0; border-radius: 20px; background: #f4f7fb; display: grid; place-items: center; cursor: grab; touch-action: none; }
+.m-piesa-tava:active { transform: translateY(3px); }
+.m-tava-gata { font-size: 48px; align-self: center; }
+.m-tava-indemn { animation: m-indemn 1.6s ease-in-out infinite; }
+@keyframes m-indemn { 50% { transform: translateY(-8px); } }
+@media (prefers-reduced-motion: reduce) { .m-tava-indemn { animation: none; } }
+.m-paleta-atelier { gap: 8px; }
+.m-paleta-atelier .m-culoare { width: 38px; height: 38px; border-width: 3px; }
+.m-plutitor { position: fixed; z-index: 60; pointer-events: none; transform: translate(-50%, -50%) scale(1.05); filter: drop-shadow(0 10px 10px rgba(0,0,0,.25)); }
+.m-zbor-galerie { position: absolute; right: 18px; top: 14px; font-size: 54px; animation: m-zbor 1.3s ease-in forwards; pointer-events: none; }
+@keyframes m-zbor { 0% { transform: scale(.4); opacity: 0; } 30% { transform: scale(1.2); opacity: 1; } 100% { transform: translate(0, 220px) scale(.3); opacity: 0; } }
+.m-galerie-atelier { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); width: min(100%, 760px); }
+.m-constructie { position: relative; }
+.m-constructie .m-card-animal { width: 100%; }
+.m-sterge { position: absolute; top: -8px; right: -8px; width: 48px; height: 48px; border: 0; border-radius: 50%; background: #fff; box-shadow: var(--m-umbra); font-size: 22px; cursor: pointer; }
+.m-sterge.sigur { background: #ffd6d6; transform: scale(1.12); }
+body.m-proiector .m-atelier-scena { width: min(100%, calc((100dvh - 250px) * var(--rap))) !important; height: auto !important; }
+
+/* 🌉 Azi la grădiniță (doar când familia a legat copilul de grupa lui) */
+.m-azi-gr { display: flex; align-items: center; gap: 12px; width: min(100%, 640px); border: 0; border-radius: 30px; padding: 12px 18px; background: linear-gradient(135deg, #fff3d6, #e3f3ff); box-shadow: var(--m-umbra); cursor: pointer; text-align: left; color: var(--m-text); }
+.m-azi-gr .m-azi-emo { font-size: 46px; line-height: 1; flex: none; }
+.m-azi-gr .m-azi-text { display: grid; gap: 2px; font-size: 15px; }
+.m-azi-gr .m-azi-text b { font-size: 16px; }
+.m-azi-mare { font-size: clamp(72px, 22vw, 120px); line-height: 1; }
+.m-azi-ecran { display: grid; justify-items: center; gap: 16px; width: min(100%, 640px); }
+.m-azi-ecran .m-text-parinte { text-align: center; font-size: 16px; color: #555; max-width: 520px; }
+.m-azi-activitati { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.m-azi-activitati .m-joc-joaca { width: 120px; }
+.m-camp { width: 100%; padding: 12px 14px; border: 2px solid #d9dee8; border-radius: 14px; font: inherit; }

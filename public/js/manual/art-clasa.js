@@ -611,6 +611,45 @@ export default [
     ],
   },
 
+  // ---------- 🗺️ expediția clasei ----------
+  {
+    id: 'clasa-expeditie',
+    titlu: 'Cum pornim Expediția clasei pe hartă?',
+    roluri: ['profesor', 'director'],
+    pagini: ['/clasa/:id/expeditie'],
+    cuvinte: 'expeditia clasei harta drum calatorie romania lumea opriri pasi an scolar gamificare cooperare fara clasament tabla proiector provocarea opririi',
+    pasi: [
+      'În meniul „Clasa mea”, apăsați **„🧭 Expediția clasei”**.',
+      'Alegeți harta împreună cu elevii: „Expediția prin România” (36 de opriri) sau „În jurul lumii” (29 de opriri), apoi **„🗺️ Pornim pe harta aceasta”**.',
+      'Clasa primește pași din ce face deja în aplicație: un joc pe tablă cu clasa, o lecție animată predată la clasă, o zi în care jumătate din clasă a lucrat în aplicație, testul săptămânii terminat de jumătate din clasă.',
+      'La fiecare 12 pași clasa ajunge la o oprire nouă: la deschiderea paginii apare sărbătoarea, cu informația locului și provocarea opririi (un cântec, un joc de mișcare, 5 minute de vorbă sau un desen). Faceți provocarea, apoi **„✓ Am făcut provocarea”**.',
+      'Pentru tablă sau videoproiector, apăsați **„🖥️ Arată pe ecranul mare”**, apoi **„⛶ Tot ecranul”**. Atingeți o oprire de pe drum ca să vedeți ce ați aflat acolo.',
+    ],
+    note: [
+      'Fără clasament: pașii sunt ai întregii clase. Pagina nu numește niciun copil și nu compară clasa cu alte clase.',
+      'Fiecare sursă dă cel mult un pas pe zi, iar din aplicație clasa primește cel mult 3 pași pe zi: un singur copil nu schimbă nimic.',
+      'Harta o alege învățătorul clasei (sau directorul). Pașii se numără de la începutul anului școlar; la 1 septembrie expediția pornește singură de la capăt.',
+      'Părinții văd pe pagina copilului un singur rând: „Clasa a ajuns la …”, cu imaginea opririi.',
+    ],
+  },
+  {
+    id: 'clasa-expeditie-pasi',
+    titlu: 'Cum adaug pași la Expediția clasei pentru o activitate fără ecran?',
+    roluri: ['profesor', 'director'],
+    pagini: ['/clasa/:id/expeditie'],
+    cuvinte: 'expeditia pasi de mana activitate fara ecran excursie cantec serbare provocarea opririi sterge pasi jurnal schimba harta de la capat',
+    pasi: [
+      'Deschideți **„🧭 Expediția clasei”**.',
+      'La „✋ Azi”, alegeți **„+1 pas”** sau **„+2 pași”** și scrieți pe scurt ce a făcut clasa (de exemplu „Am făcut provocarea opririi”).',
+      'Apăsați **„➕ Adaugă pașii”**. Pașii apar în „📒 Jurnalul pașilor”, cu motivul și cu numele celui care i-a adăugat.',
+    ],
+    note: [
+      'De mână se pot adăuga cel mult 2 pași pe zi. Scrieți ce a făcut clasa, fără numele copiilor: dacă motivul are numele unui elev, pașii nu se adaugă.',
+      'Pașii adăugați greșit se scot cu 🗑️ din jurnal (îi scoate cine i-a adăugat, învățătorul clasei sau directorul).',
+      'La **„⚙️ Harta expediției”** puteți trece pe cealaltă hartă (pașii rămân) sau **„🔄 Pornim de la capăt”** (de azi, de la prima oprire).',
+    ],
+  },
+
   // ---------- cărțile ----------
   {
     id: 'clasa-povesti',

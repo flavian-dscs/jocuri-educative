@@ -1,0 +1,139 @@
+/* 🎓 Școala jocurilor lui Kooli: ecranul școlii, lecțiile, masa de joc și piesele de domino (desenate în SVG) */
+
+.sj-bara .nume { font-weight: 900; }
+.sj-bani { background: #fef3c7; color: #92400e; }
+.sj-vorbitor { display: flex; gap: 10px; align-items: center; background: #fff; border-radius: 18px; padding: 8px 12px; margin: 8px 0; box-shadow: 0 2px 10px #0f172a14; min-height: 64px; }
+.sj-vorbitor-img { flex: none; width: 60px; height: 60px; display: grid; place-items: center; }
+.sj-vorbitor-img img { width: 60px; height: 60px; object-fit: contain; }
+.sj-vorbitor-txt { flex: 1; min-width: 0; }
+.sj-vorbitor b { display: block; color: #7c3aed; font-size: .85rem; }
+.sj-bula { font-weight: 700; line-height: 1.35; }
+.sj-bula.nou { animation: sj-bula .35s ease; }
+.sj-asculta { flex: none; border: 0; background: #f5f3ff; border-radius: 50%; width: 40px; height: 40px; font-size: 1.15rem; cursor: pointer; }
+@keyframes sj-bula { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.sj-h { margin: 0 0 10px; font-size: 1.05rem; }
+.sj-mic { font-size: .88rem; color: #475569; margin: 8px 0 0; }
+.sj-link { background: none; border: 0; color: #7c3aed; font-weight: 800; cursor: pointer; font-family: inherit; text-decoration: underline; padding: 0; }
+
+/* ecranul școlii */
+.sj-jocuri { display: grid; gap: 10px; margin: 10px 0; }
+.sj-joc { width: 100%; border: 0; cursor: pointer; font-family: inherit; text-align: left; color: #fff; display: flex; gap: 14px; align-items: center; padding: 14px 16px; border-radius: 22px; box-shadow: 0 6px 0 #0f172a33; background: linear-gradient(135deg, #0d9488, #2563eb); transition: transform .1s; }
+.sj-joc:active { transform: translateY(3px); }
+.sj-joc-ic { flex: none; width: 64px; height: 64px; background: #ffffff26; border-radius: 18px; display: grid; place-items: center; }
+.sj-joc-ic svg { width: 54px; height: 54px; }
+.sj-joc .txt { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.sj-joc b { font-size: 1.3rem; }
+.sj-joc small { font-weight: 700; opacity: .95; }
+.sj-drum { display: flex; flex-wrap: wrap; gap: 4px; }
+.sj-drum span { background: #ffffff2b; border-radius: 10px; padding: 2px 7px; font-size: .74rem; font-weight: 800; }
+.sj-drum-kooli { width: 16px; height: 16px; object-fit: contain; vertical-align: -3px; }
+.sj-drum span.ok { background: #ffffffd9; color: #065f46; }
+.sj-curand { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; }
+.sj-curand span { border: 2px dashed #cbd5e1; border-radius: 14px; padding: 8px 10px; display: flex; flex-direction: column; }
+.sj-curand small { color: #64748b; font-weight: 600; font-size: .78rem; }
+
+/* ecranul unui joc: pașii (lecții → Kooli → familie) și insigna */
+.sj-pasi { display: grid; gap: 8px; margin: 10px 0; }
+.sj-pas { display: flex; gap: 12px; align-items: center; border: 0; border-radius: 18px; padding: 14px 16px; color: #fff; font-family: inherit; text-align: left; cursor: pointer; box-shadow: 0 5px 0 #0f172a2e; background: linear-gradient(135deg, #f59e0b, #ea580c); }
+.sj-pas.kooli { background: linear-gradient(135deg, #7c3aed, #2563eb); }
+.sj-pas.familie { background: linear-gradient(135deg, #059669, #0ea5e9); }
+.sj-pas.facut { background: linear-gradient(135deg, #64748b, #475569); }
+.sj-pas .ic { font-size: 2rem; flex: none; width: 44px; display: grid; place-items: center; }
+.sj-pas .ic img { width: 40px; height: 40px; }
+.sj-pas b { display: block; font-size: 1.15rem; }
+.sj-pas small { font-weight: 700; opacity: .95; }
+.sj-insigne { display: flex; gap: 8px; justify-content: center; }
+.sj-insigna { flex: 1; max-width: 110px; text-align: center; border-radius: 16px; padding: 8px; background: #f1f5f9; filter: grayscale(1); opacity: .55; }
+.sj-insigna.are { filter: none; opacity: 1; background: #fef9c3; box-shadow: inset 0 0 0 2px #facc15; }
+.sj-insigna b { display: block; font-size: 1.8rem; }
+.sj-insigna small { font-weight: 800; font-size: .8rem; }
+.sj-insigna-noua { text-align: center; font-weight: 900; color: #a16207; background: #fef9c3; border-radius: 14px; padding: 8px; }
+.sj-puncte { display: flex; gap: 6px; justify-content: center; margin: 8px 0; flex-wrap: wrap; }
+.sj-puncte span { width: 10px; height: 10px; border-radius: 50%; background: #cbd5e1; }
+.sj-puncte span.trecut { background: #86efac; }
+.sj-puncte span.activ { background: #16a34a; transform: scale(1.3); }
+
+/* alegerile dinainte de partidă */
+.sj-optiuni { display: grid; gap: 8px; margin-top: 8px; }
+.sj-optiune { border: 2px solid #e2e8f0; background: #fff; border-radius: 16px; padding: 12px 14px; display: flex; gap: 12px; align-items: center; cursor: pointer; font-family: inherit; text-align: left; }
+.sj-optiune:hover { border-color: #a78bfa; }
+.sj-optiune.recomandat { border-color: #16a34a; background: #f0fdf4; }
+.sj-optiune .ic { font-size: 1.9rem; }
+.sj-optiune b { display: block; font-size: 1.05rem; }
+.sj-optiune small { color: #475569; font-weight: 600; }
+.sj-cine { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 4px; }
+.sj-nr { border: 2px solid #e2e8f0; background: #fff; border-radius: 14px; padding: 8px; cursor: pointer; font-family: inherit; font-weight: 800; }
+.sj-nr b { display: block; font-size: 1.5rem; }
+.sj-nr small { color: #475569; font-size: .75rem; font-weight: 600; }
+.sj-nr.ales { border-color: #7c3aed; background: #f5f3ff; }
+.dm-parteneri { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+
+/* rezultatul */
+.sj-final { text-align: center; margin: 4px 0 8px; }
+.sj-detaliu { text-align: center; font-weight: 700; margin: 6px 0; }
+.sj-castig { text-align: center; font-size: 1.4rem; font-weight: 900; color: #a16207; }
+
+/* 🁫 piesele */
+.dm-piesa { display: inline-block; flex: none; padding: 0; border: 0; background: none; line-height: 0; border-radius: 10px; }
+.dm-piesa svg { width: 100%; height: 100%; display: block; filter: drop-shadow(0 2px 2px #0f172a40); }
+.dm-piesa.v { width: 44px; height: 88px; }
+.dm-piesa.o { width: 88px; height: 44px; }
+.dm-piesa.mic.v { width: 22px; height: 44px; }
+.dm-piesa.mic.o { width: 44px; height: 22px; }
+.dm-piesa.mare.v { width: 72px; height: 144px; }
+.dm-piesa.masa.o { width: 60px; height: 30px; }
+.dm-piesa.masa.v { width: 30px; height: 60px; }
+button.dm-piesa { cursor: pointer; transition: transform .12s; }
+button.dm-piesa:active { transform: scale(.95); }
+.dm-piesa.buna { box-shadow: 0 0 0 3px #facc15, 0 0 14px 2px #fde047; transform: translateY(-6px); }
+.dm-piesa.aleasa { box-shadow: 0 0 0 4px #16a34a; transform: translateY(-10px); }
+.dm-piesa.nou { animation: dm-pune .45s ease; }
+@keyframes dm-pune { from { transform: scale(1.35); opacity: .3; } to { transform: none; opacity: 1; } }
+.dm-rand { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; align-items: center; }
+
+/* lecțiile */
+.dm-lectie .f-btn:disabled { opacity: .45; cursor: default; filter: grayscale(.6); }
+.dm-lectie-masa { min-height: 110px; display: flex; flex-direction: column; gap: 10px; align-items: center; justify-content: center; background: #0f766e; border-radius: 18px; padding: 14px; box-shadow: inset 0 0 0 4px #115e59; }
+.dm-lectie-nota { text-align: center; font-weight: 800; color: #0f766e; font-size: 1.05rem; margin: 10px 0 4px; }
+.dm-set { display: grid; grid-template-columns: repeat(7, auto); gap: 4px; justify-content: center; }
+.dm-set .peste4 { opacity: .35; }
+.dm-sarcina { display: flex; flex-direction: column; gap: 10px; align-items: center; margin: 8px 0; }
+.dm-sarcina:empty { display: none; }
+.dm-q { font-weight: 900; font-size: 1.1rem; margin: 0; text-align: center; }
+.dm-variante { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; align-items: center; }
+.dm-nr { min-width: 72px; font-size: 1.35rem; }
+.dm-variante .bine { box-shadow: 0 0 0 4px #16a34a; }
+.dm-variante .rau { opacity: .4; }
+
+/* masa de joc */
+.dm-masa { background: #0f766e; border-radius: 22px; padding: 10px; display: flex; flex-direction: column; gap: 10px; box-shadow: inset 0 0 0 4px #115e59; }
+.dm-adversari { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+.dm-adversar { background: #ffffff1f; border-radius: 14px; padding: 6px 10px; color: #fff; display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 96px; }
+.dm-adversar.rand { box-shadow: 0 0 0 3px #facc15; }
+.dm-adversar img { width: 40px; height: 40px; }
+.dm-om { font-size: 1.8rem; line-height: 1; }
+.dm-adversar small { font-weight: 700; opacity: .9; }
+.dm-evantai { display: flex; gap: 2px; }
+.dm-info { display: flex; justify-content: space-between; align-items: center; color: #ccfbf1; font-weight: 800; font-size: .9rem; padding: 0 4px; flex-wrap: wrap; gap: 6px; }
+.dm-gramada { display: inline-flex; align-items: center; gap: 6px; }
+.dm-linie { display: flex; flex-wrap: wrap; gap: 3px; justify-content: center; align-items: center; }
+.dm-linie.joc { min-height: 92px; background: #115e59; border-radius: 16px; padding: 10px 6px; }
+.dm-gol { color: #99f6e4; font-weight: 700; }
+.dm-loc { border: 3px dashed #fde047; background: #fde04733; color: #fff; font-weight: 900; border-radius: 12px; padding: 8px 10px; cursor: pointer; font-family: inherit; animation: dm-pulsa 1s ease-in-out infinite alternate; }
+@keyframes dm-pulsa { from { transform: scale(1); } to { transform: scale(1.07); } }
+.dm-mana { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; padding: 12px 4px 4px; min-height: 100px; background: #134e4a; border-radius: 16px; }
+.dm-mana.randul { box-shadow: 0 0 0 3px #facc15; }
+.dm-perdea { color: #fff; display: flex; flex-direction: column; gap: 6px; align-items: center; text-align: center; padding: 8px; }
+.dm-perdea b { font-size: 1.15rem; }
+.dm-actiuni { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; min-height: 20px; }
+.dm-asteapta { color: #ccfbf1; font-weight: 700; }
+.dm-ramase { display: flex; flex-direction: column; gap: 4px; align-items: center; }
+.dm-ramase small { font-weight: 800; color: #475569; }
+.dm-modal { position: fixed; inset: 0; background: #0f172a8c; display: grid; place-items: center; z-index: 60; padding: 16px; }
+.dm-modal-card { background: #fff; border-radius: 22px; padding: 18px; max-width: 420px; width: 100%; text-align: center; display: flex; flex-direction: column; gap: 10px; align-items: center; animation: sj-bula .3s ease; max-height: 92vh; overflow: auto; }
+.dm-modal-card h3 { margin: 0; }
+@media (max-width: 420px) {
+  .dm-piesa.v { width: 38px; height: 76px; }
+  .dm-piesa.masa.o { width: 50px; height: 25px; }
+  .dm-piesa.masa.v { width: 25px; height: 50px; }
+}

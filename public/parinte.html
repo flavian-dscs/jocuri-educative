@@ -89,6 +89,7 @@ import { numeMaterie, procentBara } from '/js/materii-nume.js';
 import { hartaEl } from '/js/harta.js';
 import { documentRaport } from '/js/raport-anual-tipar.js';
 import { asistent } from '/js/asistent.js';
+import { notificariFamilie } from '/js/notificari-familie.js';
 asistent({ public: 'familie' }).arata(true);
 import { versiune } from '/js/versiune.js';
 versiune();
@@ -313,6 +314,18 @@ try {
   }
   const harta = h('section', { class: 'p-card' }, h('h2', {}, '🗺️ Harta lecțiilor'), h('p', { class: 'muted small', style: { marginTop: 0 } }, 'Drumul prin lecțiile clasei, ca într-o aventură. Stelele arată cât de bine știe fiecare lecție; ✓ înseamnă învățată. Apăsați pe o lecție pentru detalii.'), h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   fetch(`/api/parinte/${encodeURIComponent(token)}/harta`).then((r) => (r.ok ? r.json() : null)).then((date) => (date ? harta.lastChild.replaceWith(hartaEl(h, date, { mod: 'parinte' })) : harta.remove())).catch(() => harta.remove());
+  // 🗺️ Expediția clasei: un singur rând, al clasei (nimic despre copil sau despre ceilalți copii)
+  const expeditie = h('section', { class: 'p-card', hidden: true });
+  fetch(`/api/parinte/${encodeURIComponent(token)}/expeditie`).then((r) => (r.ok ? r.json() : null)).then((x) => {
+    const e = x?.expeditie;
+    if (!e) return expeditie.remove();
+    expeditie.hidden = false;
+    expeditie.replaceChildren(h('div', { style: { display: 'flex', gap: '12px', alignItems: 'center' } },
+      h('span', { 'aria-hidden': 'true', style: { fontSize: '40px', lineHeight: '1', width: '58px', height: '58px', display: 'grid', placeItems: 'center', background: '#fff7ed', border: '3px solid #fdba74', borderRadius: '50%', flex: 'none' } }, e.emoji),
+      h('div', {},
+        h('b', {}, e.gata ? `🏁 Clasa a ajuns la capătul expediției, la ${e.nume}!` : e.oprire ? `🗺️ Clasa a ajuns la ${e.nume}` : `🗺️ Clasa a pornit în expediție, din ${e.nume}`),
+        h('div', { class: 'muted small' }, `„${e.harta}”${e.oprire ? ` · oprirea ${e.oprire} din ${e.total_opriri}` : ''} · pașii sunt ai întregii clase`))));
+  }).catch(() => expeditie.remove());
   app.replaceChildren(...[
     h(
       'section',
@@ -335,10 +348,13 @@ try {
       h('div', { class: 'p-tile' }, h('span', {}, 'XP'), h('b', {}, s.xp)),
       h('div', { class: 'p-tile' }, h('span', {}, 'Albumul'), h('b', {}, `📒 ${d.album.lipite} / ${d.album.total}`)),
     ),
+    // 🔔 notificările familiei: raportul zilei, anunțurile, mesajele, răspunsurile; și pe telefon, dacă familia vrea
+    d.class ? notificariFamilie(h, { baza: `/api/parinte/${encodeURIComponent(token)}`, clasaCard: 'p-card' }) : null,
     d.class ? scoalaEl() : null,
     raportAnual(d),
     raportSapt(d),
     harta,
+    expeditie,
     d.diplome?.length
       ? h('section', { class: 'p-card' },
           h('h2', {}, `🏆 Diplome (${d.diplome.length})`),

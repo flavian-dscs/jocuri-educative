@@ -135,6 +135,36 @@ button.ck-carte.buna:hover { transform: translateY(-14px); }
 .ck-detaliu { text-align: center; font-weight: 700; margin: 4px 0; }
 .ck-castig { text-align: center; font-weight: 900; font-size: 1.3rem; color: #b45309; margin: 8px 0; }
 
+/* 🌈 Patru culori: cărțile colorate ale lui Kooli (culoarea pe toată cartea, semnul culorii în colțuri) */
+.ck-joc.patru .ck-joc-btn { background: linear-gradient(135deg, #ef4444, #f59e0b 35%, #22c55e 65%, #3b82f6); }
+.ck-h-sus { margin-top: 14px; }
+.ck-carte.cp { background: var(--c, #64748b); border: 3px solid #fff; color: var(--t, #fff); font-family: inherit;
+  background-image: radial-gradient(#ffffff2e 1.5px, transparent 1.6px); background-size: 9px 9px; }
+.cp-r { --c: #e11d48; --t: #fff; }
+.cp-g { --c: #facc15; --t: #713f12; }
+.cp-v { --c: #16a34a; --t: #fff; }
+.cp-a { --c: #2563eb; --t: #fff; }
+.ck-carte.cp-x { background: conic-gradient(from 45deg, #e11d48 0 25%, #facc15 0 50%, #16a34a 0 75%, #2563eb 0); color: #fff; }
+.ck-carte.cp-x .colt { text-shadow: 0 1px 2px #0009; }
+.ck-carte.cp .colt b { font-size: calc(var(--w) * .22); }
+.ck-carte.cp .colt i { font-size: calc(var(--w) * .16); }
+.ck-carte.cp.cp-semn .colt b { font-size: calc(var(--w) * .17); }
+.cp-mij { position: absolute; left: 18%; right: 18%; top: 24%; bottom: 24%; background: #fff; border-radius: calc(var(--w) * .16); display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--c); box-shadow: inset 0 0 0 2px #0000001a; line-height: 1; }
+.cp-mij b { font-size: calc(var(--w) * .42); font-weight: 900; }
+.cp-mij i { font-style: normal; font-size: calc(var(--w) * .16); }
+.cp-semn .cp-mij b { font-size: calc(var(--w) * .3); }
+.cp-g .cp-mij { color: #a16207; }
+.cp-x .cp-mij { color: #1e293b; }
+.ck-carte.cp.mic .cp-mij { top: 30%; bottom: 14%; }
+.ck-carte.cp.mic .colt b { font-size: calc(var(--w) * .26); }
+.ck-carte.cp.mic .colt i { display: none; }
+.ck-culoare.cp-r, .ck-culoare.cp-g, .ck-culoare.cp-v, .ck-culoare.cp-a { background: var(--c); color: var(--t); }
+.ck-cul.cp-alege { background: var(--c); color: var(--t); border-color: #fff; box-shadow: 0 3px 0 #0f172a33; }
+.ck-cul.cp-alege small { color: inherit; }
+.cp-sens { position: absolute; left: 4px; top: 4px; font-size: 1.4rem; background: #0000002b; border-radius: 12px; padding: 2px 6px; }
+.cp-cu-puncte { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.cp-cu-puncte small { font-weight: 900; color: #7c3aed; }
+
 @media (max-width: 420px) {
   .ck-carte { --w: 58px; }
   .ck-carte.mic { --w: 34px; }

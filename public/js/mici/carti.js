@@ -51,6 +51,7 @@ export function cartiEcran(loc, o) {
     function sfarsit() {
       gen++;
       opreste();
+      o.facut?.('poveste', carte.id, carte.t); // 🌼 povestea ascultată până la capăt
       loc.replaceChildren(h('div', { class: 'm-final' }, h('div', { class: 'm-mare' }, carte.i, '🌟'),
         h('button', { class: 'm-btn mare verde', type: 'button', 'aria-label': 'Mai departe', onclick: () => laSfarsit() }, o.una ? '➡️' : '📚')));
       spune('Bravo!');

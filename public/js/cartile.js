@@ -1,7 +1,8 @@
-// 🃏 Cărțile lui Kooli: Războiul cu socoteli, Macao și Șeptică, cu regulile explicate pas cu pas.
+// 🃏 Cărțile lui Kooli: Războiul cu socoteli, Macao, Șeptică și Patru culori, cu regulile explicate pas cu pas.
 // Regulile, amestecul și mutările personajelor sunt în cartile-reguli.mjs (aceleași pe server, care rejoacă
 // partida din mutările copilului și dă bănuții). Ce se învață: la Război copilul spune cine câștigă runda
-// (compară, adună sau înmulțește), la Macao spune câte cărți ia, la Șeptică își numără punctele.
+// (compară, adună sau înmulțește), la Macao spune câte cărți ia, la Șeptică își numără punctele, la Patru culori
+// spune câte cărți ia (cei mici: ce culoare și ce număr are cartea de jos) și numără la final cărțile sau punctele.
 import { h } from './ui.js';
 import { imgEmotie, arataEmotie } from './emotii.js';
 import * as C from './cartile-reguli.mjs';
@@ -54,6 +55,22 @@ export function carteEl(c, { spate = false, mic = false, onclick = null, buna = 
 }
 const rand = (...carti) => h('div', { class: 'ck-rand' }, ...carti);
 
+/** O carte de la Patru culori: culoarea pe toată cartea, numărul sau semnul în pătratul alb, semnul culorii în colțuri. */
+const SEMN_PATRU = { S: '⛔', R: '🔄', D: '+2', C: '🌈', P: '+4' };
+export function carteCulEl(c, { spate = false, mic = false, onclick = null, buna = false, cls = '' } = {}) {
+  if (spate || !c) return h('div', { class: `ck-carte spate${mic ? ' mic' : ''} ${cls}` }, h('span', {}, 'K'));
+  const v = C.pVal(c);
+  const k = C.pCul(c);
+  const curcubeu = C.esteCurcubeu(c);
+  const semn = curcubeu ? '' : C.PATRU_CULORI[k].semn;
+  const txt = SEMN_PATRU[v] || v;
+  const colt = (jos) => h('span', { class: `colt${jos ? ' jos' : ''}` }, h('b', {}, txt), semn ? h('i', {}, semn) : null);
+  return h(onclick ? 'button' : 'div', {
+    class: `ck-carte cp cp-${k}${mic ? ' mic' : ''}${buna ? ' buna' : ''}${SEMN_PATRU[v] ? ' cp-semn' : ''} ${cls}`,
+    onclick, title: C.patruNume(c), 'aria-label': C.patruNume(c), type: onclick ? 'button' : null,
+  }, colt(false), h('span', { class: 'cp-mij' }, h('b', {}, txt), semn ? h('i', {}, semn) : null), colt(true));
+}
+
 // ---------------------------------------------------------------- 🏠 intrarea
 export async function cartileEcran(c, unelte) {
   U = unelte;
@@ -72,6 +89,7 @@ const JOC_INFO = {
   razboi: 'Întoarceți câte o carte (sau două) și spui tu cine câștigă runda. Socotești repede!',
   macao: 'Pui carte peste carte: aceeași culoare sau același număr. Ai grijă la cărțile speciale și strigă „Macao!”.',
   septica: 'Tai cu 7 sau cu o carte la fel și strângi zecii și așii. Fiecare valorează un punct.',
+  patru: 'Pui o carte de aceeași culoare sau cu același număr. Strigă „Ultima carte!” și scapă primul de cărți.',
 };
 
 function meniu(c, st, mesaj = null) {
@@ -128,7 +146,19 @@ const R_SEPTICA = [
   { t: 'După fiecare levată, fiecare ia câte o carte din teanc, până are iar patru. Cine a luat levata începe următoarea.', carti: [[null, null]] },
   { t: 'La sfârșit îți numeri punctele din levate. Câștigă cine are mai mult de patru puncte; la patru-patru e egalitate.', carti: [['10n', 'Ai', '8t']], arata: 'Aici: un 10 și un As = 2 puncte' },
 ];
-const REGULI = { razboi: R_RAZBOI, macao: R_MACAO, septica: R_SEPTICA };
+const R_PATRU = [
+  { t: 'Patru culori se joacă în doi, trei sau patru. Cărțile au patru culori: roșu, galben, verde și albastru. Fiecare culoare are și semnul ei: cerc, stea, triunghi și pătrat.', carti: [['3r', '5g', '7v', '9a']] },
+  { t: 'Fiecare primește șapte cărți. Cei mici primesc cinci și joacă doar cu numerele de la 0 la 5. O carte se întoarce la mijloc.', carti: [[null, null, null], ['6v']] },
+  { t: 'Când vine rândul tău, pui peste ea o carte de aceeași culoare sau cu același număr.', carti: [['6v'], ['2v', '6r']], arata: 'Peste 6 verde merge orice carte verde sau orice 6.' },
+  { t: 'Dacă n-ai ce pune, iei o carte din teanc și rândul trece mai departe.', carti: [[null]] },
+  { t: 'Școlarii au și cărți cu semne. „Stai o tură”: următorul jucător sare peste rând.', carti: [['Sr', 'Sa']], arata: '⛔ Stai o tură' },
+  { t: '„Schimbă sensul”: jocul se întoarce în cealaltă parte. Când jucăm în doi, e ca „Stai o tură”: mai joci o dată!', carti: [['Rg', 'Rv']], arata: '🔄 Schimbă sensul' },
+  { t: '„Ia două”: următorul ia două cărți și pierde rândul. Dacă are și el „Ia două” sau „Ia patru”, o pune și cărțile se adună. Tu socotești câte cărți iei!', carti: [['Dv', 'Da']], arata: '2 + 2 = 4 cărți de luat' },
+  { t: 'Cărțile curcubeu se pun oricând. Cu „Schimbă culoarea” alegi tu ce culoare urmează. Cu „Ia patru” alegi culoarea, iar următorul ia patru cărți.', carti: [['Cx', 'Px']] },
+  { t: 'Când îți rămâne o singură carte, apasă „Ultima carte!”. Dacă uiți, iei două cărți. Cine rămâne primul fără cărți câștigă!', carti: [['4a']], arata: 'Ultima carte! 📣' },
+  { t: 'La sfârșit numărăm cărțile rămase în mână. Școlarii adună punctele: numerele valorează cât scrie pe ele, cărțile cu semne 10, cele curcubeu 20.', carti: [['3r', 'Sg', 'Cx']], arata: '3 + 10 + 20 = 33 de puncte' },
+];
+const REGULI = { razboi: R_RAZBOI, macao: R_MACAO, septica: R_SEPTICA, patru: R_PATRU };
 
 function reguliEcran(c, st, joc, apoiJoaca) {
   const pasi = REGULI[joc];
@@ -144,7 +174,8 @@ function reguliEcran(c, st, joc, apoiJoaca) {
     i = Math.max(0, Math.min(pasi.length - 1, k));
     const p = pasi[i];
     kooli.spune(p.t, i === pasi.length - 1 ? 'bravo' : i % 2 ? 'curios' : null);
-    rc(masa, ...p.carti.map((r) => rand(...r.map((x) => carteEl(x, { spate: !x }))))); // null = cartea cu spatele
+    const el = joc === 'patru' ? carteCulEl : carteEl;
+    rc(masa, ...p.carti.map((r) => rand(...r.map((x) => el(x, { spate: !x }))))); // null = cartea cu spatele
     nota.textContent = p.arata || '';
     nota.style.display = p.arata ? '' : 'none';
     rc(puncte, ...pasi.map((_, k2) => h('span', { class: k2 === i ? 'activ' : k2 < i ? 'trecut' : '' })));
@@ -181,6 +212,20 @@ function alegeOptiuni(c, st, joc) {
     arataCine();
     continut = h('div', {}, h('h3', { class: 'ck-h' }, 'Câți jucăm?'), cine,
       alege('Cât de greu?', ...NIVELURI.map(([id, b, s]) => btn(id === 'usor' ? '🙂' : '🧠', b.slice(2).trim(), s, '', () => porneste(c, st, joc, { jucatori, nivel: id })))));
+  } else if (joc === 'patru') {
+    let jucatori = 2;
+    let fel = st.fel_patru || 'scoala';
+    const cine = h('div', { class: 'ck-cine' });
+    const pachet = h('div', { class: 'ck-optiuni' });
+    const arata = () => {
+      rc(cine, ...[2, 3, 4].map((n) => h('button', { class: `ck-nr${n === jucatori ? ' ales' : ''}`, onclick: () => ((jucatori = n), arata()) },
+        h('b', {}, String(n)), h('small', {}, ['Tu', ...C.JUCATORI.slice(0, n - 1)].join(', ')))));
+      rc(pachet, ...Object.entries(C.PATRU_FELURI).map(([id, f]) => btn(f.icon, f.nume, `${id === 'mici' ? 'Numere de la 0 la 5, fără cărți cu semne' : 'Numere de la 0 la 9 și cărți cu semne'}${id === st.fel_patru ? ' · potrivit pentru tine ⭐' : ''}`,
+        id === fel ? 'recomandat' : '', () => ((fel = id), arata()))));
+    };
+    arata();
+    continut = h('div', {}, h('h3', { class: 'ck-h' }, 'Cu ce pachet jucăm?'), pachet, h('h3', { class: 'ck-h ck-h-sus' }, 'Câți jucăm?'), cine,
+      alege('Cât de greu?', ...NIVELURI.map(([id, b, s]) => btn(id === 'usor' ? '🙂' : '🧠', b.slice(2).trim(), s, '', () => porneste(c, st, joc, { jucatori, nivel: id, fel })))));
   } else {
     continut = alege('Cât de greu?', ...NIVELURI.map(([id, b, s]) => btn(id === 'usor' ? '🙂' : '🧠', b.slice(2).trim(), s, '', () => porneste(c, st, joc, { nivel: id, incepe: incepeSeptica(c) }))));
   }
@@ -204,7 +249,7 @@ async function porneste(c, st, joc, opt) {
   } catch (e) {
     return meniu(c, st, e.message);
   }
-  ({ razboi: joacaRazboi, macao: joacaMacao, septica: joacaSeptica })[joc](c, st, p);
+  ({ razboi: joacaRazboi, macao: joacaMacao, septica: joacaSeptica, patru: joacaPatru })[joc](c, st, p);
 }
 
 /** Trimite partida la server și arată rezultatul. */
@@ -224,10 +269,17 @@ async function termina(c, st, p, mutari, extra = {}) {
 
 function rezultatEcran(c, st, p, r) {
   const j = C.JOCURI[p.joc];
-  const titlu = { castig: '🏆 Ai câștigat!', pierdere: '🙂 De data asta a câștigat Kooli', egal: '🤝 Egalitate!' }[r.rezultat] || 'Gata!';
+  const castigator = Number.isInteger(r.castigator) && r.castigator > 0 ? C.JUCATORI[r.castigator - 1] || 'Kooli' : 'Kooli';
+  const titlu = { castig: '🏆 Ai câștigat!', pierdere: `🙂 De data asta a câștigat ${castigator}`, egal: '🤝 Egalitate!' }[r.rezultat] || 'Gata!';
   const detalii = [];
   if (p.joc === 'razboi') detalii.push(`Cărți strânse: tu ${r.carti[0]}, Kooli ${r.carti[1]}.`, `Ai spus corect cine câștigă în ${r.corecte} din ${r.intrebari} runde.`);
   if (p.joc === 'macao' && r.intrebari) detalii.push(`Ai socotit corect cărțile de luat de ${r.corecte} din ${r.intrebari} ori.`);
+  if (p.joc === 'patru' && r.numarare) {
+    const n = r.numarare;
+    const cate = (x, multe) => `${x}${x >= 20 && (x % 100 === 0 || x % 100 >= 20) ? ' de' : ''} ${multe}`;
+    detalii.push(r.corecte === r.intrebari ? 'Ai răspuns bine la toate întrebările! ✅' : `Ai răspuns bine la ${r.corecte} din ${r.intrebari} întrebări.`,
+      `${n.cui ? 'În mâna lui Kooli' : 'În mâna ta'} ${n.valoare === 1 ? 'a rămas' : 'au rămas'} ${n.valoare === 1 ? (n.fel === 'carti' ? 'o carte' : 'un punct') : cate(n.valoare, n.fel === 'carti' ? 'cărți' : 'puncte')}.`);
+  }
   if (p.joc === 'septica') detalii.push(`Puncte: tu ${r.puncte[0]}, Kooli ${r.puncte[1]}.`, r.corecte ? 'Ți-ai numărat corect punctele! ✅' : `Ai avut de fapt ${r.puncte[0]} ${r.puncte[0] === 1 ? 'punct' : 'puncte'}.`);
   const kooli = vorbitor(PERS.Kooli, 'Kooli', r.rezultat === 'castig' ? 'Bravo! M-ai bătut cinstit. Mai jucăm una?' : r.rezultat === 'egal' ? 'La egalitate! Suntem la fel de buni. Mai jucăm una?' : 'Am avut noroc de data asta. Data viitoare poate câștigi tu!');
   U.pagina(
@@ -488,4 +540,174 @@ function joacaSeptica(c, st, p) {
   U.pagina(bara('7️⃣ Șeptică', iesire(c, st, p, () => mutari), ceas.pill), kooli, h('div', { class: 'ck-masa septica' }, sus, masa, info, mana, actiuni), modal);
   deseneaza();
   if (s.rand !== 0) muta(null);
+}
+
+// ---------------------------------------------------------------- 🌈 Patru culori
+function joacaPatru(c, st, p) {
+  const s = C.patruNou(p.seed, p.opt.jucatori, p.opt.nivel, p.opt.fel);
+  const nume = ['Tu', ...C.JUCATORI.slice(0, s.n - 1)];
+  const mici = s.fel === 'mici';
+  const mutari = [];
+  let strig = false;
+  let raspuns = null; // răspunsul la întrebarea celor mici, din tura asta
+  let ocupat = false;
+  const ceas = (p.ceas = U.cronometruJoc(c, st.ramas, () => (st.ramas = 0)));
+  const kooli = vorbitor(PERS.Kooli, 'Kooli', 'Începi tu! Pune o carte de aceeași culoare sau cu același număr.');
+  const adversari = h('div', { class: 'ck-adversari' });
+  const centru = h('div', { class: 'ck-centru' });
+  const mana = h('div', { class: 'ck-mana' });
+  const actiuni = h('div', { class: 'ck-actiuni' });
+  const modal = h('div', { class: 'ck-modal', style: { display: 'none' } });
+  const fete = []; // pozele personajelor, ca să le arătăm emoția
+
+  const deschide = (...x) => ((modal.style.display = ''), rc(modal, h('div', { class: 'ck-modal-card' }, ...x)));
+  const inchide = () => (modal.style.display = 'none');
+  const cul = (k) => C.PATRU_CULORI[k];
+  const emotie = (i, stare) => i > 0 && fete[i - 1] && arataEmotie(fete[i - 1], PERS[nume[i]], stare, { apoi: 2000 });
+  const descrie = (u) => {
+    const cine = nume[u.i];
+    if (u.t === 'pune') {
+      let t = `${cine} ${u.i ? 'a pus' : 'ai pus'} ${C.patruNume(u.c)}`;
+      const v = C.pVal(u.c);
+      if (u.cul) t += ` și ${u.i ? 'a ales' : 'ai ales'} ${cul(u.cul).nume} ${cul(u.cul).semn}`;
+      if (v === 'D' || v === 'P') t += `: ${s.penal} ${s.penal === 1 ? 'carte' : 'cărți'} de luat`;
+      if (u.sens && s.n > 2) t += ': jocul merge în sensul celălalt';
+      if (u.sare != null && !s.gata) t += u.sare === u.i ? `: ${u.i ? `${cine} mai joacă o dată` : 'mai joci o dată'}` : `: ${u.sare ? `${nume[u.sare]} stă` : 'tu stai'} o tură`;
+      t += '.';
+      if (u.strig) t += ' „Ultima carte!” 📣';
+      if (u.uitat) t += u.i ? ` ${cine} a uitat să spună „Ultima carte!” și ia două cărți.` : ' Ai uitat să spui „Ultima carte!”, așa că iei două cărți.';
+      return t;
+    }
+    if (u.t === 'ia') return `${cine} ${u.i ? 'a luat' : 'ai luat'} ${u.k} ${u.k === 1 ? 'carte' : 'cărți'} și ${u.i ? 'stă' : 'stai'} o tură.`;
+    return `${cine} ${u.i ? 'a tras' : 'ai tras'} o carte.`;
+  };
+  const sfat = () => {
+    if (s.penal > 0) return `Ai de luat ${s.penal} cărți. Dacă ai „Ia două” sau „Ia patru”, o pui și cărțile merg mai departe.`;
+    const bune = s.maini[0].filter((x) => C.patruMerge(s, x));
+    if (!bune.length) return 'N-ai ce pune. Ia o carte din teanc.';
+    const k = C.patruCuloare(s);
+    const v = C.pVal(C.patruSus(s));
+    return `Pune o carte ${cul(k).nume} ${cul(k).semn}${s.cul || !/^\d$/.test(v) ? '' : ` sau un ${v}`}${mici ? '' : ', ori o carte curcubeu'}.`;
+  };
+  const deseneaza = () => {
+    fete.length = 0;
+    rc(adversari, ...nume.slice(1).map((n, k) => {
+      const img = imgEmotie(PERS[n], 'salut', 44);
+      fete.push(img);
+      return h('div', { class: `ck-adversar${s.rand === k + 1 ? ' rand' : ''}` },
+        img, h('b', {}, n), h('div', { class: 'ck-evantai' }, ...s.maini[k + 1].slice(0, 8).map(() => carteCulEl(null, { mic: true }))), h('small', {}, `${s.maini[k + 1].length} ${s.maini[k + 1].length === 1 ? 'carte' : 'cărți'}`));
+    }));
+    const k = C.patruCuloare(s);
+    rc(centru,
+      h('div', { class: 'ck-teanc' }, carteCulEl(null), h('small', {}, `teanc: ${s.talon.length}`)),
+      h('div', { class: 'ck-jos' }, carteCulEl(C.patruSus(s), { cls: 'intra' }), s.cul ? h('span', { class: `ck-culoare cp-${k}` }, `Culoarea: ${cul(k).nume} ${cul(k).semn}`) : null),
+      s.n > 2 ? h('div', { class: 'cp-sens', title: 'Sensul jocului' }, s.dir > 0 ? '🔃' : '🔄') : null,
+      s.penal ? h('div', { class: 'ck-alerta' }, `🃏 +${s.penal}`) : null);
+    const randul = s.rand === 0 && !s.gata && !ocupat && !(C.patruIntrebare(s) && raspuns == null);
+    rc(mana, ...s.maini[0].map((x) => carteCulEl(x, { buna: randul && C.patruMerge(s, x), onclick: randul && C.patruMerge(s, x) ? () => pune(x) : null })));
+    mana.classList.toggle('randul', randul);
+    rc(actiuni, ...(randul ? [
+      s.penal > 0 ? h('button', { class: 'f-btn', onclick: ia }, 'Iau cărțile')
+        : h('button', { class: 'f-btn alb', onclick: () => muta({ t: 'trage' }) }, '🂠 Iau o carte'),
+      s.maini[0].length === 2 && s.penal === 0 ? h('button', { class: `f-btn ck-macao${strig ? ' apasat' : ''}`, onclick: () => ((strig = !strig), deseneaza()) }, strig ? '📣 Ultima carte! ✅' : '📣 Ultima carte!') : null,
+    ] : [h('small', { class: 'ck-asteapta' }, s.gata || s.rand === 0 ? '' : `Acum joacă ${nume[s.rand]}…`)]));
+    if (s.rand === 0 && !s.gata && !ocupat && C.patruIntrebare(s) && raspuns == null) {
+      rc(actiuni, h('button', { class: 'f-btn', onclick: () => intreaba() }, '❓ Răspunde-i lui Kooli'));
+    }
+  };
+  // la cei mici: înainte de mutare, Kooli întreabă ce culoare / ce număr are cartea de jos
+  const intreaba = () => {
+    const q = C.patruIntrebare(s);
+    if (!q || raspuns != null) return;
+    const sus = C.patruSus(s);
+    const bun = (x) => {
+      raspuns = x;
+      inchide();
+      deseneaza();
+      const ok = String(x) === q.corect;
+      kooli.spune(ok ? `Corect! ${q.fel === 'culoare' ? `E ${cul(q.corect).nume} ${cul(q.corect).semn}` : `E ${q.corect}`}. Acum pune o carte.` : `Hmm, uite: ${q.fel === 'culoare' ? `e ${cul(q.corect).nume} ${cul(q.corect).semn}` : `e ${q.corect}`}. Acum pune o carte.`, ok ? 'bravo' : 'ganditor');
+    };
+    if (q.fel === 'culoare') {
+      return deschide(h('h3', {}, 'Ce culoare are cartea de jos?'), carteCulEl(sus),
+        h('div', { class: 'ck-culori' }, ...C.PATRU_ORDINE.map((x) => h('button', { class: `ck-cul cp-alege cp-${x}`, onclick: () => bun(x) }, h('b', {}, cul(x).semn), h('small', {}, cul(x).nume)))));
+    }
+    const n = Number(q.corect);
+    const v = [...new Set([n, n === 5 ? 3 : n + 1, n === 0 ? 2 : n - 1])].sort((a, b) => a - b);
+    return deschide(h('h3', {}, 'Ce număr e pe cartea de jos?'), carteCulEl(sus),
+      h('div', { class: 'ck-variante' }, ...v.map((x) => h('button', { class: 'f-btn', onclick: () => bun(String(x)) }, String(x)))));
+  };
+  const pune = (x) => {
+    if (C.esteCurcubeu(x)) {
+      return deschide(h('h3', {}, 'Ce culoare alegi?'), h('div', { class: 'ck-culori' }, ...C.PATRU_ORDINE.map((k) => h('button', { class: `ck-cul cp-alege cp-${k}`, onclick: () => (inchide(), muta({ t: 'pune', c: x, cul: k, strig })) }, h('b', {}, cul(k).semn), h('small', {}, cul(k).nume)))),
+        h('button', { class: 'f-btn alb mic', onclick: inchide }, 'Renunț'));
+    }
+    muta({ t: 'pune', c: x, strig });
+  };
+  const ia = () => {
+    const k = s.penal;
+    const v = [...new Set([k, k + 2, Math.max(1, k - 2), k + 1])].slice(0, 3).sort((a, b) => a - b);
+    const puse = [];
+    let n = 0;
+    for (const x of [...s.jos].reverse()) {
+      if (n >= k) break;
+      const r = C.pVal(x);
+      if (r !== 'D' && r !== 'P') break;
+      puse.unshift(x);
+      n += r === 'D' ? 2 : 4;
+    }
+    const socot = puse.map((x) => (C.pVal(x) === 'D' ? 2 : 4)).join(' + ');
+    deschide(h('h3', {}, 'Câte cărți iei?'), rand(...puse.map((x) => carteCulEl(x, { mic: true }))), h('p', { class: 'ck-mic' }, '„Ia două” înseamnă 2 cărți, „Ia patru” înseamnă 4. Adună-le!'),
+      h('div', { class: 'ck-variante' }, ...v.map((x) => h('button', { class: 'f-btn', onclick: () => {
+        inchide();
+        kooli.spune(x === k ? `Corect! ${puse.length > 1 ? `${socot} = ${k}. ` : ''}Iei ${k} cărți.` : `Hmm, ${puse.length > 1 ? `${socot} = ${k}` : `sunt ${k}`}. Iei ${k} cărți.`, x === k ? 'bravo' : 'ganditor');
+        muta({ t: 'ia', r: x }, true);
+      } }, String(x)))));
+  };
+  const muta = async (m, tacut = false) => {
+    if (ocupat) return;
+    ocupat = true;
+    const mut = C.patruIntrebare(s) ? { ...m, q: raspuns } : m;
+    C.patruMuta(s, mut);
+    mutari.push(mut);
+    strig = false;
+    raspuns = null;
+    if (!tacut || s.ultima.uitat) kooli.spune(descrie(s.ultima), s.ultima.uitat ? 'ganditor' : s.ultima.strig ? 'bravo' : null);
+    deseneaza();
+    await pauza(tacut ? 1500 : 700);
+    while (!s.gata && s.rand !== 0) {
+      deseneaza();
+      await pauza(900);
+      const i = s.rand;
+      C.patruMuta(s, C.patruAI(s));
+      kooli.spune(descrie(s.ultima), s.ultima.t === 'pune' && C.PATRU_SEMNE[C.pVal(s.ultima.c)] && i === 1 ? 'curios' : null);
+      deseneaza();
+      if (s.ultima.t === 'pune' && s.ultima.strig) emotie(i, 'fericit');
+      if (s.ultima.t === 'ia') emotie(i, 'ganditor');
+      await pauza(700);
+    }
+    ocupat = false;
+    if (s.gata) {
+      kooli.spune(s.castigator === 0 ? 'Ai scăpat de toate cărțile! 🎉' : `${nume[s.castigator]} a scăpat primul de cărți.`, s.castigator === 0 ? 'bravo' : null);
+      deseneaza();
+      if (s.castigator > 0) emotie(s.castigator, 'bravo');
+      await pauza(1400);
+      return numara();
+    }
+    deseneaza();
+    if (!tacut) setTimeout(() => !ocupat && s.rand === 0 && kooli.spune(`${descrie(s.ultima)} ${sfat()}`), 400);
+    setTimeout(() => !ocupat && s.rand === 0 && intreaba(), tacut ? 200 : 900);
+  };
+  // la final: copilul numără cărțile (cei mici) sau adună punctele (școlarii) rămase în mână
+  const numara = () => {
+    const n = C.patruNumarare(s);
+    const v = [...new Set([n.valoare, n.valoare + (mici ? 1 : 10), Math.max(0, n.valoare - (mici ? 1 : 5)), n.valoare + 2])].slice(0, 3).sort((a, b) => a - b);
+    const a = n.cui ? 'în mâna lui Kooli' : 'în mâna ta';
+    deschide(h('h3', {}, mici ? `Câte cărți au rămas ${a}?` : `Câte puncte au rămas ${a}?`),
+      h('p', { class: 'ck-mic' }, mici ? 'Numără-le cu degetul, una câte una.' : 'Numerele valorează cât scrie pe ele, cărțile cu semne 10, cele curcubeu 20. Adună-le!'),
+      h('div', { class: 'ck-levate' }, ...n.carti.map((x) => h('div', { class: 'cp-cu-puncte' }, carteCulEl(x, { mic: true }), mici ? null : h('small', {}, String(C.patruPuncte(x)))))),
+      h('div', { class: 'ck-variante' }, ...v.map((x) => h('button', { class: 'f-btn', onclick: () => (inchide(), termina(c, st, p, mutari, { puncte: x })) }, String(x)))));
+  };
+  U.pagina(bara('🌈 Patru culori', iesire(c, st, p, () => mutari), ceas.pill), kooli, h('div', { class: 'ck-masa patru' }, adversari, centru, mana, actiuni), modal);
+  deseneaza();
+  setTimeout(intreaba, 600);
 }
