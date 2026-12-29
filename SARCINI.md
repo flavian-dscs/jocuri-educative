@@ -588,6 +588,37 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
   implicit în anul grupei (de ex. Mărțișorul după săptămâna 21) sunt propunerea noastră; pachetele stau la „Tradiții
   românești” (nu ca materie nouă); testele de unitate nu iau întrebări din pachete.
 
+### Ș1. Formate noi derivate din banca de întrebări (v139)
+Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.js`, nu în prima încărcare), face din
+întrebările existente șase formate noi; fără bancă nouă scrisă de mână. Testul: `test/formate-intrebari.test.js`.
+- [x] ✅ Adevărat sau nu? (răspunsul bun sau o variantă greșită, pus în locul gol când întrebarea are unul).
+- [x] 🔗 Unește perechile: 4 întrebări scurte din aceeași lecție; se sare dacă un răspuns s-ar potrivi la două întrebări.
+- [x] 🔢 Ordonează: numere pe clasă (CP 0–10/0–20 doar crescător, I până la 100, II până la 1000, III–IV mai mari), pași,
+  propoziții din locul gol completat al întrebărilor de română sau dintr-o listă mică originală; întrebările profesorului
+  „ordonează cuvintele” devin și ele piese.
+- [x] 🧺 Sortează în coșuri: par/impar, mai mic/mai mare decât N (CP: 5 sau 10), viețuitoare/obiecte, vocale/consoane,
+  substantiv/verb și categorii sigure scoase din bancă (același tip de întrebare, cel puțin 3 termeni pe coș, fără conflicte).
+- [x] 📏 Dreapta numerelor (I–IV): cursor sau atingere pe dreaptă, toleranță 5% din lungime.
+- [x] 🔤 Scrie răspunsul: un număr sau un cuvânt, cu tastele de pe ecran; fără diacritice, fără litere mari, „1.000” = „1000”,
+  cuvântul fără articol e bun; la CP–I doar numere și o literă.
+- [x] Toate cele 19 jocuri: întrebarea trece prin `ctx.intrebare` (cam 40% formate noi). Unde jocul se bazează pe alegerea
+  unei variante (Statuile, Șarpele, Țară, țară — pachetul compilat), formatele apar în forma cu variante. Ghicește cuvântul:
+  întrebare bonus după fiecare al doilea cuvânt (+1 punct). Atelierul logicii și Țări, orașe: Adevărat sau nu? și Scrie
+  răspunsul (orice cuvânt bun din categorie).
+- [x] „🧩 Formate: Doar clasice / Amestecate (recomandat)” pe ecranele de pornire ale jocului și la „📚 Ce exersăm azi?”
+  (4. Formate); implicit amestecate; se ține minte pe dispozitiv (`jocuri:formate`).
+- [x] Fără cronometru la formatele noi la CP–I; nimic punctat pe viteză în jocurile cu toată clasa.
+- [x] Acasă („🎲 Jocurile clasei”): aceleași formate (singur, cu Kooli, cu familia); online rămân clasice.
+- [x] Vocea: doar propozițiile cu înregistrare exactă (fără vocea dispozitivului, fără voice.mp3 de pe server).
+- [x] Manualul: `clasa-formate-intrebari`, nota din `familie-jocurile-clasei`.
+- [ ] Online (fiecare elev pe telefonul lui): formatele noi nu sunt sincronizate între dispozitive, deci rămân clasice.
+- [ ] Propozițiile din cele 372 de cărți nu se folosesc (cărțile nu sunt încărcate în jocuri); propozițiile vin din bancă.
+- [ ] Duelurile pe ecran împărțit la lățimea unui telefon (390) sunt înghesuite și la întrebările clasice (era așa și înainte).
+- [ ] Vocea pentru „Adevărat sau nu?” și pentru instrucțiunile noi („Pune numerele în ordine…”) când vin creditele.
+- [ ] **De hotărât (Flavian)**: cât de des apar formatele noi (acum ~40% din întrebări); dacă la Ordonează propoziția
+  acceptăm doar ordinea din bancă (acum da: o altă ordine corectă e socotită greșită); întrebarea bonus de la Ghicește
+  cuvântul (+1 punct) rămâne așa; Quiz Arena își păstrează bonusul de viteză (e un duel, nu joc cu toată clasa).
+
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
 Hotărâte de Flavian pe 26.12.2026 (făcute în v134, publicată pe 27.12.2026):

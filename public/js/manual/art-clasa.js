@@ -182,6 +182,7 @@ export default [
       'La „3. Întrebările profesorilor”, alegeți din listă: Amestecate cu ale jocului, Doar întrebările profesorilor sau Fără întrebările profesorilor.',
     ],
     note: [
+      'La „4. Formate” puteți alege Amestecate (recomandat) sau Doar clasice (vedeți articolul despre formatele noi de întrebări).',
       '🟢 Ușor are mai puține variante, numere mai mici, mai mult timp și explicația răspunsului corect. 🔴 Avansat are întrebări mai grele, și de la clasa următoare, cu mai puțin timp de gândire.',
       'Alegerea se ține minte pentru fiecare clasă, pe acest dispozitiv.',
       'Dacă ați ales „📖 Lecția predată azi” fără nicio lecție bifată, jocul nu pornește până nu bifați una.',
@@ -204,6 +205,33 @@ export default [
     note: [
       'Pachetele sunt pentru clasele CP–IV: Mărțișorul are 38–51 de întrebări pe clasă, celelalte 21–30. Întrebările sunt originale, potrivite fiecărei clase, cu explicația răspunsului.',
       'Nu am pus sărbători religioase. Testele de unitate nu iau întrebări din pachete.',
+    ],
+  },
+  {
+    id: 'clasa-formate-intrebari',
+    titlu: 'Ce sunt formatele noi de întrebări din jocuri (Adevărat sau nu?, Ordonează, Coșuri…)?',
+    roluri: ['profesor', 'director'],
+    pagini: ['/clasa/:id/joaca/:gameId'],
+    cuvinte: 'formate intrebari adevarat sau nu uneste perechile ordoneaza sorteaza in cosuri dreapta numerelor scrie raspunsul doar clasice amestecate tabla interactiva tragere',
+    pasi: [
+      'În toate cele 19 jocuri ale clasei, printre întrebările cu variante apar și întrebări în alte formate, făcute din aceeași bancă de întrebări (aceeași lecție, același nivel).',
+      '✅ Adevărat sau nu?: elevii văd întrebarea și un răspuns propus, apoi aleg Adevărat sau Nu.',
+      '🔗 Unește perechile: patru întrebări scurte din aceeași lecție se unesc cu răspunsurile lor.',
+      '🔢 Ordonează: numere pe măsura clasei (CP: până la 10 sau 20; clasa I: până la 100; clasa a II-a: până la 1000; clasele III–IV: numere mai mari) sau cuvintele unei propoziții. Elevii ating piesele în ordine (sau le trag în rând), apoi apasă ✔ Verifică.',
+      '🧺 Sortează în coșuri: piesele se pun în unul din două coșuri (par / impar, mai mic / mai mare decât un număr, viețuitoare / obiecte, vocale / consoane, substantiv / verb).',
+      '📏 Dreapta numerelor (clasele I–IV): elevii mută cursorul sau ating dreapta acolo unde e numărul, apoi apasă ✔ Gata. Se acceptă o mică abatere.',
+      '🔤 Scrie răspunsul: pentru răspunsuri scurte (un număr sau un cuvânt), scrise cu tastele de pe ecran. Diacriticele și literele mari nu contează.',
+      'Pe ecranul de pornire al jocului, la 🧩 Formate, alegeți Amestecate (recomandat) sau Doar clasice. Aceeași alegere apare și în pagina clasei, la „📚 Ce exersăm azi?”, la „4. Formate”.',
+    ],
+    note: [
+      'Alegerea se ține minte pe acest dispozitiv și e aceeași pentru toate jocurile.',
+      'La pregătitoare și clasa I, întrebările în formatele noi nu au cronometru, oricât timp de gândire ați ales.',
+      'Formatele merg cu mouse-ul, cu degetul pe tabla interactivă (atingere sau tragere) și pe telefon.',
+      'La Ghicește cuvântul (Spânzurătoarea), după fiecare al doilea cuvânt vine o întrebare bonus într-un format nou: răspuns bun = încă un punct.',
+      'La Statuile, Șarpele și Țară, țară, vrem ostași!, unde jocul se bazează pe alegerea unei variante, formatele noi apar în forma cu variante (de exemplu „Adevărat” / „Nu” sau „În care coș merge…?”).',
+      'În jocurile online (fiecare elev pe dispozitivul lui), întrebările rămân clasice.',
+      'Dacă o lecție nu are destule întrebări potrivite (de exemplu patru perechi fără răspunsuri care se încurcă), formatul acela se sare și apare o întrebare obișnuită.',
+      'Kooli citește doar propozițiile pentru care are voce înregistrată.',
     ],
   },
   {

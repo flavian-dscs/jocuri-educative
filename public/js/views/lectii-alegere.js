@@ -237,6 +237,24 @@ export function alegereLectii(cls, profQuestions) {
   // 🗓️ pachetul de sezon: o apăsare îl face lecția jocului; „Pachete de sezon” deschide fila lor (Tradiții românești)
   const laPachete = () => { stare.sursa = 'lectie'; materieActiva = 'traditii'; salveaza(); deseneazaSursa(); file.scrollIntoView?.({ block: 'nearest', behavior: 'smooth' }); };
   const sezon = cardSezon({ grade, ales: (id) => stare.sursa === 'lectie' && stare.lectii.has(id), lista: laPachete, alege: (id) => { stare.lectii = new Set([id]); laPachete(); } });
+
+  // ---------- 4. Formatele întrebărilor (Ș1): doar clasice sau amestecate cu cele noi; se ține minte pe dispozitiv ----------
+  const formateAlese = () => {
+    try {
+      return localStorage.getItem('jocuri:formate') === 'clasice' ? 'clasice' : 'amestecate';
+    } catch {
+      return 'amestecate';
+    }
+  };
+  const selFormate = h(
+    'select',
+    { onchange: (e) => localStorage.setItem('jocuri:formate', e.target.value) },
+    [
+      ['amestecate', 'Amestecate (recomandat)'],
+      ['clasice', 'Doar clasice'],
+    ].map(([v, t]) => h('option', { value: v, selected: v === formateAlese() }, t)),
+  );
+
   const el = h(
     'section',
     { class: 'card' },
@@ -253,6 +271,13 @@ export function alegereLectii(cls, profQuestions) {
         { class: 'field field-ingust' },
         h('span', {}, `3. Întrebările profesorilor${grade != null ? ` (${aleClasei.length} pentru ${['clasa pregătitoare', 'clasa I', 'clasa a II-a', 'clasa a III-a', 'clasa a IV-a'][grade]})` : ''}`),
         selProf,
+      ),
+      h(
+        'label',
+        { class: 'field field-ingust' },
+        h('span', {}, '4. Formate'),
+        selFormate,
+        h('small', { class: 'muted' }, 'Amestecate: printre întrebările cu variante apar și Adevărat sau nu?, Unește perechile, Ordonează, Sortează în coșuri, Dreapta numerelor și Scrie răspunsul.'),
       ),
     ),
   );

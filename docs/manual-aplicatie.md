@@ -267,6 +267,10 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   „🌟 Zile de sărbătoare” în Anul grupei (2–3 zile, poveste, sortare, arte, steluță pe hartă, ideea în Dimineața grupei);
   acasă runda „De sezon”, butonul celor mici și planșele „🌸 De sezon” (articolele `clasa-pachete-sezon`,
   `gradinita-zile-sarbatoare`, `familie-sezon`).
+- **🧩 Formate noi de întrebări** în toate cele 19 jocuri ale clasei, făcute din banca existentă: ✅ Adevărat sau nu?,
+  🔗 Unește perechile, 🔢 Ordonează, 🧺 Sortează în coșuri, 📏 Dreapta numerelor, 🔤 Scrie răspunsul; alegerea „🧩 Formate:
+  Doar clasice / Amestecate (recomandat)” la pornirea jocului și la „📚 Ce exersăm azi?”; fără cronometru la CP–I; bonus la
+  Ghicește cuvântul; merge și acasă (articolele `clasa-formate-intrebari`, `familie-jocurile-clasei`).
 
 ### v138 (publicată pe 29.12.2026)
 - **🚶 Tura de azi** la after-school: rundele zilei pe școală și oră, cine merge, bifele pe stradă „✓ L-am luat” / „nu era
