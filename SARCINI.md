@@ -494,8 +494,13 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
 Cerut: o analiză nouă (România și internațional) și lista cu ce mai putem îmbunătăți, cu accent pe conținutul jocurilor și
 activităților existente. Gata: `docs/analiza-piata/continut-jocuri-2027.md` (inventarul numărat, 20 de aplicații
 internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ramuri).
-- [ ] Flavian alege ce pornim din cele 25 (propunerea: Ș1 formatele noi din bancă, G1 poveștile săptămânilor 14–36, F1 nivelul
-  potrivit ales singur, Ș2 amestecul săptămânii, Ș4 + G3 pachetele de sezon, întâi Mărțișorul, gata până pe 20 februarie 2027).
+- [x] Flavian alege ce pornim: **„Hai să începem cu primele 10 propuneri în ordinea aleasă de tine”** (29.12.2026, după v138).
+  Ordinea: 1. Ș1 formatele noi din bancă · 2. G1 poveștile săptămânilor 14–36 · 3. F1 nivelul potrivit, singur · 4. Ș2 amestecul
+  săptămânii · 5. Ș4 + G3 pachetele de sezon (întâi Mărțișorul) · 6. G2 Jocul grupei v3 · 7. F2 Lumea Cuburilor, 60 de provocări ·
+  8. A2 primul kit de club (șahul) · 9. M1 + M4 Joacă mai bogat și drumul zilei variat · 10. F4 șah, centurile 6–8.
+  Lucrate în două valuri de câte 5 (v139, nepublicată). Până hotărăște Flavian: poveștile sunt inventate de noi (fără basme
+  repovestite), pachetele de sezon încep cu sărbătorile fără caracter religios (Mărțișorul, 1 Decembrie, 24 Ianuarie, 8 Martie,
+  Ziua Pământului, 1 Iunie, Ziua Recoltei), fără voce nouă (nu avem credite), clasamentele rămân cum sunt.
 - [ ] **De hotărât (Flavian)**: clasamentul live din finala Concursului național (excepție sau praguri cu diplome);
   scoaterea clasamentului „🏅 Cei mai rapizi dintre prieteni” de la Traseul cu obstacole (propunerea: da); basmele populare
   repovestite de noi (da/nu); sărbătorile religioase în pachetele de sezon (pe partea de tradiții, cu varianta fără);

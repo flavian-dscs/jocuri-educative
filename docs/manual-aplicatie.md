@@ -237,6 +237,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v139 (nepublicată încă)
+- (în lucru: primele 10 propuneri din `docs/analiza-piata/continut-jocuri-2027.md`)
+
 ### v138 (publicată pe 29.12.2026)
 - **🚶 Tura de azi** la after-school: rundele zilei pe școală și oră, cine merge, bifele pe stradă „✓ L-am luat” / „nu era
   la școală” (cu telefoanele familiei), ⏰ când trece ora, „✓ Au sosit toți la centru”, rânduri mari pentru telefon și
