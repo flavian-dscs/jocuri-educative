@@ -40,13 +40,13 @@ export default [
       'Alegeți **👧 Fată** sau **👦 Băiat**, apoi apăsați **+ Adaugă copilul**.',
       'Apăsați **Gata ✓**, apoi profilul copilului: se deschide ecranul celor mici. Kooli îl salută, iar copilul alege cu degetul, fără să citească: ▶ drumul zilei (4 pași, alt traseu în fiecare zi: o poveste, jocuri din 🎪 Joacă, o construcție din 🧱 Construim; vedeți articolul despre drumul zilei) sau una dintre căsuțele 📖 Povești, 🧩 Gândesc, 🔢 Numărăm, 🐾 Animale, 🎨 Colorăm, 🎪 Joacă (7 jocuri: puzzle, umbre, perechi, orchestra, mișcare, statuile, misiuni prin casă), 🧱 Construim (atelierul cu piese). 👂 repetă ce a spus Kooli; 🌼 de lângă Kooli deschide poienița lui (vedeți articolul despre Poienița lui Kooli).',
       'Soarele de sus coboară pe cer cât se folosesc minutele zilei. Când se termină, activitatea începută se încheie, apoi soarele apune și Kooli își ia la revedere: pe ecran scrie „Gata pe azi!”.',
-      'Pentru setări, în zona părintelui, la copil, apăsați **⚙️ Setări** (ca să-l deschideți de acolo, **🧸 Deschide**). Puteți alege vârsta, minutele pe zi, joaca liberă, povestea de noapte și ora de culcare; la final, **🧸 Deschideți pentru** copil.',
+      'Pentru setări, în zona părintelui, la copil, apăsați **⚙️ Setări** (ca să-l deschideți de acolo, **🧸 Deschide**). Puteți alege vârsta, minutele pe zi, joaca liberă, povestea de noapte și ora de culcare; la final, **🧸 Deschideți pentru** copil. Când se deschide ecranul copilului, zona părintelui se închide: lacătul 🔒 (ținut apăsat 3 secunde) cere din nou PIN-ul.',
       'Din ecranul copilului, ca să ajungeți la dumneavoastră, țineți apăsat 3 secunde lacătul mic din colț (se umple un inel), apoi scrieți PIN-ul.',
     ],
     note: [
       'Varianta pentru cei mici se deschide treptat. Până atunci, la adăugarea copilului apar doar clasele (de la pregătitoare la a IV-a).',
       'La cei mici timpul este mereu limitat: 10 minute pe zi în planul gratuit (sau 5, dacă vreți mai puțin), 15 sau 20 cu Premium.',
-      '🌙 Povestea de noapte are doar sunet, iar ecranul se întunecă încet; nu intră în minutele zilei. În planul gratuit este una pe săptămână (în aceeași seară se poate relua), cu Premium în fiecare seară. După ora de culcare rămâne doar povestea.',
+      '🌙 Povestea de noapte are doar sunet, iar ecranul se întunecă încet; nu intră în minutele zilei. Butonul 🌙 apare seara, de la ora 18. În planul gratuit este una pe săptămână (în aceeași seară se poate relua), cu Premium în fiecare seară. După ora de culcare rămâne doar povestea.',
       'Cuvintele lui Kooli sunt înregistrate cu vocea lui. Povestea de noapte este citită de Povestitoare; dacă vocea ei nu este disponibilă, textul apare mare, ca să-l citiți dumneavoastră.',
       'Picturile copilului se păstrează în galeria lui, fără bănuți. Interfața celor mici este separată de cea a școlarilor: nu are bănuți, magazin, clasamente sau chat, iar ofertele vă sunt arătate doar dumneavoastră, în setări, niciodată copilului.',
       'Jocurile se potrivesc vârstei: la 3 ani copilul alege între 2 imagini și numără până la 3; la 4 ani, 3 imagini și până la 5; la 5–6 ani, mai multe imagini și până la 10. Nu există cronometru, iar la o greșeală Kooli spune doar „Mai încearcă!”; după a doua încercare răspunsul bun strălucește.',
@@ -195,7 +195,7 @@ export default [
     note: [
       'Sunt 36 de săptămâni tematice (180 de zile, tot anul școlar, aceleași ca la grădiniță), 294 de povești (147 pentru 3 ani, 147 pentru 4 ani: 2–3 pe vârstă în săptămânile 1–13 și 5 povești pe vârstă în săptămânile 14–36, câte una pe zi; toate cu cartonașele de la „🧩 Ce s-a întâmplat întâi?”), 6 rutine, 7 emoții și 7 reguli de siguranță, toate scrise de noi. Câteva povești sunt basme populare repovestite cu cuvintele noastre, cu final blând. Vedeți poveștile vârstei copilului (3 ani sau 4 ani și peste).',
       'Le citiți dumneavoastră: la vârsta aceasta, ecranul e mai bun împreună cu un adult. În curând le va spune și Kooli, cu vocea lui, pe ecranul copilului.',
-      'La 3 ani, ideea zilei apare în varianta scurtă. Săptămâna aleasă se ține minte pe acest dispozitiv.',
+      'La 3 ani, ideea zilei apare în varianta scurtă. Se deschide singură săptămâna din calendar (aceeași temă ca pe Fișa de frigider); o săptămână aleasă de dumneavoastră se ține minte pe acest dispozitiv până la sfârșitul săptămânii.',
       'La greșeală nu apare niciun X: doar „Mai încearcă!”, apoi un indiciu, apoi răspunsul.',
     ],
   },
@@ -232,7 +232,7 @@ export default [
     note: [
       'Cu PIN-ul, copiii folosesc aplicația liniștiți, dar nu pot intra la setări, deblocări sau plăți.',
       'După ce scrieți PIN-ul (sau după ce intrați în cont cu parola), zona părintelui rămâne deschisă 15 minute.',
-      'Ați uitat PIN-ul? Pe ecranul PIN-ului apăsați **Ieși din cont**, intrați din nou cu emailul și parola, apoi puneți un PIN nou.',
+      'Ați uitat PIN-ul? Pe ecranul PIN-ului apăsați **Ieșiți din cont**, intrați din nou cu emailul și parola, apoi puneți un PIN nou.',
     ],
   },
   {
@@ -386,10 +386,10 @@ export default [
     note: [
       'Dacă și colegii de clasă ai copilului folosesc aplicația, apar la „🏫 Colegi de clasă care folosesc aplicația”: apăsați **+ Cerere** lângă coleg.',
       'Copiii devin prieteni doar dacă aprobă ambii părinți. Codul copilului dumneavoastră e scris la **Codul de prieten** (cu **Copiază**).',
-      'Prietenii își văd doar prenumele, avatarul și nivelul și își trimit reacții gata scrise (👏 🔥 💪 ⭐). Nu văd câte lecții sau câte puncte (XP) a făcut celălalt săptămâna asta.',
+      'Prietenii își văd doar prenumele, avatarul și progresul și își trimit reacții gata scrise (👏 🔥 💪 ⭐). Nu văd câte lecții sau câte puncte (XP) a făcut celălalt săptămâna asta.',
       'Pe ecranul copilului, butonul 👫 deschide **🏅 Recordul meu**: recordul lui (cea mai bună săptămână), ce au reușit împreună cu prietenii și **👋 Prietenii care au jucat săptămâna asta**, doar cu numele, în ordine alfabetică, fără cifre.',
       'Nu mai există „🏆 Liga săptămânii”: niciun clasament, niciun loc și nicio comparație pe puncte între copii. Comutatorul ligii a dispărut din ⚙️ Setări.',
-      'Cu Premium, copilul poate invita un prieten la **🤝 Țelul comun al săptămânii** (butonul 📚 de lângă prieten): împreună, 10 lecții până duminică seara. Prietenul acceptă (și fără Premium). Lecțiile amândurora se adună într-o singură bară; nimeni nu vede câte a făcut celălalt și nu există câștigător. Dacă ajung la 10, amândoi primesc insigna „🤝 Țelul atins împreună cu …”.',
+      'Cu Premium, copilul poate invita un prieten la **🤝 Țelul comun al săptămânii** (butonul 📚 de lângă prieten): împreună, 10 lecții până duminică seara. Prietenul acceptă (și fără Premium). Lecțiile amândurora se adună într-o singură bară; nimeni nu vede câte a făcut celălalt și nu există câștigător. Când ajung la 10, amândoi primesc pe loc insigna „🤝 Țelul atins împreună cu …”.',
       'Chatul dintre prieteni îl porniți sau îl opriți din cardul **💬 Chatul copiilor**, de dedesubt (cu Premium, între 8:00 și 20:00, cu filtru). La pregătitoare și în clasa I, copiii trimit doar fraze gata făcute și emoji; de la clasa a II-a pot scrie și mesaje scurte, de cel mult 200 de caractere, filtrate.',
     ],
   },
@@ -698,6 +698,23 @@ export default [
     ],
   },
   {
+    id: 'familie-profil-copil',
+    titlu: 'Cum corectez prenumele sau clasa copilului și cum îl scot din cont?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'profil copil schimba prenume nume gresit clasa urmatoare an nou septembrie gen fata baiat scoate sterge copil din cont',
+    pasi: [
+      'În **👪 Zona părintelui**, la copil, apăsați **✏️ Profilul**.',
+      'Corectați prenumele, clasa sau **👧 Fată**/**👦 Băiat** și apăsați **💾 Salvează**. În septembrie, tot aici treceți copilul în clasa următoare.',
+      'Ca să scoateți copilul din cont, apăsați **🗑️ Scoate copilul din cont** și scrieți prenumele lui, ca să confirmați.',
+    ],
+    note: [
+      'Prenumele se scrie doar cu litere (se pot folosi și spații, cratimă sau apostrof).',
+      'La un copil legat de școală, prenumele și clasa le schimbă învățătorul; din „✏️ Profilul” îl puteți doar scoate din cont, iar la școală rămâne cu tot ce a făcut.',
+      'Un copil făcut în aplicația familiei, scos din cont, se șterge cu tot cu progres: nu se mai poate recupera.',
+    ],
+  },
+  {
     id: 'familie-leaga-scoala',
     titlu: 'Cum leg copilul de clasa lui de la școală?',
     roluri: ['parinte'],
@@ -711,7 +728,7 @@ export default [
     ],
     note: [
       'Legarea nu se poate anula, de aceea vă cere confirmarea.',
-      'Tot ce a făcut copilul în aplicație rămâne, inclusiv setările alese de dumneavoastră: limita de timp, ora de culcare, microfonul, jocul online, chatul. După legare, în raportul săptămânii apare și ce a făcut la școală (lecțiile de la tablă, steluțele de la învățător), iar în „🏆 Marea provocare a săptămânii” 3 din 10 întrebări vin din recapitularea clasei („🔁 Amestecul săptămânii”).',
+      'Tot ce a făcut copilul în aplicație rămâne, inclusiv setările alese de dumneavoastră: limita de timp, ora de culcare, microfonul, jocul online, chatul și nivelul întrebărilor („🎯 Nivelul întrebărilor”). După legare, în raportul săptămânii apare și ce a făcut la școală (lecțiile de la tablă, steluțele de la învățător), iar în „🏆 Marea provocare a săptămânii” 3 din 10 întrebări vin din recapitularea clasei („🔁 Amestecul săptămânii”).',
       'Pentru un copil care nu are încă profil acasă, apăsați **Adaugă-l cu linkul de la învățător**, sub formularul „+ Copil nou”.',
     ],
   },
@@ -725,7 +742,7 @@ export default [
       'Pe pagina copilului de la after-school (linkul de pe bilet), jos, la „📲 Și acasă, în aplicația sKOOLplay”, apăsați „📲 Deschide aplicația pentru familii”.',
       'Intrați în cont sau faceți unul nou, apoi scrieți PIN-ul.',
       'În zona părintelui apare cardul „🎒 Copilul de la after-school”: verificați prenumele, clasa și grupa.',
-      'Alegeți „Este …” pentru un copil care are deja profil acasă, sau „Adaugă-l … ca un copil nou” (cu clasa de la after-school) și alegeți **👧 Fată** sau **👦 Băiat**.',
+      'Alegeți „Este …” pentru un copil care are deja profil acasă, sau „Adaugă-l/o … ca un copil nou” (cu clasa de la after-school) și alegeți **👧 Fată** sau **👦 Băiat**. E bifat dinainte doar copilul cu același prenume; dacă alegeți un copil cu alt prenume, aplicația vă întreabă dacă e același copil.',
       'Apăsați **🔗 Leagă**.',
     ],
     note: [

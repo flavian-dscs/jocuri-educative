@@ -252,6 +252,18 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   - administratorul platformei poate bifa „Grădiniță privată” chiar când face grădinița; formularul se numește „Unitate nouă”; trusa de pornire spune tipul grădiniței;
   - texte: „Reducerea” la privată; „nu participă la niciun opțional”;
   - manualul: articolul despre grădinița privată e și pentru contabilitate și secretariat și descrie „🧾 Pentru facturare”; secretariatul poate trece zilele libere.
+- 👪 Familie, părintele (testerul D, 18 probleme, 2 majore):
+  - **✏️ Profilul** la copil: corectați prenumele, clasa (și trecerea în clasa următoare) și genul; **🗑️ Scoate copilul din cont**, cu prenumele scris ca confirmare. Articol nou: `familie-profil-copil`. Prenumele se scrie doar cu litere;
+  - insignele vechi „⚔️ A câștigat provocarea …” nu se mai arată, iar datele demo au țelul comun atins împreună; insigna „🤝 Țelul atins împreună” vine pe loc, nu abia luni; textele spun „țelul comun”, nu „provocarea”;
+  - la legarea de școală se păstrează și nivelul întrebărilor ales; cardul „🎯 Nivelul întrebărilor” spune nivelul ales și „clasa ei” la fete;
+  - legarea de after-school bifează dinainte doar copilul cu același prenume și întreabă la un prenume diferit; nu mai scrie „clasa Clasa pregătitoare”;
+  - „Salvat ✓” și după ora de culcare sau timpul în plus; pe calculator, materiile din 🧭 Harta mea se văd toate;
+  - manualul: „Ieșiți din cont”, prietenii își văd „progresul”.
+- 🧸 Acasă 3–6 ani (testerul F, 17 probleme, 3 majore):
+  - pe ecranul copilului, zona părintelui se închide: lacătul 🔒 cere din nou PIN-ul (înainte, copilul ajungea la setări și la abonamente fără PIN);
+  - 📚 Împreună se deschide pe săptămâna din calendar (aceeași temă ca pe Fișa de frigider); o săptămână aleasă se ține minte până la sfârșitul ei;
+  - 🌙 apare doar seara (de la 18:00); în planul gratuit, „se reia” înseamnă aceeași poveste în aceeași seară;
+  - la legarea de grădiniță, un avertisment când prenumele diferă; o vârstă greșită nu mai lasă salvate minutele; „Kooli o așteaptă” la fete; scos „în pregătire” la Premium (săptămânile și fișele există deja, gratuit).
 
 ### v139 (publicată pe 29.12.2026)
 - Primele 10 propuneri din `docs/analiza-piata/continut-jocuri-2027.md` (Ș1, G1, F1, Ș2, Ș4 + G3, G2, F2, A2, M1 + M4, F4):

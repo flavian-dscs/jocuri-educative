@@ -38,6 +38,8 @@ let kooliMic = null;
 
 const laFamilie = (ce = '') => location.assign(`/familie${ce}`);
 const maiPoate = () => !STARE || STARE.ramas > 0;
+// 🌙 povestea de noapte se arată doar seara (de la 18:00), ca o atingere dimineața să nu consume povestea săptămânii (testarea v139)
+const deSeara = () => { const o = new Date().getHours(); return o >= 18 || o < 6; };
 const salut = () => { const o = new Date().getHours(); return o < 11 ? SPUNE.dimineata : o < 18 ? SPUNE.ziua : SPUNE.seara; };
 
 async function porneste() {
@@ -63,6 +65,9 @@ async function porneste() {
     return faraInternet(porneste);
   }
   if (q.get('parinte') === '1') return EU.zona ? setariParinte() : laFamilie('?zona=1');
+  // 🔒 pe ecranul copilului, zona părintelui se închide: lacătul cere din nou PIN-ul (testarea v139: după „🧸 Deschideți
+  // pentru …” sau în primele minute după intrare, copilul ajungea la setări și la abonamente fără PIN)
+  if (EU.zona) { await api('/pin/inchide', {}).catch(() => {}); EU.zona = false; }
   setInterval(puls, 20000);
   acasa(true);
 }
@@ -150,7 +155,7 @@ function acasa(prima = false) {
       h('span', { class: 'm-play' }, drum.pas >= drum.pasi.length ? '🌟' : '▶')),
     STARE.setari.joaca_libera ? h('nav', { class: 'm-casute' }, ...CASUTE.map(([id, ic, nume]) =>
       h('button', { class: `m-casuta c-${id}`, type: 'button', 'aria-label': nume, onclick: () => deschide(id) }, ic))) : null,
-    STARE.noapte?.pornita && STARE.noapte.poate ? h('button', { class: 'm-luna', type: 'button', 'aria-label': 'Povestea de noapte', onclick: noapte }, '🌙') : null,
+    STARE.noapte?.pornita && STARE.noapte.poate && deSeara() ? h('button', { class: 'm-luna', type: 'button', 'aria-label': 'Povestea de noapte', onclick: noapte }, '🌙') : null,
   );
   urechea = () => spune(salut(), SPUNE.bineAiVenit);
   if (prima) {
@@ -359,8 +364,8 @@ function gataPeAzi() {
     h('div', { class: 'm-apus', 'aria-hidden': 'true' }, h('span', { class: 'm-soare apune' }, '☀️')),
     kooli(140),
     h('h1', { class: 'm-titlu-parinte' }, 'Gata pe azi!'),
-    h('p', { class: 'm-nota-parinte' }, 'Minutele de azi s-au terminat. Kooli îl așteaptă mâine.'),
-    n?.pornita && n.poate ? h('button', { class: 'm-luna', type: 'button', 'aria-label': 'Povestea de noapte', onclick: noapte }, '🌙') : null,
+    h('p', { class: 'm-nota-parinte' }, `Minutele de azi s-au terminat. Kooli ${COPIL.gender === 'F' ? 'o' : 'îl'} așteaptă mâine.`),
+    n?.pornita && n.poate && deSeara() ? h('button', { class: 'm-luna', type: 'button', 'aria-label': 'Povestea de noapte', onclick: noapte }, '🌙') : null,
   );
   urechea = () => spune(SPUNE.gata, SPUNE.laRevedere);
   setTimeout(() => (kooliMic && arataEmotie(kooliMic, 'kooli', 'salut', { apoi: 2500, mare: true }), urechea()), 400);
@@ -388,6 +393,8 @@ async function noapte() {
   const loc = app.querySelector('main');
   noapteEcran(loc, {
     copil: COPIL.id, varsta: COPIL.varsta || STARE.varsta || 5, ascultate: STARE.ascultate || [], api,
+    // în planul gratuit, „se reia” înseamnă aceeași poveste în aceeași seară, nu una nouă (testarea v139)
+    reia: !STARE.premium && STARE.noapte?.azi ? STARE.noapte.azi : null,
     laFinal: async () => {
       STARE = await api(`/copii/${COPIL.id}/mici`).catch(() => STARE);
       acasa();
@@ -451,6 +458,9 @@ function sectiuneGradinita(nume) {
         };
         rezultat.replaceChildren(
           h('p', {}, `Am găsit: ${copil.prenume}, ${copil.grupa || 'fără grupă'}, ${copil.gradinita}.`),
+          // ⚠️ prenume diferit: întâi o întrebare, ca la legarea de școală (testarea v139)
+          String(copil.prenume || '').normalize('NFD').replace(/\p{M}/gu, '').trim().toLowerCase() !== String(COPIL.first_name || '').normalize('NFD').replace(/\p{M}/gu, '').trim().toLowerCase()
+            ? h('p', { class: 'm-eroare' }, `⚠️ În aplicație copilul se numește ${COPIL.first_name}. E același copil? Dacă nu, nu legați.`) : null,
           h('label', { class: 'm-comutator' }, acord, h('span', {}, `Sunt de acord ca aplicația de acasă să primească de la grădiniță tema zilei, pentru ${nume}.`)),
           leaga);
       } catch (e) { rezultat.replaceChildren(h('div', { class: 'm-eroare' }, e.message)); }
@@ -546,8 +556,7 @@ async function setariParinte(mesaj = null) {
         h('h2', {}, '⭐ Ce aduce Premium pentru cei mici'),
         h('ul', {},
           h('li', {}, '15 sau 20 de minute pe zi (în loc de 10)'),
-          h('li', {}, 'o poveste de noapte în fiecare seară (în loc de una pe săptămână)'),
-          h('li', {}, 'în pregătire: săptămânile tematice și fișele de lucru de tipărit')),
+          h('li', {}, 'o poveste de noapte în fiecare seară (în loc de una pe săptămână)'),),
         h('p', { class: 'm-mic' }, 'Copilul nu vede niciodată oferte: doar dumneavoastră, aici.'),
         h('button', { class: 'm-btn', type: 'button', onclick: () => (carligPremium('mici_setari', 'apasat'), laFamilie('?zona=1')) }, '⭐ Vedeți abonamentele')),
   ));

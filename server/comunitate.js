@@ -157,6 +157,14 @@ function adaugaXp(s, xp, { lectie = false } = {}) {
 const lectiiSapt = (id, sapt = saptamana()) => one('SELECT lectii, xp FROM sapt_copil WHERE saptamana = ? AND student_id = ?', sapt, id) || { lectii: 0, xp: 0 };
 
 /** Încheie provocările din săptămânile trecute. Se poate chema oricând. */
+/** 🤝 Insigna țelului comun, o singură dată pe țel (o dau și pe loc, când cei doi ating ținta, și la încheiere). */
+function daInsignaTel(p) {
+  for (const [eu, el] of [[p.din, p.spre], [p.spre, p.din]]) {
+    const titlu = `🤝 Țelul atins împreună cu ${elev(el)?.first_name || 'un prieten'}`;
+    if (!one("SELECT 1 AS x FROM insigne WHERE student_id = ? AND cod = 'tel-comun' AND titlu = ? AND created_at >= ?", eu, titlu, p.saptamana))
+      run('INSERT INTO insigne (student_id, cod, titlu) VALUES (?, ?, ?)', eu, 'tel-comun', titlu);
+  }
+}
 function incheie() {
   const sapt = saptamana();
   const provocari = all("SELECT * FROM provocari WHERE stare IN ('propusa','acceptata') AND saptamana < ?", sapt);
@@ -170,9 +178,7 @@ function incheie() {
       // țelul comun: lecțiile celor doi se adună; dacă au ajuns la țintă, amândoi primesc insigna (nimeni nu „câștigă”)
       const impreuna = lectiiSapt(p.din, p.saptamana).lectii + lectiiSapt(p.spre, p.saptamana).lectii;
       run("UPDATE provocari SET stare = 'incheiata', castigator = NULL WHERE id = ?", p.id);
-      if (impreuna >= TINTA_PROVOCARE)
-        for (const [eu, el] of [[p.din, p.spre], [p.spre, p.din]])
-          run('INSERT INTO insigne (student_id, cod, titlu) VALUES (?, ?, ?)', eu, 'tel-comun', `🤝 Țelul atins împreună cu ${elev(el)?.first_name || 'un prieten'}`);
+      if (impreuna >= TINTA_PROVOCARE) daInsignaTel(p);
     }
   });
   return provocari.length;
@@ -180,10 +186,10 @@ function incheie() {
 
 // ---------- provocări (Premium) ----------
 function provoaca(din, spreId) {
-  if (!suntPrieteni(din.id, spreId)) return { eroare: 'Poți provoca doar prietenii.' };
+  if (!suntPrieteni(din.id, spreId)) return { eroare: 'Țelul comun se face doar cu prietenii.' };
   const sapt = saptamana();
   if (one("SELECT 1 AS x FROM provocari WHERE saptamana = ? AND stare IN ('propusa','acceptata') AND ((din = ? AND spre = ?) OR (din = ? AND spre = ?))", sapt, din.id, spreId, spreId, din.id))
-    return { eroare: 'Aveți deja o provocare săptămâna aceasta.' };
+    return { eroare: 'Aveți deja un țel comun săptămâna aceasta.' };
   run("INSERT INTO provocari (din, spre, saptamana) VALUES (?, ?, ?) ON CONFLICT (din, spre, saptamana) DO UPDATE SET stare = 'propusa'", din.id, spreId, sapt);
   return { ok: true };
 }
@@ -225,6 +231,7 @@ function pentruCopil(s, { premium }) {
     const alt = elev(p.din === s.id ? p.spre : p.din);
     // doar suma celor doi, nu cifrele fiecăruia: nu ne comparăm
     const impreuna = lectiiSapt(p.din, p.saptamana).lectii + lectiiSapt(p.spre, p.saptamana).lectii;
+    if (p.stare === 'acceptata' && impreuna >= TINTA_PROVOCARE) daInsignaTel(p); // insigna vine pe loc, nu abia luni
     return {
       id: p.id,
       eu_am_provocat: p.din === s.id,
@@ -251,8 +258,8 @@ function pentruCopil(s, { premium }) {
     primite: primite.map((r) => ({ tip: r.tip, text: REACTII[r.tip], noua: !r.vazuta, cand: r.created_at, de_la: public_({ id: r.din, first_name: r.first_name, last_name: r.last_name, gender: r.gender, xp: r.xp }) })),
     reactii_noi: noi,
     provocari: prov,
-    // insignele vechi „🏆 Locul 1 în Liga …” nu se mai arată (fără locuri)
-    insigne: all("SELECT cod, titlu, created_at FROM insigne WHERE student_id = ? AND cod != 'liga-1' ORDER BY id DESC LIMIT 20", s.id),
+    // insignele vechi „🏆 Locul 1 în Liga …” și „⚔️ A câștigat provocarea …” nu se mai arată (fără locuri, fără câștigător)
+    insigne: all("SELECT cod, titlu, created_at FROM insigne WHERE student_id = ? AND cod NOT IN ('liga-1', 'provocare') ORDER BY id DESC LIMIT 20", s.id),
   };
 }
 const nevazute = (studentId) =>

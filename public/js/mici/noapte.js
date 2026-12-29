@@ -15,6 +15,7 @@ async function alegePovestea(o) {
   const loturi = await Promise.all(FISIERE.map((f) => import(`../noapte/${f}.js`).then((m) => m.default).catch(() => [])));
   let toate = loturi.flat();
   if (o.varsta <= 4) toate = toate.filter((p) => (p.minute || 3) <= 3).concat(toate.filter((p) => (p.minute || 3) > 3)); // cele mai scurte întâi
+  if (o.reia) { const aceeasi = toate.find((p) => p.id === o.reia); if (aceeasi) return aceeasi; }
   return toate.find((p) => !o.ascultate.includes(p.id)) || toate[Math.floor(Math.random() * toate.length)];
 }
 

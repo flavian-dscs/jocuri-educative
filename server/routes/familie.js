@@ -276,6 +276,7 @@ function copilOut(s) {
     grade: F.gradeOf(s),
     nivel: Produse.esteMic(s) ? 'gradinita' : null, // 🧸 Acasă 3–6 ani (pagina /mici)
     varsta: Produse.esteMic(s) ? s.varsta : null,
+    din_familie: s.org_id === F.orgFamilii(), // ✏️ profilul (prenume, clasă) se schimbă doar la copiii făcuți aici
     clasa: cls ? `${className(cls)} · ${one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name || ''}` : null,
     ramas: F.ramas(s.id),
     limita_sec: F.limitaSec(s.id), // limita efectivă pe zi (null = fără limită)
@@ -310,10 +311,16 @@ router.get('/eu', (req, res) => {
   });
 });
 
+/** Prenumele copilului: doar litere, spații, apostrof și cratimă (testarea v139). */
+function prenumeCopil(v) {
+  const x = str(v, 'Prenumele', { max: 40 }).replace(/\s+/g, ' ').trim();
+  if (!/^\p{L}[\p{L}\p{M} '’-]{0,39}$/u.test(x)) throw new HttpError(400, 'Scrieți doar prenumele copilului, cu litere.');
+  return x;
+}
 router.post('/copii', (req, res) => {
   const p = zonaParinte(req);
   if (one('SELECT COUNT(*) AS n FROM family_children WHERE parent_id = ?', p.id).n >= 8) throw new HttpError(400, 'Puteți avea cel mult 8 copii în cont.');
-  const first_name = str(req.body?.first_name, 'Prenumele', { max: 40 });
+  const first_name = prenumeCopil(req.body?.first_name);
   const gender = oneOf(req.body?.gender, 'Fată sau băiat', ['F', 'M']);
   // 🧸 3–6 ani: părintele alege vârsta (Acasă 3–6 ani, doar cât e pornit); altfel clasa, ca până acum
   const mic = req.body?.varsta != null && req.body?.varsta !== '';
@@ -322,6 +329,36 @@ router.post('/copii', (req, res) => {
     ? F.copilNou(p.id, { first_name, gender, grade: 0, varsta: oneOf(Number(req.body.varsta), 'Vârsta', Produse.VARSTE) })
     : F.copilNou(p.id, { first_name, gender, grade: int(req.body?.grade, 'Clasa', { min: 0, max: 4 }) });
   res.status(201).json({ copil: copilOut(s) });
+});
+
+/** ✏️ Profilul copilului: prenumele, fată/băiat, clasa (vârsta la 3–6 ani). La un copil legat de școală, clasa și
+ *  numele le dă școala; aici se schimbă doar la copiii făcuți în aplicația familiei (testarea v139). */
+router.put('/copii/:id', (req, res) => {
+  const p = zonaParinte(req);
+  const s = copilul(req, p);
+  if (s.org_id !== F.orgFamilii()) throw new HttpError(400, 'Copilul este legat de școală: numele și clasa le schimbă învățătorul.');
+  const b = req.body || {};
+  const first_name = b.first_name != null ? prenumeCopil(b.first_name) : s.first_name;
+  const gender = b.gender != null ? oneOf(b.gender, 'Fată sau băiat', ['F', 'M']) : s.gender;
+  let { grade, varsta } = s;
+  if (s.varsta != null) { if (b.varsta != null && b.varsta !== '') varsta = oneOf(Number(b.varsta), 'Vârsta', Produse.VARSTE); }
+  else if (b.grade != null && b.grade !== '') grade = int(b.grade, 'Clasa', { min: 0, max: 4 });
+  run('UPDATE students SET first_name = ?, gender = ?, grade = ?, varsta = ? WHERE id = ?', first_name, gender, grade, varsta, s.id);
+  res.json({ copil: copilOut(one('SELECT * FROM students WHERE id = ?', s.id)) });
+});
+/** 🗑️ Scoate copilul din cont (cu prenumele scris ca confirmare). Copilul făcut aici dispare cu tot cu progres;
+ *  copilul din catalogul școlii rămâne la școală, doar nu mai e în acest cont. */
+router.delete('/copii/:id', (req, res) => {
+  const p = zonaParinte(req);
+  const s = copilul(req, p);
+  const scris = String(req.body?.confirmare || '').trim().toLocaleLowerCase('ro');
+  if (scris !== String(s.first_name).trim().toLocaleLowerCase('ro')) throw new HttpError(400, `Scrieți prenumele „${s.first_name}” ca să confirmați.`);
+  require('../db').tx(() => {
+    const altii = one('SELECT COUNT(*) AS n FROM family_children WHERE student_id = ? AND parent_id <> ?', s.id, p.id).n;
+    run('DELETE FROM family_children WHERE parent_id = ? AND student_id = ?', p.id, s.id);
+    if (s.org_id === F.orgFamilii() && !altii) run('DELETE FROM students WHERE id = ?', s.id);
+  });
+  res.json({ ok: true });
 });
 
 /** Legătura cu școala: linkul (sau codul) primit de la învățător pentru pagina părinților. */
@@ -877,7 +914,7 @@ router.post('/copii/:id/reactie', (req, res) => {
 });
 router.post('/copii/:id/provocare', (req, res) => {
   const s = copilul(req);
-  if (!F.premiumCopil(s.id)) throw new HttpError(402, 'Provocările între prieteni sunt în Premium.');
+  if (!F.premiumCopil(s.id)) throw new HttpError(402, 'Țelul comun cu prietenii este în Premium.');
   const r = C.provoaca(s, Number(req.body?.spre));
   if (r.eroare) throw new HttpError(400, r.eroare);
   res.status(201).json(r);

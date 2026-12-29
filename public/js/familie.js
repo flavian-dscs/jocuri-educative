@@ -475,14 +475,14 @@ function copilMicInZona(c) {
       h('button', { class: 'btn-mic', onclick: () => laMici(c, '&parinte=1') }, '⚙️ Setări')));
 }
 
-async function setariCopil(c) {
+async function setariCopil(c, salvat = '') {
   let d;
   try {
     d = await api(`/copii/${c.id}/setari`);
   } catch (e) {
     return pagina(card(eroare(e.message)));
   }
-  const mesaj = h('div', {});
+  const mesaj = h('div', {}, salvat ? h('div', { class: 'f-ok' }, salvat) : null); // ora de culcare, timpul în plus: „Salvat ✓” și după redesenare
   const salveaza = async (camp, v) => {
     try {
       const r = await api(`/copii/${c.id}/setari`, { [camp]: v }, 'PUT');
@@ -490,7 +490,7 @@ async function setariCopil(c) {
       d.alese = r.alese;
       c.setari = r.setari;
       if (r.bonus) Object.assign(d.bonus, r.bonus);
-      if (camp === 'bonus' || camp === 'culcare') return setariCopil(c);
+      if (camp === 'bonus' || camp === 'culcare') return setariCopil(c, 'Salvat ✓');
       mesaj.replaceChildren(h('div', { class: 'f-ok' }, 'Salvat ✓'));
       aplicaAccesibilitate(c);
     } catch (e) {
@@ -702,7 +702,7 @@ async function zonaParinte(mesajSus) {
         const v = await api(`/copii/${id}/leaga`, { link, doar_verifica: 1 });
         const eu = EU.copii.find((x) => String(x.id) === String(id));
         const altNume = eu && v.copil.first_name.trim().toLowerCase() !== String(eu.first_name || '').trim().toLowerCase();
-        const unde = [v.copil.clasa && `clasa ${v.copil.clasa}`, v.copil.scoala].filter(Boolean).join(', ');
+        const unde = [v.copil.clasa && (/^clasa\b/i.test(v.copil.clasa) ? v.copil.clasa : `clasa ${v.copil.clasa}`), v.copil.scoala].filter(Boolean).join(', ');
         const text = `Linkul este pentru ${v.copil.first_name} ${v.copil.last_initial ? `${v.copil.last_initial}.` : ''}${unde ? ` (${unde})` : ''}.`
           + (altNume ? `\n\n⚠️ Atenție: în aplicație copilul se numește ${eu.first_name}. Dacă nu e același copil, apăsați „Anulează”.` : '')
           + (eu ? `\n\nDupă legare, tot ce a făcut ${eu.first_name} în aplicație trece la contul de la școală. Legarea nu se mai poate anula.` : '')
@@ -715,6 +715,33 @@ async function zonaParinte(mesajSus) {
       }
     };
     return [m, f];
+  };
+
+  /** ✏️ Profilul copilului: prenumele, fată/băiat, clasa; și scoaterea din cont (testarea v139). */
+  const profilForm = (c, loc) => {
+    const m = h('div', {});
+    const f = h('form', { class: 'f-form' },
+      h('label', {}, 'Prenumele copilului', h('input', { name: 'first_name', required: true, maxLength: 40, autocomplete: 'off', value: c.first_name, disabled: !c.din_familie })),
+      c.din_familie && !esteMic(c) ? h('label', {}, 'Clasa', h('select', { name: 'grade' }, [0, 1, 2, 3, 4].map((g) => h('option', { value: g, selected: g === c.grade }, CLASE[g])))) : null,
+      h('div', { class: 'f-gen' }, h('label', {}, h('input', { type: 'radio', name: 'gender', value: 'F', checked: c.gender === 'F', disabled: !c.din_familie }), '👧 Fată'), h('label', {}, h('input', { type: 'radio', name: 'gender', value: 'M', checked: c.gender === 'M', disabled: !c.din_familie }), '👦 Băiat')),
+      c.din_familie ? h('button', { class: 'f-btn', type: 'submit' }, '💾 Salvează') : h('p', { class: 'f-mic' }, 'Copilul e legat de școală: numele și clasa le schimbă învățătorul.'),
+      h('button', { class: 'btn-mic', type: 'button', onclick: async (e) => {
+        const scris = prompt(c.din_familie
+          ? `Scoateți copilul din cont? Tot ce a făcut ${c.first_name} în aplicație se șterge și nu se mai poate recupera.\n\nScrieți prenumele „${c.first_name}” ca să confirmați:`
+          : `Scoateți copilul din acest cont? Rămâne în clasa de la școală, cu tot progresul; doar nu îl mai vedeți aici.\n\nScrieți prenumele „${c.first_name}” ca să confirmați:`);
+        if (scris == null) return;
+        e.currentTarget.disabled = true;
+        try { await api(`/copii/${c.id}`, { confirmare: scris }, 'DELETE'); zonaParinte(`${c.first_name} nu mai este în cont.`); } catch (ex) { m.replaceChildren(eroare(ex.message)); e.currentTarget.disabled = false; }
+      } }, '🗑️ Scoate copilul din cont'));
+    f.onsubmit = async (ev) => {
+      ev.preventDefault();
+      const b = f.querySelector('button[type=submit]');
+      if (b.disabled) return;
+      b.disabled = true;
+      const v = Object.fromEntries(new FormData(f));
+      try { await api(`/copii/${c.id}`, { first_name: v.first_name, gender: v.gender, grade: v.grade }, 'PUT'); zonaParinte('Salvat ✓'); } catch (ex) { m.replaceChildren(eroare(ex.message)); b.disabled = false; }
+    };
+    loc.replaceChildren(m, f);
   };
 
   const listaCopii = EU.copii.map((c) => {
@@ -736,6 +763,7 @@ async function zonaParinte(mesajSus) {
           h('button', { class: 'btn-mic', title: 'Ce jocuri are copilul acasă, cu cine le poate juca și când se deschid', onclick: () => jocuriParinte(c) }, '🎲 Jocurile acasă'),
           butonCitit(c),
           h('button', { class: 'btn-mic', onclick: () => setariCopil(c) }, '⚙️ Setări'),
+          h('button', { class: 'btn-mic', title: 'Prenumele, fată/băiat, clasa; scoaterea copilului din cont', onclick: () => profilForm(c, leaga) }, '✏️ Profilul'),
           h('button', { class: 'btn-mic', title: 'Duel live: dumneavoastră pe telefonul dumneavoastră, copilul pe al lui', onclick: () => duelParinteAlege(c) }, `⚔️ ${c.gender === 'F' ? 'Provoac-o' : 'Provoacă-l'} pe ${c.first_name} la duel`),
           c.clasa ? null : h('button', { class: 'btn-mic', onclick: () => leaga.replaceChildren(...legaForm(c.id)) }, '🏫 Leagă de școală'))),
       ...(c.centre || []).filter((x) => x.raport).map((x) => h('div', { class: 'f-centru-raport' },
@@ -986,7 +1014,7 @@ async function comunitate(c, tab = 'record') {
             : h('div', { class: 'f-reactii' }, Object.entries(d.reactii).map(([tip, text]) => h('button', { title: text, onclick: () => api(`/copii/${c.id}/reactie`, { spre: x.id, tip }).then(() => comunitate(c, 'prieteni'), greseala) }, text.split(' ')[0])))),
         dx ? h('button', { class: 'f-btn duel', title: `Duel cu ${x.first_name}: live sau pe rând, tu alegi domeniul`, onclick: () => duelAlege(c, x, dx) }, '⚔️ Duel', dx.scor.jucate ? h('small', {}, ` ${dx.scor.eu}–${dx.scor.el}`) : null) : null,
         h('button', { class: 'btn-mic', title: `Chat cu ${x.first_name}`, onclick: () => chat(c, x) }, '💬', x.mesaje_noi ? h('b', { class: 'f-nr' }, x.mesaje_noi) : null),
-        activa ? null : h('button', { class: `btn-mic ${d.premium ? '' : 'blocat'}`, title: d.premium ? 'Țelul comun al săptămânii: împreună, 10 lecții până duminică' : 'Provocările nu sunt deschise încă', onclick: () => (d.premium ? api(`/copii/${c.id}/provocare`, { spre: x.id }).then(() => comunitate(c, 'prieteni'), greseala) : mesaj.replaceChildren(h('div', { class: 'f-ok galben' }, '⭐ Provocările nu sunt deschise încă.'))) }, d.premium ? '📚' : '📚⭐'));
+        activa ? null : h('button', { class: `btn-mic ${d.premium ? '' : 'blocat'}`, title: d.premium ? 'Țelul comun al săptămânii: împreună, 10 lecții până duminică' : 'Țelul comun nu e deschis încă', onclick: () => (d.premium ? api(`/copii/${c.id}/provocare`, { spre: x.id }).then(() => comunitate(c, 'prieteni'), greseala) : mesaj.replaceChildren(h('div', { class: 'f-ok galben' }, '⭐ Țelul comun nu e deschis încă.'))) }, d.premium ? '📚' : '📚⭐'));
     });
     return [
       d.primite.length ? h('div', { class: 'f-primite' }, h('h3', { class: 'f-h3' }, '💌 De la prieteni'), d.primite.slice(0, 6).map((r) => h('div', { class: `f-reactie ${r.noua ? 'noua' : ''}` }, mic(r.de_la, 30), h('span', {}, h('b', {}, r.de_la.first_name), ` ți-a trimis: ${r.text}`)))) : null,
@@ -2059,9 +2087,12 @@ function legareCentru(link, sus) {
   const gata = () => { if (sus) uitaCentru(); };
   api('/copii/nou/leaga-centru', { link, doar_verifica: 1 }).then((v) => {
     const mari = EU.copii.filter((c) => !esteMic(c));
+    // ⚠️ bifat dinainte doar copilul cu același prenume (testarea v139: un frate primea raportul altui copil)
+    const acelasi = (c) => String(c.first_name || '').trim().toLowerCase() === String(v.copil.prenume || '').trim().toLowerCase();
+    const potrivit = mari.find(acelasi);
     const alege = h('div', { class: 'f-alege' },
-      ...mari.map((c, i) => h('label', {}, h('input', { type: 'radio', name: 'cine', value: c.id, checked: i === 0 }), h('span', {}, `Este ${c.first_name}`, h('small', {}, `${CLASE[c.grade]} în aplicație`)))),
-      h('label', {}, h('input', { type: 'radio', name: 'cine', value: 'nou', checked: !mari.length }), h('span', {}, `Adaugă-l pe ${v.copil.prenume} ca un copil nou`, h('small', {}, `cu clasa de la after-school${v.copil.clasa ? ` (${v.copil.clasa})` : ''}`))));
+      ...mari.map((c) => h('label', {}, h('input', { type: 'radio', name: 'cine', value: c.id, checked: c === potrivit }), h('span', {}, `Este ${c.first_name}`, h('small', {}, `${CLASE[c.grade]} în aplicație`)))),
+      h('label', {}, h('input', { type: 'radio', name: 'cine', value: 'nou', checked: !mari.length }), h('span', {}, `Adaugă-l/o pe ${v.copil.prenume} ca un copil nou`, h('small', {}, `cu clasa de la after-school${v.copil.clasa ? ` (${v.copil.clasa})` : ''}`))));
     const gen = h('div', { class: 'f-gen' }, h('label', {}, h('input', { type: 'radio', name: 'gender', value: 'F' }), '👧 Fată'), h('label', {}, h('input', { type: 'radio', name: 'gender', value: 'M' }), '👦 Băiat'));
     const err = h('div', {});
     const f = h('form', { class: 'f-form' }, alege, gen, err,
@@ -2073,6 +2104,9 @@ function legareCentru(link, sus) {
       ev.preventDefault();
       const d = new FormData(f);
       const cine = d.get('cine');
+      if (!cine) { err.replaceChildren(eroare(`Alegeți cine este ${v.copil.prenume}: unul dintre copiii din cont sau un copil nou.`)); return; }
+      const ales = mari.find((c) => String(c.id) === String(cine));
+      if (ales && !acelasi(ales) && !confirm(`⚠️ La after-school copilul se numește ${v.copil.prenume}, iar în aplicație ${ales.first_name}. E același copil? Dacă nu, apăsați „Anulează” și alegeți „copil nou”.`)) return;
       const btn = f.querySelector('button[type=submit]');
       btn.disabled = true;
       try {

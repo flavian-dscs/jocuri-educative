@@ -3,6 +3,7 @@
 // răspunde arătând cu degetul și face mișcarea. La 2–5 ani, ecranul e mai bun *împreună cu un adult*.
 // Conținutul: public/js/mici/continut/ (ideea zilei pe 36 de săptămâni, tot anul școlar, povești, rutine, emoții, siguranță).
 import { h } from '../ui.js';
+import { temaDupaData } from './frigider.mjs';
 
 const ZILE = ['Luni', 'Marți', 'Miercuri', 'Joi', 'Vineri'];
 const FILE = [['zi', '☀️ Ideea zilei'], ['povesti', '📖 Povești'], ['rutine', '🧼 Rutine'], ['emotii', '😊 Emoții'], ['siguranta', '🚦 Siguranță']];
@@ -20,10 +21,17 @@ async function incarca(v) {
   return c;
 }
 
-/** Săptămâna de început: cea aleasă ultima dată sau, prima oară, cea a anotimpului (iarna, primăvara, toamna), altfel prima. */
+const aziLocal = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+const luniAcum = () => { const x = new Date(`${aziLocal()}T12:00:00Z`); x.setUTCDate(x.getUTCDate() - ((x.getUTCDay() + 6) % 7)); return x.toISOString().slice(0, 10); };
+/** Săptămâna de început: cea aleasă de părinte în săptămâna aceasta sau tema săptămânii după calendar (aceeași ca pe
+ *  Fișa de frigider); altfel cea a anotimpului, altfel prima (testarea v139: se deschidea mereu săptămâna anotimpului). */
 function saptamanaImplicita(cheie, saptamani) {
-  const salvat = saptamani.findIndex((s) => s.id === localStorage.getItem(cheie));
+  let ales = null;
+  try { ales = JSON.parse(localStorage.getItem(cheie) || 'null'); } catch { ales = null; } // o alegere veche (doar id-ul) nu mai contează
+  const salvat = ales && ales.luni === luniAcum() ? saptamani.findIndex((s) => s.id === ales.id) : -1;
   if (salvat >= 0) return salvat;
+  const dupaCalendar = saptamani.findIndex((s) => s.id === temaDupaData(aziLocal()));
+  if (dupaCalendar >= 0) return dupaCalendar;
   const luna = new Date().getMonth() + 1;
   const dupaAnotimp = [12, 1, 2].includes(luna) ? 'iarna' : [3, 4, 5].includes(luna) ? 'primavara' : [9, 10, 11].includes(luna) ? 'toamna' : null;
   return Math.max(0, saptamani.findIndex((s) => s.id === dupaAnotimp));
@@ -90,7 +98,7 @@ export async function impreuna({ arata, inapoi, copil }) {
       corp.push(seara(z));
     }
     return [
-      sectiune('Săptămâna', alegeri(c.saptamani.map((_, i) => i), stare.sapt, (i) => { stare.sapt = i; localStorage.setItem(cheie, c.saptamani[i].id); deseneaza(); }, eticheta),
+      sectiune('Săptămâna', alegeri(c.saptamani.map((_, i) => i), stare.sapt, (i) => { stare.sapt = i; localStorage.setItem(cheie, JSON.stringify({ id: c.saptamani[i].id, luni: luniAcum() })); deseneaza(); }, eticheta),
         h('p', { class: 'm-mic' }, s.pentru_parinte), h('p', { class: 'm-mic' }, `Tema anuală a grădiniței: „${s.tema_anuala}”`),
         alegeri([1, 2, 3, 4, 5, 'weekend'], stare.zi, (v) => { stare.zi = v; deseneaza(); }, (v) => (v === 'weekend' ? 'Weekend' : ZILE[v - 1]))),
       ...corp,
