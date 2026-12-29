@@ -91,7 +91,8 @@ function raspunsClasic(intrebare, { manual: cuManual = true, rol = null, produs 
   // 📘 pentru școli: articolul din manual, dacă se potrivește clar mai bine decât ghidul general
   const art = cuManual ? manual.cauta(intrebare, 1, { rol, produs })[0] : null;
   // un cuvânt rar al întrebării în titlul ghidului (de exemplu „grădiniță”), lipsă din titlul articolului: rămâne ghidul
-  const cheieRara = best && q.some((w) => rar(w) >= 2 && best.s.cheiTitlu.has(w) && !(art && cuvinte(art.articol.titlu).includes(w)));
+  const titluArt = art ? new Set(cuvinte(art.articol.titlu)) : new Set();
+  const cheieRara = best && !q.some((w) => titluArt.has(w) && rar(w) >= 1.5) && q.some((w) => rar(w) >= 2 && best.s.cheiTitlu.has(w));
   if (art && !cheieRara && (!best || art.scor >= best.scor * 1.5 || best.scor < 2)) return { text: manual.caText(art.articol), titlu: art.articol.titlu };
   if (!best || best.scor < 2) return { text: `Nu sunt sigur că am înțeles întrebarea. O puteți scrie altfel (de exemplu „Cum adaug elevii?”), sau ne scrieți la ${CONTACT} și vă răspunde cineva din echipă.`, titlu: null };
   return { text: best.s.text, titlu: best.s.titlu };
