@@ -240,6 +240,13 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v140 (nepublicată încă): reparațiile din testarea buton cu buton a v139
+
+- 🔧 **Piese de construit** (nou, în toate produsele): construcții cu piese cu butoni, de orice marcă, pe 8 niveluri (3–4 ani, 4–5 ani, 5–6 ani, CP, clasele I–IV), câte 12 fișe pe nivel. Fiecare fișă are lista pieselor, pașii desenați, o întrebare legată de programă și o provocare pentru după.
+  - **Acasă (6–10 ani)**: la jocuri, „Piese de construit”, cu trei file: „📐 După plan” (atelierul 3D, pas cu pas, cu întrebarea de la final: 3 bănuți la prima fișă terminată corect, cel mult 4 fișe pe zi), „🧱 Construiesc liber” (construcția se păstrează) și „🧺 Cu piese adevărate” (fișa de tipărit). Articol: familie-piese.
+  - **Acasă (3–6 ani)**: în căsuța „Construim”, butonul 🔧 (Pas cu pas): construcții mici pe vârstă, o atingere pune piesa, fără întrebare scrisă și fără bănuți.
+  - **Grădinița**: în meniu, „Piese de construit”, fișele pe grupe, „🖨️ Tipărește fișa” și „📽️ Pe tablă, pas cu pas” pentru proiector; la 3–4 ani doar piese mari. Articol: gradinita-piese.
+  - **After-school**: aceeași pagină, pe clase (CP–IV), și clubul nou „🔧 Atelierul de construit” (8 ședințe, cu expoziția pentru familii la final). Articole: after-school-piese, after-school-cluburi.
+  - **Școala**: în meniul clasei, la „Pe tablă”, „🔧 Piese de construit” (/clasa/:id/piese): fișele clasei și ale clasei de dinainte, de tipărit sau pe tablă, pas cu pas. Fără note, nu se salvează nimic despre elevi. Articol: clasa-piese.
 - 🏡 Grădinița privată (testerul H, 19 probleme, niciuna blocantă; toate cele 17 calcule de bani corecte):
   - un clic dublu nu mai trimite de două ori: butoanele portalului se blochează cât lucrează, iar un formular nu se trimite de două ori în 1,5 secunde. Aceeași plată (suma, ziua, metoda, documentul) nu se trece din nou în 2 minute;
   - reducerea apare și în lei, pe biletul de plată și la părinte, ca rândurile să dea totalul;

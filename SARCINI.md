@@ -14,6 +14,12 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
+## 🔧 Piese de construit (Flavian, 29.12.2026: „Putem să adăugăm și lego în platformă, pe niveluri de vârstă de la grădiniță la clasa a 4-a”)
+- Decizii (întrebarea din chat): **ambele forme**, fișe pentru piese adevărate (de orice marcă) **și** atelier 3D pe ecran cu planuri pas cu pas; **în toate produsele**: grădiniță, after-school, școală la clasă, acasă (și cei mici, 3–6 ani).
+- Numele: „🔧 Piese de construit” (fără numele sau sigla unei mărci: nu avem dreptul să le folosim).
+- ✅ Făcute în v140 (nepublicată): 8 niveluri × 12 fișe (`public/js/piese/fise/`), atelierul 3D (`public/js/piese/atelier.mjs`), fișa de tipărit, pagina adultului (grădiniță/after-school/școală), ecranul copilului acasă cu bănuți (3 pe fișă, max 4/zi, `server/piese.js`), cei mici în „Construim”, clubul after-school „🔧 Atelierul de construit” (8 ședințe). Test: `test/piese.test.js`. Manual: familie-piese, gradinita-piese, after-school-piese, clasa-piese.
+- De văzut mai târziu: voce înregistrată pentru Kooli la cei mici (pașii), când avem credite; mai multe fișe pe nivel, dacă le folosesc copiii.
+
 ## 🧪 Testarea v139 buton cu buton + analiza pieței (29.12.2026)
 - [ ] Zece testeri (A tabla, B clasa, C conducerea, D familie părinte, E familie copil, F acasă 3–6, G grădinița de stat,
   H grădinița privată, I after-school, J paginile publice și platforma). Rapoartele, în afara repo-ului; reparațiile în v140.

@@ -687,6 +687,25 @@ export default [
     ],
   },
 
+  // ---------- 🔧 piese de construit ----------
+  {
+    id: 'clasa-piese',
+    titlu: 'Cum lucrez cu clasa „🔧 Piese de construit”, cu piese adevărate sau pe tablă?',
+    roluri: ['profesor', 'director'],
+    pagini: ['/clasa/:id/piese'],
+    cuvinte: 'piese de construit cuburi caramizi butoni constructii plan pas cu pas fisa tipareste proiector tabla interactiva 3d atelier turn pod simetrie numere inmultire fractii arii matematica stem lego constructor grupe perechi',
+    pasi: [
+      'În meniul „Clasa mea”, la „Pe tablă”, apăsați **„🔧 Piese de construit”**.',
+      'Sus alegeți nivelul: fișele clasei și pe cele ale clasei de dinainte (pentru recapitulare). Atingeți o fișă: lista pieselor, pașii desenați, întrebarea legată de programă și o provocare pentru după.',
+      'Pentru lucrul pe grupe, apăsați **„🖨️ Tipărește fișa”**; merg piese de construit de orice marcă, cu butoni.',
+      'Pe tablă sau pe videoproiector, apăsați **„📽️ Pe tablă, pas cu pas”**, apoi **„⛶ Ecran întreg”**. Elevii vin pe rând, aleg mărimea și culoarea piesei și o pun la locul ei; la final clasa răspunde la întrebare.',
+    ],
+    note: [
+      'Nu se salvează nimic despre elevi și nu se dau note.',
+      'Întrebările fișelor merg pe programă: numărat și comparat (CP), adunare și scădere (clasa I), înmulțire și simetrie (clasa a II-a), fracții și perimetru (clasa a III-a), arii, volume și proporții (clasa a IV-a).',
+      'Acasă, elevii găsesc aceleași fișe la jocuri, cu abonamentul de familie.',
+    ],
+  },
   // ---------- 🗺️ expediția clasei ----------
   {
     id: 'clasa-expeditie',

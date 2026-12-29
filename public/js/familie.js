@@ -2723,6 +2723,17 @@ function cronometruJoc(c, ramas, laFinal, opt = {}) {
   return { pill, opreste: () => ((oprit = true), clearInterval(t), clearTimeout(ragaz)) };
 }
 
+// 🔧 Piese de construit (atelierul 3D + fișe pentru piese adevărate; modulul se încarcă doar când copilul îl deschide)
+async function pieseFamilie(c) {
+  try {
+    const { pieseEcran } = await import('./piese/acasa.mjs');
+    await pieseEcran(c, { pagina, card, h, api, acasa, cronometruJoc, gataPeAzi, confetti: confettiSimplu });
+  } catch (e) {
+    console.error(e);
+    pagina(card(h('p', { class: 'f-centru' }, 'Piesele de construit nu s-au putut deschide. Verifică internetul și încearcă din nou.'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Înapoi'))));
+  }
+}
+
 // ♟️ Școala de șah (modulul sah.js, încărcat doar când copilul o deschide)
 async function sahFamilie(c) {
   try {
@@ -3666,7 +3677,8 @@ async function alegeJoc(c) {
       jocDeschis('traseu') ? opt('traseu', '🏃', 'Traseul cu obstacole', 'La fiecare 🚩 o întrebare', () => traseuEcran(c)) : null,
       jocDeschis('traseu-meu') ? opt('traseu-meu', '🛠️', 'Traseele prietenilor', 'Sau construiește-ți unul', () => traseeMeleEcran(c)) : null,
       jocDeschis('magazin') ? opt('magazin', '🏪', 'Magazinul meu', lectie ? 'Clienții te întreabă și din lecție!' : 'Vinde și dă restul', () => magazinEcran(c)) : null,
-      jocDeschis('animale') ? opt('animale', '🥚', 'Animăluțele mele', 'Hrănește-le cu răspunsuri bune', () => animaleEcran(c)) : null)),
+      jocDeschis('animale') ? opt('animale', '🥚', 'Animăluțele mele', 'Hrănește-le cu răspunsuri bune', () => animaleEcran(c)) : null,
+      opt('piese', '🔧', 'Piese de construit', 'Construiește pas cu pas sau liber', () => pieseFamilie(c)))),
     cardJocuri('singur', (g) => deschideJocClasic(c, g, { mod: 'singur' }, () => alegeJoc(c))),
     butonCufar(c),
     Kooli.colt(c, 'acasa'),
@@ -4056,6 +4068,7 @@ async function jocuriPentruRoata(c, mod, partener) {
     if (jocDeschis('culori')) app('culori', '💦', 'Bătălia Culorilor', () => ((inapoiLa[c.id] = () => joacaEcran(c)), culoriFamilie(c)));
     if (jocDeschis('cartile')) app('cartile', '🃏', 'Cărțile lui Kooli', () => ((inapoiLa[c.id] = () => joacaEcran(c)), cartileFamilie(c)));
     app('scoala-jocuri', '🎓', 'Școala jocurilor', () => ((inapoiLa[c.id] = () => joacaEcran(c)), scoalaJocuriFamilie(c)));
+    app('piese', '🔧', 'Piese de construit', () => ((inapoiLa[c.id] = () => joacaEcran(c)), pieseFamilie(c)));
     if (jocDeschis('gradina')) app('gradina', '🌱', 'Grădina mea', () => ((inapoiLa[c.id] = () => joacaEcran(c)), gradinaFamilie(c)));
     if (jocDeschis('sporturi')) app('sporturi', '🏅', 'Ești arbitru!', () => ((inapoiLa[c.id] = () => joacaEcran(c)), sporturiFamilie(c)));
   }

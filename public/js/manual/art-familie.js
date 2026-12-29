@@ -543,6 +543,25 @@ export default [
     ],
   },
   {
+    id: 'familie-piese',
+    titlu: 'Cum construiește copilul cu „🔧 Piese de construit”: pas cu pas, liber sau cu piese adevărate?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'piese de construit cuburi caramizi butoni constructii plan pas cu pas 3d atelier liber piese adevarate fisa tipareste turn casa pod simetrie numere inmultire fractii arii banuti lego duplo constructor',
+    pasi: [
+      'Pe ecranul copilului, la jocuri, apăsați **Piese de construit**. Sus sunt trei file:',
+      '**📐 După plan**: copilul alege o fișă a clasei lui (sau una din cele două de dinainte). Pe placă apar, șterse, piesele pasului: alege mărimea și culoarea de jos și atinge locul lor. Cu un deget trage ca să rotească placa. La final răspunde la o întrebare despre construcție (numărat, simetrie, înmulțire, fracții) și primește bănuți.',
+      '**🧱 Construiesc liber**: placa goală, cu toate piesele. Construcția se păstrează singură și o găsește la fel data viitoare.',
+      '**🧺 Cu piese adevărate**: fișa întreagă, cu lista pieselor și pașii desenați, pentru piesele de construit pe care le aveți acasă (de orice marcă). Apăsați **🖨️ Tipărește fișa** ca s-o aveți pe hârtie, sau **📐 Construiește și pe ecran**.',
+    ],
+    note: [
+      'Bănuții: 3 la prima fișă terminată corect, cel mult 4 fișe pe zi. O fișă refăcută nu mai aduce bănuți, dar se poate face oricând.',
+      'Fișele sunt pe clase, de la CP la clasa a IV-a, iar fiecare are o întrebare legată de programă și o provocare pentru după (copilul schimbă construcția după ideea lui).',
+      'Pentru cei mici (3–6 ani), același lucru e în căsuța **Construim**, la butonul 🔧 (Pas cu pas): construcții mici, cu piese mari, fără întrebare scrisă și fără bănuți.',
+      'Timpul de joc se numără ca la celelalte jocuri.',
+    ],
+  },
+  {
     id: 'familie-sah',
     titlu: 'Cum învață copilul șah în „♟️ Școala de șah”: centurile, problemele zilei și „🐣 Șahul mic”?',
     roluri: ['parinte'],

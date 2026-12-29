@@ -225,6 +225,25 @@ export default [
     ],
   },
   {
+    id: 'gradinita-piese',
+    titlu: 'Cum lucrăm cu grupa „🔧 Piese de construit”, cu piese adevărate sau pe ecran?',
+    roluri: ['profesor', 'director'],
+    pagini: [],
+    cuvinte: 'piese de construit cuburi caramizi butoni constructii plan pas cu pas fisa tipareste proiector tabla 3d atelier grupa mica mijlocie mare culori marimi numarat turn casa lego duplo constructor motricitate fina',
+    pasi: [
+      'În meniul din stânga apăsați **Piese de construit**.',
+      'Alegeți grupa de sus (3–4 ani, 4–5 ani sau 5–6 ani) și atingeți o fișă. Fiecare are lista pieselor, pașii desenați, o întrebare pentru copii și o provocare pentru după.',
+      'Pentru lucrul la măsuțe, apăsați **🖨️ Tipărește fișa** și puneți piesele (de orice marcă) în coșulețe pe culori.',
+      'Pe proiector sau pe tablă apăsați **📽️ Pe tablă, pas cu pas**, apoi **⛶ Ecran întreg**. Copiii vin pe rând și ating locul piesei care urmează; la cei mici, orice atingere pune piesa cea mai apropiată.',
+      'Ca să vă întoarceți, apăsați **← Fișa** sau **← Toate fișele**.',
+    ],
+    note: [
+      'La 3–4 ani folosiți doar piese mari (cele pentru cei mici), care nu se pot înghiți. Fișele grupei mici sunt făcute pentru ele.',
+      'Nu se salvează nimic despre copii și nu se dau note: e o activitate de construit, de numărat și de vorbit despre culori și mărimi.',
+      'Fișele merg și cu piese de construit de orice marcă, cu butoni.',
+    ],
+  },
+  {
     id: 'gradinita-idei',
     titlu: 'Unde găsesc idei de activități pentru grupă?',
     roluri: ['profesor', 'director', 'secretariat'],

@@ -1376,6 +1376,11 @@ router.post('/copii/:id/oras/casa/raspuns', (req, res) => {
 });
 
 // ---------- ♟️ Școala de șah: lecțiile cu Poni, centurile, Războiul pionilor, colecția ----------
+// 🔧 Piese de construit (atelierul 3D): fișele gata, bănuții, construcția liberă
+const Piese = require('../piese');
+router.get('/copii/:id/piese', (req, res) => res.json(Piese.pentruCopil(copilul(req))));
+router.post('/copii/:id/piese/gata', (req, res) => res.json(Piese.gata(copilul(req), req.body || {})));
+router.put('/copii/:id/piese/liber', (req, res) => res.json(Piese.liber(copilul(req), req.body || {})));
 const Sah = require('../sah');
 router.get('/copii/:id/sah', (req, res) => res.json(Sah.pentruCopil(copilul(req))));
 router.post('/copii/:id/sah/lectie', (req, res) => res.json(Sah.lectie(copilul(req), req.body || {})));
