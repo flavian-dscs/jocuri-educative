@@ -10,15 +10,11 @@ let CONTINUT = null;
 
 async function incarca() {
   if (CONTINUT) return CONTINUT;
-  const [zile, res, p3, p4, p3b, p4b] = await Promise.all([
+  const [zile, res, povesti] = await Promise.all([
     import('./continut/ideea-zilei-toate.mjs').then((m) => m.saptamani()),
     import('./continut/rutine-emotii-siguranta.mjs'),
-    import('./continut/povesti-3-ani.mjs'), import('./continut/povesti-4-ani.mjs'),
-    import('./continut/povesti-3-ani-2.mjs'), import('./continut/povesti-4-ani-2.mjs')]);
-  CONTINUT = {
-    saptamani: zile, rutine: res.RUTINE, emotii: res.EMOTII, siguranta: res.SIGURANTA,
-    povesti: [...p3.POVESTI, ...p3b.POVESTI, ...p4.POVESTI, ...p4b.POVESTI],
-  };
+    import('./continut/povesti-toate.mjs').then((m) => m.toate())]); // 📖 cele 36 de săptămâni, la 3 și la 4 ani
+  CONTINUT = { saptamani: zile, rutine: res.RUTINE, emotii: res.EMOTII, siguranta: res.SIGURANTA, povesti };
   return CONTINUT;
 }
 
@@ -108,12 +104,16 @@ export async function impreuna({ arata, inapoi, copil }) {
         h('button', { class: 'm-link', type: 'button', onclick: () => { stare.deschis = null; deseneaza(); } }, '← Toate poveștile'),
         sectiune(`${p.emoji} ${p.titlu}`, h('p', { class: 'm-mic' }, `Ideea poveștii: ${p.idee}`), ...p.text.map(cititi)),
         sectiune('După poveste', h('p', { class: 'm-mic' }, 'Întrebați-l, iar copilul arată răspunsul:'), ...p.intrebari.map(intrebare)),
+        cartonase(p),
       ];
     }
     const sapt = Object.fromEntries(c.saptamani.map((s) => [s.id, `${s.emoji} ${s.titlu}`]));
+    // întâi poveștile săptămânii alese la „☀️ Ideea zilei” (aceleași ca la grupă), apoi celelalte, în ordinea anului
+    const aleasa = c.saptamani[stare.sapt]?.id;
+    const ordonate = [...aVarstei.filter((x) => x.saptamana === aleasa), ...aVarstei.filter((x) => x.saptamana !== aleasa)];
     return [
-      sectiune(null, h('p', {}, varsta >= 5 ? `Poveștile de aici sunt scrise pentru 4 ani; la ${varsta} ani le puteți citi și mai repede, cu întrebări în plus. Poveștile pentru 5–6 ani sunt în drumul zilei.` : `Povești scrise pentru ${Math.max(3, varsta)} ani, de citit cu voce tare (${varsta <= 3 ? '2–4' : '4–6'} minute). Fiecare merge cu o săptămână a ideii zilei.`)),
-      h('div', { class: 'm-lista-povesti' }, ...aVarstei.map((x) => h('button', { class: 'm-poveste-btn', type: 'button', onclick: () => { stare.deschis = x.id; deseneaza(); window.scrollTo(0, 0); } },
+      sectiune(null, h('p', {}, varsta >= 5 ? `Poveștile de aici sunt scrise pentru 4 ani; la ${varsta} ani le puteți citi și mai repede, cu întrebări în plus. Poveștile pentru 5–6 ani sunt în drumul zilei.` : `Povești scrise pentru ${Math.max(3, varsta)} ani, de citit cu voce tare (${varsta <= 3 ? '2–4' : '4–6'} minute). Fiecare merge cu o săptămână a ideii zilei; sus sunt cele ale săptămânii alese.`)),
+      h('div', { class: 'm-lista-povesti' }, ...ordonate.map((x) => h('button', { class: 'm-poveste-btn', type: 'button', onclick: () => { stare.deschis = x.id; deseneaza(); window.scrollTo(0, 0); } },
         h('span', { class: 'm-emo-mic' }, x.emoji), h('span', {}, h('b', {}, x.titlu), h('br'), h('span', { class: 'm-mic' }, sapt[x.saptamana] || ''))))),
     ];
   }
@@ -126,6 +126,16 @@ export async function impreuna({ arata, inapoi, copil }) {
   }
   const pasi = (titlu, l) => (l?.length ? sectiune(titlu, h('ol', { class: 'm-pasi' }, ...l.map((p) => h('li', {}, h('span', { class: 'm-emo-mic' }, p.emoji), ' ', p.text)))) : null);
   const vers = (titlu, l) => (l?.length ? sectiune(titlu, h('p', { class: 'm-vers' }, l.join('\n')), h('p', { class: 'm-mic' }, 'Versuri scrise de noi; cântați-le pe ce melodie vă place.')) : null);
+  /** 🧩 Cartonașele poveștii (aceleași ca la „Ordonează povestea” de la grupă): amestecate; copilul spune ce a fost întâi. */
+  function cartonase(p) {
+    if (!p.cartonase?.length) return null;
+    const amestecate = p.cartonase.map((t, k) => [t, k]).sort(() => Math.random() - 0.5);
+    if (amestecate.every(([, k], i) => k === i)) amestecate.reverse();
+    const raspuns = h('div', { hidden: true }, h('p', { class: 'm-mic' }, 'Ordinea din poveste:'), ...p.cartonase.map((t, k) => h('p', {}, h('b', {}, `${k + 1}. `), t)));
+    return sectiune('🧩 Ce s-a întâmplat întâi?', h('p', { class: 'm-mic' }, 'Citiți-i cartonașele amestecate; copilul le pune în ordine, cu degetul sau cu vorba.'),
+      h('ul', { class: 'm-pasi' }, ...amestecate.map(([t]) => h('li', {}, t))),
+      h('button', { class: 'm-link', type: 'button', onclick: (e) => { raspuns.hidden = false; e.currentTarget.remove(); } }, '👁 Arată ordinea'), raspuns);
+  }
   const ordine = (l) => (l?.length ? sectiune('🔢 În ordine (5–6 ani)', h('p', { class: 'm-mic' }, 'Arătați-i imaginile amestecate și rugați-l să spună ce vine întâi, apoi ce urmează.'), h('p', { class: 'm-ordine' }, l.join('  ➜  '))) : null);
 
   const detaliiRutina = (x) => [

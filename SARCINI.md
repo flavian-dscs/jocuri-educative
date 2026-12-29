@@ -506,6 +506,27 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
   repovestite de noi (da/nu); sărbătorile religioase în pachetele de sezon (pe partea de tradiții, cu varianta fără);
   ce platformă era „Edus” (căutarea nu a găsit-o); ordinea vocii când vin creditele (propunerea: poveștile de 5–6 ani).
 
+### G1. Poveștile săptămânilor 14–36 (v139)
+- [x] 46 de povești noi, scrise de noi: câte una la 3 ani (250–330 de cuvinte, formulă repetată, onomatopee) și una la 4 ani
+  (450–560 de cuvinte, o mică problemă rezolvată cu blândețe) pentru fiecare săptămână 14–36, pe tema și subiectele ei
+  (`public/js/mici/continut/povesti-3-ani-3.mjs`, `povesti-4-ani-3.mjs`). Aceeași formă ca seriile 1–2, plus `cartonase`:
+  3 la 3 ani, 4 la 4 ani, în ordinea întâmplărilor. Fără basme repovestite (Flavian le-a aprobat între timp; rămân opționale).
+- [x] Indexul `povesti-toate.mjs` (toate cele 36 de săptămâni, încarcă doar seria nevoită): „📚 Împreună” arată sus
+  poveștile săptămânii alese și, după întrebări, „🧩 Ce s-a întâmplat întâi?” cu cartonașele amestecate.
+- [x] Portalul: „📖 Poveștile săptămânii” în programul săptămânii (textul, cartonașele în ordine, întrebările cu răspuns,
+  **🧩 Ordonați povestea pe tablă**; modul `public/js/centru/povesti-saptamanii.js`, încărcat la nevoie); în 🎲 Jocul grupei,
+  runda **📖 Povestea săptămânii** (povestea de 3 ani la grupa mică, cea de 4 ani la celelalte); pe pagina părintelui,
+  titlurile poveștilor săptămânii. Test: `test/continut-mici.test.js` (G1).
+- [ ] **De verificat de o educatoare** (hotărârea 7): limbajul și lungimea pe vârstă, ordinea cartonașelor, plus punctele
+  semnalate la scriere: albumul cu poze de bebeluș (săpt. 20; copiii adoptați sau în plasament), ștafeta cu o echipă care
+  pierde (săpt. 34; la final aceeași medalie pentru toți), supa care dă în foc și cutia cu pastile (săpt. 17, fără accident),
+  furia și „miroși floarea, sufli păpădia” (săpt. 15), mărul care plutește „pentru că are aer în el” (săpt. 29), elefantul
+  care culege fructe (săpt. 33). Personaje noi de verificat să nu semene cu unele cunoscute: Cuburel, Picurel, Lipa, Catifea,
+  Ghiduș, Moțat, Fulguț, Pămătuf, Ronțăilă, Bârnuț, Ciupi, Ruța, Morcoveț, Trâmbiță, Salt, Pena, Buzunărel, Zbârlici, Frac,
+  Verzișoara.
+- [ ] Cartonașe și pentru poveștile săptămânilor 1–13 (seriile 1–2 nu le au încă; acolo rămâne „🧩 Ordonează povestea” zilnic).
+- [ ] Vocea (când vin creditele): poveștile se leagă de ecranul copilului doar după înregistrare.
+
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
 Hotărâte de Flavian pe 26.12.2026 (făcute în v134, publicată pe 27.12.2026):
