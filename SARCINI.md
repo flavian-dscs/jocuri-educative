@@ -570,6 +570,31 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
 - [ ] Cartonașe și pentru poveștile săptămânilor 1–13 (seriile 1–2 nu le au încă; acolo rămâne „🧩 Ordonează povestea” zilnic).
 - [ ] Vocea (când vin creditele): poveștile se leagă de ecranul copilului doar după înregistrare.
 
+### A2. 🎓 Kituri de club pe săptămâni (v139)
+- [x] Secțiunea **🎓 Cluburi** în portalul after-school-ului (doar administratorul și animatorii; recepția, contabilitatea și
+  alt after-school: 403). Un kit se pornește pentru o grupă, pentru copii aleși din grupele animatorului sau (administratorul)
+  pentru copiii unui opțional; se poate lega de un opțional existent. Modulele `public/js/centru/cluburi.js` și
+  `cluburi-ecran.js` (încărcate la nevoie), serverul `server/as-cluburi.js`, rutele `server/routes/as-cluburi.js`, datele
+  `server/date/kituri-club.js`. Test: `test/cluburi.test.js`.
+- [x] ♟️ *Clubul de șah*, complet: 8 ședințe (tabla și turnul · nebunul și regina · regele și calul · pionul și Războiul
+  pionilor · toate piesele pe tabla mare · șahul și cum scapi de el · mat într-o mutare · mini-turneul prietenos). Fiecare:
+  scopul, materialele, planul de 45–60 de minute (încălzire, activitate, joc, încheiere), pe ecran / fără ecran, CP–I și
+  III–IV, mesajul pentru familii. Pe proiector: lecțiile Școlii de șah și problemele zilei pe nivel, pe tabla mare, cu
+  „👀 Arată răspunsul” (mutarea bună calculată cu regulile aplicației). Turneul final: „roata prietenilor”, fără rezultate
+  notate, aceeași diplomă pentru toți.
+- [x] Celelalte 4 kituri, mai scurte (câte 6 ședințe, cu toate câmpurile): 🔬 Micii exploratori, 🎭 Povești și teatru,
+  🏗️ Micii ingineri, 🎲 Jocurile bunicilor, legate de activitățile din „💡 Idei după teme”.
+- [x] „✓ Am făcut ședința” (doar ziua și cine a bifat), săptămâna de acum, „✉️ Trimite familiilor” (o dată pe ședință: anunțul
+  grupei sau notificarea copiilor aleși), diplomele de participare de tipărit după ultima ședință, „⏹️ Oprește clubul”.
+- [x] Pagina familiei: „♟️ Clubul de șah · săptămâna 3 din 8” și ultimul mesaj. Demo-ul: șahul la „Grupa III–IV”,
+  săptămâna 3 din 8. Manualul: articolul `after-school-cluburi`.
+- [ ] **De hotărât (Flavian)**: kiturile 🔬 🎭 🏗️ 🎲 au 6 ședințe, nu 8: le ducem la 8 sau rămân scurte? Diplomele se tipăresc
+  doar după ultima ședință (propunere: așa rămâne, ca turneul/spectacolul să fie momentul diplomei).
+- [ ] Muzeul, Lumea Cuburilor, Școala jocurilor și cărțile nu se pot deschide pe proiector din portal (sunt în aplicația
+  copilului): kiturile 🔬 🎭 🏗️ 🎲 le pomenesc doar ca „opțional, din aplicația pentru acasă”. Dacă vrem, un mod „pe ecranul
+  mare” pentru ele, ca la șah.
+- [ ] De verificat de un animator: lungimea planurilor, jocul „Rațele și vânătorii” (numele tradițional) și materialele.
+
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
 Hotărâte de Flavian pe 26.12.2026 (făcute în v134, publicată pe 27.12.2026):

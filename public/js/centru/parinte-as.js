@@ -1,5 +1,6 @@
 // 🎒 Pagina familiei de la after-school (încărcat la nevoie din parinte.js): 🚶 de la ce școală și la ce oră e luat copilul,
-// 📈 rapoartele lunare (cu „✓ Am citit”) și 🏫 legătura cu școala, pentru temele de la învățătoare.
+// 📈 rapoartele lunare (cu „✓ Am citit”), 🏫 legătura cu școala, pentru temele de la învățătoare, și 🎓 cluburile copilului
+// (săptămâna la care a ajuns clubul și ultimul mesaj al animatorului).
 // Legătura o face doar familia, cu linkul paginii de părinți de la școală, și o desface oricând. After-school-ul vede doar
 // titlurile temelor date prin sKOOLplay, lecțiile și termenul; școala nu vede nimic de la after-school.
 import { h } from '../ui.js';
@@ -13,7 +14,18 @@ export async function sectiuni(loc, cod) {
   let d;
   try { d = await api.get(`${B}/as`); } catch { return; }
   const reia = () => sectiuni(loc, cod);
-  loc.replaceChildren(...[lunar(d, B, reia), tura(d), scoala(d, B, reia)].filter(Boolean));
+  loc.replaceChildren(...[cluburi(d), lunar(d, B, reia), tura(d), scoala(d, B, reia)].filter(Boolean));
+}
+
+/** 🎓 Cluburile copilului: „♟️ Clubul de șah · săptămâna 3 din 8” și ultimul mesaj al animatorului (nimic despre alți copii). */
+function cluburi(d) {
+  if (!d.cluburi?.length) return null;
+  const el = card('🎓 Cluburi', ...d.cluburi.map((c) => h('div', { class: 'g-lista' },
+    h('p', {}, h('b', {}, c.gata ? `${c.emoji} ${c.nume} · s-a încheiat` : `${c.emoji} ${c.nume} · săptămâna ${c.saptamana} din ${c.total}`), c.gata ? null : h('span', { class: 'g-mic' }, ` · „${c.titlu}”`)),
+    c.mesaj ? h('p', { class: 'g-text' }, `✉️ Săptămâna ${c.mesaj.nr}: ${c.mesaj.text}`) : null)),
+    h('p', { class: 'g-mic' }, 'La final, toți copiii clubului primesc aceeași diplomă de participare.'));
+  el.id = 'club';
+  return el;
 }
 
 function tura(d) {

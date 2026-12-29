@@ -1,5 +1,6 @@
 'use strict';
-// 🎒 Rutele after-school-ului pentru 🚶 tura de preluare de la școli, 📒 temele de la învățătoare și 📈 raportul lunar.
+// 🎒 Rutele after-school-ului pentru 🚶 tura de preluare de la școli, 📒 temele de la învățătoare, 📈 raportul lunar
+// și 🎓 cluburile (routes/as-cluburi.js).
 // Se pun în ruterul centrului (routes/gradinita.js, faRuter('after_school')): partea familiei (fără cont, cu linkul ei)
 // înainte de requireUser, partea personalului după (grădinița și after-school-ul păstrează aceleași verificări).
 const { HttpError } = require('../auth');
@@ -8,12 +9,13 @@ const G = require('../gradinita');
 const T = require('../as-tura');
 const SC = require('../as-scoala');
 const RL = require('../as-raport-luna');
+const KC = require('./as-cluburi'); // 🎓 cluburile (kiturile pe săptămâni)
 
 /** Pagina familiei: orele de preluare, legătura cu școala (temele de la învățătoare) și rapoartele lunare. */
 function familie(router, copilParinte) {
   router.get('/p/:cod/as', (req, res) => {
     const c = copilParinte(req);
-    res.json({ tura: T.pentruParinte(c), scoala: SC.pentruParinte(c), lunar: RL.pentruParinte(c) });
+    res.json({ tura: T.pentruParinte(c), scoala: SC.pentruParinte(c), lunar: RL.pentruParinte(c), cluburi: KC.pentruParinte(c) });
   });
   router.post('/p/:cod/scoala', (req, res) => { // întâi { elev } (doar verifică al cui e linkul), apoi { scoala } (legat)
     const x = SC.leaga(copilParinte(req), req.body || {});
@@ -53,6 +55,7 @@ function personal(router) {
     res.json({ copil: r });
   });
   router.post('/:orgId/grupe/:gid/lunar/trimite', (req, res) => res.json(RL.trimiteTuturor(req.user, req.gradinita, grupa(req), req.body || {})));
+  KC.personal(router); // 🎓 cluburile
 }
 
 module.exports = { familie, personal, cuTemeScoala: SC.cuTemeScoala, cuTura: T.cuTura };
