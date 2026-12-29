@@ -672,6 +672,7 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 /* ---------- ce facem azi ---------- */
 .azi-pagina:fullscreen { background: var(--bg, #f6f4ef); padding: 20px 28px; overflow: auto; }
 .azi-editor { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; align-items: start; }
+.azi-editor > .azi-amestec { grid-column: 1 / -1; margin-bottom: 0; }
 .azi-lista { display: flex; flex-direction: column; gap: 8px; }
 .azi-rand { display: flex; align-items: center; gap: 8px; background: #fafaf7; border: 1px solid var(--line); border-radius: 12px; padding: 6px 8px; }
 .azi-rand input:not(.azi-min) { flex: 1; min-width: 0; }

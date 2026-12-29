@@ -7,6 +7,7 @@ import { POVESTI } from '../povesti-date.js';
 import { sunet, confetti } from '../sunete.js';
 import { numeMaterie } from '../materii-nume.js';
 import { iconMaterie } from '../harta.js';
+import { amestecFereastra } from './amestec.js';
 
 function go(path) {
   // lecțiile animate sunt o pagină separată (Modul Predare, pe tot ecranul)
@@ -16,6 +17,12 @@ function go(path) {
 }
 const azi = () => new Date().toLocaleDateString('sv-SE');
 const ziFrumoasa = (zi) => new Date(`${zi}T12:00:00`).toLocaleDateString('ro-RO', { weekday: 'long', day: 'numeric', month: 'long' });
+// 🔁 Amestecul săptămânii (views/amestec.js): vinerea, planul propune pasul (nu se pune singur); pe tablă, „▶ Deschide”
+// deschide fereastra amestecului (lecțiile alese și jocul, „Fără grabă”)
+const eVineri = (zi) => new Date(`${zi}T12:00:00`).getDay() === 5;
+const linkAmestec = (classId) => `/clasa/${classId}/amestec`;
+export const pasAmestec = (classId) => ({ icon: '🔁', text: 'Amestecul săptămânii', minute: 15, link: linkAmestec(classId) });
+const eAmestec = (p, classId) => p.link === linkAmestec(classId);
 
 export async function aziPagina({ params }) {
   const zi = azi();
@@ -121,7 +128,14 @@ export async function aziPagina({ params }) {
       adauga({ icon: '📌', text: t, minute: 10 });
     };
     propriu.addEventListener('keydown', (e) => e.key === 'Enter' && adaugaPropriu());
+    // vinerea: propunerea amestecului, cu o apăsare (dacă nu e deja în plan)
+    const propunereAmestec = eVineri(zi) && !pasi.some((p) => eAmestec(p, c.id))
+      ? h('div', { class: 'amestec-rand vineri azi-amestec' },
+          h('button', { class: 'btn btn-primary', onclick: () => adauga(pasAmestec(c.id)) }, '➕ Adaugă amestecul săptămânii'),
+          h('span', { class: 'muted small' }, h('b', {}, '🗓️ Vineri e ziua amestecului. '), 'Un joc de recapitulare din lecțiile de acum o săptămână, de acum 3 săptămâni și de acum 2 luni, plus cele la care clasa a greșit des. Pe tablă, pasul deschide amestecul.'))
+      : null;
     return h('div', { class: 'azi-editor' },
+      propunereAmestec,
       h('div', { class: 'card' },
         h('div', { class: 'card-head' }, h('h2', {}, `📋 Planul pentru ${ziFrumoasa(zi)}`),
           h('div', { class: 'actions' },
@@ -182,7 +196,7 @@ export async function aziPagina({ params }) {
             h('div', { class: 'azi-acum-ic' }, p.icon),
             h('div', { class: 'azi-acum-text' }, p.text),
             h('div', { class: 'azi-acum-butoane' },
-              p.link ? h('button', { class: 'btn btn-accent btn-lg', onclick: () => go(p.link) }, '▶ Deschide') : null,
+              p.link ? h('button', { class: 'btn btn-accent btn-lg', onclick: () => (eAmestec(p, c.id) ? amestecFereastra(c, games) : go(p.link)) }, '▶ Deschide') : null,
               p.minute ? h('button', { class: 'btn btn-lg', onclick: () => pornesteTimp(p.minute) }, `⏱ ${p.minute} minute`) : null,
               h('button', { class: 'btn btn-primary btn-lg', onclick: () => bifeaza(acum) }, '✓ Gata, mai departe')),
             timp)

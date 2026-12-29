@@ -209,3 +209,123 @@ test('acces: doar profesorii clasei și directorul, niciodată clasa altui profe
     server.close();
   }
 });
+
+// ---------- deciziile lui Flavian (29.12.2026): Escape „Fără grabă”, vinerea în „Ce facem azi”, în testul săptămânii ----------
+const fs = require('node:fs');
+const path = require('node:path');
+const sursa = (f) => fs.readFileSync(path.join(__dirname, '..', f), 'utf8');
+
+/** Istoricul bogat din testul de mai sus: 14 lecții în amestec. */
+const bogat = () => {
+  goleste();
+  [[MATE[0], 7], [RO[0], 8], [MEDIU[0], 6], [EN[0], 9]].forEach(([l, z]) => predata(l, z));
+  [[MATE[2], 21], [RO[2], 20], [MEDIU[1], 22], [EN[1], 24]].forEach(([l, z]) => predata(l, z, 'manual'));
+  [[MATE[4], 56], [RO[3], 55], [MEDIU[2], 58]].forEach(([l, z]) => predata(l, z));
+  raspunsuri(EN[3], 6, 1);
+  raspunsuri(MEDIU[3], 5, 2);
+  raspunsuri(RO[5], 4, 2);
+};
+
+test('jocul pornit din amestec începe „Fără grabă” (o singură dată), fără să schimbe durata obișnuită', () => {
+  const am = sursa('public/js/views/amestec.js');
+  assert.match(am, /const IMPLICIT = 'escape-classroom'/, 'jocul implicit rămâne Escape Classroom');
+  // „▶ Mai departe” lasă semnul de o singură dată: clasa, jocul ales și ziua
+  assert.match(am, /localStorage\.setItem\(CHEIE_FARA_GRABA, JSON\.stringify\(\{ clasa: c\.id, joc: joc\.id, zi: ziRo\(\) \}\)\)/);
+  assert.match(am, /Fără grabă/);
+  assert.ok(!/setItem\('jocuri:durata'/.test(am), 'amestecul nu atinge alegerea obișnuită a duratei');
+  // pagina jocului îl consumă la pornire și îl pune în modul trimis jocului
+  const fn = am.slice(am.indexOf('export function faraGrabaAmestec'), am.indexOf('/** Rândul de pe pagina clasei'));
+  assert.match(fn, /localStorage\.removeItem\(CHEIE_FARA_GRABA\)/, 'semnul se șterge după citire');
+  assert.match(fn, /x\.clasa === clasaId && x\.joc === jocId && x\.zi === ziRo\(\)/, 'doar aceeași clasă, același joc, azi');
+  const cl = sursa('public/js/views/classroom.js');
+  assert.match(cl, /const faraGraba = faraGrabaAmestec\(c\.id, game\.id\);\s*localStorage\.setItem\('jocuri:mod-intrebari', JSON\.stringify\(faraGraba \? \{ \.\.\.pj\.valori, faraGraba \} : pj\.valori\)\)/);
+  // jocul (shared/joc.js, deci toate jocurile din lista amestecului): durata 0 = „Fără grabă”; o durată aleasă rămâne doar în joc
+  const joc = sursa('public/games/shared/joc.js');
+  assert.match(joc, /JSON\.parse\(localStorage\.getItem\('jocuri:mod-intrebari'\) \|\| '\{\}'\)\?\.faraGraba === true/);
+  assert.match(joc, /if \(faraGraba\) return durataAmestec;/);
+  assert.match(joc, /let durataAmestec = 0;/);
+  assert.match(joc, /if \(faraGraba\) durataAmestec = m;\s*else localStorage\.setItem\('jocuri:durata', String\(m\)\);/);
+  // Escape Classroom: cu durata 0 nu are ceas („🔁 Fără grabă”)
+  assert.match(sursa('public/games/escape-classroom/index.html'), /ctx\.durata \? ctx\.ceas\(ramas\)\.replace\('⏱', '⏳'\) : '🔁 Fără grabă'/);
+});
+
+test('vinerea, „Ce facem azi” propune pasul amestecului; pe tablă deschide amestecul', async () => {
+  const azi = sursa('public/js/views/azi.js');
+  assert.match(azi, /const eVineri = \(zi\) => new Date\(`\$\{zi\}T12:00:00`\)\.getDay\(\) === 5;/);
+  assert.match(azi, /eVineri\(zi\) && !pasi\.some\(\(p\) => eAmestec\(p, c\.id\)\)/, 'doar vinerea și doar dacă nu e deja în plan');
+  assert.match(azi, /onclick: \(\) => adauga\(pasAmestec\(c\.id\)\) \}, '➕ Adaugă amestecul săptămânii'/, 'se adaugă cu o apăsare, nu singur');
+  assert.match(azi, /eAmestec\(p, c\.id\) \? amestecFereastra\(c, games\) : go\(p\.link\)/, '„▶ Deschide” deschide fereastra amestecului');
+  assert.match(azi, /pasAmestec = \(classId\) => \(\{ icon: '🔁', text: 'Amestecul săptămânii', minute: 15, link: linkAmestec\(classId\) \}\)/);
+  // serverul primește pasul (linkul e unul al clasei) și nu-l bifează
+  const server = app.listen(0);
+  await new Promise((r) => server.once('listening', r));
+  try {
+    const root = `http://localhost:${server.address().port}/api`;
+    const login = await fetch(`${root}/auth/login`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: 'invatatoare@scoala-demo.ro', password: 'demo1234' }) });
+    const cookie = login.headers.get('set-cookie').split(';')[0];
+    const pas = { icon: '🔁', text: 'Amestecul săptămânii', minute: 15, link: `/clasa/${cls.id}/amestec` };
+    const r = await fetch(`${root}/classes/${cls.id}/plan`, { method: 'PUT', headers: { 'Content-Type': 'application/json', cookie }, body: JSON.stringify({ zi: AZI, pasi: [pas] }) });
+    assert.equal(r.status, 200);
+    assert.deepEqual((await r.json()).pasi, [{ ...pas, gata: false }]);
+    const g = await (await fetch(`${root}/classes/${cls.id}/plan?zi=${AZI}`, { headers: { cookie } })).json();
+    assert.equal(g.pasi[0].link, `/clasa/${cls.id}/amestec`);
+    run('DELETE FROM class_plan WHERE class_id = ?', cls.id);
+  } finally {
+    server.close();
+  }
+});
+
+test('testul săptămânii de acasă: copilul legat de clasă primește 3 întrebări din amestecul clasei, fără date ale școlii', async () => {
+  const TS = require('../server/test-saptamana');
+  bogat();
+  const a = await A.alcatuieste(cls, AZI);
+  assert.equal(a.rezerva, false);
+  const ids = a.lectii.map((l) => l.id);
+  const elev = one('SELECT * FROM students WHERE class_id = ? LIMIT 1', cls.id);
+  assert.deepEqual(await TS.lectiiAmestec(elev), ids, 'doar id-urile lecțiilor amestecului');
+  run('DELETE FROM test_saptamana WHERE student_id = ?', elev.id);
+  const t = await TS.porneste(elev);
+  assert.equal(t.intrebari.length, TS.N);
+  assert.equal(t.din_amestec, TS.DIN_AMESTEC);
+  assert.equal(t.intrebari.filter((q) => q.amestec).length, 3);
+  const q = JSON.parse(one('SELECT intrebari FROM test_saptamana WHERE id = ?', t.id).intrebari);
+  assert.ok(q.filter((x) => x.amestec).every((x) => ids.includes(x.lectie)), 'întrebările amestecului vin din lecțiile lui');
+  assert.equal(new Set(q.filter((x) => x.amestec).map((x) => x.lectie)).size, 3, 'din 3 lecții diferite');
+  assert.ok(t.intrebari.every((x) => !('corect' in x)), 'răspunsurile corecte rămân pe server');
+  // nicio scurgere: niciun nume de elev, al învățătorului sau al clasei, niciun procent sau sursă din amestec
+  const text = JSON.stringify({ t, q });
+  for (const s of all('SELECT first_name, last_name FROM students WHERE class_id = ?', cls.id)) assert.ok(!text.includes(s.last_name), `numele ${s.last_name}`);
+  for (const u of all('SELECT u.name, u.email FROM users u JOIN class_teachers ct ON ct.user_id = u.id WHERE ct.class_id = ?', cls.id)) assert.ok(!text.includes(u.email) && !(u.name && text.includes(u.name)), 'datele profesorului');
+  assert.ok(!text.includes(cls.name) && !/procent|sursa|eticheta|motiv|le-a fost greu/.test(text));
+  // recompensele și plafoanele rămân aceleași: 10 corecte = aur, cu prețul obișnuit
+  const r = TS.raspunde(elev, t.id, q.map((x) => x.corect));
+  assert.equal(r.corecte, 10);
+  assert.equal(r.medalie.id, 'aur');
+  assert.equal(r.cufar.banuti, TS.MEDALII.at(-1).banuti);
+  run('DELETE FROM test_saptamana WHERE student_id = ?', elev.id);
+  run('DELETE FROM trofee_saptamana WHERE student_id = ?', elev.id);
+});
+
+test('testul săptămânii rămâne ca înainte: copil nelegat de o clasă sau amestec în rezervă', async () => {
+  const TS = require('../server/test-saptamana');
+  bogat();
+  // copil doar de acasă (fără clasă)
+  const p = Number(run("INSERT INTO parents (email, name) VALUES ('parinte-amestec@ex.ro', '')").lastInsertRowid);
+  const copil = require('../server/familie').copilNou(p, { first_name: 'Ilinca', grade: 2, gender: 'F' });
+  assert.deepEqual(await TS.lectiiAmestec(copil), []);
+  const t1 = await TS.porneste(copil);
+  assert.equal(t1.intrebari.length, TS.N);
+  assert.equal(t1.din_amestec, 0);
+  assert.ok(t1.intrebari.every((q) => !q.amestec));
+  // copilul clasei, dar amestecul e în rezervă (istoric prea subțire)
+  goleste();
+  predata(MATE[0], 7);
+  const elev = one('SELECT * FROM students WHERE class_id = ? LIMIT 1', cls.id);
+  assert.equal((await A.alcatuieste(cls, AZI)).rezerva, true);
+  assert.deepEqual(await TS.lectiiAmestec(elev), []);
+  run('DELETE FROM test_saptamana WHERE student_id = ?', elev.id);
+  const t2 = await TS.porneste(elev);
+  assert.equal(t2.din_amestec, 0);
+  assert.ok(t2.intrebari.every((q) => !q.amestec));
+  run('DELETE FROM test_saptamana WHERE student_id IN (?, ?)', elev.id, copil.id);
+});

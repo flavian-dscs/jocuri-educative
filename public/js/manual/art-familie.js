@@ -467,6 +467,24 @@ export default [
     ],
   },
   {
+    id: 'familie-marea-provocare',
+    titlu: 'Ce este „🏆 Marea provocare a săptămânii”?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'marea provocare saptamanii test recapitulare trofeu bronz argint aur cufar vitrina campion vineri amestecul clasei',
+    pasi: [
+      'Pe ecranul copilului, cardul **🏆 Marea provocare a săptămânii** se deschide vineri sau după 3 zile de învățat în săptămână.',
+      'Copilul apasă **▶ Începe** și răspunde la 10 întrebări.',
+      'La final vede câte a avut bine și, la **Vezi răspunsurile**, răspunsurile corecte.',
+    ],
+    note: [
+      'Întrebările vin din lecțiile lucrate de copil săptămâna aceasta, apoi din cele mai vechi și, dacă nu sunt destule, din materia clasei.',
+      'Are două încercări pe săptămână; contează cea mai bună. 6 răspunsuri bune înseamnă 🥉 bronz, 8 🥈 argint, 10 🥇 aur, cu bănuți și trofeul săptămânii în **🏆 Vitrina**. Săptămânile câștigate se adună și nu scad niciodată.',
+      'Dacă ați legat copilul de clasa lui de la școală, 3 din cele 10 întrebări vin din „🔁 Amestecul săptămânii” al clasei: lecții predate acum o săptămână, acum 3 săptămâni și acum 2 luni, plus cele la care clasa a greșit des. Pe ecran scrie „🔁 Din recapitularea clasei tale”. De la școală vin doar lecțiile, nimic despre alți copii.',
+      'Fără legare de școală, sau când clasa are încă prea puține lecții predate în aplicație, toate întrebările vin din ce a lucrat copilul acasă.',
+    ],
+  },
+  {
     id: 'familie-banuti',
     titlu: 'Ce sunt 💰 bănuții și cum îi câștigă copilul?',
     roluri: ['parinte'],
@@ -688,7 +706,7 @@ export default [
     ],
     note: [
       'Legarea nu se poate anula, de aceea vă cere confirmarea.',
-      'Tot ce a făcut copilul în aplicație rămâne, inclusiv setările alese de dumneavoastră: limita de timp, ora de culcare, microfonul, jocul online, chatul. După legare, în raportul săptămânii apare și ce a făcut la școală (lecțiile de la tablă, steluțele de la învățător).',
+      'Tot ce a făcut copilul în aplicație rămâne, inclusiv setările alese de dumneavoastră: limita de timp, ora de culcare, microfonul, jocul online, chatul. După legare, în raportul săptămânii apare și ce a făcut la școală (lecțiile de la tablă, steluțele de la învățător), iar în „🏆 Marea provocare a săptămânii” 3 din 10 întrebări vin din recapitularea clasei („🔁 Amestecul săptămânii”).',
       'Pentru un copil care nu are încă profil acasă, apăsați **Adaugă-l cu linkul de la învățător**, sub formularul „+ Copil nou”.',
     ],
   },

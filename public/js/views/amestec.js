@@ -16,6 +16,21 @@ const FARA = ['tari-orase', 'spanzuratoarea', 'atelierul-logicii', 'matematica-a
 export const jocuriAmestec = (games) => games.filter((g) => g.family === 'copilarie' && !FARA.includes(g.id));
 const IMPLICIT = 'escape-classroom'; // joc cu toată clasa
 const CHEIE_JOC = 'jocuri:amestec-joc';
+// jocul pornit din amestec începe „Fără grabă” (durata 0, fără ceas): un semn de o singură dată, pentru clasa, jocul și ziua
+// asta; pagina jocului îl consumă la pornire. Alegerea obișnuită a duratei (jocuri:durata) rămâne neatinsă.
+const CHEIE_FARA_GRABA = 'jocuri:amestec-fara-graba';
+const ziRo = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(new Date());
+
+/** Pagina jocului, la pornire: a venit din amestec (aceeași clasă, același joc, azi)? Semnul se șterge după citire. */
+export function faraGrabaAmestec(clasaId, jocId) {
+  let x = null;
+  try {
+    x = JSON.parse(localStorage.getItem(CHEIE_FARA_GRABA) || 'null');
+  } catch {}
+  if (!x) return false;
+  localStorage.removeItem(CHEIE_FARA_GRABA);
+  return x.clasa === clasaId && x.joc === jocId && x.zi === ziRo();
+}
 
 const SURSA = {
   predata: 'lecție predată la clasă',
@@ -90,6 +105,7 @@ export async function amestecFereastra(c, games) {
       ),
     );
     localStorage.setItem(CHEIE_JOC, joc.id);
+    localStorage.setItem(CHEIE_FARA_GRABA, JSON.stringify({ clasa: c.id, joc: joc.id, zi: ziRo() }));
     m.close();
     go(`/clasa/${c.id}/joaca/${joc.id}`);
   };
@@ -126,6 +142,7 @@ export async function amestecFereastra(c, games) {
           )),
       h('div', { class: 'field' }, h('span', {}, 'Cu ce joc?'), jocuriBox),
       h('p', { class: 'muted small' }, 'Pe pagina jocului alegeți nivelul și cine e prezent; lecțiile amestecului sunt deja bifate și le puteți schimba.'),
+      h('p', { class: 'muted small amestec-fara-graba' }, '🔁 Jocul pornește „Fără grabă”, fără ceas: recapitularea nu e o cursă. Pe ecranul jocului puteți alege totuși o durată, doar pentru jocul acesta.'),
     ),
     actions: [h('button', { class: 'btn', onclick: () => m.close() }, 'Renunță'), h('button', { class: 'btn btn-accent', onclick: pornire }, '▶ Mai departe')],
   });

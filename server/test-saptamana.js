@@ -8,11 +8,15 @@
 //    (un trofeu diferit în fiecare săptămână, pus în „Vitrina cu trofee”); o încercare mai bună dă diferența;
 //  - după 1, 3, 6, 10 și 15 săptămâni câștigate primește un obiect de campion pentru avatar (nu se cumpără).
 //  Săptămânile câștigate se adună și nu scad niciodată (fără „serie” care se poate pierde).
+//  🔁 Copilul legat de o clasă din școală: cam o treime din întrebări (3 din 10) vin din lecțiile „Amestecului săptămânii”
+//  al clasei (server/amestec.js: lecțiile de acum 1, 3 și 8 săptămâni + cele grele). Doar lecțiile ajung aici, fără nume
+//  de copii sau date ale învățătorului; fără clasă sau cu amestecul în rezervă („Amestec din materii”), testul e ca înainte.
 const crypto = require('node:crypto');
 const { one, all, run, db } = require('./db');
 const { HttpError } = require('./auth');
 
 const N = 10;
+const DIN_AMESTEC = 3; // întrebări din amestecul clasei (cam o treime)
 const INCERCARI = 2;
 const ZI_DESCHIS = 4; // vineri (luni = 0)
 const MEDALII = [
@@ -109,8 +113,27 @@ function intrebareDin(C, id, r, vazute) {
   return null;
 }
 
-/** Cele 10 întrebări: întâi din săptămâna asta, apoi din ultimele 4 săptămâni, apoi din materia clasei. */
-function alcatuieste(s, luni) {
+/**
+ * Lecțiile amestecului clasei copilului (doar id-urile), sau [] dacă nu e legat de o clasă din școală ori dacă amestecul
+ * e în rezervă (istoric prea subțire). Nimic altceva din amestec (procente, surse, numele clasei) nu iese de aici.
+ */
+async function lectiiAmestec(s) {
+  const cls = F().clasaCopilului(s);
+  if (!cls || cls.grade == null) return [];
+  let a;
+  try {
+    a = await require('./amestec').alcatuieste(cls);
+  } catch {
+    return [];
+  }
+  return a.rezerva ? [] : a.lectii.map((l) => l.id);
+}
+
+/**
+ * Cele 10 întrebări: întâi (dacă e cazul) 3 din amestecul clasei, apoi din săptămâna asta, apoi din ultimele
+ * 4 săptămâni, apoi din materia clasei.
+ */
+function alcatuieste(s, luni, amestec = []) {
   const { rng, amesteca } = require('./concurs');
   const r = rng(crypto.randomInt(1, 2 ** 31));
   const C = require('./catalog').catalog();
@@ -127,7 +150,13 @@ function alcatuieste(s, luni) {
       if (q) out.push(q);
     }
   };
-  ture(acum, vechi.length ? 8 : N);
+  // amestecul clasei: câte o întrebare din 3 lecții diferite, alese la întâmplare din cele ~14 (altele la a doua încercare)
+  for (const id of amesteca(amestec, r)) {
+    if (out.length >= DIN_AMESTEC) break;
+    const q = intrebareDin(C, id, r, vazute);
+    if (q) out.push({ ...q, amestec: true });
+  }
+  ture(acum, vechi.length ? N - 2 : N);
   ture(vechi, N);
   ture(acum, N);
   if (out.length < N) {
@@ -136,7 +165,8 @@ function alcatuieste(s, luni) {
       if (!vazute.has(cheie)) vazute.add(cheie), out.push(q);
     }
   }
-  return { intrebari: amesteca(out, r).slice(0, N), dinSaptamana: acum.length };
+  const intrebari = amesteca(out, r).slice(0, N);
+  return { intrebari, dinSaptamana: acum.length, dinAmestec: intrebari.filter((q) => q.amestec).length };
 }
 
 /** Ce vede copilul pe ecranul de acasă. */
@@ -177,13 +207,14 @@ function obiectCampion(id) {
 }
 
 /** Începe o încercare (una începută și nerăspunsă se înlocuiește). */
-function porneste(s) {
+async function porneste(s) {
   const st = stare(s);
   if (!st.deschis) throw new HttpError(403, `Provocarea se deschide vineri sau după ${st.tinta} zile de învățat în săptămâna asta.`);
   if (!st.poate) throw new HttpError(429, st.medalie?.id === 'aur' ? 'Ai deja aurul săptămânii! 🥇' : 'Ai folosit încercările săptămânii. Ne vedem săptămâna viitoare!');
   const luni = F().luniDin(F().ziRo());
+  const amestec = await lectiiAmestec(s);
   run('DELETE FROM test_saptamana WHERE student_id = ? AND saptamana = ? AND corecte IS NULL', s.id, luni);
-  const { intrebari, dinSaptamana } = alcatuieste(s, luni);
+  const { intrebari, dinSaptamana, dinAmestec } = alcatuieste(s, luni, amestec);
   if (intrebari.length < 5) throw new HttpError(503, 'Nu am găsit destule întrebări acum. Încearcă puțin mai târziu.');
   const { lastInsertRowid } = run('INSERT INTO test_saptamana (student_id, saptamana, intrebari) VALUES (?, ?, ?)', s.id, luni, JSON.stringify(intrebari));
   return {
@@ -191,9 +222,10 @@ function porneste(s) {
     incercarea: st.incercari + 1,
     max_incercari: INCERCARI,
     din_saptamana: dinSaptamana,
+    din_amestec: dinAmestec,
     trofeu: st.trofeu,
     medalii: MEDALII,
-    intrebari: intrebari.map((q) => ({ prompt: q.prompt, rostit: q.rostit || undefined, visual: q.visual, choices: q.choices, materie: q.materie, titlu: q.titlu })),
+    intrebari: intrebari.map((q) => ({ prompt: q.prompt, rostit: q.rostit || undefined, visual: q.visual, choices: q.choices, materie: q.materie, titlu: q.titlu, amestec: q.amestec || undefined })),
   };
 }
 
@@ -277,4 +309,4 @@ function pentruParinte(studentId, cate = 6) {
   ).map((r) => ({ ...r, medalie: r.medalie ? dupaId(r.medalie) : null, total: N }));
 }
 
-module.exports = { N, INCERCARI, MEDALII, CAMPION, TROFEE, nrTrofeu, medalia, stare, porneste, raspunde, vitrina, pentruParinte, lectiiLucrate, intrebareDin };
+module.exports = { N, DIN_AMESTEC, INCERCARI, MEDALII, CAMPION, TROFEE, nrTrofeu, medalia, stare, porneste, raspunde, vitrina, pentruParinte, lectiiLucrate, intrebareDin, lectiiAmestec, alcatuieste };
