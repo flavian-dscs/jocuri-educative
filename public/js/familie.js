@@ -948,14 +948,15 @@ async function comunitate(c, tab = 'record') {
     const prov = d.provocari.map((p) => {
       const cu = p.cu?.first_name || 'prietenul tău';
       if (p.stare === 'propusa' && !p.eu_am_provocat)
-        return h('div', { class: 'f-provocare' }, h('b', {}, `⚔️ ${cu} te provoacă!`), h('span', { class: 'f-mic' }, 'Cine termină mai multe lecții până duminică seara?'),
+        return h('div', { class: 'f-provocare' }, h('b', {}, `🤝 ${cu} te invită la un țel comun!`), h('span', { class: 'f-mic' }, `Împreună, ${p.tinta} lecții până duminică seara. Fiecare lecție a voastră se adună.`),
           h('div', { class: 'f-rand-btn' },
-            h('button', { class: 'f-btn', onclick: () => api(`/copii/${c.id}/marea-provocare/${p.id}`, { accepta: true }).then(() => comunitate(c, 'prieteni'), greseala) }, 'Accept!'),
-            h('button', { class: 'f-btn alb', onclick: () => api(`/copii/${c.id}/marea-provocare/${p.id}`, { accepta: false }).then(() => comunitate(c, 'prieteni'), greseala) }, 'Altă dată')));
-      if (p.stare === 'propusa') return h('div', { class: 'f-provocare' }, h('b', {}, `⚔️ L-ai provocat pe ${cu}`), h('span', { class: 'f-mic' }, 'Așteptăm să accepte.'));
+            h('button', { class: 'f-btn', onclick: () => api(`/copii/${c.id}/provocare/${p.id}`, { accepta: true }).then(() => comunitate(c, 'prieteni'), greseala) }, 'Accept!'),
+            h('button', { class: 'f-btn alb', onclick: () => api(`/copii/${c.id}/provocare/${p.id}`, { accepta: false }).then(() => comunitate(c, 'prieteni'), greseala) }, 'Altă dată')));
+      if (p.stare === 'propusa') return h('div', { class: 'f-provocare' }, h('b', {}, `🤝 L-ai invitat pe ${cu} la un țel comun`), h('span', { class: 'f-mic' }, 'Așteptăm să accepte.'));
+      const bara = h('div', { class: 'f-tel-bara', role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': String(p.tinta), 'aria-valuenow': String(p.impreuna) }, h('i', { style: `width:${Math.round((100 * p.impreuna) / p.tinta)}%` }));
       if (p.stare === 'acceptata')
-        return h('div', { class: 'f-provocare activa' }, h('b', {}, `⚔️ Provocare cu ${cu}`), h('div', { class: 'f-scor' }, h('span', {}, 'Tu', h('b', {}, p.eu)), h('span', {}, 'vs'), h('span', {}, cu, h('b', {}, p.el))), h('span', { class: 'f-mic' }, 'lecții terminate săptămâna aceasta'));
-      return h('div', { class: 'f-provocare' }, h('b', {}, p.castigat === true ? `🏆 Ai câștigat provocarea cu ${cu}!` : p.castigat === 'egal' ? `🤝 Egalitate cu ${cu}` : `⚔️ ${cu} a câștigat provocarea`), h('span', { class: 'f-mic' }, 'săptămâna trecută'));
+        return h('div', { class: 'f-provocare activa' }, h('b', {}, `🤝 Țelul comun cu ${cu}`), bara, h('span', { class: 'f-mic' }, p.atins ? `Gata! Împreună ați făcut ${p.tinta} lecții. 🎉` : `Împreună: ${p.impreuna} din ${p.tinta} lecții săptămâna aceasta`));
+      return h('div', { class: 'f-provocare' }, h('b', {}, p.atins ? `🤝 Ați atins țelul împreună cu ${cu}!` : `🤝 Țelul comun cu ${cu}: ${p.impreuna} din ${p.tinta} lecții`), h('span', { class: 'f-mic' }, p.atins ? 'săptămâna trecută · bravo amândurora!' : 'săptămâna trecută · data viitoare încercați din nou'));
     });
     const duelCu = new Map(du.prieteni.map((x) => [x.id, x]));
     const dueluri = du.dueluri.map((x) => {
@@ -985,12 +986,12 @@ async function comunitate(c, tab = 'record') {
             : h('div', { class: 'f-reactii' }, Object.entries(d.reactii).map(([tip, text]) => h('button', { title: text, onclick: () => api(`/copii/${c.id}/reactie`, { spre: x.id, tip }).then(() => comunitate(c, 'prieteni'), greseala) }, text.split(' ')[0])))),
         dx ? h('button', { class: 'f-btn duel', title: `Duel cu ${x.first_name}: live sau pe rând, tu alegi domeniul`, onclick: () => duelAlege(c, x, dx) }, '⚔️ Duel', dx.scor.jucate ? h('small', {}, ` ${dx.scor.eu}–${dx.scor.el}`) : null) : null,
         h('button', { class: 'btn-mic', title: `Chat cu ${x.first_name}`, onclick: () => chat(c, x) }, '💬', x.mesaje_noi ? h('b', { class: 'f-nr' }, x.mesaje_noi) : null),
-        activa ? null : h('button', { class: `btn-mic ${d.premium ? '' : 'blocat'}`, title: d.premium ? 'Provocarea săptămânii: cine termină mai multe lecții până duminică' : 'Provocările nu sunt deschise încă', onclick: () => (d.premium ? api(`/copii/${c.id}/marea-provocare`, { spre: x.id }).then(() => comunitate(c, 'prieteni'), greseala) : mesaj.replaceChildren(h('div', { class: 'f-ok galben' }, '⭐ Provocările nu sunt deschise încă.'))) }, d.premium ? '📚' : '📚⭐'));
+        activa ? null : h('button', { class: `btn-mic ${d.premium ? '' : 'blocat'}`, title: d.premium ? 'Țelul comun al săptămânii: împreună, 10 lecții până duminică' : 'Provocările nu sunt deschise încă', onclick: () => (d.premium ? api(`/copii/${c.id}/provocare`, { spre: x.id }).then(() => comunitate(c, 'prieteni'), greseala) : mesaj.replaceChildren(h('div', { class: 'f-ok galben' }, '⭐ Provocările nu sunt deschise încă.'))) }, d.premium ? '📚' : '📚⭐'));
     });
     return [
       d.primite.length ? h('div', { class: 'f-primite' }, h('h3', { class: 'f-h3' }, '💌 De la prieteni'), d.primite.slice(0, 6).map((r) => h('div', { class: `f-reactie ${r.noua ? 'noua' : ''}` }, mic(r.de_la, 30), h('span', {}, h('b', {}, r.de_la.first_name), ` ți-a trimis: ${r.text}`)))) : null,
       dueluri.length ? [h('h3', { class: 'f-h3' }, '⚔️ Dueluri'), ...dueluri] : null,
-      prov.length ? [h('h3', { class: 'f-h3' }, '📚 Provocarea săptămânii (lecții)'), ...prov] : null,
+      prov.length ? [h('h3', { class: 'f-h3' }, '📚 Țelul comun al săptămânii (lecții)'), ...prov] : null,
       h('h3', { class: 'f-h3' }, `👫 Prietenii tăi (${d.prieteni.length})`),
       lista.length ? lista : h('p', { class: 'f-mic' }, 'Încă nu ai prieteni aici. Roagă-ți părintele să-ți adauge prieteni din zona părintelui.'),
       h('p', { class: 'f-mic f-centru' }, 'Codul tău de prieten: ', h('b', {}, d.cod), '. Părinții îl folosesc ca să vă facă prieteni.'),
@@ -2014,7 +2015,7 @@ const comparatiePlanuri = () => [
   ['📝 Fișe de lucru', 'Una pe săptămână', 'Toate, pe tabletă sau tipărite'],
   ['📝 Antrenament pentru Evaluarea Națională (a II-a, a IV-a)', 'Primul test din fiecare probă', 'Toate testele (4 pe probă)'],
   ['💬 Chat cu prietenii aprobați', '—', 'Între 8:00 și 20:00, cu filtru'],
-  ['⚔️ Provocarea săptămânii cu prietenii', '—', '✓'],
+  ['🤝 Țelul comun al săptămânii cu un prieten', '—', '✓'],
   ['🏆 Concursul', 'O încercare pe zi', 'Două pe zi și seturi de antrenament'],
   ['🎮 Bănuți din întrebările jocurilor', 'Până la 10 pe zi', 'Până la 30 pe zi'],
   ['⛏️ Mina din Lumea Cuburilor', '15 răspunsuri cu cuburi pe zi', '80 pe zi'],

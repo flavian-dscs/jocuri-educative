@@ -677,6 +677,11 @@ Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.
   propoziției, cu propoziții și mai lungi și indiciul „literă mare la început, punct la sfârșit”; întrebarea bonus de la Ghicește
   cuvântul (+1 punct) rămâne așa; Quiz Arena își păstrează bonusul de viteză (e un duel, nu joc cu toată clasa).
 
+- [x] **📚 Provocarea săptămânii devine țel comun** (Flavian, 29.12: „Da”): doi prieteni adună împreună 10 lecții până
+  duminică; o singură bară, fără „Tu 3 – 2”, fără câștigător; la țintă, insigna „🤝 Țelul atins împreună cu …” pentru
+  amândoi. Reparat și butonul 📚, care trimitea cererea la Marea provocare în loc de provocarea cu prietenul (v139).
+- [ ] **De hotărât (Flavian)**: „🏆 Clasament” de pe pagina clasei, la școală (primii 10 elevi după XP): îl scoatem ca pe Ligă?
+
 ### A2. 🎓 Kituri de club pe săptămâni (v139)
 - [x] Secțiunea **🎓 Cluburi** în portalul after-school-ului (doar administratorul și animatorii; recepția, contabilitatea și
   alt after-school: 403). Un kit se pornește pentru o grupă, pentru copii aleși din grupele animatorului sau (administratorul)

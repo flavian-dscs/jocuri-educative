@@ -297,6 +297,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   Ghicește cuvântul; merge și acasă (articolele `clasa-formate-intrebari`, `familie-jocurile-clasei`). La propoziții:
   și propoziții mai lungi (până la 12 cuvinte la clasa a IV-a), cu indiciul „💡 Începe cu cuvântul cu literă mare. Termină
   cu cuvântul cu punct.”
+- **🤝 Țelul comun al săptămânii** (acasă, Premium) în locul provocării „cine face mai multe lecții”: doi prieteni adună
+  împreună 10 lecții până duminică, într-o singură bară, fără cifrele fiecăruia și fără câștigător; la țintă, amândoi primesc
+  insigna „🤝 Țelul atins împreună cu …” (articolul `familie-prieteni`). Reparat: butonul 📚 trimitea invitația greșit.
 - **🎓 Cluburi** (A2, after-school): kituri de club pe săptămâni, pornite de administrator sau de animator pentru o grupă,
   pentru copii aleși sau pentru copiii unui opțional (**▶ Pornește clubul**). ♟️ *Clubul de șah* are 8 ședințe complete
   (tabla și turnul, nebunul și regina, regele și calul, Războiul pionilor, toate piesele, șahul, matul într-o mutare,

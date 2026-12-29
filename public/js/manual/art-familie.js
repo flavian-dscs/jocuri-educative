@@ -376,7 +376,7 @@ export default [
     titlu: 'Cum aprob prietenii copilului?',
     roluri: ['parinte'],
     pagini: [],
-    cuvinte: 'prieteni cerere prietenie aprob cod prieten colegi de clasa chat reactii siguranta liga clasament recordul meu au jucat saptamana asta',
+    cuvinte: 'prieteni cerere prietenie aprob cod prieten colegi de clasa chat reactii siguranta liga clasament recordul meu au jucat saptamana asta provocarea saptamanii tel comun impreuna 10 lectii',
     pasi: [
       'În **👪 Zona părintelui**, coborâți la cardul **👫 Prietenii copiilor**.',
       'La „🔔 Vor să fie prieteni cu …”, apăsați **✓ Aprob** (sau **Nu**).',
@@ -389,6 +389,7 @@ export default [
       'Prietenii își văd doar prenumele, avatarul și nivelul și își trimit reacții gata scrise (👏 🔥 💪 ⭐). Nu văd câte lecții sau câte puncte (XP) a făcut celălalt săptămâna asta.',
       'Pe ecranul copilului, butonul 👫 deschide **🏅 Recordul meu**: recordul lui (cea mai bună săptămână), ce au reușit împreună cu prietenii și **👋 Prietenii care au jucat săptămâna asta**, doar cu numele, în ordine alfabetică, fără cifre.',
       'Nu mai există „🏆 Liga săptămânii”: niciun clasament, niciun loc și nicio comparație pe puncte între copii. Comutatorul ligii a dispărut din ⚙️ Setări.',
+      'Cu Premium, copilul poate invita un prieten la **🤝 Țelul comun al săptămânii** (butonul 📚 de lângă prieten): împreună, 10 lecții până duminică seara. Prietenul acceptă (și fără Premium). Lecțiile amândurora se adună într-o singură bară; nimeni nu vede câte a făcut celălalt și nu există câștigător. Dacă ajung la 10, amândoi primesc insigna „🤝 Țelul atins împreună cu …”.',
       'Chatul dintre prieteni îl porniți sau îl opriți din cardul **💬 Chatul copiilor**, de dedesubt (cu Premium, între 8:00 și 20:00, cu filtru). La pregătitoare și în clasa I, copiii trimit doar fraze gata făcute și emoji; de la clasa a II-a pot scrie și mesaje scurte, de cel mult 200 de caractere, filtrate.',
     ],
   },

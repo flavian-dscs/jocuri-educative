@@ -26,6 +26,8 @@ require('./db').db.exec(`CREATE TABLE IF NOT EXISTS sapt_copil (
 if (saptNou) run('INSERT OR IGNORE INTO sapt_copil (student_id, saptamana, xp, lectii) SELECT student_id, saptamana, xp, lectii FROM liga_membri WHERE student_id IN (SELECT id FROM students)');
 
 const TINTA_PRIETENI = 3; // obiectivul comun: 3 lecții pe săptămână pentru fiecare copil din grup
+// 📚 provocarea săptămânii între doi prieteni (Premium) e un țel comun: împreună, atâtea lecții până duminică (fără câștigător)
+const TINTA_PROVOCARE = 10;
 const REACTII = {
   bravo: '👏 Bravo!',
   serie: '🔥 Ești în formă!', // fără cifre: prietenii nu văd seria/zilele celuilalt
@@ -165,14 +167,12 @@ function incheie() {
         run("UPDATE provocari SET stare = 'refuzata' WHERE id = ?", p.id);
         continue;
       }
-      const a = lectiiSapt(p.din, p.saptamana).lectii;
-      const b = lectiiSapt(p.spre, p.saptamana).lectii;
-      const castigator = a === b ? null : a > b ? p.din : p.spre;
-      run("UPDATE provocari SET stare = 'incheiata', castigator = ? WHERE id = ?", castigator, p.id);
-      if (castigator) {
-        const alt = elev(castigator === p.din ? p.spre : p.din);
-        run('INSERT INTO insigne (student_id, cod, titlu) VALUES (?, ?, ?)', castigator, 'provocare', `⚔️ A câștigat provocarea cu ${alt?.first_name || 'un prieten'}`);
-      }
+      // țelul comun: lecțiile celor doi se adună; dacă au ajuns la țintă, amândoi primesc insigna (nimeni nu „câștigă”)
+      const impreuna = lectiiSapt(p.din, p.saptamana).lectii + lectiiSapt(p.spre, p.saptamana).lectii;
+      run("UPDATE provocari SET stare = 'incheiata', castigator = NULL WHERE id = ?", p.id);
+      if (impreuna >= TINTA_PROVOCARE)
+        for (const [eu, el] of [[p.din, p.spre], [p.spre, p.din]])
+          run('INSERT INTO insigne (student_id, cod, titlu) VALUES (?, ?, ?)', eu, 'tel-comun', `🤝 Țelul atins împreună cu ${elev(el)?.first_name || 'un prieten'}`);
     }
   });
   return provocari.length;
@@ -223,15 +223,17 @@ function pentruCopil(s, { premium }) {
     F().plusZile(sapt, -7),
   ).map((p) => {
     const alt = elev(p.din === s.id ? p.spre : p.din);
+    // doar suma celor doi, nu cifrele fiecăruia: nu ne comparăm
+    const impreuna = lectiiSapt(p.din, p.saptamana).lectii + lectiiSapt(p.spre, p.saptamana).lectii;
     return {
       id: p.id,
       eu_am_provocat: p.din === s.id,
       stare: p.stare,
       saptamana: p.saptamana,
       cu: alt ? public_(alt) : null,
-      eu: p.saptamana === sapt ? lectiiSapt(s.id).lectii : null,
-      el: p.saptamana === sapt && alt ? lectiiSapt(alt.id).lectii : null,
-      castigat: p.stare === 'incheiata' ? (p.castigator == null ? 'egal' : p.castigator === s.id) : null,
+      impreuna: Math.min(impreuna, TINTA_PROVOCARE),
+      tinta: TINTA_PROVOCARE,
+      atins: impreuna >= TINTA_PROVOCARE,
     };
   });
   return {
@@ -293,4 +295,4 @@ function muta(dinId, spreId) {
   run('UPDATE students SET cod_prieten = COALESCE(cod_prieten, ?) WHERE id = ?', d?.cod_prieten || null, spreId);
 }
 
-module.exports = { public_, prieteniDe: prieteni, REACTII, TINTA_PRIETENI, lectiiSapt, codPrieten, cerere, pentruParinte, cereriNoi, raspunde, sterge, reactie, adaugaXp, incheie, provoaca, raspundeProvocare, pentruCopil, nevazute, suntPrieteni, muta, saptamana };
+module.exports = { public_, prieteniDe: prieteni, REACTII, TINTA_PRIETENI, TINTA_PROVOCARE, lectiiSapt, codPrieten, cerere, pentruParinte, cereriNoi, raspunde, sterge, reactie, adaugaXp, incheie, provoaca, raspundeProvocare, pentruCopil, nevazute, suntPrieteni, muta, saptamana };

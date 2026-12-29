@@ -138,16 +138,28 @@ test('prieteni, reacții, recordul, cine a jucat și provocări', async () => {
     assert.equal(pv.stare, 'propusa');
     assert.equal((await tata('POST', `/copii/${dan.id}/provocare/${pv.id}`, { accepta: true })).status, 200, 'Dan acceptă și fără Premium');
 
-    // săptămâna se încheie: Ana (mai multe lecții) câștigă provocarea; fără ligă, fără insigne de loc
+    // țelul comun (Flavian, 29.12): se vede doar suma celor doi, fără cifrele fiecăruia și fără câștigător
+    const pa = (await mama('GET', `/copii/${ana.id}/comunitate`)).body.provocari[0];
+    assert.equal(pa.stare, 'acceptata');
+    assert.equal(pa.tinta, C.TINTA_PROVOCARE);
+    assert.ok(typeof pa.impreuna === 'number' && pa.impreuna <= pa.tinta);
+    for (const k of ['eu', 'el', 'castigat']) assert.equal(pa[k], undefined, `fără ${k}`);
+    // țelul atins împreună: lecțiile se adună (oricine le-a făcut)
+    run('INSERT INTO sapt_copil (student_id, saptamana, xp, lectii) VALUES (?, ?, 0, ?) ON CONFLICT (student_id, saptamana) DO UPDATE SET lectii = lectii + excluded.lectii', dan.id, C.saptamana(), C.TINTA_PROVOCARE);
+    assert.equal((await mama('GET', `/copii/${ana.id}/comunitate`)).body.provocari[0].atins, true);
+
+    // săptămâna se încheie: amândoi primesc insigna țelului comun; fără ligă, fără insigne de loc
     zi('2027-01-11');
     d = (await mama('GET', `/copii/${ana.id}/comunitate`)).body;
     assert.equal(d.liga, undefined);
     assert.ok(!d.insigne.some((i) => i.cod === 'liga-1'));
-    assert.ok(d.insigne.some((i) => i.cod === 'provocare'));
-    assert.equal(d.provocari[0].castigat, true);
+    assert.ok(d.insigne.some((i) => i.cod === 'tel-comun' && /împreună cu Dan/.test(i.titlu)), JSON.stringify(d.insigne));
+    assert.ok(!d.insigne.some((i) => i.cod === 'provocare'), 'nicio insignă „a câștigat”');
+    assert.equal(d.provocari[0].atins, true);
     assert.deepEqual(d.au_jucat, [], 'săptămână nouă: lista se golește');
     const ddd = (await tata('GET', `/copii/${dan.id}/comunitate`)).body;
-    assert.equal(ddd.provocari[0].castigat, false);
+    assert.equal(ddd.provocari[0].atins, true);
+    assert.ok(ddd.insigne.some((i) => i.cod === 'tel-comun'), 'și Dan primește insigna');
     // o insignă veche „Locul 1 în Liga …” (de dinainte) nu se mai arată
     run("INSERT INTO insigne (student_id, cod, titlu) VALUES (?, 'liga-1', '🏆 Locul 1 în Liga Bronz')", ana.id);
     assert.ok(!(await mama('GET', `/copii/${ana.id}/comunitate`)).body.insigne.some((i) => i.cod === 'liga-1'));
