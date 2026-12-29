@@ -5,7 +5,17 @@ Cerută de Flavian: ce au aplicațiile din România și din străinătate, ce pu
 [`gradinite.md`](gradinite.md) (16 aplicații), [`after-school.md`](after-school.md), [`jocuri-3-6.md`](jocuri-3-6.md)
 (15 aplicații internaționale, 8 produse românești). Ce nu s-a putut verifica direct e marcat în fișiere.
 
-## Ce reiese, pe scurt
+## 🎮 Nou (29.12.2026): conținutul jocurilor și al activităților
+
+[`continut-jocuri-2027.md`](continut-jocuri-2027.md): cât conținut avem (numărat din cod), cât au alții (20 de aplicații
+internaționale, 10 produse românești), auditul fiecărui joc (școala, grădinița, after-school-ul, acasă 6–10 și 3–6) și o
+listă de 25 de propuneri pe ramuri, cu efortul și cu ce cere voce nouă. Pe scurt: avem de 20 de ori mai multe întrebări
+decât cei mari (212.788), dar într-un singur format; jocurile lungi (Lumea Cuburilor, Orașul, șahul după centura a 5-a)
+au puțin conținut propriu; nu adaptăm dificultatea și nu revenim la lecțiile vechi; sezonul e doar decor. Primele de făcut:
+formatele noi derivate din bancă (perechi, ordonare, sortare, adevărat/nu, dreapta numerelor), poveștile săptămânilor
+14–36 la grădiniță, nivelul potrivit ales singur, amestecul săptămânii și pachetele de sezon (întâi Mărțișorul).
+
+## Ce reiese, pe scurt (28.12.2026)
 
 - **Grădinițe.** Aplicațiile mari (Brightwheel, Famly, Lillio, Storypark, Tapestry; la noi Kinderpedia) sunt bune la
   fotografii, observații pe un cadru de evaluare, sosire–plecare, incidente și înscrieri: acolo suntem în urmă.

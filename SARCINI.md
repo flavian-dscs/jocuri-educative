@@ -490,6 +490,17 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
 - [ ] Zilele de la școală se iau din data înregistrării (UTC); o activitate între 0:00 și 3:00 ora României poate cădea pe ziua de dinainte (rar, după-amiaza nu contează).
 - [ ] Mai multe hărți (Europa, „Drumul poveștilor”), dacă Flavian le vrea.
 
+## 🎮 Conținutul jocurilor: analiza 2027 (Flavian, 29.12.2026)
+Cerut: o analiză nouă (România și internațional) și lista cu ce mai putem îmbunătăți, cu accent pe conținutul jocurilor și
+activităților existente. Gata: `docs/analiza-piata/continut-jocuri-2027.md` (inventarul numărat, 20 de aplicații
+internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ramuri).
+- [ ] Flavian alege ce pornim din cele 25 (propunerea: Ș1 formatele noi din bancă, G1 poveștile săptămânilor 14–36, F1 nivelul
+  potrivit ales singur, Ș2 amestecul săptămânii, Ș4 + G3 pachetele de sezon, întâi Mărțișorul, gata până pe 20 februarie 2027).
+- [ ] **De hotărât (Flavian)**: clasamentul live din finala Concursului național (excepție sau praguri cu diplome);
+  scoaterea clasamentului „🏅 Cei mai rapizi dintre prieteni” de la Traseul cu obstacole (propunerea: da); basmele populare
+  repovestite de noi (da/nu); sărbătorile religioase în pachetele de sezon (pe partea de tradiții, cu varianta fără);
+  ce platformă era „Edus” (căutarea nu a găsit-o); ordinea vocii când vin creditele (propunerea: poveștile de 5–6 ani).
+
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
 Hotărâte de Flavian pe 26.12.2026 (făcute în v134, publicată pe 27.12.2026):
