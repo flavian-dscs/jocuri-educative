@@ -132,6 +132,43 @@ test('60 de provocări pe 6 insule: fiecare are exemplul ei, care trece de regul
   assert.ok(tel.find((p) => p.id === 'iaz').muzeu.nume, 'numele exponatului pleacă la telefon');
 });
 
+// 🧱 Premiile ajung (hotărârea lui Flavian, 29.12.2026: „Da, mărim”): un copil nou care face provocările unei insule
+// în ordine are, înainte de fiecare provocare, cuburile anume (pe fel) cerute de exemplul ei, fără să meargă la Mină.
+// Ce nu se cere de la premii, ci de pe insulă: cuburile naturale (iarbă, pământ, piatră, nisip, apă), pe care copilul
+// le sapă de pe insula lui (are zeci și sute din fiecare), și pătrățelele „#” (orice cub) din plan, pe care le umplem
+// cu pământ săpat. Cuburile puse rămân în construcție (nu le luăm înapoi).
+test('premiile: fiecare insulă, făcută în ordine, se poate construi doar din cuburile de început și din premii', () => {
+  const INSULA = new Set([1, 2, 3, 4, 10]);
+  const b = Lu.genereaza(7);
+  const pe = {};
+  for (let i = Lu.X * Lu.Z; i < b.length; i++) if (b[i]) pe[b[i]] = (pe[b[i]] || 0) + 1;
+  for (const t of INSULA) assert.ok(pe[t] >= 60, `pe insulă sunt destule cuburi de ${Lu.BLOCURI[t][1]}: ${pe[t]}`);
+  const total = (p) => Object.values(p.premiu.cuburi || {}).reduce((a, n) => a + n, 0);
+  for (const ins of P.INSULE) {
+    const inv = { ...Lu.START };
+    const ale = P.PROVOCARI.filter((p) => p.insula === ins.id);
+    for (const p of ale) {
+      // exemplul, cu „#” din pământ săpat; trebuie să treacă tot de reguli
+      const c = R.dinStraturi(p.ex).map(([x, y, z, v, oricare]) => [x, y, z, oricare ? 2 : v]);
+      assert.ok(R.eGata(p.reguli, c), `${p.id}: exemplul cu „#” din pământ trece de reguli`);
+      const trebuie = {};
+      for (const [, , , v] of c) if (!INSULA.has(v)) trebuie[v] = (trebuie[v] || 0) + 1;
+      for (const [t, n] of Object.entries(trebuie)) {
+        assert.ok((inv[t] || 0) >= n, `${ins.id} → ${p.id}: are ${inv[t] || 0} × ${Lu.BLOCURI[t][1]}, îi trebuie ${n}`);
+        inv[t] -= n;
+      }
+      for (const [t, n] of Object.entries(p.premiu.cuburi || {})) inv[t] = (inv[t] || 0) + n;
+    }
+    // provocările de la urmă (mai grele) dau mai multe cuburi decât primele
+    const sum = (l) => l.reduce((a, p) => a + total(p), 0);
+    assert.ok(sum(ale.slice(5)) > sum(ale.slice(0, 5)), `${ins.id}: premiile cresc spre final`);
+    assert.ok(ale.slice(-3).every((p) => total(p) >= 10), `${ins.id}: ultimele 3 dau cel puțin 10 cuburi`);
+  }
+  // insulele grele (III–IV) dau mai mult decât cea de început
+  const pe1 = (id) => P.PROVOCARI.filter((p) => p.insula === id).reduce((a, p) => a + total(p), 0);
+  for (const id of ['arii', 'fractii', 'romania', 'animale']) assert.ok(pe1(id) > pe1('numaram'), id);
+});
+
 test('fără sedile (ş, ţ) în textele noi', () => {
   const fis = ['server/lume-provocari.js', 'server/lume.js', 'public/js/lume-provocari.js', 'public/js/lume-reguli.mjs', 'public/js/manual/art-familie.js'];
   for (const f of fis) assert.doesNotMatch(fs.readFileSync(path.join(__dirname, '..', f), 'utf8'), /[şţŞŢ]/, f);

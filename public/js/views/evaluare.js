@@ -102,7 +102,8 @@ async function teste(c, corp, licenseOk) {
 
 /** Fereastra „Test de unitate nou”. */
 export function testNou(c, u, onDone) {
-  const alese = new Set(u.lectii.map((l) => l.id));
+  // 🗓️ la pachetele de sezon sunt bifate doar cele a căror perioadă a început anul școlar acesta (`bifat: false` = încă nu)
+  const alese = new Set(u.lectii.filter((l) => l.bifat !== false).map((l) => l.id));
   const err = h('div', { class: 'form-error' });
   const titlu = h('input', { class: 'input', value: `Test: ${u.unitate}`.slice(0, 80), maxlength: 80 });
   const count = h('select', { class: 'input' }, [10, 15, 20].map((n) => h('option', { value: n, selected: n === (u.lectii.length > 4 ? 15 : 10) }, `${n} întrebări`)));
@@ -111,10 +112,11 @@ export function testNou(c, u, onDone) {
     h('p', { class: 'muted' }, `${u.materie} · ${u.unitate}. Toți copiii primesc aceleași întrebări, din lecțiile bifate. Nu se închide singur: îl închideți dumneavoastră când au terminat toți.`),
     h('label', { class: 'field' }, h('span', {}, 'Titlul'), titlu),
     h('label', { class: 'field' }, h('span', {}, 'Câte întrebări'), count),
-    h('div', { class: 'stack', style: { gap: '4px' } }, h('b', {}, 'Din lecțiile:'),
+    h('div', { class: 'stack', style: { gap: '4px' } }, h('b', {}, u.sezon ? 'Din pachetele:' : 'Din lecțiile:'),
+      u.sezon ? h('p', { class: 'muted small' }, 'Sunt bifate pachetele a căror perioadă a început în anul școlar de acum. Le puteți bifa și pe celelalte.') : null,
       u.lectii.map((l) => {
-        const cb = h('input', { type: 'checkbox', checked: true, onchange: () => (cb.checked ? alese.add(l.id) : alese.delete(l.id)) });
-        return h('label', { class: 'lectie-opt' }, cb, h('span', {}, l.titlu));
+        const cb = h('input', { type: 'checkbox', checked: alese.has(l.id), onchange: () => (cb.checked ? alese.add(l.id) : alese.delete(l.id)) });
+        return h('label', { class: 'lectie-opt' }, cb, h('span', {}, l.titlu, l.perioada ? h('span', { class: 'muted small' }, ` · ${l.perioada} · ${l.intrebari} întrebări`) : null));
       })),
     h('label', { class: 'lectie-opt' }, arata, h('span', {}, h('b', {}, 'La final, copilul vede ce a greșit'), h('div', { class: 'muted small' }, 'De obicei, la test nu: răspunsurile le discutați împreună, după ce termină toți.'))),
     err);

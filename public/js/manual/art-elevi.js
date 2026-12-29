@@ -486,6 +486,7 @@ export default [
     ],
     note: [
       'Toți copiii primesc aceleași întrebări. Testul nu se închide singur.',
+      'La „Tradiții românești” există și unitatea „🗓️ Pachete de sezon” (Mărțișorul, 1 Decembrie, 1 Iunie…): testul ia întrebări din pachetele bifate. Implicit sunt bifate cele a căror perioadă a început în anul școlar de acum.',
       'Testele deschise apar sus, la **🟢 Teste deschise acum**, cu butonul **Deschide**.',
       'Pentru foile de hârtie, apăsați **✍️ Trec răspunsurile de pe foi** și apăsați litera încercuită de fiecare copil.',
     ],

@@ -887,21 +887,15 @@
   .f-reactii { display: flex; gap: 6px; }
   .f-reactii button { border: 0; background: #f1f3f7; border-radius: 10px; font-size: 1.3rem; padding: 4px 8px; cursor: pointer; }
   .f-trimis { color: #137a48 !important; font-weight: 700; }
-  .f-ligi { display: flex; justify-content: space-between; gap: 6px; margin-bottom: 10px; }
-  .f-liga { flex: 1; display: grid; justify-items: center; padding: 8px 2px; border-radius: 14px; opacity: .45; filter: grayscale(1); }
-  .f-liga span { font-size: 2rem; }
-  .f-liga small { font-weight: 800; font-size: .8rem; }
-  .f-liga.trecuta { opacity: .8; filter: none; }
-  .f-liga.aici { opacity: 1; filter: none; background: #fff7d6; box-shadow: 0 0 0 2px #f5c542 inset; }
+  /* 👋 prietenii care au jucat săptămâna asta: doar numele, fără cifre */
+  .f-au-jucat-lista { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 12px; margin-top: 6px; }
+  .f-au-jucat-nume { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; overflow-wrap: anywhere; }
   .f-clasament { display: grid; gap: 4px; }
   .f-loc { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 12px; }
   .f-loc .nr { width: 28px; text-align: center; font-weight: 900; color: #5b6573; }
   .f-loc .n { flex: 1; font-weight: 700; }
-  .f-loc.sus { background: #f3fbf6; }
   .f-loc.eu { background: #e8f2fe; box-shadow: 0 0 0 2px #4f8df0 inset; }
   .f-zona { text-align: center; font-size: .8rem; font-weight: 900; padding: 4px; border-top: 2px dashed; margin: 4px 0; }
-  .f-zona.sus { color: #1fa463; }
-  .f-zona.jos { color: #e5484d; }
   /* 🗝️ Cufărul cu jocuri */
   .f-joc.cufar { background: linear-gradient(135deg, #a16207, #f59e0b); position: relative; }
   .f-joc.cufar .f-nr { position: absolute; top: 6px; right: 8px; }

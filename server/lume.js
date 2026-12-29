@@ -58,7 +58,7 @@ const EFORT = 1; // cub în plus când răspunzi bine la o întrebare la care gr
 // magazinul de cuburi: 1 bănuț = 3 cuburi obișnuite sau 1 cub de aur / diamant
 const MAGAZIN = { pret: 1, cuburi: 3, pretioase: 1, max_pachete: 10 };
 const MAX_ZI = { gratuit: 15, premium: 80 }; // răspunsuri corecte care aduc cuburi, pe zi
-const START = { 2: 10, 7: 12, 9: 6, 12: 4, 13: 4 };
+const START = { 2: 10, 7: 12, 9: 6, 12: 4, 13: 4, 14: 4 }; // cuburile unui copil nou (cele 3 culori: steagul, fracțiile)
 
 const idx = (x, y, z) => x + z * X + y * X * Z;
 
@@ -515,4 +515,4 @@ function inima(s, altId) {
   return { inimi: one('SELECT inimi FROM lumi WHERE student_id = ?', Number(altId)).inimi, dat_inima: true };
 }
 
-module.exports = { X, Y, Z, BLOCURI, MAX_ZI, PE_RASPUNS, EFORT, MAGAZIN, ORDINE, AUR, DIAMANT, PLAN_NOU, PLAN_BANI_ZI, lumea, inventarDe, cubNr, genereaza, pentruCopil, salveaza, intrebare, raspunde, cumpara, vizita, inima, provocare, comoara, zona, renunta, celuleZona, trimitePlan, unPlan, planuriDe, _asteapta: asteapta, _reluare: reluare };
+module.exports = { X, Y, Z, BLOCURI, START, MAX_ZI, PE_RASPUNS, EFORT, MAGAZIN, ORDINE, AUR, DIAMANT, PLAN_NOU, PLAN_BANI_ZI, lumea, inventarDe, cubNr, genereaza, pentruCopil, salveaza, intrebare, raspunde, cumpara, vizita, inima, provocare, comoara, zona, renunta, celuleZona, trimitePlan, unPlan, planuriDe, _asteapta: asteapta, _reluare: reluare };

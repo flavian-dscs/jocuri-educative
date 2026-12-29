@@ -161,7 +161,7 @@ prof.post('/classes/:id/homework', (req, res) => {
   if (test) {
     const C = require('../catalog').catalog();
     unitate = String(b.unitate || '');
-    const din = C.unitati.get(unitate);
+    const din = C.unitati.get(unitate) || require('../pachete-sezon').lectiiUnitate(unitate); // și 🗓️ pachetele de sezon
     if (!din || !unitate.startsWith(`${grade}|`)) throw new HttpError(400, 'Alegeți o unitate a clasei.');
     lessons.splice(0, lessons.length, ...din.filter((id) => !lessons.length || lessons.includes(id)));
   }

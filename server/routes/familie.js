@@ -864,7 +864,7 @@ router.post('/plan/portal', async (req, res) => {
   res.json({ url });
 });
 
-// ---------- comunitatea: prieteni (aprobați de părinți), reacții, liga, provocări ----------
+// ---------- comunitatea: prieteni (aprobați de părinți), reacții, provocări (fără clasament) ----------
 router.get('/copii/:id/comunitate', (req, res) => {
   const s = copilul(req);
   res.json(C.pentruCopil(s, { premium: F.premiumCopil(s.id) }));

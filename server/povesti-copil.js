@@ -2,7 +2,7 @@
 // Poveștile citite acasă (cititorul de povești din aplicația familiei):
 //  - „cărți” cu întrebări după: steluțe după răspunsuri (3 = toate corecte, 2 = cel puțin două treimi, 1 = măcar unul);
 //    bănuți doar pentru steluțele noi ale unei cărți (o carte dă cel mult 3 × BANUTI_STEA), cel mult BANUTI_ZI pe zi;
-//    XP pentru răspunsurile corecte, ca la lecții (și în liga săptămânii);
+//    XP pentru răspunsurile corecte, ca la lecții (și în săptămâna copilului);
 //  - „noapte”: poveștile de noapte bună, pornite de părinte; doar se țin minte (fără bănuți, fără întrebări).
 // Răspunsurile nu stau pe server (cărțile sunt în aplicație), de aceea răsplata e mică și are plafon pe zi.
 const { one, all, run, db } = require('./db');

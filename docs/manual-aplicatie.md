@@ -318,6 +318,19 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   o poveste, un joc din 🎪 și o construcție din 🧱; cu copilul legat de grădiniță, drumul ia jocurile temei săptămânii.
   La final, ➡️ **Mai departe** duce la pasul următor; în setări, „Drumul de azi”. Articolele `familie-mici-drum` (nou),
   `familie-mici-joaca`, `familie-mici-atelier`, `familie-mici-gradinita`, `familie-mici`.
+- **🏗️ Lumea Cuburilor: premii mai mari pe insulele grele** (F2, hotărârea lui Flavian, 29.12.2026: „Da, mărim”): cuburile
+  primite cresc spre ultimele provocări ale fiecărei insule (până la 20–30) și pe insulele de clasa a III-a – a IV-a. Cine face
+  o insulă în ordine primește la timp cuburile anume de care are nevoie mai departe (lână colorată, trunchiuri, lămpi, flori,
+  uși), fără Mină; iarba, pământul, piatra, nisipul, apa și pătrățelele „orice cub” vin de pe insulă. Bănuții au rămas aceiași;
+  copiii noi încep și cu 4 cuburi albastre. Un test simulează fiecare insulă în ordine (articolul `familie-lume-cuburi`).
+- **🏆 Liga săptămânii a fost scoasă** (hotărârea lui Flavian, 29.12.2026: „Perfect”): nu mai există clasamentul pe XP, locurile,
+  urcarea / coborârea, insignele de loc și comutatorul din ⚙️ Setări. Ecranul copilului (butonul 👫) are **🏅 Recordul meu**:
+  recordul lui, ținta comună cu prietenii și **👋 Prietenii care au jucat săptămâna asta** (doar numele, în ordine alfabetică,
+  fără cifre); lista prietenilor nu mai arată lecțiile săptămânii. Tabelele vechi rămân în baza de date, nefolosite
+  (articolele `familie-prieteni`, `familie-setari-joc`).
+- **📋 Test de unitate din pachetele de sezon** (Ș4, hotărârea lui Flavian, 29.12.2026): la **📋 Teste de unitate**, materia
+  „Tradiții românești” are unitatea „🗓️ Pachete de sezon”; la testul nou sunt bifate pachetele a căror perioadă a început în
+  anul școlar de acum. Testele celorlalte materii nu se schimbă (articolele `clasa-pachete-sezon`, `elevi-test-unitate`).
 
 ### v138 (publicată pe 29.12.2026)
 - **🚶 Tura de azi** la after-school: rundele zilei pe școală și oră, cine merge, bifele pe stradă „✓ L-am luat” / „nu era

@@ -345,7 +345,7 @@ function rasplata(s, corecte, prima, lectie = null) {
   const coins = prima ? XP.banuti : 0;
   const inainte = withProgress(s).level;
   run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', xp, coins, s.id);
-  require('./comunitate').adaugaXp(s, xp); // liga săptămânală
+  require('./comunitate').adaugaXp(s, xp); // săptămâna copilului (recordul lui, ținta comună)
   if (prima) require('./animale').caldura(s); // oul animăluțului se încălzește
   // prima trecere a unei lecții: abțibildul ei din „Albumul meu” (fiecare lecție din drum are abțibildul ei)
   const abtibild = prima && lectie ? require('./album-copil').pentruLectie(s, lectie) : null;

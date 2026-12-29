@@ -261,12 +261,12 @@ export default [
     titlu: 'Cum opresc jocul în direct cu prietenii sau repetarea la microfon?',
     roluri: ['parinte'],
     pagini: [],
-    cuvinte: 'joc in direct live online prieteni oprire microfon repeta dupa mine spune si tu siguranta setari dislexie contrast cronometru liga',
+    cuvinte: 'joc in direct live online prieteni oprire microfon repeta dupa mine spune si tu siguranta setari dislexie contrast cronometru',
     pasi: [
       'În **👪 Zona părintelui**, la copil, apăsați **⚙️ Setări**.',
       'La **🌐 Jocul în direct cu prietenii**, apăsați comutatorul ca să-l opriți: camerele de joc împreună, duelul live și șahul live nu mai pornesc.',
       'La **🎤 Repetarea la microfon**, apăsați comutatorul ca să ascundeți butonul „🎤 Spune și tu” din lecțiile de limbi străine.',
-      'Tot aici găsiți **🐢 Fără cronometru**, **🎯 Nivelul întrebărilor** (vedeți articolul despre nivelul potrivit), **🗝️ Jocurile se deschid treptat**, **🏆 Liga săptămânală** și **👓 Citit și auzit mai ușor** (scris pentru dislexie, contrast mare, voce mai lentă).',
+      'Tot aici găsiți **🐢 Fără cronometru**, **🎯 Nivelul întrebărilor** (vedeți articolul despre nivelul potrivit), **🗝️ Jocurile se deschid treptat** și **👓 Citit și auzit mai ușor** (scris pentru dislexie, contrast mare, voce mai lentă).',
     ],
     note: [
       'Fiecare alegere se salvează imediat („Salvat ✓”) și e doar pentru copilul acela.',
@@ -376,7 +376,7 @@ export default [
     titlu: 'Cum aprob prietenii copilului?',
     roluri: ['parinte'],
     pagini: [],
-    cuvinte: 'prieteni cerere prietenie aprob cod prieten colegi de clasa chat reactii siguranta',
+    cuvinte: 'prieteni cerere prietenie aprob cod prieten colegi de clasa chat reactii siguranta liga clasament recordul meu au jucat saptamana asta',
     pasi: [
       'În **👪 Zona părintelui**, coborâți la cardul **👫 Prietenii copiilor**.',
       'La „🔔 Vor să fie prieteni cu …”, apăsați **✓ Aprob** (sau **Nu**).',
@@ -386,7 +386,9 @@ export default [
     note: [
       'Dacă și colegii de clasă ai copilului folosesc aplicația, apar la „🏫 Colegi de clasă care folosesc aplicația”: apăsați **+ Cerere** lângă coleg.',
       'Copiii devin prieteni doar dacă aprobă ambii părinți. Codul copilului dumneavoastră e scris la **Codul de prieten** (cu **Copiază**).',
-      'Prietenii își văd doar prenumele, avatarul și progresul și își trimit reacții gata scrise (👏 🔥 💪 ⭐).',
+      'Prietenii își văd doar prenumele, avatarul și nivelul și își trimit reacții gata scrise (👏 🔥 💪 ⭐). Nu văd câte lecții sau câte puncte (XP) a făcut celălalt săptămâna asta.',
+      'Pe ecranul copilului, butonul 👫 deschide **🏅 Recordul meu**: recordul lui (cea mai bună săptămână), ce au reușit împreună cu prietenii și **👋 Prietenii care au jucat săptămâna asta**, doar cu numele, în ordine alfabetică, fără cifre.',
+      'Nu mai există „🏆 Liga săptămânii”: niciun clasament, niciun loc și nicio comparație pe puncte între copii. Comutatorul ligii a dispărut din ⚙️ Setări.',
       'Chatul dintre prieteni îl porniți sau îl opriți din cardul **💬 Chatul copiilor**, de dedesubt (cu Premium, între 8:00 și 20:00, cu filtru). La pregătitoare și în clasa I, copiii trimit doar fraze gata făcute și emoji; de la clasa a II-a pot scrie și mesaje scurte, de cel mult 200 de caractere, filtrate.',
     ],
   },
@@ -616,6 +618,8 @@ export default [
       'Casele animalelor și clădirile din România au legătura lor cu 🏛️ Muzeul meu: pe plan scrie în ce sală și la ce exponat găsește copilul mai multe (de exemplu Vulpea roșie, Stupul de albine, Podul lui Apolodor).',
       'Provocările nu au voce: copiii care citesc citesc singuri, iar cei mici se uită la planul desenat și la exemplul 👻 de pe insulă. Dacă vreți, citiți-i dumneavoastră ce scrie pe plan.',
       'Planurile se trimit doar prietenilor aprobați de dumneavoastră, fără text scris (regula și semnul se aleg dintr-o listă). Un copil poate trimite cel mult 10 planuri pe zi; planurile prietenilor aduc câte un bănuț, cel mult 2 pe zi.',
+      'Premiile cresc spre provocările grele: pe insulele grele și la ultimele provocări ale fiecărei insule copilul primește mai multe cuburi (până la 20–30 la final). Cine face o insulă în ordine primește la timp cuburile anume de care are nevoie mai departe (lână colorată, trunchiuri, lămpi, flori, uși), fără să meargă la Mină. Iarba, pământul, piatra, nisipul și apa le sapă de pe insula lui, iar pătrățelele albe din plan („orice cub”) le poate face din ce are. Bănuții de la provocări au rămas aceiași.',
+      'Premiul unei provocări făcute deja nu se dă încă o dată: ce a primit copilul înainte rămâne, iar premiile mai mari vin la provocările pe care nu le-a făcut încă. Copiii noi încep cu câteva cuburi albastre în plus, pentru steag și pentru fracții.',
       'Comoara zilei e una pe zi, ascunsă sub un cub de iarbă, pământ sau nisip. Ce e în cufăr depinde de zi, nu de noroc.',
       'Cuburi speciale: 🤸 trambulina (în Explorează te aruncă sus), 🚪 ușa (se deschide singură când treci pe lângă ea) și 🌸 florile (se pun pe pământ). Le primește din provocări, din Mină sau din magazinul de cuburi.',
       'Animăluțele se plimbă singure; atinse, sar și îl urmează puțin pe copil. Noaptea dorm. Ziua și noaptea se schimbă singure, încet, iar lămpile strălucesc noaptea.',
