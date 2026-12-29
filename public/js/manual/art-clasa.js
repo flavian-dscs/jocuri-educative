@@ -620,7 +620,7 @@ export default [
     cuvinte: 'expeditia clasei harta drum calatorie romania lumea opriri pasi an scolar gamificare cooperare fara clasament tabla proiector provocarea opririi',
     pasi: [
       'În meniul „Clasa mea”, apăsați **„🧭 Expediția clasei”**.',
-      'Alegeți harta împreună cu elevii: „Expediția prin România” (37 de opriri) sau „În jurul lumii” (30 de opriri), apoi **„🗺️ Pornim pe harta aceasta”**.',
+      'Alegeți harta împreună cu elevii: „Expediția prin România” (36 de opriri) sau „În jurul lumii” (29 de opriri), apoi **„🗺️ Pornim pe harta aceasta”**.',
       'Clasa primește pași din ce face deja în aplicație: un joc pe tablă cu clasa, o lecție animată predată la clasă, o zi în care jumătate din clasă a lucrat în aplicație, testul săptămânii terminat de jumătate din clasă.',
       'La fiecare 12 pași clasa ajunge la o oprire nouă: la deschiderea paginii apare sărbătoarea, cu informația locului și provocarea opririi (un cântec, un joc de mișcare, 5 minute de vorbă sau un desen). Faceți provocarea, apoi **„✓ Am făcut provocarea”**.',
       'Pentru tablă sau videoproiector, apăsați **„🖥️ Arată pe ecranul mare”**, apoi **„⛶ Tot ecranul”**. Atingeți o oprire de pe drum ca să vedeți ce ați aflat acolo.',

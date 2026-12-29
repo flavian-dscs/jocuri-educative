@@ -152,7 +152,7 @@ export default [
     cuvinte: 'expeditia grupei harta drum calatorie romania lumea opriri pasi an scolar fara clasament proiector televizor provocarea opririi motivare',
     pasi: [
       'Deschideți grupa și fila **🗺️ Expediția**.',
-      'Alegeți harta împreună cu copiii: „Expediția prin România” (37 de opriri) sau „În jurul lumii” (30 de opriri), apoi **🗺️ Pornim pe harta aceasta**.',
+      'Alegeți harta împreună cu copiii: „Expediția prin România” (36 de opriri) sau „În jurul lumii” (29 de opriri), apoi **🗺️ Pornim pe harta aceasta**.',
       'Grupa primește pași din ce notați deja: prezența grupei, o zi în care cel puțin jumătate dintre copii și-au terminat temele, o rundă din „🎲 După teme”.',
       'La fiecare 12 pași grupa ajunge la o oprire nouă: apare sărbătoarea, cu informația locului și provocarea opririi (un cântec, un joc de mișcare, 5 minute de vorbă sau un desen). Faceți provocarea, apoi **✓ Am făcut provocarea**.',
       'Pentru televizor sau videoproiector, apăsați **🖥️ Arată pe ecranul mare**, apoi **⛶ Tot ecranul**. **🎉 Oprirea la care am ajuns** arată din nou sărbătoarea.',

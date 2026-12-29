@@ -470,7 +470,7 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
   „copilul nu a ajuns încă” (are nevoie de ora obișnuită a fiecărui copil).
 
 ## 🗺️ Expediția grupei (after-school) și a clasei (școala), v138 (29.12.2026)
-- [x] Hărți: „Expediția prin România” (37 de opriri, de la București la Alba Iulia) și „În jurul lumii” (30 de opriri);
+- [x] Hărți: „Expediția prin România” (36 de opriri după plecare, de la București la Alba Iulia) și „În jurul lumii” (30 de opriri);
   desenate din cod (SVG), fiecare oprire cu o informație adevărată și simplă și cu „provocarea opririi” (o activitate fără
   ecran, pentru toată grupa: cântec, joc de mișcare, 5 minute de vorbă, desen). Date: `server/expeditie-harti.js`.
 - [x] Decizie: pașii nu se salvează, se calculează din datele existente (ca mascota). After-school: ziua cu prezența notată
@@ -547,7 +547,7 @@ Rămase (mărunte, nu opresc lansarea):
 - [ ] Datele demo de azi (sosiri 12–13, două plecări la 15:40, bifele turei) sunt scrise pentru toată ziua: o prezentare
   dimineața arată sosiri „din viitor”, iar o plecare notată acum dă „Ora plecării este înaintea sosirii”.
 - [ ] 📒 Sugestia de la învățătoare rămâne la copil și după ce tema la materia ei e notată (nu se vede că a fost folosită).
-- [ ] Expediția: alegerea hărții scrie „37 de opriri” (cu pornirea), iar pe hartă „Oprirea 14 din 36”.
+- [x] Expediția: alegerea hărții scria „37 de opriri” (cu pornirea), iar pe hartă „Oprirea 14 din 36”: acum 36, ca pe hartă.
 - [ ] Zilele libere (25–26 decembrie, 1 decembrie) nu sunt trecute în after-school-ul demo: decembrie are 23 de zile de masă.
 
 ## 🗂️ De discutat ulterior (Flavian: „reține-le și le discutăm când te mai întreb ce mai e de făcut”)
@@ -641,7 +641,7 @@ Rămase (nu opresc publicarea):
   mesaj de vânzare și nu cere nimic părinților, dar Flavian poate hotărî să le schimbe în „🔒”.
 - [ ] La „Cu familia”, în lista fraților apare și copilul de 3–6 ani (de exemplu la Quiz Arena de clasa a II-a). De hotărât dacă
   îl ascundem.
-- [ ] La Expediție, manualul și alegerea hărții spun „37 de opriri” (cu plecarea), iar pe hartă scrie „Oprirea 10 din 36”.
+- [x] La Expediție, manualul și alegerea hărții spuneau „37 de opriri” (cu plecarea), iar pe hartă „Oprirea 10 din 36”: acum peste tot 36 (și 29 la „În jurul lumii”), fără plecare.
 
 ## 📣 Planul de marketing (cerut pe 25 decembrie 2026, pornim pe 11 ianuarie 2027)
 - Documentul: „Planul de marketing sKOOLplay, din 11 ianuarie 2027” (https://claude.ai/artifact/1dVKDieLPKH9TwP7qEJiYA).

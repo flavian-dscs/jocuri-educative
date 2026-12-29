@@ -279,8 +279,8 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - **🚀 Trusa de pornire (grădinița)**: opt pași bifați singuri din datele reale, datele grădiniței și scrisoarea pentru
   părinți, de tipărit (articolul `gradinita-pornire`).
 - **🗺️ Expediția grupei** (after-school, fila **🗺️ Expediția**) și **🧭 Expediția clasei** (școala, în meniul „Clasa mea”):
-  o călătorie pe hartă a întregii grupe sau clase, pe tot anul școlar: „Expediția prin România” (37 de opriri) sau
-  „În jurul lumii” (30 de opriri). Pașii vin din ce se face deja în aplicație (after-school: prezența, temele terminate de
+  o călătorie pe hartă a întregii grupe sau clase, pe tot anul școlar: „Expediția prin România” (36 de opriri) sau
+  „În jurul lumii” (29 de opriri). Pașii vin din ce se face deja în aplicație (after-school: prezența, temele terminate de
   cel puțin jumătate din grupă, o rundă din „🎲 După teme”; școala: un joc pe tablă, o lecție predată, o zi în care
   jumătate din clasă a lucrat, testul săptămânii), cel mult 3 pe zi, plus cel mult 2 pași pe zi adăugați de mână, cu motiv
   și fără numele copiilor. La fiecare 12 pași, o oprire nouă: sărbătoarea pe ecranul mare, cu o informație adevărată despre

@@ -149,7 +149,7 @@ function alegerea(t) {
   return r;
 }
 
-const listaHarti = () => HARTI.map((x) => ({ id: x.id, nume: x.nume, emoji: x.emoji, descriere: x.descriere, opriri: x.opriri.length }));
+const listaHarti = () => HARTI.map((x) => ({ id: x.id, nume: x.nume, emoji: x.emoji, descriere: x.descriere, opriri: x.opriri.length - 1 })); // opririle de după plecare (ca pe hartă: „Oprirea 10 din 36”)
 // textele provocărilor sunt scrise pentru grupă; la școală, aceleași cuvinte cu „clasa”
 const LA_CLASA = { grupa: 'clasa', grupei: 'clasei', grupă: 'clasă', grupe: 'clase', Grupa: 'Clasa' };
 const pentruClasa = (s) => s.replace(/\b(grupa|grupei|grupă|grupe|Grupa)(?![a-zăâîșț])/g, (w) => LA_CLASA[w]);
