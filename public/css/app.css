@@ -528,6 +528,7 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .ceas-inel.gata { animation: ceas-gata .5s ease-in-out 6 alternate; }
 @keyframes ceas-gata { to { transform: scale(1.05); filter: brightness(1.2); } }
 .ceas-butoane, .ceas-presetari { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; align-items: center; }
+.ceas-presetari .btn { min-height: 44px; } /* ținte de deget pe telefon (testarea v139, A-09) */
 .ceas-form { display: flex; gap: 6px; }
 .ceas-alt { width: 80px; padding: 8px; border-radius: 10px; border: 1px solid var(--line); font: inherit; }
 /* semafor */

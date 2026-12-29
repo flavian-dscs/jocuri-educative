@@ -247,6 +247,15 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   - **Grădinița**: în meniu, „Piese de construit”, fișele pe grupe, „🖨️ Tipărește fișa” și „📽️ Pe tablă, pas cu pas” pentru proiector; la 3–4 ani doar piese mari. Articol: gradinita-piese.
   - **After-school**: aceeași pagină, pe clase (CP–IV), și clubul nou „🔧 Atelierul de construit” (8 ședințe, cu expoziția pentru familii la final). Articole: after-school-piese, after-school-cluburi.
   - **Școala**: în meniul clasei, la „Pe tablă”, „🔧 Piese de construit” (/clasa/:id/piese): fișele clasei și ale clasei de dinainte, de tipărit sau pe tablă, pas cu pas. Fără note, nu se salvează nimic despre elevi. Articol: clasa-piese.
+- 🧑‍🏫 Școala la tablă (testerul A, 15 probleme, 1 majoră; conținutul religios din jocuri e de hotărât de Flavian):
+  - „Adevărat sau nu?”: răspunsul propus nu se mai lipește de cuvântul dinainte („se numește portofoliu”, nu „se numeșteportofoliu”);
+  - „Dreapta numerelor”: „✔ Gata” se activează și când copilul atinge chiar capătul din stânga;
+  - „Scrie răspunsul”: nu mai primește întrebările cu mai multe răspunsuri bune (emoții, „Cum se simte”, opuse);
+  - „Unește perechile”: după o greșeală apare întâi „Ai avut o greșeală”, apoi explicația;
+  - „Câte silabe are cuvântul…”: cuvântul se scrie întreg, nu deja despărțit;
+  - „Scriem”: textul de sus nu mai spune „litera mare” și la literele mici;
+  - clasamentul clasei: un dublu clic trimite o singură cerere, iar mesajul spune că îl pot porni sau opri învățătorul și directorul;
+  - butoanele cronometrului de la „Unelte” au 44 px, pentru deget.
 - 🏡 Grădinița privată (testerul H, 19 probleme, niciuna blocantă; toate cele 17 calcule de bani corecte):
   - un clic dublu nu mai trimite de două ori: butoanele portalului se blochează cât lucrează, iar un formular nu se trimite de două ori în 1,5 secunde. Aceeași plată (suma, ziua, metoda, documentul) nu se trece din nou în 2 minute;
   - reducerea apare și în lei, pe biletul de plată și la părinte, ca rândurile să dea totalul;

@@ -714,7 +714,7 @@
       opresteVocea();
       evidentiaza();
       nod.classList.add('raspuns-dat');
-      const expl = ex.explicatie || (!corect && greseli ? `Ai avut ${greseli === 1 ? 'o greșeală' : `${greseli} greșeli`}. Uită-te la perechile corecte!` : null);
+      const expl = [!corect && greseli ? `Ai avut ${greseli === 1 ? 'o greșeală' : `${greseli} greșeli`}. Uită-te la perechile corecte!` : null, ex.explicatie].filter(Boolean).join(' ') || null;
       if (expl && !opts.faraExplicatie) nod.append(el('div', { class: 'explicatie' }, '💡 ', expl));
       opts.onRaspuns?.(corect, corect ? ex.correctIndex : -1);
     }

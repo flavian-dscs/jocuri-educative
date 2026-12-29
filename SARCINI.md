@@ -34,13 +34,19 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   și al after-school-ului fără căutare, „Ce e nou” și Kooli în portal (J04); paginile `/gradinita` și `/after-school` fără
   versiune și service worker (J07); „❔ Cum fac?” arată și articolele altor roluri; profesorul vede biroul gol la adresa scrisă
   de mână (C-22, C-23); textele „🤖 Documente generate” la PRIMII (C-24, hotărâre deschisă); textele de gen „lui Mara” (FM-12); țintele de atingere mici pe telefon.
+- [x] A, școala la tablă (15: 1 blocantă de hotărât, 1 majoră, 7 minore, 6 cosmetice): A-02 (golul lipit de cuvânt), A-03,
+  A-04, A-05, A-06, A-10, A-11 și presetările cronometrului (A-09) reparate în v140.
+- [ ] Rămase deschise din A: la CP, Dezvoltare personală, „Adevărat sau nu?” arată mare un răspuns greșit („îl lovesc”, A-07);
+  „Scriem”, litera i are exemplul „Arici” (trebuie un cuvânt nou cu voce înregistrată, A-08); opririle hărții Expediției au
+  11 px pe telefon (A-09); titlul dublu la Provocarea zilei, enunțul de la coșuri, ordinea formatelor diferită între pagina jocului
+  și lobby, propunerea de amestec vinerea în vacanță (cosmetice). Netestate de A: 768×1024, profesorul de materie, dirigintele.
 - [x] E, familie copil (14, 3 blocante, 1 majoră): E-01, E-02, E-04, E-09 reparate în v140 (zile cu șah fără serie, testele EN
   închise fără „Premium”, opționalele doar dacă le alege copilul, butoanele 🔊/🚩 mai mari).
 - [ ] Rămase deschise din E: bara demo acoperă butonul de start pe telefon (E-05); după jocul cu prietenul, copilul revine la alt
   ecran (E-06); `alert()` în mai multe locuri (E-07); „Kooli se gândește” ține ~1,85 s (E-08); butoanele lecției de 20 px pe
   telefonul vertical (E-10); manualul și ecranul diferă la ora de culcare (E-11); mesajele de eroare 402/403 ale serverului mai
   pomenesc Premium (garderoba, traseul), dacă se ajunge la ele.
-- [ ] De hotărât de Flavian împreună cu B-01 (E-03): poveștile „Nașterea lui Iisus” și „Învierea” din Povești adevărate
+- [ ] De hotărât de Flavian împreună cu B-01 și A-01 (testerul A propune un comutator „Sărbători religioase” pe școală, oprit implicit, pentru întrebările de Paște/Crăciun din jocuri, cărțile „Scrisoarea către Moș Crăciun”, „Serbarea de Crăciun” și modelul „Oul de Paște”) (E-03): poveștile „Nașterea lui Iisus” și „Învierea” din Povești adevărate
   (`public/js/adevarate/credinte.js`) și de la școală, la „Cărți de citit”: rămân sau le scoatem?
 - [ ] De hotărât de Flavian: lecțiile „Tradiții românești → Sărbătorile anului” și câteva întrebări de muzică/istorie au
   Crăciunul, Paștele, Florii, colindele (testerul B le-a socotit „conținut religios”, B-01). Am lăsat conținutul așa (e

@@ -75,7 +75,7 @@
   /** Întrebarea fără emoji și semne la început („👧 Care nume…” → „Care nume…”). */
   const faraInceput = (p) => String(p).replace(/^[^\p{L}\p{N}„"«(]+/u, '').trim();
   // la răspunsul scris: întrebările la care mai multe cuvinte ar fi bune („un exemplu”, „același sens”)
-  const MAI_MULTE_BUNE = /sens|sinonim|exemplu|poate|potriv|seamănă|asemăn|rim|descri|cum (este|e|sunt)|ce fel/i;
+  const MAI_MULTE_BUNE = /sens|sinonim|exemplu|poate|potriv|seamănă|asemăn|rim|descri|cum (este|e|sunt)|ce fel|emoți|simte|opus|choose/i;
   const ADEVARAT_FALS = /^(adevărat|fals|da|nu)$/i;
 
   /** O întrebare din bancă din care putem face formatele noi (are un singur răspuns bun, fără să vezi variantele). */
@@ -106,7 +106,8 @@
   function completeaza(ex, propus) {
     const pune = (t) => {
       if (typeof t !== 'string' || !t) return null;
-      if (GOL.test(t)) return t.replace(GOL, propus);
+      // un spațiu când golul e lipit de un cuvânt („se numește...” → „se numește portofoliu”, nu „se numeșteportofoliu”)
+      if (GOL.test(t)) return t.replace(GOL, (m, i) => `${/[\p{L}\p{N}]/u.test(t[i - 1] || '') ? ' ' : ''}${propus}${/[\p{L}\p{N}]/u.test(t[i + m.length] || '') ? ' ' : ''}`);
       // „= ?” și „5, 7, ?, 11”: semnul întrebării singur, între spații sau virgule (nu cel de la sfârșitul unei întrebări)
       if (/(^|[\s(,=])\?(?=[\s),]|$)/.test(t) && !/\p{L}{2,}\s*\?\s*$/u.test(t)) return t.replace(/(^|[\s(,=])\?(?=[\s),]|$)/, `$1${propus}`);
       return null;
@@ -861,12 +862,14 @@ html.mare .f-piesa, html.mare .f-cos b, html.mare .f-propus, html.mare .f-camp, 
     const glisor = U.el('input', { class: 'f-glisor neatins', type: 'range', min: String(D.min), max: String(D.max), step: String(D.pas), value: String(D.min), 'aria-label': D.enunt });
     let atins = false;
     const gata = U.el('button', { class: 'f-verifica', type: 'button', disabled: true, onclick: () => confirma() }, '✔ Gata');
-    glisor.addEventListener('input', () => {
+    const atinge = () => {
       if (stare.gata) return;
       atins = true;
       glisor.classList.remove('neatins');
       gata.disabled = false;
-    });
+    };
+    // și la capătul din stânga (valoarea nu se schimbă, deci nu vine „input”): o atingere a glisorului e un răspuns
+    for (const ev of ['input', 'change', 'pointerup', 'keyup']) glisor.addEventListener(ev, atinge);
     const nod = cadru(ex, U, 'f-dreapta-nr', U.el('div', { class: 'enunt' }, D.enunt), U.el('div', { class: 'f-zona' }, U.el('div', { class: 'f-dreapta' }, linie, glisor), gata));
     const inchide = incheiere(nod, ex, opts, U, stare);
     function arata(v, corect) {

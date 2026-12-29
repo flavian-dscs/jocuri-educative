@@ -135,6 +135,12 @@ test('deriva: forma cu variante e mereu bună (merge în orice joc), iar formate
   const prof = ctx.JOCURI_MATERII.exercitiuProfesor({ subject: 'romana', kind: 'propozitie', prompt: 'Ordonează cuvintele.', answer: 'Ana / citește / o / carte.' }, rng(3));
   const d = F.deriva(prof, { grade: 2, rng: rng(4), permise: ['ordonare'] });
   eq(d.ordonare.piese, ['Ana', 'citește', 'o', 'carte.']);
+  // A-02 (testarea v139): golul lipit de cuvânt primește spațiu („se numește...” → „se numește portofoliu”)
+  for (let k = 0; k < 6; k++) {
+    const a = F.adevarat({ subject: 'romana', prompt: '📁 Mapa cu lucrările mele se numește...', choices: ['portofoliu', 'penar'], correctIndex: 0 }, { rng: rng(10 + k) });
+    assert.match(a.adevarat.enunt, /se numește (portofoliu|penar)$/, a.adevarat.enunt);
+  }
+  assert.match(F.adevarat({ subject: 'matematica', prompt: '3 + 4 = …', choices: ['7', '8'], correctIndex: 0 }, { rng: rng(2) }).adevarat.enunt, /^3 \+ 4 = [78]$/);
   // nimic de derivat dintr-o întrebare care are nevoie de variante
   assert.equal(F.adevarat({ subject: 'matematica', prompt: 'Care număr este par?', choices: ['3', '4', '7'], correctIndex: 1 }), null);
   assert.equal(F.adevarat({ subject: 'romana', prompt: '👧 Care nume are trei bătăi?', choices: ['Ana', 'Ma-ri-a'], correctIndex: 1 }), null);
