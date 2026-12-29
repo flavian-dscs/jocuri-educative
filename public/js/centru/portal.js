@@ -897,6 +897,7 @@ async function saptamanaPagina(id) {
   const roluri = ['director', 'profesor', 'secretariat'].includes(stare.info.gradinita.role);
   const grupe = stare.info.grupe || [];
   const mLoc = h('div');
+  const povLoc = h('div'); // 📖 poveștile săptămânii (povesti-saptamanii.js, încărcat la nevoie)
   const textParinti = `${s.parinti}\n\nPentru weekend: ${s.weekend}`;
   const alegGrupa = h('select', {}, ...grupe.map((g) => h('option', { value: g.id }, g.nume)));
   // ✓ bifele activităților făcute, pe grupă (din „🗓️ Anul grupei” sau grupa educatoarei)
@@ -928,6 +929,7 @@ async function saptamanaPagina(id) {
       sec('🔤 Cuvintele noi', h('p', {}, s.cuvinte.join(', '))),
       sec('🧩 Centrele deschise toată săptămâna', h('ul', {}, ...s.centre.map((c) => h('li', {}, h('b', {}, c.centru), `: ${c.ce_pregatim}`)))),
       h('div', { class: 'g-rand nu-tipari' }, btn('🖨️ Tipărește săptămâna', () => { document.querySelectorAll('.g-idee').forEach((d) => (d.open = true)); window.print(); }, 'alb'))),
+    povLoc,
     ...s.zile.map((z) => card(`${ZILE_SAPT[z.zi - 1]}${z.zi === 5 ? ': ce am aflat săptămâna aceasta' : ''}`,
       h('div', { class: 'g-rand nu-tipari' }, btn('🖥️ Arată copiilor', () => arataCopiilor(s.id, z.zi), 'alb mic'),
         btn('🎲 Jocul grupei', () => jocGrupa(s.id, z.zi, grupaBife?.nivel), 'alb mic'),
@@ -939,14 +941,16 @@ async function saptamanaPagina(id) {
     card('🏠 Mesajul săptămânii pentru părinți', h('p', { class: 'g-text' }, textParinti), trimite, mLoc,
       h('p', { class: 'g-mic' }, 'Îl puteți și copia în grupul părinților. Familiile cu sKOOLplay acasă găsesc tema la „📚 Împreună”.')),
     h('div', { class: 'g-rand nu-tipari' }, vecin(s.inainte, '←'), h('span', { class: 'g-spatiu' }), vecin(s.dupa, '→')));
+  import('./povesti-saptamanii.js').then((m) => m.cardPovesti(s.id, { card, btn, ordoneaza: (p) => jocGrupa(s.id, 0, grupaBife?.nivel, p) }))
+    .then((el) => el && povLoc.replaceChildren(el)).catch(() => {});
 }
 
 /** 🖥️ Arată copiilor (ideea zilei pe tot ecranul); ziua implicită: azi (luni–vineri), altfel luni. */
 // 🎲 jocul grupei: întrebările zilei și jocurile noi (ordonează, sortează, modelul, memorie), toată grupa sau două echipe (public/js/centru/joc-grupa.js)
 const ziSapt = () => new Date(`${stare.info.zi}T12:00:00Z`).getUTCDay(); // ziua de azi la grădiniță (ora României), nu a calculatorului
-async function jocGrupa(saptamana, zi, nivel) {
+async function jocGrupa(saptamana, zi, nivel, poveste) {
   const azi = ziSapt();
-  try { (await import('./joc-grupa.js')).jocGrupa({ saptamana, zi: zi || (azi >= 1 && azi <= 5 ? azi : 1), nivel }); }
+  try { (await import('./joc-grupa.js')).jocGrupa({ saptamana, zi: zi || (azi >= 1 && azi <= 5 ? azi : 1), nivel, poveste }); }
   catch (e) { alert(e.message); }
 }
 async function arataCopiilor(saptamana, zi) {

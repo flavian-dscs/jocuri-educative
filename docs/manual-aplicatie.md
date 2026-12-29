@@ -255,6 +255,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   👷 meserii (numerele de la 3 niveluri mai jos / mai sus). În zona părintelui, la **⚙️ Setări**, cardul **🎯 Nivelul întrebărilor**:
   „exersează la nivelul potrivit” pe materie și alegerea „Potrivit singur (recomandat)” / „Ales de mine” (articolul nou
   `familie-nivel-potrivit`).
+- **📖 Poveștile săptămânilor 14–36** (G1): 46 de povești noi, câte una la 3 ani și una la 4 ani pe săptămână, cu cartonașe de
+  ordonat. Le găsiți în programul săptămânii („📖 Poveștile săptămânii”, cu **🧩 Ordonați povestea pe tablă**), în 🎲 Jocul
+  grupei (**📖 Povestea săptămânii**), pe pagina părintelui (titlurile) și acasă, la „📚 Împreună” (sus, cele ale săptămânii
+  alese; „🧩 Ce s-a întâmplat întâi?”). Articolele `gradinita-saptamani`, `gradinita-jocul-grupei`, `gradinita-pagina-parinte`,
+  `familie-mici-impreuna`.
 
 ### v138 (publicată pe 29.12.2026)
 - **🚶 Tura de azi** la after-school: rundele zilei pe școală și oră, cine merge, bifele pe stradă „✓ L-am luat” / „nu era

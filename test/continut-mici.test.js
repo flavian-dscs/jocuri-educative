@@ -117,6 +117,73 @@ test('📖 povești noi: 32 la 3 ani (250–450 de cuvinte), 32 la 4 ani (450–
   }
 });
 
+test('📖 G1: poveștile săptămânilor 14–36 (câte una la 3 ani și una la 4 ani, cu cartonașe), toate cele 36 de săptămâni au 2+ povești', async () => {
+  const EMOJI = /^\p{Extended_Pictographic}[\uFE0F\u200D\p{Extended_Pictographic}\p{Emoji_Modifier}]*$/u;
+  const radacini = (t) => fara(t).split(/[^a-z]+/).filter((w) => w.length >= 4).map((w) => w.slice(0, 4));
+  const REST = SAPT.slice(PILOT.length);
+  assert.equal(REST.length, 23);
+  for (const [f, varsta, min, max, carti] of [['povesti-3-ani-3', 3, 250, 450, 3], ['povesti-4-ani-3', 4, 450, 700, 4]]) {
+    const { POVESTI } = await imp(`${f}.mjs`);
+    assert.equal(POVESTI.length, 23, f);
+    assert.deepEqual(POVESTI.map((p) => p.saptamana), REST, `${f}: câte una pe fiecare săptămână 14–36, în ordinea anului`);
+    for (const p of POVESTI) {
+      assert.equal(p.varsta, varsta, p.id);
+      assert.ok(/^[a-z0-9-]+$/.test(p.id) && p.titlu && EMOJI.test(p.emoji) && p.idee, `${p.id}: antetul`);
+      const n = cuvinte(p.text.join(' '));
+      assert.ok(n >= min && n <= max, `${p.id}: ${n} cuvinte (${min}–${max})`);
+      assert.ok(p.intrebari.length >= 1 && p.intrebari.length <= 2, `${p.id}: 1–2 întrebări`);
+      p.intrebari.forEach((q, i) => intrebareBuna(q, `${p.id}#${i}`));
+      // 🧩 cartonașele: în ordinea întâmplărilor, fiecare cu o imagine și o propoziție scurtă, toate diferite, din poveste
+      assert.equal(p.cartonase?.length, carti, `${p.id}: ${carti} cartonașe`);
+      const text = new Set(radacini(p.text.join(' ')));
+      for (const c of p.cartonase) {
+        const k = c.indexOf(' ');
+        assert.ok(k > 0 && EMOJI.test(c.slice(0, k)), `${p.id}: „${c}” începe cu o imagine`);
+        const t = c.slice(k + 1);
+        assert.ok(/^\p{Lu}|^„/u.test(t) && /[.!?”]$/.test(t) && t.length <= 70, `${p.id}: „${c}” e o propoziție scurtă`);
+        assert.ok(radacini(t).some((w) => text.has(w)), `${p.id}: „${c}” vine din poveste`);
+      }
+      assert.equal(new Set(p.cartonase.map((c) => c.split(' ')[0])).size, carti, `${p.id}: imagini diferite pe cartonașe`);
+    }
+    const tot = JSON.stringify(POVESTI);
+    assert.ok(!SEDILA.test(tot), `${f}: ș/ț cu virgulă`);
+    assert.ok(!INTERZIS_COPIL.test(fara(tot)), `${f}: cuvânt interzis: ${fara(tot).match(INTERZIS_COPIL)?.[0]}`);
+    assert.ok(!/craciun|paste(le|lui)?\b|biseric|rugaciun|\bdumnezeu|\bingeri?\b|mos craciun/.test(fara(tot)), `${f}: fără sărbători religioase`);
+  }
+  // indexul: toate cele 36 de săptămâni, id-uri unice în toate seriile, povestea potrivită grupei
+  const { toate, aleSaptamanii, pentruGrupa } = await imp('povesti-toate.mjs');
+  const T = await toate();
+  assert.equal(T.length, 32 + 32 + 46);
+  assert.equal(new Set(T.map((p) => p.id)).size, T.length, 'id-uri unice în toate seriile');
+  for (const s of SAPT) {
+    const l = await aleSaptamanii(s);
+    assert.ok(l.length >= 2 && l.some((p) => p.varsta === 3) && l.some((p) => p.varsta === 4), `săptămâna ${s}: 2+ povești, la 3 și la 4 ani`);
+  }
+  for (const s of REST) {
+    const l = await aleSaptamanii(s);
+    assert.equal(pentruGrupa(l, 'mica').varsta, 3, s);
+    assert.equal(pentruGrupa(l, 'mare').varsta, 4, s);
+  }
+  // 🎲 Jocul grupei: poveștile săptămânii intră în joc, iar cartonașele se amestecă (3 la grupa mică)
+  const { jocul } = await imp('jocuri-grupa-toate.mjs');
+  assert.equal((await jocul('scoala')).povesti.length, 2);
+  assert.equal((await jocul('corpul-meu')).povesti.length, 0, 'seriile 1–2 nu au încă cartonașe');
+  const { pregatesteNou } = await import(path.join(__dirname, '..', 'public', 'js', 'centru', 'joc-grupa-reguli.mjs'));
+  const p4 = (await aleSaptamanii('cresc')).find((p) => p.varsta === 4);
+  for (const [nivel, n] of [['mica', 3], ['mijlocie', 4], ['mare', 4]]) {
+    const q = pregatesteNou('ordoneaza', { intrebare: p4.titlu, pasi: p4.cartonase }, nivel);
+    assert.equal(q.pasi.length, n, nivel);
+    assert.deepEqual([...q.ordine].sort(), q.pasi.map((_, k) => k), `${nivel}: toate cartonașele, o dată`);
+    assert.ok(q.ordine.some((x, k) => x !== k), `${nivel}: amestecate`);
+  }
+  // legăturile: Împreună (acasă), programul săptămânii (portal), Jocul grupei, pagina părintelui
+  const citeste = (...f) => fs.readFileSync(path.join(__dirname, '..', 'public', 'js', ...f), 'utf8');
+  assert.ok(citeste('mici', 'impreuna.js').includes("import('./continut/povesti-toate.mjs')"), 'Împreună încarcă toate poveștile');
+  assert.ok(/import\('\.\/povesti-saptamanii\.js'\)/.test(citeste('centru', 'portal.js')), 'programul săptămânii are poveștile (încărcate la nevoie)');
+  assert.ok(citeste('centru', 'joc-grupa.js').includes('📖 Povestea săptămânii'), 'Jocul grupei are runda poveștii');
+  assert.ok(citeste('centru', 'parinte.js').includes('povesti-toate.mjs'), 'părintele vede titlurile poveștilor săptămânii');
+});
+
 test('💡 activitățile educatoarei: 6 teme × (15 ADE pe 5 domenii + 8 ALA pe centre + 6 ADP), complete, fără coduri inventate', () => {
   const I = require('../server/idei-gradinita');
   assert.equal(I.BANCA.length, 174);
