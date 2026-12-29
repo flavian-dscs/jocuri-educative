@@ -504,7 +504,8 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
 - [x] **Hotărât de Flavian (29.12.2026)**: „🏅 Cei mai rapizi dintre prieteni” de la Traseul cu obstacole: **„Da, scoatem”**
   (făcut în v139: recordul tău + „👋 Prietenii care l-au terminat săptămâna asta”, fără timpi și locuri; la fel la traseele
   prietenilor). Basmele populare din domeniul public: **„Da, le repovestim”** (cu cuvintele noastre, fără sânge sau moarte,
-  păstrând doar firul poveștii; intră la G1/M3/F5). Concursul național: Flavian a răspuns **„Primii 50”**: de lămurit ce anume.
+  păstrând doar firul poveștii; intră la G1/M3/F5). Concursul național: **„Rămâne cum e acum”**: excepție de la regula „fără clasament” (concurs anunțat, cu premii):
+  primii 10% trec în semifinală, primii 50 în finală, clasamentul finalei rămâne.
 - [ ] **De hotărât (Flavian)**: sărbătorile religioase în pachetele de sezon (pe partea de tradiții, cu varianta fără);
   ce platformă era „Edus” (căutarea nu a găsit-o); ordinea vocii când vin creditele (propunerea: poveștile de 5–6 ani).
 
