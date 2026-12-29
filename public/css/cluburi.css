@@ -1,0 +1,115 @@
+/* 🎓 Cluburile after-school-ului (public/js/centru/cluburi.js și cluburi-ecran.js); se încarcă doar pe paginile cluburilor. */
+.kc-kituri { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 12px; }
+.kc-kit { display: grid; gap: 6px; align-content: start; border: 1px solid var(--g-linie); border-radius: 16px; padding: 14px; background: #fdfcff; }
+.kc-kit h3 { margin: 0; }
+.kc-kit p { margin: 0; }
+.kc-kit-emoji { font-size: 2.4rem; line-height: 1; }
+.kc-kit .g-rand { margin-top: 6px; flex-wrap: wrap; }
+.kc-usor { font-style: italic; }
+.kc-cluburi { display: grid; gap: 10px; }
+.kc-club { display: grid; gap: 4px; border: 1px solid var(--g-linie); border-radius: 14px; padding: 12px 14px; text-decoration: none; color: var(--g-text); background: #fff; }
+.kc-club:hover, .kc-club:focus-visible { border-color: var(--g-mov); }
+.kc-puncte { display: flex; flex-wrap: wrap; gap: 6px; }
+.kc-pct { width: 18px; height: 18px; border-radius: 50%; border: 2px solid #c4b5fd; background: #fff; }
+.kc-pct.gata { background: #16a34a; border-color: #16a34a; }
+.kc-pct.acum { border-color: var(--g-mov); box-shadow: 0 0 0 3px #ede4ff; }
+.kc-progres { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.kc-acum { font-size: 1.25rem; }
+.kc-sedinta > summary { cursor: pointer; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; list-style: none; }
+.kc-sedinta > summary::-webkit-details-marker { display: none; }
+.kc-sedinta > summary::before { content: '▸'; color: var(--g-mov); }
+.kc-sedinta[open] > summary::before { content: '▾'; }
+.kc-sedinta.facuta > summary b { color: #166534; }
+.kc-sapt { font-size: .85rem; font-weight: 700; color: var(--g-mov-inchis); background: #ede4ff; border-radius: 999px; padding: 2px 10px; }
+.kc-fisa { display: grid; gap: 12px; min-width: 0; }
+.kc-fisa p { margin: 0; }
+.kc-scop { background: #f8f5ff; border-radius: 12px; padding: 10px 12px; }
+.kc-sec { display: grid; gap: 6px; min-width: 0; }
+.kc-sec h4 { margin: 0; font-size: 1rem; }
+.kc-sec ul, .kc-sec ol { margin: 0; padding-left: 1.3em; }
+.kc-doua { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 12px; }
+.kc-doua > .kc-sec { border: 1px solid var(--g-linie); border-radius: 12px; padding: 10px 12px; align-content: start; }
+.kc-doua .g-btn { justify-self: start; }
+.kc-plan { list-style: none; padding: 0 !important; display: grid; gap: 8px; }
+.kc-parte { display: grid; grid-template-columns: 92px 1fr; gap: 10px; border-left: 4px solid #c4b5fd; padding: 4px 0 4px 10px; }
+.kc-parte.incalzire { border-color: #fb923c; }
+.kc-parte.activitate { border-color: #7c3aed; }
+.kc-parte.joc { border-color: #16a34a; }
+.kc-parte.incheiere { border-color: #0ea5e9; }
+.kc-min { font-weight: 700; font-size: .9rem; color: var(--g-gri); white-space: nowrap; }
+.kc-mesaj { display: grid; gap: 6px; border: 1px dashed #c4b5fd; border-radius: 12px; padding: 10px 12px; background: #fffdf7; }
+.kc-mesaj.trimis { border-style: solid; border-color: #bbf7d0; background: #f0fdf4; }
+.kc-mesaj textarea { width: 100%; box-sizing: border-box; font: inherit; line-height: 1.45; }
+.kc-mesaj .g-btn { justify-self: start; }
+.kc-actiuni { flex-wrap: wrap; }
+.kc-feluri { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.kc-bifa, .kc-fel { display: flex; align-items: center; gap: 8px; padding: 6px 0; }
+.g-dialog .kc-bifa input, .g-dialog .kc-fel input { width: 22px; height: 22px; min-height: 0; padding: 0; flex: none; margin: 0; }
+.kc-bifa .g-mic { margin-left: auto; text-align: right; }
+.kc-copii { padding: 4px 12px; margin: 0; }
+.kc-copii { max-height: 40vh; overflow: auto; border: 1px solid var(--g-linie); border-radius: 12px; }
+.kc-sedinta { display: block; }
+.kc-sedinta > * + * { margin-top: 12px; }
+.kc-sedinta:not([open]) { padding-top: 14px; padding-bottom: 14px; }
+.g-card > .g-btn[disabled] { justify-self: start; opacity: .55; cursor: default; }
+.g-card > a.g-btn { justify-self: start; text-decoration: none; }
+.kc-zona { display: grid; gap: 10px; }
+@media (max-width: 600px) {
+  .kc-parte { grid-template-columns: 1fr; gap: 2px; }
+}
+
+/* 🖥️ tabla pe proiector */
+.kc-scena { align-content: stretch; }
+.kc-pas { display: grid; grid-template-columns: minmax(0, auto) minmax(0, 1fr); gap: 4vw; align-items: center; width: 100%; max-width: 1600px; }
+.kc-tabla-loc { display: grid; place-items: center; }
+.kc-tabla { --lat: min(62vh, 46vw); position: relative; display: grid; grid-template-columns: repeat(var(--w), 1fr); width: var(--lat); aspect-ratio: var(--w) / var(--h); border: 6px solid #5b3b1f; border-radius: 8px; box-shadow: 0 6px 24px rgba(0, 0, 0, .18); }
+.kc-c { position: relative; display: grid; place-items: center; aspect-ratio: 1; }
+.kc-c.deschisa { background: #f3e3c3; }
+.kc-c.inchisa { background: #b8875a; }
+.kc-c.lum { box-shadow: inset 0 0 0 999px rgba(250, 204, 21, .55); }
+.kc-c.sol { box-shadow: inset 0 0 0 999px rgba(34, 197, 94, .5); }
+.kc-p { font-size: calc(var(--lat) / var(--w) * .78); line-height: 1; font-family: 'DejaVu Sans', 'Segoe UI Symbol', 'Noto Sans Symbols 2', serif; user-select: none; }
+.kc-p.alba { color: #fff; -webkit-text-stroke: 1.5px #1f2937; paint-order: stroke fill; text-shadow: 0 2px 2px rgba(0, 0, 0, .25); }
+.kc-p.neagra { color: #111827; text-shadow: 0 1px 0 rgba(255, 255, 255, .35); }
+.kc-punct { position: absolute; width: 30%; height: 30%; border-radius: 50%; background: rgba(37, 99, 235, .55); }
+.kc-punct.ia { width: 86%; height: 86%; background: transparent; border: 5px solid rgba(37, 99, 235, .6); }
+.kc-stea { position: absolute; font-size: calc(var(--lat) / var(--w) * .5); }
+.kc-lit, .kc-cif { position: absolute; font-size: clamp(.7rem, 1.6vh, 1rem); font-weight: 700; color: rgba(60, 35, 15, .7); }
+.kc-lit { right: 4px; bottom: 2px; }
+.kc-cif { left: 4px; top: 2px; }
+.kc-sageti { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.kc-text { display: grid; gap: 2.4vh; justify-items: start; text-align: left; }
+.kc-eticheta { margin: 0; font-size: clamp(1rem, 2.4vh, 1.5rem); font-weight: 700; color: #6d28d9; }
+.kc-mare { font-size: clamp(1.4rem, 4.2vh, 3rem); }
+.kc-variante { margin: 0; padding-left: 1.6em; font-size: clamp(1.2rem, 3.4vh, 2.2rem); display: grid; gap: 1vh; }
+.kc-variante li.bine { color: #15803d; font-weight: 800; }
+.kc-arata { background: #ede4ff; }
+.kc-arata:disabled { opacity: .5; }
+.kc-raspuns { margin: 0; }
+.kc-numar { font-weight: 700; color: #4b5563; }
+@media (max-width: 800px), (orientation: portrait) {
+  .kc-pas { grid-template-columns: 1fr; justify-items: center; gap: 2vh; }
+  .kc-tabla { --lat: min(86vw, 48vh); }
+  .kc-text { justify-items: center; text-align: center; }
+}
+
+/* 🎓 diplomele de participare */
+.kc-diplome { display: grid; gap: 24px; }
+.kc-diploma { display: grid; justify-items: center; align-content: center; gap: 10px; text-align: center; background: #fffdf7; border: 10px double #a78bfa; border-radius: 18px; padding: 36px 24px; min-height: 520px; box-sizing: border-box; }
+.kc-diploma p { margin: 0; }
+.kc-d-sus { font-size: 4rem; line-height: 1; }
+.kc-d-titlu { font-size: clamp(1.6rem, 6vw, 2.6rem); font-weight: 800; color: #5b21b6; letter-spacing: .02em; text-transform: uppercase; }
+.kc-d-mic { color: var(--g-gri); font-size: 1.1rem; }
+.kc-d-nume { font-size: clamp(1.8rem, 7vw, 3rem); font-weight: 800; font-family: Georgia, 'Times New Roman', serif; border-bottom: 2px solid #c4b5fd; padding: 0 16px 6px; overflow-wrap: anywhere; }
+.kc-d-text { max-width: 560px; font-size: 1.15rem; line-height: 1.5; }
+.kc-d-loc { color: var(--g-gri); }
+.kc-d-semn { display: flex; flex-wrap: wrap; justify-content: space-around; gap: 24px; width: 100%; max-width: 560px; margin-top: 28px; }
+.kc-d-semn span { min-width: 180px; border-top: 1px solid #9ca3af; padding-top: 6px; color: #4b5563; font-size: .95rem; }
+@media print {
+  .kc-diplome { gap: 0; }
+  .kc-diploma { break-after: page; break-inside: avoid; min-height: 92vh; border-color: #7c3aed; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .kc-diploma:last-child { break-after: auto; }
+  body.kc-tipar-una .kc-sedinta:not(.kc-tipar), body.kc-tipar-una .g-pagina > :not(.kc-sedinta) { display: none !important; }
+  .kc-sedinta > summary::before { content: ''; }
+  .kc-mesaj textarea { border: 0; resize: none; }
+}

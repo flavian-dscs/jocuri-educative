@@ -188,6 +188,7 @@ function meniu() {
     navLink(`${B}/meniu`, '🍽️', 'Meniul săptămânii'),
     MODULE.idei ? navLink(`${B}/saptamani`, '📅', 'Programul pe tot anul') : null,
     MODULE.idei || AS ? navLink(`${B}/idei`, '💡', AS ? 'Idei după teme' : 'Idei de activități') : null,
+    AS && ['director', 'profesor'].includes(r) ? navLink(`${B}/cluburi`, '🎓', 'Cluburi') : null, // 🎓 cluburi.js
     roleAdmin() ? navLink(`${B}/grupe`, '🧩', t('Grupele și educatoarele')) : null,
     info.poate.acorduri ? navLink(`${B}/acorduri`, '✍️', 'Acordurile părinților') : null,
     info.inscrieri ? navLink(`${B}/inscrieri`, '📝', 'Înscrieri') : null,
@@ -337,6 +338,7 @@ async function ruta() {
     if (p === '/pornire' && stare.info.pornire) return await pornirePagina();
     if (p === '/inscrieri' && stare.info.inscrieri) return await (await import('./inscrieri.js')).inscrieriPagina({ stare, B, app, t, pagina, card, nota, eroare, btn, link, dialog, mesaj, mergi, numeLuna });
     if (p === '/ajutor') return await ajutorPagina();
+    if (/^\/cluburi(\/|$)/.test(p) && AS) return await (await import('./cluburi.js')).cluburi(p.slice(8), unelte());
     if (p === '/tura' && AS) return await turaAS('tura');
     if (p === '/tura/orele' && AS && roleAdmin()) return await turaAS('orar');
     return acasa();

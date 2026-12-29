@@ -35,7 +35,7 @@ test('manualul after-school-ului: separat, articole complete, butoanele scrise c
   for (const p of ['scoala', 'familie', 'gradinita']) assert.ok(!manual.articole(p).some((a) => a.id.startsWith('after-school-')), p);
   assert.ok(!/art-after-school/.test(citeste('js/manual/index.js')), 'manualul școlii nu îl încarcă');
   const tx = G.textAS; // aceeași listă ca în browser (public/js/centru/cuvinte.js)
-  const surse = tx(['js/centru/portal.js', 'js/centru/plata.js', 'js/centru/parinte.js', 'js/centru/as-tura.js', 'js/centru/parinte-as.js', 'js/notificari-familie.js', 'js/centru/acorduri.js', 'js/expeditie/expeditie.js', 'js/centru/inscrieri.js', 'js/centru/inscriere.js'].map(citeste).join('\n'));
+  const surse = tx(['js/centru/portal.js', 'js/centru/plata.js', 'js/centru/parinte.js', 'js/centru/as-tura.js', 'js/centru/parinte-as.js', 'js/notificari-familie.js', 'js/centru/acorduri.js', 'js/expeditie/expeditie.js', 'js/centru/inscrieri.js', 'js/centru/inscriere.js', 'js/centru/cluburi.js', 'js/centru/cluburi-ecran.js'].map(citeste).join('\n'));
   const lipsa = [];
   for (const a of as) {
     assert.ok(/^after-school-[a-z-]+$/.test(a.id) && /\?$/.test(a.titlu), a.id);

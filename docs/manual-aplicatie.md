@@ -133,7 +133,7 @@ aplicația.”
     jurnalul de observații, fișa de apreciere și ciorna Raportului descriptiv (v138), acordurile părinților, stimulentul și „Masă sănătoasă”, trusa de pornire (v138), înscrierile online și lista de așteptare, la grădinița privată (v138); 🌟 zilele de sărbătoare în anul grupei (`gradinita-zile-sarbatoare`, v139)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138), notificările familiei (v138),
-    tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138), înscrierile online și lista de așteptare (v138)
+    tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138), înscrierile online și lista de așteptare (v138), 🎓 cluburile pe săptămâni (`after-school-cluburi`, v139)
 
 ## Unde stau articolele (sursa unică)
 
@@ -271,6 +271,15 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   🔗 Unește perechile, 🔢 Ordonează, 🧺 Sortează în coșuri, 📏 Dreapta numerelor, 🔤 Scrie răspunsul; alegerea „🧩 Formate:
   Doar clasice / Amestecate (recomandat)” la pornirea jocului și la „📚 Ce exersăm azi?”; fără cronometru la CP–I; bonus la
   Ghicește cuvântul; merge și acasă (articolele `clasa-formate-intrebari`, `familie-jocurile-clasei`).
+- **🎓 Cluburi** (A2, after-school): kituri de club pe săptămâni, pornite de administrator sau de animator pentru o grupă,
+  pentru copii aleși sau pentru copiii unui opțional (**▶ Pornește clubul**). ♟️ *Clubul de șah* are 8 ședințe complete
+  (tabla și turnul, nebunul și regina, regele și calul, Războiul pionilor, toate piesele, șahul, matul într-o mutare,
+  mini-turneul prietenos fără rezultate notate), cu **🖥️ Pe proiector** (lecțiile și problemele Școlii de șah pe tabla mare,
+  cu **👀 Arată răspunsul**); 🔬 *Micii exploratori*, 🎭 *Povești și teatru*, 🏗️ *Micii ingineri* și 🎲 *Jocurile bunicilor*
+  au câte 6 fișe scurte. Fișa animatorului: scopul, materialele, planul de 45–60 de minute, pe ecran / fără ecran, CP–I și
+  III–IV, ideile legate; **✓ Am făcut ședința**, **✉️ Trimite familiilor** (anunțul grupei sau notificarea copiilor aleși) și,
+  la final, **🖨️ Diplomele de participare** (aceeași pentru toți). Familia vede „♟️ Clubul de șah · săptămâna 3 din 8” și
+  ultimul mesaj. Recepția și contabilitatea nu au acces. Articolele `after-school-cluburi` și `after-school-pagina-parinte`.
 
 ### v138 (publicată pe 29.12.2026)
 - **🚶 Tura de azi** la after-school: rundele zilei pe școală și oră, cine merge, bifele pe stradă „✓ L-am luat” / „nu era
