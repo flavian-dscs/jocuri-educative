@@ -78,3 +78,124 @@ test('🎲 jocul grupei: pe ecran (portal, „Arată copiilor”, manualul)', ()
   const manual = fs.readFileSync(path.join(__dirname, '..', 'public', 'js', 'manual', 'art-gradinita.js'), 'utf8');
   assert.match(manual, /id: 'gradinita-jocul-grupei'/);
 });
+
+// 🎲 Jocul grupei v2: în fiecare zi „Ordonează povestea”, „Sortează”, „Continuă modelul”; pe săptămână „🃏 Memorie”
+const EMOJI = /\p{Extended_Pictographic}|\p{Regional_Indicator}|[\u0023-\u0039]\uFE0F?\u20E3/u;
+// imagini apărute după Unicode 13 (2020): pe calculatoarele mai vechi de la grupă (Windows 10) apar ca pătrățele
+const PREA_NOI = /[\u{1F6DD}-\u{1F6DF}\u{1F7F0}\u{1F979}\u{1FA7B}-\u{1FA7F}\u{1FAA9}-\u{1FAAF}\u{1FAB7}-\u{1FABF}\u{1FAC3}-\u{1FACF}\u{1FAD7}-\u{1FADF}\u{1FAE0}-\u{1FAFF}]/u;
+const bucata = (s, unde) => {
+  assert.equal(typeof s, 'string', unde);
+  const k = s.indexOf(' ');
+  const emoji = s.slice(0, k);
+  const nume = s.slice(k + 1);
+  assert.ok(k > 0 && EMOJI.test(emoji) && !/[a-zăâîșț]/i.test(emoji), `${unde}: „${s}” începe cu o imagine`);
+  assert.ok(!PREA_NOI.test(emoji), `${unde}: „${emoji}” e prea nouă pentru calculatoarele vechi`);
+  assert.ok(nume.trim().length >= 1 && nume === nume.trim(), `${unde}: „${s}” are nume`);
+  return { emoji, nume };
+};
+const diferite = (lista, unde) => {
+  assert.equal(new Set(lista.map((x) => x.emoji)).size, lista.length, `${unde}: imagini diferite (${lista.map((x) => x.emoji).join(' ')})`);
+  assert.equal(new Set(lista.map((x) => x.nume)).size, lista.length, `${unde}: nume diferite`);
+};
+
+test('🎲 jocul grupei v2: ordonează, sortează și modelul în fiecare zi, memoria pe săptămână', async () => {
+  const { TEME } = await imp('jocuri-grupa-toate.mjs');
+  const n = { ordoneaza: 0, sorteaza: 0, model: 0, memorie: 0, trei: 0 };
+  for (const [tema, sapt] of Object.entries(TEME)) {
+    const { NOI } = await imp(`jocuri-grupa-noi-${tema}.mjs`);
+    assert.deepEqual(Object.keys(NOI).sort(), [...sapt].sort(), `${tema}: săptămânile temei`);
+    const text = JSON.stringify(NOI);
+    assert.ok(!/[şţŞŢ]/.test(text), `${tema}: diacritice cu virgulă`);
+    assert.ok(!INTERZIS.test(fara(text)), `${tema}: cuvânt interzis: ${fara(text).match(INTERZIS)?.[0]}`);
+    for (const s of sapt) {
+      const w = NOI[s];
+      for (const k of ['ordoneaza', 'sorteaza', 'model']) assert.equal(w[k]?.length, 5, `${s}: ${k} în toate cele 5 zile`);
+      w.ordoneaza.forEach((q, z) => {
+        const unde = `${s}/${z + 1} ordonează`;
+        assert.ok(q.intrebare && /[?!:]$/.test(q.intrebare), `${unde}: întrebarea`);
+        assert.equal(q.pasi.length, 4, `${unde}: 4 cartonașe`);
+        const p = q.pasi.map((x, i) => bucata(x, `${unde}#${i + 1}`));
+        diferite(p, unde);
+        assert.ok(p.every((x) => /[.!?”]$/.test(x.nume) && x.nume.length <= 48), `${unde}: propoziții scurte, cu punct`);
+        assert.ok(q.mica === undefined || [0, 1, 2, 3].includes(q.mica), `${unde}: pasul lipsă la grupa mică`);
+        n.ordoneaza += 1;
+      });
+      w.sorteaza.forEach((q, z) => {
+        const unde = `${s}/${z + 1} sortează`;
+        assert.ok(q.intrebare && /[?!:]$/.test(q.intrebare), `${unde}: întrebarea`);
+        assert.ok([2, 3].includes(q.cosuri.length), `${unde}: 2 sau 3 coșuri`);
+        const cosuri = q.cosuri.map((c, i) => bucata(c[0], `${unde} coșul ${i + 1}`));
+        const obiecte = q.cosuri.flatMap((c, i) => c.slice(1).map((o, j) => bucata(o, `${unde} coșul ${i + 1}#${j + 1}`)));
+        diferite([...cosuri, ...obiecte], unde);
+        q.cosuri.forEach((c, i) => {
+          const cate = c.length - 1;
+          if (i < 2) assert.ok(cate >= 3 && cate <= 4, `${unde}: coșul ${i + 1} are ${cate} imagini (3–4)`);
+          else assert.ok(cate >= 2 && cate <= 3, `${unde}: al treilea coș are ${cate} imagini (2–3)`);
+        });
+        if (q.cosuri.length === 3) n.trei += 1;
+        n.sorteaza += 1;
+      });
+      assert.ok(w.sorteaza.some((q) => q.cosuri.length === 3), `${s}: o sortare cu trei coșuri pentru grupa mare`);
+      w.model.forEach((m, z) => {
+        assert.equal(m.length, 3, `${s}/${z + 1} model: A, B, C`);
+        diferite(m.map((x, i) => bucata(x, `${s}/${z + 1} model#${i + 1}`)), `${s}/${z + 1} model`);
+        n.model += 1;
+      });
+      assert.equal(w.memorie.length, 6, `${s}: 6 perechi de memorie`);
+      diferite(w.memorie.map((x, i) => bucata(x, `${s} memorie#${i + 1}`)), `${s} memorie`);
+      n.memorie += 1;
+    }
+  }
+  assert.deepEqual(n, { ordoneaza: 180, sorteaza: 180, model: 180, memorie: 36, trei: n.trei });
+  assert.ok(n.trei >= 36, `${n.trei} sortări cu trei coșuri`);
+});
+
+test('🎲 jocul grupei v2: pe niveluri (mică mai simplă), scurt și lung, răspunsuri valide', async () => {
+  const { jocul } = await imp('jocuri-grupa-toate.mjs');
+  const J = await import(path.join(__dirname, '..', 'public', 'js', 'centru', 'joc-grupa-reguli.mjs')); // regulile, fără ecran
+  for (const s of ['corpul-meu', 'toamna', 'ferma', 'transport', 'emotiile', 'scoala']) {
+    const { zile, noi } = await jocul(s);
+    assert.equal(noi.zile.length, 5);
+    for (const [z, zi] of zile.entries()) {
+      for (const nivel of ['mica', 'mijlocie', 'mare']) {
+        const lung = J.pregateste(zi, nivel, noi.zile[z], 'lung', z + 1);
+        const scurt = J.pregateste(zi, nivel, noi.zile[z], 'scurt', z + 1);
+        assert.equal(scurt.length, 8, `${s}/${z + 1} ${nivel}: scurt = 8`);
+        assert.equal(lung.length, nivel === 'mica' ? 11 - zi.filter((q) => q.nivel >= 3).length : 11, `${s}/${z + 1} ${nivel}: lung`);
+        for (const fel of ['ordoneaza', 'sorteaza', 'model']) assert.equal(lung.filter((q) => q.fel === fel).length, 1, `${fel} o dată`);
+        assert.equal(lung.at(-1).fel, 'misca', 'mișcarea rămâne la sfârșit');
+        const o = lung.find((q) => q.fel === 'ordoneaza');
+        assert.equal(o.pasi.length, nivel === 'mica' ? 3 : 4);
+        assert.deepEqual([...o.ordine].sort(), o.pasi.map((_, k) => k));
+        assert.ok(o.ordine.some((x, k) => x !== k), 'cartonașele nu stau deja în ordine');
+        const so = lung.find((q) => q.fel === 'sorteaza');
+        assert.equal(so.cosuri.length, nivel === 'mare' ? noi.zile[z].sorteaza.cosuri.length : 2);
+        assert.ok(so.obiecte.every((x) => x.cos >= 0 && x.cos < so.cosuri.length && x.emoji));
+        assert.ok(so.cosuri.every((c, k) => so.obiecte.some((x) => x.cos === k)), 'fiecare coș primește ceva');
+        assert.ok(so.obiecte.length <= 9, `${so.obiecte.length} imagini de sortat`);
+        if (nivel === 'mica') assert.equal(so.obiecte.length, 4);
+        const m = lung.find((q) => q.fel === 'model');
+        assert.equal(m.tip, { mica: 'AB', mijlocie: (z + 1) % 2 ? 'AAB' : 'ABB', mare: 'ABC' }[nivel]);
+        assert.equal(m.variante.length, nivel === 'mica' ? 2 : 3);
+        const unit = m.sir.slice(0, m.tip.length);
+        assert.equal(m.variante[m.corect].emoji, unit[m.sir.length % m.tip.length], 'răspunsul continuă șirul');
+        assert.ok(m.sir.length >= m.tip.length * 2, 'cel puțin două modele întregi');
+      }
+    }
+    for (const [nivel, carti] of [['mica', 6], ['mijlocie', 8], ['mare', 12]]) {
+      const mem = J.pregatesteMemorie(noi.memorie, nivel);
+      assert.equal(mem.carti.length, carti, `memorie ${nivel}`);
+      assert.ok(mem.perechi.every((_, k) => mem.carti.filter((x) => x === k).length === 2), 'fiecare carte are pereche');
+    }
+  }
+  // cu două coșuri (mică, mijlocie), întrebarea nu mai numește coșul al treilea („Dimineața, la prânz sau seara?” → „Dimineața sau la prânz?”)
+  const { TEME } = await imp('jocuri-grupa-toate.mjs');
+  for (const s of Object.values(TEME).flat()) {
+    const { noi } = await jocul(s);
+    for (const zi of noi.zile.filter((x) => x.sorteaza.cosuri.length === 3)) {
+      const q = J.pregatesteNou('sorteaza', zi.sorteaza, 'mica');
+      assert.doesNotMatch(q.intrebare, /, .+ sau /, `${s}: „${q.intrebare}” cu două coșuri`);
+      if (/ sau /.test(zi.sorteaza.intrebare)) assert.match(q.intrebare, /^\S.* sau .+\?$/);
+    }
+  }
+});

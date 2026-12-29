@@ -286,6 +286,18 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   opțional) și le scoate doar pe cele adăugate de ea (personalul le vede cu „✍️ de la familie”); pe cele trecute de
   centru le scoate doar centrul. Fără CNP, dată de naștere sau serie de buletin. Grădinița demo are lista la fiecare copil
   (articolele `gradinita-sosire-plecare`, `gradinita-pagina-parinte`, `after-school-sosire-plecare`).
+- **🎲 Jocul grupei v2 (grădinița)**: în fiecare zi a celor 36 de săptămâni, pe lângă întrebări, trei jocuri noi pe tema
+  zilei: **🧩 Ordonează povestea** (3 cartonașe la grupa mică, 4 la mijlocie și mare, atinse în ordine sau trase în căsuțe,
+  apoi povestea spusă de la 1), **🧺 Sortează** (2 coșuri, 3 la grupa mare; imaginea se atinge și apoi coșul, sau se trage)
+  și **🔁 Continuă modelul** (AB la mică, AAB/ABB la mijlocie, ABC la mare); runda **🃏 Memorie** cu 6 perechi pe
+  săptămână (6 / 8 / 12 cărți după grupă, echipele întorc pe rând). Educatoarea alege **Scurt (8)** sau „Lung” (toate
+  jocurile zilei). 180 de povești, 180 de sortări, 180 de modele și 36 de jocuri de memorie, originale (articolul
+  `gradinita-jocul-grupei`).
+- **🗺️ Harta anului grupei (grădinița)**: din „🗓️ Anul grupei” și din „Azi la grupă”, pe videoproiector: cele 36 de
+  săptămâni ca un drum cu 36 de opriri, cu imaginea temei; săptămânile bifate „✓ Am terminat” se aprind în culoarea temei
+  anuale, mascota grupei (aleasă de educatoare) stă pe săptămâna de acum, iar o săptămână nou aprinsă e sărbătorită;
+  insigna „🏅 Am terminat tema!” pentru fiecare dintre cele 6 teme anuale. Doar de privit, fără puncte. Grupele demo au
+  13–15 săptămâni aprinse (articolul `gradinita-harta-anului`).
 - **☀️ Dimineața grupei (grădinița)**: întâlnirea de dimineață pe videoproiector, din „Azi la grupă”: ce zi e azi (cu ieri
   și mâine), data, luna și anotimpul, vremea aleasă de copii prin atingere (☀️ ⛅ 🌧️ ❄️ 💨, fără internet), „Câți suntem
   azi?” (atâtea 🙂 câți copii sunt prezenți azi în 📋 Prezența, de atins și numărat împreună; fără nume sau fotografii),

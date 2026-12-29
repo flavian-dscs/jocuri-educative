@@ -80,6 +80,10 @@ function refa(admin) {
     const a1 = G.anuntNou(ed, { id: org.id }, grupa.id, { titlu: 'Serbarea de iarnă', text: 'Vineri, la ora 10, serbarea de iarnă a grupei. Copiii vin îmbrăcați în alb. Vă așteptăm cu drag!', important: true });
     G.anuntNou(ed, { id: org.id }, grupa.id, { titlu: 'Tema săptămânii: Animalele iarna', text: 'Săptămâna aceasta vorbim despre animalele care dorm iarna. Acasă puteți căuta împreună urme de păsări în zăpadă.' });
     for (const c of copii.slice(0, 7)) run('INSERT INTO gr_anunt_citit (anunt_id, copil_id) VALUES (?, ?)', a1, c.id);
+    // 🗺️ planul anului: ordinea propusă, cu primele săptămâni bifate „✓ Am terminat” (se aprind pe „Harta anului”)
+    const facute = [13, 14, 15][gi] ?? 12;
+    require('./plan-gradinita').ordinePropusa().forEach((id, i) => run("INSERT INTO gr_plan (grupa_id, slot, saptamana_id, facut, facut_la) VALUES (?, ?, ?, ?, CASE WHEN ? THEN datetime('now', ?) END)",
+      grupa.id, i + 1, id, i < facute ? 1 : 0, i < facute ? 1 : 0, `-${(facute - i) * 7} days`));
     const absent = one('SELECT * FROM gr_copii WHERE id = ?', copii[2].id);
     G.cerereNoua(absent, { tip: 'absenta', de: zile[3], pana: azi, text: 'Are febră, stă acasă câteva zile. Vă anunțăm când revine.', semnatura: 'Mama' });
     // o învoire pentru următoarea zi de grădiniță (se vede la „🍲 Porțiile pentru mâine”)

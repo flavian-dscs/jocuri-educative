@@ -1,51 +1,82 @@
-// 🎲 Jocul grupei: 8 întrebări pe zi, pe aceleași subiecte ca „Ideea zilei”, pentru videoproiector, tabla interactivă sau
+// 🎲 Jocul grupei: întrebări pe zi, pe aceleași subiecte ca „Ideea zilei”, pentru videoproiector, tabla interactivă sau
 // televizorul din sală (Flavian, 28.12: „să le dăm și jocuri … educatorul să joace cu copiii … exact cum am făcut la școală”).
 // Educatoarea citește întrebarea; copiii răspund atingând imaginile mari de jos, cu degetul mare (👍/👎) sau ridicând mâna,
 // iar educatoarea apasă „✓ Au răspuns bine”. Toată grupa strânge stele împreună sau joacă în două echipe, pe rând.
-// Nu se salvează nimic despre copii; conținutul: public/js/mici/continut/jocuri-grupa-*.mjs.
+// Versiunea 2: pe lângă cele 8 întrebări, în fiecare zi „Ordonează povestea”, „Sortează” și „Continuă modelul”,
+// iar pe săptămână o rundă separată de „🃏 Memorie” (perechi; echipele întorc cărțile pe rând).
+// Nu se salvează nimic despre copii; conținutul: public/js/mici/continut/jocuri-grupa-*.mjs (și jocuri-grupa-noi-*.mjs).
 import { h } from '../ui.js';
+import { ETICHETE, pregateste, pregatesteMemorie } from './joc-grupa-reguli.mjs';
+
+export { pregateste, pregatesteMemorie };
 
 const NIVELURI = { mica: 'Grupa mică', mijlocie: 'Grupa mijlocie', mare: 'Grupa mare' };
 const ZILE = ['Luni', 'Marți', 'Miercuri', 'Joi', 'Vineri'];
 const ECHIPE = [{ emoji: '🐻', nume: 'Ursuleții' }, { emoji: '🐰', nume: 'Iepurașii' }];
 
-const amesteca = (a) => {
-  const x = [...a];
-  for (let i = x.length - 1; i > 0; i -= 1) { const j = Math.floor(Math.random() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; }
-  return x;
-};
-const CIFRE = ['0️⃣', '1️⃣', '2️⃣', '3️⃣', '4️⃣', '5️⃣', '6️⃣', '7️⃣', '8️⃣', '9️⃣', '🔟'];
-const NUMERE = ['zero', 'unu', 'doi', 'trei', 'patru', 'cinci', 'șase', 'șapte', 'opt', 'nouă', 'zece'];
-
-/** Întrebările zilei, potrivite grupei: la grupa mică fără cele de nivel 3; variantele amestecate de fiecare dată. */
-export function pregateste(intrebari, nivel) {
-  return intrebari.filter((q) => nivel !== 'mica' || !q.nivel || q.nivel < 3).map((q) => {
-    if (q.fel === 'alege') {
-      const v = amesteca(q.variante.map((x, k) => ({ ...x, bun: k === q.corect })));
-      return { ...q, variante: v, corect: v.findIndex((x) => x.bun) };
-    }
-    if (q.fel === 'adevarat') return { ...q, intrebare: q.afirmatie, variante: [{ emoji: '👍', nume: 'Adevărat' }, { emoji: '👎', nume: 'Nu e adevărat' }], corect: q.corect ? 0 : 1 };
-    if (q.fel === 'numara') {
-      const n = q.raspuns;
-      const altele = amesteca([n - 2, n - 1, n + 1, n + 2].filter((x) => x >= 1 && x <= 10 && x !== n)).slice(0, 2);
-      const v = amesteca([n, ...altele]).map((x) => ({ emoji: CIFRE[x], nume: NUMERE[x], bun: x === n }));
-      return { ...q, variante: v, corect: v.findIndex((x) => x.bun), indiciu: q.indiciu || 'Numărăm încet, cu degetul, de la stânga.' };
-    }
-    return { ...q };
+/**
+ * Atingere sau tragere cu degetul / mouse-ul: o atingere simplă cheamă `atinge`; dacă elementul e tras și lăsat
+ * peste o țintă (`[data-tinta]`), cheamă `lasa(tinta)`. Tastatura (Enter, Space) merge ca o atingere.
+ */
+function tragere(el, atinge, lasa) {
+  let start = null;
+  let fantoma = null;
+  let suprima = false;
+  const opreste = () => { fantoma?.remove(); fantoma = null; el.classList.remove('ridicat'); start = null; };
+  el.classList.add('jg-trage');
+  el.addEventListener('pointerdown', (e) => {
+    if (e.button > 0) return;
+    suprima = false; start = { x: e.clientX, y: e.clientY, id: e.pointerId };
+    // captura de la început: și o tragere repede, care iese din element la prima mișcare, rămâne a lui
+    try { el.setPointerCapture(e.pointerId); } catch { /* fără captură: tragerea merge cât rămâne pe element */ }
   });
+  el.addEventListener('pointermove', (e) => {
+    if (!start || e.pointerId !== start.id || el.disabled) return;
+    if (!fantoma) {
+      if (Math.hypot(e.clientX - start.x, e.clientY - start.y) < 14) return;
+      const r = el.getBoundingClientRect();
+      fantoma = el.cloneNode(true);
+      fantoma.classList.add('jg-fantoma');
+      Object.assign(fantoma.style, { width: `${r.width}px`, height: `${r.height}px` });
+      start.dx = start.x - r.left; start.dy = start.y - r.top;
+      el.closest('.ac-ecran').append(fantoma);
+      el.classList.add('ridicat');
+    }
+    fantoma.style.transform = `translate(${e.clientX - start.dx}px, ${e.clientY - start.dy}px)`;
+  });
+  el.addEventListener('pointerup', (e) => {
+    if (!start) return;
+    if (fantoma) {
+      opreste();
+      suprima = true;
+      const tinta = document.elementFromPoint(e.clientX, e.clientY)?.closest('[data-tinta]');
+      if (tinta) lasa(tinta);
+    }
+    start = null;
+  });
+  el.addEventListener('pointercancel', opreste);
+  el.addEventListener('click', () => { if (suprima) { suprima = false; return; } atinge(); });
 }
 
 /** Deschide jocul peste pagină. `nivel`: mica / mijlocie / mare (grupa din care pornește), dacă îl știm. */
 export async function jocGrupa({ saptamana, zi = 1, nivel = '', inchide }) {
   const { jocul } = await import('/js/mici/continut/jocuri-grupa-toate.mjs');
-  const { titlu, emoji, zile } = await jocul(saptamana);
+  const { titlu, emoji, zile, noi } = await jocul(saptamana);
   if (!zile) throw new Error('Nu avem încă jocul grupei pentru această săptămână.');
   let ziua = Math.min(Math.max(1, Number(zi) || 1), zile.length);
-  const st = { mod: localStorage.getItem('je:joc-grupa-mod') || 'grupa', nivel: NIVELURI[nivel] ? nivel : 'mijlocie' };
+  const st = {
+    mod: localStorage.getItem('je:joc-grupa-mod') || 'grupa',
+    nivel: NIVELURI[nivel] ? nivel : 'mijlocie',
+    lungime: localStorage.getItem('je:joc-grupa-lungime') === 'scurt' ? 'scurt' : 'lung',
+  };
   let lista = [];
   let i = 0;
   let stele = [0, 0];
+  let acum = 0; // echipa care răspunde acum
   let castigat = false; // steaua întrebării curente s-a dat deja
+  let runda = 'zi'; // „zi” (întrebările zilei) sau „memorie”
+  let inJoc = false;
+  let ceas = null; // întoarcerea cărților de memorie
 
   const scena = h('div', { class: 'ac-scena jg-scena', 'aria-live': 'polite' });
   const scor = h('div', { class: 'jg-scor' });
@@ -61,19 +92,20 @@ export async function jocGrupa({ saptamana, zi = 1, nivel = '', inchide }) {
     h('div', { class: 'ac-jos' }, progres));
   const taste = (e) => {
     if (e.key === 'Escape' && !document.fullscreenElement) gata();
-    else if ((e.key === 'ArrowRight' || e.key === 'Enter') && castigat) urmatoarea();
+    else if (runda === 'zi' && inJoc && castigat && (e.key === 'ArrowRight' || e.key === 'Enter')) { e.preventDefault(); urmatoarea(); }
   };
   function gata() {
+    clearTimeout(ceas);
     document.removeEventListener('keydown', taste);
     if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
     ecran.remove();
     document.body.classList.remove('ac-deschis');
     inchide?.();
   }
-  const echipa = () => (st.mod === 'echipe' ? i % 2 : 0);
+  const echipa = () => (st.mod === 'echipe' ? acum : 0);
   function arataScor() {
     scor.replaceChildren(...(st.mod === 'echipe'
-      ? ECHIPE.map((e, k) => h('span', { class: `jg-echipa${lista.length && i < lista.length && echipa() === k ? ' acum' : ''}` }, `${e.emoji} ${e.nume}: ⭐ ${stele[k]}`))
+      ? ECHIPE.map((e, k) => h('span', { class: `jg-echipa${inJoc && echipa() === k ? ' acum' : ''}` }, `${e.emoji} ${e.nume}: ⭐ ${stele[k]}`))
       : [h('span', { class: 'jg-echipa acum' }, `👫 Toată grupa: ⭐ ${stele[0]}`)]));
   }
   function stea() {
@@ -83,35 +115,44 @@ export async function jocGrupa({ saptamana, zi = 1, nivel = '', inchide }) {
     arataScor();
   }
   function urmatoarea() { i += 1; castigat = false; arata(); }
+  const randul = (text = 'Răspund') => (st.mod === 'echipe' ? h('p', { class: `jg-rand echipa-${echipa()}` }, `${text} ${ECHIPE[echipa()].emoji} ${ECHIPE[echipa()].nume}`) : null);
 
-  // ▶ alegerea: cine joacă și ce grupă
+  // ▶ alegerea: cine joacă, ce grupă și cât de lung e jocul
   function alegeri() {
+    clearTimeout(ceas);
+    runda = 'zi'; inJoc = false;
     const rand = (titluR, camp, opt) => h('fieldset', { class: 'jg-alegeri' }, h('legend', {}, titluR),
       ...Object.entries(opt).map(([k, v]) => h('button', { type: 'button', class: `jg-chip${st[camp] === k ? ' activ' : ''}`, 'aria-pressed': st[camp] === k ? 'true' : 'false', onclick: () => { st[camp] = k; alegeri(); } }, v)));
+    const toate = pregateste(zile[ziua - 1], st.nivel, noi?.zile?.[ziua - 1], 'lung').length;
     progres.replaceChildren();
     scor.replaceChildren();
     scena.classList.remove('joc');
+    const porneste = (ce) => { localStorage.setItem('je:joc-grupa-mod', st.mod); localStorage.setItem('je:joc-grupa-lungime', st.lungime); ce(); };
     scena.replaceChildren(h('div', { class: 'ac-cadru' },
-      h('div', { class: 'ac-emoji-mare', 'aria-hidden': 'true' }, '🎲'),
+      h('div', { class: 'ac-emoji-mare jg-emoji-start', 'aria-hidden': 'true' }, '🎲'),
       h('p', { class: 'ac-mare' }, `${ZILE[ziua - 1] || `Ziua ${ziua}`}: jucăm împreună!`),
       h('p', { class: 'ac-mic-text' }, 'Citiți întrebarea cu voce tare. Copiii răspund atingând imaginea, arătând 👍 sau 👎 ori ridicând mâna; dacă au răspuns bine din bancă, apăsați „✓ Au răspuns bine”.'),
       rand('Cine joacă', 'mod', { grupa: '👫 Toată grupa', echipe: `${ECHIPE[0].emoji} ${ECHIPE[0].nume} și ${ECHIPE[1].emoji} ${ECHIPE[1].nume}` }),
       rand('Grupa', 'nivel', NIVELURI),
-      h('button', { class: 'jg-start', type: 'button', onclick: () => { localStorage.setItem('je:joc-grupa-mod', st.mod); start(true); } }, '▶ Începem')));
+      noi?.zile ? rand('Cât jucăm', 'lungime', { scurt: 'Scurt (8)', lung: `Lung (toate: ${toate})` }) : null,
+      h('div', { class: 'jg-educatoare' },
+        h('button', { class: 'jg-start', type: 'button', onclick: () => porneste(() => start(true)) }, '▶ Începem'),
+        noi?.memorie ? h('button', { class: 'jg-start jg-alt', type: 'button', onclick: () => porneste(memorie) }, '🃏 Memorie') : null)));
   }
   function start(direct = false) {
-    lista = pregateste(zile[ziua - 1], st.nivel);
-    i = 0; stele = [0, 0]; castigat = false;
-    if (direct) arata(); else alegeri();
+    clearTimeout(ceas);
+    runda = 'zi';
+    lista = pregateste(zile[ziua - 1], st.nivel, noi?.zile?.[ziua - 1], st.lungime, ziua);
+    i = 0; stele = [0, 0]; castigat = false; acum = 0;
+    if (direct) { inJoc = true; arata(); } else alegeri();
   }
 
   function arata() {
     progres.replaceChildren(...lista.map((_, k) => h('span', { class: `ac-punct${k === i ? ' acum' : k < i ? ' gata' : ''}` })));
+    acum = i % 2;
+    if (i >= lista.length) { inJoc = false; arataScor(); return final(); }
     arataScor();
-    if (i >= lista.length) return final();
     const q = lista[i];
-    const randul = st.mod === 'echipe' ? h('p', { class: `jg-rand echipa-${echipa()}` }, `Răspund ${ECHIPE[echipa()].emoji} ${ECHIPE[echipa()].nume}`) : null;
-    const urm = h('button', { class: 'jg-urm', type: 'button', hidden: true, onclick: urmatoarea }, i === lista.length - 1 ? 'Gata! 🎉' : 'Următoarea →');
     if (q.fel === 'misca') {
       scena.classList.remove('joc');
       castigat = false;
@@ -123,49 +164,241 @@ export async function jocGrupa({ saptamana, zi = 1, nivel = '', inchide }) {
       return;
     }
     scena.classList.add('joc');
+    const urm = h('button', { class: 'jg-urm', type: 'button', hidden: true, onclick: urmatoarea }, i === lista.length - 1 ? 'Gata! 🎉' : 'Următoarea →');
     const raspuns = h('p', { class: 'ac-raspuns', role: 'status' });
+    const spune = (text, bun = false) => { raspuns.textContent = text; raspuns.className = `ac-raspuns${bun ? ' bine' : ''}`; };
+    const reusit = (text) => { spune(text, true); stea(); urm.hidden = false; urm.focus(); };
+    const arataUrm = () => { castigat = true; urm.hidden = false; };
+    // partea de sus: ce fel de joc, cine răspunde, întrebarea, ce mai e de văzut și butoanele educatoarei
+    const sus = (butoane, ...extra) => h('div', { class: 'ac-intrebare' },
+      ETICHETE[q.fel] ? h('p', { class: 'jg-eticheta' }, ETICHETE[q.fel]) : null,
+      randul(),
+      h('p', { class: 'ac-mare' }, q.intrebare),
+      ...extra,
+      h('div', { class: 'jg-educatoare' }, ...butoane, urm));
+    const ctx = { sus, spune, reusit, arataUrm, raspuns };
+    if (q.fel === 'ordoneaza') return ordoneaza(q, ctx);
+    if (q.fel === 'sorteaza') return sorteaza(q, ctx);
+
+    const gol = q.fel === 'model' ? h('span', { class: 'jg-gol' }, '❓') : null;
+    const umple = () => { if (gol) { gol.textContent = q.variante[q.corect].emoji; gol.classList.add('plin'); } };
     const bine = (el) => {
       el?.classList.add('bine');
-      raspuns.textContent = `Bravo! ${q.variante[q.corect].emoji} ${q.variante[q.corect].nume}`;
-      raspuns.className = 'ac-raspuns bine';
-      stea();
-      urm.hidden = false;
-      urm.focus();
+      umple();
+      reusit(`Bravo! ${q.variante[q.corect].emoji} ${q.variante[q.corect].nume}`);
     };
     const butoane = q.variante.map((v, k) => h('button', { class: `ac-varianta${q.fel === 'numara' ? ' jg-cifra' : ''}`, type: 'button', onclick: (e) => {
       if (k === q.corect) bine(e.currentTarget);
       else if (!castigat) {
         e.currentTarget.classList.add('nu');
-        raspuns.textContent = q.indiciu ? `Mai încercăm! ${q.indiciu}` : 'Mai încercăm!';
-        raspuns.className = 'ac-raspuns';
+        spune(q.indiciu ? `Mai încercăm! ${q.indiciu}` : 'Mai încercăm!');
       }
     } }, h('span', { class: 'ac-emoji' }, v.emoji), h('span', {}, v.nume)));
     scena.replaceChildren(
-      h('div', { class: 'ac-intrebare' },
-        randul,
-        h('p', { class: 'ac-mare' }, q.intrebare),
-        q.fel === 'numara' ? h('p', { class: 'jg-numara', 'aria-label': `${q.raspuns} imagini` }, q.arata) : null,
-        h('div', { class: 'jg-educatoare' },
-          h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => bine(butoane[q.corect]) }, '✓ Au răspuns bine'),
-          h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => { butoane[q.corect].classList.add('arata'); raspuns.textContent = `Răspunsul: ${q.variante[q.corect].emoji} ${q.variante[q.corect].nume}`; raspuns.className = 'ac-raspuns'; castigat = true; urm.hidden = false; } }, '👁 Arată răspunsul'),
-          urm)),
+      sus([
+        h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => bine(butoane[q.corect]) }, '✓ Au răspuns bine'),
+        h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => { butoane[q.corect].classList.add('arata'); umple(); spune(`Răspunsul: ${q.variante[q.corect].emoji} ${q.variante[q.corect].nume}`); arataUrm(); } }, '👁 Arată răspunsul'),
+      ],
+      q.fel === 'numara' ? h('p', { class: 'jg-numara', 'aria-label': `${q.raspuns} imagini` }, q.arata) : null,
+      q.fel === 'model' ? h('p', { class: 'jg-sir', 'aria-label': 'Șirul de imagini; ultima lipsește' }, ...q.sir.map((e) => h('span', {}, e)), gol) : null),
       raspuns,
       h('div', { class: 'ac-variante' }, ...butoane));
   }
 
+  // 🧩 Ordonează povestea: copiii ating cartonașele în ordinea în care se întâmplă (sau le trag în căsuțe)
+  function ordoneaza(q, { sus, spune, reusit, arataUrm, raspuns }) {
+    const n = q.pasi.length;
+    let pus = 0;
+    const locuri = q.pasi.map((_, k) => h('div', { class: 'jg-loc', 'data-tinta': 'loc' }, h('span', { class: 'jg-loc-nr' }, String(k + 1))));
+    const carti = [];
+    const puneLa = (k) => {
+      const p = q.pasi[k];
+      locuri[k].classList.add('plin');
+      locuri[k].replaceChildren(h('span', { class: 'jg-loc-nr' }, String(k + 1)), h('span', { class: 'jg-loc-emoji' }, p.emoji), h('span', { class: 'jg-loc-text' }, p.nume));
+      carti[k].classList.add('pus');
+      carti[k].disabled = true;
+    };
+    const BRAVO = 'Bravo! Asta e ordinea. Spunem povestea împreună, de la 1!';
+    const tot = (cuStea) => {
+      if (castigat) return;
+      for (let k = pus; k < n; k += 1) puneLa(k);
+      pus = n;
+      if (cuStea) reusit(BRAVO);
+      else { spune('Asta e ordinea. Spunem povestea împreună, de la 1!'); arataUrm(); }
+    };
+    const incearca = (k, el) => {
+      if (pus >= n || castigat) return;
+      if (k === pus) {
+        puneLa(k); pus += 1;
+        if (pus === n) reusit(BRAVO);
+        else spune(`Da! ${pus}. ${q.pasi[k].nume} Ce urmează?`, true);
+      } else {
+        el.classList.remove('nu'); void el.offsetWidth; el.classList.add('nu');
+        spune(pus ? `Mai încercăm! Ce se întâmplă după „${q.pasi[pus - 1].nume.replace(/[.!?]$/, '')}”?` : 'Mai încercăm! Ce se întâmplă mai întâi?');
+      }
+    };
+    for (const k of q.ordine) {
+      const p = q.pasi[k];
+      const b = h('button', { class: 'ac-varianta jg-carte', type: 'button' }, h('span', { class: 'ac-emoji' }, p.emoji), h('span', { class: 'jg-carte-text' }, p.nume));
+      tragere(b, () => incearca(k, b), () => incearca(k, b));
+      carti[k] = b;
+    }
+    scena.replaceChildren(
+      sus([
+        h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => tot(true) }, '✓ Au răspuns bine'),
+        h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => tot(false) }, '👁 Arată răspunsul'),
+      ], h('p', { class: 'ac-mic-text' }, 'Atingeți cartonașele în ordine (sau trageți-le în căsuțe): ce se întâmplă mai întâi?')),
+      h('div', { class: `jg-locuri cate-${n}` }, ...locuri),
+      raspuns,
+      h('div', { class: 'ac-variante jg-carti' }, ...q.ordine.map((k) => carti[k])));
+  }
+
+  // 🧺 Sortează: atingeți o imagine, apoi coșul ei (sau trageți imaginea în coș)
+  function sorteaza(q, { sus, spune, reusit, arataUrm, raspuns }) {
+    let aleasa = null;
+    let ramase = q.obiecte.length;
+    const butoane = [];
+    const continut = q.cosuri.map(() => h('span', { class: 'jg-cos-obiecte' }));
+    const pune = (o, k) => {
+      continut[o.cos].append(h('span', { class: 'jg-cos-obiect', title: o.nume }, o.emoji));
+      butoane[k].classList.remove('ales');
+      butoane[k].classList.add('pus');
+      butoane[k].disabled = true;
+      ramase -= 1;
+    };
+    const BRAVO = 'Bravo! Fiecare imagine e la locul ei.';
+    const alege = (k) => {
+      if (castigat) return;
+      aleasa = aleasa === k ? null : k;
+      butoane.forEach((b, j) => { b.classList.toggle('ales', j === aleasa); b.setAttribute('aria-pressed', j === aleasa ? 'true' : 'false'); });
+      spune(aleasa === null ? '' : `${q.obiecte[k].emoji} ${q.obiecte[k].nume}: în care coș?`);
+    };
+    const incearca = (k, c) => {
+      if (castigat || k === null || butoane[k].disabled) return;
+      const o = q.obiecte[k];
+      aleasa = null;
+      butoane[k].classList.remove('ales');
+      butoane[k].setAttribute('aria-pressed', 'false');
+      if (o.cos === c) {
+        pune(o, k);
+        if (!ramase) reusit(BRAVO);
+        else spune(`Da! ${o.emoji} ${o.nume}: ${q.cosuri[c].nume}.`, true);
+      } else {
+        const b = butoane[k];
+        b.classList.remove('nu'); void b.offsetWidth; b.classList.add('nu');
+        spune(`Mai încercăm! ${o.emoji} ${o.nume} nu e „${q.cosuri[c].nume}”.`);
+      }
+    };
+    const cosuri = q.cosuri.map((c, k) => h('button', { class: 'jg-cos', type: 'button', 'data-tinta': String(k), 'aria-label': `Coșul: ${c.nume}`, onclick: () => (aleasa === null ? spune('Atingeți întâi o imagine de jos, apoi coșul ei.') : incearca(aleasa, k)) },
+      h('span', { class: 'jg-cos-cap' }, h('span', { class: 'jg-cos-emoji' }, c.emoji), h('span', {}, c.nume)), continut[k]));
+    q.obiecte.forEach((o, k) => {
+      const b = h('button', { class: 'ac-varianta jg-obiect', type: 'button', 'aria-pressed': 'false' }, h('span', { class: 'ac-emoji' }, o.emoji), h('span', {}, o.nume));
+      tragere(b, () => alege(k), (tinta) => incearca(k, Number(tinta.dataset.tinta)));
+      butoane.push(b);
+    });
+    const tot = (cuStea) => {
+      if (castigat) return;
+      q.obiecte.forEach((o, k) => { if (!butoane[k].disabled) pune(o, k); });
+      if (cuStea) reusit(BRAVO);
+      else { spune('Așa se sortează. Spunem împreună ce e în fiecare coș!'); arataUrm(); }
+    };
+    scena.replaceChildren(
+      sus([
+        h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => tot(true) }, '✓ Au răspuns bine'),
+        h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => tot(false) }, '👁 Arată răspunsul'),
+      ], h('p', { class: 'ac-mic-text' }, 'Atingeți o imagine, apoi coșul ei (sau trageți imaginea în coș).')),
+      h('div', { class: `jg-cosuri cate-${q.cosuri.length}` }, ...cosuri),
+      raspuns,
+      h('div', { class: `ac-variante jg-obiecte cate-${q.obiecte.length}` }, ...butoane));
+  }
+
+  // 🃏 Memorie: cărțile stau cu fața în jos; grupa (sau echipele, pe rând) întoarce câte două și caută perechile
+  function memorie() {
+    clearTimeout(ceas);
+    runda = 'memorie'; inJoc = true;
+    const { perechi, carti } = pregatesteMemorie(noi.memorie, st.nivel);
+    stele = [0, 0]; acum = 0; castigat = false;
+    let deschise = [];
+    let gasite = 0;
+    let blocat = false;
+    const raspuns = h('p', { class: 'ac-raspuns', role: 'status' });
+    const rand = h('div', { class: 'jg-rand-loc' });
+    const puncte = () => progres.replaceChildren(...perechi.map((_, k) => h('span', { class: `ac-punct${k < gasite ? ' gata' : ''}` })));
+    const randNou = () => { rand.replaceChildren(...[randul('Întorc')].filter(Boolean)); arataScor(); };
+    const fata = (b, sus) => {
+      const p = perechi[Number(b.dataset.p)];
+      b.classList.toggle('intoarsa', sus);
+      b.replaceChildren(...(sus ? [h('span', { class: 'ac-emoji' }, p.emoji), h('span', {}, p.nume)] : [h('span', { class: 'jg-mem-spate', 'aria-hidden': 'true' }, '❓')]));
+      b.setAttribute('aria-label', sus ? p.nume : `Cartea ${Number(b.dataset.i) + 1}, cu fața în jos`);
+    };
+    const intoarceInapoi = () => {
+      clearTimeout(ceas);
+      for (const b of deschise) fata(b, false);
+      deschise = []; blocat = false;
+      raspuns.textContent = '';
+      if (st.mod === 'echipe') acum = 1 - acum;
+      randNou();
+    };
+    const atinge = (b) => {
+      if (blocat) { intoarceInapoi(); return; } // o atingere grăbește întoarcerea
+      if (b.classList.contains('intoarsa')) return;
+      fata(b, true);
+      deschise.push(b);
+      if (deschise.length < 2) { raspuns.textContent = 'Unde e perechea?'; raspuns.className = 'ac-raspuns'; return; }
+      const [a, c] = deschise;
+      const p = perechi[Number(a.dataset.p)];
+      if (a.dataset.p === c.dataset.p) {
+        a.classList.add('gasita'); c.classList.add('gasita');
+        a.disabled = true; c.disabled = true;
+        gasite += 1; stele[echipa()] += 1; deschise = [];
+        puncte();
+        raspuns.textContent = `Pereche! ${p.emoji} ${p.nume}`; raspuns.className = 'ac-raspuns bine';
+        if (gasite === perechi.length) { arataScor(); ceas = setTimeout(() => { inJoc = false; arataScor(); final(); }, 1400); return; }
+        if (st.mod === 'echipe') acum = 1 - acum;
+        randNou();
+      } else {
+        blocat = true;
+        raspuns.textContent = 'Nu sunt la fel. Țineți minte unde sunt!'; raspuns.className = 'ac-raspuns';
+        ceas = setTimeout(intoarceInapoi, 1800);
+      }
+    };
+    const grila = h('div', { class: `jg-memorie carti-${carti.length}` }, ...carti.map((p, k) => {
+      const b = h('button', { class: 'jg-mem', type: 'button', 'data-p': String(p), 'data-i': String(k), onclick: () => atinge(b) });
+      fata(b, false);
+      return b;
+    }));
+    scena.classList.add('joc');
+    scena.replaceChildren(
+      h('div', { class: 'ac-intrebare' },
+        h('p', { class: 'jg-eticheta' }, `🃏 Memorie · ${emoji} ${titlu}`),
+        rand,
+        h('p', { class: 'ac-mare jg-mem-titlu' }, 'Întoarceți două cărți. Sunt la fel?'),
+        h('div', { class: 'jg-educatoare' },
+          h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: memorie }, '🔁 De la capăt'),
+          h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => start(false) }, '🎲 Jocul zilei'))),
+      raspuns,
+      grila);
+    puncte();
+    randNou();
+  }
+
   function final() {
+    clearTimeout(ceas);
     scena.classList.remove('joc');
     const text = st.mod === 'echipe'
       ? `${ECHIPE[0].emoji} ${ECHIPE[0].nume}: ${stele[0]} ⭐ · ${ECHIPE[1].emoji} ${ECHIPE[1].nume}: ${stele[1]} ⭐`
       : `Grupa a strâns ${stele[0]} ${stele[0] === 1 ? 'stea' : 'stele'} ⭐`;
+    const mem = runda === 'memorie';
     scena.replaceChildren(h('div', { class: 'ac-cadru' },
-      h('div', { class: 'ac-emoji-mare', 'aria-hidden': 'true' }, '🎉'),
-      h('p', { class: 'ac-mare' }, st.mod === 'echipe' ? 'Bravo, amândouă echipele!' : 'Bravo, grupa!'),
+      h('div', { class: 'ac-emoji-mare', 'aria-hidden': 'true' }, mem ? '🃏' : '🎉'),
+      h('p', { class: 'ac-mare' }, `${mem ? 'Toate perechile! ' : ''}${st.mod === 'echipe' ? 'Bravo, amândouă echipele!' : 'Bravo, grupa!'}`),
       h('p', { class: 'ac-cuvant' }, text),
       h('p', { class: 'ac-mic-text' }, 'Aplaudăm toți împreună! 👏'),
       h('div', { class: 'jg-educatoare' },
-        h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => start(true) }, '🔁 Încă o dată'),
-        ziua < zile.length ? h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => { ziua += 1; alegZi.value = String(ziua); start(true); } }, `${ZILE[ziua] || 'Ziua următoare'} →`) : null,
+        h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => (mem ? memorie() : start(true)) }, '🔁 Încă o dată'),
+        !mem && noi?.memorie ? h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: memorie }, '🃏 Memorie') : null,
+        mem ? h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => start(false) }, '🎲 Jocul zilei') : null,
+        !mem && ziua < zile.length ? h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => { ziua += 1; alegZi.value = String(ziua); start(true); } }, `${ZILE[ziua] || 'Ziua următoare'} →`) : null,
         h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => gata() }, '✕ Închide'))));
   }
 

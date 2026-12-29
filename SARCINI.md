@@ -101,6 +101,32 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   variantele greșite de siguranță arătate ca greșite („o gust” la pastila de pe jos, „gătește la aragaz”); pauzele cu
   un picior ridicat sau cu palmele pe podea (spațiu între copii). Emoji din 2018–2019 (🪁 🩰 🧊 🦺 🩺 🪑) pot lipsi pe
   televizoare foarte vechi.
+- [x] **🎲 Jocul grupei v2 + 🗺️ Harta anului** (Flavian 28.12: „să dezvoltăm conținutul jocurilor și activităților”). Gata
+  în v138, nepublicat. Jocuri noi pe tema zilei, în fiecare zi a celor 36 de săptămâni: **🧩 Ordonează povestea** (180),
+  **🧺 Sortează** (180, dintre care 48 cu 3 coșuri; 1.434 de imagini), **🔁 Continuă modelul** (180) și **🃏 Memorie** (36 de
+  seturi a câte 6 perechi). Fișierele: `public/js/mici/continut/jocuri-grupa-noi-<tema>.mjs` (încărcate doar la joc),
+  regulile pe niveluri în `public/js/centru/joc-grupa-reguli.mjs` (testate în `test/joc-grupa.test.js`). Harta: `hartaAnului`
+  în `public/js/centru/an-grupa.js` (butoane în „🗓️ Anul grupei” și „Azi la grupă”). Decizii:
+  - „Lung” (toate, 11 jocuri) e implicit; **Scurt (8)** amestecă jocurile noi printre întrebări (pentru 10 minute). Alegerea
+    se ține minte pe calculator (`je:joc-grupa-lungime`), ca și modul (toată grupa / echipe).
+  - Pe niveluri: mică = 3 cartonașe, 2 coșuri × 2 imagini, model AB cu 2 variante, 6 cărți; mijlocie = 4 cartonașe,
+    2 coșuri × 3, model AAB (zilele impare) / ABB (pare), 8 cărți; mare = 4 cartonașe, toate coșurile (3 × 3 sau 2 × 4),
+    model ABC, 12 cărți. La două coșuri, întrebarea care numește trei („Dimineața, la prânz sau seara?”) se scurtează
+    singură („Dimineața sau la prânz?”). Unde pasul din mijloc e greu, povestea grupei mici scoate alt pas (`mica`).
+  - Memorie: echipele întorc pe rând după fiecare încercare (și după o pereche), ca toți copiii să ajungă la tablă; o
+    pereche = o stea pentru echipă, la final se aplaudă amândouă. Nepotrivirea se întoarce după 1,8 s (o atingere o grăbește).
+  - Tragerea merge cu degetul și cu mouse-ul (captura de la atingere), dar atingerea simplă face același lucru: pe tablele
+    care nu trag bine, copilul atinge imaginea și apoi coșul / cartonașele în ordine.
+  - Fără emoji mai noi de Unicode 13 (🛝 🫧 🪺…): pe calculatoarele vechi de la videoproiector apar ca pătrățele (test).
+  - Harta: mascota (🐻 🐰 🦊 🐢 🦉 🐞 🐸 🦁) și ce a sărbătorit deja se țin pe calculatorul de la grupă (localStorage,
+    `je:harta-mascota-<grupă>`, `je:harta-<grupă>`): serverul nu are câmp de mascotă, iar harta e doar de privit. Pe un
+    calculator nou se sărbătorește o dată ultima săptămână bifată. Insigna „🏅 Am terminat tema!” când toate săptămânile
+    temei din planul grupei sunt bifate. Grupele demo au planul propus cu 13 / 14 / 15 săptămâni bifate.
+  - De verificat de o educatoare: poveștile de ordonat unde ordinea poate fi discutată (ex. „Cum ne pregătim de somn?”, „Cum trecem prin casă dimineața?”),
+    sortările cu răspunsuri la limită (reciclarea, „unde locuiește fiecare”), zilele săptămânii cu 1️⃣ 2️⃣ 3️⃣ (ușor de
+    ghicit după cifre: e un exercițiu de cifre, nu de memorie).
+  - [ ] Idei pentru mai târziu: un set de memorie „imagine + umbră” sau „mamă + pui”; o rundă „Ordonează” cu 5 cartonașe
+    pentru grupa mare spre sfârșitul anului; harta tipărită (A3) pentru clasă.
 - [ ] **Analiza pieței (Flavian 28.12)**: aplicațiile din România și din străinătate pentru grădinițe, after-school și jocuri
   3–6 ani; lista de ce putem dezvolta în plus, apoi dezvoltăm în paralel. În lucru: 3 analize (agenți).
   - [x] **🚪 Sosirea, plecarea și „cine îl ia” la grădiniță** (grădinițe #4): aceeași filă și același cod ca la after-school
