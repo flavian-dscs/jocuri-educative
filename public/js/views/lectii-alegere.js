@@ -228,6 +228,23 @@ export function alegereLectii(cls, profQuestions) {
     ].map(([v, t]) => h('option', { value: v, selected: v === stare.profesor }, t)),
   );
 
+  // ---------- 4. Formatele întrebărilor (Ș1): doar clasice sau amestecate cu cele noi; se ține minte pe dispozitiv ----------
+  const formateAlese = () => {
+    try {
+      return localStorage.getItem('jocuri:formate') === 'clasice' ? 'clasice' : 'amestecate';
+    } catch {
+      return 'amestecate';
+    }
+  };
+  const selFormate = h(
+    'select',
+    { onchange: (e) => localStorage.setItem('jocuri:formate', e.target.value) },
+    [
+      ['amestecate', 'Amestecate (recomandat)'],
+      ['clasice', 'Doar clasice'],
+    ].map(([v, t]) => h('option', { value: v, selected: v === formateAlese() }, t)),
+  );
+
   const el = h(
     'section',
     { class: 'card' },
@@ -244,6 +261,13 @@ export function alegereLectii(cls, profQuestions) {
         { class: 'field field-ingust' },
         h('span', {}, `3. Întrebările profesorilor${grade != null ? ` (${aleClasei.length} pentru ${['clasa pregătitoare', 'clasa I', 'clasa a II-a', 'clasa a III-a', 'clasa a IV-a'][grade]})` : ''}`),
         selProf,
+      ),
+      h(
+        'label',
+        { class: 'field field-ingust' },
+        h('span', {}, '4. Formate'),
+        selFormate,
+        h('small', { class: 'muted' }, 'Amestecate: printre întrebările cu variante apar și Adevărat sau nu?, Unește perechile, Ordonează, Sortează în coșuri, Dreapta numerelor și Scrie răspunsul.'),
       ),
     ),
   );

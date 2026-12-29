@@ -350,7 +350,7 @@
       for (let i = 0; i < 6 && ex.potrivire; i++) ex = ctx.intrebare(); // la duel: întrebări cu variante (nu „unește”)
       // dreapta vede variantele în altă ordine (pe același ecran nu se poate copia)
       const ord = ctx.shuffle(ex.choices.map((_, i) => i));
-      const exPentru = { left: ex, right: ex.potrivire ? ex : { ...ex, choices: ord.map((i) => ex.choices[i]), correctIndex: ord.indexOf(ex.correctIndex) } };
+      const exPentru = { left: ex, right: ex.potrivire || ex.format ? ex : { ...ex, choices: ord.map((i) => ex.choices[i]), correctIndex: ord.indexOf(ex.correctIndex) } };
       const st = (cur = { k: nrEx, ex, start: performance.now(), rez: { left: null, right: null }, pierdut: {}, noduri: {}, decis: false });
       golesteVerdicte();
       deseneazaTabela();

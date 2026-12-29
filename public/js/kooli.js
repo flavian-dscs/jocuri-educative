@@ -551,7 +551,7 @@ async function inregistrate(text, lang, voce) {
  * dacă nu e înregistrată nicio propoziție, vocea de pe server (doar în română); altfel nimic.
  * cheie = textul după care se caută fișierele înregistrate; deServer = textul trimis serverului.
  */
-function pregateste(cheie, lang, id, deServer = cheie, voce = undefined) {
+function pregateste(cheie, lang, id, deServer = cheie, voce = undefined, doarInregistrat = false) {
   const gata = inregistrate(cheie, lang, voce);
   return async () => {
     const fis = await gata;
@@ -563,7 +563,7 @@ function pregateste(cheie, lang, id, deServer = cheie, voce = undefined) {
       }
       return;
     }
-    if (voce || limbaScurta(lang) !== 'ro' || !copil || faraServer) return; // serverul are doar vocea lui Kooli
+    if (doarInregistrat || voce || limbaScurta(lang) !== 'ro' || !copil || faraServer) return; // serverul are doar vocea lui Kooli
     const f = await preiaSigur(`/api/familie/copii/${copil.id}/voce.mp3?r=3&v=${voceKooli()}&t=${encodeURIComponent(deServer)}`, () => id === citire);
     if (f && id === citire) await reda(f, deServer);
   };
@@ -600,7 +600,10 @@ export const cititor = {
       if (v) parti.push({ t: v, lang, el });
     };
     const P = ex.potrivire;
-    if (P) {
+    // formatele noi ale jocurilor (Ș1): doar textele lor exacte, și doar cu vocea deja înregistrată
+    const doarInregistrat = Array.isArray(ex.vorbire);
+    if (doarInregistrat) ex.vorbire.forEach((t) => adauga(t, limba(ex.vorbire)));
+    else if (P) {
       adauga(P.enunt);
       const lang = limba(P.perechi.map((x) => x[0]));
       const butA = nod ? [...nod.querySelectorAll('.pot-a')] : [];
@@ -617,7 +620,7 @@ export const cititor = {
       }
       (ex.choices || []).forEach((x, i) => adauga(x, lang, but[i]));
     }
-    const spuneri = parti.map((p) => pregateste(p.t, p.lang, id)); // toate se descarcă deodată
+    const spuneri = parti.map((p) => pregateste(p.t, p.lang, id, p.t, undefined, doarInregistrat)); // toate se descarcă deodată
     for (let i = 0; i < parti.length; i++) {
       if (id !== citire || nod?.classList.contains('raspuns-dat') || (nod && !nod.isConnected)) break;
       const p = parti[i];

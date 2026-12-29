@@ -254,6 +254,7 @@ export default [
       'Unele jocuri au nevoie de un adversar (de exemplu X și 0, Vapoare, Fazan, Quiz Arena), deci nu au modul „singur”: copilul le joacă cu Kooli, cu familia sau cu un prieten.',
       'Un joc închis spune copilului când se deschide: singur, după un număr de lecții terminate, sau ales de copil din **🗝️ Cufărul cu jocuri**, cu cheile câștigate învățând.',
       'Cu un prieten se joacă doar cu prietenii aprobați de dumneavoastră. Timpul din jocuri intră în limita pe zi.',
+      'Ca la clasă, printre întrebările cu variante apar și formate noi: Adevărat sau nu?, Unește perechile, Ordonează, Sortează în coșuri, Dreapta numerelor și Scrie răspunsul (cu tastele de pe ecran). La pregătitoare și clasa I nu au cronometru; jucat online cu un prieten, întrebările rămân clasice.',
     ],
   },
   {
