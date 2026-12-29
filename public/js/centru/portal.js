@@ -475,7 +475,8 @@ async function grupaPagina(id, fila) {
       link('📖 Programul zilei', `${B}/saptamani/${c.id}?grupa=${id}`, 'g-btn alb mic'),
       dimineata(c),
       btn('🖥️ Arată copiilor azi', () => arataCopiilor(c.id), 'mic'),
-      btn('🎲 Jocul grupei', () => jocGrupa(c.id, 0, info?.nivel || g.nivel), 'mic'));
+      btn('🎲 Jocul grupei', () => jocGrupa(c.id, 0, info?.nivel || g.nivel), 'mic'),
+      btn('🗺️ Harta anului', () => import('./an-grupa.js').then((m) => m.hartaAnului(pl, g)).catch((e) => alert(e.message)), 'mic')); // 🗺️ an-grupa.js
   }).catch(() => {});
   pagina(
     h('div', { class: 'g-titlu' }, link('← Grupele', B, 'g-inapoi'), h('h1', {}, g.nume), h('p', { class: 'g-muted' }, [g.nivel_text, g.program_text, `${g.copii} copii`, g.educatoare.map((e) => e.name).join(', ')].filter(Boolean).join(' · '))),

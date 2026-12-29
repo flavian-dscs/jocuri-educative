@@ -87,7 +87,8 @@ export async function filaAn(loc, g, _d, r = null, u = null) {
         h('span', { class: 'g-mic' }, 'Părinții grupei o văd pe pagina lor, cu mesajul săptămânii.'),
         h('div', { class: 'g-rand' }, link('📖 Deschide programul săptămânii', `${B}/saptamani/${curenta.saptamana.id}?grupa=${g.id}`, 'g-btn'),
           btn('🖥️ Arată copiilor azi', () => arataCopiilor(curenta.saptamana.id), 'alb'),
-          btn('🎲 Jocul grupei', () => jocGrupa(curenta.saptamana.id, 0, g.nivel), 'alb'))) : null,
+          btn('🎲 Jocul grupei', () => jocGrupa(curenta.saptamana.id, 0, g.nivel), 'alb'),
+          btn('🗺️ Harta anului', () => hartaAnului(r, g), 'alb'))) : h('div', { class: 'g-rand' }, btn('🗺️ Harta anului', () => hartaAnului(r, g), 'alb')),
       mLoc),
     card(null, lista),
     card('🧭 Tot anul dintr-o privire',
@@ -96,6 +97,141 @@ export async function filaAn(loc, g, _d, r = null, u = null) {
       tabelDz ? h('p', { class: 'g-mic' }, `Și pe cele 5 domenii de dezvoltare din curriculum: ${dz.map(([k, v]) => `${k}. ${v}`).join('; ')}. O activitate susține de obicei 2–3 domenii; etichetele sunt propunerile noastre.`) : null,
       tabelDz ? h('div', { class: 'g-tabel-loc' }, tabelDz) : null,
       fara.length ? nota(`Fără nicio săptămână încă: ${fara.join(', ')}. Pregătim materialul pentru tot anul.`) : null));
+}
+
+// ---------------------------------------------------------------- 🗺️ harta anului grupei (pe videoproiector)
+// Cele 36 de săptămâni ca un drum cu 36 de opriri: săptămânile bifate „✓ Am terminat” se aprind, mascota grupei stă
+// pe săptămâna în curs, iar o săptămână nou aprinsă (sau o temă anuală terminată: „🏅 Am terminat tema!”) e sărbătorită.
+// Doar de privit: fără puncte, fără clasamente. Ce a văzut deja ecranul se ține minte pe calculator (localStorage).
+const TEME_HARTA = {
+  'cine-sunt': ['🧒', 'Cine sunt?'], 'cand-cum-de-ce': ['🌦️', 'Când, cum, de ce?'], 'pe-pamant': ['🌍', 'Pe pământ'],
+  'cine-planifica': ['🗂️', 'Cine planifică?'], 'ce-simtim': ['💗', 'Ce simțim?'], 'ce-vreau-sa-fiu': ['🚀', 'Ce vreau să fiu?'],
+};
+const MASCOTE = ['🐻', '🐰', '🦊', '🐢', '🦉', '🐞', '🐸', '🦁'];
+
+/** Ce e aprins pe hartă și ce e nou de la ultima privire (săptămâni și teme terminate). */
+export function stareHarta(r, vazut) {
+  const aprinse = r.sloturi.filter((s) => s.saptamana && s.facut).map((s) => s.slot);
+  const teme = Object.keys(r.teme).map((k) => {
+    const sl = r.sloturi.filter((s) => s.saptamana?.tema === k);
+    return { id: k, nume: r.teme[k], total: sl.length, facute: sl.filter((s) => s.facut).length, gata: sl.length > 0 && sl.every((s) => s.facut) };
+  });
+  const ultima = [...r.sloturi].filter((s) => s.saptamana && s.facut).sort((a, b) => String(a.facut_la || '').localeCompare(String(b.facut_la || '')) || a.slot - b.slot).at(-1);
+  const noi = vazut ? aprinse.filter((x) => !vazut.aprinse?.includes(x)) : ultima ? [ultima.slot] : [];
+  const temeNoi = teme.filter((t) => t.gata && (vazut ? !vazut.teme?.includes(t.id) : r.sloturi.some((s) => noi.includes(s.slot) && s.saptamana.tema === t.id)));
+  return { aprinse, teme, noi, temeNoi };
+}
+
+/** 🗺️ Deschide harta anului peste pagină. `r` e planul grupei (GET …/plan), `g` grupa. */
+export function hartaAnului(r, g = r.grupa) {
+  const cheie = `je:harta-${g.id}`;
+  let vazut = null;
+  try { vazut = JSON.parse(localStorage.getItem(cheie) || 'null'); } catch { vazut = null; }
+  const { aprinse, teme, noi, temeNoi } = stareHarta(r, vazut);
+  localStorage.setItem(cheie, JSON.stringify({ aprinse, teme: teme.filter((t) => t.gata).map((t) => t.id) }));
+  let mascota = localStorage.getItem(`je:harta-mascota-${g.id}`) || MASCOTE[0];
+  const cuTema = r.sloturi.filter((s) => s.saptamana).length;
+
+  const harta = h('div', { class: 'ha-harta' });
+  const drum = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  drum.setAttribute('class', 'ha-drum');
+  drum.setAttribute('aria-hidden', 'true');
+  const opriri = r.sloturi.map((s) => {
+    const w = s.saptamana;
+    const t = w ? TEME_HARTA[w.tema] : null;
+    const stare = !w ? 'liberă' : s.facut ? 'am făcut-o' : s.slot === r.curenta ? 'acum' : 'urmează';
+    return h('li', { class: `ha-oprire${w ? ` tema-h-${w.tema}` : ' gol'}${s.facut ? ' aprins' : ''}${s.slot === r.curenta ? ' curenta' : ''}${noi.includes(s.slot) ? ' nou' : ''}`, 'aria-label': `Săptămâna ${s.slot}: ${w ? `${w.titlu}, ${stare}` : 'liberă'}`, title: w ? `${w.titlu}${t ? ` · ${t[1]}` : ''}` : 'Săptămână liberă' },
+      h('span', { class: 'ha-cerc', 'aria-hidden': 'true' }, w ? w.emoji : '🌿', h('span', { class: 'ha-nr' }, String(s.slot))),
+      h('span', { class: 'ha-nume', 'aria-hidden': 'true' }, w ? w.titlu : 'liberă'));
+  });
+  const lista = h('ol', { class: 'ha-opriri' }, ...opriri);
+  const mascotaEl = h('div', { class: 'ha-mascota', 'aria-hidden': 'true' }, mascota);
+  harta.append(drum, lista, mascotaEl);
+  const anunt = h('p', { class: 'ha-anunt', role: 'status' });
+  const insigne = h('div', { class: 'ha-insigne' }, ...teme.map((t) => h('span', { class: `ha-insigna tema-h-${t.id}${t.gata ? ' gata' : ''}${temeNoi.includes(t) ? ' nou' : ''}`, title: t.nume },
+    t.gata ? '🏅 ' : `${TEME_HARTA[t.id]?.[0] || '⭐'} `, TEME_HARTA[t.id]?.[1] || t.nume, h('small', {}, t.gata ? ' Am terminat tema!' : ` ${t.facute}/${t.total}`))));
+  const btnMascota = h('button', { class: 'ac-mic', type: 'button', 'aria-label': 'Schimbă mascota grupei', onclick: () => {
+    mascota = MASCOTE[(MASCOTE.indexOf(mascota) + 1) % MASCOTE.length];
+    localStorage.setItem(`je:harta-mascota-${g.id}`, mascota);
+    mascotaEl.textContent = mascota;
+    btnMascota.textContent = `Mascota: ${mascota}`;
+  } }, `Mascota: ${mascota}`);
+  const ecran = h('div', { class: 'ac-ecran ha-ecran', role: 'dialog', 'aria-modal': 'true', 'aria-label': `Harta anului: ${g.nume}` },
+    h('div', { class: 'ac-sus' },
+      h('span', { class: 'ac-titlu' }, `🗺️ Harta anului · ${g.nume}`),
+      h('span', { class: 'jg-echipa' }, `✨ ${aprinse.length} din ${cuTema} săptămâni`),
+      h('span', { class: 'ac-spatiu' }), btnMascota,
+      h('button', { class: 'ac-mic', type: 'button', onclick: () => { const x = document.fullscreenElement ? document.exitFullscreen() : ecran.requestFullscreen?.(); x?.catch?.(() => {}); } }, '⛶ Tot ecranul'),
+      h('button', { class: 'ac-mic', type: 'button', onclick: () => inchide() }, '✕ Închide')),
+    h('div', { class: 'ac-scena ha-scena' }, harta, anunt),
+    h('div', { class: 'ac-jos' }, insigne));
+
+  // drumul șerpuit: rândurile merg pe rând spre dreapta și spre stânga; liniile dintre opriri se desenează după așezare
+  const coloane = () => (harta.clientWidth >= 1000 ? 9 : harta.clientWidth >= 620 ? 6 : 4);
+  const centru = (el) => {
+    const b = el.querySelector('.ha-cerc').getBoundingClientRect();
+    const a = harta.getBoundingClientRect();
+    return [b.left - a.left + b.width / 2 + harta.scrollLeft, b.top - a.top + b.height / 2 + harta.scrollTop, b.height];
+  };
+  // mascota stă pe drum, lângă oprire, de partea de unde a venit (rândurile șerpuiesc)
+  const pozaMascota = (k, cuMers = false) => {
+    const el = opriri[k];
+    if (!el) { mascotaEl.hidden = true; return; }
+    const [x, y, d] = centru(el);
+    const dinDreapta = k > 0 && centru(opriri[k - 1])[0] > x + 4;
+    const lat = mascotaEl.offsetWidth || 48;
+    mascotaEl.classList.toggle('merge', cuMers);
+    Object.assign(mascotaEl.style, { left: `${x + (dinDreapta ? 1 : -1) * (d / 2 + lat / 2 - 6)}px`, top: `${y + d / 2}px` });
+  };
+  const aseaza = () => {
+    const c = coloane();
+    lista.style.gridTemplateColumns = `repeat(${c}, minmax(0, 1fr))`;
+    opriri.forEach((el, i) => {
+      const rand = Math.floor(i / c);
+      el.style.gridRow = String(rand + 1);
+      el.style.gridColumn = String(rand % 2 ? c - (i % c) : (i % c) + 1);
+    });
+    const p = opriri.map(centru);
+    drum.setAttribute('width', String(harta.scrollWidth));
+    drum.setAttribute('height', String(harta.scrollHeight));
+    const linie = (a, b, cls) => `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" class="${cls}"/>`;
+    drum.innerHTML = p.slice(1).map((b, i) => linie(p[i], b, r.sloturi[i].facut && r.sloturi[i + 1].facut ? 'aprins' : 'stins')).join('');
+    pozaMascota((r.curenta || 1) - 1);
+  };
+  const laSchimbare = () => aseaza();
+  const taste = (e) => { if (e.key === 'Escape' && !document.fullscreenElement) inchide(); };
+  let ceas = null;
+  function inchide() {
+    clearTimeout(ceas);
+    window.removeEventListener('resize', laSchimbare);
+    document.removeEventListener('keydown', taste);
+    if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+    ecran.remove();
+    document.body.classList.remove('ac-deschis');
+  }
+  document.addEventListener('keydown', taste);
+  window.addEventListener('resize', laSchimbare);
+  document.body.classList.add('ac-deschis');
+  document.body.append(ecran);
+  aseaza();
+
+  // 🎉 sărbătoarea: mascota pornește de la oprirea de dinainte, săptămâna nouă se aprinde cu steluțe
+  if (noi.length) {
+    const prima = Math.min(...noi);
+    pozaMascota(Math.max(0, prima - 2));
+    const s = r.sloturi.find((x) => x.slot === Math.max(...noi));
+    anunt.textContent = temeNoi.length
+      ? `🏅 Am terminat tema „${temeNoi.map((t) => TEME_HARTA[t.id]?.[1] || t.nume).join('”, „')}”! Bravo, grupa!`
+      : `🎉 Am aprins ${noi.length === 1 ? 'o săptămână nouă' : `${noi.length} săptămâni noi`}: ${s.saptamana.emoji} ${s.saptamana.titlu}!`;
+    anunt.classList.add('arata');
+    for (const k of noi) {
+      const el = opriri[k - 1];
+      for (let j = 0; j < 8; j += 1) {
+        el.append(h('span', { class: 'ha-scanteie', 'aria-hidden': 'true', style: { '--u': `${j * 45}deg` } }, ['✨', '⭐', '🎉', '💫'][j % 4]));
+      }
+    }
+    ceas = setTimeout(() => pozaMascota((r.curenta || 1) - 1, true), 700);
+  }
 }
 
 /** Tragere cu degetul sau cu mouse-ul (⠿): elementul urmează degetul, iar la ridicare se mută acolo. */
