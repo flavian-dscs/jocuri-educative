@@ -280,7 +280,22 @@
     3: ['Elevii clasei noastre au plantat zece copaci.', 'În fiecare dimineață, bunicul hrănește găinile.', 'Albinele adună nectar din florile de tei.', 'Vara aceasta vom merge la munte.', 'Profesoara ne-a citit o poveste nouă.', 'Râul curge liniștit printre dealuri.', 'Seara, familia mea joacă un joc.', 'Copiii au construit un om de zăpadă.'],
     4: ['Cercetașii au urcat pe munte până la cabană.', 'În laborator am observat celulele unei frunze.', 'Biblioteca școlii a primit cărți noi de aventuri.', 'Ploaia de ieri a umplut bălțile din curte.', 'Echipa noastră a pregătit un proiect despre apă.', 'Primăvara, berzele se întorc din țările calde.', 'Bunica mi-a arătat cum se coace pâinea.', 'Elevii au vizitat muzeul satului împreună.'],
   };
-  const CUVINTE_CLASA = { 0: [3, 4], 1: [3, 5], 2: [4, 6], 3: [4, 8], 4: [4, 8] };
+  // propoziții mai lungi (Flavian, 29.12: „și propoziții mai complexe”), tot cu literă mare la primul cuvânt și punct la ultimul
+  const PROPOZITII_LUNGI = {
+    0: ['Mama pune flori în vază.', 'Puiul mic bea apă rece.', 'Eu am o pisică albă.', 'Bunicul taie lemne mici.'],
+    1: ['Copiii au făcut un castel din nisip.', 'Pisica doarme pe pernă lângă sobă.', 'Mâine mergem cu bunicii la pădure.', 'Ariciul a găsit trei mere în iarbă.'],
+    2: ['Copiii au strâns frunzele galbene din curtea școlii.', 'Bunica mi-a dat un coș plin cu mere roșii.', 'După ploaie, pe cer a apărut un curcubeu.', 'Fratele meu a construit o casă din cuburi.'],
+    3: ['În vacanța de vară am învățat să merg pe bicicletă.', 'Bunicul ne-a arătat cum se plantează un pom tânăr.', 'Toamna, păsările călătoare pleacă spre țările calde.', 'Colegii mei au pregătit o serbare pentru părinți.'],
+    4: ['Am citit o carte despre animalele care trăiesc în deșert.', 'În excursie am văzut o cascadă înaltă și un lac limpede.', 'Elevii clasei a patra au scris o scrisoare pentru bunici.', 'Seara, ne uităm împreună la stelele de pe cerul senin.'],
+  };
+  for (const g of Object.keys(PROPOZITII_LUNGI)) PROPOZITII[g].push(...PROPOZITII_LUNGI[g]);
+  /**
+   * Propoziția se poate ordona fără îndoială: începe cu literă mare (numai primul cuvânt are literă mare, ca acesta să fie
+   * indiciul începutului) și se termină cu punct, semnul întrebării sau al exclamării; fără ghilimele și paranteze.
+   */
+  const propozitieClara = (s) =>
+    /^\p{Lu}/u.test(s) && /[.!?]$/.test(s) && !/[„”"«»():;]/.test(s) && s.split(' ').slice(1).every((c) => !/^\p{Lu}/u.test(c));
+  const CUVINTE_CLASA = { 0: [3, 5], 1: [3, 7], 2: [4, 9], 3: [4, 10], 4: [4, 12] };
   /** O propoziție întreagă din întrebarea din bancă: „Ei ___ dus la munte.” + „s-au” → „Ei s-au dus la munte.” */
   function propozitieDinBanca(ex, grade) {
     if (!ex || ex.subject !== 'romana' || typeof ex.prompt !== 'string' || !Array.isArray(ex.choices)) return null;
@@ -288,10 +303,15 @@
     const r = corectul(ex).trim();
     if (!/^[\p{L}-]+$/u.test(r)) return null;
     const s = ex.prompt.replace(/_{2,}|…/, r).replace(/\s+/g, ' ').trim();
-    if (!/^\p{Lu}/u.test(s) || !/[.!?]$/.test(s) || /[„”"«»():;]/.test(s)) return null;
+    if (!propozitieClara(s)) return null;
     const [min, max] = CUVINTE_CLASA[grade] || [4, 8];
     const n = s.split(' ').length;
     return n >= min && n <= max ? s : null;
+  }
+  /** „Începe cu cuvântul cu literă mare. Termină cu cuvântul cu punct.” (ca să fie mai ușor) */
+  function indiciuPropozitie(s) {
+    const semn = s.endsWith('?') ? 'semnul întrebării' : s.endsWith('!') ? 'semnul exclamării' : 'punct';
+    return `💡 Începe cu cuvântul cu literă mare. Termină cu cuvântul cu ${semn}.`;
   }
   function ordonarePropozitie(o = {}) {
     const rng = o.rng || Math.random;
@@ -304,7 +324,7 @@
       subject: 'romana',
       topic: 'Propoziția',
       ...(o.ex ? baza(o.ex, 'ordonare') : { format: 'ordonare', formatNume: NUME.ordonare }),
-      ordonare: { enunt, piese, lipire: ' ', tip: 'cuvinte', dinBanca: !!o.propozitie },
+      ordonare: { enunt, piese, lipire: ' ', tip: 'cuvinte', dinBanca: !!o.propozitie, indiciu: indiciuPropozitie(s) },
       prompt: 'Care este propoziția așezată corect?',
       ...varianteOrdine(rng, piese, ' '),
       vorbire: [enunt],
@@ -570,6 +590,7 @@
 .f-rand, .f-bazin { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(5px, 1.2vmin, 12px); min-height: clamp(48px, 9vmin, 96px); padding: clamp(5px, 1vmin, 10px); border-radius: 16px; }
 .f-rand { background: #eef4ff; border: 3px dashed #9dbcf0; align-content: center; }
 .f-bazin { align-content: center; }
+.f-indiciu { text-align: center; font-size: clamp(14px, 2.2vmin, 20px); opacity: .85; margin: 2px 0 6px; }
 .f-piesa { position: relative; touch-action: none; min-width: clamp(44px, 7vmin, 90px); min-height: clamp(44px, 7.5vmin, 84px); border: 0; border-radius: 14px; background: #fff; box-shadow: 0 4px 0 #cfd6e3; font: inherit; font-weight: 900; font-size: clamp(1rem, 3.2vmin, 2.2rem); padding: 4px 12px; color: var(--text); cursor: grab; overflow-wrap: anywhere; }
 .f-piesa.f-loc { background: transparent; box-shadow: none; border: 2px dashed #b9c6dc; color: transparent; pointer-events: none; }
 .f-piesa.f-trag { z-index: 30; opacity: .92; box-shadow: 0 10px 24px #0f172a44; cursor: grabbing; transition: none; }
@@ -727,7 +748,7 @@ html.mare .f-piesa, html.mare .f-cos b, html.mare .f-propus, html.mare .f-camp, 
       bazin.replaceChildren(...ordine.filter((i) => !asezate.includes(i)).map((i) => piesa(i, false)));
       verifica.disabled = asezate.length < n;
     }
-    const nod = cadru(ex, U, 'f-ordonare', U.el('div', { class: 'enunt mediu' }, D.enunt), U.el('div', { class: 'f-zona' }, rand, bazin, verifica));
+    const nod = cadru(ex, U, 'f-ordonare', U.el('div', { class: 'enunt mediu' }, D.enunt), ...(D.indiciu ? [U.el('div', { class: 'f-indiciu' }, D.indiciu)] : []), U.el('div', { class: 'f-zona' }, rand, bazin, verifica));
     const inchide = incheiere(nod, ex, opts, U, stare);
     function arata(corect) {
       [...rand.querySelectorAll('.f-piesa[data-i]')].forEach((b, k) => b.classList.add(b.textContent === D.piese[k] ? 'bine' : 'rau'));
@@ -974,6 +995,7 @@ html.mare .f-piesa, html.mare .f-cos b, html.mare .f-propus, html.mare .f-camp, 
     ordonarePropozitie,
     ordonareProfesor,
     propozitieDinBanca,
+    propozitieClara,
     verificaOrdine,
     cosuriMate,
     cosuriRomana,

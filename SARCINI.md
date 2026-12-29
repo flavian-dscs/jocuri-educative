@@ -515,7 +515,11 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
     săptămânile 14–36: **„MAI MULTE, cel puțin 5 ca să avem conținut”**: luat ca cel puțin 5 pe vârstă (3 ani și 4 ani) în
     fiecare săptămână 14–36, adică 4 noi pe vârstă pe săptămână (184 de povești; de făcut, v139).
   - Ș1: formatele noi rămân ~40%: **„Da, hai să testăm să vedem cum este”**; bonusul de +1 la Spânzurătoare: **„Da”**.
-    Ordonarea propozițiilor (doar ordinea din bancă e bună): „Nu înțeleg întrebarea”: lămurit în chat.
+    Ordonarea propozițiilor (doar ordinea din bancă e bună): „Nu înțeleg întrebarea”, lămurit în chat, apoi: **„Da, dar și
+    propoziții mai complexe, tot așa cu literă mare la primul cuvânt și punct la ultimul, ca să fie mai ușor”**. Făcut (v139):
+    propoziții mai lungi pe clase (CP până la 5 cuvinte, clasa a IV-a până la 12), sub cuvinte scrie „💡 Începe cu cuvântul
+    cu literă mare. Termină cu cuvântul cu punct.” și nu se mai iau din bancă propoziții cu un alt cuvânt cu literă mare
+    (un nume la mijloc ar încurca indiciul). Se socotește tot ordinea din propoziție.
   - A2: cele 4 kituri scurte trec la 8 ședințe: **„Tot de 8”** (de făcut). Diploma doar după ultima ședință: **„Da”**.
   - G2: butoanele de mișcare și la grupele fără programul pe an: **„Da”** (de făcut).
   - F2: planurile prietenilor (1 bănuț, cel mult 2 pe zi, 10 planuri pe zi): **„Da”**; căsuța de lemn legată de „Șindrila”:
@@ -669,8 +673,8 @@ Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.
 - [ ] Propozițiile din cele 372 de cărți nu se folosesc (cărțile nu sunt încărcate în jocuri); propozițiile vin din bancă.
 - [ ] Duelurile pe ecran împărțit la lățimea unui telefon (390) sunt înghesuite și la întrebările clasice (era așa și înainte).
 - [ ] Vocea pentru „Adevărat sau nu?” și pentru instrucțiunile noi („Pune numerele în ordine…”) când vin creditele.
-- [ ] **De hotărât (Flavian)**: cât de des apar formatele noi (acum ~40% din întrebări); dacă la Ordonează propoziția
-  acceptăm doar ordinea din bancă (acum da: o altă ordine corectă e socotită greșită); întrebarea bonus de la Ghicește
+- [x] **Hotărât (Flavian, 29.12)**: formatele noi rămân ~40% (de văzut cum merge); la Ordonează propoziția rămâne ordinea
+  propoziției, cu propoziții și mai lungi și indiciul „literă mare la început, punct la sfârșit”; întrebarea bonus de la Ghicește
   cuvântul (+1 punct) rămâne așa; Quiz Arena își păstrează bonusul de viteză (e un duel, nu joc cu toată clasa).
 
 ### A2. 🎓 Kituri de club pe săptămâni (v139)

@@ -294,7 +294,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - **🧩 Formate noi de întrebări** în toate cele 19 jocuri ale clasei, făcute din banca existentă: ✅ Adevărat sau nu?,
   🔗 Unește perechile, 🔢 Ordonează, 🧺 Sortează în coșuri, 📏 Dreapta numerelor, 🔤 Scrie răspunsul; alegerea „🧩 Formate:
   Doar clasice / Amestecate (recomandat)” la pornirea jocului și la „📚 Ce exersăm azi?”; fără cronometru la CP–I; bonus la
-  Ghicește cuvântul; merge și acasă (articolele `clasa-formate-intrebari`, `familie-jocurile-clasei`).
+  Ghicește cuvântul; merge și acasă (articolele `clasa-formate-intrebari`, `familie-jocurile-clasei`). La propoziții:
+  și propoziții mai lungi (până la 12 cuvinte la clasa a IV-a), cu indiciul „💡 Începe cu cuvântul cu literă mare. Termină
+  cu cuvântul cu punct.”
 - **🎓 Cluburi** (A2, after-school): kituri de club pe săptămâni, pornite de administrator sau de animator pentru o grupă,
   pentru copii aleși sau pentru copiii unui opțional (**▶ Pornește clubul**). ♟️ *Clubul de șah* are 8 ședințe complete
   (tabla și turnul, nebunul și regina, regele și calul, Războiul pionilor, toate piesele, șahul, matul într-o mutare,

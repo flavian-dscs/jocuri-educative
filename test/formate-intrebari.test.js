@@ -189,13 +189,21 @@ test('🔢 ordonează: numere pe măsura clasei, ordinea bună, propoziții pe c
   for (const g of [0, 1, 2, 3, 4])
     for (const p of F.PROPOZITII[g]) {
       assert.ok(/^\p{Lu}.*[.!?]$/u.test(p) && !SEDILA.test(p), p);
-      assert.ok(p.split(' ').length >= 3 && p.split(' ').length <= 8, p);
+      assert.ok(p.split(' ').length >= 3 && p.split(' ').length <= 12, p);
+      assert.ok(F.propozitieClara(p), `doar primul cuvânt are literă mare: ${p}`);
     }
   // propoziția din bancă: locul gol completat
   assert.equal(F.propozitieDinBanca({ subject: 'romana', prompt: 'Copiii ___ jucat în parc.', choices: ['s-au', 'sau'], correctIndex: 0 }, 2), 'Copiii s-au jucat în parc.');
   const o = F.ordonarePropozitie({ grade: 2, rng: rng(5), propozitie: 'Copiii s-au jucat în parc.' });
   eq(o.ordonare.piese, ['Copiii', 's-au', 'jucat', 'în', 'parc.']);
   assert.equal(o.choices[o.correctIndex], 'Copiii s-au jucat în parc.');
+  assert.equal(o.ordonare.indiciu, '💡 Începe cu cuvântul cu literă mare. Termină cu cuvântul cu punct.');
+  assert.match(F.ordonarePropozitie({ grade: 1, rng: rng(1), propozitie: 'Unde ai pus mingea?' }).ordonare.indiciu, /semnul întrebării/);
+  // propoziții mai complexe (Flavian, 29.12): sunt și propoziții lungi, la clasele mari până la 12 cuvinte
+  assert.ok(F.PROPOZITII[4].some((p) => p.split(' ').length >= 10) && F.PROPOZITII[2].some((p) => p.split(' ').length >= 8));
+  // un nume cu literă mare în mijloc ar încurca indiciul: propoziția din bancă nu se folosește
+  assert.equal(F.propozitieDinBanca({ subject: 'romana', prompt: 'Eu ___ cu Ana la școală.', choices: ['merg', 'mreg'], correctIndex: 0 }, 2), null);
+  assert.ok(!F.propozitieClara('Ana merge la școală'), 'fără punct');
 });
 
 test('🧺 coșuri: fiecare piesă într-un singur coș, cel puțin două în fiecare', () => {
