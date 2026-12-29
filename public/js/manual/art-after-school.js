@@ -130,13 +130,14 @@ export default [
     titlu: 'Cum pornesc jocul pe echipe de după teme?',
     roluri: ['profesor', 'director', 'secretariat'],
     pagini: [],
-    cuvinte: 'dupa teme joc echipe intrebari tableta plictiseala timp liber grupa amestecata clase diferite stelute fara ecran joc de miscare',
+    cuvinte: 'dupa teme joc echipe intrebari tableta plictiseala timp liber grupa amestecata clase diferite stelute fara ecran joc de miscare pauza de miscare statuile misca-te ca animale dans muzica',
     pasi: [
       'Deschideți grupa și fila **🎲 După teme**.',
       'Alegeți câte echipe faceți (2, 3 sau 4) și de unde vin întrebările: din temele de azi (materiile notate în fila „📚 Temele”), matematică, limba română, științe sau amestecat.',
       'Apăsați **▶ Pornește jocul**. Ceasul numără 15 minute.',
       'La rândul fiecărei echipe, atingeți clasa copilului care răspunde: întrebarea e de clasa lui. Copilul atinge răspunsul; dacă e bun, echipa primește o ⭐. Apoi **Mai departe ➜**.',
       'La final (sau mai devreme, cu **⏹ Gata, terminăm**) apare un joc fără ecran pentru toată grupa. **🔀 Alt joc** arată altul, **↺ Încă o rundă** pornește din nou.',
+      'Pentru câteva minute de mișcare între teme, tot în fila „🎲 După teme”, la **🤸 Pauză de mișcare**: **🗿 Statuile** (copiii dansează, iar când muzica se oprește, toți îngheață; nimeni nu iese din joc) sau **🐸 Mișcă-te ca…** (citiți rândul de sub animal, toba bate în ritmul lui). Apăsați **⛶ Tot ecranul** pe ecranul mare și **✕ Închide** la final.',
     ],
     note: [
       'Așa, un copil de la CP și unul de clasa a IV-a joacă în aceeași echipă, fiecare la nivelul lui. La CP și clasa I, citiți întrebarea cu voce tare.',
@@ -188,12 +189,12 @@ export default [
   },
   {
     id: 'after-school-cluburi',
-    titlu: 'Cum pornim un club pe 8 săptămâni (de exemplu, Clubul de șah)?',
+    titlu: 'Cum pornim un club pe 8 săptămâni (de exemplu, Clubul de șah sau Micii exploratori)?',
     roluri: ['director', 'profesor'],
     pagini: [],
-    cuvinte: 'cluburi club kit kituri sah clubul de sah opțional optional 8 saptamani sedinta sedinte fisa animatorului plan materiale proiector tabla probleme mat turneu diploma de participare micii exploratori povesti teatru micii ingineri jocurile bunicilor mesaj familii',
+    cuvinte: 'cluburi club kit kituri sah clubul de sah opțional optional 8 saptamani sedinta sedinte fisa animatorului plan materiale proiector tabla probleme mat turneu diploma de participare micii exploratori povesti teatru micii ingineri jocurile bunicilor mesaj familii spectacol expozitie ziua jocurilor 6 sedinte club vechi',
     pasi: [
-      'În meniul din stânga apăsați **🎓 Cluburi**. Vedeți cluburile pornite și cele 5 kituri: ♟️ Clubul de șah (8 săptămâni), 🔬 Micii exploratori, 🎭 Povești și teatru, 🏗️ Micii ingineri și 🎲 Jocurile bunicilor (câte 6 săptămâni).',
+      'În meniul din stânga apăsați **🎓 Cluburi**. Vedeți cluburile pornite și cele 5 kituri, fiecare de 8 săptămâni: ♟️ Clubul de șah, 🔬 Micii exploratori, 🎭 Povești și teatru, 🏗️ Micii ingineri și 🎲 Jocurile bunicilor.',
       'Ca să vedeți ce cuprinde un kit înainte de a-l porni, apăsați **👀 Vezi fișele**.',
       'Apăsați **▶ Pornește clubul** la kitul ales și alegeți pentru cine: o grupă, câțiva copii aleși sau (administratorul) copiii unui opțional. Puteți lega clubul de un opțional existent și alege ziua primei ședințe, apoi apăsați din nou **▶ Pornește clubul**.',
       'Pe pagina clubului se deschide săptămâna de acum. Fișa animatorului are scopul, materialele, planul de 45–60 de minute (încălzirea, activitatea principală, jocul, încheierea), ce e pe ecran și ce se face fără ecran, sfaturi pentru cei mici (CP–I) și pentru cei mari (III–IV) și activitățile legate din „💡 Idei după teme”.',
@@ -204,11 +205,13 @@ export default [
     ],
     note: [
       'Fără clasament: în cluburi nu se notează rezultate și nu se face nicio listă. La turneul de final al Clubului de șah joacă toți, cu parteneri diferiți, iar toți primesc aceeași diplomă.',
+      'A 8-a ședință a celorlalte kituri e o încheiere blândă pentru familii, fără câștigători: 🔬 expoziția exploratorilor (fiecare pereche arată experimentul preferat), 🎭 spectacolul de păpuși pentru familii, 🏗️ expoziția inginerilor (cu o demonstrație mică) și 🎲 Ziua jocurilor de demult (copiii îi învață pe părinți și pe bunici jocurile, la stații). Mesajul săptămânii a 7-a le face invitația familiilor.',
+      'Un club pornit cu 6 ședințe (înainte ca kiturile 🔬, 🎭, 🏗️ și 🎲 să aibă 8) rămâne cu 6: primele 5 și încheierea. Pe pagina lui scrie asta sub săptămâni, iar diplomele se tipăresc după a 6-a. Cluburile pornite acum au 8 ședințe.',
       'Pentru o grupă, mesajul ajunge ca anunț al grupei; pentru copiii aleși, ca notificare pe pagina familiei fiecărui copil. Familia vede și rândul clubului, de exemplu „♟️ Clubul de șah · săptămâna 3 din 8”, cu ultimul mesaj.',
       'Cluburile le folosesc administratorul (vede toate cluburile și poate alege animatorul clubului) și animatorii (cluburile grupelor lor și cele pe care le țin). Recepția și contabilitatea nu le văd.',
       'O fișă se poate tipări singură, cu **🖨️ Tipărește fișa**. Dacă ați bifat o ședință din greșeală, apăsați **↩︎ Nu am făcut-o încă**.',
       'Un club încheiat se scoate din listă cu **⏹️ Oprește clubul** (anunțurile trimise rămân). Pot fi cel mult 20 de cluburi pornite deodată.',
-      'Kiturile 🔬, 🎭, 🏗️ și 🎲 au fișe mai scurte: le completați cu ideile dumneavoastră. Nimic nu se citește cu vocea: textele le citește animatorul.',
+      'Nimic nu se citește cu vocea: textele le citește animatorul.',
     ],
   },
   {

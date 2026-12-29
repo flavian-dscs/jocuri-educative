@@ -185,7 +185,7 @@ test('🎲 v3 în runda zilei: două jocuri pe zi, toate șase pe săptămână,
   }
 });
 
-test('🐸 Mișcă-te ca… și 🗿 Statuile: în „Azi la grupă”, date fără importuri din conținutul pentru copii', async () => {
+test('🐸 Mișcă-te ca… și 🗿 Statuile: la orice grupă („Azi la grupă” sau „🤸 Pauză de mișcare”) și la after-school, date fără importuri din conținutul pentru copii', async () => {
   const V = await v3();
   for (const nivel of NIVELURI) {
     const r = V.rundaMiscariGrupa(nivel, rnd(9));
@@ -202,6 +202,11 @@ test('🐸 Mișcă-te ca… și 🗿 Statuile: în „Azi la grupă”, date fă
   const portal = fs.readFileSync(path.join(CENTRU, 'portal.js'), 'utf8');
   assert.match(portal, /'🐸 Mișcă-te ca…'/); assert.match(portal, /'🗿 Statuile'/);
   assert.match(portal, /import\('\.\/miscare-grupa\.js'\)/, 'se încarcă la nevoie');
+  // la orice grupă (Flavian, 29.12.2026): „🤸 Pauză de mișcare” e pusă înainte de plan (și rămâne dacă planul nu vine);
+  // la after-school, în „🎲 După teme”, pentru școlari (fără nivelurile grădiniței)
+  assert.match(portal, /pune\(aziLaGrupa, h\('span', \{\}, h\('b', \{\}, '🤸 Pauză de mișcare'\)\), \.\.\.misca\(\)\);\n  const dimineata/);
+  assert.match(portal, /butoaneMiscare\('', true\)/);
+  assert.match(fs.readFileSync(path.join(CENTRU, 'miscare-grupa.js'), 'utf8'), /scolari \? 'mare'/);
   for (const f of ['miscare-grupa.js', 'joc-grupa-v3.mjs', 'joc-grupa-v3-ecran.js']) {
     const s = fs.readFileSync(path.join(CENTRU, f), 'utf8');
     assert.ok(!/continut\//.test(s.replace(/^\s*\/\/.*$/gm, '')), `${f} nu încarcă public/js/mici/continut/`);

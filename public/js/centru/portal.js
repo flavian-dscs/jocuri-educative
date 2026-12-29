@@ -514,8 +514,10 @@ async function grupaPagina(id, fila) {
   const continut = h('div', { class: 'g-continut' }, h('p', { class: 'g-muted' }, 'Se încarcă…'));
   // ▶ azi la grupă: săptămâna în curs din „🗓️ Anul grupei”, programul zilei și „Arată copiilor”
   const aziLaGrupa = h('div', { class: 'g-azi-grupa nu-tipari' });
-  // 🐸 Mișcă-te ca… și 🗿 Statuile, pentru toată grupa (miscare-grupa.js, încărcat la nevoie)
-  const misca = () => [['miscare', '🐸 Mișcă-te ca…'], ['statui', '🗿 Statuile']].map(([fel, t]) => btn(t, () => import('./miscare-grupa.js').then((m) => m.miscareGrupa({ fel, nivel: info?.nivel || g.nivel })).catch((e) => alert(e.message)), 'mic'));
+  // 🐸 Mișcă-te ca… și 🗿 Statuile, pentru toată grupa (miscare-grupa.js, încărcat la nevoie). Sunt la orice grupă, cu sau
+  // fără programul pe an (Flavian, 29.12.2026: „Da”): „🤸 Pauză de mișcare” stă aici până vine „Azi la grupă” (și rămâne, dacă nu vine).
+  const misca = () => butoaneMiscare(info?.nivel || g.nivel);
+  pune(aziLaGrupa, h('span', {}, h('b', {}, '🤸 Pauză de mișcare')), ...misca());
   const dimineata = (c) => btn('☀️ Dimineața grupei', () => import('./dimineata.js').then((m) => m.pentruGrupa(`${B}/${stare.org.id}/grupe/${id}`, stare.info.zi, c?.id, info?.nivel || g.nivel, arataCopiilor, jocGrupa)).catch((e) => alert(e.message)), 'mic'); // ☀️ dimineata.js
   if (MODULE.idei) api.get(`${B}/${stare.org.id}/grupe/${id}/plan`).then((pl) => {
     const c = pl.sloturi.find((x) => x.slot === pl.curenta)?.saptamana;
@@ -539,6 +541,11 @@ async function grupaPagina(id, fila) {
   if (activa) activa.parentElement.scrollLeft += activa.getBoundingClientRect().left - activa.parentElement.getBoundingClientRect().left - 16;
   const fn = { prezenta: filaPrezenta, sosire: filaSosire, teme: filaTeme, joc: filaJoc, expeditie: filaExpeditie, copii: filaCopii, anunturi: filaAnunturi, cereri: filaCereri, seara: filaSeara, luna: filaLuna, an: filaAn, observatii: filaObs, fisa: filaFisa, raport: filaRaport, acorduri: filaAcorduri, lunar: (l, x, y) => turaAS('filaLunar', l, x, y) }[fila] || filaPrezenta;
   try { await fn(continut, g, d); } catch (e) { continut.replaceChildren(eroare(e.message)); }
+}
+
+/** 🐸 Mișcă-te ca… și 🗿 Statuile (miscare-grupa.js, încărcat doar la apăsare). La after-school: `scolari` (CP–IV). */
+function butoaneMiscare(nivel, scolari = false) {
+  return [['miscare', '🐸 Mișcă-te ca…'], ['statui', '🗿 Statuile']].map(([fel, t]) => btn(t, () => import('./miscare-grupa.js').then((m) => m.miscareGrupa({ fel, nivel, scolari })).catch((e) => alert(e.message)), 'mic'));
 }
 
 // prezența zilei: „Toți prezenți”, apoi atingeți copiii care lipsesc
@@ -992,7 +999,11 @@ async function filaJoc(loc, g, _d, ales = { materie: 'teme', echipe: 2 }) {
     h('ul', { class: 'g-lista' }, ...r.clase.map((c) => h('li', {}, h('b', {}, c.clasa_text), c.copii ? ` (${c.copii} ${c.copii === 1 ? 'copil' : 'copii'})` : '', `: ${c.materii.join(', ').toLowerCase()}`, c.intrebari.length ? '' : ' · nu avem încă întrebări aici'))),
     fara.length === r.clase.length ? nota('Nu avem întrebări pentru alegerea aceasta. Alegeți „Matematică” sau „Limba română”.') : null,
     h('p', { class: 'g-mic' }, 'La clasa pregătitoare și clasa I citiți întrebarea cu voce tare. Nu se salvează nici răspunsurile, nici steluțele (doar câte runde a jucat grupa azi, pentru raportul lunii și pentru 🗺️ Expediția grupei).'),
-    fara.length < r.clase.length ? btn(`▶ Pornește jocul (${r.minute} minute)`, () => jocPornit(loc, g, _d, r, ales)) : null));
+    fara.length < r.clase.length ? btn(`▶ Pornește jocul (${r.minute} minute)`, () => jocPornit(loc, g, _d, r, ales)) : null),
+  // 🤸 o pauză de mișcare între teme, pentru toată grupa (aceleași jocuri ca la grădiniță, fără nivelurile grădiniței)
+  card(null, h('h2', {}, '🤸 Pauză de mișcare'),
+    h('p', { class: 'g-mic' }, 'Pentru câteva minute între teme, cu toată grupa: 🗿 Statuile (muzica se oprește, toți îngheață; nimeni nu iese din joc) sau 🐸 Mișcă-te ca… (citiți rândul de sub animal). Fără puncte, pe ecranul mare sau pe tabletă.'),
+    h('div', { class: 'g-rand' }, ...butoaneMiscare('', true))));
 }
 function jocPornit(loc, g, _d, r, ales) {
   api.post(`${B}/${stare.org.id}/grupe/${g.id}/joc/runda`).catch(() => {}); // doar „grupa a jucat azi” (pentru raportul lunar), fără scoruri

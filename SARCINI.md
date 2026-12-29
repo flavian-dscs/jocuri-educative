@@ -660,18 +660,35 @@ Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.
   III–IV, mesajul pentru familii. Pe proiector: lecțiile Școlii de șah și problemele zilei pe nivel, pe tabla mare, cu
   „👀 Arată răspunsul” (mutarea bună calculată cu regulile aplicației). Turneul final: „roata prietenilor”, fără rezultate
   notate, aceeași diplomă pentru toți.
-- [x] Celelalte 4 kituri, mai scurte (câte 6 ședințe, cu toate câmpurile): 🔬 Micii exploratori, 🎭 Povești și teatru,
-  🏗️ Micii ingineri, 🎲 Jocurile bunicilor, legate de activitățile din „💡 Idei după teme”.
+- [x] Celelalte 4 kituri: 🔬 Micii exploratori, 🎭 Povești și teatru, 🏗️ Micii ingineri, 🎲 Jocurile bunicilor, legate de
+  activitățile din „💡 Idei după teme”; întâi câte 6 ședințe, acum câte 8 (vezi mai jos).
 - [x] „✓ Am făcut ședința” (doar ziua și cine a bifat), săptămâna de acum, „✉️ Trimite familiilor” (o dată pe ședință: anunțul
   grupei sau notificarea copiilor aleși), diplomele de participare de tipărit după ultima ședință, „⏹️ Oprește clubul”.
 - [x] Pagina familiei: „♟️ Clubul de șah · săptămâna 3 din 8” și ultimul mesaj. Demo-ul: șahul la „Grupa III–IV”,
   săptămâna 3 din 8. Manualul: articolul `after-school-cluburi`.
-- [ ] **De hotărât (Flavian)**: kiturile 🔬 🎭 🏗️ 🎲 au 6 ședințe, nu 8: le ducem la 8 sau rămân scurte? Diplomele se tipăresc
-  doar după ultima ședință (propunere: așa rămâne, ca turneul/spectacolul să fie momentul diplomei).
+- [x] **Hotărât de Flavian (29.12.2026)**: kiturile 🔬 🎭 🏗️ 🎲 trec la 8 ședințe: **„Tot de 8”**. Diplomele doar după ultima
+  ședință: **„Da”** (rămâne așa). Făcut:
+  - Ședințele 1–5 au rămas pe locul lor (mici retușuri: 🔬 paharele cu semințe urmărite săptămânal, 🎭 „Prima repetiție”, mesajele
+    care spuneau „săptămâna viitoare jucăm” sau „expoziția de săptămâna viitoare” nu mai spun asta); 6 și 7 sunt noi, a 8-a e
+    încheierea pentru familii, fără câștigători. 🔬 6 *Sunetele din jurul nostru* (harta sunetelor, firul care duce vorbele, orga
+    din sticle), 7 *Spațiul și umbrele* (planetele în pași, umbra cu creta, alegem experimentul pentru expoziție), 8 *Expoziția
+    exploratorilor* (fiecare pereche își arată experimentul vizitatorilor, întâi „Ce credeți că se va întâmpla?”). 🎭 6 *Decorul și
+    orchestra din cutii*, 7 *Repetiția generală* (public mic, plecăciunea, tunelul de aplauze), 8 *Spectacolul pentru familii*.
+    🏗️ 6 *Măsurăm și cântărim* (palma, pasul, balanța din umeraș), 7 *Salvați cubul de gheață!* (comparăm cu cubul martor, nu
+    echipele între ele), 8 *Expoziția inginerilor* (cu o demonstrație mică). 🎲 6 *Numărătorile și Podul de piatră* (și
+    Baba-oarba, cu eșarfa doar pentru cine vrea; cel prins face și el podul, nimeni nu iese), 7 *Pietricele și ținte* (cinci
+    pietricele, ținta comună cu șosete, invitațiile), 8 *Ziua jocurilor de demult* (copiii îi învață pe familii jocurile, la stații).
+    Mesajul săptămânii a 7-a e invitația pentru familii. Toate ideile legate există în „💡 Idei după teme” (verificat în test).
+  - Cluburile deja pornite: coloana nouă `as_kit_club.sedinte` (câte ședințe a avut clubul la pornire). Varianta mai sigură:
+    **un club pornit cu 6 rămâne cu 6** (primele 5 și încheierea kitului, renumerotate 1–6), ca să nu se schimbe nimic sub
+    animator (săptămâna de pe pagina familiei, „s-a încheiat”, diplomele unui club încheiat). Pagina clubului scrie asta sub
+    săptămâni. Cluburile noi au 8. (v139 nu e publicată, deci astfel de cluburi există doar în bazele de test.)
+  - Test: `test/cluburi.test.js` (8 ședințe la fiecare kit, încheierea fără concurs și fără trimiteri la 6–7, clubul vechi de 6).
 - [ ] Muzeul, Lumea Cuburilor, Școala jocurilor și cărțile nu se pot deschide pe proiector din portal (sunt în aplicația
   copilului): kiturile 🔬 🎭 🏗️ 🎲 le pomenesc doar ca „opțional, din aplicația pentru acasă”. Dacă vrem, un mod „pe ecranul
   mare” pentru ele, ca la șah.
-- [ ] De verificat de un animator: lungimea planurilor, jocul „Rațele și vânătorii” (numele tradițional) și materialele.
+- [ ] De verificat de un animator: lungimea planurilor, jocul „Rațele și vânătorii” (numele tradițional) și materialele; din
+  ședințele noi: „Baba-oarba” și „Podul de piatră” (numele tradiționale), „Cinci pietricele” la cei mici, cubul de gheață (timpul).
 
 ### G2. Jocul grupei v3 (v139)
 - [x] Șase jocuri noi în 🎲 Jocul grupei (`public/js/centru/joc-grupa-v3.mjs` regulile și conținutul, `joc-grupa-v3-ecran.js`
@@ -695,7 +712,12 @@ Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.
   nu sunt prea multe pentru grupa mică.
 - [ ] Sunetele: fișierele din `public/audio/sunete/animale` au aceeași mărime (36.621 de octeți) și aceeași durată; de ascultat o dată
   că fiecare (mai ales `cuc.mp3` și `ceas.mp3`) sună ce scrie pe el. Jocul le folosește doar pe cele 22 din `SUNETE`.
-- [ ] De hotărât (Flavian): butoanele de mișcare apar doar unde e pornit programul pe an („Azi la grupă”); le vreți și fără el?
+- [x] **Hotărât de Flavian (29.12.2026)**: butoanele de mișcare și fără programul pe an: **„Da”**. Făcut: pe pagina grupei,
+  banda **🤸 Pauză de mișcare** (🐸 Mișcă-te ca…, 🗿 Statuile) apare imediat, la orice grupă, și e înlocuită de „Azi la grupă”
+  când se încarcă programul (care are aceleași butoane); dacă programul nu se încarcă, banda rămâne. La after-school, aceleași două
+  jocuri în fila „🎲 După teme”, cardul **🤸 Pauză de mișcare**, pentru 6–10 ani (toate animalele și statuile ca la grupa mare,
+  fără alegerea grupei de grădiniță). Modulul rămâne încărcat doar la apăsare (nu intră în cei 150 KB de la pornire).
+  Manual: `gradinita-miscare-grupa`, `after-school-dupa-teme`. Test: `test/joc-grupa-v3.test.js`.
 
 ### F2. Lumea Cuburilor: 60 de provocări pe 6 insule (v139)
 - [x] 60 de provocări pe 6 insule, câte 10, de la ușor la greu, cu clasa pe fiecare: 🔢 Numărăm (CP–II), 🔷 Forme și simetrie

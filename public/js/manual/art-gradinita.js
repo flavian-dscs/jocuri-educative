@@ -416,9 +416,9 @@ export default [
     titlu: 'Cum fac o pauză de mișcare cu toată grupa (Mișcă-te ca…, Statuile)?',
     roluri: ['profesor', 'director'],
     pagini: [],
-    cuvinte: 'miscare pauza de miscare misca-te ca animale statuile dans muzica toba sport educatie fizica dezvoltare fizica videoproiector toata grupa',
+    cuvinte: 'miscare pauza de miscare misca-te ca animale statuile dans muzica toba sport educatie fizica dezvoltare fizica videoproiector toata grupa fara program pe an orice grupa',
     pasi: [
-      'Deschideți grupa: la „Azi la grupă”, lângă „🎲 Jocul grupei”, găsiți **🐸 Mișcă-te ca…** și **🗿 Statuile**. Faceți loc în sală și apăsați **⛶ Tot ecranul**.',
+      'Deschideți grupa: sus, la „Azi la grupă” (lângă „🎲 Jocul grupei”), găsiți **🐸 Mișcă-te ca…** și **🗿 Statuile**. Butoanele sunt la orice grupă, cu sau fără programul pe an: până se încarcă „Azi la grupă” (sau dacă nu se poate încărca), stau în banda **🤸 Pauză de mișcare**. Faceți loc în sală și apăsați **⛶ Tot ecranul**.',
       'La **🐸 Mișcă-te ca…** apăsați **▶ Începem**: pe ecran apare un animal care se mișcă (ursul greu, broasca sare, pasărea zboară), iar toba bate în ritmul lui. Citiți rândul de sub animal; grupa se mișcă la fel. **🔊 Cum face?** pornește sunetul adevărat al animalului, unde îl avem. Treceți la următorul cu **➡️ Următorul animal** (6 animale, potrivite grupei).',
       'La **🗿 Statuile** apăsați **▶ Pornim muzica**: copiii dansează, iar când muzica se oprește (singură sau când apăsați **✋ Stați!**) toți îngheață ca statuile. După câteva secunde, muzica pornește din nou. **⏸ Pauză** oprește jocul oricând.',
     ],

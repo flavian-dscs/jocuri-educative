@@ -21,6 +21,7 @@ CREATE TABLE IF NOT EXISTS as_kit_club (
   optional_id INTEGER REFERENCES as_cluburi(id) ON DELETE SET NULL,
   animator_id INTEGER REFERENCES users(id) ON DELETE SET NULL,
   inceput     TEXT NOT NULL,
+  sedinte     INTEGER,
   activ       INTEGER NOT NULL DEFAULT 1,
   created_by  INTEGER REFERENCES users(id) ON DELETE SET NULL,
   created_at  TEXT NOT NULL DEFAULT (datetime('now'))
@@ -45,6 +46,26 @@ CREATE TABLE IF NOT EXISTS as_kit_sedinta (
 );
 `);
 
+// Câte ședințe are clubul, pus la pornire. Kiturile 🔬 🎭 🏗️ 🎲 au avut întâi 6 ședințe; din 29.12.2026 au 8 („Tot de 8”).
+// Un club pornit cu 6 rămâne cu 6 (nimic nu se schimbă sub animator: nici săptămâna de pe pagina familiei, nici diplomele unui
+// club încheiat): are primele 5 ședințe și încheierea kitului (spectacolul, expoziția, ziua jocurilor). Cluburile noi au 8.
+if (!db.prepare('PRAGMA table_info(as_kit_club)').all().some((c) => c.name === 'sedinte')) db.exec('ALTER TABLE as_kit_club ADD COLUMN sedinte INTEGER');
+const KITURI_DE_6 = ['exploratori', 'teatru', 'ingineri', 'bunici'];
+/** Cluburile de dinainte de coloană: kiturile care aveau 6 ședințe rămân la 6, celelalte (șahul) iau numărul kitului. */
+function migreazaSedinte() {
+  run(`UPDATE as_kit_club SET sedinte = 6 WHERE sedinte IS NULL AND kit IN (${KITURI_DE_6.map(() => '?').join(',')})`, ...KITURI_DE_6);
+  for (const k of KITURI) run('UPDATE as_kit_club SET sedinte = ? WHERE sedinte IS NULL AND kit = ?', k.sedinte.length, k.id);
+}
+migreazaSedinte();
+
+/** Ședințele clubului: toate ale kitului sau, la un club pornit cu mai puține, primele și încheierea (renumerotate 1…n). */
+function sedinteClub(c) {
+  const toate = KIT[c.kit].sedinte;
+  const n = Number(c.sedinte) || toate.length;
+  if (n >= toate.length) return toate;
+  return [...toate.slice(0, n - 1), toate.at(-1)].map((s, i) => ({ ...s, nr: i + 1 }));
+}
+
 const MAX_CLUBURI = 20; // pornite deodată, într-un after-school
 const MAX_COPII = 40;
 const ROLURI = ['director', 'profesor'];
@@ -58,9 +79,9 @@ const eAdm = (g) => g.role === 'director';
 const rezumatKit = (k) => ({ id: k.id, emoji: k.emoji, nume: k.nume, scurt: k.scurt, pentru: k.pentru, durata: k.durata, sedinte: k.sedinte.length, complet: !!k.complet });
 const numeCopil = (c) => `${c.prenume} ${c.nume || ''}`.trim();
 /** Kitul pentru pagină: la fiecare ședință, activitățile din „💡 Idei după teme” la care trimite (titlul, materialele, pașii). */
-function kitOut(kit) {
+function kitOut(kit, sedinte = kit.sedinte) {
   const IDEI = new Map(require('./idei-after-school').ACTIVITATI.map((a) => [a.id, a]));
-  return { ...kit, sedinte: kit.sedinte.map((s) => ({ ...s, idei: s.idei.filter((id) => IDEI.has(id)).map((id) => { const a = IDEI.get(id); return { id, titlu: a.titlu, minute: a.minute, materiale: a.materiale, pasi: a.pasi, grupa_mixta: a.grupa_mixta, mai_usor: a.mai_usor, mai_greu: a.mai_greu }; }) })) };
+  return { ...kit, sedinte: sedinte.map((s) => ({ ...s, idei: s.idei.filter((id) => IDEI.has(id)).map((id) => { const a = IDEI.get(id); return { id, titlu: a.titlu, minute: a.minute, materiale: a.materiale, pasi: a.pasi, grupa_mixta: a.grupa_mixta, mai_usor: a.mai_usor, mai_greu: a.mai_greu }; }) })) };
 }
 
 /** Cluburile pornite pe care le vede utilizatorul (administratorul: toate; animatorul: ale grupelor lui și ale lui). */
@@ -87,12 +108,12 @@ function copiiClub(c) {
 
 /** Unde a ajuns clubul: săptămâna de acum (prima ședință nefăcută), câte s-au făcut, dacă s-a încheiat, ultimul mesaj. */
 function progres(c) {
-  const kit = KIT[c.kit];
-  const total = kit.sedinte.length;
-  const sed = new Map(all('SELECT * FROM as_kit_sedinta WHERE club_id = ?', c.id).map((s) => [s.nr, s]));
-  const facute = kit.sedinte.filter((s) => sed.get(s.nr)?.facuta_la).length;
+  const lista = sedinteClub(c);
+  const total = lista.length;
+  const sed = new Map(all('SELECT * FROM as_kit_sedinta WHERE club_id = ? AND nr <= ?', c.id, total).map((s) => [s.nr, s]));
+  const facute = lista.filter((s) => sed.get(s.nr)?.facuta_la).length;
   const gata = !!sed.get(total)?.facuta_la;
-  const urm = kit.sedinte.find((s) => !sed.get(s.nr)?.facuta_la);
+  const urm = lista.find((s) => !sed.get(s.nr)?.facuta_la);
   const trimise = [...sed.values()].filter((s) => s.mesaj_la).sort((a, b) => b.nr - a.nr);
   return { total, facute, gata, saptamana: gata || !urm ? total : urm.nr, sed, ultim_mesaj: trimise[0] ? { nr: trimise[0].nr, text: trimise[0].mesaj, la: trimise[0].mesaj_la } : null };
 }
@@ -177,7 +198,7 @@ function porneste(user, g, b = {}) {
     animatorId = m.user_id;
   }
   const inceput = G.eData(b.inceput) ? b.inceput : G.azi();
-  const id = Number(run('INSERT INTO as_kit_club (org_id, kit, grupa_id, optional_id, animator_id, inceput, created_by) VALUES (?, ?, ?, ?, ?, ?, ?)', g.id, kit.id, grupaId, optionalId, animatorId, inceput, user.id).lastInsertRowid);
+  const id = Number(run('INSERT INTO as_kit_club (org_id, kit, grupa_id, optional_id, animator_id, inceput, sedinte, created_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?)', g.id, kit.id, grupaId, optionalId, animatorId, inceput, kit.sedinte.length, user.id).lastInsertRowid);
   for (const c of copii) run('INSERT OR IGNORE INTO as_kit_copil (club_id, copil_id) VALUES (?, ?)', id, c);
   log(user.id, g.id, 'after-school: club pornit', { club: id, kit: kit.id, grupa: grupaId, copii: copii.length });
   return id;
@@ -187,11 +208,12 @@ function porneste(user, g, b = {}) {
 function detalii(user, g, id) {
   const c = clubul(user, g, id);
   const kit = KIT[c.kit];
+  const lista = sedinteClub(c);
   const p = progres(c);
   const nume = (uid) => (uid ? one('SELECT name FROM users WHERE id = ?', uid)?.name || '' : '');
   return {
-    club: clubOut(c), kit: kitOut(kit), parti: PARTI,
-    sedinte: kit.sedinte.map((s) => {
+    club: { ...clubOut(c), din_kit: kit.sedinte.length }, kit: kitOut(kit, lista), parti: PARTI,
+    sedinte: lista.map((s) => {
       const x = p.sed.get(s.nr) || {};
       return { nr: s.nr, facuta_la: x.facuta_la || null, facuta_de: nume(x.facuta_de), mesaj_la: x.mesaj_la || null, mesaj: x.mesaj || null };
     }),
@@ -201,7 +223,7 @@ function detalii(user, g, id) {
 }
 
 const sedinta = (c, nr) => {
-  const s = KIT[c.kit].sedinte.find((x) => x.nr === Number(nr));
+  const s = sedinteClub(c).find((x) => x.nr === Number(nr));
   if (!s) throw new HttpError(404, 'Ședința nu există.');
   return s;
 };
@@ -225,7 +247,7 @@ function trimiteMesaj(user, g, id, nr, b = {}) {
   if (one('SELECT 1 AS x FROM as_kit_sedinta WHERE club_id = ? AND nr = ? AND mesaj_la IS NOT NULL', c.id, s.nr)) throw new HttpError(409, 'Mesajul acestei săptămâni a fost trimis deja familiilor.');
   const text = String(b.text ?? s.familie).replace(/\s+/g, ' ').trim().slice(0, 600);
   if (text.length < 10) throw new HttpError(400, 'Scrieți mesajul pentru familii.');
-  const titlu = `${kit.emoji} ${kit.nume} · săptămâna ${s.nr} din ${kit.sedinte.length}`;
+  const titlu = `${kit.emoji} ${kit.nume} · săptămâna ${s.nr} din ${sedinteClub(c).length}`;
   let anuntId = null;
   const copii = copiiClub(c);
   if (!copii.length) throw new HttpError(400, 'Clubul nu are niciun copil.');
@@ -241,12 +263,13 @@ function trimiteMesaj(user, g, id, nr, b = {}) {
 function diploma(user, g, id) {
   const c = clubul(user, g, id);
   const kit = KIT[c.kit];
-  if (!progres(c).gata) throw new HttpError(400, `Diplomele se tipăresc după ultima ședință („${kit.sedinte.at(-1).titlu}”).`);
+  const lista = sedinteClub(c);
+  if (!progres(c).gata) throw new HttpError(400, `Diplomele se tipăresc după ultima ședință („${lista.at(-1).titlu}”).`);
   const an = c.animator_id ? one('SELECT name FROM users WHERE id = ?', c.animator_id) : null;
-  const ult = one('SELECT facuta_la FROM as_kit_sedinta WHERE club_id = ? AND nr = ?', c.id, kit.sedinte.length);
+  const ult = one('SELECT facuta_la FROM as_kit_sedinta WHERE club_id = ? AND nr = ?', c.id, lista.length);
   log(user.id, g.id, 'after-school: diplomele clubului', { club: c.id });
   return {
-    centru: g.name, kit: { emoji: kit.emoji, nume: kit.nume, saptamani: kit.sedinte.length, text: kit.diploma },
+    centru: g.name, kit: { emoji: kit.emoji, nume: kit.nume, saptamani: lista.length, text: kit.diploma },
     animator: an?.name || '', zi: ult?.facuta_la || G.azi(),
     copii: copiiClub(c).map((x) => numeCopil(x)),
   };
@@ -267,7 +290,7 @@ function pentruParinte(copil) {
   return cl.filter((c) => KIT[c.kit]).map((c) => {
     const kit = KIT[c.kit];
     const p = progres(c);
-    return { emoji: kit.emoji, nume: kit.nume, saptamana: p.saptamana, total: p.total, gata: p.gata, titlu: kit.sedinte[p.saptamana - 1].titlu, mesaj: p.ultim_mesaj };
+    return { emoji: kit.emoji, nume: kit.nume, saptamana: p.saptamana, total: p.total, gata: p.gata, titlu: sedinteClub(c)[p.saptamana - 1].titlu, mesaj: p.ultim_mesaj };
   });
 }
 
@@ -276,7 +299,7 @@ function demo(org, grupa, animator, optionalId = null) {
   run('DELETE FROM as_kit_club WHERE org_id = ?', org.id);
   const g = { id: org.id, name: org.name, tip: 'after_school', role: 'director' };
   const inceput = G.ziPlus(G.azi(), -14);
-  const id = Number(run('INSERT INTO as_kit_club (org_id, kit, grupa_id, optional_id, animator_id, inceput, created_by) VALUES (?, ?, ?, ?, ?, ?, ?)', org.id, 'sah', grupa.id, optionalId, animator.id, inceput, animator.id).lastInsertRowid);
+  const id = Number(run('INSERT INTO as_kit_club (org_id, kit, grupa_id, optional_id, animator_id, inceput, sedinte, created_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?)', org.id, 'sah', grupa.id, optionalId, animator.id, inceput, KIT.sah.sedinte.length, animator.id).lastInsertRowid);
   for (const nr of [1, 2]) {
     const s = KIT.sah.sedinte[nr - 1];
     const zi = G.ziPlus(inceput, (nr - 1) * 7);
@@ -287,4 +310,4 @@ function demo(org, grupa, animator, optionalId = null) {
   return id;
 }
 
-module.exports = { KITURI, KIT, lista, fise, porneste, detalii, bifeaza, trimiteMesaj, diploma, opreste, pentruParinte, demo, progres, MAX_CLUBURI };
+module.exports = { KITURI, KIT, lista, fise, porneste, detalii, bifeaza, trimiteMesaj, diploma, opreste, pentruParinte, demo, progres, sedinteClub, migreazaSedinte, MAX_CLUBURI };

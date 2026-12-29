@@ -211,7 +211,9 @@ async function clubPagina(u, id, deschide = null) {
     h('div', { class: 'g-titlu' }, h('h1', {}, `${k.emoji} ${k.nume}`),
       h('p', { class: 'g-muted' }, `${c.grupa ? c.grupa.nume : 'Copii aleși'} · ${c.copii} ${c.copii === 1 ? 'copil' : 'copii'}${c.optional ? ` · opționalul „${c.optional.nume}”` : ''}${c.animator ? ` · animator: ${c.animator}` : ''} · din ${zi(c.inceput)}`)),
     card(null, h('div', { class: 'kc-progres' }, h('b', { class: 'kc-acum' }, c.gata ? '🎉 Clubul s-a încheiat' : `Săptămâna ${c.saptamana} din ${c.total}`), puncte(c),
-      h('span', { class: 'g-mic' }, `${c.facute} din ${c.total} ședințe făcute`))),
+      h('span', { class: 'g-mic' }, `${c.facute} din ${c.total} ședințe făcute`)),
+      // un club pornit când kitul avea mai puține ședințe (de exemplu 6 din 8) rămâne cum a pornit
+      c.din_kit > c.total ? h('p', { class: 'g-mic kc-scurt' }, `Clubul a pornit cu ${c.total} ședințe, înainte ca acest kit să aibă ${c.din_kit}, și rămâne cu ${c.total}: primele ${c.total - 1} și încheierea („${k.sedinte.at(-1).titlu}”). Cluburile pornite acum au ${c.din_kit} ședințe.`) : null),
     ...k.sedinte.map((s) => sedintaEl(x, s, d.parti, d.sedinte[s.nr - 1], s.nr === deschisa, actiuni(s, d.sedinte[s.nr - 1]))),
     card('🎓 Diploma de participare',
       h('p', {}, `Aceeași diplomă pentru toți cei ${c.copii} copii ai clubului, cu numele fiecăruia. Se tipărește după ultima ședință („${k.sedinte.at(-1).titlu}”).`),

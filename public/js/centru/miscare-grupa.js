@@ -1,7 +1,8 @@
-// 🐸 Mișcă-te ca… și 🗿 Statuile, pentru toată grupa, din „Azi la grupă” (pe videoproiector, tabla interactivă sau
-// televizorul din sală). Aceleași jocuri ca acasă (public/js/mici/joaca.js), dar conduse de educatoare: ea citește rândul
-// de sub animal și apasă butoanele; ecranul nu vorbește. Muzica și toba sunt generate în browser (fără voce), iar sunetul
-// animalului e doar cel real, unde există. Nimeni nu iese din joc și nu se dau puncte. Datele: joc-grupa-v3.mjs.
+// 🐸 Mișcă-te ca… și 🗿 Statuile, pentru toată grupa, din „Azi la grupă” sau „🤸 Pauză de mișcare” (la orice grupă; la
+// after-school, în „🎲 După teme”), pe videoproiector, tabla interactivă sau televizorul din sală. Aceleași jocuri ca acasă
+// (public/js/mici/joaca.js), dar conduse de educatoare: ea citește rândul de sub animal și apasă butoanele; ecranul nu vorbește.
+// Muzica și toba sunt generate în browser (fără voce), iar sunetul animalului e doar cel real, unde există. Nimeni nu iese din
+// joc și nu se dau puncte. Datele: joc-grupa-v3.mjs.
 import { h } from '../ui.js';
 import { rundaMiscariGrupa, setariStatuiGrupa } from './joc-grupa-v3.mjs';
 
@@ -83,10 +84,11 @@ function muzica({ tempo = 120, melodie = null, volum = 0.18 } = {}) {
   };
 }
 
-/** Deschide 🐸 Mișcă-te ca… (`fel` = 'miscare') sau 🗿 Statuile (`fel` = 'statui') peste pagină. */
-export function miscareGrupa({ fel = 'miscare', nivel = '' } = {}) {
+/** Deschide 🐸 Mișcă-te ca… (`fel` = 'miscare') sau 🗿 Statuile (`fel` = 'statui') peste pagină. `scolari`: la after-school
+ *  (6–10 ani), toate animalele și statuile mai lungi (ca la grupa mare), fără alegerea grupei de grădiniță. */
+export function miscareGrupa({ fel = 'miscare', nivel = '', scolari = false } = {}) {
   stil();
-  const st = { nivel: NIVELURI[nivel] ? nivel : 'mijlocie' };
+  const st = { nivel: scolari ? 'mare' : NIVELURI[nivel] ? nivel : 'mijlocie' };
   let sunetPornit = null; // muzica, toba sau sunetul animalului
   let animal = null;
   let ceas = null;
@@ -94,7 +96,7 @@ export function miscareGrupa({ fel = 'miscare', nivel = '' } = {}) {
   const scena = h('div', { class: 'ac-scena', 'aria-live': 'polite' });
   const progres = h('div', { class: 'ac-progres' });
   const titlu = h('span', { class: 'ac-titlu' });
-  const alegNivel = h('select', { class: 'ac-zi', 'aria-label': 'Grupa', onchange: (e) => { st.nivel = e.target.value; porneste(); } },
+  const alegNivel = scolari ? null : h('select', { class: 'ac-zi', 'aria-label': 'Grupa', onchange: (e) => { st.nivel = e.target.value; porneste(); } },
     ...Object.entries(NIVELURI).map(([k, v]) => h('option', { value: k, selected: k === st.nivel }, v)));
   const ecran = h('div', { class: 'ac-ecran mg-ecran', role: 'dialog', 'aria-modal': 'true', 'aria-label': fel === 'statui' ? 'Statuile' : 'Mișcă-te ca…' },
     h('div', { class: 'ac-sus' }, titlu, alegNivel, h('span', { class: 'ac-spatiu' }),

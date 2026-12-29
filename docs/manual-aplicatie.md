@@ -298,7 +298,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   (tabla și turnul, nebunul și regina, regele și calul, Războiul pionilor, toate piesele, șahul, matul într-o mutare,
   mini-turneul prietenos fără rezultate notate), cu **🖥️ Pe proiector** (lecțiile și problemele Școlii de șah pe tabla mare,
   cu **👀 Arată răspunsul**); 🔬 *Micii exploratori*, 🎭 *Povești și teatru*, 🏗️ *Micii ingineri* și 🎲 *Jocurile bunicilor*
-  au câte 6 fișe scurte. Fișa animatorului: scopul, materialele, planul de 45–60 de minute, pe ecran / fără ecran, CP–I și
+  au tot câte 8 ședințe (Flavian: „Tot de 8”), cu încheierea pentru familii, fără câștigători: expoziția exploratorilor,
+  spectacolul de păpuși, expoziția inginerilor și Ziua jocurilor de demult. Un club pornit cu 6 ședințe rămâne cu 6 (primele 5
+  și încheierea; scrie pe pagina lui). Fișa animatorului: scopul, materialele, planul de 45–60 de minute, pe ecran / fără ecran, CP–I și
   III–IV, ideile legate; **✓ Am făcut ședința**, **✉️ Trimite familiilor** (anunțul grupei sau notificarea copiilor aleși) și,
   la final, **🖨️ Diplomele de participare** (aceeași pentru toți). Familia vede „♟️ Clubul de șah · săptămâna 3 din 8” și
   ultimul mesaj. Recepția și contabilitatea nu au acces. Articolele `after-school-cluburi` și `after-school-pagina-parinte`.
@@ -308,8 +310,10 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   multe?** (și „mai puține”), **🌀 Labirintul** (generat, mereu rezolvabil, 4×3 / 5×4 / 7×5 căsuțe; drumul se trage cu degetul),
   **🔊 Al cui e sunetul?** (22 de sunete reale existente, 3 imagini) și **🤔 Ce facem când…?** (15 situații de grupă, grupa votează
   cu mâna, fără răspuns greșit, cu discuția și varianta cea mai blândă). În „Azi la grupă”, butoanele **🐸 Mișcă-te ca…** și
-  **🗿 Statuile** pentru toată grupa (animalele de acasă, cu toba; muzica se oprește, toți îngheață; nimeni nu iese din joc).
-  Articolele `gradinita-jocul-grupei` și `gradinita-miscare-grupa` (nou).
+  **🗿 Statuile** pentru toată grupa (animalele de acasă, cu toba; muzica se oprește, toți îngheață; nimeni nu iese din joc),
+  la orice grupă, cu sau fără programul pe an (Flavian: „Da”): până vine „Azi la grupă”, ele stau în banda **🤸 Pauză de
+  mișcare**. La after-school, aceleași două jocuri în fila „🎲 După teme”, la **🤸 Pauză de mișcare**, pentru școlari (fără
+  nivelurile grădiniței). Articolele `gradinita-jocul-grupei`, `gradinita-miscare-grupa` (nou) și `after-school-dupa-teme`.
 - **🎪 Joacă mai bogat și ▶ drumul zilei variat** (M1 + M4, acasă 3–6 ani): puzzle-ul are 60 de poze (Muzeul: animale,
   dinozauri, invenții, satul, plante, roci; scene desenate cu sunet adevărat), umbrele 10 grupe, perechile 40 (fiecare cu
   sunetul ei), 🥁 Orchestra are **🎼 Cântece de urmat** (10 cântece ritmate, cântate de copil în ritmul lui, cu bulinele

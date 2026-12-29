@@ -1,5 +1,5 @@
 'use strict';
-// 🎓 Cluburile after-school-ului (A2): kiturile pe săptămâni (♟️ șahul complet, celelalte patru mai scurte), pornirea pentru
+// 🎓 Cluburile after-school-ului (A2): kiturile pe săptămâni (toate cinci cu 8 ședințe; un club pornit cu 6 rămâne cu 6), pornirea pentru
 // o grupă sau pentru copii aleși, bifa „✓ Am făcut ședința”, săptămâna la care a ajuns clubul, mesajul către familii (prin
 // anunțuri și notificări), rolurile (administratorul și animatorii; recepția, contabilitatea și alt after-school: 403),
 // rândul de pe pagina familiei, diplomele (aceeași pentru toți, după ultima ședință) și demo-ul (șahul la săptămâna 3).
@@ -20,12 +20,23 @@ const IDEI = new Set(require('../server/idei-after-school').ACTIVITATI.map((a) =
 const fara = (s) => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const CLASAMENT = /\b(clasament\w*|castigator\w*|castigatoare|invingator\w*|campion\w*|podium\w*|medali\w*|primul loc|locul (i|1|intai)|cel mai bun|cei mai buni|cea mai buna|cel mai rapid|cei mai rapizi|punctaj\w*|scor\w*|premiul? (i|1|intai))\b/;
 
-test('kiturile: șahul are 8 ședințe complete, celelalte 4–8; toate câmpurile, 45–60 de minute, fără sedilă, fără clasament', () => {
+test('kiturile: toate cinci au câte 8 ședințe complete; toate câmpurile, 45–60 de minute, fără sedilă, fără clasament', () => {
   assert.deepEqual(KITURI.map((k) => k.id), ['sah', 'exploratori', 'teatru', 'ingineri', 'bunici']);
   assert.equal(KIT.sah.sedinte.length, 8);
   assert.ok(KIT.sah.complet);
   for (const k of KITURI) {
-    assert.ok(k.sedinte.length >= 4 && k.sedinte.length <= 8, `${k.id}: ${k.sedinte.length} ședințe`);
+    assert.equal(k.sedinte.length, 8, `${k.id}: ${k.sedinte.length} ședințe`);
+    assert.ok(k.complet, `${k.id}: complet`);
+    // încheierea (a 8-a): pentru familii sau colegi, fără câștigători, aceeași diplomă pentru toți
+    const fin = k.sedinte.at(-1);
+    assert.match(fara(fin.scop), /toti primesc aceeasi diploma de participare/, `${k.id}: încheierea`);
+    if (k.id !== 'sah') {
+      assert.match(fara(fin.scop), /nu e un concurs/, `${k.id}: încheierea nu e concurs`);
+      assert.match(fara(fin.scop), /familii/, `${k.id}: încheierea e pentru familii`);
+      assert.ok(fin.materiale.some((m) => /diplomele de participare/.test(m)), `${k.id}: diplomele la încheiere`);
+      // un club pornit cu 6 ședințe are primele 5 și încheierea: încheierea nu trimite la ședințele 6–7
+      for (const s6 of k.sedinte.slice(5, 7)) assert.ok(!JSON.stringify(fin).includes(s6.titlu), `${k.id}: încheierea pomenește „${s6.titlu}”`);
+    }
     assert.ok(k.emoji && k.emoji.length <= 4, `${k.id}.emoji`);
     for (const c of ['nume', 'scurt', 'pentru', 'durata', 'despre', 'sursa', 'diploma']) assert.ok(typeof k[c] === 'string' && k[c].length > 3, `${k.id}.${c}`);
     assert.ok(k.materiale.length >= 2, `${k.id}: materialele clubului`);
@@ -236,6 +247,38 @@ test('cluburile: pornirea, bifa, săptămâna, mesajul către familii, rolurile,
     assert.equal(r.body.club.animator, 'Bogdan Animator');
     assert.equal((await A2('GET', `${url}/${r.body.id}`)).status, 200, 'animatorul ales vede clubul');
     assert.equal((await A('POST', url, { kit: 'sah', grupa_id: gr.id, animator_id: anim2 })).status, 403, 'animatorul nu alege alt animator');
+
+    // un club nou dintr-un kit care avea 6 ședințe are acum 8
+    r = await A('POST', url, { kit: 'teatru', grupa_id: gr.id });
+    assert.equal(r.status, 201);
+    assert.deepEqual([r.body.club.total, r.body.sedinte.length, r.body.kit.sedinte.length], [8, 8, 8]);
+    assert.equal(one('SELECT sedinte FROM as_kit_club WHERE id = ?', r.body.id).sedinte, 8);
+    assert.equal((await A('DELETE', `${url}/${r.body.id}`)).status, 200);
+    // cluburile pornite înainte de 8 ședințe (coloana goală): kiturile de 6 rămân la 6 (primele 5 și încheierea), șahul la 8
+    const vechi = (kit) => Number(run('INSERT INTO as_kit_club (org_id, kit, grupa_id, animator_id, inceput, created_by) VALUES (?, ?, ?, ?, ?, ?)', orgId, kit, gr.id, anim, G.azi(), anim).lastInsertRowid);
+    const v6 = vechi('teatru');
+    const v8 = vechi('sah');
+    KC.migreazaSedinte();
+    KC.migreazaSedinte(); // de două ori: tot la fel
+    assert.equal(one('SELECT sedinte FROM as_kit_club WHERE id = ?', v6).sedinte, 6);
+    assert.equal(one('SELECT sedinte FROM as_kit_club WHERE id = ?', v8).sedinte, 8);
+    r = await A('GET', `${url}/${v6}`);
+    assert.deepEqual([r.body.club.total, r.body.club.din_kit, r.body.sedinte.length], [6, 8, 6]);
+    assert.deepEqual(r.body.kit.sedinte.map((s) => s.titlu), [...KIT.teatru.sedinte.slice(0, 5), KIT.teatru.sedinte[7]].map((s) => s.titlu));
+    assert.deepEqual(r.body.kit.sedinte.map((s) => s.nr), [1, 2, 3, 4, 5, 6]);
+    assert.equal((await A('PUT', `${url}/${v6}/sedinte/7`, { facuta: true })).status, 404);
+    for (let nr = 1; nr <= 5; nr++) await A('PUT', `${url}/${v6}/sedinte/${nr}`, { facuta: true });
+    assert.equal((await A('GET', `${url}/${v6}/diploma`)).status, 400, 'diploma abia după încheiere');
+    r = await A('POST', `${url}/${v6}/sedinte/6/mesaj`, {});
+    assert.equal(r.status, 200);
+    assert.ok(one("SELECT 1 AS x FROM gr_anunturi WHERE grupa_id = ? AND titlu = '🎭 Povești și teatru · săptămâna 6 din 6'", gr.id));
+    r = await A('PUT', `${url}/${v6}/sedinte/6`, { facuta: true });
+    assert.deepEqual([r.body.club.gata, r.body.club.facute, r.body.club.total], [true, 6, 6]);
+    r = await A('GET', `${url}/${v6}/diploma`);
+    assert.equal(r.status, 200);
+    assert.equal(r.body.kit.saptamani, 6);
+    assert.equal((await A('GET', `${url}/${v8}`)).body.club.total, 8);
+    for (const v of [v6, v8]) assert.equal((await A('DELETE', `${url}/${v}`)).status, 200);
 
     // toate ședințele → s-a încheiat; diplomele: aceeași pentru toți, cu numele fiecăruia
     for (let nr = 3; nr <= 8; nr++) await A('PUT', `${url}/${id}/sedinte/${nr}`, { facuta: true });
