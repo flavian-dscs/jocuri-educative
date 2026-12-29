@@ -498,9 +498,10 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
   Ordinea: 1. Ș1 formatele noi din bancă · 2. G1 poveștile săptămânilor 14–36 · 3. F1 nivelul potrivit, singur · 4. Ș2 amestecul
   săptămânii · 5. Ș4 + G3 pachetele de sezon (întâi Mărțișorul) · 6. G2 Jocul grupei v3 · 7. F2 Lumea Cuburilor, 60 de provocări ·
   8. A2 primul kit de club (șahul) · 9. M1 + M4 Joacă mai bogat și drumul zilei variat · 10. F4 șah, centurile 6–8.
-  Lucrate în două valuri de câte 5 (v139, nepublicată). Până hotărăște Flavian: poveștile sunt inventate de noi (fără basme
-  repovestite), pachetele de sezon încep cu sărbătorile fără caracter religios (Mărțișorul, 1 Decembrie, 24 Ianuarie, 8 Martie,
-  Ziua Pământului, 1 Iunie, Ziua Recoltei), fără voce nouă (nu avem credite), clasamentele rămân cum sunt.
+  Lucrate în două valuri de câte 5. **Publicate pe live în v139 (29.12.2026, verificat: VERSIUNE 139, `jocuri-v139`).**
+  Hotărârile lui Flavian: basme populare și fabule vechi repovestite, pe lângă poveștile noastre; pachetele de sezon încep cu
+  sărbătorile fără caracter religios (Mărțișorul, 1 Decembrie, 24 Ianuarie, 8 Martie, Ziua Pământului, 1 Iunie, Ziua Recoltei);
+  fără voce nouă (nu avem credite); Liga săptămânii scoasă, clasamentul clasei pornit doar de învățător.
 - [x] **Toate cele 10 gata** (29.12.2026), adunate pe ramura de lucru, `npm test` 458/458; secțiunile de mai jos
   (Ș2, F1, G1, Ș4 + G3, Ș1, A2, G2, F2, F4, M1 + M4) au detaliile și ce rămâne de hotărât. Nepublicate.
 - [x] **Hotărât de Flavian (29.12.2026)**: „🏅 Cei mai rapizi dintre prieteni” de la Traseul cu obstacole: **„Da, scoatem”**
