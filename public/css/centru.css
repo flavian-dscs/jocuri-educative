@@ -387,3 +387,38 @@ ul.g-persoane li { padding: 4px 0; border-bottom: 1px solid #eee; }
   .g-inapoi, .g-link-btn { display: inline-flex; align-items: center; min-height: 44px; }
   .g-alergeni summary, .g-anunt summary, details.g-card > summary, .g-predare summary { padding-block: 12px; }
 }
+/* 🚶 tura de preluare de la școli (after-school): runde pe școli și ore, rânduri mari pentru stradă, tipărire */
+.g-tura { display: grid; gap: 16px; }
+.g-tura-runda.intarzie { border-color: #fca5a5; box-shadow: 0 0 0 2px #fecaca; }
+.g-tura-copii { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); align-items: start; }
+.g-tura-copil { padding: 10px 12px; align-content: start; }
+.g-tura-suna p { margin: 0 0 6px; }
+.g-btn.g-tura-luat { background: #15803d; }
+.g-btn.g-tura-luat:hover { background: #166534; }
+.g-tura-mare .g-tura-copii { grid-template-columns: 1fr; }
+.g-tura-mare .g-tura-copil { font-size: 1.2rem; padding: 14px 16px; }
+.g-tura-mare .g-tura-copil .g-btn { min-height: 56px; font-size: 1.1rem; padding: 12px 22px; }
+.g-tura-mare .g-tura-runda h2 { font-size: 1.4rem; }
+.g-orar { display: grid; gap: 0; }
+.g-orar-rand { display: grid; gap: 8px 14px; grid-template-columns: minmax(220px, 1fr) auto auto; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--g-linie); }
+.g-orar-rand select { min-width: 0; width: 100%; margin-top: 4px; }
+.g-orar-zile { display: flex; gap: 6px; flex-wrap: wrap; }
+.g-orar-zile label { display: grid; gap: 2px; text-align: center; }
+.g-ora-in { width: 4.6em; padding: 6px 4px; text-align: center; }
+@media (max-width: 900px) { .g-orar-rand { grid-template-columns: 1fr; } }
+.doar-tipar { display: none; }
+details.g-lunar textarea { width: 100%; font: inherit; line-height: 1.5; }
+details.g-lunar > summary { cursor: pointer; }
+@media print {
+  .doar-tipar { display: block; }
+  .g-tura-copii { grid-template-columns: 1fr 1fr; }
+  .g-tura-copil { break-inside: avoid; border-width: 1px; }
+  .g-tura-runda { break-inside: avoid-page; }
+  .g-tura-copil .g-rand .g-btn { display: none !important; }
+}
+.g-sugestie { border-radius: 10px; display: grid; gap: 2px; }
+.g-sugestie small { font-weight: 400; }
+.g-scoli { list-style: none; padding: 0; margin: 0 0 10px; }
+.g-scoli li { padding: 6px 0; border-bottom: 1px solid var(--g-linie); flex-wrap: nowrap; }
+.g-scoli li b { min-width: 0; }
+@media (max-width: 600px) { .g-orar-zile { flex-wrap: nowrap; } .g-orar-zile label { flex: 1; min-width: 0; } .g-ora-in { width: 100%; padding: 6px 2px; } }

@@ -111,6 +111,26 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     atingere, „Câți suntem azi?” (doar numărul din prezență, ca 🙂 de numărat), emoția grupei (nu se salvează), ideea
     zilei cu „Arată copiilor” și „Jocul grupei” (`public/js/centru/dimineata.js`). Simbolurile alese de copii pentru
     „Cine e azi la grădiniță?” (din analiză) rămân pentru mai târziu: acum doar numărul, fără nume.
+  - [x] **🚶 Tura de preluare de la școli** (after-school P1-2 / A3, v138): școlile și ora pe fiecare zi a fiecărui copil
+    („🗓️ Școlile și orele”, administratorul și recepția), rundele zilei pe școală și oră, cine merge (biroul pe oricine,
+    animatorul doar „🙋 Merg eu”, „↺ Ca săptămâna trecută”), bifele pe stradă „✓ L-am luat” / „nu era la școală” (cu
+    telefoanele familiei imediat), ⏰ după ora rundei, „✓ Au sosit toți la centru” care trece sosirea. Hotărâri mele, de
+    confirmat: bifele doar pentru azi și niciodată singure; „nu era la școală” nu trimite nimic familiei (nu avem încă
+    notificări, P1-1): animatorul sună; animatorul vede doar rundele lui și pe cele cu copii din grupele lui; excepțiile
+    zilei vin din cererile familiei (absență, învoire, cine îl ia), nu dintr-un câmp nou.
+  - [x] **📒 Tema de la învățătoare în jurnalul temelor** (P1-5 / A4, v138). Cum e gândită legătura: **doar familia** o
+    face, pe pagina ei de after-school, cu linkul paginii de părinți de la școală (`/parinte/<cod>`); întâi „🔍 Verifică
+    linkul” (arată doar prenumele, inițiala, clasa și școala), apoi bifa de acord și „✓ Da, leagă”; „Desface legătura”
+    oricând. After-school-ul vede doar titlul temei, lecțiile, materia și termenul (cel mult 6 teme, cele valabile în ziua
+    aceea), ca sugestie „📒 De la învățătoare” în fila „📚 Temele”; nu vede codul temei, rezultatele, biletele de ieșire
+    sau mesajele. Școala nu vede nimic: nicio rută a școlii nu citește legătura. Neterminat: „Invită învățătoarea”
+    și scrierea codului temei de către animator. De știut: un titlu ca „Tema de recuperare” se vede ca atare.
+  - [x] **📈 Raportul lunar pentru familie** (P1-9 / A7, v138): fila „📈 Raportul lunii” la grupă; ciorna e scrisă de
+    program din datele lunii (zile, teme gata/parțial/acasă și ajutorul, activitățile din raportul de seară, opționalele,
+    câte runde de joc), **fără AI**, fără note și fără comparații; animatorul o schimbă, adaugă o notă, „📤 Trimite” sau
+    „📤 Trimite tuturor” (doar copiii care au venit în luna aceea); familia „✓ Am citit”. Hotărâri: până pe 24 se deschide
+    luna trecută, de pe 25 luna în curs; familia vede textul trimis (o schimbare după trimitere nu ajunge până la un nou
+    „Trimite”); din jocul de după teme se ține doar câte runde a jucat grupa pe zi (fără scoruri).
 - [x] **🎪 Joacă la Acasă 3–6 ani** (din analiza pieței, propunerile #4–#9, v138): 7 jocuri originale fără voce nouă: puzzle
   (și din pictura copilului), umbre, perechi cu sunet, orchestra cu „ecoul”, Mișcă-te ca…, Statuile (🖥️ pe proiector), Misiuni
   prin casă (timpul de căutat nu intră în minute). Hotărâri mele, de confirmat: o singură căsuță nouă (🎪) în loc de 7 pe ecranul

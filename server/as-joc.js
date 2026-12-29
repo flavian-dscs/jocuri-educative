@@ -2,7 +2,7 @@
 // 🎲 Jocul „după teme” la after-school: pornește dintr-un buton, fără pregătire. Grupa e amestecată (CP–IV), așa că
 // fiecare copil răspunde la o întrebare de clasa lui, iar steluțele merg la echipă (nu la copil: fără clasamente).
 // Întrebările vin din lecțiile animate (aceleași ca la școală și acasă), pe materiile temelor de azi.
-// După 15 minute pe tabletă, un joc fără ecran pentru toată grupa. Nu se salvează nimic: nici scoruri, nici răspunsuri.
+// După 15 minute pe tabletă, un joc fără ecran pentru toată grupa. Nu se salvează nici scoruri, nici răspunsuri (doar câte runde a jucat grupa pe zi: as_joc_runde).
 const { all } = require('./db');
 const G = require('./gradinita');
 const LA = require('./lectii-animate');

@@ -6,12 +6,18 @@
 // oprit (organizația are demo = 1). Numele de copii, de animatori și de școli sunt inventate.
 // 💳 Încasările: prețurile celor trei programe, trei opționale, programul și opționalele copiilor, doi frați.
 // 🔐 Fiecare persoană de pe listă are codul ei de predare (îl vede doar pagina familiei).
+// 🚶 Tura de la școli: cele două școli, orele de preluare pe zile, cine merge azi, bifele de azi (unul „nu era la școală”).
+// 📒 Un copil legat de un elev al școlii demo (dacă există), cu o temă de la învățătoare pentru azi.
+// 📈 Luna trecută: prezența, temele, activitățile și jocul de după teme, plus rapoartele lunare trimise la patru copii.
 const crypto = require('node:crypto');
 const { one, run } = require('./db');
 const G = require('./gradinita');
 const A = require('./after-school'); // tabelele sosirii, plecării și temelor
 const S = require('./gradinita-seara'); // raportul de seară (același ca la grădiniță, cu temele)
 const H = require('./gradinita-hrana'); // 💳 încasările: prețurile, opționalele, programul copiilor
+const T = require('./as-tura'); // 🚶 tura de preluare de la școli
+const SC = require('./as-scoala'); // 📒 legătura cu școala (temele de la învățătoare)
+const RL = require('./as-raport-luna'); // 📈 raportul lunar
 const { hashPassword } = require('./auth');
 
 const NUME_ORG = 'After-school demo „Ghiozdanul vesel”';
@@ -51,11 +57,12 @@ function refa(admin) {
   seed = 11;
   const org = organizatia();
   const g = { id: org.id, tip: 'after_school' };
-  for (const t of ['gr_grupe', 'gr_copii', 'gr_anunturi', 'gr_meniu', 'gr_cereri', 'gr_hrana_plata', 'gr_hrana_luna', 'gr_hrana_corectie', 'gr_zile_libere', 'gr_hrana_setari', 'as_cluburi']) run(`DELETE FROM ${t} WHERE org_id = ?`, org.id);
+  for (const t of ['gr_grupe', 'gr_copii', 'gr_anunturi', 'gr_meniu', 'gr_cereri', 'gr_hrana_plata', 'gr_hrana_luna', 'gr_hrana_corectie', 'gr_zile_libere', 'gr_hrana_setari', 'as_cluburi', 'as_scoli']) run(`DELETE FROM ${t} WHERE org_id = ?`, org.id);
   // 💳 prețurile (inventate, de exemplu): complet cu prânz și gustare, scurt cu gustare, doar teme fără masă
   H.salveazaSetari(admin || { id: null }, org.id, { taxa_normal: '650', tarif_normal: '22', taxa_prelungit: '450', tarif_prelungit: '8', taxa_saptamanal: '300', tarif_saptamanal: '', report: 'anuntate', ora_limita: '09:00', reducere_frati: '10', cont_plata: 'RO00 DEMO 0000 0000 0000 0000 · Ghiozdanul vesel SRL (cont inventat, pentru demo)', nota: 'Plata până pe 5 ale lunii, în contul de mai jos sau la recepție.' });
   const cluburi = ['Engleză', 'Șah', 'Robotică'].map((nume, i) => H.salveazaClub({ id: org.id }, null, { nume, pret: ['150', '120', '200'][i] }).find((c) => c.nume === nume).id);
   const toti = [];
+  const grupeDemo = []; // [grupa, animator, copii] pentru tură și luna trecută
   const azi = G.azi();
   const zile = [];
   for (let d = G.ziPlus(azi, -1); zile.length < 10; d = G.ziPlus(d, -1)) if (![0, 6].includes(new Date(`${d}T12:00:00Z`).getUTCDay())) zile.push(d);
@@ -69,6 +76,7 @@ function refa(admin) {
       copii.push(G.adaugaCopil(g, grupa, { prenume: PRENUME[k % PRENUME.length], nume: NUME[(k * 5) % NUME.length], clasa: x.clase[i % x.clase.length], scoala: SCOLI[rnd() < 0.6 ? 0 : 1] }));
     }
     toti.push(...copii);
+    grupeDemo.push([grupa, an, copii]);
     const hh = (m) => `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
     for (const [ci, c] of copii.entries()) {
       // cine poate veni după copil: mama, tatăl și, la jumătate dintre copii, o bunică sau un bunic
@@ -139,7 +147,100 @@ function refa(admin) {
       run('INSERT INTO gr_meniu (org_id, zi, masa, fel, alergeni) VALUES (?, ?, ?, ?, ?)', org.id, zi, 'gustare_dupa', m[2], m[3]);
     });
   }
+  turaSiLuna(org, admin, grupeDemo, azi);
   return { id: org.id, name: org.name };
+}
+
+// 🚶 tura de la școli, 📒 tema de la învățătoare și 📈 luna trecută (rapoartele lunare)
+function turaSiLuna(org, admin, grupe, azi) {
+  const g = { id: org.id, role: 'director' };
+  const u = { id: admin?.id || grupe[0][1].id };
+  T.scoliDinCopii(u, g); // lista școlilor din fișele copiilor
+  const oraCopil = (c, i) => {
+    const s = one('SELECT s.nume FROM as_orar o JOIN as_scoli s ON s.id = o.scoala_id WHERE o.copil_id = ?', c.id)?.nume || '';
+    const baza = c.clasa <= 1 ? '12:00' : c.clasa === 2 ? '12:50' : '13:00';
+    const ora = s === SCOLI[1] ? baza.replace(/0$/, '5') : baza; // a doua școală iese cu 5 minute mai târziu
+    return [1, 2, 3, 4, 5].map((z) => (z === 5 && i % 5 === 3 ? '' : z === 5 && c.clasa >= 3 ? '12:00' : ora));
+  };
+  const zi = T.ziSapt(azi);
+  grupe.forEach(([, , copii]) => copii.forEach((c, i) => {
+    const s = one('SELECT scoala_id FROM as_orar WHERE copil_id = ?', c.id);
+    T.salveazaOrar(u, g, c.id, { scoala_id: s?.scoala_id, ore: Object.fromEntries(oraCopil(c, i).map((o, k) => [k + 1, o])) });
+  }));
+  if (zi) {
+    // cine merge azi (și acum o săptămână): prima școală, animatorul primei grupe; a doua școală, al celei de-a doua
+    const scoli = T.scoli(org.id);
+    const runde = run.bind(null, 'INSERT OR IGNORE INTO as_tura_om (org_id, zi, scoala_id, ora, user_id) SELECT ?, ?, o.scoala_id, o.z' + zi + ', ? FROM as_orar o JOIN gr_copii c ON c.id = o.copil_id WHERE c.org_id = ? AND o.scoala_id = ? AND o.z' + zi + ' IS NOT NULL GROUP BY o.scoala_id, o.z' + zi);
+    scoli.forEach((s, i) => { const an = grupe[Math.min(i, grupe.length - 1)][1]; for (const d of [azi, G.ziPlus(azi, -7)]) runde(org.id, d, an.id, org.id, s.id); });
+    // bifele de azi: cei sosiți au fost luați de la școală la câteva minute după ora rundei (și au ajuns după un sfert de oră);
+    // unul nu era la școală, iar doi încă nu sunt bifați (dacă ora rundei a trecut, runda iese „⏰ întârzie”)
+    const hm = (m) => `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+    for (const [gi, [, an, copii]] of grupe.entries()) {
+      for (const [ci, c] of copii.entries()) {
+        const p = one('SELECT sosit_la FROM as_preluare WHERE copil_id = ? AND zi = ?', c.id, azi);
+        const o = one(`SELECT z${zi} AS ora FROM as_orar WHERE copil_id = ?`, c.id)?.ora;
+        if (!o) continue;
+        const [hh, mm] = o.split(':').map(Number);
+        const la = hh * 60 + mm + 3 + (ci % 4) * 2;
+        if (p?.sosit_la) {
+          run("INSERT OR REPLACE INTO as_tura_bifa (copil_id, zi, stare, la, notat_de) VALUES (?, ?, 'luat', ?, ?)", c.id, azi, hm(la), an.id);
+          run('UPDATE as_preluare SET sosit_la = ? WHERE copil_id = ? AND zi = ?', hm(la + 14), c.id, azi);
+        } else if (gi === 1 && ci === 10) run("INSERT OR REPLACE INTO as_tura_bifa (copil_id, zi, stare, la, notat_de) VALUES (?, ?, 'lipsa', ?, ?)", c.id, azi, hm(la), an.id);
+      }
+    }
+  }
+  // 📒 un copil legat de un elev al școlii demo (aceeași clasă), cu o temă de la învățătoare pentru azi
+  const sd = one("SELECT id FROM organizations WHERE type = 'scoala' AND demo = 1 AND active = 1 ORDER BY id LIMIT 1");
+  if (sd) {
+    // întâi copiii din bara demo (primul din fiecare grupă), cu un elev de același prenume și aceeași clasă la școala demo
+    const elev = (c, acelasi) => one(`SELECT s.* FROM students s JOIN classes k ON k.id = s.class_id AND k.active = 1 WHERE s.org_id = ? AND s.active = 1 AND k.grade = ? AND s.parent_token IS NOT NULL${acelasi ? ' AND s.first_name = ?' : ''} ORDER BY s.id LIMIT 1`, sd.id, c.clasa, ...(acelasi ? [c.prenume] : []));
+    const primii = grupe.map(([, , copii]) => copii[0]);
+    const ales = primii.find((c) => elev(c, true)) || grupe.flatMap(([, , copii]) => copii).find((c) => elev(c, true)) || primii[0];
+    for (const c of [ales]) {
+      const s = elev(c, true) || elev(c, false);
+      if (!s) continue;
+      run('INSERT OR REPLACE INTO as_scoala_legatura (copil_id, student_id) VALUES (?, ?)', c.id, s.id);
+      if (!SC.temeElev(s.id, azi).length) {
+        const C = require('./catalog').catalog();
+        const lectii = [...C.lectii.values()].filter((l) => l.grade === c.clasa && l.subject === 'matematica').slice(0, 2).map((l) => l.id);
+        const k = one('SELECT id, grade, homeroom_user_id FROM classes WHERE id = ?', s.class_id);
+        run(`INSERT INTO homework (org_id, class_id, created_by, code, title, grade, lessons, subjects, level, count, due_on, kind) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'normal', 10, ?, 'tema')`,
+          sd.id, k.id, k.homeroom_user_id, require('./routes/homework').codNou(), 'Tema la matematică (demo)', k.grade, JSON.stringify(lectii), JSON.stringify(['matematica']), G.ziPlus(azi, 2));
+      }
+      break;
+    }
+  }
+  // 📈 luna trecută și luna aceasta: prezența, temele, activitățile și jocul (INSERT OR IGNORE: zilele recente rămân cum sunt)
+  const luna = RL.lunaValida(G.ziPlus(`${azi.slice(0, 7)}-01`, -1).slice(0, 7));
+  const zile = []; // luna trecută și luna aceasta, până ieri
+  for (let d = `${luna}-01`; d < azi; d = G.ziPlus(d, 1)) if (T.ziSapt(d)) zile.push(d);
+  const ACT = ['Atelier de șah în perechi', 'Experimentul cu vulcanul din bicarbonat', 'Ștafeta cuvintelor în curte', 'Atelier de origami', 'Lectură cu voce tare, pe echipe', 'Jocul „Am fost la piață”'];
+  for (const [gi, [grupa, an, copii]] of grupe.entries()) {
+    zile.forEach((d, i) => {
+      if (i % 2 === 0) run('INSERT OR IGNORE INTO gr_seara_grupa (grupa_id, zi, tema, activitati) VALUES (?, ?, ?, ?)', grupa.id, d, ACT[(i / 2 + gi) % ACT.length], '');
+      if (i % 3 === 1) run('INSERT OR IGNORE INTO as_joc_runde (grupa_id, zi, runde) VALUES (?, ?, 1)', grupa.id, d);
+      run('INSERT OR IGNORE INTO gr_zi_notata (grupa_id, zi, notat_de) VALUES (?, ?, ?)', grupa.id, d, an.id);
+    });
+    for (const c of copii) {
+      const m = A.materiiPentru(c.clasa).map((x) => x.id).filter((x) => x !== 'alta');
+      for (const d of zile) {
+        const lipsa = rnd() < 0.08;
+        run('INSERT OR IGNORE INTO gr_prezenta (copil_id, zi, prezent, motiv) VALUES (?, ?, ?, ?)', c.id, d, lipsa ? 0 : 1, lipsa ? 'familie' : null);
+        if (lipsa) continue;
+        if (rnd() < 0.12) { run("INSERT OR IGNORE INTO as_teme (copil_id, zi, materie, stare, actualizat_de) VALUES (?, ?, 'toate', 'fara', ?)", c.id, d, an.id); continue; }
+        for (const mat of [m[0], m[1 + Math.floor(rnd() * (m.length - 1))]]) {
+          const x = rnd();
+          run('INSERT OR IGNORE INTO as_teme (copil_id, zi, materie, stare, ajutor, actualizat_de) VALUES (?, ?, ?, ?, ?, ?)', c.id, d, mat, x < 0.75 ? 'gata' : x < 0.9 ? 'partial' : 'acasa', rnd() < 0.6 ? '' : rnd() < 0.7 ? 'putin' : 'mult', an.id);
+        }
+      }
+    }
+    // patru copii au primit deja raportul lunar (doi l-au citit); restul îl au ca ciornă
+    for (const [i, c] of copii.slice(0, 2).entries()) {
+      const copil = one('SELECT * FROM gr_copii WHERE id = ?', c.id);
+      RL.salveaza({ id: an.id }, { id: org.id, role: 'director' }, grupa, c.id, { luna, text: RL.ciorna(copil, luna), nota: i === 0 ? 'În luna aceasta lucrăm mai mult la citirea cu voce tare.' : '', trimite: true });
+      if (i === 0) run("UPDATE as_raport_luna SET citit_la = datetime('now', '-1 day') WHERE copil_id = ? AND luna = ?", c.id, luna);
+    }
+  }
 }
 
 module.exports = { refa, NUME_ORG };
