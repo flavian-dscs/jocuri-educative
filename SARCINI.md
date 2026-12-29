@@ -34,6 +34,14 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   și al after-school-ului fără căutare, „Ce e nou” și Kooli în portal (J04); paginile `/gradinita` și `/after-school` fără
   versiune și service worker (J07); „❔ Cum fac?” arată și articolele altor roluri; profesorul vede biroul gol la adresa scrisă
   de mână (C-22, C-23); textele „🤖 Documente generate” la PRIMII (C-24, hotărâre deschisă); textele de gen „lui Mara” (FM-12); țintele de atingere mici pe telefon.
+- [x] E, familie copil (14, 3 blocante, 1 majoră): E-01, E-02, E-04, E-09 reparate în v140 (zile cu șah fără serie, testele EN
+  închise fără „Premium”, opționalele doar dacă le alege copilul, butoanele 🔊/🚩 mai mari).
+- [ ] Rămase deschise din E: bara demo acoperă butonul de start pe telefon (E-05); după jocul cu prietenul, copilul revine la alt
+  ecran (E-06); `alert()` în mai multe locuri (E-07); „Kooli se gândește” ține ~1,85 s (E-08); butoanele lecției de 20 px pe
+  telefonul vertical (E-10); manualul și ecranul diferă la ora de culcare (E-11); mesajele de eroare 402/403 ale serverului mai
+  pomenesc Premium (garderoba, traseul), dacă se ajunge la ele.
+- [ ] De hotărât de Flavian împreună cu B-01 (E-03): poveștile „Nașterea lui Iisus” și „Învierea” din Povești adevărate
+  (`public/js/adevarate/credinte.js`) și de la școală, la „Cărți de citit”: rămân sau le scoatem?
 - [ ] De hotărât de Flavian: lecțiile „Tradiții românești → Sărbătorile anului” și câteva întrebări de muzică/istorie au
   Crăciunul, Paștele, Florii, colindele (testerul B le-a socotit „conținut religios”, B-01). Am lăsat conținutul așa (e
   tradiție românească, cerută în pachete); le scoatem din teste și jocuri sau rămân? Datele demo nu mai au sărbători religioase.
