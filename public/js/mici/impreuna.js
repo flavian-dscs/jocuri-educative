@@ -6,16 +6,18 @@ import { h } from '../ui.js';
 
 const ZILE = ['Luni', 'Marți', 'Miercuri', 'Joi', 'Vineri'];
 const FILE = [['zi', '☀️ Ideea zilei'], ['povesti', '📖 Povești'], ['rutine', '🧼 Rutine'], ['emotii', '😊 Emoții'], ['siguranta', '🚦 Siguranță']];
-let CONTINUT = null;
+const CONTINUT = new Map(); // pe vârsta poveștilor (3 sau 4)
 
-async function incarca() {
-  if (CONTINUT) return CONTINUT;
+async function incarca(v) {
+  if (CONTINUT.has(v)) return CONTINUT.get(v);
   const [zile, res, povesti] = await Promise.all([
     import('./continut/ideea-zilei-toate.mjs').then((m) => m.saptamani()),
     import('./continut/rutine-emotii-siguranta.mjs'),
-    import('./continut/povesti-toate.mjs').then(async (m) => ({ lista: await m.toate(), aZilei: m.aZilei }))]); // 📖 cele 36 de săptămâni, la 3 și la 4 ani
-  CONTINUT = { saptamani: zile, rutine: res.RUTINE, emotii: res.EMOTII, siguranta: res.SIGURANTA, povesti: povesti.lista, aZilei: povesti.aZilei };
-  return CONTINUT;
+    // 📖 cele 36 de săptămâni, doar la vârsta copilului (3 sau 4 ani): în săptămânile 14–36, 5 pe săptămână
+    import('./continut/povesti-toate.mjs').then(async (m) => ({ lista: await m.toate(v), aZilei: m.aZilei }))]);
+  const c = { saptamani: zile, rutine: res.RUTINE, emotii: res.EMOTII, siguranta: res.SIGURANTA, povesti: povesti.lista, aZilei: povesti.aZilei };
+  CONTINUT.set(v, c);
+  return c;
 }
 
 /** Săptămâna de început: cea aleasă ultima dată sau, prima oară, cea a anotimpului (iarna, primăvara, toamna), altfel prima. */
@@ -33,7 +35,7 @@ export async function impreuna({ arata, inapoi, copil }) {
   arata(h('div', { class: 'm-setari' }, h('p', {}, 'Se încarcă…')));
   let c;
   try {
-    c = await incarca();
+    c = await incarca(Math.min(4, Math.max(3, Number(copil.varsta) || 4)));
   } catch {
     return arata(h('div', { class: 'm-setari' }, h('p', { class: 'm-eroare' }, 'Nu s-a putut încărca. Verificați internetul.'), h('button', { class: 'm-link', type: 'button', onclick: inapoi }, '← Înapoi la setări')));
   }

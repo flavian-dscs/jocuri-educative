@@ -286,6 +286,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   `familie-mici-impreuna`. În plus, cartonașele pentru toate cele 64 de povești ale săptămânilor 1–13, așa că runda
   poveștii merge tot anul; cu mai multe povești pe vârstă, „⭐ Povestea zilei” se schimbă de la o zi la alta (aceeași la
   grupă și acasă), iar listele le strâng pe vârste (programul), pe săptămâni (Împreună) sau la număr și titluri (părintele).
+  Apoi, la cererea lui Flavian („MAI MULTE, cel puțin 5”): **5 povești pe vârstă în săptămânile 14–36, câte una pe zi**
+  (184 de povești noi în seriile 4 și 5; luni rămâne povestea de până acum, marți–vineri vin cele noi), în total 294
+  (147 la 3 ani, 147 la 4 ani). Câteva sunt basme populare repovestite, cu final blând, fiecare o singură dată pe vârstă.
+  Se încarcă doar fișierele săptămânii (portalul nu crește la prima încărcare); acasă, la „📚 Împreună”, doar cele ale
+  vârstei copilului.
 - **🌸 Pachetele de sezon** (Mărțișorul, 1 Decembrie, 24 Ianuarie, 8 Martie, Ziua Pământului, 1 Iunie, Ziua Recoltei): la școală
   „🌸 Pachetul de sezon: …” în jocuri și „🗓️ Pachete de sezon” la Tradiții românești, provocare și teme; la grădiniță
   „🌟 Zile de sărbătoare” în Anul grupei (2–3 zile, poveste, sortare, arte, steluță pe hartă, ideea în Dimineața grupei);

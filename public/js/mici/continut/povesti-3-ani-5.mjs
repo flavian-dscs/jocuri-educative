@@ -1,6 +1,6 @@
 // 📖 Povești pentru 3 ani, seria a cincea: săptămânile 26–36, câte 4 povești noi pe săptămână (alături de cea din
 // povesti-3-ani-3.mjs, ca fiecare săptămână să aibă cel puțin 5 la 3 ani; decizia lui Flavian din 29.12.2026).
-// Texte originale, scrise de noi; două sunt basme populare repovestite cu vorbele noastre (au `sursa`), cu un final blând.
+// Texte originale, scrise de noi (basmele populare cumulative, căsuța și napul, sunt deja la 3 ani în seria a patra).
 // La grădiniță le citește educatoarea, acasă părintele (la „📚 Împreună”). Nu se leagă de ecranul copilului până nu au voce.
 // Forma: { id, varsta, titlu, emoji, saptamana, idee, text: [paragrafe], intrebari: [{ intrebare, variante, corect }],
 //          cartonase: 3 × '🧱 propoziție' (în ordinea întâmplărilor: „🧩 Ordonează povestea” din Jocul grupei), sursa? }.
@@ -98,26 +98,27 @@ export const POVESTI = [
   },
   // ───────────── 🧱 constructii ─────────────
   {
-    id: 'p3s5-casuta-din-padure', varsta: 3, titlu: 'Căsuța din pădure', emoji: '🏡',
-    saptamana: 'constructii', sursa: 'basm popular (repovestit)',
+    id: 'p3s5-casuta-din-perne', varsta: 3, titlu: 'Căsuța din perne', emoji: '🛋️',
+    saptamana: 'constructii',
     idee: 'Împreună construim o casă în care încăpem toți.',
     text: [
-      'În pădure, lângă o cărare, stă o căsuță mică de lemn. Are o ușiță și o fereastră rotundă. Vine un șoricel. Chiț, chiț! „Căsuță, căsuță, cine stă în căsuță?” Nimeni nu răspunde. Șoricelul intră și se face comod.',
-      'Vine o broscuță. Oac, oac! „Căsuță, căsuță, cine stă în căsuță?” „Eu, șoricelul! Tu cine ești?” „Eu sunt broscuța. Mă primești?” „Intră!” Acum sunt doi.',
-      'Vine un iepuraș. Țop, țop! „Căsuță, căsuță, cine stă în căsuță?” „Eu, șoricelul! Eu, broscuța! Tu cine ești?” „Eu sunt iepurașul. Mă primiți?” „Intră!” Acum sunt trei.',
-      'Vine o vulpiță, cu pași ușori. „Căsuță, căsuță, cine stă în căsuță?” Toți îi răspund. „Mă primiți și pe mine?” „Intră!” Acum sunt patru. E cam strâmt, dar e cald și vesel.',
-      'Apoi pământul face: bum, bum! Vine ursul. „Căsuță, căsuță, cine stă în căsuță?” „Noi, patru prieteni! Tu cine ești?” „Eu sunt ursul. Mă primiți?”',
-      'Ursul încearcă pe ușă. Nu încape. Încearcă pe fereastră. Nu încape. Se așază pe acoperiș, să stea măcar acolo. Trosc! Acoperișul se îndoaie și căsuța se strâmbă. Prietenii ies repede afară.',
-      'Ursul e trist. „Iertați-mă! Sunt prea mare pentru o căsuță atât de mică.” Șoricelul se gândește. „Nu-i nimic. Facem o casă nouă. Una mare, pentru toți!”',
-      'Și se apucă de treabă. Șoricelul face planul cu un bețișor, pe pământ. Ursul aduce bușteni grei. Iepurașul aduce crengi. Vulpița aduce mușchi moale. Broscuța aduce frunze mari pentru acoperiș. Toc, toc, toc, ciocănesc toți.',
-      'Seara, casa e gata. E mare, cu o ușă largă pentru urs și cu o ușiță mică pentru șoricel. Înăuntru încap toți cinci.',
-      'De atunci, oricine trece pe cărare întreabă: „Căsuță, căsuță, cine stă în căsuță?” Și din casă răspund cinci voci vesele: „Noi! Intră și tu!”',
+      'În grupa mică e timpul de joacă. Crina adună pernele de pe canapea. Una, două, trei perne. Puf, puf, puf! Le pune în cerc, pe covor. „Asta e căsuța mea!” spune Crina și se așază înăuntru.',
+      'Vine Vlăduț. „Crina, pot să intru și eu?” Crina se uită. Căsuța e mică. Dar Crina zâmbește. „Mai e loc? Facem loc!”',
+      'Vlăduț aduce încă o pernă. Puf! Cercul se face mai mare. Acum în căsuță stau doi copii.',
+      'Vine Emilia. Are în brațe o pătură moale și albastră. „Pot să intru și eu?” „Mai e loc? Facem loc!” spun Crina și Vlăduț.',
+      'Emilia întinde pătura peste două scaune. Fâș! Căsuța are acum acoperiș. Înăuntru e umbră și e cald, ca într-un cort.',
+      'Vine și Iorgu, cu ursulețul lui de pluș. „Pot să intru și eu? Și ursulețul?” Copiii se uită unii la alții. Căsuța e plină. Genunchii se ating. Coatele se ating.',
+      '„Mai e loc? Facem loc!” strigă Crina. „Mai aducem perne!” Copiii aduc pernele din colțul de lectură. Puf, puf, puf! Vlăduț mai mută un scaun. Emilia mai aduce o pătură, una verde. Căsuța crește și crește.',
+      'Acum e o căsuță mare, cu două camere și o ușă din pătură. Iorgu intră. Ursulețul intră. Și tot mai e loc!',
+      'Doamna educatoare se apleacă și se uită înăuntru. „Ce căsuță frumoasă! Cine a construit-o?” „Noi! Toți împreună!” spun copiii.',
+      '„Pot să intru și eu, cu o carte?” Copiii râd. „Mai e loc? Facem loc!” Doamna educatoare se strecoară înăuntru, încet, încet. Și le citește o poveste, în căsuța din perne, unde încap toți.',
+      'La sfârșit, copiii strâng pernele și păturile. Fiecare lucru la locul lui. Iar Crina spune: „Mâine facem iar o căsuță. Una și mai mare!”',
     ],
     intrebari: [
-      { intrebare: 'De ce s-a strâmbat căsuța?', variante: [{ emoji: '🐻', nume: 'ursul s-a așezat pe acoperiș' }, { emoji: '🌧️', nume: 'a plouat tare' }], corect: 0 },
-      { intrebare: 'Ce fac prietenii la sfârșit?', variante: [{ emoji: '🏃', nume: 'pleacă fiecare acasă' }, { emoji: '🏠', nume: 'construiesc o casă mare' }, { emoji: '😴', nume: 'dorm afară' }], corect: 1 },
+      { intrebare: 'Ce spun copiii când mai vine cineva?', variante: [{ emoji: '🙅', nume: 'nu mai e loc' }, { emoji: '🤗', nume: 'mai e loc, facem loc' }], corect: 1 },
+      { intrebare: 'Din ce face Emilia acoperișul?', variante: [{ emoji: '🛏️', nume: 'dintr-o pătură' }, { emoji: '🧱', nume: 'din cuburi' }], corect: 0 },
     ],
-    cartonase: ['🐭 Șoricelul intră în căsuța mică.', '🐻 Ursul se așază pe acoperiș: trosc!', '🏠 Prietenii construiesc o casă mare.'],
+    cartonase: ['🛋️ Crina face o căsuță din perne.', '⛺ Emilia pune o pătură peste scaune.', '📖 Doamna educatoare citește în căsuță.'],
   },
   {
     id: 'p3s5-randunica-nuta-isi-face-cuib', varsta: 3, titlu: 'Rândunica Nuța își face cuib', emoji: '🐦',
@@ -454,27 +455,27 @@ export const POVESTI = [
   },
   // ───────────── 🚜 oameni-munca ─────────────
   {
-    id: 'p3s5-ridichea-cea-mare', varsta: 3, titlu: 'Ridichea cea mare', emoji: '🌱',
-    saptamana: 'oameni-munca', sursa: 'basm popular (repovestit)',
+    id: 'p3s5-rosiile-lui-tanti-gheorghita', varsta: 3, titlu: 'Roșiile lui tanti Gheorghița', emoji: '🍅',
+    saptamana: 'oameni-munca',
     idee: 'Fermierii lucrează pământul, ca să avem legume și fructe.',
     text: [
-      'Un bunic a semănat în grădină o sămânță de ridiche. A udat-o. A smuls buruienile din jurul ei. Și ridichea a crescut. A crescut mare, mare, cât un dovleac!',
-      'Într-o dimineață, bunicul vrea s-o scoată. O apucă de frunze. Trage, trage... dar ridichea nu iese!',
-      'Bunicul o cheamă pe bunica. Bunica îl ține pe bunicul de haină. Bunicul ține ridichea. Hei-rup! Trage, trage... dar ridichea nu iese!',
-      'Bunica o cheamă pe nepoțică. Nepoțica o ține pe bunica. Bunica îl ține pe bunicul. Bunicul ține ridichea. Hei-rup! Trage, trage... dar ridichea nu iese!',
-      'Nepoțica îl cheamă pe cățel. Ham, ham! Cățelul o ține pe nepoțică de rochiță, cu grijă. Hei-rup! Trage, trage... dar ridichea nu iese!',
-      'Cățelul o cheamă pe pisică. Miau! Pisica îl ține pe cățel de blăniță, ușurel. Hei-rup! Trage, trage... dar ridichea tot nu iese!',
-      'Pisica îl cheamă pe șoricel. Chiț, chiț! „Eu sunt prea mic”, spune șoricelul. „Fiecare ajutor contează”, zice bunicul. Și șoricelul o ține pe pisică de codiță.',
-      'Șoricelul ține pisica. Pisica ține cățelul. Cățelul ține nepoțica. Nepoțica ține bunica. Bunica îl ține pe bunicul. Bunicul ține ridichea. Toți odată: hei-rup!',
-      'Și... pac! Ridichea iese din pământ! Toți se rostogolesc pe iarbă, unul peste altul, și râd de se țin cu mâinile de burtă.',
-      'Bunicul ridică ridichea. E mare, roșie și frumoasă. „Am scos-o împreună!” spune nepoțica. „Chiar și șoricelul a ajutat”, zice bunica.',
-      'Seara, bunica face o salată mare din ridiche, pentru toată familia. Iar șoricelul primește prima bucățică, pentru că el a fost ajutorul de la sfârșit. Și toți spun: „Când muncim împreună, iese orice!”',
+      'Lângă casa bunicilor Rebecăi e o grădină mare. Acolo lucrează tanti Gheorghița. Tanti Gheorghița e fermieră. Are o pălărie de paie și o sapă.',
+      'Primăvara, Rebeca vine în grădină. „Ce faci, tanti Gheorghița?” „Sap pământul, ca să fie moale.” Hârști, hârști, face sapa. Apoi tanti Gheorghița pune în pământ niște plăntuțe mici și verzi. „Acestea sunt răsaduri de roșii.”',
+      'Rebeca le udă cu stropitoarea ei mică. Glu-glu-glu! Tanti Gheorghița cântă încet: „Puțină apă, puțin soare, roșia crește tot mai mare!”',
+      'Vine vara. Plăntuțele s-au făcut mari. Au frunze multe și flori galbene, mici. Bzzz! O albină zboară din floare în floare. „Albina ne ajută”, spune tanti Gheorghița. „Din flori se fac roșiile.”',
+      'Rebeca udă iar. Glu-glu-glu! Și cântă cu tanti Gheorghița: „Puțină apă, puțin soare, roșia crește tot mai mare!”',
+      'Tulpinile se apleacă. Sunt grele. Tanti Gheorghița pune lângă fiecare un băț și o leagă ușor cu o sfoară. „Așa stă dreaptă”, spune ea. Rebeca ține bățul.',
+      'Pe tulpini apar bobițe verzi. Mici, ca niște mărgele. Rebeca așteaptă. Și așteaptă. „Când se fac roșii?” „Mai e puțin. Fermierul are răbdare.”',
+      'Rebeca udă din nou. Glu-glu-glu! „Puțină apă, puțin soare, roșia crește tot mai mare!”',
+      'Într-o dimineață, Rebeca aleargă în grădină. Ce să vadă? Bobițele verzi s-au făcut roșii, mari și lucioase! „Roșiile sunt gata!”',
+      'Tanti Gheorghița îi dă un coșuleț. Rebeca culege roșiile, una câte una. Una, două, trei... zece roșii! Coșulețul e plin.',
+      'Seara, bunica face o salată mare. Toți gustă. Mmm! „Ce bune sunt!” spune bunicul. Rebeca zâmbește. „Le-am crescut eu, cu tanti Gheorghița. Cu apă, cu soare și cu multă muncă.”',
     ],
     intrebari: [
-      { intrebare: 'Cine a venit ultimul să ajute?', variante: [{ emoji: '🐱', nume: 'pisica' }, { emoji: '🐭', nume: 'șoricelul' }, { emoji: '🐶', nume: 'cățelul' }], corect: 1 },
-      { intrebare: 'Cum au scos ridichea?', variante: [{ emoji: '🤝', nume: 'toți împreună' }, { emoji: '💪', nume: 'bunicul, singur' }], corect: 0 },
+      { intrebare: 'Ce face tanti Gheorghița cu sapa?', variante: [{ emoji: '🎨', nume: 'pictează gardul' }, { emoji: '🌱', nume: 'sapă pământul' }], corect: 1 },
+      { intrebare: 'Cine zboară din floare în floare?', variante: [{ emoji: '🐝', nume: 'albina' }, { emoji: '🐟', nume: 'peștișorul' }], corect: 0 },
     ],
-    cartonase: ['🌱 Bunicul seamănă ridichea.', '👴 Bunicul trage, dar ridichea nu iese.', '🤝 Toți trag împreună: hei-rup!'],
+    cartonase: ['🌱 Tanti Gheorghița pune răsaduri de roșii.', '💧 Rebeca udă roșiile cu stropitoarea.', '🧺 Rebeca culege roșiile în coșuleț.'],
   },
   {
     id: 'p3s5-soricelul-malai-bucatarul', varsta: 3, titlu: 'Șoricelul Mălai, bucătarul', emoji: '🧑‍🍳',
