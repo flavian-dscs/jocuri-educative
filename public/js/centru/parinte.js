@@ -39,6 +39,7 @@ export async function parinte(app, cod, trimis = null) {
       echipa(d),
       preluare(d, cod, reia),
       teme(d),
+      AS ? extraAS(cod) : null, // 📈 raportul lunar, 🚶 orele de preluare, 🏫 temele de la învățătoare (parinte-as.js)
       seara(d, cod),
       anunturi(d, cod, necitite, reia),
       plata(d),
@@ -47,6 +48,13 @@ export async function parinte(app, cod, trimis = null) {
       meniu(d),
       acasa(d),
       h('p', { class: 'g-mic' }, tx('Linkul acestei pagini e doar pentru familia copilului: nu îl dați mai departe. Dacă l-ați pierdut sau a ajuns la altcineva, cereți grădiniței un link nou.')))));
+}
+
+/** 🎒 Ce are în plus pagina familiei de la after-school, încărcat la nevoie (parinte-as.js). */
+function extraAS(cod) {
+  const loc = h('div', { class: 'g-continut' });
+  import('./parinte-as.js').then((m) => m.sectiuni(loc, cod)).catch(() => {});
+  return loc;
 }
 
 function anunturi(d, cod, necitite, reia) {

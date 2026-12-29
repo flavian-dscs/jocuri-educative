@@ -16,6 +16,7 @@ const CC = require('../centru-cod'); // 🎒➜🏠 codul centrului și familiil
 const A = require('../after-school');
 const AJ = require('../as-joc');
 const ST = require('../structuri'); // 🏫 grădinița-structură și școala coordonatoare
+const ASC = require('./as-centru'); // 🎒 🚶 tura de preluare, 📒 temele de la învățătoare, 📈 raportul lunar (doar after-school)
 
 function faRuter(tip = 'gradinita') {
 const AS = tip === 'after_school';
@@ -68,6 +69,7 @@ if (AS) {
   router.post('/p/:cod/predare/:pid/cod-nou', (req, res) => res.json({ preluare: A.codNouPersoana(copilParinte(req), req.params.pid) }));
   router.post('/p/:cod/predare/zi', (req, res) => res.status(201).json({ preluare: A.codZiNou(copilParinte(req), req.body || {}) }));
   router.delete('/p/:cod/predare/zi/:id', (req, res) => res.json({ preluare: A.stergeCodZi(copilParinte(req), req.params.id) }));
+  ASC.familie(router, copilParinte); // 🚶 orele de preluare, 📒 legătura cu școala, 📈 rapoartele lunare
 }
 
 // ---------------------------------------------------------------- de aici: doar cu cont
@@ -353,7 +355,8 @@ router.get('/:orgId/grupe/:gid/prezenta-luna', (req, res) => {
 // ---------------------------------------------------------------- 🚪 sosirea, plecarea și cine îl ia (grădinița și after-school-ul)
 router.get('/:orgId/grupe/:gid/preluare', (req, res) => {
   const gr = G.grupa(req.user, req.gradinita, req.params.gid);
-  res.json(A.ziua(gr, G.eData(req.query.zi) ? req.query.zi : G.azi()));
+  const z = A.ziua(gr, G.eData(req.query.zi) ? req.query.zi : G.azi());
+  res.json(AS ? ASC.cuTura(z) : z); // 🚶 la after-school: bifa turei de preluare (luat de la școală la …)
 });
 router.put('/:orgId/grupe/:gid/preluare/:cid', (req, res) => {
   A.poateNota(req.gradinita);
@@ -397,13 +400,14 @@ if (AS) {
   // 📚 temele pe copil
   router.get('/:orgId/grupe/:gid/teme', (req, res) => {
     const gr = G.grupa(req.user, req.gradinita, req.params.gid);
-    res.json(A.teme(gr, G.eData(req.query.zi) ? req.query.zi : G.azi()));
+    res.json(ASC.cuTemeScoala(A.teme(gr, G.eData(req.query.zi) ? req.query.zi : G.azi()))); // 📒 cu temele de la învățătoare (dacă familia a legat copilul)
   });
   router.put('/:orgId/grupe/:gid/teme/:cid', (req, res) => {
     if (!['director', 'profesor', 'secretariat'].includes(req.gradinita.role)) throw new HttpError(403, 'Temele le notează animatorul.');
     const gr = G.grupa(req.user, req.gradinita, req.params.gid);
     res.json(A.salveazaTema(req.user, gr, G.copilDinGrupa(gr, req.params.cid), req.body || {}));
   });
+  ASC.personal(router); // 🚶 tura de azi și orele, 🎲 rundele jocului, 📈 raportul lunar
 }
 
 // ---------------------------------------------------------------- anunțurile și cererile

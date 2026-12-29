@@ -126,7 +126,8 @@ aplicația.”
     cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță, sosirea și plecarea (v138), dimineața grupei (v138), opționalele la grădinița privată și plățile primite (v138),
     jurnalul de observații, fișa de apreciere și ciorna Raportului descriptiv (v138)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
-    anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138)
+    anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138),
+    tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138)
 
 ## Unde stau articolele (sursa unică)
 
@@ -233,6 +234,13 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v138 (nepublicată încă)
+- **🚶 Tura de azi** la after-school: rundele zilei pe școală și oră, cine merge, bifele pe stradă „✓ L-am luat” / „nu era
+  la școală” (cu telefoanele familiei), ⏰ când trece ora, „✓ Au sosit toți la centru”, rânduri mari pentru telefon și
+  tipărire; **🗓️ Școlile și orele** pentru fiecare copil (articolele `after-school-tura`, `after-school-orele-scoli`).
+- **📒 Temele de la învățătoare** la after-school: familia leagă singură pagina de școală (cu acordul ei), iar în fila
+  „📚 Temele” apar titlul, lecțiile și termenul ca sugestie (articolele `after-school-teme-invatatoare`, `after-school-legatura-scoala`).
+- **📈 Raportul lunii** la after-school: ciorna din datele lunii (fără AI, fără note), „📤 Trimite” / „📤 Trimite tuturor”,
+  familia „✓ Am citit” (articolul `after-school-raport-lunar`; pagina părintelui: `after-school-pagina-parinte`).
 - **🎲 Jocurile clasei** (acasă): toate cele 19 jocuri de la școală, într-un singur loc pe ecranul copilului, cu modurile
   fiecăruia (singur, cu Kooli, cu familia, cu un prieten) și cu explicația celor care se deschid mai târziu; pentru părinte,
   **🎲 Jocurile acasă** în Zona părintelui (articolul `familie-jocurile-clasei`).
@@ -425,7 +433,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   🐝 Albinuțele), 15 minute pe tabletă; la fiecare rând animatorul atinge clasa copilului care răspunde, iar întrebarea e de clasa
   lui (din lecțiile animate, pe materiile temelor notate azi; altfel matematică și română; sau aleasă de animator). Răspunsul bun
   dă o ⭐ echipei. La final, un joc fără ecran pentru toată grupa (10 jocuri originale, fără materiale, cu varianta pentru cei
-  mici). Nu se salvează nimic (nici scoruri, nici răspunsuri). Articol nou: `after-school-dupa-teme` (manualul after-school).
+  mici). Nu se salvează nici scoruri, nici răspunsuri (din v138 doar câte runde a jucat grupa în ziua aceea, pentru raportul lunii). Articol nou: `after-school-dupa-teme` (manualul after-school).
 - **🏡 Grădinița privată**: directorul are pe prima pagină „⚙️ Tipul grădiniței”, cu **Este grădiniță privată** / **Este
   grădiniță de stat**. La privată: „💰 Hrana pe lună” devine **„💰 Situația lunară de plată”**, cu taxa lunară pe program (normal,
   prelungit, săptămânal) adunată la masă: (masa − zilele reportate + taxa) × (100 − reducerea) %. Masa poate lipsi (inclusă în
