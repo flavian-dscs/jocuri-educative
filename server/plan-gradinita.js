@@ -85,6 +85,7 @@ function plan(gr) {
     acoperire: acoperire(lista),
     bife: all('SELECT activitate_id FROM gr_plan_bife WHERE grupa_id = ?', gr.id).map((r) => r.activitate_id),
     propusa: !one('SELECT 1 AS x FROM gr_plan WHERE grupa_id = ? LIMIT 1', gr.id),
+    sarbatori: require('./pachete-sezon').sarbatori(gr.id), // 🌟 zilele de sărbătoare, între săptămâni (G3)
   };
 }
 
@@ -155,4 +156,11 @@ function pentruParinte(grupaId) {
   return { slot: c.slot, ...c.saptamana, cuvinte: p.cuvinte || [], parinti: p.parinti || '', weekend: p.weekend || '' };
 }
 
-module.exports = { SLOTURI, plan, ordine, bifeazaSaptamana, bifeazaActivitate, pentruParinte, poateSchimba, ordinePropusa };
+/** 🌟 Mută, scoate sau bifează o zi de sărbătoare în anul grupei (pachete-sezon.js). */
+function sarbatoare(user, g, gr, pachet, date) {
+  verifica(user, g, gr);
+  require('./pachete-sezon').seteaza(gr, pachet, date || {});
+  return plan(gr);
+}
+
+module.exports = { SLOTURI, plan, ordine, bifeazaSaptamana, bifeazaActivitate, sarbatoare, pentruParinte, poateSchimba, ordinePropusa };

@@ -285,6 +285,7 @@ export default [
       'Lecțiile alese de dumneavoastră sunt valabile până duminică.',
       'Fără alegerea dumneavoastră, lecțiile se aleg automat: ce e de recapitulat și ce ați lucrat în ultima săptămână.',
       'Fiecare copil primește în plus 1–2 întrebări din greșelile lui.',
+      'Cât ține perioada unei sărbători, la „Lecțiile săptămânii” apare și butonul „🌸 Pune Mărțișorul în provocare” (la fel pentru celelalte pachete de sezon): o apăsare pune pachetul ca lecție a săptămânii.',
     ],
   },
 

@@ -673,8 +673,10 @@ export async function playPage({ params }) {
     const byName = new Map(res.players.map((p) => [p.name, p]));
     const nameOf = new Map(res.players.map((p) => [p.id, p.name]));
     // ce exersăm: lecțiile alese, nivelul și întrebările profesorilor (citite de shared/materii.js)
-    localStorage.setItem('jocuri:mod-intrebari', JSON.stringify(alegere.valori()));
-    localStorage.setItem('jocuri:intrebari-profesor', JSON.stringify({ items: profQuestions }));
+    // (un pachet de sezon ales ajunge în joc ca întrebări legate de lecția lui: sezon/alegere.js)
+    const pj = alegere.pentruJoc(profQuestions);
+    localStorage.setItem('jocuri:mod-intrebari', JSON.stringify(pj.valori));
+    localStorage.setItem('jocuri:intrebari-profesor', JSON.stringify({ items: pj.items }));
     // întrebările greșite de fiecare elev în jocurile trecute revin în duel (după numele din joc)
     localStorage.setItem('jocuri:reluari', JSON.stringify(Object.fromEntries(res.players.filter((p) => p.reluari?.length).map((p) => [p.name, p.reluari]))));
     const key = settingsKey(game);

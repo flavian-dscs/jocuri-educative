@@ -79,5 +79,6 @@ export async function colorezEcran(loc, o) {
         h('button', { class: 'm-btn', type: 'button', 'aria-label': 'Înapoi un pas', onclick: () => P.inapoi() }, '↩️'),
         h('button', { class: 'm-btn verde', type: 'button', 'aria-label': 'Gata', onclick: gata }, '✔️')));
   }
-  alege();
+  if (o.desen) picteaza(o.desen); // o planșă dată (de exemplu cea a pachetului de sezon: sezon/mici.js)
+  else alege();
 }

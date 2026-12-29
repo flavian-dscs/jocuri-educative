@@ -611,6 +611,11 @@ router.post('/:orgId/grupe/:gid/plan/:slot/facut', (req, res) => {
   const gr = grupaPlan(req);
   res.json({ ...P.bifeazaSaptamana(req.user, req.gradinita, gr, req.params.slot, !!(req.body || {}).facut), grupa: { id: gr.id, nume: gr.nume, nivel: gr.nivel }, poate_schimba: true });
 });
+router.post('/:orgId/grupe/:gid/plan/sarbatori/:pachet', (req, res) => { // 🌟 zilele de sărbătoare (pachete-sezon.js)
+  const gr = grupaPlan(req);
+  const b = req.body || {};
+  res.json({ ...P.sarbatoare(req.user, req.gradinita, gr, req.params.pachet, { dupa: b.dupa, facut: b.facut }), grupa: { id: gr.id, nume: gr.nume, nivel: gr.nivel }, poate_schimba: true });
+});
 router.post('/:orgId/grupe/:gid/bife', (req, res) => {
   const gr = grupaPlan(req);
   res.json(P.bifeazaActivitate(req.user, req.gradinita, gr, (req.body || {}).activitate_id, !!(req.body || {}).facut));

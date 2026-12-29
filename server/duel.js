@@ -131,10 +131,13 @@ function deAcasa(s, materie, n = 10) {
   const LJ = require('./lectie-joc');
   const lectie = LJ.focus(s);
   // după o lecție, primul domeniu e „Din lecția de azi” (și e ales singur, dacă nu s-a ales altul)
-  const dom = [...(lectie ? [{ id: 'lectie', icon: lectie.icon, nume: `Din lecția de azi: ${lectie.titlu}`, lectie: true }] : []), ...domenii(clasa)];
+  const PS = require('./pachete-sezon'); // 🗓️ runda de sezon (Mărțișorul, 1 Decembrie…), cât ține fereastra pachetului
+  const sezon = PS.domeniuAcasa(clasa);
+  const dom = [...(lectie ? [{ id: 'lectie', icon: lectie.icon, nume: `Din lecția de azi: ${lectie.titlu}`, lectie: true }] : []), ...(sezon ? [{ ...sezon, lectie: true }] : []), ...domenii(clasa)];
   const cate = Math.max(3, Math.min(15, n));
   // materia și nivelul fiecărei întrebări: pentru 🎯 nivelul potrivit (nivel-potrivit.js), pe materie
   const curat = (x) => ({ prompt: x.prompt, rostit: x.rostit || undefined, visual: x.visual, choices: x.choices, corect: x.corect, sunet: x.sunet || undefined, materie: x.lectie ? undefined : x.materie, nivel: x.nivel || undefined });
+  if (sezon && materie === 'sezon') return { clasa, domeniu: { id: 'sezon', icon: sezon.icon, nume: sezon.nume }, lectie, domenii: dom, intrebari: PS.intrebariAcasa(clasa, cate).map(curat) };
   if (lectie && (materie === 'lectie' || materie === 'auto' || !materie)) {
     const q = LJ.intrebari(s, cate);
     if (cate >= 5) LJ.dateInJocAcasa(s, q.length); // cele 3 de pe ecranul „Cu cine joci?” nu se joacă

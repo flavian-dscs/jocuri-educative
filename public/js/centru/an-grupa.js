@@ -3,6 +3,7 @@
 // Uneltele portalului (cardul, butoanele, mesajele, navigarea) vin din portal.js, la fiecare deschidere.
 import { h } from '../ui.js';
 import { api } from './api.js';
+import { cardSarbatori, chipuriSlot, steleHarta, deschidePachet } from '../sezon/an-sarbatori.js'; // 🌟 zilele de sărbătoare (G3)
 
 let stare, B, card, btn, link, mesaj, nota, mergi, pune, arataCopiilor, jocGrupa;
 
@@ -58,8 +59,10 @@ export async function filaAn(loc, g, _d, r = null, u = null) {
       if ((t0 === '↑' && i === 0) || (t0 === '↓' && i === r.sloturi.length - 1)) b.disabled = true; // prima nu urcă, ultima nu coboară
       b.setAttribute('aria-label', { '✓': `Am terminat săptămâna ${s.slot}`, '↺': `Săptămâna ${s.slot} nu e terminată`, '↑': `Mută săptămâna ${s.slot} mai sus`, '↓': `Mută săptămâna ${s.slot} mai jos`, '✕': `Scoate tema de la săptămâna ${s.slot}` }[t0] || t0);
     }
-    return el;
+    return chipuriSlot(el, s, r, deschide);
   };
+  const reface = (nr) => filaAn(loc, g, _d, nr);
+  const deschide = (id) => deschidePachet(id, g, r, { B, stare }, reface).catch((e) => mesaj(mLoc, e.message, false));
   const lista = h('ol', { class: 'g-an-lista' }, ...r.sloturi.map(cardSlot));
   if (poate) tragere(lista, muta);
 
@@ -91,6 +94,7 @@ export async function filaAn(loc, g, _d, r = null, u = null) {
           btn('🗺️ Harta anului', () => hartaAnului(r, g), 'alb'))) : h('div', { class: 'g-rand' }, btn('🗺️ Harta anului', () => hartaAnului(r, g), 'alb')),
       mLoc),
     card(null, lista),
+    cardSarbatori(r, g, { card, btn, mesaj, B, stare }, reface, deschide),
     card('🧭 Tot anul dintr-o privire',
       h('p', { class: 'g-mic' }, 'Câte activități din planul grupei cad pe fiecare temă anuală și pe fiecare domeniu experiențial (DLC limbă și comunicare, DS științe, DOS om și societate, DEC estetic și creativ, DPM psihomotric). Liniuța arată ce lipsește.'),
       h('div', { class: 'g-tabel-loc' }, tabel),
@@ -144,6 +148,7 @@ export function hartaAnului(r, g = r.grupa) {
       h('span', { class: 'ha-cerc', 'aria-hidden': 'true' }, w ? w.emoji : '🌿', h('span', { class: 'ha-nr' }, String(s.slot))),
       h('span', { class: 'ha-nume', 'aria-hidden': 'true' }, w ? w.titlu : 'liberă'));
   });
+  steleHarta(opriri, r); // 🌟 zilele de sărbătoare: o steluță la oprirea după care vin
   const lista = h('ol', { class: 'ha-opriri' }, ...opriri);
   const mascotaEl = h('div', { class: 'ha-mascota', 'aria-hidden': 'true' }, mascota);
   harta.append(drum, lista, mascotaEl);

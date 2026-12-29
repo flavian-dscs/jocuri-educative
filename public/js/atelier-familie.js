@@ -33,6 +33,7 @@ function catalog() {
 }
 async function planseDin(cat) {
   if (cat === 'kooli') return (await acuarela()).inOrdine();
+  if (cat === 'sezon') return (await import('./sezon/planse.mjs')).PLANSE; // 🌸 planșele de sezon (Ș4)
   categorii[cat] ||= fetch(DOSAR + cat + '.json').then((r) => {
     if (!r.ok) throw new Error('Nu am putut încărca planșele.');
     return r.json();
@@ -82,7 +83,9 @@ export async function atelierEcran(unelte, c) {
   let mod = citeste(c, 'mod', 'cuminte');
   if (mod === 'intrebari' && !cuIntrebari) mod = 'cuminte';
   let cat = citeste(c, 'categorie', 'animale');
-  const CATEGORII = [{ id: 'kooli', nume: 'Ale lui Kooli', icon: '⭐', planse: A.inOrdine().map((x) => ({ id: x.id, nume: x.nume, icon: x.icon, zone: x.piese.length })) }, ...idx.categorii];
+  const SZ = await import('./sezon/planse.mjs').catch(() => null); // 🌸 de sezon: sărbătoarea care vine e prima
+  const sezon = SZ ? { id: 'sezon', nume: 'De sezon', icon: '🌸', planse: SZ.catalog(SZ.inOrdine()) } : null;
+  const CATEGORII = [{ id: 'kooli', nume: 'Ale lui Kooli', icon: '⭐', planse: A.inOrdine().map((x) => ({ id: x.id, nume: x.nume, icon: x.icon, zone: x.piese.length })) }, ...(sezon ? [sezon] : []), ...idx.categorii];
   if (!CATEGORII.some((x) => x.id === cat)) cat = 'animale';
   const total = CATEGORII.reduce((s, x) => s + x.planse.length, 0);
 
