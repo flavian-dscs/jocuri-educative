@@ -63,6 +63,7 @@ export async function colorezEcran(loc, o) {
       if (P.aPictat()) {
         const imagine = P.exporta('image/jpeg', 0.86, 800);
         o.api(`/copii/${o.copil}/desene`, { imagine, desen: desen.id, titlu: desen.nume, mod: 'cuminte', sec: Math.round((Date.now() - start) / 1000) }).catch(() => {});
+        o.facut?.('pictura', desen.id, desen.nume); // 🌼 pictura salvată
       }
       P.elibereaza();
       loc.replaceChildren(h('div', { class: 'm-final' }, h('div', { class: 'm-mare' }, '🖼️'),

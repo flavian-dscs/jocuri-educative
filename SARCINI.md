@@ -214,6 +214,23 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
   Hotărâri mele, de confirmat cu Flavian: la cei mici timpul e **mereu** limitat (și cu Premium: 15 sau 20 de minute); 🔒 se
   ține apăsat 3 secunde, apoi PIN-ul; ora de culcare se alege și din setările celor mici.
 - [ ] Acasă 3–6 ani, fazele 1–6 după ce vin creditele de voce. Lista de înregistrat: `docs/gradinita/voce-faza-1.md`.
+- [x] **🌼 Poienița lui Kooli + 📒 Albumul cu descoperiri** și **🧲 Fișa de frigider** (analiza pieței, J1 și J5; v138, nepublicat).
+  Serverul: `server/poienita.js` (tabelele `mici_jurnal`, `mici_poienita`), lista: `server/date/poienita.js` (64 de lucruri);
+  ecranele: `public/js/mici/poienita.js`, `frigider.js`, `frigider.mjs`; testul `test/mici-poienita.test.js`.
+  Hotărâri mele, de confirmat cu Flavian:
+  1. Ceva nou apare la **prima și la a treia activitate terminată din zi** (cel mult 2 pe zi), în aceeași ordine pentru toți;
+     „terminat” = poveste ascultată până la capăt, joc dus la final (nu oprit de minute), pictură salvată, 5 animale ascultate în Muzeu.
+  2. Sosirea se vede când copilul se întoarce acasă (nu întrerupe jocul); 9 lucruri sunt ale anotimpului (omul de zăpadă, cireșele…)
+     și vin doar atunci, dar **rămân** și după (nimic nu dispare, nici omul de zăpadă vara).
+  3. Copacul și casa lui Kooli cresc în etape: în poieniță se vede etapa nouă, în album rămân toate.
+  4. Vizita în poieniță intră în minutele zilei. Copilul alege locul la florile și animalele de pe iarbă și le poate muta cu degetul.
+  5. Fișa de frigider e **gratuită** deocamdată (folosește „Ideea zilei”, care e gratuită în 📚 Împreună). În hotărârea 2 fișele
+     sunt în Premium: de hotărât dacă fișa săptămânală trece în Premium (cu una pe lună gratuită, „ca să vadă ce pierde”).
+  6. Tema fișei: cea aleasă în 📚 Împreună pe dispozitiv, altfel calendarul anului școlar (ORDINEA_ANULUI, pe luni; vara câteva
+     teme potrivite). De luni până joi se vede săptămâna trecută; de vineri, cea curentă.
+- [ ] Poienița, mai departe: paginile albumului ca scene goale în care copilul lipește liber abțibildurile (propunerea #2),
+  animalele din Muzeu „în vizită”, ritualul de final al drumului zilei în poieniță; cuvinte noi de înregistrat (fântâna, podul,
+  libelula, „Aici!”) când vin creditele de voce.
 - [x] **Conținutul** (Flavian, 27.12: „acum hai să facem și conținut, ca la conținut nu am lucrat absolut deloc”; ales: toate
   patru). Planul și regulile: `docs/gradinita/continut-plan.md`. Gata (v135, nepublicat), doar text, fără voce nouă:
   ☀️ ideea zilei pe 8 săptămâni (40 de zile), 💡 108 activități pentru educatoare + întâlnirea de dimineață și tranzițiile,

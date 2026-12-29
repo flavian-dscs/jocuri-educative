@@ -206,12 +206,15 @@ test('🔇 ecranul copilului nu citește încă textele noi (fără voce): doar 
   const mici = path.join(__dirname, '..', 'public', 'js', 'mici');
   for (const f of fs.readdirSync(mici).filter((x) => x.endsWith('.js') || x.endsWith('.mjs'))) {
     const s = fs.readFileSync(path.join(mici, f), 'utf8');
-    if (f === 'impreuna.js') continue;
+    if (f === 'impreuna.js' || f === 'frigider.js') continue; // 📚 Împreună și 🧲 Fișa de frigider: doar în zona părintelui
     assert.ok(!/continut\//.test(s), `${f} nu încarcă public/js/mici/continut/`);
   }
   const app = fs.readFileSync(path.join(mici, 'app.js'), 'utf8');
   const unde = app.indexOf("import('./impreuna.js')");
   assert.ok(unde > 0 && app.lastIndexOf('function deschideImpreuna', unde) > 0, '„Împreună” se deschide din setările părintelui');
+  const fr = app.indexOf("import('./frigider.js')");
+  assert.ok(fr > 0 && app.lastIndexOf('function deschideFrigider', fr) > 0, 'Fișa de frigider se deschide din setările părintelui');
+  assert.ok(app.indexOf('onclick: () => deschideFrigider()') > app.indexOf('async function setariParinte'), 'butonul fișei e în setările părintelui');
 });
 
 test('💡 „Idei de activități”: la grădiniță, pentru echipă, cu filtre; after-school-ul are banca lui', async () => {

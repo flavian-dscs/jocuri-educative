@@ -1113,6 +1113,32 @@ router.post('/copii/:id/mici/noapte', (req, res) => {
   if (!n.poate) throw new HttpError(403, n.motiv === 'oprita' ? 'Povestea de noapte este oprită din setări.' : 'Povestea de noapte din această săptămână a fost ascultată.');
   res.json({ noapte: n });
 });
+// 🌼 Poienița lui Kooli și 📒 Albumul (server/poienita.js): doar familia copilului (copilul() verifică părintele)
+const Po = require('../poienita');
+const prinPoienita = (f) => {
+  try {
+    return f();
+  } catch (e) {
+    throw new HttpError(e.status || 400, e.message);
+  }
+};
+router.post('/copii/:id/mici/facut', (req, res) => {
+  deschisMici();
+  const s = copilMic(req);
+  res.json(prinPoienita(() => Po.inregistreaza(s.id, { fel: req.body?.fel, ce: req.body?.ce, titlu: req.body?.titlu })));
+});
+router.get('/copii/:id/mici/poienita', (req, res) => res.json(Po.poienita(copilMic(req).id)));
+router.put('/copii/:id/mici/poienita/:element', (req, res) => {
+  deschisMici();
+  const s = copilMic(req);
+  res.json(prinPoienita(() => Po.muta(s.id, req.params.element, req.body?.x, req.body?.y)));
+});
+router.post('/copii/:id/mici/poienita/vazut', (req, res) => res.json(Po.vazut(copilMic(req).id, req.body?.elemente)));
+// 🧲 Fișa de frigider: rezumatul săptămânii, doar pentru părinte (cu PIN)
+router.get('/copii/:id/mici/saptamana', (req, res) => {
+  const p = zonaParinte(req);
+  res.json(Po.saptamana(copilMic(req, p).id, req.query.luni));
+});
 
 // ---------- Lumea Cuburilor ----------
 const Lu = require('../lume');
