@@ -20,6 +20,16 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] H, grădinița privată: 19 probleme (0 blocante, 2 majore), toate cele 17 calcule de bani corecte. Reparate în v140 (vezi
   „Ce e nou”, v140). Rămase ca hotărâre: plata în plus nu se scade singură din luna următoare (acum spunem asta părintelui și
   în manual; o scădere automată, ca reportul, doar dacă o cere Flavian). Secretariatul poate trece zilele libere (de ele țin porțiile): rămâne, scris în manual.
+- [x] D, familie părinte (18, 2 majore), F acasă 3–6 (17, 3 majore), G grădinița de stat (18, 1 blocantă), I after-school
+  (20, 1 blocantă), J publice/platforma (22, 1 blocantă), B clasa (16, 1 blocantă), C conducerea (9, 1 majoră): majorele și
+  blocantele reparate în v140, afară de cele de mai jos. Detaliile, în „Ce e nou”, v140.
+- [ ] Rămase deschise după testare: setările greșite trimise direct se ignoră (hotărâre veche, cu teste); manualul grădiniței
+  și al after-school-ului fără căutare, „Ce e nou” și Kooli în portal (J04); paginile `/gradinita` și `/after-school` fără
+  versiune și service worker (J07); „❔ Cum fac?” arată și articolele altor roluri; profesorul vede biroul gol la adresa scrisă
+  de mână (C-22, C-23); textele „🤖 Documente generate” la PRIMII (C-24, hotărâre deschisă); textele de gen „lui Mara” (FM-12); țintele de atingere mici pe telefon.
+- [ ] De hotărât de Flavian: lecțiile „Tradiții românești → Sărbătorile anului” și câteva întrebări de muzică/istorie au
+  Crăciunul, Paștele, Florii, colindele (testerul B le-a socotit „conținut religios”, B-01). Am lăsat conținutul așa (e
+  tradiție românească, cerută în pachete); le scoatem din teste și jocuri sau rămân? Datele demo nu mai au sărbători religioase.
 - [ ] Analiza pieței: `docs/analiza-piata/analiza-v139.md`. Primele 15 (ordinea recomandată): 1. dosarul de achiziție
   pentru școli și primării; 2. abonamentul din prima de carieră; 3. tabăra și programul de vacanță (after-school);
   4. registrul incidentelor, accidentelor și medicamentelor; 5. pachetul „Școala după școală”/PRIMII; 6. profilul de sprijin

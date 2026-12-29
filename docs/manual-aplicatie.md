@@ -283,6 +283,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   - 📚 Împreună se deschide pe săptămâna din calendar (aceeași temă ca pe Fișa de frigider); o săptămână aleasă se ține minte până la sfârșitul ei;
   - 🌙 apare doar seara (de la 18:00); în planul gratuit, „se reia” înseamnă aceeași poveste în aceeași seară;
   - la legarea de grădiniță, un avertisment când prenumele diferă; o vârstă greșită nu mai lasă salvate minutele; „Kooli o așteaptă” la fete; scos „în pregătire” la Premium (săptămânile și fișele există deja, gratuit).
+  - pe 8 martie, „💐 8 Martie” are întrebările lui, nu pe cele de Mărțișor.
 
 ### v139 (publicată pe 29.12.2026)
 - Primele 10 propuneri din `docs/analiza-piata/continut-jocuri-2027.md` (Ș1, G1, F1, Ș2, Ș4 + G3, G2, F2, A2, M1 + M4, F4):
