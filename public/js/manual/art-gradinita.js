@@ -368,7 +368,7 @@ export default [
     titlu: 'Cum joc cu toată grupa, pe videoproiector, întrebări despre tema zilei?',
     roluri: ['profesor', 'director'],
     pagini: [],
-    cuvinte: 'joc jocul grupei intrebari quiz videoproiector proiector tabla interactiva display televizor echipe ursuletii iepurasii stele ridica mana adevarat fals numaram miscare tema zilei ordoneaza povestea povestea saptamanii citim cartonase ordine secventa sorteaza cos clasificare model sir continua memorie perechi carti scurt lung tragere',
+    cuvinte: 'ce lipseste inchideti ochii memorie vizuala cate puneti zar buline numaram cos corespondenta unu la unu mai multe mai putine comparam labirint drum sunet auzim sunete animale instrumente ce facem cand emotii socio-emotional votam ridicam mana joc jocul grupei intrebari quiz videoproiector proiector tabla interactiva display televizor echipe ursuletii iepurasii stele ridica mana adevarat fals numaram miscare tema zilei ordoneaza povestea povestea saptamanii citim cartonase ordine secventa sorteaza cos clasificare model sir continua memorie perechi carti scurt lung tragere',
     pasi: [
       'Deschideți grupa și apăsați **🎲 Jocul grupei** lângă „🖥️ Arată copiilor azi”. Îl găsiți și în programul săptămânii, la fiecare zi, și în „🗓️ Anul grupei”.',
       'Alegeți cine joacă: **👫 Toată grupa** (strângeți stele împreună) sau cele două echipe, 🐻 Ursuleții și 🐰 Iepurașii, care răspund pe rând. Alegeți grupa (mică, mijlocie sau mare) și cât jucăm: **Scurt (8)** pentru o pauză de 10 minute sau „Lung” pentru toate jocurile zilei. Apăsați **▶ Începem**, apoi **⛶ Tot ecranul**.',
@@ -379,11 +379,31 @@ export default [
       'Ultimul joc e o pauză de mișcare pentru toată grupa; la final, toți primesc aplauze, iar **🔁 Încă o dată** reia jocul cu imaginile așezate altfel.',
       'Pentru perechi, apăsați **🃏 Memorie** (la început sau la final): cărțile stau cu fața în jos, copiii întorc câte două și caută perechile, pe imaginile săptămânii. Cu echipele, întorc pe rând. **🔁 De la capăt** amestecă din nou cărțile.',
       'Pentru povestea săptămânii, apăsați **📖 Povestea săptămânii** (la săptămânile 14–36). Prima e povestea potrivită grupei alese: 3 cartonașe la grupa mică, 4 la mijlocie și mare. Citiți-o cu voce tare (textul se deschide la „📄 Textul poveștii”), apoi apăsați **🧩 Ordonăm cartonașele**: copiii pun întâmplările în ordine, ca la „🧩 Ordonează povestea”. La final, **📖 Altă poveste** deschide cealaltă poveste a săptămânii.',
+      'În fiecare zi intră și două jocuri noi, alese după grupă (în săptămână le întâlniți pe toate șase): **🔍 Ce lipsește?** (priviți împreună 5–7 imagini, apăsați **🙈 Închideți ochii**, apoi **👀 Deschideți ochii!**: o imagine a dispărut, copiii spun care, iar dumneavoastră o atingeți), **🍎 Câte puneți?** (zarul arată câte buline; copiii ating atâtea imagini câte buline vedeți și le pun în coș; bulinele de sub coș se umplu una câte una), **⚖️ Unde sunt mai multe?** (sau „mai puține”, la mijlocie și mare: copiii arată cu mâna grupul, dumneavoastră îl atingeți).',
+      'La **🌀 Labirintul**, un copil trage cu degetul drumul de la animal până la casa lui (sau atinge căsuță cu căsuță); prin ziduri nu se trece, iar o căsuță atinsă din drum îl scurtează până acolo. **👁 Arată drumul** îl desenează, **🔁 Alt labirint** face altul. La **🔊 Al cui e sunetul?** apăsați **🔊 Ascultați** (de câte ori e nevoie): se aude un sunet adevărat (un animal, un instrument, ploaia, avionul), iar copiii aleg dintre 3 imagini.',
+      'La **🤔 Ce facem când…?** citiți situația (de exemplu, „Un prieten a căzut și plânge”) și cele 3 variante; copiii ridică mâna pentru varianta lor, iar dumneavoastră o atingeți pe cea aleasă de cei mai mulți. Nu există răspuns greșit: apare o întrebare scurtă de discutat și, cu blândețe, ce ar fi cel mai frumos de făcut. Grupa primește steaua pentru că s-a gândit împreună.',
+      'Vreți doar un fel de joc? La început, la „Sau doar un fel de joc”, atingeți unul dintre cele șase (de exemplu **🌀 Labirintul**): jucați 4 la rând (3 labirinturi sau 3 situații).',
     ],
     note: [
       'Fiecare zi a celor 36 de săptămâni are întrebările pe subiectul „Ideii zilei” (recunoaștere, „adevărat sau nu”, una mai grea pentru grupa mare, numărat și o mișcare) și, în plus, câte o poveste de ordonat, o sortare și un model. Vinerea e recapitularea săptămânii. Memoria are câte 6 perechi pe săptămână.',
       'Jocurile se potrivesc grupei: la grupa mică povestea are 3 cartonașe, sortarea 2 coșuri cu câte 2 imagini, modelul e simplu (🔴🔵🔴🔵) și memoria are 6 cărți; la mijlocie modelele sunt AAB sau ABB și memoria are 8 cărți; la mare apar 4 cartonașe, 3 coșuri, modele ABC și 12 cărți. Întrebările mai grele nu apar la grupa mică.',
+      'Jocurile noi se potrivesc grupei: la mică 5 imagini la „Ce lipsește?”, numărăm până la 4 și labirintul are 4 × 3 căsuțe; la mijlocie 6 imagini, până la 5 și 5 × 4 căsuțe; la mare 7 imagini, până la 10 (cu cifra lângă buline) și 7 × 5 căsuțe. Niciun joc nu are cronometru: copiii au cât timp le trebuie.',
       'Textele le citiți dumneavoastră: ecranul nu vorbește. Nu se salvează nimic despre copii, iar echipele nu au câștigători sau pierzători: la final se aplaudă amândouă.',
+    ],
+  },
+  {
+    id: 'gradinita-miscare-grupa',
+    titlu: 'Cum fac o pauză de mișcare cu toată grupa (Mișcă-te ca…, Statuile)?',
+    roluri: ['profesor', 'director'],
+    pagini: [],
+    cuvinte: 'miscare pauza de miscare misca-te ca animale statuile dans muzica toba sport educatie fizica dezvoltare fizica videoproiector toata grupa',
+    pasi: [
+      'Deschideți grupa: la „Azi la grupă”, lângă „🎲 Jocul grupei”, găsiți **🐸 Mișcă-te ca…** și **🗿 Statuile**. Faceți loc în sală și apăsați **⛶ Tot ecranul**.',
+      'La **🐸 Mișcă-te ca…** apăsați **▶ Începem**: pe ecran apare un animal care se mișcă (ursul greu, broasca sare, pasărea zboară), iar toba bate în ritmul lui. Citiți rândul de sub animal; grupa se mișcă la fel. **🔊 Cum face?** pornește sunetul adevărat al animalului, unde îl avem. Treceți la următorul cu **➡️ Următorul animal** (6 animale, potrivite grupei).',
+      'La **🗿 Statuile** apăsați **▶ Pornim muzica**: copiii dansează, iar când muzica se oprește (singură sau când apăsați **✋ Stați!**) toți îngheață ca statuile. După câteva secunde, muzica pornește din nou. **⏸ Pauză** oprește jocul oricând.',
+    ],
+    note: [
+      'Nimeni nu iese din joc și nu se dau puncte: la final, toată grupa primește aplauze. Ecranul nu vorbește; muzica și toba se fac în calculator, fără înregistrări noi. Grupa (mică, mijlocie, mare) se schimbă din colțul de sus.',
     ],
   },
   {

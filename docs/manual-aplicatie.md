@@ -260,6 +260,14 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   grupei (**📖 Povestea săptămânii**), pe pagina părintelui (titlurile) și acasă, la „📚 Împreună” (sus, cele ale săptămânii
   alese; „🧩 Ce s-a întâmplat întâi?”). Articolele `gradinita-saptamani`, `gradinita-jocul-grupei`, `gradinita-pagina-parinte`,
   `familie-mici-impreuna`.
+- **🎲 Jocul grupei v3** (G2, grădinița): șase jocuri noi, câte două pe zi în runda zilei, după grupă (toate șase în fiecare
+  săptămână), sau o rundă dintr-un singur fel („Sau doar un fel de joc”): **🔍 Ce lipsește?** (5–7 imagini, **🙈 Închideți ochii**,
+  una dispare), **🍎 Câte puneți?** (zarul cu buline, copiii pun atâtea în coș; până la 10 la grupa mare), **⚖️ Unde sunt mai
+  multe?** (și „mai puține”), **🌀 Labirintul** (generat, mereu rezolvabil, 4×3 / 5×4 / 7×5 căsuțe; drumul se trage cu degetul),
+  **🔊 Al cui e sunetul?** (22 de sunete reale existente, 3 imagini) și **🤔 Ce facem când…?** (15 situații de grupă, grupa votează
+  cu mâna, fără răspuns greșit, cu discuția și varianta cea mai blândă). În „Azi la grupă”, butoanele **🐸 Mișcă-te ca…** și
+  **🗿 Statuile** pentru toată grupa (animalele de acasă, cu toba; muzica se oprește, toți îngheață; nimeni nu iese din joc).
+  Articolele `gradinita-jocul-grupei` și `gradinita-miscare-grupa` (nou).
 
 ### v138 (publicată pe 29.12.2026)
 - **🚶 Tura de azi** la after-school: rundele zilei pe școală și oră, cine merge, bifele pe stradă „✓ L-am luat” / „nu era
