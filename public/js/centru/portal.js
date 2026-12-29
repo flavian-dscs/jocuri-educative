@@ -13,7 +13,7 @@ const B = AS ? '/after-school' : '/gradinita'; // și pagina, și rutele serveru
 const CHEIE = AS ? 'je:after-school' : 'je:gradinita';
 /** Textele noastre (nu datele oamenilor) cu cuvintele after-school-ului. */
 const t = (x) => (AS ? CUVINTE.reduce((s, [a, b]) => s.split(a).join(b), String(x)) : x);
-const MODULE = { hrana: !AS, incasari: AS, birou: !AS, seara: true, varsta: !AS, clasa: AS, nivel: !AS, aviz: !AS, preluare: true, teme: AS, joc: AS, idei: !AS }; // aviz: avizul epidemiologic (grădinița)
+const MODULE = { hrana: !AS, incasari: AS, birou: !AS, seara: true, varsta: !AS, clasa: AS, nivel: !AS, aviz: !AS, preluare: true, teme: AS, joc: AS, idei: !AS, expeditie: AS }; // aviz: avizul epidemiologic (grădinița)
 
 const app = document.getElementById('app');
 const stare = { eu: null, org: null, info: null };
@@ -451,6 +451,7 @@ const FILE = [
   ...(MODULE.preluare ? [['sosire', '🚪 Sosire și plecare']] : []),
   ...(MODULE.teme ? [['teme', '📚 Temele']] : []),
   ...(MODULE.joc ? [['joc', '🎲 După teme']] : []),
+  ...(MODULE.expeditie ? [['expeditie', '🗺️ Expediția']] : []),
   ['copii', '👧 Copiii'],
   ['anunturi', '📣 Anunțuri'],
   ['cereri', '✉️ Cereri'],
@@ -486,7 +487,7 @@ async function grupaPagina(id, fila) {
   );
   const activa = app.querySelector('.g-file a.activ'); // pe telefon, fila deschisă (de exemplu „🌙 Raportul de seară”) ar rămâne în dreapta, ascunsă
   if (activa) activa.parentElement.scrollLeft += activa.getBoundingClientRect().left - activa.parentElement.getBoundingClientRect().left - 16;
-  const fn = { prezenta: filaPrezenta, sosire: filaSosire, teme: filaTeme, joc: filaJoc, copii: filaCopii, anunturi: filaAnunturi, cereri: filaCereri, seara: filaSeara, luna: filaLuna, an: filaAn }[fila] || filaPrezenta;
+  const fn = { prezenta: filaPrezenta, sosire: filaSosire, teme: filaTeme, joc: filaJoc, expeditie: filaExpeditie, copii: filaCopii, anunturi: filaAnunturi, cereri: filaCereri, seara: filaSeara, luna: filaLuna, an: filaAn }[fila] || filaPrezenta;
   try { await fn(continut, g, d); } catch (e) { continut.replaceChildren(eroare(e.message)); }
 }
 
@@ -924,7 +925,7 @@ async function filaJoc(loc, g, _d, ales = { materie: 'teme', echipe: 2 }) {
     r.materie === 'teme' && !r.teme_azi ? nota('Azi nu sunt teme notate în fila „📚 Temele”: întrebările sunt de matematică și limba română.') : null,
     h('ul', { class: 'g-lista' }, ...r.clase.map((c) => h('li', {}, h('b', {}, c.clasa_text), c.copii ? ` (${c.copii} ${c.copii === 1 ? 'copil' : 'copii'})` : '', `: ${c.materii.join(', ').toLowerCase()}`, c.intrebari.length ? '' : ' · nu avem încă întrebări aici'))),
     fara.length === r.clase.length ? nota('Nu avem întrebări pentru alegerea aceasta. Alegeți „Matematică” sau „Limba română”.') : null,
-    h('p', { class: 'g-mic' }, 'La clasa pregătitoare și clasa I citiți întrebarea cu voce tare. Nu se salvează nimic: nici răspunsurile, nici steluțele.'),
+    h('p', { class: 'g-mic' }, 'La clasa pregătitoare și clasa I citiți întrebarea cu voce tare. Răspunsurile și steluțele nu se salvează; se notează doar că grupa a jucat o rundă azi, pentru 🗺️ Expediția grupei.'),
     fara.length < r.clase.length ? btn(`▶ Pornește jocul (${r.minute} minute)`, () => jocPornit(loc, g, _d, r, ales)) : null));
 }
 function jocPornit(loc, g, _d, r, ales) {
@@ -933,10 +934,11 @@ function jocPornit(loc, g, _d, r, ales) {
   const pozitie = new Map(clase.map((c) => [c.clasa, 0]));
   const sfarsit = Date.now() + r.minute * 60000;
   let rand = 0;
+  let raspunse = 0; // doar câte, pentru 🗺️ expediție (o rundă contează de la 3 răspunsuri)
   const ceas = h('b', { class: 'g-joc-ceas', 'aria-live': 'off' });
   const tabla = h('div', { class: 'g-joc-echipe' });
   const scena = h('div', { class: 'g-joc-scena' });
-  const gata = () => { clearInterval(tic); jocFinal(loc, g, _d, r, ales, echipe); };
+  const gata = () => { clearInterval(tic); jocFinal(loc, g, _d, r, ales, echipe, raspunse); };
   const tic = setInterval(() => {
     if (!ceas.isConnected) { clearInterval(tic); return; }
     const ramas = Math.max(0, sfarsit - Date.now());
@@ -960,6 +962,7 @@ function jocPornit(loc, g, _d, r, ales) {
     const variante = q.choices.map((v, k) => btn(v, () => {
       variante.forEach((b, j) => { b.disabled = true; b.classList.toggle('bun', j === q.corect); if (j === k && k !== q.corect) b.classList.add('gresit'); });
       if (k === q.corect) echipe[rand].stele += 1;
+      raspunse += 1;
       arataEchipele();
       pune(rezultat, h('p', { class: 'g-joc-rand' }, k === q.corect ? `✓ Corect! +1 ⭐ pentru ${echipe[rand].nume}` : `Răspunsul bun: ${q.choices[q.corect]}. Data viitoare!`),
         btn('Mai departe ➜', () => { rand = (rand + 1) % echipe.length; alegeClasa(); }, 'mare'));
@@ -972,16 +975,29 @@ function jocPornit(loc, g, _d, r, ales) {
   pune(loc, card(null, h('div', { class: 'g-rand' }, ceas, h('span', { class: 'g-spatiu' }), btn('⏹ Gata, terminăm', gata, 'alb mic')), tabla, scena));
   alegeClasa();
 }
-function jocFinal(loc, g, _d, r, ales, echipe) {
+function jocFinal(loc, g, _d, r, ales, echipe, raspunse = 0) {
   let k = 0;
+  // 🗺️ Expediția grupei: runda (de la 3 răspunsuri) se notează doar ca zi jucată; dacă grupa ajunge la o oprire nouă, sărbătoarea
+  const expUrl = `${B}/${stare.org.id}/grupe/${g.id}/expeditie`;
+  const expLoc = h('p', { class: 'g-mic' });
+  if (raspunse >= 3) api.post(`${expUrl}/runda`, { raspunsuri: raspunse }).then((x) => {
+    if (!x.aleasa) return;
+    expLoc.textContent = '🗺️ Runda s-a notat la Expediția grupei (o rundă pe zi aduce un pas).';
+    if (x.noi.length) import('../expeditie/expeditie.js').then((m) => m.dupaRunda(api, expUrl)).catch(() => {});
+  }).catch(() => {});
   const joc = h('div');
   const arata = () => { const x = r.fara_ecran[k % r.fara_ecran.length]; pune(joc, h('h3', {}, `🤸 ${x.titlu}`), h('p', {}, x.cum), h('p', { class: 'g-mic' }, `🐣 ${x.mici}`)); };
   arata();
   pune(loc,
     card(null, h('h2', {}, '🎉 Bravo tuturor!'), h('div', { class: 'g-joc-echipe' }, ...echipe.map((e) => h('span', { class: 'g-joc-echipa' }, `${e.nume} `, h('b', {}, `${e.stele} ⭐`)))),
-      h('p', { class: 'g-mic' }, 'Steluțele rămân aici: nu se salvează și nu ajung la nimeni.')),
+      h('p', { class: 'g-mic' }, 'Steluțele rămân aici: nu se salvează și nu ajung la nimeni.'), expLoc),
     card('Acum, un joc fără ecran', joc, h('div', { class: 'g-rand' }, btn('🔀 Alt joc', () => { k += 1; arata(); }, 'alb'), btn('↺ Încă o rundă', () => filaJoc(loc, g, _d, ales), 'alb'), link('💡 Mai multe idei după teme', `${B}/idei`, 'g-btn alb'))));
 }
+
+// 🗺️ Expediția grupei (after-school): harta pe tot anul, pașii grupei, ecranul mare (public/js/expeditie/, la nevoie)
+const filaExpeditie = async (loc, g) => (await import('../expeditie/expeditie.js')).paginaExpeditie(loc, {
+  api, url: `${B}/${stare.org.id}/grupe/${g.id}/expeditie`, grupa: true, cls: { card: 'g-card', btn: 'g-btn', alb: 'g-btn alb', nota: 'g-nota', eroare: 'g-eroare' },
+});
 
 // copiii grupei: adăugare, import din Excel, alergii, linkul pentru părinți, biletele
 async function filaCopii(loc, g, d) {

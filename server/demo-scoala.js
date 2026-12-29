@@ -1022,8 +1022,23 @@ function creeazaScoala() {
 }
 
 /** Școala demo de la capăt; grădinița demo rămâne structura ei (legătura se reface cu școala nouă). */
+// 🗺️ Expediția clasei: trei clase sunt pe drum de la începutul anului (pașii vin din jocurile, lecțiile și lucrul de mai sus),
+// cu câteva activități fără ecran adăugate de învățător; celelalte clase își aleg singure harta
+const ACTIVITATI_EXPEDITIE = [
+  [3, 2, 'Am făcut provocarea opririi: hora din curte'], [10, 1, 'Am cântat împreună la ora de muzică'], [17, 2, 'Excursia clasei la muzeu'],
+  [24, 1, 'Am făcut ordine în bibliotecă, toți împreună'], [31, 2, 'Jocul de mișcare de la provocarea opririi'], [45, 1, 'Serbarea de 1 Decembrie'],
+  [52, 2, 'Am plantat bulbi de lalele în curtea școlii'], [66, 1, 'Ziua recoltei: am adus fructe și le-am împărțit'],
+];
+function expeditiiDemo(org) {
+  const E = require('./expeditie');
+  for (const c of all('SELECT id, org_id, grade, homeroom_user_id FROM classes WHERE org_id = ? AND grade IN (1, 2, 3) AND active = 1', org)) {
+    E.demo(E.tintaClasa(c), c.grade === 2 ? 'lumea' : 'romania', ACTIVITATI_EXPEDITIE.filter((_, i) => (i + c.grade) % 3 !== 0), c.homeroom_user_id);
+  }
+}
+
 function creeaza() {
   const id = creeazaScoala();
+  expeditiiDemo(id);
   for (const g of all("SELECT id FROM organizations WHERE type = 'gradinita' AND demo = 1 AND active = 1")) require('./structuri').leagaDemo(g.id);
   return id;
 }

@@ -158,7 +158,43 @@ function refa(admin) {
       run('INSERT INTO gr_meniu (org_id, zi, masa, fel, alergeni) VALUES (?, ?, ?, ?, ?)', org.id, zi, 'gustare_dupa', m[2], m[3]);
     });
   }
+  expeditieDemo(org);
   return { id: org.id, name: org.name };
+}
+
+/**
+ * 🗺️ Expediția grupei: „Grupa CP–II” e pe drum de la începutul anului școlar. Pentru asta are și zilele dinainte de cele
+ * două săptămâni de mai sus: prezența, temele și rundele din „După teme” (inventate), plus câteva activități fără ecran
+ * adăugate de animator. „Grupa III–IV” nu are încă harta: animatorul o alege în prezentare.
+ */
+function expeditieDemo(org) {
+  const E = require('./expeditie');
+  const gr = one("SELECT * FROM gr_grupe WHERE org_id = ? AND nume = 'Grupa CP–II'", org.id);
+  if (!gr) return;
+  const an = one("SELECT user_id FROM gr_grupa_educatoare WHERE grupa_id = ? LIMIT 1", gr.id)?.user_id || null;
+  const copii = G.copiiGrupei(gr.id);
+  let s = 7;
+  const r = () => ((s = (s * 16807) % 2147483647) / 2147483647);
+  const prima = one('SELECT MIN(zi) AS zi FROM gr_zi_notata WHERE grupa_id = ?', gr.id).zi || G.azi();
+  for (let zi = E.inceputAn(G.azi()); zi < prima; zi = G.ziPlus(zi, 1)) {
+    if ([0, 6].includes(new Date(`${zi}T12:00:00Z`).getUTCDay())) continue;
+    run('INSERT OR IGNORE INTO gr_zi_notata (grupa_id, zi, notat_de) VALUES (?, ?, ?)', gr.id, zi, an);
+    const cuTeme = r() < 0.75;
+    for (const c of copii) {
+      const lipsa = r() < 0.07;
+      run('INSERT OR IGNORE INTO gr_prezenta (copil_id, zi, prezent, motiv) VALUES (?, ?, ?, ?)', c.id, zi, lipsa ? 0 : 1, lipsa ? 'familie' : null);
+      if (lipsa || !cuTeme) continue;
+      const m = A.materiiPentru(c.clasa).map((x) => x.id).filter((x) => x !== 'alta');
+      for (const mat of [m[0], m[1 + Math.floor(r() * (m.length - 1))]]) {
+        run('INSERT OR IGNORE INTO as_teme (copil_id, zi, materie, stare, actualizat_de) VALUES (?, ?, ?, ?, ?)', c.id, zi, mat, r() < 0.85 ? 'gata' : 'partial', an);
+      }
+    }
+    if (r() < 0.55) run('INSERT OR IGNORE INTO exp_runde (grupa_id, zi, n) VALUES (?, ?, 1)', gr.id, zi);
+  }
+  E.demo(E.tintaGrupa(gr), 'romania', [
+    [4, 2, 'Am făcut provocarea opririi, toată grupa'], [11, 1, 'Am cântat împreună în curte'], [19, 2, 'Atelierul de robotică, lucrat în echipe'],
+    [33, 1, 'Am făcut ordine în sala de joacă, toți împreună'], [47, 2, 'Serbarea de 1 Decembrie'], [61, 1, 'Plimbarea prin parc, cu frunze adunate'],
+  ], an);
 }
 
 module.exports = { refa, NUME_ORG };

@@ -288,6 +288,27 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
   (animatorul citește la CP și clasa I). **Doar la after-school**: pentru grădiniță (3–6 ani) nu avem încă întrebări potrivite.
   Rămân pentru mai târziu: „mesajele” din pachetul D (notificările centrului către familii, pe email și telefon).
 
+## 🗺️ Expediția grupei (after-school) și a clasei (școala), v138 (29.12.2026)
+- [x] Hărți: „Expediția prin România” (37 de opriri, de la București la Alba Iulia) și „În jurul lumii” (30 de opriri);
+  desenate din cod (SVG), fiecare oprire cu o informație adevărată și simplă și cu „provocarea opririi” (o activitate fără
+  ecran, pentru toată grupa: cântec, joc de mișcare, 5 minute de vorbă, desen). Date: `server/expeditie-harti.js`.
+- [x] Decizie: pașii nu se salvează, se calculează din datele existente (ca mascota). After-school: ziua cu prezența notată
+  și cel puțin un copil prezent; ziua în care cel puțin jumătate dintre copiii cu teme notate (minim 3) le-au terminat; o rundă
+  din „🎲 După teme” (de la 3 răspunsuri; se notează doar numărul rundelor pe zi, nimic despre copii). Școala: un joc
+  terminat cu clasa, o lecție animată predată, o zi în care cel puțin jumătate din clasă a răspuns în aplicație, ziua în care
+  jumătate din clasă a terminat testul săptămânii. Fiecare sursă: cel mult un pas pe zi; din aplicație cel mult 3 pe zi.
+- [x] Decizie: 12 pași = o oprire (o grupă care vine zilnic ajunge cam la 20–30 de opriri până în iunie). Pașii de mână:
+  1 sau 2, cel mult 2 pe zi, cu motiv (3–120 de caractere); motivul cu numele unui copil e refuzat; totul în jurnalul
+  activității. Opririle de mai departe sunt surpriză (se vede doar numele următoarei). La 1 septembrie drumul pornește de la capăt.
+- [x] Roluri: after-school — animatorul grupei și administratorul aleg harta și adaugă pași, recepția doar vede; școala —
+  harta o alege învățătorul clasei sau directorul, pașii îi poate adăuga orice profesor al clasei.
+- [x] Familiile: un singur rând pe pagina copilului („Grupa/Clasa a ajuns la …”, cu imaginea opririi), fără nimic despre copil.
+- [x] Demo: „Grupa CP–II” din after-school-ul demo e pe la jumătatea drumului prin România; „Grupa III–IV” își alege harta în
+  prezentare. Școala demo: clasele I (România), a II-a (În jurul lumii) și a III-a (România) au pornit.
+- [ ] De discutat cu Flavian: rândul expediției în raportul de vineri al familiilor și în raportul de seară (acum doar pe pagina copilului).
+- [ ] Zilele de la școală se iau din data înregistrării (UTC); o activitate între 0:00 și 3:00 ora României poate cădea pe ziua de dinainte (rar, după-amiaza nu contează).
+- [ ] Mai multe hărți (Europa, „Drumul poveștilor”), dacă Flavian le vrea.
+
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
 Hotărâte de Flavian pe 26.12.2026 (făcute în v134, publicată pe 27.12.2026):

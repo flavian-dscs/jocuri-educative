@@ -1,0 +1,106 @@
+/* 🗺️ Expediția grupei / clasei (public/js/expeditie/expeditie.js): harta, ecranul mare și sărbătoarea opririi.
+   Se încarcă doar când se deschide expediția (în portalul centrelor și în portalul școlii). */
+.exp-sectiune { margin-bottom: 16px; }
+.exp-card { background: #fff; border-radius: 16px; padding: 16px 18px; box-shadow: 0 1px 4px #0001; }
+.exp-btn { display: inline-flex; align-items: center; gap: 6px; border: 0; border-radius: 12px; padding: 10px 16px; font: inherit; font-weight: 700; cursor: pointer; background: #e8590c; color: #fff; min-height: 44px; }
+.exp-btn.alb { background: #fff; color: #7c2d12; border: 2px solid #fed7aa; }
+.exp-btn:focus-visible, .exp-chip:focus-visible, .exp-oprire:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+.exp-nota { color: #555; font-size: .95em; }
+.exp-eroare { color: #b42318; font-weight: 700; }
+.exp-mic { font-size: .9em; color: #555; margin: 6px 0; }
+.exp-rand { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; }
+.exp-spatiu { flex: 1; }
+
+/* capul paginii */
+.exp-cap { display: flex; gap: 14px; align-items: center; }
+.exp-cap h2 { margin: 2px 0 6px; font-size: 1.35em; }
+.exp-cap small { color: #7c2d12; font-weight: 700; }
+.exp-cap-emoji { font-size: 56px; line-height: 1; flex: none; width: 76px; height: 76px; display: grid; place-items: center; background: #fff7ed; border: 3px solid #fdba74; border-radius: 50%; }
+.exp-bara { height: 12px; background: #ffedd5; border-radius: 99px; overflow: hidden; margin-top: 6px; max-width: 420px; }
+.exp-bara i { display: block; height: 100%; background: linear-gradient(90deg, #fb923c, #e8590c); border-radius: 99px; }
+
+/* harta */
+.exp-harta { margin: 10px 0; border-radius: 14px; overflow: hidden; border: 2px solid #fde68a; background: #fffbeb; }
+.exp-svg { display: block; width: 100%; height: auto; }
+.exp-apa { fill: #bfe0f2; }
+.exp-uscat { fill: #e3f0cf; stroke: #93b876; stroke-width: 3; stroke-linejoin: round; }
+.exp-munti { fill: none; stroke: #b08a5a; stroke-width: 12; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 2 16; opacity: .55; }
+.exp-rau { fill: none; stroke: #4fa3dc; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.exp-eticheta { font: italic 600 20px system-ui, sans-serif; fill: #3b6f99; text-anchor: middle; opacity: .8; }
+.exp-drum { fill: none; stroke: #a8a29e; stroke-width: 3; stroke-dasharray: 3 9; stroke-linecap: round; }
+.exp-parcurs { fill: none; stroke: #e8590c; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+.exp-emoji { text-anchor: middle; dominant-baseline: central; }
+.exp-oprire circle { fill: #fff; stroke: #e8590c; stroke-width: 4; }
+.exp-oprire.atinsa { cursor: pointer; }
+.exp-oprire.atinsa:hover circle, .exp-oprire.aleasa circle { fill: #ffedd5; }
+.exp-oprire.acum circle { fill: #fde68a; stroke-width: 6; animation: exp-puls 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.exp-oprire.urmatoarea circle { fill: #ffffffcc; stroke: #a8a29e; stroke-dasharray: 6 5; stroke-width: 3; }
+.exp-oprire.urmatoarea text { opacity: .55; }
+.exp-oprire.viitoare circle { fill: #fff; stroke: #c4bdb5; stroke-width: 3; }
+.exp-nume { font: 800 19px system-ui, sans-serif; text-anchor: middle; fill: #431407; paint-order: stroke; stroke: #fff; stroke-width: 6px; stroke-linejoin: round; }
+.exp-rucsac { animation: exp-sus 1.4s ease-in-out infinite; }
+@keyframes exp-puls { 50% { transform: scale(1.12); } }
+@keyframes exp-sus { 50% { transform: translateY(-6px); } }
+@media (prefers-reduced-motion: reduce) { .exp-oprire.acum circle, .exp-rucsac, .exp-confeti span { animation: none !important; } }
+
+/* fișa unei opriri */
+.exp-fisa { background: #fff7ed; border: 2px solid #fed7aa; border-radius: 14px; padding: 12px 14px; margin: 10px 0; }
+.exp-fisa-cap { display: flex; gap: 10px; align-items: center; }
+.exp-fisa-cap small { display: block; color: #9a3412; font-weight: 700; }
+.exp-fisa-cap b { font-size: 1.2em; }
+.exp-fisa-emoji { font-size: 40px; line-height: 1; }
+.exp-fapt { font-size: 1.05em; line-height: 1.45; }
+.exp-provocare { background: #ecfdf5; border: 2px dashed #6ee7b7; border-radius: 12px; padding: 10px 12px; }
+.exp-provocare p { margin: 6px 0 0; line-height: 1.45; }
+.exp-fisa.mare { font-size: clamp(18px, 2.1vw, 30px); max-width: 1100px; margin: 0 auto; background: #fffdf8; }
+.exp-fisa.mare .exp-fisa-emoji { display: none; }
+
+/* alegerea hărții */
+.exp-harti { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.exp-harta-alegere { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; border: 2px solid #fed7aa; border-radius: 14px; padding: 14px; background: #fffbf5; }
+.exp-harta-alegere p { margin: 0; }
+.exp-harta-alegere .exp-btn, .exp-harta-alegere button { margin-top: auto; }
+
+/* pașii de mână și jurnalul */
+.exp-form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.exp-form input { flex: 1 1 260px; min-height: 44px; padding: 8px 12px; border: 2px solid #e7e5e4; border-radius: 10px; font: inherit; }
+.exp-chip { border: 2px solid #fed7aa; background: #fff; color: #7c2d12; border-radius: 99px; padding: 8px 14px; font: inherit; font-weight: 700; cursor: pointer; min-height: 44px; }
+.exp-chip.activ { background: #e8590c; border-color: #e8590c; color: #fff; }
+.exp-surse { margin: 6px 0; padding-left: 20px; line-height: 1.6; }
+.exp-jurnal { list-style: none; margin: 0; padding: 0; }
+.exp-jurnal li { border-bottom: 1px solid #f1efed; padding: 8px 0; }
+.exp-jurnal-cap { display: flex; align-items: center; gap: 8px; }
+.exp-pasi { font-weight: 800; color: #c2410c; white-space: nowrap; }
+.exp-manual { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.exp-sterge { border: 0; background: none; cursor: pointer; font-size: 1.1em; min-width: 44px; min-height: 44px; }
+.exp-setari { margin-top: 12px; }
+.exp-setari summary { cursor: pointer; font-weight: 700; padding: 8px 0; }
+.exp-setari .exp-btn, .exp-setari button { margin: 4px 6px 4px 0; }
+
+/* ecranele mari: proiectorul, tabla, televizorul */
+.exp-ecran { position: fixed; inset: 0; z-index: 2000; background: radial-gradient(circle at 50% 20%, #fff7ed, #fde9c8); display: flex; flex-direction: column; overflow: auto; color: #1c1917; font-family: system-ui, sans-serif; }
+.exp-sus { display: flex; align-items: center; gap: 10px; padding: 10px 16px; flex-wrap: wrap; }
+.exp-titlu { font-weight: 800; font-size: clamp(16px, 1.6vw, 26px); }
+.exp-ecran-corp { flex: 1; display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(280px, 1fr); gap: 16px; padding: 0 16px 16px; min-height: 0; }
+.exp-ecran-harta .exp-harta { margin: 0; }
+.exp-latura { display: flex; flex-direction: column; gap: 12px; font-size: clamp(15px, 1.25vw, 22px); }
+.exp-latura .exp-fisa { margin: 0; }
+.exp-urm { display: flex; gap: 12px; align-items: center; background: #fff; border-radius: 14px; padding: 10px 14px; border: 2px dashed #d6d3d1; }
+.exp-urm > span { font-size: 2.2em; opacity: .6; }
+.exp-urm small { display: block; color: #78716c; font-weight: 700; }
+.exp-harta.mare .exp-nume { font-size: 21px; }
+.exp-sarbatoare-corp { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 20px; text-align: center; position: relative; z-index: 1; }
+.exp-sarbatoare-corp .exp-fisa { text-align: left; }
+.exp-ura { font-size: clamp(22px, 3vw, 44px); font-weight: 900; color: #9a3412; margin: 4px 0; }
+.exp-mare-emoji { font-size: clamp(80px, 12vw, 170px); line-height: 1.1; animation: exp-sus 1.6s ease-in-out infinite; }
+.exp-ecran > .exp-rand { padding: 0 20px 18px; margin: 0; position: relative; z-index: 1; }
+.exp-ecran .exp-btn { font-size: clamp(15px, 1.3vw, 22px); }
+.exp-confeti { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.exp-confeti span { position: absolute; top: -40px; font-size: 28px; animation: exp-cade 3.2s linear 2 forwards; }
+@keyframes exp-cade { to { transform: translateY(110vh) rotate(300deg); } }
+@media (max-width: 760px) {
+  .exp-ecran-corp { grid-template-columns: 1fr; }
+  .exp-cap-emoji { width: 58px; height: 58px; font-size: 40px; }
+  .exp-cap h2 { font-size: 1.15em; }
+}
+@media print { .exp-ecran { display: none; } }

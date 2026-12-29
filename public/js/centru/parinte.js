@@ -37,6 +37,7 @@ export async function parinte(app, cod, trimis = null) {
       h('div', { class: 'g-titlu' }, h('h1', {}, `Bună ziua! Pagina lui ${copil.prenume}`), h('p', { class: 'g-muted' }, tx(`În ultimele 30 de zile: ${d.prezenta.prezente} zile la grădiniță${d.prezenta.absente ? `, ${d.prezenta.absente} ${d.prezenta.absente === 1 ? 'zi' : 'zile'} absent` : ''}.`))),
       saptamana(d),
       echipa(d),
+      expeditie(d),
       preluare(d, cod, reia),
       teme(d),
       seara(d, cod),
@@ -47,6 +48,18 @@ export async function parinte(app, cod, trimis = null) {
       meniu(d),
       acasa(d),
       h('p', { class: 'g-mic' }, tx('Linkul acestei pagini e doar pentru familia copilului: nu îl dați mai departe. Dacă l-ați pierdut sau a ajuns la altcineva, cereți grădiniței un link nou.')))));
+}
+
+/** 🗺️ Expediția grupei: un singur rând, al grupei (nimic despre copil sau despre alți copii). */
+function expeditie(d) {
+  const x = d.expeditie;
+  if (!x) return null;
+  return h('section', { class: 'g-card g-expeditie' },
+    h('div', { style: { display: 'flex', gap: '12px', alignItems: 'center' } },
+      h('span', { 'aria-hidden': 'true', style: { fontSize: '40px', lineHeight: '1', width: '58px', height: '58px', display: 'grid', placeItems: 'center', background: '#fff7ed', border: '3px solid #fdba74', borderRadius: '50%', flex: 'none' } }, x.emoji),
+      h('div', {},
+        h('b', {}, x.gata ? `🏁 Grupa a ajuns la capătul expediției, la ${x.nume}!` : x.oprire ? `🗺️ Grupa a ajuns la ${x.nume}` : `🗺️ Grupa a pornit în expediție, din ${x.nume}`),
+        h('div', { class: 'g-mic' }, `„${x.harta}”${x.oprire ? ` · oprirea ${x.oprire} din ${x.total_opriri}` : ''} · pașii sunt ai întregii grupe`))));
 }
 
 function anunturi(d, cod, necitite, reia) {

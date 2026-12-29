@@ -84,7 +84,7 @@ aplicația.”
    - Jocurile la clasă: echipe, pornire, rezultate
    - Limbile străine: engleză (programă), franceză, germană, spaniolă, italiană (extracurricular)
    - Întrebările: banca, întrebările mele, împărtășirea
-   - Steluțele clasei, planul zilei, provocarea zilnică
+   - Steluțele clasei, planul zilei, provocarea zilnică, 🧭 Expediția clasei pe hartă și pașii adăugați de mână (`clasa-expeditie`, `clasa-expeditie-pasi`, v138)
    - Tema pentru acasă și legătura cu părinții
    - Testele de unitate, calificativele, diplomele
    - Pregătirea pentru Evaluarea Națională (II și IV): testele de antrenament, punctajele pe itemi, raportul
@@ -125,7 +125,7 @@ aplicația.”
 11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, programul pe 13 săptămâni, ideile de activități, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
     cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță, sosirea și plecarea (v138), dimineața grupei (v138), opționalele la grădinița privată și plățile primite (v138)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
-    anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138)
+    anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138)
 
 ## Unde stau articolele (sursa unică)
 
@@ -232,6 +232,14 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v138 (nepublicată încă)
+- **🗺️ Expediția grupei** (after-school, fila **🗺️ Expediția**) și **🧭 Expediția clasei** (școala, în meniul „Clasa mea”):
+  o călătorie pe hartă a întregii grupe sau clase, pe tot anul școlar: „Expediția prin România” (37 de opriri) sau
+  „În jurul lumii” (30 de opriri). Pașii vin din ce se face deja în aplicație (after-school: prezența, temele terminate de
+  cel puțin jumătate din grupă, o rundă din „🎲 După teme”; școala: un joc pe tablă, o lecție predată, o zi în care
+  jumătate din clasă a lucrat, testul săptămânii), cel mult 3 pe zi, plus cel mult 2 pași pe zi adăugați de mână, cu motiv
+  și fără numele copiilor. La fiecare 12 pași, o oprire nouă: sărbătoarea pe ecranul mare, cu o informație adevărată despre
+  loc și provocarea opririi (cântec, joc de mișcare, 5 minute de vorbă, desen). Fără clasament și fără nume de copii.
+  Familiile văd un singur rând: „Grupa/Clasa a ajuns la …” (articolele `after-school-expeditie`, `clasa-expeditie`, `clasa-expeditie-pasi`).
 - **🎲 Jocurile clasei** (acasă): toate cele 19 jocuri de la școală, într-un singur loc pe ecranul copilului, cu modurile
   fiecăruia (singur, cu Kooli, cu familia, cu un prieten) și cu explicația celor care se deschid mai târziu; pentru părinte,
   **🎲 Jocurile acasă** în Zona părintelui (articolul `familie-jocurile-clasei`).

@@ -152,6 +152,8 @@ function createApp() {
   app.use('/api', diplome.pub); // fără cont: provocarea zilnică (codul clasei sau linkul personal)
   const harta = require('./routes/harta');
   app.use('/api', harta.pub);
+  const expeditie = require('./routes/expeditie'); // 🗺️ expediția clasei: pentru părinți, un rând (link secret)
+  app.use('/api', expeditie.pub);
   app.use('/api', require('./routes/raport-cp').pub); // fără cont: raportul anual trimis părintelui (link secret)
   const adeverinta = require('./adeverinta');
   app.use('/api', adeverinta.pub); // fără cont: verificarea unei adeverințe după cod
@@ -213,6 +215,7 @@ function createApp() {
   app.use('/api', zi.prof);
   app.use('/api', diplome.prof);
   app.use('/api', harta.prof);
+  app.use('/api', expeditie.prof); // 🗺️ expediția clasei (învățători)
   app.use('/api', require('./routes/saptamana').prof);
   app.use('/api', teme.prof);
 
