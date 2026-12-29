@@ -871,7 +871,8 @@ function meniuClasa(orgId, path, navLink) {
       navLink(`${b}/remediere`, '🧩', 'Ore remediale (ÎR)'),
       navLink(`${b}/literatie`, '📖', 'Literație'),
       titlu('Rapoarte și părinți'),
-      badgeLegatura(navLink(`${b}/legatura`, '💬', 'Legătura cu părinții'), `/classes/${id}/legatura/noi`),
+      // numărul de mesaje noi: doar pentru clasele omului (și directorului); o clasă străină deschisă după adresă nu cere nimic
+      c || state.orgs.find((o) => o.id === orgId)?.role === 'director' ? badgeLegatura(navLink(`${b}/legatura`, '💬', 'Legătura cu părinții'), `/classes/${id}/legatura/noi`) : navLink(`${b}/legatura`, '💬', 'Legătura cu părinții'),
       navLink(`${b}/raportul-zilei`, '📝', 'Raportul zilei'),
       navLink(`${b}/raport`, '📊', 'Ce le e greu'),
       navLink(`${b}/greseli`, '🧭', 'Harta greșelilor'),
