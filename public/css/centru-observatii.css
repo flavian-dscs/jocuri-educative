@@ -1,0 +1,81 @@
+/* 📓 Observații, 📋 Fișa de apreciere, 📝 Ciorna raportului (public/js/centru/observatii.js, încărcat la nevoie). Numele începe cu „centru”: nu ajunge pe tabletele școlii. */
+.o-alegeri { gap: 6px; }
+.o-alegeri .g-chip { min-height: 44px; }
+.o-text { display: grid; gap: 4px; font-weight: 600; }
+.o-text > span { display: flex; justify-content: space-between; gap: 8px; }
+.o-text textarea { width: 100%; resize: vertical; }
+.o-data input { max-width: 220px; }
+.o-mai summary { cursor: pointer; font-weight: 600; color: var(--g-mov-inchis); min-height: 32px; }
+.o-mai[open] summary { margin-bottom: 8px; }
+.o-sel { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; }
+.o-dom { display: inline-block; min-width: 26px; text-align: center; font-size: .82rem; font-weight: 700; border-radius: 8px; padding: 2px 6px; background: #ede9fe; color: var(--g-mov-inchis); margin-right: 4px; }
+.o-dom.zero { background: #fef9c3; color: #854d0e; }
+
+.o-goluri, .o-obs-lista, .o-fise, .o-alege-obs { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.o-gol { display: grid; grid-template-columns: minmax(120px, 1fr) auto; gap: 4px 10px; align-items: center; padding: 8px 10px; border: 1px solid var(--g-linie); border-radius: 12px; }
+.o-gol .g-mic { grid-column: 1 / -1; }
+@media (max-width: 520px) { .o-gol { grid-template-columns: 1fr; } }
+.o-goluri-tot summary { cursor: pointer; font-weight: 600; color: var(--g-mov-inchis); min-height: 36px; }
+.o-goluri-tot[open] summary { margin-bottom: 8px; }
+.o-gol-nume { font: inherit; font-weight: 700; border: 0; background: none; color: var(--g-mov-inchis); text-align: left; padding: 6px 0; min-height: 36px; cursor: pointer; }
+.o-gol-dom { display: flex; flex-wrap: wrap; gap: 2px; }
+.o-obs { border: 1px solid var(--g-linie); border-radius: 12px; padding: 10px 12px; display: grid; gap: 6px; }
+.o-obs-cap { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
+.o-obs-copii { font-weight: 600; }
+.o-obs-text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+.o-fisa-rand { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 10px 12px; border: 1px solid var(--g-linie); border-radius: 12px; }
+.o-fisa-rand > b { min-width: 150px; }
+.o-momente { display: flex; flex-wrap: wrap; gap: 4px; flex: 1; }
+.o-domeniu { background: #fff; border: 1px solid var(--g-linie); border-radius: 16px; padding: 14px 16px; display: grid; gap: 10px; }
+.o-domeniu h3 { margin: 0; font-size: 1.05rem; color: var(--g-mov-inchis); }
+.o-domeniu-grila { display: grid; gap: 14px; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: start; }
+@media (max-width: 760px) { .o-domeniu-grila { grid-template-columns: 1fr; } }
+.o-indicatori { margin: 0; padding-left: 20px; display: grid; gap: 10px; }
+.o-indicatori li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 10px; align-items: center; }
+@media (max-width: 420px) { .o-indicatori li { grid-template-columns: 1fr; } }
+.o-niv { display: inline-flex; gap: 4px; }
+.o-niv-b { font: inherit; font-weight: 700; min-width: 48px; min-height: 44px; border-radius: 10px; border: 1px solid #d6cdea; background: #fff; color: var(--g-text); cursor: pointer; }
+.o-niv-b:disabled { cursor: default; opacity: .75; }
+.o-niv-b.activ.verde { background: #dcfce7; border-color: #16a34a; color: #166534; }
+.o-niv-b.activ.galben { background: #fef9c3; border-color: #ca8a04; color: #854d0e; }
+.o-niv-b.activ.rosu { background: #fee2e2; border-color: #dc2626; color: #991b1b; }
+.o-domeniu-obs { background: #faf7ff; border-radius: 12px; padding: 10px 12px; display: grid; gap: 6px; font-size: .94rem; }
+.o-domeniu-obs ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; overflow-wrap: anywhere; }
+.o-salveaza { position: sticky; bottom: 8px; background: #fff; padding: 6px 0; }
+.o-tabel-loc { overflow-x: auto; max-width: 80vw; }
+.o-tabel { border-collapse: collapse; width: 100%; font-size: .92rem; }
+.o-tabel th, .o-tabel td { border: 1px solid var(--g-linie); padding: 6px 8px; text-align: left; vertical-align: top; }
+.o-tabel th { background: #f3f0ff; }
+.o-tabel-dom td { background: #faf7ff; font-weight: 700; color: var(--g-mov-inchis); }
+.o-niv-cel { text-align: center !important; font-weight: 700; white-space: nowrap; width: 90px; }
+.o-niv-cel.verde { background: #f0fdf4; }
+.o-niv-cel.galben { background: #fefce8; }
+.o-niv-cel.rosu { background: #fef2f2; }
+
+.o-ciorna-avert { margin: 0; padding: 10px 14px; border-radius: 12px; border: 2px dashed #d97706; background: #fffbeb; color: #78350f; font-weight: 700; }
+.o-sectiuni { display: grid; gap: 12px; }
+.o-sectiune > span { color: var(--g-mov-inchis); }
+.o-bifa { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; cursor: pointer; padding: 6px 0; }
+.o-bifa input { min-height: 0; width: 22px; height: 22px; flex: none; margin-top: 2px; }
+.o-pre { white-space: pre-wrap; }
+
+/* 🖨️ fereastra de tipărire: pe ecran o pagină albă peste portal; la tipărire doar ea, fiecare copil pe pagina lui */
+.o-tipar { position: fixed; inset: 0; z-index: 2147483100; overflow: auto; background: #fff; padding: 0 16px 40px; }
+.o-tipar-sus { position: sticky; top: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 0; background: #fff; border-bottom: 1px solid var(--g-linie); margin-bottom: 16px; }
+.o-pagina { max-width: 820px; margin: 0 auto 32px; display: grid; gap: 8px; }
+.o-pagina h2 { margin: 0; font-size: 1.25rem; }
+.o-pagina h3 { margin: 8px 0 0; font-size: 1rem; }
+.o-pagina p { margin: 0; }
+.o-propusa { font-size: .85rem; color: #78350f; border: 1px dashed #d97706; border-radius: 8px; padding: 6px 10px; }
+.o-semnaturi { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; margin-top: 28px; }
+body.o-tiparire { overflow: hidden; }
+@media print {
+  body.o-tiparire > *:not(.o-tipar) { display: none !important; }
+  body.o-tiparire { overflow: visible; }
+  .o-tipar { position: static; overflow: visible; padding: 0; }
+  .o-pagina { break-after: page; margin: 0; max-width: none; }
+  .o-pagina:last-child { break-after: auto; }
+  .o-tabel { font-size: 10.5pt; }
+  .o-tabel tr { break-inside: avoid; }
+}
