@@ -46,6 +46,7 @@ export async function parinte(app, cod, trimis = null, acordOk = null) {
       deRaspuns ? acorduri(d, cod, reiaAcord, acordOk) : null,
       saptamana(d),
       echipa(d),
+      expeditie(d),
       cuId('azi', preluare(d, cod, reia)),
       teme(d),
       AS ? extraAS(cod) : null, // 📈 raportul lunar, 🚶 orele de preluare, 🏫 temele de la învățătoare (parinte-as.js)
@@ -125,6 +126,18 @@ function unAcord(a, cod, reia) {
       h('ul', { class: 'g-lista g-linii' }, ...a.istoric.map((x) => h('li', {}, `${cand(x.la)} · ${x.da ? 'Da' : 'Nu'} · ${x.semnatura}${x.pentru_textul_vechi ? ' · pentru textul vechi' : ''}`)))) : null);
   if (a.stare === 'nedat' || a.stare === 'vechi') formular();
   return el;
+}
+
+/** 🗺️ Expediția grupei: un singur rând, al grupei (nimic despre copil sau despre alți copii). */
+function expeditie(d) {
+  const x = d.expeditie;
+  if (!x) return null;
+  return h('section', { class: 'g-card g-expeditie' },
+    h('div', { style: { display: 'flex', gap: '12px', alignItems: 'center' } },
+      h('span', { 'aria-hidden': 'true', style: { fontSize: '40px', lineHeight: '1', width: '58px', height: '58px', display: 'grid', placeItems: 'center', background: '#fff7ed', border: '3px solid #fdba74', borderRadius: '50%', flex: 'none' } }, x.emoji),
+      h('div', {},
+        h('b', {}, x.gata ? `🏁 Grupa a ajuns la capătul expediției, la ${x.nume}!` : x.oprire ? `🗺️ Grupa a ajuns la ${x.nume}` : `🗺️ Grupa a pornit în expediție, din ${x.nume}`),
+        h('div', { class: 'g-mic' }, `„${x.harta}”${x.oprire ? ` · oprirea ${x.oprire} din ${x.total_opriri}` : ''} · pașii sunt ai întregii grupe`))));
 }
 
 function anunturi(d, cod, necitite, reia) {

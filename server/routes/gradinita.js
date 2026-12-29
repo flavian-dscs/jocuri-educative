@@ -41,7 +41,7 @@ function copilParinte(req) {
 router.get('/p/:cod', (req, res) => {
   const c = copilParinte(req);
   SM.vazut(c.id); // 👀 doar data (trusa de pornire: câte familii au deschis linkul)
-  res.json({ ...G.paginaParinte(c), notificari: notificari(c), acorduri: AC.pentruParinte(c), plata: H.plataParinte(c), optionale: H.optionaleParinte(c), seara: S.pentruParinte(c), preluare: A.pentruParinte(c, AS), acasa: AS ? CC.pentruParinte(c) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 sosirea, plecarea și lista (la grădiniță și la after-school; temele doar la after-school)
+  res.json({ ...G.paginaParinte(c), notificari: notificari(c), acorduri: AC.pentruParinte(c), plata: H.plataParinte(c), optionale: H.optionaleParinte(c), seara: S.pentruParinte(c), preluare: A.pentruParinte(c, AS), acasa: AS ? CC.pentruParinte(c) : null, expeditie: AS && c.grupa_id ? require('../expeditie').linie(require('../expeditie').tintaGrupa({ id: c.grupa_id, org_id: c.org_id })) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 sosirea, plecarea și lista (la grădiniță și la after-school; temele doar la after-school)
 });
 // 👥 familia ține și ea lista celor care pot veni după copil: adaugă persoane și le scoate doar pe cele adăugate de ea
 router.post('/p/:cod/persoane', (req, res) => {
@@ -447,6 +447,23 @@ if (AS) {
     res.json(A.salveazaTema(req.user, gr, G.copilDinGrupa(gr, req.params.cid), req.body || {}));
   });
   ASC.personal(router); // 🚶 tura de azi și orele, 🎲 rundele jocului, 📈 raportul lunar
+  // 🗺️ Expediția grupei: harta pe tot anul, pașii grupei (fără nume de copii, fără clasament)
+  const E = require('../expeditie');
+  const expGrupa = (req) => E.tintaGrupa(G.grupa(req.user, req.gradinita, req.params.gid));
+  const expPoate = (req) => ({ schimba: ['director', 'profesor'].includes(req.gradinita.role), pasi: ['director', 'profesor'].includes(req.gradinita.role), sterge_orice: G.eConducere(req.gradinita), user_id: req.user.id });
+  const expSchimba = (req) => { if (!expPoate(req).schimba) throw new HttpError(403, 'Harta și pașii expediției le alege animatorul grupei sau administratorul.'); };
+  router.get('/:orgId/grupe/:gid/expeditie', (req, res) => res.json(E.stare(expGrupa(req), expPoate(req))));
+  router.put('/:orgId/grupe/:gid/expeditie', (req, res) => { const t = expGrupa(req); expSchimba(req); E.alege(req.user, t, req.body || {}); res.json(E.stare(t, expPoate(req))); });
+  router.post('/:orgId/grupe/:gid/expeditie/pasi', (req, res) => { const t = expGrupa(req); expSchimba(req); E.adaugaPasi(req.user, t, req.body || {}); res.status(201).json(E.stare(t, expPoate(req))); });
+  router.delete('/:orgId/grupe/:gid/expeditie/pasi/:id', (req, res) => { const t = expGrupa(req); expSchimba(req); E.stergePasi(req.user, t, req.params.id, expPoate(req).sterge_orice); res.json(E.stare(t, expPoate(req))); });
+  router.post('/:orgId/grupe/:gid/expeditie/vazut', (req, res) => { const t = expGrupa(req); E.vazut(t, (req.body || {}).oprire); res.json({ ok: true }); });
+  // 🎲 o rundă din „După teme” s-a terminat: se notează doar ziua (pentru expediție), apoi spunem dacă e o oprire nouă
+  router.post('/:orgId/grupe/:gid/expeditie/runda', (req, res) => {
+    const gr = G.grupa(req.user, req.gradinita, req.params.gid);
+    const notata = E.runda(gr, (req.body || {}).raspunsuri);
+    const s = E.stare(E.tintaGrupa(gr), expPoate(req));
+    res.json({ notata, aleasa: s.aleasa, noi: s.noi || [], oprire: s.oprire ?? null });
+  });
 }
 
 // ---------------------------------------------------------------- anunțurile și cererile
