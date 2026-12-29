@@ -43,6 +43,7 @@ export async function planificarePagina({ params }) {
     try {
       d = await api.get(`${base}/planificare`);
     } catch (ex) {
+      if (ex.status === 403 && !root.childNodes.length) throw ex; // prima deschidere, fără drept: pagina „🔒 Nu aveți acces”
       return root.replaceChildren(h('div', { class: 'form-error' }, ex.message));
     }
     const head = pageHead('📅 Planificarea calendaristică', {
@@ -90,6 +91,7 @@ export async function planificarePagina({ params }) {
     try {
       d = await api.get(`${base}/planificare/${encodeURIComponent(materie)}`);
     } catch (ex) {
+      if (ex.status === 403 && !root.childNodes.length) throw ex; // prima deschidere, fără drept: pagina „🔒 Nu aveți acces”
       return root.replaceChildren(h('div', { class: 'form-error' }, ex.message));
     }
     const inapoi = () => { materie = null; history.replaceState(null, '', location.pathname); deseneaza(); };

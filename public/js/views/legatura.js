@@ -119,6 +119,7 @@ export async function legaturaClasaPagina({ params }) {
     try {
       d = await api.get(`${base}/legatura`);
     } catch (ex) {
+      if (ex.status === 403 && !root.childNodes.length) throw ex; // prima deschidere, fără drept: pagina „🔒 Nu aveți acces”
       return root.replaceChildren(h('div', { class: 'form-error' }, ex.message));
     }
     const necitite = d.conversatii.reduce((n, c) => n + c.necitite, 0);
@@ -248,6 +249,7 @@ export async function legaturaScoalaPagina({ params }) {
     try {
       d = await api.get(`${base}/legatura`);
     } catch (ex) {
+      if (ex.status === 403 && !root.childNodes.length) throw ex; // prima deschidere, fără drept: pagina „🔒 Nu aveți acces”
       return root.replaceChildren(h('div', { class: 'form-error' }, ex.message));
     }
     if (!fila) fila = d.noi || !d.poate_anunt ? 'cereri' : 'anunturi';

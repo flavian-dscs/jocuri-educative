@@ -253,7 +253,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   despre alți copii; se șterg după 90 de zile. Articolele `gradinita-notificari-parinte`, `after-school-notificari-parinte`,
   `familie-notificari-link` și notele pentru personal (sosirea, prezența, anunțurile, cererile, raportul, închiderea lunii).
 - **🔒 Nu aveți acces la această pagină** (școala): o pagină a școlii deschisă după adresă de un rol fără drept (de exemplu un
-  profesor la „Profesori și personal”) spune asta, cu butonul **⬅ Înapoi la pagina mea**, în loc de o pagină goală.
+  profesor la „Profesori și personal”) spune asta, cu butonul **⬅ Înapoi la pagina mea**, în loc de o pagină goală;
+  la fel paginile clasei altui învățător (și „💬 Legătura cu părinții”, „📝 Raportul zilei”, „📅 Planificarea”, care arătau
+  doar un rând de eroare).
 - **🌼 Poienița lui Kooli și 📒 Albumul cu descoperiri (Acasă 3–6 ani)**: butonul 🌼 de lângă Kooli deschide o poieniță
   care se umple încet: după o activitate terminată (poveste ascultată, joc dus la capăt, pictură, animalele din Muzeu),
   la prima și la a treia din zi apare ceva nou (flori, copacul în 3 etape, iazul cu rața și puii, casa lui Kooli în 3 etape,

@@ -537,6 +537,41 @@ Rămase din ORT (mărunte, nu opresc lansarea; le fac la cerere sau după):
 - [x] Imaginea de prezentare `prezentare/img/jocuri/spanzuratoarea.webp`: acum „Ghicește cuvântul” cu omul de zăpadă; în
   prezentarea pentru parteneri jocul se numește tot așa (26.12.2026).
 
+### Testarea generală v138 – școala și acasă (agent, 29.12.2026, înainte de publicare)
+Verificat pe ecran (390 px, 1280 px, proiector 1920 px), cu școala demo refăcută, grădinița și after-school-ul demo refăcute,
+o familie nouă (un școlar de clasa a II-a și un copil de 4 ani) și, separat, un server cu `CUFAR_TREPTAT=1`:
+- Școala, toate rolurile (director, profesoara de engleză, învățătoarele CP–IV, secretariat, contabilitate, personal de proiect):
+  fiecare pagină din meniu și din pagina clasei se deschide fără erori și fără bară orizontală la 390 px; „🔒 Nu aveți acces”
+  apare exact la paginile interzise rolului (tabelul `ACCES_SCOALA`), nu și la cele permise; toate cele 19 jocuri pornesc pe
+  proiector; 🧭 Expediția (alegerea hărții, sărbătoarea care apare singură, ecranul mare, pașii de mână, fără nume de copii și
+  fără clasament); teme (temă nouă, pagina elevului `/tema`); raportul zilei (propunerea de text și trimiterea); legătura cu
+  părinții (anunț important, mesaj, răspunsul părintelui, cerere, răspunsul la cerere); pagina părinților cu 🔔 notificări
+  (apar după anunț și mesaj, „✓ Marchează citite”, preferințele) și rândul 🗺️ al expediției; „❔ Cum fac?” pe paginile noi;
+  niciun buton AI la școală în afară de raportul zilei; nicio literă cu sedilă pe pagini.
+- Acasă: ecranul școlarului și toate cele 23 de intrări, 🎲 Jocurile clasei (singur, cu Kooli, cu familia), Școala jocurilor,
+  Cărțile (Patru culori), Lumea Cuburilor (provocările, ziua/noaptea), Orașul (misiunile, harta, cartierele încuiate cu
+  `CUFAR_TREPTAT=1`), șahul, poveștile, Muzeul, cufărul treptat, zona părintelui. `/mici`: ecranul, drumul zilei, toate cele 7
+  căsuțe, cele 7 jocuri din 🎪 Joacă, 🧱 Construim (liber, „Fă ca mine”, galeria), 🌼 Poienița, setările (🧲 fișa tipărită,
+  🌉 „Azi la grădiniță”: link greșit, verificare, acord, cardul pe ecranul copilului, desfacerea). Kooli de la `/mici` redă
+  doar fișiere înregistrate (fără vocea dispozitivului, fără `voce.mp3`).
+
+Reparate:
+- [x] Clasa altui învățător deschisă după adresă: „💬 Legătura cu părinții”, „📝 Raportul zilei”, „📅 Planificarea” (și calendarul
+  directorului, la un refuz al serverului) arătau doar „Nu aveți acces la această clasă.”; acum pagina „🔒 Nu aveți acces”, ca restul.
+- [x] Meniul „Clasa mea” nu mai cere numărul de mesaje noi pentru o clasă străină deschisă după adresă (dădea 403 în consolă).
+- [x] Jocurile clasei (perechile „Unelte și meserii”): „făcăleţul” scris cu ţ cu sedilă → „făcălețul”.
+
+Rămase (nu opresc publicarea):
+- [ ] Propoziții noi ale lui Kooli fără înregistrare (în producție le citește vocea generată, cu cheia ElevenLabs; aici, vocea
+  dispozitivului): „Acestea sunt jocurile de la școală. Alege un joc, apoi cu cine joci!” (🎲 Jocurile clasei), „Alege o provocare
+  și construiește după plan!” și textele planurilor din Lumea Cuburilor, o replică a lui Poni din șah. De generat cu
+  `scripts/voci-texte.mjs` (cere credite).
+- [ ] Copilului școlar îi apar etichete „⭐ Premium” pe câteva lucruri încuiate (povești, garderobă, traseul Greu, oul); nu e un
+  mesaj de vânzare și nu cere nimic părinților, dar Flavian poate hotărî să le schimbe în „🔒”.
+- [ ] La „Cu familia”, în lista fraților apare și copilul de 3–6 ani (de exemplu la Quiz Arena de clasa a II-a). De hotărât dacă
+  îl ascundem.
+- [ ] La Expediție, manualul și alegerea hărții spun „37 de opriri” (cu plecarea), iar pe hartă scrie „Oprirea 10 din 36”.
+
 ## 📣 Planul de marketing (cerut pe 25 decembrie 2026, pornim pe 11 ianuarie 2027)
 - Documentul: „Planul de marketing sKOOLplay, din 11 ianuarie 2027” (https://claude.ai/artifact/1dVKDieLPKH9TwP7qEJiYA).
 - Decizii propuse: intrăm prin învățătoare (45 de zile gratuit), reclame 3.000 lei/lună în ian–feb ca test, campania mare în aug–sep;
