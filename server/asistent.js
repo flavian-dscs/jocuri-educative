@@ -79,14 +79,20 @@ function raspunsClasic(intrebare, { manual: cuManual = true, rol = null, produs 
   if (numar) return { text: numar, titlu: null };
   if (CERERE_CREATIVA.test(intrebare)) return { text: `Aici vă pot ajuta doar cu întrebări despre sKOOLplay: cum folosiți lecțiile, jocurile, temele și rapoartele. Poezii, compuneri sau alte texte nu scriu. Pentru altceva, ne scrieți la ${CONTACT}.`, titlu: null };
   let best = null;
-  for (const s of cunostinte().sectiuni) {
+  const sect = cunostinte().sectiuni;
+  // cuvintele rare cântăresc mai mult: „premium” sau „grădiniță” spun mai mult decât „cât costă” (testarea v139, J03)
+  const rar = (w) => { const n = sect.filter((s) => s.chei.has(w) || s.cheiTitlu.has(w)).length; return n ? Math.max(0.5, Math.log2(sect.length / n)) : 0; };
+  for (const s of sect) {
     let scor = 0;
-    for (const w of new Set(q)) scor += (s.cheiTitlu.has(w) ? 3 : 0) + (s.chei.has(w) ? 1 : 0);
-    if (!best || scor > best.scor) best = { scor, s };
+    let brut = 0; // scorul fără ponderi, pentru comparația cu manualul (care punctează la fel ca înainte)
+    for (const w of new Set(q)) { const p = (s.cheiTitlu.has(w) ? 3 : 0) + (s.chei.has(w) ? 1 : 0); brut += p; scor += p * rar(w); }
+    if (!best || scor > best.ales) best = { ales: scor, scor: brut, s };
   }
   // 📘 pentru școli: articolul din manual, dacă se potrivește clar mai bine decât ghidul general
   const art = cuManual ? manual.cauta(intrebare, 1, { rol, produs })[0] : null;
-  if (art && (!best || art.scor >= best.scor * 1.5 || best.scor < 2)) return { text: manual.caText(art.articol), titlu: art.articol.titlu };
+  // un cuvânt rar al întrebării în titlul ghidului (de exemplu „grădiniță”), lipsă din titlul articolului: rămâne ghidul
+  const cheieRara = best && q.some((w) => rar(w) >= 2 && best.s.cheiTitlu.has(w) && !(art && cuvinte(art.articol.titlu).includes(w)));
+  if (art && !cheieRara && (!best || art.scor >= best.scor * 1.5 || best.scor < 2)) return { text: manual.caText(art.articol), titlu: art.articol.titlu };
   if (!best || best.scor < 2) return { text: `Nu sunt sigur că am înțeles întrebarea. O puteți scrie altfel (de exemplu „Cum adaug elevii?”), sau ne scrieți la ${CONTACT} și vă răspunde cineva din echipă.`, titlu: null };
   return { text: best.s.text, titlu: best.s.titlu };
 }

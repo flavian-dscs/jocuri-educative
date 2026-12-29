@@ -229,7 +229,7 @@ function createApp() {
   app.get('/robots.txt', (req, res) => {
     res.type('text/plain').set('Cache-Control', 'public, max-age=3600').send(
       ['User-agent: *', 'Allow: /$', ...PAGINI_PUBLICE.filter((p) => p !== '/').map((p) => `Allow: ${p}$`),
-        'Disallow: /api/', 'Disallow: /scoala/', 'Disallow: /platforma/', 'Disallow: /profil', 'Disallow: /clasa/', 'Disallow: /parinte/', 'Disallow: /tema/', 'Disallow: /zi/', 'Disallow: /verifica/',
+        'Disallow: /api/', 'Disallow: /scoala/', 'Disallow: /platforma/', 'Disallow: /profil', 'Disallow: /clasa/', 'Disallow: /parinte/', 'Disallow: /tema/', 'Disallow: /zi/', 'Disallow: /verifica/', 'Disallow: /gradinita/p/', 'Disallow: /after-school/p/',
         '', `Sitemap: ${siteUrl(req)}/sitemap.xml`, ''].join('\n'),
     );
   });
@@ -250,8 +250,10 @@ function createApp() {
   app.get(/^\/parinte\/[A-Za-z0-9_-]{10,60}\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'parinte.html')));
   // 🧸 produsele grădiniței au paginile lor (nu portalul școlii)
   app.get(/^\/mici(\/.*)?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'mici.html')));
-  app.get(/^\/gradinita(\/[A-Za-z0-9_/-]*)?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'gradinita.html')));
-  app.get(/^\/after-school(\/[A-Za-z0-9_/-]*)?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'after-school.html')));
+  // 🔎 pagina părintelui (/p/<cod>) nu se indexează (testarea v139, J08)
+  const faraIndex = (req, res) => { if (/^\/(gradinita|after-school)\/p\//.test(req.path)) res.set('X-Robots-Tag', 'noindex, nofollow'); };
+  app.get(/^\/gradinita(\/[A-Za-z0-9_/-]*)?$/, (req, res) => { faraIndex(req, res); res.sendFile(path.join(PUBLIC, 'gradinita.html')); });
+  app.get(/^\/after-school(\/[A-Za-z0-9_/-]*)?$/, (req, res) => { faraIndex(req, res); res.sendFile(path.join(PUBLIC, 'after-school.html')); });
   // Aplicația web (portalul) se ocupă singură de adrese ca /scoli/3
   // un fișier care nu există (are extensie: .txt, .xml, .php…) primește 404 adevărat, nu pagina aplicației
   app.get(/\.[a-z0-9]{2,5}$/i, (_req, res) => res.status(404).type('text/plain').send('Pagina nu există.'));

@@ -262,7 +262,7 @@ try {
     const cereri = () => {
       const formLoc = h('div', {});
       const formular = (t) => {
-        const azi = new Date().toISOString().slice(0, 10);
+        const d0 = new Date(); const azi = `${d0.getFullYear()}-${String(d0.getMonth() + 1).padStart(2, '0')}-${String(d0.getDate()).padStart(2, '0')}`; // ziua locală, nu UTC (testarea v139)
         const de = h('input', { type: 'date', class: 'p-camp', value: azi });
         const pana = h('input', { type: 'date', class: 'p-camp', value: azi });
         const text = h('textarea', { rows: 3, maxlength: 2000, class: 'p-camp', placeholder: t.cheie === 'adeverinta' ? 'La ce vă trebuie adeverința?' : t.cheie === 'discutie' ? 'Despre ce și când v-ar fi bine?' : 'Scrieți pe scurt motivul.' });
@@ -301,7 +301,7 @@ try {
     function deseneaza() {
       loc.replaceChildren(
         h('h2', {}, '🏫 Școala', D.noi ? h('span', { class: 'badge warn', style: { marginLeft: '8px' } }, `${D.noi} noi`) : null),
-        rapoarte(), anunturi(), mesaje(), cereri());
+        ...[rapoarte(), anunturi(), mesaje(), cereri()].filter(Boolean)); // fără „null” scris când clasa nu are rapoarte
     }
     cere('/scoala').then((x) => {
       D = x;

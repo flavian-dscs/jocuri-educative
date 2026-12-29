@@ -266,6 +266,12 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   - prima pagină nu mai scrie „Prezența de azi nu e notată” când sosirile i-au trecut pe copii prezenți; părintele vede „grădinița a notat o absență” în loc de „nu a ajuns încă”;
   - creditul centrului vine doar din abonamente plătite (nu și din perioada de probă); textul-exemplu de la înscrieri e potrivit after-school-ului; labirintul de pe proiector încape în ecran;
   - datele demo: „Sărbătoare legală” și „Serbarea de iarnă” în loc de numele sărbătorilor religioase.
+- 🌐 Paginile publice și platforma (testerul J, 22 de probleme):
+  - o invitație de la un coleg nu mai face o școală nouă când înscrierea școlilor e oprită din platformă;
+  - Kooli fără AI: cuvintele rare ale întrebării cântăresc mai mult („Cât costă Premium?” → abonamentul de familie, nu licența școlii; „Aveți aplicație pentru grădiniță?” → răspuns nou despre grădiniță și after-school);
+  - pagina părinților școlii nu mai scrie „null” când clasa nu are rapoarte; cererile pornesc de la ziua de azi după ceasul telefonului;
+  - paginile părinților de la grădiniță și after-school nu se indexează în motoarele de căutare;
+  - un test nou verifică că datele demo nu au sărbători religioase.
 - 🧸 Acasă 3–6 ani (testerul F, 17 probleme, 3 majore):
   - pe ecranul copilului, zona părintelui se închide: lacătul 🔒 cere din nou PIN-ul (înainte, copilul ajungea la setări și la abonamente fără PIN);
   - 📚 Împreună se deschide pe săptămâna din calendar (aceeași temă ca pe Fișa de frigider); o săptămână aleasă se ține minte până la sfârșitul ei;

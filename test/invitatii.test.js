@@ -3,6 +3,7 @@
 process.env.DB_FILE = ':memory:';
 process.env.LIMITA_ZILNICA = 'da'; // testele verifică și limita de timp (oprită în perioada de test)
 process.env.ADMIN_PASSWORD = 'parola-admin';
+process.env.SCOLI_GRATUIT = 'da'; // invitația face o școală nouă doar cu înscrierea școlilor pornită
 
 const test = require('node:test');
 const assert = require('node:assert/strict');

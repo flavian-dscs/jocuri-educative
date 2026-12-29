@@ -100,6 +100,8 @@ pub.post('/invitatie/:token', (req, res) => {
   const nume = str(b.nume, 'Numele dumneavoastră', { max: 100 });
   // școala aleasă din lista oficială (județ → localitate → școală) sau scrisă de mână, dacă nu e în listă
   const S = require('./scoli');
+  // 🔒 cu înscrierea școlilor oprită din platformă, nici invitația nu face o școală nouă (testarea v139, J02)
+  if (!S.pornit()) throw new HttpError(403, 'Înscrierea școlilor pornește în curând. Linkul de invitație rămâne valabil până atunci.');
   const dinLista = b.cod ? S.lista().dupaCod.get(String(b.cod)) : null;
   if (b.cod && !dinLista) throw new HttpError(400, 'Școala aleasă nu mai e în listă. Alegeți-o din nou.');
   const scoala = dinLista ? dinLista.n : str(b.scoala, 'Numele școlii', { max: 150 });
