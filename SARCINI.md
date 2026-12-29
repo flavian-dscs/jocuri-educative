@@ -527,6 +527,28 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
 - [ ] Jocurile nu au un număr fix de întrebări: ținta de 12–16 întrebări e aproximată prin 14 lecții (o întrebare din fiecare,
   pe rând); Escape Classroom are 9 răspunsuri corecte de dat, Statuile 8 runde.
 
+### F1. Nivelul potrivit, singur (v139)
+- [x] Nivelul întrebărilor (🌱 Ușor / 🌿 Normal / 🌳 Greu) se potrivește singur, pe copil și pe materie, pe server
+  (`server/nivel-potrivit.js`, tabelele `nivel_potrivit` și `nivel_potrivit_ales`): pornește de la clasa copilului, la Normal;
+  4 bune la rând → un nivel mai sus, 2 greșeli la rând → un nivel mai jos. Ușor = ca „recapitularea” de la școală (numere mai
+  mici, 3 variante, câteva întrebări din clasa de dinainte); Greu = ca „avansat” (banca mare, câteva din clasa următoare).
+- [x] Copilul: doar cuvântul nivelului și „💪 Vreau mai greu” (urcă pe loc); la urcare „Bravo!”, la coborâre nimic (fără roșu,
+  fără „slab”). La ⚡ Întrebări rapide, întrebările rămase din materia aceea se schimbă pe loc cu altele, la noul nivel.
+- [x] Unde merge: ⚡ Întrebări rapide (și cu familia pe același telefon: contează doar răspunsurile copilului / fratelui),
+  🎲 jocurile clasei acasă (singur, cu Kooli, cu familia; nivelul pe materie trimis jocului și schimbat din mers; online rămâne
+  Normal, ca să aibă amândoi aceleași întrebări), ⛏️ Mina, 🏃 Traseul, 🥚 Animăluțele, 👷 De-a meseriile (numerele de la
+  3 niveluri mai jos / mai sus, la matematică; nivelul se vede sus în tură, „Vreau mai greu” la sfârșitul turei).
+- [x] Zona părintelui (⚙️ Setări → 🎯 Nivelul întrebărilor): „exersează la nivelul potrivit” pe materie, cu nivelul de acum;
+  „Potrivit singur (recomandat)” sau „Ales de mine: Ușor / Normal / Greu” (același la toate materiile). Manual: `familie-nivel-potrivit`.
+- [x] În `public/games/shared/` doar cârlige mici: `config(materie)` în `materii.js` (nivelul pe materie acasă),
+  `nivelJoc(materie)` în `banca-lectii.js`, un `postMessage` „jocuri:raspuns” în `joc.js`.
+- [ ] Neatinse încă: „Întrebări cu Kooli” (primesc întrebările la nivel, dar răspunsurile nu se numără), 💦 Bătălia
+  Culorilor, 🌱 Grădina, timpul câștigat cu întrebări, testul săptămânii, Orașul (casele cu întrebări); clasa pregătitoare
+  (exercițiile CP nu au trei niveluri).
+- [ ] **De hotărât (Flavian)**: pragurile (4 bune / 2 greșeli) rămân așa? La meserii, nivelul contează la matematică (aceeași
+  materie cu întrebările rapide) sau separat? Pastila de peste jocurile clasei stă jos în stânga: o lăsăm vizibilă tot jocul
+  sau o ascundem după câteva secunde?
+
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
 Hotărâte de Flavian pe 26.12.2026 (făcute în v134, publicată pe 27.12.2026):

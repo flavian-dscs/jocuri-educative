@@ -1238,6 +1238,8 @@
         if (terminat || !ex) return;
         const lista = side ? jurnal[side] : jurnal.clasa;
         if (lista.length < 120) lista.push(inregistrare(ex, corect));
+        // acasă: 🎯 nivelul potrivit (aplicația familiei) primește fiecare răspuns al copilului, pe materie
+        if (ACASA && window.parent !== window && side === (RETEA ? ACASA.parte : 'left') && ex.subject && !ex.prof) window.parent.postMessage({ type: 'jocuri:raspuns', materie: ex.subject, corect: !!corect }, location.origin);
         // o întrebare greșită revine după alte 3 (de cel mult două ori)
         const k = side || 'comun';
         if (!corect && (ex.revine || 0) < 2 && ex.choices?.length > 1) coada[k].push({ ex: reia(ex, RETEA ? shuffleCu(rngQ[k]) : shuffle), la: numar[k] + 3 });

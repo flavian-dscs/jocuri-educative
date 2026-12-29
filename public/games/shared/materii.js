@@ -630,10 +630,20 @@
   const ACASA = typeof location !== 'undefined' && location.hash === '#acasa';
   // online, cele două telefoane trebuie să aleagă exact aceleași întrebări: fără memoria „le-ai mai văzut”
   const FARA_MEMORIE = ACASA && new URLSearchParams(location.search).get('mod') === 'online';
-  function config() {
-    const c = ACASA ? { profesor: 'fara' } : citeste('jocuri:mod-intrebari') || {};
+  // acasă: 🎯 nivelul potrivit pe materie (public/js/nivel-potrivit.js): ?niveluri=matematica:greu,romana:usor,
+  // schimbat din mers de aplicația familiei ({type: 'jocuri:nivel', materie, nivel})
+  const NIVEL_ACASA = {};
+  if (ACASA && !FARA_MEMORIE) {
+    for (const p of (new URLSearchParams(location.search).get('niveluri') || '').split(',')) {
+      const [m, n] = p.split(':');
+      if (m && n) NIVEL_ACASA[m] = n;
+    }
+    addEventListener('message', (e) => e.origin === location.origin && e.data?.type === 'jocuri:nivel' && e.data.materie && (NIVEL_ACASA[e.data.materie] = e.data.nivel));
+  }
+  function config(materie) {
+    const c = ACASA ? { profesor: 'fara', nivel: NIVEL_ACASA[materie] } : citeste('jocuri:mod-intrebari') || {};
     return {
-      nivel: c.nivel === 'recapitulare' || c.nivel === 'usor' ? 'recapitulare' : c.nivel === 'avansat' ? 'avansat' : 'normal',
+      nivel: c.nivel === 'recapitulare' || c.nivel === 'usor' ? 'recapitulare' : c.nivel === 'avansat' || c.nivel === 'greu' ? 'avansat' : 'normal',
       profesor: ['doar', 'fara'].includes(c.profesor) ? c.profesor : 'amestecat',
       lectii: Array.isArray(c.lectii) ? c.lectii.filter((x) => typeof x === 'string') : [],
     };
@@ -743,7 +753,8 @@
     const prof = lista.filter((g) => g.prof && subjects.includes(g.subject) && g.grades.includes(grade));
     // la avansat intră și întrebările clasei următoare (pentru clasa a IV-a rămân cele de a IV-a, generate mai greu)
     window.JOCURI_BANCA_LECTII?.pregatesteClasa(grade);
-    const proprii = lista.filter((g) => !g.prof && subjects.includes(g.subject) && (g.banca ? g.grades.includes(grade) : g.grades.includes(grade) || (recap && g.grades.includes(grade - 1)) || (avans && g.grades.includes(grade + 1))));
+    const nv = (g) => (ACASA ? config(g.subject).nivel : c.nivel); // acasă, nivelul e pe materie
+    const proprii = lista.filter((g) => !g.prof && subjects.includes(g.subject) && (g.banca ? g.grades.includes(grade) : g.grades.includes(grade) || ((ACASA ? nv(g) === 'recapitulare' : recap) && g.grades.includes(grade - 1)) || ((ACASA ? nv(g) === 'avansat' : avans) && g.grades.includes(grade + 1))));
     // banca mare a lecțiilor (când are lecții aduse pentru clasa asta): cam o treime din întrebările materiei
     for (const b of proprii.filter((g) => g.banca)) {
       const k = Math.round(proprii.filter((g) => g.subject === b.subject && !g.banca).length / 2);
@@ -761,7 +772,7 @@
   }
   /** Ușor: exercițiile se generează ca pentru clasa anterioară; avansat: ca pentru clasa următoare (unde există). */
   function clasaPentru(gen, grade) {
-    const nivel = config().nivel;
+    const nivel = config(gen.subject).nivel;
     if (gen.prof || gen.lectie || gen.banca || nivel === 'normal') return grade;
     const alta = nivel === 'recapitulare' ? grade - 1 : grade + 1;
     return gen.grades.includes(alta) ? alta : grade;

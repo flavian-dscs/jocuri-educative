@@ -79,7 +79,7 @@ function intrebare(s, id) {
   let x = LJ.urmatoarea(s, 'traseu'); // după o lecție: întrebările lecției
   if (!x) {
     let q = coada.get(s.id) || [];
-    if (!q.length) q = require('./concurs').setIntrebari(F.gradeOf(s), 8, (Date.now() ^ (s.id * 104729)) >>> 0);
+    if (!q.length) q = require('./concurs').setIntrebari(F.gradeOf(s), 8, (Date.now() ^ (s.id * 104729)) >>> 0, require('./nivel-potrivit').pentru(s.id));
     x = q.shift();
     coada.set(s.id, q);
   }
@@ -94,6 +94,7 @@ function raspunde(s, id, ales) {
   asteapta.delete(t.id);
   const corect = Number(ales) === q.corect;
   if (corect) run('UPDATE traseu_ture SET puncte = puncte + 1 WHERE id = ?', t.id);
+  require('./nivel-potrivit').dupaIntrebare(s.id, q, corect, coada); // 🎯 nivelul potrivit
   // întrebările lecției: comoara lecției (bănuți)
   const comoara = corect && q.lectie ? require('./lectie-joc').rasplata(s, 1) : undefined;
   return { corect, corectIndex: q.corect, puncte: t.puncte + (corect ? 1 : 0), comoara };

@@ -910,6 +910,43 @@ router.get('/copii/:id/joc-acasa', (req, res) => {
   if (ramas === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
   res.json({ ...D.deAcasa(s, String(req.query.domeniu || 'auto'), Number(req.query.n) || 10), ramas });
 });
+// 🎯 Nivelul potrivit (F1): Ușor / Normal / Greu pe copil și pe materie, după răspunsuri (nivel-potrivit.js)
+const NP = require('../nivel-potrivit');
+const materieNP = (m) => {
+  const v = NP.materieValida(m);
+  if (!v) throw new HttpError(400, 'Materia nu există.');
+  return v;
+};
+router.get('/copii/:id/nivel-potrivit', (req, res) => res.json(NP.pentruCopil(copilul(req).id)));
+router.post('/copii/:id/nivel-potrivit/raspuns', (req, res) => {
+  const s = copilul(req);
+  const b = req.body || {};
+  if (Array.isArray(b.raspunsuri)) return res.json({ materii: NP.raspunsuri(s.id, b.raspunsuri) });
+  res.json(NP.raspuns(s.id, materieNP(b.materie), b.corect === true || b.corect === 1));
+});
+router.post('/copii/:id/nivel-potrivit/mai-greu', (req, res) => res.json(NP.maiGreu(copilul(req).id, materieNP(req.body?.materie))));
+// întrebări noi la o materie, la nivelul de acum (Întrebările rapide le schimbă pe cele rămase când urcă sau coboară)
+router.get('/copii/:id/nivel-potrivit/intrebari', (req, res) => {
+  const s = copilul(req);
+  if (F.ramas(s.id) === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
+  const clasa = F.gradeOf(s);
+  const m = materieNP(req.query.materie);
+  if (!D.domenii(clasa).some((d) => d.id === m)) throw new HttpError(400, 'Materia nu e la clasa copilului.');
+  const n = Math.max(1, Math.min(15, Number(req.query.n) || 5));
+  const q = D.intrebari(clasa, m, require('node:crypto').randomInt(1, 2 ** 31), n, NP.pentru(s.id));
+  res.json({ intrebari: q.map((x) => ({ prompt: x.prompt, rostit: x.rostit || undefined, visual: x.visual, choices: x.choices, corect: x.corect, materie: x.materie, nivel: x.nivel })) });
+});
+// zona părintelui: „exersează la nivelul potrivit” pe materie; potrivit singur (recomandat) sau ales de părinte
+router.get('/copii/:id/nivel-potrivit/parinte', (req, res) => {
+  const p = zonaParinte(req);
+  res.json(NP.pentruParinte(copilul(req, p).id));
+});
+router.put('/copii/:id/nivel-potrivit', (req, res) => {
+  const p = zonaParinte(req);
+  const r = NP.alege(copilul(req, p).id, req.body?.nivel ?? null);
+  if (!r) throw new HttpError(400, 'Alegeți Ușor, Normal sau Greu.');
+  res.json(r);
+});
 // „Din lecția de azi”: lecția aleasă pentru jocuri și comoara ei (bănuți)
 const LJ = require('../lectie-joc');
 router.get('/copii/:id/lectie-joc', (req, res) => res.json(LJ.stare(copilul(req))));

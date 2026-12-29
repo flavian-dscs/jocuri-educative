@@ -1560,12 +1560,16 @@ function plan(nivel, nrGrupuri, r) {
   return amesteca([...Array(noi).fill(nrGrupuri - 1), ...Array.from({ length: n - noi }, (_, i) => i % (nrGrupuri - 1))], r);
 }
 
+// 🎯 Nivelul potrivit (nivel-potrivit.js, la matematică): Ușor = numerele de la 3 niveluri mai jos, Greu = de la
+// 3 niveluri mai sus (tot în limita programei clasei); sarcinile, abilitățile și cronometrul rămân ale nivelului ales.
+const PAS_POTRIVIT = 3;
+const coloanaNumere = (nivel, potrivit) => (potrivit === 'usor' ? Math.max(1, nivel - PAS_POTRIVIT) : potrivit === 'greu' ? Math.min(NR_NIVELE, nivel + PAS_POTRIVIT) : nivel);
 /** Sarcinile unei ture: din tipurile fiecărui grup, pe rând, fără aceeași întrebare de două ori. */
-function genereaza(m, g, nivel, r) {
+function genereaza(m, g, nivel, r, potrivit = 'normal') {
   const n = NIVELE[nivel - 1].sarcini;
   const gr = grupuri(m, nivel);
   const ordine = plan(nivel, gr.length, r);
-  return cuNivel(nivel, () => {
+  return cuNivel(coloanaNumere(nivel, potrivit), () => {
     const out = [];
     const vazute = new Set();
     const tipuri = gr.map(() => []);
@@ -1593,7 +1597,9 @@ function start(s, meserieId, nivelCerut) {
   if (nivel > deschis) throw new HttpError(403, `Nivelul ${nivel} se deschide după ce treci nivelul ${nivel - 1}.`);
   const g = Math.max(0, Math.min(4, F().gradeOf(s) ?? 1));
   const r = require('./concurs').rng(crypto.randomInt(1, 2 ** 31));
-  const sarcini = genereaza(m, g, nivel, r);
+  const NP = require('./nivel-potrivit');
+  const potrivit = NP.nivel(s.id, 'matematica');
+  const sarcini = genereaza(m, g, nivel, r, potrivit);
   const id = crypto.randomBytes(9).toString('base64url');
   ture.set(id, { student: s.id, meserie: m.id, nivel, sarcini, raspunsuri: [], creat: Date.now() });
   const t = treaptaDe(nivel);
@@ -1608,6 +1614,7 @@ function start(s, meserieId, nivelCerut) {
     sec: faraTimp(s) ? 0 : NIVELE[nivel - 1].sec,
     meserie: { id: m.id, icon: m.icon, nume: m.nume, loc: m.loc, fundal: m.fundal, uniforma: m.uniforma },
     sarcini: sarcini.map((x) => ({ scena: x.scena, text: x.text, rostit: x.rostit || undefined, choices: x.choices })),
+    nivel_potrivit: { materie: 'matematica', nivel: potrivit, eticheta: NP.ETICHETE[potrivit], ales_de_parinte: !!NP.alesDeParinte(s.id) },
   };
 }
 
@@ -1627,7 +1634,8 @@ function raspunde(s, turaId, i, ales) {
   const x = t.sarcini[i];
   const corect = ales === x.corect;
   t.raspunsuri.push(corect);
-  if (t.raspunsuri.length < t.sarcini.length) return { corect, raspuns: x.corect, gata: false };
+  const potrivit = require('./nivel-potrivit').raspuns(s.id, 'matematica', corect); // 🎯 contează pentru tura următoare
+  if (t.raspunsuri.length < t.sarcini.length) return { corect, raspuns: x.corect, gata: false, nivel_potrivit: potrivit };
 
   ture.delete(String(turaId));
   const din = t.sarcini.length;
@@ -1678,7 +1686,7 @@ function raspunde(s, turaId, i, ales) {
     uniforma = { id: m.uniforma, insigna: m.insigna };
   }
   return {
-    corect, raspuns: x.corect, gata: true,
+    corect, raspuns: x.corect, gata: true, nivel_potrivit: potrivit,
     rezultat: {
       corecte, din, stele: st, bani, uniforma, coins: one('SELECT coins FROM students WHERE id = ?', s.id).coins,
       nivel: t.nivel, trecut: st >= 2, bani_nivel: baniNivel, insigne: insigne.filter(Boolean),
