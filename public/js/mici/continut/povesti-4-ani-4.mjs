@@ -29,7 +29,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Ce semn avea Emil la cuier?', variante: [{ emoji: '🌰', nume: 'o ghindă' }, { emoji: '🦋', nume: 'un fluture' }, { emoji: '⭐', nume: 'o stea' }], corect: 0 },
-      { intrebare: 'Cum l-a ajutat Doina pe Emil?', variante: [{ emoji: '🗺️', nume: 'i-a arătat grădinița' }, { emoji: '🙈', nume: 's-a ascuns de el' }], corect: 0 },
+      { intrebare: 'Cum l-a ajutat Doina pe Emil?', variante: [{ emoji: '🙈', nume: 's-a ascuns de el' }, { emoji: '🗺️', nume: 'i-a arătat grădinița' }], corect: 1 },
     ],
     cartonase: ['🧢 Emil vine prima dată la grădiniță.', '🌰 Doina îi arată cuierul cu ghinda.', '🪨 Adună împreună pietricele în curte.', '👋 Emil pleacă vesel: „Ne vedem mâine!”'],
   },
@@ -79,8 +79,8 @@ export const POVESTI = [
       'Iar puzzle-ul cu vaporul nu și-a mai pierdut nicio piesă. Nici luni, nici marți, nici în celelalte zile.',
     ],
     intrebari: [
-      { intrebare: 'Unde s-a găsit piesa albastră?', variante: [{ emoji: '🧱', nume: 'printre cuburi' }, { emoji: '🍎', nume: 'în ghiozdan' }, { emoji: '🌳', nume: 'în curte' }], corect: 0 },
-      { intrebare: 'De ce se pierduse piesa?', variante: [{ emoji: '📦', nume: 'nu fusese pusă la locul ei' }, { emoji: '🐦', nume: 'a luat-o o pasăre' }], corect: 0 },
+      { intrebare: 'Unde s-a găsit piesa albastră?', variante: [{ emoji: '🍎', nume: 'în ghiozdan' }, { emoji: '🧱', nume: 'printre cuburi' }, { emoji: '🌳', nume: 'în curte' }], corect: 1 },
+      { intrebare: 'De ce se pierduse piesa?', variante: [{ emoji: '🐦', nume: 'a luat-o o pasăre' }, { emoji: '📦', nume: 'nu fusese pusă la locul ei' }], corect: 1 },
     ],
     cartonase: ['🍪 Anca și Tavi lasă piesele și fug la gustare.', '😟 Lipsește o piesă din puzzle.', '🎵 Toți fac ordine cântând.', '🧩 Tavi găsește piesa printre cuburi.'],
   },
@@ -131,8 +131,8 @@ export const POVESTI = [
       'Seara, Burți s-a culcat cu zâmbetul pe bot. Bucuria lui era încă acolo, caldă și ușoară. Și mâine, știa el, o va împărți din nou.',
     ],
     intrebari: [
-      { intrebare: 'Ce a făcut Burți cu prima căpșună?', variante: [{ emoji: '🤝', nume: 'a împărțit-o cu prietenii' }, { emoji: '🙈', nume: 'a ascuns-o' }, { emoji: '🗑️', nume: 'a aruncat-o' }], corect: 0 },
-      { intrebare: 'Cum se simțea Burți când a găsit căpșuna?', variante: [{ emoji: '😄', nume: 'bucuros' }, { emoji: '😠', nume: 'furios' }], corect: 0 },
+      { intrebare: 'Ce a făcut Burți cu prima căpșună?', variante: [{ emoji: '🗑️', nume: 'a aruncat-o' }, { emoji: '🙈', nume: 'a ascuns-o' }, { emoji: '🤝', nume: 'a împărțit-o cu prietenii' }], corect: 2 },
+      { intrebare: 'Cum se simțea Burți când a găsit căpșuna?', variante: [{ emoji: '😠', nume: 'furios' }, { emoji: '😄', nume: 'bucuros' }], corect: 1 },
     ],
     cartonase: ['🌱 Burți udă răsadurile de căpșuni.', '🍓 Găsește prima căpșună și țopăie de bucurie.', '🍃 Împarte căpșuna în patru bucățele.', '😄 Patru prieteni zâmbesc împreună.'],
   },
@@ -157,7 +157,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Ce a făcut tata când Paula era tristă?', variante: [{ emoji: '👂', nume: 'a stat lângă ea și a ascultat-o' }, { emoji: '🏃', nume: 'a plecat acasă' }], corect: 0 },
-      { intrebare: 'Ce a desenat Paula acasă?', variante: [{ emoji: '🎈', nume: 'balonul galben' }, { emoji: '🦆', nume: 'o rață' }, { emoji: '🌳', nume: 'un copac' }], corect: 0 },
+      { intrebare: 'Ce a desenat Paula acasă?', variante: [{ emoji: '🌳', nume: 'un copac' }, { emoji: '🦆', nume: 'o rață' }, { emoji: '🎈', nume: 'balonul galben' }], corect: 2 },
     ],
     cartonase: ['🎈 Paula primește un balon galben.', '🌬️ Balonul zboară sus, peste copaci.', '😢 Paula e tristă, iar tata o ascultă.', '🖍️ Acasă, Paula desenează balonul.'],
   },
@@ -183,7 +183,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Ce a făcut Iulian când i-a fost frică?', variante: [{ emoji: '🗣️', nume: 'a chemat-o pe mama' }, { emoji: '🤫', nume: 'n-a spus nimănui' }], corect: 0 },
-      { intrebare: 'Ce era, de fapt, umbra?', variante: [{ emoji: '🧥', nume: 'geaca de pe cuier' }, { emoji: '🐺', nume: 'un lup' }, { emoji: '🌳', nume: 'un copac' }], corect: 0 },
+      { intrebare: 'Ce era, de fapt, umbra?', variante: [{ emoji: '🐺', nume: 'un lup' }, { emoji: '🧥', nume: 'geaca de pe cuier' }, { emoji: '🌳', nume: 'un copac' }], corect: 1 },
     ],
     cartonase: ['🌙 Iulian vede o umbră mare pe perete.', '🗣️ O cheamă pe mama: „Mi-e frică.”', '🧥 Umbra era geaca de pe cuier.', '🐰 Fac împreună umbre cu mâinile.'],
   },
@@ -234,7 +234,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Ce spunem când cerem ceva?', variante: [{ emoji: '🙏', nume: '„te rog”' }, { emoji: '👋', nume: '„la revedere”' }], corect: 0 },
-      { intrebare: 'Ce puneau în borcan după fiecare cuvânt frumos?', variante: [{ emoji: '🫘', nume: 'o boabă de fasole' }, { emoji: '🍬', nume: 'o bomboană' }, { emoji: '🪨', nume: 'o pietricică' }], corect: 0 },
+      { intrebare: 'Ce puneau în borcan după fiecare cuvânt frumos?', variante: [{ emoji: '🪨', nume: 'o pietricică' }, { emoji: '🍬', nume: 'o bomboană' }, { emoji: '🫘', nume: 'o boabă de fasole' }], corect: 2 },
     ],
     cartonase: ['🍞 Lorena strigă: „Dă-mi pâinea!”', '🫙 Mama aduce un borcan și fasole.', '🫘 Pun câte o boabă la fiecare „mulțumesc”.', '🪴 Plantează fasolea în ghivece.'],
   },
@@ -260,7 +260,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Ce l-a ajutat cel mai mult pe Spinel?', variante: [{ emoji: '🤗', nume: 'Țupi a stat lângă el și l-a ascultat' }, { emoji: '🤸', nume: 'tumbele lui Țupi' }], corect: 0 },
-      { intrebare: 'De ce era trist Spinel?', variante: [{ emoji: '👵', nume: 'îi era dor de bunica' }, { emoji: '🍎', nume: 'pierduse un măr' }, { emoji: '🌧️', nume: 'ploua' }], corect: 0 },
+      { intrebare: 'De ce era trist Spinel?', variante: [{ emoji: '🍎', nume: 'pierduse un măr' }, { emoji: '👵', nume: 'îi era dor de bunica' }, { emoji: '🌧️', nume: 'ploua' }], corect: 1 },
     ],
     cartonase: ['😔 Spinel stă trist sub tufa de măceș.', '🤸 Țupi face tumbe, dar Spinel nu râde.', '🐢 Țestoasa: „Stai lângă el și ascultă-l.”', '🍃 Desenează împreună pe o frunză.'],
   },
@@ -312,13 +312,13 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Pentru cine a pregătit grupa surpriza?', variante: [{ emoji: '👩‍🍳', nume: 'pentru tanti Leana, bucătăreasa' }, { emoji: '👮', nume: 'pentru polițist' }], corect: 0 },
-      { intrebare: 'Ce au lipit copiii pe coala mare?', variante: [{ emoji: '✋', nume: 'mâinile lor decupate' }, { emoji: '⭐', nume: 'stele aurii' }, { emoji: '🍂', nume: 'frunze' }], corect: 0 },
+      { intrebare: 'Ce au lipit copiii pe coala mare?', variante: [{ emoji: '🍂', nume: 'frunze' }, { emoji: '⭐', nume: 'stele aurii' }, { emoji: '✋', nume: 'mâinile lor decupate' }], corect: 2 },
     ],
     cartonase: ['🍲 Tanti Leana gătește pentru toată grădinița.', '🤫 Copiii pregătesc în secret o surpriză.', '🎨 Desenează mâncarea preferată și lipesc mâinile.', '🎶 Cântă: „Îți mulțumim, toată grupa!”'],
   },
   // ───────────── 🏡 casa ─────────────
   {
-    id: 'p4s4-casuta-din-camp', varsta: 4, titlu: 'Căsuța din câmp', emoji: '🛖',
+    id: 'p4s4-casuta-din-camp', varsta: 4, titlu: 'Căsuța din câmp și ursul cel mare', emoji: '🛖',
     saptamana: 'casa', sursa: 'basm popular (repovestit)',
     idee: 'Casa are camere, și în fiecare facem altceva.',
     text: [
@@ -339,7 +339,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'De ce n-a putut intra ursul în căsuță?', variante: [{ emoji: '🐻', nume: 'era prea mare' }, { emoji: '🔒', nume: 'ușa era încuiată' }], corect: 0 },
-      { intrebare: 'Ce au făcut animalele ca să încapă toți?', variante: [{ emoji: '🏠', nume: 'au construit o casă mai mare' }, { emoji: '🏃', nume: 'au plecat din câmp' }, { emoji: '😴', nume: 'au dormit afară' }], corect: 0 },
+      { intrebare: 'Ce au făcut animalele ca să încapă toți?', variante: [{ emoji: '🏃', nume: 'au plecat din câmp' }, { emoji: '🏠', nume: 'au construit o casă mai mare' }, { emoji: '😴', nume: 'au dormit afară' }], corect: 1 },
     ],
     cartonase: ['🐭 Șoricelul găsește căsuța goală.', '🦊 Vin pe rând broscuța, iepurele, vulpița și lupul.', '🐻 Ursul e prea mare pentru căsuță.', '🔨 Construiesc împreună o casă mai mare.'],
   },
@@ -363,8 +363,8 @@ export const POVESTI = [
       '„Vezi?” a spus mama. „Căutându-l pe Pufulică, ai făcut ordine în toată casa.” Delia a căscat. „Mâine îl las numai pe pernă. Sau îl țin mereu cu ambele mâini.” Și a adormit, cu Pufulică lângă obraz.',
     ],
     intrebari: [
-      { intrebare: 'Unde l-a găsit Delia pe Pufulică?', variante: [{ emoji: '🧺', nume: 'în coșul de rufe' }, { emoji: '🛁', nume: 'în cadă' }, { emoji: '🍳', nume: 'în bucătărie' }], corect: 0 },
-      { intrebare: 'Care e locul lui Pufulică?', variante: [{ emoji: '🛏️', nume: 'pe pernă' }, { emoji: '🧦', nume: 'în dulăpiorul cu pantofi' }], corect: 0 },
+      { intrebare: 'Unde l-a găsit Delia pe Pufulică?', variante: [{ emoji: '🍳', nume: 'în bucătărie' }, { emoji: '🛁', nume: 'în cadă' }, { emoji: '🧺', nume: 'în coșul de rufe' }], corect: 2 },
+      { intrebare: 'Care e locul lui Pufulică?', variante: [{ emoji: '🧦', nume: 'în dulăpiorul cu pantofi' }, { emoji: '🛏️', nume: 'pe pernă' }], corect: 1 },
     ],
     cartonase: ['🛏️ Pufulică nu e pe pernă.', '🍽️ Delia și mama caută în bucătărie.', '🪥 În baie, Delia pune periuța la locul ei.', '🧺 Pufulică e în coșul de rufe!'],
   },
@@ -389,7 +389,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'De ce scriem adresa pe plic?', variante: [{ emoji: '📮', nume: 'ca poștașul să știe unde să-l ducă' }, { emoji: '🎨', nume: 'ca să fie colorat' }], corect: 0 },
-      { intrebare: 'Ce a desenat Remus pentru bunica?', variante: [{ emoji: '🏠', nume: 'casa lor albastră' }, { emoji: '⛰️', nume: 'un munte' }, { emoji: '🚗', nume: 'o mașină' }], corect: 0 },
+      { intrebare: 'Ce a desenat Remus pentru bunica?', variante: [{ emoji: '🚗', nume: 'o mașină' }, { emoji: '⛰️', nume: 'un munte' }, { emoji: '🏠', nume: 'casa lor albastră' }], corect: 2 },
     ],
     cartonase: ['🖍️ Remus desenează casa lor albastră.', '✉️ Mama scrie adresa bunicii pe plic.', '📮 Remus pune plicul în cutia poștală.', '📞 Bunica sună: „Am primit scrisoarea!”'],
   },
@@ -412,7 +412,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Care e casa veveriței?', variante: [{ emoji: '🌳', nume: 'scorbura' }, { emoji: '🐝', nume: 'stupul' }, { emoji: '🪺', nume: 'cuibul' }], corect: 0 },
-      { intrebare: 'Ce animal își poartă casa în spinare?', variante: [{ emoji: '🐌', nume: 'melcul' }, { emoji: '🐿️', nume: 'veverița' }], corect: 0 },
+      { intrebare: 'Ce animal își poartă casa în spinare?', variante: [{ emoji: '🐿️', nume: 'veverița' }, { emoji: '🐌', nume: 'melcul' }], corect: 1 },
     ],
     cartonase: ['🪺 Ruxi și bunicul văd cuibul mierlei.', '🐿️ Veverița iese din scorbură.', '🐝 Privesc de departe stupii albinelor.', '🏡 Ruxi desenează casa bunicilor.'],
   },
@@ -438,8 +438,8 @@ export const POVESTI = [
       '„Legumele colorate ne fac puternici”, a spus bunicul. „Uite cât de puternici am fost azi, toți împreună!” Iar a doua zi, bunicul a pus din nou semințe în grădină. Poate la anul va crește un morcov la fel de mare.',
     ],
     intrebari: [
-      { intrebare: 'Cine i-a ajutat la urmă să scoată ridichea?', variante: [{ emoji: '🐭', nume: 'șoricelul' }, { emoji: '🐘', nume: 'un elefant' }, { emoji: '🚜', nume: 'un tractor' }], corect: 0 },
-      { intrebare: 'Ce a pregătit bunica din legume?', variante: [{ emoji: '🥗', nume: 'o salată colorată' }, { emoji: '🎂', nume: 'un tort' }], corect: 0 },
+      { intrebare: 'Cine i-a ajutat la urmă să scoată ridichea?', variante: [{ emoji: '🚜', nume: 'un tractor' }, { emoji: '🐘', nume: 'un elefant' }, { emoji: '🐭', nume: 'șoricelul' }], corect: 2 },
+      { intrebare: 'Ce a pregătit bunica din legume?', variante: [{ emoji: '🎂', nume: 'un tort' }, { emoji: '🥗', nume: 'o salată colorată' }], corect: 1 },
     ],
     cartonase: ['🌱 Bunicul udă grădina, iar ridichea crește mare.', '👵 Bunicul și bunica trag, dar nu o pot scoate.', '🐭 Vine să ajute și șoricelul.', '🥗 Fac o salată colorată pentru toți.'],
   },
@@ -465,7 +465,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'De ce a obosit Costin repede pe deal?', variante: [{ emoji: '🍽️', nume: 'nu mâncase micul dejun' }, { emoji: '👟', nume: 'avea pantofi noi' }], corect: 0 },
-      { intrebare: 'Ce i-a dat doamna educatoare?', variante: [{ emoji: '🍎', nume: 'un măr' }, { emoji: '🍭', nume: 'o acadea' }, { emoji: '🥤', nume: 'un suc' }], corect: 0 },
+      { intrebare: 'Ce i-a dat doamna educatoare?', variante: [{ emoji: '🥤', nume: 'un suc' }, { emoji: '🍭', nume: 'o acadea' }, { emoji: '🍎', nume: 'un măr' }], corect: 2 },
     ],
     cartonase: ['😴 Costin pleacă de acasă fără micul dejun.', '🍎 Obosește pe deal și mănâncă un măr.', '📝 Face cu mama lista pentru micul dejun.', '⛰️ Cu burta plină, ajunge sus pe deal.'],
   },
@@ -490,7 +490,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Ce a făcut piperul când Simona a pus degetul cu săpun?', variante: [{ emoji: '💨', nume: 'a fugit spre margini' }, { emoji: '🧲', nume: 's-a lipit de deget' }], corect: 0 },
-      { intrebare: 'Când ne spălăm pe mâini cu săpun?', variante: [{ emoji: '🍽️', nume: 'înainte de masă' }, { emoji: '🛏️', nume: 'doar seara, înainte de somn' }, { emoji: '🚫', nume: 'niciodată' }], corect: 0 },
+      { intrebare: 'Când ne spălăm pe mâini cu săpun?', variante: [{ emoji: '🛏️', nume: 'doar seara, înainte de somn' }, { emoji: '🍽️', nume: 'înainte de masă' }, { emoji: '🚫', nume: 'niciodată' }], corect: 1 },
     ],
     cartonase: ['💧 Simona își udă mâinile o clipă și fuge.', '🍽️ Doamna educatoare presară piper în farfurie.', '🧼 Cu săpun, piperul fuge spre margini.', '🎶 Simona se spală cântând tot cântecul.'],
   },
@@ -541,8 +541,8 @@ export const POVESTI = [
       'Primăvara, când a topit soarele zăpada, animalele au ieșit din mănușă și s-au întors fiecare acasă. Pe pragul bunicului au lăsat mănușa cea mare și fularul, împăturite frumos. Iar lângă ele, un mic buchet de ghiocei.',
     ],
     intrebari: [
-      { intrebare: 'Ce a scăpat bunicul în zăpadă?', variante: [{ emoji: '🧤', nume: 'o mănușă' }, { emoji: '🧢', nume: 'o șapcă' }, { emoji: '👢', nume: 'o cizmă' }], corect: 0 },
-      { intrebare: 'De ce au intrat animalele în mănușă?', variante: [{ emoji: '🥶', nume: 'le era frig' }, { emoji: '🍎', nume: 'căutau mâncare' }], corect: 0 },
+      { intrebare: 'Ce a scăpat bunicul în zăpadă?', variante: [{ emoji: '🧢', nume: 'o șapcă' }, { emoji: '🧤', nume: 'o mănușă' }, { emoji: '👢', nume: 'o cizmă' }], corect: 1 },
+      { intrebare: 'De ce au intrat animalele în mănușă?', variante: [{ emoji: '🍎', nume: 'căutau mâncare' }, { emoji: '🥶', nume: 'le era frig' }], corect: 1 },
     ],
     cartonase: ['🧤 Bunicul scapă o mănușă în zăpadă.', '🐭 Animalele intră pe rând în mănușă.', '🐻 Ursul se culcă lângă mănușă.', '🌼 Primăvara, animalele aduc mănușa înapoi.'],
   },
@@ -567,7 +567,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Ce haine se îmbracă primele?', variante: [{ emoji: '🎽', nume: 'cele care stau lângă piele' }, { emoji: '🧥', nume: 'geaca groasă' }], corect: 0 },
-      { intrebare: 'Cum a așezat mama hainele pe covor?', variante: [{ emoji: '🚂', nume: 'ca un tren' }, { emoji: '🏰', nume: 'ca un castel' }, { emoji: '🌸', nume: 'ca o floare' }], corect: 0 },
+      { intrebare: 'Cum a așezat mama hainele pe covor?', variante: [{ emoji: '🏰', nume: 'ca un castel' }, { emoji: '🚂', nume: 'ca un tren' }, { emoji: '🌸', nume: 'ca o floare' }], corect: 1 },
     ],
     cartonase: ['🧥 Sergiu îmbracă întâi geaca groasă.', '😵 Se încurcă în pulover.', '🚂 Mama face un tren din haine.', '🛷 Îmbrăcat în ordine, se dă cu sania.'],
   },
@@ -591,8 +591,8 @@ export const POVESTI = [
       'La următoarea zi a spălatului, Fănel a făcut perechile din nou. De data asta, nicio șosetă nu a rămas singură. Iar broscuțele verzi au stat pe uscător una lângă alta, ca două prietene care se regăsesc.',
     ],
     intrebari: [
-      { intrebare: 'Unde a găsit Fănel șoseta cu broscuțe?', variante: [{ emoji: '🛏️', nume: 'sub pernă' }, { emoji: '🧺', nume: 'în coșul de rufe' }, { emoji: '🚿', nume: 'în baie' }], corect: 0 },
-      { intrebare: 'Unde merg hainele murdare?', variante: [{ emoji: '🧺', nume: 'în coșul de rufe' }, { emoji: '🪟', nume: 'pe pervaz' }], corect: 0 },
+      { intrebare: 'Unde a găsit Fănel șoseta cu broscuțe?', variante: [{ emoji: '🚿', nume: 'în baie' }, { emoji: '🧺', nume: 'în coșul de rufe' }, { emoji: '🛏️', nume: 'sub pernă' }], corect: 2 },
+      { intrebare: 'Unde merg hainele murdare?', variante: [{ emoji: '🪟', nume: 'pe pervaz' }, { emoji: '🧺', nume: 'în coșul de rufe' }], corect: 1 },
     ],
     cartonase: ['👕 Fănel își aruncă hainele prin cameră.', '🧺 Adună cu tata rufele în coș.', '🧦 La perechi, rămâne o șosetă singură.', '🐸 Găsește șoseta cu broscuțe sub pernă.'],
   },
@@ -616,8 +616,8 @@ export const POVESTI = [
       'Când a venit iarna, Grigoraș a mers iar la bunica. Era ger, iar el purta fularul de lână. A fugit în ocol. Creța avea din nou o haină groasă și cârlionțată. „Creța, uite! Acum avem amândoi haine de lână!” Creța a behăit: bee! Și i-a mirosit fularul, de parcă l-ar fi recunoscut.',
     ],
     intrebari: [
-      { intrebare: 'Din ce s-a făcut fularul lui Grigoraș?', variante: [{ emoji: '🐑', nume: 'din lâna Creței' }, { emoji: '🌿', nume: 'din iarbă' }, { emoji: '📄', nume: 'din hârtie' }], corect: 0 },
-      { intrebare: 'De ce a fost tunsă Creța primăvara?', variante: [{ emoji: '☀️', nume: 'ca să nu-i fie prea cald vara' }, { emoji: '🎀', nume: 'ca să fie frumoasă' }], corect: 0 },
+      { intrebare: 'Din ce s-a făcut fularul lui Grigoraș?', variante: [{ emoji: '🌿', nume: 'din iarbă' }, { emoji: '🐑', nume: 'din lâna Creței' }, { emoji: '📄', nume: 'din hârtie' }], corect: 1 },
+      { intrebare: 'De ce a fost tunsă Creța primăvara?', variante: [{ emoji: '🎀', nume: 'ca să fie frumoasă' }, { emoji: '☀️', nume: 'ca să nu-i fie prea cald vara' }], corect: 1 },
     ],
     cartonase: ['🐑 Iarna, Creța are lâna groasă.', '✂️ Primăvara, bunica o tunde.', '🧶 Bunica toarce lâna și face ghemuri.', '🧣 Grigoraș poartă fularul de lână.'],
   },
@@ -644,7 +644,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Cum a învățat Raluca să sară coarda?', variante: [{ emoji: '🔁', nume: 'a exersat puțin în fiecare zi' }, { emoji: '😴', nume: 'a dormit mult' }], corect: 0 },
-      { intrebare: 'Ce a desenat Raluca pe carton?', variante: [{ emoji: '🪜', nume: 'o scară cu numere' }, { emoji: '🌞', nume: 'un soare' }, { emoji: '🏠', nume: 'o casă' }], corect: 0 },
+      { intrebare: 'Ce a desenat Raluca pe carton?', variante: [{ emoji: '🌞', nume: 'un soare' }, { emoji: '🪜', nume: 'o scară cu numere' }, { emoji: '🏠', nume: 'o casă' }], corect: 1 },
     ],
     cartonase: ['😣 Coarda se încurcă în picioarele Ralucăi.', '🧩 Mama împarte săritura în bucăți.', '🪜 Raluca colorează scara cu numere.', '🎉 Raluca sare de zece ori în curte!'],
   },
@@ -694,7 +694,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Ce îl ajută pe Liviu să crească?', variante: [{ emoji: '🥕', nume: 'hrana, somnul și mișcarea' }, { emoji: '📺', nume: 'desenele animate' }], corect: 0 },
-      { intrebare: 'Unde a tras mama linia cu înălțimea lui Liviu?', variante: [{ emoji: '🚪', nume: 'pe tocul ușii' }, { emoji: '🪟', nume: 'pe fereastră' }, { emoji: '🛏️', nume: 'pe pat' }], corect: 0 },
+      { intrebare: 'Unde a tras mama linia cu înălțimea lui Liviu?', variante: [{ emoji: '🛏️', nume: 'pe pat' }, { emoji: '🪟', nume: 'pe fereastră' }, { emoji: '🚪', nume: 'pe tocul ușii' }], corect: 2 },
     ],
     cartonase: ['🌱 Liviu pune sămânța într-un ghiveci.', '📏 Mama îl măsoară la tocul ușii.', '🌻 Floarea crește mai înaltă decât Liviu.', '✏️ Linia nouă e mai sus: Liviu a crescut!'],
   },
@@ -719,7 +719,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Ce l-a învățat Cezar pe Dănuț?', variante: [{ emoji: '👏', nume: 'să bată din palme' }, { emoji: '🚲', nume: 'să meargă pe bicicletă' }], corect: 0 },
-      { intrebare: 'Cine a fost cândva bebeluș?', variante: [{ emoji: '🧑‍🤝‍🧑', nume: 'toți oamenii' }, { emoji: '👶', nume: 'doar Dănuț' }, { emoji: '🧒', nume: 'doar copiii mici' }], corect: 0 },
+      { intrebare: 'Cine a fost cândva bebeluș?', variante: [{ emoji: '👶', nume: 'doar Dănuț' }, { emoji: '🧑‍🤝‍🧑', nume: 'toți oamenii' }, { emoji: '🧒', nume: 'doar copiii mici' }], corect: 1 },
     ],
     cartonase: ['👶 Mătușa vine cu bebelușul Dănuț.', '🦒 Dănuț mușcă girafa de cauciuc.', '👩 Mama: „Și tu ai fost bebeluș.”', '👏 Cezar îl învață să bată din palme.'],
   },
@@ -771,7 +771,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Unde era soarele când curtea s-a întunecat?', variante: [{ emoji: '☁️', nume: 'în spatele unui nor' }, { emoji: '🛌', nume: 'se dusese la culcare' }], corect: 0 },
-      { intrebare: 'Cu ce i-a arătat bunica cum ascunde norul soarele?', variante: [{ emoji: '🔦', nume: 'cu o lanternă și un batic' }, { emoji: '🍎', nume: 'cu un măr' }, { emoji: '📖', nume: 'cu o carte' }], corect: 0 },
+      { intrebare: 'Cu ce i-a arătat bunica cum ascunde norul soarele?', variante: [{ emoji: '📖', nume: 'cu o carte' }, { emoji: '🍎', nume: 'cu un măr' }, { emoji: '🔦', nume: 'cu o lanternă și un batic' }], corect: 2 },
     ],
     cartonase: ['🌤️ Camelia udă florile la soare.', '☁️ Un nor mare ascunde soarele.', '🔦 Bunica îi arată lanterna și baticul.', '🙈 Camelia se joacă de-a cucu-bau cu soarele.'],
   },
@@ -796,7 +796,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Ce face linia roșie a termometrului când se încălzește?', variante: [{ emoji: '⬆️', nume: 'urcă' }, { emoji: '⬇️', nume: 'coboară' }], corect: 0 },
-      { intrebare: 'Ce a desenat Luminița în jurnalul vremii?', variante: [{ emoji: '🌡️', nume: 'termometrul, cerul și hainele' }, { emoji: '🐶', nume: 'un cățel' }, { emoji: '🚗', nume: 'mașini' }], corect: 0 },
+      { intrebare: 'Ce a desenat Luminița în jurnalul vremii?', variante: [{ emoji: '🐶', nume: 'un cățel' }, { emoji: '🌡️', nume: 'termometrul, cerul și hainele' }, { emoji: '🚗', nume: 'mașini' }], corect: 1 },
     ],
     cartonase: ['🌞 E soare, dar linia roșie e jos.', '🥶 Luminița scoate mâna: e frig!', '🗓️ Desenează în fiecare zi jurnalul vremii.', '🌡️ Vineri, linia roșie urcă sus: e cald!'],
   },
@@ -848,7 +848,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'De ce a ieșit supa atât de bună?', variante: [{ emoji: '🤝', nume: 'fiecare a pus ceva în ea' }, { emoji: '🪨', nume: 'piatra era fermecată' }], corect: 0 },
-      { intrebare: 'Ce a adus Măriuca prima?', variante: [{ emoji: '🥕', nume: 'doi morcovi' }, { emoji: '🧅', nume: 'o ceapă' }, { emoji: '🥧', nume: 'o plăcintă' }], corect: 0 },
+      { intrebare: 'Ce a adus Măriuca prima?', variante: [{ emoji: '🥧', nume: 'o plăcintă' }, { emoji: '🧅', nume: 'o ceapă' }, { emoji: '🥕', nume: 'doi morcovi' }], corect: 2 },
     ],
     cartonase: ['🪨 Drumețul pune o piatră în oala cu apă.', '🥕 Măriuca aduce doi morcovi.', '🧅 Tot satul aduce câte ceva.', '🎻 Mănâncă împreună și joacă hora.'],
   },
@@ -873,7 +873,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'De ce a desenat Mitruț invitațiile?', variante: [{ emoji: '🖍️', nume: 'prietenii lui nu știau încă să citească' }, { emoji: '🎨', nume: 'nu avea hârtie' }], corect: 0 },
-      { intrebare: 'Ce a adus Teo la petrecere, deși nu trebuia?', variante: [{ emoji: '🕶️', nume: 'ochelari de soare' }, { emoji: '☂️', nume: 'o umbrelă' }, { emoji: '🧣', nume: 'un fular' }], corect: 0 },
+      { intrebare: 'Ce a adus Teo la petrecere, deși nu trebuia?', variante: [{ emoji: '☂️', nume: 'o umbrelă' }, { emoji: '🕶️', nume: 'ochelari de soare' }, { emoji: '🧣', nume: 'un fular' }], corect: 1 },
     ],
     cartonase: ['🎂 Mitruț desenează un tort pe invitații.', '🏫 Desenează grădinița tăiată: o zi liberă.', '🕶️ Teo vine cu ochelari de soare.', '🚂 Fac un tren prin toată casa.'],
   },
@@ -897,8 +897,8 @@ export const POVESTI = [
       'Iar peste câteva săptămâni, din cojile îngropate sub tufa de măceș, a ieșit un pământ negru, bun. Dințișor a plantat acolo o sămânță de floare. Și, primăvara, la petrecerea următoare, floarea era înflorită.',
     ],
     intrebari: [
-      { intrebare: 'În ce cutie a pus Lucica hârtia și cartonul?', variante: [{ emoji: '🟦', nume: 'în cea albastră' }, { emoji: '🟨', nume: 'în cea galbenă' }, { emoji: '🟩', nume: 'în cea verde' }], corect: 0 },
-      { intrebare: 'Ce au făcut cu ghirlandele?', variante: [{ emoji: '📦', nume: 'le-au păstrat pentru altă petrecere' }, { emoji: '🗑️', nume: 'le-au aruncat în râu' }], corect: 0 },
+      { intrebare: 'În ce cutie a pus Lucica hârtia și cartonul?', variante: [{ emoji: '🟩', nume: 'în cea verde' }, { emoji: '🟨', nume: 'în cea galbenă' }, { emoji: '🟦', nume: 'în cea albastră' }], corect: 2 },
+      { intrebare: 'Ce au făcut cu ghirlandele?', variante: [{ emoji: '🗑️', nume: 'le-au aruncat în râu' }, { emoji: '📦', nume: 'le-au păstrat pentru altă petrecere' }], corect: 1 },
     ],
     cartonase: ['🎈 Dințișor face o petrecere pe mal.', '😟 După petrecere, malul e plin de gunoaie.', '📦 Sortează totul în patru cutii colorate.', '🌸 Din coji iese pământ bun pentru o floare.'],
   },
@@ -923,7 +923,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Ce face o gazdă bună?', variante: [{ emoji: '🤗', nume: 'are grijă ca toți să se simtă bine' }, { emoji: '🏆', nume: 'câștigă toate jocurile' }], corect: 0 },
-      { intrebare: 'Ce i-a dat Alexia lui Ilie, care nu voia să cânte?', variante: [{ emoji: '🥁', nume: 'o tobiță' }, { emoji: '🎈', nume: 'un balon' }, { emoji: '📕', nume: 'o carte' }], corect: 0 },
+      { intrebare: 'Ce i-a dat Alexia lui Ilie, care nu voia să cânte?', variante: [{ emoji: '📕', nume: 'o carte' }, { emoji: '🎈', nume: 'un balon' }, { emoji: '🥁', nume: 'o tobiță' }], corect: 2 },
     ],
     cartonase: ['📝 Alexia face planul petrecerii cu mama.', '🚪 O primește pe Matilda: „Bun venit!”', '🛋️ Construiesc un castel din perne.', '🥁 Ilie bate tobița, iar ceilalți dansează.'],
   },
@@ -949,7 +949,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Cum se întoarce corect o pagină?', variante: [{ emoji: '🦋', nume: 'încet, de colț, ca o aripă' }, { emoji: '💨', nume: 'repede, cu toată mâna' }], corect: 0 },
-      { intrebare: 'Cine a reparat cartea împreună cu Dorel?', variante: [{ emoji: '📚', nume: 'doamna Silvia, bibliotecara' }, { emoji: '👨‍🍳', nume: 'bucătarul' }, { emoji: '🧑‍🌾', nume: 'grădinarul' }], corect: 0 },
+      { intrebare: 'Cine a reparat cartea împreună cu Dorel?', variante: [{ emoji: '👨‍🍳', nume: 'bucătarul' }, { emoji: '📚', nume: 'doamna Silvia, bibliotecara' }, { emoji: '🧑‍🌾', nume: 'grădinarul' }], corect: 1 },
     ],
     cartonase: ['💨 Dorel întoarce paginile repede.', '😢 O pagină se rupe.', '🩹 Doamna Silvia repară cartea cu Dorel.', '🦋 Dorel întoarce paginile ca o aripă.'],
   },
@@ -1000,7 +1000,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Ce a simțit Martinel când iepurașul s-a pierdut?', variante: [{ emoji: '😟', nume: 'frică și tristețe' }, { emoji: '😂', nume: 'i-a venit să râdă' }], corect: 0 },
-      { intrebare: 'Ce poate face Martinel după sfârșitul poveștii?', variante: [{ emoji: '💭', nume: 'să-și închipuie ce urmează' }, { emoji: '🗑️', nume: 'să arunce cartea' }, { emoji: '📺', nume: 'să se uite la televizor' }], corect: 0 },
+      { intrebare: 'Ce poate face Martinel după sfârșitul poveștii?', variante: [{ emoji: '📺', nume: 'să se uite la televizor' }, { emoji: '🗑️', nume: 'să arunce cartea' }, { emoji: '💭', nume: 'să-și închipuie ce urmează' }], corect: 2 },
     ],
     cartonase: ['📖 Mama îi citește lui Martinel o poveste.', '😟 Iepurașul s-a pierdut. Lui Martinel îi e frică.', '😠 Martinel nu vrea să se termine povestea.', '💭 Își închipuie ce face iepurașul mâine.'],
   },
@@ -1025,7 +1025,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Ce era în cufărul bunicii?', variante: [{ emoji: '🎩', nume: 'lucruri vechi din care inventau povești' }, { emoji: '👕', nume: 'haine de iarnă' }], corect: 0 },
-      { intrebare: 'Cine era personajul poveștii inventate?', variante: [{ emoji: '🦔', nume: 'ariciul Țepușel' }, { emoji: '🐌', nume: 'un melc' }, { emoji: '🦚', nume: 'un păun' }], corect: 0 },
+      { intrebare: 'Cine era personajul poveștii inventate?', variante: [{ emoji: '🐌', nume: 'un melc' }, { emoji: '🦔', nume: 'ariciul Țepușel' }, { emoji: '🦚', nume: 'un păun' }], corect: 1 },
     ],
     cartonase: ['🧳 Bunica deschide cufărul din pod.', '👒 Sabina alege pălăria, cheia și clopoțelul.', '🔑 Ariciul Țepușel caută ușa potrivită.', '🍓 Ușița duce într-o grădină secretă.'],
   },
@@ -1056,29 +1056,27 @@ export const POVESTI = [
     cartonase: ['🥁 Chiț bate toba foarte tare.', '🐦 Puii de pițigoi nu pot dormi.', '🦗 Greierul îi arată cântecul încet.', '😴 Chiț cântă încet, iar puii adorm.'],
   },
   {
-    id: 'p4s4-orchestra-din-bucatarie', varsta: 4, titlu: 'Orchestra din bucătărie', emoji: '🥄',
+    id: 'p4s4-trei-cosuri-pentru-instrumente', varsta: 4, titlu: 'Trei coșuri pentru instrumente', emoji: '🧺',
     saptamana: 'muzica',
     idee: 'La instrumente batem, suflăm sau ciupim corzile.',
     text: [
-      'Într-o după-amiază ploioasă, Florin se plictisea. Toate jucăriile i se păreau la fel. Tata, care spăla vasele, s-a întors spre el cu o lingură de lemn în mână. „Florin, vrei să facem o orchestră?” „Avem instrumente?” „Încă nu. Dar le facem chiar acum. Din bucătărie!”',
-      'Florin s-a uitat în jur. „Din bucătărie?” „Sigur”, a spus tata. „Orice instrument scoate sunete în unul din trei feluri. Ori îl batem, ori suflăm în el, ori îi ciupim corzile. Hai să căutăm câte unul din fiecare.”',
-      'Întâi, instrumentele la care batem. Tata a scos din dulap trei oale: una mare, una mijlocie și una mică. Le-a întors cu fundul în sus pe covor. I-a dat lui Florin două linguri de lemn. Florin a bătut în oala mare. BONG! A bătut în cea mijlocie. BANG! A bătut în cea mică. BING!',
-      '„Fiecare sună altfel!” a strigat Florin. „Oala mare are vocea groasă, cea mică are vocea subțire.” „Exact”, a spus tata. „Acum ai o tobă cu trei voci. Ca toboșarii adevărați.”',
-      'Apoi au mai făcut un instrument la care se bate: au pus orez într-o cutie de plastic cu capac și au închis-o bine. Florin a scuturat-o. Șș-șș-șș! Suna ca ploaia de afară. „Asta e un fel de maracas”, a spus tata. „Și tot o batem, doar că o scuturăm.”',
-      'Apoi, instrumentele în care suflăm. Tata a luat o sticlă goală de plastic și a umplut-o cu apă până la jumătate. A pus buzele lângă gura sticlei și a suflat ușor, pe deasupra. Huuu! Un sunet ca de vapor. Florin a făcut ochii mari. „Și eu!”',
-      'Florin a încercat. Prima dată, n-a ieșit nimic. A doua oară, doar un fâs. A treia oară, a suflat mai ușor, pe margine, și... Huuu! „Am reușit!” Apoi tata a mai umplut două sticle: una cu mai multă apă, una cu mai puțină. Fiecare sticlă cânta altă notă. Huu, hii, hoo!',
-      'Și la sfârșit, instrumentele cu corzi, pe care le ciupim. Tata a luat o cutie goală de pantofi, fără capac, și a întins peste ea patru elastice de grosimi diferite. „Ciupește-le cu degetul”, a spus el. Florin a ciupit elasticul gros. Boing. A ciupit pe cel subțire. Ping! „E o chitară!” a râs Florin.',
-      'Acum aveau o orchestră întreagă: toba cu trei oale, maracasul cu orez, sticlele care cântau și chitara din cutie. Florin a pus toate instrumentele în rând pe covor. „Eu sunt dirijorul!” a anunțat el și a luat un bețișor de lemn.',
-      'Tocmai atunci a venit mama de la serviciu. A deschis ușa și s-a oprit. „Ce e zgomotul ăsta frumos?” „Bun venit la concertul orchestrei din bucătărie!” a spus Florin cu o plecăciune. „Te rog, ia loc.”',
-      'Mama s-a așezat pe canapea. Florin a ridicat bețișorul. Tata a început cu chitara: boing, ping, boing. Florin a bătut în oale: BONG, BANG, BING. Apoi a scuturat maracasul: șș-șș. La final, au suflat amândoi în sticle: huuu, hiii! Mama a aplaudat cât a putut de tare.',
-      '„Vreau și eu să cânt”, a spus mama. Florin i-a dat maracasul. Și au cântat toți trei, până când ploaia de afară s-a oprit, de parcă ar fi ascultat și ea.',
-      'Seara, Florin a pus instrumentele într-o cutie mare, pe care a scris tata: „Orchestra noastră”. „Mâine facem și un fluier?” a întrebat Florin. „Mâine facem și un fluier”, a promis tata.',
+      'După ora de muzică, în grupa lui Sevastian, toate instrumentele ajunseseră în lada cea mare de lemn, claie peste grămadă. Tobița stătea peste chitara mică, fluierul se rătăcise printre clopoței, iar triunghiul se agățase de o tamburină.',
+      '„Așa nu mai găsim nimic”, a spus doamna educatoare. A pus pe covor trei coșuri. Pe primul a lipit desenul unei mâini care bate. Pe al doilea, desenul unei guri care suflă. Pe al treilea, un deget care ciupește o coardă. „Fiecare instrument scoate sunete într-unul din trei feluri: îl batem, suflăm în el sau îi ciupim corzile. Voi îmi spuneți în ce coș merge fiecare.”',
+      'Medeea a scos tobița și a bătut cu palma: bum, bum! „La coșul cu mâna! Toba o batem.” Sevastian a luat triunghiul și bețișorul lui de metal. Ting! „Și triunghiul îl batem!” Apoi tamburina: cling, cling, cling! Și ea a mers la coșul cu mâna.',
+      'A venit rândul fluierului. Sevastian a suflat în el. Fiuuu! „La coșul cu gura!” După el a mers și muzicuța, în care Medeea a suflat până a cântat ca un tren mic: tu-tuu, ti-tii!',
+      'Chitara mică avea patru corzi. Medeea a ciupit una cu degetul. Ding! A ciupit alta. Dang! „Asta merge la coșul cu degetul!” Sevastian a mai găsit o harfă mică de jucărie, cu corzi colorate. Plin, plon, plin! Tot la coșul cu degetul.',
+      'Lada era aproape goală. Pe fund mai rămăsese un singur lucru: un șir de tuburi de lemn, lipite unul lângă altul, de la cel mai lung la cel mai scurt. „Ce-i asta?” a întrebat Sevastian. Nimeni din grupă nu mai văzuse așa ceva.',
+      '„Hai să-l încercăm, cum am făcut cu toate”, a propus Medeea. Sevastian a bătut ușor în tuburi cu bețișorul de la triunghi. Toc, toc. Se auzea doar lemnul. „Nu sună a muzică. Nu e pentru coșul cu mâna.” A căutat corzi. Nu avea nicio coardă. „Nici pentru coșul cu degetul.”',
+      'Atunci Medeea a pus buzele lângă tubul cel mai lung și a suflat, pe deasupra. Nu s-a întâmplat nimic. A mai încercat o dată, mai încet. Fiuuu! Un sunet moale, ca vântul printre brazi. Toată grupa a tăcut. „Pentru coșul cu gura!” au strigat copiii.',
+      'Doamna educatoare a zâmbit. „Acesta e un nai. E un instrument vechi, pe care îl cântau ciobanii la noi, la munte. Fiecare tub cântă altă notă: cel lung are vocea groasă, cel scurt are vocea subțire.” A luat naiul și a cântat un cântec scurt și vesel, iar copiii au bătut ritmul din palme.',
+      'Acum fiecare instrument era la locul lui. „Și dacă mâine se amestecă iar?” a întrebat Sevastian. „Atunci le sortăm iar”, a râs Medeea. „Acum știm cum: îl încerci și asculți.”',
+      'La sfârșit, grupa a făcut un concert pe coșuri. Întâi au cântat instrumentele la care se bate: bum, ting, cling! Apoi cele în care se suflă: fiuuu, tu-tuu! Apoi cele cu corzi: ding, dang, plin! Iar la final, toate deodată, cu naiul doamnei educatoare deasupra tuturor, ca o pasăre.',
     ],
     intrebari: [
-      { intrebare: 'Ce instrument au făcut din cutia de pantofi și elastice?', variante: [{ emoji: '🎸', nume: 'o chitară' }, { emoji: '🥁', nume: 'o tobă' }, { emoji: '🎺', nume: 'o trompetă' }], corect: 0 },
-      { intrebare: 'Cum cântau sticlele cu apă?', variante: [{ emoji: '🌬️', nume: 'suflau în ele' }, { emoji: '🥄', nume: 'băteau în ele cu lingura' }], corect: 0 },
+      { intrebare: 'În ce coș a mers naiul?', variante: [{ emoji: '✋', nume: 'la coșul cu mâna' }, { emoji: '👄', nume: 'la coșul cu gura' }, { emoji: '☝️', nume: 'la coșul cu degetul' }], corect: 1 },
+      { intrebare: 'Cum cântă chitara mică?', variante: [{ emoji: '🌬️', nume: 'suflăm în ea' }, { emoji: '🎸', nume: 'îi ciupim corzile' }], corect: 1 },
     ],
-    cartonase: ['🥄 Florin bate în oale cu lingura de lemn.', '💧 Suflă în sticle cu apă: huuu!', '🎸 Ciupește elasticele de pe cutie.', '👏 Cântă pentru mama, care aplaudă.'],
+    cartonase: ['🧺 Instrumentele sunt amestecate în ladă.', '🥁 Medeea bate în tobiță: bum, bum!', '🎵 Medeea suflă în nai: fiuuu!', '🎶 Grupa cântă pe rând, coș cu coș.'],
   },
   {
     id: 'p4s4-rares-asculta-ritmul', varsta: 4, titlu: 'Rareș ascultă ritmul', emoji: '👂',
@@ -1101,7 +1099,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Ce e un ritm?', variante: [{ emoji: '🔁', nume: 'o bătaie care se repetă' }, { emoji: '🌈', nume: 'o culoare' }], corect: 0 },
-      { intrebare: 'Ce ritm a simțit Rareș cu mâna pe piept?', variante: [{ emoji: '❤️', nume: 'bătăile inimii' }, { emoji: '🚋', nume: 'tramvaiul' }, { emoji: '🐦', nume: 'ciocănitorul' }], corect: 0 },
+      { intrebare: 'Ce ritm a simțit Rareș cu mâna pe piept?', variante: [{ emoji: '🚋', nume: 'tramvaiul' }, { emoji: '❤️', nume: 'bătăile inimii' }, { emoji: '🐦', nume: 'ciocănitorul' }], corect: 1 },
     ],
     cartonase: ['👣 Pașii lui Rareș fac un ritm: tap, tap.', '🐦 Ciocănitorul bate: toc-toc-toc.', '🚋 Tramvaiul face: ta-dam, ta-dam.', '❤️ Rareș își simte inima: bum-bum.'],
   },
@@ -1132,7 +1130,7 @@ export const POVESTI = [
   },
   // ───────────── 🎨 culorile ─────────────
   {
-    id: 'p4s4-trei-picaturi-de-culoare', varsta: 4, titlu: 'Trei picături de culoare', emoji: '🖌️',
+    id: 'p4s4-trei-picaturi-de-culoare', varsta: 4, titlu: 'Cearta celor trei culori', emoji: '🖌️',
     saptamana: 'culorile',
     idee: 'Roșu, galben și albastru sunt culorile primare.',
     text: [
@@ -1151,8 +1149,8 @@ export const POVESTI = [
       'De atunci, cele trei picături stau una lângă alta în cutie, prietene bune. Și ori de câte ori Mălina are nevoie de o culoare care lipsește, le cheamă pe ele. Roșiorul, Gălbenușa și Albăstrel se amestecă, se învârt și fac o culoare nouă, de fiecare dată.',
     ],
     intrebari: [
-      { intrebare: 'Ce culoare iese din galben și albastru?', variante: [{ emoji: '🟩', nume: 'verde' }, { emoji: '🟧', nume: 'portocaliu' }, { emoji: '🟪', nume: 'mov' }], corect: 0 },
-      { intrebare: 'Care sunt culorile primare?', variante: [{ emoji: '🎨', nume: 'roșu, galben și albastru' }, { emoji: '🖤', nume: 'negru și alb' }], corect: 0 },
+      { intrebare: 'Ce culoare iese din galben și albastru?', variante: [{ emoji: '🟧', nume: 'portocaliu' }, { emoji: '🟩', nume: 'verde' }, { emoji: '🟪', nume: 'mov' }], corect: 1 },
+      { intrebare: 'Care sunt culorile primare?', variante: [{ emoji: '🖤', nume: 'negru și alb' }, { emoji: '🎨', nume: 'roșu, galben și albastru' }], corect: 1 },
     ],
     cartonase: ['😤 Cele trei picături se ceartă.', '🖌️ Pensula: „Sunteți culorile primare.”', '🍊 Roșu și galben fac portocaliu.', '🖼️ Mălina pictează un tablou cu șase culori.'],
   },
@@ -1177,7 +1175,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'Câte feluri de verde a găsit Ilarie?', variante: [{ emoji: '9️⃣', nume: 'nouă' }, { emoji: '1️⃣', nume: 'unul singur' }], corect: 0 },
-      { intrebare: 'Ce verde era cel mai închis?', variante: [{ emoji: '🌲', nume: 'verdele de brad' }, { emoji: '🍋', nume: 'verdele-limonadă de fag' }, { emoji: '🌿', nume: 'verdele de mentă' }], corect: 0 },
+      { intrebare: 'Ce verde era cel mai închis?', variante: [{ emoji: '🍋', nume: 'verdele-limonadă de fag' }, { emoji: '🌲', nume: 'verdele de brad' }, { emoji: '🌿', nume: 'verdele de mentă' }], corect: 1 },
     ],
     cartonase: ['🖍️ Ilarie are un singur creion verde.', '🌲 În pădure, bradul are un verde închis.', '🍀 Mușchiul are un verde de catifea.', '🎨 Acasă, Ilarie pictează pădurea cu multe nuanțe de verde.'],
   },
@@ -1227,7 +1225,7 @@ export const POVESTI = [
     ],
     intrebari: [
       { intrebare: 'De ce era greu de văzut lăcusta?', variante: [{ emoji: '🟩', nume: 'era verde ca iarba' }, { emoji: '🌑', nume: 'era noapte' }], corect: 0 },
-      { intrebare: 'Ce animal nu se ascunde, ci se vede de departe?', variante: [{ emoji: '🐞', nume: 'buburuza roșie' }, { emoji: '🦎', nume: 'șopârla cenușie' }, { emoji: '🕷️', nume: 'păianjenul alb' }], corect: 0 },
+      { intrebare: 'Ce animal nu se ascunde, ci se vede de departe?', variante: [{ emoji: '🕷️', nume: 'păianjenul alb' }, { emoji: '🦎', nume: 'șopârla cenușie' }, { emoji: '🐞', nume: 'buburuza roșie' }], corect: 2 },
     ],
     cartonase: ['🦗 Viorica găsește lăcusta verde în iarbă.', '🦋 Pe scoarță stă un fluture maro.', '🐞 Buburuza roșie se vede de departe.', '🖼️ Viorica pictează grădina și ascunde animalele.'],
   },

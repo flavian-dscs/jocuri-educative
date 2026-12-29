@@ -513,7 +513,7 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
 - [x] **Răspunsurile lui Flavian la întrebările celor 10 propuneri (29.12.2026, al doilea rând)**:
   - G1: cartonașe și pentru cele 64 de povești din săptămânile 1–13: **„DA”** (de făcut, v139). Mai multe povești în
     săptămânile 14–36: **„MAI MULTE, cel puțin 5 ca să avem conținut”**: luat ca cel puțin 5 pe vârstă (3 ani și 4 ani) în
-    fiecare săptămână 14–36, adică 4 noi pe vârstă pe săptămână (184 de povești; de făcut, v139).
+    fiecare săptămână 14–36, adică 4 noi pe vârstă pe săptămână (184 de povești; făcut, v139: vezi G1).
   - Ș1: formatele noi rămân ~40%: **„Da, hai să testăm să vedem cum este”**; bonusul de +1 la Spânzurătoare: **„Da”**.
     Ordonarea propozițiilor (doar ordinea din bancă e bună): „Nu înțeleg întrebarea”, lămurit în chat, apoi: **„Da, dar și
     propoziții mai complexe, tot așa cu literă mare la primul cuvânt și punct la ultimul, ca să fie mai ușor”**. Făcut (v139):
@@ -611,8 +611,41 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
   miercuri, vineri prima). Jocul grupei: sus „⭐ Povestea zilei”, dedesubt celelalte, pe vârste, doar cu titlul. Programul:
   poveștile pe vârste, cu ziua lor (🎲). Acasă: săptămâna aleasă sus (⭐ povestea zilei), celelalte săptămâni strânse.
   Părintele: numărul pe vârste și câte un titlu. Testele nu mai cer un număr fix de povești pe săptămână.
-- [ ] Seriile 4 și 5 (câte 4 povești în plus pe vârstă în săptămânile 14–36) se leagă în `povesti-toate.mjs` (`sufix`/`serie`)
-  când sunt gata; consumatorii le iau deja.
+- [x] **Mai multe povești în săptămânile 14–36** (Flavian, 29.12.2026: **„MAI MULTE, cel puțin 5 ca să avem conținut”**): 184 de
+  povești noi, câte 4 pe vârstă pe săptămână: seria 4 (săptămânile 14–25: `povesti-3-ani-4.mjs`, `povesti-4-ani-4.mjs`, 48 + 48)
+  și seria 5 (26–36: `povesti-3-ani-5.mjs`, `povesti-4-ani-5.mjs`, 44 + 44). Acum fiecare săptămână 14–36 are **5 povești pe
+  vârstă, câte una pe zi** (luni povestea din seria 3, marți–vineri cele noi); în total 294 de povești (147 la 3 ani, 147 la
+  4 ani; 2–3 pe vârstă în săptămânile 1–13). 3 ani: 250–330 de cuvinte și 3 cartonașe; 4 ani: 450–560 de cuvinte și 4 cartonașe.
+- [x] Legate în `povesti-toate.mjs`: o săptămână 14–25 încarcă seriile 3 și 4, una 26–36 seriile 3 și 5 (`seriile`), doar
+  fișierele ei; „📚 Împreună” încarcă doar poveștile vârstei copilului (`toate(varsta)`). Portalul grădiniței nu crește la
+  prima încărcare (`test/produse-gradinita.test.js`).
+- [x] Dubluri scoase: fiecare basm popular o singură dată pe vârstă. Căsuța animalelor și napul / ridichea rămân în seria 4
+  (3 ani: `p3s4-casuta-din-camp`, `p3s4-napul-cel-mare`; 4 ani: `p4s4-casuta-din-camp`, `p4s4-ridichea-cea-mare`). În locul
+  celor din seria 5, povești originale noi, pe aceeași idee: `p3s5-casuta-din-perne` („Căsuța din perne”, construcții),
+  `p3s5-rosiile-lui-tanti-gheorghita` (oameni care muncesc), `p4s5-adapostul-de-sub-stejar` (construcții, cu Bobo, Codiță și
+  Spinel din seria 5), `p4s5-claca-din-livada` („Clacă în livada lui moș Zamfir”, oameni care muncesc). Titluri diferite la
+  4 ani: „Căsuța din câmp și ursul cel mare”, „Cearta celor trei culori”; „Orchestra din bucătărie” de 4 ani era aceeași
+  întâmplare ca cea de 3 ani, așa că a fost rescrisă: `p4s4-trei-cosuri-pentru-instrumente` (grupa sortează instrumentele
+  în trei coșuri și descoperă naiul). Niciun titlu nu se repetă în toate poveștile.
+- [x] În seria 4 de 4 ani, răspunsul bun era pe primul loc la 98% din întrebări (acasă variantele nu se amestecă): mutat pe
+  poziții diferite. O imagine dublă în săptămâna hainelor (3 ani) schimbată. Testele seriilor 4 și 5 sunt acum în
+  `test/continut-mici.test.js` (G1), o singură dată: numărul pe săptămână, forma, cartonașele, cuvintele interzise, titluri
+  și id-uri unice în toate seriile, câte 5 pe vârstă cu imagini diferite, fiecare basm o dată pe vârstă, ordinea pe zile.
+- [ ] **De verificat de o educatoare** (seriile 4 și 5), mai ales poveștile semnalate la scriere:
+  - 3 ani: `p3s4-fiecare-are-o-casa`, `p3s4-albisoara-si-fratiorul`, `p3s4-mielusul-flocos-si-tunetul`, `p3s4-fluierasul-pierdut`,
+    `p3s4-iepurasul-fuguta-are-sete`, `p3s4-catelusa-pufita-si-furia`; scenele de siguranță din seria 5:
+    `p3s5-purcelusul-guita-si-mingea`, `p3s5-malina-si-aripioarele-portocalii`, `p3s5-cosmin-si-tricicleta`,
+    `p3s5-danut-si-cheita-pierduta`, `p3s5-mieluselul-bebe-cere-ajutor`, `p3s5-edi-la-frizerie`,
+    `p3s5-paianjenul-firicel-incearca-iar`, `p3s5-catelusa-bila-si-inelele`;
+  - 4 ani: `p4s4-remus-si-scrisoarea-pentru-bunica`, `p4s4-silviu-si-ghiveciul-de-pe-scari`, `p4s4-simona-si-piperul-fugar`,
+    `p4s4-cezar-si-verisorul-danut`, `p4s4-pietrele-cu-fete`, `p4s4-iulian-si-umbra-de-pe-perete`; `p4s5-strada-de-creta`,
+    `p4s5-sapca-luata-de-vant`, `p4s5-tomberoanele-colorate`, `p4s5-kira-si-placa-de-inot`, `p4s5-magnetul-si-agrafele`,
+    `p4s5-ultima-zi-la-gradinita` (`p4s4-orchestra-din-bucatarie`, semnalată și ea, a fost rescrisă);
+  - cele 5 povești scrise la integrare: `p3s5-casuta-din-perne`, `p3s5-rosiile-lui-tanti-gheorghita`,
+    `p4s5-adapostul-de-sub-stejar`, `p4s5-claca-din-livada` (scările le urcă doar adulții), `p4s4-trei-cosuri-pentru-instrumente`.
+- [ ] **De hotărât (Flavian)**: o poveste de 4 ani e o fabulă veche, nu un basm popular: „Vântul și Soarele”
+  (`p4s4-vantul-si-soarele`, săptămâna vremii, `sursa`: „fabulă veche (repovestită)”). Aprobarea din 29.12 a fost pentru
+  basmele populare; merg și fabulele vechi repovestite? Deocamdată rămâne.
 - [ ] **De verificat de o educatoare**: ordinea cartonașelor celor 64 de povești din săptămânile 1–13 (scrise pe 29.12.2026).
 - [ ] Vocea (când vin creditele): poveștile se leagă de ecranul copilului doar după înregistrare.
 

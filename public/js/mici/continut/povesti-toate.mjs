@@ -1,21 +1,31 @@
-// 📖 Poveștile săptămânilor (36, tot anul școlar), pentru 3 și 4 ani: seria 1 (săptămânile 1–8), seria 2 (9–13) și
-// seria 3 (14–36), toate cu `cartonase` pentru „🧩 Ordonează povestea” (3 la 3 ani, 4 la 4 ani). O săptămână poate avea
-// mai multe povești pe vârstă: pe zile, se iau pe rând (aZilei, pentruGrupa). Le folosesc „📚 Împreună” acasă,
-// programul săptămânii din portalul grădiniței și „🎲 Jocul grupei”. Se încarcă doar seria nevoită.
+// 📖 Poveștile săptămânilor (36, tot anul școlar), pentru 3 și 4 ani: seria 1 (săptămânile 1–8), seria 2 (9–13),
+// seria 3 (14–36, câte una pe vârstă) și seriile 4 (14–25) și 5 (26–36), câte 4 pe vârstă, ca săptămânile 14–36 să aibă
+// 5 povești pe vârstă, câte una pe zi (Flavian, 29.12.2026). Toate au `cartonase` pentru „🧩 Ordonează povestea” (3 la
+// 3 ani, 4 la 4 ani). Pe zile, poveștile unei vârste se iau pe rând (aZilei, pentruGrupa): luni povestea din seria 3,
+// apoi cele noi. Le folosesc „📚 Împreună” acasă, programul săptămânii din portalul grădiniței și „🎲 Jocul grupei”.
+// Se încarcă doar fișierele nevoite: pentru o săptămână, seria ei (14–36: seria 3 și seria 4 sau 5).
 const SERIA_1 = ['corpul-meu', 'familia', 'toamna', 'apa', 'ferma', 'padurea', 'iarna', 'meserii'];
 const SERIA_2 = ['primavara', 'plantele', 'gazele', 'transport', 'cerul'];
-const sufix = (saptamana) => (SERIA_1.includes(saptamana) ? '' : SERIA_2.includes(saptamana) ? '-2' : '-3');
-const serie = (x) => Promise.all([import(`./povesti-3-ani${x}.mjs`), import(`./povesti-4-ani${x}.mjs`)]).then(([a, b]) => [...a.POVESTI, ...b.POVESTI]);
+const SERIA_4 = ['la-gradinita', 'emotiile', 'bunatatea', 'casa', 'hrana', 'hainele', 'cresc', 'vremea', 'petrecerea', 'povestile', 'muzica', 'culorile'];
+const SERIA_5 = ['timpul', 'constructii', 'teatrul', 'exploratori', 'strada', 'oameni-munca', 'natura', 'animale-departe', 'sportul', 'ce-vreau-sa-fiu', 'scoala'];
+const SUFIXE = ['', '-2', '-3', '-4', '-5'];
+/** Sufixele fișierelor unei săptămâni, în ordinea zilelor (întâi seria 3, apoi cea nouă). */
+export const seriile = (saptamana) => (SERIA_1.includes(saptamana) ? [''] : SERIA_2.includes(saptamana) ? ['-2']
+  : SERIA_4.includes(saptamana) ? ['-3', '-4'] : SERIA_5.includes(saptamana) ? ['-3', '-5'] : ['-3']);
+const fisier = (v, x) => import(`./povesti-${v}-ani${x}.mjs`).then((m) => m.POVESTI);
+const serie = (x, varste = [3, 4]) => Promise.all(varste.map((v) => fisier(v, x))).then((l) => l.flat());
 
-/** Toate poveștile, întâi cele de 3 ani, apoi cele de 4 (fiecare în ordinea săptămânilor). */
-export async function toate() {
-  const s = await Promise.all(['', '-2', '-3'].map(serie));
-  return [3, 4].flatMap((v) => s.flat().filter((p) => p.varsta === v));
+/** Toate poveștile, întâi cele de 3 ani, apoi cele de 4 (fiecare pe serii); cu `varsta` (3 sau 4), doar ale ei. */
+export async function toate(varsta) {
+  const varste = varsta === 3 || varsta === 4 ? [varsta] : [3, 4];
+  const s = (await Promise.all(SUFIXE.map((x) => serie(x, varste)))).flat();
+  return varste.flatMap((v) => s.filter((p) => p.varsta === v));
 }
 
 /** Poveștile unei săptămâni (id-ul din „Ideea zilei”): întâi cele de 3 ani, apoi cele de 4. */
 export async function aleSaptamanii(saptamana) {
-  return (await serie(sufix(saptamana))).filter((p) => p.saptamana === saptamana).sort((a, b) => a.varsta - b.varsta);
+  const l = (await Promise.all(seriile(saptamana).map((x) => serie(x)))).flat();
+  return l.filter((p) => p.saptamana === saptamana).sort((a, b) => a.varsta - b.varsta);
 }
 
 /** Vârsta poveștilor pentru o grupă: mica → 3 ani, mijlocie și mare → 4 ani. */

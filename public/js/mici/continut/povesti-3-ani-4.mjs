@@ -508,7 +508,7 @@ export const POVESTI = [
     cartonase: ['👒 Vara, Păiuș primește o pălărie de paie.', '🌧️ Toamna, Păiuș primește o pelerină și cizme.', '🧣 Iarna, Păiuș primește fular, căciulă și mănuși.'],
   },
   {
-    id: 'p3s4-iulia-si-pernuta-cu-inchizatori', varsta: 3, titlu: 'Iulia și pernuța cu închizători', emoji: '🧥',
+    id: 'p3s4-iulia-si-pernuta-cu-inchizatori', varsta: 3, titlu: 'Iulia și pernuța cu închizători', emoji: '🔘',
     saptamana: 'hainele',
     idee: 'Nasturii, fermoarele, scaiul și șireturile închid hainele.',
     text: [
