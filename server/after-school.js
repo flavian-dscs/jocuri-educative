@@ -77,6 +77,7 @@ for (const [t, c] of [['as_persoane', 'cod'], ['as_preluare', 'cod']]) {
 
 const MAX_PERSOANE = 8;
 const RELATII = ['mama', 'tata', 'bunica', 'bunicul', 'mătușa', 'unchiul', 'fratele', 'sora', 'bona', 'altcineva'];
+const NF = () => require('./notificari-familii'); // 🔔 notificările familiei (pagina părinților)
 const ora = () => new Intl.DateTimeFormat('ro-RO', { timeZone: 'Europe/Bucharest', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date());
 const eOra = (s) => /^([01]\d|2[0-3]):[0-5]\d$/.test(String(s || ''));
 const normal = (s) => String(s || '').toLocaleLowerCase('ro').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -234,6 +235,7 @@ function noteaza(user, gr, copil, b) {
     run(`INSERT INTO as_preluare (copil_id, zi, sosit_la, notat_de) VALUES (?, ?, ?, ?)
       ON CONFLICT (copil_id, zi) DO UPDATE SET sosit_la = excluded.sosit_la, notat_de = excluded.notat_de`, copil.id, zi, la, user.id);
     run('INSERT INTO gr_prezenta (copil_id, zi, prezent, motiv) VALUES (?, ?, 1, NULL) ON CONFLICT (copil_id, zi) DO UPDATE SET prezent = 1, motiv = NULL', copil.id, zi);
+    NF().sosire(copil, { zi, la }); // 🔔 familia: „a ajuns”
   } else if (b?.ce === 'plecare') {
     if (!r?.sosit_la) throw new HttpError(400, 'Mai întâi notați sosirea copilului.');
     if (la < r.sosit_la) throw new HttpError(400, 'Ora plecării este înaintea sosirii.');
@@ -246,12 +248,15 @@ function noteaza(user, gr, copil, b) {
     if (luat.length < 3) throw new HttpError(400, v ? 'Codul nu se potrivește. Scrieți cine a venit după copil (numele și prenumele).' : 'Scrieți cine a venit după copil (numele și prenumele).');
     autorizat = v?.potrivit || eAutorizat(copil.id, zi, luat);
     run('UPDATE as_preluare SET plecat_la = ?, luat_de = ?, autorizat = ?, cod = ?, notat_de = ? WHERE copil_id = ? AND zi = ?', la, luat, autorizat ? 1 : 0, v ? (v.potrivit ? 'ok' : 'gresit') : null, user.id, copil.id, zi);
+    NF().plecare(copil, { zi, la, luat_de: luat }); // 🔔 familia: „a plecat, cu …”
     if (v) return { ...ziua(gr, zi), autorizat, cod: v };
   } else if (b?.ce === 'anuleaza_plecarea') {
     run("UPDATE as_preluare SET plecat_la = NULL, luat_de = '', autorizat = NULL, cod = NULL, notat_de = ? WHERE copil_id = ? AND zi = ?", user.id, copil.id, zi);
+    NF().plecareAnulata(copil.id, zi);
   } else if (b?.ce === 'anuleaza_sosirea') {
     if (r?.plecat_la) throw new HttpError(400, 'Anulați întâi plecarea.');
     run('DELETE FROM as_preluare WHERE copil_id = ? AND zi = ?', copil.id, zi);
+    NF().sosireAnulata(copil.id, zi);
   } else throw new HttpError(400, 'Nu știu ce să notez.');
   return { ...ziua(gr, zi), autorizat };
 }

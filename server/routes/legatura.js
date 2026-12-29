@@ -183,8 +183,10 @@ function noiClasa(user, cls) {
 
 // ---------- vestea pentru părinții din aplicația pentru familii ----------
 /** Pune vestea la mesajele părinților din aplicație, pe telefon (dacă au notificările pornite) și pe email (dacă nu au ales „niciodată”). */
-function anuntaFamilia(studentIds, { title, text, tag }) {
+function anuntaFamilia(studentIds, { title, text, tag, tip = null, cheie = null }) {
   if (!studentIds.length) return 0;
+  // 🔔 și pe pagina părinților (linkul fără cont): lista de notificări și, dacă familia a cerut, telefonul
+  if (tip && cheie) require('../notificari-familii').laScoala(studentIds, { tip, cheie, title, text });
   const N = require('../notificari');
   const P = require('../push');
   let n = 0;
@@ -249,6 +251,38 @@ pub.post('/parinte/:token/anunturi/:id/citit', (req, res) => {
   if (!a) throw new HttpError(404, 'Anunțul nu mai există.');
   run('INSERT OR IGNORE INTO lp_anunt_citit (anunt_id, student_id) VALUES (?, ?)', a.id, s.id);
   res.json({ ok: true, noi: noiFamilie(s) });
+});
+
+// 🔔 notificările familiei pe pagina părinților: lista, „marchează citite”, ce vrea să primească și telefoanele
+function elevLink(req) {
+  const token = String(req.params.token || '');
+  const s = token.length >= 20 && token.length <= 40 ? one('SELECT * FROM students WHERE parent_token = ? AND active = 1', token) : null;
+  if (!s) throw new HttpError(404, 'Linkul nu mai este valabil. Cereți un link nou de la învățător.');
+  return require('../notificari-familii').pentruElev(s.id);
+}
+const NFp = () => require('../notificari-familii');
+pub.get('/parinte/:token/notificari', (req, res) => res.json({ notificari: NFp().pentruPagina(elevLink(req)) }));
+pub.post('/parinte/:token/notificari/citite', (req, res) => {
+  const f = elevLink(req);
+  NFp().marcheazaCitite(f, req.body?.ids);
+  res.json({ notificari: NFp().pentruPagina(f) });
+});
+pub.put('/parinte/:token/notificari/preferinte', (req, res) => {
+  const f = elevLink(req);
+  NFp().salveazaPreferinte(f, req.body?.tipuri);
+  res.json({ notificari: NFp().pentruPagina(f) });
+});
+pub.post('/parinte/:token/notificari/telefon', async (req, res) => {
+  const f = elevLink(req);
+  const r = await NFp().aboneaza(f, req.body?.abonament);
+  if (!r.ok) throw new HttpError(r.motiv === 'indisponibil' ? 404 : 400, r.motiv === 'indisponibil' ? 'Notificările pe telefon nu sunt pornite pe acest server.' : 'Telefonul nu a putut fi abonat. Încercați din nou.');
+  res.status(201).json({ notificari: NFp().pentruPagina(f) });
+});
+pub.post('/parinte/:token/notificari/telefon/stare', (req, res) => res.json({ abonat: NFp().esteAbonat(elevLink(req), req.body?.endpoint) }));
+pub.post('/parinte/:token/notificari/telefon/opreste', (req, res) => {
+  const f = elevLink(req);
+  NFp().dezaboneaza(f, req.body?.endpoint);
+  res.json({ notificari: NFp().pentruPagina(f) });
 });
 
 /** Familia a deschis mesajele și cererile: mesajele școlii și răspunsurile la cereri devin văzute. */
@@ -379,8 +413,8 @@ router.post('/classes/:id/legatura/elevi/:sid/mesaje', (req, res) => {
   const s = elevulClasei(cls, req.params.sid);
   const text = curat(req.body?.text, MAX_TEXT);
   if (text.length < 2) throw new HttpError(400, 'Scrieți mesajul.');
-  run("INSERT INTO lp_mesaje (student_id, class_id, din, user_id, text) VALUES (?, ?, 'scoala', ?, ?)", s.id, cls.id, req.user.id, text);
-  anuntaFamilia([s.id], { title: `💬 Mesaj de la ${req.user.name} (${className(cls)})`, text, tag: 'lp-mesaj' });
+  const mid = Number(run("INSERT INTO lp_mesaje (student_id, class_id, din, user_id, text) VALUES (?, ?, 'scoala', ?, ?)", s.id, cls.id, req.user.id, text).lastInsertRowid);
+  anuntaFamilia([s.id], { title: `💬 Mesaj de la ${req.user.name} (${className(cls)})`, text, tag: 'lp-mesaj', tip: 'mesaj', cheie: `mesaj:${mid}` });
   res.status(201).json({ mesaje: firul(s.id) });
 });
 
@@ -395,7 +429,7 @@ function publicaAnunt(orgId, classId, v, user) {
   const id = Number(run('INSERT INTO lp_anunturi (org_id, class_id, titlu, text, important, created_by) VALUES (?, ?, ?, ?, ?, ?)', orgId, classId, v.titlu, v.text, v.important, user.id).lastInsertRowid);
   const a = one('SELECT a.*, u.name AS autor FROM lp_anunturi a LEFT JOIN users u ON u.id = a.created_by WHERE a.id = ?', id);
   const elevi = eleviAnunt(a);
-  anuntaFamilia(elevi.map((e) => e.id), { title: `${v.important ? '❗' : '📣'} ${v.titlu}`, text: v.text, tag: `lp-anunt-${id}` });
+  anuntaFamilia(elevi.map((e) => e.id), { title: `${v.important ? '❗' : '📣'} ${v.titlu}`, text: v.text, tag: `lp-anunt-${id}`, tip: 'anunt', cheie: `anunt:s:${id}` });
   log(user.id, orgId, classId ? 'anunț pentru clasă' : 'anunț pentru școală', { titlu: v.titlu, important: !!v.important, familii: elevi.length });
   return anuntOut(a);
 }
@@ -412,6 +446,7 @@ router.delete('/classes/:id/anunturi/:aid', (req, res) => {
   if (!a) throw new HttpError(404, 'Anunțul nu există.');
   if (a.created_by !== req.user.id) requireClassManage(req.user, cls);
   run('DELETE FROM lp_anunturi WHERE id = ?', a.id);
+  require('../notificari-familii').retrage(`anunt:s:${a.id}:`, { prefix: true });
   res.json({ ok: true });
 });
 
@@ -444,7 +479,7 @@ function raspundeCerere(c, b, user) {
   if (!nou) return false;
   run("UPDATE lp_cereri SET stare = ?, raspuns = ?, raspuns_de = ?, raspuns_la = datetime('now'), vazut_familie = 0 WHERE id = ?", stare, raspuns, user.id, c.id);
   const t = TIPURI[c.tip] || TIPURI.alta;
-  anuntaFamilia([c.student_id], { title: `📝 ${t.nume}: ${STARI[stare].toLowerCase()}`, text: raspuns || `Cererea are acum starea „${STARI[stare]}”.`, tag: `lp-cerere-${c.id}` });
+  anuntaFamilia([c.student_id], { title: `📝 ${t.nume}: ${STARI[stare].toLowerCase()}`, text: raspuns || `Cererea are acum starea „${STARI[stare]}”.`, tag: `lp-cerere-${c.id}`, tip: 'cerere', cheie: `cerere:s:${c.id}:${stare}` });
   return true;
 }
 
@@ -455,7 +490,7 @@ router.put('/classes/:id/cereri/:cid', (req, res) => {
   if (req.body?.catre === 'secretariat') {
     const nota = curat(req.body?.nota, 500);
     run("UPDATE lp_cereri SET catre = 'secretariat', stare = 'noua', text = ? WHERE id = ?", nota ? `${c.text}\n\n(Nota învățătorului: ${nota})` : c.text, c.id);
-    anuntaFamilia([c.student_id], { title: '📝 Cererea a ajuns la secretariat', text: `Învățătorul a trimis cererea dumneavoastră la secretariatul școlii.${nota ? ` ${nota}` : ''}`, tag: `lp-cerere-${c.id}` });
+    anuntaFamilia([c.student_id], { title: '📝 Cererea a ajuns la secretariat', text: `Învățătorul a trimis cererea dumneavoastră la secretariatul școlii.${nota ? ` ${nota}` : ''}`, tag: `lp-cerere-${c.id}`, tip: 'cerere', cheie: `cerere:s:${c.id}:secretariat` });
     run('UPDATE lp_cereri SET vazut_familie = 0 WHERE id = ?', c.id);
     return res.json({ ok: true, trimisa: true });
   }
@@ -501,6 +536,7 @@ router.delete('/orgs/:orgId/anunturi/:aid', (req, res) => {
   const { orgId, director } = scoala(req);
   if (!director) throw new HttpError(403, 'Anunțurile pentru toată școala le face directorul.');
   if (!run('DELETE FROM lp_anunturi WHERE id = ? AND org_id = ? AND class_id IS NULL', Number(req.params.aid), orgId).changes) throw new HttpError(404, 'Anunțul nu există.');
+  require('../notificari-familii').retrage(`anunt:s:${Number(req.params.aid)}:`, { prefix: true });
   res.json({ ok: true });
 });
 

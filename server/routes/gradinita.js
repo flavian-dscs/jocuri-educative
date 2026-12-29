@@ -17,6 +17,7 @@ const A = require('../after-school');
 const AJ = require('../as-joc');
 const ST = require('../structuri'); // 🏫 grădinița-structură și școala coordonatoare
 const ASC = require('./as-centru'); // 🎒 🚶 tura de preluare, 📒 temele de la învățătoare, 📈 raportul lunar (doar after-school)
+const NF = require('../notificari-familii'); // 🔔 notificările familiilor (pagina părinților)
 
 function faRuter(tip = 'gradinita') {
 const AS = tip === 'after_school';
@@ -37,7 +38,7 @@ function copilParinte(req) {
 }
 router.get('/p/:cod', (req, res) => {
   const c = copilParinte(req);
-  res.json({ ...G.paginaParinte(c), plata: H.plataParinte(c), optionale: H.optionaleParinte(c), seara: S.pentruParinte(c), preluare: A.pentruParinte(c, AS), acasa: AS ? CC.pentruParinte(c) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 sosirea, plecarea și lista (la grădiniță și la after-school; temele doar la after-school)
+  res.json({ ...G.paginaParinte(c), notificari: notificari(c), plata: H.plataParinte(c), optionale: H.optionaleParinte(c), seara: S.pentruParinte(c), preluare: A.pentruParinte(c, AS), acasa: AS ? CC.pentruParinte(c) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 sosirea, plecarea și lista (la grădiniță și la after-school; temele doar la after-school)
 });
 // 👥 familia ține și ea lista celor care pot veni după copil: adaugă persoane și le scoate doar pe cele adăugate de ea
 router.post('/p/:cod/persoane', (req, res) => {
@@ -64,6 +65,31 @@ router.post('/p/:cod/citit/:id', (req, res) => {
   res.json({ ok: true });
 });
 router.post('/p/:cod/cereri', (req, res) => res.status(201).json({ cerere: G.cerereNoua(copilParinte(req), req.body || {}) }));
+// 🔔 notificările familiei: lista, „marchează citite”, ce vrea să primească și telefoanele (doar cu cheile VAPID în variabile)
+const notificari = (c) => NF.pentruPagina(NF.pentruCopil(c.id), tip);
+router.get('/p/:cod/notificari', (req, res) => res.json({ notificari: notificari(copilParinte(req)) }));
+router.post('/p/:cod/notificari/citite', (req, res) => {
+  const c = copilParinte(req);
+  NF.marcheazaCitite(NF.pentruCopil(c.id), (req.body || {}).ids);
+  res.json({ notificari: notificari(c) });
+});
+router.put('/p/:cod/notificari/preferinte', (req, res) => {
+  const c = copilParinte(req);
+  NF.salveazaPreferinte(NF.pentruCopil(c.id), (req.body || {}).tipuri);
+  res.json({ notificari: notificari(c) });
+});
+router.post('/p/:cod/notificari/telefon', async (req, res) => {
+  const c = copilParinte(req);
+  const r = await NF.aboneaza(NF.pentruCopil(c.id), (req.body || {}).abonament);
+  if (!r.ok) throw new HttpError(r.motiv === 'indisponibil' ? 404 : 400, r.motiv === 'indisponibil' ? 'Notificările pe telefon nu sunt pornite pe acest server.' : 'Telefonul nu a putut fi abonat. Încercați din nou.');
+  res.status(201).json({ notificari: notificari(c) });
+});
+router.post('/p/:cod/notificari/telefon/stare', (req, res) => res.json({ abonat: NF.esteAbonat(NF.pentruCopil(copilParinte(req).id), (req.body || {}).endpoint) }));
+router.post('/p/:cod/notificari/telefon/opreste', (req, res) => {
+  const c = copilParinte(req);
+  NF.dezaboneaza(NF.pentruCopil(c.id), (req.body || {}).endpoint);
+  res.json({ notificari: notificari(c) });
+});
 if (AS) {
   // 🔐 codurile de predare: doar familia le vede și le schimbă (un cod nou pentru o persoană, un cod de o zi)
   router.post('/p/:cod/predare/:pid/cod-nou', (req, res) => res.json({ preluare: A.codNouPersoana(copilParinte(req), req.params.pid) }));
@@ -432,6 +458,7 @@ router.delete('/:orgId/anunturi/:id', (req, res) => {
   if (!a) throw new HttpError(404, 'Anunțul nu există.');
   if (a.created_by !== req.user.id && !G.eConducere(g)) throw new HttpError(403, 'Doar cine l-a scris (sau directorul) îl poate șterge.');
   run('DELETE FROM gr_anunturi WHERE id = ?', a.id);
+  NF.anuntCentruSters(a.id);
   res.json({ ok: true });
 });
 router.get('/:orgId/grupe/:gid/cereri', (req, res) => {
@@ -445,6 +472,7 @@ router.put('/:orgId/grupe/:gid/cereri/:id', (req, res) => {
   const stare = G.STARI[req.body?.stare] ? req.body.stare : r.stare;
   const raspuns = 'raspuns' in (req.body || {}) ? G.curat(req.body.raspuns, 1000) : r.raspuns;
   run("UPDATE gr_cereri SET stare = ?, raspuns = ?, raspuns_de = ?, raspuns_la = datetime('now') WHERE id = ?", stare, raspuns || null, req.user.id, r.id);
+  if (stare !== r.stare || (raspuns || null) !== (r.raspuns || null)) NF.cerereCentru(r, { ...G.cerereOut({ ...r, stare, raspuns }), raspuns }); // 🔔 familia: răspunsul
   // o absență anunțată de familie se trece singură în prezență (doar zilele încă nenotate, până azi)
   if (r.tip !== 'alta' && r.tip !== 'preluare' && stare === 'rezolvata' && r.de) {
     for (let z = r.de; z <= r.pana && z <= G.azi(); z = G.ziPlus(z, 1)) {

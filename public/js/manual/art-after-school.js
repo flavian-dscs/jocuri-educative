@@ -77,6 +77,7 @@ export default [
       'Lista celor care pot veni după copil e la butonul 👥 din dreptul lui: scrieți numele, cine este (mama, bunicul…) și, dacă vreți, telefonul, apoi **+ Adaugă pe listă**.',
     ],
     note: [
+      '🔔 Familia primește o notificare pe pagina ei (și pe telefon, dacă a cerut): „a ajuns”, cu ora, și „a plecat”, cu ora și numele persoanei. O sosire sau o plecare anulată se retrage și din notificări.',
       'Dacă persoana nu e pe listă și nici familia nu a anunțat-o azi (la „Cine îl ia azi”), apare o atenționare: verificați actul de identitate și sunați părintele. Aplicația nu oprește plecarea; decizia e a dumneavoastră.',
       'Anunțul familiei de azi apare în dreptul copilului, cu 🚸.',
       'Pe listă treceți doar ce a scris familia. Nu treceți CNP-ul sau seria buletinului. Telefonul îl vede doar personalul; părintele vede pe pagina lui numele și cine este.',
@@ -177,6 +178,7 @@ export default [
       'Citiți, schimbați ce nu se potrivește, apoi **📤 Trimite familiei** (sau, la final, **📤 Trimite toate rapoartele gata**: sus apare câte rapoarte au plecat).',
     ],
     note: [
+      '🔔 Când trimiteți raportul, familia primește o notificare: „Ziua lui … la after-school”. Trimis din nou după o schimbare, doar se actualizează.',
       'Temele notate la „📚 Temele” intră singure în propunere: notați-le întâi.',
       'Numele copiilor nu pleacă la AI, iar nimic nu se trimite singur: raportul pleacă doar după ce apăsați „Trimite”.',
       'Raportul nu dă note și nu compară copiii. Bifele mai grele (de exemplu „s-a grăbit la teme”) ajung în text spuse blând, dar nu apar ca etichete pe pagina familiei.',
@@ -195,6 +197,7 @@ export default [
       'Dacă vreți, scrieți un răspuns pentru familie, apoi apăsați **✓ Rezolvată**, **👁 Am văzut** sau **Nu se poate**.',
     ],
     note: [
+      '🔔 Anunțurile și răspunsurile la cereri ajung la familie și ca notificare, pe pagina părinților (și pe telefon, dacă a cerut). Un anunț șters dispare și din notificări.',
       'Bifați „Important” la un anunț ca să vedeți și cine nu l-a citit încă.',
       'Administratorul trimite un anunț pentru tot after-school-ul de pe prima pagină, la „📣 Anunț pentru tot after-school-ul”.',
       'La „Cine îl ia azi”, dați copilul doar persoanelor pe care familia le-a anunțat, după regulile after-school-ului.',
@@ -269,6 +272,7 @@ export default [
       'Când primiți banii, treceți plata la copil, cu **💵 Plățile** (vedeți articolul „Cum trec plățile primite de la familii?”). Biletele pentru familii le tipăriți cu **🎟️ Biletele de plată**.',
     ],
     note: [
+      '🔔 La închiderea lunii, fiecare familie primește o notificare cu suma de plată; când treceți plata ca primită, primește „✓ Am primit plata”.',
       'Calculul: abonamentul programului, plus masa (zilele de after-school din lună × prețul pe zi), minus zilele de absență din luna trecută (după regula aleasă la „⚙️ Prețurile și regulile”), plus opționalele; reducerea pentru frați se scade din abonament, iar reducerea în procente se aplică la tot.',
       'Fișierul pentru facturare are câte un rând pe fiecare poziție de factură, cu coloanele: Luna, Client, Copilul, Grupa, Produs, Cantitate, UM, Pret unitar, Valoare, Moneda, Referinta. Fiecare opțional are rândul lui, cu prețul lui. Reportul și reducerile sunt rânduri cu minus; rândurile unui copil dau exact suma „De plată”. Zecimalele sunt cu punct. La import, în programul de facturare, potriviți coloanele; seria, numărul facturii și TVA-ul le pune programul de facturare.',
       'Aplicația nu emite facturi, nu trimite nimic în e-Factura și nu încasează bani: e un tabel de lucru. **⬇️ Pentru Excel** descarcă tabelul așa cum îl vedeți (la o lună închisă, și plățile: plătit, rest, starea și fiecare plată).',
@@ -348,6 +352,7 @@ export default [
       'Completați și apăsați **📤 Trimite**. Apare „✓ Am trimis”, iar cererea se vede la „Ce ați trimis”; răspunsul apare sub ea.',
     ],
     note: [
+      'Sus, la „🔔 Notificări”, vedeți ce e nou (a ajuns, a plecat și cu cine, raportul, anunțurile, răspunsurile, plata); le puteți primi și pe telefon (vedeți articolul „Cum aflu imediat când a ajuns copilul la after-school…”).',
       'Sus, la „🚪 Azi la after-school”, vedeți la ce oră a ajuns copilul azi, când a plecat și cu cine, și cine e pe lista celor care pot veni după el.',
       'Pentru a trece pe cineva pe listă, apăsați **+ Adaugă o persoană**, apoi **+ Adaugă pe listă**. Persoanele adăugate de dumneavoastră le scoateți cu 🗑️; pe cele trecute de after-school le scoate animatorul.',
       'Dacă azi, o singură dată, vine altcineva după copil, trimiteți „Cine îl ia azi” cu numele și prenumele persoanei.',
@@ -452,6 +457,27 @@ export default [
     note: [
       'After-school-ul vede doar titlurile temelor, lecțiile și termenul, ca să-l ajute pe copil la teme. Nu vede rezultatele, notele sau mesajele școlii; școala nu vede nimic din after-school.',
       'Legătura o desfaceți oricând cu **Desface legătura**.',
+    ],
+  },
+  {
+    id: 'after-school-notificari-parinte',
+    titlu: 'Cum aflu imediat când a ajuns copilul la after-school, când a plecat și cu cine?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'notificari notificare telefon clopotel a sosit a ajuns a plecat cu cine raport seara anunt raspuns cerere plata suma luna inchisa citite preferinte opresc push mobil',
+    pasi: [
+      'Deschideți linkul primit de la after-school. Sus, la „🔔 Notificări”, vedeți ce e nou: copilul a ajuns, a plecat (la ce oră și cu cine), raportul zilei e gata, un anunț nou, un răspuns la cererea dumneavoastră, suma de plată a lunii și plata primită. Clopoțelul din bara de sus arată câte sunt necitite.',
+      'Atingeți o notificare ca să ajungeți la cardul ei de pe pagină (de exemplu la „💰 Cât aveți de plată”).',
+      'După ce le-ați văzut, apăsați **✓ Marchează citite**.',
+      'Ca să alegeți ce primiți, deschideți **⚙️ Ce notificări primiți**, debifați ce nu vă interesează și apăsați **💾 Salvează alegerile**.',
+      'Ca să le primiți și pe telefon, apăsați **🔔 Primiți notificări pe telefon** și permiteți notificările când vă întreabă browserul. Pe fiecare telefon al familiei deschideți linkul și apăsați butonul.',
+    ],
+    note: [
+      'Pe un telefon le opriți cu **🔕 Opriți pe acest telefon**. Lista de pe pagină rămâne.',
+      'Butonul pentru telefon apare doar dacă platforma are pornite notificările pe telefon. Pe iPhone, ele merg după ce adăugați pagina pe ecranul principal (Partajare → „Adaugă pe ecranul principal”) și o deschideți de acolo.',
+      '„A ajuns” vine o singură dată pe zi. Vin doar vești despre copilul dumneavoastră, fără reclame. Pe telefon vin cel mult 20 pe zi; restul rămân pe pagină.',
+      'Dacă after-school-ul vă dă un link nou, telefoanele abonate cu linkul vechi nu mai primesc nimic: deschideți linkul nou și apăsați din nou butonul.',
+      'Notificările se șterg singure după 90 de zile.',
     ],
   },
 ];

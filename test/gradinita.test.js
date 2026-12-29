@@ -329,7 +329,7 @@ test('ajutorul portalului („❔ Cum fac?”): articole complete, butoanele scr
   const text = fs.readFileSync(path.join(dir, 'js/manual/art-gradinita.js'), 'utf8');
   const lista = new Function(`return (${text.slice(text.indexOf('export default') + 14).trim().replace(/;\s*$/, '')});`)();
   assert.ok(lista.length >= 8);
-  const surse = ['js/centru/portal.js', 'js/centru/plata.js', 'js/centru/parinte.js', 'js/centru/arata.js', 'js/centru/joc-grupa.js', 'js/centru/dimineata.js', 'js/centru/an-grupa.js', 'js/centru/observatii.js'].map((f) => fs.readFileSync(path.join(dir, f), 'utf8')).join('\n');
+  const surse = ['js/centru/portal.js', 'js/centru/plata.js', 'js/centru/parinte.js', 'js/centru/arata.js', 'js/centru/joc-grupa.js', 'js/centru/dimineata.js', 'js/centru/an-grupa.js', 'js/centru/observatii.js', 'js/notificari-familie.js'].map((f) => fs.readFileSync(path.join(dir, f), 'utf8')).join('\n');
   const lipsa = [];
   for (const a of lista) {
     assert.ok(/^gradinita-[a-z-]+$/.test(a.id) && /\?$/.test(a.titlu), a.id);

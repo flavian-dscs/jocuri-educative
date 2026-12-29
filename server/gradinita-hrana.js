@@ -446,6 +446,7 @@ function sincronizeaza(orgId, luna, copilId) {
   const p = one('SELECT COALESCE(SUM(suma), 0) AS s, MAX(zi) AS zi FROM gr_plati WHERE org_id = ? AND luna = ? AND copil_id = ?', orgId, luna, copilId);
   const tot = r.de_plata > 0 && p.s >= r.de_plata;
   run('UPDATE gr_hrana_plata SET platit_la = ? WHERE org_id = ? AND luna = ? AND copil_id = ?', tot ? `${p.zi} 12:00:00` : null, orgId, luna, copilId);
+  require('./notificari-familii').plataPrimita(copilId, luna, tot); // 🔔 familia: „✓ Am primit plata” (doar când e plătit tot)
 }
 function randInchis(g, luna, copilId) {
   if (!eLuna(luna)) throw new HttpError(400, 'Luna nu este validă.');
@@ -611,6 +612,7 @@ function inchide(user, g, luna, nota) {
       r.program || '', r.cluburi || 0, r.cluburi_text || '', r.frati || 0, r.platitor || '', r.optionale?.length ? JSON.stringify(r.optionale) : '');
     }
   });
+  require('./notificari-familii').plataLuna(g.id, luna); // 🔔 familiile: suma de plată a lunii
   return calculLuna(g, luna);
 }
 function redeschide(g, luna) {
@@ -618,6 +620,7 @@ function redeschide(g, luna) {
   migreazaBifele(g.id, luna);
   const n = one('SELECT COUNT(*) AS n FROM gr_plati WHERE org_id = ? AND luna = ?', g.id, luna).n;
   if (n) throw new HttpError(409, `${n} ${n === 1 ? 'plată e trecută' : 'plăți sunt trecute'} ca primite. Ștergeți-le întâi (la 💵 Plățile copilului), apoi redeschideți luna.`);
+  require('./notificari-familii').plataLunaRedeschisa(g.id, luna); // suma veche nu mai e valabilă
   tx(() => {
     run('DELETE FROM gr_hrana_plata WHERE org_id = ? AND luna = ?', g.id, luna);
     run('DELETE FROM gr_hrana_luna WHERE org_id = ? AND luna = ?', g.id, luna);

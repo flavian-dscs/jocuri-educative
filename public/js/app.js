@@ -239,6 +239,57 @@ function birouDinGradinita(path, routeOrgId) {
     return null;
   }
 }
+// 🔒 Paginile școlii (/scoala/<id>/<pagina>), după rol: aceleași ca în meniu. Deschisă după adresă de un rol fără drept,
+// pagina spune „Nu aveți acces” (serverul oricum nu dă datele). Paginile care nu sunt aici (rapoartele) le hotărăște serverul:
+// un refuz al lui arată același mesaj. Testul din test/acces-scoala.test.js ține tabelul la fel ca meniul și manualul.
+const TOTI = ['director', 'profesor', 'secretariat', 'contabilitate', 'proiect'];
+const ACCES_SCOALA = {
+  '': ['director'],
+  profesori: ['director'],
+  clase: ['director'],
+  elevi: ['director'],
+  jurnal: ['director'],
+  'raport-en': ['director'],
+  'clasele-mele': ['director', 'profesor'],
+  jocuri: ['director', 'profesor'],
+  intrebari: ['director', 'profesor'],
+  primii: TOTI, // echipa de proiect poate avea și personal; serverul arată fiecăruia ce îi e permis
+  'raport-ir': ['director', 'profesor'],
+  'raport-invatare': ['director', 'profesor'],
+  legatura: ['director', 'secretariat'],
+  'calendar-director': ['director', 'secretariat'],
+  registru: ['director', 'secretariat'],
+  'adeverinte-elevi': ['director', 'secretariat'],
+  'documente-birou': ['director', 'secretariat', 'contabilitate'],
+  alop: ['director', 'secretariat', 'contabilitate'],
+  cab: ['director', 'secretariat', 'contabilitate'],
+  opme: ['director', 'secretariat', 'contabilitate'],
+  forexebug: ['director', 'secretariat', 'contabilitate'],
+  salarii: ['director', 'secretariat', 'contabilitate'],
+  'plata-cu-ora': ['director', 'profesor', 'secretariat', 'contabilitate'],
+  birou: TOTI,
+  pontaj: TOTI,
+  documente: TOTI,
+};
+/** Are voie omul pe pagina școlii deschise? (null: nu e o pagină a școlii sau o hotărăște serverul) */
+function voieScoala(path) {
+  const m = path.match(/^\/scoala\/(\d+)(?:\/([a-z-]+))?\/?$/);
+  if (!m || state.user.is_superadmin) return null;
+  const org = state.orgs.find((o) => o.id === Number(m[1]));
+  if (!org) return gradinitaBirou(m[1]) ? null : { voie: false }; // nu e școala lui (biroul grădiniței are regula lui)
+  const roluri = ACCES_SCOALA[m[2] || ''];
+  return roluri ? { voie: roluri.includes(org.role), org, panou: !m[2] } : null;
+}
+/** „🔒 Nu aveți acces la această pagină”, cu butonul spre pagina de start a omului. */
+function faraAcces(detaliu) {
+  return h('div', { class: 'fara-acces', role: 'alert' },
+    pageHead('🔒 Nu aveți acces la această pagină'),
+    card(null, [
+      h('p', {}, 'Pagina aceasta este pentru alte roluri din școală. Dacă aveți nevoie de ea, vorbiți cu directorul școlii.'),
+      detaliu ? h('p', { class: 'muted small' }, detaliu) : null,
+      h('a', { class: 'btn btn-primary', href: homePath(), 'data-link': '' }, '⬅ Înapoi la pagina mea')]));
+}
+
 /** Pagina de start a școlii, după rol: directorul în panou, personalul în birou, profesorii la clasele lor. */
 const acasaScoala = (o) => (o.role === 'director' ? `/scoala/${o.id}` : ROLURI_PERSONAL.includes(o.role) ? `/scoala/${o.id}/birou` : `/scoala/${o.id}/clasele-mele`);
 
@@ -444,6 +495,9 @@ async function render() {
     main.append(pageHead('Pagina nu există'), h('p', {}, h('a', { href: homePath(), 'data-link': '' }, 'Înapoi la pagina principală')));
     return;
   }
+  const acces = birouGr ? null : voieScoala(path);
+  if (acces && !acces.voie && acces.panou && acces.org) return navigate(acasaScoala(acces.org), { replace: true }); // „Școala” din meniu: pagina lui de start
+  if (acces && !acces.voie) return main.append(faraAcces());
   if (!state.user.is_superadmin) stat('scoala', r.pattern.slice(1) || 'acasa'); // 📊 ce pagini se folosesc (server/statistici.js)
   // cât vin datele: rotița și un schelet al paginii (apar după 150 ms, ca paginile rapide să nu clipească)
   main.append(h('div', { class: 'incarca-pagina', role: 'status', 'aria-live': 'polite' },
@@ -458,6 +512,7 @@ async function render() {
   } catch (err) {
     if (seq !== renderSeq) return;
     if (err.status === 0) return main.replaceChildren(await paginaFaraInternet());
+    if (err.status === 403) return main.replaceChildren(faraAcces(err.message)); // serverul a refuzat: același mesaj, cu motivul lui
     main.replaceChildren(pageHead('Nu am putut încărca pagina'), h('p', { class: 'form-error' }, err.message));
   }
 }

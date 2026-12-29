@@ -20,7 +20,7 @@ function chei() {
     }
     cheiCache = { ...JSON.parse(r.v), sursa: 'baza' };
   }
-  webpush.setVapidDetails(`mailto:${process.env.EMAIL_FROM || 'contact@digitalitysmart.ro'}`, cheiCache.publicKey, cheiCache.privateKey);
+  webpush.setVapidDetails(process.env.VAPID_SUBJECT || `mailto:${process.env.EMAIL_FROM || 'contact@digitalitysmart.ro'}`, cheiCache.publicKey, cheiCache.privateKey);
   return cheiCache;
 }
 
@@ -41,6 +41,17 @@ function aboneaza(parentId, sub) {
 const dezaboneaza = (parentId, endpoint) => run('DELETE FROM push_subs WHERE parent_id = ? AND endpoint = ?', parentId, String(endpoint || '')).changes > 0;
 const abonamente = (parentId) => one('SELECT COUNT(*) AS n FROM push_subs WHERE parent_id = ?', parentId).n;
 
+/** Cheile VAPID sunt puse în variabilele serverului (VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY)? Doar atunci paginile familiilor
+ * fără cont (grădinița, after-school-ul, pagina părinților de la școală) arată butonul de notificări pe telefon. */
+const dinVariabile = () => !!(process.env.VAPID_PUBLIC_KEY && process.env.VAPID_PRIVATE_KEY);
+
+/** Trimite un mesaj către un singur abonament (telefon). Aruncă eroarea serviciului de notificări (404/410: abonamentul nu mai există). */
+async function trimite(sub, payload, ttl = 6 * 3600) {
+  if (sender) return sender(sub, payload);
+  chei();
+  return webpush.sendNotification(sub, payload, { TTL: ttl });
+}
+
 /** Trimite o notificare pe toate telefoanele părintelui. Întoarce câte au plecat. */
 async function laParinte(parentId, { title, body, url = '/familie', tag }) {
   const subs = all('SELECT * FROM push_subs WHERE parent_id = ?', parentId);
@@ -50,11 +61,7 @@ async function laParinte(parentId, { title, body, url = '/familie', tag }) {
   for (const s of subs) {
     const sub = { endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } };
     try {
-      if (sender) await sender(sub, payload);
-      else {
-        chei();
-        await webpush.sendNotification(sub, payload, { TTL: 6 * 3600 });
-      }
+      await trimite(sub, payload);
       n++;
     } catch (e) {
       // abonamentul nu mai există (aplicația dezinstalată sau notificările oprite)
@@ -92,4 +99,4 @@ async function mementouri() {
   return trimise;
 }
 
-module.exports = { chei, setSender, aboneaza, dezaboneaza, abonamente, laParinte, mementouri };
+module.exports = { chei, dinVariabile, trimite, setSender, aboneaza, dezaboneaza, abonamente, laParinte, mementouri };

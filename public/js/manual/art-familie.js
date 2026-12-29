@@ -596,4 +596,23 @@ export default [
       'Puteți trimite cel mult 20 de mesaje și 10 cereri pe zi. Mesajele și cererile se șterg după 400 de zile.',
     ],
   },
+  {
+    id: 'familie-notificari-link',
+    titlu: 'Am doar linkul de la învățător: cum primesc notificări de la școală?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'notificari notificare telefon link pagina parintilor fara cont fara aplicatie raportul zilei anunt mesaj invatator raspuns cerere citite preferinte opresc push mobil',
+    pasi: [
+      'Deschideți linkul pentru părinți primit de la învățător. Sub numele copilului, la „🔔 Notificări”, vedeți ce e nou: raportul zilei, anunțurile, mesajele învățătorului și răspunsurile la cereri.',
+      'După ce le-ați văzut, apăsați **✓ Marchează citite**.',
+      'Ca să alegeți ce primiți, deschideți **⚙️ Ce notificări primiți**, debifați ce nu vă interesează și apăsați **💾 Salvează alegerile**.',
+      'Ca să le primiți și pe telefon, apăsați **🔔 Primiți notificări pe telefon** și permiteți notificările când vă întreabă browserul. Pe fiecare telefon al familiei deschideți linkul și apăsați butonul.',
+    ],
+    note: [
+      'Pe un telefon le opriți cu **🔕 Opriți pe acest telefon**. Lista de pe pagină rămâne.',
+      'Butonul pentru telefon apare doar dacă platforma are pornite notificările pe telefon. Pe iPhone, ele merg după ce adăugați pagina pe ecranul principal și o deschideți de acolo.',
+      'Dacă învățătorul face un link nou, telefoanele abonate cu linkul vechi nu mai primesc nimic: deschideți linkul nou și apăsați din nou butonul.',
+      'Cu aplicația pentru familii (cont de părinte), notificările vin și acolo, și pe email dacă nu l-ați oprit. Notificările de pe pagina părinților se șterg singure după 90 de zile.',
+    ],
+  },
 ];

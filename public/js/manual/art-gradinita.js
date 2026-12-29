@@ -120,6 +120,7 @@ export default [
       'Apăsați **💾 Salvează prezența**.',
     ],
     note: [
+      '🔔 Copilul trecut prezent azi: familia primește o singură notificare, „… este azi la grădiniță” (dacă notați și sosirea, rămâne cea cu ora).',
       'Copiii pentru care familia a anunțat absența sau învoirea din pagina ei sunt trecuți deja absenți, cu eticheta „anunțat de familie”.',
       'Când un copil revine după mai mult de 3 zile de grădiniță la rând absent, lângă numele lui apare „🩺 cereți avizul epidemiologic”.',
       'Cu ◀ și ▶ mergeți la zilele trecute (cel mult 60 de zile în urmă). Prezența nu se notează dinainte.',
@@ -140,6 +141,7 @@ export default [
       'Lista celor care pot veni după copil e la butonul 👥 din dreptul lui: scrieți numele și prenumele, cine este (mama, bunicul…) și, dacă vreți, telefonul, apoi **+ Adaugă pe listă**.',
     ],
     note: [
+      '🔔 Familia primește o notificare pe pagina ei (și pe telefon, dacă a cerut): „a ajuns”, cu ora, și „a plecat”, cu ora și numele persoanei. O sosire sau o plecare anulată se retrage și din notificări.',
       'Dacă persoana nu e pe listă și nici familia nu a anunțat-o azi (la „Cine îl ia azi”), apare o atenționare: verificați actul de identitate și sunați părintele. Aplicația nu oprește plecarea; decizia e a dumneavoastră.',
       'Anunțul familiei de azi apare în dreptul copilului, cu 🚸.',
       'Familia poate adăuga și ea persoane pe listă, de pe pagina părinților; le vedeți cu „✍️ de la familie”. Familia scoate doar persoanele adăugate de ea; pe cele trecute de grădiniță le scoateți dumneavoastră, cu 🗑️.',
@@ -177,6 +179,7 @@ export default [
       'Apăsați **📤 Trimite părinților**.',
     ],
     note: [
+      '🔔 Familiile primesc anunțul și ca notificare, pe pagina părinților (și pe telefon, dacă au cerut). Un anunț șters dispare și din notificări.',
       'Sub fiecare anunț vedeți câte familii l-au citit; la cele importante, și cine nu l-a citit încă.',
       'Directorul trimite un anunț pentru toată grădinița de pe prima pagină, la „📣 Anunț pentru toată grădinița”.',
     ],
@@ -193,6 +196,7 @@ export default [
       'Apăsați **✓ Rezolvată**, **👁 Am văzut** sau **Nu se poate**.',
     ],
     note: [
+      '🔔 Când schimbați starea sau scrieți un răspuns, familia primește o notificare, cu răspunsul dumneavoastră.',
       'Când rezolvați o absență sau o învoire, zilele ei încă nenotate până azi se trec singure absent.',
       'La o absență mai lungă de 3 zile de grădiniță, cererea vă amintește să cereți avizul epidemiologic la revenire.',
       'La „Cine îl ia azi”, dați copilul doar persoanelor pe care familia le-a anunțat, după regulile grădiniței.',
@@ -424,6 +428,7 @@ export default [
       'Citiți și schimbați ce nu se potrivește. Apoi **📤 Trimite familiei**, sau **💾 Salvează** și la sfârșit **📤 Trimite toate rapoartele gata**: sus apare câte rapoarte au plecat.',
     ],
     note: [
+      '🔔 Când trimiteți raportul, familia primește o notificare: „Ziua lui … la grădiniță”. Dacă îl trimiteți din nou după o schimbare, notificarea doar se actualizează (telefonul nu mai sună).',
       'Nimic nu pleacă singur: părinții văd doar ce ați trimis. Dacă schimbați după trimitere, raportul apare „Schimbat după trimitere”; trimiteți-l din nou ca familia să vadă varianta nouă.',
       'Propunerea o scrie un asistent AI. Numele copiilor nu pleacă la el (copilul devine „COPILUL”, ceilalți „un coleg”) și nici alergiile. Pe un server fără AI, butonul se numește „✨ Fă o propunere” și pune bifele în rânduri.',
       'Raportul îl scriu educatoarele grupei și directorul, pentru azi și pentru cele 7 zile de dinainte. Copiii absenți sunt mai jos, la „Absenți azi”.',
@@ -504,6 +509,7 @@ export default [
       'Pe măsură ce primiți banii, treceți plata la copil cu **💵 Plățile** (suma, ziua, cum s-a plătit, numărul chitanței). Pentru Excel apăsați **⬇️ Pentru Excel**.',
     ],
     note: [
+      '🔔 La închiderea lunii, fiecare familie primește o notificare cu suma de plată; când treceți plata ca primită, primește „✓ Am primit plata”. O lună redeschisă își retrage notificările.',
       'Regulile le stabilește consiliul de administrație; aplicația doar face calculul după ele. Tabelul e un tabel de lucru: nu este chitanță și nu înlocuiește evidența contabilă.',
       'Contribuția se plătește în avans: în decembrie se plătesc zilele din decembrie, minus absențele din noiembrie.',
       'Regulile și închiderea lunii le fac directorul și contabilitatea; secretariatul vede tabelul și trece zilele libere.',
@@ -542,6 +548,7 @@ export default [
       'La „🚪 Azi la grădiniță” vedeți la ce oră a ajuns copilul azi, când a plecat și cu cine. Pentru a trece pe cineva pe lista celor care pot veni după copil, apăsați **+ Adaugă o persoană**, scrieți numele și prenumele, cine este și, dacă vreți, telefonul, apoi **+ Adaugă pe listă**.',
     ],
     note: [
+      'Sus, la „🔔 Notificări”, vedeți ce e nou (a ajuns, a plecat și cu cine, raportul, anunțurile, răspunsurile, plata); le puteți primi și pe telefon (vedeți articolul „Cum aflu imediat când a ajuns copilul la grădiniță…”).',
       'Persoanele adăugate de dumneavoastră le scoateți cu 🗑️. Pe cele trecute de grădiniță le scoate doar educatoarea: scrieți-i la „✉️ Alt mesaj pentru educatoare”. Nu scrieți CNP-ul, data nașterii sau seria buletinului.',
       'Dacă azi, o singură dată, vine altcineva după copil, trimiteți „Cine îl ia azi” cu numele și prenumele persoanei.',
       'Sus vedeți și „🗓️ Săptămâna aceasta la grupă”: tema săptămânii, cuvintele noi și o idee pentru weekend. Dacă folosiți sKOOLplay acasă, la „📚 Împreună” alegeți aceeași săptămână.',
@@ -551,6 +558,27 @@ export default [
       'Ca zilele de absență să se scadă, anunțați absența aici, la „🤒 Anunț de absență”, până la ora stabilită de grădiniță.',
       'Dacă copilul lipsește mai mult de 3 zile, la revenire grădinița vă cere avizul epidemiologic de la medicul de familie.',
       'Nu dați linkul mai departe: este doar pentru familia copilului.',
+    ],
+  },
+  {
+    id: 'gradinita-notificari-parinte',
+    titlu: 'Cum aflu imediat când a ajuns copilul la grădiniță, când a plecat și cu cine?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'notificari notificare telefon clopotel a sosit a ajuns a plecat cu cine raport seara anunt raspuns cerere plata suma luna inchisa citite preferinte opresc push mobil',
+    pasi: [
+      'Deschideți linkul primit de la grădiniță. Sus, la „🔔 Notificări”, vedeți ce e nou: copilul a ajuns, a plecat (la ce oră și cu cine), raportul de seară e gata, un anunț nou, un răspuns la cererea dumneavoastră, suma de plată a lunii și plata primită. Clopoțelul din bara de sus arată câte sunt necitite.',
+      'Atingeți o notificare ca să ajungeți la cardul ei de pe pagină (de exemplu la „💰 Cât aveți de plată”).',
+      'După ce le-ați văzut, apăsați **✓ Marchează citite**.',
+      'Ca să alegeți ce primiți, deschideți **⚙️ Ce notificări primiți**, debifați ce nu vă interesează și apăsați **💾 Salvează alegerile**.',
+      'Ca să le primiți și pe telefon, apăsați **🔔 Primiți notificări pe telefon** și permiteți notificările când vă întreabă browserul. Pe fiecare telefon al familiei deschideți linkul și apăsați butonul.',
+    ],
+    note: [
+      'Pe un telefon le opriți cu **🔕 Opriți pe acest telefon**. Lista de pe pagină rămâne.',
+      'Butonul pentru telefon apare doar dacă platforma are pornite notificările pe telefon. Pe iPhone, ele merg după ce adăugați pagina pe ecranul principal (Partajare → „Adaugă pe ecranul principal”) și o deschideți de acolo.',
+      '„A ajuns” vine o singură dată pe zi. Vin doar vești despre copilul dumneavoastră, fără reclame. Pe telefon vin cel mult 20 pe zi; restul rămân pe pagină.',
+      'Dacă grădinița vă dă un link nou, telefoanele abonate cu linkul vechi nu mai primesc nimic: deschideți linkul nou și apăsați din nou butonul.',
+      'Notificările se șterg singure după 90 de zile.',
     ],
   },
 ];

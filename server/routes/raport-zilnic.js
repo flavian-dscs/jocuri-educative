@@ -325,7 +325,7 @@ function trimite(cls, s, r) {
   run("UPDATE rz_rapoarte SET trimis_la = datetime('now'), citit_la = NULL, trimis_json = ? WHERE id = ?", continut(r), r.id);
   const { anuntaFamilia } = require('./legatura');
   const bucati = [r.bine, r.sprijin].filter(Boolean).join(' ');
-  anuntaFamilia([s.id], { title: `📝 Ziua lui ${s.first_name} la școală (${dataRo(r.zi)})`, text: bucati || r.lucrat || 'Învățătorul v-a trimis raportul zilei.', tag: 'raport-zilnic' });
+  anuntaFamilia([s.id], { title: `📝 Ziua lui ${s.first_name} la școală (${dataRo(r.zi)})`, text: bucati || r.lucrat || 'Învățătorul v-a trimis raportul zilei.', tag: 'raport-zilnic', tip: 'raport', cheie: `raport:s:${r.id}` });
   return one('SELECT * FROM rz_rapoarte WHERE id = ?', r.id);
 }
 

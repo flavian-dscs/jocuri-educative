@@ -1,13 +1,14 @@
 // 🧸 Pagina părinților unui copil de la grădiniță (/gradinita/p/<cod>) sau de la after-school (/after-school/p/<cod>):
 // fără cont, cu linkul personal primit de la centru. Familia vede raportul de seară, anunțurile (și confirmă că le-a citit),
 // meniul săptămânii, ce are de plată (după închiderea lunii), când a sosit și când a plecat azi, lista celor care pot veni după
-// copil (familia adaugă persoane și le scoate pe cele adăugate de ea) și trimite cereri educatoarei sau animatorului:
+// copil (familia adaugă persoane și le scoate pe cele adăugate de ea), 🔔 notificările (lista, ce primește, telefonul) și trimite cereri educatoarei sau animatorului:
 // absență, învoire, cine îl ia azi. Nimic de vânzare, nimic despre alți copii. La after-school și 🔐 codurile de predare
 // (le vede doar familia); jos, doar invitația la aplicația gratuită
 // pentru familii, cu codul centrului (zile de Premium, fără preț).
 import { h } from '../ui.js';
 import { api } from './api.js';
 import CUVINTE from './cuvinte.js';
+import { notificariFamilie, clopotel } from '../notificari-familie.js'; // 🔔 lista, preferințele și telefonul (comune cu școala)
 
 const AS = location.pathname.startsWith('/after-school');
 const B = AS ? '/after-school' : '/gradinita';
@@ -19,6 +20,8 @@ const data = (zi) => { const d = new Date(`${zi}T12:00:00Z`); return `${ZILE[d.g
 const scurt = (zi) => { const d = new Date(`${zi}T12:00:00Z`); return `${d.getUTCDate()} ${LUNI[d.getUTCMonth()]}`; };
 const azi = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(new Date());
 const card = (titlu, ...c) => h('section', { class: 'g-card' }, titlu ? h('h2', {}, titlu) : null, ...c.filter(Boolean));
+/** Cardul cu un id, ca notificările să ducă la el (#azi, #seara, #anunturi, #cereri, #plata). */
+const cuId = (id, el) => { if (el) el.id = id; return el; };
 
 export async function parinte(app, cod, trimis = null) {
   let d;
@@ -31,24 +34,33 @@ export async function parinte(app, cod, trimis = null) {
   const reia = (ok) => parinte(app, cod, typeof ok === 'string' ? ok : null);
   const { copil } = d;
   const necitite = d.anunturi.filter((a) => !a.citit).length;
+  const bara = h('span', {}, clopotel(h, d.notificari?.necitite || 0));
+  const laSchimbare = (n) => bara.replaceChildren(clopotel(h, n));
   app.replaceChildren(h('div', { class: 'g-layout g-parinte' },
-    h('header', { class: 'g-bara' }, h('span', { class: 'g-logo' }, tx('🧸 '), h('b', {}, copil.gradinita)), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-muted' }, copil.grupa)),
+    h('header', { class: 'g-bara' }, h('span', { class: 'g-logo' }, tx('🧸 '), h('b', {}, copil.gradinita)), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-muted' }, copil.grupa), bara),
     h('main', { class: 'g-pagina' },
       h('div', { class: 'g-titlu' }, h('h1', {}, `Bună ziua! Pagina lui ${copil.prenume}`), h('p', { class: 'g-muted' }, tx(`În ultimele 30 de zile: ${d.prezenta.prezente} zile la grădiniță${d.prezenta.absente ? `, ${d.prezenta.absente} ${d.prezenta.absente === 1 ? 'zi' : 'zile'} absent` : ''}.`))),
+      d.notificari ? notificariFamilie(h, { baza: `/api${B}/p/${encodeURIComponent(cod)}`, date: d.notificari, clasaCard: 'g-card', laSchimbare }) : null,
       saptamana(d),
       echipa(d),
-      preluare(d, cod, reia),
+      cuId('azi', preluare(d, cod, reia)),
       teme(d),
       AS ? extraAS(cod) : null, // 📈 raportul lunar, 🚶 orele de preluare, 🏫 temele de la învățătoare (parinte-as.js)
-      seara(d, cod),
-      anunturi(d, cod, necitite, reia),
-      plata(d),
+      cuId('seara', seara(d, cod)),
+      cuId('anunturi', anunturi(d, cod, necitite, reia)),
+      cuId('plata', plata(d)),
       optionale(d),
-      cereri(d, cod, reia, trimis),
+      cuId('cereri', cereri(d, cod, reia, trimis)),
       meniu(d),
       acasa(d),
       h('p', { class: 'g-mic' }, tx('Linkul acestei pagini e doar pentru familia copilului: nu îl dați mai departe. Dacă l-ați pierdut sau a ajuns la altcineva, cereți grădiniței un link nou.')))));
+  // deschisă dintr-o notificare de pe telefon (…#plata): la prima afișare, pagina merge la cardul potrivit
+  if (!sarit && location.hash.length > 1) {
+    sarit = true;
+    document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ block: 'start' });
+  }
 }
+let sarit = false;
 
 /** 🎒 Ce are în plus pagina familiei de la after-school, încărcat la nevoie (parinte-as.js). */
 function extraAS(cod) {
