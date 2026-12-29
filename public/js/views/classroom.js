@@ -32,7 +32,7 @@ import { diplomaCard } from './diplome.js';
 import { hartaCard } from './harta.js';
 import { dupaJoc as mascotaDupaJoc } from './mascota.js';
 import { postSauAsteapta, trimite as trimiteAsteptate, asteapta, pune, esteLocala } from '../outbox.js';
-import { amestecRand } from './amestec.js';
+import { amestecRand, faraGrabaAmestec } from './amestec.js';
 
 function go(path) {
   history.pushState(null, '', path);
@@ -675,7 +675,9 @@ export async function playPage({ params }) {
     // ce exersăm: lecțiile alese, nivelul și întrebările profesorilor (citite de shared/materii.js)
     // (un pachet de sezon ales ajunge în joc ca întrebări legate de lecția lui: sezon/alegere.js)
     const pj = alegere.pentruJoc(profQuestions);
-    localStorage.setItem('jocuri:mod-intrebari', JSON.stringify(pj.valori));
+    // 🔁 pornit din „Amestecul săptămânii” (views/amestec.js): jocul începe „Fără grabă”, o singură dată
+    const faraGraba = faraGrabaAmestec(c.id, game.id);
+    localStorage.setItem('jocuri:mod-intrebari', JSON.stringify(faraGraba ? { ...pj.valori, faraGraba } : pj.valori));
     localStorage.setItem('jocuri:intrebari-profesor', JSON.stringify({ items: pj.items }));
     // întrebările greșite de fiecare elev în jocurile trecute revin în duel (după numele din joc)
     localStorage.setItem('jocuri:reluari', JSON.stringify(Object.fromEntries(res.players.filter((p) => p.reluari?.length).map((p) => [p.name, p.reluari]))));

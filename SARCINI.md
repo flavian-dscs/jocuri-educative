@@ -524,8 +524,18 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
 - [x] Jocul: unul din cele 13 care folosesc lecțiile alese (implicit Escape Classroom, toată clasa); lecțiile trec prin
   „Ce exersăm azi?” (lecțiile din programă fără loc în lista de acolo se păstrează cu titlul lor). Reparat în treacăt:
   „▶ Exersează” din raport nu mai pierde lecția când ultima alegere a clasei era „Amestec din materii”.
-- [ ] **De hotărât (Flavian)**: jocul implicit (acum Escape Classroom, care are cronometru, dar și „Fără grabă”; alternativa:
-  Statuile); dacă amestecul intră și în „Ce facem azi” de vineri și în Testul săptămânii (§3.1 din analiză).
+- [x] **Hotărât (Flavian, 29.12.2026)**: la „Tu ce ai alege?” → rămâne **Escape Classroom, pornit „Fără grabă”**; la
+  „Ce facem azi” de vineri + Testul săptămânii → **„da”**. Făcut:
+  - jocul pornit din amestec începe cu durata 0 („🔁 Fără grabă”, fără ceas), la orice joc din listă (durata e comună, în
+    `public/games/shared/joc.js`): un semn de o singură dată (`jocuri:amestec-fara-graba`: clasa, jocul, ziua), pus de
+    „▶ Mai departe” și consumat la „▶ Pornește jocul” (`faraGraba` în `jocuri:mod-intrebari`); o durată aleasă pe ecranul
+    jocului rămâne doar pentru jocul acela, iar `jocuri:durata` (alegerea obișnuită) nu se schimbă;
+  - „📋 Ce facem azi”, vinerea: butonul „➕ Adaugă amestecul săptămânii” (nu se pune singur, nu se bifează singur) adaugă
+    pasul „🔁 Amestecul săptămânii” (15 min, link `/clasa/:id/amestec`); pe tablă, „▶ Deschide” deschide fereastra amestecului;
+  - „🏆 Marea provocare a săptămânii” (`server/test-saptamana.js`, singurul test al săptămânii; expediția clasei doar îl
+    numără): la copilul legat de o clasă, 3 din 10 întrebări din lecțiile amestecului clasei (`lectiiAmestec`, doar id-urile
+    lecțiilor; „🔁 Din recapitularea clasei tale” pe ecran); fără clasă sau cu amestecul în rezervă, ca înainte; medaliile,
+    recompensele și încercările neschimbate.
 - [ ] Jocurile nu au un număr fix de întrebări: ținta de 12–16 întrebări e aproximată prin 14 lecții (o întrebare din fiecare,
   pe rând); Escape Classroom are 9 răspunsuri corecte de dat, Statuile 8 runde.
 

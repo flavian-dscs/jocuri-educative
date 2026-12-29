@@ -543,10 +543,10 @@ router.get('/copii/:id/timp-bonus', (req, res) => {
 router.post('/copii/:id/timp-bonus', (req, res) => res.json(TB.porneste(copilul(req))));
 // ---------- Marea provocare a săptămânii (testul de recapitulare) ----------
 router.get('/copii/:id/marea-provocare', (req, res) => res.json(TS.stare(copilul(req))));
-router.post('/copii/:id/marea-provocare', (req, res) => {
+router.post('/copii/:id/marea-provocare', async (req, res) => {
   const s = copilul(req);
   if (F.ramas(s.id) === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
-  res.json(TS.porneste(s));
+  res.json(await TS.porneste(s));
 });
 router.post('/copii/:id/marea-provocare/:tid', (req, res) => res.json(TS.raspunde(copilul(req), req.params.tid, req.body?.raspunsuri)));
 // ---------- 🎓 Testul unității: 10 întrebări după ultima lecție a unității, cu calificativ și diplomă ----------

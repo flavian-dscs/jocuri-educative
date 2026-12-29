@@ -7808,7 +7808,7 @@ async function provocare(c) {
     pagina(
       h('div', { class: 'f-bara' }, h('div', { class: 'nume' }, `🏆 Marea provocare`, h('small', {}, `${t.trofeu.icon} ${t.trofeu.nume} · întrebarea ${i + 1} din ${t.intrebari.length}`)),
         h('div', { class: 'dreapta' }, h('div', { class: 'f-puncte' }, ...t.intrebari.map((_, k) => h('span', { class: k < i ? 'facut' : k === i ? 'acum' : '' }))))),
-      (cardQ = card(q.titlu ? h('div', { class: 'f-mic' }, `📘 ${q.titlu}`) : null, kooliCiteste(c, q, () => cardQ), q.visual ? h('div', { class: 'f-vizual' }, q.visual) : null, h('h2', { class: 'f-intrebare' }, q.prompt), butonSunet(q),
+      (cardQ = card(q.titlu ? h('div', { class: 'f-mic' }, q.amestec ? `🔁 Din recapitularea clasei tale · 📘 ${q.titlu}` : `📘 ${q.titlu}`) : null, kooliCiteste(c, q, () => cardQ), q.visual ? h('div', { class: 'f-vizual' }, q.visual) : null, h('h2', { class: 'f-intrebare' }, q.prompt), butonSunet(q),
         h('div', { class: `f-variante ${q.choices.length > 2 && q.choices.every((x) => String(x).length <= 28) ? 'doua' : ''}` }, variante))),
     );
   };

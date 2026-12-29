@@ -264,6 +264,13 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   clasa a greșit des; ~14 lecții, amestecate pe materii, cu motivul fiecăreia în fereastră (fără nume de elevi); vinerea,
   butonul e evidențiat („Vineri e ziua amestecului”). Jocul se alege din cele 13 care folosesc lecțiile (implicit Escape
   Classroom); lecțiile ajung bifate la „Ce exersăm azi?”. Sub 4 lecții: amestec din materii (articolul `clasa-amestecul-saptamanii`).
+  După hotărârea lui Flavian (29.12.2026): jocul pornit din amestec începe **„🔁 Fără grabă”** (fără ceas; o durată aleasă pe
+  ecranul jocului rămâne doar pentru jocul acesta, alegerea obișnuită nu se schimbă); vinerea, în „📋 Ce facem azi”, butonul
+  **„➕ Adaugă amestecul săptămânii”** pune pasul în plan cu o apăsare (pe tablă, „▶ Deschide” deschide amestecul); acasă, la
+  elevii legați de clasă, 3 din cele 10 întrebări ale „🏆 Marii provocări a săptămânii” vin din lecțiile amestecului clasei
+  („🔁 Din recapitularea clasei tale”; doar lecțiile, fără date despre alți copii sau învățător; cu amestecul în rezervă,
+  provocarea rămâne ca înainte). Articolele `clasa-amestecul-saptamanii`, `clasa-ce-facem-azi`, `clasa-plan-pe-tabla`,
+  `familie-marea-provocare` (nou) și `familie-leaga-scoala`.
 - **🎯 Nivelul potrivit, singur** (F1, acasă 6–10 ani): nivelul întrebărilor (🌱 Ușor / 🌿 Normal / 🌳 Greu) se potrivește
   după răspunsuri, pe fiecare materie, păstrat pe server (la fel pe orice dispozitiv): pornește de la clasa copilului, la Normal;
   după 4 răspunsuri bune la rând urcă un nivel, după 2 greșeli la rând coboară unul. Copilul vede doar cuvântul nivelului și

@@ -1078,8 +1078,20 @@
 
     // ---- cât durează jocul: până la capăt sau un anumit număr de minute (alege profesorul) ----
     const DURATE = [0, 5, 10, 15];
+    // 🔁 pornit din „Amestecul săptămânii” (platforma pune faraGraba în jocuri:mod-intrebari, o singură dată):
+    // jocul începe „Fără grabă” (până la capăt, fără ceas). O durată aleasă aici e doar pentru jocul acesta:
+    // alegerea obișnuită a profesorului (jocuri:durata), pentru celelalte jocuri, rămâne neatinsă.
+    const faraGraba = !ACASA && location.hash === '#platforma' && (() => {
+      try {
+        return JSON.parse(localStorage.getItem('jocuri:mod-intrebari') || '{}')?.faraGraba === true;
+      } catch {
+        return false;
+      }
+    })();
+    let durataAmestec = 0;
     const durataAleasa = () => {
       if (ACASA) return 0;
+      if (faraGraba) return durataAmestec;
       const v = Number(localStorage.getItem('jocuri:durata') || 0);
       return DURATE.includes(v) ? v : 0;
     };
@@ -1101,7 +1113,8 @@
         el('button', {
           class: `pastila ${durataAleasa() === m ? 'activ' : ''}`,
           onclick: () => {
-            localStorage.setItem('jocuri:durata', String(m));
+            if (faraGraba) durataAmestec = m;
+            else localStorage.setItem('jocuri:durata', String(m));
             butoane.forEach((b, i) => b.classList.toggle('activ', DURATE[i] === m));
           },
         }, m ? `⏱ ${m} minute` : '🔁 Până la capăt'),
@@ -1117,7 +1130,9 @@
       );
       // la schimbarea clasei, implicitul se poate schimba (pregătitoare și clasa I: fără limită)
       reimprospateazaGandire = () => gand.forEach((b, i) => b.classList.toggle('activ', GANDIRE[i][0] === gandireAleasa()));
-      return el('section', { class: 'card durata' }, el('h2', {}, '⏱ Cât durează jocul?'), el('div', { class: 'pastile' }, butoane),
+      return el('section', { class: 'card durata' }, el('h2', {}, '⏱ Cât durează jocul?'),
+        faraGraba ? el('p', { class: 'muted amestec-fara-graba' }, '🔁 Amestecul săptămânii: jocul pornește fără grabă, fără ceas. Dacă alegeți o durată, ea rămâne doar pentru jocul acesta.') : null,
+        el('div', { class: 'pastile' }, butoane),
         // la jocurile cu toată clasa nu e nicio țintă și niciun câștigător pe puncte
         el('p', { class: 'muted' }, joc.mod === 'clasa' ? 'Până la capăt: se joacă tot jocul. Pe timp: jocul se oprește când se termină timpul.' : 'Până la capăt: jocul se termină când cineva atinge ținta. Pe timp: la final câștigă cine are mai multe puncte.'),
         el('h2', { class: 'h-gandire' }, '🐢 Cât timp au copiii la fiecare întrebare?'), el('div', { class: 'pastile' }, gand),
