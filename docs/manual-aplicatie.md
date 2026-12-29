@@ -126,10 +126,10 @@ aplicația.”
 10. **Ce e nou** (pe versiuni)
 11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, programul pe 13 săptămâni, ideile de activități, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
     cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță, sosirea și plecarea (v138), dimineața grupei (v138), opționalele la grădinița privată și plățile primite (v138), notificările familiei (v138),
-    jurnalul de observații, fișa de apreciere și ciorna Raportului descriptiv (v138), acordurile părinților, stimulentul și „Masă sănătoasă”, trusa de pornire (v138)
+    jurnalul de observații, fișa de apreciere și ciorna Raportului descriptiv (v138), acordurile părinților, stimulentul și „Masă sănătoasă”, trusa de pornire (v138), înscrierile online și lista de așteptare, la grădinița privată (v138)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138), notificările familiei (v138),
-    tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138)
+    tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138), înscrierile online și lista de așteptare (v138)
 
 ## Unde stau articolele (sursa unică)
 
@@ -415,6 +415,21 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - **📝 Ciorna Raportului descriptiv** (grupa mare): propoziții fixe, fără AI, din fișă și din observațiile alese; textul se
   schimbă și se salvează; marcată „Ciornă, nu este documentul oficial”; tipărire (articolul `gradinita-raport-descriptiv`).
   În grădinița demo: observații, fișa inițială la grupa mare și o ciornă.
+- **📝 Înscrieri online și lista de așteptare (after-school și grădinița privată; analiza pieței A6)**: pagina nouă
+  **📝 Înscrieri** din meniu (directorul / administratorul și secretariatul / recepția). **▶️ Pornește înscrierile** dă un link
+  public (**📋 Copiază linkul**) și **🖨️ Afișul cu codul QR** (desenat pe server, fără servicii din afară). Formularul arată
+  numele centrului, descrierea, programele cu prețurile (din plata lunii) și opționalele, doar ca informație, și cere strictul
+  necesar: prenumele și numele copilului, vârsta și grupa dorită (grădinița) sau clasa și școala (after-school), programul,
+  luna de început, părintele, telefonul și/sau emailul, un mesaj și acordul de a fi contactat (fără CNP, dată de naștere sau
+  adresă). Împotriva roboților: câmp ascuns, cel puțin 4 secunde de completare, cel mult 5 cereri pe oră de pe o rețea.
+  Familia primește codul cererii și vede cu el doar starea și mesajul centrului (**🔎 Vezi starea cererii**). Cererile au
+  starea nouă → **💬 Contactată** → **✓ Acceptă** (copilul intră în grupa aleasă, fără cont pentru familie) / **⏳ Pe lista de
+  așteptare** / **✕ Respinge** / **↩︎ Retrasă de familie**, notițe interne și mesajul pentru familie; filtre după stare,
+  program (și grupa dorită) și luna de început. Lista de așteptare e în ordinea cererilor; directorul o schimbă cu ▲ ▼ și
+  motivul, trecut în **🕓 Istoricul cererii**. **🪑 Locurile** pe grupă și pe program arată locurile libere (o grupă plină nu
+  mai primește copii). Cererile acceptate, respinse sau retrase se șterg singure după 6 luni. Nu există la grădinița de
+  stat (acolo înscrierea e prin SIIIR). After-school-ul demo are înscrierile pornite, 6 cereri și lista de așteptare
+  (articolele `after-school-inscrieri`, `after-school-inscriere-familie`, `gradinita-inscrieri`, `gradinita-inscriere-familie`).
 
 ### v137 (publicată pe 28.12.2026)
 - **🧸 Portalul grădiniței arată ca platforma școlii** (cerut de Flavian pe 28.12: „același UI UX și într-o parte și în

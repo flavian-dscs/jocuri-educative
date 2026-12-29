@@ -185,6 +185,7 @@ function meniu() {
     MODULE.idei || AS ? navLink(`${B}/idei`, '💡', AS ? 'Idei după teme' : 'Idei de activități') : null,
     roleAdmin() ? navLink(`${B}/grupe`, '🧩', t('Grupele și educatoarele')) : null,
     info.poate.acorduri ? navLink(`${B}/acorduri`, '✍️', 'Acordurile părinților') : null,
+    info.inscrieri ? navLink(`${B}/inscrieri`, '📝', 'Înscrieri') : null,
     info.poate.personal ? navLink(`${B}/personal`, '👥', 'Personalul') : null,
     birouHrana() ? navLink(`${B}/portii`, '🍲', 'Porțiile pentru mâine') : null,
     birouHrana() ? navLink(`${B}/hrana`, '💰', g.privat ? 'Situația lunară de plată' : 'Hrana pe lună') : null,
@@ -226,6 +227,7 @@ function intrare(mesajText) {
 
 async function porneste() {
   if (location.pathname.startsWith(`${B}/p/`)) return (await import('./parinte.js')).parinte(app, location.pathname.split('/')[3]);
+  if (location.pathname.startsWith(`${B}/inscriere/`)) return (await import('./inscriere.js')).inscriere(app, location.pathname.split('/').slice(3)); // 📝 formularul public și starea cererii
   try {
     stare.eu = await api.get(`${B}/eu`);
   } catch (e) {
@@ -326,6 +328,7 @@ async function ruta() {
     if (p === '/acorduri' && stare.info.poate.acorduri) return await acorduriPagina();
     if (p === '/stimulent' && stare.info.poate.stimulent) return await stimulentPagina();
     if (p === '/pornire' && stare.info.pornire) return await pornirePagina();
+    if (p === '/inscrieri' && stare.info.inscrieri) return await (await import('./inscrieri.js')).inscrieriPagina({ stare, B, app, t, pagina, card, nota, eroare, btn, link, dialog, mesaj, mergi, numeLuna });
     if (p === '/ajutor') return await ajutorPagina();
     if (p === '/tura' && AS) return await turaAS('tura');
     if (p === '/tura/orele' && AS && roleAdmin()) return await turaAS('orar');
@@ -359,6 +362,7 @@ function acasa() {
       : info.gradinita.role === 'contabilitate'
         ? card('📅 Prezența pe lună, pentru hrană', h('p', { class: 'g-mic' }, 'Alegeți grupa: vedeți tabelul de lucru al lunii, de tipărit sau pentru Excel.'), h('div', { class: 'g-scurtaturi' }, ...(info.toate_grupele || []).map((x) => link(x.nume, `${B}/luna/${x.id}`))))
         : card('🧩 Nicio grupă încă', h('p', {}, roleAdmin() ? t('Începeți cu grupele: apăsați „🧩 Grupele și educatoarele”, faceți grupele și alegeți educatoarele. Apoi adăugați copiii, cu mâna sau din Excel.') : t('Directorul nu v-a trecut încă la o grupă. Când o face, grupa apare aici.'))),
+    info.inscrieri?.noi ? h('p', { class: 'g-nota' }, `📝 ${info.inscrieri.noi === 1 ? 'O cerere nouă' : `${info.inscrieri.noi} cereri noi`} de înscriere. `, link('Deschide „📝 Înscrieri”', `${B}/inscrieri`, '')) : null,
     stare.info.poate.anunt_toata ? anuntToata() : null,
     AS && stare.info.poate.personal ? familiiAcasa() : null,
     !AS && stare.info.poate.personal && !info.gradinita.privat ? scoalaCoordonatoare() : null,

@@ -10,6 +10,7 @@
 // 🚶 Tura de la școli: cele două școli, orele de preluare pe zile, cine merge azi, bifele de azi (unul „nu era la școală”).
 // 📒 Un copil legat de un elev al școlii demo (dacă există), cu o temă de la învățătoare pentru azi.
 // 📈 Luna trecută: prezența, temele, activitățile și jocul de după teme, plus rapoartele lunare trimise la patru copii.
+// 📝 Înscrierile online sunt pornite: 6 cereri inventate în stări diferite, două pe lista de așteptare, locurile grupelor.
 const crypto = require('node:crypto');
 const { all, one, run } = require('./db');
 const G = require('./gradinita');
@@ -20,6 +21,7 @@ const T = require('./as-tura'); // 🚶 tura de preluare de la școli
 const SC = require('./as-scoala'); // 📒 legătura cu școala (temele de la învățătoare)
 const RL = require('./as-raport-luna'); // 📈 raportul lunar
 const AC = require('./gradinita-acorduri'); // ✍️ acordurile părinților
+const I = require('./inscrieri'); // 📝 înscrierile online: pornite, 6 cereri, lista de așteptare
 const { hashPassword } = require('./auth');
 
 const NUME_ORG = 'After-school demo „Ghiozdanul vesel”';
@@ -175,6 +177,8 @@ function refa(admin) {
     ids.forEach((a, j) => { if (j < 2 || i % 3) run("INSERT INTO gr_acord_raspunsuri (acord_id, copil_id, versiune, da, semnatura, la) VALUES (?, ?, 1, ?, ?, datetime('now', ?))", a, c.id, j === 2 && i % 4 === 1 ? 0 : 1, `${MAME[i % MAME.length]} ${c.nume}, mama`, `-${10 - (i % 7)} days`); });
   });
   expeditieDemo(org);
+  const grupeIds = all('SELECT id FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY id', org.id).map((x) => x.id);
+  I.demo(org, grupeIds, toti[toti.length - 1]);
   return { id: org.id, name: org.name };
 }
 

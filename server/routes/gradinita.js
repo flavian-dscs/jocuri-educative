@@ -20,6 +20,7 @@ const ASC = require('./as-centru'); // 🎒 🚶 tura de preluare, 📒 temele d
 const NF = require('../notificari-familii'); // 🔔 notificările familiilor (pagina părinților)
 const AC = require('../gradinita-acorduri'); // ✍️ acordurile părinților
 const SM = require('../gradinita-stimulent'); // 💶 stimulentul și „Masă sănătoasă”; 🚀 trusa de pornire
+const I = require('../inscrieri'); // 📝 înscrierile online și lista de așteptare (after-school și grădinița privată)
 
 function faRuter(tip = 'gradinita') {
 const AS = tip === 'after_school';
@@ -107,6 +108,17 @@ if (AS) {
   router.delete('/p/:cod/predare/zi/:id', (req, res) => res.json({ preluare: A.stergeCodZi(copilParinte(req), req.params.id) }));
   ASC.familie(router, copilParinte); // 🚶 orele de preluare, 📒 legătura cu școala, 📈 rapoartele lunare
 }
+
+// ---------------------------------------------------------------- 📝 înscrierile online (fără cont): formularul și starea cererii
+// Doar la after-school și la grădinița privată, cu înscrierile pornite de centru (server/inscrieri.js).
+function centruInscriere(req) {
+  const c = I.centruDupaCod(req.params.cod, tip);
+  if (!Produse.pornit(tip) && !c.demo) throw new HttpError(403, AS ? 'Pagina after-school-ului nu este deschisă încă.' : 'Pagina grădiniței nu este deschisă încă.');
+  return c;
+}
+router.get('/inscriere/:cod', (req, res) => res.json(I.formular(centruInscriere(req))));
+router.post('/inscriere/:cod', (req, res) => res.status(201).json({ cod: I.trimite(centruInscriere(req), req.body || {}, req.ip).cod }));
+router.get('/inscriere-stare/:cod', (req, res) => res.json(I.stare(req.params.cod, tip, req.ip)));
 
 // ---------------------------------------------------------------- de aici: doar cu cont
 router.use(requireUser);
@@ -198,6 +210,7 @@ router.get('/:orgId', (req, res) => {
     poate: { grupe: G.eAdmin(g), personal: G.eConducere(g), meniu: G.eAdmin(g), anunt_toata: G.eConducere(g), prezenta_luna: G.eAdmin(g) || g.role === 'contabilitate' || g.role === 'profesor', acorduri: veziAcorduri(g), stimulent: !AS && !g.privat && ['director', 'secretariat', 'contabilitate'].includes(g.role) },
     pornire: !AS && G.eConducere(g) ? SM.rezumatPornire(g) : undefined, // 🚀 trusa de pornire (directorul)
     zi, grupe, niveluri: AS ? { combinata: 'Grupa after-school' } : G.NIVELURI, programe: AS ? {} : G.PROGRAME, alergeni: G.ALERGENI, mese: AS ? MESE_AS : G.MESE, motive: G.MOTIVE, tipuri: G.tipuriPentru(tip), stari: G.STARI, zile_aviz: G.ZILE_AVIZ,
+    inscrieri: I.are(g) && G.eAdmin(g) ? { noi: I.noi(g) } : null,
     toate_grupele: G.eAdmin(g) || g.role === 'contabilitate' ? all('SELECT id, nume FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY nume', g.id) : undefined,
   });
 });
@@ -733,6 +746,41 @@ router.get('/:orgId/cluburi/:id/copii', (req, res) => { cuOptionale(req.gradinit
 router.post('/:orgId/cluburi', (req, res) => { cuOptionale(req.gradinita); editHrana(req.gradinita); const c = H.salveazaClub(req.gradinita, null, req.body || {}); jurnalClub(req, 'adăugat', req.body); res.status(201).json({ cluburi: c }); });
 router.put('/:orgId/cluburi/:id', (req, res) => { cuOptionale(req.gradinita); editHrana(req.gradinita); const c = H.salveazaClub(req.gradinita, Number(req.params.id), req.body || {}); jurnalClub(req, 'schimbat', req.body); res.json({ cluburi: c }); });
 router.delete('/:orgId/cluburi/:id', (req, res) => { cuOptionale(req.gradinita); editHrana(req.gradinita); const c = H.stergeClub(req.gradinita, Number(req.params.id)); log(req.user.id, req.gradinita.id, `${CE}: opțional scos`, { id: Number(req.params.id) }); res.json({ cluburi: c }); });
+
+// ---------------------------------------------------------------- 📝 înscrierile (directorul / administratorul și secretariatul / recepția)
+// Setările (pornit, descrierea, locurile) și ordinea listei de așteptare: doar directorul (administratorul).
+const cuInscrieri = (req) => { I.cuInscrieri(req.gradinita); doarAdmin(req.gradinita); return req.gradinita; };
+const linkInscriere = (req, cod) => `${req.protocol}://${req.get('host')}${BAZA}/inscriere/${cod}`;
+router.get('/:orgId/inscrieri', (req, res) => {
+  const g = cuInscrieri(req);
+  const r = I.lista(g);
+  res.json({ ...r, link: linkInscriere(req, r.setari.cod), poate: { setari: G.eConducere(g), ordine: G.eConducere(g) } });
+});
+router.put('/:orgId/inscrieri/setari', (req, res) => {
+  const g = cuInscrieri(req);
+  doarConducere(g);
+  const s = I.salveazaSetari(req.user, g, req.body || {});
+  log(req.user.id, g.id, `${CE}: setările înscrierilor`, { pornit: s.pornit });
+  res.json({ setari: s, link: linkInscriere(req, s.cod) });
+});
+router.post('/:orgId/inscrieri/link-nou', (req, res) => {
+  const g = cuInscrieri(req);
+  doarConducere(g);
+  const s = I.linkNou(g);
+  log(req.user.id, g.id, `${CE}: link nou pentru înscrieri`, {});
+  res.json({ setari: s, link: linkInscriere(req, s.cod) });
+});
+/** 🖨️ Afișul de tipărit: numele centrului, linkul și codul QR (SVG făcut aici, fără servicii din afară). */
+router.get('/:orgId/inscrieri/afis', async (req, res) => {
+  const g = cuInscrieri(req);
+  const s = I.setari(g.id);
+  const link = linkInscriere(req, s.cod);
+  res.json({ centru: g.name, link, pornit: s.pornit, descriere: s.descriere, contact: s.contact, qr: await QRCode.toString(link, { type: 'svg', margin: 1, errorCorrectionLevel: 'M' }) });
+});
+router.put('/:orgId/inscrieri/:id', (req, res) => { const g = cuInscrieri(req); I.schimba(req.user, g, req.params.id, req.body || {}); res.json({ ok: true }); });
+router.post('/:orgId/inscrieri/:id/accepta', (req, res) => { const g = cuInscrieri(req); res.json(I.accepta(req.user, g, req.params.id, req.body || {})); });
+router.post('/:orgId/inscrieri/:id/muta', (req, res) => { const g = cuInscrieri(req); doarConducere(g); I.muta(req.user, g, req.params.id, req.body || {}); res.json({ ok: true }); });
+router.delete('/:orgId/inscrieri/:id', (req, res) => { const g = cuInscrieri(req); I.sterge(req.user, g, req.params.id); res.json({ ok: true }); });
 
 // 🎒 mesajele de eroare ale after-school-ului, cu cuvintele lui (animator, administrator, recepție)
 if (AS) router.use((err, _req, _res, next) => { if (err && typeof err.message === 'string') err.message = G.textAS(err.message); next(err); });
