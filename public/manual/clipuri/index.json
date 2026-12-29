@@ -469,11 +469,11 @@
   },
   "clasa-ce-facem-azi": {
    "fisier": "clasa-ce-facem-azi.webm",
-   "hash": "1d275724c9d47039",
-   "durata": 18.2,
-   "marime": 463287,
+   "hash": "13788a590575235a",
+   "durata": 23.8,
+   "marime": 349413,
    "rol": "profesor",
-   "facut": "2026-12-23",
+   "facut": "2026-12-29",
    "voce": "",
    "pasi": [
     {
@@ -481,19 +481,23 @@
      "text": "În meniul „Clasa mea”, apăsați **„📋 Ce facem azi”** (sau butonul cu același nume de pe pagina clasei)."
     },
     {
-     "t": 3.5,
+     "t": 5,
      "text": "La **„➕ Adaugă un pas”**, apăsați pe pașii gata făcuți (salutul, înviorarea, pauza, cântecul și altele)."
     },
     {
-     "t": 7,
+     "t": 8.5,
      "text": "Pentru un joc, o poveste sau o lecție animată, apăsați **„🎮 Un joc cu clasa…”**, **„📚 O poveste…”** sau **„🎬 O lecție animată…”** și alegeți din listă."
     },
     {
-     "t": 11.3,
+     "t": 12.7,
+     "text": "Vinerea, sus apare **„➕ Adaugă amestecul săptămânii”**: o apăsare pune în plan pasul „🔁 Amestecul săptămânii” (15 minute). Nu se adaugă singur."
+    },
+    {
+     "t": 16.9,
      "text": "Pentru un pas al dumneavoastră, scrieți textul în căsuța de jos și apăsați **„Adaugă”**."
     },
     {
-     "t": 14.4,
+     "t": 20,
      "text": "Schimbați textul sau minutele direct în listă; mutați pașii cu ↑ și ↓; ștergeți un pas cu ✕."
     }
    ]
@@ -778,11 +782,11 @@
   },
   "clasa-plan-pe-tabla": {
    "fisier": "clasa-plan-pe-tabla.webm",
-   "hash": "2cf095de4ddecd7f",
-   "durata": 12.9,
-   "marime": 300951,
+   "hash": "f38efc5dcff2f9af",
+   "durata": 20.5,
+   "marime": 344552,
    "rol": "profesor",
-   "facut": "2026-12-23",
+   "facut": "2026-12-29",
    "voce": "",
    "pasi": [
     {
@@ -790,19 +794,19 @@
      "text": "Deschideți **„📋 Ce facem azi”** și apăsați **„▶ Arată pe tablă”**."
     },
     {
-     "t": 2.4,
+     "t": 4.5,
      "text": "Pasul de acum apare mare, sub eticheta ACUM."
     },
     {
-     "t": 4.5,
-     "text": "Apăsați **„▶ Deschide”** ca să deschideți direct jocul, povestea sau lecția pasului."
+     "t": 6.5,
+     "text": "Apăsați **„▶ Deschide”** ca să deschideți direct jocul, povestea sau lecția pasului (la „🔁 Amestecul săptămânii”: fereastra amestecului)."
     },
     {
-     "t": 7.5,
+     "t": 10.7,
      "text": "Apăsați **„⏱ … minute”** ca să porniți numărătoarea inversă pentru pas."
     },
     {
-     "t": 10.1,
+     "t": 15.6,
      "text": "Când ați terminat pasul, apăsați **„✓ Gata, mai departe”**."
     }
    ]
