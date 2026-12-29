@@ -64,7 +64,7 @@ export async function exerseazaLectia(cls, lessonId, titlu, subject) {
                 try {
                   vechi = JSON.parse(localStorage.getItem(k) || '{}') || {};
                 } catch {}
-                localStorage.setItem(k, JSON.stringify({ nivel: 'normal', profesor: 'amestecat', ...vechi, lectii: lessonId ? [lessonId] : [], ...(!lessonId && subject ? { materii: [subject] } : {}) }));
+                localStorage.setItem(k, JSON.stringify({ nivel: 'normal', profesor: 'amestecat', ...vechi, sursa: lessonId ? 'lectie' : 'materii', amestec: null, lectii: lessonId ? [lessonId] : [], ...(!lessonId && subject ? { materii: [subject] } : {}) }));
                 if (!lessonId && subject) {
                   // fără lecție: doar materia respectivă (setările jocurilor copilăriei)
                   let st = {};

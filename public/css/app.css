@@ -384,6 +384,16 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .chip-mic { display: inline-block; padding: 1px 8px; margin: 2px 4px 2px 0; border-radius: 99px; font-size: .78rem; font-weight: 700; background: var(--bad-bg); color: var(--bad); }
 .chip-mic.bun { background: var(--good-bg); color: var(--good); }
 .joc-alege { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+/* 🔁 Amestecul săptămânii: rândul de pe pagina clasei (vinerea, evidențiat) și fereastra cu lecțiile */
+.amestec-rand { display: flex; align-items: center; gap: 10px 14px; flex-wrap: wrap; margin-bottom: 12px; padding: 10px 12px; border: 1px dashed var(--line-strong); border-radius: var(--radius); }
+.amestec-rand.vineri { background: var(--info-bg); border: 2px solid var(--primary); }
+.amestec-rand > span { flex: 1 1 260px; min-width: 0; }
+.amestec-rezumat { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.amestec-grupa { display: grid; gap: 6px; }
+.amestec-lectie { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 10px; align-items: center; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.amestec-lectie .titlu { font-weight: 700; overflow-wrap: anywhere; }
+.amestec-semne { display: flex; flex-wrap: wrap; gap: 4px; justify-content: flex-end; }
+@media (max-width: 520px) { .amestec-lectie { grid-template-columns: minmax(0, 1fr); } .amestec-semne { justify-content: flex-start; } }
 .grid-2 .greu-item { grid-template-columns: minmax(0, 1fr) 110px auto; }
 .grid-2 .greu-item .procent { min-width: 0; }
 .tema-cod { font-size: 2.6rem; font-weight: 900; letter-spacing: .2em; text-align: center; background: #fff8e1; border: 2px dashed #f5b301; border-radius: 14px; padding: 10px; font-family: ui-monospace, monospace; }

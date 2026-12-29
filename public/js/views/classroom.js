@@ -32,6 +32,7 @@ import { diplomaCard } from './diplome.js';
 import { hartaCard } from './harta.js';
 import { dupaJoc as mascotaDupaJoc } from './mascota.js';
 import { postSauAsteapta, trimite as trimiteAsteptate, asteapta, pune, esteLocala } from '../outbox.js';
+import { amestecRand } from './amestec.js';
 
 function go(path) {
   history.pushState(null, '', path);
@@ -207,7 +208,12 @@ export async function classPage({ params, refresh }) {
     }),
     card(
       '▶ Joacă cu clasa',
-      h('div', { class: 'actions' }, playButtons, !licenseOk ? h('span', { class: 'badge bad' }, 'Licența școlii nu este activă') : null),
+      h(
+        'div',
+        {},
+        amestecRand(c, games, { disabled: !licenseOk || d.students.length < 2, title: !licenseOk ? 'Licența școlii nu este activă' : d.students.length < 2 ? 'Adăugați cel puțin 2 elevi' : '' }),
+        h('div', { class: 'actions' }, playButtons, !licenseOk ? h('span', { class: 'badge bad' }, 'Licența școlii nu este activă') : null),
+      ),
     ),
     bannerIarna(),
     h('p', { class: 'muted small indiciu-meniu' }, '👈 Temele, fișele, poveștile, steluțele, mascota și celelalte sunt în meniul din stânga, la „Clasa mea”.'),

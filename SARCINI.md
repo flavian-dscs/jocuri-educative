@@ -506,6 +506,24 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
   repovestite de noi (da/nu); sărbătorile religioase în pachetele de sezon (pe partea de tradiții, cu varianta fără);
   ce platformă era „Edus” (căutarea nu a găsit-o); ordinea vocii când vin creditele (propunerea: poveștile de 5–6 ani).
 
+### Ș2. 🔁 Amestecul săptămânii (v139)
+- [x] Butonul **„🔁 Amestecul săptămânii”** pe pagina clasei (cardul „▶ Joacă cu clasa”), mereu acolo; vinerea evidențiat,
+  cu „Vineri e ziua amestecului” (fără presiune, fără serii).
+- [x] Lecțiile (`server/amestec.js`, `GET /api/classes/:id/amestec`): predate acum ~1 săptămână (4–10 zile), ~3 săptămâni
+  (17–25 zile), ~2 luni (49–63 zile), din lecțiile animate predate la tablă, „Am predat azi”, lecțiile folosite cu clasa în
+  jocuri/teme/fișe și planificarea calendaristică salvată (lecțiile unității împărțite pe săptămânile ei); plus lecțiile grele
+  (sub 70% corecte în ultimele 90 de zile, aceleași date ca „Ce le e greu elevilor”). Ținta 14: 4 + 4 + 3 + 3, materiile
+  amestecate. Istoric subțire: completează cu alte lecții predate (cu vechimea lor); sub 4 lecții, amestec din materii.
+- [x] Fereastra cu motivul fiecărei lecții, fără nume de copii; doar profesorii clasei și directorul (testul
+  `test/amestec-saptamanii.test.js`).
+- [x] Jocul: unul din cele 13 care folosesc lecțiile alese (implicit Escape Classroom, toată clasa); lecțiile trec prin
+  „Ce exersăm azi?” (lecțiile din programă fără loc în lista de acolo se păstrează cu titlul lor). Reparat în treacăt:
+  „▶ Exersează” din raport nu mai pierde lecția când ultima alegere a clasei era „Amestec din materii”.
+- [ ] **De hotărât (Flavian)**: jocul implicit (acum Escape Classroom, care are cronometru, dar și „Fără grabă”; alternativa:
+  Statuile); dacă amestecul intră și în „Ce facem azi” de vineri și în Testul săptămânii (§3.1 din analiză).
+- [ ] Jocurile nu au un număr fix de întrebări: ținta de 12–16 întrebări e aproximată prin 14 lecții (o întrebare din fiecare,
+  pe rând); Escape Classroom are 9 răspunsuri corecte de dat, Statuile 8 runde.
+
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
 Hotărâte de Flavian pe 26.12.2026 (făcute în v134, publicată pe 27.12.2026):
