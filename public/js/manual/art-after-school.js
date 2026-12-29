@@ -480,4 +480,39 @@ export default [
       'Notificările se șterg singure după 90 de zile.',
     ],
   },
+  {
+    id: 'after-school-acorduri',
+    titlu: 'Cum cer acordurile părinților (drumul de la școală, ieșiri, fotografii)?',
+    roluri: ['director', 'secretariat', 'profesor'],
+    pagini: [],
+    cuvinte: 'acord acorduri consimtamant semnatura parinte preluare de la scoala drum iesiri fotografii album crema soare gdpr da nu lista tiparit',
+    pasi: [
+      'În meniul din stânga deschideți **✍️ Acordurile părinților** (administratorul face lista; recepția și animatorii o văd).',
+      'La „➕ Adaugă un acord”, apăsați **+ Adaugă** la modelele propuse (drumul de la școală la after-school, ieșirile, fotografiile, crema de soare) sau **✍️ Scrie un acord nou**, apoi **+ Adaugă acordul**.',
+      'Părintele vede acordul pe pagina copilului și răspunde „Da” sau „Nu”, cu numele lui ca semnătură; păstrăm data și ora.',
+      'În grupă, fila **✍️ Acordurile** arată fiecare copil: ✅ Da, ❌ Nu, ⚠️ text vechi, — fără răspuns. Apăsați numele copilului pentru istoric.',
+      'La „🖨️ Lista pentru un acord” apăsați acordul și **🖨️ Tipărește** (de exemplu, lista copiilor care pot fi luați de la școală).',
+    ],
+    note: [
+      'Fără răspuns înseamnă „Nu”. Dacă schimbați textul cu **✏️ Schimbă textul**, părinții sunt întrebați din nou; răspunsurile vechi rămân în istoric.',
+      'Textele propuse sunt un model propus, de verificat cu un jurist înainte să le folosiți.',
+      'Cu **🗑️ Scoate din listă** acordul nu mai apare la părinți; istoricul rămâne.',
+    ],
+  },
+  {
+    id: 'after-school-acorduri-parinte',
+    titlu: 'Cum răspund la acordurile cerute de after-school?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'parinte acord semnez semnatura da nu schimb raspunsul retrag acordul drum scoala',
+    pasi: [
+      'Pe pagina copilului, la „✍️ Acordurile”, citiți tot textul.',
+      'Scrieți numele dumneavoastră ca semnătură și apăsați **✅ Da, sunt de acord** sau **❌ Nu sunt de acord**.',
+      'Răspunsul îl schimbați oricând cu **✏️ Schimbă răspunsul**.',
+    ],
+    note: [
+      'Cât timp nu răspundeți, after-school-ul socotește răspunsul „Nu”. Dacă textul se schimbă, vi se cere din nou răspunsul.',
+      'Scrieți doar numele: fără CNP, serie de buletin sau alte numere.',
+    ],
+  },
 ];

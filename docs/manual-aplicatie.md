@@ -126,10 +126,10 @@ aplicația.”
 10. **Ce e nou** (pe versiuni)
 11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, programul pe 13 săptămâni, ideile de activități, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
     cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță, sosirea și plecarea (v138), dimineața grupei (v138), opționalele la grădinița privată și plățile primite (v138), notificările familiei (v138),
-    jurnalul de observații, fișa de apreciere și ciorna Raportului descriptiv (v138)
+    jurnalul de observații, fișa de apreciere și ciorna Raportului descriptiv (v138), acordurile părinților, stimulentul și „Masă sănătoasă”, trusa de pornire (v138)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138), notificările familiei (v138),
-    tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138)
+    tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138)
 
 ## Unde stau articolele (sursa unică)
 
@@ -263,6 +263,17 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   săptămâna copilului pe scurt (zilele, poveștile, jocurile, picturile, ce a apărut în poieniță), 3 întrebări de pus la masă
   și **🖨️ Tipăriți fișa**: două pagini A4 (fișa copilului: încercuiește, numără și colorează, unește perechile, după vârstă;
   pagina pentru frigider). Tema: cea din 📚 Împreună sau din calendarul anului școlar (articolul nou `familie-mici-frigider`).
+- **✍️ Acordurile părinților (grădinița și after-school-ul)**: directorul face lista din modelele propuse (fotografii în
+  albumul grupei, pe pagina publică, ieșirile, informarea despre rapoarte, crema de soare; la after-school și drumul de la
+  școală; textele: model propus, de verificat cu un jurist) sau scrie un acord; părintele răspunde „Da” sau „Nu” cu numele
+  ca semnătură și își poate schimba răspunsul oricând (istoricul rămâne). Textul schimbat cere din nou răspunsul; fără
+  răspuns = „Nu”. Fila grupei „✍️ Acordurile”: fiecare copil, istoricul și lista de tipărit pentru un acord (articolele
+  `gradinita-acorduri`, `gradinita-acorduri-grupa`, `gradinita-acorduri-parinte`, `after-school-acorduri`, `after-school-acorduri-parinte`).
+- **💶 Stimulentul educațional și „Masă sănătoasă” (grădinița de stat)**: tabelul lunii pe grupă, din prezența notată
+  (prezent, absent pentru boală, cu alt motiv, fără motiv, coloana de completat pentru absențele motivate), bifele puse de
+  director, porțiile pe zi; de tipărit și pentru Excel. Tabel de lucru, nu documentul oficial (articolul `gradinita-stimulent`).
+- **🚀 Trusa de pornire (grădinița)**: opt pași bifați singuri din datele reale, datele grădiniței și scrisoarea pentru
+  părinți, de tipărit (articolul `gradinita-pornire`).
 - **🎲 Jocurile clasei** (acasă): toate cele 19 jocuri de la școală, într-un singur loc pe ecranul copilului, cu modurile
   fiecăruia (singur, cu Kooli, cu familia, cu un prieten) și cu explicația celor care se deschid mai târziu; pentru părinte,
   **🎲 Jocurile acasă** în Zona părintelui (articolul `familie-jocurile-clasei`).

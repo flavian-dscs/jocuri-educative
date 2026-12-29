@@ -543,3 +543,60 @@ details.g-lunar > summary { cursor: pointer; }
 .g-scoli li { padding: 6px 0; border-bottom: 1px solid var(--g-linie); flex-wrap: nowrap; }
 .g-scoli li b { min-width: 0; }
 @media (max-width: 600px) { .g-orar-zile { flex-wrap: nowrap; } .g-orar-zile label { flex: 1; min-width: 0; } .g-ora-in { width: 100%; padding: 6px 2px; } }
+/* ✍️ acordurile părinților (portalul și pagina familiei) */
+.g-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.g-acord-staff, .g-acord { border: 1px solid var(--g-linie); border-radius: 12px; padding: 10px 12px; display: grid; gap: 6px; }
+.g-acord.nedat, .g-acord.vechi { border-color: #facc15; background: #fffbeb; }
+.g-acord.da { border-color: #bbf7d0; }
+.g-acord.nu { border-color: #fecaca; }
+.g-acord p { margin: 0; }
+.g-acord-butoane { display: flex; flex-wrap: wrap; gap: 8px; }
+.g-acord-butoane .g-btn { min-height: 44px; }
+ul.g-modele { list-style: none; padding: 0; margin: 6px 0 0; }
+ul.g-modele li { border-bottom: 1px solid var(--g-linie); padding: 6px 0; }
+ul.g-modele li p { margin: 2px 0 0; }
+.g-matrice th { font-size: .8rem; font-weight: 600; max-width: 9rem; vertical-align: bottom; }
+.g-acord-nr { display: inline-block; min-width: 1.4em; border-radius: 999px; background: #ede9fe; text-align: center; }
+.g-acord-cel { text-align: center; }
+.g-acord-cel.verde { background: #f0fdf4; }
+.g-acord-cel.rosu { background: #fef2f2; }
+.g-acord-cel.galben { background: #fefce8; }
+.g-nume-btn { font: inherit; background: none; border: 0; padding: 0; color: var(--g-mov, #5b21b6); text-decoration: underline; cursor: pointer; text-align: left; }
+/* 💶 stimulentul și „Masă sănătoasă” */
+.g-alerta-info { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 14px; padding: 10px 14px; margin: 0 0 12px; }
+.g-centrat { text-align: center; }
+.g-de-completat { min-width: 6rem; }
+.g-stimulent th { font-size: .82rem; }
+.g-stimulent input[type=checkbox] { width: 22px; height: 22px; }
+.doar-tipar { display: none; }
+/* 🚀 trusa de pornire */
+.g-progres { width: 100%; height: 14px; accent-color: var(--g-mov, #6d28d9); margin: 0 0 12px; }
+ol.g-pasi { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+ol.g-pasi li { border: 1px solid var(--g-linie); border-radius: 12px; padding: 10px 12px; display: grid; gap: 4px; }
+ol.g-pasi li.facut { background: #f0fdf4; border-color: #bbf7d0; }
+ol.g-pasi li p { margin: 0; }
+.g-pas-semn { font-size: 1.2rem; }
+/* 📄 scrisoarea pentru părinți: o pagină A4 */
+.g-scrisoare { max-width: 720px; margin: 0 auto; background: #fff; padding: 32px 40px; border: 1px solid var(--g-linie); border-radius: 8px; line-height: 1.55; font-size: 1rem; }
+.g-scrisoare header { border-bottom: 1px solid #ddd; padding-bottom: 8px; margin-bottom: 12px; }
+.g-scrisoare-data { text-align: right; }
+.g-scrisoare-semn { margin-top: 24px; }
+@media print {
+  .doar-tipar { display: block !important; }
+  .g-semnaturi { display: flex !important; margin-top: 32px; }
+  .g-alerta-info { border: 0; padding: 0; }
+  .g-scrisoare { border: 0; padding: 0; max-width: none; font-size: 11.5pt; }
+  .g-stimulent input[type=checkbox] { width: 14px; height: 14px; }
+}
+.g-stimulent td { vertical-align: middle; }
+@media (max-width: 600px) {
+  .g-stimulent tr, .g-matrice tr { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; }
+  .g-stimulent td.g-cap, .g-matrice td.g-cap { flex-basis: 100%; }
+  .g-stimulent td.g-nr, .g-stimulent td.g-de-completat { display: none; }
+  .g-stimulent td, .g-matrice td { padding: 2px 0; background: none; }
+  .g-stimulent td.g-centrat { display: inline-flex; align-items: center; gap: 6px; }
+  .g-stimulent td[data-e]::before { margin-right: 2px; }
+  .g-matrice td:not(.g-cap) { flex-basis: 100%; display: flex; justify-content: space-between; gap: 8px; }
+  .g-matrice tfoot tr { border-top: 2px solid var(--g-linie); }
+}
+.g-parinte .g-card { scroll-margin-top: 90px; }
