@@ -161,7 +161,9 @@ test('🎲 jocul grupei v2: pe niveluri (mică mai simplă), scurt și lung, ră
         const lung = J.pregateste(zi, nivel, noi.zile[z], 'lung', z + 1);
         const scurt = J.pregateste(zi, nivel, noi.zile[z], 'scurt', z + 1);
         assert.equal(scurt.length, 8, `${s}/${z + 1} ${nivel}: scurt = 8`);
-        assert.equal(lung.length, nivel === 'mica' ? 11 - zi.filter((q) => q.nivel >= 3).length : 11, `${s}/${z + 1} ${nivel}: lung`);
+        // 8 întrebări + ordonează, sortează, modelul + cele două jocuri v3 ale zilei (test/joc-grupa-v3.test.js)
+        assert.equal(lung.length, nivel === 'mica' ? 13 - zi.filter((q) => q.nivel >= 3).length : 13, `${s}/${z + 1} ${nivel}: lung`);
+        assert.equal(scurt.filter((q) => q.v3).length, 2, 'două jocuri v3 și la „scurt”');
         for (const fel of ['ordoneaza', 'sorteaza', 'model']) assert.equal(lung.filter((q) => q.fel === fel).length, 1, `${fel} o dată`);
         assert.equal(lung.at(-1).fel, 'misca', 'mișcarea rămâne la sfârșit');
         const o = lung.find((q) => q.fel === 'ordoneaza');

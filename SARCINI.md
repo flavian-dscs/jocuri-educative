@@ -644,6 +644,30 @@ Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.
   mare” pentru ele, ca la șah.
 - [ ] De verificat de un animator: lungimea planurilor, jocul „Rațele și vânătorii” (numele tradițional) și materialele.
 
+### G2. Jocul grupei v3 (v139)
+- [x] Șase jocuri noi în 🎲 Jocul grupei (`public/js/centru/joc-grupa-v3.mjs` regulile și conținutul, `joc-grupa-v3-ecran.js`
+  ecranul, încărcate odată cu jocul, nu la pornirea portalului): **🔍 Ce lipsește?** (5 / 6 / 7 imagini din săptămână, „🙈 Închideți
+  ochii”, una dispare; variantele sunt imaginea lipsă și altele care nu erau pe ecran), **🍎 Câte puneți?** (zar 1–6 sau două rânduri
+  de câte 5 buline; mică 1–4, mijlocie 2–5, mare 3–10, cu cifra), **⚖️ Unde sunt mai multe?** (și „mai puține” la mijlocie și mare;
+  la mică diferența e de cel puțin 2), **🌀 Labirintul** (generat, „perfect”, mereu rezolvabil; 4×3 / 5×4 / 7×5; drumul se trage
+  cu degetul sau se atinge căsuță cu căsuță; animalul și casa după săptămână), **🔊 Al cui e sunetul?** (22 de sunete existente în
+  `public/audio/sunete`: animale, instrumente, clopoțelul, ceasul, ploaia, tunetul, vântul, avionul, bicicleta, telefonul; 3 imagini,
+  la mică din grupe diferite), **🤔 Ce facem când…?** (15 situații de grupă scrise de noi, 3 variante, grupa votează cu mâna;
+  nimic „greșit”: fiecare variantă are o întrebare de discutat și nota cu varianta cea mai blândă; steaua e pentru discuție).
+- [x] În runda zilei: câte două pe zi, după grupă (`PROGRAM_V3`), toate șase în fiecare săptămână; la „Scurt (8)” iau locul
+  întrebării a treia și al numărătorii, la „Lung” se adaugă (13). La început, „Sau doar un fel de joc”: o rundă de 4 (3 labirinturi
+  sau 3 situații). Fără cronometru; stelele merg la grupă sau la echipă, ca până acum.
+- [x] „Azi la grupă”: **🐸 Mișcă-te ca…** (animalele de acasă, cu rândul pentru educatoare, toba generată în ritmul lor, sunetul
+  real unde există) și **🗿 Statuile** (muzică generată, se oprește singură de 6 ori sau la „✋ Stați!”; nimeni nu iese din joc),
+  în `public/js/centru/miscare-grupa.js`, încărcat la nevoie; datele copiate în `joc-grupa-v3.mjs` (fără importuri din `continut/`).
+- [x] Manualul: `gradinita-jocul-grupei` (pașii noi) și articolul nou `gradinita-miscare-grupa`. Test: `test/joc-grupa-v3.test.js`.
+- [ ] **De verificat de o educatoare**: cele 15 situații din „Ce facem când…?” (formulările, notele „cel mai blând”; „gustarea uitată”
+  spune explicit că întrebăm educatoarea înainte să împărțim mâncare, din cauza alergiilor) și dacă 5 imagini la „Ce lipsește?”
+  nu sunt prea multe pentru grupa mică.
+- [ ] Sunetele: fișierele din `public/audio/sunete/animale` au aceeași mărime (36.621 de octeți) și aceeași durată; de ascultat o dată
+  că fiecare (mai ales `cuc.mp3` și `ceas.mp3`) sună ce scrie pe el. Jocul le folosește doar pe cele 22 din `SUNETE`.
+- [ ] De hotărât (Flavian): butoanele de mișcare apar doar unde e pornit programul pe an („Azi la grupă”); le vreți și fără el?
+
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).
 Hotărâte de Flavian pe 26.12.2026 (făcute în v134, publicată pe 27.12.2026):
