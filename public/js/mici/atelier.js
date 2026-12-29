@@ -7,6 +7,8 @@
 // - 🖼️ Construcțiile mele: construcțiile păstrate ca date (nu ca poze), deschise din nou sau șterse.
 // Fizica (blândă, deterministă) și modelele: atelier-date.mjs. Canvas 2D, fără WebGL; desenul se oprește când nimic nu se mișcă.
 // Kooli spune doar propoziții înregistrate. Fără bănuți, fără cronometru, fără sunet de greșeală.
+// Pe ▶ drumul zilei (o.inDrum): scena se deschide direct, iar 🧱 „înapoi la atelier” devine ➡️ „mai departe”
+// (o construcție liberă de cel puțin 2 piese se păstrează singură în 🖼️ Construcțiile mele).
 import { h } from '../ui.js';
 import { CULORI } from './date.mjs';
 import {
@@ -558,9 +560,17 @@ export function atelierEcran(loc, o) {
       cadru.append(z);
       setTimeout(() => z.remove(), 1400);
     };
+    // pe drumul zilei: ➡️ mai departe (păstrăm construcția liberă, dacă are măcar 2 piese); altfel 🧱 înapoi la atelier
+    const iesire = (mare = false) => (o.inDrum
+      ? h('button', { class: `m-btn verde m-mai-departe ${mare ? 'mare' : ''}`, type: 'button', 'aria-label': 'Mai departe', onclick: async () => {
+        ton('atinge');
+        if (mod === 'liber' && !salvat && lume.piese.length >= 2) await salveaza();
+        o.laFinal();
+      } }, '➡️')
+      : h('button', { class: `m-btn ${mare ? 'mare verde' : ''}`, type: 'button', 'aria-label': 'Înapoi la atelier', onclick: () => (ton('atinge'), meniu()) }, '🧱'));
     function faButoane() {
       butoane.replaceChildren(...[
-        h('button', { class: 'm-btn', type: 'button', 'aria-label': 'Înapoi la atelier', onclick: () => (ton('atinge'), meniu()) }, '🧱'),
+        iesire(),
         mod === 'liber' ? h('button', { class: 'm-btn', type: 'button', 'aria-label': 'Șterg tot', onclick: () => { ton('atinge'); lume.piese = []; salvat = false; trezeste(); faButoane(); } }, '🧹') : null,
         mod === 'liber' ? btnSalveaza() : null,
         butonProiector()].filter(Boolean));
@@ -583,7 +593,7 @@ export function atelierEcran(loc, o) {
       butoane.replaceChildren(...[
         o.maiPoate() ? h('button', { class: 'm-btn mare', type: 'button', 'aria-label': 'Alt model', onclick: () => (ton('atinge'), scena('model')) }, '🔁') : null,
         btnSalveaza(),
-        h('button', { class: 'm-btn mare verde', type: 'button', 'aria-label': 'Înapoi la atelier', onclick: () => (ton('atinge'), meniu()) }, '🧱')].filter(Boolean));
+        iesire(true)].filter(Boolean));
       await pauza(350);
       if (cv.isConnected) await spune(SA.uau, model.nume, lauda());
     }

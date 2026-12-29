@@ -119,7 +119,7 @@ aplicația.”
    - Premium; duelul live părinte–copil; prietenii copilului
    - „🧭 Harta mea”, „📊 Săptămâna”, bănuții, promisiunea, legarea de școală, mesajele
    - 🏙️ Orașul sKOOLplay și casele personajelor de pe Strada personajelor (`familie-oras`, v129)
-   - Acasă 3–6 ani: ecranul celor mici (`familie-mici`), 🎪 Joacă (`familie-mici-joaca`), 📚 Împreună (`familie-mici-impreuna`),
+   - Acasă 3–6 ani: ecranul celor mici (`familie-mici`), 🎪 Joacă (`familie-mici-joaca`), ▶ drumul zilei (`familie-mici-drum`, v139), 📚 Împreună (`familie-mici-impreuna`),
      🌼 Poienița lui Kooli și 📒 Albumul (`familie-mici-poienita`, v138), 🧲 Fișa de frigider (`familie-mici-frigider`, v138)
    - Unde e ajutorul: **📘 Ajutor** în zona părintelui, **📘 Cum încep?** pe ecranul de intrare
    - 🧱 Atelierul de construit al copilului de 3–6 ani: liber, „Fă ca mine”, construcțiile păstrate (`familie-mici-atelier`, v138)
@@ -267,6 +267,14 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   „🌟 Zile de sărbătoare” în Anul grupei (2–3 zile, poveste, sortare, arte, steluță pe hartă, ideea în Dimineața grupei);
   acasă runda „De sezon”, butonul celor mici și planșele „🌸 De sezon” (articolele `clasa-pachete-sezon`,
   `gradinita-zile-sarbatoare`, `familie-sezon`).
+- **🎪 Joacă mai bogat și ▶ drumul zilei variat** (M1 + M4, acasă 3–6 ani): puzzle-ul are 60 de poze (Muzeul: animale,
+  dinozauri, invenții, satul, plante, roci; scene desenate cu sunet adevărat), umbrele 10 grupe, perechile 40 (fiecare cu
+  sunetul ei), 🥁 Orchestra are **🎼 Cântece de urmat** (10 cântece ritmate, cântate de copil în ritmul lui, cu bulinele
+  instrumentelor), iar misiunile prin casă sunt 60 (toate cu cuvinte deja înregistrate de Kooli, fără voce nouă).
+  ▶ Drumul zilei are 6 trasee de câte 4 pași care se rotesc după zi (la fel pentru frați și pe orice dispozitiv), fiecare cu
+  o poveste, un joc din 🎪 și o construcție din 🧱; cu copilul legat de grădiniță, drumul ia jocurile temei săptămânii.
+  La final, ➡️ **Mai departe** duce la pasul următor; în setări, „Drumul de azi”. Articolele `familie-mici-drum` (nou),
+  `familie-mici-joaca`, `familie-mici-atelier`, `familie-mici-gradinita`, `familie-mici`.
 
 ### v138 (publicată pe 29.12.2026)
 - **🚶 Tura de azi** la after-school: rundele zilei pe școală și oră, cine merge, bifele pe stradă „✓ L-am luat” / „nu era

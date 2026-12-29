@@ -20,7 +20,7 @@ test('Kooli spune doar propoziții înregistrate; pozele și sunetele jocurilor 
   for (const t of new Set(D.texteJoaca())) if (!fs.existsSync(path.join(PUBLIC, await cale('ro', t)))) lipsa.push(t);
   assert.deepEqual(lipsa, [], 'propoziții fără voce înregistrată');
   const fisiere = [
-    ...D.PUZZLE_POZE.flatMap((p) => [p.img, p.mic, p.sunet]), ...D.PERECHI_ANIMALE.flatMap((a) => [a.img, a.sunet]),
+    ...D.PUZZLE_POZE.flatMap((p) => [p.img, p.mic, p.sunet]), ...D.PERECHI.flatMap((a) => [a.img, a.sunet]),
     ...D.INSTRUMENTE.map((x) => x.sunet), ...D.MISCARI.map((m) => m.sunet),
   ].filter(Boolean);
   for (const f of fisiere) assert.ok(fs.existsSync(path.join(PUBLIC, f)), f);
@@ -66,7 +66,7 @@ test('greutatea după vârstă: piese, umbre, perechi, ritmul, mișcările, misi
 
   assert.deepEqual([3, 4, 5, 6].map((v) => D.cartiPerechi(v).n), [4, 6, 8, 12]);
   assert.deepEqual([3, 4, 5, 6].map((v) => D.cartiPerechi(v).cuFata), [true, false, false, false]);
-  assert.ok(D.PERECHI_ANIMALE.length >= 6 && D.PERECHI_ANIMALE.every((a) => a.sunet && a.nume));
+  assert.ok(D.PERECHI.length >= 6 && D.PERECHI.every((a) => a.sunet && (a.img || a.emoji)));
   for (const v of [3, 4, 5, 6]) {
     for (const cuSunet of [false, true]) {
       const c = D.impartePerechi(v, cuSunet);
