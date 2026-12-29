@@ -4,7 +4,8 @@
 // temele din ultimele zile, raportul de seară de ieri, alergii, prânzul și gustarea, anunțuri și cereri de la părinți. Îl face (sau îi
 // reface datele) administratorul platformei, din portalul after-school-ului. Se deschide și cu comutatorul AFTER_SCHOOL
 // oprit (organizația are demo = 1). Numele de copii, de animatori și de școli sunt inventate.
-// 💳 Încasările: prețurile celor trei programe, trei opționale, programul și opționalele copiilor, doi frați.
+// 💳 Încasările: prețurile celor trei programe, patru opționale (cu descrierea, orarul și cine le ține), programul și
+// opționalele copiilor, doi frați; luna trecută e închisă, cu plăți inventate: plătite, parțial și neplătite.
 // 🔐 Fiecare persoană de pe listă are codul ei de predare (îl vede doar pagina familiei).
 const crypto = require('node:crypto');
 const { one, run } = require('./db');
@@ -51,10 +52,16 @@ function refa(admin) {
   seed = 11;
   const org = organizatia();
   const g = { id: org.id, tip: 'after_school' };
-  for (const t of ['gr_grupe', 'gr_copii', 'gr_anunturi', 'gr_meniu', 'gr_cereri', 'gr_hrana_plata', 'gr_hrana_luna', 'gr_hrana_corectie', 'gr_zile_libere', 'gr_hrana_setari', 'as_cluburi']) run(`DELETE FROM ${t} WHERE org_id = ?`, org.id);
+  for (const t of ['gr_grupe', 'gr_copii', 'gr_anunturi', 'gr_meniu', 'gr_cereri', 'gr_hrana_plata', 'gr_hrana_luna', 'gr_hrana_corectie', 'gr_zile_libere', 'gr_hrana_setari', 'as_cluburi', 'gr_plati']) run(`DELETE FROM ${t} WHERE org_id = ?`, org.id);
   // 💳 prețurile (inventate, de exemplu): complet cu prânz și gustare, scurt cu gustare, doar teme fără masă
   H.salveazaSetari(admin || { id: null }, org.id, { taxa_normal: '650', tarif_normal: '22', taxa_prelungit: '450', tarif_prelungit: '8', taxa_saptamanal: '300', tarif_saptamanal: '', report: 'anuntate', ora_limita: '09:00', reducere_frati: '10', cont_plata: 'RO00 DEMO 0000 0000 0000 0000 · Ghiozdanul vesel SRL (cont inventat, pentru demo)', nota: 'Plata până pe 5 ale lunii, în contul de mai jos sau la recepție.' });
-  const cluburi = ['Engleză', 'Șah', 'Robotică'].map((nume, i) => H.salveazaClub({ id: org.id }, null, { nume, pret: ['150', '120', '200'][i] }).find((c) => c.nume === nume).id);
+  const OPTIONALE = [ // inventate, ca exemplu
+    { nume: 'Engleză prin joc', pret: '150', orar: 'Luni și miercuri, 16:00–16:45', profesor: 'Irina Matei', varsta: 'CP – clasa a IV-a', descriere: 'Engleză prin jocuri, cântece și povești scurte, în grupe de cel mult 8 copii. La final de semestru, o mică serbare pentru părinți.' },
+    { nume: 'Șah', pret: '120', orar: 'Marți, 16:00–17:00', profesor: 'Dan Ilie', varsta: 'clasele I–IV', descriere: 'Regulile, deschiderile simple și partide în perechi. Copiii își notează partidele și le analizează împreună cu antrenorul.' },
+    { nume: 'Robotică', pret: '200', orar: 'Joi, 16:00–17:15', profesor: 'Andrei Pop', varsta: 'clasele a II-a – a IV-a', descriere: 'Construim și programăm roboți din piese, cu tableta. Materialele sunt ale after-school-ului.' },
+    { nume: 'Dans', pret: '130', orar: 'Vineri, 15:30–16:15', profesor: 'Corina Vlad', varsta: 'CP – clasa a IV-a', descriere: 'Dans modern și jocuri de ritm, pentru mișcare și coordonare. Îmbrăcăminte lejeră și pantofi sport.' },
+  ];
+  const cluburi = OPTIONALE.map((o) => H.salveazaClub({ id: org.id, tip: 'after_school' }, null, o).find((c) => c.nume === o.nume).id);
   const toti = [];
   const azi = G.azi();
   const zile = [];
@@ -119,8 +126,20 @@ function refa(admin) {
   // 💳 programul și opționalele copiilor: cei mai mulți complet, câțiva scurt sau doar teme; doi frați (același nume, grupe diferite)
   toti.forEach((c, i) => {
     const program = i % 6 === 4 ? 'scurt' : i % 8 === 7 ? 'teme' : 'complet';
-    const ale = [i % 3 === 0 ? cluburi[0] : null, i % 4 === 1 ? cluburi[1] : null, i % 7 === 2 ? cluburi[2] : null].filter(Boolean);
+    const ale = [i % 3 === 0 ? cluburi[0] : null, i % 4 === 1 ? cluburi[1] : null, i % 7 === 2 ? cluburi[2] : null, i % 5 === 3 ? cluburi[3] : null].filter(Boolean);
     H.scutire(g, c.id, { program, cluburi: ale, frate: i === 12 || i === 13 });
+  });
+  // 💵 luna trecută: închisă, cu plăți inventate (cele mai multe plătite, câteva parțial, câteva neplătite încă)
+  const trecuta = H.lunaPlus(azi.slice(0, 7), -1);
+  const c0 = H.inchide(admin || { id: null }, g, trecuta);
+  c0.randuri.forEach((r, i) => {
+    if (r.de_plata <= 0 || i % 6 === 5) return; // neplătit încă
+    const zi = `${trecuta}-0${2 + (i % 4)}`;
+    const metoda = i % 3 === 0 ? 'numerar' : i % 3 === 1 ? 'transfer' : 'card';
+    const doc = metoda === 'numerar' ? `${100 + i}` : '';
+    const suma = i % 6 === 2 ? Math.round(r.de_plata / 200) * 100 : r.de_plata; // parțial: cam jumătate
+    H.adaugaPlata(admin || null, g, trecuta, r.copil_id, { suma: (suma / 100).toFixed(2).replace('.', ','), zi, metoda, document: doc });
+    if (i % 12 === 2) H.adaugaPlata(admin || null, g, trecuta, r.copil_id, { suma: ((r.de_plata - suma) / 100).toFixed(2).replace('.', ','), zi: `${trecuta}-15`, metoda: 'numerar', document: `${200 + i}`, nota: 'Restul, la recepție' }); // a plătit și restul
   });
   const an1 = one("SELECT user_id AS id FROM org_members WHERE org_id = ? AND role = 'profesor' LIMIT 1", org.id);
   G.anuntNou(admin || an1, g, null, { titlu: 'Programul din vacanță', text: 'În vacanța de iarnă after-school-ul are program de la 8 la 17, cu activități în loc de teme.', important: false });

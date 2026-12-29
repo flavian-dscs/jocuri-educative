@@ -42,6 +42,7 @@ export async function parinte(app, cod, trimis = null) {
       seara(d, cod),
       anunturi(d, cod, necitite, reia),
       plata(d),
+      optionale(d),
       cereri(d, cod, reia, trimis),
       meniu(d),
       acasa(d),
@@ -204,25 +205,56 @@ function acasa(d) {
     h('p', { class: 'g-mic' }, 'Linkul leagă copilul de contul dumneavoastră și pune codul singur. Animatorul nu vede nimic din ce face copilul acasă.'));
 }
 
+/** Din ce se compune suma unei luni închise, plățile primite și restul. */
+function lunaPlata(x, d) {
+  const P = x.taxa || x.program_text; // 🏡 privată / 🎒 after-school: taxa (abonamentul), masa, opționalele
+  const rand = (text, suma) => h('li', { class: 'g-rand' }, h('span', {}, text), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-nowrap' }, suma));
+  const optionale = x.optionale || [];
+  return h('div', { class: 'g-plata' },
+    h('span', {}, `${P ? 'De plată' : 'Contribuția pentru hrană'}, ${numeLuna(x.luna)}:`),
+    h('span', { class: 'g-suma' }, h('b', {}, x.de_plata < 0 ? '0 lei' : lei(x.de_plata)), ' ',
+      x.stare === 'platit' ? h('span', { class: 'g-eticheta verde' }, '✓ Plătit') : x.stare === 'partial' ? h('span', { class: 'g-eticheta galben' }, 'Plătit parțial') : x.stare === 'neplatit' ? h('span', { class: 'g-eticheta' }, 'Neplătit încă') : null),
+    h('details', { class: 'g-compozitie', open: x.stare !== 'platit' }, h('summary', { class: 'g-mic' }, 'Din ce se compune'),
+      h('ul', { class: 'g-lista g-linii' },
+        x.program_text && x.taxa ? rand(x.program_text, lei(x.taxa)) : null,
+        x.taxa && !x.program_text ? rand('Taxa lunară', lei(x.taxa)) : null,
+        x.brut ? rand(tx(`${P ? 'Masa: ' : ''}${x.zile} zile de grădiniță × ${lei(x.tarif)}`), lei(x.brut)) : null,
+        x.report_zile ? rand(`Minus ${x.report_zile} ${x.report_zile === 1 ? 'zi' : 'zile'} de absență din ${numeLuna(lunaAnt(x.luna))}`, `−${lei(x.report_bani)}`) : null,
+        ...optionale.map((o) => rand(o.grup ? o.nume : `Opțional: ${o.nume}`, lei(o.pret))),
+        x.frati ? rand('Reducerea pentru frați', `−${lei(x.frati)}`) : null,
+        x.scutire ? rand(`${P ? 'Reducere' : 'Scutire'}: ${x.scutire}%`, '') : null,
+        rand(h('b', {}, 'Total de plată'), h('b', {}, x.de_plata < 0 ? '0 lei' : lei(x.de_plata))))),
+    x.de_plata < 0 ? h('span', { class: 'g-mic' }, `Rămân ${lei(-x.de_plata)} în avans, pentru luna următoare.`) : null,
+    x.plati?.length ? h('div', {}, h('b', { class: 'g-mic' }, 'Plățile primite:'),
+      h('ul', { class: 'g-lista g-linii' }, ...x.plati.map((p) => h('li', { class: 'g-rand' }, h('span', {}, `${scurt(p.zi)} · ${p.metoda_text}${p.document ? ` · nr. ${p.document}` : ''}`), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-nowrap' }, lei(p.suma)))))) : null,
+    x.stare === 'nimic' ? null : h('span', {}, x.plus ? `Ați plătit în plus ${lei(x.plus)}.` : x.rest ? h('b', {}, `Rest de plată: ${lei(x.rest)}`) : '✓ Nu mai aveți nimic de plată pentru această lună.'),
+    x.rest && d.plata.cont && x !== d.plata.luni[0] ? h('span', { class: 'g-mic' }, 'La detaliile plății scrieți: ', h('b', {}, x.referinta)) : null);
+}
 function plata(d) {
   if (!d.plata) return null;
   const [x, ...vechi] = d.plata.luni;
   return card('💰 Cât aveți de plată',
-    h('div', { class: 'g-plata' },
-      h('span', {}, `${x.taxa || x.program_text ? 'De plată' : 'Contribuția pentru hrană'}, ${numeLuna(x.luna)}:`),
-      h('span', { class: 'g-suma' }, h('b', {}, x.de_plata < 0 ? '0 lei' : lei(x.de_plata)), ' ', x.platit ? h('span', { class: 'g-eticheta verde' }, '✓ Plătit') : null),
-      x.program_text ? h('span', { class: 'g-mic' }, `${x.program_text}: ${lei(x.taxa)}`) : null, // 🎒 after-school: abonamentul
-      x.brut ? h('span', { class: 'g-mic' }, tx(`${x.taxa || x.program_text ? 'Masa: ' : ''}${x.zile} zile de grădiniță × ${lei(x.tarif)} = ${lei(x.brut)}`)) : null,
-      x.report_zile ? h('span', { class: 'g-mic' }, `Minus ${x.report_zile} ${x.report_zile === 1 ? 'zi' : 'zile'} de absență din ${numeLuna(lunaAnt(x.luna))}: −${lei(x.report_bani)}`) : null,
-      x.taxa && !x.program_text ? h('span', { class: 'g-mic' }, `Taxa lunară: ${lei(x.taxa)}`) : null, // 🏡 grădinița privată
-      x.frati ? h('span', { class: 'g-mic' }, `Reducerea pentru frați: −${lei(x.frati)}`) : null,
-      x.cluburi ? h('span', { class: 'g-mic' }, `Opționale (${x.cluburi_text}): ${lei(x.cluburi)}`) : null,
-      x.scutire ? h('span', { class: 'g-mic' }, `${x.taxa || x.program_text ? 'Reducere' : 'Scutire'}: ${x.scutire}%`) : null,
-      x.de_plata < 0 ? h('span', { class: 'g-mic' }, `Rămân ${lei(-x.de_plata)} în avans, pentru luna următoare.`) : null),
-    d.plata.cont ? h('p', { class: 'g-mic' }, h('b', {}, '🏦 Contul pentru plată: '), d.plata.cont, h('br'), h('b', {}, 'La detaliile plății scrieți: '), d.plata.referinta) : null,
-    h('p', { class: 'g-mic' }, tx(`${d.plata.regula}${d.plata.ora_limita ? ` Absența se anunță aici, la „🤒 Anunț de absență”, până la ora ${d.plata.ora_limita} în ziua respectivă.` : ''}${d.plata.nota ? ` ${d.plata.nota.replace(/\.$/, '')}.` : ''} Plata se face la grădiniță, cum v-a spus secretariatul; pentru întrebări, vorbiți cu secretariatul sau cu contabilitatea.`)),
+    lunaPlata(x, d),
+    d.plata.cont ? h('p', { class: 'g-mic' }, h('b', {}, '🏦 Contul pentru plată: '), d.plata.cont, h('br'), h('b', {}, 'La detaliile plății scrieți: '), x.referinta || d.plata.referinta) : null,
+    h('p', { class: 'g-mic' }, tx(`${d.plata.regula}${d.plata.ora_limita ? ` Absența se anunță aici, la „🤒 Anunț de absență”, până la ora ${d.plata.ora_limita} în ziua respectivă.` : ''}${d.plata.nota ? ` ${d.plata.nota.replace(/\.$/, '')}.` : ''} Plata se face la grădiniță, cum v-a spus secretariatul; pentru întrebări, vorbiți cu secretariatul sau cu contabilitatea. Plățile apar aici după ce le trece grădinița.`)),
     vechi.length ? h('details', {}, h('summary', { class: 'g-mic' }, 'Lunile dinainte'),
-      h('ul', { class: 'g-lista' }, ...vechi.map((v) => h('li', {}, `${numeLuna(v.luna)}: ${v.de_plata < 0 ? '0 lei' : lei(v.de_plata)}${v.platit ? ' · ✓ plătit' : ''}`)))) : null);
+      ...vechi.map((v) => h('details', { class: 'g-luna-veche' }, h('summary', {}, `${numeLuna(v.luna)}: ${v.de_plata < 0 ? '0 lei' : lei(v.de_plata)}${v.stare === 'platit' ? ' · ✓ plătit' : v.stare === 'partial' ? ` · rest ${lei(v.rest)}` : v.stare === 'neplatit' ? ' · neplătit' : ''}`), lunaPlata(v, d)))) : null);
+}
+
+/** 📚 Opționalele: cele la care e înscris copilul (descrierea, orarul, prețul) și, strânse, celelalte ale centrului. Doar informație. */
+function optionale(d) {
+  const o = d.optionale;
+  if (!o) return null;
+  const unul = (x) => h('li', {},
+    h('div', { class: 'g-rand' }, h('b', {}, x.nume), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-nowrap' }, `${lei(x.pret)} pe lună`)),
+    x.orar || x.profesor || x.varsta ? h('div', { class: 'g-mic' }, [x.orar ? `🕒 ${x.orar}` : '', x.profesor ? `cu ${x.profesor}` : '', x.varsta ? `pentru ${x.varsta}` : ''].filter(Boolean).join(' · ')) : null,
+    x.descriere ? h('div', { class: 'g-text' }, x.descriere) : null);
+  return card('📚 Opționalele',
+    o.ale.length
+      ? h('div', {}, h('p', {}, `${d.copil.prenume} participă la:`), h('ul', { class: 'g-lista g-optionale' }, ...o.ale.map(unul)))
+      : h('p', { class: 'g-muted' }, `${d.copil.prenume} nu este înscris(ă) la niciun opțional.`),
+    o.altele.length ? h('details', {}, h('summary', { class: 'g-mic' }, tx(`Celelalte opționale ale grădiniței (${o.altele.length})`)), h('ul', { class: 'g-lista g-optionale' }, ...o.altele.map(unul))) : null,
+    h('p', { class: 'g-mic' }, tx('Prețul opționalelor intră în suma lunii. Pentru înscriere, renunțare sau întrebări, vorbiți cu directorul grădiniței.')));
 }
 
 function meniu(d) {

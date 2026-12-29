@@ -258,6 +258,30 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
   Tot în v138, **🔐 codul de predare** (P1-3): cod de 4 cifre pe persoană + cod de o zi de la părinte; codul e păstrat pe
   server (ca să-l poată vedea familia oricând), dar nu ajunge niciodată la personal. Rămâne pentru mai târziu: QR-ul pe
   pagina familiei (are nevoie de un cititor în portal) și trimiterea codului de o zi prin notificare.
+- [x] **📚 Opționalele și 💵 plățile primite** (Flavian, 29.12.2026: „situația lunară de plată… cu legătură directă către
+  părinți, să vadă exact cât au plătit, ce au plătit, care sunt opționalele… directorul poate adăuga opționalele cu o descriere
+  și cu cost și la fiecare elev să adauge programul”). Făcute în v138, la after-school și la grădinița privată. Decizii luate
+  de mine:
+  - Opționalele rămân în tabelul de după (`as_cluburi`, cu coloane noi: descrierea ≤ 300 de caractere, orarul ca text liber,
+    cine îl ține doar cu numele, vârsta/clasele ca text), nu un sistem paralel. **Grădinița de stat nu are opționale** (rutele
+    răspund 404, calculul le ignoră, pagina familiei nu le arată); dacă trece la privată, le primește.
+  - La grădinița privată programul se poate alege și pe copil (implicit „Ca grupa”); reducerea pentru frați rămâne doar la
+    after-school (la privată se folosește reducerea în procente, ca până acum).
+  - Plățile se trec doar într-o lună închisă (suma, ziua – implicit azi, nu în viitor –, numerar / card / transfer bancar,
+    nr. chitanței sau al facturii, o notă internă pe care familia nu o vede). Cel mult 20 pe lună pe copil. Le trec
+    directorul/administratorul și contabilitatea; secretariatul/recepția le vede; educatoarele/animatorii nu văd nimic.
+    Plățile sunt și la grădinița de stat (au înlocuit bifa „Plătit” la toate trei).
+  - Bifa veche „Plătit” (`platit_la`) devine, la prima citire a lunii, o plată cu toată suma, „Fără detalii”; `platit_la`
+    rămâne „plătit tot” (ziua ultimei plăți), ca restul codului să citească la fel. Ruta veche a bifei merge în continuare.
+  - Redeschiderea lunii e blocată cât are plăți: întâi se șterg (ștergerea rămâne în jurnalul de activitate).
+  - Luna închisă păstrează fiecare opțional cu prețul de atunci (`gr_hrana_plata.cluburi_json`); lunile închise dinainte
+    au doar totalul și numele (apar ca „Opționale (Engleză, Șah)”).
+  - Pe pagina familiei, „Celelalte opționale” sunt strânse și descrise neutru, fără butoane de cumpărare și fără numărul
+    sau numele altor copii.
+  - Demo: doar after-school-ul demo primește opționale și plăți (grădinița demo e de stat, structură a școlii demo).
+  - [ ] Rămân pentru mai târziu: opționalele și programul și în fișa copilului din grupă (acum sunt în tabelul lunii și în
+    „👥 Copiii înscriși”); chitanța tipărită din aplicație (ar fi un document oficial: nu o facem fără hotărârea lui Flavian);
+    remindere pentru restanțe (notificările nu sunt gata).
 - [x] D. Jocul „după teme” pe grupe amestecate (fila „🎲 După teme” la after-school; codurile de la centru sunt gata în AS5).
   Decizii luate de mine: steluțele sunt ale echipei și nu se salvează (fără clasamente, fără date noi despre copii); 15 minute
   pe tabletă, apoi un joc fără ecran; întrebările doar din lecțiile De bază, fără cele cu sunet; fără vocea dispozitivului

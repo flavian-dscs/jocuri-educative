@@ -123,9 +123,9 @@ aplicația.”
 9. **Contul meu**: date, parolă, notificări
 10. **Ce e nou** (pe versiuni)
 11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, programul pe 13 săptămâni, ideile de activități, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
-    cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță, sosirea și plecarea (v138), dimineața grupei (v138)
+    cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță, sosirea și plecarea (v138), dimineața grupei (v138), opționalele la grădinița privată și plățile primite (v138)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
-    anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138)
+    anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138)
 
 ## Unde stau articolele (sursa unică)
 
@@ -268,6 +268,20 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   **🧾 Pentru facturare (SmartBill, Oblio)** descarcă un CSV cu un rând pe fiecare poziție de factură (Luna, Client, Copilul,
   Grupa, Produs, Cantitate, UM, Pret unitar, Valoare, Moneda, Referinta), de importat în programul de facturare. Fără plată
   online și fără e-Factura: e un tabel de lucru (articolul `after-school-incasari`).
+- **📚 Opționalele și 💵 plățile primite (after-school și grădinița privată; plățile și la grădinița de stat)** (cerut de
+  Flavian): la plata lunii, **📚 Opționalele** au acum descrierea (cel mult 300 de caractere, o văd părinții), orarul
+  („Marți și joi, 16:00–16:45”), cine le ține și pentru ce vârstă sau clase; **✏️ Schimbă**, **Scoate** și **👥 Copiii
+  înscriși** (lista copiilor fiecărui opțional, de tipărit). Le are și grădinița privată, la „💰 Situația lunară de plată”,
+  unde fiecare copil primește cu ✏️ programul lui („Ca grupa” sau normal / prelungit / săptămânal) și opționalele; grădinița
+  de stat nu are opționale. În locul bifei „Plătit”, **💵 Plățile** la fiecare copil dintr-o lună închisă: una sau mai multe
+  plăți (suma, ziua, numerar / card / transfer bancar, numărul chitanței sau al facturii, o notă internă), cu **💾 Trece
+  plata** și ștergerea cu 🗑️ (rămâne în jurnal). Rândul arată „De plată”, „Plătit” (neplătit / parțial / plătit) și „Rest”
+  (sau „plătit în plus”), sus totalurile lunii (de încasat, încasat, rest); **⬇️ Pentru Excel** pune și plățile. Bifele vechi
+  „Plătit” devin o plată cu toată suma, „Fără detalii”. Luna închisă păstrează fiecare opțional cu prețul de atunci. Părinții
+  văd la „💰 Cât aveți de plată” din ce se compune suma (taxa sau abonamentul, masa, fiecare opțional, reducerile), plățile
+  primite, restul și contul, iar la „📚 Opționalele” opționalele copilului (descrierea, orarul, prețul) și, strânse,
+  celelalte, doar ca informație (articolele `after-school-optionale`, `after-school-plati`, `gradinita-optionale`,
+  `gradinita-plati`). Demo-ul after-school-ului are 4 opționale și luna trecută închisă, cu plăți plătite, parțiale și neplătite.
 - **🔐 Codul de predare (after-school)**: fiecare persoană de pe lista celor care pot veni după copil primește un cod de
   4 cifre, pe care îl vede doar familia (pe pagina ei, cu **🔄 Cod nou**); părintele poate face și un cod de o zi
   (**+ Fă un cod de o zi**) pentru cineva care vine o singură dată. La **🚪 Pleacă**, animatorul tastează codul: dacă se

@@ -399,8 +399,9 @@ test('încasările: abonamentul pe program, masa din prezență, opționalele, r
     r = await ct('GET', `${B}/hrana/luna/${L}`);
     assert.equal(rand(ana).cluburi, 27050, 'luna închisă nu se schimbă');
     assert.equal(rand(ana).cluburi_text, 'Engleză, Șah');
+    assert.deepEqual(rand(ana).optionale, [{ nume: 'Engleză', pret: 15000 }, { nume: 'Șah', pret: 12050 }]);
     r = await ct('GET', `${B}/hrana/luna/${L}/facturare.csv`);
-    assert.ok(r.text.includes('Opționale (Engleză, Șah)'));
+    assert.ok(r.text.includes('Opțional Engleză') && r.text.includes('Opțional Șah'), 'luna închisă păstrează fiecare opțional cu prețul lui');
     r = await sesiune()('GET', '/api/after-school/p/tokenIncasariAnaxxxxxxxxx');
     const pl = r.body.plata;
     assert.equal(pl.luni[0].de_plata, a.de_plata);

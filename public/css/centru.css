@@ -387,3 +387,16 @@ ul.g-persoane li { padding: 4px 0; border-bottom: 1px solid #eee; }
   .g-inapoi, .g-link-btn { display: inline-flex; align-items: center; min-height: 44px; }
   .g-alergeni summary, .g-anunt summary, details.g-card > summary, .g-predare summary { padding-block: 12px; }
 }
+/* 💵 plățile și 📚 opționalele (plata lunii și pagina familiei) */
+ul.g-linii, ul.g-plati, ul.g-optionale { list-style: none; padding: 0; margin: 4px 0 0; gap: 6px; }
+ul.g-linii li { gap: 8px; font-size: .92rem; border-bottom: 1px dashed var(--g-linie); padding-bottom: 4px; flex-wrap: nowrap; }
+ul.g-linii li > span:first-child { min-width: 0; overflow-wrap: anywhere; }
+ul.g-optionale li { border-bottom: 1px solid var(--g-linie); padding-bottom: 8px; display: grid; gap: 2px; }
+.g-optional { border: 1px solid var(--g-linie); border-radius: 12px; padding: 10px 12px; display: grid; gap: 4px; }
+.g-optional p { margin: 0; }
+.g-platit { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.g-compozitie summary, .g-luna-veche summary { cursor: pointer; }
+.g-luna-veche { margin-top: 8px; }
+.g-tabel td .g-platit { display: grid; justify-items: start; gap: 4px; }
+@media (max-width: 600px) { .g-tabel td .g-platit { display: inline-flex; } }
+.g-tabel.g-strans th, .g-tabel.g-strans td { padding: 7px 5px; }
