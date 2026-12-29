@@ -118,6 +118,8 @@ aplicația.”
    - Premium; duelul live părinte–copil; prietenii copilului
    - „🧭 Harta mea”, „📊 Săptămâna”, bănuții, promisiunea, legarea de școală, mesajele
    - 🏙️ Orașul sKOOLplay și casele personajelor de pe Strada personajelor (`familie-oras`, v129)
+   - Acasă 3–6 ani: ecranul celor mici (`familie-mici`), 🎪 Joacă (`familie-mici-joaca`), 📚 Împreună (`familie-mici-impreuna`),
+     🌼 Poienița lui Kooli și 📒 Albumul (`familie-mici-poienita`, v138), 🧲 Fișa de frigider (`familie-mici-frigider`, v138)
    - Unde e ajutorul: **📘 Ajutor** în zona părintelui, **📘 Cum încep?** pe ecranul de intrare
 8. **Invită un coleg** și perioada gratuită a școlii
 9. **Contul meu**: date, parolă, notificări
@@ -232,6 +234,17 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v138 (nepublicată încă)
+- **🌼 Poienița lui Kooli și 📒 Albumul cu descoperiri (Acasă 3–6 ani)**: butonul 🌼 de lângă Kooli deschide o poieniță
+  care se umple încet: după o activitate terminată (poveste ascultată, joc dus la capăt, pictură, animalele din Muzeu),
+  la prima și la a treia din zi apare ceva nou (flori, copacul în 3 etape, iazul cu rața și puii, casa lui Kooli în 3 etape,
+  animale, cerul, lucrurile anotimpului), ca o surpriză; la unele copilul alege locul („Unde?” și 3 cercuri ✨). Atingi un
+  lucru: se mișcă, Kooli îi spune numele (doar cuvinte înregistrate) și se aude sunetul lui; florile și animalele se mută cu
+  degetul. Nimic nu se ofilește și nu dispare, fără serii de zile; anotimpul urmează calendarul. 📒 Albumul are pagini pe
+  grupe, cu „A apărut când…” pentru părinte (articolul nou `familie-mici-poienita`).
+- **🧲 Fișa de frigider (Acasă 3–6 ani, pentru părinte)**: în setările celor mici, **🧲 Deschideți fișa**: din fiecare vineri,
+  săptămâna copilului pe scurt (zilele, poveștile, jocurile, picturile, ce a apărut în poieniță), 3 întrebări de pus la masă
+  și **🖨️ Tipăriți fișa**: două pagini A4 (fișa copilului: încercuiește, numără și colorează, unește perechile, după vârstă;
+  pagina pentru frigider). Tema: cea din 📚 Împreună sau din calendarul anului școlar (articolul nou `familie-mici-frigider`).
 - **🎲 Jocurile clasei** (acasă): toate cele 19 jocuri de la școală, într-un singur loc pe ecranul copilului, cu modurile
   fiecăruia (singur, cu Kooli, cu familia, cu un prieten) și cu explicația celor care se deschid mai târziu; pentru părinte,
   **🎲 Jocurile acasă** în Zona părintelui (articolul `familie-jocurile-clasei`).

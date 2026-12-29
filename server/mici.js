@@ -83,6 +83,7 @@ function stare(s) {
     noapte: noapte(s.id, prem),
     ascultate: ascultate(s.id),
     minute_voie: prem ? MINUTE_PREMIUM : MINUTE_GRATUIT,
+    poienita: { noi: require('./poienita').noi(s.id) }, // 🌼 lucruri noi în poieniță, nevăzute încă (butonul strălucește)
   };
 }
 

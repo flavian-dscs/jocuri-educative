@@ -189,6 +189,7 @@ export function joc(loc, o) {
   }
   function final() {
     opreste();
+    if (i >= o.n) o.facut?.('joc', o.fel); // 🌼 doar jocul terminat (nu cel oprit de minutele zilei)
     intrebare = null;
     o.bucurie?.(true);
     loc.replaceChildren(h('div', { class: 'm-final' },

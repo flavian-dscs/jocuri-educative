@@ -9,6 +9,7 @@ import { joc } from './jocuri.js';
 
 export function animaleEcran(loc, o) {
   let sala = 'animale';
+  const ascultate = new Set(); // 🌼 după 5 animale ascultate, vizita în Muzeu intră în jurnalul zilei (o dată)
   const deschide = () => {
     opreste();
     const lista = sala === 'animale' ? ANIMALE : DINOZAURI;
@@ -19,6 +20,8 @@ export function animaleEcran(loc, o) {
         ton('atinge');
         grila.querySelectorAll('.m-card-animal.activ').forEach((x) => x.classList.remove('activ'));
         b.classList.add('activ');
+        ascultate.add(a.id);
+        if (ascultate.size === 5) o.facut?.('animale', sala);
         const ok = a.nume ? await spune(a.nume) : true;
         if (ok && a.sunet) await sunet(a.sunet);
         b.classList.remove('activ');
@@ -36,7 +39,7 @@ export function animaleEcran(loc, o) {
   const ghiceste = () => {
     const zona = h('div', { class: 'm-zona-joc' });
     loc.replaceChildren(zona);
-    const j = joc(zona, { fel: 'animal', varsta: o.varsta, n: 5, maiPoate: o.maiPoate, bucurie: o.bucurie, laFinal: deschide });
+    const j = joc(zona, { fel: 'animal', varsta: o.varsta, n: 5, maiPoate: o.maiPoate, bucurie: o.bucurie, facut: o.facut, laFinal: deschide });
     o.urechea(j.urechea);
   };
   deschide();

@@ -181,6 +181,7 @@ function confetti(peste) {
 /** Finalul unui joc: o laudă și două butoane mari, 🔁 încă o dată și 🎪 înapoi la jocuri. */
 function finalJoc(loc, o, reia, mare = '🌟') {
   opreste();
+  terminat(o);
   o.bucurie?.(true);
   const f = h('div', { class: 'm-final' },
     h('div', { class: 'm-mare stele' }, mare),
@@ -190,6 +191,10 @@ function finalJoc(loc, o, reia, mare = '🌟') {
   loc.replaceChildren(f);
   confetti(f);
   spune(SPUNE.felicitari);
+}
+/** 🌼 Un joc terminat intră în jurnalul zilei (de acolo vin lucrurile noi din Poieniță și rezumatul pentru părinte). */
+function terminat(o) {
+  o.facut?.('joaca', o.joc || '', JOCURI_JOACA.find((j) => j.id === o.joc)?.eticheta || '');
 }
 const pasi = (n, i) => h('div', { class: 'm-pasi' }, ...Array.from({ length: n }, (_, k) => h('span', { class: k < i ? 'facut' : k === i ? 'acum' : '' })));
 function butonProiector() {
@@ -223,7 +228,7 @@ export function joacaEcran(loc, o) {
     if (!o.maiPoate()) return o.laFinal();
     const zona = h('div', { class: 'm-zona-joc' });
     loc.replaceChildren(zona);
-    JOCURI[id](zona, { ...o, laFinal: meniu });
+    JOCURI[id](zona, { ...o, joc: id, laFinal: meniu });
   };
   if (o.deschide && JOCURI[o.deschide]) porneste(o.deschide);
   else meniu();
@@ -445,6 +450,7 @@ async function puzzle(loc, o) {
       tava.remove();
       tabla.classList.add('gata');
       ton('bine');
+      terminat(o);
       o.bucurie?.(true);
       confetti(tabla);
       await pauza(500);

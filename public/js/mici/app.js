@@ -8,7 +8,9 @@
 //   apoi soarele apune: „Gata! La revedere!” (un ritual, nu o tăiere bruscă);
 // - ▶ drumul zilei (poveste → joc → animale → pictură) și, dacă părintele lasă joaca liberă, cele 6 căsuțe
 //   (🎪 Joacă are 7 jocuri: puzzle, umbre, perechi, orchestra, mișcare, statuile, misiuni prin casă; joaca.js);
-// - 🌙 povestea de noapte (doar sunet), după regulile de pe server.
+// - 🌙 povestea de noapte (doar sunet), după regulile de pe server;
+// - 🌼 Poienița lui Kooli și 📒 Albumul (poienita.js): după o activitate terminată, uneori apare ceva nou (o surpriză,
+//   nu o plată anunțată); nimic nu se ofilește și nu dispare. Părintele are 🧲 Fișa de frigider (frigider.js).
 // Fără bănuți, magazin, clasamente, chat sau reclame: oferta Premium o vede doar părintele, în setări.
 import { h } from '../ui.js';
 import * as Kooli from '../kooli.js';
@@ -125,10 +127,15 @@ function acasa(prima = false) {
   inActivitate = false;
   if (STARE.culcare) return seara();
   if (!maiPoate()) return gataPeAzi();
+  // 🌼 s-a ivit ceva nou în poieniță (după activitatea de adineauri): copilul vede sosirea acum, ca o surpriză
+  if (!prima && STARE.poienita?.noi > 0) return deschidePoienita();
   const drum = drumAzi();
+  const noi = STARE.poienita?.noi > 0;
   pagina(
     h('header', { class: 'm-sus' }, lacat(), cer(), btnUreche()),
-    h('div', { class: 'm-kooli' }, kooli(120)),
+    h('div', { class: 'm-kooli m-kooli-rand' },
+      h('button', { class: `m-poienita-btn ${noi ? 'nou' : ''}`, type: 'button', 'aria-label': 'Poienița lui Kooli', onclick: () => deschidePoienita() }, '🌼'),
+      kooli(120), h('span')),
     h('button', { class: 'm-start', type: 'button', 'aria-label': 'Drumul zilei', onclick: () => pasDrum(drum.pas) },
       h('span', { class: 'm-pietre' }, ...DRUM.map((d, i) => h('span', { class: i < drum.pas ? 'facut' : i === drum.pas ? 'acum' : '' }, d.ic))),
       h('span', { class: 'm-play' }, drum.pas >= DRUM.length ? '🌟' : '▶')),
@@ -160,7 +167,25 @@ function activitate(construieste) {
     urechea: (f) => (urechea = f), laTimpGata: (f) => (laTimpGata = f),
     // 🔍 Misiuni prin casă: cât timp copilul caută prin casă, minutele zilei nu curg (pulsul nu numără)
     pauzaMinute: (da) => (inActivitate = !da),
+    facut,
   });
+}
+
+/** 🌼 O activitate terminată: intră în jurnalul zilei; uneori aduce ceva nou în poieniță (se vede la întoarcerea acasă). */
+async function facut(fel, ce = '', titlu = '') {
+  try {
+    const r = await api(`/copii/${COPIL.id}/mici/facut`, { fel, ce: String(ce || ''), titlu: String(titlu || '') });
+    if (r?.nou) STARE.poienita = { noi: (STARE.poienita?.noi || 0) + 1 };
+  } catch { /* fără internet: activitatea nu se pierde pentru copil, doar nu intră în jurnal */ }
+}
+
+async function deschidePoienita() {
+  ton('atinge');
+  if (!maiPoate()) return gataPeAzi();
+  stat('mici', 'poienita');
+  STARE.poienita = { noi: 0 }; // sosirea se vede o dată (și fără internet nu se repetă la nesfârșit)
+  const { poienitaEcran } = await import('./poienita.js');
+  return activitate((loc, o) => poienitaEcran(loc, { ...o, poza: Kooli.pozaKooli(COPIL) }));
 }
 
 async function deschide(id, laFinal = () => acasa()) {
@@ -275,6 +300,12 @@ async function deschideImpreuna() {
   impreuna({ copil: COPIL, inapoi: () => setariParinte(), arata: (el) => (pagina(el), document.body.classList.add('m-adult')) });
 }
 
+// 🧲 Fișa de frigider: rezumatul săptămânii, fișa de tipărit și întrebările de la masă
+async function deschideFrigider() {
+  const { frigider } = await import('./frigider.js');
+  frigider({ copil: COPIL, api, inapoi: () => setariParinte(), arata: (el) => (pagina(el), document.body.classList.add('m-adult')) });
+}
+
 async function setariParinte(mesaj = null) {
   document.body.classList.add('m-adult');
   let culcare = null; // ora de culcare: aceeași setare ca la școlari (server/setari-copil.js)
@@ -323,6 +354,10 @@ async function setariParinte(mesaj = null) {
       h('h2', {}, `📚 Împreună cu ${nume}`),
       h('p', {}, 'Ideea zilei pe săptămâni, povești de citit cu voce tare, rutinele, emoțiile și siguranța. Le citiți dumneavoastră, copilul ascultă și arată răspunsul.'),
       h('button', { class: 'm-btn', type: 'button', onclick: () => deschideImpreuna() }, '📚 Deschideți')),
+    h('section', { class: 'm-set' },
+      h('h2', {}, '🧲 Fișa de frigider'),
+      h('p', {}, `Din fiecare vineri: ce a făcut ${nume} în săptămâna aceasta, o fișă de tipărit legată de tema săptămânii și 3 întrebări de pus la masă.`),
+      h('button', { class: 'm-btn', type: 'button', onclick: () => deschideFrigider() }, '🧲 Deschideți fișa')),
     h('section', { class: 'm-set' },
       h('h2', {}, 'Vârsta'),
       h('p', {}, 'Jocurile se potrivesc vârstei: câte imagini sunt de ales, până la cât se numără, ce întrebări apar.'),
