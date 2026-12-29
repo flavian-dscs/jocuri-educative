@@ -8,6 +8,8 @@ process.env.ADMIN_PASSWORD = 'parola-admin';
 const test = require('node:test');
 const assert = require('node:assert');
 
+const fs = require('node:fs');
+const path = require('node:path');
 const R = require('../public/js/sah-reguli.mjs');
 const S = require('../public/js/sah-scoala.mjs');
 const T = require('../public/js/sah-tactici.mjs');
@@ -308,7 +310,7 @@ test('problemele zilei: o singură rezolvare fiecare, niveluri cu centuri, stelu
     for (const [n, k] of [[2, 0], [2, 1], [2, 2], [3, 0]]) plati.push((await p('POST', `${u}/problema`, { nivel: n, k, mutare: sol(n, k) })).body.bani);
     assert.deepStrictEqual(plati, [2, 2, 2, 0]);
 
-    // seria: 3 zile la rând → +5 bănuți; o zi sărită o resetează
+    // zilele cu șah: 3 zile → +5 bănuți; o zi sărită nu șterge nimic (fără presiune de serie)
     zi('2027-03-02');
     r = (await p('POST', `${u}/problema`, { nivel: 1, k: 0, mutare: sol(1, 0) })).body;
     assert.strictEqual(r.serie, 2);
@@ -317,7 +319,8 @@ test('problemele zilei: o singură rezolvare fiecare, niveluri cu centuri, stelu
     assert.deepStrictEqual([r.serie, r.premii, r.bani], [3, [{ zile: 3, bani: 5 }], 7]);
     zi('2027-03-05');
     st = (await p('GET', u)).body;
-    assert.deepStrictEqual([st.probleme.serie, st.probleme.serie_azi], [0, false]);
+    assert.deepStrictEqual([st.probleme.serie, st.probleme.serie_azi], [3, false]);
+    assert.ok(!fs.readFileSync(path.join(__dirname, '..', 'public', 'js', 'sah.js'), 'utf8').includes('nu pierzi seria'));
     // problemele se schimbă de la o zi la alta
     assert.notStrictEqual(Sah.__problema('2027-03-05', 1, 0).fen, Sah.__problema('2027-03-06', 1, 0).fen);
   } finally {

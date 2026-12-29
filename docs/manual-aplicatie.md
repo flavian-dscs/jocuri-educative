@@ -284,6 +284,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   - 🌙 apare doar seara (de la 18:00); în planul gratuit, „se reia” înseamnă aceeași poveste în aceeași seară;
   - la legarea de grădiniță, un avertisment când prenumele diferă; o vârstă greșită nu mai lasă salvate minutele; „Kooli o așteaptă” la fete; scos „în pregătire” la Premium (săptămânile și fișele există deja, gratuit).
   - pe 8 martie, „💐 8 Martie” are întrebările lui, nu pe cele de Mărțișor.
+- Acasă, ecranul copilului (testarea E):
+  - ♟️ la Problemele zilei, „🔥 zile la rând” a devenit „♟️ zile cu șah” (oricare, nu la rând): o zi sărită nu mai șterge nimic și nu mai apare „ca să nu pierzi seria”; bănuții la 3, 7, 14 și 30 de zile rămân;
+  - fără mesaje de vânzare către copil: scoase „Cu Premium…” de la Animăluțe, Magazinul meu și Concurs; testele EN închise scriu „încă închis”, fără „roagă-i pe mama sau pe tata”;
+  - jocurile clasei de acasă nu mai amestecă franceza, germana, spaniola și italiana (rămân dacă copilul le alege anume);
+  - butoanele 🔊 și 🚩 din jocuri au cel puțin 44 px.
 
 ### v139 (publicată pe 29.12.2026)
 - Primele 10 propuneri din `docs/analiza-piata/continut-jocuri-2027.md` (Ș1, G1, F1, Ș2, Ș4 + G3, G2, F2, A2, M1 + M4, F4):
