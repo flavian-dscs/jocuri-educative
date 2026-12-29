@@ -239,7 +239,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
-### v139 (nepublicată încă)
+### v139 (publicată pe 29.12.2026)
 - Primele 10 propuneri din `docs/analiza-piata/continut-jocuri-2027.md` (Ș1, G1, F1, Ș2, Ș4 + G3, G2, F2, A2, M1 + M4, F4):
 - **🏗️ Lumea Cuburilor: 60 de provocări pe 6 insule** (F2, acasă 6–10 ani): 🔢 Numărăm, 🔷 Forme și simetrie, 📐 Arii și
   perimetre, 🍕 Fracții colorate, 🏰 România în cuburi și 🐾 Case pentru animale, câte 10, cu clasa pe fiecare. Fiecare are
@@ -307,6 +307,8 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   insigna „🤝 Țelul atins împreună cu …” (articolul `familie-prieteni`). Reparat: butonul 📚 trimitea invitația greșit.
 - Reparat pe iPhone: eticheta versiunii (v…) stătea peste butonul rotund al decorului de sezon (❄), în colțul din dreapta
   jos; acum butonul stă deasupra etichetei și deasupra barei de jos a telefonului (articolul `scoala-versiune`).
+- **🏆 Clasamentul clasei** (primii 10 elevi după XP, pe pagina clasei) e oprit de la început; îl pornește sau îl oprește
+  învățătorul clasei sau directorul (hotărârea lui Flavian, 29.12.2026; articolul `clasa-xp-banuti`).
 - **🎓 Cluburi** (A2, after-school): kituri de club pe săptămâni, pornite de administrator sau de animator pentru o grupă,
   pentru copii aleși sau pentru copiii unui opțional (**▶ Pornește clubul**). ♟️ *Clubul de șah* are 8 ședințe complete
   (tabla și turnul, nebunul și regina, regele și calul, Războiul pionilor, toate piesele, șahul, matul într-o mutare,

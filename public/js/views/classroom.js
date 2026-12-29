@@ -181,6 +181,8 @@ export async function classPage({ params, refresh }) {
   };
 
   const ranked = [...d.students].sort((a, b) => b.xp - a.xp);
+  const comutaClasament = (activ) =>
+    api.put(`/classes/${c.id}/clasament`, { activ }).then(() => { toast(activ ? 'Clasamentul e pornit.' : 'Clasamentul e oprit.'); refresh(); }, (e) => toast(e.message, 'bad'));
   const playable = games.filter((g) => g.grades.includes(c.grade));
   const otherGames = games.filter((g) => !g.grades.includes(c.grade));
   const licenseOk = ['activa', 'expira_curand'].includes(d.license.status);
@@ -245,7 +247,12 @@ export async function classPage({ params, refresh }) {
     h(
       'div',
       { class: 'grid grid-2', style: { marginTop: '16px' } },
-      card(
+      // 🏆 clasamentul: oprit implicit; îl pornește învățătorul clasei (Flavian, 29.12.2026). Fără el, nu apare nimic la ceilalți.
+      !c.clasament && !manage ? null : !c.clasament
+        ? card('🏆 Clasament', h('div', {},
+            h('p', { class: 'muted' }, 'Clasamentul elevilor după XP este oprit. Dacă vreți, îl puteți porni pentru clasa dumneavoastră: arată primii 10 elevi după XP.'),
+            h('button', { class: 'btn btn-sm', onclick: () => comutaClasament(true) }, '🏆 Pornește clasamentul')))
+        : card(
         '🏆 Clasament',
         table(
           [
@@ -258,6 +265,7 @@ export async function classPage({ params, refresh }) {
           ranked.slice(0, 10),
           { onRow: (s) => go(`/elev/${s.id}`), empty: 'Clasamentul apare după ce elevii joacă.' },
         ),
+        manage ? h('button', { class: 'btn btn-sm', onclick: () => comutaClasament(false) }, 'Oprește clasamentul') : null,
       ),
       h(
         'div',

@@ -643,9 +643,8 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
     `p4s5-ultima-zi-la-gradinita` (`p4s4-orchestra-din-bucatarie`, semnalată și ea, a fost rescrisă);
   - cele 5 povești scrise la integrare: `p3s5-casuta-din-perne`, `p3s5-rosiile-lui-tanti-gheorghita`,
     `p4s5-adapostul-de-sub-stejar`, `p4s5-claca-din-livada` (scările le urcă doar adulții), `p4s4-trei-cosuri-pentru-instrumente`.
-- [ ] **De hotărât (Flavian)**: o poveste de 4 ani e o fabulă veche, nu un basm popular: „Vântul și Soarele”
-  (`p4s4-vantul-si-soarele`, săptămâna vremii, `sursa`: „fabulă veche (repovestită)”). Aprobarea din 29.12 a fost pentru
-  basmele populare; merg și fabulele vechi repovestite? Deocamdată rămâne.
+- [x] **Hotărât (Flavian, 29.12)**: fabula veche „Vântul și Soarele” (`p4s4-vantul-si-soarele`) rămâne: **„Păstrăm ambele”**
+  (basme populare și fabule vechi repovestite).
 - [ ] **De verificat de o educatoare**: ordinea cartonașelor celor 64 de povești din săptămânile 1–13 (scrise pe 29.12.2026).
 - [ ] Vocea (când vin creditele): poveștile se leagă de ecranul copilului doar după înregistrare.
 
@@ -713,7 +712,11 @@ Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.
 - [x] **📚 Provocarea săptămânii devine țel comun** (Flavian, 29.12: „Da”): doi prieteni adună împreună 10 lecții până
   duminică; o singură bară, fără „Tu 3 – 2”, fără câștigător; la țintă, insigna „🤝 Țelul atins împreună cu …” pentru
   amândoi. Reparat și butonul 📚, care trimitea cererea la Marea provocare în loc de provocarea cu prietenul (v139).
-- [ ] **De hotărât (Flavian)**: „🏆 Clasament” de pe pagina clasei, la școală (primii 10 elevi după XP): îl scoatem ca pe Ligă?
+- [x] **🏆 Clasament** de pe pagina clasei, la școală (primii 10 elevi după XP): Flavian, 29.12: **„Nu [îl scoatem], dar să fie la
+  alegerea învățătorului dacă îl activează”**. Făcut (v139): oprit implicit pentru toate clasele, butonul **🏆 Pornește
+  clasamentul** / **Oprește clasamentul** la învățătorul clasei și la director.
+- [x] **Fabulele vechi repovestite** (ca „Vântul și Soarele”, `p4s4-vantul-si-soarele`): Flavian, 29.12: **„Păstrăm ambele”**
+  (și basme populare, și fabule vechi), tot blânde și cu `sursa` scrisă.
 
 ### A2. 🎓 Kituri de club pe săptămâni (v139)
 - [x] Secțiunea **🎓 Cluburi** în portalul after-school-ului (doar administratorul și animatorii; recepția, contabilitatea și

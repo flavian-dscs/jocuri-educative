@@ -337,7 +337,7 @@ export default [
     titlu: 'Cum câștigă elevii XP, bănuți și niveluri?',
     roluri: ['profesor', 'director'],
     pagini: ['/clasa/:id', '/clasa/:id/joaca/:gameId'],
-    cuvinte: 'xp banuti nivel recompense puncte clasament avatar echipament',
+    cuvinte: 'xp banuti nivel recompense puncte clasament porneste opreste clasamentul avatar echipament',
     pasi: [],
     note: [
       'La dueluri: fiecare răspuns corect aduce +10 XP și +2 bănuți; câștigătorul duelului primește încă +25 XP și +5 bănuți; participarea aduce +5 XP și +1 bănuț.',
@@ -345,7 +345,7 @@ export default [
       'Nivelurile: Începător (de la nivelul 1), Ucenic (3), Explorator (5), Cavaler (8), Campion (12), Erou (16), Legendă (20).',
       'Cu cât crește nivelul, cu atât avatarul primește echipament mai frumos.',
       'Cu bănuții, elevii deschid plicuri cu abțibilduri în album.',
-      'Pe pagina clasei, **„🏆 Clasament”** arată primii 10 elevi după XP.',
+      'Pe pagina clasei, **„🏆 Clasament”** (primii 10 elevi după XP) este **oprit** de la început. Învățătorul clasei (sau directorul) îl poate porni cu **🏆 Pornește clasamentul** și îl poate opri oricând cu **Oprește clasamentul**. Profesorii de la alte materii îl văd doar dacă e pornit.',
     ],
   },
   {

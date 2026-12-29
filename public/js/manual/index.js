@@ -17,6 +17,18 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 139,
+    puncte: [
+      '🧩 **Formate noi de întrebări în jocurile clasei**: pe lângă variante, apar Adevărat sau nu?, Unește perechile, Ordonează (numere sau cuvintele unei propoziții, cu indiciul „literă mare la început, punct la sfârșit”), Sortează în coșuri, Dreapta numerelor și Scrie răspunsul. La pornirea jocului alegeți „Doar clasice” sau „Amestecate”.',
+      '🔁 **Amestecul săptămânii**, în „▶ Joacă cu clasa”: un joc de recapitulare din lecțiile predate în ultimele săptămâni; vinerea apare și în „Ce facem azi”, iar 3 din cele 10 întrebări ale testului săptămânii de acasă vin din el.',
+      '🌸 **Pachetele de sezon** (Ziua Recoltei, 1 Decembrie, Mărțișorul, Ziua Pământului…) la Tradiții românești: în jocuri, la provocarea zilnică, la teme și acum și în **📋 Testele de unitate**.',
+      '🏆 **Clasamentul clasei** (primii 10 elevi după XP) e oprit de la început; învățătorul clasei îl poate porni de pe pagina clasei.',
+      '👪 **Pentru familii**: nivelul potrivit în jocurile clasei, 60 de provocări în Lumea Cuburilor, centurile mov, maro și neagră la șah, 🤝 țelul comun al săptămânii cu un prieten (în locul provocării „cine face mai multe”); Liga săptămânii a fost scoasă.',
+      '📱 Pe iPhone, eticheta versiunii nu mai stă peste butonul de sezon (❄) din colțul din dreapta jos.',
+      'Restul noutăților sunt pentru grădinițe (5 povești pe săptămână, cu cartonașe, pauza de mișcare la orice grupă) și after-school-uri (cluburile de 8 săptămâni); le găsiți în manualele lor.',
+    ],
+  },
+  {
     versiune: 138,
     puncte: [
       '🧭 **Expediția clasei** (în meniul **Clasa mea**): clasa pornește într-o călătorie pe hartă, „Expediția prin România” sau „În jurul lumii”. Avansează împreună din ce face deja în aplicație (jocurile clasei, lecțiile predate, zilele cu răspunsuri, testul săptămânii), cel mult câțiva pași pe zi. Fără clasament și fără nume de copii. La fiecare oprire nouă: o curiozitate adevărată și o provocare de făcut cu toată clasa, fără ecran. Familiile văd un singur rând: „Clasa a ajuns la …”.',

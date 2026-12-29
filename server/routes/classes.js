@@ -423,6 +423,16 @@ router.post('/classes/:id/poveste', (req, res) => {
   res.json({ salvat: true, mascota: require('../mascota').stare(cls.id) });
 });
 
+// ---------- 🏆 clasamentul clasei: îl pornește sau îl oprește învățătorul (dirigintele) sau directorul ----------
+router.put('/classes/:id/clasament', (req, res) => {
+  const cls = getClassOr404(req.params.id);
+  if (!classRights(req.user, cls).manage) throw new HttpError(403, 'Doar învățătorul clasei poate porni clasamentul.');
+  const activ = bool(req.body?.activ) ? 1 : 0;
+  run('UPDATE classes SET clasament = ? WHERE id = ?', activ, cls.id);
+  log(req.user.id, cls.org_id, activ ? 'clasament pornit' : 'clasament oprit', { clasa: className(cls) });
+  res.json({ ok: true, clasament: !!activ });
+});
+
 // ---------- mascota clasei ----------
 router.get('/classes/:id/mascota', (req, res) => {
   const cls = getClassOr404(req.params.id);

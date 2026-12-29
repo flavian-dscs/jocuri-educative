@@ -117,6 +117,14 @@ test('fluxul complet: școală, licență, director, clasă, elevi, joc, recompe
   assert.deepEqual(view.body.rights, { manage: false, access: true });
   assert.equal((await profC.post(`/classes/${classId}/students`, { first_name: 'X', last_name: 'Y', gender: 'F' })).status, 403);
 
+  // 🏆 clasamentul: oprit implicit; doar învățătorul clasei (sau directorul) îl pornește
+  assert.equal(view.body.class.clasament, 0, 'clasamentul pornește oprit');
+  assert.equal((await profC.put(`/classes/${classId}/clasament`, { activ: true })).status, 403, 'profesorul de la altă materie nu îl pornește');
+  assert.equal((await invC.put(`/classes/${classId}/clasament`, { activ: true })).status, 200);
+  assert.equal((await profC.get(`/classes/${classId}`)).body.class.clasament, 1);
+  assert.equal((await invC.put(`/classes/${classId}/clasament`, { activ: false })).status, 200);
+  assert.equal((await invC.get(`/classes/${classId}`)).body.class.clasament, 0);
+
   const session = await profC.post(`/classes/${classId}/sessions`, { game_id: 'tara-tara' });
   assert.equal(session.status, 201);
   const [a, b] = st.body.students;
