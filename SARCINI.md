@@ -501,6 +501,8 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
   Lucrate în două valuri de câte 5 (v139, nepublicată). Până hotărăște Flavian: poveștile sunt inventate de noi (fără basme
   repovestite), pachetele de sezon încep cu sărbătorile fără caracter religios (Mărțișorul, 1 Decembrie, 24 Ianuarie, 8 Martie,
   Ziua Pământului, 1 Iunie, Ziua Recoltei), fără voce nouă (nu avem credite), clasamentele rămân cum sunt.
+- [x] **Toate cele 10 gata** (29.12.2026), adunate pe ramura de lucru, `npm test` 458/458; secțiunile de mai jos
+  (Ș2, F1, G1, Ș4 + G3, Ș1, A2, G2, F2, F4, M1 + M4) au detaliile și ce rămâne de hotărât. Nepublicate.
 - [x] **Hotărât de Flavian (29.12.2026)**: „🏅 Cei mai rapizi dintre prieteni” de la Traseul cu obstacole: **„Da, scoatem”**
   (făcut în v139: recordul tău + „👋 Prietenii care l-au terminat săptămâna asta”, fără timpi și locuri; la fel la traseele
   prietenilor). Basmele populare din domeniul public: **„Da, le repovestim”** (cu cuvintele noastre, fără sânge sau moarte,

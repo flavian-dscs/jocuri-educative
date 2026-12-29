@@ -240,7 +240,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### v139 (nepublicată încă)
-- (în lucru: primele 10 propuneri din `docs/analiza-piata/continut-jocuri-2027.md`)
+- Primele 10 propuneri din `docs/analiza-piata/continut-jocuri-2027.md` (Ș1, G1, F1, Ș2, Ș4 + G3, G2, F2, A2, M1 + M4, F4):
 - **🏗️ Lumea Cuburilor: 60 de provocări pe 6 insule** (F2, acasă 6–10 ani): 🔢 Numărăm, 🔷 Forme și simetrie, 📐 Arii și
   perimetre, 🍕 Fracții colorate, 🏰 România în cuburi și 🐾 Case pentru animale, câte 10, cu clasa pe fiecare. Fiecare are
   un plan desenat și regulile care se bifează singure; copilul construiește pe plăcuțele galbene (👻 arată exemplul cub cu cub),
