@@ -2,18 +2,19 @@
 // Comunitatea din aplicația pentru familii (ca la Duolingo, dar sigur pentru copii):
 //  - prieteni doar cu acordul părinților: un părinte trimite cererea cu codul celuilalt copil, celălalt părinte aprobă;
 //  - reacții gata scrise (fără text liber), cel mult una pe zi de la un prieten la altul;
-//  - liga săptămânală, DOAR dacă a pornit-o un părinte (⚙️ Setări): grupe de până la 20 de copii de aceeași clasă
-//    (an de studiu) și aceeași ligă; primii 5 urcă, ultimii 3 coboară (la pregătitoare, clasa I și a II-a nu coboară nimeni);
-//  - fără ligă: recordul personal (cea mai bună săptămână) și un obiectiv comun cu prietenii;
+//  - recordul personal (cea mai bună săptămână), un obiectiv comun cu prietenii și „👋 Prietenii care au jucat
+//    săptămâna asta” (doar numele, în ordine alfabetică, fără cifre);
+//  - FĂRĂ clasament: „🏆 Liga săptămânii” (grupe după XP, locuri, urcă / coboară) a fost scoasă la cererea lui Flavian
+//    (29.12.2026). Tabelele vechi (liga_grupe, liga_membri, students.liga, setari_copil.liga) rămân în baza de date,
+//    neatinse, dar nu se mai scrie și nu se mai citește nimic din ele;
 //  - provocări între prieteni (Premium): cine face mai multe lecții săptămâna aceasta.
 // Copiii apar doar cu prenumele, inițiala numelui și avatarul.
 const crypto = require('node:crypto');
 const { one, all, run, tx } = require('./db');
 const { withProgress } = require('./domain');
-const SC = require('./setari-copil');
 
-// lecțiile și XP-ul fiecărui copil pe săptămână (pentru toți copiii din aplicație, cu sau fără ligă):
-// recordul personal, obiectivul comun cu prietenii și provocările. La prima pornire se umple din liga de până acum.
+// lecțiile și XP-ul fiecărui copil pe săptămână (pentru toți copiii din aplicație): recordul personal, obiectivul
+// comun cu prietenii și provocările. La prima pornire s-a umplut din liga de atunci (tabela veche liga_membri).
 const saptNou = !one("SELECT 1 AS x FROM sqlite_master WHERE type = 'table' AND name = 'sapt_copil'");
 require('./db').db.exec(`CREATE TABLE IF NOT EXISTS sapt_copil (
   student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
@@ -24,16 +25,6 @@ require('./db').db.exec(`CREATE TABLE IF NOT EXISTS sapt_copil (
 )`);
 if (saptNou) run('INSERT OR IGNORE INTO sapt_copil (student_id, saptamana, xp, lectii) SELECT student_id, saptamana, xp, lectii FROM liga_membri WHERE student_id IN (SELECT id FROM students)');
 
-const LIGI = [
-  { nume: 'Bronz', icon: '🥉' },
-  { nume: 'Argint', icon: '🥈' },
-  { nume: 'Aur', icon: '🥇' },
-  { nume: 'Diamant', icon: '💎' },
-];
-const GRUPA = 20;
-const URCA = 5;
-const COBOARA = 3;
-const FARA_COBORARE = 2; // grupele de pregătitoare, clasa I și a II-a: nu coboară nimeni
 const TINTA_PRIETENI = 3; // obiectivul comun: 3 lecții pe săptămână pentru fiecare copil din grup
 const REACTII = {
   bravo: '👏 Bravo!',
@@ -153,70 +144,22 @@ function reactie(din, spreId, tip) {
   return { ok: true };
 }
 
-// ---------- liga săptămânală ----------
-function intraInLiga(s) {
-  const sapt = saptamana();
-  const m = one('SELECT * FROM liga_membri WHERE saptamana = ? AND student_id = ?', sapt, s.id);
-  if (m) return m;
-  incheie();
-  const nivel = one('SELECT liga FROM students WHERE id = ?', s.id).liga;
-  const grade = F().gradeOf(s) || 0;
-  let g = one(
-    'SELECT g.id FROM liga_grupe g WHERE g.saptamana = ? AND g.nivel = ? AND g.grade = ? AND (SELECT COUNT(*) FROM liga_membri m WHERE m.grupa = g.id) < ? ORDER BY g.id LIMIT 1',
-    sapt,
-    nivel,
-    grade,
-    GRUPA,
-  );
-  const grupa = g ? g.id : Number(run('INSERT INTO liga_grupe (saptamana, nivel, grade) VALUES (?, ?, ?)', sapt, nivel, grade).lastInsertRowid);
-  run('INSERT OR IGNORE INTO liga_membri (grupa, student_id, saptamana) VALUES (?, ?, ?)', grupa, s.id, sapt);
-  return one('SELECT * FROM liga_membri WHERE saptamana = ? AND student_id = ?', sapt, s.id);
-}
-
-/**
- * Chemată la fiecare recompensă din aplicația pentru familii: socotește săptămâna copilului (toți copiii din aplicație)
- * și, doar dacă părintele a pornit liga, îl pune în grupa lui.
- */
+/** Chemată la fiecare recompensă din aplicația pentru familii: socotește săptămâna copilului (doar a lui, fără clasament). */
 function adaugaXp(s, xp, { lectie = false } = {}) {
   if (!inFamilie(s.id) || (xp <= 0 && !lectie)) return;
   const x = Math.max(0, xp);
   const l = lectie ? 1 : 0;
   run('INSERT INTO sapt_copil (student_id, saptamana, xp, lectii) VALUES (?, ?, ?, ?) ON CONFLICT (student_id, saptamana) DO UPDATE SET xp = xp + excluded.xp, lectii = lectii + excluded.lectii', s.id, saptamana(), x, l);
-  if (!SC.ligaPornita(s.id)) return;
-  const m = intraInLiga(s);
-  run('UPDATE liga_membri SET xp = xp + ?, lectii = lectii + ? WHERE saptamana = ? AND student_id = ?', x, l, m.saptamana, s.id);
 }
 
-/** Clasamentul grupei: doar copiii care au liga pornită de părinte (cine o oprește iese din clasament). */
-const clasament = (grupa) =>
-  all(
-    `SELECT m.*, s.first_name, s.last_name, s.gender, s.xp AS xp_total FROM liga_membri m JOIN students s ON s.id = m.student_id
-     JOIN setari_copil sc ON sc.student_id = m.student_id AND sc.liga = 1 WHERE m.grupa = ? ORDER BY m.xp DESC, m.student_id`,
-    grupa,
-  );
 const lectiiSapt = (id, sapt = saptamana()) => one('SELECT lectii, xp FROM sapt_copil WHERE saptamana = ? AND student_id = ?', sapt, id) || { lectii: 0, xp: 0 };
 
-/** Încheie săptămânile trecute: cine urcă, cine coboară, insignele și provocările. Se poate chema oricând. */
+/** Încheie provocările din săptămânile trecute. Se poate chema oricând. */
 function incheie() {
   const sapt = saptamana();
-  const grupe = all('SELECT * FROM liga_grupe WHERE incheiata = 0 AND saptamana < ?', sapt);
   const provocari = all("SELECT * FROM provocari WHERE stare IN ('propusa','acceptata') AND saptamana < ?", sapt);
-  if (!grupe.length && !provocari.length) return 0;
+  if (!provocari.length) return 0;
   tx(() => {
-    for (const g of grupe) {
-      const lista = clasament(g.id);
-      const n = lista.length;
-      lista.forEach((m, i) => {
-        let rezultat = 'ramane';
-        if (i < URCA && m.xp > 0 && g.nivel < LIGI.length - 1 && n > 1) rezultat = 'urca';
-        else if (i >= n - COBOARA && n >= URCA + COBOARA && g.nivel > 0 && g.grade > FARA_COBORARE) rezultat = 'coboara';
-        const nou = g.nivel + (rezultat === 'urca' ? 1 : rezultat === 'coboara' ? -1 : 0);
-        run('UPDATE liga_membri SET loc = ?, rezultat = ? WHERE grupa = ? AND student_id = ?', i + 1, rezultat, g.id, m.student_id);
-        run('UPDATE students SET liga = ? WHERE id = ?', nou, m.student_id);
-        if (i === 0 && m.xp > 0 && n > 1) run('INSERT INTO insigne (student_id, cod, titlu) VALUES (?, ?, ?)', m.student_id, 'liga-1', `🏆 Locul 1 în Liga ${LIGI[g.nivel].nume}`);
-      });
-      run('UPDATE liga_grupe SET incheiata = 1 WHERE id = ?', g.id);
-    }
     for (const p of provocari) {
       if (p.stare === 'propusa') {
         run("UPDATE provocari SET stare = 'refuzata' WHERE id = ?", p.id);
@@ -232,7 +175,7 @@ function incheie() {
       }
     }
   });
-  return grupe.length + provocari.length;
+  return provocari.length;
 }
 
 // ---------- provocări (Premium) ----------
@@ -256,23 +199,18 @@ function pentruCopil(s, { premium }) {
   incheie();
   const sapt = saptamana();
   const zileRamase = 7 - Math.round((Date.parse(`${azi()}T12:00:00Z`) - Date.parse(`${sapt}T12:00:00Z`)) / 864e5);
-  const nivel = one('SELECT liga FROM students WHERE id = ?', s.id).liga;
-  const pornita = SC.ligaPornita(s.id);
-  // rezultatul săptămânii trecute, arătat o singură dată (doar cu liga pornită)
-  const trecut = pornita ? one('SELECT m.*, g.nivel FROM liga_membri m JOIN liga_grupe g ON g.id = m.grupa WHERE m.student_id = ? AND m.saptamana < ? AND m.rezultat IS NOT NULL AND m.vazut = 0 ORDER BY m.saptamana DESC LIMIT 1', s.id, sapt) : null;
-  if (trecut) run('UPDATE liga_membri SET vazut = 1 WHERE student_id = ? AND saptamana <= ?', s.id, trecut.saptamana);
-  const eu = pornita ? one('SELECT m.*, g.grade FROM liga_membri m JOIN liga_grupe g ON g.id = m.grupa WHERE m.saptamana = ? AND m.student_id = ?', sapt, s.id) : null;
-  const faraCoborare = (eu ? eu.grade : F().gradeOf(s) || 0) <= FARA_COBORARE;
-  const membri = eu
-    ? clasament(eu.grupa).map((m, i) => ({ loc: i + 1, xp: m.xp, eu: m.student_id === s.id, ...public_({ id: m.student_id, first_name: m.first_name, last_name: m.last_name, gender: m.gender, xp: m.xp_total }) }))
-    : [];
   const lista = prieteni(s.id);
   const noiDe = require('./chat').necititeDe(s.id);
-  // fără ligă: recordul personal (cea mai bună săptămână de până acum) și obiectivul comun cu prietenii
+  // recordul personal (cea mai bună săptămână de până acum) și obiectivul comun cu prietenii
   const acum = lectiiSapt(s.id, sapt);
   const best = one('SELECT saptamana, xp, lectii FROM sapt_copil WHERE student_id = ? AND saptamana < ? AND (xp > 0 OR lectii > 0) ORDER BY xp DESC, lectii DESC LIMIT 1', s.id, sapt);
   const record = { cea_mai_buna: best ? { saptamana: best.saptamana, xp: best.xp, lectii: best.lectii } : null, acum: { xp: acum.xp, lectii: acum.lectii } };
   const impreuna = { lectii: acum.lectii + lista.reduce((t, x) => t + lectiiSapt(x.id, sapt).lectii, 0), tinta: TINTA_PRIETENI * (lista.length + 1), copii: lista.length + 1 };
+  // 👋 prietenii care au jucat săptămâna asta: doar numele, în ordine alfabetică, fără cifre și fără ordine după puncte
+  const auJucat = lista
+    .filter((x) => { const a = lectiiSapt(x.id, sapt); return a.lectii > 0 || a.xp > 0; })
+    .map((x) => { const { level, ...p } = public_(x); return p; }) // fără nivel: nicio cifră
+    .sort((a, b) => a.nume.localeCompare(b.nume, 'ro'));
   const trimiseAzi = new Set(all('SELECT spre FROM reactii WHERE din = ? AND zi = ?', s.id, azi()).map((r) => r.spre));
   const primite = all('SELECT r.*, s.first_name, s.last_name, s.gender, s.xp FROM reactii r JOIN students s ON s.id = r.din WHERE r.spre = ? ORDER BY r.id DESC LIMIT 12', s.id);
   const noi = primite.filter((r) => !r.vazuta).length;
@@ -299,29 +237,20 @@ function pentruCopil(s, { premium }) {
   return {
     cod: codPrieten(s),
     premium,
-    liga: {
-      pornita,
-      nivel,
-      ...LIGI[nivel],
-      ligi: LIGI,
-      inscris: !!eu,
-      zile_ramase: zileRamase,
-      urca: URCA,
-      coboara: faraCoborare ? 0 : COBOARA,
-      fara_coborare: faraCoborare,
-      membri,
-      trecut: trecut ? { rezultat: trecut.rezultat, loc: trecut.loc, din: LIGI[trecut.nivel], acum: LIGI[nivel] } : null,
-    },
+    zile_ramase: zileRamase,
     saptamana: F().tintaSaptamana(s.id), // doar a copilului: prietenii nu văd zilele lui
     record,
     impreuna,
+    au_jucat: auJucat,
     mesaje_noi: require('./chat').necitite(s.id),
-    prieteni: lista.map((x) => ({ ...public_(x), mesaje_noi: noiDe[x.id] || 0, lectii: lectiiSapt(x.id, sapt).lectii, xp_sapt: lectiiSapt(x.id, sapt).xp, reactie_azi: trimiseAzi.has(x.id) })),
+    // fără cifrele săptămânii la prieteni (lecții, XP): nu ne comparăm
+    prieteni: lista.map((x) => ({ ...public_(x), mesaje_noi: noiDe[x.id] || 0, reactie_azi: trimiseAzi.has(x.id) })),
     reactii: REACTII,
     primite: primite.map((r) => ({ tip: r.tip, text: REACTII[r.tip], noua: !r.vazuta, cand: r.created_at, de_la: public_({ id: r.din, first_name: r.first_name, last_name: r.last_name, gender: r.gender, xp: r.xp }) })),
     reactii_noi: noi,
     provocari: prov,
-    insigne: all('SELECT cod, titlu, created_at FROM insigne WHERE student_id = ? ORDER BY id DESC LIMIT 20', s.id),
+    // insignele vechi „🏆 Locul 1 în Liga …” nu se mai arată (fără locuri)
+    insigne: all("SELECT cod, titlu, created_at FROM insigne WHERE student_id = ? AND cod != 'liga-1' ORDER BY id DESC LIMIT 20", s.id),
   };
 }
 const nevazute = (studentId) =>
@@ -340,6 +269,7 @@ function muta(dinId, spreId) {
     run(`UPDATE OR IGNORE ${t} SET spre = ? WHERE spre = ?`, spreId, dinId);
     run(`DELETE FROM ${t} WHERE din = ? OR spre = ?`, dinId, dinId);
   }
+  // tabela veche a ligii (scoasă): rândurile trec la contul care rămâne, ca până acum (nu ștergem istoricul)
   run('UPDATE OR IGNORE liga_membri SET student_id = ? WHERE student_id = ?', spreId, dinId);
   run('DELETE FROM liga_membri WHERE student_id = ?', dinId);
   run('UPDATE OR IGNORE sapt_copil SET student_id = ? WHERE student_id = ?', spreId, dinId);
@@ -358,9 +288,9 @@ function muta(dinId, spreId) {
   run('UPDATE mesaje SET din = ? WHERE din = ?', spreId, dinId);
   run('UPDATE mesaje SET spre = ? WHERE spre = ?', spreId, dinId);
   run('UPDATE raportari SET de_la = ? WHERE de_la = ?', spreId, dinId);
-  const d = one('SELECT liga, cod_prieten FROM students WHERE id = ?', dinId);
+  const d = one('SELECT cod_prieten FROM students WHERE id = ?', dinId);
   run('UPDATE students SET cod_prieten = NULL WHERE id = ?', dinId);
-  run('UPDATE students SET liga = MAX(liga, ?), cod_prieten = COALESCE(cod_prieten, ?) WHERE id = ?', d?.liga || 0, d?.cod_prieten || null, spreId);
+  run('UPDATE students SET cod_prieten = COALESCE(cod_prieten, ?) WHERE id = ?', d?.cod_prieten || null, spreId);
 }
 
-module.exports = { public_, prieteniDe: prieteni, LIGI, REACTII, URCA, COBOARA, FARA_COBORARE, TINTA_PRIETENI, GRUPA, lectiiSapt, codPrieten, cerere, pentruParinte, cereriNoi, raspunde, sterge, reactie, adaugaXp, incheie, provoaca, raspundeProvocare, pentruCopil, nevazute, suntPrieteni, muta, saptamana };
+module.exports = { public_, prieteniDe: prieteni, REACTII, TINTA_PRIETENI, lectiiSapt, codPrieten, cerere, pentruParinte, cereriNoi, raspunde, sterge, reactie, adaugaXp, incheie, provoaca, raspundeProvocare, pentruCopil, nevazute, suntPrieteni, muta, saptamana };

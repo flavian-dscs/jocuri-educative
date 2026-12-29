@@ -83,6 +83,34 @@ test('testul de unitate: aceleași întrebări, rezultat pe fiecare copil, calif
     assert.deepEqual(t.options, { unitate, subject: 'matematica' });
     assert.equal((await inv('GET', `/classes/${cls}/homework`)).body.homework.length, 0, 'testele nu apar printre teme');
 
+    // 🗓️ testul de unitate din pachetele de sezon (hotărârea lui Flavian, 29.12.2026): unitatea „Tradiții românești →
+    // 🗓️ Pachete de sezon”, cu întrebările pachetelor bifate (pe aceeași cale ca la teme)
+    const PS = require('../server/pachete-sezon');
+    const evs = (await inv('GET', `/classes/${cls}/evaluare`)).body;
+    const us = evs.unitati.find((x) => x.cheie === '2|traditii|🗓️ Pachete de sezon');
+    assert.ok(us, 'unitatea pachetelor apare la Tradiții românești');
+    assert.equal(us.sezon, true);
+    assert.deepEqual(us.lectii.map((l) => l.id), PS.S.PACHETE.map((p) => `2-traditii-sezon-${p.id}`));
+    assert.deepEqual(us.lectii.map((l) => l.bifat), PS.unitate(2).lectii.map((l) => l.bifat));
+    const iu = evs.unitati.findIndex((x) => x === us);
+    assert.equal(evs.unitati[iu - 1].subject, 'traditii', 'după celelalte unități de la Tradiții');
+    assert.equal(evs.unitati.find((x) => x.cheie === unitate).lectii.length, 5, 'unitățile celorlalte materii rămân la fel');
+    r = await inv('POST', `/classes/${cls}/homework`, { kind: 'test', title: 'Test: sărbătorile toamnei', unitate: us.cheie, lessons: ['2-traditii-sezon-ziua-recoltei', '2-traditii-sezon-1-decembrie', '2-matematica-adunare-0-100-cu'], count: 15 });
+    assert.equal(r.status, 201, JSON.stringify(r.body));
+    assert.deepEqual(r.body.homework.lessons, ['2-traditii-sezon-ziua-recoltei', '2-traditii-sezon-1-decembrie'], 'doar pachetele unității');
+    assert.deepEqual(r.body.homework.options, { unitate: us.cheie, subject: 'traditii' });
+    const ts = (await anonim('GET', `/tema/${r.body.homework.code}`)).body;
+    assert.equal(ts.questions.length, 60, '30 + 30 de întrebări de pachet, pentru clasa a II-a');
+    assert.ok(ts.questions.every((q) => q.sezon && q.grade === 2 && ['2-traditii-sezon-ziua-recoltei', '2-traditii-sezon-1-decembrie'].includes(q.lesson)));
+    assert.equal((await inv('POST', `/classes/${cls}/homework`, { kind: 'test', title: 'x', unitate: '3|traditii|🗓️ Pachete de sezon', count: 10 })).status, 400, 'pachetele altei clase');
+    run('DELETE FROM homework WHERE id = ?', r.body.homework.id);
+    // ce e „bifat”: perioada pachetului a început în anul școlar de acum (1 septembrie – 31 august)
+    const bif = (zi) => PS.unitate(2, zi).lectii.filter((l) => l.bifat).map((l) => l.id.replace('2-traditii-sezon-', ''));
+    assert.deepEqual(bif('2026-09-10'), []);
+    assert.deepEqual(bif('2026-12-29'), ['ziua-recoltei', '1-decembrie']);
+    assert.deepEqual(bif('2027-03-05'), ['ziua-recoltei', '1-decembrie', '24-ianuarie', 'martisor', '8-martie']);
+    assert.equal(bif('2027-07-01').length, 7, 'vara: toate');
+
     // pagina elevului: aceleași întrebări pentru toți
     r = await anonim('GET', `/tema/${t.code}`);
     assert.equal(r.body.homework.kind, 'test');

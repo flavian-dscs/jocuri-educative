@@ -1,7 +1,7 @@
 // 🗓️ Pachetele de sezon (Ș4) și zilele de sărbătoare la grădiniță (G3), pe server.
 // Datele stau în public/js/sezon/ (aceleași fișiere le folosesc și paginile): pachete.js (ferestrele de timp) și
 // scoala.js (întrebările pe clase). Aici: ce pachet e activ azi (ora României), întrebările pentru Provocarea zilei,
-// teme și jocul de acasă, și locul zilelor de sărbătoare în anul unei grupe de grădiniță (fără să se sară vreo săptămână:
+// teme, testul de unitate și jocul de acasă, și locul zilelor de sărbătoare în anul unei grupe de grădiniță (fără să se sară vreo săptămână:
 // pachetul stă „după săptămâna N”, ca o pauză de 2–3 zile).
 const S = require('../public/js/sezon/pachete.js');
 const SC = require('../public/js/sezon/scoala.js');
@@ -44,6 +44,33 @@ function intrebariAcasa(clasa, n = 10, zi = azi()) {
   });
 }
 
+// ---------------------------------------------------------------- 📋 testul de unitate la școală
+// Hotărârea lui Flavian (29.12.2026): testele de unitate iau și întrebări din pachete. Pachetele sunt deja o unitate a
+// materiei „Tradiții românești” în jocurile clasei („🗓️ Pachete de sezon”, fiecare pachet o lecție); aceeași unitate
+// apare și la „📋 Teste de unitate”. La testul nou sunt bifate pachetele a căror perioadă a început în anul școlar de
+// acum (celelalte se pot bifa de mână). Întrebările ajung la test pe aceeași cale ca la teme (caProfesor).
+const UNITATE = '🗓️ Pachete de sezon';
+const cheieUnitate = (grade) => `${grade}|${S.MATERIE}|${UNITATE}`;
+/** Ziua în care începe perioada pachetului, în anul școlar al zilei date (anul școlar: 1 septembrie – 31 august). */
+function inceputInAn(p, zi = azi()) {
+  const [an, luna] = [Number(zi.slice(0, 4)), Number(zi.slice(5, 7))];
+  const start = luna >= 9 ? an : an - 1;
+  const y = p.de[0] >= 8 ? start : start + 1;
+  return `${y}-${String(p.de[0]).padStart(2, '0')}-${String(p.de[1]).padStart(2, '0')}`;
+}
+/** Unitatea pachetelor pentru o clasă: lecțiile (pachetele cu întrebări pentru clasă), cu `bifat` = perioada a început. */
+function unitate(grade, zi = azi()) {
+  const lectii = S.PACHETE.map((p) => ({ p, n: SC.pentru(p.id, grade).length }))
+    .filter((x) => x.n > 0)
+    .map(({ p, n }) => ({ id: S.lectie(p, grade), titlu: `${p.icon} ${p.nume}`, perioada: S.perioada(p), intrebari: n, bifat: inceputInAn(p, zi) <= zi }));
+  return lectii.length ? { cheie: cheieUnitate(grade), subject: S.MATERIE, unitate: UNITATE, sezon: true, lectii } : null;
+}
+/** Lecțiile unității pachetelor, după cheie (null dacă cheia nu e a unității pachetelor). */
+const lectiiUnitate = (k) => {
+  const m = /^([0-4])\|/.exec(String(k || ''));
+  return m && k === cheieUnitate(Number(m[1])) ? unitate(Number(m[1]))?.lectii.map((l) => l.id) || null : null;
+};
+
 // ---------------------------------------------------------------- 🌟 zilele de sărbătoare în anul grupei
 /** Pentru fiecare pachet: după ce săptămână din plan stă (0: scos din anul grupei), dacă e făcut. */
 function sarbatori(grupaId) {
@@ -68,4 +95,4 @@ function seteaza(gr, pachetId, { dupa, facut } = {}) {
   return sarbatori(gr.id);
 }
 
-module.exports = { S, SC, azi, active, caProfesor, domeniuAcasa, intrebariAcasa, sarbatori, seteaza };
+module.exports = { S, SC, azi, active, caProfesor, domeniuAcasa, intrebariAcasa, UNITATE, cheieUnitate, inceputInAn, unitate, lectiiUnitate, sarbatori, seteaza };

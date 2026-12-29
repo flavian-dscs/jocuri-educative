@@ -71,6 +71,15 @@ function unitati(cls) {
       teste: teste.filter((h) => json(h.options, {}).unitate === cheie).map((h) => rezumatTest(h, rez.get(h.id) || [])),
     });
   }
+  // 🗓️ pachetele de sezon: o unitate a materiei „Tradiții românești”, după celelalte unități ale ei
+  const ps = require('./pachete-sezon').unitate(cls.grade);
+  if (ps) {
+    let n = 0, ok = 0;
+    for (const l of ps.lectii) (n += stat.get(l.id)?.n || 0), (ok += stat.get(l.id)?.ok || 0);
+    const u = { ...ps, materie: C.nume[ps.subject] || ps.subject, raspunsuri: n, procent: procent(ok, n), teste: teste.filter((h) => json(h.options, {}).unitate === ps.cheie).map((h) => rezumatTest(h, rez.get(h.id) || [])) };
+    const dupa = out.findLastIndex((x) => x.subject === ps.subject);
+    out.splice(dupa < 0 ? out.length : dupa + 1, 0, u);
+  }
   return out;
 }
 

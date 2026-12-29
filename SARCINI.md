@@ -519,11 +519,13 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
   - A2: cele 4 kituri scurte trec la 8 ședințe: **„Tot de 8”** (de făcut). Diploma doar după ultima ședință: **„Da”**.
   - G2: butoanele de mișcare și la grupele fără programul pe an: **„Da”** (de făcut).
   - F2: planurile prietenilor (1 bănuț, cel mult 2 pe zi, 10 planuri pe zi): **„Da”**; căsuța de lemn legată de „Șindrila”:
-    **„Da”**; cuburile primite ca premiu pe insulele grele: **„Da, mărim”** (de făcut).
+    **„Da”**; cuburile primite ca premiu pe insulele grele: **„Da, mărim”** (făcut în v139, vezi F2).
   - F4: centurile mov, maro, neagră: **„Da”**.
   - Ș4 + G3: fără Crăciun și Paște deocamdată: **„Da”**; pachetele stau la „Tradiții românești”: **„Da”**; testele de unitate
-    nu iau întrebări din pachete, rămâne așa?: **„Nu”**: testele de unitate iau și întrebări din pachete (de făcut).
-  - „🏆 Liga săptămânii” (clasamentul pe puncte din grupul de prieteni): scoatem? **„Perfect”**: se scoate (de făcut).
+    nu iau întrebări din pachete, rămâne așa?: **„Nu”**: testele de unitate iau și întrebări din pachete (făcut în v139,
+    vezi Ș4 + G3).
+  - „🏆 Liga săptămânii” (clasamentul pe puncte din grupul de prieteni): scoatem? **„Perfect”**: se scoate (făcut în v139,
+    vezi „🏆 Liga săptămânii scoasă” mai jos).
 
 ### Ș2. 🔁 Amestecul săptămânii (v139)
 - [x] Butonul **„🔁 Amestecul săptămânii”** pe pagina clasei (cardul „▶ Joacă cu clasa”), mereu acolo; vinerea evidențiat,
@@ -626,8 +628,19 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
 - [ ] Vocea lui Kooli pentru întrebările de sezon la cei mici (când vin creditele); acum părintele citește întrebarea.
 - [x] **Hotărât de Flavian (29.12.2026)**: Crăciunul și Paștele rămân deoparte deocamdată: **„Da”**. Perioadele pachetelor și
   locurile din anul grupei (de ex. Mărțișorul după săptămâna 21) sunt bune: **„Da”**.
-- [ ] **De hotărât (Flavian)**: pachetele stau la „Tradiții românești” (nu ca materie nouă); testele de unitate nu iau
-  întrebări din pachete.
+- [x] **Hotărât de Flavian (29.12.2026)**: pachetele stau la „Tradiții românești” (nu ca materie nouă): **„Da”**. Testele de
+  unitate nu iau întrebări din pachete, rămâne așa?: **„Nu”**.
+- [x] **Testul de unitate din pachete** (v139). Cum alegeau testele întrebările: testul de unitate al clasei (📋 Teste de
+  unitate) se face dintr-o unitate a catalogului de pe server, iar serverul nu avea pachetele în catalog (ele se adaugă doar
+  în browser, ca unitatea „🗓️ Pachete de sezon” a materiei „Tradiții românești”); de aceea nu apăreau. Ce am ales: aceeași
+  unitate, „Tradiții românești → 🗓️ Pachete de sezon” (fiecare pachet o lecție, ca în jocuri), apare acum și la 📋 Teste de
+  unitate, după celelalte unități de la Tradiții; la testul nou sunt bifate pachetele a căror perioadă a început în anul
+  școlar de acum (1 septembrie – 31 august; în decembrie: Ziua Recoltei și 1 Decembrie), iar celelalte se pot bifa de mână.
+  Întrebările ajung la test pe aceeași cale ca la teme (`caProfesor`). Celelalte materii și unitățile „Tradiții românești”
+  de până acum nu se schimbă. Testul de unitate de acasă (drumul I–IV) nu are „Tradiții românești”, deci nu se schimbă.
+  Cod: `server/pachete-sezon.js` (`unitate`, `lectiiUnitate`), `server/evaluare.js`, `server/routes/homework.js`,
+  `public/js/views/evaluare.js`; test în `test/evaluare.test.js`. Manual: `clasa-pachete-sezon`, `elevi-test-unitate`.
+- [ ] Unitatea pachetelor nu apare (încă) în 🧭 Harta greșelilor: acolo sunt doar unitățile din catalogul serverului.
 
 ### Ș1. Formate noi derivate din banca de întrebări (v139)
 Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.js`, nu în prima încărcare), face din
@@ -750,11 +763,18 @@ Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.
   exponatul, scrise pe plan) la 17 provocări. Manual: `familie-lume-cuburi`.
 - [ ] Legătura cu Muzeul e doar text: nu deschide direct exponatul (Muzeul nu are încă adresă pentru un exponat).
 - [ ] Provocările nu au voce (fără credite pentru voce): cei mici se uită la planul desenat și la exemplul 👻.
-- [ ] Provocările mari (casa de lemn, grajdul, cetatea) cer 20–40 de cuburi de același fel: copiii le strâng din Mină și
-  din magazin; poate e nevoie de un premiu mai mare în cuburi la insulele grele.
-- [ ] **De hotărât (Flavian)**: planurile prietenilor aduc câte 1 bănuț celui care le construiește, cel mult 2 pe zi, iar un
-  copil trimite cel mult 10 planuri pe zi; rămâne așa? Casa de lemn e legată de exponatul „Șindrila” din sala „Satul”, nu de
-  o biserică (fără simboluri religioase); e bine?
+- [x] **Premii mai mari pe insulele grele** (Flavian, 29.12.2026: „Da, mărim”; v139): cuburile primite cresc spre ultimele
+  provocări ale fiecărei insule (ultimele 3 dau cel puțin 10 cuburi; finalurile 18–30) și pe insulele grele (Arii, Fracții,
+  România, Animale dau în total 97–151 de cuburi, față de 76 la Numărăm). Bănuții au rămas aceiași; copiii noi încep și cu
+  4 cuburi albastre (`START` din `server/lume.js`), ca prima provocare de la Fracții și steagul să se poată face din prima.
+  Testul nou din `test/lume-provocari.test.js` face fiecare insulă în ordine, pornind de la cuburile unui copil nou:
+  înainte de fiecare provocare, copilul are toate cuburile anume (pe fel) cerute de exemplul ei, iar cuburile puse rămân
+  în construcție. Ce vine de pe insulă, prin design (nu din premii): iarba, pământul, piatra, nisipul și apa (pe insulă sunt
+  peste 70 din fiecare; cetatea cere 23 de pietre) și pătrățelele „orice cub” din plan (le umplem cu pământ săpat; exemplul
+  trece și așa de reguli). Trunchiurile și frunzele nu sunt socotite de pe insulă (copacul are doar 3 trunchiuri).
+  Ce a făcut copilul înainte rămâne: premiul se dă o singură dată, deci provocările deja făcute nu se mai plătesc.
+- [x] **Hotărât de Flavian (29.12.2026)**: planurile prietenilor (1 bănuț, cel mult 2 pe zi, 10 planuri pe zi): **„Da”**;
+  casa de lemn legată de exponatul „Șindrila” din sala „Satul”: **„Da”**.
 
 ### F4. Șah: centurile 6–8, ~1.200 de probleme, șahul mic (v139)
 - [x] Trei centuri noi în Școala de șah (lecții de citit, cu tabla interactivă, fără voce): 🥋 mov, Tactici (țintuirea,
@@ -791,6 +811,25 @@ Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.
   dacă acceptăm poze fără sunet (doar cu numele rostit).
 - [ ] **De hotărât (Flavian)**: cele 6 trasee și ordinea lor (propunerea noastră); drumul rămâne de 4 pași (cât încap în
   10 minute); unde a ajuns copilul pe drum se ține pe dispozitiv (pe alt telefon, drumul e același, dar pornește de la început).
+
+### 🏆 Liga săptămânii scoasă (v139)
+Flavian, 29.12.2026, la „Scoatem și 🏆 Liga săptămânii?”: **„Perfect”**.
+- [x] Scos clasamentul: grupele de până la 20 de copii după XP, locurile, 🥇🥈🥉, zonele de urcare / coborâre, nivelurile
+  Bronz–Diamant, rezultatul săptămânii trecute și insigna „🏆 Locul 1 în Liga …” (cele vechi nu se mai arată).
+  Comutatorul „🏆 Liga săptămânală” din ⚙️ Setări a dispărut; `liga` trimis de o aplicație veche se ignoră.
+- [x] Ce rămâne (fără clasament): pe ecranul copilului (butonul 👫, „Recordul și prietenii”), **🏅 Recordul meu** (cea mai
+  bună săptămână a lui), ținta comună cu prietenii și, nou, **👋 Prietenii care au jucat săptămâna asta**: doar numele, în
+  ordine alfabetică, fără cifre (ca la Traseul cu obstacole). Lista prietenilor nu mai arată lecțiile săptămânii ale fiecăruia
+  (doar nivelul), iar răspunsul serverului nu mai are `xp_sapt`.
+- [x] Ce depindea de ligă: fraza gata scrisă din chat „Am urcat în ligă! 🏆” (scoasă), datele demo (nu mai pun copiii în ligă),
+  încheierea săptămânii (rămâne doar pentru provocările dintre prieteni). Raportul săptămânii și notificările nu foloseau liga.
+- [x] Baza de date: tabelele `liga_grupe`, `liga_membri`, coloanele `students.liga` și `setari_copil.liga` rămân, nefolosite
+  (fără migrare care șterge). Teste: `test/comunitate.test.js` (nicio rută, niciun câmp de ligă sau clasament),
+  `test/setari-copil.test.js`. Manual: `familie-prieteni`, `familie-setari-joc`.
+- [ ] **De hotărât (Flavian)**: „📚 Provocarea săptămânii (lecții)” dintre doi prieteni (Premium) compară tot lecțiile
+  („Tu 3 vs 2”, cine câștigă, insigna „⚔️ A câștigat provocarea”). Nu e un clasament, dar e o comparație pe cifre: o lăsăm,
+  sau o facem „împreună” (o țintă comună pentru amândoi)? La fel, pe pagina clasei de la școală, „🏆 Clasament” arată primii
+  10 elevi după XP (articolul `clasa-xp-banuti`): rămâne sau îl scoatem, ca la ligă?
 
 ## 🧪 Testarea generală înainte de lansare (ORT, cerută pe 26.12.2026)
 Planul pentru agenți: `docs/plan-testare-ort.md`. Ce s-a reparat e în `docs/manual-aplicatie.md` (v134, „🧪 Testarea generală”).

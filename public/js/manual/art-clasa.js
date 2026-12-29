@@ -197,8 +197,8 @@ export default [
     id: 'clasa-pachete-sezon',
     titlu: 'Cum joc cu clasa de Mărțișor, de 1 Decembrie sau de 1 Iunie (pachetele de sezon)?',
     roluri: ['profesor', 'director'],
-    pagini: ['/clasa/:id/joaca/:gameId', '/clasa/:id/provocarea-zilei'],
-    cuvinte: 'pachete de sezon sarbatori martisor 1 martie 8 martie 1 decembrie ziua nationala 24 ianuarie unirea ziua pamantului 1 iunie ziua copilului ziua recoltei traditii romanesti intrebari tema provocare',
+    pagini: ['/clasa/:id/joaca/:gameId', '/clasa/:id/provocarea-zilei', '/clasa/:id/teste'],
+    cuvinte: 'pachete de sezon sarbatori martisor 1 martie 8 martie 1 decembrie ziua nationala 24 ianuarie unirea ziua pamantului 1 iunie ziua copilului ziua recoltei traditii romanesti intrebari tema provocare test de unitate calificativ',
     pasi: [
       'Deschideți jocul. La „2. Din ce punem întrebări?”, cât ține perioada unei sărbători (de exemplu, la Mărțișor 20 februarie – 10 martie), apare sus butonul **„🌸 Pachetul de sezon: Mărțișorul”**, cu numărul de întrebări pentru clasa dumneavoastră. O apăsare îl alege ca lecție a jocului.',
       'Oricând în an, butonul **„🗓️ Pachete de sezon”** deschide toate pachetele din materia „Tradiții românești”: 🍎 Ziua Recoltei, 🇷🇴 1 Decembrie, 🤝 24 Ianuarie, 🌸 Mărțișorul, 💐 8 Martie, 🌍 Ziua Pământului și 🎈 1 Iunie. Bifați unul (sau mai multe), ca pe o lecție.',
@@ -207,7 +207,8 @@ export default [
     ],
     note: [
       'Pachetele sunt pentru clasele CP–IV: Mărțișorul are 38–51 de întrebări pe clasă, celelalte 21–30. Întrebările sunt originale, potrivite fiecărei clase, cu explicația răspunsului.',
-      'Nu am pus sărbători religioase. Testele de unitate nu iau întrebări din pachete.',
+      'Nu am pus sărbători religioase.',
+      'Testul de unitate poate fi și din pachete: la **📋 Teste de unitate**, la „Tradiții românești”, unitatea „🗓️ Pachete de sezon” are butonul **📋 Test**. Sunt bifate pachetele a căror perioadă a început în anul școlar de acum (de exemplu, în decembrie: Ziua Recoltei și 1 Decembrie); le puteți bifa și pe celelalte. Testele de la celelalte materii nu se schimbă.',
     ],
   },
   {

@@ -1,6 +1,6 @@
 'use strict';
 // Garderoba copilului: obiecte pentru avatar, cumpărate cu bănuții câștigați din lecții.
-// Ținuta aleasă se vede peste tot: pe drum, la prieteni, în ligă și la concurs.
+// Ținuta aleasă se vede peste tot: pe drum, la prieteni și la concurs.
 // sloturi: piele, par, tricou (culori), cap, fata, spate, efect. Obiectele cu pret 0 sunt ale tuturor.
 const { one, all, run } = require('./db');
 const { HttpError } = require('./auth');
