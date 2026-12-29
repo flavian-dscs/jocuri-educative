@@ -294,7 +294,7 @@ test('testul săptămânii de acasă: copilul legat de clasă primește 3 între
   assert.ok(t.intrebari.every((x) => !('corect' in x)), 'răspunsurile corecte rămân pe server');
   // nicio scurgere: niciun nume de elev, al învățătorului sau al clasei, niciun procent sau sursă din amestec
   const text = JSON.stringify({ t, q });
-  for (const s of all('SELECT first_name, last_name FROM students WHERE class_id = ?', cls.id)) assert.ok(!text.includes(s.last_name), `numele ${s.last_name}`);
+  for (const s of all('SELECT first_name, last_name FROM students WHERE class_id = ?', cls.id)) assert.ok(![`${s.first_name} ${s.last_name}`, `${s.last_name} ${s.first_name}`].some((n) => text.includes(n)), `numele ${s.first_name} ${s.last_name}`); // numele întreg: un nume ca „Matei” poate apărea firesc într-o întrebare
   for (const u of all('SELECT u.name, u.email FROM users u JOIN class_teachers ct ON ct.user_id = u.id WHERE ct.class_id = ?', cls.id)) assert.ok(!text.includes(u.email) && !(u.name && text.includes(u.name)), 'datele profesorului');
   assert.ok(!text.includes(cls.name) && !/procent|sursa|eticheta|motiv|le-a fost greu/.test(text));
   // recompensele și plafoanele rămân aceleași: 10 corecte = aur, cu prețul obișnuit
