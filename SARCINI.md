@@ -510,6 +510,20 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
   primii 10% trec în semifinală, primii 50 în finală, clasamentul finalei rămâne.
 - [x] Sărbătorile religioase în pachetele de sezon: rămân deoparte deocamdată (Flavian, 29.12.2026: „Da”).
 - [ ] **De hotărât (Flavian)**: ce platformă era „Edus” (căutarea nu a găsit-o); ordinea vocii când vin creditele (propunerea: poveștile de 5–6 ani).
+- [x] **Răspunsurile lui Flavian la întrebările celor 10 propuneri (29.12.2026, al doilea rând)**:
+  - G1: cartonașe și pentru cele 64 de povești din săptămânile 1–13: **„DA”** (de făcut, v139). Mai multe povești în
+    săptămânile 14–36: **„MAI MULTE, cel puțin 5 ca să avem conținut”**: luat ca cel puțin 5 pe vârstă (3 ani și 4 ani) în
+    fiecare săptămână 14–36, adică 4 noi pe vârstă pe săptămână (184 de povești; de făcut, v139).
+  - Ș1: formatele noi rămân ~40%: **„Da, hai să testăm să vedem cum este”**; bonusul de +1 la Spânzurătoare: **„Da”**.
+    Ordonarea propozițiilor (doar ordinea din bancă e bună): „Nu înțeleg întrebarea”: lămurit în chat.
+  - A2: cele 4 kituri scurte trec la 8 ședințe: **„Tot de 8”** (de făcut). Diploma doar după ultima ședință: **„Da”**.
+  - G2: butoanele de mișcare și la grupele fără programul pe an: **„Da”** (de făcut).
+  - F2: planurile prietenilor (1 bănuț, cel mult 2 pe zi, 10 planuri pe zi): **„Da”**; căsuța de lemn legată de „Șindrila”:
+    **„Da”**; cuburile primite ca premiu pe insulele grele: **„Da, mărim”** (de făcut).
+  - F4: centurile mov, maro, neagră: **„Da”**.
+  - Ș4 + G3: fără Crăciun și Paște deocamdată: **„Da”**; pachetele stau la „Tradiții românești”: **„Da”**; testele de unitate
+    nu iau întrebări din pachete, rămâne așa?: **„Nu”**: testele de unitate iau și întrebări din pachete (de făcut).
+  - „🏆 Liga săptămânii” (clasamentul pe puncte din grupul de prieteni): scoatem? **„Perfect”**: se scoate (de făcut).
 
 ### Ș2. 🔁 Amestecul săptămânii (v139)
 - [x] Butonul **„🔁 Amestecul săptămânii”** pe pagina clasei (cardul „▶ Joacă cu clasa”), mereu acolo; vinerea evidențiat,
