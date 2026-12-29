@@ -87,7 +87,8 @@ function cadru(main) {
       stare.eu?.user?.is_superadmin ? navAfaraSimplu('/platforma', '📊', 'Panoul platformei') : null,
       stare.info ? navLink(`${B}/ajutor`, '📘', t('Manualul grădiniței')) : null,
       // contul (parola, numele) e pagina comună a platformei; din grădiniță se deschide cu meniul grădiniței
-      stare.eu?.user && stare.info ? navAfaraSimplu(AS ? '/profil' : `/profil?gradinita=${stare.org.id}&scoala=${scoalaCoord()?.id || stare.org.id}&nume=${encodeURIComponent(stare.org.name)}${stare.info.gradinita.privat ? '&privat=1' : ''}`, '👤', 'Contul meu') : null,
+      // (la grădinița-structură, cu școala coordonatoare: acolo e pontajul educatoarelor, ca în meniul portalului)
+      stare.eu?.user && stare.info ? navAfaraSimplu(AS ? '/profil' : `/profil?gradinita=${stare.org.id}&scoala=${scoalaCoord()?.id || stare.info.gradinita.scoala?.id || stare.org.id}&nume=${encodeURIComponent(stare.org.name)}${stare.info.gradinita.privat ? '&privat=1' : ''}`, '👤', 'Contul meu') : null,
       stare.eu?.user ? h('a', { href: '#', class: 'g-nav-link', title: 'Ieșire', onclick: (e) => { e.preventDefault(); iesi(); } }, h('span', { class: 'ico' }, '🚪'), h('span', { class: 'nav-text' }, 'Ieșire')) : null));
   aside.addEventListener('click', (e) => e.target.closest('a') && aside.classList.remove('open'));
   const sus = h('div', { class: 'g-bara-sus' },
@@ -930,7 +931,7 @@ async function saptamanaPagina(id) {
     ...s.zile.map((z) => card(`${ZILE_SAPT[z.zi - 1]}${z.zi === 5 ? ': ce am aflat săptămâna aceasta' : ''}`,
       h('div', { class: 'g-rand nu-tipari' }, btn('🖥️ Arată copiilor', () => arataCopiilor(s.id, z.zi), 'alb mic'),
         btn('🎲 Jocul grupei', () => jocGrupa(s.id, z.zi, grupaBife?.nivel), 'alb mic'),
-        h('span', { class: 'g-mic' }, 'Ideea zilei și jocul cu 8 întrebări, pe tot ecranul, pentru tablă sau proiector')),
+        h('span', { class: 'g-mic' }, 'Ideea zilei și jocul grupei (întrebări, ordonează, sortează, continuă modelul), pe tot ecranul, pentru tablă sau proiector')),
       sec('🌅 La întâlnirea de dimineață', h('p', {}, z.intalnire)),
       h('div', { class: 'g-idei' }, ...z.activitati.flatMap((a) => [ideeCard(a, s), bifa(a)].filter(Boolean))),
       sec('🤸 Mișcare', h('p', {}, z.miscare)),
@@ -941,7 +942,7 @@ async function saptamanaPagina(id) {
 }
 
 /** 🖥️ Arată copiilor (ideea zilei pe tot ecranul); ziua implicită: azi (luni–vineri), altfel luni. */
-// 🎲 jocul grupei: 8 întrebări pe zi, toată grupa sau două echipe (public/js/centru/joc-grupa.js)
+// 🎲 jocul grupei: întrebările zilei și jocurile noi (ordonează, sortează, modelul, memorie), toată grupa sau două echipe (public/js/centru/joc-grupa.js)
 const ziSapt = () => new Date(`${stare.info.zi}T12:00:00Z`).getUTCDay(); // ziua de azi la grădiniță (ora României), nu a calculatorului
 async function jocGrupa(saptamana, zi, nivel) {
   const azi = ziSapt();
@@ -1162,7 +1163,7 @@ async function filaCopii(loc, g, d) {
       try {
         const r = await api.post(`${B}/${stare.org.id}/grupe/${g.id}/import`, { text: text.value });
         previz.replaceChildren(...[
-          r.cnp ? nota(`Am găsit ${r.cnp} CNP-uri: nu le păstrăm.`) : null,
+          r.cnp ? nota(r.cnp === 1 ? 'Am găsit un CNP: nu îl păstrăm.' : `Am găsit ${r.cnp} CNP-uri: nu le păstrăm.`) : null,
           ...r.erori.map((x) => h('p', { class: 'g-mic g-rosu' }, x)),
           r.copii.length ? h('p', {}, `Se adaugă ${r.copii.length} copii: `, r.copii.map((c) => `${numeCopil(c)}${MODULE.clasa ? (c.clasa != null ? ` (${stare.info.clase[c.clasa]})` : '') : c.varsta ? ` (${c.varsta})` : ''}`).join(', ')) : h('p', {}, 'Nu am găsit niciun copil în text.'),
           r.copii.length ? btn(`✓ Adaugă ${r.copii.length} copii`, async () => {

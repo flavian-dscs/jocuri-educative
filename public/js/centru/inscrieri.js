@@ -9,7 +9,12 @@ let stare, B, app, t, pagina, card, nota, eroare, btn, link, dialog, mesaj, merg
 let deAratat = null; // mesajul de după o salvare, arătat pe pagina reîncărcată
 const filtru = { stare: '', program: '', nivel: '', luna: '' };
 const ETICHETA = { noua: 'rosu', contactata: 'galben', asteptare: 'galben', acceptata: 'verde', respinsa: '', retrasa: '' };
-const zi = (s) => { const t = String(s); const [a, l, z] = (t.length > 10 ? new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(new Date(`${t.replace(' ', 'T')}Z`)) : t).slice(0, 10).split('-'); return `${Number(z)}.${l}.${a}`; }; // momentele din bază sunt în UTC: ziua României
+/** Ziua României (cererile sunt salvate de server în UTC: una trimisă la 00:30 e de azi). */
+const zi = (s) => {
+  const d = new Date(`${String(s).replace(' ', 'T')}Z`);
+  const [a, l, z] = (Number.isNaN(d.getTime()) ? String(s).slice(0, 10) : new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(d)).split('-');
+  return `${Number(z)}.${l}.${a}`;
+};
 
 export async function inscrieriPagina(u) {
   if (u) ({ stare, B, app, t, pagina, card, nota, eroare, btn, link, dialog, mesaj, mergi, numeLuna } = u);

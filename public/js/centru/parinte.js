@@ -19,7 +19,8 @@ const LUNI = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iul
 const data = (zi) => { const d = new Date(`${zi}T12:00:00Z`); return `${ZILE[d.getUTCDay()]}, ${d.getUTCDate()} ${LUNI[d.getUTCMonth()]}`; };
 const scurt = (zi) => { const d = new Date(`${zi}T12:00:00Z`); return `${d.getUTCDate()} ${LUNI[d.getUTCMonth()]}`; };
 const azi = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(new Date());
-const ziRo = (s) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(new Date(`${String(s).replace(' ', 'T')}Z`)); // created_at e în UTC
+/** Ziua României a unui moment salvat de server în UTC (un anunț de la 00:30 e de azi, nu de ieri). */
+const ziRo = (ts) => { const d = new Date(`${String(ts).replace(' ', 'T')}Z`); return Number.isNaN(d.getTime()) ? String(ts).slice(0, 10) : new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(d); };
 const card = (titlu, ...c) => h('section', { class: 'g-card' }, titlu ? h('h2', {}, titlu) : null, ...c.filter(Boolean));
 /** Cardul cu un id, ca notificările să ducă la el (#azi, #seara, #anunturi, #cereri, #plata). */
 const cuId = (id, el) => { if (el) el.id = id; return el; };

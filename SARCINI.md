@@ -577,6 +577,37 @@ Rămase din ORT (mărunte, nu opresc lansarea; le fac la cerere sau după):
 - [x] Imaginea de prezentare `prezentare/img/jocuri/spanzuratoarea.webp`: acum „Ghicește cuvântul” cu omul de zăpadă; în
   prezentarea pentru parteneri jocul se numește tot așa (26.12.2026).
 
+### Testarea generală v138 – grădinița (29.12.2026)
+Portalul `/gradinita` (grădinița de stat = structura demo, grădinița privată), toate rolurile (director, secretariat,
+contabilitate, educatoarea grupei, educatoarea altei grupei, educatoare fără grupă; îngrijitoarele nu au cont), la 390 px,
+1280 px și 1920 px: fiecare link din meniu și fiecare filă a grupelor (287 de pagini pe lățime), fără erori în consolă, fără
+API 4xx/5xx neașteptate, fără depășire pe orizontală, fără „after-school”, ş/ţ cu sedilă sau 🤖. Încercate de mână:
+prezența, sosire/plecare, observații, fișa, ciorna raportului, seara (fără cheie AI: „✨ Fă o propunere” din șablon),
+cereri, anunțuri, copii + import, anul grupei, „Arată copiilor”, „Dimineața grupei”, 🎲 Jocul grupei v2 (toate tipurile,
+toată grupa și echipe, memoria, cu tragere), 🗺️ Harta anului, acordurile (model, text schimbat → „Text vechi” la părinte),
+stimulentul (bife, CSV), meniul cu alergeni, hrana pe lună / situația de plată (închidere, 💵 plată, bilete, opționale),
+înscrierile (formular public, stare, acceptare), trusa de pornire (date, scrisoare), biroul și pontajul, pagina părintelui
+(🔔 + preferințe, ✍️ răspuns și schimbare, 💰, 📚, cereri, persoane, 🌉).
+Reparate (v138):
+- [x] Meniul grădiniței de pe paginile biroului și de la „👤 Contul meu” (`public/js/app.js`) nu avea modulele noi: acum are
+  🚀 Trusa de pornire, ✍️ Acordurile părinților, 📝 Înscrieri (privata) și 💶 Stimulentul (de stat), ca în portal.
+- [x] Educatoarea grădiniței-structură: „👤 Contul meu” ducea la meniul grădiniței cu pontajul și „Plata cu ora” ale
+  grădiniței (adrese greșite); acum doar pontajul de la școala coordonatoare, ca în portal.
+- [x] Ora cererilor părinților și ziua anunțurilor / cererilor de înscriere se arătau în UTC (cu 2 ore mai devreme; după
+  miezul nopții, ziua de ieri): acum ora României.
+- [x] „Am găsit 1 CNP-uri” la import → „Am găsit un CNP”; „jocul cu 8 întrebări” în programul săptămânii → jocul grupei v2.
+Rămase deschise (mărunte, nu opresc lansarea):
+- [ ] 🎲 Jocul grupei pe telefon (390 px): bara de sus ocupă trei rânduri și scena se derulează; e gândit pentru proiector
+  și tablă (la 1920 px încape tot). De făcut doar dacă educatoarele îl folosesc pe telefon.
+- [ ] Programul săptămânii deschis din grupă scrie numărul din programul pe tot anul („Săptămâna 26”), nu locul din planul
+  grupei (de exemplu a 16-a). De hotărât dacă arătăm locul din plan.
+- [ ] O pagină fără drept deschisă după adresă (de exemplu educatoarea la `/gradinita/stimulent`) arată prima pagină, dar
+  adresa rămâne aceeași (cosmetic; serverul refuză datele).
+- [ ] În meniul biroului nu apar grupele (🧸 Grupele mele): ar cere datele grădiniței în aplicația școlii; se ajunge din
+  „🏠 Prima pagină”.
+- [ ] Scrierea cu AI a raportului de seară n-a fost încercată cu o cheie reală (fără cheie merge șablonul; erorile AI au
+  mesaje clare).
+
 ## 📣 Planul de marketing (cerut pe 25 decembrie 2026, pornim pe 11 ianuarie 2027)
 - Documentul: „Planul de marketing sKOOLplay, din 11 ianuarie 2027” (https://claude.ai/artifact/1dVKDieLPKH9TwP7qEJiYA).
 - Decizii propuse: intrăm prin învățătoare (45 de zile gratuit), reclame 3.000 lei/lună în ian–feb ca test, campania mare în aug–sep;
