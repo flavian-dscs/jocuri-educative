@@ -241,6 +241,13 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ### v139 (nepublicată încă)
 - (în lucru: primele 10 propuneri din `docs/analiza-piata/continut-jocuri-2027.md`)
+- **🏗️ Lumea Cuburilor: 60 de provocări pe 6 insule** (F2, acasă 6–10 ani): 🔢 Numărăm, 🔷 Forme și simetrie, 📐 Arii și
+  perimetre, 🍕 Fracții colorate, 🏰 România în cuburi și 🐾 Case pentru animale, câte 10, cu clasa pe fiecare. Fiecare are
+  un plan desenat și regulile care se bifează singure; copilul construiește pe plăcuțele galbene (👻 arată exemplul cub cu cub),
+  apoi **✅ Gata!**, iar serverul verifică regulile pe insula salvată. ⭐ „Cu mai puține cuburi”: a doua stea, +1 bănuț.
+  **Planul meu**: copilul face un plan mic, alege regula din listă și îl trimite prietenilor aprobați; ei îl găsesc la
+  **De la prieteni**, iar autorul vede doar „a construit planul tău ✓” (fără timpi). Casele animalelor duc la 🏛️ Muzeul meu
+  (articolul `familie-lume-cuburi`).
 - **🏃 Traseul cu obstacole fără clasament** (hotărârea lui Flavian, 29.12.2026): în locul listei „🏅 Cei mai rapizi dintre
   prieteni” (cu medalii și timpi), copilul își vede recordul și **👋 Prietenii care l-au terminat săptămâna asta** (doar
   prenumele, în ordine alfabetică); la traseele prietenilor, după sosire: **👋 L-au terminat și** (articolul `familie-traseu-prieteni`).

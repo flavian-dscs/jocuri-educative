@@ -1228,7 +1228,11 @@ router.get('/copii/:id/lume/intrebare', (req, res) => {
 });
 router.post('/copii/:id/lume/raspuns', (req, res) => res.json(Lu.raspunde(copilul(req), req.body?.ales)));
 router.post('/copii/:id/lume/magazin', (req, res) => res.json(Lu.cumpara(copilul(req), { tip: req.body?.tip, pachete: req.body?.pachete }))); // cuburi pe bănuți
-router.post('/copii/:id/lume/provocare', (req, res) => res.json(Lu.provocare(copilul(req), req.body || {}))); // 📜 planul construit (verificat pe insula salvată)
+router.post('/copii/:id/lume/provocare', (req, res) => res.json(Lu.provocare(copilul(req), req.body || {}))); // 📜 provocarea (sau planul unui prieten) construită: regulile verificate pe insula salvată
+router.post('/copii/:id/lume/zona', (req, res) => res.json(Lu.zona(copilul(req), req.body || {}))); // 📜 locul de construit
+router.post('/copii/:id/lume/zona/renunt', (req, res) => res.json(Lu.renunta(copilul(req))));
+router.post('/copii/:id/lume/planuri', (req, res) => res.status(201).json(Lu.trimitePlan(copilul(req), req.body || {}))); // 📜 „Planul meu”, doar pentru prieteni
+router.get('/copii/:id/lume/planuri/:pid', (req, res) => res.json(Lu.unPlan(copilul(req), req.params.pid)));
 router.post('/copii/:id/lume/comoara', (req, res) => res.json(Lu.comoara(copilul(req), req.body || {}))); // 🗝️ comoara zilei
 // albumul cu abțibilduri al copilului (fără noroc: lecțiile și plicurile dau abțibildurile lipsă, în ordine)
 // albumul copilului: lecțiile pe clase (câte un abțibild pentru fiecare lecție din drum), jocurile și colecțiile
