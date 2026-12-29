@@ -213,6 +213,7 @@ export default [
     ],
     note: [
       'Pe pagina de autentificare, versiunea apare și jos, lângă „Dezvoltat de”.',
+      'Deasupra versiunii stă butonul rotund al decorului de sezon (❄ iarna, 🍁 toamna…): îl atingeți ca să opriți sau să porniți ninsoarea doar pe acest dispozitiv. Pe iPhone, ambele stau deasupra barei de jos a telefonului, fără să se suprapună.',
       'Când ne scrieți despre o problemă, spuneți-ne și versiunea: ne ajută să o găsim mai repede.',
     ],
   },

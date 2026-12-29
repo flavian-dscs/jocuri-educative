@@ -305,6 +305,8 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - **🤝 Țelul comun al săptămânii** (acasă, Premium) în locul provocării „cine face mai multe lecții”: doi prieteni adună
   împreună 10 lecții până duminică, într-o singură bară, fără cifrele fiecăruia și fără câștigător; la țintă, amândoi primesc
   insigna „🤝 Țelul atins împreună cu …” (articolul `familie-prieteni`). Reparat: butonul 📚 trimitea invitația greșit.
+- Reparat pe iPhone: eticheta versiunii (v…) stătea peste butonul rotund al decorului de sezon (❄), în colțul din dreapta
+  jos; acum butonul stă deasupra etichetei și deasupra barei de jos a telefonului (articolul `scoala-versiune`).
 - **🎓 Cluburi** (A2, after-school): kituri de club pe săptămâni, pornite de administrator sau de animator pentru o grupă,
   pentru copii aleși sau pentru copiii unui opțional (**▶ Pornește clubul**). ♟️ *Clubul de șah* are 8 ședințe complete
   (tabla și turnul, nebunul și regina, regele și calul, Războiul pionilor, toate piesele, șahul, matul într-o mutare,
