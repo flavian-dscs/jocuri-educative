@@ -10,6 +10,7 @@ const assert = require('node:assert');
 
 const R = require('../public/js/sah-reguli.mjs');
 const S = require('../public/js/sah-scoala.mjs');
+const T = require('../public/js/sah-tactici.mjs');
 
 const perft = (p, d) => (d === 0 ? 1 : R.legale(p).reduce((n, m) => n + perft(R.muta(p, m), d - 1), 0));
 
@@ -57,6 +58,14 @@ function rezolva(pp) {
         return null;
       };
       return cauta(poz, []);
+    }
+    case 'mat2': {
+      // prima mutare: o cheie; apoi negrul se apără, iar a doua mutare dă mat
+      const k = T.chei(poz)[0];
+      if (!k) return null;
+      const x = S.mat2(poz, [T.scrie(poz, k)]);
+      const m = T.maturi(x.dupa)[0];
+      return m ? [T.scrie(poz, k), T.scrie(x.dupa, m)] : null;
     }
     default:
       return muta1().find((m) => S.verifica(pp, m)) || null;
@@ -125,7 +134,7 @@ test('serverul: lecțiile pe rând, steluțele, bănuții, centura, Războiul pi
     const c = (await p('POST', '/copii', { first_name: 'Dan', grade: 2, gender: 'M' })).body.copil;
     const u = `/copii/${c.id}/sah`;
     let st = (await p('GET', u)).body;
-    assert.strictEqual(st.trepte.length, 5);
+    assert.strictEqual(st.trepte.length, 8);
     assert.deepStrictEqual(st.viitoare, []);
     assert.deepStrictEqual(st.trepte[0].lectii.map((l) => l.deschisa), [true, false, false, false, false]);
     assert.strictEqual(st.centura, null);
@@ -230,9 +239,9 @@ test('problemele zilei: o singură rezolvare fiecare, niveluri cu centuri, stelu
     const poz = S.pozitie(x);
     return R.legale(poz).map((m) => ({ de: R.nume(poz, m.de), la: R.nume(poz, m.la), promo: m.promo })).filter((m) => S.verifica(x, m));
   };
-  // banca: 5 niveluri, fiecare problemă cu exact o rezolvare
-  assert.strictEqual(P.NIVELURI.length, 5);
-  for (const lista of P.PROBLEME) {
+  // banca: 8 niveluri (1–5: fiecare problemă cu exact o rezolvare; 6–8 se verifică în sah-tactici.test.js)
+  assert.strictEqual(P.NIVELURI.length, 8);
+  for (const lista of P.PROBLEME.slice(0, 5)) {
     assert.ok(lista.length >= 30);
     for (const x of lista) assert.strictEqual(new Set(bune(pp(x)).map((m) => m.de + m.la)).size, 1, x[0]);
   }
@@ -268,7 +277,7 @@ test('problemele zilei: o singură rezolvare fiecare, niveluri cu centuri, stelu
       return { de: R.nume(poz, m.de), la: R.nume(poz, m.la) };
     };
     let st = (await p('GET', u)).body;
-    assert.strictEqual(st.probleme.niveluri.length, 5);
+    assert.strictEqual(st.probleme.niveluri.length, 8);
     assert.strictEqual(st.probleme.niveluri[0].deschis, false);
     assert.strictEqual(st.probleme.niveluri[0].probleme[0].fen, undefined, 'nivelul închis nu arată pozițiile');
     assert.strictEqual((await p('POST', `${u}/problema`, { nivel: 1, k: 0, mutare: sol(1, 0) })).status, 403);

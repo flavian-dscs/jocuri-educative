@@ -13,12 +13,18 @@
 // Etapa 3, partidele: cu Poni (3 niveluri, se deschid pe rând: o victorie deschide nivelul următor) și cu
 // familia, pe același telefon. Serverul rejoacă partida de la început; doar victoriile cu Poni aduc bănuți,
 // cu plafon pe zi. Treapta 5 („Primele strategii”) aduce centura albastră.
+// Centurile 6–8 (mov: tactici, maro: mat în 2, neagră: finaluri) au lecții de citit și câte un nivel nou de probleme
+// (problemele de la 450 la 1.200). La „mat în 2”, copilul trimite prima mutare, serverul răspunde cu apărarea negrului,
+// apoi copilul dă matul. 🐣 Șahul mic (5–7 ani): Războiul pionilor și șahul pe tabla de 6×6, cu Kooli, cu Poni sau cu
+// familia; victoriile cu Kooli și Poni aduc bănuții Războiului pionilor, cu același plafon pe zi.
 const { one, all, run, db } = require('./db');
 const { HttpError } = require('./auth');
 const R = require('../public/js/sah-reguli.mjs');
 const S = require('../public/js/sah-scoala.mjs');
 const P = require('../public/js/sah-probleme.mjs');
 const AI = require('../public/js/sah-pioni.mjs');
+const T = require('../public/js/sah-tactici.mjs');
+const M = require('../public/js/sah-mic.mjs');
 
 db.exec(`
 CREATE TABLE IF NOT EXISTS sah_lectii (
@@ -84,7 +90,18 @@ CREATE TABLE IF NOT EXISTS sah_serie_premii (
   prag       INTEGER NOT NULL,
   la         TEXT NOT NULL DEFAULT (datetime('now')),
   PRIMARY KEY (student_id, prag)
-)`);
+);
+CREATE TABLE IF NOT EXISTS sah_mic (
+  id         INTEGER PRIMARY KEY,
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  joc        TEXT NOT NULL,                   -- 'pioni' | 'sase'
+  cu         TEXT NOT NULL,                   -- 'kooli' | 'poni' | 'familie'
+  rezultat   TEXT NOT NULL,                   -- 'castig' | 'pierdere' | 'remiza' | 'alb' | 'negru'
+  bani       INTEGER NOT NULL DEFAULT 0,
+  zi         TEXT NOT NULL,
+  la         TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS sah_mic_copil ON sah_mic (student_id, zi)`);
 
 const BANI_LECTIE = 5; // prima trecere a unei lecții
 const BANI_STEA = 1; // pentru fiecare steluță în plus față de cea mai bună încercare
@@ -128,7 +145,7 @@ function pentruCopil(s) {
   const p = progres(s.id);
   const centuri = new Map(all('SELECT centura, la FROM sah_centuri WHERE student_id = ?', s.id).map((r) => [r.centura, r.la]));
   const trepte = S.TREPTE.map((t) => ({
-    id: t.id, centura: t.centura, culoare: t.culoare, margine: t.margine, titlu: t.titlu, tabla: t.tabla,
+    id: t.id, centura: t.centura, culoare: t.culoare, margine: t.margine, titlu: t.titlu, tabla: t.tabla, citire: !!t.citire,
     are: centuri.has(t.id), la: centuri.get(t.id) || null,
     lectii: t.lectii.map((l) => ({ id: l.id, titlu: l.titlu, icon: l.icon, stele: p.get(l.id) || 0, deschisa: deschisa(p, l.id) })),
   }));
@@ -141,6 +158,7 @@ function pentruCopil(s) {
     colectie: stareColectie(s.id),
     probleme: stareProbleme(s, new Set(centuri.keys())),
     partide: starePartide(s.id, p),
+    mic: stareMic(s.id),
     prieteni: prieteniPeScurt(s),
     coins: coins(s.id),
     testare: testare(),
@@ -197,16 +215,52 @@ function razboi(s, { mutari } = {}) {
   const castigat = gata === 'w';
   run(`INSERT INTO sah_stare (student_id, razboi_jucate, razboi_castigate) VALUES (?, 1, ?)
        ON CONFLICT (student_id) DO UPDATE SET razboi_jucate = razboi_jucate + 1, razboi_castigate = razboi_castigate + excluded.razboi_castigate`, s.id, castigat ? 1 : 0);
-  let bani = 0;
-  if (castigat) {
-    const zi = ziRo();
-    run('INSERT INTO sah_zi (student_id, zi, razboi) VALUES (?, ?, 0) ON CONFLICT (student_id, zi) DO NOTHING', s.id, zi);
-    if (run('UPDATE sah_zi SET razboi = razboi + 1 WHERE student_id = ? AND zi = ? AND razboi < ?', s.id, zi, RAZBOI_PE_ZI).changes) {
-      bani = BANI_RAZBOI;
-      run('UPDATE students SET coins = coins + ? WHERE id = ?', bani, s.id);
-    }
-  }
+  const bani = castigat ? plataRazboi(s.id) : 0;
   return { rezultat: { gata, castigat, bani }, ...pentruCopil(s) };
+}
+
+/** O victorie la Războiul pionilor sau la Șahul mic: bănuții, cât încape în plafonul zilei (comun). */
+function plataRazboi(id) {
+  const zi = ziRo();
+  run('INSERT INTO sah_zi (student_id, zi, razboi) VALUES (?, ?, 0) ON CONFLICT (student_id, zi) DO NOTHING', id, zi);
+  if (!run('UPDATE sah_zi SET razboi = razboi + 1 WHERE student_id = ? AND zi = ? AND razboi < ?', id, zi, RAZBOI_PE_ZI).changes) return 0;
+  run('UPDATE students SET coins = coins + ? WHERE id = ?', BANI_RAZBOI, id);
+  return BANI_RAZBOI;
+}
+
+// ---------------------------------------------------------------- 🐣 Șahul mic (5–7 ani)
+function stareMic(id) {
+  const r = all('SELECT joc, cu, rezultat, COUNT(*) AS n FROM sah_mic WHERE student_id = ? GROUP BY joc, cu, rezultat', id);
+  const n = (joc, f) => r.filter((x) => x.joc === joc && f(x)).reduce((a, x) => a + x.n, 0);
+  return {
+    jocuri: M.JOCURI_MIC.map((j) => ({ ...j, jucate: n(j.id, () => true), castigate: n(j.id, (x) => x.rezultat === 'castig') })),
+    adversari: M.ADVERSARI_MIC.map(({ id, titlu, icon }) => ({ id, titlu, icon })),
+    platite_azi: one('SELECT razboi FROM sah_zi WHERE student_id = ? AND zi = ?', id, ziRo())?.razboi || 0,
+    pe_zi: RAZBOI_PE_ZI,
+    bani: BANI_RAZBOI,
+  };
+}
+
+/**
+ * Un joc din Șahul mic s-a terminat: îl rejucăm de la început (copilul are albele; la familie, pe rând) și vedem cine a
+ * câștigat. Fără cronometru și fără clasament; victoriile cu Kooli și Poni aduc bănuți, cu plafonul Războiului pionilor.
+ */
+function mic(s, { joc, cu, mutari } = {}) {
+  if (!M.JOCURI_MIC.some((j) => j.id === joc)) throw new HttpError(400, 'Ce joc ați jucat?');
+  if (!['kooli', 'poni', 'familie'].includes(cu)) throw new HttpError(400, 'Cu cine ai jucat?');
+  if (!Array.isArray(mutari) || !mutari.length || mutari.length > M.SASE_MAX) throw new HttpError(400, 'Jocul lipsește.');
+  let r;
+  try {
+    r = M.rejoacaMic(joc, mutari);
+  } catch (e) {
+    throw new HttpError(400, e.message);
+  }
+  if (!r.gata) throw new HttpError(400, 'Jocul nu s-a terminat.');
+  const c = r.gata.castiga;
+  const rezultat = cu === 'familie' ? (c === 'w' ? 'alb' : c === 'b' ? 'negru' : 'remiza') : c === 'w' ? 'castig' : c ? 'pierdere' : 'remiza';
+  const bani = rezultat === 'castig' ? plataRazboi(s.id) : 0;
+  run('INSERT INTO sah_mic (student_id, joc, cu, rezultat, bani, zi) VALUES (?, ?, ?, ?, ?, ?)', s.id, joc, cu, rezultat, bani, ziRo());
+  return { rezultat: { rezultat, cum: r.gata.cum, castiga: c, bani }, ...pentruCopil(s) };
 }
 
 /** Colecția: alege o tablă sau un set de piese; dacă nu îl are, îl cumpără cu bănuți. */
@@ -313,11 +367,14 @@ const textProblema = (n, tip) => {
   return typeof t === 'string' ? t : t[tip];
 };
 const pp = (x) => ({ tip: x.tip, poz: { fen: x.fen } });
-/** Singura mutare bună (pentru indiciu). */
+/** Singura mutare bună (pentru indiciu; la „mat în 2”, prima mutare bună). */
 function rezolvare(x) {
   const poz = S.pozitie(pp(x));
+  if (x.tip === 'mat2') return T.chei(poz)[0];
   return R.legale(poz).find((m) => S.verifica(pp(x), { de: R.nume(poz, m.de), la: R.nume(poz, m.la), promo: m.promo }));
 }
+/** Mutările trimise la „mat în 2”: una sau două, fiecare { de, la, promo }. */
+const mutariMat2 = (b) => (Array.isArray(b.mutari) && b.mutari.length >= 1 && b.mutari.length <= 2 && b.mutari.every((m) => m && typeof m === 'object') ? b.mutari : null);
 const nivelDeschis = (centuri, n) => testare() || centuri.has(P.NIVELURI[n - 1].treapta);
 
 /** Seria: zile la rând (până azi, sau până ieri dacă azi încă n-a rezolvat nimic) cu cel puțin o problemă rezolvată. */
@@ -379,20 +436,41 @@ function problemaCeruta(s, { nivel, k } = {}) {
 function indiciu(s, body = {}) {
   const { n, k, zi, x, rand } = problemaCeruta(s, body);
   if (!rand.stele) run('UPDATE sah_probleme SET indiciu = 1 WHERE student_id = ? AND zi = ? AND nivel = ? AND k = ?', s.id, zi, n, k);
-  const m = rezolvare(x);
   const poz = S.pozitie(pp(x));
+  // la „mat în 2”, după o primă mutare bună: piesa care dă matul
+  const ms = x.tip === 'mat2' ? mutariMat2(body) : null;
+  if (ms?.length === 1) {
+    const r = S.mat2(poz, ms);
+    if (r.stare === 'cheie') return { de: R.nume(r.dupa, T.maturi(r.dupa)[0].de) };
+  }
+  const m = rezolvare(x);
   return { de: R.nume(poz, m.de) };
 }
 
 /** Copilul a mutat în problema zilei: bine (steluțe, bănuți, seria) sau mai încearcă. */
 function rezolva(s, body = {}) {
   const { n, k, zi, x, rand } = problemaCeruta(s, body);
-  const m = body.mutare;
-  if (!m || typeof m !== 'object' || !R.gaseste(S.pozitie(pp(x)), m.de, m.la, m.promo)) throw new HttpError(400, 'Mutarea nu e voie.');
-  if (rand.stele) return { corect: true, deja: true, probleme: stareProbleme(s) };
-  if (!S.verifica(pp(x), { de: m.de, la: m.la, promo: m.promo })) {
+  const poz = S.pozitie(pp(x));
+  const gresita = (extra = {}) => {
     run('UPDATE sah_probleme SET gresite = gresite + 1 WHERE student_id = ? AND zi = ? AND nivel = ? AND k = ?', s.id, zi, n, k);
-    return { corect: false, probleme: stareProbleme(s) };
+    return { corect: false, ...extra, probleme: stareProbleme(s) };
+  };
+  if (x.tip === 'mat2') {
+    // mat în 2: [prima mutare] → apărarea negrului; [prima, a doua] → mat sau nu
+    const ms = mutariMat2(body) || (body.mutare && typeof body.mutare === 'object' ? [body.mutare] : null);
+    if (!ms || !R.gaseste(poz, ms[0].de, ms[0].la, ms[0].promo)) throw new HttpError(400, 'Mutarea nu e voie.');
+    const r = S.mat2(poz, ms);
+    if (ms.length === 2 && r.dupa && !R.gaseste(r.dupa, ms[1].de, ms[1].la, ms[1].promo)) throw new HttpError(400, 'Mutarea nu e voie.');
+    if (rand.stele) return { corect: true, deja: true, probleme: stareProbleme(s) };
+    const d = R.muta(poz, R.gaseste(poz, ms[0].de, ms[0].la, ms[0].promo));
+    if (r.stare === 'cheie') return { corect: true, jumatate: true, raspuns: T.scrie(d, r.aparare), probleme: stareProbleme(s) };
+    if (r.stare === 'gresit') return gresita({ respins: r.respins ? T.scrie(d, r.respins) : null, pat: r.pat, mat: r.mat });
+    if (r.stare === 'nu-mat') return gresita({ jumatate: true, raspuns: T.scrie(d, r.aparare) });
+  } else {
+    const m = body.mutare;
+    if (!m || typeof m !== 'object' || !R.gaseste(poz, m.de, m.la, m.promo)) throw new HttpError(400, 'Mutarea nu e voie.');
+    if (rand.stele) return { corect: true, deja: true, probleme: stareProbleme(s) };
+    if (!S.verifica(pp(x), { de: m.de, la: m.la, promo: m.promo })) return gresita();
   }
   const stele = !rand.gresite && !rand.indiciu ? 3 : rand.gresite <= 1 && !(rand.gresite && rand.indiciu) ? 2 : 1;
   const platite = one('SELECT COUNT(*) AS n FROM sah_probleme WHERE student_id = ? AND zi = ? AND bani > 0', s.id, zi).n;
@@ -414,4 +492,4 @@ function rezolva(s, body = {}) {
   return { corect: true, stele, bani, premii, serie: ser, coins: coins(s.id), probleme: stareProbleme(s) };
 }
 
-module.exports = { pentruCopil, lectie, razboi, colectie, rezolva, indiciu, partida, BANI_PARTIDA, PARTIDE_PLATITE, BANI_LECTIE, BANI_STEA, BANI_CENTURA, BANI_RAZBOI, RAZBOI_PE_ZI, PROBLEME_PE_ZI, BANI_PROBLEMA, PROBLEME_PLATITE, PRAGURI_SERIE, __problema: problema };
+module.exports = { pentruCopil, lectie, razboi, mic, colectie, rezolva, indiciu, partida, BANI_PARTIDA, PARTIDE_PLATITE, BANI_LECTIE, BANI_STEA, BANI_CENTURA, BANI_RAZBOI, RAZBOI_PE_ZI, PROBLEME_PE_ZI, BANI_PROBLEMA, PROBLEME_PLATITE, PRAGURI_SERIE, __problema: problema };

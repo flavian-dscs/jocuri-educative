@@ -19,8 +19,14 @@
 //  trecere    ia pionul negru în trecere
 //  salveaza   piesa de pe `piesa` e atacată: mut-o pe o căsuță unde nu o poate lua nimeni
 //  furculita  mută o piesă ca să atace deodată două piese negre (regele sau piese, nu pioni)
+//  tintuire   țintuiește o piesă neagră (de rege sau de o piesă mai valoroasă), cu piesa ta în siguranță
+//  frigare    atacă regele sau o piesă mare care are în spate altă piesă, cu piesa ta în siguranță
+//  mat2       mat în 2 mutări: răspunsul e [prima mutare, matul]; între ele, negrul se apără (T.aparare)
+//  prinde     regula pătratului: mută regele ca să prinzi pionul negru
+//  alearga    pionul care aleargă: mutarea după care regele negru nu-l mai prinde
 // Poziția fiecărui pas: `fen` (+ `ep`, `rocada`, `tura`); dacă lipsește, rămâne cea de la pasul de dinainte.
 import * as R from './sah-reguli.mjs';
+import * as T from './sah-tactici.mjs';
 
 const T4 = '4/4/4/4';
 const T6 = '6/6/6/6/6/6';
@@ -317,21 +323,151 @@ export const TREPTE = [
         ],
       },
     ],
+  },  // ---------------------------------------------------------------- centurile 6–8: lecții de citit
+  // (citire: true) copiii de II–IV le citesc singuri; la CP–I, aplicația îi roagă pe părinți să le citească cu voce tare.
+  // Poni le spune doar acolo unde are propoziția înregistrată; niciodată cu vocea dispozitivului.
+  {
+    id: 'mov', centura: 'Centura mov', culoare: '#a855f7', margine: '#7e22ce', titlu: 'Tactici', tabla: '8×8', citire: true,
+    lectii: [
+      {
+        id: 'tintuirea', titlu: 'Țintuirea', icon: '📌',
+        pasi: [
+          { fen: '4k3/8/2n5/1B6/8/8/8/4K3', lumineaza: ['c6', 'e8'], sageti: [['b5', 'e8']], t: 'Nebunul de pe b5 atacă calul negru. În spatele calului stă regele. Dacă se mută calul, regele rămâne în șah, deci calul nu are voie să plece. Spunem că e țintuit!' },
+          { t: 'Piesa țintuită de rege nu se poate mișca deloc. Piesa țintuită de o piesă mai valoroasă se poate mișca, dar atunci pierde piesa din spatele ei.' },
+          { tip: 'tintuire', fen: '4k3/8/2n5/8/8/8/8/4KB2', t: 'Țintuiește calul negru de regele lui, cu nebunul.' },
+          { tip: 'tintuire', fen: '4k3/8/8/4n3/8/8/8/R5K1', t: 'Acum țintuiește calul cu turnul: pune turnul pe aceeași coloană cu calul și cu regele.' },
+          { tip: 'kooli', fen: '4k3/8/2n5/1B6/8/8/8/4K3', tura: 'b', mutare: ['c6', 'd4'], t: 'Kooli are negrele și vrea să mute calul țintuit pe d4. E voie?', dece: 'Nu e voie! Dacă pleacă, nebunul dă șah regelui. Piesa țintuită de rege nu se poate mișca.' },
+          { tip: 'tintuire', fen: '3q2k1/8/8/3n4/8/8/7K/1R6', t: 'Țintuiește calul de regina neagră. Dacă se mută calul, îi iei regina!' },
+          { tip: 'alege', t: 'Ce e o piesă țintuită?', variante: ['O piesă care nu se poate mișca fără să lase în urmă ceva mai valoros', 'O piesă care a ajuns pe ultimul rând', 'O piesă care dă șah'], corect: 0 },
+        ],
+      },
+      {
+        id: 'frigarea', titlu: 'Frigarea', icon: '🍢',
+        pasi: [
+          { fen: '4q3/8/4k3/8/8/8/8/4R1K1', tura: 'b', lumineaza: ['e6', 'e8'], sageti: [['e1', 'e8']], t: 'Turnul dă șah regelui. Regele trebuie să fugă, iar turnul ia regina din spatele lui. Se numește frigare, ca bucățile înșirate pe un băț!' },
+          { t: 'La frigare, piesa din față e mai valoroasă decât cea din spate. La țintuire e invers: în față stă piesa mai ieftină.' },
+          { tip: 'frigare', fen: '4q3/8/4k3/8/8/8/8/R5K1', t: 'Fă o frigare cu turnul: dă șah regelui, iar în spatele lui să fie regina.' },
+          { tip: 'kooli', mutare: ['a1', 'a6'], corect: false, t: 'Kooli dă șah cu turnul pe a6. E o frigare?', dece: 'Nu e! Pe rândul 6, în spatele regelui nu e nimic. Pe coloana e, în spatele regelui stă regina: acolo e frigarea.' },
+          { tip: 'frigare', fen: '8/1q6/8/3k4/8/8/8/3B3K', t: 'Și nebunul face frigări! Dă șah regelui, iar în spatele lui să fie regina.' },
+          { tip: 'alege', t: 'La frigare, ce piesă stă în față?', variante: ['Cea mai valoroasă: regele sau regina', 'Cea mai ieftină', 'Un pion'], corect: 0 },
+        ],
+      },
+      {
+        id: 'atacul-dublu', titlu: 'Atacul dublu', icon: '⚔️',
+        pasi: [
+          { fen: 'r3k3/8/8/8/4Q3/8/8/4K3', tura: 'b', lumineaza: ['a8', 'e8'], sageti: [['e4', 'a8'], ['e4', 'e8']], t: 'Ai învățat furculița calului. Orice piesă poate ataca două piese deodată: se numește atac dublu. Aici regina dă șah și atacă și turnul.' },
+          { t: 'Adversarul nu le poate salva pe amândouă. Cel mai bun atac dublu începe cu șah: regele trebuie salvat primul.' },
+          { tip: 'furculita', fen: 'r3k3/8/8/8/8/8/8/4K2Q', t: 'Fă un atac dublu cu regina: dă șah și atacă turnul în același timp.' },
+          { tip: 'furculita', fen: 'r5k1/7n/8/8/8/8/2B5/6K1', t: 'Și nebunul face atacuri duble! Atacă deodată turnul și calul negru.' },
+          { tip: 'kooli', mutare: ['c2', 'd3'], corect: false, t: 'Kooli mută nebunul pe d3. E un atac dublu?', dece: 'Nu! De pe d3 nebunul atacă doar calul. De pe e4 le atacă pe amândouă: turnul și calul.' },
+          { tip: 'alege', t: 'Care piese pot face un atac dublu?', variante: ['Orice piesă, chiar și pionul', 'Doar calul', 'Doar regina'], corect: 0 },
+        ],
+      },
+      {
+        id: 'neaparata', titlu: 'Piesa neapărată', icon: '🎁',
+        pasi: [
+          { fen: '6k1/8/4p1p1/3n3r/b7/8/8/K2Q4', lumineaza: ['d5', 'h5', 'a4'], t: 'O piesă e apărată dacă, după ce o iei, adversarul îți poate lua piesa înapoi. Piesa pe care nu o apără nimeni e un cadou!' },
+          { lumineaza: ['e6', 'g6'], t: 'Aici calul e apărat de pionul de pe e6, iar turnul de pionul de pe g6. Nebunul de pe a4 nu are pe nimeni.' },
+          { tip: 'sigur', t: 'Ia piesa neagră pe care nu o apără nimeni.' },
+          { tip: 'kooli', mutare: ['d1', 'd5'], corect: false, t: 'Kooli ia calul de pe d5 cu regina. E o mutare bună?', dece: 'Nu e bună: pionul de pe e6 îi ia regina. Calul era apărat!' },
+          { tip: 'sigur', fen: '2r3k1/1b3ppp/1n6/8/8/5B2/8/2R3K1', t: 'Ai grijă la capcane! Ia o piesă neagră fără să-ți pierzi piesa.' },
+          { tip: 'alege', t: 'Înainte să iei o piesă, ce te întrebi?', variante: ['Cine o apără? Îmi pot pierde piesa?', 'Ce culoare are căsuța?', 'Câte mutări am făcut?'], corect: 0 },
+          { t: 'Ai învățat patru tactici: țintuirea, frigarea, atacul dublu și piesa neapărată. Le găsești în fiecare zi la problemele nivelului „Tactici”.' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'maro', centura: 'Centura maro', culoare: '#92400e', margine: '#451a03', titlu: 'Mat în 2', tabla: '8×8', citire: true,
+    lectii: [
+      {
+        id: 'mat-in-doi', titlu: 'Matul în două mutări', icon: '🪜',
+        pasi: [
+          { fen: '7k/8/8/8/8/8/R7/1R5K', lumineaza: ['h8'], t: 'Uneori nu poți da mat dintr-o mutare. Atunci faci întâi o mutare care pregătește matul. Negrul răspunde, iar tu dai mat, oricum s-ar fi apărat.' },
+          { lumineaza: ['a7', 'b7', 'c7', 'd7', 'e7', 'f7', 'g7', 'h7'], t: 'Cu două turnuri e ca o scară: un turn închide rândul 7, iar celălalt dă mat pe rândul 8.' },
+          { tip: 'mat2', t: 'Dă mat în 2 mutări cu turnurile.' },
+          { tip: 'kooli', mutare: ['b1', 'b8'], corect: false, t: 'Kooli dă șah cu turnul pe b8 și zice că e mat. Are dreptate?', dece: 'Nu e mat: regele negru fuge pe h7 sau pe g7. Întâi închide rândul 7 cu celălalt turn!' },
+          { tip: 'mat2', fen: 'R6K/3R4/7k/8/8/8/8/8', t: 'Încă o scară cu turnurile. Atenție: regele negru stă pe coloana h, iar matul îl dai pe coloană!' },
+          { tip: 'alege', t: 'La matul în 2, ce face prima ta mutare?', variante: ['Pregătește matul, oricum s-ar apăra negrul', 'Dă mereu șah', 'Ia piesa cea mai mare'], corect: 0 },
+        ],
+      },
+      {
+        id: 'sah-apoi-mat', titlu: 'Șah, apoi mat', icon: '⚡',
+        pasi: [
+          { fen: '3r2k1/5ppp/8/8/8/8/4RPPP/4R1K1', lumineaza: ['d8', 'e8'], t: 'Cea mai sigură primă mutare e un șah: negrul are puține răspunsuri și le poți număra pe toate.' },
+          { t: 'Aici turnul negru apără rândul 8. Dacă îl atragi pe e8 cu un șah, celălalt turn al tău dă mat.' },
+          { tip: 'mat2', t: 'Dă mat în 2 mutări: întâi șah cu turnul din față.' },
+          { tip: 'kooli', fen: '3r2k1/5ppp/8/8/8/8/4RPPP/4R1K1', mutare: ['e1', 'e8'], t: 'Kooli dă șah cu turnul din spate, de pe e1. E voie?', dece: 'Nu e voie! Turnul de pe e1 nu poate sări peste turnul tău de pe e2.' },
+          { tip: 'mat2', fen: '7k/8/5K2/8/3r4/8/8/2Q5', t: 'Dă mat în 2 mutări cu regina: întâi șah, apoi mat. Regele tău o apără pe regină.' },
+          { tip: 'alege', t: 'De ce e bine să începi cu un șah?', variante: ['Negrul are puține răspunsuri, iar tu le poți verifica pe toate', 'Pentru că șahul e mereu mat', 'Ca să mute negrul de două ori'], corect: 0 },
+        ],
+      },
+      {
+        id: 'mutarea-linistita', titlu: 'Mutarea liniștită', icon: '🤫',
+        pasi: [
+          { fen: 'k7/8/2K5/8/8/8/8/1R6', lumineaza: ['a8', 'b7', 'b8'], t: 'Uneori prima mutare nu e șah. E o mutare liniștită, care îi ia regelui negru ultimele căsuțe libere.' },
+          { tip: 'mat2', t: 'Fă o mutare liniștită cu regele, apoi dă mat cu turnul.' },
+          { tip: 'kooli', fen: 'k7/8/2K5/8/8/8/8/1R6', mutare: ['b1', 'b7'], corect: false, t: 'Kooli mută turnul pe b7. E o mutare bună?', dece: 'Nu e bună: regele negru îi ia turnul, pentru că pe b7 nu îl apără nimeni.' },
+          { tip: 'mat2', fen: '7k/8/5K2/8/8/8/8/R7', t: 'Adu regele aproape, apoi dă mat cu turnul.' },
+          { tip: 'alege', t: 'Ce face mutarea liniștită?', variante: ['Îi ia regelui negru căsuțele de fugă', 'Dă șah', 'Ia o piesă'], corect: 0 },
+          { t: 'Bravo! La nivelul „Mat în 2” al problemelor zilei te așteaptă câte trei maturi noi în fiecare zi.' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'neagra', centura: 'Centura neagră', culoare: '#1f2937', margine: '#000000', titlu: 'Finaluri', tabla: '8×8', citire: true,
+    lectii: [
+      {
+        id: 'regina-rege', titlu: 'Regina și regele contra regelui', icon: '👑',
+        pasi: [
+          { fen: 'k7/8/1K6/8/8/8/8/7Q', lumineaza: ['a8'], t: 'La finalul partidei rămân uneori puține piese. Cu regina și regele dai mat regelui singur: regina îl închide pe margine, iar regele tău vine să ajute.' },
+          { tip: 'mat', t: 'Dă mat într-o mutare.' },
+          { tip: 'kooli', fen: 'k7/8/1K6/8/8/8/8/2Q5', mutare: ['c1', 'c7'], corect: false, t: 'Kooli mută regina pe c7. E mat?', dece: 'Nu e mat, e pat! Regele negru nu e în șah, dar nu mai are nicio mutare. E remiză.' },
+          { tip: 'mat2', fen: 'k7/8/2K5/8/8/8/8/7Q', t: 'Dă mat în 2 mutări. Atenție să nu faci pat!' },
+          { tip: 'alege', t: 'La ce trebuie să fii atent în finalul cu regina?', variante: ['Să nu faci pat: până la mat, regele negru trebuie să aibă o mutare', 'Să muți doar regele', 'Să dai șah la fiecare mutare'], corect: 0 },
+        ],
+      },
+      {
+        id: 'turn-rege', titlu: 'Turnul și regele contra regelui', icon: '🏰',
+        pasi: [
+          { fen: '6k1/8/6K1/8/8/8/8/R7', lumineaza: ['g6', 'g8'], t: 'Cu turnul e mai greu decât cu regina. Regele tău stă în fața regelui negru, iar turnul dă mat pe marginea tablei.' },
+          { tip: 'mat', t: 'Dă mat cu turnul.' },
+          { tip: 'kooli', mutare: ['a1', 'a7'], corect: false, t: 'Kooli mută turnul pe a7 și zice că e mat. Are dreptate?', dece: 'Nu e mat: regele negru nu e în șah. Turnul dă mat de pe a8, pe rândul regelui.' },
+          { tip: 'mat2', fen: '2k5/8/3K4/8/8/8/8/7R', t: 'Dă mat în 2 mutări: întâi închide-i regelui negru drumul spre stânga.' },
+          { tip: 'alege', t: 'În finalul cu turnul, unde dai matul?', variante: ['Pe marginea tablei, cu regele tău în fața regelui negru', 'În mijlocul tablei', 'Cu turnul lipit de regele negru, fără ajutor'], corect: 0 },
+        ],
+      },
+      {
+        id: 'patratul', titlu: 'Pionul care aleargă', icon: '🟪',
+        pasi: [
+          { fen: '8/8/8/7k/1P6/8/8/8', lumineaza: ['b4', 'c4', 'd4', 'e4', 'f4', 'b5', 'c5', 'd5', 'e5', 'f5', 'b6', 'c6', 'd6', 'e6', 'f6', 'b7', 'c7', 'd7', 'e7', 'f7', 'b8', 'c8', 'd8', 'e8', 'f8'], t: 'Pionul alb aleargă spre capăt. Desenează în gând un pătrat: de la pion până la căsuța unde se transformă, apoi tot atâtea căsuțe într-o parte. E pătratul pionului.' },
+          { t: 'Dacă regele negru poate intra în pătrat, prinde pionul. Dacă nu poate, pionul ajunge regină!' },
+          { tip: 'kooli', fen: '8/8/8/7k/1P6/8/8/8', tura: 'b', corect: false, t: 'Kooli are regele negru și zice că prinde pionul. Are dreptate?', dece: 'Nu are: regele negru nu poate intra în pătratul pionului, de la b4 la f8. Pionul ajunge regină!' },
+          { tip: 'alearga', fen: '8/8/8/8/7k/8/1P6/8', t: 'Fugi cu pionul: alege mutarea după care regele negru nu mai poate intra în pătrat.' },
+          { tip: 'prinde', fen: '8/8/8/p7/8/8/5K2/8', t: 'Acum pionul negru aleargă. Mută regele tău în pătratul lui, ca să-l prinzi!' },
+          { tip: 'alege', t: 'Regele intră în pătratul pionului. Ce se întâmplă?', variante: ['Prinde pionul', 'Pionul ajunge regină', 'E mat'], corect: 0 },
+          { t: 'Felicitări! Ai terminat toate lecțiile Școlii de șah. Acum joacă partide cu Poni și rezolvă problemele zilei.' },
+        ],
+      },
+    ],
   },
 ];
 
 // treptele care urmează
 export const TREPTE_VIITOARE = [];
+/** Treptele cu lecții de citit (fără voce): pentru CP–I, aplicația îi roagă pe părinți să le citească cu voce tare. */
+export const deCitit = (treapta) => !!TREPTE.find((t) => t.id === treapta)?.citire;
 
 export const LECTII = TREPTE.flatMap((t) => t.lectii.map((l) => ({ ...l, treapta: t.id })));
 export const LECTIE = Object.fromEntries(LECTII.map((l) => [l.id, l]));
-export const SARCINI = new Set(['casuta', 'atinge', 'du', 'ia', 'kooli', 'alege', 'sah', 'scapa', 'mat', 'sigur', 'rocada', 'transforma', 'trecere', 'salveaza', 'furculita']);
+export const SARCINI = new Set(['casuta', 'atinge', 'du', 'ia', 'kooli', 'alege', 'sah', 'scapa', 'mat', 'sigur', 'rocada', 'transforma', 'trecere', 'salveaza', 'furculita', 'tintuire', 'frigare', 'mat2', 'prinde', 'alearga']);
 export const eSarcina = (p) => SARCINI.has(p.tip);
 
 /** Pașii lecției cu poziția fiecăruia (moștenită de la pasul de dinainte, dacă lipsește). */
 export function pasiCuPozitie(lectie) {
   // înainte de lecția despre transformare, pionul ajuns pe ultimul rând rămâne pion
-  const faraPromo = !['verde', 'albastra'].includes(lectie.treapta);
+  const faraPromo = TREPTE.findIndex((t) => t.id === lectie.treapta) < TREPTE.findIndex((t) => t.id === 'verde');
   let ult = { fen: T4, faraPromo };
   return lectie.pasi.map((p) => {
     if (p.fen) ult = { fen: p.fen, ep: p.ep, rocada: p.rocada, tura: p.tura, faraPromo };
@@ -361,6 +497,8 @@ export function verifica(pp, r) {
       const ales = new Set(r);
       return ales.size === trebuie.size && [...trebuie].every((s) => ales.has(s));
     }
+    case 'mat2':
+      return mat2(poz, r).stare === 'mat';
     case 'du':
     case 'ia': {
       if (!Array.isArray(r) || !r.length || r.length > pp.max) return false;
@@ -402,11 +540,35 @@ export function verifica(pp, r) {
           return m.de === R.idx(poz, pp.piesa) && !R.atacata(dupa, m.la, 'b');
         case 'furculita':
           return R.ataca(dupa, m.la).filter((j) => R.culoare(dupa.b[j]) === 'b' && R.tip(dupa.b[j]) !== 'P').length >= 2;
+        case 'tintuire':
+        case 'frigare':
+        case 'prinde':
+        case 'alearga':
+          return T.accepta(pp.tip, poz, m);
         default:
           return false;
       }
     }
   }
+}
+
+/**
+ * Matul în 2, pas cu pas: mutari = [prima] sau [prima, a doua] (ca { de, la, promo }). Întoarce
+ * { stare: 'gresit' | 'cheie' | 'mat' | 'nu-mat', aparare (răspunsul negrului, după o primă mutare bună), dupa (poziția
+ * după răspuns), respins (răspunsul care strică matul, după o primă mutare greșită) }.
+ */
+export function mat2(poz, mutari) {
+  if (!Array.isArray(mutari) || !mutari.length || mutari.length > 2) return { stare: 'gresit' };
+  const m1 = mutareDin(poz, mutari[0]);
+  if (!m1) return { stare: 'gresit' };
+  const r = T.respingere(poz, m1);
+  if (r) return { stare: 'gresit', respins: r.mutare || null, pat: !!r.pat, mat: !!r.mat };
+  const d = R.muta(poz, m1);
+  const a = T.aparare(d);
+  const dupa = R.muta(d, a);
+  if (mutari.length === 1) return { stare: 'cheie', aparare: a, dupa: dupa };
+  const m2 = mutareDin(dupa, mutari[1]);
+  return { stare: m2 && R.stare(R.muta(dupa, m2)) === 'mat' ? 'mat' : 'nu-mat', aparare: a, dupa };
 }
 
 /** Steluțele lecției, după greșeli: 0–1 → 3, 2–3 → 2, altfel 1. */

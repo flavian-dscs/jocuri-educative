@@ -9,6 +9,8 @@ import { personajKooli, spuneText, cititor } from './kooli.js';
 import * as R from './sah-reguli.mjs';
 import * as S from './sah-scoala.mjs';
 import * as AI from './sah-pioni.mjs';
+import * as T from './sah-tactici.mjs';
+import * as M from './sah-mic.mjs';
 
 let U = null; // uneltele din familie.js: pagina, api, acasa, confetti, cronometruJoc, gataPeAzi
 let colectie = { tabla: 'clasica', piese: 'clasic' };
@@ -185,13 +187,14 @@ function vorbeste(t, voce) {
   randVoce = randVoce.then(() => (r === rundaVoce ? spuneText(t, { voce }) : null)).catch(() => {});
 }
 const opresteVocea = () => (rundaVoce++, cititor.opreste());
-function vorbitor(nume, cine, text) {
+/** doarInregistrat: Kooli spune doar propozițiile înregistrate (la lecțiile de citit și la Șahul mic, care nu au voce nouă). */
+function vorbitor(nume, cine, text, { doarInregistrat = false } = {}) {
   const img = imgEmotie(nume, 'salut', 64, { apoi: 3000 });
   const bula = h('div', { class: 'sah-bula' }, text);
   const el = h('div', { class: `sah-vorbitor ${cine}` }, h('div', { class: 'sah-vorbitor-img' }, img), h('div', { class: 'sah-vorbitor-text' }, h('b', {}, cine === 'pioni' ? 'Poni' : 'Kooli'), bula));
   el.spune = (t, stare = null) => {
     bula.textContent = t;
-    vorbeste(t, cine === 'pioni' ? 'poni' : undefined);
+    vorbeste(t, cine === 'pioni' ? 'poni' : doarInregistrat ? 'M' : undefined);
     bula.classList.remove('nou');
     void bula.offsetWidth;
     bula.classList.add('nou');
@@ -235,7 +238,7 @@ function scoala(c, st, mesaj = null) {
     onclick: () => deschideLectie(c, st, l.id),
   }, h('span', { class: 'ic' }, l.deschisa ? l.icon : '🔒'), h('b', {}, l.titlu), h('small', {}, l.stele ? '⭐'.repeat(l.stele) + '☆'.repeat(3 - l.stele) : l.deschisa ? 'Începe!' : 'Termină lecția de dinainte'));
   const trepte = toate.map((t, i) => h('section', { class: `sah-treapta${t.viitoare ? ' viitoare' : ''}`, style: `--centura:${t.culoare};--centura-m:${t.margine}` },
-    h('div', { class: 'sah-treapta-cap' }, centuraSVG(t, 44, !t.are), h('div', {}, h('b', {}, `Treapta ${i + 1} · ${t.centura}`), h('small', {}, `${t.titlu} · tabla ${t.tabla}`)),
+    h('div', { class: 'sah-treapta-cap' }, centuraSVG(t, 44, !t.are), h('div', {}, h('b', {}, `Treapta ${i + 1} · ${t.centura}`), h('small', {}, `${t.titlu} · tabla ${t.tabla}`, t.citire ? h('span', { class: 'sah-de-citit' }, '📖 de citit') : null)),
       t.are ? h('button', { class: 'f-btn albastru mic', onclick: () => diplomaCentura(c, t) }, '🖨️ Diploma') : null),
     t.viitoare ? h('p', { class: 'sah-curand' }, 'Vine curând: deschiderea, regele la adăpost și primele maturi.')
       : h('div', { class: 'sah-lectii' }, ...t.lectii.map((l) => lectieBtn(t, l)))));
@@ -246,12 +249,14 @@ function scoala(c, st, mesaj = null) {
     st.testare ? h('p', { class: 'sah-testare' }, '🧪 Toate lecțiile sunt deschise pentru testare.') : null,
     centuri,
     problemeZilei(c, st),
+    c.grade <= 1 ? micBtn(c, st, true) : null,
     h('div', { class: 'sah-jocuri' },
       partideBtn(c, st),
       h('button', { class: `sah-joc${R_.deschis ? '' : ' inchis'}`, disabled: !R_.deschis, onclick: () => razboiEcran(c, st) },
         h('span', { class: 'ic' }, R_.deschis ? '🏁' : '🔒'), h('b', {}, 'Războiul pionilor'),
         h('small', {}, R_.deschis ? `Cu Kooli · ${R_.castigate} victorii` : 'Se deschide după lecția „Războiul pionilor”')),
-      h('button', { class: 'sah-joc', onclick: () => colectieEcran(c, st) }, h('span', { class: 'ic' }, '🎨'), h('b', {}, 'Colecția mea'), h('small', {}, 'Table și piese noi, pe bănuți'))),
+      h('button', { class: 'sah-joc', onclick: () => colectieEcran(c, st) }, h('span', { class: 'ic' }, '🎨'), h('b', {}, 'Colecția mea'), h('small', {}, 'Table și piese noi, pe bănuți')),
+      c.grade <= 1 ? null : micBtn(c, st)),
     ...trepte,
   );
 }
@@ -283,6 +288,8 @@ function problemeEcran(c, st, nivelId, kStart = null) {
   let poz;
   let sel = null;
   let ocupat = false;
+  let prima = null; // la „mat în 2”: prima mutare bună, după care negrul s-a apărat
+  let dupaPrima = null; // poziția după apărarea negrului
   const ceas = U.cronometruJoc(c, st.ramas, () => U.gataPeAzi(c), { tura: true });
   const pioni = vorbitor('poni', 'pioni', '');
   const tabla = tablaEl(R.din('8/8/8/8/8/8/8/8'), { atinge: (x) => atinge(x) });
@@ -299,6 +306,8 @@ function problemeEcran(c, st, nivelId, kStart = null) {
     const p = n().probleme[k];
     poz = R.din(p.fen);
     sel = null;
+    prima = null;
+    dupaPrima = null;
     tabla.deseneaza(poz);
     tabla.sageti([]);
     marc();
@@ -311,7 +320,7 @@ function problemeEcran(c, st, nivelId, kStart = null) {
   async function indiciu() {
     if (ocupat) return;
     try {
-      const r = await U.api(`/copii/${c.id}/sah/indiciu`, { nivel: nivelId, k });
+      const r = await U.api(`/copii/${c.id}/sah/indiciu`, { nivel: nivelId, k, ...(prima ? { mutari: [prima] } : {}) });
       n().probleme[k].indiciu = true;
       sel = R.idx(poz, r.de);
       marc({ lum: [r.de] });
@@ -323,13 +332,15 @@ function problemeEcran(c, st, nivelId, kStart = null) {
   async function trimite(m) {
     ocupat = true;
     const inainte = poz;
+    const mat2 = n().probleme[k].tip === 'mat2';
+    const x = { de: R.nume(inainte, m.de), la: R.nume(inainte, m.la), promo: m.promo };
     poz = R.muta(poz, m);
     tabla.deseneaza(poz, { anim: m.la });
     sel = null;
     marc({ ultima: [m.de, m.la] });
     let r;
     try {
-      r = await U.api(`/copii/${c.id}/sah/problema`, { nivel: nivelId, k, mutare: { de: R.nume(inainte, m.de), la: R.nume(inainte, m.la), promo: m.promo } });
+      r = await U.api(`/copii/${c.id}/sah/problema`, mat2 ? { nivel: nivelId, k, mutari: prima ? [prima, x] : [x] } : { nivel: nivelId, k, mutare: x });
     } catch (e) {
       ocupat = false;
       poz = inainte;
@@ -339,6 +350,41 @@ function problemeEcran(c, st, nivelId, kStart = null) {
     }
     st.probleme = r.probleme;
     if (r.coins != null) st.coins = r.coins;
+    if (mat2 && r.corect && r.jumatate) {
+      // prima mutare e bună: negrul se apără, apoi copilul dă matul
+      prima = x;
+      const dupa = poz;
+      return setTimeout(() => {
+        const a = R.gaseste(dupa, r.raspuns.de, r.raspuns.la, r.raspuns.promo);
+        poz = R.muta(dupa, a);
+        dupaPrima = poz;
+        tabla.deseneaza(poz, { anim: a.la });
+        marc({ ultima: [a.de, a.la] });
+        pioni.spune(`Bine! Negrul se apără: ${R.inCuvinte(dupa, a)}. Acum dă mat!`, 'bravo');
+        ocupat = false;
+      }, 700);
+    }
+    if (mat2 && !r.corect) {
+      // prima mutare greșită: Poni arată cum se apără negrul; a doua greșită: înapoi după apărarea negrului
+      const dupa = poz;
+      const a = r.respins ? R.gaseste(dupa, r.respins.de, r.respins.la, r.respins.promo) : null;
+      if (a) {
+        setTimeout(() => {
+          tabla.deseneaza(R.muta(dupa, a), { anim: a.la });
+          marc({ ultima: [a.de, a.la], gresit: a.la });
+        }, 500);
+      }
+      pioni.spune(r.jumatate ? 'Nu e mat: regele negru mai scapă. Mai încearcă a doua mutare!'
+        : a ? `Negrul se apără așa: ${R.inCuvinte(dupa, a)}. După asta nu mai e mat. Caută altă primă mutare!`
+          : r.pat ? 'Atenție, asta e pat! Caută altă primă mutare.' : 'Nu e asta. Caută o primă mutare după care orice face negrul, urmează mat.', 'ganditor');
+      return setTimeout(() => {
+        poz = r.jumatate && dupaPrima ? dupaPrima : R.din(n().probleme[k].fen);
+        if (!r.jumatate) prima = null;
+        tabla.deseneaza(poz);
+        marc();
+        ocupat = false;
+      }, a ? 2600 : 1400);
+    }
     if (!r.corect) {
       marc({ gresit: m.la, ultima: [m.de, m.la] });
       pioni.spune(['Nu e asta. Mai uită-te o dată! 🤔', 'Aproape! Mai încearcă.', 'Hmm, nu. Gândește-te ce poate face negrul.'][n().probleme[k].gresite % 3], 'ganditor');
@@ -355,7 +401,7 @@ function problemeEcran(c, st, nivelId, kStart = null) {
     const lipsa = n().probleme.findIndex((p) => !p.stele);
     const premiu = (r.premii || []).map((x) => ` Seria de ${x.zile} zile: +${x.bani} 💰!`).join('');
     if (r.premii?.length) U.confetti?.();
-    pioni.spune(`${r.deja ? 'Bravo!' : `Bravo, ${c.first_name}! ${'⭐'.repeat(r.stele)}`}${r.bani ? ` +${r.bani} 💰` : ''}${premiu}${lipsa < 0 ? ' Ai terminat problemele nivelului pe azi!' : ''}`, 'bravo');
+    pioni.spune(`${mat2 ? 'Șah mat! ' : ''}${r.deja ? 'Bravo!' : `Bravo, ${c.first_name}! ${'⭐'.repeat(r.stele)}`}${r.bani ? ` +${r.bani} 💰` : ''}${premiu}${lipsa < 0 ? ' Ai terminat problemele nivelului pe azi!' : ''}`, 'bravo');
     jos.replaceChildren(
       lipsa >= 0 ? h('button', { class: 'f-btn verde', onclick: () => ((k = lipsa), (ocupat = false), arata()) }, '➡️ Următoarea') : null,
       h('button', { class: 'f-btn alb', onclick: iesi }, '♟️ Școala de șah'));
@@ -392,9 +438,14 @@ function lectieEcran(c, st, L) {
   let i = 0;
   let curata = () => {};
   const ceas = U.cronometruJoc(c, st.ramas, () => U.gataPeAzi(c), { tura: true });
+  // lecțiile centurilor 6–8 sunt de citit: fără voce nouă (Poni spune doar propozițiile înregistrate)
+  const deCitit = S.deCitit(L.treapta);
   const pioni = vorbitor('poni', 'pioni', '');
-  const kooli = vorbitor(personajKooli(c), 'kooli', '');
+  const kooli = vorbitor(personajKooli(c), 'kooli', '', { doarInregistrat: deCitit });
   kooli.hidden = true;
+  const notaCitit = !deCitit ? null : c.grade <= 1
+    ? h('p', { class: 'sah-nota-citit' }, '📖 Pentru părinte: lecția aceasta se citește. Vă rugăm să-i citiți copilului, cu voce tare, ce spun Poni și Kooli.')
+    : h('p', { class: 'sah-nota-citit' }, '📖 Lecție de citit: citește cu atenție ce spune Poni.');
   const progres = h('div', { class: 'sah-progres' }, ...pasi.map(() => h('i')));
   const tava = h('div', { class: 'sah-tava' });
   const actiuni = h('div', { class: 'sah-actiuni' });
@@ -403,7 +454,7 @@ function lectieEcran(c, st, L) {
   let atinge = () => {};
   const loc = h('div', { class: 'sah-loc' }, tabla.el);
   const iesi = () => (ceas.opreste(), curata(), opresteVocea(), sahEcran(c, U));
-  U.pagina(bara(`${L.icon} ${L.titlu}`, iesi, ceas.pill), progres, pioni, kooli, contor, loc, tava, actiuni);
+  U.pagina(bara(`${L.icon} ${L.titlu}`, iesi, ceas.pill), notaCitit, progres, pioni, kooli, contor, loc, tava, actiuni);
   const text = (t) => String(t || '').replaceAll('{nume}', c.first_name);
   const mergi = () => {
     i++;
@@ -610,6 +661,42 @@ function lectieEcran(c, st, L) {
         }
         return;
       }
+      if (pp.tip === 'mat2') {
+        const x = S.mat2(start, facute);
+        if (x.stare === 'mat') return rezolvat(facute.slice(), 'Șah mat în două mutări! Bravo!');
+        atinge = () => {};
+        if (x.stare === 'cheie') {
+          // negrul se apără, apoi copilul dă matul
+          pioni.spune('Bine! Acum mută negrul…', 'bravo');
+          setTimeout(() => {
+            poz = x.dupa;
+            tabla.deseneaza(poz, { anim: x.aparare.la });
+            tabla.marcaje({ ultima: [x.aparare.de, x.aparare.la] });
+            pioni.spune(`Negrul se apără: ${R.inCuvinte(dupa, x.aparare)}. Acum dă mat!`);
+            atinge = atingeSarcina;
+          }, 800);
+          return;
+        }
+        if (x.stare === 'nu-mat') {
+          gresit('Nu e mat: regele negru mai scapă. Mai încearcă a doua mutare!');
+          setTimeout(() => {
+            poz = x.dupa;
+            facute.length = 1;
+            tabla.deseneaza(poz);
+            tabla.marcaje({ ultima: [x.aparare.de, x.aparare.la] });
+            atinge = atingeSarcina;
+          }, 1300);
+          return;
+        }
+        const a = x.respins;
+        if (a) setTimeout(() => tabla.deseneaza(R.muta(dupa, a), { anim: a.la }), 500);
+        gresit(a ? `Negrul se apără așa: ${R.inCuvinte(dupa, a)}. După asta nu mai e mat. Caută altă primă mutare!` : x.pat ? 'Atenție, asta e pat! Caută altă primă mutare.' : 'Caută o primă mutare după care, orice ar face negrul, urmează mat.');
+        setTimeout(() => {
+          deLaCapat();
+          atinge = atingeSarcina;
+        }, a ? 2600 : 1500);
+        return;
+      }
       if (S.verifica(pp, r1)) return rezolvat(r1, pp.tip === 'mat' ? 'Șah mat! Bravo!' : pp.tip === 'sah' ? 'Șah! Bravo!' : laudă());
       const st2 = R.stare(dupa);
       const motiv = {
@@ -622,6 +709,10 @@ function lectieEcran(c, st, L) {
         trecere: 'Asta nu e luarea în trecere. Pionul tău merge pe diagonală, în spatele pionului negru.',
         salveaza: R.nume(poz, m.de) !== pp.piesa ? `Mută piesa atacată, cea de pe ${pp.piesa}.` : 'Acolo piesa ta poate fi luată! Caută o căsuță pe care nu o atacă nimeni.',
         furculita: 'Piesa ta nu atacă două piese deodată. Caută căsuța de unde le atacă pe amândouă!',
+        tintuire: T.tintuite(dupa, m.la).length ? 'Ai țintuit piesa, dar piesa ta poate fi luată! Caută o căsuță sigură.' : 'Nu e o țintuire. Caută o linie pe care, în spatele piesei negre, stă regele sau o piesă mai valoroasă.',
+        frigare: T.frigari(dupa, m.la).length ? 'E o frigare, dar piesa ta poate fi luată! Caută o căsuță sigură.' : 'Nu e o frigare. În față trebuie să fie regele sau o piesă mare, iar în spatele ei altă piesă.',
+        prinde: R.tip(dupa.b[m.la]) !== 'K' ? 'Mută regele!' : 'De acolo, regele tău nu mai ajunge pionul. Intră în pătratul lui!',
+        alearga: 'Așa, regele negru intră în pătrat și prinde pionul. Mai încearcă!',
       }[pp.tip];
       gresit(motiv || 'Mai încearcă!');
       atinge = () => {};
@@ -773,6 +864,160 @@ function razboiEcran(c, st) {
     }, 700);
   };
   marc();
+}
+
+// ---------------------------------------------------------------- 🐣 Șahul mic (5–7 ani)
+// Jocuri pe tabla de 6×6, fără cronometru de joc și fără clasament: Războiul pionilor și șahul pe tabla mică, cu Kooli,
+// cu Poni sau cu familia, pe același telefon. Regulile și adversarii sunt în sah-mic.mjs (aceleași pe server).
+function micBtn(c, st, mare = false) {
+  const X = st.mic;
+  if (!X) return null;
+  const castig = X.jocuri.reduce((n, j) => n + j.castigate, 0);
+  return h('button', { class: `sah-joc sah-mic-btn${mare ? ' mare' : ''}`, onclick: () => micMeniu(c, st) },
+    h('span', { class: 'ic' }, '🐣'), h('b', {}, 'Șahul mic'),
+    h('small', {}, `Războiul pionilor și șahul pe tabla mică, de la 5 ani${castig ? ` · ${castig} ${castig === 1 ? 'victorie' : 'victorii'}` : ''}`));
+}
+
+function micMeniu(c, st) {
+  const X = st.mic;
+  const porneste = (joc, cu) => (st.ramas === 0 ? U.gataPeAzi(c) : micJoc(c, st, { joc, cu }));
+  const previz = (joc) => {
+    const t = tablaEl(M.startMic(joc), { mica: true });
+    t.el.classList.add('sah-mic-previz');
+    return t.el;
+  };
+  const card = (j) => h('section', { class: 'f-card sah-mic-joc' },
+    h('div', { class: 'sah-mic-cap' }, h('span', { class: 'ic' }, j.icon), h('div', {}, h('b', {}, j.titlu), h('small', {}, j.jucate ? `${j.castigate} ${j.castigate === 1 ? 'victorie' : 'victorii'} din ${j.jucate}` : 'Tabla de 6 pe 6'))),
+    h('div', { class: 'sah-mic-corp' }, previz(j.id), h('p', {}, j.text)),
+    h('div', { class: 'sah-mic-cu' },
+      ...X.adversari.map((a) => h('button', { class: 'f-btn verde', onclick: () => porneste(j.id, a.id) }, a.id === 'poni' ? imgMascota('poni', 22, 'sah-poni-mic') : `${a.icon} `, a.titlu)),
+      h('button', { class: 'f-btn alb', onclick: () => porneste(j.id, 'familie') }, '👨‍👩‍👧 Cu familia')));
+  U.pagina(
+    bara('🐣 Șahul mic', () => scoala(c, st), h('span', { class: 'f-pill' }, `💰 ${st.coins}`)),
+    vorbitor(personajKooli(c), 'kooli', `Hai să ne jucăm, ${c.first_name}! Alege un joc și cu cine joci. Nu ne grăbim: aici nu e niciun ceas.`, { doarInregistrat: true }),
+    ...X.jocuri.map(card),
+    h('p', { class: 'sah-zilei-nota mic' }, `O victorie cu Kooli sau cu Poni: +${X.bani} 💰, pentru primele ${X.pe_zi} victorii din zi (împreună cu Războiul pionilor) · azi: ${X.platite_azi} din ${X.pe_zi}. Jocurile cu familia sunt de plăcere.`),
+    c.grade <= 1 ? h('p', { class: 'sah-nota-citit' }, '📖 Pentru părinte: citiți-i copilului regulile de pe fiecare joc. Partidele cu familia se joacă pe rând, pe același telefon.') : null,
+  );
+}
+
+function micJoc(c, st, { joc, cu }) {
+  const J = M.JOCURI_MIC.find((x) => x.id === joc);
+  const cuAdversar = cu !== 'familie';
+  const A = M.ADVERSARI_MIC.find((x) => x.id === cu);
+  let poz = M.startMic(joc);
+  let mutari = [];
+  let vazute = new Map([[M.cheieMic(poz), 1]]);
+  let sel = null;
+  let gata = false;
+  let gandeste = false;
+  const ceas = U.cronometruJoc(c, st.ramas, () => U.gataPeAzi(c), { tura: true });
+  const cine = cu === 'poni' ? vorbitor('poni', 'pioni', '') : vorbitor(personajKooli(c), 'kooli', '', { doarInregistrat: true });
+  const spune = (t, stare) => cine.spune(t, stare);
+  const tabla = tablaEl(poz, { atinge: (x) => atinge(x) });
+  const tura = h('div', { class: 'sah-tura' });
+  const jos = h('div', { class: 'sah-actiuni' });
+  const iesi = () => (ceas.opreste(), micMeniu(c, st));
+  U.pagina(bara(`${J.icon} ${J.titlu}`, iesi, ceas.pill), cine, tura, h('div', { class: 'sah-loc' }, tabla.el), jos);
+  const ultima = () => (mutari.length ? [R.idx(poz, mutari.at(-1).de), R.idx(poz, mutari.at(-1).la)] : null);
+  const marc = (extra = {}) => tabla.marcaje({ ales: sel, puncte: sel === null ? [] : M.mutariMic(joc, poz, sel).map((m) => m.la), ultima: ultima(), lum: R.inSah(poz, poz.tura) ? [R.rege(poz, poz.tura)] : [], ...extra });
+  function deseneaza(anim = null) {
+    tabla.deseneaza(poz, { anim });
+    marc();
+    tura.replaceChildren(gata ? '' : cuAdversar ? (poz.tura === 'w' ? '👉 Rândul tău' : `${A.titlu.replace('Cu ', '')} se gândește…`) : poz.tura === 'w' ? '⚪ Mută albul' : '⚫ Mută negrul');
+    tura.className = `sah-tura${poz.tura === 'b' && !gata ? ' negru' : ''}`;
+    jos.replaceChildren(
+      gata ? null : h('button', { class: 'f-btn alb', disabled: gandeste || !mutari.length, onclick: inapoi }, '↶ Mută înapoi'),
+      h('button', { class: `f-btn ${gata ? 'verde' : 'alb'}`, onclick: () => micJoc(c, st, { joc, cu }) }, '🔄 Joc nou'),
+      h('button', { class: 'f-btn alb', onclick: iesi }, '🐣 Șahul mic'));
+  }
+  function rejoaca(lista) {
+    poz = M.startMic(joc);
+    mutari = [];
+    vazute = new Map([[M.cheieMic(poz), 1]]);
+    for (const x of lista) aplica(M.gasesteMic(joc, poz, R.idx(poz, x.de), R.idx(poz, x.la), x.promo));
+    sel = null;
+  }
+  function aplica(m) {
+    mutari.push({ de: R.nume(poz, m.de), la: R.nume(poz, m.la), promo: m.promo || null });
+    poz = R.muta(poz, m);
+    vazute.set(M.cheieMic(poz), (vazute.get(M.cheieMic(poz)) || 0) + 1);
+  }
+  function inapoi() {
+    if (gandeste || gata || !mutari.length) return;
+    // cu Kooli sau cu Poni: și mutarea lor, ca să fie din nou rândul copilului
+    rejoaca(mutari.slice(0, Math.max(0, mutari.length - (cuAdversar && poz.tura === 'w' ? 2 : 1))));
+    deseneaza();
+    spune('Bine, mai încearcă o dată!');
+  }
+  async function final(f) {
+    gata = true;
+    sel = null;
+    deseneaza();
+    let r = null;
+    try {
+      r = await U.api(`/copii/${c.id}/sah/mic`, { joc, cu, mutari });
+      Object.assign(st, r);
+    } catch {
+      /* fără internet: jocul s-a terminat oricum */
+    }
+    const x = r?.rezultat;
+    const castiga = x ? x.castiga : f.castiga;
+    const cum = x?.cum || f.cum;
+    const de_ce = ['capat', 'toti'].includes(cum) ? ` (${M.FINAL_MIC[cum]})` : cum === 'mat' ? ': șah mat' : '';
+    if (!castiga) return spune(`${M.FINAL_MIC[cum] || 'Remiză!'} Mai jucăm?`, 'ganditor');
+    U.confetti?.();
+    if (!cuAdversar) return spune(`A câștigat ${castiga === 'w' ? 'albul ⚪' : 'negrul ⚫'}${de_ce}! Bravo amândurora!`, 'bravo');
+    if (castiga === 'w') spune(`Ai câștigat, ${c.first_name}${de_ce}! ${x?.bani ? `Primești ${x.bani} bănuți!` : 'Bravo!'} Mai jucăm?`, 'bravo');
+    else spune('Am câștigat eu de data asta! Dar ai jucat frumos. Mai jucăm?', 'fericit');
+  }
+  const verificaFinal = () => {
+    const f = M.gataMic(joc, poz, vazute, mutari.length);
+    if (f) final(f);
+    return !!f;
+  };
+  function randulAdversarului() {
+    gandeste = true;
+    deseneaza();
+    setTimeout(() => {
+      const m = M.mutareAdversar(joc, poz, cu);
+      gandeste = false;
+      if (!m) return verificaFinal();
+      aplica(m);
+      deseneaza(m.la);
+      if (verificaFinal()) return;
+      spune(R.inSah(poz, 'w') ? 'Șah! Salvează-ți regele.' : ['Rândul tău!', 'Hai, mută!', 'Ce faci acum?', 'Atenție la piesele mele!'][mutari.length % 4]);
+    }, 650);
+  }
+  async function atinge(x) {
+    if (gata || gandeste || (cuAdversar && poz.tura !== 'w')) return;
+    const p = poz.b[x];
+    if (p && R.culoare(p) === poz.tura) {
+      sel = x;
+      return marc();
+    }
+    if (sel === null) return;
+    const toate = M.mutariMic(joc, poz, sel).filter((m) => m.la === x);
+    if (!toate.length) {
+      marc({ gresit: x });
+      const n = R.NUME[R.tip(poz.b[sel])];
+      return spune(M.mutariMic(joc, poz, sel).length ? `${n[0].toUpperCase()}${n.slice(1)} nu merge așa. Uite unde poate merge.` : R.inSah(poz, poz.tura) ? 'Regele e în șah: întâi salvează-l!' : `${n[0].toUpperCase()}${n.slice(1)} nu are unde să meargă acum.`);
+    }
+    let m = toate[0];
+    if (m.promo) {
+      const ce = await alegePromo(poz.tura === 'w');
+      m = toate.find((y) => y.promo === ce) || toate[0];
+    }
+    aplica(m);
+    sel = null;
+    deseneaza(m.la);
+    if (verificaFinal()) return;
+    if (cuAdversar) randulAdversarului();
+  }
+  deseneaza();
+  spune(joc === 'pioni'
+    ? (cuAdversar ? `Hai la Războiul pionilor, ${c.first_name}! Tu ai albele și muți primul. Câștigă cine ajunge primul pe ultimul rând!` : 'Războiul pionilor în familie! Albul mută primul. Dați telefonul de la unul la altul, pe rând.')
+    : (cuAdversar ? `Șahul pe tabla mică! Tu ai albele și muți primul. Pionii merg câte o căsuță. Câștigă cine dă mat.` : 'Șahul pe tabla mică, în familie! Albul mută primul. Dați telefonul de la unul la altul, pe rând.'), 'salut');
 }
 
 // ---------------------------------------------------------------- ♟️ Partidele: cu Poni și cu familia

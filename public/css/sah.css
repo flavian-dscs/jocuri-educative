@@ -191,3 +191,24 @@
 /* Poni (în locul robotului): în titlu, în bară și la „Poni se gândește” */
 .sah-cu-poni { display: inline-flex; align-items: center; gap: 6px; vertical-align: middle; }
 .sah-poni-mic { object-fit: contain; flex: none; vertical-align: middle; }
+
+/* 📖 lecțiile de citit (centurile 6–8) și 🐣 Șahul mic */
+.sah-de-citit { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; background: #f3e8ff; color: #6b21a8; font-weight: 700; font-size: .72rem; }
+.sah-nota-citit { margin: 4px 0 8px; padding: 8px 12px; border-radius: 14px; background: #fef9c3; color: #713f12; font-size: .88rem; line-height: 1.35; }
+.sah-mic-btn { background: linear-gradient(135deg, #fefce8, #fff); box-shadow: inset 0 0 0 2px #fde047, 0 2px 10px rgba(15, 23, 42, .08); }
+.sah-mic-btn.mare { width: 100%; margin: 10px 0 0; }
+.sah-mic-joc { margin: 12px 0; }
+.sah-mic-cap { display: flex; align-items: center; gap: 10px; }
+.sah-mic-cap .ic { font-size: 2rem; }
+.sah-mic-cap small { display: block; color: #64748b; font-size: .8rem; }
+.sah-mic-corp { display: flex; align-items: center; gap: 12px; margin: 10px 0; }
+.sah-mic-corp p { margin: 0; line-height: 1.4; }
+.sah-tabla.mica.sah-mic-previz { width: 96px; flex: none; }
+.sah-mic-cu { display: flex; flex-wrap: wrap; gap: 8px; }
+.sah-mic-cu .f-btn { display: inline-flex; align-items: center; gap: 4px; }
+/* cu 8 centuri, rândul de centuri trece pe două rânduri pe telefon */
+.sah-centuri { flex-wrap: wrap; row-gap: 6px; }
+@media (max-width: 560px) {
+  .sah-centuri .sah-centura svg { width: 40px; height: 25px; }
+  .sah-centuri-x { font-size: .66rem; min-width: 19%; }
+}

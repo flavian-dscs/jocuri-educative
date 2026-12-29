@@ -8,11 +8,18 @@
 //  3. Șah!                (sah / scapa) singurul șah care nu e mat / singura mutare care scapă de șah
 //  4. Mat într-o mutare   (mat)    regele alb + regina sau turnul (+ un pion); un singur mat
 //  5. Matul ascuns        (mat)    mai multe piese, mai multe șahuri posibile, un singur mat
-// Același „seed” dă mereu aceleași probleme.
+// Centurile 6–8 (public/js/sah-tactici.mjs verifică fiecare problemă: poziția e corectă, rezolvarea e unică):
+//  6. Tactici             (furculita / tintuire / frigare / sigur) atacul dublu, țintuirea, frigarea, piesa neapărată
+//  7. Mat în 2            (mat2)   o singură primă mutare bună, iar după orice apărare urmează mat
+//  8. Finaluri            (mat2 / prinde / alearga) regele cu regina sau cu turnul contra regelui (mat în 2, toate
+//                         cheile merg), regula pătratului: prinde pionul cu regele, fugi cu pionul
+// Același „seed” dă mereu aceleași probleme (nivelurile noi vin după cele vechi, deci 1–5 rămân la fel).
 import { writeFileSync } from 'node:fs';
 import * as R from '../public/js/sah-reguli.mjs';
+import * as T from '../public/js/sah-tactici.mjs';
 
 const CATE = 90; // pe nivel: cu 3 pe zi, se repetă abia după o lună
+const CATE_NOI = 250; // pe nivelurile 6–8: cu 3 pe zi, aproape 3 luni fără să se repete
 
 // mulberry32: numere „la întâmplare”, dar mereu aceleași pentru același început
 let seed = 20261220;
@@ -55,7 +62,7 @@ const luari = (poz) => R.legale(poz).filter((m) => m.ia);
 const sigura = (poz, m) => !R.atacata(R.muta(poz, m), m.la, 'b');
 const unic = (xs) => new Set(xs.map((m) => `${m.de}-${m.la}`)).size;
 
-function sigur({ regi, albe, negre }) {
+function sigur({ regi, albe, negre, capcane = 1, tip = 'sigur' }) {
   const poz = gol();
   if (regi && !aseaza(poz, ['K', 'k'])) return null;
   if (!aseaza(poz, albe)) return null;
@@ -68,8 +75,8 @@ function sigur({ regi, albe, negre }) {
   if (!cuminte(poz)) return null;
   const l = luari(poz);
   const bune = l.filter((m) => sigura(poz, m));
-  if (unic(bune) !== 1 || l.length - bune.length < 1) return null;
-  return { fen: R.fen(poz), tip: 'sigur' };
+  if (unic(bune) !== 1 || l.length - bune.length < capcane) return null;
+  return { fen: R.fen(poz), tip };
 }
 
 function sah() {
@@ -108,6 +115,74 @@ function mat({ albe, negre, cuSahuri = 1 }) {
   return { fen: R.fen(poz), tip: 'mat' };
 }
 
+// ---------------------------------------------------------------- centurile 6–8
+const valid = (x, opt) => (x && T.valideaza(x, opt).ok ? x : null);
+const piese = (n, din) => Array.from({ length: n }, () => alege(din));
+
+/** Atacul dublu, țintuirea sau frigarea: o singură mutare care o face, iar piesa ta rămâne în siguranță. */
+function tactica(tip) {
+  const poz = gol();
+  const lungi = tip === 'furculita' ? ['N', 'N', 'N', 'Q', 'B', 'R', 'P'] : ['B', 'R', 'Q', 'B', 'R'];
+  const albe = ['K', alege(lungi), ...(rnd() < 0.6 ? [alege(['P', 'P', 'N', 'B', 'R'])] : [])];
+  const negre = ['k', ...piese(2 + Math.floor(rnd() * 2), tip === 'tintuire' ? ['n', 'b', 'r', 'q', 'n', 'b'] : ['q', 'r', 'r', 'n', 'b']), ...piese(Math.floor(rnd() * 3), ['p'])];
+  if (!aseaza(poz, albe) || !aseaza(poz, negre)) return null;
+  if (!cuminte(poz)) return null;
+  // poziția e „liniștită”: nicio piesă albă atacată și nicio piesă neagră (în afară de pioni) de luat pe gratis
+  if (poz.b.some((p, i) => R.culoare(p) === 'w' && p !== 'K' && R.atacata(poz, i, 'b'))) return null;
+  const l = R.legale(poz);
+  if (l.some((m) => m.ia && R.tip(m.ia) !== 'P' && T.accepta('sigur', poz, m))) return null;
+  const face = l.filter((m) => {
+    const d = R.muta(poz, m);
+    return tip === 'furculita' ? T.atacate(d, m.la).length >= 2 : tip === 'tintuire' ? T.tintuite(d, m.la).length : T.frigari(d, m.la).length;
+  });
+  if (unic(face) !== 1) return null; // o singură mutare face tactica (sigură sau nu): nicio confuzie
+  const d = R.muta(poz, face[0]);
+  if (T.inPriza(d, face[0].la) || face[0].promo) return null;
+  if (tip === 'tintuire' && T.tintuite(d, face[0].la).every((j) => R.tip(d.b[j]) === 'P')) return null; // nu un pion
+  return valid({ fen: R.fen(poz), tip });
+}
+
+/** Mat în 2 mutări: regele negru pe margine, regele alb aproape, 1–3 piese albe și câteva negre. */
+function mat2({ albe, negre, max = 1 }) {
+  const poz = gol();
+  if (!aseaza(poz, ['k'], laMargine)) return null;
+  const kk = R.rege(poz, 'b');
+  const aproape = (i) => Math.abs((i % 8) - (kk % 8)) <= 3 && Math.abs(Math.floor(i / 8) - Math.floor(kk / 8)) <= 3;
+  if (!aseaza(poz, ['K'], aproape) || !aseaza(poz, [...albe, ...negre])) return null;
+  if (!cuminte(poz)) return null;
+  // repede: regele negru are cel mult 3 căsuțe de fugă și nu e deja un mat dintr-o mutare
+  if (R.legale({ ...poz, tura: 'b' }, kk).length > 3 || T.maturi(poz).length) return null;
+  const x = valid({ fen: R.fen(poz), tip: 'mat2' }, { max });
+  if (!x) return null;
+  // nici cheia, nici matul de după apărarea aleasă nu sunt transformări
+  const c = T.chei(poz);
+  if (c.some((m) => m.promo)) return null;
+  const d = R.muta(poz, c[0]);
+  const a = T.aparare(d);
+  if (T.maturi(R.muta(d, a)).every((m) => m.promo)) return null;
+  return x;
+}
+
+/** Regula pătratului: regele alb prinde pionul negru (cel puțin o mutare bună, cel puțin două greșite). */
+function prinde() {
+  const poz = gol();
+  if (!aseaza(poz, ['p'], (i) => Math.floor(i / 8) <= 5) || !aseaza(poz, ['K'])) return null;
+  if (!cuminte(poz)) return null;
+  const l = R.legale(poz);
+  if (l.some((m) => m.ia)) return null; // nu-l poate lua chiar acum
+  const x = valid({ fen: R.fen(poz), tip: 'prinde' }, { max: 3 });
+  if (!x || l.length - T.valideaza(x, { max: 3 }).bune.length < 2) return null;
+  return x;
+}
+
+/** Pionul care aleargă: 1–2 pioni albi contra regelui negru; o mutare (sau două) după care pionul ajunge regină. */
+function alearga() {
+  const poz = gol();
+  if (!aseaza(poz, ['k']) || !aseaza(poz, piese(1 + (rnd() < 0.5 ? 1 : 0), ['P']), (i) => Math.floor(i / 8) <= 4)) return null;
+  if (!cuminte(poz)) return null;
+  return valid({ fen: R.fen(poz), tip: 'alearga' }, { max: 2 });
+}
+
 const NIVELURI = [
   { id: 1, titlu: 'Ia fără să pierzi', icon: '🍎', culoare: '#f8fafc', treapta: 'alba',
     text: 'Ia o piesă neagră fără ca piesa ta să poată fi luată. Atenție la capcane!',
@@ -124,13 +199,33 @@ const NIVELURI = [
   { id: 5, titlu: 'Matul ascuns', icon: '🔍', culoare: '#3b82f6', treapta: 'verde',
     text: 'Sunt mai multe șahuri, dar un singur mat. Găsește-l!',
     fa: () => mat({ albe: [alege(['Q', 'R', 'R', 'B', 'N']), alege(['R', 'B', 'N', 'Q'])], negre: Array.from({ length: 2 + Math.floor(rnd() * 2) }, () => alege(['p', 'p', 'n', 'b', 'r'])), cuSahuri: 2 }) },
+  { id: 6, titlu: 'Tactici', icon: '⚔️', culoare: '#a855f7', treapta: 'mov', cate: CATE_NOI,
+    text: {
+      furculita: 'Atacul dublu: mută o piesă care atacă deodată două piese negre (sau regele și o piesă). Piesa ta să fie în siguranță!',
+      tintuire: 'Țintuirea: atacă o piesă neagră care are în spate regele sau o piesă mai valoroasă. Piesa ta să fie în siguranță!',
+      frigare: 'Frigarea: atacă regele sau o piesă mare, care are în spate altă piesă. Piesa ta să fie în siguranță!',
+      sigur: 'Piesa neapărată: ia singura piesă neagră pe care nu o apără nimeni.',
+    },
+    fa: (k) => (k % 4 === 3
+      ? sigur({ regi: true, albe: [alege(['R', 'B', 'Q', 'N']), alege(['N', 'B', 'R', 'P'])], negre: piese(4 + Math.floor(rnd() * 2), ['p', 'n', 'b', 'r', 'q']), capcane: 2 })
+      : tactica(['furculita', 'tintuire', 'frigare'][k % 4])) },
+  { id: 7, titlu: 'Mat în 2', icon: '🪜', culoare: '#92400e', treapta: 'maro', cate: CATE_NOI,
+    text: 'Dă mat în 2 mutări: prima mutare pregătește matul, oricum s-ar apăra negrul.',
+    fa: () => mat2({ albe: piese(1 + Math.floor(rnd() * 2), ['Q', 'R', 'R', 'B', 'N', 'P']), negre: piese(Math.floor(rnd() * 4), ['p', 'p', 'p', 'n', 'b', 'r']) }) },
+  { id: 8, titlu: 'Finaluri', icon: '👑', culoare: '#1f2937', treapta: 'neagra', cate: CATE_NOI,
+    text: {
+      mat2: 'Regele și regina (sau turnul) contra regelui: dă mat în 2 mutări. Atenție să nu faci pat!',
+      prinde: 'Pionul negru aleargă spre capăt. Mută regele în pătratul pionului, ca să-l prinzi!',
+      alearga: 'Fugi cu pionul! Alege mutarea după care regele negru nu-l mai poate prinde.',
+    },
+    fa: (k) => (k % 3 === 0 ? mat2({ albe: [alege(['Q', 'R'])], negre: [], max: 6 }) : k % 3 === 1 ? prinde() : alearga()) },
 ];
 
 const out = NIVELURI.map((n) => {
   const probleme = [];
   const vazute = new Set();
   let incercari = 0;
-  while (probleme.length < CATE) {
+  while (probleme.length < (n.cate || CATE)) {
     if (++incercari > 3e6) throw new Error(`Nivelul ${n.id}: prea puține probleme (${probleme.length}).`);
     const p = n.fa(probleme.length);
     if (!p || vazute.has(p.fen)) continue;
@@ -138,7 +233,7 @@ const out = NIVELURI.map((n) => {
     probleme.push(p);
   }
   console.log(`nivelul ${n.id}: ${probleme.length} probleme (${incercari} încercări)`);
-  const { fa, ...rest } = n;
+  const { fa, cate, ...rest } = n;
   return { ...rest, probleme };
 });
 
