@@ -4,7 +4,7 @@
 const crypto = require('node:crypto');
 const express = require('express');
 const { one, all, run } = require('../db');
-const { HttpError, requireUser, getClassOr404, requireClassAccess } = require('../auth');
+const { HttpError, requireUser, getClassOr404, requireClassAccess, requireClassManage } = require('../auth');
 const { displayNames } = require('../domain');
 const Z = require('./zi');
 
@@ -135,6 +135,8 @@ prof.get('/classes/:id/saptamana', (req, res) => {
 prof.put('/classes/:id/saptamana', (req, res) => {
   const cls = getClassOr404(req.params.id);
   requireClassAccess(req.user, cls);
+  // 🔒 mesajul săptămânii către părinți îl scrie învățătorul (sau directorul), nu profesorul de materie (testarea v139)
+  requireClassManage(req.user, cls);
   const b = req.body || {};
   const week = saptamanaDin(b.week);
   const scrie = (sid, text) => {

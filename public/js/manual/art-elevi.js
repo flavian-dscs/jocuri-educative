@@ -409,6 +409,7 @@ export default [
       'Pentru mesajul unui elev fără să-l deschideți, apăsați **📋 WhatsApp** pe rândul lui.',
     ],
     note: [
+      'Mesajul săptămânii pentru clasă și notele pe copil le scrie învățătorul clasei (sau directorul); profesorii de materie văd raportul, dar nu îl schimbă.',
       'Raportul apare singur pe pagina părinților vineri, la ora 15:00. Eticheta de lângă săptămână arată dacă se vede deja.',
       'Mesajul conține: zilele de provocare, temele făcute, lecțiile lucrate, ce îi merge bine, ce merită exersat acasă, o întrebare de pus acasă și linkul către pagina părinților.',
       'Dacă bifați „Arată părinților și media clasei”, părinții văd și procentul mediu al clasei.',
@@ -508,6 +509,7 @@ export default [
       'Calificativul pus de dumneavoastră e cel care contează; platforma doar propune.',
       'Mai jos, la „Unde au greșit cei mai mulți”, vedeți întrebările grele ale testului.',
       'La ștergerea testului, rezultatele și calificativele lui dispar; răspunsurile rămân în raportul clasei.',
+      'Calificativele la un test le confirmă cine l-a dat sau învățătorul clasei; pe perioadă, profesorul de materie pune calificativele doar la materia lui. La clasa pregătitoare nu se dau calificative, nici la teste.',
     ],
   },
   {

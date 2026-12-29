@@ -17,7 +17,7 @@ export default [
     note: [
       'Educatoarele au în meniul din stânga **Pontajul meu** (⏱️): își trec orele, iar secretariatul și directorul văd pontajul tuturor. Ele văd și plata cu ora, dacă au ore plătite așa.',
       'La o grădiniță privată biroul are doar **Pontajul** (⏱️) (fără contabilitatea bugetară).',
-      'Biroul e gândit pentru grădinițele cu personalitate juridică, care au contabilitatea lor. O grădiniță arondată unei școli are de obicei biroul la școala coordonatoare: legați-o de școală (vedeți articolul despre școala coordonatoare). Oamenii școlii au atunci în meniul din stânga **Biroul școlii coordonatoare** (🗂️).',
+      'Biroul e gândit pentru grădinițele cu personalitate juridică, care au contabilitatea lor. O grădiniță arondată unei școli are de obicei biroul la școala coordonatoare: legați-o de școală (vedeți articolul despre școala coordonatoare). Oamenii școlii au atunci în meniul din stânga **Biroul școlii coordonatoare** (🗂️). Înapoi la meniul școlii ajungeți cu **🏫 Înapoi la școală**, jos în meniu.',
       'La o grădiniță legată de școala coordonatoare, educatoarele își trec orele la școală: **Pontajul meu** (⏱️) deschide pontajul școlii, unde orele lor apar cu numele grădiniței. Directorul, secretariatul și contabilitatea școlii le văd, le descarcă și directorul școlii le semnează, ca pe ale celorlalți oameni ai școlii.',
       'Datele biroului (registrul, plățile, salariile) sunt ale grădiniței: nu le vede nicio școală.',
     ],

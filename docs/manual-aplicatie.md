@@ -266,6 +266,12 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   - prima pagină nu mai scrie „Prezența de azi nu e notată” când sosirile i-au trecut pe copii prezenți; părintele vede „grădinița a notat o absență” în loc de „nu a ajuns încă”;
   - creditul centrului vine doar din abonamente plătite (nu și din perioada de probă); textul-exemplu de la înscrieri e potrivit after-school-ului; labirintul de pe proiector încape în ecran;
   - datele demo: „Sărbătoare legală” și „Serbarea de iarnă” în loc de numele sărbătorilor religioase.
+- 🏫 Școala, clasa (testerul B, 16 probleme) și conducerea (testerul C, 9 probleme):
+  - la clasa pregătitoare nu se mai pot salva calificative nici la testele de unitate;
+  - profesorul de materie: calificativele la un test doar la testele date de el, pe perioadă doar la materia lui; mesajul săptămânii îl scrie învățătorul; grupa ÎR o închide cine a făcut-o sau învățătorul;
+  - „null” scris la „✏️ Alege lecțiile” (Provocarea zilei) și pe pagina părinților a dispărut;
+  - din biroul școlii coordonatoare (deschis din grădiniță) se revine cu **🏫 Înapoi la școală**, jos în meniu;
+  - anunțul demo „Serbarea de iarnă” în loc de numele sărbătorii religioase.
 - 🌐 Paginile publice și platforma (testerul J, 22 de probleme):
   - o invitație de la un coleg nu mai face o școală nouă când înscrierea școlilor e oprită din platformă;
   - Kooli fără AI: cuvintele rare ale întrebării cântăresc mai mult („Cât costă Premium?” → abonamentul de familie, nu licența școlii; „Aveți aplicație pentru grădiniță?” → răspuns nou despre grădiniță și after-school);

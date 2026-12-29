@@ -617,7 +617,7 @@ function layout(main, path, routeOrgId) {
   const role = u.is_superadmin && !org ? 'superadmin' : org?.role;
   const orgS = structura && (state.orgs.find((o) => o.id === structura.scoala) || gradinitaBirou(structura.scoala));
   const grMeniu = gr || (structura && (orgS || u.is_superadmin)
-    ? { id: structura.scoala, gid: structura.gid, name: structura.nume, role: orgS?.role || 'director', structura: structura.scoala !== structura.gid, privat: structura.privat, doarPontaj: !!orgS?.doarPontaj }
+    ? { id: structura.scoala, gid: structura.gid, name: structura.nume, role: orgS?.role || 'director', structura: structura.scoala !== structura.gid, privat: structura.privat, doarPontaj: !!orgS?.doarPontaj, laScoala: structura.scoala !== structura.gid && state.orgs.some((o) => o.id === structura.scoala) }
     : null);
   if (grMeniu) sections.push(meniuBirouGradinita(grMeniu, navLink, grup));
   else if (orgId && (org || (u.is_superadmin && routeOrgId))) {
@@ -768,7 +768,9 @@ function meniuBirouGradinita(g, navLink, grup) {
           navLink(`${base}/salarii`, '💶', 'Salarii (EduSAL)'),
           navLink(`${base}/rapoarte`, '📊', 'Rapoarte'),
         ])
-      : navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora'));
+      : navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora'),
+    // 🏫 drumul înapoi: prima pagină a școlii închide meniul grădiniței (testarea v139, C-21)
+    g.laScoala ? navLink(base, '🏫', 'Înapoi la școală') : null);
 }
 
 // ---------- Grupurile din meniu: 🗂️ Biroul școlii și 💼 Contabilitate ----------
