@@ -8,19 +8,25 @@ import { h } from '../ui.js';
  * portalului; `ordoneaza(id)` deschide Jocul grupei direct cu cartonașele poveștii.
  */
 export async function cardPovesti(saptamana, { card, btn, ordoneaza }) {
-  const { aleSaptamanii } = await import('/js/mici/continut/povesti-toate.mjs');
+  const { aleSaptamanii, zileleLui } = await import('/js/mici/continut/povesti-toate.mjs');
   const povesti = await aleSaptamanii(saptamana);
   if (!povesti.length) return null;
   const sec = (titlu, ...x) => h('div', { class: 'g-idee-sec' }, h('b', {}, titlu), ...x);
+  const ZILE = ['luni', 'marți', 'miercuri', 'joi', 'vineri'];
+  const zile = (p) => { const z = zileleLui(povesti, p); return z.length ? `🎲 ${z.map((k) => ZILE[k - 1]).join(', ')}` : ''; };
+  const una = (p) => h('details', { class: 'g-card g-idee g-poveste-sapt' },
+    h('summary', {}, h('span', { class: 'g-idee-titlu' }, `${p.emoji} ${p.titlu}`),
+      h('span', { class: 'g-idee-etichete' }, zile(p) ? h('span', { class: 'g-zile-joc', title: 'Ziua în care e povestea zilei în „🎲 Jocul grupei”' }, zile(p)) : null)),
+    h('p', { class: 'g-mic' }, `Ideea poveștii: ${p.idee}`),
+    ...p.text.map((t) => h('p', { class: 'g-citeste' }, t)),
+    p.cartonase?.length ? sec('🧩 Cartonașele, în ordine', h('ol', { class: 'g-cartonase' }, ...p.cartonase.map((c) => h('li', {}, c))),
+      h('div', { class: 'g-rand nu-tipari' }, btn('🧩 Ordonați povestea pe tablă', () => ordoneaza(p.id), 'alb mic'))) : null,
+    p.intrebari?.length ? sec('❓ După poveste', h('ul', {}, ...p.intrebari.map((q) => h('li', {}, `${q.intrebare} `,
+      h('span', { class: 'g-mic' }, `(${q.variante.map((v, k) => `${v.emoji} ${v.nume}${k === q.corect ? ' ✓' : ''}`).join(' · ')})`))))) : null);
+  // pe vârste (grupa mică, apoi mijlocie și mare), fiecare poveste doar cu titlul: se deschide la atingere
+  const grupe = [[3, '🧸 Grupa mică (3 ani)'], [4, '🎒 Grupa mijlocie și mare (4–5 ani)']]
+    .map(([v, t]) => [t, povesti.filter((p) => p.varsta === v)]).filter(([, l]) => l.length);
   return card('📖 Poveștile săptămânii',
-    h('p', { class: 'g-mic' }, 'Povești scrise de noi, de citit cu voce tare (3 ani: 2–4 minute; 4–5 ani: 4–6 minute). Copiii nu au nevoie de ecran: după poveste, puteți ordona cartonașele pe tablă, în „🎲 Jocul grupei”. Familiile cu sKOOLplay acasă le găsesc la „📚 Împreună”.'),
-    ...povesti.map((p) => h('details', { class: 'g-card g-idee g-poveste-sapt' },
-      h('summary', {}, h('span', { class: 'g-idee-titlu' }, `${p.emoji} ${p.titlu}`),
-        h('span', { class: 'g-idee-etichete' }, h('span', { class: 'g-eticheta' }, p.varsta === 3 ? 'grupa mică (3 ani)' : 'grupa mijlocie și mare (4–5 ani)'))),
-      h('p', { class: 'g-mic' }, `Ideea poveștii: ${p.idee}`),
-      ...p.text.map((t) => h('p', { class: 'g-citeste' }, t)),
-      p.cartonase?.length ? sec('🧩 Cartonașele, în ordine', h('ol', { class: 'g-cartonase' }, ...p.cartonase.map((c) => h('li', {}, c))),
-        h('div', { class: 'g-rand nu-tipari' }, btn('🧩 Ordonați povestea pe tablă', () => ordoneaza(p.id), 'alb mic'))) : null,
-      p.intrebari?.length ? sec('❓ După poveste', h('ul', {}, ...p.intrebari.map((q) => h('li', {}, `${q.intrebare} `,
-        h('span', { class: 'g-mic' }, `(${q.variante.map((v, k) => `${v.emoji} ${v.nume}${k === q.corect ? ' ✓' : ''}`).join(' · ')})`))))) : null)));
+    h('p', { class: 'g-mic' }, 'Povești scrise de noi, de citit cu voce tare (3 ani: 2–4 minute; 4–5 ani: 4–6 minute). Atingeți titlul ca să deschideți povestea. Copiii nu au nevoie de ecran: după poveste, puteți ordona cartonașele pe tablă, în „🎲 Jocul grupei”, unde fiecare zi are povestea ei (🎲 arată ziua). Familiile cu sKOOLplay acasă le găsesc la „📚 Împreună”.'),
+    ...grupe.flatMap(([t, l]) => [h('h3', { class: 'g-povesti-varsta' }, `${t} · ${l.length} ${l.length === 1 ? 'poveste' : 'povești'}`), ...l.map(una)]));
 }

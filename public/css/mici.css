@@ -180,6 +180,12 @@ body.m-adult { user-select: text; -webkit-user-select: text; font-size: 17px; ba
 .m-varianta-mica.arata { border-color: #2f9e44; box-shadow: 0 0 0 4px #2f9e4433; }
 .m-intrebare-mica + .m-intrebare-mica { border-top: 1px solid #eee; margin-top: 10px; padding-top: 6px; }
 .m-lista-povesti { display: grid; gap: 10px; }
+.m-sapt-povesti { border-top: 1px solid #0000001a; padding: 4px 0; }
+.m-sapt-povesti > summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
+.m-sapt-povesti > summary::-webkit-details-marker { display: none; }
+.m-sapt-povesti > summary::before { content: '▸'; margin-right: 8px; color: #7c3aed; }
+.m-sapt-povesti[open] > summary::before { content: '▾'; }
+.m-sapt-povesti[open] > .m-lista-povesti { margin: 4px 0 10px; }
 .m-poveste-btn { display: flex; gap: 12px; align-items: center; text-align: left; padding: 12px 14px; border: 0; border-radius: 16px; background: #fff; box-shadow: 0 2px 0 #0000000f; cursor: pointer; font: inherit; }
 ol.m-pasi { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; } /* doar lista din 📚 Împreună: bulinele jocurilor rămân pe un rând */
 

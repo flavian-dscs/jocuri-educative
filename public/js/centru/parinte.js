@@ -389,7 +389,14 @@ function povestiSaptamanii(id) {
   const loc = h('p');
   if (id) {
     import('/js/mici/continut/povesti-toate.mjs').then((m) => m.aleSaptamanii(id)).then((l) => {
-      if (l.length) loc.replaceChildren(h('b', {}, '📖 Poveștile săptămânii: '), l.map((p) => `${p.emoji} „${p.titlu}”`).join(', '), '. Întrebați-l pe copil ce s-a întâmplat în poveste, la început, la mijloc și la sfârșit.');
+      if (!l.length) return;
+      // cu multe povești (până la 5 pe vârstă), doar numărul și primele titluri: textele sunt acasă, la „📚 Împreună”
+      const n3 = l.filter((p) => p.varsta === 3).length;
+      const titluri = (x, si = ', ') => x.map((p) => `${p.emoji} „${p.titlu}”`).join(si);
+      const exemple = [l.find((p) => p.varsta === 3), l.find((p) => p.varsta !== 3)].filter(Boolean); // câte una pe vârstă
+      const cate = l.length <= 3 ? `${titluri(l)}.`
+        : `${l.length} (${n3} pentru grupa mică, ${l.length - n3} pentru grupa mijlocie și mare), printre ele ${titluri(exemple, ' și ')}. Toate sunt și acasă, la „📚 Împreună”.`;
+      loc.replaceChildren(h('b', {}, '📖 Poveștile săptămânii: '), cate, ' Întrebați-l pe copil ce s-a întâmplat în poveste, la început, la mijloc și la sfârșit.');
     }).catch(() => {});
   }
   return loc;

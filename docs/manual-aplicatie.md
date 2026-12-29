@@ -283,7 +283,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   ordonat. Le găsiți în programul săptămânii („📖 Poveștile săptămânii”, cu **🧩 Ordonați povestea pe tablă**), în 🎲 Jocul
   grupei (**📖 Povestea săptămânii**), pe pagina părintelui (titlurile) și acasă, la „📚 Împreună” (sus, cele ale săptămânii
   alese; „🧩 Ce s-a întâmplat întâi?”). Articolele `gradinita-saptamani`, `gradinita-jocul-grupei`, `gradinita-pagina-parinte`,
-  `familie-mici-impreuna`.
+  `familie-mici-impreuna`. În plus, cartonașele pentru toate cele 64 de povești ale săptămânilor 1–13, așa că runda
+  poveștii merge tot anul; cu mai multe povești pe vârstă, „⭐ Povestea zilei” se schimbă de la o zi la alta (aceeași la
+  grupă și acasă), iar listele le strâng pe vârste (programul), pe săptămâni (Împreună) sau la număr și titluri (părintele).
 - **🌸 Pachetele de sezon** (Mărțișorul, 1 Decembrie, 24 Ianuarie, 8 Martie, Ziua Pământului, 1 Iunie, Ziua Recoltei): la școală
   „🌸 Pachetul de sezon: …” în jocuri și „🗓️ Pachete de sezon” la Tradiții românești, provocare și teme; la grădiniță
   „🌟 Zile de sărbătoare” în Anul grupei (2–3 zile, poveste, sortare, arte, steluță pe hartă, ideea în Dimineața grupei);
