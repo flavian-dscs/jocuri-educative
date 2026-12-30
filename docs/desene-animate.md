@@ -95,7 +95,7 @@ Un oraș mic și luminos, în care fiecare personaj are casa lui, în culorile l
 
 | Personaj | Cum arată (din imaginile și codul existent) | Cum e | Replica-semn (propunere) | Vocea existentă |
 |---|---|---|---|---|
-| **Kooli** | flacără albastră cu vârful ondulat, ochelari rotunzi galbeni, ochi mari, mănuși și ghete albastre cu galben, numele „Kooli” pe burtă; la 6–8, costum de erou: pelerină galbenă cu fulger albastru | curios, bun, puțin stângaci, mereu gata să ajute; când află ceva nou, flacăra lui strălucește mai tare | „Hai să aflăm!” | **doar vocea de băiat** (în serial nu apare varianta de fată „koolif”); de confirmat: „Andrei, tânăr” (lecții) sau Dede (povești) |
+| **Kooli** | flacără albastră cu vârful ondulat, ochelari rotunzi galbeni, ochi mari, mănuși și ghete albastre cu galben, numele „Kooli” pe burtă; la 6–8, costum de erou: pelerină galbenă cu fulger albastru | curios, bun, puțin stângaci, mereu gata să ajute; când află ceva nou, flacăra lui strălucește mai tare | „Hai să aflăm!” | **doar vocea de băiat** (în serial nu apare varianta de fată „koolif”); hotărât de Flavian (30.12.2026): **vocea Geo** din povești (`flT7eoDJclYSobTEQL4e`, Povestitorul) |
 | **Zum** | scânteie mică, galbenă, în formă de fulger, cu ochi mari; cât un sfert din Kooli | prietena lui Kooli; zboară repede, vorbește repede, se sperie ușor, râde mult | „Zbâr-zum!” | de ales (fată, voce subțire) |
 | **Bombănel** | nor gri, rotund, bosumflat; când e trist plouă mărunt, când e supărat bubuie încet | morocănos pentru că se simte singur; de fapt vrea prieteni | „Hmmf!” | de ales (băiat) |
 | **Ana** | fetiță desenată simplu (azi e emoji 👧 în benzi): de stabilit părul, haina, culorile | curajoasă, organizată, uneori nerăbdătoare | „Am un plan!” | Ailra/Mira (vocea de fată din lecții) |
@@ -709,7 +709,7 @@ cunoștințe, neverificat; de verificat cu un jurist)**.
 
 ## 9. Ce trebuie hotărât de Flavian
 
-1. **Vocea lui Kooli în serial:** „Andrei, tânăr” (din lecții) sau Dede (din povești)? (Mereu de băiat.)
+1. ~~Vocea lui Kooli în serial~~ — hotărât (30.12.2026): **vocea Geo** din povești (`flT7eoDJclYSobTEQL4e`).
 2. **Ana și Matei** devin copiii serialului (cu vocile Ailra/Mira și Dede)? Dede și Ailra rămân doar nume de voci?
 3. **Bipo:** bibliotecară (vocea e de femeie) sau bibliotecar (cum scrie în benzi)?
 4. **Vocile care lipsesc:** Zum, Bombănel, Sclipi, Ursi (vocea definitivă), Umbrel, Tic-Tac.
