@@ -241,6 +241,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ### Următoarea versiune (în lucru, încă nepublicată)
 
+- 🔊 **Vocea lui Kooli la „Ce literă lipsește?”** (franceză, cuvinte cu „l’”): se citea greșit „lipsește câți litri”; acum
+  regula pentru unități („= ? l” → „câți litri”) se aplică doar când semnul întrebării nu stă lipit de un cuvânt.
+- 🔊 **Încă ~70.000 de propoziții cu vocea lui Kooli** la întrebările jocurilor de la CP (ușor, normal, greu).
 - ⭐ **Premium pe copil** (decizia lui Flavian, 30.12.2026), acasă: în **⭐ Planul dumneavoastră** părintele bifează copiii pentru care
   plătește; lângă fiecare apare prețul lui și dedesubt totalul, lunar și anual. Cât ține oferta de lansare (`PROMOTIE`, implicit
   pornită): 4,99 lei pe lună / 49 lei pe an pentru fiecare copil, fără reduceri (2 copii 9,98 lei, 3 copii 14,97 lei, 4 copii

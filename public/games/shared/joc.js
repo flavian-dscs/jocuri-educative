@@ -482,7 +482,7 @@
         // „5 s, 2 z, 3 u” (sute, zeci, unități)
         .replace(/(\d+)\s*s\s*,\s*(\d+)\s*z\s*,\s*(\d+)\s*u\b/g, (_, a, b, c) => [[a, 'sută', 'sute'], [b, 'zece', 'zeci'], [c, 'unitate', 'unități']].map(([n, u1, um]) => (Number(n) === 1 ? `o ${u1}` : `${cuv(Number(n), true)} ${de(Number(n))}${um}`)).join(', '))
         // „= ? kg” → „= câte kilograme”
-        .replace(/\?\s*(mm|cm|dm|km|kg|mg|ml|dl|cl|min|m|g|l|h)(?![\p{L}\d²³])/gu, (_, u) => `${MAS[u][2] ? 'câte' : 'câți'} ${MAS[u][1]}`)
+        .replace(/(?<!\p{L})\?\s*(mm|cm|dm|km|kg|mg|ml|dl|cl|min|m|g|l|h)(?![\p{L}\d²³’'])/gu, (_, u) => `${MAS[u][2] ? 'câte' : 'câți'} ${MAS[u][1]}`)
         // unități de măsură: „53 m” → „cincizeci și trei de metri”, „6 m²” → „șase metri pătrați”
         .replace(/(\d+)(?:,(\d+))?\s*(mm|cm|dm|km|m)²/g, (_, n, z, u) => `${cuUnitate(Number(n), z, MAS[u])} ${Number(n) === 1 && !z ? 'pătrat' : 'pătrați'}`)
         .replace(/(\d+)(?:,(\d+))?\s*(mm|cm|dm|km|kg|mg|ml|dl|cl|min|m|g|l|h)(?![\p{L}\d²³])/gu, (_, n, z, u) => cuUnitate(Number(n), z, MAS[u]))
