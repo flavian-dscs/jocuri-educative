@@ -85,6 +85,18 @@ test('regulile celor mici: minute, Premium, povestea de noapte, PIN, fără băn
     assert.equal(r.body.minute, 5);
     assert.equal(r.body.setari.joaca_libera, false);
     assert.equal(r.body.varsta, 4);
+    assert.equal(r.body.setari.joaca_mod, 'oprita');
+    // 🎈 joaca liberă după drumul zilei (30.12.2026): a treia alegere; altceva nu se poate
+    r = await p('PUT', `${u}/setari`, { joaca_mod: 'dupa_drum' });
+    assert.equal(r.status, 200, r.text);
+    assert.equal(r.body.setari.joaca_mod, 'dupa_drum');
+    assert.equal(r.body.setari.joaca_libera, true, 'căsuțele există, doar că se deschid după drum');
+    assert.equal(r.body.minute, 5, 'minutele alese rămân');
+    assert.equal((await p('PUT', `${u}/setari`, { joaca_mod: 'mereu-mereu' })).status, 400);
+    assert.equal((await p('PUT', `${u}/setari`, { minute: 10 })).body.setari.joaca_mod, 'dupa_drum', 'alt câmp nu schimbă alegerea');
+    r = await p('PUT', `${u}/setari`, { joaca_libera: true });
+    assert.equal(r.body.setari.joaca_mod, 'mereu', 'comutatorul vechi: pornit = mereu deschise');
+    await p('PUT', `${u}/setari`, { minute: 5, joaca_libera: false });
     assert.equal((await p('PUT', `${u}/setari`, { varsta: 8 })).status, 400);
     assert.equal((await p('PUT', `${u}/setari`, { minute: 7 })).status, 400);
 

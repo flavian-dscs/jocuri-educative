@@ -39,8 +39,9 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Țară, țară, vrem ostași: varianta școlii (index.html compilat) are acum butonul „❓ Cum se joacă” sus, pe ecranul de pregătire (30.12).
 - [x] 🎈 Joacă liberă controlată de părinte, după lecțiile de azi (faza 1, v141). Decizii: minutele intră și în limita pe
   zi (contul gratuit nu ocolește cele 10 minute); jocurile nebifate nu apar cât e pornită; odată deschisă, ține toată ziua.
-- [ ] Joacă liberă, rămas: verificarea și în rutele proprii ale jocurilor (acum ascunderea e în aplicație, minutele pe server);
-  varianta pentru /mici (3–6 ani); jocurile mari noi (faza 2).
+- [x] Joacă liberă (30.12): poarta și pe server, la intrarea în cele 9 jocuri (nebifat, închis sau minute terminate: 403/429);
+  la 3–6 ani, a treia alegere „După drumul zilei” (căsuțele încuiate cu 🔒 până la ▶ drumul zilei; fără minute separate).
+- [ ] Joacă liberă, rămas: jocurile mari noi (faza 2), când apar.
 - [x] Cercetare: jocuri complexe 3–11 ani, motorul „Scânteia”, serialul animat (`docs/analiza-piata/jocuri-complexe.md`,
   `docs/desene-animate.md`). De hotărât de Flavian: ce construim întâi (propunerea: Ținutul Meșterilor, apoi Căsuțele din
   Poieniță); vocea lui Kooli în serial; copiii serialului; Bipo fată sau băiat; seria de zile din bara de sus; publicarea în

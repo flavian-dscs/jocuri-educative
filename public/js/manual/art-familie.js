@@ -96,6 +96,7 @@ export default [
       'Dacă ați legat copilul de grupa lui de la grădiniță (🌉 Azi la grădiniță), drumul ia jocurile temei săptămânii: pe buton apare desenul temei, iar pașii pe temă au un cerc galben.',
       'Nu există serii de zile, puncte sau „ai pierdut”: o zi lipsă nu schimbă nimic. Minutele zilei se numără ca de obicei; când se termină, pasul început se încheie, apoi Kooli își ia la revedere.',
       'Dacă joaca liberă e oprită în setări, copilul are doar drumul zilei.',
+      'La „Joaca liberă” puteți alege și **După drumul zilei**: căsuțele se văd estompate, cu 🔒, până când copilul termină ▶ drumul zilei; apoi rămân deschise toată ziua. O atingere pe o căsuță încuiată face butonul ▶ să sară, ca să știe pe unde începe. Minutele pe zi rămân aceleași.',
     ],
   },
   {
@@ -273,7 +274,7 @@ export default [
       'Pe ecranul copilului apare butonul **🎈 Joacă liberă**: cu lacăt și „Mai ai o lecție și se deschide!” până termină lecțiile, apoi cu minutele rămase azi.',
     ],
     note: [
-      'Cât e pornită, jocurile bifate apar doar pe tabla „🎈 Joacă liberă”, iar cele nebifate nu apar deloc. Lecțiile, poveștile, „Hai la joacă” cu întrebări, jocurile clasei și atelierul de pictură rămân mereu deschise și nu se scad din minutele de joacă.',
+      'Cât e pornită, jocurile bifate apar doar pe tabla „🎈 Joacă liberă”, iar cele nebifate nu apar deloc. Lecțiile, poveștile, „Hai la joacă” cu întrebări, jocurile clasei și atelierul de pictură rămân mereu deschise și nu se scad din minutele de joacă. Regula se verifică și pe server: un joc nebifat sau cu minutele terminate nu se deschide nici din alt loc al aplicației.',
       'Minutele se numără pe server, pe ziua din România: o reîncărcare a paginii sau alt telefon nu le iau de la capăt. A doua zi, joaca liberă se închide din nou până la lecții.',
       'Odată deschisă, joaca liberă rămâne deschisă toată ziua; se termină doar minutele. Copilul vede tot timpul cât mai are (🎈 pe ecranul jocului), iar la final apare „Gata joaca pe azi! Mâine iar.”, după un minut în care termină liniștit ce a început.',
       'Ora de culcare oprește oricum joaca. Dacă ați ales o limită la „⏱️ Timpul pe zi”, minutele de joacă liberă intră și ele în ea.',

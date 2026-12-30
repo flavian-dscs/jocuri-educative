@@ -782,7 +782,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   - **Acasă 3–6 ani, faza 0 (fără voce nouă)**: ecranul copilului (`public/js/mici/`): Kooli salută după ora zilei, 👂 repetă,
     🔒 ținut apăsat 3 secunde duce la PIN. ☀️ Soarele coboară cât se folosesc minutele (puls la 20 s pe `/mici/timp`); la final,
     activitatea începută se încheie, apoi „Gata! La revedere!” cu apus (titlul „Gata pe azi!” e pentru părinte). ▶ Drumul zilei
-    (o carte de ascultat → 3 întrebări → „Ce animal este?” → o pictură) și, cu joaca liberă, căsuțele 📖 Povești (cele 12 cărți de
+    (o carte de ascultat → 3 întrebări → „Ce animal este?” → o pictură) și, cu joaca liberă (mereu deschisă, după drumul zilei cu 🔒 până atunci, sau oprită), căsuțele 📖 Povești (cele 12 cărți de
     ascultat de la CP, citite de Kooli), 🧩 Gândesc (mai mare/mic, fructe și legume, culori, chipuri, forme, ce urmează, intrusul),
     🔢 Numărăm (atinge și numără, alege cifra), 🐾 Animale (Muzeul cel mic: animale și dinozauri cu poza și sunetul lor, plus
     „Ce animal este?” după sunet), 🎨 Colorăm (planșele cu cel mult 8 zone, pensula cuminte, 8 culori care își spun numele; picturile

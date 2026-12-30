@@ -587,6 +587,16 @@ router.post('/copii/:id/timp-bonus', (req, res) => res.json(TB.porneste(copilul(
 // ---------- 🎈 Joacă liberă (pusă de părinte): tabla copilului, deschiderea unui joc, minutele numărate aici ----------
 router.get('/copii/:id/joaca-libera', (req, res) => res.json(JL.stare(copilul(req))));
 router.post('/copii/:id/joaca-libera/start', (req, res) => res.json(JL.porneste(copilul(req), String(req.body?.joc || ''))));
+// Poarta pe server: cât e pornită joaca liberă, jocurile ei se deschid doar când tabla e deschisă și jocul e bifat de părinte
+// (aplicația le ascunde oricum; așa nici o adresă scrisă de mână nu le ocolește). Doar intrarea în joc: ce se joacă deja nu
+// se taie la mijloc (minutele se opresc din puls, iar ecranul „Gata joaca pe azi!” îl închide).
+for (const [seg, joc] of [['lume', 'lume'], ['oras', 'oras'], ['culori', 'culori'], ['piese', 'piese'], ['cartile', 'cartile'], ['scoala-jocuri', 'scoala-jocuri'], ['sah', 'sah'], ['gradina', 'gradina'], ['trasee-mele', 'traseu-meu']]) {
+  router.get(`/copii/:id/${seg}`, (req, res, next) => {
+    const s = copilul(req);
+    if (JL.setari(s.id).activ) JL.porneste(s, joc); // 403 / 429 cu mesajul pentru copil, dacă nu e deschis acum
+    next();
+  });
+}
 const ultimPulsJL = new Map();
 router.post('/copii/:id/joaca-libera/timp', (req, res) => {
   const s = copilul(req);

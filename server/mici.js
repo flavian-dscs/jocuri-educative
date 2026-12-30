@@ -13,7 +13,7 @@ const Produse = require('./produse');
 db.exec(`CREATE TABLE IF NOT EXISTS mici_setari (
   student_id   INTEGER PRIMARY KEY,
   minute       INTEGER,               -- NULL = implicit (15 gratuit, 20 cu Premium)
-  joaca_libera INTEGER NOT NULL DEFAULT 1,
+  joaca_libera INTEGER NOT NULL DEFAULT 1, -- 0 = oprită, 1 = mereu deschisă, 2 = după drumul zilei
   noapte       INTEGER NOT NULL DEFAULT 1,
   updated_at   TEXT NOT NULL DEFAULT (datetime('now'))
 )`);
@@ -27,10 +27,14 @@ db.exec(`CREATE TABLE IF NOT EXISTS mici_noapte (
 const MINUTE_GRATUIT = [5, 10, 15];
 const MINUTE_PREMIUM = [5, 10, 15, 20];
 const IMPLICIT = { gratuit: 15, premium: 20 };
+// 🎈 joaca liberă (căsuțele): oprită, mereu deschisă (implicit) sau deschisă după ▶ drumul zilei (cerut de Flavian, 30.12.2026).
+// La cei mici nu are minute separate: tot timpul zilei e deja scurt (15–20 de minute).
+const JOACA_MOD = ['oprita', 'mereu', 'dupa_drum'];
 
 function setari(studentId) {
   const r = one('SELECT minute, joaca_libera, noapte FROM mici_setari WHERE student_id = ?', studentId);
-  return { minute: r?.minute ?? null, joaca_libera: r ? !!r.joaca_libera : true, noapte: r ? !!r.noapte : true };
+  const mod = JOACA_MOD[r ? r.joaca_libera : 1] || 'mereu';
+  return { minute: r?.minute ?? null, joaca_libera: mod !== 'oprita', joaca_mod: mod, noapte: r ? !!r.noapte : true };
 }
 /** Minutele de azi: alegerea părintelui, dacă e permisă de plan; altfel cele implicite. */
 function minute(studentId, prem = F.premiumCopil(studentId)) {
@@ -99,11 +103,15 @@ function salveazaSetari(s, b = {}) {
     if (n != null && !prem && !MINUTE_GRATUIT.includes(n)) throw Object.assign(new Error('20 de minute pe zi sunt în Premium.'), { status: 403 });
     v.minute = n;
   }
-  if ('joaca_libera' in b) v.joaca_libera = !!b.joaca_libera;
+  let mod = JOACA_MOD.indexOf(v.joaca_mod);
+  if ('joaca_mod' in b) {
+    mod = JOACA_MOD.indexOf(String(b.joaca_mod));
+    if (mod < 0) throw Object.assign(new Error('Alegeți: oprită, mereu deschisă sau după drumul zilei.'), { status: 400 });
+  } else if ('joaca_libera' in b) mod = b.joaca_libera ? 1 : 0;
   if ('noapte' in b) v.noapte = !!b.noapte;
   run(`INSERT INTO mici_setari (student_id, minute, joaca_libera, noapte, updated_at) VALUES (?, ?, ?, ?, datetime('now'))
        ON CONFLICT (student_id) DO UPDATE SET minute = excluded.minute, joaca_libera = excluded.joaca_libera, noapte = excluded.noapte, updated_at = excluded.updated_at`,
-  s.id, v.minute, v.joaca_libera ? 1 : 0, v.noapte ? 1 : 0);
+  s.id, v.minute, mod, v.noapte ? 1 : 0);
   if ('varsta' in b) {
     const n = Number(b.varsta);
     if (!Produse.VARSTE.includes(n)) throw Object.assign(new Error('Vârsta este între 3 și 6 ani.'), { status: 400 });
