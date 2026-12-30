@@ -1,0 +1,141 @@
+{
+ "id": "tinutul-mesterilor",
+ "titlu": "Ținutul Meșterilor",
+ "icon": "🏝️",
+ "insula": "campia",
+ "nume_insula": "Câmpia",
+ "varsta": "6–11 ani",
+ "start": {
+  "x": 14.5,
+  "y": 10,
+  "z": 34.5,
+  "yaw": -1.5708
+ },
+ "personaje": {
+  "kooli": {
+   "nume": "Kooli",
+   "mascota": "kooli",
+   "poz": [
+    16.5,
+    10,
+    35.5
+   ],
+   "comportament": "urmeaza"
+  },
+  "ursi": {
+   "nume": "Ursi",
+   "mascota": "ursi",
+   "poz": [
+    33.5,
+    10,
+    36.5
+   ],
+   "comportament": "plimba"
+  },
+  "labo": {
+   "nume": "Labo",
+   "mascota": "labo",
+   "poz": [
+    34.5,
+    10,
+    43.5
+   ],
+   "comportament": "plimba"
+  },
+  "frunzi": {
+   "nume": "Frunzi",
+   "mascota": "frunzi",
+   "poz": [
+    20.5,
+    10,
+    46.5
+   ],
+   "comportament": "plimba"
+  },
+  "globi": {
+   "nume": "Globi",
+   "mascota": "globi",
+   "poz": [
+    18.5,
+    10,
+    32.5
+   ],
+   "comportament": "plimba"
+  }
+ },
+ "locuri": {
+  "malul": {
+   "nume": "malul pârâului",
+   "poz": [
+    35.5,
+    10,
+    34.5
+   ]
+  },
+  "padure": {
+   "nume": "pădurea",
+   "poz": [
+    10.5,
+    10,
+    47.5
+   ]
+  },
+  "campul": {
+   "nume": "câmpul cu grâu",
+   "poz": [
+    50.5,
+    10,
+    32.5
+   ]
+  },
+  "pajistea": {
+   "nume": "pajiștea cu flori",
+   "poz": [
+    24.5,
+    10,
+    44.5
+   ]
+  },
+  "far": {
+   "nume": "farul",
+   "poz": [
+    26.5,
+    10,
+    10.5
+   ]
+  },
+  "cuprul": {
+   "nume": "pietrele cu cupru",
+   "poz": [
+    29.5,
+    10,
+    12.5
+   ]
+  },
+  "sat": {
+   "nume": "satul",
+   "poz": [
+    18.5,
+    10,
+    35.5
+   ]
+  }
+ },
+ "cufar": {
+  "poz": [
+   21.5,
+   10,
+   38.5
+  ]
+ },
+ "intro": {
+  "scop": "Locuitorii Câmpiei au nevoie de un meșter: un pod, o moară, o grădină și lampa farului. Tu ești meșterul!",
+  "miscare": [
+   "Pe telefon: joystick-ul din stânga te mișcă, iar cu degetul pe dreapta te uiți în jur.",
+   "Butoanele mari din dreapta: ✋ iei sau vorbești, 🧱 pui, ⤒ sari.",
+   "Pe calculator: W A S D sau săgețile, Space sare, E iei sau vorbești, F pune."
+  ],
+  "inveti": "Măsori cu cuburi, socotești marginea unui pătrat, găsești oglinda, afli cum învârte apa o roată, te orientezi cu busola și faci un circuit cu bec.",
+  "poveste": "Kooli te-a adus pe insula Câmpia. Ursi, Labo, Frunzi și Globi locuiesc aici. Fiecare are o problemă pe care o rezolvi construind, nu luptând."
+ }
+}

@@ -141,6 +141,7 @@ function createApp() {
   app.use('/api', statR.pub);
   app.use('/api/platform', statR.admin);
   app.use('/api/familie', require('./routes/familie').router); // aplicația pentru familii (cont de părinte)
+  app.use('/api/familie', require('./routes/tinutul')); // 🏝️ Ținutul Meșterilor (comutatorul `tinutul`, oprit implicit)
   app.use('/api/gradinita', require('./routes/gradinita')); // 🧸 portalul grădiniței (produs separat de școală)
   app.use('/api/after-school', require('./routes/gradinita').faRuter('after_school')); // 🎒 after-school (același nucleu, alt produs)
   app.use('/api/demo', require('./routes/demo')); // școala demo pentru prezentări (doar administratorul platformei)
