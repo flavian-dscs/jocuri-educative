@@ -3,6 +3,8 @@
 //  - acasa_mici: „Acasă 3–6 ani”, interfața copiilor mici din aplicația familiei (pagina /mici)
 //  - gradinita:  portalul grădiniței, pentru director și educatoare (pagina /gradinita)
 //  - after_school: portalul after-school-ului, pentru administrator și animatori (pagina /after-school)
+//  - desene: „📺 Desene cu Kooli” (🎭 Teatrul lui Kooli, docs/teatru.md), în aplicația de acasă (6–10) și în /mici (3–6);
+//    oprit implicit; în dezvoltare (nu pe Render, nu cu SEED_DEMO=0) îl văd conturile demo, ca să se poată testa
 // Comutatoarele: variabila de pe Render (ACASA_MICI / GRADINITA = da sau nu) are întâietate; apoi comutatorul din
 // platformă (tabela setari); altfel sunt OPRITE (pe live rămân oprite până la lansarea lor).
 const { db, one, run } = require('./db');
@@ -11,6 +13,7 @@ const PRODUSE = {
   acasa_mici: { env: 'ACASA_MICI', nume: 'Acasă 3–6 ani (aplicația familiei)' },
   gradinita: { env: 'GRADINITA', nume: 'Grădinița (director și educatoare)' },
   after_school: { env: 'AFTER_SCHOOL', nume: 'After-school (administrator și animatori)' },
+  desene: { env: 'DESENE', nume: 'Desene cu Kooli (🎭 Teatrul lui Kooli, acasă și la 3–6 ani)' },
 };
 db.exec('CREATE TABLE IF NOT EXISTS setari (cheie TEXT PRIMARY KEY, valoare TEXT NOT NULL)');
 
@@ -30,8 +33,15 @@ function seteaza(produs, da) {
 // 🚀 Lansarea pe live (Flavian, 30.12.2026: „Pune pe live”): pe Render, o singură dată, cele trei produse pornesc.
 // Rămâne semnul `lansare_produse_v141`, așa că un produs oprit apoi din platformă rămâne oprit. Testele (fără RENDER) nu sunt atinse.
 if (process.env.RENDER && !one('SELECT 1 FROM setari WHERE cheie = ?', 'lansare_produse_v141')) {
-  for (const k of Object.keys(PRODUSE)) seteaza(k, true);
+  for (const k of ['acasa_mici', 'gradinita', 'after_school']) if (PRODUSE[k]) seteaza(k, true); // nu și produsele venite după (desene)
   run('INSERT INTO setari (cheie, valoare) VALUES (?, ?)', 'lansare_produse_v141', new Date().toISOString());
+}
+/** 📺 Desene cu Kooli pentru acest părinte: comutatorul pornit, sau un cont demo (și pe live, ca să le poată testa
+ *  Flavian: „tot ce dezvoltăm apare pe live, ca să putem testa”; familiile adevărate nu le văd). DESENE=nu oprește tot. */
+function deseneDeschise(parinte) {
+  if (pornit('desene')) return true;
+  if (process.env.DESENE === 'nu') return false;
+  return require('./demo-scoala').eDemo(parinte?.email);
 }
 const stare = () => Object.entries(PRODUSE).map(([cheie, p]) => ({ cheie, nume: p.nume, variabila: p.env, pornit: pornit(cheie), comutator: deUnde(cheie) }));
 
@@ -40,4 +50,4 @@ const stare = () => Object.entries(PRODUSE).map(([cheie, p]) => ({ cheie, nume: 
 const VARSTE = [3, 4, 5, 6];
 const esteMic = (s) => s?.nivel === 'gradinita';
 
-module.exports = { PRODUSE, pornit, seteaza, stare, VARSTE, esteMic };
+module.exports = { PRODUSE, pornit, seteaza, stare, deseneDeschise, VARSTE, esteMic };

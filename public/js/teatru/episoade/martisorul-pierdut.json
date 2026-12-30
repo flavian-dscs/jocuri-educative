@@ -1,0 +1,514 @@
+{
+  "id": "martisorul-pierdut",
+  "titlu": "Mărțișorul pierdut",
+  "serie": "Kooli Fulger",
+  "nr": 15,
+  "varsta": [6, 8],
+  "ideea": "Refacem întâmplările în ordine ca să găsim ce am pierdut; mărțișorul e un semn al primăverii pe care îl dăruim oamenilor dragi; spunem adevărul, chiar când ne e greu.",
+  "personaje": ["ana", "matei", "kooli", "zum", "banu", "ursi", "bufi"],
+  "costume": { "kooli": "erou" },
+  "nota": "Cadrul 22: Sclipi nu are încă voce, așa că replica o spune Bufi, iar Sclipi nu apare (cum scrie în scenariu).",
+  "cartonas": [
+    "Ce ai făcut azi întâi, apoi, la sfârșit?",
+    "Cui ai da un mărțișor și de ce?",
+    "Faceți acasă un mărțișor din ață albă și roșie."
+  ],
+  "joaca": "faceți împreună un mărțișor din ață albă și roșie și hotărâți cui îl dați.",
+  "scene": [
+    {
+      "id": "c01", "cadru": 1, "capitol": "Genericul", "loc": "poienita-zori", "min": 12,
+      "camera": { "la": "larg" },
+      "actori": [
+        { "p": "kooli", "x": 30, "y": 86, "emotie": "fericit" },
+        { "p": "zum", "x": 38, "y": 52, "emotie": "fericit" }
+      ],
+      "recuzita": [
+        { "r": "felinar", "id": "f1", "x": 45, "y": 87, "stare": "stins" },
+        { "r": "felinar", "id": "f2", "x": 60, "y": 87, "stare": "stins" },
+        { "r": "felinar", "id": "f3", "x": 75, "y": 87, "stare": "stins" }
+      ],
+      "pasi": [
+        { "cor": "Se-aprinde-o lumină, e Kooli, e Kooli! / Cu Zum, zbâr-zum, prin Orașul Isteț!", "muzica": "generic", "dur": 12, "fa": [
+          { "p": "kooli", "mergi": [40, 86], "la": 0.6, "dur": 1.6 },
+          { "p": "kooli", "gest": "arata", "la": 2.2 },
+          { "r": "f1", "stare": "aprins", "la": 2.6, "dur": 0.8, "sunet": "nota" },
+          { "p": "kooli", "gest": "jos", "la": 3.0 },
+          { "p": "kooli", "mergi": [55, 86], "la": 3.4, "dur": 1.6 },
+          { "p": "kooli", "gest": "arata", "la": 5.0 },
+          { "r": "f2", "stare": "aprins", "la": 5.4, "dur": 0.8, "sunet": "nota" },
+          { "p": "kooli", "gest": "jos", "la": 5.8 },
+          { "p": "kooli", "mergi": [70, 86], "la": 6.2, "dur": 1.6 },
+          { "p": "kooli", "gest": "arata", "la": 7.8 },
+          { "r": "f3", "stare": "aprins", "la": 8.2, "dur": 0.8, "sunet": "nota" },
+          { "p": "kooli", "gest": "salut", "la": 8.8 },
+          { "p": "zum", "mergi": [50, 40], "zbor": true, "la": 0.3, "dur": 2 },
+          { "p": "zum", "mergi": [66, 50], "zbor": true, "la": 2.6, "dur": 2 },
+          { "p": "zum", "mergi": [80, 38], "zbor": true, "la": 5, "dur": 2 },
+          { "p": "zum", "mergi": [76, 56], "zbor": true, "la": 7.4, "dur": 2 },
+          { "p": "zum", "misca": "tumba", "la": 9.6, "dur": 1 }
+        ] }
+      ]
+    },
+    {
+      "id": "c02", "cadru": 2, "capitol": "Mărțișoarele", "loc": "bucatarie", "min": 11,
+      "camera": { "de": "larg", "la": "mediu", "pe": [50, 64], "dur": 4 },
+      "actori": [
+        { "p": "ana", "x": 30, "y": 90, "emotie": "fericit", "gest": "tine", "privire": "jos" },
+        { "p": "kooli", "x": 73, "y": 89, "emotie": "fericit", "gest": "tine" }
+      ],
+      "recuzita": [
+        { "r": "ghem", "x": 70, "y": 82, "fata": true },
+        { "r": "masa", "x": 50, "y": 95, "fata": true },
+        { "r": "martisor", "x": 40, "y": 78, "fata": true },
+        { "r": "martisor", "x": 45, "y": 78, "fata": true },
+        { "r": "martisor", "x": 50, "y": 78, "fata": true },
+        { "r": "martisor", "x": 55, "y": 78, "fata": true },
+        { "r": "martisor", "id": "m5", "x": 35, "y": 73, "fata": true }
+      ],
+      "pasi": [
+        { "pauza": 2.4 },
+        { "cine": "ana", "text": "Încă unul și sunt cinci! Pentru mama, bunica, Bufi, Ursi și Zum.", "emotie": "fericit", "privire": "kooli", "gest": "numara" }
+      ]
+    },
+    {
+      "id": "c03", "cadru": 3, "loc": "bucatarie", "min": 7,
+      "camera": { "la": "mediu", "pe": [50, 64] },
+      "actori": [
+        { "p": "ana", "x": 30, "y": 90, "emotie": "fericit", "gest": "tine" },
+        { "p": "kooli", "x": 73, "y": 89, "emotie": "fericit" }
+      ],
+      "recuzita": [
+        { "r": "masa", "x": 50, "y": 95, "fata": true },
+        { "r": "martisor", "x": 40, "y": 78, "fata": true },
+        { "r": "martisor", "x": 45, "y": 78, "fata": true },
+        { "r": "martisor", "x": 50, "y": 78, "fata": true },
+        { "r": "martisor", "x": 55, "y": 78, "fata": true },
+        { "r": "martisor", "id": "m5", "x": 35, "y": 73, "fata": true },
+        { "r": "punct", "id": "p1", "x": 40, "y": 64, "stare": "stins" },
+        { "r": "punct", "id": "p2", "x": 45, "y": 64, "stare": "stins" },
+        { "r": "punct", "id": "p3", "x": 50, "y": 64, "stare": "stins" },
+        { "r": "punct", "id": "p4", "x": 55, "y": 64, "stare": "stins" },
+        { "r": "punct", "id": "p5", "x": 60, "y": 64, "stare": "stins" }
+      ],
+      "pasi": [
+        { "dur": 1.6, "fa": [{ "r": "m5", "mergi": [60, 78], "dur": 1.2, "sunet": "clic" }, { "p": "ana", "gest": "arata", "la": 0.2 }, { "p": "ana", "gest": "numara", "la": 1.4 }] },
+        { "cine": "kooli", "text": "Unu, doi, trei, patru, cinci!", "emotie": "fericit", "gest": "arata", "fa": [
+          { "r": "p1", "stare": "aprins", "la": 0.12, "dur": 0.2, "sunet": "nota" },
+          { "r": "p2", "stare": "aprins", "la": 0.62, "dur": 0.2, "sunet": "nota" },
+          { "r": "p3", "stare": "aprins", "la": 1.12, "dur": 0.2, "sunet": "nota" },
+          { "r": "p4", "stare": "aprins", "la": 1.72, "dur": 0.2, "sunet": "nota" },
+          { "r": "p5", "stare": "aprins", "la": 2.32, "dur": 0.2, "sunet": "nota" }
+        ] }
+      ]
+    },
+    {
+      "id": "c04", "cadru": 4, "loc": "bucatarie", "min": 9,
+      "camera": { "la": "mediu", "pe": [50, 64] },
+      "actori": [
+        { "p": "ana", "x": 30, "y": 90, "emotie": "fericit" },
+        { "p": "kooli", "x": 73, "y": 89, "emotie": "fericit" }
+      ],
+      "recuzita": [
+        { "r": "masa", "x": 50, "y": 95, "fata": true },
+        { "r": "martisor", "id": "a1", "x": 40, "y": 78, "fata": true },
+        { "r": "martisor", "id": "a2", "x": 45, "y": 78, "fata": true },
+        { "r": "martisor", "id": "a3", "x": 50, "y": 78, "fata": true },
+        { "r": "martisor", "id": "a4", "x": 55, "y": 78, "fata": true },
+        { "r": "martisor", "id": "a5", "x": 60, "y": 78, "fata": true }
+      ],
+      "pasi": [
+        { "dur": 2.2, "fa": [
+          { "p": "ana", "gest": "tine", "la": 0.2 },
+          { "r": "a5", "mergi": [33, 76], "la": 0.2, "dur": 0.5 }, { "r": "a5", "apare": false, "la": 0.75 },
+          { "r": "a4", "mergi": [33, 76], "la": 0.5, "dur": 0.5 }, { "r": "a4", "apare": false, "la": 1.05 },
+          { "r": "a3", "mergi": [33, 76], "la": 0.8, "dur": 0.5 }, { "r": "a3", "apare": false, "la": 1.35 },
+          { "r": "a2", "mergi": [33, 76], "la": 1.1, "dur": 0.5 }, { "r": "a2", "apare": false, "la": 1.65 },
+          { "r": "a1", "mergi": [33, 76], "la": 1.4, "dur": 0.5 }, { "r": "a1", "apare": false, "la": 1.95 },
+          { "p": "ana", "gest": "jos", "la": 2 }
+        ] },
+        { "cine": "ana", "text": "Hai! Întâi mergem la bibliotecă, la Bufi.", "emotie": "fericit", "gest": "arata", "privire": "kooli", "fa": [{ "p": "kooli", "misca": "sari", "la": 2.2, "dur": 0.7 }] }
+      ]
+    },
+    {
+      "id": "c05", "cadru": 5, "capitol": "Drumul", "loc": "biblioteca", "min": 10,
+      "camera": { "la": "mediu", "pe": [50, 62] },
+      "actori": [
+        { "p": "ana", "x": 38, "y": 92, "emotie": "fericit", "gest": "tine" },
+        { "p": "kooli", "x": 27, "y": 91, "emotie": "fericit" },
+        { "p": "bufi", "x": 62, "y": 90, "emotie": "curios", "gest": "tine", "privire": "jos" }
+      ],
+      "recuzita": [{ "r": "carte", "x": 70, "y": 75 }],
+      "pasi": [
+        { "dur": 2.6, "fa": [
+          { "p": "bufi", "privire": "ana", "emotie": "fericit", "la": 0.4 },
+          { "p": "ana", "mergi": [48, 92], "la": 0.3, "dur": 1.2 },
+          { "p": "ana", "gest": "arata", "la": 1.5 },
+          { "p": "bufi", "poarta": "martisor", "la": 1.9, "sunet": "clic" },
+          { "p": "ana", "gest": "jos", "la": 2.3 }
+        ] },
+        { "cine": "bufi", "text": "Mulțumesc, Ana! Un mărțișor înseamnă că vine primăvara.", "emotie": "fericit", "gest": "palma" }
+      ]
+    },
+    {
+      "id": "c06", "cadru": 6, "loc": "casa-ursi", "min": 10,
+      "camera": { "la": "mediu", "pe": [52, 60] },
+      "actori": [
+        { "p": "kooli", "x": 27, "y": 91, "emotie": "fericit" },
+        { "p": "ana", "x": 40, "y": 92, "emotie": "fericit" },
+        { "p": "ursi", "x": 64, "y": 92, "emotie": "fericit", "gest": "tine" }
+      ],
+      "recuzita": [{ "r": "tava", "id": "tava", "x": 64, "y": 76, "fata": true }],
+      "pasi": [
+        { "dur": 2.4, "fa": [
+          { "p": "ana", "gest": "arata", "la": 0.3 },
+          { "p": "ursi", "poarta": "martisor", "la": 1.4, "sunet": "clic" },
+          { "p": "ana", "gest": "jos", "la": 1.8 },
+          { "p": "kooli", "misca": "apleaca", "emotie": "curios", "la": 0.6, "dur": 2 }
+        ] },
+        { "cine": "ursi", "text": "Frumos! Îl port lângă inimă, ca să-mi aducă o primăvară bună.", "emotie": "fericit", "fa": [{ "p": "kooli", "misca": "apleaca", "la": 1.2, "dur": 2.4 }] }
+      ]
+    },
+    {
+      "id": "c07", "cadru": 7, "loc": "parc", "min": 9,
+      "camera": { "la": "larg" },
+      "actori": [
+        { "p": "matei", "x": 20, "y": 74, "emotie": "fericit", "gest": "sus" },
+        { "p": "zum", "x": 26, "y": 52, "emotie": "fericit" },
+        { "p": "kooli", "x": 40, "y": 92, "emotie": "fericit" },
+        { "p": "ana", "x": 54, "y": 90, "emotie": "fericit" }
+      ],
+      "recuzita": [
+        { "r": "ghiocel", "x": 63, "y": 82, "stare": "inchis" },
+        { "r": "martisor", "id": "cazut", "x": 56, "y": 80, "ascuns": true, "ghiocel": true }
+      ],
+      "pasi": [
+        { "dur": 4.6, "muzica": "blanda", "fa": [
+          { "p": "matei", "mergi": [24, 92], "la": 0.2, "dur": 1.4 },
+          { "p": "zum", "mergi": [34, 46], "zbor": true, "la": 0.2, "dur": 1.6 },
+          { "p": "zum", "mergi": [22, 60], "zbor": true, "la": 1.9, "dur": 1.6 },
+          { "p": "ana", "misca": "apleaca", "la": 1, "dur": 3 },
+          { "r": "cazut", "apare": true, "la": 2.2 },
+          { "r": "cazut", "mergi": [58, 91], "la": 2.2, "dur": 0.7 }
+        ] },
+        { "cine": "matei", "text": "Ana! Vino să ne dăm!", "emotie": "fericit", "gest": "salut", "privire": "ana", "fa": [{ "p": "ana", "gest": "salut", "la": 0.6 }] }
+      ]
+    },
+    {
+      "id": "c08", "cadru": 8, "loc": "piata", "min": 8,
+      "camera": { "la": "larg" },
+      "actori": [
+        { "p": "kooli", "x": 14, "y": 92, "emotie": "fericit" },
+        { "p": "ana", "x": 27, "y": 93, "emotie": "fericit" },
+        { "p": "banu", "x": 50, "y": 83, "emotie": "fericit", "gest": "palma" },
+        { "p": "matei", "x": 74, "y": 93, "emotie": "fericit" },
+        { "p": "zum", "x": 84, "y": 60, "emotie": "fericit" }
+      ],
+      "recuzita": [
+        { "r": "tejghea", "x": 50, "y": 95, "fata": true },
+        { "r": "martisor", "id": "t1", "x": 46, "y": 75, "fata": true, "ascuns": true },
+        { "r": "martisor", "id": "t2", "x": 54, "y": 75, "fata": true, "ascuns": true }
+      ],
+      "pasi": [
+        { "dur": 2, "fa": [
+          { "p": "ana", "gest": "arata", "la": 0.3 },
+          { "r": "t1", "apare": true, "la": 0.8, "sunet": "clic" },
+          { "r": "t2", "apare": true, "la": 1.4, "sunet": "clic" },
+          { "p": "ana", "gest": "jos", "la": 1.8 }
+        ] },
+        { "cine": "banu", "text": "Bună dimineața! Câte mărțișoare ai făcut?", "emotie": "fericit", "privire": "ana", "fa": [{ "p": "ana", "privire": "jos", "la": 1.6 }] }
+      ]
+    },
+    {
+      "id": "c09", "cadru": 9, "capitol": "Problema", "loc": "piata", "min": 12,
+      "camera": { "de": "larg", "la": "mediu", "pe": [42, 66], "dur": 2 },
+      "actori": [
+        { "p": "kooli", "x": 14, "y": 92, "emotie": "curios" },
+        { "p": "ana", "x": 27, "y": 93, "emotie": "ganditor", "privire": "jos" },
+        { "p": "banu", "x": 50, "y": 83, "emotie": "fericit" }
+      ],
+      "recuzita": [
+        { "r": "tejghea", "x": 50, "y": 95, "fata": true },
+        { "r": "martisor", "x": 46, "y": 75, "fata": true },
+        { "r": "martisor", "x": 54, "y": 75, "fata": true }
+      ],
+      "pasi": [
+        { "pauza": 1.2 },
+        { "cine": "ana", "text": "Am făcut cinci. Am dat două. Trebuia să mai am trei. Am doar două! Lipsește unul!", "emotie": "ganditor", "gest": "numara", "fa": [
+          { "p": "ana", "emotie": "mirat", "la": 4.6 },
+          { "p": "banu", "emotie": "mirat", "la": 5 },
+          { "p": "kooli", "misca": "apleaca", "la": 4, "dur": 2.4 }
+        ] }
+      ]
+    },
+    {
+      "id": "c10", "cadru": 10, "loc": "piata", "min": 10,
+      "camera": { "la": "aproape", "pe": "kooli" },
+      "actori": [{ "p": "kooli", "x": 14, "y": 92, "emotie": "ganditor", "gest": "barbie" }],
+      "pasi": [
+        { "pauza": 0.8 },
+        { "cine": "kooli", "text": "Cinci minus două fac trei. Dar avem două. Hai să aflăm unde l-ai pierdut!", "emotie": "ganditor", "fa": [{ "p": "kooli", "emotie": "curios", "gest": "sus", "la": 4 }] }
+      ]
+    },
+    {
+      "id": "c11", "cadru": 11, "loc": "piata", "min": 11,
+      "camera": { "la": "mediu", "pe": [50, 62] },
+      "actori": [
+        { "p": "ana", "x": 27, "y": 93, "emotie": "trist" },
+        { "p": "banu", "x": 50, "y": 83, "emotie": "ganditor", "gest": "tine" },
+        { "p": "matei", "x": 74, "y": 93, "emotie": "curios" }
+      ],
+      "recuzita": [
+        { "r": "tejghea", "x": 50, "y": 95, "fata": true },
+        { "r": "moneda", "id": "moneda", "x": 41, "y": 75, "fata": true }
+      ],
+      "pasi": [
+        { "dur": 2.2, "fa": [{ "r": "moneda", "mergi": [58, 75], "la": 0.2, "dur": 1.8, "sunet": "clic" }] },
+        { "cine": "banu", "text": "Când pierd o monedă, refac drumul în ordine. Unde ai fost întâi?", "emotie": "fericit", "gest": "palma", "privire": "ana" }
+      ]
+    },
+    {
+      "id": "c12", "cadru": 12, "capitol": "Pas cu pas", "loc": "piata", "min": 16,
+      "camera": { "la": "larg" },
+      "actori": [{ "p": "kooli", "x": 12, "y": 93, "emotie": "curios" }],
+      "recuzita": [{ "r": "poze", "id": "poze", "x": 54, "y": 36, "stare": "amestecat", "ascuns": true, "fata": true }],
+      "pasi": [
+        { "dur": 0.8, "fa": [{ "r": "poze", "apare": true, "la": 0.2, "sunet": "clic" }] },
+        { "cine": "kooli", "text": "Ne ajuți? Unde a fost Ana întâi? Apoi? Apoi?", "emotie": "curios", "privire": "camera", "gest": "palma", "asteapta": 4, "ordine": [
+          { "loc": "biblioteca", "amestec": 1, "eticheta": "Biblioteca" },
+          { "loc": "casa-ursi", "amestec": 3, "eticheta": "Casa lui Ursi" },
+          { "loc": "parc", "amestec": 2, "eticheta": "Parcul" },
+          { "loc": "piata", "amestec": 0, "eticheta": "Piața" }
+        ] },
+        { "dur": 3.4, "fa": [{ "r": "poze", "stare": "ordonat", "dur": 3, "sunet": "clic" }, { "p": "kooli", "emotie": "fericit", "la": 2.6 }] }
+      ]
+    },
+    {
+      "id": "c13", "cadru": 13, "loc": "piata", "min": 9,
+      "camera": { "la": "aproape", "pe": "ana" },
+      "actori": [{ "p": "ana", "x": 27, "y": 93, "emotie": "mirat" }],
+      "pasi": [
+        { "pauza": 0.6, "fa": [{ "p": "ana", "emotie": "fericit", "misca": "sclipeste", "la": 0.2, "dur": 1.4 }] },
+        { "cine": "ana", "text": "Biblioteca, Ursi, parcul, piața! În parc mi-am legat șiretul!", "emotie": "fericit", "gest": "sus" }
+      ]
+    },
+    {
+      "id": "c14", "cadru": 14, "capitol": "Căutarea", "loc": "parc", "min": 10,
+      "camera": { "la": "larg" },
+      "actori": [
+        { "p": "matei", "x": 44, "y": 92, "emotie": "fericit", "ascuns": true },
+        { "p": "kooli", "x": 54, "y": 92, "emotie": "fericit", "ascuns": true },
+        { "p": "ana", "x": 68, "y": 92, "emotie": "fericit", "ascuns": true },
+        { "p": "zum", "x": 76, "y": 56, "emotie": "fericit", "ascuns": true }
+      ],
+      "recuzita": [{ "r": "ghiocel", "x": 63, "y": 82, "stare": "inchis" }],
+      "pasi": [
+        { "muzica": "cautare", "dur": 10, "fa": [
+          { "p": "ana", "intra": "stanga", "la": 0.6, "dur": 3.2 },
+          { "p": "kooli", "intra": "stanga", "la": 1.2, "dur": 3.2 },
+          { "p": "matei", "intra": "stanga", "la": 1.8, "dur": 3.2 },
+          { "p": "zum", "intra": "stanga", "zbor": true, "la": 0.2, "dur": 3 },
+          { "p": "zum", "iese": "dreapta", "zbor": true, "la": 5.4, "dur": 2.2 },
+          { "p": "ana", "emotie": "curios", "la": 5 },
+          { "p": "kooli", "emotie": "curios", "la": 5.2 },
+          { "p": "matei", "emotie": "curios", "la": 5.4 }
+        ] }
+      ]
+    },
+    {
+      "id": "c15", "cadru": 15, "loc": "parc", "min": 8,
+      "camera": { "la": "mediu", "pe": [52, 66] },
+      "actori": [
+        { "p": "matei", "x": 44, "y": 92, "emotie": "curios" },
+        { "p": "kooli", "x": 54, "y": 92, "emotie": "curios" },
+        { "p": "ana", "x": 68, "y": 92, "emotie": "curios", "privire": "jos" }
+      ],
+      "recuzita": [
+        { "r": "ghiocel", "x": 63, "y": 82, "stare": "inchis" },
+        { "r": "manusa", "x": 48, "y": 79 }
+      ],
+      "pasi": [
+        { "dur": 2.6, "fa": [
+          { "p": "matei", "misca": "apleaca", "privire": "jos", "dur": 2.4 },
+          { "p": "kooli", "mergi": [54, 67], "la": 0.3, "dur": 1.2 },
+          { "p": "ana", "misca": "apleaca", "la": 0.6, "dur": 2 }
+        ] },
+        { "cine": "matei", "text": "Sub bancă nu e. E doar o mănușă.", "emotie": "trist", "fa": [{ "p": "kooli", "privire": "jos", "la": 0.2 }] }
+      ]
+    },
+    {
+      "id": "c16", "cadru": 16, "loc": "parc", "min": 6,
+      "camera": { "la": "mediu", "pe": [52, 60] },
+      "actori": [
+        { "p": "matei", "x": 44, "y": 92, "emotie": "trist" },
+        { "p": "kooli", "x": 54, "y": 67, "emotie": "ganditor", "privire": "jos" },
+        { "p": "ana", "x": 68, "y": 92, "emotie": "curios", "privire": "jos" }
+      ],
+      "recuzita": [{ "r": "ghiocel", "x": 63, "y": 82, "stare": "inchis" }],
+      "pasi": [
+        { "pauza": 0.6 },
+        { "cine": "kooli", "text": "Pe bancă nici atât. Doar zăpadă!", "emotie": "jenat", "gest": "palma" }
+      ]
+    },
+    {
+      "id": "c17", "cadru": 17, "loc": "parc", "min": 10,
+      "camera": { "la": "larg" },
+      "actori": [
+        { "p": "matei", "x": 44, "y": 92, "emotie": "trist" },
+        { "p": "kooli", "x": 54, "y": 67, "emotie": "ganditor" },
+        { "p": "ana", "x": 64, "y": 92, "emotie": "curios", "privire": "zum" },
+        { "p": "zum", "x": 76, "y": 45, "emotie": "jenat", "spate": true, "poarta": "martisor" }
+      ],
+      "recuzita": [{ "r": "ghiocel", "x": 61, "y": 82, "stare": "inchis" }],
+      "pasi": [
+        { "pauza": 2, "fa": [{ "p": "ana", "gest": "arata", "la": 0.6 }, { "p": "ana", "gest": "jos", "la": 1.8 }] },
+        { "cine": "ana", "text": "Zum? Ce ai la gât?", "emotie": "curios", "fa": [
+          { "p": "kooli", "privire": "zum", "la": 0.4 },
+          { "p": "matei", "privire": "zum", "la": 0.5 }
+        ] },
+        { "dur": 3, "fa": [{ "p": "zum", "spate": false, "emotie": "speriat", "la": 0.6 }] }
+      ]
+    },
+    {
+      "id": "c18", "cadru": 18, "capitol": "Adevărul", "loc": "parc", "min": 14,
+      "camera": { "la": "foarte-aproape", "pe": "zum" },
+      "actori": [{ "p": "zum", "x": 76, "y": 45, "emotie": "jenat", "gest": "tine", "poarta": "martisor", "privire": "jos" }],
+      "pasi": [
+        { "pauza": 1 },
+        { "cine": "zum", "text": "L-am găsit lângă bancă… Era atât de frumos… Am crezut că e al nimănui. Dar știam că e al tău. Iartă-mă, Ana.", "emotie": "jenat", "fa": [{ "p": "zum", "privire": "camera", "emotie": "trist", "la": 6.5 }] }
+      ]
+    },
+    {
+      "id": "c19", "cadru": 19, "loc": "parc", "min": 10,
+      "camera": { "la": "mediu", "pe": [66, 58] },
+      "actori": [
+        { "p": "kooli", "x": 54, "y": 67, "emotie": "fericit" },
+        { "p": "ana", "x": 64, "y": 92, "emotie": "fericit", "privire": "zum" },
+        { "p": "zum", "x": 72, "y": 52, "emotie": "trist", "poarta": "martisor" }
+      ],
+      "recuzita": [{ "r": "ghiocel", "x": 61, "y": 82, "stare": "inchis" }],
+      "pasi": [
+        { "pauza": 0.8, "fa": [{ "p": "ana", "misca": "apleaca", "dur": 2 }] },
+        { "cine": "ana", "text": "Mulțumesc că mi-ai spus adevărul. Și știi ceva? Al cincilea era pentru tine!", "emotie": "fericit", "gest": "palma", "fa": [
+          { "p": "zum", "emotie": "mirat", "la": 2.4 },
+          { "p": "zum", "emotie": "fericit", "misca": "sclipeste", "la": 4.4, "dur": 2 }
+        ] }
+      ]
+    },
+    {
+      "id": "c20", "cadru": 20, "loc": "parc", "min": 7,
+      "camera": { "la": "mediu", "pe": [62, 58] },
+      "actori": [
+        { "p": "matei", "x": 44, "y": 92, "emotie": "fericit" },
+        { "p": "kooli", "x": 54, "y": 67, "emotie": "fericit" },
+        { "p": "ana", "x": 64, "y": 92, "emotie": "fericit" },
+        { "p": "zum", "x": 72, "y": 52, "emotie": "fericit", "poarta": "martisor" }
+      ],
+      "recuzita": [{ "r": "ghiocel", "x": 61, "y": 82, "stare": "inchis" }],
+      "pasi": [
+        { "dur": 1.4, "fa": [{ "p": "zum", "misca": "tumba", "dur": 1 }, { "p": "zum", "misca": "sclipeste", "la": 0.8, "dur": 2 }] },
+        { "cine": "zum", "text": "Zbâr-zum! Primul meu mărțișor!", "emotie": "fericit", "gest": "sus", "fa": [
+          { "p": "ana", "misca": "rade", "la": 1, "dur": 2.4 },
+          { "p": "kooli", "misca": "rade", "la": 1.1, "dur": 2.4 },
+          { "p": "matei", "misca": "rade", "la": 1.2, "dur": 2.4 }
+        ] }
+      ]
+    },
+    {
+      "id": "c21", "cadru": 21, "capitol": "De ce alb și roșu", "loc": "parc", "min": 16,
+      "camera": { "la": "larg" },
+      "actori": [
+        { "p": "matei", "x": 34, "y": 92, "emotie": "fericit" },
+        { "p": "kooli", "x": 44, "y": 92, "emotie": "fericit" },
+        { "p": "bufi", "x": 57, "y": 66, "emotie": "fericit", "poarta": "martisor", "ascuns": true },
+        { "p": "ana", "x": 68, "y": 92, "emotie": "fericit" },
+        { "p": "zum", "x": 76, "y": 56, "emotie": "fericit", "poarta": "martisor" }
+      ],
+      "recuzita": [{ "r": "ghiocel", "x": 63, "y": 82, "stare": "inchis" }],
+      "pasi": [
+        { "dur": 3, "fa": [{ "p": "bufi", "intra": "sus", "zbor": true, "dur": 2.8 }] },
+        { "cine": "bufi", "text": "Știți de ce e alb și roșu? Albul e iarna care pleacă, roșul e primăvara care vine. Îl purtăm câteva zile, apoi îl agățăm într-un pom înflorit.", "emotie": "fericit", "gest": "palma", "fa": [
+          { "p": "matei", "misca": "apleaca", "la": 1, "dur": 3 },
+          { "p": "ana", "misca": "apleaca", "la": 1.2, "dur": 3 },
+          { "p": "bufi", "gest": "sus", "la": 5.5 },
+          { "p": "bufi", "gest": "palma", "la": 8 }
+        ] }
+      ]
+    },
+    {
+      "id": "c22", "cadru": 22, "loc": "parc", "min": 9,
+      "camera": { "la": "mediu", "pe": [60, 63] },
+      "actori": [{ "p": "bufi", "x": 57, "y": 66, "emotie": "curios", "poarta": "martisor", "privire": "jos" }],
+      "recuzita": [{ "r": "ghiocel", "id": "ghiocel", "x": 63, "y": 82, "stare": "inchis" }],
+      "pasi": [
+        { "dur": 2.4, "sunet": "sclipici", "fa": [{ "r": "ghiocel", "stare": "deschis", "dur": 2.4 }] },
+        { "cine": "bufi", "text": "Știai că ghiocelul înflorește chiar prin zăpadă?", "emotie": "fericit", "privire": "camera", "gest": "arata" }
+      ]
+    },
+    {
+      "id": "c23", "cadru": 23, "capitol": "Cântecelul", "loc": "parc", "min": 16,
+      "camera": { "la": "larg" },
+      "actori": [
+        { "p": "matei", "x": 34, "y": 92, "emotie": "fericit", "poarta": "martisor" },
+        { "p": "kooli", "x": 44, "y": 92, "emotie": "fericit" },
+        { "p": "bufi", "x": 57, "y": 66, "emotie": "fericit", "poarta": "martisor" },
+        { "p": "ana", "x": 68, "y": 92, "emotie": "fericit" },
+        { "p": "zum", "x": 76, "y": 56, "emotie": "fericit", "poarta": "martisor" }
+      ],
+      "recuzita": [
+        { "r": "ghiocel", "x": 63, "y": 82, "stare": "deschis" },
+        { "r": "sclipici", "x": 6, "y": 76 },
+        { "r": "sclipici", "x": 39, "y": 95 },
+        { "r": "sclipici", "x": 91, "y": 80 }
+      ],
+      "pasi": [
+        { "pauza": 0.6, "fa": [
+          { "p": "matei", "misca": "leagana", "la": 0.4, "dur": 14 },
+          { "p": "kooli", "misca": "leagana", "la": 0.4, "dur": 14 },
+          { "p": "bufi", "misca": "leagana", "la": 0.4, "dur": 14 },
+          { "p": "zum", "misca": "leagana", "la": 0.4, "dur": 14 }
+        ] },
+        { "cine": "ana", "canta": "Pas cu pas, în ordine, / găsim ce-am pierdut!", "emotie": "fericit", "gest": "sus" },
+        { "cine": "ana", "canta": "Pas cu pas, în ordine, / găsim ce-am pierdut!", "emotie": "fericit", "gest": "palma" }
+      ]
+    },
+    {
+      "id": "c24", "cadru": 24, "capitol": "Azi am aflat", "loc": "poienita", "min": 14,
+      "camera": { "de": "larg", "la": "mediu", "pe": "kooli", "dur": 3 },
+      "actori": [
+        { "p": "kooli", "x": 50, "y": 88, "emotie": "fericit" },
+        { "p": "zum", "x": 58, "y": 77, "emotie": "fericit", "poarta": "martisor" }
+      ],
+      "recuzita": [
+        { "r": "felinar", "x": 30, "y": 88, "stare": "aprins" },
+        { "r": "felinar", "x": 70, "y": 88, "stare": "aprins" }
+      ],
+      "pasi": [
+        { "pauza": 0.6 },
+        { "cine": "kooli", "text": "Azi am aflat că, dacă pierdem ceva, refacem drumul în ordine. Și că mărțișorul e semnul primăverii. Tu cui ai da un mărțișor?", "emotie": "fericit", "privire": "camera", "gest": "palma" }
+      ]
+    },
+    {
+      "id": "c25", "cadru": 25, "loc": "poienita", "min": 14,
+      "camera": { "la": "mediu", "pe": "kooli" },
+      "actori": [
+        { "p": "kooli", "x": 50, "y": 88, "emotie": "fericit" },
+        { "p": "zum", "x": 58, "y": 77, "emotie": "fericit", "poarta": "martisor" }
+      ],
+      "recuzita": [
+        { "r": "felinar", "x": 30, "y": 88, "stare": "aprins" },
+        { "r": "felinar", "x": 70, "y": 88, "stare": "aprins" },
+        { "r": "martisor", "id": "colt", "x": 86, "y": 30, "ascuns": true, "fata": true }
+      ],
+      "pasi": [
+        { "pauza": 0.6 },
+        { "cine": "zum", "text": "Zbâr-zum! Pe mâine!", "emotie": "fericit", "privire": "camera", "gest": "salut" },
+        { "muzica": "final", "dur": 9, "fa": [
+          { "r": "colt", "apare": true, "la": 0.4, "sunet": "nota" },
+          { "r": "colt", "misca": "leagana", "la": 0.4, "dur": 8 },
+          { "p": "kooli", "gest": "salut", "la": 0.6 },
+          { "camera": { "la": "larg", "pe": [50, 50] }, "la": 1, "dur": 6 }
+        ] }
+      ]
+    }
+  ]
+}
