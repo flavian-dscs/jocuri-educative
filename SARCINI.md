@@ -27,6 +27,9 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   `docs/desene-animate.md`). De hotărât de Flavian: ce construim întâi (propunerea: Ținutul Meșterilor, apoi Căsuțele din
   Poieniță); vocea lui Kooli în serial; copiii serialului; Bipo fată sau băiat; seria de zile din bara de sus; publicarea în
   Laborator de către copii.
+- [ ] Hotărât de Flavian (30.12): „așa facem”: întâi motorul „Scânteia” + 🏝️ Ținutul Meșterilor (o insulă, 5–7 săptămâni), apoi
+  🏡 Căsuțele din Poieniță. Etapa 1 în lucru (ramura `tinut`): motorul în `public/js/motor/`, insula „Câmpia”, ascuns pe live
+  după comutatorul `TINUTUL` până spune Flavian.
 - [ ] 5 reclame regizate pentru Nano Banana (părinți grădiniță, părinți școlari, educatoare și directori de grădiniță,
   after-school, școală), după `docs/reclame/00-biblia-regizorului.md`: doar Kooli vorbește în cadru, 16:9 cu zona 9:16, totul
   animat 3D; la final siglele, „Fără reclame, fără străini”, „45 de zile gratuit” doar la școli.
