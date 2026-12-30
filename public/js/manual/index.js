@@ -17,6 +17,12 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 142,
+    puncte: [
+      '🌐 Aplicația vorbește acum și **engleză, franceză și maghiară**: meniurile, butoanele și mesajele. Limba se alege din **Contul meu** (la școală, grădiniță și after-school), din zona părintelui (acasă) sau de pe pagina de intrare, și se ține minte în cont. Lecțiile, poveștile, jocurile și vocea lui Kooli rămân deocamdată în română.',
+    ],
+  },
+  {
     versiune: 141,
     puncte: [
       '🕯️ **Sărbătorile religioase și poveștile din Biblie** sunt la alegerea școlii: în „⚙️ Setările școlii”, directorul poate scoate bifa. Fără ea, jocurile nu mai pun întrebări despre Paște, Crăciun sau sfinți, iar cărțile, modelele din Atelier și tema „Credințe” din Povești adevărate nu mai apar la școală. Bifa e pusă de la început.',

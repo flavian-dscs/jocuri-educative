@@ -5,6 +5,19 @@
 // Textele cu **îngroșat** se scriu îngroșat.
 
 export const NOI = {
+  142: {
+    data: '30.12.2026',
+    scoala: ['🌐 **Aplicația vorbește și engleză, franceză și maghiară**: meniurile, butoanele și mesajele. Limba se alege din **Contul meu**, de pe pagina de intrare sau din meniul din stânga, și se ține minte în cont. Lecțiile, poveștile, jocurile și vocea lui Kooli rămân deocamdată în română.'],
+    gradinita: ['🌐 **Aplicația vorbește și engleză, franceză și maghiară**: meniurile, butoanele și mesajele. Limba se alege din **Contul meu**, de pe pagina de intrare, și se ține minte în cont. Lecțiile, poveștile, jocurile și vocea lui Kooli rămân deocamdată în română.'],
+    afterSchool: ['🌐 **Aplicația vorbește și engleză, franceză și maghiară**: meniurile, butoanele și mesajele. Limba se alege din **Contul meu**, de pe pagina de intrare, și se ține minte în cont. Lecțiile, poveștile, jocurile și vocea lui Kooli rămân deocamdată în română.'],
+    familie: ['🌐 **Aplicația vorbește și engleză, franceză și maghiară**: meniurile, butoanele și mesajele. Limba se alege din zona părintelui sau de pe ecranul de intrare, și se ține minte în cont. Lecțiile, poveștile, jocurile și vocea lui Kooli rămân deocamdată în română.'],
+    deTestat: [
+      'Alegeți English sau Magyar pe pagina de intrare, intrați în cont și verificați meniul; schimbați înapoi în Română din Contul meu.',
+      'Acasă: zona părintelui → 🌐 Limba aplicației → Magyar; ieșiți și intrați din nou: limba rămâne.',
+      'Pe alt telefon sau browser, intrați în același cont: limba aleasă vine din cont, după o reîncărcare.',
+      'Grădinița sau after-school (demo): Contul meu → Français; meniurile portalului trebuie să fie în franceză. Paginile mai adânci sunt încă în parte în română (se traduc pe loturi).',
+    ],
+  },
   141: {
     data: '30.12.2026',
     scoala: [
