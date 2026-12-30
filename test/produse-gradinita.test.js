@@ -78,7 +78,7 @@ test('comutatoarele, adăugarea unui copil de 3–6 ani, paginile și lista pent
     r = await admin('POST', '/api/platform/produse/acasa_mici', { pornit: true });
     assert.equal(r.status, 200);
     assert.ok(r.body.produse.find((x) => x.cheie === 'acasa_mici').pornit);
-    assert.equal((await admin('GET', '/api/platform/stare')).body.produse.length, 4);
+    assert.equal((await admin('GET', '/api/platform/stare')).body.produse.length, 5); // + 📺 desene, 🏝️ Ținutul Meșterilor
 
     assert.equal((await p('GET', '/api/familie/eu')).body.mici, true);
     assert.equal((await p('POST', '/api/familie/copii', { first_name: 'Ilinca', gender: 'F', varsta: 9 })).status, 400, 'vârsta e 3–6');

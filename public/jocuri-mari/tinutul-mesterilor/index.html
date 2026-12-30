@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#a8dcff">
+<title>🏝️ Ținutul Meșterilor · sKOOLplay</title>
+<link rel="icon" href="/img/mascote/kooli-192.webp">
+<!-- tot codul jocului cerut deodată (fără „cascada” de importuri: pe internet lent contează) -->
+<link rel="modulepreload" href="./joc.mjs">
+<link rel="modulepreload" href="./harta.mjs">
+<link rel="modulepreload" href="/vendor/three/three.module.min.js">
+<link rel="modulepreload" href="/js/motor/blocuri.mjs">
+<link rel="modulepreload" href="/js/motor/lume.mjs">
+<link rel="modulepreload" href="/js/motor/inventar.mjs">
+<link rel="modulepreload" href="/js/motor/constructii.mjs">
+<link rel="modulepreload" href="/js/motor/misiuni.mjs">
+<link rel="modulepreload" href="/js/motor/entitati.mjs">
+<link rel="modulepreload" href="/js/motor/nucleu.mjs">
+<link rel="modulepreload" href="/js/motor/calitate.mjs">
+<link rel="modulepreload" href="/js/motor/randare3d.mjs">
+<link rel="modulepreload" href="/js/motor/modele.mjs">
+<link rel="modulepreload" href="/js/motor/intrare.mjs">
+<link rel="modulepreload" href="/js/motor/hud.mjs">
+<link rel="modulepreload" href="/js/motor/dialog.mjs">
+<link rel="modulepreload" href="/js/motor/sunet.mjs">
+<link rel="modulepreload" href="/js/motor/salvare.mjs">
+<link rel="modulepreload" href="/js/lume-reguli.mjs">
+<link rel="modulepreload" href="/js/emotii.js">
+<link rel="modulepreload" href="/js/emotii-replici.mjs">
+<link rel="modulepreload" href="/js/mascote.js">
+<link rel="modulepreload" href="/js/sunete.js">
+<link rel="modulepreload" href="/js/voce-inregistrata.mjs">
+<link rel="preload" href="./joc.json" as="fetch" crossorigin>
+<link rel="preload" href="./misiuni.json" as="fetch" crossorigin>
+<link rel="preload" href="./planuri.json" as="fetch" crossorigin>
+<link rel="preload" href="./retete.json" as="fetch" crossorigin>
+<link rel="preload" href="./dialog.json" as="fetch" crossorigin>
+<style>
+  html, body { margin: 0; height: 100%; background: #a8dcff; font-family: "Nunito", "Segoe UI", system-ui, sans-serif; overscroll-behavior: none; }
+  .tm-mesaj { position: fixed; inset: 0; display: flex; flex-direction: column; gap: 14px; align-items: center; justify-content: center; text-align: center; padding: 20px; font-size: 19px; font-weight: 700; color: #0f172a; }
+  .tm-mesaj a { background: #facc15; color: #0f172a; border-radius: 14px; padding: 12px 18px; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="tm-mesaj" id="mesaj">Se încarcă Ținutul Meșterilor… 🏝️</div>
+<script type="module">
+  // 🏝️ Ținutul Meșterilor, deschis direct (/jocuri-mari/tinutul-mesterilor/?copil=ID), cu contul de familie.
+  // Din aplicație, jocul se deschide din familie.js (aceeași funcție porneste, cu ceasul de joacă al aplicației).
+  const id = Number(new URLSearchParams(location.search).get('copil'));
+  const mesaj = document.getElementById('mesaj');
+  const inapoi = () => location.assign('/familie');
+  async function api(url, body, method) {
+    const fel = method || (body ? 'POST' : 'GET');
+    let r;
+    try {
+      r = await fetch(`/api/familie${url}`, { method: fel, headers: body ? { 'Content-Type': 'application/json' } : {}, body: body ? JSON.stringify(body) : undefined });
+    } catch {
+      throw new Error('Nu e conexiune la internet. Verifică și încearcă din nou.');
+    }
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) {
+      const e = new Error(d.error || 'A apărut o eroare.');
+      e.status = r.status;
+      throw e;
+    }
+    return d;
+  }
+  // ceasul de joacă: aceleași minute ca în aplicație (20 de secunde o dată)
+  function cronometruJoc(c, ramas, laFinal) {
+    if (ramas == null) return null;
+    const pill = document.createElement('span');
+    const arata = (x) => (pill.textContent = `⏱️ ${x > 0 ? Math.max(1, Math.ceil(x / 60)) : 0} min`);
+    arata(ramas);
+    const t = setInterval(async () => {
+      if (document.visibilityState !== 'visible') return;
+      try {
+        const r = await api(`/copii/${c.id}/joc/timp`, { sec: 20 });
+        arata(r.ramas);
+        if (r.ramas === 0) {
+          clearInterval(t);
+          setTimeout(laFinal, 90000);
+        }
+      } catch { /* fără internet: încercăm din nou */ }
+    }, 20000);
+    return { pill, opreste: () => clearInterval(t) };
+  }
+  const gataPeAzi = () => {
+    mesaj.style.display = '';
+    mesaj.innerHTML = '<span>🌙 Timpul de joacă de azi s-a terminat. Ne vedem mâine!</span><a href="/familie">← Înapoi</a>';
+  };
+  try {
+    if (!id) throw new Error('Deschide jocul din aplicația sKOOLplay.');
+    const date = api(`/copii/${id}/tinutul`); // pornește odată cu codul, nu după el
+    date.catch(() => {});
+    const { porneste } = await import('./joc.mjs');
+    mesaj.style.display = 'none';
+    await porneste({ id }, { api, date, acasa: inapoi, cronometruJoc, gataPeAzi });
+  } catch (e) {
+    mesaj.style.display = '';
+    mesaj.replaceChildren(Object.assign(document.createElement('span'), { textContent: e.status === 404 ? 'Jocul nu e deschis încă. 🏝️' : e.status === 401 ? 'Intră întâi în aplicație, în contul familiei.' : e.message }), Object.assign(document.createElement('a'), { href: '/familie', textContent: '← Înapoi' }));
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,338 @@
+[
+ {
+  "id": "podul",
+  "titlu": "Podul lui Ursi",
+  "icon": "🌉",
+  "da": "ursi",
+  "dupa": [],
+  "programa": [
+   "0-matematica-lungime-nonstandard",
+   "2-matematica-metrul-cm-mm",
+   "3-matematica-lungime-metrul"
+  ],
+  "invata": "Măsori lungimea cu cuburi și socotești cât de lung trebuie să fie podul.",
+  "pasi": [
+   {
+    "tip": "vorbeste",
+    "text": "Vorbește cu Ursi",
+    "de_ce": "Ursi are nevoie de ajutorul tău.",
+    "cu": "ursi",
+    "dialog": "d-ursi-pod",
+    "unde": "ursi"
+   },
+   {
+    "tip": "ajungi",
+    "text": "Mergi la pârâu, unde va fi podul",
+    "de_ce": "Ca să vezi cât de lat e pârâul.",
+    "unde": "malul",
+    "raza": 2.5
+   },
+   {
+    "tip": "masoara",
+    "text": "Numără cuburile de apă și socotește podul",
+    "de_ce": "Un pod prea scurt cade în apă.",
+    "id": "latime",
+    "unde": "pod",
+    "invata": "masurare-lungime",
+    "intrebare": {
+     "text": "Numără cuburile de apă de pe pârâu: numerele de pe apă te ajută. Podul stă pe mal cu câte un cub la fiecare capăt. Cât de lung e podul?",
+     "alegeri": [
+      "5",
+      "6",
+      "7"
+     ],
+     "corect": "7",
+     "explica": "5 cuburi peste apă, plus 1 pe malul de aici și 1 pe malul de dincolo: 5 + 1 + 1 = 7."
+    }
+   },
+   {
+    "tip": "aduna",
+    "text": "Adună 4 trunchiuri din pădure (✋ Ia)",
+    "de_ce": "Din trunchiuri tai scânduri.",
+    "obiect": "trunchi",
+    "cate": 4,
+    "unde": "padure"
+   },
+   {
+    "tip": "aduna",
+    "text": "Fă 14 scânduri la 🔨 Atelier",
+    "de_ce": "Podul are 7 cuburi lungime și 2 lățime: 7 × 2 = 14.",
+    "obiect": "scanduri",
+    "cate": 14
+   },
+   {
+    "tip": "construieste",
+    "text": "Construiește podul pe fantomă",
+    "de_ce": "Așa ajunge Ursi la grâul lui.",
+    "plan": "pod",
+    "unde": "pod"
+   },
+   {
+    "tip": "vorbeste",
+    "text": "Spune-i lui Ursi că podul e gata",
+    "de_ce": "Ursi vrea să-ți mulțumească.",
+    "cu": "ursi",
+    "dialog": "d-ursi-pod-gata",
+    "unde": "ursi"
+   }
+  ],
+  "recompensa": {
+   "banuti": 3,
+   "chei": 1
+  }
+ },
+ {
+  "id": "moara",
+  "titlu": "Moara de apă",
+  "icon": "⚙️",
+  "da": "labo",
+  "dupa": [
+   "podul"
+  ],
+  "programa": [
+   "1-matematica-surse-energie",
+   "3-stiinte-miscarea-apei",
+   "3-stiinte-efecte-interactiuni"
+  ],
+  "invata": "Afli prin experiment că apa care curge are energie și poate învârti o roată.",
+  "pasi": [
+   {
+    "tip": "vorbeste",
+    "text": "Vorbește cu Labo, pe malul pârâului",
+    "de_ce": "Labo știe cum lucrează apa.",
+    "cu": "labo",
+    "dialog": "d-labo-roata",
+    "unde": "labo"
+   },
+   {
+    "tip": "observa",
+    "text": "Fă experimentul cu roata și apa",
+    "de_ce": "Ca să afli ce învârte roata morii.",
+    "experiment": "roata-cu-palete",
+    "invata": "energia-apei",
+    "unde": "labo"
+   },
+   {
+    "tip": "aduna",
+    "text": "Culege 3 spice de grâu de pe câmpul de dincolo de pod",
+    "de_ce": "Din grâu face moara făină.",
+    "obiect": "grau",
+    "cate": 3,
+    "unde": "campul"
+   },
+   {
+    "tip": "aduna",
+    "text": "Fă o roată cu palete la 🔨 Atelier (4 scânduri și o piatră)",
+    "de_ce": "Roata prinde apa care curge.",
+    "obiect": "roata",
+    "cate": 1
+   },
+   {
+    "tip": "construieste",
+    "text": "Construiește moara pe mal: casa și roata în apă",
+    "de_ce": "Roata trebuie să atingă apa ca să se învârtă.",
+    "plan": "moara",
+    "unde": "moara"
+   },
+   {
+    "tip": "porneste",
+    "text": "Atinge roata ca să pornești moara",
+    "de_ce": "Apa învârte roata, iar roata macină grâul.",
+    "mecanism": "roata",
+    "unde": "moara"
+   },
+   {
+    "tip": "du",
+    "text": "Du-i lui Ursi 3 pungi de făină",
+    "de_ce": "Ursi face un cozonac pentru tot satul.",
+    "obiect": "faina",
+    "cate": 3,
+    "la": "ursi",
+    "dialog": "d-ursi-faina",
+    "unde": "ursi"
+   }
+  ],
+  "recompensa": {
+   "banuti": 4,
+   "chei": 1
+  }
+ },
+ {
+  "id": "gradina",
+  "titlu": "Grădina lui Frunzi",
+  "icon": "🌻",
+  "da": "frunzi",
+  "dupa": [
+   "moara"
+  ],
+  "programa": [
+   "3-matematica-perimetrul",
+   "3-matematica-axa-simetrie",
+   "2-matematica-figuri-semicerc-simetrie"
+  ],
+  "invata": "Socotești câte bucăți de gard are marginea unui pătrat și așezi florile în oglindă (axa de simetrie).",
+  "pasi": [
+   {
+    "tip": "vorbeste",
+    "text": "Vorbește cu Frunzi",
+    "de_ce": "Frunzi vrea o grădină cu flori.",
+    "cu": "frunzi",
+    "dialog": "d-frunzi-gradina",
+    "unde": "frunzi"
+   },
+   {
+    "tip": "masoara",
+    "text": "Socotește câte bucăți de gard îți trebuie",
+    "de_ce": "Ca să faci exact cât trebuie, fără să rămână bucăți.",
+    "id": "gard",
+    "unde": "gradina",
+    "invata": "perimetrul",
+    "intrebare": {
+     "text": "Grădina e un pătrat de 5 pe 5. Câte bucăți de gard îți trebuie pe margine?",
+     "alegeri": [
+      "16",
+      "20",
+      "25"
+     ],
+     "corect": "16",
+     "explica": "Pe fiecare latură sunt 5, dar colțurile sunt comune: 5 + 5 + 3 + 3 = 16."
+    }
+   },
+   {
+    "tip": "aduna",
+    "text": "Fă 16 bucăți de gard la 🔨 Atelier",
+    "de_ce": "Din 2 scânduri ies 4 bucăți de gard.",
+    "obiect": "gard",
+    "cate": 16
+   },
+   {
+    "tip": "aduna",
+    "text": "Culege 4 flori de pe pajiște",
+    "de_ce": "Frunzi vrea flori în grădină.",
+    "obiect": "flori",
+    "cate": 4,
+    "unde": "pajistea"
+   },
+   {
+    "tip": "construieste",
+    "text": "Pune gardul pe fantomă și florile în oglindă",
+    "de_ce": "Ce pui într-o parte a grădinii pui și în cealaltă.",
+    "plan": "gradina",
+    "unde": "gradina"
+   },
+   {
+    "tip": "vorbeste",
+    "text": "Arată-i lui Frunzi grădina",
+    "de_ce": "Frunzi abia așteaptă să o vadă.",
+    "cu": "frunzi",
+    "dialog": "d-frunzi-gata",
+    "unde": "frunzi"
+   }
+  ],
+  "recompensa": {
+   "banuti": 3,
+   "chei": 1
+  }
+ },
+ {
+  "id": "farul",
+  "titlu": "Lampa farului",
+  "icon": "💡",
+  "da": "globi",
+  "dupa": [
+   "gradina"
+  ],
+  "programa": [
+   "4-geografie-orizontul-punctele-cardinale",
+   "3-stiinte-magneti-busola",
+   "4-stiinte-circuite-electrice",
+   "2-matematica-conductori-izolatori"
+  ],
+  "invata": "Te orientezi cu busola după punctele cardinale și faci un circuit simplu: sursă, sârmă, întrerupător, bec.",
+  "pasi": [
+   {
+    "tip": "vorbeste",
+    "text": "Vorbește cu Globi, în sat",
+    "de_ce": "Globi știe de ce nu luminează farul.",
+    "cu": "globi",
+    "dialog": "d-globi-far",
+    "unde": "globi",
+    "primeste": {
+     "busola": 1
+    }
+   },
+   {
+    "tip": "ajungi",
+    "text": "Mergi spre NORD, cum arată busola 🧭",
+    "de_ce": "Farul e în nordul insulei.",
+    "unde": "far",
+    "raza": 4,
+    "busola": true
+   },
+   {
+    "tip": "vorbeste",
+    "text": "Vorbește cu Kooli despre Scânteie",
+    "de_ce": "Kooli știe cum merge curentul.",
+    "cu": "kooli",
+    "dialog": "d-kooli-scanteia",
+    "unde": "kooli",
+    "invata": "curentul",
+    "primeste": {
+     "intrerupator": 1
+    }
+   },
+   {
+    "tip": "aduna",
+    "text": "Ia o piatră cu cupru și fă 4 sârme la 🔨 Atelier",
+    "de_ce": "Prin sârma de cupru trece curentul.",
+    "obiect": "sarma",
+    "cate": 4,
+    "unde": "cuprul"
+   },
+   {
+    "tip": "construieste",
+    "text": "Pune sârma și întrerupătorul pe fantomă",
+    "de_ce": "Curentul are nevoie de un drum până la priză.",
+    "plan": "circuit",
+    "unde": "circuit"
+   },
+   {
+    "tip": "masoara",
+    "text": "Becul nu arde încă. De ce?",
+    "de_ce": "Ca să înțelegi ce face întrerupătorul.",
+    "id": "intrerupator",
+    "unde": "circuit",
+    "invata": "circuit-inchis",
+    "intrebare": {
+     "text": "Ai pus tot, dar becul nu se aprinde. Ce faci?",
+     "alegeri": [
+      "Închid întrerupătorul",
+      "Mai pun o sârmă",
+      "Aștept să se facă noapte"
+     ],
+     "corect": "Închid întrerupătorul",
+     "explica": "Întrerupătorul deschis taie drumul curentului. Închis, drumul e întreg și becul se aprinde."
+    }
+   },
+   {
+    "tip": "porneste",
+    "text": "Atinge întrerupătorul ca să-l închizi",
+    "de_ce": "Așa se închide drumul curentului.",
+    "mecanism": "intrerupator",
+    "unde": "circuit"
+   },
+   {
+    "tip": "vorbeste",
+    "text": "Vorbește cu Kooli",
+    "de_ce": "Kooli are o veste pentru tine.",
+    "cu": "kooli",
+    "dialog": "d-kooli-far-gata",
+    "unde": "kooli"
+   }
+  ],
+  "recompensa": {
+   "banuti": 5,
+   "chei": 1
+  }
+ }
+]

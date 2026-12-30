@@ -2758,6 +2758,29 @@ async function pieseFamilie(c) {
   }
 }
 
+// 🏝️ Ținutul Meșterilor (jocul mare pe motorul „Scânteia”, public/jocuri-mari/tinutul-mesterilor/; se încarcă doar
+// când copilul îl deschide). Butonul apare doar dacă serverul spune că jocul e deschis (comutatorul `tinutul` din
+// platformă sau familiile din școala demo); oprit, ruta răspunde 404 și în meniu nu apare nimic.
+const tinutulDeschis = {};
+function tinutulBtn(c) {
+  const loc = h('span', { class: 'f-joc-loc', style: 'display:contents' });
+  const arata = () => loc.replaceChildren(h('button', { class: 'f-joc tinutul', onclick: () => tinutulFamilie(c) }, h('span', { class: 'ic' }, '🏝️'), h('b', {}, 'Ținutul Meșterilor'), h('small', {}, 'Construiește și ajută-i pe locuitori')));
+  tinutulDeschis[c.id] ??= fetch(`/api/familie/copii/${c.id}/tinutul/deschis`).then((r) => r.ok).catch(() => false);
+  tinutulDeschis[c.id].then((da) => da && arata());
+  return loc;
+}
+async function tinutulFamilie(c) {
+  if (c.ramas === 0) return gataPeAzi(c);
+  pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă Ținutul Meșterilor… 🏝️')));
+  try {
+    const M = await import('/jocuri-mari/tinutul-mesterilor/joc.mjs');
+    await M.porneste({ ...c, kooli: Kooli.personajKooli(c) }, { api, acasa, cronometruJoc, gataPeAzi, confetti: confettiSimplu });
+  } catch (e) {
+    console.error(e);
+    pagina(card(eroare(e.status === 404 ? 'Jocul nu e deschis încă.' : e.message || 'Jocul nu s-a putut deschide. Verifică internetul și încearcă din nou.'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Înapoi'))));
+  }
+}
+
 // ♟️ Școala de șah (modulul sah.js, încărcat doar când copilul o deschide)
 async function sahFamilie(c) {
   if (jlPoarta(c, 'sah')) return;
@@ -4943,6 +4966,7 @@ function jocuriCard(c) {
     h('button', { class: 'f-joc scriem', onclick: cuTimp(() => scriemFamilie(c)) }, h('span', { class: 'ic' }, '✍️'), h('b', {}, 'Scriem'), h('small', {}, 'Litere și cifre cu degetul')),
     h('button', { class: 'f-joc muzeu', onclick: cuTimp(() => modul('muzeu').then((M) => M.muzeuEcran(c, { pagina, api, acasa, confetti: confettiSimplu })).then(() => introJoc('muzeu'))) }, h('span', { class: 'ic' }, '🏛️'), h('b', {}, 'Muzeul meu'), h('small', {}, 'Dinozauri și multe altele')),
     daca('lume', h('button', { class: 'f-joc lume', onclick: () => lumeEcran(c) }, h('span', { class: 'ic' }, '🏗️'), h('b', {}, 'Lumea Cuburilor'), h('small', {}, 'Construiește-ți insula'))),
+    tinutulBtn(c),
     daca('oras', h('button', { class: 'f-joc oras', onclick: () => orasEcran(c) }, h('span', { class: 'ic' }, '🏙️'), h('b', {}, 'Orașul sKOOLplay'), h('small', {}, 'Condu prin oraș și lucrează'))),
     daca('sah', h('button', { class: 'f-joc sah', onclick: () => sahFamilie(c) }, h('span', { class: 'ic' }, '♟️'), h('b', {}, 'Școala de șah'), h('small', {}, 'Învață cu Poni, ia centurile'))),
     daca('culori', h('button', { class: 'f-joc culori', onclick: () => culoriFamilie(c) }, h('span', { class: 'ic' }, '💦'), h('b', {}, 'Bătălia Culorilor'), h('small', {}, 'Stropește și curăță parcul'))),
