@@ -26,8 +26,9 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Zece testeri (A tabla, B clasa, C conducerea, D familie părinte, E familie copil, F acasă 3–6, G grădinița de stat,
   H grădinița privată, I after-school, J paginile publice și platforma). Rapoartele, în afara repo-ului; reparațiile în v140.
 - [x] H, grădinița privată: 19 probleme (0 blocante, 2 majore), toate cele 17 calcule de bani corecte. Reparate în v140 (vezi
-  „Ce e nou”, v140). Rămase ca hotărâre: plata în plus nu se scade singură din luna următoare (acum spunem asta părintelui și
-  în manual; o scădere automată, ca reportul, doar dacă o cere Flavian). Secretariatul poate trece zilele libere (de ele țin porțiile): rămâne, scris în manual.
+  „Ce e nou”, v140). Plata în plus se scade singură din luna următoare (hotărârea lui Flavian, 30.12.2026; v141), și la
+  after-school și la stat, după reducerea în procente; restul trece mai departe. Registru pe copil, ca nimic să nu se scadă de
+  două ori; ce s-a scăzut se păstrează la închiderea lunii (`test/plata-in-plus.test.js`). Secretariatul poate trece zilele libere (de ele țin porțiile): rămâne, scris în manual.
 - [x] D, familie părinte (18, 2 majore), F acasă 3–6 (17, 3 majore), G grădinița de stat (18, 1 blocantă), I after-school
   (20, 1 blocantă), J publice/platforma (22, 1 blocantă), B clasa (16, 1 blocantă), C conducerea (9, 1 majoră): majorele și
   blocantele reparate în v140, afară de cele de mai jos. Detaliile, în „Ce e nou”, v140.

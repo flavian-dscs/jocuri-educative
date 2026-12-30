@@ -242,6 +242,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ### v141 (nepublicată încă)
 
 - 🕯️ **Sărbătorile religioase și poveștile din Biblie** (școala, „⚙️ Setările școlii”, doar directorul): bifa e pusă de la început. Fără ea, la școală jocurile nu mai pun întrebări despre Paște, Crăciun, colinde; cărțile despre aceste sărbători, modelul „Oul de Paște” (Atelier, Pictorii isteți) și tema „Biblia și credințele lumii” de la Povești adevărate nu mai apar. Lecțiile din programă rămân. Acasă se vede tot.
+- 💵 **Plătit în plus se scade singur**: la grădinița privată, la after-school și la grădinița de stat, ce a plătit o familie peste suma unei luni închise se scade singur din luna următoare, după reducerea în procente. Rândul „Plătit în plus luna trecută” apare în tabelul lunii, pe biletul de plată, în fișierele pentru Excel și pentru facturare (cu minus) și pe pagina familiei. Dacă suma e mai mare decât luna, restul se scade din luna de după. Părintele citește: „Ați plătit cu X lei mai mult; suma se scade din luna următoare.” O plată în plus deja scăzută dintr-o lună închisă nu se poate șterge până nu se redeschide luna aceea.
 
 ### v140 (publicată pe 30.12.2026): reparațiile din testarea buton cu buton a v139 + Piese de construit
 
