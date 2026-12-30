@@ -16,6 +16,8 @@ test('unitățile de măsură, în română', () => {
   // „? l” lipit de cuvânt nu e o unitate: „Ce literă lipsește? l’_léphant” se citea „lipseștecâți litri’”
   assert.ok(!/câți litri/.test(r('Ce literă lipsește? l’_léphant')));
   assert.equal(r('5 l + 3 l = ? l'), 'cinci litri plus trei litri egal câți litri');
+  // „constructor” ca variantă de răspuns se citea „function Object() { [native code] }” (căutare într-un obiect simplu)
+  assert.equal(r('constructor'), 'constructor');
   assert.match(r('Un dreptunghi are lungimea de 29 m și lățimea de 24 m.'), /douăzeci și nouă de metri și lățimea de douăzeci și patru de metri/);
   assert.equal(r('5 s, 2 z, 3 u'), 'cinci sute, două zeci, trei unități');
   assert.equal(r('Vlad are cu 6 mai multe.'), 'Vlad are cu 6 mai multe.', 'cuvintele obișnuite rămân');

@@ -243,6 +243,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 - 🔊 **Vocea lui Kooli la „Ce literă lipsește?”** (franceză, cuvinte cu „l’”): se citea greșit „lipsește câți litri”; acum
   regula pentru unități („= ? l” → „câți litri”) se aplică doar când semnul întrebării nu stă lipit de un cuvânt.
+- 🔊 **Varianta de răspuns „constructor”** se citea „function Object() { [native code] }”; acum se citește cuvântul.
 - 🔊 **~66.500 de propoziții cu vocea lui Kooli** la întrebările jocurilor de la CP (ușor, normal, greu); restul de ~5.500 la reluare.
 - ⭐ **Premium pe copil** (decizia lui Flavian, 30.12.2026), acasă: în **⭐ Planul dumneavoastră** părintele bifează copiii pentru care
   plătește; lângă fiecare apare prețul lui și dedesubt totalul, lunar și anual. Cât ține oferta de lansare (`PROMOTIE`, implicit
