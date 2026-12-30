@@ -445,6 +445,7 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
 - [x] Hotărât de Flavian (30.12): planul gratuit acasă are **15 minute pe zi** (în loc de 10), peste tot (școlari și 3–6 ani).
 - [x] Hotărât de Flavian (30.12): reclama 2 rămâne cu ochii căprui și pronunția „scul-plei”; Kooli încheie cu **„Învățăm prin joacă!”** (nu „Învățăm jucându-ne!”). Fără sigla sKOOLvers în reclame.
 - [x] Hotărât de Flavian (30.12): reclama 1, imaginile lui pentru cadrele 01–05 rămân cum sunt: husa verde cu albastru în cadrul 02, scrisul „GRĂDINIȚA” cu curcubeu pe clădire. Scenariul nu se modifică. ✅ Refăcut finalul cadrului 05: educatoarea e ca în fișă (blondă, coc, ochelari, cardigan liliachiu, pantaloni gri, ecuson), Maria are rochița galbenă cu buline, ciorapi albaștri, geaca roz și ghiozdanul turcoaz (așa rămâne în toate cadrele). ✅ Refăcut și începutul cadrului 05; cadrele 01–05 sunt gata.
+- [x] Stilul „Kooli magic” (reclama făcută de Flavian, 80 s, Veo): promptul pentru Gemini în `docs/reclame/stil-kooli-magic-gemini.md` (stil, Kooli, reclama în 10 clipuri, promptul-generator pentru reclame noi).
 - [x] Hotărât de Flavian (30.12): experimente cu lucruri de cumpărat, opționale și marcate „⚠️ s-ar putea să nu găsești tot în casă”: **mai târziu** (datele au de pe acum câmpul `deCumparat`).
 - [x] Hotărât de Flavian (30.12): grădinița, after-school-ul și Acasă 3–6 ani **pornesc pe live** în v141 („tot ce dezvoltăm
   apare pe live, ca să putem testa”). Punctul de mai jos rămâne de făcut înainte de lansarea publică.
