@@ -24,6 +24,7 @@ export const NOUTATI = [
       '❓ **Cum se joacă**: pe ecranul de pregătire al jocurilor de pe tablă, lângă reguli, butonul „❓ Cum se joacă” arată elevilor povestea jocului, ce au de făcut, cum se joacă și ce învață. La școală nu se deschide singur.',
       '👪 **Pentru familii**: „🎈 Joacă liberă” după lecții, cu minutele și jocurile alese de părinte, numărate pe server; prezentarea „❓ Cum se joacă” la fiecare joc; în Orașul sKOOLplay, bannerul „🎯 Acum” cu „💡 De ce” și busola spre țintă.',
       'Restul noutăților sunt pentru grădinițe și after-school-uri (plata în plus se scade singură din luna următoare); le găsiți în manualele lor.',
+      '⏱️ Acasă, planul gratuit are acum **15 minute pe zi** (în loc de 10), și la cei mici; grădinița, after-school-ul și aplicația pentru 3–6 ani sunt pornite pe live.',
     ],
   },
   {

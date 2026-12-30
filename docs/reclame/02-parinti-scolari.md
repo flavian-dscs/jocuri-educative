@@ -1,5 +1,7 @@
 # 🎬 Reclama 2: „Andrei și tema grea” (părinții copiilor de școală primară, CP – clasa a IV-a)
 
+> ⚠️ **Hotărârea lui Flavian (30.12.2026): fără sigla sKOOLvers.** Finalul are doar sigla sKOOLplay și promisiunea. Unde scrie mai jos de sigla sKOOLvers, se sare peste ea (cadrul rămâne la fel, fără al doilea rând de siglă). Varianta completă, de dat lui Nano Banana, e în `docs/reclame/nano-banana/`.
+
 Asistent de regie pentru reclama 2. Totul respectă **`docs/reclame/00-biblia-regizorului.md`** (biblia). Unde scriptul tace,
 biblia hotărăște; unde nici biblia nu spune, întrebăm regizorul.
 
@@ -9,7 +11,7 @@ biblia hotărăște; unde nici biblia nu spune, întrebăm regizorul.
 | Durata | **1:39,0 (99,0 s)**, 30 de cadre, 16:9 (1920×1080) cu zona sigură 9:16 (fereastra de 608×1080 din centru) |
 | Cine vorbește | **doar KOOLI** (în cadru, 5 replici) și **NARATOAREA** (femeie, 35–40 de ani, din afara cadrului, nu se vede niciodată) |
 | Oamenii | ANDREI (8 ani, clasa a II-a), MIHAI (tatăl), ANA (mama). **Nu vorbesc niciodată. Gura lor e închisă în toate cele 30 de cadre.** |
-| Finalul | siglele sKOOLplay și sKOOLvers, promisiunea „Fără reclame, fără străini”. **Fără** „45 de zile gratuit”, **fără** adresă |
+| Finalul | sigla sKOOLplay (fără sigla sKOOLvers), promisiunea „Fără reclame, fără străini”. **Fără** „45 de zile gratuit”, **fără** adresă |
 | Cadrul opțional | **CADRUL 16, varianta B** („🎈 Joacă liberă”), are aceeași durată ca varianta A, deci timpii nu se schimbă |
 
 ---
@@ -37,7 +39,7 @@ exersat, alegeți cât timp stă și când se culcă. Fără reclame, fără str
 | F. Duelul cu tata | 0:50,5 – 0:59,5 | 17–19 | tata se așază cu telefonul, duel, amândoi râd fără sunet, tata „pierde” teatral | KOOLI: „Duel! Andrei contra tata!”; NARATOAREA: duelul |
 | G. Zona părintelui | 0:59,5 – 1:19,0 | 20–24 | pe canapea: PIN, „🧭 Harta mea”, „🎯 Exersează asta”, raportul zilei de la învățătoare, timpul pe zi și ora de culcare | NARATOAREA: harta, raportul, timpul |
 | H. Noapte bună | 1:19,0 – 1:31,5 | 25–28 | camera lui Andrei: ecranul „Noapte bună”, Kooli îi citește o poveste, Andrei adoarme, Kooli se întoarce în tabletă | NARATOAREA: ora de culcare; KOOLI: povestea, „Noapte bună, Andrei.”; muzica devine cântec de leagăn |
-| I. Liniștea părinților + final | 1:31,5 – 1:39,0 | 29–30 | părinții în ușă, ușurați; cadrul final cu siglele și promisiunea | NARATOAREA: „Fără reclame…”, „sKOOLplay…”; KOOLI: „Învățăm jucându-ne!” |
+| I. Liniștea părinților + final | 1:31,5 – 1:39,0 | 29–30 | părinții în ușă, ușurați; cadrul final cu siglele și promisiunea | NARATOAREA: „Fără reclame…”, „sKOOLplay…”; KOOLI: „Învățăm prin joacă!” |
 
 ---
 
@@ -68,7 +70,7 @@ Pronunție: **sKOOLplay** = „scul-plei”, **sKOOLvers** = „scul-vers” (de
 | K5 | 1:28,4 – 1:29,8 | KOOLI (în cadru, șoptit) | „Noapte bună, Andrei.” | 3 |
 | N13 | 1:31,7 – 1:35,4 | NARATOAREA | „Fără reclame. Fără străini. Doar prietenii aprobați de voi.” | 9 |
 | N14 | 1:35,7 – 1:37,3 | NARATOAREA | „sKOOLplay, de la sKOOLvers.” | 4 |
-| K6 | 1:37,5 – 1:38,8 | KOOLI (în cadru) | „Învățăm jucându-ne!” | 2 |
+| K6 | 1:37,5 – 1:38,8 | KOOLI (în cadru) | „Învățăm prin joacă!” | 2 |
 
 **Numărătoarea:** 194 de cuvinte (cu o singură variantă la N7), vocea ocupă ≈ 84 s din **99,0 s**; reclama se încadrează
 în 80–100 s și e departe de limita de 2 minute. Replicile nu se suprapun niciodată (între oricare două replici sunt cel
@@ -1342,7 +1344,7 @@ GURA FIECĂRUI PERSONAJ DIN CADRU:
   - Oameni: niciunul în cadru
 ```
 
-REPLICA: NARATOAREA: „sKOOLplay, de la sKOOLvers.” (1:35,7 – 1:37,3) · KOOLI: „Învățăm jucându-ne!” (1:37,5 – 1:38,8)
+REPLICA: NARATOAREA: „sKOOLplay, de la sKOOLvers.” (1:35,7 – 1:37,3) · KOOLI: „Învățăm prin joacă!” (1:37,5 – 1:38,8)
 
 SECUNDĂ CU SECUNDĂ:
 ```
@@ -1352,7 +1354,7 @@ SECUNDĂ CU SECUNDĂ:
 1:36,6  la montaj apare, sub sigla sKOOLplay, promisiunea „Fără reclame, fără străini”
 1:37,0  la montaj apare sigla sKOOLvers, mică, sub promisiune
 1:37,3  naratoarea termină
-1:37,5  Kooli: „Învățăm jucându-ne!”; ridică ambele brațe și plutește 3 cm
+1:37,5  Kooli: „Învățăm prin joacă!”; ridică ambele brațe și plutește 3 cm
 1:38,8  Kooli termină, aterizează, zâmbet închis, face cu ochiul (ochiul drept); clopoțelul final al muzicii
 1:39,0  negru (sfârșit)
 ```
@@ -1420,7 +1422,7 @@ Cadrele fără text: toate celelalte (cadrul 21, Harta mea, vorbește prin captu
 ## 7. Cadrul final (cadrul 30, 1:35,5 – 1:39,0)
 
 - **Fundalul:** degradeu de la albastrul nopții (#1B2A5C, sus) la crem cald (#FFF6E5, jos), scântei aurii (#FFC21A) care plutesc.
-- **Kooli:** jos-centru, salută, apoi „Învățăm jucându-ne!” (vezi cadrul 30).
+- **Kooli:** jos-centru, salută, apoi „Învățăm prin joacă!” (vezi cadrul 30).
 - **Sigla sKOOLplay:** fișierul oficial (de la Flavian), centrat, la 1/3 de sus, lățime 420 px (în coloana de 608 px), intră la 1:36,1.
 - **Promisiunea:** „Fără reclame, fără străini”, sub sigla sKOOLplay, fontul aplicației, alb cu contur albastru, intră la 1:36,6.
 - **Sigla sKOOLvers:** fișierul oficial, mică (lățime 200 px), sub promisiune, intră la 1:37,0.

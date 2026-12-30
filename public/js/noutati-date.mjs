@@ -12,17 +12,22 @@ export const NOI = {
       '❓ **Cum se joacă**: la jocurile de pe tablă, lângă reguli, butonul „❓ Cum se joacă” arată elevilor povestea jocului, ce au de făcut, cum se joacă și ce învață.',
     ],
     gradinita: [
+      '🚀 **Portalul grădiniței e pornit**: directorul și educatoarele pot intra la /gradinita.',
       '💵 **Plătit în plus se scade singur**: ce a plătit o familie peste suma unei luni închise se scade singur din luna următoare (rândul „Plătit în plus luna trecută”, și pe biletul de plată).',
     ],
     afterSchool: [
+      '🚀 **Portalul after-school-ului e pornit**: administratorul și animatorii pot intra la /after-school.',
       '💵 **Plătit în plus se scade singur**: ce a plătit o familie peste suma unei luni închise se scade singur din luna următoare (rândul „Plătit în plus luna trecută”, și pe biletul de plată).',
     ],
     familie: [
+      '⏱️ **15 minute pe zi gratuit**: planul gratuit are acum 15 minute pe zi în loc de 10 (și la cei mici, 3–6 ani).',
       '🎈 **Joacă liberă** (⚙️ Setări): porniți timp de joacă după lecții: câte minute, când se deschide, ce jocuri și între ce ore. Implicit e oprită.',
       '❓ **Cum se joacă**: fiecare joc are acum o prezentare scurtă la prima deschidere (povestea, ce ai de făcut, cum joci, ce înveți), cu butonul „❓” pentru mai târziu.',
       '🏙️ **Orașul sKOOLplay**: bannerul „🎯 Acum” îi spune copilului ce are de făcut și „💡 De ce”, cu busola spre țintă.',
     ],
     deTestat: [
+      'Acasă, cu un cont fără Premium: zona părintelui arată „15 minute pe zi” la planul gratuit; la 3–6 ani (/mici, setările părintelui) se pot alege 5, 10 sau 15 minute, iar 20 are ⭐.',
+      'Panoul platformei → „🧸 Produsele pentru grădiniță”: cele trei trebuie să fie pornite; deschideți /gradinita, /after-school și /mici (demo-urile se fac din portalul fiecăruia).',
       'Școala → ⚙️ Setările școlii (ca director): scoateți bifa „🕯️ Sărbătorile religioase…”, apoi la clasă porniți un joc la Tradiții și verificați că nu apar întrebări despre Paște sau Crăciun; puneți bifa la loc.',
       'Școala → un joc al clasei (de exemplu X și 0): pe ecranul de pregătire apăsați „❓ Cum se joacă” și treceți prin pași.',
       'Acasă → zona părintelui → ⚙️ Setări → 🎈 Joacă liberă: porniți-o (după 1 lecție, 10 minute), faceți o lecție cu copilul, deschideți tabla „🎈 Joacă liberă” și jucați până apare „Gata joaca pe azi!”. Reîncărcați pagina: minutele nu trebuie să se ia de la capăt.',

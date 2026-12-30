@@ -1,5 +1,7 @@
 # 🎬 Reclama 1: „Seara cu Maria” · sKOOLplay pentru părinții copiilor de grădiniță (3–6 ani)
 
+> ⚠️ **Hotărârea lui Flavian (30.12.2026): fără sigla sKOOLvers.** Finalul are doar sigla sKOOLplay și promisiunea. Unde scrie mai jos de sigla sKOOLvers, se sare peste ea (cadrul rămâne la fel, fără al doilea rând de siglă). Varianta completă, de dat lui Nano Banana, e în `docs/reclame/nano-banana/`.
+
 Pentru: **părinții copiilor de grădiniță (3–6 ani)**.
 Durata: **1:38,5 (98,5 s)**, 28 de cadre. Format: 16:9 (1920×1080), cu zona sigură 9:16 (608×1080, în centru) notată la fiecare cadru.
 Narator: **femeie, 35–40 de ani**, din afara cadrului (biblia §7). **Doar Kooli vorbește în cadru.** Oamenii nu vorbesc niciodată.
@@ -60,7 +62,7 @@ Dumneavoastră hotărâți cât timp și până la ce oră. Totul în română, 
 | F. Povestea și poienița | 1:00,0 – 1:13,0 | 18–21 | Kooli citește „Puiul de rață”; în 🌼 poienița lui Kooli apare iazul cu rața; Ana, în fundal, zâmbește | KOOLI: „Iese un pui mic și galben. Puiul face: mac, mac.” · „Uite!” · NARATOR: o mică surpriză, fără bănuți, fără reclame |
 | G. Gata pe azi | 1:13,0 – 1:20,0 | 22–23 | soarele de pe ecran apune („Gata pe azi!”); Kooli își ia la revedere și intră în tabletă; Maria îi face liniștită cu mâna | NARATOR: după minutele alese de dumneavoastră, soarele apune · KOOLI: „Gata! La revedere!” |
 | H. Noapte bună | 1:20,0 – 1:34,5 | 24–27 | 20:00, Maria în pat; din tabletă se aude „Noapte bună!”; povestea de noapte, ecranul se întunecă; Maria adoarme; Ana, ușurată, la ușă | KOOLI (din tabletă): „Noapte bună!” · NARATOR: povestea de noapte doar cu sunet · ce a învățat la grădiniță continuă acasă, în zece minute bune pe zi |
-| I. Finalul | 1:34,5 – 1:38,5 | 28 | Kooli salută; siglele sKOOLplay și sKOOLvers; „Fără reclame, fără străini” | NARATOR: „sKOOLplay. Fără reclame, fără străini.” |
+| I. Finalul | 1:34,5 – 1:38,5 | 28 | Kooli salută; sigla sKOOLplay (fără sigla sKOOLvers); „Fără reclame, fără străini” | NARATOR: „sKOOLplay. Fără reclame, fără străini.” |
 
 ---
 

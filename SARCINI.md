@@ -431,6 +431,11 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
   mesajul pentru părinți trimis ca anunț). Acasă: „Ideea zilei” 13 săptămâni, 24 de povești noi. Decizii: ordinea săptămânilor
   e o propunere, educatoarea alege; primăvara, „Împreună” deschide singur săptămâna „Primăvara”. Plan: `docs/gradinita/continut-plan.md`.
 - [ ] Conținutul de mai sus: verificat de o educatoare (hotărârea 7), apoi lista de voce (`voce-faza-2.md`) și ecranele copilului.
+- [x] Hotărât de Flavian (30.12): planul gratuit acasă are **15 minute pe zi** (în loc de 10), peste tot (școlari și 3–6 ani).
+- [x] Hotărât de Flavian (30.12): reclama 2 rămâne cu ochii căprui și pronunția „scul-plei”; Kooli încheie cu **„Învățăm prin joacă!”** (nu „Învățăm jucându-ne!”). Fără sigla sKOOLvers în reclame.
+- [x] Hotărât de Flavian (30.12): experimente cu lucruri de cumpărat, opționale și marcate „⚠️ s-ar putea să nu găsești tot în casă”: **mai târziu** (datele au de pe acum câmpul `deCumparat`).
+- [x] Hotărât de Flavian (30.12): grădinița, after-school-ul și Acasă 3–6 ani **pornesc pe live** în v141 („tot ce dezvoltăm
+  apare pe live, ca să putem testa”). Punctul de mai jos rămâne de făcut înainte de lansarea publică.
 - [ ] Înainte să pornim `ACASA_MICI` pe live: politica de confidențialitate pomenește copiii de 3–6 ani (doar prenume și vârstă)
   și o educatoare verifică textele (hotărârea 7).
 - [x] Grădinița, luna 1: grupe, personalul (invitații), copiii (și din Excel), biletele cu QR pentru părinți, prezența cu avizul

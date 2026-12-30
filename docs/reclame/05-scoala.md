@@ -1,5 +1,7 @@
 # 🎬 Reclama 5 · Școala primară: „O oră cu Elena”
 
+> ⚠️ **Hotărârea lui Flavian (30.12.2026): fără sigla sKOOLvers.** Finalul are doar sigla sKOOLplay și promisiunea. Unde scrie mai jos de sigla sKOOLvers, se sare peste ea (cadrul rămâne la fel, fără al doilea rând de siglă). Varianta completă, de dat lui Nano Banana, e în `docs/reclame/nano-banana/`.
+
 Pentru: **învățători (CP–IV), directori de școală, secretariat**. Durata: **98,0 s** (1:38,0). Format: 16:9 (1920×1080),
 cu zona sigură 9:16 (fereastra verticală de 608×1080 din centru) notată la fiecare cadru.
 Regulile sunt cele din `00-biblia-regizorului.md`. Dacă un asistent găsește aici ceva care contrazice biblia, are dreptate biblia

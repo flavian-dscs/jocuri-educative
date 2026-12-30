@@ -74,6 +74,7 @@ export function aratNoutati({ produs, superadmin = false }) {
   umbra.append(cutie);
   document.head.append(st);
   document.body.append(umbra);
-  gata.focus();
+  gata.focus({ preventScroll: true });
+  cutie.scrollTop = 0;
   return true;
 }

@@ -1,5 +1,7 @@
 # 🎬 Reclama 4: „16:00, ora de vârf” · sKOOLplay pentru after-school
 
+> ⚠️ **Hotărârea lui Flavian (30.12.2026): fără sigla sKOOLvers.** Finalul are doar sigla sKOOLplay și promisiunea. Unde scrie mai jos de sigla sKOOLvers, se sare peste ea (cadrul rămâne la fel, fără al doilea rând de siglă). Varianta completă, de dat lui Nano Banana, e în `docs/reclame/nano-banana/`.
+
 Pentru: **proprietarii și coordonatorii de after-school** (și, pe al doilea plan, părinții care aleg un after-school).
 Durata: **1:36,0 (96 s)**, 27 de cadre. Format: 16:9 (1920×1080), cu zona sigură 9:16 notată la fiecare cadru.
 Narator: **bărbat, ~45 de ani**, din afara cadrului (biblia §7). **Doar Kooli vorbește în cadru.**

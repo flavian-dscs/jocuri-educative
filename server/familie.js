@@ -3,7 +3,7 @@
 //  - Lecțiile se deschid în ordine: următoarea se deblochează când copilul o parcurge pe cea de acum
 //    (cel puțin 8 din 10 corecte), o sare printr-un test, sau o știe deja (3 stele, de exemplu de la școală).
 //  - Cu Premium, părintele poate debloca orice lecție și nu există limită de timp.
-//  - Gratuit: 10 minute pe zi. O lecție începută se poate termina chiar dacă timpul s-a scurs.
+//  - Gratuit: 15 minute pe zi. O lecție începută se poate termina chiar dacă timpul s-a scurs.
 const crypto = require('node:crypto');
 const { one, all, run, tx } = require('./db');
 const { hartaElev } = require('./harta');
@@ -15,14 +15,14 @@ const LA = require('./lectii-animate');
 LA.incarca(); // clasa pregătitoare: drumul e făcut din lecțiile animate (se citesc o dată, la pornire)
 
 const MATERII = ['matematica', 'romana', 'stiai']; // 💡 „Știai că?”: materia curiozităților, cu Sclipi
-const LIMITA_SEC = 10 * 60;
-// PERIOADA DE TEST: conturile gratuite NU au limita de 10 minute pe zi, ca să putem testa aplicația.
+const LIMITA_SEC = 15 * 60; // 15 minute pe zi în planul gratuit (Flavian, 30.12.2026; înainte 10)
+// PERIOADA DE TEST: conturile gratuite NU au limita de 15 minute pe zi, ca să putem testa aplicația.
 // LA LANSARE (când spunem „gata, publicăm pe live”): PERIOADA_DE_TEST = false. Pe Render se poate și fără
 // cod: LIMITA_ZILNICA=da pornește limita, LIMITA_ZILNICA=nu o oprește. Vezi SARCINI.md, „La lansare”.
 const PERIOADA_DE_TEST = true;
 const limitaActiva = () => (process.env.LIMITA_ZILNICA === 'da' ? true : process.env.LIMITA_ZILNICA === 'nu' ? false : !PERIOADA_DE_TEST);
 // 🎁 7 zile de Premium gratuit pentru fiecare cont nou, de la crearea lui (fără card, fără buton), apoi planul
-// gratuit (10 minute pe zi). Oprit în perioada de test; pornește singur la lansare (PERIOADA_DE_TEST = false).
+// gratuit (15 minute pe zi). Oprit în perioada de test; pornește singur la lansare (PERIOADA_DE_TEST = false).
 // Din Render, fără cod: PROBA_LA_INSCRIERE=da o pornește, PROBA_LA_INSCRIERE=nu o oprește.
 const probaLaInscriere = () => (process.env.PROBA_LA_INSCRIERE === 'da' ? true : process.env.PROBA_LA_INSCRIERE === 'nu' ? false : !PERIOADA_DE_TEST);
 const INTREBARI = 10;
@@ -93,7 +93,7 @@ function ramas(studentId, prem) {
 /**
  * Ce îi trebuie telefonului ca să păstreze limita zilnică și fără internet (public/js/timp-offline.mjs):
  * limita de acum, limita de după ce se termină Premium (contul gratuit) și până când e plătit Premium.
- * Așa, dacă părintele nu mai plătește, contul trece la 10 minute pe zi și când copilul e fără internet.
+ * Așa, dacă părintele nu mai plătește, contul trece la 15 minute pe zi și când copilul e fără internet.
  */
 function limiteOffline(studentId) {
   const ids = parintii(studentId);

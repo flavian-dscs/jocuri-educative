@@ -2,7 +2,7 @@
 // 🧸 Acasă 3–6 ani: regulile celor mici (minutele pe zi, setările alese de părinte, povestea de noapte, galeria).
 // Sunt separate de cele ale școlarilor (server/familie.js, server/setari-copil.js):
 // - timpul e mereu limitat (o sesiune scurtă, cu final liniștit, e parte din pedagogie, nu doar din plan):
-//   gratuit 10 minute pe zi (sau 5, dacă vrea părintele), cu Premium 15 sau 20 (implicit 15);
+//   gratuit 15 minute pe zi (sau 5 ori 10, dacă vrea părintele), cu Premium și 20 (implicit 20);
 // - 🌙 povestea de noapte nu intră în minute: cu Premium, una în fiecare seară; în planul gratuit, una pe săptămână,
 //   ca părintele să vadă ce primește cu Premium (decizia lui Flavian, 27.12.2026);
 // - fără bănuți, magazin, clasamente sau chat; oferta Premium o vede doar părintele (în spatele PIN-ului).
@@ -12,7 +12,7 @@ const Produse = require('./produse');
 
 db.exec(`CREATE TABLE IF NOT EXISTS mici_setari (
   student_id   INTEGER PRIMARY KEY,
-  minute       INTEGER,               -- NULL = implicit (10 gratuit, 15 cu Premium)
+  minute       INTEGER,               -- NULL = implicit (15 gratuit, 20 cu Premium)
   joaca_libera INTEGER NOT NULL DEFAULT 1,
   noapte       INTEGER NOT NULL DEFAULT 1,
   updated_at   TEXT NOT NULL DEFAULT (datetime('now'))
@@ -24,9 +24,9 @@ db.exec(`CREATE TABLE IF NOT EXISTS mici_noapte (
   PRIMARY KEY (student_id, zi)
 )`);
 
-const MINUTE_GRATUIT = [5, 10];
+const MINUTE_GRATUIT = [5, 10, 15];
 const MINUTE_PREMIUM = [5, 10, 15, 20];
-const IMPLICIT = { gratuit: 10, premium: 15 };
+const IMPLICIT = { gratuit: 15, premium: 20 };
 
 function setari(studentId) {
   const r = one('SELECT minute, joaca_libera, noapte FROM mici_setari WHERE student_id = ?', studentId);
@@ -96,7 +96,7 @@ function salveazaSetari(s, b = {}) {
   if ('minute' in b) {
     const n = b.minute == null ? null : Number(b.minute);
     if (n != null && !MINUTE_PREMIUM.includes(n)) throw Object.assign(new Error('Alegeți 5, 10, 15 sau 20 de minute.'), { status: 400 });
-    if (n != null && !prem && !MINUTE_GRATUIT.includes(n)) throw Object.assign(new Error('15 și 20 de minute pe zi sunt în Premium.'), { status: 403 });
+    if (n != null && !prem && !MINUTE_GRATUIT.includes(n)) throw Object.assign(new Error('20 de minute pe zi sunt în Premium.'), { status: 403 });
     v.minute = n;
   }
   if ('joaca_libera' in b) v.joaca_libera = !!b.joaca_libera;

@@ -311,7 +311,7 @@ async function loadMe() {
   pastreazaSarbatori(state.orgs.find((o) => o.id === state.orgId));
   preincarcaCatalog();
   // 🆕 „Ce e nou”: o dată pe dispozitiv, la prima intrare după o versiune nouă (încărcat doar la nevoie)
-  if (state.user && !noutatiCerute) {
+  if (state.user?.acord && !state.user.must_change_password && !noutatiCerute) {
     noutatiCerute = true;
     setTimeout(() => import('./noutati-fereastra.mjs').then((m) => m.aratNoutati({ produs: 'scoala', superadmin: !!state.user?.is_superadmin })).catch(() => {}), 1200);
   }

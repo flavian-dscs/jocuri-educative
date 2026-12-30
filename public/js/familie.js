@@ -193,7 +193,7 @@ async function drumul(c) {
     return d;
   } catch (e) {
     const vechi = !e.status && localStorage.getItem(`je_drum_${c.id}`);
-    // fără internet: limita de azi o socotește telefonul (și contul gratuit rămâne la 10 minute pe zi)
+    // fără internet: limita de azi o socotește telefonul (și contul gratuit rămâne la 15 minute pe zi)
     if (vechi) return { ...JSON.parse(vechi), offline: true, ramas: TimpOffline.ramasOffline(c.id) };
     throw e;
   }

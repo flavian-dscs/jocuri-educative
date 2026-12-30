@@ -11,7 +11,7 @@ Hotărârile lui Flavian (30.12.2026):
   cu buzele lipite sau un zâmbet larg cu dinții, dar **nemișcat**, fără silabe). Restul textului îl spune **NARATORUL,
   din afara cadrului**, pe care nu îl vedem niciodată.
 - **Stil:** **totul animat 3D**, ca un film de familie modern; oamenii sunt animați 3D, în același stil cu Kooli.
-- **Finalul:** siglele **sKOOLplay** și **sKOOLvers**, promisiunea **„Fără reclame, fără străini”** (doar unde e vorba de
+- **Finalul:** doar sigla **sKOOLplay** (fără sigla sKOOLvers: hotărârea lui Flavian, 30.12.2026), promisiunea **„Fără reclame, fără străini”** (doar unde e vorba de
   copii) și, **doar în reclama pentru școli**, **„45 de zile gratuit pentru școli”** (oferta există doar pentru școli;
   la grădiniță și after-school nu o scriem până nu hotărăște Flavian).
 

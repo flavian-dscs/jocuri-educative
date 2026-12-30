@@ -240,7 +240,7 @@ export async function porneste() {
   const id = q.get('l');
   if (COPIL) {
     INFO = await apiCopil('/lectie-animata').catch((e) => {
-      // fără internet: lecția merge, iar limita de azi o socotește telefonul (contul gratuit: 10 minute pe zi)
+      // fără internet: lecția merge, iar limita de azi o socotește telefonul (contul gratuit: 15 minute pe zi)
       if (!e.status) COPIL_OFFLINE = COPIL;
       COPIL = null;
       return null;

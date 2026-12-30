@@ -45,7 +45,7 @@ export default [
     ],
     note: [
       'Varianta pentru cei mici se deschide treptat. Până atunci, la adăugarea copilului apar doar clasele (de la pregătitoare la a IV-a).',
-      'La cei mici timpul este mereu limitat: 10 minute pe zi în planul gratuit (sau 5, dacă vreți mai puțin), 15 sau 20 cu Premium.',
+      'La cei mici timpul este mereu limitat: 15 minute pe zi în planul gratuit (sau 5 ori 10, dacă vreți mai puțin), 20 cu Premium.',
       '🌙 Povestea de noapte are doar sunet, iar ecranul se întunecă încet; nu intră în minutele zilei. Butonul 🌙 apare seara, de la ora 18. În planul gratuit este una pe săptămână (în aceeași seară se poate relua), cu Premium în fiecare seară. După ora de culcare rămâne doar povestea.',
       'Cuvintele lui Kooli sunt înregistrate cu vocea lui. Povestea de noapte este citită de Povestitoare; dacă vocea ei nu este disponibilă, textul apare mare, ca să-l citiți dumneavoastră.',
       'Picturile copilului se păstrează în galeria lui, fără bănuți. Interfața celor mici este separată de cea a școlarilor: nu are bănuți, magazin, clasamente sau chat, iar ofertele vă sunt arătate doar dumneavoastră, în setări, niciodată copilului.',
