@@ -13,7 +13,13 @@
 // Poveștile („povesti”, „adevarate”) le citește Geo, povestitorul (vocea B din kooli-voci.json, cu modelul și setările
 // lui): fișierele lui merg în public/audio/kooli/texte/B/<xx>/<cheie>.mp3 (Flavian, 30.12.2026).
 import { createHash } from 'node:crypto';
-import { mkdir, readFile, writeFile, copyFile, access } from 'node:fs/promises';
+import { mkdir, readFile, writeFile, copyFile, access, link, unlink } from 'node:fs/promises';
+
+// pune înregistrarea în public/ ca legătură fixă (hard link) la fișierul din cache, ca să nu ocupe de două ori discul
+async function pune(sursa, tinta) {
+  await unlink(tinta).catch(() => {});
+  await link(sursa, tinta).catch(() => copyFile(sursa, tinta));
+}
 import { createRequire } from 'node:module';
 import os from 'node:os';
 import path from 'node:path';
@@ -486,7 +492,7 @@ if (comanda === 'colecteaza') {
       if (await exista(tinta)) {
         if (cuLitere && !refacute.has(k)) {
           if (await exista(sursa)) {
-            await copyFile(sursa, tinta);
+            await pune(sursa, tinta);
             refacute.add(k);
             puse++;
             continue;
@@ -498,7 +504,7 @@ if (comanda === 'colecteaza') {
       }
       if (await exista(sursa)) {
         await mkdir(path.dirname(tinta), { recursive: true });
-        await copyFile(sursa, tinta);
+        await pune(sursa, tinta);
         puse++;
       } else lipsa.set(c, { cheie: c, ...j });
     }
