@@ -9,13 +9,13 @@ export const LUME = { w: 1600, h: 900 };
 // fata: [ochii, gura], ca fracție din înălțime, de la tălpi (pentru regula „fața vorbitorului e în cadru”).
 export const PERSONAJE = {
   kooli: { fata: [0.5, 0.31], nume: 'Kooli', inaltime: 1, voce: 'Geo (Povestitorul, vocea de băiat din povești; hotărârea lui Flavian, 30.12.2026)', vocId: 'flT7eoDJclYSobTEQL4e' },
-  zum: { fata: [0.63, 0.47], nume: 'Zum', inaltime: 0.25, zboara: true, voce: null, provizoriu: '§9.4: nu are încă voce (fată, voce subțire, de creat)' },
-  bombanel: { fata: [0.55, 0.31], nume: 'Bombănel', inaltime: 0.9, lat: 1.4, zboara: true, voce: null, provizoriu: '§9.4: nu are încă voce (băiat, de creat)' },
+  zum: { fata: [0.63, 0.47], nume: 'Zum', inaltime: 0.25, zboara: true, voce: 'Madie cu tonul ridicat, voce de personaj mic (hotărârea lui Flavian, 30.12.2026)', vocId: 'QGk6UMZazFYyWEsvSHfA' },
+  bombanel: { fata: [0.55, 0.31], nume: 'Bombănel', inaltime: 0.9, lat: 1.4, zboara: true, voce: 'Bogdan (melancolic) cu tonul ridicat, voce de copil (hotărârea lui Flavian, 30.12.2026)', vocId: '5asM3ZxsegvXfXI5vqKQ' },
   ana: { fata: [0.74, 0.635], nume: 'Ana', inaltime: 1.1, voce: 'Amalia (voce de desene animate; hotărârea lui Flavian, 30.12.2026)', vocId: '1D1BR2SGxr72ra3HeuvX' },
   matei: { fata: [0.74, 0.635], nume: 'Matei', inaltime: 1.1, voce: 'Mihai Andrei cu tonul ridicat, voce de copil (hotărârea lui Flavian, 30.12.2026)', vocId: 'tdTvP98xlO1jnpK9k3dS' },
   inimi: { fata: [0.72, 0.59], nume: 'Inimi', inaltime: 0.9, voce: 'Antonia', vocId: '3z9q8Y7plHbvhDZehEII' },
   bufi: { fata: [0.61, 0.52], nume: 'Bufi', inaltime: 1.0, voce: 'Vasile Poenaru', vocId: '9nKRcmsd1bEJbszIZ2HO' },
-  ursi: { fata: [0.85, 0.705], nume: 'Ursi', inaltime: 1.3, voce: 'Maria (temporar, vocea lui Hori)', vocId: 'xG4i052SgPq8z1xDiWBg', provizoriu: '§9.4: vocea definitivă a lui Ursi' },
+  ursi: { fata: [0.85, 0.705], nume: 'Ursi', inaltime: 1.3, voce: 'Livox Resonance, groasă și caldă (hotărârea lui Flavian, 30.12.2026)', vocId: 'em7RVQKNquZP4In6lbBA' },
   banu: { fata: [0.73, 0.53], nume: 'Banu', inaltime: 0.9, voce: 'Ciprian Pop', vocId: 'h3aQ5g69oxB0wpernpfx' },
 };
 
