@@ -446,18 +446,20 @@ export default [
   },
   {
     id: 'scoala-setari',
-    titlu: 'Cum aleg vacanța intersemestrială și ce văd elevii la provocarea zilei?',
+    titlu: 'Cum aleg vacanța intersemestrială, ce văd elevii la provocarea zilei și dacă apar sărbătorile religioase?',
     roluri: ['director'],
     pagini: ['/scoala/:orgId'],
-    cuvinte: 'setari scoala vacanta intersemestriala calendar provocarea zilei obiectiv comun clasament serii',
+    cuvinte: 'setari scoala vacanta intersemestriala calendar provocarea zilei obiectiv comun clasament serii sarbatori religioase paste craciun colinde biblie religie ascund',
     pasi: [
       'Meniu → **🏠 Panoul școlii**.',
       'Coborâți la cardul **⚙️ Setările școlii**.',
+      'Bifați sau debifați **🕯️ Sărbătorile religioase și poveștile din Biblie** (de la început e bifată).',
       'Bifați sau debifați **🎯 La provocarea zilei, elevii văd obiectivul comun al clasei**.',
       'La **📅 Vacanța intersemestrială**, alegeți din listă săptămâna stabilită de inspectoratul județean.',
     ],
     note: [
       'Setările se salvează imediat.',
+      'Fără bifa **🕯️ Sărbătorile religioase și poveștile din Biblie**, la școală jocurile nu mai pun întrebări despre Paște, Crăciun sau colinde, iar cărțile despre aceste sărbători, modelul de colorat „Oul de Paște” și tema „Biblia și credințele lumii” de la Povești adevărate nu mai apar. Lecțiile din programă (de exemplu colindele, la Muzică) rămân în listă: învățătorul alege dacă le predă. Acasă, în aplicația familiei, se vede tot. Schimbarea se vede pe un dispozitiv după ce pagina se reîncarcă.',
       'Cu bifa pusă, elevii văd ce face clasa împreună, nu zilele colegilor. Fără bifă, fiecare copil își vede doar zilele lui. Învățătorii văd mereu zilele fiecărui elev.',
       'Celelalte vacanțe și zilele libere sunt deja în platformă. În vacanță, seriile copiilor la provocarea zilei nu se rup.',
     ],

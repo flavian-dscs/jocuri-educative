@@ -27,6 +27,12 @@ function seteaza(produs, da) {
   run('INSERT INTO setari (cheie, valoare) VALUES (?, ?) ON CONFLICT(cheie) DO UPDATE SET valoare = excluded.valoare', `produs_${produs}`, da ? 'da' : 'nu');
   return pornit(produs);
 }
+// 🚀 Lansarea pe live (Flavian, 30.12.2026: „Pune pe live”): pe Render, o singură dată, cele trei produse pornesc.
+// Rămâne semnul `lansare_produse_v141`, așa că un produs oprit apoi din platformă rămâne oprit. Testele (fără RENDER) nu sunt atinse.
+if (process.env.RENDER && !one('SELECT 1 FROM setari WHERE cheie = ?', 'lansare_produse_v141')) {
+  for (const k of Object.keys(PRODUSE)) seteaza(k, true);
+  run('INSERT INTO setari (cheie, valoare) VALUES (?, ?)', 'lansare_produse_v141', new Date().toISOString());
+}
 const stare = () => Object.entries(PRODUSE).map(([cheie, p]) => ({ cheie, nume: p.nume, variabila: p.env, pornit: pornit(cheie), comutator: deUnde(cheie) }));
 
 // copiii de 3–6 ani din aplicația familiei: nivel = 'gradinita' și vârsta (fără data nașterii). `grade` rămâne 0, ca nimic

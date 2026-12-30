@@ -45,12 +45,13 @@ export default [
     ],
     note: [
       'Varianta pentru cei mici se deschide treptat. Până atunci, la adăugarea copilului apar doar clasele (de la pregătitoare la a IV-a).',
-      'La cei mici timpul este mereu limitat: 10 minute pe zi în planul gratuit (sau 5, dacă vreți mai puțin), 15 sau 20 cu Premium.',
+      'La cei mici timpul este mereu limitat: 15 minute pe zi în planul gratuit (sau 5 ori 10, dacă vreți mai puțin), 20 cu Premium.',
       '🌙 Povestea de noapte are doar sunet, iar ecranul se întunecă încet; nu intră în minutele zilei. Butonul 🌙 apare seara, de la ora 18. În planul gratuit este una pe săptămână (în aceeași seară se poate relua), cu Premium în fiecare seară. După ora de culcare rămâne doar povestea.',
       'Cuvintele lui Kooli sunt înregistrate cu vocea lui. Povestea de noapte este citită de Povestitoare; dacă vocea ei nu este disponibilă, textul apare mare, ca să-l citiți dumneavoastră.',
       'Picturile copilului se păstrează în galeria lui, fără bănuți. Interfața celor mici este separată de cea a școlarilor: nu are bănuți, magazin, clasamente sau chat, iar ofertele vă sunt arătate doar dumneavoastră, în setări, niciodată copilului.',
       'Jocurile se potrivesc vârstei: la 3 ani copilul alege între 2 imagini și numără până la 3; la 4 ani, 3 imagini și până la 5; la 5–6 ani, mai multe imagini și până la 10. Nu există cronometru, iar la o greșeală Kooli spune doar „Mai încearcă!”; după a doua încercare răspunsul bun strălucește.',
       'Despre copil păstrăm doar prenumele și vârsta: nu cerem data nașterii, CNP-ul sau adresa.',
+      'La prima deschidere a fiecărei căsuțe și a fiecărui joc din 🎪 Joacă apare o prezentare foarte scurtă, cu imagini mari: povestea, ce are de făcut, cum (atinge, trage) și ce învață. Copilul apasă ▶ și începe. Kooli o citește doar unde textul e înregistrat cu vocea lui.',
     ],
   },
   {
@@ -257,6 +258,30 @@ export default [
     ],
   },
   {
+    id: 'familie-joaca-libera',
+    titlu: 'Cum pornesc joaca liberă după lecții (cât timp și ce jocuri)?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'joaca libera joc liber recompensa rasplata dupa lectii timp de joaca minute pe zi ce jocuri lumea cuburilor orasul bataia culorilor sah carti domino piese gradina traseu deblocare lacat ora de culcare',
+    pasi: [
+      'În **👪 Zona părintelui**, la copil, apăsați **⚙️ Setări**.',
+      'La **🎈 Joacă liberă**, porniți **Joacă liberă după lecții** (e oprită până o porniți dumneavoastră).',
+      'La **Câte minute pe zi?**, alegeți 10, 15, 20, 30, 45 sau 60 de minute.',
+      'La **Când se deschide?**, alegeți **După lecțiile de azi** (și câte lecții reușite), **După câteva minute de învățat** (și câte minute) sau **Oricând**.',
+      'La **Ce jocuri intră în joaca liberă?**, bifați jocurile pe care le poate juca: Lumea Cuburilor, Orașul sKOOLplay, Bătălia Culorilor, Piese de construit, Cărțile lui Kooli, Domino cu Kooli, Șah, Grădina mea, Traseul meu.',
+      'Dacă vreți, alegeți și orele, la **De la ce oră?** și **Până la ce oră?**. Alegerile se salvează singure.',
+      'Pe ecranul copilului apare butonul **🎈 Joacă liberă**: cu lacăt și „Mai ai o lecție și se deschide!” până termină lecțiile, apoi cu minutele rămase azi.',
+    ],
+    note: [
+      'Cât e pornită, jocurile bifate apar doar pe tabla „🎈 Joacă liberă”, iar cele nebifate nu apar deloc. Lecțiile, poveștile, „Hai la joacă” cu întrebări, jocurile clasei și atelierul de pictură rămân mereu deschise și nu se scad din minutele de joacă.',
+      'Minutele se numără pe server, pe ziua din România: o reîncărcare a paginii sau alt telefon nu le iau de la capăt. A doua zi, joaca liberă se închide din nou până la lecții.',
+      'Odată deschisă, joaca liberă rămâne deschisă toată ziua; se termină doar minutele. Copilul vede tot timpul cât mai are (🎈 pe ecranul jocului), iar la final apare „Gata joaca pe azi! Mâine iar.”, după un minut în care termină liniștit ce a început.',
+      'Ora de culcare oprește oricum joaca. Dacă ați ales o limită la „⏱️ Timpul pe zi”, minutele de joacă liberă intră și ele în ea.',
+      'Fără serii de zile, fără cutii cu surprize și fără nimic de cumpărat: joaca liberă e doar răsplata de după lecții.',
+      'Cât s-a jucat azi vedeți în zona părintelui, la copil; pe toată săptămâna și pe fiecare joc, în **📊 Săptămâna**.',
+    ],
+  },
+  {
     id: 'familie-setari-joc',
     titlu: 'Cum opresc jocul în direct cu prietenii sau repetarea la microfon?',
     roluri: ['parinte'],
@@ -314,6 +339,24 @@ export default [
       'Un joc închis spune copilului când se deschide: singur, după un număr de lecții terminate, sau ales de copil din **🗝️ Cufărul cu jocuri**, cu cheile câștigate învățând.',
       'Cu un prieten se joacă doar cu prietenii aprobați de dumneavoastră. Timpul din jocuri intră în limita pe zi.',
       'Ca la clasă, printre întrebările cu variante apar și formate noi: Adevărat sau nu?, Unește perechile, Ordonează, Sortează în coșuri, Dreapta numerelor și Scrie răspunsul (cu tastele de pe ecran). La pregătitoare și clasa I nu au cronometru; jucat online cu un prieten, întrebările rămân clasice.',
+    ],
+  },
+  {
+    id: 'familie-cum-se-joaca',
+    titlu: 'Cum află copilul ce are de făcut într-un joc (❓ Cum se joacă)?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'cum se joaca tutorial prezentare reguli ce am de facut scop tel obiectiv ce invat ce invata abilitati poveste instructiuni ajutor joc nou prima data intrebare semn de intrebare unde merg de ce explicatie arata pe ecran',
+    pasi: [
+      'Prima dată când copilul deschide un joc, apare o prezentare scurtă: 📖 o poveste cu personajele noastre, 🎯 **Ce ai de făcut**, 🕹️ **Cum joci** (pe telefon și pe calculator) și 🧠 **Ce înveți**.',
+      'Cu **Arată-mi pe ecran ▶** urmează 2–4 pași: butonul adevărat al jocului se luminează și scrie, pe scurt, la ce folosește. La ultimul pas copilul apasă **Am înțeles, hai să jucăm!**. Cu **Sar peste** intră direct în joc.',
+      'Oricând mai târziu, în bara de sus a jocului (sau pe cartonașul cu regulile, la jocurile clasei) butonul **❓ Cum se joacă** deschide din nou prezentarea.',
+    ],
+    note: [
+      'Prezentarea apare singură o singură dată pe fiecare telefon, tabletă sau calculator (ținută minte pe dispozitiv). Dacă alt copil folosește același dispozitiv, o deschide cu ❓.',
+      'Toate jocurile copiilor au prezentarea: cele 19 jocuri ale clasei, jocurile de acasă (orașul, Lumea Cuburilor, șahul, cărțile, atelierul, muzeul și celelalte) și jocurile celor mici (3–6 ani).',
+      'Prezentările nu cer nimic de cumpărat și nu pun presiune („nu-ți pierde seria”): spun doar ce e de făcut, cum și ce învață copilul.',
+      'Butonul 🔊 apare doar unde Kooli are textul înregistrat cu vocea lui; până atunci prezentarea e doar scrisă (la cei mici, cu imagini mari).',
     ],
   },
   {
@@ -591,6 +634,7 @@ export default [
     pasi: [
       'Pe ecranul copilului, la jocuri, apăsați **Orașul sKOOLplay** (dacă nu apare, copilul îl poate alege din Cufărul cu jocuri).',
       'Copilul conduce mașinuța cu joystick-ul de pe ecran (pe calculator, cu săgețile) și oprește în cercul galben din fața unei clădiri. Butonul **🗺️** arată harta: atinge o clădire și o săgeată portocalie îl duce acolo.',
+      'Sus, în stânga, bannerul **🎯 Acum:** arată mereu ce are copilul de făcut: tura, misiunea sau, dacă nu a ales nimic, o meserie propusă (de exemplu „Du-te la 🥖 Brutărie și lucrează ca brutar”). Busola rotundă din banner și săgeata portocalie de deasupra mașinii arată încotro e ținta, iar dedesubt scrie distanța și **💡 De ce:** (la ce e bună). După o tură sau o misiune apare singură următoarea propunere; cu **🔀 Altceva** copilul primește altă propunere, iar **❓ Cum se joacă** deschide din nou prezentarea jocului.',
       'La o clădire cu meserie, apasă **▶ Începe tura**: conduce pe rând până la clădirile arătate și răspunde la câte o întrebare pe măsura clasei.',
       'Din marginea orașului pleacă patru drumuri spre 🛣️ Drumul mare, o șosea care înconjoară orașul: are un tunel prin munte, rampe pentru sărituri 🦘, plăci turbo ⚡, o cale ferată cu barieră și un tren care trece, plus patru locuri de vizitat la capătul drumurilor (🎡 Târgul, 🚜 Cariera de nisip, ⛰️ Cabana de la munte și, după cartier, 🍎 Livada, 🦋 Grădina fluturilor sau ⛵ Debarcaderul).',
       'Harta mică din dreapta sus arată drumurile din jur; atinsă, se deschide harta mare. Sub ea sunt butoanele „📋 Ce am de făcut” (lista de misiuni), „📯” (claxonul) și „🌙” (zi sau noapte). Pe calculator: H claxonează, M deschide harta, N schimbă ziua cu noaptea, J deschide lista.',

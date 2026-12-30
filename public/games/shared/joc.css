@@ -313,3 +313,8 @@ html.acasa .bara .titlu { white-space: nowrap; overflow: hidden; text-overflow: 
   .bara-stanga { flex: 1 1 auto; }
   .bara-dreapta { flex-wrap: wrap; justify-content: flex-end; margin-left: auto; }
 }
+
+/* ❓ „Cum se joacă”: butonul prezentării (public/js/tutorial.mjs), lângă titlul regulilor */
+.card.reguli h2.cu-tutorial { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.card.reguli .btn-tutorial { font-size: .95rem; }
+.card.reguli.pliat > .btn-tutorial { margin: 6px 0 2px; }

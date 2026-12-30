@@ -69,8 +69,8 @@ test('familie: cont, drum, limită, premium, școală', async () => {
     let d = (await p('GET', `/copii/${ana.id}/drum`)).body;
     assert.deepEqual(d.materii.map((m) => m.subject), ['romana', 'matematica', 'engleza', 'dezvoltare', 'arte', 'muzica', 'stiai']);
     assert.ok(d.materii.find((m) => m.subject === 'matematica').unitati.flatMap((u) => u.lectii).every((l) => l.programa && l.animata), 'fiecare lecție: din programă, cu lecția ei animată');
-    // fără internet, telefonul păstrează limita: după Premium, contul gratuit are 10 minute pe zi
-    assert.equal(d.limite.fara_premium, 600);
+    // fără internet, telefonul păstrează limita: după Premium, contul gratuit are 15 minute pe zi
+    assert.equal(d.limite.fara_premium, 900);
     assert.ok(d.limite.zi && 'premium_pana' in d.limite);
     const mate = d.materii.find((m) => m.subject === 'matematica').unitati.flatMap((u) => u.lectii);
     assert.equal(mate[0].blocata, false);
@@ -116,7 +116,7 @@ test('familie: cont, drum, limită, premium, școală', async () => {
     assert.equal(lm[2].blocata, true);
     assert.ok(one('SELECT COUNT(*) AS n FROM answers WHERE student_id = ? AND class_id IS NULL', ana.id).n >= 30);
 
-    // limita zilnică: 10 minute
+    // limita zilnică: 15 minute
     F.adaugaTimp(ana.id, 900);
     assert.equal((await p('POST', `/copii/${ana.id}/lectie/${mate[1].id}/start`, {})).status, 429);
     assert.equal((await p('GET', `/copii/${ana.id}/drum`)).body.ramas, 0);
@@ -281,7 +281,7 @@ test('limita pe zi: cea pusă de părinte se aplică și la Premium și în peri
     process.env.LIMITA_ZILNICA = 'da';
     assert.equal(F.ramas(s.id), null, 'Premium fără limită pusă');
     assert.equal(F.limitaSec(s.id, false), F.LIMITA_SEC, 'fără Premium: limita contului');
-    assert.equal(F.ramas(s.id, false), 0, 'cele 700 s de azi depășesc limita contului');
+    assert.equal(F.ramas(s.id, false), F.LIMITA_SEC - 700, 'fără Premium: din limita contului se scad cele 700 s de azi');
   } finally {
     if (vechi === undefined) delete process.env.LIMITA_ZILNICA;
     else process.env.LIMITA_ZILNICA = vechi;

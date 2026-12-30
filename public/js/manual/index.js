@@ -17,6 +17,17 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 141,
+    puncte: [
+      '🕯️ **Sărbătorile religioase și poveștile din Biblie** sunt la alegerea școlii: în „⚙️ Setările școlii”, directorul poate scoate bifa. Fără ea, jocurile nu mai pun întrebări despre Paște, Crăciun sau sfinți, iar cărțile, modelele din Atelier și tema „Credințe” din Povești adevărate nu mai apar la școală. Bifa e pusă de la început.',
+      '🆕 La prima intrare după o versiune nouă apare o dată fereastra „Ce e nou”, cu noutățile pentru școală; „Am înțeles” o închide. Lista rămâne aici, în manual.',
+      '❓ **Cum se joacă**: pe ecranul de pregătire al jocurilor de pe tablă, lângă reguli, butonul „❓ Cum se joacă” arată elevilor povestea jocului, ce au de făcut, cum se joacă și ce învață. La școală nu se deschide singur.',
+      '👪 **Pentru familii**: „🎈 Joacă liberă” după lecții, cu minutele și jocurile alese de părinte, numărate pe server; prezentarea „❓ Cum se joacă” la fiecare joc; în Orașul sKOOLplay, bannerul „🎯 Acum” cu „💡 De ce” și busola spre țintă.',
+      'Restul noutăților sunt pentru grădinițe și after-school-uri (plata în plus se scade singură din luna următoare); le găsiți în manualele lor.',
+      '⏱️ Acasă, planul gratuit are acum **15 minute pe zi** (în loc de 10), și la cei mici; grădinița, after-school-ul și aplicația pentru 3–6 ani sunt pornite pe live.',
+    ],
+  },
+  {
     versiune: 140,
     puncte: [
       '🔧 **Piese de construit** (în meniul clasei, la „Pe tablă”): 96 de fișe pentru piese cu butoni, de orice marcă, pe niveluri de la grădiniță la clasa a IV-a. Fișa clasei și a clasei de dinainte se tipăresc (lista pieselor, pașii, întrebarea de la final) sau se arată pe tablă, pas cu pas, în 3D.',

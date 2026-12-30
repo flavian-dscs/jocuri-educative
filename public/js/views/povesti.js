@@ -2,7 +2,8 @@
 // evidențiată), apoi întrebări de înțelegere. Răspunsurile corecte hrănesc mascota clasei.
 import { api } from '../api.js';
 import { h, pageHead, toast, modal } from '../ui.js';
-import { cartiClasa, DIFICULTATI } from '../carti/index.js';
+import { cartiScoala as cartiClasa, DIFICULTATI, textCarte } from '../carti/index.js';
+import { faraSarbatori, filtreazaSarbatori } from '../sarbatori.js';
 import { desenMascota } from './mascota.js';
 import { sunet, confetti } from '../sunete.js';
 import { areVoce, citeste as citesteVoce, opreste as opresteVocea, sfatVoce } from '../voce.js';
@@ -60,7 +61,10 @@ export async function povestiPagina({ params }) {
   const pentruTabla = (p) => ({ ...p, pagini: p.pagini.map((g) => ({ ...g, scena: h('div', { class: 'ad-scena-scoala' }, scenaAdevarata(h, g.scena, p.id)), adevarata: true })) });
 
   async function listaAdevarate() {
-    const { MATERII, povestiMaterie } = await import('../adevarate/index.js');
+    const { MATERII: TOATE_TEMELE, povestiMaterie: dinTema } = await import('../adevarate/index.js');
+    // 🕯️ fără „Biblia și credințele lumii” și fără poveștile despre sărbătorile religioase, dacă școala le-a oprit
+    const MATERII = faraSarbatori() ? TOATE_TEMELE.filter((x) => x.id !== 'credinte') : TOATE_TEMELE;
+    const povestiMaterie = async (id) => filtreazaSarbatori(await dinTema(id), textCarte);
     const cit = citite();
     const m = MATERII.find((x) => x.id === temaAdevarata);
     if (!m) {

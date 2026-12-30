@@ -234,6 +234,7 @@ export function joacaEcran(loc, o) {
     const zona = h('div', { class: 'm-zona-joc' });
     loc.replaceChildren(zona);
     JOCURI[id](zona, { ...o, joc: id, laFinal: o.inDrum ? o.laFinal : meniu });
+    import('../tutorial.mjs').then((T) => T.intro(`mici-joaca-${id}`)).catch(() => {}); // ❓ prima dată: prezentarea jocului
   };
   if (o.deschide && JOCURI[o.deschide]) porneste(o.deschide);
   else meniu();

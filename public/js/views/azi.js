@@ -91,7 +91,7 @@ export async function aziPagina({ params }) {
       const asteapta = modal({ title: '📖 Ce poveste citim?', body: h('div', { class: 'muted' }, 'Se încarcă cărțile…') });
       let lista = [];
       try {
-        lista = await import('../carti/index.js').then((M) => M.cartiClasa(Math.min(4, Math.max(1, c.grade || 1))));
+        lista = await import('../carti/index.js').then((M) => M.cartiScoala(Math.min(4, Math.max(1, c.grade || 1))));
       } catch {
         lista = POVESTI.filter((p) => p.clasa === c.grade);
       }

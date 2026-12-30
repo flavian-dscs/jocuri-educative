@@ -18,7 +18,7 @@ episod al fiecărui volum se termină cu „Va urma…” (`final: 'va-urma'`) �
 | **Bombănel** (`p: 'bombanel'`) | un nor gri, bosumflat | singur și trist la început (de aceea suflă în lumini și plouă); din episodul 7 al volumului 1 e prieten |
 | **Umbrel** (`p: 'umbrel'`) | o umbră jucăușă cu ochi galbeni | apare la finalul volumului 1; în volumul 2 a luat culorile orașului |
 | **Ana** (👧) și **Matei** (🧒) | copiii din Orașul Isteț | prietenii lui Kooli; cresc odată cu cititorii (în fiecare volum sunt cu o clasă mai mari) |
-| Mascotele aplicației | `cifo`, `bipo`, `feni`, `labo`, `clepsi`, `globi`, `noti`, `penso`, `semi`, `banu`, `bali`, `bufi`, `frunzi`, `iepu`, `inimi`, `poni`, `sclipi`, `scutu`, `trusi`, `ursi` | locuitorii orașului (Cifo e profesorul de matematică, Labo cercetătorul, Clepsi ceasornicarul, Bipo bibliotecarul, Noti muzicianul, Penso pictorul, Globi exploratorul) |
+| Mascotele aplicației | `cifo`, `bipo`, `feni`, `labo`, `clepsi`, `globi`, `noti`, `penso`, `semi`, `banu`, `bali`, `bufi`, `frunzi`, `iepu`, `inimi`, `poni`, `sclipi`, `scutu`, `trusi`, `ursi` | locuitorii orașului (Cifo e profesorul de matematică, Labo cercetătorul, Clepsi ceasornicarul, Bipo bibliotecara (fată), Noti muzicianul, Penso pictorul, Globi exploratorul) |
 
 **Puterea fulgerului** (primită în volumul 1, episodul 1):
 1. ⚡ **Viteza fulgerului**: aleargă și zboară foarte repede (dar „repede, cu grijă”).

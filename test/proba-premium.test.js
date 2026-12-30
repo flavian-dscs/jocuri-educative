@@ -1,5 +1,5 @@
 'use strict';
-// 🎁 7 zile de Premium gratuit la crearea contului (doar după lansare), apoi planul gratuit (10 minute pe zi),
+// 🎁 7 zile de Premium gratuit la crearea contului (doar după lansare), apoi planul gratuit (15 minute pe zi),
 // și mesajul „mâine se termină” o singură dată.
 process.env.DB_FILE = ':memory:';
 process.env.LIMITA_ZILNICA = 'da';
@@ -12,7 +12,7 @@ const { one, all, run } = require('../server/db');
 const F = require('../server/familie');
 const N = require('../server/notificari');
 
-test('proba Premium la înscriere: oprită în teste, 7 zile după lansare, apoi 10 minute pe zi', async () => {
+test('proba Premium la înscriere: oprită în teste, 7 zile după lansare, apoi 15 minute pe zi', async () => {
   ensureSuperadmin();
   const server = createApp().listen(0);
   await new Promise((r) => server.once('listening', r));
@@ -75,14 +75,14 @@ test('proba Premium la înscriere: oprită în teste, 7 zile după lansare, apoi
     assert.equal(mesaje().at(-1), 'Mai aveți o zi de Premium');
     run("UPDATE parents SET abonament = NULL, abonament_plan = NULL, abonament_anulat = 0 WHERE id = ?", p.id);
 
-    // după cele 7 zile: planul gratuit, 10 minute pe zi
+    // după cele 7 zile: planul gratuit, 15 minute pe zi
     run('UPDATE parents SET premium_until = ? WHERE id = ?', new Date(Date.now() - 1000).toISOString(), p.id);
     eu = (await b('GET', '/eu')).body;
     assert.equal(eu.parinte.premium, false);
     assert.equal(eu.parinte.plan.bun_venit, null);
     assert.equal(eu.parinte.plan.proba, false);
     assert.equal(F.ramas(copil.id), F.LIMITA_SEC);
-    assert.equal(F.LIMITA_SEC, 600);
+    assert.equal(F.LIMITA_SEC, 900);
 
     // comutatorul oprit din Render: contul nou nu mai primește nimic
     process.env.PROBA_LA_INSCRIERE = 'nu';

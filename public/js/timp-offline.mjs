@@ -1,7 +1,7 @@
 // Limita zilnică și fără internet (aplicația pentru familii).
 // Când e internet, serverul numără timpul. Fără internet, telefonul ține minte ultima stare primită
 // (cât timp mai rămăsese azi, limita contului și până când e plătit Premium) și numără singur minutele.
-// Dacă Premium expiră între timp, contul trece la limita contului gratuit (10 minute pe zi) și offline.
+// Dacă Premium expiră între timp, contul trece la limita contului gratuit (15 minute pe zi) și offline.
 const ziRo = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(new Date());
 const cheieStare = (id) => `je_timp_${id}`;
 const cheieFolosit = (id) => `je_timp_off_${id}`;

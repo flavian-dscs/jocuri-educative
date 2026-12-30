@@ -260,6 +260,7 @@ async function porneste() {
   await incarcaInfo();
   ruta();
   baraDemo();
+  import('../noutati-fereastra.mjs').then((m) => m.aratNoutati({ produs: AS ? 'afterSchool' : 'gradinita', superadmin: stare.eu.user.is_superadmin })); // 🆕
 }
 
 // 🎬 bara de jos a centrului demo, ca la școala demo: în ce cont sunteți acum și trecerea, fără parole, la director,

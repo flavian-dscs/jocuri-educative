@@ -33,11 +33,29 @@ const CSS = `
 .om-puzzle { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3px; width: min(100%, 260px); margin: 0 auto; }
 .om-puzzle span { aspect-ratio: 1; display: grid; place-items: center; border-radius: 6px; font-size: 1.3rem; background: #ede9fe; }
 .om-puzzle span.gol { background: #f1f5f9; color: #cbd5e1; font-size: .9rem; }
+/* 🎯 „Acum: …” (bannerul din familie.js, logica în oras-scop.mjs): ia locul etichetelor cu ținta și cu tura */
+.lume-ecran.oras .oras-scop { position: absolute; left: calc(10px + env(safe-area-inset-left)); top: 10px; z-index: 2; display: flex; gap: 10px; align-items: flex-start; max-width: min(460px, calc(100% - 150px)); background: #fffffff2; color: #1e293b; border: 3px solid #f97316; border-radius: 18px; padding: 8px 10px; box-shadow: 0 3px 12px #0003; cursor: pointer; }
+.oras-scop .txt { display: grid; gap: 3px; min-width: 0; }
+.oras-scop .acum { font-weight: 900; font-size: .92rem; line-height: 1.25; }
+.oras-scop .acum b { font-weight: 800; }
+.oras-scop .unde { color: #c2410c; font-weight: 800; font-size: .8rem; }
+.oras-scop .dece-rand { font-size: .8rem; color: #475569; line-height: 1.3; }
+.oras-busola { flex: 0 0 auto; width: 38px; height: 38px; border-radius: 50%; background: #f97316; color: #fff; display: grid; place-items: center; font-size: 1.3rem; font-weight: 900; transition: transform .2s linear; box-shadow: 0 2px 6px #9a341266; }
+.oras-scop-btns { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 2px; }
+.oras-scop-btn { border: 0; border-radius: 99px; background: #ffedd5; color: #9a3412; font: inherit; font-weight: 800; font-size: .78rem; padding: 5px 10px; cursor: pointer; }
+.oras-scop-btn[hidden], .oras-scop .unde[hidden] { display: none; }
+.oras-scop.mic .dece-rand, .oras-scop.mic .oras-scop-btns { display: none; }
+.oras-scop.mic .acum { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.oras-scop.nou { animation: om-puls 1.1s ease-in-out 2; }
+.lume-ecran.oras.cu-scop .oras-tinta, .lume-ecran.oras.cu-scop .oras-tura, .lume-ecran.oras.cu-scop .lume-ajutor { display: none !important; }
 @media (max-width: 560px) {
   .lume-ecran.oras .oras-tinta { left: 10px; transform: none; max-width: calc(100% - 150px); white-space: normal; font-size: .82rem; }
   .lume-ecran.oras .oras-tura { left: 10px; transform: none; max-width: calc(100% - 150px); top: 60px; }
   .om-harta { width: 104px; height: 104px; }
   .om-btn { width: 46px; height: 46px; font-size: 1.4rem; }
+  .lume-ecran.oras .oras-scop { max-width: calc(100% - 136px); padding: 6px 8px; gap: 8px; }
+  .oras-scop .acum { font-size: .82rem; }
+  .oras-busola { width: 32px; height: 32px; font-size: 1.1rem; }
 }
 `;
 function stil() {

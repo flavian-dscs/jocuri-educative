@@ -1,5 +1,6 @@
 // Portalul școlii: director, diriginți / învățători, profesori.
 import { api } from '../api.js';
+import { pastreazaSarbatori } from '../sarbatori.js';
 import { bandaCalendar, alegereVacanta } from '../calendar-ui.js';
 import { cardGratuit } from './inscriere-scoala.js';
 import {
@@ -154,7 +155,24 @@ function setariScoala(org) {
       }
     },
   });
-  return card('⚙️ Setările școlii', h('div', { class: 'stack' }, h('label', { class: 'lectie-opt' }, bifa, h('span', {}, h('b', {}, '🎯 La provocarea zilei, elevii văd obiectivul comun al clasei'), h('div', { class: 'muted small' }, '„Împreună, clasa a făcut 37 de provocări săptămâna aceasta.” Elevii nu văd zilele colegilor, doar ce face clasa împreună. Dacă îl opriți, fiecare copil își vede doar zilele lui; învățătorii văd mereu zilele fiecărui elev.'))), alegereVacanta(org)));
+  const religie = h('input', {
+    type: 'checkbox',
+    checked: org.sarbatori_religioase !== 0,
+    onchange: async (e) => {
+      try {
+        await api.put(`/orgs/${org.id}/setari`, { sarbatori_religioase: e.target.checked });
+        org.sarbatori_religioase = e.target.checked ? 1 : 0;
+        pastreazaSarbatori(org);
+        toast(e.target.checked ? 'Sărbătorile religioase și poveștile din Biblie se văd din nou la școală.' : 'Sărbătorile religioase și poveștile din Biblie nu se mai văd la școală.');
+      } catch (ex) {
+        e.target.checked = !e.target.checked;
+        toast(ex.message, 'error');
+      }
+    },
+  });
+  return card('⚙️ Setările școlii', h('div', { class: 'stack' },
+    h('label', { class: 'lectie-opt' }, religie, h('span', {}, h('b', {}, '🕯️ Sărbătorile religioase și poveștile din Biblie'), h('div', { class: 'muted small' }, 'Pornit: în jocuri, cărți, Atelier și la Povești adevărate apar și Paștele, Crăciunul, colindele și poveștile din Biblie. Oprit: jocurile nu mai pun aceste întrebări, iar cărțile, modelele de colorat și poveștile acestea nu mai apar în listele școlii. Lecțiile din programă (de exemplu colindele, la Muzică) rămân; învățătorul alege dacă le predă. Acasă, familia vede tot.'))),
+    h('label', { class: 'lectie-opt' }, bifa, h('span', {}, h('b', {}, '🎯 La provocarea zilei, elevii văd obiectivul comun al clasei'), h('div', { class: 'muted small' }, '„Împreună, clasa a făcut 37 de provocări săptămâna aceasta.” Elevii nu văd zilele colegilor, doar ce face clasa împreună. Dacă îl opriți, fiecare copil își vede doar zilele lui; învățătorii văd mereu zilele fiecărui elev.'))), alegereVacanta(org)));
 }
 
 // ---------- Profesori ----------

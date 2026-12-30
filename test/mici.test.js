@@ -1,6 +1,6 @@
 'use strict';
 // 🧸 Acasă 3–6 ani (pagina /mici): regulile de pe server și vocea.
-// - timpul e mereu limitat: 10 minute gratuit (sau 5), 15/20 doar cu Premium; după ora de culcare, 0;
+// - timpul e mereu limitat: 15 minute gratuit (sau 5, 10), 20 doar cu Premium; după ora de culcare, 0;
 // - 🌙 povestea de noapte: gratuit una pe săptămână, Premium în fiecare seară; se poate opri din setări;
 // - setările le schimbă doar părintele (cu PIN); pictura celor mici nu dă bănuți;
 // - Kooli spune doar propoziții deja înregistrate (fără vocea dispozitivului).
@@ -66,19 +66,19 @@ test('regulile celor mici: minute, Premium, povestea de noapte, PIN, fără băn
     assert.equal(r.body.deschis, true);
     assert.equal(r.body.varsta, 3);
     assert.equal(r.body.premium, false);
-    assert.equal(r.body.minute, 10, 'gratuit: 10 minute implicit');
-    assert.equal(r.body.ramas, 600);
-    assert.deepEqual(r.body.minute_voie, [5, 10]);
+    assert.equal(r.body.minute, 15, 'gratuit: 15 minute implicit');
+    assert.equal(r.body.ramas, 900);
+    assert.deepEqual(r.body.minute_voie, [5, 10, 15]);
     assert.equal(r.body.noapte.poate, true);
     assert.equal((await p('GET', `/api/familie/copii/${mare.id}/mici`)).status, 400, 'un școlar nu are pagina celor mici');
 
     // timpul: un puls numără cel mult 30 de secunde
     r = await p('POST', `${u}/timp`, { sec: 500 });
     assert.equal(r.status, 200);
-    assert.ok(r.body.ramas >= 570 && r.body.ramas <= 600, `rămas ${r.body.ramas}`);
+    assert.ok(r.body.ramas >= 870 && r.body.ramas <= 900, `rămas ${r.body.ramas}`);
 
-    // setările: 15 minute doar cu Premium; 5 se poate
-    r = await p('PUT', `${u}/setari`, { minute: 15 });
+    // setările: 20 de minute doar cu Premium; 5 se poate
+    r = await p('PUT', `${u}/setari`, { minute: 20 });
     assert.equal(r.status, 403);
     r = await p('PUT', `${u}/setari`, { minute: 5, joaca_libera: false, varsta: 4 });
     assert.equal(r.status, 200, r.text);
@@ -111,20 +111,20 @@ test('regulile celor mici: minute, Premium, povestea de noapte, PIN, fără băn
     assert.equal(M.luniDin('2026-12-27'), '2026-12-21', 'duminică → lunea de dinainte');
     assert.equal(M.luniDin('2026-12-28'), '2026-12-28');
 
-    // Premium: 15 minute implicit, 20 se poate, povestea în fiecare seară
+    // Premium: 20 de minute implicit, 5–20 se pot, povestea în fiecare seară
     const parinte = one('SELECT parent_id FROM family_children WHERE student_id = ?', mic.id).parent_id;
     run("UPDATE parents SET premium_until = '2099-01-01' WHERE id = ?", parinte);
     run('UPDATE mici_setari SET minute = NULL WHERE student_id = ?', mic.id);
     run('UPDATE timp_zi SET sec = 0 WHERE student_id = ?', mic.id);
     r = await p('GET', u);
     assert.equal(r.body.premium, true);
-    assert.equal(r.body.minute, 15);
+    assert.equal(r.body.minute, 20);
     assert.equal(r.body.noapte.poate, true);
     assert.equal((await p('PUT', `${u}/setari`, { minute: 20 })).body.minute, 20);
     assert.equal((await p('POST', `${u}/noapte`, { poveste: 'c0-n005' })).status, 200);
-    // Premium s-a terminat: 20 nu mai e voie, revine la 10
+    // Premium s-a terminat: 20 nu mai e voie, revine la 15
     run("UPDATE parents SET premium_until = '2000-01-01' WHERE id = ?", parinte);
-    assert.equal((await p('GET', u)).body.minute, 10);
+    assert.equal((await p('GET', u)).body.minute, 15);
 
     // povestea oprită de părinte
     await p('PUT', `${u}/setari`, { noapte: false });

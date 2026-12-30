@@ -276,10 +276,15 @@ async function deschidePoienita() {
   return activitate((loc, o) => poienitaEcran(loc, { ...o, poza: Kooli.pozaKooli(COPIL) }));
 }
 
+// ❓ prima dată într-un joc: prezentarea lui, cu poze mari (../tutorial.mjs, textele în ../tutoriale-date.mjs);
+// Kooli o spune doar cu vocea înregistrată (dacă nu e încă înregistrată, se vede fără 🔊). O dată pe dispozitiv.
+const introMic = (id) => import('../tutorial.mjs').then((T) => T.intro(`mici-${id}`)).catch(() => {});
+
 async function deschide(id, laFinal = () => acasa(), extra = {}) {
   ton('atinge');
   if (!maiPoate()) return gataPeAzi();
   stat('mici', id); // 📊 ce căsuțe se folosesc (fără ce face copilul acolo)
+  introMic(id);
   if (id === 'gandesc' || id === 'numaram') {
     return activitate((loc, o) => {
       const j = joc(loc, { ...o, fel: id, n: 5, laFinal });
@@ -326,6 +331,7 @@ async function pasDrum(pas) {
   if (pas >= pasi.length) pas = 0; // drumul de azi e gata: îl poate lua de la capăt
   const urm = () => (gataPas(pas), pas + 1 < pasi.length && maiPoate() ? pasDrum(pas + 1) : finalDrum(pasi.length));
   const p = pasi[pas];
+  if (p.fel !== 'joaca') introMic(p.fel === 'atelier' ? 'atelier' : p.id); // jocurile din 🎪 își arată singure prezentarea
   if (p.id === 'povesti') {
     const { cartiEcran } = await import('./carti.js');
     return activitate((loc, o) => cartiEcran(loc, { ...o, una: true, laFinal: urm }));

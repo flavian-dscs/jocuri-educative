@@ -2,6 +2,7 @@
 // cu acuarele (degetul e pensula). La „Am terminat”, pictura se salvează în galeria elevului
 // și, dacă vrea învățătorul, pleacă la părinți, în aplicația familiei.
 import { api } from '../api.js';
+import { filtreazaSarbatori } from '../sarbatori.js';
 import { h, pageHead, toast, modal, confirmModal, alCui } from '../ui.js';
 import { sunet, confetti } from '../sunete.js';
 
@@ -29,6 +30,8 @@ export async function atelierPagina({ params }) {
   let A = window.Acuarela || null;
   const c = d.class;
   const elevi = [...d.students].sort((a, b) => a.first_name.localeCompare(b.first_name, 'ro'));
+  // 🕯️ fără modelele despre sărbătorile religioase (Oul de Paște), dacă școala le-a oprit
+  const modeleScoala = () => filtreazaSarbatori(A.inOrdine(), (x) => [x.nume]);
   let sezon = new Set(A ? A.deSezon() : []); // desenele potrivite lunii: primele, cu „✨ Acum”
   let cati = 2;
   let laParinti = true;
@@ -47,7 +50,7 @@ export async function atelierPagina({ params }) {
   const bifa = h('input', { type: 'checkbox', checked: true, onchange: (e) => (laParinti = e.target.checked) });
 
   const mostre = h('div', { class: 'at-mostre' }, h('p', { class: 'muted' }, 'Se încarcă desenele…'));
-  const umpleMostre = () => mostre.replaceChildren(...A.inOrdine().map((x) => h('figure', { class: sezon.has(x) ? 'sezon' : '' }, A.miniatura(x, { marime: 120, pictat: true }), h('figcaption', {}, `${x.icon} ${x.nume}`), sezon.has(x) ? h('span', { class: 'at-acum' }, '✨ Acum') : null)));
+  const umpleMostre = () => mostre.replaceChildren(...modeleScoala().map((x) => h('figure', { class: sezon.has(x) ? 'sezon' : '' }, A.miniatura(x, { marime: 120, pictat: true }), h('figcaption', {}, `${x.icon} ${x.nume}`), sezon.has(x) ? h('span', { class: 'at-acum' }, '✨ Acum') : null)));
   if (A) umpleMostre();
   else vineA.then((x) => ((A = x), (sezon = new Set(A.deSezon())), umpleMostre())).catch((ex) => mostre.replaceChildren(h('p', { class: 'form-error' }, ex.message)));
   const pagina = h('div', { class: 'atelier-pagina' },
@@ -131,7 +134,7 @@ export async function atelierPagina({ params }) {
             h('button', { class: 'btn btn-sm', onclick: () => (elev && ocupati.delete(elev.id), (neplecata = null), alegeNume(), reimprospateazaNume()) }, '←'),
             h('h2', { class: 'at-titlu' }, elev ? `${numeElev(elev)}, ce pictezi?` : 'Ce pictezi?')),
           h('div', { class: 'at-desene' },
-            [...A.inOrdine(), FOAIE].map((x) => h('button', { class: `at-desen-btn ${sezon.has(x) ? 'sezon' : ''}`, onclick: () => picteaza(x) }, A.miniatura(x, { marime: 140 }), h('span', {}, `${x.icon} ${x.nume}`), sezon.has(x) ? h('span', { class: 'at-acum' }, '✨ Acum') : null))),
+            [...modeleScoala(), FOAIE].map((x) => h('button', { class: `at-desen-btn ${sezon.has(x) ? 'sezon' : ''}`, onclick: () => picteaza(x) }, A.miniatura(x, { marime: 140 }), h('span', {}, `${x.icon} ${x.nume}`), sezon.has(x) ? h('span', { class: 'at-acum' }, '✨ Acum') : null))),
         );
       }
       function picteaza(desen) {

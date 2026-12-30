@@ -3,7 +3,7 @@
 // și drumul spre celelalte resurse de citit și scris ale platformei.
 import { api } from '../api.js';
 import { h, card, pageHead, modal, toast, confirmModal, fmtDate } from '../ui.js';
-import { cartiClasa, nivelIntrebare, intrebariInPlus } from '../carti/index.js';
+import { cartiScoala as cartiClasa, nivelIntrebare, intrebariInPlus } from '../carti/index.js';
 import { bulina } from './remediere.js';
 
 const TABURI = [

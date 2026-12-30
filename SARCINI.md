@@ -14,6 +14,50 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
+## 🌐 Limbi, jocuri, reclame (Flavian, 30.12.2026)
+- [ ] **🧪 Experimentele lui Labo** (cerut de Flavian, 30.12): secțiune nouă în toate produsele (acasă 3–6 și 6–10,
+  grădiniță, after-school, școală). Labo îi spune copilului ce să pună, copilul face experimentul digital, cu animație,
+  întâi ghicește ce se va întâmpla, apoi află de ce. Plus fișe „Facem împreună acasă” pentru părinte. Numai lucruri din casă,
+  pe vârste (3–4, 4–5, 5–6, CP–IV), legate de programă.
+  Decizie de siguranță: electroliza (apă cu sare și baterie) rămâne **doar digitală** (clasele III–IV); acasă ar degaja clor
+  și cere baterii și fire. Fără foc, fără curent din priză, fără produse de curățenie; la 3–6 ani fără sticlă, cu atenție la
+  piesele mici. Labo vorbește deocamdată în baloane (fără credite de voce); replicile se strâng pentru înregistrare.
+- [ ] Platforma în mai multe limbi: faza 1 **română, engleză, franceză, maghiară** (maghiara foarte importantă); apoi spaniolă,
+  italiană, germană. „Le vreau traduse orice.” Fără credite de voce pentru limbi deocamdată. În lucru: traducătorul interfeței
+  (agent, ramura `limbi`), apoi traducerea pe loturi; faza 2: conținutul (lecții, întrebări, povești, manualul).
+  Flavian (30.12): „toată traducerea platformelor în limbile astea”: toate produsele (școală, grădiniță, after-school, familie,
+  3–6), interfața și conținutul aplicației.
+- [ ] Hotărât de Flavian (30.12): **da, și traducerea automată a textelor scrise de oameni** (anunțuri, raportul de seară,
+  raportul zilei, mesaje) în limba familiei, cu „tradus automat” și „vezi originalul”; traducerea se face o singură dată pe
+  text și limbă și se păstrează. De făcut după ce intră baza de limbi (ramura `limbi`: limba contului).
+- [ ] Hotărât de Flavian (30.12): **conținutul începe cu maghiara, pentru școlile cu predare în maghiară** (aceeași programă):
+  lecțiile, întrebările din jocuri, poveștile; școala alege limba de predare. După interfață, pe loturi, de la CP în sus.
+- [ ] Tutorial la fiecare joc: ce ai de făcut, cum te miști, ce înveți, de ce; ținta curentă în orașul din cuburi; mesajul audio
+  al lui Kooli după ce vin creditele de voce (în lucru, ramura `tutoriale`).
+- [x] ❓ Tutorial la fiecare joc (54 de jocuri) și bannerul „🎯 Acum / 💡 De ce” cu busolă în Orașul sKOOLplay (v141).
+- [ ] Vocea lui Kooli pentru prezentările jocurilor: 154 de propoziții (`node scripts/voci-texte.mjs tutoriale`), după credite.
+- [ ] Țară, țară, vrem ostași: varianta școlii (index.html compilat) nu are încă butonul „❓ Cum se joacă”.
+- [x] 🎈 Joacă liberă controlată de părinte, după lecțiile de azi (faza 1, v141). Decizii: minutele intră și în limita pe
+  zi (contul gratuit nu ocolește cele 10 minute); jocurile nebifate nu apar cât e pornită; odată deschisă, ține toată ziua.
+- [ ] Joacă liberă, rămas: verificarea și în rutele proprii ale jocurilor (acum ascunderea e în aplicație, minutele pe server);
+  varianta pentru /mici (3–6 ani); jocurile mari noi (faza 2).
+- [x] Cercetare: jocuri complexe 3–11 ani, motorul „Scânteia”, serialul animat (`docs/analiza-piata/jocuri-complexe.md`,
+  `docs/desene-animate.md`). De hotărât de Flavian: ce construim întâi (propunerea: Ținutul Meșterilor, apoi Căsuțele din
+  Poieniță); vocea lui Kooli în serial; copiii serialului; Bipo fată sau băiat; seria de zile din bara de sus; publicarea în
+  Laborator de către copii.
+- [ ] Hotărât de Flavian (30.12): „așa facem”: întâi motorul „Scânteia” + 🏝️ Ținutul Meșterilor (o insulă, 5–7 săptămâni), apoi
+  🏡 Căsuțele din Poieniță. Etapa 1 în lucru (ramura `tinut`): motorul în `public/js/motor/`, insula „Câmpia”, ascuns pe live
+  după comutatorul `TINUTUL` până spune Flavian.
+- [x] Hotărât de Flavian (30.12): seria de zile a copilului rămâne în bara de sus (o lăsăm așa, fără mesaje de presiune
+  sau pierderi); copiii pot publica și ei în 🧪 Laborator (cu regulile de siguranță din plan: nume din liste, fără text liber,
+  doar prietenii aprobați văd, buton „🚩 raportează”).
+- [ ] Hotărât de Flavian (30.12): „așa facem”: serialul „Kooli și prietenii din Orașul Isteț” cu playerul nostru, 🎭 Teatrul lui
+  Kooli (păpuși în straturi, 7 forme ale gurii, doar vorbitorul mișcă gura). În lucru (ramura `teatru`): playerul + cele 2
+  episoade, cu subtitrări și buzele după text până vin vocile; ascuns pe live după comutatorul `DESENE`.
+- [ ] 5 reclame regizate pentru Nano Banana (părinți grădiniță, părinți școlari, educatoare și directori de grădiniță,
+  after-school, școală), după `docs/reclame/00-biblia-regizorului.md`: doar Kooli vorbește în cadru, 16:9 cu zona 9:16, totul
+  animat 3D; la final siglele, „Fără reclame, fără străini”, „45 de zile gratuit” doar la școli.
+
 ## 🔧 Piese de construit (Flavian, 29.12.2026: „Putem să adăugăm și lego în platformă, pe niveluri de vârstă de la grădiniță la clasa a 4-a”)
 - Decizii (întrebarea din chat): **ambele forme**, fișe pentru piese adevărate (de orice marcă) **și** atelier 3D pe ecran cu planuri pas cu pas; **în toate produsele**: grădiniță, after-school, școală la clasă, acasă (și cei mici, 3–6 ani).
 - Numele: „🔧 Piese de construit” (fără numele sau sigla unei mărci: nu avem dreptul să le folosim).
@@ -26,8 +70,9 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Zece testeri (A tabla, B clasa, C conducerea, D familie părinte, E familie copil, F acasă 3–6, G grădinița de stat,
   H grădinița privată, I after-school, J paginile publice și platforma). Rapoartele, în afara repo-ului; reparațiile în v140.
 - [x] H, grădinița privată: 19 probleme (0 blocante, 2 majore), toate cele 17 calcule de bani corecte. Reparate în v140 (vezi
-  „Ce e nou”, v140). Rămase ca hotărâre: plata în plus nu se scade singură din luna următoare (acum spunem asta părintelui și
-  în manual; o scădere automată, ca reportul, doar dacă o cere Flavian). Secretariatul poate trece zilele libere (de ele țin porțiile): rămâne, scris în manual.
+  „Ce e nou”, v140). Plata în plus se scade singură din luna următoare (hotărârea lui Flavian, 30.12.2026; v141), și la
+  after-school și la stat, după reducerea în procente; restul trece mai departe. Registru pe copil, ca nimic să nu se scadă de
+  două ori; ce s-a scăzut se păstrează la închiderea lunii (`test/plata-in-plus.test.js`). Secretariatul poate trece zilele libere (de ele țin porțiile): rămâne, scris în manual.
 - [x] D, familie părinte (18, 2 majore), F acasă 3–6 (17, 3 majore), G grădinița de stat (18, 1 blocantă), I after-school
   (20, 1 blocantă), J publice/platforma (22, 1 blocantă), B clasa (16, 1 blocantă), C conducerea (9, 1 majoră): majorele și
   blocantele reparate în v140, afară de cele de mai jos. Detaliile, în „Ce e nou”, v140.
@@ -47,20 +92,21 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   ecran (E-06); `alert()` în mai multe locuri (E-07); „Kooli se gândește” ține ~1,85 s (E-08); butoanele lecției de 20 px pe
   telefonul vertical (E-10); manualul și ecranul diferă la ora de culcare (E-11); mesajele de eroare 402/403 ale serverului mai
   pomenesc Premium (garderoba, traseul), dacă se ajunge la ele.
-- [ ] De hotărât de Flavian împreună cu B-01 și A-01 (testerul A propune un comutator „Sărbători religioase” pe școală, oprit implicit, pentru întrebările de Paște/Crăciun din jocuri, cărțile „Scrisoarea către Moș Crăciun”, „Serbarea de Crăciun” și modelul „Oul de Paște”) (E-03): poveștile „Nașterea lui Iisus” și „Învierea” din Povești adevărate
-  (`public/js/adevarate/credinte.js`) și de la școală, la „Cărți de citit”: rămân sau le scoatem?
-- [ ] De hotărât de Flavian: lecțiile „Tradiții românești → Sărbătorile anului” și câteva întrebări de muzică/istorie au
-  Crăciunul, Paștele, Florii, colindele (testerul B le-a socotit „conținut religios”, B-01). Am lăsat conținutul așa (e
-  tradiție românească, cerută în pachete); le scoatem din teste și jocuri sau rămân? Datele demo nu mai au sărbători religioase.
+- [x] Hotărât de Flavian (30.12) pentru B-01, A-01, E-03: rămân, cu un comutator pe școală „🕯️ Sărbătorile religioase și poveștile din
+  Biblie”, pornit de la început; directorul îl poate opri (v141). Lecțiile din programă (colindele la Muzică) rămân și atunci.
+- [x] Lecțiile „Tradiții românești → Sărbătorile anului” și întrebările de muzică/istorie cu Crăciunul, Paștele, Floriile, colindele
+  (B-01): rămân; la școala care oprește comutatorul, jocurile nu mai pun aceste întrebări (v141).
 - [ ] Analiza pieței: `docs/analiza-piata/analiza-v139.md`. Primele 15 (ordinea recomandată): 1. dosarul de achiziție
   pentru școli și primării; 2. abonamentul din prima de carieră; 3. tabăra și programul de vacanță (after-school);
   4. registrul incidentelor, accidentelor și medicamentelor; 5. pachetul „Școala după școală”/PRIMII; 6. profilul de sprijin
   al elevului și „Fără grabă” în jocuri; 7. poveștile pentru 5 și 6 ani; 8. caietul de vacanță; 9. plata online la grădinița
   privată și la after-school ⚖️; 10. studiul de eficacitate; 11. „Gata pentru clasa pregătitoare”; 12. panoul primăriei;
   13. albumul grupei și portofoliul ⚖️; 14. limba familiei (maghiară întâi); 15. „Citesc cu voce tare”, pilot acasă ⚖️.
-- [ ] De hotărât de Flavian (§5.1 din analiză): poveștile din Biblie la școală (rămân, cerute pe 25.12; le poate ascunde
-  directorul?); recunoașterea vocii la citire (acasă întâi?); plata online (Stripe Connect sau doar evidență); albumul foto
-  (stocare în UE, cât păstrăm); traducerea textului liber; ce era „Miniclass”; oferta pentru grădinițele de stat.
+- [x] Hotărârile lui Flavian (30.12) pentru §5.1: poveștile din Biblie la școală rămân, cu același comutator al directorului (v141);
+  recunoașterea vocii la citire: da, începem acasă (de făcut); plata online: nu încă; albumul foto al grupei: pozele se păstrează 1 an
+  (de făcut, nu există încă); grădinița privată: plata în plus se scade singură din luna următoare (v141).
+- [ ] Încă deschise din §5.1: traducerea textului liber (i-am explicat lui Flavian ce înseamnă); „Miniclass” (i-am dat contextul);
+  oferta pentru grădinițele de stat (Flavian nu știe încă).
 
 ## 🧭 Testul navigării grădiniței (agent, 28.12.2026)
 - [x] Administratorul: biroul din grădinița demo → meniul grădiniței (nu meniul mare al școlii).
@@ -385,6 +431,11 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
   mesajul pentru părinți trimis ca anunț). Acasă: „Ideea zilei” 13 săptămâni, 24 de povești noi. Decizii: ordinea săptămânilor
   e o propunere, educatoarea alege; primăvara, „Împreună” deschide singur săptămâna „Primăvara”. Plan: `docs/gradinita/continut-plan.md`.
 - [ ] Conținutul de mai sus: verificat de o educatoare (hotărârea 7), apoi lista de voce (`voce-faza-2.md`) și ecranele copilului.
+- [x] Hotărât de Flavian (30.12): planul gratuit acasă are **15 minute pe zi** (în loc de 10), peste tot (școlari și 3–6 ani).
+- [x] Hotărât de Flavian (30.12): reclama 2 rămâne cu ochii căprui și pronunția „scul-plei”; Kooli încheie cu **„Învățăm prin joacă!”** (nu „Învățăm jucându-ne!”). Fără sigla sKOOLvers în reclame.
+- [x] Hotărât de Flavian (30.12): experimente cu lucruri de cumpărat, opționale și marcate „⚠️ s-ar putea să nu găsești tot în casă”: **mai târziu** (datele au de pe acum câmpul `deCumparat`).
+- [x] Hotărât de Flavian (30.12): grădinița, after-school-ul și Acasă 3–6 ani **pornesc pe live** în v141 („tot ce dezvoltăm
+  apare pe live, ca să putem testa”). Punctul de mai jos rămâne de făcut înainte de lansarea publică.
 - [ ] Înainte să pornim `ACASA_MICI` pe live: politica de confidențialitate pomenește copiii de 3–6 ani (doar prenume și vârstă)
   și o educatoare verifică textele (hotărârea 7).
 - [x] Grădinița, luna 1: grupe, personalul (invitații), copiii (și din Excel), biletele cu QR pentru părinți, prezența cu avizul

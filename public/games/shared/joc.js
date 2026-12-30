@@ -1036,6 +1036,11 @@
       opresteVocea();
     }
 
+    // ❓ prezentarea jocului (public/js/tutorial.mjs, textele în public/js/tutoriale-date.mjs): ce ai de făcut, cum joci,
+    // ce înveți și povestea. Acasă apare singură la prima deschidere (ținută minte pe dispozitiv); la școală, doar din buton.
+    const tutorial = () => (tutorial.p ||= import('/js/tutorial.mjs'));
+    const butonTutorial = () => el('button', { class: 'btn-mic btn-tutorial', type: 'button', title: 'Cum se joacă: pe scurt, cu Kooli', onclick: () => tutorial().then((T) => T.intro(joc.id, { forta: true })).catch(() => {}) }, '❓ Cum se joacă');
+    const cardReguli = (lista) => el('section', { class: 'card reguli' }, el('h2', { class: 'cu-tutorial' }, 'Cum se joacă', butonTutorial()), el('ul', {}, lista.map((r) => el('li', {}, r))));
     function bara(extra, cuPauza) {
       const btnSunet = el('button', { class: 'btn-mic', title: 'Sunet', onclick: () => ((sunetPornit = !sunetPornit), localStorage.setItem('jocuri:sunet', sunetPornit ? '1' : '0'), (btnSunet.textContent = sunetPornit ? '🔊' : '🔇')) }, sunetPornit ? '🔊' : '🔇');
       const glisor = el('input', { type: 'range', class: 'volum', min: 0, max: 100, step: 5, value: String(Math.round(volum * 100)), title: 'Volumul', 'aria-label': 'Volumul' });
@@ -1218,7 +1223,7 @@
           'main',
           { class: 'setari' },
           el('div', { class: 'erou' }, el('div', { class: 'icon-mare' }, joc.icon), el('h1', {}, joc.titlu), el('p', {}, joc.descriere)),
-          el('section', { class: 'card reguli' }, el('h2', {}, 'Cum se joacă'), el('ul', {}, joc.reguli.map((r) => el('li', {}, r)))),
+          cardReguli(joc.reguli),
           el('section', { class: 'card' }, el('h2', {}, 'Clasa'), clase, el('h2', {}, 'Materii'), pastile),
           alegereDurata(),
           alegereFormate(),
@@ -1238,7 +1243,7 @@
       const ce = lectii.length ? `${lectii.length === 1 ? 'Lecția' : 'Lecțiile'}: ${lectii.join(', ')}` : setari.subjects.map((s) => numeMat(s, setari.grade)).join(', ');
       return `${CLASE[setari.grade]} · ${ce} · Nivel: ${NIVEL[c.nivel] || 'Normal'}`;
     }
-    const reguliPliate = () => el('details', { class: 'card reguli pliat' }, el('summary', {}, '📖 Cum se joacă'), el('ul', {}, joc.reguli.map((r) => el('li', {}, r))));
+    const reguliPliate = () => el('details', { class: 'card reguli pliat' }, el('summary', {}, '📖 Cum se joacă'), el('ul', {}, joc.reguli.map((r) => el('li', {}, r))), butonTutorial());
     function ecranGata() {
       arata(
         bara(el('button', { class: 'btn-mic', onclick: ecranSetari }, '⚙ Setări')),
@@ -1246,7 +1251,7 @@
           'main',
           { class: 'setari' },
           el('div', { class: 'erou' }, el('div', { class: 'icon-mare' }, joc.icon), el('h1', {}, joc.titlu), el('p', {}, descriereAlegere())),
-          el('section', { class: 'card reguli' }, el('h2', {}, 'Cum se joacă'), el('ul', {}, joc.reguli.map((r) => el('li', {}, r)))),
+          cardReguli(joc.reguli),
           alegereDurata(),
           alegereFormate(),
           el('button', { class: 'btn-mare', onclick: ecranMeci }, '▶ Începe jocul'),
@@ -1339,9 +1344,10 @@
       const altePentru = (ex) => {
         const BL = window.JOCURI_BANCA_LECTII;
         const nivel = { recapitulare: 'usor', avansat: 'greu' }[MAT.config?.().nivel] || 'normal';
-        if (ex.banca && BL?.dinBanca) return () => BL.dinBanca(ex.banca, nivel, Math.random, ex.subject, ex.topic);
-        const g = ex.gen && generatorul(ex.gen);
-        return g ? () => g.generate(MAT.clasaPentru ? MAT.clasaPentru(g, setari.grade) : setari.grade, Math.random) : null;
+        const g = !(ex.banca && BL?.dinBanca) && ex.gen && generatorul(ex.gen);
+        const fn = ex.banca && BL?.dinBanca ? () => BL.dinBanca(ex.banca, nivel, Math.random, ex.subject, ex.topic) : g ? () => g.generate(MAT.clasaPentru ? MAT.clasaPentru(g, setari.grade) : setari.grade, Math.random) : null;
+        // 🕯️ fără sărbătorile religioase, dacă școala le-a oprit (MAT.ascuns)
+        return fn && MAT.ascuns ? () => { for (let t = 0; t < 8; t++) { const x = fn(); if (!MAT.ascuns(x)) return x; } return fn(); } : fn;
       };
       let ultimFormat = null;
       /** Uneori (sau mereu, cu o.mereu) o întrebare în format nou; o = {permise, acceptate, mereu}. */
@@ -1629,11 +1635,12 @@
           'main',
           { class: 'setari acasa' },
           el('div', { class: 'erou' }, el('div', { class: 'icon-mare' }, joc.icon), el('h1', {}, joc.titlu), el('div', { class: 'mod-acasa' }, ic ?? kooli(), ` ${ce}`), el('p', {}, joc.descriereAcasa?.[ACASA.mod] || joc.descriere)),
-          el('section', { class: 'card reguli' }, el('h2', {}, 'Cum se joacă'), el('ul', {}, reguliAcasa().map((r) => el('li', {}, r)))),
+          cardReguli(reguliAcasa()),
           cutie || el('button', { class: 'btn-mare', onclick: ecranMeci }, '▶ Începe jocul'),
         ),
       );
       if (RETEA) asteaptaCelalalt(cutie, 1);
+      tutorial().then((T) => T.intro(joc.id)).catch(() => {}); // prima dată acasă: prezentarea, singură
     }
     function plecat(st) {
       if (document.querySelector('.rezultat.plecat')) return;

@@ -142,6 +142,7 @@ export default [
       'Întrebările greșite de elevi în jocurile trecute revin în dueluri.',
       'Dacă nu e internet, jocul pornește oricum, iar rezultatele se salvează când revine conexiunea.',
       'Deasupra jocurilor e butonul **„🔁 Amestecul săptămânii”**: un joc de recapitulare din lecțiile de acum 1, 3 și 8 săptămâni (vedeți articolul lui).',
+      'Pe ecranul de pregătire al jocului, lângă reguli, butonul „❓ Cum se joacă” deschide o prezentare scurtă pentru elevi: ce au de făcut, cum se joacă, ce învață și o mică poveste, apoi 2–4 pași arătați pe ecran. La școală apare doar când o deschideți dumneavoastră (acasă apare singură prima dată).',
     ],
   },
   {

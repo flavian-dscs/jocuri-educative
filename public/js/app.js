@@ -11,6 +11,7 @@ import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
 import { pornesteContor, opresteContor } from './activitate.js';
 import { asistent } from './asistent.js';
 import { versiune, textVersiune } from './versiune.js';
+import { pastreazaSarbatori } from './sarbatori.js';
 // paginile se încarcă abia când sunt deschise (prima intrare nu mai descarcă tot codul aplicației, ~1,5 MB):
 // fiecare nume de mai jos e o funcție care aduce modulul la prima folosire și apoi îl ține minte
 const laCerere = (cale, ...nume) => Object.fromEntries(nume.map((n) => [n, (...a) => import(cale).then((m) => m[n](...a))]));
@@ -307,8 +308,15 @@ async function loadMe() {
   state.orgs = me.orgs.filter((o) => o.type !== 'gradinita' && o.type !== 'after_school');
   const saved = Number(localStorage.getItem('je:org'));
   state.orgId = state.orgs.some((o) => o.id === saved) ? saved : state.orgs[0]?.id ?? null;
+  pastreazaSarbatori(state.orgs.find((o) => o.id === state.orgId));
   preincarcaCatalog();
+  // 🆕 „Ce e nou”: o dată pe dispozitiv, la prima intrare după o versiune nouă (încărcat doar la nevoie)
+  if (state.user?.acord && !state.user.must_change_password && !noutatiCerute) {
+    noutatiCerute = true;
+    setTimeout(() => import('./noutati-fereastra.mjs').then((m) => m.aratNoutati({ produs: 'scoala', superadmin: !!state.user?.is_superadmin })).catch(() => {}), 1200);
+  }
 }
+let noutatiCerute = false;
 // Catalogul lecțiilor (~250 KB comprimat) îl cer raportul, fișa elevului, întrebările, ședința, temele: îl aducem în fundal,
 // după prima pagină, când browserul e liber, ca prima dintre aceste pagini să nu-l mai aștepte (pe internet lent: câteva secunde câștigate).
 let catalogCerut = false;
@@ -331,6 +339,7 @@ export function setOrg(orgId) {
   if (orgId && orgId !== state.orgId) {
     state.orgId = orgId;
     localStorage.setItem('je:org', String(orgId));
+    pastreazaSarbatori(state.orgs.find((o) => o.id === orgId));
   }
 }
 
