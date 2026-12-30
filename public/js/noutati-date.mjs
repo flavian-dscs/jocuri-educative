@@ -5,6 +5,16 @@
 // Textele cu **îngroșat** se scriu îngroșat.
 
 export const NOI = {
+  144: {
+    data: '30.12.2026',
+    familie: ['🏝️ **Ținutul Meșterilor** (6–11 ani, deocamdată doar pentru testare, cu conturile demo): primul joc mare sKOOLplay, pe motorul nostru „Scânteia”. Pe insula Câmpia, copilul îi ajută pe Ursi, Labo, Frunzi și Globi: construiește un pod măsurând pârâul, o moară de apă după un experiment, o grădină cu gard și flori în oglindă și aprinde farul cu un circuit. Ținta e mereu pe ecran, cu săgeată și **🧭 Ce fac acum?**; premiile (bănuți, cel mult 10 pe zi, și chei de lume) le dă doar serverul.'],
+    deTestat: [
+      'Acasă, cu un copil dintr-o familie demo (Școala demo): plăcuța „🏝️ Ținutul Meșterilor”; citiți fișa de început, apoi jucați misiunea podului până la capăt (măsurat, trunchiuri, Atelier, construit pe fantomă, trecut podul).',
+      'Ieșiți din joc și intrați din nou: copilul trebuie să reia exact de unde a rămas; premiul pentru pod nu se mai dă a doua oară.',
+      'Încercați și pe telefon culcat: săgeata, butonul 🧭 Ce fac acum? și ✨ Pune pe fantomă trebuie să se vadă.',
+      'Pentru familiile adevărate jocul rămâne ascuns până porniți „Ținutul Meșterilor” din Panoul platformei → „🧸 Produsele noi”.',
+    ],
+  },
   143: {
     data: '30.12.2026',
     familie: ['📺 **Desene cu Kooli** (deocamdată doar pentru testare, cu conturile demo): primele două desene animate ale serialului, „Norul care bombănea” (3–6 ani) și „Mărțișorul pierdut” (6–8 ani), desenate chiar în aplicație. Doar personajul care vorbește își mișcă gura; copilul răspunde la întrebarea lui Kooli atingând ecranul; la final, o joacă fără ecran și **Pentru părinte: întrebări la masă**. Până vin vocile, replicile apar scrise.'],
