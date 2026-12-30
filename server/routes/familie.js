@@ -1415,6 +1415,11 @@ const Piese = require('../piese');
 router.get('/copii/:id/piese', (req, res) => res.json(Piese.pentruCopil(copilul(req))));
 router.post('/copii/:id/piese/gata', (req, res) => res.json(Piese.gata(copilul(req), req.body || {})));
 router.put('/copii/:id/piese/liber', (req, res) => res.json(Piese.liber(copilul(req), req.body || {})));
+// 🧪 Experimentele lui Labo: terminate pe ecran (bănuți, cu plafon pe zi) și făcute acasă cu familia (doar semnul)
+const Experimente = require('../experimente');
+router.get('/copii/:id/experimente', (req, res) => res.json(Experimente.pentruCopil(copilul(req))));
+router.post('/copii/:id/experimente/gata', (req, res) => res.json(Experimente.gata(copilul(req), req.body || {})));
+router.post('/copii/:id/experimente/acasa', (req, res) => res.json(Experimente.acasa(copilul(req), req.body || {})));
 const Sah = require('../sah');
 router.get('/copii/:id/sah', (req, res) => res.json(Sah.pentruCopil(copilul(req))));
 router.post('/copii/:id/sah/lectie', (req, res) => res.json(Sah.lectie(copilul(req), req.body || {})));

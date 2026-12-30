@@ -707,6 +707,25 @@ export default [
       'Acasă, elevii găsesc aceleași fișe la jocuri, cu abonamentul de familie.',
     ],
   },
+  {
+    id: 'clasa-experimente',
+    titlu: 'Cum fac cu clasa „🧪 Experimentele lui Labo”, pe tablă și cu fișa?',
+    roluri: ['profesor', 'director'],
+    pagini: ['/clasa/:id/experimente'],
+    cuvinte: 'experimente experiment labo cercetator laborator stiinte stiintele naturii explorarea mediului mem apa sare zahar dizolvare plutire magnet balon umbra lumina curcubeu sunet frecare varza rosie cristale circuitul apei electroliza circuit tabla interactiva proiector fisa siguranta grupe',
+    pasi: [
+      'În meniul „Clasa mea”, la „Pe tablă”, apăsați **„🧪 Experimentele lui Labo”**.',
+      'Sus alegeți nivelul: experimentele clasei și ale clasei de dinainte. Atingeți un experiment: ce vă trebuie (doar lucruri din casă), pașii, siguranța, prezicerea, întrebările pentru după și legătura cu programa.',
+      'Pe tablă sau pe videoproiector, apăsați **„📽️ Pe tablă, cu Labo”**, apoi **„⛶ Ecran întreg”**. Elevii vin pe rând și pun ce spune Labo; clasa alege prezicerea înainte de rezultat, apoi discutați „de ce”.',
+      'Pentru lucrul pe grupe sau pentru acasă, apăsați **„🖨️ Tipărește fișa”**.',
+    ],
+    note: [
+      'Nu se salvează nimic despre elevi și nu se dau note.',
+      'Experimentele merg pe programă: Explorarea mediului (MEM) la CP – clasa a II-a, Științe ale naturii la clasele a III-a și a IV-a.',
+      'Electroliza (clasa a III-a) și circuitul electric (clasa a IV-a) sunt doar simulări pe tablă: nu se fac cu baterii și fire la clasă.',
+      'Acasă, elevii găsesc aceleași experimente la jocuri, cu abonamentul de familie.',
+    ],
+  },
   // ---------- 🗺️ expediția clasei ----------
   {
     id: 'clasa-expeditie',

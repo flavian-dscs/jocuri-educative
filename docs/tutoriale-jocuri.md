@@ -89,6 +89,7 @@ Pe lângă acestea, în meniul copilului mai sunt ecrane care nu sunt jocuri (�
 | `mici-colorez` | 🎨 Colorăm | /mici → căsuța ei (mici/app.js) și ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
 | `mici-joaca` | 🎪 Joacă | /mici → căsuța ei (mici/app.js) și ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
 | `mici-atelier` | 🧱 Construim | /mici → căsuța ei (mici/app.js) și ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
+| `mici-experimente` | 🧪 Experimente | /mici → căsuța ei (mici/app.js) | Labo arată experimentul pe ecran; fișa pentru acasă, cu un adult. | 🎯📖🧠🕹️ |
 | `mici-joaca-puzzle` | 🧩 Puzzle-ul care sună | /mici → 🎪 Joacă (mici/joaca.js), și pe ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
 | `mici-joaca-umbra` | 🌑 Umbra cui e? | /mici → 🎪 Joacă (mici/joaca.js), și pe ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
 | `mici-joaca-perechi` | 🃏 Perechi cu sunet | /mici → 🎪 Joacă (mici/joaca.js), și pe ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
@@ -149,6 +150,7 @@ Până sunt înregistrate, prezentările se citesc pe ecran și butonul 🔊 nu 
 - `mici-colorez`: Planșa e albă și așteaptă culori. Colorează planșa.
 - `mici-joaca`: Kooli are șapte jocuri pentru tine. Alege un joc.
 - `mici-atelier`: Iepurașul visează o căsuță. Construiește cu piese mari.
+- `mici-experimente`: Labo are un experiment pentru tine. Ghicește ce se va întâmpla.
 - `mici-joaca-puzzle`: Poza s-a rupt în bucăți. Pune bucățile la loc.
 - `mici-joaca-umbra`: O umbră s-a pierdut. Găsește a cui e umbra.
 - `mici-joaca-perechi`: Pozele s-au ascuns sub cartonașe. Găsește perechile.

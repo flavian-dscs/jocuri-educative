@@ -7,9 +7,10 @@
 // - ☀️ soarele coboară pe cer cât se folosesc minutele zilei; la final, activitatea începută se termină,
 //   apoi soarele apune: „Gata! La revedere!” (un ritual, nu o tăiere bruscă);
 // - ▶ drumul zilei: 6 trasee de câte 4 pași, câte unul pe zi (o poveste, jocuri din 🎪, o construcție din 🧱…;
-//   drum-date.mjs; pe tema grupei, dacă e legat de grădiniță) și, dacă părintele lasă joaca liberă, cele 7 căsuțe
+//   drum-date.mjs; pe tema grupei, dacă e legat de grădiniță) și, dacă părintele lasă joaca liberă, cele 8 căsuțe
 //   (🎪 Joacă are 7 jocuri: puzzle, umbre, perechi, orchestra, mișcare, statuile, misiuni prin casă; joaca.js;
-//   🧱 Construim e Atelierul de construit: liber, „Fă ca mine” și construcțiile păstrate; atelier.js);
+//   🧱 Construim e Atelierul de construit: liber, „Fă ca mine” și construcțiile păstrate; atelier.js;
+//   🧪 Experimente: experimentele lui Labo pe ecran și fișa „Facem împreună acasă” pentru părinte; experimente/mici.mjs);
 // - 🌉 „Azi la grădiniță”: dacă părintele a legat copilul de grupa lui de la grădiniță, tema de azi a grupei și 1–2 jocuri
 //   pe aceeași temă (azi-gradinita.mjs); de la grădiniță vin doar tema și ziua;
 // - 🌙 povestea de noapte (doar sunet), după regulile de pe server;
@@ -132,6 +133,7 @@ const CASUTE = [
   ['colorez', '🎨', 'Colorăm'],
   ['joaca', '🎪', 'Joacă'],
   ['atelier', '🧱', 'Construim'],
+  ['experimente', '🧪', 'Experimente'], // 🧪 Experimentele lui Labo (experimente/mici.mjs)
 ];
 
 function acasa(prima = false) {
@@ -318,6 +320,10 @@ async function deschide(id, laFinal = () => acasa(), extra = {}) {
   if (id === 'atelier') {
     const { atelierEcran } = await import('./atelier.js');
     return activitate((loc, o) => atelierEcran(loc, { ...o, ...extra, laFinal }));
+  }
+  if (id === 'experimente') {
+    const { experimenteMici } = await import('../experimente/mici.mjs');
+    return activitate((loc, o) => experimenteMici(loc, { ...o, ton, laFinal }));
   }
 }
 

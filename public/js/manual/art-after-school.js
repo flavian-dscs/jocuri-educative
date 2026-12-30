@@ -206,6 +206,24 @@ export default [
     ],
   },
   {
+    id: 'after-school-experimente',
+    titlu: 'Cum facem cu copiii „🧪 Experimentele lui Labo”, pe ecran și de-adevăratelea?',
+    roluri: ['profesor', 'director'],
+    pagini: [],
+    cuvinte: 'experimente experiment labo cercetator laborator stiinte stiintele naturii explorarea mediului apa sare zahar dizolvare plutire magnet balon umbra lumina curcubeu sunet frecare varza rosie cristale circuitul apei electroliza circuit proiector fisa siguranta',
+    pasi: [
+      'În meniul din stânga apăsați **Experimentele lui Labo**.',
+      'Alegeți clasa de sus (CP – clasa a IV-a) și atingeți un experiment: ce vă trebuie (doar lucruri din casă), pașii, siguranța, prezicerea și trei întrebări pentru după, cu legătura la programă.',
+      'Pe proiector apăsați **📽️ Pe tablă, cu Labo**, apoi **⛶ Ecran întreg**: copiii vin pe rând și pun ce spune Labo; prezicerea o alege toată grupa, înainte de rezultat.',
+      'Pentru experimentul adevărat, cu grupa, sau ca temă de făcut cu familia, apăsați **🖨️ Tipărește fișa**.',
+    ],
+    note: [
+      'Electroliza (clasa a III-a) și circuitul electric (clasa a IV-a) sunt doar pe ecran: nu se fac cu baterii și fire, nici la after-school, nici acasă.',
+      'Nu se salvează nimic despre copii și nu se dau note.',
+      'Acasă, copilul găsește aceleași experimente la jocuri (cu abonamentul de familie), cu fișa „Facem împreună acasă” pentru părinte.',
+    ],
+  },
+  {
     id: 'after-school-cluburi',
     titlu: 'Cum pornim un club pe 8 săptămâni (de exemplu, Clubul de șah sau Micii exploratori)?',
     roluri: ['director', 'profesor'],

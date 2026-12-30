@@ -5,6 +5,19 @@
 // Textele cu **îngroșat** se scriu îngroșat.
 
 export const NOI = {
+  145: {
+    data: '30.12.2026',
+    scoala: ['🧪 **Experimentele lui Labo** în meniul clasei, la „Pe tablă”: 40 de experimente CP–IV legate de programă, cu fișă de tipărit. Electroliza și circuitul electric sunt doar pe ecran. Nu se salvează nimic despre elevi.'],
+    gradinita: ['🧪 **Experimentele lui Labo** în meniu: 24 de experimente pe vârste (3–4, 4–5, 5–6 ani) cu lucruri din casă, **📽️ Pe tablă, cu Labo** (pe proiector, ecran întreg) și **🖨️ Tipărește fișa**.'],
+    afterSchool: ['🧪 **Experimentele lui Labo** în meniu: 40 de experimente pentru CP–IV cu lucruri din casă, **📽️ Pe tablă, cu Labo** și **🖨️ Tipărește fișa**.'],
+    familie: ['🧪 **Experimentele lui Labo**: 64 de experimente cu lucruri din casă, legate de programă. Copilul le face întâi pe ecran (pune lucrurile în pahar, ghicește ce se întâmplă, vede de ce), apoi le puteți face împreună cu fișa **🏠 Facem împreună acasă** (ce vă trebuie, pașii, siguranța). 3 bănuți la primul experiment terminat, cel mult 4 pe zi. La 3–6 ani: căsuța nouă 🧪, cu desene mari; la toate e nevoie de un adult.'],
+    deTestat: [
+      'Acasă (6–10 ani): la jocuri, „🧪 Experimentele lui Labo”: un experiment pe ecran până la capăt (+3 bănuți), apoi cartonașul pentru părinte și „✓ Am făcut experimentul”.',
+      'La /mici (3–6 ani): căsuța 🧪 → alegeți vârsta → un experiment; butonul „ține apăsat” trebuie să meargă și cu atingeri scurte.',
+      'Grădinița și after-school: din meniu, „📽️ Pe tablă, cu Labo” pe ecran mare, apoi „🖨️ Tipărește fișa”.',
+      'Școala: în clasă, la „Pe tablă”, „🧪 Experimentele lui Labo”; la clasa a IV-a, circuitul electric (doar pe ecran, fără fișă pentru acasă).',
+    ],
+  },
   144: {
     data: '30.12.2026',
     familie: ['🏝️ **Ținutul Meșterilor** (6–11 ani, deocamdată doar pentru testare, cu conturile demo): primul joc mare sKOOLplay, pe motorul nostru „Scânteia”. Pe insula Câmpia, copilul îi ajută pe Ursi, Labo, Frunzi și Globi: construiește un pod măsurând pârâul, o moară de apă după un experiment, o grădină cu gard și flori în oglindă și aprinde farul cu un circuit. Ținta e mereu pe ecran, cu săgeată și **🧭 Ce fac acum?**; premiile (bănuți, cel mult 10 pe zi, și chei de lume) le dă doar serverul.'],
