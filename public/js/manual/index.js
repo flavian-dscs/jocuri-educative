@@ -20,7 +20,8 @@ export const NOUTATI = [
     versiune: 141,
     puncte: [
       '🕯️ **Sărbătorile religioase și poveștile din Biblie** sunt la alegerea școlii: în „⚙️ Setările școlii”, directorul poate scoate bifa. Fără ea, jocurile nu mai pun întrebări despre Paște, Crăciun sau sfinți, iar cărțile, modelele din Atelier și tema „Credințe” din Povești adevărate nu mai apar la școală. Bifa e pusă de la început.',
-      '👪 **Pentru familii**: „🎈 Joacă liberă” după lecții, cu minutele și jocurile alese de părinte, numărate pe server.',
+      '❓ **Cum se joacă**: pe ecranul de pregătire al jocurilor de pe tablă, lângă reguli, butonul „❓ Cum se joacă” arată elevilor povestea jocului, ce au de făcut, cum se joacă și ce învață. La școală nu se deschide singur.',
+      '👪 **Pentru familii**: „🎈 Joacă liberă” după lecții, cu minutele și jocurile alese de părinte, numărate pe server; prezentarea „❓ Cum se joacă” la fiecare joc; în Orașul sKOOLplay, bannerul „🎯 Acum” cu „💡 De ce” și busola spre țintă.',
       'Restul noutăților sunt pentru grădinițe și after-school-uri (plata în plus se scade singură din luna următoare); le găsiți în manualele lor.',
     ],
   },
