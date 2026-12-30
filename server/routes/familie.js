@@ -21,6 +21,7 @@ const SC = require('../setari-copil');
 const Produse = require('../produse');
 const TB = require('../timp-bonus');
 const TS = require('../test-saptamana');
+const JL = require('../joaca-libera');
 
 const COOKIE = 'je_familie';
 const ZILE_SESIUNE = 60;
@@ -287,6 +288,7 @@ function copilOut(s) {
     kooli: require('../kooli').profil(s.id),
     setari: SC.pentru(s.id, F.gradeOf(s)),
     timp_bonus: TB.stare(s.id),
+    joaca_libera: (({ activ, minute, folosit_sec, deblocat }) => ({ activ, minute, folosit_min: Math.round(folosit_sec / 60), deblocat }))(JL.stare(s)), // 🎈 pentru zona părintelui
     rapoarte_anuale: require('../raport-cp').trimiseParintelui(s.id),
     en_de_corectat: require('../en-acasa').clasaEn(s) ? require('../en-acasa').deCorectat(s.id) : null,
     // 🏫 legătura cu școala (anunțuri, mesaje, cereri): doar pentru copiii dintr-o clasă, în zona părintelui
@@ -557,8 +559,10 @@ router.get('/copii/:id/desene', (req, res) => res.json({ desene: require('./dese
 router.get('/copii/:id/setari', (req, res) => {
   const p = zonaParinte(req);
   const s = copilul(req, p);
-  res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id), limite: SC.LIMITE_MIN, culcare_opt: SC.CULCARE_OPT, trezire_opt: SC.TREZIRE_OPT, premium: F.premium(p.id), bonus: { ...TB.setari(s.id), praguri: TB.PRAGURI, minute_opt: TB.MINUTE, seturi_opt: TB.SETURI, istoric: TB.istoric(s.id) } });
+  res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id), limite: SC.LIMITE_MIN, culcare_opt: SC.CULCARE_OPT, trezire_opt: SC.TREZIRE_OPT, premium: F.premium(p.id), bonus: { ...TB.setari(s.id), praguri: TB.PRAGURI, minute_opt: TB.MINUTE, seturi_opt: TB.SETURI, istoric: TB.istoric(s.id) }, joaca_libera: jlParinte(s) });
 });
+// 🎈 joaca liberă în setările copilului: ce a ales părintele, opțiunile și cât s-a jucat azi
+const jlParinte = (s) => ({ ...JL.setari(s.id), optiuni: JL.optiuni(), azi_min: Math.round(JL.stare(s).folosit_sec / 60) });
 router.put('/copii/:id/setari', (req, res) => {
   const p = zonaParinte(req);
   const s = copilul(req, p);
@@ -568,9 +572,10 @@ router.put('/copii/:id/setari', (req, res) => {
     const n = Number(b.limita_min);
     if (n === 0 || n * 60 > F.LIMITA_SEC) throw new HttpError(402, 'Mai mult timp pe zi e disponibil cu Premium.');
   }
+  JL.salveaza(s.id, b); // întâi joaca liberă: o valoare nepermisă oprește tot (nu se salvează pe jumătate)
   SC.salveaza(s.id, b);
   const bonus = TB.salveaza(s.id, b);
-  res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id), bonus });
+  res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id), bonus, joaca_libera: jlParinte(s) });
 });
 // ---------- timp câștigat cu întrebări (pornit de părinte) ----------
 router.get('/copii/:id/timp-bonus', (req, res) => {
@@ -578,6 +583,22 @@ router.get('/copii/:id/timp-bonus', (req, res) => {
   res.json({ ...TB.stare(s.id), ramas: F.ramas(s.id) });
 });
 router.post('/copii/:id/timp-bonus', (req, res) => res.json(TB.porneste(copilul(req))));
+// ---------- 🎈 Joacă liberă (pusă de părinte): tabla copilului, deschiderea unui joc, minutele numărate aici ----------
+router.get('/copii/:id/joaca-libera', (req, res) => res.json(JL.stare(copilul(req))));
+router.post('/copii/:id/joaca-libera/start', (req, res) => res.json(JL.porneste(copilul(req), String(req.body?.joc || ''))));
+const ultimPulsJL = new Map();
+router.post('/copii/:id/joaca-libera/timp', (req, res) => {
+  const s = copilul(req);
+  const acum = Date.now();
+  const ultim = ultimPulsJL.get(s.id);
+  let sec = Math.max(0, Math.min(30, Number(req.body?.sec) || 0));
+  if (ultim) sec = Math.min(sec, Math.round((acum - ultim) / 1000) + 2); // pulsuri dese (alt tab, reîncărcări): nu se adună de două ori
+  ultimPulsJL.set(s.id, acum);
+  // ca la /joc/timp: în timpul pe zi intră la contul gratuit sau când părintele a pus o limită
+  const cuTimpZi = !F.premiumCopil(s.id) || SC.alese(s.id).limita_min != null;
+  const st = JL.adauga(s, String(req.body?.joc || ''), sec, cuTimpZi);
+  res.json({ ramas: F.ramas(s.id), joaca_libera: st });
+});
 // ---------- Marea provocare a săptămânii (testul de recapitulare) ----------
 router.get('/copii/:id/marea-provocare', (req, res) => res.json(TS.stare(copilul(req))));
 router.post('/copii/:id/marea-provocare', async (req, res) => {
@@ -612,7 +633,10 @@ router.get('/copii/:id/trofee', (req, res) => res.json(TS.vitrina(copilul(req).i
 router.get('/copii/:id/povesti', (req, res) => res.json(require('../povesti-copil').stare(copilul(req))));
 router.post('/copii/:id/povesti', (req, res) => res.json(require('../povesti-copil').citita(copilul(req), req.body)));
 // 🗝️ Cufărul cu jocuri: ce e deschis, descoperirile, jocurile alese cu chei
-router.get('/copii/:id/cufar', (req, res) => res.json(require('../cufar').stare(copilul(req))));
+router.get('/copii/:id/cufar', (req, res) => {
+  const s = copilul(req);
+  res.json({ ...require('../cufar').stare(s), joaca_libera: JL.stare(s) }); // 🎈 ce jocuri țin de joaca liberă (și starea ei)
+});
 router.post('/copii/:id/cufar/deschide', (req, res) => res.json(require('../cufar').deschide(copilul(req), String(req.body?.joc || ''))));
 router.post('/copii/:id/cufar/vazut', (req, res) => res.json(require('../cufar').vazut(copilul(req))));
 router.post('/copii/:id/scriem', (req, res) => res.json(require('../povesti-copil').scris(copilul(req), req.body)));
@@ -775,7 +799,8 @@ router.get('/copii/:id/raport', (req, res) => {
   const bonus = one('SELECT COUNT(*) AS seturi, COALESCE(SUM(trecut), 0) AS castigate, COALESCE(SUM(sec), 0) / 60 AS minute FROM timp_bonus WHERE student_id = ? AND zi BETWEEN ? AND ? AND corecte IS NOT NULL', s.id, r.de, r.pana);
   const povesti = require('../povesti-copil').pentruParinte(s.id, r.de, r.pana);
   const unitati = require('../test-unitate').pentruParinte(s.id).filter((x) => { const z = F.ziRoDin(x.la); return z >= r.de && z <= r.pana; });
-  res.json({ ...r, provocare: prov, timp_bonus: bonus.seturi ? bonus : null, povesti: povesti.citite ? povesti : null, unitati: unitati.length ? unitati : null });
+  const jl = JL.pentruParinte(s.id, r.de, r.pana); // 🎈 minutele de joacă liberă: azi și în săptămâna raportului
+  res.json({ ...r, provocare: prov, timp_bonus: bonus.seturi ? bonus : null, povesti: povesti.citite ? povesti : null, unitati: unitati.length ? unitati : null, joaca_libera: jl.activ || jl.minute ? jl : null });
 });
 
 // ---------- lecțiile animate, acasă (pagina /lectie-animata.html?copil=…) ----------
