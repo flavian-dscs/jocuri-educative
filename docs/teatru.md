@@ -226,13 +226,14 @@ versurile în subtitrare; cine îl cântă (corul copiilor sau Kooli) e de hotă
 
 ## Replicile de înregistrat
 
-Înregistrate (30.12.2026): toate replicile lui Ana (Amalia), Matei, Zum, Bombănel și Ursi din primele două episoade, în
+Înregistrate (30.12.2026): **toate cele 48 de replici** din primele două episoade (toate personajele), în
 `public/audio/teatru/<cine>/<cheie>.mp3`, trecute în `public/audio/teatru/voci.json` (durata). Matei se generează cu Mihai
 Andrei și apoi i se ridică tonul cu ffmpeg (la fel pentru orice replică nouă, ca să sune identic):
 `-af "asetrate=44100*1.26,aresample=44100,atempo=0.8333,silenceremove=start_periods=1:start_threshold=-50dB" -ac 1 -b:a 64k`.
 Zum (Madie): `asetrate=44100*1.35,aresample=44100,atempo=0.8,` în fața lui `silenceremove`. Bombănel (Bogdan):
 `asetrate=44100*1.2,aresample=44100,atempo=0.8333,` în fața lui `silenceremove`. Ana și Ursi: doar `silenceremove` și
-aceleași `-ac 1 -b:a 64k`. Rămân de înregistrat replicile lui Kooli, Inimi, Bufi și Banu.
+aceleași `-ac 1 -b:a 64k`. Cântecelele (Inimi, Ana) se generează cu eticheta `[singing]` în fața textului, fără „/”; cheia se
+calculează din textul din episod, cu „/”. Un cântecel repetat are aceeași cheie și se înregistrează o dată.
 
 Generat cu `node scripts/teatru-replici.mjs`. Cântecelul repetat se înregistrează o dată.
 
