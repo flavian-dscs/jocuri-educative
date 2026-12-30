@@ -51,6 +51,7 @@ export default [
       'Picturile copilului se păstrează în galeria lui, fără bănuți. Interfața celor mici este separată de cea a școlarilor: nu are bănuți, magazin, clasamente sau chat, iar ofertele vă sunt arătate doar dumneavoastră, în setări, niciodată copilului.',
       'Jocurile se potrivesc vârstei: la 3 ani copilul alege între 2 imagini și numără până la 3; la 4 ani, 3 imagini și până la 5; la 5–6 ani, mai multe imagini și până la 10. Nu există cronometru, iar la o greșeală Kooli spune doar „Mai încearcă!”; după a doua încercare răspunsul bun strălucește.',
       'Despre copil păstrăm doar prenumele și vârsta: nu cerem data nașterii, CNP-ul sau adresa.',
+      'La prima deschidere a fiecărei căsuțe și a fiecărui joc din 🎪 Joacă apare o prezentare foarte scurtă, cu imagini mari: povestea, ce are de făcut, cum (atinge, trage) și ce învață. Copilul apasă ▶ și începe. Kooli o citește doar unde textul e înregistrat cu vocea lui.',
     ],
   },
   {
@@ -341,6 +342,24 @@ export default [
     ],
   },
   {
+    id: 'familie-cum-se-joaca',
+    titlu: 'Cum află copilul ce are de făcut într-un joc (❓ Cum se joacă)?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'cum se joaca tutorial prezentare reguli ce am de facut scop tel obiectiv ce invat ce invata abilitati poveste instructiuni ajutor joc nou prima data intrebare semn de intrebare unde merg de ce explicatie arata pe ecran',
+    pasi: [
+      'Prima dată când copilul deschide un joc, apare o prezentare scurtă: 📖 o poveste cu personajele noastre, 🎯 **Ce ai de făcut**, 🕹️ **Cum joci** (pe telefon și pe calculator) și 🧠 **Ce înveți**.',
+      'Cu **Arată-mi pe ecran ▶** urmează 2–4 pași: butonul adevărat al jocului se luminează și scrie, pe scurt, la ce folosește. La ultimul pas copilul apasă **Am înțeles, hai să jucăm!**. Cu **Sar peste** intră direct în joc.',
+      'Oricând mai târziu, în bara de sus a jocului (sau pe cartonașul cu regulile, la jocurile clasei) butonul **❓ Cum se joacă** deschide din nou prezentarea.',
+    ],
+    note: [
+      'Prezentarea apare singură o singură dată pe fiecare telefon, tabletă sau calculator (ținută minte pe dispozitiv). Dacă alt copil folosește același dispozitiv, o deschide cu ❓.',
+      'Toate jocurile copiilor au prezentarea: cele 19 jocuri ale clasei, jocurile de acasă (orașul, Lumea Cuburilor, șahul, cărțile, atelierul, muzeul și celelalte) și jocurile celor mici (3–6 ani).',
+      'Prezentările nu cer nimic de cumpărat și nu pun presiune („nu-ți pierde seria”): spun doar ce e de făcut, cum și ce învață copilul.',
+      'Butonul 🔊 apare doar unde Kooli are textul înregistrat cu vocea lui; până atunci prezentarea e doar scrisă (la cei mici, cu imagini mari).',
+    ],
+  },
+  {
     id: 'familie-premium',
     titlu: 'Ce primesc cu Premium și cum îl pornesc?',
     roluri: ['parinte'],
@@ -615,6 +634,7 @@ export default [
     pasi: [
       'Pe ecranul copilului, la jocuri, apăsați **Orașul sKOOLplay** (dacă nu apare, copilul îl poate alege din Cufărul cu jocuri).',
       'Copilul conduce mașinuța cu joystick-ul de pe ecran (pe calculator, cu săgețile) și oprește în cercul galben din fața unei clădiri. Butonul **🗺️** arată harta: atinge o clădire și o săgeată portocalie îl duce acolo.',
+      'Sus, în stânga, bannerul **🎯 Acum:** arată mereu ce are copilul de făcut: tura, misiunea sau, dacă nu a ales nimic, o meserie propusă (de exemplu „Du-te la 🥖 Brutărie și lucrează ca brutar”). Busola rotundă din banner și săgeata portocalie de deasupra mașinii arată încotro e ținta, iar dedesubt scrie distanța și **💡 De ce:** (la ce e bună). După o tură sau o misiune apare singură următoarea propunere; cu **🔀 Altceva** copilul primește altă propunere, iar **❓ Cum se joacă** deschide din nou prezentarea jocului.',
       'La o clădire cu meserie, apasă **▶ Începe tura**: conduce pe rând până la clădirile arătate și răspunde la câte o întrebare pe măsura clasei.',
       'Din marginea orașului pleacă patru drumuri spre 🛣️ Drumul mare, o șosea care înconjoară orașul: are un tunel prin munte, rampe pentru sărituri 🦘, plăci turbo ⚡, o cale ferată cu barieră și un tren care trece, plus patru locuri de vizitat la capătul drumurilor (🎡 Târgul, 🚜 Cariera de nisip, ⛰️ Cabana de la munte și, după cartier, 🍎 Livada, 🦋 Grădina fluturilor sau ⛵ Debarcaderul).',
       'Harta mică din dreapta sus arată drumurile din jur; atinsă, se deschide harta mare. Sub ea sunt butoanele „📋 Ce am de făcut” (lista de misiuni), „📯” (claxonul) și „🌙” (zi sau noapte). Pe calculator: H claxonează, M deschide harta, N schimbă ziua cu noaptea, J deschide lista.',

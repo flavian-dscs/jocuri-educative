@@ -1120,6 +1120,20 @@ export class Oras {
   setTintaMisiune(m) {
     this.tintaM = m || null;
   }
+  /**
+   * 🧭 Unde e ținta de acum (clădirea, prietenul sau ținta misiunii) față de ce vede copilul pe ecran:
+   * unghi 0 = drept înainte, pozitiv = la dreapta (radiani), d = distanța în metri. null = nicio țintă.
+   */
+  directieTinta() {
+    let q = null;
+    if (this.tinta) q = oprire(this.tinta, this.g);
+    else if (this.urmez != null) q = this.amici?.get(this.urmez) || null;
+    else if (this.tintaM) q = this.tintaM;
+    if (!q) return null;
+    this.camera.updateMatrixWorld();
+    const v = new THREE.Vector3(q.x, this.p.y, q.z).applyMatrix4(this.camera.matrixWorldInverse);
+    return { unghi: Math.atan2(v.x, -v.z), d: Math.round(Math.hypot(q.x - this.p.x, q.z - this.p.z)) };
+  }
 
   /** Mașina e în aer (după o rampă): cade până jos, apoi aterizează moale. */
   aterizeaza(dt) {
