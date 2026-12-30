@@ -199,7 +199,7 @@ test('pachetul unui episod e mic (fără voci, cel mult 1,5 MB) și nu foloseșt
   for (const f of fisiere.filter((x) => x.endsWith('.json'))) assert.ok(!fs.readFileSync(f, 'utf8').includes('🤖'));
 });
 
-test('comutatorul DESENE: oprit implicit, deschis conturilor demo doar în dezvoltare', async () => {
+test('comutatorul DESENE: oprit implicit pentru familii, deschis conturilor demo (și pe live)', async () => {
   delete process.env.DESENE;
   const Produse = require('../server/produse');
   const demo = { email: 'parinte.2@demo.skoolplay.ro' };
@@ -212,10 +212,12 @@ test('comutatorul DESENE: oprit implicit, deschis conturilor demo doar în dezvo
     assert.equal(Produse.deseneDeschise(real), false);
     assert.equal(Produse.deseneDeschise(demo), true, 'în dezvoltare, conturile demo îl văd');
     process.env.SEED_DEMO = '0';
-    assert.equal(Produse.deseneDeschise(demo), false, 'pe serverul adevărat (SEED_DEMO=0), nici demo');
+    assert.equal(Produse.deseneDeschise(demo), true, 'și pe serverul adevărat (SEED_DEMO=0), conturile demo îl văd: Flavian testează pe live');
+    assert.equal(Produse.deseneDeschise(real), false, 'familiile adevărate nu');
     delete process.env.SEED_DEMO;
     process.env.RENDER = 'true';
-    assert.equal(Produse.deseneDeschise(demo), false, 'pe Render, nici demo');
+    assert.equal(Produse.deseneDeschise(demo), true, 'pe Render, conturile demo îl văd');
+    assert.equal(Produse.deseneDeschise(real), false, 'pe Render, familiile adevărate nu');
     process.env.DESENE = 'da';
     assert.equal(Produse.deseneDeschise(real), true, 'pornit: pentru toată lumea');
     process.env.DESENE = 'nu';

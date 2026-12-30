@@ -239,6 +239,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v143 (publicată pe 30.12.2026): Desene cu Kooli (Teatrul lui Kooli), pentru testare
+
+- 📺 **Desene cu Kooli** (deocamdată doar pentru testare, cu conturile demo): primele două desene animate ale serialului, „Norul care bombănea” (3–6 ani) și „Mărțișorul pierdut” (6–8 ani), desenate chiar în aplicație. Doar personajul care vorbește își mișcă gura; copilul răspunde la întrebarea lui Kooli atingând ecranul; la final, o joacă fără ecran și **Pentru părinte: întrebări la masă**. Până vin vocile, replicile apar scrise. Comutatorul `DESENE` (Render) sau „🧸 Produsele noi” din Panoul platformei; implicit oprit pentru familii, deschis pentru conturile demo. Detalii: `docs/teatru.md`.
+   - Planul (secțiunea Familia): 📺 Desene cu Kooli: lista episoadelor, playerul (▶️, CC, capitolele, volumul), întrebarea lui Kooli, cartonașul pentru părinte (`familie-desene`, v143).
+
 ### v142 (publicată pe 30.12.2026): limbile aplicației (română, engleză, franceză, maghiară)
 
 - 🌐 **Cum schimb limba aplicației?** Selectorul 🌐 (Română, English, Français, Magyar): școala → Contul meu / meniul din stânga / pagina de autentificare; acasă → zona părintelui / ecranul de intrare; grădinița și after-school-ul → Contul meu / pagina de intrare. Limba se ține minte în cont (`users.limba`, `parents.limba`). Se traduce interfața (faza 1, dicționare în `public/js/limba/`, detalii în `docs/limbi.md`); conținutul rămâne în română (faza 2). Numele și textele scrise de oameni nu se traduc (deocamdată).
