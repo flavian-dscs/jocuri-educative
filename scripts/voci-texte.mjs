@@ -5,6 +5,7 @@
 //   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|adevarate|scriem|benzi|clipuri|tutoriale> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
 //       → propozițiile de rostit ({ limba, text, sursa }), exact cum le caută aplicația
 //   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json> [--litere]
+//       [--tinta <dosar>]: fișierele se pun în alt dosar (vocile care stau doar pe Cloudflare R2, nu în aplicație)
 //       (--litere: și propozițiile deja înregistrate cu o literă singură, de refăcut cu litera spusă românește)
 //       → pune în public/ fișierele gata generate (din <dosar-cache>/<cheie>.mp3, făcute prin MCP-ul ElevenLabs)
 //         și scrie în lipsa.json ce mai trebuie generat (de grupat în loturi cu `voci-lectie.mjs loturi`)
@@ -472,6 +473,7 @@ if (comanda === 'colecteaza') {
   console.log(`${l.length} propoziții, ${l.reduce((s, p) => s + p.text.length, 0)} caractere → ${iesire}`);
 } else if (comanda === 'aplica') {
   const din = a.din;
+  const BAZA = a.tinta ? path.resolve(a.tinta) : path.join(RADACINA, 'public/audio/kooli/texte');
   // propozițiile cu litere deja refăcute cu numele românesc al literei (ca să nu le mai cerem a doua oară)
   const FIS_REFACUTE = path.join(RADACINA, 'scripts/voci-litere-refacute.json');
   const refacute = new Set(await readFile(FIS_REFACUTE, 'utf8').then(JSON.parse, () => []));
@@ -483,7 +485,7 @@ if (comanda === 'colecteaza') {
       const j = job(p);
       if (!/[\p{L}\p{N}]/u.test(j.text)) continue;
       const k = await cheieText(p.limba, p.text);
-      const tinta = path.join(RADACINA, 'public/audio/kooli/texte', p.voce || VOCE, k.slice(0, 2), `${k}.mp3`);
+      const tinta = path.join(BAZA, p.voce || VOCE, k.slice(0, 2), `${k}.mp3`);
       const c = cheieMcp(j);
       const sursa = path.join(din, `${c}.mp3`);
       // literele rostite românește („bâ”, „pâ”): fișierul vechi, făcut cu litera citită de voce, se înlocuiește
@@ -508,7 +510,7 @@ if (comanda === 'colecteaza') {
         puse++;
       } else lipsa.set(c, { cheie: c, ...j });
     }
-  await writeFile(FIS_REFACUTE, JSON.stringify([...refacute].sort(), null, 0) + '\n');
+  if (!a.tinta) await writeFile(FIS_REFACUTE, JSON.stringify([...refacute].sort(), null, 0) + '\n');
   const l = [...lipsa.values()];
   if (a.lista) await writeFile(a.lista, JSON.stringify(l) + '\n');
   const car = l.reduce((s, j) => s + j.text.length, 0);

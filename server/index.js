@@ -54,6 +54,29 @@ function ensureSuperadmin() {
   console.log('');
 }
 
+// Spațiul vocilor pe Cloudflare R2 (skoolplay-voci). VOCI_URL îl poate schimba (de ex. voci.skoolvers.ro) sau opri ('').
+const VOCI_URL_IMPLICIT = 'https://pub-e61a2436cced4af48419bf63b0cdcb93.r2.dev';
+function vociDoarPeR2() {
+  const url = (process.env.VOCI_URL ?? VOCI_URL_IMPLICIT).replace(/\/+$/, '');
+  let b = Buffer.alloc(0);
+  try {
+    b = require('node:fs').readFileSync(path.join(__dirname, 'date', 'voci-r2.bin'));
+  } catch {}
+  return { url, chei: new Uint32Array(b.buffer.slice(b.byteOffset, b.byteOffset + b.length - (b.length % 4))) };
+}
+/** căutare binară într-o listă sortată */
+function areCheie(v, k) {
+  let lo = 0;
+  let hi = v.length - 1;
+  while (lo <= hi) {
+    const m = (lo + hi) >> 1;
+    if (v[m] === k) return true;
+    if (v[m] < k) lo = m + 1;
+    else hi = m - 1;
+  }
+  return false;
+}
+
 function createApp() {
   const app = express();
   app.disable('x-powered-by');
@@ -244,6 +267,15 @@ function createApp() {
   // (fără regula aceasta, express.static ar trimite /manual spre /manual/)
   app.get('/manual', (_req, res) => res.sendFile(path.join(PUBLIC, 'index.html')));
   app.use(express.static(PUBLIC, { extensions: ['html'], maxAge: '1h' }));
+  // 🔊 vocile lui Kooli care nu sunt pe server (bancurile, muzeul, întrebările claselor I–IV) stau pe Cloudflare R2:
+  // doar cele din server/date/voci-r2.bin se trimit acolo; restul rămâne 404, ca înainte
+  const vociR2 = vociDoarPeR2();
+  if (vociR2.url && vociR2.chei.length)
+    app.get(/^\/audio\/kooli\/texte\/M\/[0-9a-f]{2}\/[0-9a-f]{20}\.mp3$/, (req, res, next) => {
+      const k = parseInt(req.path.slice(-24, -16), 16);
+      if (!areCheie(vociR2.chei, k)) return next();
+      res.set('Cache-Control', 'public, max-age=86400').redirect(302, vociR2.url + req.path);
+    });
   // paginile fără cont: tema elevului și pagina părinților
   app.get(/^\/verifica\/[A-Za-z0-9-]{4,20}\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'verifica.html')));
   app.get(/^\/tema(\/[A-Za-z0-9-]{0,12})?\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'tema.html')));

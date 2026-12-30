@@ -2063,6 +2063,12 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
 - [ ] **Locul vocilor (decizie Flavian 30.12):** în aplicație (git) intră acum doar vocile pentru CP și povești; restul
   (bancuri, muzeu, întrebările claselor I–IV, rezerva) rămâne în cache-ul de lucru până alegem un loc pentru fișiere audio
   (propunere: Cloudflare R2, ~13 GB, gratuit până la 10 GB). Flavian a cerut detalii despre R2.
+  30.12 seara: Flavian a făcut contul Cloudflare și spațiul `skoolplay-voci` și a spus „ocupă-te de migrare când e safe, apoi la final
+  pune ultima versiune pe live”. Făcut: toate fișierele din public/audio urcate pe R2 + vocile doar-R2 (`server/date/voci-r2.bin`),
+  adresa de probă r2.dev pornită, CORS GET/HEAD; serverul trimite (302) doar vocile din voci-r2.bin, restul rămâne pe server.
+  - [ ] Domeniul `voci.skoolvers.ro`: Flavian adaugă skoolvers.ro în Cloudflare; apoi `VOCI_URL` (r2.dev e doar pentru probă, cu limită).
+  - [ ] Abia după domeniul propriu: scoatem din aplicație (git) și vocile CP/lecțiile mari, cu serverul trimițând tot spre R2.
+  - Cheia API Cloudflare dată de Flavian expiră 31.12 ~23:00 UTC; după aceea pentru urcări noi trebuie o cheie nouă (prin formular).
   Făcut: acasă (6–10 ani) toate poveștile le citește Geo, fără alegerea „Cine citește?”; la 3–6 ani povestea de noapte și 📖 Povești;
   la școală cărțile și poveștile adevărate (fișierele lui în `public/audio/kooli/texte/B/`; până le are, citește Kooli, nu tace nimic).
   ⏳ Rămâne de înregistrat vocea lui Geo pentru școală și 3–6 ani (colecțiile `povesti`: 3.322 de propoziții, 158.469 de caractere,

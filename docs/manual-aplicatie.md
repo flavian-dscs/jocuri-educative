@@ -245,6 +245,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   regula pentru unități („= ? l” → „câți litri”) se aplică doar când semnul întrebării nu stă lipit de un cuvânt.
 - 🔊 **Varianta de răspuns „constructor”** se citea „function Object() { [native code] }”; acum se citește cuvântul.
 - 🔊 **~66.500 de propoziții cu vocea lui Kooli** la întrebările jocurilor de la CP (ușor, normal, greu); restul de ~5.500 la reluare.
+- ☁️ **Vocile mari stau pe Cloudflare R2** (spațiul `skoolplay-voci`, decizia lui Flavian, 30.12.2026): bancurile, muzeul și
+  întrebările claselor I–IV (încă ~64.000 de propoziții citite de Kooli) nu mai intră în aplicație. Serverul trimite cererea unei
+  astfel de voci spre Cloudflare (lista lor: `server/date/voci-r2.bin`, făcută cu `node scripts/voci-index.mjs --r2 <dosar>`);
+  vocile de la CP și din povești rămân pe server, ca înainte. Adresa se schimbă cu `VOCI_URL` (de ex. `voci.skoolvers.ro`, după ce
+  domeniul e adăugat în Cloudflare; `VOCI_URL=` gol oprește trimiterea).
 - ⭐ **Premium pe copil** (decizia lui Flavian, 30.12.2026), acasă: în **⭐ Planul dumneavoastră** părintele bifează copiii pentru care
   plătește; lângă fiecare apare prețul lui și dedesubt totalul, lunar și anual. Cât ține oferta de lansare (`PROMOTIE`, implicit
   pornită): 4,99 lei pe lună / 49 lei pe an pentru fiecare copil, fără reduceri (2 copii 9,98 lei, 3 copii 14,97 lei, 4 copii
