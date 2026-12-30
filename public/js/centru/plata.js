@@ -77,11 +77,11 @@ export async function hranaPagina(luna, u) {
     h('td', e(6), !inchisa && poate
       ? h('input', { class: 'g-mic-in', type: 'number', min: 0, max: 100, value: x.scutire, 'aria-label': `Scutire în procente, ${x.copil}`, onchange: (e) => incearca(() => api.put(`${B}/${stare.org.id}/hrana/copii/${x.copil_id}`, { scutire: Number(e.target.value) || 0 })) })
       : x.scutire ? `${x.scutire}%` : '—'),
-    h('td', e(7), h('b', {}, x.de_plata < 0 ? `0 (în avans ${lei(-x.de_plata)})` : lei(x.de_plata))),
+    h('td', e(7), h('b', {}, x.de_plata < 0 ? `0 (în avans ${lei(-x.de_plata)})` : lei(x.de_plata)), creditText(x)),
     inchisa ? h('td', e(8), platitCelula(x, luna, poate)) : null,
     inchisa ? h('td', e(9), restText(x)) : null));
-  const csv = () => descarca([['Copilul', 'Grupa', 'Zile', 'Tarif/zi', 'Suma lunii', 'Zile reportate', 'Report (lei)', 'Scutire %', 'De plată', ...(inchisa ? ['Plătit (lei)', 'Rest (lei)', 'Starea', 'Plățile'] : [])],
-    ...r.randuri.map((x) => [x.copil, x.grupa, x.zile, b2(x.tarif), b2(x.brut), x.report_zile, b2(x.report_bani), x.scutire, b2(x.de_plata),
+  const csv = () => descarca([['Copilul', 'Grupa', 'Zile', 'Tarif/zi', 'Suma lunii', 'Zile reportate', 'Report (lei)', 'Scutire %', 'Plătit în plus luna trecută (lei)', 'De plată', ...(inchisa ? ['Plătit (lei)', 'Rest (lei)', 'Starea', 'Plățile'] : [])],
+    ...r.randuri.map((x) => [x.copil, x.grupa, x.zile, b2(x.tarif), b2(x.brut), x.report_zile, b2(x.report_bani), x.scutire, x.credit ? `-${b2(x.credit)}` : b2(0), b2(x.de_plata),
       ...(inchisa ? [b2(x.platit_suma), x.plus ? `-${b2(x.plus)}` : b2(x.rest), x.stare_text, platiText(x)] : [])])], `hrana-${luna}.csv`);
   const tot = r.totaluri;
   pagina(
@@ -96,9 +96,9 @@ export async function hranaPagina(luna, u) {
         : h('p', { class: 'g-eticheta galben' }, '📝 Calcul de lucru: părinții nu văd nimic până nu închideți luna.'),
       r.fara_tarif ? nota(P ? 'Puneți întâi taxa lunară și tariful mesei pe zi, mai jos, la „⚙️ Regulile plății”.' : 'Puneți întâi tariful pe zi, mai jos, la „⚙️ Regulile hranei”.') : null,
       h('p', { class: 'g-mic' }, P
-        ? `Se plătește în avans: taxa lunară a programului plus masa (${r.zile} zile de grădiniță în ${numeLuna(luna)} × tariful pe zi), minus zilele de absență din ${numeLuna(r.anterioara)}; reducerea (procent) se aplică la tot. ${r.regula_text}`
-        : `Contribuția se plătește în avans: ${r.zile} zile de grădiniță în ${numeLuna(luna)} × tariful pe zi, minus zilele de absență din ${numeLuna(r.anterioara)}. ${r.regula_text} Programele fără tarif nu apar.`),
-      inchisa ? totalPlati(tot) : h('p', {}, h('b', {}, `${tot.copii} copii · de plată ${lei(tot.de_plata)}`), tot.report ? ` · reportat ${lei(tot.report)}` : ''),
+        ? `Se plătește în avans: taxa lunară a programului plus masa (${r.zile} zile de grădiniță în ${numeLuna(luna)} × tariful pe zi), minus zilele de absență din ${numeLuna(r.anterioara)}; reducerea (procent) se aplică la tot. ${r.regula_text} ${PLUS_TEXT}`
+        : `Contribuția se plătește în avans: ${r.zile} zile de grădiniță în ${numeLuna(luna)} × tariful pe zi, minus zilele de absență din ${numeLuna(r.anterioara)}. ${r.regula_text} Programele fără tarif nu apar. ${PLUS_TEXT}`),
+      inchisa ? totalPlati(tot) : h('p', {}, h('b', {}, `${tot.copii} copii · de plată ${lei(tot.de_plata)}`), tot.report ? ` · reportat ${lei(tot.report)}` : '', tot.credit ? ` · plătit în plus scăzut ${lei(tot.credit)}` : ''),
       loc,
       r.randuri.length
         ? h('div', { class: 'g-scroll' }, h('table', { class: 'g-tabel' }, h('thead', {}, h('tr', {}, ...coloane.map((c) => h('th', {}, c)))), h('tbody', {}, ...randuri)))
@@ -137,6 +137,9 @@ function stareaPlatii(x) {
   const text = x.stare === 'platit' ? '✓ Plătit' : x.stare === 'partial' ? `Parțial: ${lei(x.platit_suma)}` : 'Neplătit';
   return h('span', { class: `g-eticheta g-nowrap ${CULOARE_STARE[x.stare]}` }, text);
 }
+// 💵 plătit în plus: se scade singur din luna următoare, după reducere (server/gradinita-hrana.js, registruCredit)
+const PLUS_TEXT = 'Ce a plătit o familie în plus într-o lună închisă se scade singur din luna următoare.';
+const creditText = (x) => (x.credit ? h('div', { class: 'g-mic g-nowrap' }, `după −${lei(x.credit)} plătit în plus`) : null);
 const restText = (x) => (x.plus ? `plătit în plus ${lei(x.plus)}` : x.rest ? lei(x.rest) : x.stare === 'platit' ? lei(0) : '—');
 const platiText = (x) => (x.plati || []).map((p) => `${dataRo(p.zi)} ${p.metoda_text} ${b2(p.suma)}${p.document ? ` nr. ${p.document}` : ''}`).join('; ');
 /** Celula „Plătit”: starea și butonul spre plățile copilului. */
@@ -170,6 +173,7 @@ function platiDialog(x, luna, poate) {
     h('label', {}, 'O notă (opțional; o vedeți doar dumneavoastră)', h('input', { name: 'nota', maxLength: 200, placeholder: 'De exemplu: a plătit bunica' }))) : null;
   const dl = dialog(`💵 Plățile: ${x.copil}`,
     h('p', {}, `${numeLuna(luna)}: de plată `, h('b', {}, lei(Math.max(0, x.de_plata))), ` · plătit ${lei(x.platit_suma)} · `, h('b', {}, x.plus ? `plătit în plus ${lei(x.plus)}` : `rest ${lei(x.rest)}`)),
+    x.plus ? h('p', { class: 'g-mic' }, 'Suma plătită în plus se scade singură din luna următoare.') : null,
     lista,
     f ? h('h3', {}, '+ O plată primită') : null, f, err,
     f ? btn('💾 Trece plata', async () => {
@@ -261,7 +265,8 @@ function incasariPagina(r, { luna, poate, deSchimbat, loc, incearca, fReg, fLib,
   const REP = are('report_zile');
   const FR = A && are('frati');
   const RED = are('scutire');
-  const coloane = ['Copilul', 'Grupa', 'Programul', TAXA, 'Masa', REP ? `Report din ${ant}` : null, 'Opționale', FR ? 'Frați' : null, RED ? 'Reducere' : null, 'De plată', inchisa ? 'Plătit' : null, inchisa ? 'Rest' : null].filter(Boolean);
+  const CR = are('credit'); // 💵 plătit în plus luna trecută
+  const coloane = ['Copilul', 'Grupa', 'Programul', TAXA, 'Masa', REP ? `Report din ${ant}` : null, 'Opționale', FR ? 'Frați' : null, RED ? 'Reducere' : null, CR ? 'Plătit în plus' : null, 'De plată', inchisa ? 'Plătit' : null, inchisa ? 'Rest' : null].filter(Boolean);
   const td = (nume, ...c) => h('td', { 'data-e': nume }, ...c);
   function copilDialog(x) {
     const err = h('div');
@@ -301,11 +306,12 @@ function incasariPagina(r, { luna, poate, deSchimbat, loc, incearca, fReg, fLib,
     td('Opționale', x.cluburi ? h('span', {}, h('span', { class: 'g-nowrap' }, lei(x.cluburi)), h('div', { class: 'g-mic' }, x.cluburi_text)) : '—'),
     FR ? td('Frați', x.frati ? `−${lei(x.frati)}` : '—') : null,
     RED ? td('Reducere', x.scutire ? `${x.scutire}%` : '—') : null,
+    CR ? td('Plătit în plus', x.credit ? h('span', { class: 'g-nowrap', title: 'Plătit în plus luna trecută' }, `−${lei(x.credit)}`) : '—') : null,
     td('De plată', h('b', { class: 'g-nowrap' }, x.de_plata < 0 ? `0 (în avans ${lei(-x.de_plata)})` : lei(x.de_plata))),
     inchisa ? td('Plătit', platitCelula(x, luna, poate)) : null,
     inchisa ? td('Rest', h('span', { class: 'g-nowrap' }, restText(x))) : null));
-  const csv = () => descarca([['Copilul', 'Grupa', 'Programul', A ? 'Abonament' : 'Taxa', 'Zile', 'Masa/zi', 'Masa', 'Zile reportate', 'Report (lei)', 'Opționale', 'Opționale (lei)', ...(A ? ['Reducere frați (lei)'] : []), 'Reducere %', 'De plată', ...(inchisa ? ['Plătit (lei)', 'Rest (lei)', 'Starea', 'Plățile'] : [])],
-    ...r.randuri.map((x) => [x.copil, x.grupa, x.program_text, b2(x.taxa), x.zile, b2(x.tarif), b2(x.brut), x.report_zile, b2(x.report_bani), x.cluburi_text, b2(x.cluburi), ...(A ? [b2(x.frati)] : []), x.scutire, b2(x.de_plata),
+  const csv = () => descarca([['Copilul', 'Grupa', 'Programul', A ? 'Abonament' : 'Taxa', 'Zile', 'Masa/zi', 'Masa', 'Zile reportate', 'Report (lei)', 'Opționale', 'Opționale (lei)', ...(A ? ['Reducere frați (lei)'] : []), 'Reducere %', 'Plătit în plus luna trecută (lei)', 'De plată', ...(inchisa ? ['Plătit (lei)', 'Rest (lei)', 'Starea', 'Plățile'] : [])],
+    ...r.randuri.map((x) => [x.copil, x.grupa, x.program_text, b2(x.taxa), x.zile, b2(x.tarif), b2(x.brut), x.report_zile, b2(x.report_bani), x.cluburi_text, b2(x.cluburi), ...(A ? [b2(x.frati)] : []), x.scutire, x.credit ? `-${b2(x.credit)}` : b2(0), b2(x.de_plata),
       ...(inchisa ? [b2(x.platit_suma), x.plus ? `-${b2(x.plus)}` : b2(x.rest), x.stare_text, platiText(x)] : [])])], `${A ? 'incasari' : 'plata'}-${luna}.csv`);
   const t1 = r.totaluri;
   const cine = A ? 'after-school' : 'grădiniță';
@@ -322,9 +328,9 @@ function incasariPagina(r, { luna, poate, deSchimbat, loc, incearca, fReg, fLib,
         : h('p', { class: 'g-eticheta galben' }, '📝 Calcul de lucru: părinții nu văd nimic până nu închideți luna.'),
       r.fara_tarif ? nota(A ? 'Puneți întâi prețurile programelor, mai jos, la „⚙️ Prețurile și regulile”.' : 'Puneți întâi taxa lunară și tariful mesei pe zi, mai jos, la „⚙️ Regulile plății”.') : null,
       h('p', { class: 'g-mic' }, A
-        ? `Se plătește în avans: abonamentul programului, plus masa (${r.zile} zile de after-school în ${numeLuna(luna)} × prețul pe zi), minus zilele de absență din ${numeLuna(r.anterioara)}, plus opționalele. Reducerea pentru frați (${s.reducere_frati || 0}%) se scade din abonament; reducerea în procente se aplică la tot. ${r.regula_text}${deSchimbat ? ' Programul, opționalele și fratele le schimbați cu ✏️.' : ''}`
-        : `Se plătește în avans: taxa lunară a programului plus masa (${r.zile} zile de grădiniță în ${numeLuna(luna)} × tariful pe zi), minus zilele de absență din ${numeLuna(r.anterioara)}, plus opționalele; reducerea (procent) se aplică la tot. ${r.regula_text}${deSchimbat ? ' Programul copilului și opționalele le schimbați cu ✏️.' : ''}`),
-      inchisa ? totalPlati(t1) : h('p', {}, h('b', {}, `${t1.copii} copii · de plată ${lei(t1.de_plata)}`), t1.report ? ` · reportat ${lei(t1.report)}` : ''),
+        ? `Se plătește în avans: abonamentul programului, plus masa (${r.zile} zile de after-school în ${numeLuna(luna)} × prețul pe zi), minus zilele de absență din ${numeLuna(r.anterioara)}, plus opționalele. Reducerea pentru frați (${s.reducere_frati || 0}%) se scade din abonament; reducerea în procente se aplică la tot. ${r.regula_text} ${PLUS_TEXT}${deSchimbat ? ' Programul, opționalele și fratele le schimbați cu ✏️.' : ''}`
+        : `Se plătește în avans: taxa lunară a programului plus masa (${r.zile} zile de grădiniță în ${numeLuna(luna)} × tariful pe zi), minus zilele de absență din ${numeLuna(r.anterioara)}, plus opționalele; reducerea (procent) se aplică la tot. ${r.regula_text} ${PLUS_TEXT}${deSchimbat ? ' Programul copilului și opționalele le schimbați cu ✏️.' : ''}`),
+      inchisa ? totalPlati(t1) : h('p', {}, h('b', {}, `${t1.copii} copii · de plată ${lei(t1.de_plata)}`), t1.report ? ` · reportat ${lei(t1.report)}` : '', t1.credit ? ` · plătit în plus scăzut ${lei(t1.credit)}` : ''),
       loc,
       r.randuri.length
         ? h('div', { class: 'g-scroll g-tipar-lat' }, h('table', { class: 'g-tabel g-strans' }, h('thead', {}, h('tr', {}, ...coloane.map((c) => h('th', {}, c)))), h('tbody', {}, ...randuri)))
@@ -361,7 +367,9 @@ function bileteHrana(r) {
       x.frati ? h('p', { class: 'g-mic' }, `Reducerea pentru frați: −${lei(x.frati)}`) : null,
       ...(x.optionale || []).map((o) => h('p', { class: 'g-mic' }, `${o.grup ? o.nume : `Opțional ${o.nume}`}: ${lei(o.pret)}`)),
       x.scutire ? h('p', { class: 'g-mic' }, `${r.privat ? 'Reducere' : 'Scutire'}: ${x.scutire}% (−${lei(x.reducere || 0)})`) : null,
+      x.credit ? h('p', { class: 'g-mic' }, `Plătit în plus luna trecută: −${lei(x.credit)}`) : null,
       h('p', {}, 'De plată: ', h('b', {}, x.de_plata < 0 ? '0 lei' : lei(x.de_plata))),
+      x.credit_ramas ? h('p', { class: 'g-mic' }, `Din plata în plus rămân ${lei(x.credit_ramas)} pentru luna următoare.`) : null,
       x.platit_suma ? h('p', { class: 'g-mic' }, `Plătit până acum: ${lei(x.platit_suma)} · ${x.plus ? `plătit în plus ${lei(x.plus)}` : `rest ${lei(x.rest)}`}`) : null,
       s.nota ? h('span', { class: 'g-mic' }, s.nota) : null)))));
 }

@@ -17,6 +17,11 @@
 //   frați (procent din abonament, la copilul bifat „are frate înscris”):
 //   (masa − report + abonament − reducerea pentru frați + opționale) × (100 − reducere) %.
 //   Exportul pentru facturare (CSV, un rând pe fiecare poziție de factură) îl importă contabilul în programul de facturare.
+// 💵 Plătit în plus (hotărârea lui Flavian, 30.12.2026): ce a plătit o familie peste suma unei luni închise se scade singur
+//   din suma lunii următoare, DUPĂ reducerea în procente (sunt bani deja plătiți): rândul „Plătit în plus luna trecută: −X”.
+//   Dacă e mai mult decât suma lunii, restul trece mai departe. Socoteala e un registru pe copil, ca nimic să nu se scadă de
+//   două ori: disponibil pentru luna L = Σ (plătit − de plată, doar ce e peste) al lunilor închise dinainte de L
+//   − Σ ce s-a scăzut deja în celelalte luni închise. La închidere, suma scăzută (credit) și ce rămâne (credit_ramas) se păstrează.
 const { all, one, run, tx } = require('./db');
 const { db } = require('./db');
 const { HttpError } = require('./auth');
@@ -85,7 +90,8 @@ CREATE INDEX IF NOT EXISTS idx_gr_hrana_plata ON gr_hrana_plata(org_id, luna);
 // 🎒 after-school: reducerea pentru frați, contul pentru plată, programul copilului, opționalele, plătitorul (pe factură)
 const coloana = (t, c, tip) => { if (!db.prepare(`PRAGMA table_info(${t})`).all().some((x) => x.name === c)) db.exec(`ALTER TABLE ${t} ADD COLUMN ${c} ${tip}`); };
 for (const [t, c] of [['gr_hrana_setari', 'taxa_normal'], ['gr_hrana_setari', 'taxa_prelungit'], ['gr_hrana_setari', 'taxa_saptamanal'], ['gr_hrana_plata', 'taxa'],
-  ['gr_hrana_setari', 'reducere_frati'], ['gr_hrana_copil', 'frate'], ['gr_hrana_plata', 'cluburi'], ['gr_hrana_plata', 'frati']]) coloana(t, c, 'INTEGER NOT NULL DEFAULT 0');
+  ['gr_hrana_setari', 'reducere_frati'], ['gr_hrana_copil', 'frate'], ['gr_hrana_plata', 'cluburi'], ['gr_hrana_plata', 'frati'],
+  ['gr_hrana_plata', 'credit'], ['gr_hrana_plata', 'credit_ramas']]) coloana(t, c, 'INTEGER NOT NULL DEFAULT 0');
 for (const [t, c] of [['gr_hrana_setari', 'cont_plata'], ['gr_hrana_copil', 'program'], ['gr_hrana_copil', 'platitor'], ['gr_hrana_plata', 'program'], ['gr_hrana_plata', 'cluburi_text'], ['gr_hrana_plata', 'platitor']]) coloana(t, c, "TEXT NOT NULL DEFAULT ''");
 db.exec(`
 CREATE TABLE IF NOT EXISTS as_cluburi (
@@ -325,6 +331,35 @@ function cluburiCopii(orgId) {
   return m;
 }
 const programAS = (p) => (PROGRAME_AS[p] ? p : 'complet');
+/**
+ * 💵 Registrul „plătit în plus”, pe copil (în bani), pentru luna L: cât s-a plătit peste suma lunilor închise dinainte de L
+ * (`plus`) și cât s-a scăzut deja din celelalte luni închise (`folosit`). Disponibil pentru L = plus − folosit (cel puțin 0).
+ * Luna L nu intră în „folosit”: recalculată sau închisă din nou, dă același rezultat.
+ */
+function registruCredit(orgId, luna, copilId = null) {
+  const m = new Map();
+  const rows = all(`SELECT p.copil_id,
+                           SUM(CASE WHEN p.luna < ? THEN MAX(0, COALESCE(x.s, 0) - MAX(0, p.de_plata)) ELSE 0 END) AS plus,
+                           SUM(CASE WHEN p.luna != ? THEN p.credit ELSE 0 END) AS folosit
+                      FROM gr_hrana_plata p
+                      LEFT JOIN (SELECT luna, copil_id, SUM(suma) AS s FROM gr_plati WHERE org_id = ? GROUP BY luna, copil_id) x ON x.luna = p.luna AND x.copil_id = p.copil_id
+                     WHERE p.org_id = ?${copilId ? ' AND p.copil_id = ?' : ''} GROUP BY p.copil_id`, ...[luna, luna, orgId, orgId, copilId].filter((x) => x != null));
+  for (const r of rows) m.set(r.copil_id, { plus: r.plus || 0, folosit: r.folosit || 0, disponibil: Math.max(0, (r.plus || 0) - (r.folosit || 0)) });
+  return m;
+}
+/**
+ * 🛡️ După ștergerea unei plăți: dacă plata în plus a fost deja scăzută dintr-o lună închisă, nu o lăsăm să dispară
+ * (luna aceea ar rămâne scăzută cu bani pe care familia nu i-a plătit). Se cheamă în tranzacție: aruncă, și ștergerea se anulează.
+ */
+function verificaCreditul(orgId, copilId) {
+  const ult = one('SELECT MAX(luna) AS luna FROM gr_hrana_plata WHERE org_id = ? AND copil_id = ? AND credit > 0', orgId, copilId)?.luna;
+  if (!ult) return;
+  const r = registruCredit(orgId, ult, copilId).get(copilId);
+  const folosit = r.folosit + one('SELECT credit FROM gr_hrana_plata WHERE org_id = ? AND luna = ? AND copil_id = ?', orgId, ult, copilId).credit;
+  if (folosit > r.plus) {
+    throw new HttpError(409, `Plata în plus a familiei s-a scăzut deja din suma lunii ${numeLunaRo(ult)}. Dacă doar suma e greșită, treceți întâi plata corectă, apoi ștergeți-o pe cea greșită; altfel redeschideți întâi luna ${numeLunaRo(ult)}.`);
+  }
+}
 
 /** Calculul lunii (tabel de lucru): pentru o lună închisă, ce s-a închis; altfel, calculul de acum. */
 function calculLuna(g, luna) {
@@ -351,6 +386,7 @@ function calculLuna(g, luna) {
                        LEFT JOIN gr_hrana_corectie k ON k.copil_id = c.id AND k.luna = ?
                       WHERE c.org_id = ? AND c.activ = 1 AND gr.activ = 1 ORDER BY gr.nume, c.prenume, c.nume`, luna, g.id);
   const opt = eOpt(g) ? cluburiCopii(g.id) : new Map();
+  const credite = registruCredit(g.id, luna); // 💵 plătit în plus în lunile dinainte
   const randuri = [];
   for (const c of copii) {
     // la grădiniță programul e al grupei (la privată, ales și pe copil); la after-school e al copilului (complet / scurt / doar teme)
@@ -368,11 +404,15 @@ function calculLuna(g, luna) {
     const rb = rz * tarifAnt;
     const scutire = c.scutire || 0;
     const frati = as && c.frate ? Math.round((taxa * s.reducere_frati) / 100) : 0; // 🎒 doar din abonament
+    const suma = Math.round(((brut - rb + taxa - frati + cluburiBani) * (100 - scutire)) / 100);
+    // 💵 plătit în plus: după reducerea în procente (bani deja plătiți); cât nu încape în luna aceasta trece mai departe
+    const disponibil = credite.get(c.id)?.disponibil || 0;
+    const credit = Math.min(disponibil, Math.max(0, suma));
     randuri.push({
       copil_id: c.id, copil: `${c.prenume} ${c.nume}`.trim(), grupa: c.grupa, zile: z, tarif, brut, report_zile: rz, report_bani: rb, scutire, taxa,
       program: as || g.privat ? program : '', program_grupa: as ? '' : c.program, program_ales: as ? program : g.privat && G.PROGRAME[c.program_copil] ? c.program_copil : '', cluburi: cluburiBani, cluburi_text: cl.map((x) => x.nume).join(', '), cluburi_id: cl.map((x) => x.id),
       cluburi_lista: cl.map((x) => ({ nume: x.nume, pret: x.pret })), frati, frate: !!c.frate, platitor: c.platitor || '',
-      de_plata: Math.round(((brut - rb + taxa - frati + cluburiBani) * (100 - scutire)) / 100), platit_la: null,
+      de_plata: suma - credit, credit, credit_ramas: disponibil - credit, platit_la: null,
       corectat: c.zile_corectate != null, corectie_nota: c.corectie_nota || '', scutire_nota: c.scutire_nota || '',
     });
   }
@@ -388,12 +428,12 @@ function listaCluburi(r) {
   return nume.length === 1 ? [{ nume: nume[0], pret: r.cluburi }] : [{ nume: `Opționale (${r.cluburi_text})`, pret: r.cluburi, grup: true }];
 }
 /** 🏷️ Reducerea (procentul) în bani: ce scade din rândurile lunii până la „De plată” (o vede părintele, lângă procent). */
-const reducereBani = (r) => (r.scutire ? Math.max(0, (r.brut || 0) - (r.report_bani || 0) + (r.taxa || 0) - (r.frati || 0) + (r.cluburi || 0) - r.de_plata) : 0);
+const reducereBani = (r) => (r.scutire ? Math.max(0, (r.brut || 0) - (r.report_bani || 0) + (r.taxa || 0) - (r.frati || 0) + (r.cluburi || 0) - r.de_plata - (r.credit || 0)) : 0);
 function randOut(r) {
   return {
     reducere: lei(reducereBani(r)),
     copil_id: r.copil_id, copil: r.copil, grupa: r.grupa, zile: r.zile, tarif: lei(r.tarif), brut: lei(r.brut), report_zile: r.report_zile, report_bani: lei(r.report_bani),
-    scutire: r.scutire, taxa: lei(r.taxa), de_plata: lei(r.de_plata), platit: r.stare ? r.stare === 'platit' : !!r.platit_la, platit_la: r.platit_la || null,
+    scutire: r.scutire, taxa: lei(r.taxa), de_plata: lei(r.de_plata), credit: lei(r.credit), credit_ramas: lei(r.credit_ramas), platit: r.stare ? r.stare === 'platit' : !!r.platit_la, platit_la: r.platit_la || null,
     corectat: !!r.corectat, corectie_nota: r.corectie_nota || '', scutire_nota: r.scutire_nota || '',
     ...(r.program ? { program: r.program, program_text: programText(r.program), program_grupa: r.program_grupa || '', program_ales: r.program_ales || '', cluburi: lei(r.cluburi), cluburi_text: r.cluburi_text || '', cluburi_id: r.cluburi_id || [],
       optionale: listaCluburi(r), frati: lei(r.frati), frate: !!r.frate, platitor: r.platitor || '' } : {}),
@@ -405,6 +445,7 @@ function totaluri(randuri) {
     copii: randuri.length,
     de_plata: randuri.reduce((s, r) => s + Math.max(0, r.de_plata), 0),
     report: randuri.reduce((s, r) => s + r.report_bani, 0),
+    credit: randuri.reduce((s, r) => s + (r.credit || 0), 0), // 💵 plătit în plus în lunile dinainte, scăzut acum
     platite: randuri.filter((r) => (r.stare ? r.stare === 'platit' : r.platit_la)).length,
     incasat: randuri.reduce((s, r) => s + (r.platit_suma || 0), 0),
   };
@@ -487,7 +528,10 @@ function adaugaPlata(user, g, luna, copilId, b = {}) {
 function stergePlata(g, id) {
   const x = one('SELECT * FROM gr_plati WHERE id = ? AND org_id = ?', id, g.id);
   if (!x) throw new HttpError(404, 'Plata nu există.');
-  run('DELETE FROM gr_plati WHERE id = ?', id);
+  tx(() => {
+    run('DELETE FROM gr_plati WHERE id = ?', id);
+    verificaCreditul(g.id, x.copil_id);
+  });
   sincronizeaza(g.id, x.luna, x.copil_id);
   return { sters: plataOut(x), luna: x.luna, copil_id: x.copil_id, ...situatieCopil(g, x.luna, x.copil_id) };
 }
@@ -598,7 +642,8 @@ function facturare(g, luna) {
     else if (r.cluburi) rand(`Opționale (${r.cluburi_text}), ${nl}`, 1, 'luna', r.cluburi); // lunile închise dinainte: doar suma păstrată
     // reducerea (procent) e diferența până la „De plată”, ca rândurile să dea exact suma din tabel
     const subtotal = pozitii.reduce((t, x) => t + x[4], 0);
-    if (r.de_plata !== subtotal) rand(`Reducere ${r.scutire}%`, 1, 'buc', r.de_plata - subtotal);
+    if (r.de_plata + r.credit !== subtotal) rand(`Reducere ${r.scutire}%`, 1, 'buc', r.de_plata + r.credit - subtotal);
+    if (r.credit) rand('Plătit în plus luna trecută', 1, 'buc', -r.credit); // 💵 bani deja plătiți: se scad după reducere
     for (const [produs, cant, um, pret, val] of pozitii) rows.push([luna, client, r.copil, r.grupa, produs, cant, um, ron(pret), ron(val), 'RON', `${luna} ${r.copil}`]);
   }
   return { nume: `facturare-${luna}.csv`, text: CSV.csv(rows) };
@@ -613,9 +658,9 @@ function inchide(user, g, luna, nota) {
   tx(() => {
     run('INSERT INTO gr_hrana_luna (org_id, luna, nota, inchis_de) VALUES (?, ?, ?, ?)', g.id, luna, G.curat(nota, 300), user.id);
     for (const r of c.randuri) {
-      run(`INSERT INTO gr_hrana_plata (org_id, luna, copil_id, grupa, copil, zile, tarif, brut, report_zile, report_bani, scutire, taxa, de_plata, program, cluburi, cluburi_text, frati, platitor, cluburi_json)
-           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`, g.id, luna, r.copil_id, r.grupa, r.copil, r.zile, r.tarif, r.brut, r.report_zile, r.report_bani, r.scutire, r.taxa, r.de_plata,
-      r.program || '', r.cluburi || 0, r.cluburi_text || '', r.frati || 0, r.platitor || '', r.optionale?.length ? JSON.stringify(r.optionale) : '');
+      run(`INSERT INTO gr_hrana_plata (org_id, luna, copil_id, grupa, copil, zile, tarif, brut, report_zile, report_bani, scutire, taxa, de_plata, program, cluburi, cluburi_text, frati, platitor, cluburi_json, credit, credit_ramas)
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`, g.id, luna, r.copil_id, r.grupa, r.copil, r.zile, r.tarif, r.brut, r.report_zile, r.report_bani, r.scutire, r.taxa, r.de_plata,
+      r.program || '', r.cluburi || 0, r.cluburi_text || '', r.frati || 0, r.platitor || '', r.optionale?.length ? JSON.stringify(r.optionale) : '', r.credit || 0, r.credit_ramas || 0);
     }
   });
   require('./notificari-familii').plataLuna(g.id, luna); // 🔔 familiile: suma de plată a lunii
@@ -639,7 +684,12 @@ function marcheazaPlata(g, luna, copilId, platit) {
   if (platit) {
     const s = situatie(r.de_plata, platiLunii(g.id, luna, copilId).get(copilId) || []);
     if (s.rest) run("INSERT INTO gr_plati (org_id, luna, copil_id, suma, zi, metoda, nota) VALUES (?, ?, ?, ?, ?, 'nespecificat', 'Trecută ca plătită (bifa „Plătit”)')", g.id, luna, copilId, s.rest, G.azi());
-  } else run('DELETE FROM gr_plati WHERE org_id = ? AND luna = ? AND copil_id = ?', g.id, luna, copilId);
+  } else {
+    tx(() => {
+      run('DELETE FROM gr_plati WHERE org_id = ? AND luna = ? AND copil_id = ?', g.id, luna, copilId);
+      verificaCreditul(g.id, copilId);
+    });
+  }
   sincronizeaza(g.id, luna, copilId);
 }
 
@@ -659,6 +709,7 @@ function plataParinte(c) {
       const x = situatie(r.de_plata, platiLunii(c.org_id, r.luna, c.id).get(c.id) || []);
       return {
         luna: r.luna, zile: r.zile, tarif: lei(r.tarif), brut: lei(r.brut), report_zile: r.report_zile, report_bani: lei(r.report_bani), scutire: r.scutire, reducere: lei(reducereBani(r)), taxa: lei(r.taxa), de_plata: lei(r.de_plata), nota: r.nota_luna || '',
+        credit: lei(r.credit), credit_ramas: lei(r.credit_ramas),
         platit: x.stare === 'platit', stare: x.stare, stare_text: STARI_PLATA[x.stare], platit_suma: x.platit_suma, rest: x.rest, plus: x.plus,
         plati: x.plati.map((p) => ({ zi: p.zi, suma: p.suma, metoda_text: p.metoda_text, document: p.document })), referinta: `${r.luna} ${r.copil}`,
         ...(r.program ? { program_text: programText(r.program), cluburi: lei(r.cluburi), cluburi_text: r.cluburi_text, optionale: listaCluburi(r), frati: lei(r.frati) } : {}),
