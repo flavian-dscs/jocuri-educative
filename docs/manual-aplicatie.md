@@ -239,6 +239,10 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v142 (publicată pe 30.12.2026): limbile aplicației (română, engleză, franceză, maghiară)
+
+- 🌐 **Cum schimb limba aplicației?** Selectorul 🌐 (Română, English, Français, Magyar): școala → Contul meu / meniul din stânga / pagina de autentificare; acasă → zona părintelui / ecranul de intrare; grădinița și after-school-ul → Contul meu / pagina de intrare. Limba se ține minte în cont (`users.limba`, `parents.limba`). Se traduce interfața (faza 1, dicționare în `public/js/limba/`, detalii în `docs/limbi.md`); conținutul rămâne în română (faza 2). Numele și textele scrise de oameni nu se traduc (deocamdată).
+
 ### v141 (publicată pe 30.12.2026): sărbătorile religioase la alegere, plata în plus, joaca liberă acasă
 
 - 🕯️ **Sărbătorile religioase și poveștile din Biblie** (școala, „⚙️ Setările școlii”, doar directorul): bifa e pusă de la început. Fără ea, la școală jocurile nu mai pun întrebări despre Paște, Crăciun, colinde; cărțile despre aceste sărbători, modelul „Oul de Paște” (Atelier, Pictorii isteți) și tema „Biblia și credințele lumii” de la Povești adevărate nu mai apar. Lecțiile din programă rămân. Acasă se vede tot.

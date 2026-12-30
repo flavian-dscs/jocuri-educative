@@ -2286,11 +2286,11 @@
   },
   "scoala-setari": {
    "fisier": "scoala-setari.webm",
-   "hash": "742b6c0e48f18166",
-   "durata": 11.5,
-   "marime": 286295,
+   "hash": "e1e8ae0b203c93af",
+   "durata": 19.8,
+   "marime": 479312,
    "rol": "director",
-   "facut": "2026-12-23",
+   "facut": "2026-12-30",
    "voce": "",
    "pasi": [
     {
@@ -2298,15 +2298,19 @@
      "text": "Meniu → **🏠 Panoul școlii**."
     },
     {
-     "t": 2.1,
+     "t": 4.5,
      "text": "Coborâți la cardul **⚙️ Setările școlii**."
     },
     {
-     "t": 4.6,
+     "t": 9.5,
+     "text": "Bifați sau debifați **🕯️ Sărbătorile religioase și poveștile din Biblie** (de la început e bifată)."
+    },
+    {
+     "t": 12.9,
      "text": "Bifați sau debifați **🎯 La provocarea zilei, elevii văd obiectivul comun al clasei**."
     },
     {
-     "t": 7.6,
+     "t": 15.9,
      "text": "La **📅 Vacanța intersemestrială**, alegeți din listă săptămâna stabilită de inspectoratul județean."
     }
    ]

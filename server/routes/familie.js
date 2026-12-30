@@ -302,7 +302,7 @@ router.get('/eu', (req, res) => {
   const p = req.parinte;
   const copii = all('SELECT s.*, f.memento_ora FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ? AND s.active = 1 ORDER BY f.created_at', p.id);
   res.json({
-    parinte: { name: p.name, email: p.email, premium: F.premium(p.id), premium_until: p.premium_until, are_pin: !!p.pin_hash, are_parola: !!p.password_hash, email_pref: p.email_pref, push_lectii: !!p.push_lectii, telefoane: P.abonamente(p.id), plan: { ...Pl.stare(p), cod_centru: Produse.pornit('after_school') } },
+    parinte: { name: p.name, email: p.email, limba: p.limba || null, premium: F.premium(p.id), premium_until: p.premium_until, are_pin: !!p.pin_hash, are_parola: !!p.password_hash, email_pref: p.email_pref, push_lectii: !!p.push_lectii, telefoane: P.abonamente(p.id), plan: { ...Pl.stare(p), cod_centru: Produse.pornit('after_school') } },
     necitite: N.necitite(p.id),
     cereri_prieteni: C.cereriNoi(p.id),
     zona: zonaDeschisa(p),
@@ -888,6 +888,14 @@ router.put('/setari', (req, res) => {
   if (req.body?.email_pref !== undefined) run('UPDATE parents SET email_pref = ? WHERE id = ?', oneOf(req.body.email_pref, 'Emailurile', N.PREFERINTE), p.id);
   if (req.body?.push_lectii !== undefined) run('UPDATE parents SET push_lectii = ? WHERE id = ?', req.body.push_lectii ? 1 : 0, p.id);
   res.json({ ok: true });
+});
+
+// 🌐 limba aplicației, aleasă de părinte (în zona lui) și ținută în cont: copiii o au pe dispozitivele familiei
+router.put('/limba', (req, res) => {
+  const p = cont(req);
+  const limba = require('../limbi').limbaValida(req.body?.limba);
+  run('UPDATE parents SET limba = ? WHERE id = ?', limba, p.id);
+  res.json({ ok: true, limba });
 });
 
 // ---------- Premium: încercarea gratuită și plata ----------

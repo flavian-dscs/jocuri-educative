@@ -132,7 +132,7 @@ router.use(requireUser);
 router.get('/eu', (req, res) => {
   const pornit = Produse.pornit(tip);
   const gradinite = G.gradiniteleMele(req.user, tip).map((o) => ({ ...o, eticheta: ET[o.role] || o.role, deschisa: pornit || !!o.demo || !!req.user.is_superadmin }));
-  res.json({ user: { id: req.user.id, name: req.user.name, email: req.user.email, is_superadmin: !!req.user.is_superadmin, acord: !!req.user.acord_la }, pornit, gradinite, demo_admin: !!req.demoAdmin });
+  res.json({ user: { id: req.user.id, name: req.user.name, email: req.user.email, is_superadmin: !!req.user.is_superadmin, acord: !!req.user.acord_la, limba: req.user.limba || null }, pornit, gradinite, demo_admin: !!req.demoAdmin });
 });
 
 /** Grădinița demo (doar administratorul platformei): o face sau îi reface datele. */

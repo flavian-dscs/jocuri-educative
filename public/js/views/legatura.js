@@ -47,7 +47,7 @@ function anuntCard(a, { poateSterge, citiri, sterge }) {
   const loc = h('div', {});
   return h('div', { class: `lp-anunt ${a.important ? 'important' : ''}` },
     h('div', { class: 'lp-cap' }, h('b', {}, a.important ? '❗ ' : '', a.titlu), h('span', { class: 'muted small' }, `${a.scoala ? 'Pentru toată școala' : 'Pentru clasă'} · ${a.autor || ''} · ${fmtDateTime(a.created_at)}`)),
-    h('div', { class: 'lp-text' }, a.text),
+    h('div', { class: 'lp-text', 'data-fara-traducere': '' }, a.text),
     h('div', { class: 'lp-act' },
       h('span', { class: `badge ${a.citite === a.total && a.total ? 'good' : ''}` }, `✓ citit de ${a.citite} din ${a.total} familii`),
       citiri ? h('button', { class: 'btn btn-sm', type: 'button', onclick: async () => {
@@ -83,7 +83,7 @@ function cerereCard(c, { url, stari, dupa, laSecretariat, extra }) {
   return h('div', { class: `lp-cerere ${c.stare}` },
     h('div', { class: 'lp-cap' }, h('b', {}, c.ic, ' ', c.tip_nume, c.elev ? ` · ${c.elev}` : '', c.clasa ? ` (${c.clasa})` : ''), h('span', { class: `lp-stare ${c.stare}` }, stari[c.stare])),
     h('div', { class: 'muted small' }, `trimisă pe ${fmtDateTime(c.created_at)}`, perioada(c) ? ` · ${perioada(c)}` : '', c.semnatura ? ` · semnat: ${c.semnatura}` : ''),
-    h('div', { class: 'lp-text' }, c.text),
+    h('div', { class: 'lp-text', 'data-fara-traducere': '' }, c.text),
     c.raspuns_la && c.raspuns ? h('div', { class: 'muted small' }, `Ultimul răspuns: ${c.raspuns_autor || ''}, ${fmtDateTime(c.raspuns_la)}`) : null,
     raspuns,
     err,
@@ -179,7 +179,7 @@ export async function legaturaClasaPagina({ params }) {
     const text = h('textarea', { rows: 3, maxlength: 2000, placeholder: `Mesaj pentru familia lui ${x.elev.nume}` });
     const err = h('div', { class: 'form-error' });
     const fir = h('div', { class: 'lp-fir' }, x.mesaje.length ? x.mesaje.map((m) => h('div', { class: `lp-bula ${m.din}` },
-      h('div', { class: 'lp-text' }, m.text),
+      h('div', { class: 'lp-text', 'data-fara-traducere': '' }, m.text),
       h('div', { class: 'muted small' }, m.din === 'scoala' ? m.autor || 'Școala' : m.semnatura || 'Familia', ' · ', fmtDateTime(m.created_at), m.din === 'scoala' && m.citit ? ' · ✓ văzut' : ''))) : h('p', { class: 'muted' }, 'Nicio discuție încă.'));
     setTimeout(() => fir.lastElementChild?.scrollIntoView({ block: 'nearest' }), 50);
     return card(`💬 ${x.elev.nume}`, h('div', { class: 'stack' },

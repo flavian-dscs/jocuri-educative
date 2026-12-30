@@ -109,6 +109,7 @@ p { margin: 0; }
   .meniu-mic .sigla-tot, .meniu-mic .sigla-by { display: none; }
   .meniu-mic .sigla-semn { display: block; }
   .meniu-mic .nav-section, .meniu-mic .sidebar-footer { align-items: center; width: 100%; }
+.meniu-mic .sidebar-limba select { display: none; }
   .meniu-mic .nav-link { justify-content: center; padding: 10px 0; width: 48px; font-size: 1.25rem; }
   .meniu-mic .nav-link .ico { width: auto; }
 }
@@ -220,6 +221,8 @@ legend { font-weight: 800; padding: 0 6px; }
 .auth-card { width: min(420px, 100%); }
 .auth-card .logo { color: var(--ink); justify-content: center; font-size: 1.35rem; margin-bottom: 18px; }
 .auth-card .logo .sigla { width: 230px; }
+.sidebar-limba { padding: 4px 12px; }
+.auth-limba { display: flex; justify-content: center; margin: -8px 0 12px; }
 
 /* ---------- Grafic ---------- */
 .chart { position: relative; }

@@ -64,7 +64,7 @@ const lei = (b) => `${(Number(b || 0) / 100).toLocaleString('ro-RO', { minimumFr
 const numeLuna = (l) => `${LUNI[Number(l.slice(5, 7)) - 1]} ${l.slice(0, 4)}`;
 const lunaPlus = (l, n) => { const [a, m] = l.split('-').map(Number); return new Date(Date.UTC(a, m - 1 + n, 15)).toISOString().slice(0, 7); };
 
-// ---------------------------------------------------------------- cadrul: meniul din stânga, ca în platforma școlii
+// cadrul: meniul din stânga, ca în platforma școlii
 // Aceeași așezare ca școala (Flavian, 28.12: „același UI UX și într-o parte și în alta”): meniul în stânga, cu sigla,
 // numele grădiniței, paginile și grupurile care se deschid în jos (🗂️ Biroul, 💼 Contabilitate), jos contul și ieșirea;
 // se strânge la iconițe (« ) și, pe telefon, se deschide cu „☰ Meniu”. Tema rămâne cea mov a portalului.
@@ -86,7 +86,7 @@ function cadru(main) {
       } }, h('span', { 'aria-hidden': 'true' }, '«'))),
     ...meniu(),
     h('div', { class: 'g-sidebar-footer' },
-      stare.eu?.user ? h('div', { class: 'g-me' }, h('div', { class: 'g-me-nume' }, stare.eu.user.name), h('div', { class: 'g-me-rol' }, stare.org ? ETICHETA_ROL[stare.org.role] || '' : stare.eu.user.is_superadmin ? 'Administrator platformă' : '')) : null,
+      stare.eu?.user ? h('div', { class: 'g-me' }, h('div', { class: 'g-me-nume', translate: 'no' }, stare.eu.user.name), h('div', { class: 'g-me-rol' }, stare.org ? ETICHETA_ROL[stare.org.role] || '' : stare.eu.user.is_superadmin ? 'Administrator platformă' : '')) : null,
       stare.eu?.user?.is_superadmin ? navAfaraSimplu('/platforma', '📊', 'Panoul platformei') : null,
       stare.info ? navLink(`${B}/ajutor`, '📘', t('Manualul grădiniței')) : null,
       // contul (parola, numele) e pagina comună a platformei; din grădiniță se deschide cu meniul grădiniței
@@ -231,7 +231,7 @@ function intrare(mesajText) {
       err.replaceChildren(eroare(ex.message));
     }
   };
-  app.replaceChildren(h('main', { class: 'g-pagina g-centru' }, card(t('🧸 Portalul grădiniței'), h('p', { class: 'g-muted' }, t('Pentru director, educatoare și secretariat. Intrați cu contul primit de la grădiniță.')), f,
+  app.replaceChildren(h('main', { class: 'g-pagina g-centru' }, card(t('🧸 Portalul grădiniței'), window.Limba?.loc('g-limba'), h('p', { class: 'g-muted' }, t('Pentru director, educatoare și secretariat. Intrați cu contul primit de la grădiniță.')), f,
     h('p', { class: 'g-mic' }, 'Ați uitat parola? ', h('a', { href: '/' }, 'O puteți schimba din pagina de intrare a platformei.')))));
 }
 
@@ -246,6 +246,7 @@ async function porneste() {
     return app.replaceChildren(h('main', { class: 'g-pagina g-centru' }, card(null, eroare(e.message), btn('Încearcă din nou', porneste))));
   }
   if (!stare.eu.user.acord) return location.replace('/'); // acordul cu termenii se dă o dată, în pagina de intrare a platformei
+  window.Limba?.cont(stare.eu.user.limba, 'cont'); // 🌐
   const deschise = stare.eu.gradinite.filter((o) => o.deschisa);
   if (!stare.eu.gradinite.length && !stare.eu.user.is_superadmin) return pagina(card(t('🧸 Nicio grădiniță'), h('p', {}, t('Contul dumneavoastră nu face parte încă dintr-o grădiniță. Cereți directorului o invitație.')), h('p', {}, h('a', { href: '/' }, '← Portalul școlii'))));
   if (!deschise.length) {
@@ -357,7 +358,7 @@ async function ruta() {
   }
 }
 
-// ---------------------------------------------------------------- prima pagină
+// prima pagină
 function acasa() {
   const { info } = stare;
   const grupe = info.grupe;
@@ -495,7 +496,7 @@ function formAnunt(trimite) {
   return f;
 }
 
-// ---------------------------------------------------------------- grupa
+// grupa
 const FILE = [
   ['prezenta', '📋 Prezența'],
   ...(MODULE.preluare ? [['sosire', '🚪 Sosire și plecare']] : []),
@@ -990,9 +991,9 @@ async function arataCopiilor(saptamana, zi) {
   catch (e) { alert(e.message); }
 }
 
-// ---------------------------------------------------------------- 🗓️ anul grupei (an-grupa.js, încărcat la nevoie)
+// 🗓️ anul grupei (an-grupa.js, încărcat la nevoie)
 const filaAn = async (loc, g, _d) => (await import('./an-grupa.js')).filaAn(loc, g, _d, null, { stare, B, card, btn, link, mesaj, nota, mergi, pune, arataCopiilor, jocGrupa });
-// ---------------------------------------------------------------- 📓 observații, 📋 fișa de apreciere, 📝 ciorna raportului (observatii.js, la nevoie)
+// 📓 observații, 📋 fișa de apreciere, 📝 ciorna raportului (observatii.js, la nevoie)
 const uObs = () => ({ stare, B, card, btn, mesaj, nota, pune, dialog });
 const filaObs = async (loc, g, d) => (await import('./observatii.js')).filaObservatii(loc, g, d, uObs());
 const filaFisa = async (loc, g, d) => (await import('./observatii.js')).filaFisa(loc, g, d, uObs());
@@ -1255,7 +1256,7 @@ async function filaAnunturi(loc, g) {
     ['director', 'profesor', 'secretariat'].includes(stare.info.gradinita.role) ? card('📣 Anunț nou pentru părinții grupei', f, mLoc) : null,
     card('Anunțurile trimise', r.anunturi.length ? h('div', { class: 'g-lista' }, ...r.anunturi.map((a) => h('article', { class: 'g-anunt' },
       h('div', { class: 'g-rand' }, h('b', {}, (a.important ? '⭐ ' : '') + a.titlu), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-mic' }, t(`${a.autor}${a.toata ? ' · toată grădinița' : ''} · ${scurt(ziRo(a.created_at))}`))),
-      h('p', { class: 'g-text' }, a.text),
+      h('p', { class: 'g-text', translate: 'no' }, a.text),
       h('p', { class: 'g-mic' }, `👁 Citit de ${a.citite} din ${a.total} familii`),
       a.important && a.necitit.length ? h('details', {}, h('summary', {}, `Cine nu l-a citit (${a.necitit.length})`), h('p', { class: 'g-mic' }, a.necitit.join(', '))) : null,
       !a.toata || stare.info.gradinita.role === 'director' ? h('button', { class: 'g-link-btn', type: 'button', onclick: async () => { if (confirm('Ștergeți anunțul?')) { try { await api.del(`${B}/${stare.org.id}/anunturi/${a.id}`); grupaPagina(g.id, 'anunturi'); } catch (ex) { alert(ex.message); } } } }, 'Șterge') : null,
@@ -1282,7 +1283,7 @@ async function filaCereri(loc, g) {
         h('div', { class: 'g-rand' }, h('b', {}, `${c.ic} ${c.tip_text}: ${c.copil}`), h('span', { class: 'g-spatiu' }), h('span', { class: `g-eticheta ${c.stare === 'noua' ? 'rosu' : c.stare === 'rezolvata' ? 'verde' : ''}` }, c.stare_text)),
         c.de ? h('p', {}, perioada(c)) : null,
         MODULE.aviz && c.aviz ? h('p', { class: 'g-eticheta rosu' }, '🩺 Peste 3 zile: la revenire, cereți avizul epidemiologic de la medicul de familie.') : null,
-        h('p', { class: 'g-text' }, c.text),
+        h('p', { class: 'g-text', translate: 'no' }, c.text),
         h('p', { class: 'g-mic' }, `${c.semnatura ? c.semnatura + ' · ' : ''}${scurt(ziRo(c.created_at))} ${oraRo(c.created_at)}`),
         raspuns,
         h('div', { class: 'g-rand' },
@@ -1315,7 +1316,7 @@ async function filaLuna(loc, g, _d, luna = stare.info.zi.slice(0, 7)) {
       h('tbody', {}, ...r.copii.map((c) => h('tr', {}, h('td', {}, numeCopil(c)), ...c.zile.map((x) => h('td', { class: x === 'A' ? 'g-rosu' : '' }, x)), h('td', {}, h('b', {}, String(c.prezente))), h('td', {}, String(c.absente)))))))));
 }
 
-// ---------------------------------------------------------------- 🌙 raportul de seară
+// 🌙 raportul de seară
 const STARE_RAPORT = { gol: ['', 'Necompletat'], netrimis: ['galben', 'Gata de trimis'], schimbat: ['galben', 'Schimbat după trimitere'], trimis: ['verde', '✓ Trimis'] };
 async function filaSeara(loc, g, _d, zi = stare.info.zi, dupa = null) {
   const r = await api.get(`${B}/${stare.org.id}/grupe/${g.id}/seara?zi=${zi}`);
@@ -1415,7 +1416,7 @@ async function lunaContabilitate(id) {
   await filaLuna(loc, g);
 }
 
-// ---------------------------------------------------------------- 🍲 porțiile pentru mâine
+// 🍲 porțiile pentru mâine
 async function portiiPagina(zi) {
   const r = await api.get(`${B}/${stare.org.id}/hrana/portii${zi ? `?zi=${zi}` : ''}`);
   pagina(
@@ -1440,20 +1441,20 @@ async function portiiPagina(zi) {
         : r.meniu.length ? h('p', { class: 'g-mic' }, '✓ Niciun copil care vine nu are alergie la meniul zilei (după alergiile trecute în portal).') : null));
 }
 
-// ---------------------------------------------------------------- 💰 hrana pe lună / 💳 încasările (plata.js, încărcat la nevoie)
+// 💰 hrana pe lună / 💳 încasările (plata.js, încărcat la nevoie)
 // Pagina e într-un modul separat, ca pornirea portalului să rămână mică (testul din produse-gradinita.test.js).
 const hranaPagina = async (luna) => (await import('./plata.js')).hranaPagina(luna, {
   stare, B, app, t, LUNI, data, lei, numeLuna, lunaPlus, pagina, card, nota, eroare, btn, link, dialog, mesaj,
 });
 
-// ---------------------------------------------------------------- ✍️ acordurile, 💶 stimulentul, 🚀 trusa (module încărcate la nevoie)
+// ✍️ acordurile, 💶 stimulentul, 🚀 trusa (module încărcate la nevoie)
 const unelte = () => ({ stare, B, app, t, LUNI, data, scurt, lei, numeLuna, lunaPlus, pagina, card, nota, eroare, btn, link, dialog, mesaj, mergi, pune, numeCopil, incarcaInfo, grupaPagina });
 const acorduriPagina = async () => (await import('./acorduri.js')).acorduriPagina(unelte());
 const filaAcorduri = async (loc, g, d) => (await import('./acorduri.js')).filaAcorduri(loc, g, d, unelte());
 const stimulentPagina = async () => (await import('./stimulent.js')).stimulentPagina(unelte());
 const pornirePagina = async () => (await import('./pornire.js')).pornirePagina(unelte());
 
-// ---------------------------------------------------------------- meniul săptămânii
+// meniul săptămânii
 async function meniuPagina(zi, dupa = null) {
   const r = await api.get(`${B}/${stare.org.id}/meniu${zi ? `?zi=${zi}` : ''}`);
   const poate = stare.info.poate.meniu;
@@ -1496,7 +1497,7 @@ async function meniuPagina(zi, dupa = null) {
   }
 }
 
-// ---------------------------------------------------------------- grupele și educatoarele (director, secretariat)
+// grupele și educatoarele (director, secretariat)
 async function grupePagina(dupa = null) {
   const [{ educatoare }] = await Promise.all([api.get(`${B}/${stare.org.id}/educatoare`), incarcaInfo()]);
   const { niveluri, programe } = stare.info;
@@ -1551,7 +1552,7 @@ async function grupePagina(dupa = null) {
   );
 }
 
-// ---------------------------------------------------------------- personalul (directorul)
+// personalul (directorul)
 async function personalPagina() {
   const { personal } = await api.get(`${B}/${stare.org.id}/personal`);
   const err = h('div');
@@ -1585,7 +1586,7 @@ async function personalPagina() {
           }, 'alb mic')))))))));
 }
 
-// ---------------------------------------------------------------- ajutorul („❔ Cum fac?”)
+// ajutorul („❔ Cum fac?”)
 async function ajutorPagina() {
   const { default: articole } = await (AS ? import('../manual/art-after-school.js') : import('../manual/art-gradinita.js'));
   const rol = stare.info.gradinita.role;

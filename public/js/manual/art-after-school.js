@@ -631,4 +631,21 @@ export default [
       'Dacă cererea e acceptată, after-school-ul vă dă linkul paginii familiei. Nu trebuie să vă faceți niciun cont.',
     ],
   },
+  {
+    id: 'after-school-limba',
+    titlu: 'Cum schimb limba aplicației?',
+    roluri: ['director', 'profesor', 'secretariat', 'contabilitate'],
+    pagini: [],
+    cuvinte: 'limba limbi engleza franceza maghiara romana english francais magyar traducere tradus language nyelv langue',
+    pasi: [
+      'În meniul din stânga, jos, apăsați **Contul meu**.',
+      'La „🌐 Limba aplicației”, alegeți limba: Română, English, Français sau Magyar.',
+      'Pagina se reîncarcă în limba aleasă, iar portalul se deschide de acum în limba aceasta. Limba se ține minte în contul dumneavoastră: o găsiți la fel pe orice calculator, tabletă sau telefon.',
+    ],
+    note: [
+      'Limba se alege și înainte de intrarea în cont, pe pagina de intrare a portalului (selectorul 🌐 de sub titlu).',
+      'Deocamdată se traduc meniurile, butoanele și mesajele. Temele, cluburile, jocurile și ideile de după teme rămân în limba română.',
+      'Numele copiilor și ale grupelor și anunțurile scrise de oameni nu se traduc. Pagina părinților se arată în limba aleasă pe telefonul părintelui.',
+    ],
+  },
 ];

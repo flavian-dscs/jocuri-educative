@@ -1168,6 +1168,9 @@ COMMIT;`);
   // școala demo pentru prezentări (server/demo-scoala.js) și sesiunile deschise în ea de administratorul platformei
   if (!coloane('organizations').includes('demo')) db.exec('ALTER TABLE organizations ADD COLUMN demo INTEGER NOT NULL DEFAULT 0');
   if (!coloane('sessions').includes('demo_admin')) db.exec('ALTER TABLE sessions ADD COLUMN demo_admin INTEGER');
+  // 🌐 limba aplicației aleasă de om (ro, en, fr, hu; NULL = încă nealeasă: rămâne cea a dispozitivului)
+  if (!coloane('users').includes('limba')) db.exec('ALTER TABLE users ADD COLUMN limba TEXT');
+  if (!coloane('parents').includes('limba')) db.exec('ALTER TABLE parents ADD COLUMN limba TEXT');
   // ⚡ indexuri măsurate în testarea dinaintea lansării (ORT, zona G), pe o bază de 51 de școli, 12.578 de elevi și
   // 2,2 milioane de răspunsuri. Între paranteze: interogarea ajutată și timpul înainte → după.
   db.exec(`
