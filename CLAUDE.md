@@ -7,6 +7,7 @@
   articolul se scrie în manualul produsului schimbat
   și planul din `docs/manual-aplicatie.md`. `test/manual.test.js` pică dacă o pagină din meniu nu are articol.
 - La fiecare publicare pe live, „Ce e nou” primește versiunea și schimbările: în `docs/manual-aplicatie.md` și în `NOUTATI` din `public/js/manual/index.js`.
+  Plus fereastra de la prima intrare: `public/js/noutati-date.mjs` (pe produse + „deTestat” pentru Flavian); `test/noutati.test.js` pică fără ea.
 - Un manual neactualizat „nu mai are nicio relevanță”: nu lăsăm nimic pe mai târziu.
 
 ## Versiunea

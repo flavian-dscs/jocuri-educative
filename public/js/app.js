@@ -310,7 +310,13 @@ async function loadMe() {
   state.orgId = state.orgs.some((o) => o.id === saved) ? saved : state.orgs[0]?.id ?? null;
   pastreazaSarbatori(state.orgs.find((o) => o.id === state.orgId));
   preincarcaCatalog();
+  // 🆕 „Ce e nou”: o dată pe dispozitiv, la prima intrare după o versiune nouă (încărcat doar la nevoie)
+  if (state.user && !noutatiCerute) {
+    noutatiCerute = true;
+    setTimeout(() => import('./noutati-fereastra.mjs').then((m) => m.aratNoutati({ produs: 'scoala', superadmin: !!state.user?.is_superadmin })).catch(() => {}), 1200);
+  }
 }
+let noutatiCerute = false;
 // Catalogul lecțiilor (~250 KB comprimat) îl cer raportul, fișa elevului, întrebările, ședința, temele: îl aducem în fundal,
 // după prima pagină, când browserul e liber, ca prima dintre aceste pagini să nu-l mai aștepte (pe internet lent: câteva secunde câștigate).
 let catalogCerut = false;

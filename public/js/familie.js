@@ -644,6 +644,7 @@ async function zonaParinte(mesajSus) {
   if (!EU.parinte) return intrare('cont');
   if (!EU.zona) return cerePin(zonaParinte);
   ecranAdult = true;
+  import('./noutati-fereastra.mjs').then((m) => m.aratNoutati({ produs: 'familie' })).catch(() => {}); // 🆕 Ce e nou, doar pentru părinte
   const p = EU.parinte;
   const sus = h('div', {}, mesajSus ? h('div', { class: 'f-ok' }, mesajSus) : null);
 
