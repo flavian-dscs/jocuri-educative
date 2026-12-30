@@ -7,6 +7,9 @@
 // Vocea de fată a lui Kooli e pe pauză: toți copiii îl aud pe Kooli băiat.
 export const VOCE_FATA_PE_PAUZA = true;
 export const VOCE = 'M';
+// Geo (vocea B din server/kooli-voci.json, „Povestitorul”) citește toate poveștile (Flavian, 30.12.2026).
+// Până are fișierul lui, o propoziție se citește cu înregistrarea lui Kooli (VOCE), ca să nu tacă nimic.
+export const VOCE_POVESTI = 'B';
 export const DOSAR = '/audio/kooli/texte/';
 
 const curat = (t) => String(t ?? '').normalize('NFC').replace(/\s+/g, ' ').trim();

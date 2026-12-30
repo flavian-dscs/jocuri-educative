@@ -2,7 +2,8 @@
 // Nu intră în minutele zilei. Cu Premium, una în fiecare seară; în planul gratuit, una pe săptămână
 // (regula e pe server, server/mici.js). Copilul nu aude și nu vede nimic despre Premium: dacă povestea săptămânii
 // a fost ascultată, Kooli îi spune doar „Noapte bună!”. Poveștile: cele de noapte bună ale clasei pregătitoare,
-// citite de Povestitoarea (vocea de pe server, păstrată după prima citire). Fără voce, textul apare mare, pentru părinte.
+// citite de Geo, povestitorul (vocea B de pe server, păstrată după prima citire; până pe 30.12.2026, Povestitoarea).
+// Fără voce, textul apare mare, pentru părinte.
 import { h } from '../ui.js';
 import { SPUNE } from './date.mjs';
 import { spune, opreste } from './voce.js';
@@ -48,7 +49,7 @@ export async function noapteEcran(loc, o) {
     if (vocea) {
       for (const p of propozitii(pag.text)) {
         if (!loc.isConnected) return;
-        const ok = await reda(`/api/familie/copii/${o.copil}/voce.mp3?r=3&v=P&t=${encodeURIComponent(p)}`);
+        const ok = await reda(`/api/familie/copii/${o.copil}/voce.mp3?r=3&v=B&t=${encodeURIComponent(p)}`);
         if (!ok) {
           vocea = false;
           break;
@@ -56,7 +57,7 @@ export async function noapteEcran(loc, o) {
       }
     }
     if (!vocea) {
-      // fără vocea Povestitoarei: textul, mare, pentru părintele care citește cu voce tare
+      // fără vocea lui Geo: textul, mare, pentru părintele care citește cu voce tare
       text.classList.remove('ascuns');
       text.textContent = pag.text;
       await new Promise((ok) => {

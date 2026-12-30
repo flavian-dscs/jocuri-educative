@@ -1,9 +1,9 @@
 // 📖 Poveștile celor mici: cărțile de ascultat ale clasei pregătitoare (3–4 pagini, propoziții foarte scurte),
-// citite de Kooli cu vocea lui înregistrată. Pagina se dă singură după ce a terminat de citit; ◀ ▶ mari pentru
+// citite de Geo, povestitorul (până are înregistrarea unei propoziții, o spune Kooli). Pagina se dă singură după ce a terminat de citit; ◀ ▶ mari pentru
 // cine vrea să se întoarcă. Faza 0: fără întrebări la final (vocea lor vine cu creditele noi).
 import { h } from '../ui.js';
 import CARTI from '../carti/c0-ascultare.js';
-import { spune, opreste } from './voce.js';
+import { spune, povesteste, opreste } from './voce.js';
 
 const ANIM = ['m-a-pluteste', 'm-a-leagana', 'm-a-sare'];
 
@@ -45,7 +45,7 @@ export function cartiEcran(loc, o) {
       text.textContent = tx; // pentru părinte: copilul ascultă
       puncte.replaceChildren(...carte.p.map((_, k) => h('span', { class: k < p ? 'facut' : k === p ? 'acum' : '' })));
       inapoi.disabled = p === 0;
-      const terminat = await spune(tx);
+      const terminat = await povesteste(tx);
       if (terminat && id === gen && loc.isConnected) setTimeout(() => id === gen && loc.isConnected && arata(p + 1), 1400);
     }
     function sfarsit() {

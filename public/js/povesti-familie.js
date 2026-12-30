@@ -1,21 +1,17 @@
 // 📚 Poveștile din aplicația familiei: cărți animate citite cu voce, apoi întrebări (steluțe și bănuți),
 // și 🌙 poveștile de noapte bună, pornite de părinte: se citesc singure, pe întuneric, iar din ecran nu se
 // iese decât cu PIN-ul părintelui.
-// Cine citește: Povestitoarea (implicit, Anca), Povestitorul (Geo) sau Kooli (vocea aleasă de copil).
-// Alegerea se ține minte pe copil (`je:pov-voce2:<id>`; cheia nouă, ca toți să pornească cu Povestitoarea).
+// Cine citește: Geo (vocea B, „Povestitorul”) citește toate poveștile (Flavian, 30.12.2026); nu se mai alege vocea,
+// iar alegerea veche ținută pe copil (`je:pov-voce2:<id>`) nu mai contează.
 // Vocile vin de pe server (ElevenLabs, păstrate după prima citire); vocea dispozitivului NU se folosește:
 // fără voce pe server, povestea rămâne de citit cu ochii (și spunem asta).
 import { h } from './ui.js';
 import { cartiClasa, DIFICULTATI } from './carti/index.js';
 import { scenaAdevarata } from './adevarate/scene.js';
 
-// Povestitoarea (Anca) citește implicit; Povestitorul (Geo) și Kooli se aleg din butoane (Flavian, 24.12.2026).
-const VOCI = {
-  P: { ic: '👩', nume: 'Povestitoarea', desc: 'Voce caldă de femeie' },
-  B: { ic: '👨', nume: 'Povestitorul', desc: 'Voce caldă de bărbat' },
-  K: { ic: null, nume: 'Kooli', desc: 'Prietenul tău' }, // Kooli apare cu poza lui (pozaKooli), nu cu un emoji
-};
-const VOCE_IMPLICITA = 'P';
+// Până pe 30.12.2026 citea implicit Povestitoarea (Anca), iar Geo și Kooli se alegeau din butoane.
+const VOCE_POVESTI = 'B'; // Geo, din server/kooli-voci.json
+const POVESTITOR = { ic: '👨', nume: 'Geo' };
 const CLASE = { 0: 'CP', 1: 'I', 2: 'a II-a', 3: 'a III-a', 4: 'a IV-a' };
 const FUNDALURI = {
   noapte: ['#0d1b3d', '#233a6e'], padure: ['#0f2a22', '#24523f'], mare: ['#0b2440', '#1e4f7a'],
@@ -63,19 +59,6 @@ const hash = (s) => [...String(s)].reduce((a, ch) => (a * 31 + ch.codePointAt(0)
 const asteapta = (ms) => new Promise((ok) => setTimeout(ok, ms));
 
 // ------------------------------------------------------------------ vocea
-const voceAleasa = (c) => {
-  try {
-    return VOCI[localStorage.getItem(`je:pov-voce2:${c.id}`)] ? localStorage.getItem(`je:pov-voce2:${c.id}`) : VOCE_IMPLICITA;
-  } catch {
-    return VOCE_IMPLICITA;
-  }
-};
-const salveazaVocea = (c, v) => {
-  try {
-    localStorage.setItem(`je:pov-voce2:${c.id}`, v);
-  } catch {}
-};
-
 /** Cititorul: un singur <audio>; mp3-urile se cer din timp (următoarele propoziții), ca să nu fie pauze. */
 function cititor(c, ctx) {
   const audio = new Audio();
@@ -84,7 +67,7 @@ function cititor(c, ctx) {
   let lipsa = false; // serverul nu are voce (fără cheie / limită): nu mai cerem degeaba
   let viteza = 1;
   let rand = 0;
-  const url = (text, v) => `/api/familie/copii/${c.id}/voce.mp3?r=3&v=${v === 'K' ? ctx.voceKooli(c) : v}&t=${encodeURIComponent(faraEmoji(text))}`;
+  const url = (text, v) => `/api/familie/copii/${c.id}/voce.mp3?r=3&v=${v}&t=${encodeURIComponent(faraEmoji(text))}`;
   const preia = (text, v) => {
     const u = url(text, v);
     if (!gata.has(u))
@@ -174,23 +157,8 @@ async function noapteDupaId(id) {
   return completeaza(toate.find((p) => p.id === id));
 }
 
-let pozaKooli = '/img/mascote/kooli-192.webp'; // poza lui Kooli (băiat sau fată), din ctx.kooliPoza
-function alegeVoce(c, laSchimbare, mic = false) {
-  const rand = h('div', { class: `pov-voci ${mic ? 'mic' : ''}`, role: 'radiogroup', 'aria-label': 'Cine citește' });
-  const deseneaza = () => {
-    const v = voceAleasa(c);
-    rand.replaceChildren(...Object.entries(VOCI).map(([k, x]) => h('button', {
-      class: `pov-voce ${k === v ? 'aleasa' : ''}`, role: 'radio', 'aria-checked': String(k === v),
-      onclick: () => (salveazaVocea(c, k), deseneaza(), laSchimbare?.(k)),
-    }, h('span', { class: 'ic' }, k === 'K' ? h('img', { src: pozaKooli, alt: '', style: { width: '1.6em', height: '1.6em', objectFit: 'contain', verticalAlign: 'middle' } }) : x.ic), h('b', {}, x.nume), mic ? null : h('small', {}, x.desc))));
-  };
-  deseneaza();
-  return rand;
-}
-
-/** Raftul cu povești al copilului. ctx: { pagina, card, api, inapoi, voceKooli, confetti, kooliPoza, laSfarsit } */
+/** Raftul cu povești al copilului. ctx: { pagina, card, api, inapoi, confetti, laSfarsit } */
 export async function raftPovesti(c, ctx, { tab = 'carti', clasa = null, tema = null, toate = false } = {}) {
-  pozaKooli = ctx?.kooliPoza || pozaKooli;
   ctx.pagina(ctx.card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   const cl = clasa ?? Math.max(0, Math.min(4, c.grade ?? 1));
   const [carti, noapte, st] = await Promise.all([cartiPentru(cl), povestiNoapte(cl), ctx.api(`/copii/${c.id}/povesti`).catch(() => ({ carti: {}, noapte: {} }))]);
@@ -259,7 +227,6 @@ export async function raftPovesti(c, ctx, { tab = 'carti', clasa = null, tema = 
   }
   ctx.pagina(
     h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: ctx.inapoi }, '←'), h('div', { class: 'nume' }, '📚 Povești', h('small', {}, 'Ascultă, citește și răspunde'))),
-    ctx.card(h('p', { class: 'f-mic' }, 'Cine citește povestea?'), alegeVoce(c)),
     h('div', { class: 'pov-taburi' }, tabBtn('carti', '📚 Cu întrebări'), tabBtn('adevarate', '🇷🇴 Adevărate'), tabBtn('noapte', '🌙 De noapte bună')),
     continut,
   );
@@ -315,11 +282,10 @@ function stele(nr = 26) {
  * opt.blocat: ecranul de noapte bună (fără ieșire, auto, voce mai lentă); opt.dupa(): ce urmează la final.
  */
 export function citestePoveste(c, carte, ctx, opt = {}) {
-  pozaKooli = ctx?.kooliPoza || pozaKooli;
   const { fel = 'carte', inapoi, blocat = false, dupa = null, startPagina = 0, laPagina = null } = opt;
   const noapte = fel === 'noapte';
   const pagini = carte.pagini;
-  let v = blocat && opt.voce ? opt.voce : voceAleasa(c);
+  const v = VOCE_POVESTI; // Geo citește (și în poveștile de noapte pornite înainte, cu altă voce ținută minte)
   const voce = cititor(c, ctx);
   voce.viteza = noapte ? 0.92 : 1;
   const dragon = sunetDragon(carte);
@@ -338,11 +304,10 @@ export function citestePoveste(c, carte, ctx, opt = {}) {
   const textEl = h('div', { class: 'pov-text', 'aria-live': 'polite' });
   const nrEl = h('div', { class: 'pov-nr' });
   const fara = h('div', { class: 'pov-fara-voce', hidden: true }, '🔇 Vocea nu e disponibilă acum. Povestea se poate citi cu ochii.');
-  const cineEl = h('div', { class: `pov-cine ${v === 'K' ? 'kooli' : ''}` });
+  const cineEl = h('div', { class: 'pov-cine' });
   const butonPlay = h('button', { class: 'pov-ctrl mare', 'aria-label': 'Citește' }, '▶');
   const butonAuto = h('button', { class: `pov-ctrl auto ${auto ? 'pornit' : ''}`, title: 'Dă pagina singură' }, '🔁');
-  const deseneazaCine = () => cineEl.replaceChildren(v === 'K' ? h('img', { src: ctx.kooliPoza || pozaKooli, alt: 'Kooli' }) : h('span', {}, VOCI[v].ic), h('small', {}, VOCI[v].nume));
-  deseneazaCine();
+  cineEl.replaceChildren(h('span', {}, POVESTITOR.ic), h('small', {}, POVESTITOR.nume));
 
   const propPagina = () => propozitii(pagini[idx].text);
   function arataPagina(directie = 0) {
@@ -452,22 +417,12 @@ export function citestePoveste(c, carte, ctx, opt = {}) {
     h('div', { class: 'pov-sus' },
       blocat ? h('span') : h('button', { class: 'btn-mic', title: 'Închide cartea', onclick: () => (opreste(), voce.elibereaza(), inapoi?.()) }, '✕'),
       h('div', { class: 'pov-titlu' }, h('span', {}, carte.icon), ' ', carte.titlu, nrEl),
-      blocat ? h('span') : h('button', { class: 'btn-mic', title: 'Cine citește', onclick: () => schimbaVocea() }, '🗣️')),
+      h('span')),
     h('div', { class: 'pov-carte-mare' }, carteEl, cineEl),
     fara,
     textEl,
     h('div', { class: 'pov-jos' }, blocat ? null : butonInapoi, butonPlay, blocat ? null : butonInainte, blocat ? null : butonAuto),
   );
-  function schimbaVocea() {
-    const fereastra = h('div', { class: 'pov-fereastra', onclick: (e) => e.target === fereastra && fereastra.remove() },
-      h('div', { class: 'pov-fereastra-in' }, h('b', {}, 'Cine citește?'), alegeVoce(c, (k) => {
-        v = k;
-        deseneazaCine();
-        fereastra.remove();
-        if (merge) citeste(0);
-      })));
-    ecran.append(fereastra);
-  }
   ecran.opresteTot = () => (opreste(), voce.elibereaza());
   if (opt.inOverlay) opt.inOverlay.replaceChildren(ecran);
   else ctx.pagina(ecran);
@@ -562,16 +517,14 @@ export const noapteBlocata = () => stareNoapte()?.blocat ? stareNoapte() : null;
 
 /**
  * Ecranul părintelui: alege copilul, poveștile (1–3), vocea și blocarea.
- * ctx: { pagina, card, api, inapoi, copii, arePin, setPin(pin), inchideZona(), voceKooli, kooliPoza, dupaIesire() }
+ * ctx: { pagina, card, api, inapoi, copii, arePin, setPin(pin), inchideZona(), dupaIesire() }
  */
 export async function noapteBunaParinte(ctx, { copilId = null } = {}) {
-  pozaKooli = ctx?.kooliPoza || pozaKooli;
   const copii = ctx.copii;
   let c = copii.find((x) => x.id === copilId) || copii[0];
   if (!c) return ctx.inapoi();
   let toate = await povestiNoapte(clasaDe(c)); // poveștile potrivite vârstei copilului
   const alese = new Set();
-  let v = voceAleasa(c);
   let blocheaza = true;
   const mesaj = h('div');
   const pinNou = h('input', { class: 'f-input', name: 'pin', inputmode: 'numeric', maxlength: 4, pattern: '[0-9]{4}', placeholder: 'PIN nou, 4 cifre', autocomplete: 'off' });
@@ -587,11 +540,10 @@ export async function noapteBunaParinte(ctx, { copilId = null } = {}) {
     const minute = [...alese].reduce((s, id) => s + (toate.find((p) => p.id === id)?.minute || 0), 0);
     ctx.pagina(
       h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: ctx.inapoi }, '←'), h('div', { class: 'nume' }, '🌙 Poveste de noapte bună', h('small', {}, 'Se citește singură, pe întuneric'))),
-      copii.length > 1 ? ctx.card(h('p', { class: 'f-mic' }, 'Pentru cine?'), h('div', { class: 'f-rand-btn' }, copii.map((x) => h('button', { class: `f-btn ${x.id === c.id ? '' : 'alb'}`, onclick: async () => { c = x; v = voceAleasa(x); toate = await povestiNoapte(clasaDe(x)); alese.clear(); deseneaza(); } }, x.first_name)))) : null,
+      copii.length > 1 ? ctx.card(h('p', { class: 'f-mic' }, 'Pentru cine?'), h('div', { class: 'f-rand-btn' }, copii.map((x) => h('button', { class: `f-btn ${x.id === c.id ? '' : 'alb'}`, onclick: async () => { c = x; toate = await povestiNoapte(clasaDe(x)); alese.clear(); deseneaza(); } }, x.first_name)))) : null,
       ctx.card(h('p', { class: 'f-mic' }, `Alege până la 3 povești (se citesc una după alta)${alese.size ? ` · cam ${minute} minute` : ''}:`),
         h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb mic', onclick: () => { alese.clear(); amesteca(toate).slice(0, 2).forEach((p) => alese.add(p.id)); deseneaza(); } }, '🎲 Alege Kooli două')),
         lista),
-      ctx.card(h('p', { class: 'f-mic' }, 'Cine citește?'), alegeVoce(c, (k) => (v = k))),
       ctx.card(
         h('label', { class: 'f-bifa' }, h('input', { type: 'checkbox', checked: blocheaza, onchange: (e) => (blocheaza = e.target.checked) }), ' 🔒 Blochează ecranul: copilul nu poate ieși din poveste fără PIN-ul tău'),
         blocheaza && !ctx.arePin() ? h('div', {}, h('p', { class: 'f-mic' }, 'Ca să blochezi ecranul ai nevoie de un PIN de părinte:'), pinNou) : null,
@@ -611,8 +563,7 @@ export async function noapteBunaParinte(ctx, { copilId = null } = {}) {
         return mesaj.replaceChildren(h('p', { class: 'f-eroare' }, e.message));
       }
     }
-    salveazaVocea(c, v);
-    const s = { copil: c.id, povesti: [...alese], voce: v, blocat: blocheaza, i: 0, pagina: 0, la: Date.now() };
+    const s = { copil: c.id, povesti: [...alese], blocat: blocheaza, i: 0, pagina: 0, la: Date.now() };
     scrieNoapte(s);
     if (blocheaza) await ctx.inchideZona();
     document.documentElement.requestFullscreen?.().catch(() => {});
@@ -626,11 +577,9 @@ export async function noapteBunaParinte(ctx, { copilId = null } = {}) {
  * ctx: ca la noapteBunaParinte; ramase: câte mai poate asculta.
  */
 export async function noapteBunaCopil(ctx, c, ramase) {
-  pozaKooli = ctx?.kooliPoza || pozaKooli;
   const toate = await povestiNoapte(clasaDe(c));
   const max = Math.max(1, Math.min(3, ramase));
   const alese = new Set();
-  let v = voceAleasa(c);
   const deseneaza = () => {
     const lista = h('div', { class: 'pov-raft' }, toate.map((p) => h('button', {
       class: `pov-carte noapte ${alese.has(p.id) ? 'aleasa' : ''}`,
@@ -643,10 +592,8 @@ export async function noapteBunaCopil(ctx, c, ramase) {
     ctx.pagina(
       h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: ctx.inapoi }, '←'), h('div', { class: 'nume' }, '🌙 Povești de noapte bună', h('small', {}, max === 1 ? 'Mai poți asculta o poveste în seara asta' : `Poți alege până la ${max} povești în seara asta`))),
       ctx.card(h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb mic', onclick: () => { alese.clear(); amesteca(toate).slice(0, max).forEach((p) => alese.add(p.id)); deseneaza(); } }, '🎲 Alege Kooli')), lista),
-      ctx.card(h('p', { class: 'f-mic' }, 'Cine citește?'), alegeVoce(c, (k) => (v = k))),
       h('button', { class: 'btn-mare', disabled: !alese.size, onclick: () => {
-        salveazaVocea(c, v);
-        const st = { copil: c.id, povesti: [...alese], voce: v, blocat: false, i: 0, pagina: 0, la: Date.now() };
+        const st = { copil: c.id, povesti: [...alese], blocat: false, i: 0, pagina: 0, la: Date.now() };
         noapteEcran(ctx, st, true);
       } }, alese.size ? '🌙 Pornește' : 'Alege o poveste'),
     );
@@ -657,7 +604,6 @@ export async function noapteBunaCopil(ctx, c, ramase) {
 let blocajActiv = null;
 /** Ecranul de noapte (peste tot, deasupra aplicației). porneste = avem o atingere a părintelui (sunetul poate porni). */
 export async function noapteEcran(ctx, s, porneste = false) {
-  pozaKooli = ctx?.kooliPoza || pozaKooli;
   const c = ctx.copii.find((x) => x.id === s.copil);
   const lista = (await Promise.all(s.povesti.map((id) => noapteDupaId(id).catch(() => null)))).filter(Boolean);
   if (!c || !lista.length) return scrieNoapte(null), ctx.inapoi();
@@ -733,7 +679,7 @@ export async function noapteEcran(ctx, s, porneste = false) {
     if (i >= lista.length) return noapteBuna();
     tineAprins(true);
     ecranCurent = citestePoveste(c, lista[i], ctx, {
-      fel: 'noapte', blocat: true, voce: s.voce, startPagina: pagina, inOverlay: loc, porneste: cuSunet,
+      fel: 'noapte', blocat: true, startPagina: pagina, inOverlay: loc, porneste: cuSunet,
       laPagina: (p) => salveaza(i, p),
       dupa: async (voce) => {
         voce.elibereaza();
@@ -751,7 +697,7 @@ export async function noapteEcran(ctx, s, porneste = false) {
     voce.viteza = 0.9;
     loc.replaceChildren(h('div', { class: 'pov-ecran noapte final', style: { '--f1': '#05091a', '--f2': '#0d1736' } }, stele(40),
       h('div', { class: 'pov-noapte-buna' }, h('div', { class: 'ic' }, '😴'), h('h2', {}, `Noapte bună, ${c.first_name}!`), h('p', {}, 'Închide ochii… stelele veghează.'))));
-    await voce.spune(`Noapte bună, ${c.first_name}. Somn ușor.`, s.voce);
+    await voce.spune(`Noapte bună, ${c.first_name}. Somn ușor.`, VOCE_POVESTI);
     voce.elibereaza();
     // ecranul se stinge încet; telefonul poate intra în repaus
     setTimeout(() => strat.classList.add('stins'), 6000);

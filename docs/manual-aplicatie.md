@@ -103,7 +103,7 @@ aplicația.”
    - Raportarea
 5. **Biroul școlii (secretariat, contabilitate, personal de proiect)**: vezi articolele de mai jos
    - 💼 Unde sunt în meniu: grupurile „Biroul școlii” și „Contabilitate”, filele de sus (`birou-meniu-grupuri`, v129)
-   - 📚 Cine citește poveștile acasă și cum se schimbă vocea (`familie-povesti-voce`, v131)
+   - 📚 Cine citește poveștile acasă: Geo, la toate poveștile, fără alegerea vocii (`familie-povesti-voce`, v131; Geo peste tot din 30.12.2026)
    - 🇷🇴 Poveștile adevărate: istoria românilor și a lumii, natura României, Biblia și credințele, cum funcționează lucrurile (`familie-povesti-adevarate`, v131)
    - 📚 Datele de exemplu din Contabilitate: ce sunt, banda, cine le pune și le șterge (`birou-date-exemplu`, v129)
    - 🗄️ Documentele biroului: încărcarea pe categorii și luni, categoriile proprii (`birou-documente-birou`,
@@ -238,6 +238,21 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
      „🏠 Aplicația pentru acasă”.
 
 ## Ce e nou
+
+### Următoarea versiune (în lucru, încă nepublicată)
+
+- 👨 **Geo citește toate poveștile** (decizia lui Flavian, 30.12.2026: „La toate poveștile, Geo să fie cititorul”), în toate produsele:
+  - **Acasă (6–10 ani)**: cărțile cu întrebări, poveștile adevărate și cele de noapte bună le citește Geo (vocea B din
+    `server/kooli-voci.json`, făcută pe server la prima ascultare). Alegerea „Cine citește?” (Povestitoarea / Povestitorul /
+    Kooli) și butonul 🗣️ din carte au dispărut; vocea ținută minte pe copil (`je:pov-voce2:<copil>`) nu mai contează, nici cea
+    din povestea de noapte pornită înainte. Articol: familie-povesti-voce.
+  - **Acasă (3–6 ani)**: povestea de noapte o citește Geo (pe server, `v=B`); 📖 Povești (cărțile de ascultat de la CP) le citește
+    Geo din înregistrările lui, iar o propoziție pe care Geo nu o are încă o spune Kooli (`povesteste` în `public/js/mici/voce.js`).
+  - **Școala** („📚 Cărți de citit”: cărțile și poveștile adevărate, și întrebările la 🔊): Geo, din
+    `public/audio/kooli/texte/B/<xx>/<cheie>.mp3` (`VOCE_POVESTI` în `public/js/voce-inregistrata.mjs`). Până are Geo fișierul,
+    propoziția se citește cu înregistrarea lui Kooli (`public/js/voce.js`, opțiunea `voce`), deci nu tace nimic; vocea
+    dispozitivului nu se folosește. Colecțiile `povesti` și `adevarate` din `scripts/voci-texte.mjs` sunt acum cu vocea lui Geo
+    (id-ul, modelul și setările lui B). Articol: clasa-povesti.
 
 ### v145 (publicată pe 30.12.2026): Experimentele lui Labo, în toate produsele
 
@@ -783,11 +798,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     🔒 ținut apăsat 3 secunde duce la PIN. ☀️ Soarele coboară cât se folosesc minutele (puls la 20 s pe `/mici/timp`); la final,
     activitatea începută se încheie, apoi „Gata! La revedere!” cu apus (titlul „Gata pe azi!” e pentru părinte). ▶ Drumul zilei
     (o carte de ascultat → 3 întrebări → „Ce animal este?” → o pictură) și, cu joaca liberă (mereu deschisă, după drumul zilei cu 🔒 până atunci, sau oprită), căsuțele 📖 Povești (cele 12 cărți de
-    ascultat de la CP, citite de Kooli), 🧩 Gândesc (mai mare/mic, fructe și legume, culori, chipuri, forme, ce urmează, intrusul),
+    ascultat de la CP, citite de Geo; până la înregistrare, de Kooli), 🧩 Gândesc (mai mare/mic, fructe și legume, culori, chipuri, forme, ce urmează, intrusul),
     🔢 Numărăm (atinge și numără, alege cifra), 🐾 Animale (Muzeul cel mic: animale și dinozauri cu poza și sunetul lor, plus
     „Ce animal este?” după sunet), 🎨 Colorăm (planșele cu cel mult 8 zone, pensula cuminte, 8 culori care își spun numele; picturile
     în galerie, fără bănuți). Greutatea după vârstă (2/3/3/4 imagini, numărat până la 3/5/10); fără cronometru, fără buzzer: după 2
-    încercări răspunsul bun strălucește, după 3 Kooli îl arată. 🌙 Povestea de noapte: doar sunet (Povestitoarea), ecran care se
+    încercări răspunsul bun strălucește, după 3 Kooli îl arată. 🌙 Povestea de noapte: doar sunet (Geo; până pe 30.12.2026, Povestitoarea), ecran care se
     întunecă; gratuit una pe săptămână, Premium în fiecare seară, nu intră în minute (`server/mici.js`). Minute: gratuit 15 (sau 5, 10),
     Premium și 20 (implicit 20), mereu limitat, 0 după ora de culcare. Setările părintelui (`/mici?copil=ID&parinte=1`, doar cu zona
     părintelui deschisă): vârsta, minutele, joaca liberă, povestea de noapte, ora de culcare, cardul Premium (doar pentru părinte).

@@ -2024,4 +2024,8 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
   reducerile de 25% / 40% se aplică doar la prețul standard, după promoție.
 - [ ] Editarea numelui copilului din zona părintelui (eroare raportată) + ziua de naștere opțională (zi și lună, fără an) cu o mică
   sărbătoare + întrebarea anuală „A trecut în clasa următoare?”. În lucru (30.12).
-- [ ] „La povești peste tot, lui Kooli vocea lui Geo”. **Decizie Flavian (30.12): Geo e cititorul tuturor poveștilor** (acasă, 3–6 ani, școală). În lucru.
+- [x] „La povești peste tot, lui Kooli vocea lui Geo”. **Decizie Flavian (30.12): Geo e cititorul tuturor poveștilor** (acasă, 3–6 ani, școală).
+  Făcut: acasă (6–10 ani) toate poveștile le citește Geo, fără alegerea „Cine citește?”; la 3–6 ani povestea de noapte și 📖 Povești;
+  la școală cărțile și poveștile adevărate (fișierele lui în `public/audio/kooli/texte/B/`; până le are, citește Kooli, nu tace nimic).
+  ⏳ Rămâne de înregistrat vocea lui Geo pentru școală și 3–6 ani (colecțiile `povesti`: 3.322 de propoziții, 158.469 de caractere,
+  și `adevarate`: 5.318 propoziții, 193.581 de caractere; ~162.000 de credite în total), după limita de 5,5 milioane.
