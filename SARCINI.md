@@ -30,6 +30,9 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [ ] Hotărât de Flavian (30.12): „așa facem”: întâi motorul „Scânteia” + 🏝️ Ținutul Meșterilor (o insulă, 5–7 săptămâni), apoi
   🏡 Căsuțele din Poieniță. Etapa 1 în lucru (ramura `tinut`): motorul în `public/js/motor/`, insula „Câmpia”, ascuns pe live
   după comutatorul `TINUTUL` până spune Flavian.
+- [x] Hotărât de Flavian (30.12): seria de zile a copilului rămâne în bara de sus (o lăsăm așa, fără mesaje de presiune
+  sau pierderi); copiii pot publica și ei în 🧪 Laborator (cu regulile de siguranță din plan: nume din liste, fără text liber,
+  doar prietenii aprobați văd, buton „🚩 raportează”).
 - [ ] Hotărât de Flavian (30.12): „așa facem”: serialul „Kooli și prietenii din Orașul Isteț” cu playerul nostru, 🎭 Teatrul lui
   Kooli (păpuși în straturi, 7 forme ale gurii, doar vorbitorul mișcă gura). În lucru (ramura `teatru`): playerul + cele 2
   episoade, cu subtitrări și buzele după text până vin vocile; ascuns pe live după comutatorul `DESENE`.

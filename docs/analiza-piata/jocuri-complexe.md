@@ -546,6 +546,9 @@ Premium după ce văd joaca liberă.
 
 ---
 
+**Hotărât de Flavian (30.12.2026):** construim întâi Ținutul Meșterilor, apoi Căsuțele din Poieniță; seria de zile rămâne
+în bara de sus; copiii pot publica în Laborator (cu regulile de siguranță de la §5.6).
+
 ## 8. Surse
 
 - [S1] Ofcom, *Growing up Gaming* (2025): <https://www.ofcom.org.uk/siteassets/resources/documents/online-safety/research-statistics-and-data/protecting-children/grow-up-gaming-summary/growing-up-gaming-research-summary.pdf>
