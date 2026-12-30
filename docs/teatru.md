@@ -213,7 +213,7 @@ Fișierele: `public/audio/teatru/<personaj>/<cheie>.mp3` (+ `<cheie>.json`, mome
 | Zum (ea) | — | ⚠️ de creat: fată, voce subțire (§9.4) |
 | Bombănel | — | ⚠️ de creat: băiat (§9.4) |
 | Ana | Amalia, `1D1BR2SGxr72ra3HeuvX` | hotărât de Flavian (30.12.2026) |
-| Matei | Mihai Andrei, `tdTvP98xlO1jnpK9k3dS` | hotărât de Flavian (30.12.2026) |
+| Matei | Mihai Andrei, `tdTvP98xlO1jnpK9k3dS`, cu tonul ridicat (voce de copil) | hotărât de Flavian (30.12.2026) |
 | Inimi | Antonia, `3z9q8Y7plHbvhDZehEII` | vocea existentă |
 | Bufi | Vasile Poenaru, `9nKRcmsd1bEJbszIZ2HO` | vocea existentă |
 | Ursi | Maria, `xG4i052SgPq8z1xDiWBg` | ⚠️ temporar (vocea lui Hori); vocea definitivă e de hotărât (§9.4) |
@@ -226,6 +226,12 @@ versurile în subtitrare; cine îl cântă (corul copiilor sau Kooli) e de hotă
 
 ## Replicile de înregistrat
 
+Înregistrate (30.12.2026): toate replicile lui Ana (Amalia) și Matei din primele două episoade, în
+`public/audio/teatru/<cine>/<cheie>.mp3`, trecute în `public/audio/teatru/voci.json` (durata). Matei se generează cu Mihai
+Andrei și apoi i se ridică tonul cu ffmpeg (la fel pentru orice replică nouă, ca să sune identic):
+`-af "asetrate=44100*1.26,aresample=44100,atempo=0.8333,silenceremove=start_periods=1:start_threshold=-50dB" -ac 1 -b:a 64k`.
+Ana: doar `silenceremove` și aceleași `-ac 1 -b:a 64k`.
+
 Generat cu `node scripts/teatru-replici.mjs`. Cântecelul repetat se înregistrează o dată.
 
 ### Norul care bombănea (3–6 ani): 25 replici
@@ -233,7 +239,7 @@ Generat cu `node scripts/teatru-replici.mjs`. Cântecelul repetat se înregistre
 | Personaj | Replici | Vocea |
 |---|---|---|
 | Ana | 3 | Amalia (voce de desene animate; hotărârea lui Flavian, 30.12.2026) (`1D1BR2SGxr72ra3HeuvX`) |
-| Matei | 3 | Mihai Andrei (hotărârea lui Flavian, 30.12.2026) (`tdTvP98xlO1jnpK9k3dS`) |
+| Matei | 3 | Mihai Andrei cu tonul ridicat, voce de copil (hotărârea lui Flavian, 30.12.2026) (`tdTvP98xlO1jnpK9k3dS`) |
 | Bombănel | 7 | **fără voce încă** ⚠️ provizoriu: §9.4: nu are încă voce (băiat, de creat) |
 | Kooli | 5 | Geo (Povestitorul, vocea de băiat din povești; hotărârea lui Flavian, 30.12.2026) (`flT7eoDJclYSobTEQL4e`) |
 | Zum | 2 | **fără voce încă** ⚠️ provizoriu: §9.4: nu are încă voce (fată, voce subțire, de creat) |
@@ -275,7 +281,7 @@ Generat cu `node scripts/teatru-replici.mjs`. Cântecelul repetat se înregistre
 | Kooli | 5 | Geo (Povestitorul, vocea de băiat din povești; hotărârea lui Flavian, 30.12.2026) (`flT7eoDJclYSobTEQL4e`) |
 | Bufi | 3 | Vasile Poenaru (`9nKRcmsd1bEJbszIZ2HO`) |
 | Ursi | 1 | Maria (temporar, vocea lui Hori) (`xG4i052SgPq8z1xDiWBg`) ⚠️ provizoriu: §9.4: vocea definitivă a lui Ursi |
-| Matei | 2 | Mihai Andrei (hotărârea lui Flavian, 30.12.2026) (`tdTvP98xlO1jnpK9k3dS`) |
+| Matei | 2 | Mihai Andrei cu tonul ridicat, voce de copil (hotărârea lui Flavian, 30.12.2026) (`tdTvP98xlO1jnpK9k3dS`) |
 | Banu | 2 | Ciprian Pop (`h3aQ5g69oxB0wpernpfx`) |
 | Zum | 3 | **fără voce încă** ⚠️ provizoriu: §9.4: nu are încă voce (fată, voce subțire, de creat) |
 

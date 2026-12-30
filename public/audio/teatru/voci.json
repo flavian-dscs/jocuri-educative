@@ -1,5 +1,48 @@
 {
   "versiune": 1,
   "nota": "Vocile înregistrate ale Teatrului lui Kooli: cheie → { d: durata în secunde, al: true dacă există și <cheie>.json cu momentele literelor }. Se completează cu scripts/teatru-voci.mjs.",
-  "voci": {}
+  "voci": {
+    "0443374aed4e5e": {
+      "d": 2.66
+    },
+    "049b8c42a3f4dc": {
+      "d": 2.51
+    },
+    "0735a5a33f4d10": {
+      "d": 1.62
+    },
+    "0a6903fb8e9ac7": {
+      "d": 2.72
+    },
+    "0c0c0869e05fb6": {
+      "d": 1.7
+    },
+    "0720a6896cbcd1": {
+      "d": 3.45
+    },
+    "0804796a6b0318": {
+      "d": 6.01
+    },
+    "0997241a293f01": {
+      "d": 5.62
+    },
+    "0b2f0b022bba5d": {
+      "d": 2.74
+    },
+    "0d1616e708f30e": {
+      "d": 5.36
+    },
+    "0f4697af1d254f": {
+      "d": 4.73
+    },
+    "15a36f18778f25": {
+      "d": 7.39
+    },
+    "178d1c6abbddbe": {
+      "d": 3.11
+    },
+    "1cb15044edc203": {
+      "d": 2.01
+    }
+  }
 }
