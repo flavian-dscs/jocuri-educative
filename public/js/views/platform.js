@@ -854,7 +854,7 @@ export async function lansare() {
       card('Opțional', h('div', { class: 'lans-lista' },
         rand(s.plata ? true : null, 'Plăți online (Stripe)', s.plata ? 'Configurate.' : 'Neconfigurate: abonamentele Premium pentru familii nu se pot plăti încă. Se pot porni și după lansare.'),
       )),
-      card('🧸 Produsele pentru grădiniță', h('div', { class: 'lans-lista' },
+      card('🧸 Produsele noi (grădiniță, after-school, desene)', h('div', { class: 'lans-lista' },
         (s.produse || []).map((p) => rand(p.pornit ? true : null, p.nume,
           `${p.pornit ? 'Pornit: se vede pentru toată lumea.' : 'Oprit: nu se vede nicăieri (rămâne oprit până la lansarea lui).'}${p.comutator === 'render' ? ` Comutatorul e pe Render (${p.variabila}).` : ''}`,
           p.comutator === 'render' ? null : h('button', { class: `btn btn-sm ${p.pornit ? '' : 'btn-primary'}`, onclick: async (e) => {

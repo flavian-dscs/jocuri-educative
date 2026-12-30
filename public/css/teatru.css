@@ -1,0 +1,100 @@
+/* 🎭 Teatrul lui Kooli (📺 Desene cu Kooli): lista episoadelor și playerul. Se încarcă doar când se deschide. */
+.tk-acoperire { position: fixed; inset: 0; z-index: 900; background: #0f1733; color: #fff; display: flex; flex-direction: column; font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; overflow: auto; -webkit-tap-highlight-color: transparent; }
+
+.tk-continut { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+/* ⏱️ minutele rămase (aplicația de acasă), în colțul de sus */
+.tk-insigna { position: absolute; top: max(8px, env(safe-area-inset-top)); right: 10px; z-index: 5; pointer-events: none; }
+.tk-insigna .lume-btn { display: inline-block; padding: 6px 12px; border-radius: 999px; background: rgba(15, 23, 51, .75); color: #fff; font-weight: 800; font-size: 15px; }
+
+/* ---------- lista */
+.tk-lista { max-width: 980px; width: 100%; margin: 0 auto; padding: max(14px, env(safe-area-inset-top)) 16px 24px; box-sizing: border-box; }
+.tk-lista-sus { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.tk-lista-sus h1 { font-size: clamp(22px, 4vw, 32px); margin: 0; flex: 1; }
+.tk-inapoi { font-size: 26px; min-width: 56px; min-height: 56px; border-radius: 16px; border: 0; background: #24346e; color: #fff; cursor: pointer; }
+.tk-episoade { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.tk-ep { display: flex; flex-direction: column; text-align: left; border: 0; border-radius: 20px; background: #1d2a5a; color: #fff; padding: 0 0 14px; cursor: pointer; overflow: hidden; box-shadow: 0 4px 0 #0a1029; font: inherit; }
+.tk-ep:focus-visible, .tk-btn:focus-visible, .tk-capitol:focus-visible { outline: 4px solid #ffd21f; outline-offset: 2px; }
+.tk-ep canvas { width: 100%; aspect-ratio: 16 / 9; display: block; background: #2f55c8; }
+.tk-ep b { font-size: 20px; padding: 10px 14px 2px; }
+.tk-ep small { padding: 0 14px; color: #c9d5ff; font-size: 15px; }
+.tk-varsta { display: inline-block; margin: 8px 14px 0; padding: 4px 10px; border-radius: 999px; background: #ffd21f; color: #1b2a5e; font-weight: 800; font-size: 14px; align-self: flex-start; }
+.tk-varsta.mare { background: #8fd8ff; }
+.tk-ep.potrivit { box-shadow: 0 4px 0 #0a1029, 0 0 0 4px #ffd21f inset; }
+.tk-nota { color: #c9d5ff; font-size: 14px; margin-top: 18px; line-height: 1.4; }
+
+/* ---------- playerul */
+.tk { position: relative; flex: 1; display: grid; grid-template-rows: 1fr auto auto; min-height: 0; background: #0f1733; }
+.tk { --tk-jos: 150px; }
+.tk-scena { position: relative; align-self: center; justify-self: center; width: min(100vw, calc((100dvh - var(--tk-jos)) * 16 / 9)); aspect-ratio: 16 / 9; background: #000; overflow: hidden; }
+.tk-panza { width: 100%; height: 100%; display: block; touch-action: manipulation; }
+.tk-mare { position: absolute; inset: 0; margin: auto; width: clamp(96px, 18vw, 150px); height: clamp(96px, 18vw, 150px); border-radius: 50%; border: 6px solid #fff; background: rgba(36, 72, 201, .9); font-size: clamp(44px, 8vw, 72px); cursor: pointer; box-shadow: 0 8px 0 rgba(0, 0, 0, .3); }
+.tk-mare[hidden] { display: none; }
+.tk-sub { min-height: 2.6em; padding: 6px 14px; text-align: center; font-size: clamp(17px, 2.6vw, 24px); line-height: 1.3; color: #fff; }
+.tk-sub[hidden] { display: none; }
+.tk-sub:not(.arata) { visibility: hidden; }
+.tk-cine { display: inline-block; margin-right: 8px; padding: 1px 9px; border-radius: 9px; font-size: .78em; background: #2448c9; vertical-align: 2px; }
+.tk-cine.c-zum, .tk-cine.c-inimi, .tk-cine.c-bufi, .tk-cine.c-banu { background: #c99600; }
+.tk-cine.c-bombanel { background: #5b6b85; }
+.tk-cine.c-ana { background: #2f9e63; }
+.tk-cine.c-matei { background: #d06a12; }
+.tk-cuv { border-radius: 6px; transition: background-color .08s; }
+.tk-cuv.acum { background: #ffd21f; color: #1b2a5e; }
+.tk-bara { display: flex; align-items: center; gap: 10px; padding: 8px max(10px, env(safe-area-inset-right)) max(8px, env(safe-area-inset-bottom)) max(10px, env(safe-area-inset-left)); background: #16224d; }
+.tk-btn { min-width: 52px; min-height: 52px; border-radius: 14px; border: 0; background: #24346e; color: #fff; font-size: 24px; cursor: pointer; font-weight: 800; }
+.tk-btn.mare { min-width: 76px; min-height: 76px; font-size: 36px; }
+.tk-cc { font-size: 17px; opacity: .6; }
+.tk-cc.pornit { opacity: 1; background: #2448c9; }
+.tk-capitole { position: relative; flex: 1; display: flex; gap: 4px; height: 26px; min-width: 80px; }
+.tk-capitol { flex: 1 1 0; border: 0; border-radius: 8px; background: rgba(255, 255, 255, .22); cursor: pointer; padding: 0; min-width: 8px; }
+.tk-progres { position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: rgba(255, 210, 31, .85); border-radius: 8px; pointer-events: none; mix-blend-mode: normal; opacity: .75; }
+.tk-vol { display: flex; align-items: center; gap: 4px; }
+.tk-volum { width: 90px; accent-color: #ffd21f; }
+.tk-ic-vol { font-size: 22px; }
+.tk-rec { background: #8a1c1c; }
+
+.tk-intrebare { position: absolute; left: 0; right: 0; bottom: 4%; display: flex; justify-content: center; pointer-events: none; }
+.tk-intrebare[hidden] { display: none; }
+.tk-alegeri, .tk-ordine { display: flex; gap: clamp(8px, 2vw, 22px); pointer-events: auto; padding: 10px; border-radius: 24px; background: rgba(15, 23, 51, .55); }
+.tk-alegere { width: clamp(72px, 13vw, 130px); height: clamp(72px, 13vw, 130px); border-radius: 50%; border: 5px solid #fff; background: #fff; padding: 4px; cursor: pointer; animation: tk-puls 1.6s ease-in-out infinite; }
+.tk-alegere svg { width: 100%; height: 100%; display: block; }
+.tk-alegere.ales { border-color: #ffd21f; transform: scale(1.12); animation: none; }
+.tk-poza { position: relative; border: 5px solid #fff; border-radius: 14px; padding: 0; background: #fff; cursor: pointer; width: clamp(80px, 17vw, 196px); }
+.tk-poza canvas { width: 100%; height: auto; display: block; border-radius: 8px; }
+.tk-poza.bine { border-color: #3f9b54; }
+.tk-poza.bine::after { content: attr(data-nr); position: absolute; top: -14px; right: -14px; width: 34px; height: 34px; border-radius: 50%; background: #3f9b54; color: #fff; font-weight: 900; font-size: 20px; display: grid; place-items: center; border: 3px solid #fff; }
+.tk-poza.nu { animation: tk-nu .35s; }
+@keyframes tk-puls { 50% { transform: scale(1.06); } }
+@keyframes tk-nu { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+
+.tk-final { position: absolute; inset: 0; display: grid; place-items: center; background: rgba(15, 23, 51, .82); padding: 16px; }
+.tk-final[hidden] { display: none; }
+.tk-final-card { background: #1d2a5a; border-radius: 24px; padding: 20px 24px; max-width: 520px; text-align: center; }
+.tk-final-card h2 { margin: 4px 0 10px; }
+.tk-final-stele { font-size: 54px; }
+.tk-joaca { font-size: 18px; line-height: 1.4; }
+.tk-cartonas { text-align: left; margin: 12px 0; background: #24346e; border-radius: 14px; padding: 10px 14px; }
+.tk-cartonas summary { cursor: pointer; font-weight: 800; }
+.tk-cartonas li { margin: 6px 0; line-height: 1.35; }
+.tk-final-btn { display: flex; gap: 16px; justify-content: center; margin-top: 10px; }
+
+/* pe verticală (telefon ținut drept): imaginea sus, pe toată lățimea; subtitrarea și butoanele dedesubt, mari */
+@media (orientation: portrait) {
+  .tk { grid-template-rows: auto auto 1fr auto; }
+  .tk-scena { width: 100vw; align-self: start; }
+  .tk-sub { font-size: clamp(18px, 5vw, 26px); padding-top: 12px; }
+  .tk-bara { grid-row: 4; flex-wrap: wrap; }
+  .tk-capitole { order: -1; flex-basis: 100%; height: 30px; }
+  .tk-vol { margin-left: auto; }
+}
+/* telefon ținut culcat (ecran scund): subtitrarea și butoanele mai mici, ca imaginea să rămână mare */
+@media (orientation: landscape) and (max-height: 500px) {
+  .tk { --tk-jos: 108px; }
+  .tk-sub { font-size: 15px; min-height: 2.4em; padding: 2px 10px; }
+  .tk-bara { padding-top: 4px; padding-bottom: max(4px, env(safe-area-inset-bottom)); gap: 8px; }
+  .tk-btn { min-width: 44px; min-height: 44px; font-size: 20px; }
+  .tk-mare { width: 84px; height: 84px; font-size: 40px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tk-alegere { animation: none; }
+  .tk-poza.nu { animation: none; }
+}

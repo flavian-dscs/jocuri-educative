@@ -21,8 +21,8 @@ function fisiereOffline() {
         const url = '/' + path.relative(PUBLIC, p).split(path.sep).join('/');
         // fără voci (zeci de mii de mp3-uri, câțiva GB) și fără ce ține doar de aplicația familiei sau de teste
         // nici clipurile manualului (mari): se descarcă doar când omul apasă „▶️ Vezi clipul”
-        // nici produsele grădiniței (/mici, /gradinita): școala nu primește nimic de la ele
-        if (url === '/sw.js' || /\.(map|md|txt)$/.test(url) || /^\/(familie|parinte|tema|diploma|mici|gradinita|after-school|css\/mici|css\/gradinita|css\/centru|js\/mici\/|js\/gradinita\/|js\/after-school\/|js\/centru\/|audio\/|js\/noapte\/|manual\/clipuri\/|_)/.test(url) || url.startsWith('/img/icon-')) continue;
+        // nici produsele grădiniței (/mici, /gradinita): școala nu primește nimic de la ele; nici desenele (📺, doar acasă)
+        if (url === '/sw.js' || /\.(map|md|txt)$/.test(url) || /^\/(familie|parinte|tema|diploma|mici|gradinita|after-school|css\/mici|css\/gradinita|css\/centru|js\/mici\/|js\/gradinita\/|js\/after-school\/|js\/centru\/|js\/teatru\/|css\/teatru|audio\/|js\/noapte\/|manual\/clipuri\/|_)/.test(url) || url.startsWith('/img/icon-')) continue;
         lista.push(url);
       }
     }

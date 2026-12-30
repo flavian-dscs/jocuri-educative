@@ -308,6 +308,7 @@ router.get('/eu', (req, res) => {
     limita: F.LIMITA_SEC,
     google: googleConfigurat(),
     mici: Produse.pornit('acasa_mici'), // 🧸 se poate adăuga un copil de 3–6 ani
+    desene: Produse.deseneDeschise(p), // 📺 Desene cu Kooli (🎭 Teatrul lui Kooli)
   });
 });
 

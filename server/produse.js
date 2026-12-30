@@ -3,6 +3,8 @@
 //  - acasa_mici: „Acasă 3–6 ani”, interfața copiilor mici din aplicația familiei (pagina /mici)
 //  - gradinita:  portalul grădiniței, pentru director și educatoare (pagina /gradinita)
 //  - after_school: portalul after-school-ului, pentru administrator și animatori (pagina /after-school)
+//  - desene: „📺 Desene cu Kooli” (🎭 Teatrul lui Kooli, docs/teatru.md), în aplicația de acasă (6–10) și în /mici (3–6);
+//    oprit implicit; în dezvoltare (nu pe Render, nu cu SEED_DEMO=0) îl văd conturile demo, ca să se poată testa
 // Comutatoarele: variabila de pe Render (ACASA_MICI / GRADINITA = da sau nu) are întâietate; apoi comutatorul din
 // platformă (tabela setari); altfel sunt OPRITE (pe live rămân oprite până la lansarea lor).
 const { db, one, run } = require('./db');
@@ -11,6 +13,7 @@ const PRODUSE = {
   acasa_mici: { env: 'ACASA_MICI', nume: 'Acasă 3–6 ani (aplicația familiei)' },
   gradinita: { env: 'GRADINITA', nume: 'Grădinița (director și educatoare)' },
   after_school: { env: 'AFTER_SCHOOL', nume: 'After-school (administrator și animatori)' },
+  desene: { env: 'DESENE', nume: 'Desene cu Kooli (🎭 Teatrul lui Kooli, acasă și la 3–6 ani)' },
 };
 db.exec('CREATE TABLE IF NOT EXISTS setari (cheie TEXT PRIMARY KEY, valoare TEXT NOT NULL)');
 
@@ -27,6 +30,12 @@ function seteaza(produs, da) {
   run('INSERT INTO setari (cheie, valoare) VALUES (?, ?) ON CONFLICT(cheie) DO UPDATE SET valoare = excluded.valoare', `produs_${produs}`, da ? 'da' : 'nu');
   return pornit(produs);
 }
+/** 📺 Desene cu Kooli pentru acest părinte: comutatorul pornit, sau (doar în dezvoltare) un cont demo. DESENE=nu oprește tot. */
+function deseneDeschise(parinte) {
+  if (pornit('desene')) return true;
+  if (process.env.DESENE === 'nu' || process.env.SEED_DEMO === '0' || process.env.RENDER) return false;
+  return require('./demo-scoala').eDemo(parinte?.email);
+}
 const stare = () => Object.entries(PRODUSE).map(([cheie, p]) => ({ cheie, nume: p.nume, variabila: p.env, pornit: pornit(cheie), comutator: deUnde(cheie) }));
 
 // copiii de 3–6 ani din aplicația familiei: nivel = 'gradinita' și vârsta (fără data nașterii). `grade` rămâne 0, ca nimic
@@ -34,4 +43,4 @@ const stare = () => Object.entries(PRODUSE).map(([cheie, p]) => ({ cheie, nume: 
 const VARSTE = [3, 4, 5, 6];
 const esteMic = (s) => s?.nivel === 'gradinita';
 
-module.exports = { PRODUSE, pornit, seteaza, stare, VARSTE, esteMic };
+module.exports = { PRODUSE, pornit, seteaza, stare, deseneDeschise, VARSTE, esteMic };
