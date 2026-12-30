@@ -280,6 +280,7 @@ function copilOut(s) {
     din_familie: s.org_id === F.orgFamilii(), // ✏️ profilul (prenume, clasă) se schimbă doar la copiii făcuți aici
     clasa: cls ? `${className(cls)} · ${one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name || ''}` : null,
     ramas: F.ramas(s.id),
+    premium: F.premiumCopil(s.id), // ⭐ Premium e pe copil (abonamentul acoperă copiii aleși; zilele gratuite, pe toți)
     limita_sec: F.limitaSec(s.id), // limita efectivă pe zi (null = fără limită)
     memento_ora: s.memento_ora ?? null,
     comunitate_noi: C.nevazute(s.id),
@@ -302,7 +303,7 @@ router.get('/eu', (req, res) => {
   const p = req.parinte;
   const copii = all('SELECT s.*, f.memento_ora FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ? AND s.active = 1 ORDER BY f.created_at', p.id);
   res.json({
-    parinte: { name: p.name, email: p.email, limba: p.limba || null, premium: F.premium(p.id), premium_until: p.premium_until, are_pin: !!p.pin_hash, are_parola: !!p.password_hash, email_pref: p.email_pref, push_lectii: !!p.push_lectii, telefoane: P.abonamente(p.id), plan: { ...Pl.stare(p), cod_centru: Produse.pornit('after_school') } },
+    parinte: { name: p.name, email: p.email, limba: p.limba || null, premium: F.premium(p.id), premium_until: p.premium_until, abonament_pana: p.abonament_pana || null, are_pin: !!p.pin_hash, are_parola: !!p.password_hash, email_pref: p.email_pref, push_lectii: !!p.push_lectii, telefoane: P.abonamente(p.id), plan: { ...Pl.stare(p), cod_centru: Produse.pornit('after_school') } },
     necitite: N.necitite(p.id),
     cereri_prieteni: C.cereriNoi(p.id),
     zona: zonaDeschisa(p),
@@ -546,7 +547,7 @@ router.post('/copii/:id/sari', (req, res) => {
 router.post('/copii/:id/deblocheaza', (req, res) => {
   const p = zonaParinte(req);
   const s = copilul(req, p);
-  if (!F.premium(p.id)) throw new HttpError(402, 'Deblocarea lecțiilor în altă ordine este în Premium.');
+  if (!F.premiumCopil(s.id)) throw new HttpError(402, 'Deblocarea lecțiilor în altă ordine este în Premium.');
   const x = F.gasesteLectia(F.drumCopil(s), String(req.body?.lesson || ''));
   if (!x) throw new HttpError(404, 'Lecția nu este în drum.');
   const v = req.body?.deblocata === false ? 0 : 1;
@@ -560,7 +561,7 @@ router.get('/copii/:id/desene', (req, res) => res.json({ desene: require('./dese
 router.get('/copii/:id/setari', (req, res) => {
   const p = zonaParinte(req);
   const s = copilul(req, p);
-  res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id), limite: SC.LIMITE_MIN, culcare_opt: SC.CULCARE_OPT, trezire_opt: SC.TREZIRE_OPT, premium: F.premium(p.id), bonus: { ...TB.setari(s.id), praguri: TB.PRAGURI, minute_opt: TB.MINUTE, seturi_opt: TB.SETURI, istoric: TB.istoric(s.id) }, joaca_libera: jlParinte(s) });
+  res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id), limite: SC.LIMITE_MIN, culcare_opt: SC.CULCARE_OPT, trezire_opt: SC.TREZIRE_OPT, premium: F.premiumCopil(s.id), bonus: { ...TB.setari(s.id), praguri: TB.PRAGURI, minute_opt: TB.MINUTE, seturi_opt: TB.SETURI, istoric: TB.istoric(s.id) }, joaca_libera: jlParinte(s) });
 });
 // 🎈 joaca liberă în setările copilului: ce a ales părintele, opțiunile și cât s-a jucat azi
 const jlParinte = (s) => ({ ...JL.setari(s.id), optiuni: JL.optiuni(), azi_min: Math.round(JL.stare(s).folosit_sec / 60) });
@@ -569,7 +570,7 @@ router.put('/copii/:id/setari', (req, res) => {
   const s = copilul(req, p);
   const b = { ...(req.body || {}) };
   // fără Premium, limita pe zi nu poate trece de limita contului gratuit
-  if ('limita_min' in b && b.limita_min !== null && !F.premium(p.id)) {
+  if ('limita_min' in b && b.limita_min !== null && !F.premiumCopil(s.id)) {
     const n = Number(b.limita_min);
     if (n === 0 || n * 60 > F.LIMITA_SEC) throw new HttpError(402, 'Mai mult timp pe zi e disponibil cu Premium.');
   }
@@ -923,18 +924,29 @@ router.post('/plan/cod', (req, res) => {
   require('../statistici').premium(p.id, 'centru_cod', 'apasat');
   res.json(r);
 });
+// ⭐ plata pe copil: părintele alege copiii Premium (copii: [id]); cu un abonament activ, o plată nouă îl înlocuiește
+// (alt număr de copii sau alt plan): cel vechi se oprește singur, iar partea neconsumată rămâne credit pentru plățile următoare
 router.post('/plan/plata', async (req, res) => {
   const p = zonaParinte(req);
   const plan = oneOf(req.body?.plan, 'Planul', ['luna', 'an']);
   require('../statistici').premium(p.id, 'plata', 'apasat');
   if (!Pl.configurat()) throw new HttpError(503, 'Plata online va fi disponibilă în curând.');
-  if (Pl.stare(p).abonament) throw new HttpError(409, 'Aveți deja un abonament activ. Îl puteți schimba din „Gestionează abonamentul”.');
-  res.json({ url: await Pl.pornestePlata(p, plan) });
+  const copii = Pl.copiiAlesi(p, req.body?.copii);
+  if (!copii.length) throw new HttpError(400, 'Alegeți copiii pentru care plătiți Premium.');
+  const ab = Pl.stare(p).abonament;
+  if (ab && ab.copii === copii.length && ab.plan === plan) throw new HttpError(409, 'Abonamentul are deja acest număr de copii. Ca să alegeți alt copil, apăsați „Salvează copiii aleși”.');
+  res.json({ url: await Pl.pornestePlata(p, plan, copii) });
+});
+// ⭐ alt copil acoperit, cu același abonament (fără plată): un loc liber oricând, o înlocuire o dată la 30 de zile
+router.put('/plan/copii', (req, res) => {
+  const p = zonaParinte(req);
+  const acoperiti = Pl.schimbaCopii(one('SELECT * FROM parents WHERE id = ?', p.id), req.body?.copii);
+  res.json({ acoperiti, plan: Pl.stare(one('SELECT * FROM parents WHERE id = ?', p.id)) });
 });
 // 📊 o ofertă Premium văzută sau apăsată (pentru statisticile platformei; doar locurile din lista server/statistici.js)
 router.post('/stat/premium', (req, res) => {
   const p = cont(req);
-  if (p.premium_until && p.premium_until > new Date().toISOString()) return res.json({ ok: false }); // are deja Premium
+  if (F.premium(p.id)) return res.json({ ok: false }); // are deja Premium
   res.json({ ok: require('../statistici').premium(p.id, String(req.body?.carlig || ''), req.body?.ce === 'apasat' ? 'apasat' : 'vazut') });
 });
 router.post('/plan/portal', async (req, res) => {
@@ -1188,6 +1200,24 @@ router.post('/copii/:id/joc/timp', (req, res) => {
   // la Premium timpul se numără doar când părintele a pus o limită pe zi (altfel nu e nicio limită)
   if (!F.premiumCopil(s.id) || SC.alese(s.id).limita_min != null) F.adaugaTimp(s.id, sec);
   res.json({ ramas: F.ramas(s.id) });
+});
+
+// ---------- 📱 un profil de copil pe un singur dispozitiv o dată (acasă; Flavian, 30.12.2026) ----------
+// Telefonul sau tableta trimite id-ul lui (ținut în localStorage) cât timp profilul copilului e deschis. Dispozitivul
+// care deschide profilul îl ia (preia: true); celălalt, la pulsul următor, vede „s-a deschis pe alt dispozitiv” și îl
+// poate lua înapoi oricând (tot cu preia: true), deci nu se blochează nimeni. Zona părintelui și școala nu trimit nimic.
+const PULS_DISPOZITIV = 2 * 60e3; // un dispozitiv fără puls de 2 minute nu mai ține profilul
+router.post('/copii/:id/dispozitiv', (req, res) => {
+  const s = copilul(req);
+  const d = String(req.body?.dispozitiv || '');
+  // fără un id bun, sau conturile demo (folosite de mulți deodată, la prezentări): nu oprim nimic
+  if (!/^[A-Za-z0-9_-]{8,64}$/.test(d) || require('../demo-scoala').eDemo(req.parinte?.email)) return res.json({ ok: true });
+  const acum = Date.now();
+  const r = one('SELECT dispozitiv, vazut FROM dispozitiv_copil WHERE student_id = ?', s.id);
+  const altul = !!r && r.dispozitiv !== d && acum - r.vazut <= PULS_DISPOZITIV;
+  if (altul && req.body?.preia !== true) return res.json({ ok: false, prenume: s.first_name });
+  run('INSERT INTO dispozitiv_copil (student_id, dispozitiv, vazut) VALUES (?, ?, ?) ON CONFLICT (student_id) DO UPDATE SET dispozitiv = excluded.dispozitiv, vazut = excluded.vazut', s.id, d, acum);
+  res.json({ ok: true, preluat: altul });
 });
 
 // ---------- 🧸 Acasă 3–6 ani (pagina /mici): minutele, setările, povestea de noapte (server/mici.js) ----------

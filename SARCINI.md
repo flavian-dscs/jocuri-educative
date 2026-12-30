@@ -2013,15 +2013,32 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
   secretară și o contabilă de școală.
 
 ## Cerute de Flavian pe 30.12.2026 (seara)
-- [ ] **Abonamentul de familie pe copil, nu pe cont** (de hotărât de Flavian). Ce am verificat în cod:
+- [x] **Abonamentul de familie pe copil, nu pe cont** (hotărât de Flavian, 30.12.2026). Ce am verificat în cod:
   Premium e pe contul părintelui (`parents.premium_until`) și acoperă toți copiii din cont, cel mult 8 (`POST /api/familie/copii`).
   Un copil legat de școală poate fi adăugat de oricine are linkul lui de părinte și primește Premium dacă oricare părinte al lui plătește.
   Nu există limită de dispozitive: același cont se poate folosi în mai multe case în același timp.
   Propunere: plata pe copil (primul copil prețul întreg, al doilea cu reducere, al treilea și următorii cu reducere mai mare),
   părintele alege copiii Premium; un profil de copil activ pe un singur dispozitiv o dată.
-  **Decizie Flavian (30.12): al doilea copil −25%, al treilea și următorii −40%.** În lucru.
+  **Decizie Flavian (30.12): al doilea copil −25%, al treilea și următorii −40%.**
   **Precizare Flavian (30.12): cât ține prețul promoțional, fiecare copil costă 4,99 lei, fără reduceri;**
   reducerile de 25% / 40% se aplică doar la prețul standard, după promoție.
+  **Făcut (30.12):** Premium se plătește pe copil; părintele bifează copiii în „⭐ Planul dumneavoastră” (prețul fiecăruia și totalul,
+  pe loc). Comutatorul `PROMOTIE` (Render; implicit pornit): în promoție fiecare copil la `PRET_LUNA` / `PRET_AN` (4,99 lei / 49 lei),
+  fără reduceri; cu `PROMOTIE=nu`, prețul standard `PRET_LUNA_INTREG` / `PRET_AN_INTREG` (29 / 199 lei) cu −25% la al doilea copil
+  și −40% de la al treilea (rotunjit la bani întregi). Stripe: în promoție un rând „pe copil” × n; altfel primul copil, al doilea,
+  al treilea și următorii (cantitate n−2); metadata `parent_id`, `plan`, `copii`, `nr_copii`, `promotie`.
+  Decizii luate de noi (de confirmat de Flavian, dacă vrea altfel):
+  - zilele gratuite ale contului (cele 7 zile de bun venit / încercarea, codul after-school-ului, zilele date din Panoul platformei)
+    acoperă toți copiii din cont; abonamentul plătit doar copiii plătiți (`premium_copii`, `parents.abonament_pana`);
+  - alt copil cu același abonament: un loc liber se completează oricând, un copil acoperit se înlocuiește cu altul o dată la 30 de zile;
+  - alt număr de copii sau alt plan: o plată nouă (Stripe Checkout); când trece, abonamentul vechi se oprește pe loc cu
+    `prorate` + `invoice_now`, iar partea neconsumată rămâne credit la Stripe pentru plățile următoare (de verificat o dată în modul
+    de test Stripe, înainte de lansare);
+  - abonamentele plătite înainte de 30.12.2026 păstrează copiii din cont de la trecere (prețul vechi rămâne cât e activ);
+  - 📱 un profil de copil acasă (/familie și /mici) e deschis pe un singur dispozitiv o dată (`dispozitiv_copil`, puls la 30 s,
+    2 minute fără puls = liber); dispozitivul care deschide profilul îl ia, cel vechi vede „Profilul lui … s-a deschis pe alt
+    dispozitiv.” cu „▶ Continuă aici” (îl ia înapoi oricând). Zona părintelui, școala și conturile demo nu au această regulă.
+    Lecția animată (pagina ei separată) nu trimite puls; la întoarcere, profilul nu e luat de pe alt dispozitiv.
 - [ ] Editarea numelui copilului din zona părintelui (eroare raportată) + ziua de naștere opțională (zi și lună, fără an) cu o mică
   sărbătoare + întrebarea anuală „A trecut în clasa următoare?”. În lucru (30.12).
 - [x] „La povești peste tot, lui Kooli vocea lui Geo”. **Decizie Flavian (30.12): Geo e cititorul tuturor poveștilor** (acasă, 3–6 ani, școală).

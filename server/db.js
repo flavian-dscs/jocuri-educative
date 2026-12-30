@@ -366,6 +366,19 @@ CREATE TABLE IF NOT EXISTS family_children (
   created_at TEXT NOT NULL DEFAULT (datetime('now')),
   PRIMARY KEY (parent_id, student_id)
 );
+-- ⭐ Premium pe copil (Flavian, 30.12.2026): copiii acoperiți de abonamentul plătit al unui părinte
+CREATE TABLE IF NOT EXISTS premium_copii (
+  parent_id  INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  de_la      TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (parent_id, student_id)
+);
+-- 📱 un profil de copil (acasă) e deschis pe un singur dispozitiv o dată: ultimul dispozitiv care l-a deschis
+CREATE TABLE IF NOT EXISTS dispozitiv_copil (
+  student_id INTEGER PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
+  dispozitiv TEXT NOT NULL,
+  vazut      INTEGER NOT NULL
+);
 CREATE TABLE IF NOT EXISTS drum (
   student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
   lesson     TEXT NOT NULL,
@@ -989,8 +1002,14 @@ COMMIT;`);
   // 🕯️ sărbătorile religioase (Paște, Crăciun, colinde) și poveștile din Biblie, la școală: pornite de la început; directorul le poate opri
   if (!coloane('organizations').includes('sarbatori_religioase')) db.exec('ALTER TABLE organizations ADD COLUMN sarbatori_religioase INTEGER NOT NULL DEFAULT 1');
   for (const [c, def] of [['email_pref', "TEXT NOT NULL DEFAULT 'seara'"], ['rezumat_la', 'TEXT']]) if (!coloane('parents').includes(c)) db.exec(`ALTER TABLE parents ADD COLUMN ${c} ${def}`);
-  for (const [c, def] of [['proba_folosita', 'INTEGER NOT NULL DEFAULT 0'], ['proba_inscriere', 'INTEGER NOT NULL DEFAULT 0'], ['stripe_customer', 'TEXT'], ['stripe_sub', 'TEXT'], ['abonament', 'TEXT'], ['abonament_plan', 'TEXT'], ['abonament_anulat', 'INTEGER NOT NULL DEFAULT 0']])
+  for (const [c, def] of [['proba_folosita', 'INTEGER NOT NULL DEFAULT 0'], ['proba_inscriere', 'INTEGER NOT NULL DEFAULT 0'], ['stripe_customer', 'TEXT'], ['stripe_sub', 'TEXT'], ['abonament', 'TEXT'], ['abonament_plan', 'TEXT'], ['abonament_anulat', 'INTEGER NOT NULL DEFAULT 0'], ['abonament_pana', 'TEXT'], ['abonament_copii', 'INTEGER'], ['copii_schimbat_la', 'TEXT']])
     if (!coloane('parents').includes(c)) db.exec(`ALTER TABLE parents ADD COLUMN ${c} ${def}`);
+  // ⭐ Premium pe copil (30.12.2026): abonamentele plătite dinainte acopereau toată familia; le păstrăm așa pentru copiii
+  // din cont la trecere (prețul și ce acoperă rămân cât timp abonamentul e activ). Data plătită trece în abonament_pana.
+  for (const p of db.prepare("SELECT id, premium_until FROM parents WHERE abonament IN ('active','trialing','past_due') AND abonament_pana IS NULL").all()) {
+    db.prepare('UPDATE parents SET abonament_pana = ?, abonament_copii = MAX(1, (SELECT COUNT(*) FROM family_children WHERE parent_id = ?)) WHERE id = ?').run(p.premium_until, p.id, p.id);
+    db.prepare('INSERT OR IGNORE INTO premium_copii (parent_id, student_id) SELECT parent_id, student_id FROM family_children WHERE parent_id = ?').run(p.id);
+  }
   if (!coloane('students').includes('cod_prieten')) {
     db.exec('ALTER TABLE students ADD COLUMN cod_prieten TEXT');
     db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_students_cod_prieten ON students(cod_prieten)');

@@ -10,6 +10,7 @@ import { versiune } from './versiune.js';
 import { tastaturaNumere, raspunsNumeric } from './tastatura-numere.js';
 import { cardStiaiAzi, fapteLectie } from './stiai-familie.js';
 import * as TimpOffline from './timp-offline.mjs';
+import { pazaProfil } from './un-dispozitiv.mjs';
 import { imgMascota, srcMascota } from './mascote.js';
 import { documentRaport } from './raport-anual-tipar.js';
 /** Kooli mic, în locul unui emoji (în titluri, mesaje și pe roata jocurilor). */
@@ -245,6 +246,7 @@ async function porneste() {
   const inapoi = EU.copii.find((c) => String(c.id) === new URLSearchParams(location.search).get('copil'));
   if (inapoi && esteMic(inapoi)) return laMici(inapoi);
   if (inapoi) {
+    pazesteProfilul(inapoi, false); // întoarcerea din lecția animată: nu ia profilul de pe alt dispozitiv
     await incarcaCufar(inapoi); // ce jocuri are deschise (și dacă intră direct la „Hai la joacă”)
     const q = new URLSearchParams(location.search);
     const lectiaDupa = q.get('lectie');
@@ -262,13 +264,29 @@ async function porneste() {
   return cineInvata();
 }
 
+// 📱 Un profil de copil pe un singur dispozitiv o dată (un-dispozitiv.mjs): dispozitivul care deschide profilul îl ia;
+// cel vechi arată un mesaj liniștit și îl poate lua înapoi oricând. Zona părintelui nu e păzită.
+const paza = pazaProfil(api);
+const pazesteProfilul = (c, preia = true) => paza.porneste(c.id, { preia, laPreluat: (prenume) => profilPreluat(c, prenume) });
+function profilPreluat(c, prenume) {
+  jlInchide();
+  opresteAscultarea();
+  paginaCentrata(card(
+    h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '📱'),
+      h('h1', {}, `Profilul lui ${prenume || c.first_name} s-a deschis pe alt dispozitiv.`),
+      h('p', { class: 'f-sub' }, 'Un profil merge pe un singur dispozitiv o dată. Dacă vrei să continui aici, apasă butonul de mai jos.')),
+    h('div', { class: 'f-rand-btn' },
+      h('button', { class: 'btn-mare', onclick: () => acasa(c) }, '▶ Continuă aici'),
+      h('button', { class: 'f-btn alb', onclick: cineInvata }, '← Alt profil'))));
+}
+
 const cerePinDacaTrebuie = (apoi) => (EU.zona ? apoi() : cerePin(apoi));
 /** După plată, Stripe ne anunță în câteva secunde; până atunci așteptăm puțin. */
 async function asteaptaPremium(incercare) {
   try {
     EU = await api('/eu');
   } catch {}
-  if (EU?.parinte?.plan?.abonament || incercare >= 6) return zonaParinte(EU?.parinte?.plan?.abonament ? '🎉 Mulțumim! Premium e activ pentru toată familia.' : 'Mulțumim! Plata se confirmă în câteva minute; Premium pornește singur.');
+  if (EU?.parinte?.plan?.abonament || incercare >= 6) return zonaParinte(EU?.parinte?.plan?.abonament ? '🎉 Mulțumim! Premium e activ pentru copiii aleși.' : 'Mulțumim! Plata se confirmă în câteva minute; Premium pornește singur.');
   paginaCentrata(card(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '⏳'), h('h1', {}, 'Confirmăm plata…'), h('p', { class: 'f-sub' }, 'Durează doar câteva secunde.'))));
   setTimeout(() => asteaptaPremium(incercare + 1), 2000);
 }
@@ -383,6 +401,7 @@ async function parolaNoua(token) {
 
 // =================================================================== cine învață azi?
 function cineInvata() {
+  paza.opreste();
   opresteAscultarea();
   jlInchide();
   paginaCentrata(
@@ -636,6 +655,7 @@ function cardTimpBonus(c, d, salveaza, radio) {
 }
 
 async function zonaParinte(mesajSus) {
+  paza.opreste(); // 📱 zona părintelui nu ține profilul copilului
   opresteAscultarea();
   jlInchide();
   // fontul pentru dislexie și contrastul mare sunt ale copilului: zona părintelui își păstrează aspectul
@@ -2067,7 +2087,9 @@ function tabelPlanuri() {
     h('table', {},
       h('thead', {}, h('tr', {}, h('th', {}, ''), h('th', {}, 'Gratuit'), h('th', { class: 'premium' }, '⭐ Premium'))),
       h('tbody', {}, comparatiePlanuri().map(([ce, g, p]) => h('tr', {}, h('th', { scope: 'row' }, ce), h('td', {}, g), h('td', { class: 'premium' }, p))))),
-    h('p', { class: 'f-mic' }, 'Un singur abonament pentru toți copiii din familie. Fără reclame în ambele planuri.'));
+    h('p', { class: 'f-mic' }, EU.parinte?.plan?.promotie === false
+      ? 'Premium se alege pe copil; pentru frați: al doilea copil −25%, al treilea și următorii −40%. Fără reclame în ambele planuri.'
+      : 'Premium se alege pe copil: fiecare copil are abonamentul lui. Fără reclame în ambele planuri.'));
 }
 // 🎒 Puntea cu after-school-ul: copilul de la centru (linkul de pe bilet sau butonul de pe pagina centrului) și codul centrului
 const CHEIE_CENTRU = 'je_centru';
@@ -2153,15 +2175,45 @@ function formCodCentru(greseala) {
   return h('details', { class: 'f-cod-centru' }, h('summary', { class: 'f-mic' }, '🎒 Aveți un cod de la un after-school?'), f);
 }
 
+// ⭐ Premium pe copil (Flavian, 30.12.2026): prețul fiecărui copil vine de la server (pl.pe_copil[plan][i] = { bani, reducere }),
+// în ordinea copiilor bifați: în promoție fiecare copil la prețul promoțional; după promoție −25% la al doilea, −40% de la al treilea
+const totalCopii = (pl, plan, n) => pl.pe_copil[plan].slice(0, n).reduce((a, x) => a + x.bani, 0);
+const nrCopii = (n) => (n === 1 ? 'un copil' : `${n} copii`);
+const alCatelea = (i) => (i === 0 ? 'primul copil' : i === 1 ? 'al doilea copil' : 'al treilea copil și următorii');
+/** Bifele „Pentru cine plătiți Premium?”, cu prețul fiecărui copil și totalul, actualizate pe loc. */
+function alegeCopiiPremium(pl, bifati, laSchimbare) {
+  const lista = h('div', { class: 'f-alege' });
+  const rand = (c) => h('label', {}, h('input', { type: 'checkbox', value: c.id, checked: bifati.includes(c.id), onchange: actualizeaza }),
+    h('span', {}, c.first_name, h('small', { class: 'f-pret-copil' })));
+  lista.append(...EU.copii.map(rand));
+  const alesi = () => [...lista.querySelectorAll('input:checked')].map((x) => Number(x.value));
+  function actualizeaza() {
+    const ids = alesi();
+    for (const inp of lista.querySelectorAll('input')) {
+      const i = ids.indexOf(Number(inp.value));
+      const x = i >= 0 ? pl.pe_copil.luna[i] : null;
+      inp.closest('label').querySelector('.f-pret-copil').textContent = x
+        ? `${lei(x.bani)} / lună${x.reducere ? ` · ${alCatelea(i)}: −${x.reducere}%` : ''}`
+        : 'fără Premium plătit';
+    }
+    laSchimbare?.(ids);
+  }
+  queueMicrotask(actualizeaza);
+  return { el: lista, alesi, actualizeaza };
+}
 function cardPlan() {
   const p = EU.parinte;
   const pl = p.plan;
   const mesaj = h('div', {});
   const greseala = (e) => mesaj.replaceChildren(eroare(e.message));
+  const ab = pl.abonament;
+  const P = pl.preturi;
+  // copiii bifați la început: cei acoperiți de abonament; fără abonament, toți copiii din cont
+  const alegere = alegeCopiiPremium(pl, ab ? ab.acoperiti : EU.copii.map((c) => c.id), (ids) => arataPreturi(ids));
   const plateste = async (plan, btn) => {
     btn.disabled = true;
     try {
-      const r = await api('/plan/plata', { plan });
+      const r = await api('/plan/plata', { plan, copii: alegere.alesi() });
       location.href = r.url;
     } catch (e) {
       btn.disabled = false;
@@ -2177,50 +2229,116 @@ function cardPlan() {
       greseala(err);
     }
   };
-  const P = pl.preturi;
   // fără plată online pornită, butoanele nu promit ce nu se poate: sunt oprite și scriu „În curând”
-  const butonPlata = (plan, clasa, text) => (pl.plata
-    ? h('button', { class: clasa, onclick: (e) => plateste(plan, e.target) }, text)
-    : h('button', { class: `${clasa} f-curand`, disabled: true, 'aria-disabled': 'true' }, 'În curând'));
-  const economie = Math.round((1 - P.an.bani / (P.luna.bani * 12)) * 100);
+  const butoane = [];
+  const butonPlata = (plan, clasa, text) => {
+    const b = pl.plata
+      ? h('button', { class: clasa, onclick: (e) => plateste(plan, e.target) }, text)
+      : h('button', { class: `${clasa} f-curand`, disabled: true, 'aria-disabled': 'true' }, 'În curând');
+    if (pl.plata) butoane.push(b);
+    return b;
+  };
+  const pretLuna = h('div', { class: 'pret' });
+  const pretAn = h('div', { class: 'pret' });
+  const pentruLuna = h('small', {});
+  const pentruAn = h('small', {});
+  const economieEl = h('span', { class: 'eticheta' }, 'Recomandat');
+  const totalEl = h('p', { class: 'f-mic f-centru' });
+  function arataPreturi(ids) {
+    const n = Math.max(1, ids.length);
+    const L = totalCopii(pl, 'luna', n);
+    const A = totalCopii(pl, 'an', n);
+    pretLuna.replaceChildren(lei(L), h('small', {}, ' / lună'));
+    pretAn.replaceChildren(lei(A), h('small', {}, ' / an'));
+    pentruLuna.textContent = `pentru ${nrCopii(n)}`;
+    pentruAn.textContent = `pentru ${nrCopii(n)}, adică ${lei(Math.round(A / 12))} pe lună`;
+    const economie = Math.round((1 - A / (L * 12)) * 100);
+    economieEl.textContent = economie > 0 ? `Economisiți ${economie}%` : 'Recomandat';
+    totalEl.textContent = ids.length ? `Total: ${lei(L)} pe lună sau ${lei(A)} pe an, pentru ${nrCopii(ids.length)}.` : 'Bifați copiii pentru care vreți Premium.';
+    const acelasi = ab && ab.copii === ids.length;
+    for (const b of butoane) b.disabled = !ids.length || (acelasi && b.dataset.plan === ab.plan);
+    if (ab) arataSchimbare(ids);
+  }
+  const cineText = EU.copii.length
+    ? h('p', { class: 'f-mic' }, ab ? 'Copiii acoperiți de abonament:' : 'Pentru cine plătiți Premium? Bifați copiii:')
+    : h('p', { class: 'f-mic' }, 'Adăugați mai întâi copilul (mai jos, la „Copiii”), apoi alegeți Premium pentru el.');
+  const regulaPret = pl.promotie
+    ? `🎉 Ofertă de lansare: ${lei(pl.pe_copil.luna[0].bani)} pe lună (sau ${lei(pl.pe_copil.an[0].bani)} pe an) pentru fiecare copil${P.luna.bani < P.luna.intreg ? `, în loc de ${lei(P.luna.intreg)}` : ''}. Prețul rămâne același cât timp abonamentul e activ.`
+    : `Premium se plătește pe copil: primul copil ${lei(pl.pe_copil.luna[0].bani)} pe lună, al doilea copil −${pl.pe_copil.luna[1].reducere}%, al treilea și următorii −${pl.pe_copil.luna[2].reducere}%.`;
+  const lbLuna = butonPlata('luna', 'f-btn albastru', ab ? 'Schimb pe lunar' : 'Aleg lunar');
+  const lbAn = butonPlata('an', 'f-btn', ab ? 'Schimb pe anual' : 'Aleg anual');
+  lbLuna.dataset.plan = 'luna';
+  lbAn.dataset.plan = 'an';
   const oferte = h('div', {},
-    P.luna.bani < P.luna.intreg ? h('div', { class: 'f-lansare' }, '🎉 Ofertă de lansare: prețul rămâne același cât timp abonamentul e activ.') : null,
+    h('div', { class: pl.promotie ? 'f-lansare' : 'f-mic' }, regulaPret),
     h('div', { class: 'f-oferte' },
-      h('div', { class: 'f-oferta' },
-        h('b', {}, 'Lunar'),
-        P.luna.bani < P.luna.intreg ? h('s', {}, lei(P.luna.intreg)) : null,
-        h('div', { class: 'pret' }, lei(P.luna.bani), h('small', {}, ' / lună')),
-        butonPlata('luna', 'f-btn albastru', 'Aleg lunar')),
-      h('div', { class: 'f-oferta recomandat' },
-        h('span', { class: 'eticheta' }, economie > 0 ? `Economisiți ${economie}%` : 'Recomandat'),
-        h('b', {}, 'Anual'),
-        P.an.bani < P.an.intreg ? h('s', {}, lei(P.an.intreg)) : null,
-        h('div', { class: 'pret' }, lei(P.an.bani), h('small', {}, ' / an')),
-        h('small', {}, `adică ${lei(Math.round(P.an.bani / 12))} pe lună`),
-        butonPlata('an', 'f-btn', 'Aleg anual'))),
+      h('div', { class: 'f-oferta' }, h('b', {}, 'Lunar'), pretLuna, pentruLuna, lbLuna),
+      h('div', { class: 'f-oferta recomandat' }, economieEl, h('b', {}, 'Anual'), pretAn, pentruAn, lbAn)),
     h('p', { class: 'f-mic f-centru' }, pl.plata ? '🔒 Plată sigură cu cardul, Apple Pay sau Google Pay. Se reînnoiește automat; îl puteți opri oricând, dintr-un clic.' : '⏳ Abonamentul Premium se va putea cumpăra din aplicație în curând. Până atunci, toate lecțiile și jocurile sunt în planul gratuit, în limita de timp pe zi.'));
+  const regulaDispozitiv = h('p', { class: 'f-mic' }, '📱 Fiecare copil Premium are profilul lui, deschis pe un singur dispozitiv o dată. Doi frați pe aceeași tabletă sunt doi copii; dacă profilul se deschide pe alt telefon, cel vechi îl poate lua înapoi dintr-un buton.');
+  const alegeCopii = EU.copii.length ? [cineText, alegere.el, totalEl] : [cineText];
+  // ---------- cu abonament: alt copil (fără plată) sau alt număr de copii (abonament nou) ----------
+  const schimbare = h('div', {});
+  function arataSchimbare(ids) {
+    if (!ab) return;
+    const scosi = ab.acoperiti.filter((id) => !ids.includes(id));
+    const acelasi = ids.length === ab.acoperiti.length && !scosi.length;
+    const k = [];
+    if (!acelasi && ids.length <= ab.copii && ids.length) {
+      const blocat = scosi.length && ab.schimbare_de_la;
+      k.push(h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', disabled: !!blocat, onclick: async (e) => {
+        e.target.disabled = true;
+        try {
+          await api('/plan/copii', { copii: ids }, 'PUT');
+          zonaParinte('✓ Am salvat copiii acoperiți de abonament.');
+        } catch (err) {
+          e.target.disabled = false;
+          greseala(err);
+        }
+      } }, '✓ Salvează copiii aleși')),
+      h('p', { class: 'f-mic' }, blocat
+        ? `Un copil acoperit se poate înlocui cu altul o dată la ${pl.zile_schimbare} de zile: de pe ${dataRo(ab.schimbare_de_la)}. Un loc liber îl puteți completa oricând.`
+        : `Fără plată nouă: abonamentul rămâne pentru ${nrCopii(ab.copii)}. Un copil acoperit se poate înlocui cu altul o dată la ${pl.zile_schimbare} de zile; un loc liber îl completați oricând.`));
+    }
+    if (ids.length && ids.length !== ab.copii) {
+      k.push(h('p', { class: 'f-mic' }, `Pentru ${nrCopii(ids.length)} (acum plătiți pentru ${nrCopii(ab.copii)}): alegeți mai jos abonamentul nou. Abonamentul de acum se oprește singur când plata nouă trece, iar partea lui neconsumată rămâne credit în cont și se scade din plățile următoare. Nu plătiți de două ori.`));
+    }
+    schimbare.replaceChildren(...k);
+  }
   let continut;
-  if (pl.abonament) {
+  if (ab) {
+    const pana = ab.pana || p.premium_until;
     continut = [
-      h('div', { class: 'f-plan premium' }, h('b', {}, `⭐ Premium ${pl.abonament.plan === 'an' ? 'anual' : 'lunar'}`),
-        h('span', { class: 'f-mic' }, pl.abonament.anulat ? `Abonamentul e oprit. Premium rămâne activ până pe ${dataRo(p.premium_until)}.` : `Se reînnoiește automat${p.premium_until ? ` (următoarea plată în jur de ${dataRo(new Date(new Date(p.premium_until).getTime() - 864e5))})` : ''}.`),
-        pl.abonament.stare === 'past_due' ? h('span', { class: 'f-mic', style: { color: '#b45309' } }, '⚠️ Ultima plată nu a trecut. Verifică datele cardului.') : null),
+      h('div', { class: 'f-plan premium' }, h('b', {}, `⭐ Premium ${ab.plan === 'an' ? 'anual' : 'lunar'} pentru ${nrCopii(ab.copii)}`),
+        h('span', { class: 'f-mic' }, ab.anulat ? `Abonamentul e oprit. Premium rămâne activ până pe ${dataRo(pana)}.` : `Se reînnoiește automat${pana ? ` (următoarea plată în jur de ${dataRo(new Date(new Date(pana).getTime() - 864e5))})` : ''}.`),
+        ab.stare === 'past_due' ? h('span', { class: 'f-mic', style: { color: '#b45309' } }, '⚠️ Ultima plată nu a trecut. Verifică datele cardului.') : null),
+      ...alegeCopii,
+      schimbare,
       h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: gestioneaza }, '⚙️ Gestionează abonamentul')),
+      h('p', { class: 'f-mic' }, 'La „Gestionează abonamentul”: cardul, facturile și oprirea abonamentului.'),
+      ab.anulat ? null : h('details', { class: 'f-comparatie-ascuns' }, h('summary', {}, 'Alt număr de copii sau alt plan'), oferte),
+      regulaDispozitiv,
     ];
   } else if (p.premium && pl.bun_venit) {
     // 🎁 cele 7 zile de Premium de bun venit (primite singure, la crearea contului)
     const z = pl.bun_venit.zile;
     continut = [
       h('div', { class: 'f-plan premium' }, h('b', {}, `🎁 Premium gratuit: ${z === 1 ? 'ultima zi' : `încă ${z} zile`}`),
-        h('span', { class: 'f-mic' }, `Bun venit! Primele ${pl.zile_proba} zile copiii au tot ce are Premium, fără limită de timp, ca să vedeți ce primesc. Până pe ${dataRo(pl.bun_venit.pana)}. Fără card: la final nu se plătește nimic, contul trece singur pe planul gratuit (${min(EU.limita)} minute pe zi).`)),
+        h('span', { class: 'f-mic' }, `Bun venit! Primele ${pl.zile_proba} zile toți copiii din cont au tot ce are Premium, fără limită de timp, ca să vedeți ce primesc. Până pe ${dataRo(pl.bun_venit.pana)}. Fără card: la final nu se plătește nimic, contul trece singur pe planul gratuit (${min(EU.limita)} minute pe zi).`)),
       h('details', { class: 'f-comparatie-ascuns' }, h('summary', {}, 'Ce rămâne după, fără abonament?'), tabelPlanuri()),
+      ...alegeCopii,
       oferte,
+      regulaDispozitiv,
     ];
   } else if (p.premium) {
+    const gratuit = p.premium_until && p.premium_until > new Date().toISOString();
+    const pana = [p.premium_until, p.abonament_pana].filter(Boolean).sort().pop();
     continut = [
-      h('div', { class: 'f-plan premium' }, h('b', {}, '⭐ Premium'), h('span', { class: 'f-mic' }, `Activ până pe ${dataRo(p.premium_until)}. Ca să rămână după aceea, alegeți un abonament:`)),
+      h('div', { class: 'f-plan premium' }, h('b', {}, '⭐ Premium'), h('span', { class: 'f-mic' }, `${gratuit ? 'Activ pentru toți copiii din cont' : 'Activ pentru copiii plătiți'} până pe ${dataRo(pana)}. Ca să rămână după aceea, alegeți un abonament:`)),
       h('details', { class: 'f-comparatie-ascuns' }, h('summary', {}, 'Ce rămâne după, fără abonament?'), tabelPlanuri()),
+      ...alegeCopii,
       oferte,
+      regulaDispozitiv,
     ];
   } else {
     continut = [
@@ -2231,18 +2349,20 @@ function cardPlan() {
           e.target.disabled = true;
           try {
             const r = await api('/plan/proba', {});
-            zonaParinte(`🎉 Premium e pornit gratuit până pe ${dataRo(r.premium_until)}. Nu aveți nevoie de card.`);
+            zonaParinte(`🎉 Premium e pornit gratuit până pe ${dataRo(r.premium_until)}, pentru toți copiii din cont. Nu aveți nevoie de card.`);
           } catch (err) {
             e.target.disabled = false;
             greseala(err);
           }
         } }, `🎁 Încearcă ${pl.zile_proba} zile gratuit`), h('small', { class: 'f-mic f-centru', style: { width: '100%' } }, 'Fără card. Nu se plătește nimic la final.'))
         : null,
+      ...alegeCopii,
       oferte,
+      regulaDispozitiv,
     ];
   }
   if (!p.premium) carligPremium('card_plan'); // 📊 cardul văzut de o familie fără Premium
-  return card(h('h2', { id: 'f-planul' }, '⭐ Planul dumneavoastră'), mesaj, ...continut, pl.abonament || !pl.cod_centru ? null : formCodCentru(greseala)); // codul apare doar cât e pornit after-school-ul
+  return card(h('h2', { id: 'f-planul' }, '⭐ Planul dumneavoastră'), mesaj, ...continut, ab || !pl.cod_centru ? null : formCodCentru(greseala)); // codul apare doar cât e pornit after-school-ul
 }
 
 /** Cardul „Notificări pe telefon”: pornirea pe acest telefon, mesaje după lecții și mementoul zilnic al copiilor. */
@@ -7313,6 +7433,7 @@ function aplicaAccesibilitate(c) {
 }
 
 async function acasa(c, mesaj, deschideLectia = null, nivel = null) {
+  pazesteProfilul(c); // 📱 profilul copilului: pe un singur dispozitiv o dată
   // 🎈 ieșirea dintr-un joc deschis de pe tabla joacei libere: înapoi pe tablă (cu minutele rămase)
   if (jlSes?.copil === c.id && !mesaj && !deschideLectia) return joacaLiberaEcran(c);
   jlInchide();
@@ -7350,7 +7471,7 @@ async function acasa(c, mesaj, deschideLectia = null, nivel = null) {
     if (b) b.replaceChildren('📝', n ? h('b', { class: 'f-nr' }, n) : '');
   }).catch(() => {});
   // ⭐ = timp nelimitat azi (Premium sau, până la lansare, fără limită): la atingere, Kooli explică
-  const nelimitat = EU?.parinte?.premium ? 'Ai Premium: înveți și te joci cât vrei, fără limită de timp!' : 'Azi nu ai limită de timp: înveți și te joci cât vrei!';
+  const nelimitat = d.premium ? 'Ai Premium: înveți și te joci cât vrei, fără limită de timp!' : 'Azi nu ai limită de timp: înveți și te joci cât vrei!';
   const timp = d.ramas == null
     ? h('button', { class: 'f-pill premium', title: nelimitat, onclick: (e) => bulaInfo(e.currentTarget, `⭐ ${nelimitat}`) }, '⭐')
     : h('button', { class: `f-pill timp ${d.ramas < 180 ? 'putin' : ''}`, title: 'Timp rămas azi', onclick: (e) => bulaInfo(e.currentTarget, `⏱️ Mai ai azi ${min(d.ramas)} minute de învățat și de joacă.`) }, `⏱️ ${min(d.ramas)} min`);
@@ -7415,7 +7536,7 @@ function cardExerseaza(c, d) {
 /** Limita pe zi a copilului, în secunde (null = fără limită); serverul o trimite ca limita_sec (pusă de părinte sau a contului). */
 function limitaCopil(c, p = EU?.parinte) {
   if (c?.limita_sec !== undefined) return c.limita_sec;
-  return p?.premium ? null : EU?.limita ?? null;
+  return (c?.premium ?? p?.premium) ? null : EU?.limita ?? null;
 }
 /** O bulă blândă, sus pe ecran, fără voce (doar text și un sunet scurt). */
 function bulaTimp(text) {
@@ -7443,7 +7564,7 @@ function avertismentTimp(c, ramas) {
  * Copilul nu alege nimic singur: butonul deschide zona părinților (cu PIN), la cardul planului.
  */
 function ferestraPremium(c) {
-  if (!c?.id || c.setari?.limita_min != null || EU?.parinte?.premium || document.querySelector('.f-descoperire')) return;
+  if (!c?.id || c.setari?.limita_min != null || (c.premium ?? EU?.parinte?.premium) || document.querySelector('.f-descoperire')) return;
   const cheie = `je:premium-gata:${c.id}`;
   const azi = new Date().toLocaleDateString('en-CA');
   try {

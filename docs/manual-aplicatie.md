@@ -116,7 +116,7 @@ aplicația.”
    - Contul de familie și primul copil; PIN-ul părintelui
    - Timpul pe zi și ora de culcare
    - Setările copilului (jocul în direct cu prietenii, 🎤 Repetarea la microfon)
-   - Premium; duelul live părinte–copil; prietenii copilului
+   - Premium (pe copil, cu reducerile pentru frați după promoție; un profil de copil pe un singur dispozitiv o dată); duelul live părinte–copil; prietenii copilului
    - „🧭 Harta mea”, „📊 Săptămâna”, bănuții, promisiunea, legarea de școală, mesajele
    - 🏙️ Orașul sKOOLplay și casele personajelor de pe Strada personajelor (`familie-oras`, v129)
    - Acasă 3–6 ani: ecranul celor mici (`familie-mici`), 🎪 Joacă (`familie-mici-joaca`), ▶ drumul zilei (`familie-mici-drum`, v139), 📚 Împreună (`familie-mici-impreuna`),
@@ -240,6 +240,19 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 ## Ce e nou
 
 ### Următoarea versiune (în lucru, încă nepublicată)
+
+- ⭐ **Premium pe copil** (decizia lui Flavian, 30.12.2026), acasă: în **⭐ Planul dumneavoastră** părintele bifează copiii pentru care
+  plătește; lângă fiecare apare prețul lui și dedesubt totalul, lunar și anual. Cât ține oferta de lansare (`PROMOTIE`, implicit
+  pornită): 4,99 lei pe lună / 49 lei pe an pentru fiecare copil, fără reduceri (2 copii 9,98 lei, 3 copii 14,97 lei, 4 copii
+  19,96 lei pe lună). După promoție (`PROMOTIE=nu`): prețul standard pe copil, cu −25% la al doilea copil și −40% de la al treilea.
+  Abonamentul acoperă doar copiii plătiți; cele 7 zile gratuite, codul after-school-ului și zilele date de noi sunt pentru toți
+  copiii din cont. „✓ Salvează copiii aleși” schimbă copilul fără plată (un loc liber oricând, o înlocuire la 30 de zile); „Alt
+  număr de copii sau alt plan” pornește o plată nouă, iar abonamentul vechi se oprește singur (partea neconsumată rămâne credit).
+  La /mici, cardul Premium din setări spune că Premium se alege pe copil. Articol: familie-premium.
+- 📱 **Un profil de copil, un dispozitiv o dată** (acasă, /familie și /mici): dispozitivul care deschide profilul îl ia; pe cel vechi
+  apare „Profilul lui … s-a deschis pe alt dispozitiv.” cu „▶ Continuă aici” (îl ia înapoi oricând). Doi frați pe aceeași tabletă
+  sunt doi copii. Puls la 30 de secunde (`POST /api/familie/copii/:id/dispozitiv`, `public/js/un-dispozitiv.mjs`); fără puls
+  2 minute, profilul e liber. Zona părintelui, școala și conturile demo nu au regula. Articol: familie-premium.
 
 - 👨 **Geo citește toate poveștile** (decizia lui Flavian, 30.12.2026: „La toate poveștile, Geo să fie cititorul”), în toate produsele:
   - **Acasă (6–10 ani)**: cărțile cu întrebări, poveștile adevărate și cele de noapte bună le citește Geo (vocea B din

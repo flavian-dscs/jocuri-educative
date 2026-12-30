@@ -48,14 +48,39 @@ function orgFamilii() {
   return Number(run("INSERT INTO organizations (name, type, notes) VALUES ('Familii (aplicația pentru acasă)', 'familie', 'Creată automat: copiii adăugați de părinți în aplicație.')").lastInsertRowid);
 }
 
+/**
+ * ⭐ Premium pe copil (hotărârea lui Flavian, 30.12.2026). Două feluri de zile de Premium:
+ *  - zilele gratuite ale contului (`parents.premium_until`): cele 7 zile de bun venit / încercarea, codul unui
+ *    after-school, zilele date de noi din platformă. Ele acoperă TOȚI copiii din contul acela;
+ *  - abonamentul plătit (`parents.abonament_pana`): acoperă DOAR copiii aleși și plătiți (`premium_copii`).
+ * Un copil are Premium dacă oricare părinte legat de el îi dă Premium într-unul din aceste două feluri.
+ */
 function premium(parentIds) {
   const ids = [].concat(parentIds);
   if (!ids.length) return false;
   const now = new Date().toISOString();
-  return !!one(`SELECT 1 AS x FROM parents WHERE id IN (${ids.map(() => '?').join(',')}) AND premium_until > ?`, ...ids, now);
+  return !!one(`SELECT 1 AS x FROM parents WHERE id IN (${ids.map(() => '?').join(',')}) AND (premium_until > ? OR abonament_pana > ?)`, ...ids, now, now);
 }
 const parintii = (studentId) => all('SELECT parent_id FROM family_children WHERE student_id = ?', studentId).map((r) => r.parent_id);
-const premiumCopil = (studentId) => premium(parintii(studentId));
+/** Până când are copilul Premium (ISO), sau null. */
+function premiumPanaCopil(studentId) {
+  const r = all(
+    `SELECT p.premium_until, p.abonament_pana, (pc.student_id IS NOT NULL) AS acoperit
+     FROM family_children f JOIN parents p ON p.id = f.parent_id
+     LEFT JOIN premium_copii pc ON pc.parent_id = p.id AND pc.student_id = f.student_id
+     WHERE f.student_id = ?`,
+    studentId,
+  );
+  let pana = null;
+  for (const x of r) {
+    for (const d of [x.premium_until, x.acoperit ? x.abonament_pana : null]) if (d && (!pana || d > pana)) pana = d;
+  }
+  return pana;
+}
+const premiumCopil = (studentId) => {
+  const pana = premiumPanaCopil(studentId);
+  return !!pana && pana > new Date().toISOString();
+};
 
 function clasaCopilului(s) {
   return s.class_id ? one('SELECT * FROM classes WHERE id = ? AND active = 1', s.class_id) : null;
@@ -96,8 +121,7 @@ function ramas(studentId, prem) {
  * Așa, dacă părintele nu mai plătește, contul trece la 15 minute pe zi și când copilul e fără internet.
  */
 function limiteOffline(studentId) {
-  const ids = parintii(studentId);
-  const pana = ids.length ? one(`SELECT MAX(premium_until) AS p FROM parents WHERE id IN (${ids.map(() => '?').join(',')})`, ...ids)?.p || null : null;
+  const pana = premiumPanaCopil(studentId);
   return { zi: ziRo(), limita: limitaSec(studentId), fara_premium: limitaSec(studentId, false), premium_pana: pana };
 }
 
@@ -424,6 +448,9 @@ function unesteCopii(din, spre) {
     require('./comunitate').muta(din.id, spre.id);
     run('UPDATE OR IGNORE family_children SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     run('DELETE FROM family_children WHERE student_id = ?', din.id);
+    run('UPDATE OR IGNORE premium_copii SET student_id = ? WHERE student_id = ?', spre.id, din.id); // ⭐ copilul plătit rămâne plătit
+    run('DELETE FROM premium_copii WHERE student_id = ?', din.id);
+    run('DELETE FROM dispozitiv_copil WHERE student_id = ?', din.id);
     run('UPDATE students SET active = 0, xp = 0, coins = 0 WHERE id = ?', din.id);
   });
 }
@@ -514,4 +541,4 @@ function deschideFisa(s, fisaId) {
 // Atelierul de pictură: cel mult atâția bănuți pe zi; o pictură făcută în mai puțin de min_sec nu primește bănuți
 const ATELIER = { max_zi: 15, min_sec: 25 };
 
-module.exports = { PERIOADA_DE_TEST, probaLaInscriere, ATELIER, FISA, TINTA_ZILE, ziActiva, zileActive, zileSaptamana, saptamaniReusite, tintaSaptamana, gratuit, fisaDupaLectie, fise, deschideFisa, luniDin, plusZile, MATERII, LIMITA_SEC, INTREBARI, PRAG_LECTIE, SARI, ziRo, ziRoDin, orgFamilii, premium, premiumCopil, clasaCopilului, gradeOf, timpAzi, adaugaTimp, ramas, limitaSec, limiteOffline, drumCopil, gasesteLectia, verificaScrise, rasplata, ANIMATA, NIVEL_ANIMATA, rasplataAnimata, nivelAnimata, niveluriAnimate, unesteCopii, copilNou };
+module.exports = { PERIOADA_DE_TEST, probaLaInscriere, ATELIER, FISA, TINTA_ZILE, ziActiva, zileActive, zileSaptamana, saptamaniReusite, tintaSaptamana, gratuit, fisaDupaLectie, fise, deschideFisa, luniDin, plusZile, MATERII, LIMITA_SEC, INTREBARI, PRAG_LECTIE, SARI, ziRo, ziRoDin, orgFamilii, premium, premiumCopil, premiumPanaCopil, clasaCopilului, gradeOf, timpAzi, adaugaTimp, ramas, limitaSec, limiteOffline, drumCopil, gasesteLectia, verificaScrise, rasplata, ANIMATA, NIVEL_ANIMATA, rasplataAnimata, nivelAnimata, niveluriAnimate, unesteCopii, copilNou };

@@ -27,6 +27,7 @@ import { spune, opreste, vorbitor, ton } from './voce.js';
 import { joc } from './jocuri.js';
 import { tineApasat } from './noapte.js';
 import { stat, carligPremium } from '../stat.js';
+import { pazaProfil } from '../un-dispozitiv.mjs';
 
 const app = document.getElementById('app');
 let EU = null;
@@ -70,7 +71,21 @@ async function porneste() {
   // pentru …” sau în primele minute după intrare, copilul ajungea la setări și la abonamente fără PIN)
   if (EU.zona) { await api('/pin/inchide', {}).catch(() => {}); EU.zona = false; }
   setInterval(puls, 20000);
+  pazesteProfilul();
   acasa(true);
+}
+
+// 📱 un profil de copil pe un singur dispozitiv o dată (../un-dispozitiv.mjs): cine deschide profilul îl ia; aici, dacă
+// s-a deschis pe alt dispozitiv, apare un mesaj liniștit cu un buton care îl ia înapoi (nimeni nu rămâne blocat)
+const paza = pazaProfil(api);
+const pazesteProfilul = () => paza.porneste(COPIL.id, { laPreluat: profilPreluat });
+function profilPreluat(prenume) {
+  inActivitate = false;
+  pagina(h('div', { class: 'm-card' },
+    h('div', { class: 'm-mare' }, '📱'),
+    h('p', {}, `Profilul lui ${prenume || COPIL.first_name} s-a deschis pe alt dispozitiv.`),
+    h('button', { class: 'm-btn mare', type: 'button', onclick: () => (pazesteProfilul(), acasa()) }, '▶ Continuă aici'),
+    h('button', { class: 'm-link', type: 'button', onclick: () => laFamilie() }, '← Alt profil')));
 }
 
 function pagina(...copii) {
@@ -598,12 +613,13 @@ async function setariParinte(mesaj = null) {
       alegere([null, ...culcare.culcare_opt], culcare.alese.culcare ?? null, (v) => salveazaOra({ culcare: v }), (v) => (v ? `de la ${ora(v)}` : 'Oprită')),
       culcare.alese.culcare ? h('div', {}, h('p', {}, 'Se redeschide dimineața la:'),
         alegere(culcare.trezire_opt, culcare.alese.trezire, (v) => salveazaOra({ trezire: v }), ora)) : null) : null,
-    s.premium ? h('section', { class: 'm-set premium' }, h('h2', {}, '⭐ Premium este activ'), h('p', {}, 'Mulțumim! Aveți până la 20 de minute pe zi și povestea de noapte în fiecare seară.'))
+    s.premium ? h('section', { class: 'm-set premium' }, h('h2', {}, `⭐ Premium este activ pentru ${nume}`), h('p', {}, 'Mulțumim! Aveți până la 20 de minute pe zi și povestea de noapte în fiecare seară.'))
       : h('section', { class: 'm-set premium' },
         h('h2', {}, '⭐ Ce aduce Premium pentru cei mici'),
         h('ul', {},
           h('li', {}, '20 de minute pe zi (în loc de 15)'),
           h('li', {}, 'o poveste de noapte în fiecare seară (în loc de una pe săptămână)'),),
+        h('p', { class: 'm-mic' }, `Premium se alege pe copil, în zona părintelui, la „⭐ Planul dumneavoastră”: bifați copiii pentru care îl vreți (și pe ${nume}).`),
         h('p', { class: 'm-mic' }, 'Copilul nu vede niciodată oferte: doar dumneavoastră, aici.'),
         h('button', { class: 'm-btn', type: 'button', onclick: () => (carligPremium('mici_setari', 'apasat'), laFamilie('?zona=1')) }, '⭐ Vedeți abonamentele')),
   ));
