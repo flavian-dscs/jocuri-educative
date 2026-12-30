@@ -19,7 +19,12 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   italiană, germană. „Le vreau traduse orice.” Fără credite de voce pentru limbi deocamdată. În lucru: traducătorul interfeței
   (agent, ramura `limbi`), apoi traducerea pe loturi; faza 2: conținutul (lecții, întrebări, povești, manualul).
   Flavian (30.12): „toată traducerea platformelor în limbile astea”: toate produsele (școală, grădiniță, after-school, familie,
-  3–6), interfața și conținutul aplicației; nu traducerea automată a textelor scrise de oameni.
+  3–6), interfața și conținutul aplicației.
+- [ ] Hotărât de Flavian (30.12): **da, și traducerea automată a textelor scrise de oameni** (anunțuri, raportul de seară,
+  raportul zilei, mesaje) în limba familiei, cu „tradus automat” și „vezi originalul”; traducerea se face o singură dată pe
+  text și limbă și se păstrează. De făcut după ce intră baza de limbi (ramura `limbi`: limba contului).
+- [ ] Hotărât de Flavian (30.12): **conținutul începe cu maghiara, pentru școlile cu predare în maghiară** (aceeași programă):
+  lecțiile, întrebările din jocuri, poveștile; școala alege limba de predare. După interfață, pe loturi, de la CP în sus.
 - [ ] Tutorial la fiecare joc: ce ai de făcut, cum te miști, ce înveți, de ce; ținta curentă în orașul din cuburi; mesajul audio
   al lui Kooli după ce vin creditele de voce (în lucru, ramura `tutoriale`).
 - [ ] 🎈 Joacă liberă controlată de părinte, după lecțiile de azi (în lucru, ramura `joaca-libera`).
