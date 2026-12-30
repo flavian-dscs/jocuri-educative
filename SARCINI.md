@@ -2018,7 +2018,8 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
   Un copil legat de școală poate fi adăugat de oricine are linkul lui de părinte și primește Premium dacă oricare părinte al lui plătește.
   Nu există limită de dispozitive: același cont se poate folosi în mai multe case în același timp.
   Propunere: plata pe copil (primul copil prețul întreg, al doilea cu reducere, al treilea și următorii cu reducere mai mare),
-  părintele alege copiii Premium; un profil de copil activ pe un singur dispozitiv o dată. Aștept procentele de reducere.
+  părintele alege copiii Premium; un profil de copil activ pe un singur dispozitiv o dată.
+  **Decizie Flavian (30.12): al doilea copil −25%, al treilea și următorii −40%.** În lucru.
 - [ ] Editarea numelui copilului din zona părintelui (eroare raportată) + ziua de naștere opțională (zi și lună, fără an) cu o mică
   sărbătoare + întrebarea anuală „A trecut în clasa următoare?”. În lucru (30.12).
-- [ ] „La povești peste tot, lui Kooli vocea lui Geo”: de lămurit dacă povestitorul tuturor poveștilor devine Geo sau doar replicile lui Kooli din povești.
+- [ ] „La povești peste tot, lui Kooli vocea lui Geo”. **Decizie Flavian (30.12): Geo e cititorul tuturor poveștilor** (acasă, 3–6 ani, școală). În lucru.
