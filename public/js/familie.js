@@ -104,6 +104,8 @@ async function api(url, body, method) {
   return d;
 }
 const eroare = (m) => h('div', { class: 'f-eroare' }, m);
+// 🌐 limba aplicației: aleasă de părinte (pe ecranul de intrare sau în zona lui) și ținută în cont; copiii o au pe
+// dispozitivele familiei. Selectorul și potrivirea cu contul: window.Limba (js/limba/start.js).
 
 // =================================================================== aplicația pe telefon
 // instalarea: Android/Chrome ne dă un eveniment; pe iPhone se adaugă din meniul Share
@@ -219,6 +221,7 @@ async function porneste() {
   const resetare = new URLSearchParams(location.search).get('resetare');
   if (resetare) return parolaNoua(resetare);
   if (!EU.parinte) return intrare();
+  window.Limba?.cont(EU.parinte.limba, 'familie');
   ascultaFamilia(); // ⚔️ invitațiile la duelul live părinte–copil, pe orice ecran
   const plata = new URLSearchParams(location.search).get('plata');
   if (plata) {
@@ -310,6 +313,7 @@ function intrare(tab = 'nou') {
   pagina(
     card(
       h('div', { class: 'f-erou' }, h('div', { class: 'logo' }, h('img', { class: 'f-sigla', src: '/img/logo/skoolplay.webp', alt: 'sKOOLplay' }), h('small', { class: 'f-by' }, 'by sKOOLvers')), h('h1', {}, 'Învățăm acasă, prin joacă'), h('p', { class: 'f-sub' }, 'Lecțiile din programă, de la clasa pregătitoare până în clasa a IV-a, pas cu pas. Copilul înaintează pe o hartă, iar dumneavoastră vedeți tot ce învață.')),
+      window.Limba?.loc('f-limba'),
       h('div', { class: 'f-tab', style: { marginTop: '14px' } },
         h('button', { type: 'button', class: nou ? 'ales' : '', onclick: () => intrare('nou') }, 'Cont nou'),
         h('button', { type: 'button', class: nou ? '' : 'ales', onclick: () => intrare('cont') }, 'Am deja cont')),
@@ -821,6 +825,7 @@ async function zonaParinte(mesajSus) {
     cardTelefon,
     cardEmail,
     cardPin,
+    card(h('h2', {}, '🌐 Limba aplicației'), h('p', { class: 'f-mic' }, 'Meniurile, butoanele și mesajele apar în limba aleasă, și pentru copii, pe dispozitivele familiei. Lecțiile, poveștile și vocea lui Kooli rămân deocamdată în limba română.'), window.Limba?.loc('f-limba', 'familie')),
     card(h('h2', {}, '⚙️ Contul'), h('p', { class: 'f-mic' }, p.name ? `${p.name} · ` : '', p.email), h('button', { class: 'f-btn alb', onclick: iesi }, 'Ieși din cont'),
       h('p', { class: 'f-mic' }, h('a', { href: '/siguranta', target: '_blank' }, '🛡️ Cum îl protejăm'), ' · ', h('a', { href: '/confidentialitate', target: '_blank' }, 'Confidențialitate'), ' · ', h('a', { href: '/termeni', target: '_blank' }, 'Termeni'), ' · ', h('button', { class: 'f-link', onclick: stergeContul }, 'Șterge contul'))),
   );
@@ -1642,7 +1647,7 @@ function bule(mesaje, { numeEu, numeEl, onRaport, parinte = false }) {
     if (z !== zi) out.push(h('div', { class: 'f-chat-zi' }, (zi = z)));
     out.push(h('div', { class: `f-bula ${m.al_meu ? 'eu' : 'el'} ${m.blocat ? 'blocat' : ''}` },
       parinte ? h('small', { class: 'cine' }, m.al_meu ? numeEu : numeEl) : null,
-      h('span', { class: 't' }, m.text),
+      h('span', { class: 't', 'data-fara-traducere': '' }, m.text),
       h('small', { class: 'cand' }, oraMesaj(m.cand),
         m.blocat ? (parinte ? ` · 🚫 oprit de filtru (${m.motiv})` : ' · 🚫 nu a fost trimis') : '',
         m.raportat ? ' · 🚩 raportat' : ''),

@@ -310,6 +310,7 @@ async function loadMe() {
   state.orgId = state.orgs.some((o) => o.id === saved) ? saved : state.orgs[0]?.id ?? null;
   pastreazaSarbatori(state.orgs.find((o) => o.id === state.orgId));
   preincarcaCatalog();
+  if (me.user) window.Limba?.cont(me.user.limba, 'cont'); // 🌐 limba din cont (js/limba/start.js)
 }
 // Catalogul lecțiilor (~250 KB comprimat) îl cer raportul, fișa elevului, întrebările, ședința, temele: îl aducem în fundal,
 // după prima pagină, când browserul e liber, ca prima dintre aceste pagini să nu-l mai aștepte (pe internet lent: câteva secunde câștigate).
@@ -645,6 +646,7 @@ function layout(main, path, routeOrgId) {
             'select',
             {
               class: 'org-switch',
+              'data-fara-traducere': '',
               onchange: (e) => {
                 setOrg(Number(e.target.value));
                 navigate(homePath());
@@ -657,7 +659,7 @@ function layout(main, path, routeOrgId) {
       h(
         'nav',
         { class: 'nav-section' },
-        h('div', { class: 'nav-title' }, org ? org.name : 'Școala'),
+        h('div', { class: 'nav-title', 'data-fara-traducere': org ? '' : null }, org ? org.name : 'Școala'),
         switcher,
         ...(personal
           ? [
@@ -717,8 +719,9 @@ function layout(main, path, routeOrgId) {
     h(
       'div',
       { class: 'sidebar-footer' },
-      h('div', { class: 'me' }, h('div', { class: 'me-name' }, u.name), h('div', { class: 'me-role' }, u.is_superadmin ? ROLE_LABEL.superadmin : gr && org.role === 'profesor' ? 'Educatoare' : ROLE_LABEL[org?.role] || '')),
+      h('div', { class: 'me' }, h('div', { class: 'me-name', 'data-fara-traducere': '' }, u.name), h('div', { class: 'me-role' }, u.is_superadmin ? ROLE_LABEL.superadmin : gr && org.role === 'profesor' ? 'Educatoare' : ROLE_LABEL[org?.role] || '')),
       butonSunete(),
+      window.Limba?.loc('sidebar-limba', 'cont'),
       u.is_superadmin || grMeniu || ROLURI_PERSONAL.includes(org?.role) ? null : navLink('/invita', '🤝', 'Invită un coleg'),
       u.is_superadmin || grMeniu || ROLURI_PERSONAL.includes(org?.role) ? null : navLink('/adeverinta', '🎖️', 'Adeverință portofoliu'),
       grMeniu
@@ -1060,6 +1063,7 @@ function loginPage() {
       'div',
       { class: 'card auth-card' },
       h('div', { class: 'logo' }, sigla()),
+      window.Limba?.loc('auth-limba'),
       form,
       h('p', { style: { marginTop: '14px', textAlign: 'center' } }, h('a', { href: '#', class: 'link-deget', onclick: (e) => (e.preventDefault(), root.replaceChildren(amUitatPage())) }, 'Am uitat parola')),
       // Conturile de aici sunt ale școlilor (create de director/administrator); părinții își fac singuri cont în aplicația pentru acasă.
@@ -1243,6 +1247,9 @@ function profilePage() {
       card('Date personale', form),
       card('Schimbă parola', passwordForm()),
     ),
+    card('🌐 Limba aplicației', [
+      h('p', { class: 'muted small' }, 'Meniurile, butoanele și mesajele apar în limba aleasă. Lecțiile și jocurile rămân deocamdată în limba română.'),
+      window.Limba?.loc('profil-limba', 'cont')]),
     u.is_superadmin || !state.orgs?.some((o) => ['profesor', 'director'].includes(o.role)) ? null : card('📴 Tabla fără internet', cardFaraInternet()),
     state.orgs.length
       ? card(

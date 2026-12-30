@@ -47,6 +47,7 @@ function publicUser(u) {
     last_login_at: u.last_login_at,
     created_at: u.created_at,
     acord: !!u.acord_la,
+    limba: u.limba || null, // 🌐 limba aplicației (null: cea a dispozitivului)
   };
 }
 
@@ -99,6 +100,14 @@ router.put('/profile', (req, res) => {
   if (phone && !/^[+0-9 ()./-]{6,30}$/.test(phone)) throw new HttpError(400, 'Numărul de telefon poate avea doar cifre, spații și semnele + ( ) . / -.');
   run('UPDATE users SET name = ?, phone = ? WHERE id = ?', name, phone, req.user.id);
   res.json({ user: publicUser({ ...req.user, name, phone }) });
+});
+
+// 🌐 limba aplicației, ținută în cont (o găsește pe orice dispozitiv)
+router.put('/limba', (req, res) => {
+  if (!req.user) throw new HttpError(401, 'Trebuie să vă autentificați.');
+  const limba = require('../limbi').limbaValida(req.body?.limba);
+  run('UPDATE users SET limba = ? WHERE id = ?', limba, req.user.id);
+  res.json({ ok: true, limba });
 });
 
 // ---------- Am uitat parola (link pe email) ----------

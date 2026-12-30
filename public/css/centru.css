@@ -225,6 +225,7 @@ details.g-card[open] > summary { margin-bottom: 8px; }
 .g-nav-grup-copii .g-nav-link { padding-top: 6px; padding-bottom: 6px; font-weight: 600; }
 .g-sidebar-footer { margin-top: auto; border-top: 1px solid rgb(255 255 255 / 14%); padding-top: 12px; display: flex; flex-direction: column; gap: 2px; }
 .g-me { padding: 4px 10px 8px; }
+.g-limba { padding: 0 0 8px; }
 .g-me-nume { color: #fff; font-weight: 800; }
 .g-me-rol { font-size: .8rem; color: #c4b5fd; }
 .g-coloana { min-width: 0; }

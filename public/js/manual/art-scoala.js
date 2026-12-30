@@ -62,6 +62,23 @@ export default [
     ],
   },
   {
+    id: 'scoala-limba',
+    titlu: 'Cum schimb limba aplicației?',
+    roluri: ['director', 'profesor', 'secretariat', 'contabilitate', 'proiect'],
+    pagini: ['/profil'],
+    cuvinte: 'limba limbi engleza franceza maghiara romana english francais magyar traducere tradus language nyelv langue schimb limba',
+    pasi: [
+      'În meniul din stânga, jos, apăsați **Contul meu**.',
+      'La **🌐 Limba aplicației**, alegeți limba: Română, English, Français sau Magyar.',
+      'Pagina se reîncarcă singură în limba aleasă. Limba se ține minte în cont: o găsiți la fel pe orice calculator sau telefon pe care intrați.',
+    ],
+    note: [
+      'Limba se alege și din meniul din stânga (🌐, sub butonul de sunete) și chiar înainte de intrarea în cont, pe pagina de autentificare (deasupra câmpului Email).',
+      'Deocamdată se traduc meniurile, butoanele și mesajele. Lecțiile animate, întrebările din jocuri, poveștile, acest manual și vocea lui Kooli rămân în limba română.',
+      'Numele elevilor și ale claselor și mesajele scrise de oameni (anunțuri, mesaje către părinți) nu se traduc.',
+    ],
+  },
+  {
     id: 'scoala-meniu',
     titlu: 'Ce găsesc în meniu?',
     roluri: ['director', 'profesor'],
