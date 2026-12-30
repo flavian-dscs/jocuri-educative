@@ -15,6 +15,13 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
 ## 🌐 Limbi, jocuri, reclame (Flavian, 30.12.2026)
+- [ ] **🧪 Experimentele lui Labo** (cerut de Flavian, 30.12): secțiune nouă în toate produsele (acasă 3–6 și 6–10,
+  grădiniță, after-school, școală). Labo îi spune copilului ce să pună, copilul face experimentul digital, cu animație,
+  întâi ghicește ce se va întâmpla, apoi află de ce. Plus fișe „Facem împreună acasă” pentru părinte. Numai lucruri din casă,
+  pe vârste (3–4, 4–5, 5–6, CP–IV), legate de programă.
+  Decizie de siguranță: electroliza (apă cu sare și baterie) rămâne **doar digitală** (clasele III–IV); acasă ar degaja clor
+  și cere baterii și fire. Fără foc, fără curent din priză, fără produse de curățenie; la 3–6 ani fără sticlă, cu atenție la
+  piesele mici. Labo vorbește deocamdată în baloane (fără credite de voce); replicile se strâng pentru înregistrare.
 - [ ] Platforma în mai multe limbi: faza 1 **română, engleză, franceză, maghiară** (maghiara foarte importantă); apoi spaniolă,
   italiană, germană. „Le vreau traduse orice.” Fără credite de voce pentru limbi deocamdată. În lucru: traducătorul interfeței
   (agent, ramura `limbi`), apoi traducerea pe loturi; faza 2: conținutul (lecții, întrebări, povești, manualul).
