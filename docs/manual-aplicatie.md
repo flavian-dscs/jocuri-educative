@@ -239,6 +239,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v144 (publicată pe 30.12.2026): Ținutul Meșterilor, pentru testare
+
+- 🏝️ **Ținutul Meșterilor** (6–11 ani, deocamdată doar pentru testare, cu conturile demo): primul joc mare sKOOLplay, pe motorul nostru „Scânteia”. Pe insula Câmpia, copilul îi ajută pe Ursi, Labo, Frunzi și Globi: construiește un pod măsurând pârâul, o moară de apă după un experiment, o grădină cu gard și flori în oglindă și aprinde farul cu un circuit. Ținta e mereu pe ecran, cu săgeată și **🧭 Ce fac acum?**; premiile (bănuți, cel mult 10 pe zi, și chei de lume) le dă doar serverul. Comutatorul `TINUTUL` (Render) sau „🧸 Produsele noi” din Panoul platformei; implicit oprit pentru familii, deschis pentru conturile demo. Detalii: `docs/motor-scanteia.md`.
+   - Planul (secțiunea Familia): familie-tinutul — 🏝️ Ținutul Meșterilor: fișa de început, ținta, 🧭, Atelierul, ✨ Pune pe fantomă, ← Ieși; deschis treptat (comutatorul `tinutul`, v144).
+
 ### v143 (publicată pe 30.12.2026): Desene cu Kooli (Teatrul lui Kooli), pentru testare
 
 - 📺 **Desene cu Kooli** (deocamdată doar pentru testare, cu conturile demo): primele două desene animate ale serialului, „Norul care bombănea” (3–6 ani) și „Mărțișorul pierdut” (6–8 ani), desenate chiar în aplicație. Doar personajul care vorbește își mișcă gura; copilul răspunde la întrebarea lui Kooli atingând ecranul; la final, o joacă fără ecran și **Pentru părinte: întrebări la masă**. Până vin vocile, replicile apar scrise. Comutatorul `DESENE` (Render) sau „🧸 Produsele noi” din Panoul platformei; implicit oprit pentru familii, deschis pentru conturile demo. Detalii: `docs/teatru.md`.

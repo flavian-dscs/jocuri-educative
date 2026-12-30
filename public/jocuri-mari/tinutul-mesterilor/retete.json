@@ -1,0 +1,55 @@
+[
+ {
+  "id": "scanduri",
+  "icon": "🟧",
+  "titlu": "Scânduri",
+  "din": {
+   "trunchi": 1
+  },
+  "da": {
+   "scanduri": 4
+  },
+  "stii": "Dintr-un trunchi tai 4 scânduri."
+ },
+ {
+  "id": "gard",
+  "icon": "🪵",
+  "titlu": "Gard",
+  "din": {
+   "scanduri": 2
+  },
+  "da": {
+   "gard": 4
+  },
+  "stii": "Din 2 scânduri faci 4 bucăți de gard."
+ },
+ {
+  "id": "roata",
+  "icon": "☸️",
+  "titlu": "Roată cu palete",
+  "din": {
+   "scanduri": 4,
+   "piatra": 1
+  },
+  "da": {
+   "roata": 1
+  },
+  "afla": "energia-apei",
+  "stii": "Paletele prind apa care curge; apa le împinge și roata se învârte.",
+  "nu_stii": "Fă întâi experimentul cu Labo, ca să afli cum învârte apa roata."
+ },
+ {
+  "id": "sarma",
+  "icon": "〰️",
+  "titlu": "Sârmă de cupru",
+  "din": {
+   "cupru": 1
+  },
+  "da": {
+   "sarma": 4
+  },
+  "afla": "curentul",
+  "stii": "Cuprul lasă curentul să treacă: e un conductor.",
+  "nu_stii": "Vorbește întâi cu Kooli despre Scânteie, lângă far."
+ }
+]

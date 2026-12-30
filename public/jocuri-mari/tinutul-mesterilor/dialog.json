@@ -1,0 +1,265 @@
+{
+ "d-kooli-salut": {
+  "noduri": [
+   {
+    "cine": "kooli",
+    "emotie": "salut",
+    "text": "Bun venit în Ținutul Meșterilor! Eu sunt Kooli și sunt mereu lângă tine.",
+    "audio": "auto"
+   },
+   {
+    "cine": "kooli",
+    "emotie": "fericit",
+    "text": "Aici ești meșter: ajuți locuitorii, afli cum merg lucrurile și construiești.",
+    "audio": "auto"
+   },
+   {
+    "cine": "kooli",
+    "emotie": "curios",
+    "text": "Sus scrie mereu ce ai de făcut, iar săgeata îți arată unde să mergi. Dacă te încurci, apasă „Ce fac acum?”.",
+    "audio": "auto"
+   },
+   {
+    "alegeri": [
+     {
+      "text": "Hai să începem!",
+      "spre": "sfarsit"
+     }
+    ]
+   }
+  ]
+ },
+ "d-ursi-pod": {
+  "noduri": [
+   {
+    "cine": "ursi",
+    "emotie": "trist",
+    "text": "Ce bine că ai venit! Grâul meu a rămas dincolo de pârâu.",
+    "audio": "auto"
+   },
+   {
+    "cine": "ursi",
+    "emotie": "ganditor",
+    "text": "Fără pod nu pot ajunge la el. Mă ajuți să facem un pod?",
+    "audio": "auto"
+   },
+   {
+    "cine": "kooli",
+    "emotie": "fericit",
+    "text": "Sigur! Întâi măsurăm pârâul, ca să știm cât de lung trebuie să fie podul.",
+    "audio": "auto"
+   },
+   {
+    "alegeri": [
+     {
+      "text": "Da, te ajut!",
+      "spre": "sfarsit"
+     },
+     {
+      "text": "Ce trebuie să fac?",
+      "spre": "cum"
+     }
+    ]
+   },
+   {
+    "id": "cum",
+    "cine": "kooli",
+    "emotie": "ganditor",
+    "text": "Mergem la pârâu și numărăm cuburile de apă. Apoi strângem lemn din pădure și facem scânduri.",
+    "audio": "auto"
+   }
+  ]
+ },
+ "d-ursi-pod-gata": {
+  "noduri": [
+   {
+    "cine": "ursi",
+    "emotie": "fericit",
+    "text": "Ce pod frumos! Acum pot ajunge la grâu.",
+    "audio": "auto"
+   },
+   {
+    "cine": "ursi",
+    "emotie": "ganditor",
+    "text": "Dar mi s-a terminat făina, iar fără moară nu am cum să o fac.",
+    "audio": "auto"
+   },
+   {
+    "cine": "kooli",
+    "emotie": "curios",
+    "text": "Labo știe cum poate apa să învârtă o roată. Hai la el, pe malul pârâului!",
+    "audio": "auto"
+   }
+  ]
+ },
+ "d-labo-roata": {
+  "noduri": [
+   {
+    "cine": "labo",
+    "emotie": "salut",
+    "text": "Salut, meștere! Vrei să afli cum lucrează apa?",
+    "audio": "auto"
+   },
+   {
+    "cine": "labo",
+    "emotie": "curios",
+    "text": "Facem un experiment: turnăm apă peste o roată cu palete și vedem ce se întâmplă.",
+    "audio": "auto"
+   },
+   {
+    "alegeri": [
+     {
+      "text": "Da, hai!",
+      "spre": "sfarsit"
+     }
+    ]
+   }
+  ]
+ },
+ "d-labo-moara": {
+  "noduri": [
+   {
+    "cine": "labo",
+    "emotie": "bravo",
+    "text": "Ai văzut? Apa care curge împinge paletele și învârte roata.",
+    "audio": "auto"
+   },
+   {
+    "cine": "labo",
+    "emotie": "fericit",
+    "text": "Acum fă o roată cu palete și o casă pentru moară, aici, pe mal. Roata trebuie să atingă apa.",
+    "audio": "auto"
+   }
+  ]
+ },
+ "d-ursi-faina": {
+  "noduri": [
+   {
+    "cine": "ursi",
+    "emotie": "fericit",
+    "text": "Făină! Mulțumesc! Fac un cozonac pentru tot satul.",
+    "audio": "auto"
+   },
+   {
+    "cine": "kooli",
+    "emotie": "bravo",
+    "text": "Apa a învârtit roata, iar roata a măcinat grâul. Ai folosit energia apei!",
+    "audio": "auto"
+   }
+  ]
+ },
+ "d-frunzi-gradina": {
+  "noduri": [
+   {
+    "cine": "frunzi",
+    "emotie": "salut",
+    "text": "Bună! Eu am grijă de plante. Vreau o grădină cu flori lângă sat.",
+    "audio": "auto"
+   },
+   {
+    "cine": "frunzi",
+    "emotie": "ganditor",
+    "text": "Îmi trebuie un gard pătrat, de 5 pe 5, ca să nu calce nimeni florile.",
+    "audio": "auto"
+   },
+   {
+    "cine": "frunzi",
+    "emotie": "curios",
+    "text": "Florile le vreau în oglindă: ce pui într-o parte pui și în cealaltă.",
+    "audio": "auto"
+   }
+  ]
+ },
+ "d-frunzi-gata": {
+  "noduri": [
+   {
+    "cine": "frunzi",
+    "emotie": "fericit",
+    "text": "Ce grădină frumoasă! Florile sunt în oglindă, ca aripile unui fluture.",
+    "audio": "auto"
+   },
+   {
+    "cine": "kooli",
+    "emotie": "fericit",
+    "text": "Ai socotit gardul și ai găsit oglinda. Bravo, meștere!",
+    "audio": "auto"
+   }
+  ]
+ },
+ "d-globi-far": {
+  "noduri": [
+   {
+    "cine": "globi",
+    "emotie": "salut",
+    "text": "Bună, meștere! Eu sunt Globi și știu toate drumurile.",
+    "audio": "auto"
+   },
+   {
+    "cine": "globi",
+    "emotie": "trist",
+    "text": "Farul din nordul insulei nu mai luminează, iar bărcile nu găsesc portul noaptea.",
+    "audio": "auto"
+   },
+   {
+    "cine": "globi",
+    "emotie": "curios",
+    "text": "Ia busola mea! Acul ei arată mereu spre nord. Mergi încotro arată litera N.",
+    "audio": "auto"
+   }
+  ]
+ },
+ "d-kooli-scanteia": {
+  "noduri": [
+   {
+    "cine": "kooli",
+    "emotie": "curios",
+    "text": "Uite: aici e Piatra Scânteii, iar sus, în far, e becul.",
+    "audio": "auto"
+   },
+   {
+    "cine": "kooli",
+    "emotie": "ganditor",
+    "text": "Curentul merge doar pe un drum închis: din piatră, prin sârmă, până la priza farului.",
+    "audio": "auto"
+   },
+   {
+    "cine": "kooli",
+    "emotie": "fericit",
+    "text": "Punem sârmă și un întrerupător. Cu el aprinzi și stingi becul.",
+    "audio": "auto"
+   }
+  ]
+ },
+ "d-kooli-far-gata": {
+  "noduri": [
+   {
+    "cine": "kooli",
+    "emotie": "bravo",
+    "text": "Farul luminează din nou! Bărcile vor găsi portul.",
+    "audio": "auto"
+   },
+   {
+    "cine": "kooli",
+    "emotie": "fericit",
+    "text": "Ai ajutat toată Câmpia: podul, moara, grădina și farul. Ești un meșter adevărat!",
+    "audio": "auto"
+   },
+   {
+    "cine": "kooli",
+    "emotie": "curios",
+    "text": "În curând plecăm cu barca spre o insulă nouă. Până atunci, construiește ce vrei pe insula ta.",
+    "audio": "auto"
+   }
+  ]
+ },
+ "d-cufar": {
+  "noduri": [
+   {
+    "cine": "kooli",
+    "emotie": "curios",
+    "text": "Un cufăr cu ghicitori! Dacă răspunzi bine, primești un bănuț. Unul pe zi.",
+    "audio": "auto"
+   }
+  ]
+ }
+}

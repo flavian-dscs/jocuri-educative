@@ -4,7 +4,8 @@
 //  - gradinita:  portalul grădiniței, pentru director și educatoare (pagina /gradinita)
 //  - after_school: portalul after-school-ului, pentru administrator și animatori (pagina /after-school)
 //  - desene: „📺 Desene cu Kooli” (🎭 Teatrul lui Kooli, docs/teatru.md), în aplicația de acasă (6–10) și în /mici (3–6);
-//    oprit implicit; în dezvoltare (nu pe Render, nu cu SEED_DEMO=0) îl văd conturile demo, ca să se poată testa
+//    oprit implicit pentru familii; conturile demo îl văd (și pe live), ca să se poată testa
+//  - tinutul: 🏝️ Ținutul Meșterilor, jocul mare de acasă (familiile din școala demo îl au deschis oricum)
 // Comutatoarele: variabila de pe Render (ACASA_MICI / GRADINITA = da sau nu) are întâietate; apoi comutatorul din
 // platformă (tabela setari); altfel sunt OPRITE (pe live rămân oprite până la lansarea lor).
 const { db, one, run } = require('./db');
@@ -14,6 +15,8 @@ const PRODUSE = {
   gradinita: { env: 'GRADINITA', nume: 'Grădinița (director și educatoare)' },
   after_school: { env: 'AFTER_SCHOOL', nume: 'After-school (administrator și animatori)' },
   desene: { env: 'DESENE', nume: 'Desene cu Kooli (🎭 Teatrul lui Kooli, acasă și la 3–6 ani)' },
+  // 🏝️ Ținutul Meșterilor, jocul mare pe motorul „Scânteia” (server/tinutul.js): ascuns pe live până hotărăște Flavian
+  tinutul: { env: 'TINUTUL', nume: 'Ținutul Meșterilor (jocul mare, 6–11 ani)' },
 };
 db.exec('CREATE TABLE IF NOT EXISTS setari (cheie TEXT PRIMARY KEY, valoare TEXT NOT NULL)');
 

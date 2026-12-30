@@ -1,0 +1,453 @@
+{
+ "pod": {
+  "id": "pod",
+  "titlu": "Podul peste pârâu",
+  "icon": "🌉",
+  "zona": {
+   "x": 37,
+   "y": 10,
+   "z": 34,
+   "w": 7,
+   "h": 1,
+   "d": 2
+  },
+  "exemplu": [
+   [
+    0,
+    0,
+    0,
+    "scanduri"
+   ],
+   [
+    0,
+    0,
+    1,
+    "scanduri"
+   ],
+   [
+    1,
+    0,
+    0,
+    "scanduri"
+   ],
+   [
+    1,
+    0,
+    1,
+    "scanduri"
+   ],
+   [
+    2,
+    0,
+    0,
+    "scanduri"
+   ],
+   [
+    2,
+    0,
+    1,
+    "scanduri"
+   ],
+   [
+    3,
+    0,
+    0,
+    "scanduri"
+   ],
+   [
+    3,
+    0,
+    1,
+    "scanduri"
+   ],
+   [
+    4,
+    0,
+    0,
+    "scanduri"
+   ],
+   [
+    4,
+    0,
+    1,
+    "scanduri"
+   ],
+   [
+    5,
+    0,
+    0,
+    "scanduri"
+   ],
+   [
+    5,
+    0,
+    1,
+    "scanduri"
+   ],
+   [
+    6,
+    0,
+    0,
+    "scanduri"
+   ],
+   [
+    6,
+    0,
+    1,
+    "scanduri"
+   ]
+  ],
+  "reguli": [
+   {
+    "tip": "numar",
+    "cub": "scanduri",
+    "n": 14,
+    "text": "🟧 14 scânduri"
+   },
+   {
+    "tip": "dim",
+    "a": 7,
+    "b": 2,
+    "text": "📏 lung de 7 cuburi, lat de 2"
+   },
+   {
+    "tip": "forma",
+    "f": "dreptunghi",
+    "text": "▭ plin, fără găuri"
+   },
+   {
+    "tip": "pe-maluri",
+    "text": "🏞️ capetele stau pe maluri"
+   }
+  ]
+ },
+ "moara": {
+  "id": "moara",
+  "titlu": "Moara de apă",
+  "icon": "⚙️",
+  "zona": {
+   "x": 36,
+   "y": 10,
+   "z": 40,
+   "w": 3,
+   "h": 3,
+   "d": 2
+  },
+  "exemplu": [
+   [
+    0,
+    0,
+    0,
+    "scanduri"
+   ],
+   [
+    1,
+    0,
+    0,
+    "scanduri"
+   ],
+   [
+    0,
+    0,
+    1,
+    "scanduri"
+   ],
+   [
+    1,
+    0,
+    1,
+    "scanduri"
+   ],
+   [
+    0,
+    1,
+    0,
+    "scanduri"
+   ],
+   [
+    1,
+    1,
+    0,
+    "scanduri"
+   ],
+   [
+    0,
+    1,
+    1,
+    "scanduri"
+   ],
+   [
+    1,
+    1,
+    1,
+    "scanduri"
+   ],
+   [
+    0,
+    2,
+    0,
+    "scanduri"
+   ],
+   [
+    1,
+    2,
+    0,
+    "scanduri"
+   ],
+   [
+    0,
+    2,
+    1,
+    "scanduri"
+   ],
+   [
+    1,
+    2,
+    1,
+    "scanduri"
+   ],
+   [
+    2,
+    0,
+    1,
+    "roata"
+   ]
+  ],
+  "reguli": [
+   {
+    "tip": "numar",
+    "cub": "roata",
+    "n": 1,
+    "text": "☸️ o roată cu palete"
+   },
+   {
+    "tip": "langa-apa",
+    "cub": "roata",
+    "text": "💧 roata atinge apa"
+   },
+   {
+    "tip": "numar",
+    "cub": "scanduri",
+    "min": 12,
+    "text": "🟧 cel puțin 12 scânduri pentru casa morii"
+   },
+   {
+    "tip": "inaltime",
+    "cub": "scanduri",
+    "n": 3,
+    "text": "📏 casa morii e înaltă de 3 cuburi"
+   }
+  ]
+ },
+ "gradina": {
+  "id": "gradina",
+  "titlu": "Grădina lui Frunzi",
+  "icon": "🌻",
+  "zona": {
+   "x": 14,
+   "y": 10,
+   "z": 44,
+   "w": 5,
+   "h": 1,
+   "d": 5
+  },
+  "exemplu": [
+   [
+    0,
+    0,
+    0,
+    "gard"
+   ],
+   [
+    1,
+    0,
+    0,
+    "gard"
+   ],
+   [
+    2,
+    0,
+    0,
+    "gard"
+   ],
+   [
+    3,
+    0,
+    0,
+    "gard"
+   ],
+   [
+    4,
+    0,
+    0,
+    "gard"
+   ],
+   [
+    4,
+    0,
+    1,
+    "gard"
+   ],
+   [
+    4,
+    0,
+    2,
+    "gard"
+   ],
+   [
+    4,
+    0,
+    3,
+    "gard"
+   ],
+   [
+    4,
+    0,
+    4,
+    "gard"
+   ],
+   [
+    3,
+    0,
+    4,
+    "gard"
+   ],
+   [
+    2,
+    0,
+    4,
+    "gard"
+   ],
+   [
+    1,
+    0,
+    4,
+    "gard"
+   ],
+   [
+    0,
+    0,
+    4,
+    "gard"
+   ],
+   [
+    0,
+    0,
+    3,
+    "gard"
+   ],
+   [
+    0,
+    0,
+    2,
+    "gard"
+   ],
+   [
+    0,
+    0,
+    1,
+    "gard"
+   ]
+  ],
+  "reguli": [
+   {
+    "tip": "numar",
+    "cub": "gard",
+    "n": 16,
+    "text": "🪵 16 bucăți de gard"
+   },
+   {
+    "tip": "forma",
+    "f": "contur-patrat",
+    "cub": "gard",
+    "text": "🔲 un pătrat de gard, cu mijlocul liber"
+   },
+   {
+    "tip": "dim",
+    "a": 5,
+    "b": 5,
+    "cub": "gard",
+    "text": "📐 5 pe 5"
+   },
+   {
+    "tip": "numar",
+    "cub": "flori",
+    "min": 2,
+    "text": "🌸 cel puțin 2 flori înăuntru"
+   },
+   {
+    "tip": "simetrie",
+    "cub": "flori",
+    "text": "🪞 florile în oglindă"
+   }
+  ]
+ },
+ "circuit": {
+  "id": "circuit",
+  "titlu": "Lampa farului",
+  "icon": "💡",
+  "zona": {
+   "x": 26,
+   "y": 10,
+   "z": 9,
+   "w": 1,
+   "h": 1,
+   "d": 4
+  },
+  "exemplu": [
+   [
+    0,
+    0,
+    3,
+    "sarma"
+   ],
+   [
+    0,
+    0,
+    2,
+    "intrerupator"
+   ],
+   [
+    0,
+    0,
+    1,
+    "sarma"
+   ],
+   [
+    0,
+    0,
+    0,
+    "sarma"
+   ]
+  ],
+  "reguli": [
+   {
+    "tip": "numar",
+    "cub": "sarma",
+    "min": 3,
+    "text": "〰️ cel puțin 3 bucăți de sârmă"
+   },
+   {
+    "tip": "numar",
+    "cub": [
+     "intrerupator",
+     "intrerupator-inchis"
+    ],
+    "n": 1,
+    "text": "🔘 un întrerupător"
+   },
+   {
+    "tip": "circuit",
+    "mod": "oprit-de-intrerupator",
+    "text": "⚡ drumul curentului trece prin întrerupător, până la priză"
+   }
+  ],
+  "la_final": [
+   {
+    "tip": "circuit",
+    "mod": "inchis",
+    "text": "💡 întrerupătorul e închis: becul arde"
+   }
+  ]
+ }
+}
