@@ -41,6 +41,8 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   jocuri la CP (ușor → normal → greu), 4) întrebările de rezervă, 5) „Adevărat sau nu?” + întrebările rămase la clasa I,
   6) toate întrebările din jocuri la clasa I; apoi Muzeul, clasa a II-a, iar ~1M rezervă (poveștile 3–4 ani, Ținutul, Labo, serialul).
   Doar prin MCP (contul nou); cheia din mediu e a altui cont și nu se folosește fără acordul lui Flavian. În lucru din 30.12.
+  **Limita (Flavian, 30.12): ne oprim la 5.500.000 de credite folosite**; restul de ~500.000 rămân rezervă, hotărâm apoi ce facem cu ele.
+  Înainte de fiecare grup de loturi se verifică `character_count` din contul ElevenLabs; peste 5.450.000 nu se mai pornește nimic.
 - [x] Țară, țară, vrem ostași: varianta școlii (index.html compilat) are acum butonul „❓ Cum se joacă” sus, pe ecranul de pregătire (30.12).
 - [x] 🎈 Joacă liberă controlată de părinte, după lecțiile de azi (faza 1, v141). Decizii: minutele intră și în limita pe
   zi (contul gratuit nu ocolește cele 10 minute); jocurile nebifate nu apar cât e pornită; odată deschisă, ține toată ziua.
