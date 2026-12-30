@@ -2020,6 +2020,8 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
   Propunere: plata pe copil (primul copil prețul întreg, al doilea cu reducere, al treilea și următorii cu reducere mai mare),
   părintele alege copiii Premium; un profil de copil activ pe un singur dispozitiv o dată.
   **Decizie Flavian (30.12): al doilea copil −25%, al treilea și următorii −40%.** În lucru.
+  **Precizare Flavian (30.12): cât ține prețul promoțional, fiecare copil costă 4,99 lei, fără reduceri;**
+  reducerile de 25% / 40% se aplică doar la prețul standard, după promoție.
 - [ ] Editarea numelui copilului din zona părintelui (eroare raportată) + ziua de naștere opțională (zi și lună, fără an) cu o mică
   sărbătoare + întrebarea anuală „A trecut în clasa următoare?”. În lucru (30.12).
 - [ ] „La povești peste tot, lui Kooli vocea lui Geo”. **Decizie Flavian (30.12): Geo e cititorul tuturor poveștilor** (acasă, 3–6 ani, școală). În lucru.
