@@ -1339,9 +1339,10 @@
       const altePentru = (ex) => {
         const BL = window.JOCURI_BANCA_LECTII;
         const nivel = { recapitulare: 'usor', avansat: 'greu' }[MAT.config?.().nivel] || 'normal';
-        if (ex.banca && BL?.dinBanca) return () => BL.dinBanca(ex.banca, nivel, Math.random, ex.subject, ex.topic);
-        const g = ex.gen && generatorul(ex.gen);
-        return g ? () => g.generate(MAT.clasaPentru ? MAT.clasaPentru(g, setari.grade) : setari.grade, Math.random) : null;
+        const g = !(ex.banca && BL?.dinBanca) && ex.gen && generatorul(ex.gen);
+        const fn = ex.banca && BL?.dinBanca ? () => BL.dinBanca(ex.banca, nivel, Math.random, ex.subject, ex.topic) : g ? () => g.generate(MAT.clasaPentru ? MAT.clasaPentru(g, setari.grade) : setari.grade, Math.random) : null;
+        // 🕯️ fără sărbătorile religioase, dacă școala le-a oprit (MAT.ascuns)
+        return fn && MAT.ascuns ? () => { for (let t = 0; t < 8; t++) { const x = fn(); if (!MAT.ascuns(x)) return x; } return fn(); } : fn;
       };
       let ultimFormat = null;
       /** Uneori (sau mereu, cu o.mereu) o întrebare în format nou; o = {permise, acceptate, mereu}. */

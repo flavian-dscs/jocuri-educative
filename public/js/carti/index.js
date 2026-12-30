@@ -57,3 +57,11 @@ export async function intrebariInPlus(id) {
     return [];
   }
 }
+
+/** Textul unei cărți sau povești (titlul și paginile), pentru 🕯️ sărbătorile religioase oprite de școală. */
+export const textCarte = (c) => [c.titlu, ...(c.pagini || []).map((g) => g.text)];
+/** Cărțile clasei, la școală: fără cele despre sărbătorile religioase, dacă școala le-a oprit (⚙️ Setările școlii). */
+export async function cartiScoala(clasa) {
+  const { filtreazaSarbatori } = await import('../sarbatori.js');
+  return filtreazaSarbatori(await cartiClasa(clasa), textCarte);
+}

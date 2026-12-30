@@ -808,10 +808,26 @@
 
   const BANCA = window.JOCURI_BANCA ? window.JOCURI_BANCA.generatoare : [];
 
+  // 🕯️ Școala a oprit sărbătorile religioase (⚙️ Setările școlii; aceeași listă de cuvinte ca în js/sarbatori.js):
+  // la școală nu mai punem întrebări despre Paște, Crăciun, colinde. Acasă (#acasa) se vede tot.
+  const RELIGIOS = /Pa[șş]t[eiu]|Crăciun|Hristos|\bI?isus\b|[Îî]nvier|a înviat|Nașterea Domnului|\bFlorii(le|lor)?\b|Bobotez|Rusalii|(Sfânt(ul|a)|Sf\.) ?(Nicolae|Andrei|Maria|Gheorghe|Ilie|Ioan|Dumitru|Mihail|Vasile)|Moș Nicolae|[Cc]olind|Steaua sus răsare|Buna Vestire|Maicii Domnului|Dumnezeu|Bibli[ae]|biblic|Ignat|ouă roșii|oul roșu|Christmas|Easter|Santa Claus|Navidad|Pascua|Natale|Pasqua|Weihnacht|Ostern|Noël/;
+  const FARA_SARBATORI = (() => {
+    try {
+      return !ACASA && localStorage.getItem('jocuri:fara-sarbatori') === '1';
+    } catch {
+      return false;
+    }
+  })();
+  const textul = (ex) => [ex?.visual, ex?.prompt, ...(ex?.choices || []), ex?.explicatie, ex?.topic, ...(ex?.potrivire?.perechi || []).flat(), ...(ex?.vorbire || [])].filter((x) => typeof x === 'string').join(' \n ');
+  /** O întrebare pe care școala nu vrea s-o vadă (sărbătorile religioase oprite). */
+  const ascuns = (ex) => FARA_SARBATORI && !!ex && RELIGIOS.test(textul(ex));
+
   window.JOCURI_MATERII = {
     answerClass,
     vazut,
     marcheaza,
+    ascuns,
+    RELIGIOS,
     names: NAMES,
     config,
     filtreaza,

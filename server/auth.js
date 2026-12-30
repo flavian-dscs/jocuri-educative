@@ -174,7 +174,7 @@ function requireClassManage(user, cls) {
 function userOrgs(user) {
   if (!user) return [];
   return all(
-    `SELECT o.id, o.name, o.city, o.type, o.privat, m.role FROM org_members m JOIN organizations o ON o.id = m.org_id
+    `SELECT o.id, o.name, o.city, o.type, o.privat, o.sarbatori_religioase, m.role FROM org_members m JOIN organizations o ON o.id = m.org_id
      WHERE m.user_id = ? AND m.active = 1 AND o.active = 1 ORDER BY o.name`,
     user.id,
   );

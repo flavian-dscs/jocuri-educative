@@ -192,8 +192,10 @@
     },
     meci(ctx) {
       // în sezon (iarna, primăvara), jumătate din dueluri au un desen potrivit lunii (online: același desen pe ambele telefoane)
-      const sezon = Acuarela.deSezon();
-      const lista = sezon.length && ctx.rand() < 0.5 ? sezon : Acuarela.DESENE;
+      // 🕯️ fără modelele despre sărbătorile religioase (Oul de Paște), dacă școala le-a oprit (JOCURI_MATERII.ascuns)
+      const fara = (l) => l.filter((d) => !window.JOCURI_MATERII?.ascuns?.({ prompt: d.nume }));
+      const sezon = fara(Acuarela.deSezon());
+      const lista = sezon.length && ctx.rand() < 0.5 ? sezon : fara(Acuarela.DESENE);
       const D = lista[Math.floor(ctx.rand() * lista.length)];
       const S = {};
       let gata = false;

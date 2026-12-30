@@ -95,6 +95,10 @@ router.put('/:orgId/setari', (req, res) => {
     run('UPDATE organizations SET zi_clasament = ? WHERE id = ?', b.zi_clasament ? 1 : 0, org.id);
     log(req.user.id, org.id, 'setări școală', { 'seriile colegilor la provocarea zilei': b.zi_clasament ? 'se văd' : 'nu se văd' });
   }
+  if (b.sarbatori_religioase !== undefined) {
+    run('UPDATE organizations SET sarbatori_religioase = ? WHERE id = ?', b.sarbatori_religioase ? 1 : 0, org.id);
+    log(req.user.id, org.id, 'setări școală', { 'sărbătorile religioase și poveștile din Biblie': b.sarbatori_religioase ? 'se văd' : 'nu se văd' });
+  }
   if (b.vacanta_mobila !== undefined) {
     const optiuni = require('../calendar').ANI.flatMap((a) => a.mobila);
     const v = b.vacanta_mobila || null;

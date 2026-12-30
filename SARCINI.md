@@ -47,20 +47,21 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   ecran (E-06); `alert()` în mai multe locuri (E-07); „Kooli se gândește” ține ~1,85 s (E-08); butoanele lecției de 20 px pe
   telefonul vertical (E-10); manualul și ecranul diferă la ora de culcare (E-11); mesajele de eroare 402/403 ale serverului mai
   pomenesc Premium (garderoba, traseul), dacă se ajunge la ele.
-- [ ] De hotărât de Flavian împreună cu B-01 și A-01 (testerul A propune un comutator „Sărbători religioase” pe școală, oprit implicit, pentru întrebările de Paște/Crăciun din jocuri, cărțile „Scrisoarea către Moș Crăciun”, „Serbarea de Crăciun” și modelul „Oul de Paște”) (E-03): poveștile „Nașterea lui Iisus” și „Învierea” din Povești adevărate
-  (`public/js/adevarate/credinte.js`) și de la școală, la „Cărți de citit”: rămân sau le scoatem?
-- [ ] De hotărât de Flavian: lecțiile „Tradiții românești → Sărbătorile anului” și câteva întrebări de muzică/istorie au
-  Crăciunul, Paștele, Florii, colindele (testerul B le-a socotit „conținut religios”, B-01). Am lăsat conținutul așa (e
-  tradiție românească, cerută în pachete); le scoatem din teste și jocuri sau rămân? Datele demo nu mai au sărbători religioase.
+- [x] Hotărât de Flavian (30.12) pentru B-01, A-01, E-03: rămân, cu un comutator pe școală „🕯️ Sărbătorile religioase și poveștile din
+  Biblie”, pornit de la început; directorul îl poate opri (v141). Lecțiile din programă (colindele la Muzică) rămân și atunci.
+- [x] Lecțiile „Tradiții românești → Sărbătorile anului” și întrebările de muzică/istorie cu Crăciunul, Paștele, Floriile, colindele
+  (B-01): rămân; la școala care oprește comutatorul, jocurile nu mai pun aceste întrebări (v141).
 - [ ] Analiza pieței: `docs/analiza-piata/analiza-v139.md`. Primele 15 (ordinea recomandată): 1. dosarul de achiziție
   pentru școli și primării; 2. abonamentul din prima de carieră; 3. tabăra și programul de vacanță (after-school);
   4. registrul incidentelor, accidentelor și medicamentelor; 5. pachetul „Școala după școală”/PRIMII; 6. profilul de sprijin
   al elevului și „Fără grabă” în jocuri; 7. poveștile pentru 5 și 6 ani; 8. caietul de vacanță; 9. plata online la grădinița
   privată și la after-school ⚖️; 10. studiul de eficacitate; 11. „Gata pentru clasa pregătitoare”; 12. panoul primăriei;
   13. albumul grupei și portofoliul ⚖️; 14. limba familiei (maghiară întâi); 15. „Citesc cu voce tare”, pilot acasă ⚖️.
-- [ ] De hotărât de Flavian (§5.1 din analiză): poveștile din Biblie la școală (rămân, cerute pe 25.12; le poate ascunde
-  directorul?); recunoașterea vocii la citire (acasă întâi?); plata online (Stripe Connect sau doar evidență); albumul foto
-  (stocare în UE, cât păstrăm); traducerea textului liber; ce era „Miniclass”; oferta pentru grădinițele de stat.
+- [x] Hotărârile lui Flavian (30.12) pentru §5.1: poveștile din Biblie la școală rămân, cu același comutator al directorului (v141);
+  recunoașterea vocii la citire: da, începem acasă (de făcut); plata online: nu încă; albumul foto al grupei: pozele se păstrează 1 an
+  (de făcut, nu există încă); grădinița privată: plata în plus se scade singură din luna următoare (v141).
+- [ ] Încă deschise din §5.1: traducerea textului liber (i-am explicat lui Flavian ce înseamnă); „Miniclass” (i-am dat contextul);
+  oferta pentru grădinițele de stat (Flavian nu știe încă).
 
 ## 🧭 Testul navigării grădiniței (agent, 28.12.2026)
 - [x] Administratorul: biroul din grădinița demo → meniul grădiniței (nu meniul mare al școlii).

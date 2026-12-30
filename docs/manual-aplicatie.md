@@ -239,6 +239,10 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v141 (nepublicată încă)
+
+- 🕯️ **Sărbătorile religioase și poveștile din Biblie** (școala, „⚙️ Setările școlii”, doar directorul): bifa e pusă de la început. Fără ea, la școală jocurile nu mai pun întrebări despre Paște, Crăciun, colinde; cărțile despre aceste sărbători, modelul „Oul de Paște” (Atelier, Pictorii isteți) și tema „Biblia și credințele lumii” de la Povești adevărate nu mai apar. Lecțiile din programă rămân. Acasă se vede tot.
+
 ### v140 (publicată pe 30.12.2026): reparațiile din testarea buton cu buton a v139 + Piese de construit
 
 - 🔧 **Piese de construit** (nou, în toate produsele): construcții cu piese cu butoni, de orice marcă, pe 8 niveluri (3–4 ani, 4–5 ani, 5–6 ani, CP, clasele I–IV), câte 12 fișe pe nivel. Fiecare fișă are lista pieselor, pașii desenați, o întrebare legată de programă și o provocare pentru după.

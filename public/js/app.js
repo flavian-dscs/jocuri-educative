@@ -11,6 +11,7 @@ import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
 import { pornesteContor, opresteContor } from './activitate.js';
 import { asistent } from './asistent.js';
 import { versiune, textVersiune } from './versiune.js';
+import { pastreazaSarbatori } from './sarbatori.js';
 // paginile se încarcă abia când sunt deschise (prima intrare nu mai descarcă tot codul aplicației, ~1,5 MB):
 // fiecare nume de mai jos e o funcție care aduce modulul la prima folosire și apoi îl ține minte
 const laCerere = (cale, ...nume) => Object.fromEntries(nume.map((n) => [n, (...a) => import(cale).then((m) => m[n](...a))]));
@@ -307,6 +308,7 @@ async function loadMe() {
   state.orgs = me.orgs.filter((o) => o.type !== 'gradinita' && o.type !== 'after_school');
   const saved = Number(localStorage.getItem('je:org'));
   state.orgId = state.orgs.some((o) => o.id === saved) ? saved : state.orgs[0]?.id ?? null;
+  pastreazaSarbatori(state.orgs.find((o) => o.id === state.orgId));
   preincarcaCatalog();
 }
 // Catalogul lecțiilor (~250 KB comprimat) îl cer raportul, fișa elevului, întrebările, ședința, temele: îl aducem în fundal,
@@ -331,6 +333,7 @@ export function setOrg(orgId) {
   if (orgId && orgId !== state.orgId) {
     state.orgId = orgId;
     localStorage.setItem('je:org', String(orgId));
+    pastreazaSarbatori(state.orgs.find((o) => o.id === orgId));
   }
 }
 
