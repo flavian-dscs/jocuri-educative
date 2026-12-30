@@ -2011,3 +2011,14 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
 - **Modul secretariat și contabilitate (dezvoltare mare, separată)**: personal și încadrare pe structuri, pontaj, concedii,
   plata cu ora, documente de secretariat; exporturi pentru EduSAL și REGES-ONLINE. Începe cu o analiză alături de o
   secretară și o contabilă de școală.
+
+## Cerute de Flavian pe 30.12.2026 (seara)
+- [ ] **Abonamentul de familie pe copil, nu pe cont** (de hotărât de Flavian). Ce am verificat în cod:
+  Premium e pe contul părintelui (`parents.premium_until`) și acoperă toți copiii din cont, cel mult 8 (`POST /api/familie/copii`).
+  Un copil legat de școală poate fi adăugat de oricine are linkul lui de părinte și primește Premium dacă oricare părinte al lui plătește.
+  Nu există limită de dispozitive: același cont se poate folosi în mai multe case în același timp.
+  Propunere: plata pe copil (primul copil prețul întreg, al doilea cu reducere, al treilea și următorii cu reducere mai mare),
+  părintele alege copiii Premium; un profil de copil activ pe un singur dispozitiv o dată. Aștept procentele de reducere.
+- [ ] Editarea numelui copilului din zona părintelui (eroare raportată) + ziua de naștere opțională (zi și lună, fără an) cu o mică
+  sărbătoare + întrebarea anuală „A trecut în clasa următoare?”. În lucru (30.12).
+- [ ] „La povești peste tot, lui Kooli vocea lui Geo”: de lămurit dacă povestitorul tuturor poveștilor devine Geo sau doar replicile lui Kooli din povești.
