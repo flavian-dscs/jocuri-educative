@@ -49,6 +49,17 @@
   <script src="/js/emoji-rezerva.js" defer></script>
 <script src="/js/sezon.js" defer></script>
 <script src="../shared/acasa.js" defer></script>
+<!-- ❓ „Cum se joacă” pe ecranul de pregătire (jocul e compilat, butonul se pune din afară; la școală doar din buton) -->
+<script type="module">
+  const T = await import('/js/tutorial.mjs').catch(() => null);
+  const app = document.getElementById('app');
+  const pune = () => {
+    const loc = app && app.querySelector('.screen.setup .topbar-right');
+    if (T && loc && !loc.querySelector('[data-tutorial]')) loc.prepend(T.buton('tara-tara', { cls: 'ghost-button' }));
+  };
+  if (app) new MutationObserver(pune).observe(app, { childList: true, subtree: true });
+  pune();
+</script>
 </head>
   <body>
     <div id="app"></div>

@@ -36,7 +36,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   al lui Kooli după ce vin creditele de voce (în lucru, ramura `tutoriale`).
 - [x] ❓ Tutorial la fiecare joc (54 de jocuri) și bannerul „🎯 Acum / 💡 De ce” cu busolă în Orașul sKOOLplay (v141).
 - [ ] Vocea lui Kooli pentru prezentările jocurilor: 154 de propoziții (`node scripts/voci-texte.mjs tutoriale`), după credite.
-- [ ] Țară, țară, vrem ostași: varianta școlii (index.html compilat) nu are încă butonul „❓ Cum se joacă”.
+- [x] Țară, țară, vrem ostași: varianta școlii (index.html compilat) are acum butonul „❓ Cum se joacă” sus, pe ecranul de pregătire (30.12).
 - [x] 🎈 Joacă liberă controlată de părinte, după lecțiile de azi (faza 1, v141). Decizii: minutele intră și în limita pe
   zi (contul gratuit nu ocolește cele 10 minute); jocurile nebifate nu apar cât e pornită; odată deschisă, ține toată ziua.
 - [ ] Joacă liberă, rămas: verificarea și în rutele proprii ale jocurilor (acum ascunderea e în aplicație, minutele pe server);
