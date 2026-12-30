@@ -2060,6 +2060,9 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
   sărbătoare + întrebarea anuală „A trecut în clasa următoare?”. În lucru (30.12).
 - [x] „La povești peste tot, lui Kooli vocea lui Geo”. **Decizie Flavian (30.12): Geo e cititorul tuturor poveștilor** (acasă, 3–6 ani, școală).
   - [x] Înregistrat cu Geo (30.12, MCP, ~220.000 de credite): poveștile de la școală 3.312 din 3.322 propoziții, poveștile adevărate 5.239 din 5.318; restul de 89 la reluarea de la final.
+- [ ] **Locul vocilor (decizie Flavian 30.12):** în aplicație (git) intră acum doar vocile pentru CP și povești; restul
+  (bancuri, muzeu, întrebările claselor I–IV, rezerva) rămâne în cache-ul de lucru până alegem un loc pentru fișiere audio
+  (propunere: Cloudflare R2, ~13 GB, gratuit până la 10 GB). Flavian a cerut detalii despre R2.
   Făcut: acasă (6–10 ani) toate poveștile le citește Geo, fără alegerea „Cine citește?”; la 3–6 ani povestea de noapte și 📖 Povești;
   la școală cărțile și poveștile adevărate (fișierele lui în `public/audio/kooli/texte/B/`; până le are, citește Kooli, nu tace nimic).
   ⏳ Rămâne de înregistrat vocea lui Geo pentru școală și 3–6 ani (colecțiile `povesti`: 3.322 de propoziții, 158.469 de caractere,
