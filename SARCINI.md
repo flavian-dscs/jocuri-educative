@@ -35,7 +35,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [ ] Tutorial la fiecare joc: ce ai de făcut, cum te miști, ce înveți, de ce; ținta curentă în orașul din cuburi; mesajul audio
   al lui Kooli după ce vin creditele de voce (în lucru, ramura `tutoriale`).
 - [x] ❓ Tutorial la fiecare joc (54 de jocuri) și bannerul „🎯 Acum / 💡 De ce” cu busolă în Orașul sKOOLplay (v141).
-- [ ] Vocea lui Kooli pentru prezentările jocurilor: 154 de propoziții (`node scripts/voci-texte.mjs tutoriale`), după credite.
+- [x] Vocea lui Kooli pentru prezentările jocurilor: toate cele 156 de propoziții înregistrate (30.12, contul nou, MCP).
 - Decizie Flavian (30.12.2026): contul nou ElevenLabs (6.000.945 credite) se folosește întâi pentru copiii care nu știu să citească.
   Ordinea: 1) prezentările jocurilor (156), 2) cei mici 3–6 ani faza 1 (`docs/gradinita/voce-faza-1.md`), 3) întrebările din
   jocuri la CP (ușor → normal → greu), 4) întrebările de rezervă, 5) „Adevărat sau nu?” + întrebările rămase la clasa I,
