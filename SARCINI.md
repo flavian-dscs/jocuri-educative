@@ -34,7 +34,10 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   lecțiile, întrebările din jocuri, poveștile; școala alege limba de predare. După interfață, pe loturi, de la CP în sus.
 - [ ] Tutorial la fiecare joc: ce ai de făcut, cum te miști, ce înveți, de ce; ținta curentă în orașul din cuburi; mesajul audio
   al lui Kooli după ce vin creditele de voce (în lucru, ramura `tutoriale`).
-- [ ] 🎈 Joacă liberă controlată de părinte, după lecțiile de azi (în lucru, ramura `joaca-libera`).
+- [x] 🎈 Joacă liberă controlată de părinte, după lecțiile de azi (faza 1, v141). Decizii: minutele intră și în limita pe
+  zi (contul gratuit nu ocolește cele 10 minute); jocurile nebifate nu apar cât e pornită; odată deschisă, ține toată ziua.
+- [ ] Joacă liberă, rămas: verificarea și în rutele proprii ale jocurilor (acum ascunderea e în aplicație, minutele pe server);
+  varianta pentru /mici (3–6 ani); jocurile mari noi (faza 2).
 - [x] Cercetare: jocuri complexe 3–11 ani, motorul „Scânteia”, serialul animat (`docs/analiza-piata/jocuri-complexe.md`,
   `docs/desene-animate.md`). De hotărât de Flavian: ce construim întâi (propunerea: Ținutul Meșterilor, apoi Căsuțele din
   Poieniță); vocea lui Kooli în serial; copiii serialului; Bipo fată sau băiat; seria de zile din bara de sus; publicarea în

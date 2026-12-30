@@ -17,6 +17,14 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 141,
+    puncte: [
+      '🕯️ **Sărbătorile religioase și poveștile din Biblie** sunt la alegerea școlii: în „⚙️ Setările școlii”, directorul poate scoate bifa. Fără ea, jocurile nu mai pun întrebări despre Paște, Crăciun sau sfinți, iar cărțile, modelele din Atelier și tema „Credințe” din Povești adevărate nu mai apar la școală. Bifa e pusă de la început.',
+      '👪 **Pentru familii**: „🎈 Joacă liberă” după lecții, cu minutele și jocurile alese de părinte, numărate pe server.',
+      'Restul noutăților sunt pentru grădinițe și after-school-uri (plata în plus se scade singură din luna următoare); le găsiți în manualele lor.',
+    ],
+  },
+  {
     versiune: 140,
     puncte: [
       '🔧 **Piese de construit** (în meniul clasei, la „Pe tablă”): 96 de fișe pentru piese cu butoni, de orice marcă, pe niveluri de la grădiniță la clasa a IV-a. Fișa clasei și a clasei de dinainte se tipăresc (lista pieselor, pașii, întrebarea de la final) sau se arată pe tablă, pas cu pas, în 3D.',

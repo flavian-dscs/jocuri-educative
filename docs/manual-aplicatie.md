@@ -239,10 +239,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
-### v141 (nepublicată încă)
+### v141 (publicată pe 30.12.2026): sărbătorile religioase la alegere, plata în plus, joaca liberă acasă
 
 - 🕯️ **Sărbătorile religioase și poveștile din Biblie** (școala, „⚙️ Setările școlii”, doar directorul): bifa e pusă de la început. Fără ea, la școală jocurile nu mai pun întrebări despre Paște, Crăciun, colinde; cărțile despre aceste sărbători, modelul „Oul de Paște” (Atelier, Pictorii isteți) și tema „Biblia și credințele lumii” de la Povești adevărate nu mai apar. Lecțiile din programă rămân. Acasă se vede tot.
 - 💵 **Plătit în plus se scade singur**: la grădinița privată, la after-school și la grădinița de stat, ce a plătit o familie peste suma unei luni închise se scade singur din luna următoare, după reducerea în procente. Rândul „Plătit în plus luna trecută” apare în tabelul lunii, pe biletul de plată, în fișierele pentru Excel și pentru facturare (cu minus) și pe pagina familiei. Dacă suma e mai mare decât luna, restul se scade din luna de după. Părintele citește: „Ați plătit cu X lei mai mult; suma se scade din luna următoare.” O plată în plus deja scăzută dintr-o lună închisă nu se poate șterge până nu se redeschide luna aceea.
+- 🎈 **Joacă liberă** (aplicația de acasă, 6–10 ani): în ⚙️ Setări, părintele poate porni timp de joacă liberă după lecții: câte minute pe zi (10–60), când se deschide (după câteva lecții reușite azi, după câteva minute de învățat sau oricând), ce jocuri intră (Lumea Cuburilor, Orașul, Bătălia Culorilor, Piese de construit, Cărțile lui Kooli, Domino, Șah, Grădina mea, Traseul meu) și, la alegere, între ce ore. Implicit e oprită și o schimbă doar zona părintelui, cu PIN. Copilul vede butonul „🎈 Joacă liberă” cu lacăt și „Mai ai o lecție și se deschide!”, apoi jocurile alese și ceasul cu minutele rămase; la final: „Gata joaca pe azi! Mâine iar. 🌙”. Cât e pornită, jocurile alese apar doar pe tabla joacei libere, iar cele nebifate nu apar deloc; lecțiile, poveștile și jocurile cu întrebări rămân mereu deschise. Minutele se numără pe server, pe zi (nu se iau de la capăt cu o reîncărcare) și intră și în „⏱️ Timpul pe zi”; ora de culcare oprește oricum joaca. Părintele le vede în zona părintelui și în 📊 Săptămâna. Fără serii, fără cutii cu surprize, fără nimic de cumpărat. Articol: familie-joaca-libera.
 
 ### v140 (publicată pe 30.12.2026): reparațiile din testarea buton cu buton a v139 + Piese de construit
 
