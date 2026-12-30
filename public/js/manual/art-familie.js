@@ -902,4 +902,21 @@ export default [
       'Cu aplicația pentru familii (cont de părinte), notificările vin și acolo, și pe email dacă nu l-ați oprit. Notificările de pe pagina părinților se șterg singure după 90 de zile.',
     ],
   },
+  {
+    id: 'familie-limba',
+    titlu: 'Cum schimb limba aplicației?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'limba limbi engleza franceza maghiara romana english francais magyar traducere tradus language nyelv langue copii',
+    pasi: [
+      'Intrați în zona părintelui (cu PIN-ul, dacă l-ați pus).',
+      'La **🌐 Limba aplicației**, alegeți limba: Română, English, Français sau Magyar.',
+      'Aplicația se reîncarcă în limba aleasă. Limba se ține minte în cont și se folosește și pe ecranele copiilor, pe dispozitivele familiei.',
+    ],
+    note: [
+      'Pe ecranul de intrare, înainte de **Cont nou** și **Am deja cont**, limba se alege din selectorul 🌐 de sub titlu.',
+      'Copiii nu pot schimba limba: o alege părintele, din zona lui.',
+      'Deocamdată se traduc meniurile, butoanele și mesajele. Lecțiile, poveștile, întrebările din jocuri și vocea lui Kooli rămân în limba română.',
+    ],
+  },
 ];

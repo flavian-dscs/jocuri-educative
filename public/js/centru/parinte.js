@@ -120,7 +120,7 @@ function unAcord(a, cod, reia) {
   };
   const el = h('article', { class: `g-acord ${a.stare}` },
     h('div', { class: 'g-rand' }, h('b', {}, a.titlu), h('span', { class: 'g-spatiu' }), h('span', { class: `g-eticheta ${STARE[0]}` }, STARE[1])),
-    h('p', { class: 'g-text' }, a.text),
+    h('p', { class: 'g-text', 'data-fara-traducere': '' }, a.text),
     a.stare === 'vechi' ? h('p', { class: 'g-mic' }, `Textul s-a schimbat pe ${cand(a.schimbat_la)}. Răspunsul dat înainte era pentru textul vechi și nu mai contează.`) : null,
     a.stare === 'da' || a.stare === 'nu' ? h('div', { class: 'g-rand' }, h('span', { class: 'g-mic' }, `Semnat: ${a.ultim.semnatura}, ${cand(a.ultim.la)}.`), h('span', { class: 'g-spatiu' }),
       h('button', { class: 'g-btn alb mic', type: 'button', onclick: formular }, '✏️ Schimbă răspunsul')) : null,
@@ -147,7 +147,7 @@ function anunturi(d, cod, necitite, reia) {
   return card(`📣 Anunțuri${necitite ? ` (${necitite} ${necitite === 1 ? 'nou' : 'noi'})` : ''}`,
     d.anunturi.length ? h('div', { class: 'g-lista' }, ...d.anunturi.map((a) => h('article', { class: `g-anunt ${a.citit ? '' : 'nou'}` },
       h('div', { class: 'g-rand' }, h('b', {}, (a.important ? '⭐ ' : '') + a.titlu), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-mic' }, tx(`${a.autor}${a.toata ? ' · toată grădinița' : ''} · ${scurt(ziRo(a.created_at))}`))),
-      h('p', { class: 'g-text' }, a.text),
+      h('p', { class: 'g-text', 'data-fara-traducere': '' }, a.text),
       a.citit ? h('span', { class: 'g-mic' }, '✓ Citit') : h('button', { class: 'g-btn mic', type: 'button', onclick: async (e) => { e.target.disabled = true; await api.post(`${B}/p/${encodeURIComponent(cod)}/citit/${a.id}`).catch(() => {}); reia(); } }, '✓ Am citit')))) : h('p', { class: 'g-muted' }, 'Niciun anunț încă.'));
 }
 
@@ -182,7 +182,7 @@ function cereri(d, cod, reia, trimis) {
       h('div', { class: 'g-rand' }, h('b', {}, `${c.ic} ${c.tip_text}`), h('span', { class: 'g-spatiu' }), h('span', { class: `g-eticheta ${c.stare === 'rezolvata' ? 'verde' : c.stare === 'respinsa' ? 'rosu' : ''}` }, c.stare_text)),
       c.de ? h('p', {}, c.de === c.pana ? data(c.de) : `${scurt(c.de)} – ${scurt(c.pana)}`) : null,
       !AS && c.aviz ? h('p', { class: 'g-mic' }, '🩺 Copilul lipsește mai mult de 3 zile: la revenire, aduceți avizul epidemiologic de la medicul de familie.') : null,
-      h('p', { class: 'g-text' }, c.text),
+      h('p', { class: 'g-text', 'data-fara-traducere': '' }, c.text),
       c.raspuns ? h('p', { class: 'g-raspuns' }, '💬 ', c.raspuns) : null))) : null);
 }
 
@@ -190,7 +190,7 @@ function cereri(d, cod, reia, trimis) {
 function zi1(r) {
   return h('div', { class: 'g-seara' },
     r.tema ? h('p', { class: 'g-mic' }, `${AS ? 'Activitatea zilei' : 'Tema zilei'}: ${r.tema}`) : null,
-    h('p', { class: 'g-text' }, r.text),
+    h('p', { class: 'g-text', 'data-fara-traducere': '' }, r.text),
     r.stare || r.masa || r.somn || r.bife.length ? h('div', { class: 'g-rand' }, ...[r.stare ? `${r.stare.ic} ${r.stare.nume}` : null, r.masa ? `🍽️ ${r.masa}` : null, r.somn ? `😴 ${r.somn}` : null, ...r.bife.map((b) => `${b.ic} ${b.nume}`)].filter(Boolean).map((t) => h('span', { class: 'g-eticheta' }, t))) : null,
     r.intrebari.length ? h('div', {}, h('b', {}, '❓ Pe drum spre casă, întrebați:'), h('ul', { class: 'g-intrebari' }, ...r.intrebari.map((q) => h('li', {}, q)))) : null,
     r.joc ? h('div', {}, h('b', {}, AS ? '🏡 Seara, 10 minute acasă: ' : '🎲 Un joc de 5 minute acasă: '), r.joc) : null);

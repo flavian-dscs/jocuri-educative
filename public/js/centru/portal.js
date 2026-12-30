@@ -86,7 +86,7 @@ function cadru(main) {
       } }, h('span', { 'aria-hidden': 'true' }, '«'))),
     ...meniu(),
     h('div', { class: 'g-sidebar-footer' },
-      stare.eu?.user ? h('div', { class: 'g-me' }, h('div', { class: 'g-me-nume' }, stare.eu.user.name), h('div', { class: 'g-me-rol' }, stare.org ? ETICHETA_ROL[stare.org.role] || '' : stare.eu.user.is_superadmin ? 'Administrator platformă' : '')) : null,
+      stare.eu?.user ? h('div', { class: 'g-me' }, h('div', { class: 'g-me-nume', translate: 'no' }, stare.eu.user.name), h('div', { class: 'g-me-rol' }, stare.org ? ETICHETA_ROL[stare.org.role] || '' : stare.eu.user.is_superadmin ? 'Administrator platformă' : '')) : null,
       stare.eu?.user?.is_superadmin ? navAfaraSimplu('/platforma', '📊', 'Panoul platformei') : null,
       stare.info ? navLink(`${B}/ajutor`, '📘', t('Manualul grădiniței')) : null,
       // contul (parola, numele) e pagina comună a platformei; din grădiniță se deschide cu meniul grădiniței
@@ -231,7 +231,7 @@ function intrare(mesajText) {
       err.replaceChildren(eroare(ex.message));
     }
   };
-  app.replaceChildren(h('main', { class: 'g-pagina g-centru' }, card(t('🧸 Portalul grădiniței'), h('p', { class: 'g-muted' }, t('Pentru director, educatoare și secretariat. Intrați cu contul primit de la grădiniță.')), f,
+  app.replaceChildren(h('main', { class: 'g-pagina g-centru' }, card(t('🧸 Portalul grădiniței'), window.Limba?.loc('g-limba'), h('p', { class: 'g-muted' }, t('Pentru director, educatoare și secretariat. Intrați cu contul primit de la grădiniță.')), f,
     h('p', { class: 'g-mic' }, 'Ați uitat parola? ', h('a', { href: '/' }, 'O puteți schimba din pagina de intrare a platformei.')))));
 }
 
@@ -246,6 +246,7 @@ async function porneste() {
     return app.replaceChildren(h('main', { class: 'g-pagina g-centru' }, card(null, eroare(e.message), btn('Încearcă din nou', porneste))));
   }
   if (!stare.eu.user.acord) return location.replace('/'); // acordul cu termenii se dă o dată, în pagina de intrare a platformei
+  window.Limba?.cont(stare.eu.user.limba, 'cont'); // 🌐
   const deschise = stare.eu.gradinite.filter((o) => o.deschisa);
   if (!stare.eu.gradinite.length && !stare.eu.user.is_superadmin) return pagina(card(t('🧸 Nicio grădiniță'), h('p', {}, t('Contul dumneavoastră nu face parte încă dintr-o grădiniță. Cereți directorului o invitație.')), h('p', {}, h('a', { href: '/' }, '← Portalul școlii'))));
   if (!deschise.length) {
@@ -1255,7 +1256,7 @@ async function filaAnunturi(loc, g) {
     ['director', 'profesor', 'secretariat'].includes(stare.info.gradinita.role) ? card('📣 Anunț nou pentru părinții grupei', f, mLoc) : null,
     card('Anunțurile trimise', r.anunturi.length ? h('div', { class: 'g-lista' }, ...r.anunturi.map((a) => h('article', { class: 'g-anunt' },
       h('div', { class: 'g-rand' }, h('b', {}, (a.important ? '⭐ ' : '') + a.titlu), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-mic' }, t(`${a.autor}${a.toata ? ' · toată grădinița' : ''} · ${scurt(ziRo(a.created_at))}`))),
-      h('p', { class: 'g-text' }, a.text),
+      h('p', { class: 'g-text', translate: 'no' }, a.text),
       h('p', { class: 'g-mic' }, `👁 Citit de ${a.citite} din ${a.total} familii`),
       a.important && a.necitit.length ? h('details', {}, h('summary', {}, `Cine nu l-a citit (${a.necitit.length})`), h('p', { class: 'g-mic' }, a.necitit.join(', '))) : null,
       !a.toata || stare.info.gradinita.role === 'director' ? h('button', { class: 'g-link-btn', type: 'button', onclick: async () => { if (confirm('Ștergeți anunțul?')) { try { await api.del(`${B}/${stare.org.id}/anunturi/${a.id}`); grupaPagina(g.id, 'anunturi'); } catch (ex) { alert(ex.message); } } } }, 'Șterge') : null,
@@ -1282,7 +1283,7 @@ async function filaCereri(loc, g) {
         h('div', { class: 'g-rand' }, h('b', {}, `${c.ic} ${c.tip_text}: ${c.copil}`), h('span', { class: 'g-spatiu' }), h('span', { class: `g-eticheta ${c.stare === 'noua' ? 'rosu' : c.stare === 'rezolvata' ? 'verde' : ''}` }, c.stare_text)),
         c.de ? h('p', {}, perioada(c)) : null,
         MODULE.aviz && c.aviz ? h('p', { class: 'g-eticheta rosu' }, '🩺 Peste 3 zile: la revenire, cereți avizul epidemiologic de la medicul de familie.') : null,
-        h('p', { class: 'g-text' }, c.text),
+        h('p', { class: 'g-text', translate: 'no' }, c.text),
         h('p', { class: 'g-mic' }, `${c.semnatura ? c.semnatura + ' · ' : ''}${scurt(ziRo(c.created_at))} ${oraRo(c.created_at)}`),
         raspuns,
         h('div', { class: 'g-rand' },
