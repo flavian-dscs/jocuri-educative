@@ -153,7 +153,7 @@ function acasa(prima = false) {
       drum.tema ? h('span', { class: 'm-drum-tema', 'aria-hidden': 'true' }, drum.tema.emoji || '🌉') : null,
       h('span', { class: 'm-pietre' }, ...drum.pasi.map((d, i) => h('span', { class: `${i < drum.pas ? 'facut' : i === drum.pas ? 'acum' : ''} ${d.tema ? 'tema' : ''}` }, d.ic))),
       h('span', { class: 'm-play' }, drum.pas >= drum.pasi.length ? '🌟' : '▶')),
-    STARE.setari.joaca_libera ? h('nav', { class: 'm-casute' }, ...CASUTE.map(([id, ic, nume]) =>
+    STARE.setari.joaca_libera ? h('nav', { class: 'm-casute' }, ...[...CASUTE, ...(EU?.desene ? [['desene', '📺', 'Desene cu Kooli']] : [])].map(([id, ic, nume]) =>
       h('button', { class: `m-casuta c-${id}`, type: 'button', 'aria-label': nume, onclick: () => deschide(id) }, ic))) : null,
     STARE.noapte?.pornita && STARE.noapte.poate && deSeara() ? h('button', { class: 'm-luna', type: 'button', 'aria-label': 'Povestea de noapte', onclick: noapte }, '🌙') : null,
   );
@@ -289,6 +289,14 @@ async function deschide(id, laFinal = () => acasa(), extra = {}) {
     return activitate((loc, o) => {
       const j = joc(loc, { ...o, fel: id, n: 5, laFinal });
       urechea = j.urechea;
+    });
+  }
+  if (id === 'desene') {
+    // 📺 Desene cu Kooli (🎭 Teatrul lui Kooli): pe tot ecranul, peste activitate (minutele zilei curg ca la orice activitate)
+    const { deschideDesene } = await import('../teatru/ecran.js');
+    return activitate((loc, o) => {
+      const d = deschideDesene({ varsta: o.varsta, inapoi: () => acasa() });
+      o.laTimpGata(() => { d.inchide(); acasa(); });
     });
   }
   if (id === 'animale') {

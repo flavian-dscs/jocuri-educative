@@ -5,6 +5,16 @@
 // Textele cu **îngroșat** se scriu îngroșat.
 
 export const NOI = {
+  143: {
+    data: '30.12.2026',
+    familie: ['📺 **Desene cu Kooli** (deocamdată doar pentru testare, cu conturile demo): primele două desene animate ale serialului, „Norul care bombănea” (3–6 ani) și „Mărțișorul pierdut” (6–8 ani), desenate chiar în aplicație. Doar personajul care vorbește își mișcă gura; copilul răspunde la întrebarea lui Kooli atingând ecranul; la final, o joacă fără ecran și **Pentru părinte: întrebări la masă**. Până vin vocile, replicile apar scrise.'],
+    deTestat: [
+      'Acasă, cu un cont de părinte demo (din Școala demo): profilul copilului → plăcuța „📺 Desene cu Kooli”; deschideți ambele episoade pe telefon (vertical și culcat) și pe calculator.',
+      'În desen: ▶️/⏸️, săriți prin capitole din bara de jos, porniți/opriți CC; răspundeți la întrebarea lui Kooli (fețele, apoi pozele în ordine); verificați că doar cine vorbește mișcă gura.',
+      'La 3–6 ani (/mici, copil demo): căsuța 📺; minutele de desene intră în timpul zilei.',
+      'Pentru familiile adevărate desenele rămân ascunse până porniți „Desene cu Kooli” din Panoul platformei → „🧸 Produsele noi”.',
+    ],
+  },
   142: {
     data: '30.12.2026',
     scoala: ['🌐 **Aplicația vorbește și engleză, franceză și maghiară**: meniurile, butoanele și mesajele. Limba se alege din **Contul meu**, de pe pagina de intrare sau din meniul din stânga, și se ține minte în cont. Lecțiile, poveștile, jocurile și vocea lui Kooli rămân deocamdată în română.'],

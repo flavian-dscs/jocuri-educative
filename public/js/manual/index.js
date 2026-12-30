@@ -17,6 +17,12 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 143,
+    puncte: [
+      '📺 **Desene cu Kooli** (deocamdată doar pentru testare, cu conturile demo): primele două desene animate ale serialului, „Norul care bombănea” (3–6 ani) și „Mărțișorul pierdut” (6–8 ani), desenate chiar în aplicație. Doar personajul care vorbește își mișcă gura; copilul răspunde la întrebarea lui Kooli atingând ecranul; la final, o joacă fără ecran și **Pentru părinte: întrebări la masă**. Până vin vocile, replicile apar scrise.',
+    ],
+  },
+  {
     versiune: 142,
     puncte: [
       '🌐 Aplicația vorbește acum și **engleză, franceză și maghiară**: meniurile, butoanele și mesajele. Limba se alege din **Contul meu** (la școală, grădiniță și after-school), din zona părintelui (acasă) sau de pe pagina de intrare, și se ține minte în cont. Lecțiile, poveștile, jocurile și vocea lui Kooli rămân deocamdată în română.',

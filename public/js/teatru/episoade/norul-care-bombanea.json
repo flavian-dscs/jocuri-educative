@@ -1,0 +1,501 @@
+{
+  "id": "norul-care-bombanea",
+  "titlu": "Norul care bombănea",
+  "serie": "Kooli și Zum",
+  "nr": 1,
+  "varsta": [3, 6],
+  "ideea": "Când ești supărat, te oprești, respiri încet, spui ce simți și ce îți trebuie.",
+  "personaje": ["kooli", "zum", "bombanel", "ana", "matei", "inimi"],
+  "cartonas": [
+    "Cum arată fața ta când ești supărat?",
+    "Ce te ajută să te liniștești?",
+    "Jucați acasă „floarea și lumânarea”, de 3 ori: mirosiți floarea, apoi suflați încet în lumânare."
+  ],
+  "joaca": "„floarea și lumânarea”: respirați împreună de trei ori, încet.",
+  "scene": [
+    {
+      "id": "c01", "cadru": 1, "capitol": "Genericul", "loc": "poienita-zori", "min": 12,
+      "camera": { "la": "larg" },
+      "actori": [
+        { "p": "kooli", "x": 30, "y": 86, "emotie": "fericit" },
+        { "p": "zum", "x": 38, "y": 52, "emotie": "fericit" }
+      ],
+      "recuzita": [
+        { "r": "felinar", "id": "f1", "x": 45, "y": 87, "stare": "stins" },
+        { "r": "felinar", "id": "f2", "x": 60, "y": 87, "stare": "stins" },
+        { "r": "felinar", "id": "f3", "x": 75, "y": 87, "stare": "stins" }
+      ],
+      "pasi": [
+        { "cor": "Se-aprinde-o lumină, e Kooli, e Kooli! / Cu Zum, zbâr-zum, prin Orașul Isteț!", "muzica": "generic", "dur": 12, "fa": [
+          { "p": "kooli", "mergi": [40, 86], "la": 0.6, "dur": 1.6 },
+          { "p": "kooli", "gest": "arata", "la": 2.2 },
+          { "r": "f1", "stare": "aprins", "la": 2.6, "dur": 0.8, "sunet": "nota" },
+          { "p": "kooli", "gest": "jos", "la": 3.0 },
+          { "p": "kooli", "mergi": [55, 86], "la": 3.4, "dur": 1.6 },
+          { "p": "kooli", "gest": "arata", "la": 5.0 },
+          { "r": "f2", "stare": "aprins", "la": 5.4, "dur": 0.8, "sunet": "nota" },
+          { "p": "kooli", "gest": "jos", "la": 5.8 },
+          { "p": "kooli", "mergi": [70, 86], "la": 6.2, "dur": 1.6 },
+          { "p": "kooli", "gest": "arata", "la": 7.8 },
+          { "r": "f3", "stare": "aprins", "la": 8.2, "dur": 0.8, "sunet": "nota" },
+          { "p": "kooli", "gest": "salut", "la": 8.8 },
+          { "p": "zum", "mergi": [50, 40], "zbor": true, "la": 0.3, "dur": 2 },
+          { "p": "zum", "mergi": [66, 50], "zbor": true, "la": 2.6, "dur": 2 },
+          { "p": "zum", "mergi": [80, 38], "zbor": true, "la": 5, "dur": 2 },
+          { "p": "zum", "mergi": [76, 56], "zbor": true, "la": 7.4, "dur": 2 },
+          { "p": "zum", "misca": "tumba", "la": 9.6, "dur": 1 }
+        ] }
+      ]
+    },
+    {
+      "id": "c02", "cadru": 2, "capitol": "Ziua începe", "loc": "nisip", "min": 8,
+      "camera": { "de": "larg", "la": "mediu", "pe": [50, 66] },
+      "actori": [
+        { "p": "ana", "x": 37, "y": 90, "emotie": "fericit" },
+        { "p": "matei", "x": 63, "y": 90, "emotie": "fericit" },
+        { "p": "zum", "x": 50, "y": 50, "emotie": "fericit" },
+        { "p": "kooli", "x": 25, "y": 89, "emotie": "fericit", "ascuns": true }
+      ],
+      "recuzita": [
+        { "r": "castel", "id": "castel", "x": 50, "y": 93, "stare": "doua" },
+        { "r": "galeata", "x": 43, "y": 94, "cul": "#e86a4a" },
+        { "r": "galeata", "x": 57, "y": 94, "cul": "#2f55c8" }
+      ],
+      "pasi": [
+        { "dur": 2.6, "fa": [{ "p": "kooli", "intra": "stanga", "dur": 2.4 }] },
+        { "cine": "ana", "text": "Mai punem un turn! Unul înalt!", "emotie": "fericit", "gest": "sus", "fa": [{ "p": "matei", "misca": "da", "la": 1, "dur": 1.2 }] }
+      ]
+    },
+    {
+      "id": "c03", "cadru": 3, "loc": "nisip", "min": 7,
+      "camera": { "la": "mediu", "pe": [50, 66] },
+      "actori": [
+        { "p": "kooli", "x": 25, "y": 89, "emotie": "fericit" },
+        { "p": "ana", "x": 37, "y": 90, "emotie": "fericit" },
+        { "p": "matei", "x": 63, "y": 90, "emotie": "fericit", "gest": "tine" },
+        { "p": "zum", "x": 50, "y": 50, "emotie": "fericit" }
+      ],
+      "recuzita": [
+        { "r": "castel", "id": "castel", "x": 50, "y": 93, "stare": "doua" },
+        { "r": "galeata", "x": 43, "y": 94, "cul": "#e86a4a" },
+        { "r": "galeata", "x": 57, "y": 94, "cul": "#2f55c8" }
+      ],
+      "pasi": [
+        { "dur": 1.4, "fa": [{ "r": "castel", "stare": "trei", "la": 0.8, "dur": 0.4, "sunet": "clic" }, { "p": "matei", "gest": "jos", "la": 1.2 }] },
+        { "cine": "matei", "text": "Gata! E cel mai frumos castel!", "emotie": "fericit", "gest": "sus", "fa": [{ "p": "zum", "misca": "tumba", "la": 0.8, "dur": 1 }] }
+      ]
+    },
+    {
+      "id": "c04", "cadru": 4, "capitol": "Problema", "loc": "cer", "min": 9,
+      "camera": { "de": "larg", "la": "mediu", "pe": "bombanel" },
+      "actori": [
+        { "p": "bombanel", "x": 52, "y": 56, "emotie": "bosumflat", "gest": "incrucisat", "privire": "jos" }
+      ],
+      "pasi": [
+        { "pauza": 2.5, "muzica": "blanda" },
+        { "cine": "bombanel", "text": "Hmmf. Castel… Nimeni nu m-a chemat.", "emotie": "bosumflat" }
+      ]
+    },
+    {
+      "id": "c05", "cadru": 5, "loc": "cer", "min": 10,
+      "camera": { "de": "mediu", "la": "aproape", "pe": "bombanel", "dur": 6 },
+      "actori": [
+        { "p": "bombanel", "x": 52, "y": 56, "emotie": "bosumflat", "gest": "incrucisat", "privire": "jos" }
+      ],
+      "pasi": [
+        { "pauza": 10, "sunet": { "id": "brrrum", "la": 3 }, "fa": [{ "p": "bombanel", "misca": "umfla", "la": 1.5, "dur": 6 }] }
+      ]
+    },
+    {
+      "id": "c06", "cadru": 6, "loc": "nisip", "min": 8,
+      "camera": { "la": "larg" },
+      "actori": [
+        { "p": "bombanel", "x": 50, "y": 30, "emotie": "bosumflat", "gest": "incrucisat", "privire": "jos" },
+        { "p": "kooli", "x": 25, "y": 89, "emotie": "fericit" },
+        { "p": "ana", "x": 37, "y": 90, "emotie": "fericit" },
+        { "p": "matei", "x": 63, "y": 90, "emotie": "fericit" },
+        { "p": "zum", "x": 50, "y": 52, "emotie": "fericit" }
+      ],
+      "recuzita": [
+        { "r": "castel", "id": "castel", "x": 50, "y": 93, "stare": "trei" },
+        { "r": "galeata", "x": 43, "y": 94, "cul": "#e86a4a" },
+        { "r": "galeata", "x": 57, "y": 94, "cul": "#2f55c8" }
+      ],
+      "pasi": [
+        { "dur": 3, "sunet": "picaturi", "fa": [
+          { "p": "bombanel", "ploaie": "tare", "la": 0.3 },
+          { "r": "castel", "stare": "inmuiat", "la": 1, "dur": 4 },
+          { "p": "ana", "gest": "sus", "emotie": "mirat", "la": 1 },
+          { "p": "matei", "gest": "sus", "emotie": "mirat", "la": 1.1 },
+          { "p": "kooli", "emotie": "mirat", "la": 1.2 },
+          { "p": "zum", "mergi": [20, 60], "zbor": true, "emotie": "speriat", "la": 0.8, "dur": 1.2 }
+        ] },
+        { "cine": "ana", "text": "Ooo! Castelul nostru!", "emotie": "trist" }
+      ]
+    },
+    {
+      "id": "c07", "cadru": 7, "loc": "nisip", "min": 6,
+      "camera": { "la": "mediu", "pe": "matei" },
+      "actori": [
+        { "p": "bombanel", "x": 50, "y": 30, "emotie": "bosumflat", "gest": "incrucisat", "privire": "jos", "ploaie": "usoara" },
+        { "p": "kooli", "x": 25, "y": 89, "emotie": "mirat" },
+        { "p": "ana", "x": 37, "y": 90, "emotie": "trist" },
+        { "p": "matei", "x": 63, "y": 90, "emotie": "trist" },
+        { "p": "zum", "x": 20, "y": 60, "emotie": "speriat" }
+      ],
+      "recuzita": [{ "r": "castel", "id": "castel", "x": 50, "y": 93, "stare": "inmuiat" }],
+      "pasi": [
+        { "pauza": 0.8 },
+        { "cine": "matei", "text": "De ce plouă doar pe noi?", "emotie": "trist", "privire": "sus", "fa": [{ "p": "ana", "gest": "floare", "la": 1 }, { "p": "ana", "gest": "jos", "la": 2.4 }] }
+      ]
+    },
+    {
+      "id": "c08", "cadru": 8, "loc": "nisip", "min": 9,
+      "camera": { "de": "mediu", "la": "aproape", "pe": "kooli", "dur": 3 },
+      "actori": [
+        { "p": "kooli", "x": 25, "y": 89, "emotie": "ganditor", "gest": "barbie" },
+        { "p": "ana", "x": 37, "y": 90, "emotie": "trist" },
+        { "p": "matei", "x": 63, "y": 90, "emotie": "trist" }
+      ],
+      "recuzita": [{ "r": "castel", "id": "castel", "x": 50, "y": 93, "stare": "inmuiat" }],
+      "pasi": [
+        { "pauza": 1.5 },
+        { "cine": "kooli", "text": "Hmm… Ploaia asta pare supărată. Hai să aflăm!", "emotie": "ganditor", "fa": [{ "p": "kooli", "emotie": "curios", "gest": "sus", "la": 3.2 }] }
+      ]
+    },
+    {
+      "id": "c09", "cadru": 9, "capitol": "Prima încercare", "loc": "cer", "min": 11,
+      "camera": { "la": "larg" },
+      "actori": [
+        { "p": "bombanel", "x": 60, "y": 54, "emotie": "bosumflat", "gest": "incrucisat", "privire": "jos" },
+        { "p": "kooli", "x": 34, "y": 62, "emotie": "curios", "ascuns": true },
+        { "p": "zum", "x": 42, "y": 40, "emotie": "curios", "ascuns": true }
+      ],
+      "pasi": [
+        { "dur": 3.4, "sunet": "fâș", "fa": [
+          { "p": "zum", "intra": "jos", "zbor": true, "dur": 1.6 },
+          { "p": "kooli", "intra": "jos", "zbor": true, "la": 0.6, "dur": 2.4 }
+        ] },
+        { "cine": "zum", "text": "Zbâr-zum! Bombănel, de ce ne-ai stricat castelul?", "emotie": "bosumflat", "fa": [{ "p": "bombanel", "privire": "dreapta", "la": 1.5 }] }
+      ]
+    },
+    {
+      "id": "c10", "cadru": 10, "loc": "cer", "min": 10,
+      "camera": { "la": "larg" },
+      "actori": [
+        { "p": "bombanel", "x": 60, "y": 54, "emotie": "bosumflat", "gest": "incrucisat", "privire": "dreapta" },
+        { "p": "kooli", "x": 34, "y": 62, "emotie": "curios" },
+        { "p": "zum", "x": 42, "y": 40, "emotie": "curios" }
+      ],
+      "pasi": [
+        { "pauza": 0.8 },
+        { "cine": "bombanel", "text": "Nu știu! Sunt… sunt… hmmf!", "emotie": "bosumflat" },
+        { "dur": 2.5, "fa": [{ "p": "kooli", "privire": "zum", "emotie": "mirat" }, { "p": "zum", "privire": "kooli", "emotie": "mirat" }] }
+      ]
+    },
+    {
+      "id": "c11", "cadru": 11, "loc": "cer", "min": 8,
+      "camera": { "la": "mediu", "pe": [46, 46] },
+      "actori": [
+        { "p": "bombanel", "x": 60, "y": 54, "emotie": "bosumflat", "gest": "incrucisat", "privire": "dreapta" },
+        { "p": "kooli", "x": 34, "y": 62, "emotie": "fericit" },
+        { "p": "zum", "x": 42, "y": 40, "emotie": "curios" }
+      ],
+      "pasi": [
+        { "dur": 1.8, "fa": [{ "p": "kooli", "rot": 180, "dur": 1.2 }, { "p": "bombanel", "privire": "kooli", "la": 1.4 }] },
+        { "cine": "kooli", "text": "Uite! O flacără invers! Nu e amuzant?", "emotie": "fericit", "gest": "salut", "fa": [{ "p": "zum", "gest": "ochi", "la": 1.2 }] }
+      ]
+    },
+    {
+      "id": "c12", "cadru": 12, "loc": "cer", "min": 6,
+      "camera": { "la": "mediu", "pe": [46, 46] },
+      "actori": [
+        { "p": "bombanel", "x": 60, "y": 54, "emotie": "bosumflat", "gest": "incrucisat", "privire": "kooli" },
+        { "p": "kooli", "x": 34, "y": 62, "emotie": "fericit", "rot": 180 },
+        { "p": "zum", "x": 42, "y": 40, "emotie": "jenat", "gest": "ochi" }
+      ],
+      "pasi": [
+        { "dur": 1.2, "fa": [{ "p": "bombanel", "misca": "umfla", "dur": 3 }, { "p": "bombanel", "ploaie": "usoara", "la": 0.6 }] },
+        { "cine": "bombanel", "text": "Nu e amuzant deloc!", "emotie": "bosumflat", "fa": [{ "p": "kooli", "rot": 0, "la": 1.4, "dur": 1 }, { "p": "kooli", "emotie": "jenat", "la": 1.6 }, { "p": "zum", "gest": "jos", "la": 1 }] }
+      ]
+    },
+    {
+      "id": "c13", "cadru": 13, "capitol": "Ajutorul", "loc": "cer", "min": 12,
+      "camera": { "la": "larg" },
+      "actori": [
+        { "p": "bombanel", "x": 58, "y": 54, "emotie": "bosumflat", "gest": "incrucisat", "spate": true, "ploaie": "usoara" },
+        { "p": "kooli", "x": 30, "y": 62, "emotie": "jenat" },
+        { "p": "zum", "x": 38, "y": 42, "emotie": "curios" },
+        { "p": "inimi", "x": 80, "y": 58, "emotie": "fericit", "ascuns": true }
+      ],
+      "recuzita": [{ "r": "scara-curcubeu", "x": 67, "y": 78 }],
+      "pasi": [
+        { "dur": 3, "fa": [{ "p": "inimi", "intra": "jos", "dur": 2.8 }] },
+        { "cine": "inimi", "text": "Bună, Bombănel. Uneori nu știm cum se numește ce simțim. Te ajut?", "emotie": "fericit", "gest": "palma", "fa": [{ "p": "bombanel", "spate": false, "la": 4.5 }, { "p": "bombanel", "privire": "inimi", "emotie": "trist", "la": 4.6 }] }
+      ]
+    },
+    {
+      "id": "c14", "cadru": 14, "loc": "cer", "min": 9,
+      "camera": { "la": "larg" },
+      "actori": [
+        { "p": "bombanel", "x": 58, "y": 54, "emotie": "trist", "gest": "incrucisat", "privire": "inimi" },
+        { "p": "kooli", "x": 30, "y": 62, "emotie": "curios" },
+        { "p": "zum", "x": 38, "y": 42, "emotie": "curios" },
+        { "p": "inimi", "x": 80, "y": 58, "emotie": "fericit" }
+      ],
+      "recuzita": [
+        { "r": "scara-curcubeu", "x": 67, "y": 78 },
+        { "r": "cartonas", "id": "vesel", "fata": "vesel", "x": 64, "y": 18, "ascuns": true },
+        { "r": "cartonas", "id": "trist", "fata": "trist", "x": 75, "y": 18, "ascuns": true },
+        { "r": "cartonas", "id": "suparat", "fata": "suparat", "x": 86, "y": 18, "ascuns": true }
+      ],
+      "pasi": [
+        { "pauza": 1, "fa": [{ "p": "inimi", "gest": "sus", "la": 0.6 }] },
+        { "cine": "inimi", "text": "Vesel… trist… supărat. Tu cum te simți?", "emotie": "fericit", "dupa": 1.5, "fa": [
+          { "r": "vesel", "apare": true, "la": 0.1, "sunet": "clic" },
+          { "p": "bombanel", "privire": "sus", "la": 0.2 },
+          { "r": "trist", "apare": true, "la": 1.0, "sunet": "clic" },
+          { "r": "suparat", "apare": true, "la": 1.9, "sunet": "clic" },
+          { "p": "inimi", "gest": "palma", "la": 2.6 }
+        ] }
+      ]
+    },
+    {
+      "id": "c15", "cadru": 15, "loc": "cer", "min": 11,
+      "camera": { "la": "larg" },
+      "actori": [{ "p": "kooli", "x": 22, "y": 82, "emotie": "curios", "ascuns": true }],
+      "recuzita": [
+        { "r": "cartonas", "fata": "vesel", "x": 42, "y": 42, "s": 1.5 },
+        { "r": "cartonas", "fata": "trist", "x": 58, "y": 42, "s": 1.5 },
+        { "r": "cartonas", "fata": "suparat", "x": 74, "y": 42, "s": 1.5 }
+      ],
+      "pasi": [
+        { "dur": 1.6, "fa": [{ "p": "kooli", "intra": "stanga", "zbor": true, "dur": 1.5 }] },
+        { "cine": "kooli", "text": "Tu ce crezi? Cum se simte Bombănel?", "emotie": "curios", "privire": "camera", "gest": "palma", "asteapta": 5, "alegeri": [
+          { "id": "vesel", "fata": "vesel", "eticheta": "Vesel" },
+          { "id": "trist", "fata": "trist", "eticheta": "Trist" },
+          { "id": "suparat", "fata": "suparat", "eticheta": "Supărat" }
+        ] }
+      ]
+    },
+    {
+      "id": "c16", "cadru": 16, "loc": "cer", "min": 7,
+      "camera": { "la": "larg" },
+      "actori": [
+        { "p": "bombanel", "x": 58, "y": 54, "emotie": "bosumflat", "privire": "inimi" },
+        { "p": "kooli", "x": 30, "y": 62, "emotie": "curios" },
+        { "p": "zum", "x": 38, "y": 42, "emotie": "curios" },
+        { "p": "inimi", "x": 80, "y": 58, "emotie": "fericit" }
+      ],
+      "recuzita": [
+        { "r": "scara-curcubeu", "x": 67, "y": 78 },
+        { "r": "cartonas", "fata": "vesel", "x": 64, "y": 18 },
+        { "r": "cartonas", "fata": "trist", "x": 75, "y": 18 },
+        { "r": "cartonas", "id": "suparat", "fata": "suparat", "x": 86, "y": 18 }
+      ],
+      "pasi": [
+        { "dur": 1.2, "fa": [{ "p": "bombanel", "gest": "arata", "privire": "sus", "la": 0.2 }, { "r": "suparat", "stare": "ales", "la": 0.6, "sunet": "clic" }] },
+        { "cine": "bombanel", "text": "Supărat. Asta sunt. Supărat!", "emotie": "bosumflat", "fa": [{ "p": "inimi", "misca": "da", "la": 2, "dur": 1.2 }] }
+      ]
+    },
+    {
+      "id": "c17", "cadru": 17, "loc": "cer", "min": 6,
+      "camera": { "la": "mediu", "pe": [68, 44] },
+      "actori": [
+        { "p": "bombanel", "x": 58, "y": 54, "emotie": "bosumflat", "privire": "inimi" },
+        { "p": "inimi", "x": 80, "y": 58, "emotie": "curios" }
+      ],
+      "recuzita": [{ "r": "scara-curcubeu", "x": 67, "y": 78 }],
+      "pasi": [
+        { "pauza": 1.2 },
+        { "cine": "inimi", "text": "Și de ce ești supărat?", "emotie": "curios", "gest": "palma" }
+      ]
+    },
+    {
+      "id": "c18", "cadru": 18, "loc": "cer", "min": 9,
+      "camera": { "la": "aproape", "pe": "bombanel" },
+      "actori": [{ "p": "bombanel", "x": 58, "y": 54, "emotie": "trist", "privire": "jos", "ploaie": "usoara" }],
+      "pasi": [
+        { "pauza": 1, "fa": [{ "p": "bombanel", "misca": "lacrima", "la": 0.4, "dur": 2.6 }] },
+        { "cine": "bombanel", "text": "Toți se joacă jos. Eu sunt sus, singur. Nimeni nu m-a chemat.", "emotie": "trist" }
+      ]
+    },
+    {
+      "id": "c19", "cadru": 19, "capitol": "Rezolvarea", "loc": "cer", "min": 15,
+      "camera": { "la": "larg" },
+      "actori": [
+        { "p": "kooli", "x": 22, "y": 64, "emotie": "fericit" },
+        { "p": "zum", "x": 33, "y": 46, "emotie": "fericit" },
+        { "p": "bombanel", "x": 54, "y": 56, "emotie": "trist", "privire": "inimi", "ploaie": "usoara" },
+        { "p": "inimi", "x": 80, "y": 58, "emotie": "fericit" }
+      ],
+      "recuzita": [{ "r": "scara-curcubeu", "x": 67, "y": 78 }],
+      "pasi": [
+        { "pauza": 0.6 },
+        { "cine": "inimi", "text": "Când suntem supărați, respirăm încet. Mirosim floarea… și suflăm în lumânare.", "emotie": "fericit", "fa": [
+          { "p": "inimi", "gest": "floare", "la": 2.4 },
+          { "p": "bombanel", "misca": "respira", "la": 3, "dur": 2.4 },
+          { "p": "zum", "misca": "respira", "la": 3, "dur": 2.4 },
+          { "p": "inimi", "gest": "lumanare", "la": 4.4 }
+        ] },
+        { "dur": 4.5, "sunet": "fâș", "fa": [
+          { "p": "bombanel", "misca": "respira", "dur": 4.2 },
+          { "p": "zum", "misca": "respira", "dur": 4.2 },
+          { "p": "kooli", "misca": "respira", "dur": 4.2 },
+          { "p": "bombanel", "ploaie": null, "emotie": "neutru", "la": 3 },
+          { "p": "inimi", "gest": "jos", "la": 4 }
+        ] }
+      ]
+    },
+    {
+      "id": "c20", "cadru": 20, "loc": "cer", "min": 8,
+      "camera": { "la": "mediu", "pe": [28, 50] },
+      "actori": [
+        { "p": "kooli", "x": 22, "y": 64, "emotie": "fericit" },
+        { "p": "zum", "x": 33, "y": 46, "emotie": "fericit", "privire": "kooli" },
+        { "p": "bombanel", "x": 54, "y": 56, "emotie": "neutru", "privire": "kooli" },
+        { "p": "inimi", "x": 80, "y": 58, "emotie": "fericit" }
+      ],
+      "recuzita": [{ "r": "scara-curcubeu", "x": 67, "y": 78 }],
+      "pasi": [
+        { "dur": 1.6, "sunet": "fâș", "fa": [{ "p": "zum", "gest": "lumanare" }, { "p": "kooli", "misca": "apleaca", "la": 0.2, "dur": 1.4 }, { "p": "zum", "gest": "jos", "la": 1.4 }] },
+        { "cine": "kooli", "text": "Ehei! Nu în mine, Zum! Eu sunt o flacără adevărată!", "emotie": "fericit", "fa": [
+          { "p": "zum", "gest": "gura", "misca": "rade", "la": 0.6, "dur": 2.5 },
+          { "p": "bombanel", "emotie": "jenat", "la": 1.4 }
+        ] }
+      ]
+    },
+    {
+      "id": "c21", "cadru": 21, "loc": "cer", "min": 20,
+      "camera": { "la": "larg" },
+      "actori": [
+        { "p": "kooli", "x": 22, "y": 64, "emotie": "fericit" },
+        { "p": "zum", "x": 33, "y": 46, "emotie": "fericit" },
+        { "p": "bombanel", "x": 54, "y": 56, "emotie": "jenat" },
+        { "p": "inimi", "x": 80, "y": 58, "emotie": "fericit" }
+      ],
+      "recuzita": [{ "r": "scara-curcubeu", "x": 67, "y": 78 }],
+      "pasi": [
+        { "pauza": 0.5, "fa": [
+          { "p": "kooli", "misca": "leagana", "la": 0.3, "dur": 17.5 },
+          { "p": "zum", "misca": "leagana", "la": 0.3, "dur": 17.5 },
+          { "p": "bombanel", "misca": "leagana", "la": 0.3, "dur": 17.5 },
+          { "p": "inimi", "misca": "leagana", "la": 0.3, "dur": 17.5 }
+        ] },
+        { "cine": "inimi", "canta": "Când sunt supărat, mă opresc, / respir încet și spun ce simt!", "emotie": "fericit" },
+        { "cine": "inimi", "canta": "Când sunt supărat, mă opresc, / respir încet și spun ce simt!", "emotie": "fericit" }
+      ]
+    },
+    {
+      "id": "c22", "cadru": 22, "capitol": "Finalul", "loc": "cer", "min": 9,
+      "camera": { "la": "mediu", "pe": "bombanel" },
+      "actori": [
+        { "p": "kooli", "x": 30, "y": 62, "emotie": "fericit" },
+        { "p": "bombanel", "x": 54, "y": 56, "emotie": "jenat", "privire": "jos" },
+        { "p": "inimi", "x": 80, "y": 58, "emotie": "fericit" }
+      ],
+      "recuzita": [{ "r": "scara-curcubeu", "x": 67, "y": 78 }],
+      "pasi": [
+        { "pauza": 1 },
+        { "cine": "bombanel", "text": "Ana! Matei! Iertați-mă pentru castel. Pot să mă joc și eu?", "emotie": "jenat", "privire": "jos", "gest": "palma" }
+      ]
+    },
+    {
+      "id": "c23", "cadru": 23, "loc": "nisip", "min": 8,
+      "camera": { "la": "mediu", "pe": [50, 70] },
+      "actori": [
+        { "p": "ana", "x": 37, "y": 90, "emotie": "fericit", "privire": "sus" },
+        { "p": "matei", "x": 63, "y": 90, "emotie": "fericit", "privire": "sus" }
+      ],
+      "recuzita": [{ "r": "castel", "id": "castel", "x": 50, "y": 93, "stare": "inmuiat" }],
+      "pasi": [
+        { "pauza": 0.8 },
+        { "cine": "ana", "text": "Da! Și știi ce? Nisipul ud e mai bun de construit!", "emotie": "fericit", "privire": "sus", "gest": "palnie", "fa": [{ "p": "matei", "misca": "sari", "la": 2.4, "dur": 0.7 }, { "p": "matei", "misca": "sari", "la": 3.2, "dur": 0.7 }] }
+      ]
+    },
+    {
+      "id": "c24", "cadru": 24, "loc": "nisip", "min": 12,
+      "camera": { "la": "larg" },
+      "actori": [
+        { "p": "bombanel", "x": 50, "y": 30, "emotie": "fericit", "privire": "jos" },
+        { "p": "kooli", "x": 24, "y": 89, "emotie": "fericit" },
+        { "p": "ana", "x": 37, "y": 90, "emotie": "fericit" },
+        { "p": "matei", "x": 63, "y": 90, "emotie": "fericit" },
+        { "p": "zum", "x": 70, "y": 56, "emotie": "fericit" }
+      ],
+      "recuzita": [
+        { "r": "castel", "id": "castel", "x": 50, "y": 93, "stare": "inmuiat" },
+        { "r": "curcubeu", "id": "curcubeu", "x": 50, "y": 46, "stare": "ascuns" }
+      ],
+      "pasi": [
+        { "muzica": "vesela", "dur": 12, "sunet": "picaturi", "fa": [
+          { "p": "bombanel", "ploaie": "buna", "la": 0.4 },
+          { "p": "ana", "gest": "tine", "la": 1.5 },
+          { "p": "matei", "gest": "tine", "la": 1.7 },
+          { "p": "kooli", "mergi": [29, 89], "la": 1, "dur": 1.6 },
+          { "p": "kooli", "gest": "tine", "la": 2.6 },
+          { "p": "zum", "mergi": [56, 60], "zbor": true, "la": 1.4, "dur": 1.8 },
+          { "r": "castel", "stare": "nou", "la": 3.6, "dur": 3, "sunet": "clic" },
+          { "p": "bombanel", "ploaie": null, "la": 6.6 },
+          { "r": "curcubeu", "stare": "aparut", "la": 6.8, "dur": 2.5, "sunet": "sclipici" },
+          { "p": "ana", "gest": "jos", "la": 7 },
+          { "p": "matei", "gest": "jos", "la": 7.1 },
+          { "p": "kooli", "gest": "sus", "la": 7.4 },
+          { "p": "zum", "misca": "tumba", "la": 8, "dur": 1 }
+        ] }
+      ]
+    },
+    {
+      "id": "c25", "cadru": 25, "loc": "nisip", "min": 7,
+      "camera": { "la": "larg" },
+      "actori": [
+        { "p": "bombanel", "x": 50, "y": 30, "emotie": "fericit", "privire": "jos" },
+        { "p": "kooli", "x": 29, "y": 89, "emotie": "fericit" },
+        { "p": "ana", "x": 37, "y": 90, "emotie": "fericit" },
+        { "p": "matei", "x": 63, "y": 90, "emotie": "fericit" },
+        { "p": "zum", "x": 70, "y": 56, "emotie": "fericit" }
+      ],
+      "recuzita": [
+        { "r": "castel", "id": "castel", "x": 50, "y": 93, "stare": "nou" },
+        { "r": "curcubeu", "x": 50, "y": 46, "stare": "aparut" }
+      ],
+      "pasi": [
+        { "pauza": 0.6 },
+        { "cine": "matei", "text": "Uite, Bombănel! Turnul ăsta e al tău!", "emotie": "fericit", "privire": "bombanel", "gest": "arata", "fa": [{ "p": "bombanel", "misca": "sclipeste", "la": 2, "dur": 2 }] }
+      ]
+    },
+    {
+      "id": "c26", "cadru": 26, "loc": "cer", "min": 7,
+      "camera": { "de": "mediu", "la": "aproape", "pe": "bombanel", "dur": 4 },
+      "actori": [{ "p": "bombanel", "x": 54, "y": 56, "emotie": "fericit", "privire": "jos" }],
+      "pasi": [
+        { "pauza": 1.2 },
+        { "cine": "bombanel", "text": "Hmmf… adică… mulțumesc!", "emotie": "jenat", "fa": [{ "p": "bombanel", "emotie": "fericit", "la": 1.8 }] }
+      ]
+    },
+    {
+      "id": "c27", "cadru": 27, "capitol": "Azi am aflat", "loc": "poienita", "min": 16,
+      "camera": { "de": "larg", "la": "mediu", "pe": "kooli", "dur": 3 },
+      "actori": [
+        { "p": "kooli", "x": 50, "y": 88, "emotie": "fericit" },
+        { "p": "zum", "x": 58, "y": 77, "emotie": "fericit" }
+      ],
+      "recuzita": [
+        { "r": "felinar", "id": "f1", "x": 30, "y": 88, "stare": "aprins" },
+        { "r": "felinar", "id": "f2", "x": 70, "y": 88, "stare": "aprins" }
+      ],
+      "pasi": [
+        { "pauza": 0.8 },
+        { "cine": "kooli", "text": "Azi am aflat că, atunci când ești supărat, respiri încet și spui ce simți. Tu ce faci când ești supărat?", "emotie": "fericit", "privire": "camera", "gest": "palma" },
+        { "cine": "zum", "text": "Zbâr-zum! Pe mâine!", "emotie": "fericit", "privire": "camera", "gest": "salut" },
+        { "muzica": "final", "dur": 3, "fa": [
+          { "r": "f1", "stare": "stins", "la": 0.4, "dur": 0.2 },
+          { "r": "f2", "stare": "stins", "la": 0.4, "dur": 0.2 },
+          { "r": "f1", "stare": "aprins", "la": 1.0, "dur": 0.3 },
+          { "r": "f2", "stare": "aprins", "la": 1.0, "dur": 0.3 },
+          { "p": "kooli", "gest": "salut", "la": 0.6 }
+        ] }
+      ]
+    }
+  ]
+}

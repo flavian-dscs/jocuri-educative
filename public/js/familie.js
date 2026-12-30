@@ -4895,6 +4895,24 @@ async function benziFamilie(c) {
     pagina(card(h('p', { class: 'f-centru' }, '⚡ Kooli Fulger vine curând!'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Înapoi'))));
   }
 }
+/** 📺 Desene cu Kooli (🎭 Teatrul lui Kooli): episoade de 5 minute, desenate în aplicație. Doar cu comutatorul DESENE. */
+async function deseneFamilie(c) {
+  Kooli.cititor?.opreste?.();
+  let ramas = null;
+  try {
+    ramas = (await api(`/copii/${c.id}/joc/timp`, { sec: 0 })).ramas;
+  } catch {}
+  if (ramas === 0) return gataPeAzi(c);
+  try {
+    const { deschideDesene } = await import('./teatru/ecran.js');
+    // minutele de desene intră în timpul de ecran al zilei (⏱️ în colț); la final, „Gata pe azi”
+    let d = null;
+    const ceas = cronometruJoc(c, ramas, () => { d?.inchide(); gataPeAzi(c); });
+    d = deschideDesene({ varsta: (c.grade ?? 0) + 6, insigna: ceas.pill, inapoi: () => { ceas.opreste(); acasa(c); } });
+  } catch {
+    pagina(card(h('p', { class: 'f-centru' }, '📺 Desenele vin curând!'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Înapoi'))));
+  }
+}
 async function scriemFamilie(c) {
   pagina(card(h('p', { class: 'f-centru se-incarca' }, 'Se încarcă…')));
   try {
@@ -4921,6 +4939,7 @@ function jocuriCard(c) {
     h('a', { class: 'f-joc lectii', href: `/lectie-animata.html?copil=${c.id}` }, h('span', { class: 'ic' }, '🎬'), h('b', {}, 'Lecții animate'), h('small', {}, 'Cu profesorii materiilor ⭐')),
     h('button', { class: 'f-joc povesti', onclick: cuTimp(() => povestiEcran(c)) }, h('span', { class: 'ic' }, '📚'), h('b', {}, 'Povești'), h('small', {}, 'Ascultă, citește, răspunde')),
     h('button', { class: 'f-joc benzi', onclick: cuTimp(() => benziFamilie(c)) }, h('span', { class: 'ic' }, '⚡'), h('b', {}, 'Kooli Fulger'), h('small', {}, 'Benzi desenate · episod nou lunea')),
+    EU?.desene ? h('button', { class: 'f-joc desene', onclick: cuTimp(() => deseneFamilie(c)) }, h('span', { class: 'ic' }, '📺'), h('b', {}, 'Desene cu Kooli'), h('small', {}, 'Desene animate de 5 minute')) : null,
     h('button', { class: 'f-joc scriem', onclick: cuTimp(() => scriemFamilie(c)) }, h('span', { class: 'ic' }, '✍️'), h('b', {}, 'Scriem'), h('small', {}, 'Litere și cifre cu degetul')),
     h('button', { class: 'f-joc muzeu', onclick: cuTimp(() => modul('muzeu').then((M) => M.muzeuEcran(c, { pagina, api, acasa, confetti: confettiSimplu })).then(() => introJoc('muzeu'))) }, h('span', { class: 'ic' }, '🏛️'), h('b', {}, 'Muzeul meu'), h('small', {}, 'Dinozauri și multe altele')),
     daca('lume', h('button', { class: 'f-joc lume', onclick: () => lumeEcran(c) }, h('span', { class: 'ic' }, '🏗️'), h('b', {}, 'Lumea Cuburilor'), h('small', {}, 'Construiește-ți insula'))),

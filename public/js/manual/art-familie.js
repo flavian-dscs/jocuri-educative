@@ -919,4 +919,25 @@ export default [
       'Deocamdată se traduc meniurile, butoanele și mesajele. Lecțiile, poveștile, întrebările din jocuri și vocea lui Kooli rămân în limba română.',
     ],
   },
+  {
+    id: 'familie-desene',
+    titlu: 'Cum se uită copilul la desenele cu Kooli?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'desene animate desen animat episod episoade teatrul lui kooli serial film video televizor norul care bombanea martisorul pierdut subtitrare volum capitole kooli fulger zum bombanel',
+    pasi: [
+      'Din profilul copilului (6–10 ani), apăsați plăcuța **Desene cu Kooli**. La cei mici (3–6 ani), copilul atinge căsuța 📺 de pe ecranul lui.',
+      'Se deschide **📺 Desene cu Kooli**: lista episoadelor, fiecare cu vârsta potrivită (de exemplu 3–6 ani sau 6–8 ani). Episoadele potrivite copilului sunt primele și au chenar galben.',
+      'Atingeți episodul, apoi butonul mare ▶️. Același buton (sau atingerea imaginii) oprește desenul.',
+      'Jos sunt bara cu capitolele (atingeți o bucată ca să săriți acolo), **CC** (subtitrarea pornită sau oprită) și volumul. ✕ vă duce înapoi la listă.',
+      'Pe parcurs, Kooli îl întreabă pe copil ceva („Tu ce crezi?”) și apar butoane mari peste imagine: copilul atinge răspunsul. Dacă nu atinge nimic, desenul merge mai departe singur.',
+      'La final apar o joacă fără ecran și **Pentru părinte: întrebări la masă**: trei întrebări despre episod, pentru discuția de acasă. 🔁 pornește episodul încă o dată, 📺 vă duce la listă.',
+    ],
+    note: [
+      'Un episod are în jur de 5 minute și nu pornește singur următorul. Minutele de desene intră în timpul de ecran al zilei.',
+      'Personajele sunt desenate în aplicație (nu e un film descărcat), așa că un episod se încarcă repede, și pe internet slab.',
+      'Vocile personajelor vin în curând. Până atunci, gura lor se mișcă după cuvinte, iar replicile apar scrise dedesubt: citiți-le împreună cu copilul.',
+      'Desenele se deschid treptat: până atunci, plăcuța nu apare.',
+    ],
+  },
 ];
