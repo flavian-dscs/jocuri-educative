@@ -327,11 +327,13 @@ function lunaPlata(x, d) {
         ...optionale.map((o) => rand(o.grup ? o.nume : `Opțional: ${o.nume}`, lei(o.pret))),
         x.frati ? rand('Reducerea pentru frați', `−${lei(x.frati)}`) : null,
         x.scutire ? rand(`${P ? 'Reducere' : 'Scutire'}: ${x.scutire}%`, `−${lei(x.reducere || 0)}`) : null, // suma în lei, ca rândurile să dea totalul (testarea v139)
+        x.credit ? rand('Plătit în plus luna trecută', `−${lei(x.credit)}`) : null, // 💵 se scade singur, după reducere
         rand(h('b', {}, 'Total de plată'), h('b', {}, x.de_plata < 0 ? '0 lei' : lei(x.de_plata))))),
     x.de_plata < 0 ? h('span', { class: 'g-mic' }, `Rămân ${lei(-x.de_plata)} în avans, pentru luna următoare.`) : null,
+    x.credit_ramas ? h('span', { class: 'g-mic' }, `Din ce ați plătit în plus rămân ${lei(x.credit_ramas)}; se scad din luna următoare.`) : null,
     x.plati?.length ? h('div', {}, h('b', { class: 'g-mic' }, 'Plățile primite:'),
       h('ul', { class: 'g-lista g-linii' }, ...x.plati.map((p) => h('li', { class: 'g-rand' }, h('span', {}, `${scurt(p.zi)} · ${p.metoda_text}${p.document ? ` · nr. ${p.document}` : ''}`), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-nowrap' }, lei(p.suma)))))) : null,
-    x.stare === 'nimic' ? null : h('span', {}, x.plus ? `Ați plătit în plus ${lei(x.plus)}. Suma nu se scade singură din luna următoare: grădinița vă spune dacă o scade sau v-o returnează.` : x.rest ? h('b', {}, `Rest de plată: ${lei(x.rest)}`) : '✓ Nu mai aveți nimic de plată pentru această lună.'),
+    x.stare === 'nimic' ? null : h('span', {}, x.plus ? `Ați plătit cu ${lei(x.plus)} mai mult; suma se scade din luna următoare.` : x.rest ? h('b', {}, `Rest de plată: ${lei(x.rest)}`) : '✓ Nu mai aveți nimic de plată pentru această lună.'),
     x.rest && d.plata.cont && x !== d.plata.luni[0] ? h('span', { class: 'g-mic' }, 'La detaliile plății scrieți: ', h('b', {}, x.referinta)) : null);
 }
 function plata(d) {
