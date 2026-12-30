@@ -392,10 +392,11 @@ function unesteCopii(din, spre) {
     require('./harta-mea');
     require('./stiai');
     require('./muzeu');
+    require('./nivel-potrivit'); // 🎯 nivelul ales de părinte și cel potrivit pe materii merg cu copilul (testarea v139)
     run('UPDATE timp_bonus SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     run('UPDATE test_saptamana SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     run('UPDATE test_unitate SET student_id = ? WHERE student_id = ?', spre.id, din.id);
-    for (const t of ['drum', 'timp_zi', 'zile_active', 'daily', 'fise_familie', 'animata_nivel', 'recap_familie', 'recap_familie_zi', 'album_lectii', 'album_animate', 'abtibilduri_joc', 'trofee_saptamana', 'povesti_copil', 'povesti_zi', 'scriem_copil', 'cufar_jocuri', 'unitati_copil', 'recomandare_parinte', 'stiai_zi', 'muzeu_exponate', 'muzeu_duel', 'noapte_povesti']) {
+    for (const t of ['drum', 'timp_zi', 'zile_active', 'daily', 'fise_familie', 'animata_nivel', 'recap_familie', 'recap_familie_zi', 'album_lectii', 'album_animate', 'abtibilduri_joc', 'trofee_saptamana', 'povesti_copil', 'povesti_zi', 'scriem_copil', 'cufar_jocuri', 'unitati_copil', 'recomandare_parinte', 'stiai_zi', 'muzeu_exponate', 'muzeu_duel', 'noapte_povesti', 'nivel_potrivit', 'nivel_potrivit_ales']) {
       run(`UPDATE OR IGNORE ${t} SET student_id = ? WHERE student_id = ?`, spre.id, din.id);
       run(`DELETE FROM ${t} WHERE student_id = ?`, din.id);
     }

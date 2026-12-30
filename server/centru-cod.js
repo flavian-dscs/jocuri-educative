@@ -147,7 +147,8 @@ function pentruCopil(studentId) {
 }
 
 // ---------------------------------------------------------------- cifrele pentru centru și pentru platformă
-const PLATESTE = "p.abonament IN ('active', 'trialing', 'past_due')";
+// creditul centrului vine doar din abonamente plătite: perioada de probă (trialing) nu se numără (testarea v139, ca în manual)
+const PLATESTE = "p.abonament IN ('active', 'past_due')";
 function cifre(orgId) {
   const conectate = one('SELECT COUNT(DISTINCT parent_id) AS n FROM centru_familie f JOIN gr_copii c ON c.id = f.centru_copil_id WHERE c.org_id = ?', orgId).n;
   const aduse = one('SELECT COUNT(*) AS n FROM parents WHERE venit_din_org = ?', orgId).n;

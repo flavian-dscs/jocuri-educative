@@ -267,7 +267,9 @@ function pentruParinte(c, cuTeme = true) {
   const r = one('SELECT sosit_la, plecat_la, luat_de FROM as_preluare WHERE copil_id = ? AND zi = ?', c.id, zi);
   // 🔐 codurile de predare: doar la after-school (cuTeme)
   if (cuTeme) asiguraCoduri(c.id);
-  return { azi: r ? { sosit_la: r.sosit_la, plecat_la: r.plecat_la, luat_de: r.plecat_la ? r.luat_de : '' } : null, persoane: persoaneOut(c.id, false, cuTeme), coduri_zi: cuTeme ? coduriZi(c.id, zi, true) : [], relatii: RELATII, max: MAX_PERSOANE, teme: cuTeme ? temeCopil(c, zi) : [] };
+  // absent azi (notat de educatoare/animator): părintele nu mai vede „nu a ajuns încă” (testarea v139)
+  const absent = !r && !!one('SELECT 1 AS x FROM gr_prezenta WHERE copil_id = ? AND zi = ? AND prezent = 0', c.id, zi);
+  return { azi: r ? { sosit_la: r.sosit_la, plecat_la: r.plecat_la, luat_de: r.plecat_la ? r.luat_de : '' } : null, absent_azi: absent, persoane: persoaneOut(c.id, false, cuTeme), coduri_zi: cuTeme ? coduriZi(c.id, zi, true) : [], relatii: RELATII, max: MAX_PERSOANE, teme: cuTeme ? temeCopil(c, zi) : [] };
 }
 
 // ---------------------------------------------------------------- AS3. temele pe copil

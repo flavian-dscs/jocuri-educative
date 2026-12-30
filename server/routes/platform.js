@@ -196,6 +196,8 @@ router.post('/orgs', async (req, res) => {
       f.notes,
     );
     const orgId = Number(r.lastInsertRowid);
+    // 🏡 grădinița privată se poate alege de la început (testarea v139; altfel o alege directorul, din „⚙️ Tipul grădiniței”)
+    if (f.type === 'gradinita' && (body.privat === true || body.privat === 'true' || body.privat === 'on')) run('UPDATE organizations SET privat = 1 WHERE id = ?', orgId);
     log(req.user.id, orgId, 'școală creată', { name: f.name });
 
     if (body.license) {

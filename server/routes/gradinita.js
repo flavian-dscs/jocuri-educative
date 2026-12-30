@@ -118,8 +118,12 @@ function centruInscriere(req) {
   return c;
 }
 router.get('/inscriere/:cod', (req, res) => res.json(I.formular(centruInscriere(req))));
-router.post('/inscriere/:cod', (req, res) => res.status(201).json({ cod: I.trimite(centruInscriere(req), req.body || {}, req.ip).cod }));
-router.get('/inscriere-stare/:cod', (req, res) => res.json(I.stare(req.params.cod, tip, req.ip)));
+// la grădiniță, familia citește „grădinița”, nu „centrul” (mesajele de eroare și pagina stării; testarea v139)
+const textFamilie = (o) => (AS ? o : JSON.parse(JSON.stringify(o), (k, v) => (typeof v === 'string' && !['cod', 'centru', 'mesaj'].includes(k) ? I.laGradinita(v) : v)));
+router.post('/inscriere/:cod', (req, res) => {
+  try { res.status(201).json({ cod: I.trimite(centruInscriere(req), req.body || {}, req.ip).cod }); } catch (e) { if (!AS && e?.message) e.message = I.laGradinita(e.message); throw e; }
+});
+router.get('/inscriere-stare/:cod', (req, res) => res.json(textFamilie(I.stare(req.params.cod, tip, req.ip))));
 
 // ---------------------------------------------------------------- de aici: doar cu cont
 router.use(requireUser);
@@ -203,7 +207,8 @@ router.get('/:orgId', (req, res) => {
   const grupe = G.grupeleVazute(req.user, g).map((x) => ({
     ...G.grupaOut(x, tip),
     cereri_noi: one("SELECT COUNT(*) AS n FROM gr_cereri WHERE grupa_id = ? AND stare = 'noua'", x.id).n,
-    notata_azi: !!one('SELECT 1 AS x FROM gr_zi_notata WHERE grupa_id = ? AND zi = ?', x.id, zi),
+    // sosirile notate (after-school, „🚪 Sosiri”) trec copiii prezenți: ziua contează ca notată (testarea v139)
+    notata_azi: !!one('SELECT 1 AS x FROM gr_zi_notata WHERE grupa_id = ? AND zi = ?', x.id, zi) || !!one('SELECT 1 AS x FROM gr_prezenta p JOIN gr_copii c ON c.id = p.copil_id WHERE c.grupa_id = ? AND c.activ = 1 AND p.zi = ?', x.id, zi),
     prezenti_azi: one('SELECT COUNT(*) AS n FROM gr_prezenta p JOIN gr_copii c ON c.id = p.copil_id WHERE c.grupa_id = ? AND c.activ = 1 AND p.zi = ? AND p.prezent = 1', x.id, zi).n,
   }));
   res.json({
@@ -326,9 +331,10 @@ router.post('/:orgId/grupe/:gid/import', (req, res) => {
   if (!req.body?.confirm) return res.json(r); // întâi previzualizarea
   const loc = 40 - one('SELECT COUNT(*) AS n FROM gr_copii WHERE grupa_id = ? AND activ = 1', gr.id).n;
   if (r.copii.length > loc) throw new HttpError(400, `În grupă mai sunt locuri pentru ${Math.max(0, loc)} copii (cel mult 40).`);
-  for (const c of r.copii) G.adaugaCopil(req.gradinita, gr, c);
-  log(req.user.id, req.gradinita.id, 'import copii (' + CE + ')', { grupa: gr.nume, n: r.copii.length });
-  res.status(201).json({ adaugati: r.copii.length });
+  let adaugati = 0; // 🛡️ „✓ Adaugă N copii” apăsat de două ori: copiii adăugați tocmai acum se sar (testarea v139)
+  for (const c of r.copii) { try { G.adaugaCopil(req.gradinita, gr, c); adaugati++; } catch (e) { if (e.status !== 409) throw e; } }
+  log(req.user.id, req.gradinita.id, 'import copii (' + CE + ')', { grupa: gr.nume, n: adaugati });
+  res.status(201).json({ adaugati });
 });
 router.put('/:orgId/grupe/:gid/copii/:cid', (req, res) => {
   const g = req.gradinita;
@@ -679,7 +685,7 @@ router.get('/:orgId/hrana/portii', (req, res) => {
 // ---------------------------------------------------------------- 🍲 hrana: contribuția pe lună, zilele libere
 // 🎒 la after-school, aceleași rute sunt „💳 Încasările”: abonamentul pe program, masa, opționalele, reducerea pentru frați
 const BIROU_HRANA = ['director', 'secretariat', 'contabilitate'];
-function veziHrana(g) { if (!BIROU_HRANA.includes(g.role) && g.role !== 'superadmin') throw new HttpError(403, AS ? 'Încasările le văd administratorul, recepția și contabilitatea.' : 'Hrana o văd directorul, secretariatul și contabilitatea.'); }
+function veziHrana(g) { if (!BIROU_HRANA.includes(g.role) && g.role !== 'superadmin') throw new HttpError(403, AS ? 'Încasările le văd administratorul, recepția și contabilitatea.' : g.privat ? 'Situația lunară de plată și opționalele le văd directorul, secretariatul și contabilitatea.' : 'Hrana o văd directorul, secretariatul și contabilitatea.'); }
 const editHrana = (g) => { if (!['director', 'contabilitate', 'superadmin'].includes(g.role)) throw new HttpError(403, AS ? 'Prețurile, reducerile și închiderea lunii le fac administratorul și contabilitatea.' : 'Tarifele, scutirile și închiderea lunii le fac directorul și contabilitatea.'); };
 router.get('/:orgId/hrana/luna/:luna', (req, res) => {
   veziHrana(req.gradinita);

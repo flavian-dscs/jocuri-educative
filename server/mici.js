@@ -91,6 +91,8 @@ function stare(s) {
 function salveazaSetari(s, b = {}) {
   const prem = F.premiumCopil(s.id);
   const v = setari(s.id);
+  // vârsta se verifică înainte de orice scriere: o vârstă greșită nu lasă salvate nici minutele (testarea v139)
+  if ('varsta' in b && !Produse.VARSTE.includes(Number(b.varsta))) throw Object.assign(new Error('Vârsta este între 3 și 6 ani.'), { status: 400 });
   if ('minute' in b) {
     const n = b.minute == null ? null : Number(b.minute);
     if (n != null && !MINUTE_PREMIUM.includes(n)) throw Object.assign(new Error('Alegeți 5, 10, 15 sau 20 de minute.'), { status: 400 });

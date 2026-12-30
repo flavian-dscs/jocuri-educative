@@ -95,6 +95,10 @@ const MAX_MESAJ = 500;
 const NIVELURI_DORITE = { mica: 'Grupa mică', mijlocie: 'Grupa mijlocie', mare: 'Grupa mare' };
 
 const eAS = (g) => (g.tip || g.type) === 'after_school';
+/** La grădiniță, textele pentru familie spun „grădinița”, nu „centrul” (testarea v139). */
+const laGradinita = (s) => String(s)
+  .replace(/\bCentrului\b/g, 'Grădiniței').replace(/\bCentrul\b/g, 'Grădinița').replace(/\bcentrului\b/g, 'grădiniței')
+  .replace(/\bcentrul\b/g, 'grădinița').replace(/\bla centru\b/g, 'la grădiniță').replace(/\bde centru\b/g, 'de grădiniță').replace(/\bcentru\b/g, 'grădiniță');
 /** Înscrierile: la after-school și la grădinița privată; la grădinița de stat, nu. */
 const are = (g) => eAS(g) || !!g.privat;
 function cuInscrieri(g) {
@@ -471,6 +475,6 @@ function demo(org, grupe, acceptat) {
 }
 
 module.exports = {
-  STARI, STARI_FAMILIE, LUNI_PASTRARE, MIN_SECUNDE, NIVELURI_DORITE, are, cuInscrieri, setari, salveazaSetari, linkNou, locuri, programeCuPret,
+  laGradinita, STARI, STARI_FAMILIE, LUNI_PASTRARE, MIN_SECUNDE, NIVELURI_DORITE, are, cuInscrieri, setari, salveazaSetari, linkNou, locuri, programeCuPret,
   centruDupaCod, formular, trimite, stare, lista, schimba, muta, accepta, sterge, curata, noi, demo, jeton, codCerere, normCod, luniInainte,
 };

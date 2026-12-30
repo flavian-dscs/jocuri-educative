@@ -56,7 +56,7 @@ const STIL = `
 .j3-grup.bine { border-color: #16a34a; background: #ecfdf3; }
 .j3-grup.nu { animation: jg-scutura .35s; }
 .j3-grup b { position: absolute; top: 8px; right: 14px; font-size: clamp(1.6rem, 5vh, 3rem); color: #3b0f80; }
-.j3-lab { --l: min(calc((90vw - 28px) / var(--col)), calc(54vh / var(--rand)), 150px); display: grid; grid-template-columns: repeat(var(--col), var(--l)); grid-auto-rows: var(--l); justify-content: center; width: max-content; margin: 1vh auto 0; border: 5px solid #3b0f80; border-radius: 12px; background: #fff; touch-action: none; user-select: none; -webkit-user-select: none; }
+.j3-lab { --l: min(calc((90vw - 28px) / var(--col)), calc(44vh / var(--rand)), 150px); display: grid; grid-template-columns: repeat(var(--col), var(--l)); grid-auto-rows: var(--l); justify-content: center; width: max-content; margin: 1vh auto 0; border: 5px solid #3b0f80; border-radius: 12px; background: #fff; touch-action: none; user-select: none; -webkit-user-select: none; }
 .j3-cel { position: relative; display: grid; place-items: center; width: var(--l); height: var(--l); border: 3px solid transparent; padding: 0; margin: 0; font: inherit; font-size: calc(var(--l) * .55); line-height: 1; background: none; cursor: pointer; box-sizing: border-box; touch-action: none; }
 .j3-cel.zn { border-top-color: #3b0f80; } .j3-cel.ze { border-right-color: #3b0f80; } .j3-cel.zs { border-bottom-color: #3b0f80; } .j3-cel.zv { border-left-color: #3b0f80; }
 .j3-cel.drum { background: #fde68a; }

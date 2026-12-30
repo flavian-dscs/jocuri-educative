@@ -714,7 +714,7 @@
       opresteVocea();
       evidentiaza();
       nod.classList.add('raspuns-dat');
-      const expl = ex.explicatie || (!corect && greseli ? `Ai avut ${greseli === 1 ? 'o greșeală' : `${greseli} greșeli`}. Uită-te la perechile corecte!` : null);
+      const expl = [!corect && greseli ? `Ai avut ${greseli === 1 ? 'o greșeală' : `${greseli} greșeli`}. Uită-te la perechile corecte!` : null, ex.explicatie].filter(Boolean).join(' ') || null;
       if (expl && !opts.faraExplicatie) nod.append(el('div', { class: 'explicatie' }, '💡 ', expl));
       opts.onRaspuns?.(corect, corect ? ex.correctIndex : -1);
     }
@@ -1006,7 +1006,11 @@
     // acasă: clasa copilului, toate materiile ei (sau doar cea aleasă), cei doi jucători din aplicația familiei
     if (ACASA) {
       const g = disponibile(ACASA.clasa).length ? ACASA.clasa : [2, 1, 3, 4, 0].find((x) => disponibile(x).length) ?? 2;
-      const subjects = ACASA.materie && disponibile(g).includes(ACASA.materie) ? [ACASA.materie] : disponibile(g);
+      // fără limbile opționale (franceză, germană, spaniolă, italiană) în amestec: copilul nu le învață pe toate (testarea v139);
+      // rămân dacă le alege el anume. Limba modernă a clasei (engleza) rămâne.
+      const OPTIONALE = new Set(['franceza', 'germana', 'spaniola', 'italiana']);
+      const toate = disponibile(g).filter((m) => !OPTIONALE.has(m));
+      const subjects = ACASA.materie && disponibile(g).includes(ACASA.materie) ? [ACASA.materie] : toate.length ? toate : disponibile(g);
       const altul = ACASA.mod === 'singur' ? '' : ACASA.cu || 'Prietenul';
       const [st, dr] = RETEA && ACASA.parte === 'right' ? [altul, ACASA.eu] : [ACASA.eu, altul];
       setari = { ...setari, grade: g, subjects: subjects.length ? subjects : setari.subjects, teams: { left: { name: st, players: [st] }, right: { name: dr, players: [dr] } } };

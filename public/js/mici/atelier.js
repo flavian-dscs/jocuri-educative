@@ -24,6 +24,7 @@ const MENIU = [
   { id: 'liber', ic: '🧱', eticheta: 'Construiesc liber', culoare: '#ffe3c7' },
   { id: 'model', ic: '👀', eticheta: 'Fă ca mine', culoare: '#d6e8ff' },
   { id: 'galerie', ic: '🖼️', eticheta: 'Construcțiile mele', culoare: '#ecdcff' },
+  { id: 'pas3d', ic: '🔧', eticheta: 'Pas cu pas', culoare: '#d7f5cf' },
 ];
 
 // ------------------------------------------------------------------ desenul pieselor (același pentru scenă, tavă și galerie)
@@ -240,9 +241,37 @@ export function atelierEcran(loc, o) {
     o.urechea(() => spune(SA.randulTau));
     loc.replaceChildren(h('nav', { class: 'm-joaca m-atelier-meniu' }, ...MENIU.map((m) => h('button', {
       class: `m-joc-joaca a-${m.id}`, type: 'button', 'aria-label': m.eticheta, style: { background: m.culoare },
-      onclick: () => (ton('atinge'), m.id === 'galerie' ? galerie() : !o.maiPoate() ? o.laFinal() : scena(m.id)),
+      onclick: () => (ton('atinge'), m.id === 'galerie' ? galerie() : !o.maiPoate() ? o.laFinal() : m.id === 'pas3d' ? pasCuPas() : scena(m.id)),
     }, m.ic))));
   };
+
+  // ---------------------------------------------------------------- 🔧 Pas cu pas (piese 3D, fișele „Piese de construit” pe vârstă)
+  // Copilul alege desenul unei construcții; piesele pasului apar șterse și o atingere oriunde pune piesa cea mai apropiată.
+  // Fără întrebare scrisă la final (cei mici nu citesc încă) și fără bănuți: confetti, laudă și intră în jurnalul zilei.
+  async function pasCuPas() {
+    opreste();
+    loc.replaceChildren(h('div', { class: 'm-incarca' }, '🔧'));
+    const [{ fiseNivel, cartonas, STIL_CARTONASE }, { nivelDupaVarsta }] = await Promise.all([import('../piese/fisa.mjs'), import('../piese/piese.mjs')]);
+    const fise = await fiseNivel(nivelDupaVarsta(o.varsta || 5));
+    if (!loc.isConnected) return;
+    if (!document.getElementById('m-piese-stil')) document.head.append(h('style', { id: 'm-piese-stil' }, `${STIL_CARTONASE} .m-piese .pf-cartonas small { display: none; }`));
+    o.urechea(() => spune(SA.randulTau));
+    const inapoi = h('button', { class: 'm-btn mare verde', type: 'button', 'aria-label': 'Înapoi la atelier', onclick: () => (ton('atinge'), meniu()) }, '🧱');
+    loc.replaceChildren(h('div', { class: 'pf-lista m-piese' }, ...fise.map((f) => cartonas(f, () => (ton('atinge'), construieste(f))))), h('div', { class: 'm-rand' }, inapoi));
+  }
+  async function construieste(f) {
+    const { atelier } = await import('../piese/atelier.mjs');
+    const zona = h('div');
+    loc.replaceChildren(zona, h('div', { class: 'm-rand' }, h('button', { class: 'm-btn mare verde', type: 'button', 'aria-label': 'Altă construcție', onclick: () => (ton('atinge'), pasCuPas()) }, '🔧')));
+    atelier(zona, {
+      fisa: f, cuIntrebare: false, ton: (fel) => ton(fel === 'gata' || fel === 'bine' ? 'bine' : 'atinge'),
+      laGata: () => {
+        o.bucurie(true);
+        spune(LAUDE_ATELIER[laudaRand++ % LAUDE_ATELIER.length]);
+        o.facut?.('joaca', f.id, f.titlu); // 🌼 construcția terminată intră în jurnalul zilei (ca o joacă)
+      },
+    });
+  }
 
   // ---------------------------------------------------------------- 🖼️ Construcțiile mele
   async function galerie() {

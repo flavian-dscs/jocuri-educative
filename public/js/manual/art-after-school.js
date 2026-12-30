@@ -141,7 +141,7 @@ export default [
     ],
     note: [
       'Așa, un copil de la CP și unul de clasa a IV-a joacă în aceeași echipă, fiecare la nivelul lui. La CP și clasa I, citiți întrebarea cu voce tare.',
-      'Întrebările sunt din lecțiile sKOOLplay pentru clasele primare. Steluțele sunt ale echipei, nu ale copilului, și nu se salvează nicăieri: nu e un clasament. Se ține minte doar câte runde a jucat grupa în ziua aceea (pentru raportul lunii și pentru 🗺️ Expediția grupei).',
+      'Întrebările sunt din exercițiile lecțiilor sKOOLplay pentru clasele primare (doar cele care se înțeleg fără desenul lecției). Steluțele sunt ale echipei, nu ale copilului, și nu se salvează nicăieri: nu e un clasament. Se ține minte doar câte runde a jucat grupa în ziua aceea (pentru raportul lunii și pentru 🗺️ Expediția grupei).',
       'Recomandăm cel mult 15–20 de minute pe tabletă, apoi jocul fără ecran. Jocurile fără ecran nu cer materiale (cel mult o minge) și au o variantă pentru cei mici.',
     ],
   },
@@ -188,13 +188,31 @@ export default [
     ],
   },
   {
+    id: 'after-school-piese',
+    titlu: 'Cum lucrăm cu copiii „🔧 Piese de construit”, cu piese adevărate sau pe ecran?',
+    roluri: ['profesor', 'director'],
+    pagini: [],
+    cuvinte: 'piese de construit cuburi caramizi butoni constructii plan pas cu pas fisa tipareste proiector tabla 3d atelier turn pod simetrie numere inmultire fractii arii lego constructor club atelierul de construit',
+    pasi: [
+      'În meniul din stânga apăsați **Piese de construit**.',
+      'Alegeți clasa de sus (CP – clasa a IV-a) și atingeți o fișă: lista pieselor, pașii desenați, o întrebare legată de programă (numărat, simetrie, înmulțire, fracții, arii) și o provocare pentru după.',
+      'Pentru lucrul în perechi, apăsați **🖨️ Tipărește fișa**; merg piese de construit de orice marcă, cu butoni.',
+      'Pe proiector apăsați **📽️ Pe tablă, pas cu pas**, apoi **⛶ Ecran întreg**: copiii vin pe rând, aleg mărimea și culoarea și pun piesa pasului. La final, toată grupa răspunde la întrebare.',
+    ],
+    note: [
+      'Pentru opt săptămâni la rând, porniți clubul 🔧 Atelierul de construit din Cluburi: turnuri, poduri, simetrie, numere din butoni, vehicule, orașul grupei și expoziția pentru familii.',
+      'Nu se salvează nimic despre copii și nu se dau note.',
+      'Acasă, copilul găsește aceleași fișe la jocuri (cu abonamentul de familie).',
+    ],
+  },
+  {
     id: 'after-school-cluburi',
     titlu: 'Cum pornim un club pe 8 săptămâni (de exemplu, Clubul de șah sau Micii exploratori)?',
     roluri: ['director', 'profesor'],
     pagini: [],
     cuvinte: 'cluburi club kit kituri sah clubul de sah opțional optional 8 saptamani sedinta sedinte fisa animatorului plan materiale proiector tabla probleme mat turneu diploma de participare micii exploratori povesti teatru micii ingineri jocurile bunicilor mesaj familii spectacol expozitie ziua jocurilor 6 sedinte club vechi',
     pasi: [
-      'În meniul din stânga apăsați **🎓 Cluburi**. Vedeți cluburile pornite și cele 5 kituri, fiecare de 8 săptămâni: ♟️ Clubul de șah, 🔬 Micii exploratori, 🎭 Povești și teatru, 🏗️ Micii ingineri și 🎲 Jocurile bunicilor.',
+      'În meniul din stânga apăsați **🎓 Cluburi**. Vedeți cluburile pornite și cele 6 kituri, fiecare de 8 săptămâni: ♟️ Clubul de șah, 🔬 Micii exploratori, 🎭 Povești și teatru, 🏗️ Micii ingineri, 🎲 Jocurile bunicilor și 🔧 Atelierul de construit.',
       'Ca să vedeți ce cuprinde un kit înainte de a-l porni, apăsați **👀 Vezi fișele**.',
       'Apăsați **▶ Pornește clubul** la kitul ales și alegeți pentru cine: o grupă, câțiva copii aleși sau (administratorul) copiii unui opțional. Puteți lega clubul de un opțional existent și alege ziua primei ședințe, apoi apăsați din nou **▶ Pornește clubul**.',
       'Pe pagina clubului se deschide săptămâna de acum. Fișa animatorului are scopul, materialele, planul de 45–60 de minute (încălzirea, activitatea principală, jocul, încheierea), ce e pe ecran și ce se face fără ecran, sfaturi pentru cei mici (CP–I) și pentru cei mari (III–IV) și activitățile legate din „💡 Idei după teme”.',
@@ -300,7 +318,7 @@ export default [
       'Tot acolo vedeți câte familii s-au conectat, câte au venit prin after-school și câte credite aveți.',
     ],
     note: [
-      'Un credit = o familie venită prin after-school care are abonament Premium plătit. Creditele se scad din abonamentul after-school-ului (de exemplu, 10 credite = o lună gratuită).',
+      'Un credit = o familie venită prin after-school care are abonament Premium plătit (perioada de probă nu se numără). Creditele se scad din abonamentul after-school-ului (de exemplu, 10 credite = o lună gratuită).',
       'Nu vedeți numele familiilor și nici cine plătește: doar cifrele.',
       'Copiii nu văd nimic din toate acestea: nici pe tableta after-school-ului, nici în raportul de seară. Oferta apare doar pe pagina părintelui.',
       'Animatorii nu văd cifrele; le vede administratorul.',

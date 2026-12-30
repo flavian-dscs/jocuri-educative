@@ -112,7 +112,7 @@ const LECTIA_RAZBOI = 'razboiul';
 const PROBLEME_PE_ZI = 3; // pe fiecare nivel
 const BANI_PROBLEMA = 2;
 const PROBLEME_PLATITE = 6; // probleme plătite pe zi (toate nivelurile)
-const PRAGURI_SERIE = [[3, 5], [7, 10], [14, 20], [30, 30]]; // zile la rând → bănuți
+const PRAGURI_SERIE = [[3, 5], [7, 10], [14, 20], [30, 30]]; // zile cu șah (oricare, nu la rând) → bănuți
 const BANI_PARTIDA = [3, 5, 8]; // victorie cu Poni, pe niveluri
 const PARTIDE_PLATITE = 4; // victorii plătite pe zi
 const LECTIA_PARTIDE = 'matul'; // partidele adevărate se deschid după lecția despre mat
@@ -377,17 +377,13 @@ function rezolvare(x) {
 const mutariMat2 = (b) => (Array.isArray(b.mutari) && b.mutari.length >= 1 && b.mutari.length <= 2 && b.mutari.every((m) => m && typeof m === 'object') ? b.mutari : null);
 const nivelDeschis = (centuri, n) => testare() || centuri.has(P.NIVELURI[n - 1].treapta);
 
-/** Seria: zile la rând (până azi, sau până ieri dacă azi încă n-a rezolvat nimic) cu cel puțin o problemă rezolvată. */
+/**
+ * Zilele cu șah: câte zile (oricare, nu neapărat la rând) a rezolvat copilul cel puțin o problemă. Fără serie care se
+ * pierde: o zi sărită nu șterge nimic (regula „fără presiune”, testarea v139). Pragurile de bănuți merg după aceste zile.
+ */
 function serie(id) {
   const zile = new Set(all('SELECT DISTINCT zi FROM sah_probleme WHERE student_id = ? AND stele > 0', id).map((r) => nrZi(r.zi)));
-  const azi = nrZi(ziRo());
-  let d = zile.has(azi) ? azi : azi - 1;
-  let n = 0;
-  while (zile.has(d)) {
-    n++;
-    d--;
-  }
-  return { zile: n, azi: zile.has(azi) };
+  return { zile: zile.size, azi: zile.has(nrZi(ziRo())) };
 }
 
 function stareProbleme(s, centuri = null) {

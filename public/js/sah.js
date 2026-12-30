@@ -270,9 +270,8 @@ function problemeZilei(c, st) {
   return h('section', { class: 'sah-zilei' },
     h('div', { class: 'sah-zilei-cap' },
       h('div', {}, h('b', {}, '🧩 Problemele zilei'), h('small', {}, `Câte 3 pe fiecare nivel, noi în fiecare zi · azi ai rezolvat ${facute}`)),
-      h('div', { class: `sah-serie${P.serie_azi ? ' azi' : ''}`, title: 'Zile la rând cu cel puțin o problemă rezolvată' }, h('b', {}, `🔥 ${P.serie}`), h('small', {}, P.serie === 1 ? 'zi la rând' : 'zile la rând'))),
-    !P.serie_azi && P.serie ? h('p', { class: 'sah-zilei-nota' }, `Rezolvă o problemă azi ca să nu pierzi seria de ${P.serie} ${P.serie === 1 ? 'zi' : 'zile'}! 🔥`) : null,
-    urm ? h('p', { class: 'sah-zilei-nota mic' }, `La ${urm.zile} zile la rând: +${urm.bani} 💰`) : null,
+      h('div', { class: `sah-serie${P.serie_azi ? ' azi' : ''}`, title: 'Zile în care ai rezolvat cel puțin o problemă (nu trebuie să fie la rând)' }, h('b', {}, `♟️ ${P.serie}`), h('small', {}, P.serie === 1 ? 'zi cu șah' : 'zile cu șah'))),
+    urm ? h('p', { class: 'sah-zilei-nota mic' }, `La ${urm.zile} zile cu șah: +${urm.bani} 💰 (oricând, nu trebuie să fie la rând)`) : null,
     h('div', { class: 'sah-niveluri' }, ...P.niveluri.map((n) => h('button', {
       class: `sah-nivel${n.deschis ? '' : ' inchis'}`,
       style: `--nivel:${n.culoare}`,

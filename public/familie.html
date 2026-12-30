@@ -1236,6 +1236,7 @@
   .f-diploma { display: none; }
   /* 🧭 Harta mea (părinte) + De exersat azi (copil) */
   .f-hm-tab { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
+  @media (min-width: 900px) { .f-hm-tab { flex-wrap: wrap; overflow-x: visible; } } /* pe calculator, toate materiile la vedere (testarea v139) */
   .f-hm-chip { flex: none; border: 2px solid #e2e8f0; background: #fff; border-radius: 999px; padding: 6px 12px; font: inherit; font-weight: 800; cursor: pointer; display: flex; gap: 6px; align-items: center; }
   .f-hm-chip.activ { border-color: #2563eb; background: #eff6ff; color: #1d4ed8; }
   .f-hm-chip b { font-size: .75rem; background: #dcfce7; color: #166534; border-radius: 999px; padding: 1px 7px; }

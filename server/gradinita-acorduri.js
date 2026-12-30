@@ -142,6 +142,8 @@ function salveaza(user, g, id, b) {
     if (b.cheie && !model) throw new HttpError(400, 'Modelul nu există.');
     if (model && one('SELECT 1 AS x FROM gr_acorduri WHERE org_id = ? AND cheie = ?', g.id, model.cheie)) throw new HttpError(409, 'Acordul acesta este deja în listă.');
     const { titlu, text } = valideaza({ titlu: b.titlu ?? model?.titlu, text: b.text ?? model?.text });
+    // 🛡️ „+ Adaugă acordul” apăsat de două ori nu face două acorduri la fel (testarea v139)
+    if (one('SELECT 1 AS x FROM gr_acorduri WHERE org_id = ? AND activ = 1 AND titlu = ? AND text = ?', g.id, titlu, text)) throw new HttpError(409, 'Acordul acesta este deja în listă.');
     const nou = Number(run('INSERT INTO gr_acorduri (org_id, cheie, titlu, text, created_by) VALUES (?, ?, ?, ?, ?)', g.id, model?.cheie || null, titlu, text, user.id).lastInsertRowid);
     run('INSERT INTO gr_acord_versiuni (acord_id, versiune, titlu, text, de) VALUES (?, 1, ?, ?, ?)', nou, titlu, text, user.id);
     return { acord: acordOut(one('SELECT * FROM gr_acorduri WHERE id = ?', nou)), versiune_noua: false };
@@ -214,6 +216,8 @@ function raspunde(c, acordId, b) {
   if (!a) throw new HttpError(404, 'Acordul nu există.');
   if (Number(b.versiune) !== a.versiune) throw new HttpError(409, 'Textul acordului s-a schimbat între timp. Citiți-l din nou și răspundeți la textul de acum.');
   if (!['da', 'nu'].includes(b.raspuns)) throw new HttpError(400, 'Alegeți „Da” sau „Nu”.');
+  // cifrele se verifică pe textul scris, înainte ca nume1 să scoată un CNP: semnătura cu numere se refuză, nu se curăță
+  if (/\d{3,}/.test(String(b.semnatura ?? ''))) throw new HttpError(400, 'Scrieți doar numele, fără CNP, serie de buletin sau alte numere.');
   const semnatura = G.nume1(b.semnatura, 80);
   if (/\d{3,}/.test(semnatura)) throw new HttpError(400, 'Scrieți doar numele, fără CNP, serie de buletin sau alte numere.');
   if (semnatura.replace(/[^\p{L}]/gu, '').length < 3) throw new HttpError(400, 'Scrieți numele dumneavoastră ca semnătură (de exemplu „Ana Popescu, mama”).');

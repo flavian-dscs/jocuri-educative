@@ -17,6 +17,17 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 140,
+    puncte: [
+      '🔧 **Piese de construit** (în meniul clasei, la „Pe tablă”): 96 de fișe pentru piese cu butoni, de orice marcă, pe niveluri de la grădiniță la clasa a IV-a. Fișa clasei și a clasei de dinainte se tipăresc (lista pieselor, pașii, întrebarea de la final) sau se arată pe tablă, pas cu pas, în 3D.',
+      '🧩 **Formatele noi de întrebări**, mai curate: la „Adevărat sau nu?” răspunsul propus nu se mai lipește de cuvântul dinainte; la „Dreapta numerelor” „✔ Gata” merge și la capătul din stânga; la „Unește perechile” apare întâi mesajul despre greșeală; la silabe, cuvântul se scrie întreg.',
+      '🏆 Clasamentul clasei: un dublu clic trimite o singură cerere; îl pot porni sau opri învățătorul clasei și directorul.',
+      '⏱️ La **Unelte**, butoanele cronometrului sunt mai mari, pentru deget, pe telefon.',
+      '👪 **Pentru familii**: „🔧 Piese de construit” și acasă (după plan în 3D, construit liber, cu piese adevărate), plus reparațiile din testarea completă a aplicației.',
+      'Restul noutăților sunt pentru grădinițe (Piese de construit pe grupe, reparațiile la grădinița privată și de stat) și after-school-uri (clubul „🔧 Atelierul de construit”); le găsiți în manualele lor.',
+    ],
+  },
+  {
     versiune: 139,
     puncte: [
       '🧩 **Formate noi de întrebări în jocurile clasei**: pe lângă variante, apar Adevărat sau nu?, Unește perechile, Ordonează (numere sau cuvintele unei propoziții, cu indiciul „literă mare la început, punct la sfârșit”), Sortează în coșuri, Dreapta numerelor și Scrie răspunsul. La pornirea jocului alegeți „Doar clasice” sau „Amestecate”.',

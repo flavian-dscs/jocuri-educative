@@ -5,6 +5,13 @@ Cerută de Flavian: ce au aplicațiile din România și din străinătate, ce pu
 [`gradinite.md`](gradinite.md) (16 aplicații), [`after-school.md`](after-school.md), [`jocuri-3-6.md`](jocuri-3-6.md)
 (15 aplicații internaționale, 8 produse românești). Ce nu s-a putut verifica direct e marcat în fișiere.
 
+## 🧭 Nou (29.12.2026, după v139): toată aplicația, comparată cu piața din România și din străinătate
+
+[`analiza-v139.md`](analiza-v139.md): ce e nou pe piață în 2025–2026 (59 de surse), comparația modul cu modul (școala,
+grădinița de stat și privată, after-school-ul, acasă 6–10 și 3–6) și propunerile, cu primele 15 în ordinea recomandată
+și 7 lucruri de hotărât de Flavian (§5.1). Pe scurt: dosarul de achiziție pentru școli și primării, abonamentul din prima
+de carieră, tabăra de vacanță la after-school, registrul incidentelor și al medicamentelor, pachetul „Școala după școală”.
+
 ## 🎮 Nou (29.12.2026): conținutul jocurilor și al activităților
 
 [`continut-jocuri-2027.md`](continut-jocuri-2027.md): cât conținut avem (numărat din cod), cât au alții (20 de aplicații

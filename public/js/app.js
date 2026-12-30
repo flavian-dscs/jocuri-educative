@@ -26,6 +26,7 @@ const raport = laCerere('./views/raport.js', 'raportPage');
 const { unelte } = laCerere('./views/unelte.js', 'unelte');
 const { mascotaPagina } = laCerere('./views/mascota.js', 'mascotaPagina');
 const { expeditiePagina } = laCerere('./views/expeditie.js', 'expeditiePagina');
+const { piesePagina } = laCerere('./views/piese.js', 'piesePagina');
 const { povestiPagina } = laCerere('./views/povesti.js', 'povestiPagina');
 const { stelePagina } = laCerere('./views/stele.js', 'stelePagina');
 const { aziPagina } = laCerere('./views/azi.js', 'aziPagina');
@@ -127,6 +128,7 @@ const routes = [
   ['/clasa/:id/unelte', unelte],
   ['/clasa/:id/mascota', mascotaPagina],
   ['/clasa/:id/expeditie', expeditiePagina],
+  ['/clasa/:id/piese', piesePagina],
   ['/clasa/:id/povesti', povestiPagina],
   ['/clasa/:id/stele', stelePagina],
   ['/clasa/:id/azi', aziPagina],
@@ -617,7 +619,7 @@ function layout(main, path, routeOrgId) {
   const role = u.is_superadmin && !org ? 'superadmin' : org?.role;
   const orgS = structura && (state.orgs.find((o) => o.id === structura.scoala) || gradinitaBirou(structura.scoala));
   const grMeniu = gr || (structura && (orgS || u.is_superadmin)
-    ? { id: structura.scoala, gid: structura.gid, name: structura.nume, role: orgS?.role || 'director', structura: structura.scoala !== structura.gid, privat: structura.privat, doarPontaj: !!orgS?.doarPontaj }
+    ? { id: structura.scoala, gid: structura.gid, name: structura.nume, role: orgS?.role || 'director', structura: structura.scoala !== structura.gid, privat: structura.privat, doarPontaj: !!orgS?.doarPontaj, laScoala: structura.scoala !== structura.gid && state.orgs.some((o) => o.id === structura.scoala) }
     : null);
   if (grMeniu) sections.push(meniuBirouGradinita(grMeniu, navLink, grup));
   else if (orgId && (org || (u.is_superadmin && routeOrgId))) {
@@ -768,7 +770,9 @@ function meniuBirouGradinita(g, navLink, grup) {
           navLink(`${base}/salarii`, '💶', 'Salarii (EduSAL)'),
           navLink(`${base}/rapoarte`, '📊', 'Rapoarte'),
         ])
-      : navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora'));
+      : navLink(`${base}/plata-cu-ora`, '🕐', 'Plata cu ora'),
+    // 🏫 drumul înapoi: prima pagină a școlii închide meniul grădiniței (testarea v139, C-21)
+    g.laScoala ? navLink(base, '🏫', 'Înapoi la școală') : null);
 }
 
 // ---------- Grupurile din meniu: 🗂️ Biroul școlii și 💼 Contabilitate ----------
@@ -855,6 +859,7 @@ function meniuClasa(orgId, path, navLink) {
       navLink(`${b}/unelte`, '🧰', 'Unelte pentru tablă'),
       navLink(`${b}/mascota`, '🐣', 'Mascota clasei'),
       navLink(`${b}/expeditie`, '🧭', 'Expediția clasei'),
+      navLink(`${b}/piese`, '🔧', 'Piese de construit'),
       titlu('Lecții și teme'),
       navLink(`${b}/planificare`, '📅', 'Planificarea calendaristică'),
       navLink(`${b}/recapitulare`, '🔁', 'Recapitularea de azi'),

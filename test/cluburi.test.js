@@ -1,5 +1,5 @@
 'use strict';
-// 🎓 Cluburile after-school-ului (A2): kiturile pe săptămâni (toate cinci cu 8 ședințe; un club pornit cu 6 rămâne cu 6), pornirea pentru
+// 🎓 Cluburile after-school-ului (A2): kiturile pe săptămâni (toate șase cu 8 ședințe; un club pornit cu 6 rămâne cu 6), pornirea pentru
 // o grupă sau pentru copii aleși, bifa „✓ Am făcut ședința”, săptămâna la care a ajuns clubul, mesajul către familii (prin
 // anunțuri și notificări), rolurile (administratorul și animatorii; recepția, contabilitatea și alt after-school: 403),
 // rândul de pe pagina familiei, diplomele (aceeași pentru toți, după ultima ședință) și demo-ul (șahul la săptămâna 3).
@@ -20,8 +20,8 @@ const IDEI = new Set(require('../server/idei-after-school').ACTIVITATI.map((a) =
 const fara = (s) => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const CLASAMENT = /\b(clasament\w*|castigator\w*|castigatoare|invingator\w*|campion\w*|podium\w*|medali\w*|primul loc|locul (i|1|intai)|cel mai bun|cei mai buni|cea mai buna|cel mai rapid|cei mai rapizi|punctaj\w*|scor\w*|premiul? (i|1|intai))\b/;
 
-test('kiturile: toate cinci au câte 8 ședințe complete; toate câmpurile, 45–60 de minute, fără sedilă, fără clasament', () => {
-  assert.deepEqual(KITURI.map((k) => k.id), ['sah', 'exploratori', 'teatru', 'ingineri', 'bunici']);
+test('kiturile: toate șase au câte 8 ședințe complete; toate câmpurile, 45–60 de minute, fără sedilă, fără clasament', () => {
+  assert.deepEqual(KITURI.map((k) => k.id), ['sah', 'exploratori', 'teatru', 'ingineri', 'bunici', 'piese']);
   assert.equal(KIT.sah.sedinte.length, 8);
   assert.ok(KIT.sah.complet);
   for (const k of KITURI) {
@@ -147,7 +147,7 @@ test('cluburile: pornirea, bifa, săptămâna, mesajul către familii, rolurile,
     // lista: kiturile, grupele și copiii animatorului (doar ai grupei lui)
     let r = await A('GET', url);
     assert.equal(r.status, 200);
-    assert.equal(r.body.kituri.length, 5);
+    assert.equal(r.body.kituri.length, 6);
     assert.deepEqual(r.body.grupe.map((x) => x.nume), ['Grupa Șahiștilor']);
     assert.ok(!r.body.copii.some((c) => c.nume.includes('Teodosie')));
     assert.equal(r.body.poate.din_optional, false);

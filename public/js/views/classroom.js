@@ -181,8 +181,12 @@ export async function classPage({ params, refresh }) {
   };
 
   const ranked = [...d.students].sort((a, b) => b.xp - a.xp);
-  const comutaClasament = (activ) =>
-    api.put(`/classes/${c.id}/clasament`, { activ }).then(() => { toast(activ ? 'Clasamentul e pornit.' : 'Clasamentul e oprit.'); refresh(); }, (e) => toast(e.message, 'bad'));
+  let laClasament = false; // o singură cerere la dublu clic (testarea v139, A-10)
+  const comutaClasament = (activ) => {
+    if (laClasament) return;
+    laClasament = true;
+    api.put(`/classes/${c.id}/clasament`, { activ }).then(() => { toast(activ ? 'Clasamentul e pornit.' : 'Clasamentul e oprit.'); refresh(); }, (e) => toast(e.message, 'bad')).finally(() => { laClasament = false; });
+  };
   const playable = games.filter((g) => g.grades.includes(c.grade));
   const otherGames = games.filter((g) => !g.grades.includes(c.grade));
   const licenseOk = ['activa', 'expira_curand'].includes(d.license.status);

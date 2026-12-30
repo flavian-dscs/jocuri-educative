@@ -59,10 +59,10 @@ function materiiClasei(alegere, clasa, temeAzi) {
   return m.size ? [...m] : DE_BAZA;
 }
 
-/** Întrebările pentru o clasă: din lecțiile De bază ale clasei, pe materiile date, fără cele care au nevoie de sunet. */
+/** Întrebările pentru o clasă: din exercițiile lecțiilor De bază ale clasei, pe materiile date, fără cele care au nevoie de sunet sau de scena lecției. */
 function intrebariClasa(clasa, materii) {
   const lectii = LA.toate().filter((l) => l.clasa === clasa && materii.includes(l.materie));
-  const toate = lectii.flatMap((l) => LA.intrebari(l.id, 'baza')).filter((q) => !q.sunet && q.prompt.length <= 160);
+  const toate = lectii.flatMap((l) => LA.intrebari(l.id, 'baza')).filter((q) => !q.sunet && !q.din_pas && q.prompt.length <= 160); // fără întrebările din pașii lecției, care cer scena desenului (testarea v139)
   return amesteca(toate).slice(0, PE_CLASA).map((q) => {
     const ordine = amesteca(q.choices.map((_, i) => i));
     return { prompt: q.prompt, choices: ordine.map((i) => q.choices[i]), corect: ordine.indexOf(q.corect), materie: LA.materie(q.materie) };

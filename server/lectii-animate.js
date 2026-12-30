@@ -94,19 +94,19 @@ function intrebari(id, nivel = 'baza') {
   return out;
 }
 function adauga(m, id, out, vazute) {
-  const pune = (q, rostit, varr, corect, sunet) => {
+  const pune = (q, rostit, varr, corect, sunet, dinPas = false) => {
     const choices = [...new Set((varr || []).map(String))];
     const k = choices.indexOf(String(corect));
     if (!q || choices.length < 2 || choices.length > 4 || k < 0 || vazute.has(String(q) + choices.join('|'))) return;
     vazute.add(String(q) + choices.join('|'));
-    out.push({ prompt: String(q), rostit: rostit ? String(rostit) : null, visual: null, choices, corect: k, sunet: sunet ? String(sunet) : null, materie: m.LECTIE.materie, lectie: id });
+    out.push({ prompt: String(q), rostit: rostit ? String(rostit) : null, visual: null, choices, corect: k, sunet: sunet ? String(sunet) : null, materie: m.LECTIE.materie, lectie: id, ...(dinPas ? { din_pas: true } : {}) });
   };
   try {
     for (const e of m.exercitii?.() || []) pune(e.q, e.rostit, e.var, e.corect, e.sunet && `/audio/sunete/${e.sunet}`);
   } catch {
     /* exercițiile stricate nu opresc restul */
   }
-  for (const p of m.PASI || []) if (p.q) pune(p.q.text, p.q.rostit, p.q.var, p.q.corect, p.q.sunet && `/audio/sunete/${p.q.sunet}`);
+  for (const p of m.PASI || []) if (p.q) pune(p.q.text, p.q.rostit, p.q.var, p.q.corect, p.q.sunet && `/audio/sunete/${p.q.sunet}`, true); // din_pas: au nevoie de scena lecției
 }
 
 module.exports = { incarca, lectie, materie, dupaCatalog, toate, intrebari, areComplet, areIntegral, nivelValid };

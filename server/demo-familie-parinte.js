@@ -490,13 +490,13 @@ function populeaza(ctx) {
       sapt(c.id, luniTrecut, intre(40, 200), intre(1, 5));
     }
 
-    // provocări: cea de săptămâna trecută (câștigată), una acceptată acum și una primită
+    // 🤝 țelurile comune: cel de săptămâna trecută (atins împreună, fără câștigător), unul acceptat acum și unul primit
     const [f1, f2, f3] = ai;
     if (f1) {
       const eu = lectiiIntre(s.id, luniTrecut, F.plusZile(luniTrecut, 6)) || 4;
-      sapt(f1.id, luniTrecut, eu * 25, Math.max(0, eu - 2));
-      run("INSERT INTO provocari (din, spre, saptamana, stare, castigator, created_at) VALUES (?, ?, ?, 'incheiata', ?, ?)", s.id, f1.id, luniTrecut, s.id, sql(laRo(luniTrecut, 17, 20)));
-      run('INSERT INTO insigne (student_id, cod, titlu, created_at) VALUES (?, ?, ?, ?)', s.id, 'provocare', `⚔️ A câștigat provocarea cu ${f1.first_name}`, sql(laRo(luni, 7, 5)));
+      sapt(f1.id, luniTrecut, 250, Math.max(10 - eu, 6)); // împreună ajung la țintă (10 lecții)
+      run("INSERT INTO provocari (din, spre, saptamana, stare, castigator, created_at) VALUES (?, ?, ?, 'incheiata', NULL, ?)", s.id, f1.id, luniTrecut, sql(laRo(luniTrecut, 17, 20)));
+      for (const [eu2, el] of [[s, f1], [f1, s]]) run('INSERT INTO insigne (student_id, cod, titlu, created_at) VALUES (?, ?, ?, ?)', eu2.id, 'tel-comun', `🤝 Țelul atins împreună cu ${el.first_name}`, sql(laRo(luni, 7, 5)));
     }
     if (f2) run("INSERT INTO provocari (din, spre, saptamana, stare, created_at) VALUES (?, ?, ?, 'acceptata', ?)", s.id, f2.id, luni, sql(moment(luni, 17, 45)));
     if (f3) run("INSERT INTO provocari (din, spre, saptamana, stare, created_at) VALUES (?, ?, ?, 'propusa', ?)", f3.id, s.id, luni, sql(ACUM - 2 * 3600e3));

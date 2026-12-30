@@ -166,7 +166,10 @@ const ZILE_AVIZ = 3; // peste 3 zile de absență la rând (zile de grădiniță
 const azi = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(new Date());
 const eData = (d) => /^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(String(d || '')) && !Number.isNaN(Date.parse(`${d}T12:00:00Z`));
 const curat = (s, max) => String(s ?? '').replace(/\r\n?/g, '\n').replace(/[\u0000-\u0009\u000b-\u001f\u007f]/g, ' ').replace(/[ \t]+\n/g, '\n').replace(/\n{4,}/g, '\n\n\n').trim().slice(0, max);
-const nume1 = (s, max = 60) => curat(s, max).replace(/\s+/g, ' ');
+// 🛡️ un CNP (13 cifre, și cu spații sau puncte între ele) scris într-un nume nu se păstrează (testarea v139)
+const CNP_IN_TEXT = /(?<!\d)[1-9](?:[\s.-]?\d){12}(?!\d)/g;
+const faraCnp = (s) => String(s ?? '').replace(CNP_IN_TEXT, ' ');
+const nume1 = (s, max = 60) => curat(faraCnp(s), max).replace(/\s+/g, ' ').trim();
 const tokenNou = () => crypto.randomBytes(18).toString('base64url');
 const ziPlus = (zi, n) => { const d = new Date(`${zi}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 const eWeekend = (zi) => [0, 6].includes(new Date(`${zi}T12:00:00Z`).getUTCDay());
@@ -304,6 +307,8 @@ function adaugaCopil(g, gr, b) {
   if (!prenume) throw new HttpError(400, 'Scrieți prenumele copilului.');
   const n = one('SELECT COUNT(*) AS n FROM gr_copii WHERE grupa_id = ? AND activ = 1', gr.id).n;
   if (n >= 40) throw new HttpError(400, 'O grupă are cel mult 40 de copii.');
+  // 🛡️ același copil adăugat de două ori în 2 minute (dublu clic) nu apare de două ori (testarea v139)
+  if (one("SELECT 1 AS x FROM gr_copii WHERE grupa_id = ? AND activ = 1 AND prenume = ? AND nume = ? AND created_at >= datetime('now', '-2 minutes')", gr.id, prenume, nume1(b.nume, 40))) throw new HttpError(409, `${prenume} tocmai a fost adăugat în grupă.`);
   const as = g.tip === 'after_school';
   const id = Number(run('INSERT INTO gr_copii (org_id, grupa_id, prenume, nume, varsta, clasa, scoala, token) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
     g.id, gr.id, prenume, nume1(b.nume, 40), as ? null : varstaValida(b.varsta), as ? clasaValida(b.clasa) : null, as ? nume1(b.scoala, 80) : '', tokenNou()).lastInsertRowid);
@@ -335,7 +340,7 @@ function citesteImport(text, tip = 'gradinita') {
   const astazi = azi();
   for (let i = start; i < randuri.length; i++) {
     let c = randuri[i].split(sep).map((x) => x.trim());
-    if (c.some((x) => /^\d{13}$/.test(x))) { cnp++; c = c.map((x) => (/^\d{13}$/.test(x) ? '' : x)); }
+    if (c.some((x) => /^\d{13}$/.test(x) || new RegExp(CNP_IN_TEXT.source).test(x))) { cnp++; c = c.map((x) => (/^\d{13}$/.test(x) ? '' : faraCnp(x).replace(/\s+/g, ' ').trim())); }
     let nume = cols.nume >= 0 ? c[cols.nume] || '' : '';
     let prenume = cols.prenume >= 0 ? c[cols.prenume] || '' : '';
     if (cols.intreg >= 0 && c[cols.intreg]) { const p = c[cols.intreg].split(/\s+/); nume = p.shift() || ''; prenume = p.join(' '); }
@@ -452,6 +457,9 @@ function anuntNou(user, g, grupaId, b) {
   const titlu = nume1(b.titlu, 120);
   const text = curat(b.text, 5000);
   if (!titlu || !text) throw new HttpError(400, 'Scrieți titlul și textul anunțului.');
+  // 🛡️ același anunț trimis de două ori în 2 minute (dublu clic, rețea lentă) nu pleacă a doua oară la familii (testarea v139)
+  const dublu = one("SELECT id FROM gr_anunturi WHERE org_id = ? AND grupa_id IS ? AND titlu = ? AND text = ? AND created_at >= datetime('now', '-2 minutes')", g.id, grupaId, titlu, text);
+  if (dublu) return dublu.id;
   const id = Number(run('INSERT INTO gr_anunturi (org_id, grupa_id, titlu, text, important, created_by) VALUES (?, ?, ?, ?, ?, ?)', g.id, grupaId, titlu, text, b.important ? 1 : 0, user.id).lastInsertRowid);
   require('./notificari-familii').anuntCentru({ id, org_id: g.id, grupa_id: grupaId, titlu, text, important: !!b.important }); // 🔔 familiile grupei (sau ale centrului)
   return id;
@@ -476,6 +484,9 @@ function cerereNoua(c, b) {
   }
   const text = curat(b.text, 2000);
   if (!text && tip !== 'absenta') throw new HttpError(400, 'Scrieți câteva cuvinte pentru educatoare.');
+  // 🛡️ aceeași cerere trimisă de două ori în 2 minute se păstrează o dată (testarea v139)
+  const dubla = one("SELECT * FROM gr_cereri WHERE copil_id = ? AND tip = ? AND de IS ? AND pana IS ? AND text = ? AND created_at >= datetime('now', '-2 minutes')", c.id, tip, de, pana, text || TIPURI[tip].nume);
+  if (dubla) return cerereOut(dubla);
   const id = Number(run('INSERT INTO gr_cereri (org_id, copil_id, grupa_id, tip, de, pana, text, semnatura) VALUES (?, ?, ?, ?, ?, ?, ?, ?)', c.org_id, c.id, c.grupa_id, tip, de, pana, text || TIPURI[tip].nume, nume1(b.semnatura, 80) || null).lastInsertRowid);
   return cerereOut(one('SELECT * FROM gr_cereri WHERE id = ?', id));
 }

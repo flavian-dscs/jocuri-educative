@@ -2,7 +2,7 @@
 // Rutele pentru învățarea remedială (ÎR): evaluarea inițială, grupele, ora remedială, catalogul ÎR și fișa de progres.
 const express = require('express');
 const { one, all, run, tx, log } = require('../db');
-const { HttpError, requireUser, getClassOr404, requireClassAccess, isOrgAdmin, requireOrgMember } = require('../auth');
+const { HttpError, requireUser, getClassOr404, requireClassAccess, isOrgAdmin, requireOrgMember, classRights } = require('../auth');
 const { className, licenseState } = require('../domain');
 const { str, int, oneOf, date } = require('../validate');
 const IR = require('../remediere');
@@ -160,7 +160,9 @@ router.put('/ir/grupe/:gid', (req, res) => {
 
 /** Grupa se închide (catalogul ei rămâne în fișele copiilor). */
 router.delete('/ir/grupe/:gid', (req, res) => {
-  const { g } = grupa(req);
+  const { g, cls } = grupa(req);
+  // 🔒 grupa o închide cine a făcut-o, învățătorul clasei sau directorul (testarea v139)
+  if (g.created_by !== req.user.id && !classRights(req.user, cls).manage) throw new HttpError(403, 'Grupa o închide cine a făcut-o sau învățătorul clasei.');
   run('UPDATE ir_grupe SET active = 0 WHERE id = ?', g.id);
   res.json({ ok: true });
 });

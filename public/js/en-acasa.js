@@ -25,8 +25,8 @@ const gol = (r) => r == null || r === '' || (Array.isArray(r) && r.every((x) => 
 // =====================================================================================================================
 
 function premiumEcran(c, ctx) {
-  ctx.pagina(ctx.card(h('div', { class: 'f-luna' }, '🔒'), h('h2', { class: 'f-centru' }, 'Testul acesta este în Premium'),
-    h('p', { class: 'f-centru' }, 'Primul test din fiecare probă îl poți lucra oricând. Pentru celelalte, roagă-i pe mama sau pe tata.'),
+  ctx.pagina(ctx.card(h('div', { class: 'f-luna' }, '🔒'), h('h2', { class: 'f-centru' }, 'Testul acesta e încă închis'),
+    h('p', { class: 'f-centru' }, 'Primul test din fiecare probă îl poți lucra oricând. Lucrează-l pe acela: e la fel de bun pentru antrenament.'),
     h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => enEcran(c, ctx) }, '← Înapoi'))));
 }
 
@@ -46,7 +46,7 @@ export async function enEcran(c, ctx) {
     const u = t.ultima;
     let stare = h('small', {}, `${t.itemi} itemi · ${t.total} puncte`);
     let btn;
-    if (!t.deschis) btn = h('button', { class: 'f-btn alb', onclick: () => premiumEcran(c, ctx) }, '🔒 Premium');
+    if (!t.deschis) btn = h('button', { class: 'f-btn alb', onclick: () => premiumEcran(c, ctx) }, '🔒');
     else if (u?.stare === 'in_lucru') btn = h('button', { class: 'f-btn', onclick: () => ruleaza(c, t.id, ctx) }, '▶ Continuă');
     else if (u?.stare === 'de_corectat') {
       stare = h('small', {}, '⏳ Mama sau tata verifică răspunsurile scrise');
@@ -61,7 +61,7 @@ export async function enEcran(c, ctx) {
     h('div', { class: 'f-bara' }, h('div', { class: 'nume' }, '📝 Evaluarea Națională', h('small', {}, `Antrenament · clasa a ${d.clasa === 2 ? 'II' : 'IV'}-a`)), h('div', { class: 'dreapta' }, inapoi)),
     card(h('p', {}, 'Exersezi ca la Evaluarea Națională: citești cu atenție, rezolvi și predai testul. Răspunsurile cu variante le verifică aplicația pe loc; pe cele scrise de tine le verifică mama sau tata.'),
       h('p', { class: 'f-mic' }, `💰 +${d.banuti} bănuți la primul test predat din fiecare. Sunt teste de antrenament, făcute de noi, nu testele oficiale.`),
-      d.premium ? null : h('p', { class: 'f-mic' }, '🔒 Fără Premium: primul test din fiecare probă.')),
+      d.premium ? null : h('p', { class: 'f-mic' }, '🔓 Primul test din fiecare probă e deschis.')),
     ...d.probe.map((p) => card(h('h2', {}, p.nume), h('p', { class: 'f-mic' }, `⏱️ ${p.durata} de minute`), h('div', { class: 'en-lista' }, ...p.teste.map(rand)))),
   );
 }

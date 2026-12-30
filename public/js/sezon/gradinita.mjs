@@ -237,7 +237,8 @@ export function pachetAzi(zi, dinPlan = null) {
 
 /** Pentru cei mici, acasă: întrebările cu imagini (alege și numără) ale pachetelor active. */
 export function intrebariMici(zi) {
-  const p = S.active(zi).find((x) => GRADINITA[x.id]);
+  // același pachet ca butonul (cel mai apropiat de zi): pe 8 martie, întrebările de 8 Martie, nu de Mărțișor (testarea v139)
+  const p = pachetAzi(zi) ? S.active(zi).find((x) => x.id === pachetAzi(zi).id) || S.active(zi).find((x) => GRADINITA[x.id]) : S.active(zi).find((x) => GRADINITA[x.id]);
   if (!p) return null;
   return { pachet: p, intrebari: GRADINITA[p.id].intrebari.filter((q) => q.fel === 'alege' || q.fel === 'numara') };
 }

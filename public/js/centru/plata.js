@@ -137,7 +137,7 @@ function stareaPlatii(x) {
   const text = x.stare === 'platit' ? '✓ Plătit' : x.stare === 'partial' ? `Parțial: ${lei(x.platit_suma)}` : 'Neplătit';
   return h('span', { class: `g-eticheta g-nowrap ${CULOARE_STARE[x.stare]}` }, text);
 }
-const restText = (x) => (x.plus ? `plătit în plus ${lei(x.plus)}` : x.rest ? lei(x.rest) : x.stare === 'platit' ? '0 lei' : '—');
+const restText = (x) => (x.plus ? `plătit în plus ${lei(x.plus)}` : x.rest ? lei(x.rest) : x.stare === 'platit' ? lei(0) : '—');
 const platiText = (x) => (x.plati || []).map((p) => `${dataRo(p.zi)} ${p.metoda_text} ${b2(p.suma)}${p.document ? ` nr. ${p.document}` : ''}`).join('; ');
 /** Celula „Plătit”: starea și butonul spre plățile copilului. */
 const platitCelula = (x, luna, poate) => h('span', { class: 'g-platit' }, stareaPlatii(x), ' ',
@@ -291,7 +291,7 @@ function incasariPagina(r, { luna, poate, deSchimbat, loc, incearca, fReg, fLib,
     h('td', { class: 'g-cap' }, x.copil),
     td('Grupa', x.grupa),
     td('Programul', x.program_text || '—', ' ', deSchimbat ? h('button', { class: 'g-btn alb mic', type: 'button', 'aria-label': `Schimbă programul și opționalele, ${x.copil}`, onclick: () => copilDialog(x) }, '✏️') : null),
-    td(TAXA, x.taxa ? lei(x.taxa) : '—'),
+    td(TAXA, x.taxa ? h('span', { class: 'g-nowrap' }, lei(x.taxa)) : '—'),
     td('Masa', x.tarif
       ? h('span', {}, h('span', { class: 'g-nowrap' }, lei(x.brut)), h('div', { class: 'g-mic g-nowrap' }, deSchimbat
         ? h('input', { class: 'g-mic-in', type: 'number', min: 0, max: 23, value: x.zile, 'aria-label': `Zile, ${x.copil}`, title: 'De exemplu, pentru un copil venit la mijlocul lunii', onchange: (e) => incearca(() => api.put(`${B}/${stare.org.id}/hrana/luna/${luna}/corectie/${x.copil_id}`, { zile: e.target.value === String(r.zile) ? null : e.target.value })) })
@@ -327,7 +327,7 @@ function incasariPagina(r, { luna, poate, deSchimbat, loc, incearca, fReg, fLib,
       inchisa ? totalPlati(t1) : h('p', {}, h('b', {}, `${t1.copii} copii · de plată ${lei(t1.de_plata)}`), t1.report ? ` · reportat ${lei(t1.report)}` : ''),
       loc,
       r.randuri.length
-        ? h('div', { class: 'g-scroll' }, h('table', { class: 'g-tabel g-strans' }, h('thead', {}, h('tr', {}, ...coloane.map((c) => h('th', {}, c)))), h('tbody', {}, ...randuri)))
+        ? h('div', { class: 'g-scroll g-tipar-lat' }, h('table', { class: 'g-tabel g-strans' }, h('thead', {}, h('tr', {}, ...coloane.map((c) => h('th', {}, c)))), h('tbody', {}, ...randuri)))
         : null,
       h('p', { class: 'g-mic' }, `Tabel de lucru, după prețurile puse de dumneavoastră. Nu este factură sau chitanță: facturile le emite programul de facturare, din fișierul „🧾 Pentru facturare”. Plata o primiți cum ați stabilit (${A ? 'la recepție' : 'la secretariat'}, prin bancă); plățile trecute la „💵 Plățile” sunt doar pentru evidența dumneavoastră și a familiei.`),
       poate
@@ -360,7 +360,7 @@ function bileteHrana(r) {
       x.taxa && !x.program_text ? h('p', { class: 'g-mic' }, `Taxa lunară: ${lei(x.taxa)}`) : null,
       x.frati ? h('p', { class: 'g-mic' }, `Reducerea pentru frați: −${lei(x.frati)}`) : null,
       ...(x.optionale || []).map((o) => h('p', { class: 'g-mic' }, `${o.grup ? o.nume : `Opțional ${o.nume}`}: ${lei(o.pret)}`)),
-      x.scutire ? h('p', { class: 'g-mic' }, `${r.privat ? 'Reducere' : 'Scutire'}: ${x.scutire}%`) : null,
+      x.scutire ? h('p', { class: 'g-mic' }, `${r.privat ? 'Reducere' : 'Scutire'}: ${x.scutire}% (−${lei(x.reducere || 0)})`) : null,
       h('p', {}, 'De plată: ', h('b', {}, x.de_plata < 0 ? '0 lei' : lei(x.de_plata))),
       x.platit_suma ? h('p', { class: 'g-mic' }, `Plătit până acum: ${lei(x.platit_suma)} · ${x.plus ? `plătit în plus ${lei(x.plus)}` : `rest ${lei(x.rest)}`}`) : null,
       s.nota ? h('span', { class: 'g-mic' }, s.nota) : null)))));

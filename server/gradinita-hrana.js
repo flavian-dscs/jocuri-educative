@@ -387,8 +387,11 @@ function listaCluburi(r) {
   const nume = String(r.cluburi_text || '').split(', ').filter(Boolean);
   return nume.length === 1 ? [{ nume: nume[0], pret: r.cluburi }] : [{ nume: `Opționale (${r.cluburi_text})`, pret: r.cluburi, grup: true }];
 }
+/** 🏷️ Reducerea (procentul) în bani: ce scade din rândurile lunii până la „De plată” (o vede părintele, lângă procent). */
+const reducereBani = (r) => (r.scutire ? Math.max(0, (r.brut || 0) - (r.report_bani || 0) + (r.taxa || 0) - (r.frati || 0) + (r.cluburi || 0) - r.de_plata) : 0);
 function randOut(r) {
   return {
+    reducere: lei(reducereBani(r)),
     copil_id: r.copil_id, copil: r.copil, grupa: r.grupa, zile: r.zile, tarif: lei(r.tarif), brut: lei(r.brut), report_zile: r.report_zile, report_bani: lei(r.report_bani),
     scutire: r.scutire, taxa: lei(r.taxa), de_plata: lei(r.de_plata), platit: r.stare ? r.stare === 'platit' : !!r.platit_la, platit_la: r.platit_la || null,
     corectat: !!r.corectat, corectie_nota: r.corectie_nota || '', scutire_nota: r.scutire_nota || '',
@@ -471,9 +474,12 @@ function adaugaPlata(user, g, luna, copilId, b = {}) {
   if (zi < G.ziPlus(`${luna}-01`, -62)) throw new HttpError(400, 'Ziua plății e prea departe de luna aleasă.');
   const metoda = b.metoda || 'numerar';
   if (!METODE[metoda] || metoda === 'nespecificat') throw new HttpError(400, 'Alegeți cum s-a plătit: numerar, card sau transfer bancar.');
+  // 🛡️ aceeași plată trimisă de două ori la rând (dublu clic, rețea care retrimite): o refuzăm (testarea v139)
+  if (one("SELECT id FROM gr_plati WHERE org_id = ? AND luna = ? AND copil_id = ? AND suma = ? AND zi = ? AND metoda = ? AND document = ? AND created_at >= datetime('now', '-2 minutes')",
+    g.id, luna, copilId, suma, zi, metoda, G.curat(b.document, 40).replace(/\s+/g, ' '))) throw new HttpError(409, 'Plata aceasta tocmai a fost trecută. Dacă familia a plătit de două ori aceeași sumă, treceți-o din nou peste două minute sau scrieți numărul chitanței.');
   if (one('SELECT COUNT(*) AS n FROM gr_plati WHERE org_id = ? AND luna = ? AND copil_id = ?', g.id, luna, copilId).n >= 20) throw new HttpError(400, 'Pot fi cel mult 20 de plăți pe lună pentru un copil.');
   const id = Number(run('INSERT INTO gr_plati (org_id, luna, copil_id, suma, zi, metoda, document, nota, creat_de) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
-    g.id, luna, copilId, suma, zi, metoda, G.nume1(b.document, 40), G.nume1(b.nota, 200), user?.id || null).lastInsertRowid);
+    g.id, luna, copilId, suma, zi, metoda, G.curat(b.document, 40).replace(/\s+/g, ' '), G.nume1(b.nota, 200), user?.id || null).lastInsertRowid);
   sincronizeaza(g.id, luna, r.copil_id);
   return { id, suma: lei(suma), zi, metoda, ...situatieCopil(g, luna, copilId) };
 }
@@ -503,7 +509,7 @@ function scutire(g, copilId, b) {
   if (!c) throw new HttpError(404, 'Copilul nu există.');
   if ('scutire' in b) {
     const p = Number(b.scutire);
-    if (!Number.isInteger(p) || p < 0 || p > 100) throw new HttpError(400, 'Scutirea este un procent între 0 și 100.');
+    if (!Number.isInteger(p) || p < 0 || p > 100) throw new HttpError(400, `${eOpt(g) ? 'Reducerea' : 'Scutirea'} este un procent între 0 și 100.`);
     run('INSERT INTO gr_hrana_copil (copil_id, scutire, nota) VALUES (?, ?, ?) ON CONFLICT (copil_id) DO UPDATE SET scutire = excluded.scutire, nota = excluded.nota', copilId, p, G.nume1(b.nota, 120));
   }
   if (!eOpt(g)) return; // la grădinița de stat: doar scutirea
@@ -652,7 +658,7 @@ function plataParinte(c) {
       migreazaBifele(c.org_id, r.luna);
       const x = situatie(r.de_plata, platiLunii(c.org_id, r.luna, c.id).get(c.id) || []);
       return {
-        luna: r.luna, zile: r.zile, tarif: lei(r.tarif), brut: lei(r.brut), report_zile: r.report_zile, report_bani: lei(r.report_bani), scutire: r.scutire, taxa: lei(r.taxa), de_plata: lei(r.de_plata), nota: r.nota_luna || '',
+        luna: r.luna, zile: r.zile, tarif: lei(r.tarif), brut: lei(r.brut), report_zile: r.report_zile, report_bani: lei(r.report_bani), scutire: r.scutire, reducere: lei(reducereBani(r)), taxa: lei(r.taxa), de_plata: lei(r.de_plata), nota: r.nota_luna || '',
         platit: x.stare === 'platit', stare: x.stare, stare_text: STARI_PLATA[x.stare], platit_suma: x.platit_suma, rest: x.rest, plus: x.plus,
         plati: x.plati.map((p) => ({ zi: p.zi, suma: p.suma, metoda_text: p.metoda_text, document: p.document })), referinta: `${r.luna} ${r.copil}`,
         ...(r.program ? { program_text: programText(r.program), cluburi: lei(r.cluburi), cluburi_text: r.cluburi_text, optionale: listaCluburi(r), frati: lei(r.frati) } : {}),

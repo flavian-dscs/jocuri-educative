@@ -29,7 +29,7 @@ export async function inscrieriPagina(u) {
 
   // ⚙️ pornit / oprit, linkul, afișul, descrierea
   const fSet = h('form', { class: 'g-form' },
-    h('label', {}, 'Descrierea scurtă (apare pe formular)', h('textarea', { name: 'descriere', rows: 3, maxLength: 600, disabled: !director, placeholder: t('De exemplu: Grădinița noastră are trei grupe, curte proprie și program de la 7:30 la 17:30.') }, s.descriere)),
+    h('label', {}, 'Descrierea scurtă (apare pe formular)', h('textarea', { name: 'descriere', rows: 3, maxLength: 600, disabled: !director, placeholder: stare.info.gradinita.tip === 'after_school' ? 'De exemplu: Centrul nostru are trei grupe, teme cu animator și program de la 12:00 la 18:00.' : 'De exemplu: Grădinița noastră are trei grupe, curte proprie și program de la 7:30 la 17:30.' }, s.descriere)),
     h('label', {}, 'Contactul centrului (telefon, program de lucru)', h('input', { name: 'contact', maxLength: 120, value: s.contact, disabled: !director, placeholder: '0722 000 000 · luni–vineri, 9–17' })),
     director ? h('button', { class: 'g-btn alb', type: 'submit' }, '💾 Salvează descrierea') : null);
   fSet.onsubmit = (e) => { e.preventDefault(); incearca(() => api.put(`${baza}/setari`, Object.fromEntries(new FormData(fSet))), '✓ Descrierea e salvată.'); };
@@ -116,9 +116,11 @@ export async function inscrieriPagina(u) {
     const err = h('div');
     const grupe = r.locuri.grupe;
     if (!grupe.length) return alert(t('Faceți întâi o grupă, din „🧩 Grupele și educatoarele”.'));
-    const alege = h('select', { name: 'grupa_id' }, ...grupe.map((x) => h('option', { value: x.id, disabled: x.libere === 0 }, `${x.nume}${x.libere == null ? '' : x.libere ? ` (${x.libere} libere)` : ' (plin)'}`)));
+    const alege = h('select', { name: 'grupa_id' }, ...grupe.map((x) => h('option', { value: x.id, disabled: x.libere === 0 }, `${x.nume}${x.libere == null ? '' : x.libere ? ` (${x.libere === 1 ? '1 loc liber' : `${x.libere} locuri libere`})` : ' (plin)'}`)));
     const prima = grupe.find((x) => x.libere !== 0);
     if (prima) alege.value = String(prima.id);
+    // toate grupele pline: spunem asta, nu lăsăm serverul să răspundă „Grupa nu există.” (testarea v139)
+    if (!prima) return alert(t('Toate grupele sunt pline. Măriți numărul de locuri al unei grupe (din „🧩 Grupele și educatoarele”) sau puneți cererea pe lista de așteptare.'));
     const msg = h('textarea', { rows: 2, maxLength: 500, placeholder: 'De exemplu: Vă așteptăm luni, 1 septembrie, de la ora 12.' });
     const dl = dialog(`✓ Acceptă: ${c.prenume} ${c.nume}`,
       h('label', {}, t('Grupa în care intră copilul'), alege),

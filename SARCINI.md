@@ -14,6 +14,54 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
+## 🔧 Piese de construit (Flavian, 29.12.2026: „Putem să adăugăm și lego în platformă, pe niveluri de vârstă de la grădiniță la clasa a 4-a”)
+- Decizii (întrebarea din chat): **ambele forme**, fișe pentru piese adevărate (de orice marcă) **și** atelier 3D pe ecran cu planuri pas cu pas; **în toate produsele**: grădiniță, after-school, școală la clasă, acasă (și cei mici, 3–6 ani).
+- Numele: „🔧 Piese de construit” (fără numele sau sigla unei mărci: nu avem dreptul să le folosim).
+- ✅ Făcute în v140 (nepublicată): 8 niveluri × 12 fișe (`public/js/piese/fise/`), atelierul 3D (`public/js/piese/atelier.mjs`), fișa de tipărit, pagina adultului (grădiniță/after-school/școală), ecranul copilului acasă cu bănuți (3 pe fișă, max 4/zi, `server/piese.js`), cei mici în „Construim”, clubul after-school „🔧 Atelierul de construit” (8 ședințe). Test: `test/piese.test.js`. Manual: familie-piese, gradinita-piese, after-school-piese, clasa-piese.
+- De văzut mai târziu: voce înregistrată pentru Kooli la cei mici (pașii), când avem credite; mai multe fișe pe nivel, dacă le folosesc copiii.
+- De verificat de un învățător: legăturile fișelor cu programa (scrise de noi, necomparate cu documentele oficiale), mai ales unghiul drept (a III-a, elicopterul), planul înclinat (a II-a, rampa) și pârghia (a IV-a, balansoarul).
+
+## 🧪 Testarea v139 buton cu buton + analiza pieței (29.12.2026)
+- [x] **Publicată pe live în v140 (30.12.2026)**, cu „🔧 Piese de construit”.
+- [x] Zece testeri (A tabla, B clasa, C conducerea, D familie părinte, E familie copil, F acasă 3–6, G grădinița de stat,
+  H grădinița privată, I after-school, J paginile publice și platforma). Rapoartele, în afara repo-ului; reparațiile în v140.
+- [x] H, grădinița privată: 19 probleme (0 blocante, 2 majore), toate cele 17 calcule de bani corecte. Reparate în v140 (vezi
+  „Ce e nou”, v140). Rămase ca hotărâre: plata în plus nu se scade singură din luna următoare (acum spunem asta părintelui și
+  în manual; o scădere automată, ca reportul, doar dacă o cere Flavian). Secretariatul poate trece zilele libere (de ele țin porțiile): rămâne, scris în manual.
+- [x] D, familie părinte (18, 2 majore), F acasă 3–6 (17, 3 majore), G grădinița de stat (18, 1 blocantă), I after-school
+  (20, 1 blocantă), J publice/platforma (22, 1 blocantă), B clasa (16, 1 blocantă), C conducerea (9, 1 majoră): majorele și
+  blocantele reparate în v140, afară de cele de mai jos. Detaliile, în „Ce e nou”, v140.
+- [ ] Rămase deschise după testare: setările greșite trimise direct se ignoră (hotărâre veche, cu teste); manualul grădiniței
+  și al after-school-ului fără căutare, „Ce e nou” și Kooli în portal (J04); paginile `/gradinita` și `/after-school` fără
+  versiune și service worker (J07); „❔ Cum fac?” arată și articolele altor roluri; profesorul vede biroul gol la adresa scrisă
+  de mână (C-22, C-23); textele „🤖 Documente generate” la PRIMII (C-24, hotărâre deschisă); textele de gen „lui Mara” (FM-12); țintele de atingere mici pe telefon.
+- [x] A, școala la tablă (15: 1 blocantă de hotărât, 1 majoră, 7 minore, 6 cosmetice): A-02 (golul lipit de cuvânt), A-03,
+  A-04, A-05, A-06, A-10, A-11 și presetările cronometrului (A-09) reparate în v140.
+- [ ] Rămase deschise din A: la CP, Dezvoltare personală, „Adevărat sau nu?” arată mare un răspuns greșit („îl lovesc”, A-07);
+  „Scriem”, litera i are exemplul „Arici” (trebuie un cuvânt nou cu voce înregistrată, A-08); opririle hărții Expediției au
+  11 px pe telefon (A-09); titlul dublu la Provocarea zilei, enunțul de la coșuri, ordinea formatelor diferită între pagina jocului
+  și lobby, propunerea de amestec vinerea în vacanță (cosmetice). Netestate de A: 768×1024, profesorul de materie, dirigintele.
+- [x] E, familie copil (14, 3 blocante, 1 majoră): E-01, E-02, E-04, E-09 reparate în v140 (zile cu șah fără serie, testele EN
+  închise fără „Premium”, opționalele doar dacă le alege copilul, butoanele 🔊/🚩 mai mari).
+- [ ] Rămase deschise din E: bara demo acoperă butonul de start pe telefon (E-05); după jocul cu prietenul, copilul revine la alt
+  ecran (E-06); `alert()` în mai multe locuri (E-07); „Kooli se gândește” ține ~1,85 s (E-08); butoanele lecției de 20 px pe
+  telefonul vertical (E-10); manualul și ecranul diferă la ora de culcare (E-11); mesajele de eroare 402/403 ale serverului mai
+  pomenesc Premium (garderoba, traseul), dacă se ajunge la ele.
+- [ ] De hotărât de Flavian împreună cu B-01 și A-01 (testerul A propune un comutator „Sărbători religioase” pe școală, oprit implicit, pentru întrebările de Paște/Crăciun din jocuri, cărțile „Scrisoarea către Moș Crăciun”, „Serbarea de Crăciun” și modelul „Oul de Paște”) (E-03): poveștile „Nașterea lui Iisus” și „Învierea” din Povești adevărate
+  (`public/js/adevarate/credinte.js`) și de la școală, la „Cărți de citit”: rămân sau le scoatem?
+- [ ] De hotărât de Flavian: lecțiile „Tradiții românești → Sărbătorile anului” și câteva întrebări de muzică/istorie au
+  Crăciunul, Paștele, Florii, colindele (testerul B le-a socotit „conținut religios”, B-01). Am lăsat conținutul așa (e
+  tradiție românească, cerută în pachete); le scoatem din teste și jocuri sau rămân? Datele demo nu mai au sărbători religioase.
+- [ ] Analiza pieței: `docs/analiza-piata/analiza-v139.md`. Primele 15 (ordinea recomandată): 1. dosarul de achiziție
+  pentru școli și primării; 2. abonamentul din prima de carieră; 3. tabăra și programul de vacanță (after-school);
+  4. registrul incidentelor, accidentelor și medicamentelor; 5. pachetul „Școala după școală”/PRIMII; 6. profilul de sprijin
+  al elevului și „Fără grabă” în jocuri; 7. poveștile pentru 5 și 6 ani; 8. caietul de vacanță; 9. plata online la grădinița
+  privată și la after-school ⚖️; 10. studiul de eficacitate; 11. „Gata pentru clasa pregătitoare”; 12. panoul primăriei;
+  13. albumul grupei și portofoliul ⚖️; 14. limba familiei (maghiară întâi); 15. „Citesc cu voce tare”, pilot acasă ⚖️.
+- [ ] De hotărât de Flavian (§5.1 din analiză): poveștile din Biblie la școală (rămân, cerute pe 25.12; le poate ascunde
+  directorul?); recunoașterea vocii la citire (acasă întâi?); plata online (Stripe Connect sau doar evidență); albumul foto
+  (stocare în UE, cât păstrăm); traducerea textului liber; ce era „Miniclass”; oferta pentru grădinițele de stat.
+
 ## 🧭 Testul navigării grădiniței (agent, 28.12.2026)
 - [x] Administratorul: biroul din grădinița demo → meniul grădiniței (nu meniul mare al școlii).
 - [x] Secretariatul școlii: după biroul grădiniței, prima pagină a școlii are din nou meniul școlii.
@@ -498,9 +546,10 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
   Ordinea: 1. Ș1 formatele noi din bancă · 2. G1 poveștile săptămânilor 14–36 · 3. F1 nivelul potrivit, singur · 4. Ș2 amestecul
   săptămânii · 5. Ș4 + G3 pachetele de sezon (întâi Mărțișorul) · 6. G2 Jocul grupei v3 · 7. F2 Lumea Cuburilor, 60 de provocări ·
   8. A2 primul kit de club (șahul) · 9. M1 + M4 Joacă mai bogat și drumul zilei variat · 10. F4 șah, centurile 6–8.
-  Lucrate în două valuri de câte 5 (v139, nepublicată). Până hotărăște Flavian: poveștile sunt inventate de noi (fără basme
-  repovestite), pachetele de sezon încep cu sărbătorile fără caracter religios (Mărțișorul, 1 Decembrie, 24 Ianuarie, 8 Martie,
-  Ziua Pământului, 1 Iunie, Ziua Recoltei), fără voce nouă (nu avem credite), clasamentele rămân cum sunt.
+  Lucrate în două valuri de câte 5. **Publicate pe live în v139 (29.12.2026, verificat: VERSIUNE 139, `jocuri-v139`).**
+  Hotărârile lui Flavian: basme populare și fabule vechi repovestite, pe lângă poveștile noastre; pachetele de sezon încep cu
+  sărbătorile fără caracter religios (Mărțișorul, 1 Decembrie, 24 Ianuarie, 8 Martie, Ziua Pământului, 1 Iunie, Ziua Recoltei);
+  fără voce nouă (nu avem credite); Liga săptămânii scoasă, clasamentul clasei pornit doar de învățător.
 - [x] **Toate cele 10 gata** (29.12.2026), adunate pe ramura de lucru, `npm test` 458/458; secțiunile de mai jos
   (Ș2, F1, G1, Ș4 + G3, Ș1, A2, G2, F2, F4, M1 + M4) au detaliile și ce rămâne de hotărât. Nepublicate.
 - [x] **Hotărât de Flavian (29.12.2026)**: „🏅 Cei mai rapizi dintre prieteni” de la Traseul cu obstacole: **„Da, scoatem”**

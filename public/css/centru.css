@@ -161,7 +161,14 @@ details.g-card[open] > summary { margin-bottom: 8px; }
   .g-card { border: 0; padding: 0; }
   .g-pagina { padding: 0; max-width: none; }
   .g-bilete { grid-template-columns: repeat(2, 1fr); }
+  /* 🖨️ tabelele late (situația lunară de plată) încap pe A4: fără derulare, font mai mic, rânduri care se pot rupe */
+  .g-scroll { overflow: visible !important; }
+  .g-tabel { font-size: 9pt; }
+  .g-tabel .g-nowrap { white-space: normal; }
+  .g-tabel td .g-mic { display: none; }
 }
+@page lat { size: A4 landscape; margin: 10mm; }
+.g-tipar-lat { page: lat; } /* doar situația lunară de plată se tipărește pe lat */
 
 /* 📲 codul centrului pentru aplicația de acasă (pagina părintelui de la after-school) */
 .g-cod { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: .06em; background: #f3f0ff; padding: 2px 8px; border-radius: 6px; }

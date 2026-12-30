@@ -239,6 +239,73 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v140 (publicată pe 30.12.2026): reparațiile din testarea buton cu buton a v139 + Piese de construit
+
+- 🔧 **Piese de construit** (nou, în toate produsele): construcții cu piese cu butoni, de orice marcă, pe 8 niveluri (3–4 ani, 4–5 ani, 5–6 ani, CP, clasele I–IV), câte 12 fișe pe nivel. Fiecare fișă are lista pieselor, pașii desenați, o întrebare legată de programă și o provocare pentru după.
+  - **Acasă (6–10 ani)**: la jocuri, „Piese de construit”, cu trei file: „📐 După plan” (atelierul 3D, pas cu pas, cu întrebarea de la final: 3 bănuți la prima fișă terminată corect, cel mult 4 fișe pe zi), „🧱 Construiesc liber” (construcția se păstrează) și „🧺 Cu piese adevărate” (fișa de tipărit). Articol: familie-piese.
+  - **Acasă (3–6 ani)**: în căsuța „Construim”, butonul 🔧 (Pas cu pas): construcții mici pe vârstă, o atingere pune piesa, fără întrebare scrisă și fără bănuți.
+  - **Grădinița**: în meniu, „Piese de construit”, fișele pe grupe, „🖨️ Tipărește fișa” și „📽️ Pe tablă, pas cu pas” pentru proiector; la 3–4 ani doar piese mari. Articol: gradinita-piese.
+  - **After-school**: aceeași pagină, pe clase (CP–IV), și clubul nou „🔧 Atelierul de construit” (8 ședințe, cu expoziția pentru familii la final). Articole: after-school-piese, after-school-cluburi.
+  - **Școala**: în meniul clasei, la „Pe tablă”, „🔧 Piese de construit” (/clasa/:id/piese): fișele clasei și ale clasei de dinainte, de tipărit sau pe tablă, pas cu pas. Fără note, nu se salvează nimic despre elevi. Articol: clasa-piese.
+- 🧑‍🏫 Școala la tablă (testerul A, 15 probleme, 1 majoră; conținutul religios din jocuri e de hotărât de Flavian):
+  - „Adevărat sau nu?”: răspunsul propus nu se mai lipește de cuvântul dinainte („se numește portofoliu”, nu „se numeșteportofoliu”);
+  - „Dreapta numerelor”: „✔ Gata” se activează și când copilul atinge chiar capătul din stânga;
+  - „Scrie răspunsul”: nu mai primește întrebările cu mai multe răspunsuri bune (emoții, „Cum se simte”, opuse);
+  - „Unește perechile”: după o greșeală apare întâi „Ai avut o greșeală”, apoi explicația;
+  - „Câte silabe are cuvântul…”: cuvântul se scrie întreg, nu deja despărțit;
+  - „Scriem”: textul de sus nu mai spune „litera mare” și la literele mici;
+  - clasamentul clasei: un dublu clic trimite o singură cerere, iar mesajul spune că îl pot porni sau opri învățătorul și directorul;
+  - butoanele cronometrului de la „Unelte” au 44 px, pentru deget.
+- 🏡 Grădinița privată (testerul H, 19 probleme, niciuna blocantă; toate cele 17 calcule de bani corecte):
+  - un clic dublu nu mai trimite de două ori: butoanele portalului se blochează cât lucrează, iar un formular nu se trimite de două ori în 1,5 secunde. Aceeași plată (suma, ziua, metoda, documentul) nu se trece din nou în 2 minute;
+  - reducerea apare și în lei, pe biletul de plată și la părinte, ca rândurile să dea totalul;
+  - tabelul lunii se tipărește pe lat (A4 landscape), cu toate coloanele;
+  - trecerea între privată și de stat cere o confirmare;
+  - cu contul de plată completat, părintele citește „Plătiți în contul de mai sus sau la grădiniță, cum ați stabilit”;
+  - „plătit în plus”: părintele află că suma nu se scade singură din luna următoare;
+  - înscrierile: „1 loc liber”/„N locuri libere”; dacă toate grupele sunt pline, un mesaj clar (în locul „Grupa nu există.”); pe formularul public și pe pagina stării, la grădiniță scrie „grădinița”, nu „centrul”; prețurile cu două zecimale;
+  - o pagină deschisă din adresă fără drept arată „🔒 Nu aveți acces la această pagină”, nu trece tăcut la prima pagină;
+  - administratorul platformei poate bifa „Grădiniță privată” chiar când face grădinița; formularul se numește „Unitate nouă”; trusa de pornire spune tipul grădiniței;
+  - texte: „Reducerea” la privată; „nu participă la niciun opțional”;
+  - manualul: articolul despre grădinița privată e și pentru contabilitate și secretariat și descrie „🧾 Pentru facturare”; secretariatul poate trece zilele libere.
+- 👪 Familie, părintele (testerul D, 18 probleme, 2 majore):
+  - **✏️ Profilul** la copil: corectați prenumele, clasa (și trecerea în clasa următoare) și genul; **🗑️ Scoate copilul din cont**, cu prenumele scris ca confirmare. Articol nou: `familie-profil-copil`. Prenumele se scrie doar cu litere;
+  - insignele vechi „⚔️ A câștigat provocarea …” nu se mai arată, iar datele demo au țelul comun atins împreună; insigna „🤝 Țelul atins împreună” vine pe loc, nu abia luni; textele spun „țelul comun”, nu „provocarea”;
+  - la legarea de școală se păstrează și nivelul întrebărilor ales; cardul „🎯 Nivelul întrebărilor” spune nivelul ales și „clasa ei” la fete;
+  - legarea de after-school bifează dinainte doar copilul cu același prenume și întreabă la un prenume diferit; nu mai scrie „clasa Clasa pregătitoare”;
+  - „Salvat ✓” și după ora de culcare sau timpul în plus; pe calculator, materiile din 🧭 Harta mea se văd toate;
+  - manualul: „Ieșiți din cont”, prietenii își văd „progresul”.
+- 🏫 Grădinița de stat (testerul G, 18 probleme) și 🎒 after-school (testerul I, 20 probleme):
+  - un CNP scris în celula cu numele (import sau „+ Copil nou”) nu mai rămâne în numele copilului; semnătura cu cifre la acorduri se refuză ca înainte;
+  - dublu clic: anunțul (și notificarea), acordul, cererea părintelui, copilul și importul se păstrează o singură dată, și pe server; „➕ Adaugă pașii” la Expediție la fel;
+  - jocul „După teme” ia doar exercițiile lecțiilor, nu întrebările din pașii desenului animat (care cereau scena lecției);
+  - prima pagină nu mai scrie „Prezența de azi nu e notată” când sosirile i-au trecut pe copii prezenți; părintele vede „grădinița a notat o absență” în loc de „nu a ajuns încă”;
+  - creditul centrului vine doar din abonamente plătite (nu și din perioada de probă); textul-exemplu de la înscrieri e potrivit after-school-ului; labirintul de pe proiector încape în ecran;
+  - datele demo: „Sărbătoare legală” și „Serbarea de iarnă” în loc de numele sărbătorilor religioase.
+- 🏫 Școala, clasa (testerul B, 16 probleme) și conducerea (testerul C, 9 probleme):
+  - la clasa pregătitoare nu se mai pot salva calificative nici la testele de unitate;
+  - profesorul de materie: calificativele la un test doar la testele date de el, pe perioadă doar la materia lui; mesajul săptămânii îl scrie învățătorul; grupa ÎR o închide cine a făcut-o sau învățătorul;
+  - „null” scris la „✏️ Alege lecțiile” (Provocarea zilei) și pe pagina părinților a dispărut;
+  - din biroul școlii coordonatoare (deschis din grădiniță) se revine cu **🏫 Înapoi la școală**, jos în meniu;
+  - anunțul demo „Serbarea de iarnă” în loc de numele sărbătorii religioase.
+- 🌐 Paginile publice și platforma (testerul J, 22 de probleme):
+  - o invitație de la un coleg nu mai face o școală nouă când înscrierea școlilor e oprită din platformă;
+  - Kooli fără AI: cuvintele rare ale întrebării cântăresc mai mult („Cât costă Premium?” → abonamentul de familie, nu licența școlii; „Aveți aplicație pentru grădiniță?” → răspuns nou despre grădiniță și after-school);
+  - pagina părinților școlii nu mai scrie „null” când clasa nu are rapoarte; cererile pornesc de la ziua de azi după ceasul telefonului;
+  - paginile părinților de la grădiniță și after-school nu se indexează în motoarele de căutare;
+  - un test nou verifică că datele demo nu au sărbători religioase.
+- 🧸 Acasă 3–6 ani (testerul F, 17 probleme, 3 majore):
+  - pe ecranul copilului, zona părintelui se închide: lacătul 🔒 cere din nou PIN-ul (înainte, copilul ajungea la setări și la abonamente fără PIN);
+  - 📚 Împreună se deschide pe săptămâna din calendar (aceeași temă ca pe Fișa de frigider); o săptămână aleasă se ține minte până la sfârșitul ei;
+  - 🌙 apare doar seara (de la 18:00); în planul gratuit, „se reia” înseamnă aceeași poveste în aceeași seară;
+  - la legarea de grădiniță, un avertisment când prenumele diferă; o vârstă greșită nu mai lasă salvate minutele; „Kooli o așteaptă” la fete; scos „în pregătire” la Premium (săptămânile și fișele există deja, gratuit).
+  - pe 8 martie, „💐 8 Martie” are întrebările lui, nu pe cele de Mărțișor.
+- Acasă, ecranul copilului (testarea E):
+  - ♟️ la Problemele zilei, „🔥 zile la rând” a devenit „♟️ zile cu șah” (oricare, nu la rând): o zi sărită nu mai șterge nimic și nu mai apare „ca să nu pierzi seria”; bănuții la 3, 7, 14 și 30 de zile rămân;
+  - fără mesaje de vânzare către copil: scoase „Cu Premium…” de la Animăluțe, Magazinul meu și Concurs; testele EN închise scriu „încă închis”, fără „roagă-i pe mama sau pe tata”;
+  - jocurile clasei de acasă nu mai amestecă franceza, germana, spaniola și italiana (rămân dacă copilul le alege anume);
+  - butoanele 🔊 și 🚩 din jocuri au cel puțin 44 px.
+
 ### v139 (publicată pe 29.12.2026)
 - Primele 10 propuneri din `docs/analiza-piata/continut-jocuri-2027.md` (Ș1, G1, F1, Ș2, Ș4 + G3, G2, F2, A2, M1 + M4, F4):
 - **🏗️ Lumea Cuburilor: 60 de provocări pe 6 insule** (F2, acasă 6–10 ani): 🔢 Numărăm, 🔷 Forme și simetrie, 📐 Arii și

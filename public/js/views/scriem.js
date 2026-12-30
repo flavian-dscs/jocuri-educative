@@ -382,7 +382,7 @@ export async function scriemPagina({ params }) {
   const ecran = h('div', { class: 'scriem-pagina' },
     pageHead('✍️ Scriem literele și cifrele', {
       crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: 'Scriem' }],
-      sub: 'Sus vezi de unde pornești (punctul verde) și încotro mergi (săgețile). Scrie litera mare cu degetul, apoi apasă „Verifică”.',
+      sub: 'Sus vezi de unde pornești (punctul verde) și încotro mergi (săgețile). Scrieți cu degetul litera sau cifra de pe ecran, apoi apăsați „Verifică”.',
       actions: [h('button', { class: 'btn', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : ecran.requestFullscreen?.().catch(() => {})) }, '⛶ Ecran întreg')],
     }),
     file,

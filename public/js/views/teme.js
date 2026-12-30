@@ -57,7 +57,7 @@ export function pickerLectii(cls, L, lessons, onChange, { faraMaterie = false } 
     lista.replaceChildren(
       ...(g
         ? [
-            faraMaterie ? null : h('label', { class: 'lectie-opt' }, h('input', { type: 'checkbox', checked: materii.has(g.subject), onchange: (e) => (e.target.checked ? materii.add(g.subject) : materii.delete(g.subject), deseneaza()) }), h('b', {}, `Toată materia (${g.nume}), fără lecție anume`)),
+            faraMaterie ? '' : h('label', { class: 'lectie-opt' }, h('input', { type: 'checkbox', checked: materii.has(g.subject), onchange: (e) => (e.target.checked ? materii.add(g.subject) : materii.delete(g.subject), deseneaza()) }), h('b', {}, `Toată materia (${g.nume}), fără lecție anume`)),
             ...[...g.unitati].map(([unitate, ls]) =>
               h(
                 'div',

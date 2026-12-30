@@ -4,6 +4,8 @@
 // „🗺️ Expediția”; școala: „🗺️ Expediția clasei”). Datele vin de la server (server/expeditie.js): pașii sunt ai grupei,
 // fără nume de copii și fără clasament.
 import { h } from '../ui.js';
+import { unSingurClic } from '../o-data.js';
+unSingurClic(); // 🛡️ „➕ Adaugă pașii” apăsat de două ori adaugă pașii o singură dată (testarea v139)
 
 const LUNI = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
 const ZILE = ['duminică', 'luni', 'marți', 'miercuri', 'joi', 'vineri', 'sâmbătă'];

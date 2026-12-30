@@ -28,10 +28,10 @@
       ['Ce cuvânt lipsește? „Pisica bea …”', 'lapte', 'masă|școală|zăpadă', '🥛'],
     ]],
     ['silaba', 'Silaba', [
-      ['Câte silabe are cuvântul „ma-mă”?', '2', '1|3|4', '👩', 'Batem din palme: ma-mă — 2 silabe.'],
-      ['Câte silabe are cuvântul „pi-si-că”?', '3', '2|4|1', '🐱', 'pi-si-că — 3 bătăi din palme.'],
+      ['Câte silabe are cuvântul „mamă”?', '2', '1|3|4', '👩', 'Batem din palme: ma-mă — 2 silabe.'],
+      ['Câte silabe are cuvântul „pisică”?', '3', '2|4|1', '🐱', 'pi-si-că — 3 bătăi din palme.'],
       ['Câte silabe are cuvântul „pom”?', '1', '2|3|0', '🌳', 'pom — o singură silabă.'],
-      ['Câte silabe are cuvântul „ro-che-ri-ță”?', '4', '3|5|2', '👗'],
+      ['Câte silabe are cuvântul „rocheriță”?', '4', '3|5|2', '👗'],
       ['@silabe', 'ca / să', 'Unim silabele în ordine: ca + să = casă.'],
       ['@silabe', 'mă / ră'],
       ['@silabe', 'pă / pu / șă'],

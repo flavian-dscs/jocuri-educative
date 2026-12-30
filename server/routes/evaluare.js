@@ -2,7 +2,7 @@
 // Evaluarea clasei: testele de unitate (create ca „teme” de tip test) și calificativele propuse / puse.
 const express = require('express');
 const { one, log } = require('../db');
-const { HttpError, requireUser, getClassOr404, requireClassAccess } = require('../auth');
+const { HttpError, requireUser, getClassOr404, requireClassAccess, classRights } = require('../auth');
 const { className } = require('../domain');
 const Ev = require('../evaluare');
 
@@ -45,11 +45,23 @@ router.get('/teste/:id', (req, res) => res.json(Ev.rezultateTest(testul(req))));
 
 router.put('/teste/:id/calificative', (req, res) => {
   const h = testul(req);
+  const cls = getClassOr404(h.class_id);
+  faraCalificativeLaCP(cls); // testarea v139: la CP nu se salvează calificative nici la teste
+  // 🔒 profesorul de materie pune calificative doar la testele lui; învățătorul și directorul, la toate (testarea v139)
+  if (!classRights(req.user, cls).manage && h.created_by !== req.user.id) throw new HttpError(403, 'Calificativele la acest test le pune cine l-a dat sau învățătorul clasei.');
   const n = prinde(() => Ev.puneLaTest(h, req.user.id, req.body?.calificative));
   log(req.user.id, h.org_id, 'calificative la test', { test: h.title, puse: n });
   res.json({ ok: true, puse: n, ...Ev.rezultateTest(h) });
 });
 
+/** Profesorul de materie predă materia aceasta la clasă? („Limba engleză (opțional)” se potrivește cu „Limba engleză”.) */
+const faraDiacritice = (s) => String(s || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim();
+function predaMateria(user, cls, subject) {
+  const nume = faraDiacritice(require('../catalog').catalog().nume[subject] || subject);
+  if (!nume) return false;
+  return require('../db').all('SELECT subject FROM class_teachers WHERE class_id = ? AND user_id = ?', cls.id, user.id)
+    .some((r) => faraDiacritice(r.subject).startsWith(nume));
+}
 const faraCalificativeLaCP = (cls) => {
   if (Number(cls.grade) === 0) throw new HttpError(400, 'La clasa pregătitoare nu se dau calificative: progresul se trece în raportul anual, pe domenii.');
 };
@@ -62,6 +74,8 @@ router.get('/classes/:id/calificative', (req, res) => {
 router.put('/classes/:id/calificative', (req, res) => {
   const cls = clasa(req);
   faraCalificativeLaCP(cls);
+  // 🔒 profesorul de materie pune calificativele pe perioadă doar la materia lui (testarea v139)
+  if (!classRights(req.user, cls).manage && !predaMateria(req.user, cls, String(req.body?.subject || ''))) throw new HttpError(403, 'La această materie calificativele le pune învățătorul clasei sau profesorul materiei.');
   const b = req.body || {};
   const n = prinde(() => Ev.punePePerioada(cls, req.user.id, String(b.perioada || ''), String(b.subject || ''), b.calificative));
   log(req.user.id, cls.org_id, 'calificative pe perioadă', { clasa: className(cls), materie: b.subject, perioada: b.perioada, puse: n });

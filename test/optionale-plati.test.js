@@ -127,6 +127,8 @@ test('after-school: opționalele cu descriere și orar, înscrierea, grupa opți
   assert.equal(r.status, 201, r.text);
   assert.deepEqual([r.body.stare, r.body.platit_suma, r.body.rest], ['partial', 50000, 35000]);
   const p1 = r.body.id;
+  // 🛡️ aceeași plată trimisă încă o dată imediat (dublu clic): refuzată, nimic dublat
+  assert.equal((await ct('POST', `${B}/hrana/luna/${L}/plati/${ana}`, { suma: '500', zi: '2026-11-03', metoda: 'numerar', document: '0123' })).status, 409);
   r = await adm('POST', `${B}/hrana/luna/${L}/plati/${ana}`, { suma: '400', zi: '2026-11-20', metoda: 'transfer', nota: 'din contul doamnei Florica' });
   assert.deepEqual([r.body.stare, r.body.platit_suma, r.body.rest, r.body.plus], ['platit', 90000, 0, 5000], 'plătit în plus');
   r = await rec('GET', `${B}/hrana/luna/${L}`);

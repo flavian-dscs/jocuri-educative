@@ -323,3 +323,10 @@ test('înscrierile: paginile, manualele și textele (fără sedile, modulele în
   assert.match(surse[3], /id: 'after-school-inscrieri'/);
   assert.match(surse[4], /id: 'gradinita-inscrieri'/);
 });
+
+test('la grădiniță, textele pentru familie spun „grădinița”, nu „centrul”', () => {
+  const { laGradinita } = require('../server/inscrieri');
+  assert.equal(laGradinita('Cererea a ajuns la centru. Vă contactăm în curând.'), 'Cererea a ajuns la grădiniță. Vă contactăm în curând.');
+  assert.equal(laGradinita('Centrul vă dă linkul paginii familiei.'), 'Grădinița vă dă linkul paginii familiei.');
+  assert.equal(laGradinita('Bifați acordul de a fi contactat de centru, ca centrul să vă poată contacta; mesajul centrului.'), 'Bifați acordul de a fi contactat de grădiniță, ca grădinița să vă poată contacta; mesajul grădiniței.');
+});
