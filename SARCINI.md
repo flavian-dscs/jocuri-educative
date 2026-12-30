@@ -14,6 +14,21 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
+## 🌐 Limbi, jocuri, reclame (Flavian, 30.12.2026)
+- [ ] Platforma în mai multe limbi: faza 1 **română, engleză, franceză, maghiară** (maghiara foarte importantă); apoi spaniolă,
+  italiană, germană. „Le vreau traduse orice.” Fără credite de voce pentru limbi deocamdată. În lucru: traducătorul interfeței
+  (agent, ramura `limbi`), apoi traducerea pe loturi; faza 2: conținutul (lecții, întrebări, povești, manualul).
+- [ ] Tutorial la fiecare joc: ce ai de făcut, cum te miști, ce înveți, de ce; ținta curentă în orașul din cuburi; mesajul audio
+  al lui Kooli după ce vin creditele de voce (în lucru, ramura `tutoriale`).
+- [ ] 🎈 Joacă liberă controlată de părinte, după lecțiile de azi (în lucru, ramura `joaca-libera`).
+- [x] Cercetare: jocuri complexe 3–11 ani, motorul „Scânteia”, serialul animat (`docs/analiza-piata/jocuri-complexe.md`,
+  `docs/desene-animate.md`). De hotărât de Flavian: ce construim întâi (propunerea: Ținutul Meșterilor, apoi Căsuțele din
+  Poieniță); vocea lui Kooli în serial; copiii serialului; Bipo fată sau băiat; seria de zile din bara de sus; publicarea în
+  Laborator de către copii.
+- [ ] 5 reclame regizate pentru Nano Banana (părinți grădiniță, părinți școlari, educatoare și directori de grădiniță,
+  after-school, școală), după `docs/reclame/00-biblia-regizorului.md`: doar Kooli vorbește în cadru, 16:9 cu zona 9:16, totul
+  animat 3D; la final siglele, „Fără reclame, fără străini”, „45 de zile gratuit” doar la școli.
+
 ## 🔧 Piese de construit (Flavian, 29.12.2026: „Putem să adăugăm și lego în platformă, pe niveluri de vârstă de la grădiniță la clasa a 4-a”)
 - Decizii (întrebarea din chat): **ambele forme**, fișe pentru piese adevărate (de orice marcă) **și** atelier 3D pe ecran cu planuri pas cu pas; **în toate produsele**: grădiniță, after-school, școală la clasă, acasă (și cei mici, 3–6 ani).
 - Numele: „🔧 Piese de construit” (fără numele sau sigla unei mărci: nu avem dreptul să le folosim).
