@@ -1008,6 +1008,9 @@ COMMIT;`);
   if (!coloane('students').includes('grade')) db.exec('ALTER TABLE students ADD COLUMN grade INTEGER'); // copiii din aplicația pentru familii, fără clasă
   // copiii de 3–6 ani din aplicația familiei (Acasă 3–6 ani): nivel = 'gradinita' + vârsta (fără data nașterii); vezi server/produse.js
   for (const [c, def] of [['nivel', 'TEXT'], ['varsta', 'INTEGER']]) if (!coloane('students').includes(c)) db.exec(`ALTER TABLE students ADD COLUMN ${c} ${def}`);
+  // 🎂 ziua de naștere, opțională, FĂRĂ an ('LL-ZZ'); 🌱 „a crescut?” (de la 1 septembrie): ziua în care părintele
+  // a pus ultima dată clasa sau vârsta și anii școlari deja răspunși (vezi server/crestere-copil.js; Flavian, 30.12.2026)
+  for (const c of ['zi_nastere', 'profil_la', 'crestere_gata']) if (!coloane('students').includes(c)) db.exec(`ALTER TABLE students ADD COLUMN ${c} TEXT`);
   const hr = coloane('homework_results');
   if (!hr.includes('choices')) db.exec('ALTER TABLE homework_results ADD COLUMN choices TEXT');
   if (!hr.includes('feedback')) db.exec('ALTER TABLE homework_results ADD COLUMN feedback TEXT');

@@ -476,8 +476,112 @@ function copilMicInZona(c) {
     avatar(c, 52),
     h('div', { class: 'info' }, h('b', {}, c.first_name), h('div', {}, `🧸 ${clasaText(c)}`), h('div', { class: 'f-mic' }, 'Interfața celor mici: totul e citit cu voce.')),
     h('div', { class: 'act' },
+      h('button', { class: 'btn-mic', title: 'Prenumele, fată/băiat, vârsta, ziua de naștere', onclick: () => profilCopil(c) }, '✏️ Modifică'),
       h('button', { class: 'btn-mic', onclick: () => laMici(c) }, '🧸 Deschide'),
       h('button', { class: 'btn-mic', onclick: () => laMici(c, '&parinte=1') }, '⚙️ Setări')));
+}
+
+// ---------- ✏️ profilul copilului, 🎂 ziua de naștere (fără an) și 🌱 „a crescut?” (Flavian, 30.12.2026)
+const LUNI_AN = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
+const ziNastereText = (ll) => (ll ? `${Number(ll.slice(3))} ${LUNI_AN[Number(ll.slice(0, 2)) - 1]}` : '');
+const luiEi = (c) => (c.gender === 'F' ? 'ei' : 'lui');
+/** Ziua de naștere: ziua și luna (fără an), opțional. Întoarce [elementul, () => 'LL-ZZ' sau '']. */
+function alegeZiNastere(c, disabled = false) {
+  const [ll, zz] = c.zi_nastere ? c.zi_nastere.split('-').map(Number) : [0, 0];
+  const zi = h('select', { name: 'zi_zi', 'aria-label': 'Ziua', disabled }, h('option', { value: '' }, 'ziua'), Array.from({ length: 31 }, (_, i) => h('option', { value: i + 1, selected: i + 1 === zz }, i + 1)));
+  const luna = h('select', { name: 'zi_luna', 'aria-label': 'Luna', disabled }, h('option', { value: '' }, 'luna'), LUNI_AN.map((n, i) => h('option', { value: i + 1, selected: i + 1 === ll }, n)));
+  const el = h('div', { class: 'f-zi-nastere' },
+    h('b', {}, '🎂 Ziua de naștere ', h('small', {}, '(opțional)')),
+    h('p', { class: 'f-mic' }, `Doar ziua și luna, fără an. O cerem ca să-i facem o bucurie de ziua ${luiEi(c)}: în ziua aceea, când deschide aplicația, ${c.first_name || 'copilul'} e întâmpinat${c.gender === 'F' ? 'ă' : ''} cu „La mulți ani!”. Nu e obligatorie și o puteți șterge oricând.`),
+    h('div', { class: 'f-rand-btn' }, zi, luna,
+      h('button', { class: 'btn-mic', type: 'button', disabled, onclick: () => ((zi.value = ''), (luna.value = '')) }, 'Fără zi de naștere')));
+  const valoare = () => (zi.value && luna.value ? `${luna.value}-${zi.value}` : '');
+  return [el, valoare, () => (!zi.value) !== (!luna.value)];
+}
+/** ✏️ Modifică: prenumele, fată/băiat, clasa (sau vârsta, la 3–6 ani), ziua de naștere; și scoaterea din cont. */
+function profilCopil(c) {
+  const m = h('div', {});
+  const mic = esteMic(c);
+  const blocat = !c.din_familie;
+  const [ziEl, ziValoare, ziPeJumatate] = alegeZiNastere(c, blocat);
+  const f = h('form', { class: 'f-form' },
+    blocat ? h('div', { class: 'f-ok galben' }, `🏫 ${c.first_name} e legat${c.gender === 'F' ? 'ă' : ''} de clasa de la școală${c.clasa ? ` (${c.clasa})` : ''}: prenumele și clasa le schimbă învățătorul, în catalogul clasei. Dacă numele e greșit, spuneți-i învățătorului; după ce îl corectează, apare corect și aici.`) : null,
+    h('label', {}, 'Prenumele copilului', h('input', { name: 'first_name', required: true, maxLength: 40, autocomplete: 'off', value: c.first_name, disabled: blocat })),
+    h('div', { class: 'f-gen' }, h('label', {}, h('input', { type: 'radio', name: 'gender', value: 'F', checked: c.gender === 'F', disabled: blocat }), '👧 Fată'), h('label', {}, h('input', { type: 'radio', name: 'gender', value: 'M', checked: c.gender === 'M', disabled: blocat }), '👦 Băiat')),
+    blocat ? null : mic
+      ? h('label', {}, 'Vârsta', h('select', { name: 'varsta' }, [3, 4, 5, 6].map((v) => h('option', { value: v, selected: v === c.varsta }, `${v} ani`))))
+      : h('label', {}, 'Clasa', h('select', { name: 'grade' }, [0, 1, 2, 3, 4].map((g) => h('option', { value: g, selected: g === c.grade }, CLASE[g])))),
+    blocat ? null : ziEl,
+    blocat ? null : h('button', { class: 'f-btn', type: 'submit' }, '💾 Salvează'));
+  f.onsubmit = async (ev) => {
+    ev.preventDefault();
+    const b = f.querySelector('button[type=submit]');
+    if (b.disabled) return;
+    if (ziPeJumatate()) return m.replaceChildren(eroare('La ziua de naștere alegeți și ziua, și luna (sau „Fără zi de naștere”).'));
+    b.disabled = true;
+    const v = Object.fromEntries(new FormData(f));
+    const date = { first_name: v.first_name, gender: v.gender, zi_nastere: ziValoare() };
+    if (mic) date.varsta = v.varsta; else date.grade = v.grade;
+    try {
+      const r = await api(`/copii/${c.id}`, date, 'PUT');
+      zonaParinte(`Salvat ✓ ${r.copil.first_name}: ${clasaText(r.copil)}${r.copil.zi_nastere ? ` · 🎂 ${ziNastereText(r.copil.zi_nastere)}` : ''}.`);
+    } catch (ex) { m.replaceChildren(eroare(ex.message)); b.disabled = false; }
+  };
+  const scoate = h('button', { class: 'btn-mic', type: 'button', onclick: async (e) => {
+    const scris = prompt(c.din_familie
+      ? `Scoateți copilul din cont? Tot ce a făcut ${c.first_name} în aplicație se șterge și nu se mai poate recupera.\n\nScrieți prenumele „${c.first_name}” ca să confirmați:`
+      : `Scoateți copilul din acest cont? Rămâne în clasa de la școală, cu tot progresul; doar nu îl mai vedeți aici.\n\nScrieți prenumele „${c.first_name}” ca să confirmați:`);
+    if (scris == null) return;
+    e.currentTarget.disabled = true;
+    try { await api(`/copii/${c.id}`, { confirmare: scris }, 'DELETE'); zonaParinte(`${c.first_name} nu mai este în cont.`); } catch (ex) { m.replaceChildren(eroare(ex.message)); e.currentTarget.disabled = false; }
+  } }, '🗑️ Scoate copilul din cont');
+  pagina(
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: () => zonaParinte() }, '←'), h('div', { class: 'nume' }, `✏️ ${c.first_name}`, h('small', {}, 'Prenumele, fată/băiat, ' + (mic ? 'vârsta' : 'clasa') + ', ziua de naștere'))),
+    card(h('div', { class: 'f-copil' }, avatar(c, 52), h('div', { class: 'info' }, h('b', {}, c.first_name), h('div', {}, mic ? `🧸 ${clasaText(c)}` : CLASE[c.grade]), c.zi_nastere ? h('div', {}, `🎂 ${ziNastereText(c.zi_nastere)}`) : null)), m, f),
+    card(h('h2', {}, '🗑️ Scoaterea din cont'), h('p', { class: 'f-mic' }, c.din_familie ? 'Copilul și tot ce a făcut în aplicație se șterg.' : 'Copilul rămâne în clasa de la școală; doar nu îl mai vedeți în acest cont.'), scoate));
+}
+/** 🌱 O dată pe an, de la 1 septembrie (până răspunde părintele): „A trecut … în clasa următoare?” / la 3–6 ani
+ *  „A trecut … la grupa următoare? Are acum … ani?”. Nimic nu se schimbă fără „Da”; „Nu acum” = nu mai întrebăm anul acesta. */
+function cardCrestere(c) {
+  const q = c.crestere;
+  if (!q || !c.din_familie) return null;
+  const m = h('div', {});
+  const intrebare = q.fel === 'clasa' ? `A trecut ${c.first_name} în ${CLASE[q.nou].replace(/^C/, 'c')}?` : `A trecut ${c.first_name} la grupa următoare? Are acum ${q.nou} ani?`;
+  const explic = q.fel === 'clasa'
+    ? `A început un an școlar nou. Cu „Da”, lecțiile și jocurile lui ${c.first_name} trec la ${CLASE[q.nou].replace(/^C/, 'c')}; tot ce a făcut până acum rămâne păstrat.`
+    : `A început un an nou de grădiniță. Cu „Da”, jocurile se potrivesc vârstei de ${q.nou} ani.`;
+  const raspunde = async (e, raspuns) => {
+    e.currentTarget.disabled = true;
+    try {
+      const r = await api(`/copii/${c.id}/crestere`, { raspuns });
+      zonaParinte(raspuns === 'da' ? `🎉 Gata: ${r.copil.first_name}, ${clasaText(r.copil)}.` : `Bine, nu mai întrebăm anul acesta. ${q.fel === 'clasa' ? 'Clasa' : 'Vârsta'} se poate schimba oricând din „✏️ Modifică”.`);
+    } catch (ex) { m.replaceChildren(eroare(ex.message)); }
+  };
+  return h('section', { class: 'f-card f-crestere' },
+    h('h2', {}, `${q.fel === 'clasa' ? '🎒' : '🧸'} ${intrebare}`),
+    h('p', { class: 'f-mic' }, explic, ' Nu schimbăm nimic fără dumneavoastră; cu „Nu acum” nu mai întrebăm anul acesta.'),
+    m,
+    h('div', { class: 'f-rand-btn' },
+      h('button', { class: 'f-btn', onclick: (e) => raspunde(e, 'da') }, q.fel === 'clasa' ? `✅ Da, e în ${CLASE[q.nou].replace(/^C/, 'c')}` : `✅ Da, are ${q.nou} ani`),
+      h('button', { class: 'f-btn alb', onclick: (e) => raspunde(e, 'nu') }, 'Nu acum')));
+}
+/** 🎂 De ziua copilului (dacă părintele a pus-o): o dată pe zi, baloane, confetti și „La mulți ani!” (vocea înregistrată). */
+function laMultiAni(c) {
+  const cheie = `ziua-${c.id}-${new Date().toDateString()}`;
+  try { if (localStorage.getItem(cheie)) return Promise.resolve(); localStorage.setItem(cheie, '1'); } catch { /* fără memorie: o arătăm */ }
+  return new Promise((gata) => {
+    const strat = h('div', { class: 'f-descoperire f-ziua', role: 'dialog', 'aria-label': 'La mulți ani!' });
+    const inchide = () => (strat.remove(), gata());
+    for (let k = 0; k < 14; k++) strat.append(h('span', { class: 'f-balon', 'aria-hidden': 'true', style: { left: `${4 + Math.random() * 88}%`, animationDelay: `${Math.random() * 1.6}s`, filter: `hue-rotate(${Math.round(Math.random() * 360)}deg)` } }, '🎈'));
+    strat.append(h('div', { class: 'f-descoperire-in' },
+      h('div', { class: 'ic' }, '🎂'),
+      h('h2', {}, `La mulți ani, ${c.first_name}!`),
+      h('p', {}, 'Azi e ziua ta! Îți dorim o zi plină de bucurie, joacă și zâmbete. 🎈🎁'),
+      h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: inchide }, '🎉 Mulțumesc!'))));
+    document.body.append(strat);
+    confettiSimplu();
+    Kooli.spuneText('La mulți ani!').catch(() => {});
+  });
 }
 
 async function setariCopil(c, salvat = '') {
@@ -726,33 +830,6 @@ async function zonaParinte(mesajSus) {
     return [m, f];
   };
 
-  /** ✏️ Profilul copilului: prenumele, fată/băiat, clasa; și scoaterea din cont (testarea v139). */
-  const profilForm = (c, loc) => {
-    const m = h('div', {});
-    const f = h('form', { class: 'f-form' },
-      h('label', {}, 'Prenumele copilului', h('input', { name: 'first_name', required: true, maxLength: 40, autocomplete: 'off', value: c.first_name, disabled: !c.din_familie })),
-      c.din_familie && !esteMic(c) ? h('label', {}, 'Clasa', h('select', { name: 'grade' }, [0, 1, 2, 3, 4].map((g) => h('option', { value: g, selected: g === c.grade }, CLASE[g])))) : null,
-      h('div', { class: 'f-gen' }, h('label', {}, h('input', { type: 'radio', name: 'gender', value: 'F', checked: c.gender === 'F', disabled: !c.din_familie }), '👧 Fată'), h('label', {}, h('input', { type: 'radio', name: 'gender', value: 'M', checked: c.gender === 'M', disabled: !c.din_familie }), '👦 Băiat')),
-      c.din_familie ? h('button', { class: 'f-btn', type: 'submit' }, '💾 Salvează') : h('p', { class: 'f-mic' }, 'Copilul e legat de școală: numele și clasa le schimbă învățătorul.'),
-      h('button', { class: 'btn-mic', type: 'button', onclick: async (e) => {
-        const scris = prompt(c.din_familie
-          ? `Scoateți copilul din cont? Tot ce a făcut ${c.first_name} în aplicație se șterge și nu se mai poate recupera.\n\nScrieți prenumele „${c.first_name}” ca să confirmați:`
-          : `Scoateți copilul din acest cont? Rămâne în clasa de la școală, cu tot progresul; doar nu îl mai vedeți aici.\n\nScrieți prenumele „${c.first_name}” ca să confirmați:`);
-        if (scris == null) return;
-        e.currentTarget.disabled = true;
-        try { await api(`/copii/${c.id}`, { confirmare: scris }, 'DELETE'); zonaParinte(`${c.first_name} nu mai este în cont.`); } catch (ex) { m.replaceChildren(eroare(ex.message)); e.currentTarget.disabled = false; }
-      } }, '🗑️ Scoate copilul din cont'));
-    f.onsubmit = async (ev) => {
-      ev.preventDefault();
-      const b = f.querySelector('button[type=submit]');
-      if (b.disabled) return;
-      b.disabled = true;
-      const v = Object.fromEntries(new FormData(f));
-      try { await api(`/copii/${c.id}`, { first_name: v.first_name, gender: v.gender, grade: v.grade }, 'PUT'); zonaParinte('Salvat ✓'); } catch (ex) { m.replaceChildren(eroare(ex.message)); b.disabled = false; }
-    };
-    loc.replaceChildren(m, f);
-  };
-
   const listaCopii = EU.copii.map((c) => {
     const leaga = h('div', {});
     return h('div', {},
@@ -760,6 +837,7 @@ async function zonaParinte(mesajSus) {
         avatar(c, 52),
         h('div', { class: 'info' }, h('b', {}, c.first_name), h('div', {}, esteMic(c) ? `🧸 ${clasaText(c)}` : [CLASE[c.grade], ` · Nivelul ${c.level} · 💰 ${c.coins}`]), h('div', {}, c.clasa ? `🏫 ${c.clasa}` : 'Nelegat de o clasă'), limitaCopil(c, p) == null || c.ramas == null ? null : h('div', {}, `⏱️ azi: ${min(c.ramas)} din ${min(limitaCopil(c, p))} minute rămase`), c.joaca_libera?.activ ? h('div', {}, `🎈 joacă liberă azi: ${c.joaca_libera.folosit_min} din ${c.joaca_libera.minute} minute`) : null),
         h('div', { class: 'act' },
+          h('button', { class: 'btn-mic', title: c.din_familie ? 'Prenumele, fată/băiat, clasa, ziua de naștere; scoaterea copilului din cont' : 'Copilul e legat de școală: prenumele și clasa le schimbă învățătorul', onclick: () => profilCopil(c) }, '✏️ Modifică'),
           h('button', { class: 'btn-mic', onclick: () => promisiuneParinte(c) }, c.promisiune ? `${c.promisiune.emoji} ${c.promisiune.adunate}/${c.promisiune.tinta} ⭐` : '🎁 Promisiunea'),
           h('button', { class: 'btn-mic', onclick: () => raportParinte(c) }, '📊 Săptămâna'),
           ...(c.centre || []).map((x) => h('a', { class: 'btn-mic', href: x.pagina, target: '_blank', rel: 'noopener', style: { textDecoration: 'none' }, title: `Pagina copilului la ${x.centru}: raportul de seară, temele, anunțurile, cererile` }, '🎒 After-school', x.raport && !x.raport.citit ? h('b', { class: 'f-nr' }, 1) : null)),
@@ -772,7 +850,6 @@ async function zonaParinte(mesajSus) {
           h('button', { class: 'btn-mic', title: 'Ce jocuri are copilul acasă, cu cine le poate juca și când se deschid', onclick: () => jocuriParinte(c) }, '🎲 Jocurile acasă'),
           butonCitit(c),
           h('button', { class: 'btn-mic', onclick: () => setariCopil(c) }, '⚙️ Setări'),
-          h('button', { class: 'btn-mic', title: 'Prenumele, fată/băiat, clasa; scoaterea copilului din cont', onclick: () => profilForm(c, leaga) }, '✏️ Profilul'),
           h('button', { class: 'btn-mic', title: 'Duel live: dumneavoastră pe telefonul dumneavoastră, copilul pe al lui', onclick: () => duelParinteAlege(c) }, `⚔️ ${c.gender === 'F' ? 'Provoac-o' : 'Provoacă-l'} pe ${c.first_name} la duel`),
           c.clasa ? null : h('button', { class: 'btn-mic', onclick: () => leaga.replaceChildren(...legaForm(c.id)) }, '🏫 Leagă de școală'))),
       ...(c.centre || []).filter((x) => x.raport).map((x) => h('div', { class: 'f-centru-raport' },
@@ -814,6 +891,7 @@ async function zonaParinte(mesajSus) {
   pagina(
     h('div', { class: 'f-bara' }, h('div', { class: 'nume' }, '👪 Zona părintelui', h('small', {}, p.email)), h('div', { class: 'dreapta' }, h('button', { class: 'btn-mic', title: 'Cum fac? Ajutorul aplicației, pas cu pas, cu clipuri', onclick: () => ajutor(() => zonaParinte()) }, '📘 Ajutor'), h('button', { class: 'f-btn', onclick: inchideZona }, 'Gata ✓'))),
     sus,
+    ...EU.copii.map(cardCrestere), // 🌱 „A trecut în clasa următoare?” / „A împlinit … ani?”
     legareCentru(centruDeLegat(), true),
     // părinte nou: întâi adaugă copilul, restul după
     EU.copii.length ? null : cardCopii,
@@ -7385,8 +7463,9 @@ async function acasa(c, mesaj, deschideLectia = null, nivel = null) {
   if (!d.offline && d.ramas !== 0 && !navigator.connection?.saveData) preincarcaMotor(c.grade);
   // ne ducem la lecția de acum; la prima intrare, Kooli face turul (altfel, o dată pe zi: „Bine ai revenit!”)
   if (!d.offline) avertismentTimp(c, d.ramas);
-  setTimeout(() => {
+  setTimeout(async () => {
     if (d.ramas !== 0) document.querySelector('.harta-nod.aici')?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    if (c.ziua_azi) await laMultiAni(c); // 🎂 de ziua lui: întâi „La mulți ani!”, apoi restul
     if (!d.offline) Kooli.laAcasa(c, { jocuri: document.querySelector('.f-jocuri'), steluta: document.querySelector('.harta-nod.aici') });
   }, 150);
   // un joc nou descoperit după lecții: îl arătăm o singură dată

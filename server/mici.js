@@ -115,7 +115,7 @@ function salveazaSetari(s, b = {}) {
   if ('varsta' in b) {
     const n = Number(b.varsta);
     if (!Produse.VARSTE.includes(n)) throw Object.assign(new Error('Vârsta este între 3 și 6 ani.'), { status: 400 });
-    run('UPDATE students SET varsta = ? WHERE id = ?', n, s.id);
+    if (n !== s.varsta) run('UPDATE students SET varsta = ?, profil_la = ? WHERE id = ?', n, F.ziRo(), s.id); // 🌱 vezi crestere-copil.js
   }
   return setari(s.id);
 }

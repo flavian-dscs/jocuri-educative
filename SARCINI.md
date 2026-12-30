@@ -66,6 +66,23 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   after-school, școală), după `docs/reclame/00-biblia-regizorului.md`: doar Kooli vorbește în cadru, 16:9 cu zona 9:16, totul
   animat 3D; la final siglele, „Fără reclame, fără străini”, „45 de zile gratuit” doar la școli.
 
+## ✏️ Profilul copilului acasă, ziua de naștere, clasa următoare (Flavian, 30.12.2026)
+- [x] Bug: „am pus un nume greșit, nu mai pot să modific numele copilului de la părinte”. Cauza: la copiii de 3–6 ani nu exista
+  nicio editare a prenumelui (în zona părintelui doar 🧸 Deschide și ⚙️ Setări; în `/mici` doar vârsta), iar la școlari
+  „✏️ Profilul” era ultimul din ~15 butoane și deschidea formularul jos, sub rapoartele after-school. Acum: **✏️ Modifică**
+  primul buton la fiecare copil (și la cei mici) → pagina copilului (prenume, fată/băiat, clasa sau vârsta, ziua de naștere,
+  scoaterea din cont); în `/mici` → ⚙️ Setări, „✏️ Prenumele și ziua de naștere”. La copilul legat de școală, pagina spune
+  că prenumele și clasa le schimbă învățătorul (intenționat).
+- [x] 🎂 Ziua de naștere, opțională, **fără an** (`students.zi_nastere` = 'LL-ZZ'): „ca să-i facem o bucurie”. În ziua aceea,
+  baloane + confetti + „La mulți ani, …!”; Kooli spune „La mulți ani!” (propoziția era deja înregistrată, vocea M).
+- [ ] Vocea: „La mulți ani, <prenume>!” cu prenumele copilului (ca salutul pe nume, `server/kooli.js` FELURI) se poate adăuga
+  după credite; acum Kooli spune doar „La mulți ani!” (înregistrată), prenumele e scris.
+- [x] 🎒 O dată pe an, **de la 1 septembrie** (începe școala), până răspunde părintele: „A trecut … în clasa următoare?”; la
+  3–6 ani „A trecut … la grupa următoare? Are acum … ani?”. „✅ Da” crește cu unu, „Nu acum” = nu mai întrebăm anul acela;
+  nimic automat; doar copiii făcuți acasă. Decizie Flavian (30.12): fără varianta legată de ziua de naștere.
+- [ ] De hotărât: la 6 ani (cei mici) → clasa pregătitoare înseamnă mutarea în aplicația școlarilor; acum părintele adaugă
+  copilul din nou. O trecere „🧸 → 🎒” cu păstrarea profilului, dacă vrea Flavian.
+
 ## 🔧 Piese de construit (Flavian, 29.12.2026: „Putem să adăugăm și lego în platformă, pe niveluri de vârstă de la grădiniță la clasa a 4-a”)
 - Decizii (întrebarea din chat): **ambele forme**, fișe pentru piese adevărate (de orice marcă) **și** atelier 3D pe ecran cu planuri pas cu pas; **în toate produsele**: grădiniță, after-school, școală la clasă, acasă (și cei mici, 3–6 ani).
 - Numele: „🔧 Piese de construit” (fără numele sau sigla unei mărci: nu avem dreptul să le folosim).
