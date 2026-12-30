@@ -22,7 +22,8 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - De verificat de un învățător: legăturile fișelor cu programa (scrise de noi, necomparate cu documentele oficiale), mai ales unghiul drept (a III-a, elicopterul), planul înclinat (a II-a, rampa) și pârghia (a IV-a, balansoarul).
 
 ## 🧪 Testarea v139 buton cu buton + analiza pieței (29.12.2026)
-- [ ] Zece testeri (A tabla, B clasa, C conducerea, D familie părinte, E familie copil, F acasă 3–6, G grădinița de stat,
+- [x] **Publicată pe live în v140 (30.12.2026)**, cu „🔧 Piese de construit”.
+- [x] Zece testeri (A tabla, B clasa, C conducerea, D familie părinte, E familie copil, F acasă 3–6, G grădinița de stat,
   H grădinița privată, I after-school, J paginile publice și platforma). Rapoartele, în afara repo-ului; reparațiile în v140.
 - [x] H, grădinița privată: 19 probleme (0 blocante, 2 majore), toate cele 17 calcule de bani corecte. Reparate în v140 (vezi
   „Ce e nou”, v140). Rămase ca hotărâre: plata în plus nu se scade singură din luna următoare (acum spunem asta părintelui și
