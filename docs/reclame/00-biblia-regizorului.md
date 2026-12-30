@@ -55,7 +55,7 @@ Referința: `public/img/mascote/kooli-512.webp` (o atașezi la fiecare cerere c�
 | Ochii | mari, **albaștri**, cu pupile negre și două puncte de lumină albă; sprâncene mici albastru închis |
 | Gura | zâmbet larg, limbă roz; când nu vorbește, gura e închisă într-un zâmbet |
 | Pe burtă | scris **„Kooli”**, litere de mână **galbene** (#FFC21A), cu o linie sub nume |
-| Insigna | mică, **aurie**, în formă de scut, pe partea dreaptă a pieptului (stânga noastră când ne privește) |
+| Insigna | mică, **aurie**, în formă de scut, pe partea **stângă** a pieptului lui Kooli (în **dreapta noastră** când ne privește), deasupra scrisului „Kooli”, ca în referință |
 | Mâinile | **mănuși albastre** (patru degete: trei + degetul mare), cu **manșete galbene** la încheietură |
 | Picioarele | scurte, albastre, **teniși albaștri cu talpă și șireturi galbene** |
 | Înălțimea | **45 cm** (îi vine unui copil de 5 ani până la mijloc; unui adult, până la genunchi). Nu crește, nu se micșorează |
