@@ -17,6 +17,12 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 145,
+    puncte: [
+      '🧪 **Experimentele lui Labo**, în toate produsele: 64 de experimente cu lucruri din casă (câte 8 pe nivel, de la 3–4 ani la clasa a IV-a), întâi pe ecran, apoi acasă cu fișa **🏠 Facem împreună acasă**; la grădiniță, after-school și școală, **📽️ Pe tablă, cu Labo** și **🖨️ Tipărește fișa**.',
+    ],
+  },
+  {
     versiune: 144,
     puncte: [
       '🏝️ **Ținutul Meșterilor** (6–11 ani, deocamdată doar pentru testare, cu conturile demo): primul joc mare sKOOLplay, pe motorul nostru „Scânteia”. Pe insula Câmpia, copilul îi ajută pe Ursi, Labo, Frunzi și Globi: construiește un pod măsurând pârâul, o moară de apă după un experiment, o grădină cu gard și flori în oglindă și aprinde farul cu un circuit. Ținta e mereu pe ecran, cu săgeată și **🧭 Ce fac acum?**; premiile (bănuți, cel mult 10 pe zi, și chei de lume) le dă doar serverul.',

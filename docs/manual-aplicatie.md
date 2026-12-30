@@ -239,6 +239,14 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v145 (publicată pe 30.12.2026): Experimentele lui Labo, în toate produsele
+
+- 🧪 **Experimentele lui Labo** (nou, în toate produsele): 64 de experimente cu lucruri din casă, câte 8 pe nivel (3–4, 4–5, 5–6 ani, CP, clasele I–IV), legate de programă. Pe ecran, Labo spune ce pui, copilul atinge sau trage lucrurile în pahar, alege ce crede că se va întâmpla înainte de rezultat, apoi vede animația și „de ce”. Fișa „🏠 Facem împreună acasă” are ce vă trebuie, pașii, siguranța și trei întrebări. Electroliza și circuitul electric sunt doar pe ecran. Labo vorbește în bulă (vocile, după înregistrare; replicile în docs/experimente-replici.md). Detalii: docs/experimente.md.
+  - **Acasă (6–10 ani)**: la jocuri, „Experimentele lui Labo”: 3 bănuți la primul experiment terminat pe ecran, cel mult 4 pe zi; „✓ Am făcut experimentul” pune semnul „🏠 făcut acasă” (fără bănuți, fără poze). Articol: familie-experimente.
+  - **Acasă (3–6 ani)**: căsuța nouă 🧪 (Experimente): desene mari, fără bănuți; părintele citește bula lui Labo și are fișa pentru acasă.
+  - **Grădinița** și **after-school**: în meniu, „Experimentele lui Labo”: „📽️ Pe tablă, cu Labo” (proiector, ecran întreg) și „🖨️ Tipărește fișa”. Articole: gradinita-experimente, after-school-experimente.
+  - **Școala**: în meniul clasei, la „Pe tablă”, „🧪 Experimentele lui Labo” (/clasa/:id/experimente). Fără note, nu se salvează nimic despre elevi. Articol: clasa-experimente.
+
 ### v144 (publicată pe 30.12.2026): Ținutul Meșterilor, pentru testare
 
 - 🏝️ **Ținutul Meșterilor** (6–11 ani, deocamdată doar pentru testare, cu conturile demo): primul joc mare sKOOLplay, pe motorul nostru „Scânteia”. Pe insula Câmpia, copilul îi ajută pe Ursi, Labo, Frunzi și Globi: construiește un pod măsurând pârâul, o moară de apă după un experiment, o grădină cu gard și flori în oglindă și aprinde farul cu un circuit. Ținta e mereu pe ecran, cu săgeată și **🧭 Ce fac acum?**; premiile (bănuți, cel mult 10 pe zi, și chei de lume) le dă doar serverul. Comutatorul `TINUTUL` (Render) sau „🧸 Produsele noi” din Panoul platformei; implicit oprit pentru familii, deschis pentru conturile demo. Detalii: `docs/motor-scanteia.md`.
@@ -254,12 +262,6 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - 🌐 **Cum schimb limba aplicației?** Selectorul 🌐 (Română, English, Français, Magyar): școala → Contul meu / meniul din stânga / pagina de autentificare; acasă → zona părintelui / ecranul de intrare; grădinița și after-school-ul → Contul meu / pagina de intrare. Limba se ține minte în cont (`users.limba`, `parents.limba`). Se traduce interfața (faza 1, dicționare în `public/js/limba/`, detalii în `docs/limbi.md`); conținutul rămâne în română (faza 2). Numele și textele scrise de oameni nu se traduc (deocamdată).
 
 ### v141 (publicată pe 30.12.2026): sărbătorile religioase la alegere, plata în plus, joaca liberă acasă
-
-- 🧪 **Experimentele lui Labo** (nou, în toate produsele): 64 de experimente cu lucruri din casă, câte 8 pe nivel (3–4, 4–5, 5–6 ani, CP, clasele I–IV), legate de programă. Pe ecran, Labo spune ce pui, copilul atinge sau trage lucrurile în pahar, alege ce crede că se va întâmpla înainte de rezultat, apoi vede animația și „de ce”. Fișa „🏠 Facem împreună acasă” are ce vă trebuie, pașii, siguranța și trei întrebări. Electroliza și circuitul electric sunt doar pe ecran. Labo vorbește în bulă (vocile, după înregistrare; replicile în docs/experimente-replici.md). Detalii: docs/experimente.md.
-  - **Acasă (6–10 ani)**: la jocuri, „Experimentele lui Labo”: 3 bănuți la primul experiment terminat pe ecran, cel mult 4 pe zi; „✓ Am făcut experimentul” pune semnul „🏠 făcut acasă” (fără bănuți, fără poze). Articol: familie-experimente.
-  - **Acasă (3–6 ani)**: căsuța nouă 🧪 (Experimente): desene mari, fără bănuți; părintele citește bula lui Labo și are fișa pentru acasă.
-  - **Grădinița** și **after-school**: în meniu, „Experimentele lui Labo”: „📽️ Pe tablă, cu Labo” (proiector, ecran întreg) și „🖨️ Tipărește fișa”. Articole: gradinita-experimente, after-school-experimente.
-  - **Școala**: în meniul clasei, la „Pe tablă”, „🧪 Experimentele lui Labo” (/clasa/:id/experimente). Fără note, nu se salvează nimic despre elevi. Articol: clasa-experimente.
 
 - 🕯️ **Sărbătorile religioase și poveștile din Biblie** (școala, „⚙️ Setările școlii”, doar directorul): bifa e pusă de la început. Fără ea, la școală jocurile nu mai pun întrebări despre Paște, Crăciun, colinde; cărțile despre aceste sărbători, modelul „Oul de Paște” (Atelier, Pictorii isteți) și tema „Biblia și credințele lumii” de la Povești adevărate nu mai apar. Lecțiile din programă rămân. Acasă se vede tot.
 - 💵 **Plătit în plus se scade singur**: la grădinița privată, la after-school și la grădinița de stat, ce a plătit o familie peste suma unei luni închise se scade singur din luna următoare, după reducerea în procente. Rândul „Plătit în plus luna trecută” apare în tabelul lunii, pe biletul de plată, în fișierele pentru Excel și pentru facturare (cu minus) și pe pagina familiei. Dacă suma e mai mare decât luna, restul se scade din luna de după. Părintele citește: „Ați plătit cu X lei mai mult; suma se scade din luna următoare.” O plată în plus deja scăzută dintr-o lună închisă nu se poate șterge până nu se redeschide luna aceea.

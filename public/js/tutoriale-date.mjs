@@ -451,6 +451,7 @@ const T = {
   'mici-colorez': { mic: true, titlu: 'Colorăm', icon: '🎨', poze: '🖌️🌈', poveste: 'Planșa e albă și așteaptă culori.', scop: 'Colorează planșa.', cum: 'Atingi o culoare, apoi desenul.', inveti: 'Culorile și mâna sigură.' },
   'mici-joaca': { mic: true, titlu: 'Joacă', icon: '🎪', poze: '🧩🥁🐸', poveste: 'Kooli are șapte jocuri pentru tine.', scop: 'Alege un joc.', cum: 'Atingi o poză mare.', inveti: 'Joaca te face isteț.' },
   'mici-atelier': { mic: true, titlu: 'Construim', icon: '🧱', poze: '🧱🏠🚂', poveste: 'Iepurașul visează o căsuță.', scop: 'Construiește cu piese mari.', cum: 'Tragi piesa cu degetul.', inveti: 'Forme, echilibru, răbdare.' },
+  'mici-experimente': { mic: true, titlu: 'Experimente', icon: '🧪', poze: '🧪💧🧊', poveste: 'Labo are un experiment pentru tine.', scop: 'Ghicește ce se va întâmpla.', cum: 'Tragi lucrurile în pahar.', inveti: 'Apa, gheața, culorile.' },
   'mici-joaca-puzzle': { mic: true, titlu: 'Puzzle-ul care sună', icon: '🧩', poze: '🧩🔔', poveste: 'Poza s-a rupt în bucăți.', scop: 'Pune bucățile la loc.', cum: 'Tragi bucata la locul ei.', inveti: 'Forme și atenție.' },
   'mici-joaca-umbra': { mic: true, titlu: 'Umbra cui e?', icon: '🌑', poze: '🌑🐘', poveste: 'O umbră s-a pierdut.', scop: 'Găsește a cui e umbra.', cum: 'Atingi poza.', inveti: 'Privești forma.' },
   'mici-joaca-perechi': { mic: true, titlu: 'Perechi cu sunet', icon: '🃏', poze: '🃏🃏', poveste: 'Pozele s-au ascuns sub cartonașe.', scop: 'Găsește perechile.', cum: 'Atingi două cartonașe.', inveti: 'Ții minte.' },
