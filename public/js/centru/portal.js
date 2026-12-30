@@ -192,6 +192,7 @@ function meniu() {
     MODULE.idei ? navLink(`${B}/saptamani`, '📅', 'Programul pe tot anul') : null,
     MODULE.idei || AS ? navLink(`${B}/idei`, '💡', AS ? 'Idei după teme' : 'Idei de activități') : null,
     navLink(`${B}/piese`, '🔧', 'Piese de construit'),
+    navLink(`${B}/experimente`, '🧪', 'Experimentele lui Labo'),
     AS && ['director', 'profesor'].includes(r) ? navLink(`${B}/cluburi`, '🎓', 'Cluburi') : null, // 🎓 cluburi.js
     roleAdmin() ? navLink(`${B}/grupe`, '🧩', t('Grupele și educatoarele')) : null,
     info.poate.acorduri ? navLink(`${B}/acorduri`, '✍️', 'Acordurile părinților') : null,
@@ -344,7 +345,7 @@ async function ruta() {
     if (p === '/pornire' && stare.info.pornire) return await pornirePagina();
     if (p === '/inscrieri' && stare.info.inscrieri) return await (await import('./inscrieri.js')).inscrieriPagina({ stare, B, app, t, pagina, card, nota, eroare, btn, link, dialog, mesaj, mergi, numeLuna });
     if (p === '/ajutor') return await ajutorPagina();
-    if (p === '/piese') return await piesePagina();
+    if (p === '/piese' || p === '/experimente') return await piesePagina(p < '/f');
     if (/^\/cluburi(\/|$)/.test(p) && AS) return await (await import('./cluburi.js')).cluburi(p.slice(8), unelte());
     if (p === '/tura' && AS) return await turaAS('tura');
     if (p === '/tura/orele' && AS && roleAdmin()) return await turaAS('orar');
@@ -839,11 +840,11 @@ function ideeCard(a, r) {
     sec('👀 Ce puteți observa', h('p', {}, a.observare)),
     sec('🏠 Pentru părinți, acasă', h('p', {}, a.acasa)));
 }
-// 🔧 Piese de construit (piese/portal.mjs)
-async function piesePagina() {
+// 🔧 Piese, 🧪 Experimente (x)
+async function piesePagina(x) {
   const loc = h('div');
-  pagina(h('div', { class: 'g-titlu' }, link('← Prima pagină', B, 'g-inapoi'), h('h1', {}, '🔧 Piese de construit')), card(null, loc));
-  await (await import('../piese/portal.mjs')).pieseCentru(loc, AS);
+  pagina(h('div', { class: 'g-titlu' }, link('← Prima pagină', B, 'g-inapoi'), h('h1', {}, x ? '🧪 Experimentele lui Labo' : '🔧 Piese de construit')), card(null, loc));
+  await (x ? (await import('../experimente/portal.mjs')).experimenteCentru : (await import('../piese/portal.mjs')).pieseCentru)(loc, AS);
 }
 // 💡 Idei după teme (after-school, CP–IV): activități fără ecran pentru grupa amestecată, cu filtre.
 async function ideiAS(ales = {}) {

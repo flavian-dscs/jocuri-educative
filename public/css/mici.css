@@ -45,7 +45,7 @@ button:focus-visible { outline: 4px solid #1f5fd1; outline-offset: 3px; }
 .m-casute { width: min(100%, 640px); display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 14px; }
 @media (min-width: 600px) { .m-casute { grid-template-columns: repeat(4, 1fr); } }
 .m-casuta { aspect-ratio: 1; border: 0; border-radius: 30px; font-size: clamp(44px, 12vw, 62px); box-shadow: var(--m-umbra); cursor: pointer; }
-.c-povesti { background: #ffd6e0; } .c-gandesc { background: #d6e8ff; } .c-numaram { background: #fff0b3; } .c-animale { background: #d7f5cf; } .c-colorez { background: #ecdcff; } .c-joaca { background: linear-gradient(135deg, #ffe3c7, #d6f3ff); } .c-atelier { background: linear-gradient(135deg, #ffd6e0, #fff0b3); } .c-desene { background: linear-gradient(135deg, #d6e0ff, #ffe0d6); }
+.c-povesti { background: #ffd6e0; } .c-gandesc { background: #d6e8ff; } .c-numaram { background: #fff0b3; } .c-animale { background: #d7f5cf; } .c-colorez { background: #ecdcff; } .c-joaca { background: linear-gradient(135deg, #ffe3c7, #d6f3ff); } .c-atelier { background: linear-gradient(135deg, #ffd6e0, #fff0b3); } .c-desene { background: linear-gradient(135deg, #d6e0ff, #ffe0d6); } .c-experimente { background: linear-gradient(135deg, #d6f3ff, #d7f5cf); }
 .m-luna { border: 0; border-radius: 50%; width: 92px; height: 92px; font-size: 48px; background: #2d2f6b; box-shadow: var(--m-umbra); cursor: pointer; }
 .m-luna.mare { width: auto; padding: 0 28px; border-radius: 46px; color: #fff; }
 

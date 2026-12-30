@@ -605,6 +605,28 @@ export default [
     ],
   },
   {
+    id: 'familie-experimente',
+    titlu: 'Cum face copilul „🧪 Experimentele lui Labo”, pe ecran și apoi acasă, cu dumneavoastră?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'experimente experiment labo cercetator laborator stiinte stiinta apa sare zahar oțet otet bicarbonat vulcan pluteste scufunda magnet balon umbra lanterna curcubeu culori varza rosie seminte fasole gheata acasa cu parintele fisa siguranta electroliza circuit banuti mici 3-6 ani',
+    pasi: [
+      'Pe ecranul copilului, la jocuri, apăsați **Experimentele lui Labo**. Sus alegeți nivelul: experimentele clasei copilului și ale celor două niveluri de dinainte.',
+      'Copilul atinge un experiment. Labo, cercetătorul, îi spune în bulă ce să pună: copilul atinge (sau trage cu degetul) lucrul care sclipește de pe tavă, iar pe ecran se vede ce se întâmplă (se toarnă, se dizolvă, face spumă, plutește, se colorează, crește în câteva zile).',
+      'Înainte de rezultat, copilul alege ce crede că se va întâmpla. Apoi apasă butonul mare (de exemplu „🥄 Amestecă”) și vede rezultatul, „🤓 De ce?” și „💡 Știai că”. O prezicere greșită nu e pedepsită: și cercetătorii se înșală.',
+      'La final apăsați **🏠 Facem împreună acasă**: fișa pentru dumneavoastră, cu ce vă trebuie (doar lucruri din casă), pașii, regulile de siguranță și trei întrebări de pus copilului după experiment.',
+      'După ce l-ați făcut de-adevăratelea, apăsați **✓ Am făcut experimentul**: pe cartonaș apare „🏠 făcut acasă”. Fișa se poate și tipări, cu **🖨️ Tipărește fișa**.',
+    ],
+    note: [
+      'Bănuții: 3 la primul experiment terminat pe ecran (oricare ar fi prezicerea), cel mult 4 experimente pe zi. Un experiment refăcut nu mai aduce bănuți. „Am făcut experimentul” nu aduce bănuți: e doar semnul vostru.',
+      'Nu se încarcă nicio poză: dacă vreți, faceți poze pe telefonul dumneavoastră.',
+      'Electroliza (apa cu sare și bateria, clasa a III-a) și circuitul electric (clasa a IV-a) se fac doar pe ecran: acasă, bateriile și apa sărată pot face un gaz periculos (clor). Aceste experimente nu au fișă pentru acasă.',
+      'Pentru cei mici (3–6 ani), aceleași experimente pe vârsta lor sunt în căsuța 🧪 (Experimente) de la /mici: desene mari, fără bănuți. Ce spune Labo e scris în bulă: citiți-i dumneavoastră copilului. La 3–6 ani, acasă, experimentul se face doar cu un adult lângă copil, cu pahare de plastic și fără nimic de gustat.',
+      'Vocea lui Labo se aude doar pentru replicile înregistrate; până atunci, Labo vorbește în bulă.',
+      'Timpul de joc se numără ca la celelalte jocuri.',
+    ],
+  },
+  {
     id: 'familie-sah',
     titlu: 'Cum învață copilul șah în „♟️ Școala de șah”: centurile, problemele zilei și „🐣 Șahul mic”?',
     roluri: ['parinte'],

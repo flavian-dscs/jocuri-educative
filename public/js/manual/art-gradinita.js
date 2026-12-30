@@ -244,6 +244,25 @@ export default [
     ],
   },
   {
+    id: 'gradinita-experimente',
+    titlu: 'Cum facem cu grupa „🧪 Experimentele lui Labo”, pe proiector și de-adevăratelea?',
+    roluri: ['profesor', 'director'],
+    pagini: [],
+    cuvinte: 'experimente experiment labo cercetator laborator stiinte cunoasterea mediului apa sare zahar gheata culori pluteste scufunda magnet balon umbra lanterna seminte fasole vulcan bicarbonat otet proiector tabla fisa siguranta grupa mica mijlocie mare',
+    pasi: [
+      'În meniul din stânga apăsați **Experimentele lui Labo**.',
+      'Alegeți grupa de sus (3–4 ani, 4–5 ani sau 5–6 ani) și atingeți un experiment. Fișa arată ce vă trebuie (doar lucruri din casă), pașii, siguranța, întrebarea de dinainte și trei întrebări pentru după.',
+      'Pe proiector apăsați **📽️ Pe tablă, cu Labo**, apoi **⛶ Ecran întreg**. Citiți cu voce tare ce spune Labo în bulă; copiii vin pe rând și ating (sau trag) desenul care sclipește. Înainte de rezultat, grupa alege ce crede că se va întâmpla.',
+      'Pentru experimentul adevărat sau pentru părinți apăsați **🖨️ Tipărește fișa**. Ca să vă întoarceți, apăsați **← Fișa** sau **← Toate experimentele**.',
+    ],
+    note: [
+      'Siguranța la 3–6 ani: pahare de plastic, nimic de gustat, lucrurile mici (boabe, agrafe, drajeuri) doar sub ochii adultului, balonul îl umflă adultul; apa fierbinte (de exemplu la apa de varză roșie) o pregătește doar adultul.',
+      'Experimentele sunt legate de Domeniul Științe (cunoașterea mediului): apa, aerul, lumina, plantele, culorile, magneții, sunetele.',
+      'Copiii nu citesc: Labo vorbește în bulă, iar educatoarea citește. Replicile se vor auzi și cu vocea lui Labo, după înregistrare.',
+      'Nu se salvează nimic despre copii și nu se dau note. Acasă, părinții găsesc aceleași experimente în aplicația pentru 3–6 ani, la căsuța 🧪.',
+    ],
+  },
+  {
     id: 'gradinita-idei',
     titlu: 'Unde găsesc idei de activități pentru grupă?',
     roluri: ['profesor', 'director', 'secretariat'],
