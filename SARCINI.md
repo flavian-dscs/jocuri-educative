@@ -36,6 +36,11 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   al lui Kooli după ce vin creditele de voce (în lucru, ramura `tutoriale`).
 - [x] ❓ Tutorial la fiecare joc (54 de jocuri) și bannerul „🎯 Acum / 💡 De ce” cu busolă în Orașul sKOOLplay (v141).
 - [ ] Vocea lui Kooli pentru prezentările jocurilor: 154 de propoziții (`node scripts/voci-texte.mjs tutoriale`), după credite.
+- Decizie Flavian (30.12.2026): contul nou ElevenLabs (6.000.945 credite) se folosește întâi pentru copiii care nu știu să citească.
+  Ordinea: 1) prezentările jocurilor (156), 2) cei mici 3–6 ani faza 1 (`docs/gradinita/voce-faza-1.md`), 3) întrebările din
+  jocuri la CP (ușor → normal → greu), 4) întrebările de rezervă, 5) „Adevărat sau nu?” + întrebările rămase la clasa I,
+  6) toate întrebările din jocuri la clasa I; apoi Muzeul, clasa a II-a, iar ~1M rezervă (poveștile 3–4 ani, Ținutul, Labo, serialul).
+  Doar prin MCP (contul nou); cheia din mediu e a altui cont și nu se folosește fără acordul lui Flavian. În lucru din 30.12.
 - [x] Țară, țară, vrem ostași: varianta școlii (index.html compilat) are acum butonul „❓ Cum se joacă” sus, pe ecranul de pregătire (30.12).
 - [x] 🎈 Joacă liberă controlată de părinte, după lecțiile de azi (faza 1, v141). Decizii: minutele intră și în limita pe
   zi (contul gratuit nu ocolește cele 10 minute); jocurile nebifate nu apar cât e pornită; odată deschisă, ține toată ziua.
