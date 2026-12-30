@@ -37,6 +37,7 @@ export const SPUNE = {
   maiIncearca: 'Mai încearcă!',
   ceFrumos: 'Ce frumos!',
   felicitari: 'Felicitări!',
+  laMultiAni: 'La mulți ani!', // 🎂 de ziua copilului (dacă părintele a pus-o)
 };
 /** Laudele, pentru efort (alese pe rând, ca să nu sune la fel). */
 export const LAUDE = ['Bravo!', 'Foarte bine!', 'Perfect!', 'Corect!'];

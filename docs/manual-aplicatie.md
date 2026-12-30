@@ -266,6 +266,23 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     propoziția se citește cu înregistrarea lui Kooli (`public/js/voce.js`, opțiunea `voce`), deci nu tace nimic; vocea
     dispozitivului nu se folosește. Colecțiile `povesti` și `adevarate` din `scripts/voci-texte.mjs` sunt acum cu vocea lui Geo
     (id-ul, modelul și setările lui B). Articol: clasa-povesti.
+- 👪 **Acasă, zona părintelui** (Flavian, 30.12.2026: „nu mai pot să modific numele copilului de la părinte”):
+  - **✏️ Modifică** e acum primul buton la fiecare copil, **și la copiii de 3–6 ani** (până acum aceștia nu aveau deloc
+    unde să-și corecteze prenumele, iar la școlari „✏️ Profilul” era la coada a 15 butoane și deschidea formularul jos, sub
+    rapoarte). Se deschide o pagină a copilului: prenumele, 👧/👦, clasa (vârsta, la cei mici), ziua de naștere, 💾 Salvează și
+    🗑️ Scoate copilul din cont. La un copil legat de școală, pagina spune clar că prenumele și clasa le schimbă învățătorul.
+    Pe pagina celor mici (`/mici`, ⚙️ Setări), secțiunea nouă „✏️ Prenumele și ziua de naștere”. Articol: `familie-profil-copil`.
+  - **🎂 Ziua de naștere, opțională, fără an** (doar ziua și luna, `students.zi_nastere` = `LL-ZZ`; nu păstrăm data nașterii):
+    „ca să-i facem o bucurie de ziua lui”. În ziua aceea: la școlari, o fereastră cu baloane, confetti și „La mulți ani, …!”
+    (o dată pe zi, **🎉 Mulțumesc!**); la 3–6 ani, un tort mare cu baloane pe ecranul de acasă. Kooli spune „La mulți ani!” doar
+    cu propoziția deja înregistrată (fără vocea dispozitivului). Articol nou: `familie-zi-nastere`; politica de confidențialitate
+    o pomenește.
+  - **🎒 Clasa următoare, o dată pe an, de la 1 septembrie** (când începe școala), sus în zona părintelui, până răspunde
+    părintele: „A trecut Ana în clasa a III-a?”; la 3–6 ani, „A trecut Tudor la grupa următoare? Are acum 5 ani?” (și în
+    ⚙️ Setări la `/mici`). **✅ Da** crește clasa sau vârsta cu unu; **Nu acum** nu mai întreabă în anul școlar acela (clasa se
+    schimbă oricând din ✏️ Modifică). Nimic nu se schimbă singur. Nu apare la copiii legați de școală, la cei adăugați sau
+    schimbați după 1 septembrie, după clasa a IV-a sau la 6 ani. Fără variantă legată de ziua de naștere. Articol nou:
+    `familie-clasa-urmatoare` (`server/crestere-copil.js`, `POST /api/familie/copii/:id/crestere`).
 
 ### v145 (publicată pe 30.12.2026): Experimentele lui Labo, în toate produsele
 
@@ -330,7 +347,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   - texte: „Reducerea” la privată; „nu participă la niciun opțional”;
   - manualul: articolul despre grădinița privată e și pentru contabilitate și secretariat și descrie „🧾 Pentru facturare”; secretariatul poate trece zilele libere.
 - 👪 Familie, părintele (testerul D, 18 probleme, 2 majore):
-  - **✏️ Profilul** la copil: corectați prenumele, clasa (și trecerea în clasa următoare) și genul; **🗑️ Scoate copilul din cont**, cu prenumele scris ca confirmare. Articol nou: `familie-profil-copil`. Prenumele se scrie doar cu litere;
+  - **✏️ Profilul** la copil (din versiunea următoare: **✏️ Modifică**, și la cei mici): corectați prenumele, clasa (și trecerea în clasa următoare) și genul; **🗑️ Scoate copilul din cont**, cu prenumele scris ca confirmare. Articol nou: `familie-profil-copil`. Prenumele se scrie doar cu litere;
   - insignele vechi „⚔️ A câștigat provocarea …” nu se mai arată, iar datele demo au țelul comun atins împreună; insigna „🤝 Țelul atins împreună” vine pe loc, nu abia luni; textele spun „țelul comun”, nu „provocarea”;
   - la legarea de școală se păstrează și nivelul întrebărilor ales; cardul „🎯 Nivelul întrebărilor” spune nivelul ales și „clasa ei” la fete;
   - legarea de after-school bifează dinainte doar copilul cu același prenume și întreabă la un prenume diferit; nu mai scrie „clasa Clasa pregătitoare”;
@@ -799,7 +816,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   `docs/gradinita/analiza.md`). Ambele au comutatorul lor, oprit pe live: „🚀 Pregătire lansare” → cardul „🧸 Produsele pentru
   grădiniță” (▶️ Pornește / ⏸️ Oprește), sau variabilele Render `ACASA_MICI` și `GRADINITA` (`da`/`nu`), care au întâietate.
   - **Acasă 3–6 ani**: când e pornit, la „+ Copil nou” întrebarea devine „Câți ani are sau în ce clasă e?”, cu vârstele 3–6
-    (grădiniță) și clasele CP–IV. Copilul mic are `nivel = 'gradinita'` și vârsta (fără clasă, fără dată de naștere). Profilul lui
+    (grădiniță) și clasele CP–IV. Copilul mic are `nivel = 'gradinita'` și vârsta (fără clasă, fără dată de naștere; opțional ziua de naștere fără an, din versiunea următoare). Profilul lui
     deschide pagina separată `/mici` (fișierele din `public/js/mici/` și `css/mici.css`), care nu încarcă nimic din aplicația
     școlarilor. În zona părintelui, copilul mic are **🧸 Deschide** și **⚙️ Setări**. Articol nou: `familie-mici`; pasul cu clasa
     din `familie-cont-nou` pomenește vârsta.

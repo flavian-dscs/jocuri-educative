@@ -485,3 +485,17 @@ body.m-proiector .m-atelier-scena { width: min(100%, calc((100dvh - 250px) * var
   .m-masura .m-bataie .m-emo { font-size: 23px; } .m-masura .m-bataie .m-forma { width: 30px; height: 30px; }
 }
 .m-btn.m-mai-departe:not(.mare) { font-size: 34px; padding: 6px 18px; }
+
+/* 🎂 ziua copilului (dacă părintele a pus-o): tortul mare și baloanele care urcă */
+.m-ziua { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; gap: 12px; width: min(92vw, 520px); margin: 6px auto; padding: 14px 18px; border: 0; border-radius: 22px; background: linear-gradient(135deg, #ffe3f1, #fff4c9); cursor: pointer; font: inherit; }
+.m-ziua-tort { font-size: clamp(48px, 12vw, 72px); animation: m-ziua-tort 1.6s ease-in-out infinite; }
+.m-ziua-text { font-size: 1.3rem; font-weight: 800; color: #b02a6b; }
+.m-balon { position: absolute; bottom: -50px; font-size: 2rem; pointer-events: none; animation: m-urca 4.5s ease-in infinite; }
+@keyframes m-urca { to { transform: translateY(-220px); opacity: 0; } }
+@keyframes m-ziua-tort { 50% { transform: scale(1.12) rotate(-4deg); } }
+@media (prefers-reduced-motion: reduce) { .m-balon, .m-ziua-tort { animation: none; } .m-balon { display: none; } }
+/* 🌱 „A trecut la grupa următoare?” și ✏️ prenumele în setările părintelui */
+.m-crestere { border: 2px solid #8bd17c; background: #f3fbef; }
+.m-profil { display: grid; gap: 12px; }
+.m-profil label { display: grid; gap: 4px; font-weight: 700; }
+.m-profil input:not([type=radio]), .m-profil select { font: inherit; padding: 10px 12px; border: 2px solid #d7d3ef; border-radius: 12px; }

@@ -22,6 +22,7 @@ const Produse = require('../produse');
 const TB = require('../timp-bonus');
 const TS = require('../test-saptamana');
 const JL = require('../joaca-libera');
+const Cr = require('../crestere-copil');
 
 const COOKIE = 'je_familie';
 const ZILE_SESIUNE = 60;
@@ -278,6 +279,9 @@ function copilOut(s) {
     nivel: Produse.esteMic(s) ? 'gradinita' : null, // 🧸 Acasă 3–6 ani (pagina /mici)
     varsta: Produse.esteMic(s) ? s.varsta : null,
     din_familie: s.org_id === F.orgFamilii(), // ✏️ profilul (prenume, clasă) se schimbă doar la copiii făcuți aici
+    zi_nastere: s.zi_nastere || null, // 🎂 opțional, doar 'LL-ZZ' (fără an)
+    ziua_azi: Cr.ziuaAzi(s), // 🎂 azi e ziua lui: „La mulți ani!” când deschide aplicația
+    crestere: Cr.intrebare(s), // 🌱 de la 1 septembrie: „A trecut în clasa / grupa următoare?” (zona părintelui; null = nimic de întrebat)
     clasa: cls ? `${className(cls)} · ${one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name || ''}` : null,
     ramas: F.ramas(s.id),
     premium: F.premiumCopil(s.id), // ⭐ Premium e pe copil (abonamentul acoperă copiii aleși; zilele gratuite, pe toți)
@@ -335,8 +339,9 @@ router.post('/copii', (req, res) => {
   res.status(201).json({ copil: copilOut(s) });
 });
 
-/** ✏️ Profilul copilului: prenumele, fată/băiat, clasa (vârsta la 3–6 ani). La un copil legat de școală, clasa și
- *  numele le dă școala; aici se schimbă doar la copiii făcuți în aplicația familiei (testarea v139). */
+/** ✏️ Profilul copilului: prenumele, fată/băiat, clasa (vârsta la 3–6 ani) și 🎂 ziua de naștere, opțională, fără an.
+ *  La un copil legat de școală, clasa și numele le dă școala; aici se schimbă doar la copiii făcuți în aplicația
+ *  familiei (testarea v139; Flavian, 30.12.2026: „să pot să modific numele copiilor”). */
 router.put('/copii/:id', (req, res) => {
   const p = zonaParinte(req);
   const s = copilul(req, p);
@@ -345,10 +350,22 @@ router.put('/copii/:id', (req, res) => {
   const first_name = b.first_name != null ? prenumeCopil(b.first_name) : s.first_name;
   const gender = b.gender != null ? oneOf(b.gender, 'Fată sau băiat', ['F', 'M']) : s.gender;
   let { grade, varsta } = s;
-  if (s.varsta != null) { if (b.varsta != null && b.varsta !== '') varsta = oneOf(Number(b.varsta), 'Vârsta', Produse.VARSTE); }
+  if (Produse.esteMic(s)) { if (b.varsta != null && b.varsta !== '') varsta = oneOf(Number(b.varsta), 'Vârsta', Produse.VARSTE); }
   else if (b.grade != null && b.grade !== '') grade = int(b.grade, 'Clasa', { min: 0, max: 4 });
-  run('UPDATE students SET first_name = ?, gender = ?, grade = ?, varsta = ? WHERE id = ?', first_name, gender, grade, varsta, s.id);
+  const zi_nastere = 'zi_nastere' in b ? Cr.ziNastere(b.zi_nastere) : s.zi_nastere ?? null;
+  // 🌱 clasa sau vârsta puse acum de părinte: nu mai întrebăm „a crescut?” pentru perioada de acum
+  const profil_la = grade !== s.grade || varsta !== s.varsta ? F.ziRo() : s.profil_la ?? null;
+  run('UPDATE students SET first_name = ?, gender = ?, grade = ?, varsta = ?, zi_nastere = ?, profil_la = ? WHERE id = ?', first_name, gender, grade, varsta, zi_nastere, profil_la, s.id);
   res.json({ copil: copilOut(one('SELECT * FROM students WHERE id = ?', s.id)) });
+});
+/** 🌱 De la 1 septembrie: „A trecut în clasa următoare?” / „A trecut la grupa următoare?”: { raspuns: 'da' } crește
+ *  clasa sau vârsta cu unu, { raspuns: 'nu' } („Nu acum”) nu mai întreabă în anul școlar acesta. Niciodată singur,
+ *  doar la copiii făcuți aici. */
+router.post('/copii/:id/crestere', (req, res) => {
+  const p = zonaParinte(req);
+  const s = copilul(req, p);
+  const q = Cr.raspunde(s, String(req.body?.raspuns || ''));
+  res.json({ ok: true, intrebare: q, copil: copilOut(one('SELECT * FROM students WHERE id = ?', s.id)) });
 });
 /** 🗑️ Scoate copilul din cont (cu prenumele scris ca confirmare). Copilul făcut aici dispare cu tot cu progres;
  *  copilul din catalogul școlii rămâne la școală, doar nu mai e în acest cont. */
