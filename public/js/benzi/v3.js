@@ -11,7 +11,7 @@ const U = (e, x, y, m, rest = {}) => ({ p: 'umbrel', e, x, y, m, ...rest });
 const MS = (p) => (e, x, y, m, rest = {}) => ({ p, e, x, y, m, ...rest });
 const CL = MS('clepsi'); // Clepsi, ceasornicarul
 const CI = MS('cifo'); // domnul Cifo, profesorul
-const BI = MS('bipo'); // Bipo, bibliotecarul
+const BI = MS('bipo'); // Bipo, bibliotecara (fată; hotărârea lui Flavian, 30.12.2026)
 const NO = MS('noti'); // Noti, muzicianul
 const FR = MS('frunzi');
 const E = (em, x, y, m, rest = {}) => ({ em, x, y, m, ...rest });

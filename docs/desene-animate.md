@@ -111,7 +111,7 @@ Un oraș mic și luminos, în care fiecare personaj are casa lui, în culorile l
 | Personaj | Cum arată | Materia / rolul | Vocea existentă |
 |---|---|---|---|
 | **Cifo** | cub albastru cu pătrățele galbene, un „+” galben pe cap | matematica: numără orice | Mike L (bărbat) |
-| **Bipo** | carte deschisă, copertă albastră, ochelari, pană galbenă | româna, biblioteca, literele | Corina Ioana (femeie; în benzi e numit „bibliotecarul”: de hotărât genul) |
+| **Bipo** | carte deschisă, copertă albastră, ochelari, pană galbenă | româna, biblioteca, literele | Corina Ioana (**fată**: hotărârea lui Flavian, 30.12.2026; bibliotecara) |
 | **Feni** | vulpiță galbenă cu urechi mari, fular albastru-galben, coadă stufoasă | limbile străine: spune câte un cuvânt în engleză | Mikidutza |
 | **Labo** | eprubetă cu lichid galben, capac albastru, ochelari de protecție, halat albastru, lupă | științele, experimente | Robert Mihai (bărbat) |
 | **Clepsi** | clepsidră cu nisip auriu, pălărie de explorator cu busolă, sul de pergament în stânga; **băiat** | istoria, timpul | Leon Ciobanu (bărbat) |
