@@ -204,7 +204,7 @@ SECUNDĂ CU SECUNDĂ:
 > important action kept inside the central vertical 9:16 area. **Kooli** (use the attached reference exactly): a
 > 45 cm tall friendly royal-blue flame character with a glossy soft body, three flame tips sweeping up to the left
 > with a thin glowing light-blue outline, round thick golden-yellow glasses, big blue eyes, the word "Kooli" written in
-> yellow script on his belly, a small gold shield badge on his chest, blue gloves with yellow cuffs, blue sneakers with
+> yellow script on his belly, a small gold shield badge on his left chest (on the viewer's right when he faces us), above the "Kooli" lettering, exactly as in the reference, blue gloves with yellow cuffs, blue sneakers with
 > yellow soles and laces. No hair, no ears, no nose, no clothes. He is not real fire: no burning, no smoke.
 > Humans are stylised 3D animated Romanian people in the same style. Screens are plain bright green for compositing.
 > No text, no letters, no logos, no brands.
