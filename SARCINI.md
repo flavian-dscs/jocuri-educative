@@ -2066,6 +2066,9 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
   30.12 seara: Flavian a făcut contul Cloudflare și spațiul `skoolplay-voci` și a spus „ocupă-te de migrare când e safe, apoi la final
   pune ultima versiune pe live”. Făcut: toate fișierele din public/audio urcate pe R2 + vocile doar-R2 (`server/date/voci-r2.bin`),
   adresa de probă r2.dev pornită, CORS GET/HEAD; serverul trimite (302) doar vocile din voci-r2.bin, restul rămâne pe server.
+  31.12: urcate încă 119.353 de voci noi (bancuri, muzeu, întrebări I–IV), 0 erori, verificate prin r2.dev; voci-r2.bin are 180.149 de chei (cele care sunt și la CP vin din aplicație).
+  Vocile CP în aplicație: ~71.750 din 72.154 (patru treceri); ~400 rămase (numere, cuvinte scurte). Publicat în v146.
+  Credite ElevenLabs folosite la final: ~5,40 milioane din 6 milioane (limita noastră 5,45).
   - [ ] Domeniul `voci.skoolvers.ro`: Flavian adaugă skoolvers.ro în Cloudflare; apoi `VOCI_URL` (r2.dev e doar pentru probă, cu limită).
   - [ ] Abia după domeniul propriu: scoatem din aplicație (git) și vocile CP/lecțiile mari, cu serverul trimițând tot spre R2.
   - Cheia API Cloudflare dată de Flavian expiră 31.12 ~23:00 UTC; după aceea pentru urcări noi trebuie o cheie nouă (prin formular).

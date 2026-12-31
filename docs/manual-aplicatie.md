@@ -239,15 +239,16 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
-### Următoarea versiune (în lucru, încă nepublicată)
+### v146 (publicată pe 31.12.2026): vocea lui Kooli la întrebările de la CP, Premium pe copil, Geo citește poveștile
 
 - 🔊 **Vocea lui Kooli la „Ce literă lipsește?”** (franceză, cuvinte cu „l’”): se citea greșit „lipsește câți litri”; acum
   regula pentru unități („= ? l” → „câți litri”) se aplică doar când semnul întrebării nu stă lipit de un cuvânt.
 - 🔊 **Varianta de răspuns „constructor”** se citea „function Object() { [native code] }”; acum se citește cuvântul.
-- 🔊 **~66.500 de propoziții cu vocea lui Kooli** la întrebările jocurilor de la CP (ușor, normal, greu); restul de ~5.500 la reluare.
+- 🔊 **~71.700 de propoziții cu vocea lui Kooli** la întrebările jocurilor de la CP (ușor, normal, greu), din ~72.150; cele ~400 rămase
+  (mai ales numere și cuvinte de o silabă) nu au încă înregistrare și se fac la o trecere următoare.
 - 🏛️ **Muzeul vorbește corect la plural**: la cele 131 de exponate cu nume la plural (Monedele, Opincile, Cheile Bicazului…) se scrie și se aude „sunt acum în vitrina ta”, nu „e”. Exponatele nu mai folosesc nume de mărci de jucării: „Cărămizile de construit” (fostele LEGO), iar figurinele sondei Juno sunt spuse „figurine mici de aluminiu”, cum sunt de fapt.
 - ☁️ **Vocile mari stau pe Cloudflare R2** (spațiul `skoolplay-voci`, decizia lui Flavian, 30.12.2026): bancurile, muzeul și
-  întrebările claselor I–IV (încă ~64.000 de propoziții citite de Kooli) nu mai intră în aplicație. Serverul trimite cererea unei
+  întrebările claselor I–IV (~180.000 de propoziții citite de Kooli, toate verificate pe Cloudflare) nu mai intră în aplicație. Serverul trimite cererea unei
   astfel de voci spre Cloudflare (lista lor: `server/date/voci-r2.bin`, făcută cu `node scripts/voci-index.mjs --r2 <dosar>`);
   vocile de la CP și din povești rămân pe server, ca înainte. Adresa se schimbă cu `VOCI_URL` (de ex. `voci.skoolvers.ro`, după ce
   domeniul e adăugat în Cloudflare; `VOCI_URL=` gol oprește trimiterea).
