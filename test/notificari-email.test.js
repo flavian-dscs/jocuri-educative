@@ -197,14 +197,19 @@ test('✉️ emailul familiei și ⏰ nu a ajuns încă', async () => {
       run("INSERT INTO gr_zile_libere (org_id, zi, motiv) VALUES (?, ?, 'test')", orgId, zi);
       assert.equal(A.nuAuAjuns(copii(), zi, '10:00').size, 0, 'zi liberă');
       run('DELETE FROM gr_zile_libere WHERE org_id = ? AND zi = ?', orgId, zi);
-      // prin portal (ora de acum): Ana cu ora 00:00 apare la personal, în grupă și pe prima pagină; familia nu primește nimic
+      // după 3 ore de la ora obișnuită, alerta se stinge (rămâne „📋 Prezența de azi nu e notată”)
+      assert.ok(A.nuAuAjuns(copii(), zi, '11:00').has(ana.id), '3 ore: încă da');
+      assert.ok(!A.nuAuAjuns(copii(), zi, '11:01').has(ana.id), 'peste 3 ore: nu');
+      // prin portal (ora de acum): Ana, cu ora de acum 20 de minute, apare la personal, în grupă și pe prima pagină; familia nu primește nimic
       const acum = A.ora();
-      if (acum >= '00:15') {
-        await ed('PUT', `${B}/grupe/${gid}/copii/${ana.id}`, { ora_sosire: '00:00' });
+      const m = Number(acum.slice(0, 2)) * 60 + Number(acum.slice(3, 5)) - 20;
+      const oraAna = `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+      if (m >= 0) {
+        await ed('PUT', `${B}/grupe/${gid}/copii/${ana.id}`, { ora_sosire: oraAna });
         r = await ed('GET', `${B}/grupe/${gid}/preluare`);
         const x = r.body.copii.find((c) => c.id === ana.id);
-        assert.equal(x.ora_sosire, '00:00');
-        assert.equal(x.nu_a_ajuns.ora, '00:00');
+        assert.equal(x.ora_sosire, oraAna);
+        assert.equal(x.nu_a_ajuns.ora, oraAna);
         r = await ed('GET', `${B}/nu-au-ajuns`);
         assert.deepEqual(r.body.grupe.map((g) => [g.grupa_id, g.copii.map((c) => c.prenume)]), [[gid, ['Ana']]]);
         assert.equal((await ed('GET', B)).body.grupe.find((g) => g.id === gid).nu_au_ajuns, 1);

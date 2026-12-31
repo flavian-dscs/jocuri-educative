@@ -355,7 +355,7 @@ function lunaPlata(x, d) {
         x.taxa && !x.program_text ? rand('Taxa lunară', lei(x.taxa)) : null,
         x.brut ? rand(tx(`${P ? 'Masa: ' : ''}${x.zile} zile de grădiniță × ${lei(x.tarif)}`), lei(x.brut)) : null,
         x.report_zile ? rand(`Minus ${x.report_zile} ${x.report_zile === 1 ? 'zi' : 'zile'} de absență din ${numeLuna(lunaAnt(x.luna))}`, `−${lei(x.report_bani)}`) : null,
-        ...optionale.map((o) => rand(o.grup ? o.nume : `Opțional: ${o.nume}`, lei(o.pret))),
+        ...optionale.map((o) => rand(o.grup || o.tabara ? o.nume : `Opțional: ${o.nume}`, lei(o.pret))),
         x.frati ? rand('Reducerea pentru frați', `−${lei(x.frati)}`) : null,
         x.scutire ? rand(`${P ? 'Reducere' : 'Scutire'}: ${x.scutire}%`, `−${lei(x.reducere || 0)}`) : null, // suma în lei, ca rândurile să dea totalul (testarea v139)
         x.credit ? rand('Plătit în plus luna trecută', `−${lei(x.credit)}`) : null, // 💵 se scade singur, după reducere

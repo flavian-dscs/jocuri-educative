@@ -76,11 +76,12 @@ for (const [t, c] of [['as_persoane', 'cod'], ['as_preluare', 'cod']]) {
 }
 
 // ⏰ ora obișnuită de sosire (opțională, pe copil): o trec personalul sau familia. Dacă într-o zi de lucru copilul nu e notat
-// (nici sosit, nici prezent, nici absent, fără absență anunțată) la 15 minute după ora lui, personalul vede în portal
+// (nici sosit, nici prezent, nici absent, fără absență anunțată) la 15 minute după ora lui (și până la 3 ore după), personalul vede în portal
 // „⏰ nu a ajuns încă”. Decizia (val2e, 31.12.2026): întâi doar personalul, nu familia, automat; omul de la centru hotărăște
 // dacă sună familia. La after-school, copiii luați de la școală cu tura (ora turei din ziua aceea) au deja „⏰ întârzie” acolo.
 if (!db.prepare('PRAGMA table_info(gr_copii)').all().some((c) => c.name === 'ora_sosire')) db.exec('ALTER TABLE gr_copii ADD COLUMN ora_sosire TEXT');
 const MINUTE_INTARZIERE = 15;
+const ORE_ALERTA = 3; // după 3 ore de la ora obișnuită, alerta se stinge: rămâne doar „📋 Prezența de azi nu e notată”
 
 const MAX_PERSOANE = 8;
 const RELATII = ['mama', 'tata', 'bunica', 'bunicul', 'mătușa', 'unchiul', 'fratele', 'sora', 'bona', 'altcineva'];
@@ -231,7 +232,7 @@ function salveazaOraSosire(copil, v, user = null) {
  */
 function nuAuAjuns(copii, zi = G.azi(), acum = ora()) {
   const rez = new Map();
-  const cu = copii.filter((c) => c.ora_sosire && eOra(c.ora_sosire) && minute(acum) - minute(c.ora_sosire) >= MINUTE_INTARZIERE);
+  const cu = copii.filter((c) => c.ora_sosire && eOra(c.ora_sosire) && minute(acum) - minute(c.ora_sosire) >= MINUTE_INTARZIERE && minute(acum) - minute(c.ora_sosire) <= ORE_ALERTA * 60);
   if (!cu.length || zi !== G.azi()) return rez;
   const zs = new Date(`${zi}T12:00:00Z`).getUTCDay();
   if (zs === 0 || zs === 6) return rez;

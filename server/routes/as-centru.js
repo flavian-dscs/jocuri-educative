@@ -10,12 +10,13 @@ const T = require('../as-tura');
 const SC = require('../as-scoala');
 const RL = require('../as-raport-luna');
 const KC = require('./as-cluburi'); // 🎓 cluburile (kiturile pe săptămâni)
+const TB = require('./as-tabara'); // ☀️ tabăra și programul de vacanță
 
 /** Pagina familiei: orele de preluare, legătura cu școala (temele de la învățătoare) și rapoartele lunare. */
 function familie(router, copilParinte) {
   router.get('/p/:cod/as', (req, res) => {
     const c = copilParinte(req);
-    res.json({ tura: T.pentruParinte(c), scoala: SC.pentruParinte(c), lunar: RL.pentruParinte(c), cluburi: KC.pentruParinte(c) });
+    res.json({ tura: T.pentruParinte(c), scoala: SC.pentruParinte(c), lunar: RL.pentruParinte(c), cluburi: KC.pentruParinte(c), tabara: TB.pentruParinte(c) });
   });
   router.post('/p/:cod/scoala', (req, res) => { // întâi { elev } (doar verifică al cui e linkul), apoi { scoala } (legat)
     const x = SC.leaga(copilParinte(req), req.body || {});
@@ -23,6 +24,7 @@ function familie(router, copilParinte) {
   });
   router.delete('/p/:cod/scoala', (req, res) => res.json({ scoala: SC.dezleaga(copilParinte(req)) }));
   router.post('/p/:cod/lunar/:id/citit', (req, res) => res.json({ lunar: RL.citit(copilParinte(req), req.params.id) }));
+  TB.familie(router, copilParinte); // ☀️ înscrierea la tabără, pe săptămâni
 }
 
 /** Personalul (după requireUser și router.param('orgId')). */
@@ -56,6 +58,7 @@ function personal(router) {
   });
   router.post('/:orgId/grupe/:gid/lunar/trimite', (req, res) => res.json(RL.trimiteTuturor(req.user, req.gradinita, grupa(req), req.body || {})));
   KC.personal(router); // 🎓 cluburile
+  TB.personal(router); // ☀️ tabăra și programul de vacanță
 
   // 📒 fără legătura familiei: 🔑 codul temei scris de animator și ✉️ „Invită învățătoarea” (P1-5 din analiza pieței)
   const animator = (g) => { if (!['director', 'secretariat', 'profesor'].includes(g.role)) throw new HttpError(403, 'Temele le notează animatorii.'); };

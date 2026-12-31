@@ -194,6 +194,7 @@ function meniu() {
     navLink(`${B}/piese`, '🔧', 'Piese de construit'),
     navLink(`${B}/experimente`, '🧪', 'Experimentele lui Labo'),
     AS && ['director', 'profesor'].includes(r) ? navLink(`${B}/cluburi`, '🎓', 'Cluburi') : null, // 🎓 cluburi.js
+    AS && ['director', 'secretariat', 'profesor'].includes(r) ? navLink(`${B}/tabara`, '☀️', 'Tabăra și vacanța') : null, // ☀️ tabara.js
     roleAdmin() ? navLink(`${B}/grupe`, '🧩', t('Grupele și educatoarele')) : null,
     info.poate.acorduri ? navLink(`${B}/acorduri`, '✍️', 'Acordurile părinților') : null,
     info.inscrieri ? navLink(`${B}/inscrieri`, '📝', 'Înscrieri') : null,
@@ -317,10 +318,11 @@ async function ruta() {
     if (p === '/ajutor') return await ajutorPagina();
     if (p === '/piese' || p === '/experimente') return await piesePagina(p < '/f');
     if (/^\/cluburi(\/|$)/.test(p) && AS) return await (await import('./cluburi.js')).cluburi(p.slice(8), unelte());
+    if (/^\/tabara(\/|$)/.test(p) && AS) return await (await import('./tabara.js')).tabara(p.slice(7), unelte());
     if (p === '/tura' && AS) return await turaAS('tura');
     if (p === '/tura/orele' && AS && roleAdmin()) return await turaAS('orar');
     // 🔒 o pagină cunoscută, deschisă din adresă, pentru care rolul nu are drept: spunem asta, nu trecem tăcut la prima pagină (testarea v139)
-    if (/^\/(meniu|idei|saptamani|portii|hrana|incasari|grupe|personal|acorduri|stimulent|pornire|inscrieri|cluburi|tura|luna)(\/|$)/.test(p)) {
+    if (/^\/(meniu|idei|saptamani|portii|hrana|incasari|grupe|personal|acorduri|stimulent|pornire|inscrieri|cluburi|tabara|tura|luna)(\/|$)/.test(p)) {
       return pagina(card('🔒 Nu aveți acces la această pagină', nota(t('Pagina aceasta e pentru alt rol din grădiniță. Dacă aveți nevoie de ea, vorbiți cu directorul.')), link('⬅ Înapoi la prima pagină', B)));
     }
     return acasa();
@@ -364,23 +366,10 @@ function acasa() {
   );
 }
 
-/**
- * ⏰ „Nu au ajuns încă”: copiii cu ora obișnuită de sosire trecută de 15 minute, nenotați azi și fără absență anunțată.
- * Cardul se reîmprospătează singur la 3 minute cât e pe pagină (fără să redeseneze restul paginii). Nu pleacă nimic la familie.
- */
+/** ⏰ „Nu au ajuns încă” (sosire-ora.js, încărcat la nevoie): cardul rămâne ascuns cât nu e nimeni de arătat. */
 function nuAuAjuns() {
   const loc = h('section', { class: 'g-card g-alerta-card', hidden: true, 'aria-live': 'polite' });
-  const arata = (x) => {
-    if (!x?.grupe?.length) { loc.hidden = true; return loc.replaceChildren(); }
-    loc.hidden = false;
-    pune(loc, h('h2', {}, '⏰ Nu au ajuns încă'),
-      ...x.grupe.map((gr) => h('div', {}, h('p', {}, h('b', {}, `${gr.grupa}: `), gr.copii.map((c) => `${numeCopil(c)} (de obicei la ${c.ora}, de ${c.minute} min)`).join(', ')),
-        link('🚪 Deschide sosirile', `${B}/grupa/${gr.grupa_id}/sosire`, 'g-btn alb mic'))),
-      h('p', { class: 'g-mic' }, t(`Familia nu a anunțat absența. Sunați-o dacă nu știți unde e copilul (telefoanele sunt la 👥, pe fila „🚪 Sosire și plecare”). Familiei nu i se trimite nimic singur. Actualizat la ${x.ora}.`)));
-  };
-  const ia = () => api.get(`${B}/${stare.org.id}/nu-au-ajuns`).then(arata).catch(() => {});
-  ia();
-  const t3 = setInterval(() => { if (!loc.isConnected) return clearInterval(t3); ia(); }, 180e3);
+  import('./sosire-ora.js').then((m) => m.cardNuAuAjuns(loc, unelte())).catch(() => {});
   return loc;
 }
 
@@ -674,16 +663,8 @@ async function filaSosire(loc, g, _d, zi = stare.info.zi) {
       }));
     setTimeout(() => (azi ? cod : cine).focus(), 50);
   }
-  // ⏰ ora obișnuită de sosire: dacă azi copilul nu e notat la 15 minute după ea, apare „⏰ Nu a ajuns încă”
-  function oraObisnuita(c) {
-    const ora = h('input', { type: 'time', value: c.ora_sosire || (AS ? '13:00' : '08:00'), 'aria-label': 'Ora obișnuită de sosire' });
-    const err = h('div');
-    const salveaza = async (v) => { try { await api.put(`${B}/${stare.org.id}/grupe/${g.id}/copii/${c.id}`, { ora_sosire: v }); dl.close(); reia(); } catch (ex) { err.replaceChildren(eroare(ex.message)); } };
-    const dl = dialog(`🕗 Ora obișnuită de sosire: ${c.prenume}`,
-      h('p', { class: 'g-mic' }, t('Dacă într-o zi de lucru copilul nu e notat (sosit, prezent sau absent) la 15 minute după ora lui și familia nu a anunțat absența, pe prima pagină și aici apare „⏰ Nu a ajuns încă”. Familiei nu i se trimite nimic: dumneavoastră hotărâți dacă o sunați. Ora o poate scrie și familia, pe pagina ei.')),
-      h('label', { class: 'g-form' }, 'Ora', ora), err,
-      h('div', { class: 'g-rand' }, btn('💾 Salvează ora', () => salveaza(ora.value)), c.ora_sosire ? btn('Fără oră', () => salveaza(''), 'alb') : null));
-  }
+  // ⏰ ora obișnuită de sosire (sosire-ora.js): dacă azi copilul nu e notat la 15 minute după ea, apare „⏰ Nu a ajuns încă”
+  const oraObisnuita = async (c) => (await import('./sosire-ora.js')).oraObisnuita(c, g, reia, unelte());
   function lista(c) {
     const loc2 = h('div');
     const err = h('div');
@@ -1432,30 +1413,8 @@ async function lunaContabilitate(id) {
   await filaLuna(loc, g);
 }
 
-// 🍲 porțiile pentru mâine
-async function portiiPagina(zi) {
-  const r = await api.get(`${B}/${stare.org.id}/hrana/portii${zi ? `?zi=${zi}` : ''}`);
-  pagina(
-    h('div', { class: 'g-titlu' }, link('← Prima pagină', B, 'g-inapoi'), h('h1', {}, '🍲 Porțiile pentru mâine')),
-    card(null,
-      h('div', { class: 'g-rand nu-tipari' }, btn('◀', () => portiiPagina(ziPlus(r.zi, -1)), 'alb mic'), h('b', { class: 'g-zi' }, data(r.zi)), btn('▶', () => portiiPagina(ziPlus(r.zi, 1)), 'alb mic'), h('span', { class: 'g-spatiu' }), btn('🖨️ Tipărește', () => print(), 'alb mic')),
-      r.libera ? h('p', { class: 'g-alerta' }, t(`📅 Zi liberă la grădiniță: ${r.libera}. Nu se gătește.`)) : null,
-      h('p', { class: 'g-portii-total' }, h('b', {}, String(r.libera ? 0 : r.total)), ` porții din ${r.inscrisi} copii înscriși`),
-      h('p', { class: 'g-mic' }, 'Înscrișii fiecărei grupe, minus absențele anunțate până acum de familii (cereri de absență sau de învoire). O absență anunțată mai târziu nu apare aici; verificați din nou dimineața.'),
-      h('div', { class: 'g-scroll' }, h('table', { class: 'g-tabel' },
-        h('thead', {}, h('tr', {}, h('th', {}, 'Grupa'), h('th', {}, 'Programul'), h('th', {}, 'Înscriși'), h('th', {}, 'Anunțați absenți'), h('th', {}, 'Porții'))),
-        h('tbody', {}, ...r.grupe.map((x) => h('tr', {}, h('td', { class: 'g-cap' }, x.nume), h('td', { 'data-e': 'Programul' }, x.program_text), h('td', { 'data-e': 'Înscriși' }, String(x.inscrisi)),
-          h('td', { 'data-e': 'Anunțați absenți' }, String(x.absenti), x.lipsesc?.length ? h('div', { class: 'g-mic' }, x.lipsesc.join(', ')) : null), h('td', { 'data-e': 'Porții' }, h('b', {}, String(x.portii))))))))),
-    card('🍽️ Meniul zilei',
-      r.meniu.length
-        ? h('ul', { class: 'g-lista' }, ...r.meniu.map((m) => h('li', {}, h('b', {}, `${m.masa}: `), m.fel, m.alergeni.length ? h('span', { class: 'g-mic' }, ` · ⚠️ ${m.alergeni.join(', ')}`) : null)))
-        : h('p', { class: 'g-mic' }, 'Meniul zilei nu e trecut. Îl puneți la „🍽️ Meniul săptămânii”.'),
-      r.alergii.length
-        ? h('div', {}, h('h3', {}, '⚠️ Porții separate (alergii)'),
-          h('ul', { class: 'g-lista' }, ...r.alergii.map((a) => h('li', {}, h('b', {}, `${a.masa}, fără ${a.alergen.toLowerCase()}: ${a.numar} ${a.numar === 1 ? 'porție' : 'porții'}`), a.copii ? h('span', { class: 'g-mic' }, ` (${a.copii.join(', ')})`) : null))),
-          r.cu_nume ? null : h('p', { class: 'g-mic' }, t('Numele copiilor cu alergii le vede directorul.')))
-        : r.meniu.length ? h('p', { class: 'g-mic' }, '✓ Niciun copil care vine nu are alergie la meniul zilei (după alergiile trecute în portal).') : null));
-}
+// 🍲 porțiile pentru mâine (portii.js, încărcat la nevoie: pornirea portalului rămâne mică)
+const portiiPagina = async (zi) => (await import('./portii.js')).portiiPagina(zi, { ...unelte(), ziPlus });
 
 // 💰 hrana pe lună / 💳 încasările (plata.js, încărcat la nevoie)
 // Pagina e într-un modul separat, ca pornirea portalului să rămână mică (testul din produse-gradinita.test.js).

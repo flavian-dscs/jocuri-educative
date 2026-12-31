@@ -164,7 +164,9 @@ aplicația.”
     ✉️ „Invită învățătoarea” (`after-school-teme`); sugestia de la învățătoare dispare după notare (`after-school-teme-invatatoare`); ▦ QR-ul și 📤 trimiterea
     codului de predare, 🔔 codul de o zi ca notificare (`after-school-coduri-parinte`, `after-school-notificari-parinte`); 📷 scanarea codului la plecare (`after-school-cod-predare`)
     după v148 (nepublicat): ✉️ notificările familiei și pe email, cu rezumatul zilei seara (`after-school-notificari-parinte`); ⏰ ora obișnuită de sosire
-    și „Nu a ajuns încă”, doar pentru personal (`after-school-sosire-plecare`)
+    și „Nu a ajuns încă”, doar pentru personal (`after-school-sosire-plecare`); ☀️ tabăra și programul de vacanță: săptămânile cu tema, locurile și prețul,
+    activitățile din „💡 Idei după teme”, lista de așteptare, prețul în situația lunară, prezența, programul de tipărit și înscrierea de pe pagina familiei
+    (`after-school-tabara`, `after-school-tabara-parinte`)
 
 ## Unde stau articolele (sursa unică)
 

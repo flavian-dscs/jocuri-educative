@@ -1,6 +1,6 @@
 // 🎒 Pagina familiei de la after-school (încărcat la nevoie din parinte.js): 🚶 de la ce școală și la ce oră e luat copilul,
 // 📈 rapoartele lunare (cu „✓ Am citit”), 🏫 legătura cu școala, pentru temele de la învățătoare, și 🎓 cluburile copilului
-// (săptămâna la care a ajuns clubul și ultimul mesaj al animatorului).
+// (săptămâna la care a ajuns clubul și ultimul mesaj al animatorului) și ☀️ tabăra / programul de vacanță (înscrierea pe săptămâni).
 // Legătura o face doar familia, cu linkul paginii de părinți de la școală, și o desface oricând. After-school-ul vede doar
 // titlurile temelor date prin sKOOLplay, lecțiile și termenul; școala nu vede nimic de la after-school.
 import { h } from '../ui.js';
@@ -14,7 +14,36 @@ export async function sectiuni(loc, cod) {
   let d;
   try { d = await api.get(`${B}/as`); } catch { return; }
   const reia = () => sectiuni(loc, cod);
-  loc.replaceChildren(...[cluburi(d), lunar(d, B, reia), tura(d), scoala(d, B, reia)].filter(Boolean));
+  loc.replaceChildren(...[tabara(d, B, reia), cluburi(d), lunar(d, B, reia), tura(d), scoala(d, B, reia)].filter(Boolean));
+}
+
+/** ☀️ Tabăra și programul de vacanță: săptămânile, locurile libere, prețul; „Înscrieți” / „Renunțați” până începe săptămâna. */
+function tabara(d, B, reia) {
+  if (!d.tabara?.tabere?.length) return null;
+  const err = h('div', { 'aria-live': 'polite' });
+  const fa = async (e, fn) => {
+    const b = e.currentTarget;
+    b.disabled = true;
+    try { await fn(); reia(); } catch (ex) { err.replaceChildren(eroare(ex.message)); b.disabled = false; }
+  };
+  const stare = (s) => (s.stare === 'inscris' ? h('span', { class: 'g-eticheta verde' }, '✓ Înscris')
+    : s.stare === 'asteptare' ? h('span', { class: 'g-eticheta galben' }, `⏳ Pe lista de așteptare${s.loc_asteptare ? ` (locul ${s.loc_asteptare})` : ''}`) : null);
+  const sapt = (s) => h('div', { class: 'g-lista' },
+    h('p', {}, h('b', {}, `${s.interval}${s.tema ? ` · ${s.tema}` : ''}`), ' ', stare(s)),
+    h('p', { class: 'g-mic' }, `${s.pret ? `${s.pret_text} pe săptămână` : 'Fără cost'} · ${s.libere ? `${s.libere} ${s.libere === 1 ? 'loc liber' : 'locuri libere'}` : 'locurile sunt ocupate (vă puteți trece pe lista de așteptare)'}`),
+    s.zile.some((z) => z.activitati.length) ? h('details', {}, h('summary', { class: 'g-mic' }, 'Ce facem în fiecare zi'), h('ul', { class: 'g-lista' }, ...s.zile.map((z) => h('li', {}, h('b', {}, `${z.zi_text}: `), z.activitati.length ? z.activitati.map((a) => a.titlu).join(', ') : 'după tema săptămânii')))) : null,
+    h('div', { class: 'g-rand' },
+      s.poate_inscrie ? h('button', { class: 'g-btn mic', type: 'button', onclick: (e) => fa(e, () => api.post(`${B}/tabara/${s.id}`)) }, s.libere ? '☀️ Înscrieți copilul' : '⏳ Treceți-l pe lista de așteptare') : null,
+      s.poate_renunta ? h('button', { class: 'g-btn alb mic', type: 'button', onclick: (e) => { if (confirm(`Renunțați la săptămâna ${s.interval}?`)) fa(e, () => api.del(`${B}/tabara/${s.id}`)); } }, 'Renunțați') : null));
+  const el = card('☀️ Tabăra și programul de vacanță', ...d.tabara.tabere.map((t) => h('div', {},
+    h('h3', {}, t.nume),
+    t.descriere ? h('p', { class: 'g-text' }, t.descriere) : null,
+    t.program_zi.length ? h('details', {}, h('summary', { class: 'g-mic' }, '🕗 Programul unei zile'), h('ul', { class: 'g-lista' }, ...t.program_zi.map((r) => h('li', {}, h('b', {}, `${r.ora} `), r.ce)))) : null,
+    ...t.saptamani.map(sapt))),
+  err,
+  h('p', { class: 'g-mic' }, 'Prețul săptămânii intră în suma lunii în care începe săptămâna, la „💰 Cât aveți de plată”. Vă puteți răzgândi până în ziua dinaintea săptămânii; după aceea, vorbiți cu after-school-ul.'));
+  el.id = 'tabara';
+  return el;
 }
 
 /** 🎓 Cluburile copilului: „♟️ Clubul de șah · săptămâna 3 din 8” și ultimul mesaj al animatorului (nimic despre alți copii). */

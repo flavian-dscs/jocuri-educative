@@ -167,6 +167,13 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   al elevului și „Fără grabă” în jocuri; 7. poveștile pentru 5 și 6 ani; 8. caietul de vacanță; 9. plata online la grădinița
   privată și la after-school ⚖️; 10. studiul de eficacitate; 11. „Gata pentru clasa pregătitoare”; 12. panoul primăriei;
   13. albumul grupei și portofoliul ⚖️; 14. limba familiei (maghiară întâi); 15. „Citesc cu voce tare”, pilot acasă ⚖️.
+  - ✅ (val2e, 31.12) 3. ☀️ Tabăra și programul de vacanță (after-school): meniul „☀️ Tabăra și vacanța”; programul (numele, descrierea,
+    programul unei zile), săptămânile (cel mult 7 zile, fără sâmbătă/duminică; tema, locurile, prețul), activitățile zilei din „💡 Idei
+    după teme” (alese sau „✨ Completează din idei”, câte trei din domenii diferite), înscrierea de pe pagina familiei (cât e „deschis”
+    și săptămâna n-a început; peste locuri, lista de așteptare, cu promovarea automată și notificarea ☀️), prețul în situația lunară
+    (linia „☀️ …”, în luna în care începe săptămâna; în CSV „Tabără: …”), prezența obișnuită (gr_prezenta, „a ajuns” la familie),
+    programul de tipărit, demo-ul. Hotărâri: zilele libere ale centrului rămân zile de tabără (tabăra e tocmai în vacanță); familia
+    renunță doar până în ziua dinaintea săptămânii; fără plată online (nu e hotărâtă). Articolele `after-school-tabara`, `-tabara-parinte`.
 - [x] Hotărârile lui Flavian (30.12) pentru §5.1: poveștile din Biblie la școală rămân, cu același comutator al directorului (v141);
   recunoașterea vocii la citire: da, începem acasă (de făcut); plata online: nu încă; albumul foto al grupei: pozele se păstrează 1 an
   (de făcut, nu există încă); grădinița privată: plata în plus se scade singură din luna următoare (v141).
@@ -696,7 +703,7 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
   la 15 minute după ora lui, copilul nenotat (nici sosit, nici prezent sau absent), fără absență/învoire anunțată și (la after-school)
   fără tură de preluare în ziua aceea, apare cu „⏰ Nu a ajuns încă” în grupă și pe prima pagină (cardul se actualizează singur la 3
   minute). Decizie luată de mine: **întâi doar personalul, în portal; familiei nu i se trimite nimic automat** (omul de la centru
-  hotărăște dacă sună).
+  hotărăște dacă sună). Alerta ține 3 ore de la ora obișnuită (apoi rămâne doar „📋 Prezența de azi nu e notată”).
 
 ## 🗺️ Expediția grupei (after-school) și a clasei (școala), v138 (29.12.2026)
 - [x] Hărți: „Expediția prin România” (36 de opriri după plecare, de la București la Alba Iulia) și „În jurul lumii” (30 de opriri);
