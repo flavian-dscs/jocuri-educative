@@ -14,6 +14,19 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
+## 🗳️ Decizii Flavian (01.01.2027, răspunsuri la întrebările de după v149)
+1. Sunetele lupului și ale albinei din Muzeu: **da, mai tare**.
+2. Vocile textelor noi: **cum am propus** — acum doar frazele fixe ale lui Kooli (ghicitori, Cercetaș, jocurile de masă, integrame), restul (întrebări, fișe, povești 5–6 ani) după resetarea creditelor din 30.01.
+3. **Bipo este fată.** Stilul 2D al serialului rămâne de ales.
+4. Propunerile pentru portalul grădiniței: **da la toate** („✉️ Către educatoare” mai sus, grupele mică → mijlocie → mare, „N cereri noi” deschide fila Cereri, formule fără genitiv, confirmare la „Am terminat” și „✕”, comprimarea fișierelor pe server).
+5. Pozele grupei și albumul: **pe serverul nostru din UE**, păstrate un an.
+6. Observațiile și fișele copiilor: **se șterg doar după ce familiei (și grădiniței) li s-a spus să-și salveze arhiva** (după sfârșitul anului școlar următor plecării).
+7. Tura de preluare de la școli: de explicat din nou (întrebarea n-a fost clară).
+8. Codul centrului, 10 credite = o lună gratuită: **nu încă** (nu se confirmă acum).
+9. Cererile vechi de înscriere: **se șterg după 6 luni**.
+10. **Chitanța tipărită** la plăți: da.
+11. Trecerea de la /mici la școlari: **la 6 ani copilul trece singur**, cu tot ce are, fără să-l adauge părintele din nou.
+
 ## 🏕️ Cercetaș: siguranța în natură, pe vârste (Flavian, 31.12.2026: „Hai să facem o secțiune de CERCETAȘ, cum să supraviețuiești în natură, cu sfaturi și clipuri și idei adaptate vârstei, la fel ca la ghicitori. La fel ca la desene, cu imagini sugestive.”)
 - ✅ Gata (nepublicat): `public/js/cercetas/` (nucleul `cercetas.mjs`, datele pe 8 niveluri în `date/`, piesele noi de desen `piese.mjs`, desenele `desene.mjs`, clipurile `clipuri.mjs`, Kooli `texte.mjs`, ecranele `ui.mjs`, `acasa.mjs`, `mici.mjs`, `tabla.mjs`, `parinte.mjs`), `server/cercetas.js`, `test/cercetas.test.js`. 38 de teme, 114 fișe (12–15 pe nivel: 3, 4, 5 ani, CP, I–IV), 139 de întrebări, 16 clipuri desenate (15–40 s), 8 idei „🌲 Cercetașul de weekend”.
 - ✅ Acasă (6–10 ani): la jocuri, „🏕️ Cercetaș” (nivelul clasei și cel de dinainte); la /mici, căsuța 🏕️ (încărcată doar la deschidere, cu întrebări cu desene); în zona părintelui, cardul „🏕️ Cercetașul de weekend” cu „✓ Am făcut-o”; la școală, „🏕️ Cercetaș” pe tablă (`/clasa/:id/cercetas`). Manual: `familie-cercetas`, `clasa-cercetas`.
