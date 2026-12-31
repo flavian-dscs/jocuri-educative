@@ -283,7 +283,7 @@ function profilPreluat(c, prenume) {
   opresteAscultarea();
   paginaCentrata(card(
     h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '📱'),
-      h('h1', {}, `Profilul lui ${prenume || c.first_name} s-a deschis pe alt dispozitiv.`),
+      h('h1', {}, `Profilul ${alCui(prenume || c.first_name, c.gender)} s-a deschis pe alt dispozitiv.`),
       h('p', { class: 'f-sub' }, 'Un profil merge pe un singur dispozitiv o dată. Dacă vrei să continui aici, apasă butonul de mai jos.')),
     h('div', { class: 'f-rand-btn' },
       h('button', { class: 'btn-mare', onclick: () => acasa(c) }, '▶ Continuă aici'),
@@ -579,7 +579,7 @@ function cardCrestere(c) {
   const m = h('div', {});
   const intrebare = q.fel === 'clasa' ? `A trecut ${c.first_name} în ${CLASE[q.nou].replace(/^C/, 'c')}?` : `A trecut ${c.first_name} la grupa următoare? Are acum ${q.nou} ani?`;
   const explic = q.fel === 'clasa'
-    ? `A început un an școlar nou. Cu „Da”, lecțiile și jocurile lui ${c.first_name} trec la ${CLASE[q.nou].replace(/^C/, 'c')}; tot ce a făcut până acum rămâne păstrat.`
+    ? `A început un an școlar nou. Cu „Da”, lecțiile și jocurile ${alCui(c.first_name, c.gender)} trec la ${CLASE[q.nou].replace(/^C/, 'c')}; tot ce a făcut până acum rămâne păstrat.`
     : `A început un an nou de grădiniță. Cu „Da”, jocurile se potrivesc vârstei de ${q.nou} ani.`;
   const raspunde = async (e, raspuns) => {
     e.currentTarget.disabled = true;
@@ -656,12 +656,12 @@ async function setariCopil(c, salvat = '') {
     h('div', { class: 'f-bara' }, h('div', { class: 'nume' }, `⚙️ Setări pentru ${c.first_name}`, h('small', {}, CLASE[c.grade])), h('div', { class: 'dreapta' }, h('button', { class: 'f-btn', onclick: () => zonaParinte() }, '← Înapoi'))),
     mesaj,
     card(h('h2', {}, '⏱️ Timpul pe zi'),
-      h('p', { class: 'f-mic' }, `Recomandat pentru vârsta lui ${c.first_name}: ${d.setari.recomandare}. Cu 2 minute înainte de final, copilul e anunțat, iar ce a început termină liniștit.`),
+      h('p', { class: 'f-mic' }, `Recomandat pentru vârsta ${alCui(c.first_name, c.gender)}: ${d.setari.recomandare}. Cu 2 minute înainte de final, copilul e anunțat, iar ce a început termină liniștit.`),
       h('div', { class: 'f-alege' }, radio('limita_min', null, lim, d.premium ? 'Implicit: fără limită' : `Implicit: ${minGratuit} minute pe zi`, null), ...optLimita)),
     cardTimpBonus(c, d, salveaza, radio),
     JLm ? JLm.cardParinte(c, d, salveaza, radio, { h, card }) : null,
     card(h('h2', {}, '🌙 Ora de culcare'),
-      h('p', { class: 'f-mic' }, `De la ora aleasă și până dimineață, aplicația lui ${c.first_name} se închide singură: în loc de lecții și jocuri apare „Noapte bună”, cu Kooli care doarme. Somnul bun ajută la învățat.`),
+      h('p', { class: 'f-mic' }, `De la ora aleasă și până dimineață, aplicația ${alCui(c.first_name, c.gender)} se închide singură: în loc de lecții și jocuri apare „Noapte bună”, cu Kooli care doarme. Somnul bun ajută la învățat.`),
       h('div', { class: 'f-alege' },
         radio('culcare', null, d.alese.culcare, 'Oprită'),
         ...(d.culcare_opt || []).map((t) => radio('culcare', t, d.alese.culcare, `de la ${oraScrisa(t)}`))),
@@ -720,9 +720,9 @@ async function jocuriParinte(c) {
   const aleAplicatiei = cf.jocuri.filter((j) => j.fel === 'app');
   const inchise = cf.jocuri.some((j) => !j.deschis) && !cf.toate;
   pagina(
-    h('div', { class: 'f-bara' }, h('div', { class: 'nume' }, `🎲 Jocurile lui ${c.first_name} acasă`, h('small', {}, `${deschise} din ${lista.length} jocuri ale clasei sunt deschise`)), h('div', { class: 'dreapta' }, h('button', { class: 'f-btn', onclick: () => zonaParinte() }, '← Înapoi'))),
+    h('div', { class: 'f-bara' }, h('div', { class: 'nume' }, `🎲 Jocurile ${alCui(c.first_name, c.gender)} acasă`, h('small', {}, `${deschise} din ${lista.length} jocuri ale clasei sunt deschise`)), h('div', { class: 'dreapta' }, h('button', { class: 'f-btn', onclick: () => zonaParinte() }, '← Înapoi'))),
     card(h('h2', {}, '📍 Unde le găsește copilul'),
-      h('p', {}, `Pe ecranul lui ${c.first_name}, butonul „🎲 Jocurile clasei”. Îl găsește și în „🎮 Hai la joacă”. Sunt aceleași ${lista.length} jocuri ca la școală (jocurile copilăriei și jocurile noi), cu întrebările clasei lui.`),
+      h('p', {}, `Pe ecranul ${alCui(c.first_name, c.gender)}, butonul „🎲 Jocurile clasei”. Îl găsește și în „🎮 Hai la joacă”. Sunt aceleași ${lista.length} jocuri ca la școală (jocurile copilăriei și jocurile noi), cu întrebările clasei lui.`),
       h('p', { class: 'f-mic' }, 'Copilul alege jocul, apoi cu cine joacă: singur, cu Kooli (Kooli este adversarul), cu familia (pe rând, pe același telefon, cu dumneavoastră, bunicii sau un frate) sau cu un prieten (online, fiecare pe telefonul lui, doar cu prietenii aprobați de dumneavoastră). Unele jocuri au nevoie de un adversar, deci nu au modul „singur”.'),
       h('p', { class: 'f-mic' }, 'Timpul petrecut în jocuri intră în limita pe zi aleasă de dumneavoastră.')),
     card(h('h2', {}, `🎲 Jocurile clasei (${lista.length})`), h('div', { class: 'f-jc-lista' }, lista.map((g) => rand(g.icon, g.titlu, g.moduri.map((m) => MODURI_PARINTE[m] || m).join(' · '), g.id)))),
@@ -2791,7 +2791,7 @@ async function raportParinte(c, de = '') {
   const a = c.gender === 'F' ? 'a' : 'ul';
   const comp = r.stele_trecuta || r.stele ? (r.stele > r.stele_trecuta ? `📈 cu ${r.stele - r.stele_trecuta} mai multe decât săptămâna dinainte` : r.stele < r.stele_trecuta ? `săptămâna dinainte: ${r.stele_trecuta} ⭐` : 'la fel ca săptămâna dinainte') : '';
   pagina(
-    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => zonaParinte() }, '←'), h('div', { class: 'nume' }, `📊 Săptămâna lui ${c.first_name}`, h('small', {}, `${zi(r.de)} – ${zi(r.pana)}${r.curenta ? ' · în curs' : ''}`))),
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => zonaParinte() }, '←'), h('div', { class: 'nume' }, `📊 Săptămâna ${alCui(c.first_name, c.gender)}`, h('small', {}, `${zi(r.de)} – ${zi(r.pana)}${r.curenta ? ' · în curs' : ''}`))),
     h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mic', onclick: () => raportParinte(c, muta(-1)) }, '‹ Săptămâna dinainte'), r.curenta ? null : h('button', { class: 'btn-mic', onclick: () => raportParinte(c, muta(1)) }, 'Săptămâna următoare ›')),
     card(
       h('div', { class: 'f-sapt' }, r.zile.map((z) => h('div', { class: `zi ${z.activ ? 'activ' : ''}`, title: z.activ ? `${z.min} minute · ${z.stele} ⭐` : 'n-a învățat' }, h('i', {}, z.activ ? '✓' : ''), h('small', {}, z.nume)))),
@@ -2854,10 +2854,10 @@ async function hartaMeaParinte(c, materie = null) {
     h('div', { class: 'f-hm-act' },
       u.test?.diploma ? h('button', { class: 'btn-mic', onclick: () => diplomaUnitate(c, u.test.diploma) }, '🖨️ Diploma') : null,
       u.recomandata
-        ? [h('span', { class: 'f-hm-trimis' }, `🎯 Trimis lui ${c.first_name}`), h('button', { class: 'btn-mic', onclick: () => trimite(m, u, true) }, 'Anulează')]
+        ? [h('span', { class: 'f-hm-trimis' }, `🎯 Trimis ${alCui(c.first_name, c.gender)}`), h('button', { class: 'btn-mic', onclick: () => trimite(m, u, true) }, 'Anulează')]
         : u.culoare === 'galben' ? h('button', { class: 'btn-mic f-hm-ex', onclick: () => trimite(m, u) }, '🎯 Exersează asta') : null));
   pagina(
-    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => zonaParinte() }, '←'), h('div', { class: 'nume' }, `🧭 Harta lui ${c.first_name}`, h('small', {}, CLASE[d.grade]))),
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => zonaParinte() }, '←'), h('div', { class: 'nume' }, `🧭 Harta ${alCui(c.first_name, c.gender)}`, h('small', {}, CLASE[d.grade]))),
     card(
       h('div', { class: 'f-hm-tab' }, ...d.materii.map((m) => h('button', { class: `f-hm-chip ${m === ales ? 'activ' : ''}`, onclick: () => hartaMeaParinte(c, m.subject) },
         m.nume, m.galben ? h('b', { class: 'galben' }, m.galben) : m.verde ? h('b', {}, `${m.verde}✓`) : null))),

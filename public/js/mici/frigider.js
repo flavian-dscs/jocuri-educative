@@ -2,7 +2,7 @@
 // o fișă de tipărit (A4) legată de tema săptămânii și 3 întrebări de pus la masă. Datele: frigider.mjs; rezumatul vine
 // din jurnalul activităților terminate (server/poienita.js). Fără AI, fără note, fără comparații cu alți copii.
 // Tema: cea aleasă în 📚 Împreună pe acest dispozitiv; altfel, cea din calendarul anului școlar (aceeași ca la grădiniță).
-import { h } from '../ui.js';
+import { h, alCui } from '../ui.js';
 import * as Kooli from '../kooli.js';
 import { saptamanaFisei, temaDupaData, fisa, pentruParinte, rezumat, dataRo } from './frigider.mjs';
 
@@ -57,7 +57,7 @@ export async function frigider({ copil, api, inapoi, arata }) {
 
     // foaia 2: pentru frigider (părintele)
     const foaieFrigider = h('article', { class: 'm-foaie' },
-      h('div', { class: 'm-foaie-titlu' }, `🧲 Săptămâna lui ${nume} pe scurt`),
+      h('div', { class: 'm-foaie-titlu' }, `🧲 Săptămâna ${alCui(nume, copil.gender)} pe scurt`),
       h('p', { class: 'm-foaie-mic' }, `${interval} · ${sapt.emoji} ${sapt.titlu}`),
       ...propozitii.map((t) => h('p', {}, t)),
       h('h3', {}, '☀️ Ce am aflat'),

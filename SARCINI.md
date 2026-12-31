@@ -125,12 +125,25 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   și al after-school-ului fără căutare, „Ce e nou” și Kooli în portal (J04); paginile `/gradinita` și `/after-school` fără
   versiune și service worker (J07); „❔ Cum fac?” arată și articolele altor roluri; profesorul vede biroul gol la adresa scrisă
   de mână (C-22, C-23); textele „🤖 Documente generate” la PRIMII (C-24, hotărâre deschisă); textele de gen „lui Mara” (FM-12); țintele de atingere mici pe telefon.
+  - ✅ (val1a, 31.12) „❔ Cum fac?”: doar articolele rolului (C-28) și, pe paginile clasei, ale clasei (B-16: câmpul `clase` la articolele
+    de calificative și EN). Profesorul pe `/scoala/…/birou` vede doar Pontajul, Plata cu ora și Clasele mele (C-22, articol `birou-profesor`);
+    Documentele proiectului și Raportul ÎR refuzate de server → pagina „🔒” (C-23, C-26). „lui Mara” → `alCui` (Marei / lui Andrei) în
+    aplicația celor mici (FM-12) și în aplicația de acasă; la școală, textele cu nume reformulate fără genitiv. Țintele de deget: 44 px pe
+    ecranele tactile (butoanele mici și săgețile, FB/B/S/I, căsuțele CP, elevii din Unelte, culorile, filele, listele; regulile la sfârșitul
+    `app.css`). Rămân: J04, J07, C-24 (hotărâre), bifele cu etichetă au ~30 px (bifa însăși 24 px).
 - [x] A, școala la tablă (15: 1 blocantă de hotărât, 1 majoră, 7 minore, 6 cosmetice): A-02 (golul lipit de cuvânt), A-03,
   A-04, A-05, A-06, A-10, A-11 și presetările cronometrului (A-09) reparate în v140.
 - [ ] Rămase deschise din A: la CP, Dezvoltare personală, „Adevărat sau nu?” arată mare un răspuns greșit („îl lovesc”, A-07);
   „Scriem”, litera i are exemplul „Arici” (trebuie un cuvânt nou cu voce înregistrată, A-08); opririle hărții Expediției au
   11 px pe telefon (A-09); titlul dublu la Provocarea zilei, enunțul de la coșuri, ordinea formatelor diferită între pagina jocului
   și lobby, propunerea de amestec vinerea în vacanță (cosmetice). Netestate de A: 768×1024, profesorul de materie, dirigintele.
+  - ✅ (val1a, 31.12) A-07: o purtare urâtă („îl lovesc”, „arunc lucruri”) nu mai e răspunsul propus; întrebările de purtare cu variante
+    urâte nu devin „Adevărat sau nu?” (test pe toată banca). A-09: opririle Expediției mai mari pe telefon și atinse cu degetul pe o rază de
+    26 px (cea mai apropiată). A-12: un singur titlu la Provocarea zilei și la secțiunile clasei (Teme, Fișe, Bilet, Recapitulare, Harta,
+    Diplome). A-13: „Pune fiecare piesă în coșul potrivit: X sau Y?”. A-14: aceeași ordine (Amestecate întâi). A-15: în vacanță și zilele
+    libere, fără propunerea/îndemnul de vineri. Verificat cu Playwright: profesoara de engleză și învățătoarea-dirigintă (clasa I) din
+    școala demo, la 390×844 și 768×1024: fără erori JS; reparat „null” scris pe pagina EN la clasele fără EN.
+    A-08 (litera i, „Arici”) rămâne: trebuie voce nouă (credite).
 - [x] E, familie copil (14, 3 blocante, 1 majoră): E-01, E-02, E-04, E-09 reparate în v140 (zile cu șah fără serie, testele EN
   închise fără „Premium”, opționalele doar dacă le alege copilul, butoanele 🔊/🚩 mai mari).
 - [x] Rămase din E, gata (val1c, 31.12): E-05 bara demo pe telefon e un buton mic 🎬 la marginea din dreapta; E-06 după jocul cu
@@ -670,7 +683,7 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
 - [x] Demo: „Grupa CP–II” din after-school-ul demo e pe la jumătatea drumului prin România; „Grupa III–IV” își alege harta în
   prezentare. Școala demo: clasele I (România), a II-a (În jurul lumii) și a III-a (România) au pornit.
 - [ ] De discutat cu Flavian: rândul expediției în raportul de vineri al familiilor și în raportul de seară (acum doar pe pagina copilului).
-- [ ] Zilele de la școală se iau din data înregistrării (UTC); o activitate între 0:00 și 3:00 ora României poate cădea pe ziua de dinainte (rar, după-amiaza nu contează).
+- [x] ✅ (val1a, 31.12) Zilele de la școală se iau acum după ora României (`ziRoDin` în `server/expeditie.js`, pe ore, și vara, și iarna).
 - [ ] Mai multe hărți (Europa, „Drumul poveștilor”), dacă Flavian le vrea.
 
 ## 🎮 Conținutul jocurilor: analiza 2027 (Flavian, 29.12.2026)
@@ -865,7 +878,7 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
   de până acum nu se schimbă. Testul de unitate de acasă (drumul I–IV) nu are „Tradiții românești”, deci nu se schimbă.
   Cod: `server/pachete-sezon.js` (`unitate`, `lectiiUnitate`), `server/evaluare.js`, `server/routes/homework.js`,
   `public/js/views/evaluare.js`; test în `test/evaluare.test.js`. Manual: `clasa-pachete-sezon`, `elevi-test-unitate`.
-- [ ] Unitatea pachetelor nu apare (încă) în 🧭 Harta greșelilor: acolo sunt doar unitățile din catalogul serverului.
+- [x] ✅ (val1a, 31.12) Unitatea „🗓️ Pachete de sezon” apare și în 🧭 Harta greșelilor, după unitățile de la Tradiții românești (`server/evaluare.js`).
 
 ### Ș1. Formate noi derivate din banca de întrebări (v139)
 Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.js`, nu în prima încărcare), face din

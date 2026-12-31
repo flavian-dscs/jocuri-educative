@@ -112,7 +112,8 @@ export async function evaluareNationalaPagina({ params, navigate }) {
       crumbs: [{ label: 'Pagina clasei', href: `/clasa/${params.id}` }, { label: 'Evaluarea Națională' }],
       sub: 'Teste de antrenament pentru Evaluarea Națională, cu barem și raport pe itemi: tipăriți testul, îl dați la clasă, treceți punctajele și vedeți ce trebuie reluat. După proba reală, la „🏁 După Evaluarea Națională”: punctajele, planurile PII și procesul-verbal pentru părinți. Rezultatele nu sunt note și nu intră în catalog.',
     }),
-    d.are ? h('div', { class: 'eval-taburi' }, TABURI.map(([k, t]) => h('a', { class: `btn ${k === (tab || (d.reale.some((p) => p.sesiune?.id === sid) ? 'dupa' : 'rezultate')) ? 'btn-primary' : ''}`, href: `${base}?t=${k}`, 'data-link': '' }, t))) : null,
+    // (fără taburi la celelalte clase: append(null) ar scrie „null” pe pagină)
+    ...(d.are ? [h('div', { class: 'eval-taburi' }, TABURI.map(([k, t]) => h('a', { class: `btn ${k === (tab || (d.reale.some((p) => p.sesiune?.id === sid) ? 'dupa' : 'rezultate')) ? 'btn-primary' : ''}`, href: `${base}?t=${k}`, 'data-link': '' }, t)))] : []),
   );
   if (!d.are) {
     corp.replaceChildren(card('Doar la clasele a II-a și a IV-a', h('p', {}, 'Evaluarea Națională se dă la finalul claselor a II-a și a IV-a. Pentru celelalte clase, folosiți testele de unitate și evaluările din „Ore remediale”.')));
@@ -402,7 +403,7 @@ function dupa(d, classId, base, navigate) {
   };
   const randPii = (x) => {
     const bifa = h('input', {
-      type: 'checkbox', checked: !!x.informat_la, disabled: !x.stare || !d.poate, 'aria-label': `Părintele lui ${x.nume} a fost informat`,
+      type: 'checkbox', checked: !!x.informat_la, disabled: !x.stare || !d.poate, 'aria-label': `Părintele a fost informat: ${x.nume}`,
       onchange: async () => {
         try {
           const r = await api.put(`/classes/${classId}/en/pii/${x.id}/informat`, { zi: bifa.checked ? azi() : null });

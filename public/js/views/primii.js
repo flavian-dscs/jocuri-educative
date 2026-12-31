@@ -13,14 +13,18 @@ export async function documentePagina({ params }) {
   const b = `/scoala/${params.orgId}/documente`;
   const tab = new URLSearchParams(location.search).get('t') === 'cereri' ? 'cereri' : 'documente';
   const corp = h('div', { class: 'stack' });
+  let prima = true;
   const deseneaza = async () => {
     try {
       corp.replaceChildren(await (tab === 'cereri' ? cereri : documente)(params.orgId, deseneaza));
     } catch (ex) {
+      // C-23: cine nu are voie (de exemplu un învățător care scrie adresa de mână) vede pagina „🔒 Nu aveți acces”
+      if (prima && ex.status === 403) throw ex;
       corp.replaceChildren(h('div', { class: 'form-error' }, ex.message));
     }
   };
   await deseneaza();
+  prima = false;
   return h('div', { class: 'stack' },
     pageHead('📁 Documentele proiectului', { sub: 'Contractul de finanțare și anexele lui, bugetul, graficul de activități, cererea de finanțare, procesele-verbale, listele de prezență și rapoartele: PDF, Word sau Excel.' }),
     h('div', { class: 'eval-taburi' }, [['documente', '📁 Documentele proiectului', b], ['cereri', '🤖 Documente generate', `${b}?t=cereri`]].map(([k, t, href]) => h('a', { class: `btn ${k === tab ? 'btn-primary' : ''}`, href, 'data-link': '' }, t))),

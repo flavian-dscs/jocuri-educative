@@ -250,7 +250,10 @@ function lectiiCP() {
 function hartaGreselilor(cls, zile = 90) {
   const C = catalog();
   const CP = cls.grade === 0 ? lectiiCP() : null;
-  const lectia = (id) => C.lectii.get(id) || CP?.lectii.get(id) || null;
+  // 🗓️ pachetele de sezon: unitatea „Tradiții românești → Pachete de sezon” (aceeași ca la 📋 Teste de unitate)
+  const ps = require('./pachete-sezon').unitate(cls.grade);
+  const PS = ps ? new Map(ps.lectii.map((l) => [l.id, { titlu: l.titlu, cheieUnitate: ps.cheie }])) : null;
+  const lectia = (id) => C.lectii.get(id) || CP?.lectii.get(id) || PS?.get(id) || null;
   const LA = require('./lectii-animate');
   const dela = zile > 0 ? `-${zile} days` : '-100 years';
   const elevi = elevii(cls.id);
@@ -267,6 +270,11 @@ function hartaGreselilor(cls, zile = 90) {
   const chei = [...C.unitati.keys()].filter((k) => k.startsWith(`${cls.grade}|`));
   // la CP: toată programa de română și matematică (unitatea jocurilor de la tablă doar dacă s-a jucat)
   if (CP) for (const k of CP.unitati.keys()) if (!k.endsWith('|Jocurile de la tablă') && !chei.includes(k)) chei.push(k);
+  // pachetele de sezon: după celelalte unități ale materiei lor
+  if (ps && !chei.includes(ps.cheie)) {
+    const dupa = chei.findLastIndex((k) => k.startsWith(`${cls.grade}|${ps.subject}|`));
+    chei.splice(dupa < 0 ? chei.length : dupa + 1, 0, ps.cheie);
+  }
   for (const l of peLectie.keys()) {
     const k = lectia(l)?.cheieUnitate;
     if (k && !chei.includes(k)) chei.push(k);
@@ -274,7 +282,7 @@ function hartaGreselilor(cls, zile = 90) {
   const unitati = new Map();
   for (const cheie of chei) {
     const [g, subject, unitate] = cheie.split('|');
-    const lectii = (C.unitati.get(cheie) || CP.unitati.get(cheie)).map((id) => {
+    const lectii = (C.unitati.get(cheie) || CP?.unitati.get(cheie) || (ps && cheie === ps.cheie ? [...PS.keys()] : [])).map((id) => {
       const r = peLectie.get(id);
       const a = LA.dupaCatalog(id);
       return { id, titlu: lectia(id)?.titlu || id, n: r?.n || 0, procent: r ? procent(r.ok, r.n) : null, animata: a ? { id: a.id, titlu: a.titlu, icon: a.icon } : null };

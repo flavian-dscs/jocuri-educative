@@ -90,7 +90,7 @@ export default [
       'Directorul mai vede: **🏠 Panoul școlii**, **🏷️ Toate clasele**, **🎓 Profesori și personal**, **🎒 Elevi**, **📈 Raportul ÎR**, **📜 Jurnal** și două grupuri care se deschid în jos cu un clic pe titlu: **🗂️ Biroul școlii** (🏠 Panoul biroului, ⏱️ Pontaj, 🗄️ Documentele biroului) și **💼 Contabilitate** (🕐 Plata cu ora, 🧾 ALOP și CFP, 📑 Bugetul și CAB, 💸 Plăți (OPME), 📅 Forexebug, 💶 Salarii (EduSAL), 📊 Rapoarte). Pe paginile unui grup, aceleași pagini apar și ca file sus.',
       'Mai jos, secțiunea **Clasa mea** cuprinde paginile clasei deschise, grupate pe: Pe tablă, Lecții și teme, Remediere, Rapoarte și părinți. Dacă aveți mai multe clase, o alegeți din lista de sub titlu.',
       'În partea de jos a meniului: numele și rolul dumneavoastră, **🔊 Sunete pornite**, **🤝 Invită un coleg**, **🎖️ Adeverință portofoliu**, **📘 Manualul aplicației**, **👤 Contul meu** și **🚪 Ieșire**.',
-      'În bara de sus a paginii: **„← Înapoi”**, mărimea scrisului (**A−** și **A+**), **🔤 Ușor de citit**, **🌓 Contrast**, **❔ Cum fac?** (articolele din manual pentru pagina deschisă, fiecare cu **👉 Arată-mi**) și **❓ Ghid**.',
+      'În bara de sus a paginii: **„← Înapoi”**, mărimea scrisului (**A−** și **A+**), **🔤 Ușor de citit**, **🌓 Contrast**, **❔ Cum fac?** (articolele din manual pentru pagina deschisă, doar cele pentru rolul dumneavoastră și, pe paginile clasei, pentru clasa ei, fiecare cu **👉 Arată-mi**; restul articolelor le găsiți căutând în 📘 Manual) și **❓ Ghid**.',
       'Pe telefon, meniul se deschide cu butonul **„☰ Meniu”**, sus.',
     ],
   },

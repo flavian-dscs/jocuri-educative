@@ -31,7 +31,7 @@ export function articolEl(a, ctx = {}) {
 
 /** Fereastra „❔ Cum fac?” pentru pagina pe care sunt. */
 export function cumFac(tipar, ctx) {
-  const lista = pentruPagina(tipar, ctx.rol);
+  const lista = pentruPagina(tipar, ctx.rol, ctx.clasa ?? null);
   let m = null;
   const caut = h('input', { type: 'search', placeholder: 'Căutați în manual… (de ex. „cum adaug elevi”)', 'aria-label': 'Căutați în manual' });
   const rezultat = h('div', { class: 'stack' });

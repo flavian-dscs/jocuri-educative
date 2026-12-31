@@ -203,6 +203,17 @@ test('testul de unitate: aceleași întrebări, rezultat pe fiecare copil, calif
     assert.ok(!ua.deAjutat.includes(elevi[5].id), 'prea puține răspunsuri');
     assert.equal(ua.lectii.find((l) => l.id === '2-matematica-termen-necunoscut').animata.id, 'cl2-termen-necunoscut', 'lecția animată a lecției');
     assert.ok(um.unitati.some((x) => x.n === 0), 'unitățile nelucrate apar și ele');
+    // 🗓️ pachetele de sezon apar și în harta greșelilor, la Tradiții românești, după celelalte unități ale ei
+    for (let k = 0; k < 4; k++) run("INSERT INTO answers (org_id, class_id, student_id, subject, lesson, cheie, prompt, correct) VALUES (?, ?, ?, 'traditii', '2-traditii-sezon-1-decembrie', ?, 'Ce sărbătorim?', ?)", org, cls, elevi[3].id, `ps-${k}`, k === 0 ? 1 : 0);
+    r = await inv('GET', `/classes/${cls}/greseli?zile=0`);
+    const mt = r.body.materii.find((m) => m.subject === 'traditii');
+    assert.ok(mt, 'materia Tradiții românești');
+    const ups = mt.unitati.find((x) => x.cheie === '2|traditii|🗓️ Pachete de sezon');
+    assert.ok(ups, 'unitatea pachetelor de sezon');
+    assert.equal(mt.unitati.filter((x) => x.grade === 2).at(-1).cheie, ups.cheie, 'după celelalte unități de la Tradiții');
+    assert.equal(ups.lectii.find((l) => l.id === '2-traditii-sezon-1-decembrie').n, 4);
+    assert.deepEqual(ups.elevi[elevi[3].id], { n: 4, procent: 25 });
+    assert.ok(ups.deAjutat.includes(elevi[3].id));
 
 
     const strain = sesiune();

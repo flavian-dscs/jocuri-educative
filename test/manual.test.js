@@ -122,3 +122,19 @@ test('Kooli are manualul în ce știe și răspunde din el fără AI', () => {
   const r = asistent.raspunsClasic('Cum aprob plata cu ora și descarc statul pentru salarizare?');
   assert.match(r.text, /Aprobă/);
 });
+
+test('„❔ Cum fac?”: doar articolele rolului și, pe pagina clasei, ale clasei (C-28, B-16)', () => {
+  const src = fs.readFileSync(path.join(__dirname, '../public/js/manual/index.js'), 'utf8');
+  const fn = src.match(/export function pentruPagina\([\s\S]*?\n\}/)[0].replace('export ', '');
+  const ARTICOLE = manual.articole();
+  const pentruPagina = new Function('ARTICOLE', `${fn}; return pentruPagina;`)(ARTICOLE);
+  for (const x of ARTICOLE) if (x.clase) assert.ok(Array.isArray(x.clase) && x.clase.every((g) => [0, 1, 2, 3, 4].includes(g)), `clase: ${x.id}`);
+  // la CP: fără calificative și fără Evaluarea Națională
+  assert.ok(!pentruPagina('/clasa/:id/teste', 'profesor', 0).some((a) => a.id === 'elevi-test-calificative'));
+  assert.ok(pentruPagina('/clasa/:id/teste', 'profesor', 2).some((a) => a.id === 'elevi-test-calificative'));
+  assert.equal(pentruPagina('/clasa/:id/evaluare-nationala', 'profesor', 0).length, 0);
+  assert.ok(pentruPagina('/clasa/:id/evaluare-nationala', 'profesor', 4).length >= 6);
+  // rolul: secretariatul nu vede pe birou articolele altor roluri
+  for (const [p, rol] of [['/scoala/:orgId/birou', 'proiect'], ['/profil', 'secretariat'], ['/scoala/:orgId/birou', 'secretariat']])
+    for (const a of pentruPagina(p, rol)) assert.ok(a.roluri.includes(rol), `${p} ${rol}: ${a.id}`);
+});

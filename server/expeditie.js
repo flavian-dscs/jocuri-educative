@@ -98,19 +98,38 @@ function surseGrupa(gid, de, pana) {
   return z;
 }
 
-/** Map zi → Set de surse, din activitatea clasei în aplicație (ziua după data înregistrării). */
+const ZI_RO = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' });
+/** Ziua din România a unei înregistrări („2026-12-30 22:30:00”, în UTC, cum scrie SQLite) → „2026-12-31”. */
+function ziRoDin(ts) {
+  const s = String(ts || '');
+  if (!/^\d{4}-\d{2}-\d{2}/.test(s)) return null;
+  const t = /[TZ]/.test(s) ? s : `${s.replace(' ', 'T')}${s.length <= 13 ? ':00:00' : ''}Z`;
+  const d = new Date(t);
+  return Number.isNaN(d.getTime()) ? s.slice(0, 10) : ZI_RO.format(d);
+}
+
+/** Map zi → Set de surse, din activitatea clasei în aplicație. Ziua e cea din România (înregistrările sunt în UTC:
+ *  un joc terminat la 0:30, ora României, e încă „ieri” în UTC). */
 function surseClasa(cid, de, pana) {
   const z = new Map();
-  const pune = (zi, s) => { if (zi >= de && zi <= pana) { if (!z.has(zi)) z.set(zi, new Set()); z.get(zi).add(s); } };
-  const dela = `${de} 00:00:00`;
+  const pune = (zi, s) => { if (zi && zi >= de && zi <= pana) { if (!z.has(zi)) z.set(zi, new Set()); z.get(zi).add(s); } };
+  // ziua `de` începe în România la 21:00 sau 22:00 UTC în ziua de dinainte; ziua `pana` se termină înainte de miezul nopții UTC
+  const dela = `${ziPlus(de, -1)} 20:00:00`;
   const panaLa = `${ziPlus(pana, 1)} 00:00:00`;
   const elevi = one('SELECT COUNT(*) AS n FROM students WHERE class_id = ? AND active = 1', cid).n;
-  for (const r of all(`SELECT DISTINCT date(s.started_at) AS zi FROM game_sessions s WHERE s.class_id = ? AND s.ended_at IS NOT NULL AND s.started_at >= ? AND s.started_at < ?
-      AND EXISTS (SELECT 1 FROM game_results g WHERE g.session_id = s.id)`, cid, dela, panaLa)) pune(r.zi, 'joc');
-  for (const r of all('SELECT DISTINCT date(created_at) AS zi FROM class_lectii_predate WHERE class_id = ? AND created_at >= ? AND created_at < ?', cid, dela, panaLa)) pune(r.zi, 'lectie');
+  for (const r of all(`SELECT DISTINCT strftime('%Y-%m-%d %H', s.started_at) AS ora FROM game_sessions s WHERE s.class_id = ? AND s.ended_at IS NOT NULL AND s.started_at >= ? AND s.started_at < ?
+      AND EXISTS (SELECT 1 FROM game_results g WHERE g.session_id = s.id)`, cid, dela, panaLa)) pune(ziRoDin(r.ora), 'joc');
+  for (const r of all("SELECT DISTINCT strftime('%Y-%m-%d %H', created_at) AS ora FROM class_lectii_predate WHERE class_id = ? AND created_at >= ? AND created_at < ?", cid, dela, panaLa)) pune(ziRoDin(r.ora), 'lectie');
   if (elevi > 0) {
-    for (const r of all(`SELECT date(a.created_at) AS zi, COUNT(DISTINCT a.student_id) AS n FROM answers a JOIN students s ON s.id = a.student_id
-        WHERE a.class_id = ? AND a.created_at >= ? AND a.created_at < ? AND s.class_id = a.class_id AND s.active = 1 GROUP BY zi`, cid, dela, panaLa)) if (r.n * 2 >= elevi) pune(r.zi, 'activitate');
+    // pe ore (fusul României se schimbă doar din oră în oră), apoi pe zilele României: câți copii diferiți au răspuns
+    const copiiPeZi = new Map();
+    for (const r of all(`SELECT DISTINCT strftime('%Y-%m-%d %H', a.created_at) AS ora, a.student_id FROM answers a JOIN students s ON s.id = a.student_id
+        WHERE a.class_id = ? AND a.created_at >= ? AND a.created_at < ? AND s.class_id = a.class_id AND s.active = 1`, cid, dela, panaLa)) {
+      const zi = ziRoDin(r.ora);
+      if (!copiiPeZi.has(zi)) copiiPeZi.set(zi, new Set());
+      copiiPeZi.get(zi).add(r.student_id);
+    }
+    for (const [zi, copii] of copiiPeZi) if (copii.size * 2 >= elevi) pune(zi, 'activitate');
     // testul săptămânii: ziua în care l-a terminat jumătate din clasă
     const prag = Math.ceil(elevi / 2);
     const peSapt = new Map();
@@ -119,7 +138,7 @@ function surseClasa(cid, de, pana) {
       if (!peSapt.has(r.saptamana)) peSapt.set(r.saptamana, []);
       peSapt.get(r.saptamana).push(r.la);
     }
-    for (const lista of peSapt.values()) if (lista.length >= prag) pune(lista.sort()[prag - 1].slice(0, 10), 'test');
+    for (const lista of peSapt.values()) if (lista.length >= prag) pune(ziRoDin(lista.sort()[prag - 1]), 'test');
   }
   return z;
 }
@@ -294,4 +313,4 @@ function demo(t, harta, activitati, userId) {
   return oprire;
 }
 
-module.exports = { PAS_OPRIRE, MAX_AUTO_ZI, MAX_MANUAL_ZI, SURSE, inceputAn, tintaGrupa, tintaClasa, zile, stare, alege, adaugaPasi, stergePasi, vazut, runda, linie, demo, numeCopii };
+module.exports = { PAS_OPRIRE, MAX_AUTO_ZI, MAX_MANUAL_ZI, SURSE, inceputAn, tintaGrupa, tintaClasa, zile, stare, alege, adaugaPasi, stergePasi, vazut, runda, linie, demo, numeCopii, ziRoDin };

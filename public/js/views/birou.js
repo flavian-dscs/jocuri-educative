@@ -12,6 +12,8 @@ const ore = (n) => `${String(Math.round(n * 100) / 100).replace('.', ',')} ${n =
 export async function birouPagina({ params }) {
   const orgId = params.orgId;
   const info = await api.get(`/orgs/${orgId}`);
+  // C-22: profesorii (și învățătorii) au din birou doar pontajul și plata cu ora; restul e al conducerii și al personalului
+  if (info.role === 'profesor' && !info.gradinita) return birouProfesor(orgId, info);
   const personalRapoarte = ['secretariat', 'contabilitate', 'director', 'superadmin'].includes(info.role);
   const [u, m] = await Promise.all([
     personalRapoarte ? api.get(`/orgs/${orgId}/usage?days=30`).catch(() => null) : null,
@@ -86,6 +88,16 @@ export async function birouPagina({ params }) {
         : h('div', { class: 'empty' }, 'Nimeni încă.')),
     gr || ['director', 'superadmin'].includes(info.role) ? null : h('p', { class: 'muted small' }, 'Contul dumneavoastră nu are acces la clase, elevi, jocuri sau lecții. Pentru alte rapoarte, scrieți-ne la ', h('a', { href: 'mailto:contact@digitalitysmart.ro' }, 'contact@digitalitysmart.ro'), '.'),
   );
+}
+
+/** Biroul văzut de un profesor (deschis după adresă: nu e în meniul lui): doar ce îl privește, fără pagini închise. */
+function birouProfesor(orgId, info) {
+  return h('div', {},
+    pageHead('🗂️ Biroul școlii', { sub: `${info.org.name} · ${ROLE_LABEL[info.role] || ''}. De aici completați pontajul și vedeți plata cu ora. Restul biroului (registrul, documentele, contabilitatea) îl folosesc conducerea și secretariatul.` }),
+    h('div', { class: 'actions', style: { margin: '12px 0 8px' } },
+      h('a', { class: 'btn btn-primary', href: `/scoala/${orgId}/pontaj`, 'data-link': '' }, '⏱️ Pontajul'),
+      h('a', { class: 'btn', href: `/scoala/${orgId}/plata-cu-ora`, 'data-link': '' }, '🕐 Plata cu ora'),
+      h('a', { class: 'btn', href: `/scoala/${orgId}/clasele-mele`, 'data-link': '' }, '⭐ Clasele mele')));
 }
 
 /** 🧸 Grădinițele-structură ale școlii: le văd directorul, secretariatul și contabilitatea; directorul le leagă cu codul primit. */
@@ -180,7 +192,7 @@ export async function pontajPagina({ params, refresh }) {
   // ✍️ semnătura directorului: pe o persoană sau pe toți cei cu ore în lună
   const semneaza = async (p) => {
     const nesemnate = d.persoane.filter((x) => x.semnatura.stare !== 'semnat');
-    const ce = p ? `pontajul lui ${p.nume} pe ${numeLuna(d.luna)} (${ore(p.ore)})` : `pontajul pe ${numeLuna(d.luna)} pentru ${nesemnate.length === 1 ? 'o persoană' : `${nesemnate.length} persoane`}`;
+    const ce = p ? `pontajul pe ${numeLuna(d.luna)} pentru ${p.nume} (${ore(p.ore)})` : `pontajul pe ${numeLuna(d.luna)} pentru ${nesemnate.length === 1 ? 'o persoană' : `${nesemnate.length} persoane`}`;
     if (!(await confirmModal({ title: '✍️ Semnați pontajul?', message: `Semnați ${ce}. După semnare, orele lunii nu se mai pot adăuga sau șterge până nu retrageți semnătura.`, confirmLabel: '✍️ Semnează' }))) return;
     try {
       const r = await api.post(`/orgs/${orgId}/pontaj/semnaturi`, { luna: d.luna, ...(p ? { user_id: p.id } : {}) });

@@ -1161,7 +1161,7 @@
     // ---- formatele întrebărilor: doar clasice („alege din 3”) sau amestecate cu cele noi (implicit) ----
     function alegereFormate() {
       if (joc.formate === false || ACASA) return null;
-      const OPT = [['clasice', 'Doar clasice'], ['amestecate', 'Amestecate (recomandat)']];
+      const OPT = [['amestecate', 'Amestecate (recomandat)'], ['clasice', 'Doar clasice']]; // aceeași ordine ca pe pagina jocului (A-14)
       const ales = () => (formateAmestecate() ? 'amestecate' : 'clasice');
       const butoane = OPT.map(([v, txt]) =>
         el('button', {

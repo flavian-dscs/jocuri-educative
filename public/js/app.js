@@ -844,6 +844,11 @@ function clasaDinAdresa(path) {
   const m = path.match(/^\/clasa\/(\d+)/);
   return m ? Number(m[1]) : null;
 }
+/** Clasa din adresă (/clasa/7/…), dacă e printre clasele omului deja citite (pentru „❔ Cum fac?”: articolele clasei). */
+function clasaDeschisa(path) {
+  const id = clasaDinAdresa(path);
+  return id ? claseCache.clase?.find((c) => c.id === id) || null : null;
+}
 function meniuClasa(orgId, path, navLink) {
   const din = clasaDinAdresa(path);
   if (din) localStorage.setItem(`je:clasa:${orgId}`, String(din));
@@ -985,7 +990,7 @@ function baraSus(path) {
       procent,
       h('button', { class: 'btn btn-sm', title: 'Scris mai mare', 'aria-label': 'Scris mai mare', onclick: () => schimba(1) }, 'A+'),
       butoaneAcces(),
-      path === '/manual' ? null : h('button', { class: 'btn btn-sm buton-cum-fac', title: 'Cum fac? Articolele din manual pentru pagina aceasta', onclick: () => import('./views/manual.js').then((m) => m.cumFac(match(path)?.pattern, m.ctxManual(state))) }, h('span', { 'aria-hidden': 'true' }, '❔'), h('span', { class: 'acces-text' }, 'Cum fac?')),
+      path === '/manual' ? null : h('button', { class: 'btn btn-sm buton-cum-fac', title: 'Cum fac? Articolele din manual pentru pagina aceasta', onclick: () => import('./views/manual.js').then((m) => m.cumFac(match(path)?.pattern, { ...m.ctxManual(state), clasa: clasaDeschisa(path)?.grade ?? null })) }, h('span', { 'aria-hidden': 'true' }, '❔'), h('span', { class: 'acces-text' }, 'Cum fac?')),
       state.user.is_superadmin ? null : h('button', { class: 'btn btn-sm buton-ghid', title: 'Ghidul de pornire: vă arăt din nou unde sunt lucrurile', onclick: () => pornesteGhid(state.user.id) }, h('span', { 'aria-hidden': 'true' }, '❓'), h('span', { class: 'acces-text' }, 'Ghid'))));
 }
 
