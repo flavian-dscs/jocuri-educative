@@ -681,8 +681,22 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
   când sunt puse (fără ele își generează cheile în bază, ca până acum). **De făcut de Flavian: cheile puse în Render** (se generează o
   dată, de exemplu cu `npx web-push generate-vapid-keys`; dacă aplicația de acasă are deja chei în bază, se pun acelea, ca
   telefoanele abonate să meargă mai departe: le vede administratorul în panou).
-- [ ] Rămân pentru mai târziu: email pentru familiile fără aplicație (n-avem adresa lor), notificări pentru codul de o zi (🔐) și
-  „copilul nu a ajuns încă” (are nevoie de ora obișnuită a fiecărui copil).
+- [x] ✅ (val2e, după v148) **✉️ Pe email**, pentru familiile fără aplicație: pe pagina copilului (grădinița, after-school-ul,
+  școala), la „🔔 Notificări”, familia își scrie adresa (sau o ia din cererea de înscriere) și o confirmă din emailul primit
+  (`/email-familie/<jeton semnat>`: linkul doar arată, butonul confirmă). Codul: `server/notificari-familii.js` (partea ✉️),
+  `server/routes/email-familie.js`, testul `test/notificari-email.test.js`. Prin `server/email.js` (Brevo; fără chei doar se notează).
+  Decizii luate de mine: **un singur email pe zi, seara (după ora 19), cu ce e nou și necitit pe pagină** (rezumatul zilei), nu câte
+  un email pe veste; implicit („auto”) doar dacă familia nu are niciun telefon abonat, cu alegerea „Mereu” / „Deloc”; ce e oprit la
+  „⚙️ Ce notificări primiți” nu intră nici în email; **codurile de predare (🔐) nu pleacă niciodată pe email**; în email doar
+  prenumele copilului și vestea; fiecare email are „Nu mai primesc emailuri” (semnat, și ca antet List-Unsubscribe); cel mult 3
+  emailuri de confirmare pe zi; un link nou al familiei cere adresa confirmată din nou; centrele și școlile demo nu trimit nimic;
+  secțiunea apare doar dacă serverul trimite emailuri (`BREVO_API_KEY`, `EMAIL_FROM`). Codul de o zi (🔐) era deja notificare.
+- [x] ✅ (val2e, după v148) **⏰ „Copilul nu a ajuns încă”** (grădinița și after-school-ul): ora obișnuită de sosire, opțională, pe
+  copil (🕗 la „🚪 Sosire și plecare” sau de familie, pe pagina ei). Într-o zi de lucru (fără weekend și zilele libere ale centrului),
+  la 15 minute după ora lui, copilul nenotat (nici sosit, nici prezent sau absent), fără absență/învoire anunțată și (la after-school)
+  fără tură de preluare în ziua aceea, apare cu „⏰ Nu a ajuns încă” în grupă și pe prima pagină (cardul se actualizează singur la 3
+  minute). Decizie luată de mine: **întâi doar personalul, în portal; familiei nu i se trimite nimic automat** (omul de la centru
+  hotărăște dacă sună).
 
 ## 🗺️ Expediția grupei (after-school) și a clasei (școala), v138 (29.12.2026)
 - [x] Hărți: „Expediția prin România” (36 de opriri după plecare, de la București la Alba Iulia) și „În jurul lumii” (30 de opriri);

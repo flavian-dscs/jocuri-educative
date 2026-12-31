@@ -137,7 +137,7 @@ export default [
     titlu: 'Cum notez când vine copilul, când pleacă și cine vine după el?',
     roluri: ['profesor', 'director', 'secretariat'],
     pagini: [],
-    cuvinte: 'sosire plecare preluare cine il ia persoane autorizate lista bunica bunicul parinte ora a sosit pleaca predare buletin act identitate caiet intrare siguranta',
+    cuvinte: 'nu a ajuns inca intarzie ora obisnuita de sosire sosire plecare preluare cine il ia persoane autorizate lista bunica bunicul parinte ora a sosit pleaca predare buletin act identitate caiet intrare siguranta',
     pasi: [
       'Deschideți grupa și fila **🚪 Sosire și plecare**.',
       'Când copilul ajunge, apăsați **✓ A sosit**: se notează ora, iar copilul e trecut și prezent.',
@@ -145,6 +145,7 @@ export default [
       'Lista celor care pot veni după copil e la butonul 👥 din dreptul lui: scrieți numele și prenumele, cine este (mama, bunicul…) și, dacă vreți, telefonul, apoi **+ Adaugă pe listă**.',
     ],
     note: [
+      '⏰ Ora obișnuită de sosire (opțional): apăsați 🕗 din dreptul copilului, scrieți ora și apăsați **💾 Salvează ora** (o poate scrie și familia, pe pagina ei). Dacă într-o zi de lucru copilul nu e notat (sosit, prezent sau absent) la 15 minute după ora lui și familia nu a anunțat absența, în dreptul lui apare „⏰ Nu a ajuns încă”, iar pe prima pagină cardul **⏰ Nu au ajuns încă** (se actualizează singur la câteva minute). Familiei nu i se trimite nimic automat: dumneavoastră hotărâți dacă o sunați.',
       '🔔 Familia primește o notificare pe pagina ei (și pe telefon, dacă a cerut): „a ajuns”, cu ora, și „a plecat”, cu ora și numele persoanei. O sosire sau o plecare anulată se retrage și din notificări.',
       'Dacă persoana nu e pe listă și nici familia nu a anunțat-o azi (la „Cine îl ia azi”), apare o atenționare: verificați actul de identitate și sunați părintele. Aplicația nu oprește plecarea; decizia e a dumneavoastră.',
       'Anunțul familiei de azi apare în dreptul copilului, cu 🚸.',
@@ -684,15 +685,17 @@ export default [
     titlu: 'Cum aflu imediat când a ajuns copilul la grădiniță, când a plecat și cu cine?',
     roluri: ['parinte'],
     pagini: [],
-    cuvinte: 'notificari notificare telefon clopotel a sosit a ajuns a plecat cu cine raport seara anunt raspuns cerere plata suma luna inchisa citite preferinte opresc push mobil',
+    cuvinte: 'email rezumat seara confirm adresa dezabonare nu mai primesc notificari notificare telefon clopotel a sosit a ajuns a plecat cu cine raport seara anunt raspuns cerere plata suma luna inchisa citite preferinte opresc push mobil',
     pasi: [
       'Deschideți linkul primit de la grădiniță. Sus, la „🔔 Notificări”, vedeți ce e nou: copilul a ajuns, a plecat (la ce oră și cu cine), raportul de seară e gata, un anunț nou, un răspuns la cererea dumneavoastră, suma de plată a lunii și plata primită. Clopoțelul din bara de sus arată câte sunt necitite.',
       'Atingeți o notificare ca să ajungeți la cardul ei de pe pagină (de exemplu la „💰 Cât aveți de plată”).',
       'După ce le-ați văzut, apăsați **✓ Marchează citite**.',
       'Ca să alegeți ce primiți, deschideți **⚙️ Ce notificări primiți**, debifați ce nu vă interesează și apăsați **💾 Salvează alegerile**.',
       'Ca să le primiți și pe telefon, apăsați **🔔 Primiți notificări pe telefon** și permiteți notificările când vă întreabă browserul. Pe fiecare telefon al familiei deschideți linkul și apăsați butonul.',
+      'Fără notificări pe telefon? Deschideți **✉️ Pe email**, scrieți adresa și apăsați **✉️ Trimite emailul de confirmare**. În emailul primit apăsați „Confirm adresa”, apoi pe pagina care se deschide butonul **✓ Confirm adresa**. De atunci, seara (după ora 19) primiți un singur email pe zi, cu ce nu ați citit încă pe pagină.',
     ],
     note: [
+      '✉️ Pe email: implicit vine doar dacă nu aveți niciun telefon abonat; la **✉️ Pe email** puteți alege „Mereu” sau „Deloc” și apăsați **💾 Salvează**, ori **🗑️ Scoate adresa**. În fiecare email e linkul „Nu mai primesc emailuri”. Emailul are doar prenumele copilului și vestea; codurile de predare nu vin niciodată pe email. Ce ați debifat la „Ce notificări primiți” nu vine nici pe email. Butonul apare doar dacă platforma are pornite emailurile; pe paginile demo nu pleacă nimic.',
       'Pe un telefon le opriți cu **🔕 Opriți pe acest telefon**. Lista de pe pagină rămâne.',
       'Butonul pentru telefon apare doar dacă platforma are pornite notificările pe telefon. Pe iPhone, ele merg după ce adăugați pagina pe ecranul principal (Partajare → „Adaugă pe ecranul principal”) și o deschideți de acolo.',
       '„A ajuns” vine o singură dată pe zi. Vin doar vești despre copilul dumneavoastră, fără reclame. Pe telefon vin cel mult 20 pe zi; restul rămân pe pagină.',

@@ -76,6 +76,11 @@ router.post('/p/:cod/acorduri/:id', (req, res) => {
   log(null, c.org_id, `acord ${req.body?.raspuns === 'da' ? 'dat' : 'refuzat'} de familie (${CE})`, { copil: c.id, acord: Number(req.params.id) });
   res.status(201).json({ acorduri });
 });
+// ⏰ ora obișnuită de sosire, scrisă de familie (o vede și personalul, la „🚪 Sosire și plecare”)
+router.put('/p/:cod/ora-sosire', (req, res) => {
+  const c = copilParinte(req);
+  res.json({ ora_sosire: A.salveazaOraSosire(c, (req.body || {}).ora) });
+});
 router.post('/p/:cod/cereri', (req, res) => res.status(201).json({ cerere: G.cerereNoua(copilParinte(req), req.body || {}) }));
 // 🔔 notificările familiei: lista, „marchează citite”, ce vrea să primească și telefoanele (doar cu cheile VAPID în variabile)
 const notificari = (c) => NF.pentruPagina(NF.pentruCopil(c.id), tip);
@@ -100,6 +105,23 @@ router.post('/p/:cod/notificari/telefon/stare', (req, res) => res.json({ abonat:
 router.post('/p/:cod/notificari/telefon/opreste', (req, res) => {
   const c = copilParinte(req);
   NF.dezaboneaza(NF.pentruCopil(c.id), (req.body || {}).endpoint);
+  res.json({ notificari: notificari(c) });
+});
+// ✉️ pe email: adresa (cu emailul de confirmare), cum o primește (auto / mereu / deloc) și scoaterea adresei
+router.post('/p/:cod/notificari/email', async (req, res) => {
+  const c = copilParinte(req);
+  const r = await NF.emailCere(NF.pentruCopil(c.id), req.body || {});
+  if (!r.ok) throw new HttpError(400, r.motiv);
+  res.status(201).json({ notificari: notificari(c), deja: !!r.deja });
+});
+router.put('/p/:cod/notificari/email', (req, res) => {
+  const c = copilParinte(req);
+  if (!NF.emailMod(NF.pentruCopil(c.id), (req.body || {}).mod)) throw new HttpError(400, 'Scrieți întâi adresa de email.');
+  res.json({ notificari: notificari(c) });
+});
+router.delete('/p/:cod/notificari/email', (req, res) => {
+  const c = copilParinte(req);
+  NF.emailScoate(NF.pentruCopil(c.id));
   res.json({ notificari: notificari(c) });
 });
 if (AS) {
@@ -210,6 +232,7 @@ router.get('/:orgId', (req, res) => {
     // sosirile notate (after-school, „🚪 Sosiri”) trec copiii prezenți: ziua contează ca notată (testarea v139)
     notata_azi: !!one('SELECT 1 AS x FROM gr_zi_notata WHERE grupa_id = ? AND zi = ?', x.id, zi) || !!one('SELECT 1 AS x FROM gr_prezenta p JOIN gr_copii c ON c.id = p.copil_id WHERE c.grupa_id = ? AND c.activ = 1 AND p.zi = ?', x.id, zi),
     prezenti_azi: one('SELECT COUNT(*) AS n FROM gr_prezenta p JOIN gr_copii c ON c.id = p.copil_id WHERE c.grupa_id = ? AND c.activ = 1 AND p.zi = ? AND p.prezent = 1', x.id, zi).n,
+    nu_au_ajuns: A.nuAuAjuns(G.copiiGrupei(x.id)).size, // ⏰ cu ora obișnuită trecută de 15 minute și nenotați
   }));
   res.json({
     gradinita: { id: g.id, name: g.name, city: g.city, demo: !!g.demo, role: g.role, eticheta: ET[g.role] || g.role, tip, privat: !AS && !!g.privat, scoala: AS ? null : ST.scoalaDe(g.id), prin_scoala: g.prin_scoala || null }, clase: AS ? G.CLASE : undefined,
@@ -352,6 +375,10 @@ router.put('/:orgId/grupe/:gid/copii/:cid', (req, res) => {
     doarAdmin(g);
     run('UPDATE gr_copii SET clasa = ?, scoala = ? WHERE id = ?', 'clasa' in b ? G.clasaValida(b.clasa) : c.clasa, 'scoala' in b ? G.nume1(b.scoala, 80) : c.scoala, c.id);
   }
+  if ('ora_sosire' in b) { // ⏰ ora obișnuită de sosire: administratorul, recepția și animatorii (educatoarele) grupei
+    A.poateNota(g);
+    A.salveazaOraSosire(c, b.ora_sosire, req.user);
+  }
   if (['prenume', 'nume', 'varsta', 'grupa_id'].some((k) => k in b)) {
     doarAdmin(g);
     const prenume = 'prenume' in b ? G.nume1(b.prenume, 40) : c.prenume;
@@ -360,7 +387,8 @@ router.put('/:orgId/grupe/:gid/copii/:cid', (req, res) => {
     if ('grupa_id' in b) grupaId = G.grupa(req.user, g, b.grupa_id).id; // mutat în altă grupă
     run('UPDATE gr_copii SET prenume = ?, nume = ?, varsta = ?, grupa_id = ? WHERE id = ?', prenume, 'nume' in b ? G.nume1(b.nume, 40) : c.nume, 'varsta' in b ? G.varstaValida(b.varsta) : c.varsta, grupaId, c.id);
   }
-  res.json({ copil: G.copilOut(one('SELECT * FROM gr_copii WHERE id = ?', c.id), G.veziAlergii(req.user, g, gr), tip) });
+  const nou = one('SELECT * FROM gr_copii WHERE id = ?', c.id);
+  res.json({ copil: { ...G.copilOut(nou, G.veziAlergii(req.user, g, gr), tip), ora_sosire: nou.ora_sosire || null } });
 });
 /** Scos din grupă (a plecat din grădiniță): datele lui se șterg, linkul părintelui nu mai merge. */
 router.delete('/:orgId/grupe/:gid/copii/:cid', (req, res) => {
@@ -412,6 +440,8 @@ router.get('/:orgId/grupe/:gid/prezenta-luna', (req, res) => {
 });
 
 // ---------------------------------------------------------------- 🚪 sosirea, plecarea și cine îl ia (grădinița și after-school-ul)
+// ⏰ copiii care nu au ajuns încă (prima pagină se reîmprospătează singură, din câteva în câteva minute)
+router.get('/:orgId/nu-au-ajuns', (req, res) => res.json(A.nuAuAjunsCentru(req.user, req.gradinita)));
 router.get('/:orgId/grupe/:gid/preluare', (req, res) => {
   const gr = G.grupa(req.user, req.gradinita, req.params.gid);
   const z = A.ziua(gr, G.eData(req.query.zi) ? req.query.zi : G.azi());

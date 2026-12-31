@@ -277,6 +277,7 @@ function createApp() {
       if (!areCheie(vociR2.chei, k)) return next();
       res.set('Cache-Control', 'public, max-age=86400').redirect(302, vociR2.url + req.path);
     });
+  app.use(require('./routes/email-familie')); // ✉️ linkurile din emailurile familiilor: confirmă adresa / nu mai primesc
   // paginile fără cont: tema elevului și pagina părinților
   app.get(/^\/verifica\/[A-Za-z0-9-]{4,20}\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'verifica.html')));
   app.get(/^\/tema(\/[A-Za-z0-9-]{0,12})?\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'tema.html')));
@@ -344,6 +345,8 @@ if (require.main === module) {
   require('./copii-siguranta').porneste(); // o copie de siguranță a bazei de date în fiecare zi
   const N = require('./notificari');
   setInterval(() => N.rezumatSeara().catch((e) => console.error('Rezumat seara:', e.message)), 10 * 60e3).unref();
+  // ✉️ familiile fără aplicație (pagina copilului): rezumatul zilei pe email, seara, cel mult unul pe zi
+  setInterval(() => require('./notificari-familii').rezumatEmail().catch((e) => console.error('Rezumat email familii:', e.message)), 10 * 60e3).unref();
   // duminică seara: raportul săptămânii pentru părinți (în aplicație, pe email și pe telefon)
   setInterval(() => N.raportSaptamanal().catch((e) => console.error('Raport săptămânal:', e.message)), 10 * 60e3).unref();
   // ⭐ Premium (gratuit sau plătit): mesajele „mai aveți 3 / 2 / 1 zile” (câte o dată fiecare)

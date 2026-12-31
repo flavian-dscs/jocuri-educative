@@ -349,10 +349,12 @@ function acasa() {
         g.educatoare.length ? h('span', { class: 'g-mic' }, g.educatoare.map((e) => e.name).join(', ')) : h('span', { class: 'g-mic' }, t('Fără educatoare')),
         (g.ajutor || []).length ? h('span', { class: 'g-mic' }, g.ajutor.map((a) => `${a.nume} (${t(ROLURI_AJUTOR[a.rol] || '').toLowerCase()})`).join(', ')) : null,
         h('span', { class: g.notata_azi ? 'g-eticheta verde' : 'g-eticheta galben' }, g.notata_azi ? `✓ Prezența de azi: ${g.prezenti_azi} prezenți` : '📋 Prezența de azi nu e notată'),
-        g.cereri_noi ? h('span', { class: 'g-eticheta rosu' }, `✉️ ${g.cereri_noi} ${g.cereri_noi === 1 ? 'cerere nouă' : 'cereri noi'}`) : null)))
+        g.cereri_noi ? h('span', { class: 'g-eticheta rosu' }, `✉️ ${g.cereri_noi} ${g.cereri_noi === 1 ? 'cerere nouă' : 'cereri noi'}`) : null,
+        g.nu_au_ajuns ? h('span', { class: 'g-eticheta rosu' }, `⏰ ${g.nu_au_ajuns} ${g.nu_au_ajuns === 1 ? 'nu a ajuns încă' : 'nu au ajuns încă'}`) : null)))
       : info.gradinita.role === 'contabilitate'
         ? card('📅 Prezența pe lună, pentru hrană', h('p', { class: 'g-mic' }, 'Alegeți grupa: vedeți tabelul de lucru al lunii, de tipărit sau pentru Excel.'), h('div', { class: 'g-scurtaturi' }, ...(info.toate_grupele || []).map((x) => link(x.nume, `${B}/luna/${x.id}`))))
         : card('🧩 Nicio grupă încă', h('p', {}, roleAdmin() ? t('Începeți cu grupele: apăsați „🧩 Grupele și educatoarele”, faceți grupele și alegeți educatoarele. Apoi adăugați copiii, cu mâna sau din Excel.') : t('Directorul nu v-a trecut încă la o grupă. Când o face, grupa apare aici.'))),
+    grupe.length ? nuAuAjuns() : null,
     info.inscrieri?.noi ? h('p', { class: 'g-nota' }, `📝 ${info.inscrieri.noi === 1 ? 'O cerere nouă' : `${info.inscrieri.noi} cereri noi`} de înscriere. `, link('Deschide „📝 Înscrieri”', `${B}/inscrieri`, '')) : null,
     stare.info.poate.anunt_toata ? anuntToata() : null,
     AS && stare.info.poate.personal ? familiiAcasa() : null,
@@ -360,6 +362,26 @@ function acasa() {
     !AS && stare.info.poate.personal && !info.gradinita.prin_scoala ? tipGradinita() : null,
     stare.eu.user.is_superadmin ? cardDemo() : null,
   );
+}
+
+/**
+ * ⏰ „Nu au ajuns încă”: copiii cu ora obișnuită de sosire trecută de 15 minute, nenotați azi și fără absență anunțată.
+ * Cardul se reîmprospătează singur la 3 minute cât e pe pagină (fără să redeseneze restul paginii). Nu pleacă nimic la familie.
+ */
+function nuAuAjuns() {
+  const loc = h('section', { class: 'g-card g-alerta-card', hidden: true, 'aria-live': 'polite' });
+  const arata = (x) => {
+    if (!x?.grupe?.length) { loc.hidden = true; return loc.replaceChildren(); }
+    loc.hidden = false;
+    pune(loc, h('h2', {}, '⏰ Nu au ajuns încă'),
+      ...x.grupe.map((gr) => h('div', {}, h('p', {}, h('b', {}, `${gr.grupa}: `), gr.copii.map((c) => `${numeCopil(c)} (de obicei la ${c.ora}, de ${c.minute} min)`).join(', ')),
+        link('🚪 Deschide sosirile', `${B}/grupa/${gr.grupa_id}/sosire`, 'g-btn alb mic'))),
+      h('p', { class: 'g-mic' }, t(`Familia nu a anunțat absența. Sunați-o dacă nu știți unde e copilul (telefoanele sunt la 👥, pe fila „🚪 Sosire și plecare”). Familiei nu i se trimite nimic singur. Actualizat la ${x.ora}.`)));
+  };
+  const ia = () => api.get(`${B}/${stare.org.id}/nu-au-ajuns`).then(arata).catch(() => {});
+  ia();
+  const t3 = setInterval(() => { if (!loc.isConnected) return clearInterval(t3); ia(); }, 180e3);
+  return loc;
 }
 
 /** 🚀 Trusa de pornire pe prima pagină (directorul): mare cât mai sunt pași, apoi doar un link. */
@@ -652,6 +674,16 @@ async function filaSosire(loc, g, _d, zi = stare.info.zi) {
       }));
     setTimeout(() => (azi ? cod : cine).focus(), 50);
   }
+  // ⏰ ora obișnuită de sosire: dacă azi copilul nu e notat la 15 minute după ea, apare „⏰ Nu a ajuns încă”
+  function oraObisnuita(c) {
+    const ora = h('input', { type: 'time', value: c.ora_sosire || (AS ? '13:00' : '08:00'), 'aria-label': 'Ora obișnuită de sosire' });
+    const err = h('div');
+    const salveaza = async (v) => { try { await api.put(`${B}/${stare.org.id}/grupe/${g.id}/copii/${c.id}`, { ora_sosire: v }); dl.close(); reia(); } catch (ex) { err.replaceChildren(eroare(ex.message)); } };
+    const dl = dialog(`🕗 Ora obișnuită de sosire: ${c.prenume}`,
+      h('p', { class: 'g-mic' }, t('Dacă într-o zi de lucru copilul nu e notat (sosit, prezent sau absent) la 15 minute după ora lui și familia nu a anunțat absența, pe prima pagină și aici apare „⏰ Nu a ajuns încă”. Familiei nu i se trimite nimic: dumneavoastră hotărâți dacă o sunați. Ora o poate scrie și familia, pe pagina ei.')),
+      h('label', { class: 'g-form' }, 'Ora', ora), err,
+      h('div', { class: 'g-rand' }, btn('💾 Salvează ora', () => salveaza(ora.value)), c.ora_sosire ? btn('Fără oră', () => salveaza(''), 'alb') : null));
+  }
   function lista(c) {
     const loc2 = h('div');
     const err = h('div');
@@ -699,13 +731,16 @@ async function filaSosire(loc, g, _d, zi = stare.info.zi) {
       c.plecat_la && c.cod === 'gresit' ? h('span', { class: 'g-eticheta rosu' }, '🔐 codul nu s-a potrivit') : null,
       c.anuntat.length && !c.plecat_la ? h('span', { class: 'g-eticheta', title: c.anuntat.join(' · ') }, `🚸 ${c.anuntat[0].slice(0, 60)}`) : null,
       c.tura && !c.sosit_la ? h('span', { class: `g-eticheta ${c.tura.stare === 'luat' ? 'verde' : 'rosu'}` }, c.tura.stare === 'luat' ? `🚶 Luat de la școală la ${c.tura.la}` : '🚶 Nu era la școală') : null,
+      c.nu_a_ajuns ? h('span', { class: 'g-eticheta rosu' }, `⏰ Nu a ajuns încă (de obicei la ${c.nu_a_ajuns.ora})`) : null,
       h('div', { class: 'g-rand' },
         poate && !c.sosit_la ? btn('✓ A sosit', (e) => (azi ? trimite(c, { ce: 'sosire' }, e.target) : oraDialog(`✓ A sosit ${c.prenume}`, 'sosire', c)), 'mic') : null,
         poate && c.sosit_la && !c.plecat_la ? btn('🚪 Pleacă', () => pleaca(c), 'mic') : null,
         poate && c.sosit_la && !c.plecat_la ? btn('↩︎', () => confirm('Anulați sosirea?') && trimite(c, { ce: 'anuleaza_sosirea' }), 'alb mic') : null,
         poate && c.plecat_la ? btn('↩︎ Anulează plecarea', () => confirm('Anulați plecarea?') && trimite(c, { ce: 'anuleaza_plecarea' }), 'alb mic') : null,
+        poate ? btn(`🕗 ${c.ora_sosire || 'Ora'}`, () => oraObisnuita(c), 'alb mic g-ora-sosire') : null,
         btn(`👥 ${c.persoane.length}`, () => lista(c), 'alb mic')))))));
   for (const b of loc.querySelectorAll('.g-preluare .g-rand button:last-child')) b.setAttribute('aria-label', 'Cine poate veni după copil');
+  for (const b of loc.querySelectorAll('.g-ora-sosire')) b.setAttribute('aria-label', 'Ora obișnuită de sosire');
 }
 
 // 📚 temele pe copil (after-school): la fiecare copil, materia, cum a rămas tema și cât ajutor i-a trebuit

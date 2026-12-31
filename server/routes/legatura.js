@@ -284,6 +284,23 @@ pub.post('/parinte/:token/notificari/telefon/opreste', (req, res) => {
   NFp().dezaboneaza(f, req.body?.endpoint);
   res.json({ notificari: NFp().pentruPagina(f) });
 });
+// ✉️ pe email (rezumatul zilei, seara)
+pub.post('/parinte/:token/notificari/email', async (req, res) => {
+  const f = elevLink(req);
+  const r = await NFp().emailCere(f, req.body || {});
+  if (!r.ok) throw new HttpError(400, r.motiv);
+  res.status(201).json({ notificari: NFp().pentruPagina(f), deja: !!r.deja });
+});
+pub.put('/parinte/:token/notificari/email', (req, res) => {
+  const f = elevLink(req);
+  if (!NFp().emailMod(f, req.body?.mod)) throw new HttpError(400, 'Scrieți întâi adresa de email.');
+  res.json({ notificari: NFp().pentruPagina(f) });
+});
+pub.delete('/parinte/:token/notificari/email', (req, res) => {
+  const f = elevLink(req);
+  NFp().emailScoate(f);
+  res.json({ notificari: NFp().pentruPagina(f) });
+});
 
 /** Familia a deschis mesajele și cererile: mesajele școlii și răspunsurile la cereri devin văzute. */
 pub.post('/parinte/:token/scoala/vazut', (req, res) => {

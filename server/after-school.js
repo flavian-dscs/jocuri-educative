@@ -75,6 +75,13 @@ for (const [t, c] of [['as_persoane', 'cod'], ['as_preluare', 'cod']]) {
   if (!db.prepare(`PRAGMA table_info(${t})`).all().some((x) => x.name === c)) db.exec(`ALTER TABLE ${t} ADD COLUMN ${c} TEXT`); // as_preluare.cod: 'ok' sau 'gresit', nu codul
 }
 
+// ⏰ ora obișnuită de sosire (opțională, pe copil): o trec personalul sau familia. Dacă într-o zi de lucru copilul nu e notat
+// (nici sosit, nici prezent, nici absent, fără absență anunțată) la 15 minute după ora lui, personalul vede în portal
+// „⏰ nu a ajuns încă”. Decizia (val2e, 31.12.2026): întâi doar personalul, nu familia, automat; omul de la centru hotărăște
+// dacă sună familia. La after-school, copiii luați de la școală cu tura (ora turei din ziua aceea) au deja „⏰ întârzie” acolo.
+if (!db.prepare('PRAGMA table_info(gr_copii)').all().some((c) => c.name === 'ora_sosire')) db.exec('ALTER TABLE gr_copii ADD COLUMN ora_sosire TEXT');
+const MINUTE_INTARZIERE = 15;
+
 const MAX_PERSOANE = 8;
 const RELATII = ['mama', 'tata', 'bunica', 'bunicul', 'mătușa', 'unchiul', 'fratele', 'sora', 'bona', 'altcineva'];
 const NF = () => require('./notificari-familii'); // 🔔 notificările familiei (pagina părinților)
@@ -203,15 +210,65 @@ function eAutorizat(copilId, zi, nume) {
   return anuntatAzi(copilId, zi).some((t) => { const a = normal(t); return cuvinte.length >= 2 && cuvinte.every((w) => a.split(' ').includes(w)); });
 }
 
+const minute = (o) => Number(o.slice(0, 2)) * 60 + Number(o.slice(3, 5));
+/** Ora obișnuită de sosire: „HH:MM” sau gol (fără oră). */
+function oraSosireValida(v) {
+  const o = String(v ?? '').trim();
+  if (!o) return null;
+  if (!eOra(o)) throw new HttpError(400, 'Scrieți ora ca 08:00.');
+  return o;
+}
+function salveazaOraSosire(copil, v, user = null) {
+  const o = oraSosireValida(v);
+  run('UPDATE gr_copii SET ora_sosire = ? WHERE id = ?', o, copil.id);
+  log(user?.id ?? null, copil.org_id, user ? 'ora obișnuită de sosire schimbată' : 'ora obișnuită de sosire schimbată de familie', { copil: copil.id });
+  return o;
+}
+/**
+ * ⏰ Copiii care nu au ajuns încă: id → { ora, minute } (cât au trecut de la ora lor). Doar azi, luni–vineri, fără zilele libere
+ * ale centrului; doar copiii cu ora trecută de cel puțin 15 minute, fără sosire, fără prezență sau absență notată azi, fără absență
+ * sau învoire anunțată de familie pentru azi și (la after-school) fără tură de preluare de la școală în ziua aceea.
+ */
+function nuAuAjuns(copii, zi = G.azi(), acum = ora()) {
+  const rez = new Map();
+  const cu = copii.filter((c) => c.ora_sosire && eOra(c.ora_sosire) && minute(acum) - minute(c.ora_sosire) >= MINUTE_INTARZIERE);
+  if (!cu.length || zi !== G.azi()) return rez;
+  const zs = new Date(`${zi}T12:00:00Z`).getUTCDay();
+  if (zs === 0 || zs === 6) return rez;
+  try { if (one('SELECT 1 AS x FROM gr_zile_libere WHERE org_id = ? AND zi = ?', cu[0].org_id, zi)) return rez; } catch { /* fără tabela zilelor libere */ }
+  const ids = cu.map((c) => c.id);
+  const q = ids.map(() => '?').join(',');
+  const notati = new Set([
+    ...all(`SELECT copil_id FROM as_preluare WHERE zi = ? AND sosit_la IS NOT NULL AND copil_id IN (${q})`, zi, ...ids),
+    ...all(`SELECT copil_id FROM gr_prezenta WHERE zi = ? AND copil_id IN (${q})`, zi, ...ids),
+    ...all(`SELECT copil_id FROM gr_cereri WHERE tip IN ('absenta','invoire') AND stare != 'respinsa' AND de <= ? AND pana >= ? AND copil_id IN (${q})`, zi, zi, ...ids),
+  ].map((r) => r.copil_id));
+  let tura = new Set();
+  try { tura = new Set(all(`SELECT copil_id FROM as_orar WHERE z${zs} IS NOT NULL AND copil_id IN (${q})`, ...ids).map((r) => r.copil_id)); } catch { /* tabela turei e doar la after-school */ }
+  for (const c of cu) if (!notati.has(c.id) && !tura.has(c.id)) rez.set(c.id, { ora: c.ora_sosire, minute: minute(acum) - minute(c.ora_sosire) });
+  return rez;
+}
+/** ⏰ Pe prima pagină a portalului: pe fiecare grupă văzută, copiii care nu au ajuns încă (prenumele, numele, ora lor). */
+function nuAuAjunsCentru(user, g) {
+  const rez = [];
+  for (const gr of G.grupeleVazute(user, g)) {
+    const copii = G.copiiGrupei(gr.id);
+    const m = nuAuAjuns(copii);
+    if (m.size) rez.push({ grupa_id: gr.id, grupa: gr.nume, copii: copii.filter((c) => m.has(c.id)).map((c) => ({ id: c.id, prenume: c.prenume, nume: c.nume, ...m.get(c.id) })) });
+  }
+  return { ora: ora(), minute: MINUTE_INTARZIERE, grupe: rez };
+}
+
 function ziua(gr, zi) {
   const copii = G.copiiGrupei(gr.id);
+  const lipsesc = nuAuAjuns(copii, zi);
   const p = new Map(all('SELECT * FROM as_preluare WHERE zi = ? AND copil_id IN (SELECT id FROM gr_copii WHERE grupa_id = ?)', zi, gr.id).map((r) => [r.copil_id, r]));
   return {
     zi, azi: G.azi(), ora: ora(), relatii: RELATII,
     copii: copii.map((c) => {
       const r = p.get(c.id);
       return {
-        id: c.id, prenume: c.prenume, nume: c.nume,
+        id: c.id, prenume: c.prenume, nume: c.nume, ora_sosire: c.ora_sosire || null, nu_a_ajuns: lipsesc.get(c.id) || null,
         sosit_la: r?.sosit_la || null, plecat_la: r?.plecat_la || null, luat_de: r?.luat_de || '',
         autorizat: r?.autorizat == null ? null : !!r.autorizat, cod: r?.cod || null,
         persoane: persoaneOut(c.id, true), anuntat: anuntatAzi(c.id, zi), coduri_zi: coduriZi(c.id, zi),
@@ -272,7 +329,7 @@ function pentruParinte(c, cuTeme = true) {
   if (cuTeme) asiguraCoduri(c.id);
   // absent azi (notat de educatoare/animator): părintele nu mai vede „nu a ajuns încă” (testarea v139)
   const absent = !r && !!one('SELECT 1 AS x FROM gr_prezenta WHERE copil_id = ? AND zi = ? AND prezent = 0', c.id, zi);
-  return { azi: r ? { sosit_la: r.sosit_la, plecat_la: r.plecat_la, luat_de: r.plecat_la ? r.luat_de : '' } : null, absent_azi: absent, persoane: persoaneOut(c.id, false, cuTeme), coduri_zi: cuTeme ? coduriZi(c.id, zi, true) : [], relatii: RELATII, max: MAX_PERSOANE, teme: cuTeme ? temeCopil(c, zi) : [] };
+  return { azi: r ? { sosit_la: r.sosit_la, plecat_la: r.plecat_la, luat_de: r.plecat_la ? r.luat_de : '' } : null, absent_azi: absent, ora_sosire: one('SELECT ora_sosire FROM gr_copii WHERE id = ?', c.id)?.ora_sosire || null, persoane: persoaneOut(c.id, false, cuTeme), coduri_zi: cuTeme ? coduriZi(c.id, zi, true) : [], relatii: RELATII, max: MAX_PERSOANE, teme: cuTeme ? temeCopil(c, zi) : [] };
 }
 
 // ---------------------------------------------------------------- AS3. temele pe copil
@@ -327,4 +384,4 @@ function salveazaTema(user, gr, copil, b) {
   return { zi, copil: copil.id, teme: temeCopil(copil, zi) };
 }
 
-module.exports = { codNou, asiguraCoduri, codNouPersoana, codZiNou, stergeCodZi, verificaCod, MAX_GRESITE, STARI_TEMA, AJUTOR, MATERII, materiiPentru, numeMaterie, teme, temeCopil, salveazaTema, RELATII, MAX_PERSOANE, poateNota, persoaneOut, adaugaPersoana, stergePersoana, adaugaDeFamilie, stergeDeFamilie, eAutorizat, ziua, noteaza, pentruParinte, ora };
+module.exports = { MINUTE_INTARZIERE, oraSosireValida, salveazaOraSosire, nuAuAjuns, nuAuAjunsCentru, codNou, asiguraCoduri, codNouPersoana, codZiNou, stergeCodZi, verificaCod, MAX_GRESITE, STARI_TEMA, AJUTOR, MATERII, materiiPentru, numeMaterie, teme, temeCopil, salveazaTema, RELATII, MAX_PERSOANE, poateNota, persoaneOut, adaugaPersoana, stergePersoana, adaugaDeFamilie, stergeDeFamilie, eAutorizat, ziua, noteaza, pentruParinte, ora };
