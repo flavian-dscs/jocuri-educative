@@ -319,8 +319,13 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   - De verificat de o educatoare: poveștile de ordonat unde ordinea poate fi discutată (ex. „Cum ne pregătim de somn?”, „Cum trecem prin casă dimineața?”),
     sortările cu răspunsuri la limită (reciclarea, „unde locuiește fiecare”), zilele săptămânii cu 1️⃣ 2️⃣ 3️⃣ (ușor de
     ghicit după cifre: e un exercițiu de cifre, nu de memorie).
-  - [ ] Idei pentru mai târziu: un set de memorie „imagine + umbră” sau „mamă + pui”; o rundă „Ordonează” cu 5 cartonașe
+  - [x] Idei pentru mai târziu: un set de memorie „imagine + umbră” sau „mamă + pui”; o rundă „Ordonează” cu 5 cartonașe
     pentru grupa mare spre sfârșitul anului; harta tipărită (A3) pentru clasă.
+    ✅ harta A3 (val2f, după v148): **🖨️ Harta pe A3** în „🗓️ Anul grupei” (și **🖨️ Pe A3** sus, pe 🗺️ Harta anului) deschide
+    afișul de 400 × 277 mm (`public/js/centru/harta-a3.mjs`, încărcat la nevoie; `@page a3 { size: A3 landscape }` în centru.css):
+    cele 36 de săptămâni pe drumul șerpuit (9 × 4), imaginea, titlul și tema anuală în culoarea ei, ✓ la cele terminate,
+    mascota pe săptămâna de acum, legenda temelor și îndemnul „colorăm cercul sau lipim un abțibild”. Fără date calendaristice
+    (vacanța intersemestrială e mobilă pe județe). Test: `test/harta-a3.test.js`; PDF-ul de probă iese pe o singură pagină A3.
     ✅ memoria și „Ordonează cu 5” (val1b, după v148); rămâne doar harta A3. Memoria are „🌑 Imagine + umbră” (umbra e aceeași imagine, neagră) și „🐣 Mamă + pui”
     (11 perechi de la fermă și din pădure, puiul desenat mai mic unde nu are desen al lui); „🧩 Ordonează cu 5” la grupa mare: 10
     întâmplări noi în 5 pași, toate cu desene (de văzut de o educatoare, ca restul conținutului).
@@ -505,6 +510,16 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
   construcțiile se păstrează ca date (nu poze), **cele mai noi 30 pe copil** (cea mai veche iese singură, fără să-l întrebăm
   pe copil), iar la sfârșitul minutelor construcția începută se păstrează singură (ca la 🎨). Arcul nu are încă nume rostit
   (de pus „arcul” pe lista de voce). Rămâne: varianta 3D (#25), animalul din album care se mută în casă (după J1).
+  ✅ (val2f, după v148) **🧊 Construiesc în 3D** (al cincilea buton din 🧱 Construim): atelierul 3D din 🔧 Piese de construit
+  (`piese/atelier.mjs`, opțiunea nouă `simplu`), încărcat doar la atingere: placă de 8 butoni (3–4 ani) / 10 (5–6 ani), 2–3 piese
+  mari desenate (fără „2×4”), 6 culori mari, fără niciun text (doar ✋ / 👆), 🧹 cu a doua atingere; se păstrează în galerie ca
+  `{ v: 3, piese }` (cel mult 120 de piese, miniatura desenată cu `piese/desen.mjs`). **🐾 Cine locuiește aici?**: după ce
+  copilul păstrează o casă (2D: acoperiș/triunghi cu vârful în sus peste alte piese; 3D: ≥3 piese, pereți pe două rânduri),
+  alege un abțibild din 📒 Album (animale, păsări, gâze, rața/broasca/lebăda; nu iazul, barca, cuibul, peștele) și animalul stă
+  sub acoperiș / în fața casei, păstrat în construcție (`animal`), verificat pe server (doar din albumul copilului; PUT
+  `/copii/:id/mici/constructii/:cid/locatar`). Test: `test/mici-atelier.test.js`. Hotărâri ale mele: #25 din analiză
+  („Plimbarea prin Poieniță 3D”: lumea 3D în care copilul găsește animalele și deschide căsuța) rămâne separat, la P3; aici
+  e construcția în 3D. Butonul 🐾 apare doar dacă albumul are măcar un animal (nu oferim animale pe care nu le-a găsit).
 - [x] **J6 🌉 „Azi la grădiniță”** (v138, nepublicat; #10): părintele leagă copilul mic de grupa de la grădiniță (linkul
   paginii copilului + acordul bifat), ecranul copilului arată tema de azi a grupei, jocul zilei din „Ideea zilei” și 1–2 jocuri
   pe aceeași temă; pagina părinților de la grădiniță are invitația. Hotărâri ale mele, de confirmat cu Flavian: am refolosit
@@ -1025,6 +1040,28 @@ Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.
   nu sunt prea multe pentru grupa mică.
 - [ ] Sunetele: fișierele din `public/audio/sunete/animale` au aceeași mărime (36.621 de octeți) și aceeași durată; de ascultat o dată
   că fiecare (mai ales `cuc.mp3` și `ceas.mp3`) sună ce scrie pe el. Jocul le folosește doar pe cele 22 din `SUNETE`.
+  🔎 **Verificat tehnic (val2f, 31.12)** cu ffprobe/ffmpeg (`volumedetect`, `silencedetect` la −45 dB, amprentă SHA-1/MD5,
+  plus o analiză a notelor: câte atacuri are sunetul, cât de „tonal” e, ce înălțime are). **Mărimea egală e normală**: toate 6 sunt
+  exportate la fel (MP3 96 kb/s constant, 48 kHz, mono, exact 3,02 s), deci au același număr de cadre. Niciunul nu e mut, tăiat
+  sau copia altuia; toate 22 din `SUNETE` există și au conținut diferit (testul nou din `test/joc-grupa-v3.test.js` verifică
+  amprentele); în cod niciun fișier nu e pus la două nume diferite.
+
+  | Fișier | Durată | Vârf / medie | Ce arată semnalul | Se potrivește? |
+  |---|---|---|---|---|
+  | animale/caine.mp3 | 3,02 s | −1,8 / −18,8 dB | 7 lătrături scurte, ~670 Hz, pauze de 0,5–0,6 s | da |
+  | animale/ceas.mp3 | 3,02 s | 0,0 / −25,0 dB | 12 clicuri egale, la ~0,24 s, fără notă (zgomot scurt) = tic-tac | da |
+  | animale/cuc.mp3 | 3,02 s | −5,2 / −18,0 dB | perechi de note: una sus (~720 Hz), apoi una mai jos (~640 Hz) = „cu-cu” | da (puțin mai sus decât un cuc adevărat, ca un ceas cu cuc) |
+  | animale/pisica.mp3 | 3,02 s | −5,6 / −21,0 dB | 3 sunete lungi, ~550 Hz, care urcă și coboară = mieunat | da |
+  | animale/rata.mp3 | 3,02 s | −2,6 / −20,5 dB | 5 sunete scurte, nazale (~170 Hz cu armonice) = mac-mac | da |
+  | animale/vaca.mp3 | 3,02 s | −8,3 / −18,4 dB | un singur sunet lung, grav (~147 Hz) = muu | da |
+  | instrumente/pian, toba, vioara | 3,63 s | 0 … −8,4 dB | note clare / bătăi egale / arcuș | da (`pian-dreapta`, `toba-stanga` sunt aceleași note în stereo, pentru jocul cu urechile) |
+  | jucarii/clopotel, xilofon; natura/ploaie, tunet, vant | 3,62 s | −0,4 … −5,9 dB | clinchet / note / foșnet fără notă / bubuit grav / suflu | da |
+  | muzeu/animale/lupul.mp3 | 4,05 s | **−21,5** / −31,0 dB | urlet lung | da, dar **încet**: cu ~20 dB sub celelalte |
+  | muzeu/animale/albina-melifera.mp3 | 3,03 s | −16,2 / **−39,9** dB | bâzâit continuu | da, dar **încet** |
+
+  Ce rămâne: urechea unui om (o dată, ~2 minute) pentru că analiza arată forma sunetului, nu „ce animal” e; și o hotărâre
+  pentru Flavian: lupul și albina sunt mult mai încete decât celelalte la „🔊 Al cui e sunetul?” pe videoproiector (se pot
+  ridica la −3 dB cu ffmpeg `loudnorm`/`volume`, fără sunet nou; nu am schimbat fișierele).
 - [x] **Hotărât de Flavian (29.12.2026)**: butoanele de mișcare și fără programul pe an: **„Da”**. Făcut: pe pagina grupei,
   banda **🤸 Pauză de mișcare** (🐸 Mișcă-te ca…, 🗿 Statuile) apare imediat, la orice grupă, și e înlocuită de „Azi la grupă”
   când se încarcă programul (care are aceleași butoane); dacă programul nu se încarcă, banda rămâne. La after-school, aceleași două

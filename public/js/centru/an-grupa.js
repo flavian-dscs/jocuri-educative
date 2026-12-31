@@ -91,7 +91,8 @@ export async function filaAn(loc, g, _d, r = null, u = null) {
         h('div', { class: 'g-rand' }, link('📖 Deschide programul săptămânii', `${B}/saptamani/${curenta.saptamana.id}?grupa=${g.id}`, 'g-btn'),
           btn('🖥️ Arată copiilor azi', () => arataCopiilor(curenta.saptamana.id), 'alb'),
           btn('🎲 Jocul grupei', () => jocGrupa(curenta.saptamana.id, 0, g.nivel), 'alb'),
-          btn('🗺️ Harta anului', () => hartaAnului(r, g), 'alb'))) : h('div', { class: 'g-rand' }, btn('🗺️ Harta anului', () => hartaAnului(r, g), 'alb')),
+          btn('🗺️ Harta anului', () => hartaAnului(r, g), 'alb'), btn('🖨️ Harta pe A3', () => hartaA3(r, g), 'alb')))
+        : h('div', { class: 'g-rand' }, btn('🗺️ Harta anului', () => hartaAnului(r, g), 'alb'), btn('🖨️ Harta pe A3', () => hartaA3(r, g), 'alb')),
       mLoc),
     card(null, lista),
     cardSarbatori(r, g, { card, btn, mesaj, B, stare }, reface, deschide),
@@ -124,6 +125,14 @@ export function stareHarta(r, vazut) {
   const noi = vazut ? aprinse.filter((x) => !vazut.aprinse?.includes(x)) : ultima ? [ultima.slot] : [];
   const temeNoi = teme.filter((t) => t.gata && (vazut ? !vazut.teme?.includes(t.id) : r.sloturi.some((s) => noi.includes(s.slot) && s.saptamana.tema === t.id)));
   return { aprinse, teme, noi, temeNoi };
+}
+
+/** 🖨️ Harta anului ca afiș de tipărit pe A3 (pe lat), pentru peretele grupei (harta-a3.mjs, încărcat la nevoie). */
+export async function hartaA3(r, g = r.grupa) {
+  const { tiparesteHartaA3 } = await import('./harta-a3.mjs');
+  let mascota = null;
+  try { mascota = localStorage.getItem(`je:harta-mascota-${g.id}`); } catch { /* fără localStorage: mascota de pe hartă */ }
+  return tiparesteHartaA3(r, g, { h, gradinita: stare?.org?.name || '', mascota: mascota || MASCOTE[0] });
 }
 
 /** 🗺️ Deschide harta anului peste pagină. `r` e planul grupei (GET …/plan), `g` grupa. */
@@ -166,6 +175,7 @@ export function hartaAnului(r, g = r.grupa) {
       h('span', { class: 'ac-titlu' }, `🗺️ Harta anului · ${g.nume}`),
       h('span', { class: 'jg-echipa' }, `✨ ${aprinse.length} din ${cuTema} săptămâni`),
       h('span', { class: 'ac-spatiu' }), btnMascota,
+      h('button', { class: 'ac-mic', type: 'button', onclick: () => hartaA3(r, g) }, '🖨️ Pe A3'),
       h('button', { class: 'ac-mic', type: 'button', onclick: () => { const x = document.fullscreenElement ? document.exitFullscreen() : ecran.requestFullscreen?.(); x?.catch?.(() => {}); } }, '⛶ Tot ecranul'),
       h('button', { class: 'ac-mic', type: 'button', onclick: () => inchide() }, '✕ Închide')),
     h('div', { class: 'ac-scena ha-scena' }, harta, anunt),
