@@ -1155,6 +1155,7 @@ export default [
       'Pe ecranul de intrare, înainte de **Cont nou** și **Am deja cont**, limba se alege din selectorul 🌐 de sub titlu.',
       'Copiii nu pot schimba limba: o alege părintele, din zona lui.',
       'Deocamdată se traduc meniurile, butoanele și mesajele. Lecțiile, poveștile, întrebările din jocuri și vocea lui Kooli rămân în limba română.',
+      'Traducerea în maghiară e făcută pe loturi și urmează glosarul din `docs/limbi.md`; o citește un vorbitor nativ (un învățător din școlile cu predare în maghiară) înainte să fie folosită peste tot. Dacă vedeți o formulare ciudată, scrieți-ne.',
     ],
   },
   {
