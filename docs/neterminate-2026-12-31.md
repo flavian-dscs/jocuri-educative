@@ -20,7 +20,7 @@ Creditele de voce: s-au folosit ~5.979.600 din 6.000.945, deci rămân ~21.000, 
 - **Raportul zilei.** Părinții trebuie informați înainte de prima folosire într-o școală (DPIA). Așteaptă: Flavian, înainte de primul contract. (r. 1328)
 - **PRIMII.** Lipsește lista tuturor documentelor proiectului. „🤖 Documente generate” rămâne închis pentru școli până se hotărăște costul pe cerere. Așteaptă: lista și decizia lui Flavian. (r. 1487, 1505)
 - **Lecțiile despre litere.** Unele explicații vorbite descriu încă literele de tipar („L mic e un bețișor”, „H e o scăriță”). Trebuie scrise replici noi și înregistrate. Așteaptă: credite. (r. 1419)
-- **Povești adevărate, extinderea.** Lipsesc 110 povești: istoria românilor (40), istoria lumii (30), Biblia și credințele lumii (20), „Cum funcționează?” (20). Flavian poate trimite capturi ca inspirație. Așteaptă: nimic. (r. 1343)
+- **Povești adevărate, extinderea.** ✅ Erau deja făcute (25.12): 160 de povești în 9 teme (istoria românilor 40, istoria lumii 30, Biblia și credințele lumii 20, „Cum funcționează?” 20). Pe 31.12: scenele religioase fără personaje desenate, fără nume de oameni în viață, cititorul pe telefon reparat. Lipsesc 16 propoziții de voce. (r. 1343)
 
 ## 2. Grădinița
 - **Propuneri pentru portal.** Butoanele „✉️ Către educatoare” mai sus pe pagina părintelui. Grupele în ordinea mică → mijlocie → mare. Eticheta „N cereri noi” să deschidă fila Cereri. Formule fără genitiv („Pagina copilului: Ana”). Confirmare la „Am terminat” și la „✕”. Comprimarea fișierelor pe server. Așteaptă: decizia lui Flavian. (r. 179)
