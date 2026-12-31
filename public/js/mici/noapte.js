@@ -39,12 +39,18 @@ export async function noapteEcran(loc, o) {
   }
   o.ascultate.unshift(poveste.id);
   const scena = h('div', { class: 'm-scena noapte' });
+  // 🎨 ilustrațiile de carte, de noapte (scena cu emoji rămâne dacă nu se pot încărca)
+  const desene = await import('../ilustratii/index.mjs').then((m) => m.ilustratiiCarte(poveste, { timp: 'noapte' })).catch(() => null);
   const text = h('p', { class: 'm-noapte-text ascuns' });
   loc.replaceChildren(scena, text, lacat);
   let vocea = true;
   for (const [i, pag] of poveste.pagini.entries()) {
     if (!loc.isConnected) return;
-    scena.replaceChildren(...pag.scena.split(/\s+/).filter(Boolean).map((e, k) => h('span', { class: 'm-emo m-a-respira', style: { animationDelay: `${k * 0.6}s` } }, e)));
+    let desen = null;
+    try { desen = desene?.(i); } catch { desen = null; }
+    scena.classList.toggle('ilustrata', !!desen);
+    if (desen) scena.replaceChildren(h('div', { class: 'm-ilustratie', html: desen }));
+    else scena.replaceChildren(...pag.scena.split(/\s+/).filter(Boolean).map((e, k) => h('span', { class: 'm-emo m-a-respira', style: { animationDelay: `${k * 0.6}s` } }, e)));
     document.body.style.setProperty('--m-intuneric', String(Math.min(0.85, (i / poveste.pagini.length) * 0.85)));
     if (vocea) {
       for (const p of propozitii(pag.text)) {

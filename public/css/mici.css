@@ -139,6 +139,9 @@ div.m-pasi > span.facut { background: #8fe07a; } div.m-pasi > span.acum { backgr
 body.m-noapte { background: #14163a; color: #f2f0ff; }
 body.m-noapte::after { content: ''; position: fixed; inset: 0; background: #000; opacity: var(--m-intuneric); pointer-events: none; transition: opacity 8s; }
 .m-scena.noapte { background: #22265a; box-shadow: none; }
+/* 🎨 ilustrația de carte desenată din cod: umple scena (4:3), cu colțuri rotunjite */
+.m-scena.ilustrata { padding: 0; overflow: hidden; aspect-ratio: 4 / 3; max-height: 62vh; min-height: 0; background: #0b1534; }
+.m-ilustratie, .m-ilustratie svg { width: 100%; height: 100%; display: block; }
 .m-a-respira { animation: m-respira 5s ease-in-out infinite; }
 @keyframes m-respira { 50% { transform: scale(1.06); opacity: .85; } }
 .m-noapte-text { font-size: 22px; line-height: 1.5; max-width: 620px; text-align: center; color: #e6e3ff; margin: 0; user-select: text; }

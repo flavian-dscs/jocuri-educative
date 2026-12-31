@@ -104,6 +104,7 @@ aplicația.”
 5. **Biroul școlii (secretariat, contabilitate, personal de proiect)**: vezi articolele de mai jos
    - 💼 Unde sunt în meniu: grupurile „Biroul școlii” și „Contabilitate”, filele de sus (`birou-meniu-grupuri`, v129)
    - 📚 Cine citește poveștile acasă: Geo, la toate poveștile, fără alegerea vocii (`familie-povesti-voce`, v131; Geo peste tot din 30.12.2026)
+   - 🎨 Poveștile ilustrate ca o carte: desen pe fiecare pagină (personaje cu stări, decor, zi/seară/noapte), carte deschisă pe ecran culcat, desen sus pe telefon ținut drept ; toate poveștile: noapte bună, cărți cu întrebări, povești adevărate și ale celor mici (`familie-povesti-ilustrate`, v148)
    - 🇷🇴 Poveștile adevărate: istoria românilor și a lumii, natura României, Biblia și credințele, cum funcționează lucrurile (`familie-povesti-adevarate`, v131)
    - 📚 Datele de exemplu din Contabilitate: ce sunt, banda, cine le pune și le șterge (`birou-date-exemplu`, v129)
    - 🗄️ Documentele biroului: încărcarea pe categorii și luni, categoriile proprii (`birou-documente-birou`,

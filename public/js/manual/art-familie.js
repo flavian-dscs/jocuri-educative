@@ -46,7 +46,7 @@ export default [
     note: [
       'Varianta pentru cei mici se deschide treptat. Până atunci, la adăugarea copilului apar doar clasele (de la pregătitoare la a IV-a).',
       'La cei mici timpul este mereu limitat: 15 minute pe zi în planul gratuit (sau 5 ori 10, dacă vreți mai puțin), 20 cu Premium.',
-      '🌙 Povestea de noapte are doar sunet, iar ecranul se întunecă încet; nu intră în minutele zilei. Butonul 🌙 apare seara, de la ora 18. În planul gratuit este una pe săptămână (în aceeași seară se poate relua), cu Premium în fiecare seară. După ora de culcare rămâne doar povestea.',
+      '🌙 Povestea de noapte se ascultă: pe fiecare pagină e un desen liniștit de noapte, ca într-o carte, iar ecranul se întunecă încet. În 📖 Povești, cărțile ascultate au și ele desene pe fiecare pagină. Povestea de noapte nu intră în minutele zilei. Butonul 🌙 apare seara, de la ora 18. În planul gratuit este una pe săptămână (în aceeași seară se poate relua), cu Premium în fiecare seară. După ora de culcare rămâne doar povestea.',
       'Cuvintele lui Kooli sunt înregistrate cu vocea lui. Poveștile (📖 Povești și povestea de noapte) le citește **Geo**, povestitorul. La 📖 Povești, propozițiile pe care Geo nu le-a înregistrat încă le spune Kooli. Dacă vocea lui Geo nu este disponibilă la povestea de noapte, textul apare mare, ca să-l citiți dumneavoastră.',
       'Picturile copilului se păstrează în galeria lui, fără bănuți. Interfața celor mici este separată de cea a școlarilor: nu are bănuți, magazin, clasamente sau chat, iar ofertele vă sunt arătate doar dumneavoastră, în setări, niciodată copilului.',
       'Jocurile se potrivesc vârstei: la 3 ani copilul alege între 2 imagini și numără până la 3; la 4 ani, 3 imagini și până la 5; la 5–6 ani, mai multe imagini și până la 10. Nu există cronometru, iar la o greșeală Kooli spune doar „Mai încearcă!”; după a doua încercare răspunsul bun strălucește.',
@@ -786,6 +786,24 @@ export default [
       'Și la cei mici (3–6 ani), poveștile din 📖 Povești și povestea de noapte le citește Geo.',
       'Vocea se aude doar dacă aplicația e conectată la internet; altfel povestea rămâne de citit cu ochii.',
       'La poveștile de noapte bună, vocea citește puțin mai rar, ca să-l liniștească pe copil.',
+    ],
+  },
+  {
+    id: 'familie-povesti-ilustrate',
+    titlu: 'Cum arată poveștile? De ce are fiecare pagină un desen?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'povesti ilustratii ilustrate desen desene carte de povesti imagini poze personaje decor padure camera noapte luna stele emoticoane emoji tableta telefon culcat vertical text mare povesti adevarate cei mici 3-6 ani',
+    pasi: [
+      'Deschideți o poveste din **📚 Povești** sau **🌙 Noapte bună** (și poveștile adevărate). Fiecare pagină are un desen ca într-o carte de povești: personajele (ariciul, ursulețul, copiii, bunica), locul (pădurea, camera, satul, marea, iarna) și ora (zi, seară sau noapte, cu lună și stele).',
+      'Personajele arată ce se întâmplă în pagină: au ochii grei când le e somn, dorm în pat cu capul pe pernă când adorm, zâmbesc, se miră sau sunt triste. Desenele se mișcă ușor: stelele sclipesc, frunzele se leagănă, iar personajul care doarme respiră.',
+      'Pe tabletă sau pe telefonul ținut culcat, cartea se deschide ca o carte adevărată: desenul mare în stânga, textul în dreapta. Pe telefonul ținut drept, desenul e sus, pe toată lățimea, iar textul dedesubt. Textul nu acoperă desenul.',
+      'Geo citește, iar propoziția citită se luminează, ca până acum. Pagina se schimbă cu ◀ și ▶ sau trăgând cu degetul peste desen.',
+    ],
+    note: [
+      'Desenele sunt făcute de noi, în cod, nu sunt fotografii și nici emoticoane. Se încarcă la prima poveste deschisă și apoi merg și fără internet.',
+      'Toate poveștile au desene în același stil: noapte bună, cărțile cu întrebări, poveștile adevărate (istorie, geografie, natură, cum funcționează lucrurile, cu cetăți, râuri, Delta Dunării, deșert sau atelier) și poveștile celor mici (3–6 ani), ascultate și seara, pe ecranul care se întunecă.',
+      'La dragoni, atingeți desenul ca să-i auziți.',
     ],
   },
   {

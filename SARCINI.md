@@ -14,6 +14,18 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
+## 🎨 Poveștile ilustrate ca o carte (Flavian, 31.12.2026: „vreau să faci ca o carte de povești… fără emoticoane… refaci absolut toate poveștile”; mostra n01 aprobată: „mult mai bine”)
+- Motorul: `public/js/ilustratii/` (README = stilul și contractul pieselor). Piese SVG pe grupe în `piese/`, decoruri în
+  `decoruri-natura.mjs` și `decoruri-construite.mjs`, compunerea pagină cu pagină în `compune.mjs` (decorul și ora se aleg
+  din emoji + text + fundalul poveștii, cu continuitate de la o pagină la alta; personajele primesc starea: ochi grei, somn în pat, zâmbet, mirare).
+- Cititorii (acasă `povesti-familie.js`, tabla `views/povesti.js`) le încarcă la nevoie; scena veche rămâne rezervă.
+- Ecran culcat: carte deschisă (desen stânga, text dreapta); ținut drept: desen sus, text jos. Textul nu acoperă desenul.
+- Flavian (31.12): „Deci modifică toate ilustrațiile de la povești” → și poveștile adevărate (piese `adevarate-1/2.mjs`,
+  decoruri `decoruri-adevarate.mjs`: deal, râu, deltă, deșert, atelier, cetate; `adevarate/scene.js` rămâne doar rezervă) și
+  ale celor mici (`mici/carti.js`, `mici/noapte.js`). Clădirile de cult se desenează ca arhitectură, ostașii fără arme ridicate.
+- Testul `test/ilustratii.test.js` (cu `ILUSTRATII_RAPORT=1`) arată emoji-urile încă fără desen; rămân doar semne rare.
+- Mai rămâne: imaginile din „Citim împreună” (`mici/impreuna.js`) și cartonașele, care sunt pentru părinte și au emoji mici.
+
 ## 🌐 Limbi, jocuri, reclame (Flavian, 30.12.2026)
 - [ ] **🧪 Experimentele lui Labo** (cerut de Flavian, 30.12): secțiune nouă în toate produsele (acasă 3–6 și 6–10,
   grădiniță, after-school, școală). Labo îi spune copilului ce să pună, copilul face experimentul digital, cu animație,
