@@ -8,6 +8,7 @@ import natura from './piese/natura-cer.mjs';
 import obiecte1 from './piese/obiecte-1.mjs';
 import obiecte2 from './piese/obiecte-2.mjs';
 import mancare from './piese/mancare-vehicule.mjs';
+import adevarate1 from './piese/adevarate-1.mjs';
 import decoruriNatura from './decoruri-natura.mjs';
 import decoruriConstruite from './decoruri-construite.mjs';
 import decoruriAdevarate from './decoruri-adevarate.mjs';
@@ -15,8 +16,8 @@ import { PAGINI as N01 } from './n01.mjs';
 import { planifica, ilustreaza } from './compune.mjs';
 
 export const REG = {
-  // la dubluri câștigă ultimul: 🎈 e balonul cu aer cald (mâncare-vehicule), cum apare în povești
-  piese: { ...obiecte2, ...obiecte1, ...mancare, ...natura, ...mici, ...animaleCasa, ...animalePadure, ...oameni },
+  // la dubluri câștigă ultimul: 🎈 e balonul cu aer cald (mâncare-vehicule), cum apare în povești; piesele poveștilor adevărate pierd dublurile
+  piese: { ...adevarate1, ...obiecte2, ...obiecte1, ...mancare, ...natura, ...mici, ...animaleCasa, ...animalePadure, ...oameni },
   decoruri: { ...decoruriNatura, ...decoruriConstruite, ...decoruriAdevarate },
 };
 
