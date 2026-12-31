@@ -317,7 +317,9 @@
   function ordonarePropozitie(o = {}) {
     const rng = o.rng || Math.random;
     const g = [0, 1, 2, 3, 4].includes(o.grade) ? o.grade : 2;
-    const s = o.propozitie || alege(rng, PROPOZITII[g]);
+    // propozițiile din cărțile de citit (scripts/propozitii-carti.mjs), cam 6 din 10, dacă s-au încărcat; altfel lista noastră
+    const carti = W.JOCURI_PROPOZITII_CARTI?.[g];
+    const s = o.propozitie || (carti?.length && rng() < 0.6 ? alege(rng, carti) : alege(rng, PROPOZITII[g]));
     const piese = s.split(' ');
     if (piese.length < 3) return null;
     const enunt = 'Pune cuvintele în ordine, ca să faci propoziția.';

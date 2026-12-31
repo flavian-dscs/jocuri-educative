@@ -157,8 +157,10 @@
       const opresteMuzica = () => (clearInterval(muzica), (muzica = null));
 
       function dans() {
-        if (!ctx.durata && ctx.rundeJucate >= RUNDE) return ctx.sfarsit({ runde: ctx.rundeJucate });
-        runda.textContent = ctx.durata ? `Runda ${ctx.rundeJucate + 1}` : `Runda ${ctx.rundeJucate + 1} din ${RUNDE}`;
+        // 🔁 din Amestecul săptămânii: câte o rundă pentru fiecare lecție (o întrebare din fiecare)
+        const nr = ctx.amestec?.total || RUNDE;
+        if (!ctx.durata && ctx.rundeJucate >= nr) return ctx.sfarsit({ runde: ctx.rundeJucate });
+        runda.textContent = ctx.durata ? `Runda ${ctx.rundeJucate + 1}` : `Runda ${ctx.rundeJucate + 1} din ${nr}`;
         zona.className = 'meci comun dans';
         scena.replaceChildren(el('div', { class: 'dansatori' }, el('span', {}, '💃'), el('span', {}, '🕺'), el('span', {}, '🎶')), el('div', { class: 'strigat' }, 'Dansați!'), el('div', { class: 'indicatie' }, 'Când se oprește muzica, înghețați!'));
         let k = 0;

@@ -4,6 +4,7 @@
 // (compară, adună sau înmulțește), la Macao spune câte cărți ia, la Șeptică își numără punctele, la Patru culori
 // spune câte cărți ia (cei mici: ce culoare și ce număr are cartea de jos) și numără la final cărțile sau punctele.
 import { h } from './ui.js';
+import { intreaba } from './dialog-familie.js';
 import { imgEmotie, arataEmotie } from './emotii.js';
 import * as C from './cartile-reguli.mjs';
 
@@ -297,8 +298,8 @@ function rezultatEcran(c, st, p, r) {
 
 /** Ieșirea din partidă: întâi întrebăm. */
 function iesire(c, st, p, mutari) {
-  return () => {
-    if (confirm('Ieși din partidă? Partida nu se termină și nu primești bănuți.')) termina(c, st, p, mutari(), { renunt: true });
+  return async () => {
+    if (await intreaba('Ieși din partidă? Partida nu se termină și nu primești bănuți.', { da: 'Da, ies', nu: 'Rămân' })) termina(c, st, p, mutari(), { renunt: true });
   };
 }
 

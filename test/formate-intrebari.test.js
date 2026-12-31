@@ -300,7 +300,7 @@ test('toate cele 19 jocuri ale clasei folosesc cel puțin două formate noi; mod
   const jocuri = fs.readdirSync(GAMES).filter((d) => d !== 'shared' && fs.existsSync(path.join(GAMES, d, 'index.html')));
   assert.equal(jocuri.length, 19);
   const joc = fs.readFileSync(path.join(SHARED, 'joc.js'), 'utf8');
-  assert.match(joc, /new URL\('formate\.js'/, 'joc.js aduce formatele la cerere');
+  assert.match(joc, /adresa\('formate\.js'\)/, 'joc.js aduce formatele la cerere');
   assert.match(joc, /if \(cuFormate\(\)\) incarcaFormate\(\)/);
   assert.match(joc, /'jocuri:formate'/);
   assert.match(joc, /'Doar clasice'/);

@@ -122,12 +122,12 @@ function areLectii(g, materie) {
 }
 
 /** O întrebare din materia personajului, pe clasa copilului; dacă materia nu are întrebări la clasa lui, din toate. */
-function intrebare(g, materie) {
+function intrebare(g, materie, nivel = null) {
   const D = require('./duel');
   const seed = crypto.randomInt(1, 2 ** 31);
   for (const m of [materie, 'amestec', 'stiai']) {
     try {
-      const q = D.intrebari(g, m, seed, 1)[0];
+      const q = D.intrebari(g, m, seed, 1, nivel)[0];
       if (q) return q;
     } catch {
       /* încercăm mai departe */
@@ -147,11 +147,11 @@ function intra(s, personajId) {
   for (const [k, v] of vizite) if (acum - v.creat > VIATA) vizite.delete(k);
   run('INSERT INTO oras_case (student_id, personaj, vizite) VALUES (?, ?, 1) ON CONFLICT (student_id, personaj) DO UPDATE SET vizite = vizite + 1', s.id, p.id);
   const g = Math.max(0, Math.min(4, F().gradeOf(s) ?? 1));
-  const q = intrebare(g, p.materie);
+  const q = intrebare(g, p.materie, require('./nivel-potrivit').pentru(s.id)); // 🎯 nivelul potrivit (F1)
   let vizita = null;
   if (q) {
     vizita = crypto.randomBytes(9).toString('base64url');
-    vizite.set(vizita, { student: s.id, personaj: p.id, corect: q.corect, choices: q.choices, creat: acum });
+    vizite.set(vizita, { student: s.id, personaj: p.id, corect: q.corect, choices: q.choices, materie: q.materie, nivel: q.nivel || null, creat: acum });
   }
   const z = azi(s.id);
   return {
@@ -169,6 +169,7 @@ function raspunde(s, vizitaId, ales) {
   if (!v || v.student !== s.id) throw new HttpError(404, 'Vizita s-a terminat. Intră din nou în casă!');
   vizite.delete(String(vizitaId));
   const corect = ales === v.corect;
+  require('./nivel-potrivit').dupaIntrebare(s.id, v, corect); // 🎯 contează la nivelul potrivit
   let bani = 0;
   let insigna = null;
   if (corect) {

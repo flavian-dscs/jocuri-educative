@@ -167,7 +167,7 @@ function testulCopilului(s, testId, premium) {
   if (!g) throw new HttpError(400, 'Antrenamentul pentru Evaluarea Națională este la clasa a II-a și la clasa a IV-a.');
   const t = EN.testul(testId);
   if (t.clasa !== g) throw new HttpError(400, 'Testul este pentru altă clasă.');
-  if (!deschis(t, premium)) throw new HttpError(402, 'Celelalte teste de antrenament sunt în Premium. Gratuit: primul test din fiecare probă.');
+  if (!deschis(t, premium)) throw new HttpError(402, 'Testul acesta e încuiat deocamdată. 🔒 Primul test din fiecare probă e deschis.');
   return t;
 }
 
