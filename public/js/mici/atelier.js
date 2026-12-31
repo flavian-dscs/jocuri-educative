@@ -18,7 +18,7 @@ import { CULORI } from './date.mjs';
 import {
   SPUNE_ATELIER as SA, LAUDE_ATELIER, PIESE, FELURI, FIZICA, lumeNoua, piesaNoua, pas, linistita, lasa, intoarce, piesaLa, scoate,
   setariAtelier, modeleVarsta, tinte, verificaModel, locMagnet, instantaneu, dinInstantaneu, MAX_SALVATE,
-  CULORI_3D, MARIMI_3D, PLACA_3D, MAX_PIESE_3D, locCasa, eCasa,
+  CULORI_3D, MARIMI_3D, MAX_PIESE_3D, locCasa, eCasa,
 } from './atelier-date.mjs';
 import { spune, sunet, ton, opreste } from './voce.js';
 

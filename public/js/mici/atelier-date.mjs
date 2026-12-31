@@ -390,10 +390,10 @@ export function curataConstructie(d) {
 }
 
 // ------------------------------------------------------------------ 🧊 Construiesc în 3D (piesele cu butoni, pe placă)
-/** Culorile și mărimile pieselor 3D pentru cei mici: puține, mari (lățimea 2), ușor de nimerit cu degetul. */
+/** Culorile și mărimile pieselor 3D pentru cei mici: puține, mari (lățimea 2), ușor de nimerit cu degetul. Placa: 8 butoni
+ *  la 3–4 ani, 10 la 5–6 ani (nivelurile g3 și g4 din piese/piese.mjs); de aici limita de 10 de la curățare. */
 export const CULORI_3D = ['rosu', 'galben', 'albastru', 'verde', 'portocaliu', 'mov'];
 export const MARIMI_3D = (varsta) => (varsta <= 4 ? [[2, 2], [2, 4]] : [[2, 2], [2, 3], [2, 4]]);
-export const PLACA_3D = (varsta) => (varsta <= 4 ? 8 : 10);
 export const MAX_PIESE_3D = 120;
 function curataPiese3d(lista) {
   if (!lista.length || lista.length > MAX_PIESE_3D) return null;
