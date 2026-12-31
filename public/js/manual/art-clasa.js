@@ -727,6 +727,26 @@ export default [
       'Acasă, elevii găsesc aceleași experimente la jocuri, cu abonamentul de familie.',
     ],
   },
+  {
+    id: 'clasa-ghicitori',
+    titlu: 'Cum fac „🤔 Ghicitori” cu clasa, pe tablă?',
+    roluri: ['profesor', 'director'],
+    pagini: ['/clasa/:id/ghicitori'],
+    cuvinte: 'ghicitori ghicitoare ghicitoare populara dezlegare raspuns indiciu tabla interactiva proiector ecran mare clasa pregatitoare clasa intai a doua a treia a patra 3 ani 4 ani 5 ani gradinita cuvinte vocabular joc de cuvinte oral raspund cu voce tare',
+    pasi: [
+      'În meniul „Clasa mea”, la „Pe tablă”, apăsați **„🤔 Ghicitori”**.',
+      'Sus alegeți nivelul: pagina pornește cu nivelul clasei, dar sunt toate opt (3 ani, 4 ani, 5 ani, Clasa pregătitoare, I, a II-a, a III-a, a IV-a), cu cel puțin 50 de ghicitori fiecare (444 în total).',
+      'Pe tablă apare o singură ghicitoare, cu litere mari. Citiți-o (sau o citește un elev), iar elevii răspund cu voce tare. Dacă e greu, **„💡 Indiciu”** scrie un indiciu sub ghicitoare.',
+      'Apăsați **„👀 Arată răspunsul”**: apar răspunsul și desenul lui. Cu **„➡️ Următoarea”** și ⬅️ mergeți la ghicitoarea următoare sau la cea dinainte.',
+      '**„🔀 Amestecă”** schimbă ordinea ghicitorilor (mereu aceeași pentru clasa dumneavoastră), iar **„⛶ Ecran mare”** pune ghicitoarea pe tot ecranul, pentru videoproiector.',
+    ],
+    note: [
+      'Locul din listă se ține minte pe acest calculator, pentru fiecare nivel: ora următoare continuați de unde ați rămas. Nu se salvează nimic despre elevi și nu se dau note.',
+      'Ghicitorile sunt populare (de exemplu „Am o căsuță fără uși și fără ferestre…”) și scrise de noi, pe temele programei: animale, fructe, anotimpuri, obiectele casei, corpul, meseriile; literele și cifrele la CP și în clasa I; științe, geografie, istorie și limba română la clasele a III-a și a IV-a.',
+      'La nivelurile de 3–5 ani, sub ghicitoare apar și 3–4 desene: copiii arată sau spun desenul potrivit.',
+      'Pagina nu are asistent și nu folosește inteligență artificială. Acasă, elevii găsesc aceleași ghicitori la jocuri, cu abonamentul de familie.',
+    ],
+  },
   // ---------- 🗺️ expediția clasei ----------
   {
     id: 'clasa-expeditie',

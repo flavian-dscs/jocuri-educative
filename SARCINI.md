@@ -19,6 +19,22 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - Decizii: începem de la grădiniță (5–6 ani), cu blocuri doar imagini (cercetările ScratchJr: 5–7 ani, folosit de la grădiniță la clasa a II-a); în România nu există programă oficială pentru CP (Bebras e deschis CP–IV; robotica e modul opțional la Educație Digitală, clasa a IV-a). Codarea nu intră în „🎈 Joacă liberă” (e învățare). Bănuți: 1 pe exercițiu nou, cel mult 10 pe zi. Capitolul următor se deschide la 60% din cel de dinainte.
 - ✅ Vocea lui Kooli pentru joc: toate cele 201 propoziții (colecția `codare` din `scripts/voci-texte.mjs`), înregistrate pe 31.12.2026 cu modelul nou și limba fixată pe română, 5.273 de credite (din rezervă) (cerut de Flavian: „Fa asta acum!”). Publicat în v148. Idei pentru mai târziu: abțibilduri pentru capitole, provocarea săptămânii, codare la școală (pe tabla clasei).
 
+## 🤔 Ghicitori (Flavian, 31.12.2026: „Vreau să facem și o secțiune de Ghicitori de la 3 ani până la clasa a 4-a.”)
+- ✅ Gata (nepublicat): 444 de ghicitori în 8 niveluri (3 ani 54, 4 ani 55, 5 ani 55, CP 54, I 55, a II-a 60, a III-a 55, a IV-a 56), fără repetări,
+  23 populare și restul scrise pe temele programei; fiecare cu răspuns, 2–3 forme primite, indiciu și desen (la 3–5 ani și 3–4 desene de ales).
+  `public/js/ghicitori/` (date, reguli, texte, ui, mici, acasa), `server/ghicitori.js`, `test/ghicitori.test.js`.
+- ✅ Cei mici (3–6 ani): 🤔 în 🎪 Joacă, ghicitoarea în bula lui Kooli, desenul de atins, „Mai încearcă!”, răspunsul după a doua, abțibildurile rundei (`familie-mici-ghicitori`).
+- ✅ Acasă 6–10 ani: cardul „🤔 Ghicitori”, nivelul clasei sau oricare, „🔘 Alege” (CP–I) / „⌨️ Scrie” cu Ă Â Î Ș Ț (II–IV), 💡 indiciu și prima literă,
+  răspunsul după 2 încercări, progresul pe nivel, bănuții pe server, 6 abțibilduri în album (`familie-ghicitori`).
+- ✅ Școala: „🤔 Ghicitori” la „Pe tablă”, o ghicitoare mare, indiciu, „👀 Arată răspunsul” cu desenul, ecran mare; fără date despre elevi, fără asistent (`clasa-ghicitori`).
+- Decizii: plafonul de bănuți al ghicitorilor e al lor, 10 pe zi (1 pe ghicitoare dezlegată prima dată, fără să-i fi văzut răspunsul; indiciul nu scade nimic),
+  ca la Codez cu Kooli; răspunsul se primește fără diacritice, fără litere mari, fără „e”/„este”/„un” în față, și cu o literă greșită la cuvintele de 7+ litere.
+  La cei mici, ghicitorile stau în 🎪 Joacă (al optulea buton), nu într-o căsuță nouă: pornirea /mici e la limita ei (150 KB), iar jocul se încarcă abia la deschidere.
+  16 ghicitori abstracte de la clasele a III-a și a IV-a (ex. substantivul, perimetrul) n-au desen: la ele apare doar cuvântul.
+- De făcut (cu credite, după decizia lui Flavian): vocea lui Kooli pentru ghicitori: colecția `ghicitori` din `scripts/voci-texte.mjs`
+  (28 de propoziții fixe; cu `--ghicitori`, 1.401 propoziții cu ghicitorile, indiciile și răspunsurile, ~43.800 de caractere ≈ 22.000 de credite).
+  Până atunci ghicitoarea apare scrisă în bulă (la cei mici o citește părintele).
+
 ## 🎨 Poveștile ilustrate ca o carte (Flavian, 31.12.2026: „vreau să faci ca o carte de povești… fără emoticoane… refaci absolut toate poveștile”; mostra n01 aprobată: „mult mai bine”)
 - Motorul: `public/js/ilustratii/` (README = stilul și contractul pieselor). Piese SVG pe grupe în `piese/`, decoruri în
   `decoruri-natura.mjs` și `decoruri-construite.mjs`, compunerea pagină cu pagină în `compune.mjs` (decorul și ora se aleg
