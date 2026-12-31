@@ -33,11 +33,14 @@ test('separarea codului: școala și familia nu cer nimic din /js/mici/, /js/gra
 
 test('separarea codului: paginile grădiniței nu cer nimic din școală sau din aplicația claselor', async () => {
   const { modulePagina } = await import('../scripts/modulepreload.mjs');
-  const INTERZISE = /(^|\/)(app\.js|familie\.js|views\/|games\/|lectii-animate\/|lectie-animata|povesti-familie|harta\.js|asistent\.js)/;
+  // 💬 asistent.js (Kooli pentru adulți, fără dependențe) e comun: portalul centrelor îl încarcă la nevoie, după pornire (J04);
+  // nu are voie să intre la pornire (modulePagina) și nici în aplicația celor mici
+  const INTERZISE = /(^|\/)(app\.js|familie\.js|views\/|games\/|lectii-animate\/|lectie-animata|povesti-familie|harta\.js)/;
   for (const [intrare, dir] of [['/js/mici/app.js', 'js/mici'], ['/js/gradinita/app.js', 'js/gradinita'], ['/js/after-school/app.js', 'js/after-school'], ['/js/centru/portal.js', 'js/centru']]) {
     for (const f of new Set([...modulePagina(intrare), ...toate(dir)])) {
       for (const spec of importuri(f)) if (!spec.startsWith('/api/')) assert.ok(!INTERZISE.test(spec), `${f} importă ${spec}`);
     }
+    for (const f of new Set([...modulePagina(intrare), ...(dir === 'js/mici' ? toate(dir) : [])])) for (const spec of importuri(f)) assert.ok(!/(^|\/)asistent\.js/.test(spec), `${f} importă ${spec}`);
     // pornirea e mică (fără compresie): cel mult 150 KB de cod la prima încărcare
     const marime = modulePagina(intrare).reduce((n, u) => n + fs.statSync(path.join(PUBLIC, u)).size, 0);
     assert.ok(marime < 150 * 1024, `${intrare}: ${Math.round(marime / 1024)} KB la pornire`);

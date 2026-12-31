@@ -176,6 +176,7 @@ export default [
     ],
     note: [
       'De la grădiniță vine doar tema săptămânii din planul grupei („🗓️ Anul grupei” al educatoarei) și ziua (luni–vineri). Nu vine nimic despre prezență, rapoarte, plăți, mesaje sau alți copii, iar grădinița nu vede nimic din ce face copilul acasă.',
+      'Ziua e cea la care a ajuns grupa în program: dacă educatoarea bifează în „🗓️ Anul grupei” activitățile făcute și a sărit o zi (de exemplu, marți a făcut activitățile de luni), acasă apare tot ziua făcută la grădiniță. Fără bife, e ziua din calendar.',
       'Tema e aceeași ca la „📚 Împreună” și ca pe proiectorul grupei („🖥️ Arată copiilor”): aceeași idee, la grădiniță și acasă, în aceeași zi. În weekend, cardul arată tema săptămânii și o idee de joacă fără ecran.',
       'Jocurile de pe card se deschid doar dacă joaca liberă e pornită; altfel, cardul arată doar tema și jocul zilei. Minutele zilei se numără ca de obicei.',
       'Cât e legat copilul, și ▶ drumul zilei ia jocurile temei săptămânii (de exemplu, la „Animalele de la fermă”: 🃏 Perechi cu sunet și „Ce animal este?”): pe drum apare desenul temei, iar pașii pe temă au un cerc galben.',
@@ -960,6 +961,7 @@ export default [
       'Fără butonul de pe pagina centrului: în zona părintelui, sub „+ Copil nou”, apăsați **Leagă-l cu linkul de la after-school** și lipiți linkul de pe bilet.',
       'Aveți doar codul (de exemplu GHIOZDANUL30)? La „⭐ Planul dumneavoastră”, deschideți „🎒 Aveți un cod de la un after-school?”, scrieți codul și apăsați **Folosește codul**.',
       'După legare, la copil apar butonul **🎒 After-school** (pagina copilului de la centru) și ultimul raport de seară, cu „🏡 Seara, 10 minute acasă”.',
+      'Sub raport, la „📚 Continuați acasă”, apar materiile temelor din ultima zi de la after-school (cel mult două; întâi cele care au rămas „pentru acasă” sau „parțial”). Butonul materiei deschide harta copilului la materia aceea: alegeți o unitate și apăsați „🎯 Exersează asta”, iar copilul o găsește pe ecranul lui de start.',
       'After-school-ul nu vede nimic din ce face copilul în aplicație și nici dacă aveți Premium.',
     ],
   },

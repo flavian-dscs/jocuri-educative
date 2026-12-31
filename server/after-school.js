@@ -126,12 +126,15 @@ function codZiNou(c, b) {
   const relatie = RELATII.includes(b?.relatie) ? b.relatie : '';
   const zi = G.azi();
   if (one('SELECT COUNT(*) AS n FROM as_cod_zi WHERE copil_id = ? AND zi = ?', c.id, zi).n >= MAX_CODURI_ZI) throw new HttpError(400, `Azi pot fi cel mult ${MAX_CODURI_ZI} coduri de o zi.`);
-  run('INSERT INTO as_cod_zi (copil_id, zi, nume, relatie, cod) VALUES (?, ?, ?, ?, ?)', c.id, zi, nume, relatie, codNou(c.id));
+  const cod = codNou(c.id);
+  const r = run('INSERT INTO as_cod_zi (copil_id, zi, nume, relatie, cod) VALUES (?, ?, ?, ?, ?)', c.id, zi, nume, relatie, cod);
   log(null, c.org_id, 'cod de o zi făcut de familie (after-school)', { copil: c.id });
+  NF().codZi(c, { id: Number(r.lastInsertRowid), nume, cod, zi }); // 🔔 pe pagina și pe telefoanele familiei (niciodată la personal)
   return pentruParinte(c);
 }
 function stergeCodZi(c, id) {
   run('DELETE FROM as_cod_zi WHERE id = ? AND copil_id = ?', Number(id), c.id);
+  NF().codZiSters(c.id, id, G.azi());
   return pentruParinte(c);
 }
 /**

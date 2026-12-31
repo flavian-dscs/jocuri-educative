@@ -204,7 +204,17 @@ test('acordurile la after-school: modelele cu cuvintele lui, linkul familiei', a
   assert.equal((await parinte('POST', `/api/after-school/p/${ana.token}/acorduri/${r.body.acord.id}`, { raspuns: 'da', semnatura: 'Maria Test', versiune: 1 })).status, 201);
   assert.equal(AC.areAcord(ana.id, 'preluare_scoala'), true);
   assert.equal((await adm('GET', `${B}/stimulent`)).status, 404, 'tabelul stimulentului nu e la after-school');
-  assert.equal((await adm('GET', `${B}/pornire`)).status, 404, 'trusa e a grădiniței');
+  // 🚀 trusa și la after-school: aceiași pași, cu cuvintele lui; în locul meniului, orele de la școli (tura)
+  r = await adm('GET', `${B}/pornire`);
+  assert.equal(r.status, 200, r.text);
+  assert.deepEqual(r.body.pasi.map((p) => p.cheie), ['date', 'grupe', 'educatoare', 'copii', 'linkuri', 'tura', 'acorduri', 'prima_zi']);
+  assert.ok(!/educatoar|grădiniț/i.test(JSON.stringify(r.body.pasi.map((p) => [p.titlu, p.detaliu]))), 'fără cuvinte de grădiniță');
+  assert.equal(r.body.pasi.find((p) => p.cheie === 'tura').facut, false);
+  run("INSERT INTO as_orar (copil_id, z1) VALUES (?, '12:00')", ana.id);
+  run("INSERT INTO as_preluare (copil_id, zi, sosit_la) VALUES (?, '2026-09-15', '12:20')", ana.id);
+  r = await adm('GET', `${B}/pornire`);
+  assert.deepEqual(['tura', 'prima_zi'].map((k) => r.body.pasi.find((p) => p.cheie === k).facut), [true, true]);
+  assert.equal((await adm('GET', B)).body.pornire.total, 8);
 });
 
 test('stimulentul și „Masă sănătoasă”: tabelul din prezență, bifele directorului, CSV-ul, doar la grădinița de stat', async () => {
@@ -305,10 +315,10 @@ test('trusa de pornire: pașii după datele reale, prima pagină a directorului,
   assert.equal((await dir('GET', B)).body.pornire.ascunsa, true);
   r = await dir('GET', `${B}/pornire`);
   assert.equal(r.body.date.phone, '0269 000 000');
-  // after-school: fără trusă pe prima pagină
+  // after-school: trusa și pe prima pagină a administratorului (SARCINI r. 237)
   const as = Number(run("INSERT INTO organizations (name, type) VALUES ('AS Nou', 'after_school')").lastInsertRowid);
   const adm = await intra('adm@asnou.ro', as, 'director');
-  assert.equal((await adm('GET', `/api/after-school/${as}`)).body.pornire, undefined);
+  assert.deepEqual((await adm('GET', `/api/after-school/${as}`)).body.pornire, { facuti: 0, total: 8, ascunsa: false });
 });
 
 test('fără ș și ț scrise cu sedilă în fișierele noi; modulele noi se încarcă la nevoie', () => {

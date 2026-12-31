@@ -872,9 +872,12 @@ async function zonaParinte(mesajSus) {
           h('button', { class: 'btn-mic', onclick: () => setariCopil(c) }, '⚙️ Setări'),
           h('button', { class: 'btn-mic', title: 'Duel live: dumneavoastră pe telefonul dumneavoastră, copilul pe al lui', onclick: () => duelParinteAlege(c) }, `⚔️ ${c.gender === 'F' ? 'Provoac-o' : 'Provoacă-l'} pe ${c.first_name} la duel`),
           c.clasa ? null : h('button', { class: 'btn-mic', onclick: () => leaga.replaceChildren(...legaForm(c.id)) }, '🏫 Leagă de școală'))),
-      ...(c.centre || []).filter((x) => x.raport).map((x) => h('div', { class: 'f-centru-raport' },
-        h('b', {}, `🎒 ${x.centru} · ${dataRo(`${x.raport.zi}T12:00:00Z`)}`), h('p', {}, x.raport.text),
-        x.raport.joc ? h('p', { class: 'f-mic' }, h('b', {}, '🏡 Seara, 10 minute acasă: '), x.raport.joc) : null)),
+      ...(c.centre || []).filter((x) => x.raport || x.acasa).map((x) => h('div', { class: 'f-centru-raport' },
+        x.raport ? [h('b', {}, `🎒 ${x.centru} · ${dataRo(`${x.raport.zi}T12:00:00Z`)}`), h('p', {}, x.raport.text),
+          x.raport.joc ? h('p', { class: 'f-mic' }, h('b', {}, '🏡 Seara, 10 minute acasă: '), x.raport.joc) : null] : h('b', {}, `🎒 ${x.centru}`),
+        // 📚 Continuați acasă: materiile temelor de la after-school → harta copilului pe materia aceea („🎯 Exersează asta”)
+        x.acasa ? h('div', { class: 'f-centru-acasa', style: { display: 'flex', flexWrap: 'wrap', gap: '6px', alignItems: 'center', marginTop: '6px' } }, h('span', { class: 'f-mic' }, h('b', {}, '📚 Continuați acasă: '), `temele de la after-school (${dataRo(`${x.acasa.zi}T12:00:00Z`)}) au fost la `),
+          ...x.acasa.materii.map((m) => h('button', { class: 'btn-mic', title: `Harta lui ${c.first_name} la această materie: alegeți o unitate și apăsați „🎯 Exersează asta”`, onclick: () => hartaMeaParinte(c, m.subject) }, `🧭 ${m.nume}${m.ramas ? ' (a rămas ceva)' : ''}`))) : null)),
       leaga);
   });
   const adaugaScoala = h('div', {});

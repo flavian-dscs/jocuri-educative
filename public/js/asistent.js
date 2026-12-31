@@ -6,6 +6,8 @@ const SUGESTII = {
   scoala: ['Cum adaug elevii?', 'Cum invit un coleg din școală?', 'Cum folosesc jocurile la tablă?'],
   familie: ['Ce primesc cu Premium?', 'Cum leg contul de clasa copilului?', 'Cum e protejat copilul în aplicație?'],
   vizitator: ['Ce este sKOOLplay?', 'Cum încearcă școala mea gratuit?', 'Pe ce dispozitive merge?'],
+  gradinita: ['Cum notez prezența?', 'Cum trimit linkul părinților?', 'Cum joc Jocul grupei pe proiector?'],
+  after_school: ['Cum notez sosirea copiilor?', 'Cum leg tema de la învățătoare?', 'Cum văd cât are de plată o familie?'],
 };
 const CHEIE = 'kooli:asistent';
 // Kooli: întâi poza lui (mică, se încarcă imediat), apoi, când a sosit, animația cu salutul (câteva sute de KB);
@@ -76,10 +78,12 @@ const STIL = `
 
 let instanta = null;
 
-/** Asistentul (o singură instanță pe pagină). public: 'scoala' | 'familie' | 'vizitator'. */
-export function asistent({ public: publicul = 'vizitator' } = {}) {
+/** Asistentul (o singură instanță pe pagină). public: 'scoala' | 'familie' | 'vizitator' | 'gradinita' | 'after_school'.
+ *  manual: pagina manualului produsului (portalul centrelor: /gradinita/ajutor); implicit manualul școlii (/manual). */
+export function asistent({ public: publicul = 'vizitator', manual = null } = {}) {
   if (instanta) {
     instanta.public = publicul;
+    if (manual) instanta.manual = manual;
     return instanta;
   }
   document.head.append(el('style', {}, STIL));
@@ -118,10 +122,12 @@ export function asistent({ public: publicul = 'vizitator' } = {}) {
     const b = el('div', { class: `ka-m ${m.rol}` }, m.text);
     if (m.articole?.length) {
       // 📘 linkurile spre manual: se deschid în aplicație (data-link), fără să se reîncarce pagina
+      // în portalul centrelor (instanta.manual), linkul deschide manualul lor, fără „👉 Arată-mi” (turul e al școlii)
+      const alt = instanta.manual;
       b.append(el('div', { class: 'ka-manual' }, el('small', {}, '📘 În manual:'),
         ...m.articole.map((a) => el('span', { class: 'ka-art' },
-          el('a', { href: `/manual?a=${encodeURIComponent(a.id)}`, 'data-link': '' }, a.titlu),
-          a.pasi === false ? null : el('a', { class: 'ka-arata', href: `/manual?a=${encodeURIComponent(a.id)}&arata=1`, 'data-link': '', title: 'Vă arăt pe ecran ce să apăsați' }, '👉 Arată-mi')))));
+          el('a', alt ? { href: `${alt}?a=${encodeURIComponent(a.id)}` } : { href: `/manual?a=${encodeURIComponent(a.id)}`, 'data-link': '' }, a.titlu),
+          a.pasi === false || alt ? null : el('a', { class: 'ka-arata', href: `/manual?a=${encodeURIComponent(a.id)}&arata=1`, 'data-link': '', title: 'Vă arăt pe ecran ce să apăsați' }, '👉 Arată-mi')))));
     }
     if (m.rol === 'kooli' && m.id) {
       const vot = (v) => async (e) => {
@@ -142,6 +148,10 @@ export function asistent({ public: publicul = 'vizitator' } = {}) {
       ? 'Bună ziua! Sunt Kooli. Vă ajut cu orice despre sKOOLplay: clase și elevi, lecțiile și jocurile la tablă, colegii, perioada gratuită. Ce doriți să aflați?'
       : instanta.public === 'familie'
         ? 'Bună! Sunt Kooli. Vă ajut cu aplicația pentru acasă: contul copilului, Premium, siguranța și legătura cu clasa. Ce doriți să aflați?'
+        : instanta.public === 'gradinita'
+          ? 'Bună ziua! Sunt Kooli. Vă ajut cu portalul grădiniței: prezența, grupele, meniul, linkurile părinților și jocurile pe proiector. Ce doriți să aflați?'
+          : instanta.public === 'after_school'
+            ? 'Bună ziua! Sunt Kooli. Vă ajut cu portalul after-school-ului: sosirile, temele, tura de la școli, plățile și linkurile familiilor. Ce doriți să aflați?'
         : 'Bună ziua! Sunt Kooli, asistentul sKOOLplay. Vă spun ce face aplicația, cum o încearcă gratuit școala dumneavoastră și cum o folosiți acasă. Ce doriți să aflați?' };
     mesaje.replaceChildren(bula(salut), ...conv.map(bula));
     sugestii.replaceChildren(...(conv.length ? [] : SUGESTII[instanta.public] || SUGESTII.vizitator).map((s) => el('button', { type: 'button', onclick: () => intreaba(s) }, s)));
@@ -199,6 +209,7 @@ export function asistent({ public: publicul = 'vizitator' } = {}) {
 
   instanta = {
     public: publicul,
+    manual,
     vizibil: false,
     /** Arată / ascunde butonul (de ex. ascuns pe ecranele copilului). */
     arata(da = true) {

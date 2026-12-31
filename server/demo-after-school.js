@@ -76,7 +76,8 @@ function refa(admin) {
   const grupeDemo = []; // [grupa, animator, copii] pentru tură și luna trecută
   const azi = G.azi();
   const zile = [];
-  for (let d = G.ziPlus(azi, -1); zile.length < 10; d = G.ziPlus(d, -1)) if (![0, 6].includes(new Date(`${d}T12:00:00Z`).getUTCDay())) zile.push(d);
+  const libere = new Set(zileLibereAn(azi).map(([z]) => z)); // 🗓️ în zilele libere nu vin copiii
+  for (let d = G.ziPlus(azi, -1); zile.length < 10; d = G.ziPlus(d, -1)) if (![0, 6].includes(new Date(`${d}T12:00:00Z`).getUTCDay()) && !libere.has(d)) zile.push(d);
   let k = 0;
   GRUPE.forEach((x, gi) => {
     const an = animator(org, x.animator, gi);
@@ -181,7 +182,41 @@ function refa(admin) {
   require('./as-cluburi').demo(org, grupeDemo[1][0], grupeDemo[1][1], cluburi[1]); // 🎓 ♟️ Clubul de șah la „Grupa III–IV”, săptămâna 3 din 8
   const grupeIds = all('SELECT id FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY id', org.id).map((x) => x.id);
   I.demo(org, grupeIds, toti[toti.length - 1]);
+  zileLibereDemo(org, azi);
+  faraViitor(org, azi);
   return { id: org.id, name: org.name };
+}
+
+// 🗓️ zilele libere legale ale anului școlar (testarea v138: decembrie avea 23 de zile de masă): trecute la secretariat,
+// fără prezență, teme sau sosiri în zilele acelea (de ele țin zilele de masă și abonamentul)
+const ZILE_LIBERE = [['11-30', 'Sărbătoare legală'], ['12-01', 'Ziua Națională'], ['12-25', 'Sărbătoare legală'], ['12-26', 'Sărbătoare legală'], ['01-01', 'Anul Nou'], ['01-02', 'Anul Nou']];
+/** Zilele libere din anul școlar al zilei date, doar cele din timpul săptămânii: [[zi, motiv]]. */
+function zileLibereAn(azi) {
+  const an = Number(require('./expeditie').inceputAn(azi).slice(0, 4));
+  return ZILE_LIBERE.map(([ll, motiv]) => [`${ll.startsWith('0') ? an + 1 : an}-${ll}`, motiv]).filter(([zi]) => ![0, 6].includes(new Date(`${zi}T12:00:00Z`).getUTCDay()));
+}
+function zileLibereDemo(org, azi) {
+  const copii = `SELECT id FROM gr_copii WHERE org_id = ${Number(org.id)}`;
+  for (const [zi, motiv] of zileLibereAn(azi)) {
+    run('INSERT OR IGNORE INTO gr_zile_libere (org_id, zi, motiv) VALUES (?, ?, ?)', org.id, zi, motiv);
+    for (const t of ['gr_prezenta', 'as_preluare', 'as_teme', 'as_tura_bifa']) run(`DELETE FROM ${t} WHERE zi = ? AND copil_id IN (${copii})`, zi);
+    for (const t of ['gr_zi_notata', 'exp_runde']) run(`DELETE FROM ${t} WHERE zi = ? AND grupa_id IN (SELECT id FROM gr_grupe WHERE org_id = ?)`, zi, org.id);
+  }
+}
+
+// ⏰ datele de azi țin de ora prezentării (testarea v138): dimineața nu există sosiri „din viitor”, iar o plecare notată acum
+// nu mai iese „înaintea sosirii”. Ce ar fi fost mai târziu decât acum (ora României) se scoate: sosirea (și prezența de azi),
+// plecarea, bifa turei; un copil luat de la școală, dar încă pe drum, rămâne doar cu bifa turei.
+const oraRo = () => new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Bucharest', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date());
+function faraViitor(org, azi, acum = oraRo()) {
+  const copii = `SELECT id FROM gr_copii WHERE org_id = ${Number(org.id)}`;
+  run(`UPDATE as_preluare SET plecat_la = NULL, luat_de = '', autorizat = NULL WHERE zi = ? AND plecat_la > ? AND copil_id IN (${copii})`, azi, acum);
+  const neveniti = all(`SELECT copil_id FROM as_preluare WHERE zi = ? AND sosit_la > ? AND copil_id IN (${copii})`, azi, acum).map((x) => x.copil_id);
+  for (const id of neveniti) {
+    run('DELETE FROM as_preluare WHERE copil_id = ? AND zi = ?', id, azi);
+    run('DELETE FROM gr_prezenta WHERE copil_id = ? AND zi = ? AND prezent = 1', id, azi);
+  }
+  run(`DELETE FROM as_tura_bifa WHERE zi = ? AND la > ? AND copil_id IN (${copii})`, azi, acum);
 }
 
 // 🚶 tura de la școli, 📒 tema de la învățătoare și 📈 luna trecută (rapoartele lunare)
@@ -311,4 +346,4 @@ function expeditieDemo(org) {
   ], an);
 }
 
-module.exports = { refa, NUME_ORG };
+module.exports = { refa, NUME_ORG, faraViitor, zileLibereDemo, zileLibereAn };

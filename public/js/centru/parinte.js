@@ -9,6 +9,7 @@ import { h } from '../ui.js';
 import { api } from './api.js';
 import CUVINTE from './cuvinte.js';
 import { notificariFamilie, clopotel } from '../notificari-familie.js'; // 🔔 lista, preferințele și telefonul (comune cu școala)
+import { textQr } from './predare-qr.mjs'; // ▦ codul de predare ca QR
 
 const AS = location.pathname.startsWith('/after-school');
 const B = AS ? '/after-school' : '/gradinita';
@@ -263,19 +264,31 @@ function coduriPredare(d, cod, reia) {
     h('label', {}, 'Cine este', h('select', { name: 'relatie' }, h('option', { value: '' }, '—'), ...(p.relatii || []).map((r) => h('option', { value: r }, r)))),
     h('button', { class: 'g-btn alb', type: 'submit' }, '+ Fă un cod de o zi'));
   f.onsubmit = (e) => { e.preventDefault(); fa(() => api.post(`${baza}/zi`, Object.fromEntries(new FormData(f)))); };
-  return h('details', { class: 'g-predare', open: !!p.coduri_zi?.length },
+  // ▦ codul și ca QR (animatorul îl scanează de pe telefonul persoanei, unde telefonul lui are cameră); 📤 codul de o zi se trimite
+  const qr = (x) => h('button', { class: 'g-btn alb mic', type: 'button', 'aria-label': `Codul lui ${x.nume} ca QR`, onclick: (e) => {
+    const b = e.currentTarget;
+    const img = b.parentElement.querySelector('.g-qr-predare');
+    if (img) return img.remove();
+    b.after(h('img', { class: 'g-qr-predare', src: `/api/qr.svg?text=${encodeURIComponent(textQr(x.cod))}`, alt: `QR cu codul ${x.cod}`, width: 160, height: 160 }));
+  } }, '▦ QR');
+  const textZi = (x) => `Codul pentru ${d.copil.prenume} de la ${d.copil.gradinita || 'after-school'}: ${x.cod}. Merge doar azi: spuneți-l animatorului la plecare.`;
+  const trimite = (x) => h('button', { class: 'g-btn alb mic', type: 'button', onclick: async (e) => {
+    if (navigator.share) { try { await navigator.share({ text: textZi(x) }); } catch {} return; }
+    try { await navigator.clipboard.writeText(textZi(x)); e.currentTarget.textContent = '✓ Copiat'; } catch { prompt('Copiați mesajul:', textZi(x)); }
+  } }, '📤 Trimite');
+  return h('details', { class: 'g-predare', id: 'predare', open: !!p.coduri_zi?.length || location.hash === '#predare' },
     h('summary', {}, h('b', {}, '🔐 Codurile de predare')),
     h('p', { class: 'g-mic' }, `Fiecare persoană care poate veni după ${d.copil.prenume} are un cod de 4 cifre. Spuneți-i codul ei: la plecare, animatorul îl cere și îl tastează, iar aplicația îi arată numele persoanei. Codurile le vedeți doar dumneavoastră, pe această pagină.`),
     p.persoane.length
-      ? h('ul', { class: 'g-lista' }, ...p.persoane.map((x) => h('li', {}, `${x.nume}${x.relatie ? ` (${x.relatie})` : ''}: `, h('b', { class: 'g-cod' }, x.cod || '—'), ' ',
+      ? h('ul', { class: 'g-lista' }, ...p.persoane.map((x) => h('li', {}, `${x.nume}${x.relatie ? ` (${x.relatie})` : ''}: `, h('b', { class: 'g-cod' }, x.cod || '—'), ' ', x.cod ? qr(x) : null, ' ',
         h('button', { class: 'g-btn alb mic', type: 'button', onclick: () => confirm(`Faceți un cod nou pentru ${x.nume}? Codul vechi nu mai merge.`) && fa(() => api.post(`${baza}/${x.id}/cod-nou`)) }, '🔄 Cod nou'))))
       : null,
     p.coduri_zi?.length
       ? h('div', {}, h('p', { class: 'g-mic' }, h('b', {}, 'Coduri de o zi (merg doar azi):')),
-        h('ul', { class: 'g-lista' }, ...p.coduri_zi.map((x) => h('li', {}, `${x.nume}${x.relatie ? ` (${x.relatie})` : ''}: `, h('b', { class: 'g-cod' }, x.cod), ' ',
+        h('ul', { class: 'g-lista' }, ...p.coduri_zi.map((x) => h('li', {}, `${x.nume}${x.relatie ? ` (${x.relatie})` : ''}: `, h('b', { class: 'g-cod' }, x.cod), ' ', trimite(x), ' ', qr(x), ' ',
           h('button', { class: 'g-btn alb mic', type: 'button', onclick: () => fa(() => api.del(`${baza}/zi/${x.id}`)) }, '🗑️ Șterge')))))
       : null,
-    h('p', { class: 'g-mic' }, 'Vine azi cineva care nu e pe listă? Faceți-i un cod de o zi și trimiteți-i-l (merge doar azi). Animatorul vede numele persoanei, nu codul.'),
+    h('p', { class: 'g-mic' }, 'Vine azi cineva care nu e pe listă? Faceți-i un cod de o zi și trimiteți-i-l cu „📤 Trimite” (merge doar azi). Animatorul vede numele persoanei, nu codul. Cu „▦ QR”, codul se poate arăta și ca imagine, pentru animatorul care îl scanează.'),
     f, err);
 }
 /** 📚 After-school: temele de azi, cum au rămas și cât ajutor a trebuit (fără note: nu e catalog). */

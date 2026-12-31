@@ -95,7 +95,7 @@ export default [
     cuvinte: 'cod predare pin 4 cifre plecare cine il ia persoana autorizata cod de o zi siguranta parola verificare preluare bunica',
     pasi: [
       'Când vine cineva după copil, deschideți grupa, fila **🚪 Sosire și plecare**, și apăsați **🚪 Pleacă**.',
-      'Cereți-i persoanei codul de 4 cifre și tastați-l la **🔐 Codul de predare (dacă îl are)**.',
+      'Cereți-i persoanei codul de 4 cifre și tastați-l la **🔐 Codul de predare (dacă îl are)**. Pe un telefon sau o tabletă cu Android (Chrome), lângă câmp apare și **📷 Scanează**: dacă persoana are codul ca QR pe telefon, îl țineți în fața camerei și codul se completează singur.',
       'Dacă se potrivește, apare „✓ Codul e al persoanei …” și numele se completează singur. Apăsați **🚪 Notează plecarea**.',
       'Dacă nu se potrivește, apare o atenționare: verificați actul de identitate și sunați părintele, apoi decideți. Plecarea se poate nota și așa, cu numele persoanei.',
     ],
@@ -105,6 +105,7 @@ export default [
       'Fiecare cod greșit se notează în jurnalul after-school-ului. După 5 coduri greșite într-o zi la același copil, verificarea codului se oprește până a doua zi: rămân actul de identitate și telefonul către părinte.',
       'În dreptul copilului plecat apare „🔐 cu codul de predare” sau „🔐 codul nu s-a potrivit”.',
       'Codul se tastează doar în ziua plecării; la zilele trecute ora și numele se scriu de mână, ca până acum.',
+      'Camera se deschide doar după ce o permiteți, iar imaginea nu pleacă de pe dispozitiv; la închiderea ferestrei camera se oprește. Unde nu apare „📷 Scanează” (de exemplu pe iPhone), codul se tastează.',
     ],
   },
   {
@@ -118,11 +119,14 @@ export default [
       'La copil, apăsați **+ Temă**, alegeți materia, cum a rămas tema (gata, parțial, rămâne pentru acasă) și cât ajutor i-a trebuit.',
       'Dacă vreți, scrieți o notă scurtă pentru familie (de exemplu ce rămâne de făcut acasă), apoi **💾 Salvează**.',
       'Un copil care nu are teme azi: **— Nu are teme**.',
+      'Copilul are pe caiet sau pe bilet codul unei teme date pe sKOOLplay? În fereastra „+ Temă”, deschideți „🔑 Are codul temei de pe sKOOLplay?”, scrieți codul și apăsați **🔍 Caută tema**: apar titlul, lecțiile și termenul, materia se alege singură, iar titlul intră în notă. **▶ Deschide tema pentru copil** o deschide pe tableta after-school-ului.',
+      'Școala copilului nu folosește încă sKOOLplay? Apăsați **✉️ Invită învățătoarea** (sus, în fila „📚 Temele”), scrieți emailul învățătoarei și apăsați **✉️ Trimite invitația**. Ea primește un link (merge o singură dată, 30 de zile), iar școala ei, 45 de zile gratuite. Dacă emailurile nu sunt pornite, apare linkul, de trimis cu **📋 Copiază linkul**.',
     ],
     note: [
       'Materiile sunt după clasa copilului: la CP–II „Comunicare în limba română” și „Matematică și explorarea mediului”, la III–IV „Limba și literatura română”, „Matematică”, „Științe ale naturii” și celelalte.',
       'Ca să schimbați sau să ștergeți o temă, atingeți-o în dreptul copilului.',
       'Familia vede temele de azi pe pagina ei, la „📚 Temele de azi”. Nu e catalog: nu se dau note și nu se compară copiii.',
+      'Rezultatele temei făcute cu codul le vede doar învățătoarea. Învățătoarea invitată nu vede nimic din after-school.',
     ],
   },
   {
@@ -418,12 +422,14 @@ export default [
     pasi: [
       'Pe pagina copilului de la after-school, la „🚪 Azi la after-school”, deschideți **🔐 Codurile de predare**.',
       'Fiecare persoană de pe listă are codul ei de 4 cifre. Spuneți-i persoanei codul ei: la plecare, animatorul îl cere și îl tastează.',
-      'Dacă azi vine cineva care nu e pe listă, scrieți numele și prenumele lui, alegeți cine este și apăsați **+ Fă un cod de o zi**. Trimiteți-i codul: merge doar azi.',
+      'Dacă azi vine cineva care nu e pe listă, scrieți numele și prenumele lui, alegeți cine este și apăsați **+ Fă un cod de o zi**. Apăsați **📤 Trimite** lângă cod: telefonul deschide trimiterea (WhatsApp, SMS…) cu un mesaj gata scris; pe calculator, mesajul se copiază. Codul merge doar azi.',
+      'Lângă fiecare cod, **▦ QR** arată codul și ca imagine: persoana îl poate arăta de pe telefon, iar animatorul îl scanează.',
       'Dacă un cod a ajuns la cine nu trebuie, apăsați **🔄 Cod nou** lângă persoana respectivă: codul vechi nu mai merge.',
     ],
     note: [
       'Codurile le vedeți doar dumneavoastră, pe această pagină. Animatorul vede doar numele persoanei; dacă un cod nu se potrivește, verifică actul de identitate și vă sună.',
       'Un cod de o zi făcut din greșeală se șterge cu **🗑️ Șterge**.',
+      'Codul de o zi vine și la „🔔 Notificări” (și pe telefoanele abonate ale familiei), ca să-l aveți la îndemână când îl trimiteți; se poate opri din „⚙️ Ce notificări primiți”, la „Codurile de predare de o zi”. Ștergerea codului îl scoate și din notificări.',
       'Pentru o persoană nouă pe listă (sau una scoasă), scrieți animatorului: lista o ține after-school-ul.',
     ],
   },
@@ -510,6 +516,8 @@ export default [
     ],
     note: [
       'Vedeți doar titlul temei, lecțiile, materia și termenul. Nu vedeți rezultatele copilului, codul temei sau mesajele școlii.',
+      'După ce notați tema la materia ei (sau cu titlul ei în notă), sugestia dispare de la copil și apare „📒 Temele de la învățătoare sunt notate.”',
+      'Fără legătura familiei, puteți scrie chiar dumneavoastră codul temei de pe biletul copilului (articolul „Cum notez temele fiecărui copil?”).',
       'Școala nu vede nimic din after-school. Familia poate desface legătura oricând, iar sugestiile dispar.',
       'Fără legătură, jurnalul temelor merge ca înainte: notați voi ce teme are copilul.',
     ],
@@ -568,6 +576,7 @@ export default [
       '„A ajuns” vine o singură dată pe zi. Vin doar vești despre copilul dumneavoastră, fără reclame. Pe telefon vin cel mult 20 pe zi; restul rămân pe pagină.',
       'Dacă after-school-ul vă dă un link nou, telefoanele abonate cu linkul vechi nu mai primesc nimic: deschideți linkul nou și apăsați din nou butonul.',
       'Notificările se șterg singure după 90 de zile.',
+      'Când faceți un cod de o zi, el vine și ca notificare („🔐 Cod de o zi pentru …”), doar la familie, niciodată la after-school.',
     ],
   },
   {
@@ -647,6 +656,44 @@ export default [
       'Nu vă cerem CNP-ul, data nașterii sau adresa copilului. Nu scrieți în mesaj date despre sănătate.',
       'Pe pagina stării apar doar starea (primită, în discuție, acceptată, pe lista de așteptare, respinsă) și mesajul after-school-ului.',
       'Dacă cererea e acceptată, after-school-ul vă dă linkul paginii familiei. Nu trebuie să vă faceți niciun cont.',
+    ],
+  },
+  {
+    id: 'after-school-pornire',
+    titlu: 'Cum încep cu trusa de pornire a after-school-ului?',
+    roluri: ['director'],
+    pagini: [],
+    cuvinte: 'trusa pornire incep inceput start primii pasi administrator nou scrisoare familii date adresa telefon prezentare sedinta echipa animatori afis avizier qr lista verificare',
+    pasi: [
+      'La prima intrare, portalul deschide „🚀 Trusa de pornire”. O găsiți oricând în meniul din stânga și pe prima pagină.',
+      'Trusa are opt pași: datele after-school-ului, grupele, animatorii, copiii (importul din Excel), linkurile familiilor, orele de la școli (tura), acordurile și prima zi (sosirile). Fiecare pas se bifează singur (✅) după ce e făcut în portal; la un pas nefăcut, apăsați **Fă pasul acesta**.',
+      'Scrieți adresa și telefonul after-school-ului, apoi **💾 Salvează datele**: apar pe scrisoare și pe afiș.',
+      'Apăsați **📄 Deschide scrisoarea** și tipăriți scrisoarea pentru părinți (ce găsesc pe pagina copilului: sosirea și plecarea, codurile de predare, temele, raportul de seară, plățile).',
+      'Pentru ședința cu animatorii, apăsați **🎤 Deschide prezentarea**: șase pagini (sosirea și plecarea, tura de la școli, temele, seara pentru familii, prima săptămână), de arătat pe ecran sau de tipărit cu **🖨️ Tipărește**; durează cam 5 minute.',
+      'Pentru avizier, apăsați **📌 Deschide afișul** și tipăriți-l pe A4. Codul QR de pe afiș deschide o pagină cu explicații pentru părinți (adresa /after-school/parinti), fără date despre after-school sau copii.',
+    ],
+    note: [
+      'Pasul „Orele de la școli” e făcut când cel puțin jumătate din copii au ora de ieșire de la școală trecută la „🚶 Tura de la școli”.',
+      'Când nu mai aveți nevoie de trusă pe prima pagină, apăsați **Ascunde de pe prima pagină**; rămâne în meniu.',
+      'Scrisoarea, prezentarea și afișul nu vând nimic și nu au prețuri.',
+    ],
+  },
+  {
+    id: 'after-school-manual-kooli',
+    titlu: 'Unde găsesc ajutor în portal (manualul, Kooli, ce e nou) și ce merge fără internet?',
+    roluri: ['director', 'profesor', 'secretariat', 'contabilitate'],
+    pagini: [],
+    cuvinte: 'ajutor manual cauta cautare kooli asistent intrebare ce e nou noutati versiune fara internet offline deconectat telefon cum fac',
+    pasi: [
+      'Apăsați „❔ Cum fac?” (sus, pe orice pagină) sau „📘 Manualul after-school-ului”, din meniu. Sus e căutarea: scrieți ce vreți să faceți (de exemplu „cum notez sosirea”), cu sau fără diacritice.',
+      'Sub căutare sunt articolele pentru rolul dumneavoastră, iar mai jos, „🆕 Ce e nou”: schimbările din ultimele versiuni ale portalului after-school-ului.',
+      'Kooli, asistentul din colțul din dreapta jos, răspunde la întrebări despre portal din manualul after-school-ului; din răspuns, linkul vă duce direct la articol.',
+      'Versiunea aplicației se vede jos, în colțul paginii (de exemplu v148).',
+      'Fără internet: paginile deschise deja pe acest dispozitiv (prima pagină, grupele, sosirile, meniul) se deschid și fără rețea, cu datele de la ultima deschidere. Sus apare „📴 Fără internet”; ce schimbați atunci nu se salvează.',
+    ],
+    note: [
+      'Kooli nu vede datele copiilor: răspunde doar din manual. Răspunsurile lui noi apar scrise, fără voce.',
+      'La ieșirea din cont, datele păstrate pe dispozitiv pentru lucrul fără internet se șterg.',
     ],
   },
   {

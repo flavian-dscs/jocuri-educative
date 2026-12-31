@@ -744,6 +744,26 @@ function layout(main, path, routeOrgId) {
   return h('div', { class: `layout ${meniuMic() ? 'meniu-mic' : ''}` }, sidebar, h('div', { class: 'coloana-main' }, h('div', { class: 'topbar-mobile' }, toggle, h('a', grMeniu ? { href: `/gradinita?org=${grMeniu.gid || grMeniu.id}`, class: 'logo-mobil' } : { href: '/', 'data-link': '', class: 'logo-mobil' }, h('img', { src: '/img/logo/skoolplay-text.webp', alt: 'sKOOLplay', width: '600', height: '122', loading: 'lazy' }))), baraSus(path), fileGrup(grupuri.find((g) => g.aici)), bandaExemplu(path), main));
 }
 
+/** 🧸 Grupele grădiniței în meniul biroului (testarea v138): aceleași ca „🧸 Grupele mele” din portal (grupele văzute de
+ *  rol), cerute o dată de la portalul grădiniței și ținute pe sesiune; fiecare grupă se deschide în portal (?org=). */
+function grupeGradinitaInMeniu(gid) {
+  const loc = h('div', { class: 'grupe-gradinita-meniu' });
+  const cheie = `je:grupe-gradinita:${gid}`;
+  const pune = (grupe) => {
+    const linkuri = grupe.map((x) => h('a', { href: `/gradinita/grupa/${x.id}?org=${gid}`, title: x.nume, class: 'nav-link' }, h('span', { class: 'ico' }, '🧸'), h('span', { class: 'nav-text' }, x.nume)));
+    loc.replaceChildren(...(linkuri.length > 1 ? [grupMeniu('grupe-gradinita', '🧸', 'Grupele mele', linkuri, false)] : linkuri));
+  };
+  let tinut = null;
+  try { tinut = JSON.parse(sessionStorage.getItem(cheie) || 'null'); } catch { /* fără sessionStorage */ }
+  if (Array.isArray(tinut)) pune(tinut);
+  else api.get(`/gradinita/${gid}`).then((d) => {
+    const grupe = (d.grupe?.length ? d.grupe : d.toate_grupele || []).map((x) => ({ id: x.id, nume: x.nume }));
+    try { sessionStorage.setItem(cheie, JSON.stringify(grupe)); } catch { /* rămâne doar pe pagina aceasta */ }
+    pune(grupe);
+  }).catch(() => { /* fără portal deschis sau fără drept: meniul rămâne fără grupe */ });
+  return loc;
+}
+
 /** Meniul pe paginile biroului unei grădinițe: biroul, contabilitatea și drumul înapoi în portalul grădiniței. */
 function meniuBirouGradinita(g, navLink, grup) {
   const base = `/scoala/${g.id}`;
@@ -767,6 +787,7 @@ function meniuBirouGradinita(g, navLink, grup) {
       ['/hrana', '💰', g.privat ? 'Situația lunară de plată' : 'Hrana pe lună', hrana],
       ['/stimulent', '💶', 'Stimulentul și „Masă sănătoasă”', hrana && !g.privat],
     ].filter((x) => x[3]).map(([cale, ico, text]) => h('a', { href: `/gradinita${cale}?org=${g.gid || g.id}`, title: text, class: 'nav-link' }, h('span', { class: 'ico' }, ico), h('span', { class: 'nav-text' }, text))),
+    grupeGradinitaInMeniu(g.gid || g.id),
     g.privat ? navLink(`${base}/pontaj`, '⏱️', g.role === 'profesor' ? 'Pontajul meu' : 'Pontajul') : null,
     g.privat ? null : grup('birou', '🗂️', g.structura ? 'Biroul școlii coordonatoare' : 'Biroul grădiniței', [
       contabil ? navLink(`${base}/birou`, '🏠', 'Panoul biroului') : null,

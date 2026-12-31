@@ -90,6 +90,22 @@ function temeElev(studentId, zi) {
   });
 }
 
+/**
+ * 🔑 Codul temei scris de animator (din caietul copilului, de pe biletul primit de la învățătoare): pentru copiii fără
+ * legătura familiei, after-school-ul află titlul, lecțiile, materia și termenul temei, ca la „📒 De la învățătoare”, plus
+ * codul (pe care îl are deja), ca să o deschidă copilului pe tableta centrului (/tema/<cod>). Rezultatele nu le vede.
+ */
+function temaDupaCod(cod) {
+  const c = String(cod || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+  const h = c.length >= 6 && c.length <= 10 ? one("SELECT h.title, h.lessons, h.subjects, h.due_on, h.created_at, h.code, h.kind, h.active FROM homework h JOIN organizations o ON o.id = h.org_id WHERE h.code = ? AND o.active = 1 AND o.type = 'scoala'", c) : null;
+  if (!h || !h.active) throw new HttpError(404, 'Nu am găsit tema. Verificați codul scris de copil (6–10 litere și cifre, de pe biletul de la învățătoare).');
+  const C = require('./catalog').catalog();
+  const json = (x) => { try { const v = JSON.parse(x || '[]'); return Array.isArray(v) ? v : []; } catch { return []; } };
+  const lectii = json(h.lessons).map((id) => C.lectie(String(id))).filter(Boolean);
+  const materii = [...new Set([...lectii.map((l) => l.subject), ...json(h.subjects).map(String)])];
+  return { cod: h.code, titlu: String(h.title || '').slice(0, 120), lectii: lectii.slice(0, 3).map((l) => l.titlu), materii: materii.map((m) => C.nume[m] || m).slice(0, 3), materie_as: MATERIE_AS[materii[0]] || 'alta', termen: h.due_on || null, link: `/tema/${h.code}` };
+}
+
 /** Fila „📚 Temele”: la copiii legați de școală, temele de la învățătoare (propuneri pentru animator). */
 function cuTemeScoala(r) {
   if (!r.copii.length) return r;
@@ -102,4 +118,4 @@ function cuTemeScoala(r) {
   return r;
 }
 
-module.exports = { leaga, dezleaga, pentruParinte, temeElev, cuTemeScoala, despreElev, MATERIE_AS };
+module.exports = { leaga, dezleaga, pentruParinte, temeElev, cuTemeScoala, despreElev, temaDupaCod, MATERIE_AS };

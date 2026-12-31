@@ -58,8 +58,10 @@ const TIPURI = {
   cerere: { ic: '✉️', nume: 'Răspuns la o cerere', unde: ['centru', 'scoala'] },
   mesaj: { ic: '💬', nume: 'Mesaj de la învățător', unde: ['scoala'] },
   plata: { ic: '💰', nume: 'Suma de plată și plata primită', unde: ['centru'] },
+  // 🔐 codul de o zi făcut pe pagina familiei ajunge și pe celelalte telefoane ale familiei, ca să-l trimită (doar after-school)
+  predare: { ic: '🔐', nume: 'Codurile de predare de o zi', unde: ['centru'], doar: 'after_school' },
 };
-const ANCORE = { sosire: 'azi', plecare: 'azi', raport: 'seara', anunt: 'anunturi', cerere: 'cereri', mesaj: 'scoala', plata: 'plata' };
+const ANCORE = { sosire: 'azi', plecare: 'azi', raport: 'seara', anunt: 'anunturi', cerere: 'cereri', mesaj: 'scoala', plata: 'plata', predare: 'predare' };
 
 const unde = (familie) => (String(familie).startsWith('s:') ? 'scoala' : 'centru');
 const amprenta = (s) => crypto.createHash('sha256').update(String(s || '')).digest('base64url').slice(0, 32);
@@ -70,7 +72,8 @@ const pentruElev = (studentId) => `s:${Number(studentId)}`;
 /** Felurile de notificări pe care le are familia (cu numele potrivit locului). */
 function tipuriFamilie(familie, tip = null) {
   const u = unde(familie);
-  return Object.entries(TIPURI).filter(([, t]) => t.unde.includes(u)).map(([id, t]) => ({ id, ic: t.ic, nume: u === 'scoala' && t.nume_scoala ? t.nume_scoala : tip === 'after_school' && id === 'raport' ? 'Raportul zilei e gata' : t.nume }));
+  if (!tip && u === 'centru') tip = copil(String(familie).slice(2))?.tip || null;
+  return Object.entries(TIPURI).filter(([, t]) => t.unde.includes(u) && (!t.doar || t.doar === tip)).map(([id, t]) => ({ id, ic: t.ic, nume: u === 'scoala' && t.nume_scoala ? t.nume_scoala : tip === 'after_school' && id === 'raport' ? 'Raportul zilei e gata' : t.nume }));
 }
 
 // ---------------------------------------------------------------- preferințele
@@ -255,6 +258,13 @@ function plecare(c, { zi = aziRo(), la, luat_de: luat }) {
   if (!x || zi !== aziRo()) return null;
   return adauga(pentruCopil(x.id), 'plecare', { cheie: `plecare:c${x.id}:${zi}`, titlu: `👋 ${x.prenume} a plecat ${x.tip === 'after_school' ? 'de la after-school' : 'de la grădiniță'}`, text: `La ora ${la}, cu ${luat}.` });
 }
+/** 🔐 Un cod de o zi făcut de familie: pe pagina ei și pe telefoanele familiei (mama îl face, tata îl poate trimite). */
+function codZi(c, { id, nume, cod, zi = aziRo() }) {
+  const x = copil(c);
+  if (!x || x.tip !== 'after_school') return null;
+  return adauga(pentruCopil(x.id), 'predare', { cheie: `predare:c${x.id}:${zi}:${Number(id)}`, titlu: `🔐 Cod de o zi pentru ${nume}: ${cod}`, text: `Merge doar azi. Trimiteți-i codul persoanei care vine după ${x.prenume}; la plecare, animatorul vede numele, nu codul.` });
+}
+const codZiSters = (copilId, id, zi = aziRo()) => retrage(`predare:c${Number(copilId)}:${zi}:${Number(id)}`);
 const sosireAnulata = (copilId, zi) => retrage(`sosire:c${Number(copilId)}:${zi}`);
 const plecareAnulata = (copilId, zi) => retrage(`plecare:c${Number(copilId)}:${zi}`);
 
@@ -323,5 +333,5 @@ function laScoala(studentIds, { tip, cheie, title, text }) {
 module.exports = {
   TIPURI, PASTRARE_ZILE, MAX_PE_TELEFON_ZI, MAX_TELEFOANE, pentruCopil, pentruElev, tipuriFamilie, preferinte, salveazaPreferinte,
   adauga, retrage, lista, necitite, marcheazaCitite, pentruPagina, pushDisponibil, aboneaza, dezaboneaza, esteAbonat, telefoane, mesajTelefon, curata, linkFamilie,
-  sosire, plecare, sosireAnulata, plecareAnulata, raportCentru, anuntCentru, anuntCentruSters, cerereCentru, plataLuna, plataLunaRedeschisa, plataPrimita, laScoala,
+  sosire, plecare, sosireAnulata, plecareAnulata, codZi, codZiSters, raportCentru, anuntCentru, anuntCentruSters, cerereCentru, plataLuna, plataLunaRedeschisa, plataPrimita, laScoala,
 };

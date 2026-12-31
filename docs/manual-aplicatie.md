@@ -124,17 +124,26 @@ aplicația.”
      🌼 Poienița lui Kooli și 📒 Albumul (`familie-mici-poienita`, v138), 🧲 Fișa de frigider (`familie-mici-frigider`, v138)
    - Unde e ajutorul: **📘 Ajutor** în zona părintelui, **📘 Cum încep?** pe ecranul de intrare
    - 🧱 Atelierul de construit al copilului de 3–6 ani: liber, „Fă ca mine”, construcțiile păstrate (`familie-mici-atelier`, v138)
-   - 🌉 „Azi la grădiniță”: legarea copilului mic de grupa lui, ce trece spre acasă, desfacerea (`familie-mici-gradinita`, v138)
+   - 🌉 „Azi la grădiniță”: legarea copilului mic de grupa lui, ce trece spre acasă, desfacerea (`familie-mici-gradinita`, v138); ziua exactă din programul grupei (după v148)
+   - 🎒 After-school: „📚 Continuați acasă”, materiile temelor de la after-school spre harta copilului (`familie-after-school`, după v148)
    - 🌸 De sezon acasă: runda din Hai la joacă, butonul celor mici, planșele din Atelier (`familie-sezon`, v139)
 8. **Invită un coleg** și perioada gratuită a școlii
 9. **Contul meu**: date, parolă, notificări
 10. **Ce e nou** (pe versiuni)
 11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, programul pe 13 săptămâni, ideile de activități, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
     cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță, sosirea și plecarea (v138), dimineața grupei (v138), opționalele la grădinița privată și plățile primite (v138), notificările familiei (v138),
-    jurnalul de observații, fișa de apreciere și ciorna Raportului descriptiv (v138), acordurile părinților, stimulentul și „Masă sănătoasă”, trusa de pornire (v138), înscrierile online și lista de așteptare, la grădinița privată (v138); 🌟 zilele de sărbătoare în anul grupei (`gradinita-zile-sarbatoare`, v139)
+    jurnalul de observații, fișa de apreciere și ciorna Raportului descriptiv (v138), acordurile părinților, stimulentul și „Masă sănătoasă”, trusa de pornire (v138), înscrierile online și lista de așteptare, la grădinița privată (v138); 🌟 zilele de sărbătoare în anul grupei (`gradinita-zile-sarbatoare`, v139);
+    după v148 (nepublicat): 📘 ajutorul din portal, cu căutarea, „🆕 Ce e nou”, Kooli, versiunea și lucrul fără internet (`gradinita-manual-kooli`); trusa de pornire cu
+    🎤 prezentarea de 5 minute pentru consiliul profesoral și 📌 afișul cu QR spre `/gradinita/parinti` (`gradinita-pornire`); 🎲 Jocul grupei pe telefon,
+    memoria „🌑 Imagine + umbră” și „🐣 Mamă + pui”, „🧩 Ordonează cu 5” la grupa mare (`gradinita-jocul-grupei`); grupele în meniul biroului (`gradinita-biroul`);
+    ziua exactă din program pentru „Azi la grădiniță” (`gradinita-anul-grupei`, `gradinita-pagina-parinte`)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138), notificările familiei (v138),
-    tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138), înscrierile online și lista de așteptare (v138), 🎓 cluburile pe săptămâni (`after-school-cluburi`, v139)
+    tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138), înscrierile online și lista de așteptare (v138), 🎓 cluburile pe săptămâni (`after-school-cluburi`, v139);
+    după v148 (nepublicat): 🚀 trusa de pornire și la after-school, cu prezentarea pentru echipă și afișul cu QR spre `/after-school/parinti` (`after-school-pornire`);
+    📘 ajutorul din portal, cu căutarea, „🆕 Ce e nou”, Kooli și lucrul fără internet (`after-school-manual-kooli`); 🔑 codul temei scris de animator și
+    ✉️ „Invită învățătoarea” (`after-school-teme`); sugestia de la învățătoare dispare după notare (`after-school-teme-invatatoare`); ▦ QR-ul și 📤 trimiterea
+    codului de predare, 🔔 codul de o zi ca notificare (`after-school-coduri-parinte`, `after-school-notificari-parinte`); 📷 scanarea codului la plecare (`after-school-cod-predare`)
 
 ## Unde stau articolele (sursa unică)
 
@@ -144,7 +153,8 @@ aplicația.”
 |---|---|---|---|
 | Școala | pagina „📘 Manualul aplicației” și „❔ Cum fac?” din portalul școlii | `art-scoala.js`, `art-clasa.js`, `art-elevi.js`, `art-birou.js` (prin `index.js`) | la școală știe doar manualul școlii |
 | Acasă | „📘 Ajutor” în zona părintelui, „📘 Cum încep?” pe ecranul de intrare (`public/js/ajutor-familie.js`) | `art-familie.js` | părintele primește doar manualul de acasă |
-| Grădinița | „❔ Cum fac?” în portalul grădiniței (`/gradinita/ajutor`) | `art-gradinita.js` | (Kooli nu e încă în portalul grădiniței) |
+| Grădinița | „❔ Cum fac?” în portalul grădiniței (`/gradinita/ajutor`), cu căutare și „🆕 Ce e nou” | `art-gradinita.js` | în portalul grădiniței știe doar manualul grădiniței (după v148) |
+| After-school | „❔ Cum fac?” în portalul after-school-ului (`/after-school/ajutor`), cu căutare și „🆕 Ce e nou” | `art-after-school.js` | în portalul after-school-ului știe doar manualul after-school-ului (după v148) |
 
 Vizitatorul fără cont (pagina de start) îl întreabă pe Kooli despre școală sau despre acasă, deci Kooli are acolo
 manualele școlii și de acasă. `server/manual.js`: `articole(produs)`, `cauta(…, { produs })`, `caCunostinte(produs)`, cu

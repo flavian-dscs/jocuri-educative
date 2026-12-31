@@ -87,8 +87,9 @@ function createApp() {
       'X-Content-Type-Options': 'nosniff',
       'Referrer-Policy': 'same-origin',
       'X-Frame-Options': 'SAMEORIGIN',
-      // microfonul doar pentru aplicația noastră (citirea cu voce, repetarea la limbi străine); fără cameră și locație
-      'Permissions-Policy': 'camera=(), geolocation=(), microphone=(self), payment=()',
+      // microfonul doar pentru aplicația noastră (citirea cu voce, repetarea la limbi străine); fără locație; camera doar în
+      // portalul after-school-ului (📷 scanarea codului QR de predare, la plecare), nicăieri altundeva
+      'Permissions-Policy': `camera=${/^\/after-school(\/|$)/.test(req.path) && !req.path.startsWith('/after-school/p/') ? '(self)' : '()'}, geolocation=(), microphone=(self), payment=()`,
     });
     // pe HTTPS (live, în spatele proxy-ului): browserul ține minte să vină doar pe HTTPS
     if ((req.get('x-forwarded-proto') || req.protocol).split(',')[0] === 'https') res.set('Strict-Transport-Security', 'max-age=31536000');

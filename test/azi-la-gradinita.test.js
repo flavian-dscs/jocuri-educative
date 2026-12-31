@@ -104,6 +104,25 @@ test('legătura: acordul, doar tema zilei spre acasă, ziua, planul grupei, desf
     Plan.ordine(director, { role: 'director' }, gr, ['constructii', ...I.ORDINEA_ANULUI.filter((x) => x !== 'constructii')]);
     assert.equal(AG.pentruCopil(mic.id).saptamana.id, 'constructii');
     assert.equal(AG.pentruCopil(mic.id).saptamana.titlu, 'Construim împreună');
+    // 5b) ziua exactă din program: bifele activităților din „🗓️ Anul grupei” (o zi sărită ține grupa în urmă)
+    let W = G.azi();
+    while (AG.ziDin(W) !== 3) W = G.ziPlus(W, -1); // ultima miercuri (cel mult acum 6 zile)
+    const actZi = (n) => I.PLANURI.constructii.zile.find((z) => z.zi === n).activitati[0].id;
+    const bifa = (n, zi) => run('INSERT OR REPLACE INTO gr_plan_bife (grupa_id, activitate_id, facut_la) VALUES (?, ?, ?)', gr.id, actZi(n), `${zi} 09:00:00`);
+    run('DELETE FROM gr_plan_bife WHERE grupa_id = ?', gr.id);
+    assert.equal(AG.ziDinProgram(gr.id, 'constructii', W), 3, 'fără bife: ziua din calendar');
+    bifa(1, G.ziPlus(W, -2));
+    assert.equal(AG.ziDinProgram(gr.id, 'constructii', W), 2, 'luni s-a făcut ziua 1, marți nimic: miercuri e ziua 2');
+    bifa(2, W);
+    assert.equal(AG.ziDinProgram(gr.id, 'constructii', W), 2, 'azi a bifat ziua 2');
+    bifa(4, G.ziPlus(W, -1));
+    assert.equal(AG.ziDinProgram(gr.id, 'constructii', G.ziPlus(W, -1)), 4, 'bifele de azi câștigă');
+    assert.equal(AG.ziDinProgram(gr.id, 'constructii', W), 2, 'bifele de azi câștigă și miercuri');
+    run('DELETE FROM gr_plan_bife WHERE grupa_id = ?', gr.id);
+    bifa(5, G.ziPlus(W, -2));
+    assert.equal(AG.ziDinProgram(gr.id, 'constructii', W), 3, 'niciodată înaintea calendarului');
+    assert.equal(AG.ziDinProgram(gr.id, 'constructii', G.ziPlus(W, 3)), null, 'sâmbăta: null');
+    run('DELETE FROM gr_plan_bife WHERE grupa_id = ?', gr.id);
 
     // 6) pagina părinților de la grădiniță: invitația doar la grădiniță și doar cu ACASA_MICI
     const anonim = sesiune('/api');

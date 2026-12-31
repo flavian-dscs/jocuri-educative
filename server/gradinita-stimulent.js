@@ -168,13 +168,30 @@ function pasi(g, B = '/gradinita') {
     { cheie: 'prima_zi', titlu: 'Prima zi: prezența', facut: !!prima, detaliu: prima ? `Prima prezență notată: ${prima.split('-').reverse().join('.')}.` : 'Prezența nu a fost notată încă.', link: cuCopii.length ? primaGrupa(cuCopii) : `${B}/grupe` },
   ];
 }
-function pornire(g, B) {
+// 🎒 Trusa și la after-school (SARCINI r. 237): aceiași pași, cu cuvintele after-school-ului; în locul meniului, 🚶 orele
+// de la școli (tura), iar prima zi se bifează și cu sosirile notate.
+function pasiAS(g, B) {
   const p = pasi(g, B);
+  const cop = one('SELECT COUNT(*) AS n FROM gr_copii WHERE org_id = ? AND activ = 1 AND grupa_id IS NOT NULL', g.id).n;
+  const cuOre = cop ? one('SELECT COUNT(*) AS n FROM as_orar o JOIN gr_copii c ON c.id = o.copil_id WHERE c.org_id = ? AND c.activ = 1 AND c.grupa_id IS NOT NULL AND (o.z1 IS NOT NULL OR o.z2 IS NOT NULL OR o.z3 IS NOT NULL OR o.z4 IS NOT NULL OR o.z5 IS NOT NULL)', g.id).n : 0;
+  const sosire = one('SELECT MIN(p.zi) AS zi FROM as_preluare p JOIN gr_copii c ON c.id = p.copil_id WHERE c.org_id = ?', g.id).zi;
+  return p.map((x) => {
+    const y = { ...x, detaliu: x.detaliu.replace(/grădiniț(a|ei)/g, (m, e) => (e === 'ei' ? 'after-school-ului' : 'after-school-ul')).replace(/educatoare(a)?/g, (m, a) => (a ? 'animatorul' : 'animator')) };
+    if (x.cheie === 'date') return { ...y, titlu: 'Datele after-school-ului', detaliu: y.detaliu.replace(/ Grădiniță.*$/, '') };
+    if (x.cheie === 'educatoare') return { ...y, titlu: 'Animatorii' };
+    if (x.cheie === 'linkuri') return { ...y, titlu: 'Linkurile familiilor' };
+    if (x.cheie === 'meniu') return { cheie: 'tura', titlu: 'Orele de la școli (tura)', facut: cop > 0 && cuOre * 2 >= cop, detaliu: !cop ? 'Adăugați întâi copiii.' : `Orele de ieșire de la școală: ${cuOre} din ${cop} copii.`, link: `${B}/tura/orele` };
+    if (x.cheie === 'prima_zi') return { ...y, titlu: 'Prima zi: sosirile', facut: x.facut || !!sosire, detaliu: x.facut || !sosire ? y.detaliu.replace('Prezența nu a fost notată încă.', 'Sosirile nu au fost notate încă.') : `Prima sosire notată: ${sosire.split('-').reverse().join('.')}.` };
+    return y;
+  });
+}
+function pornire(g, B) {
+  const p = B === '/after-school' ? pasiAS(g, B) : pasi(g, B);
   return { pasi: p, facuti: p.filter((x) => x.facut).length, total: p.length, ascunsa: !!one('SELECT ascunsa FROM gr_pornire WHERE org_id = ?', g.id)?.ascunsa, date: datele(g) };
 }
 /** Pentru prima pagină: doar cifrele. */
-function rezumatPornire(g) {
-  const p = pasi(g);
+function rezumatPornire(g, B = '/gradinita') {
+  const p = B === '/after-school' ? pasiAS(g, B) : pasi(g, B);
   return { facuti: p.filter((x) => x.facut).length, total: p.length, ascunsa: !!one('SELECT ascunsa FROM gr_pornire WHERE org_id = ?', g.id)?.ascunsa };
 }
 const ascunde = (g, da) => run('INSERT INTO gr_pornire (org_id, ascunsa) VALUES (?, ?) ON CONFLICT (org_id) DO UPDATE SET ascunsa = excluded.ascunsa', g.id, da ? 1 : 0);
@@ -182,4 +199,4 @@ const biletTiparit = (grupaId) => run("INSERT INTO gr_bilete_tiparite (grupa_id)
 /** Familia a deschis pagina: data, cel mult o dată pe oră. */
 const vazut = (copilId) => run("UPDATE gr_copii SET vazut_la = datetime('now') WHERE id = ? AND (vazut_la IS NULL OR vazut_la < datetime('now', '-1 hour'))", copilId);
 
-module.exports = { ETICHETA, COLOANE, doarStat, veziTabel, zileLuna, tabel, grupeleOrg, grupaOrg, bifeaza, masaGrupa, csv, datele, salveazaDatele, pasi, pornire, rezumatPornire, ascunde, biletTiparit, vazut };
+module.exports = { ETICHETA, COLOANE, doarStat, veziTabel, zileLuna, tabel, grupeleOrg, grupaOrg, bifeaza, masaGrupa, csv, datele, salveazaDatele, pasi, pornire, rezumatPornire, pasiAS, ascunde, biletTiparit, vazut };
