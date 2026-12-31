@@ -1085,14 +1085,16 @@ export default [
     titlu: 'Am doar linkul de la învățător: cum primesc notificări de la școală?',
     roluri: ['parinte'],
     pagini: [],
-    cuvinte: 'notificari notificare telefon link pagina parintilor fara cont fara aplicatie raportul zilei anunt mesaj invatator raspuns cerere citite preferinte opresc push mobil',
+    cuvinte: 'email rezumat seara confirm adresa dezabonare nu mai primesc notificari notificare telefon link pagina parintilor fara cont fara aplicatie raportul zilei anunt mesaj invatator raspuns cerere citite preferinte opresc push mobil',
     pasi: [
       'Deschideți linkul pentru părinți primit de la învățător. Sub numele copilului, la „🔔 Notificări”, vedeți ce e nou: raportul zilei, anunțurile, mesajele învățătorului și răspunsurile la cereri.',
       'După ce le-ați văzut, apăsați **✓ Marchează citite**.',
       'Ca să alegeți ce primiți, deschideți **⚙️ Ce notificări primiți**, debifați ce nu vă interesează și apăsați **💾 Salvează alegerile**.',
       'Ca să le primiți și pe telefon, apăsați **🔔 Primiți notificări pe telefon** și permiteți notificările când vă întreabă browserul. Pe fiecare telefon al familiei deschideți linkul și apăsați butonul.',
+      'Fără notificări pe telefon? Deschideți **✉️ Pe email**, scrieți adresa și apăsați **✉️ Trimite emailul de confirmare**. În emailul primit apăsați „Confirm adresa”, apoi pe pagina care se deschide butonul **✓ Confirm adresa**. De atunci, seara (după ora 19) primiți un singur email pe zi, cu ce nu ați citit încă pe pagină.',
     ],
     note: [
+      '✉️ Pe email: implicit vine doar dacă nu aveți niciun telefon abonat; la **✉️ Pe email** puteți alege „Mereu” sau „Deloc” și apăsați **💾 Salvează**, ori **🗑️ Scoate adresa**. În fiecare email e linkul „Nu mai primesc emailuri”. Emailul are doar prenumele copilului și vestea; codurile de predare nu vin niciodată pe email. Ce ați debifat la „Ce notificări primiți” nu vine nici pe email. Butonul apare doar dacă platforma are pornite emailurile; pe paginile demo nu pleacă nimic.',
       'Pe un telefon le opriți cu **🔕 Opriți pe acest telefon**. Lista de pe pagină rămâne.',
       'Butonul pentru telefon apare doar dacă platforma are pornite notificările pe telefon. Pe iPhone, ele merg după ce adăugați pagina pe ecranul principal și o deschideți de acolo.',
       'Dacă învățătorul face un link nou, telefoanele abonate cu linkul vechi nu mai primesc nimic: deschideți linkul nou și apăsați din nou butonul.',

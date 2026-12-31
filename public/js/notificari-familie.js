@@ -1,7 +1,8 @@
 // 🔔 Notificările familiei pe pagina părinților (fără cont, cu linkul copilului): grădinița și after-school-ul
 // (/gradinita/p/<cod>, /after-school/p/<cod>) și școala (/parinte/<cod>). Lista cu ce e nou (a ajuns, a plecat cu cine,
 // raportul zilei, anunțuri, răspunsuri, suma de plată), „✓ Marchează citite”, ce vrea familia să primească și, dacă serverul
-// are cheile pentru telefon, „🔔 Primiți notificări pe telefon” (pe mai multe telefoane, oprite oricând).
+// are cheile pentru telefon, „🔔 Primiți notificări pe telefon” (pe mai multe telefoane, oprite oricând) și, dacă serverul
+// trimite emailuri, „✉️ Pe email”: rezumatul zilei, seara, o dată pe zi (adresa se confirmă din emailul primit).
 // Doar pentru adulți: pagina e a familiei. Notificările se șterg după 90 de zile.
 // Folosit de public/js/centru/parinte.js și de public/parinte.html; cere doar h() din ui.js (primit ca parametru).
 
@@ -29,6 +30,7 @@ const STIL = `
 .nf-ok { color: #15803d; font-weight: 800; }
 .nf-eroare { color: #b42318; font-weight: 700; }
 .nf-clopotel { text-decoration: none; font-weight: 800; white-space: nowrap; }
+.nf-email input[type=email] { flex: 1 1 220px; min-width: 0; min-height: 44px; border: 1px solid #cbd5e1; border-radius: 12px; padding: 8px 12px; font: inherit; }
 `;
 function stil() {
   if (document.getElementById('nf-stil')) return;
@@ -154,7 +156,7 @@ export function notificariFamilie(h, { baza, date = null, clasaCard = '', laSchi
         pune(x.notificari);
       });
     };
-    return h('details', {}, h('summary', {}, '⚙️ Ce notificări primiți'), h('p', { class: 'nf-mic' }, 'Ce nu bifați nu mai apare nici aici, nici pe telefon.'), f);
+    return h('details', {}, h('summary', {}, '⚙️ Ce notificări primiți'), h('p', { class: 'nf-mic' }, 'Ce nu bifați nu mai apare nici aici, nici pe telefon, nici pe email.'), f);
   }
 
   function telefon() {
@@ -166,6 +168,49 @@ export function notificariFamilie(h, { baza, date = null, clasaCard = '', laSchi
     return h('div', {},
       h('div', { class: 'nf-rand' }, h('button', { class: 'nf-btn nf-plin', type: 'button', onclick: porneste }, '🔔 Primiți notificări pe telefon')),
       h('p', { class: 'nf-mic' }, `Vin doar vești despre copil, de la ${baza.includes('/parinte/') ? 'școală' : 'centru'}, fără reclame${cate}. Le puteți primi pe mai multe telefoane: deschideți linkul pe fiecare și apăsați butonul.`));
+  }
+
+  // ✉️ pe email: rezumatul zilei, seara (doar dacă serverul trimite emailuri; pe paginile demo nu pleacă nimic)
+  function email() {
+    const e = D.email;
+    if (!e?.trimise) return null;
+    const trimite = (corp, text) => fa(async () => {
+      const x = await cere(`${baza}/notificari/email`, 'POST', corp);
+      mesaj = { ok: true, text: x.deja ? '✓ Adresa era deja confirmată.' : text };
+      pune(x.notificari);
+    });
+    const scoate = () => fa(async () => {
+      if (!confirm('Scoateți adresa de email? Nu mai primiți emailuri; veștile rămân aici, pe pagină.')) return;
+      const x = await cere(`${baza}/notificari/email`, 'DELETE');
+      mesaj = { ok: true, text: 'Am scos adresa. Nu mai pleacă emailuri.' };
+      pune(x.notificari);
+    });
+    let corp;
+    if (e.demo) corp = [h('p', { class: 'nf-mic' }, 'Pe pagina demo emailurile nu pleacă.')];
+    else if (!e.adresa) {
+      const f = h('form', { class: 'nf-rand nf-email' }, h('input', { type: 'email', name: 'email', required: true, maxLength: 160, autocomplete: 'email', placeholder: 'adresa@exemplu.ro', 'aria-label': 'Adresa de email' }), h('button', { class: 'nf-btn nf-plin', type: 'submit' }, '✉️ Trimite emailul de confirmare'));
+      f.onsubmit = (ev) => { ev.preventDefault(); trimite({ email: f.elements.email.value }, `✓ Am trimis un email la ${f.elements.email.value}. Deschideți-l și apăsați „✓ Confirm adresa”.`); };
+      corp = [
+        h('p', { class: 'nf-mic' }, `Nu aveți notificările pe telefon? Primiți seara (după ora ${e.ora}), o dată pe zi, un email cu ce nu ați citit încă aici. Fără reclame; doar prenumele copilului și vestea.`),
+        e.din_inscriere ? h('div', { class: 'nf-rand' }, h('button', { class: 'nf-btn', type: 'button', onclick: () => trimite({ din_inscriere: true }, `✓ Am trimis un email la ${e.din_inscriere}. Deschideți-l și apăsați „✓ Confirm adresa”.`) }, `✉️ Folosiți adresa din cererea de înscriere (${e.din_inscriere})`)) : null,
+        f];
+    } else if (!e.confirmat) {
+      corp = [
+        h('p', {}, `Am trimis un email de confirmare la ${e.adresa}. Deschideți-l și apăsați „✓ Confirm adresa”. Până atunci nu pleacă nimic.`),
+        h('div', { class: 'nf-rand' }, h('button', { class: 'nf-btn', type: 'button', onclick: () => trimite({ retrimite: true }, `✓ Am trimis din nou emailul de confirmare la ${e.adresa}.`) }, '↻ Trimite din nou'), h('button', { class: 'nf-btn', type: 'button', onclick: scoate }, '🗑️ Scoate adresa'))];
+    } else {
+      const f = h('form', { class: 'nf-pref' },
+        ...Object.entries(e.moduri).map(([k, v]) => h('label', {}, h('input', { type: 'radio', name: 'mod', value: k, checked: e.mod === k }), v)),
+        h('div', { class: 'nf-rand' }, h('button', { class: 'nf-btn', type: 'submit' }, '💾 Salvează'), h('button', { class: 'nf-btn', type: 'button', onclick: scoate }, '🗑️ Scoate adresa')));
+      f.onsubmit = (ev) => {
+        ev.preventDefault();
+        fa(async () => { const x = await cere(`${baza}/notificari/email`, 'PUT', { mod: f.elements.mod.value }); mesaj = { ok: true, text: '✓ Am salvat.' }; pune(x.notificari); });
+      };
+      corp = [
+        h('p', { class: e.primeste ? 'nf-ok' : 'nf-mic' }, e.primeste ? `✉️ Seara (după ora ${e.ora}) primiți pe ${e.adresa} rezumatul zilei, dacă e ceva nou.` : e.mod === 'nu' ? `Pe ${e.adresa} nu vin emailuri (ați ales „Deloc”).` : `Acum nu vin emailuri pe ${e.adresa}: primiți notificările pe telefon.`),
+        h('p', { class: 'nf-mic' }, 'Rezumatul pe email:'), f];
+    }
+    return h('details', { class: 'nf-email-bloc', open: !!e.adresa && !e.confirmat }, h('summary', {}, '✉️ Pe email'), ...corp.filter(Boolean));
   }
 
   function deseneaza() {
@@ -183,6 +228,7 @@ export function notificariFamilie(h, { baza, date = null, clasaCard = '', laSchi
       noi ? h('div', { class: 'nf-rand' }, h('button', { class: 'nf-btn', type: 'button', onclick: () => fa(async () => { const x = await cere(`${baza}/notificari/citite`, 'POST', {}); mesaj = null; pune(x.notificari); }) }, '✓ Marchează citite')) : null,
       mesaj ? h('p', { class: mesaj.ok ? 'nf-ok' : 'nf-eroare', role: mesaj.ok ? 'status' : 'alert' }, mesaj.text) : null,
       telefon(),
+      email(),
       preferinte(),
       h('p', { class: 'nf-mic' }, 'Notificările se șterg singure după 90 de zile.')].filter(Boolean)); // replaceChildren ar scrie „null”
   }

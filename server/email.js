@@ -12,10 +12,10 @@ function setTransport(fn) {
 }
 const configurat = () => Boolean(transport || (process.env.BREVO_API_KEY && process.env.EMAIL_FROM));
 
-async function trimite({ to, subject, html, text }) {
+async function trimite({ to, subject, html, text, headers = null }) {
   // conturile școlii demo (server/demo-scoala.js) au adrese inventate: nu le scriem
   if (require('./demo-scoala').eDemo(to)) return false;
-  if (transport) return transport({ to, subject, html, text });
+  if (transport) return transport({ to, subject, html, text, ...(headers ? { headers } : {}) });
   if (!configurat()) {
     console.log(`[email] neconfigurat; nu trimit „${subject}” către ${to.replace(/^(.).*@/, '$1…@')}`);
     return false;
@@ -24,7 +24,7 @@ async function trimite({ to, subject, html, text }) {
     const r = await fetch('https://api.brevo.com/v3/smtp/email', {
       method: 'POST',
       headers: { 'api-key': process.env.BREVO_API_KEY, 'Content-Type': 'application/json', accept: 'application/json' },
-      body: JSON.stringify({ sender: { email: process.env.EMAIL_FROM, name: process.env.EMAIL_NUME || 'sKOOLplay' }, to: [{ email: to }], subject, htmlContent: html, textContent: text }),
+      body: JSON.stringify({ sender: { email: process.env.EMAIL_FROM, name: process.env.EMAIL_NUME || 'sKOOLplay' }, to: [{ email: to }], subject, htmlContent: html, textContent: text, ...(headers ? { headers } : {}) }),
     });
     if (!r.ok) {
       console.error('[email] Brevo a refuzat:', r.status, (await r.text()).slice(0, 300));

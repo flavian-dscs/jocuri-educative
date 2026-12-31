@@ -178,6 +178,13 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     Decizii: fără calendar (următoarea e prima nefăcută, o zi sărită nu contează); lista are doar „🌱 Încă exersăm” /
     „🌳 Știe deja” (fără „nu știe”, fără total), o vede doar părintele cu PIN; abțibildurile nu se pierd; copilul poate
     bifa singur, anularea doar părintele; se încarcă doar la deschidere (pornirea /mici nu crește).
+  - ✅ (val2e, 31.12) 3. ☀️ Tabăra și programul de vacanță (after-school): meniul „☀️ Tabăra și vacanța”; programul (numele, descrierea,
+    programul unei zile), săptămânile (cel mult 7 zile, fără sâmbătă/duminică; tema, locurile, prețul), activitățile zilei din „💡 Idei
+    după teme” (alese sau „✨ Completează din idei”, câte trei din domenii diferite), înscrierea de pe pagina familiei (cât e „deschis”
+    și săptămâna n-a început; peste locuri, lista de așteptare, cu promovarea automată și notificarea ☀️), prețul în situația lunară
+    (linia „☀️ …”, în luna în care începe săptămâna; în CSV „Tabără: …”), prezența obișnuită (gr_prezenta, „a ajuns” la familie),
+    programul de tipărit, demo-ul. Hotărâri: zilele libere ale centrului rămân zile de tabără (tabăra e tocmai în vacanță); familia
+    renunță doar până în ziua dinaintea săptămânii; fără plată online (nu e hotărâtă). Articolele `after-school-tabara`, `-tabara-parinte`.
 - [x] Hotărârile lui Flavian (30.12) pentru §5.1: poveștile din Biblie la școală rămân, cu același comutator al directorului (v141);
   recunoașterea vocii la citire: da, începem acasă (de făcut); plata online: nu încă; albumul foto al grupei: pozele se păstrează 1 an
   (de făcut, nu există încă); grădinița privată: plata în plus se scade singură din luna următoare (v141).
@@ -723,8 +730,22 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
   când sunt puse (fără ele își generează cheile în bază, ca până acum). **De făcut de Flavian: cheile puse în Render** (se generează o
   dată, de exemplu cu `npx web-push generate-vapid-keys`; dacă aplicația de acasă are deja chei în bază, se pun acelea, ca
   telefoanele abonate să meargă mai departe: le vede administratorul în panou).
-- [ ] Rămân pentru mai târziu: email pentru familiile fără aplicație (n-avem adresa lor), notificări pentru codul de o zi (🔐) și
-  „copilul nu a ajuns încă” (are nevoie de ora obișnuită a fiecărui copil).
+- [x] ✅ (val2e, după v148) **✉️ Pe email**, pentru familiile fără aplicație: pe pagina copilului (grădinița, after-school-ul,
+  școala), la „🔔 Notificări”, familia își scrie adresa (sau o ia din cererea de înscriere) și o confirmă din emailul primit
+  (`/email-familie/<jeton semnat>`: linkul doar arată, butonul confirmă). Codul: `server/notificari-familii.js` (partea ✉️),
+  `server/routes/email-familie.js`, testul `test/notificari-email.test.js`. Prin `server/email.js` (Brevo; fără chei doar se notează).
+  Decizii luate de mine: **un singur email pe zi, seara (după ora 19), cu ce e nou și necitit pe pagină** (rezumatul zilei), nu câte
+  un email pe veste; implicit („auto”) doar dacă familia nu are niciun telefon abonat, cu alegerea „Mereu” / „Deloc”; ce e oprit la
+  „⚙️ Ce notificări primiți” nu intră nici în email; **codurile de predare (🔐) nu pleacă niciodată pe email**; în email doar
+  prenumele copilului și vestea; fiecare email are „Nu mai primesc emailuri” (semnat, și ca antet List-Unsubscribe); cel mult 3
+  emailuri de confirmare pe zi; un link nou al familiei cere adresa confirmată din nou; centrele și școlile demo nu trimit nimic;
+  secțiunea apare doar dacă serverul trimite emailuri (`BREVO_API_KEY`, `EMAIL_FROM`). Codul de o zi (🔐) era deja notificare.
+- [x] ✅ (val2e, după v148) **⏰ „Copilul nu a ajuns încă”** (grădinița și after-school-ul): ora obișnuită de sosire, opțională, pe
+  copil (🕗 la „🚪 Sosire și plecare” sau de familie, pe pagina ei). Într-o zi de lucru (fără weekend și zilele libere ale centrului),
+  la 15 minute după ora lui, copilul nenotat (nici sosit, nici prezent sau absent), fără absență/învoire anunțată și (la after-school)
+  fără tură de preluare în ziua aceea, apare cu „⏰ Nu a ajuns încă” în grupă și pe prima pagină (cardul se actualizează singur la 3
+  minute). Decizie luată de mine: **întâi doar personalul, în portal; familiei nu i se trimite nimic automat** (omul de la centru
+  hotărăște dacă sună). Alerta ține 3 ore de la ora obișnuită (apoi rămâne doar „📋 Prezența de azi nu e notată”).
 
 ## 🗺️ Expediția grupei (after-school) și a clasei (școala), v138 (29.12.2026)
 - [x] Hărți: „Expediția prin România” (36 de opriri după plecare, de la București la Alba Iulia) și „În jurul lumii” (30 de opriri);

@@ -240,6 +240,7 @@ function preluare(d, cod, reia) {
   };
   return card(tx('🚪 Azi la grădiniță'),
     !a && [0, 6].includes(new Date(`${azi()}T12:00:00Z`).getUTCDay()) ? null : h('p', {}, tx(!a ? (p.absent_azi ? `Pentru azi, grădinița a notat o absență pentru ${d.copil.prenume}.` : `${d.copil.prenume} nu a ajuns încă azi la grădiniță.`) : a.plecat_la ? `A sosit la ${a.sosit_la} și a plecat la ${a.plecat_la}, cu ${a.luat_de}.` : `A sosit la ${a.sosit_la}. E la grădiniță.`)),
+    oraSosire(d, cod, reia),
     h('h3', {}, '👥 Cine poate veni după copil'),
     p.persoane.length
       ? h('ul', { class: 'g-lista g-persoane' }, ...p.persoane.map((x) => h('li', { class: 'g-rand' },
@@ -252,6 +253,23 @@ function preluare(d, cod, reia) {
     p.persoane.length < (p.max || 8) ? h('div', {}, deschide, loc) : h('p', { class: 'g-mic' }, `Pe listă pot fi cel mult ${p.max} persoane.`),
     h('p', { class: 'g-mic' }, tx('Dacă azi vine altcineva, o singură dată, scrieți mai jos, la „🚸 Cine îl ia azi”, numele și prenumele persoanei. Pe cineva trecut de grădiniță îl scoate de pe listă doar educatoarea: scrieți-i la „✉️ Alt mesaj pentru educatoare”.')),
     AS ? coduriPredare(d, cod, reia) : null);
+}
+/** 🕗 Ora la care ajunge de obicei copilul (opțional): dacă într-o zi întârzie mult, personalul vede și vă poate suna. */
+function oraSosire(d, cod, reia) {
+  const p = d.preluare;
+  const ora = h('input', { type: 'time', value: p.ora_sosire || '', 'aria-label': 'Ora obișnuită de sosire' });
+  const mes = h('div', { 'aria-live': 'polite' });
+  const salveaza = async (v, buton) => {
+    buton.disabled = true;
+    try { await api.put(`${B}/p/${encodeURIComponent(cod)}/ora-sosire`, { ora: v }); reia(); } catch (ex) { mes.replaceChildren(h('p', { class: 'g-eroare', role: 'alert' }, ex.message)); buton.disabled = false; }
+  };
+  return h('details', { class: 'g-ora-obisnuita' },
+    h('summary', {}, p.ora_sosire ? `🕗 De obicei ajunge la ${p.ora_sosire}` : '🕗 La ce oră ajunge de obicei? (opțional)'),
+    h('p', { class: 'g-mic' }, tx(`Dacă într-o zi ${d.copil.prenume} nu ajunge la 15 minute după ora aceasta și nu ați anunțat absența, educatoarea vede în portal că nu a ajuns încă și vă poate suna. Nu primiți niciun mesaj automat.`)),
+    h('div', { class: 'g-rand' }, ora,
+      h('button', { class: 'g-btn alb mic', type: 'button', onclick: (e) => salveaza(ora.value, e.currentTarget) }, '💾 Salvează ora'),
+      p.ora_sosire ? h('button', { class: 'g-btn alb mic', type: 'button', onclick: (e) => salveaza('', e.currentTarget) }, 'Fără oră') : null),
+    mes);
 }
 /** 🔐 Codurile de predare: doar familia le vede. Fiecare persoană de pe listă are un cod; „cod de o zi” pentru cineva care vine o dată. */
 function coduriPredare(d, cod, reia) {
@@ -337,7 +355,7 @@ function lunaPlata(x, d) {
         x.taxa && !x.program_text ? rand('Taxa lunară', lei(x.taxa)) : null,
         x.brut ? rand(tx(`${P ? 'Masa: ' : ''}${x.zile} zile de grădiniță × ${lei(x.tarif)}`), lei(x.brut)) : null,
         x.report_zile ? rand(`Minus ${x.report_zile} ${x.report_zile === 1 ? 'zi' : 'zile'} de absență din ${numeLuna(lunaAnt(x.luna))}`, `−${lei(x.report_bani)}`) : null,
-        ...optionale.map((o) => rand(o.grup ? o.nume : `Opțional: ${o.nume}`, lei(o.pret))),
+        ...optionale.map((o) => rand(o.grup || o.tabara ? o.nume : `Opțional: ${o.nume}`, lei(o.pret))),
         x.frati ? rand('Reducerea pentru frați', `−${lei(x.frati)}`) : null,
         x.scutire ? rand(`${P ? 'Reducere' : 'Scutire'}: ${x.scutire}%`, `−${lei(x.reducere || 0)}`) : null, // suma în lei, ca rândurile să dea totalul (testarea v139)
         x.credit ? rand('Plătit în plus luna trecută', `−${lei(x.credit)}`) : null, // 💵 se scade singur, după reducere

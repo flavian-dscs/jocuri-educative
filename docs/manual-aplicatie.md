@@ -135,6 +135,7 @@ aplicația.”
      la marginea din dreapta (testarea E-05…E-12)
    - Premium (pe copil, cu reducerile pentru frați după promoție; un profil de copil pe un singur dispozitiv o dată); duelul live părinte–copil; prietenii copilului
    - „🧭 Harta mea”, „📊 Săptămâna”, bănuții, promisiunea, legarea de școală, mesajele
+   - 🔔 Notificările de pe pagina părinților cu linkul de la învățător, cu ✉️ rezumatul zilei pe email pentru cei fără telefon abonat (`familie-notificari-link`, după v148)
    - 🏙️ Orașul sKOOLplay și casele personajelor de pe Strada personajelor (`familie-oras`, v129)
    - 🎓 Școala jocurilor: domino, Sudoku, integrame și jocurile de masă în doi (Moara, Mancala, Pătrățelele, Damele, Cinci la rând,
      Perechi): lecțiile „Cum se joacă?”, Kooli pe 3 niveluri care joacă pe telefon, jocul în doi pe același telefon, insigna,
@@ -159,7 +160,9 @@ aplicația.”
     🎤 prezentarea de 5 minute pentru consiliul profesoral și 📌 afișul cu QR spre `/gradinita/parinti` (`gradinita-pornire`); 🎲 Jocul grupei pe telefon,
     memoria „🌑 Imagine + umbră” și „🐣 Mamă + pui”, „🧩 Ordonează cu 5” la grupa mare (`gradinita-jocul-grupei`); grupele în meniul biroului (`gradinita-biroul`);
     ziua exactă din program pentru „Azi la grădiniță” (`gradinita-anul-grupei`, `gradinita-pagina-parinte`); 🖨️ harta anului tipărită pe A3, pe lat, pentru peretele grupei (`gradinita-harta-anului`);
-    poveștile grupei mari (5–6 ani: una de 5 ani și una de 6 ani pe săptămână, luni și marți în Jocul grupei; în `gradinita-saptamani` și `gradinita-jocul-grupei`)
+    poveștile grupei mari (5–6 ani: una de 5 ani și una de 6 ani pe săptămână, luni și marți în Jocul grupei; în `gradinita-saptamani` și `gradinita-jocul-grupei`);
+    ✉️ notificările familiei și pe email, cu rezumatul zilei seara (`gradinita-notificari-parinte`); ⏰ ora obișnuită de sosire
+    și „Nu a ajuns încă”, doar pentru personal (`gradinita-sosire-plecare`)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138), notificările familiei (v138),
     tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138), înscrierile online și lista de așteptare (v138), 🎓 cluburile pe săptămâni (`after-school-cluburi`, v139);
@@ -167,6 +170,10 @@ aplicația.”
     📘 ajutorul din portal, cu căutarea, „🆕 Ce e nou”, Kooli și lucrul fără internet (`after-school-manual-kooli`); 🔑 codul temei scris de animator și
     ✉️ „Invită învățătoarea” (`after-school-teme`); sugestia de la învățătoare dispare după notare (`after-school-teme-invatatoare`); ▦ QR-ul și 📤 trimiterea
     codului de predare, 🔔 codul de o zi ca notificare (`after-school-coduri-parinte`, `after-school-notificari-parinte`); 📷 scanarea codului la plecare (`after-school-cod-predare`)
+    după v148 (nepublicat): ✉️ notificările familiei și pe email, cu rezumatul zilei seara (`after-school-notificari-parinte`); ⏰ ora obișnuită de sosire
+    și „Nu a ajuns încă”, doar pentru personal (`after-school-sosire-plecare`); ☀️ tabăra și programul de vacanță: săptămânile cu tema, locurile și prețul,
+    activitățile din „💡 Idei după teme”, lista de așteptare, prețul în situația lunară, prezența, programul de tipărit și înscrierea de pe pagina familiei
+    (`after-school-tabara`, `after-school-tabara-parinte`)
 
 ## Unde stau articolele (sursa unică)
 
