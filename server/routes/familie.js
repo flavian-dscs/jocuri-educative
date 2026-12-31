@@ -292,6 +292,7 @@ function copilOut(s) {
     promisiune: Pr.stare(s.id),
     kooli: require('../kooli').profil(s.id),
     setari: SC.pentru(s.id, F.gradeOf(s)),
+    citire_voce: require('../citire-voce').activ(s.id), // 📖 Citesc cu voce tare: doar dacă l-a pornit părintele
     timp_bonus: TB.stare(s.id),
     joaca_libera: (({ activ, minute, folosit_sec, deblocat }) => ({ activ, minute, folosit_min: Math.round(folosit_sec / 60), deblocat }))(JL.stare(s)), // 🎈 pentru zona părintelui
     rapoarte_anuale: require('../raport-cp').trimiseParintelui(s.id),
@@ -596,6 +597,24 @@ router.put('/copii/:id/setari', (req, res) => {
   const bonus = TB.salveaza(s.id, b);
   res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id), bonus, joaca_libera: jlParinte(s) });
 });
+// ---------- 📖 Citesc cu voce tare (pilot acasă): acordul părintelui și doar numerele citirii ----------
+// Nicio înregistrare: vocea nu ajunge aici, nici textul auzit. Fără acordul din zona părintelui nu se salvează nimic.
+const CV = require('../citire-voce');
+router.get('/copii/:id/citire-voce', (req, res) => {
+  const p = zonaParinte(req);
+  res.json(CV.pentruParinte(copilul(req, p)));
+});
+router.put('/copii/:id/citire-voce/acord', (req, res) => {
+  const p = zonaParinte(req);
+  const s = copilul(req, p);
+  if (Produse.esteMic(s)) throw new HttpError(400, 'Citirea cu voce tare e pentru copiii de 6–10 ani.');
+  res.json({ acord: CV.seteaza(s, p.id, req.body || {}) });
+});
+router.delete('/copii/:id/citire-voce', (req, res) => {
+  const p = zonaParinte(req);
+  res.json(CV.sterge(copilul(req, p)));
+});
+router.post('/copii/:id/citire-voce', (req, res) => res.json(CV.salveaza(copilul(req), req.body || {})));
 // ---------- timp câștigat cu întrebări (pornit de părinte) ----------
 router.get('/copii/:id/timp-bonus', (req, res) => {
   const s = copilul(req);
@@ -692,6 +711,8 @@ const trimiteMp3 = (res, mp3, mesaj) => {
 // orice text citit de Kooli: întrebarea, fiecare variantă de răspuns
 router.get('/copii/:id/voce.mp3', async (req, res) => {
   const s = copilul(req);
+  // 📖 gata=1: doar o înregistrare care există deja (Citesc cu voce tare, „🔊 Ascultă cuvântul”); nu se face voce nouă
+  if (req.query.gata === '1') return trimiteMp3(res, await require('../kooli').voceText(req.query.t, voceaCeruta(req, s), `copil:${s.id}`, { doarGata: true }), 'Nu avem încă înregistrarea.');
   // 503: serverul nu are vocea lui Kooli deloc (fără cheie): aplicația trece pe vocea dispozitivului
   if (!process.env.ELEVENLABS_API_KEY) return res.status(503).json({ error: 'Vocea lui Kooli nu e disponibilă acum.' });
   trimiteMp3(res, await require('../kooli').voceText(req.query.t, voceaCeruta(req, s), `copil:${s.id}`), 'Vocea lui Kooli nu e disponibilă acum.');

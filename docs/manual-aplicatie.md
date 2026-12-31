@@ -128,6 +128,14 @@ aplicația.”
      cu cel mult 3 povești de noapte bună în seara aceea; manualul spune exact ce e pe ecran, testarea E-11)
    - Setările copilului (jocul în direct cu prietenii, 🎤 Repetarea la microfon); camerele în direct: musafirii care nu sunt
      prieteni între ei se văd doar cu prenumele și inițiala, doar reacții din listă, nicio legătură după cameră (`familie-setari-joc`)
+   - 📖 Citesc cu voce tare (pilot, 6–10 ani, după v148): oprit până îl pornește părintele din ⚙️ Setări, cu explicația că
+     recunoașterea o face serviciul browserului / telefonului (pe Android și în Chrome sunetul poate ajunge la Google, pe iPhone
+     la Apple; pe unele dispozitive, direct pe dispozitiv) și cu bifa „Am citit și sunt de acord”; nimic înregistrat, la server
+     doar numerele (ziua, cartea, cuvinte, acuratețea, cuvinte pe minut); graficul săptămânii doar pentru părinte, oprire și
+     ștergerea rezultatelor (`familie-citesc-voce-pornire`). Copilul: cărțile de citit pe clase, cuvintele verzi pe rând,
+     „🔁 Mai încearcă” la cuvintele sărite (fără roșu), „🔊 Ascultă” doar cu înregistrarea existentă, steluțe și „Bravo, ai citit
+     tot!”; fără recunoașterea vocii: „Pe acest telefon nu merge încă” și poveștile obișnuite (`familie-citesc-voce-copil`).
+     Test: `test/citire-voce.test.js`.
    - 🎯 Nivelul potrivit și la Întrebări cu Kooli, Bătălia Culorilor, Grădina, timpul câștigat, Marea provocare și casele din
      Orașul Isteț; nu și la CP (exercițiile lecțiilor n-au variante mai ușoare / mai grele) (`familie-nivel-potrivit`)
    - Ferestrele de confirmare ale aplicației (în locul celor ale browserului), întoarcerea după un joc cu un prieten acolo de

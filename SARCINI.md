@@ -168,10 +168,28 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   privată și la after-school ⚖️; 10. studiul de eficacitate; 11. „Gata pentru clasa pregătitoare”; 12. panoul primăriei;
   13. albumul grupei și portofoliul ⚖️; 14. limba familiei (maghiară întâi); 15. „Citesc cu voce tare”, pilot acasă ⚖️.
 - [x] Hotărârile lui Flavian (30.12) pentru §5.1: poveștile din Biblie la școală rămân, cu același comutator al directorului (v141);
-  recunoașterea vocii la citire: da, începem acasă (de făcut); plata online: nu încă; albumul foto al grupei: pozele se păstrează 1 an
+  recunoașterea vocii la citire: da, începem acasă (✅ pilotul „📖 Citesc cu voce tare”, val2g, mai jos); plata online: nu încă; albumul foto al grupei: pozele se păstrează 1 an
   (de făcut, nu există încă); grădinița privată: plata în plus se scade singură din luna următoare (v141).
 - [ ] Încă deschise din §5.1: traducerea textului liber (i-am explicat lui Flavian ce înseamnă); „Miniclass” (i-am dat contextul);
   oferta pentru grădinițele de stat (Flavian nu știe încă).
+- [x] 📖 „Citesc cu voce tare”, pilot acasă (6–10 ani), gata (val2g, 31.12): plăcuța copilului apare doar după acordul
+  părintelui din ⚙️ Setări; copilul alege o carte din cele 372 de cărți de citit (pe clase, CP–a IV-a), citește pagină cu pagină,
+  cuvintele se fac verzi pe rând (recunoașterea vocii a browserului, `ro-RO`), cele sărite au un semn portocaliu blând și
+  „🔁 Mai încearcă” (fără roșu, fără „greșit”), „🔊 Ascultă” doar dacă există deja înregistrarea (ruta `voce.mp3?gata=1` nu
+  face voce nouă), steluțe 1–3 și „Bravo, ai citit tot!”. Părintele: graficul ultimelor 7 zile (cuvinte pe minut) și tabelul cu
+  acuratețea, oprire, „🗑️ Șterge rezultatele”. Fără recunoașterea vocii (Firefox, unele iPhone-uri): „Pe acest telefon nu
+  merge încă” și poveștile obișnuite. Cod: `public/js/citire-voce.js`, potrivirea `public/js/citire-voce-potrivire.mjs`,
+  serverul `server/citire-voce.js`; test `test/citire-voce.test.js`; manual `familie-citesc-voce-pornire`, `familie-citesc-voce-copil`.
+  - Hotărârile de confidențialitate (luate la implementare): nimic înregistrat (fără MediaRecorder/getUserMedia), nici textul
+    auzit nu pleacă la server: doar numerele (ziua, cartea, cuvinte, citite, „aproape”, secunde; acuratețea și cuvintele pe minut
+    le socotește serverul); fără acordul părintelui serverul refuză (403) și nu păstrează nimic; acordul cere bifa „Am citit și
+    sunt de acord” și se ține cu data și versiunea textului (`text_acord`); unde dispozitivul poate recunoaște direct pe
+    dispozitiv (Chrome nou cu limba română), ascultăm doar acolo; altfel serviciul browserului, spus părintelui pe față (Android
+    și Chrome → Google, iPhone → Apple); copilul nu vede numerele; frână 40 de rezultate pe zi; vocea dispozitivului nu se
+    folosește. Acuratețea: cuvintele „aproape” (diacritice, o literă la cuvinte de 4+ litere) la jumătate.
+  - [ ] ⚖️ Înainte de lansarea publică (din pilot): un avocat să citească textul acordului din ⚙️ Setări și articolul din
+    manual (GDPR: date despre copii, trimiterea sunetului la Google/Apple prin serviciul browserului); la schimbarea textului,
+    `TEXT_ACORD` din `server/citire-voce.js` crește.
 
 ## 🧭 Testul navigării grădiniței (agent, 28.12.2026)
 - [x] Administratorul: biroul din grădinița demo → meniul grădiniței (nu meniul mare al școlii).

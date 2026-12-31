@@ -691,6 +691,7 @@ async function setariCopil(c, salvat = '') {
       h('p', { class: 'f-mic' }, '🔒 Vocea copilului nu se înregistrează, nu se salvează și nu se trimite la noi sau altundeva: este recunoscută doar pe telefon, tabletă sau calculator. Microfonul pornește doar când copilul apasă butonul și se oprește singur după câteva secunde.'),
       comutator('microfon', 'Repetarea la microfon', 'butonul „🎤 Spune și tu” la cuvintele din limbile străine'),
       stareMicrofonAici()),
+    cardCitescVoce(c),
   );
 }
 
@@ -734,6 +735,15 @@ async function jocuriParinte(c) {
   );
 }
 
+/** 📖 Citesc cu voce tare, în setările copilului: explicația, acordul, săptămâna (citire-voce.js). */
+function cardCitescVoce(c) {
+  const loc = h('div', {});
+  import('./citire-voce.js').then((CV) => {
+    const el = CV.cardParinte(c, { api, card, intreaba: (t) => intreaba(t, { da: 'Șterg', pericol: true }) });
+    if (el) loc.replaceWith(el);
+  }).catch(() => loc.replaceChildren(card(h('h2', {}, '📖 Citesc cu voce tare'), eroare('Nu s-a putut încărca. Verificați internetul.'))));
+  return loc;
+}
 /** Pe ce limbi poate asculta ACEST dispozitiv (doar recunoaștere pe dispozitiv). */
 function stareMicrofonAici() {
   const loc = h('p', { class: 'f-mic' }, 'Verific dacă merge pe acest dispozitiv…');
@@ -5159,6 +5169,22 @@ const ctxNoapte = () => ({
 });
 // poveștile de noapte bună alese de copil la ora de culcare: la ieșire, înapoi la „Noapte bună”
 const ctxNoapteCopil = (c) => ({ ...ctxNoapte(), copii: [c], inapoi: () => acasa(c), dupaIesire: () => acasa(c) });
+/** 📖 Citesc cu voce tare (pilot): copilul citește o carte, telefonul luminează cuvintele citite. Nimic înregistrat. */
+async function citescFamilie(c) {
+  Kooli.cititor?.opreste?.();
+  try {
+    const CV = await import('./citire-voce.js');
+    // 🔊 la un cuvânt: doar înregistrarea care există deja pe server (Geo, vocea poveștilor), fără voce nouă
+    const inregistrare = async (cuv) => {
+      const url = `/api/familie/copii/${c.id}/voce.mp3?gata=1&r=3&v=B&t=${encodeURIComponent(cuv)}`;
+      const r = await fetch(url).catch(() => null);
+      return r?.ok ? URL.createObjectURL(await r.blob()) : null;
+    };
+    await CV.citescEcran(c, { pagina, api, inapoi: () => acasa(c), confetti: confettiSimplu, kooliPoza: Kooli.pozaKooli(c), citesteNormal: () => povestiEcran(c), inregistrare });
+  } catch {
+    pagina(card(h('p', { class: 'f-centru' }, '📖 „Citesc cu voce tare” nu s-a putut deschide. Verifică internetul.'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Înapoi'))));
+  }
+}
 /** ⚡ Kooli Fulger: benzile desenate animate, volumul clasei copilului (și cele de dinainte). */
 async function benziFamilie(c) {
   Kooli.cititor?.opreste?.();
@@ -5214,6 +5240,8 @@ function jocuriCard(c) {
     h('button', { class: 'f-joc atelier', onclick: () => atelier(c) }, h('span', { class: 'ic' }, '🎨'), h('b', {}, 'Atelierul de pictură'), h('small', {}, 'Sute de planșe de pictat')),
     h('a', { class: 'f-joc lectii', href: `/lectie-animata.html?copil=${c.id}` }, h('span', { class: 'ic' }, '🎬'), h('b', {}, 'Lecții animate'), h('small', {}, 'Cu profesorii materiilor ⭐')),
     h('button', { class: 'f-joc povesti', onclick: cuTimp(() => povestiEcran(c)) }, h('span', { class: 'ic' }, '📚'), h('b', {}, 'Povești'), h('small', {}, 'Ascultă, citește, răspunde')),
+    // 📖 Citesc cu voce tare: doar dacă l-a pornit părintele (acordul din ⚙️ Setări)
+    c.citire_voce ? h('button', { class: 'f-joc citesc', onclick: cuTimp(() => citescFamilie(c)) }, h('span', { class: 'ic' }, '📖'), h('b', {}, 'Citesc cu voce tare'), h('small', {}, 'Citești tu, eu ascult')) : null,
     h('button', { class: 'f-joc benzi', onclick: cuTimp(() => benziFamilie(c)) }, h('span', { class: 'ic' }, '⚡'), h('b', {}, 'Kooli Fulger'), h('small', {}, 'Benzi desenate · episod nou lunea')),
     EU?.desene ? h('button', { class: 'f-joc desene', onclick: cuTimp(() => deseneFamilie(c)) }, h('span', { class: 'ic' }, '📺'), h('b', {}, 'Desene cu Kooli'), h('small', {}, 'Desene animate de 5 minute')) : null,
     h('button', { class: 'f-joc scriem', onclick: cuTimp(() => scriemFamilie(c)) }, h('span', { class: 'ic' }, '✍️'), h('b', {}, 'Scriem'), h('small', {}, 'Litere și cifre cu degetul')),
