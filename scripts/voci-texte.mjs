@@ -113,7 +113,7 @@ async function colecteazaMuzeu(C) {
     for (const x of d.exponate) {
       C.spune(x.nume, 'muzeu');
       for (const f of x.fapte || []) C.spune(f, 'muzeu');
-      C.spune(`Bravo! ${x.nume} e acum în vitrina ta!`, 'muzeu');
+      C.spune(`Bravo! ${x.nume} ${x.plural ? 'sunt' : 'e'} acum în vitrina ta!`, 'muzeu');
       C.spune(`Corect! ${x.nume}.`, 'muzeu');
       C.spune(`Eram ${x.nume}.`, 'muzeu');
       C.spune(x.ghicitoare, 'muzeu');

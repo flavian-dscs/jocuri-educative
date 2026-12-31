@@ -284,6 +284,7 @@
     {
       "id": "opincile",
       "nume": "Opincile",
+      "plural": true,
       "emoji": "👞",
       "categorie": "port-popular",
       "din_romania": true,
@@ -314,6 +315,7 @@
     {
       "id": "ouale-incondeiate",
       "nume": "Ouăle încondeiate",
+      "plural": true,
       "emoji": "🥚",
       "categorie": "obiceiuri",
       "din_romania": true,
@@ -614,6 +616,7 @@
     {
       "id": "blidele-de-lut",
       "nume": "Blidele de lut",
+      "plural": true,
       "emoji": "🥣",
       "categorie": "casa",
       "din_romania": true,
@@ -764,6 +767,7 @@
     {
       "id": "sarmalele",
       "nume": "Sarmalele",
+      "plural": true,
       "emoji": "🥬",
       "categorie": "casa",
       "din_romania": true,
@@ -1424,6 +1428,7 @@
     {
       "id": "bisericile-de-lemn-din-maramures",
       "nume": "Bisericile de lemn din Maramureș",
+      "plural": true,
       "emoji": "⛪",
       "categorie": "casa",
       "din_romania": true,
@@ -1874,6 +1879,7 @@
     {
       "id": "casele-pictate-din-ciocanesti",
       "nume": "Casele pictate din Ciocănești",
+      "plural": true,
       "emoji": "🎨",
       "categorie": "casa",
       "din_romania": true,
@@ -1904,6 +1910,7 @@
     {
       "id": "satele-cu-biserici-fortificate",
       "nume": "Satele cu biserici fortificate",
+      "plural": true,
       "emoji": "🏰",
       "categorie": "casa",
       "din_romania": true,
@@ -3044,6 +3051,7 @@
     {
       "id": "cosurile-de-rachita",
       "nume": "Coșurile de răchită",
+      "plural": true,
       "emoji": "🧺",
       "categorie": "unelte",
       "din_romania": true,
@@ -3074,6 +3082,7 @@
     {
       "id": "sculptura-in-lemn",
       "nume": "Crestăturile în lemn",
+      "plural": true,
       "emoji": "🪵",
       "categorie": "unelte",
       "din_romania": true,
@@ -3524,6 +3533,7 @@
     {
       "id": "itarii",
       "nume": "Ițarii",
+      "plural": true,
       "emoji": "👖",
       "categorie": "port-popular",
       "din_romania": true,
@@ -3554,6 +3564,7 @@
     {
       "id": "cioarecii",
       "nume": "Cioarecii",
+      "plural": true,
       "emoji": "👖",
       "categorie": "port-popular",
       "din_romania": true,
@@ -3704,6 +3715,7 @@
     {
       "id": "poalele",
       "nume": "Poalele",
+      "plural": true,
       "emoji": "🤍",
       "categorie": "port-popular",
       "din_romania": true,
@@ -3884,6 +3896,7 @@
     {
       "id": "desagii",
       "nume": "Desagii",
+      "plural": true,
       "emoji": "🎒",
       "categorie": "port-popular",
       "din_romania": true,
@@ -3914,6 +3927,7 @@
     {
       "id": "cizmele",
       "nume": "Cizmele",
+      "plural": true,
       "emoji": "👢",
       "categorie": "port-popular",
       "din_romania": true,
@@ -3944,6 +3958,7 @@
     {
       "id": "ciorapii-de-lana",
       "nume": "Ciorapii de lână",
+      "plural": true,
       "emoji": "🧦",
       "categorie": "port-popular",
       "din_romania": true,
@@ -3974,6 +3989,7 @@
     {
       "id": "cusaturile-populare",
       "nume": "Cusăturile populare",
+      "plural": true,
       "emoji": "🪡",
       "categorie": "port-popular",
       "din_romania": true,
@@ -4004,6 +4020,7 @@
     {
       "id": "opregele",
       "nume": "Opregele din Banat",
+      "plural": true,
       "emoji": "🎀",
       "categorie": "port-popular",
       "din_romania": true,
@@ -4034,6 +4051,7 @@
     {
       "id": "betele",
       "nume": "Betele",
+      "plural": true,
       "emoji": "🎀",
       "categorie": "port-popular",
       "din_romania": true,
@@ -4484,6 +4502,7 @@
     {
       "id": "portul-copiilor",
       "nume": "Hainele copiilor de demult",
+      "plural": true,
       "emoji": "🧒",
       "categorie": "port-popular",
       "din_romania": true,
@@ -4634,6 +4653,7 @@
     {
       "id": "caiutii",
       "nume": "Căiuții",
+      "plural": true,
       "emoji": "🐴",
       "categorie": "obiceiuri",
       "din_romania": true,
@@ -4694,6 +4714,7 @@
     {
       "id": "mastile-de-iarna",
       "nume": "Măștile de iarnă",
+      "plural": true,
       "emoji": "🎭",
       "categorie": "obiceiuri",
       "din_romania": true,
@@ -4754,6 +4775,7 @@
     {
       "id": "babele",
       "nume": "Babele",
+      "plural": true,
       "emoji": "👵",
       "categorie": "obiceiuri",
       "din_romania": true,
@@ -4814,6 +4836,7 @@
     {
       "id": "mucenicii",
       "nume": "Mucenicii",
+      "plural": true,
       "emoji": "🥨",
       "categorie": "obiceiuri",
       "din_romania": true,
@@ -4874,6 +4897,7 @@
     {
       "id": "calusarii",
       "nume": "Călușarii",
+      "plural": true,
       "emoji": "🔔",
       "categorie": "obiceiuri",
       "din_romania": true,
@@ -4934,6 +4958,7 @@
     {
       "id": "sanzienele",
       "nume": "Sânzienele",
+      "plural": true,
       "emoji": "🌼",
       "categorie": "obiceiuri",
       "din_romania": true,
@@ -5084,6 +5109,7 @@
     {
       "id": "junii-brasovului",
       "nume": "Junii Brașovului",
+      "plural": true,
       "emoji": "🐎",
       "categorie": "obiceiuri",
       "din_romania": true,
@@ -5444,6 +5470,7 @@
     {
       "id": "strigaturile",
       "nume": "Strigăturile",
+      "plural": true,
       "emoji": "📣",
       "categorie": "obiceiuri",
       "din_romania": true,
@@ -5744,6 +5771,7 @@
     {
       "id": "lautarii",
       "nume": "Lăutarii",
+      "plural": true,
       "emoji": "🎻",
       "categorie": "obiceiuri",
       "din_romania": true,
@@ -5804,6 +5832,7 @@
     {
       "id": "ghicitorile-populare",
       "nume": "Ghicitorile populare",
+      "plural": true,
       "emoji": "❓",
       "categorie": "obiceiuri",
       "din_romania": true,

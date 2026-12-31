@@ -832,6 +832,7 @@
     {
       "id": "cristalele-din-naica",
       "nume": "Cristalele uriașe din Naica",
+      "plural": true,
       "emoji": "✨",
       "categorie": "cristale-minerale",
       "date": [
@@ -1055,6 +1056,7 @@
     {
       "id": "stalactitele-si-stalagmitele",
       "nume": "Stalactitele și stalagmitele",
+      "plural": true,
       "emoji": "🕳️",
       "categorie": "formatiuni",
       "din_romania": true,
@@ -1166,6 +1168,7 @@
     {
       "id": "vulcanii-noroiosi",
       "nume": "Vulcanii Noroioși",
+      "plural": true,
       "emoji": "🌋",
       "categorie": "formatiuni",
       "din_romania": true,
@@ -3896,6 +3899,7 @@
     {
       "id": "stromatolitele",
       "nume": "Stromatolitele",
+      "plural": true,
       "emoji": "🦠",
       "categorie": "roci",
       "date": [
@@ -4674,6 +4678,7 @@
     {
       "id": "bombele-vulcanice",
       "nume": "Bombele vulcanice",
+      "plural": true,
       "emoji": "🥔",
       "categorie": "roci",
       "date": [
@@ -4965,6 +4970,7 @@
     {
       "id": "sisturile-verzi",
       "nume": "Șisturile verzi din Dobrogea",
+      "plural": true,
       "emoji": "💚",
       "categorie": "roci",
       "din_romania": true,
@@ -8175,6 +8181,7 @@
     {
       "id": "geodele",
       "nume": "Geodele",
+      "plural": true,
       "emoji": "🥚",
       "categorie": "cristale-minerale",
       "date": [
@@ -8758,6 +8765,7 @@
     {
       "id": "fulgii-de-zapada",
       "nume": "Fulgii de zăpadă",
+      "plural": true,
       "emoji": "❄️",
       "categorie": "cristale-minerale",
       "date": [
@@ -11865,6 +11873,7 @@
     {
       "id": "bijuteriile-coroanei-britanice",
       "nume": "Bijuteriile Coroanei britanice",
+      "plural": true,
       "emoji": "🏰",
       "categorie": "comori",
       "date": [
@@ -12255,6 +12264,7 @@
     {
       "id": "ouale-faberge",
       "nume": "Ouăle Fabergé",
+      "plural": true,
       "emoji": "🥚",
       "categorie": "comori",
       "date": [
@@ -13723,6 +13733,7 @@
     {
       "id": "cetatile-ponorului",
       "nume": "Cetățile Ponorului",
+      "plural": true,
       "emoji": "🏰",
       "categorie": "formatiuni",
       "din_romania": true,
@@ -13821,6 +13832,7 @@
     {
       "id": "detunatele",
       "nume": "Detunatele",
+      "plural": true,
       "emoji": "🎹",
       "categorie": "formatiuni",
       "din_romania": true,
@@ -13919,6 +13931,7 @@
     {
       "id": "babele",
       "nume": "Babele din Bucegi",
+      "plural": true,
       "emoji": "👵",
       "categorie": "formatiuni",
       "din_romania": true,
@@ -14115,6 +14128,7 @@
     {
       "id": "cheile-bicazului",
       "nume": "Cheile Bicazului",
+      "plural": true,
       "emoji": "🧗",
       "categorie": "formatiuni",
       "din_romania": true,
@@ -14311,6 +14325,7 @@
     {
       "id": "cheile-turzii",
       "nume": "Cheile Turzii",
+      "plural": true,
       "emoji": "🌿",
       "categorie": "formatiuni",
       "din_romania": true,
@@ -14409,6 +14424,7 @@
     {
       "id": "cheile-nerei",
       "nume": "Cheile Nerei",
+      "plural": true,
       "emoji": "🛶",
       "categorie": "formatiuni",
       "din_romania": true,
@@ -14507,6 +14523,7 @@
     {
       "id": "cazanele-dunarii",
       "nume": "Cazanele Dunării",
+      "plural": true,
       "emoji": "🌊",
       "categorie": "formatiuni",
       "din_romania": true,
@@ -14801,6 +14818,7 @@
     {
       "id": "trovantii-de-la-costesti",
       "nume": "Trovanții de la Costești",
+      "plural": true,
       "emoji": "🥔",
       "categorie": "formatiuni",
       "din_romania": true,
@@ -15487,6 +15505,7 @@
     {
       "id": "muntii-macinului",
       "nume": "Munții Măcinului",
+      "plural": true,
       "emoji": "⛰️",
       "categorie": "formatiuni",
       "din_romania": true,
@@ -15683,6 +15702,7 @@
     {
       "id": "dunele-de-la-hanu-conachi",
       "nume": "Dunele de la Hanu Conachi",
+      "plural": true,
       "emoji": "🏜️",
       "categorie": "formatiuni",
       "din_romania": true,
@@ -15879,6 +15899,7 @@
     {
       "id": "coloanele-de-bazalt-de-la-racos",
       "nume": "Coloanele de bazalt de la Racoș",
+      "plural": true,
       "emoji": "💚",
       "categorie": "formatiuni",
       "din_romania": true,
@@ -16761,6 +16782,7 @@
     {
       "id": "pietrele-doamnei",
       "nume": "Pietrele Doamnei",
+      "plural": true,
       "emoji": "👸",
       "categorie": "formatiuni",
       "din_romania": true,
@@ -18411,6 +18433,7 @@
     {
       "id": "muntii-curcubeu",
       "nume": "Munții Curcubeu",
+      "plural": true,
       "emoji": "🌈",
       "categorie": "formatiuni",
       "date": [
@@ -18605,6 +18628,7 @@
     {
       "id": "dealurile-de-ciocolata",
       "nume": "Dealurile de Ciocolată",
+      "plural": true,
       "emoji": "🍫",
       "categorie": "formatiuni",
       "date": [
@@ -18702,6 +18726,7 @@
     {
       "id": "stancile-albe-din-dover",
       "nume": "Stâncile albe din Dover",
+      "plural": true,
       "emoji": "🏳️",
       "categorie": "formatiuni",
       "date": [
@@ -19090,6 +19115,7 @@
     {
       "id": "fiordurile-norvegiei",
       "nume": "Fiordurile Norvegiei",
+      "plural": true,
       "emoji": "🚢",
       "categorie": "formatiuni",
       "date": [
@@ -19187,6 +19213,7 @@
     {
       "id": "parcul-arches",
       "nume": "Arcadele din Parcul Arches",
+      "plural": true,
       "emoji": "🌉",
       "categorie": "formatiuni",
       "date": [
@@ -19284,6 +19311,7 @@
     {
       "id": "cascada-iguazu",
       "nume": "Cascadele Iguazú",
+      "plural": true,
       "emoji": "🌊",
       "categorie": "formatiuni",
       "date": [
@@ -19478,6 +19506,7 @@
     {
       "id": "zhangjiajie",
       "nume": "Stâlpii din Zhangjiajie",
+      "plural": true,
       "emoji": "🗼",
       "categorie": "formatiuni",
       "date": [

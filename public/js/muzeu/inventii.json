@@ -1409,6 +1409,7 @@
     {
       "id": "patinele-cu-rotile",
       "nume": "Patinele cu rotile",
+      "plural": true,
       "emoji": "🛼",
       "categorie": "transport",
       "date": [
@@ -1728,6 +1729,7 @@
     {
       "id": "hieroglifele",
       "nume": "Hieroglifele egiptene",
+      "plural": true,
       "emoji": "🏺",
       "categorie": "comunicare",
       "date": [
@@ -2675,7 +2677,7 @@
       "ghicitoare": "Sunt un disc subțire și strălucitor, iar o rază laser îmi citește muzica. În lumină, arăt ca un curcubeu. Cine sunt eu?",
       "intrebari": [
         { "enunt": "Cu ce se citește un CD?", "corect": "Cu o rază laser", "gresite": ["Cu un ac", "Cu o pensulă", "Cu degetul"], "explicatie": "CD-ul se citește cu o rază laser, fără ca nimic să-l atingă." },
-        { "enunt": "Ce companii au făcut CD-ul?", "corect": "Philips și Sony", "gresite": ["Ford și Benz", "Kodak și Boeing", "Volvo și Lego"], "explicatie": "CD-ul a fost făcut împreună de Philips și Sony." },
+        { "enunt": "Ce companii au făcut CD-ul?", "corect": "Philips și Sony", "gresite": ["Ford și Benz", "Kodak și Boeing", "Volvo și Nokia"], "explicatie": "CD-ul a fost făcut împreună de Philips și Sony." },
         { "enunt": "Ce arată un CD ținut în lumină?", "corect": "Culorile curcubeului", "gresite": ["O hartă", "Zăpadă", "Fum"], "explicatie": "Ținut în lumină, CD-ul arată culorile curcubeului." },
         { "enunt": "Cât de mare este un CD?", "corect": "12 centimetri", "gresite": ["12 metri", "12 milimetri", "12 kilometri"], "explicatie": "Un CD are 12 centimetri." },
         { "enunt": "În ce an au fost vândute primele CD-uri?", "corect": "În 1982", "gresite": ["În 1882", "În 2022", "În 1782"], "explicatie": "Primele CD-uri au fost vândute în 1982.", "greu": true },
@@ -3005,6 +3007,7 @@
     {
       "id": "cartile-lui-coresi",
       "nume": "Cărțile diaconului Coresi",
+      "plural": true,
       "emoji": "📚",
       "categorie": "comunicare",
       "din_romania": true,
@@ -3383,6 +3386,7 @@
     {
       "id": "ochelarii",
       "nume": "Ochelarii",
+      "plural": true,
       "emoji": "👓",
       "categorie": "viata-de-zi-cu-zi",
       "date": [
@@ -3412,6 +3416,7 @@
     {
       "id": "razele-x",
       "nume": "Razele X",
+      "plural": true,
       "emoji": "🩻",
       "categorie": "viata-de-zi-cu-zi",
       "date": [
@@ -3934,6 +3939,7 @@
     {
       "id": "creioanele-cerate",
       "nume": "Creioanele cerate",
+      "plural": true,
       "emoji": "🖍️",
       "categorie": "viata-de-zi-cu-zi",
       "date": [
@@ -3991,31 +3997,32 @@
     },
     {
       "id": "caramizile-lego",
-      "nume": "Cărămizile LEGO",
+      "nume": "Cărămizile de construit",
+      "plural": true,
       "emoji": "🧱",
       "categorie": "viata-de-zi-cu-zi",
       "date": [
-        ["👤 Fondatorul firmei", "Ole Kirk Christiansen"],
+        ["👤 Inventatorul", "Ole Kirk Christiansen"],
         ["📍 Unde", "Billund, Danemarca"],
         ["🧱 Cărămida de azi", "brevet cerut în 1958"],
-        ["🗣️ Numele", "din daneză, „joacă-te bine”"]
+        ["🧩 Se potrivesc", "cărămizile vechi cu cele noi"]
       ],
       "fapte": [
         "Danezul Ole Kirk Christiansen era tâmplar și a început în 1932 să facă jucării din lemn.",
-        "În 1934 a ales pentru firma lui numele LEGO, din cuvintele daneze „leg godt”, adică „joacă-te bine”.",
+        "În 1934, firma lui a primit un nume din cuvintele daneze „leg godt”, adică „joacă-te bine”.",
         "După câțiva ani, firma a început să facă și cărămizi de plastic, care se prindeau una de alta.",
-        "Pe 28 ianuarie 1958 s-a cerut brevetul pentru cărămida LEGO de azi, cu tuburi pe dedesubt, care o țin bine prinsă.",
+        "Pe 28 ianuarie 1958 s-a cerut brevetul pentru cărămida de construit de azi, cu tuburi pe dedesubt, care o țin bine prinsă.",
         "Cărămizile din 1958 se potrivesc și azi cu cele noi.",
         "Din câteva cărămizi poți construi o mulțime de lucruri diferite, așa că imaginația ta e cea mai importantă piesă."
       ],
       "ghicitoare": "Sunt o cărămidă mică și colorată și mă prind de surorile mele. Împreună, putem fi case, mașini și castele. Cine sunt eu?",
       "intrebari": [
         { "enunt": "Ce meserie avea Ole Kirk Christiansen?", "corect": "Tâmplar", "gresite": ["Pilot", "Medic", "Marinar"], "explicatie": "Ole Kirk Christiansen era tâmplar." },
-        { "enunt": "Ce înseamnă „leg godt” în daneză?", "corect": "Joacă-te bine", "gresite": ["Construiește repede", "Dormi frumos", "Mănâncă tot"], "explicatie": "„Leg godt” înseamnă „joacă-te bine”, iar de aici vine numele LEGO." },
+        { "enunt": "Ce înseamnă „leg godt” în daneză?", "corect": "Joacă-te bine", "gresite": ["Construiește repede", "Dormi frumos", "Mănâncă tot"], "explicatie": "„Leg godt” înseamnă „joacă-te bine”, iar de aici vine numele firmei lui Ole." },
         { "enunt": "Din ce făcea Ole primele jucării?", "corect": "Din lemn", "gresite": ["Din plastic", "Din ciocolată", "Din sticlă"], "explicatie": "În 1932, Ole a început să facă jucării din lemn." },
         { "enunt": "Se potrivesc cărămizile vechi cu cele noi?", "corect": "Da, se potrivesc", "gresite": ["Nu, niciodată", "Doar pe Lună", "Doar în apă"], "explicatie": "Cărămizile din 1958 se potrivesc și azi cu cele noi." },
-        { "enunt": "Din ce țară vin cărămizile LEGO?", "corect": "Din Danemarca", "gresite": ["Din Italia", "Din Brazilia", "Din Japonia"], "explicatie": "Firma LEGO a pornit în orașul Billund, din Danemarca.", "greu": true },
-        { "enunt": "În ce an s-a cerut brevetul pentru cărămida LEGO de azi?", "corect": "În 1958", "gresite": ["În 1858", "În 2008", "În 1758"], "explicatie": "Brevetul pentru cărămida LEGO de azi s-a cerut pe 28 ianuarie 1958.", "greu": true }
+        { "enunt": "Din ce țară vin cărămizile de construit ale lui Ole?", "corect": "Din Danemarca", "gresite": ["Din Italia", "Din Brazilia", "Din Japonia"], "explicatie": "Firma lui Ole a pornit în orașul Billund, din Danemarca.", "greu": true },
+        { "enunt": "În ce an s-a cerut brevetul pentru cărămida de construit de azi?", "corect": "În 1958", "gresite": ["În 1858", "În 2008", "În 1758"], "explicatie": "Brevetul pentru cărămida de construit de azi s-a cerut pe 28 ianuarie 1958.", "greu": true }
       ]
     },
     {
@@ -4311,6 +4318,7 @@
     {
       "id": "biletelele-lipicioase",
       "nume": "Bilețelele lipicioase",
+      "plural": true,
       "emoji": "🗒️",
       "categorie": "viata-de-zi-cu-zi",
       "date": [
@@ -4543,6 +4551,7 @@
     {
       "id": "banii-de-hartie",
       "nume": "Banii de hârtie",
+      "plural": true,
       "emoji": "💵",
       "categorie": "viata-de-zi-cu-zi",
       "date": [
@@ -4572,6 +4581,7 @@
     {
       "id": "monedele",
       "nume": "Monedele",
+      "plural": true,
       "emoji": "🪙",
       "categorie": "viata-de-zi-cu-zi",
       "date": [
@@ -5680,6 +5690,7 @@
     {
       "id": "lampile-cu-petrol-ale-bucurestiului",
       "nume": "Lămpile cu petrol ale Bucureștiului",
+      "plural": true,
       "emoji": "🏮",
       "categorie": "viata-de-zi-cu-zi",
       "din_romania": true,
@@ -5830,6 +5841,7 @@
     {
       "id": "morile-de-apa-de-la-rudaria",
       "nume": "Morile de apă de la Rudăria",
+      "plural": true,
       "emoji": "💧",
       "categorie": "viata-de-zi-cu-zi",
       "din_romania": true,
