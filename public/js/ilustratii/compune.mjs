@@ -48,6 +48,10 @@ const DIN_FUNDAL = { padure: 'padure', mare: 'mare', nori: 'nori', iarna: 'iarna
 const DIN_ADEVARATE = { munte: 'munte', deal: 'deal', camp: 'camp', stepa: 'camp', padure: 'padure', mare: 'mare', rau: 'rau', delta: 'delta', lac: 'lac', cetate: 'cetate', oras: 'oras', sat: 'sat', pestera: 'pestera', cer: 'cer', desert: 'desert', spatiu: 'spatiu', casa: 'casa', atelier: 'atelier', biserica: 'sat', castel: 'castel', noapte: 'cer' };
 // dacă un decor nu există (încă), cel mai apropiat
 const RESERVA = { deal: 'camp', rau: 'lac', delta: 'lac', cetate: 'castel', desert: 'camp', atelier: 'casa' };
+// peisajul (valul, muntele, valea, deșertul) e treaba decorului: alege locul, nu se desenează ca obiect în mijloc
+const PEISAJ = new Set(['🌊', '🏞️', '🏜️', '⛰️', '🏔️', '🗻', '🌄', '🌅']);
+// lucruri mici din natură: stau pe margine, nu ajung „eroul” mare din centrul paginii
+const NU_EROU = new Set(['🌿', '🌱', '🌾', '🍀', '🍃', '🍂', '🍁', '🌸', '🌼', '🌻', '🌷', '🌹', '🪨', '🪵', '💧', '🪶']);
 const TRENURI = new Set(['🚂', '🚃', '🚆', '🚋', '🚞', '🚄', '🚅', '🚇', '🚝']);
 const INTERIOARE = new Set(['dormitor', 'casa', 'vizuina', 'scorbura', 'clasa', 'pestera', 'atelier']);
 const ZBOARA = new Set(['🐦', '🦋', '🐝', '🦅', '🦇', '🕊️', '🐞', '🦜', '🐤', '🐥', '🪲', '🦗', '🐦‍⬛']);
@@ -173,7 +177,7 @@ export function ilustreaza(pag, plan, ctx) {
   if (personaje.includes(icon)) personaje = [icon, ...personaje.filter((e) => e !== icon)];
   personaje = personaje.slice(0, 3);
   const cer = em.filter((e) => piesa(e)?.tip === 'cer');
-  const obiecte = [...new Set(em.filter((e) => piesa(e)?.tip === 'obiect'))]
+  const obiecte = [...new Set(em.filter((e) => piesa(e)?.tip === 'obiect' && !PEISAJ.has(e)))]
     .filter((e) => !(d.potriviri || []).includes(e) || piesa(e).loc === 'mana')
     .filter((e) => !MODURI.has(e) && !EFECTE.has(e))
     .filter((e) => piesa(e).loc !== 'perete' || interior);
@@ -251,9 +255,9 @@ export function ilustreaza(pag, plan, ctx) {
   let deAsezat = obiecte.filter((e) => e !== '🛏️' && e !== '🛌');
   // fără personaje, eroul paginii e obiectul (trenulețul, ursulețul de pluș, barca): mare, în centru
   if (!personaje.length && !pat && deAsezat.length) {
-    const erou = deAsezat.includes(icon) ? icon : deAsezat.find((e) => piesa(e).loc !== 'perete') || deAsezat[0];
-    const p = piesa(erou);
-    if (p.loc !== 'perete') {
+    const erou = deAsezat.includes(icon) && !NU_EROU.has(icon) ? icon : deAsezat.find((e) => piesa(e).loc !== 'perete' && !NU_EROU.has(e)) || (NU_EROU.has(deAsezat[0]) ? null : deAsezat[0]);
+    const p = erou && piesa(erou);
+    if (p && p.loc !== 'perete') {
       const H = Math.max(70, Math.min(150, (p.h || 60) * 1.5));
       strat.pers += `<g class="il-pers">${pune(p.desen({ v: v(erou) }), 200, sol + 4 + peSine(erou), H / (p.h || 60))}</g>`;
       ocupat.push(200);
