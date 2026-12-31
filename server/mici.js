@@ -89,6 +89,7 @@ function stare(s) {
     minute_voie: prem ? MINUTE_PREMIUM : MINUTE_GRATUIT,
     poienita: { noi: require('./poienita').noi(s.id) }, // 🌼 lucruri noi în poieniță, nevăzute încă (butonul strălucește)
     gradinita: require('./azi-la-gradinita').pentruCopil(s.id), // 🌉 doar tema zilei de la grupa copilului (dacă părintele a legat-o)
+    gata_cp: require('./gata-cp').pornit(s.id), // 🎒 drumul „Gata pentru clasa pregătitoare”, pornit de părinte
   };
 }
 

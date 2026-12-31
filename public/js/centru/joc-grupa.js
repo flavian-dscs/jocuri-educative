@@ -180,13 +180,15 @@ export async function jocGrupa({ saptamana, zi = 1, nivel = '', poveste = '', in
     scena.classList.remove('joc');
     const potrivita = pentruGrupa(povesti, st.nivel, ziua) || povesti[0];
     const v = potrivita.varsta;
-    const pentru = (x) => (x === 3 ? 'grupa mică (3 ani)' : 'grupa mijlocie și mare (4–5 ani)');
+    // grupa mare (5–6 ani): luni povestea de 5 ani, marți cea de 6 ani, apoi cele de 4 ani (VARSTE_GRUPEI)
+    const cheie = (x) => (x >= 5 ? 5 : x);
+    const pentru = (x) => (x === 3 ? 'grupa mică (3 ani)' : x === 4 ? 'grupa mijlocie (4 ani)' : 'grupa mare (5–6 ani)');
     const text = (p, eticheta) => h('details', { class: 'jg-text-poveste' }, h('summary', {}, eticheta), ...p.text.map((t) => h('p', {}, t)));
     const alta = (p) => h('div', { class: 'jg-poveste-mica' }, text(p, `${p.emoji} ${p.titlu}`),
       h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => povestea(p) }, '🧩 Ordonăm'));
     const grup = (eticheta, l) => (l.length ? h('div', { class: 'jg-povesti-alte' }, h('p', { class: 'jg-eticheta' }, eticheta), ...l.map(alta)) : null);
-    const aceeasi = povesti.filter((p) => p !== potrivita && p.varsta === v);
-    const cealalta = povesti.filter((p) => p !== potrivita && p.varsta !== v);
+    const aceeasi = povesti.filter((p) => p !== potrivita && cheie(p.varsta) === cheie(v));
+    const celelalte = [3, 4, 5].filter((k) => k !== cheie(v)).map((k) => [k, povesti.filter((p) => cheie(p.varsta) === k)]);
     scena.replaceChildren(h('div', { class: 'ac-cadru jg-povesti' },
       h('p', { class: 'jg-eticheta' }, `📖 Povestea săptămânii · ${emoji} ${titlu}`),
       h('p', { class: 'ac-mic-text' }, 'Citiți povestea cu voce tare (textul e mai jos sau în programul săptămânii), apoi copiii pun cartonașele în ordine.'),
@@ -197,7 +199,7 @@ export async function jocGrupa({ saptamana, zi = 1, nivel = '', poveste = '', in
         text(potrivita, '📄 Textul poveștii, de citit cu voce tare'),
         h('button', { class: 'jg-start', type: 'button', onclick: () => povestea(potrivita) }, '🧩 Ordonăm cartonașele')),
       grup(`Alte povești pentru ${pentru(v)}: ${aceeasi.length}`, aceeasi),
-      grup(`Pentru ${pentru(v === 3 ? 4 : 3)}: ${cealalta.length}`, cealalta),
+      ...celelalte.map(([k, l]) => grup(`Pentru ${pentru(k)}: ${l.length}`, l)),
       h('div', { class: 'jg-educatoare' }, h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => start(false) }, '← Înapoi'))));
     scena.scrollTop = 0; // lista e lungă: începe de sus, cu povestea zilei
   }

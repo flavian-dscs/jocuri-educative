@@ -27,7 +27,10 @@ export const ETICHETE = { ordoneaza: '🧩 Ordonează povestea', sorteaza: '🧺
 export function pregatesteNou(fel, q, nivel, zi = 1) {
   if (fel === 'ordoneaza') {
     let pasi = q.pasi.map(desparte);
-    if (nivel === 'mica' && pasi.length > 3) pasi = pasi.filter((_, k) => k !== (q.mica ?? 2)); // 3 cartonașe la grupa mică
+    // 3 cartonașe la grupa mică: din 4, fără cel ales (q.mica, altfel al treilea); din 5–6 (poveștile de 5–6 ani),
+    // începutul, mijlocul și sfârșitul
+    if (nivel === 'mica' && pasi.length === 4) pasi = pasi.filter((_, k) => k !== (q.mica ?? 2));
+    else if (nivel === 'mica' && pasi.length > 4) pasi = [0, Math.floor(pasi.length / 2), pasi.length - 1].map((k) => pasi[k]);
     let ordine;
     do { ordine = amesteca(pasi.map((_, k) => k)); } while (ordine.every((x, k) => x === k));
     return { fel, intrebare: q.intrebare, pasi, ordine };

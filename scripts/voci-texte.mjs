@@ -2,7 +2,7 @@
 // Fiecare propoziție devine un mp3 în public/audio/kooli/texte/M/<xx>/<cheie>.mp3 (cheia: public/js/voce-inregistrata.mjs),
 // publicat cu site-ul, așa că nu mai e nevoie de vocea dispozitivului și nici de ElevenLabs când copilul folosește aplicația.
 //
-//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|adevarate|scriem|benzi|clipuri|tutoriale|sudoku|integrame|tabla> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
+//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|povesti-5-6|adevarate|scriem|benzi|clipuri|tutoriale|sudoku|integrame|tabla> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
 //       (integrame: lecțiile și sfaturile; cu --definitii, și ghicitorile din bănci, toate sau --clase gradinita,cp,cl1)
 //       → propozițiile de rostit ({ limba, text, sursa }), exact cum le caută aplicația
 //   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json> [--litere]
@@ -29,7 +29,7 @@ import { createRequire } from 'node:module';
 import os from 'node:os';
 import path from 'node:path';
 import vm from 'node:vm';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { propozitii, cheie as cheieText, VOCE, VOCE_POVESTI, limbaScurta } from '../public/js/voce-inregistrata.mjs';
 import { textVorbit } from '../public/js/manual/clipuri.mjs';
 import { litereRo } from '../public/js/litere-rostite.mjs';
@@ -251,6 +251,21 @@ function colecteazaPovesti(C) {
   for (const f of require('node:fs').readdirSync(path.join(RADACINA, 'public/js/carti')).filter((x) => /^c\d/.test(x)))
     for (const c of dateJs(`public/js/carti/${f}`).__D) carti.push(c.p.map(([, text]) => text));
   for (const pagini of carti) for (const text of pagini) for (const p of propP(text)) C.pune(faraP(p), 'ro', 'povesti', VOCE_POVESTI);
+}
+/** 📖 Poveștile pentru 5 și 6 ani (public/js/mici/continut/povesti-[56]-ani*.mjs, în „📚 Împreună” și la grupa mare):
+ *  paragrafele, întrebările cu variantele, „Ce ai fi făcut tu?” și cartonașele (fără emoji), toate citite de Geo. */
+async function colecteazaPovesti56(C) {
+  const faraP = (t) => t.replace(/\p{Extended_Pictographic}|\uFE0F|\u200D/gu, ' ').replace(/[„”«»"]/g, '').replace(/\s+/g, ' ').trim();
+  const propP = (t) => t.match(/[^.!?…]+[.!?…]+[”"]?|[^.!?…]+$/g)?.map((x) => x.trim()).filter(Boolean) || [t];
+  const dosar = path.join(RADACINA, 'public/js/mici/continut');
+  for (const f of require('node:fs').readdirSync(dosar).filter((x) => /^povesti-[56]-ani.*\.mjs$/.test(x)).sort()) {
+    const { POVESTI } = await import(pathToFileURL(path.join(dosar, f)).href);
+    for (const p of POVESTI) {
+      for (const text of [p.titlu, ...p.text]) for (const x of propP(text)) C.pune(faraP(x), 'ro', 'povesti-5-6', VOCE_POVESTI);
+      for (const q of p.intrebari) for (const t of [q.intrebare, ...q.variante.map((v) => v.nume)]) C.pune(faraP(t), 'ro', 'povesti-5-6', VOCE_POVESTI);
+      for (const t of [p.ceAiFiFacut, ...p.cartonase]) C.pune(faraP(t), 'ro', 'povesti-5-6', VOCE_POVESTI);
+    }
+  }
 }
 /** 🇷🇴 Poveștile adevărate citite la școală (public/js/adevarate, în views/povesti.js): paginile, întrebările, variantele, „Știați că?”. */
 function colecteazaAdevarate(C, { clase = null } = {}) {
@@ -495,6 +510,7 @@ if (comanda === 'colecteaza') {
   else if (sectiune === 'aplicatie') colecteazaAplicatie(C);
   else if (sectiune === 'sah') await colecteazaSah(C);
   else if (sectiune === 'povesti') colecteazaPovesti(C);
+  else if (sectiune === 'povesti-5-6') await colecteazaPovesti56(C);
   else if (sectiune === 'adevarate') colecteazaAdevarate(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null });
   else if (sectiune === 'scriem') colecteazaScriem(C);
   else if (sectiune === 'clipuri') await colecteazaClipuri(C);

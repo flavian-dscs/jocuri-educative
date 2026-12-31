@@ -1336,6 +1336,38 @@ router.delete('/copii/:id/mici/constructii/:cid', (req, res) => {
   if (!M.stergeConstructie(s.id, req.params.cid)) throw new HttpError(404, 'Construcția nu mai există.');
   res.json({ ok: true });
 });
+// 🎒 „Gata pentru clasa pregătitoare” (server/gata-cp.js): copilul vede abțibildurile și bifează activitatea făcută;
+// pornirea drumului, anularea unei activități și lista „Ce știe deja” le face doar părintele (cu PIN)
+const GC = require('../gata-cp');
+const prinGata = (f) => {
+  try {
+    return f();
+  } catch (e) {
+    throw new HttpError(e.status || 400, e.message);
+  }
+};
+router.get('/copii/:id/mici/gata-cp', (req, res) => {
+  deschisMici();
+  const s = copilMic(req);
+  const r = GC.stare(s.id);
+  res.json(zonaDeschisa(cont(req)) ? r : { ...r, lista: {} }); // lista e doar pentru părinte
+});
+router.put('/copii/:id/mici/gata-cp', (req, res) => {
+  const p = zonaParinte(req);
+  deschisMici();
+  res.json(GC.porneste(copilMic(req, p).id, req.body?.pornit !== false));
+});
+router.post('/copii/:id/mici/gata-cp/facut', (req, res) => {
+  deschisMici();
+  const da = req.body?.facut !== false;
+  const s = da ? copilMic(req) : copilMic(req, zonaParinte(req)); // anularea, doar părintele
+  res.json(prinGata(() => GC.facut(s.id, req.body?.id, da)));
+});
+router.put('/copii/:id/mici/gata-cp/lista/:rand', (req, res) => {
+  const p = zonaParinte(req);
+  deschisMici();
+  res.json(prinGata(() => GC.bifeaza(copilMic(req, p).id, req.params.rand, req.body?.stare ?? null)));
+});
 // 🌉 „Azi la grădiniță”: legătura cu grupa de la grădiniță (doar părintele, cu PIN; doar tema zilei trece spre acasă)
 const AG = require('../azi-la-gradinita');
 router.get('/copii/:id/mici/gradinita', (req, res) => {

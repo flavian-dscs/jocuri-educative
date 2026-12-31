@@ -141,6 +141,8 @@ aplicația.”
      bănuții cu partida rejucată pe server; Damele pe 8 × 8, cu săritura obligatorie (`familie-scoala-jocuri`)
    - Acasă 3–6 ani: ecranul celor mici (`familie-mici`), 🎪 Joacă (`familie-mici-joaca`), ▶ drumul zilei (`familie-mici-drum`, v139), 📚 Împreună (`familie-mici-impreuna`),
      🌼 Poienița lui Kooli și 📒 Albumul (`familie-mici-poienita`, v138), 🧲 Fișa de frigider (`familie-mici-frigider`, v138)
+   - 📖 Poveștile de 5 și 6 ani în 📚 Împreună (36 + 36, câte una pe săptămână, mai lungi, cu „🧩 Problema de rezolvat” și „🤔 Ce ai fi făcut tu?”; în `familie-mici-impreuna`)
+   - 🎒 Gata pentru clasa pregătitoare (5–6 ani): 8 săptămâni × 5 activități scurte, fișele de trasat, lista „Ce știe deja” (🌱 / 🌳, doar părintele) și abțibildurile copilului din 🎒 (`familie-mici-gata-cp`)
    - Unde e ajutorul: **📘 Ajutor** în zona părintelui, **📘 Cum încep?** pe ecranul de intrare
    - 🧱 Atelierul de construit al copilului de 3–6 ani: liber, „Fă ca mine”, construcțiile păstrate (`familie-mici-atelier`, v138);
      🧊 Construiesc în 3D (piese mari desenate, fără text) și 🐾 „Cine locuiește aici?”: animalul din 📒 Album se mută în casa construită (după v148)
@@ -156,7 +158,8 @@ aplicația.”
     după v148 (nepublicat): 📘 ajutorul din portal, cu căutarea, „🆕 Ce e nou”, Kooli, versiunea și lucrul fără internet (`gradinita-manual-kooli`); trusa de pornire cu
     🎤 prezentarea de 5 minute pentru consiliul profesoral și 📌 afișul cu QR spre `/gradinita/parinti` (`gradinita-pornire`); 🎲 Jocul grupei pe telefon,
     memoria „🌑 Imagine + umbră” și „🐣 Mamă + pui”, „🧩 Ordonează cu 5” la grupa mare (`gradinita-jocul-grupei`); grupele în meniul biroului (`gradinita-biroul`);
-    ziua exactă din program pentru „Azi la grădiniță” (`gradinita-anul-grupei`, `gradinita-pagina-parinte`); 🖨️ harta anului tipărită pe A3, pe lat, pentru peretele grupei (`gradinita-harta-anului`)
+    ziua exactă din program pentru „Azi la grădiniță” (`gradinita-anul-grupei`, `gradinita-pagina-parinte`); 🖨️ harta anului tipărită pe A3, pe lat, pentru peretele grupei (`gradinita-harta-anului`);
+    poveștile grupei mari (5–6 ani: una de 5 ani și una de 6 ani pe săptămână, luni și marți în Jocul grupei; în `gradinita-saptamani` și `gradinita-jocul-grupei`)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138), notificările familiei (v138),
     tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138), înscrierile online și lista de așteptare (v138), 🎓 cluburile pe săptămâni (`after-school-cluburi`, v139);
