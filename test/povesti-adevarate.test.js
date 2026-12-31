@@ -106,3 +106,33 @@ test('povești adevărate și la școală: „Cărți de citit” are fila lor, 
   const propozitiiAdevarate = new Function(`${f}; return propozitiiAdevarate;`)();
   assert.deepEqual(propozitiiAdevarate('Acum mai bine de 2.600 de ani, au venit corăbii. Apoi au plecat!'), ['Acum mai bine de 2.600 de ani, au venit corăbii.', 'Apoi au plecat!']);
 });
+
+// 👤 oameni și chipuri în emoji (persoane, fețe, îngeri, mâini împreunate): nu desenăm figuri religioase
+const OM = /[\u{1F466}-\u{1F487}\u{1F574}\u{1F575}\u{1F57A}\u{1F5E3}\u{1F600}-\u{1F64F}\u{1F6B6}\u{1F3C3}\u{1F3C4}\u{1F3CA}-\u{1F3CC}\u{1F464}\u{1F465}\u{1F910}-\u{1F92F}\u{1F930}-\u{1F93E}\u{1F970}-\u{1F97A}\u{1F9B8}\u{1F9B9}\u{1F9CD}-\u{1F9DF}\u{1FAC3}-\u{1FAC5}]/u;
+
+test('Biblia și credințele lumii: 20 de povești, scene fără oameni (locuri, obiecte, animale), opritele la școală', () => {
+  const cre = esm('credinte.js');
+  assert.equal(cre.length, 20);
+  for (const x of cre) x.p.forEach(([scena], i) => assert.ok(!OM.test(scena), `${x.id}, pagina ${i + 1}: figură desenată în „${scena}”`));
+  // zeitățile cu chip de animal (Ganesha, Hanuman) nu apar nici ele ca desen
+  for (const x of cre) for (const [scena, text] of x.p) {
+    if (/Ganesha/.test(text)) assert.ok(!/🐘/u.test(scena), `${x.id}: Ganesha desenat`);
+    if (/Hanuman/.test(text)) assert.ok(!/🐒/u.test(scena), `${x.id}: Hanuman desenat`);
+  }
+  // la școală, cu „🕯️ Sărbătorile religioase și poveștile din Biblie” oprit: fără tema întreagă și fără poveștile religioase din celelalte
+  const src = fs.readFileSync(path.join(__dirname, '..', 'public', 'js', 'views', 'povesti.js'), 'utf8');
+  assert.match(src, /faraSarbatori\(\) \? TOATE_TEMELE\.filter\(\(x\) => x\.id !== 'credinte'\) : TOATE_TEMELE/);
+  assert.match(src, /filtreazaSarbatori\(await dinTema\(id\), textCarte\)/);
+  // poveștile biblice de la credinte ar fi prinse oricum de lista de cuvinte (Biblia, Dumnezeu, Iisus…)
+  const sarb = fs.readFileSync(path.join(__dirname, '..', 'public', 'js', 'sarbatori.js'), 'utf8');
+  const RELIGIOS = new Function(`${sarb.match(/export const RELIGIOS = .*$/m)[0].replace('export ', '')}; return RELIGIOS;`)();
+  for (const x of cre.filter((y) => /Biblia/.test(y.p[0][1]))) assert.ok(RELIGIOS.test([x.t, ...x.p.map((g) => g[1])].join(' ')), `${x.id}: nu e recunoscută ca religioasă`);
+});
+
+test('povești adevărate: fără oameni care trăiesc azi (numiți), fără politică de azi', () => {
+  const vii = /Berners-Lee|Tőkés|Aldrin|Iohannis|Comăneci|Dalai Lama/;
+  for (const t of TEME) for (const x of povesti(t)) {
+    const tot = [x.t, x.fapt, ...x.p.map((g) => g[1]), ...x.q.flat().map(String)].join(' ');
+    assert.ok(!vii.test(tot), `${x.id}: o persoană în viață`);
+  }
+});

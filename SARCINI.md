@@ -1380,10 +1380,16 @@ Decizii (ale mele, cum a cerut „tu să decizi dificultatea”): 6 teme × 10 p
 blând; scene desenate în cod (fundaluri + personaje emoji animate), fără chipuri de oameni reali; doar acasă, deocamdată.
 - [x] 60 de povești: istorie, geografie, agricultură, păduri, faună, plante (`public/js/adevarate/`)
 - [x] Fila **🇷🇴 Adevărate** la Povești, scene animate, întrebări, steluțe și bănuți, „💡 Știai că?”; test; manual (v131)
-- [ ] (25.12) Extindere cerută: toată istoria românilor în ordinea timpului (40), istoria lumii (30), Biblia și credințele
+- [x] (25.12) Extindere cerută: toată istoria românilor în ordinea timpului (40), istoria lumii (30), Biblia și credințele
   lumii (20), „Cum funcționează?” (20); la final „Răspund la întrebări” sau „Doar am ascultat”. Flavian a dat ca
   inspirație paginile de Facebook Povăstorie, Paladin și „Stai cum” (Facebook nu se poate deschide de aici: poate trimite
-  capturi; conținutul rămâne scris de noi, original)
+  capturi; conținutul rămâne scris de noi, original).
+  ✅ Poveștile erau deja scrise (commit 2bc41a5, 160 în total, 9 teme); pe 31.12 am verificat și am încheiat: scenele de la
+  „Biblia și credințele lumii” nu mai desenează personaje (Noe, Moise, Iisus, Buddha, Rama, îngerii, Ganesha, Hanuman):
+  doar locuri, obiecte, lumini și animale; am scos numele oamenilor în viață (Tőkés, Aldrin, Berners-Lee); teste noi
+  (fără figuri la credințe, tema ascunsă la școală cu bifa 🕯️ scoasă, fără oameni în viață); manualul (acasă și școală).
+  Decizie: nu am adăugat alte 110 (ar fi dublat temele cerute); vocea: 5.319 propoziții în colecția `adevarate`, 5.303
+  înregistrate, 16 lipsă (566 de caractere: 5 din textele schimbate azi, 11 mai vechi).
 - [ ] Desene animate pentru scene, în locul celor din cod (Flavian, 26.12: „păstrăm așa deocamdată, dar după ce finalizăm
   vreau să încercăm să facem cu desene animate”): de încercat după cele trei module de mai jos (legătura cu părinții etc.).
 - [x] Aceleași povești și la școală, în „Cărți de citit” pentru clasă (Flavian, 26.12: „da, și la școală”): gata în v134

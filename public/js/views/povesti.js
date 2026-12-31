@@ -93,7 +93,7 @@ export async function povestiPagina({ params }) {
           const n = liste[i].filter((p) => cit.has(p.id)).length;
           return h('button', { class: 'ad-tema-scoala', onclick: () => { temaAdevarata = x.id; toateAdevarate = false; lista(); } },
             h('span', { class: 'ic' }, x.ic), h('b', {}, x.nume), h('small', {}, x.desc),
-            h('small', {}, n ? `${n} din ${liste[i].length} citite` : `${liste[i].length} povești`));
+            h('small', {}, n ? `${n} din ${liste[i].length} citite` : `${liste[i].length}${liste[i].length % 100 >= 20 || liste[i].length % 100 === 0 ? ' de' : ''} povești`));
         })));
     }
     const toate = await povestiMaterie(m.id);
