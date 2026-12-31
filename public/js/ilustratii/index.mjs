@@ -10,13 +10,14 @@ import obiecte2 from './piese/obiecte-2.mjs';
 import mancare from './piese/mancare-vehicule.mjs';
 import decoruriNatura from './decoruri-natura.mjs';
 import decoruriConstruite from './decoruri-construite.mjs';
+import decoruriAdevarate from './decoruri-adevarate.mjs';
 import { PAGINI as N01 } from './n01.mjs';
 import { planifica, ilustreaza } from './compune.mjs';
 
 export const REG = {
   // la dubluri câștigă ultimul: 🎈 e balonul cu aer cald (mâncare-vehicule), cum apare în povești
   piese: { ...obiecte2, ...obiecte1, ...mancare, ...natura, ...mici, ...animaleCasa, ...animalePadure, ...oameni },
-  decoruri: { ...decoruriNatura, ...decoruriConstruite },
+  decoruri: { ...decoruriNatura, ...decoruriConstruite, ...decoruriAdevarate },
 };
 
 // poveștile cu ilustrații făcute de mână, pagină cu pagină (au întâietate)
