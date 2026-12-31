@@ -305,7 +305,13 @@ test('demo: școlile cu ore, runda de azi, rapoartele lunii trecute', async () =
   assert.ok(one('SELECT COUNT(*) AS n FROM as_orar o JOIN gr_copii c ON c.id = o.copil_id WHERE c.org_id = ? AND o.scoala_id IS NOT NULL AND o.z1 IS NOT NULL', org.id).n >= 20);
   if (T.ziSapt(G.azi())) {
     assert.ok(one('SELECT COUNT(*) AS n FROM as_tura_om WHERE org_id = ? AND zi = ?', org.id, G.azi()).n >= 2, 'cine merge azi');
-    assert.equal(one("SELECT COUNT(*) AS n FROM as_tura_bifa b JOIN gr_copii c ON c.id = b.copil_id WHERE c.org_id = ? AND b.stare = 'lipsa'", org.id).n, 1);
+    // bifa „lipsă” e pe la prânz: dimineața (fără bife „din viitor”) și în zilele libere nu apare
+    const DA = require('../server/demo-after-school');
+    const liber = DA.zileLibereAn(G.azi()).some(([z]) => z === G.azi());
+    const ora = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Bucharest', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date());
+    const n = one("SELECT COUNT(*) AS n FROM as_tura_bifa b JOIN gr_copii c ON c.id = b.copil_id WHERE c.org_id = ? AND b.stare = 'lipsa'", org.id).n;
+    if (!liber && ora >= '13:30') assert.equal(n, 1);
+    else assert.ok(n <= 1);
   }
   assert.equal(one('SELECT COUNT(*) AS n FROM as_raport_luna r JOIN gr_copii c ON c.id = r.copil_id WHERE c.org_id = ? AND r.trimis_la IS NOT NULL', org.id).n, 4);
   require('../server/demo-after-school').refa(admin);
