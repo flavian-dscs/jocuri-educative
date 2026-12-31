@@ -318,7 +318,7 @@ body.ac-deschis { overflow: hidden; }
 .ac-zi { font: inherit; padding: 6px 8px; border-radius: 10px; max-width: 46vw; }
 .ac-spatiu { flex: 1; }
 .ac-mic { font: inherit; font-weight: 700; border: 0; border-radius: 12px; padding: 10px 16px; min-height: 44px; background: #fff; color: #3b0f80; cursor: pointer; }
-.ac-scena { display: grid; align-content: center; justify-items: center; padding: 3vh 5vw; overflow: auto; text-align: center; }
+.ac-scena { display: grid; align-content: safe center; justify-items: center; padding: 3vh 5vw; overflow: auto; text-align: center; }
 .ac-cadru { display: grid; justify-items: center; gap: 2vh; max-width: 1100px; }
 .ac-emoji-mare { font-size: clamp(4rem, 16vh, 10rem); line-height: 1; }
 .ac-mare { font-size: clamp(1.8rem, 5.2vh, 3.6rem); font-weight: 800; line-height: 1.25; margin: 0; color: #111827; }
@@ -377,6 +377,10 @@ body.ac-deschis .demo-bara { display: none; }
 .jg-loc-text, .jg-carte-text { font-size: clamp(.95rem, 2.3vh, 1.4rem); font-weight: 700; line-height: 1.2; }
 .jg-carti, .jg-obiecte { gap: 1.5vw; }
 .ac-varianta.jg-carte { width: clamp(120px, 18vw, 240px); min-width: 0; min-height: clamp(110px, 19vh, 210px); padding: 10px; font-size: clamp(.95rem, 2.3vh, 1.4rem); }
+/* 🧩 „Ordonează cu 5” (grupa mare): cinci cartonașe pe un rând */
+.jg-locuri:has(> :nth-child(5)), .jg-carti:has(> :nth-child(5)) { flex-wrap: nowrap; gap: 1vw; }
+.jg-locuri:has(> :nth-child(5)) > .jg-loc, .jg-carti:has(> :nth-child(5)) > .ac-varianta.jg-carte { width: clamp(100px, 17vw, 210px); min-height: clamp(100px, 17vh, 190px); }
+.jg-carti:has(> :nth-child(5)) .ac-emoji, .jg-locuri:has(> :nth-child(5)) .jg-loc-emoji { font-size: clamp(2rem, 6.5vh, 4rem); }
 .jg-cosuri { display: flex; justify-content: center; gap: 2vw; width: 100%; margin: 0 0 1vh; }
 .jg-cos { flex: 1 1 0; max-width: 440px; min-height: clamp(130px, 22vh, 250px); display: grid; grid-template-rows: auto 1fr; gap: 6px; padding: 10px; border: 4px solid #fed7aa; border-radius: 28px; background: #fff7ed; font: inherit; color: inherit; cursor: pointer; touch-action: manipulation; }
 .jg-cos:nth-child(2) { border-color: #bfdbfe; background: #eff6ff; }
@@ -399,6 +403,9 @@ body.ac-deschis .demo-bara { display: none; }
 .jg-mem.intoarsa { border-color: #7c3aed; background: #fff; color: #111827; animation: jg-intoarce .25s; }
 .jg-mem.gasita { border-color: #16a34a; background: #ecfdf3; cursor: default; }
 .jg-mem .ac-emoji { font-size: clamp(2.4rem, 8vh, 4.8rem); line-height: 1; }
+.jg-mem.jg-umbra .ac-emoji { filter: brightness(0); opacity: .82; }
+.jg-mem.jg-pui .ac-emoji { transform: scale(.62); transform-origin: 50% 80%; }
+.jg-mem-fel { margin: 4px 0; }
 .jg-mem-titlu { font-size: clamp(1.4rem, 4vh, 2.6rem); }
 @keyframes jg-pop { from { transform: scale(.6); } to { transform: scale(1); } }
 @keyframes jg-intoarce { from { transform: rotateY(90deg); } to { transform: none; } }
@@ -418,6 +425,40 @@ body.ac-deschis .demo-bara { display: none; }
   .jg-cosuri { gap: 8px; }
   .jg-cos { padding: 6px; }
   .jg-cos-cap { flex-direction: column; gap: 2px; font-size: 1rem; }
+}
+/* 🎲 jocul grupei pe telefon (390 px; testarea v138): bara de sus pe două rânduri subțiri (titlul, ⛶ și ✕ doar ca semne;
+   ziua și stelele dedesubt), iar variantele câte două pe rând, ca întrebarea și răspunsurile să încapă fără derulare */
+@media (max-width: 640px) {
+  .jg-locuri:has(> :nth-child(5)) > .jg-loc, .jg-carti:has(> :nth-child(5)) > .ac-varianta.jg-carte { width: auto; min-height: 88px; }
+  .jg-carti:has(> :nth-child(5)) .ac-emoji, .jg-locuri:has(> :nth-child(5)) .jg-loc-emoji { font-size: 1.6rem; }
+  .jg-carti:has(> :nth-child(5)) .jg-carte-text, .jg-locuri:has(> :nth-child(5)) .jg-loc-text { font-size: .66rem; }
+  .jg-mem-titlu { font-size: 1.2rem; }
+  .jg-mem-fel { gap: 4px; flex-wrap: nowrap; justify-content: center; }
+  .jg-mem-fel .jg-chip { padding: 4px 8px; font-size: .78rem; white-space: nowrap; }
+  .jg-ecran .ac-sus { gap: 6px; padding: 6px 8px; padding-top: max(6px, env(safe-area-inset-top)); }
+  .jg-ecran .ac-titlu { order: 1; flex: 1 1 calc(100% - 112px); min-width: 0; font-size: .95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .jg-ecran .ac-mic { order: 2; min-width: 44px; min-height: 40px; padding: 6px 10px; }
+  .jg-ecran .ac-spatiu, .jg-ecran .ac-sus .ac-txt { display: none; }
+  .jg-ecran .ac-zi { order: 3; padding: 4px 6px; }
+  .jg-ecran .jg-scor { order: 4; flex: 1 1 auto; min-width: 0; gap: 4px; }
+  .jg-ecran .jg-echipa { padding: 4px 10px; font-size: .9rem; }
+  .jg-ecran .ac-scena { padding: 1.5vh 3vw; }
+  .jg-ecran .ac-mare { font-size: clamp(1.35rem, 4.2vh, 2rem); }
+  .jg-ecran .ac-intrebare { margin-bottom: 1vh; }
+  .jg-ecran .jg-educatoare { gap: 6px; margin-top: 1vh; }
+  .jg-ecran .jg-educatoare .ac-mic { min-height: 40px; padding: 6px 12px; }
+  .jg-ecran .jg-start, .jg-ecran .jg-urm { min-height: 56px; padding: 10px 22px; }
+  .jg-ecran .ac-variante:not(.jg-carti):not(.jg-obiecte) { gap: 8px; width: 100%; }
+  .jg-ecran .ac-variante:not(.jg-carti):not(.jg-obiecte) .ac-varianta { flex: 1 1 calc(50% - 8px); max-width: calc(50% - 4px); min-width: 0; min-height: clamp(110px, 20vh, 170px); padding: 8px; border-radius: 20px; font-size: 1.05rem; }
+  .jg-ecran .ac-variante:not(.jg-carti):not(.jg-obiecte) .ac-varianta .ac-emoji { font-size: clamp(2.4rem, 8vh, 3.6rem); }
+  .jg-ecran .ac-mic-text { font-size: 1rem; }
+  .jg-ecran .jg-chip { min-height: 44px; padding: 6px 14px; font-size: 1rem; }
+  .jg-ecran .jg-alegeri { gap: 6px; }
+  .jg-ecran .j3-masa button { width: 64px; height: 64px; font-size: 2.2rem; border-radius: 16px; }
+  .jg-ecran .ac-variante:has(> .ac-varianta:nth-child(3)):not(:has(> .ac-varianta:nth-child(4))) .ac-varianta { flex-basis: calc(33.3% - 8px); max-width: calc(33.3% - 4px); }
+  .jg-ecran .jg-numara { font-size: clamp(1.8rem, 6vh, 2.6rem); }
+  .jg-ecran .ac-emoji-mare { font-size: clamp(3rem, 11vh, 5rem); }
+  .jg-ecran .ac-jos { padding: 6px 10px; padding-bottom: max(6px, env(safe-area-inset-bottom)); }
 }
 @media (prefers-reduced-motion: reduce) {
   .jg-loc.plin, .jg-cos-obiect, .jg-gol.plin, .jg-mem.intoarsa, .jg-carte.nu, .jg-obiect.nu { animation: none; }
@@ -493,6 +534,8 @@ ul.g-persoane li { padding: 4px 0; border-bottom: 1px solid #eee; }
 .g-cod-in { font-size: 1.4rem; letter-spacing: .4em; width: 7.5em; font-family: ui-monospace, Menlo, Consolas, monospace; }
 .g-predare { margin-top: 8px; }
 .g-predare summary { cursor: pointer; }
+.g-qr-predare { display: block; margin: 8px 0; background: #fff; padding: 6px; border-radius: 8px; border: 1px solid #e5e7eb; }
+.g-scaner { width: 100%; max-height: 50vh; background: #111; border-radius: 10px; object-fit: cover; }
 /* 💳 încasările after-school-ului: masa pe un rând (zile × preț = sumă) */
 .g-masa-luna, .g-nowrap { white-space: nowrap; }
 /* 👆 Pe ecranele atinse cu degetul (telefon, tabletă), butoanele și linkurile mici au cel puțin 44 px înălțime;
@@ -660,3 +703,33 @@ ol.g-pasi li p { margin: 0; }
 .jg-picto svg, .g-picto svg { width: 100%; height: 100%; display: block; overflow: visible; }
 .jg-numara .jg-picto { width: 1em; height: 1em; margin: 0 .04em; }
 .g-picto { display: inline-block; width: 2.2em; height: 2.2em; vertical-align: middle; margin-right: .4em; }
+/* 📘 manualul din portal (ajutor.js): căutarea și „Ce e nou”; 📴 bara „Fără internet” */
+.g-manual-cauta { width: 100%; box-sizing: border-box; font: inherit; font-size: 1.05rem; padding: 12px 14px; margin: 4px 0 12px; border: 2px solid #c4b5fd; border-radius: 12px; }
+.g-manual-cap { font-size: 1.05rem; margin: 14px 0 8px; color: #4b5563; }
+.g-noutate { margin: 8px 0; }
+.g-noutate ul { margin: 4px 0; padding-left: 22px; }
+.g-fara-net { position: fixed; left: 50%; top: 8px; transform: translateX(-50%); z-index: 1200; max-width: min(560px, calc(100vw - 16px)); box-sizing: border-box; padding: 8px 14px; border-radius: 12px; background: #fef3c7; color: #78350f; border: 1px solid #f59e0b; font-weight: 600; font-size: .92rem; box-shadow: 0 6px 18px rgba(0,0,0,.15); }
+@media (max-width: 600px) { .g-fara-net { left: 8px; right: 8px; transform: none; max-width: none; } }
+@media print { .g-fara-net { display: none; } }
+/* 🚀 trusa de pornire: prezentarea de 5 minute (o pagină pe foaie, în lățime) și afișul pentru avizier (A4) */
+.g-slide { page: slide; border: 2px solid #e9e3f7; border-radius: 16px; padding: 28px 32px; margin: 16px 0; aspect-ratio: 16 / 9; display: flex; flex-direction: column; background: #fff; }
+.g-slide h2 { font-size: clamp(1.4rem, 3.5vw, 2.2rem); margin: 0 0 12px; }
+.g-slide ul { font-size: clamp(1rem, 2.4vw, 1.45rem); line-height: 1.45; margin: 0; padding-left: 1.2em; flex: 1; }
+.g-slide li + li { margin-top: 8px; }
+.g-slide footer { display: flex; justify-content: space-between; color: #6b7280; font-size: .9rem; }
+@media (max-width: 600px) { .g-slide { aspect-ratio: auto; padding: 18px; } }
+.g-afis { max-width: 720px; margin: 0 auto; background: #fff; padding: 32px; border: 2px solid #e9e3f7; border-radius: 16px; }
+.g-afis h1 { font-size: clamp(1.6rem, 5vw, 2.6rem); margin: 4px 0 8px; }
+.g-afis-org { font-weight: 700; color: #6d28d9; margin: 0; }
+.g-afis-sub { font-size: 1.2rem; }
+.g-afis ul { font-size: 1.15rem; line-height: 1.5; text-align: left; }
+.g-afis-qr { text-align: left; }
+.g-afis-qr { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin: 16px 0; }
+.g-afis-qr img { border: 1px solid #e5e7eb; border-radius: 8px; padding: 6px; background: #fff; }
+.g-afis-jos { font-weight: 600; }
+@page slide { size: A4 landscape; margin: 12mm; }
+@media print {
+  .g-slide { break-after: page; border: 0; margin: 0; height: 180mm; aspect-ratio: auto; }
+  .g-slide:last-child { break-after: auto; }
+  .g-afis { border: 0; padding: 0; max-width: none; }
+}

@@ -214,7 +214,7 @@ router.get('/:orgId', (req, res) => {
   res.json({
     gradinita: { id: g.id, name: g.name, city: g.city, demo: !!g.demo, role: g.role, eticheta: ET[g.role] || g.role, tip, privat: !AS && !!g.privat, scoala: AS ? null : ST.scoalaDe(g.id), prin_scoala: g.prin_scoala || null }, clase: AS ? G.CLASE : undefined,
     poate: { grupe: G.eAdmin(g), personal: G.eConducere(g), meniu: G.eAdmin(g), anunt_toata: G.eConducere(g), prezenta_luna: G.eAdmin(g) || g.role === 'contabilitate' || g.role === 'profesor', acorduri: veziAcorduri(g), stimulent: !AS && !g.privat && ['director', 'secretariat', 'contabilitate'].includes(g.role) },
-    pornire: !AS && G.eConducere(g) ? SM.rezumatPornire(g) : undefined, // 🚀 trusa de pornire (directorul)
+    pornire: G.eConducere(g) ? SM.rezumatPornire(g, BAZA) : undefined, // 🚀 trusa de pornire (directorul)
     zi, grupe, niveluri: AS ? { combinata: 'Grupa after-school' } : G.NIVELURI, programe: AS ? {} : G.PROGRAME, alergeni: G.ALERGENI, mese: AS ? MESE_AS : G.MESE, motive: G.MOTIVE, tipuri: G.tipuriPentru(tip), stari: G.STARI, zile_aviz: G.ZILE_AVIZ,
     inscrieri: I.are(g) && G.eAdmin(g) ? { noi: I.noi(g) } : null,
     toate_grupele: G.eAdmin(g) || g.role === 'contabilitate' ? all('SELECT id, nume FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY nume', g.id) : undefined,
@@ -666,6 +666,13 @@ router.get('/:orgId/stimulent/luna/:luna/tabel.csv', (req, res) => {
   res.set('Content-Type', 'text/csv; charset=utf-8').set('Content-Disposition', `attachment; filename="${f.nume}"`).send(f.text);
 });
 
+router.get('/:orgId/hrana/portii', (req, res) => {
+  veziHrana(req.gradinita);
+  res.json(H.portii(req.user, req.gradinita, req.query.zi));
+});
+}
+
+// 🚀 trusa de pornire: la grădiniță și la after-school (SARCINI r. 237)
 // ---------------------------------------------------------------- 🚀 trusa de pornire (directorul)
 router.get('/:orgId/pornire', (req, res) => { doarConducere(req.gradinita); res.json({ ...SM.pornire(req.gradinita, BAZA), director: req.user.name }); });
 router.put('/:orgId/pornire', (req, res) => { doarConducere(req.gradinita); SM.ascunde(req.gradinita, !!req.body?.ascunsa); res.json({ ascunsa: !!req.body?.ascunsa }); });
@@ -676,11 +683,6 @@ router.put('/:orgId/date', (req, res) => {
   res.json({ date: d });
 });
 
-router.get('/:orgId/hrana/portii', (req, res) => {
-  veziHrana(req.gradinita);
-  res.json(H.portii(req.user, req.gradinita, req.query.zi));
-});
-}
 
 // ---------------------------------------------------------------- 🍲 hrana: contribuția pe lună, zilele libere
 // 🎒 la after-school, aceleași rute sunt „💳 Încasările”: abonamentul pe program, masa, opționalele, reducerea pentru frați

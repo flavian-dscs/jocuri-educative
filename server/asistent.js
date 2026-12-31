@@ -22,7 +22,9 @@ const CU_REZERVA = !/haiku/.test(MODEL);
 const LIMITA_PERSOANA = Number(process.env.ASISTENT_LIMITA_PERSOANA || 40); // întrebări pe zi, de persoană / rețea
 const LIMITA_AI_ZI = Number(process.env.ASISTENT_LIMITA_ZI || 2000); // răspunsuri cu AI pe zi, pe toată platforma
 const CONTACT = 'contact@digitalitysmart.ro';
-const PUBLICURI = { scoala: 'un învățător, profesor sau director dintr-o școală', familie: 'un părinte, din aplicația pentru acasă', vizitator: 'un vizitator care nu are încă cont' };
+const PUBLICURI = { scoala: 'un învățător, profesor sau director dintr-o școală', familie: 'un părinte, din aplicația pentru acasă', vizitator: 'un vizitator care nu are încă cont', gradinita: 'o educatoare, directorul sau secretariatul unei grădinițe, din portalul grădiniței', after_school: 'un animator, administratorul sau recepția unui after-school, din portalul after-school-ului' };
+// 🧸🎒 portalurile centrelor au Kooli în colț, cu manualul lor (testarea v140, J04); produsul manualului = publicul
+const CENTRE = { gradinita: 'gradinita', after_school: 'after_school' };
 
 db.exec(`CREATE TABLE IF NOT EXISTS asistent_intrebari (
   id        INTEGER PRIMARY KEY,
@@ -48,6 +50,8 @@ const MANUALE = {
   scoala: [['scoala', 'Manualul aplicației (pentru școli)']],
   familie: [['familie', 'Manualul aplicației pentru acasă (părinți)']],
   vizitator: [['scoala', 'Manualul aplicației (pentru școli)'], ['familie', 'Manualul aplicației pentru acasă (părinți)']],
+  gradinita: [['gradinita', 'Manualul portalului grădiniței']],
+  after_school: [['after_school', 'Manualul portalului after-school-ului']],
 };
 function cunostinte(publicul = 'scoala') {
   if (!MANUALE[publicul]) publicul = 'vizitator';
@@ -227,15 +231,19 @@ pub.post('/asistent', async (req, res) => {
     console.error('Asistent: AI indisponibil.', e?.status || '', e?.message || e);
   }
   let titlu = null;
-  const rolScoala = req.user && publicul === 'scoala' ? one("SELECT role FROM org_members WHERE user_id = ? AND active = 1 ORDER BY org_id LIMIT 1", req.user.id)?.role : null;
+  const rolScoala = req.user && publicul === 'scoala' ? one("SELECT role FROM org_members WHERE user_id = ? AND active = 1 ORDER BY org_id LIMIT 1", req.user.id)?.role
+    : req.user && CENTRE[publicul] ? one('SELECT m.role FROM org_members m JOIN organizations o ON o.id = m.org_id WHERE m.user_id = ? AND m.active = 1 AND o.type = ? ORDER BY m.org_id LIMIT 1', req.user.id, publicul)?.role : null;
   if (!raspuns) {
     await catalog.construieste().catch((e) => console.error('Catalogul lui Kooli nu s-a putut face:', e?.message || e));
-    ({ text: raspuns, titlu } = raspunsClasic(intrebare, { manual: publicul !== 'vizitator', produs: publicul === 'familie' ? 'familie' : 'scoala', rol: rolScoala || null }));
+    ({ text: raspuns, titlu } = raspunsClasic(intrebare, { manual: publicul !== 'vizitator', produs: CENTRE[publicul] || (publicul === 'familie' ? 'familie' : 'scoala'), rol: rolScoala || null }));
     sursa = 'clasic';
   }
   const r = run('INSERT INTO asistent_intrebari (user_id, public, intrebare, raspuns, sursa) VALUES (?, ?, ?, ?, ?)', req.user?.id ?? null, publicul, intrebare, raspuns, sursa);
   // linkurile spre manual (doar pentru școli: manualul e în aplicația profesorilor)
-  const articole = publicul === 'scoala' && req.user ? manual.cauta(intrebare, 3).map((x) => ({ id: x.articol.id, titlu: x.articol.titlu, pasi: x.articol.pasi.length > 0 && !x.articol.roluri.every((r) => r === 'parinte') })) : [];
+  const articole = publicul === 'scoala' && req.user ? manual.cauta(intrebare, 3).map((x) => ({ id: x.articol.id, titlu: x.articol.titlu, pasi: x.articol.pasi.length > 0 && !x.articol.roluri.every((r) => r === 'parinte') }))
+    // 🧸🎒 în portalul centrelor: articolele manualului lor (se deschid la B/ajutor?a=…; fără „👉 Arată-mi”, turul e al școlii)
+    : CENTRE[publicul] && req.user ? manual.cauta(intrebare, 3, { produs: CENTRE[publicul], rol: rolScoala || null }).map((x) => ({ id: x.articol.id, titlu: x.articol.titlu, pasi: false }))
+      : [];
   res.json({ id: Number(r.lastInsertRowid), text: raspuns, titlu, sursa, articole });
 });
 

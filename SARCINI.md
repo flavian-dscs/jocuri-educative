@@ -123,7 +123,11 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   blocantele reparate în v140, afară de cele de mai jos. Detaliile, în „Ce e nou”, v140.
 - [ ] Rămase deschise după testare: setările greșite trimise direct se ignoră (hotărâre veche, cu teste); manualul grădiniței
   și al after-school-ului fără căutare, „Ce e nou” și Kooli în portal (J04); paginile `/gradinita` și `/after-school` fără
-  versiune și service worker (J07); „❔ Cum fac?” arată și articolele altor roluri; profesorul vede biroul gol la adresa scrisă
+  versiune și service worker (J07) ✅ (val1b, după v148: căutarea, „🆕 Ce e nou” doar citit din `noutati-date.mjs` și Kooli cu
+  manualul produsului, în `public/js/centru/ajutor.js`; versiunea jos și lucrul fără internet: `fara-internet.js` înregistrează
+  `/sw.js` și încălzește fișierele portalului o dată pe versiune, iar `centru/api.js` ține ultimele răspunsuri în `je-api-v1`.
+  Decizii mele: lista ESENTIALE din `sw.js` rămâne neatinsă (testul de separare nu lasă fișiere de centru acolo); Kooli,
+  `asistent.js`, se încarcă la nevoie, după pornirea portalului, nu la prima încărcare); „❔ Cum fac?” arată și articolele altor roluri; profesorul vede biroul gol la adresa scrisă
   de mână (C-22, C-23); textele „🤖 Documente generate” la PRIMII (C-24, hotărâre deschisă); textele de gen „lui Mara” (FM-12); țintele de atingere mici pe telefon.
   - ✅ (val1a, 31.12) „❔ Cum fac?”: doar articolele rolului (C-28) și, pe paginile clasei, ale clasei (B-16: câmpul `clase` la articolele
     de calificative și EN). Profesorul pe `/scoala/…/birou` vede doar Pontajul, Plata cu ora și Clasele mele (C-22, articol `birou-profesor`);
@@ -250,7 +254,10 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   Pasul „linkurile” e făcut când biletele au fost deschise pentru tipar la toate grupele sau jumătate din familii au deschis
   pagina (am adăugat doar data ultimei deschideri a paginii, `gr_copii.vazut_la`). Datele grădiniței (adresa, telefonul
   grădiniței, nu ale copiilor) se scriu în trusă și apar pe scrisoarea pentru părinți (o pagină, formală, fără nimic de vânzare).
-  - [ ] Rămân din propunerea 12: prezentarea de 5 minute pentru consiliul profesoral și afișul cu QR pentru avizier; trusa și la after-school.
+  - [x] Rămân din propunerea 12: prezentarea de 5 minute pentru consiliul profesoral și afișul cu QR pentru avizier; trusa și la after-school.
+    ✅ (val1b, după v148) `centru/trusa-tipar.js`: 🎤 prezentarea (6 pagini, tipar în lățime; la after-school pentru ședința cu animatorii)
+    și 📌 afișul A4 cu QR spre pagina publică `/gradinita/parinti` (sau `/after-school/parinti`, `centru/parinti.js`, fără date de centru
+    sau copii). Trusa și la after-school: aceiași 8 pași, cu „Orele de la școli (tura)” în locul meniului și sosirile la prima zi.
 
 ## 🧸 Grădinița, 28.12.2026: ce a cerut Flavian după ce a văzut grădinița demo
 - [x] **Același UI ca platforma școlii** („nu poți să-mi faci cu totul alt UI UX”): meniul în stânga, cu grupurile Biroul și
@@ -314,6 +321,9 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     ghicit după cifre: e un exercițiu de cifre, nu de memorie).
   - [ ] Idei pentru mai târziu: un set de memorie „imagine + umbră” sau „mamă + pui”; o rundă „Ordonează” cu 5 cartonașe
     pentru grupa mare spre sfârșitul anului; harta tipărită (A3) pentru clasă.
+    ✅ memoria și „Ordonează cu 5” (val1b, după v148); rămâne doar harta A3. Memoria are „🌑 Imagine + umbră” (umbra e aceeași imagine, neagră) și „🐣 Mamă + pui”
+    (11 perechi de la fermă și din pădure, puiul desenat mai mic unde nu are desen al lui); „🧩 Ordonează cu 5” la grupa mare: 10
+    întâmplări noi în 5 pași, toate cu desene (de văzut de o educatoare, ca restul conținutului).
 - [ ] **Analiza pieței (Flavian 28.12)**: aplicațiile din România și din străinătate pentru grădinițe, after-school și jocuri
   3–6 ani; lista de ce putem dezvolta în plus, apoi dezvoltăm în paralel. În lucru: 3 analize (agenți).
   - [x] **🚪 Sosirea, plecarea și „cine îl ia” la grădiniță** (grădinițe #4): aceeași filă și același cod ca la after-school
@@ -338,6 +348,9 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     aceea), ca sugestie „📒 De la învățătoare” în fila „📚 Temele”; nu vede codul temei, rezultatele, biletele de ieșire
     sau mesajele. Școala nu vede nimic: nicio rută a școlii nu citește legătura. Neterminat: „Invită învățătoarea”
     și scrierea codului temei de către animator. De știut: un titlu ca „Tema de recuperare” se vede ca atare.
+    ✅ (val1b, după v148) „✉️ Invită învățătoarea” (aceeași invitație ca „Invită un coleg”, cu textul after-school-ului) și
+    „🔑 Codul temei” în fereastra temei: animatorul scrie codul de pe biletul copilului și vede doar titlul, lecțiile, materia și
+    termenul; „▶ Deschide tema pentru copil” o deschide pe tableta centrului (rezultatele le vede doar învățătoarea).
   - [x] **📈 Raportul lunar pentru familie** (P1-9 / A7, v138): fila „📈 Raportul lunii” la grupă; ciorna e scrisă de
     program din datele lunii (zile, teme gata/parțial/acasă și ajutorul, activitățile din raportul de seară, opționalele,
     câte runde de joc), **fără AI**, fără note și fără comparații; animatorul o schimbă, adaugă o notă, „📤 Trimite” sau
@@ -484,7 +497,10 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
   sau altceva; spre acasă merg **doar** tema săptămânii din „🗓️ Anul grupei” (prima săptămână nebifată) și ziua (1–5);
   merge la orice grădiniță (de stat sau privată), pentru că nu vinde nimic; jocurile de pe card se deschid doar cu joaca liberă
   pornită; totul e ascuns cât `ACASA_MICI` e oprit. Rămâne: ziua exactă din program (dacă educatoarea a sărit o zi) și
-  „Continuați acasă” pentru after-school.
+  „Continuați acasă” pentru after-school. ✅ (val1b, după v148) Ziua vine din bifele activităților din „🗓️ Anul grupei”
+  (`ziDinProgram`: bifele de azi câștigă, altfel ziua de după ultima bifată, niciodată înaintea calendarului; fără bife,
+  calendarul). „📚 Continuați acasă” în cardul centrului din contul familiei: materiile temelor din ultima zi de after-school
+  (cel mult două, întâi ce a rămas) deschid harta copilului la materia aceea („🎯 Exersează asta”).
 - [ ] Acasă 3–6 ani, fazele 1–6 după ce vin creditele de voce. Lista de înregistrat: `docs/gradinita/voce-faza-1.md`.
 - [x] **🌼 Poienița lui Kooli + 📒 Albumul cu descoperiri** și **🧲 Fișa de frigider** (analiza pieței, J1 și J5; v138, nepublicat).
   Serverul: `server/poienita.js` (tabelele `mici_jurnal`, `mici_poienita`), lista: `server/date/poienita.js` (64 de lucruri);
@@ -612,7 +628,10 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
   familii legate între copii; fără plată online, fără e-Factura și fără remindere (P1-1, notificările, nu sunt gata).
   Tot în v138, **🔐 codul de predare** (P1-3): cod de 4 cifre pe persoană + cod de o zi de la părinte; codul e păstrat pe
   server (ca să-l poată vedea familia oricând), dar nu ajunge niciodată la personal. Rămâne pentru mai târziu: QR-ul pe
-  pagina familiei (are nevoie de un cititor în portal) și trimiterea codului de o zi prin notificare.
+  pagina familiei (are nevoie de un cititor în portal) și trimiterea codului de o zi prin notificare. ✅ (val1b, după v148)
+  „▦ QR” lângă fiecare cod (pe pagina familiei), „📷 Scanează” în fereastra plecării (doar unde browserul are BarcodeDetector;
+  camera permisă doar pe `/after-school`, nu pe pagina familiei), „📤 Trimite” la codul de o zi și notificarea „🔐 Cod de o
+  zi” (tipul nou `predare`, doar la familie; ștergerea codului o retrage).
 - [x] **📚 Opționalele și 💵 plățile primite** (Flavian, 29.12.2026: „situația lunară de plată… cu legătură directă către
   părinți, să vadă exact cât au plătit, ce au plătit, care sunt opționalele… directorul poate adăuga opționalele cu o descriere
   și cu cost și la fiecare elev să adauge programul”). Făcute în v138, la after-school și la grădinița privată. Decizii luate
@@ -1127,11 +1146,15 @@ Reparate (v138):
 Rămase (mărunte, nu opresc lansarea):
 - [ ] Paginile fără drept deschise după adresă (animator la `/after-school/incasari`) arată în tăcere prima pagină, cu adresa
   neschimbată; la școală apare „🔒 Nu aveți acces”. De făcut la fel?
-- [ ] Datele demo de azi (sosiri 12–13, două plecări la 15:40, bifele turei) sunt scrise pentru toată ziua: o prezentare
-  dimineața arată sosiri „din viitor”, iar o plecare notată acum dă „Ora plecării este înaintea sosirii”.
-- [ ] 📒 Sugestia de la învățătoare rămâne la copil și după ce tema la materia ei e notată (nu se vede că a fost folosită).
+- [x] Datele demo de azi (sosiri 12–13, două plecări la 15:40, bifele turei) sunt scrise pentru toată ziua: o prezentare
+  dimineața arată sosiri „din viitor”, iar o plecare notată acum dă „Ora plecării este înaintea sosirii”. ✅ (val1b) La
+  refacerea demo-ului se scoate ce ar fi după ora României de acum (sosiri, prezența lor, plecări, bifele turei).
+- [x] 📒 Sugestia de la învățătoare rămâne la copil și după ce tema la materia ei e notată (nu se vede că a fost folosită).
+  ✅ (val1b) Dispare după notare (materia ei sau titlul în notă); apare „📒 Temele de la învățătoare sunt notate.”
 - [x] Expediția: alegerea hărții scria „37 de opriri” (cu pornirea), iar pe hartă „Oprirea 14 din 36”: acum 36, ca pe hartă.
-- [ ] Zilele libere (25–26 decembrie, 1 decembrie) nu sunt trecute în after-school-ul demo: decembrie are 23 de zile de masă.
+- [x] Zilele libere (25–26 decembrie, 1 decembrie) nu sunt trecute în after-school-ul demo: decembrie are 23 de zile de masă.
+  ✅ (val1b) Demo-ul are zilele libere legale ale anului școlar (30 noiembrie, 1 decembrie, 25–26 decembrie, 1–2 ianuarie, doar
+  luni–vineri), fără sosiri, prezență sau teme în ele.
 
 ## 🗂️ De discutat ulterior (Flavian: „reține-le și le discutăm când te mai întreb ce mai e de făcut”)
 - [ ] **Discul serverului** (1 GB, 14 copii de siguranță zilnice): pe o bază de câteva sute de MB se umple. Variante: mai
@@ -1180,14 +1203,16 @@ Reparate (v138):
   miezul nopții, ziua de ieri): acum ora României.
 - [x] „Am găsit 1 CNP-uri” la import → „Am găsit un CNP”; „jocul cu 8 întrebări” în programul săptămânii → jocul grupei v2.
 Rămase deschise (mărunte, nu opresc lansarea):
-- [ ] 🎲 Jocul grupei pe telefon (390 px): bara de sus ocupă trei rânduri și scena se derulează; e gândit pentru proiector
-  și tablă (la 1920 px încape tot). De făcut doar dacă educatoarele îl folosesc pe telefon.
+- [x] 🎲 Jocul grupei pe telefon (390 px): bara de sus ocupă trei rânduri și scena se derulează; e gândit pentru proiector
+  și tablă (la 1920 px încape tot). De făcut doar dacă educatoarele îl folosesc pe telefon. ✅ (val1b) Bara are două
+  rânduri mici (⛶ și ✕ doar cu iconița), variantele câte două pe rând: la 390 × 844 toți pașii încap fără derulare.
 - [ ] Programul săptămânii deschis din grupă scrie numărul din programul pe tot anul („Săptămâna 26”), nu locul din planul
   grupei (de exemplu a 16-a). De hotărât dacă arătăm locul din plan.
 - [ ] O pagină fără drept deschisă după adresă (de exemplu educatoarea la `/gradinita/stimulent`) arată prima pagină, dar
   adresa rămâne aceeași (cosmetic; serverul refuză datele).
-- [ ] În meniul biroului nu apar grupele (🧸 Grupele mele): ar cere datele grădiniței în aplicația școlii; se ajunge din
-  „🏠 Prima pagină”.
+- [x] În meniul biroului nu apar grupele (🧸 Grupele mele): ar cere datele grădiniței în aplicația școlii; se ajunge din
+  „🏠 Prima pagină”. ✅ (val1b) Meniul biroului grădiniței are grupele (o grupă direct, mai multe sub „🧸 Grupele mele”),
+  din răspunsul portalului (ținut în sesiune).
 - [ ] Scrierea cu AI a raportului de seară n-a fost încercată cu o cheie reală (fără cheie merge șablonul; erorile AI au
   mesaje clare).
 

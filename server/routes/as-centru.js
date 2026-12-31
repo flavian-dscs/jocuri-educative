@@ -56,6 +56,14 @@ function personal(router) {
   });
   router.post('/:orgId/grupe/:gid/lunar/trimite', (req, res) => res.json(RL.trimiteTuturor(req.user, req.gradinita, grupa(req), req.body || {})));
   KC.personal(router); // 🎓 cluburile
+
+  // 📒 fără legătura familiei: 🔑 codul temei scris de animator și ✉️ „Invită învățătoarea” (P1-5 din analiza pieței)
+  const animator = (g) => { if (!['director', 'secretariat', 'profesor'].includes(g.role)) throw new HttpError(403, 'Temele le notează animatorii.'); };
+  router.get('/:orgId/tema-cod/:cod', (req, res) => { animator(req.gradinita); res.json(SC.temaDupaCod(req.params.cod)); });
+  router.post('/:orgId/invita-invatatoarea', async (req, res) => {
+    animator(req.gradinita);
+    res.status(201).json(await require('../invitatii').invita(req, { ...(req.body || {}), centru: { id: req.gradinita.id, name: req.gradinita.name } }));
+  });
 }
 
 module.exports = { familie, personal, cuTemeScoala: SC.cuTemeScoala, cuTura: T.cuTura };

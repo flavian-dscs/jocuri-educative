@@ -20,6 +20,7 @@ export default [
       'Biroul e gândit pentru grădinițele cu personalitate juridică, care au contabilitatea lor. O grădiniță arondată unei școli are de obicei biroul la școala coordonatoare: legați-o de școală (vedeți articolul despre școala coordonatoare). Oamenii școlii au atunci în meniul din stânga **Biroul școlii coordonatoare** (🗂️). Înapoi la meniul școlii ajungeți cu linkul „Înapoi la școală” (🏫), jos în meniul din stânga.',
       'La o grădiniță legată de școala coordonatoare, educatoarele își trec orele la școală: **Pontajul meu** (⏱️) deschide pontajul școlii, unde orele lor apar cu numele grădiniței. Directorul, secretariatul și contabilitatea școlii le văd, le descarcă și directorul școlii le semnează, ca pe ale celorlalți oameni ai școlii.',
       'Datele biroului (registrul, plățile, salariile) sunt ale grădiniței: nu le vede nicio școală.',
+      'Și pe paginile biroului, meniul din stânga are grupele dumneavoastră (o grupă direct, mai multe sub „🧸 Grupele mele”): un clic vă duce înapoi la grupă.',
     ],
   },
   {
@@ -320,6 +321,7 @@ export default [
       'Jos, la **🧭 Tot anul dintr-o privire**, vedeți câte activități are planul pe fiecare temă anuală și pe fiecare domeniu experiențial, iar dedesubt pe fiecare domeniu de dezvoltare (A–E). Liniuța arată ce lipsește.',
     ],
     note: [
+      'Bifele activităților făcute țin și ziua la care a ajuns grupa: familiile care au legat aplicația de acasă (3–6 ani) văd tema și ziua făcută la grădiniță, chiar dacă ați sărit o zi.',
       'Anul școlar 2026–2027 are 36 de săptămâni de cursuri (Ordinul 3.194/2026), cu „Școala altfel” și „Săptămâna verde” incluse.',
       'Ordinea și bifele le schimbă educatoarele grupei și directorul; ceilalți le văd. Fiecare grupă are planul ei.',
       'Pentru „Săptămâna verde” se potrivește tema „♻️ Ocrotim natura”.',
@@ -420,6 +422,9 @@ export default [
       'La o greșeală apare un indiciu, iar copiii mai încearcă. **👁 Arată răspunsul** arată varianta bună fără stea. Treceți mai departe cu **Următoarea →**.',
       'Ultimul joc e o pauză de mișcare pentru toată grupa; la final, toți primesc aplauze, iar **🔁 Încă o dată** reia jocul cu imaginile așezate altfel.',
       'Pentru perechi, apăsați **🃏 Memorie** (la început sau la final): cărțile stau cu fața în jos, copiii întorc câte două și caută perechile, pe imaginile săptămânii. Cu echipele, întorc pe rând. **🔁 De la capăt** amestecă din nou cărțile.',
+      'Sus, la memorie, alegeți cum sunt perechile: **🃏 La fel** (două cărți la fel), **🌑 Imagine + umbră** (o imagine a săptămânii și umbra ei, neagră) sau **🐣 Mamă + pui** (găina și puiul, vaca și vițelul, oaia și mielul…; puiul e desenat mai mic). Alegerea se ține minte pe acest dispozitiv.',
+      'La grupa mare apare și **🧩 Ordonează cu 5**: trei întâmplări cu câte 5 cartonașe (cum iese puiul din ou, cum crește floarea, cum ajunge pâinea pe masă…), bune spre sfârșitul anului. Se joacă la fel ca „🧩 Ordonează povestea”.',
+      'Pe telefon, bara de sus a jocului e mai mică: titlul, ⛶ (tot ecranul) și ✕ (închide) pe primul rând, ziua și stelele pe al doilea. Variantele stau câte două pe rând, ca totul să încapă pe ecran.',
       'Pentru povestea săptămânii, apăsați **📖 Povestea săptămânii** (în toate cele 36 de săptămâni). Sus e „⭐ Povestea zilei”, potrivită grupei alese: 3 cartonașe la grupa mică, 4 la mijlocie și mare. Când săptămâna are mai multe povești pentru aceeași vârstă, ele se iau pe rând, după ziua aleasă sus (luni prima, marți a doua…), așa că în fiecare zi grupa ascultă altă poveste: în săptămânile 14–36 sunt 5 povești pe vârstă, câte una pe zi, de luni până vineri. Citiți-o cu voce tare (textul se deschide la „📄 Textul poveștii”), apoi apăsați **🧩 Ordonăm cartonașele**: copiii pun întâmplările în ordine, ca la „🧩 Ordonează povestea”. Dedesubt sunt celelalte povești ale săptămânii, pe vârste, doar cu titlul (atingeți-l pentru text); **🧩 Ordonăm** pornește cartonașele uneia dintre ele. La final, **📖 Altă poveste** vă întoarce la listă. După jocul zilei, **📖 Povestea zilei** deschide aceeași listă.',
       'În fiecare zi intră și două jocuri noi, alese după grupă (în săptămână le întâlniți pe toate șase): **🔍 Ce lipsește?** (priviți împreună 5–7 imagini, apăsați **🙈 Închideți ochii**, apoi **👀 Deschideți ochii!**: o imagine a dispărut, copiii spun care, iar dumneavoastră o atingeți), **🍎 Câte puneți?** (zarul arată câte buline; copiii ating atâtea imagini câte buline vedeți și le pun în coș; bulinele de sub coș se umplu una câte una), **⚖️ Unde sunt mai multe?** (sau „mai puține”, la mijlocie și mare: copiii arată cu mâna grupul, dumneavoastră îl atingeți).',
       'La **🌀 Labirintul**, un copil trage cu degetul drumul de la animal până la casa lui (sau atinge căsuță cu căsuță); prin ziduri nu se trece, iar o căsuță atinsă din drum îl scurtează până acolo. **👁 Arată drumul** îl desenează, **🔁 Alt labirint** face altul. La **🔊 Al cui e sunetul?** apăsați **🔊 Ascultați** (de câte ori e nevoie): se aude un sunet adevărat (un animal, un instrument, ploaia, avionul), iar copiii aleg dintre 3 imagini.',
@@ -671,6 +676,7 @@ export default [
       'Dacă copilul lipsește mai mult de 3 zile, la revenire grădinița vă cere avizul epidemiologic de la medicul de familie.',
       'Nu dați linkul mai departe: este doar pentru familia copilului.',
       'Dacă folosiți aplicația sKOOLplay pentru acasă (3–6 ani), la „🌉 Azi la grădiniță, și acasă” vedeți cum o legați de grupă: în aplicație, la setările copilului, lipiți linkul acestei pagini și bifați acordul. Acasă ajunge doar tema săptămânii și ziua (pentru jocurile pe aceeași temă); nimic despre prezență, rapoarte sau alți copii, iar grădinița nu vede ce face copilul acasă.',
+      'Cu aplicația legată, acasă apare ziua la care a ajuns grupa: dacă educatoarea bifează activitățile făcute în „🗓️ Anul grupei”, o zi sărită (de exemplu, o sărbătoare) nu mută programul înainte.',
     ],
   },
   {
@@ -787,6 +793,8 @@ export default [
       'La un pas nefăcut, citiți ce e de făcut și apăsați **Fă pasul acesta**: se deschide pagina potrivită.',
       'La „🏫 Datele grădiniței” scrieți localitatea, adresa și telefonul grădiniței, apoi **💾 Salvează datele**.',
       'Pentru linkurile părinților: în fiecare grupă, la „👧 Copiii”, apăsați **🎟️ Biletele pentru părinți (de tipărit)**. Apoi, în trusă, apăsați **📄 Deschide scrisoarea** și tipăriți scrisoarea pentru părinți (o pagină, cu ce găsesc pe pagina copilului).',
+      'Pentru consiliul profesoral, apăsați **🎤 Deschide prezentarea**: șase pagini (de ce trecem de la WhatsApp la portal, ce face educatoarea în fiecare zi, ce văd părinții, datele copiilor, jocurile pentru grupă, prima săptămână). Le arătați pe ecran sau le tipăriți cu **🖨️ Tipărește** (în lățime, o pagină pe foaie): durează cam 5 minute.',
+      'Pentru avizier, apăsați **📌 Deschide afișul** și tipăriți-l pe o foaie A4. Afișul spune părinților ce e pagina copilului și cum o primesc; codul QR de pe el deschide o pagină cu explicații pentru părinți (adresa /gradinita/parinti), fără date despre grădiniță sau copii.',
     ],
     note: [
       'Pasul „Linkurile părinților” e făcut când biletele au fost deschise pentru tipar la toate grupele sau când cel puțin jumătate din familii au deschis pagina copilului.',
@@ -836,6 +844,24 @@ export default [
       'Nu vă cerem CNP-ul, data nașterii sau adresa copilului. Nu scrieți în mesaj date despre sănătate.',
       'Pe pagina stării apar doar starea (primită, în discuție, acceptată, pe lista de așteptare, respinsă) și mesajul grădiniței.',
       'Dacă cererea e acceptată, grădinița vă dă linkul paginii familiei. Nu trebuie să vă faceți niciun cont.',
+    ],
+  },
+  {
+    id: 'gradinita-manual-kooli',
+    titlu: 'Unde găsesc ajutor în portal (manualul, Kooli, ce e nou) și ce merge fără internet?',
+    roluri: ['director', 'profesor', 'secretariat', 'contabilitate'],
+    pagini: [],
+    cuvinte: 'ajutor manual cauta cautare kooli asistent intrebare ce e nou noutati versiune fara internet offline deconectat telefon cum fac',
+    pasi: [
+      'Apăsați „❔ Cum fac?” (sus, pe orice pagină) sau „📘 Manualul grădiniței”, din meniu. Sus e căutarea: scrieți ce vreți să faceți (de exemplu „cum notez prezența”), cu sau fără diacritice; dedesubt apar articolele potrivite.',
+      'Sub căutare sunt articolele pentru rolul dumneavoastră, iar mai jos, „🆕 Ce e nou”: schimbările din ultimele versiuni ale portalului grădiniței.',
+      'Kooli, asistentul din colțul din dreapta jos, răspunde la întrebări despre portal din manualul grădiniței; din răspuns, linkul vă duce direct la articol.',
+      'Versiunea aplicației se vede jos, în colțul paginii (de exemplu v148).',
+      'Fără internet: paginile deschise deja pe acest dispozitiv (prima pagină, grupele, prezența, programul săptămânii, meniul) se deschid și fără rețea, cu datele de la ultima deschidere. Sus apare „📴 Fără internet”; ce schimbați atunci nu se salvează, așa că notați din nou după ce revine rețeaua.',
+    ],
+    note: [
+      'Kooli nu vede datele copiilor: răspunde doar din manual. Răspunsurile lui noi apar scrise, fără voce.',
+      'La ieșirea din cont, datele păstrate pe dispozitiv pentru lucrul fără internet se șterg.',
     ],
   },
   {

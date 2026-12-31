@@ -96,9 +96,42 @@ export function pregateste(intrebari, nivel, noi = null, lungime = 'lung', zi = 
   });
 }
 
-/** Cărțile de memorie: `PERECHI[nivel]` perechi din cele ale săptămânii, fiecare de două ori, amestecate. */
-export function pregatesteMemorie(perechi, nivel) {
-  const alese = amesteca(perechi).slice(0, PERECHI[nivel] || 4).map(desparte);
-  return { perechi: alese, carti: amesteca([...alese.keys(), ...alese.keys()]) };
+/**
+ * Cărțile de memorie: `PERECHI[nivel]` perechi, fiecare de două ori, amestecate. `fel` (SARCINI r. 299):
+ *  - „la-fel”: două cărți la fel, din perechile săptămânii;
+ *  - „umbra”: imaginea și umbra ei (aceeași imagine, neagră), din perechile săptămânii;
+ *  - „pui”: mama și puiul (MAMA_PUI; desenul puiului e cel al mamei, mai mic, sau al lui, unde există).
+ * `fete[k]`: 0 = prima carte a perechii (imaginea, mama), 1 = a doua (umbra, puiul).
+ */
+export function pregatesteMemorie(perechi, nivel, fel = 'la-fel') {
+  const sursa = fel === 'pui' ? MAMA_PUI : perechi;
+  const alese = amesteca(sursa).slice(0, PERECHI[nivel] || 4).map((x) => (fel === 'pui' ? { ...desparte(x[0]), pui: desparte(x[1]) } : desparte(x)));
+  const carti = amesteca([...alese.keys(), ...alese.keys()]);
+  const vazut = new Set();
+  const fete = carti.map((p) => (vazut.has(p) ? 1 : (vazut.add(p), 0)));
+  return { perechi: alese, carti, fete, fel };
 }
+export const FELURI_MEMORIE = { 'la-fel': '🃏 La fel', umbra: '🌑 Imagine + umbră', pui: '🐣 Mamă + pui' };
+/** 🐣 Mama și puiul (animalele de la fermă și din pădure); fiecare are desenul lui în pictograme. */
+export const MAMA_PUI = [
+  ['🐔 găina', '🐣 puiul'], ['🐄 vaca', '🐄 vițelul'], ['🐑 oaia', '🐑 mielul'], ['🐐 capra', '🐐 iedul'], ['🐎 iapa', '🐎 mânzul'],
+  ['🐖 scroafa', '🐖 purcelul'], ['🦆 rața', '🦆 bobocul'], ['🐈 pisica', '🐈 pisoiul'], ['🐕 cățeaua', '🐕 cățelul'],
+  ['🐇 iepuroaica', '🐇 iepurașul'], ['🐻 ursoaica', '🐻 ursulețul'],
+];
+
+/** 🧩 „Ordonează cu 5” pentru grupa mare (spre sfârșitul anului): întâmplări de zi cu zi și din natură, în 5 pași. */
+export const ORDONEAZA_5 = [
+  { intrebare: 'Cum iese puiul din ou?', pasi: ['🐔 Găina face un ou.', '🥚 Găina stă pe ou și îl ține la cald.', '🐣 Oul crapă.', '🐥 Iese puiul, ud și mic.', '🐤 Puiul crește și ciugulește boabe.'] },
+  { intrebare: 'Cum crește floarea-soarelui?', pasi: ['🌰 Punem sămânța în pământ.', '💧 Udăm pământul.', '🌱 Răsare o plantă mică.', '🌿 Planta crește și face frunze.', '🌻 Floarea se deschide.'] },
+  { intrebare: 'Ce facem dimineața, înainte de grădiniță?', pasi: ['🛏️ Ne trezim.', '🪥 Ne spălăm pe dinți.', '👕 Ne îmbrăcăm.', '🥣 Mâncăm micul dejun.', '🎒 Plecăm la grădiniță.'] },
+  { intrebare: 'Cum ne spălăm pe mâini?', pasi: ['🚰 Dăm drumul la apă.', '💧 Ne udăm mâinile.', '🧼 Ne frecăm cu săpun.', '🫧 Clătim spuma.', '🧻 Ne ștergem mâinile.'] },
+  { intrebare: 'Cum ajunge mărul în coș?', pasi: ['🌸 Primăvara, mărul înflorește.', '🌳 Florile cad, iar pe ramuri apar mere mici.', '🍏 Merele cresc toată vara.', '🍎 Toamna, merele se coc.', '🧺 Culegem merele în coș.'] },
+  { intrebare: 'Cum ajunge pâinea pe masă?', pasi: ['🌾 Grâul crește pe câmp.', '🚜 Fermierul strânge grâul.', '🥣 Din boabe se face făina.', '👩‍🍳 Brutarul frământă aluatul și îl coace.', '🍞 Pâinea caldă ajunge pe masă.'] },
+  { intrebare: 'Ce se întâmplă de dimineața până seara?', pasi: ['🌅 Dimineața răsare soarele.', '☀️ La prânz, soarele e sus pe cer.', '🌇 Seara, soarele apune.', '🌙 Noaptea apare luna.', '😴 Dormim până dimineață.'] },
+  { intrebare: 'Cum facem un om de zăpadă?', pasi: ['❄️ Ninge mult.', '🧤 Ne punem mănușile și ieșim afară.', '⚪ Rostogolim bulgări mari de zăpadă.', '⛄ Îi punem unul peste altul.', '🧣 Îi dăm un fular.'] },
+  { intrebare: 'Cum se face fluturele?', pasi: ['🍃 Fluturele lasă un ouț pe o frunză.', '🐛 Din ou iese o omidă.', '🌿 Omida mănâncă multe frunze și crește.', '🪺 Omida se învelește și doarme mult.', '🦋 Iese un fluture.'] },
+  { intrebare: 'Cum ne pregătim de culcare?', pasi: ['🛁 Facem baie.', '🦷 Ne spălăm pe dinți.', '👖 Ne punem pijamaua.', '📖 Ascultăm o poveste.', '😴 Adormim.'] },
+];
+/** O rundă „Ordonează cu 5”: `cate` întâmplări diferite, cu cartonașele amestecate. */
+export const rundaOrdoneaza5 = (cate = 3) => amesteca(ORDONEAZA_5).slice(0, cate).map((q) => ({ ...pregatesteNou('ordoneaza', q, 'mare'), cinci: true }));
 
