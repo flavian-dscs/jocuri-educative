@@ -139,6 +139,9 @@ div.m-pasi > span.facut { background: #8fe07a; } div.m-pasi > span.acum { backgr
 body.m-noapte { background: #14163a; color: #f2f0ff; }
 body.m-noapte::after { content: ''; position: fixed; inset: 0; background: #000; opacity: var(--m-intuneric); pointer-events: none; transition: opacity 8s; }
 .m-scena.noapte { background: #22265a; box-shadow: none; }
+/* 🎨 ilustrația de carte desenată din cod: umple scena (4:3), cu colțuri rotunjite */
+.m-scena.ilustrata { padding: 0; overflow: hidden; aspect-ratio: 4 / 3; max-height: 62vh; min-height: 0; background: #0b1534; }
+.m-ilustratie, .m-ilustratie svg { width: 100%; height: 100%; display: block; }
 .m-a-respira { animation: m-respira 5s ease-in-out infinite; }
 @keyframes m-respira { 50% { transform: scale(1.06); opacity: .85; } }
 .m-noapte-text { font-size: 22px; line-height: 1.5; max-width: 620px; text-align: center; color: #e6e3ff; margin: 0; user-select: text; }
@@ -499,3 +502,23 @@ body.m-proiector .m-atelier-scena { width: min(100%, calc((100dvh - 250px) * var
 .m-profil { display: grid; gap: 12px; }
 .m-profil label { display: grid; gap: 4px; font-weight: 700; }
 .m-profil input:not([type=radio]), .m-profil select { font: inherit; padding: 10px 12px; border: 2px solid #d7d3ef; border-radius: 12px; }
+
+/* 🎨 Desenele din „Citim împreună” (pictograme în locul emoji-urilor, scenele poveștilor, cartonașele desenate) */
+.m-picto { display: inline-block; width: 1.9rem; height: 1.9rem; font-size: 0; flex: none; }
+.m-picto svg, .m-ico-titlu svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.m-varianta-mica .m-emo-mic.m-picto { width: 4rem; height: 4rem; }
+.m-poveste-btn .m-picto { width: 2.6rem; height: 2.6rem; }
+.m-ico-titlu { display: inline-block; width: 1.45em; height: 1.45em; vertical-align: -0.38em; margin-right: 0.3em; font-size: inherit; }
+.m-ico-titlu.m-picto { font-size: inherit; }
+.m-alege .m-ico-titlu { width: 1.3em; height: 1.3em; margin-right: 0.2em; }
+ol.m-pasi li { display: flex; align-items: center; gap: 8px; }
+.m-ordine { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.m-ordine .m-picto { width: 3rem; height: 3rem; }
+.m-sageata { font-size: 1.4rem; color: #8a84b8; }
+.m-ilustratie-imp { aspect-ratio: 4 / 3; max-height: 52vh; margin: 12px auto; border-radius: 18px; overflow: hidden; background: #cfe8f7; }
+.m-ilustratie-imp svg { width: 100%; height: 100%; display: block; }
+.m-cartonase { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; margin: 10px 0; }
+.m-cartonas { position: relative; margin: 0; padding: 8px; border-radius: 16px; background: #fff; box-shadow: 0 2px 0 #00000014, 0 4px 14px #0000000f; }
+.m-cartonas .m-ilustratie-imp { margin: 0 0 6px; border-radius: 12px; }
+.m-cartonas figcaption { font-size: 0.95rem; line-height: 1.3; }
+.m-cartonas-nr { position: absolute; top: -8px; left: -8px; z-index: 1; width: 30px; height: 30px; border-radius: 50%; background: var(--m-soare, #ffc83d); color: #2a1a10; font-weight: 800; display: grid; place-items: center; box-shadow: 0 2px 0 #0002; }

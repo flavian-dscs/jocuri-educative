@@ -14,6 +14,26 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
+## 🧩 Codez cu Kooli: codare prin blocuri (Flavian, 31.12.2026: „să învățăm copiii… codare prin blocuri… mașina să meargă la stânga, la dreapta, roboțelul să ridice mâna… de la grădiniță… până la clasa 4… cel puțin 50 de exerciții pe fiecare clasă”)
+- ✅ Gata (nepublicat): `public/js/codare/` (motor, niveluri, texte, desen, ecran), `server/codare.js`, acasă „🧩 Codez cu Kooli”, la cei mici „🚗 Codăm” (de la 5 ani, doar grădinița), 312 exerciții (52 × 6 clase), lecție la fiecare capitol, Atelier liber, manual `familie-codare`, `test/codare.test.js`.
+- Decizii: începem de la grădiniță (5–6 ani), cu blocuri doar imagini (cercetările ScratchJr: 5–7 ani, folosit de la grădiniță la clasa a II-a); în România nu există programă oficială pentru CP (Bebras e deschis CP–IV; robotica e modul opțional la Educație Digitală, clasa a IV-a). Codarea nu intră în „🎈 Joacă liberă” (e învățare). Bănuți: 1 pe exercițiu nou, cel mult 10 pe zi. Capitolul următor se deschide la 60% din cel de dinainte.
+- ✅ Vocea lui Kooli pentru joc: toate cele 201 propoziții (colecția `codare` din `scripts/voci-texte.mjs`), înregistrate pe 31.12.2026 cu modelul nou și limba fixată pe română, 5.273 de credite (din rezervă) (cerut de Flavian: „Fa asta acum!”). Publicat în v148. Idei pentru mai târziu: abțibilduri pentru capitole, provocarea săptămânii, codare la școală (pe tabla clasei).
+
+## 🎨 Poveștile ilustrate ca o carte (Flavian, 31.12.2026: „vreau să faci ca o carte de povești… fără emoticoane… refaci absolut toate poveștile”; mostra n01 aprobată: „mult mai bine”)
+- Motorul: `public/js/ilustratii/` (README = stilul și contractul pieselor). Piese SVG pe grupe în `piese/`, decoruri în
+  `decoruri-natura.mjs` și `decoruri-construite.mjs`, compunerea pagină cu pagină în `compune.mjs` (decorul și ora se aleg
+  din emoji + text + fundalul poveștii, cu continuitate de la o pagină la alta; personajele primesc starea: ochi grei, somn în pat, zâmbet, mirare).
+- Cititorii (acasă `povesti-familie.js`, tabla `views/povesti.js`) le încarcă la nevoie; scena veche rămâne rezervă.
+- Ecran culcat: carte deschisă (desen stânga, text dreapta); ținut drept: desen sus, text jos. Textul nu acoperă desenul.
+- Flavian (31.12): „Deci modifică toate ilustrațiile de la povești” → și poveștile adevărate (piese `adevarate-1/2.mjs`,
+  decoruri `decoruri-adevarate.mjs`: deal, râu, deltă, deșert, atelier, cetate; `adevarate/scene.js` rămâne doar rezervă) și
+  ale celor mici (`mici/carti.js`, `mici/noapte.js`). Clădirile de cult se desenează ca arhitectură, ostașii fără arme ridicate.
+- Testul `test/ilustratii.test.js` (cu `ILUSTRATII_RAPORT=1`) arată emoji-urile încă fără desen; rămân doar semne rare.
+- ✅ Flavian (31.12): „Refă toate desenele inclusiv Citim împreună cât și Cartonașele” → pictograme desenate
+  (`ilustratii/pictograma.mjs` + `pictograme-corp.mjs`, `pictograme-semne.mjs`, piese noi `obiecte-3.mjs`, `locuri-2.mjs`) în
+  „Citim împreună” (răspunsuri, liste, pași, titluri), scene desenate între paragrafele poveștilor și cartonașe desenate
+  (scenă + propoziție); la grădiniță, „🎲 Jocul grupei” și cartonașele din „📖 Poveștile săptămânii”.
+
 ## 🌐 Limbi, jocuri, reclame (Flavian, 30.12.2026)
 - [ ] **🧪 Experimentele lui Labo** (cerut de Flavian, 30.12): secțiune nouă în toate produsele (acasă 3–6 și 6–10,
   grădiniță, after-school, școală). Labo îi spune copilului ce să pună, copilul face experimentul digital, cu animație,
@@ -336,6 +356,17 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   cărțile acelui joc sunt marcă înregistrată; regulile de gen (culoare sau număr, Stai o tură, Schimbă sensul, Ia două) rămân.
 - [x] **🎓 Școala jocurilor lui Kooli** (gata, v138, cu dominoul; următoarele: Moara, Mancala, Pătrățelele, Damele, Cinci la rând, Perechi; lista: `docs/analiza-piata/scoala-jocurilor.md`): ca la șah, Kooli îi învață pe copii jocuri clasice (grădiniță și școală), nu părintele.
   Primul: dominoul. Lista de jocuri propuse: în analiză.
+- [x] **🔢 Sudoku în Școala jocurilor** (Flavian, 31.12.2026: „Kooli să explice regulile și de fiecare dată când dă pe o linie să zică
+  uite aici ce numere sunt, 2, 3, 4, ce putem să mai punem?”; „începem cu sudoku mic și îl mărim pe level-uri”). Gata (nepublicat):
+  lecțiile în 11 pași, 4 niveluri deschise pe rând (4 × 4 colorat → 6 × 6 → 9 × 9 ușor → 9 × 9 de maestru), „💡 Ajutor” cu linia,
+  coloana și căsuța mare, grilele făcute pe server din seed (o singură soluție, fără ghicit), insigna, bănuții, abțibildurile.
+  Decizii: fără joc cu familia la Sudoku (e joc de unul singur, cu Kooli alături); 🥈 la primul 9 × 9, 🥇 la maestru; pe perioada
+  testării toate nivelurile sunt deschise (altfel, pe rând).
+  - [ ] Vocea lui Kooli la Sudoku: ~92 de propoziții fixe (ajutorul se compune din ele, numerele „Unu.” … „Nouă.” separat), de
+    înregistrat **după corectarea vocilor**: `node scripts/voci-texte.mjs colecteaza sudoku <iesire.json>`. Până atunci Kooli
+    scrie în balon și tace (doar propoziții înregistrate, niciodată vocea telefonului).
+  - [ ] Următorul în Școala jocurilor (Flavian, 31.12): **cuvintele încrucișate pentru copii** (rebusul cu definiții în cuvinte
+    simple, copilul completează cuvântul), tot cu lecții și niveluri, de la grila mică la cea mare.
 - [ ] După analize: **test UI/UX pe fiecare buton la grădiniță** și optimizări.
 - [ ] Povești noi pentru săptămânile 14–36 (acum: povești doar pentru cele 13 săptămâni ale pilotului).
 - [x] **After-school demo + activități CP–IV**: demo-ul există („🧪 Fă after-school-ul demo” pe /after-school, cu bara de jos);
@@ -2076,3 +2107,35 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
   la școală cărțile și poveștile adevărate (fișierele lui în `public/audio/kooli/texte/B/`; până le are, citește Kooli, nu tace nimic).
   ⏳ Rămâne de înregistrat vocea lui Geo pentru școală și 3–6 ani (colecțiile `povesti`: 3.322 de propoziții, 158.469 de caractere,
   și `adevarate`: 5.318 propoziții, 193.581 de caractere; ~162.000 de credite în total), după limita de 5,5 milioane.
+- [ ] **Corectarea vocilor (cerut de Flavian, 31.12): „nu mai dezvoltăm nimic, creditele rămase merg pe corectarea a ce am făcut”.**
+  Probleme raportate: Geo citește englezește cuvinte românești („deal”, „face” → „faci”), „Știai că?” spus legat și fără
+  întrebare („știască”), cuvintele scurte, intonația la „?” și „!”, pauzele la virgule. La toate personajele.
+  - Cauza găsită: înregistrările nu fixau limba (modelul ghicește limba pe fiecare bucată; la propozițiile scurte sau cu cuvinte
+    ca „face”, „care”, „mare”, „deal” o ia drept engleză). De acum fiecare propoziție românească se trimite cu limba fixată „ro”.
+  - Mostre trimise lui Flavian (31.12): Geo și Kooli ca acum / cu limba fixată / cu modelul nou v4. Aștept alegerea înainte de refacere.
+  - Credite (31.12): 5.398.395 folosite din 6.000.945 → **~602.000 rămase**; luna nouă începe pe 30.01.2027. Prețul măsurat prin MCP:
+    ~0,5 credite pe caracter.
+  - Ordinea corecturilor cu creditele de acum (~590.000, păstrăm ~10.000 rezervă):
+    1. „Știai că?” înregistrat singur, ca întrebare, + toate cele 697 de curiozități (48.804 caractere, ~24.000 credite).
+    2. Geo, toate poveștile: 8.549 de propoziții (348.641 caractere, ~174.000 credite).
+    3. Kooli, propozițiile scurte (1–2 cuvinte, cele mai expuse greșelii de limbă): 47.369 (490.415 caractere, ~245.000 credite).
+    4. Replicile aplicației, tutorialele, șahul (Poni), clipurile, benzile, cu cuvinte riscante sau „?”/„!”: 1.258 (~25.000 credite).
+    5. Cu ce rămâne (~120.000): întrebările de la CP cu cuvinte riscante (din 26.598 propoziții cu „?”/„!” sau cuvinte riscante).
+    Restul (muzeu, clasele I–IV, rezerva: ~2,3 milioane de credite pentru tot ce are „?”, „!” sau cuvinte riscante) după 30.01.
+  - ✅ „Carol I” (ajuns „Carol i” în lista de reînregistrare): cele 4 propoziții refăcute cu textul „Carol Întâi” (31.12).
+  - ✅ Făcut cu ultimele ~200.000 de credite (Flavian, 31.12: „fă în ordinea propusă de la 1–4”, păstrăm ~10.000 rezervă după Revelion):
+    1. vocile noi mici: Sudoku (80 din 86), Poni la treptele 6–8 (137), povești adevărate (68), aplicație și tutoriale,
+       replicile din 18 lecții CP/cl. I (rămân 30 de cuvinte singure); 2. „Carol Întâi”; 3. Geo, toate poveștile: 8.531 din 8.549
+       propoziții puse în aplicație cu modelul v4 și limba „ro”; 4. întrebările CP cu cuvinte riscante: 11.456 propoziții refăcute (v4, limba „ro”), 1.351 au rămas cu vocea veche
+       (lotul 272 a eșuat, iar unele loturi s-au tăiat doar în parte; lotul 640 are textul sursă stricat, de reparat). Credite: ~5.979.600 din 6.000.945.
+    Corectat în text: „un ghindă” → „o ghindă” (c3-normal, „Frunza de stejar și vântul”).
+  - **Ce lipsește ca să fie vocea în română în toată aplicația (numărat 31.12, propoziții unice):** 402.844 de propoziții,
+    12.541.516 caractere în textele citite + 24.426 de replici din lecții (1.358.411 caractere) = **~13,9 milioane de caractere ≈
+    7 milioane de credite** (+~15% reluări la tăiere ≈ 8 milioane). Pe priorități:
+    1. resturi mici (muzeu 575, rezerva 235, povești 89, CP 197, aplicație/șah/clipuri/tutoriale 13): ~29.000 caractere, ~15.000 credite;
+    2. clasa I, întrebările jocurilor: 9.478 (250.399 caractere, ~125.000 credite);
+    3. lecțiile animate (replici lipsă sau cu text schimbat; 294 de lecții opționale fără nicio voce): 1.358.411 caractere, ~680.000 credite;
+    4. clasa a II-a: 69.940 (2.051.353 caractere, ~1.030.000 credite);
+    5. întrebările de bază ale lecțiilor: 11.510 (356.843 caractere, ~180.000 credite);
+    6. clasa a III-a: 150.903 (4.742.223 caractere, ~2.370.000 credite);
+    7. clasa a IV-a: 159.904 (5.112.079 caractere, ~2.560.000 credite).

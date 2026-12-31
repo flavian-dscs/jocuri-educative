@@ -59,7 +59,24 @@ export async function povestiPagina({ params }) {
     [['carti', '📚 Cărți cu întrebări'], ['adevarate', '🇷🇴 Povești adevărate']].map(([k, t]) => h('button', { class: `btn ${mod === k ? 'btn-primary' : ''}`, onclick: () => { mod = k; localStorage.setItem(`carti:mod:${c.id}`, k); lista(); } }, t)));
 
   // o poveste adevărată în forma cititorului de pe tablă: scenele desenate în cod devin elemente
-  const pentruTabla = (p) => ({ ...p, pagini: p.pagini.map((g) => ({ ...g, scena: h('div', { class: 'ad-scena-scoala' }, scenaAdevarata(h, g.scena, p.id)), adevarata: true })) });
+  const pentruTabla = (p) => ({ ...p, pagini: p.pagini.map((g) => ({ ...g, scenaText: g.scena, scena: h('div', { class: 'ad-scena-scoala' }, scenaAdevarata(h, g.scena, p.id)), adevarata: true })) });
+
+  // 🎨 ilustrațiile de carte (desenate din cod): se încarcă o dată; până atunci, sau dacă nu merg, rămâne scena veche
+  let modIlustratii = null;
+  import('../ilustratii/index.mjs').then((m) => { modIlustratii = m; }).catch((e) => console.warn('ilustrații', e));
+  const ilustratiiCarti = new Map();
+  const scenaPagina = (p, nr) => {
+    const pag = p.pagini[nr];
+    if (modIlustratii) {
+      try {
+        if (!ilustratiiCarti.has(p.id)) ilustratiiCarti.set(p.id, modIlustratii.ilustratiiCarte({ ...p, pagini: p.pagini.map((g) => ({ scena: g.scenaText ?? g.scena, text: g.text })) }, { timp: 'zi' }));
+        return h('div', { class: 'pov-ilustratie ilustrata', html: ilustratiiCarti.get(p.id)(nr) });
+      } catch (e) {
+        console.warn('ilustrație', e);
+      }
+    }
+    return h('div', { class: `pov-ilustratie ${pag.adevarata ? 'adevarata' : ''}` }, pag.scena);
+  };
 
   async function listaAdevarate() {
     const { MATERII: TOATE_TEMELE, povestiMaterie: dinTema } = await import('../adevarate/index.js');
@@ -175,7 +192,7 @@ export async function povestiPagina({ params }) {
           h('span', { class: 'muted' }, `Pagina ${nr + 1} din ${p.pagini.length}`),
           h('span', { class: 'pov-marime' }, h('button', { class: 'btn btn-sm', onclick: () => marime(-0.15), title: 'Litere mai mici' }, 'A−'), h('button', { class: 'btn btn-sm', onclick: () => marime(0.15), title: 'Litere mai mari' }, 'A+'))),
         h('div', { class: 'pov-pagina' },
-          h('div', { class: `pov-ilustratie ${pag.adevarata ? 'adevarata' : ''}` }, pag.scena),
+          scenaPagina(p, nr),
           textEl),
         h('div', { class: 'pov-puncte' }, p.pagini.map((_, i) => h('span', { class: i === nr ? 'acum' : i < nr ? 'citit' : '' }))),
         h('div', { class: 'pov-butoane' },
@@ -221,7 +238,7 @@ export async function povestiPagina({ params }) {
       const pag = p.pagini[nr];
       scena.replaceChildren(h('div', { class: 'pov-carte-deschisa' },
         h('div', { class: 'pov-bara' }, h('b', { class: 'pov-titlu' }, `${p.icon} ${p.titlu}`), h('span', { class: 'muted' }, `Pagina ${nr + 1}`)),
-        h('div', { class: 'pov-pagina' }, h('div', { class: `pov-ilustratie ${pag.adevarata ? 'adevarata' : ''}` }, pag.scena), h('div', { class: 'pov-text', style: { fontSize: `${marimeText * 1.5}rem` } }, pag.text)),
+        h('div', { class: 'pov-pagina' }, scenaPagina(p, nr), h('div', { class: 'pov-text', style: { fontSize: `${marimeText * 1.5}rem` } }, pag.text)),
         h('div', { class: 'pov-butoane' }, h('button', { class: 'btn btn-primary btn-lg', onclick: inapoi }, '◀ Înapoi la întrebare'))));
     }
     arata(0);

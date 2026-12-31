@@ -1,10 +1,13 @@
 'use strict';
-// 🎓 Școala jocurilor lui Kooli: jocurile clasice (fără proprietar: domino, apoi moara, damele, mancala…) învățate
+// 🎓 Școala jocurilor lui Kooli: jocurile clasice (fără proprietar: domino, sudoku, apoi moara, damele, mancala…) învățate
 // de copil cu Kooli, nu cu părintele. Fiecare joc: „Cum se joacă?” (lecțiile pas cu pas, prima dată singure) →
 // partide cu Kooli pe 3 niveluri → partide cu familia pe același telefon → insigna jocului (3 trepte).
 //  - Ca la cărți: serverul dă la început un număr (seed) din care se amestecă piesele; la final copilul trimite doar
 //    mutările lui, iar serverul rejoacă partida de la început cu aceleași reguli (public/js/domino-reguli.mjs).
 //    Așa rezultatul și răspunsurile bune nu pot fi trișate.
+//  - 🔢 Sudoku (public/js/sudoku-reguli.mjs): din seed se face grila; copilul trimite căsuțele completate, iar serverul
+//    reface grila și verifică rezolvarea. Nivelurile (4 × 4 → 6 × 6 → 9 × 9 → 9 × 9 de maestru) se deschid pe rând:
+//    după ce copilul a rezolvat o dată nivelul dinainte (pe perioada testării, toate sunt deschise).
 //  - Ce se învață la domino: potrivirea numerelor (la grădiniță copilul numără bulinele capătului la fiecare piesă),
 //    răbdarea (iei din grămadă, treci rândul), adunarea (la școală copilul adună punctele de la final), strategia.
 //  - Bănuții: pentru victorie (după nivel) și pentru toate răspunsurile bune, doar cu Kooli, cu plafon pe zi
@@ -13,12 +16,13 @@ const crypto = require('node:crypto');
 const { one, all, run, db } = require('./db');
 const { HttpError } = require('./auth');
 const D = require('../public/js/domino-reguli.mjs');
+const SD = require('../public/js/sudoku-reguli.mjs');
 
 db.exec(`
 CREATE TABLE IF NOT EXISTS jocuri_scoala_partide (
   id         INTEGER PRIMARY KEY AUTOINCREMENT,
   student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
-  joc        TEXT NOT NULL,                   -- 'domino'
+  joc        TEXT NOT NULL,                   -- 'domino' | 'sudoku'
   opt        TEXT NOT NULL,                   -- JSON: nivelul, câți jucăm, cu cine ('kooli' | 'familie')
   seed       INTEGER NOT NULL,
   zi         TEXT NOT NULL,
@@ -45,12 +49,15 @@ const F = () => require('./familie');
 const ziRo = () => F().ziRo();
 const testare = () => require('./cufar').PENTRU_TESTARE;
 
-// jocurile școlii: deocamdată dominoul; următoarele se adaugă aici, cu regulile lor comune cu aplicația
-const JOCURI = { domino: D };
+// jocurile școlii; următoarele se adaugă aici, cu regulile lor comune cu aplicația. Fiecare modul de reguli are
+// INFO, NIVELURI, nivelPentru, optiuni, rejoaca și INSIGNA_NIVEL (nivelurile care dau 🥈 și 🥇); BANI_NIVEL,
+// dacă bănuții victoriei sunt alții decât la domino; niveluriDeschise, dacă nivelurile se deschid pe rând.
+const JOCURI = { domino: D, sudoku: SD };
 const PARTIDE_PE_ZI = 60;      // partide începute pe zi (doar ca frână)
 const PLATITE_PE_ZI = 6;       // partide care aduc bănuți, pe zi (ca la cărți)
 const BANI_VICTORIE = { gradinita: 1, scoala: 2, istet: 3 };
-const BANI_RASPUNSURI = 1;     // toate bulinele numărate bine (grădiniță) sau punctele adunate bine (școală)
+const BANI_RASPUNSURI = 1;     // toate bulinele numărate bine (grădiniță) sau punctele adunate bine (școală); la sudoku: niciun număr greșit
+const baniVictorie = (R, nivel) => (R.BANI_NIVEL || BANI_VICTORIE)[nivel] || 0;
 
 const stari = (id) => new Map(all('SELECT * FROM jocuri_scoala_stare WHERE student_id = ?', id).map((r) => [r.joc, r]));
 const platiteAzi = (id) => one('SELECT COUNT(*) AS n FROM jocuri_scoala_partide WHERE student_id = ? AND zi = ? AND bani > 0', id, ziRo())?.n || 0;
@@ -58,12 +65,15 @@ const platiteAzi = (id) => one('SELECT COUNT(*) AS n FROM jocuri_scoala_partide 
 const niveluriCastigate = (id, joc) => all(`SELECT DISTINCT json_extract(opt, '$.nivel') AS nivel FROM jocuri_scoala_partide
   WHERE student_id = ? AND joc = ? AND rezultat = 'castig'`, id, joc).map((r) => r.nivel);
 
-/** Insigna jocului: 1 = Învățăcel (lecțiile + o partidă), 2 = Jucător (victorie „Ca la școală”), 3 = Maestru (victorie cu Kooli isteț). */
-function insigna(x, castig) {
-  if (castig.includes('istet')) return 3;
-  if (castig.includes('scoala')) return 2;
+/** Insigna jocului: 1 = Învățăcel (lecțiile + o partidă), 2 = Jucător (victorie la nivelul R.INSIGNA_NIVEL.jucator:
+ *  domino „Ca la școală”, sudoku 9 × 9), 3 = Maestru (victorie la R.INSIGNA_NIVEL.maestru: Kooli isteț, sudoku de maestru). */
+function insigna(R, x, castig) {
+  if (castig.includes(R.INSIGNA_NIVEL.maestru)) return 3;
+  if (castig.includes(R.INSIGNA_NIVEL.jucator)) return 2;
   return x.reguli && x.jucate + x.familie > 0 ? 1 : 0;
 }
+/** Nivelurile pe care copilul le poate juca (toate, dacă jocul nu le deschide pe rând). */
+const deschise = (R, castig) => (R.niveluriDeschise ? R.niveluriDeschise(castig, testare()) : Object.keys(R.NIVELURI));
 
 /** Ecranul școlii: ce a jucat copilul la fiecare joc, nivelul potrivit clasei, insignele, bănuții de azi. */
 function pentruCopil(s) {
@@ -73,9 +83,10 @@ function pentruCopil(s) {
     jocuri: Object.values(JOCURI).map((R) => {
       const x = m.get(R.INFO.id) || { reguli: 0, jucate: 0, castigate: 0, bune: 0, familie: 0 };
       const castig = niveluriCastigate(s.id, R.INFO.id);
-      return { id: R.INFO.id, reguli: !!x.reguli, jucate: x.jucate, castigate: x.castigate, bune: x.bune, familie: x.familie, castig, insigna: insigna(x, castig) };
+      return { id: R.INFO.id, reguli: !!x.reguli, jucate: x.jucate, castigate: x.castigate, bune: x.bune, familie: x.familie, castig, insigna: insigna(R, x, castig), deschise: deschise(R, castig) };
     }),
-    nivel: D.nivelPentru(clasa),
+    nivel: D.nivelPentru(clasa), // dominoul (ca înainte)
+    niveluri: Object.fromEntries(Object.values(JOCURI).map((R) => [R.INFO.id, R.nivelPentru(clasa)])),
     clasa,
     platite_azi: platiteAzi(s.id),
     pe_zi: PLATITE_PE_ZI,
@@ -109,6 +120,7 @@ function start(s, { joc, ...o } = {}) {
   } catch (e) {
     throw new HttpError(400, e.message);
   }
+  if (!deschise(R, niveluriCastigate(s.id, joc)).includes(op.nivel)) throw new HttpError(403, 'Nivelul ăsta se deschide după ce rezolvi nivelul de dinainte.');
   const zi = ziRo();
   if ((one('SELECT COUNT(*) AS n FROM jocuri_scoala_partide WHERE student_id = ? AND zi = ?', s.id, zi)?.n || 0) >= PARTIDE_PE_ZI) {
     throw new HttpError(429, 'Ajunge pentru azi! Mâine jucăm iar. 🎓');
@@ -138,14 +150,14 @@ function gata(s, { id, mutari, renunt, puncte } = {}) {
   let corecte = st.corecte || 0;
   let intrebari = st.intrebari || 0;
   // la școală: copilul adună bulinele rămase (dacă a câștigat cineva)
-  if (cuKooli && st.gata && D.NIVELURI[op.nivel].aduna && st.castigator != null) {
+  if (p.joc === 'domino' && cuKooli && st.gata && D.NIVELURI[op.nivel].aduna && st.castigator != null) {
     intrebari += 1;
     if (Number(puncte) === st.puncte) corecte += 1;
   }
   const rezultat = !st.gata ? 'renunt' : !cuKooli ? 'familie' : st.castigator === 0 ? 'castig' : st.castigator === null ? 'egal' : 'pierdere';
   let bani = 0;
   if (cuKooli && st.gata && platiteAzi(s.id) < PLATITE_PE_ZI) {
-    if (rezultat === 'castig') bani += BANI_VICTORIE[op.nivel] || 0;
+    if (rezultat === 'castig') bani += baniVictorie(JOCURI[p.joc], op.nivel);
     if (intrebari > 0 && corecte === intrebari) bani += BANI_RASPUNSURI;
   }
   run('UPDATE jocuri_scoala_partide SET gata = 1, rezultat = ?, corecte = ?, intrebari = ?, bani = ? WHERE id = ?', rezultat, corecte, intrebari, bani, p.id);
@@ -155,7 +167,7 @@ function gata(s, { id, mutari, renunt, puncte } = {}) {
          bune = bune + excluded.bune, familie = familie + excluded.familie`,
   s.id, p.joc, st.gata && cuKooli ? 1 : 0, rezultat === 'castig' ? 1 : 0, corecte, st.gata && !cuKooli ? 1 : 0);
   return {
-    rezultat: { rezultat, corecte, intrebari, bani, castigator: st.castigator, blocat: !!st.blocat, puncte: st.gata ? st.puncte : 0, ramase: st.maini.map(D.suma) },
+    rezultat: { rezultat, corecte, intrebari, bani, castigator: st.castigator, blocat: !!st.blocat, puncte: st.gata ? st.puncte || 0 : 0, ...(st.maini ? { ramase: st.maini.map(D.suma) } : {}) },
     ...pentruCopil(s),
   };
 }

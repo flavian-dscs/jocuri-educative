@@ -104,6 +104,7 @@ aplicația.”
 5. **Biroul școlii (secretariat, contabilitate, personal de proiect)**: vezi articolele de mai jos
    - 💼 Unde sunt în meniu: grupurile „Biroul școlii” și „Contabilitate”, filele de sus (`birou-meniu-grupuri`, v129)
    - 📚 Cine citește poveștile acasă: Geo, la toate poveștile, fără alegerea vocii (`familie-povesti-voce`, v131; Geo peste tot din 30.12.2026)
+   - 🎨 Poveștile ilustrate ca o carte: desen pe fiecare pagină (personaje cu stări, decor, zi/seară/noapte), carte deschisă pe ecran culcat, desen sus pe telefon ținut drept ; toate poveștile: noapte bună, cărți cu întrebări, povești adevărate și ale celor mici (`familie-povesti-ilustrate`, v148)
    - 🇷🇴 Poveștile adevărate: istoria românilor și a lumii, natura României, Biblia și credințele, cum funcționează lucrurile (`familie-povesti-adevarate`, v131)
    - 📚 Datele de exemplu din Contabilitate: ce sunt, banda, cine le pune și le șterge (`birou-date-exemplu`, v129)
    - 🗄️ Documentele biroului: încărcarea pe categorii și luni, categoriile proprii (`birou-documente-birou`,
@@ -239,6 +240,20 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v148 (publicată pe 31.12.2026): Codez cu Kooli, Sudoku, povești ilustrate ca o carte, voci corectate
+
+- 🧩 **Codez cu Kooli** (acasă, 6–10 ani; la cei mici, căsuța „🚗 Codăm”, de la 5 ani): codare prin blocuri, de la grădiniță la
+  clasa a IV-a, câte 52 de exerciții pe fiecare grupă și clasă (312 în total), cu lecții arătate de Kooli, mașinuța, roboțelul,
+  creionul și dansul, bucle, „Dacă” și blocul copilului. Kooli vorbește cu vocea lui înregistrată. Detalii: articolul familie-codare.
+- 🔢 **Sudoku în Școala jocurilor** (acasă): lecția în 11 pași, apoi 4 × 4 colorat, 6 × 6, 9 × 9 ușor și 9 × 9 de maestru, pe rând,
+  cu „💡 Ajutor” de la Kooli, fără ceas și fără clasamente.
+- 📖 **Poveștile ilustrate ca o carte**, în toate produsele: noapte bună, cărțile, poveștile adevărate și cele ale celor mici au
+  ilustrații desenate pe fiecare pagină (decor, ora zilei, personajele), în locul emoticoanelor.
+- 🖼️ **Desene în loc de emoji** la „Citim împreună” (3–6 ani) și la Jocul grupei de la grădiniță: 250 de desene noi.
+- 🔊 **Voci corectate** cu modelul nou și limba fixată pe română: Geo în toate poveștile, „Știai că?”, Carol Întâi și 11.456 de
+  întrebări de la CP cu cuvinte care se citeau englezește („face”, „deal”, „care”); voci noi pentru Sudoku, Poni (treptele 6–8)
+  și 18 lecții CP / clasa I.
+
 ### v147 (publicată pe 31.12.2026): Kooli vorbește la „Cum se joacă”
 
 - 🔊 **Kooli vorbește la „❓ Cum se joacă”** (Flavian, 31.12.2026: „copiii care nu știu să citească nu au de unde să știe ce scrie
@@ -337,7 +352,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - 🆕 **Fereastra „Ce e nou”** (toate portalurile adulților: școala, grădinița, after-school-ul și zona părintelui de acasă; copiii nu o văd): la prima intrare după o versiune nouă apare o singură dată pe dispozitiv lista noutăților pentru produsul respectiv; „Am înțeles” o închide. Administratorul platformei vede noutățile tuturor produselor și „🧪 Ce să testați”, pașii de verificat. Textele stau în `public/js/noutati-date.mjs`; `test/noutati.test.js` pică dacă versiunea nouă nu are „Ce e nou”, ca să nu se publice fără. (Cerut de Flavian, 30.12.2026.)
 - ❓ **Cum se joacă** (toate jocurile copiilor: cele 19 ale clasei, 21 de acasă și 14 pentru 3–6 ani): la prima deschidere, o prezentare scurtă cu povestea, 🎯 ce ai de făcut, 🕹️ cum joci (pe telefon și pe calculator) și 🧠 ce înveți, apoi 2–4 pași arătați direct pe ecran; „Sar peste” intră direct în joc. Butonul „❓ Cum se joacă” o redeschide oricând. La școală nu se deschide singură (nu acoperă tabla): o deschide profesorul de lângă reguli (la „Țară, țară, vrem ostași!”, de sus, lângă titlu). La 3–6 ani: imagini mari și un singur buton ▶. Vocea lui Kooli pentru prezentări vine după înregistrare (154 de propoziții); până atunci 🔊 nu apare. Articol: familie-cum-se-joaca.
 - 🏙️ **Orașul sKOOLplay: ce fac acum și de ce**: sus, în stânga, bannerul „🎯 Acum:” spune mereu ce are copilul de făcut și „💡 De ce”, cu o busolă și distanța până la țintă (săgeata portocalie și harta mică arată spre ea). Când nu a ales nimic, orașul îi propune singur o casă de personaj sau o meserie; „🔀 Altceva” schimbă propunerea, iar după o tură sau o misiune apare singură următoarea. Articol: familie-oras.
-- 🎈 **Joacă liberă** (aplicația de acasă, 6–10 ani): în ⚙️ Setări, părintele poate porni timp de joacă liberă după lecții: câte minute pe zi (10–60), când se deschide (după câteva lecții reușite azi, după câteva minute de învățat sau oricând), ce jocuri intră (Lumea Cuburilor, Orașul, Bătălia Culorilor, Piese de construit, Cărțile lui Kooli, Domino, Șah, Grădina mea, Traseul meu) și, la alegere, între ce ore. Implicit e oprită și o schimbă doar zona părintelui, cu PIN. Copilul vede butonul „🎈 Joacă liberă” cu lacăt și „Mai ai o lecție și se deschide!”, apoi jocurile alese și ceasul cu minutele rămase; la final: „Gata joaca pe azi! Mâine iar. 🌙”. Cât e pornită, jocurile alese apar doar pe tabla joacei libere, iar cele nebifate nu apar deloc; lecțiile, poveștile și jocurile cu întrebări rămân mereu deschise. Minutele se numără pe server, pe zi (nu se iau de la capăt cu o reîncărcare) și intră și în „⏱️ Timpul pe zi”; ora de culcare oprește oricum joaca. Părintele le vede în zona părintelui și în 📊 Săptămâna. Fără serii, fără cutii cu surprize, fără nimic de cumpărat. Articol: familie-joaca-libera.
+- 🎈 **Joacă liberă** (aplicația de acasă, 6–10 ani): în ⚙️ Setări, părintele poate porni timp de joacă liberă după lecții: câte minute pe zi (10–60), când se deschide (după câteva lecții reușite azi, după câteva minute de învățat sau oricând), ce jocuri intră (Lumea Cuburilor, Orașul, Bătălia Culorilor, Piese de construit, Cărțile lui Kooli, Domino și Sudoku, Șah, Grădina mea, Traseul meu) și, la alegere, între ce ore. Implicit e oprită și o schimbă doar zona părintelui, cu PIN. Copilul vede butonul „🎈 Joacă liberă” cu lacăt și „Mai ai o lecție și se deschide!”, apoi jocurile alese și ceasul cu minutele rămase; la final: „Gata joaca pe azi! Mâine iar. 🌙”. Cât e pornită, jocurile alese apar doar pe tabla joacei libere, iar cele nebifate nu apar deloc; lecțiile, poveștile și jocurile cu întrebări rămân mereu deschise. Minutele se numără pe server, pe zi (nu se iau de la capăt cu o reîncărcare) și intră și în „⏱️ Timpul pe zi”; ora de culcare oprește oricum joaca. Părintele le vede în zona părintelui și în 📊 Săptămâna. Fără serii, fără cutii cu surprize, fără nimic de cumpărat. Articol: familie-joaca-libera.
 
 ### v140 (publicată pe 30.12.2026): reparațiile din testarea buton cu buton a v139 + Piese de construit
 
@@ -581,7 +596,18 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   **🎲 Jocurile acasă** în Zona părintelui (articolul `familie-jocurile-clasei`).
 - **🎓 Școala jocurilor**: Kooli îi învață pe copii jocuri clasice, ca la șah: „📜 Cum se joacă?”, joc cu Kooli pe 3
   niveluri, joc cu familia, insignă. Primul joc: **dominoul** (piese până la 4–4 cu număratul punctelor pentru cei mici,
-  setul întreg cu adunarea punctelor pentru școlari). Urmează Moara, Mancala, Pătrățelele, Damele (articolul `familie-scoala-jocuri`).
+  setul întreg cu adunarea punctelor pentru școlari). Al doilea: **🔢 Sudoku**, pe 4 niveluri care se deschid pe rând
+  (4 × 4 cu numerele colorate, 6 × 6, 9 × 9 ușor, 9 × 9 de maestru), cu lecțiile „Cum se joacă?” în 11 pași (linia, coloana,
+  căsuța mare, primul Sudoku completat împreună), „💡 Ajutor” (Kooli spune ce numere sunt pe linie, pe coloană și în căsuța
+  mare; la grilele mici, singur), greșelile arătate blând, fără ceas, Sudoku-ul început păstrat, insigna 🎓/🥈/🥇 și
+  abțibildurile lui. Urmează Moara, Mancala, Pătrățelele, Damele, cuvintele încrucișate (articolul `familie-scoala-jocuri`).
+- **🧩 Codez cu Kooli** (acasă, 6–10 ani; la cei mici, căsuța „🚗 Codăm”, de la 5 ani): codare prin blocuri, de la grădiniță
+  la clasa a IV-a, câte 6 capitole și cel puțin 50 de exerciții pe clasă (312). Copilul pune blocuri și vede ce se întâmplă:
+  mașinuța merge la garaj, roboțelul dansează, creionul desenează. Lecție la fiecare capitol (Kooli arată blocul nou pe
+  hartă), săgeți-imagine la grădiniță, „Înainte/Rotește-te” și „Repetă” din clasa I, „Repetă până la țintă” în a II-a,
+  „Dacă/Dacă … altfel” în a III-a, „⭐ Blocul meu” (funcție) în a IV-a; greșeli de reparat, un program pe două hărți, 1–3
+  stele (cel mai scurt program), „💡 Ajutor” bloc cu bloc, „⏹ Oprește”, 🎨 Atelierul liber. Serverul verifică programul;
+  un bănuț pe exercițiu nou, cel mult 10 pe zi (articolul `familie-codare`).
 - **🌈 Patru culori** în „🃏 Cărțile lui Kooli”: joc de cărți cu culori și numere (pachetul „Pentru cei mici”, 0–5, și
   „Pentru școlari”, cu Stai o tură, Schimbă sensul, Ia două, Schimbă culoarea, Ia patru), cu „📣 Ultima carte!” și
   număratul punctelor la final (articolul `familie-cartile`).
@@ -826,6 +852,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     dimineață, seara pentru părinte; vineri recapitularea, weekend o joacă fără ecran), 📖 40 de povești noi (20 pentru 3 ani,
     20 pentru 4 ani), 🧼 6 rutine cu cântec, 😊 7 emoții, 🚦 7 reguli de siguranță. Le citește părintele; ecranul copilului nu
     le folosește până nu au vocea lui Kooli. Articol nou: `familie-mici-impreuna` (manualul de acasă).
+  - **Desene în loc de emoji (31.12):** în „📚 Împreună”, răspunsurile, listele, pașii și titlurile au pictograme desenate
+    (`public/js/ilustratii/pictograma.mjs`: piesele ilustrațiilor + fețe, corp, gesturi, semne, culori, cifre); povestea
+    deschisă are scene desenate între paragrafe, iar cartonașele „🧩 Ce s-a întâmplat întâi?” sunt desenate (scenă + propoziție,
+    „👁 Arată ordinea” le numerotează). La grădiniță, „🎲 Jocul grupei” și cartonașele din „📖 Poveștile săptămânii” au aceleași
+    desene. Articole: `familie-mici-impreuna`, jocul grupei (manualul grădiniței).
 - **📈 Statistici de utilizare în panoul platformei** (cerut de Flavian pe 27.12): pagina nouă „📈 Statistici de utilizare” din
   meniul Platformă (doar echipa). Pentru fiecare produs (școala, aplicația de acasă, Acasă 3–6 ani, portalul grădiniței):
   câte conturi diferite l-au folosit, graficul pe zile și secțiunile cele mai deschise, cu persoanele unice (aceeași persoană în

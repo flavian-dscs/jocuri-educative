@@ -271,6 +271,12 @@ function sunetDragon(carte) {
     opreste: () => { try { a?.pause(); } catch { /* nimic */ } },
   };
 }
+/** Ilustrațiile de carte (piese SVG desenate din cod): un singur import, folosit de toate poveștile. */
+let ilustratiiPromis = null;
+export function incarcaIlustratii() {
+  ilustratiiPromis ??= import('./ilustratii/index.mjs').catch((e) => (console.warn('ilustrații', e), (ilustratiiPromis = null), null));
+  return ilustratiiPromis;
+}
 function stele(nr = 26) {
   return h('div', { class: 'pov-cer', 'aria-hidden': 'true' },
     Array.from({ length: nr }, (_, i) => h('span', { class: 'pov-stea', style: { left: `${hash('x' + i) % 100}%`, top: `${hash('y' + i) % 60}%`, '--d': `${2 + (i % 5)}s`, '--i': String(i % 7) } }, i % 6 ? '·' : '✦')),
@@ -310,13 +316,34 @@ export function citestePoveste(c, carte, ctx, opt = {}) {
   cineEl.replaceChildren(h('span', {}, POVESTITOR.ic), h('small', {}, POVESTITOR.nume));
 
   const propPagina = () => propozitii(pagini[idx].text);
+  // 🎨 ilustrațiile de carte, desenate din cod (se încarcă o dată; până atunci, sau dacă nu se pot încărca, scena veche)
+  let ilustratie = null;
+  // toate poveștile, și cele adevărate (peisajul vechi, scenaAdevarata, rămâne doar ca rezervă)
+  incarcaIlustratii().then((m) => {
+    if (!m) return;
+    ilustratie = m.ilustratiiCarte(carte, { timp: noapte ? 'noapte' : 'zi' });
+    ecran.classList.add('ilustrata');
+    arataScena();
+  });
+  function arataScena() {
+    const p = pagini[idx];
+    let scena;
+    if (ilustratie) {
+      try {
+        scena = h('div', { class: 'pov-ilustratie-carte', html: ilustratie(idx), ...(dragon && ESTE_DRAGON.test(p.scena || '') ? { onclick: () => dragon.canta(), title: 'Atinge dragonul' } : {}) });
+      } catch (e) {
+        console.warn('ilustrație', e);
+      }
+    }
+    if (!scena) scena = carte.adevarata ? scenaAdevarata(h, p.scena, carte.id + idx) : scenaEl(p.scena, carte.id + idx, noapte, dragon && (() => dragon.canta()), pozaDragon(carte.id));
+    carteEl.replaceChildren(scena);
+  }
   function arataPagina(directie = 0) {
     const p = pagini[idx];
     const prop = propPagina();
     textEl.replaceChildren(...prop.map((t, i) => h('span', { class: 'pov-prop', onclick: () => citeste(i) }, t, ' ')));
     nrEl.textContent = `${idx + 1} / ${pagini.length}`;
-    const scena = carte.adevarata ? scenaAdevarata(h, p.scena, carte.id + idx) : scenaEl(p.scena, carte.id + idx, noapte, dragon && (() => dragon.canta()), pozaDragon(carte.id));
-    carteEl.replaceChildren(scena);
+    arataScena();
     if (dragon && !dragonAuzit && idx === dragon.prima) {
       dragonAuzit = true;
       setTimeout(() => dragon.canta(), 350);

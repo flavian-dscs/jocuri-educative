@@ -5,6 +5,37 @@
 // Textele cu **îngroșat** se scriu îngroșat.
 
 export const NOI = {
+  148: {
+    data: '31.12.2026',
+    scoala: [
+      '📖 **Cărțile și poveștile adevărate sunt ilustrate ca o carte**: fiecare pagină are un desen al ei (decorul, ora zilei, personajele), în locul emoticoanelor.',
+      '🔊 **Voci corectate**: Geo citește poveștile cu modelul nou, iar „Știai că?” și întrebările de la CP se aud românește (nu mai citește englezește „face”, „deal”, „care”).',
+    ],
+    gradinita: [
+      '🖼️ **Jocul grupei are desene în loc de emoji**, mari și clare pe proiector.',
+      '📖 **Poveștile săptămânii sunt ilustrate ca o carte**, cu un desen pe fiecare pagină.',
+    ],
+    afterSchool: [
+      '📖 **Poveștile sunt ilustrate ca o carte**, cu un desen pe fiecare pagină.',
+      '🔊 **Voci corectate**: Geo și întrebările de la CP se aud românește, cu modelul nou.',
+    ],
+    familie: [
+      '🧩 **Codez cu Kooli**: copilul învață să codeze prin blocuri, cu mașinuța, roboțelul, creionul și dansul. De la grădiniță la clasa a IV-a, câte 52 de exerciții pe clasă, cu lecții arătate de Kooli. La 3–6 ani, căsuța „🚗 Codăm” (de la 5 ani).',
+      '🔢 **Sudoku în 🎓 Școala jocurilor**: lecția cu Kooli, apoi 4 × 4 colorat, 6 × 6, 9 × 9 ușor și 9 × 9 de maestru, pe rând, cu „💡 Ajutor”. Fără ceas.',
+      '📖 **Poveștile ilustrate ca o carte**: noapte bună, cărțile și poveștile celor mici au un desen pe fiecare pagină.',
+      '🖼️ **„Citim împreună” (3–6 ani) are desene** în locul emoticoanelor: la răspunsuri, pași, liste și cartonașe.',
+      '🔊 **Voci corectate**: Geo în toate poveștile și „Știai că?”, cu modelul nou, citite românește.',
+    ],
+    deTestat: [
+      'Acasă, 🧩 Codez cu Kooli: clasa I, primul capitol: lecția pornește singură, Kooli vorbește; un exercițiu rezolvat dă stele și un bănuț (cel mult 10 pe zi).',
+      'Codez cu Kooli: ▶ Pornește devine ⏹ Oprește în timpul programului; 💡 Ajutor arată blocurile soluției; la clasa a III-a, un exercițiu cu două hărți.',
+      'La /mici (5–6 ani): căsuța „🚗 Codăm” deschide grădinița, cu săgeți-imagine.',
+      'Acasă, 🎓 Școala jocurilor → 🔢 Sudoku: „Cum se joacă?” în 11 pași, apoi 4 × 4; 💡 Ajutor; nivelul următor se deschide după rezolvare.',
+      'O poveste de noapte bună, o carte la școală și o poveste adevărată: fiecare pagină are un desen, fără emoticoane.',
+      'La grădiniță, Jocul grupei pe proiector: desene în loc de emoji. La /mici, „Citim împreună”: desene la răspunsuri.',
+      'O întrebare de CP cu „face” sau „care”: se aude românește.',
+    ],
+  },
   147: {
     data: '31.12.2026',
     scoala: ['🔊 **Kooli citește „❓ Cum se joacă”** la jocurile clasei: povestea, ce au de făcut, cum se joacă, ce învață și fiecare pas, ca să înțeleagă și elevii care încă nu citesc.'],

@@ -1047,6 +1047,25 @@
   .pov-stea { position: absolute; color: #fff8d0; font-size: 22px; animation: pov-sclipeste var(--d) ease-in-out infinite; animation-delay: calc(var(--i) * -.6s); }
   @keyframes pov-sclipeste { 50% { opacity: .15; transform: scale(.7); } }
   .pov-luna { position: absolute; right: 9%; top: 6%; font-size: 54px; filter: drop-shadow(0 0 18px rgba(255,240,170,.7)); animation: pov-pluteste 9s ease-in-out infinite; }
+  /* 🎨 povestea ilustrată ca o carte. Culcat (tabletă, telefon întors): desenul mare în stânga, textul în dreapta,
+     ca o carte deschisă. Ținut drept: desenul pe toată lățimea, sus, și textul dedesubt. Textul nu acoperă desenul. */
+  .pov-ecran.ilustrata { padding: 0; gap: 0; background: #0b1534; display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, 34%); grid-template-rows: auto minmax(0, 1fr) auto auto; grid-template-areas: "carte sus" "carte text" "carte voce" "carte jos"; }
+  .pov-ecran.ilustrata.zi { background: #f6efe0; }
+  .pov-ecran.ilustrata .pov-cer { display: none; }
+  .pov-ecran.ilustrata .pov-sus { grid-area: sus; padding: 10px 12px 4px; }
+  .pov-ecran.ilustrata .pov-carte-mare { grid-area: carte; min-height: 0; display: block; position: relative; overflow: hidden; }
+  .pov-ecran.ilustrata .pov-pagina { position: absolute; inset: 0; height: auto; min-height: 0; display: block; overflow: hidden; }
+  .pov-ilustratie-carte, .pov-ilustratie-carte svg { width: 100%; height: 100%; display: block; }
+  .pov-ecran.ilustrata .pov-cine { right: 10px; bottom: 10px; z-index: 3; }
+  .pov-ecran.ilustrata .pov-text { grid-area: text; margin: 6px 12px; overflow-y: auto; background: transparent; box-shadow: none; padding: 6px 8px; font-size: clamp(1.1rem, 2.2vw, 1.45rem); }
+  .pov-ecran.ilustrata.zi .pov-text { color: #2b2b2b; }
+  .pov-ecran.ilustrata .pov-fara-voce { grid-area: voce; margin: 0 12px 6px; }
+  .pov-ecran.ilustrata .pov-jos { grid-area: jos; padding: 8px 0 calc(12px + env(safe-area-inset-bottom)); }
+  @media (orientation: portrait) {
+    .pov-ecran.ilustrata { grid-template-columns: 1fr; grid-template-rows: auto auto minmax(0, 1fr) auto auto; grid-template-areas: "sus" "carte" "text" "voce" "jos"; }
+    .pov-ecran.ilustrata .pov-carte-mare { height: min(92vw, 52dvh); }
+    .pov-ecran.ilustrata .pov-text { font-size: clamp(1.1rem, 4.6vw, 1.5rem); margin: 10px 12px 0; }
+  }
   .pov-fereastra { position: absolute; inset: 0; z-index: 20; background: rgba(0,0,0,.45); display: grid; place-items: center; padding: 16px; }
   .pov-fereastra-in { background: #fff; color: #2b2f45; border-radius: 20px; padding: 16px; display: grid; gap: 12px; width: min(100%, 360px); justify-items: center; }
   .pov-fereastra-in.noapte { background: #1d2040; color: #eef2ff; }

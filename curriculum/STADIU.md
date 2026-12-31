@@ -2885,9 +2885,6 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 
 ## Publicate fără voci
 
-- `cp-desenam-litere-mana-2`
-- `cp-desenam-litere-mana-3`
-- `cp-desenam-litere-mana`
 - `italiana-culori`
 - `italiana-salut`
 - `opt0-fotbal-conducerea-mingii`

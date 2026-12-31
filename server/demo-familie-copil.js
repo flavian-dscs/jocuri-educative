@@ -21,13 +21,13 @@ const TABELE = [
   'trasee_copii', 'student_desene', 'atelier_bani', 'povesti_copil', 'povesti_zi', 'noapte_povesti', 'scriem_copil',
   'cartile_partide', 'cartile_stare', 'jocuri_scoala_partide', 'jocuri_scoala_stare', 'sporturi_stare', 'sporturi_zi', 'lume_inimi', 'lumi', 'test_unitate', 'unitati_copil',
   'recap_familie', 'recap_familie_zi', 'animata_nivel', 'animata_efort', 'avatar_obiecte', 'stiai_zi',
-  'dueluri_parinte',
+  'dueluri_parinte', 'codare_rezolvate',
 ];
 
 // modulele care își creează tabelele la încărcare
 const MODULE = ['./gradina', './sah', './muzeu', './oras', './culori', './meserii', './cartile', './scoala-jocuri', './sporturi', './povesti-copil',
   './test-unitate', './test-saptamana', './recap-familie', './album-copil', './trasee-copii', './stiai', './setari-copil', './magazin',
-  './lume', './animale', './garderoba', './traseu', './harta-mea'];
+  './lume', './animale', './garderoba', './traseu', './harta-mea', './codare'];
 
 const pad = (n) => String(n).padStart(2, '0');
 
@@ -743,6 +743,27 @@ function populeaza(ctx) {
   for (const fam of ctx.familii) sectiune('meserii noi', copil(ctx, fam), meseriiNoi);
   // la final: abțibildurile câștigate în jocuri (pragurile atinse de datele de mai sus)
   for (const fam of ctx.familii) sectiune('abțibilduri', copil(ctx, fam), abtibilduriJoc);
+  // 🧩 Codez cu Kooli (după toate celelalte, ca șirul aleatoriu de mai sus să rămână același)
+  for (const fam of ctx.familii) sectiune('codare', copil(ctx, fam), codare);
+}
+
+// ---------------------------------------------------------------- 🧩 Codez cu Kooli
+// primele capitole ale clasei copilului, rezolvate în zilele trecute (azi rămâne liber: plafonul de bănuți e neatins)
+function codare(c) {
+  const N = require('../public/js/codare/niveluri.mjs');
+  const M = require('../public/js/codare/motor.mjs');
+  const cls = N.CLASE_CODARE.find((x) => x.id === N.clasaPentru(c.g));
+  const capitole = cls.capitole.slice(0, 1 + Math.min(2, c.int(0, 2)));
+  let zi = c.int(2, 6);
+  capitole.forEach((cap, k) => {
+    const cate = k < capitole.length - 1 ? cap.exercitii.length : c.int(2, Math.max(2, cap.exercitii.length - 2));
+    cap.exercitii.slice(0, cate).forEach((ex, i) => {
+      const stele = c.r() < 0.75 ? 3 : 2;
+      run('INSERT INTO codare_rezolvate (student_id, exercitiu, stele, blocuri, program, bani, zi, la) VALUES (?, ?, ?, ?, ?, 1, ?, ?)',
+        c.id, ex.id, stele, ex.optim + (stele === 3 ? 0 : 1), M.scrie(M.citeste(ex.sol)), c.zi(zi), c.la(zi, 17, 10 + i));
+      if (i % 4 === 3) zi = Math.max(1, zi - 1);
+    });
+  });
 }
 
 /** Șterge ce a pus populeaza (înainte de ștergerea școlii demo). Toate tabelele au ON DELETE CASCADE spre elevi;

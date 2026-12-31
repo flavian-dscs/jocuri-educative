@@ -42,8 +42,13 @@ const ziImplicita = () => { const z = new Date().getDay(); return z >= 1 && z <=
 export async function impreuna({ arata, inapoi, copil }) {
   arata(h('div', { class: 'm-setari' }, h('p', {}, 'Se încarcă…')));
   let c;
+  // 🎨 desenele (pictogramele și ilustrațiile poveștilor) vin în paralel cu textele; fără ele rămân emoji-urile
+  const desene = Promise.all([import('../ilustratii/pictograma.mjs'), import('../ilustratii/index.mjs')]).catch((e) => (console.warn('desene', e), []));
+  let P = null;
+  let IL = null;
   try {
     c = await incarca(Math.min(4, Math.max(3, Number(copil.varsta) || 4)));
+    [P, IL] = await desene;
   } catch {
     return arata(h('div', { class: 'm-setari' }, h('p', { class: 'm-eroare' }, 'Nu s-a putut încărca. Verificați internetul.'), h('button', { class: 'm-link', type: 'button', onclick: inapoi }, '← Înapoi la setări')));
   }
@@ -53,8 +58,46 @@ export async function impreuna({ arata, inapoi, copil }) {
   const nume = copil.first_name;
 
   const alegeri = (valori, actual, f, eticheta) => h('div', { class: 'm-alegeri' }, ...valori.map((v) =>
-    h('button', { class: `m-alege ${v === actual ? 'ales' : ''}`, type: 'button', 'aria-pressed': v === actual ? 'true' : 'false', onclick: () => f(v) }, eticheta(v))));
-  const sectiune = (titlu, ...x) => h('section', { class: 'm-set' }, titlu ? h('h2', {}, titlu) : null, ...x.filter(Boolean));
+    h('button', { class: `m-alege ${v === actual ? 'ales' : ''}`, type: 'button', 'aria-pressed': v === actual ? 'true' : 'false', onclick: () => f(v) }, cuDesen(eticheta(v)))));
+  /** Desenul unui emoji (pictogramă), sau emoji-ul, dacă nu are încă desen. */
+  const ico = (e, cls = 'm-emo-mic', eticheta = '') => {
+    const svg = P?.pictograma(e, { eticheta });
+    return svg ? h('span', { class: `${cls} m-picto`, html: svg }) : h('span', { class: cls }, e);
+  };
+  /** Un titlu sau o etichetă „🧩 Joc”: emoji-ul de la început devine desen. */
+  const cuDesen = (text) => {
+    const m = P && typeof text === 'string' ? text.match(new RegExp(`^(?:${P.EMOJI.source})`, 'u')) : null;
+    return m && P.areDesen(m[0]) ? [ico(m[0], 'm-ico-titlu'), text.slice(m[0].length).trimStart()] : [text];
+  };
+  const sectiune = (titlu, ...x) => h('section', { class: 'm-set' }, titlu ? h('h2', {}, cuDesen(titlu)) : null, ...x.filter(Boolean));
+  const potriveste = () => requestAnimationFrame(() => P?.potriveste(document));
+
+  /** 📖 Ilustrațiile unei povești: o scenă desenată pentru fiecare cartonaș (eroul poveștii + ce e pe cartonaș). */
+  const ilustratii = new Map();
+  function scenePoveste(p) {
+    if (!IL || !P || !p.cartonase?.length) return null;
+    if (!ilustratii.has(p.id)) {
+      // personajele poveștii (din cartonașe, din răspunsurile întrebărilor și din semnul poveștii), cel mult două:
+      // intră în scenele cartonașelor care nu au un personaj al lor
+      const emo = (t) => String(t || '').match(P.EMOJI) || [];
+      const personaj = (e) => IL.REG.piese[e]?.tip === 'personaj';
+      const toate = [...p.cartonase.flatMap(emo), ...(p.intrebari || []).flatMap((q) => q.variante.map((v) => v.emoji)), p.emoji];
+      const distributie = [...new Set(toate.filter(personaj))].slice(0, 2);
+      const pagini = p.cartonase.map((t) => {
+        let em = emo(t);
+        if (!em.some(personaj)) em = [...distributie, ...em];
+        if (!em.some((e) => IL.REG.piese[e])) em = [p.emoji, ...em];
+        return { scena: em.join(' '), text: P.faraEmoji(t) };
+      });
+      try {
+        ilustratii.set(p.id, IL.ilustratiiCarte({ id: `mici-${p.id}`, icon: p.emoji, pagini }, { timp: 'zi' }));
+      } catch (e) { console.warn('ilustrații', e); ilustratii.set(p.id, null); }
+    }
+    return ilustratii.get(p.id);
+  }
+  const scena = (desen, k) => {
+    try { return h('div', { class: 'm-ilustratie-imp', html: desen(k) }); } catch { return null; }
+  };
   const cititi = (text) => h('p', { class: 'm-citeste' }, text);
 
   /** O întrebare cu imagini: copilul arată, părintele atinge. Fără X roșu: „Mai încearcă!”, apoi răspunsul. */
@@ -72,7 +115,7 @@ export async function impreuna({ arata, inapoi, copil }) {
       incercari++;
       raspuns.textContent = incercari >= 2 && q.indiciu ? `Mai încearcă! ${q.indiciu}` : 'Mai încearcă!';
       if (incercari >= 3) butoane[q.corect].classList.add('arata');
-    } }, h('span', { class: 'm-emo-mic' }, v.emoji), h('span', {}, v.nume)));
+    } }, ico(v.emoji, 'm-emo-mic', v.nume), h('span', {}, v.nume)));
     return h('div', { class: 'm-intrebare-mica' }, cititi(q.intrebare), h('div', { class: 'm-variante-mici' }, ...butoane), raspuns);
   }
 
@@ -112,7 +155,7 @@ export async function impreuna({ arata, inapoi, copil }) {
     if (p) {
       return [
         h('button', { class: 'm-link', type: 'button', onclick: () => { stare.deschis = null; deseneaza(); } }, '← Toate poveștile'),
-        sectiune(`${p.emoji} ${p.titlu}`, h('p', { class: 'm-mic' }, `Ideea poveștii: ${p.idee}`), ...p.text.map(cititi)),
+        sectiune(`${p.emoji} ${p.titlu}`, h('p', { class: 'm-mic' }, `Ideea poveștii: ${p.idee}`), ...cuScene(p)),
         sectiune('După poveste', h('p', { class: 'm-mic' }, 'Întrebați-l, iar copilul arată răspunsul:'), ...p.intrebari.map(intrebare)),
         cartonase(p),
       ];
@@ -126,7 +169,7 @@ export async function impreuna({ arata, inapoi, copil }) {
     const deAzi = zi ? c.aZilei(ale, v, zi) : null;
     const nr = (n) => `${n} ${n === 1 ? 'poveste' : 'povești'}`;
     const buton = (x, sub) => h('button', { class: 'm-poveste-btn', type: 'button', onclick: () => { stare.deschis = x.id; deseneaza(); window.scrollTo(0, 0); } },
-      h('span', { class: 'm-emo-mic' }, x.emoji), h('span', {}, h('b', {}, x.titlu), h('br'), h('span', { class: 'm-mic' }, sub)));
+      ico(x.emoji), h('span', {}, h('b', {}, x.titlu), h('br'), h('span', { class: 'm-mic' }, sub)));
     const altele = c.saptamani.filter((s) => s.id !== aleasa?.id).map((s) => [s, aVarstei.filter((x) => x.saptamana === s.id)]).filter(([, l]) => l.length);
     return [
       sectiune(null, h('p', {}, varsta >= 5 ? `Poveștile de aici sunt scrise pentru 4 ani; la ${varsta} ani le puteți citi și mai repede, cu întrebări în plus. Poveștile pentru 5–6 ani sunt în drumul zilei.` : `Povești scrise pentru ${Math.max(3, varsta)} ani, de citit cu voce tare (${varsta <= 3 ? '2–4' : '4–6'} minute). Fiecare merge cu o săptămână a ideii zilei; sus sunt cele ale săptămânii alese.`)),
@@ -134,30 +177,49 @@ export async function impreuna({ arata, inapoi, copil }) {
         h('p', { class: 'm-mic' }, deAzi ? `⭐ Povestea zilei (${ZILE[zi - 1].toLowerCase()}) e aceeași pe care o propune „🎲 Jocul grupei” la grădiniță. Ziua o schimbați la „☀️ Ideea zilei”.` : 'Săptămâna și ziua le schimbați la „☀️ Ideea zilei”.'),
         h('div', { class: 'm-lista-povesti' }, ...[deAzi, ...ale.filter((x) => x !== deAzi)].filter(Boolean).map((x) => buton(x, x === deAzi ? `⭐ Povestea zilei · ${x.idee}` : x.idee)))) : null,
       altele.length ? sectiune('📚 Celelalte săptămâni', h('p', { class: 'm-mic' }, 'Atingeți o săptămână ca să-i vedeți poveștile.'),
-        ...altele.map(([s, l]) => h('details', { class: 'm-sapt-povesti' }, h('summary', {}, `${s.emoji} ${s.titlu} · ${nr(l.length)}`),
+        ...altele.map(([s, l]) => h('details', { class: 'm-sapt-povesti', ontoggle: potriveste }, h('summary', {}, cuDesen(`${s.emoji} ${s.titlu} · ${nr(l.length)}`)),
           h('div', { class: 'm-lista-povesti' }, ...l.map((x) => buton(x, x.idee)))))) : null,
     ];
+  }
+
+  /** Paragrafele poveștii cu scenele desenate printre ele (scena k înaintea paragrafului k·N/K), ca într-o carte. */
+  function cuScene(p) {
+    const desen = scenePoveste(p);
+    if (!desen) return p.text.map(cititi);
+    const K = p.cartonase.length;
+    const N = p.text.length;
+    const inainte = new Map(Array.from({ length: K }, (_, k) => [Math.floor((k * N) / K), k]));
+    return p.text.flatMap((t, i) => [inainte.has(i) ? scena(desen, inainte.get(i)) : null, cititi(t)]);
   }
 
   function lista(elemente, detalii) {
     const x = elemente.find((e) => e.id === stare.deschis);
     if (x) return [h('button', { class: 'm-link', type: 'button', onclick: () => { stare.deschis = null; deseneaza(); } }, '← Înapoi la listă'), ...detalii(x)];
     return [h('div', { class: 'm-lista-povesti' }, ...elemente.map((e) => h('button', { class: 'm-poveste-btn', type: 'button', onclick: () => { stare.deschis = e.id; deseneaza(); window.scrollTo(0, 0); } },
-      h('span', { class: 'm-emo-mic' }, e.emoji), h('span', {}, h('b', {}, e.titlu), h('br'), h('span', { class: 'm-mic' }, e.idee)))))];
+      ico(e.emoji), h('span', {}, h('b', {}, e.titlu), h('br'), h('span', { class: 'm-mic' }, e.idee)))))];
   }
-  const pasi = (titlu, l) => (l?.length ? sectiune(titlu, h('ol', { class: 'm-pasi' }, ...l.map((p) => h('li', {}, h('span', { class: 'm-emo-mic' }, p.emoji), ' ', p.text)))) : null);
+  const pasi = (titlu, l) => (l?.length ? sectiune(titlu, h('ol', { class: 'm-pasi' }, ...l.map((p) => h('li', {}, ico(p.emoji), ' ', p.text)))) : null);
   const vers = (titlu, l) => (l?.length ? sectiune(titlu, h('p', { class: 'm-vers' }, l.join('\n')), h('p', { class: 'm-mic' }, 'Versuri scrise de noi; cântați-le pe ce melodie vă place.')) : null);
   /** 🧩 Cartonașele poveștii (aceleași ca la „Ordonează povestea” de la grupă): amestecate; copilul spune ce a fost întâi. */
   function cartonase(p) {
     if (!p.cartonase?.length) return null;
     const amestecate = p.cartonase.map((t, k) => [t, k]).sort(() => Math.random() - 0.5);
     if (amestecate.every(([, k], i) => k === i)) amestecate.reverse();
+    const desen = scenePoveste(p);
+    if (desen) {
+      // cartonașe adevărate: scena desenată (aceeași ca în poveste) + propoziția; „Arată ordinea” le pune la rând, numerotate
+      const carte = ([t, k], nr) => h('figure', { class: 'm-cartonas' }, nr ? h('span', { class: 'm-cartonas-nr' }, String(nr)) : null,
+        scena(desen, k), h('figcaption', {}, P.faraEmoji(t)));
+      const grila = h('div', { class: 'm-cartonase' }, ...amestecate.map((x) => carte(x)));
+      return sectiune('🧩 Ce s-a întâmplat întâi?', h('p', { class: 'm-mic' }, 'Arătați-i cartonașele amestecate; copilul spune ce a fost întâi, apoi ce a urmat.'), grila,
+        h('button', { class: 'm-link', type: 'button', onclick: (e) => { grila.replaceChildren(...p.cartonase.map((t, k) => carte([t, k], k + 1))); e.currentTarget.remove(); } }, cuDesen('👁 Arată ordinea')));
+    }
     const raspuns = h('div', { hidden: true }, h('p', { class: 'm-mic' }, 'Ordinea din poveste:'), ...p.cartonase.map((t, k) => h('p', {}, h('b', {}, `${k + 1}. `), t)));
     return sectiune('🧩 Ce s-a întâmplat întâi?', h('p', { class: 'm-mic' }, 'Citiți-i cartonașele amestecate; copilul le pune în ordine, cu degetul sau cu vorba.'),
       h('ul', { class: 'm-pasi' }, ...amestecate.map(([t]) => h('li', {}, t))),
       h('button', { class: 'm-link', type: 'button', onclick: (e) => { raspuns.hidden = false; e.currentTarget.remove(); } }, '👁 Arată ordinea'), raspuns);
   }
-  const ordine = (l) => (l?.length ? sectiune('🔢 În ordine (5–6 ani)', h('p', { class: 'm-mic' }, 'Arătați-i imaginile amestecate și rugați-l să spună ce vine întâi, apoi ce urmează.'), h('p', { class: 'm-ordine' }, l.join('  ➜  '))) : null);
+  const ordine = (l) => (l?.length ? sectiune('🔢 În ordine (5–6 ani)', h('p', { class: 'm-mic' }, 'Arătați-i imaginile amestecate și rugați-l să spună ce vine întâi, apoi ce urmează.'), h('p', { class: 'm-ordine' }, ...l.flatMap((e, i) => [i ? h('span', { class: 'm-sageata', 'aria-hidden': 'true' }, '➜') : null, ico(e)]))) : null);
 
   const detaliiRutina = (x) => [
     sectiune(`${x.emoji} ${x.titlu}`, h('p', { class: 'm-idee' }, x.idee), h('p', { class: 'm-mic' }, x.cand)),
@@ -180,10 +242,11 @@ export async function impreuna({ arata, inapoi, copil }) {
             : lista(c.siguranta, detaliiSiguranta);
     arata(h('div', { class: 'm-setari m-impreuna' },
       h('div', { class: 'm-rand-sus' }, h('button', { class: 'm-link', type: 'button', onclick: inapoi }, '← Înapoi la setări')),
-      h('h1', {}, `📚 Împreună cu ${nume}`),
+      h('h1', {}, cuDesen(`📚 Împreună cu ${nume}`)),
       h('p', { class: 'm-mic' }, `Citiți-i lui ${nume} cu voce tare: copilul ascultă, arată cu degetul și face mișcarea. În curând le va spune și Kooli, cu vocea lui.`),
       alegeri(FILE.map(([k]) => k), stare.fila, (k) => { stare.fila = k; stare.deschis = null; deseneaza(); }, (k) => FILE.find((f) => f[0] === k)[1]),
       ...corp.filter(Boolean)));
+    potriveste();
   }
   deseneaza();
 }

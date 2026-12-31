@@ -2,11 +2,14 @@
 // Fiecare propoziție devine un mp3 în public/audio/kooli/texte/M/<xx>/<cheie>.mp3 (cheia: public/js/voce-inregistrata.mjs),
 // publicat cu site-ul, așa că nu mai e nevoie de vocea dispozitivului și nici de ElevenLabs când copilul folosește aplicația.
 //
-//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|adevarate|scriem|benzi|clipuri|tutoriale> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
+//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|adevarate|scriem|benzi|clipuri|tutoriale|sudoku> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
 //       → propozițiile de rostit ({ limba, text, sursa }), exact cum le caută aplicația
 //   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json> [--litere]
 //       [--tinta <dosar>]: fișierele se pun în alt dosar (vocile care stau doar pe Cloudflare R2, nu în aplicație)
 //       (--litere: și propozițiile deja înregistrate cu o literă singură, de refăcut cu litera spusă românește)
+//       [--refa <chei.json>]: înlocuiește înregistrările vechi ale acestor chei cu cele noi (corectura vocilor, 31.12.2026)
+// Limba: fiecare propoziție românească se trimite cu limba fixată („ro”, language_code): fără ea, modelul citea englezește
+// cuvinte ca „face”, „deal”, „care” (Flavian, 31.12.2026).
 //       → pune în public/ fișierele gata generate (din <dosar-cache>/<cheie>.mp3, făcute prin MCP-ul ElevenLabs)
 //         și scrie în lipsa.json ce mai trebuie generat (de grupat în loturi cu `voci-lectie.mjs loturi`)
 //
@@ -301,6 +304,19 @@ async function colecteazaTutoriale(C) {
   for (const t of texteDeInregistrat()) C.spune(t, 'tutoriale');
 }
 
+/** 🔢 Sudoku din Școala jocurilor (public/js/sudoku-texte.mjs): lecțiile, ajutorul compus din bucăți fixe, laudele. */
+async function colecteazaSudoku(C) {
+  const { texteDeInregistrat } = await import('../public/js/sudoku-texte.mjs');
+  for (const t of texteDeInregistrat()) C.spune(t, 'sudoku');
+}
+
+/** 🧩 Codez cu Kooli (public/js/codare/texte.mjs + lecțiile din niveluri.mjs): tot ce spune Kooli în jocul de codare. */
+async function colecteazaCodare(C) {
+  const { toateTextele } = await import('../public/js/codare/texte.mjs');
+  const { CLASE_CODARE, EXERCITII } = await import('../public/js/codare/niveluri.mjs');
+  for (const t of toateTextele(CLASE_CODARE, EXERCITII)) C.spune(t, 'codare');
+}
+
 function colecteazaStiai(C) {
   for (const x of Object.values(catalog().stiai)) for (const [, text] of x.fapte || []) C.spune(`Știai că? ${text}`, 'stiai');
 }
@@ -426,17 +442,17 @@ function job(p) {
     const curat = K.semne(p.text.normalize('NFC')).replace(/[^\p{L}\p{N}\s.,;:!?'’()%-]/gu, ' ').replace(/\s+/g, ' ').trim();
     const { text, numar } = K.deRostit(curat);
     const setari = v.setari || VOCI.setari;
-    return { voce: v.id, model: v.model || VOCI.model, text: text.replace(/\bKooli\b/g, 'Kuli'), setari: numar ? { ...setari, ...SETARI_NUMAR } : setari };
+    return { voce: v.id, model: v.model || VOCI.model, text: text.replace(/\bKooli\b/g, 'Kuli'), setari: numar ? { ...setari, ...SETARI_NUMAR } : setari, limba: 'ro' };
   }
   if (p.voce && p.voce !== VOCE) {
     const curat = K.semne(p.text.normalize('NFC')).replace(/[^\p{L}\p{N}\s.,;:!?'’()%-]/gu, ' ').replace(/\s+/g, ' ').trim();
-    return { voce: VOCI_MASCOTE[p.voce], model: 'eleven_multilingual_v2', text: K.deRostit(curat).text.replace(/\bKooli\b/g, 'Kuli'), setari: SETARI_PERSONAJ };
+    return { voce: VOCI_MASCOTE[p.voce], model: 'eleven_multilingual_v2', text: K.deRostit(curat).text.replace(/\bKooli\b/g, 'Kuli'), setari: SETARI_PERSONAJ, limba: 'ro' };
   }
   const voce = VOCI[VOCE].id;
   if (p.limba !== 'ro') return { voce, model: MODEL_STRAIN, text: p.text, setari: VOCI.setari, limba: p.limba };
   const curat = K.semne(p.text.normalize('NFC')).replace(/[^\p{L}\p{N}\s.,;:!?'’()%-]/gu, ' ').replace(/\s+/g, ' ').trim();
   const { text, numar } = K.deRostit(curat);
-  return { voce, model: VOCI.model, text: text.replace(/\bKooli\b/g, 'Kuli'), setari: numar ? { ...VOCI.setari, ...SETARI_NUMAR } : VOCI.setari };
+  return { voce, model: VOCI.model, text: text.replace(/\bKooli\b/g, 'Kuli'), setari: numar ? { ...VOCI.setari, ...SETARI_NUMAR } : VOCI.setari, limba: 'ro' };
 }
 const cheieMcp = (o) => createHash('sha1').update(JSON.stringify(o)).digest('hex').slice(0, 16); // ca în voci-lectie.mjs
 const exista = (f) => access(f).then(() => true, () => false);
@@ -457,6 +473,8 @@ if (comanda === 'colecteaza') {
   else if (sectiune === 'scriem') colecteazaScriem(C);
   else if (sectiune === 'clipuri') await colecteazaClipuri(C);
   else if (sectiune === 'tutoriale') await colecteazaTutoriale(C);
+  else if (sectiune === 'sudoku') await colecteazaSudoku(C);
+  else if (sectiune === 'codare') await colecteazaCodare(C);
   else if (sectiune === 'benzi') await colecteazaBenzi(C, { volume: a.volume ? String(a.volume).split(',').map(Number) : null });
   else if (sectiune === 'banci') colecteazaBanci(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null, niveluri: a.niveluri ? String(a.niveluri).split(',') : undefined });
   else if (sectiune === 'rezerva') colecteazaRezerva(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null });
@@ -480,6 +498,8 @@ if (comanda === 'colecteaza') {
   const lipsa = new Map();
   let puse = 0;
   let gata = 0;
+  // --refa <chei.json>: propozițiile (cheile fișierelor) de reînregistrat cu limba fixată pe română (corectura din 31.12)
+  const refa = a.refa ? new Set(JSON.parse(await readFile(a.refa, 'utf8'))) : null;
   for (const f of pozitionale)
     for (const p of JSON.parse(await readFile(f, 'utf8'))) {
       const j = job(p);
@@ -491,6 +511,13 @@ if (comanda === 'colecteaza') {
       // literele rostite românește („bâ”, „pâ”): fișierul vechi, făcut cu litera citită de voce, se înlocuiește
       // când există vocea nouă; cu --litere, cele încă nerefăcute intră în lista de generat
       const cuLitere = p.limba === 'ro' && litereRo(p.text) !== p.text;
+      if (await exista(tinta) && refa && refa.has(k)) {
+        if (await exista(sursa)) {
+          await pune(sursa, tinta);
+          puse++;
+        } else lipsa.set(c, { cheie: c, ...j });
+        continue;
+      }
       if (await exista(tinta)) {
         if (cuLitere && !refacute.has(k)) {
           if (await exista(sursa)) {

@@ -19,6 +19,7 @@
 .sj-jocuri { display: grid; gap: 10px; margin: 10px 0; }
 .sj-joc { width: 100%; border: 0; cursor: pointer; font-family: inherit; text-align: left; color: #fff; display: flex; gap: 14px; align-items: center; padding: 14px 16px; border-radius: 22px; box-shadow: 0 6px 0 #0f172a33; background: linear-gradient(135deg, #0d9488, #2563eb); transition: transform .1s; }
 .sj-joc:active { transform: translateY(3px); }
+.sj-joc.sudoku { background: linear-gradient(135deg, #7c3aed, #db2777); }
 .sj-joc-ic { flex: none; width: 64px; height: 64px; background: #ffffff26; border-radius: 18px; display: grid; place-items: center; }
 .sj-joc-ic svg { width: 54px; height: 54px; }
 .sj-joc .txt { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
@@ -136,4 +137,52 @@ button.dm-piesa:active { transform: scale(.95); }
   .dm-piesa.v { width: 38px; height: 76px; }
   .dm-piesa.masa.o { width: 50px; height: 25px; }
   .dm-piesa.masa.v { width: 25px; height: 50px; }
+}
+
+/* 🔢 Sudoku: grila (butoane mari, pentru degete mici), tastele cu numere, lecțiile */
+.sd-masa { background: #ede9fe; border-radius: 22px; padding: 10px; display: flex; flex-direction: column; gap: 10px; }
+.sd-grila { display: grid; grid-template-columns: repeat(var(--n), 1fr); width: min(100%, 440px); margin: 0 auto; border: 4px solid #334155; border-radius: 12px; overflow: hidden; background: #fff; user-select: none; -webkit-user-select: none; }
+.sd-grila.n4 { width: min(100%, 320px); }
+.sd-grila.n6 { width: min(100%, 390px); }
+.sd-c { aspect-ratio: 1; min-width: 0; display: grid; place-items: center; border: 0; border-right: 1px solid #cbd5e1; border-bottom: 1px solid #cbd5e1; background: #fff; padding: 0; margin: 0; font-family: inherit; font-weight: 900; line-height: 1; color: #1d4ed8; transition: background .15s; }
+button.sd-c { cursor: pointer; touch-action: manipulation; }
+.sd-grila.n4 .sd-c { font-size: 2.1rem; }
+.sd-grila.n6 .sd-c { font-size: 1.7rem; }
+.sd-grila.n9 .sd-c { font-size: 1.3rem; }
+.sd-c.dr { border-right: 3px solid #334155; }
+.sd-c.jos { border-bottom: 3px solid #334155; }
+.sd-c.dat { color: #1f2937; background: #f1f5f9; }
+.sd-c.lum { background: #fef9c3; }
+.sd-c.dat.lum { background: #fdf0a6; }
+.sd-c.bun { color: #15803d; background: #f0fdf4; }
+.sd-c.bun.lum { background: #e5f7c8; }
+.sd-c.gresit { color: #c2410c; background: #ffedd5; }
+.sd-c.cioc { background: #fed7aa; animation: sd-cioc .6s ease 2; }
+.sd-c.ales, .sd-c.tinta { background: #fde047; box-shadow: inset 0 0 0 3px #ca8a04; }
+.sd-c.nou { animation: sd-pune .45s ease; }
+@keyframes sd-pune { from { transform: scale(1.5); } to { transform: none; } }
+@keyframes sd-cioc { 50% { background: #fdba74; } }
+/* la grila mică, fiecare număr are culoarea lui (ca bulinele de la domino) */
+.sd-grila.culori .sd-c.v1, .sd-taste.culori .v1 { color: #2563eb; }
+.sd-grila.culori .sd-c.v2, .sd-taste.culori .v2 { color: #16a34a; }
+.sd-grila.culori .sd-c.v3, .sd-taste.culori .v3 { color: #dc2626; }
+.sd-grila.culori .sd-c.v4, .sd-taste.culori .v4 { color: #7c3aed; }
+.sd-grila.culori .sd-c.gresit { color: #c2410c; }
+.sd-taste { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: min(100%, 440px); margin: 0 auto; }
+.sd-taste.n4 { width: min(100%, 320px); }
+.sd-taste.n6 { grid-template-columns: repeat(6, 1fr); width: min(100%, 390px); }
+.sd-taste.n9 { grid-template-columns: repeat(5, 1fr); }
+.sd-tasta { min-height: 56px; border: 0; border-radius: 14px; background: #fff; box-shadow: 0 4px 0 #c4b5fd; color: #1d4ed8; font-family: inherit; font-weight: 900; font-size: 1.7rem; cursor: pointer; touch-action: manipulation; }
+.sd-tasta:active { transform: translateY(3px); box-shadow: 0 1px 0 #c4b5fd; }
+.sd-tasta.bine { box-shadow: 0 0 0 4px #16a34a; }
+.sd-tasta.rau { opacity: .35; }
+.sd-actiuni { display: flex; gap: 8px; justify-content: center; align-items: center; flex-wrap: wrap; }
+.sd-ajutor { background: linear-gradient(135deg, #f59e0b, #ea580c); }
+.sd-rest { font-weight: 800; color: #5b21b6; font-size: .9rem; }
+.sd-nivel.incuiat { opacity: .6; background: #f8fafc; border-style: dashed; }
+.sd-lectie-masa { background: #ede9fe; border-radius: 18px; padding: 12px; display: flex; justify-content: center; }
+.sd-lectie .dm-sarcina .sd-taste { margin-top: 2px; }
+@media (max-width: 380px) {
+  .sd-grila.n9 .sd-c { font-size: 1.1rem; }
+  .sd-tasta { min-height: 50px; font-size: 1.5rem; }
 }
