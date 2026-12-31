@@ -240,6 +240,20 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v148 (publicată pe 31.12.2026): Codez cu Kooli, Sudoku, povești ilustrate ca o carte, voci corectate
+
+- 🧩 **Codez cu Kooli** (acasă, 6–10 ani; la cei mici, căsuța „🚗 Codăm”, de la 5 ani): codare prin blocuri, de la grădiniță la
+  clasa a IV-a, câte 52 de exerciții pe fiecare grupă și clasă (312 în total), cu lecții arătate de Kooli, mașinuța, roboțelul,
+  creionul și dansul, bucle, „Dacă” și blocul copilului. Kooli vorbește cu vocea lui înregistrată. Detalii: articolul familie-codare.
+- 🔢 **Sudoku în Școala jocurilor** (acasă): lecția în 11 pași, apoi 4 × 4 colorat, 6 × 6, 9 × 9 ușor și 9 × 9 de maestru, pe rând,
+  cu „💡 Ajutor” de la Kooli, fără ceas și fără clasamente.
+- 📖 **Poveștile ilustrate ca o carte**, în toate produsele: noapte bună, cărțile, poveștile adevărate și cele ale celor mici au
+  ilustrații desenate pe fiecare pagină (decor, ora zilei, personajele), în locul emoticoanelor.
+- 🖼️ **Desene în loc de emoji** la „Citim împreună” (3–6 ani) și la Jocul grupei de la grădiniță: 250 de desene noi.
+- 🔊 **Voci corectate** cu modelul nou și limba fixată pe română: Geo în toate poveștile, „Știai că?”, Carol Întâi și 11.456 de
+  întrebări de la CP cu cuvinte care se citeau englezește („face”, „deal”, „care”); voci noi pentru Sudoku, Poni (treptele 6–8)
+  și 18 lecții CP / clasa I.
+
 ### v147 (publicată pe 31.12.2026): Kooli vorbește la „Cum se joacă”
 
 - 🔊 **Kooli vorbește la „❓ Cum se joacă”** (Flavian, 31.12.2026: „copiii care nu știu să citească nu au de unde să știe ce scrie

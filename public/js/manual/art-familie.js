@@ -624,7 +624,7 @@ export default [
       'Capitolele se deschid pe rând: următorul capitol se deschide după ce copilul a rezolvat cel puțin 60% din exercițiile celui de dinainte, iar în capitol exercițiile merg în ordine. Pe perioada testării sunt toate deschise.',
       'Programul nu poate fi trișat: aplicația îl rulează din nou pe server înainte să dea stelele. Copilul primește un bănuț pentru fiecare exercițiu rezolvat prima dată, cel mult 10 bănuți pe zi din codare; după aceea poate coda în continuare, de plăcere.',
       'Nu e niciun ceas, niciun clasament și nicio pedeapsă pentru greșeli: o greșeală e doar un program de îmbunătățit. Codarea e învățare, de aceea nu intră în minutele „🎈 Joacă liberă”.',
-      'Kooli spune doar propoziții înregistrate cu vocea lui; cele noi ale jocului de codare se înregistrează după reîncărcarea creditelor de voce. Până atunci, textul lui apare în bulă, iar butonul 🔊 îl rostește doar dacă e înregistrat.',
+      'Kooli vorbește în tot jocul cu vocea lui înregistrată: lecțiile, sarcinile, ajutorul și laudele (201 propoziții). Textul lui apare și în bulă, iar butonul 🔊 îl repetă. Nu se folosește niciodată vocea telefonului.',
     ],
   },
   {

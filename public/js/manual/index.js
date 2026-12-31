@@ -17,6 +17,16 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 148,
+    puncte: [
+      '🧩 **Codez cu Kooli** (acasă): codare prin blocuri, de la grădiniță la clasa a IV-a, câte 52 de exerciții pe clasă, cu lecții arătate de Kooli; la cei mici, căsuța „🚗 Codăm”, de la 5 ani.',
+      '🔢 **Sudoku în Școala jocurilor** (acasă): lecția cu Kooli, apoi 4 × 4, 6 × 6 și 9 × 9, pe rând, cu „💡 Ajutor”.',
+      '📖 **Poveștile ilustrate ca o carte**, în toate produsele: fiecare pagină are un desen al ei, în locul emoticoanelor.',
+      '🖼️ **Desene în loc de emoji** la „Citim împreună” (3–6 ani) și la Jocul grupei de la grădiniță.',
+      '🔊 **Voci corectate**: Geo în toate poveștile, „Știai că?” și întrebările de la CP se aud românește, cu modelul nou.',
+    ],
+  },
+  {
     versiune: 147,
     puncte: [
       '🔊 **Kooli vorbește la „❓ Cum se joacă”**, în toate jocurile: citește singur povestea, ce ai de făcut, cum joci și ce înveți, apoi fiecare pas arătat pe ecran, ca să înțeleagă și copiii care încă nu știu să citească. Când termină, butonul verde pulsează; 🔊 repetă.',
