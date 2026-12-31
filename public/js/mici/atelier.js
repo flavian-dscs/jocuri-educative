@@ -4,7 +4,11 @@
 //   un iepuraș care visează o căsuță e invitația de pornire (copilul o poate ignora);
 // - 👀 Fă ca mine: un model pal (turnul, casa, podul, trenul, castelul…) și exact piesele lui în tavă; o piesă lăsată
 //   aproape de locul ei se lipește singură; la final confetti și o laudă înregistrată;
-// - 🖼️ Construcțiile mele: construcțiile păstrate ca date (nu ca poze), deschise din nou sau șterse.
+// - 🧊 Construiesc în 3D: piesele cu butoni din 🔧 Piese de construit (piese/atelier.mjs, încărcat doar aici), pe o placă
+//   mică, cu puține piese mari desenate și culori mari, fără text: o atingere pune piesa, degetul tras rotește placa;
+// - 🖼️ Construcțiile mele: construcțiile păstrate ca date (nu ca poze), deschise din nou sau șterse;
+// - 🐾 Cine locuiește aici?: după ce copilul a construit o casă (2D: cu acoperiș; 3D: cu pereți), alege un animal din
+//   📒 Albumul lui (doar ce a găsit deja în 🌼 Poieniță) și animalul se mută în casă (se păstrează cu construcția).
 // Fizica (blândă, deterministă) și modelele: atelier-date.mjs. Canvas 2D, fără WebGL; desenul se oprește când nimic nu se mișcă.
 // Kooli spune doar propoziții înregistrate. Fără bănuți, fără cronometru, fără sunet de greșeală.
 // Pe ▶ drumul zilei (o.inDrum): scena se deschide direct, iar 🧱 „înapoi la atelier” devine ➡️ „mai departe”
@@ -14,8 +18,9 @@ import { CULORI } from './date.mjs';
 import {
   SPUNE_ATELIER as SA, LAUDE_ATELIER, PIESE, FELURI, FIZICA, lumeNoua, piesaNoua, pas, linistita, lasa, intoarce, piesaLa, scoate,
   setariAtelier, modeleVarsta, tinte, verificaModel, locMagnet, instantaneu, dinInstantaneu, MAX_SALVATE,
+  CULORI_3D, MARIMI_3D, PLACA_3D, MAX_PIESE_3D, locCasa, eCasa,
 } from './atelier-date.mjs';
-import { spune, ton, opreste } from './voce.js';
+import { spune, sunet, ton, opreste } from './voce.js';
 
 let laudaRand = 0;
 const lauda = () => LAUDE_ATELIER[laudaRand++ % LAUDE_ATELIER.length];
@@ -23,6 +28,7 @@ const pauza = (ms) => new Promise((ok) => setTimeout(ok, ms));
 const MENIU = [
   { id: 'liber', ic: '🧱', eticheta: 'Construiesc liber', culoare: '#ffe3c7' },
   { id: 'model', ic: '👀', eticheta: 'Fă ca mine', culoare: '#d6e8ff' },
+  { id: 'liber3d', ic: '🧊', eticheta: 'Construiesc în 3D', culoare: '#ffe0f0' },
   { id: 'galerie', ic: '🖼️', eticheta: 'Construcțiile mele', culoare: '#ecdcff' },
   { id: 'pas3d', ic: '🔧', eticheta: 'Pas cu pas', culoare: '#d7f5cf' },
 ];
@@ -152,7 +158,7 @@ function deseneazaPiesa(x, p, X, Y, U, { fantoma = false } = {}) {
   x.restore();
 }
 /** Miniatura unei construcții salvate (sau a unei piese din tavă). */
-function miniatura(d, px = 150) {
+function miniatura(d, px = 150, emojiLocatar = null) {
   const c = document.createElement('canvas');
   const dpr = Math.min(2, devicePixelRatio || 1);
   c.width = c.height = Math.round(px * dpr);
@@ -170,7 +176,43 @@ function miniatura(d, px = 150) {
   x.fillRect(0, px - 12, px, 12);
   const ox = (px - (maxX - minX) * U) / 2 - minX * U;
   for (const p of piese) deseneazaPiesa(x, p, ox + p.x * U, px - 12 - p.y * U, U);
+  const loc = emojiLocatar && locCasa(d);
+  if (loc) deseneazaLocatar(x, emojiLocatar, ox + loc.x * U, px - 10, Math.max(22, U * 0.9));
   return c;
+}
+/** 🐾 Animalul care locuiește în casă: pe pământ, sub acoperiș. */
+function deseneazaLocatar(x, emoji, cx, jos, marime) {
+  x.save();
+  x.font = `${Math.round(marime)}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`;
+  x.textAlign = 'center';
+  x.textBaseline = 'alphabetic';
+  x.fillText(emoji, cx, jos);
+  x.restore();
+}
+/** Miniatura unei construcții 🧊 3D: desenul în perspectivă al pieselor (piese/desen.mjs, din numere și culori). */
+function miniatura3d(d, desen, emojiLocatar, px = 140) {
+  const cutie = h('div', { class: 'm-mini3d', style: { width: `${px}px`, height: `${px}px` } });
+  cutie.innerHTML = desen.deseneaza([], d.piese, {}).svg;
+  if (emojiLocatar) cutie.append(h('span', { class: 'm-mini3d-animal', 'aria-hidden': 'true' }, emojiLocatar));
+  return cutie;
+}
+const STIL_ATELIER = `
+.m-mini3d { position: relative; display: grid; place-items: center; background: #e8f6ff; border-radius: 18px; overflow: hidden; }
+.m-mini3d svg { width: 88%; height: 88%; }
+.m-mini3d-animal { position: absolute; left: 50%; bottom: 6px; transform: translateX(-50%); font-size: 40px; filter: drop-shadow(0 2px 2px #0003); }
+.m-locuieste { position: absolute; top: -8px; left: -8px; width: 52px; height: 52px; border: 0; border-radius: 50%; background: #fff6cc; box-shadow: var(--m-umbra); font-size: 26px; cursor: pointer; }
+.m-locuieste.cheama { animation: m-indemn 1.6s ease-in-out infinite; }
+.m-locatari-strat { position: fixed; inset: 0; z-index: 60; background: #0006; display: grid; place-items: center; padding: 14px; }
+.m-locatari { background: #fff; border-radius: 30px; padding: 16px; width: min(100%, 520px); max-height: 86dvh; overflow: auto; display: grid; gap: 12px; justify-items: center; box-shadow: var(--m-umbra); }
+.m-locatari .m-mare { font-size: 56px; line-height: 1; }
+.m-locatari-grila { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 10px; width: 100%; }
+.m-locatari-grila button { aspect-ratio: 1; border: 0; border-radius: 22px; background: #f3f7ff; font-size: 46px; cursor: pointer; box-shadow: 0 3px 0 #0000001a; }
+.m-locatari-grila button.ales { background: #fff0b3; outline: 4px solid #ffc94d; }
+.m-zona3d { position: relative; width: min(100%, 760px); }
+@media (prefers-reduced-motion: reduce) { .m-locuieste.cheama { animation: none; } }
+`;
+function stilAtelier() {
+  if (!document.getElementById('m-atelier-stil')) document.head.append(h('style', { id: 'm-atelier-stil' }, STIL_ATELIER));
 }
 const dim = (fel, r) => {
   const p = PIESE[fel];
@@ -235,13 +277,59 @@ function butonProiector() {
 export function atelierEcran(loc, o) {
   const S = setariAtelier(o.varsta);
   let ultimModel = null;
+  stilAtelier();
+
+  // ---------------------------------------------------------------- 🐾 animalele din album care se pot muta într-o casă
+  let locatariCache = null;
+  async function locatari() {
+    if (locatariCache) return locatariCache;
+    try {
+      locatariCache = (await o.api(`/copii/${o.copil}/mici/constructii`)).locatari || [];
+    } catch { return []; }
+    return locatariCache;
+  }
+  const rostesteAnimal = (a) => { if (a.sunet) sunet(a.sunet); else if (a.nume) spune(a.nume); };
+  /** Fereastra „Cine locuiește aici?”: abțibildurile animalelor din album, mari; o atingere mută animalul în casă. */
+  async function alegeLocatar(idConstructie, actual, laAles) {
+    const lista = await locatari();
+    if (!lista.length || !loc.isConnected) return;
+    o.urechea(() => spune(SA.ceFaci));
+    const strat = h('div', { class: 'm-locatari-strat', role: 'dialog', 'aria-label': 'Cine locuiește aici?' });
+    const inchide = () => strat.remove();
+    strat.onclick = (e) => { if (e.target === strat) inchide(); };
+    strat.append(h('div', { class: 'm-locatari' },
+      h('div', { class: 'm-mare', 'aria-hidden': 'true' }, '🏠'),
+      h('div', { class: 'm-locatari-grila' }, ...lista.map((a) => h('button', {
+        type: 'button', class: a.id === actual ? 'ales' : '', 'aria-label': a.eticheta || a.nume || a.id,
+        onclick: async () => {
+          ton('atinge');
+          rostesteAnimal(a);
+          try {
+            await o.api(`/copii/${o.copil}/mici/constructii/${idConstructie}/locatar`, { animal: a.id }, 'PUT');
+          } catch { return; }
+          inchide();
+          tok(0.12, 520);
+          laAles(a);
+        },
+      }, a.emoji))),
+      h('button', { class: 'm-btn', type: 'button', 'aria-label': 'Închide', onclick: () => (ton('atinge'), inchide()) }, '✖️')));
+    document.body.append(strat);
+  }
+  /** Butonul 🐾 de lângă o casă păstrată (doar dacă albumul are măcar un animal). */
+  async function butonLocatar(idConstructie, date, actual, laAles, cls = 'm-btn') {
+    if (!idConstructie || !eCasa(date) || !(await locatari()).length) return null;
+    return h('button', {
+      class: `${cls} m-locuieste-btn ${actual ? '' : 'cheama'}`, type: 'button', 'aria-label': 'Cine locuiește aici?',
+      onclick: () => (ton('atinge'), alegeLocatar(idConstructie, actual, laAles)),
+    }, '🐾');
+  }
   const meniu = () => {
     opreste();
     document.body.classList.remove('m-proiector');
     o.urechea(() => spune(SA.randulTau));
     loc.replaceChildren(h('nav', { class: 'm-joaca m-atelier-meniu' }, ...MENIU.map((m) => h('button', {
       class: `m-joc-joaca a-${m.id}`, type: 'button', 'aria-label': m.eticheta, style: { background: m.culoare },
-      onclick: () => (ton('atinge'), m.id === 'galerie' ? galerie() : !o.maiPoate() ? o.laFinal() : m.id === 'pas3d' ? pasCuPas() : scena(m.id)),
+      onclick: () => (ton('atinge'), m.id === 'galerie' ? galerie() : !o.maiPoate() ? o.laFinal() : m.id === 'pas3d' ? pasCuPas() : m.id === 'liber3d' ? scena3d() : scena(m.id)),
     }, m.ic))));
   };
 
@@ -273,14 +361,95 @@ export function atelierEcran(loc, o) {
     });
   }
 
+  // ---------------------------------------------------------------- 🧊 Construiesc în 3D (liber, pe placă)
+  // Piesele cu butoni din 🔧 Piese de construit, simplificate pentru 3–6 ani: 2–3 mărimi mari desenate, 6 culori, fără text.
+  // Atingerea pune piesa, degetul tras rotește placa (și 🔃). 💾 o păstrează în 🖼️ Construcțiile mele; o casă (pereți pe
+  // două rânduri) poate primi un animal din album (🐾). Fără WebGL, atelierul 3D spune singur ce să faceți.
+  async function scena3d({ din = null, id = null, locatar = null } = {}) {
+    opreste();
+    document.body.classList.remove('m-proiector');
+    loc.replaceChildren(h('div', { class: 'm-incarca' }, '🧊'));
+    const { atelier } = await import('../piese/atelier.mjs');
+    if (!loc.isConnected) return;
+    const varsta = o.varsta || 5;
+    let piese = din?.piese ? din.piese.map((p) => ({ ...p })) : [];
+    let salvat = !!din;
+    let idSalvat = id;
+    let animal = locatar; // { id, emoji, nume, sunet } când în casă locuiește cineva
+    const zona = h('div', { class: 'm-zona3d' });
+    const butoane = h('div', { class: 'm-rand m-atelier-butoane' });
+    const date3d = () => ({ v: 3, piese, ...(animal && eCasa({ v: 3, piese }) ? { animal: animal.id } : {}) });
+    async function salveaza() {
+      if (!piese.length) return false;
+      try {
+        idSalvat = (await o.api(`/copii/${o.copil}/mici/constructii`, { date: date3d() })).id;
+        salvat = true;
+        return true;
+      } catch { return false; }
+    }
+    const a3 = atelier(zona, {
+      simplu: true, nivel: varsta <= 4 ? 'g3' : 'g4', marimi: MARIMI_3D(varsta), culori: CULORI_3D, maxPiese: MAX_PIESE_3D,
+      salvat: din?.piese, locatar: animal && eCasa(din) ? animal.emoji : null,
+      ton: (fel) => ton(fel === 'gata' || fel === 'bine' ? 'bine' : 'atinge'),
+      laSalvare: (lista) => { // o schimbare: se poate păstra din nou; animalul rămâne cât timp e tot o casă
+        piese = lista.map((p) => ({ ...p }));
+        salvat = false;
+        a3?.locatar?.(animal && eCasa({ v: 3, piese }) ? animal.emoji : null);
+        faButoane();
+      },
+    });
+    // placa de acum poate fi mai mică decât cea pe care s-a construit (copilul a crescut): ce nu încape rămâne pe dinafară
+    if (din) piese = a3.piese?.() || piese;
+    const iesire = () => (o.inDrum
+      ? h('button', { class: 'm-btn verde m-mai-departe', type: 'button', 'aria-label': 'Mai departe', onclick: async () => {
+        ton('atinge');
+        if (!salvat && piese.length >= 2) await salveaza();
+        o.laFinal();
+      } }, '➡️')
+      : h('button', { class: 'm-btn', type: 'button', 'aria-label': 'Înapoi la atelier', onclick: () => (ton('atinge'), meniu()) }, '🧱'));
+    let rand = 0; // doar ultima redesenare a butoanelor contează (🐾 așteaptă lista animalelor)
+    async function faButoane() {
+      const r = ++rand;
+      const b = await butonLocatar(salvat ? idSalvat : null, { v: 3, piese }, animal?.id, (a) => {
+        animal = a;
+        a3.locatar?.(a.emoji);
+        confetti(zona);
+        faButoane();
+      });
+      if (r !== rand) return; // a venit între timp o redesenare mai nouă
+      butoane.replaceChildren(...[
+        iesire(),
+        h('button', {
+          class: 'm-btn salveaza', type: 'button', 'aria-label': 'Păstrez construcția', disabled: !piese.length || salvat,
+          onclick: async (e) => {
+            ton('atinge');
+            e.currentTarget.disabled = true;
+            if (await salveaza()) { tok(0.12, 520); spune(SA.ceFrumos); faButoane(); }
+          },
+        }, '💾'),
+        b].filter(Boolean));
+    }
+    o.urechea(() => spune(SA.randulTau));
+    o.laTimpGata?.(async () => { // timpul s-a terminat: păstrăm ce a construit, apoi acasă
+      if (!salvat && piese.length >= 2) await salveaza();
+      o.laFinal();
+    });
+    loc.replaceChildren(zona, butoane);
+    faButoane();
+    if (!din) spune(SA.randulTau);
+  }
+
   // ---------------------------------------------------------------- 🖼️ Construcțiile mele
   async function galerie() {
     opreste();
     loc.replaceChildren(h('div', { class: 'm-incarca' }, '🖼️'));
     let lista = [];
     try {
-      lista = (await o.api(`/copii/${o.copil}/mici/constructii`)).constructii || [];
+      const r = await o.api(`/copii/${o.copil}/mici/constructii`);
+      lista = r.constructii || [];
+      locatariCache = r.locatari || [];
     } catch { /* fără internet: galeria goală */ }
+    const desen = lista.some((k) => k.date?.v === 3) ? await import('../piese/desen.mjs').catch(() => null) : null;
     if (!loc.isConnected) return;
     const inapoi = h('button', { class: 'm-btn mare verde', type: 'button', 'aria-label': 'Înapoi la atelier', onclick: () => (ton('atinge'), meniu()) }, '🧱');
     if (!lista.length) {
@@ -292,9 +461,26 @@ export function atelierEcran(loc, o) {
     loc.replaceChildren(
       h('div', { class: 'm-grila m-galerie-atelier' }, ...lista.map((k) => {
         const sterge = h('button', { class: 'm-sterge', type: 'button', 'aria-label': 'Șterge' }, '✖️');
+        const e3d = k.date?.v === 3;
+        if (e3d && !desen) return null;
+        const emo = k.locatar?.emoji || null;
         const card = h('div', { class: 'm-constructie' },
-          h('button', { class: 'm-card-animal', type: 'button', 'aria-label': 'Deschide construcția', onclick: () => (ton('atinge'), scena('liber', { din: k.date })) }, miniatura(k.date, 140)),
+          h('button', {
+            class: 'm-card-animal', type: 'button', 'aria-label': 'Deschide construcția',
+            onclick: () => {
+              ton('atinge');
+              if (k.locatar) rostesteAnimal(k.locatar);
+              return e3d ? scena3d({ din: k.date, id: k.id, locatar: k.locatar }) : scena('liber', { din: k.date, id: k.id, locatar: k.locatar });
+            },
+          }, e3d ? miniatura3d(k.date, desen, emo) : miniatura(k.date, 140, emo)),
           sterge);
+        // 🐾 o casă din galerie poate primi (sau schimba) animalul din album
+        if (eCasa(k.date) && locatariCache.length) {
+          card.append(h('button', {
+            class: `m-locuieste ${emo ? '' : 'cheama'}`, type: 'button', 'aria-label': 'Cine locuiește aici?',
+            onclick: () => (ton('atinge'), alegeLocatar(k.id, k.locatar?.id, () => galerie())),
+          }, '🐾'));
+        }
         // prima atingere pe ✖️ o pregătește (se face 🗑️), a doua o șterge: nimic nu dispare dintr-o atingere scăpată
         sterge.onclick = async () => {
           ton('atinge');
@@ -310,12 +496,12 @@ export function atelierEcran(loc, o) {
           } catch { /* rămâne */ }
         };
         return card;
-      })),
+      }).filter(Boolean)),
       h('div', { class: 'm-rand' }, inapoi));
   }
 
   // ---------------------------------------------------------------- scena: liber sau „Fă ca mine”
-  function scena(mod, { din = null } = {}) {
+  function scena(mod, { din = null, id = null, locatar = null } = {}) {
     opreste();
     const cw = Math.max(280, Math.floor(loc.getBoundingClientRect().width || innerWidth - 20));
     const rezervat = mod === 'model' ? 300 : 380; // bara de sus, tava, paleta, butoanele
@@ -348,6 +534,8 @@ export function atelierEcran(loc, o) {
     let culoare = 0;
     let gata = false;
     let salvat = !!din;
+    let idSalvat = id;
+    let animal = locatar; // 🐾 { id, emoji, nume, sunet }: cine locuiește în casă
 
     const dpr = Math.min(2, devicePixelRatio || 1);
     const cv = h('canvas', { class: 'm-atelier-scena', width: Math.round(cw * dpr), height: Math.round(ch * dpr), style: { width: `${cw}px`, height: `${ch}px`, '--rap': (cw / ch).toFixed(4) }, 'aria-label': mod === 'model' ? 'Fă ca mine' : 'Construiesc liber' });
@@ -401,6 +589,8 @@ export function atelierEcran(loc, o) {
           x.restore();
         } else deseneazaPiesa(x, p, ecranX(p.x), ecranY(p.y), U);
       }
+      const casa = animal && !tin && locCasa(instantaneu(lume));
+      if (casa) deseneazaLocatar(x, animal.emoji, ecranX(casa.x), ch - SOL + U * 0.1, U * 0.95);
     }
 
     // ----- bucla: pași ficși; se oprește când totul stă (bateria telefoanelor slabe)
@@ -438,6 +628,7 @@ export function atelierEcran(loc, o) {
     let tin = null; // { p, dx, dy, id, start, mutat }
     const schimbat = () => { // construcția s-a schimbat: se poate păstra din nou
       salvat = false;
+      butoane.querySelector('.m-locuieste-btn')?.remove(); // 🐾 vine din nou după 💾
       const b = butoane.querySelector('.salveaza');
       if (b && lume.piese.length) b.disabled = false;
     };
@@ -570,8 +761,10 @@ export function atelierEcran(loc, o) {
     // ----- păstrarea în galerie
     async function salveaza() {
       if (!lume.piese.length) return false;
+      const d = instantaneu(lume);
+      if (animal && eCasa(d)) d.animal = animal.id; // animalul se mută cu casa în construcția nouă
       try {
-        await o.api(`/copii/${o.copil}/mici/constructii`, { date: instantaneu(lume) });
+        idSalvat = (await o.api(`/copii/${o.copil}/mici/constructii`, { date: d })).id;
         salvat = true;
         return true;
       } catch { return false; }
@@ -581,9 +774,19 @@ export function atelierEcran(loc, o) {
       onclick: async (e) => {
         ton('atinge');
         e.currentTarget.disabled = true;
-        if (await salveaza()) { tok(0.12, 520); spune(SA.ceFrumos); zbor(); }
+        if (await salveaza()) { tok(0.12, 520); spune(SA.ceFrumos); zbor(); randButoane(); }
       },
     }, '💾');
+    // 🐾 după ce a păstrat o casă: alege un animal din album, care se mută în ea
+    const cuLocatar = async (lista) => {
+      const b = await butonLocatar(salvat ? idSalvat : null, instantaneu(lume), animal?.id, (a) => {
+        animal = a;
+        deseneaza();
+        confetti(cadru);
+        randButoane();
+      });
+      return b ? [...lista, b] : lista;
+    };
     const zbor = () => {
       const z = h('span', { class: 'm-zbor-galerie', 'aria-hidden': 'true' }, '🖼️');
       cadru.append(z);
@@ -597,12 +800,22 @@ export function atelierEcran(loc, o) {
         o.laFinal();
       } }, '➡️')
       : h('button', { class: `m-btn ${mare ? 'mare verde' : ''}`, type: 'button', 'aria-label': 'Înapoi la atelier', onclick: () => (ton('atinge'), meniu()) }, '🧱'));
+    let rand = 0; // doar ultima redesenare a butoanelor contează (🐾 așteaptă lista animalelor)
+    let randButoane = () => faButoane(); // „Fă ca mine” gata: butoanele de la bravo
+    async function cuButoane(lista) {
+      const r = ++rand;
+      butoane.replaceChildren(...lista);
+      if (!salvat || !idSalvat) return;
+      const cu = await cuLocatar(lista);
+      if (r === rand) butoane.replaceChildren(...cu);
+    }
     function faButoane() {
-      butoane.replaceChildren(...[
+      const lista = [
         iesire(),
         mod === 'liber' ? h('button', { class: 'm-btn', type: 'button', 'aria-label': 'Șterg tot', onclick: () => { ton('atinge'); lume.piese = []; salvat = false; trezeste(); faButoane(); } }, '🧹') : null,
         mod === 'liber' ? btnSalveaza() : null,
-        butonProiector()].filter(Boolean));
+        butonProiector()].filter(Boolean);
+      return cuButoane(lista);
     }
 
     // ----- „Fă ca mine”: verificarea, când totul stă
@@ -619,10 +832,11 @@ export function atelierEcran(loc, o) {
       o.bucurie?.(true);
       confetti(cadru);
       tava.replaceChildren(h('span', { class: 'm-tava-gata', 'aria-hidden': 'true' }, model.emoji));
-      butoane.replaceChildren(...[
+      randButoane = () => cuButoane([
         o.maiPoate() ? h('button', { class: 'm-btn mare', type: 'button', 'aria-label': 'Alt model', onclick: () => (ton('atinge'), scena('model')) }, '🔁') : null,
         btnSalveaza(),
         iesire(true)].filter(Boolean));
+      randButoane();
       await pauza(350);
       if (cv.isConnected) await spune(SA.uau, model.nume, lauda());
     }

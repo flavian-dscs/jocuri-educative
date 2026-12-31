@@ -53,6 +53,13 @@ function stil() {
 .pa-mare .pa-scena { height: min(calc(100vh - 340px), 760px); }
 :fullscreen .pa-mare .pa-scena { height: calc(100vh - 230px); }
 .pa-mare .pa-pas .txt { font-size: 1.5rem; }
+.pa-simplu .pa-bara { gap: 8px; }
+.pa-simplu .pa-bara button { min-width: 60px; min-height: 60px; border-radius: 16px; font-size: 1.6rem; padding: 4px 8px; }
+.pa-simplu .pa-bara button svg { width: 58px; height: 44px; display: block; }
+.pa-simplu .pa-cul { width: 52px !important; min-width: 52px !important; height: 52px; min-height: 52px !important; border-radius: 50% !important; }
+.pa-simplu .pa-mesaj { font-size: 2rem; padding: 4px 18px; }
+.pa-simplu .pa-bara button.sigur { background: #fee2e2; border-color: #f87171; }
+.pa-simplu .pa-scena { height: min(56vh, 520px); min-height: 260px; }
 `));
 }
 
@@ -79,8 +86,11 @@ export function atelier(loc, opt = {}) {
   const N = NIVELURI[fisa?.nivel || opt.nivel] || NIVELURI.c2;
   const PLACA = N.placa;
   const mici = ['g3', 'g4', 'g5'].includes(fisa?.nivel || opt.nivel);
+  // simplu (cei mici, 3–6 ani, construit liber): puține piese mari desenate (fără „2×4”), culori mari, fără niciun text
+  // de citit (doar ✋ / 👆), iar 🧹 cere a doua atingere în loc de întrebarea scrisă
+  const simplu = !!opt.simplu && !fisa;
   const ton = opt.ton || (() => {});
-  const radacina = el('div', { class: `pa${opt.mare ? ' pa-mare' : ''}` });
+  const radacina = el('div', { class: `pa${opt.mare ? ' pa-mare' : ''}${simplu ? ' pa-simplu' : ''}` });
   loc.replaceChildren(radacina);
 
   if (!areWebGL()) {
@@ -199,17 +209,24 @@ export function atelier(loc, opt = {}) {
   }
 
   // ---------------------------------------------------------------- alegerea piesei
-  const marimi = (N.marimi ? MARIMI.filter(([a, b]) => N.marimi.includes(numeMarime(a, b))) : MARIMI).filter(([a, b]) => a <= b);
-  const culori = Object.keys(CULORI);
-  let ales = { l: marimi[marimi.length - 1][0], w: marimi[marimi.length - 1][1], c: 'rosu' };
+  const marimi = simplu && opt.marimi?.length ? opt.marimi.map(([a, b]) => [Math.min(a, b), Math.max(a, b)])
+    : (N.marimi ? MARIMI.filter(([a, b]) => N.marimi.includes(numeMarime(a, b))) : MARIMI).filter(([a, b]) => a <= b);
+  const culori = simplu && opt.culori?.length ? opt.culori.filter((c) => CULORI[c]) : Object.keys(CULORI);
+  let ales = { l: marimi[marimi.length - 1][0], w: marimi[marimi.length - 1][1], c: culori.includes('rosu') ? 'rosu' : culori[0] };
+  // la cei mici, butonul mărimii e piesa desenată (în culoarea aleasă), nu „2×4”
+  const desenMarime = (a, b) => {
+    const s2 = el('span', { 'aria-hidden': 'true' });
+    s2.innerHTML = deseneaza([], [{ x: 0, y: 0, z: 0, l: b, w: a, c: ales.c }]).svg;
+    return s2;
+  };
   let intors = false;
   const dim = () => (intors ? { l: ales.w, w: ales.l } : { l: ales.l, w: ales.w });
   const bara = el('div', { class: 'pa-bara', role: 'toolbar', 'aria-label': 'Piesa aleasă' });
   const barCul = el('div', { class: 'pa-bara', role: 'toolbar', 'aria-label': 'Culoarea' });
   function deseneazaBara() {
     bara.replaceChildren(
-      ...marimi.map(([a, b]) => el('button', { type: 'button', class: ales.l === a && ales.w === b ? 'ales' : null, title: `Piesa de ${a}×${b}`, onclick: () => { ales = { ...ales, l: a, w: b }; ton('atinge'); deseneazaBara(); arataUmbra(); } }, `${a}×${b}`)),
-      el('button', { type: 'button', title: 'Întoarce piesa', onclick: () => { intors = !intors; ton('atinge'); arataUmbra(); spune(intors ? 'Piesa e întoarsă' : 'Piesa e dreaptă', 1000); } }, '🔄'),
+      ...marimi.map(([a, b]) => el('button', { type: 'button', class: ales.l === a && ales.w === b ? 'ales' : null, title: `Piesa de ${a}×${b}`, 'aria-label': `Piesa de ${a}×${b}`, onclick: () => { ales = { ...ales, l: a, w: b }; ton('atinge'); deseneazaBara(); arataUmbra(); } }, simplu ? desenMarime(a, b) : `${a}×${b}`)),
+      el('button', { type: 'button', title: 'Întoarce piesa', 'aria-label': 'Întoarce piesa', onclick: () => { intors = !intors; ton('atinge'); arataUmbra(); if (!simplu) spune(intors ? 'Piesa e întoarsă' : 'Piesa e dreaptă', 1000); } }, '🔄'),
     );
     barCul.replaceChildren(...culori.map((c) => el('button', { type: 'button', class: `pa-cul${ales.c === c ? ' ales' : ''}`, title: CULORI[c].nume, 'aria-label': CULORI[c].nume, style: { background: CULORI[c].hex }, onclick: () => { ales = { ...ales, c }; ton('atinge'); deseneazaBara(); arataUmbra(); } })));
   }
@@ -293,7 +310,7 @@ export function atelier(loc, opt = {}) {
     const x = Math.max(0, Math.min(PLACA - l, t.x));
     const y = Math.max(0, Math.min(PLACA - w, t.y));
     const z = inaltimeLa(x, y, l, w);
-    if (z > 24) return spune('E prea sus!');
+    if (z > 24 || (simplu && opt.maxPiese && puse.length >= opt.maxPiese)) return spune(simplu ? '✋' : 'E prea sus!', 1000);
     const p = { x, y, z, l, w, c: ales.c };
     if (fisa) {
       let q = asteptate().find((q2) => aceeasiPiesa(p, q2, false));
@@ -315,6 +332,7 @@ export function atelier(loc, opt = {}) {
     }
     pune(p);
     ton('pune');
+    aseazaLocatar();
     opt.laSalvare?.(puse.map((u) => u.p));
   }
   let jos = null;
@@ -360,7 +378,7 @@ export function atelier(loc, opt = {}) {
   scena.append(colt);
 
   const butoane = el('div', { class: 'pa-bara' },
-    el('button', { type: 'button', onclick: () => {
+    el('button', { type: 'button', 'aria-label': 'Înapoi o piesă', onclick: () => {
       const p = scoateUltima();
       if (!p) return;
       ton('atinge');
@@ -368,13 +386,52 @@ export function atelier(loc, opt = {}) {
         // înapoi și peste pas, dacă piesa scoasă era din pasul de dinainte
         while (pas > 0 && !fisa.pasi[pas].piese.some((q) => puse.some((u) => aceeasiPiesa(u.p, q))) && fisa.pasi[pas - 1].piese.some((q) => aceeasiPiesa(q, p))) pas--;
         arataPas();
-      } else opt.laSalvare?.(puse.map((u) => u.p));
-    } }, '↶ Înapoi'),
-    fisa ? null : el('button', { type: 'button', onclick: async () => {
-      if (!puse.length || !(await intreaba('Ștergi toată construcția?'))) return;
+      } else {
+        aseazaLocatar();
+        opt.laSalvare?.(puse.map((u) => u.p));
+      }
+    } }, simplu ? '↶' : '↶ Înapoi'),
+    fisa ? null : el('button', { type: 'button', 'aria-label': 'Șterg tot', onclick: async (ev) => {
+      if (!puse.length) return;
+      if (simplu) { // prima atingere o pregătește (🗑️), a doua șterge: nimic nu dispare dintr-o atingere scăpată
+        const b = ev.currentTarget;
+        if (!b.classList.contains('sigur')) {
+          ton('atinge');
+          b.classList.add('sigur');
+          b.textContent = '🗑️';
+          setTimeout(() => { if (b.isConnected) { b.classList.remove('sigur'); b.textContent = '🧹'; } }, 3500);
+          return;
+        }
+        b.classList.remove('sigur');
+        b.textContent = '🧹';
+      } else if (!(await intreaba('Ștergi toată construcția?'))) return;
+      ton('atinge');
       while (scoateUltima());
+      aseazaLocatar();
       opt.laSalvare?.([]);
-    } }, '🧹 De la capăt'));
+    } }, simplu ? '🧹' : '🧹 De la capăt'));
+
+  // ---------------------------------------------------------------- 🐾 cine locuiește în casă (un emoji din albumul copilului)
+  let locatar = opt.locatar || null;
+  let sprite = null;
+  function aseazaLocatar() {
+    if (sprite) { lume.remove(sprite); sprite.material.map?.dispose(); sprite.material.dispose(); sprite = null; }
+    if (!locatar || !puse.length) return;
+    const c = document.createElement('canvas');
+    c.width = c.height = 128;
+    const x = c.getContext('2d');
+    x.font = '104px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif';
+    x.textAlign = 'center';
+    x.textBaseline = 'middle';
+    x.fillText(locatar, 64, 70);
+    const tex = new THREE.CanvasTexture(c);
+    tex.colorSpace = THREE.SRGBColorSpace;
+    sprite = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true }));
+    const b = cutie(puse.map((u) => u.p));
+    sprite.position.set((b.x0 + b.x1) / 2, 0.95, b.y1 + 0.7);
+    sprite.scale.set(1.9, 1.9, 1.9);
+    lume.add(sprite);
+  }
 
   // ---------------------------------------------------------------- gata
   const zonaFinal = el('div');
@@ -442,11 +499,13 @@ export function atelier(loc, opt = {}) {
   };
   requestAnimationFrame(bucla);
   if (fisa) arataPas();
+  else if (simplu) spune('👆', 2500);
   else spune('Alege piesa și culoarea, apoi atinge placa. Trage cu degetul ca să rotești.', 3500);
+  aseazaLocatar();
   function opreste() {
     viu = false;
     obs?.disconnect();
     renderer.dispose();
   }
-  return { opreste, piese: () => puse.map((u) => u.p) };
+  return { opreste, piese: () => puse.map((u) => u.p), locatar: (emoji) => { locatar = emoji || null; aseazaLocatar(); } };
 }

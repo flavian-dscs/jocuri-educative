@@ -1308,13 +1308,24 @@ router.get('/copii/:id/mici/saptamana', (req, res) => {
 // 🧱 Atelierul de construit: construcțiile copilului mic (galeria lui), ca date
 router.get('/copii/:id/mici/constructii', (req, res) => {
   deschisMici();
-  res.json({ constructii: M.constructii(copilMic(req).id) });
+  const s = copilMic(req);
+  res.json({ constructii: M.constructii(s.id), locatari: M.locatari(s.id) }); // 🐾 locatari: animalele din album care se pot muta într-o casă
 });
 router.post('/copii/:id/mici/constructii', (req, res) => {
   deschisMici();
   const s = copilMic(req);
   try {
     res.status(201).json({ id: M.pastreazaConstructie(s.id, req.body?.date) });
+  } catch (e) {
+    throw new HttpError(e.status || 400, e.message);
+  }
+});
+// 🐾 animalul din album se mută în casa construită ({ animal: id } sau { animal: null })
+router.put('/copii/:id/mici/constructii/:cid/locatar', (req, res) => {
+  deschisMici();
+  const s = copilMic(req);
+  try {
+    res.json(M.mutaLocatar(s.id, req.params.cid, req.body?.animal));
   } catch (e) {
     throw new HttpError(e.status || 400, e.message);
   }

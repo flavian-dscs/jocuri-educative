@@ -489,6 +489,16 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
   construcțiile se păstrează ca date (nu poze), **cele mai noi 30 pe copil** (cea mai veche iese singură, fără să-l întrebăm
   pe copil), iar la sfârșitul minutelor construcția începută se păstrează singură (ca la 🎨). Arcul nu are încă nume rostit
   (de pus „arcul” pe lista de voce). Rămâne: varianta 3D (#25), animalul din album care se mută în casă (după J1).
+  ✅ (val2f, după v148) **🧊 Construiesc în 3D** (al cincilea buton din 🧱 Construim): atelierul 3D din 🔧 Piese de construit
+  (`piese/atelier.mjs`, opțiunea nouă `simplu`), încărcat doar la atingere: placă de 8 butoni (3–4 ani) / 10 (5–6 ani), 2–3 piese
+  mari desenate (fără „2×4”), 6 culori mari, fără niciun text (doar ✋ / 👆), 🧹 cu a doua atingere; se păstrează în galerie ca
+  `{ v: 3, piese }` (cel mult 120 de piese, miniatura desenată cu `piese/desen.mjs`). **🐾 Cine locuiește aici?**: după ce
+  copilul păstrează o casă (2D: acoperiș/triunghi cu vârful în sus peste alte piese; 3D: ≥3 piese, pereți pe două rânduri),
+  alege un abțibild din 📒 Album (animale, păsări, gâze, rața/broasca/lebăda; nu iazul, barca, cuibul, peștele) și animalul stă
+  sub acoperiș / în fața casei, păstrat în construcție (`animal`), verificat pe server (doar din albumul copilului; PUT
+  `/copii/:id/mici/constructii/:cid/locatar`). Test: `test/mici-atelier.test.js`. Hotărâri ale mele: #25 din analiză
+  („Plimbarea prin Poieniță 3D”: lumea 3D în care copilul găsește animalele și deschide căsuța) rămâne separat, la P3; aici
+  e construcția în 3D. Butonul 🐾 apare doar dacă albumul are măcar un animal (nu oferim animale pe care nu le-a găsit).
 - [x] **J6 🌉 „Azi la grădiniță”** (v138, nepublicat; #10): părintele leagă copilul mic de grupa de la grădiniță (linkul
   paginii copilului + acordul bifat), ecranul copilului arată tema de azi a grupei, jocul zilei din „Ideea zilei” și 1–2 jocuri
   pe aceeași temă; pagina părinților de la grădiniță are invitația. Hotărâri ale mele, de confirmat cu Flavian: am refolosit

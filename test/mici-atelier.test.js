@@ -247,6 +247,94 @@ test('construcțiile se păstrează pe copil, doar în familia lui; cele mai noi
   }
 });
 
+test('🧊 construcția 3D și 🐾 casa: curățate, recunoscute; animalul stă sub acoperiș sau în fața casei', async () => {
+  const D = await A();
+  const casa3d = { v: 3, piese: [{ x: 0, y: 0, z: 0, l: 2, w: 4, c: 'rosu' }, { x: 4, y: 0, z: 0, l: 2, w: 4, c: 'rosu' }, { x: 0, y: 0, z: 1, l: 2, w: 4, c: 'galben' }] };
+  assert.deepEqual(D.curataConstructie(JSON.parse(JSON.stringify({ ...casa3d, rau: 1 }))), casa3d);
+  assert.deepEqual(D.curataConstructie({ ...casa3d, animal: 'iepurele' }).animal, 'iepurele');
+  assert.equal(D.curataConstructie({ ...casa3d, animal: '<script>' }).animal, undefined, 'un id ciudat nu trece');
+  for (const rau of [{ v: 3, piese: [] }, { v: 3, piese: [{ x: 0, y: 0, z: 0, l: 2, w: 2, c: 'auriu' }] },
+    { v: 3, piese: [{ x: 9, y: 0, z: 0, l: 2, w: 2, c: 'rosu' }] }, { v: 3, piese: [{ x: 0.5, y: 0, z: 0, l: 2, w: 2, c: 'rosu' }] },
+    { v: 3, piese: [{ x: 0, y: 0, z: 0, l: 2, w: 2, c: 'rosu' }, { x: 1, y: 1, z: 0, l: 2, w: 2, c: 'rosu' }] },
+    { v: 3, piese: Array.from({ length: D.MAX_PIESE_3D + 1 }, (_, i) => ({ x: 0, y: 0, z: i, l: 2, w: 2, c: 'rosu' })) }]) {
+    assert.equal(D.curataConstructie(rau), null, JSON.stringify(rau).slice(0, 90));
+  }
+  assert.ok(D.eCasa(casa3d));
+  assert.deepEqual(D.locCasa(casa3d), { x: 3, y: 4, z: 0 });
+  assert.ok(!D.eCasa({ v: 3, piese: casa3d.piese.map((p) => ({ ...p, z: 0, y: p.z * 5 })) }), 'fără pereți pe două rânduri nu e casă');
+  // 2D: casa din „Fă ca mine” e o casă; un turn de cuburi nu; acoperișul pe pământ nu
+  const casa = D.MODELE.find((m) => m.id === 'casa');
+  const l = D.lumeNoua(10);
+  for (const t of D.tinte(casa, 2)) D.piesaNoua(l, t.fel, { x: t.x, y: t.y, r: t.r });
+  const d = D.instantaneu(l);
+  assert.ok(D.eCasa(d), JSON.stringify(d));
+  assert.equal(D.locCasa(d).y, 0);
+  assert.ok(D.locCasa(d).x > 2 && D.locCasa(d).x < 4, 'animalul stă sub acoperiș');
+  assert.ok(!D.eCasa({ ...d, piese: d.piese.map((p) => ({ ...p, y: 0 })) }));
+  assert.ok(!D.eCasa({ ...d, piese: d.piese.filter((p) => p.f !== 'acoperis') }));
+  // cine poate locui: animalele, păsările și gâzele din album, nu iazul sau barca
+  const P = require('../server/date/poienita');
+  const pot = P.ELEMENTE.filter(D.poateLocui).map((e) => e.id);
+  for (const id of ['iepurele', 'ursul', 'rata', 'buburuza']) assert.ok(pot.includes(id), id);
+  for (const id of ['iaz', 'barca', 'cuibul', 'pestele', 'margareta']) assert.ok(!pot.includes(id), id);
+});
+
+test('🐾 animalul din album se mută în casa păstrată: doar o casă, doar un animal din albumul copilului', async () => {
+  const { createApp } = require('../server/index');
+  const Produse = require('../server/produse');
+  const { run } = require('../server/db');
+  const server = createApp().listen(0);
+  await new Promise((r) => server.once('listening', r));
+  const root = `http://localhost:${server.address().port}`;
+  let cookie = '';
+  const a = async (method, url, body) => {
+    const res = await fetch(root + '/api/familie' + url, { method, headers: { 'Content-Type': 'application/json', cookie, 'X-Forwarded-For': '10.8.0.' + Math.floor(Math.random() * 250) }, body: body && JSON.stringify(body) });
+    const set = res.headers.get('set-cookie');
+    if (set) cookie = set.split(';')[0];
+    const text = await res.text();
+    let json = null;
+    try { json = JSON.parse(text); } catch {}
+    return { status: res.status, body: json, text };
+  };
+  try {
+    Produse.seteaza('acasa_mici', true);
+    assert.equal((await a('POST', '/inscriere', { name: 'Ana', email: 'ana-casa@ex.ro', password: 'parola123', acord: true })).status, 201);
+    const mic = (await a('POST', '/copii', { first_name: 'Ilinca', gender: 'F', varsta: 5 })).body.copil;
+    const u = `/copii/${mic.id}/mici/constructii`;
+    const casa = { v: 3, piese: [{ x: 0, y: 0, z: 0, l: 2, w: 4, c: 'rosu' }, { x: 4, y: 0, z: 0, l: 2, w: 4, c: 'rosu' }, { x: 0, y: 0, z: 1, l: 2, w: 4, c: 'galben' }] };
+    const turn = { v: 3, piese: [{ x: 0, y: 0, z: 0, l: 2, w: 2, c: 'verde' }] };
+    let r = await a('GET', u);
+    assert.deepEqual(r.body.locatari, [], 'albumul e gol: niciun animal de mutat');
+    const idCasa = (await a('POST', u, { date: { ...casa, animal: 'iepurele' } })).body.id;
+    const idTurn = (await a('POST', u, { date: turn })).body.id;
+    r = await a('GET', u);
+    assert.equal(r.body.constructii.find((k) => k.id === idCasa).date.animal, undefined, 'un animal care nu e în album nu se mută');
+    assert.equal((await a('PUT', `${u}/${idCasa}/locatar`, { animal: 'iepurele' })).status, 400);
+    // iepurele și ursul apar în album (🌼 poienița); iazul nu poate locui într-o casă
+    for (const e of ['iepurele', 'ursul', 'iaz']) run('INSERT INTO mici_poienita (student_id, element, x, y, zi) VALUES (?, ?, 50, 70, ?)', mic.id, e, '2026-12-30');
+    r = await a('GET', u);
+    assert.deepEqual(r.body.locatari.map((x) => x.id).sort(), ['iepurele', 'ursul']);
+    assert.equal(r.body.locatari.find((x) => x.id === 'ursul').emoji, '🐻');
+    r = await a('PUT', `${u}/${idCasa}/locatar`, { animal: 'ursul' });
+    assert.equal(r.status, 200, r.text);
+    assert.equal(r.body.locatar.emoji, '🐻');
+    r = await a('GET', u);
+    const k = r.body.constructii.find((x) => x.id === idCasa);
+    assert.equal(k.date.animal, 'ursul');
+    assert.equal(k.locatar.emoji, '🐻', 'galeria arată cine locuiește în casă');
+    assert.equal((await a('PUT', `${u}/${idCasa}/locatar`, { animal: 'iaz' })).status, 400, 'iazul nu se mută în casă');
+    assert.equal((await a('PUT', `${u}/${idTurn}/locatar`, { animal: 'ursul' })).status, 400, 'un turn nu e casă');
+    assert.equal((await a('PUT', `${u}/999999/locatar`, { animal: 'ursul' })).status, 404);
+    // o casă nouă cu animalul din album îl păstrează; animalul iese din casă
+    const id2 = (await a('POST', u, { date: { ...casa, animal: 'iepurele' } })).body.id;
+    assert.equal((await a('GET', u)).body.constructii.find((x) => x.id === id2).locatar.id, 'iepurele');
+    assert.equal((await a('PUT', `${u}/${idCasa}/locatar`, { animal: null })).body.locatar, null);
+    assert.equal((await a('GET', u)).body.constructii.find((x) => x.id === idCasa).date.animal, undefined);
+  } finally {
+    server.close();
+  }
+});
+
 test('Kooli spune doar propoziții înregistrate; nimic de vânzare sau de strâns; diacritice cu virgulă', async () => {
   const D = await A();
   const { cale } = await import('../public/js/voce-inregistrata.mjs');
@@ -277,7 +365,7 @@ test('căsuța 🧱 Construim e în meniul celor mici, se încarcă separat, iar
   const a = manual.find((x) => x.id === 'familie-mici-atelier');
   assert.ok(a && /\?$/.test(a.titlu));
   const tot = [...a.pasi, ...a.note].join('\n');
-  for (const t of ['Construiesc liber', 'Fă ca mine', 'Construcțiile mele', 'Păstrez construcția', 'Șterg tot', 'Alt model']) {
+  for (const t of ['Construiesc liber', 'Fă ca mine', 'Construcțiile mele', 'Păstrez construcția', 'Șterg tot', 'Alt model', 'Construiesc în 3D', 'Cine locuiește aici?']) {
     assert.ok(tot.includes(t), `manualul: ${t}`);
     assert.ok(citeste('js/mici/atelier.js').includes(`'${t}'`), `atelierul: ${t}`);
   }
