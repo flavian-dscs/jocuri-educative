@@ -324,6 +324,7 @@ const JOCURI = [
     .filter(([sala]) => require('./muzeu').exponate(sala))
     .map(([sala, icon, nume]) => [`muzeu-${sala}`, 'muzeu', icon, nume, `ai pus în vitrină toate exponatele din sala „${require('./muzeu').SALI.find((x) => x.id === sala).nume}”`, (id) => n('SELECT COUNT(*) AS n FROM muzeu_exponate WHERE student_id = ? AND sala = ?', id, sala), require('./muzeu').exponate(sala).length]),
   ['recap-20', 'recapitulare', '🧠', '20 de recapitulări', 'ai făcut 20 de recapitulări', (id) => n('SELECT COUNT(*) AS n FROM recap_familie_zi WHERE student_id = ?', id), 20],
+  ...require('./cercetas').ABTIBILDURI, // 🏕️ Cercetaș: insignele temelor, prima, zece și weekendul (server/cercetas.js)
 ].map(([cheie, grup, icon, nume, descriere, cate, prag]) => ({ cheie, grup, icon, nume, descriere, cate, prag }));
 const JOC = new Map(JOCURI.map((x) => [x.cheie, x]));
 const out = (x) => ({ cheie: x.cheie, icon: x.icon, name: x.nume, descriere: x.descriere, prag: x.prag });
@@ -352,6 +353,7 @@ const RUTE = {
   meserii: ['meserii'], traseu: ['traseu'], 'trasee-mele': ['traseu', 'trasee-mele'], lume: ['lume'], animale: ['animale'],
   magazin: ['magazin'], desene: ['desene'], duel: ['duel'], 'duel-live': ['duel'], recapitulare: ['recapitulare'],
   'stiai-azi': ['stiai'], lectie: ['stiai'], muzeu: ['muzeu'], oras: ['oras'], sah: ['sah'], culori: ['culori'], cartile: ['cartile'], 'scoala-jocuri': ['scoala-jocuri'], ghicitori: ['ghicitori'], gradina: ['gradina'], sporturi: ['sporturi'],
+  cercetas: ['cercetas'],
 };
 const grupRuta = (cale) => RUTE[String(cale || '').split('/').filter(Boolean)[0]] || null;
 

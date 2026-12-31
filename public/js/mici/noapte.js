@@ -7,6 +7,7 @@
 import { h } from '../ui.js';
 import { SPUNE } from './date.mjs';
 import { spune, opreste } from './voce.js';
+import { tineApasat } from './tine-apasat.mjs';
 
 const FISIERE = ['c0-01', 'c0-02', 'c0-03', 'c0-04', 'c0-05'];
 const faraEmoji = (t) => String(t ?? '').replace(/\p{Extended_Pictographic}|\uFE0F|\u200D/gu, ' ').replace(/\s+/g, ' ').trim();
@@ -86,18 +87,4 @@ function reda(url) {
     a.onerror = () => ok(false);
     a.play().catch(() => ok(false));
   });
-}
-
-/** Ținut apăsat câteva secunde (lacătul părintelui, ieșirea din povestea de noapte). Inelul arată cât mai e. */
-export function tineApasat(el, ms, laFinal) {
-  let t = null;
-  const opreste = () => (clearTimeout(t), el.classList.remove('apasat'));
-  el.addEventListener('pointerdown', (e) => {
-    e.preventDefault();
-    el.style.setProperty('--m-tine', `${ms}ms`);
-    el.classList.add('apasat');
-    t = setTimeout(() => (opreste(), laFinal()), ms);
-  });
-  for (const ev of ['pointerup', 'pointerleave', 'pointercancel']) el.addEventListener(ev, opreste);
-  el.addEventListener('contextmenu', (e) => e.preventDefault());
 }

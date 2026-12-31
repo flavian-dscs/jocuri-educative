@@ -929,6 +929,9 @@ async function zonaParinte(mesajSus) {
   if (EU.copii.length) concursParinte(cardConcurs);
   const cardTelefon = card(h('h2', {}, '📲 Notificări pe telefon'), h('p', { class: 'f-mic se-incarca' }, 'Se încarcă…'));
   telefon(cardTelefon);
+  // 🏕️ „Cercetașul de weekend”: ideea de ieșire în natură a fiecărui copil (cercetas/parinte.mjs, încărcat la nevoie)
+  const cardCercetas = card(h('h2', {}, '🏕️ Cercetașul de weekend'), h('p', { class: 'f-mic se-incarca' }, 'Se încarcă…'));
+  if (EU.copii.length) import('./cercetas/parinte.mjs').then((m) => m.weekendParinte(cardCercetas, { copii: EU.copii, api })).catch(() => cardCercetas.remove());
 
   const cardCopii = card(h('h2', {}, `👧👦 Copiii (${EU.copii.length})`), EU.copii.length ? listaCopii : h('p', { class: 'f-sub' }, 'Primul pas: adăugați copilul care învață. 👇'), h('h2', { style: { marginTop: '16px' } }, '+ Copil nou'), copilMesaj, copilForm,
     h('p', { class: 'f-mic', style: { marginTop: '14px' } }, 'Copilul are deja cont la școală? ', h('button', { class: 'f-link', onclick: () => adaugaScoala.replaceChildren(...legaForm('nou')) }, 'Adaugă-l cu linkul de la învățător')), adaugaScoala,
@@ -947,6 +950,7 @@ async function zonaParinte(mesajSus) {
     EU.copii.length ? cardCopii : null,
     EU.copii.length ? cardPrieteni : null,
     EU.copii.length ? cardChat : null,
+    EU.copii.length ? cardCercetas : null,
     card(h('h2', {}, '🛡️ Cum îl protejăm pe copilul dumneavoastră'),
       h('p', { class: 'f-mic' }, 'Fără reclame, fără străini, cu timpul și ora de culcare alese de voi. Pe scurt și pe înțeles, tot ce face aplicația pentru siguranța copilului.'),
       h('a', { class: 'f-btn alb', href: '/siguranta', target: '_blank' }, 'Citește')),
@@ -3017,6 +3021,17 @@ async function experimenteFamilie(c) {
   } catch (e) {
     console.error(e);
     pagina(card(h('p', { class: 'f-centru' }, 'Experimentele nu s-au putut deschide. Verifică internetul și încearcă din nou.'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Înapoi'))));
+  }
+}
+
+// 🏕️ Cercetaș: siguranța în natură, pe vârste (cercetas/acasa.mjs, încărcat doar când copilul îl deschide)
+async function cercetasFamilie(c) {
+  try {
+    const { cercetasEcran } = await import('./cercetas/acasa.mjs');
+    await cercetasEcran(c, { pagina, card, h, api, acasa, cronometruJoc, gataPeAzi, confetti: confettiSimplu });
+  } catch (e) {
+    console.error(e);
+    pagina(card(h('p', { class: 'f-centru' }, 'Cercetașul nu s-a putut deschide. Verifică internetul și încearcă din nou.'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Înapoi'))));
   }
 }
 
@@ -5266,6 +5281,7 @@ function jocuriCard(c) {
     h('button', { class: 'f-joc codare', onclick: () => codareFamilie(c) }, h('span', { class: 'ic' }, '🧩'), h('b', {}, 'Codez cu Kooli'), h('small', {}, 'Programezi mașinuța și roboțelul cu blocuri')),
     h('button', { class: 'f-joc ghicitori', onclick: cuTimp(() => ghicitoriFamilie(c)) }, h('span', { class: 'ic' }, '🤔'), h('b', {}, 'Ghicitori'), h('small', {}, 'Ghicește, scrie, ia bănuți')),
     daca('gradina', h('button', { class: 'f-joc gradina', onclick: () => gradinaFamilie(c) }, h('span', { class: 'ic' }, '🌱'), h('b', {}, 'Grădina mea'), h('small', {}, 'Udă cu răspunsuri, culege'))),
+    h('button', { class: 'f-joc cercetas', style: { background: 'linear-gradient(135deg, #5d9e4e, #f0a36b)' }, onclick: cuTimp(() => cercetasFamilie(c)) }, h('span', { class: 'ic' }, '🏕️'), h('b', {}, 'Cercetaș'), h('small', {}, 'Cum să fii în siguranță în natură')),
     daca('sporturi', h('button', { class: 'f-joc sporturi', onclick: () => sporturiFamilie(c) }, h('span', { class: 'ic' }, '🏅'), h('b', {}, 'Ești arbitru!'), h('small', {}, 'Regulile sporturilor'))),
     daca('meserii', h('button', { class: 'f-joc meserii', onclick: () => meseriiEcran(c) }, h('span', { class: 'ic' }, '👷'), h('b', {}, 'De-a meseriile'), h('small', {}, 'Doctor, pompier, pilot…'))),
     daca('traseu', h('button', { class: 'f-joc traseu', onclick: () => traseuEcran(c) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Traseul cu obstacole'), h('small', {}, 'Sari peste lavă!'))),

@@ -96,6 +96,7 @@ aplicația.”
    - 🌸 Pachetele de sezon în jocuri, provocare și teme (`clasa-pachete-sezon`, v139)
    - 🤔 Ghicitori pe tablă: nivelul clasei sau oricare din cele 8 (3 ani → clasa a IV-a), o ghicitoare mare, 💡 indiciul,
      „👀 Arată răspunsul” cu desenul, ecran mare; fără date despre elevi, fără asistent (`clasa-ghicitori`, după v148)
+   - 🏕️ Cercetaș pe tablă: siguranța în natură pe teme (fișe cu desene, clip scurt cu Kooli, întrebări cu toată clasa, ideea de weekend pentru familii; nu se salvează nimic despre elevi) (`clasa-cercetas`, după v148)
    - Tema pentru acasă și legătura cu părinții
    - Testele de unitate, calificativele, diplomele
    - Pregătirea pentru Evaluarea Națională (II și IV): testele de antrenament, punctajele pe itemi, raportul
@@ -163,6 +164,7 @@ aplicația.”
    - 🤔 Ghicitori (444, de la 3 ani la clasa a IV-a): acasă 6–10 ani cu „Alege” sau „Scrie” pe tastatura mare, indiciu, răspunsul
      după 2 încercări, progresul pe nivel, bănuții verificați pe server (cel mult 10 pe zi), 6 abțibilduri (`familie-ghicitori`);
      la cei mici, în 🎪 Joacă: ghicitoarea în bula lui Kooli și desenul de atins (`familie-mici-ghicitori`) (după v148)
+   - 🏕️ Cercetaș (6–10 ani și căsuța 🏕️ de la /mici): fișe cu desene, clipuri scurte, mini-test, insigna temei (bănuți doar la școlari, o dată pe temă, cel mult 4 pe zi), „🌲 Cercetașul de weekend” și „✓ Am făcut-o” în zona părintelui (`familie-cercetas`, după v148)
 8. **Invită un coleg** și perioada gratuită a școlii
 9. **Contul meu**: date, parolă, notificări
    - 🌐 Cum schimb limba aplicației (`scoala-limba`, `familie-limba`, `gradinita-limba`, `after-school-limba`): maghiara e tradusă aproape toată, după glosarul din `docs/limbi.md`; nota din articol: o citește un vorbitor nativ înainte să o folosească școlile; la școală, textul documentelor oficiale (adeverințe, articole bugetare) rămâne în română
