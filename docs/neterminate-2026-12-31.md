@@ -134,7 +134,7 @@ Creditele de voce: s-au folosit ~5.979.600 din 6.000.945, deci rămân ~21.000, 
 - **Până pe 10 ianuarie.** robots.txt, harta site-ului, titlul paginii pentru acasă, codurile de urmărire la cont, întrebarea „De unde ați aflat de noi?”, 10 clipuri de 30 de secunde. Așteaptă: OK-ul lui Flavian. (r. 1194)
 - **Pe 11 ianuarie (Flavian).** Paginile de Facebook, Instagram, TikTok, Google Search Console, Meta Business, bugetul de reclame. Așteaptă: Flavian. (r. 1196)
 - **Mai târziu.** Pagini publice pe clase și lecții pentru Google. Adresa principală de marcă. Imaginea de distribuire 1200 × 630. (r. 1197)
-- **5 reclame regizate (Nano Banana).** Pentru părinții de la grădiniță, părinții de școlari, educatoare și directori, after-school și școală. Așteaptă: nimic. (r. 85)
+- **5 reclame regizate (Nano Banana).** ✅ Erau deja scrise pe 30.12: `docs/reclame/01…05` și promptul pentru fiecare în `docs/reclame/nano-banana/`. Doar bifa lipsea. (r. 85)
 - **Propunerile din analiza pieței v139.** Dosarul de achiziție pentru școli și primării, abonamentul din prima de carieră, registrul incidentelor și medicamentelor, pachetul „Școala după școală”, profilul de sprijin al elevului, caietul de vacanță, panoul primăriei. Așteaptă: alegerea lui Flavian. (r. 144)
 - **„Miniclass”.** Flavian a primit contextul. Așteaptă: răspunsul lui. (r. 153)
 

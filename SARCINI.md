@@ -82,7 +82,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [ ] Hotărât de Flavian (30.12): „așa facem”: serialul „Kooli și prietenii din Orașul Isteț” cu playerul nostru, 🎭 Teatrul lui
   Kooli (păpuși în straturi, 7 forme ale gurii, doar vorbitorul mișcă gura). În lucru (ramura `teatru`): playerul + cele 2
   episoade, cu subtitrări și buzele după text până vin vocile; ascuns pe live după comutatorul `DESENE`.
-- [ ] 5 reclame regizate pentru Nano Banana (părinți grădiniță, părinți școlari, educatoare și directori de grădiniță,
+- [x] ✅ Scrise pe 30.12 (`docs/reclame/01…05` + `docs/reclame/nano-banana/`), bifate pe 31.12. 5 reclame regizate pentru Nano Banana (părinți grădiniță, părinți școlari, educatoare și directori de grădiniță,
   after-school, școală), după `docs/reclame/00-biblia-regizorului.md`: doar Kooli vorbește în cadru, 16:9 cu zona 9:16, totul
   animat 3D; la final siglele, „Fără reclame, fără străini”, „45 de zile gratuit” doar la școli.
 
