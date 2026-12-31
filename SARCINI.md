@@ -2114,6 +2114,8 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
     4. Replicile aplicației, tutorialele, șahul (Poni), clipurile, benzile, cu cuvinte riscante sau „?”/„!”: 1.258 (~25.000 credite).
     5. Cu ce rămâne (~120.000): întrebările de la CP cu cuvinte riscante (din 26.598 propoziții cu „?”/„!” sau cuvinte riscante).
     Restul (muzeu, clasele I–IV, rezerva: ~2,3 milioane de credite pentru tot ce are „?”, „!” sau cuvinte riscante) după 30.01.
+  - De refăcut la aplicarea lui Geo: în lista de reînregistrare (`p2-geo-lipsa.json`), „Carol I” a ajuns „Carol i”
+    (Moscheea din Constanța, povestea adevărată din `credinte.js`: 3 propoziții + întrebarea). Le refacem cu textul „Carol Întâi”.
   - **Ce lipsește ca să fie vocea în română în toată aplicația (numărat 31.12, propoziții unice):** 402.844 de propoziții,
     12.541.516 caractere în textele citite + 24.426 de replici din lecții (1.358.411 caractere) = **~13,9 milioane de caractere ≈
     7 milioane de credite** (+~15% reluări la tăiere ≈ 8 milioane). Pe priorități:
