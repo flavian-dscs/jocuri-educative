@@ -298,6 +298,24 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v149 (publicată pe 01.01.2027): 7 jocuri noi, Ghicitori, Cercetaș, Citesc cu voce tare, maghiara, emailuri, tabăra
+
+- 🎓 **Școala jocurilor** (acasă): 🧩 Integrame pe clase și materii (50 de niveluri pe clasă și materie, cu poze la grădiniță) și șase
+  jocuri de masă în doi: Moara, Mancala, Pătrățelele, Damele, Cinci la rând, Perechi (lecții, Kooli pe 3 niveluri, joc cu familia).
+- 🤔 **Ghicitori** (444, de la 3 ani la clasa a IV-a): acasă cu „Alege” sau „Scrie”, la cei mici în 🎪 Joacă, pe tablă la școală.
+- 🏕️ **Cercetaș** (38 de teme, 114 fișe, 16 clipuri): siguranța în natură pe vârste, mini-test, insigne, „🌲 Cercetașul de weekend”;
+  acasă, la /mici și pe tablă. Lucrurile periculoase apar doar ca „treaba adultului”.
+- 📖 **Citesc cu voce tare** (pilot, 6–10 ani, pornit de părinte, fără înregistrare), 🎒 **Gata pentru clasa pregătitoare**
+  (8 săptămâni), 72 de povești noi pentru 5 și 6 ani, 🧊 Atelierul 3D și 🐾 „Cine locuiește aici?” la cei mici.
+- 🏫 **Grădinița și after-school**: ajutorul din portal (căutare, Ce e nou, Kooli, fără internet), trusa de pornire și afișul QR,
+  harta anului pe A3, ora obișnuită și „⏰ Nu au ajuns încă”, ✉️ notificările pe email, ☀️ tabăra și programul de vacanță,
+  codul temei și QR-ul pentru codul de predare; memoria „Imagine + umbră” și „Mamă + pui”, „Ordonează cu 5”.
+- 🌐 **Interfața în maghiară** (91,6% din texte; glosarul în `docs/limbi.md`): documentele oficiale, lecțiile, poveștile, ghicitorile
+  și fișele Cercetașului rămân în română.
+- 🛠️ **Reparații din testare**: la școală butoane de cel puțin 44 px, Expediția pe telefon și pe ora României, „Cum fac?” pe rol,
+  pachetele de sezon în Harta greșelilor, „Adevărat sau nu?”; acasă nivelul potrivit peste tot, formatele noi online, ferestre
+  ale aplicației, amestecul săptămânii exact, propoziții din cărți la „Ordonează”; poveștile adevărate fără persoane în scenele religioase.
+
 ### v148 (publicată pe 31.12.2026): Codez cu Kooli, Sudoku, povești ilustrate ca o carte, voci corectate
 
 - 🧩 **Codez cu Kooli** (acasă, 6–10 ani; la cei mici, căsuța „🚗 Codăm”, de la 5 ani): codare prin blocuri, de la grădiniță la
