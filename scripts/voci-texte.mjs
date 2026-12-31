@@ -7,6 +7,9 @@
 //   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json> [--litere]
 //       [--tinta <dosar>]: fișierele se pun în alt dosar (vocile care stau doar pe Cloudflare R2, nu în aplicație)
 //       (--litere: și propozițiile deja înregistrate cu o literă singură, de refăcut cu litera spusă românește)
+//       [--refa <chei.json>]: înlocuiește înregistrările vechi ale acestor chei cu cele noi (corectura vocilor, 31.12.2026)
+// Limba: fiecare propoziție românească se trimite cu limba fixată („ro”, language_code): fără ea, modelul citea englezește
+// cuvinte ca „face”, „deal”, „care” (Flavian, 31.12.2026).
 //       → pune în public/ fișierele gata generate (din <dosar-cache>/<cheie>.mp3, făcute prin MCP-ul ElevenLabs)
 //         și scrie în lipsa.json ce mai trebuie generat (de grupat în loturi cu `voci-lectie.mjs loturi`)
 //
@@ -426,17 +429,17 @@ function job(p) {
     const curat = K.semne(p.text.normalize('NFC')).replace(/[^\p{L}\p{N}\s.,;:!?'’()%-]/gu, ' ').replace(/\s+/g, ' ').trim();
     const { text, numar } = K.deRostit(curat);
     const setari = v.setari || VOCI.setari;
-    return { voce: v.id, model: v.model || VOCI.model, text: text.replace(/\bKooli\b/g, 'Kuli'), setari: numar ? { ...setari, ...SETARI_NUMAR } : setari };
+    return { voce: v.id, model: v.model || VOCI.model, text: text.replace(/\bKooli\b/g, 'Kuli'), setari: numar ? { ...setari, ...SETARI_NUMAR } : setari, limba: 'ro' };
   }
   if (p.voce && p.voce !== VOCE) {
     const curat = K.semne(p.text.normalize('NFC')).replace(/[^\p{L}\p{N}\s.,;:!?'’()%-]/gu, ' ').replace(/\s+/g, ' ').trim();
-    return { voce: VOCI_MASCOTE[p.voce], model: 'eleven_multilingual_v2', text: K.deRostit(curat).text.replace(/\bKooli\b/g, 'Kuli'), setari: SETARI_PERSONAJ };
+    return { voce: VOCI_MASCOTE[p.voce], model: 'eleven_multilingual_v2', text: K.deRostit(curat).text.replace(/\bKooli\b/g, 'Kuli'), setari: SETARI_PERSONAJ, limba: 'ro' };
   }
   const voce = VOCI[VOCE].id;
   if (p.limba !== 'ro') return { voce, model: MODEL_STRAIN, text: p.text, setari: VOCI.setari, limba: p.limba };
   const curat = K.semne(p.text.normalize('NFC')).replace(/[^\p{L}\p{N}\s.,;:!?'’()%-]/gu, ' ').replace(/\s+/g, ' ').trim();
   const { text, numar } = K.deRostit(curat);
-  return { voce, model: VOCI.model, text: text.replace(/\bKooli\b/g, 'Kuli'), setari: numar ? { ...VOCI.setari, ...SETARI_NUMAR } : VOCI.setari };
+  return { voce, model: VOCI.model, text: text.replace(/\bKooli\b/g, 'Kuli'), setari: numar ? { ...VOCI.setari, ...SETARI_NUMAR } : VOCI.setari, limba: 'ro' };
 }
 const cheieMcp = (o) => createHash('sha1').update(JSON.stringify(o)).digest('hex').slice(0, 16); // ca în voci-lectie.mjs
 const exista = (f) => access(f).then(() => true, () => false);
@@ -480,6 +483,8 @@ if (comanda === 'colecteaza') {
   const lipsa = new Map();
   let puse = 0;
   let gata = 0;
+  // --refa <chei.json>: propozițiile (cheile fișierelor) de reînregistrat cu limba fixată pe română (corectura din 31.12)
+  const refa = a.refa ? new Set(JSON.parse(await readFile(a.refa, 'utf8'))) : null;
   for (const f of pozitionale)
     for (const p of JSON.parse(await readFile(f, 'utf8'))) {
       const j = job(p);
@@ -491,6 +496,13 @@ if (comanda === 'colecteaza') {
       // literele rostite românește („bâ”, „pâ”): fișierul vechi, făcut cu litera citită de voce, se înlocuiește
       // când există vocea nouă; cu --litere, cele încă nerefăcute intră în lista de generat
       const cuLitere = p.limba === 'ro' && litereRo(p.text) !== p.text;
+      if (await exista(tinta) && refa && refa.has(k)) {
+        if (await exista(sursa)) {
+          await pune(sursa, tinta);
+          puse++;
+        } else lipsa.set(c, { cheie: c, ...j });
+        continue;
+      }
       if (await exista(tinta)) {
         if (cuLitere && !refacute.has(k)) {
           if (await exista(sursa)) {
