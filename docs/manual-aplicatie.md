@@ -831,6 +831,11 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
     dimineață, seara pentru părinte; vineri recapitularea, weekend o joacă fără ecran), 📖 40 de povești noi (20 pentru 3 ani,
     20 pentru 4 ani), 🧼 6 rutine cu cântec, 😊 7 emoții, 🚦 7 reguli de siguranță. Le citește părintele; ecranul copilului nu
     le folosește până nu au vocea lui Kooli. Articol nou: `familie-mici-impreuna` (manualul de acasă).
+  - **Desene în loc de emoji (31.12):** în „📚 Împreună”, răspunsurile, listele, pașii și titlurile au pictograme desenate
+    (`public/js/ilustratii/pictograma.mjs`: piesele ilustrațiilor + fețe, corp, gesturi, semne, culori, cifre); povestea
+    deschisă are scene desenate între paragrafe, iar cartonașele „🧩 Ce s-a întâmplat întâi?” sunt desenate (scenă + propoziție,
+    „👁 Arată ordinea” le numerotează). La grădiniță, „🎲 Jocul grupei” și cartonașele din „📖 Poveștile săptămânii” au aceleași
+    desene. Articole: `familie-mici-impreuna`, jocul grupei (manualul grădiniței).
 - **📈 Statistici de utilizare în panoul platformei** (cerut de Flavian pe 27.12): pagina nouă „📈 Statistici de utilizare” din
   meniul Platformă (doar echipa). Pentru fiecare produs (școala, aplicația de acasă, Acasă 3–6 ani, portalul grădiniței):
   câte conturi diferite l-au folosit, graficul pe zile și secțiunile cele mai deschise, cu persoanele unice (aceeași persoană în

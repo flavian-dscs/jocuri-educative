@@ -200,6 +200,8 @@ export default [
       'Le citiți dumneavoastră: la vârsta aceasta, ecranul e mai bun împreună cu un adult. În curând le va spune și Kooli, cu vocea lui, pe ecranul copilului.',
       'La 3 ani, ideea zilei apare în varianta scurtă. Se deschide singură săptămâna din calendar (aceeași temă ca pe Fișa de frigider); o săptămână aleasă de dumneavoastră se ține minte pe acest dispozitiv până la sfârșitul săptămânii.',
       'La greșeală nu apare niciun X: doar „Mai încearcă!”, apoi un indiciu, apoi răspunsul.',
+      'Imaginile sunt desene, nu emoji: răspunsurile de atins, listele și pașii au desene mici, iar povestea deschisă are scene desenate între paragrafe, ca într-o carte. Arătați-i copilului desenul când citiți.',
+      'La „🧩 Ce s-a întâmplat întâi?” cartonașele sunt desenate: fiecare are scena lui și propoziția. Copilul spune ordinea, iar **👁 Arată ordinea** le pune la rând, numerotate.',
     ],
   },
   {

@@ -24,7 +24,10 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   decoruri `decoruri-adevarate.mjs`: deal, râu, deltă, deșert, atelier, cetate; `adevarate/scene.js` rămâne doar rezervă) și
   ale celor mici (`mici/carti.js`, `mici/noapte.js`). Clădirile de cult se desenează ca arhitectură, ostașii fără arme ridicate.
 - Testul `test/ilustratii.test.js` (cu `ILUSTRATII_RAPORT=1`) arată emoji-urile încă fără desen; rămân doar semne rare.
-- Mai rămâne: imaginile din „Citim împreună” (`mici/impreuna.js`) și cartonașele, care sunt pentru părinte și au emoji mici.
+- ✅ Flavian (31.12): „Refă toate desenele inclusiv Citim împreună cât și Cartonașele” → pictograme desenate
+  (`ilustratii/pictograma.mjs` + `pictograme-corp.mjs`, `pictograme-semne.mjs`, piese noi `obiecte-3.mjs`, `locuri-2.mjs`) în
+  „Citim împreună” (răspunsuri, liste, pași, titluri), scene desenate între paragrafele poveștilor și cartonașe desenate
+  (scenă + propoziție); la grădiniță, „🎲 Jocul grupei” și cartonașele din „📖 Poveștile săptămânii”.
 
 ## 🌐 Limbi, jocuri, reclame (Flavian, 30.12.2026)
 - [ ] **🧪 Experimentele lui Labo** (cerut de Flavian, 30.12): secțiune nouă în toate produsele (acasă 3–6 și 6–10,

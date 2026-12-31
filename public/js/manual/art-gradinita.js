@@ -415,6 +415,7 @@ export default [
       'Alegeți cine joacă: **👫 Toată grupa** (strângeți stele împreună) sau cele două echipe, 🐻 Ursuleții și 🐰 Iepurașii, care răspund pe rând. Alegeți grupa (mică, mijlocie sau mare) și cât jucăm: **Scurt (8)** pentru o pauză de 10 minute sau „Lung” pentru toate jocurile zilei. Apăsați **▶ Începem**, apoi **⛶ Tot ecranul**.',
       'Citiți întrebarea cu voce tare. Copiii răspund atingând imaginea mare de jos, arătând 👍 sau 👎 la „adevărat sau nu” ori numărând cu voce tare imaginile. Dacă un copil a răspuns bine din bancă, ridicând mâna, apăsați **✓ Au răspuns bine**.',
       'La **🧩 Ordonează povestea**, copiii ating cartonașele în ordinea în care se întâmplă (sau le trag cu degetul în căsuțele 1, 2, 3); la final spuneți povestea împreună, de la 1.',
+      'Imaginile de pe proiector sunt desene (nu emoji): răspunsurile, cartonașele, coșurile, șirurile și cărțile de memorie. Și la „📖 Poveștile săptămânii”, cartonașele din programul săptămânii au desenul lor.',
       'La **🧺 Sortează**, copilul atinge o imagine, apoi coșul ei (sau o trage în coș). La **🔁 Continuă modelul**, grupa spune șirul cu voce tare și alege ce urmează.',
       'La o greșeală apare un indiciu, iar copiii mai încearcă. **👁 Arată răspunsul** arată varianta bună fără stea. Treceți mai departe cu **Următoarea →**.',
       'Ultimul joc e o pauză de mișcare pentru toată grupa; la final, toți primesc aplauze, iar **🔁 Încă o dată** reia jocul cu imaginile așezate altfel.',
