@@ -587,6 +587,13 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   căsuța mare, primul Sudoku completat împreună), „💡 Ajutor” (Kooli spune ce numere sunt pe linie, pe coloană și în căsuța
   mare; la grilele mici, singur), greșelile arătate blând, fără ceas, Sudoku-ul început păstrat, insigna 🎓/🥈/🥇 și
   abțibildurile lui. Urmează Moara, Mancala, Pătrățelele, Damele, cuvintele încrucișate (articolul `familie-scoala-jocuri`).
+- **🧩 Codez cu Kooli** (acasă, 6–10 ani; la cei mici, căsuța „🚗 Codăm”, de la 5 ani): codare prin blocuri, de la grădiniță
+  la clasa a IV-a, câte 6 capitole și cel puțin 50 de exerciții pe clasă (312). Copilul pune blocuri și vede ce se întâmplă:
+  mașinuța merge la garaj, roboțelul dansează, creionul desenează. Lecție la fiecare capitol (Kooli arată blocul nou pe
+  hartă), săgeți-imagine la grădiniță, „Înainte/Rotește-te” și „Repetă” din clasa I, „Repetă până la țintă” în a II-a,
+  „Dacă/Dacă … altfel” în a III-a, „⭐ Blocul meu” (funcție) în a IV-a; greșeli de reparat, un program pe două hărți, 1–3
+  stele (cel mai scurt program), „💡 Ajutor” bloc cu bloc, „⏹ Oprește”, 🎨 Atelierul liber. Serverul verifică programul;
+  un bănuț pe exercițiu nou, cel mult 10 pe zi (articolul `familie-codare`).
 - **🌈 Patru culori** în „🃏 Cărțile lui Kooli”: joc de cărți cu culori și numere (pachetul „Pentru cei mici”, 0–5, și
   „Pentru școlari”, cu Stai o tură, Schimbă sensul, Ia două, Schimbă culoarea, Ia patru), cu „📣 Ultima carte!” și
   număratul punctelor la final (articolul `familie-cartile`).

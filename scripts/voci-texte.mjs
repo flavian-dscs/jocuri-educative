@@ -310,6 +310,13 @@ async function colecteazaSudoku(C) {
   for (const t of texteDeInregistrat()) C.spune(t, 'sudoku');
 }
 
+/** 🧩 Codez cu Kooli (public/js/codare/texte.mjs + lecțiile din niveluri.mjs): tot ce spune Kooli în jocul de codare. */
+async function colecteazaCodare(C) {
+  const { toateTextele } = await import('../public/js/codare/texte.mjs');
+  const { CLASE_CODARE, EXERCITII } = await import('../public/js/codare/niveluri.mjs');
+  for (const t of toateTextele(CLASE_CODARE, EXERCITII)) C.spune(t, 'codare');
+}
+
 function colecteazaStiai(C) {
   for (const x of Object.values(catalog().stiai)) for (const [, text] of x.fapte || []) C.spune(`Știai că? ${text}`, 'stiai');
 }
@@ -467,6 +474,7 @@ if (comanda === 'colecteaza') {
   else if (sectiune === 'clipuri') await colecteazaClipuri(C);
   else if (sectiune === 'tutoriale') await colecteazaTutoriale(C);
   else if (sectiune === 'sudoku') await colecteazaSudoku(C);
+  else if (sectiune === 'codare') await colecteazaCodare(C);
   else if (sectiune === 'benzi') await colecteazaBenzi(C, { volume: a.volume ? String(a.volume).split(',').map(Number) : null });
   else if (sectiune === 'banci') colecteazaBanci(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null, niveluri: a.niveluri ? String(a.niveluri).split(',') : undefined });
   else if (sectiune === 'rezerva') colecteazaRezerva(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null });

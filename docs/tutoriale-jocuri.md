@@ -62,6 +62,7 @@ Cerut de Flavian: fiecare joc are un tutorial; mai ales acasă, copilul află **
 | `culori` | 💦 Bătălia Culorilor | Acasă → 💦 Bătălia Culorilor (culori.js, culori-joc.js) | Sfatul cu comenzile în rundă. | 🎯📖🧠🕹️ + 2 pași |
 | `cartile` | 🃏 Cărțile lui Kooli | Acasă → 🃏 Cărțile lui Kooli (cartile.js) | Regulile fiecărui joc explicate pas cu pas la prima partidă (rămân). | 🎯📖🧠🕹️ + 2 pași |
 | `scoala-jocuri` | 🎓 Școala jocurilor | Acasă → 🎓 Școala jocurilor (scoala-jocuri.js, domino, sudoku) | „📜 Cum se joacă?”: lecțiile de domino și de Sudoku, câte 11 pași (rămân). | 🎯📖🧠🕹️ + 2 pași |
+| `codare` | 🧩 Codez cu Kooli | Acasă → 🧩 Codez cu Kooli (codare/ecran.mjs) | Fiecare capitol are lecția lui (Kooli arată blocul nou pe hartă, programul rulează singur); 💡 Ajutor arată programul bloc cu bloc. | 🎯📖🧠🕹️ + 3 pași |
 | `gradina` | 🌱 Grădina mea | Acasă → 🌱 Grădina mea (gradina.js) | Textele ecranului. | 🎯📖🧠🕹️ + 3 pași |
 | `sporturi` | 🏅 Ești arbitru! | Acasă → 🏅 Ești arbitru! (sporturi.js) | Cartonașele cu reguli (rămân). | 🎯📖🧠🕹️ |
 | `meserii` | 👷 De-a meseriile | Acasă → 👷 De-a meseriile (familie.js `meseriiEcran`) | Replica lui Kooli „Ce vrei să fii azi?”. | 🎯📖🧠🕹️ |
@@ -90,6 +91,7 @@ Pe lângă acestea, în meniul copilului mai sunt ecrane care nu sunt jocuri (�
 | `mici-joaca` | 🎪 Joacă | /mici → căsuța ei (mici/app.js) și ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
 | `mici-atelier` | 🧱 Construim | /mici → căsuța ei (mici/app.js) și ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
 | `mici-experimente` | 🧪 Experimente | /mici → căsuța ei (mici/app.js) | Labo arată experimentul pe ecran; fișa pentru acasă, cu un adult. | 🎯📖🧠🕹️ |
+| `mici-codare` | 🚗 Codăm | /mici → căsuța ei, de la 5 ani (mici/app.js → codare/ecran.mjs, doar grădinița) | Blocuri doar cu imagini (săgeți, dans); lecția arată singură drumul. | 🎯📖🧠🕹️ |
 | `mici-joaca-puzzle` | 🧩 Puzzle-ul care sună | /mici → 🎪 Joacă (mici/joaca.js), și pe ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
 | `mici-joaca-umbra` | 🌑 Umbra cui e? | /mici → 🎪 Joacă (mici/joaca.js), și pe ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
 | `mici-joaca-perechi` | 🃏 Perechi cu sunet | /mici → 🎪 Joacă (mici/joaca.js), și pe ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
@@ -194,6 +196,10 @@ fiecare pas arătat pe ecran (Flavian, 31.12.2026: copiii care nu știu să cite
   - pas: Alege un joc. Prima dată îți arată regulile.
   - pas: La fiecare rundă spui cine câștigă sau câte cărți iei.
 - `scoala-jocuri`: Kooli știe jocurile pe care le joacă bunicii și vrea să te învețe și pe tine. Înveți domino și Sudoku, apoi joci cu Kooli și iei insigna fiecărui joc. La domino potrivești piesele, iar la Sudoku pui numerele care lipsesc. Numeri, potrivești și gândești pas cu pas.
+- `codare`: Mașinuța, roboțelul și creionul lui Kooli fac doar ce le spui tu, cu blocuri. Pui blocurile în ordine, ca mașinuța să ajungă la garaj și roboțelul să danseze. Atingi un bloc ca să intre în program, apoi apeși Pornește și vezi ce se întâmplă. Înveți să programezi pas cu pas: ordinea comenzilor, repetarea, condițiile și blocurile tale.
+  - pas: Fiecare capitol începe cu o lecție scurtă: Kooli îți arată blocul nou.
+  - pas: Atinge blocurile ca să faci programul. Linia galbenă arată unde intră următorul.
+  - pas: Apasă Pornește. Dacă nu merge, schimbă un bloc și încearcă iar.
   - pas: Începi cu „Cum se joacă?”: lecțiile pas cu pas.
   - pas: Apoi joci cu Kooli, nivel cu nivel.
 - `gradina`: Frunzi are semințe noi și te roagă să ai grijă de ele. Crește plantele lunii până le culegi. Alegi un strat și uzi cu răspunsuri bune. Apoi culegi ce a crescut. Înveți cum cresc plantele și exersezi lecțiile clasei tale.
@@ -219,6 +225,7 @@ fiecare pas arătat pe ecran (Flavian, 31.12.2026: copiii care nu știu să cite
 - `mici-joaca`: Kooli are șapte jocuri pentru tine. Alege un joc. Atingi o poză mare.
 - `mici-atelier`: Iepurașul visează o căsuță. Construiește cu piese mari. Tragi piesa cu degetul.
 - `mici-experimente`: Labo are un experiment pentru tine. Ghicește ce se va întâmpla. Tragi lucrurile în pahar.
+- `mici-codare`: Mașinuța vrea să ajungă acasă. Arată-i drumul cu săgeți. Atingi săgețile și pornești.
 - `mici-joaca-puzzle`: Poza s-a rupt în bucăți. Pune bucățile la loc. Tragi bucata la locul ei.
 - `mici-joaca-umbra`: O umbră s-a pierdut. Găsește a cui e umbra. Atingi poza.
 - `mici-joaca-perechi`: Pozele s-au ascuns sub cartonașe. Găsește perechile. Atingi două cartonașe.
@@ -321,6 +328,10 @@ fiecare pas arătat pe ecran (Flavian, 31.12.2026: copiii care nu știu să cite
   - pas: Alege un joc. Prima dată îți arată regulile.
   - pas: La fiecare rundă spui cine câștigă sau câte cărți iei.
 - `scoala-jocuri`: Kooli știe jocurile pe care le joacă bunicii și vrea să te învețe și pe tine. Înveți domino și Sudoku, apoi joci cu Kooli și iei insigna fiecărui joc. La domino potrivești piesele, iar la Sudoku pui numerele care lipsesc. Numeri, potrivești și gândești pas cu pas.
+- `codare`: Mașinuța, roboțelul și creionul lui Kooli fac doar ce le spui tu, cu blocuri. Pui blocurile în ordine, ca mașinuța să ajungă la garaj și roboțelul să danseze. Atingi un bloc ca să intre în program, apoi apeși Pornește și vezi ce se întâmplă. Înveți să programezi pas cu pas: ordinea comenzilor, repetarea, condițiile și blocurile tale.
+  - pas: Fiecare capitol începe cu o lecție scurtă: Kooli îți arată blocul nou.
+  - pas: Atinge blocurile ca să faci programul. Linia galbenă arată unde intră următorul.
+  - pas: Apasă Pornește. Dacă nu merge, schimbă un bloc și încearcă iar.
   - pas: Începi cu „Cum se joacă?”: lecțiile pas cu pas.
   - pas: Apoi joci cu Kooli, nivel cu nivel.
 - `gradina`: Frunzi are semințe noi și te roagă să ai grijă de ele. Crește plantele lunii până le culegi. Alegi un strat și uzi cu răspunsuri bune. Apoi culegi ce a crescut. Înveți cum cresc plantele și exersezi lecțiile clasei tale.
@@ -346,6 +357,7 @@ fiecare pas arătat pe ecran (Flavian, 31.12.2026: copiii care nu știu să cite
 - `mici-joaca`: Kooli are șapte jocuri pentru tine. Alege un joc. Atingi o poză mare.
 - `mici-atelier`: Iepurașul visează o căsuță. Construiește cu piese mari. Tragi piesa cu degetul.
 - `mici-experimente`: Labo are un experiment pentru tine. Ghicește ce se va întâmpla. Tragi lucrurile în pahar.
+- `mici-codare`: Mașinuța vrea să ajungă acasă. Arată-i drumul cu săgeți. Atingi săgețile și pornești.
 - `mici-joaca-puzzle`: Poza s-a rupt în bucăți. Pune bucățile la loc. Tragi bucata la locul ei.
 - `mici-joaca-umbra`: O umbră s-a pierdut. Găsește a cui e umbra. Atingi poza.
 - `mici-joaca-perechi`: Pozele s-au ascuns sub cartonașe. Găsește perechile. Atingi două cartonașe.

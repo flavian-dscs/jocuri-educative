@@ -14,6 +14,11 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
+## 🧩 Codez cu Kooli: codare prin blocuri (Flavian, 31.12.2026: „să învățăm copiii… codare prin blocuri… mașina să meargă la stânga, la dreapta, roboțelul să ridice mâna… de la grădiniță… până la clasa 4… cel puțin 50 de exerciții pe fiecare clasă”)
+- ✅ Gata (nepublicat): `public/js/codare/` (motor, niveluri, texte, desen, ecran), `server/codare.js`, acasă „🧩 Codez cu Kooli”, la cei mici „🚗 Codăm” (de la 5 ani, doar grădinița), 312 exerciții (52 × 6 clase), lecție la fiecare capitol, Atelier liber, manual `familie-codare`, `test/codare.test.js`.
+- Decizii: începem de la grădiniță (5–6 ani), cu blocuri doar imagini (cercetările ScratchJr: 5–7 ani, folosit de la grădiniță la clasa a II-a); în România nu există programă oficială pentru CP (Bebras e deschis CP–IV; robotica e modul opțional la Educație Digitală, clasa a IV-a). Codarea nu intră în „🎈 Joacă liberă” (e învățare). Bănuți: 1 pe exercițiu nou, cel mult 10 pe zi. Capitolul următor se deschide la 60% din cel de dinainte.
+- De făcut: vocea lui Kooli pentru joc (colecția `codare` din `scripts/voci-texte.mjs`: 201 propoziții, 7.773 caractere), după reîncărcarea creditelor (acum am păstra rezerva de 10.000). Idei pentru mai târziu: abțibilduri pentru capitole, provocarea săptămânii, codare la școală (pe tabla clasei).
+
 ## 🎨 Poveștile ilustrate ca o carte (Flavian, 31.12.2026: „vreau să faci ca o carte de povești… fără emoticoane… refaci absolut toate poveștile”; mostra n01 aprobată: „mult mai bine”)
 - Motorul: `public/js/ilustratii/` (README = stilul și contractul pieselor). Piese SVG pe grupe în `piese/`, decoruri în
   `decoruri-natura.mjs` și `decoruri-construite.mjs`, compunerea pagină cu pagină în `compune.mjs` (decorul și ora se aleg

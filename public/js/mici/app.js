@@ -149,6 +149,7 @@ const CASUTE = [
   ['joaca', '🎪', 'Joacă'],
   ['atelier', '🧱', 'Construim'],
   ['experimente', '🧪', 'Experimente'], // 🧪 Experimentele lui Labo (experimente/mici.mjs)
+  ['codare', '🚗', 'Codăm'], // de la 5 ani
 ];
 
 function acasa(prima = false) {
@@ -201,7 +202,8 @@ function casuteDeschise(drum = drumAzi()) {
 function casute(drum) {
   const mod = STARE.setari.joaca_mod || (STARE.setari.joaca_libera ? 'mereu' : 'oprita');
   if (mod === 'oprita') return null;
-  const lista = [...CASUTE, ...(EU?.desene ? [['desene', '📺', 'Desene cu Kooli']] : [])];
+  const deLa5 = (COPIL.varsta || STARE.varsta || 5) >= 5; // 🚗 codarea: de la 5 ani
+  const lista = [...CASUTE.filter(([id]) => id !== 'codare' || deLa5), ...(EU?.desene ? [['desene', '📺', 'Desene cu Kooli']] : [])];
   if (casuteDeschise(drum)) return h('nav', { class: 'm-casute' }, ...lista.map(([id, ic, nume]) =>
     h('button', { class: `m-casuta c-${id}`, type: 'button', 'aria-label': nume, onclick: () => deschide(id) }, ic)));
   const arataDrumul = () => {
@@ -367,6 +369,10 @@ async function deschide(id, laFinal = () => acasa(), extra = {}) {
   if (id === 'atelier') {
     const { atelierEcran } = await import('./atelier.js');
     return activitate((loc, o) => atelierEcran(loc, { ...o, ...extra, laFinal }));
+  }
+  if (id === 'codare') {
+    const { codareEcran } = await import('../codare/ecran.mjs');
+    return activitate((loc) => codareEcran(loc, { copil: COPIL, api, mic: true, inapoi: () => acasa(), confetti: () => bucurie(true) }));
   }
   if (id === 'experimente') {
     const { experimenteMici } = await import('../experimente/mici.mjs');

@@ -1520,6 +1520,11 @@ for (const f of ['reguli', 'start', 'gata']) {
   router.post(`/copii/:id/scoala-jocuri/${f}`, (req, res) => res.json(ScoalaJocuri[f](copilul(req), req.body || {})));
 }
 
+// 🧩 Codez cu Kooli: codare prin blocuri (programul se verifică din nou pe server)
+const Codare = require('../codare');
+router.get('/copii/:id/codare', (req, res) => res.json(Codare.stare(copilul(req))));
+router.post('/copii/:id/codare/rezolvat', (req, res) => res.json(Codare.rezolvat(copilul(req), req.body || {})));
+
 // 🏅 Ești arbitru! (regulile sporturilor)
 const Sporturi = require('../sporturi');
 router.get('/copii/:id/sporturi', (req, res) => res.json(Sporturi.pentruCopil(copilul(req))));

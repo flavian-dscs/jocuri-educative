@@ -350,6 +350,18 @@ const T = {
       { ic: '🁫', text: 'Apoi joci cu Kooli, nivel cu nivel.' },
     ],
   },
+  codare: {
+    titlu: 'Codez cu Kooli', icon: '🧩',
+    poveste: 'Mașinuța, roboțelul și creionul lui Kooli fac doar ce le spui tu, cu blocuri.',
+    scop: 'Pui blocurile în ordine, ca mașinuța să ajungă la garaj și roboțelul să danseze.',
+    cum: 'Atingi un bloc ca să intre în program, apoi apeși ▶ Pornește și vezi ce se întâmplă.',
+    inveti: 'Înveți să programezi pas cu pas: ordinea comenzilor, repetarea, condițiile și blocurile tale.',
+    pasi: [
+      { ic: '📖', text: 'Fiecare capitol începe cu o lecție scurtă: Kooli îți arată blocul nou.' },
+      { ic: '🧩', text: 'Atinge blocurile ca să faci programul. Linia galbenă arată unde intră următorul.' },
+      { ic: '▶️', text: 'Apasă Pornește. Dacă nu merge, schimbă un bloc și încearcă iar.' },
+    ],
+  },
   gradina: {
     titlu: 'Grădina mea', icon: '🌱',
     poveste: 'Frunzi are semințe noi și te roagă să ai grijă de ele.',
@@ -452,6 +464,7 @@ const T = {
   'mici-joaca': { mic: true, titlu: 'Joacă', icon: '🎪', poze: '🧩🥁🐸', poveste: 'Kooli are șapte jocuri pentru tine.', scop: 'Alege un joc.', cum: 'Atingi o poză mare.', inveti: 'Joaca te face isteț.' },
   'mici-atelier': { mic: true, titlu: 'Construim', icon: '🧱', poze: '🧱🏠🚂', poveste: 'Iepurașul visează o căsuță.', scop: 'Construiește cu piese mari.', cum: 'Tragi piesa cu degetul.', inveti: 'Forme, echilibru, răbdare.' },
   'mici-experimente': { mic: true, titlu: 'Experimente', icon: '🧪', poze: '🧪💧🧊', poveste: 'Labo are un experiment pentru tine.', scop: 'Ghicește ce se va întâmpla.', cum: 'Tragi lucrurile în pahar.', inveti: 'Apa, gheața, culorile.' },
+  'mici-codare': { mic: true, titlu: 'Codăm', icon: '🚗', poze: '🚗➡️🏠', poveste: 'Mașinuța vrea să ajungă acasă.', scop: 'Arată-i drumul cu săgeți.', cum: 'Atingi săgețile și pornești.', inveti: 'Ordinea pașilor.' },
   'mici-joaca-puzzle': { mic: true, titlu: 'Puzzle-ul care sună', icon: '🧩', poze: '🧩🔔', poveste: 'Poza s-a rupt în bucăți.', scop: 'Pune bucățile la loc.', cum: 'Tragi bucata la locul ei.', inveti: 'Forme și atenție.' },
   'mici-joaca-umbra': { mic: true, titlu: 'Umbra cui e?', icon: '🌑', poze: '🌑🐘', poveste: 'O umbră s-a pierdut.', scop: 'Găsește a cui e umbra.', cum: 'Atingi poza.', inveti: 'Privești forma.' },
   'mici-joaca-perechi': { mic: true, titlu: 'Perechi cu sunet', icon: '🃏', poze: '🃏🃏', poveste: 'Pozele s-au ascuns sub cartonașe.', scop: 'Găsește perechile.', cum: 'Atingi două cartonașe.', inveti: 'Ții minte.' },
