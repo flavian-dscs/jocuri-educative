@@ -522,3 +522,29 @@ ol.m-pasi li { display: flex; align-items: center; gap: 8px; }
 .m-cartonas .m-ilustratie-imp { margin: 0 0 6px; border-radius: 12px; }
 .m-cartonas figcaption { font-size: 0.95rem; line-height: 1.3; }
 .m-cartonas-nr { position: absolute; top: -8px; left: -8px; z-index: 1; width: 30px; height: 30px; border-radius: 50%; background: var(--m-soare, #ffc83d); color: #2a1a10; font-weight: 800; display: grid; place-items: center; box-shadow: 0 2px 0 #0002; }
+
+/* 🎒 Gata pentru clasa pregătitoare (gata-cp.js): abțibildurile copilului și pagina părintelui */
+.m-gata-copil { display: grid; justify-items: center; gap: 16px; width: min(100%, 640px); }
+.m-gata-panou { display: grid; grid-template-columns: repeat(8, 1fr); gap: 6px; width: min(100%, 460px); padding: 10px; border-radius: 26px; background: #fff; box-shadow: var(--m-umbra); }
+.m-gata-loc { aspect-ratio: 1; display: grid; place-items: center; border-radius: 50%; border: 2px dashed #e2def3; font-size: clamp(18px, 5vw, 30px); line-height: 1; }
+.m-gata-loc.plin { border: 0; background: #fff6d8; }
+.m-gata-loc.nou { animation: m-gata-lipit .9s ease-out; }
+@keyframes m-gata-lipit { 0% { transform: scale(.2) rotate(-30deg); } 60% { transform: scale(1.3) rotate(8deg); } 100% { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .m-gata-loc.nou { animation: none; } }
+.m-gata-azi { display: grid; justify-items: center; gap: 10px; }
+.m-gata-azi .m-azi-mare { font-size: clamp(64px, 18vw, 100px); }
+.m-gata-bifa { width: 120px; background: #d7f5cf; }
+.m-gata-bifa:disabled { opacity: .6; }
+.m-gata-sapt { border-top: 1px solid #eee; padding: 8px 0; }
+.m-gata-sapt > summary { cursor: pointer; font-weight: 700; padding: 6px 0; }
+.m-gata-puncte { color: #f4b400; letter-spacing: 2px; font-size: 14px; white-space: nowrap; }
+.m-gata-una { margin: 4px 0 4px 12px; }
+.m-gata-una > summary { cursor: pointer; padding: 6px 0; }
+.m-gata-act { display: grid; gap: 8px; justify-items: start; padding: 4px 0 8px; }
+.m-gata-act .m-pasi { margin: 0; }
+.m-gata-grup h3 { font-size: 16px; margin: 14px 0 6px; }
+.m-gata-rand { display: grid; gap: 6px; padding: 8px 0; border-top: 1px solid #f0eef8; }
+.m-gata-rand .m-alegeri { gap: 8px; }
+.m-gata-rand .m-alege { min-width: 0; min-height: 44px; padding: 6px 12px; font-size: 14px; }
+.m-gata-cp .m-foaie svg { width: 100%; height: auto; display: block; }
+.m-kooli-rand > .m-poienita-btn:last-child { justify-self: start; margin: 0 0 0 10px; background: #ffe4c4; }

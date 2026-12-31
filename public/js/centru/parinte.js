@@ -394,10 +394,12 @@ function povestiSaptamanii(id) {
       if (!l.length) return;
       // cu multe povești (până la 5 pe vârstă), doar numărul și primele titluri: textele sunt acasă, la „📚 Împreună”
       const n3 = l.filter((p) => p.varsta === 3).length;
+      const n4 = l.filter((p) => p.varsta === 4).length;
       const titluri = (x, si = ', ') => x.map((p) => `${p.emoji} „${p.titlu}”`).join(si);
-      const exemple = [l.find((p) => p.varsta === 3), l.find((p) => p.varsta !== 3)].filter(Boolean); // câte una pe vârstă
+      // câte una pe grupă: mică (3 ani), mijlocie (4 ani), mare (5–6 ani, care ascultă și pe cele de 4 ani)
+      const exemple = [l.find((p) => p.varsta === 3), l.find((p) => p.varsta === 4), l.find((p) => p.varsta >= 5)].filter(Boolean);
       const cate = l.length <= 3 ? `${titluri(l)}.`
-        : `${l.length} (${n3} pentru grupa mică, ${l.length - n3} pentru grupa mijlocie și mare), printre ele ${titluri(exemple, ' și ')}. Toate sunt și acasă, la „📚 Împreună”.`;
+        : `${l.length} (${n3} pentru grupa mică, ${n4} pentru grupa mijlocie, ${l.length - n3 - n4} pentru grupa mare), printre ele ${titluri(exemple, ', ')}. Toate sunt și acasă, la „📚 Împreună”.`;
       loc.replaceChildren(h('b', {}, '📖 Poveștile săptămânii: '), cate, ' Întrebați-l pe copil ce s-a întâmplat în poveste, la început, la mijloc și la sfârșit.');
     }).catch(() => {});
   }

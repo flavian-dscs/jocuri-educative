@@ -223,8 +223,9 @@ test('📖 G1: săptămânile 14–36 au câte 5 povești pe vârstă (seria 3 +
   assert.deepEqual(dubla(T0.map((p) => fara(p.titlu))), [], 'titluri unice în toate seriile');
   // indexul: toate cele 36 de săptămâni, id-uri unice în toate seriile, povestea potrivită grupei
   const { toate, aleSaptamanii, pentruGrupa, aZilei, zileleLui } = await imp('povesti-toate.mjs');
-  const T = await toate();
+  const T = (await toate()).filter((p) => p.varsta <= 4); // cele de 5 și 6 ani: test/povesti-5-6.test.js
   assert.equal(T.length, 32 + 32 + 46 + 4 * 46, `${T.length} povești`); // seriile 1–2, seria 3, seriile 4–5 (câte 4 × 23 × 2)
+  assert.equal((await toate()).length, T.length + 72, 'și cele 36 + 36 de la 5 și 6 ani');
   assert.deepEqual((await toate(3)).map((p) => p.id), T.filter((p) => p.varsta === 3).map((p) => p.id), 'doar cele de 3 ani (Împreună)');
   assert.equal((await toate(4)).length, T.length / 2, 'doar cele de 4 ani');
   assert.equal(new Set(T.map((p) => p.id)).size, T.length, 'id-uri unice în toate seriile');
@@ -234,7 +235,7 @@ test('📖 G1: săptămânile 14–36 au câte 5 povești pe vârstă (seria 3 +
     const l = await aleSaptamanii(s);
     assert.ok(l.length >= 2 && l.some((p) => p.varsta === 3) && l.some((p) => p.varsta === 4), `săptămâna ${s}: 2+ povești, la 3 și la 4 ani`);
     assert.deepEqual(l.map((p) => p.varsta), [...l.map((p) => p.varsta)].sort(), `săptămâna ${s}: întâi cele de 3 ani`);
-    for (const [nivel, v] of [['mica', 3], ['mijlocie', 4], ['mare', 4]]) {
+    for (const [nivel, v] of [['mica', 3], ['mijlocie', 4]]) { // grupa mare (5, 6, apoi 4 ani): test/povesti-5-6.test.js
       const ale = l.filter((p) => p.varsta === v);
       const pe5 = [1, 2, 3, 4, 5].map((zi) => pentruGrupa(l, nivel, zi));
       assert.ok(pe5.every((p) => p.varsta === v), `${s}/${nivel}: povestea vârstei grupei`);
@@ -245,8 +246,8 @@ test('📖 G1: săptămânile 14–36 au câte 5 povești pe vârstă (seria 3 +
     }
     if (S4.includes(s) || S5.includes(s)) {
       // 14–36: 5 pe vârstă, câte una pe zi; luni, povestea din seria 3; marți–vineri, cele din seria 4 sau 5, în ordine
-      assert.equal(l.length, 10, `${s}: 5 + 5 povești`);
-      for (const [nivel, v] of [['mica', 3], ['mare', 4]]) {
+      assert.equal(l.length, 12, `${s}: 5 + 5 povești, plus câte una la 5 și la 6 ani`);
+      for (const [nivel, v] of [['mica', 3], ['mijlocie', 4]]) {
         const pe5 = [1, 2, 3, 4, 5].map((zi) => pentruGrupa(l, nivel, zi).id);
         assert.ok(!/^p[34]s[45]-/.test(pe5[0]), `${s}/${nivel}: luni, povestea din seria 3 (${pe5[0]})`);
         assert.ok(pe5.slice(1).every((id) => id.startsWith(`p${v}s${S4.includes(s) ? 4 : 5}-`)), `${s}/${nivel}: marți–vineri, cele noi`);
@@ -275,8 +276,8 @@ test('📖 G1: săptămânile 14–36 au câte 5 povești pe vârstă (seria 3 +
     const j = await jocul(s);
     assert.ok(j.povesti.length >= 2 && j.povesti.length === (await aleSaptamanii(s)).length, `${s}: toate poveștile săptămânii, cu cartonașe`);
   }
-  assert.equal((await jocul('scoala')).povesti.length, 10, 'școala: 5 la 3 ani și 5 la 4 ani');
-  assert.equal((await jocul('casa')).povesti.length, 10, 'casa: 5 la 3 ani și 5 la 4 ani');
+  assert.equal((await jocul('scoala')).povesti.length, 12, 'școala: 5 la 3 ani, 5 la 4 ani, câte una la 5 și la 6 ani');
+  assert.equal((await jocul('casa')).povesti.length, 12, 'casa: 5 la 3 ani, 5 la 4 ani, câte una la 5 și la 6 ani');
   const { pregatesteNou } = await import(path.join(__dirname, '..', 'public', 'js', 'centru', 'joc-grupa-reguli.mjs'));
   const p4 = (await aleSaptamanii('cresc')).find((p) => p.varsta === 4);
   for (const [nivel, n] of [['mica', 3], ['mijlocie', 4], ['mare', 4]]) {

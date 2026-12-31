@@ -147,6 +147,17 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   al elevului și „Fără grabă” în jocuri; 7. poveștile pentru 5 și 6 ani; 8. caietul de vacanță; 9. plata online la grădinița
   privată și la after-school ⚖️; 10. studiul de eficacitate; 11. „Gata pentru clasa pregătitoare”; 12. panoul primăriei;
   13. albumul grupei și portofoliul ⚖️; 14. limba familiei (maghiară întâi); 15. „Citesc cu voce tare”, pilot acasă ⚖️.
+  - ✅ 7. Poveștile pentru 5 și 6 ani: 72 de povești originale (36 la 5 ani, 36 la 6 ani, câte una pe săptămână), cu
+    „problema de rezolvat” și „Ce ai fi făcut tu?”, în 📚 Împreună, în programul săptămânii și în Jocul grupei (grupa mare).
+    Decizii: 5 cartonașe la 5 ani, 6 la 6 ani (la grupa mică, din ele se iau 3: început, mijloc, sfârșit); grupa mare în
+    Jocul grupei: luni povestea de 5 ani, marți cea de 6 ani, de miercuri cele de 4 ani; acasă, la 5–6 ani, întâi vârsta
+    copilului, apoi cealaltă și cele de 4 ani. Textele sunt în colecția `povesti-5-6` din `scripts/voci-texte.mjs`
+    (6.951 de propoziții, ~290.700 de caractere), fără voce încă: Kooli nu le citește până nu sunt înregistrate.
+  - ✅ 11. „🎒 Gata pentru clasa pregătitoare” (Acasă 5–6 ani): 8 săptămâni × 5 activități scurte pe 8 deprinderi (5 domenii
+    din Curriculumul 2019), fișe de trasat de tipărit, lista „Ce știe deja” și abțibildurile copilului din 🎒.
+    Decizii: fără calendar (următoarea e prima nefăcută, o zi sărită nu contează); lista are doar „🌱 Încă exersăm” /
+    „🌳 Știe deja” (fără „nu știe”, fără total), o vede doar părintele cu PIN; abțibildurile nu se pierd; copilul poate
+    bifa singur, anularea doar părintele; se încarcă doar la deschidere (pornirea /mici nu crește).
 - [x] Hotărârile lui Flavian (30.12) pentru §5.1: poveștile din Biblie la școală rămân, cu același comutator al directorului (v141);
   recunoașterea vocii la citire: da, începem acasă (de făcut); plata online: nu încă; albumul foto al grupei: pozele se păstrează 1 an
   (de făcut, nu există încă); grădinița privată: plata în plus se scade singură din luna următoare (v141).
