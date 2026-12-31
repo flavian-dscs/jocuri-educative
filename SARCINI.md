@@ -1154,6 +1154,8 @@ Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.
   Ce rămâne: urechea unui om (o dată, ~2 minute) pentru că analiza arată forma sunetului, nu „ce animal” e; și o hotărâre
   pentru Flavian: lupul și albina sunt mult mai încete decât celelalte la „🔊 Al cui e sunetul?” pe videoproiector (se pot
   ridica la −3 dB cu ffmpeg `loudnorm`/`volume`, fără sunet nou; nu am schimbat fișierele).
+  ✅ Flavian (01.01.2027): „Da”. Ridicate la ~−20 LUFS, ca balena și pinguinul (lupul +7,9 dB, albina +16 dB cu limitator la −1,5 dB);
+  originalele păstrate deoparte. De știut: barza (−38 LUFS) și zimbrul (−38 LUFS) sunt la fel de încete; neschimbate, de întrebat Flavian.
 - [x] **Hotărât de Flavian (29.12.2026)**: butoanele de mișcare și fără programul pe an: **„Da”**. Făcut: pe pagina grupei,
   banda **🤸 Pauză de mișcare** (🐸 Mișcă-te ca…, 🗿 Statuile) apare imediat, la orice grupă, și e înlocuită de „Azi la grupă”
   când se încarcă programul (care are aceleași butoane); dacă programul nu se încarcă, banda rămâne. La after-school, aceleași două
