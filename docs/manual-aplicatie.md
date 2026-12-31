@@ -136,6 +136,9 @@ aplicația.”
    - Premium (pe copil, cu reducerile pentru frați după promoție; un profil de copil pe un singur dispozitiv o dată); duelul live părinte–copil; prietenii copilului
    - „🧭 Harta mea”, „📊 Săptămâna”, bănuții, promisiunea, legarea de școală, mesajele
    - 🏙️ Orașul sKOOLplay și casele personajelor de pe Strada personajelor (`familie-oras`, v129)
+   - 🎓 Școala jocurilor: domino, Sudoku, integrame și jocurile de masă în doi (Moara, Mancala, Pătrățelele, Damele, Cinci la rând,
+     Perechi): lecțiile „Cum se joacă?”, Kooli pe 3 niveluri care joacă pe telefon, jocul în doi pe același telefon, insigna,
+     bănuții cu partida rejucată pe server; Damele pe 8 × 8, cu săritura obligatorie (`familie-scoala-jocuri`)
    - Acasă 3–6 ani: ecranul celor mici (`familie-mici`), 🎪 Joacă (`familie-mici-joaca`), ▶ drumul zilei (`familie-mici-drum`, v139), 📚 Împreună (`familie-mici-impreuna`),
      🌼 Poienița lui Kooli și 📒 Albumul (`familie-mici-poienita`, v138), 🧲 Fișa de frigider (`familie-mici-frigider`, v138)
    - Unde e ajutorul: **📘 Ajutor** în zona părintelui, **📘 Cum încep?** pe ecranul de intrare
@@ -636,7 +639,16 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   pregătitoare, desenul lângă ghicitoare și prima literă dată. Tastatură mare cu Ă Â Î Ș Ț, literele greșite portocalii cu
   un sfat blând al lui Kooli, „💡 Ajutor” (o literă, câte unul pe cuvânt), fără ceas și fără clasamente, integrama începută
   păstrată, insigna 🎓/🥈 (10 rezolvate)/🥇 (nivelul 50), bănuți după clasă (+1 fără greșeli), rezolvarea verificată pe
-  server, 6 abțibilduri. Urmează Moara, Mancala, Pătrățelele, Damele (articolul `familie-scoala-jocuri`).
+  server, 6 abțibilduri. Apoi șase **jocuri de masă în doi**, pe același ecran (`scoala-tabla.js`): **⚪ Moara** (24 de
+  puncte, câte 9 piese, morile ocrotite, săritura cu 3 piese), **🌰 Mancala** (3 gropi × 3 semințe cu număratul semințelor la
+  grădiniță, 6 × 4 la școală, încă o mutare și semințele luate), **✏️ Pătrățelele** (3 × 3 / 4 × 4 / 5 × 5), **🔴 Damele**
+  (8 × 8, regulile pentru copii: piesa merge și sare doar înainte, săritura obligatorie și în lanț, dama câte o căsuță în toate
+  diagonalele), **⚫ Cinci la rând** (7 × 7 la grădiniță, 9 × 9 la școală) și **🃏 Perechi** (6 / 8 / 10 perechi de cărți cu
+  desene). La fiecare: „📜 Cum se joacă?” în 9–11 pași cu sarcini pe tablă, joc cu Kooli pe 3 niveluri (🧸 aproape la
+  întâmplare, 🎒 atent, 🧠 se gândește înainte; Kooli joacă pe telefon), „💡 Ajutor” la primele două niveluri, joc cu familia
+  pe același telefon (Kooli arbitru, partenerul ales: Mama, Tata, Bunica…), copilul începe mereu, insigna 🎓/🥈/🥇, bănuții
+  doar cu Kooli (1/2/3 după nivel), partida rejucată pe server din mutări (rezultatul nu poate fi trimis „de mână”), câte 5
+  abțibilduri. Fără ceas și fără clasamente (articolul `familie-scoala-jocuri`).
 - **🧩 Codez cu Kooli** (acasă, 6–10 ani; la cei mici, căsuța „🚗 Codăm”, de la 5 ani): codare prin blocuri, de la grădiniță
   la clasa a IV-a, câte 6 capitole și cel puțin 50 de exerciții pe clasă (312). Copilul pune blocuri și vede ce se întâmplă:
   mașinuța merge la garaj, roboțelul dansează, creionul desenează. Lecție la fiecare capitol (Kooli arată blocul nou pe

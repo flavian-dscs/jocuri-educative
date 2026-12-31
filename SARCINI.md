@@ -383,8 +383,24 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   interactivă** (i-a plăcut mult, dar s-a plictisit): cartiere noi, misiuni, provocări de construit.
 - [x] **Joc de cărți cu culori și numere** (gata, v138: „🌈 Patru culori”) (cerut ca „Uno”): îl facem original, cu alt nume și alt aspect, pentru că numele și
   cărțile acelui joc sunt marcă înregistrată; regulile de gen (culoare sau număr, Stai o tură, Schimbă sensul, Ia două) rămân.
-- [x] **🎓 Școala jocurilor lui Kooli** (gata, v138, cu dominoul; următoarele: Moara, Mancala, Pătrățelele, Damele, Cinci la rând, Perechi; lista: `docs/analiza-piata/scoala-jocurilor.md`): ca la șah, Kooli îi învață pe copii jocuri clasice (grădiniță și școală), nu părintele.
+- [x] **🎓 Școala jocurilor lui Kooli** (gata, v138, cu dominoul; apoi Sudoku, integramele și jocurile de masă: Moara, Mancala, Pătrățelele, Damele, Cinci la rând, Perechi; lista: `docs/analiza-piata/scoala-jocurilor.md`): ca la șah, Kooli îi învață pe copii jocuri clasice (grădiniță și școală), nu părintele.
   Primul: dominoul. Lista de jocuri propuse: în analiză.
+  - [x] ✅ Gata (nepublicat): următoarele șase jocuri de masă în doi: **⚪ Moara, 🌰 Mancala, ✏️ Pătrățelele, 🔴 Damele,
+    ⚫ Cinci la rând, 🃏 Perechi**, pe un ecran comun (`scoala-tabla.js`, `tabla-reguli.mjs`, `tabla-texte.mjs`) și câte trei
+    fișiere pe joc (`<joc>-reguli.mjs` comun aplicației și serverului, `<joc>-texte.mjs`, `<joc>.js`): „📜 Cum se joacă?” în
+    9–11 pași cu sarcini pe tablă, Kooli pe 3 niveluri (🧸 aproape la întâmplare, 🎒 atent, 🧠 se gândește înainte) care joacă pe
+    telefon și e determinist (serverul rejoacă partida din mutările copilului: nicio mutare greșită, rezultatul aflat pe server),
+    joc cu familia pe același telefon (Kooli arbitru), „💡 Ajutor” la primele două niveluri, insigna 🎓/🥈/🥇, bănuții doar cu
+    Kooli, câte 5 abțibilduri; test/scoala-tabla.test.js. Decizii: **Damele pe 8 × 8, cu regulile simple pentru copii**
+    (piesa merge și sare doar înainte, săritura obligatorie și în lanț, fără „lanțul cel mai lung” obligatoriu, dama merge
+    câte o căsuță în toate diagonalele, nu zboară), explicate în lecție; copilul începe mereu; Moara: morile ocrotite (nu se
+    scoate o piesă dintr-o moară dacă mai sunt altele), săritura cu 3 piese, egalitate după 50 de mutări fără piesă scoasă;
+    Mancala „Ca la grădiniță” cu 3 gropi × 3 semințe și număratul semințelor înainte de împărțit (+1 bănuț când numără bine
+    tot), apoi 6 × 4 (regulile kalah); Cinci la rând pe 7 × 7 la grădiniță, 9 × 9 altfel, „cinci sau mai multe” câștigă;
+    Pătrățelele 3 × 3 / 4 × 4 / 5 × 5; Perechi 6 / 8 / 10 perechi, Kooli „ține minte” cărțile văzute cu o probabilitate după
+    nivel; jocul cu familia fără perdea (nimic nu e ascuns, se joacă pe rând pe același telefon).
+  - [ ] Vocea lui Kooli la jocurile de masă: 246 de propoziții fixe (`node scripts/voci-texte.mjs colecteaza tabla <iesire.json>`),
+    de înregistrat **după corectarea vocilor**; până atunci Kooli scrie în balon și tace.
 - [x] **🔢 Sudoku în Școala jocurilor** (Flavian, 31.12.2026: „Kooli să explice regulile și de fiecare dată când dă pe o linie să zică
   uite aici ce numere sunt, 2, 3, 4, ce putem să mai punem?”; „începem cu sudoku mic și îl mărim pe level-uri”). Gata (nepublicat):
   lecțiile în 11 pași, 4 niveluri deschise pe rând (4 × 4 colorat → 6 × 6 → 9 × 9 ușor → 9 × 9 de maestru), „💡 Ajutor” cu linia,
