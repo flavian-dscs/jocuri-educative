@@ -37,6 +37,8 @@ export const EXCLUSE = [
   // datele jocurilor și ale celor mici (curriculumul grădiniței, ideile zilei, poveștile pe vârste)
   'public/js/mici/continut/', 'public/js/gradina-date.mjs', 'public/js/culori-date.mjs', 'public/js/mici/date.mjs', 'public/js/mici/drum-date.mjs',
   'public/js/mici/joaca-date.mjs', 'public/js/mici/atelier-date.mjs', 'public/js/mici/azi-gradinita.mjs', 'public/js/mici/carti.js',
+  // ghicitorile (textul și răspunsurile, potrivite pe română) și activitățile „Gata pentru clasa pregătitoare”
+  'public/js/ghicitori/date/', 'public/js/mici/gata-cp-date.mjs',
   // manualul aplicației (articolele: faza 2) și „Ce e nou”
   'public/js/manual/',
   // traducerea însăși și unelte fără texte de ecran
