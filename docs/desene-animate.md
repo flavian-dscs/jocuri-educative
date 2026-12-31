@@ -96,14 +96,14 @@ Un oraș mic și luminos, în care fiecare personaj are casa lui, în culorile l
 | Personaj | Cum arată (din imaginile și codul existent) | Cum e | Replica-semn (propunere) | Vocea existentă |
 |---|---|---|---|---|
 | **Kooli** | flacără albastră cu vârful ondulat, ochelari rotunzi galbeni, ochi mari, mănuși și ghete albastre cu galben, numele „Kooli” pe burtă; la 6–8, costum de erou: pelerină galbenă cu fulger albastru | curios, bun, puțin stângaci, mereu gata să ajute; când află ceva nou, flacăra lui strălucește mai tare | „Hai să aflăm!” | **doar vocea de băiat** (în serial nu apare varianta de fată „koolif”); hotărât de Flavian (30.12.2026): **vocea Geo** din povești (`flT7eoDJclYSobTEQL4e`, Povestitorul) |
-| **Zum** | scânteie mică, galbenă, în formă de fulger, cu ochi mari; cât un sfert din Kooli | prietena lui Kooli; zboară repede, vorbește repede, se sperie ușor, râde mult | „Zbâr-zum!” | de ales (fată, voce subțire) |
-| **Bombănel** | nor gri, rotund, bosumflat; când e trist plouă mărunt, când e supărat bubuie încet | morocănos pentru că se simte singur; de fapt vrea prieteni | „Hmmf!” | de ales (băiat) |
-| **Ana** | fetiță desenată simplu (azi e emoji 👧 în benzi): de stabilit părul, haina, culorile | curajoasă, organizată, uneori nerăbdătoare | „Am un plan!” | Ailra/Mira (vocea de fată din lecții) |
-| **Matei** | băiețel desenat simplu (azi emoji 🧒): de stabilit | visător, glumeț, pune multe întrebări | „Dar de ce?” | Dede (vocea de băiat din lecții) |
+| **Zum** | scânteie mică, galbenă, în formă de fulger, cu ochi mari; cât un sfert din Kooli | prietena lui Kooli; zboară repede, vorbește repede, se sperie ușor, râde mult | „Zbâr-zum!” | Madie cu tonul ridicat (`QGk6UMZazFYyWEsvSHfA`), hotărât 30.12.2026 |
+| **Bombănel** | nor gri, rotund, bosumflat; când e trist plouă mărunt, când e supărat bubuie încet | morocănos pentru că se simte singur; de fapt vrea prieteni | „Hmmf!” | Bogdan, melancolic, cu tonul ridicat (`5asM3ZxsegvXfXI5vqKQ`), hotărât 30.12.2026 |
+| **Ana** | fetiță desenată simplu (azi e emoji 👧 în benzi): de stabilit părul, haina, culorile | curajoasă, organizată, uneori nerăbdătoare | „Am un plan!” | Amalia (`1D1BR2SGxr72ra3HeuvX`), hotărât 30.12.2026 |
+| **Matei** | băiețel desenat simplu (azi emoji 🧒): de stabilit | visător, glumeț, pune multe întrebări | „Dar de ce?” | Mihai Andrei (`tdTvP98xlO1jnpK9k3dS`), hotărât 30.12.2026 |
 | **Bufi** | bufniță galbenă, tocă de absolvent albastră, ochelari, diplomă în aripă | bunicul înțelept al orașului, povestitor, calm | „Să ne gândim împreună…” | Vasile Poenaru (bărbat, în vârstă) |
 | **Inimi** | inimă galbenă cu contur albastru, obraji roz, brațe și ghete albastre | știe cum se simt toți; ajută cu emoțiile | „Ce simți acum?” | Antonia (femeie) |
 | **Trusi** | trusă de prim ajutor albastră, cu cruce galbenă și mâner, ține un sul | grijulie, calmă, ordonată | „Întâi siguranța!” | Maria, calmă (femeie) |
-| **Ursi** | urs albastru în ie albă cu broderie albastră | bucătarul și păstrătorul tradițiilor; cântă | „La masă, prieteni!” | de stabilit (azi temporar „Maria”, vocea lui Hori; în cod: Ursi primește vocea lui la refacere) |
+| **Ursi** | urs albastru în ie albă cu broderie albastră | bucătarul și păstrătorul tradițiilor; cântă | „La masă, prieteni!” | Livox Resonance, groasă și caldă (adult; hotărârea lui Flavian, 30.12.2026) |
 | **Frunzi** | personaj cu „păr” din frunze albastre și galbene, ghindă în vârf, stropitoare albastră | iubește natura, răbdătoare, vorbește cu plantele | „Încet, să nu speriem florile.” | Ioana (femeie) |
 
 **Personajele care vin în vizită (după tema episodului):**
@@ -130,7 +130,9 @@ Un oraș mic și luminos, în care fiecare personaj are casa lui, în culorile l
 
 **Dede și Ailra:** în cod sunt *colegul din lecții* (băiat / fată, doar stări animate), iar în `SARCINI.md` apar ca numele
 vocilor de copil („Dede și Ailra sunt vocile lui Kooli, nu personaje separate”). În serial **nu** sunt personaje: copiii
-din serial sunt Ana și Matei, iar vocile Dede și Ailra/Mira le pot da glas lor. De hotărât de Flavian (§9).
+din serial sunt Ana și Matei. Flavian a hotărât (30.12.2026) că ei **nu** primesc vocile Dede și Ailra (sunt vocile lui
+Kooli) și nici Mira (vorbește în lecții): Ana are vocea **Amalia**, Matei vocea **Mihai Andrei**. O voce de copil creată
+(Voice Design) nu se poate: ElevenLabs refuză vocile de copil.
 
 ### 3.3 Tonul
 
@@ -710,9 +712,9 @@ cunoștințe, neverificat; de verificat cu un jurist)**.
 ## 9. Ce trebuie hotărât de Flavian
 
 1. ~~Vocea lui Kooli în serial~~ — hotărât (30.12.2026): **vocea Geo** din povești (`flT7eoDJclYSobTEQL4e`).
-2. **Ana și Matei** devin copiii serialului (cu vocile Ailra/Mira și Dede)? Dede și Ailra rămân doar nume de voci?
+2. ~~Vocile copiilor din serial~~ — hotărât (30.12.2026): Ana și Matei, cu vocile **Amalia** (`1D1BR2SGxr72ra3HeuvX`) și **Mihai Andrei** (`tdTvP98xlO1jnpK9k3dS`); Dede și Ailra rămân vocile lui Kooli.
 3. **Bipo:** bibliotecară (vocea e de femeie) sau bibliotecar (cum scrie în benzi)?
-4. **Vocile care lipsesc:** Zum, Bombănel, Sclipi, Ursi (vocea definitivă), Umbrel, Tic-Tac.
+4. **Vocile care lipsesc:** Sclipi, Umbrel, Tic-Tac. ✅ Hotărât de Flavian (30.12.2026): Ursi = Livox Resonance (groasă, caldă; Ursi e adult), Zum = Madie cu tonul ridicat, Bombănel = Bogdan (melancolic) cu tonul ridicat; replicile lor din primele două episoade sunt înregistrate.
 5. **Stilul 2D plat** pentru serial (și pentru jocurile celor mici), cu mascotele 3D păstrate în rest?
 6. **Numele de pe corp** rămân în desene (recunoaștere) sau dispar?
 7. **Recomandarea:** teatrul de păpuși pentru episoade, modelul video doar pentru teasere și reclame?

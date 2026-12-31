@@ -5,6 +5,27 @@
 // Textele cu **îngroșat** se scriu îngroșat.
 
 export const NOI = {
+  146: {
+    data: '31.12.2026',
+    scoala: [
+      '🔊 **Kooli citește întrebările jocurilor de la CP** (ușor, normal, greu): ~71.700 de propoziții înregistrate, pentru elevii care încă nu citesc. Bancurile, Muzeul și întrebările claselor I–IV vin din Cloudflare, ca aplicația să rămână ușoară.',
+      '👨 **Geo citește cărțile și poveștile adevărate** din „📚 Cărți de citit”.',
+    ],
+    afterSchool: ['🔊 **Kooli citește întrebările jocurilor de la CP** (~71.700 de propoziții înregistrate), iar **Geo citește toate poveștile**.'],
+    familie: [
+      '⭐ **Premium pe copil**: în **⭐ Planul dumneavoastră** bifați copiii pentru care plătiți; cât ține oferta de lansare, 4,99 lei pe lună (49 lei pe an) pentru fiecare copil.',
+      '📱 **Un profil, un dispozitiv o dată**: dacă profilul copilului se deschide pe alt telefon, pe cel vechi apare „▶ Continuă aici”.',
+      '👪 **✏️ Modifică** e primul buton la fiecare copil (și la 3–6 ani): prenumele, clasa sau vârsta, ziua de naștere fără an (opțională).',
+      '👨 **Geo citește toate poveștile**, iar **Kooli citește întrebările jocurilor de la CP** (~71.700 de propoziții înregistrate).',
+    ],
+    deTestat: [
+      'Acasă, ⭐ Planul dumneavoastră: bifați 2 copii și verificați prețul (9,98 lei pe lună); „✓ Salvează copiii aleși” fără plată.',
+      'Același profil de copil pe două telefoane: pe primul trebuie să apară „Profilul lui … s-a deschis pe alt dispozitiv.” și „▶ Continuă aici”.',
+      'Un joc de CP pe nivel ușor și unul de clasa a III-a: 🔊 la întrebare trebuie să se audă Kooli (la clasa a III-a vocea vine din Cloudflare; în fila Network apare r2.dev).',
+      'Muzeul: un exponat cu nume la plural (de ex. Opincile) trebuie să spună „sunt acum în vitrina ta”.',
+      'O poveste de noapte bună acasă și o carte din „📚 Cărți de citit” la școală: citește Geo.',
+    ],
+  },
   145: {
     data: '30.12.2026',
     scoala: ['🧪 **Experimentele lui Labo** în meniul clasei, la „Pe tablă”: 40 de experimente CP–IV legate de programă, cu fișă de tipărit. Electroliza și circuitul electric sunt doar pe ecran. Nu se salvează nimic despre elevi.'],

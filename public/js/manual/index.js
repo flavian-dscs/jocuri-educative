@@ -17,6 +17,16 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 146,
+    puncte: [
+      '🔊 **Kooli citește întrebările jocurilor de la CP** (ușor, normal, greu): ~71.700 de propoziții înregistrate, pentru copiii care încă nu citesc. Bancurile, Muzeul și întrebările claselor I–IV (~180.000 de propoziții) vin din Cloudflare, ca aplicația să rămână ușoară.',
+      '👨 **Geo citește toate poveștile**, în toate produsele: cărțile, poveștile adevărate și cele de noapte bună.',
+      '⭐ **Premium pe copil** (acasă): în ⭐ Planul dumneavoastră bifați copiii pentru care plătiți; 4,99 lei pe lună pentru fiecare copil cât ține oferta de lansare. Un profil de copil se deschide pe un singur dispozitiv o dată.',
+      '👪 **Zona părintelui**: ✏️ Modifică e primul buton la fiecare copil (și la 3–6 ani), ziua de naștere fără an (opțională) și, de la 1 septembrie, întrebarea „A trecut în clasa următoare?”.',
+      '🏛️ **Muzeul vorbește corect la plural**: „Monedele sunt acum în vitrina ta”.',
+    ],
+  },
+  {
     versiune: 145,
     puncte: [
       '🧪 **Experimentele lui Labo**, în toate produsele: 64 de experimente cu lucruri din casă (câte 8 pe nivel, de la 3–4 ani la clasa a IV-a), întâi pe ecran, apoi acasă cu fișa **🏠 Facem împreună acasă**; la grădiniță, after-school și școală, **📽️ Pe tablă, cu Labo** și **🖨️ Tipărește fișa**.',

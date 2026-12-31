@@ -109,7 +109,11 @@ function textMemento(p, n) {
  * în aplicație, pe telefon și pe email (dacă primește emailuri). Fiecare o singură dată pentru aceeași dată de final.
  */
 function mementouriPremium(acum = Date.now()) {
-  const lista = all('SELECT * FROM parents WHERE premium_until > ? AND premium_until <= ?', new Date(acum).toISOString(), new Date(acum + 3 * 864e5).toISOString());
+  // ⭐ capătul Premium al contului: cel mai târziu dintre zilele gratuite (premium_until) și abonamentul plătit (abonament_pana)
+  const lista = all(
+    "SELECT * FROM (SELECT *, MAX(COALESCE(premium_until, ''), COALESCE(abonament_pana, '')) AS pana_tot FROM parents) WHERE pana_tot > ? AND pana_tot <= ?",
+    new Date(acum).toISOString(), new Date(acum + 3 * 864e5).toISOString(),
+  ).map((p) => ({ ...p, premium_until: p.pana_tot }));
   let trimise = 0;
   for (const p of lista) {
     const n = Math.ceil((Date.parse(p.premium_until) - acum) / 864e5);

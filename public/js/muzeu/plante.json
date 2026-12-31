@@ -1796,6 +1796,7 @@
     {
       "id": "viorelele",
       "nume": "Viorelele",
+      "plural": true,
       "emoji": "💙",
       "categorie": "floare",
       "din_romania": true,
@@ -2013,6 +2014,7 @@
     {
       "id": "sanzienele",
       "nume": "Sânzienele",
+      "plural": true,
       "emoji": "💛",
       "categorie": "floare",
       "din_romania": true,
@@ -3791,6 +3793,7 @@
     {
       "id": "arahidele",
       "nume": "Arahidele",
+      "plural": true,
       "emoji": "🥜",
       "categorie": "hrana",
       "date": [
@@ -4396,6 +4399,7 @@
     {
       "id": "pietrele-vii",
       "nume": "Pietrele vii (Lithops)",
+      "plural": true,
       "emoji": "🪨",
       "categorie": "ciudate",
       "date": [
@@ -4975,6 +4979,7 @@
     {
       "id": "mangrovele",
       "nume": "Mangrovele",
+      "plural": true,
       "emoji": "🌳",
       "categorie": "ciudate",
       "date": [
@@ -5219,6 +5224,7 @@
     {
       "id": "galbiorii",
       "nume": "Gălbiorii",
+      "plural": true,
       "emoji": "🍄",
       "categorie": "nu-e-planta",
       "din_romania": true,
@@ -5343,6 +5349,7 @@
     {
       "id": "ghebele",
       "nume": "Ghebele",
+      "plural": true,
       "emoji": "🍄",
       "categorie": "nu-e-planta",
       "din_romania": true,
@@ -5773,6 +5780,7 @@
     {
       "id": "sargasele",
       "nume": "Sargasele",
+      "plural": true,
       "emoji": "🟤",
       "categorie": "nu-e-planta",
       "date": [
@@ -5833,6 +5841,7 @@
     {
       "id": "diatomeele",
       "nume": "Diatomeele",
+      "plural": true,
       "emoji": "💎",
       "categorie": "nu-e-planta",
       "date": [
@@ -5924,6 +5933,7 @@
     {
       "id": "stromatolitele",
       "nume": "Stromatolitele",
+      "plural": true,
       "emoji": "🪨",
       "categorie": "nu-e-planta",
       "date": [

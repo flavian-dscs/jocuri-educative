@@ -35,12 +35,20 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [ ] Tutorial la fiecare joc: ce ai de făcut, cum te miști, ce înveți, de ce; ținta curentă în orașul din cuburi; mesajul audio
   al lui Kooli după ce vin creditele de voce (în lucru, ramura `tutoriale`).
 - [x] ❓ Tutorial la fiecare joc (54 de jocuri) și bannerul „🎯 Acum / 💡 De ce” cu busolă în Orașul sKOOLplay (v141).
-- [ ] Vocea lui Kooli pentru prezentările jocurilor: 154 de propoziții (`node scripts/voci-texte.mjs tutoriale`), după credite.
-- [ ] Țară, țară, vrem ostași: varianta școlii (index.html compilat) nu are încă butonul „❓ Cum se joacă”.
+- [x] Vocea lui Kooli pentru prezentările jocurilor: toate cele 156 de propoziții înregistrate (30.12, contul nou, MCP).
+- Decizie Flavian (30.12.2026): contul nou ElevenLabs (6.000.945 credite) se folosește întâi pentru copiii care nu știu să citească.
+  Ordinea: 1) prezentările jocurilor (156), 2) cei mici 3–6 ani faza 1 (`docs/gradinita/voce-faza-1.md`), 3) întrebările din
+  jocuri la CP (ușor → normal → greu), 4) întrebările de rezervă, 5) „Adevărat sau nu?” + întrebările rămase la clasa I,
+  6) toate întrebările din jocuri la clasa I; apoi Muzeul, clasa a II-a, iar ~1M rezervă (poveștile 3–4 ani, Ținutul, Labo, serialul).
+  Doar prin MCP (contul nou); cheia din mediu e a altui cont și nu se folosește fără acordul lui Flavian. În lucru din 30.12.
+  **Limita (Flavian, 30.12): ne oprim la 5.500.000 de credite folosite**; restul de ~500.000 rămân rezervă, hotărâm apoi ce facem cu ele.
+  Înainte de fiecare grup de loturi se verifică `character_count` din contul ElevenLabs; peste 5.450.000 nu se mai pornește nimic.
+- [x] Țară, țară, vrem ostași: varianta școlii (index.html compilat) are acum butonul „❓ Cum se joacă” sus, pe ecranul de pregătire (30.12).
 - [x] 🎈 Joacă liberă controlată de părinte, după lecțiile de azi (faza 1, v141). Decizii: minutele intră și în limita pe
   zi (contul gratuit nu ocolește cele 10 minute); jocurile nebifate nu apar cât e pornită; odată deschisă, ține toată ziua.
-- [ ] Joacă liberă, rămas: verificarea și în rutele proprii ale jocurilor (acum ascunderea e în aplicație, minutele pe server);
-  varianta pentru /mici (3–6 ani); jocurile mari noi (faza 2).
+- [x] Joacă liberă (30.12): poarta și pe server, la intrarea în cele 9 jocuri (nebifat, închis sau minute terminate: 403/429);
+  la 3–6 ani, a treia alegere „După drumul zilei” (căsuțele încuiate cu 🔒 până la ▶ drumul zilei; fără minute separate).
+- [ ] Joacă liberă, rămas: jocurile mari noi (faza 2), când apar.
 - [x] Cercetare: jocuri complexe 3–11 ani, motorul „Scânteia”, serialul animat (`docs/analiza-piata/jocuri-complexe.md`,
   `docs/desene-animate.md`). De hotărât de Flavian: ce construim întâi (propunerea: Ținutul Meșterilor, apoi Căsuțele din
   Poieniță); vocea lui Kooli în serial; copiii serialului; Bipo fată sau băiat; seria de zile din bara de sus; publicarea în
@@ -57,6 +65,23 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [ ] 5 reclame regizate pentru Nano Banana (părinți grădiniță, părinți școlari, educatoare și directori de grădiniță,
   after-school, școală), după `docs/reclame/00-biblia-regizorului.md`: doar Kooli vorbește în cadru, 16:9 cu zona 9:16, totul
   animat 3D; la final siglele, „Fără reclame, fără străini”, „45 de zile gratuit” doar la școli.
+
+## ✏️ Profilul copilului acasă, ziua de naștere, clasa următoare (Flavian, 30.12.2026)
+- [x] Bug: „am pus un nume greșit, nu mai pot să modific numele copilului de la părinte”. Cauza: la copiii de 3–6 ani nu exista
+  nicio editare a prenumelui (în zona părintelui doar 🧸 Deschide și ⚙️ Setări; în `/mici` doar vârsta), iar la școlari
+  „✏️ Profilul” era ultimul din ~15 butoane și deschidea formularul jos, sub rapoartele after-school. Acum: **✏️ Modifică**
+  primul buton la fiecare copil (și la cei mici) → pagina copilului (prenume, fată/băiat, clasa sau vârsta, ziua de naștere,
+  scoaterea din cont); în `/mici` → ⚙️ Setări, „✏️ Prenumele și ziua de naștere”. La copilul legat de școală, pagina spune
+  că prenumele și clasa le schimbă învățătorul (intenționat).
+- [x] 🎂 Ziua de naștere, opțională, **fără an** (`students.zi_nastere` = 'LL-ZZ'): „ca să-i facem o bucurie”. În ziua aceea,
+  baloane + confetti + „La mulți ani, …!”; Kooli spune „La mulți ani!” (propoziția era deja înregistrată, vocea M).
+- [ ] Vocea: „La mulți ani, <prenume>!” cu prenumele copilului (ca salutul pe nume, `server/kooli.js` FELURI) se poate adăuga
+  după credite; acum Kooli spune doar „La mulți ani!” (înregistrată), prenumele e scris.
+- [x] 🎒 O dată pe an, **de la 1 septembrie** (începe școala), până răspunde părintele: „A trecut … în clasa următoare?”; la
+  3–6 ani „A trecut … la grupa următoare? Are acum … ani?”. „✅ Da” crește cu unu, „Nu acum” = nu mai întrebăm anul acela;
+  nimic automat; doar copiii făcuți acasă. Decizie Flavian (30.12): fără varianta legată de ziua de naștere.
+- [ ] De hotărât: la 6 ani (cei mici) → clasa pregătitoare înseamnă mutarea în aplicația școlarilor; acum părintele adaugă
+  copilul din nou. O trecere „🧸 → 🎒” cu păstrarea profilului, dacă vrea Flavian.
 
 ## 🔧 Piese de construit (Flavian, 29.12.2026: „Putem să adăugăm și lego în platformă, pe niveluri de vârstă de la grădiniță la clasa a 4-a”)
 - Decizii (întrebarea din chat): **ambele forme**, fișe pentru piese adevărate (de orice marcă) **și** atelier 3D pe ecran cu planuri pas cu pas; **în toate produsele**: grădiniță, after-school, școală la clasă, acasă (și cei mici, 3–6 ani).
@@ -436,10 +461,15 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
 - [x] 🏝️ Ținutul Meșterilor, etapa 1 (motorul Scânteia + insula Câmpia, 4 misiuni, Atelier, salvare offline, premii doar de la server), ascuns după comutatorul `tinutul` (conturile demo îl văd); `docs/motor-scanteia.md`. Publicat în v144.
 - [ ] Ținutul etapa 2: compresia pe server, vocile (99 de propoziții Kooli + Ursi, Labo, Frunzi, Globi), insula a doua, vizitele la prieteni, Lumea Cuburilor/Orașul pe motor, Laboratorul, apoi Căsuțele din Poieniță. De hotărât de Flavian: gzip pe server; voci pentru mascote sau doar Kooli; ✨ Pune pe fantomă pentru toți sau doar 6–7 ani; bancă de întrebări separată pentru cufăr.
 - [x] 🎭 Teatrul lui Kooli (MVP §7.6, „așa facem”, 30.12.2026): playerul în aplicație, „Norul care bombănea” și „Mărțișorul pierdut”, comutatorul `DESENE` (oprit pentru familii; conturile demo îl văd și pe live, ca să testeze Flavian); `docs/teatru.md`. Publicat în v143.
-- [ ] Desene: vocile celor 47 de replici (când avem credite; lista: `node scripts/teatru-replici.mjs`), apoi exportul MP4 pe server. De hotărât de Flavian: vocile lui Zum și Bombănel, vocea definitivă a lui Ursi, Ana și Matei sau Dede și Ailra, cine cântă genericul, stilul 2D, numele pe corp.
+- Decizie Flavian (30.12.2026): copiii din serial NU primesc vocile Dede și Ailra (sunt vocile lui Kooli), nici Mira. ✅ Ales: **Ana = Amalia** (`1D1BR2SGxr72ra3HeuvX`), **Matei = Mihai Andrei** (`tdTvP98xlO1jnpK9k3dS`) cu tonul ridicat (voce de copil, ffmpeg; rețeta în `docs/teatru.md`). ✅ Înregistrate cele 14 replici ale lor din cele 2 episoade (~280 credite). Voice Design pentru voci de copil e refuzat de ElevenLabs. Puse în `public/js/teatru/catalog.mjs`, `docs/teatru.md`, `docs/desene-animate.md`.
+- Decizie Flavian (30.12.2026): Ursi e adult (bucătarul orașului) și are voce groasă. ✅ Ales: **Ursi = Livox Resonance** (`em7RVQKNquZP4In6lbBA`), **Zum = Madie** (`QGk6UMZazFYyWEsvSHfA`) cu tonul ridicat, **Bombănel = Bogdan, melancolic** (`5asM3ZxsegvXfXI5vqKQ`) cu tonul ridicat (voce de copil). ✅ Înregistrate cele 12 replici ale lor din cele 2 episoade (~260 credite). ✅ Apoi, la cererea lui Flavian, și replicile lui Kooli (Geo), Inimi, Bufi, Banu și cântecelul Anei (21 de replici, ~650 credite): **toate cele 48 de replici din cele 2 episoade au voce**.
+- [x] Desene: vocile tuturor celor 48 de replici din cele 2 episoade (30.12.2026, pe ramură; intră pe live la următoarea publicare).
+- [ ] Desene, rămas: exportul MP4 pe server. De hotărât de Flavian: cine cântă genericul, stilul 2D, numele pe corp.
 - [ ] 🌐 Limbile (decizia lui Flavian 30.12): faza 1 ro/en/fr/hu **gata în v142** (fundația, selectorul, limba în cont, ~650 de texte pe limbă: meniuri, butoane, erori comune; `docs/limbi.md`). De tradus restul catalogului pe loturi (≈10 500 texte × 3 limbi, maghiara întâi; `node scripts/limbi-acoperire.mjs hu --lot D2`); faza 2: manualul, emailurile, conținutul (maghiara întâi pentru școlile cu predare în maghiară), lunile/datele, textele cu gen lipit (`adăugat{1}`), jocurile clasice din `public/games/`, împărțirea dicționarului pe produse; apoi traducerea automată a textelor scrise de oameni („tradus automat”, „vezi originalul”).
 - [x] Hotărât de Flavian (30.12): planul gratuit acasă are **15 minute pe zi** (în loc de 10), peste tot (școlari și 3–6 ani).
 - [x] Hotărât de Flavian (30.12): reclama 2 rămâne cu ochii căprui și pronunția „scul-plei”; Kooli încheie cu **„Învățăm prin joacă!”** (nu „Învățăm jucându-ne!”). Fără sigla sKOOLvers în reclame.
+- [x] Hotărât de Flavian (30.12): reclama 1, imaginile lui pentru cadrele 01–05 rămân cum sunt: husa verde cu albastru în cadrul 02, scrisul „GRĂDINIȚA” cu curcubeu pe clădire. Scenariul nu se modifică. ✅ Refăcut finalul cadrului 05: educatoarea e ca în fișă (blondă, coc, ochelari, cardigan liliachiu, pantaloni gri, ecuson), Maria are rochița galbenă cu buline, ciorapi albaștri, geaca roz și ghiozdanul turcoaz (așa rămâne în toate cadrele). ✅ Refăcut și începutul cadrului 05; cadrele 01–05 sunt gata.
+- [x] Stilul „Kooli magic” (reclama făcută de Flavian, 80 s, Veo): promptul pentru Gemini în `docs/reclame/stil-kooli-magic-gemini.md` (stil, Kooli, reclama în 10 clipuri, promptul-generator pentru reclame noi).
 - [x] Hotărât de Flavian (30.12): experimente cu lucruri de cumpărat, opționale și marcate „⚠️ s-ar putea să nu găsești tot în casă”: **mai târziu** (datele au de pe acum câmpul `deCumparat`).
 - [x] Hotărât de Flavian (30.12): grădinița, after-school-ul și Acasă 3–6 ani **pornesc pe live** în v141 („tot ce dezvoltăm
   apare pe live, ca să putem testa”). Punctul de mai jos rămâne de făcut înainte de lansarea publică.
@@ -1998,3 +2028,51 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
 - **Modul secretariat și contabilitate (dezvoltare mare, separată)**: personal și încadrare pe structuri, pontaj, concedii,
   plata cu ora, documente de secretariat; exporturi pentru EduSAL și REGES-ONLINE. Începe cu o analiză alături de o
   secretară și o contabilă de școală.
+
+## Cerute de Flavian pe 30.12.2026 (seara)
+- [x] **Abonamentul de familie pe copil, nu pe cont** (hotărât de Flavian, 30.12.2026). Ce am verificat în cod:
+  Premium e pe contul părintelui (`parents.premium_until`) și acoperă toți copiii din cont, cel mult 8 (`POST /api/familie/copii`).
+  Un copil legat de școală poate fi adăugat de oricine are linkul lui de părinte și primește Premium dacă oricare părinte al lui plătește.
+  Nu există limită de dispozitive: același cont se poate folosi în mai multe case în același timp.
+  Propunere: plata pe copil (primul copil prețul întreg, al doilea cu reducere, al treilea și următorii cu reducere mai mare),
+  părintele alege copiii Premium; un profil de copil activ pe un singur dispozitiv o dată.
+  **Decizie Flavian (30.12): al doilea copil −25%, al treilea și următorii −40%.**
+  **Precizare Flavian (30.12): cât ține prețul promoțional, fiecare copil costă 4,99 lei, fără reduceri;**
+  reducerile de 25% / 40% se aplică doar la prețul standard, după promoție.
+  **Făcut (30.12):** Premium se plătește pe copil; părintele bifează copiii în „⭐ Planul dumneavoastră” (prețul fiecăruia și totalul,
+  pe loc). Comutatorul `PROMOTIE` (Render; implicit pornit): în promoție fiecare copil la `PRET_LUNA` / `PRET_AN` (4,99 lei / 49 lei),
+  fără reduceri; cu `PROMOTIE=nu`, prețul standard `PRET_LUNA_INTREG` / `PRET_AN_INTREG` (29 / 199 lei) cu −25% la al doilea copil
+  și −40% de la al treilea (rotunjit la bani întregi). Stripe: în promoție un rând „pe copil” × n; altfel primul copil, al doilea,
+  al treilea și următorii (cantitate n−2); metadata `parent_id`, `plan`, `copii`, `nr_copii`, `promotie`.
+  Decizii luate de noi (de confirmat de Flavian, dacă vrea altfel):
+  - zilele gratuite ale contului (cele 7 zile de bun venit / încercarea, codul after-school-ului, zilele date din Panoul platformei)
+    acoperă toți copiii din cont; abonamentul plătit doar copiii plătiți (`premium_copii`, `parents.abonament_pana`);
+  - alt copil cu același abonament: un loc liber se completează oricând, un copil acoperit se înlocuiește cu altul o dată la 30 de zile;
+  - alt număr de copii sau alt plan: o plată nouă (Stripe Checkout); când trece, abonamentul vechi se oprește pe loc cu
+    `prorate` + `invoice_now`, iar partea neconsumată rămâne credit la Stripe pentru plățile următoare (de verificat o dată în modul
+    de test Stripe, înainte de lansare);
+  - abonamentele plătite înainte de 30.12.2026 păstrează copiii din cont de la trecere (prețul vechi rămâne cât e activ);
+  - 📱 un profil de copil acasă (/familie și /mici) e deschis pe un singur dispozitiv o dată (`dispozitiv_copil`, puls la 30 s,
+    2 minute fără puls = liber); dispozitivul care deschide profilul îl ia, cel vechi vede „Profilul lui … s-a deschis pe alt
+    dispozitiv.” cu „▶ Continuă aici” (îl ia înapoi oricând). Zona părintelui, școala și conturile demo nu au această regulă.
+    Lecția animată (pagina ei separată) nu trimite puls; la întoarcere, profilul nu e luat de pe alt dispozitiv.
+- [ ] Editarea numelui copilului din zona părintelui (eroare raportată) + ziua de naștere opțională (zi și lună, fără an) cu o mică
+  sărbătoare + întrebarea anuală „A trecut în clasa următoare?”. În lucru (30.12).
+- [x] „La povești peste tot, lui Kooli vocea lui Geo”. **Decizie Flavian (30.12): Geo e cititorul tuturor poveștilor** (acasă, 3–6 ani, școală).
+  - [x] Înregistrat cu Geo (30.12, MCP, ~220.000 de credite): poveștile de la școală 3.312 din 3.322 propoziții, poveștile adevărate 5.239 din 5.318; restul de 89 la reluarea de la final.
+- [ ] **Locul vocilor (decizie Flavian 30.12):** în aplicație (git) intră acum doar vocile pentru CP și povești; restul
+  (bancuri, muzeu, întrebările claselor I–IV, rezerva) rămâne în cache-ul de lucru până alegem un loc pentru fișiere audio
+  (propunere: Cloudflare R2, ~13 GB, gratuit până la 10 GB). Flavian a cerut detalii despre R2.
+  30.12 seara: Flavian a făcut contul Cloudflare și spațiul `skoolplay-voci` și a spus „ocupă-te de migrare când e safe, apoi la final
+  pune ultima versiune pe live”. Făcut: toate fișierele din public/audio urcate pe R2 + vocile doar-R2 (`server/date/voci-r2.bin`),
+  adresa de probă r2.dev pornită, CORS GET/HEAD; serverul trimite (302) doar vocile din voci-r2.bin, restul rămâne pe server.
+  31.12: urcate încă 119.353 de voci noi (bancuri, muzeu, întrebări I–IV), 0 erori, verificate prin r2.dev; voci-r2.bin are 180.149 de chei (cele care sunt și la CP vin din aplicație).
+  Vocile CP în aplicație: ~71.750 din 72.154 (patru treceri); ~400 rămase (numere, cuvinte scurte). Publicat în v146.
+  Credite ElevenLabs folosite la final: ~5,40 milioane din 6 milioane (limita noastră 5,45).
+  - [ ] Domeniul `voci.skoolvers.ro`: Flavian adaugă skoolvers.ro în Cloudflare; apoi `VOCI_URL` (r2.dev e doar pentru probă, cu limită).
+  - [ ] Abia după domeniul propriu: scoatem din aplicație (git) și vocile CP/lecțiile mari, cu serverul trimițând tot spre R2.
+  - Cheia API Cloudflare dată de Flavian expiră 31.12 ~23:00 UTC; după aceea pentru urcări noi trebuie o cheie nouă (prin formular).
+  Făcut: acasă (6–10 ani) toate poveștile le citește Geo, fără alegerea „Cine citește?”; la 3–6 ani povestea de noapte și 📖 Povești;
+  la școală cărțile și poveștile adevărate (fișierele lui în `public/audio/kooli/texte/B/`; până le are, citește Kooli, nu tace nimic).
+  ⏳ Rămâne de înregistrat vocea lui Geo pentru școală și 3–6 ani (colecțiile `povesti`: 3.322 de propoziții, 158.469 de caractere,
+  și `adevarate`: 5.318 propoziții, 193.581 de caractere; ~162.000 de credite în total), după limita de 5,5 milioane.

@@ -787,14 +787,14 @@ function rezultatMuzeu(c, u, d, x, bune, total, r) {
   u.pagina(h('div', { class: 'mz' }, h('section', { class: 'f-card mz-fisa' },
     h('div', {}, poza(x, 110, true)),
     h('div', { class: 'f-stele' }, stele ? '⭐'.repeat(stele) + '☆'.repeat(3 - stele) : '💪'),
-    h('h1', {}, stele ? (r?.nou ? `${x.nume}: acum e în vitrina ta!` : 'Bravo, explorator!') : 'Mai încearcă o dată!'),
+    h('h1', {}, stele ? (r?.nou ? `${x.nume}: acum ${x.plural ? 'sunt' : 'e'} în vitrina ta!` : 'Bravo, explorator!') : 'Mai încearcă o dată!'),
     h('p', { class: 'f-sub' }, `${bune} răspunsuri bune din ${total}`),
     r?.banuti ? h('div', { class: 'f-recompensa' }, h('span', {}, `💰 +${r.banuti} bănuți`)) : null,
     r ? h('p', { class: 'f-sub' }, `🏛️ Ai ${r.vazute} din ${r.din} exponate în vitrina sălii.`) : null,
     h('div', { class: 'f-rand-btn' },
       stele < 3 ? h('button', { class: 'btn-mare', onclick: () => povesteMuzeu(c, u, d, x) }, '🔁 Încă o dată') : null,
       h('button', { class: stele < 3 ? 'f-btn alb' : 'btn-mare', onclick: () => salaMuzeu(c, u, d.id) }, `${d.icon} Înapoi în sală`)))));
-  if (stele && !Kooli.citesteSingur(c)) Kooli.spuneText(r?.nou ? `Bravo! ${x.nume} e acum în vitrina ta!` : 'Bravo!').catch?.(() => {});
+  if (stele && !Kooli.citesteSingur(c)) Kooli.spuneText(r?.nou ? `Bravo! ${x.nume} ${x.plural ? 'sunt' : 'e'} acum în vitrina ta!` : 'Bravo!').catch?.(() => {});
 }
 
 /** ❓ „Cine sunt eu?”: ghicitorile sălii (fără nume), alegi exponatul potrivit. */

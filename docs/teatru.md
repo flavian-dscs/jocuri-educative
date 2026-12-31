@@ -210,13 +210,13 @@ Fișierele: `public/audio/teatru/<personaj>/<cheie>.mp3` (+ `<cheie>.json`, mome
 | Personaj | Vocea | Stare |
 |---|---|---|
 | **Kooli** | **Geo** (Povestitorul, vocea de băiat din povești), `flT7eoDJclYSobTEQL4e` | hotărât de Flavian, 30.12.2026 (nu e vocea din lecții) |
-| Zum (ea) | — | ⚠️ de creat: fată, voce subțire (§9.4) |
-| Bombănel | — | ⚠️ de creat: băiat (§9.4) |
-| Ana | Mira (vocea de fată din lecții), `HIWBd2mSw96eGLhUFLqm` | ⚠️ provizoriu (§9.2: Ana și Matei sau Dede și Ailra?) |
-| Matei | Dede (vocea de băiat din lecții), `mi9VH6tUBXzOLS3T4Zhl` | ⚠️ provizoriu (§9.2) |
+| Zum (ea) | Madie, `QGk6UMZazFYyWEsvSHfA`, cu tonul ridicat (personaj mic) | hotărât de Flavian (30.12.2026) |
+| Bombănel | Bogdan (melancolic), `5asM3ZxsegvXfXI5vqKQ`, cu tonul ridicat (voce de copil) | hotărât de Flavian (30.12.2026) |
+| Ana | Amalia, `1D1BR2SGxr72ra3HeuvX` | hotărât de Flavian (30.12.2026) |
+| Matei | Mihai Andrei, `tdTvP98xlO1jnpK9k3dS`, cu tonul ridicat (voce de copil) | hotărât de Flavian (30.12.2026) |
 | Inimi | Antonia, `3z9q8Y7plHbvhDZehEII` | vocea existentă |
 | Bufi | Vasile Poenaru, `9nKRcmsd1bEJbszIZ2HO` | vocea existentă |
-| Ursi | Maria, `xG4i052SgPq8z1xDiWBg` | ⚠️ temporar (vocea lui Hori); vocea definitivă e de hotărât (§9.4) |
+| Ursi (adult, bucătarul orașului) | Livox Resonance, `em7RVQKNquZP4In6lbBA`, groasă și caldă | hotărât de Flavian (30.12.2026) |
 | Banu | Ciprian Pop, `h3aQ5g69oxB0wpernpfx` | vocea existentă |
 | Bipo (ea, bibliotecara) | vocea ei de acum (Corina Ioana) | nu apare în primele două episoade |
 | Sclipi | — | nu are voce: în „Mărțișorul pierdut”, cadrul 22, replica o spune **Bufi** și Sclipi nu apare (cum scrie în scenariu) |
@@ -226,17 +226,26 @@ versurile în subtitrare; cine îl cântă (corul copiilor sau Kooli) e de hotă
 
 ## Replicile de înregistrat
 
+Înregistrate (30.12.2026): **toate cele 48 de replici** din primele două episoade (toate personajele), în
+`public/audio/teatru/<cine>/<cheie>.mp3`, trecute în `public/audio/teatru/voci.json` (durata). Matei se generează cu Mihai
+Andrei și apoi i se ridică tonul cu ffmpeg (la fel pentru orice replică nouă, ca să sune identic):
+`-af "asetrate=44100*1.26,aresample=44100,atempo=0.8333,silenceremove=start_periods=1:start_threshold=-50dB" -ac 1 -b:a 64k`.
+Zum (Madie): `asetrate=44100*1.35,aresample=44100,atempo=0.8,` în fața lui `silenceremove`. Bombănel (Bogdan):
+`asetrate=44100*1.2,aresample=44100,atempo=0.8333,` în fața lui `silenceremove`. Ana și Ursi: doar `silenceremove` și
+aceleași `-ac 1 -b:a 64k`. Cântecelele (Inimi, Ana) se generează cu eticheta `[singing]` în fața textului, fără „/”; cheia se
+calculează din textul din episod, cu „/”. Un cântecel repetat are aceeași cheie și se înregistrează o dată.
+
 Generat cu `node scripts/teatru-replici.mjs`. Cântecelul repetat se înregistrează o dată.
 
 ### Norul care bombănea (3–6 ani): 25 replici
 
 | Personaj | Replici | Vocea |
 |---|---|---|
-| Ana | 3 | Mira (vocea de fată din lecții) (`HIWBd2mSw96eGLhUFLqm`) ⚠️ provizoriu: §9.2: Ana, copilul serialului, cu vocea Ailra/Mira |
-| Matei | 3 | Dede (vocea de băiat din lecții) (`mi9VH6tUBXzOLS3T4Zhl`) ⚠️ provizoriu: §9.2: Matei, copilul serialului, cu vocea Dede |
-| Bombănel | 7 | **fără voce încă** ⚠️ provizoriu: §9.4: nu are încă voce (băiat, de creat) |
+| Ana | 3 | Amalia (voce de desene animate; hotărârea lui Flavian, 30.12.2026) (`1D1BR2SGxr72ra3HeuvX`) |
+| Matei | 3 | Mihai Andrei cu tonul ridicat, voce de copil (hotărârea lui Flavian, 30.12.2026) (`tdTvP98xlO1jnpK9k3dS`) |
+| Bombănel | 7 | Bogdan (melancolic) cu tonul ridicat, voce de copil (hotărârea lui Flavian, 30.12.2026) (`5asM3ZxsegvXfXI5vqKQ`) |
 | Kooli | 5 | Geo (Povestitorul, vocea de băiat din povești; hotărârea lui Flavian, 30.12.2026) (`flT7eoDJclYSobTEQL4e`) |
-| Zum | 2 | **fără voce încă** ⚠️ provizoriu: §9.4: nu are încă voce (fată, voce subțire, de creat) |
+| Zum | 2 | Madie cu tonul ridicat, voce de personaj mic (hotărârea lui Flavian, 30.12.2026) (`QGk6UMZazFYyWEsvSHfA`) |
 | Inimi | 5 | Antonia (`3z9q8Y7plHbvhDZehEII`) |
 
 | Cadrul | Cine | Replica | Cheia |
@@ -271,13 +280,13 @@ Generat cu `node scripts/teatru-replici.mjs`. Cântecelul repetat se înregistre
 
 | Personaj | Replici | Vocea |
 |---|---|---|
-| Ana | 7 | Mira (vocea de fată din lecții) (`HIWBd2mSw96eGLhUFLqm`) ⚠️ provizoriu: §9.2: Ana, copilul serialului, cu vocea Ailra/Mira |
+| Ana | 7 | Amalia (voce de desene animate; hotărârea lui Flavian, 30.12.2026) (`1D1BR2SGxr72ra3HeuvX`) |
 | Kooli | 5 | Geo (Povestitorul, vocea de băiat din povești; hotărârea lui Flavian, 30.12.2026) (`flT7eoDJclYSobTEQL4e`) |
 | Bufi | 3 | Vasile Poenaru (`9nKRcmsd1bEJbszIZ2HO`) |
-| Ursi | 1 | Maria (temporar, vocea lui Hori) (`xG4i052SgPq8z1xDiWBg`) ⚠️ provizoriu: §9.4: vocea definitivă a lui Ursi |
-| Matei | 2 | Dede (vocea de băiat din lecții) (`mi9VH6tUBXzOLS3T4Zhl`) ⚠️ provizoriu: §9.2: Matei, copilul serialului, cu vocea Dede |
+| Ursi | 1 | Livox Resonance, groasă și caldă (hotărârea lui Flavian, 30.12.2026) (`em7RVQKNquZP4In6lbBA`) |
+| Matei | 2 | Mihai Andrei cu tonul ridicat, voce de copil (hotărârea lui Flavian, 30.12.2026) (`tdTvP98xlO1jnpK9k3dS`) |
 | Banu | 2 | Ciprian Pop (`h3aQ5g69oxB0wpernpfx`) |
-| Zum | 3 | **fără voce încă** ⚠️ provizoriu: §9.4: nu are încă voce (fată, voce subțire, de creat) |
+| Zum | 3 | Madie cu tonul ridicat, voce de personaj mic (hotărârea lui Flavian, 30.12.2026) (`QGk6UMZazFYyWEsvSHfA`) |
 
 | Cadrul | Cine | Replica | Cheia |
 |---|---|---|---|

@@ -179,7 +179,7 @@ test('acasă: ce spune Kooli e înregistrat; cardul apare doar cu tema de la ser
   assert.match(app, /aziGr\.A\.SPUNE_AZI\.\w+|A\.SPUNE_AZI\.\w+/);
   assert.match(app, /acord: acord\.checked/, 'legarea trimite bifa de acord');
   assert.match(app, /disabled: true \}, '🌉 Legați'\)/, 'butonul de legare e oprit până la bifă');
-  assert.match(app, /STARE\.setari\.joaca_libera && z\.activitati\.length/, 'jocurile de pe card respectă joaca liberă');
+  assert.match(app, /casuteDeschise\(\) && z\.activitati\.length/, 'jocurile de pe card respectă joaca liberă');
   assert.ok(!/[şţŞŢ]/.test(app + citeste('js/mici/azi-gradinita.mjs')));
   const cod = citeste('js/mici/azi-gradinita.mjs').replace(/^\s*\/\/.*$/gm, '');
   assert.ok(!/premium|abonament|bănuți|clasament/i.test(cod));

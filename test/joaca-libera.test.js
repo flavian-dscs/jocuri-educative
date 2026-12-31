@@ -89,6 +89,7 @@ test('joaca liberă: implicit oprită, doar părintele o schimbă, se deschide d
     assert.deepEqual(st.toate, JL.IDS);
     assert.equal((await p('POST', `/copii/${c.id}/joaca-libera/start`, { joc: 'lume' })).status, 403);
     assert.equal((await p('POST', `/copii/${c.id}/joaca-libera/timp`, { joc: 'lume', sec: 20 })).body.joaca_libera.folosit_sec, 0, 'închisă: nu se numără');
+    assert.equal((await p('GET', `/copii/${c.id}/lume`)).status, 403, 'închisă: Lumea Cuburilor nu se deschide nici pe adresa ei');
     lectieAzi(c.id, 'l1');
     lectieAzi(c.id, 'l1'); // aceeași lecție de două ori: o singură lecție
     st = (await p('GET', `/copii/${c.id}/joaca-libera`)).body;
@@ -102,6 +103,10 @@ test('joaca liberă: implicit oprită, doar părintele o schimbă, se deschide d
 
     // doar jocurile alese
     assert.equal((await p('POST', `/copii/${c.id}/joaca-libera/start`, { joc: 'oras' })).status, 403, 'orașul nu e bifat');
+    // poarta pe server, la intrarea în jocuri: cele nebifate nu se deschid nici scriind adresa
+    assert.equal((await p('GET', `/copii/${c.id}/oras`)).status, 403, 'orașul nu e bifat: nici pe adresa lui');
+    assert.equal((await p('GET', `/copii/${c.id}/trasee-mele`)).status, 403, 'Traseul meu nu e bifat');
+    assert.equal((await p('GET', `/copii/${c.id}/culori`)).status, 200, 'Bătălia Culorilor e bifată și tabla e deschisă');
     const pornit = await p('POST', `/copii/${c.id}/joaca-libera/start`, { joc: 'lume' });
     assert.equal(pornit.status, 200);
     assert.equal(pornit.body.joc, 'lume');
@@ -123,6 +128,7 @@ test('joaca liberă: implicit oprită, doar părintele o schimbă, se deschide d
     assert.equal(st.deschis, false);
     const start = await p('POST', `/copii/${c.id}/joaca-libera/start`, { joc: 'lume' });
     assert.equal(start.status, 429);
+    assert.equal((await p('GET', `/copii/${c.id}/lume`)).status, 429, 'minutele s-au terminat: nici adresa jocului nu-l mai deschide');
     assert.match(start.body.error, /Gata joaca pe azi/);
     // o reîncărcare nu ia minutele de la capăt
     assert.equal((await p('GET', `/copii/${c.id}/joaca-libera`)).body.folosit_sec, 600);
@@ -183,6 +189,7 @@ test('joaca liberă: implicit oprită, doar părintele o schimbă, se deschide d
     r = await p('PUT', `/copii/${c.id}/setari`, { jl: 0 });
     assert.equal(r.body.joaca_libera.activ, false);
     assert.equal((await p('GET', `/copii/${c.id}/joaca-libera`)).body.deschis, false);
+    assert.equal((await p('GET', `/copii/${c.id}/oras`)).status, 200, 'oprită: jocurile se deschid ca de obicei');
   } finally {
     delete process.env.ORA_ACUM;
     delete process.env.ZI_AZI;

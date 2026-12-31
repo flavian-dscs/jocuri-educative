@@ -7,6 +7,7 @@ import { faraSarbatori, filtreazaSarbatori } from '../sarbatori.js';
 import { desenMascota } from './mascota.js';
 import { sunet, confetti } from '../sunete.js';
 import { areVoce, citeste as citesteVoce, opreste as opresteVocea, sfatVoce } from '../voce.js';
+import { VOCE_POVESTI } from '../voce-inregistrata.mjs'; // Geo citește poveștile (până are fișierul, Kooli)
 import { scenaAdevarata } from '../adevarate/scene.js';
 
 /** Fereastra care explică de ce nu se aude vocea și cum se rezolvă. */
@@ -153,6 +154,7 @@ export async function povestiPagina({ params }) {
       const spans = [...textEl.querySelectorAll('.pov-prop')];
       const gata = () => { citesc = false; btnVoce.textContent = '🔊 Citește'; spans.forEach((s) => s.classList.remove('acum')); };
       citesteVoce(parti.map(fara), {
+        voce: VOCE_POVESTI,
         rate: c.grade <= 2 ? 0.8 : 0.9,
         onPropozitie: (i) => spans.forEach((s, j) => s.classList.toggle('acum', j === i)),
         onGata: gata,
@@ -210,7 +212,7 @@ export async function povestiPagina({ params }) {
       }, 'data-v': v }, h('span', { class: 'pov-litera' }, 'ABCD'[k]), v));
       scena.replaceChildren(h('div', { class: 'pov-intrebari' },
         h('div', { class: 'pov-bara' }, h('b', { class: 'pov-titlu' }, `${p.icon} ${p.titlu}`), h('span', { class: 'muted' }, `Întrebarea ${i + 1} din ${lista.length}`)),
-        h('div', { class: 'pov-intrebare' }, q.prompt, VOCE ? h('button', { class: 'btn btn-sm', title: 'Citește întrebarea', onclick: () => citesteVoce([q.prompt, ...q.variante].map(fara), { onEroare: arataSfatVoce }) }, '🔊') : null),
+        h('div', { class: 'pov-intrebare' }, q.prompt, VOCE ? h('button', { class: 'btn btn-sm', title: 'Citește întrebarea', onclick: () => citesteVoce([q.prompt, ...q.variante].map(fara), { voce: VOCE_POVESTI, onEroare: arataSfatVoce }) }, '🔊') : null),
         h('div', { class: 'pov-variante' }, butoane),
         nota));
     };

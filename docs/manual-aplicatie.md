@@ -103,7 +103,7 @@ aplicația.”
    - Raportarea
 5. **Biroul școlii (secretariat, contabilitate, personal de proiect)**: vezi articolele de mai jos
    - 💼 Unde sunt în meniu: grupurile „Biroul școlii” și „Contabilitate”, filele de sus (`birou-meniu-grupuri`, v129)
-   - 📚 Cine citește poveștile acasă și cum se schimbă vocea (`familie-povesti-voce`, v131)
+   - 📚 Cine citește poveștile acasă: Geo, la toate poveștile, fără alegerea vocii (`familie-povesti-voce`, v131; Geo peste tot din 30.12.2026)
    - 🇷🇴 Poveștile adevărate: istoria românilor și a lumii, natura României, Biblia și credințele, cum funcționează lucrurile (`familie-povesti-adevarate`, v131)
    - 📚 Datele de exemplu din Contabilitate: ce sunt, banda, cine le pune și le șterge (`birou-date-exemplu`, v129)
    - 🗄️ Documentele biroului: încărcarea pe categorii și luni, categoriile proprii (`birou-documente-birou`,
@@ -116,7 +116,7 @@ aplicația.”
    - Contul de familie și primul copil; PIN-ul părintelui
    - Timpul pe zi și ora de culcare
    - Setările copilului (jocul în direct cu prietenii, 🎤 Repetarea la microfon)
-   - Premium; duelul live părinte–copil; prietenii copilului
+   - Premium (pe copil, cu reducerile pentru frați după promoție; un profil de copil pe un singur dispozitiv o dată); duelul live părinte–copil; prietenii copilului
    - „🧭 Harta mea”, „📊 Săptămâna”, bănuții, promisiunea, legarea de școală, mesajele
    - 🏙️ Orașul sKOOLplay și casele personajelor de pe Strada personajelor (`familie-oras`, v129)
    - Acasă 3–6 ani: ecranul celor mici (`familie-mici`), 🎪 Joacă (`familie-mici-joaca`), ▶ drumul zilei (`familie-mici-drum`, v139), 📚 Împreună (`familie-mici-impreuna`),
@@ -239,6 +239,62 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v146 (publicată pe 31.12.2026): vocea lui Kooli la întrebările de la CP, Premium pe copil, Geo citește poveștile
+
+- 🔊 **Vocea lui Kooli la „Ce literă lipsește?”** (franceză, cuvinte cu „l’”): se citea greșit „lipsește câți litri”; acum
+  regula pentru unități („= ? l” → „câți litri”) se aplică doar când semnul întrebării nu stă lipit de un cuvânt.
+- 🔊 **Varianta de răspuns „constructor”** se citea „function Object() { [native code] }”; acum se citește cuvântul.
+- 🔊 **~71.700 de propoziții cu vocea lui Kooli** la întrebările jocurilor de la CP (ușor, normal, greu), din ~72.150; cele ~400 rămase
+  (mai ales numere și cuvinte de o silabă) nu au încă înregistrare și se fac la o trecere următoare.
+- 🏛️ **Muzeul vorbește corect la plural**: la cele 131 de exponate cu nume la plural (Monedele, Opincile, Cheile Bicazului…) se scrie și se aude „sunt acum în vitrina ta”, nu „e”. Exponatele nu mai folosesc nume de mărci de jucării: „Cărămizile de construit” (fostele LEGO), iar figurinele sondei Juno sunt spuse „figurine mici de aluminiu”, cum sunt de fapt.
+- ☁️ **Vocile mari stau pe Cloudflare R2** (spațiul `skoolplay-voci`, decizia lui Flavian, 30.12.2026): bancurile, muzeul și
+  întrebările claselor I–IV (~180.000 de propoziții citite de Kooli, toate verificate pe Cloudflare) nu mai intră în aplicație. Serverul trimite cererea unei
+  astfel de voci spre Cloudflare (lista lor: `server/date/voci-r2.bin`, făcută cu `node scripts/voci-index.mjs --r2 <dosar>`);
+  vocile de la CP și din povești rămân pe server, ca înainte. Adresa se schimbă cu `VOCI_URL` (de ex. `voci.skoolvers.ro`, după ce
+  domeniul e adăugat în Cloudflare; `VOCI_URL=` gol oprește trimiterea).
+- ⭐ **Premium pe copil** (decizia lui Flavian, 30.12.2026), acasă: în **⭐ Planul dumneavoastră** părintele bifează copiii pentru care
+  plătește; lângă fiecare apare prețul lui și dedesubt totalul, lunar și anual. Cât ține oferta de lansare (`PROMOTIE`, implicit
+  pornită): 4,99 lei pe lună / 49 lei pe an pentru fiecare copil, fără reduceri (2 copii 9,98 lei, 3 copii 14,97 lei, 4 copii
+  19,96 lei pe lună). După promoție (`PROMOTIE=nu`): prețul standard pe copil, cu −25% la al doilea copil și −40% de la al treilea.
+  Abonamentul acoperă doar copiii plătiți; cele 7 zile gratuite, codul after-school-ului și zilele date de noi sunt pentru toți
+  copiii din cont. „✓ Salvează copiii aleși” schimbă copilul fără plată (un loc liber oricând, o înlocuire la 30 de zile); „Alt
+  număr de copii sau alt plan” pornește o plată nouă, iar abonamentul vechi se oprește singur (partea neconsumată rămâne credit).
+  La /mici, cardul Premium din setări spune că Premium se alege pe copil. Articol: familie-premium.
+- 📱 **Un profil de copil, un dispozitiv o dată** (acasă, /familie și /mici): dispozitivul care deschide profilul îl ia; pe cel vechi
+  apare „Profilul lui … s-a deschis pe alt dispozitiv.” cu „▶ Continuă aici” (îl ia înapoi oricând). Doi frați pe aceeași tabletă
+  sunt doi copii. Puls la 30 de secunde (`POST /api/familie/copii/:id/dispozitiv`, `public/js/un-dispozitiv.mjs`); fără puls
+  2 minute, profilul e liber. Zona părintelui, școala și conturile demo nu au regula. Articol: familie-premium.
+
+- 👨 **Geo citește toate poveștile** (decizia lui Flavian, 30.12.2026: „La toate poveștile, Geo să fie cititorul”), în toate produsele:
+  - **Acasă (6–10 ani)**: cărțile cu întrebări, poveștile adevărate și cele de noapte bună le citește Geo (vocea B din
+    `server/kooli-voci.json`, făcută pe server la prima ascultare). Alegerea „Cine citește?” (Povestitoarea / Povestitorul /
+    Kooli) și butonul 🗣️ din carte au dispărut; vocea ținută minte pe copil (`je:pov-voce2:<copil>`) nu mai contează, nici cea
+    din povestea de noapte pornită înainte. Articol: familie-povesti-voce.
+  - **Acasă (3–6 ani)**: povestea de noapte o citește Geo (pe server, `v=B`); 📖 Povești (cărțile de ascultat de la CP) le citește
+    Geo din înregistrările lui, iar o propoziție pe care Geo nu o are încă o spune Kooli (`povesteste` în `public/js/mici/voce.js`).
+  - **Școala** („📚 Cărți de citit”: cărțile și poveștile adevărate, și întrebările la 🔊): Geo, din
+    `public/audio/kooli/texte/B/<xx>/<cheie>.mp3` (`VOCE_POVESTI` în `public/js/voce-inregistrata.mjs`). Până are Geo fișierul,
+    propoziția se citește cu înregistrarea lui Kooli (`public/js/voce.js`, opțiunea `voce`), deci nu tace nimic; vocea
+    dispozitivului nu se folosește. Colecțiile `povesti` și `adevarate` din `scripts/voci-texte.mjs` sunt acum cu vocea lui Geo
+    (id-ul, modelul și setările lui B). Articol: clasa-povesti.
+- 👪 **Acasă, zona părintelui** (Flavian, 30.12.2026: „nu mai pot să modific numele copilului de la părinte”):
+  - **✏️ Modifică** e acum primul buton la fiecare copil, **și la copiii de 3–6 ani** (până acum aceștia nu aveau deloc
+    unde să-și corecteze prenumele, iar la școlari „✏️ Profilul” era la coada a 15 butoane și deschidea formularul jos, sub
+    rapoarte). Se deschide o pagină a copilului: prenumele, 👧/👦, clasa (vârsta, la cei mici), ziua de naștere, 💾 Salvează și
+    🗑️ Scoate copilul din cont. La un copil legat de școală, pagina spune clar că prenumele și clasa le schimbă învățătorul.
+    Pe pagina celor mici (`/mici`, ⚙️ Setări), secțiunea nouă „✏️ Prenumele și ziua de naștere”. Articol: `familie-profil-copil`.
+  - **🎂 Ziua de naștere, opțională, fără an** (doar ziua și luna, `students.zi_nastere` = `LL-ZZ`; nu păstrăm data nașterii):
+    „ca să-i facem o bucurie de ziua lui”. În ziua aceea: la școlari, o fereastră cu baloane, confetti și „La mulți ani, …!”
+    (o dată pe zi, **🎉 Mulțumesc!**); la 3–6 ani, un tort mare cu baloane pe ecranul de acasă. Kooli spune „La mulți ani!” doar
+    cu propoziția deja înregistrată (fără vocea dispozitivului). Articol nou: `familie-zi-nastere`; politica de confidențialitate
+    o pomenește.
+  - **🎒 Clasa următoare, o dată pe an, de la 1 septembrie** (când începe școala), sus în zona părintelui, până răspunde
+    părintele: „A trecut Ana în clasa a III-a?”; la 3–6 ani, „A trecut Tudor la grupa următoare? Are acum 5 ani?” (și în
+    ⚙️ Setări la `/mici`). **✅ Da** crește clasa sau vârsta cu unu; **Nu acum** nu mai întreabă în anul școlar acela (clasa se
+    schimbă oricând din ✏️ Modifică). Nimic nu se schimbă singur. Nu apare la copiii legați de școală, la cei adăugați sau
+    schimbați după 1 septembrie, după clasa a IV-a sau la 6 ani. Fără variantă legată de ziua de naștere. Articol nou:
+    `familie-clasa-urmatoare` (`server/crestere-copil.js`, `POST /api/familie/copii/:id/crestere`).
+
 ### v145 (publicată pe 30.12.2026): Experimentele lui Labo, în toate produsele
 
 - 🧪 **Experimentele lui Labo** (nou, în toate produsele): 64 de experimente cu lucruri din casă, câte 8 pe nivel (3–4, 4–5, 5–6 ani, CP, clasele I–IV), legate de programă. Pe ecran, Labo spune ce pui, copilul atinge sau trage lucrurile în pahar, alege ce crede că se va întâmpla înainte de rezultat, apoi vede animația și „de ce”. Fișa „🏠 Facem împreună acasă” are ce vă trebuie, pașii, siguranța și trei întrebări. Electroliza și circuitul electric sunt doar pe ecran. Labo vorbește în bulă (vocile, după înregistrare; replicile în docs/experimente-replici.md). Detalii: docs/experimente.md.
@@ -268,7 +324,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - ⏱️ **Planul gratuit acasă: 15 minute pe zi** (în loc de 10; hotărârea lui Flavian, 30.12.2026), pentru școlari și pentru cei mici (3–6 ani: gratuit 5, 10 sau 15; Premium și 20, implicit 20).
 - 🚀 **Grădinița, after-school-ul și Acasă 3–6 ani pornesc pe live** (hotărârea lui Flavian, 30.12.2026: „Pune pe live”, ca să se poată testa tot): la prima pornire pe Render a v141, cele trei comutatoare din „🧸 Produsele pentru grădiniță” (Panoul platformei) se pun pe pornit, o singură dată. Se pot opri oricând de acolo; o variabilă `ACASA_MICI` / `GRADINITA` / `AFTER_SCHOOL` pusă pe Render are în continuare întâietate.
 - 🆕 **Fereastra „Ce e nou”** (toate portalurile adulților: școala, grădinița, after-school-ul și zona părintelui de acasă; copiii nu o văd): la prima intrare după o versiune nouă apare o singură dată pe dispozitiv lista noutăților pentru produsul respectiv; „Am înțeles” o închide. Administratorul platformei vede noutățile tuturor produselor și „🧪 Ce să testați”, pașii de verificat. Textele stau în `public/js/noutati-date.mjs`; `test/noutati.test.js` pică dacă versiunea nouă nu are „Ce e nou”, ca să nu se publice fără. (Cerut de Flavian, 30.12.2026.)
-- ❓ **Cum se joacă** (toate jocurile copiilor: cele 19 ale clasei, 21 de acasă și 14 pentru 3–6 ani): la prima deschidere, o prezentare scurtă cu povestea, 🎯 ce ai de făcut, 🕹️ cum joci (pe telefon și pe calculator) și 🧠 ce înveți, apoi 2–4 pași arătați direct pe ecran; „Sar peste” intră direct în joc. Butonul „❓ Cum se joacă” o redeschide oricând. La școală nu se deschide singură (nu acoperă tabla): o deschide profesorul de lângă reguli. La 3–6 ani: imagini mari și un singur buton ▶. Vocea lui Kooli pentru prezentări vine după înregistrare (154 de propoziții); până atunci 🔊 nu apare. Articol: familie-cum-se-joaca.
+- ❓ **Cum se joacă** (toate jocurile copiilor: cele 19 ale clasei, 21 de acasă și 14 pentru 3–6 ani): la prima deschidere, o prezentare scurtă cu povestea, 🎯 ce ai de făcut, 🕹️ cum joci (pe telefon și pe calculator) și 🧠 ce înveți, apoi 2–4 pași arătați direct pe ecran; „Sar peste” intră direct în joc. Butonul „❓ Cum se joacă” o redeschide oricând. La școală nu se deschide singură (nu acoperă tabla): o deschide profesorul de lângă reguli (la „Țară, țară, vrem ostași!”, de sus, lângă titlu). La 3–6 ani: imagini mari și un singur buton ▶. Vocea lui Kooli pentru prezentări vine după înregistrare (154 de propoziții); până atunci 🔊 nu apare. Articol: familie-cum-se-joaca.
 - 🏙️ **Orașul sKOOLplay: ce fac acum și de ce**: sus, în stânga, bannerul „🎯 Acum:” spune mereu ce are copilul de făcut și „💡 De ce”, cu o busolă și distanța până la țintă (săgeata portocalie și harta mică arată spre ea). Când nu a ales nimic, orașul îi propune singur o casă de personaj sau o meserie; „🔀 Altceva” schimbă propunerea, iar după o tură sau o misiune apare singură următoarea. Articol: familie-oras.
 - 🎈 **Joacă liberă** (aplicația de acasă, 6–10 ani): în ⚙️ Setări, părintele poate porni timp de joacă liberă după lecții: câte minute pe zi (10–60), când se deschide (după câteva lecții reușite azi, după câteva minute de învățat sau oricând), ce jocuri intră (Lumea Cuburilor, Orașul, Bătălia Culorilor, Piese de construit, Cărțile lui Kooli, Domino, Șah, Grădina mea, Traseul meu) și, la alegere, între ce ore. Implicit e oprită și o schimbă doar zona părintelui, cu PIN. Copilul vede butonul „🎈 Joacă liberă” cu lacăt și „Mai ai o lecție și se deschide!”, apoi jocurile alese și ceasul cu minutele rămase; la final: „Gata joaca pe azi! Mâine iar. 🌙”. Cât e pornită, jocurile alese apar doar pe tabla joacei libere, iar cele nebifate nu apar deloc; lecțiile, poveștile și jocurile cu întrebări rămân mereu deschise. Minutele se numără pe server, pe zi (nu se iau de la capăt cu o reîncărcare) și intră și în „⏱️ Timpul pe zi”; ora de culcare oprește oricum joaca. Părintele le vede în zona părintelui și în 📊 Săptămâna. Fără serii, fără cutii cu surprize, fără nimic de cumpărat. Articol: familie-joaca-libera.
 
@@ -302,7 +358,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   - texte: „Reducerea” la privată; „nu participă la niciun opțional”;
   - manualul: articolul despre grădinița privată e și pentru contabilitate și secretariat și descrie „🧾 Pentru facturare”; secretariatul poate trece zilele libere.
 - 👪 Familie, părintele (testerul D, 18 probleme, 2 majore):
-  - **✏️ Profilul** la copil: corectați prenumele, clasa (și trecerea în clasa următoare) și genul; **🗑️ Scoate copilul din cont**, cu prenumele scris ca confirmare. Articol nou: `familie-profil-copil`. Prenumele se scrie doar cu litere;
+  - **✏️ Profilul** la copil (din versiunea următoare: **✏️ Modifică**, și la cei mici): corectați prenumele, clasa (și trecerea în clasa următoare) și genul; **🗑️ Scoate copilul din cont**, cu prenumele scris ca confirmare. Articol nou: `familie-profil-copil`. Prenumele se scrie doar cu litere;
   - insignele vechi „⚔️ A câștigat provocarea …” nu se mai arată, iar datele demo au țelul comun atins împreună; insigna „🤝 Țelul atins împreună” vine pe loc, nu abia luni; textele spun „țelul comun”, nu „provocarea”;
   - la legarea de școală se păstrează și nivelul întrebărilor ales; cardul „🎯 Nivelul întrebărilor” spune nivelul ales și „clasa ei” la fete;
   - legarea de after-school bifează dinainte doar copilul cu același prenume și întreabă la un prenume diferit; nu mai scrie „clasa Clasa pregătitoare”;
@@ -771,7 +827,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   `docs/gradinita/analiza.md`). Ambele au comutatorul lor, oprit pe live: „🚀 Pregătire lansare” → cardul „🧸 Produsele pentru
   grădiniță” (▶️ Pornește / ⏸️ Oprește), sau variabilele Render `ACASA_MICI` și `GRADINITA` (`da`/`nu`), care au întâietate.
   - **Acasă 3–6 ani**: când e pornit, la „+ Copil nou” întrebarea devine „Câți ani are sau în ce clasă e?”, cu vârstele 3–6
-    (grădiniță) și clasele CP–IV. Copilul mic are `nivel = 'gradinita'` și vârsta (fără clasă, fără dată de naștere). Profilul lui
+    (grădiniță) și clasele CP–IV. Copilul mic are `nivel = 'gradinita'` și vârsta (fără clasă, fără dată de naștere; opțional ziua de naștere fără an, din versiunea următoare). Profilul lui
     deschide pagina separată `/mici` (fișierele din `public/js/mici/` și `css/mici.css`), care nu încarcă nimic din aplicația
     școlarilor. În zona părintelui, copilul mic are **🧸 Deschide** și **⚙️ Setări**. Articol nou: `familie-mici`; pasul cu clasa
     din `familie-cont-nou` pomenește vârsta.
@@ -782,12 +838,12 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   - **Acasă 3–6 ani, faza 0 (fără voce nouă)**: ecranul copilului (`public/js/mici/`): Kooli salută după ora zilei, 👂 repetă,
     🔒 ținut apăsat 3 secunde duce la PIN. ☀️ Soarele coboară cât se folosesc minutele (puls la 20 s pe `/mici/timp`); la final,
     activitatea începută se încheie, apoi „Gata! La revedere!” cu apus (titlul „Gata pe azi!” e pentru părinte). ▶ Drumul zilei
-    (o carte de ascultat → 3 întrebări → „Ce animal este?” → o pictură) și, cu joaca liberă, căsuțele 📖 Povești (cele 12 cărți de
-    ascultat de la CP, citite de Kooli), 🧩 Gândesc (mai mare/mic, fructe și legume, culori, chipuri, forme, ce urmează, intrusul),
+    (o carte de ascultat → 3 întrebări → „Ce animal este?” → o pictură) și, cu joaca liberă (mereu deschisă, după drumul zilei cu 🔒 până atunci, sau oprită), căsuțele 📖 Povești (cele 12 cărți de
+    ascultat de la CP, citite de Geo; până la înregistrare, de Kooli), 🧩 Gândesc (mai mare/mic, fructe și legume, culori, chipuri, forme, ce urmează, intrusul),
     🔢 Numărăm (atinge și numără, alege cifra), 🐾 Animale (Muzeul cel mic: animale și dinozauri cu poza și sunetul lor, plus
     „Ce animal este?” după sunet), 🎨 Colorăm (planșele cu cel mult 8 zone, pensula cuminte, 8 culori care își spun numele; picturile
     în galerie, fără bănuți). Greutatea după vârstă (2/3/3/4 imagini, numărat până la 3/5/10); fără cronometru, fără buzzer: după 2
-    încercări răspunsul bun strălucește, după 3 Kooli îl arată. 🌙 Povestea de noapte: doar sunet (Povestitoarea), ecran care se
+    încercări răspunsul bun strălucește, după 3 Kooli îl arată. 🌙 Povestea de noapte: doar sunet (Geo; până pe 30.12.2026, Povestitoarea), ecran care se
     întunecă; gratuit una pe săptămână, Premium în fiecare seară, nu intră în minute (`server/mici.js`). Minute: gratuit 15 (sau 5, 10),
     Premium și 20 (implicit 20), mereu limitat, 0 după ora de culcare. Setările părintelui (`/mici?copil=ID&parinte=1`, doar cu zona
     părintelui deschisă): vârsta, minutele, joaca liberă, povestea de noapte, ora de culcare, cardul Premium (doar pentru părinte).

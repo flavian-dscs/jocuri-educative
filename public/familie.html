@@ -27,6 +27,7 @@
 <link rel="modulepreload" href="/js/tastatura-numere.js">
 <link rel="modulepreload" href="/js/timp-offline.mjs">
 <link rel="modulepreload" href="/js/ui.js">
+<link rel="modulepreload" href="/js/un-dispozitiv.mjs">
 <link rel="modulepreload" href="/js/versiune.js">
 <link rel="modulepreload" href="/js/voce-inregistrata.mjs">
 <!-- /modulepreload -->
@@ -955,6 +956,14 @@
   .f-descoperire-in { position: relative; overflow: hidden; background: #fff; border-radius: 24px; padding: 22px 18px; width: min(100%, 360px); display: grid; justify-items: center; gap: 6px; text-align: center; }
   .f-descoperire-in .ic { font-size: 5rem; position: relative; animation: f-roata-pop .8s cubic-bezier(.2,1.6,.4,1); }
   .f-descoperire-in h2 { margin: 0; position: relative; }
+  /* 🎂 ziua copilului: baloane care urcă; 🌱 „a crescut?” în zona părintelui; ziua de naștere în ✏️ Modifică */
+  .f-ziua { overflow: hidden; }
+  .f-balon { position: absolute; bottom: -60px; font-size: 2.6rem; pointer-events: none; animation: f-urca 5s ease-in forwards; }
+  @keyframes f-urca { to { transform: translateY(-115vh) rotate(-8deg); } }
+  @media (prefers-reduced-motion: reduce) { .f-balon { display: none; } }
+  .f-crestere { border: 2px solid #8bd17c; background: #f3fbef; }
+  .f-zi-nastere { display: grid; gap: 6px; }
+  .f-zi-nastere select { width: auto; }
   .f-descoperire-in small, .f-descoperire-in p, .f-descoperire-in .f-rand-btn { position: relative; }
   .f-descoperire-raze { position: absolute; left: 50%; top: 70px; width: 420px; height: 420px; margin: -210px 0 0 -210px; background: repeating-conic-gradient(#fff3c4 0 12deg, transparent 12deg 24deg); animation: f-roata-mic 14s linear infinite; opacity: .9; }
   /* 📚 Povești (cititorul animat) și 🌙 noapte bună */

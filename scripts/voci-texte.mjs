@@ -5,19 +5,28 @@
 //   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|adevarate|scriem|benzi|clipuri|tutoriale> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
 //       → propozițiile de rostit ({ limba, text, sursa }), exact cum le caută aplicația
 //   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json> [--litere]
+//       [--tinta <dosar>]: fișierele se pun în alt dosar (vocile care stau doar pe Cloudflare R2, nu în aplicație)
 //       (--litere: și propozițiile deja înregistrate cu o literă singură, de refăcut cu litera spusă românește)
 //       → pune în public/ fișierele gata generate (din <dosar-cache>/<cheie>.mp3, făcute prin MCP-ul ElevenLabs)
 //         și scrie în lipsa.json ce mai trebuie generat (de grupat în loturi cu `voci-lectie.mjs loturi`)
 //
 // Vocea: Kooli băiat (Dede), cu setările din server/kooli-voci.json; cuvintele străine cu modelul lor și limba fixată.
+// Poveștile („povesti”, „adevarate”) le citește Geo, povestitorul (vocea B din kooli-voci.json, cu modelul și setările
+// lui): fișierele lui merg în public/audio/kooli/texte/B/<xx>/<cheie>.mp3 (Flavian, 30.12.2026).
 import { createHash } from 'node:crypto';
-import { mkdir, readFile, writeFile, copyFile, access } from 'node:fs/promises';
+import { mkdir, readFile, writeFile, copyFile, access, link, unlink } from 'node:fs/promises';
+
+// pune înregistrarea în public/ ca legătură fixă (hard link) la fișierul din cache, ca să nu ocupe de două ori discul
+async function pune(sursa, tinta) {
+  await unlink(tinta).catch(() => {});
+  await link(sursa, tinta).catch(() => copyFile(sursa, tinta));
+}
 import { createRequire } from 'node:module';
 import os from 'node:os';
 import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
-import { propozitii, cheie as cheieText, VOCE, limbaScurta } from '../public/js/voce-inregistrata.mjs';
+import { propozitii, cheie as cheieText, VOCE, VOCE_POVESTI, limbaScurta } from '../public/js/voce-inregistrata.mjs';
 import { textVorbit } from '../public/js/manual/clipuri.mjs';
 import { litereRo } from '../public/js/litere-rostite.mjs';
 
@@ -104,7 +113,7 @@ async function colecteazaMuzeu(C) {
     for (const x of d.exponate) {
       C.spune(x.nume, 'muzeu');
       for (const f of x.fapte || []) C.spune(f, 'muzeu');
-      C.spune(`Bravo! ${x.nume} e acum în vitrina ta!`, 'muzeu');
+      C.spune(`Bravo! ${x.nume} ${x.plural ? 'sunt' : 'e'} acum în vitrina ta!`, 'muzeu');
       C.spune(`Corect! ${x.nume}.`, 'muzeu');
       C.spune(`Eram ${x.nume}.`, 'muzeu');
       C.spune(x.ghicitoare, 'muzeu');
@@ -230,14 +239,14 @@ function dateJs(fisier, nume = '__D') {
   vm.runInNewContext(`${src}\n;globalThis.__POVESTI = typeof POVESTI === 'undefined' ? null : POVESTI;`, ctx);
   return ctx;
 }
-/** Poveștile de citit cu clasa, pe tablă (public/js/views/povesti.js): fiecare pagină, propoziție cu propoziție, cum le citește. */
+/** Poveștile de citit cu clasa, pe tablă (public/js/views/povesti.js) și cărțile celor mici (mici/carti.js): fiecare pagină, propoziție cu propoziție, cum le citește Geo. */
 function colecteazaPovesti(C) {
   const faraP = (t) => t.replace(/\p{Extended_Pictographic}|\uFE0F|\u200D/gu, ' ').replace(/[„”«»"]/g, '').replace(/\s+/g, ' ').trim();
   const propP = (t) => t.match(/[^.!?…]+[.!?…]+[”"]?|[^.!?…]+$/g)?.map((x) => x.trim()).filter(Boolean) || [t];
   const carti = [...dateJs('public/js/povesti-date.js').__POVESTI.map((p) => p.pagini.map((g) => g.text))];
   for (const f of require('node:fs').readdirSync(path.join(RADACINA, 'public/js/carti')).filter((x) => /^c\d/.test(x)))
     for (const c of dateJs(`public/js/carti/${f}`).__D) carti.push(c.p.map(([, text]) => text));
-  for (const pagini of carti) for (const text of pagini) for (const p of propP(text)) C.pune(faraP(p), 'ro', 'povesti');
+  for (const pagini of carti) for (const text of pagini) for (const p of propP(text)) C.pune(faraP(p), 'ro', 'povesti', VOCE_POVESTI);
 }
 /** 🇷🇴 Poveștile adevărate citite la școală (public/js/adevarate, în views/povesti.js): paginile, întrebările, variantele, „Știați că?”. */
 function colecteazaAdevarate(C, { clase = null } = {}) {
@@ -247,8 +256,8 @@ function colecteazaAdevarate(C, { clase = null } = {}) {
   for (const f of require('node:fs').readdirSync(dosar).filter((x) => x.endsWith('.js') && !['index.js', 'scene.js'].includes(x)).sort())
     for (const x of dateJs(`public/js/adevarate/${f}`).__D) {
       if (clase && !clase.includes(x.clasa)) continue;
-      for (const [, text] of x.p) for (const p of propP(text)) C.pune(faraP(p), 'ro', 'adevarate');
-      for (const [q, corect, gresite] of x.q) for (const t of [q, corect, ...gresite.split('|')]) C.pune(faraP(t), 'ro', 'adevarate');
+      for (const [, text] of x.p) for (const p of propP(text)) C.pune(faraP(p), 'ro', 'adevarate', VOCE_POVESTI);
+      for (const [q, corect, gresite] of x.q) for (const t of [q, corect, ...gresite.split('|')]) C.pune(faraP(t), 'ro', 'adevarate', VOCE_POVESTI);
     }
 }
 /** ⚡ Kooli Fulger (public/js/benzi/v*.js): casetele, textul de jos și baloanele, propoziție cu propoziție, ca în benzi-cititor.js. */
@@ -411,6 +420,14 @@ const { VOCI_MASCOTE } = await import('../public/js/lectii-animate/comun.mjs');
 // personajele lecțiilor (de ex. Poni la șah): vocea lor din lecții, cu setările profesorului din voci-lectie.mjs
 const SETARI_PERSONAJ = { stability: 0.5, similarity_boost: 0.8, style: 0.25, use_speaker_boost: true, speed: 0.92 };
 function job(p) {
+  if (p.voce && p.voce !== VOCE && VOCI[p.voce]?.id) {
+    // un povestitor din server/kooli-voci.json (Geo = B): vocea, modelul și setările lui, ca pe server (voceCfg)
+    const v = VOCI[p.voce];
+    const curat = K.semne(p.text.normalize('NFC')).replace(/[^\p{L}\p{N}\s.,;:!?'’()%-]/gu, ' ').replace(/\s+/g, ' ').trim();
+    const { text, numar } = K.deRostit(curat);
+    const setari = v.setari || VOCI.setari;
+    return { voce: v.id, model: v.model || VOCI.model, text: text.replace(/\bKooli\b/g, 'Kuli'), setari: numar ? { ...setari, ...SETARI_NUMAR } : setari };
+  }
   if (p.voce && p.voce !== VOCE) {
     const curat = K.semne(p.text.normalize('NFC')).replace(/[^\p{L}\p{N}\s.,;:!?'’()%-]/gu, ' ').replace(/\s+/g, ' ').trim();
     return { voce: VOCI_MASCOTE[p.voce], model: 'eleven_multilingual_v2', text: K.deRostit(curat).text.replace(/\bKooli\b/g, 'Kuli'), setari: SETARI_PERSONAJ };
@@ -456,6 +473,7 @@ if (comanda === 'colecteaza') {
   console.log(`${l.length} propoziții, ${l.reduce((s, p) => s + p.text.length, 0)} caractere → ${iesire}`);
 } else if (comanda === 'aplica') {
   const din = a.din;
+  const BAZA = a.tinta ? path.resolve(a.tinta) : path.join(RADACINA, 'public/audio/kooli/texte');
   // propozițiile cu litere deja refăcute cu numele românesc al literei (ca să nu le mai cerem a doua oară)
   const FIS_REFACUTE = path.join(RADACINA, 'scripts/voci-litere-refacute.json');
   const refacute = new Set(await readFile(FIS_REFACUTE, 'utf8').then(JSON.parse, () => []));
@@ -467,7 +485,7 @@ if (comanda === 'colecteaza') {
       const j = job(p);
       if (!/[\p{L}\p{N}]/u.test(j.text)) continue;
       const k = await cheieText(p.limba, p.text);
-      const tinta = path.join(RADACINA, 'public/audio/kooli/texte', p.voce || VOCE, k.slice(0, 2), `${k}.mp3`);
+      const tinta = path.join(BAZA, p.voce || VOCE, k.slice(0, 2), `${k}.mp3`);
       const c = cheieMcp(j);
       const sursa = path.join(din, `${c}.mp3`);
       // literele rostite românește („bâ”, „pâ”): fișierul vechi, făcut cu litera citită de voce, se înlocuiește
@@ -476,7 +494,7 @@ if (comanda === 'colecteaza') {
       if (await exista(tinta)) {
         if (cuLitere && !refacute.has(k)) {
           if (await exista(sursa)) {
-            await copyFile(sursa, tinta);
+            await pune(sursa, tinta);
             refacute.add(k);
             puse++;
             continue;
@@ -488,11 +506,11 @@ if (comanda === 'colecteaza') {
       }
       if (await exista(sursa)) {
         await mkdir(path.dirname(tinta), { recursive: true });
-        await copyFile(sursa, tinta);
+        await pune(sursa, tinta);
         puse++;
       } else lipsa.set(c, { cheie: c, ...j });
     }
-  await writeFile(FIS_REFACUTE, JSON.stringify([...refacute].sort(), null, 0) + '\n');
+  if (!a.tinta) await writeFile(FIS_REFACUTE, JSON.stringify([...refacute].sort(), null, 0) + '\n');
   const l = [...lipsa.values()];
   if (a.lista) await writeFile(a.lista, JSON.stringify(l) + '\n');
   const car = l.reduce((s, j) => s + j.text.length, 0);

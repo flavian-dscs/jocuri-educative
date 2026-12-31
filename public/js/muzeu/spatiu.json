@@ -1004,6 +1004,7 @@
     {
       "id": "pleiadele",
       "nume": "Pleiadele (Cloșca cu Pui)",
+      "plural": true,
       "emoji": "🐣",
       "categorie": "soare-stele",
       "din_romania": true,
@@ -1188,6 +1189,7 @@
     {
       "id": "norii-lui-magellan",
       "nume": "Norii lui Magellan",
+      "plural": true,
       "emoji": "☁️",
       "categorie": "soare-stele",
       "date": [
@@ -1280,6 +1282,7 @@
     {
       "id": "stalpii-creatiei",
       "nume": "Stâlpii Creației",
+      "plural": true,
       "emoji": "🏛️",
       "categorie": "soare-stele",
       "date": [
@@ -1311,6 +1314,7 @@
     {
       "id": "petele-solare",
       "nume": "Petele solare",
+      "plural": true,
       "emoji": "🌞",
       "categorie": "soare-stele",
       "date": [
@@ -2020,6 +2024,7 @@
     {
       "id": "inelele-lui-saturn",
       "nume": "Inelele lui Saturn",
+      "plural": true,
       "emoji": "💫",
       "categorie": "planete",
       "date": [
@@ -2110,6 +2115,7 @@
     {
       "id": "calotele-polare-marte",
       "nume": "Calotele polare ale lui Marte",
+      "plural": true,
       "emoji": "🧊",
       "categorie": "planete",
       "date": [
@@ -2356,6 +2362,7 @@
     {
       "id": "maxwell-montes",
       "nume": "Munții Maxwell",
+      "plural": true,
       "emoji": "⛰️",
       "categorie": "planete",
       "date": [
@@ -2416,6 +2423,7 @@
     {
       "id": "furtunile-de-praf-marte",
       "nume": "Furtunile de praf de pe Marte",
+      "plural": true,
       "emoji": "🌪️",
       "categorie": "planete",
       "date": [
@@ -2477,6 +2485,7 @@
     {
       "id": "inelele-lui-jupiter",
       "nume": "Inelele lui Jupiter",
+      "plural": true,
       "emoji": "⭕",
       "categorie": "planete",
       "date": [
@@ -2507,6 +2516,7 @@
     {
       "id": "anotimpurile",
       "nume": "Anotimpurile",
+      "plural": true,
       "emoji": "🍂",
       "categorie": "planete",
       "date": [
@@ -3238,6 +3248,7 @@
     {
       "id": "fazele-lunii",
       "nume": "Fazele Lunii",
+      "plural": true,
       "emoji": "🌓",
       "categorie": "luna-comete",
       "date": [
@@ -3999,6 +4010,7 @@
     {
       "id": "stelele-cazatoare",
       "nume": "Stelele căzătoare (meteorii)",
+      "plural": true,
       "emoji": "🌠",
       "categorie": "luna-comete",
       "date": [
@@ -4029,6 +4041,7 @@
     {
       "id": "geminidele",
       "nume": "Geminidele",
+      "plural": true,
       "emoji": "🎇",
       "categorie": "luna-comete",
       "date": [
@@ -4059,6 +4072,7 @@
     {
       "id": "leonidele",
       "nume": "Leonidele",
+      "plural": true,
       "emoji": "🦁",
       "categorie": "luna-comete",
       "date": [
@@ -4275,6 +4289,7 @@
     {
       "id": "mareele",
       "nume": "Mareele",
+      "plural": true,
       "emoji": "🌊",
       "categorie": "luna-comete",
       "date": [
@@ -5422,23 +5437,23 @@
         ["🪐 Ce studiază", "planeta Jupiter"],
         ["🗓️ A ajuns la Jupiter", "4 iulie 2016"],
         ["☀️ Energie", "trei panouri solare mari"],
-        ["🧱 Pasageri neobișnuiți", "trei figurine de LEGO"]
+        ["🧱 Pasageri neobișnuiți", "trei figurine mici de aluminiu"]
       ],
       "fapte": [
         "Juno este o sondă care se rotește în jurul lui Jupiter din iulie 2016.",
         "Trece pe deasupra polilor lui Jupiter și a descoperit acolo grupuri de furtuni uriașe, ca niște flori.",
         "Funcționează cu energie de la Soare, prin trei panouri solare mari, deși Jupiter e foarte departe.",
-        "La bord are trei figurine de LEGO: Galileo, zeul Jupiter și zeița Juno.",
+        "La bord are trei figurine mici de aluminiu: Galileo, zeul Jupiter și zeița Juno.",
         "Are și o plăcuță în amintirea lui Galileo, care a descoperit sateliții lui Jupiter.",
         "Pozele lui Juno sunt prelucrate și de oameni obișnuiți, din toată lumea, care fac din ele adevărate picturi."
       ],
-      "ghicitoare": "Sunt o sondă care se rotește în jurul lui Jupiter și am la bord trei figurine de LEGO. Cine sunt eu?",
+      "ghicitoare": "Sunt o sondă care se rotește în jurul lui Jupiter și am la bord trei figurine mici de aluminiu. Cine sunt eu?",
       "intrebari": [
         { "enunt": "Ce planetă studiază sonda Juno?", "corect": "Jupiter", "gresite": ["Saturn", "Marte", "Neptun"], "explicatie": "Juno se rotește în jurul lui Jupiter din 2016." },
-        { "enunt": "Ce figurine are Juno la bord?", "corect": "Trei figurine de LEGO", "gresite": ["O păpușă de cârpă", "Un ursuleț de pluș", "Nicio figurină"], "explicatie": "Juno are la bord trei figurine de LEGO." },
+        { "enunt": "Ce figurine are Juno la bord?", "corect": "Trei figurine mici de aluminiu", "gresite": ["O păpușă de cârpă", "Un ursuleț de pluș", "Nicio figurină"], "explicatie": "Juno are la bord trei figurine mici de aluminiu." },
         { "enunt": "De unde își ia Juno energia?", "corect": "De la Soare, prin panouri solare", "gresite": ["Din benzină", "Din cărbune", "Din vânt"], "explicatie": "Juno funcționează cu trei panouri solare mari." },
         { "enunt": "Ce a descoperit Juno la polii lui Jupiter?", "corect": "Grupuri de furtuni uriașe", "gresite": ["Păduri", "Lacuri cu apă", "Orașe"], "explicatie": "La polii lui Jupiter se învârt grupuri de furtuni uriașe." },
-        { "enunt": "Pe cine înfățișează una dintre figurinele LEGO?", "corect": "Pe Galileo", "gresite": ["Pe Neil Armstrong", "Pe Gagarin", "Pe Eminescu"], "explicatie": "Figurinele îi înfățișează pe Galileo, pe zeul Jupiter și pe zeița Juno." },
+        { "enunt": "Pe cine înfățișează una dintre figurinele de la bord?", "corect": "Pe Galileo", "gresite": ["Pe Neil Armstrong", "Pe Gagarin", "Pe Eminescu"], "explicatie": "Figurinele îi înfățișează pe Galileo, pe zeul Jupiter și pe zeița Juno." },
         { "enunt": "În ce zi a ajuns Juno la Jupiter?", "corect": "Pe 4 iulie 2016", "gresite": ["Pe 20 iulie 1969", "Pe 25 decembrie 2021", "Pe 1 ianuarie 2000"], "explicatie": "Juno a intrat pe orbita lui Jupiter pe 4 iulie 2016.", "greu": true },
         { "enunt": "Cine prelucrează pozele lui Juno?", "corect": "Și oameni obișnuiți din toată lumea", "gresite": ["Doar un robot", "Nimeni", "Doar astronauții de pe Lună"], "explicatie": "Pozele lui Juno sunt la dispoziția tuturor, iar mulți oameni le prelucrează.", "greu": true }
       ]

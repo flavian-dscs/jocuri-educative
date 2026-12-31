@@ -45,6 +45,10 @@ button:focus-visible { outline: 4px solid #1f5fd1; outline-offset: 3px; }
 .m-casute { width: min(100%, 640px); display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 14px; }
 @media (min-width: 600px) { .m-casute { grid-template-columns: repeat(4, 1fr); } }
 .m-casuta { aspect-ratio: 1; border: 0; border-radius: 30px; font-size: clamp(44px, 12vw, 62px); box-shadow: var(--m-umbra); cursor: pointer; }
+.m-casute-incuiate .m-casuta { position: relative; filter: grayscale(.8); opacity: .55; }
+.m-lacat-mic { position: absolute; right: 6px; bottom: 4px; font-size: .42em; filter: none; }
+.m-start.m-sari { animation: m-sari .6s ease-in-out 2; }
+@keyframes m-sari { 30% { transform: translateY(-14px) scale(1.04); } 60% { transform: translateY(0); } }
 .c-povesti { background: #ffd6e0; } .c-gandesc { background: #d6e8ff; } .c-numaram { background: #fff0b3; } .c-animale { background: #d7f5cf; } .c-colorez { background: #ecdcff; } .c-joaca { background: linear-gradient(135deg, #ffe3c7, #d6f3ff); } .c-atelier { background: linear-gradient(135deg, #ffd6e0, #fff0b3); } .c-desene { background: linear-gradient(135deg, #d6e0ff, #ffe0d6); } .c-experimente { background: linear-gradient(135deg, #d6f3ff, #d7f5cf); }
 .m-luna { border: 0; border-radius: 50%; width: 92px; height: 92px; font-size: 48px; background: #2d2f6b; box-shadow: var(--m-umbra); cursor: pointer; }
 .m-luna.mare { width: auto; padding: 0 28px; border-radius: 46px; color: #fff; }
@@ -481,3 +485,17 @@ body.m-proiector .m-atelier-scena { width: min(100%, calc((100dvh - 250px) * var
   .m-masura .m-bataie .m-emo { font-size: 23px; } .m-masura .m-bataie .m-forma { width: 30px; height: 30px; }
 }
 .m-btn.m-mai-departe:not(.mare) { font-size: 34px; padding: 6px 18px; }
+
+/* 🎂 ziua copilului (dacă părintele a pus-o): tortul mare și baloanele care urcă */
+.m-ziua { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; gap: 12px; width: min(92vw, 520px); margin: 6px auto; padding: 14px 18px; border: 0; border-radius: 22px; background: linear-gradient(135deg, #ffe3f1, #fff4c9); cursor: pointer; font: inherit; }
+.m-ziua-tort { font-size: clamp(48px, 12vw, 72px); animation: m-ziua-tort 1.6s ease-in-out infinite; }
+.m-ziua-text { font-size: 1.3rem; font-weight: 800; color: #b02a6b; }
+.m-balon { position: absolute; bottom: -50px; font-size: 2rem; pointer-events: none; animation: m-urca 4.5s ease-in infinite; }
+@keyframes m-urca { to { transform: translateY(-220px); opacity: 0; } }
+@keyframes m-ziua-tort { 50% { transform: scale(1.12) rotate(-4deg); } }
+@media (prefers-reduced-motion: reduce) { .m-balon, .m-ziua-tort { animation: none; } .m-balon { display: none; } }
+/* 🌱 „A trecut la grupa următoare?” și ✏️ prenumele în setările părintelui */
+.m-crestere { border: 2px solid #8bd17c; background: #f3fbef; }
+.m-profil { display: grid; gap: 12px; }
+.m-profil label { display: grid; gap: 4px; font-weight: 700; }
+.m-profil input:not([type=radio]), .m-profil select { font: inherit; padding: 10px 12px; border: 2px solid #d7d3ef; border-radius: 12px; }

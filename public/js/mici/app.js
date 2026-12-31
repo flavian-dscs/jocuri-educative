@@ -27,6 +27,7 @@ import { spune, opreste, vorbitor, ton } from './voce.js';
 import { joc } from './jocuri.js';
 import { tineApasat } from './noapte.js';
 import { stat, carligPremium } from '../stat.js';
+import { pazaProfil } from '../un-dispozitiv.mjs';
 
 const app = document.getElementById('app');
 let EU = null;
@@ -70,7 +71,21 @@ async function porneste() {
   // pentru …” sau în primele minute după intrare, copilul ajungea la setări și la abonamente fără PIN)
   if (EU.zona) { await api('/pin/inchide', {}).catch(() => {}); EU.zona = false; }
   setInterval(puls, 20000);
+  pazesteProfilul();
   acasa(true);
+}
+
+// 📱 un profil de copil pe un singur dispozitiv o dată (../un-dispozitiv.mjs): cine deschide profilul îl ia; aici, dacă
+// s-a deschis pe alt dispozitiv, apare un mesaj liniștit cu un buton care îl ia înapoi (nimeni nu rămâne blocat)
+const paza = pazaProfil(api);
+const pazesteProfilul = () => paza.porneste(COPIL.id, { laPreluat: profilPreluat });
+function profilPreluat(prenume) {
+  inActivitate = false;
+  pagina(h('div', { class: 'm-card' },
+    h('div', { class: 'm-mare' }, '📱'),
+    h('p', {}, `Profilul lui ${prenume || COPIL.first_name} s-a deschis pe alt dispozitiv.`),
+    h('button', { class: 'm-btn mare', type: 'button', onclick: () => (pazesteProfilul(), acasa()) }, '▶ Continuă aici'),
+    h('button', { class: 'm-link', type: 'button', onclick: () => laFamilie() }, '← Alt profil')));
 }
 
 function pagina(...copii) {
@@ -149,23 +164,55 @@ function acasa(prima = false) {
     h('div', { class: 'm-kooli m-kooli-rand' },
       h('button', { class: `m-poienita-btn ${noi ? 'nou' : ''}`, type: 'button', 'aria-label': 'Poienița lui Kooli', onclick: () => deschidePoienita() }, '🌼'),
       kooli(120), h('span')),
+    COPIL.ziua_azi ? ziuaMea() : null, // 🎂 de ziua lui (dacă părintele a pus-o): tort, baloane și „La mulți ani!”
     STARE.gradinita ? cardGradinita() : null,
     butonSezon(), // 🌸 sărbătoarea care vine (Mărțișorul, 1 Iunie…): sezon/mici.js, la nevoie
     h('button', { class: 'm-start', type: 'button', 'aria-label': 'Drumul zilei', onclick: () => pasDrum(drum.pas) },
       drum.tema ? h('span', { class: 'm-drum-tema', 'aria-hidden': 'true' }, drum.tema.emoji || '🌉') : null,
       h('span', { class: 'm-pietre' }, ...drum.pasi.map((d, i) => h('span', { class: `${i < drum.pas ? 'facut' : i === drum.pas ? 'acum' : ''} ${d.tema ? 'tema' : ''}` }, d.ic))),
       h('span', { class: 'm-play' }, drum.pas >= drum.pasi.length ? '🌟' : '▶')),
-    STARE.setari.joaca_libera ? h('nav', { class: 'm-casute' }, ...[...CASUTE, ...(EU?.desene ? [['desene', '📺', 'Desene cu Kooli']] : [])].map(([id, ic, nume]) =>
-      h('button', { class: `m-casuta c-${id}`, type: 'button', 'aria-label': nume, onclick: () => deschide(id) }, ic))) : null,
+    casute(drum),
     STARE.noapte?.pornita && STARE.noapte.poate && deSeara() ? h('button', { class: 'm-luna', type: 'button', 'aria-label': 'Povestea de noapte', onclick: noapte }, '🌙') : null,
   );
-  urechea = () => spune(salut(), SPUNE.bineAiVenit);
+  urechea = () => (COPIL.ziua_azi ? spune(SPUNE.laMultiAni, salut()) : spune(salut(), SPUNE.bineAiVenit));
   if (prima) {
     if (navigator.userActivation && !navigator.userActivation.hasBeenActive) {
       // browserul nu lasă sunetul înainte de prima atingere: Kooli salută la prima atingere
       document.addEventListener('pointerdown', () => setTimeout(() => !inActivitate && urechea?.(), 50), { once: true });
     } else urechea();
   }
+}
+
+/** 🎂 Ziua copilului: un tort mare (atins: „La mulți ani!”, vocea înregistrată) și baloane care urcă. Textul e pentru părinte. */
+function ziuaMea() {
+  const z = h('button', { class: 'm-ziua', type: 'button', 'aria-label': `La mulți ani, ${COPIL.first_name}!`, onclick: () => (ton('atinge'), spune(SPUNE.laMultiAni)) },
+    h('span', { class: 'm-ziua-tort', 'aria-hidden': 'true' }, '🎂'),
+    h('span', { class: 'm-ziua-text' }, `La mulți ani, ${COPIL.first_name}!`));
+  for (let k = 0; k < 8; k++) z.append(h('span', { class: 'm-balon', 'aria-hidden': 'true', style: { left: `${5 + k * 12}%`, animationDelay: `${(k % 4) * 0.7}s` } }, '🎈'));
+  return z;
+}
+
+// 🎈 joaca liberă (căsuțele), cum a ales părintele: oprită, mereu deschisă sau deschisă după ▶ drumul zilei.
+// Încuiate, căsuțele se văd estompate, cu 🔒: o atingere arată (cu sunet și cu ▶ care sare) că întâi vine drumul zilei.
+function casuteDeschise(drum = drumAzi()) {
+  const mod = STARE.setari.joaca_mod || (STARE.setari.joaca_libera ? 'mereu' : 'oprita');
+  return mod === 'mereu' || (mod === 'dupa_drum' && drum.pas >= drum.pasi.length);
+}
+function casute(drum) {
+  const mod = STARE.setari.joaca_mod || (STARE.setari.joaca_libera ? 'mereu' : 'oprita');
+  if (mod === 'oprita') return null;
+  const lista = [...CASUTE, ...(EU?.desene ? [['desene', '📺', 'Desene cu Kooli']] : [])];
+  if (casuteDeschise(drum)) return h('nav', { class: 'm-casute' }, ...lista.map(([id, ic, nume]) =>
+    h('button', { class: `m-casuta c-${id}`, type: 'button', 'aria-label': nume, onclick: () => deschide(id) }, ic)));
+  const arataDrumul = () => {
+    ton('atinge');
+    const start = document.querySelector('.m-start');
+    start?.classList.remove('m-sari');
+    void start?.offsetWidth; // ca animația să pornească din nou
+    start?.classList.add('m-sari');
+  };
+  return h('nav', { class: 'm-casute m-casute-incuiate', 'aria-label': 'Căsuțele se deschid după drumul zilei' }, ...lista.map(([id, ic, nume]) =>
+    h('button', { class: `m-casuta c-${id}`, type: 'button', 'aria-label': `${nume}: întâi drumul zilei`, onclick: arataDrumul }, ic, h('span', { class: 'm-lacat-mic', 'aria-hidden': 'true' }, '🔒'))));
 }
 
 /** 🌸 Locul butonului de sezon: rămâne gol în afara perioadei unui pachet (modulul se încarcă după ecran). */
@@ -208,7 +255,7 @@ async function aziLaGradinita() {
     ];
     if (z.weekend) parti.push(h('p', { class: 'm-text-parinte' }, `Pentru weekend: ${z.weekend.titlu}. ${z.weekend.cum}`));
     if (z.joc) parti.push(...jocGradinita(z.joc, aziGr.A));
-    if (STARE.setari.joaca_libera && z.activitati.length) {
+    if (casuteDeschise() && z.activitati.length) {
       parti.push(h('div', { class: 'm-azi-activitati' }, ...z.activitati.map((a) => h('button', {
         class: `m-joc-joaca c-${a.casuta}`, type: 'button', 'aria-label': a.eticheta,
         onclick: () => deschide(a.casuta, () => aziLaGradinita(), a.deschide ? { deschide: a.deschide } : {}),
@@ -493,6 +540,63 @@ function sectiuneGradinita(nume) {
   return loc;
 }
 
+const LUNI_AN = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
+const ziText = (ll) => (ll ? `${Number(ll.slice(3))} ${LUNI_AN[Number(ll.slice(0, 2)) - 1]}` : '');
+const actualizeaza = (copil) => { Object.assign(COPIL, copil); const i = EU.copii.findIndex((c) => c.id === copil.id); if (i >= 0) EU.copii[i] = COPIL; };
+/** 🌱 De la 1 septembrie, o dată pe an (până răspunde părintele): „A trecut … la grupa următoare? Are acum … ani?”.
+ *  Doar cu „Da”, niciodată singur; „Nu acum” = nu mai întrebăm anul acesta (vârsta se schimbă oricând mai jos). */
+function crestereMici() {
+  const q = COPIL.crestere;
+  if (!q || q.fel !== 'varsta') return null;
+  const raspunde = async (raspuns) => {
+    try {
+      const r = await api(`/copii/${COPIL.id}/crestere`, { raspuns });
+      actualizeaza(r.copil);
+      STARE = await api(`/copii/${COPIL.id}/mici`);
+      setariParinte(h('div', { class: 'm-ok' }, raspuns === 'da' ? `🎉 Gata: ${COPIL.first_name} are ${COPIL.varsta} ani; jocurile se potrivesc noii vârste.` : 'Bine, nu mai întrebăm anul acesta. Vârsta se poate schimba oricând, mai jos.'));
+    } catch (e) {
+      setariParinte(h('div', { class: 'm-eroare' }, e.message));
+    }
+  };
+  return h('section', { class: 'm-set m-crestere' },
+    h('h2', {}, `🧸 A trecut ${COPIL.first_name} la grupa următoare? Are acum ${q.nou} ani?`),
+    h('p', {}, `A început un an nou de grădiniță. Cu „Da”, jocurile se potrivesc vârstei de ${q.nou} ani. Nu schimbăm nimic fără dumneavoastră; cu „Nu acum” nu mai întrebăm anul acesta.`),
+    h('div', { class: 'm-alegeri' },
+      h('button', { class: 'm-btn', type: 'button', onclick: () => raspunde('da') }, `✅ Da, are ${q.nou} ani`),
+      h('button', { class: 'm-alege', type: 'button', onclick: () => raspunde('nu') }, 'Nu acum')));
+}
+/** ✏️ Prenumele (corectat dacă a fost scris greșit), fată/băiat și 🎂 ziua de naștere, opțională, fără an. */
+function profilMici() {
+  const c = COPIL;
+  if (!c.din_familie) return null;
+  const [ll, zz] = c.zi_nastere ? c.zi_nastere.split('-').map(Number) : [0, 0];
+  const mesaj = h('div', {});
+  const zi = h('select', { name: 'zi', 'aria-label': 'Ziua' }, h('option', { value: '' }, 'ziua'), Array.from({ length: 31 }, (_, i) => h('option', { value: i + 1, selected: i + 1 === zz }, i + 1)));
+  const luna = h('select', { name: 'luna', 'aria-label': 'Luna' }, h('option', { value: '' }, 'luna'), LUNI_AN.map((n, i) => h('option', { value: i + 1, selected: i + 1 === ll }, n)));
+  const f = h('form', { class: 'm-profil' },
+    h('label', {}, 'Prenumele', h('input', { name: 'first_name', required: true, maxLength: 40, autocomplete: 'off', value: c.first_name })),
+    h('div', { class: 'm-alegeri' },
+      h('label', { class: 'm-comutator' }, h('input', { type: 'radio', name: 'gender', value: 'F', checked: c.gender === 'F' }), h('span', {}, '👧 Fată')),
+      h('label', { class: 'm-comutator' }, h('input', { type: 'radio', name: 'gender', value: 'M', checked: c.gender === 'M' }), h('span', {}, '👦 Băiat'))),
+    h('p', {}, h('b', {}, '🎂 Ziua de naștere (opțional): '), `doar ziua și luna, fără an. O cerem ca să-i facem o bucurie de ziua ${c.gender === 'F' ? 'ei' : 'lui'}: în ziua aceea, ${c.first_name} vede un tort și baloane, iar Kooli îi spune „La mulți ani!”.`),
+    h('div', { class: 'm-alegeri' }, zi, luna, h('button', { class: 'm-alege', type: 'button', onclick: () => ((zi.value = ''), (luna.value = '')) }, 'Fără zi de naștere')),
+    mesaj,
+    h('button', { class: 'm-btn', type: 'submit' }, '💾 Salvează'));
+  f.onsubmit = async (ev) => {
+    ev.preventDefault();
+    if (!zi.value !== !luna.value) return mesaj.replaceChildren(h('div', { class: 'm-eroare' }, 'La ziua de naștere alegeți și ziua, și luna (sau „Fără zi de naștere”).'));
+    const v = Object.fromEntries(new FormData(f));
+    try {
+      const r = await api(`/copii/${c.id}`, { first_name: v.first_name, gender: v.gender, zi_nastere: zi.value && luna.value ? `${luna.value}-${zi.value}` : '' }, 'PUT');
+      actualizeaza(r.copil);
+      setariParinte(h('div', { class: 'm-ok' }, `Salvat ✓ ${COPIL.first_name}${COPIL.zi_nastere ? ` · 🎂 ${ziText(COPIL.zi_nastere)}` : ''}`));
+    } catch (e) {
+      mesaj.replaceChildren(h('div', { class: 'm-eroare' }, e.message));
+    }
+  };
+  return h('section', { class: 'm-set' }, h('h2', {}, `✏️ Prenumele și ziua de naștere`), f);
+}
+
 async function setariParinte(mesaj = null) {
   document.body.classList.add('m-adult');
   let culcare = null; // ora de culcare: aceeași setare ca la școlari (server/setari-copil.js)
@@ -537,6 +641,8 @@ async function setariParinte(mesaj = null) {
       h('button', { class: 'm-btn', type: 'button', onclick: () => location.assign(`/mici?copil=${COPIL.id}`) }, `🧸 Deschideți pentru ${nume}`)),
     h('h1', {}, `Setările pentru ${nume}`),
     mesaj,
+    crestereMici(),
+    profilMici(),
     h('section', { class: 'm-set' },
       h('h2', {}, `📚 Împreună cu ${nume}`),
       h('p', {}, 'Ideea zilei pe săptămâni, povești de citit cu voce tare, rutinele, emoțiile și siguranța. Le citiți dumneavoastră, copilul ascultă și arată răspunsul.'),
@@ -554,11 +660,16 @@ async function setariParinte(mesaj = null) {
       h('h2', {}, 'Minute pe zi'),
       h('p', {}, `Astăzi: ${minUsate} din ${s.minute} minute folosite. La cei mici timpul este mereu limitat: o sesiune scurtă, care se încheie liniștit, îi face bine. Când se termină minutele, activitatea începută se încheie, apoi Kooli își ia la revedere.`),
       alegere([5, 10, 15, 20], s.minute, (v) => salveaza({ minute: v }), (v) => (s.minute_voie.includes(v) ? `${v} min` : `${v} min ⭐`), (v) => !s.minute_voie.includes(v)),
-      s.premium ? null : h('p', { class: 'm-mic' }, '15 și 20 de minute pe zi sunt în Premium.')),
+      s.premium ? null : h('p', { class: 'm-mic' }, '20 de minute pe zi sunt în Premium.')),
     h('section', { class: 'm-set' },
       h('h2', {}, 'Joaca liberă'),
-      comutator('joaca_libera', s.setari.joaca_libera, `${nume} poate alege singur(ă) căsuțele: Povești, Gândesc, Numărăm, Animale, Colorăm, Joacă (puzzle, umbre, perechi, orchestra, jocuri de mișcare și misiuni prin casă) și Construim (atelierul cu piese).`),
-      h('p', { class: 'm-mic' }, 'Dacă o opriți, rămâne doar ▶ drumul zilei: 4 pași, alt traseu în fiecare zi (6 trasee care se rotesc), mereu cu o poveste, un joc din 🎪 Joacă și o construcție din 🧱 Construim. Dacă ați legat copilul de grădiniță, drumul ia jocurile temei săptămânii.'),
+      h('p', {}, `Căsuțele pe care ${nume} le alege singur(ă): Povești, Gândesc, Numărăm, Animale, Colorăm, Joacă (puzzle, umbre, perechi, orchestra, jocuri de mișcare și misiuni prin casă), Construim (atelierul cu piese) și Experimente.`),
+      alegere(['mereu', 'dupa_drum', 'oprita'], s.setari.joaca_mod || (s.setari.joaca_libera ? 'mereu' : 'oprita'), (v) => salveaza({ joaca_mod: v }),
+        (v) => ({ mereu: 'Mereu deschise', dupa_drum: 'După drumul zilei', oprita: 'Oprite' })[v]),
+      s.setari.joaca_mod === 'dupa_drum'
+        ? h('p', { class: 'm-mic' }, `Căsuțele stau încuiate (🔒) până când ${nume} termină ▶ drumul zilei; apoi rămân deschise toată ziua. Minutele pe zi rămân aceleași.`)
+        : null,
+      h('p', { class: 'm-mic' }, 'Dacă le opriți, rămâne doar ▶ drumul zilei: 4 pași, alt traseu în fiecare zi (6 trasee care se rotesc), mereu cu o poveste, un joc din 🎪 Joacă și o construcție din 🧱 Construim. Dacă ați legat copilul de grădiniță, drumul ia jocurile temei săptămânii.'),
       h('p', { class: 'm-mic m-drum-azi' }, `Drumul de azi: ${descrieDrum(drumulDeAzi())}.`)),
     h('section', { class: 'm-set' },
       h('h2', {}, '🌙 Povestea de noapte'),
@@ -571,12 +682,13 @@ async function setariParinte(mesaj = null) {
       alegere([null, ...culcare.culcare_opt], culcare.alese.culcare ?? null, (v) => salveazaOra({ culcare: v }), (v) => (v ? `de la ${ora(v)}` : 'Oprită')),
       culcare.alese.culcare ? h('div', {}, h('p', {}, 'Se redeschide dimineața la:'),
         alegere(culcare.trezire_opt, culcare.alese.trezire, (v) => salveazaOra({ trezire: v }), ora)) : null) : null,
-    s.premium ? h('section', { class: 'm-set premium' }, h('h2', {}, '⭐ Premium este activ'), h('p', {}, 'Mulțumim! Aveți 15 sau 20 de minute pe zi și povestea de noapte în fiecare seară.'))
+    s.premium ? h('section', { class: 'm-set premium' }, h('h2', {}, `⭐ Premium este activ pentru ${nume}`), h('p', {}, 'Mulțumim! Aveți până la 20 de minute pe zi și povestea de noapte în fiecare seară.'))
       : h('section', { class: 'm-set premium' },
         h('h2', {}, '⭐ Ce aduce Premium pentru cei mici'),
         h('ul', {},
-          h('li', {}, '15 sau 20 de minute pe zi (în loc de 10)'),
+          h('li', {}, '20 de minute pe zi (în loc de 15)'),
           h('li', {}, 'o poveste de noapte în fiecare seară (în loc de una pe săptămână)'),),
+        h('p', { class: 'm-mic' }, `Premium se alege pe copil, în zona părintelui, la „⭐ Planul dumneavoastră”: bifați copiii pentru care îl vreți (și pe ${nume}).`),
         h('p', { class: 'm-mic' }, 'Copilul nu vede niciodată oferte: doar dumneavoastră, aici.'),
         h('button', { class: 'm-btn', type: 'button', onclick: () => (carligPremium('mici_setari', 'apasat'), laFamilie('?zona=1')) }, '⭐ Vedeți abonamentele')),
   ));

@@ -438,10 +438,10 @@
   // ---------- citire cu voce tare (pentru cei mici, care încă silabisesc) ----------
   /** Textul de rostit: fără emoji, cu semnele de calcul spuse în cuvinte. */
   // un semn singur, ca variantă de răspuns, îl spunem pe nume
-  const SEMN_SINGUR = { '<': 'Semnul mai mic', '>': 'Semnul mai mare', '=': 'Semnul: egal', '+': 'Semnul plus', '-': 'Semnul minus', '−': 'Semnul minus', '×': 'Semnul ori', ':': 'Semnul împărțit', '≤': 'Semnul mai mic sau egal', '≥': 'Semnul mai mare sau egal' };
+  const SEMN_SINGUR = { __proto__: null, '<': 'Semnul mai mic', '>': 'Semnul mai mare', '=': 'Semnul: egal', '+': 'Semnul plus', '-': 'Semnul minus', '−': 'Semnul minus', '×': 'Semnul ori', ':': 'Semnul împărțit', '≤': 'Semnul mai mic sau egal', '≥': 'Semnul mai mare sau egal' };
   // „Ce literă lipsește? p_ine”: cuvântul cu o literă lipsă îl spunem pe litere, iar locul gol e „liniuță”
   // („pe, liniuță, i, en, e”). Citit întreg, vocea lipea literele („pine”) sau inventa un cuvânt („sw_ng” → „switching”).
-  const NUME_LITERE = { a: 'a', b: 'be', c: 'ce', d: 'de', e: 'e', f: 'ef', g: 'ge', h: 'haș', i: 'i', j: 'je', k: 'ca', l: 'el', m: 'em', n: 'en', o: 'o', p: 'pe', q: 'chiu', r: 'er', s: 'es', t: 'te', u: 'u', v: 've', w: 'dublu ve', x: 'ics', y: 'i grec', z: 'ze', ă: 'ă', â: 'â', î: 'î', ș: 'șe', ş: 'șe', ț: 'țe', ţ: 'țe' };
+  const NUME_LITERE = { __proto__: null, a: 'a', b: 'be', c: 'ce', d: 'de', e: 'e', f: 'ef', g: 'ge', h: 'haș', i: 'i', j: 'je', k: 'ca', l: 'el', m: 'em', n: 'en', o: 'o', p: 'pe', q: 'chiu', r: 'er', s: 'es', t: 'te', u: 'u', v: 've', w: 'dublu ve', x: 'ics', y: 'i grec', z: 'ze', ă: 'ă', â: 'â', î: 'î', ș: 'șe', ş: 'șe', ț: 'țe', ţ: 'țe' };
   const peLitere = (t) => String(t).replace(/[„“"«]?(\p{L}*)_(\p{L}*)[”"»]?/gu, (tot, a, b) => {
     if (!a && !b) return tot;
     const litere = (x) => [...x.toLowerCase()].map((l) => NUME_LITERE[l] || l);
@@ -482,7 +482,7 @@
         // „5 s, 2 z, 3 u” (sute, zeci, unități)
         .replace(/(\d+)\s*s\s*,\s*(\d+)\s*z\s*,\s*(\d+)\s*u\b/g, (_, a, b, c) => [[a, 'sută', 'sute'], [b, 'zece', 'zeci'], [c, 'unitate', 'unități']].map(([n, u1, um]) => (Number(n) === 1 ? `o ${u1}` : `${cuv(Number(n), true)} ${de(Number(n))}${um}`)).join(', '))
         // „= ? kg” → „= câte kilograme”
-        .replace(/\?\s*(mm|cm|dm|km|kg|mg|ml|dl|cl|min|m|g|l|h)(?![\p{L}\d²³])/gu, (_, u) => `${MAS[u][2] ? 'câte' : 'câți'} ${MAS[u][1]}`)
+        .replace(/(?<!\p{L})\?\s*(mm|cm|dm|km|kg|mg|ml|dl|cl|min|m|g|l|h)(?![\p{L}\d²³’'])/gu, (_, u) => `${MAS[u][2] ? 'câte' : 'câți'} ${MAS[u][1]}`)
         // unități de măsură: „53 m” → „cincizeci și trei de metri”, „6 m²” → „șase metri pătrați”
         .replace(/(\d+)(?:,(\d+))?\s*(mm|cm|dm|km|m)²/g, (_, n, z, u) => `${cuUnitate(Number(n), z, MAS[u])} ${Number(n) === 1 && !z ? 'pătrat' : 'pătrați'}`)
         .replace(/(\d+)(?:,(\d+))?\s*(mm|cm|dm|km|kg|mg|ml|dl|cl|min|m|g|l|h)(?![\p{L}\d²³])/gu, (_, n, z, u) => cuUnitate(Number(n), z, MAS[u]))
