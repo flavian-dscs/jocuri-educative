@@ -241,7 +241,8 @@ function poateCereNou(cine) {
 }
 
 /** MP3-ul cu textul, cu vocea lui Kooli (M / F), sau null (fără cheie, text gol, prea multe cereri noi). */
-async function voceText(text, voce, cine = 'oricine') {
+/** opt.doarGata: doar o înregistrare păstrată deja (nu se cere voce nouă). */
+async function voceText(text, voce, cine = 'oricine', opt = {}) {
   const curatat = textCurat(text);
   if (!curatat || !/[\p{L}\p{N}]/u.test(curatat)) return null;
   const { text: t, norm, numar } = deRostit(curatat);
@@ -251,6 +252,7 @@ async function voceText(text, voce, cine = 'oricine') {
   const setari = cfg.setari || VOCI.setari;
   const gata = one('SELECT mp3 FROM voce_text WHERE voce = ? AND text = ?', id, cheieDb);
   if (gata) return Buffer.from(gata.mp3);
+  if (opt.doarGata) return null;
   const cheie = process.env.ELEVENLABS_API_KEY;
   if (!cheie) return null;
   const k = `${id}|${cheieDb}`;

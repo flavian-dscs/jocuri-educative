@@ -56,6 +56,10 @@ function stareLimba(lang) {
   return stari.get(lang);
 }
 
+/** Are dispozitivul limba pentru recunoașterea DOAR pe dispozitiv? ('available' | 'downloadable' | … | 'unavailable').
+ *  O folosește și 📖 Citesc cu voce tare (citire-voce.js), pentru limba română. */
+export const stareLimbaLocala = (lang) => stareLimba(lang);
+
 /**
  * Starea pe acest dispozitiv pentru o materie (engleza, franceza, germana, spaniola, italiana):
  * { lang, stare: 'gata' | 'descarca' | 'nu' }. „descarca” = dispozitivul poate aduce limba (o singură dată).
