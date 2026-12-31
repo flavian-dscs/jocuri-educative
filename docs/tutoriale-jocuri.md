@@ -61,7 +61,7 @@ Cerut de Flavian: fiecare joc are un tutorial; mai ales acasă, copilul află **
 | `sah` | ♟️ Școala de șah | Acasă → ♟️ Școala de șah (sah.js) | Lecțiile lui Poni, pas cu pas (rămân). | 🎯📖🧠🕹️ + 3 pași |
 | `culori` | 💦 Bătălia Culorilor | Acasă → 💦 Bătălia Culorilor (culori.js, culori-joc.js) | Sfatul cu comenzile în rundă. | 🎯📖🧠🕹️ + 2 pași |
 | `cartile` | 🃏 Cărțile lui Kooli | Acasă → 🃏 Cărțile lui Kooli (cartile.js) | Regulile fiecărui joc explicate pas cu pas la prima partidă (rămân). | 🎯📖🧠🕹️ + 2 pași |
-| `scoala-jocuri` | 🎓 Școala jocurilor | Acasă → 🎓 Școala jocurilor (scoala-jocuri.js, domino, sudoku) | „📜 Cum se joacă?”: lecțiile de domino și de Sudoku, câte 11 pași (rămân). | 🎯📖🧠🕹️ + 2 pași |
+| `scoala-jocuri` | 🎓 Școala jocurilor | Acasă → 🎓 Școala jocurilor (scoala-jocuri.js, domino, sudoku, integrame) | „📜 Cum se joacă?”: lecțiile de domino, de Sudoku și de integrame, câte 11 pași (rămân). | 🎯📖🧠🕹️ + 2 pași |
 | `codare` | 🧩 Codez cu Kooli | Acasă → 🧩 Codez cu Kooli (codare/ecran.mjs) | Fiecare capitol are lecția lui (Kooli arată blocul nou pe hartă, programul rulează singur); 💡 Ajutor arată programul bloc cu bloc. | 🎯📖🧠🕹️ + 3 pași |
 | `gradina` | 🌱 Grădina mea | Acasă → 🌱 Grădina mea (gradina.js) | Textele ecranului. | 🎯📖🧠🕹️ + 3 pași |
 | `sporturi` | 🏅 Ești arbitru! | Acasă → 🏅 Ești arbitru! (sporturi.js) | Cartonașele cu reguli (rămân). | 🎯📖🧠🕹️ |

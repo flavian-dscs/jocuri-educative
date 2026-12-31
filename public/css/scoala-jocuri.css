@@ -186,3 +186,68 @@ button.sd-c { cursor: pointer; touch-action: manipulation; }
   .sd-grila.n9 .sd-c { font-size: 1.1rem; }
   .sd-tasta { min-height: 50px; font-size: 1.5rem; }
 }
+
+/* 🧩 Integrame: grila de cuvinte, ghicitorile (cu desen la cei mici), tastatura mare cu literele românești */
+.sj-joc.integrame { background: linear-gradient(135deg, #ea580c, #ca8a04); }
+.ig-clase { display: flex; flex-wrap: wrap; gap: 6px; }
+.ig-clasa { border: 2px solid #e2e8f0; background: #fff; border-radius: 999px; padding: 8px 12px; font-family: inherit; font-weight: 800; cursor: pointer; font-size: .92rem; }
+.ig-clasa.ales { border-color: #ea580c; background: #fff7ed; color: #9a3412; }
+.ig-materie > span:last-child { flex: 1; min-width: 0; }
+.ig-bara-progres { display: block; height: 6px; border-radius: 6px; background: #f1f5f9; margin-top: 5px; overflow: hidden; }
+.ig-bara-progres span { display: block; height: 100%; background: #16a34a; border-radius: 6px; }
+.ig-niveluri { display: grid; grid-template-columns: repeat(auto-fill, minmax(52px, 1fr)); gap: 6px; }
+.ig-nivel { position: relative; aspect-ratio: 1; border: 2px solid #fed7aa; background: #fff; border-radius: 14px; font-family: inherit; font-weight: 900; font-size: 1.15rem; color: #9a3412; cursor: pointer; touch-action: manipulation; }
+.ig-nivel small { position: absolute; right: 2px; bottom: 0; font-size: .7rem; }
+.ig-nivel.rezolvat { background: #f0fdf4; border-color: #86efac; color: #166534; }
+.ig-nivel.urm { box-shadow: 0 0 0 3px #ea580c; }
+.ig-nivel.incuiat { opacity: .55; background: #f8fafc; border-style: dashed; border-color: #cbd5e1; font-size: .95rem; }
+.ig-masa { background: #fff7ed; border-radius: 22px; padding: 10px; display: flex; flex-direction: column; gap: 10px; }
+.ig-sub { margin: 0; text-align: center; font-weight: 800; color: #9a3412; font-size: .85rem; }
+.ig-grila { display: grid; grid-template-columns: repeat(var(--lat), 1fr); gap: 3px; width: min(100%, calc(var(--lat) * 54px), calc(36vh * var(--lat) / var(--inalt))); margin: 0 auto; user-select: none; -webkit-user-select: none; }
+.ig-c { position: relative; aspect-ratio: 1; min-width: 0; display: grid; place-items: center; border: 2px solid #334155; border-radius: 7px; background: #fff; padding: 0; margin: 0; font-family: inherit; font-weight: 900; line-height: 1; color: #1d4ed8; font-size: clamp(.95rem, 5.2vw, 1.75rem); transition: background .15s; }
+.ig-grila.mare .ig-c { font-size: clamp(.85rem, 4.2vw, 1.4rem); border-width: 1.5px; border-radius: 5px; }
+button.ig-c { cursor: pointer; touch-action: manipulation; }
+.ig-c.gol { border: 0; background: transparent; }
+.ig-nr { position: absolute; left: 2px; top: 1px; font-size: .58rem; font-weight: 800; color: #64748b; line-height: 1; }
+.ig-c.lum { background: #fef9c3; }
+.ig-c.dat { color: #1f2937; background: #f1f5f9; }
+.ig-c.dat.lum { background: #fdf0a6; }
+.ig-c.bun { color: #15803d; background: #f0fdf4; }
+.ig-c.bun.lum { background: #e5f7c8; }
+.ig-c.gresit { color: #c2410c; background: #ffedd5; animation: sd-cioc .6s ease 2; }
+.ig-c.ales, .ig-c.tinta { background: #fde047; box-shadow: inset 0 0 0 3px #ca8a04; }
+.ig-c.nou { animation: sd-pune .45s ease; }
+.ig-curenta { display: flex; gap: 8px; align-items: center; }
+.ig-curenta .ig-gh { flex: 1; }
+.ig-gh { display: flex; gap: 8px; align-items: center; width: 100%; border: 2px solid #fed7aa; background: #fff; border-radius: 14px; padding: 8px 10px; font-family: inherit; text-align: left; font-size: .95rem; line-height: 1.3; color: #1f2937; }
+button.ig-gh { cursor: pointer; }
+.ig-gh.ales { border-color: #ea580c; background: #fffbeb; }
+.ig-gh.gata { opacity: .7; }
+.ig-gh.gata .ig-gh-d { text-decoration: line-through; text-decoration-color: #16a34a; }
+.ig-gh-nr { flex: none; color: #9a3412; white-space: nowrap; }
+.ig-gh-poza { flex: none; font-size: 2rem; line-height: 1; }
+.ig-curenta .ig-gh-poza { font-size: 2.6rem; }
+.ig-gh-d { flex: 1; min-width: 0; font-weight: 700; }
+.ig-gh-ok { flex: none; }
+.ig-ghicitori { display: grid; gap: 10px; }
+.ig-ghicitori.mica { gap: 6px; margin: 8px 0; }
+.ig-ghicitori.mica:empty { display: none; }
+.ig-sect { display: grid; gap: 6px; }
+.ig-sect h4 { margin: 0; font-size: .95rem; color: #9a3412; }
+.ig-taste { display: grid; grid-template-columns: repeat(8, 1fr); gap: 5px; width: min(100%, 520px); margin: 0 auto; }
+.ig-tasta { min-height: 48px; border: 0; border-radius: 12px; background: #fff; box-shadow: 0 3px 0 #fdba74; color: #1d4ed8; font-family: inherit; font-weight: 900; font-size: 1.35rem; cursor: pointer; touch-action: manipulation; padding: 0; }
+.ig-tasta.semn { color: #db2777; background: #fdf2f8; box-shadow: 0 3px 0 #f9a8d4; }
+.ig-tasta.sterge { color: #475569; grid-column: span 1; }
+.ig-tasta:active { transform: translateY(2px); box-shadow: 0 1px 0 #fdba74; }
+.ig-tasta.bine { box-shadow: 0 0 0 4px #16a34a; }
+.ig-tasta.rau { opacity: .35; }
+.ig-taste.putine { grid-template-columns: repeat(auto-fit, minmax(56px, 72px)); justify-content: center; }
+.ig-taste.putine .ig-tasta { min-height: 60px; font-size: 1.8rem; }
+.ig-lectie-masa { background: #fff7ed; border-radius: 18px; padding: 12px; display: flex; justify-content: center; }
+.ig-lectie-masa .ig-grila { width: min(100%, 230px); }
+.ig-lectie-masa:empty { display: none; }
+.ig-asculta { flex: none; }
+@media (max-width: 380px) {
+  .ig-tasta { min-height: 44px; font-size: 1.15rem; border-radius: 10px; }
+  .ig-taste { gap: 4px; }
+}

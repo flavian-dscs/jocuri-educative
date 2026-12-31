@@ -3013,7 +3013,7 @@ async function cartileFamilie(c) {
     pagina(card(eroare(e.message || 'Jocul nu s-a putut deschide.')));
   }
 }
-// 🎓 Școala jocurilor lui Kooli: Kooli îl învață pe copil jocurile clasice (🁫 Domino, 🔢 Sudoku), apoi joacă împreună
+// 🎓 Școala jocurilor lui Kooli: Kooli îl învață pe copil jocurile clasice (🁫 Domino, 🔢 Sudoku, 🧩 Integrame), apoi joacă împreună
 async function scoalaJocuriFamilie(c) {
   if (jlPoarta(c, 'scoala-jocuri')) return;
   try {
@@ -5195,7 +5195,7 @@ function jocuriCard(c) {
     daca('sah', h('button', { class: 'f-joc sah', onclick: () => sahFamilie(c) }, h('span', { class: 'ic' }, '♟️'), h('b', {}, 'Școala de șah'), h('small', {}, 'Învață cu Poni, ia centurile'))),
     daca('culori', h('button', { class: 'f-joc culori', onclick: () => culoriFamilie(c) }, h('span', { class: 'ic' }, '💦'), h('b', {}, 'Bătălia Culorilor'), h('small', {}, 'Stropește și curăță parcul'))),
     daca('cartile', h('button', { class: 'f-joc cartile', onclick: () => cartileFamilie(c) }, h('span', { class: 'ic' }, '🃏'), h('b', {}, 'Cărțile lui Kooli'), h('small', {}, 'Război, Macao, Șeptică, Patru culori'))),
-    daca('scoala-jocuri', h('button', { class: 'f-joc scoala-jocuri', onclick: () => scoalaJocuriFamilie(c) }, h('span', { class: 'ic' }, '🎓'), h('b', {}, 'Școala jocurilor'), h('small', {}, 'Kooli te învață domino și Sudoku'))),
+    daca('scoala-jocuri', h('button', { class: 'f-joc scoala-jocuri', onclick: () => scoalaJocuriFamilie(c) }, h('span', { class: 'ic' }, '🎓'), h('b', {}, 'Școala jocurilor'), h('small', {}, 'Domino, Sudoku și integrame'))),
     h('button', { class: 'f-joc codare', onclick: () => codareFamilie(c) }, h('span', { class: 'ic' }, '🧩'), h('b', {}, 'Codez cu Kooli'), h('small', {}, 'Programezi mașinuța și roboțelul cu blocuri')),
     daca('gradina', h('button', { class: 'f-joc gradina', onclick: () => gradinaFamilie(c) }, h('span', { class: 'ic' }, '🌱'), h('b', {}, 'Grădina mea'), h('small', {}, 'Udă cu răspunsuri, culege'))),
     daca('sporturi', h('button', { class: 'f-joc sporturi', onclick: () => sporturiFamilie(c) }, h('span', { class: 'ic' }, '🏅'), h('b', {}, 'Ești arbitru!'), h('small', {}, 'Regulile sporturilor'))),

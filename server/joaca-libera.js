@@ -20,7 +20,7 @@ const JOCURI = [
   { id: 'culori', titlu: 'Bătălia Culorilor', icon: '💦', sub: 'Stropește și curăță parcul' },
   { id: 'piese', titlu: 'Piese de construit', icon: '🔧', sub: 'Atelierul 3D: construiești liber' },
   { id: 'cartile', titlu: 'Cărțile lui Kooli', icon: '🃏', sub: 'Război, Macao, Șeptică' },
-  { id: 'scoala-jocuri', titlu: 'Domino și Sudoku cu Kooli', icon: '🎓', sub: 'Școala jocurilor' },
+  { id: 'scoala-jocuri', titlu: 'Domino, Sudoku și integrame', icon: '🎓', sub: 'Școala jocurilor' },
   { id: 'sah', titlu: 'Șah', icon: '♟️', sub: 'Cu Kooli sau cu prietenii' },
   { id: 'gradina', titlu: 'Grădina mea', icon: '🌱', sub: 'Plantează și culege' },
   { id: 'traseu-meu', titlu: 'Traseul meu', icon: '🛠️', sub: 'Fă-ți traseul, joacă-l cu prietenii' },

@@ -2,7 +2,8 @@
 // Fiecare propoziție devine un mp3 în public/audio/kooli/texte/M/<xx>/<cheie>.mp3 (cheia: public/js/voce-inregistrata.mjs),
 // publicat cu site-ul, așa că nu mai e nevoie de vocea dispozitivului și nici de ElevenLabs când copilul folosește aplicația.
 //
-//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|adevarate|scriem|benzi|clipuri|tutoriale|sudoku> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
+//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|adevarate|scriem|benzi|clipuri|tutoriale|sudoku|integrame> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
+//       (integrame: lecțiile și sfaturile; cu --definitii, și ghicitorile din bănci, toate sau --clase gradinita,cp,cl1)
 //       → propozițiile de rostit ({ limba, text, sursa }), exact cum le caută aplicația
 //   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json> [--litere]
 //       [--tinta <dosar>]: fișierele se pun în alt dosar (vocile care stau doar pe Cloudflare R2, nu în aplicație)
@@ -317,6 +318,20 @@ async function colecteazaCodare(C) {
   for (const t of toateTextele(CLASE_CODARE, EXERCITII)) C.spune(t, 'codare');
 }
 
+/** 🧩 Integrame din Școala jocurilor (public/js/integrame-texte.mjs): lecțiile, sfaturile, laudele; cu `definitii`,
+ *  și ghicitorile din băncile de cuvinte (public/js/integrame/date/<clasa>.json, peste 2.000 de propoziții). */
+async function colecteazaIntegrame(C, { definitii = false, clase = null } = {}) {
+  const { texteDeInregistrat } = await import('../public/js/integrame-texte.mjs');
+  for (const t of texteDeInregistrat()) C.spune(t, 'integrame');
+  if (!definitii) return;
+  const { ORDINE_CLASE } = await import('../public/js/integrame-reguli.mjs');
+  for (const cl of ORDINE_CLASE) {
+    if (clase && !clase.includes(cl)) continue;
+    const b = JSON.parse(require('node:fs').readFileSync(path.join(RADACINA, 'public', 'js', 'integrame', 'date', `${cl}.json`), 'utf8'));
+    for (const m of Object.values(b.materii)) for (const w of m.cuvinte) C.spune(w.d, `integrame-${cl}`);
+  }
+}
+
 function colecteazaStiai(C) {
   for (const x of Object.values(catalog().stiai)) for (const [, text] of x.fapte || []) C.spune(`Știai că? ${text}`, 'stiai');
 }
@@ -474,6 +489,7 @@ if (comanda === 'colecteaza') {
   else if (sectiune === 'clipuri') await colecteazaClipuri(C);
   else if (sectiune === 'tutoriale') await colecteazaTutoriale(C);
   else if (sectiune === 'sudoku') await colecteazaSudoku(C);
+  else if (sectiune === 'integrame') await colecteazaIntegrame(C, { definitii: !!a.definitii, clase: a.clase && a.clase !== true ? String(a.clase).split(',') : null });
   else if (sectiune === 'codare') await colecteazaCodare(C);
   else if (sectiune === 'benzi') await colecteazaBenzi(C, { volume: a.volume ? String(a.volume).split(',').map(Number) : null });
   else if (sectiune === 'banci') colecteazaBanci(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null, niveluri: a.niveluri ? String(a.niveluri).split(',') : undefined });

@@ -365,8 +365,21 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   - [ ] Vocea lui Kooli la Sudoku: ~92 de propoziții fixe (ajutorul se compune din ele, numerele „Unu.” … „Nouă.” separat), de
     înregistrat **după corectarea vocilor**: `node scripts/voci-texte.mjs colecteaza sudoku <iesire.json>`. Până atunci Kooli
     scrie în balon și tace (doar propoziții înregistrate, niciodată vocea telefonului).
-  - [ ] Următorul în Școala jocurilor (Flavian, 31.12): **cuvintele încrucișate pentru copii** (rebusul cu definiții în cuvinte
+  - [x] Următorul în Școala jocurilor (Flavian, 31.12): **cuvintele încrucișate pentru copii** (rebusul cu definiții în cuvinte
     simple, copilul completează cuvântul), tot cu lecții și niveluri, de la grila mică la cea mare.
+    ✅ Gata (nepublicat): **🧩 Integrame** în Școala jocurilor (`integrame-reguli.mjs` + `integrame.js` + `integrame-texte.mjs`,
+    `integrame-poze.mjs`): din băncile pe clase și materii, **50 de niveluri la fiecare clasă și materie** (și „🎲 Din toate
+    materiile”), deschise pe rând, tot mai mari (3–6 cuvinte la nivelul 1 → 5–10 la nivelul 50, după clasă); lecțiile în 11 pași;
+    clasa implicită a copilului; tastatură mare cu Ă Â Î Ș Ț; greșeli blânde cu sfat; „💡 Ajutor” (o literă, câte unul pe cuvânt);
+    fără ceas și fără clasamente; integrama începută păstrată; insigna 🎓/🥈 (10 rezolvate)/🥇 (nivelul 50); bănuți după clasă
+    (+1 fără greșeli); serverul reface integrama și rejoacă literele; 6 abțibilduri; test/integrame.test.js (toate cele 1.900 de
+    integrame verificate). Decizii: la grădiniță doar cuvinte cu desen (emoji), scurte, cu prima literă dată (ghicitoarea e
+    desenul, pentru cei care nu citesc); la CP, desenul lângă ghicitoare unde există, prima literă dată; nivelul e mereu aceeași
+    integramă (nu una la întâmplare), ca „nivelul 7” să însemne ceva; la grădiniță, „Culori și forme” are doar ~20 de cuvinte cu
+    desen, așa că integramele se repetă mai des acolo; fără joc cu familia (ca la Sudoku).
+  - [ ] Vocea lui Kooli la integrame: 78 de propoziții fixe (`node scripts/voci-texte.mjs colecteaza integrame <iesire.json>`),
+    plus, la alegere, cele 2.051 de ghicitori (`… colecteaza integrame <iesire.json> --definitii [--clase gradinita,cp]`, mai ales
+    la grădiniță și CP, unde copiii nu citesc încă), de înregistrat **după corectarea vocilor**. Până atunci Kooli scrie în balon și tace.
 - [ ] După analize: **test UI/UX pe fiecare buton la grădiniță** și optimizări.
 - [ ] Povești noi pentru săptămânile 14–36 (acum: povești doar pentru cele 13 săptămâni ale pilotului).
 - [x] **After-school demo + activități CP–IV**: demo-ul există („🧪 Fă after-school-ul demo” pe /after-school, cu bara de jos);
