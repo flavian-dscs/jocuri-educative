@@ -1024,6 +1024,28 @@ Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.
   nu sunt prea multe pentru grupa mică.
 - [ ] Sunetele: fișierele din `public/audio/sunete/animale` au aceeași mărime (36.621 de octeți) și aceeași durată; de ascultat o dată
   că fiecare (mai ales `cuc.mp3` și `ceas.mp3`) sună ce scrie pe el. Jocul le folosește doar pe cele 22 din `SUNETE`.
+  🔎 **Verificat tehnic (val2f, 31.12)** cu ffprobe/ffmpeg (`volumedetect`, `silencedetect` la −45 dB, amprentă SHA-1/MD5,
+  plus o analiză a notelor: câte atacuri are sunetul, cât de „tonal” e, ce înălțime are). **Mărimea egală e normală**: toate 6 sunt
+  exportate la fel (MP3 96 kb/s constant, 48 kHz, mono, exact 3,02 s), deci au același număr de cadre. Niciunul nu e mut, tăiat
+  sau copia altuia; toate 22 din `SUNETE` există și au conținut diferit (testul nou din `test/joc-grupa-v3.test.js` verifică
+  amprentele); în cod niciun fișier nu e pus la două nume diferite.
+
+  | Fișier | Durată | Vârf / medie | Ce arată semnalul | Se potrivește? |
+  |---|---|---|---|---|
+  | animale/caine.mp3 | 3,02 s | −1,8 / −18,8 dB | 7 lătrături scurte, ~670 Hz, pauze de 0,5–0,6 s | da |
+  | animale/ceas.mp3 | 3,02 s | 0,0 / −25,0 dB | 12 clicuri egale, la ~0,24 s, fără notă (zgomot scurt) = tic-tac | da |
+  | animale/cuc.mp3 | 3,02 s | −5,2 / −18,0 dB | perechi de note: una sus (~720 Hz), apoi una mai jos (~640 Hz) = „cu-cu” | da (puțin mai sus decât un cuc adevărat, ca un ceas cu cuc) |
+  | animale/pisica.mp3 | 3,02 s | −5,6 / −21,0 dB | 3 sunete lungi, ~550 Hz, care urcă și coboară = mieunat | da |
+  | animale/rata.mp3 | 3,02 s | −2,6 / −20,5 dB | 5 sunete scurte, nazale (~170 Hz cu armonice) = mac-mac | da |
+  | animale/vaca.mp3 | 3,02 s | −8,3 / −18,4 dB | un singur sunet lung, grav (~147 Hz) = muu | da |
+  | instrumente/pian, toba, vioara | 3,63 s | 0 … −8,4 dB | note clare / bătăi egale / arcuș | da (`pian-dreapta`, `toba-stanga` sunt aceleași note în stereo, pentru jocul cu urechile) |
+  | jucarii/clopotel, xilofon; natura/ploaie, tunet, vant | 3,62 s | −0,4 … −5,9 dB | clinchet / note / foșnet fără notă / bubuit grav / suflu | da |
+  | muzeu/animale/lupul.mp3 | 4,05 s | **−21,5** / −31,0 dB | urlet lung | da, dar **încet**: cu ~20 dB sub celelalte |
+  | muzeu/animale/albina-melifera.mp3 | 3,03 s | −16,2 / **−39,9** dB | bâzâit continuu | da, dar **încet** |
+
+  Ce rămâne: urechea unui om (o dată, ~2 minute) pentru că analiza arată forma sunetului, nu „ce animal” e; și o hotărâre
+  pentru Flavian: lupul și albina sunt mult mai încete decât celelalte la „🔊 Al cui e sunetul?” pe videoproiector (se pot
+  ridica la −3 dB cu ffmpeg `loudnorm`/`volume`, fără sunet nou; nu am schimbat fișierele).
 - [x] **Hotărât de Flavian (29.12.2026)**: butoanele de mișcare și fără programul pe an: **„Da”**. Făcut: pe pagina grupei,
   banda **🤸 Pauză de mișcare** (🐸 Mișcă-te ca…, 🗿 Statuile) apare imediat, la orice grupă, și e înlocuită de „Azi la grupă”
   când se încarcă programul (care are aceleași butoane); dacă programul nu se încarcă, banda rămâne. La after-school, aceleași două
