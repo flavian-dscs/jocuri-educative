@@ -319,8 +319,13 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   - De verificat de o educatoare: poveștile de ordonat unde ordinea poate fi discutată (ex. „Cum ne pregătim de somn?”, „Cum trecem prin casă dimineața?”),
     sortările cu răspunsuri la limită (reciclarea, „unde locuiește fiecare”), zilele săptămânii cu 1️⃣ 2️⃣ 3️⃣ (ușor de
     ghicit după cifre: e un exercițiu de cifre, nu de memorie).
-  - [ ] Idei pentru mai târziu: un set de memorie „imagine + umbră” sau „mamă + pui”; o rundă „Ordonează” cu 5 cartonașe
+  - [x] Idei pentru mai târziu: un set de memorie „imagine + umbră” sau „mamă + pui”; o rundă „Ordonează” cu 5 cartonașe
     pentru grupa mare spre sfârșitul anului; harta tipărită (A3) pentru clasă.
+    ✅ harta A3 (val2f, după v148): **🖨️ Harta pe A3** în „🗓️ Anul grupei” (și **🖨️ Pe A3** sus, pe 🗺️ Harta anului) deschide
+    afișul de 400 × 277 mm (`public/js/centru/harta-a3.mjs`, încărcat la nevoie; `@page a3 { size: A3 landscape }` în centru.css):
+    cele 36 de săptămâni pe drumul șerpuit (9 × 4), imaginea, titlul și tema anuală în culoarea ei, ✓ la cele terminate,
+    mascota pe săptămâna de acum, legenda temelor și îndemnul „colorăm cercul sau lipim un abțibild”. Fără date calendaristice
+    (vacanța intersemestrială e mobilă pe județe). Test: `test/harta-a3.test.js`; PDF-ul de probă iese pe o singură pagină A3.
     ✅ memoria și „Ordonează cu 5” (val1b, după v148); rămâne doar harta A3. Memoria are „🌑 Imagine + umbră” (umbra e aceeași imagine, neagră) și „🐣 Mamă + pui”
     (11 perechi de la fermă și din pădure, puiul desenat mai mic unde nu are desen al lui); „🧩 Ordonează cu 5” la grupa mare: 10
     întâmplări noi în 5 pași, toate cu desene (de văzut de o educatoare, ca restul conținutului).

@@ -479,16 +479,18 @@ export default [
     titlu: 'Cum le arăt copiilor drumul grupei prin an (harta anului)?',
     roluri: ['profesor', 'director'],
     pagini: [],
-    cuvinte: 'harta anului drum an scolar progres saptamani facute aprinse mascota tema terminata insigna sarbatoare videoproiector tabla interactiva copii plan',
+    cuvinte: 'harta anului drum an scolar progres saptamani facute aprinse mascota tema terminata insigna sarbatoare videoproiector tabla interactiva copii plan tiparesc tiparita a3 afis poster perete printez imprimanta abtibild colorez',
     pasi: [
       'Apăsați **🗺️ Harta anului**: o găsiți în „🗓️ Anul grupei”, lângă „🎲 Jocul grupei”, și pe prima pagină a grupei, la „Azi la grupă”.',
       'Pe ecran apar cele 36 de săptămâni ca un drum cu 36 de opriri, fiecare cu imaginea temei ei. Săptămânile terminate (bifate cu „✓ Am terminat” în „🗓️ Anul grupei”) sunt aprinse, în culoarea temei anuale, iar mascota grupei stă pe săptămâna de acum.',
       'Când ați bifat o săptămână nouă, harta o sărbătorește la următoarea deschidere: mascota merge până la ea, oprirea se aprinde cu steluțe și apare „🎉 Am aprins o săptămână nouă”. Când toate săptămânile unei teme anuale sunt gata, tema primește insigna „🏅 Am terminat tema!”.',
       'Apăsați **Mascota** (sus, lângă „⛶ Tot ecranul”) ca să alegeți altă mascotă (🐻, 🐰, 🦊, 🐢, 🦉…), **⛶ Tot ecranul** pentru videoproiector și **✕ Închide** când ați terminat.',
+      'Pentru peretele grupei, apăsați **🖨️ Harta pe A3** în „🗓️ Anul grupei” (sau **🖨️ Pe A3** sus, pe hartă). Se deschide afișul: cele 36 de săptămâni pe un drum șerpuit (9 pe rând), fiecare cu imaginea, titlul și tema anuală, în culoarea temei; săptămânile terminate au ✓, iar mascota stă pe săptămâna de acum. Apăsați „🖨️ Tipărește (A3, pe lat)”, alegeți hârtia A3 și „pe lat” (landscape), apoi „✕ Închide”.',
     ],
     note: [
       'Harta doar arată drumul: nu are puncte, note sau clasamente. Se schimbă numai când bifați săptămânile în „🗓️ Anul grupei”.',
       'Mascota aleasă și ce a sărbătorit deja harta se țin minte pe calculatorul de la grupă; pe alt calculator, harta sărbătorește o dată ultima săptămână terminată.',
+      'Pe afișul tipărit, copiii colorează cercul săptămânii terminate sau lipesc un abțibild pe el. Dacă imprimanta nu are A3, alegeți „Potrivește în pagină” (Fit to page): afișul se micșorează pe A4 pe lat. Afișul arată planul de azi: dacă mutați săptămânile, tipăriți-l din nou. Bifați „Grafică de fundal” (Background graphics) ca să iasă culorile temelor.',
     ],
   },
   {
