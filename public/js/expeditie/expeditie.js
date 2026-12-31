@@ -43,7 +43,9 @@ export function hartaEl(d, { mare = false, la = null, aleasa = null } = {}) {
   const pct = (lista) => lista.map((x) => `${Math.round(x.x)},${Math.round(x.y)}`).join(' ');
   const [mx, my] = pozitie(d);
   const parcurs = [...o.slice(0, d.oprire + 1), ...(d.pe_drum && o[d.oprire + 1] ? [{ x: mx, y: my }] : [])];
-  const r = mare ? 19 : 17;
+  // pe telefon harta se micșorează de ~3 ori: opririle se desenează mai mari, ca să se vadă (A-09)
+  const ingust = !mare && typeof window !== 'undefined' && window.innerWidth < 640;
+  const r = mare ? 19 : ingust ? 22 : 17;
   const cerc = (x, i) => {
     if (i <= d.oprire) {
       const acum = i === d.oprire;
@@ -70,7 +72,25 @@ export function hartaEl(d, { mare = false, la = null, aleasa = null } = {}) {
   const loc = h('div', { class: `exp-harta${mare ? ' mare' : ''}`, html: svg });
   if (la) {
     const alege = (e) => { const g = e.target.closest('.exp-oprire.atinsa'); if (g) la(Number(g.dataset.i)); };
-    loc.addEventListener('click', alege);
+    // atingerea cu degetul: oprirea atinsă cea mai apropiată, până la 26 px pe ecran de punctul atins (ținta are ~52 px)
+    const ceaMaiApropiata = (e) => {
+      const el = loc.querySelector('svg');
+      const m = el && el.getScreenCTM && el.getScreenCTM();
+      if (!m) return null;
+      let best = null;
+      for (let i = 0; i <= d.oprire && i < o.length; i++) {
+        const px = o[i].x * m.a + m.e;
+        const py = o[i].y * m.d + m.f;
+        const dist = Math.hypot(e.clientX - px, e.clientY - py);
+        if (dist <= 26 && (!best || dist < best.dist)) best = { i, dist };
+      }
+      return best ? best.i : null;
+    };
+    loc.addEventListener('click', (e) => {
+      const i = e.clientX ? ceaMaiApropiata(e) : null;
+      if (i != null) la(i);
+      else alege(e);
+    });
     loc.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); alege(e); } });
   }
   return loc;

@@ -1572,3 +1572,19 @@ table.en-grila td { padding: 3px 4px; }
 .sidebar.tema-gradinita .nav-title, .sidebar.tema-gradinita .me-role { color: #c4b5fd; }
 .sidebar.tema-gradinita .nav-link { color: #ede9fe; }
 .sidebar.tema-gradinita .sigla.in-bara { box-shadow: 0 0 0 2px #c4b5fd; }
+
+/* ținte de deget de cel puțin 44 px pe telefon și tabletă (testarea v139: A-09, B-14, C, D2-17): butoanele mici, săgețile lunii
+   și ale zilei, căsuțele FB/B/S/I și ale raportului CP, elevii din Unelte, culorile de la Scriem, filele hărții, listele de
+   alegere. Stă la sfârșitul fișierului, ca să treacă peste mărimile de mai sus. */
+@media (pointer: coarse) {
+  .btn-sm { min-height: 44px; }
+  main .btn { min-height: 44px; min-width: 44px; }
+  main select, .limba-select { min-height: 44px; }
+  .calif-btn { min-width: 44px; height: 44px; }
+  .cp-casuta { min-height: 44px; }
+  .chip { min-height: 44px; }
+  .scriem-culoare { width: 44px; height: 44px; }
+  .link-btn { min-height: 44px; display: inline-flex; align-items: center; }
+  main [role='tab'] { min-height: 44px; }
+  main input[type='checkbox'], main input[type='radio'] { min-width: 24px; min-height: 24px; }
+}

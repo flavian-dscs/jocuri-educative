@@ -117,11 +117,22 @@
     const p = pune(ex.prompt);
     return p ? { visual: v || null, prompt: p } : null;
   }
+  // A-07: o purtare urâtă („îl lovesc”, „arunc lucruri”) nu se arată niciodată mare, ca „răspunsul propus”
+  const PURTARE_URATA =
+    /(^|[^\p{L}])(lov(esc|ești|ește|im|iți|it|ind|ea|ească|ire)|(îl|o|îi|îi|te|vă|ne|se) bat|bătai|împing|imping|mușc|musc|zgâri|scuip|țip|urlu|urlă|înjur|jign|insult|râd de|rad de|fur\b|fură|furăm|rup\b|rupe\b|rupem|îi rup|stric(ă|ăm|i\b|at)|arunc|trânt|mint\b|minți|mințim|bârf|chinu|tachin|amenin|pumn|pălmu|ucid|omor|răn(esc|ește|im|it)|bruta|batjocor|smulg|calc pe|trag de|exclud|alung|pârăsc)/iu;
+  // întrebările despre ce faci / cum te porți: o variantă greșită arătată ca propunere ar fi tot o purtare urâtă
+  const INTREBARE_DE_PURTARE =
+    /^(ce|cum)\s+(faci|facem|faceți|face|fac|poți face|putem face|ar trebui|trebuie|e bine|este bine|spui|spunem|procedezi|procedăm|reacționezi|reacționăm|te porți|ne purtăm|se poartă)|ce faci\??$|ce facem\??$|(\s|^)(îl|o|îi|le|te) (lovești|împingi|mușți)\b/iu;
+  const eUrata = (c) => PURTARE_URATA.test(String(c));
   function adevarat(ex, o = {}) {
     if (!eligibila(ex)) return null;
     const rng = o.rng || Math.random;
     const corect = corectul(ex);
-    const gresite = ex.choices.map(String).filter((c, i) => i !== ex.correctIndex && normalizeazaRaspuns(c) !== normalizeazaRaspuns(corect));
+    const toateGresite = ex.choices.map(String).filter((c, i) => i !== ex.correctIndex && normalizeazaRaspuns(c) !== normalizeazaRaspuns(corect));
+    // la întrebările de purtare (sau când răspunsul bun însuși e o purtare urâtă, ca la „Îl lovești? — nu”) nu facem formatul
+    if (toateGresite.some(eUrata) && (INTREBARE_DE_PURTARE.test(faraInceput(ex.prompt)) || eUrata(corect))) return null;
+    const gresite = toateGresite.filter((c) => !eUrata(c));
+    if (!gresite.length && toateGresite.length) return null;
     const eBun = !gresite.length || rng() < 0.5;
     const propus = eBun ? corect : alege(rng, gresite);
     const umplut = completeaza(ex, propus);
@@ -457,7 +468,7 @@
     if (bune.length < 2) return null;
     const [[a, la], [b, lb]] = amesteca(rng, bune).slice(0, 2);
     const ordonat = [a, b];
-    return faCosuri(rng, { subject: ex.subject, topic: ex.topic, cosuri: ordonat, piese: dinFiecare(rng, la, lb, 6), enunt: `Sortează după întrebarea: ${t0}`, ex });
+    return faCosuri(rng, { subject: ex.subject, topic: ex.topic, cosuri: ordonat, piese: dinFiecare(rng, la, lb, 6), enunt: `Pune fiecare piesă în coșul potrivit: ${a} sau ${b}?`, ex }); // A-13: un enunț ușor de citit
   }
 
   // ---------- 📏 Dreapta numerelor ----------

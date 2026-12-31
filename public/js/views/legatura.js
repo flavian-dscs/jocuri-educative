@@ -176,7 +176,7 @@ export async function legaturaClasaPagina({ params }) {
     } catch (ex) {
       return h('div', { class: 'form-error' }, ex.message);
     }
-    const text = h('textarea', { rows: 3, maxlength: 2000, placeholder: `Mesaj pentru familia lui ${x.elev.nume}` });
+    const text = h('textarea', { rows: 3, maxlength: 2000, placeholder: `Mesaj pentru familie (${x.elev.nume})` });
     const err = h('div', { class: 'form-error' });
     const fir = h('div', { class: 'lp-fir' }, x.mesaje.length ? x.mesaje.map((m) => h('div', { class: `lp-bula ${m.din}` },
       h('div', { class: 'lp-text', 'data-fara-traducere': '' }, m.text),

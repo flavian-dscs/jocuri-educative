@@ -2,7 +2,7 @@
 // Textele sunt gata, vocea lui Kooli vine după înregistrare: până atunci, părintele citește, iar copilul ascultă,
 // răspunde arătând cu degetul și face mișcarea. La 2–5 ani, ecranul e mai bun *împreună cu un adult*.
 // Conținutul: public/js/mici/continut/ (ideea zilei pe 36 de săptămâni, tot anul școlar, povești, rutine, emoții, siguranță).
-import { h } from '../ui.js';
+import { h, alCui } from '../ui.js';
 import { temaDupaData } from './frigider.mjs';
 
 const ZILE = ['Luni', 'Marți', 'Miercuri', 'Joi', 'Vineri'];
@@ -243,7 +243,7 @@ export async function impreuna({ arata, inapoi, copil }) {
     arata(h('div', { class: 'm-setari m-impreuna' },
       h('div', { class: 'm-rand-sus' }, h('button', { class: 'm-link', type: 'button', onclick: inapoi }, '← Înapoi la setări')),
       h('h1', {}, cuDesen(`📚 Împreună cu ${nume}`)),
-      h('p', { class: 'm-mic' }, `Citiți-i lui ${nume} cu voce tare: copilul ascultă, arată cu degetul și face mișcarea. În curând le va spune și Kooli, cu vocea lui.`),
+      h('p', { class: 'm-mic' }, `Citiți-i ${alCui(nume, copil.gender)} cu voce tare: copilul ascultă, arată cu degetul și face mișcarea. În curând le va spune și Kooli, cu vocea lui.`),
       alegeri(FILE.map(([k]) => k), stare.fila, (k) => { stare.fila = k; stare.deschis = null; deseneaza(); }, (k) => FILE.find((f) => f[0] === k)[1]),
       ...corp.filter(Boolean)));
     potriveste();

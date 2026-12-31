@@ -148,8 +148,8 @@ export async function pcoPagina({ params, refresh }) {
                 label: '',
                 render: (x) => h('div', { class: 'actions' },
                   h('button', { class: 'btn btn-sm', onclick: () => mergiLa(d.luna, x.cheie) }, 'Vezi orele'),
-                  d.pot.aproba && x.stare !== 'aprobata' ? h('button', { class: 'btn btn-sm btn-primary', onclick: () => actiune(x.cheie, 'aproba', `Luna lui ${x.nume} e aprobată.`) }, '✔ Aprobă') : null,
-                  d.pot.aproba && x.stare !== 'deschisa' ? h('button', { class: 'btn btn-sm', onclick: () => actiune(x.cheie, 'redeschide', `Luna lui ${x.nume} e redeschisă.`) }, 'Redeschide') : null,
+                  d.pot.aproba && x.stare !== 'aprobata' ? h('button', { class: 'btn btn-sm btn-primary', onclick: () => actiune(x.cheie, 'aproba', `Luna e aprobată pentru ${x.nume}.`) }, '✔ Aprobă') : null,
+                  d.pot.aproba && x.stare !== 'deschisa' ? h('button', { class: 'btn btn-sm', onclick: () => actiune(x.cheie, 'redeschide', `Luna e redeschisă pentru ${x.nume}.`) }, 'Redeschide') : null,
                   h('button', { class: 'btn btn-sm', title: 'Fișa individuală', onclick: () => tiparesteFisa(info.org.name, x, d.luna, d.motive) }, '🖨️')),
               },
             ], cuOre)

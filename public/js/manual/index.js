@@ -302,10 +302,12 @@ export function cauta(text, rol) {
 /** Articolele pentru părinți (aplicația familiei): în aplicația școlii nu au „Arată-mi”, ci linkul spre aplicația de acasă. */
 export const pentruParinti = (a) => a.roluri.every((r) => r === 'parinte');
 
-/** Articolele unei pagini (după tiparul rutei), întâi cele pentru rolul meu. */
-export function pentruPagina(tipar, rol) {
-  const toate = ARTICOLE.filter((a) => a.pagini.includes(tipar));
-  return [...toate.filter((a) => !rol || a.roluri.includes(rol)), ...toate.filter((a) => rol && !a.roluri.includes(rol))];
+/** Articolele unei pagini (după tiparul rutei), doar cele pentru rolul meu (C-28) și, pe paginile clasei, pentru clasa ei
+ *  (B-16: la CP nu apar calificativele, la Evaluarea Națională doar clasele II și IV). Celelalte rămân la căutare. */
+export function pentruPagina(tipar, rol, clasa = null) {
+  return ARTICOLE.filter((a) => a.pagini.includes(tipar))
+    .filter((a) => !rol || a.roluri.includes(rol))
+    .filter((a) => clasa == null || !Array.isArray(a.clase) || a.clase.includes(clasa));
 }
 
 export const dupaId = (id) => ARTICOLE.find((a) => a.id === id);

@@ -202,5 +202,5 @@ export function ziCard(c, licenseOk) {
   }
 
   incarca();
-  return card('🔥 Provocarea zilei (acasă)', body);
+  return card('🏠 Pentru acasă: linkurile, lecțiile și zilele copiilor', body); // titlul paginii e deja „🔥 Provocarea zilei” (A-12)
 }

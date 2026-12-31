@@ -223,7 +223,7 @@ export async function teachers({ params, refresh, user }) {
     });
   const edit = (m) =>
     formModal({
-      title: `Rolul lui ${m.name}`,
+      title: `Rolul în școală: ${m.name}`,
       fields: [{ name: 'role', label: 'Rol', type: 'select', value: m.role, options: ROLURI_TOATE }],
       onSubmit: async (v, md) => {
         await api.put(`/orgs/${orgId}/members/${m.id}`, v);

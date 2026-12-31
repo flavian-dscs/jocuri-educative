@@ -42,17 +42,23 @@ const SURSA = {
 /** Rândul de pe pagina clasei: butonul și, vinerea, îndemnul (fără presiune). */
 export function amestecRand(c, games, { disabled = false, title = '' } = {}) {
   const vineri = eVineri();
-  return h(
+  const buton = h('button', { class: `btn ${vineri ? 'btn-primary' : ''}`, disabled, title: title || null, onclick: () => amestecFereastra(c, games) }, '🔁 Amestecul săptămânii');
+  const indemn = vineri ? h('b', {}, '🗓️ Vineri e ziua amestecului. ') : null;
+  const rand = h(
     'div',
     { class: `amestec-rand ${vineri ? 'vineri' : ''}` },
-    h('button', { class: `btn ${vineri ? 'btn-primary' : ''}`, disabled, title: title || null, onclick: () => amestecFereastra(c, games) }, '🔁 Amestecul săptămânii'),
-    h(
-      'span',
-      { class: 'muted small' },
-      vineri ? h('b', {}, '🗓️ Vineri e ziua amestecului. ') : null,
-      'Un joc de recapitulare din lecțiile de acum o săptămână, de acum 3 săptămâni și de acum 2 luni, plus cele la care clasa a greșit des.',
-    ),
+    buton,
+    h('span', { class: 'muted small' }, indemn, 'Un joc de recapitulare din lecțiile de acum o săptămână, de acum 3 săptămâni și de acum 2 luni, plus cele la care clasa a greșit des.'),
   );
+  // A-15: în vacanță (sau într-o zi liberă) vinerea nu mai e „ziua amestecului”; butonul rămâne, fără îndemn
+  if (vineri && c.org_id)
+    api.get(`/orgs/${c.org_id}/calendar`).then((cal) => {
+      if (!['vacanta', 'libera'].includes(cal?.azi?.tip)) return;
+      rand.classList.remove('vineri');
+      buton.classList.remove('btn-primary');
+      indemn.remove();
+    }).catch(() => {});
+  return rand;
 }
 
 function randLectie(l) {

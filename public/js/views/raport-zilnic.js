@@ -189,7 +189,7 @@ export async function raportZilnicPagina({ params }) {
       urmatorul >= 0 ? h('button', { class: 'btn', onclick: actiune(async () => { await salveaza(false); m.close(); editor(d, urmatorul); }) }, `Salvează, apoi ${d.elevi[urmatorul].prenume} →`) : null,
       h('button', { class: 'btn btn-primary', onclick: actiune(async () => {
         await salveaza(true);
-        toast(`Raportul lui ${e.prenume} a plecat la familie.`);
+        toast(`Raportul pentru ${e.prenume} a plecat la familie.`);
         m.close();
       }) }, trimisDeja ? '📤 Trimite din nou' : '📤 Trimite familiei'),
     ].filter(Boolean);

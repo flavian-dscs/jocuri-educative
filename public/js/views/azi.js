@@ -28,6 +28,9 @@ export async function aziPagina({ params }) {
   const zi = azi();
   const [d, { games }, plan] = await Promise.all([api.get(`/classes/${params.id}`), api.get('/games'), api.get(`/classes/${params.id}/plan?zi=${zi}`)]);
   const c = d.class;
+  // A-15: în vacanță sau într-o zi liberă, vinerea nu mai propune amestecul (aceeași verificare ca banda calendarului)
+  const cal = c.org_id ? await api.get(`/orgs/${c.org_id}/calendar`).catch(() => null) : null;
+  const ziLibera = ['vacanta', 'libera'].includes(cal?.azi?.tip);
   let pasi = plan.pasi;
   let modTabla = pasi.length > 0;
   const scena = h('div');
@@ -129,7 +132,7 @@ export async function aziPagina({ params }) {
     };
     propriu.addEventListener('keydown', (e) => e.key === 'Enter' && adaugaPropriu());
     // vinerea: propunerea amestecului, cu o apăsare (dacă nu e deja în plan)
-    const propunereAmestec = eVineri(zi) && !pasi.some((p) => eAmestec(p, c.id))
+    const propunereAmestec = eVineri(zi) && !ziLibera && !pasi.some((p) => eAmestec(p, c.id))
       ? h('div', { class: 'amestec-rand vineri azi-amestec' },
           h('button', { class: 'btn btn-primary', onclick: () => adauga(pasAmestec(c.id)) }, '➕ Adaugă amestecul săptămânii'),
           h('span', { class: 'muted small' }, h('b', {}, '🗓️ Vineri e ziua amestecului. '), 'Un joc de recapitulare din lecțiile de acum o săptămână, de acum 3 săptămâni și de acum 2 luni, plus cele la care clasa a greșit des. Pe tablă, pasul deschide amestecul.'))

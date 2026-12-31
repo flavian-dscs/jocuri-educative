@@ -49,6 +49,20 @@ export default [
     ],
   },
   {
+    id: 'birou-profesor',
+    titlu: 'Ce găsesc ca profesor în Biroul școlii?',
+    roluri: ['profesor'],
+    pagini: ['/scoala/:orgId/birou'],
+    cuvinte: 'birou profesor invatator pontaj plata cu ora ore suplimentare',
+    pasi: [
+      'Profesorii nu au Biroul școlii în meniu: pontajul și plata cu ora se deschid direct, din meniu → **⏱️ Pontaj** și **🕐 Plata cu ora**.',
+      'Dacă deschideți totuși biroul (de exemplu după adresă), vedeți doar butoanele **⏱️ Pontajul**, **🕐 Plata cu ora** și **⭐ Clasele mele**.',
+    ],
+    note: [
+      'Registrul, documentele biroului și contabilitatea (ALOP, CAB, OPME, Forexebug, salariile) le folosesc directorul, secretariatul și contabilitatea.',
+    ],
+  },
+  {
     id: 'birou-meniu-grupuri',
     titlu: 'Unde găsesc în meniu contabilitatea și paginile biroului?',
     roluri: ['director', 'secretariat', 'contabilitate', 'proiect'],
@@ -64,7 +78,7 @@ export default [
       'Grupul paginii deschise stă deschis singur. Pe celelalte le deschideți sau le strângeți cu un clic pe titlu; meniul ține minte cum le-ați lăsat.',
       'Cu meniul strâns (doar iconițe, butonul « de sus), grupurile rămân: apăsați iconița 🗂️ sau 💼 ca să apară iconițele paginilor.',
       'Pe telefon: **„☰ Meniu”**, apoi titlul grupului. Filele de sus se derulează cu degetul, spre stânga.',
-      'Profesorii au în meniu doar ⏱️ Pontaj și 🕐 Plata cu ora, fără grupuri. Personalul de proiect are 🗂️ Biroul școlii, fără Contabilitate.',
+      'Profesorii au în meniu doar ⏱️ Pontaj și 🕐 Plata cu ora, fără grupuri. Dacă un profesor deschide totuși biroul (după adresă), vede doar ⏱️ Pontajul, 🕐 Plata cu ora și ⭐ Clasele mele (articolul „Ce găsesc ca profesor în Biroul școlii?”). Personalul de proiect are 🗂️ Biroul școlii, fără Contabilitate.',
     ],
   },
   {

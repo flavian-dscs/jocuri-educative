@@ -17,7 +17,7 @@
 // - 🌼 Poienița lui Kooli și 📒 Albumul (poienita.js): după o activitate terminată, uneori apare ceva nou (o surpriză,
 //   nu o plată anunțată); nimic nu se ofilește și nu dispare. Părintele are 🧲 Fișa de frigider (frigider.js).
 // Fără bănuți, magazin, clasamente, chat sau reclame: oferta Premium o vede doar părintele, în setări.
-import { h } from '../ui.js';
+import { h, alCui } from '../ui.js';
 import * as Kooli from '../kooli.js';
 import { arataEmotie } from '../emotii.js';
 import { api } from './api.js';
@@ -83,7 +83,7 @@ function profilPreluat(prenume) {
   inActivitate = false;
   pagina(h('div', { class: 'm-card' },
     h('div', { class: 'm-mare' }, '📱'),
-    h('p', {}, `Profilul lui ${prenume || COPIL.first_name} s-a deschis pe alt dispozitiv.`),
+    h('p', {}, `Profilul ${alCui(prenume || COPIL.first_name, COPIL.gender)} s-a deschis pe alt dispozitiv.`),
     h('button', { class: 'm-btn mare', type: 'button', onclick: () => (pazesteProfilul(), acasa()) }, '▶ Continuă aici'),
     h('button', { class: 'm-link', type: 'button', onclick: () => laFamilie() }, '← Alt profil')));
 }
@@ -669,7 +669,7 @@ async function setariParinte(mesaj = null) {
       s.premium ? null : h('p', { class: 'm-mic' }, '20 de minute pe zi sunt în Premium.')),
     h('section', { class: 'm-set' },
       h('h2', {}, 'Joaca liberă'),
-      h('p', {}, `Căsuțele pe care ${nume} le alege singur(ă): Povești, Gândesc, Numărăm, Animale, Colorăm, Joacă (puzzle, umbre, perechi, orchestra, jocuri de mișcare și misiuni prin casă), Construim (atelierul cu piese) și Experimente.`),
+      h('p', {}, `Căsuțele pe care ${nume} le alege singur${COPIL.gender === 'F' ? 'ă' : ''}: Povești, Gândesc, Numărăm, Animale, Colorăm, Joacă (puzzle, umbre, perechi, orchestra, jocuri de mișcare și misiuni prin casă), Construim (atelierul cu piese) și Experimente.`),
       alegere(['mereu', 'dupa_drum', 'oprita'], s.setari.joaca_mod || (s.setari.joaca_libera ? 'mereu' : 'oprita'), (v) => salveaza({ joaca_mod: v }),
         (v) => ({ mereu: 'Mereu deschise', dupa_drum: 'După drumul zilei', oprita: 'Oprite' })[v]),
       s.setari.joaca_mod === 'dupa_drum'
@@ -684,7 +684,7 @@ async function setariParinte(mesaj = null) {
       h('p', { class: 'm-mic' }, 'Povestea de noapte nu intră în minutele zilei: are doar sunet, iar ecranul se întunecă încet.')),
     culcare ? h('section', { class: 'm-set' },
       h('h2', {}, '🌙 Ora de culcare'),
-      h('p', {}, `De la ora aleasă și până dimineață, jocurile lui ${nume} se închid: rămâne doar povestea de noapte, apoi Kooli spune „Noapte bună!”.`),
+      h('p', {}, `De la ora aleasă și până dimineață, jocurile ${alCui(nume, COPIL.gender)} se închid: rămâne doar povestea de noapte, apoi Kooli spune „Noapte bună!”.`),
       alegere([null, ...culcare.culcare_opt], culcare.alese.culcare ?? null, (v) => salveazaOra({ culcare: v }), (v) => (v ? `de la ${ora(v)}` : 'Oprită')),
       culcare.alese.culcare ? h('div', {}, h('p', {}, 'Se redeschide dimineața la:'),
         alegere(culcare.trezire_opt, culcare.alese.trezire, (v) => salveazaOra({ trezire: v }), ora)) : null) : null,

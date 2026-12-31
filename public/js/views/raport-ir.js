@@ -11,6 +11,7 @@ export async function raportIrPagina({ params }) {
   try {
     d = await api.get(`/orgs/${params.orgId}/ir/raport`);
   } catch (ex) {
+    if (ex.status === 403) throw ex; // C-26: pagina „🔒 Nu aveți acces”, cu motivul serverului
     return h('div', { class: 'stack' }, pageHead('📈 Raportul ÎR', { crumbs: [{ label: 'Școala', href: b }, { label: 'Raportul ÎR' }] }), h('div', { class: 'form-error' }, ex.message));
   }
   const t = d.total;

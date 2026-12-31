@@ -84,7 +84,11 @@ aplicația.”
    - Jocurile la clasă: echipe, pornire, rezultate
    - Limbile străine: engleză (programă), franceză, germană, spaniolă, italiană (extracurricular)
    - Întrebările: banca, întrebările mele, împărtășirea
-   - Steluțele clasei, planul zilei, provocarea zilnică, 🧭 Expediția clasei pe hartă și pașii adăugați de mână (`clasa-expeditie`, `clasa-expeditie-pasi`, v138)
+   - Steluțele clasei, planul zilei, provocarea zilnică, 🧭 Expediția clasei pe hartă și pașii adăugați de mână (`clasa-expeditie`, `clasa-expeditie-pasi`, v138;
+     opririle mari pe telefon și ziua României pentru pași)
+   - Amestecul de vineri: fără îndemn în vacanțe și zile libere (`clasa-amestecul-saptamanii`); formatele noi: fără purtări urâte propuse la
+     „Adevărat sau nu?”, coșurile pe nume (`clasa-formate-intrebari`)
+   - 🧭 Harta greșelilor, cu unitatea „🗓️ Pachete de sezon” la Tradiții românești (`elevi-harta-greselilor`)
    - 🌸 Pachetele de sezon în jocuri, provocare și teme (`clasa-pachete-sezon`, v139)
    - Tema pentru acasă și legătura cu părinții
    - Testele de unitate, calificativele, diplomele
@@ -102,7 +106,8 @@ aplicația.”
      `birou-documente-generate`, v129)
    - Raportarea
 5. **Biroul școlii (secretariat, contabilitate, personal de proiect)**: vezi articolele de mai jos
-   - 💼 Unde sunt în meniu: grupurile „Biroul școlii” și „Contabilitate”, filele de sus (`birou-meniu-grupuri`, v129)
+   - 💼 Unde sunt în meniu: grupurile „Biroul școlii” și „Contabilitate”, filele de sus (`birou-meniu-grupuri`, v129);
+     profesorul care deschide biroul după adresă vede doar Pontajul, Plata cu ora și Clasele mele (C-22, `birou-profesor`)
    - 📚 Cine citește poveștile acasă: Geo, la toate poveștile, fără alegerea vocii (`familie-povesti-voce`, v131; Geo peste tot din 30.12.2026)
    - 🎨 Poveștile ilustrate ca o carte: desen pe fiecare pagină (personaje cu stări, decor, zi/seară/noapte), carte deschisă pe ecran culcat, desen sus pe telefon ținut drept ; toate poveștile: noapte bună, cărți cu întrebări, povești adevărate și ale celor mici (`familie-povesti-ilustrate`, v148)
    - 🇷🇴 Poveștile adevărate: istoria românilor și a lumii, natura României, Biblia și credințele, cum funcționează lucrurile (`familie-povesti-adevarate`, v131)
@@ -179,7 +184,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
    - capitolele, cu articolele rolului meu primele;
    - „🆕 Ce e nou”;
    - căutările fără rezultat se notează (doar textul) și apar în **Platformă → Întrebări din chat**, ca să știm ce lipsește.
-2. ✅ **Butonul „❔ Cum fac?”** din bara de sus, pe fiecare pagină: deschide articolele paginii, cu căutare.
+2. ✅ **Butonul „❔ Cum fac?”** din bara de sus, pe fiecare pagină: deschide articolele paginii, cu căutare. Arată doar
+   articolele rolului (C-28); pe paginile clasei, articolele cu `clase: [...]` doar la clasele lor (B-16: la CP fără calificative,
+   Evaluarea Națională doar la II și IV). Celelalte se găsesc la căutare și în 📘 Manual (`pentruPagina` din `index.js`).
 3. ✅ **Kooli folosește manualul**: cu AI, îl are în ce știe; fără AI, răspunde cu pașii articolului potrivit. Sub răspuns
    pune linkurile „📘 În manual” spre articole.
 4. ✅ **„👉 Arată-mi”** (v128): la fiecare articol cu pași (în manual, în „❔ Cum fac?” și sub răspunsul lui Kooli).
