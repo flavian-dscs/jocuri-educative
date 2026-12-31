@@ -3056,6 +3056,16 @@ async function codareFamilie(c) {
     pagina(card(eroare(e.message || 'Codez cu Kooli nu s-a putut deschide.')));
   }
 }
+// 🤔 Ghicitori (3 ani → clasa a IV-a; modulul public/js/ghicitori/acasa.mjs se încarcă doar când copilul îl deschide)
+async function ghicitoriFamilie(c) {
+  try {
+    const { ghicitoriEcran } = await import('./ghicitori/acasa.mjs');
+    await ghicitoriEcran(c, { pagina, card, h, api, acasa, cronometruJoc, gataPeAzi, confetti: confettiSimplu, spune: (t) => Kooli.spuneText(t, { voce: 'M' }), kooli: (px) => imgEmotie(Kooli.personajKooli(c), 'salut', px, { apoi: 3000 }) });
+  } catch (e) {
+    console.error(e);
+    pagina(card(eroare(e.message || 'Ghicitorile nu s-au putut deschide.'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Înapoi'))));
+  }
+}
 async function gradinaFamilie(c) {
   if (jlPoarta(c, 'gradina')) return;
   try {
@@ -5226,6 +5236,7 @@ function jocuriCard(c) {
     daca('cartile', h('button', { class: 'f-joc cartile', onclick: () => cartileFamilie(c) }, h('span', { class: 'ic' }, '🃏'), h('b', {}, 'Cărțile lui Kooli'), h('small', {}, 'Război, Macao, Șeptică, Patru culori'))),
     daca('scoala-jocuri', h('button', { class: 'f-joc scoala-jocuri', onclick: () => scoalaJocuriFamilie(c) }, h('span', { class: 'ic' }, '🎓'), h('b', {}, 'Școala jocurilor'), h('small', {}, 'Domino, Sudoku, Moara, Damele…'))),
     h('button', { class: 'f-joc codare', onclick: () => codareFamilie(c) }, h('span', { class: 'ic' }, '🧩'), h('b', {}, 'Codez cu Kooli'), h('small', {}, 'Programezi mașinuța și roboțelul cu blocuri')),
+    h('button', { class: 'f-joc ghicitori', onclick: cuTimp(() => ghicitoriFamilie(c)) }, h('span', { class: 'ic' }, '🤔'), h('b', {}, 'Ghicitori'), h('small', {}, 'Ghicește, scrie, ia bănuți')),
     daca('gradina', h('button', { class: 'f-joc gradina', onclick: () => gradinaFamilie(c) }, h('span', { class: 'ic' }, '🌱'), h('b', {}, 'Grădina mea'), h('small', {}, 'Udă cu răspunsuri, culege'))),
     daca('sporturi', h('button', { class: 'f-joc sporturi', onclick: () => sporturiFamilie(c) }, h('span', { class: 'ic' }, '🏅'), h('b', {}, 'Ești arbitru!'), h('small', {}, 'Regulile sporturilor'))),
     daca('meserii', h('button', { class: 'f-joc meserii', onclick: () => meseriiEcran(c) }, h('span', { class: 'ic' }, '👷'), h('b', {}, 'De-a meseriile'), h('small', {}, 'Doctor, pompier, pilot…'))),

@@ -217,7 +217,9 @@ function butonProiector() {
 }
 
 // ------------------------------------------------------------------ meniul 🎪 Joacă
-const JOCURI = { puzzle, umbra, perechi, orchestra, miscare, statui, misiuni };
+// 🤔 Ghicitori (public/js/ghicitori/mici.mjs): al optulea joc, încărcat abia când copilul îl deschide
+const ghicitori = (zona, x) => import('../ghicitori/mici.mjs').then((m) => m.ghicitoriMici(zona, x));
+const JOCURI = { puzzle, umbra, perechi, orchestra, miscare, statui, misiuni, ghicitori };
 export function joacaEcran(loc, o) {
   const meniu = () => {
     opreste();
@@ -226,7 +228,8 @@ export function joacaEcran(loc, o) {
     o.urechea(() => spune(SJ.ceEAsta));
     loc.replaceChildren(h('nav', { class: 'm-joaca' }, ...JOCURI_JOACA.map((j) => h('button', {
       class: `m-joc-joaca j-${j.id}`, type: 'button', 'aria-label': j.eticheta, style: { background: j.culoare }, onclick: () => porneste(j.id),
-    }, j.ic))));
+    }, j.ic)),
+    h('button', { class: 'm-joc-joaca j-ghicitori', type: 'button', 'aria-label': 'Ghicitori', style: { background: '#fff3c4' }, onclick: () => porneste('ghicitori') }, '🤔')));
   };
   const porneste = (id) => {
     ton('atinge');

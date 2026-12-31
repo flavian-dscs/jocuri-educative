@@ -1524,6 +1524,12 @@ for (const f of ['reguli', 'start', 'gata']) {
 const Codare = require('../codare');
 router.get('/copii/:id/codare', (req, res) => res.json(Codare.stare(copilul(req))));
 router.post('/copii/:id/codare/rezolvat', (req, res) => res.json(Codare.rezolvat(copilul(req), req.body || {})));
+// 🤔 Ghicitori (6–10 ani): răspunsul se verifică pe server (bănuții, cu plafon pe zi)
+const Ghicitori = require('../ghicitori');
+router.get('/copii/:id/ghicitori', (req, res) => res.json(Ghicitori.stare(copilul(req))));
+router.post('/copii/:id/ghicitori/raspuns', (req, res) => res.json(Ghicitori.raspunde(copilul(req), req.body || {})));
+router.post('/copii/:id/ghicitori/indiciu', (req, res) => res.json(Ghicitori.indiciu(copilul(req), req.body || {})));
+router.post('/copii/:id/ghicitori/arata', (req, res) => res.json(Ghicitori.arata(copilul(req), req.body || {})));
 
 // 🏅 Ești arbitru! (regulile sporturilor)
 const Sporturi = require('../sporturi');

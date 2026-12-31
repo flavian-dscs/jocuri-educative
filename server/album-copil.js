@@ -278,6 +278,13 @@ const JOCURI = [
     [`${joc}-familie`, 'scoala-jocuri', '👨‍👩‍👧', `${nume} în familie`, `ai jucat ${la} cu familia`, (id) => n('SELECT familie AS n FROM jocuri_scoala_stare WHERE student_id = ? AND joc = ?', id, joc), 1],
     [`${joc}-maestru`, 'scoala-jocuri', '🥇', `Maestru ${la}`, `l-ai învins pe Kooli isteț ${la}`, (id) => n(`SELECT COUNT(*) AS n FROM jocuri_scoala_partide WHERE student_id = ? AND joc = ? AND rezultat = 'castig' AND json_extract(opt, '$.nivel') = 'istet'`, id, joc), 1],
   ]),
+  // 🤔 Ghicitori (acasă, 6–10 ani)
+  ['ghicitori-prima', 'ghicitori', '🤔', 'Prima ghicitoare', 'ai dezlegat prima ta ghicitoare', (id) => require('./ghicitori').numara(id, 'rezolvate'), 1],
+  ['ghicitori-10', 'ghicitori', '💡', '10 ghicitori dezlegate', 'ai dezlegat 10 ghicitori', (id) => require('./ghicitori').numara(id, 'rezolvate'), 10],
+  ['ghicitori-50', 'ghicitori', '🧠', 'Dezlegătorul de ghicitori', 'ai dezlegat 50 de ghicitori', (id) => require('./ghicitori').numara(id, 'rezolvate'), 50],
+  ['ghicitori-prima-data', 'ghicitori', '✨', 'Din prima', 'ai dezlegat 20 de ghicitori din prima, fără indiciu', (id) => require('./ghicitori').numara(id, 'fara-indiciu'), 20],
+  ['ghicitori-niveluri', 'ghicitori', '📚', 'Ghicitori la trei niveluri', 'ai dezlegat ghicitori la trei niveluri diferite', (id) => require('./ghicitori').numara(id, 'niveluri'), 3],
+  ['ghicitori-nivel', 'ghicitori', '🏆', 'Un nivel întreg', 'ai dezlegat toate ghicitorile unui nivel', (id) => require('./ghicitori').numara(id, 'nivel-intreg'), 1],
   // 🌱 Grădina mea
   ['gradina-prima', 'gradina', '🌱', 'Prima recoltă', 'ai cules prima plantă din grădina ta', (id) => n('SELECT recolte AS n FROM gradina_stare WHERE student_id = ?', id), 1],
   ['gradina-10', 'gradina', '🧺', 'Coșul plin', 'ai cules 10 plante din grădină', (id) => n('SELECT recolte AS n FROM gradina_stare WHERE student_id = ?', id), 10],
@@ -344,7 +351,7 @@ function verificaJocuri(studentId, grupuri = null) {
 const RUTE = {
   meserii: ['meserii'], traseu: ['traseu'], 'trasee-mele': ['traseu', 'trasee-mele'], lume: ['lume'], animale: ['animale'],
   magazin: ['magazin'], desene: ['desene'], duel: ['duel'], 'duel-live': ['duel'], recapitulare: ['recapitulare'],
-  'stiai-azi': ['stiai'], lectie: ['stiai'], muzeu: ['muzeu'], oras: ['oras'], sah: ['sah'], culori: ['culori'], cartile: ['cartile'], 'scoala-jocuri': ['scoala-jocuri'], gradina: ['gradina'], sporturi: ['sporturi'],
+  'stiai-azi': ['stiai'], lectie: ['stiai'], muzeu: ['muzeu'], oras: ['oras'], sah: ['sah'], culori: ['culori'], cartile: ['cartile'], 'scoala-jocuri': ['scoala-jocuri'], ghicitori: ['ghicitori'], gradina: ['gradina'], sporturi: ['sporturi'],
 };
 const grupRuta = (cale) => RUTE[String(cale || '').split('/').filter(Boolean)[0]] || null;
 

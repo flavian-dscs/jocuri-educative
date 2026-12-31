@@ -2,8 +2,9 @@
 // Fiecare propoziție devine un mp3 în public/audio/kooli/texte/M/<xx>/<cheie>.mp3 (cheia: public/js/voce-inregistrata.mjs),
 // publicat cu site-ul, așa că nu mai e nevoie de vocea dispozitivului și nici de ElevenLabs când copilul folosește aplicația.
 //
-//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|adevarate|scriem|benzi|clipuri|tutoriale|sudoku|integrame|tabla> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
+//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|adevarate|scriem|benzi|clipuri|tutoriale|sudoku|integrame|tabla|ghicitori> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
 //       (integrame: lecțiile și sfaturile; cu --definitii, și ghicitorile din bănci, toate sau --clase gradinita,cp,cl1)
+//       (ghicitori: propozițiile fixe; cu --ghicitori, și cele 444 de ghicitori, toate sau --niveluri g3,g4,g5,cp,c1…)
 //       → propozițiile de rostit ({ limba, text, sursa }), exact cum le caută aplicația
 //   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json> [--litere]
 //       [--tinta <dosar>]: fișierele se pun în alt dosar (vocile care stau doar pe Cloudflare R2, nu în aplicație)
@@ -332,6 +333,16 @@ async function colecteazaIntegrame(C, { definitii = false, clase = null } = {}) 
   }
 }
 
+/** 🤔 Ghicitori (3 ani → clasa a IV-a, public/js/ghicitori/): propozițiile fixe ale lui Kooli și, cu --ghicitori,
+ *  ghicitorile însele (textul, indiciul, „Răspunsul: …”), toate sau doar unele niveluri (--niveluri g3,g4,cp). */
+async function colecteazaGhicitori(C, { toate = false, niveluri = null } = {}) {
+  const { texteDeInregistrat, texteGhicitori } = await import('../public/js/ghicitori/texte.mjs');
+  const R = await import('../public/js/ghicitori/reguli.mjs');
+  for (const t of texteDeInregistrat()) C.spune(t, 'ghicitori');
+  if (!toate) return;
+  for (const x of await texteGhicitori(R.incarca, niveluri || R.ORDINE)) for (const t of x.texte) C.spune(t, `ghicitori-${x.nivel}`);
+}
+
 /** 🎲 Jocurile de masă în doi din Școala jocurilor (Moara, Mancala, Pătrățelele, Damele, Cinci la rând, Perechi):
  *  ce spune Kooli la toate (public/js/tabla-texte.mjs) și lecțiile și sfaturile fiecărui joc (<joc>-texte.mjs). */
 async function colecteazaTabla(C) {
@@ -503,6 +514,7 @@ if (comanda === 'colecteaza') {
   else if (sectiune === 'integrame') await colecteazaIntegrame(C, { definitii: !!a.definitii, clase: a.clase && a.clase !== true ? String(a.clase).split(',') : null });
   else if (sectiune === 'codare') await colecteazaCodare(C);
   else if (sectiune === 'tabla') await colecteazaTabla(C);
+  else if (sectiune === 'ghicitori') await colecteazaGhicitori(C, { toate: !!a.ghicitori, niveluri: a.niveluri && a.niveluri !== true ? String(a.niveluri).split(',') : null });
   else if (sectiune === 'benzi') await colecteazaBenzi(C, { volume: a.volume ? String(a.volume).split(',').map(Number) : null });
   else if (sectiune === 'banci') colecteazaBanci(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null, niveluri: a.niveluri ? String(a.niveluri).split(',') : undefined });
   else if (sectiune === 'rezerva') colecteazaRezerva(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null });
