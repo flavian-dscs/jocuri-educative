@@ -848,11 +848,11 @@
   },
   "clasa-povesti": {
    "fisier": "clasa-povesti.webm",
-   "hash": "a95b7b81245694c2",
-   "durata": 20,
-   "marime": 548961,
+   "hash": "f3a077feb78c5aa1",
+   "durata": 29.1,
+   "marime": 580065,
    "rol": "profesor",
-   "facut": "2026-12-26",
+   "facut": "2026-12-31",
    "voce": "",
    "pasi": [
     {
@@ -860,27 +860,27 @@
      "text": "În meniul „Clasa mea”, apăsați **„📚 Cărți de citit”**."
     },
     {
-     "t": 2.5,
+     "t": 5,
      "text": "Sus alegeți **„📚 Cărți cu întrebări”** sau **„🇷🇴 Povești adevărate”**."
     },
     {
-     "t": 5.1,
+     "t": 9.4,
      "text": "La cărți: alegeți clasa și dificultatea (Ușor, Normal, Greu) sau căutați cartea după titlu. La poveștile adevărate: alegeți tema (de exemplu Istoria românilor, Animalele României, Cum funcționează?), apoi clasa sau „Toate”."
     },
     {
-     "t": 9.3,
+     "t": 14.4,
      "text": "Apăsați pe carte sau pe poveste."
     },
     {
-     "t": 11.3,
-     "text": "Citiți pagina împreună. **„🔊 Citește”** o citește cu voce tare și evidențiază propoziția citită."
+     "t": 16.4,
+     "text": "Citiți pagina împreună. **„🔊 Citește”** o citește cu voce tare, cu vocea lui Geo, povestitorul, și evidențiază propoziția citită."
     },
     {
-     "t": 14.6,
+     "t": 21.4,
      "text": "Treceți la pagina următoare cu **„Mai departe ▶”**."
     },
     {
-     "t": 16.7,
+     "t": 25.8,
      "text": "La ultima pagină, apăsați **„❓ Ce am înțeles?”** și răspundeți la întrebări."
     }
    ]
