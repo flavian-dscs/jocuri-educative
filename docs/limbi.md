@@ -155,6 +155,13 @@ Rămân la fel: sKOOLplay, sKOOLvers, Kooli, Labo, PRIMII și acronimele statulu
 Numele proprii ale programelor („Școala după Școală”, „Școala altfel”) rămân în română, cu traducerea în paranteză la prima apariție.
 Netraduse (de reparat în cod, nu în dicționar): textele cu gen lipit (`adăugat{1}`, `{0} {1}` cu „-ă”), cele care pun în loc un cuvânt românesc la genitiv
 („al copilului”, „lui/ei”, `alCui(...)`) și fragmentele de propoziție („îl”, „pentru”, „locului I”).
+Tot netraduse, cu bună știință: cuvintele-cheie ale ilustrațiilor (`js/ilustratii/*`: se potrivesc pe textul românesc al poveștilor),
+alfabetul și literele românești din jocurile de scris și din integrame, cuvintele de import (`Adevărat`/`Fals`, `Ordonează:`, `Unește:`, literele F/M la lista de elevi),
+articolele bugetare (`20.01.01 Furnituri de birou`...), textul adeverințelor (documente oficiale în română), mesajele de validare pentru programatori,
+șirurile CSS/SVG/fonturi și abrevierile de o literă (zilele „Ma/Mi”, nivelurile „L/I/C”).
+- **„{0} din {1}”** se scrie *{0}/{1}* sau *{1}-ből {0}* (nu invers); după un `{0}` care poate fi număr sau nume nu punem sufix (*{0}-nak*), ci reformulăm.
+- Numele claselor din cod (`a II-a`, `a III-a`, `a IV-a`) sunt traduse *2.*, *3.*, *4.*, deci șablonul „Clasa {0}” = *{0} osztály* (fără punct după `{0}`).
+- Jocurile clasice au numele maghiare obișnuite: *X și 0* = Amőba, *Vapoare* = Torpedó, *Nu te supăra, frate!* = Ki nevet a végén?, *Șotron* = Ugróiskola, *Țară, țară, vrem ostași* = Adj király katonát!
 
 ## Cum adaugi o limbă (de exemplu germana)
 

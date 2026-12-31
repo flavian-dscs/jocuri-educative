@@ -144,7 +144,7 @@ aplicația.”
    - 🌸 De sezon acasă: runda din Hai la joacă, butonul celor mici, planșele din Atelier (`familie-sezon`, v139)
 8. **Invită un coleg** și perioada gratuită a școlii
 9. **Contul meu**: date, parolă, notificări
-   - 🌐 Cum schimb limba aplicației (`scoala-limba`, `familie-limba`, `gradinita-limba`, `after-school-limba`): maghiara e tradusă aproape toată, după glosarul din `docs/limbi.md`; nota din articol: o citește un vorbitor nativ înainte să o folosească școlile
+   - 🌐 Cum schimb limba aplicației (`scoala-limba`, `familie-limba`, `gradinita-limba`, `after-school-limba`): maghiara e tradusă aproape toată, după glosarul din `docs/limbi.md`; nota din articol: o citește un vorbitor nativ înainte să o folosească școlile; la școală, textul documentelor oficiale (adeverințe, articole bugetare) rămâne în română
 10. **Ce e nou** (pe versiuni)
 11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, programul pe 13 săptămâni, ideile de activități, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
     cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță, sosirea și plecarea (v138), dimineața grupei (v138), opționalele la grădinița privată și plățile primite (v138), notificările familiei (v138),

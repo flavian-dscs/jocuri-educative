@@ -77,6 +77,7 @@ export default [
       'Deocamdată se traduc meniurile, butoanele și mesajele. Lecțiile animate, întrebările din jocuri, poveștile, acest manual și vocea lui Kooli rămân în limba română.',
       'Numele elevilor și ale claselor și mesajele scrise de oameni (anunțuri, mesaje către părinți) nu se traduc.',
       'Traducerea în maghiară e făcută pe loturi și urmează glosarul din `docs/limbi.md`; o citește un vorbitor nativ (un învățător din școlile cu predare în maghiară) înainte să o folosească școlile. Dacă vedeți o formulare ciudată, scrieți-ne.',
+      'În maghiară, textul documentelor oficiale (adeverințele, articolele bugetare din ALOP) rămâne în română, ca formularele statului; meniurile și butoanele din jurul lor sunt traduse.',
     ],
   },
   {
