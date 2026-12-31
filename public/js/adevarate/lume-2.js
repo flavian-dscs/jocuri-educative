@@ -251,7 +251,7 @@ export default [
     p: [
       ['@noapte 🌕 🧒 💭', 'De mii de ani, oamenii priveau Luna și se întrebau: „Oare putem ajunge acolo?”'],
       ['@spatiu 🚀^ 🌕', 'În iulie 1969, o rachetă uriașă a pornit din America spre Lună. Misiunea se numea Apollo 11.'],
-      ['@spatiu 🧑‍🚀 🧑‍🚀 🧑‍🚀', 'În rachetă erau trei astronauți: Neil Armstrong, Buzz Aldrin și Michael Collins.'],
+      ['@spatiu 🧑‍🚀 🧑‍🚀 🧑‍🚀', 'În rachetă erau trei astronauți americani. Doi dintre ei urmau să coboare pe Lună, iar al treilea îi aștepta pe orbită.'],
       ['@spatiu 🌕 🧑‍🚀^ 👣', 'Pe 20 iulie 1969, Neil Armstrong a pășit pe Lună. A fost primul om care a ajuns acolo!'],
       ['@spatiu 🧑‍🚀 🇺🇸 🌍', 'El a spus: „Un pas mic pentru om, un salt uriaș pentru omenire.” Milioane de oameni l-au văzut la televizor.'],
       ['@spatiu 🌕 👣 ✨*', 'Urmele lor sunt și azi pe Lună. Acolo nu bate vântul, așa că nu le-a șters nimeni.'],
@@ -270,13 +270,13 @@ export default [
       ['@noapte 🧱 🧑‍🤝‍🧑> 🎉', 'Pe 9 noiembrie 1989, zidul s-a deschis. Oamenii au trecut dincolo, au cântat și s-au îmbrățișat.'],
       ['@oras 🔨! 🧱 😊', 'Apoi au spart zidul cu ciocane, bucată cu bucată. Germania a devenit din nou o singură țară.'],
       ['@oras 🇷🇴 🕊️^', 'În același an, în decembrie, și oamenii din România au ieșit pe străzi și au cerut libertate.'],
-      ['@atelier 🧔 💻 💡*', 'Tot în 1989, un cercetător pe nume Tim Berners-Lee a avut o idee: o rețea în care oricine să poată găsi informații.'],
+      ['@atelier 🧔 💻 💡*', 'Tot în 1989, un cercetător de la CERN, un mare laborator din Elveția, a avut o idee: o rețea în care oricine să poată găsi informații.'],
       ['@casa 🧒 💻 🌍', 'Așa s-a născut World Wide Web, adică „www”. Datorită lui, azi poți vorbi cu cei dragi de departe și poți învăța lucruri noi.'],
     ],
     q: [
       ['Ce a tăiat orașul Berlin în două?', 'un zid', 'un râu de lapte|un tren|un munte', 1],
       ['Când s-a deschis Zidul Berlinului?', 'pe 9 noiembrie 1989', 'pe 4 iulie 1776|pe 1 decembrie 1918|pe 20 iulie 1969', 3],
-      ['Ce a inventat Tim Berners-Lee?', 'World Wide Web', 'trenul cu abur|racheta|ceainicul', 7],
+      ['Ce s-a născut dintr-o idee de la CERN, în 1989?', 'World Wide Web', 'trenul cu abur|racheta|ceainicul', 7],
     ],
     fapt: 'Primul site din lume a pornit în 1991 și explica ce este World Wide Web. Îl poți vizita și azi.' },
 ];

@@ -858,7 +858,8 @@ export default [
     note: [
       'Sunt 160 de povești: istoria românilor de la primii oameni până azi (dacii, Ștefan cel Mare, Vlad Țepeș, Mihai Viteazul, Unirea, 1989), istoria lumii (piramidele, Roma, Columb, revoluțiile, războaiele mondiale, omul pe Lună), natura României, povești din Biblie și sărbătorile altor credințe, și explicații despre curcubeu, avion, frână, bec sau vulcan.',
       'Totul este adevărat; legendele sunt spuse ca legende. Bătăliile și războaiele sunt povestite blând, fără sânge și fără scene care să sperie copilul. Poveștile despre războaiele mondiale și comunism sunt doar la clasele a III-a și a IV-a.',
-      'Poveștile din Biblie sunt spuse așa cum le spune Biblia, iar despre celelalte credințe se vorbește cu respect.',
+      'Poveștile din Biblie sunt spuse așa cum le spune Biblia, iar despre celelalte credințe (iudaismul, islamul, budismul, hinduismul) se vorbește cu respect, descriind ce cred și ce sărbătoresc oamenii. La tema „Biblia și credințele lumii” scenele arată doar locuri, obiecte, lumini și animale: personajele din Biblie, profeții, zeitățile și îngerii nu sunt desenați deloc.',
+      'Oamenii care trăiesc azi nu apar cu numele în povești; personajele istorice sunt numite, dar nu sunt desenate ca portrete.',
       'Clasa arată cât de grea e povestea: la CP are 5 pagini și 3 întrebări, la clasa a IV-a 8 pagini și 5 întrebări. Orice copil le poate asculta pe toate.',
     ],
   },
