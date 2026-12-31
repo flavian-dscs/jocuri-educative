@@ -24,12 +24,20 @@ const { HttpError } = require('./auth');
 const D = require('../public/js/domino-reguli.mjs');
 const SD = require('../public/js/sudoku-reguli.mjs');
 const IR = require('../public/js/integrame-reguli.mjs');
+// jocurile de masă în doi (regulile comune în public/js/tabla-reguli.mjs): copilul e jucătorul 0, Kooli (sau cel din
+// familie) jucătorul 1; Kooli e determinist, așa că serverul rejoacă partida din mutările copilului.
+const MOARA = require('../public/js/moara-reguli.mjs');
+const MANCALA = require('../public/js/mancala-reguli.mjs');
+const PATRATELE = require('../public/js/patratele-reguli.mjs');
+const DAME = require('../public/js/dame-reguli.mjs');
+const CINCI = require('../public/js/cinci-reguli.mjs');
+const PERECHI = require('../public/js/perechi-reguli.mjs');
 
 db.exec(`
 CREATE TABLE IF NOT EXISTS jocuri_scoala_partide (
   id         INTEGER PRIMARY KEY AUTOINCREMENT,
   student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
-  joc        TEXT NOT NULL,                   -- 'domino' | 'sudoku' | 'integrame'
+  joc        TEXT NOT NULL,                   -- 'domino' | 'sudoku' | 'integrame' | 'moara' | 'mancala' | 'patratele' | 'dame' | 'cinci' | 'perechi'
   opt        TEXT NOT NULL,                   -- JSON: nivelul, câți jucăm, cu cine ('kooli' | 'familie'); la integrame și clasa, materia
   seed       INTEGER NOT NULL,
   zi         TEXT NOT NULL,
@@ -79,7 +87,7 @@ const IG = {
 // INFO, NIVELURI, nivelPentru, optiuni, rejoaca și INSIGNA_NIVEL (nivelurile care dau 🥈 și 🥇); BANI_NIVEL,
 // dacă bănuții victoriei sunt alții decât la domino; niveluriDeschise, dacă nivelurile se deschid pe rând.
 // Integramele au progresul pe clasă și materie: progres(id), insigna(x, progres), eDeschis(op, progres), seedPentru(op).
-const JOCURI = { domino: D, sudoku: SD, integrame: IG };
+const JOCURI = { domino: D, sudoku: SD, integrame: IG, moara: MOARA, mancala: MANCALA, patratele: PATRATELE, dame: DAME, cinci: CINCI, perechi: PERECHI };
 const PARTIDE_PE_ZI = 60;      // partide începute pe zi (doar ca frână)
 const PLATITE_PE_ZI = 6;       // partide care aduc bănuți, pe zi (ca la cărți)
 const BANI_VICTORIE = { gradinita: 1, scoala: 2, istet: 3 };

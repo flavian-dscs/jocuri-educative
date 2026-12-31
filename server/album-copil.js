@@ -270,6 +270,14 @@ const JOCURI = [
   ['integrame-materii', 'scoala-jocuri', '📚', 'Integrame la trei materii', 'ai rezolvat integrame la trei materii diferite', (id) => n(`SELECT COUNT(DISTINCT json_extract(opt, '$.materie')) AS n FROM jocuri_scoala_partide WHERE student_id = ? AND joc = 'integrame' AND rezultat = 'castig' AND json_extract(opt, '$.materie') != 'toate'`, id), 3],
   ['integrame-fara-greseli', 'scoala-jocuri', '✨', 'Fără nicio greșeală', 'ai rezolvat o integramă fără nicio literă greșită', (id) => n(`SELECT COUNT(*) AS n FROM jocuri_scoala_partide WHERE student_id = ? AND joc = 'integrame' AND rezultat = 'castig' AND corecte = intrebari AND intrebari > 0`, id), 1],
   ['integrame-maestru', 'scoala-jocuri', '🥇', 'Maestru la integrame', 'ai rezolvat nivelul 50 la o materie', (id) => n(`SELECT COUNT(*) AS n FROM jocuri_scoala_partide WHERE student_id = ? AND joc = 'integrame' AND rezultat = 'castig' AND json_extract(opt, '$.nivel') = 50`, id), 1],
+  // 🎓 Școala jocurilor: jocurile de masă în doi (câte 5 abțibilduri: lecțiile, prima partidă, prima victorie, în familie, maestrul)
+  ...[['moara', '⚪', 'Moara', 'la moară'], ['mancala', '🌰', 'Mancala', 'la mancala'], ['patratele', '✏️', 'Pătrățelele', 'la pătrățele'], ['dame', '🔴', 'Damele', 'la dame'], ['cinci', '⚫', 'Cinci la rând', 'la Cinci la rând'], ['perechi', '🃏', 'Perechi', 'la Perechi']].flatMap(([joc, ic, nume, la]) => [
+    [`${joc}-reguli`, 'scoala-jocuri', '📜', `Știu să joc: ${nume}`, `ai învățat cu Kooli regulile ${la}`, (id) => n('SELECT reguli AS n FROM jocuri_scoala_stare WHERE student_id = ? AND joc = ?', id, joc), 1],
+    [`${joc}-prima`, 'scoala-jocuri', ic, `Prima partidă ${la}`, `ai terminat prima partidă ${la}`, (id) => n('SELECT jucate + familie AS n FROM jocuri_scoala_stare WHERE student_id = ? AND joc = ?', id, joc), 1],
+    [`${joc}-castig`, 'scoala-jocuri', '🏆', `Am câștigat ${la}`, `ai câștigat o partidă ${la} cu Kooli`, (id) => n('SELECT castigate AS n FROM jocuri_scoala_stare WHERE student_id = ? AND joc = ?', id, joc), 1],
+    [`${joc}-familie`, 'scoala-jocuri', '👨‍👩‍👧', `${nume} în familie`, `ai jucat ${la} cu familia`, (id) => n('SELECT familie AS n FROM jocuri_scoala_stare WHERE student_id = ? AND joc = ?', id, joc), 1],
+    [`${joc}-maestru`, 'scoala-jocuri', '🥇', `Maestru ${la}`, `l-ai învins pe Kooli isteț ${la}`, (id) => n(`SELECT COUNT(*) AS n FROM jocuri_scoala_partide WHERE student_id = ? AND joc = ? AND rezultat = 'castig' AND json_extract(opt, '$.nivel') = 'istet'`, id, joc), 1],
+  ]),
   // 🌱 Grădina mea
   ['gradina-prima', 'gradina', '🌱', 'Prima recoltă', 'ai cules prima plantă din grădina ta', (id) => n('SELECT recolte AS n FROM gradina_stare WHERE student_id = ?', id), 1],
   ['gradina-10', 'gradina', '🧺', 'Coșul plin', 'ai cules 10 plante din grădină', (id) => n('SELECT recolte AS n FROM gradina_stare WHERE student_id = ?', id), 10],
