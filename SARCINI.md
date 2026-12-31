@@ -2121,7 +2121,8 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
   - ✅ Făcut cu ultimele ~200.000 de credite (Flavian, 31.12: „fă în ordinea propusă de la 1–4”, păstrăm ~10.000 rezervă după Revelion):
     1. vocile noi mici: Sudoku (80 din 86), Poni la treptele 6–8 (137), povești adevărate (68), aplicație și tutoriale,
        replicile din 18 lecții CP/cl. I (rămân 30 de cuvinte singure); 2. „Carol Întâi”; 3. Geo, toate poveștile: 8.531 din 8.549
-       propoziții puse în aplicație cu modelul v4 și limba „ro”; 4. întrebările CP cu cuvinte riscante, în lucru până la limită.
+       propoziții puse în aplicație cu modelul v4 și limba „ro”; 4. întrebările CP cu cuvinte riscante: 11.456 propoziții refăcute (v4, limba „ro”), 1.351 au rămas cu vocea veche
+       (lotul 272 a eșuat, iar unele loturi s-au tăiat doar în parte; lotul 640 are textul sursă stricat, de reparat). Credite: ~5.979.600 din 6.000.945.
     Corectat în text: „un ghindă” → „o ghindă” (c3-normal, „Frunza de stejar și vântul”).
   - **Ce lipsește ca să fie vocea în română în toată aplicația (numărat 31.12, propoziții unice):** 402.844 de propoziții,
     12.541.516 caractere în textele citite + 24.426 de replici din lecții (1.358.411 caractere) = **~13,9 milioane de caractere ≈
