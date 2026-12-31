@@ -2,7 +2,9 @@
 // Fiecare propoziție devine un mp3 în public/audio/kooli/texte/M/<xx>/<cheie>.mp3 (cheia: public/js/voce-inregistrata.mjs),
 // publicat cu site-ul, așa că nu mai e nevoie de vocea dispozitivului și nici de ElevenLabs când copilul folosește aplicația.
 //
-//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|adevarate|scriem|benzi|clipuri|tutoriale|sudoku> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
+//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|povesti-5-6|adevarate|scriem|benzi|clipuri|tutoriale|sudoku|integrame|tabla|ghicitori|cercetas> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
+//       (integrame: lecțiile și sfaturile; cu --definitii, și ghicitorile din bănci, toate sau --clase gradinita,cp,cl1)
+//       (ghicitori: propozițiile fixe; cu --ghicitori, și cele 444 de ghicitori, toate sau --niveluri g3,g4,g5,cp,c1…)
 //       → propozițiile de rostit ({ limba, text, sursa }), exact cum le caută aplicația
 //   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json> [--litere]
 //       [--tinta <dosar>]: fișierele se pun în alt dosar (vocile care stau doar pe Cloudflare R2, nu în aplicație)
@@ -28,7 +30,7 @@ import { createRequire } from 'node:module';
 import os from 'node:os';
 import path from 'node:path';
 import vm from 'node:vm';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { propozitii, cheie as cheieText, VOCE, VOCE_POVESTI, limbaScurta } from '../public/js/voce-inregistrata.mjs';
 import { textVorbit } from '../public/js/manual/clipuri.mjs';
 import { litereRo } from '../public/js/litere-rostite.mjs';
@@ -251,6 +253,21 @@ function colecteazaPovesti(C) {
     for (const c of dateJs(`public/js/carti/${f}`).__D) carti.push(c.p.map(([, text]) => text));
   for (const pagini of carti) for (const text of pagini) for (const p of propP(text)) C.pune(faraP(p), 'ro', 'povesti', VOCE_POVESTI);
 }
+/** 📖 Poveștile pentru 5 și 6 ani (public/js/mici/continut/povesti-[56]-ani*.mjs, în „📚 Împreună” și la grupa mare):
+ *  paragrafele, întrebările cu variantele, „Ce ai fi făcut tu?” și cartonașele (fără emoji), toate citite de Geo. */
+async function colecteazaPovesti56(C) {
+  const faraP = (t) => t.replace(/\p{Extended_Pictographic}|\uFE0F|\u200D/gu, ' ').replace(/[„”«»"]/g, '').replace(/\s+/g, ' ').trim();
+  const propP = (t) => t.match(/[^.!?…]+[.!?…]+[”"]?|[^.!?…]+$/g)?.map((x) => x.trim()).filter(Boolean) || [t];
+  const dosar = path.join(RADACINA, 'public/js/mici/continut');
+  for (const f of require('node:fs').readdirSync(dosar).filter((x) => /^povesti-[56]-ani.*\.mjs$/.test(x)).sort()) {
+    const { POVESTI } = await import(pathToFileURL(path.join(dosar, f)).href);
+    for (const p of POVESTI) {
+      for (const text of [p.titlu, ...p.text]) for (const x of propP(text)) C.pune(faraP(x), 'ro', 'povesti-5-6', VOCE_POVESTI);
+      for (const q of p.intrebari) for (const t of [q.intrebare, ...q.variante.map((v) => v.nume)]) C.pune(faraP(t), 'ro', 'povesti-5-6', VOCE_POVESTI);
+      for (const t of [p.ceAiFiFacut, ...p.cartonase]) C.pune(faraP(t), 'ro', 'povesti-5-6', VOCE_POVESTI);
+    }
+  }
+}
 /** 🇷🇴 Poveștile adevărate citite la școală (public/js/adevarate, în views/povesti.js): paginile, întrebările, variantele, „Știați că?”. */
 function colecteazaAdevarate(C, { clase = null } = {}) {
   const faraP = (t) => t.replace(/\p{Extended_Pictographic}|\uFE0F|\u200D/gu, ' ').replace(/[„”«»"]/g, '').replace(/\s+/g, ' ').trim();
@@ -315,6 +332,47 @@ async function colecteazaCodare(C) {
   const { toateTextele } = await import('../public/js/codare/texte.mjs');
   const { CLASE_CODARE, EXERCITII } = await import('../public/js/codare/niveluri.mjs');
   for (const t of toateTextele(CLASE_CODARE, EXERCITII)) C.spune(t, 'codare');
+}
+
+/** 🧩 Integrame din Școala jocurilor (public/js/integrame-texte.mjs): lecțiile, sfaturile, laudele; cu `definitii`,
+ *  și ghicitorile din băncile de cuvinte (public/js/integrame/date/<clasa>.json, peste 2.000 de propoziții). */
+async function colecteazaIntegrame(C, { definitii = false, clase = null } = {}) {
+  const { texteDeInregistrat } = await import('../public/js/integrame-texte.mjs');
+  for (const t of texteDeInregistrat()) C.spune(t, 'integrame');
+  if (!definitii) return;
+  const { ORDINE_CLASE } = await import('../public/js/integrame-reguli.mjs');
+  for (const cl of ORDINE_CLASE) {
+    if (clase && !clase.includes(cl)) continue;
+    const b = JSON.parse(require('node:fs').readFileSync(path.join(RADACINA, 'public', 'js', 'integrame', 'date', `${cl}.json`), 'utf8'));
+    for (const m of Object.values(b.materii)) for (const w of m.cuvinte) C.spune(w.d, `integrame-${cl}`);
+  }
+}
+
+/** 🤔 Ghicitori (3 ani → clasa a IV-a, public/js/ghicitori/): propozițiile fixe ale lui Kooli și, cu --ghicitori,
+ *  ghicitorile însele (textul, indiciul, „Răspunsul: …”), toate sau doar unele niveluri (--niveluri g3,g4,cp). */
+async function colecteazaGhicitori(C, { toate = false, niveluri = null } = {}) {
+  const { texteDeInregistrat, texteGhicitori } = await import('../public/js/ghicitori/texte.mjs');
+  const R = await import('../public/js/ghicitori/reguli.mjs');
+  for (const t of texteDeInregistrat()) C.spune(t, 'ghicitori');
+  if (!toate) return;
+  for (const x of await texteGhicitori(R.incarca, niveluri || R.ORDINE)) for (const t of x.texte) C.spune(t, `ghicitori-${x.nivel}`);
+}
+
+/** 🎲 Jocurile de masă în doi din Școala jocurilor (Moara, Mancala, Pătrățelele, Damele, Cinci la rând, Perechi):
+ *  ce spune Kooli la toate (public/js/tabla-texte.mjs) și lecțiile și sfaturile fiecărui joc (<joc>-texte.mjs). */
+async function colecteazaTabla(C) {
+  const { texteComune } = await import('../public/js/tabla-texte.mjs');
+  for (const t of texteComune()) C.spune(t, 'tabla');
+  for (const joc of ['moara', 'mancala', 'patratele', 'dame', 'cinci', 'perechi']) {
+    const { texteDeInregistrat } = await import(`../public/js/${joc}-texte.mjs`);
+    for (const t of texteDeInregistrat()) C.spune(t, `tabla-${joc}`);
+  }
+}
+
+/** 🏕️ Cercetaș: ce spune Kooli (fixele), fișele, clipurile și întrebările tuturor nivelurilor (public/js/cercetas/texte.mjs). */
+async function colecteazaCercetas(C) {
+  const { texteDeInregistrat } = await import('../public/js/cercetas/texte.mjs');
+  for (const t of await texteDeInregistrat()) C.spune(t, 'cercetas');
 }
 
 function colecteazaStiai(C) {
@@ -469,12 +527,17 @@ if (comanda === 'colecteaza') {
   else if (sectiune === 'aplicatie') colecteazaAplicatie(C);
   else if (sectiune === 'sah') await colecteazaSah(C);
   else if (sectiune === 'povesti') colecteazaPovesti(C);
+  else if (sectiune === 'povesti-5-6') await colecteazaPovesti56(C);
   else if (sectiune === 'adevarate') colecteazaAdevarate(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null });
   else if (sectiune === 'scriem') colecteazaScriem(C);
   else if (sectiune === 'clipuri') await colecteazaClipuri(C);
   else if (sectiune === 'tutoriale') await colecteazaTutoriale(C);
   else if (sectiune === 'sudoku') await colecteazaSudoku(C);
+  else if (sectiune === 'integrame') await colecteazaIntegrame(C, { definitii: !!a.definitii, clase: a.clase && a.clase !== true ? String(a.clase).split(',') : null });
   else if (sectiune === 'codare') await colecteazaCodare(C);
+  else if (sectiune === 'tabla') await colecteazaTabla(C);
+  else if (sectiune === 'ghicitori') await colecteazaGhicitori(C, { toate: !!a.ghicitori, niveluri: a.niveluri && a.niveluri !== true ? String(a.niveluri).split(',') : null });
+  else if (sectiune === 'cercetas') await colecteazaCercetas(C);
   else if (sectiune === 'benzi') await colecteazaBenzi(C, { volume: a.volume ? String(a.volume).split(',').map(Number) : null });
   else if (sectiune === 'banci') colecteazaBanci(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null, niveluri: a.niveluri ? String(a.niveluri).split(',') : undefined });
   else if (sectiune === 'rezerva') colecteazaRezerva(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null });

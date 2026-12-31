@@ -11,7 +11,7 @@
 // educatoarea poate alege și o rundă dintr-un singur fel.
 // Nu se salvează nimic despre copii; conținutul: public/js/mici/continut/jocuri-grupa-*.mjs (și jocuri-grupa-noi-*.mjs).
 import { h } from '../ui.js';
-import { ETICHETE, pregateste, pregatesteMemorie, pregatesteNou } from './joc-grupa-reguli.mjs';
+import { ETICHETE, FELURI_MEMORIE, pregateste, pregatesteMemorie, pregatesteNou, rundaOrdoneaza5 } from './joc-grupa-reguli.mjs';
 import { ETICHETE_V3, fondSaptamana, rundaV3 } from './joc-grupa-v3.mjs';
 import { arataV3, opresteV3 } from './joc-grupa-v3-ecran.js';
 import { pentruGrupa } from '/js/mici/continut/povesti-toate.mjs';
@@ -89,6 +89,7 @@ export async function jocGrupa({ saptamana, zi = 1, nivel = '', poveste = '', in
     mod: localStorage.getItem('je:joc-grupa-mod') || 'grupa',
     nivel: NIVELURI[nivel] ? nivel : 'mijlocie',
     lungime: localStorage.getItem('je:joc-grupa-lungime') === 'scurt' ? 'scurt' : 'lung',
+    memorie: localStorage.getItem('je:joc-grupa-memorie') || 'la-fel',
   };
   let lista = [];
   let i = 0;
@@ -111,8 +112,8 @@ export async function jocGrupa({ saptamana, zi = 1, nivel = '', poveste = '', in
   const ecran = h('div', { class: 'ac-ecran jg-ecran', role: 'dialog', 'aria-modal': 'true', 'aria-label': `Jocul grupei: ${titlu}` },
     h('div', { class: 'ac-sus' },
       h('span', { class: 'ac-titlu' }, `🎲 Jocul grupei · ${emoji} ${titlu}`), alegZi, scor, h('span', { class: 'ac-spatiu' }),
-      h('button', { class: 'ac-mic', type: 'button', onclick: () => { const r = document.fullscreenElement ? document.exitFullscreen() : ecran.requestFullscreen?.(); r?.catch?.(() => {}); } }, '⛶ Tot ecranul'),
-      h('button', { class: 'ac-mic', type: 'button', onclick: () => gata() }, '✕ Închide')),
+      h('button', { class: 'ac-mic', type: 'button', onclick: () => { const r = document.fullscreenElement ? document.exitFullscreen() : ecran.requestFullscreen?.(); r?.catch?.(() => {}); }, 'aria-label': 'Tot ecranul', title: 'Tot ecranul' }, '⛶', h('span', { class: 'ac-txt' }, ' Tot ecranul')),
+      h('button', { class: 'ac-mic', type: 'button', 'aria-label': 'Închide jocul', title: 'Închide', onclick: () => gata() }, '✕', h('span', { class: 'ac-txt' }, ' Închide'))),
     scena,
     h('div', { class: 'ac-jos' }, progres));
   const taste = (e) => {
@@ -165,7 +166,8 @@ export async function jocGrupa({ saptamana, zi = 1, nivel = '', poveste = '', in
         ...Object.entries(ETICHETE_V3).map(([k, v]) => h('button', { type: 'button', class: 'jg-chip', onclick: () => porneste(() => startV3(k)) }, v))),
       h('div', { class: 'jg-educatoare' },
         h('button', { class: 'jg-start', type: 'button', onclick: () => porneste(() => start(true)) }, '▶ Începem'),
-        noi?.memorie ? h('button', { class: 'jg-start jg-alt', type: 'button', onclick: () => porneste(memorie) }, '🃏 Memorie') : null,
+        noi?.memorie ? h('button', { class: 'jg-start jg-alt', type: 'button', onclick: () => porneste(() => memorie()) }, '🃏 Memorie') : null,
+        st.nivel === 'mare' ? h('button', { class: 'jg-start jg-alt', type: 'button', onclick: () => porneste(ordoneaza5) }, '🧩 Ordonează cu 5') : null,
         povesti.length ? h('button', { class: 'jg-start jg-alt', type: 'button', onclick: () => porneste(() => alegePovestea()) }, '📖 Povestea săptămânii') : null)));
   }
 
@@ -178,13 +180,15 @@ export async function jocGrupa({ saptamana, zi = 1, nivel = '', poveste = '', in
     scena.classList.remove('joc');
     const potrivita = pentruGrupa(povesti, st.nivel, ziua) || povesti[0];
     const v = potrivita.varsta;
-    const pentru = (x) => (x === 3 ? 'grupa mică (3 ani)' : 'grupa mijlocie și mare (4–5 ani)');
+    // grupa mare (5–6 ani): luni povestea de 5 ani, marți cea de 6 ani, apoi cele de 4 ani (VARSTE_GRUPEI)
+    const cheie = (x) => (x >= 5 ? 5 : x);
+    const pentru = (x) => (x === 3 ? 'grupa mică (3 ani)' : x === 4 ? 'grupa mijlocie (4 ani)' : 'grupa mare (5–6 ani)');
     const text = (p, eticheta) => h('details', { class: 'jg-text-poveste' }, h('summary', {}, eticheta), ...p.text.map((t) => h('p', {}, t)));
     const alta = (p) => h('div', { class: 'jg-poveste-mica' }, text(p, `${p.emoji} ${p.titlu}`),
       h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => povestea(p) }, '🧩 Ordonăm'));
     const grup = (eticheta, l) => (l.length ? h('div', { class: 'jg-povesti-alte' }, h('p', { class: 'jg-eticheta' }, eticheta), ...l.map(alta)) : null);
-    const aceeasi = povesti.filter((p) => p !== potrivita && p.varsta === v);
-    const cealalta = povesti.filter((p) => p !== potrivita && p.varsta !== v);
+    const aceeasi = povesti.filter((p) => p !== potrivita && cheie(p.varsta) === cheie(v));
+    const celelalte = [3, 4, 5].filter((k) => k !== cheie(v)).map((k) => [k, povesti.filter((p) => cheie(p.varsta) === k)]);
     scena.replaceChildren(h('div', { class: 'ac-cadru jg-povesti' },
       h('p', { class: 'jg-eticheta' }, `📖 Povestea săptămânii · ${emoji} ${titlu}`),
       h('p', { class: 'ac-mic-text' }, 'Citiți povestea cu voce tare (textul e mai jos sau în programul săptămânii), apoi copiii pun cartonașele în ordine.'),
@@ -195,7 +199,7 @@ export async function jocGrupa({ saptamana, zi = 1, nivel = '', poveste = '', in
         text(potrivita, '📄 Textul poveștii, de citit cu voce tare'),
         h('button', { class: 'jg-start', type: 'button', onclick: () => povestea(potrivita) }, '🧩 Ordonăm cartonașele')),
       grup(`Alte povești pentru ${pentru(v)}: ${aceeasi.length}`, aceeasi),
-      grup(`Pentru ${pentru(v === 3 ? 4 : 3)}: ${cealalta.length}`, cealalta),
+      ...celelalte.map(([k, l]) => grup(`Pentru ${pentru(k)}: ${l.length}`, l)),
       h('div', { class: 'jg-educatoare' }, h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => start(false) }, '← Înapoi'))));
     scena.scrollTop = 0; // lista e lungă: începe de sus, cu povestea zilei
   }
@@ -203,6 +207,14 @@ export async function jocGrupa({ saptamana, zi = 1, nivel = '', poveste = '', in
     clearTimeout(ceas);
     runda = 'poveste'; povesteAleasa = p;
     lista = [pregatesteNou('ordoneaza', { intrebare: `„${p.titlu}”: ce s-a întâmplat întâi?`, pasi: p.cartonase }, st.nivel)];
+    i = 0; stele = [0, 0]; castigat = false; acum = 0; inJoc = true;
+    arata();
+  }
+  // 🧩 „Ordonează cu 5” (grupa mare, spre sfârșitul anului): trei întâmplări cu câte 5 cartonașe (SARCINI r. 299)
+  function ordoneaza5() {
+    clearTimeout(ceas);
+    runda = 'cinci';
+    lista = rundaOrdoneaza5(3);
     i = 0; stele = [0, 0]; castigat = false; acum = 0; inJoc = true;
     arata();
   }
@@ -392,10 +404,19 @@ export async function jocGrupa({ saptamana, zi = 1, nivel = '', poveste = '', in
   }
 
   // 🃏 Memorie: cărțile stau cu fața în jos; grupa (sau echipele, pe rând) întoarce câte două și caută perechile
-  function memorie() {
+  // (felul perechilor: „la fel”, „imagine + umbră” sau „mamă + pui”, SARCINI r. 299; se ține minte pe dispozitiv)
+  function memorie(fel = st.memorie) {
     clearTimeout(ceas);
     runda = 'memorie'; inJoc = true;
-    const { perechi, carti } = pregatesteMemorie(noi.memorie, st.nivel);
+    st.memorie = FELURI_MEMORIE[fel] ? fel : 'la-fel';
+    localStorage.setItem('je:joc-grupa-memorie', st.memorie);
+    const { perechi, carti, fete } = pregatesteMemorie(noi.memorie, st.nivel, st.memorie);
+    const ceArata = (k) => { // ce e pe fața cărții k: imaginea, umbra ei sau puiul
+      const p = perechi[carti[k]];
+      if (st.memorie === 'pui' && fete[k]) return { ...p.pui, cls: p.pui.emoji === p.emoji ? 'jg-pui' : '' };
+      if (st.memorie === 'umbra' && fete[k]) return { ...p, cls: 'jg-umbra', ascuns: true };
+      return { ...p, cls: '' };
+    };
     stele = [0, 0]; acum = 0; castigat = false;
     let deschise = [];
     let gasite = 0;
@@ -405,10 +426,13 @@ export async function jocGrupa({ saptamana, zi = 1, nivel = '', poveste = '', in
     const puncte = () => progres.replaceChildren(...perechi.map((_, k) => h('span', { class: `ac-punct${k < gasite ? ' gata' : ''}` })));
     const randNou = () => { rand.replaceChildren(...[randul('Întorc')].filter(Boolean)); arataScor(); };
     const fata = (b, sus) => {
-      const p = perechi[Number(b.dataset.p)];
+      const p = ceArata(Number(b.dataset.i));
+      const gasita = b.classList.contains('gasita');
       b.classList.toggle('intoarsa', sus);
-      b.replaceChildren(...(sus ? [ico(p.emoji, 'ac-emoji', p.nume), h('span', {}, p.nume)] : [h('span', { class: 'jg-mem-spate', 'aria-hidden': 'true' }, '❓')]));
-      b.setAttribute('aria-label', sus ? p.nume : `Cartea ${Number(b.dataset.i) + 1}, cu fața în jos`);
+      b.className = b.className.replace(/ ?jg-(pui|umbra)\b/g, '') + (sus && p.cls ? ` ${p.cls}` : '');
+      const nume = p.ascuns && !gasita ? 'umbra' : p.nume;
+      b.replaceChildren(...(sus ? [ico(p.emoji, 'ac-emoji', nume), h('span', {}, nume)] : [h('span', { class: 'jg-mem-spate', 'aria-hidden': 'true' }, '❓')]));
+      b.setAttribute('aria-label', sus ? nume : `Cartea ${Number(b.dataset.i) + 1}, cu fața în jos`);
     };
     const intoarceInapoi = () => {
       clearTimeout(ceas);
@@ -428,10 +452,11 @@ export async function jocGrupa({ saptamana, zi = 1, nivel = '', poveste = '', in
       const p = perechi[Number(a.dataset.p)];
       if (a.dataset.p === c.dataset.p) {
         a.classList.add('gasita'); c.classList.add('gasita');
+        fata(a, true); fata(c, true); // umbra își arată numele
         a.disabled = true; c.disabled = true;
         gasite += 1; stele[echipa()] += 1; deschise = [];
         puncte();
-        raspuns.textContent = `Pereche! ${cu(p)}`; raspuns.className = 'ac-raspuns bine';
+        raspuns.textContent = st.memorie === 'pui' ? `Pereche! ${cu(p)} și ${p.pui.nume}` : `Pereche! ${cu(p)}`; raspuns.className = 'ac-raspuns bine';
         if (gasite === perechi.length) { arataScor(); ceas = setTimeout(() => { inJoc = false; arataScor(); final(); }, 1400); return; }
         if (st.mod === 'echipe') acum = 1 - acum;
         randNou();
@@ -451,9 +476,11 @@ export async function jocGrupa({ saptamana, zi = 1, nivel = '', poveste = '', in
       h('div', { class: 'ac-intrebare' },
         h('p', { class: 'jg-eticheta' }, `🃏 Memorie · ${emoji} ${titlu}`),
         rand,
-        h('p', { class: 'ac-mare jg-mem-titlu' }, 'Întoarceți două cărți. Sunt la fel?'),
+        h('p', { class: 'ac-mare jg-mem-titlu' }, { 'la-fel': 'Întoarceți două cărți. Sunt la fel?', umbra: 'Întoarceți două cărți. E imaginea și umbra ei?', pui: 'Întoarceți două cărți. Sunt mama și puiul ei?' }[st.memorie]),
+        h('div', { class: 'jg-alegeri jg-mem-fel', role: 'group', 'aria-label': 'Cum sunt perechile' }, ...Object.entries(FELURI_MEMORIE).map(([k, v]) =>
+          h('button', { type: 'button', class: `jg-chip${st.memorie === k ? ' activ' : ''}`, 'aria-pressed': st.memorie === k ? 'true' : 'false', onclick: () => memorie(k) }, v))),
         h('div', { class: 'jg-educatoare' },
-          h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: memorie }, '🔁 De la capăt'),
+          h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => memorie() }, '🔁 De la capăt'),
           h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => start(false) }, '🎲 Jocul zilei'))),
       raspuns,
       grila);
@@ -469,17 +496,17 @@ export async function jocGrupa({ saptamana, zi = 1, nivel = '', poveste = '', in
       : `Grupa a strâns ${stele[0]} ${stele[0] === 1 ? 'stea' : 'stele'} ⭐`;
     const mem = runda === 'memorie';
     const pov = runda === 'poveste';
-    const unFel = runda === 'v3'; // runda dintr-un singur fel de joc v3
+    const unFel = runda === 'v3' || runda === 'cinci'; // runda dintr-un singur fel de joc v3 (sau „Ordonează cu 5”)
     scena.replaceChildren(h('div', { class: 'ac-cadru' },
       ico(mem ? '🃏' : '🎉', 'ac-emoji-mare'),
       h('p', { class: 'ac-mare' }, `${mem ? 'Toate perechile! ' : ''}${st.mod === 'echipe' ? 'Bravo, amândouă echipele!' : 'Bravo, grupa!'}`),
       h('p', { class: 'ac-cuvant' }, text),
       h('p', { class: 'ac-mic-text' }, 'Aplaudăm toți împreună! 👏'),
       h('div', { class: 'jg-educatoare' },
-        h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => (mem ? memorie() : pov ? povestea(povesteAleasa) : unFel ? startV3(felV3) : start(true)) }, '🔁 Încă o dată'),
+        h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => (mem ? memorie() : pov ? povestea(povesteAleasa) : runda === 'cinci' ? ordoneaza5() : unFel ? startV3(felV3) : start(true)) }, '🔁 Încă o dată'),
         pov && povesti.length > 1 ? h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: alegePovestea }, '📖 Altă poveste') : null,
         pov || unFel ? h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => start(false) }, '🎲 Jocul zilei') : null,
-        !mem && !pov && !unFel && noi?.memorie ? h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: memorie }, '🃏 Memorie') : null,
+        !mem && !pov && !unFel && noi?.memorie ? h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => memorie() }, '🃏 Memorie') : null,
         !mem && !pov && povesti.length ? h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: alegePovestea }, '📖 Povestea zilei') : null,
         mem ? h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => start(false) }, '🎲 Jocul zilei') : null,
         !mem && !pov && !unFel && ziua < zile.length ? h('button', { class: 'ac-mic jg-mic', type: 'button', onclick: () => { ziua += 1; alegZi.value = String(ziua); start(true); } }, `${ZILE[ziua] || 'Ziua următoare'} →`) : null,

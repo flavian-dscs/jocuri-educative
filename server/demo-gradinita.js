@@ -70,6 +70,7 @@ function refa(admin) {
     copii.forEach((c, ci) => {
       run("INSERT INTO as_persoane (copil_id, nume, relatie, telefon, created_by) VALUES (?, ?, 'mama', '', ?), (?, ?, 'tata', '', ?)", c.id, `${MAME[ci % MAME.length]} ${c.nume}`, ed.id, c.id, `${TATI[(ci + 3) % TATI.length]} ${c.nume}`, ed.id);
       if (ci === 0) run("INSERT INTO as_persoane (copil_id, nume, relatie, de_familie) VALUES (?, ?, 'bunica', 1)", c.id, `Elena ${c.nume}`);
+      if (ci === 1 || ci === 6) run('UPDATE gr_copii SET ora_sosire = ? WHERE id = ?', ci === 1 ? '08:00' : '08:30', c.id); // ⏰ ora obișnuită de sosire (azi nu e notat încă)
     });
     // prezența: cele mai multe zile prezenți; un copil din fiecare grupă lipsește ultimele 4 zile (aviz la revenire)
     for (const c of copii) for (const [zi_i, zi] of zile.entries()) {

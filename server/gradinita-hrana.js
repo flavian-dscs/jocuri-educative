@@ -386,6 +386,7 @@ function calculLuna(g, luna) {
                        LEFT JOIN gr_hrana_corectie k ON k.copil_id = c.id AND k.luna = ?
                       WHERE c.org_id = ? AND c.activ = 1 AND gr.activ = 1 ORDER BY gr.nume, c.prenume, c.nume`, luna, g.id);
   const opt = eOpt(g) ? cluburiCopii(g.id) : new Map();
+  const tab = as ? require('./as-tabara').liniiLuna(g.id, luna) : new Map(); // ☀️ săptămânile de tabără care încep în luna aceasta
   const credite = registruCredit(g.id, luna); // 💵 plătit în plus în lunile dinainte
   const randuri = [];
   for (const c of copii) {
@@ -394,7 +395,7 @@ function calculLuna(g, luna) {
     const col = as ? COLOANA_AS[program] : program;
     const tarif = s[PROGRAM_TARIF[col]] || 0;
     const taxa = g.privat || as ? s[PROGRAM_TAXA[col]] || 0 : 0;
-    const cl = opt.get(c.id) || [];
+    const cl = [...(opt.get(c.id) || []), ...(tab.get(c.id) || [])];
     const cluburiBani = cl.reduce((t, x) => t + x.pret, 0);
     if (!tarif && !taxa && !cluburiBani) continue; // programul nu are nimic de plată
     const z = c.zile_corectate ?? zile.length;
@@ -410,8 +411,8 @@ function calculLuna(g, luna) {
     const credit = Math.min(disponibil, Math.max(0, suma));
     randuri.push({
       copil_id: c.id, copil: `${c.prenume} ${c.nume}`.trim(), grupa: c.grupa, zile: z, tarif, brut, report_zile: rz, report_bani: rb, scutire, taxa,
-      program: as || g.privat ? program : '', program_grupa: as ? '' : c.program, program_ales: as ? program : g.privat && G.PROGRAME[c.program_copil] ? c.program_copil : '', cluburi: cluburiBani, cluburi_text: cl.map((x) => x.nume).join(', '), cluburi_id: cl.map((x) => x.id),
-      cluburi_lista: cl.map((x) => ({ nume: x.nume, pret: x.pret })), frati, frate: !!c.frate, platitor: c.platitor || '',
+      program: as || g.privat ? program : '', program_grupa: as ? '' : c.program, program_ales: as ? program : g.privat && G.PROGRAME[c.program_copil] ? c.program_copil : '', cluburi: cluburiBani, cluburi_text: cl.map((x) => x.nume).join(', '), cluburi_id: cl.filter((x) => !x.tabara).map((x) => x.id),
+      cluburi_lista: cl.map((x) => ({ nume: x.nume, pret: x.pret, ...(x.tabara ? { tabara: true } : {}) })), frati, frate: !!c.frate, platitor: c.platitor || '',
       de_plata: suma - credit, credit, credit_ramas: disponibil - credit, platit_la: null,
       corectat: c.zile_corectate != null, corectie_nota: c.corectie_nota || '', scutire_nota: c.scutire_nota || '',
     });
@@ -638,7 +639,7 @@ function facturare(g, luna) {
     if (r.report_bani) rand(`Report masă, ${r.report_zile} ${r.report_zile === 1 ? 'zi' : 'zile'} de absență din ${numeLunaRo(c.anterioara)}`, 1, 'buc', -r.report_bani);
     if (r.frati) rand(`Reducere pentru frați (${c.setari.reducere_frati}% din abonament)`, 1, 'buc', -r.frati);
     const ale = r.optionale || [];
-    if (ale.length && ale.reduce((t, x) => t + x.pret, 0) === r.cluburi) for (const x of ale) rand(`${x.grup ? x.nume : `Opțional ${x.nume}`}, ${nl}`, 1, 'luna', x.pret);
+    if (ale.length && ale.reduce((t, x) => t + x.pret, 0) === r.cluburi) for (const x of ale) rand(x.tabara ? x.nume.replace(/^☀️ /, 'Tabără: ') : `${x.grup ? x.nume : `Opțional ${x.nume}`}, ${nl}`, 1, x.tabara ? 'buc' : 'luna', x.pret);
     else if (r.cluburi) rand(`Opționale (${r.cluburi_text}), ${nl}`, 1, 'luna', r.cluburi); // lunile închise dinainte: doar suma păstrată
     // reducerea (procent) e diferența până la „De plată”, ca rândurile să dea exact suma din tabel
     const subtotal = pozitii.reduce((t, x) => t + x[4], 0);

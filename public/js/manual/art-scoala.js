@@ -76,6 +76,8 @@ export default [
       'Limba se alege și din meniul din stânga (🌐, sub butonul de sunete) și chiar înainte de intrarea în cont, pe pagina de autentificare (deasupra câmpului Email).',
       'Deocamdată se traduc meniurile, butoanele și mesajele. Lecțiile animate, întrebările din jocuri, poveștile, acest manual și vocea lui Kooli rămân în limba română.',
       'Numele elevilor și ale claselor și mesajele scrise de oameni (anunțuri, mesaje către părinți) nu se traduc.',
+      'Traducerea în maghiară e făcută pe loturi și urmează glosarul din `docs/limbi.md`; o citește un vorbitor nativ (un învățător din școlile cu predare în maghiară) înainte să o folosească școlile. Dacă vedeți o formulare ciudată, scrieți-ne.',
+      'În maghiară, textul documentelor oficiale (adeverințele, articolele bugetare din ALOP) rămâne în română, ca formularele statului; meniurile și butoanele din jurul lor sunt traduse.',
     ],
   },
   {
@@ -90,7 +92,7 @@ export default [
       'Directorul mai vede: **🏠 Panoul școlii**, **🏷️ Toate clasele**, **🎓 Profesori și personal**, **🎒 Elevi**, **📈 Raportul ÎR**, **📜 Jurnal** și două grupuri care se deschid în jos cu un clic pe titlu: **🗂️ Biroul școlii** (🏠 Panoul biroului, ⏱️ Pontaj, 🗄️ Documentele biroului) și **💼 Contabilitate** (🕐 Plata cu ora, 🧾 ALOP și CFP, 📑 Bugetul și CAB, 💸 Plăți (OPME), 📅 Forexebug, 💶 Salarii (EduSAL), 📊 Rapoarte). Pe paginile unui grup, aceleași pagini apar și ca file sus.',
       'Mai jos, secțiunea **Clasa mea** cuprinde paginile clasei deschise, grupate pe: Pe tablă, Lecții și teme, Remediere, Rapoarte și părinți. Dacă aveți mai multe clase, o alegeți din lista de sub titlu.',
       'În partea de jos a meniului: numele și rolul dumneavoastră, **🔊 Sunete pornite**, **🤝 Invită un coleg**, **🎖️ Adeverință portofoliu**, **📘 Manualul aplicației**, **👤 Contul meu** și **🚪 Ieșire**.',
-      'În bara de sus a paginii: **„← Înapoi”**, mărimea scrisului (**A−** și **A+**), **🔤 Ușor de citit**, **🌓 Contrast**, **❔ Cum fac?** (articolele din manual pentru pagina deschisă, fiecare cu **👉 Arată-mi**) și **❓ Ghid**.',
+      'În bara de sus a paginii: **„← Înapoi”**, mărimea scrisului (**A−** și **A+**), **🔤 Ușor de citit**, **🌓 Contrast**, **❔ Cum fac?** (articolele din manual pentru pagina deschisă, doar cele pentru rolul dumneavoastră și, pe paginile clasei, pentru clasa ei, fiecare cu **👉 Arată-mi**; restul articolelor le găsiți căutând în 📘 Manual) și **❓ Ghid**.',
       'Pe telefon, meniul se deschide cu butonul **„☰ Meniu”**, sus.',
     ],
   },

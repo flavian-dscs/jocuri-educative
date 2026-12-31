@@ -17,6 +17,19 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 149,
+    puncte: [
+      '🎓 **Școala jocurilor are 7 jocuri noi** (acasă): 🧩 Integrame pe clase și materii (50 de niveluri fiecare), Moara, Mancala, Pătrățelele, Damele, Cinci la rând și Perechi, cu lecții, Kooli pe 3 niveluri și joc în doi.',
+      '🤔 **Ghicitori**, de la 3 ani la clasa a IV-a (444): acasă, la cei mici în 🎪 Joacă și pe tablă, la școală.',
+      '🏕️ **Cercetaș**: cum stai în siguranță în natură, pe vârste, cu fișe desenate, clipuri, un mic test și insigne; acasă, la cei mici și pe tablă.',
+      '📖 **Citesc cu voce tare** (pilot, 6–10 ani) și 🎒 **Gata pentru clasa pregătitoare** (5–6 ani), plus 72 de povești noi pentru 5 și 6 ani.',
+      '✉️ **Notificări pe email** pentru familiile fără aplicație, ⏰ **„Nu au ajuns încă”** și ☀️ **tabăra de vacanță** la after-school.',
+      '📘 **Ajutorul din portalul grădiniței și al after-school-ului**, trusa de pornire, harta anului pe A3, Atelierul 3D la cei mici.',
+      '🌐 **Interfața în maghiară** (Contul meu → Limba), în toate produsele; documentele oficiale, lecțiile și poveștile rămân în română.',
+      '🛠️ **Reparații din testare**: butoane mai mari pe telefon, „Cum fac?” pe rolul dumneavoastră, nivelul potrivit peste tot acasă, ferestre ale aplicației în locul celor ale browserului.',
+    ],
+  },
+  {
     versiune: 148,
     puncte: [
       '🧩 **Codez cu Kooli** (acasă): codare prin blocuri, de la grădiniță la clasa a IV-a, câte 52 de exerciții pe clasă, cu lecții arătate de Kooli; la cei mici, căsuța „🚗 Codăm”, de la 5 ani.',
@@ -302,10 +315,12 @@ export function cauta(text, rol) {
 /** Articolele pentru părinți (aplicația familiei): în aplicația școlii nu au „Arată-mi”, ci linkul spre aplicația de acasă. */
 export const pentruParinti = (a) => a.roluri.every((r) => r === 'parinte');
 
-/** Articolele unei pagini (după tiparul rutei), întâi cele pentru rolul meu. */
-export function pentruPagina(tipar, rol) {
-  const toate = ARTICOLE.filter((a) => a.pagini.includes(tipar));
-  return [...toate.filter((a) => !rol || a.roluri.includes(rol)), ...toate.filter((a) => rol && !a.roluri.includes(rol))];
+/** Articolele unei pagini (după tiparul rutei), doar cele pentru rolul meu (C-28) și, pe paginile clasei, pentru clasa ei
+ *  (B-16: la CP nu apar calificativele, la Evaluarea Națională doar clasele II și IV). Celelalte rămân la căutare. */
+export function pentruPagina(tipar, rol, clasa = null) {
+  return ARTICOLE.filter((a) => a.pagini.includes(tipar))
+    .filter((a) => !rol || a.roluri.includes(rol))
+    .filter((a) => clasa == null || !Array.isArray(a.clase) || a.clase.includes(clasa));
 }
 
 export const dupaId = (id) => ARTICOLE.find((a) => a.id === id);

@@ -20,6 +20,7 @@ export default [
       'Biroul e gândit pentru grădinițele cu personalitate juridică, care au contabilitatea lor. O grădiniță arondată unei școli are de obicei biroul la școala coordonatoare: legați-o de școală (vedeți articolul despre școala coordonatoare). Oamenii școlii au atunci în meniul din stânga **Biroul școlii coordonatoare** (🗂️). Înapoi la meniul școlii ajungeți cu linkul „Înapoi la școală” (🏫), jos în meniul din stânga.',
       'La o grădiniță legată de școala coordonatoare, educatoarele își trec orele la școală: **Pontajul meu** (⏱️) deschide pontajul școlii, unde orele lor apar cu numele grădiniței. Directorul, secretariatul și contabilitatea școlii le văd, le descarcă și directorul școlii le semnează, ca pe ale celorlalți oameni ai școlii.',
       'Datele biroului (registrul, plățile, salariile) sunt ale grădiniței: nu le vede nicio școală.',
+      'Și pe paginile biroului, meniul din stânga are grupele dumneavoastră (o grupă direct, mai multe sub „🧸 Grupele mele”): un clic vă duce înapoi la grupă.',
     ],
   },
   {
@@ -136,7 +137,7 @@ export default [
     titlu: 'Cum notez când vine copilul, când pleacă și cine vine după el?',
     roluri: ['profesor', 'director', 'secretariat'],
     pagini: [],
-    cuvinte: 'sosire plecare preluare cine il ia persoane autorizate lista bunica bunicul parinte ora a sosit pleaca predare buletin act identitate caiet intrare siguranta',
+    cuvinte: 'nu a ajuns inca intarzie ora obisnuita de sosire sosire plecare preluare cine il ia persoane autorizate lista bunica bunicul parinte ora a sosit pleaca predare buletin act identitate caiet intrare siguranta',
     pasi: [
       'Deschideți grupa și fila **🚪 Sosire și plecare**.',
       'Când copilul ajunge, apăsați **✓ A sosit**: se notează ora, iar copilul e trecut și prezent.',
@@ -144,6 +145,7 @@ export default [
       'Lista celor care pot veni după copil e la butonul 👥 din dreptul lui: scrieți numele și prenumele, cine este (mama, bunicul…) și, dacă vreți, telefonul, apoi **+ Adaugă pe listă**.',
     ],
     note: [
+      '⏰ Ora obișnuită de sosire (opțional): apăsați 🕗 din dreptul copilului, scrieți ora și apăsați **💾 Salvează ora** (o poate scrie și familia, pe pagina ei). Dacă într-o zi de lucru copilul nu e notat (sosit, prezent sau absent) la 15 minute după ora lui și familia nu a anunțat absența, în dreptul lui apare „⏰ Nu a ajuns încă”, iar pe prima pagină cardul **⏰ Nu au ajuns încă** (se actualizează singur la câteva minute). După 3 ore de la ora obișnuită, alerta dispare: rămâne „📋 Prezența de azi nu e notată”. Familiei nu i se trimite nimic automat: dumneavoastră hotărâți dacă o sunați.',
       '🔔 Familia primește o notificare pe pagina ei (și pe telefon, dacă a cerut): „a ajuns”, cu ora, și „a plecat”, cu ora și numele persoanei. O sosire sau o plecare anulată se retrage și din notificări.',
       'Dacă persoana nu e pe listă și nici familia nu a anunțat-o azi (la „Cine îl ia azi”), apare o atenționare: verificați actul de identitate și sunați părintele. Aplicația nu oprește plecarea; decizia e a dumneavoastră.',
       'Anunțul familiei de azi apare în dreptul copilului, cu 🚸.',
@@ -292,7 +294,7 @@ export default [
       'În meniul din stânga apăsați **📅 Programul pe tot anul**.',
       'Alegeți săptămâna, de exemplu „❄️ Iarna”. Lista e numerotată 1–36; ordinea pe anul grupei o alegeți la „🗓️ Anul grupei”.',
       'Sus găsiți ce urmărim săptămâna aceasta, cuvintele noi și ce pregătiți la cele 4 centre.',
-      'Sub ele, la „📖 Poveștile săptămânii”, sunt poveștile de citit cu voce tare, pe vârste: întâi „🧸 Grupa mică (3 ani)”, apoi „🎒 Grupa mijlocie și mare (4–5 ani)”, fiecare cu numărul de povești. Lângă titlu, 🎲 arată ziua în care povestea e „povestea zilei” în Jocul grupei (de exemplu „🎲 luni, miercuri, vineri”). Atingeți titlul ca să deschideți textul; dedesubt sunt cartonașele în ordine și întrebările de după poveste (răspunsul bun are ✓). Apăsați **🧩 Ordonați povestea pe tablă** ca grupa să pună cartonașele în ordine, pe videoproiector.',
+      'Sub ele, la „📖 Poveștile săptămânii”, sunt poveștile de citit cu voce tare, pe vârste: „🧸 Grupa mică (3 ani)”, „🎒 Grupa mijlocie (4 ani)” și „🎓 Grupa mare (5–6 ani)”, fiecare cu numărul de povești. La poveștile de 5–6 ani vedeți și „🧩 Problema de rezolvat” și, la final, întrebarea „🤔 Ce ai fi făcut tu?”, de discutat cu grupa (fără răspuns greșit). Lângă titlu, 🎲 arată ziua în care povestea e „povestea zilei” în Jocul grupei (de exemplu „🎲 luni, miercuri, vineri”). Atingeți titlul ca să deschideți textul; dedesubt sunt cartonașele în ordine și întrebările de după poveste (răspunsul bun are ✓). Apăsați **🧩 Ordonați povestea pe tablă** ca grupa să pună cartonașele în ordine, pe videoproiector.',
       'Pentru fiecare zi, de luni până vineri: noutatea de la întâlnirea de dimineață, două activități (atingeți-le ca să le deschideți), un joc de mișcare și încheierea zilei. Vinerea e recapitularea.',
       'Jos e mesajul săptămânii pentru părinți. Apăsați **📣 Trimite părinților grupei** ca să ajungă la familii la „📣 Anunțuri”, sau copiați-l în grupul părinților.',
       'Pentru hârtie apăsați **🖨️ Tipărește săptămâna**: se tipăresc toate activitățile, deschise. Cu săgețile de jos treceți la săptămâna următoare.',
@@ -300,7 +302,8 @@ export default [
     note: [
       'Sunt 36 de săptămâni, tot anul școlar: 180 de zile și 360 de activități, câte 2 pe fiecare domeniu experiențial în fiecare săptămână și câte 6 săptămâni pe fiecare temă anuală.',
       'Copiii aud același lucru și acasă: familiile cu sKOOLplay Acasă 3–6 ani găsesc la „📚 Împreună” aceeași temă, cu același subiect în aceeași zi, și aceleași povești.',
-      'Poveștile sunt scrise de noi, fără întâmplări care să sperie și fără sărbători religioase; câteva sunt basme populare repovestite cu cuvintele noastre, cu final blând (de exemplu „Napul cel mare”), fiecare o singură dată pe vârstă. La săptămânile 1–13 sunt 2–3 povești pentru fiecare vârstă; în săptămânile 14–36 sunt 5 povești pe vârstă, câte una pe zi (luni–vineri). Toate poveștile, în toate cele 36 de săptămâni, au cartonașele de ordonat: 3 la 3 ani, 4 la 4–5 ani.',
+      'Poveștile sunt scrise de noi, fără întâmplări care să sperie și fără sărbători religioase; câteva sunt basme populare repovestite cu cuvintele noastre, cu final blând (de exemplu „Napul cel mare”), fiecare o singură dată pe vârstă. La săptămânile 1–13 sunt 2–3 povești pentru fiecare vârstă; în săptămânile 14–36 sunt 5 povești pe vârstă, câte una pe zi (luni–vineri). Toate poveștile, în toate cele 36 de săptămâni, au cartonașele de ordonat: 3 la 3 ani, 4 la 4 ani, 5 la 5 ani și 6 la 6 ani.',
+      'Grupa mare are poveștile ei: o poveste de 5 ani și una de 6 ani în fiecare săptămână (36 + 36), mai lungi (5–7 minute de citit), fiecare cu o problemă pe care personajul o rezolvă pas cu pas și cu întrebarea „Ce ai fi făcut tu?”. În Jocul grupei, la grupa mare, luni e povestea de 5 ani, marți cea de 6 ani, iar de miercuri până vineri cele de 4 ani.',
       'Ordinea săptămânilor pentru grupa dumneavoastră o alegeți la fila „🗓️ Anul grupei” a grupei.',
       'Sunt propuneri scrise de noi, nu documente oficiale: le adaptați grupei. Mesajul pentru părinți pleacă doar când apăsați butonul și confirmați.',
     ],
@@ -320,6 +323,7 @@ export default [
       'Jos, la **🧭 Tot anul dintr-o privire**, vedeți câte activități are planul pe fiecare temă anuală și pe fiecare domeniu experiențial, iar dedesubt pe fiecare domeniu de dezvoltare (A–E). Liniuța arată ce lipsește.',
     ],
     note: [
+      'Bifele activităților făcute țin și ziua la care a ajuns grupa: familiile care au legat aplicația de acasă (3–6 ani) văd tema și ziua făcută la grădiniță, chiar dacă ați sărit o zi.',
       'Anul școlar 2026–2027 are 36 de săptămâni de cursuri (Ordinul 3.194/2026), cu „Școala altfel” și „Săptămâna verde” incluse.',
       'Ordinea și bifele le schimbă educatoarele grupei și directorul; ceilalți le văd. Fiecare grupă are planul ei.',
       'Pentru „Săptămâna verde” se potrivește tema „♻️ Ocrotim natura”.',
@@ -420,7 +424,10 @@ export default [
       'La o greșeală apare un indiciu, iar copiii mai încearcă. **👁 Arată răspunsul** arată varianta bună fără stea. Treceți mai departe cu **Următoarea →**.',
       'Ultimul joc e o pauză de mișcare pentru toată grupa; la final, toți primesc aplauze, iar **🔁 Încă o dată** reia jocul cu imaginile așezate altfel.',
       'Pentru perechi, apăsați **🃏 Memorie** (la început sau la final): cărțile stau cu fața în jos, copiii întorc câte două și caută perechile, pe imaginile săptămânii. Cu echipele, întorc pe rând. **🔁 De la capăt** amestecă din nou cărțile.',
-      'Pentru povestea săptămânii, apăsați **📖 Povestea săptămânii** (în toate cele 36 de săptămâni). Sus e „⭐ Povestea zilei”, potrivită grupei alese: 3 cartonașe la grupa mică, 4 la mijlocie și mare. Când săptămâna are mai multe povești pentru aceeași vârstă, ele se iau pe rând, după ziua aleasă sus (luni prima, marți a doua…), așa că în fiecare zi grupa ascultă altă poveste: în săptămânile 14–36 sunt 5 povești pe vârstă, câte una pe zi, de luni până vineri. Citiți-o cu voce tare (textul se deschide la „📄 Textul poveștii”), apoi apăsați **🧩 Ordonăm cartonașele**: copiii pun întâmplările în ordine, ca la „🧩 Ordonează povestea”. Dedesubt sunt celelalte povești ale săptămânii, pe vârste, doar cu titlul (atingeți-l pentru text); **🧩 Ordonăm** pornește cartonașele uneia dintre ele. La final, **📖 Altă poveste** vă întoarce la listă. După jocul zilei, **📖 Povestea zilei** deschide aceeași listă.',
+      'Sus, la memorie, alegeți cum sunt perechile: **🃏 La fel** (două cărți la fel), **🌑 Imagine + umbră** (o imagine a săptămânii și umbra ei, neagră) sau **🐣 Mamă + pui** (găina și puiul, vaca și vițelul, oaia și mielul…; puiul e desenat mai mic). Alegerea se ține minte pe acest dispozitiv.',
+      'La grupa mare apare și **🧩 Ordonează cu 5**: trei întâmplări cu câte 5 cartonașe (cum iese puiul din ou, cum crește floarea, cum ajunge pâinea pe masă…), bune spre sfârșitul anului. Se joacă la fel ca „🧩 Ordonează povestea”.',
+      'Pe telefon, bara de sus a jocului e mai mică: titlul, ⛶ (tot ecranul) și ✕ (închide) pe primul rând, ziua și stelele pe al doilea. Variantele stau câte două pe rând, ca totul să încapă pe ecran.',
+      'Pentru povestea săptămânii, apăsați **📖 Povestea săptămânii** (în toate cele 36 de săptămâni). Sus e „⭐ Povestea zilei”, potrivită grupei alese: 3 cartonașe la grupa mică, 4 la mijlocie; la grupa mare, 5 sau 6 cartonașe (luni povestea de 5 ani, marți cea de 6 ani, apoi cele de 4 ani). Când săptămâna are mai multe povești pentru aceeași vârstă, ele se iau pe rând, după ziua aleasă sus (luni prima, marți a doua…), așa că în fiecare zi grupa ascultă altă poveste: în săptămânile 14–36 sunt 5 povești pe vârstă, câte una pe zi, de luni până vineri. Citiți-o cu voce tare (textul se deschide la „📄 Textul poveștii”), apoi apăsați **🧩 Ordonăm cartonașele**: copiii pun întâmplările în ordine, ca la „🧩 Ordonează povestea”. Dedesubt sunt celelalte povești ale săptămânii, pe vârste, doar cu titlul (atingeți-l pentru text); **🧩 Ordonăm** pornește cartonașele uneia dintre ele. La final, **📖 Altă poveste** vă întoarce la listă. După jocul zilei, **📖 Povestea zilei** deschide aceeași listă.',
       'În fiecare zi intră și două jocuri noi, alese după grupă (în săptămână le întâlniți pe toate șase): **🔍 Ce lipsește?** (priviți împreună 5–7 imagini, apăsați **🙈 Închideți ochii**, apoi **👀 Deschideți ochii!**: o imagine a dispărut, copiii spun care, iar dumneavoastră o atingeți), **🍎 Câte puneți?** (zarul arată câte buline; copiii ating atâtea imagini câte buline vedeți și le pun în coș; bulinele de sub coș se umplu una câte una), **⚖️ Unde sunt mai multe?** (sau „mai puține”, la mijlocie și mare: copiii arată cu mâna grupul, dumneavoastră îl atingeți).',
       'La **🌀 Labirintul**, un copil trage cu degetul drumul de la animal până la casa lui (sau atinge căsuță cu căsuță); prin ziduri nu se trece, iar o căsuță atinsă din drum îl scurtează până acolo. **👁 Arată drumul** îl desenează, **🔁 Alt labirint** face altul. La **🔊 Al cui e sunetul?** apăsați **🔊 Ascultați** (de câte ori e nevoie): se aude un sunet adevărat (un animal, un instrument, ploaia, avionul), iar copiii aleg dintre 3 imagini.',
       'La **🤔 Ce facem când…?** citiți situația (de exemplu, „Un prieten a căzut și plânge”) și cele 3 variante; copiii ridică mâna pentru varianta lor, iar dumneavoastră o atingeți pe cea aleasă de cei mai mulți. Nu există răspuns greșit: apare o întrebare scurtă de discutat și, cu blândețe, ce ar fi cel mai frumos de făcut. Grupa primește steaua pentru că s-a gândit împreună.',
@@ -474,16 +481,18 @@ export default [
     titlu: 'Cum le arăt copiilor drumul grupei prin an (harta anului)?',
     roluri: ['profesor', 'director'],
     pagini: [],
-    cuvinte: 'harta anului drum an scolar progres saptamani facute aprinse mascota tema terminata insigna sarbatoare videoproiector tabla interactiva copii plan',
+    cuvinte: 'harta anului drum an scolar progres saptamani facute aprinse mascota tema terminata insigna sarbatoare videoproiector tabla interactiva copii plan tiparesc tiparita a3 afis poster perete printez imprimanta abtibild colorez',
     pasi: [
       'Apăsați **🗺️ Harta anului**: o găsiți în „🗓️ Anul grupei”, lângă „🎲 Jocul grupei”, și pe prima pagină a grupei, la „Azi la grupă”.',
       'Pe ecran apar cele 36 de săptămâni ca un drum cu 36 de opriri, fiecare cu imaginea temei ei. Săptămânile terminate (bifate cu „✓ Am terminat” în „🗓️ Anul grupei”) sunt aprinse, în culoarea temei anuale, iar mascota grupei stă pe săptămâna de acum.',
       'Când ați bifat o săptămână nouă, harta o sărbătorește la următoarea deschidere: mascota merge până la ea, oprirea se aprinde cu steluțe și apare „🎉 Am aprins o săptămână nouă”. Când toate săptămânile unei teme anuale sunt gata, tema primește insigna „🏅 Am terminat tema!”.',
       'Apăsați **Mascota** (sus, lângă „⛶ Tot ecranul”) ca să alegeți altă mascotă (🐻, 🐰, 🦊, 🐢, 🦉…), **⛶ Tot ecranul** pentru videoproiector și **✕ Închide** când ați terminat.',
+      'Pentru peretele grupei, apăsați **🖨️ Harta pe A3** în „🗓️ Anul grupei” (sau **🖨️ Pe A3** sus, pe hartă). Se deschide afișul: cele 36 de săptămâni pe un drum șerpuit (9 pe rând), fiecare cu imaginea, titlul și tema anuală, în culoarea temei; săptămânile terminate au ✓, iar mascota stă pe săptămâna de acum. Apăsați „🖨️ Tipărește (A3, pe lat)”, alegeți hârtia A3 și „pe lat” (landscape), apoi „✕ Închide”.',
     ],
     note: [
       'Harta doar arată drumul: nu are puncte, note sau clasamente. Se schimbă numai când bifați săptămânile în „🗓️ Anul grupei”.',
       'Mascota aleasă și ce a sărbătorit deja harta se țin minte pe calculatorul de la grupă; pe alt calculator, harta sărbătorește o dată ultima săptămână terminată.',
+      'Pe afișul tipărit, copiii colorează cercul săptămânii terminate sau lipesc un abțibild pe el. Dacă imprimanta nu are A3, alegeți „Potrivește în pagină” (Fit to page): afișul se micșorează pe A4 pe lat. Afișul arată planul de azi: dacă mutați săptămânile, tipăriți-l din nou. Bifați „Grafică de fundal” (Background graphics) ca să iasă culorile temelor.',
     ],
   },
   {
@@ -671,6 +680,7 @@ export default [
       'Dacă copilul lipsește mai mult de 3 zile, la revenire grădinița vă cere avizul epidemiologic de la medicul de familie.',
       'Nu dați linkul mai departe: este doar pentru familia copilului.',
       'Dacă folosiți aplicația sKOOLplay pentru acasă (3–6 ani), la „🌉 Azi la grădiniță, și acasă” vedeți cum o legați de grupă: în aplicație, la setările copilului, lipiți linkul acestei pagini și bifați acordul. Acasă ajunge doar tema săptămânii și ziua (pentru jocurile pe aceeași temă); nimic despre prezență, rapoarte sau alți copii, iar grădinița nu vede ce face copilul acasă.',
+      'Cu aplicația legată, acasă apare ziua la care a ajuns grupa: dacă educatoarea bifează activitățile făcute în „🗓️ Anul grupei”, o zi sărită (de exemplu, o sărbătoare) nu mută programul înainte.',
     ],
   },
   {
@@ -678,15 +688,17 @@ export default [
     titlu: 'Cum aflu imediat când a ajuns copilul la grădiniță, când a plecat și cu cine?',
     roluri: ['parinte'],
     pagini: [],
-    cuvinte: 'notificari notificare telefon clopotel a sosit a ajuns a plecat cu cine raport seara anunt raspuns cerere plata suma luna inchisa citite preferinte opresc push mobil',
+    cuvinte: 'email rezumat seara confirm adresa dezabonare nu mai primesc notificari notificare telefon clopotel a sosit a ajuns a plecat cu cine raport seara anunt raspuns cerere plata suma luna inchisa citite preferinte opresc push mobil',
     pasi: [
       'Deschideți linkul primit de la grădiniță. Sus, la „🔔 Notificări”, vedeți ce e nou: copilul a ajuns, a plecat (la ce oră și cu cine), raportul de seară e gata, un anunț nou, un răspuns la cererea dumneavoastră, suma de plată a lunii și plata primită. Clopoțelul din bara de sus arată câte sunt necitite.',
       'Atingeți o notificare ca să ajungeți la cardul ei de pe pagină (de exemplu la „💰 Cât aveți de plată”).',
       'După ce le-ați văzut, apăsați **✓ Marchează citite**.',
       'Ca să alegeți ce primiți, deschideți **⚙️ Ce notificări primiți**, debifați ce nu vă interesează și apăsați **💾 Salvează alegerile**.',
       'Ca să le primiți și pe telefon, apăsați **🔔 Primiți notificări pe telefon** și permiteți notificările când vă întreabă browserul. Pe fiecare telefon al familiei deschideți linkul și apăsați butonul.',
+      'Fără notificări pe telefon? Deschideți **✉️ Pe email**, scrieți adresa și apăsați **✉️ Trimite emailul de confirmare**. În emailul primit apăsați „Confirm adresa”, apoi pe pagina care se deschide butonul **✓ Confirm adresa**. De atunci, seara (după ora 19) primiți un singur email pe zi, cu ce nu ați citit încă pe pagină.',
     ],
     note: [
+      '✉️ Pe email: implicit vine doar dacă nu aveți niciun telefon abonat; la **✉️ Pe email** puteți alege „Mereu” sau „Deloc” și apăsați **💾 Salvează**, ori **🗑️ Scoate adresa**. În fiecare email e linkul „Nu mai primesc emailuri”. Emailul are doar prenumele copilului și vestea; codurile de predare nu vin niciodată pe email. Ce ați debifat la „Ce notificări primiți” nu vine nici pe email. Butonul apare doar dacă platforma are pornite emailurile; pe paginile demo nu pleacă nimic.',
       'Pe un telefon le opriți cu **🔕 Opriți pe acest telefon**. Lista de pe pagină rămâne.',
       'Butonul pentru telefon apare doar dacă platforma are pornite notificările pe telefon. Pe iPhone, ele merg după ce adăugați pagina pe ecranul principal (Partajare → „Adaugă pe ecranul principal”) și o deschideți de acolo.',
       '„A ajuns” vine o singură dată pe zi. Vin doar vești despre copilul dumneavoastră, fără reclame. Pe telefon vin cel mult 20 pe zi; restul rămân pe pagină.',
@@ -787,6 +799,8 @@ export default [
       'La un pas nefăcut, citiți ce e de făcut și apăsați **Fă pasul acesta**: se deschide pagina potrivită.',
       'La „🏫 Datele grădiniței” scrieți localitatea, adresa și telefonul grădiniței, apoi **💾 Salvează datele**.',
       'Pentru linkurile părinților: în fiecare grupă, la „👧 Copiii”, apăsați **🎟️ Biletele pentru părinți (de tipărit)**. Apoi, în trusă, apăsați **📄 Deschide scrisoarea** și tipăriți scrisoarea pentru părinți (o pagină, cu ce găsesc pe pagina copilului).',
+      'Pentru consiliul profesoral, apăsați **🎤 Deschide prezentarea**: șase pagini (de ce trecem de la WhatsApp la portal, ce face educatoarea în fiecare zi, ce văd părinții, datele copiilor, jocurile pentru grupă, prima săptămână). Le arătați pe ecran sau le tipăriți cu **🖨️ Tipărește** (în lățime, o pagină pe foaie): durează cam 5 minute.',
+      'Pentru avizier, apăsați **📌 Deschide afișul** și tipăriți-l pe o foaie A4. Afișul spune părinților ce e pagina copilului și cum o primesc; codul QR de pe el deschide o pagină cu explicații pentru părinți (adresa /gradinita/parinti), fără date despre grădiniță sau copii.',
     ],
     note: [
       'Pasul „Linkurile părinților” e făcut când biletele au fost deschise pentru tipar la toate grupele sau când cel puțin jumătate din familii au deschis pagina copilului.',
@@ -839,6 +853,24 @@ export default [
     ],
   },
   {
+    id: 'gradinita-manual-kooli',
+    titlu: 'Unde găsesc ajutor în portal (manualul, Kooli, ce e nou) și ce merge fără internet?',
+    roluri: ['director', 'profesor', 'secretariat', 'contabilitate'],
+    pagini: [],
+    cuvinte: 'ajutor manual cauta cautare kooli asistent intrebare ce e nou noutati versiune fara internet offline deconectat telefon cum fac',
+    pasi: [
+      'Apăsați „❔ Cum fac?” (sus, pe orice pagină) sau „📘 Manualul grădiniței”, din meniu. Sus e căutarea: scrieți ce vreți să faceți (de exemplu „cum notez prezența”), cu sau fără diacritice; dedesubt apar articolele potrivite.',
+      'Sub căutare sunt articolele pentru rolul dumneavoastră, iar mai jos, „🆕 Ce e nou”: schimbările din ultimele versiuni ale portalului grădiniței.',
+      'Kooli, asistentul din colțul din dreapta jos, răspunde la întrebări despre portal din manualul grădiniței; din răspuns, linkul vă duce direct la articol.',
+      'Versiunea aplicației se vede jos, în colțul paginii (de exemplu v148).',
+      'Fără internet: paginile deschise deja pe acest dispozitiv (prima pagină, grupele, prezența, programul săptămânii, meniul) se deschid și fără rețea, cu datele de la ultima deschidere. Sus apare „📴 Fără internet”; ce schimbați atunci nu se salvează, așa că notați din nou după ce revine rețeaua.',
+    ],
+    note: [
+      'Kooli nu vede datele copiilor: răspunde doar din manual. Răspunsurile lui noi apar scrise, fără voce.',
+      'La ieșirea din cont, datele păstrate pe dispozitiv pentru lucrul fără internet se șterg.',
+    ],
+  },
+  {
     id: 'gradinita-limba',
     titlu: 'Cum schimb limba aplicației?',
     roluri: ['director', 'profesor', 'secretariat', 'contabilitate'],
@@ -853,6 +885,7 @@ export default [
       'Limba se alege și înainte de intrarea în cont, pe pagina de intrare a portalului (selectorul 🌐 de sub titlu).',
       'Deocamdată se traduc meniurile, butoanele și mesajele. Programul anului, poveștile, jocul grupei și ideile de activități rămân în limba română.',
       'Numele copiilor și ale grupelor și anunțurile scrise de oameni nu se traduc. Pagina părinților se arată în limba aleasă pe telefonul părintelui.',
+      'Traducerea în maghiară e făcută pe loturi și urmează glosarul din `docs/limbi.md`; o citește un vorbitor nativ (o educatoare sau un învățător din școlile cu predare în maghiară) înainte să o folosească școlile. Dacă vedeți o formulare ciudată, scrieți-ne.',
     ],
   },
 ];

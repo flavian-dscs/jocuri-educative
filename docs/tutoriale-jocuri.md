@@ -61,7 +61,7 @@ Cerut de Flavian: fiecare joc are un tutorial; mai ales acasă, copilul află **
 | `sah` | ♟️ Școala de șah | Acasă → ♟️ Școala de șah (sah.js) | Lecțiile lui Poni, pas cu pas (rămân). | 🎯📖🧠🕹️ + 3 pași |
 | `culori` | 💦 Bătălia Culorilor | Acasă → 💦 Bătălia Culorilor (culori.js, culori-joc.js) | Sfatul cu comenzile în rundă. | 🎯📖🧠🕹️ + 2 pași |
 | `cartile` | 🃏 Cărțile lui Kooli | Acasă → 🃏 Cărțile lui Kooli (cartile.js) | Regulile fiecărui joc explicate pas cu pas la prima partidă (rămân). | 🎯📖🧠🕹️ + 2 pași |
-| `scoala-jocuri` | 🎓 Școala jocurilor | Acasă → 🎓 Școala jocurilor (scoala-jocuri.js, domino, sudoku) | „📜 Cum se joacă?”: lecțiile de domino și de Sudoku, câte 11 pași (rămân). | 🎯📖🧠🕹️ + 2 pași |
+| `scoala-jocuri` | 🎓 Școala jocurilor | Acasă → 🎓 Școala jocurilor (scoala-jocuri.js, domino, sudoku, integrame; jocurile de masă în doi prin scoala-tabla.js: moara, mancala, patratele, dame, cinci, perechi) | „📜 Cum se joacă?”: lecțiile de domino, de Sudoku și de integrame, câte 11 pași; la Moara, Mancala, Damele câte 11, la Pătrățelele și Cinci la rând câte 10, la Perechi 9, toate cu mici sarcini pe tablă (rămân). | 🎯📖🧠🕹️ + 2 pași |
 | `codare` | 🧩 Codez cu Kooli | Acasă → 🧩 Codez cu Kooli (codare/ecran.mjs) | Fiecare capitol are lecția lui (Kooli arată blocul nou pe hartă, programul rulează singur); 💡 Ajutor arată programul bloc cu bloc. | 🎯📖🧠🕹️ + 3 pași |
 | `gradina` | 🌱 Grădina mea | Acasă → 🌱 Grădina mea (gradina.js) | Textele ecranului. | 🎯📖🧠🕹️ + 3 pași |
 | `sporturi` | 🏅 Ești arbitru! | Acasă → 🏅 Ești arbitru! (sporturi.js) | Cartonașele cu reguli (rămân). | 🎯📖🧠🕹️ |
@@ -90,6 +90,7 @@ Pe lângă acestea, în meniul copilului mai sunt ecrane care nu sunt jocuri (�
 | `mici-colorez` | 🎨 Colorăm | /mici → căsuța ei (mici/app.js) și ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
 | `mici-joaca` | 🎪 Joacă | /mici → căsuța ei (mici/app.js) și ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
 | `mici-atelier` | 🧱 Construim | /mici → căsuța ei (mici/app.js) și ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
+| `mici-cercetas` | 🏕️ Cercetaș | /mici → căsuța ei (mici/app.js → cercetas/mici.mjs) | Fișe cu desene, clipul cu texte scurte, întrebări cu răspunsuri desenate; insigna temei. | 🎯📖🧠🕹️ |
 | `mici-experimente` | 🧪 Experimente | /mici → căsuța ei (mici/app.js) | Labo arată experimentul pe ecran; fișa pentru acasă, cu un adult. | 🎯📖🧠🕹️ |
 | `mici-codare` | 🚗 Codăm | /mici → căsuța ei, de la 5 ani (mici/app.js → codare/ecran.mjs, doar grădinița) | Blocuri doar cu imagini (săgeți, dans); lecția arată singură drumul. | 🎯📖🧠🕹️ |
 | `mici-joaca-puzzle` | 🧩 Puzzle-ul care sună | /mici → 🎪 Joacă (mici/joaca.js), și pe ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
@@ -224,6 +225,7 @@ fiecare pas arătat pe ecran (Flavian, 31.12.2026: copiii care nu știu să cite
 - `mici-colorez`: Planșa e albă și așteaptă culori. Colorează planșa. Atingi o culoare, apoi desenul.
 - `mici-joaca`: Kooli are șapte jocuri pentru tine. Alege un joc. Atingi o poză mare.
 - `mici-atelier`: Iepurașul visează o căsuță. Construiește cu piese mari. Tragi piesa cu degetul.
+- `mici-cercetas`: Kooli pleacă în pădure, ca un cercetaș. Învață cum să fii în siguranță afară. Privești desenele și atingi răspunsul.
 - `mici-experimente`: Labo are un experiment pentru tine. Ghicește ce se va întâmpla. Tragi lucrurile în pahar.
 - `mici-codare`: Mașinuța vrea să ajungă acasă. Arată-i drumul cu săgeți. Atingi săgețile și pornești.
 - `mici-joaca-puzzle`: Poza s-a rupt în bucăți. Pune bucățile la loc. Tragi bucata la locul ei.
@@ -356,6 +358,7 @@ fiecare pas arătat pe ecran (Flavian, 31.12.2026: copiii care nu știu să cite
 - `mici-colorez`: Planșa e albă și așteaptă culori. Colorează planșa. Atingi o culoare, apoi desenul.
 - `mici-joaca`: Kooli are șapte jocuri pentru tine. Alege un joc. Atingi o poză mare.
 - `mici-atelier`: Iepurașul visează o căsuță. Construiește cu piese mari. Tragi piesa cu degetul.
+- `mici-cercetas`: Kooli pleacă în pădure, ca un cercetaș. Învață cum să fii în siguranță afară. Privești desenele și atingi răspunsul.
 - `mici-experimente`: Labo are un experiment pentru tine. Ghicește ce se va întâmpla. Tragi lucrurile în pahar.
 - `mici-codare`: Mașinuța vrea să ajungă acasă. Arată-i drumul cu săgeți. Atingi săgețile și pornești.
 - `mici-joaca-puzzle`: Poza s-a rupt în bucăți. Pune bucățile la loc. Tragi bucata la locul ei.

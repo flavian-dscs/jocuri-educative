@@ -9,6 +9,7 @@ import { h } from '../ui.js';
 import { api } from './api.js';
 import CUVINTE from './cuvinte.js';
 import { notificariFamilie, clopotel } from '../notificari-familie.js'; // 🔔 lista, preferințele și telefonul (comune cu școala)
+import { textQr } from './predare-qr.mjs'; // ▦ codul de predare ca QR
 
 const AS = location.pathname.startsWith('/after-school');
 const B = AS ? '/after-school' : '/gradinita';
@@ -239,6 +240,7 @@ function preluare(d, cod, reia) {
   };
   return card(tx('🚪 Azi la grădiniță'),
     !a && [0, 6].includes(new Date(`${azi()}T12:00:00Z`).getUTCDay()) ? null : h('p', {}, tx(!a ? (p.absent_azi ? `Pentru azi, grădinița a notat o absență pentru ${d.copil.prenume}.` : `${d.copil.prenume} nu a ajuns încă azi la grădiniță.`) : a.plecat_la ? `A sosit la ${a.sosit_la} și a plecat la ${a.plecat_la}, cu ${a.luat_de}.` : `A sosit la ${a.sosit_la}. E la grădiniță.`)),
+    oraSosire(d, cod, reia),
     h('h3', {}, '👥 Cine poate veni după copil'),
     p.persoane.length
       ? h('ul', { class: 'g-lista g-persoane' }, ...p.persoane.map((x) => h('li', { class: 'g-rand' },
@@ -252,6 +254,23 @@ function preluare(d, cod, reia) {
     h('p', { class: 'g-mic' }, tx('Dacă azi vine altcineva, o singură dată, scrieți mai jos, la „🚸 Cine îl ia azi”, numele și prenumele persoanei. Pe cineva trecut de grădiniță îl scoate de pe listă doar educatoarea: scrieți-i la „✉️ Alt mesaj pentru educatoare”.')),
     AS ? coduriPredare(d, cod, reia) : null);
 }
+/** 🕗 Ora la care ajunge de obicei copilul (opțional): dacă într-o zi întârzie mult, personalul vede și vă poate suna. */
+function oraSosire(d, cod, reia) {
+  const p = d.preluare;
+  const ora = h('input', { type: 'time', value: p.ora_sosire || '', 'aria-label': 'Ora obișnuită de sosire' });
+  const mes = h('div', { 'aria-live': 'polite' });
+  const salveaza = async (v, buton) => {
+    buton.disabled = true;
+    try { await api.put(`${B}/p/${encodeURIComponent(cod)}/ora-sosire`, { ora: v }); reia(); } catch (ex) { mes.replaceChildren(h('p', { class: 'g-eroare', role: 'alert' }, ex.message)); buton.disabled = false; }
+  };
+  return h('details', { class: 'g-ora-obisnuita' },
+    h('summary', {}, p.ora_sosire ? `🕗 De obicei ajunge la ${p.ora_sosire}` : '🕗 La ce oră ajunge de obicei? (opțional)'),
+    h('p', { class: 'g-mic' }, tx(`Dacă într-o zi ${d.copil.prenume} nu ajunge la 15 minute după ora aceasta și nu ați anunțat absența, educatoarea vede în portal că nu a ajuns încă și vă poate suna. Nu primiți niciun mesaj automat.`)),
+    h('div', { class: 'g-rand' }, ora,
+      h('button', { class: 'g-btn alb mic', type: 'button', onclick: (e) => salveaza(ora.value, e.currentTarget) }, '💾 Salvează ora'),
+      p.ora_sosire ? h('button', { class: 'g-btn alb mic', type: 'button', onclick: (e) => salveaza('', e.currentTarget) }, 'Fără oră') : null),
+    mes);
+}
 /** 🔐 Codurile de predare: doar familia le vede. Fiecare persoană de pe listă are un cod; „cod de o zi” pentru cineva care vine o dată. */
 function coduriPredare(d, cod, reia) {
   const p = d.preluare;
@@ -263,19 +282,31 @@ function coduriPredare(d, cod, reia) {
     h('label', {}, 'Cine este', h('select', { name: 'relatie' }, h('option', { value: '' }, '—'), ...(p.relatii || []).map((r) => h('option', { value: r }, r)))),
     h('button', { class: 'g-btn alb', type: 'submit' }, '+ Fă un cod de o zi'));
   f.onsubmit = (e) => { e.preventDefault(); fa(() => api.post(`${baza}/zi`, Object.fromEntries(new FormData(f)))); };
-  return h('details', { class: 'g-predare', open: !!p.coduri_zi?.length },
+  // ▦ codul și ca QR (animatorul îl scanează de pe telefonul persoanei, unde telefonul lui are cameră); 📤 codul de o zi se trimite
+  const qr = (x) => h('button', { class: 'g-btn alb mic', type: 'button', 'aria-label': `Codul lui ${x.nume} ca QR`, onclick: (e) => {
+    const b = e.currentTarget;
+    const img = b.parentElement.querySelector('.g-qr-predare');
+    if (img) return img.remove();
+    b.after(h('img', { class: 'g-qr-predare', src: `/api/qr.svg?text=${encodeURIComponent(textQr(x.cod))}`, alt: `QR cu codul ${x.cod}`, width: 160, height: 160 }));
+  } }, '▦ QR');
+  const textZi = (x) => `Codul pentru ${d.copil.prenume} de la ${d.copil.gradinita || 'after-school'}: ${x.cod}. Merge doar azi: spuneți-l animatorului la plecare.`;
+  const trimite = (x) => h('button', { class: 'g-btn alb mic', type: 'button', onclick: async (e) => {
+    if (navigator.share) { try { await navigator.share({ text: textZi(x) }); } catch {} return; }
+    try { await navigator.clipboard.writeText(textZi(x)); e.currentTarget.textContent = '✓ Copiat'; } catch { prompt('Copiați mesajul:', textZi(x)); }
+  } }, '📤 Trimite');
+  return h('details', { class: 'g-predare', id: 'predare', open: !!p.coduri_zi?.length || location.hash === '#predare' },
     h('summary', {}, h('b', {}, '🔐 Codurile de predare')),
     h('p', { class: 'g-mic' }, `Fiecare persoană care poate veni după ${d.copil.prenume} are un cod de 4 cifre. Spuneți-i codul ei: la plecare, animatorul îl cere și îl tastează, iar aplicația îi arată numele persoanei. Codurile le vedeți doar dumneavoastră, pe această pagină.`),
     p.persoane.length
-      ? h('ul', { class: 'g-lista' }, ...p.persoane.map((x) => h('li', {}, `${x.nume}${x.relatie ? ` (${x.relatie})` : ''}: `, h('b', { class: 'g-cod' }, x.cod || '—'), ' ',
+      ? h('ul', { class: 'g-lista' }, ...p.persoane.map((x) => h('li', {}, `${x.nume}${x.relatie ? ` (${x.relatie})` : ''}: `, h('b', { class: 'g-cod' }, x.cod || '—'), ' ', x.cod ? qr(x) : null, ' ',
         h('button', { class: 'g-btn alb mic', type: 'button', onclick: () => confirm(`Faceți un cod nou pentru ${x.nume}? Codul vechi nu mai merge.`) && fa(() => api.post(`${baza}/${x.id}/cod-nou`)) }, '🔄 Cod nou'))))
       : null,
     p.coduri_zi?.length
       ? h('div', {}, h('p', { class: 'g-mic' }, h('b', {}, 'Coduri de o zi (merg doar azi):')),
-        h('ul', { class: 'g-lista' }, ...p.coduri_zi.map((x) => h('li', {}, `${x.nume}${x.relatie ? ` (${x.relatie})` : ''}: `, h('b', { class: 'g-cod' }, x.cod), ' ',
+        h('ul', { class: 'g-lista' }, ...p.coduri_zi.map((x) => h('li', {}, `${x.nume}${x.relatie ? ` (${x.relatie})` : ''}: `, h('b', { class: 'g-cod' }, x.cod), ' ', trimite(x), ' ', qr(x), ' ',
           h('button', { class: 'g-btn alb mic', type: 'button', onclick: () => fa(() => api.del(`${baza}/zi/${x.id}`)) }, '🗑️ Șterge')))))
       : null,
-    h('p', { class: 'g-mic' }, 'Vine azi cineva care nu e pe listă? Faceți-i un cod de o zi și trimiteți-i-l (merge doar azi). Animatorul vede numele persoanei, nu codul.'),
+    h('p', { class: 'g-mic' }, 'Vine azi cineva care nu e pe listă? Faceți-i un cod de o zi și trimiteți-i-l cu „📤 Trimite” (merge doar azi). Animatorul vede numele persoanei, nu codul. Cu „▦ QR”, codul se poate arăta și ca imagine, pentru animatorul care îl scanează.'),
     f, err);
 }
 /** 📚 After-school: temele de azi, cum au rămas și cât ajutor a trebuit (fără note: nu e catalog). */
@@ -324,7 +355,7 @@ function lunaPlata(x, d) {
         x.taxa && !x.program_text ? rand('Taxa lunară', lei(x.taxa)) : null,
         x.brut ? rand(tx(`${P ? 'Masa: ' : ''}${x.zile} zile de grădiniță × ${lei(x.tarif)}`), lei(x.brut)) : null,
         x.report_zile ? rand(`Minus ${x.report_zile} ${x.report_zile === 1 ? 'zi' : 'zile'} de absență din ${numeLuna(lunaAnt(x.luna))}`, `−${lei(x.report_bani)}`) : null,
-        ...optionale.map((o) => rand(o.grup ? o.nume : `Opțional: ${o.nume}`, lei(o.pret))),
+        ...optionale.map((o) => rand(o.grup || o.tabara ? o.nume : `Opțional: ${o.nume}`, lei(o.pret))),
         x.frati ? rand('Reducerea pentru frați', `−${lei(x.frati)}`) : null,
         x.scutire ? rand(`${P ? 'Reducere' : 'Scutire'}: ${x.scutire}%`, `−${lei(x.reducere || 0)}`) : null, // suma în lei, ca rândurile să dea totalul (testarea v139)
         x.credit ? rand('Plătit în plus luna trecută', `−${lei(x.credit)}`) : null, // 💵 se scade singur, după reducere
@@ -394,10 +425,12 @@ function povestiSaptamanii(id) {
       if (!l.length) return;
       // cu multe povești (până la 5 pe vârstă), doar numărul și primele titluri: textele sunt acasă, la „📚 Împreună”
       const n3 = l.filter((p) => p.varsta === 3).length;
+      const n4 = l.filter((p) => p.varsta === 4).length;
       const titluri = (x, si = ', ') => x.map((p) => `${p.emoji} „${p.titlu}”`).join(si);
-      const exemple = [l.find((p) => p.varsta === 3), l.find((p) => p.varsta !== 3)].filter(Boolean); // câte una pe vârstă
+      // câte una pe grupă: mică (3 ani), mijlocie (4 ani), mare (5–6 ani, care ascultă și pe cele de 4 ani)
+      const exemple = [l.find((p) => p.varsta === 3), l.find((p) => p.varsta === 4), l.find((p) => p.varsta >= 5)].filter(Boolean);
       const cate = l.length <= 3 ? `${titluri(l)}.`
-        : `${l.length} (${n3} pentru grupa mică, ${l.length - n3} pentru grupa mijlocie și mare), printre ele ${titluri(exemple, ' și ')}. Toate sunt și acasă, la „📚 Împreună”.`;
+        : `${l.length} (${n3} pentru grupa mică, ${n4} pentru grupa mijlocie, ${l.length - n3 - n4} pentru grupa mare), printre ele ${titluri(exemple, ', ')}. Toate sunt și acasă, la „📚 Împreună”.`;
       loc.replaceChildren(h('b', {}, '📖 Poveștile săptămânii: '), cate, ' Întrebați-l pe copil ce s-a întâmplat în poveste, la început, la mijloc și la sfârșit.');
     }).catch(() => {});
   }

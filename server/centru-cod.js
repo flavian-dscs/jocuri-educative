@@ -142,8 +142,26 @@ function pentruCopil(studentId) {
     if (r) {
       try { const t = JSON.parse(r.trimis_json || '{}'); raport = { zi: r.zi, text: t.text || '', joc: t.joc || '', citit: !!r.citit_la }; } catch {}
     }
-    return { centru: c.centru, grupa: c.grupa, pagina: `/${c.tip === 'after_school' ? 'after-school' : 'gradinita'}/p/${c.token}`, raport };
+    const acasa = c.tip === 'after_school' ? continuaAcasa(c.id) : null;
+    return { centru: c.centru, grupa: c.grupa, pagina: `/${c.tip === 'after_school' ? 'after-school' : 'gradinita'}/p/${c.token}`, raport, ...(acasa ? { acasa } : {}) };
   });
+}
+
+// 📚 „Continuați acasă” (AS5, SARCINI r. 457/570): materiile temelor de la after-school, legate de lecțiile din aplicația de acasă
+// (harta copilului pe materia aceea, unde părintele alege „🎯 Exersează asta”). Doar materia și cum a rămas tema, ca pe pagina
+// centrului; ce a rămas „pentru acasă” sau „parțial” vine întâi. Temele din ultimele 3 zile, cele mai noi.
+const MATERIE_ACASA = { romana: 'romana', lectura: 'romana', matematica: 'matematica', stiinte: 'stiinte', limba_moderna: 'engleza', istorie: 'istorie', geografie: 'geografie', civica: 'civica' };
+function continuaAcasa(copilId, zi = G.azi()) {
+  const r = all("SELECT zi, materie, stare FROM as_teme WHERE copil_id = ? AND zi BETWEEN ? AND ? AND stare != 'fara' ORDER BY zi DESC, rowid", copilId, G.ziPlus(zi, -3), zi);
+  if (!r.length) return null;
+  const ultima = r[0].zi;
+  const A = require('./after-school');
+  const materii = [];
+  for (const t of r.filter((x) => x.zi === ultima).sort((a, b) => Number(['acasa', 'partial'].includes(b.stare)) - Number(['acasa', 'partial'].includes(a.stare)))) {
+    const subject = MATERIE_ACASA[t.materie];
+    if (subject && !materii.some((m) => m.subject === subject)) materii.push({ subject, nume: A.numeMaterie(t.materie, one('SELECT clasa FROM gr_copii WHERE id = ?', copilId)?.clasa), ramas: ['acasa', 'partial'].includes(t.stare) });
+  }
+  return materii.length ? { zi: ultima, materii: materii.slice(0, 2) } : null;
 }
 
 // ---------------------------------------------------------------- cifrele pentru centru și pentru platformă
@@ -182,4 +200,4 @@ function schimba(cod, b) {
   return one('SELECT cod, valoare AS zile, activ FROM coduri_partener WHERE cod = ?', c.cod);
 }
 
-module.exports = { ZILE_IMPLICIT, CREDITE_PE_LUNA, codNou, codulCentrului, aplica, leaga, pentruCopil, pentruCentru, pentruParinte, cifre, lista, schimba };
+module.exports = { continuaAcasa, MATERIE_ACASA, ZILE_IMPLICIT, CREDITE_PE_LUNA, codNou, codulCentrului, aplica, leaga, pentruCopil, pentruCentru, pentruParinte, cifre, lista, schimba };

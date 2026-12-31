@@ -100,6 +100,10 @@ test('🔊 al cui e sunetul: doar sunete care există, imagini potrivite, 3 vari
   assert.ok(V.SUNETE.length >= 20);
   assert.equal(new Set(V.SUNETE.map((x) => x.id)).size, V.SUNETE.length);
   assert.equal(new Set(V.SUNETE.map((x) => x.emoji)).size, V.SUNETE.length, 'fiecare sunet are imaginea lui');
+  assert.equal(new Set(V.SUNETE.map((x) => x.src)).size, V.SUNETE.length, 'fiecare sunet are fișierul lui');
+  // aceeași mărime nu înseamnă același sunet (cele 6 din animale/ au toate 36.621 de octeți: 3 s la 96 kb/s): conținutul diferă
+  const amprente = V.SUNETE.map((x) => require('node:crypto').createHash('sha1').update(fs.readFileSync(path.join(PUBLIC, x.src))).digest('hex'));
+  assert.equal(new Set(amprente).size, V.SUNETE.length, 'niciun fișier nu e copia altuia');
   for (const x of V.SUNETE) {
     assert.match(x.src, /^\/audio\/sunete\/[a-z/-]+\.mp3$/);
     assert.ok(fs.existsSync(path.join(PUBLIC, x.src)), `${x.src} există`);

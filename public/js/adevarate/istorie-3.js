@@ -265,7 +265,7 @@ export default [
   { id: 'ad-ist-40', t: 'Revoluția din 1989 și România de azi', i: '🌅', clasa: 4, an: '1989', ord: 1989,
     p: [
       ['@oras 🌍 🧱!', 'În 1989, în multe țări din estul Europei, oamenii au cerut libertate. La Berlin a căzut chiar zidul care despărțea orașul în două.'],
-      ['@oras 🧑‍🤝‍🧑 🕯️*', 'În România, totul a început la Timișoara, pe 16 decembrie. Oamenii s-au adunat ca să-l apere pe un pastor, László Tőkés, pe care autoritățile voiau să-l mute.'],
+      ['@oras 🧑‍🤝‍🧑 🕯️*', 'În România, totul a început la Timișoara, pe 16 decembrie. Oamenii s-au adunat ca să apere un pastor pe care autoritățile voiau să-l mute.'],
       ['@oras 🗣️ 🧑‍🤝‍🧑 🕯️', 'Apoi au început să strige „Libertate!”. În câteva zile, zeci de mii de oameni ieșiseră pe străzile orașului.'],
       ['@oras 🧑‍🤝‍🧑 🧑‍🤝‍🧑 📢', 'Pe 21 decembrie, la București, la o adunare mare organizată de Ceaușescu, mulțimea a început să-l huiduie. Revolta a cuprins toată țara.'],
       ['@cer 🚁^ ☁️', 'Pe 22 decembrie 1989, Nicolae Ceaușescu a fugit cu un elicopter de pe clădirea Comitetului Central. Comunismul în România se încheiase.'],

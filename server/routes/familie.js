@@ -292,6 +292,7 @@ function copilOut(s) {
     promisiune: Pr.stare(s.id),
     kooli: require('../kooli').profil(s.id),
     setari: SC.pentru(s.id, F.gradeOf(s)),
+    citire_voce: require('../citire-voce').activ(s.id), // 📖 Citesc cu voce tare: doar dacă l-a pornit părintele
     timp_bonus: TB.stare(s.id),
     joaca_libera: (({ activ, minute, folosit_sec, deblocat }) => ({ activ, minute, folosit_min: Math.round(folosit_sec / 60), deblocat }))(JL.stare(s)), // 🎈 pentru zona părintelui
     rapoarte_anuale: require('../raport-cp').trimiseParintelui(s.id),
@@ -596,6 +597,24 @@ router.put('/copii/:id/setari', (req, res) => {
   const bonus = TB.salveaza(s.id, b);
   res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id), bonus, joaca_libera: jlParinte(s) });
 });
+// ---------- 📖 Citesc cu voce tare (pilot acasă): acordul părintelui și doar numerele citirii ----------
+// Nicio înregistrare: vocea nu ajunge aici, nici textul auzit. Fără acordul din zona părintelui nu se salvează nimic.
+const CV = require('../citire-voce');
+router.get('/copii/:id/citire-voce', (req, res) => {
+  const p = zonaParinte(req);
+  res.json(CV.pentruParinte(copilul(req, p)));
+});
+router.put('/copii/:id/citire-voce/acord', (req, res) => {
+  const p = zonaParinte(req);
+  const s = copilul(req, p);
+  if (Produse.esteMic(s)) throw new HttpError(400, 'Citirea cu voce tare e pentru copiii de 6–10 ani.');
+  res.json({ acord: CV.seteaza(s, p.id, req.body || {}) });
+});
+router.delete('/copii/:id/citire-voce', (req, res) => {
+  const p = zonaParinte(req);
+  res.json(CV.sterge(copilul(req, p)));
+});
+router.post('/copii/:id/citire-voce', (req, res) => res.json(CV.salveaza(copilul(req), req.body || {})));
 // ---------- timp câștigat cu întrebări (pornit de părinte) ----------
 router.get('/copii/:id/timp-bonus', (req, res) => {
   const s = copilul(req);
@@ -692,6 +711,8 @@ const trimiteMp3 = (res, mp3, mesaj) => {
 // orice text citit de Kooli: întrebarea, fiecare variantă de răspuns
 router.get('/copii/:id/voce.mp3', async (req, res) => {
   const s = copilul(req);
+  // 📖 gata=1: doar o înregistrare care există deja (Citesc cu voce tare, „🔊 Ascultă cuvântul”); nu se face voce nouă
+  if (req.query.gata === '1') return trimiteMp3(res, await require('../kooli').voceText(req.query.t, voceaCeruta(req, s), `copil:${s.id}`, { doarGata: true }), 'Nu avem încă înregistrarea.');
   // 503: serverul nu are vocea lui Kooli deloc (fără cheie): aplicația trece pe vocea dispozitivului
   if (!process.env.ELEVENLABS_API_KEY) return res.status(503).json({ error: 'Vocea lui Kooli nu e disponibilă acum.' });
   trimiteMp3(res, await require('../kooli').voceText(req.query.t, voceaCeruta(req, s), `copil:${s.id}`), 'Vocea lui Kooli nu e disponibilă acum.');
@@ -748,7 +769,7 @@ router.post('/copii/:id/fise/:fid/deschide', (req, res) => {
   const s = copilul(req);
   const r = F.deschideFisa(s, Number(req.params.fid));
   if (r.eroare === 404) throw new HttpError(404, 'Fișa nu există.');
-  if (r.eroare === 402) throw new HttpError(402, 'Fișa este în Premium. Gratuit: o fișă pe săptămână, după 5 zile de învățat la rând.');
+  if (r.eroare === 402) throw new HttpError(402, 'Fișa e încuiată deocamdată. 🔒 O fișă se deschide în fiecare săptămână, după 5 zile de învățat la rând.');
   res.json({ ok: true, fisa: { id: r.fisa.id, lesson: r.fisa.lesson } });
 });
 router.post('/copii/:id/fise/:fid/gata', (req, res) => {
@@ -987,7 +1008,7 @@ router.post('/copii/:id/reactie', (req, res) => {
 });
 router.post('/copii/:id/provocare', (req, res) => {
   const s = copilul(req);
-  if (!F.premiumCopil(s.id)) throw new HttpError(402, 'Țelul comun cu prietenii este în Premium.');
+  if (!F.premiumCopil(s.id)) throw new HttpError(402, 'Țelul comun cu prietenii e încuiat deocamdată. 🔒');
   const r = C.provoaca(s, Number(req.body?.spre));
   if (r.eroare) throw new HttpError(400, r.eroare);
   res.status(201).json(r);
@@ -1308,7 +1329,8 @@ router.get('/copii/:id/mici/saptamana', (req, res) => {
 // 🧱 Atelierul de construit: construcțiile copilului mic (galeria lui), ca date
 router.get('/copii/:id/mici/constructii', (req, res) => {
   deschisMici();
-  res.json({ constructii: M.constructii(copilMic(req).id) });
+  const s = copilMic(req);
+  res.json({ constructii: M.constructii(s.id), locatari: M.locatari(s.id) }); // 🐾 locatari: animalele din album care se pot muta într-o casă
 });
 router.post('/copii/:id/mici/constructii', (req, res) => {
   deschisMici();
@@ -1319,11 +1341,53 @@ router.post('/copii/:id/mici/constructii', (req, res) => {
     throw new HttpError(e.status || 400, e.message);
   }
 });
+// 🐾 animalul din album se mută în casa construită ({ animal: id } sau { animal: null })
+router.put('/copii/:id/mici/constructii/:cid/locatar', (req, res) => {
+  deschisMici();
+  const s = copilMic(req);
+  try {
+    res.json(M.mutaLocatar(s.id, req.params.cid, req.body?.animal));
+  } catch (e) {
+    throw new HttpError(e.status || 400, e.message);
+  }
+});
 router.delete('/copii/:id/mici/constructii/:cid', (req, res) => {
   deschisMici();
   const s = copilMic(req);
   if (!M.stergeConstructie(s.id, req.params.cid)) throw new HttpError(404, 'Construcția nu mai există.');
   res.json({ ok: true });
+});
+// 🎒 „Gata pentru clasa pregătitoare” (server/gata-cp.js): copilul vede abțibildurile și bifează activitatea făcută;
+// pornirea drumului, anularea unei activități și lista „Ce știe deja” le face doar părintele (cu PIN)
+const GC = require('../gata-cp');
+const prinGata = (f) => {
+  try {
+    return f();
+  } catch (e) {
+    throw new HttpError(e.status || 400, e.message);
+  }
+};
+router.get('/copii/:id/mici/gata-cp', (req, res) => {
+  deschisMici();
+  const s = copilMic(req);
+  const r = GC.stare(s.id);
+  res.json(zonaDeschisa(cont(req)) ? r : { ...r, lista: {} }); // lista e doar pentru părinte
+});
+router.put('/copii/:id/mici/gata-cp', (req, res) => {
+  const p = zonaParinte(req);
+  deschisMici();
+  res.json(GC.porneste(copilMic(req, p).id, req.body?.pornit !== false));
+});
+router.post('/copii/:id/mici/gata-cp/facut', (req, res) => {
+  deschisMici();
+  const da = req.body?.facut !== false;
+  const s = da ? copilMic(req) : copilMic(req, zonaParinte(req)); // anularea, doar părintele
+  res.json(prinGata(() => GC.facut(s.id, req.body?.id, da)));
+});
+router.put('/copii/:id/mici/gata-cp/lista/:rand', (req, res) => {
+  const p = zonaParinte(req);
+  deschisMici();
+  res.json(prinGata(() => GC.bifeaza(copilMic(req, p).id, req.params.rand, req.body?.stare ?? null)));
 });
 // 🌉 „Azi la grădiniță”: legătura cu grupa de la grădiniță (doar părintele, cu PIN; doar tema zilei trece spre acasă)
 const AG = require('../azi-la-gradinita');
@@ -1477,6 +1541,11 @@ const Experimente = require('../experimente');
 router.get('/copii/:id/experimente', (req, res) => res.json(Experimente.pentruCopil(copilul(req))));
 router.post('/copii/:id/experimente/gata', (req, res) => res.json(Experimente.gata(copilul(req), req.body || {})));
 router.post('/copii/:id/experimente/acasa', (req, res) => res.json(Experimente.acasa(copilul(req), req.body || {})));
+// 🏕️ Cercetaș (server/cercetas.js): insignele pe teme (notate aici, pe server) și „Cercetașul de weekend”
+const Cercetas = require('../cercetas');
+router.get('/copii/:id/cercetas', (req, res) => res.json(Cercetas.pentruCopil(copilul(req))));
+router.post('/copii/:id/cercetas/gata', (req, res) => res.json(Cercetas.gata(copilul(req), req.body || {})));
+router.post('/copii/:id/cercetas/weekend', (req, res) => res.json(Cercetas.weekend(copilul(req), req.body || {})));
 const Sah = require('../sah');
 router.get('/copii/:id/sah', (req, res) => res.json(Sah.pentruCopil(copilul(req))));
 router.post('/copii/:id/sah/lectie', (req, res) => res.json(Sah.lectie(copilul(req), req.body || {})));
@@ -1524,6 +1593,12 @@ for (const f of ['reguli', 'start', 'gata']) {
 const Codare = require('../codare');
 router.get('/copii/:id/codare', (req, res) => res.json(Codare.stare(copilul(req))));
 router.post('/copii/:id/codare/rezolvat', (req, res) => res.json(Codare.rezolvat(copilul(req), req.body || {})));
+// 🤔 Ghicitori (6–10 ani): răspunsul se verifică pe server (bănuții, cu plafon pe zi)
+const Ghicitori = require('../ghicitori');
+router.get('/copii/:id/ghicitori', (req, res) => res.json(Ghicitori.stare(copilul(req))));
+router.post('/copii/:id/ghicitori/raspuns', (req, res) => res.json(Ghicitori.raspunde(copilul(req), req.body || {})));
+router.post('/copii/:id/ghicitori/indiciu', (req, res) => res.json(Ghicitori.indiciu(copilul(req), req.body || {})));
+router.post('/copii/:id/ghicitori/arata', (req, res) => res.json(Ghicitori.arata(copilul(req), req.body || {})));
 
 // 🏅 Ești arbitru! (regulile sporturilor)
 const Sporturi = require('../sporturi');

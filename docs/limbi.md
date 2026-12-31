@@ -8,7 +8,7 @@ Deocamdată fără voce în alte limbi (nu cheltuim credite pe limbi până nu d
 
 | Se traduce (interfața) | Rămâne în română (conținutul, faza 2) |
 |---|---|
-| meniurile, butoanele, titlurile paginilor, etichetele, mesajele scurte (toast, confirmări), mesajele de eroare ale serverului, `<title>`, `placeholder`, `title`, `aria-label`, `alt` | lecțiile animate, întrebările jocurilor, poveștile, cărțile, benzile desenate, fișele, programul anului (sezon), ideile de activități, replicile și vocea lui Kooli, manualul aplicației, emailurile, răspunsurile asistentului (AI) |
+| meniurile, butoanele, titlurile paginilor, etichetele, mesajele scurte (toast, confirmări), mesajele de eroare ale serverului, `<title>`, `placeholder`, `title`, `aria-label`, `alt` | lecțiile animate, întrebările jocurilor, ghicitorile, fișele și clipurile Cercetașului, poveștile, cărțile, benzile desenate, fișele, programul anului (sezon), ideile de activități (și cele din „Gata pentru clasa pregătitoare”), replicile și vocea lui Kooli, manualul aplicației, emailurile, răspunsurile asistentului (AI) |
 | datele (lunile) și numerele formatate cu `ui.js` rămân deocamdată ca acum | numele oamenilor, ale claselor și grupelor, tot ce scriu oamenii (anunțuri, mesaje) |
 
 Regula: **textul scris de noi în cod pentru a conduce omul prin aplicație** = interfață. **Ce învață copilul și ce scrie un om** = conținut.
@@ -87,9 +87,9 @@ E jocurile și modulele comune · F cadrul, cei mici, paginile HTML. Fiecare lot
 | elev, elevi | student(s) | élève(s) | diák(ok) |
 | părinte, părinți | parent(s) | parent(s) | szülő(k) |
 | grădiniță | kindergarten | maternelle | óvoda |
-| educatoare | kindergarten teacher | éducatrice | óvodapedagógus (óvónő) |
+| educatoare | kindergarten teacher | éducatrice | óvónő |
 | grupa mică / mijlocie / mare | youngest / middle / oldest group | petite / moyenne / grande section | kiscsoport / középső csoport / nagycsoport |
-| after-school | after-school | périscolaire | napközi |
+| after-school | after-school | périscolaire | after-school (az after-schoolban) |
 | lecție animată | animated lesson | leçon animée | animált lecke |
 | temă (pentru acasă) | homework | devoirs | házi feladat |
 | calificative (FB, B, S, I) | grades | appréciations | minősítések |
@@ -98,6 +98,70 @@ E jocurile și modulele comune · F cadrul, cei mici, paginile HTML. Fiecare lot
 | Contul meu | My account | Mon compte | Fiókom |
 | Intră în cont / Ieșire | Sign in / Sign out | Se connecter / Se déconnecter | Belépés / Kilépés |
 | steluțe | stars | étoiles | csillagok |
+
+### Glosar maghiar
+
+Termenii folosiți în `hu.json` (traducerea pe loturi, 31.12.2026). Cine traduce mai departe în maghiară îi urmează, ca textele să fie la fel peste tot.
+**De citit de un vorbitor nativ** (un învățător sau o educatoare din școlile cu predare în maghiară) înainte să o folosească școlile.
+
+- **Adresarea**: adulții cu **„Ön/Önök”** (*Válasszon, Írja be, az Ön fiókja*); copiii (ecranele copiilor acasă, cei mici, jocurile) cu **„te”** (*Válassz, Próbáld újra*).
+- **Butoanele**: substantivul verbal, scurt: *Mentés, Mégse, Törlés, Kész, Hozzáadás, Szerkesztés, Küldés, Letöltés, Nyomtatás, Keresés, Bezárás, Vissza, Tovább*.
+- **Ordinea numelor** în exemple, ca în maghiară: *Kovács Anna, Szabó Dániel*. Sumele: *lej*.
+
+| Română | Magyar |
+|---|---|
+| elev, elevi | diák, diákok |
+| clasa, clasa a II-a | osztály, 2. osztály |
+| clasa pregătitoare (CP) | előkészítő osztály |
+| învățător, învățătoare | tanító, tanítónő |
+| profesor / diriginte | tanár / osztályfőnök |
+| director / director adjunct | igazgató / aligazgató |
+| secretariat / contabilitate | titkárság / könyvelés |
+| părinte / copil | szülő / gyermek (gyerek, la copii) |
+| grădiniță / educatoare / grupa | óvoda / óvónő / csoport |
+| grupa mică / mijlocie / mare | kiscsoport / középső csoport / nagycsoport |
+| after-school / animator / recepția | after-school / foglalkozásvezető / portás |
+| centru / tura (preluarea de la școală) | központ / kör |
+| opțional / acord (al părintelui) | választható foglalkozás / hozzájárulás |
+| raportul de seară | esti jelentés |
+| catalog / notă / calificativ | napló / jegy / minősítés |
+| FB / B / S / I | Nagyon jó (FB) / Jó (B) / Elégséges (S) / Elégtelen (I) |
+| absență motivată / nemotivată | igazolt / igazolatlan hiányzás |
+| temă (pentru acasă) | házi feladat |
+| lecție / lecție animată / fișă de lucru | lecke / animált lecke / munkalap |
+| evaluare / test / raport | felmérés / teszt / jelentés |
+| Evaluarea Națională (EN) | Országos felmérő (EN) |
+| an școlar / semestru / vacanță | tanév / félév / vakáció |
+| orar / ședința cu părinții | órarend / szülői értekezlet |
+| adeverință / registru de intrare-ieșire | igazolás / iktatókönyv |
+| înscriere / licență / abonament | beiratkozás / licenc / előfizetés |
+| cont / parolă / PIN | fiók / jelszó / PIN-kód |
+| Contul meu / Intră în cont / Ieșire | Fiókom / Belépés / Kilépés |
+| zona părintelui | szülői felület |
+| steluțe / insignă / diplomă | csillagok / jelvény / oklevél |
+| bănuți / cuburi | garas / kocka |
+| drumul zilei / povestea de noapte | a nap útja / esti mese |
+| Muzeu / poieniță / atelier | Múzeum / tisztás / műhely |
+| Lumea Cuburilor / Orașul sKOOLplay | Kockavilág / sKOOLplay város |
+| Marea provocare a săptămânii / De-a meseriile | A hét nagy kihívása / Mesterségesdi |
+| domeniile experiențiale DLC / DS / DOS / DEC / DPM | Nyelv és kommunikáció (DLC) / Tudományok (DS) / Ember és társadalom (DOS) / Esztétikai és kreatív (DEC) / Pszichomotoros (DPM) |
+| stimulent educațional / Masă sănătoasă | oktatási ösztönző / „Egészséges étkezés” |
+| ALOP: angajament / lichidare / ordonanțare / plată | kötelezettségvállalás / teljesítésigazolás (likvidálás) / utalványozás / kifizetés |
+| viza CFP / ordonator de credite | CFP-láttamozás / hitelrendelkező |
+| stat de plată / pontaj / buget | bérjegyzék / jelenléti ív / költségvetés |
+| scriere automată (AI) | automatikus írás (MI) |
+
+Rămân la fel: sKOOLplay, sKOOLvers, Kooli, Labo, PRIMII și acronimele statului (SIIIR, CNP, CIF, ROFUIP, ALOP, CFP, CAB, OPME, EduSAL, Forexebug, MATE, EN).
+Numele proprii ale programelor („Școala după Școală”, „Școala altfel”) rămân în română, cu traducerea în paranteză la prima apariție.
+Netraduse (de reparat în cod, nu în dicționar): textele cu gen lipit (`adăugat{1}`, `{0} {1}` cu „-ă”), cele care pun în loc un cuvânt românesc la genitiv
+(„al copilului”, „lui/ei”, `alCui(...)`) și fragmentele de propoziție („îl”, „pentru”, „locului I”).
+Tot netraduse, cu bună știință: cuvintele-cheie ale ilustrațiilor (`js/ilustratii/*`: se potrivesc pe textul românesc al poveștilor),
+alfabetul și literele românești din jocurile de scris și din integrame, cuvintele de import (`Adevărat`/`Fals`, `Ordonează:`, `Unește:`, literele F/M la lista de elevi),
+articolele bugetare (`20.01.01 Furnituri de birou`...), textul adeverințelor (documente oficiale în română), mesajele de validare pentru programatori,
+șirurile CSS/SVG/fonturi și abrevierile de o literă (zilele „Ma/Mi”, nivelurile „L/I/C”).
+- **„{0} din {1}”** se scrie *{0}/{1}* sau *{1}-ből {0}* (nu invers); după un `{0}` care poate fi număr sau nume nu punem sufix (*{0}-nak*), ci reformulăm.
+- Numele claselor din cod (`a II-a`, `a III-a`, `a IV-a`) sunt traduse *2.*, *3.*, *4.*, deci șablonul „Clasa {0}” = *{0} osztály* (fără punct după `{0}`).
+- Jocurile clasice au numele maghiare obișnuite: *X și 0* = Amőba, *Vapoare* = Torpedó, *Nu te supăra, frate!* = Ki nevet a végén?, *Șotron* = Ugróiskola, *Țară, țară, vrem ostași* = Adj király katonát!
 
 ## Cum adaugi o limbă (de exemplu germana)
 

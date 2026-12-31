@@ -89,6 +89,7 @@ function stare(s) {
     minute_voie: prem ? MINUTE_PREMIUM : MINUTE_GRATUIT,
     poienita: { noi: require('./poienita').noi(s.id) }, // 🌼 lucruri noi în poieniță, nevăzute încă (butonul strălucește)
     gradinita: require('./azi-la-gradinita').pentruCopil(s.id), // 🌉 doar tema zilei de la grupa copilului (dacă părintele a legat-o)
+    gata_cp: require('./gata-cp').pornit(s.id), // 🎒 drumul „Gata pentru clasa pregătitoare”, pornit de părinte
   };
 }
 
@@ -129,18 +130,54 @@ db.exec(`CREATE TABLE IF NOT EXISTS mici_constructii (
 )`);
 db.exec('CREATE INDEX IF NOT EXISTS idx_mici_constructii_copil ON mici_constructii(student_id, id)');
 const A = require('../public/js/mici/atelier-date.mjs');
-const constructii = (studentId) => require('./db').all('SELECT id, date_json, created_at FROM mici_constructii WHERE student_id = ? ORDER BY id DESC', studentId)
-  .map((r) => ({ id: r.id, date: JSON.parse(r.date_json), created_at: r.created_at }));
+/** Animalele din 📒 Albumul copilului care se pot muta într-o casă construită (id, emoji, numele rostit, sunetul). */
+function locatari(studentId) {
+  return require('./poienita').poienita(studentId).elemente.filter((e) => A.poateLocui(e))
+    .map((e) => ({ id: e.id, emoji: e.emoji, nume: e.nume, sunet: e.sunet, eticheta: e.eticheta }));
+}
+/** Animalul rămâne doar dacă e al copilului (din album) și construcția e o casă. */
+function verificaLocatar(studentId, d, lista = null) {
+  if (!d.animal) return null;
+  const l = (lista || locatari(studentId)).find((e) => e.id === d.animal);
+  if (!l || !A.eCasa(d)) delete d.animal;
+  return l && d.animal ? l : null;
+}
+function constructii(studentId) {
+  const randuri = require('./db').all('SELECT id, date_json, created_at FROM mici_constructii WHERE student_id = ? ORDER BY id DESC', studentId);
+  const lista = randuri.some((r) => r.date_json.includes('"animal"')) ? locatari(studentId) : [];
+  return randuri.map((r) => {
+    const date = JSON.parse(r.date_json);
+    const locatar = date.animal ? lista.find((e) => e.id === date.animal) || null : null;
+    return { id: r.id, date, created_at: r.created_at, ...(locatar ? { locatar } : {}) };
+  });
+}
 /** Păstrează o construcție; galeria ține cele mai noi MAX_SALVATE (cea mai veche iese singură, fără să-l întrebăm pe copil). */
 function pastreazaConstructie(studentId, date) {
   const d = A.curataConstructie(date);
   if (!d) throw Object.assign(new Error('Construcția nu a putut fi citită.'), { status: 400 });
+  verificaLocatar(studentId, d);
   const json = JSON.stringify(d);
   if (json.length > 12000) throw Object.assign(new Error('Construcția este prea mare.'), { status: 413 });
   const id = Number(run('INSERT INTO mici_constructii (student_id, date_json) VALUES (?, ?)', studentId, json).lastInsertRowid);
   run(`DELETE FROM mici_constructii WHERE student_id = ? AND id NOT IN (SELECT id FROM mici_constructii WHERE student_id = ? ORDER BY id DESC LIMIT ${A.MAX_SALVATE})`, studentId, studentId);
   return id;
 }
+/** 🐾 Animalul din album se mută în casa construită (animal = null: casa rămâne goală). */
+function mutaLocatar(studentId, id, animal) {
+  const r = one('SELECT date_json FROM mici_constructii WHERE id = ? AND student_id = ?', Number(id), studentId);
+  if (!r) throw Object.assign(new Error('Construcția nu mai există.'), { status: 404 });
+  const d = JSON.parse(r.date_json);
+  if (!A.eCasa(d)) throw Object.assign(new Error('Construcția nu este încă o casă.'), { status: 400 });
+  let locatar = null;
+  if (animal == null || animal === '') delete d.animal;
+  else {
+    locatar = locatari(studentId).find((e) => e.id === String(animal));
+    if (!locatar) throw Object.assign(new Error('Animalul nu este în albumul copilului.'), { status: 400 });
+    d.animal = locatar.id;
+  }
+  run('UPDATE mici_constructii SET date_json = ? WHERE id = ? AND student_id = ?', JSON.stringify(d), Number(id), studentId);
+  return { id: Number(id), locatar };
+}
 const stergeConstructie = (studentId, id) => run('DELETE FROM mici_constructii WHERE id = ? AND student_id = ?', Number(id), studentId).changes > 0;
 
-module.exports = { constructii, pastreazaConstructie, stergeConstructie, MINUTE_GRATUIT, MINUTE_PREMIUM, IMPLICIT, setari, minute, ramas, noapte, ascultaNoapte, stare, salveazaSetari, luniDin };
+module.exports = { constructii, locatari, pastreazaConstructie, mutaLocatar, stergeConstructie, MINUTE_GRATUIT, MINUTE_PREMIUM, IMPLICIT, setari, minute, ramas, noapte, ascultaNoapte, stare, salveazaSetari, luniDin };

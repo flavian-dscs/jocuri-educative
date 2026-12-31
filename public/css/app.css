@@ -1505,6 +1505,8 @@ table.en-grila td { padding: 3px 4px; }
 .pov-ilustratie.ilustrata { padding: 0; background: #0b1534; overflow: hidden; aspect-ratio: 4 / 3; letter-spacing: 0; }
 .pov-ilustratie.ilustrata svg { width: 100%; height: 100%; display: block; }
 .pov-pagina:has(.pov-ilustratie.ilustrata) { grid-template-columns: minmax(260px, 52%) 1fr; }
+/* pe telefon (ținut drept): desenul sus, textul dedesubt, nu alături (altfel textul ieșea din pagină) */
+@media (max-width: 760px) { .pov-pagina:has(.pov-ilustratie.ilustrata) { grid-template-columns: 1fr; gap: 14px; } }
 .ad-teme-scoala { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
 .ad-tema-scoala { all: unset; box-sizing: border-box; cursor: pointer; border: 1px solid #e5e7eb; border-radius: 16px; padding: 14px; background: #fff; display: grid; gap: 4px; }
 .ad-tema-scoala:hover { border-color: #93c5fd; box-shadow: 0 4px 12px rgba(37,99,235,.12); }
@@ -1572,3 +1574,19 @@ table.en-grila td { padding: 3px 4px; }
 .sidebar.tema-gradinita .nav-title, .sidebar.tema-gradinita .me-role { color: #c4b5fd; }
 .sidebar.tema-gradinita .nav-link { color: #ede9fe; }
 .sidebar.tema-gradinita .sigla.in-bara { box-shadow: 0 0 0 2px #c4b5fd; }
+
+/* ținte de deget de cel puțin 44 px pe telefon și tabletă (testarea v139: A-09, B-14, C, D2-17): butoanele mici, săgețile lunii
+   și ale zilei, căsuțele FB/B/S/I și ale raportului CP, elevii din Unelte, culorile de la Scriem, filele hărții, listele de
+   alegere. Stă la sfârșitul fișierului, ca să treacă peste mărimile de mai sus. */
+@media (pointer: coarse) {
+  .btn-sm { min-height: 44px; }
+  main .btn { min-height: 44px; min-width: 44px; }
+  main select, .limba-select { min-height: 44px; }
+  .calif-btn { min-width: 44px; height: 44px; }
+  .cp-casuta { min-height: 44px; }
+  .chip { min-height: 44px; }
+  .scriem-culoare { width: 44px; height: 44px; }
+  .link-btn { min-height: 44px; display: inline-flex; align-items: center; }
+  main [role='tab'] { min-height: 44px; }
+  main input[type='checkbox'], main input[type='radio'] { min-width: 24px; min-height: 24px; }
+}

@@ -363,6 +363,19 @@
   body.scena-rotita #roteste { display: flex; position: fixed; z-index: 50; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(86vw, 330px); flex-direction: column; align-items: center; gap: 10px; text-align: center; background: #fff; color: #1e293b; border-radius: 22px; padding: 22px 18px 16px; font-weight: 800; font-size: 19px; line-height: 1.3; box-shadow: 0 10px 34px rgba(0,0,0,.45); animation: roteste-pleaca .5s ease-in 5s forwards; }
   body.scena-rotita #roteste .ic { font-size: 54px; animation: roteste-tel 2s ease-in-out infinite; }
   body.scena-rotita #roteste button { min-width: 140px; min-height: 48px; border-radius: 999px; border: 0; background: #2563eb; color: #fff; font-size: 17px; font-weight: 800; }
+  /* telefonul ținut drept: scena e întoarsă și micșorată (~0,43), deci butoanele ar ieși de ~20 px; le mărim în scenă,
+     ca pe ecran să rămână cât un deget, ~40 px (testarea E-10) */
+  body.scena-rotita .comenzi { height: 104px; gap: 18px; padding: 0 22px; }
+  body.scena-rotita .comenzi button { width: 92px; height: 92px; font-size: 40px; flex-shrink: 0; }
+  body.scena-rotita .comenzi .capitol { height: 84px; font-size: 26px; border-radius: 16px; flex-shrink: 1; }
+  body.scena-rotita .comenzi .btn-ritm { height: 84px; font-size: 26px; padding: 0 20px; border-radius: 18px; }
+  body.scena-rotita .comenzi .btn-urmator { height: 92px; font-size: 32px; padding: 0 34px; }
+  body.scena-rotita .comenzi .volum { height: 60px; }
+  body.scena-rotita .titlu-lectie, body.scena-rotita .nr-pas { font-size: 26px; }
+  body.scena-rotita .personaj { bottom: 110px; }
+  body.scena-rotita .kooli-lectie:not(.intreaba):not(.vorbeste) { width: 130px; height: 130px; }
+  body.scena-rotita .alegeri button { padding: 26px 34px; font-size: 32px; border-radius: 22px; }
+  body.scena-rotita .btn-mare { padding: 32px 60px; font-size: 44px; border-radius: 28px; }
   #roteste.ascuns { display: none !important; }
   @keyframes roteste-pleaca { to { opacity: 0; visibility: hidden; } }
   @keyframes roteste-tel { 0%, 30% { transform: rotate(0); } 60%, 100% { transform: rotate(-90deg); } }

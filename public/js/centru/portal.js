@@ -5,7 +5,7 @@
 // Adresele (B = /gradinita sau /after-school): B (prima pagină), B/grupa/<id>/<fila>, B/meniu, B/grupe,
 // B/ajutor și B/p/<cod> (pagina părintelui, fără cont: parinte.js).
 import { h } from '../ui.js';
-import { api } from './api.js';
+import { api, stergeMemoria } from './api.js';
 import CUVINTE from './cuvinte.js';
 import { unSingurClic, oData } from '../o-data.js';
 
@@ -194,6 +194,7 @@ function meniu() {
     navLink(`${B}/piese`, '🔧', 'Piese de construit'),
     navLink(`${B}/experimente`, '🧪', 'Experimentele lui Labo'),
     AS && ['director', 'profesor'].includes(r) ? navLink(`${B}/cluburi`, '🎓', 'Cluburi') : null, // 🎓 cluburi.js
+    AS && ['director', 'secretariat', 'profesor'].includes(r) ? navLink(`${B}/tabara`, '☀️', 'Tabăra și vacanța') : null, // ☀️ tabara.js
     roleAdmin() ? navLink(`${B}/grupe`, '🧩', t('Grupele și educatoarele')) : null,
     info.poate.acorduri ? navLink(`${B}/acorduri`, '✍️', 'Acordurile părinților') : null,
     info.inscrieri ? navLink(`${B}/inscrieri`, '📝', 'Înscrieri') : null,
@@ -207,6 +208,7 @@ function meniu() {
 
 async function iesi() {
   await api.post('/auth/logout').catch(() => {});
+  await stergeMemoria(); // 📴 datele păstrate pentru fără internet nu rămân pe calculatorul grupei
   location.replace(B);
 }
 
@@ -239,6 +241,7 @@ function intrare(mesajText) {
 async function porneste() {
   if (location.pathname.startsWith(`${B}/p/`)) return (await import('./parinte.js')).parinte(app, location.pathname.split('/')[3]);
   if (location.pathname.startsWith(`${B}/inscriere/`)) return (await import('./inscriere.js')).inscriere(app, location.pathname.split('/').slice(3)); // 📝 formularul public și starea cererii
+  if (location.pathname === `${B}/parinti`) return (await import('./parinti.js')).parinti(app, AS); // 📌 pagina din QR-ul afișului
   try {
     stare.eu = await api.get(`${B}/eu`);
   } catch (e) {
@@ -263,47 +266,15 @@ async function porneste() {
   ruta();
   baraDemo();
   import('../noutati-fereastra.mjs').then((m) => m.aratNoutati({ produs: AS ? 'afterSchool' : 'gradinita', superadmin: stare.eu.user.is_superadmin })); // 🆕
+  import('./ajutor.js').then((m) => m.pornesteKooli(AS, B)).catch(() => {}); // 💬 Kooli, ca în portalul școlii (J04)
 }
+// 🏷️ versiunea în colț și 📴 portalul fără internet (fara-internet.js, J07); și pe pagina părintelui
+import('./fara-internet.js').then((m) => m.faraInternet(B)).catch(() => {});
+window.addEventListener('fara-internet', () => { if (!document.querySelector('.g-fara-net')) document.body.append(h('div', { class: 'g-fara-net', role: 'status', title: 'Atingeți ca să ascundeți', onclick: (e) => e.currentTarget.remove() }, '📴 Fără internet: vedeți ce era pe acest dispozitiv la ultima deschidere. Ce schimbați acum nu se salvează. ✕')); });
+window.addEventListener('online', () => document.querySelector('.g-fara-net')?.remove());
 
-// 🎬 bara de jos a centrului demo, ca la școala demo: în ce cont sunteți acum și trecerea, fără parole, la director,
-// la oricare educatoare (animator) sau la pagina unui părinte. Doar administratorul platformei, doar la centrul demo.
-async function baraDemo() {
-  document.querySelector('.demo-bara')?.remove();
-  if (!stare.org?.demo || !(stare.eu.user.is_superadmin || stare.eu.demo_admin)) return;
-  let s;
-  try { s = await api.get(`${B}/demo/stare`); } catch { return; }
-  if (!s.activ || s.org.id !== stare.org.id) return;
-  if (!document.querySelector('link[href="/css/demo-bara.css"]')) document.head.append(h('link', { rel: 'stylesheet', href: '/css/demo-bara.css' }));
-  const curent = s.conturi.find((c) => c.id === s.eu);
-  const mergiLa = async (url) => { try { if (window.caches) await caches.delete('je-api-v1'); } catch {} location.href = url; };
-  const schimba = async (ev, id) => {
-    const b = ev.currentTarget; // după await, ev.currentTarget e null: butonul se ține de la început
-    b.disabled = true;
-    try { mergiLa((await api.post(`${B}/demo/schimba`, { id })).url); }
-    catch (e) { alert(e.message); b.disabled = false; }
-  };
-  const panou = h('div', { class: 'demo-panou', hidden: '' },
-    h('div', { class: 'demo-cap' }, h('b', {}, t('🎬 Grădinița demo')), h('small', {}, t('Alegeți contul în care arătați grădinița. Copiii și părinții sunt inventați.'))),
-    h('div', { class: 'demo-sectiune' }, h('div', { class: 'demo-titlu' }, t('La grădiniță')),
-      ...s.conturi.map((c) => h('button', { class: `demo-cont${c === curent ? ' acum' : ''}`, type: 'button', onclick: (ev) => schimba(ev, c.id) }, h('b', {}, c.nume), h('span', {}, c.rol)))),
-    s.parinti.length ? h('div', { class: 'demo-sectiune' }, h('div', { class: 'demo-titlu' }, 'Părinții (pagina lor, fără cont, se deschide într-o filă nouă)'),
-      ...s.parinti.map((p) => h('a', { class: 'demo-cont', href: p.link, target: '_blank', rel: 'noopener' }, h('b', {}, p.nume), h('span', {}, p.rol)))) : null,
-    h('div', { class: 'demo-jos' },
-      h('button', { class: 'demo-actiune', type: 'button', onclick: async (ev) => {
-        if (!confirm(t('Datele grădiniței demo se refac de la capăt. Ce s-a schimbat în timpul prezentării se pierde. Continuați?'))) return;
-        const b = ev.currentTarget;
-        b.disabled = true;
-        try { await api.post(`${B}/demo`); mergiLa(B); } catch (e) { alert(e.message); b.disabled = false; }
-      } }, '↻ Reîncarcă datele demo'),
-      s.eu !== s.admin_id ? h('button', { class: 'demo-actiune demo-iesi', type: 'button', onclick: (ev) => schimba(ev, s.admin_id) }, 'Ieși din demo') : null));
-  const buton = h('button', { class: 'demo-buton', type: 'button', 'aria-expanded': 'false', onclick: () => {
-    const deschis = panou.hidden;
-    panou.hidden = !deschis;
-    buton.setAttribute('aria-expanded', String(deschis));
-  } }, '🎬 ', h('span', {}, curent ? `${curent.nume} · ${curent.rol.split(' · ')[0]}` : 'Administratorul platformei'), ' ▾');
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panou.hidden) buton.click(); });
-  document.body.append(h('div', { class: 'demo-bara' }, panou, buton));
-}
+// 🎬 bara de jos a centrului demo (demo-bara.js, încărcată doar la centrul demo)
+const baraDemo = () => { document.querySelector('.demo-bara')?.remove(); if (stare.org?.demo) import('./demo-bara.js').then((m) => m.baraDemo({ stare, B, t })).catch(() => {}); };
 async function incarcaInfo() {
   stare.info = await api.get(`${B}/${stare.org.id}`);
 }
@@ -347,10 +318,11 @@ async function ruta() {
     if (p === '/ajutor') return await ajutorPagina();
     if (p === '/piese' || p === '/experimente') return await piesePagina(p < '/f');
     if (/^\/cluburi(\/|$)/.test(p) && AS) return await (await import('./cluburi.js')).cluburi(p.slice(8), unelte());
+    if (/^\/tabara(\/|$)/.test(p) && AS) return await (await import('./tabara.js')).tabara(p.slice(7), unelte());
     if (p === '/tura' && AS) return await turaAS('tura');
     if (p === '/tura/orele' && AS && roleAdmin()) return await turaAS('orar');
     // 🔒 o pagină cunoscută, deschisă din adresă, pentru care rolul nu are drept: spunem asta, nu trecem tăcut la prima pagină (testarea v139)
-    if (/^\/(meniu|idei|saptamani|portii|hrana|incasari|grupe|personal|acorduri|stimulent|pornire|inscrieri|cluburi|tura|luna)(\/|$)/.test(p)) {
+    if (/^\/(meniu|idei|saptamani|portii|hrana|incasari|grupe|personal|acorduri|stimulent|pornire|inscrieri|cluburi|tabara|tura|luna)(\/|$)/.test(p)) {
       return pagina(card('🔒 Nu aveți acces la această pagină', nota(t('Pagina aceasta e pentru alt rol din grădiniță. Dacă aveți nevoie de ea, vorbiți cu directorul.')), link('⬅ Înapoi la prima pagină', B)));
     }
     return acasa();
@@ -379,10 +351,12 @@ function acasa() {
         g.educatoare.length ? h('span', { class: 'g-mic' }, g.educatoare.map((e) => e.name).join(', ')) : h('span', { class: 'g-mic' }, t('Fără educatoare')),
         (g.ajutor || []).length ? h('span', { class: 'g-mic' }, g.ajutor.map((a) => `${a.nume} (${t(ROLURI_AJUTOR[a.rol] || '').toLowerCase()})`).join(', ')) : null,
         h('span', { class: g.notata_azi ? 'g-eticheta verde' : 'g-eticheta galben' }, g.notata_azi ? `✓ Prezența de azi: ${g.prezenti_azi} prezenți` : '📋 Prezența de azi nu e notată'),
-        g.cereri_noi ? h('span', { class: 'g-eticheta rosu' }, `✉️ ${g.cereri_noi} ${g.cereri_noi === 1 ? 'cerere nouă' : 'cereri noi'}`) : null)))
+        g.cereri_noi ? h('span', { class: 'g-eticheta rosu' }, `✉️ ${g.cereri_noi} ${g.cereri_noi === 1 ? 'cerere nouă' : 'cereri noi'}`) : null,
+        g.nu_au_ajuns ? h('span', { class: 'g-eticheta rosu' }, `⏰ ${g.nu_au_ajuns} ${g.nu_au_ajuns === 1 ? 'nu a ajuns încă' : 'nu au ajuns încă'}`) : null)))
       : info.gradinita.role === 'contabilitate'
         ? card('📅 Prezența pe lună, pentru hrană', h('p', { class: 'g-mic' }, 'Alegeți grupa: vedeți tabelul de lucru al lunii, de tipărit sau pentru Excel.'), h('div', { class: 'g-scurtaturi' }, ...(info.toate_grupele || []).map((x) => link(x.nume, `${B}/luna/${x.id}`))))
         : card('🧩 Nicio grupă încă', h('p', {}, roleAdmin() ? t('Începeți cu grupele: apăsați „🧩 Grupele și educatoarele”, faceți grupele și alegeți educatoarele. Apoi adăugați copiii, cu mâna sau din Excel.') : t('Directorul nu v-a trecut încă la o grupă. Când o face, grupa apare aici.'))),
+    grupe.length ? nuAuAjuns() : null,
     info.inscrieri?.noi ? h('p', { class: 'g-nota' }, `📝 ${info.inscrieri.noi === 1 ? 'O cerere nouă' : `${info.inscrieri.noi} cereri noi`} de înscriere. `, link('Deschide „📝 Înscrieri”', `${B}/inscrieri`, '')) : null,
     stare.info.poate.anunt_toata ? anuntToata() : null,
     AS && stare.info.poate.personal ? familiiAcasa() : null,
@@ -390,6 +364,13 @@ function acasa() {
     !AS && stare.info.poate.personal && !info.gradinita.prin_scoala ? tipGradinita() : null,
     stare.eu.user.is_superadmin ? cardDemo() : null,
   );
+}
+
+/** ⏰ „Nu au ajuns încă” (sosire-ora.js, încărcat la nevoie): cardul rămâne ascuns cât nu e nimeni de arătat. */
+function nuAuAjuns() {
+  const loc = h('section', { class: 'g-card g-alerta-card', hidden: true, 'aria-live': 'polite' });
+  import('./sosire-ora.js').then((m) => m.cardNuAuAjuns(loc, unelte())).catch(() => {});
+  return loc;
 }
 
 /** 🚀 Trusa de pornire pe prima pagină (directorul): mare cât mai sunt pași, apoi doar un link. */
@@ -671,7 +652,7 @@ async function filaSosire(loc, g, _d, zi = stare.info.zi) {
       c.persoane.length
         ? h('div', {}, h('p', { class: 'g-mic' }, 'Cine a venit? Atingeți numele:'), h('div', { class: 'g-rand' }, ...c.persoane.map((x) => btn(`${x.nume}${x.relatie ? ` (${x.relatie})` : ''}`, () => { cine.value = x.nume; verifica(); }, 'alb mic'))))
         : nota(`Lista celor care pot veni după ${c.prenume} e goală. Completați-o (👥) cu ce a scris familia.`),
-      azi && AS ? h('label', { class: 'g-form' }, '🔐 Codul de predare (dacă îl are)', cod) : null, codRez,
+      azi && AS ? h('label', { class: 'g-form' }, '🔐 Codul de predare (dacă îl are)', h('span', { class: 'g-rand' }, cod, 'BarcodeDetector' in window ? btn('📷 Scanează', () => import('./scaneaza-qr.js').then((m) => m.scaneazaCod((x) => { cod.value = x; cod.dispatchEvent(new Event('input')); }, dialog)).catch((ex) => alert(ex.message)), 'alb mic') : null)) : null, codRez,
       (c.coduri_zi || []).length ? h('p', { class: 'g-mic' }, `🔐 Cod de o zi de la familie, azi: ${c.coduri_zi.map((x) => x.nume).join(', ')}.`) : null,
       h('label', { class: 'g-form' }, 'Cine a venit după copil', cine),
       h('label', { class: 'g-form' }, 'Ora', ora),
@@ -682,6 +663,8 @@ async function filaSosire(loc, g, _d, zi = stare.info.zi) {
       }));
     setTimeout(() => (azi ? cod : cine).focus(), 50);
   }
+  // ⏰ ora obișnuită de sosire (sosire-ora.js): dacă azi copilul nu e notat la 15 minute după ea, apare „⏰ Nu a ajuns încă”
+  const oraObisnuita = async (c) => (await import('./sosire-ora.js')).oraObisnuita(c, g, reia, unelte());
   function lista(c) {
     const loc2 = h('div');
     const err = h('div');
@@ -729,13 +712,16 @@ async function filaSosire(loc, g, _d, zi = stare.info.zi) {
       c.plecat_la && c.cod === 'gresit' ? h('span', { class: 'g-eticheta rosu' }, '🔐 codul nu s-a potrivit') : null,
       c.anuntat.length && !c.plecat_la ? h('span', { class: 'g-eticheta', title: c.anuntat.join(' · ') }, `🚸 ${c.anuntat[0].slice(0, 60)}`) : null,
       c.tura && !c.sosit_la ? h('span', { class: `g-eticheta ${c.tura.stare === 'luat' ? 'verde' : 'rosu'}` }, c.tura.stare === 'luat' ? `🚶 Luat de la școală la ${c.tura.la}` : '🚶 Nu era la școală') : null,
+      c.nu_a_ajuns ? h('span', { class: 'g-eticheta rosu' }, `⏰ Nu a ajuns încă (de obicei la ${c.nu_a_ajuns.ora})`) : null,
       h('div', { class: 'g-rand' },
         poate && !c.sosit_la ? btn('✓ A sosit', (e) => (azi ? trimite(c, { ce: 'sosire' }, e.target) : oraDialog(`✓ A sosit ${c.prenume}`, 'sosire', c)), 'mic') : null,
         poate && c.sosit_la && !c.plecat_la ? btn('🚪 Pleacă', () => pleaca(c), 'mic') : null,
         poate && c.sosit_la && !c.plecat_la ? btn('↩︎', () => confirm('Anulați sosirea?') && trimite(c, { ce: 'anuleaza_sosirea' }), 'alb mic') : null,
         poate && c.plecat_la ? btn('↩︎ Anulează plecarea', () => confirm('Anulați plecarea?') && trimite(c, { ce: 'anuleaza_plecarea' }), 'alb mic') : null,
+        poate ? btn(`🕗 ${c.ora_sosire || 'Ora'}`, () => oraObisnuita(c), 'alb mic g-ora-sosire') : null,
         btn(`👥 ${c.persoane.length}`, () => lista(c), 'alb mic')))))));
   for (const b of loc.querySelectorAll('.g-preluare .g-rand button:last-child')) b.setAttribute('aria-label', 'Cine poate veni după copil');
+  for (const b of loc.querySelectorAll('.g-ora-sosire')) b.setAttribute('aria-label', 'Ora obișnuită de sosire');
 }
 
 // 📚 temele pe copil (after-school): la fiecare copil, materia, cum a rămas tema și cât ajutor i-a trebuit
@@ -748,7 +734,7 @@ async function filaTeme(loc, g, _d, zi = stare.info.zi) {
   const url = (c) => `${B}/${stare.org.id}/grupe/${g.id}/teme/${c.id}`;
   const reia = () => filaTeme(loc, g, _d, zi);
   const alegeri = (titlu, optiuni, ales, la) => h('fieldset', { class: 'g-alegeri' }, h('legend', {}, titlu),
-    ...optiuni.map(([k, v]) => h('button', { type: 'button', class: `g-chip ${ales === k ? 'activ' : ''}`, 'aria-pressed': ales === k ? 'true' : 'false', onclick: (e) => {
+    ...optiuni.map(([k, v]) => h('button', { type: 'button', class: `g-chip ${ales === k ? 'activ' : ''}`, 'data-k': k, 'aria-pressed': ales === k ? 'true' : 'false', onclick: (e) => {
       la(k);
       e.currentTarget.parentElement.querySelectorAll('.g-chip').forEach((b) => { const a = b === e.currentTarget; b.classList.toggle('activ', a); b.setAttribute('aria-pressed', a ? 'true' : 'false'); });
     } }, v)));
@@ -758,11 +744,17 @@ async function filaTeme(loc, g, _d, zi = stare.info.zi) {
     const v = { materie: vechi?.materie || mSug, stare: vechi?.stare || 'gata', ajutor: vechi?.ajutor || '' };
     const notaIn = h('input', { maxLength: 200, value: vechi?.nota || (sug ? `De la învățătoare: ${sug.titlu}`.slice(0, 200) : ''), placeholder: 'De exemplu: exercițiile 3 și 4 rămân pentru acasă', 'aria-label': 'O notă pentru familie (opțional)' });
     const err = h('div');
+    const cuCod = h('div'); // 🔑 codul temei scris de animator (teme-scoala.js, la nevoie)
+    if (!vechi && !sug) import('./teme-scoala.js').then((m) => cuCod.replaceChildren(m.campCodTema({ api, B, org: stare.org.id, btn, eroare, la: (x) => {
+      dl.querySelector(`.g-chip[data-k="${x.materie_as}"]`)?.click();
+      notaIn.value = `Tema ${x.cod}: ${x.titlu}`.slice(0, 200);
+    } }))).catch(() => {});
     const dl = dialog(`📚 ${numeCopil(c)}${c.clasa_text ? ` · ${c.clasa_text}` : ''}`,
       alegeri('Materia', c.materii.filter((m) => !facute.has(m.id) || m.id === vechi?.materie).map((m) => [m.id, m.nume]), v.materie, (k) => { v.materie = k; }),
       alegeri('Cum a rămas tema', Object.entries(r.stari).filter(([k]) => k !== 'fara'), v.stare, (k) => { v.stare = k; }),
       alegeri('Ajutor', Object.entries(r.ajutor), v.ajutor, (k) => { v.ajutor = k; }),
       h('label', { class: 'g-form' }, 'O notă pentru familie (opțional)', notaIn),
+      cuCod,
       err,
       h('div', { class: 'g-rand' },
         btn('💾 Salvează', async () => {
@@ -781,13 +773,17 @@ async function filaTeme(loc, g, _d, zi = stare.info.zi) {
       h('span', { class: 'g-spatiu' }),
       h('span', { class: 'g-mic' }, `${cuTeme} din ${r.copii.length} copii au temele notate`)),
     h('p', { class: 'g-mic' }, 'La fiecare copil: „+ Temă”, alegeți materia, cum a rămas și cât ajutor i-a trebuit. Familia vede pe pagina ei temele de azi. Nu e catalog: nu se dau note.'),
+    poate ? h('div', { class: 'g-rand' }, btn('✉️ Invită învățătoarea', () => import('./teme-scoala.js').then((m) => m.invitaInvatatoarea({ api, B, org: stare.org.id, dialog, btn, eroare })).catch((e) => alert(e.message)), 'alb mic'),
+      h('span', { class: 'g-mic' }, 'Școala copilului nu folosește încă sKOOLplay? Învățătoarea primește un link, iar școala ei 45 de zile gratuite.')) : null,
     mesajLoc,
     h('div', { class: 'g-preluare' }, ...r.copii.map((c) => h('div', { class: `g-copil ${c.teme.length && c.teme.every((x) => x.stare === 'gata' || x.stare === 'fara') ? 'prezent' : ''}` },
       h('div', { class: 'g-nume' }, h('b', {}, numeCopil(c)), c.clasa_text ? h('span', { class: 'g-mic' }, ` · ${c.clasa_text}`) : null),
       c.teme.length ? h('div', { class: 'g-rand' }, ...c.teme.map((x) => h('button', { type: 'button', class: `g-eticheta ${CULOARE_TEMA[x.stare]}`, disabled: !poate || x.materie === 'toate', title: x.nota || '', onclick: () => tema(c, x) },
         x.materie === 'toate' ? '— Nu are teme azi' : `${x.materie_text}: ${x.stare_text.replace(/^\S+ /, '').toLowerCase()}${x.ajutor ? ` · ${x.ajutor_text.toLowerCase()}` : ''}${x.nota ? ' · 📝' : ''}`))) : null,
-      c.de_la_scoala?.length ? h('div', { class: 'g-rand' }, ...c.de_la_scoala.map((x) => h('button', { type: 'button', class: 'g-eticheta galben g-sugestie', disabled: !poate, title: x.lectii.length ? `Lecțiile: ${x.lectii.join(', ')}` : 'Notează tema', onclick: () => tema(c, null, x) },
-        `📒 De la învățătoare: ${x.titlu}${x.termen ? ` · termen ${scurt(x.termen)}` : ''}`, x.lectii.length ? h('small', {}, x.lectii.join(' · ')) : null))) : c.scoala_legata ? h('p', { class: 'g-mic' }, '📒 Nicio temă de la învățătoare pentru ziua aceasta.') : null,
+      // 📒 sugestia folosită (tema la materia ei e notată, sau nota o pomenește) nu mai rămâne la copil (testarea v138)
+      c.de_la_scoala?.length && (c.ramase = c.de_la_scoala.filter((x) => !c.teme.some((t) => (x.materie_as !== 'alta' && t.materie === x.materie_as) || String(t.nota || '').includes(x.titlu)))).length < c.de_la_scoala.length && !c.ramase.length ? h('p', { class: 'g-mic' }, '📒 Temele de la învățătoare sunt notate.') : null,
+      c.ramase?.length ? h('div', { class: 'g-rand' }, ...c.ramase.map((x) => h('button', { type: 'button', class: 'g-eticheta galben g-sugestie', disabled: !poate, title: x.lectii.length ? `Lecțiile: ${x.lectii.join(', ')}` : 'Notează tema', onclick: () => tema(c, null, x) },
+        `📒 De la învățătoare: ${x.titlu}${x.termen ? ` · termen ${scurt(x.termen)}` : ''}`, x.lectii.length ? h('small', {}, x.lectii.join(' · ')) : null))) : c.scoala_legata && !c.de_la_scoala?.length ? h('p', { class: 'g-mic' }, '📒 Nicio temă de la învățătoare pentru ziua aceasta.') : null,
       poate ? h('div', { class: 'g-rand' },
         btn('+ Temă', () => tema(c), 'mic'),
         !c.teme.length ? btn('— Nu are teme', async (e) => { e.target.disabled = true; try { await api.put(url(c), { zi, materie: 'toate', stare: 'fara' }); reia(); } catch (ex) { mesaj(mesajLoc, ex.message, false); e.target.disabled = false; } }, 'alb mic') : null,
@@ -1417,30 +1413,8 @@ async function lunaContabilitate(id) {
   await filaLuna(loc, g);
 }
 
-// 🍲 porțiile pentru mâine
-async function portiiPagina(zi) {
-  const r = await api.get(`${B}/${stare.org.id}/hrana/portii${zi ? `?zi=${zi}` : ''}`);
-  pagina(
-    h('div', { class: 'g-titlu' }, link('← Prima pagină', B, 'g-inapoi'), h('h1', {}, '🍲 Porțiile pentru mâine')),
-    card(null,
-      h('div', { class: 'g-rand nu-tipari' }, btn('◀', () => portiiPagina(ziPlus(r.zi, -1)), 'alb mic'), h('b', { class: 'g-zi' }, data(r.zi)), btn('▶', () => portiiPagina(ziPlus(r.zi, 1)), 'alb mic'), h('span', { class: 'g-spatiu' }), btn('🖨️ Tipărește', () => print(), 'alb mic')),
-      r.libera ? h('p', { class: 'g-alerta' }, t(`📅 Zi liberă la grădiniță: ${r.libera}. Nu se gătește.`)) : null,
-      h('p', { class: 'g-portii-total' }, h('b', {}, String(r.libera ? 0 : r.total)), ` porții din ${r.inscrisi} copii înscriși`),
-      h('p', { class: 'g-mic' }, 'Înscrișii fiecărei grupe, minus absențele anunțate până acum de familii (cereri de absență sau de învoire). O absență anunțată mai târziu nu apare aici; verificați din nou dimineața.'),
-      h('div', { class: 'g-scroll' }, h('table', { class: 'g-tabel' },
-        h('thead', {}, h('tr', {}, h('th', {}, 'Grupa'), h('th', {}, 'Programul'), h('th', {}, 'Înscriși'), h('th', {}, 'Anunțați absenți'), h('th', {}, 'Porții'))),
-        h('tbody', {}, ...r.grupe.map((x) => h('tr', {}, h('td', { class: 'g-cap' }, x.nume), h('td', { 'data-e': 'Programul' }, x.program_text), h('td', { 'data-e': 'Înscriși' }, String(x.inscrisi)),
-          h('td', { 'data-e': 'Anunțați absenți' }, String(x.absenti), x.lipsesc?.length ? h('div', { class: 'g-mic' }, x.lipsesc.join(', ')) : null), h('td', { 'data-e': 'Porții' }, h('b', {}, String(x.portii))))))))),
-    card('🍽️ Meniul zilei',
-      r.meniu.length
-        ? h('ul', { class: 'g-lista' }, ...r.meniu.map((m) => h('li', {}, h('b', {}, `${m.masa}: `), m.fel, m.alergeni.length ? h('span', { class: 'g-mic' }, ` · ⚠️ ${m.alergeni.join(', ')}`) : null)))
-        : h('p', { class: 'g-mic' }, 'Meniul zilei nu e trecut. Îl puneți la „🍽️ Meniul săptămânii”.'),
-      r.alergii.length
-        ? h('div', {}, h('h3', {}, '⚠️ Porții separate (alergii)'),
-          h('ul', { class: 'g-lista' }, ...r.alergii.map((a) => h('li', {}, h('b', {}, `${a.masa}, fără ${a.alergen.toLowerCase()}: ${a.numar} ${a.numar === 1 ? 'porție' : 'porții'}`), a.copii ? h('span', { class: 'g-mic' }, ` (${a.copii.join(', ')})`) : null))),
-          r.cu_nume ? null : h('p', { class: 'g-mic' }, t('Numele copiilor cu alergii le vede directorul.')))
-        : r.meniu.length ? h('p', { class: 'g-mic' }, '✓ Niciun copil care vine nu are alergie la meniul zilei (după alergiile trecute în portal).') : null));
-}
+// 🍲 porțiile pentru mâine (portii.js, încărcat la nevoie: pornirea portalului rămâne mică)
+const portiiPagina = async (zi) => (await import('./portii.js')).portiiPagina(zi, { ...unelte(), ziPlus });
 
 // 💰 hrana pe lună / 💳 încasările (plata.js, încărcat la nevoie)
 // Pagina e într-un modul separat, ca pornirea portalului să rămână mică (testul din produse-gradinita.test.js).
@@ -1587,18 +1561,10 @@ async function personalPagina() {
           }, 'alb mic')))))))));
 }
 
-// ajutorul („❔ Cum fac?”)
+// ajutorul („❔ Cum fac?”): căutare, „Ce e nou” și articolele rolului (ajutor.js, la nevoie)
 async function ajutorPagina() {
-  const { default: articole } = await (AS ? import('../manual/art-after-school.js') : import('../manual/art-gradinita.js'));
-  const rol = stare.info.gradinita.role;
-  const ale = articole.filter((a) => a.roluri.includes(rol) || stare.eu.user.is_superadmin);
-  const fmt = (t) => t.split(/\*\*(.+?)\*\*/g).map((x, i) => (i % 2 ? h('b', {}, x) : x));
-  pagina(
-    h('div', { class: 'g-titlu' }, link('← Prima pagină', B, 'g-inapoi'), h('h1', {}, '❔ Cum fac?')),
-    ...ale.map((a) => h('details', { class: 'g-card g-articol', id: a.id }, h('summary', {}, h('b', {}, a.titlu)),
-      a.pasi.length ? h('ol', {}, ...a.pasi.map((p) => h('li', {}, ...fmt(p)))) : null,
-      a.note.length ? h('ul', { class: 'g-note' }, ...a.note.map((p) => h('li', {}, ...fmt(p)))) : null)),
-  );
+  const [{ default: articole }, m] = await Promise.all([AS ? import('../manual/art-after-school.js') : import('../manual/art-gradinita.js'), import('./ajutor.js')]);
+  m.ajutorPagina(articole, unelte(), AS);
 }
 
 porneste();

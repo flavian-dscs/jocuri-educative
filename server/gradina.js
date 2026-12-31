@@ -163,7 +163,7 @@ function intrebare(s, { loc } = {}) {
   if (fel !== 'uda' && fel !== 'ingrasa') throw new HttpError(409, fel === 'culege' ? 'Planta e gata de cules!' : 'Planta are tot ce-i trebuie. Acum crește singură.');
   if (stare(s.id).intrebari_azi >= INTREBARI_PE_ZI) throw new HttpError(429, 'Grădina s-a udat destul azi. Plantele cresc și singure până mâine! 🌙');
   curata();
-  const q = require('./duel').intrebari(F().gradeOf(s), 'amestec', crypto.randomInt(1, 2 ** 31), 1);
+  const q = require('./duel').intrebari(F().gradeOf(s), 'amestec', crypto.randomInt(1, 2 ** 31), 1, require('./nivel-potrivit').pentru(s.id)); // 🎯 nivelul potrivit (F1)
   if (!q.length) throw new HttpError(503, 'Nu am găsit întrebări acum. Încearcă puțin mai târziu.');
   const id = crypto.randomBytes(9).toString('base64url');
   seturi.set(id, { student: s.id, loc: n, fel, q: q[0], creat: acum() });
@@ -177,6 +177,7 @@ function raspuns(s, { set, ales } = {}) {
   if (!t || t.student !== s.id) throw new HttpError(404, 'Întrebarea a expirat. Mai udă o dată!');
   seturi.delete(String(set));
   const corect = Number(ales) === t.q.corect;
+  require('./nivel-potrivit').dupaIntrebare(s.id, t.q, corect); // 🎯 contează la nivelul potrivit
   run('UPDATE gradina_stare SET intrebari = intrebari + 1, intrebari_azi = intrebari_azi + 1 WHERE student_id = ?', s.id);
   let crescut = false;
   if (corect) {

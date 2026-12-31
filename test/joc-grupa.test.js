@@ -201,3 +201,42 @@ test('🎲 jocul grupei v2: pe niveluri (mică mai simplă), scurt și lung, ră
     }
   }
 });
+
+test('🃏 memoria „imagine + umbră” și „mamă + pui”; 🧩 „Ordonează cu 5” la grupa mare, toate cu desene (SARCINI r. 299)', async () => {
+  const J = await import(path.join(__dirname, '..', 'public', 'js', 'centru', 'joc-grupa-reguli.mjs'));
+  const P = await import(path.join(__dirname, '..', 'public', 'js', 'ilustratii', 'pictograma.mjs'));
+  const sapt = ['🐄 vaca', '🐖 porcul', '🐑 oaia', '🐔 găina', '🐴 calul', '🐐 capra'];
+  for (const fel of Object.keys(J.FELURI_MEMORIE)) {
+    for (const [nivel, n] of [['mica', 3], ['mijlocie', 4], ['mare', 6]]) {
+      const m = J.pregatesteMemorie(sapt, nivel, fel);
+      assert.equal(m.perechi.length, n);
+      assert.equal(m.carti.length, 2 * n);
+      // fiecare pereche are o carte „0” și una „1” (imaginea și umbra, mama și puiul)
+      for (let p = 0; p < n; p++) assert.deepEqual(m.carti.map((x, k) => [x, m.fete[k]]).filter(([x]) => x === p).map(([, f]) => f).sort(), [0, 1]);
+      if (fel === 'pui') assert.ok(m.perechi.every((x) => x.pui && x.pui.nume !== x.nume));
+      else assert.ok(m.perechi.every((x) => sapt.includes(`${x.emoji} ${x.nume}`)));
+    }
+  }
+  assert.equal(J.pregatesteMemorie(sapt, 'mare').fel, 'la-fel', 'implicit: două cărți la fel');
+  assert.ok(J.MAMA_PUI.length >= 6);
+  for (const q of J.ORDONEAZA_5) {
+    assert.equal(q.pasi.length, 5, q.intrebare);
+    assert.ok(/\?$/.test(q.intrebare));
+    for (const p of q.pasi) assert.ok(!INTERZIS.test(fara(p)), p);
+  }
+  for (const x of [...J.MAMA_PUI.flat(), ...J.ORDONEAZA_5.flatMap((q) => q.pasi)]) {
+    const e = J.desparte(x).emoji;
+    assert.ok(P.areDesen(e), `${x}: fără desen`);
+  }
+  const r = J.rundaOrdoneaza5(3);
+  assert.equal(r.length, 3);
+  assert.equal(new Set(r.map((q) => q.intrebare)).size, 3);
+  for (const q of r) {
+    assert.equal(q.fel, 'ordoneaza');
+    assert.equal(q.pasi.length, 5);
+    assert.deepEqual([...q.ordine].sort(), [0, 1, 2, 3, 4]);
+    assert.ok(q.ordine.some((x, k) => x !== k), 'cartonașele sunt amestecate');
+  }
+  const ecran = fs.readFileSync(path.join(__dirname, '..', 'public', 'js', 'centru', 'joc-grupa.js'), 'utf8');
+  assert.match(ecran, /st\.nivel === 'mare' \? h\('button'.*Ordonează cu 5/);
+});

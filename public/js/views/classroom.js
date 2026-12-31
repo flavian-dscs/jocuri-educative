@@ -326,9 +326,16 @@ export const sectiuneClasa = (cheie) => async ({ params }) => {
   const c = d.class;
   const licenseOk = ['activa', 'expira_curand'].includes(d.license.status);
   const [titlu, fn] = SECTIUNI[cheie];
+  const continut = fn(c, licenseOk);
+  // același titlu și pe pagină, și pe card (de pe pagina clasei): pe pagina secțiunii rămâne doar titlul paginii (A-12)
+  const cap = continut?.querySelector?.(':scope > .card-head');
+  if (cap && cap.querySelector('h2')?.textContent.trim() === titlu) {
+    cap.querySelector('h2').remove();
+    if (!cap.querySelector('.actions')) cap.remove();
+  }
   return h('div', { class: 'sectiune-clasa' },
     pageHead(titlu, { crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: titlu.replace(/^\S+\s/, '') }] }),
-    fn(c, licenseOk) || h('div', { class: 'empty' }, 'Nimic de arătat aici deocamdată.'));
+    continut || h('div', { class: 'empty' }, 'Nimic de arătat aici deocamdată.'));
 };
 
 // ---------- Profilul elevului ----------

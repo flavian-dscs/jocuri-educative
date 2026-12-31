@@ -189,7 +189,7 @@ export function cardParinte(c, card) {
       : d.ales ? null : h('p', { class: 'f-mic' }, `Încă nu a jucat întrebările rapide sau jocurile clasei. Pornește de la ${c.gender === 'F' ? 'clasa ei' : 'clasa lui'}, la ${eticheta('normal')}.`);
     corp.replaceChildren(
       d.ales ? h('div', { class: 'f-ok' }, `✓ ${c.first_name} exersează acum la ${eticheta(d.ales)}, ales de dumneavoastră, la toate materiile.`) : null,
-      h('p', { class: 'f-mic' }, `La întrebările rapide, la jocurile clasei, la Mină, la traseu, la animăluțe și la meserii, nivelul se potrivește singur, pe fiecare materie: după 4 răspunsuri bune la rând, întrebările devin puțin mai grele; după 2 greșeli la rând, puțin mai ușoare. ${c.first_name} poate cere și ${c.gender === 'F' ? 'singură' : 'singur'} „💪 Vreau mai greu”.`),
+      h('p', { class: 'f-mic' }, `La întrebările rapide, la jocurile clasei, la Mină, la traseu, la animăluțe, la meserii, la Întrebări cu Kooli, în Bătălia Culorilor, la Grădină, la timpul câștigat, în Marea provocare și în casele din Oraș, nivelul se potrivește singur, pe fiecare materie: după 4 răspunsuri bune la rând, întrebările devin puțin mai grele; după 2 greșeli la rând, puțin mai ușoare. ${c.first_name} poate cere și ${c.gender === 'F' ? 'singură' : 'singur'} „💪 Vreau mai greu”.`),
       materii,
       h('h3', {}, 'Nivelul'),
       h('div', { class: 'f-alege' },

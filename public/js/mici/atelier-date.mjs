@@ -363,9 +363,16 @@ export const instantaneu = (lume) => ({
   v: 1, W: Math.round(lume.W * 100) / 100,
   piese: lume.piese.filter((p) => !p.tinut).map((p) => ({ f: p.fel, r: p.r, x: Math.round(p.x * 100) / 100, y: Math.round(p.y * 100) / 100, c: p.c })),
 });
-/** Curăță o construcție venită din afară (serverul o folosește înainte să o păstreze). null = nu e bună. */
+/** Curăță o construcție venită din afară (serverul o folosește înainte să o păstreze). null = nu e bună.
+ *  v: 1 = construcția 2D (piese { f, r, x, y, c }); v: 3 = construcția 🧊 3D (piese { x, y, z, l, w, c } pe placă).
+ *  animal: cine locuiește în casă (un abțibild din 📒 Album; serverul verifică dacă e al copilului). */
 export function curataConstructie(d) {
   if (!d || typeof d !== 'object' || !Array.isArray(d.piese)) return null;
+  const animal = typeof d.animal === 'string' && /^[a-z0-9-]{1,40}$/.test(d.animal) ? { animal: d.animal } : {};
+  if (d.v === 3) {
+    const piese = curataPiese3d(d.piese);
+    return piese ? { v: 3, piese, ...animal } : null;
+  }
   const W = Number(d.W);
   if (!Number.isFinite(W) || W < 4 || W > 40) return null;
   if (!d.piese.length || d.piese.length > 60) return null;
@@ -379,8 +386,60 @@ export function curataConstructie(d) {
     if (![x, y].every((n) => Number.isFinite(n) && n >= 0 && n <= 60) || !Number.isInteger(c) || c < 0 || c >= CULORI.length || !Number.isInteger(r) || r < 0 || r > 3) return null;
     piese.push({ f: p.f, r: stare(p.f, r), x: Math.round(x * 100) / 100, y: Math.round(y * 100) / 100, c });
   }
-  return { v: 1, W: Math.round(W * 100) / 100, piese };
+  return { v: 1, W: Math.round(W * 100) / 100, piese, ...animal };
 }
+
+// ------------------------------------------------------------------ 🧊 Construiesc în 3D (piesele cu butoni, pe placă)
+/** Culorile și mărimile pieselor 3D pentru cei mici: puține, mari (lățimea 2), ușor de nimerit cu degetul. Placa: 8 butoni
+ *  la 3–4 ani, 10 la 5–6 ani (nivelurile g3 și g4 din piese/piese.mjs); de aici limita de 10 de la curățare. */
+export const CULORI_3D = ['rosu', 'galben', 'albastru', 'verde', 'portocaliu', 'mov'];
+export const MARIMI_3D = (varsta) => (varsta <= 4 ? [[2, 2], [2, 4]] : [[2, 2], [2, 3], [2, 4]]);
+export const MAX_PIESE_3D = 120;
+function curataPiese3d(lista) {
+  if (!lista.length || lista.length > MAX_PIESE_3D) return null;
+  const piese = [];
+  const ocupat = new Set();
+  for (const p of lista) {
+    if (!p || typeof p !== 'object') return null;
+    const [x, y, z, l, w] = [p.x, p.y, p.z, p.l, p.w].map(Number);
+    if (![x, y, z, l, w].every(Number.isInteger) || !CULORI_3D.includes(p.c)) return null;
+    if (l < 1 || w < 1 || l > 4 || w > 4 || x < 0 || y < 0 || z < 0 || z > 24 || x + l > 10 || y + w > 10) return null;
+    for (let dx = 0; dx < l; dx++) for (let dy = 0; dy < w; dy++) {
+      const k = `${x + dx},${y + dy},${z}`;
+      if (ocupat.has(k)) return null; // două piese în același loc: nu e o construcție adevărată
+      ocupat.add(k);
+    }
+    piese.push({ x, y, z, l, w, c: p.c });
+  }
+  return piese;
+}
+
+// ------------------------------------------------------------------ 🐾 animalul din album se mută în casă
+/** Abțibildurile din 📒 Album care pot locui într-o casă: animalele, păsările și gâzele (nu iazul, barca, cuibul, peștele). */
+const NU_LOCUIESC = new Set(['iaz', 'barca', 'cuibul', 'pestele']);
+export const poateLocui = (e) => !!e && ['animale', 'pasari', 'iaz'].includes(e.grup) && !NU_LOCUIESC.has(e.id) && !!e.emoji;
+/**
+ * E o casă? Unde stă animalul? 2D: o construcție cu acoperiș (acoperișul sau triunghiul cu vârful în sus) pus peste altă
+ * piesă; animalul stă pe pământ, sub acoperiș. 3D: cel puțin 3 piese și măcar una pe rândul al doilea (pereți);
+ * animalul stă în fața casei, la mijloc. null = nu e (încă) o casă.
+ */
+export function locCasa(d) {
+  if (!d || !Array.isArray(d.piese)) return null;
+  if (d.v === 3) {
+    if (d.piese.length < 3 || !d.piese.some((p) => p.z >= 1)) return null;
+    const x0 = Math.min(...d.piese.map((p) => p.x));
+    const x1 = Math.max(...d.piese.map((p) => p.x + p.l));
+    const y1 = Math.max(...d.piese.map((p) => p.y + p.w));
+    return { x: (x0 + x1) / 2, y: y1, z: 0 };
+  }
+  if (d.piese.length < 3) return null;
+  const acoperis = d.piese.filter((p) => (p.f === 'acoperis' || p.f === 'triunghi') && stare(p.f, p.r) === 0 && p.y >= 0.9)
+    .sort((a, b) => a.y - b.y)[0];
+  if (!acoperis) return null;
+  return { x: acoperis.x + PIESE[acoperis.f].w / 2, y: 0 };
+}
+export const eCasa = (d) => !!locCasa(d);
+
 /** O lume din construcția salvată (piesele stau unde au fost lăsate). */
 export function dinInstantaneu(d, W = d.W) {
   const lume = lumeNoua(Math.max(W, d.W));

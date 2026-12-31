@@ -42,24 +42,42 @@ CREATE TABLE IF NOT EXISTS nf_push (
   UNIQUE (familie, endpoint)
 );
 CREATE INDEX IF NOT EXISTS idx_nf_push ON nf_push(familie);
+-- ✉️ emailul familiei (pentru cei fără telefon abonat): adresa scrisă de familie pe pagina ei, confirmată din emailul primit
+CREATE TABLE IF NOT EXISTS nf_email (
+  familie      TEXT PRIMARY KEY,
+  email        TEXT NOT NULL,
+  link         TEXT NOT NULL,
+  confirmat_la TEXT,
+  mod          TEXT NOT NULL DEFAULT 'auto' CHECK (mod IN ('auto','mereu','nu')),
+  rezumat_zi   TEXT,
+  cereri_zi    TEXT,
+  cereri_n     INTEGER NOT NULL DEFAULT 0,
+  created_at   TEXT NOT NULL DEFAULT (datetime('now'))
+);
 `);
+if (!db.prepare('PRAGMA table_info(nf_notificari)').all().some((c) => c.name === 'pe_email')) db.exec('ALTER TABLE nf_notificari ADD COLUMN pe_email INTEGER NOT NULL DEFAULT 0');
 
 const PASTRARE_ZILE = 90;
 const MAX_LISTA = 40;
 const MAX_TELEFOANE = 10; // telefoane abonate pe același link (mama, tata, bunica…)
 const MAX_PE_TELEFON_ZI = 20; // peste atât, în aceeași zi, notificările rămân doar pe pagină
 
-/** Felurile notificărilor; „unde”: centru (grădiniță, after-school) sau școală. */
+/** Felurile notificărilor; „unde”: centru (grădiniță, after-school) sau școală; „email”: intră și în rezumatul de pe email. */
 const TIPURI = {
-  sosire: { ic: '🚪', nume: 'A sosit', unde: ['centru'] },
-  plecare: { ic: '👋', nume: 'A plecat (și cu cine)', unde: ['centru'] },
-  raport: { ic: '🌙', nume: 'Raportul de seară e gata', nume_scoala: 'Raportul zilei e gata', unde: ['centru', 'scoala'] },
-  anunt: { ic: '📣', nume: 'Anunț nou', unde: ['centru', 'scoala'] },
-  cerere: { ic: '✉️', nume: 'Răspuns la o cerere', unde: ['centru', 'scoala'] },
-  mesaj: { ic: '💬', nume: 'Mesaj de la învățător', unde: ['scoala'] },
-  plata: { ic: '💰', nume: 'Suma de plată și plata primită', unde: ['centru'] },
+  sosire: { ic: '🚪', nume: 'A sosit', unde: ['centru'], email: true },
+  plecare: { ic: '👋', nume: 'A plecat (și cu cine)', unde: ['centru'], email: true },
+  raport: { ic: '🌙', nume: 'Raportul de seară e gata', nume_scoala: 'Raportul zilei e gata', unde: ['centru', 'scoala'], email: true },
+  anunt: { ic: '📣', nume: 'Anunț nou', unde: ['centru', 'scoala'], email: true },
+  cerere: { ic: '✉️', nume: 'Răspuns la o cerere', unde: ['centru', 'scoala'], email: true },
+  mesaj: { ic: '💬', nume: 'Mesaj de la învățător', unde: ['scoala'], email: true },
+  plata: { ic: '💰', nume: 'Suma de plată și plata primită', unde: ['centru'], email: true },
+  // ☀️ tabăra și programul de vacanță (after-school): locul primit de pe lista de așteptare, programul săptămânii
+  tabara: { ic: '☀️', nume: 'Tabăra și programul de vacanță', unde: ['centru'], doar: 'after_school', email: true },
+  // 🔐 codul de o zi făcut pe pagina familiei ajunge și pe celelalte telefoane ale familiei, ca să-l trimită (doar after-school);
+  // nu pleacă niciodată pe email (e un cod de predare a copilului)
+  predare: { ic: '🔐', nume: 'Codurile de predare de o zi', unde: ['centru'], doar: 'after_school' },
 };
-const ANCORE = { sosire: 'azi', plecare: 'azi', raport: 'seara', anunt: 'anunturi', cerere: 'cereri', mesaj: 'scoala', plata: 'plata' };
+const ANCORE = { sosire: 'azi', plecare: 'azi', raport: 'seara', anunt: 'anunturi', cerere: 'cereri', mesaj: 'scoala', plata: 'plata', predare: 'predare', tabara: 'tabara' };
 
 const unde = (familie) => (String(familie).startsWith('s:') ? 'scoala' : 'centru');
 const amprenta = (s) => crypto.createHash('sha256').update(String(s || '')).digest('base64url').slice(0, 32);
@@ -70,7 +88,8 @@ const pentruElev = (studentId) => `s:${Number(studentId)}`;
 /** Felurile de notificări pe care le are familia (cu numele potrivit locului). */
 function tipuriFamilie(familie, tip = null) {
   const u = unde(familie);
-  return Object.entries(TIPURI).filter(([, t]) => t.unde.includes(u)).map(([id, t]) => ({ id, ic: t.ic, nume: u === 'scoala' && t.nume_scoala ? t.nume_scoala : tip === 'after_school' && id === 'raport' ? 'Raportul zilei e gata' : t.nume }));
+  if (!tip && u === 'centru') tip = copil(String(familie).slice(2))?.tip || null;
+  return Object.entries(TIPURI).filter(([, t]) => t.unde.includes(u) && (!t.doar || t.doar === tip)).map(([id, t]) => ({ id, ic: t.ic, nume: u === 'scoala' && t.nume_scoala ? t.nume_scoala : tip === 'after_school' && id === 'raport' ? 'Raportul zilei e gata' : t.nume }));
 }
 
 // ---------------------------------------------------------------- preferințele
@@ -149,6 +168,7 @@ function pentruPagina(familie, tip) {
   return {
     lista: lista(familie), necitite: necitite(familie), preferinte: preferinte(familie, tip),
     telefon: disponibil ? { disponibil: true, cheie: process.env.VAPID_PUBLIC_KEY, telefoane: telefoane(familie) } : { disponibil: false },
+    email: emailStare(familie),
   };
 }
 
@@ -218,6 +238,156 @@ async function peTelefon(familie, id) {
   return trimiteLa(familie, mesajTelefon(n, l.url));
 }
 
+// ---------------------------------------------------------------- ✉️ pe email (familiile fără telefon abonat)
+// Familia își scrie adresa pe pagina copilului (sau o ia din cererea de înscriere) și o confirmă din emailul primit.
+// Decizia (val2e, 31.12.2026): un singur email pe zi, seara (rezumatul zilei), cu ce nu a citit încă pe pagină; nu câte un email
+// la fiecare veste. Implicit („auto”) pleacă doar dacă familia nu are niciun telefon abonat; poate alege „mereu” sau „deloc”.
+// Ce a oprit la „⚙️ Ce notificări primiți” nu intră nici în email. Codurile de predare (🔐) nu pleacă niciodată pe email.
+// În email: doar prenumele copilului și vestea (ca pe pagină). Fiecare email are linkul „Nu mai primesc emailuri” (semnat).
+// Centrele și școlile demo nu trimit emailuri; adresele demo sunt oprite și în server/email.js.
+const ORA_REZUMAT = 19; // ora României după care pleacă rezumatul zilei
+const MAX_CONFIRMARI_ZI = 3; // emailuri de confirmare pe zi, pe familie
+const ZILE_CONFIRMARE = 3; // linkul de confirmare merge 3 zile
+const MODURI_EMAIL = { auto: 'Doar dacă nu primiți notificările pe telefon', mereu: 'Mereu, și dacă le primiți pe telefon', nu: 'Deloc' };
+const eEmail = (e) => e.length <= 160 && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e);
+const ascunde = (e) => String(e).replace(/^(.)[^@]*(@.*)$/, (_m, a, b) => `${a}•••${b}`);
+const adresaSite = () => (process.env.PUBLIC_URL || 'https://jocuri.dscs.ro').replace(/\/$/, '');
+function cheieEmail() {
+  let r = one("SELECT v FROM config WHERE k = 'nf_email_cheie'");
+  if (!r) { run("INSERT OR IGNORE INTO config (k, v) VALUES ('nf_email_cheie', ?)", crypto.randomBytes(32).toString('hex')); r = one("SELECT v FROM config WHERE k = 'nf_email_cheie'"); }
+  return r.v;
+}
+const semnEmail = (x) => crypto.createHmac('sha256', cheieEmail()).update(`nf-email|${x}`).digest('base64url').slice(0, 27);
+/** Linkul semnat din email: c = confirmă adresa, o = oprește emailurile. Legat de familie, de adresă și (confirmarea) de zi. */
+function jetonEmail(familie, email, scop, ts = Date.now()) {
+  const x = Buffer.from(JSON.stringify({ f: familie, e: amprenta(String(email).toLowerCase()).slice(0, 12), s: scop, t: scop === 'c' ? Math.floor(ts / 1000) : 0 })).toString('base64url');
+  return `${x}.${semnEmail(x)}`;
+}
+function dinJetonEmail(j) {
+  const [x, s] = String(j || '').split('.');
+  if (!x || !s || x.length > 300) return null;
+  const a = Buffer.from(semnEmail(x));
+  const b = Buffer.from(s);
+  if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) return null;
+  let d;
+  try { d = JSON.parse(Buffer.from(x, 'base64url').toString('utf8')); } catch { return null; }
+  if (!d || !/^[cs]:\d+$/.test(String(d.f)) || !['c', 'o'].includes(d.s)) return null;
+  if (d.s === 'c' && Date.now() / 1000 - Number(d.t) > ZILE_CONFIRMARE * 86400) return { ...d, expirat: true };
+  const r = one('SELECT * FROM nf_email WHERE familie = ?', d.f);
+  if (!r || amprenta(r.email.toLowerCase()).slice(0, 12) !== d.e) return { ...d, alta_adresa: true };
+  return { ...d, rand: r };
+}
+/** Centrul sau școala copilului e demo? Atunci nu pleacă emailuri (nici confirmarea). */
+function eDemoFamilie(familie) {
+  const [u, id] = String(familie).split(':');
+  const o = u === 'c' ? one('SELECT o.demo FROM gr_copii c JOIN organizations o ON o.id = c.org_id WHERE c.id = ?', Number(id)) : one('SELECT o.demo FROM students s JOIN organizations o ON o.id = s.org_id WHERE s.id = ?', Number(id));
+  return !!o?.demo;
+}
+/** Adresa din cererea de înscriere acceptată (grădinița și after-school-ul), dacă familia a scris una. */
+function emailInscriere(familie) {
+  const [u, id] = String(familie).split(':');
+  if (u !== 'c') return '';
+  try { return one("SELECT email FROM gr_inscrieri WHERE copil_id = ? AND email != '' ORDER BY id DESC LIMIT 1", Number(id))?.email || ''; } catch { return ''; }
+}
+const E = () => require('./email');
+/** Rândul de email al familiei, doar dacă e legat de linkul de acum (după un link nou, adresa trebuie confirmată din nou). */
+function randEmail(familie) {
+  const r = one('SELECT * FROM nf_email WHERE familie = ?', familie);
+  if (r && r.link !== amprenta(linkCurent(familie))) { run('DELETE FROM nf_email WHERE familie = ?', familie); return null; }
+  return r;
+}
+/** Primește familia rezumatul pe email acum? (confirmată, nu „deloc”, iar la „auto”: niciun telefon abonat). */
+const primesteEmail = (familie, r = randEmail(familie)) => !!(r?.confirmat_la && r.mod !== 'nu' && (r.mod === 'mereu' || !telefoane(familie)));
+/** Ce vede pagina: adresa (ascunsă pe jumătate), dacă e confirmată, cum o primește și dacă emailurile chiar pleacă de pe server. */
+function emailStare(familie) {
+  const r = randEmail(familie);
+  const ins = r ? '' : emailInscriere(familie);
+  return {
+    trimise: E().configurat(), demo: eDemoFamilie(familie), ora: ORA_REZUMAT, moduri: MODURI_EMAIL,
+    ...(r ? { adresa: ascunde(r.email), confirmat: !!r.confirmat_la, mod: r.mod, primeste: primesteEmail(familie, r) } : { adresa: null }),
+    ...(ins ? { din_inscriere: ascunde(ins) } : {}),
+  };
+}
+async function trimiteConfirmarea(familie, email) {
+  const x = familie.startsWith('c:') ? copil(familie.slice(2)) : one('SELECT first_name AS prenume FROM students WHERE id = ?', Number(familie.slice(2)));
+  const link = `${adresaSite()}/email-familie/${jetonEmail(familie, email, 'c')}`;
+  const titlu = 'Confirmați adresa pentru veștile despre copil';
+  const corp = `<p>Bună ziua! Pe pagina ${x?.prenume ? `lui ${E().esc(x.prenume)}` : 'copilului'} cineva a cerut ca veștile ${familie.startsWith('s:') ? 'de la școală' : 'de la centru'} să vină și pe această adresă de email: un singur email pe zi, seara, cu ce nu ați citit încă pe pagină.</p><p>Dacă dumneavoastră ați cerut, apăsați butonul de mai jos (linkul merge ${ZILE_CONFIRMARE} zile). Dacă nu, ignorați acest email: nu primiți nimic.</p>`;
+  return E().trimite({ to: email, subject: titlu, html: E().sablon(titlu, corp, link, '✓ Confirm adresa', 'Primiți acest email pentru că adresa a fost scrisă pe pagina unui copil din sKOOLplay. Dacă nu vă privește, îl puteți ignora.'), text: `${titlu}\n\nDacă dumneavoastră ați cerut, deschideți linkul (merge ${ZILE_CONFIRMARE} zile):\n${link}\n\nDacă nu, ignorați acest email.` });
+}
+/** Familia își scrie adresa (sau o ia din cererea de înscriere): pleacă emailul de confirmare. Cel mult 3 pe zi. */
+async function emailCere(familie, b = {}) {
+  const email = (b.din_inscriere ? emailInscriere(familie) : b.retrimite ? one('SELECT email FROM nf_email WHERE familie = ?', familie)?.email || '' : String(b.email || '')).trim().toLowerCase();
+  if (!eEmail(email)) return { ok: false, motiv: 'Adresa de email nu e validă.' };
+  if (eDemoFamilie(familie)) return { ok: false, motiv: 'Aici e o pagină demo: emailurile nu pleacă.' };
+  if (!linkFamilie(familie)) return { ok: false, motiv: 'Linkul nu mai este valabil.' };
+  const zi = aziRo();
+  const vechi = one('SELECT * FROM nf_email WHERE familie = ?', familie);
+  const n = vechi?.cereri_zi === zi ? vechi.cereri_n : 0;
+  if (n >= MAX_CONFIRMARI_ZI) return { ok: false, motiv: `Azi s-au trimis deja ${MAX_CONFIRMARI_ZI} emailuri de confirmare. Încercați mâine.` };
+  const link = amprenta(linkCurent(familie));
+  const aceeasi = vechi && vechi.email === email && vechi.link === link;
+  run(`INSERT INTO nf_email (familie, email, link, confirmat_la, mod, cereri_zi, cereri_n) VALUES (?, ?, ?, NULL, 'auto', ?, 1)
+       ON CONFLICT (familie) DO UPDATE SET email = excluded.email, link = excluded.link, confirmat_la = ${aceeasi ? 'nf_email.confirmat_la' : 'NULL'}, cereri_zi = excluded.cereri_zi, cereri_n = ?`, familie, email, link, zi, n + 1);
+  if (aceeasi && vechi.confirmat_la) return { ok: true, deja: true };
+  await trimiteConfirmarea(familie, email);
+  return { ok: true };
+}
+function emailMod(familie, mod) {
+  if (!MODURI_EMAIL[mod]) return false;
+  return run('UPDATE nf_email SET mod = ? WHERE familie = ?', mod, familie).changes > 0;
+}
+const emailScoate = (familie) => run('DELETE FROM nf_email WHERE familie = ?', familie).changes > 0;
+/** Linkul din email (pagina /email-familie/<jeton>): confirmă adresa sau oprește emailurile. */
+function emailDinLink(jeton, { aplica = false } = {}) {
+  const d = dinJetonEmail(jeton);
+  if (!d) return { stare: 'invalid' };
+  if (d.expirat) return { stare: 'expirat' };
+  if (d.alta_adresa) return { stare: d.s === 'o' ? 'oprit' : 'invalid' };
+  if (!aplica) return { stare: d.s === 'c' ? (d.rand.confirmat_la ? 'confirmat' : 'de_confirmat') : d.rand.mod === 'nu' ? 'oprit' : 'de_oprit', adresa: ascunde(d.rand.email) };
+  if (d.s === 'c') run("UPDATE nf_email SET confirmat_la = COALESCE(confirmat_la, datetime('now')), mod = CASE WHEN mod = 'nu' THEN 'auto' ELSE mod END WHERE familie = ?", d.f);
+  else run("UPDATE nf_email SET mod = 'nu' WHERE familie = ?", d.f);
+  return { stare: d.s === 'c' ? 'confirmat' : 'oprit', adresa: ascunde(d.rand.email) };
+}
+
+const acumRo = () => {
+  const f = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(new Date());
+  const g = (t) => f.find((x) => x.type === t).value;
+  return { zi: process.env.ZI_AZI || `${g('year')}-${g('month')}-${g('day')}`, ora: process.env.ZI_ORA != null ? Number(process.env.ZI_ORA) : Number(g('hour')) };
+};
+const TIPURI_EMAIL = Object.keys(TIPURI).filter((k) => TIPURI[k].email);
+/** Rezumatul zilei pe email: cel mult unul pe zi pe familie, cu ce e nou și necitit de la ultimul (cel mult o zi și jumătate în urmă). */
+async function rezumatEmail({ fortat = false } = {}) {
+  const { zi, ora } = acumRo();
+  if (!fortat && ora < ORA_REZUMAT) return 0;
+  let trimise = 0;
+  const randuri = all("SELECT * FROM nf_email WHERE confirmat_la IS NOT NULL AND mod != 'nu' AND (rezumat_zi IS NULL OR rezumat_zi < ?)", zi);
+  for (const r0 of randuri) {
+    await new Promise((x) => setImmediate(x)); // între familii, serverul răspunde și altor cereri
+    const r = randEmail(r0.familie);
+    if (!r) continue;
+    run('UPDATE nf_email SET rezumat_zi = ? WHERE familie = ?', zi, r.familie);
+    if (!primesteEmail(r.familie, r) || eDemoFamilie(r.familie)) continue;
+    const ns = all(`SELECT * FROM nf_notificari WHERE familie = ? AND pe_email = 0 AND citit_la IS NULL AND created_at > datetime('now', '-36 hours') AND tip IN (${TIPURI_EMAIL.map(() => '?').join(',')}) ORDER BY id`, r.familie, ...TIPURI_EMAIL);
+    if (!ns.length) continue;
+    run(`UPDATE nf_notificari SET pe_email = 1 WHERE id IN (${ns.map(() => '?').join(',')})`, ...ns.map((n) => n.id));
+    const l = linkFamilie(r.familie);
+    const x = r.familie.startsWith('c:') ? copil(r.familie.slice(2)) : one('SELECT first_name AS prenume FROM students WHERE id = ?', Number(r.familie.slice(2)));
+    const prenume = x?.prenume || 'copil';
+    const unde2 = r.familie.startsWith('s:') ? 'de la școală' : x?.tip === 'after_school' ? 'de la after-school' : 'de la grădiniță';
+    const subject = `Veștile zilei despre ${prenume}, ${unde2}`;
+    const pagina = `${adresaSite()}${l.url}#notificari`;
+    const opreste = `${adresaSite()}/email-familie/${jetonEmail(r.familie, r.email, 'o')}`;
+    const es = E().esc;
+    const html = E().sablon(subject, `<p>Bună seara! Iată ce e nou azi pe pagina lui ${es(prenume)}:</p>${ns.map((n) => `<h3 style="margin:16px 0 4px;font-size:16px">${es(n.titlu)}</h3>${n.text ? `<div style="color:#344054;white-space:pre-line">${es(n.text)}</div>` : ''}`).join('')}
+<p style="margin-top:18px;color:#667085;font-size:13px">Nu mai vreți aceste emailuri? <a href="${es(opreste)}" style="color:#2563c9">Nu mai primesc emailuri</a>. Le puteți alege și de pe pagina copilului (🔔 Notificări → ✉️ Pe email).</p>`,
+    pagina, 'Deschide pagina copilului', 'Primiți acest email pentru că ați confirmat adresa pe pagina copilului din sKOOLplay.');
+    const text = `${subject}\n\n${ns.map((n) => `${n.titlu}${n.text ? `\n${n.text}` : ''}`).join('\n\n')}\n\nPagina copilului: ${pagina}\nNu mai primesc emailuri: ${opreste}`;
+    if (await E().trimite({ to: r.email, subject, html, text, headers: { 'List-Unsubscribe': `<${opreste}>` } })) trimise++;
+  }
+  return trimise;
+}
+
 // ---------------------------------------------------------------- păstrarea: 90 de zile
 function curata() {
   // abonamentele telefoanelor rămân cât e valabil linkul (cele de pe un link vechi se șterg la prima trimitere)
@@ -255,6 +425,13 @@ function plecare(c, { zi = aziRo(), la, luat_de: luat }) {
   if (!x || zi !== aziRo()) return null;
   return adauga(pentruCopil(x.id), 'plecare', { cheie: `plecare:c${x.id}:${zi}`, titlu: `👋 ${x.prenume} a plecat ${x.tip === 'after_school' ? 'de la after-school' : 'de la grădiniță'}`, text: `La ora ${la}, cu ${luat}.` });
 }
+/** 🔐 Un cod de o zi făcut de familie: pe pagina ei și pe telefoanele familiei (mama îl face, tata îl poate trimite). */
+function codZi(c, { id, nume, cod, zi = aziRo() }) {
+  const x = copil(c);
+  if (!x || x.tip !== 'after_school') return null;
+  return adauga(pentruCopil(x.id), 'predare', { cheie: `predare:c${x.id}:${zi}:${Number(id)}`, titlu: `🔐 Cod de o zi pentru ${nume}: ${cod}`, text: `Merge doar azi. Trimiteți-i codul persoanei care vine după ${x.prenume}; la plecare, animatorul vede numele, nu codul.` });
+}
+const codZiSters = (copilId, id, zi = aziRo()) => retrage(`predare:c${Number(copilId)}:${zi}:${Number(id)}`);
 const sosireAnulata = (copilId, zi) => retrage(`sosire:c${Number(copilId)}:${zi}`);
 const plecareAnulata = (copilId, zi) => retrage(`plecare:c${Number(copilId)}:${zi}`);
 
@@ -323,5 +500,6 @@ function laScoala(studentIds, { tip, cheie, title, text }) {
 module.exports = {
   TIPURI, PASTRARE_ZILE, MAX_PE_TELEFON_ZI, MAX_TELEFOANE, pentruCopil, pentruElev, tipuriFamilie, preferinte, salveazaPreferinte,
   adauga, retrage, lista, necitite, marcheazaCitite, pentruPagina, pushDisponibil, aboneaza, dezaboneaza, esteAbonat, telefoane, mesajTelefon, curata, linkFamilie,
-  sosire, plecare, sosireAnulata, plecareAnulata, raportCentru, anuntCentru, anuntCentruSters, cerereCentru, plataLuna, plataLunaRedeschisa, plataPrimita, laScoala,
+  sosire, plecare, sosireAnulata, plecareAnulata, codZi, codZiSters, raportCentru, anuntCentru, anuntCentruSters, cerereCentru, plataLuna, plataLunaRedeschisa, plataPrimita, laScoala,
+  ORA_REZUMAT, MODURI_EMAIL, emailStare, emailCere, emailMod, emailScoate, emailDinLink, jetonEmail, rezumatEmail, primesteEmail,
 };

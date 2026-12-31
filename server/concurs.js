@@ -194,7 +194,7 @@ function start(s, c, { antrenament = false, premium = false } = {}) {
   if (ins.descalificat) return { cod: 403, eroare: 'Participarea la această ediție a fost oprită.' };
   const fz = faza(c);
   const f = antrenament ? 'antrenament' : fz;
-  if (antrenament && !premium) return { cod: 402, eroare: 'Seturile de antrenament sunt în Premium.' };
+  if (antrenament && !premium) return { cod: 402, eroare: 'Seturile de antrenament sunt încuiate deocamdată. 🔒' };
   if (!antrenament && !['calificare', 'semifinala', 'finala'].includes(fz)) return { cod: 409, eroare: 'Acum nu se desfășoară nicio probă.' };
   // o încercare începută și neterminată se reia
   const deschisa = one('SELECT * FROM concurs_incercari WHERE concurs_id = ? AND student_id = ? AND faza = ? AND gata_at IS NULL AND ends_at > ?', c.id, s.id, f, iso(acum()));

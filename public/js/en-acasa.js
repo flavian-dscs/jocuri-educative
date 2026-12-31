@@ -2,6 +2,7 @@
 // itemii închiși se verifică singuri la predare, iar pe cei cu răspuns scris îi corectează părintele cu baremul.
 // Testele sunt de antrenament, făcute de noi; nu sunt testele oficiale.
 import { h } from './ui.js';
+import { anunta, intreaba } from './dialog-familie.js';
 
 const LITERE = ['a', 'b', 'c', 'd', 'e', 'f'];
 const NIVEL_COPIL = { formata: '🌟 Foarte bine!', in_curs: '👍 Pe drumul cel bun', de_exersat: '💪 Mai exersăm' };
@@ -145,7 +146,7 @@ async function ruleaza(c, testId, ctx) {
   };
   const predau = async () => {
     const goale = t.itemi.filter((_, i) => gol(rasp[i]) || (Array.isArray(rasp[i]) && rasp[i].some((x) => x == null))).length;
-    if (goale && !confirm(`Mai ai ${goale === 1 ? 'un item necompletat' : `${goale} itemi necompletați`}. Predai testul oricum?`)) return;
+    if (goale && !(await intreaba(`Mai ai ${goale === 1 ? 'un item necompletat' : `${goale} itemi necompletați`}. Predai testul oricum?`, { da: 'Da, predau', nu: 'Mai lucrez' }))) return;
     predat = true;
     clearTimeout(deSalvat);
     clearInterval(tic);
@@ -286,7 +287,7 @@ async function corecteaza(c, id, ctx) {
     } catch (e) {
       if (e.status === 403) return ctx.cerePin(() => corecteaza(c, id, ctx));
       btn.disabled = false;
-      alert(e.message);
+      anunta(e.message);
     }
   };
   const ramase = d.itemi.filter((it) => it.puncte == null).length;

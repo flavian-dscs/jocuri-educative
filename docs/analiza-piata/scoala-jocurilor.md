@@ -21,13 +21,13 @@ Vârsta: **3–6** (grădiniță, aplicația „Acasă 3–6 ani”, doar imagin
 | # | Joc | Vârsta | Ce învață | Complexitate | Cu familia / prietenii | Prioritate |
 |---|-----|--------|-----------|--------------|------------------------|------------|
 | 1 | **Domino** ✅ (făcut) | 3–6 (dublu-4, bulinele colorate), CP–II, III–IV | numărat 0–6, potrivire, adunare, răbdare | M | același telefon ✅; online: P2 | P1 |
-| 2 | **Moara** (țintar) | CP–IV | strategie, planificare, „trei în linie” | M (AI minimax mic) | telefon + online | P1 |
-| 3 | **Damele** | CP–IV | strategie, sărituri obligatorii, a prevedea | L (AI cu sărituri multiple) | telefon + online | P1 |
-| 4 | **Mancala** (6 gropi, semințe) | 5–6, CP–IV | numărat, împărțit, adunare, planificare | S | telefon + online | P1 |
-| 5 | **Pătrățelele** (dots and boxes) | 5–6, CP–IV | numărat, strategie, răbdare | S | telefon + online | P1 |
-| 6 | **Memorie / Perechi** | 3–6, CP–II | memorie de lucru, atenție, fair-play | S | telefon | P1 (3–6) |
+| 2 | **Moara** (țintar) ✅ (făcut) | CP–IV | strategie, planificare, „trei în linie” | M (AI minimax mic) | telefon + online | P1 |
+| 3 | **Damele** ✅ (făcut, 8 × 8, reguli pentru copii) | CP–IV | strategie, sărituri obligatorii, a prevedea | L (AI cu sărituri multiple) | telefon + online | P1 |
+| 4 | **Mancala** (6 gropi, semințe) ✅ (făcut) | 5–6, CP–IV | numărat, împărțit, adunare, planificare | S | telefon + online | P1 |
+| 5 | **Pătrățelele** (dots and boxes) ✅ (făcut) | 5–6, CP–IV | numărat, strategie, răbdare | S | telefon + online | P1 |
+| 6 | **Memorie / Perechi** ✅ (făcut, în aplicația de acasă) | 3–6, CP–II | memorie de lucru, atenție, fair-play | S | telefon | P1 (3–6) |
 | 7 | **Table** (tabla, ca la bunici) | III–IV | adunare cu zaruri, strategie, noroc vs. decizie | L (multe reguli, AI) | telefon + online | P2 |
-| 8 | **X și 0 adevărat** + **Cinci la rând** (gomoku pe 9×9) | 5–6 (X și 0), CP–IV | strategie, blocare, gândire înainte | S | telefon + online | P1 |
+| 8 | **X și 0 adevărat** + **Cinci la rând** (gomoku pe 9×9) ✅ Cinci la rând (făcut, 7 × 7 / 9 × 9; X și 0 nu) | 5–6 (X și 0), CP–IV | strategie, blocare, gândire înainte | S | telefon + online | P1 |
 | 9 | **Patru la rând** (original) | 5–6, CP–IV | strategie verticală, a anticipa | S | telefon + online | P2 |
 | 10 | **Răstoarnă culorile** (reversi, nume propriu) | CP–IV | strategie, colțuri, numărat | M | telefon + online | P2 |
 | 11 | **Go 9×9** (ca la școlile de go) | III–IV | strategie de teritoriu, răbdare | L (AI greu: îl facem pe probleme, ca la șah) | telefon | P3 |
@@ -51,7 +51,7 @@ Vârsta: **3–6** (grădiniță, aplicația „Acasă 3–6 ani”, doar imagin
 
 ## 4. Top 10 pentru Școala jocurilor (în ordinea de lucru)
 
-1. **Domino** (P1) ✅ construit acum: lecții, 3 niveluri, familia, insigna, bănuți.
+1. **Domino** (P1) ✅ construit acum: lecții, 3 niveluri, familia, insigna, bănuți. Apoi (31.12.2026) Sudoku, integramele și cele șase jocuri de masă de mai jos (2–7, fără X și 0), pe un ecran comun (`scoala-tabla.js`), cu Kooli determinist și partida rejucată pe server.
 2. **Moara / țintar** (P1): joc românesc de tradiție, tablă simplă (24 de puncte), AI ușor de făcut bun (minimax pe 3–4 mutări). Lecții: tabla, punerea pieselor, „moara” (trei în linie), luatul unei piese, mutarea, săritura când ai 3 piese.
 3. **Mancala** (P1): cel mai bun joc de numărat pentru 5–8 ani (semințele se împart una câte una). La grădiniță: 3 gropi și 3 semințe; la școală: 6 gropi și 4 semințe; copilul numără semințele dintr-o groapă înainte de mutare (întrebare ca la domino).
 4. **Pătrățelele** (P1): tablă 3×3 la grădiniță, 5×5 la școală; învață „nu închide al treilea perete”.

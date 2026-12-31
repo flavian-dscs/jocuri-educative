@@ -2,20 +2,21 @@
 // Textele sunt gata, vocea lui Kooli vine după înregistrare: până atunci, părintele citește, iar copilul ascultă,
 // răspunde arătând cu degetul și face mișcarea. La 2–5 ani, ecranul e mai bun *împreună cu un adult*.
 // Conținutul: public/js/mici/continut/ (ideea zilei pe 36 de săptămâni, tot anul școlar, povești, rutine, emoții, siguranță).
-import { h } from '../ui.js';
+import { h, alCui } from '../ui.js';
 import { temaDupaData } from './frigider.mjs';
 
 const ZILE = ['Luni', 'Marți', 'Miercuri', 'Joi', 'Vineri'];
 const FILE = [['zi', '☀️ Ideea zilei'], ['povesti', '📖 Povești'], ['rutine', '🧼 Rutine'], ['emotii', '😊 Emoții'], ['siguranta', '🚦 Siguranță']];
-const CONTINUT = new Map(); // pe vârsta poveștilor (3 sau 4)
+const CONTINUT = new Map(); // pe vârsta poveștilor (3, 4, 5 sau 6)
 
 async function incarca(v) {
   if (CONTINUT.has(v)) return CONTINUT.get(v);
   const [zile, res, povesti] = await Promise.all([
     import('./continut/ideea-zilei-toate.mjs').then((m) => m.saptamani()),
     import('./continut/rutine-emotii-siguranta.mjs'),
-    // 📖 cele 36 de săptămâni, doar la vârsta copilului (3 sau 4 ani): în săptămânile 14–36, 5 pe săptămână
-    import('./continut/povesti-toate.mjs').then(async (m) => ({ lista: await m.toate(v), aZilei: m.aZilei }))]);
+    // 📖 cele 36 de săptămâni, la vârsta copilului: 3 sau 4 ani (în săptămânile 14–36, 5 pe săptămână); la 5 și 6 ani,
+    // ale lor (una pe săptămână, mai lungi) și, după ele, cele de 6/5 și de 4 ani (varsteDeCitit, ca la grupa mare)
+    import('./continut/povesti-toate.mjs').then(async (m) => ({ lista: await (v >= 5 ? m.toate(m.varsteDeCitit(v)) : m.toate(v)), aZilei: m.aZilei }))]);
   const c = { saptamani: zile, rutine: res.RUTINE, emotii: res.EMOTII, siguranta: res.SIGURANTA, povesti: povesti.lista, aZilei: povesti.aZilei };
   CONTINUT.set(v, c);
   return c;
@@ -47,7 +48,7 @@ export async function impreuna({ arata, inapoi, copil }) {
   let P = null;
   let IL = null;
   try {
-    c = await incarca(Math.min(4, Math.max(3, Number(copil.varsta) || 4)));
+    c = await incarca(Math.min(6, Math.max(3, Number(copil.varsta) || 4)));
     [P, IL] = await desene;
   } catch {
     return arata(h('div', { class: 'm-setari' }, h('p', { class: 'm-eroare' }, 'Nu s-a putut încărca. Verificați internetul.'), h('button', { class: 'm-link', type: 'button', onclick: inapoi }, '← Înapoi la setări')));
@@ -150,31 +151,36 @@ export async function impreuna({ arata, inapoi, copil }) {
   const seara = (z) => (z.seara ? sectiune('🌙 Seara, pentru dumneavoastră', h('p', {}, h('b', {}, 'Întrebați-l: '), z.seara.intreaba), h('p', {}, h('b', {}, 'Sfat: '), z.seara.sfat)) : null);
 
   function povesti() {
-    const aVarstei = c.povesti.filter((p) => p.varsta === Math.min(4, Math.max(3, varsta)));
+    const v = Math.min(6, Math.max(3, varsta));
+    const aVarstei = c.povesti; // doar cele încărcate pentru vârsta lui (la 5–6 ani, și cele de 6/5 și 4 ani, după ale lui)
+    const ani = (x) => (v >= 5 ? `${x.varsta} ani · ` : '');
     const p = aVarstei.find((x) => x.id === stare.deschis);
     if (p) {
       return [
         h('button', { class: 'm-link', type: 'button', onclick: () => { stare.deschis = null; deseneaza(); } }, '← Toate poveștile'),
-        sectiune(`${p.emoji} ${p.titlu}`, h('p', { class: 'm-mic' }, `Ideea poveștii: ${p.idee}`), ...cuScene(p)),
+        sectiune(`${p.emoji} ${p.titlu}`, h('p', { class: 'm-mic' }, `${ani(p)}Ideea poveștii: ${p.idee}`),
+          p.problema ? h('p', { class: 'm-mic' }, `🧩 Problema de rezolvat: ${p.problema}`) : null, ...cuScene(p)),
         sectiune('După poveste', h('p', { class: 'm-mic' }, 'Întrebați-l, iar copilul arată răspunsul:'), ...p.intrebari.map(intrebare)),
+        // 🤔 la 5–6 ani: o întrebare fără răspuns greșit, despre ce ar fi făcut copilul în locul eroului
+        p.ceAiFiFacut ? sectiune('🤔 Ce ai fi făcut tu?', h('p', { class: 'm-idee' }, p.ceAiFiFacut),
+          h('p', { class: 'm-mic' }, 'Aici nu există răspuns greșit. Ascultați-l până la capăt, apoi întrebați: „De ce?” și „Ce s-ar fi întâmplat atunci?”.')) : null,
         cartonase(p),
       ];
     }
     // sus, poveștile săptămânii alese la „☀️ Ideea zilei” (aceleași ca la grupă), cu povestea zilei întâi (⭐, aceeași
     // rotație ca în „🎲 Jocul grupei”); dedesubt, celelalte săptămâni, strânse: se deschid la atingere
-    const v = Math.min(4, Math.max(3, varsta));
     const aleasa = c.saptamani[stare.sapt];
     const ale = aVarstei.filter((x) => x.saptamana === aleasa?.id);
     const zi = stare.zi === 'weekend' ? null : stare.zi;
     const deAzi = zi ? c.aZilei(ale, v, zi) : null;
     const nr = (n) => `${n} ${n === 1 ? 'poveste' : 'povești'}`;
     const buton = (x, sub) => h('button', { class: 'm-poveste-btn', type: 'button', onclick: () => { stare.deschis = x.id; deseneaza(); window.scrollTo(0, 0); } },
-      ico(x.emoji), h('span', {}, h('b', {}, x.titlu), h('br'), h('span', { class: 'm-mic' }, sub)));
+      ico(x.emoji), h('span', {}, h('b', {}, x.titlu), h('br'), h('span', { class: 'm-mic' }, ani(x) + sub)));
     const altele = c.saptamani.filter((s) => s.id !== aleasa?.id).map((s) => [s, aVarstei.filter((x) => x.saptamana === s.id)]).filter(([, l]) => l.length);
     return [
-      sectiune(null, h('p', {}, varsta >= 5 ? `Poveștile de aici sunt scrise pentru 4 ani; la ${varsta} ani le puteți citi și mai repede, cu întrebări în plus. Poveștile pentru 5–6 ani sunt în drumul zilei.` : `Povești scrise pentru ${Math.max(3, varsta)} ani, de citit cu voce tare (${varsta <= 3 ? '2–4' : '4–6'} minute). Fiecare merge cu o săptămână a ideii zilei; sus sunt cele ale săptămânii alese.`)),
+      sectiune(null, h('p', {}, v >= 5 ? `Povești scrise pentru ${v} ani, mai lungi (5–7 minute de citit cu voce tare), fiecare cu o problemă de rezolvat și o întrebare „Ce ai fi făcut tu?”. Întâi cele de ${v} ani, apoi cele de ${v === 5 ? 6 : 5} ani și cele de 4 ani, mai scurte. Fiecare merge cu o săptămână a ideii zilei; sus sunt cele ale săptămânii alese.` : `Povești scrise pentru ${v} ani, de citit cu voce tare (${v <= 3 ? '2–4' : '4–6'} minute). Fiecare merge cu o săptămână a ideii zilei; sus sunt cele ale săptămânii alese.`)),
       ale.length ? sectiune(`📅 ${aleasa.emoji} ${aleasa.titlu}: ${nr(ale.length)}`,
-        h('p', { class: 'm-mic' }, deAzi ? `⭐ Povestea zilei (${ZILE[zi - 1].toLowerCase()}) e aceeași pe care o propune „🎲 Jocul grupei” la grădiniță. Ziua o schimbați la „☀️ Ideea zilei”.` : 'Săptămâna și ziua le schimbați la „☀️ Ideea zilei”.'),
+        h('p', { class: 'm-mic' }, deAzi ? `⭐ Povestea zilei (${ZILE[zi - 1].toLowerCase()})${v <= 5 ? ` e aceeași pe care o propune „🎲 Jocul grupei” la grădiniță${v === 5 ? ', la grupa mare' : ''}` : ''}. Ziua o schimbați la „☀️ Ideea zilei”.` : 'Săptămâna și ziua le schimbați la „☀️ Ideea zilei”.'),
         h('div', { class: 'm-lista-povesti' }, ...[deAzi, ...ale.filter((x) => x !== deAzi)].filter(Boolean).map((x) => buton(x, x === deAzi ? `⭐ Povestea zilei · ${x.idee}` : x.idee)))) : null,
       altele.length ? sectiune('📚 Celelalte săptămâni', h('p', { class: 'm-mic' }, 'Atingeți o săptămână ca să-i vedeți poveștile.'),
         ...altele.map(([s, l]) => h('details', { class: 'm-sapt-povesti', ontoggle: potriveste }, h('summary', {}, cuDesen(`${s.emoji} ${s.titlu} · ${nr(l.length)}`)),
@@ -243,7 +249,7 @@ export async function impreuna({ arata, inapoi, copil }) {
     arata(h('div', { class: 'm-setari m-impreuna' },
       h('div', { class: 'm-rand-sus' }, h('button', { class: 'm-link', type: 'button', onclick: inapoi }, '← Înapoi la setări')),
       h('h1', {}, cuDesen(`📚 Împreună cu ${nume}`)),
-      h('p', { class: 'm-mic' }, `Citiți-i lui ${nume} cu voce tare: copilul ascultă, arată cu degetul și face mișcarea. În curând le va spune și Kooli, cu vocea lui.`),
+      h('p', { class: 'm-mic' }, `Citiți-i ${alCui(nume, copil.gender)} cu voce tare: copilul ascultă, arată cu degetul și face mișcarea. În curând le va spune și Kooli, cu vocea lui.`),
       alegeri(FILE.map(([k]) => k), stare.fila, (k) => { stare.fila = k; stare.deschis = null; deseneaza(); }, (k) => FILE.find((f) => f[0] === k)[1]),
       ...corp.filter(Boolean)));
     potriveste();

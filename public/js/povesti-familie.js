@@ -178,7 +178,7 @@ export async function raftPovesti(c, ctx, { tab = 'carti', clasa = null, tema = 
           const ascultate = liste[i].filter((p) => st.carti?.[p.id]).length;
           return h('button', { class: 'ad-tema', onclick: () => raftPovesti(c, ctx, { tab, clasa: cl, tema: x.id, toate: false }) },
             h('span', { class: 'ad-tema-ic' }, x.ic), h('b', {}, x.nume), h('small', {}, x.desc),
-            h('small', { class: 'ad-tema-nr' }, ascultate ? `${ascultate} din ${liste[i].length} ascultate` : `${liste[i].length} povești`));
+            h('small', { class: 'ad-tema-nr' }, ascultate ? `${ascultate} din ${liste[i].length} ascultate` : `${liste[i].length}${liste[i].length % 100 >= 20 || liste[i].length % 100 === 0 ? ' de' : ''} povești`));
         })),
       );
     } else {

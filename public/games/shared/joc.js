@@ -35,22 +35,29 @@
   const Q = window.JOCURI_INTREBARI;
   const MAT = window.JOCURI_MATERII || {};
   // formatele noi de întrebări (Ș1): modulul se aduce doar când pornește jocul, ca să nu îngreuneze prima încărcare
-  const ADRESA_FORMATE = (() => {
+  const adresa = (f) => {
     try {
-      return new URL('formate.js', document.currentScript?.src || location.href).href;
+      return new URL(f, document.currentScript?.src || location.href).href;
     } catch {
-      return '/games/shared/formate.js';
+      return `/games/shared/${f}`;
     }
-  })();
+  };
+  const ADRESA_FORMATE = adresa('formate.js');
+  // propozițiile din cele 372 de cărți, pentru „🔢 Ordonează” (scripts/propozitii-carti.mjs); fără ele, lista mică
+  const ADRESA_CARTI = adresa('propozitii-carti.js');
+  const script = (src) => new Promise((ok) => {
+    const sc = document.createElement('script');
+    sc.src = src;
+    sc.onload = () => ok(true);
+    sc.onerror = () => ok(false);
+    document.head.append(sc);
+  });
   let formateP = null;
   function incarcaFormate() {
-    if (window.JOCURI_FORMATE) return Promise.resolve(window.JOCURI_FORMATE);
-    return (formateP ||= new Promise((ok) => {
-      const sc = document.createElement('script');
-      sc.src = ADRESA_FORMATE;
-      sc.onload = () => ok(window.JOCURI_FORMATE || null);
-      sc.onerror = () => ((formateP = null), ok(null));
-      document.head.append(sc);
+    if (window.JOCURI_FORMATE && window.JOCURI_PROPOZITII_CARTI) return Promise.resolve(window.JOCURI_FORMATE);
+    return (formateP ||= Promise.all([window.JOCURI_FORMATE || script(ADRESA_FORMATE), window.JOCURI_PROPOZITII_CARTI || script(ADRESA_CARTI)]).then(() => {
+      if (!window.JOCURI_FORMATE || !window.JOCURI_PROPOZITII_CARTI) formateP = null; // altă dată mai încercăm
+      return window.JOCURI_FORMATE || null;
     }));
   }
   /** Profesorul alege în setările jocului: „Doar clasice” sau „Amestecate (recomandat)”, pentru toate jocurile clasei. */
@@ -1016,7 +1023,10 @@
       setari = { ...setari, grade: g, subjects: subjects.length ? subjects : setari.subjects, teams: { left: { name: st, players: [st] }, right: { name: dr, players: [dr] } } };
     }
     // formatele noi: online (două telefoane cu aceleași întrebări) rămân doar cele clasice
-    const cuFormate = () => joc.formate !== false && !RETEA && formateAmestecate();
+    // online (fiecare pe telefonul lui): formatele noi doar dacă le au încărcate amândouă telefoanele (vezi
+    // asteaptaCelalalt); atunci se aleg cu un șir de numere comun, deci la fel pe ambele telefoane
+    let formateOnline = false;
+    const cuFormate = () => joc.formate !== false && (RETEA ? formateOnline : formateAmestecate());
     if (cuFormate()) incarcaFormate();
     const salveaza = () => !ACASA && localStorage.setItem(KEY, JSON.stringify(joc.materii ? { ...setari, subjects: normalizeaza(citeste()).subjects } : setari));
     const ordine = { left: 0, right: 0 };
@@ -1151,7 +1161,7 @@
     // ---- formatele întrebărilor: doar clasice („alege din 3”) sau amestecate cu cele noi (implicit) ----
     function alegereFormate() {
       if (joc.formate === false || ACASA) return null;
-      const OPT = [['clasice', 'Doar clasice'], ['amestecate', 'Amestecate (recomandat)']];
+      const OPT = [['amestecate', 'Amestecate (recomandat)'], ['clasice', 'Doar clasice']]; // aceeași ordine ca pe pagina jocului (A-14)
       const ales = () => (formateAmestecate() ? 'amestecate' : 'clasice');
       const butoane = OPT.map(([v, txt]) =>
         el('button', {
@@ -1329,6 +1339,50 @@
       const latura = new WeakMap();
       const numar = { left: 0, right: 0, comun: 0 };
       const coada = joc.mod === 'clasa' || ACASA ? { left: [], right: [], comun: [] } : { left: reluariPentru(nume.left, setari.subjects), right: reluariPentru(nume.right, setari.subjects), comun: [] };
+      // 🔁 Amestecul săptămânii (pornit de acolo, „Fără grabă”): exact câte o întrebare din fiecare lecție a amestecului,
+      // într-o ordine amestecată, fără întrebările greșite care revin; după ultima, jocul se încheie (ca la „timpul s-a
+      // terminat”, dar cu mesajul amestecului). La ecranul împărțit, fiecare echipă are lecțiile ei, în altă ordine.
+      const pachet = (() => {
+        if (!faraGraba || !MAT.filtreaza) return null;
+        let lectii = [];
+        try {
+          lectii = MAT.filtreaza(Q.generatoare, setari.grade, setari.subjects).filter((g) => g.lectie);
+        } catch {}
+        if (!lectii.length) return null;
+        return { total: lectii.length, gata: false, ramase: { left: shuffle(lectii), right: shuffle(lectii), comun: shuffle(lectii) } };
+      })();
+      /** Următoarea întrebare de bază: din pachetul amestecului (câte una pe lecție) sau din generatorul obișnuit. */
+      function urmatoareaDeBaza(side) {
+        const k = side || 'comun';
+        if (!pachet) return (side ? generatoare[side] : comun).next();
+        const g = pachet.ramase[k].shift();
+        if (!g) {
+          gataAmestec();
+          return (side ? generatoare[side] : comun).next(); // până apare rezultatul (nu se mai pune)
+        }
+        let ex = null;
+        for (let t = 0; t < 6 && !ex; t++) {
+          try {
+            ex = g.generate(MAT.clasaPentru ? MAT.clasaPentru(g, setari.grade) : setari.grade, Math.random);
+          } catch {}
+          if (ex && MAT.ascuns?.(ex) && t < 5) ex = null;
+        }
+        if (!ex) return (side ? generatoare[side] : comun).next();
+        if (!ex.gen) ex.gen = g.id;
+        window.JOCURI_VIZUAL?.(ex);
+        return ex;
+      }
+      function gataAmestec() {
+        if (!pachet || pachet.gata || terminat) return;
+        pachet.gata = true;
+        // după răspunsul de acum (jocul cere întrebarea următoare abia după ce l-a arătat)
+        setTimeout(() => {
+          if (terminat) return;
+          if (ctx.laTimp) ctx.laTimp();
+          else ctx.sfarsit(joc.mod === 'clasa' ? { runde: ctx.rundeJucate || pachet.total } : { winner: 'egal', scores: {} });
+        }, 0);
+      }
+      const mesajAmestec = () => `🔁 Gata amestecul: ${pachet.total === 1 ? 'o întrebare' : `${pachet.total} întrebări`}, câte una din fiecare lecție.`;
       // ---- formatele noi (Ș1): din întrebarea din bancă se face uneori „adevărat sau nu”, perechi, ordonare, coșuri… ----
       const amestec = cuFormate();
       let genMeci = null;
@@ -1341,27 +1395,32 @@
         return genMeci.find((g) => g.id === id) || null;
       };
       // „altă întrebare din aceeași lecție”, pentru perechi și coșuri
-      const altePentru = (ex) => {
+      const altePentru = (ex, r = Math.random) => {
         const BL = window.JOCURI_BANCA_LECTII;
         const nivel = { recapitulare: 'usor', avansat: 'greu' }[MAT.config?.().nivel] || 'normal';
         const g = !(ex.banca && BL?.dinBanca) && ex.gen && generatorul(ex.gen);
-        const fn = ex.banca && BL?.dinBanca ? () => BL.dinBanca(ex.banca, nivel, Math.random, ex.subject, ex.topic) : g ? () => g.generate(MAT.clasaPentru ? MAT.clasaPentru(g, setari.grade) : setari.grade, Math.random) : null;
+        const fn = ex.banca && BL?.dinBanca ? () => BL.dinBanca(ex.banca, nivel, r, ex.subject, ex.topic) : g ? () => g.generate(MAT.clasaPentru ? MAT.clasaPentru(g, setari.grade) : setari.grade, r) : null;
         // 🕯️ fără sărbătorile religioase, dacă școala le-a oprit (MAT.ascuns)
         return fn && MAT.ascuns ? () => { for (let t = 0; t < 8; t++) { const x = fn(); if (!MAT.ascuns(x)) return x; } return fn(); } : fn;
       };
-      let ultimFormat = null;
-      /** Uneori (sau mereu, cu o.mereu) o întrebare în format nou; o = {permise, acceptate, mereu}. */
-      function formeaza(ex, o = {}) {
+      // ultimul format ales (ca să nu vină același de două ori la rând); online, pe fiecare jucător, cu numere comune
+      // ambelor telefoane (fiecare telefon cere întrebările celor doi în altă ordine)
+      const ultimFormat = { left: null, right: null, comun: null };
+      const rngF = { left: rng(0x7171), right: rng(0x7272), comun: rng(0x7373) };
+      /** Uneori (sau mereu, cu o.mereu) o întrebare în format nou; o = {permise, acceptate, mereu}; k = al cui e rândul. */
+      function formeaza(ex, o = {}, k = 'comun') {
         const F = window.JOCURI_FORMATE;
         if (!amestec || !F || !ex || ex.format || ex.revine) return ex;
+        const uk = RETEA && rngF[k] ? k : 'comun';
+        const r = RETEA ? rngF[uk] : Math.random;
         // pentru verificare: jocuri:debug-format = numele unui format → mereu acela, unde se poate
-        const forta = localStorage.getItem('jocuri:debug-format');
-        if (!o.mereu && !forta && Math.random() >= F.PONDERE) return ex;
+        const forta = RETEA ? null : localStorage.getItem('jocuri:debug-format');
+        if (!o.mereu && !forta && r() >= F.PONDERE) return ex;
         let permise = (o.permise || joc.formate || F.TOATE).filter((f) => !Array.isArray(joc.formate) || joc.formate.includes(f));
         if (forta && permise.includes(forta)) permise = [forta];
-        const d = F.deriva(ex, { grade: setari.grade, rng: Math.random, permise, alte: altePentru(ex), ultim: ultimFormat, acceptate: o.acceptate, doarLectie: (MAT.config?.().lectii || []).length > 0 });
+        const d = F.deriva(ex, { grade: setari.grade, rng: r, permise, alte: altePentru(ex, r), ultim: ultimFormat[uk], acceptate: o.acceptate, doarLectie: (MAT.config?.().lectii || []).length > 0 });
         if (!d) return o.mereu ? null : ex;
-        ultimFormat = d.format;
+        ultimFormat[uk] = d.format;
         return d;
       }
       // pregătitoare și clasa I: formatele noi n-au cronometru (indiferent de timpul ales)
@@ -1375,7 +1434,7 @@
         if (ACASA && window.parent !== window && side === (RETEA ? ACASA.parte : 'left') && ex.subject && !ex.prof) window.parent.postMessage({ type: 'jocuri:raspuns', materie: ex.subject, corect: !!corect }, location.origin);
         // o întrebare greșită revine după alte 3 (de cel mult două ori)
         const k = side || 'comun';
-        if (!corect && (ex.revine || 0) < 2 && ex.choices?.length > 1) coada[k].push({ ex: reia(ex, RETEA ? shuffleCu(rngQ[k]) : shuffle), la: numar[k] + 3 });
+        if (!pachet && !corect && (ex.revine || 0) < 2 && ex.choices?.length > 1) coada[k].push({ ex: reia(ex, RETEA ? shuffleCu(rngQ[k]) : shuffle), la: numar[k] + 3 });
       }
       const durata = durataAleasa() * 60; // secunde; 0 = până la capăt
       const ceasJoc = durata && !joc.cuCeas ? el('span', { class: 'ceas-joc' }) : null;
@@ -1447,17 +1506,18 @@
           const k = side || 'comun';
           numar[k]++;
           const i = coada[k].findIndex((r) => r.la <= numar[k]);
-          let ex = i >= 0 ? coada[k].splice(i, 1)[0].ex : (side ? generatoare[side] : comun).next();
-          if (i < 0 && !o.clasic) ex = formeaza(ex, o);
+          let ex = i >= 0 ? coada[k].splice(i, 1)[0].ex : urmatoareaDeBaza(side);
+          if (i < 0 && !o.clasic) ex = formeaza(ex, o, k);
           if (side) latura.set(ex, side);
           return ex;
         },
         /** Jocurile cu întrebări proprii (Atelierul logicii, Țări și orașe): uneori le joacă într-un format nou. */
-        formeaza: (ex, o) => formeaza(ex, o),
+        // (online rămân clasice: nu știm al cui e rândul, deci n-am putea alege la fel pe ambele telefoane)
+        formeaza: (ex, o) => (RETEA ? ex : formeaza(ex, o)),
         /** O întrebare sigur într-un format nou (sau null, dacă formatele sunt oprite). */
         intrebareFormat(side, o = {}) {
           for (let t = 0; t < 6; t++) {
-            const ex = formeaza((side ? generatoare[side] : comun).next(), { ...o, mereu: true });
+            const ex = formeaza(urmatoareaDeBaza(side), { ...o, mereu: true }, side || 'comun');
             if (ex) {
               if (side) latura.set(ex, side);
               return ex;
@@ -1525,9 +1585,13 @@
         ceas: (sec) => (sec > 0 || durata ? `⏱ ${Math.floor(Math.max(0, sec) / 60)}:${String(Math.max(0, sec) % 60).padStart(2, '0')}` : '🔁 Până la capăt'),
         /** Jocul își pune aici ce se întâmplă când expiră timpul (cine câștigă, cu ce scor). */
         laTimp: null,
+        /** 🔁 Amestecul săptămânii: { total } = câte întrebări are (câte una pe lecție), ca jocul să-și potrivească lungimea; altfel null. */
+        amestec: pachet ? { total: pachet.total } : null,
         sfarsit(r) {
           if (terminat) return;
           terminat = true;
+          // amestecul s-a terminat: în locul lui „⏰ S-a terminat timpul!”, mesajul amestecului
+          if (pachet?.gata) r = { ...r, mesaj: [mesajAmestec(), String(r.mesaj || '').replace(/^⏰ (S-a terminat timpul!|Timpul a expirat\.)\s*/, '')].filter(Boolean).join(' ') };
           ACASA ? rezultatAcasa(nume, r, jurnal) : joc.mod === 'clasa' ? rezultatClasa(r, jurnal.clasa) : rezultat(nume, r, jurnal);
         },
       };
@@ -1613,18 +1677,22 @@
     const reguliAcasa = () => joc.reguliAcasa?.[ACASA.mod] || joc.reguli;
     let runda = 0;
     /** Online: amândoi trebuie să fie în joc; runda pornește când a intrat și celălalt. */
-    function asteaptaCelalalt(cutie, nr) {
+    async function asteaptaCelalalt(cutie, nr) {
       runda = nr;
       RETEA.rundaNoua(nr);
+      // formatele noi: fiecare telefon spune dacă le are încărcate; se joacă cu ele doar dacă le au amândouă
+      // (un telefon cu versiunea veche nu trimite nimic, deci rămân clasice)
+      const am = joc.formate !== false && !!(await incarcaFormate().catch(() => null)) && !!window.JOCURI_PROPOZITII_CARTI;
       let pornit = false;
-      RETEA.asculta('sunt', () => {
+      RETEA.asculta('sunt', (d) => {
         if (pornit) return;
         pornit = true;
+        formateOnline = am && d?.f === true;
         cutie?.replaceChildren(`✅ A intrat și ${ACASA.cu}! Începem…`);
         sunet.pop?.();
         setTimeout(ecranMeci, 900);
       });
-      RETEA.trimite('sunt', {});
+      RETEA.trimite('sunt', { f: am });
     }
     function ecranAcasa() {
       const [ic, ce] = MODURI_ACASA[ACASA.mod];

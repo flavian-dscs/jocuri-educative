@@ -2,7 +2,7 @@
 import { api } from '../api.js';
 import { h, card, tile, table, pageHead, fmtNum } from '../ui.js';
 
-const PUBLIC = { scoala: '🏫 școală', familie: '👪 părinte', vizitator: '👋 vizitator' };
+const PUBLIC = { scoala: '🏫 școală', familie: '👪 părinte', vizitator: '👋 vizitator', gradinita: '🧸 grădiniță', after_school: '🎒 after-school' };
 
 export async function asistentIntrebariPagina() {
   const d = await api.get('/platform/asistent');

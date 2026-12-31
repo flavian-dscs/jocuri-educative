@@ -56,7 +56,7 @@ function start(s, nivelId) {
   const n = nivel(nivelId);
   if (!n) throw new HttpError(404, 'Traseul nu există.');
   const premium = F.premiumCopil(s.id);
-  if (!permis(n, premium)) throw new HttpError(403, 'Traseul Greu este în Premium. ⭐');
+  if (!permis(n, premium)) throw new HttpError(403, 'Traseul Greu e încuiat deocamdată. 🔒');
   if (F.ramas(s.id, premium) === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
   const sapt = saptamana();
   // o singură tură deschisă: cea veche se închide

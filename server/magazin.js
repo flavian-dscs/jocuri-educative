@@ -175,7 +175,7 @@ function cumpara(s, tip, id) {
   } else if (tip === 'tema') {
     const t = TEME.find((x) => x.id === id);
     if (!t) throw new HttpError(404, 'Magazinul nu există.');
-    if (t.premium && !F.premiumCopil(s.id)) throw new HttpError(403, `${t.nume} este în Premium. ⭐`);
+    if (t.premium && !F.premiumCopil(s.id)) throw new HttpError(403, `${t.nume} e încuiat deocamdată. 🔒`);
     cost = t.cost;
     cheie = `tema:${id}`;
   } else throw new HttpError(400, 'Ce vrei să cumperi?');

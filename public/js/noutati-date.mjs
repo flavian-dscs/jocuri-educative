@@ -5,6 +5,60 @@
 // Textele cu **îngroșat** se scriu îngroșat.
 
 export const NOI = {
+  149: {
+    data: '01.01.2027',
+    scoala: [
+      '🤔 **Ghicitori pe tablă** (la „Pe tablă”): o ghicitoare mare, elevii răspund cu voce tare, apoi „👀 Arată răspunsul” cu desenul. 444 de ghicitori, de la 3 ani la clasa a IV-a.',
+      '🏕️ **Cercetaș pe tablă**: sfaturi cu desene, clipuri scurte și un mic test cu clasa despre cum stăm în siguranță în natură.',
+      '❔ **„Cum fac?” arată doar ce vă privește**: articolele rolului dumneavoastră și ale clasei deschise. Profesorul care deschide biroul de mână vede doar paginile lui.',
+      '👆 **Butoane mai mari pe telefon și tabletă** (cel puțin 44 px); opririle Expediției se ating ușor, iar ziua se socotește după ora României.',
+      '🧭 **Harta greșelilor are și „🗓️ Pachete de sezon”**; „Adevărat sau nu?” nu mai propune o purtare urâtă; în vacanță, vinerea nu mai cere amestecul.',
+      '🔁 **Amestecul săptămânii are exact câte o întrebare din fiecare lecție**; la „Ordonează propoziția” apar și propoziții din cărțile de citit.',
+      '📖 **Povești adevărate**: la „Biblia și credințele lumii”, scenele arată doar locuri, obiecte și animale; pe telefon desenul stă deasupra textului.',
+      '🌐 **Aplicația în maghiară** (Contul meu → Limba): clasa, evaluările, rapoartele, biroul. Documentele oficiale rămân în română.',
+    ],
+    gradinita: [
+      '📘 **Ajutorul din portal**: „❔ Cum fac?” are căutare, „🆕 Ce e nou” și pe Kooli; se vede versiunea, iar paginile deja văzute merg și fără internet.',
+      '🎤 **Trusa de pornire**: prezentarea de 5 minute pentru consiliul profesoral și 📌 afișul cu QR pentru avizier.',
+      '🎓 **Grupa mare are poveștile ei**: una de 5 ani și una de 6 ani pe săptămână (luni și marți în Jocul grupei), cu „Ce ai fi făcut tu?”.',
+      '🎲 **Jocul grupei încape pe telefon**; memoria are „🌑 Imagine + umbră” și „🐣 Mamă + pui”, iar grupa mare are „🧩 Ordonează cu 5”.',
+      '🖨️ **Harta anului pe A3**: afișul cu cele 36 de săptămâni, în culorile temelor, pentru peretele grupei.',
+      '⏰ **„Nu au ajuns încă”**: copiii nenotați la 15 minute după ora lor obișnuită apar pe prima pagină, doar pentru personal.',
+      '✉️ **Familiile fără aplicație primesc notificările pe email**: un singur rezumat seara, cu dezabonare dintr-un clic.',
+      '🌐 **Portalul în maghiară** (óvoda, óvónő, kiscsoport…).',
+    ],
+    afterSchool: [
+      '☀️ **Tabăra și programul de vacanță**: săptămâni cu temă, locuri și preț, activitățile zilei din idei, program de tipărit; familiile înscriu copilul de pe pagina lor, cu listă de așteptare.',
+      '🔑 **Codul temei și „✉️ Invită învățătoarea”**: animatorul găsește tema după codul de pe biletul copilului.',
+      '▦ **QR pentru codul de predare** pe pagina familiei; „📷 Scanează” la plecare (Chrome pe Android).',
+      '📘 **Ajutorul din portal** cu căutare, „Ce e nou” și Kooli; trusa de pornire și la after-school.',
+      '⏰ **„Nu au ajuns încă”** și ✉️ **notificările pe email** pentru familiile fără aplicație.',
+      '🌐 **Portalul în maghiară**. Demo-ul nu mai arată sosiri „din viitor” și are zilele libere.',
+    ],
+    familie: [
+      '🎓 **Școala jocurilor are 7 jocuri noi**: 🧩 Integrame pe clase și materii (50 de niveluri fiecare), ⚪ Moara, 🌰 Mancala, ✏️ Pătrățelele, 🔴 Damele, ⚫ Cinci la rând și 🃏 Perechi, cu lecții, Kooli pe 3 niveluri și joc în doi pe același telefon.',
+      '🤔 **Ghicitori**: 444, de la 3 ani la clasa a IV-a; alegi răspunsul sau îl scrii pe tastatura mare, cu 💡 indiciu. La cei mici, în 🎪 Joacă, copilul atinge desenul.',
+      '🏕️ **Cercetaș**: cum stai în siguranță în natură, pe vârste, cu desene, clipuri, un mic test, insigne și „Cercetașul de weekend” de făcut cu familia.',
+      '📖 **Citesc cu voce tare** (pilot, 6–10 ani): copilul citește o carte, iar cuvintele citite se fac verzi. Îl pornește părintele; nu se înregistrează nimic, la noi ajung doar numerele.',
+      '🎒 **Gata pentru clasa pregătitoare** (5–6 ani): 8 săptămâni cu câte o activitate scurtă pe zi, fișe de trasat și lista „Ce știe deja”. Plus 72 de povești noi pentru 5 și 6 ani.',
+      '🧊 **Construiesc în 3D** la cei mici, iar după ce copilul face o casă, 🐾 un animal din album se mută în ea.',
+      '🎯 **Nivelul potrivit merge peste tot**: Întrebări cu Kooli, Bătălia Culorilor, Grădina, timpul câștigat, Marea provocare și casele din Oraș. Online cu un prieten apar și formatele noi de întrebări.',
+      '🪟 **Ferestre ale aplicației, cu butoane mari**, în locul celor ale browserului, în zona părintelui și la jocuri.',
+      '✉️ **Notificările de la grădiniță și after-school pot veni pe email**; ora obișnuită de sosire; înscrierea la tabără de pe pagina copilului; QR pentru codul de predare.',
+      '🌐 **Aplicația în maghiară** (zona părintelui și jocurile, inclusiv cele noi). Lecțiile, poveștile, ghicitorile, fișele Cercetașului și vocea lui Kooli rămân deocamdată în română.',
+    ],
+    deTestat: [
+      'Acasă, 🎓 Școala jocurilor: deschideți Integrame, Moara și Damele; lecția „Cum se joacă?”, apoi o partidă cu Kooli la 🧸 și la 🧠, apoi „Joc cu familia”.',
+      'Acasă, 🤔 Ghicitori la clasa a II-a: scrieți „dunarea” fără diacritice (e primit); la /mici, în 🎪 Joacă, butonul 🤔 și desenele.',
+      'Acasă și pe tablă, 🏕️ Cercetaș: un subiect cu cartonașe, clipul și testul; insigna apare la final.',
+      'Pe Android/Chrome: ⚙️ Setări → „📖 Citesc cu voce tare”, apoi citiți o pagină cu voce tare; cuvintele se fac verzi.',
+      'La un copil de 5 ani: Setări → 🎒 Gata pentru clasa pregătitoare; bifați o activitate cu ⭐ pe ecranul copilului.',
+      'After-school demo: „☀️ Tabăra și vacanța” → „✨ Completează din idei”, apoi înscrierea de pe pagina unei familii.',
+      'Grădinița demo: 🕗 la un copil cu ora de acum 20 de minute → cardul „⏰ Nu au ajuns încă”; „🖨️ Harta pe A3”.',
+      'Contul meu → Magyar: Biroul, Evaluarea Națională, portalul after-school (Tábor és vakáció), un joc de masă nou; un învățător vorbitor de maghiară să citească formulările.',
+      'Pe telefon, la școală: Expediția clasei (atingeți puțin pe lângă o oprire) și „❔ Cum fac?” ca profesor.',
+    ],
+  },
   148: {
     data: '31.12.2026',
     scoala: [

@@ -20,8 +20,16 @@
 .demo-actiune.demo-iesi { background: #1e2a4a; border-color: #1e2a4a; color: #fff; }
 /* în timpul unui joc la tablă, bara stă în colțul din stânga, ca să nu acopere „▶ Începe jocul” și butoanele de jos */
 body:has(.play-stage) .demo-bara { left: 12px; transform: none; }
-body:has(.play-stage) .demo-buton span { display: none; }
+body:has(.play-stage) .demo-buton .demo-nume { display: none; }
 body:has(.play-stage) .demo-panou { left: 0; transform: none; }
+/* aplicația familiei pe telefon (E-05): doar 🎬, mic, lipit de marginea din dreapta, puțin deasupra mijlocului;
+   panoul se deschide peste tot ecranul, ca să încapă */
+@media (max-width: 760px) {
+  .demo-bara.demo-margine { left: auto; right: 0; bottom: auto; top: 34%; transform: none; }
+  .demo-margine .demo-buton { padding: 8px 9px 8px 11px; border-radius: 999px 0 0 999px; opacity: 0.8; }
+  .demo-margine .demo-buton .demo-nume { display: none; }
+  .demo-margine .demo-panou { position: fixed; left: 8px; right: 8px; top: 8px; bottom: auto; transform: none; width: auto; max-height: calc(100vh - 16px); }
+}
 @media print { .demo-bara { display: none; } }
 /* în demo, barele de jos ale aplicației (ex. „↩ Anulează” la Steluțe) urcă deasupra butonului demo */
 body:has(.demo-bara) .stele-anulare { bottom: 72px; }

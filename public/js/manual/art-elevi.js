@@ -496,6 +496,7 @@ export default [
     id: 'elevi-test-calificative',
     titlu: 'Cum confirm calificativele după un test de unitate?',
     roluri: ['profesor', 'director'],
+    clase: [1, 2, 3, 4], // „❔ Cum fac?” îl arată doar la aceste clase
     pagini: ['/clasa/:id/teste'],
     cuvinte: 'calificative test confirma propus fb b s i foarte bine bine suficient insuficient',
     pasi: [
@@ -516,6 +517,7 @@ export default [
     id: 'elevi-en-antrenament',
     titlu: 'Cum pregătesc clasa pentru Evaluarea Națională?',
     roluri: ['profesor', 'director'],
+    clase: [2, 4], // „❔ Cum fac?” îl arată doar la aceste clase
     pagini: ['/clasa/:id/evaluare-nationala'],
     cuvinte: 'evaluarea nationala en ii en iv clasa a doua clasa a patra test de antrenament simulare brosura barem scris citit matematica explorarea mediului stiinte',
     pasi: [
@@ -535,6 +537,7 @@ export default [
     id: 'elevi-en-punctaje',
     titlu: 'Cum trec punctajele unui test de antrenament pentru Evaluarea Națională?',
     roluri: ['profesor', 'director'],
+    clase: [2, 4], // „❔ Cum fac?” îl arată doar la aceste clase
     pagini: ['/clasa/:id/evaluare-nationala'],
     cuvinte: 'punctaje itemi barem trec rezultatele evaluarea nationala absent fara raspuns salvare',
     pasi: [
@@ -553,6 +556,7 @@ export default [
     id: 'elevi-en-raport',
     titlu: 'Ce arată raportul pe itemi de la testele pentru Evaluarea Națională?',
     roluri: ['profesor', 'director'],
+    clase: [2, 4], // „❔ Cum fac?” îl arată doar la aceste clase
     pagini: ['/clasa/:id/evaluare-nationala'],
     cuvinte: 'raport pe itemi arii lectii de reluat fisa elevului parinti evaluarea nationala niveluri formata in curs de exersat',
     pasi: [
@@ -572,6 +576,7 @@ export default [
     id: 'elevi-en-dupa',
     titlu: 'Cum trec punctajele de la Evaluarea Națională propriu-zisă?',
     roluri: ['profesor', 'director'],
+    clase: [2, 4], // „❔ Cum fac?” îl arată doar la aceste clase
     pagini: ['/clasa/:id/evaluare-nationala'],
     cuvinte: 'evaluarea nationala reala dupa proba caietul cadrului didactic structura itemi punctaj maxim fise de evaluare tabelul punctajelor aplicatia nationala',
     pasi: [
@@ -597,6 +602,7 @@ export default [
     id: 'elevi-en-pii',
     titlu: 'Cum fac planurile elevilor după Evaluarea Națională (PII)?',
     roluri: ['profesor', 'director'],
+    clase: [2, 4], // „❔ Cum fac?” îl arată doar la aceste clase
     pagini: ['/clasa/:id/evaluare-nationala'],
     cuvinte: 'pii plan individualizat de invatare ciorna remediere consolidare aprofundare evaluarea nationala masuri observatii familie revizuire final',
     pasi: [
@@ -620,6 +626,7 @@ export default [
     id: 'elevi-en-parinti',
     titlu: 'Cum informez părinții și fac procesul-verbal după Evaluarea Națională?',
     roluri: ['profesor', 'director'],
+    clase: [2, 4], // „❔ Cum fac?” îl arată doar la aceste clase
     pagini: ['/clasa/:id/evaluare-nationala'],
     cuvinte: 'proces verbal parinti informare luare la cunostinta semnatura evaluarea nationala pii sedinta',
     pasi: [
@@ -700,6 +707,7 @@ export default [
     id: 'elevi-calificative-perioada',
     titlu: 'Cum pun calificativele pe un modul sau pe tot anul?',
     roluri: ['profesor', 'director'],
+    clase: [1, 2, 3, 4], // „❔ Cum fac?” îl arată doar la aceste clase
     pagini: ['/clasa/:id/calificative'],
     cuvinte: 'calificative modul an scolar propuneri accepta salveaza excel csv tiparire catalog',
     pasi: [
@@ -736,6 +744,7 @@ export default [
       'Harta se umple singură din jocuri, teme, bilete de ieșire și teste.',
       'O căsuță se colorează doar după cel puțin 3 răspunsuri ale copilului.',
       'Pot apărea și unități din clasa anterioară, marcate „recapitulare din clasa …”.',
+      'La Tradiții românești apare și unitatea **🗓️ Pachete de sezon** (fiecare pachet e o lecție), după celelalte unități ale materiei, ca la 📋 Teste de unitate.',
     ],
   },
   {

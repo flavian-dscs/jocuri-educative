@@ -284,6 +284,21 @@ test('expediția: pașii din date (plafon pe zi), pașii de mână, rolurile, pa
     const z17 = E.zile(tc, '2026-09-01', '2026-11-30').find((x) => x.zi === '2026-11-17');
     assert.equal(z17.surse.length, 4);
     assert.equal(z17.auto, 3, 'cel mult 3 pași pe zi din aplicație');
+    // ziua României, nu cea UTC: o lecție predată pe 19.11 la 0:30 ora României e scrisă „2026-11-18 22:30:00” (UTC);
+    // vara (UTC+3) la fel: 2 iunie 0:30 → „2026-06-01 21:30:00”
+    assert.equal(E.ziRoDin('2026-11-18 22:30:00'), '2026-11-19');
+    assert.equal(E.ziRoDin('2026-11-18 21:59:59'), '2026-11-18');
+    assert.equal(E.ziRoDin('2026-06-01 21:30:00'), '2026-06-02');
+    assert.equal(E.ziRoDin('2026-06-01 20:00'), '2026-06-01');
+    assert.equal(E.ziRoDin('2026-11-18T23:10:00.000Z'), '2026-11-19');
+    run("INSERT INTO class_lectii_predate (class_id, lectie, user_id, created_at) VALUES (?, 'cl2-inmultire', ?, '2026-11-18 22:30:00')", cls, inv);
+    const z19 = E.zile(tc, '2026-09-01', '2026-11-30');
+    assert.deepEqual(z19.find((x) => x.zi === '2026-11-19')?.surse, ['lectie'], 'lecția de la 0:30 ora României intră pe 19.11');
+    assert.ok(!z19.find((x) => x.zi === '2026-11-18'), 'nu pe 18.11 (ziua UTC)');
+    // la începutul intervalului: 1 septembrie la 0:30 (UTC: 31 august 21:30) intră în an
+    run("INSERT INTO class_lectii_predate (class_id, lectie, user_id, created_at) VALUES (?, 'cl2-impartire', ?, '2026-08-31 21:30:00')", cls, inv);
+    assert.ok(E.zile(tc, '2026-09-01', '2026-11-30').some((x) => x.zi === '2026-09-01'));
+    run("DELETE FROM class_lectii_predate WHERE lectie IN ('cl2-inmultire', 'cl2-impartire')");
 
     const INV = await intra('inv@exp.ro');
     const PROF = await intra('prof@exp.ro');

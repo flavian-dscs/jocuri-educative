@@ -48,25 +48,35 @@ prof.get('/invitatii', requireUser, (req, res) => {
   });
 });
 
-prof.post('/invitatii', requireUser, async (req, res) => {
-  const email = emailValid(req.body?.email, 'Emailul colegului');
-  const nume = str(req.body?.nume, 'Numele colegului', { required: false, max: 100 }) || null;
-  if (one('SELECT id FROM users WHERE email = ?', email)) throw new HttpError(409, 'Colegul are deja cont pe platformă. Îl poate adăuga directorul școlii lui.');
+/**
+ * Invitația (un link, o singură dată, 30 de zile). „centru”: 🎒 after-school-ul care invită învățătoarea unui copil
+ * (Invită învățătoarea, P1-5): același link și aceeași perioadă gratuită pentru școală, alt text în email.
+ * Întoarce { link, trimis } (linkul doar când emailurile nu sunt pornite).
+ */
+async function invita(req, { email: emailBrut, nume: numeBrut, centru = null }) {
+  const email = emailValid(emailBrut, centru ? 'Emailul învățătoarei' : 'Emailul colegului');
+  const nume = str(numeBrut, centru ? 'Numele învățătoarei' : 'Numele colegului', { required: false, max: 100 }) || null;
+  if (one('SELECT id FROM users WHERE email = ?', email)) throw new HttpError(409, centru ? 'Învățătoarea are deja cont pe platformă: școala ei folosește sKOOLplay. Familia poate lega copilul din pagina ei de after-school.' : 'Colegul are deja cont pe platformă. Îl poate adăuga directorul școlii lui.');
   const recente = one("SELECT COUNT(*) AS n FROM invitatii WHERE de_la = ? AND creata_la >= datetime('now', '-30 days')", req.user.id).n;
   if (recente >= MAX_PE_LUNA) throw new HttpError(429, `Puteți trimite cel mult ${MAX_PE_LUNA} invitații în 30 de zile.`);
   if (one("SELECT token FROM invitatii WHERE de_la = ? AND email = ? AND folosita_la IS NULL AND expira_la >= ?", req.user.id, email, azi())) {
-    throw new HttpError(409, 'I-ați trimis deja o invitație acestui coleg. O găsiți mai jos, în lista invitațiilor.');
+    throw new HttpError(409, centru ? 'I-ați trimis deja o invitație acestei învățătoare (linkul e valabil 30 de zile).' : 'I-ați trimis deja o invitație acestui coleg. O găsiți mai jos, în lista invitațiilor.');
   }
-  const org = one('SELECT o.id, o.name FROM org_members m JOIN organizations o ON o.id = m.org_id WHERE m.user_id = ? AND m.active = 1 ORDER BY m.org_id LIMIT 1', req.user.id);
+  const org = centru || one('SELECT o.id, o.name FROM org_members m JOIN organizations o ON o.id = m.org_id WHERE m.user_id = ? AND m.active = 1 ORDER BY m.org_id LIMIT 1', req.user.id);
   const token = crypto.randomBytes(18).toString('base64url');
   run('INSERT INTO invitatii (token, de_la, org_de_la, email, nume, expira_la) VALUES (?, ?, ?, ?, ?, ?)', token, req.user.id, org?.id ?? null, email, nume, plusZile(ZILE_VALABILA));
-  log(req.user.id, org?.id ?? null, 'coleg invitat', { email });
+  log(req.user.id, org?.id ?? null, centru ? 'învățătoare invitată de after-school' : 'coleg invitat', { email });
   const link = `${adresa(req)}/invitatie/${token}`;
   let trimis = false;
   if (E.configurat()) {
     const salut = nume ? `Bună, ${E.esc(nume.split(' ')[0])}!` : 'Bună!';
     try {
-      await E.trimite({
+      await E.trimite(centru ? {
+        to: email,
+        subject: `After-school-ul ${centru.name} vă invită pe platforma sKOOLplay`,
+        html: E.sablon('Vă invită after-school-ul elevilor dumneavoastră', `<p>${salut}</p><p><b>${E.esc(req.user.name)}</b>, de la after-school-ul <b>${E.esc(centru.name)}</b>, unde vin după ore și elevi de-ai dumneavoastră, vă propune <b>sKOOLplay</b>: jocuri pe tabla interactivă pentru ultimele 5–10 minute ale orei și teme pe platformă, cu lecțiile din programa claselor 0–IV.</p><p>Temele date pe platformă pot apărea, doar cu acordul părinților, în jurnalul temelor de la after-school (titlul, lecțiile și termenul; nimic altceva despre elevi). Școala dumneavoastră primește gratuit <b>${ZILE_INCERCARE} de zile</b>. Linkul e valabil ${ZILE_VALABILA} de zile.</p>`, link, 'Încep perioada gratuită'),
+        text: `After-school-ul ${centru.name} vă invită pe platforma sKOOLplay (${ZILE_INCERCARE} de zile gratuite pentru școala dumneavoastră): ${link}`,
+      } : {
         to: email,
         subject: `${req.user.name} vă invită pe platforma sKOOLplay`,
         html: E.sablon('Vă invită un coleg', `<p>${salut}</p><p><b>${E.esc(req.user.name)}</b>${org ? ` (${E.esc(org.name)})` : ''} folosește la clasă <b>sKOOLplay</b>: jocuri pe tabla interactivă pentru ultimele 5–10 minute ale orei, cu lecțiile din programa claselor 0–IV.</p><p>Vă invită să le încercați și dumneavoastră: școala dumneavoastră primește gratuit <b>${ZILE_INCERCARE} de zile</b>, pentru dumneavoastră și pentru colegii pe care îi chemați (până la 6 învățători), fiecare cu clasa lui. Linkul e valabil ${ZILE_VALABILA} de zile.</p>`, link, 'Încep perioada gratuită'),
@@ -79,11 +89,13 @@ prof.post('/invitatii', requireUser, async (req, res) => {
       throw new HttpError(502, 'Nu am putut trimite emailul cu invitația. Verificați adresa și încercați din nou peste câteva minute.');
     }
     // linkul nu se întoarce profesorului: altfel și-ar putea face singur cont cu emailul altcuiva
-    return res.status(201).json({ link: null, trimis });
+    return { link: null, trimis };
   }
   // emailurile nu sunt pornite (de ex. local): linkul se trimite de mână, pe WhatsApp / SMS
-  res.status(201).json({ link, trimis });
-});
+  return { link, trimis };
+}
+
+prof.post('/invitatii', requireUser, async (req, res) => res.status(201).json(await invita(req, { email: req.body?.email, nume: req.body?.nume })));
 
 // ---------- colegul invitat (fără cont) ----------
 const pub = express.Router();
@@ -133,4 +145,4 @@ pub.post('/invitatie/:token', (req, res) => {
   res.status(201).json({ ok: true });
 });
 
-module.exports = { pub, prof, ZILE_INCERCARE };
+module.exports = { pub, prof, invita, ZILE_INCERCARE };

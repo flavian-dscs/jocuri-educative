@@ -252,7 +252,10 @@ test('jocul pornit din amestec începe „Fără grabă” (o singură dată), f
 test('vinerea, „Ce facem azi” propune pasul amestecului; pe tablă deschide amestecul', async () => {
   const azi = sursa('public/js/views/azi.js');
   assert.match(azi, /const eVineri = \(zi\) => new Date\(`\$\{zi\}T12:00:00`\)\.getDay\(\) === 5;/);
-  assert.match(azi, /eVineri\(zi\) && !pasi\.some\(\(p\) => eAmestec\(p, c\.id\)\)/, 'doar vinerea și doar dacă nu e deja în plan');
+  assert.match(azi, /eVineri\(zi\) && !ziLibera && !pasi\.some\(\(p\) => eAmestec\(p, c\.id\)\)/, 'doar vinerea, nu în vacanță și doar dacă nu e deja în plan');
+  // A-15 (testarea v139): în vacanță și în zilele libere, nici propunerea din plan, nici îndemnul de pe pagina clasei
+  assert.match(azi, /const ziLibera = \['vacanta', 'libera'\]\.includes\(cal\?\.azi\?\.tip\);/);
+  assert.match(sursa('public/js/views/amestec.js'), /if \(!\['vacanta', 'libera'\]\.includes\(cal\?\.azi\?\.tip\)\) return;/);
   assert.match(azi, /onclick: \(\) => adauga\(pasAmestec\(c\.id\)\) \}, '➕ Adaugă amestecul săptămânii'/, 'se adaugă cu o apăsare, nu singur');
   assert.match(azi, /eAmestec\(p, c\.id\) \? amestecFereastra\(c, games\) : go\(p\.link\)/, '„▶ Deschide” deschide fereastra amestecului');
   assert.match(azi, /pasAmestec = \(classId\) => \(\{ icon: '🔁', text: 'Amestecul săptămânii', minute: 15, link: linkAmestec\(classId\) \}\)/);

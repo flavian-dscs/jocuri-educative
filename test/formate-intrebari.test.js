@@ -160,6 +160,38 @@ test('✅ adevărat sau nu: locul gol se completează cu răspunsul propus', () 
   assert.ok(ro.vorbire.includes('Ei ___ dus la munte.'), 'vocea citește doar textul exact din bancă');
 });
 
+test('✅ adevărat sau nu (A-07): o purtare urâtă nu se arată niciodată ca răspunsul propus', () => {
+  const q = (prompt, corect, gresite) => ({ subject: 'dezvoltare', topic: 't', prompt, choices: [corect, ...gresite], correctIndex: 0 });
+  // întrebările de purtare nu devin „Adevărat sau nu?” când au variante urâte
+  assert.equal(F.adevarat(q('Un coleg ți-a luat creionul. Te superi. Ce faci?', 'îi spun ce simt', ['îl lovesc', 'îi rup caietul'])), null);
+  assert.equal(F.adevarat(q('Ce faci când simți furie?', 'respir adânc', ['lovesc', 'arunc lucruri'])), null);
+  assert.equal(F.adevarat(q('Te superi pe un coleg. Îl lovești?', 'nu', ['da'])), null);
+  // altfel, variantele urâte se sar; rămâne cea bună sau una greșită fără violență
+  for (let s = 1; s < 30; s++) {
+    const a = F.adevarat(q('Curajos e cel care...', 'înfruntă frica', ['lovește', 'stă departe de toți']), { rng: rng(s) });
+    assert.ok(a && ['înfruntă frica', 'stă departe de toți'].includes(a.adevarat.propus), a && a.adevarat.propus);
+  }
+  // în toată banca: nicio propunere nu e o purtare urâtă
+  const URAT = /(^|[^\p{L}])(lov(esc|ești|ește|im|iți|it)|împing|mușc|scuip|înjur|jign|arunc|rup\b)/iu;
+  let vazute = 0;
+  for (const id of Object.keys(INDEX)) {
+    const b = ctx.JOCURI_BANCA_LECTII_DISC(id);
+    if (!b) continue;
+    for (const niv of ['usor', 'mediu', 'greu'])
+      for (const r of b[niv] || []) {
+        if (!Array.isArray(r) || typeof r[0] !== 'string') continue;
+        const ex = { subject: b.materie, topic: b.titlu, prompt: r[0], choices: [r[1], ...(r[2] || [])], correctIndex: 0 };
+        for (let s = 1; s < 4; s++) {
+          const a = F.adevarat(ex, { rng: rng(s) });
+          if (!a) continue;
+          vazute++;
+          if (a.correctIndex === 1) assert.doesNotMatch(a.adevarat.propus, URAT, `${id}: ${r[0]} → ${a.adevarat.propus}`);
+        }
+      }
+  }
+  assert.ok(vazute > 1000, `am verificat ${vazute}`);
+});
+
 test('🔗 perechi: niciun răspuns nu se potrivește la două întrebări', () => {
   const q = (prompt, corect, gresite) => ({ subject: 'matematica', topic: 't', prompt, choices: [corect, ...gresite], correctIndex: 0 });
   const bune = [q('2 + 2 = ?', '4', ['5', '3']), q('6 + 3 = ?', '9', ['8', '10']), q('10 + 2 = ?', '12', ['11', '13']), q('1 + 0 = ?', '1', ['2', '0'])];
@@ -300,7 +332,7 @@ test('toate cele 19 jocuri ale clasei folosesc cel puțin două formate noi; mod
   const jocuri = fs.readdirSync(GAMES).filter((d) => d !== 'shared' && fs.existsSync(path.join(GAMES, d, 'index.html')));
   assert.equal(jocuri.length, 19);
   const joc = fs.readFileSync(path.join(SHARED, 'joc.js'), 'utf8');
-  assert.match(joc, /new URL\('formate\.js'/, 'joc.js aduce formatele la cerere');
+  assert.match(joc, /adresa\('formate\.js'\)/, 'joc.js aduce formatele la cerere');
   assert.match(joc, /if \(cuFormate\(\)\) incarcaFormate\(\)/);
   assert.match(joc, /'jocuri:formate'/);
   assert.match(joc, /'Doar clasice'/);

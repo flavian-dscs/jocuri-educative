@@ -848,9 +848,9 @@
   },
   "clasa-povesti": {
    "fisier": "clasa-povesti.webm",
-   "hash": "f3a077feb78c5aa1",
-   "durata": 29.1,
-   "marime": 580065,
+   "hash": "c340e4ce93506eaf",
+   "durata": 33.2,
+   "marime": 645883,
    "rol": "profesor",
    "facut": "2026-12-31",
    "voce": "",
@@ -873,14 +873,18 @@
     },
     {
      "t": 16.4,
+     "text": "Fiecare pagină a cărților cu întrebări are un desen ca într-o carte de povești: personajele, locul și momentul zilei, desenate de noi (nu emoticoane). Pe tabla mare, desenul stă în stânga, iar textul în dreapta."
+    },
+    {
+     "t": 20.6,
      "text": "Citiți pagina împreună. **„🔊 Citește”** o citește cu voce tare, cu vocea lui Geo, povestitorul, și evidențiază propoziția citită."
     },
     {
-     "t": 21.4,
+     "t": 25.4,
      "text": "Treceți la pagina următoare cu **„Mai departe ▶”**."
     },
     {
-     "t": 25.8,
+     "t": 29.9,
      "text": "La ultima pagină, apăsați **„❓ Ce am înțeles?”** și răspundeți la întrebări."
     }
    ]

@@ -14,10 +14,35 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
+## 🏕️ Cercetaș: siguranța în natură, pe vârste (Flavian, 31.12.2026: „Hai să facem o secțiune de CERCETAȘ, cum să supraviețuiești în natură, cu sfaturi și clipuri și idei adaptate vârstei, la fel ca la ghicitori. La fel ca la desene, cu imagini sugestive.”)
+- ✅ Gata (nepublicat): `public/js/cercetas/` (nucleul `cercetas.mjs`, datele pe 8 niveluri în `date/`, piesele noi de desen `piese.mjs`, desenele `desene.mjs`, clipurile `clipuri.mjs`, Kooli `texte.mjs`, ecranele `ui.mjs`, `acasa.mjs`, `mici.mjs`, `tabla.mjs`, `parinte.mjs`), `server/cercetas.js`, `test/cercetas.test.js`. 38 de teme, 114 fișe (12–15 pe nivel: 3, 4, 5 ani, CP, I–IV), 139 de întrebări, 16 clipuri desenate (15–40 s), 8 idei „🌲 Cercetașul de weekend”.
+- ✅ Acasă (6–10 ani): la jocuri, „🏕️ Cercetaș” (nivelul clasei și cel de dinainte); la /mici, căsuța 🏕️ (încărcată doar la deschidere, cu întrebări cu desene); în zona părintelui, cardul „🏕️ Cercetașul de weekend” cu „✓ Am făcut-o”; la școală, „🏕️ Cercetaș” pe tablă (`/clasa/:id/cercetas`). Manual: `familie-cercetas`, `clasa-cercetas`.
+- ✅ Insigna temei (abțibild în album) la cel puțin 60% răspunsuri bune, notată pe server; abțibildurile `cercetas-1`, `cercetas-10`, `cercetas-weekend` și unul pe temă.
+- Decizii: desenele sunt cele ale poveștilor ilustrate (aceleași personaje și decoruri), plus piese noi: marcajele turistice (bandă, cruce, triunghi, punct; roșu, albastru, galben, pe fond alb), căpușa, fluierul, bidonul, trusa, indicatorul, binoclul, crema de soare, Carul Mare; „departe:🐻” desenează ursul mic, spre orizont. Clipurile sunt cadre desenate cu camera care se mișcă și textul în bula lui Kooli (nu video, nu Teatrul lui Kooli). Nimic periculos nu face copilul singur: focul, cortul, apa din izvor (fiartă/filtrată) și scoaterea căpușei sunt „treaba adultului”; nu se pomenesc deloc cuțitul, bricheta sau chibriturile (verificat în test). Bănuți: doar școlarii, 3 la prima insignă a temei pe un nivel, cel mult 4 insigne plătite pe zi (plafonul e al Cercetașului, ca la Experimente); cei mici: insignă și abțibild, fără bănuți, plus jurnalul zilei. Fără cronometru, fără clasament.
+- ✅ /mici: pachetul de pornire era la limită; `tineApasat` s-a mutat din `mici/noapte.js` în `mici/tine-apasat.mjs`, iar povestea de noapte se încarcă doar seara (pornirea: ~146 KB din 150).
+- [ ] Vocea lui Kooli: 937 de propoziții (14 fixe + fișe, clipuri, întrebări), colecția `cercetas` din `scripts/voci-texte.mjs`; până la înregistrare, textul e în bulă. De hotărât de Flavian dacă și când se înregistrează (credite).
+- [ ] De verificat de Flavian sau de un cercetaș/salvamontist: sfaturile despre urs, viperă, căpușe, marcaje și Salvamont (scrise după recomandările publice Salvamont și Romsilva).
+
 ## 🧩 Codez cu Kooli: codare prin blocuri (Flavian, 31.12.2026: „să învățăm copiii… codare prin blocuri… mașina să meargă la stânga, la dreapta, roboțelul să ridice mâna… de la grădiniță… până la clasa 4… cel puțin 50 de exerciții pe fiecare clasă”)
 - ✅ Gata (nepublicat): `public/js/codare/` (motor, niveluri, texte, desen, ecran), `server/codare.js`, acasă „🧩 Codez cu Kooli”, la cei mici „🚗 Codăm” (de la 5 ani, doar grădinița), 312 exerciții (52 × 6 clase), lecție la fiecare capitol, Atelier liber, manual `familie-codare`, `test/codare.test.js`.
 - Decizii: începem de la grădiniță (5–6 ani), cu blocuri doar imagini (cercetările ScratchJr: 5–7 ani, folosit de la grădiniță la clasa a II-a); în România nu există programă oficială pentru CP (Bebras e deschis CP–IV; robotica e modul opțional la Educație Digitală, clasa a IV-a). Codarea nu intră în „🎈 Joacă liberă” (e învățare). Bănuți: 1 pe exercițiu nou, cel mult 10 pe zi. Capitolul următor se deschide la 60% din cel de dinainte.
 - ✅ Vocea lui Kooli pentru joc: toate cele 201 propoziții (colecția `codare` din `scripts/voci-texte.mjs`), înregistrate pe 31.12.2026 cu modelul nou și limba fixată pe română, 5.273 de credite (din rezervă) (cerut de Flavian: „Fa asta acum!”). Publicat în v148. Idei pentru mai târziu: abțibilduri pentru capitole, provocarea săptămânii, codare la școală (pe tabla clasei).
+
+## 🤔 Ghicitori (Flavian, 31.12.2026: „Vreau să facem și o secțiune de Ghicitori de la 3 ani până la clasa a 4-a.”)
+- ✅ Gata (nepublicat): 444 de ghicitori în 8 niveluri (3 ani 54, 4 ani 55, 5 ani 55, CP 54, I 55, a II-a 60, a III-a 55, a IV-a 56), fără repetări,
+  23 populare și restul scrise pe temele programei; fiecare cu răspuns, 2–3 forme primite, indiciu și desen (la 3–5 ani și 3–4 desene de ales).
+  `public/js/ghicitori/` (date, reguli, texte, ui, mici, acasa), `server/ghicitori.js`, `test/ghicitori.test.js`.
+- ✅ Cei mici (3–6 ani): 🤔 în 🎪 Joacă, ghicitoarea în bula lui Kooli, desenul de atins, „Mai încearcă!”, răspunsul după a doua, abțibildurile rundei (`familie-mici-ghicitori`).
+- ✅ Acasă 6–10 ani: cardul „🤔 Ghicitori”, nivelul clasei sau oricare, „🔘 Alege” (CP–I) / „⌨️ Scrie” cu Ă Â Î Ș Ț (II–IV), 💡 indiciu și prima literă,
+  răspunsul după 2 încercări, progresul pe nivel, bănuții pe server, 6 abțibilduri în album (`familie-ghicitori`).
+- ✅ Școala: „🤔 Ghicitori” la „Pe tablă”, o ghicitoare mare, indiciu, „👀 Arată răspunsul” cu desenul, ecran mare; fără date despre elevi, fără asistent (`clasa-ghicitori`).
+- Decizii: plafonul de bănuți al ghicitorilor e al lor, 10 pe zi (1 pe ghicitoare dezlegată prima dată, fără să-i fi văzut răspunsul; indiciul nu scade nimic),
+  ca la Codez cu Kooli; răspunsul se primește fără diacritice, fără litere mari, fără „e”/„este”/„un” în față, și cu o literă greșită la cuvintele de 7+ litere.
+  La cei mici, ghicitorile stau în 🎪 Joacă (al optulea buton), nu într-o căsuță nouă: pornirea /mici e la limita ei (150 KB), iar jocul se încarcă abia la deschidere.
+  16 ghicitori abstracte de la clasele a III-a și a IV-a (ex. substantivul, perimetrul) n-au desen: la ele apare doar cuvântul.
+- De făcut (cu credite, după decizia lui Flavian): vocea lui Kooli pentru ghicitori: colecția `ghicitori` din `scripts/voci-texte.mjs`
+  (28 de propoziții fixe; cu `--ghicitori`, 1.401 propoziții cu ghicitorile, indiciile și răspunsurile, ~43.800 de caractere ≈ 22.000 de credite).
+  Până atunci ghicitoarea apare scrisă în bulă (la cei mici o citește părintele).
 
 ## 🎨 Poveștile ilustrate ca o carte (Flavian, 31.12.2026: „vreau să faci ca o carte de povești… fără emoticoane… refaci absolut toate poveștile”; mostra n01 aprobată: „mult mai bine”)
 - Motorul: `public/js/ilustratii/` (README = stilul și contractul pieselor). Piese SVG pe grupe în `piese/`, decoruri în
@@ -82,7 +107,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [ ] Hotărât de Flavian (30.12): „așa facem”: serialul „Kooli și prietenii din Orașul Isteț” cu playerul nostru, 🎭 Teatrul lui
   Kooli (păpuși în straturi, 7 forme ale gurii, doar vorbitorul mișcă gura). În lucru (ramura `teatru`): playerul + cele 2
   episoade, cu subtitrări și buzele după text până vin vocile; ascuns pe live după comutatorul `DESENE`.
-- [ ] 5 reclame regizate pentru Nano Banana (părinți grădiniță, părinți școlari, educatoare și directori de grădiniță,
+- [x] ✅ Scrise pe 30.12 (`docs/reclame/01…05` + `docs/reclame/nano-banana/`), bifate pe 31.12. 5 reclame regizate pentru Nano Banana (părinți grădiniță, părinți școlari, educatoare și directori de grădiniță,
   after-school, școală), după `docs/reclame/00-biblia-regizorului.md`: doar Kooli vorbește în cadru, 16:9 cu zona 9:16, totul
   animat 3D; la final siglele, „Fără reclame, fără străini”, „45 de zile gratuit” doar la școli.
 
@@ -123,20 +148,40 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   blocantele reparate în v140, afară de cele de mai jos. Detaliile, în „Ce e nou”, v140.
 - [ ] Rămase deschise după testare: setările greșite trimise direct se ignoră (hotărâre veche, cu teste); manualul grădiniței
   și al after-school-ului fără căutare, „Ce e nou” și Kooli în portal (J04); paginile `/gradinita` și `/after-school` fără
-  versiune și service worker (J07); „❔ Cum fac?” arată și articolele altor roluri; profesorul vede biroul gol la adresa scrisă
+  versiune și service worker (J07) ✅ (val1b, după v148: căutarea, „🆕 Ce e nou” doar citit din `noutati-date.mjs` și Kooli cu
+  manualul produsului, în `public/js/centru/ajutor.js`; versiunea jos și lucrul fără internet: `fara-internet.js` înregistrează
+  `/sw.js` și încălzește fișierele portalului o dată pe versiune, iar `centru/api.js` ține ultimele răspunsuri în `je-api-v1`.
+  Decizii mele: lista ESENTIALE din `sw.js` rămâne neatinsă (testul de separare nu lasă fișiere de centru acolo); Kooli,
+  `asistent.js`, se încarcă la nevoie, după pornirea portalului, nu la prima încărcare); „❔ Cum fac?” arată și articolele altor roluri; profesorul vede biroul gol la adresa scrisă
   de mână (C-22, C-23); textele „🤖 Documente generate” la PRIMII (C-24, hotărâre deschisă); textele de gen „lui Mara” (FM-12); țintele de atingere mici pe telefon.
+  - ✅ (val1a, 31.12) „❔ Cum fac?”: doar articolele rolului (C-28) și, pe paginile clasei, ale clasei (B-16: câmpul `clase` la articolele
+    de calificative și EN). Profesorul pe `/scoala/…/birou` vede doar Pontajul, Plata cu ora și Clasele mele (C-22, articol `birou-profesor`);
+    Documentele proiectului și Raportul ÎR refuzate de server → pagina „🔒” (C-23, C-26). „lui Mara” → `alCui` (Marei / lui Andrei) în
+    aplicația celor mici (FM-12) și în aplicația de acasă; la școală, textele cu nume reformulate fără genitiv. Țintele de deget: 44 px pe
+    ecranele tactile (butoanele mici și săgețile, FB/B/S/I, căsuțele CP, elevii din Unelte, culorile, filele, listele; regulile la sfârșitul
+    `app.css`). Rămân: J04, J07, C-24 (hotărâre), bifele cu etichetă au ~30 px (bifa însăși 24 px).
 - [x] A, școala la tablă (15: 1 blocantă de hotărât, 1 majoră, 7 minore, 6 cosmetice): A-02 (golul lipit de cuvânt), A-03,
   A-04, A-05, A-06, A-10, A-11 și presetările cronometrului (A-09) reparate în v140.
 - [ ] Rămase deschise din A: la CP, Dezvoltare personală, „Adevărat sau nu?” arată mare un răspuns greșit („îl lovesc”, A-07);
   „Scriem”, litera i are exemplul „Arici” (trebuie un cuvânt nou cu voce înregistrată, A-08); opririle hărții Expediției au
   11 px pe telefon (A-09); titlul dublu la Provocarea zilei, enunțul de la coșuri, ordinea formatelor diferită între pagina jocului
   și lobby, propunerea de amestec vinerea în vacanță (cosmetice). Netestate de A: 768×1024, profesorul de materie, dirigintele.
+  - ✅ (val1a, 31.12) A-07: o purtare urâtă („îl lovesc”, „arunc lucruri”) nu mai e răspunsul propus; întrebările de purtare cu variante
+    urâte nu devin „Adevărat sau nu?” (test pe toată banca). A-09: opririle Expediției mai mari pe telefon și atinse cu degetul pe o rază de
+    26 px (cea mai apropiată). A-12: un singur titlu la Provocarea zilei și la secțiunile clasei (Teme, Fișe, Bilet, Recapitulare, Harta,
+    Diplome). A-13: „Pune fiecare piesă în coșul potrivit: X sau Y?”. A-14: aceeași ordine (Amestecate întâi). A-15: în vacanță și zilele
+    libere, fără propunerea/îndemnul de vineri. Verificat cu Playwright: profesoara de engleză și învățătoarea-dirigintă (clasa I) din
+    școala demo, la 390×844 și 768×1024: fără erori JS; reparat „null” scris pe pagina EN la clasele fără EN.
+    A-08 (litera i, „Arici”) rămâne: trebuie voce nouă (credite).
 - [x] E, familie copil (14, 3 blocante, 1 majoră): E-01, E-02, E-04, E-09 reparate în v140 (zile cu șah fără serie, testele EN
   închise fără „Premium”, opționalele doar dacă le alege copilul, butoanele 🔊/🚩 mai mari).
-- [ ] Rămase deschise din E: bara demo acoperă butonul de start pe telefon (E-05); după jocul cu prietenul, copilul revine la alt
-  ecran (E-06); `alert()` în mai multe locuri (E-07); „Kooli se gândește” ține ~1,85 s (E-08); butoanele lecției de 20 px pe
-  telefonul vertical (E-10); manualul și ecranul diferă la ora de culcare (E-11); mesajele de eroare 402/403 ale serverului mai
-  pomenesc Premium (garderoba, traseul), dacă se ajunge la ele.
+- [x] Rămase din E, gata (val1c, 31.12): E-05 bara demo pe telefon e un buton mic 🎬 la marginea din dreapta; E-06 după jocul cu
+  prietenul (invitație acceptată oriunde) copilul revine exact pe ecranul de unde a plecat; E-07 `alert()`/`confirm()`/`prompt()`
+  din aplicația de acasă → ferestrele aplicației (`public/js/dialog-familie.js`; bara demo, doar pentru admin, rămâne cu ale
+  browserului); E-08 „Kooli se gândește” ~0,6 s; E-10 butoanele lecției animate ~40 px pe telefonul vertical; E-11 manualul
+  spune ce e pe ecran (culcarea 19:00–22:00, trezirea 6:00–8:00, „Noapte bună” cu 3 povești); E-12 mesajele pentru copil
+  spun „încuiat deocamdată 🔒” în loc de Premium (garderobă, magazin, traseu, concurs, teste EN, fișa, țelul comun); mesajele
+  din zona părintelui rămân.
 - [x] Hotărât de Flavian (30.12) pentru B-01, A-01, E-03: rămân, cu un comutator pe școală „🕯️ Sărbătorile religioase și poveștile din
   Biblie”, pornit de la început; directorul îl poate opri (v141). Lecțiile din programă (colindele la Muzică) rămân și atunci.
 - [x] Lecțiile „Tradiții românești → Sărbătorile anului” și întrebările de muzică/istorie cu Crăciunul, Paștele, Floriile, colindele
@@ -147,11 +192,47 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   al elevului și „Fără grabă” în jocuri; 7. poveștile pentru 5 și 6 ani; 8. caietul de vacanță; 9. plata online la grădinița
   privată și la after-school ⚖️; 10. studiul de eficacitate; 11. „Gata pentru clasa pregătitoare”; 12. panoul primăriei;
   13. albumul grupei și portofoliul ⚖️; 14. limba familiei (maghiară întâi); 15. „Citesc cu voce tare”, pilot acasă ⚖️.
+  - ✅ 7. Poveștile pentru 5 și 6 ani: 72 de povești originale (36 la 5 ani, 36 la 6 ani, câte una pe săptămână), cu
+    „problema de rezolvat” și „Ce ai fi făcut tu?”, în 📚 Împreună, în programul săptămânii și în Jocul grupei (grupa mare).
+    Decizii: 5 cartonașe la 5 ani, 6 la 6 ani (la grupa mică, din ele se iau 3: început, mijloc, sfârșit); grupa mare în
+    Jocul grupei: luni povestea de 5 ani, marți cea de 6 ani, de miercuri cele de 4 ani; acasă, la 5–6 ani, întâi vârsta
+    copilului, apoi cealaltă și cele de 4 ani. Textele sunt în colecția `povesti-5-6` din `scripts/voci-texte.mjs`
+    (6.951 de propoziții, ~290.700 de caractere), fără voce încă: Kooli nu le citește până nu sunt înregistrate.
+  - ✅ 11. „🎒 Gata pentru clasa pregătitoare” (Acasă 5–6 ani): 8 săptămâni × 5 activități scurte pe 8 deprinderi (5 domenii
+    din Curriculumul 2019), fișe de trasat de tipărit, lista „Ce știe deja” și abțibildurile copilului din 🎒.
+    Decizii: fără calendar (următoarea e prima nefăcută, o zi sărită nu contează); lista are doar „🌱 Încă exersăm” /
+    „🌳 Știe deja” (fără „nu știe”, fără total), o vede doar părintele cu PIN; abțibildurile nu se pierd; copilul poate
+    bifa singur, anularea doar părintele; se încarcă doar la deschidere (pornirea /mici nu crește).
+  - ✅ (val2e, 31.12) 3. ☀️ Tabăra și programul de vacanță (after-school): meniul „☀️ Tabăra și vacanța”; programul (numele, descrierea,
+    programul unei zile), săptămânile (cel mult 7 zile, fără sâmbătă/duminică; tema, locurile, prețul), activitățile zilei din „💡 Idei
+    după teme” (alese sau „✨ Completează din idei”, câte trei din domenii diferite), înscrierea de pe pagina familiei (cât e „deschis”
+    și săptămâna n-a început; peste locuri, lista de așteptare, cu promovarea automată și notificarea ☀️), prețul în situația lunară
+    (linia „☀️ …”, în luna în care începe săptămâna; în CSV „Tabără: …”), prezența obișnuită (gr_prezenta, „a ajuns” la familie),
+    programul de tipărit, demo-ul. Hotărâri: zilele libere ale centrului rămân zile de tabără (tabăra e tocmai în vacanță); familia
+    renunță doar până în ziua dinaintea săptămânii; fără plată online (nu e hotărâtă). Articolele `after-school-tabara`, `-tabara-parinte`.
 - [x] Hotărârile lui Flavian (30.12) pentru §5.1: poveștile din Biblie la școală rămân, cu același comutator al directorului (v141);
-  recunoașterea vocii la citire: da, începem acasă (de făcut); plata online: nu încă; albumul foto al grupei: pozele se păstrează 1 an
+  recunoașterea vocii la citire: da, începem acasă (✅ pilotul „📖 Citesc cu voce tare”, val2g, mai jos); plata online: nu încă; albumul foto al grupei: pozele se păstrează 1 an
   (de făcut, nu există încă); grădinița privată: plata în plus se scade singură din luna următoare (v141).
 - [ ] Încă deschise din §5.1: traducerea textului liber (i-am explicat lui Flavian ce înseamnă); „Miniclass” (i-am dat contextul);
   oferta pentru grădinițele de stat (Flavian nu știe încă).
+- [x] 📖 „Citesc cu voce tare”, pilot acasă (6–10 ani), gata (val2g, 31.12): plăcuța copilului apare doar după acordul
+  părintelui din ⚙️ Setări; copilul alege o carte din cele 372 de cărți de citit (pe clase, CP–a IV-a), citește pagină cu pagină,
+  cuvintele se fac verzi pe rând (recunoașterea vocii a browserului, `ro-RO`), cele sărite au un semn portocaliu blând și
+  „🔁 Mai încearcă” (fără roșu, fără „greșit”), „🔊 Ascultă” doar dacă există deja înregistrarea (ruta `voce.mp3?gata=1` nu
+  face voce nouă), steluțe 1–3 și „Bravo, ai citit tot!”. Părintele: graficul ultimelor 7 zile (cuvinte pe minut) și tabelul cu
+  acuratețea, oprire, „🗑️ Șterge rezultatele”. Fără recunoașterea vocii (Firefox, unele iPhone-uri): „Pe acest telefon nu
+  merge încă” și poveștile obișnuite. Cod: `public/js/citire-voce.js`, potrivirea `public/js/citire-voce-potrivire.mjs`,
+  serverul `server/citire-voce.js`; test `test/citire-voce.test.js`; manual `familie-citesc-voce-pornire`, `familie-citesc-voce-copil`.
+  - Hotărârile de confidențialitate (luate la implementare): nimic înregistrat (fără MediaRecorder/getUserMedia), nici textul
+    auzit nu pleacă la server: doar numerele (ziua, cartea, cuvinte, citite, „aproape”, secunde; acuratețea și cuvintele pe minut
+    le socotește serverul); fără acordul părintelui serverul refuză (403) și nu păstrează nimic; acordul cere bifa „Am citit și
+    sunt de acord” și se ține cu data și versiunea textului (`text_acord`); unde dispozitivul poate recunoaște direct pe
+    dispozitiv (Chrome nou cu limba română), ascultăm doar acolo; altfel serviciul browserului, spus părintelui pe față (Android
+    și Chrome → Google, iPhone → Apple); copilul nu vede numerele; frână 40 de rezultate pe zi; vocea dispozitivului nu se
+    folosește. Acuratețea: cuvintele „aproape” (diacritice, o literă la cuvinte de 4+ litere) la jumătate.
+  - [ ] ⚖️ Înainte de lansarea publică (din pilot): un avocat să citească textul acordului din ⚙️ Setări și articolul din
+    manual (GDPR: date despre copii, trimiterea sunetului la Google/Apple prin serviciul browserului); la schimbarea textului,
+    `TEXT_ACORD` din `server/citire-voce.js` crește.
 
 ## 🧭 Testul navigării grădiniței (agent, 28.12.2026)
 - [x] Administratorul: biroul din grădinița demo → meniul grădiniței (nu meniul mare al școlii).
@@ -234,7 +315,10 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   Pasul „linkurile” e făcut când biletele au fost deschise pentru tipar la toate grupele sau jumătate din familii au deschis
   pagina (am adăugat doar data ultimei deschideri a paginii, `gr_copii.vazut_la`). Datele grădiniței (adresa, telefonul
   grădiniței, nu ale copiilor) se scriu în trusă și apar pe scrisoarea pentru părinți (o pagină, formală, fără nimic de vânzare).
-  - [ ] Rămân din propunerea 12: prezentarea de 5 minute pentru consiliul profesoral și afișul cu QR pentru avizier; trusa și la after-school.
+  - [x] Rămân din propunerea 12: prezentarea de 5 minute pentru consiliul profesoral și afișul cu QR pentru avizier; trusa și la after-school.
+    ✅ (val1b, după v148) `centru/trusa-tipar.js`: 🎤 prezentarea (6 pagini, tipar în lățime; la after-school pentru ședința cu animatorii)
+    și 📌 afișul A4 cu QR spre pagina publică `/gradinita/parinti` (sau `/after-school/parinti`, `centru/parinti.js`, fără date de centru
+    sau copii). Trusa și la after-school: aceiași 8 pași, cu „Orele de la școli (tura)” în locul meniului și sosirile la prima zi.
 
 ## 🧸 Grădinița, 28.12.2026: ce a cerut Flavian după ce a văzut grădinița demo
 - [x] **Același UI ca platforma școlii** („nu poți să-mi faci cu totul alt UI UX”): meniul în stânga, cu grupurile Biroul și
@@ -296,8 +380,16 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   - De verificat de o educatoare: poveștile de ordonat unde ordinea poate fi discutată (ex. „Cum ne pregătim de somn?”, „Cum trecem prin casă dimineața?”),
     sortările cu răspunsuri la limită (reciclarea, „unde locuiește fiecare”), zilele săptămânii cu 1️⃣ 2️⃣ 3️⃣ (ușor de
     ghicit după cifre: e un exercițiu de cifre, nu de memorie).
-  - [ ] Idei pentru mai târziu: un set de memorie „imagine + umbră” sau „mamă + pui”; o rundă „Ordonează” cu 5 cartonașe
+  - [x] Idei pentru mai târziu: un set de memorie „imagine + umbră” sau „mamă + pui”; o rundă „Ordonează” cu 5 cartonașe
     pentru grupa mare spre sfârșitul anului; harta tipărită (A3) pentru clasă.
+    ✅ harta A3 (val2f, după v148): **🖨️ Harta pe A3** în „🗓️ Anul grupei” (și **🖨️ Pe A3** sus, pe 🗺️ Harta anului) deschide
+    afișul de 400 × 277 mm (`public/js/centru/harta-a3.mjs`, încărcat la nevoie; `@page a3 { size: A3 landscape }` în centru.css):
+    cele 36 de săptămâni pe drumul șerpuit (9 × 4), imaginea, titlul și tema anuală în culoarea ei, ✓ la cele terminate,
+    mascota pe săptămâna de acum, legenda temelor și îndemnul „colorăm cercul sau lipim un abțibild”. Fără date calendaristice
+    (vacanța intersemestrială e mobilă pe județe). Test: `test/harta-a3.test.js`; PDF-ul de probă iese pe o singură pagină A3.
+    ✅ memoria și „Ordonează cu 5” (val1b, după v148); rămâne doar harta A3. Memoria are „🌑 Imagine + umbră” (umbra e aceeași imagine, neagră) și „🐣 Mamă + pui”
+    (11 perechi de la fermă și din pădure, puiul desenat mai mic unde nu are desen al lui); „🧩 Ordonează cu 5” la grupa mare: 10
+    întâmplări noi în 5 pași, toate cu desene (de văzut de o educatoare, ca restul conținutului).
 - [ ] **Analiza pieței (Flavian 28.12)**: aplicațiile din România și din străinătate pentru grădinițe, after-school și jocuri
   3–6 ani; lista de ce putem dezvolta în plus, apoi dezvoltăm în paralel. În lucru: 3 analize (agenți).
   - [x] **🚪 Sosirea, plecarea și „cine îl ia” la grădiniță** (grădinițe #4): aceeași filă și același cod ca la after-school
@@ -322,6 +414,9 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     aceea), ca sugestie „📒 De la învățătoare” în fila „📚 Temele”; nu vede codul temei, rezultatele, biletele de ieșire
     sau mesajele. Școala nu vede nimic: nicio rută a școlii nu citește legătura. Neterminat: „Invită învățătoarea”
     și scrierea codului temei de către animator. De știut: un titlu ca „Tema de recuperare” se vede ca atare.
+    ✅ (val1b, după v148) „✉️ Invită învățătoarea” (aceeași invitație ca „Invită un coleg”, cu textul after-school-ului) și
+    „🔑 Codul temei” în fereastra temei: animatorul scrie codul de pe biletul copilului și vede doar titlul, lecțiile, materia și
+    termenul; „▶ Deschide tema pentru copil” o deschide pe tableta centrului (rezultatele le vede doar învățătoarea).
   - [x] **📈 Raportul lunar pentru familie** (P1-9 / A7, v138): fila „📈 Raportul lunii” la grupă; ciorna e scrisă de
     program din datele lunii (zile, teme gata/parțial/acasă și ajutorul, activitățile din raportul de seară, opționalele,
     câte runde de joc), **fără AI**, fără note și fără comparații; animatorul o schimbă, adaugă o notă, „📤 Trimite” sau
@@ -354,8 +449,24 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   interactivă** (i-a plăcut mult, dar s-a plictisit): cartiere noi, misiuni, provocări de construit.
 - [x] **Joc de cărți cu culori și numere** (gata, v138: „🌈 Patru culori”) (cerut ca „Uno”): îl facem original, cu alt nume și alt aspect, pentru că numele și
   cărțile acelui joc sunt marcă înregistrată; regulile de gen (culoare sau număr, Stai o tură, Schimbă sensul, Ia două) rămân.
-- [x] **🎓 Școala jocurilor lui Kooli** (gata, v138, cu dominoul; următoarele: Moara, Mancala, Pătrățelele, Damele, Cinci la rând, Perechi; lista: `docs/analiza-piata/scoala-jocurilor.md`): ca la șah, Kooli îi învață pe copii jocuri clasice (grădiniță și școală), nu părintele.
+- [x] **🎓 Școala jocurilor lui Kooli** (gata, v138, cu dominoul; apoi Sudoku, integramele și jocurile de masă: Moara, Mancala, Pătrățelele, Damele, Cinci la rând, Perechi; lista: `docs/analiza-piata/scoala-jocurilor.md`): ca la șah, Kooli îi învață pe copii jocuri clasice (grădiniță și școală), nu părintele.
   Primul: dominoul. Lista de jocuri propuse: în analiză.
+  - [x] ✅ Gata (nepublicat): următoarele șase jocuri de masă în doi: **⚪ Moara, 🌰 Mancala, ✏️ Pătrățelele, 🔴 Damele,
+    ⚫ Cinci la rând, 🃏 Perechi**, pe un ecran comun (`scoala-tabla.js`, `tabla-reguli.mjs`, `tabla-texte.mjs`) și câte trei
+    fișiere pe joc (`<joc>-reguli.mjs` comun aplicației și serverului, `<joc>-texte.mjs`, `<joc>.js`): „📜 Cum se joacă?” în
+    9–11 pași cu sarcini pe tablă, Kooli pe 3 niveluri (🧸 aproape la întâmplare, 🎒 atent, 🧠 se gândește înainte) care joacă pe
+    telefon și e determinist (serverul rejoacă partida din mutările copilului: nicio mutare greșită, rezultatul aflat pe server),
+    joc cu familia pe același telefon (Kooli arbitru), „💡 Ajutor” la primele două niveluri, insigna 🎓/🥈/🥇, bănuții doar cu
+    Kooli, câte 5 abțibilduri; test/scoala-tabla.test.js. Decizii: **Damele pe 8 × 8, cu regulile simple pentru copii**
+    (piesa merge și sare doar înainte, săritura obligatorie și în lanț, fără „lanțul cel mai lung” obligatoriu, dama merge
+    câte o căsuță în toate diagonalele, nu zboară), explicate în lecție; copilul începe mereu; Moara: morile ocrotite (nu se
+    scoate o piesă dintr-o moară dacă mai sunt altele), săritura cu 3 piese, egalitate după 50 de mutări fără piesă scoasă;
+    Mancala „Ca la grădiniță” cu 3 gropi × 3 semințe și număratul semințelor înainte de împărțit (+1 bănuț când numără bine
+    tot), apoi 6 × 4 (regulile kalah); Cinci la rând pe 7 × 7 la grădiniță, 9 × 9 altfel, „cinci sau mai multe” câștigă;
+    Pătrățelele 3 × 3 / 4 × 4 / 5 × 5; Perechi 6 / 8 / 10 perechi, Kooli „ține minte” cărțile văzute cu o probabilitate după
+    nivel; jocul cu familia fără perdea (nimic nu e ascuns, se joacă pe rând pe același telefon).
+  - [ ] Vocea lui Kooli la jocurile de masă: 246 de propoziții fixe (`node scripts/voci-texte.mjs colecteaza tabla <iesire.json>`),
+    de înregistrat **după corectarea vocilor**; până atunci Kooli scrie în balon și tace.
 - [x] **🔢 Sudoku în Școala jocurilor** (Flavian, 31.12.2026: „Kooli să explice regulile și de fiecare dată când dă pe o linie să zică
   uite aici ce numere sunt, 2, 3, 4, ce putem să mai punem?”; „începem cu sudoku mic și îl mărim pe level-uri”). Gata (nepublicat):
   lecțiile în 11 pași, 4 niveluri deschise pe rând (4 × 4 colorat → 6 × 6 → 9 × 9 ușor → 9 × 9 de maestru), „💡 Ajutor” cu linia,
@@ -365,8 +476,21 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   - [ ] Vocea lui Kooli la Sudoku: ~92 de propoziții fixe (ajutorul se compune din ele, numerele „Unu.” … „Nouă.” separat), de
     înregistrat **după corectarea vocilor**: `node scripts/voci-texte.mjs colecteaza sudoku <iesire.json>`. Până atunci Kooli
     scrie în balon și tace (doar propoziții înregistrate, niciodată vocea telefonului).
-  - [ ] Următorul în Școala jocurilor (Flavian, 31.12): **cuvintele încrucișate pentru copii** (rebusul cu definiții în cuvinte
+  - [x] Următorul în Școala jocurilor (Flavian, 31.12): **cuvintele încrucișate pentru copii** (rebusul cu definiții în cuvinte
     simple, copilul completează cuvântul), tot cu lecții și niveluri, de la grila mică la cea mare.
+    ✅ Gata (nepublicat): **🧩 Integrame** în Școala jocurilor (`integrame-reguli.mjs` + `integrame.js` + `integrame-texte.mjs`,
+    `integrame-poze.mjs`): din băncile pe clase și materii, **50 de niveluri la fiecare clasă și materie** (și „🎲 Din toate
+    materiile”), deschise pe rând, tot mai mari (3–6 cuvinte la nivelul 1 → 5–10 la nivelul 50, după clasă); lecțiile în 11 pași;
+    clasa implicită a copilului; tastatură mare cu Ă Â Î Ș Ț; greșeli blânde cu sfat; „💡 Ajutor” (o literă, câte unul pe cuvânt);
+    fără ceas și fără clasamente; integrama începută păstrată; insigna 🎓/🥈 (10 rezolvate)/🥇 (nivelul 50); bănuți după clasă
+    (+1 fără greșeli); serverul reface integrama și rejoacă literele; 6 abțibilduri; test/integrame.test.js (toate cele 1.900 de
+    integrame verificate). Decizii: la grădiniță doar cuvinte cu desen (emoji), scurte, cu prima literă dată (ghicitoarea e
+    desenul, pentru cei care nu citesc); la CP, desenul lângă ghicitoare unde există, prima literă dată; nivelul e mereu aceeași
+    integramă (nu una la întâmplare), ca „nivelul 7” să însemne ceva; la grădiniță, „Culori și forme” are doar ~20 de cuvinte cu
+    desen, așa că integramele se repetă mai des acolo; fără joc cu familia (ca la Sudoku).
+  - [ ] Vocea lui Kooli la integrame: 78 de propoziții fixe (`node scripts/voci-texte.mjs colecteaza integrame <iesire.json>`),
+    plus, la alegere, cele 2.051 de ghicitori (`… colecteaza integrame <iesire.json> --definitii [--clase gradinita,cp]`, mai ales
+    la grădiniță și CP, unde copiii nu citesc încă), de înregistrat **după corectarea vocilor**. Până atunci Kooli scrie în balon și tace.
 - [ ] După analize: **test UI/UX pe fiecare buton la grădiniță** și optimizări.
 - [ ] Povești noi pentru săptămânile 14–36 (acum: povești doar pentru cele 13 săptămâni ale pilotului).
 - [x] **After-school demo + activități CP–IV**: demo-ul există („🧪 Fă after-school-ul demo” pe /after-school, cu bara de jos);
@@ -447,6 +571,16 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
   construcțiile se păstrează ca date (nu poze), **cele mai noi 30 pe copil** (cea mai veche iese singură, fără să-l întrebăm
   pe copil), iar la sfârșitul minutelor construcția începută se păstrează singură (ca la 🎨). Arcul nu are încă nume rostit
   (de pus „arcul” pe lista de voce). Rămâne: varianta 3D (#25), animalul din album care se mută în casă (după J1).
+  ✅ (val2f, după v148) **🧊 Construiesc în 3D** (al cincilea buton din 🧱 Construim): atelierul 3D din 🔧 Piese de construit
+  (`piese/atelier.mjs`, opțiunea nouă `simplu`), încărcat doar la atingere: placă de 8 butoni (3–4 ani) / 10 (5–6 ani), 2–3 piese
+  mari desenate (fără „2×4”), 6 culori mari, fără niciun text (doar ✋ / 👆), 🧹 cu a doua atingere; se păstrează în galerie ca
+  `{ v: 3, piese }` (cel mult 120 de piese, miniatura desenată cu `piese/desen.mjs`). **🐾 Cine locuiește aici?**: după ce
+  copilul păstrează o casă (2D: acoperiș/triunghi cu vârful în sus peste alte piese; 3D: ≥3 piese, pereți pe două rânduri),
+  alege un abțibild din 📒 Album (animale, păsări, gâze, rața/broasca/lebăda; nu iazul, barca, cuibul, peștele) și animalul stă
+  sub acoperiș / în fața casei, păstrat în construcție (`animal`), verificat pe server (doar din albumul copilului; PUT
+  `/copii/:id/mici/constructii/:cid/locatar`). Test: `test/mici-atelier.test.js`. Hotărâri ale mele: #25 din analiză
+  („Plimbarea prin Poieniță 3D”: lumea 3D în care copilul găsește animalele și deschide căsuța) rămâne separat, la P3; aici
+  e construcția în 3D. Butonul 🐾 apare doar dacă albumul are măcar un animal (nu oferim animale pe care nu le-a găsit).
 - [x] **J6 🌉 „Azi la grădiniță”** (v138, nepublicat; #10): părintele leagă copilul mic de grupa de la grădiniță (linkul
   paginii copilului + acordul bifat), ecranul copilului arată tema de azi a grupei, jocul zilei din „Ideea zilei” și 1–2 jocuri
   pe aceeași temă; pagina părinților de la grădiniță are invitația. Hotărâri ale mele, de confirmat cu Flavian: am refolosit
@@ -455,7 +589,10 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
   sau altceva; spre acasă merg **doar** tema săptămânii din „🗓️ Anul grupei” (prima săptămână nebifată) și ziua (1–5);
   merge la orice grădiniță (de stat sau privată), pentru că nu vinde nimic; jocurile de pe card se deschid doar cu joaca liberă
   pornită; totul e ascuns cât `ACASA_MICI` e oprit. Rămâne: ziua exactă din program (dacă educatoarea a sărit o zi) și
-  „Continuați acasă” pentru after-school.
+  „Continuați acasă” pentru after-school. ✅ (val1b, după v148) Ziua vine din bifele activităților din „🗓️ Anul grupei”
+  (`ziDinProgram`: bifele de azi câștigă, altfel ziua de după ultima bifată, niciodată înaintea calendarului; fără bife,
+  calendarul). „📚 Continuați acasă” în cardul centrului din contul familiei: materiile temelor din ultima zi de after-school
+  (cel mult două, întâi ce a rămas) deschid harta copilului la materia aceea („🎯 Exersează asta”).
 - [ ] Acasă 3–6 ani, fazele 1–6 după ce vin creditele de voce. Lista de înregistrat: `docs/gradinita/voce-faza-1.md`.
 - [x] **🌼 Poienița lui Kooli + 📒 Albumul cu descoperiri** și **🧲 Fișa de frigider** (analiza pieței, J1 și J5; v138, nepublicat).
   Serverul: `server/poienita.js` (tabelele `mici_jurnal`, `mici_poienita`), lista: `server/date/poienita.js` (64 de lucruri);
@@ -497,6 +634,10 @@ Analiza (4 cercetări, cu surse): `docs/gradinita/analiza.md`, cu anexele A–D 
 - [x] Desene: vocile tuturor celor 48 de replici din cele 2 episoade (30.12.2026, pe ramură; intră pe live la următoarea publicare).
 - [ ] Desene, rămas: exportul MP4 pe server. De hotărât de Flavian: cine cântă genericul, stilul 2D, numele pe corp.
 - [ ] 🌐 Limbile (decizia lui Flavian 30.12): faza 1 ro/en/fr/hu **gata în v142** (fundația, selectorul, limba în cont, ~650 de texte pe limbă: meniuri, butoane, erori comune; `docs/limbi.md`). De tradus restul catalogului pe loturi (≈10 500 texte × 3 limbi, maghiara întâi; `node scripts/limbi-acoperire.mjs hu --lot D2`); faza 2: manualul, emailurile, conținutul (maghiara întâi pentru școlile cu predare în maghiară), lunile/datele, textele cu gen lipit (`adăugat{1}`), jocurile clasice din `public/games/`, împărțirea dicționarului pe produse; apoi traducerea automată a textelor scrise de oameni („tradus automat”, „vezi originalul”).
+  - ✅ Maghiara, interfața (31.12.2026, pe ramură): toate loturile traduse (F, B, C, D1, A, E, D4, D2, D3), 13 793 din 15 029 texte (92%). Ce rămâne în română e cu bună știință (ilustrațiile, literele românești, cuvintele de import, articolele bugetare, adeverințele, mesajele pentru programatori, textele cu gen lipit): lista în `docs/limbi.md`, „Glosar maghiar”. Glosarul maghiar e în `docs/limbi.md` („Glosar maghiar”). Decizii: adulții cu „Ön”, copiii cu „te”; after-school rămâne „after-school”, educatoare = „óvónő”; acronimele statului și numele (Kooli, PRIMII) rămân.
+  - ✅ Maghiara, completarea (31.12.2026): textele noi (integrame, cele șase jocuri de masă, „Gata pentru CP”, „Citesc cu voce tare”, emailurile familiei, tabăra after-school-ului, atelierul 3D din /mici, harta A3, ghicitorile, Cercetașul) traduse: 14 690 din 16 040 (91,6%). Decizie: textul ghicitorilor, activitățile „Gata pentru CP” și fișele/clipurile Cercetașului sunt conținut (în `EXCLUSE`), ca poveștile; jocul grupei (propozițiile de ordonat, animalele) rămâne în română. Cheile vechi din `hu.json` (21) rămân: unealta nu le scoate.
+  - [ ] **De citit de un vorbitor nativ** (un învățător sau o educatoare din școlile cu predare în maghiară) înainte să folosească școlile maghiara: formulările, lungimea butoanelor, termenii din glosar. Scris și în articolele „Cum schimb limba aplicației?”.
+  - [ ] De reparat în cod, ca să se poată traduce: textele cu gen lipit (`adăugat{1}`), cele cu genitiv românesc pus în loc (`alCui(...)`, „lui/ei”) și fragmentele de propoziție; acum rămân în română.
 - [x] Hotărât de Flavian (30.12): planul gratuit acasă are **15 minute pe zi** (în loc de 10), peste tot (școlari și 3–6 ani).
 - [x] Hotărât de Flavian (30.12): reclama 2 rămâne cu ochii căprui și pronunția „scul-plei”; Kooli încheie cu **„Învățăm prin joacă!”** (nu „Învățăm jucându-ne!”). Fără sigla sKOOLvers în reclame.
 - [x] Hotărât de Flavian (30.12): reclama 1, imaginile lui pentru cadrele 01–05 rămân cum sunt: husa verde cu albastru în cadrul 02, scrisul „GRĂDINIȚA” cu curcubeu pe clădire. Scenariul nu se modifică. ✅ Refăcut finalul cadrului 05: educatoarea e ca în fișă (blondă, coc, ochelari, cardigan liliachiu, pantaloni gri, ecuson), Maria are rochița galbenă cu buline, ciorapi albaștri, geaca roz și ghiozdanul turcoaz (așa rămâne în toate cadrele). ✅ Refăcut și începutul cadrului 05; cadrele 01–05 sunt gata.
@@ -583,7 +724,10 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
   familii legate între copii; fără plată online, fără e-Factura și fără remindere (P1-1, notificările, nu sunt gata).
   Tot în v138, **🔐 codul de predare** (P1-3): cod de 4 cifre pe persoană + cod de o zi de la părinte; codul e păstrat pe
   server (ca să-l poată vedea familia oricând), dar nu ajunge niciodată la personal. Rămâne pentru mai târziu: QR-ul pe
-  pagina familiei (are nevoie de un cititor în portal) și trimiterea codului de o zi prin notificare.
+  pagina familiei (are nevoie de un cititor în portal) și trimiterea codului de o zi prin notificare. ✅ (val1b, după v148)
+  „▦ QR” lângă fiecare cod (pe pagina familiei), „📷 Scanează” în fereastra plecării (doar unde browserul are BarcodeDetector;
+  camera permisă doar pe `/after-school`, nu pe pagina familiei), „📤 Trimite” la codul de o zi și notificarea „🔐 Cod de o
+  zi” (tipul nou `predare`, doar la familie; ștergerea codului o retrage).
 - [x] **📚 Opționalele și 💵 plățile primite** (Flavian, 29.12.2026: „situația lunară de plată… cu legătură directă către
   părinți, să vadă exact cât au plătit, ce au plătit, care sunt opționalele… directorul poate adăuga opționalele cu o descriere
   și cu cost și la fiecare elev să adauge programul”). Făcute în v138, la after-school și la grădinița privată. Decizii luate
@@ -633,8 +777,22 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
   când sunt puse (fără ele își generează cheile în bază, ca până acum). **De făcut de Flavian: cheile puse în Render** (se generează o
   dată, de exemplu cu `npx web-push generate-vapid-keys`; dacă aplicația de acasă are deja chei în bază, se pun acelea, ca
   telefoanele abonate să meargă mai departe: le vede administratorul în panou).
-- [ ] Rămân pentru mai târziu: email pentru familiile fără aplicație (n-avem adresa lor), notificări pentru codul de o zi (🔐) și
-  „copilul nu a ajuns încă” (are nevoie de ora obișnuită a fiecărui copil).
+- [x] ✅ (val2e, după v148) **✉️ Pe email**, pentru familiile fără aplicație: pe pagina copilului (grădinița, after-school-ul,
+  școala), la „🔔 Notificări”, familia își scrie adresa (sau o ia din cererea de înscriere) și o confirmă din emailul primit
+  (`/email-familie/<jeton semnat>`: linkul doar arată, butonul confirmă). Codul: `server/notificari-familii.js` (partea ✉️),
+  `server/routes/email-familie.js`, testul `test/notificari-email.test.js`. Prin `server/email.js` (Brevo; fără chei doar se notează).
+  Decizii luate de mine: **un singur email pe zi, seara (după ora 19), cu ce e nou și necitit pe pagină** (rezumatul zilei), nu câte
+  un email pe veste; implicit („auto”) doar dacă familia nu are niciun telefon abonat, cu alegerea „Mereu” / „Deloc”; ce e oprit la
+  „⚙️ Ce notificări primiți” nu intră nici în email; **codurile de predare (🔐) nu pleacă niciodată pe email**; în email doar
+  prenumele copilului și vestea; fiecare email are „Nu mai primesc emailuri” (semnat, și ca antet List-Unsubscribe); cel mult 3
+  emailuri de confirmare pe zi; un link nou al familiei cere adresa confirmată din nou; centrele și școlile demo nu trimit nimic;
+  secțiunea apare doar dacă serverul trimite emailuri (`BREVO_API_KEY`, `EMAIL_FROM`). Codul de o zi (🔐) era deja notificare.
+- [x] ✅ (val2e, după v148) **⏰ „Copilul nu a ajuns încă”** (grădinița și after-school-ul): ora obișnuită de sosire, opțională, pe
+  copil (🕗 la „🚪 Sosire și plecare” sau de familie, pe pagina ei). Într-o zi de lucru (fără weekend și zilele libere ale centrului),
+  la 15 minute după ora lui, copilul nenotat (nici sosit, nici prezent sau absent), fără absență/învoire anunțată și (la after-school)
+  fără tură de preluare în ziua aceea, apare cu „⏰ Nu a ajuns încă” în grupă și pe prima pagină (cardul se actualizează singur la 3
+  minute). Decizie luată de mine: **întâi doar personalul, în portal; familiei nu i se trimite nimic automat** (omul de la centru
+  hotărăște dacă sună). Alerta ține 3 ore de la ora obișnuită (apoi rămâne doar „📋 Prezența de azi nu e notată”).
 
 ## 🗺️ Expediția grupei (after-school) și a clasei (școala), v138 (29.12.2026)
 - [x] Hărți: „Expediția prin România” (36 de opriri după plecare, de la București la Alba Iulia) și „În jurul lumii” (30 de opriri);
@@ -654,7 +812,7 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
 - [x] Demo: „Grupa CP–II” din after-school-ul demo e pe la jumătatea drumului prin România; „Grupa III–IV” își alege harta în
   prezentare. Școala demo: clasele I (România), a II-a (În jurul lumii) și a III-a (România) au pornit.
 - [ ] De discutat cu Flavian: rândul expediției în raportul de vineri al familiilor și în raportul de seară (acum doar pe pagina copilului).
-- [ ] Zilele de la școală se iau din data înregistrării (UTC); o activitate între 0:00 și 3:00 ora României poate cădea pe ziua de dinainte (rar, după-amiaza nu contează).
+- [x] ✅ (val1a, 31.12) Zilele de la școală se iau acum după ora României (`ziRoDin` în `server/expeditie.js`, pe ore, și vara, și iarna).
 - [ ] Mai multe hărți (Europa, „Drumul poveștilor”), dacă Flavian le vrea.
 
 ## 🎮 Conținutul jocurilor: analiza 2027 (Flavian, 29.12.2026)
@@ -724,8 +882,11 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
     numără): la copilul legat de o clasă, 3 din 10 întrebări din lecțiile amestecului clasei (`lectiiAmestec`, doar id-urile
     lecțiilor; „🔁 Din recapitularea clasei tale” pe ecran); fără clasă sau cu amestecul în rezervă, ca înainte; medaliile,
     recompensele și încercările neschimbate.
-- [ ] Jocurile nu au un număr fix de întrebări: ținta de 12–16 întrebări e aproximată prin 14 lecții (o întrebare din fiecare,
-  pe rând); Escape Classroom are 9 răspunsuri corecte de dat, Statuile 8 runde.
+- [x] Numărul exact (val1c, 31.12): jocul pornit din amestec pune exact câte o întrebare din fiecare lecție (ordine amestecată,
+  fără întrebările greșite care revin) și se încheie după ultima („🔁 Gata amestecul: N întrebări, câte una din fiecare
+  lecție.”). Escape Classroom: codurile au împreună câte o cifră pe lecție (14 → 5, 5, 4); Statuile: câte o rundă pe lecție.
+  **Decizie**: la ecranul împărțit fiecare echipă are lecțiile ei (aceleași, în altă ordine); jocurile care se termină singure
+  mai devreme (de exemplu X și 0 câștigat repede) se opresc acolo, fără să mai ceară restul lecțiilor.
 
 ### F1. Nivelul potrivit, singur (v139)
 - [x] Nivelul întrebărilor (🌱 Ușor / 🌿 Normal / 🌳 Greu) se potrivește singur, pe copil și pe materie, pe server
@@ -742,9 +903,11 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
   „Potrivit singur (recomandat)” sau „Ales de mine: Ușor / Normal / Greu” (același la toate materiile). Manual: `familie-nivel-potrivit`.
 - [x] În `public/games/shared/` doar cârlige mici: `config(materie)` în `materii.js` (nivelul pe materie acasă),
   `nivelJoc(materie)` în `banca-lectii.js`, un `postMessage` „jocuri:raspuns” în `joc.js`.
-- [ ] Neatinse încă: „Întrebări cu Kooli” (primesc întrebările la nivel, dar răspunsurile nu se numără), 💦 Bătălia
-  Culorilor, 🌱 Grădina, timpul câștigat cu întrebări, testul săptămânii, Orașul (casele cu întrebări); clasa pregătitoare
-  (exercițiile CP nu au trei niveluri).
+- [x] Și în: „Întrebări cu Kooli” (răspunsurile se numără), 💦 Bătălia Culorilor (Laboratorul, lada), 🌱 Grădina, timpul
+  câștigat, 🏆 Marea provocare (varianta Ușor/Greu a aceleiași lecții, ca testul să rămână din lecțiile săptămânii), casele din
+  Orașul Isteț (val1c, 31.12; `test/nivel-potrivit-locuri.test.js`).
+- [x] **Decizie (val1c)**: la clasa pregătitoare nu facem trei niveluri: exercițiile CP (`server/cp-exercitii.js`, lecțiile
+  `cp-*.mjs`) nu au variante mai ușoare / mai grele, iar „Greu” ar însemna întrebări de clasa I fără vocea de CP. Rămâne Normal.
 - [x] **Hotărât de Flavian (29.12.2026)**: pragurile rămân 4 bune la rând / 2 greșeli la rând („Da”). Pastila de peste jocurile
   clasei: „le ascundem după câteva secunde”: se vede întreagă 5 secunde (la început și la fiecare schimbare de nivel), apoi
   rămâne doar semnul nivelului (🌱 / 🌿 / 🌳), mic; o atingere o arată din nou.
@@ -844,7 +1007,7 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
   de până acum nu se schimbă. Testul de unitate de acasă (drumul I–IV) nu are „Tradiții românești”, deci nu se schimbă.
   Cod: `server/pachete-sezon.js` (`unitate`, `lectiiUnitate`), `server/evaluare.js`, `server/routes/homework.js`,
   `public/js/views/evaluare.js`; test în `test/evaluare.test.js`. Manual: `clasa-pachete-sezon`, `elevi-test-unitate`.
-- [ ] Unitatea pachetelor nu apare (încă) în 🧭 Harta greșelilor: acolo sunt doar unitățile din catalogul serverului.
+- [x] ✅ (val1a, 31.12) Unitatea „🗓️ Pachete de sezon” apare și în 🧭 Harta greșelilor, după unitățile de la Tradiții românești (`server/evaluare.js`).
 
 ### Ș1. Formate noi derivate din banca de întrebări (v139)
 Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.js`, nu în prima încărcare), face din
@@ -869,9 +1032,15 @@ Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.
 - [x] Acasă („🎲 Jocurile clasei”): aceleași formate (singur, cu Kooli, cu familia); online rămân clasice.
 - [x] Vocea: doar propozițiile cu înregistrare exactă (fără vocea dispozitivului, fără voice.mp3 de pe server).
 - [x] Manualul: `clasa-formate-intrebari`, nota din `familie-jocurile-clasei`.
-- [ ] Online (fiecare elev pe telefonul lui): formatele noi nu sunt sincronizate între dispozitive, deci rămân clasice.
-- [ ] Propozițiile din cele 372 de cărți nu se folosesc (cărțile nu sunt încărcate în jocuri); propozițiile vin din bancă.
-- [ ] Duelurile pe ecran împărțit la lățimea unui telefon (390) sunt înghesuite și la întrebările clasice (era așa și înainte).
+- [x] Online (fiecare copil pe telefonul lui): formatele noi merg și online, alese cu numerele comune ale meciului (la fel pe
+  ambele telefoane); telefoanele își spun la intrare dacă au formatele încărcate, iar dacă unul nu le are (versiune veche),
+  meciul rămâne clasic. Atelierul logicii și Țări, orașe (întrebări proprii) rămân clasice online (val1c, 31.12).
+- [x] Propozițiile din cele 372 de cărți: `scripts/propozitii-carti.mjs` scoate propozițiile clare (literă mare doar la început,
+  fără virgule, fără „și/sau/dar/iar”, fără cele care nu se înțeleg singure, fără sărbători religioase), pe clase:
+  `public/games/shared/propozitii-carti.js` (~660, 23 KB, se încarcă odată cu formatele); la „🔢 Ordonează” cam 6 din 10.
+  Vocea citește doar cerința, nu e nevoie de înregistrări noi.
+- [x] Duelurile pe ecran împărțit pe telefonul ținut drept (≤560 px): jumătățile stau una sub alta (`joc.css`); Pictorii
+  isteți cu planșa mai mică, Vapoare cu mările încăpând, Fazan cu panourile la fel ca acasă (verificat la 390×844).
 - [ ] Vocea pentru „Adevărat sau nu?” și pentru instrucțiunile noi („Pune numerele în ordine…”) când vin creditele.
 - [x] **Hotărât (Flavian, 29.12)**: formatele noi rămân ~40% (de văzut cum merge); la Ordonează propoziția rămâne ordinea
   propoziției, cu propoziții și mai lungi și indiciul „literă mare la început, punct la sfârșit”; întrebarea bonus de la Ghicește
@@ -950,6 +1119,28 @@ Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.
   nu sunt prea multe pentru grupa mică.
 - [ ] Sunetele: fișierele din `public/audio/sunete/animale` au aceeași mărime (36.621 de octeți) și aceeași durată; de ascultat o dată
   că fiecare (mai ales `cuc.mp3` și `ceas.mp3`) sună ce scrie pe el. Jocul le folosește doar pe cele 22 din `SUNETE`.
+  🔎 **Verificat tehnic (val2f, 31.12)** cu ffprobe/ffmpeg (`volumedetect`, `silencedetect` la −45 dB, amprentă SHA-1/MD5,
+  plus o analiză a notelor: câte atacuri are sunetul, cât de „tonal” e, ce înălțime are). **Mărimea egală e normală**: toate 6 sunt
+  exportate la fel (MP3 96 kb/s constant, 48 kHz, mono, exact 3,02 s), deci au același număr de cadre. Niciunul nu e mut, tăiat
+  sau copia altuia; toate 22 din `SUNETE` există și au conținut diferit (testul nou din `test/joc-grupa-v3.test.js` verifică
+  amprentele); în cod niciun fișier nu e pus la două nume diferite.
+
+  | Fișier | Durată | Vârf / medie | Ce arată semnalul | Se potrivește? |
+  |---|---|---|---|---|
+  | animale/caine.mp3 | 3,02 s | −1,8 / −18,8 dB | 7 lătrături scurte, ~670 Hz, pauze de 0,5–0,6 s | da |
+  | animale/ceas.mp3 | 3,02 s | 0,0 / −25,0 dB | 12 clicuri egale, la ~0,24 s, fără notă (zgomot scurt) = tic-tac | da |
+  | animale/cuc.mp3 | 3,02 s | −5,2 / −18,0 dB | perechi de note: una sus (~720 Hz), apoi una mai jos (~640 Hz) = „cu-cu” | da (puțin mai sus decât un cuc adevărat, ca un ceas cu cuc) |
+  | animale/pisica.mp3 | 3,02 s | −5,6 / −21,0 dB | 3 sunete lungi, ~550 Hz, care urcă și coboară = mieunat | da |
+  | animale/rata.mp3 | 3,02 s | −2,6 / −20,5 dB | 5 sunete scurte, nazale (~170 Hz cu armonice) = mac-mac | da |
+  | animale/vaca.mp3 | 3,02 s | −8,3 / −18,4 dB | un singur sunet lung, grav (~147 Hz) = muu | da |
+  | instrumente/pian, toba, vioara | 3,63 s | 0 … −8,4 dB | note clare / bătăi egale / arcuș | da (`pian-dreapta`, `toba-stanga` sunt aceleași note în stereo, pentru jocul cu urechile) |
+  | jucarii/clopotel, xilofon; natura/ploaie, tunet, vant | 3,62 s | −0,4 … −5,9 dB | clinchet / note / foșnet fără notă / bubuit grav / suflu | da |
+  | muzeu/animale/lupul.mp3 | 4,05 s | **−21,5** / −31,0 dB | urlet lung | da, dar **încet**: cu ~20 dB sub celelalte |
+  | muzeu/animale/albina-melifera.mp3 | 3,03 s | −16,2 / **−39,9** dB | bâzâit continuu | da, dar **încet** |
+
+  Ce rămâne: urechea unui om (o dată, ~2 minute) pentru că analiza arată forma sunetului, nu „ce animal” e; și o hotărâre
+  pentru Flavian: lupul și albina sunt mult mai încete decât celelalte la „🔊 Al cui e sunetul?” pe videoproiector (se pot
+  ridica la −3 dB cu ffmpeg `loudnorm`/`volume`, fără sunet nou; nu am schimbat fișierele).
 - [x] **Hotărât de Flavian (29.12.2026)**: butoanele de mișcare și fără programul pe an: **„Da”**. Făcut: pe pagina grupei,
   banda **🤸 Pauză de mișcare** (🐸 Mișcă-te ca…, 🗿 Statuile) apare imediat, la orice grupă, și e înlocuită de „Azi la grupă”
   când se încarcă programul (care are aceleași butoane); dacă programul nu se încarcă, banda rămâne. La after-school, aceleași două
@@ -1087,11 +1278,15 @@ Reparate (v138):
 Rămase (mărunte, nu opresc lansarea):
 - [ ] Paginile fără drept deschise după adresă (animator la `/after-school/incasari`) arată în tăcere prima pagină, cu adresa
   neschimbată; la școală apare „🔒 Nu aveți acces”. De făcut la fel?
-- [ ] Datele demo de azi (sosiri 12–13, două plecări la 15:40, bifele turei) sunt scrise pentru toată ziua: o prezentare
-  dimineața arată sosiri „din viitor”, iar o plecare notată acum dă „Ora plecării este înaintea sosirii”.
-- [ ] 📒 Sugestia de la învățătoare rămâne la copil și după ce tema la materia ei e notată (nu se vede că a fost folosită).
+- [x] Datele demo de azi (sosiri 12–13, două plecări la 15:40, bifele turei) sunt scrise pentru toată ziua: o prezentare
+  dimineața arată sosiri „din viitor”, iar o plecare notată acum dă „Ora plecării este înaintea sosirii”. ✅ (val1b) La
+  refacerea demo-ului se scoate ce ar fi după ora României de acum (sosiri, prezența lor, plecări, bifele turei).
+- [x] 📒 Sugestia de la învățătoare rămâne la copil și după ce tema la materia ei e notată (nu se vede că a fost folosită).
+  ✅ (val1b) Dispare după notare (materia ei sau titlul în notă); apare „📒 Temele de la învățătoare sunt notate.”
 - [x] Expediția: alegerea hărții scria „37 de opriri” (cu pornirea), iar pe hartă „Oprirea 14 din 36”: acum 36, ca pe hartă.
-- [ ] Zilele libere (25–26 decembrie, 1 decembrie) nu sunt trecute în after-school-ul demo: decembrie are 23 de zile de masă.
+- [x] Zilele libere (25–26 decembrie, 1 decembrie) nu sunt trecute în after-school-ul demo: decembrie are 23 de zile de masă.
+  ✅ (val1b) Demo-ul are zilele libere legale ale anului școlar (30 noiembrie, 1 decembrie, 25–26 decembrie, 1–2 ianuarie, doar
+  luni–vineri), fără sosiri, prezență sau teme în ele.
 
 ## 🗂️ De discutat ulterior (Flavian: „reține-le și le discutăm când te mai întreb ce mai e de făcut”)
 - [ ] **Discul serverului** (1 GB, 14 copii de siguranță zilnice): pe o bază de câteva sute de MB se umple. Variante: mai
@@ -1140,14 +1335,16 @@ Reparate (v138):
   miezul nopții, ziua de ieri): acum ora României.
 - [x] „Am găsit 1 CNP-uri” la import → „Am găsit un CNP”; „jocul cu 8 întrebări” în programul săptămânii → jocul grupei v2.
 Rămase deschise (mărunte, nu opresc lansarea):
-- [ ] 🎲 Jocul grupei pe telefon (390 px): bara de sus ocupă trei rânduri și scena se derulează; e gândit pentru proiector
-  și tablă (la 1920 px încape tot). De făcut doar dacă educatoarele îl folosesc pe telefon.
+- [x] 🎲 Jocul grupei pe telefon (390 px): bara de sus ocupă trei rânduri și scena se derulează; e gândit pentru proiector
+  și tablă (la 1920 px încape tot). De făcut doar dacă educatoarele îl folosesc pe telefon. ✅ (val1b) Bara are două
+  rânduri mici (⛶ și ✕ doar cu iconița), variantele câte două pe rând: la 390 × 844 toți pașii încap fără derulare.
 - [ ] Programul săptămânii deschis din grupă scrie numărul din programul pe tot anul („Săptămâna 26”), nu locul din planul
   grupei (de exemplu a 16-a). De hotărât dacă arătăm locul din plan.
 - [ ] O pagină fără drept deschisă după adresă (de exemplu educatoarea la `/gradinita/stimulent`) arată prima pagină, dar
   adresa rămâne aceeași (cosmetic; serverul refuză datele).
-- [ ] În meniul biroului nu apar grupele (🧸 Grupele mele): ar cere datele grădiniței în aplicația școlii; se ajunge din
-  „🏠 Prima pagină”.
+- [x] În meniul biroului nu apar grupele (🧸 Grupele mele): ar cere datele grădiniței în aplicația școlii; se ajunge din
+  „🏠 Prima pagină”. ✅ (val1b) Meniul biroului grădiniței are grupele (o grupă direct, mai multe sub „🧸 Grupele mele”),
+  din răspunsul portalului (ținut în sesiune).
 - [ ] Scrierea cu AI a raportului de seară n-a fost încercată cu o cheie reală (fără cheie merge șablonul; erorile AI au
   mesaje clare).
 
@@ -1340,10 +1537,16 @@ Decizii (ale mele, cum a cerut „tu să decizi dificultatea”): 6 teme × 10 p
 blând; scene desenate în cod (fundaluri + personaje emoji animate), fără chipuri de oameni reali; doar acasă, deocamdată.
 - [x] 60 de povești: istorie, geografie, agricultură, păduri, faună, plante (`public/js/adevarate/`)
 - [x] Fila **🇷🇴 Adevărate** la Povești, scene animate, întrebări, steluțe și bănuți, „💡 Știai că?”; test; manual (v131)
-- [ ] (25.12) Extindere cerută: toată istoria românilor în ordinea timpului (40), istoria lumii (30), Biblia și credințele
+- [x] (25.12) Extindere cerută: toată istoria românilor în ordinea timpului (40), istoria lumii (30), Biblia și credințele
   lumii (20), „Cum funcționează?” (20); la final „Răspund la întrebări” sau „Doar am ascultat”. Flavian a dat ca
   inspirație paginile de Facebook Povăstorie, Paladin și „Stai cum” (Facebook nu se poate deschide de aici: poate trimite
-  capturi; conținutul rămâne scris de noi, original)
+  capturi; conținutul rămâne scris de noi, original).
+  ✅ Poveștile erau deja scrise (commit 2bc41a5, 160 în total, 9 teme); pe 31.12 am verificat și am încheiat: scenele de la
+  „Biblia și credințele lumii” nu mai desenează personaje (Noe, Moise, Iisus, Buddha, Rama, îngerii, Ganesha, Hanuman):
+  doar locuri, obiecte, lumini și animale; am scos numele oamenilor în viață (Tőkés, Aldrin, Berners-Lee); teste noi
+  (fără figuri la credințe, tema ascunsă la școală cu bifa 🕯️ scoasă, fără oameni în viață); manualul (acasă și școală).
+  Decizie: nu am adăugat alte 110 (ar fi dublat temele cerute); vocea: 5.319 propoziții în colecția `adevarate`, 5.303
+  înregistrate, 16 lipsă (566 de caractere: 5 din textele schimbate azi, 11 mai vechi).
 - [ ] Desene animate pentru scene, în locul celor din cod (Flavian, 26.12: „păstrăm așa deocamdată, dar după ce finalizăm
   vreau să încercăm să facem cu desene animate”): de încercat după cele trei module de mai jos (legătura cu părinții etc.).
 - [x] Aceleași povești și la școală, în „Cărți de citit” pentru clasă (Flavian, 26.12: „da, și la școală”): gata în v134
@@ -1772,8 +1975,12 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
      publicate în v115. Legătura e în direct (WebSocket), camerele stau în memoria serverului.
    - [x] Setarea părintelui „🌐 Jocul în direct cu prietenii” (23 dec.; pornită implicit): oprită, copilul nu trimite și nu
      primește invitații în direct (camere, duel live, șah live), verificat pe server; jocurile pe rând rămân.
-   - [ ] Rămâne: copiii dintr-o cameră sunt prieteni cu gazda,
-     dar nu neapărat între ei (se văd doar cu prenumele și inițiala).
+   - [x] Copiii dintr-o cameră sunt prieteni cu gazda, dar nu neapărat între ei: verificat (val1c, 31.12), nu am schimbat
+     nimic despre prietenie. Musafirii se văd doar cu prenumele, inițiala și avatarul (fără nume de familie, fără cod de
+     prieten), nu primesc lista prietenilor gazdei, nu pot invita și nu pot trimite pe nimeni acasă, își trimit doar reacțiile
+     din listă; camera se închide când pleacă gazda; după cameră nu își pot trimite nimic (reacțiile, țelul comun, duelurile,
+     jocurile online cer prietenia aprobată cu codul). Nu era nicio scurgere. Test: `test/grup-musafiri.test.js`; manual:
+     `familie-setari-joc`.
    Propunerea: https://claude.ai/artifact/ApYNa9NFCb21rZZSPFSmpP.
 4. [ ] Jocuri de cărți: Războiul, Macao, Șeptică (cu reguli explicate).
 5. [ ] Grădina mea + sezonul lunar.

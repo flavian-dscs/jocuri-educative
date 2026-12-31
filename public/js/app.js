@@ -28,7 +28,9 @@ const { unelte } = laCerere('./views/unelte.js', 'unelte');
 const { mascotaPagina } = laCerere('./views/mascota.js', 'mascotaPagina');
 const { expeditiePagina } = laCerere('./views/expeditie.js', 'expeditiePagina');
 const { piesePagina } = laCerere('./views/piese.js', 'piesePagina');
+const { cercetasPagina } = laCerere('./views/cercetas.js', 'cercetasPagina');
 const { experimentePagina } = laCerere('./views/experimente.js', 'experimentePagina');
+const { ghicitoriPagina } = laCerere('./views/ghicitori.js', 'ghicitoriPagina');
 const { povestiPagina } = laCerere('./views/povesti.js', 'povestiPagina');
 const { stelePagina } = laCerere('./views/stele.js', 'stelePagina');
 const { aziPagina } = laCerere('./views/azi.js', 'aziPagina');
@@ -131,7 +133,9 @@ const routes = [
   ['/clasa/:id/mascota', mascotaPagina],
   ['/clasa/:id/expeditie', expeditiePagina],
   ['/clasa/:id/piese', piesePagina],
+  ['/clasa/:id/cercetas', cercetasPagina],
   ['/clasa/:id/experimente', experimentePagina],
+  ['/clasa/:id/ghicitori', ghicitoriPagina],
   ['/clasa/:id/povesti', povestiPagina],
   ['/clasa/:id/stele', stelePagina],
   ['/clasa/:id/azi', aziPagina],
@@ -744,6 +748,26 @@ function layout(main, path, routeOrgId) {
   return h('div', { class: `layout ${meniuMic() ? 'meniu-mic' : ''}` }, sidebar, h('div', { class: 'coloana-main' }, h('div', { class: 'topbar-mobile' }, toggle, h('a', grMeniu ? { href: `/gradinita?org=${grMeniu.gid || grMeniu.id}`, class: 'logo-mobil' } : { href: '/', 'data-link': '', class: 'logo-mobil' }, h('img', { src: '/img/logo/skoolplay-text.webp', alt: 'sKOOLplay', width: '600', height: '122', loading: 'lazy' }))), baraSus(path), fileGrup(grupuri.find((g) => g.aici)), bandaExemplu(path), main));
 }
 
+/** 🧸 Grupele grădiniței în meniul biroului (testarea v138): aceleași ca „🧸 Grupele mele” din portal (grupele văzute de
+ *  rol), cerute o dată de la portalul grădiniței și ținute pe sesiune; fiecare grupă se deschide în portal (?org=). */
+function grupeGradinitaInMeniu(gid) {
+  const loc = h('div', { class: 'grupe-gradinita-meniu' });
+  const cheie = `je:grupe-gradinita:${gid}`;
+  const pune = (grupe) => {
+    const linkuri = grupe.map((x) => h('a', { href: `/gradinita/grupa/${x.id}?org=${gid}`, title: x.nume, class: 'nav-link' }, h('span', { class: 'ico' }, '🧸'), h('span', { class: 'nav-text' }, x.nume)));
+    loc.replaceChildren(...(linkuri.length > 1 ? [grupMeniu('grupe-gradinita', '🧸', 'Grupele mele', linkuri, false)] : linkuri));
+  };
+  let tinut = null;
+  try { tinut = JSON.parse(sessionStorage.getItem(cheie) || 'null'); } catch { /* fără sessionStorage */ }
+  if (Array.isArray(tinut)) pune(tinut);
+  else api.get(`/gradinita/${gid}`).then((d) => {
+    const grupe = (d.grupe?.length ? d.grupe : d.toate_grupele || []).map((x) => ({ id: x.id, nume: x.nume }));
+    try { sessionStorage.setItem(cheie, JSON.stringify(grupe)); } catch { /* rămâne doar pe pagina aceasta */ }
+    pune(grupe);
+  }).catch(() => { /* fără portal deschis sau fără drept: meniul rămâne fără grupe */ });
+  return loc;
+}
+
 /** Meniul pe paginile biroului unei grădinițe: biroul, contabilitatea și drumul înapoi în portalul grădiniței. */
 function meniuBirouGradinita(g, navLink, grup) {
   const base = `/scoala/${g.id}`;
@@ -767,6 +791,7 @@ function meniuBirouGradinita(g, navLink, grup) {
       ['/hrana', '💰', g.privat ? 'Situația lunară de plată' : 'Hrana pe lună', hrana],
       ['/stimulent', '💶', 'Stimulentul și „Masă sănătoasă”', hrana && !g.privat],
     ].filter((x) => x[3]).map(([cale, ico, text]) => h('a', { href: `/gradinita${cale}?org=${g.gid || g.id}`, title: text, class: 'nav-link' }, h('span', { class: 'ico' }, ico), h('span', { class: 'nav-text' }, text))),
+    grupeGradinitaInMeniu(g.gid || g.id),
     g.privat ? navLink(`${base}/pontaj`, '⏱️', g.role === 'profesor' ? 'Pontajul meu' : 'Pontajul') : null,
     g.privat ? null : grup('birou', '🗂️', g.structura ? 'Biroul școlii coordonatoare' : 'Biroul grădiniței', [
       contabil ? navLink(`${base}/birou`, '🏠', 'Panoul biroului') : null,
@@ -844,6 +869,11 @@ function clasaDinAdresa(path) {
   const m = path.match(/^\/clasa\/(\d+)/);
   return m ? Number(m[1]) : null;
 }
+/** Clasa din adresă (/clasa/7/…), dacă e printre clasele omului deja citite (pentru „❔ Cum fac?”: articolele clasei). */
+function clasaDeschisa(path) {
+  const id = clasaDinAdresa(path);
+  return id ? claseCache.clase?.find((c) => c.id === id) || null : null;
+}
 function meniuClasa(orgId, path, navLink) {
   const din = clasaDinAdresa(path);
   if (din) localStorage.setItem(`je:clasa:${orgId}`, String(din));
@@ -874,7 +904,9 @@ function meniuClasa(orgId, path, navLink) {
       navLink(`${b}/mascota`, '🐣', 'Mascota clasei'),
       navLink(`${b}/expeditie`, '🧭', 'Expediția clasei'),
       navLink(`${b}/piese`, '🔧', 'Piese de construit'),
+      navLink(`${b}/cercetas`, '🏕️', 'Cercetaș'),
       navLink(`${b}/experimente`, '🧪', 'Experimentele lui Labo'),
+      navLink(`${b}/ghicitori`, '🤔', 'Ghicitori'),
       titlu('Lecții și teme'),
       navLink(`${b}/planificare`, '📅', 'Planificarea calendaristică'),
       navLink(`${b}/recapitulare`, '🔁', 'Recapitularea de azi'),
@@ -985,7 +1017,7 @@ function baraSus(path) {
       procent,
       h('button', { class: 'btn btn-sm', title: 'Scris mai mare', 'aria-label': 'Scris mai mare', onclick: () => schimba(1) }, 'A+'),
       butoaneAcces(),
-      path === '/manual' ? null : h('button', { class: 'btn btn-sm buton-cum-fac', title: 'Cum fac? Articolele din manual pentru pagina aceasta', onclick: () => import('./views/manual.js').then((m) => m.cumFac(match(path)?.pattern, m.ctxManual(state))) }, h('span', { 'aria-hidden': 'true' }, '❔'), h('span', { class: 'acces-text' }, 'Cum fac?')),
+      path === '/manual' ? null : h('button', { class: 'btn btn-sm buton-cum-fac', title: 'Cum fac? Articolele din manual pentru pagina aceasta', onclick: () => import('./views/manual.js').then((m) => m.cumFac(match(path)?.pattern, { ...m.ctxManual(state), clasa: clasaDeschisa(path)?.grade ?? null })) }, h('span', { 'aria-hidden': 'true' }, '❔'), h('span', { class: 'acces-text' }, 'Cum fac?')),
       state.user.is_superadmin ? null : h('button', { class: 'btn btn-sm buton-ghid', title: 'Ghidul de pornire: vă arăt din nou unde sunt lucrurile', onclick: () => pornesteGhid(state.user.id) }, h('span', { 'aria-hidden': 'true' }, '❓'), h('span', { class: 'acces-text' }, 'Ghid'))));
 }
 

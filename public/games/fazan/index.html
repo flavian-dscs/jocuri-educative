@@ -27,12 +27,13 @@
   .panouri.solo { grid-template-columns: 1fr; }
   .panouri.solo .panou.right { display: none; }
   .runda .tu { color: var(--rosu); }
+  /* pe telefon (acasă sau la școală): cele două panouri încap unul lângă altul */
   @media (max-width: 520px) {
-    html.acasa .panouri { gap: 8px; }
-    html.acasa .panou { padding: 8px 6px; }
-    html.acasa .panouri:not(.solo) .litere { gap: 3px; }
-    html.acasa .panouri:not(.solo) .litere span { width: 25px; border-width: 2px; font-size: 1rem; border-radius: 7px; }
-    html.acasa .panou .info { font-size: .8rem; text-align: center; }
+    .panouri { gap: 8px; }
+    .panou { padding: 8px 6px; }
+    .panouri:not(.solo) .litere { gap: 3px; }
+    .panouri:not(.solo) .litere span { width: 25px; border-width: 2px; font-size: 1rem; border-radius: 7px; }
+    .panou .info { font-size: .8rem; text-align: center; }
   }
 </style>
 <script src="/js/emoji-rezerva.js" defer></script>

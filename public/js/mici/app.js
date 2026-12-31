@@ -1,23 +1,14 @@
-// 🧸 Acasă 3–6 ani: aplicația copiilor mici. Pagina ei (/mici) nu încarcă nimic din aplicația de școală
-// (familie.js, jocurile claselor, lecțiile): doar uneltele comune (ui.js, Kooli) și modulele din public/js/mici/.
-//
-// Cum arată (după cercetare, docs/gradinita/C-acasa-3-6-ani.md):
-// - fără text de citit pentru copil: totul e imagine mare și vocea lui Kooli (doar propoziții înregistrate);
-//   👂 repetă ce a spus Kooli; 🔒 (ținut apăsat 3 secunde, apoi PIN-ul) duce la părinte;
-// - ☀️ soarele coboară pe cer cât se folosesc minutele zilei; la final, activitatea începută se termină,
-//   apoi soarele apune: „Gata! La revedere!” (un ritual, nu o tăiere bruscă);
-// - ▶ drumul zilei: 6 trasee de câte 4 pași, câte unul pe zi (o poveste, jocuri din 🎪, o construcție din 🧱…;
-//   drum-date.mjs; pe tema grupei, dacă e legat de grădiniță) și, dacă părintele lasă joaca liberă, cele 8 căsuțe
-//   (🎪 Joacă are 7 jocuri: puzzle, umbre, perechi, orchestra, mișcare, statuile, misiuni prin casă; joaca.js;
-//   🧱 Construim e Atelierul de construit: liber, „Fă ca mine” și construcțiile păstrate; atelier.js;
-//   🧪 Experimente: experimentele lui Labo pe ecran și fișa „Facem împreună acasă” pentru părinte; experimente/mici.mjs);
-// - 🌉 „Azi la grădiniță”: dacă părintele a legat copilul de grupa lui de la grădiniță, tema de azi a grupei și 1–2 jocuri
-//   pe aceeași temă (azi-gradinita.mjs); de la grădiniță vin doar tema și ziua;
-// - 🌙 povestea de noapte (doar sunet), după regulile de pe server;
-// - 🌼 Poienița lui Kooli și 📒 Albumul (poienita.js): după o activitate terminată, uneori apare ceva nou (o surpriză,
-//   nu o plată anunțată); nimic nu se ofilește și nu dispare. Părintele are 🧲 Fișa de frigider (frigider.js).
+// 🧸 Acasă 3–6 ani (/mici): nu încarcă nimic din aplicația de școală, doar ui.js, Kooli și public/js/mici/.
+// Cum arată (docs/gradinita/C-acasa-3-6-ani.md):
+// - pentru copil, imagini mari și vocea lui Kooli (doar propoziții înregistrate); 👂 repetă; 🔒 (3 s + PIN) → părintele;
+// - ☀️ soarele coboară cât se folosesc minutele; la final, activitatea se termină și „Gata! La revedere!”;
+// - ▶ drumul zilei (drum-date.mjs: 6 trasee de 4 pași, pe tema grupei dacă e legat) și cele 8 căsuțe de joacă
+//   liberă (🎪 joaca.js, 7 jocuri; 🧱 atelier.js; 🧪 experimente/mici.mjs);
+// - 🌉 „Azi la grădiniță” (azi-gradinita.mjs): de la grădiniță vin doar tema și ziua; 🌙 povestea de noapte (sunet);
+// - 🌼 Poienița și 📒 Albumul (poienita.js): uneori, după o activitate, o surpriză; nimic nu se ofilește;
+// - părintele: 📚 Împreună, 🧲 Fișa de frigider, 🎒 Gata pentru clasa pregătitoare (încărcate doar când se deschid).
 // Fără bănuți, magazin, clasamente, chat sau reclame: oferta Premium o vede doar părintele, în setări.
-import { h } from '../ui.js';
+import { h, alCui } from '../ui.js';
 import * as Kooli from '../kooli.js';
 import { arataEmotie } from '../emotii.js';
 import { api } from './api.js';
@@ -25,7 +16,7 @@ import { SPUNE } from './date.mjs';
 import { drumulZilei, ziRo, descrieDrum } from './drum-date.mjs';
 import { spune, opreste, vorbitor, ton } from './voce.js';
 import { joc } from './jocuri.js';
-import { tineApasat } from './noapte.js';
+import { tineApasat } from './tine-apasat.mjs';
 import { stat, carligPremium } from '../stat.js';
 import { pazaProfil } from '../un-dispozitiv.mjs';
 
@@ -83,7 +74,7 @@ function profilPreluat(prenume) {
   inActivitate = false;
   pagina(h('div', { class: 'm-card' },
     h('div', { class: 'm-mare' }, '📱'),
-    h('p', {}, `Profilul lui ${prenume || COPIL.first_name} s-a deschis pe alt dispozitiv.`),
+    h('p', {}, `Profilul ${alCui(prenume || COPIL.first_name, COPIL.gender)} s-a deschis pe alt dispozitiv.`),
     h('button', { class: 'm-btn mare', type: 'button', onclick: () => (pazesteProfilul(), acasa()) }, '▶ Continuă aici'),
     h('button', { class: 'm-link', type: 'button', onclick: () => laFamilie() }, '← Alt profil')));
 }
@@ -99,7 +90,7 @@ function pagina(...copii) {
 }
 const faraInternet = (reia) => pagina(h('div', { class: 'm-card' }, h('div', { class: 'm-mare' }, '📡'), h('button', { class: 'm-btn mare', type: 'button', 'aria-label': 'Încearcă din nou', onclick: reia }, '🔄')));
 
-// ------------------------------------------------------------------ timpul zilei (☀️)
+// ── timpul zilei (☀️)
 async function puls() {
   if (!inActivitate || document.visibilityState !== 'visible' || !STARE) return;
   try {
@@ -125,7 +116,7 @@ function soare() {
 }
 const cer = () => (soareEl = h('div', { class: 'm-cer', 'aria-hidden': 'true' }, h('span', { class: 'm-soare' }, '☀️')), soare(), soareEl);
 
-// ------------------------------------------------------------------ bara de sus și Kooli
+// ── bara de sus și Kooli
 function lacat() {
   const b = h('button', { class: 'm-lacat', type: 'button', 'aria-label': 'Pentru părinți: țineți apăsat' }, '🔒');
   tineApasat(b, 3000, () => (opreste(), laFamilie('?zona=1')));
@@ -139,7 +130,7 @@ function kooli(px) {
 }
 const bucurie = (mare = false) => kooliMic?.isConnected && arataEmotie(kooliMic, 'kooli', mare ? 'fericit' : 'bravo', { apoi: 1800, mare: false });
 
-// ------------------------------------------------------------------ acasă
+// ── acasă
 const CASUTE = [
   ['povesti', '📖', 'Povești'],
   ['gandesc', '🧩', 'Gândesc'],
@@ -148,6 +139,7 @@ const CASUTE = [
   ['colorez', '🎨', 'Colorăm'],
   ['joaca', '🎪', 'Joacă'],
   ['atelier', '🧱', 'Construim'],
+  ['cercetas', '🏕️', 'Cercetaș'], // 🏕️ siguranța în natură (cercetas/mici.mjs)
   ['experimente', '🧪', 'Experimente'], // 🧪 Experimentele lui Labo (experimente/mici.mjs)
   ['codare', '🚗', 'Codăm'], // de la 5 ani
 ];
@@ -164,7 +156,7 @@ function acasa(prima = false) {
     h('header', { class: 'm-sus' }, lacat(), cer(), btnUreche()),
     h('div', { class: 'm-kooli m-kooli-rand' },
       h('button', { class: `m-poienita-btn ${noi ? 'nou' : ''}`, type: 'button', 'aria-label': 'Poienița lui Kooli', onclick: () => deschidePoienita() }, '🌼'),
-      kooli(120), h('span')),
+      kooli(120), STARE.gata_cp ? h('button', { class: 'm-poienita-btn', type: 'button', 'aria-label': 'Gata de școală', onclick: () => gataCp('copil') }, '🎒') : h('span')),
     COPIL.ziua_azi ? ziuaMea() : null, // 🎂 de ziua lui (dacă părintele a pus-o): tort, baloane și „La mulți ani!”
     STARE.gradinita ? cardGradinita() : null,
     butonSezon(), // 🌸 sărbătoarea care vine (Mărțișorul, 1 Iunie…): sezon/mici.js, la nevoie
@@ -224,7 +216,7 @@ function butonSezon() {
   return loc;
 }
 
-// ------------------------------------------------------------------ 🌉 Azi la grădiniță
+// ── 🌉 Azi la grădiniță
 let aziGr = null; // { cheie, zi } ziua de azi, încărcată o dată
 async function ziuaGradinitei() {
   const g = STARE.gradinita;
@@ -370,6 +362,10 @@ async function deschide(id, laFinal = () => acasa(), extra = {}) {
     const { atelierEcran } = await import('./atelier.js');
     return activitate((loc, o) => atelierEcran(loc, { ...o, ...extra, laFinal }));
   }
+  if (id === 'cercetas') {
+    const { cercetasMici } = await import('../cercetas/mici.mjs');
+    return activitate((loc, o) => cercetasMici(loc, { ...o, ton, laFinal }));
+  }
   if (id === 'codare') {
     const { codareEcran } = await import('../codare/ecran.mjs');
     return activitate((loc) => codareEcran(loc, { copil: COPIL, api, mic: true, inapoi: () => acasa(), confetti: () => bucurie(true) }));
@@ -380,7 +376,7 @@ async function deschide(id, laFinal = () => acasa(), extra = {}) {
   }
 }
 
-// ------------------------------------------------------------------ ▶ drumul zilei: 6 trasee, câte unul pe zi (drum-date.mjs)
+// ── ▶ drumul zilei: 6 trasee, câte unul pe zi (drum-date.mjs)
 // Traseul vine din ziua de azi (la fel pentru frați și pe orice dispozitiv) și, dacă e legat copilul, din tema grupei.
 const drumulDeAzi = () => drumulZilei(ziRo(), STARE?.gradinita?.saptamana || null);
 const cheieDrum = () => `mici:drum:${COPIL.id}:${ziRo()}`;
@@ -427,7 +423,7 @@ function finalDrum(n) {
   spune(SPUNE.felicitari);
 }
 
-// ------------------------------------------------------------------ finalul zilei și seara
+// ── finalul zilei și seara
 function gataPeAzi() {
   inActivitate = false;
   clearTimeout(asteptare);
@@ -475,7 +471,7 @@ async function noapte() {
   });
 }
 
-// ------------------------------------------------------------------ ⚙️ setările părintelui (după PIN, în zona părintelui)
+// ── ⚙️ setările părintelui (după PIN, în zona părintelui)
 // 📚 „Împreună”: conținutul de citit de părinte cu copilul (se încarcă doar când e deschis)
 async function deschideImpreuna() {
   const { impreuna } = await import('./impreuna.js');
@@ -487,6 +483,9 @@ async function deschideFrigider() {
   const { frigider } = await import('./frigider.js');
   frigider({ copil: COPIL, api, inapoi: () => setariParinte(), arata: (el) => (pagina(el), document.body.classList.add('m-adult')) });
 }
+// 🎒 Gata pentru clasa pregătitoare (gata-cp.js): pagina părintelui și abțibildurile copilului
+const gataCp = (f) => (f === 'copil' && !maiPoate() ? gataPeAzi()
+  : import('./gata-cp.js').then((m) => m[f]({ COPIL, api, pagina, activitate, deschide, spune, ton, casuteDeschise, setariParinte })));
 
 /**
  * 🌉 Azi la grădiniță: părintele lipește linkul paginii copilului de la grădiniță, vede al cui e și bifează acordul.
@@ -658,6 +657,10 @@ async function setariParinte(mesaj = null) {
       h('h2', {}, '🧲 Fișa de frigider'),
       h('p', {}, `Din fiecare vineri: ce a făcut ${nume} în săptămâna aceasta, o fișă de tipărit legată de tema săptămânii și 3 întrebări de pus la masă.`),
       h('button', { class: 'm-btn', type: 'button', onclick: () => deschideFrigider() }, '🧲 Deschideți fișa')),
+    (COPIL.varsta || s.varsta) >= 5 ? h('section', { class: 'm-set' },
+      h('h2', {}, '🎒 Gata pentru clasa pregătitoare'),
+      h('p', {}, `8 săptămâni, câte o activitate scurtă pe zi, și lista „Ce știe deja ${nume}”, fără note.`),
+      h('button', { class: 'm-btn', type: 'button', onclick: () => gataCp('parinte') }, '🎒 Deschideți drumul')) : null,
     h('section', { class: 'm-set' },
       h('h2', {}, 'Vârsta'),
       h('p', {}, 'Jocurile se potrivesc vârstei: câte imagini sunt de ales, până la cât se numără, ce întrebări apar.'),
@@ -669,7 +672,7 @@ async function setariParinte(mesaj = null) {
       s.premium ? null : h('p', { class: 'm-mic' }, '20 de minute pe zi sunt în Premium.')),
     h('section', { class: 'm-set' },
       h('h2', {}, 'Joaca liberă'),
-      h('p', {}, `Căsuțele pe care ${nume} le alege singur(ă): Povești, Gândesc, Numărăm, Animale, Colorăm, Joacă (puzzle, umbre, perechi, orchestra, jocuri de mișcare și misiuni prin casă), Construim (atelierul cu piese) și Experimente.`),
+      h('p', {}, `Căsuțele pe care ${nume} le alege singur${COPIL.gender === 'F' ? 'ă' : ''}: Povești, Gândesc, Numărăm, Animale, Colorăm, Joacă (puzzle, umbre, perechi, orchestra, jocuri de mișcare și misiuni prin casă), Construim (atelierul cu piese) și Experimente.`),
       alegere(['mereu', 'dupa_drum', 'oprita'], s.setari.joaca_mod || (s.setari.joaca_libera ? 'mereu' : 'oprita'), (v) => salveaza({ joaca_mod: v }),
         (v) => ({ mereu: 'Mereu deschise', dupa_drum: 'După drumul zilei', oprita: 'Oprite' })[v]),
       s.setari.joaca_mod === 'dupa_drum'
@@ -684,7 +687,7 @@ async function setariParinte(mesaj = null) {
       h('p', { class: 'm-mic' }, 'Povestea de noapte nu intră în minutele zilei: are doar sunet, iar ecranul se întunecă încet.')),
     culcare ? h('section', { class: 'm-set' },
       h('h2', {}, '🌙 Ora de culcare'),
-      h('p', {}, `De la ora aleasă și până dimineață, jocurile lui ${nume} se închid: rămâne doar povestea de noapte, apoi Kooli spune „Noapte bună!”.`),
+      h('p', {}, `De la ora aleasă și până dimineață, jocurile ${alCui(nume, COPIL.gender)} se închid: rămâne doar povestea de noapte, apoi Kooli spune „Noapte bună!”.`),
       alegere([null, ...culcare.culcare_opt], culcare.alese.culcare ?? null, (v) => salveazaOra({ culcare: v }), (v) => (v ? `de la ${ora(v)}` : 'Oprită')),
       culcare.alese.culcare ? h('div', {}, h('p', {}, 'Se redeschide dimineața la:'),
         alegere(culcare.trezire_opt, culcare.alese.trezire, (v) => salveazaOra({ trezire: v }), ora)) : null) : null,

@@ -81,11 +81,22 @@ aplicația.”
 3. **Clasa mea (învățător/diriginte)**
    - Clasele mele, elevii, codurile
    - Lecțiile animate: alegerea, nivelurile, pe tablă
-   - Jocurile la clasă: echipe, pornire, rezultate
+   - Jocurile la clasă: echipe, pornire, rezultate; pe telefonul ținut drept, duelurile pe ecranul împărțit au jumătățile una sub alta
+   - 🔁 Amestecul săptămânii: exact câte o întrebare din fiecare lecție, fără întrebările care revin; Escape Classroom cu câte o
+     cifră pe lecție, Statuile cu câte o rundă pe lecție (`clasa-amestecul-saptamanii`, testarea r. 727)
+   - 🧩 Formatele noi de întrebări: la „🔢 Ordonează” și propoziții din cele 372 de cărți de citit (doar cele clare, fără voce
+     nouă); acasă, online, formatele merg la fel pe ambele telefoane (`clasa-formate-intrebari`, `familie-jocurile-clasei`)
    - Limbile străine: engleză (programă), franceză, germană, spaniolă, italiană (extracurricular)
    - Întrebările: banca, întrebările mele, împărtășirea
-   - Steluțele clasei, planul zilei, provocarea zilnică, 🧭 Expediția clasei pe hartă și pașii adăugați de mână (`clasa-expeditie`, `clasa-expeditie-pasi`, v138)
+   - Steluțele clasei, planul zilei, provocarea zilnică, 🧭 Expediția clasei pe hartă și pașii adăugați de mână (`clasa-expeditie`, `clasa-expeditie-pasi`, v138;
+     opririle mari pe telefon și ziua României pentru pași)
+   - Amestecul de vineri: fără îndemn în vacanțe și zile libere (`clasa-amestecul-saptamanii`); formatele noi: fără purtări urâte propuse la
+     „Adevărat sau nu?”, coșurile pe nume (`clasa-formate-intrebari`)
+   - 🧭 Harta greșelilor, cu unitatea „🗓️ Pachete de sezon” la Tradiții românești (`elevi-harta-greselilor`)
    - 🌸 Pachetele de sezon în jocuri, provocare și teme (`clasa-pachete-sezon`, v139)
+   - 🤔 Ghicitori pe tablă: nivelul clasei sau oricare din cele 8 (3 ani → clasa a IV-a), o ghicitoare mare, 💡 indiciul,
+     „👀 Arată răspunsul” cu desenul, ecran mare; fără date despre elevi, fără asistent (`clasa-ghicitori`, după v148)
+   - 🏕️ Cercetaș pe tablă: siguranța în natură pe teme (fișe cu desene, clip scurt cu Kooli, întrebări cu toată clasa, ideea de weekend pentru familii; nu se salvează nimic despre elevi) (`clasa-cercetas`, după v148)
    - Tema pentru acasă și legătura cu părinții
    - Testele de unitate, calificativele, diplomele
    - Pregătirea pentru Evaluarea Națională (II și IV): testele de antrenament, punctajele pe itemi, raportul
@@ -102,10 +113,11 @@ aplicația.”
      `birou-documente-generate`, v129)
    - Raportarea
 5. **Biroul școlii (secretariat, contabilitate, personal de proiect)**: vezi articolele de mai jos
-   - 💼 Unde sunt în meniu: grupurile „Biroul școlii” și „Contabilitate”, filele de sus (`birou-meniu-grupuri`, v129)
+   - 💼 Unde sunt în meniu: grupurile „Biroul școlii” și „Contabilitate”, filele de sus (`birou-meniu-grupuri`, v129);
+     profesorul care deschide biroul după adresă vede doar Pontajul, Plata cu ora și Clasele mele (C-22, `birou-profesor`)
    - 📚 Cine citește poveștile acasă: Geo, la toate poveștile, fără alegerea vocii (`familie-povesti-voce`, v131; Geo peste tot din 30.12.2026)
    - 🎨 Poveștile ilustrate ca o carte: desen pe fiecare pagină (personaje cu stări, decor, zi/seară/noapte), carte deschisă pe ecran culcat, desen sus pe telefon ținut drept ; toate poveștile: noapte bună, cărți cu întrebări, povești adevărate și ale celor mici (`familie-povesti-ilustrate`, v148)
-   - 🇷🇴 Poveștile adevărate: istoria românilor și a lumii, natura României, Biblia și credințele, cum funcționează lucrurile (`familie-povesti-adevarate`, v131)
+   - 🇷🇴 Poveștile adevărate: istoria românilor și a lumii, natura României, Biblia și credințele, cum funcționează lucrurile (`familie-povesti-adevarate`, v131). 160 de povești în 9 teme: Istoria românilor 40 (în ordinea timpului), Istoria lumii 30, Biblia și credințele lumii 20, Cum funcționează? 20, câte 10 despre munți și ape, câmp, păduri, animale, plante; aceleași la școală, în „📚 Cărți de citit” (`clasa-povesti`). La școală, tema „Biblia și credințele lumii” și poveștile despre sărbătorile religioase se ascund când directorul scoate bifa „🕯️ Sărbătorile religioase…”; acasă se vede tot. Scenele credințelor: doar locuri, obiecte, lumini și animale, fără personaje religioase desenate (nici profeți, zeități sau îngeri); fără oameni în viață numiți. Test: `test/povesti-adevarate.test.js`.
    - 📚 Datele de exemplu din Contabilitate: ce sunt, banda, cine le pune și le șterge (`birou-date-exemplu`, v129)
    - 🗄️ Documentele biroului: încărcarea pe categorii și luni, categoriile proprii (`birou-documente-birou`,
      `birou-documente-categorii`)
@@ -115,26 +127,69 @@ aplicația.”
    - ✍️ Semnarea pontajului de director și retragerea semnăturii (`birou-pontaj-semnez`)
 7. **Familia (aplicația de acasă)**: manualul de acasă, separat (`art-familie.js`, din v128; din v135 nu mai e în manualul școlii)
    - Contul de familie și primul copil; PIN-ul părintelui
-   - Timpul pe zi și ora de culcare
-   - Setările copilului (jocul în direct cu prietenii, 🎤 Repetarea la microfon)
+   - Timpul pe zi și ora de culcare (`familie-timp`: culcarea de la 19:00 la 22:00, trezirea 6:00–8:00, implicit 7:00; ecranul „Noapte bună”
+     cu cel mult 3 povești de noapte bună în seara aceea; manualul spune exact ce e pe ecran, testarea E-11)
+   - Setările copilului (jocul în direct cu prietenii, 🎤 Repetarea la microfon); camerele în direct: musafirii care nu sunt
+     prieteni între ei se văd doar cu prenumele și inițiala, doar reacții din listă, nicio legătură după cameră (`familie-setari-joc`)
+   - 📖 Citesc cu voce tare (pilot, 6–10 ani, după v148): oprit până îl pornește părintele din ⚙️ Setări, cu explicația că
+     recunoașterea o face serviciul browserului / telefonului (pe Android și în Chrome sunetul poate ajunge la Google, pe iPhone
+     la Apple; pe unele dispozitive, direct pe dispozitiv) și cu bifa „Am citit și sunt de acord”; nimic înregistrat, la server
+     doar numerele (ziua, cartea, cuvinte, acuratețea, cuvinte pe minut); graficul săptămânii doar pentru părinte, oprire și
+     ștergerea rezultatelor (`familie-citesc-voce-pornire`). Copilul: cărțile de citit pe clase, cuvintele verzi pe rând,
+     „🔁 Mai încearcă” la cuvintele sărite (fără roșu), „🔊 Ascultă” doar cu înregistrarea existentă, steluțe și „Bravo, ai citit
+     tot!”; fără recunoașterea vocii: „Pe acest telefon nu merge încă” și poveștile obișnuite (`familie-citesc-voce-copil`).
+     Test: `test/citire-voce.test.js`.
+   - 🎯 Nivelul potrivit și la Întrebări cu Kooli, Bătălia Culorilor, Grădina, timpul câștigat, Marea provocare și casele din
+     Orașul Isteț; nu și la CP (exercițiile lecțiilor n-au variante mai ușoare / mai grele) (`familie-nivel-potrivit`)
+   - Ferestrele de confirmare ale aplicației (în locul celor ale browserului), întoarcerea după un joc cu un prieten acolo de
+     unde a plecat copilul, butoanele lecțiilor animate mai mari pe telefonul ținut drept, bara demo pe telefon ca un buton mic
+     la marginea din dreapta (testarea E-05…E-12)
    - Premium (pe copil, cu reducerile pentru frați după promoție; un profil de copil pe un singur dispozitiv o dată); duelul live părinte–copil; prietenii copilului
    - „🧭 Harta mea”, „📊 Săptămâna”, bănuții, promisiunea, legarea de școală, mesajele
+   - 🔔 Notificările de pe pagina părinților cu linkul de la învățător, cu ✉️ rezumatul zilei pe email pentru cei fără telefon abonat (`familie-notificari-link`, după v148)
    - 🏙️ Orașul sKOOLplay și casele personajelor de pe Strada personajelor (`familie-oras`, v129)
+   - 🎓 Școala jocurilor: domino, Sudoku, integrame și jocurile de masă în doi (Moara, Mancala, Pătrățelele, Damele, Cinci la rând,
+     Perechi): lecțiile „Cum se joacă?”, Kooli pe 3 niveluri care joacă pe telefon, jocul în doi pe același telefon, insigna,
+     bănuții cu partida rejucată pe server; Damele pe 8 × 8, cu săritura obligatorie (`familie-scoala-jocuri`)
    - Acasă 3–6 ani: ecranul celor mici (`familie-mici`), 🎪 Joacă (`familie-mici-joaca`), ▶ drumul zilei (`familie-mici-drum`, v139), 📚 Împreună (`familie-mici-impreuna`),
      🌼 Poienița lui Kooli și 📒 Albumul (`familie-mici-poienita`, v138), 🧲 Fișa de frigider (`familie-mici-frigider`, v138)
+   - 📖 Poveștile de 5 și 6 ani în 📚 Împreună (36 + 36, câte una pe săptămână, mai lungi, cu „🧩 Problema de rezolvat” și „🤔 Ce ai fi făcut tu?”; în `familie-mici-impreuna`)
+   - 🎒 Gata pentru clasa pregătitoare (5–6 ani): 8 săptămâni × 5 activități scurte, fișele de trasat, lista „Ce știe deja” (🌱 / 🌳, doar părintele) și abțibildurile copilului din 🎒 (`familie-mici-gata-cp`)
    - Unde e ajutorul: **📘 Ajutor** în zona părintelui, **📘 Cum încep?** pe ecranul de intrare
-   - 🧱 Atelierul de construit al copilului de 3–6 ani: liber, „Fă ca mine”, construcțiile păstrate (`familie-mici-atelier`, v138)
-   - 🌉 „Azi la grădiniță”: legarea copilului mic de grupa lui, ce trece spre acasă, desfacerea (`familie-mici-gradinita`, v138)
+   - 🧱 Atelierul de construit al copilului de 3–6 ani: liber, „Fă ca mine”, construcțiile păstrate (`familie-mici-atelier`, v138);
+     🧊 Construiesc în 3D (piese mari desenate, fără text) și 🐾 „Cine locuiește aici?”: animalul din 📒 Album se mută în casa construită (după v148)
+   - 🌉 „Azi la grădiniță”: legarea copilului mic de grupa lui, ce trece spre acasă, desfacerea (`familie-mici-gradinita`, v138); ziua exactă din programul grupei (după v148)
+   - 🎒 After-school: „📚 Continuați acasă”, materiile temelor de la after-school spre harta copilului (`familie-after-school`, după v148)
    - 🌸 De sezon acasă: runda din Hai la joacă, butonul celor mici, planșele din Atelier (`familie-sezon`, v139)
+   - 🤔 Ghicitori (444, de la 3 ani la clasa a IV-a): acasă 6–10 ani cu „Alege” sau „Scrie” pe tastatura mare, indiciu, răspunsul
+     după 2 încercări, progresul pe nivel, bănuții verificați pe server (cel mult 10 pe zi), 6 abțibilduri (`familie-ghicitori`);
+     la cei mici, în 🎪 Joacă: ghicitoarea în bula lui Kooli și desenul de atins (`familie-mici-ghicitori`) (după v148)
+   - 🏕️ Cercetaș (6–10 ani și căsuța 🏕️ de la /mici): fișe cu desene, clipuri scurte, mini-test, insigna temei (bănuți doar la școlari, o dată pe temă, cel mult 4 pe zi), „🌲 Cercetașul de weekend” și „✓ Am făcut-o” în zona părintelui (`familie-cercetas`, după v148)
 8. **Invită un coleg** și perioada gratuită a școlii
 9. **Contul meu**: date, parolă, notificări
+   - 🌐 Cum schimb limba aplicației (`scoala-limba`, `familie-limba`, `gradinita-limba`, `after-school-limba`): maghiara e tradusă aproape toată, după glosarul din `docs/limbi.md`; nota din articol: o citește un vorbitor nativ înainte să o folosească școlile; la școală, textul documentelor oficiale (adeverințe, articole bugetare) rămâne în română
 10. **Ce e nou** (pe versiuni)
 11. **Portalul grădiniței** (separat, `art-gradinita.js`, v135): biroul, programul pe 13 săptămâni, ideile de activități, raportul de seară, porțiile pentru mâine, hrana pe lună, primii pași, copiii din Excel, prezența, prezența pe lună, anunțurile,
     cererile părinților, meniul și alergiile, linkul părinților, pagina părinților de la grădiniță, sosirea și plecarea (v138), dimineața grupei (v138), opționalele la grădinița privată și plățile primite (v138), notificările familiei (v138),
-    jurnalul de observații, fișa de apreciere și ciorna Raportului descriptiv (v138), acordurile părinților, stimulentul și „Masă sănătoasă”, trusa de pornire (v138), înscrierile online și lista de așteptare, la grădinița privată (v138); 🌟 zilele de sărbătoare în anul grupei (`gradinita-zile-sarbatoare`, v139)
+    jurnalul de observații, fișa de apreciere și ciorna Raportului descriptiv (v138), acordurile părinților, stimulentul și „Masă sănătoasă”, trusa de pornire (v138), înscrierile online și lista de așteptare, la grădinița privată (v138); 🌟 zilele de sărbătoare în anul grupei (`gradinita-zile-sarbatoare`, v139);
+    după v148 (nepublicat): 📘 ajutorul din portal, cu căutarea, „🆕 Ce e nou”, Kooli, versiunea și lucrul fără internet (`gradinita-manual-kooli`); trusa de pornire cu
+    🎤 prezentarea de 5 minute pentru consiliul profesoral și 📌 afișul cu QR spre `/gradinita/parinti` (`gradinita-pornire`); 🎲 Jocul grupei pe telefon,
+    memoria „🌑 Imagine + umbră” și „🐣 Mamă + pui”, „🧩 Ordonează cu 5” la grupa mare (`gradinita-jocul-grupei`); grupele în meniul biroului (`gradinita-biroul`);
+    ziua exactă din program pentru „Azi la grădiniță” (`gradinita-anul-grupei`, `gradinita-pagina-parinte`); 🖨️ harta anului tipărită pe A3, pe lat, pentru peretele grupei (`gradinita-harta-anului`);
+    poveștile grupei mari (5–6 ani: una de 5 ani și una de 6 ani pe săptămână, luni și marți în Jocul grupei; în `gradinita-saptamani` și `gradinita-jocul-grupei`);
+    ✉️ notificările familiei și pe email, cu rezumatul zilei seara (`gradinita-notificari-parinte`); ⏰ ora obișnuită de sosire
+    și „Nu a ajuns încă”, doar pentru personal (`gradinita-sosire-plecare`)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138), notificările familiei (v138),
-    tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138), înscrierile online și lista de așteptare (v138), 🎓 cluburile pe săptămâni (`after-school-cluburi`, v139)
+    tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138), înscrierile online și lista de așteptare (v138), 🎓 cluburile pe săptămâni (`after-school-cluburi`, v139);
+    după v148 (nepublicat): 🚀 trusa de pornire și la after-school, cu prezentarea pentru echipă și afișul cu QR spre `/after-school/parinti` (`after-school-pornire`);
+    📘 ajutorul din portal, cu căutarea, „🆕 Ce e nou”, Kooli și lucrul fără internet (`after-school-manual-kooli`); 🔑 codul temei scris de animator și
+    ✉️ „Invită învățătoarea” (`after-school-teme`); sugestia de la învățătoare dispare după notare (`after-school-teme-invatatoare`); ▦ QR-ul și 📤 trimiterea
+    codului de predare, 🔔 codul de o zi ca notificare (`after-school-coduri-parinte`, `after-school-notificari-parinte`); 📷 scanarea codului la plecare (`after-school-cod-predare`)
+    după v148 (nepublicat): ✉️ notificările familiei și pe email, cu rezumatul zilei seara (`after-school-notificari-parinte`); ⏰ ora obișnuită de sosire
+    și „Nu a ajuns încă”, doar pentru personal (`after-school-sosire-plecare`); ☀️ tabăra și programul de vacanță: săptămânile cu tema, locurile și prețul,
+    activitățile din „💡 Idei după teme”, lista de așteptare, prețul în situația lunară, prezența, programul de tipărit și înscrierea de pe pagina familiei
+    (`after-school-tabara`, `after-school-tabara-parinte`)
 
 ## Unde stau articolele (sursa unică)
 
@@ -144,7 +199,8 @@ aplicația.”
 |---|---|---|---|
 | Școala | pagina „📘 Manualul aplicației” și „❔ Cum fac?” din portalul școlii | `art-scoala.js`, `art-clasa.js`, `art-elevi.js`, `art-birou.js` (prin `index.js`) | la școală știe doar manualul școlii |
 | Acasă | „📘 Ajutor” în zona părintelui, „📘 Cum încep?” pe ecranul de intrare (`public/js/ajutor-familie.js`) | `art-familie.js` | părintele primește doar manualul de acasă |
-| Grădinița | „❔ Cum fac?” în portalul grădiniței (`/gradinita/ajutor`) | `art-gradinita.js` | (Kooli nu e încă în portalul grădiniței) |
+| Grădinița | „❔ Cum fac?” în portalul grădiniței (`/gradinita/ajutor`), cu căutare și „🆕 Ce e nou” | `art-gradinita.js` | în portalul grădiniței știe doar manualul grădiniței (după v148) |
+| After-school | „❔ Cum fac?” în portalul after-school-ului (`/after-school/ajutor`), cu căutare și „🆕 Ce e nou” | `art-after-school.js` | în portalul after-school-ului știe doar manualul after-school-ului (după v148) |
 
 Vizitatorul fără cont (pagina de start) îl întreabă pe Kooli despre școală sau despre acasă, deci Kooli are acolo
 manualele școlii și de acasă. `server/manual.js`: `articole(produs)`, `cauta(…, { produs })`, `caCunostinte(produs)`, cu
@@ -179,7 +235,9 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
    - capitolele, cu articolele rolului meu primele;
    - „🆕 Ce e nou”;
    - căutările fără rezultat se notează (doar textul) și apar în **Platformă → Întrebări din chat**, ca să știm ce lipsește.
-2. ✅ **Butonul „❔ Cum fac?”** din bara de sus, pe fiecare pagină: deschide articolele paginii, cu căutare.
+2. ✅ **Butonul „❔ Cum fac?”** din bara de sus, pe fiecare pagină: deschide articolele paginii, cu căutare. Arată doar
+   articolele rolului (C-28); pe paginile clasei, articolele cu `clase: [...]` doar la clasele lor (B-16: la CP fără calificative,
+   Evaluarea Națională doar la II și IV). Celelalte se găsesc la căutare și în 📘 Manual (`pentruPagina` din `index.js`).
 3. ✅ **Kooli folosește manualul**: cu AI, îl are în ce știe; fără AI, răspunde cu pașii articolului potrivit. Sub răspuns
    pune linkurile „📘 În manual” spre articole.
 4. ✅ **„👉 Arată-mi”** (v128): la fiecare articol cu pași (în manual, în „❔ Cum fac?” și sub răspunsul lui Kooli).
@@ -239,6 +297,24 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
      „🏠 Aplicația pentru acasă”.
 
 ## Ce e nou
+
+### v149 (publicată pe 01.01.2027): 7 jocuri noi, Ghicitori, Cercetaș, Citesc cu voce tare, maghiara, emailuri, tabăra
+
+- 🎓 **Școala jocurilor** (acasă): 🧩 Integrame pe clase și materii (50 de niveluri pe clasă și materie, cu poze la grădiniță) și șase
+  jocuri de masă în doi: Moara, Mancala, Pătrățelele, Damele, Cinci la rând, Perechi (lecții, Kooli pe 3 niveluri, joc cu familia).
+- 🤔 **Ghicitori** (444, de la 3 ani la clasa a IV-a): acasă cu „Alege” sau „Scrie”, la cei mici în 🎪 Joacă, pe tablă la școală.
+- 🏕️ **Cercetaș** (38 de teme, 114 fișe, 16 clipuri): siguranța în natură pe vârste, mini-test, insigne, „🌲 Cercetașul de weekend”;
+  acasă, la /mici și pe tablă. Lucrurile periculoase apar doar ca „treaba adultului”.
+- 📖 **Citesc cu voce tare** (pilot, 6–10 ani, pornit de părinte, fără înregistrare), 🎒 **Gata pentru clasa pregătitoare**
+  (8 săptămâni), 72 de povești noi pentru 5 și 6 ani, 🧊 Atelierul 3D și 🐾 „Cine locuiește aici?” la cei mici.
+- 🏫 **Grădinița și after-school**: ajutorul din portal (căutare, Ce e nou, Kooli, fără internet), trusa de pornire și afișul QR,
+  harta anului pe A3, ora obișnuită și „⏰ Nu au ajuns încă”, ✉️ notificările pe email, ☀️ tabăra și programul de vacanță,
+  codul temei și QR-ul pentru codul de predare; memoria „Imagine + umbră” și „Mamă + pui”, „Ordonează cu 5”.
+- 🌐 **Interfața în maghiară** (91,6% din texte; glosarul în `docs/limbi.md`): documentele oficiale, lecțiile, poveștile, ghicitorile
+  și fișele Cercetașului rămân în română.
+- 🛠️ **Reparații din testare**: la școală butoane de cel puțin 44 px, Expediția pe telefon și pe ora României, „Cum fac?” pe rol,
+  pachetele de sezon în Harta greșelilor, „Adevărat sau nu?”; acasă nivelul potrivit peste tot, formatele noi online, ferestre
+  ale aplicației, amestecul săptămânii exact, propoziții din cărți la „Ordonează”; poveștile adevărate fără persoane în scenele religioase.
 
 ### v148 (publicată pe 31.12.2026): Codez cu Kooli, Sudoku, povești ilustrate ca o carte, voci corectate
 
@@ -352,7 +428,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 - 🆕 **Fereastra „Ce e nou”** (toate portalurile adulților: școala, grădinița, after-school-ul și zona părintelui de acasă; copiii nu o văd): la prima intrare după o versiune nouă apare o singură dată pe dispozitiv lista noutăților pentru produsul respectiv; „Am înțeles” o închide. Administratorul platformei vede noutățile tuturor produselor și „🧪 Ce să testați”, pașii de verificat. Textele stau în `public/js/noutati-date.mjs`; `test/noutati.test.js` pică dacă versiunea nouă nu are „Ce e nou”, ca să nu se publice fără. (Cerut de Flavian, 30.12.2026.)
 - ❓ **Cum se joacă** (toate jocurile copiilor: cele 19 ale clasei, 21 de acasă și 14 pentru 3–6 ani): la prima deschidere, o prezentare scurtă cu povestea, 🎯 ce ai de făcut, 🕹️ cum joci (pe telefon și pe calculator) și 🧠 ce înveți, apoi 2–4 pași arătați direct pe ecran; „Sar peste” intră direct în joc. Butonul „❓ Cum se joacă” o redeschide oricând. La școală nu se deschide singură (nu acoperă tabla): o deschide profesorul de lângă reguli (la „Țară, țară, vrem ostași!”, de sus, lângă titlu). La 3–6 ani: imagini mari și un singur buton ▶. Vocea lui Kooli pentru prezentări vine după înregistrare (154 de propoziții); până atunci 🔊 nu apare. Articol: familie-cum-se-joaca.
 - 🏙️ **Orașul sKOOLplay: ce fac acum și de ce**: sus, în stânga, bannerul „🎯 Acum:” spune mereu ce are copilul de făcut și „💡 De ce”, cu o busolă și distanța până la țintă (săgeata portocalie și harta mică arată spre ea). Când nu a ales nimic, orașul îi propune singur o casă de personaj sau o meserie; „🔀 Altceva” schimbă propunerea, iar după o tură sau o misiune apare singură următoarea. Articol: familie-oras.
-- 🎈 **Joacă liberă** (aplicația de acasă, 6–10 ani): în ⚙️ Setări, părintele poate porni timp de joacă liberă după lecții: câte minute pe zi (10–60), când se deschide (după câteva lecții reușite azi, după câteva minute de învățat sau oricând), ce jocuri intră (Lumea Cuburilor, Orașul, Bătălia Culorilor, Piese de construit, Cărțile lui Kooli, Domino și Sudoku, Șah, Grădina mea, Traseul meu) și, la alegere, între ce ore. Implicit e oprită și o schimbă doar zona părintelui, cu PIN. Copilul vede butonul „🎈 Joacă liberă” cu lacăt și „Mai ai o lecție și se deschide!”, apoi jocurile alese și ceasul cu minutele rămase; la final: „Gata joaca pe azi! Mâine iar. 🌙”. Cât e pornită, jocurile alese apar doar pe tabla joacei libere, iar cele nebifate nu apar deloc; lecțiile, poveștile și jocurile cu întrebări rămân mereu deschise. Minutele se numără pe server, pe zi (nu se iau de la capăt cu o reîncărcare) și intră și în „⏱️ Timpul pe zi”; ora de culcare oprește oricum joaca. Părintele le vede în zona părintelui și în 📊 Săptămâna. Fără serii, fără cutii cu surprize, fără nimic de cumpărat. Articol: familie-joaca-libera.
+- 🎈 **Joacă liberă** (aplicația de acasă, 6–10 ani): în ⚙️ Setări, părintele poate porni timp de joacă liberă după lecții: câte minute pe zi (10–60), când se deschide (după câteva lecții reușite azi, după câteva minute de învățat sau oricând), ce jocuri intră (Lumea Cuburilor, Orașul, Bătălia Culorilor, Piese de construit, Cărțile lui Kooli, Domino, Sudoku și integrame, Șah, Grădina mea, Traseul meu) și, la alegere, între ce ore. Implicit e oprită și o schimbă doar zona părintelui, cu PIN. Copilul vede butonul „🎈 Joacă liberă” cu lacăt și „Mai ai o lecție și se deschide!”, apoi jocurile alese și ceasul cu minutele rămase; la final: „Gata joaca pe azi! Mâine iar. 🌙”. Cât e pornită, jocurile alese apar doar pe tabla joacei libere, iar cele nebifate nu apar deloc; lecțiile, poveștile și jocurile cu întrebări rămân mereu deschise. Minutele se numără pe server, pe zi (nu se iau de la capăt cu o reîncărcare) și intră și în „⏱️ Timpul pe zi”; ora de culcare oprește oricum joaca. Părintele le vede în zona părintelui și în 📊 Săptămâna. Fără serii, fără cutii cu surprize, fără nimic de cumpărat. Articol: familie-joaca-libera.
 
 ### v140 (publicată pe 30.12.2026): reparațiile din testarea buton cu buton a v139 + Piese de construit
 
@@ -600,7 +676,24 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   (4 × 4 cu numerele colorate, 6 × 6, 9 × 9 ușor, 9 × 9 de maestru), cu lecțiile „Cum se joacă?” în 11 pași (linia, coloana,
   căsuța mare, primul Sudoku completat împreună), „💡 Ajutor” (Kooli spune ce numere sunt pe linie, pe coloană și în căsuța
   mare; la grilele mici, singur), greșelile arătate blând, fără ceas, Sudoku-ul început păstrat, insigna 🎓/🥈/🥇 și
-  abțibildurile lui. Urmează Moara, Mancala, Pătrățelele, Damele, cuvintele încrucișate (articolul `familie-scoala-jocuri`).
+  abțibildurile lui. Al treilea: **🧩 Integrame** (cuvinte încrucișate pentru copii, din băncile de cuvinte pe clase și
+  materii, 2.051 de cuvinte): lecțiile „Cum se joacă?” în 11 pași (➡️/⬇️, ghicitoarea, litera comună, literele cu semn,
+  prima integramă completată împreună); copilul alege clasa (implicit a lui ⭐), materia (sau „🎲 Din toate materiile”) și
+  unul din cele **50 de niveluri** ale fiecărei clase și materii, deschise pe rând, tot mai mari (3–6 cuvinte la nivelul 1,
+  5–10 la nivelul 50). La grădiniță ghicitoarea e un desen, cuvintele sunt scurte și prima literă e dată; la clasa
+  pregătitoare, desenul lângă ghicitoare și prima literă dată. Tastatură mare cu Ă Â Î Ș Ț, literele greșite portocalii cu
+  un sfat blând al lui Kooli, „💡 Ajutor” (o literă, câte unul pe cuvânt), fără ceas și fără clasamente, integrama începută
+  păstrată, insigna 🎓/🥈 (10 rezolvate)/🥇 (nivelul 50), bănuți după clasă (+1 fără greșeli), rezolvarea verificată pe
+  server, 6 abțibilduri. Apoi șase **jocuri de masă în doi**, pe același ecran (`scoala-tabla.js`): **⚪ Moara** (24 de
+  puncte, câte 9 piese, morile ocrotite, săritura cu 3 piese), **🌰 Mancala** (3 gropi × 3 semințe cu număratul semințelor la
+  grădiniță, 6 × 4 la școală, încă o mutare și semințele luate), **✏️ Pătrățelele** (3 × 3 / 4 × 4 / 5 × 5), **🔴 Damele**
+  (8 × 8, regulile pentru copii: piesa merge și sare doar înainte, săritura obligatorie și în lanț, dama câte o căsuță în toate
+  diagonalele), **⚫ Cinci la rând** (7 × 7 la grădiniță, 9 × 9 la școală) și **🃏 Perechi** (6 / 8 / 10 perechi de cărți cu
+  desene). La fiecare: „📜 Cum se joacă?” în 9–11 pași cu sarcini pe tablă, joc cu Kooli pe 3 niveluri (🧸 aproape la
+  întâmplare, 🎒 atent, 🧠 se gândește înainte; Kooli joacă pe telefon), „💡 Ajutor” la primele două niveluri, joc cu familia
+  pe același telefon (Kooli arbitru, partenerul ales: Mama, Tata, Bunica…), copilul începe mereu, insigna 🎓/🥈/🥇, bănuții
+  doar cu Kooli (1/2/3 după nivel), partida rejucată pe server din mutări (rezultatul nu poate fi trimis „de mână”), câte 5
+  abțibilduri. Fără ceas și fără clasamente (articolul `familie-scoala-jocuri`).
 - **🧩 Codez cu Kooli** (acasă, 6–10 ani; la cei mici, căsuța „🚗 Codăm”, de la 5 ani): codare prin blocuri, de la grădiniță
   la clasa a IV-a, câte 6 capitole și cel puțin 50 de exerciții pe clasă (312). Copilul pune blocuri și vede ce se întâmplă:
   mașinuța merge la garaj, roboțelul dansează, creionul desenează. Lecție la fiecare capitol (Kooli arată blocul nou pe
