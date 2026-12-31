@@ -2076,3 +2076,28 @@ Nimic nu are voie să iasă din ecran pe lățime, nici pe 344 px.
   la școală cărțile și poveștile adevărate (fișierele lui în `public/audio/kooli/texte/B/`; până le are, citește Kooli, nu tace nimic).
   ⏳ Rămâne de înregistrat vocea lui Geo pentru școală și 3–6 ani (colecțiile `povesti`: 3.322 de propoziții, 158.469 de caractere,
   și `adevarate`: 5.318 propoziții, 193.581 de caractere; ~162.000 de credite în total), după limita de 5,5 milioane.
+- [ ] **Corectarea vocilor (cerut de Flavian, 31.12): „nu mai dezvoltăm nimic, creditele rămase merg pe corectarea a ce am făcut”.**
+  Probleme raportate: Geo citește englezește cuvinte românești („deal”, „face” → „faci”), „Știai că?” spus legat și fără
+  întrebare („știască”), cuvintele scurte, intonația la „?” și „!”, pauzele la virgule. La toate personajele.
+  - Cauza găsită: înregistrările nu fixau limba (modelul ghicește limba pe fiecare bucată; la propozițiile scurte sau cu cuvinte
+    ca „face”, „care”, „mare”, „deal” o ia drept engleză). De acum fiecare propoziție românească se trimite cu limba fixată „ro”.
+  - Mostre trimise lui Flavian (31.12): Geo și Kooli ca acum / cu limba fixată / cu modelul nou v4. Aștept alegerea înainte de refacere.
+  - Credite (31.12): 5.398.395 folosite din 6.000.945 → **~602.000 rămase**; luna nouă începe pe 30.01.2027. Prețul măsurat prin MCP:
+    ~0,5 credite pe caracter.
+  - Ordinea corecturilor cu creditele de acum (~590.000, păstrăm ~10.000 rezervă):
+    1. „Știai că?” înregistrat singur, ca întrebare, + toate cele 697 de curiozități (48.804 caractere, ~24.000 credite).
+    2. Geo, toate poveștile: 8.549 de propoziții (348.641 caractere, ~174.000 credite).
+    3. Kooli, propozițiile scurte (1–2 cuvinte, cele mai expuse greșelii de limbă): 47.369 (490.415 caractere, ~245.000 credite).
+    4. Replicile aplicației, tutorialele, șahul (Poni), clipurile, benzile, cu cuvinte riscante sau „?”/„!”: 1.258 (~25.000 credite).
+    5. Cu ce rămâne (~120.000): întrebările de la CP cu cuvinte riscante (din 26.598 propoziții cu „?”/„!” sau cuvinte riscante).
+    Restul (muzeu, clasele I–IV, rezerva: ~2,3 milioane de credite pentru tot ce are „?”, „!” sau cuvinte riscante) după 30.01.
+  - **Ce lipsește ca să fie vocea în română în toată aplicația (numărat 31.12, propoziții unice):** 402.844 de propoziții,
+    12.541.516 caractere în textele citite + 24.426 de replici din lecții (1.358.411 caractere) = **~13,9 milioane de caractere ≈
+    7 milioane de credite** (+~15% reluări la tăiere ≈ 8 milioane). Pe priorități:
+    1. resturi mici (muzeu 575, rezerva 235, povești 89, CP 197, aplicație/șah/clipuri/tutoriale 13): ~29.000 caractere, ~15.000 credite;
+    2. clasa I, întrebările jocurilor: 9.478 (250.399 caractere, ~125.000 credite);
+    3. lecțiile animate (replici lipsă sau cu text schimbat; 294 de lecții opționale fără nicio voce): 1.358.411 caractere, ~680.000 credite;
+    4. clasa a II-a: 69.940 (2.051.353 caractere, ~1.030.000 credite);
+    5. întrebările de bază ale lecțiilor: 11.510 (356.843 caractere, ~180.000 credite);
+    6. clasa a III-a: 150.903 (4.742.223 caractere, ~2.370.000 credite);
+    7. clasa a IV-a: 159.904 (5.112.079 caractere, ~2.560.000 credite).
