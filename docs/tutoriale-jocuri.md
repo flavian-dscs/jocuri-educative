@@ -61,7 +61,7 @@ Cerut de Flavian: fiecare joc are un tutorial; mai ales acasă, copilul află **
 | `sah` | ♟️ Școala de șah | Acasă → ♟️ Școala de șah (sah.js) | Lecțiile lui Poni, pas cu pas (rămân). | 🎯📖🧠🕹️ + 3 pași |
 | `culori` | 💦 Bătălia Culorilor | Acasă → 💦 Bătălia Culorilor (culori.js, culori-joc.js) | Sfatul cu comenzile în rundă. | 🎯📖🧠🕹️ + 2 pași |
 | `cartile` | 🃏 Cărțile lui Kooli | Acasă → 🃏 Cărțile lui Kooli (cartile.js) | Regulile fiecărui joc explicate pas cu pas la prima partidă (rămân). | 🎯📖🧠🕹️ + 2 pași |
-| `scoala-jocuri` | 🎓 Școala jocurilor | Acasă → 🎓 Școala jocurilor (scoala-jocuri.js, domino) | „📜 Cum se joacă?”: lecțiile de domino, 11 pași (rămân). | 🎯📖🧠🕹️ + 2 pași |
+| `scoala-jocuri` | 🎓 Școala jocurilor | Acasă → 🎓 Școala jocurilor (scoala-jocuri.js, domino, sudoku) | „📜 Cum se joacă?”: lecțiile de domino și de Sudoku, câte 11 pași (rămân). | 🎯📖🧠🕹️ + 2 pași |
 | `gradina` | 🌱 Grădina mea | Acasă → 🌱 Grădina mea (gradina.js) | Textele ecranului. | 🎯📖🧠🕹️ + 3 pași |
 | `sporturi` | 🏅 Ești arbitru! | Acasă → 🏅 Ești arbitru! (sporturi.js) | Cartonașele cu reguli (rămân). | 🎯📖🧠🕹️ |
 | `meserii` | 👷 De-a meseriile | Acasă → 👷 De-a meseriile (familie.js `meseriiEcran`) | Replica lui Kooli „Ce vrei să fii azi?”. | 🎯📖🧠🕹️ |
@@ -100,7 +100,7 @@ Pe lângă acestea, în meniul copilului mai sunt ecrane care nu sunt jocuri (�
 
 ## 🎙️ Propozițiile de înregistrat (vocea lui Kooli)
 
-Una pe rând, exact cum le caută aplicația (cheia fișierului vine din text). 299 propoziții, 55 prezentări.
+Una pe rând, exact cum le caută aplicația (cheia fișierului vine din text). 300 propoziții, 55 prezentări.
 Kooli citește singur cardul (povestea, ce ai de făcut, cum joci, ce înveți; la cei mici: povestea, ce ai de făcut, cum) și apoi
 fiecare pas arătat pe ecran (Flavian, 31.12.2026: copiii care nu știu să citească trebuie să afle totul de la Kooli). O propoziție
 încă neînregistrată e sărită; 🔊 repetă; după ce Kooli termină, butonul mare pulsează.
@@ -193,9 +193,9 @@ fiecare pas arătat pe ecran (Flavian, 31.12.2026: copiii care nu știu să cite
 - `cartile`: Kooli, Bipo și Sclipi te așteaptă la masa cu cărți. Joci Război, Macao, Șeptică sau Patru culori și încerci să câștigi partida. Atingi cartea pe care o pui jos. Kooli îți explică regulile pas cu pas. Compari, aduni și numeri punctele. Înveți reguli și răbdarea de a aștepta rândul.
   - pas: Alege un joc. Prima dată îți arată regulile.
   - pas: La fiecare rundă spui cine câștigă sau câte cărți iei.
-- `scoala-jocuri`: Kooli știe jocurile pe care le joacă bunicii și vrea să te învețe și pe tine. Înveți domino, apoi joci cu Kooli și cu familia și iei insigna jocului. Atingi piesa de domino care se potrivește la capătul șirului. Numeri buline, potrivești și gândești ce piesă păstrezi.
+- `scoala-jocuri`: Kooli știe jocurile pe care le joacă bunicii și vrea să te învețe și pe tine. Înveți domino și Sudoku, apoi joci cu Kooli și iei insigna fiecărui joc. La domino potrivești piesele, iar la Sudoku pui numerele care lipsesc. Numeri, potrivești și gândești pas cu pas.
   - pas: Începi cu „Cum se joacă?”: lecțiile pas cu pas.
-  - pas: Apoi joci cu Kooli, pe trei niveluri.
+  - pas: Apoi joci cu Kooli, nivel cu nivel.
 - `gradina`: Frunzi are semințe noi și te roagă să ai grijă de ele. Crește plantele lunii până le culegi. Alegi un strat și uzi cu răspunsuri bune. Apoi culegi ce a crescut. Înveți cum cresc plantele și exersezi lecțiile clasei tale.
   - pas: Pune o sămânță într-un strat gol.
   - pas: Fiecare răspuns bun udă planta.
@@ -320,9 +320,9 @@ fiecare pas arătat pe ecran (Flavian, 31.12.2026: copiii care nu știu să cite
 - `cartile`: Kooli, Bipo și Sclipi te așteaptă la masa cu cărți. Joci Război, Macao, Șeptică sau Patru culori și încerci să câștigi partida. Atingi cartea pe care o pui jos. Kooli îți explică regulile pas cu pas. Compari, aduni și numeri punctele. Înveți reguli și răbdarea de a aștepta rândul.
   - pas: Alege un joc. Prima dată îți arată regulile.
   - pas: La fiecare rundă spui cine câștigă sau câte cărți iei.
-- `scoala-jocuri`: Kooli știe jocurile pe care le joacă bunicii și vrea să te învețe și pe tine. Înveți domino, apoi joci cu Kooli și cu familia și iei insigna jocului. Atingi piesa de domino care se potrivește la capătul șirului. Numeri buline, potrivești și gândești ce piesă păstrezi.
+- `scoala-jocuri`: Kooli știe jocurile pe care le joacă bunicii și vrea să te învețe și pe tine. Înveți domino și Sudoku, apoi joci cu Kooli și iei insigna fiecărui joc. La domino potrivești piesele, iar la Sudoku pui numerele care lipsesc. Numeri, potrivești și gândești pas cu pas.
   - pas: Începi cu „Cum se joacă?”: lecțiile pas cu pas.
-  - pas: Apoi joci cu Kooli, pe trei niveluri.
+  - pas: Apoi joci cu Kooli, nivel cu nivel.
 - `gradina`: Frunzi are semințe noi și te roagă să ai grijă de ele. Crește plantele lunii până le culegi. Alegi un strat și uzi cu răspunsuri bune. Apoi culegi ce a crescut. Înveți cum cresc plantele și exersezi lecțiile clasei tale.
   - pas: Pune o sămânță într-un strat gol.
   - pas: Fiecare răspuns bun udă planta.

@@ -336,6 +336,17 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   cărțile acelui joc sunt marcă înregistrată; regulile de gen (culoare sau număr, Stai o tură, Schimbă sensul, Ia două) rămân.
 - [x] **🎓 Școala jocurilor lui Kooli** (gata, v138, cu dominoul; următoarele: Moara, Mancala, Pătrățelele, Damele, Cinci la rând, Perechi; lista: `docs/analiza-piata/scoala-jocurilor.md`): ca la șah, Kooli îi învață pe copii jocuri clasice (grădiniță și școală), nu părintele.
   Primul: dominoul. Lista de jocuri propuse: în analiză.
+- [x] **🔢 Sudoku în Școala jocurilor** (Flavian, 31.12.2026: „Kooli să explice regulile și de fiecare dată când dă pe o linie să zică
+  uite aici ce numere sunt, 2, 3, 4, ce putem să mai punem?”; „începem cu sudoku mic și îl mărim pe level-uri”). Gata (nepublicat):
+  lecțiile în 11 pași, 4 niveluri deschise pe rând (4 × 4 colorat → 6 × 6 → 9 × 9 ușor → 9 × 9 de maestru), „💡 Ajutor” cu linia,
+  coloana și căsuța mare, grilele făcute pe server din seed (o singură soluție, fără ghicit), insigna, bănuții, abțibildurile.
+  Decizii: fără joc cu familia la Sudoku (e joc de unul singur, cu Kooli alături); 🥈 la primul 9 × 9, 🥇 la maestru; pe perioada
+  testării toate nivelurile sunt deschise (altfel, pe rând).
+  - [ ] Vocea lui Kooli la Sudoku: ~92 de propoziții fixe (ajutorul se compune din ele, numerele „Unu.” … „Nouă.” separat), de
+    înregistrat **după corectarea vocilor**: `node scripts/voci-texte.mjs colecteaza sudoku <iesire.json>`. Până atunci Kooli
+    scrie în balon și tace (doar propoziții înregistrate, niciodată vocea telefonului).
+  - [ ] Următorul în Școala jocurilor (Flavian, 31.12): **cuvintele încrucișate pentru copii** (rebusul cu definiții în cuvinte
+    simple, copilul completează cuvântul), tot cu lecții și niveluri, de la grila mică la cea mare.
 - [ ] După analize: **test UI/UX pe fiecare buton la grădiniță** și optimizări.
 - [ ] Povești noi pentru săptămânile 14–36 (acum: povești doar pentru cele 13 săptămâni ale pilotului).
 - [x] **After-school demo + activități CP–IV**: demo-ul există („🧪 Fă after-school-ul demo” pe /after-school, cu bara de jos);

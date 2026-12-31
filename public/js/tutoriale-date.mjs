@@ -342,12 +342,12 @@ const T = {
   'scoala-jocuri': {
     titlu: 'Școala jocurilor', icon: '🎓',
     poveste: 'Kooli știe jocurile pe care le joacă bunicii și vrea să te învețe și pe tine.',
-    scop: 'Înveți domino, apoi joci cu Kooli și cu familia și iei insigna jocului.',
-    cum: 'Atingi piesa de domino care se potrivește la capătul șirului.',
-    inveti: 'Numeri buline, potrivești și gândești ce piesă păstrezi.',
+    scop: 'Înveți domino și Sudoku, apoi joci cu Kooli și iei insigna fiecărui joc.',
+    cum: 'La domino potrivești piesele, iar la Sudoku pui numerele care lipsesc.',
+    inveti: 'Numeri, potrivești și gândești pas cu pas.',
     pasi: [
       { ic: '📜', text: 'Începi cu „Cum se joacă?”: lecțiile pas cu pas.' },
-      { ic: '🁫', text: 'Apoi joci cu Kooli, pe trei niveluri.' },
+      { ic: '🁫', text: 'Apoi joci cu Kooli, nivel cu nivel.' },
     ],
   },
   gradina: {

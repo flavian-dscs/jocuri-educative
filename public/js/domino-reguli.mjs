@@ -44,6 +44,8 @@ export const NIVELURI = {
   istet: { id: 'istet', nume: 'Kooli isteț', icon: '🧠', pentru: 'clasele III–IV', max: 6, ajutor: false, numara: false, aduna: true, ai: 'istet', jucatori: [2, 3, 4] },
 };
 export const nivelPentru = (clasa) => (clasa >= 3 ? 'istet' : clasa >= 1 ? 'scoala' : 'gradinita');
+/** Nivelurile la care victoria dă insigna: 🥈 Jucător („Ca la școală”) și 🥇 Maestru („Kooli isteț”). */
+export const INSIGNA_NIVEL = { jucator: 'scoala', maestru: 'istet' };
 
 export const valori = (p) => p.split('-').map(Number);
 export const buline = (p) => valori(p)[0] + valori(p)[1];

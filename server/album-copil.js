@@ -256,6 +256,13 @@ const JOCURI = [
   ['domino-buline', 'scoala-jocuri', '🧮', 'Socotitorul bulinelor', 'ai numărat sau adunat corect bulinele de 20 de ori', (id) => n("SELECT bune AS n FROM jocuri_scoala_stare WHERE student_id = ? AND joc = 'domino'", id), 20],
   ['domino-familie', 'scoala-jocuri', '👨‍👩‍👧', 'Domino în familie', 'ai jucat domino cu familia', (id) => n("SELECT familie AS n FROM jocuri_scoala_stare WHERE student_id = ? AND joc = 'domino'", id), 1],
   ['domino-maestru', 'scoala-jocuri', '🥇', 'Maestru la domino', 'l-ai învins pe Kooli isteț la domino', (id) => n(`SELECT COUNT(*) AS n FROM jocuri_scoala_partide WHERE student_id = ? AND joc = 'domino' AND rezultat = 'castig' AND json_extract(opt, '$.nivel') = 'istet'`, id), 1],
+  // 🎓 Școala jocurilor lui Kooli: 🔢 Sudoku
+  ['sudoku-reguli', 'scoala-jocuri', '📜', 'Știu să joc Sudoku', 'ai învățat cu Kooli regula Sudoku-ului', (id) => n("SELECT reguli AS n FROM jocuri_scoala_stare WHERE student_id = ? AND joc = 'sudoku'", id), 1],
+  ['sudoku-primul', 'scoala-jocuri', '🔢', 'Primul Sudoku', 'ai rezolvat primul tău Sudoku', (id) => n("SELECT castigate AS n FROM jocuri_scoala_stare WHERE student_id = ? AND joc = 'sudoku'", id), 1],
+  ['sudoku-6', 'scoala-jocuri', '🐥', 'Sudoku de 6 pe 6', 'ai rezolvat un Sudoku mijlociu, de 6 × 6', (id) => n(`SELECT COUNT(*) AS n FROM jocuri_scoala_partide WHERE student_id = ? AND joc = 'sudoku' AND rezultat = 'castig' AND json_extract(opt, '$.nivel') = 'mijlociu'`, id), 1],
+  ['sudoku-9', 'scoala-jocuri', '🦉', 'Sudoku cel mare', 'ai rezolvat un Sudoku mare, de 9 × 9', (id) => n(`SELECT COUNT(*) AS n FROM jocuri_scoala_partide WHERE student_id = ? AND joc = 'sudoku' AND rezultat = 'castig' AND json_extract(opt, '$.nivel') = 'mare'`, id), 1],
+  ['sudoku-10', 'scoala-jocuri', '🧩', '10 Sudoku-uri rezolvate', 'ai rezolvat 10 Sudoku-uri', (id) => n("SELECT castigate AS n FROM jocuri_scoala_stare WHERE student_id = ? AND joc = 'sudoku'", id), 10],
+  ['sudoku-maestru', 'scoala-jocuri', '🥇', 'Maestru la Sudoku', 'ai rezolvat un Sudoku de maestru', (id) => n(`SELECT COUNT(*) AS n FROM jocuri_scoala_partide WHERE student_id = ? AND joc = 'sudoku' AND rezultat = 'castig' AND json_extract(opt, '$.nivel') = 'maestru'`, id), 1],
   // 🌱 Grădina mea
   ['gradina-prima', 'gradina', '🌱', 'Prima recoltă', 'ai cules prima plantă din grădina ta', (id) => n('SELECT recolte AS n FROM gradina_stare WHERE student_id = ?', id), 1],
   ['gradina-10', 'gradina', '🧺', 'Coșul plin', 'ai cules 10 plante din grădină', (id) => n('SELECT recolte AS n FROM gradina_stare WHERE student_id = ?', id), 10],
