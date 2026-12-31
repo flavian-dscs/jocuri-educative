@@ -853,6 +853,7 @@ export default [
       'Limba se alege și înainte de intrarea în cont, pe pagina de intrare a portalului (selectorul 🌐 de sub titlu).',
       'Deocamdată se traduc meniurile, butoanele și mesajele. Programul anului, poveștile, jocul grupei și ideile de activități rămân în limba română.',
       'Numele copiilor și ale grupelor și anunțurile scrise de oameni nu se traduc. Pagina părinților se arată în limba aleasă pe telefonul părintelui.',
+      'Traducerea în maghiară e făcută pe loturi și urmează glosarul din `docs/limbi.md`; o citește un vorbitor nativ (o educatoare sau un învățător din școlile cu predare în maghiară) înainte să o folosească școlile. Dacă vedeți o formulare ciudată, scrieți-ne.',
     ],
   },
 ];

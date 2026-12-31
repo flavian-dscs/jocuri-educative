@@ -76,6 +76,7 @@ export default [
       'Limba se alege și din meniul din stânga (🌐, sub butonul de sunete) și chiar înainte de intrarea în cont, pe pagina de autentificare (deasupra câmpului Email).',
       'Deocamdată se traduc meniurile, butoanele și mesajele. Lecțiile animate, întrebările din jocuri, poveștile, acest manual și vocea lui Kooli rămân în limba română.',
       'Numele elevilor și ale claselor și mesajele scrise de oameni (anunțuri, mesaje către părinți) nu se traduc.',
+      'Traducerea în maghiară e făcută pe loturi și urmează glosarul din `docs/limbi.md`; o citește un vorbitor nativ (un învățător din școlile cu predare în maghiară) înainte să o folosească școlile. Dacă vedeți o formulare ciudată, scrieți-ne.',
     ],
   },
   {
