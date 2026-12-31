@@ -46,7 +46,7 @@ export default [
     note: [
       'Varianta pentru cei mici se deschide treptat. Până atunci, la adăugarea copilului apar doar clasele (de la pregătitoare la a IV-a).',
       'La cei mici timpul este mereu limitat: 15 minute pe zi în planul gratuit (sau 5 ori 10, dacă vreți mai puțin), 20 cu Premium.',
-      '🌙 Povestea de noapte se ascultă: pe fiecare pagină e un desen liniștit de noapte, ca într-o carte, iar ecranul se întunecă încet. În 📖 Povești, cărțile ascultate au și ele desene pe fiecare pagină. Povestea de noapte nu intră în minutele zilei. Butonul 🌙 apare seara, de la ora 18. În planul gratuit este una pe săptămână (în aceeași seară se poate relua), cu Premium în fiecare seară. După ora de culcare rămâne doar povestea.',
+      '🌙 Povestea de noapte se ascultă: pe fiecare pagină e un desen liniștit de noapte, ca într-o carte, iar ecranul se întunecă încet. În 📖 Povești, cărțile ascultate au și ele desene pe fiecare pagină. Povestea de noapte nu intră în minutele zilei. Butonul 🌙 apare seara, de la ora 18. În planul gratuit este una pe săptămână (în aceeași seară se poate relua), cu Premium în fiecare seară. După ora de culcare rămân doar poveștile de noapte bună (cel mult 3 în seara aceea), pe ecranul „Noapte bună”.',
       'Cuvintele lui Kooli sunt înregistrate cu vocea lui. Poveștile (📖 Povești și povestea de noapte) le citește **Geo**, povestitorul. La 📖 Povești, propozițiile pe care Geo nu le-a înregistrat încă le spune Kooli. Dacă vocea lui Geo nu este disponibilă la povestea de noapte, textul apare mare, ca să-l citiți dumneavoastră.',
       'Picturile copilului se păstrează în galeria lui, fără bănuți. Interfața celor mici este separată de cea a școlarilor: nu are bănuți, magazin, clasamente sau chat, iar ofertele vă sunt arătate doar dumneavoastră, în setări, niciodată copilului.',
       'Jocurile se potrivesc vârstei: la 3 ani copilul alege între 2 imagini și numără până la 3; la 4 ani, 3 imagini și până la 5; la 5–6 ani, mai multe imagini și până la 10. Nu există cronometru, iar la o greșeală Kooli spune doar „Mai încearcă!”; după a doua încercare răspunsul bun strălucește.',
@@ -250,15 +250,15 @@ export default [
       'În **👪 Zona părintelui**, la copil, apăsați **⚙️ Setări**.',
       'La **⏱️ Timpul pe zi**, alegeți câte minute pe zi (sau **Fără limită**, cu Premium). Alegerea se salvează singură.',
       'La **🎯 Timp câștigat cu întrebări**, porniți **Poate câștiga timp în plus** dacă vreți ca, după ce se termină timpul, copilul să poată câștiga câteva minute răspunzând corect.',
-      'La **🌙 Ora de culcare**, alegeți ora de la care aplicația se închide până dimineață.',
-      'Apoi, la „Se redeschide dimineața la”, alegeți ora de trezire.',
+      'La **🌙 Ora de culcare**, alegeți ora de la care aplicația se închide până dimineață: „de la 19:00” până la „de la 22:00”, din jumătate în jumătate de oră. Implicit este **Oprită**.',
+      'După ce ați ales ora, apare „Se redeschide dimineața la”: alegeți ora de trezire, între 6:00 și 8:00 (dacă nu alegeți, 7:00).',
       'Apăsați **← Înapoi**.',
     ],
     note: [
       'Cu 2 minute înainte de final, copilul e anunțat, iar ce a început termină liniștit. Apoi apare „Gata pe azi!”; și pe ecranul de acasă, „Gata pe azi!” apare primul, iar drumul lecțiilor se vede mai șters.',
       'În zona părintelui, la fiecare copil, vedeți cât timp i-a mai rămas azi.',
       'În planul gratuit, limita e cea a planului; cu Premium alegeți orice limită sau „Fără limită”.',
-      'De la ora de culcare și până dimineață, în loc de lecții și jocuri apare „Noapte bună”, cu Kooli care doarme.',
+      'De la ora de culcare și până la ora de trezire, în loc de lecții și jocuri apare „Noapte bună, [prenume]! 🌙”, cu Kooli care doarme și ora la care se redeschide. Copilul mai poate asculta cel mult 3 povești de noapte bună în seara aceea (butonul **📖 Ascultă o poveste de noapte bună**); pe ecran mai sunt două idei pentru seară și butonul **👥 Profiluri**.',
     ],
   },
   {
@@ -290,7 +290,7 @@ export default [
     titlu: 'Cum opresc jocul în direct cu prietenii sau repetarea la microfon?',
     roluri: ['parinte'],
     pagini: [],
-    cuvinte: 'joc in direct live online prieteni oprire microfon repeta dupa mine spune si tu siguranta setari dislexie contrast cronometru',
+    cuvinte: 'joc in direct live online prieteni oprire microfon repeta dupa mine spune si tu siguranta setari dislexie contrast cronometru camera impreuna gazda copii care nu sunt prieteni',
     pasi: [
       'În **👪 Zona părintelui**, la copil, apăsați **⚙️ Setări**.',
       'La **🌐 Jocul în direct cu prietenii**, apăsați comutatorul ca să-l opriți: camerele de joc împreună, duelul live și șahul live nu mai pornesc.',
@@ -300,6 +300,7 @@ export default [
     note: [
       'Fiecare alegere se salvează imediat („Salvat ✓”) și e doar pentru copilul acela.',
       'Jocul în direct e numai cu prietenii aprobați de dumneavoastră, fără chat, doar cu reacții dintr-o listă. Jocurile pe rând cu prietenii și duelurile cu familia rămân și când îl opriți.',
+      'Într-o cameră de joc împreună (cel mult 4 copii), gazda invită doar prietenii ei; ceilalți copii din cameră pot să nu fie prieteni între ei. Ei se văd doar cu prenumele, inițiala și avatarul (fără numele de familie, fără codul de prieten), își pot trimite doar reacțiile din listă, iar doar gazda poate invita sau trimite pe cineva acasă. Când gazda pleacă, camera se închide. Camera nu îi face prieteni: după joc nu își pot trimite nimic și nu se pot invita unul pe altul, decât dacă părinții lor îi împrietenesc cu codul de prieten.',
       '🔒 Vocea copilului nu se înregistrează, nu se salvează și nu se trimite nicăieri: e recunoscută doar pe dispozitiv. Unde dispozitivul nu știe asta, butonul nu apare.',
     ],
   },
@@ -308,7 +309,7 @@ export default [
     titlu: 'Cum se potrivește singur nivelul întrebărilor (Ușor, Normal, Greu)?',
     roluri: ['parinte'],
     pagini: [],
-    cuvinte: 'nivel nivelul potrivit usor normal greu dificultate intrebari mai grele mai usoare adaptare singur automat vreau mai greu intrebari rapide jocurile clasei meserii mina traseu animalute materie ales de mine',
+    cuvinte: 'nivel nivelul potrivit usor normal greu dificultate intrebari mai grele mai usoare adaptare singur automat vreau mai greu intrebari rapide jocurile clasei meserii mina traseu animalute materie ales de mine intrebari cu kooli batalia culorilor laborator gradina timpul castigat marea provocare orasul case',
     pasi: [
       'Nu trebuie să faceți nimic: copilul pornește de la clasa lui, la nivelul 🌿 Normal, la fiecare materie.',
       'După 4 răspunsuri bune la rând la o materie, întrebările de la materia aceea devin puțin mai grele (🌳 Greu); după 2 greșeli la rând, puțin mai ușoare (🌱 Ușor). Fiecare materie are nivelul ei: copilul poate fi la 🌳 Greu la matematică și la 🌿 Normal la română.',
@@ -317,7 +318,8 @@ export default [
       'Dacă vreți să alegeți dumneavoastră, tot acolo bifați **Ales de mine: 🌱 Ușor**, **Ales de mine: 🌿 Normal** sau **Ales de mine: 🌳 Greu** (același nivel la toate materiile). Ca să revină potrivirea, bifați **Potrivit singur (recomandat)**.',
     ],
     note: [
-      'Nivelul se potrivește la ⚡ Întrebări rapide (și când copilul joacă cu familia pe același telefon), la jocurile clasei jucate acasă (singur, cu Kooli sau cu familia), la ⛏️ Mina din Lumea Cuburilor, la 🏃 Traseul cu obstacole, la 🥚 Animăluțele mele și la 👷 De-a meseriile (la meserii, numerele sunt puțin mai mici sau mai mari, la același nivel de meserie).',
+      'Nivelul se potrivește la ⚡ Întrebări rapide (și când copilul joacă cu familia pe același telefon), la jocurile clasei jucate acasă (singur, cu Kooli sau cu familia), la ⛏️ Mina din Lumea Cuburilor, la 🏃 Traseul cu obstacole, la 🥚 Animăluțele mele, la 👷 De-a meseriile (la meserii, numerele sunt puțin mai mici sau mai mari, la același nivel de meserie), la Întrebări cu Kooli, în 💦 Bătălia Culorilor (Laboratorul și lada cu super-apă), la 🌱 Grădina mea, la ⏱️ Timpul câștigat, în 🏆 Marea provocare a săptămânii (tot din lecțiile săptămânii, în varianta mai ușoară sau mai grea a aceleiași lecții) și în casele din 🏙️ Orașul Isteț.',
+      'La pregătitoare nivelul nu se schimbă: exercițiile de CP sunt cele ale lecțiilor, citite cu vocea înregistrată, și nu au încă o variantă mai ușoară și una mai grea.',
       'La 🌱 Ușor numerele sunt mai mici, sunt mai puține variante de răspuns și vin și câteva întrebări din clasa de dinainte; la 🌳 Greu vin mai des întrebări din banca mare și câteva din clasa următoare.',
       'Când copilul joacă online cu un prieten, la duel sau la concurs, nivelul rămâne Normal: amândoi primesc aceleași întrebări. Întrebările din lecția de azi rămân cele ale lecției.',
       'Nivelul se păstrează în cont, deci este același pe telefon, pe tabletă și pe calculator.',
@@ -342,7 +344,10 @@ export default [
       'Unele jocuri au nevoie de un adversar (de exemplu X și 0, Vapoare, Fazan, Quiz Arena), deci nu au modul „singur”: copilul le joacă cu Kooli, cu familia sau cu un prieten.',
       'Un joc închis spune copilului când se deschide: singur, după un număr de lecții terminate, sau ales de copil din **🗝️ Cufărul cu jocuri**, cu cheile câștigate învățând.',
       'Cu un prieten se joacă doar cu prietenii aprobați de dumneavoastră. Timpul din jocuri intră în limita pe zi.',
-      'Ca la clasă, printre întrebările cu variante apar și formate noi: Adevărat sau nu?, Unește perechile, Ordonează, Sortează în coșuri, Dreapta numerelor și Scrie răspunsul (cu tastele de pe ecran). La pregătitoare și clasa I nu au cronometru; jucat online cu un prieten, întrebările rămân clasice.',
+      'Ca la clasă, printre întrebările cu variante apar și formate noi: Adevărat sau nu?, Unește perechile, Ordonează, Sortează în coșuri, Dreapta numerelor și Scrie răspunsul (cu tastele de pe ecran). La pregătitoare și clasa I nu au cronometru. Jucat online cu un prieten (fiecare pe telefonul lui), formatele noi apar și ele, la fel pe ambele telefoane, dacă amândouă au aplicația la zi; altfel întrebările rămân clasice.',
+      'La 🔢 Ordonează propoziția, multe propoziții vin din cărțile din 📚 Biblioteca (cele potrivite clasei copilului); Kooli citește doar cerința, nu propoziția.',
+      'Pe telefonul ținut drept, când joacă doi pe același telefon (cu familia), cele două jumătăți ale ecranului stau una sub alta, ca fiecare să aibă loc pentru întrebare și variante.',
+      'După un joc cu un prieten (invitația primită oriunde în aplicație), copilul se întoarce exact unde era înainte, nu pe alt ecran.',
     ],
   },
   {

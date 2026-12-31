@@ -1,5 +1,6 @@
 // 👫 Ce au comun jocurile în grup (Lumea Cuburilor, Orașul sKOOLplay): legătura în direct și panoul cu cine e în joc.
 import { h } from './ui.js';
+import { intreaba } from './dialog-familie.js';
 
 const adresa = (c, gid) => `${location.protocol === 'https:' ? 'wss' : 'ws'}://${location.host}/ws/grup?copil=${c.id}&camera=${encodeURIComponent(gid)}`;
 
@@ -74,8 +75,8 @@ export function panouMembri(o) {
       h('div', { class: 'grup-lista' },
         h('div', { class: 'grup-rand' }, U.avatar(d.eu, 40), h('b', {}, `${d.eu.first_name} (tu)`), d.eu_gazda ? h('small', {}, '🏠 gazda') : null),
         ...aici.map((x) => h('div', { class: 'grup-rand' }, U.avatar(x, 40), h('b', {}, x.nume || x.first_name), x.id === d.gazda.id ? h('small', {}, '🏠 gazda') : null,
-          d.eu_gazda ? h('button', { class: 'f-btn alb mic', onclick: () => {
-            if (!confirm(`Îl trimiți pe ${x.first_name} acasă? Nu mai poate intra azi, în camera asta.`)) return;
+          d.eu_gazda ? h('button', { class: 'f-btn alb mic', onclick: async () => {
+            if (!(await intreaba(`Îl trimiți pe ${x.first_name} acasă? Nu mai poate intra azi, în camera asta.`))) return;
             o.alunga(x.id);
             deseneaza();
           } }, '🏠 Trimite acasă') : null))),

@@ -89,7 +89,7 @@ function porneste(s) {
   const zi = F().ziRo();
   run('DELETE FROM timp_bonus WHERE student_id = ? AND zi = ? AND corecte IS NULL', s.id, zi);
   const clasa = F().gradeOf(s);
-  const q = require('./duel').intrebari(clasa, 'amestec', crypto.randomInt(1, 2 ** 31), N);
+  const q = require('./duel').intrebari(clasa, 'amestec', crypto.randomInt(1, 2 ** 31), N, require('./nivel-potrivit').pentru(s.id)); // 🎯 nivelul potrivit (F1)
   if (q.length < 3) throw new HttpError(503, 'Nu am găsit întrebări acum. Încearcă puțin mai târziu.');
   const { lastInsertRowid } = run('INSERT INTO timp_bonus (student_id, zi, intrebari) VALUES (?, ?, ?)', s.id, zi, JSON.stringify(q));
   return {
@@ -110,6 +110,8 @@ function raspunde(s, id, raspunsuri) {
   const ales = Array.isArray(raspunsuri) ? raspunsuri.map((x) => (Number.isInteger(Number(x)) ? Number(x) : -1)) : [];
   const bine = q.map((x, i) => ales[i] === x.corect);
   const corecte = bine.filter(Boolean).length;
+  // 🎯 răspunsurile contează la nivelul potrivit (doar întrebările date la un nivel)
+  require('./nivel-potrivit').raspunsuri(s.id, q.map((x, i) => (x.nivel ? { materie: x.materie, corect: bine[i] } : null)).filter(Boolean));
   const st = setari(s.id);
   // pragul e din 5; dacă au ieșit mai puține întrebări, se cere aceeași proporție
   const trebuie = Math.ceil((st.prag / N) * q.length);

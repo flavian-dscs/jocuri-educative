@@ -95,11 +95,15 @@ function lectiiLucrate(studentId, de) {
 }
 
 /** O întrebare cu variante dintr-o lecție (sau null). */
-function intrebareDin(C, id, r, vazute) {
+function intrebareDin(C, id, r, vazute, nivel = null) {
+  // 🎯 nivelul potrivit (F1): Ușor / Greu doar ca variantă a aceleiași lecții (nu din altă clasă), ca testul să rămână
+  // din lecțiile săptămânii
+  const materie = C.lectie(id)?.subject;
+  const n = nivel && materie ? nivel(materie) : 'normal';
   for (let k = 0; k < 8; k++) {
     let ex;
     try {
-      ex = C.L.exercitiu(C.L.gaseste(id), r);
+      ex = n === 'normal' ? C.L.exercitiu(C.L.gaseste(id), r) : C.L.exercitiu(C.L.gaseste(id), r, n === 'usor', n === 'greu');
     } catch {
       return null;
     }
@@ -108,7 +112,7 @@ function intrebareDin(C, id, r, vazute) {
     if (vazute.has(cheie)) continue;
     vazute.add(cheie);
     const l = C.lectie(id);
-    return { prompt: String(ex.prompt), rostit: ex.rostit ? String(ex.rostit) : null, visual: ex.visual ? String(ex.visual) : null, choices: ex.choices.map(String), corect: ex.correctIndex, materie: l.subject, lectie: id, titlu: l.titlu };
+    return { prompt: String(ex.prompt), rostit: ex.rostit ? String(ex.rostit) : null, visual: ex.visual ? String(ex.visual) : null, choices: ex.choices.map(String), corect: ex.correctIndex, materie: l.subject, lectie: id, titlu: l.titlu, ...(nivel ? { nivel: n } : {}) };
   }
   return null;
 }
@@ -137,6 +141,7 @@ function alcatuieste(s, luni, amestec = []) {
   const { rng, amesteca } = require('./concurs');
   const r = rng(crypto.randomInt(1, 2 ** 31));
   const C = require('./catalog').catalog();
+  const nivel = require('./nivel-potrivit').pentru(s.id); // 🎯 nivelul potrivit al copilului, pe materie (F1)
   const out = [];
   const vazute = new Set();
   const acum = lectiiLucrate(s.id, luni);
@@ -146,21 +151,21 @@ function alcatuieste(s, luni, amestec = []) {
     const l = amesteca(lista, r);
     for (let t = 0; t < 3 && out.length < cate; t++) for (const id of l) {
       if (out.length >= cate) break;
-      const q = intrebareDin(C, id, r, vazute);
+      const q = intrebareDin(C, id, r, vazute, nivel);
       if (q) out.push(q);
     }
   };
   // amestecul clasei: câte o întrebare din 3 lecții diferite, alese la întâmplare din cele ~14 (altele la a doua încercare)
   for (const id of amesteca(amestec, r)) {
     if (out.length >= DIN_AMESTEC) break;
-    const q = intrebareDin(C, id, r, vazute);
+    const q = intrebareDin(C, id, r, vazute, nivel);
     if (q) out.push({ ...q, amestec: true });
   }
   ture(acum, vechi.length ? N - 2 : N);
   ture(vechi, N);
   ture(acum, N);
   if (out.length < N) {
-    for (const q of require('./duel').intrebari(F().gradeOf(s), 'amestec', crypto.randomInt(1, 2 ** 31), N - out.length)) {
+    for (const q of require('./duel').intrebari(F().gradeOf(s), 'amestec', crypto.randomInt(1, 2 ** 31), N - out.length, nivel)) {
       const cheie = `${q.visual || ''}|${q.prompt}`;
       if (!vazute.has(cheie)) vazute.add(cheie), out.push(q);
     }
@@ -241,6 +246,8 @@ function raspunde(s, id, raspunsuri) {
   const ales = Array.isArray(raspunsuri) ? raspunsuri.map((x) => (Number.isInteger(Number(x)) ? Number(x) : -1)) : [];
   const bine = q.map((x, i) => ales[i] === x.corect);
   const corecte = bine.filter(Boolean).length;
+  // 🎯 răspunsurile contează la nivelul potrivit (doar întrebările date la un nivel)
+  require('./nivel-potrivit').raspunsuri(s.id, q.map((x, i) => (x.nivel ? { materie: x.materie, corect: bine[i] } : null)).filter(Boolean));
   run("UPDATE test_saptamana SET raspunsuri = ?, corecte = ?, terminat_la = datetime('now') WHERE id = ?", JSON.stringify(ales), corecte, t.id);
 
   const noua = medalia(corecte, q.length);

@@ -91,11 +91,13 @@
         panou.hidden = !deschis;
         buton.setAttribute('aria-expanded', String(deschis));
       },
-    }, '🎬 ', el('span', {}, curent ? `${curent.nume} · ${curent.rol.split(' · ')[0]}` : 'Școala demo'), ' ▾');
+    }, el('span', { class: 'demo-ic' }, '🎬'), el('span', { class: 'demo-nume' }, curent ? `${curent.nume} · ${curent.rol.split(' · ')[0]}` : 'Școala demo', ' ▾'));
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && !panou.hidden) buton.click();
     });
-    document.body.append(el('div', { class: 'demo-bara' }, panou, buton));
+    // în aplicația familiei, pe telefon, bara stă mică pe marginea din dreapta (doar 🎬), ca să nu acopere
+    // butoanele de jos (de exemplu „Începe jocul”, testarea E-05)
+    document.body.append(el('div', { class: `demo-bara${familie ? ' demo-margine' : ''}` }, panou, buton));
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', porneste);
   else porneste();

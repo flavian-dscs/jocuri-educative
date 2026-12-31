@@ -127,7 +127,7 @@ function cumpara(s, id, { nivel, premium }) {
   if (gratuit(o) || aleLui(s.id).has(o.id)) return { ok: true, deja: true };
   if (o.meserie) throw new HttpError(403, 'Uniforma se câștigă în jocul „De-a meseriile”: fă o tură cu toate sarcinile corecte! 🏅');
   if (o.campion) throw new HttpError(403, `Se câștigă cu „Marea provocare a săptămânii”: ${o.campion === 1 ? 'prima săptămână câștigată' : `${o.campion} săptămâni câștigate`}! 🏆`);
-  if (o.premium && !premium) throw new HttpError(403, 'Obiectul acesta este doar pentru Premium. ⭐');
+  if (o.premium && !premium) throw new HttpError(403, 'Obiectul acesta e încuiat deocamdată. 🔒');
   if (nivel < o.nivel) throw new HttpError(403, `Se deblochează la nivelul ${o.nivel}.`);
   const r = run('UPDATE students SET coins = coins - ? WHERE id = ? AND coins >= ?', o.pret, s.id, o.pret);
   if (!r.changes) throw new HttpError(400, `Îți mai trebuie ${o.pret - s.coins} bănuți. Fă o lecție nouă ca să câștigi bănuți! 💰`);

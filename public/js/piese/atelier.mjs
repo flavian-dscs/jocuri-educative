@@ -6,6 +6,7 @@
 import * as THREE from '/vendor/three/three.module.min.js';
 import { CULORI, NIVELURI, MARIMI, numeMarime, toatePiesele, aceeasiPiesa, cutie } from './piese.mjs';
 import { deseneaza } from './desen.mjs';
+import { intreaba } from '../dialog-familie.js';
 
 const BUTON = 1; // lățimea unui buton în lumea 3D
 const INALT = 1.2; // înălțimea unei piese
@@ -369,8 +370,8 @@ export function atelier(loc, opt = {}) {
         arataPas();
       } else opt.laSalvare?.(puse.map((u) => u.p));
     } }, '↶ Înapoi'),
-    fisa ? null : el('button', { type: 'button', onclick: () => {
-      if (!puse.length || !confirm('Ștergi toată construcția?')) return;
+    fisa ? null : el('button', { type: 'button', onclick: async () => {
+      if (!puse.length || !(await intreaba('Ștergi toată construcția?'))) return;
       while (scoateUltima());
       opt.laSalvare?.([]);
     } }, '🧹 De la capăt'));

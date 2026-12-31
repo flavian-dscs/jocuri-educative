@@ -81,7 +81,11 @@ aplicația.”
 3. **Clasa mea (învățător/diriginte)**
    - Clasele mele, elevii, codurile
    - Lecțiile animate: alegerea, nivelurile, pe tablă
-   - Jocurile la clasă: echipe, pornire, rezultate
+   - Jocurile la clasă: echipe, pornire, rezultate; pe telefonul ținut drept, duelurile pe ecranul împărțit au jumătățile una sub alta
+   - 🔁 Amestecul săptămânii: exact câte o întrebare din fiecare lecție, fără întrebările care revin; Escape Classroom cu câte o
+     cifră pe lecție, Statuile cu câte o rundă pe lecție (`clasa-amestecul-saptamanii`, testarea r. 727)
+   - 🧩 Formatele noi de întrebări: la „🔢 Ordonează” și propoziții din cele 372 de cărți de citit (doar cele clare, fără voce
+     nouă); acasă, online, formatele merg la fel pe ambele telefoane (`clasa-formate-intrebari`, `familie-jocurile-clasei`)
    - Limbile străine: engleză (programă), franceză, germană, spaniolă, italiană (extracurricular)
    - Întrebările: banca, întrebările mele, împărtășirea
    - Steluțele clasei, planul zilei, provocarea zilnică, 🧭 Expediția clasei pe hartă și pașii adăugați de mână (`clasa-expeditie`, `clasa-expeditie-pasi`, v138)
@@ -115,8 +119,15 @@ aplicația.”
    - ✍️ Semnarea pontajului de director și retragerea semnăturii (`birou-pontaj-semnez`)
 7. **Familia (aplicația de acasă)**: manualul de acasă, separat (`art-familie.js`, din v128; din v135 nu mai e în manualul școlii)
    - Contul de familie și primul copil; PIN-ul părintelui
-   - Timpul pe zi și ora de culcare
-   - Setările copilului (jocul în direct cu prietenii, 🎤 Repetarea la microfon)
+   - Timpul pe zi și ora de culcare (`familie-timp`: culcarea de la 19:00 la 22:00, trezirea 6:00–8:00, implicit 7:00; ecranul „Noapte bună”
+     cu cel mult 3 povești de noapte bună în seara aceea; manualul spune exact ce e pe ecran, testarea E-11)
+   - Setările copilului (jocul în direct cu prietenii, 🎤 Repetarea la microfon); camerele în direct: musafirii care nu sunt
+     prieteni între ei se văd doar cu prenumele și inițiala, doar reacții din listă, nicio legătură după cameră (`familie-setari-joc`)
+   - 🎯 Nivelul potrivit și la Întrebări cu Kooli, Bătălia Culorilor, Grădina, timpul câștigat, Marea provocare și casele din
+     Orașul Isteț; nu și la CP (exercițiile lecțiilor n-au variante mai ușoare / mai grele) (`familie-nivel-potrivit`)
+   - Ferestrele de confirmare ale aplicației (în locul celor ale browserului), întoarcerea după un joc cu un prieten acolo de
+     unde a plecat copilul, butoanele lecțiilor animate mai mari pe telefonul ținut drept, bara demo pe telefon ca un buton mic
+     la marginea din dreapta (testarea E-05…E-12)
    - Premium (pe copil, cu reducerile pentru frați după promoție; un profil de copil pe un singur dispozitiv o dată); duelul live părinte–copil; prietenii copilului
    - „🧭 Harta mea”, „📊 Săptămâna”, bănuții, promisiunea, legarea de școală, mesajele
    - 🏙️ Orașul sKOOLplay și casele personajelor de pe Strada personajelor (`familie-oras`, v129)

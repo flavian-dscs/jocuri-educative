@@ -3,6 +3,7 @@
 // telefon. Regulile, amestecul și mutările personajelor sunt în domino-reguli.mjs (aceleași pe server, care rejoacă
 // partida din mutările copilului și dă bănuții). Piesele sunt desenate în SVG (fără imagini).
 import { h } from './ui.js';
+import { intreaba } from './dialog-familie.js';
 import { imgEmotie, arataEmotie } from './emotii.js';
 import * as D from './domino-reguli.mjs';
 
@@ -389,8 +390,8 @@ function joaca(c, st, p, partener) {
       h('div', { class: 'dm-variante' }, ...v.map((x) => h('button', { class: 'f-btn dm-nr', type: 'button', onclick: () => (inchide(), termina(c, st, p, mutari, { puncte: x })) }, String(x)))));
   };
 
-  U.pagina(bara(familie ? '👨‍👩‍👧 Domino' : `🁫 Domino · ${N.icon} ${N.nume}`, () => {
-    if (confirm('Ieși din partidă? Partida nu se termină și nu primești bănuți.')) termina(c, st, p, mutari, { renunt: true });
+  U.pagina(bara(familie ? '👨‍👩‍👧 Domino' : `🁫 Domino · ${N.icon} ${N.nume}`, async () => {
+    if (await intreaba('Ieși din partidă? Partida nu se termină și nu primești bănuți.', { da: 'Da, ies', nu: 'Rămân' })) termina(c, st, p, mutari, { renunt: true });
   }, ceas.pill), kooli, h('div', { class: `dm-masa${N.max < 6 ? ' mica' : ''}` }, adversari, info, linie, mana, actiuni), modal);
   deseneaza();
   if (familie) kooli.spune(`${nume[s.rand]} are dubla cea mai mare și începe. Dă-i telefonul!`);

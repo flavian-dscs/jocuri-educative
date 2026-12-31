@@ -133,10 +133,13 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   și lobby, propunerea de amestec vinerea în vacanță (cosmetice). Netestate de A: 768×1024, profesorul de materie, dirigintele.
 - [x] E, familie copil (14, 3 blocante, 1 majoră): E-01, E-02, E-04, E-09 reparate în v140 (zile cu șah fără serie, testele EN
   închise fără „Premium”, opționalele doar dacă le alege copilul, butoanele 🔊/🚩 mai mari).
-- [ ] Rămase deschise din E: bara demo acoperă butonul de start pe telefon (E-05); după jocul cu prietenul, copilul revine la alt
-  ecran (E-06); `alert()` în mai multe locuri (E-07); „Kooli se gândește” ține ~1,85 s (E-08); butoanele lecției de 20 px pe
-  telefonul vertical (E-10); manualul și ecranul diferă la ora de culcare (E-11); mesajele de eroare 402/403 ale serverului mai
-  pomenesc Premium (garderoba, traseul), dacă se ajunge la ele.
+- [x] Rămase din E, gata (val1c, 31.12): E-05 bara demo pe telefon e un buton mic 🎬 la marginea din dreapta; E-06 după jocul cu
+  prietenul (invitație acceptată oriunde) copilul revine exact pe ecranul de unde a plecat; E-07 `alert()`/`confirm()`/`prompt()`
+  din aplicația de acasă → ferestrele aplicației (`public/js/dialog-familie.js`; bara demo, doar pentru admin, rămâne cu ale
+  browserului); E-08 „Kooli se gândește” ~0,6 s; E-10 butoanele lecției animate ~40 px pe telefonul vertical; E-11 manualul
+  spune ce e pe ecran (culcarea 19:00–22:00, trezirea 6:00–8:00, „Noapte bună” cu 3 povești); E-12 mesajele pentru copil
+  spun „încuiat deocamdată 🔒” în loc de Premium (garderobă, magazin, traseu, concurs, teste EN, fișa, țelul comun); mesajele
+  din zona părintelui rămân.
 - [x] Hotărât de Flavian (30.12) pentru B-01, A-01, E-03: rămân, cu un comutator pe școală „🕯️ Sărbătorile religioase și poveștile din
   Biblie”, pornit de la început; directorul îl poate opri (v141). Lecțiile din programă (colindele la Muzică) rămân și atunci.
 - [x] Lecțiile „Tradiții românești → Sărbătorile anului” și întrebările de muzică/istorie cu Crăciunul, Paștele, Floriile, colindele
@@ -737,8 +740,11 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
     numără): la copilul legat de o clasă, 3 din 10 întrebări din lecțiile amestecului clasei (`lectiiAmestec`, doar id-urile
     lecțiilor; „🔁 Din recapitularea clasei tale” pe ecran); fără clasă sau cu amestecul în rezervă, ca înainte; medaliile,
     recompensele și încercările neschimbate.
-- [ ] Jocurile nu au un număr fix de întrebări: ținta de 12–16 întrebări e aproximată prin 14 lecții (o întrebare din fiecare,
-  pe rând); Escape Classroom are 9 răspunsuri corecte de dat, Statuile 8 runde.
+- [x] Numărul exact (val1c, 31.12): jocul pornit din amestec pune exact câte o întrebare din fiecare lecție (ordine amestecată,
+  fără întrebările greșite care revin) și se încheie după ultima („🔁 Gata amestecul: N întrebări, câte una din fiecare
+  lecție.”). Escape Classroom: codurile au împreună câte o cifră pe lecție (14 → 5, 5, 4); Statuile: câte o rundă pe lecție.
+  **Decizie**: la ecranul împărțit fiecare echipă are lecțiile ei (aceleași, în altă ordine); jocurile care se termină singure
+  mai devreme (de exemplu X și 0 câștigat repede) se opresc acolo, fără să mai ceară restul lecțiilor.
 
 ### F1. Nivelul potrivit, singur (v139)
 - [x] Nivelul întrebărilor (🌱 Ușor / 🌿 Normal / 🌳 Greu) se potrivește singur, pe copil și pe materie, pe server
@@ -755,9 +761,11 @@ internaționale și 10 românești, auditul fiecărui joc, 25 de propuneri pe ra
   „Potrivit singur (recomandat)” sau „Ales de mine: Ușor / Normal / Greu” (același la toate materiile). Manual: `familie-nivel-potrivit`.
 - [x] În `public/games/shared/` doar cârlige mici: `config(materie)` în `materii.js` (nivelul pe materie acasă),
   `nivelJoc(materie)` în `banca-lectii.js`, un `postMessage` „jocuri:raspuns” în `joc.js`.
-- [ ] Neatinse încă: „Întrebări cu Kooli” (primesc întrebările la nivel, dar răspunsurile nu se numără), 💦 Bătălia
-  Culorilor, 🌱 Grădina, timpul câștigat cu întrebări, testul săptămânii, Orașul (casele cu întrebări); clasa pregătitoare
-  (exercițiile CP nu au trei niveluri).
+- [x] Și în: „Întrebări cu Kooli” (răspunsurile se numără), 💦 Bătălia Culorilor (Laboratorul, lada), 🌱 Grădina, timpul
+  câștigat, 🏆 Marea provocare (varianta Ușor/Greu a aceleiași lecții, ca testul să rămână din lecțiile săptămânii), casele din
+  Orașul Isteț (val1c, 31.12; `test/nivel-potrivit-locuri.test.js`).
+- [x] **Decizie (val1c)**: la clasa pregătitoare nu facem trei niveluri: exercițiile CP (`server/cp-exercitii.js`, lecțiile
+  `cp-*.mjs`) nu au variante mai ușoare / mai grele, iar „Greu” ar însemna întrebări de clasa I fără vocea de CP. Rămâne Normal.
 - [x] **Hotărât de Flavian (29.12.2026)**: pragurile rămân 4 bune la rând / 2 greșeli la rând („Da”). Pastila de peste jocurile
   clasei: „le ascundem după câteva secunde”: se vede întreagă 5 secunde (la început și la fiecare schimbare de nivel), apoi
   rămâne doar semnul nivelului (🌱 / 🌿 / 🌳), mic; o atingere o arată din nou.
@@ -882,9 +890,15 @@ Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.
 - [x] Acasă („🎲 Jocurile clasei”): aceleași formate (singur, cu Kooli, cu familia); online rămân clasice.
 - [x] Vocea: doar propozițiile cu înregistrare exactă (fără vocea dispozitivului, fără voice.mp3 de pe server).
 - [x] Manualul: `clasa-formate-intrebari`, nota din `familie-jocurile-clasei`.
-- [ ] Online (fiecare elev pe telefonul lui): formatele noi nu sunt sincronizate între dispozitive, deci rămân clasice.
-- [ ] Propozițiile din cele 372 de cărți nu se folosesc (cărțile nu sunt încărcate în jocuri); propozițiile vin din bancă.
-- [ ] Duelurile pe ecran împărțit la lățimea unui telefon (390) sunt înghesuite și la întrebările clasice (era așa și înainte).
+- [x] Online (fiecare copil pe telefonul lui): formatele noi merg și online, alese cu numerele comune ale meciului (la fel pe
+  ambele telefoane); telefoanele își spun la intrare dacă au formatele încărcate, iar dacă unul nu le are (versiune veche),
+  meciul rămâne clasic. Atelierul logicii și Țări, orașe (întrebări proprii) rămân clasice online (val1c, 31.12).
+- [x] Propozițiile din cele 372 de cărți: `scripts/propozitii-carti.mjs` scoate propozițiile clare (literă mare doar la început,
+  fără virgule, fără „și/sau/dar/iar”, fără cele care nu se înțeleg singure, fără sărbători religioase), pe clase:
+  `public/games/shared/propozitii-carti.js` (~660, 23 KB, se încarcă odată cu formatele); la „🔢 Ordonează” cam 6 din 10.
+  Vocea citește doar cerința, nu e nevoie de înregistrări noi.
+- [x] Duelurile pe ecran împărțit pe telefonul ținut drept (≤560 px): jumătățile stau una sub alta (`joc.css`); Pictorii
+  isteți cu planșa mai mică, Vapoare cu mările încăpând, Fazan cu panourile la fel ca acasă (verificat la 390×844).
 - [ ] Vocea pentru „Adevărat sau nu?” și pentru instrucțiunile noi („Pune numerele în ordine…”) când vin creditele.
 - [x] **Hotărât (Flavian, 29.12)**: formatele noi rămân ~40% (de văzut cum merge); la Ordonează propoziția rămâne ordinea
   propoziției, cu propoziții și mai lungi și indiciul „literă mare la început, punct la sfârșit”; întrebarea bonus de la Ghicește
@@ -1785,8 +1799,12 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
      publicate în v115. Legătura e în direct (WebSocket), camerele stau în memoria serverului.
    - [x] Setarea părintelui „🌐 Jocul în direct cu prietenii” (23 dec.; pornită implicit): oprită, copilul nu trimite și nu
      primește invitații în direct (camere, duel live, șah live), verificat pe server; jocurile pe rând rămân.
-   - [ ] Rămâne: copiii dintr-o cameră sunt prieteni cu gazda,
-     dar nu neapărat între ei (se văd doar cu prenumele și inițiala).
+   - [x] Copiii dintr-o cameră sunt prieteni cu gazda, dar nu neapărat între ei: verificat (val1c, 31.12), nu am schimbat
+     nimic despre prietenie. Musafirii se văd doar cu prenumele, inițiala și avatarul (fără nume de familie, fără cod de
+     prieten), nu primesc lista prietenilor gazdei, nu pot invita și nu pot trimite pe nimeni acasă, își trimit doar reacțiile
+     din listă; camera se închide când pleacă gazda; după cameră nu își pot trimite nimic (reacțiile, țelul comun, duelurile,
+     jocurile online cer prietenia aprobată cu codul). Nu era nicio scurgere. Test: `test/grup-musafiri.test.js`; manual:
+     `familie-setari-joc`.
    Propunerea: https://claude.ai/artifact/ApYNa9NFCb21rZZSPFSmpP.
 4. [ ] Jocuri de cărți: Războiul, Macao, Șeptică (cu reguli explicate).
 5. [ ] Grădina mea + sezonul lunar.

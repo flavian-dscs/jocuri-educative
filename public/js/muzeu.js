@@ -2,6 +2,7 @@
 // povestea fiecărui exponat (citită cu voce), întrebări cu un dinozaur care se bucură la fiecare răspuns bun,
 // „Cine e mai mare?” (la scară, lângă un copil) și „Cine ar avea avantajul?” (verdict explicat cu date reale, fără violență).
 import { h } from './ui.js';
+import { anunta } from './dialog-familie.js';
 import * as Kooli from './kooli.js';
 import { imgMascota, NUME_MASCOTA } from './mascote.js';
 import { imgEmotie } from './emotii.js';
@@ -586,7 +587,7 @@ async function salaDinozauri(c, u, s = { id: 'dinozauri', icon: '🦖', nume: 'D
   }
   // jocurile au nevoie de tot pachetul: restul speciilor se aduc abia când copilul alege un joc
   const joc = (porneste) => async () => {
-    const tot = await cuIncarcare(c, u, s, toateExponatele(S)).catch((e) => (alert(e.message), null));
+    const tot = await cuIncarcare(c, u, s, toateExponatele(S)).catch((e) => (anunta(e.message), null));
     if (tot) porneste(c, u, tot);
   };
   const n = Object.keys(vitrina).length;

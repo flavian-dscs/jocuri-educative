@@ -748,7 +748,7 @@ router.post('/copii/:id/fise/:fid/deschide', (req, res) => {
   const s = copilul(req);
   const r = F.deschideFisa(s, Number(req.params.fid));
   if (r.eroare === 404) throw new HttpError(404, 'Fișa nu există.');
-  if (r.eroare === 402) throw new HttpError(402, 'Fișa este în Premium. Gratuit: o fișă pe săptămână, după 5 zile de învățat la rând.');
+  if (r.eroare === 402) throw new HttpError(402, 'Fișa e încuiată deocamdată. 🔒 O fișă se deschide în fiecare săptămână, după 5 zile de învățat la rând.');
   res.json({ ok: true, fisa: { id: r.fisa.id, lesson: r.fisa.lesson } });
 });
 router.post('/copii/:id/fise/:fid/gata', (req, res) => {
@@ -987,7 +987,7 @@ router.post('/copii/:id/reactie', (req, res) => {
 });
 router.post('/copii/:id/provocare', (req, res) => {
   const s = copilul(req);
-  if (!F.premiumCopil(s.id)) throw new HttpError(402, 'Țelul comun cu prietenii este în Premium.');
+  if (!F.premiumCopil(s.id)) throw new HttpError(402, 'Țelul comun cu prietenii e încuiat deocamdată. 🔒');
   const r = C.provoaca(s, Number(req.body?.spre));
   if (r.eroare) throw new HttpError(400, r.eroare);
   res.status(201).json(r);

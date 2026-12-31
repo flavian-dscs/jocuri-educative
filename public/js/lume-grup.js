@@ -2,6 +2,7 @@
 // Legătura e un WebSocket (/ws/grup); serverul verifică fiecare cub (din inventarul cui îl pune; un musafir
 // scoate doar cuburile puse de el) și îl arată tuturor. Fără chat: doar reacții dintr-o listă.
 import { h, alCui } from './ui.js';
+import { anunta } from './dialog-familie.js';
 import { legatura, panouMembri, copii } from './grup-comun.js';
 
 let U = null; // uneltele din familie.js
@@ -13,7 +14,7 @@ export async function deschideInsula(c, unelte) {
     const cam = await U.api(`/copii/${c.id}/grup`, { joc: 'lume' });
     return lumeImpreuna(c, cam.id, unelte, { invita: !cam.membri.length });
   } catch (e) {
-    alert(e.message);
+    anunta(e.message);
   }
 }
 

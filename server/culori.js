@@ -124,7 +124,8 @@ function curata() {
 function laborator(s) {
   if (azi(s.id) >= peZi()) throw new HttpError(429, `Azi ai strâns toți cei ${peZi()} bănuți din Laborator. Labo te așteaptă mâine cu întrebări noi!`);
   curata();
-  const q = require('./duel').intrebari(F().gradeOf(s), 'amestec', crypto.randomInt(1, 2 ** 31), D.PE_SET);
+  // 🎯 la nivelul potrivit al copilului, pe fiecare materie (F1)
+  const q = require('./duel').intrebari(F().gradeOf(s), 'amestec', crypto.randomInt(1, 2 ** 31), D.PE_SET, require('./nivel-potrivit').pentru(s.id));
   if (q.length < 3) throw new HttpError(503, 'Nu am găsit întrebări acum. Încearcă puțin mai târziu.');
   const id = crypto.randomBytes(9).toString('base64url');
   seturi.set(id, { student: s.id, q, raspunsuri: [], creat: Date.now() });
@@ -145,6 +146,7 @@ function raspuns(s, { set, i, ales } = {}) {
   const x = t.q[k];
   const corect = Number(ales) === x.corect;
   t.raspunsuri.push(corect);
+  require('./nivel-potrivit').dupaIntrebare(s.id, x, corect); // 🎯 contează la nivelul potrivit
   let banut = 0;
   if (corect) {
     asigura(s.id);
@@ -214,7 +216,7 @@ function alege(s, { arma, abilitate, costum } = {}) {
 /** O întrebare din clasa copilului; răspunsul bun dă „super-apa” în joc (nu bănuți: Laboratorul rămâne locul lor). */
 function lada(s) {
   curata();
-  const q = require('./duel').intrebari(F().gradeOf(s), 'amestec', crypto.randomInt(1, 2 ** 31), 1);
+  const q = require('./duel').intrebari(F().gradeOf(s), 'amestec', crypto.randomInt(1, 2 ** 31), 1, require('./nivel-potrivit').pentru(s.id));
   if (!q.length) throw new HttpError(503, 'Lada e goală acum.');
   const id = crypto.randomBytes(9).toString('base64url');
   seturi.set(id, { student: s.id, q, raspunsuri: [], creat: Date.now(), lada: true });
@@ -227,6 +229,7 @@ function ladaRaspuns(s, { set, ales } = {}) {
   seturi.delete(String(set));
   const x = t.q[0];
   const corect = Number(ales) === x.corect;
+  require('./nivel-potrivit').dupaIntrebare(s.id, x, corect); // 🎯
   if (corect) {
     asigura(s.id);
     run('UPDATE culori_stare SET raspunsuri_bune = raspunsuri_bune + 1 WHERE student_id = ?', s.id);

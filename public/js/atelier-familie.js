@@ -2,6 +2,7 @@
 // - „🖌️ Pensula cuminte”: culoarea nu iese din contur; „🖐️ Pictez liber”: poate ieși (mai greu, mai mulți bănuți).
 // - „❓ Pictez cu întrebări”: fiecare răspuns corect pictează singur o bucată din desen (ca „Pictorii isteți”).
 // Picturile se salvează în „Picturile mele”; pentru o pictură frumoasă copilul primește bănuți.
+import { anunta, intreaba } from './dialog-familie.js';
 let U; // unelte din familie.js: h, pagina, paginaCentrata, card, api, acasa, eroare, ...
 const h = (...a) => U.h(...a);
 
@@ -110,7 +111,7 @@ export async function atelierEcran(unelte, c) {
       ...lista.map((p) =>
         h('button', { class: `at-plansa ${pictate.has(p.id) ? 'facuta' : ''}`, title: p.nume, onclick: async () => {
           const desen = await plansa(cat, p.id).catch(() => null);
-          if (!desen) return alert('Nu am putut deschide planșa. Verifică internetul.');
+          if (!desen) return anunta('Nu am putut deschide planșa. Verifică internetul.');
           if (mod === 'intrebari') pictezCuIntrebari(c, desen, d, lectii);
           else pictez(c, desen, mod, d);
         } }, h('span', { class: 'em' }, p.icon), h('small', {}, p.nume), pictate.has(p.id) ? h('i', { class: 'bifa' }, '✓') : null),
@@ -219,20 +220,20 @@ function pictez(c, desen, mod, d) {
       h('button', { class: `btn-mic ${P.unealta === 'apa' ? 'ales' : ''}`, title: 'Apa: deschide culoarea', onclick: () => ((P.unealta = P.unealta === 'apa' ? 'pensula' : 'apa'), desenUnelte(), desenPaleta()) }, '💧'),
       h('button', { class: `btn-mic ${P.peContur ? 'ales' : ''}`, title: P.peContur ? 'Pensula cuminte: nu iese din contur' : 'Pictez liber', onclick: () => ((P.peContur = !P.peContur), (mod = P.peContur ? 'cuminte' : 'liber'), scrie(c, 'mod', mod), desenUnelte()) }, P.peContur ? '🖌️' : '🖐️'),
       h('button', { class: 'btn-mic', title: 'Înapoi un pas', onclick: () => P.inapoi() }, '↩️'),
-      h('button', { class: 'btn-mic', title: 'Șterge tot', onclick: () => P.aPictat() && confirm('Ștergi toată pictura?') && P.sterge() }, '🗑️'),
+      h('button', { class: 'btn-mic', title: 'Șterge tot', onclick: async () => P.aPictat() && (await intreaba('Ștergi toată pictura?')) && P.sterge() }, '🗑️'),
     );
   desenPaleta();
   desenMarimi();
   desenUnelte();
-  const iesi = () => {
-    if (P.aPictat() && !confirm('Ieși fără să salvezi pictura?')) return;
+  const iesi = async () => {
+    if (P.aPictat() && !(await intreaba('Ieși fără să salvezi pictura?', { da: 'Da, ies', nu: 'Rămân' }))) return;
     cron.opreste();
     P.elibereaza();
     atelierEcran(U, c);
   };
   const cron = U.cronometruJoc(c, d.ramas, () => (P.aPictat() ? termina() : (P.elibereaza(), U.gataPeAzi(c))));
   async function termina() {
-    if (!P.aPictat()) return alert('Pictează puțin înainte! 🖌️');
+    if (!P.aPictat()) return anunta('Pictează puțin înainte! 🖌️');
     cron.opreste();
     const a = P.acoperire(0.9);
     a.model = P.caModelul().parte;
@@ -285,8 +286,8 @@ async function pictezCuIntrebari(c, desen, d, lectii) {
   const sevalet = h('div', { class: 'at-sevalet mic' }, P.el);
   const arataProgres = () => progres.replaceChildren(h('span', {}, `🖌️ ${Math.min(k, zone.length)} / ${zone.length}`), h('div', { class: 'bara-p' }, h('span', { style: { width: `${(100 * k) / zone.length}%` } })), h('span', {}, `⭐ ${corecte}`));
   const cron = U.cronometruJoc(c, d.ramas, () => ((gata = true), (P.oprit = true), J.opresteVocea(), P.elibereaza(), U.gataPeAzi(c)));
-  const iesi = () => {
-    if (k && !confirm('Ieși? Pictura neterminată nu se salvează.')) return;
+  const iesi = async () => {
+    if (k && !(await intreaba('Ieși? Pictura neterminată nu se salvează.', { da: 'Da, ies', nu: 'Rămân' }))) return;
     gata = true;
     P.oprit = true;
     J.opresteVocea();

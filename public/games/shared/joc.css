@@ -318,3 +318,10 @@ html.acasa .bara .titlu { white-space: nowrap; overflow: hidden; text-overflow: 
 .card.reguli h2.cu-tutorial { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
 .card.reguli .btn-tutorial { font-size: .95rem; }
 .card.reguli.pliat > .btn-tutorial { margin: 6px 0 2px; }
+
+/* duelurile pe ecranul împărțit, pe un telefon ținut drept (390 de puncte lățime): jumătățile stau una sub alta, ca fiecare
+   să aibă toată lățimea pentru întrebare și variante (alăturate, fiecare avea ~190 de puncte și nu încăpea nimic) */
+@media (max-width: 560px) and (orientation: portrait) {
+  .meci.impartit { grid-template-columns: minmax(0, 1fr); grid-auto-rows: minmax(0, 1fr); }
+  .meci.impartit > .jumatate.left { border-right: 0; border-bottom: 3px solid #fff; }
+}
