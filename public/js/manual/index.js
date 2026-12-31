@@ -17,6 +17,12 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 147,
+    puncte: [
+      '🔊 **Kooli vorbește la „❓ Cum se joacă”**, în toate jocurile: citește singur povestea, ce ai de făcut, cum joci și ce înveți, apoi fiecare pas arătat pe ecran, ca să înțeleagă și copiii care încă nu știu să citească. Când termină, butonul verde pulsează; 🔊 repetă.',
+    ],
+  },
+  {
     versiune: 146,
     puncte: [
       '🔊 **Kooli citește întrebările jocurilor de la CP** (ușor, normal, greu): ~71.700 de propoziții înregistrate, pentru copiii care încă nu citesc. Bancurile, Muzeul și întrebările claselor I–IV (~180.000 de propoziții) vin din Cloudflare, ca aplicația să rămână ușoară.',

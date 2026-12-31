@@ -13,8 +13,8 @@ Cerut de Flavian: fiecare joc are un tutorial; mai ales acasă, copilul află **
 - **Unde apare singură**: acasă (aplicația familiei și jocurile clasei deschise de acasă) și la cei mici (/mici). La școală (tabla, jocurile clasei)
   nu se deschide singură peste ecranul profesorului: cartonașul „Cum se joacă” are butonul **❓ Cum se joacă**.
 - **Vocea**: Kooli o spune DOAR cu fișierele înregistrate (`public/js/voce-inregistrata.mjs` + indexul `/audio/kooli/texte/M/chei.bin`).
-  Butonul 🔊 apare doar dacă toate propozițiile prezentării au fișier; altfel nu apare (nu folosim niciodată vocea dispozitivului).
-  Textul rostit: `deSpus(id)` = povestea + scopul + ce înveți (la cei mici: povestea + scopul). Colectare pentru înregistrare:
+  Kooli citește singur cardul și fiecare pas; o propoziție fără fișier e sărită (nu folosim niciodată vocea dispozitivului); 🔊 repetă.
+  Textul rostit: `deSpus(id)` = povestea + scopul + cum joci + ce înveți (la cei mici: povestea + scopul + cum) și `pasSpus(pas)` la fiecare pas. Colectare pentru înregistrare:
   `node scripts/voci-texte.mjs colecteaza tutoriale <iesire.json>`.
 - **Orașul** (`public/js/oras-scop.mjs` + bannerul din `familie.js`): sus în stânga, mereu **🎯 Acum: …**, distanța (📍) și **💡 De ce: …**, cu o busolă
   portocalie care se rotește spre țintă (față de ce vede copilul). Ordinea: tura de lucru → misiunea din 📋 → locul ales pe 🗺️ → altfel o propunere
@@ -98,63 +98,258 @@ Pe lângă acestea, în meniul copilului mai sunt ecrane care nu sunt jocuri (�
 | `mici-joaca-statui` | 🗿 Statuile | /mici → 🎪 Joacă (mici/joaca.js), și pe ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
 | `mici-joaca-misiuni` | 🔍 Misiuni prin casă | /mici → 🎪 Joacă (mici/joaca.js), și pe ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
 
-## 🎙️ Propozițiile noi de înregistrat (vocea lui Kooli)
+## 🎙️ Propozițiile de înregistrat (vocea lui Kooli)
 
-Una pe rând, exact cum le caută aplicația (cheia fișierului vine din text). 154 propoziții, 54 prezentări.
-Până sunt înregistrate, prezentările se citesc pe ecran și butonul 🔊 nu apare.
+Una pe rând, exact cum le caută aplicația (cheia fișierului vine din text). 299 propoziții, 55 prezentări.
+Kooli citește singur cardul (povestea, ce ai de făcut, cum joci, ce înveți; la cei mici: povestea, ce ai de făcut, cum) și apoi
+fiecare pas arătat pe ecran (Flavian, 31.12.2026: copiii care nu știu să citească trebuie să afle totul de la Kooli). O propoziție
+încă neînregistrată e sărită; 🔊 repetă; după ce Kooli termină, butonul mare pulsează.
 
-- `academia-cuvintelor`: Bipo a ascuns niște cuvinte și te roagă să le găsești. Răspunde bine la întrebări și descoperi cuvântul ascuns, literă cu literă. Exersezi limba română: litere, silabe și cuvinte.
-- `atelierul-logicii`: Un roboțel are nevoie de piese ca să pornească. Rezolvă probleme de logică și construiește robotul întreg. Înveți să vezi modele, să găsești intrusul și să gândești pas cu pas.
-- `edu-olympics`: Iepu te-a înscris la Olimpiada isteților. Câștigă medalii la sprint, la săritură și la aruncarea suliței. Exersezi ce ai învățat la școală și înveți să rămâi calm când e grabă.
-- `elasticul`: Copiii din curte te-au chemat la elastic. Sari elasticul de la glezne până la gât. Exersezi răspunsurile sigure, fără grabă, la materiile alese.
-- `escape-classroom`: Ușa clasei s-a încuiat cu trei lacăte. Aflați codurile și deschideți toate lacătele. Înveți să lucrezi în echipă și să explici de ce crezi că un răspuns e bun.
-- `fazan`: Cocoșul Fazan vrea să vadă cine e cel mai atent. Nu aduna literele F, A, Z, A, N. Exersezi cuvintele și materiile alese și înveți să aștepți rândul tău.
-- `matematica-aventurilor`: Cifo a desenat o hartă spre o comoară ascunsă. Ajungi primul la comoara. Exersezi socotitul: adunări, scăderi, înmulțiri, pe clasa ta.
-- `nu-te-supara-frate`: Pionii tăi vor să ajungă acasă înainte de seară. Adu-ți primul ambii pioni acasă. Numeri pe tablă, exersezi materiile alese și înveți să pierzi frumos.
-- `pictorii-isteti`: Penso are o planșă albă și te roagă s-o picteze împreună cu tine. Termină primul tot desenul. Exersezi materiile alese și vezi cum fiecare răspuns bun face ceva frumos.
-- `quiz-arena`: În arenă, publicul așteaptă cel mai isteț concurent. Strânge cele mai multe puncte în toate rundele. Exersezi materiile alese și înveți să te gândești înainte să apeși.
-- `ratele-si-vanatorii`: Rățușca ta vrea să sară peste mingi, ca la joaca din curte. Ajută rața să sară peste 10 mingi. Exersezi răspunsurile rapide la materiile alese.
-- `sarpele`: Șarpele tău e flămând și mănâncă doar fructul cu răspunsul bun. Strânge 10 puncte, adică 10 fructe cu răspunsul corect. Citești întrebarea, alegi răspunsul și îți plănuiești drumul.
-- `sotron`: Pe asfalt e desenat un șotron care duce până la Cer. Sari din căsuță în căsuță până la CER. Exersezi materiile alese și numărul căsuțelor, pas cu pas.
-- `spanzuratoarea`: Un om de zăpadă vrea să afle cuvântul tainic. Ghicește cuvântul literă cu literă. Exersezi scrierea corectă a cuvintelor din lecții.
-- `statuile`: Muzica pornește, iar statuile prind viață. Îngheață în poza răspunsului bun când se oprește muzica. Te miști, asculți atent și exersezi materiile alese.
-- `tara-tara`: Două echipe se cheamă la întrecere, ca în curtea școlii. Răspunde corect înaintea celuilalt și câștigă runda pentru echipa ta. Exersezi toate materiile clasei tale, cu viteză și atenție.
-- `tari-orase`: Globi a ales o literă și pornește cronometrul. Completează toate categoriile cu litera aleasă și strigă STOP! Înveți nume de țări, orașe, ape, munți, animale și plante.
-- `vapoare`: Pe marea celuilalt se ascund patru vapoare. Scufundă primul toate vapoarele celuilalt. Înveți coordonatele (literă și cifră, ca C4) și exersezi materiile alese.
-- `x-si-0`: Ca pe ultima pagină a caietului, dar cu întrebări. Fă primul o linie de 3 semne. Gândești strategic și exersezi materiile alese.
-- `oras`: Oamenii din oraș au nevoie de ajutor: brutarul, poștașul, doctorul și mulți alții. Lucrezi în meserii, faci misiuni și aduni stele pentru oraș. Te orientezi pe hartă, înveți regulile de circulație și răspunzi la întrebări pe măsura clasei tale.
-- `lume`: Ai o insulă doar a ta, care așteaptă să fie construită. Construiește-ți insula cub cu cub și rezolvă provocările de construcție. Înveți forme, simetrie și să plănuiești o construcție. Cuburile noi le câștigi răspunzând la întrebări.
-- `mina`: Adânc în mină sunt cuburi rare pentru insula ta. Sapă cuburi noi răspunzând bine la întrebări. Exersezi lecțiile clasei tale.
-- `traseu`: Sub platforme e lavă, iar drapelul de la capăt te așteaptă. Ajungi la capătul traseului fără să cazi în lavă. Îți antrenezi atenția și răbdarea. La fiecare răspunzi la o întrebare.
-- `traseu-meu`: Prietenii tăi caută un traseu nou și greu. Construiește un traseu și joacă-l cu prietenii. Înveți să proiectezi ceva și să-l verifici până merge.
-- `sah`: Poni, căluțul de șah, deschide școala, iar Kooli vine la ore cu tine. Înveți piesele pas cu pas și iei centurile, de la albă la neagră. Înveți să gândești înainte să muți și să vezi ce face celălalt.
-- `culori`: Parcul e plin de noroi și de monștri din baloane care vor doar să se joace. Curăță parcul cu stropitoarea și spală toate petele. La Laboratorul lui Labo răspunzi la întrebări și câștigi stropitori noi. În parc îți antrenezi reflexele.
-- `cartile`: Kooli, Bipo și Sclipi te așteaptă la masa cu cărți. Joci Război, Macao, Șeptică sau Patru culori și încerci să câștigi partida. Compari, aduni și numeri punctele. Înveți reguli și răbdarea de a aștepta rândul.
-- `scoala-jocuri`: Kooli știe jocurile pe care le joacă bunicii și vrea să te învețe și pe tine. Înveți domino, apoi joci cu Kooli și cu familia și iei insigna jocului. Numeri buline, potrivești și gândești ce piesă păstrezi.
-- `gradina`: Frunzi are semințe noi și te roagă să ai grijă de ele. Crește plantele lunii până le culegi. Înveți cum cresc plantele și exersezi lecțiile clasei tale.
-- `sporturi`: Iepu are nevoie de un arbitru corect la meci. Afli regulile sporturilor și decizi corect ce se întâmplă în meci. Înveți regulile sporturilor și ce înseamnă un joc cinstit.
-- `meserii`: Doctorul, pompierul și pilotul au nevoie de un ajutor isteț. Alege o meserie și fă o tură de lucru până la capăt. Afli ce fac oamenii la muncă și exersezi lecțiile în situații adevărate.
-- `animale`: Un ou așteaptă căldura ta ca să clocească. Clocește un animăluț și ai grijă de el să crească. Înveți să ai grijă de cineva în fiecare zi. Hrana o câștigi la lecții.
-- `magazin`: Clienții intră în magazinul tău și au nevoie de rest. Servește clienții și dă-le restul corect. Înveți banii: lei și bani, adunarea și scăderea.
-- `piese`: Inginerii orașului au nevoie de cineva care citește bine un plan. Construiește pas cu pas după plan sau inventează o construcție a ta. Citești un plan, numeri piese și înveți cum se țin lucrurile unele pe altele.
-- `atelier`: Planșele albe așteaptă culorile tale. Pictează o planșă și păstreaz-o în „Picturile mele”. Înveți culorile, răbdarea și mâna sigură. Cu „Pictez cu întrebări” exersezi și lecțiile.
-- `muzeu`: Kooli te așteaptă la intrarea în muzeu, iar dinozaurii au povești de spus. Vizitează sălile, ascultă povestea exponatelor și răspunde la întrebări. Afli lucruri adevărate despre dinozauri, animale, plante, roci și spațiu.
-- `scriem`: Literele mari vor să fie scrise frumos. Urmărește litera cu degetul, apoi apasă „Verifică”. Înveți să scrii literele și cifrele de mână.
-- `rapide`: Kooli a pregătit întrebări din lecțiile tale. Răspunde la cât mai multe întrebări bune. Repeți lecțiile clasei tale.
-- `kooli-intrebari`: Kooli vrea să se întreacă prietenește cu tine. Răspunde mai bine decât Kooli și treci la nivelul următor. Repeți lecțiile și înveți să câștigi și să pierzi frumos.
-- `duel`: Un prieten sau un părinte te provoacă la un duel prietenos. Răspunde corect și repede la mai multe întrebări decât celălalt. Repeți lecțiile din domeniul ales și înveți să joci cinstit.
-- `mici-gandesc`: Kooli are ghicitori pentru tine. Atinge poza bună.
-- `mici-numaram`: Kooli vrea să numere cu tine. Numără și atinge cifra.
-- `mici-animale`: Animalele vor să te salute. Atinge un animal și ascultă-l.
-- `mici-povesti`: Kooli îți citește o carte. Ascultă povestea.
-- `mici-colorez`: Planșa e albă și așteaptă culori. Colorează planșa.
-- `mici-joaca`: Kooli are șapte jocuri pentru tine. Alege un joc.
-- `mici-atelier`: Iepurașul visează o căsuță. Construiește cu piese mari.
-- `mici-experimente`: Labo are un experiment pentru tine. Ghicește ce se va întâmpla.
-- `mici-joaca-puzzle`: Poza s-a rupt în bucăți. Pune bucățile la loc.
-- `mici-joaca-umbra`: O umbră s-a pierdut. Găsește a cui e umbra.
-- `mici-joaca-perechi`: Pozele s-au ascuns sub cartonașe. Găsește perechile.
-- `mici-joaca-orchestra`: Orchestra are nevoie de tine. Cântă cu instrumentele.
-- `mici-joaca-miscare`: Animalele te invită la dans. Mișcă-te ca animalul.
-- `mici-joaca-statui`: Muzica pornește și se oprește. Când tace muzica, îngheți.
-- `mici-joaca-misiuni`: Kooli caută ceva prin casă. Adu ce cere Kooli.
+- `academia-cuvintelor`: Bipo a ascuns niște cuvinte și te roagă să le găsești. Răspunde bine la întrebări și descoperi cuvântul ascuns, literă cu literă. Atingi răspunsul pe care îl crezi bun. Exersezi limba română: litere, silabe și cuvinte.
+  - pas: Sus vezi ghicitoarea și liniuțele cuvântului.
+  - pas: Un răspuns bun îți arată o literă nouă.
+  - pas: Cine descoperă primul cuvintele câștigă.
+- `atelierul-logicii`: Un roboțel are nevoie de piese ca să pornească. Rezolvă probleme de logică și construiește robotul întreg. Te uiți la șir sau la balanță și atingi răspunsul bun. Înveți să vezi modele, să găsești intrusul și să gândești pas cu pas.
+  - pas: Privește atent: ce se repetă? Ce nu se potrivește?
+  - pas: Fiecare răspuns bun adaugă o piesă la robot.
+  - pas: Ai greșit? Citește explicația, apoi mergi mai departe.
+- `edu-olympics`: Iepu te-a înscris la Olimpiada isteților. Câștigă medalii la sprint, la săritură și la aruncarea suliței. Răspunzi corect și repede: așa alergi, sari și arunci. Exersezi ce ai învățat la școală și înveți să rămâi calm când e grabă.
+  - pas: La sprint, fiecare răspuns bun e un pas spre linia de sosire.
+  - pas: La săritură, stacheta urcă. Răspunde bine ca s-o treci.
+  - pas: La fiecare probă primești o medalie.
+- `elasticul`: Copiii din curte te-au chemat la elastic. Sari elasticul de la glezne până la gât. Răspunzi bine de două ori la rând și elasticul urcă. Exersezi răspunsurile sigure, fără grabă, la materiile alese.
+  - pas: Două răspunsuri bune la rând: treci mai sus.
+  - pas: Te-ai încurcat? O iei de la capăt la aceeași înălțime.
+- `escape-classroom`: Ușa clasei s-a încuiat cu trei lacăte. Aflați codurile și deschideți toate lacătele. Discutați împreună și atingeți răspunsul ales. Înveți să lucrezi în echipă și să explici de ce crezi că un răspuns e bun.
+  - pas: Fiecare răspuns bun dezvăluie o cifră din cod.
+  - pas: Trei lacăte deschise și ați evadat!
+- `fazan`: Cocoșul Fazan vrea să vadă cine e cel mai atent. Nu aduna literele F, A, Z, A, N. Pe rând, fiecare atinge răspunsul la întrebarea lui. Exersezi cuvintele și materiile alese și înveți să aștepți rândul tău.
+  - pas: Ai câteva secunde pentru fiecare întrebare.
+  - pas: Răspuns greșit: primești o literă din FAZAN.
+- `matematica-aventurilor`: Cifo a desenat o hartă spre o comoară ascunsă. Ajungi primul la comoara. Fiecare calcul bun te duce un pas pe hartă. Exersezi socotitul: adunări, scăderi, înmulțiri, pe clasa ta.
+  - pas: Pe portal, un răspuns bun te mută doi pași.
+  - pas: Pe capcană, o greșeală te trage un pas înapoi.
+- `nu-te-supara-frate`: Pionii tăi vor să ajungă acasă înainte de seară. Adu-ți primul ambii pioni acasă. Răspunzi bine, dai cu zarul, apoi atingi pionul pe care îl muți. Numeri pe tablă, exersezi materiile alese și înveți să pierzi frumos.
+  - pas: Doar după un răspuns bun dai cu zarul.
+  - pas: Muți atâtea locuri câte arată zarul.
+  - pas: Ai dat 6? Mai răspunzi o dată!
+- `pictorii-isteti`: Penso are o planșă albă și te roagă s-o picteze împreună cu tine. Termină primul tot desenul. Atingi răspunsul bun și pensula pictează singură o bucată. Exersezi materiile alese și vezi cum fiecare răspuns bun face ceva frumos.
+  - pas: Un răspuns bun pictează o bucată din desen.
+  - pas: Toate bucățile pictate: tabloul e gata!
+- `quiz-arena`: În arenă, publicul așteaptă cel mai isteț concurent. Strânge cele mai multe puncte în toate rundele. Citești întrebarea și atingi o singură dată răspunsul. Exersezi materiile alese și înveți să te gândești înainte să apeși.
+  - pas: Primul răspuns bun ia cele mai multe puncte.
+  - pas: Ai o singură încercare pe rundă: gândește-te întâi.
+- `ratele-si-vanatorii`: Rățușca ta vrea să sară peste mingi, ca la joaca din curte. Ajută rața să sară peste 10 mingi. Când zboară mingea, atingi repede răspunsul bun și rața sare. Exersezi răspunsurile rapide la materiile alese.
+  - pas: Mingea zboară cât timp te gândești.
+  - pas: Rața are 3 vieți. Ai grijă de ele!
+- `sarpele`: Șarpele tău e flămând și mănâncă doar fructul cu răspunsul bun. Strânge 10 puncte, adică 10 fructe cu răspunsul corect. Conduci șarpele cu săgețile de lângă tablă. Citești întrebarea, alegi răspunsul și îți plănuiești drumul.
+  - pas: Sus e întrebarea. Fiecare fruct e un răspuns: A, B, C sau D.
+  - pas: Apasă săgețile ca să schimbi direcția.
+  - pas: Fructul bun te face mai lung. Cel greșit, mai scurt.
+- `sotron`: Pe asfalt e desenat un șotron care duce până la Cer. Sari din căsuță în căsuță până la CER. Fiecare răspuns bun aruncă piatra în căsuța următoare. Exersezi materiile alese și numărul căsuțelor, pas cu pas.
+  - pas: Răspuns bun: piatra cade în căsuța următoare.
+  - pas: Primul care ajunge la CER câștigă.
+- `spanzuratoarea`: Un om de zăpadă vrea să afle cuvântul tainic. Ghicește cuvântul literă cu literă. Atingi pe rând câte o literă de pe tastatura de pe ecran. Exersezi scrierea corectă a cuvintelor din lecții.
+  - pas: Indiciul de sus îți spune ce cuvânt cauți.
+  - pas: O literă greșită îi adaugă o bucată omului de zăpadă.
+- `statuile`: Muzica pornește, iar statuile prind viață. Îngheață în poza răspunsului bun când se oprește muzica. Dansezi cât e verde. La roșu, stai nemișcat în poza aleasă. Te miști, asculți atent și exersezi materiile alese.
+  - pas: Verde și muzică: dansează!
+  - pas: Roșu: STATUI! Alege poza răspunsului bun.
+- `tara-tara`: Două echipe se cheamă la întrecere, ca în curtea școlii. Răspunde corect înaintea celuilalt și câștigă runda pentru echipa ta. Atingi repede răspunsul bun pe jumătatea ta de ecran. Exersezi toate materiile clasei tale, cu viteză și atenție.
+  - pas: Fiecare are jumătatea lui de ecran.
+  - pas: Cine răspunde primul corect ia punctul.
+- `tari-orase`: Globi a ales o literă și pornește cronometrul. Completează toate categoriile cu litera aleasă și strigă STOP! Pentru fiecare categorie atingi cuvântul care începe cu litera. Înveți nume de țări, orașe, ape, munți, animale și plante.
+  - pas: Sus vezi litera rundei.
+  - pas: Atenție la capcane: unele cuvinte au altă literă!
+- `vapoare`: Pe marea celuilalt se ascund patru vapoare. Scufundă primul toate vapoarele celuilalt. Atingi o căsuță de pe marea lui, apoi răspunzi la întrebare. Înveți coordonatele (literă și cifră, ca C4) și exersezi materiile alese.
+  - pas: Alege o căsuță, de exemplu C4.
+  - pas: Răspuns bun: tragi! e lovit, e apă.
+- `x-si-0`: Ca pe ultima pagină a caietului, dar cu întrebări. Fă primul o linie de 3 semne. Atingi o căsuță liberă, apoi răspunzi corect ca s-o câștigi. Gândești strategic și exersezi materiile alese.
+  - pas: Alege o căsuță liberă.
+  - pas: Răspuns bun: semnul tău rămâne acolo.
+  - pas: Trei semne pe o linie și ai câștigat.
+- `oras`: Oamenii din oraș au nevoie de ajutor: brutarul, poștașul, doctorul și mulți alții. Lucrezi în meserii, faci misiuni și aduni stele pentru oraș. Ții joystick-ul în sus ca să mergi și îl tragi în lateral ca să cotești. Oprești în cercul galben din fața unei clădiri. Te orientezi pe hartă, înveți regulile de circulație și răspunzi la întrebări pe măsura clasei tale.
+  - pas: Aici scrie mereu ce ai de făcut acum și de ce.
+  - pas: Cu joystick-ul conduci mașina (pe calculator, cu săgețile).
+  - pas: Săgeata portocalie de deasupra mașinii îți arată drumul. Harta mică arată unde ești.
+  - pas: Aici alegi o misiune: un colet, un pasager, o cursă…
+- `lume`: Ai o insulă doar a ta, care așteaptă să fie construită. Construiește-ți insula cub cu cub și rezolvă provocările de construcție. La „Construiește” rotești macheta cu degetul și atingi ca să pui sau să sapi. La „Explorează” mergi cu joystick-ul. Înveți forme, simetrie și să plănuiești o construcție. Cuburile noi le câștigi răspunzând la întrebări.
+  - pas: Alege un cub de jos și atinge locul unde îl pui.
+  - pas: Cuburi noi aduci din mină, cu răspunsuri bune.
+  - pas: Provocările îți dau idei de construit.
+- `mina`: Adânc în mină sunt cuburi rare pentru insula ta. Sapă cuburi noi răspunzând bine la întrebări. Citești întrebarea și atingi răspunsul bun. Fiecare răspuns bun sapă un cub. Exersezi lecțiile clasei tale.
+- `traseu`: Sub platforme e lavă, iar drapelul de la capăt te așteaptă. Ajungi la capătul traseului fără să cazi în lavă. Mergi cu joystick-ul și sari cu. Tragi cu degetul ca să rotești camera. Îți antrenezi atenția și răbdarea. La fiecare răspunzi la o întrebare.
+  - pas: Joystick-ul te duce înainte și în lateral (pe calculator, săgețile).
+  - pas: Cu butonul sari (pe calculator, cu Space).
+  - pas: La drapel răspunzi la o întrebare. Dacă aluneci, revii la ultimul drapel.
+- `traseu-meu`: Prietenii tăi caută un traseu nou și greu. Construiește un traseu și joacă-l cu prietenii. Alegi o piesă și atingi locul unde o pui. Apoi îl încerci tu primul. Înveți să proiectezi ceva și să-l verifici până merge.
+- `sah`: Poni, căluțul de șah, deschide școala, iar Kooli vine la ore cu tine. Înveți piesele pas cu pas și iei centurile, de la albă la neagră. Atingi o piesă, apoi atingi căsuța unde o muți. Înveți să gândești înainte să muți și să vezi ce face celălalt.
+  - pas: Începi cu prima lecție a treptei tale.
+  - pas: Atingi piesa, apoi locul unde merge.
+  - pas: Lecțiile terminate îți aduc centura următoare.
+- `culori`: Parcul e plin de noroi și de monștri din baloane care vor doar să se joace. Curăță parcul cu stropitoarea și spală toate petele. Mergi cu joystick-ul, ochești cu ținta din mijloc și atingi butonul de stropit. La Laboratorul lui Labo răspunzi la întrebări și câștigi stropitori noi. În parc îți antrenezi reflexele.
+  - pas: La laborator răspunzi la întrebări și câștigi bănuți.
+  - pas: În parc, ținta stropită se spală și pleacă fericită.
+- `cartile`: Kooli, Bipo și Sclipi te așteaptă la masa cu cărți. Joci Război, Macao, Șeptică sau Patru culori și încerci să câștigi partida. Atingi cartea pe care o pui jos. Kooli îți explică regulile pas cu pas. Compari, aduni și numeri punctele. Înveți reguli și răbdarea de a aștepta rândul.
+  - pas: Alege un joc. Prima dată îți arată regulile.
+  - pas: La fiecare rundă spui cine câștigă sau câte cărți iei.
+- `scoala-jocuri`: Kooli știe jocurile pe care le joacă bunicii și vrea să te învețe și pe tine. Înveți domino, apoi joci cu Kooli și cu familia și iei insigna jocului. Atingi piesa de domino care se potrivește la capătul șirului. Numeri buline, potrivești și gândești ce piesă păstrezi.
+  - pas: Începi cu „Cum se joacă?”: lecțiile pas cu pas.
+  - pas: Apoi joci cu Kooli, pe trei niveluri.
+- `gradina`: Frunzi are semințe noi și te roagă să ai grijă de ele. Crește plantele lunii până le culegi. Alegi un strat și uzi cu răspunsuri bune. Apoi culegi ce a crescut. Înveți cum cresc plantele și exersezi lecțiile clasei tale.
+  - pas: Pune o sămânță într-un strat gol.
+  - pas: Fiecare răspuns bun udă planta.
+  - pas: Când e gata, o culegi.
+- `sporturi`: Iepu are nevoie de un arbitru corect la meci. Afli regulile sporturilor și decizi corect ce se întâmplă în meci. Citești cartonașele cu reguli, apoi atingi decizia ta pentru fiecare fază. Înveți regulile sporturilor și ce înseamnă un joc cinstit.
+- `meserii`: Doctorul, pompierul și pilotul au nevoie de un ajutor isteț. Alege o meserie și fă o tură de lucru până la capăt. Atingi meseria, apoi rezolvi sarcinile una câte una. Afli ce fac oamenii la muncă și exersezi lecțiile în situații adevărate.
+- `animale`: Un ou așteaptă căldura ta ca să clocească. Clocește un animăluț și ai grijă de el să crească. Alegi un ou, apoi îl hrănești și te joci cu animăluțul. Înveți să ai grijă de cineva în fiecare zi. Hrana o câștigi la lecții.
+- `magazin`: Clienții intră în magazinul tău și au nevoie de rest. Servește clienții și dă-le restul corect. Atingi bancnotele și monedele ca să dai restul, apoi confirmi. Înveți banii: lei și bani, adunarea și scăderea.
+- `piese`: Inginerii orașului au nevoie de cineva care citește bine un plan. Construiește pas cu pas după plan sau inventează o construcție a ta. Tragi piesa din tavă pe masă. O atingi ca s-o rotești. Citești un plan, numeri piese și înveți cum se țin lucrurile unele pe altele.
+- `atelier`: Planșele albe așteaptă culorile tale. Pictează o planșă și păstreaz-o în „Picturile mele”. Alegi o culoare, apoi pictezi cu degetul. Pensula cuminte nu iese din contur. Înveți culorile, răbdarea și mâna sigură. Cu „Pictez cu întrebări” exersezi și lecțiile.
+- `muzeu`: Kooli te așteaptă la intrarea în muzeu, iar dinozaurii au povești de spus. Vizitează sălile, ascultă povestea exponatelor și răspunde la întrebări. Atingi o sală, apoi un exponat ca să-i afli povestea. Afli lucruri adevărate despre dinozauri, animale, plante, roci și spațiu.
+- `scriem`: Literele mari vor să fie scrise frumos. Urmărește litera cu degetul, apoi apasă „Verifică”. Tragi cu degetul pe linia literei, de la punctul de start. Înveți să scrii literele și cifrele de mână.
+- `rapide`: Kooli a pregătit întrebări din lecțiile tale. Răspunde la cât mai multe întrebări bune. Citești întrebarea și atingi răspunsul. o citește cu voce tare. Repeți lecțiile clasei tale.
+- `kooli-intrebari`: Kooli vrea să se întreacă prietenește cu tine. Răspunde mai bine decât Kooli și treci la nivelul următor. Atingi răspunsul bun cât mai repede. Repeți lecțiile și înveți să câștigi și să pierzi frumos.
+- `duel`: Un prieten sau un părinte te provoacă la un duel prietenos. Răspunde corect și repede la mai multe întrebări decât celălalt. Fiecare pe telefonul lui atinge răspunsul bun. Repeți lecțiile din domeniul ales și înveți să joci cinstit.
+- `mici-gandesc`: Kooli are ghicitori pentru tine. Atinge poza bună. Asculți și atingi.
+- `mici-numaram`: Kooli vrea să numere cu tine. Numără și atinge cifra. Atingi fiecare lucru, apoi cifra.
+- `mici-animale`: Animalele vor să te salute. Atinge un animal și ascultă-l. Atingi poza.
+- `mici-povesti`: Kooli îți citește o carte. Ascultă povestea. Atingi cartea. Paginile se dau singure.
+- `mici-colorez`: Planșa e albă și așteaptă culori. Colorează planșa. Atingi o culoare, apoi desenul.
+- `mici-joaca`: Kooli are șapte jocuri pentru tine. Alege un joc. Atingi o poză mare.
+- `mici-atelier`: Iepurașul visează o căsuță. Construiește cu piese mari. Tragi piesa cu degetul.
+- `mici-experimente`: Labo are un experiment pentru tine. Ghicește ce se va întâmpla. Tragi lucrurile în pahar.
+- `mici-joaca-puzzle`: Poza s-a rupt în bucăți. Pune bucățile la loc. Tragi bucata la locul ei.
+- `mici-joaca-umbra`: O umbră s-a pierdut. Găsește a cui e umbra. Atingi poza.
+- `mici-joaca-perechi`: Pozele s-au ascuns sub cartonașe. Găsește perechile. Atingi două cartonașe.
+- `mici-joaca-orchestra`: Orchestra are nevoie de tine. Cântă cu instrumentele. Atingi un instrument.
+- `mici-joaca-miscare`: Animalele te invită la dans. Mișcă-te ca animalul. Te ridici și te miști.
+- `mici-joaca-statui`: Muzica pornește și se oprește. Când tace muzica, îngheți. Dansezi, apoi stai nemișcat.
+- `mici-joaca-misiuni`: Kooli caută ceva prin casă. Adu ce cere Kooli. Cauți prin casă, apoi atingi ✓.## 🎙️ Propozițiile de înregistrat (vocea lui Kooli)
+
+Una pe rând, exact cum le caută aplicația (cheia fișierului vine din text). 300 propoziții, 55 prezentări.
+Kooli citește singur cardul (povestea, ce ai de făcut, cum joci, ce înveți; la cei mici: povestea, ce ai de făcut, cum) și apoi
+fiecare pas arătat pe ecran (Flavian, 31.12.2026: copiii care nu știu să citească trebuie să afle totul de la Kooli). O propoziție
+încă neînregistrată e sărită; 🔊 repetă; după ce Kooli termină, butonul mare pulsează.
+
+- `academia-cuvintelor`: Bipo a ascuns niște cuvinte și te roagă să le găsești. Răspunde bine la întrebări și descoperi cuvântul ascuns, literă cu literă. Atingi răspunsul pe care îl crezi bun. Exersezi limba română: litere, silabe și cuvinte.
+  - pas: Sus vezi ghicitoarea și liniuțele cuvântului.
+  - pas: Un răspuns bun îți arată o literă nouă.
+  - pas: Cine descoperă primul cuvintele câștigă.
+- `atelierul-logicii`: Un roboțel are nevoie de piese ca să pornească. Rezolvă probleme de logică și construiește robotul întreg. Te uiți la șir sau la balanță și atingi răspunsul bun. Înveți să vezi modele, să găsești intrusul și să gândești pas cu pas.
+  - pas: Privește atent: ce se repetă? Ce nu se potrivește?
+  - pas: Fiecare răspuns bun adaugă o piesă la robot.
+  - pas: Ai greșit? Citește explicația, apoi mergi mai departe.
+- `edu-olympics`: Iepu te-a înscris la Olimpiada isteților. Câștigă medalii la sprint, la săritură și la aruncarea suliței. Răspunzi corect și repede: așa alergi, sari și arunci. Exersezi ce ai învățat la școală și înveți să rămâi calm când e grabă.
+  - pas: La sprint, fiecare răspuns bun e un pas spre linia de sosire.
+  - pas: La săritură, stacheta urcă. Răspunde bine ca s-o treci.
+  - pas: La fiecare probă primești o medalie.
+- `elasticul`: Copiii din curte te-au chemat la elastic. Sari elasticul de la glezne până la gât. Răspunzi bine de două ori la rând și elasticul urcă. Exersezi răspunsurile sigure, fără grabă, la materiile alese.
+  - pas: Două răspunsuri bune la rând: treci mai sus.
+  - pas: Te-ai încurcat? O iei de la capăt la aceeași înălțime.
+- `escape-classroom`: Ușa clasei s-a încuiat cu trei lacăte. Aflați codurile și deschideți toate lacătele. Discutați împreună și atingeți răspunsul ales. Înveți să lucrezi în echipă și să explici de ce crezi că un răspuns e bun.
+  - pas: Fiecare răspuns bun dezvăluie o cifră din cod.
+  - pas: Trei lacăte deschise și ați evadat!
+- `fazan`: Cocoșul Fazan vrea să vadă cine e cel mai atent. Nu aduna literele F, A, Z, A, N. Pe rând, fiecare atinge răspunsul la întrebarea lui. Exersezi cuvintele și materiile alese și înveți să aștepți rândul tău.
+  - pas: Ai câteva secunde pentru fiecare întrebare.
+  - pas: Răspuns greșit: primești o literă din FAZAN.
+- `matematica-aventurilor`: Cifo a desenat o hartă spre o comoară ascunsă. Ajungi primul la comoara. Fiecare calcul bun te duce un pas pe hartă. Exersezi socotitul: adunări, scăderi, înmulțiri, pe clasa ta.
+  - pas: Pe portal, un răspuns bun te mută doi pași.
+  - pas: Pe capcană, o greșeală te trage un pas înapoi.
+- `nu-te-supara-frate`: Pionii tăi vor să ajungă acasă înainte de seară. Adu-ți primul ambii pioni acasă. Răspunzi bine, dai cu zarul, apoi atingi pionul pe care îl muți. Numeri pe tablă, exersezi materiile alese și înveți să pierzi frumos.
+  - pas: Doar după un răspuns bun dai cu zarul.
+  - pas: Muți atâtea locuri câte arată zarul.
+  - pas: Ai dat 6? Mai răspunzi o dată!
+- `pictorii-isteti`: Penso are o planșă albă și te roagă s-o picteze împreună cu tine. Termină primul tot desenul. Atingi răspunsul bun și pensula pictează singură o bucată. Exersezi materiile alese și vezi cum fiecare răspuns bun face ceva frumos.
+  - pas: Un răspuns bun pictează o bucată din desen.
+  - pas: Toate bucățile pictate: tabloul e gata!
+- `quiz-arena`: În arenă, publicul așteaptă cel mai isteț concurent. Strânge cele mai multe puncte în toate rundele. Citești întrebarea și atingi o singură dată răspunsul. Exersezi materiile alese și înveți să te gândești înainte să apeși.
+  - pas: Primul răspuns bun ia cele mai multe puncte.
+  - pas: Ai o singură încercare pe rundă: gândește-te întâi.
+- `ratele-si-vanatorii`: Rățușca ta vrea să sară peste mingi, ca la joaca din curte. Ajută rața să sară peste 10 mingi. Când zboară mingea, atingi repede răspunsul bun și rața sare. Exersezi răspunsurile rapide la materiile alese.
+  - pas: Mingea zboară cât timp te gândești.
+  - pas: Rața are 3 vieți. Ai grijă de ele!
+- `sarpele`: Șarpele tău e flămând și mănâncă doar fructul cu răspunsul bun. Strânge 10 puncte, adică 10 fructe cu răspunsul corect. Conduci șarpele cu săgețile de lângă tablă. Citești întrebarea, alegi răspunsul și îți plănuiești drumul.
+  - pas: Sus e întrebarea. Fiecare fruct e un răspuns: A, B, C sau D.
+  - pas: Apasă săgețile ca să schimbi direcția.
+  - pas: Fructul bun te face mai lung. Cel greșit, mai scurt.
+- `sotron`: Pe asfalt e desenat un șotron care duce până la Cer. Sari din căsuță în căsuță până la CER. Fiecare răspuns bun aruncă piatra în căsuța următoare. Exersezi materiile alese și numărul căsuțelor, pas cu pas.
+  - pas: Răspuns bun: piatra cade în căsuța următoare.
+  - pas: Primul care ajunge la CER câștigă.
+- `spanzuratoarea`: Un om de zăpadă vrea să afle cuvântul tainic. Ghicește cuvântul literă cu literă. Atingi pe rând câte o literă de pe tastatura de pe ecran. Exersezi scrierea corectă a cuvintelor din lecții.
+  - pas: Indiciul de sus îți spune ce cuvânt cauți.
+  - pas: O literă greșită îi adaugă o bucată omului de zăpadă.
+- `statuile`: Muzica pornește, iar statuile prind viață. Îngheață în poza răspunsului bun când se oprește muzica. Dansezi cât e verde. La roșu, stai nemișcat în poza aleasă. Te miști, asculți atent și exersezi materiile alese.
+  - pas: Verde și muzică: dansează!
+  - pas: Roșu: STATUI! Alege poza răspunsului bun.
+- `tara-tara`: Două echipe se cheamă la întrecere, ca în curtea școlii. Răspunde corect înaintea celuilalt și câștigă runda pentru echipa ta. Atingi repede răspunsul bun pe jumătatea ta de ecran. Exersezi toate materiile clasei tale, cu viteză și atenție.
+  - pas: Fiecare are jumătatea lui de ecran.
+  - pas: Cine răspunde primul corect ia punctul.
+- `tari-orase`: Globi a ales o literă și pornește cronometrul. Completează toate categoriile cu litera aleasă și strigă STOP! Pentru fiecare categorie atingi cuvântul care începe cu litera. Înveți nume de țări, orașe, ape, munți, animale și plante.
+  - pas: Sus vezi litera rundei.
+  - pas: Atenție la capcane: unele cuvinte au altă literă!
+- `vapoare`: Pe marea celuilalt se ascund patru vapoare. Scufundă primul toate vapoarele celuilalt. Atingi o căsuță de pe marea lui, apoi răspunzi la întrebare. Înveți coordonatele (literă și cifră, ca C4) și exersezi materiile alese.
+  - pas: Alege o căsuță, de exemplu C4.
+  - pas: Răspuns bun: tragi! Focul înseamnă lovit, picătura înseamnă apă.
+- `x-si-0`: Ca pe ultima pagină a caietului, dar cu întrebări. Fă primul o linie de 3 semne. Atingi o căsuță liberă, apoi răspunzi corect ca s-o câștigi. Gândești strategic și exersezi materiile alese.
+  - pas: Alege o căsuță liberă.
+  - pas: Răspuns bun: semnul tău rămâne acolo.
+  - pas: Trei semne pe o linie și ai câștigat.
+- `oras`: Oamenii din oraș au nevoie de ajutor: brutarul, poștașul, doctorul și mulți alții. Lucrezi în meserii, faci misiuni și aduni stele pentru oraș. Ții joystick-ul în sus ca să mergi și îl tragi în lateral ca să cotești. Oprești în cercul galben din fața unei clădiri. Te orientezi pe hartă, înveți regulile de circulație și răspunzi la întrebări pe măsura clasei tale.
+  - pas: Aici scrie mereu ce ai de făcut acum și de ce.
+  - pas: Cu joystick-ul conduci mașina (pe calculator, cu săgețile).
+  - pas: Săgeata portocalie de deasupra mașinii îți arată drumul. Harta mică arată unde ești.
+  - pas: Aici alegi o misiune: un colet, un pasager, o cursă…
+- `lume`: Ai o insulă doar a ta, care așteaptă să fie construită. Construiește-ți insula cub cu cub și rezolvă provocările de construcție. La „Construiește” rotești macheta cu degetul și atingi ca să pui sau să sapi. La „Explorează” mergi cu joystick-ul. Înveți forme, simetrie și să plănuiești o construcție. Cuburile noi le câștigi răspunzând la întrebări.
+  - pas: Alege un cub de jos și atinge locul unde îl pui.
+  - pas: Cuburi noi aduci din mină, cu răspunsuri bune.
+  - pas: Provocările îți dau idei de construit.
+- `mina`: Adânc în mină sunt cuburi rare pentru insula ta. Sapă cuburi noi răspunzând bine la întrebări. Citești întrebarea și atingi răspunsul bun. Fiecare răspuns bun sapă un cub. Exersezi lecțiile clasei tale.
+- `traseu`: Sub platforme e lavă, iar drapelul de la capăt te așteaptă. Ajungi la capătul traseului fără să cazi în lavă. Mergi cu joystick-ul și sari cu butonul. Tragi cu degetul ca să rotești camera. Îți antrenezi atenția și răbdarea. La fiecare steguleț răspunzi la o întrebare.
+  - pas: Joystick-ul te duce înainte și în lateral (pe calculator, săgețile).
+  - pas: Cu butonul sari (pe calculator, cu Space).
+  - pas: La drapel răspunzi la o întrebare. Dacă aluneci, revii la ultimul drapel.
+- `traseu-meu`: Prietenii tăi caută un traseu nou și greu. Construiește un traseu și joacă-l cu prietenii. Alegi o piesă și atingi locul unde o pui. Apoi îl încerci tu primul. Înveți să proiectezi ceva și să-l verifici până merge.
+- `sah`: Poni, căluțul de șah, deschide școala, iar Kooli vine la ore cu tine. Înveți piesele pas cu pas și iei centurile, de la albă la neagră. Atingi o piesă, apoi atingi căsuța unde o muți. Înveți să gândești înainte să muți și să vezi ce face celălalt.
+  - pas: Începi cu prima lecție a treptei tale.
+  - pas: Atingi piesa, apoi locul unde merge.
+  - pas: Lecțiile terminate îți aduc centura următoare.
+- `culori`: Parcul e plin de noroi și de monștri din baloane care vor doar să se joace. Curăță parcul cu stropitoarea și spală toate petele. Mergi cu joystick-ul, ochești cu ținta din mijloc și atingi butonul de stropit. La Laboratorul lui Labo răspunzi la întrebări și câștigi stropitori noi. În parc îți antrenezi reflexele.
+  - pas: La laborator răspunzi la întrebări și câștigi bănuți.
+  - pas: În parc, ținta stropită se spală și pleacă fericită.
+- `cartile`: Kooli, Bipo și Sclipi te așteaptă la masa cu cărți. Joci Război, Macao, Șeptică sau Patru culori și încerci să câștigi partida. Atingi cartea pe care o pui jos. Kooli îți explică regulile pas cu pas. Compari, aduni și numeri punctele. Înveți reguli și răbdarea de a aștepta rândul.
+  - pas: Alege un joc. Prima dată îți arată regulile.
+  - pas: La fiecare rundă spui cine câștigă sau câte cărți iei.
+- `scoala-jocuri`: Kooli știe jocurile pe care le joacă bunicii și vrea să te învețe și pe tine. Înveți domino, apoi joci cu Kooli și cu familia și iei insigna jocului. Atingi piesa de domino care se potrivește la capătul șirului. Numeri buline, potrivești și gândești ce piesă păstrezi.
+  - pas: Începi cu „Cum se joacă?”: lecțiile pas cu pas.
+  - pas: Apoi joci cu Kooli, pe trei niveluri.
+- `gradina`: Frunzi are semințe noi și te roagă să ai grijă de ele. Crește plantele lunii până le culegi. Alegi un strat și uzi cu răspunsuri bune. Apoi culegi ce a crescut. Înveți cum cresc plantele și exersezi lecțiile clasei tale.
+  - pas: Pune o sămânță într-un strat gol.
+  - pas: Fiecare răspuns bun udă planta.
+  - pas: Când e gata, o culegi.
+- `sporturi`: Iepu are nevoie de un arbitru corect la meci. Afli regulile sporturilor și decizi corect ce se întâmplă în meci. Citești cartonașele cu reguli, apoi atingi decizia ta pentru fiecare fază. Înveți regulile sporturilor și ce înseamnă un joc cinstit.
+- `meserii`: Doctorul, pompierul și pilotul au nevoie de un ajutor isteț. Alege o meserie și fă o tură de lucru până la capăt. Atingi meseria, apoi rezolvi sarcinile una câte una. Afli ce fac oamenii la muncă și exersezi lecțiile în situații adevărate.
+- `animale`: Un ou așteaptă căldura ta ca să clocească. Clocește un animăluț și ai grijă de el să crească. Alegi un ou, apoi îl hrănești și te joci cu animăluțul. Înveți să ai grijă de cineva în fiecare zi. Hrana o câștigi la lecții.
+- `magazin`: Clienții intră în magazinul tău și au nevoie de rest. Servește clienții și dă-le restul corect. Atingi bancnotele și monedele ca să dai restul, apoi confirmi. Înveți banii: lei și bani, adunarea și scăderea.
+- `piese`: Inginerii orașului au nevoie de cineva care citește bine un plan. Construiește pas cu pas după plan sau inventează o construcție a ta. Tragi piesa din tavă pe masă. O atingi ca s-o rotești. Citești un plan, numeri piese și înveți cum se țin lucrurile unele pe altele.
+- `atelier`: Planșele albe așteaptă culorile tale. Pictează o planșă și păstreaz-o în „Picturile mele”. Alegi o culoare, apoi pictezi cu degetul. Pensula cuminte nu iese din contur. Înveți culorile, răbdarea și mâna sigură. Cu „Pictez cu întrebări” exersezi și lecțiile.
+- `muzeu`: Kooli te așteaptă la intrarea în muzeu, iar dinozaurii au povești de spus. Vizitează sălile, ascultă povestea exponatelor și răspunde la întrebări. Atingi o sală, apoi un exponat ca să-i afli povestea. Afli lucruri adevărate despre dinozauri, animale, plante, roci și spațiu.
+- `scriem`: Literele mari vor să fie scrise frumos. Urmărește litera cu degetul, apoi apasă „Verifică”. Tragi cu degetul pe linia literei, de la punctul de start. Înveți să scrii literele și cifrele de mână.
+- `rapide`: Kooli a pregătit întrebări din lecțiile tale. Răspunde la cât mai multe întrebări bune. Citești întrebarea și atingi răspunsul. Difuzorul o citește cu voce tare. Repeți lecțiile clasei tale.
+- `kooli-intrebari`: Kooli vrea să se întreacă prietenește cu tine. Răspunde mai bine decât Kooli și treci la nivelul următor. Atingi răspunsul bun cât mai repede. Repeți lecțiile și înveți să câștigi și să pierzi frumos.
+- `duel`: Un prieten sau un părinte te provoacă la un duel prietenos. Răspunde corect și repede la mai multe întrebări decât celălalt. Fiecare pe telefonul lui atinge răspunsul bun. Repeți lecțiile din domeniul ales și înveți să joci cinstit.
+- `mici-gandesc`: Kooli are ghicitori pentru tine. Atinge poza bună. Asculți și atingi.
+- `mici-numaram`: Kooli vrea să numere cu tine. Numără și atinge cifra. Atingi fiecare lucru, apoi cifra.
+- `mici-animale`: Animalele vor să te salute. Atinge un animal și ascultă-l. Atingi poza.
+- `mici-povesti`: Kooli îți citește o carte. Ascultă povestea. Atingi cartea. Paginile se dau singure.
+- `mici-colorez`: Planșa e albă și așteaptă culori. Colorează planșa. Atingi o culoare, apoi desenul.
+- `mici-joaca`: Kooli are șapte jocuri pentru tine. Alege un joc. Atingi o poză mare.
+- `mici-atelier`: Iepurașul visează o căsuță. Construiește cu piese mari. Tragi piesa cu degetul.
+- `mici-experimente`: Labo are un experiment pentru tine. Ghicește ce se va întâmpla. Tragi lucrurile în pahar.
+- `mici-joaca-puzzle`: Poza s-a rupt în bucăți. Pune bucățile la loc. Tragi bucata la locul ei.
+- `mici-joaca-umbra`: O umbră s-a pierdut. Găsește a cui e umbra. Atingi poza.
+- `mici-joaca-perechi`: Pozele s-au ascuns sub cartonașe. Găsește perechile. Atingi două cartonașe.
+- `mici-joaca-orchestra`: Orchestra are nevoie de tine. Cântă cu instrumentele. Atingi un instrument.
+- `mici-joaca-miscare`: Animalele te invită la dans. Mișcă-te ca animalul. Te ridici și te miști.
+- `mici-joaca-statui`: Muzica pornește și se oprește. Când tace muzica, îngheți. Dansezi, apoi stai nemișcat.
+- `mici-joaca-misiuni`: Kooli caută ceva prin casă. Adu ce cere Kooli. Cauți prin casă, apoi atingi bifa ✓.

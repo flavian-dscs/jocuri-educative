@@ -5,6 +5,17 @@
 // Textele cu **îngroșat** se scriu îngroșat.
 
 export const NOI = {
+  147: {
+    data: '31.12.2026',
+    scoala: ['🔊 **Kooli citește „❓ Cum se joacă”** la jocurile clasei: povestea, ce au de făcut, cum se joacă, ce învață și fiecare pas, ca să înțeleagă și elevii care încă nu citesc.'],
+    afterSchool: ['🔊 **Kooli citește „❓ Cum se joacă”** la jocurile clasei, cu fiecare pas, pentru copiii care încă nu citesc.'],
+    familie: ['🔊 **Kooli vorbește la „❓ Cum se joacă”**, în toate jocurile (și la 3–6 ani): citește singur tot ce scrie pe card și fiecare pas arătat pe ecran. Când termină, butonul verde pulsează, ca cel mic să știe unde atinge; 🔊 repetă.'],
+    deTestat: [
+      'Acasă, un joc deschis prima dată (sau ❓ Cum se joacă): Kooli citește tot cardul, inclusiv „Cum joci”, apoi butonul verde pulsează.',
+      '„Arată-mi pe ecran ▶”: la fiecare pas Kooli spune ce scrie în bulă; 🔊 din bulă repetă; „Mai departe ▶” oprește vocea și trece la pasul următor.',
+      'La /mici (3–6 ani), o căsuță deschisă prima dată: Kooli spune povestea, ce are de făcut și cum.',
+    ],
+  },
   146: {
     data: '31.12.2026',
     scoala: [
