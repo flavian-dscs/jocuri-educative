@@ -436,3 +436,14 @@ test('serverul: lecțiile, partidele rejucate, bănuții doar cu Kooli, insigna,
     server.close();
   }
 });
+
+test('Damele și Moara: o partidă care ajunge la limita de mutări se încheie la egalitate, nu cu eroare', () => {
+  for (const id of ['dame', 'moara']) {
+    const R = JOCURI[id];
+    const st = R.nou(7, R.optiuni({ nivel: 'scoala', cu: 'familie' }));
+    st.mutari = R.MAX_MUTARI - 1;
+    R.muta(st, R.legale(st)[0]);
+    assert.strictEqual(st.gata, true, id);
+    assert.strictEqual(st.castigator, null, id);
+  }
+});

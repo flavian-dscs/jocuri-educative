@@ -105,6 +105,7 @@ export function muta(st, m, simulare = false) {
   st.rand = altul(i);
   if (!mutariCu(st.t, st.rand).length) return termina(st, i); // celălalt nu mai are piese sau mutări
   if (st.faraSaritura >= FARA_SARITURA) return termina(st, null);
+  if (st.mutari >= MAX_MUTARI) return termina(st, null); // partida foarte lungă: remiză, nu eroare
   return st;
 }
 

@@ -128,6 +128,7 @@ export function muta(st, m, simulare = false) {
   if (piese(st, el) < 3) return termina(st, i);
   if (!pasi(st, el).length) return termina(st, i); // celălalt nu mai poate muta
   if (st.faraScoatere >= FARA_SCOATERE) return termina(st, null);
+  if (st.mutari >= MAX_MUTARI) return termina(st, null); // partida foarte lungă: remiză, nu eroare
   return st;
 }
 
