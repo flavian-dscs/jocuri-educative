@@ -39,6 +39,8 @@ export const EXCLUSE = [
   'public/js/mici/joaca-date.mjs', 'public/js/mici/atelier-date.mjs', 'public/js/mici/azi-gradinita.mjs', 'public/js/mici/carti.js',
   // ghicitorile (textul și răspunsurile, potrivite pe română) și activitățile „Gata pentru clasa pregătitoare”
   'public/js/ghicitori/date/', 'public/js/mici/gata-cp-date.mjs',
+  // Cercetașul: fișele, întrebările și clipurile (textul din bula lui Kooli, de înregistrat cu voce)
+  'public/js/cercetas/date/', 'public/js/cercetas/clipuri.mjs',
   // manualul aplicației (articolele: faza 2) și „Ce e nou”
   'public/js/manual/',
   // traducerea însăși și unelte fără texte de ecran

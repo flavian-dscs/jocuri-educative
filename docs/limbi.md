@@ -8,7 +8,7 @@ Deocamdată fără voce în alte limbi (nu cheltuim credite pe limbi până nu d
 
 | Se traduce (interfața) | Rămâne în română (conținutul, faza 2) |
 |---|---|
-| meniurile, butoanele, titlurile paginilor, etichetele, mesajele scurte (toast, confirmări), mesajele de eroare ale serverului, `<title>`, `placeholder`, `title`, `aria-label`, `alt` | lecțiile animate, întrebările jocurilor, ghicitorile, poveștile, cărțile, benzile desenate, fișele, programul anului (sezon), ideile de activități (și cele din „Gata pentru clasa pregătitoare”), replicile și vocea lui Kooli, manualul aplicației, emailurile, răspunsurile asistentului (AI) |
+| meniurile, butoanele, titlurile paginilor, etichetele, mesajele scurte (toast, confirmări), mesajele de eroare ale serverului, `<title>`, `placeholder`, `title`, `aria-label`, `alt` | lecțiile animate, întrebările jocurilor, ghicitorile, fișele și clipurile Cercetașului, poveștile, cărțile, benzile desenate, fișele, programul anului (sezon), ideile de activități (și cele din „Gata pentru clasa pregătitoare”), replicile și vocea lui Kooli, manualul aplicației, emailurile, răspunsurile asistentului (AI) |
 | datele (lunile) și numerele formatate cu `ui.js` rămân deocamdată ca acum | numele oamenilor, ale claselor și grupelor, tot ce scriu oamenii (anunțuri, mesaje) |
 
 Regula: **textul scris de noi în cod pentru a conduce omul prin aplicație** = interfață. **Ce învață copilul și ce scrie un om** = conținut.
