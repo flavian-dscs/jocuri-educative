@@ -747,6 +747,27 @@ export default [
       'Pagina nu are asistent și nu folosește inteligență artificială. Acasă, elevii găsesc aceleași ghicitori la jocuri, cu abonamentul de familie.',
     ],
   },
+  // ---------- 🏕️ cercetaș ----------
+  {
+    id: 'clasa-cercetas',
+    titlu: 'Cum vorbim cu clasa despre siguranța în natură, la „🏕️ Cercetaș”?',
+    roluri: ['profesor', 'director'],
+    pagini: ['/clasa/:id/cercetas'],
+    cuvinte: 'cercetas cercetasi natura siguranta afara excursie drumetie tabara scolara ratacit fluier 112 salvamont vreme furtuna apa ciuperci capuse urs vipera orientare busola harta marcaje turistice noduri prim ajutor urme stele educatie pentru sanatate dezvoltare personala tabla proiector clip intrebari weekend',
+    pasi: [
+      'În meniul „Clasa mea”, la „Pe tablă”, apăsați **„🏕️ Cercetaș”**.',
+      'Sus alegeți nivelul (al clasei și cel de dinainte), apoi o temă. Apăsați **„⛶ Ecran întreg”** pentru tablă sau videoproiector.',
+      'Treceți prin fișe cu **›**: un desen mare și sfatul scurt; discutați cu elevii fiecare sfat. Urmează un clip scurt, desenat, cu Kooli (se poate opri și relua).',
+      'La întrebări, elevii spun răspunsul, iar dumneavoastră atingeți varianta aleasă de clasă: se vede răspunsul bun. La final, clasa vede insigna temei.',
+      'Pe pagina temelor este **„🌲 Cercetașul de weekend”**: ideea de ieșire în natură pe care o puteți trimite familiilor.',
+    ],
+    note: [
+      'Nu se salvează nimic despre elevi și nu se dau note.',
+      'Lucrurile periculoase (focul, cortul, apa din izvor, scoaterea căpușei) apar doar ca „treaba adultului”; nu se învață folosirea cuțitului, a brichetei sau a chibriturilor.',
+      'Potrivit înaintea unei excursii sau a unei tabere: regula „stop, stau, strig”, numărul 112, marcajele turistice, căpușele, ursul și furtuna la munte.',
+      'Acasă, elevii găsesc aceleași teme la jocuri, unde își pot câștiga insignele.',
+    ],
+  },
   // ---------- 🗺️ expediția clasei ----------
   {
     id: 'clasa-expeditie',

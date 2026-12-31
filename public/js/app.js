@@ -28,6 +28,7 @@ const { unelte } = laCerere('./views/unelte.js', 'unelte');
 const { mascotaPagina } = laCerere('./views/mascota.js', 'mascotaPagina');
 const { expeditiePagina } = laCerere('./views/expeditie.js', 'expeditiePagina');
 const { piesePagina } = laCerere('./views/piese.js', 'piesePagina');
+const { cercetasPagina } = laCerere('./views/cercetas.js', 'cercetasPagina');
 const { experimentePagina } = laCerere('./views/experimente.js', 'experimentePagina');
 const { ghicitoriPagina } = laCerere('./views/ghicitori.js', 'ghicitoriPagina');
 const { povestiPagina } = laCerere('./views/povesti.js', 'povestiPagina');
@@ -132,6 +133,7 @@ const routes = [
   ['/clasa/:id/mascota', mascotaPagina],
   ['/clasa/:id/expeditie', expeditiePagina],
   ['/clasa/:id/piese', piesePagina],
+  ['/clasa/:id/cercetas', cercetasPagina],
   ['/clasa/:id/experimente', experimentePagina],
   ['/clasa/:id/ghicitori', ghicitoriPagina],
   ['/clasa/:id/povesti', povestiPagina],
@@ -902,6 +904,7 @@ function meniuClasa(orgId, path, navLink) {
       navLink(`${b}/mascota`, '🐣', 'Mascota clasei'),
       navLink(`${b}/expeditie`, '🧭', 'Expediția clasei'),
       navLink(`${b}/piese`, '🔧', 'Piese de construit'),
+      navLink(`${b}/cercetas`, '🏕️', 'Cercetaș'),
       navLink(`${b}/experimente`, '🧪', 'Experimentele lui Labo'),
       navLink(`${b}/ghicitori`, '🤔', 'Ghicitori'),
       titlu('Lecții și teme'),
