@@ -17,6 +17,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 ## 🗳️ Decizii Flavian (01.01.2027, răspunsuri la întrebările de după v149)
 1. Sunetele lupului și ale albinei din Muzeu: **da, mai tare**.
 2. Vocile textelor noi: **cum am propus** — acum doar frazele fixe ale lui Kooli (ghicitori, Cercetaș, jocurile de masă, integrame), restul (întrebări, fișe, povești 5–6 ani) după resetarea creditelor din 30.01.
+   - ✅ 01.01.2027: toate cele 332 de fraze fixe noi sunt înregistrate (vocea lui Kooli, 3 runde + 7 una câte una, ~12.200 credite; „steluța ⭐?” refăcută fără „ce număr”). Rămân ~3.900 credite până la 30.01, pentru corecturi.
 3. **Bipo este fată.** Stilul 2D al serialului rămâne de ales.
 4. Propunerile pentru portalul grădiniței: **da la toate** („✉️ Către educatoare” mai sus, grupele mică → mijlocie → mare, „N cereri noi” deschide fila Cereri, formule fără genitiv, confirmare la „Am terminat” și „✕”, comprimarea fișierelor pe server).
 5. Pozele grupei și albumul: **pe serverul nostru din UE**, păstrate un an.
