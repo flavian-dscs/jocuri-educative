@@ -239,6 +239,17 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v147 (publicată pe 31.12.2026): Kooli vorbește la „Cum se joacă”
+
+- 🔊 **Kooli vorbește la „❓ Cum se joacă”** (Flavian, 31.12.2026: „copiii care nu știu să citească nu au de unde să știe ce scrie
+  în tutorial”), în toate produsele: Kooli citește singur tot cardul (povestea, ce ai de făcut, **cum joci**, ce înveți; la cei
+  mici: povestea, ce ai de făcut, cum) și apoi **fiecare pas** arătat pe ecran, nu doar o parte din card ca până acum. Când termină,
+  butonul verde pulsează; 🔊 repetă. Înainte, vocea apărea doar dacă toate propozițiile erau înregistrate, altfel tăcea tot; acum o
+  propoziție încă neînregistrată e sărită (niciodată vocea dispozitivului). Propozițiile noi (cum joci + pașii) sunt înregistrate: 299 din 300. Câteva texte își pierdeau un cuvânt fără iconiță
+  („sari cu ⤒” se auzea „sari cu.”); acum au cuvântul („sari cu butonul ⤒”, „bifa ✓”, „Difuzorul 🔊”, „steguleț 🚩”).
+  Cod: `public/js/tutorial.mjs` (`fisiereText`, vocea în bula pașilor), `deSpus`/`pasSpus` în `public/js/tutoriale-date.mjs`;
+  articole: familie-cum-se-joaca, art-clasa; lista: `docs/tutoriale-jocuri.md`.
+
 ### v146 (publicată pe 31.12.2026): vocea lui Kooli la întrebările de la CP, Premium pe copil, Geo citește poveștile
 
 - 🔊 **Vocea lui Kooli la „Ce literă lipsește?”** (franceză, cuvinte cu „l’”): se citea greșit „lipsește câți litri”; acum

@@ -348,10 +348,11 @@ export default [
     titlu: 'Cum află copilul ce are de făcut într-un joc (❓ Cum se joacă)?',
     roluri: ['parinte'],
     pagini: [],
-    cuvinte: 'cum se joaca tutorial prezentare reguli ce am de facut scop tel obiectiv ce invat ce invata abilitati poveste instructiuni ajutor joc nou prima data intrebare semn de intrebare unde merg de ce explicatie arata pe ecran',
+    cuvinte: 'cum se joaca tutorial prezentare reguli kooli vorbeste citeste voce nu stie sa citeasca ce am de facut scop tel obiectiv ce invat ce invata abilitati poveste instructiuni ajutor joc nou prima data intrebare semn de intrebare unde merg de ce explicatie arata pe ecran',
     pasi: [
       'Prima dată când copilul deschide un joc, apare o prezentare scurtă: 📖 o poveste cu personajele noastre, 🎯 **Ce ai de făcut**, 🕹️ **Cum joci** (pe telefon și pe calculator) și 🧠 **Ce înveți**.',
-      'Cu **Arată-mi pe ecran ▶** urmează 2–4 pași: butonul adevărat al jocului se luminează și scrie, pe scurt, la ce folosește. La ultimul pas copilul apasă **Am înțeles, hai să jucăm!**. Cu **Sar peste** intră direct în joc.',
+      '🔊 Kooli citește singur totul, cu vocea lui înregistrată: povestea, ce ai de făcut, cum joci și ce înveți, apoi fiecare pas. Așa află și copilul care încă nu știe să citească. Când Kooli termină, butonul verde pulsează: copilul știe că acum atinge acolo. 🔊 de lângă titlu repetă.',
+      'Cu **Arată-mi pe ecran ▶** urmează 2–4 pași: butonul adevărat al jocului se luminează și Kooli spune, pe scurt, la ce folosește. La ultimul pas copilul apasă **Am înțeles, hai să jucăm!**. Cu **Sar peste** intră direct în joc.',
       'Oricând mai târziu, în bara de sus a jocului (sau pe cartonașul cu regulile, la jocurile clasei) butonul **❓ Cum se joacă** deschide din nou prezentarea.',
     ],
     note: [

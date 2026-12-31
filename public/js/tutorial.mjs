@@ -1,11 +1,12 @@
 // ❓ „Cum se joacă”: prezentarea unui joc la prima deschidere (ținută minte pe dispozitiv) și butonul care o redeschide.
 // Patru părți scurte (🎯 ce ai de făcut, 🕹️ cum joci, 🧠 ce înveți, 📖 povestea), apoi 2–4 pași arătați pe ecran,
 // cu butonul adevărat luminat, și „Am înțeles, hai să jucăm!”. Textele: public/js/tutoriale-date.mjs (o singură sursă).
-// Vocea: DOAR fișierele înregistrate ale lui Kooli (public/js/voce-inregistrata.mjs + indexul chei.bin). Dacă
-// propozițiile nu sunt toate înregistrate, butonul 🔊 nu apare: nu folosim niciodată vocea dispozitivului.
+// Vocea: DOAR fișierele înregistrate ale lui Kooli (public/js/voce-inregistrata.mjs + indexul chei.bin), niciodată
+// vocea dispozitivului. Kooli citește singur tot cardul și fiecare pas (Flavian, 31.12.2026: copiii care nu știu să
+// citească nu au de unde afla ce scrie); o propoziție încă neînregistrată e sărită, iar 🔊 repetă.
 // Modul se încarcă doar la nevoie (import dinamic), din jocurile clasei (games/shared/joc.js), din aplicația
 // familiei (familie.js) și din aplicația celor mici (mici/app.js, mici/joaca.js). Are stilul lui, ca să arate la fel peste tot.
-import { TUTORIALE, deSpus } from './tutoriale-date.mjs';
+import { TUTORIALE, deSpus, pasSpus } from './tutoriale-date.mjs';
 import { propozitii, cheie, cale } from './voce-inregistrata.mjs';
 
 const CHEIE = (id) => `tutorial:vazut:${id}`;
@@ -47,6 +48,8 @@ const CSS = `
 .tut-butoane button { flex: 1 1 160px; min-height: 48px; border: 0; border-radius: 16px; font: inherit; font-weight: 900; font-size: 1rem; cursor: pointer; }
 .tut-da { background: #16a34a; color: #fff; box-shadow: 0 4px 0 #15803d; }
 .tut-da:active { transform: translateY(2px); box-shadow: 0 2px 0 #15803d; }
+.tut-da.tut-gata { animation: tut-atinge 1.1s ease-in-out infinite; }
+@keyframes tut-atinge { 50% { transform: scale(1.05); box-shadow: 0 4px 0 #15803d, 0 0 0 6px #86efac; } }
 .tut-alt { background: #e2e8f0; color: #1e293b; }
 .tut-mic .tut-poze { font-size: 3.4rem; text-align: center; line-height: 1.2; margin: 4px 0 8px; letter-spacing: 4px; }
 .tut-mic .tut-parti span { font-size: 1.05rem; }
@@ -58,7 +61,7 @@ const CSS = `
 .tut-bula { position: fixed; left: 50%; transform: translateX(-50%); width: min(calc(100% - 24px), 380px); background: #fff; color: #1e293b; border-radius: 20px; padding: 14px; box-shadow: 0 8px 30px #0006; }
 .tut-bula .rand { display: flex; gap: 10px; align-items: center; }
 .tut-bula .e { font-size: 2rem; line-height: 1; }
-.tut-bula p { margin: 0; font-weight: 800; line-height: 1.35; }
+.tut-bula p { flex: 1; margin: 0; font-weight: 800; line-height: 1.35; }
 .tut-bula .nr { color: #64748b; font-size: .8rem; font-weight: 700; margin-top: 6px; }
 .tut-btn { border: 0; border-radius: 99px; background: #fff; color: #1e293b; font: inherit; font-weight: 800; padding: 8px 12px; box-shadow: 0 2px 8px #0002; cursor: pointer; white-space: nowrap; }
 .tut-btn.plutitor { position: fixed; left: calc(10px + env(safe-area-inset-left)); bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 50; }
@@ -104,16 +107,18 @@ function inIndex(k) {
   }
   return false;
 }
-/** Căile fișierelor pentru textul jocului, doar dacă TOATE propozițiile au fișier înregistrat; altfel null. */
-export async function fisiereVoce(id) {
-  const text = deSpus(id);
+/** Căile fișierelor înregistrate pentru un text (propozițiile fără fișier sunt sărite); null dacă nu e niciuna. */
+export async function fisiereText(text) {
   const ps = propozitii(text);
   if (!ps.length) return null;
   await incarcaIndex();
   if (!chei) return null;
-  for (const p of ps) if (!inIndex(await cheie('ro', p))) return null;
-  return Promise.all(ps.map((p) => cale('ro', p)));
+  const cai = [];
+  for (const p of ps) if (inIndex(await cheie('ro', p))) cai.push(await cale('ro', p));
+  return cai.length ? cai : null;
 }
+/** Vocea cardului unui joc: povestea, ce ai de făcut, cum joci, ce înveți. */
+export const fisiereVoce = (id) => fisiereText(deSpus(id));
 let player = null;
 let randVoce = 0;
 function opresteVocea() {
@@ -142,6 +147,7 @@ async function reda(cai, buton) {
     });
   }
   if (eu === randVoce) buton?.classList.remove('vorbeste');
+  return eu === randVoce; // true: a spus tot (nu a fost oprit de alt pas)
 }
 
 // ---------------------------------------------------------------- prezentarea
@@ -186,12 +192,14 @@ export function intro(id, { forta = false, cuPasi = true } = {}) {
     deschis = strat;
     document.addEventListener('keydown', tasta);
     card.querySelector('.tut-da')?.focus?.({ preventScroll: true });
-    // 🔊 doar dacă vocea e înregistrată pentru toate propozițiile; atunci Kooli o spune și singur, o dată
+    // Kooli citește singur tot cardul; 🔊 repetă. După ce termină, butonul mare pulsează: „acum atinge aici”.
     fisiereVoce(id).then((cai) => {
       if (!cai || !strat.isConnected) return;
+      const da = card.querySelector('.tut-da');
+      const spune = () => (da?.classList.remove('tut-gata'), reda(cai, voce).then((tot) => tot && strat.isConnected && da?.classList.add('tut-gata')));
       voce.hidden = false;
-      voce.onclick = () => reda(cai, voce);
-      reda(cai, voce);
+      voce.onclick = spune;
+      spune();
     });
   });
 }
@@ -206,9 +214,11 @@ function arataPasi(t, pasi) {
     const e = h('span', { class: 'e', 'aria-hidden': 'true' });
     const nr = h('div', { class: 'nr' });
     const btn = h('button', { class: 'tut-da', type: 'button' });
-    const bula = h('div', { class: 'tut-bula', role: 'dialog', 'aria-live': 'polite' }, h('div', { class: 'rand' }, e, text), nr, h('div', { class: 'tut-butoane' }, btn));
+    const voce = h('button', { class: 'tut-voce', type: 'button', title: 'Ascultă-l pe Kooli', 'aria-label': 'Ascultă-l pe Kooli', hidden: true }, '🔊');
+    const bula = h('div', { class: 'tut-bula', role: 'dialog', 'aria-live': 'polite' }, h('div', { class: 'rand' }, e, text, voce), nr, h('div', { class: 'tut-butoane' }, btn));
     const strat = h('div', { class: 'tut-pas-strat' }, fund, inel, bula);
     const gataTot = () => {
+      opresteVocea();
       removeEventListener('resize', aseaza);
       strat.remove();
       gata();
@@ -250,6 +260,18 @@ function arataPasi(t, pasi) {
       bula.style.bottom = '';
       aseaza();
       btn.focus?.({ preventScroll: true });
+      // Kooli spune și pasul (copiii care nu citesc), apoi butonul pulsează
+      opresteVocea();
+      voce.hidden = true;
+      btn.classList.remove('tut-gata');
+      const pas = k;
+      fisiereText(pasSpus(p)).then((cai) => {
+        if (!cai || pas !== k || !strat.isConnected) return;
+        const spune = () => (btn.classList.remove('tut-gata'), reda(cai, voce).then((tot) => tot && pas === k && btn.classList.add('tut-gata')));
+        voce.hidden = false;
+        voce.onclick = spune;
+        spune();
+      });
     };
     btn.onclick = () => (++k >= pasi.length ? gataTot() : arata());
     strat.addEventListener('pointerdown', (ev) => ev.stopPropagation());

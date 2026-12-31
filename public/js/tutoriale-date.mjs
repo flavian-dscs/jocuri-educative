@@ -231,7 +231,7 @@ const T = {
     inveti: 'Înveți coordonatele (literă și cifră, ca C4) și exersezi materiile alese.',
     pasi: [
       { ic: '🎯', text: 'Alege o căsuță, de exemplu C4.' },
-      { ic: '🔥', text: 'Răspuns bun: tragi! 🔥 e lovit, 💦 e apă.' },
+      { ic: '🔥', text: 'Răspuns bun: tragi! Focul 🔥 înseamnă lovit, picătura 💦 înseamnă apă.' },
     ],
   },
   'x-si-0': {
@@ -287,9 +287,9 @@ const T = {
     titlu: 'Traseul cu obstacole', icon: '🏃',
     poveste: 'Sub platforme e lavă, iar drapelul de la capăt te așteaptă.',
     scop: 'Ajungi la capătul traseului fără să cazi în lavă.',
-    cum: 'Mergi cu joystick-ul și sari cu ⤒. Tragi cu degetul ca să rotești camera.',
+    cum: 'Mergi cu joystick-ul și sari cu butonul ⤒. Tragi cu degetul ca să rotești camera.',
     taste: 'Pe calculator: săgețile sau W A S D, Space ca să sari.',
-    inveti: 'Îți antrenezi atenția și răbdarea. La fiecare 🚩 răspunzi la o întrebare.',
+    inveti: 'Îți antrenezi atenția și răbdarea. La fiecare steguleț 🚩 răspunzi la o întrebare.',
     pasi: [
       { ic: '🕹️', text: 'Joystick-ul te duce înainte și în lateral (pe calculator, săgețile).', tinta: '.lume-joy' },
       { ic: '⤒', text: 'Cu butonul ⤒ sari (pe calculator, cu Space).', tinta: '.lume-sari' },
@@ -425,7 +425,7 @@ const T = {
     titlu: 'Întrebări rapide', icon: '⚡',
     poveste: 'Kooli a pregătit întrebări din lecțiile tale.',
     scop: 'Răspunde la cât mai multe întrebări bune.',
-    cum: 'Citești întrebarea și atingi răspunsul. 🔊 o citește cu voce tare.',
+    cum: 'Citești întrebarea și atingi răspunsul. Difuzorul 🔊 o citește cu voce tare.',
     inveti: 'Repeți lecțiile clasei tale.',
   },
   'kooli-intrebari': {
@@ -458,7 +458,7 @@ const T = {
   'mici-joaca-orchestra': { mic: true, titlu: 'Orchestra', icon: '🥁', poze: '🥁🎺🎹', poveste: 'Orchestra are nevoie de tine.', scop: 'Cântă cu instrumentele.', cum: 'Atingi un instrument.', inveti: 'Ritm și sunete.' },
   'mici-joaca-miscare': { mic: true, titlu: 'Mișcă-te ca…', icon: '🐸', poze: '🐸🦩🐻', poveste: 'Animalele te invită la dans.', scop: 'Mișcă-te ca animalul.', cum: 'Te ridici și te miști.', inveti: 'Mișcare și echilibru.' },
   'mici-joaca-statui': { mic: true, titlu: 'Statuile', icon: '🗿', poze: '🎵🗿', poveste: 'Muzica pornește și se oprește.', scop: 'Când tace muzica, îngheți.', cum: 'Dansezi, apoi stai nemișcat.', inveti: 'Asculți și te oprești.' },
-  'mici-joaca-misiuni': { mic: true, titlu: 'Misiuni prin casă', icon: '🔍', poze: '🔍🧸', poveste: 'Kooli caută ceva prin casă.', scop: 'Adu ce cere Kooli.', cum: 'Cauți prin casă, apoi atingi ✓.', inveti: 'Culori, forme și lucruri din casă.' },
+  'mici-joaca-misiuni': { mic: true, titlu: 'Misiuni prin casă', icon: '🔍', poze: '🔍🧸', poveste: 'Kooli caută ceva prin casă.', scop: 'Adu ce cere Kooli.', cum: 'Cauți prin casă, apoi atingi bifa ✓.', inveti: 'Culori, forme și lucruri din casă.' },
 };
 
 export const TUTORIALE = T;
@@ -466,11 +466,19 @@ export const PARTI = ['scop', 'cum', 'inveti', 'poveste'];
 
 const faraEmoji = (t) => String(t ?? '').replace(/\p{Extended_Pictographic}|\uFE0F|\u200D|[\u{1F1E6}-\u{1F1FF}]|[⤒⬜➖]/gu, ' ').replace(/\s+/g, ' ').replace(/\s+([.,!?])/g, '$1').trim();
 
-/** Ce spune Kooli la prezentarea unui joc (o singură sursă: o arată și o citește tutorial.mjs, o colectează voci-texte.mjs). */
+/**
+ * Ce spune Kooli la prezentarea unui joc (o singură sursă: o arată și o citește tutorial.mjs, o colectează voci-texte.mjs).
+ * Flavian (31.12.2026): copiii care nu știu să citească trebuie să afle totul de la Kooli, deci spune toate părțile
+ * cardului, cu „cum joci” cu tot (tastele de pe calculator nu, sunt pentru adulți).
+ */
 export function deSpus(id) {
   const t = T[id];
   if (!t) return '';
-  return faraEmoji(t.mic ? `${t.poveste} ${t.scop}` : `${t.poveste} ${t.scop} ${t.inveti}`);
+  return faraEmoji(t.mic ? `${t.poveste} ${t.scop} ${t.cum}` : `${t.poveste} ${t.scop} ${t.cum} ${t.inveti}`);
 }
-/** Toate textele de înregistrat (o intrare pe joc). */
-export const texteDeInregistrat = () => Object.keys(T).map((id) => deSpus(id)).filter(Boolean);
+/** Ce spune Kooli la un pas arătat pe ecran (bula de lângă butonul luminat). */
+export const pasSpus = (pas) => faraEmoji(pas?.text);
+/** Toate textele de înregistrat: cardul fiecărui joc și fiecare pas, o dată. */
+export const texteDeInregistrat = () => [
+  ...new Set(Object.keys(T).flatMap((id) => [deSpus(id), ...(T[id].pasi || []).map(pasSpus)]).filter(Boolean)),
+];
