@@ -90,6 +90,7 @@ Pe lângă acestea, în meniul copilului mai sunt ecrane care nu sunt jocuri (�
 | `mici-colorez` | 🎨 Colorăm | /mici → căsuța ei (mici/app.js) și ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
 | `mici-joaca` | 🎪 Joacă | /mici → căsuța ei (mici/app.js) și ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
 | `mici-atelier` | 🧱 Construim | /mici → căsuța ei (mici/app.js) și ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
+| `mici-cercetas` | 🏕️ Cercetaș | /mici → căsuța ei (mici/app.js → cercetas/mici.mjs) | Fișe cu desene, clipul cu texte scurte, întrebări cu răspunsuri desenate; insigna temei. | 🎯📖🧠🕹️ |
 | `mici-experimente` | 🧪 Experimente | /mici → căsuța ei (mici/app.js) | Labo arată experimentul pe ecran; fișa pentru acasă, cu un adult. | 🎯📖🧠🕹️ |
 | `mici-codare` | 🚗 Codăm | /mici → căsuța ei, de la 5 ani (mici/app.js → codare/ecran.mjs, doar grădinița) | Blocuri doar cu imagini (săgeți, dans); lecția arată singură drumul. | 🎯📖🧠🕹️ |
 | `mici-joaca-puzzle` | 🧩 Puzzle-ul care sună | /mici → 🎪 Joacă (mici/joaca.js), și pe ▶ drumul zilei | Kooli spune întrebarea cu vocea înregistrată, 👂 o repetă; nicio prezentare a jocului. | 🎯📖🧠🕹️ |
@@ -224,6 +225,7 @@ fiecare pas arătat pe ecran (Flavian, 31.12.2026: copiii care nu știu să cite
 - `mici-colorez`: Planșa e albă și așteaptă culori. Colorează planșa. Atingi o culoare, apoi desenul.
 - `mici-joaca`: Kooli are șapte jocuri pentru tine. Alege un joc. Atingi o poză mare.
 - `mici-atelier`: Iepurașul visează o căsuță. Construiește cu piese mari. Tragi piesa cu degetul.
+- `mici-cercetas`: Kooli pleacă în pădure, ca un cercetaș. Învață cum să fii în siguranță afară. Privești desenele și atingi răspunsul.
 - `mici-experimente`: Labo are un experiment pentru tine. Ghicește ce se va întâmpla. Tragi lucrurile în pahar.
 - `mici-codare`: Mașinuța vrea să ajungă acasă. Arată-i drumul cu săgeți. Atingi săgețile și pornești.
 - `mici-joaca-puzzle`: Poza s-a rupt în bucăți. Pune bucățile la loc. Tragi bucata la locul ei.
@@ -356,6 +358,7 @@ fiecare pas arătat pe ecran (Flavian, 31.12.2026: copiii care nu știu să cite
 - `mici-colorez`: Planșa e albă și așteaptă culori. Colorează planșa. Atingi o culoare, apoi desenul.
 - `mici-joaca`: Kooli are șapte jocuri pentru tine. Alege un joc. Atingi o poză mare.
 - `mici-atelier`: Iepurașul visează o căsuță. Construiește cu piese mari. Tragi piesa cu degetul.
+- `mici-cercetas`: Kooli pleacă în pădure, ca un cercetaș. Învață cum să fii în siguranță afară. Privești desenele și atingi răspunsul.
 - `mici-experimente`: Labo are un experiment pentru tine. Ghicește ce se va întâmpla. Tragi lucrurile în pahar.
 - `mici-codare`: Mașinuța vrea să ajungă acasă. Arată-i drumul cu săgeți. Atingi săgețile și pornești.
 - `mici-joaca-puzzle`: Poza s-a rupt în bucăți. Pune bucățile la loc. Tragi bucata la locul ei.

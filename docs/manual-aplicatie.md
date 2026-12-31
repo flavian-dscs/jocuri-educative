@@ -94,6 +94,7 @@ aplicația.”
      „Adevărat sau nu?”, coșurile pe nume (`clasa-formate-intrebari`)
    - 🧭 Harta greșelilor, cu unitatea „🗓️ Pachete de sezon” la Tradiții românești (`elevi-harta-greselilor`)
    - 🌸 Pachetele de sezon în jocuri, provocare și teme (`clasa-pachete-sezon`, v139)
+   - 🏕️ Cercetaș pe tablă: siguranța în natură pe teme (fișe cu desene, clip scurt cu Kooli, întrebări cu toată clasa, ideea de weekend pentru familii; nu se salvează nimic despre elevi) (`clasa-cercetas`, după v148)
    - Tema pentru acasă și legătura cu părinții
    - Testele de unitate, calificativele, diplomele
    - Pregătirea pentru Evaluarea Națională (II și IV): testele de antrenament, punctajele pe itemi, raportul
@@ -147,6 +148,7 @@ aplicația.”
    - 🌉 „Azi la grădiniță”: legarea copilului mic de grupa lui, ce trece spre acasă, desfacerea (`familie-mici-gradinita`, v138); ziua exactă din programul grupei (după v148)
    - 🎒 After-school: „📚 Continuați acasă”, materiile temelor de la after-school spre harta copilului (`familie-after-school`, după v148)
    - 🌸 De sezon acasă: runda din Hai la joacă, butonul celor mici, planșele din Atelier (`familie-sezon`, v139)
+   - 🏕️ Cercetaș (6–10 ani și căsuța 🏕️ de la /mici): fișe cu desene, clipuri scurte, mini-test, insigna temei (bănuți doar la școlari, o dată pe temă, cel mult 4 pe zi), „🌲 Cercetașul de weekend” și „✓ Am făcut-o” în zona părintelui (`familie-cercetas`, după v148)
 8. **Invită un coleg** și perioada gratuită a școlii
 9. **Contul meu**: date, parolă, notificări
 10. **Ce e nou** (pe versiuni)

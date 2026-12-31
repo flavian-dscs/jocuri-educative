@@ -25,7 +25,7 @@ import { SPUNE } from './date.mjs';
 import { drumulZilei, ziRo, descrieDrum } from './drum-date.mjs';
 import { spune, opreste, vorbitor, ton } from './voce.js';
 import { joc } from './jocuri.js';
-import { tineApasat } from './noapte.js';
+import { tineApasat } from './tine-apasat.mjs';
 import { stat, carligPremium } from '../stat.js';
 import { pazaProfil } from '../un-dispozitiv.mjs';
 
@@ -148,6 +148,7 @@ const CASUTE = [
   ['colorez', '🎨', 'Colorăm'],
   ['joaca', '🎪', 'Joacă'],
   ['atelier', '🧱', 'Construim'],
+  ['cercetas', '🏕️', 'Cercetaș'], // 🏕️ siguranța în natură (cercetas/mici.mjs)
   ['experimente', '🧪', 'Experimente'], // 🧪 Experimentele lui Labo (experimente/mici.mjs)
   ['codare', '🚗', 'Codăm'], // de la 5 ani
 ];
@@ -369,6 +370,10 @@ async function deschide(id, laFinal = () => acasa(), extra = {}) {
   if (id === 'atelier') {
     const { atelierEcran } = await import('./atelier.js');
     return activitate((loc, o) => atelierEcran(loc, { ...o, ...extra, laFinal }));
+  }
+  if (id === 'cercetas') {
+    const { cercetasMici } = await import('../cercetas/mici.mjs');
+    return activitate((loc, o) => cercetasMici(loc, { ...o, ton, laFinal }));
   }
   if (id === 'codare') {
     const { codareEcran } = await import('../codare/ecran.mjs');

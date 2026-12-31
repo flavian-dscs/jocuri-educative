@@ -1488,6 +1488,11 @@ const Experimente = require('../experimente');
 router.get('/copii/:id/experimente', (req, res) => res.json(Experimente.pentruCopil(copilul(req))));
 router.post('/copii/:id/experimente/gata', (req, res) => res.json(Experimente.gata(copilul(req), req.body || {})));
 router.post('/copii/:id/experimente/acasa', (req, res) => res.json(Experimente.acasa(copilul(req), req.body || {})));
+// 🏕️ Cercetaș (server/cercetas.js): insignele pe teme (notate aici, pe server) și „Cercetașul de weekend”
+const Cercetas = require('../cercetas');
+router.get('/copii/:id/cercetas', (req, res) => res.json(Cercetas.pentruCopil(copilul(req))));
+router.post('/copii/:id/cercetas/gata', (req, res) => res.json(Cercetas.gata(copilul(req), req.body || {})));
+router.post('/copii/:id/cercetas/weekend', (req, res) => res.json(Cercetas.weekend(copilul(req), req.body || {})));
 const Sah = require('../sah');
 router.get('/copii/:id/sah', (req, res) => res.json(Sah.pentruCopil(copilul(req))));
 router.post('/copii/:id/sah/lectie', (req, res) => res.json(Sah.lectie(copilul(req), req.body || {})));

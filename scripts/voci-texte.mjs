@@ -2,7 +2,7 @@
 // Fiecare propoziție devine un mp3 în public/audio/kooli/texte/M/<xx>/<cheie>.mp3 (cheia: public/js/voce-inregistrata.mjs),
 // publicat cu site-ul, așa că nu mai e nevoie de vocea dispozitivului și nici de ElevenLabs când copilul folosește aplicația.
 //
-//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|adevarate|scriem|benzi|clipuri|tutoriale|sudoku|integrame|tabla> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
+//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|adevarate|scriem|benzi|clipuri|tutoriale|sudoku|integrame|tabla|cercetas> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
 //       (integrame: lecțiile și sfaturile; cu --definitii, și ghicitorile din bănci, toate sau --clase gradinita,cp,cl1)
 //       → propozițiile de rostit ({ limba, text, sursa }), exact cum le caută aplicația
 //   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json> [--litere]
@@ -343,6 +343,12 @@ async function colecteazaTabla(C) {
   }
 }
 
+/** 🏕️ Cercetaș: ce spune Kooli (fixele), fișele, clipurile și întrebările tuturor nivelurilor (public/js/cercetas/texte.mjs). */
+async function colecteazaCercetas(C) {
+  const { texteDeInregistrat } = await import('../public/js/cercetas/texte.mjs');
+  for (const t of await texteDeInregistrat()) C.spune(t, 'cercetas');
+}
+
 function colecteazaStiai(C) {
   for (const x of Object.values(catalog().stiai)) for (const [, text] of x.fapte || []) C.spune(`Știai că? ${text}`, 'stiai');
 }
@@ -503,6 +509,7 @@ if (comanda === 'colecteaza') {
   else if (sectiune === 'integrame') await colecteazaIntegrame(C, { definitii: !!a.definitii, clase: a.clase && a.clase !== true ? String(a.clase).split(',') : null });
   else if (sectiune === 'codare') await colecteazaCodare(C);
   else if (sectiune === 'tabla') await colecteazaTabla(C);
+  else if (sectiune === 'cercetas') await colecteazaCercetas(C);
   else if (sectiune === 'benzi') await colecteazaBenzi(C, { volume: a.volume ? String(a.volume).split(',').map(Number) : null });
   else if (sectiune === 'banci') colecteazaBanci(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null, niveluri: a.niveluri ? String(a.niveluri).split(',') : undefined });
   else if (sectiune === 'rezerva') colecteazaRezerva(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null });
