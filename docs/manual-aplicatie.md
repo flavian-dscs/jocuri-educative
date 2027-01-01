@@ -370,6 +370,19 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v151 (publicată pe 01.01.2027): reînscrierile, registrul incidentelor, medicamentele, dosarul de achiziție, tura care anunță familia
+
+- 🔁 **Reînscrierile pentru anul următor** (grădiniță, after-school): le pornește centrul (termen, grupe, mesaj); familia răspunde de pe
+  pagina copilului până la termen; tabel pe grupe, amintire o dată pe zi, tipar și Excel, locurile eliberate; șterse la 6 luni după termen.
+- 🩹 **Registrul incidentelor** și 💊 **medicamentele** (grădiniță, after-school): notificarea familiei o dată, „Am luat la cunoștință”,
+  registrul A4 și procesul-verbal; cererea de medicament a familiei, „De dat azi” cu bifele; păstrarea scrisă în confidențialitate.
+- 🚶 **Tura de preluare**: „nu era la școală” anunță familia pe loc (pagină, telefon, email), cu corectura la anulare.
+- 📦 **Dosarul de achiziție** (școala; primăria, la grădinița de stat): modele completate cu datele unității, pe A4 și în .zip cu Word.
+- 📄 **PRIMII „Documente pregătite”** deschise pentru toate școlile, fără mențiuni despre AI pe partea școlii.
+- 📣 **Marketing**: titluri, descrieri și OG pe paginile publice, robots.txt și sitemap.xml revăzute, codurile UTM salvate la contul nou
+  (fără cookie), „De unde ați aflat de noi?”, tabelul „De unde vin conturile noi” în statistici; 10 clipuri de 30 s în `docs/reclame/clipuri-30s/`.
+- 🔊 Barza și zimbrul din Muzeu mai tare.
+
 ### v150 (publicată pe 01.01.2027): chitanța, albumul grupei, arhiva copiilor plecați, trecerea la CP, vocea lui Kooli
 
 - 🧾 **Chitanța tipărită** (grădinița privată, after-school): lângă fiecare plată, cu seria și numerele centrului, suma în litere,

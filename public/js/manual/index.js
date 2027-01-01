@@ -17,6 +17,17 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 151,
+    puncte: [
+      '🔁 **Reînscrierile pentru anul următor** la grădiniță și after-school: le pornește centrul, familiile răspund de pe pagina copilului.',
+      '🩹 **Registrul incidentelor** și 💊 **medicamentele** cerute de familie, la grădiniță și after-school.',
+      '🚶 **„… nu a fost la școală azi”**: la tura after-school-ului, familia e anunțată pe loc.',
+      '📦 **Dosarul de achiziție** pentru școli și, la grădinițele de stat, pentru primărie.',
+      '📄 **PRIMII: „Documente pregătite”**, deschise pentru toate școlile.',
+      '🙋 **„De unde ați aflat de noi?”** și codurile campaniilor la contul nou, fără cookie-uri de urmărire; titluri noi pentru căutări.',
+    ],
+  },
+  {
     versiune: 150,
     puncte: [
       '🧾 **Chitanța tipărită** la grădinița privată și la after-school: seria centrului, suma în litere, două exemplare pe A4.',
