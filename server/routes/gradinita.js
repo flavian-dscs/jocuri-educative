@@ -21,6 +21,8 @@ const NF = require('../notificari-familii'); // 🔔 notificările familiilor (p
 const AC = require('../gradinita-acorduri'); // ✍️ acordurile părinților
 const SM = require('../gradinita-stimulent'); // 💶 stimulentul și „Masă sănătoasă”; 🚀 trusa de pornire
 const I = require('../inscrieri'); // 📝 înscrierile online și lista de așteptare (after-school și grădinița privată)
+const AL = require('../gradinita-album'); // 📷 albumul grupei (fotografiile pe serverul nostru, un an)
+const PS = require('../gradinita-pastrare'); // 📦 copiii plecați: arhiva și ștergerea după anunț
 
 function faRuter(tip = 'gradinita') {
 const AS = tip === 'after_school';
@@ -39,11 +41,31 @@ function copilParinte(req) {
   if (!deschis(c)) throw new HttpError(403, AS ? 'Pagina after-school-ului nu este deschisă încă.' : 'Pagina grădiniței nu este deschisă încă.');
   return c;
 }
+// 📦 un fișier de trimis (arhiva .zip, o fotografie): nu trece prin JSON
+const fisier = (res, { nume, date }, tipFisier = 'application/zip') => { res.set({ 'Content-Type': tipFisier, 'Content-Disposition': `attachment; filename="${nume}"` }); res.send(date); };
+const foto = (req, res, { p, date }) => {
+  res.set({ 'Content-Type': 'image/jpeg', 'Cache-Control': 'private, max-age=3600' });
+  if (req.query.descarca) res.set('Content-Disposition', `attachment; filename="album-${p.created_at.slice(0, 10)}-${p.id}.jpg"`);
+  res.send(date);
+};
+/** 📦 Copilul plecat (doar la grădiniță): linkul lui arată doar pagina arhivei, până la data ștergerii. */
+const plecatParinte = (req) => { const c = AS ? null : PS.copilPlecatDupaToken(req.params.cod, tip); return c && deschis(c) ? c : null; };
+router.get('/p/:cod/arhiva', (req, res) => {
+  const c = plecatParinte(req);
+  if (!c) throw new HttpError(404, 'Arhiva nu mai există sau linkul nu este valid.');
+  log(null, c.org_id, 'grădiniță: arhiva descărcată de familie', { copil: c.id });
+  fisier(res, PS.arhiva(c.id, { familie: true }));
+});
+// 📷 albumul grupei, pentru familiile cu acordul dat
+router.get('/p/:cod/album', (req, res) => res.json(AL.listaParinte(copilParinte(req))));
+router.get('/p/:cod/album/:id', (req, res) => foto(req, res, AL.imagineParinte(copilParinte(req), req.params.id)));
 router.get('/p/:cod', (req, res) => {
+  const pl = plecatParinte(req);
+  if (pl) return res.json({ plecat: PS.pentruFamilie(pl) });
   const c = copilParinte(req);
   SM.vazut(c.id); // 👀 doar data (trusa de pornire: câte familii au deschis linkul)
   // 🌉 azi_acasa: invitația „Azi la grădiniță, și acasă” (doar cu ACASA_MICI pornit; familia leagă din aplicația ei)
-  res.json({ ...G.paginaParinte(c), notificari: notificari(c), acorduri: AC.pentruParinte(c), plata: H.plataParinte(c), optionale: H.optionaleParinte(c), seara: S.pentruParinte(c), preluare: A.pentruParinte(c, AS), acasa: AS ? CC.pentruParinte(c) : null, azi_acasa: !AS && Produse.pornit('acasa_mici'), expeditie: AS && c.grupa_id ? require('../expeditie').linie(require('../expeditie').tintaGrupa({ id: c.grupa_id, org_id: c.org_id })) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 sosirea, plecarea și lista (la grădiniță și la after-school; temele doar la after-school)
+  res.json({ ...G.paginaParinte(c), notificari: notificari(c), acorduri: AC.pentruParinte(c), album: AL.rezumatParinte(c), plata: H.plataParinte(c), optionale: H.optionaleParinte(c), seara: S.pentruParinte(c), preluare: A.pentruParinte(c, AS), acasa: AS ? CC.pentruParinte(c) : null, azi_acasa: !AS && Produse.pornit('acasa_mici'), expeditie: AS && c.grupa_id ? require('../expeditie').linie(require('../expeditie').tintaGrupa({ id: c.grupa_id, org_id: c.org_id })) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 sosirea, plecarea și lista (la grădiniță și la after-school; temele doar la after-school)
 });
 // 👥 familia ține și ea lista celor care pot veni după copil: adaugă persoane și le scoate doar pe cele adăugate de ea
 router.post('/p/:cod/persoane', (req, res) => {
@@ -238,6 +260,7 @@ router.get('/:orgId', (req, res) => {
     gradinita: { id: g.id, name: g.name, city: g.city, demo: !!g.demo, role: g.role, eticheta: ET[g.role] || g.role, tip, privat: !AS && !!g.privat, scoala: AS ? null : ST.scoalaDe(g.id), prin_scoala: g.prin_scoala || null }, clase: AS ? G.CLASE : undefined,
     poate: { grupe: G.eAdmin(g), personal: G.eConducere(g), meniu: G.eAdmin(g), anunt_toata: G.eConducere(g), prezenta_luna: G.eAdmin(g) || g.role === 'contabilitate' || g.role === 'profesor', acorduri: veziAcorduri(g), stimulent: !AS && !g.privat && ['director', 'secretariat', 'contabilitate'].includes(g.role) },
     pornire: G.eConducere(g) ? SM.rezumatPornire(g, BAZA) : undefined, // 🚀 trusa de pornire (directorul)
+    plecati: !AS && G.eConducere(g) ? PS.numarPlecati(g.id) : undefined, // 📦 copiii plecați, cu arhiva păstrată
     zi, grupe, niveluri: AS ? { combinata: 'Grupa after-school' } : G.NIVELURI, programe: AS ? {} : G.PROGRAME, alergeni: G.ALERGENI, mese: AS ? MESE_AS : G.MESE, motive: G.MOTIVE, tipuri: G.tipuriPentru(tip), stari: G.STARI, zile_aviz: G.ZILE_AVIZ,
     inscrieri: I.are(g) && G.eAdmin(g) ? { noi: I.noi(g) } : null,
     toate_grupele: G.eAdmin(g) || g.role === 'contabilitate' ? all('SELECT id, nume FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY nume', g.id) : undefined,
@@ -390,14 +413,15 @@ router.put('/:orgId/grupe/:gid/copii/:cid', (req, res) => {
   const nou = one('SELECT * FROM gr_copii WHERE id = ?', c.id);
   res.json({ copil: { ...G.copilOut(nou, G.veziAlergii(req.user, g, gr), tip), ora_sosire: nou.ora_sosire || null } });
 });
-/** Scos din grupă (a plecat din grădiniță): datele lui se șterg, linkul părintelui nu mai merge. */
+/** Scos din grupă (a plecat din grădiniță): datele lui se șterg, linkul părintelui nu mai merge. Cu observații, fișe sau
+ *  ciorne (doar la grădiniță), acestea se păstrează la „📦 Copiii plecați” până după anul școlar următor (gradinita-pastrare.js). */
 router.delete('/:orgId/grupe/:gid/copii/:cid', (req, res) => {
   doarAdmin(req.gradinita);
   const gr = G.grupa(req.user, req.gradinita, req.params.gid);
   const c = G.copilDinGrupa(gr, req.params.cid);
-  run('DELETE FROM gr_copii WHERE id = ?', c.id);
-  log(req.user.id, req.gradinita.id, 'copil scos (' + CE + ')', { grupa: gr.nume });
-  res.json({ ok: true });
+  const r = PS.pleaca(req.user, req.gradinita, gr, c);
+  log(req.user.id, req.gradinita.id, 'copil scos (' + CE + ')', { grupa: gr.nume, arhiva: !r.sters });
+  res.json({ ok: true, ...r });
 });
 /** Un link nou pentru părinte (cel vechi nu mai merge): când linkul a ajuns la cine nu trebuie. */
 router.post('/:orgId/grupe/:gid/copii/:cid/link-nou', (req, res) => {
@@ -593,6 +617,23 @@ router.get('/:orgId/grupe/:gid/acorduri/copii/:cid', (req, res) => {
   res.json(AC.istoric(req.gradinita, G.copilDinGrupa(gr, req.params.cid)));
 });
 
+// ---------------------------------------------------------------- 📷 albumul grupei (educatoarele grupei și directorul)
+const grupaAlbum = (req) => AL.grupaPentru(req.user, req.gradinita, req.params.gid);
+router.get('/:orgId/grupe/:gid/album', (req, res) => res.json(AL.pentruGrupa(req.user, req.gradinita, grupaAlbum(req))));
+router.post('/:orgId/grupe/:gid/album', (req, res) => {
+  const gr = grupaAlbum(req);
+  const f = AL.incarca(req.user, req.gradinita, gr, req.body || {});
+  log(req.user.id, req.gradinita.id, `${CE}: fotografie în albumul grupei`, { grupa: gr.id, copii: f.copii.length });
+  res.status(201).json({ foto: f });
+});
+router.get('/:orgId/grupe/:gid/album/:id/foto', (req, res) => foto(req, res, AL.imagineGrupa(grupaAlbum(req), req.params.id)));
+router.delete('/:orgId/grupe/:gid/album/:id', (req, res) => {
+  const gr = grupaAlbum(req);
+  AL.sterge(gr, req.params.id);
+  log(req.user.id, req.gradinita.id, `${CE}: fotografie ștearsă din album`, { grupa: gr.id });
+  res.json({ ok: true });
+});
+
 // ---------------------------------------------------------------- meniul
 router.get('/:orgId/meniu', (req, res) => res.json(G.meniuSaptamana(req.gradinita.id, req.query.zi, tip)));
 router.put('/:orgId/meniu', (req, res) => {
@@ -659,6 +700,28 @@ router.post('/:orgId/grupe/:gid/bife', (req, res) => {
 
 // ---------------------------------------------------------------- 📓 observații, 📋 fișa de apreciere, 📝 ciorna raportului
 require('./gradinita-observatii')(router);
+
+// ---------------------------------------------------------------- 📦 copiii plecați: arhiva și ștergerea (directorul, doar la grădiniță)
+const plecatiOrg = (req) => { if (AS) throw new HttpError(404, 'Pagina nu există.'); doarConducere(req.gradinita); return req.gradinita; };
+router.get('/:orgId/plecati', (req, res) => res.json(PS.lista(plecatiOrg(req))));
+router.get('/:orgId/plecati/arhiva', (req, res) => {
+  const g = plecatiOrg(req);
+  log(req.user.id, g.id, 'grădiniță: arhiva copiilor plecați descărcată', {});
+  fisier(res, PS.arhivaToti(g));
+});
+router.get('/:orgId/plecati/:cid/arhiva', (req, res) => {
+  const g = plecatiOrg(req);
+  const r = PS.plecat(g, req.params.cid);
+  log(req.user.id, g.id, 'grădiniță: arhiva unui copil plecat descărcată', { copil: r.copil_id });
+  fisier(res, PS.arhiva(r.copil_id));
+});
+router.delete('/:orgId/plecati/:cid', (req, res) => {
+  const g = plecatiOrg(req);
+  const r = PS.plecat(g, req.params.cid);
+  PS.stergeTot(r.copil_id);
+  log(req.user.id, g.id, 'grădiniță: arhiva unui copil plecat ștearsă de director', {});
+  res.json({ ok: true });
+});
 
 // ---------------------------------------------------------------- 💶 stimulentul educațional și „Masă sănătoasă” (grădinița de stat)
 router.get('/:orgId/stimulent', (req, res) => {

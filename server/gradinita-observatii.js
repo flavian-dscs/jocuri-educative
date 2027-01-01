@@ -16,7 +16,8 @@
 //
 // Cine vede: doar educatoarele grupei și directorul (nu secretariatul, nu contabilitatea, nu părinții).
 // Cine scrie: doar educatoarele grupei (directorul citește; un director trecut la grupă ca educatoare scrie).
-// O observație o schimbă sau o șterge doar cine a scris-o. Când copilul e scos din grădiniță, i se șterg și acestea.
+// O observație o schimbă sau o șterge doar cine a scris-o. Când copilul pleacă din grădiniță, ale lui rămân în arhivă până după
+// anul școlar următor, apoi se șterg (📦 gradinita-pastrare.js); în jurnalul grupei nu mai apar.
 const { db, all, one, run } = require('./db');
 const { HttpError } = require('./auth');
 const G = require('./gradinita');
@@ -165,7 +166,7 @@ function verificaScrie(user, g, gr) {
 // ---------------------------------------------------------------- 📓 observațiile
 const copiiObs = (ids) => {
   if (!ids.length) return new Map();
-  const r = all(`SELECT oc.observatie_id, c.id, c.prenume, c.nume FROM gr_observatie_copii oc JOIN gr_copii c ON c.id = oc.copil_id WHERE oc.observatie_id IN (${ids.map(() => '?').join(',')}) ORDER BY c.nume, c.prenume`, ...ids);
+  const r = all(`SELECT oc.observatie_id, c.id, c.prenume, c.nume FROM gr_observatie_copii oc JOIN gr_copii c ON c.id = oc.copil_id AND c.activ = 1 WHERE oc.observatie_id IN (${ids.map(() => '?').join(',')}) ORDER BY c.nume, c.prenume`, ...ids);
   const m = new Map();
   for (const x of r) { if (!m.has(x.observatie_id)) m.set(x.observatie_id, []); m.get(x.observatie_id).push({ id: x.id, prenume: x.prenume, nume: x.nume }); }
   return m;
@@ -246,7 +247,8 @@ function sterge(user, g, gr, id) {
 
 /** Observațiile grupei (sau ale unui copil), cele mai noi întâi; filtru pe domeniu și pe perioadă. */
 function observatii(user, gr, q = {}) {
-  const cond = ['o.grupa_id = ?'];
+  // 📦 doar observațiile cu măcar un copil încă în grădiniță (ale copiilor plecați stau în arhiva lor, gradinita-pastrare.js)
+  const cond = ['o.grupa_id = ?', 'EXISTS (SELECT 1 FROM gr_observatie_copii k JOIN gr_copii c ON c.id = k.copil_id WHERE k.observatie_id = o.id AND c.activ = 1)'];
   const args = [gr.id];
   if (q.copil) { cond.push('o.id IN (SELECT observatie_id FROM gr_observatie_copii WHERE copil_id = ?)'); args.push(Number(q.copil)); }
   if (CHEI.includes(q.domeniu)) { cond.push("(',' || o.domenii || ',') LIKE ?"); args.push(`%,${q.domeniu},%`); }

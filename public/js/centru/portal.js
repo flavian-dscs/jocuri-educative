@@ -197,6 +197,7 @@ function meniu() {
     AS && ['director', 'secretariat', 'profesor'].includes(r) ? navLink(`${B}/tabara`, '☀️', 'Tabăra și vacanța') : null, // ☀️ tabara.js
     roleAdmin() ? navLink(`${B}/grupe`, '🧩', t('Grupele și educatoarele')) : null,
     info.poate.acorduri ? navLink(`${B}/acorduri`, '✍️', 'Acordurile părinților') : null,
+    info.plecati ? navLink(`${B}/plecati`, '📦', `Copiii plecați (${info.plecati})`) : null,
     info.inscrieri ? navLink(`${B}/inscrieri`, '📝', 'Înscrieri') : null,
     info.poate.personal ? navLink(`${B}/personal`, '👥', 'Personalul') : null,
     birouHrana() ? navLink(`${B}/portii`, '🍲', 'Porțiile pentru mâine') : null,
@@ -312,6 +313,7 @@ async function ruta() {
     if (p === '/grupe' && roleAdmin()) return await grupePagina();
     if (p === '/personal' && stare.info.poate.personal) return await personalPagina();
     if (p === '/acorduri' && stare.info.poate.acorduri) return await acorduriPagina();
+    if (p === '/plecati' && stare.info.plecati >= 0) return await albumJs('plecatiPagina');
     if (p === '/stimulent' && stare.info.poate.stimulent) return await stimulentPagina();
     if (p === '/pornire' && stare.info.pornire) return await pornirePagina();
     if (p === '/inscrieri' && stare.info.inscrieri) return await (await import('./inscrieri.js')).inscrieriPagina({ stare, B, app, t, pagina, card, nota, eroare, btn, link, dialog, mesaj, mergi, numeLuna });
@@ -492,12 +494,13 @@ const FILE = [
   ...(AS ? [['lunar', '📈 Raportul lunii']] : []),
   ['luna', '📅 Pe lună'],
   ['acorduri', '✍️ Acordurile'],
+  ['album', '📷 Albumul'], // 📷 album.js (educatoarele grupei și directorul)
   ...(MODULE.idei ? [['an', '🗓️ Anul grupei']] : []),
   ...(MODULE.observatii ? [['observatii', '📓 Observații'], ['fisa', '📋 Fișa de apreciere'], ['raport', '📝 Raportul descriptiv']] : []),
 ];
 // 📓 observațiile, fișa și ciorna: doar educatoarele grupei și directorul; ciorna raportului doar la grupa mare (și combinată)
 const OBS = new Set(['observatii', 'fisa', 'raport']);
-const fileGrupei = (g) => FILE.filter(([k]) => !OBS.has(k) || (['director', 'profesor'].includes(stare.info.gradinita.role) && (k !== 'raport' || ['mare', 'combinata'].includes(g.nivel))));
+const fileGrupei = (g) => FILE.filter(([k]) => (!OBS.has(k) && k !== 'album') || (['director', 'profesor'].includes(stare.info.gradinita.role) && (k !== 'raport' || ['mare', 'combinata'].includes(g.nivel))));
 async function grupaPagina(id, fila) {
   if (!FILE.some(([k]) => k === fila)) fila = 'prezenta'; // o filă care nu e a produsului (de exemplu /an la after-school): prezența
   if (fila === 'an') import('./an-grupa.js').catch(() => {}); // modulul filei pornește odată cu datele grupei, nu după ele
@@ -535,7 +538,7 @@ async function grupaPagina(id, fila) {
   );
   const activa = app.querySelector('.g-file a.activ'); // pe telefon, fila deschisă (de exemplu „🌙 Raportul de seară”) ar rămâne în dreapta, ascunsă
   if (activa) activa.parentElement.scrollLeft += activa.getBoundingClientRect().left - activa.parentElement.getBoundingClientRect().left - 16;
-  const fn = { prezenta: filaPrezenta, sosire: filaSosire, teme: filaTeme, joc: filaJoc, expeditie: filaExpeditie, copii: filaCopii, anunturi: filaAnunturi, cereri: filaCereri, seara: filaSeara, luna: filaLuna, an: filaAn, observatii: filaObs, fisa: filaFisa, raport: filaRaport, acorduri: filaAcorduri, lunar: (l, x, y) => turaAS('filaLunar', l, x, y) }[fila] || filaPrezenta;
+  const fn = { prezenta: filaPrezenta, sosire: filaSosire, teme: filaTeme, joc: filaJoc, expeditie: filaExpeditie, copii: filaCopii, anunturi: filaAnunturi, cereri: filaCereri, seara: filaSeara, luna: filaLuna, an: filaAn, observatii: filaObs, fisa: filaFisa, raport: filaRaport, acorduri: filaAcorduri, album: (l, x) => albumJs('filaAlbum', l, x), lunar: (l, x, y) => turaAS('filaLunar', l, x, y) }[fila] || filaPrezenta;
   try { await fn(continut, g, d); } catch (e) { continut.replaceChildren(eroare(e.message)); }
 }
 
@@ -1166,7 +1169,7 @@ async function filaCopii(loc, g, d) {
       }),
       btn(t('🗑️ A plecat din grădiniță'), async () => {
         if (!confirm(`Scoateți-l pe ${numeCopil(c)}? Se șterg prezența, cererile și alergiile lui, iar linkul părintelui nu mai merge.`)) return;
-        try { await api.del(`${B}/${stare.org.id}/grupe/${g.id}/copii/${c.id}`); } catch (ex) { return err.replaceChildren(eroare(ex.message)); }
+        try { const r = await api.del(`${B}/${stare.org.id}/grupe/${g.id}/copii/${c.id}`); if (r.mesaj) alert(r.mesaj); } catch (ex) { return err.replaceChildren(eroare(ex.message)); }
         dl.close();
         await incarcaInfo();
         reincarca();
@@ -1426,6 +1429,7 @@ const hranaPagina = async (luna) => (await import('./plata.js')).hranaPagina(lun
 const unelte = () => ({ stare, B, app, t, LUNI, data, scurt, lei, numeLuna, lunaPlus, pagina, card, nota, eroare, btn, link, dialog, mesaj, mergi, pune, numeCopil, incarcaInfo, grupaPagina });
 const acorduriPagina = async () => (await import('./acorduri.js')).acorduriPagina(unelte());
 const filaAcorduri = async (loc, g, d) => (await import('./acorduri.js')).filaAcorduri(loc, g, d, unelte());
+const albumJs = async (ce, ...x) => (await import('./album.js'))[ce](unelte(), ...x); // 📷 albumul, 📦 copiii plecați
 const stimulentPagina = async () => (await import('./stimulent.js')).stimulentPagina(unelte());
 const pornirePagina = async () => (await import('./pornire.js')).pornirePagina(unelte());
 

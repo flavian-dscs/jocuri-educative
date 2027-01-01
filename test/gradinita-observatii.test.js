@@ -232,8 +232,15 @@ test('observațiile, fișa și ciorna: roluri, validare, goluri, niveluri, ciorn
     assert.ok(r.body.copii.find((c) => c.id === ana.id).salvata_la);
     assert.equal(r.body.copii.find((c) => c.id === matei.id).salvata_la, null);
 
-    // 🗑️ copilul scos din grădiniță: i se șterg și observațiile legate, fișele și ciorna
-    assert.equal((await sec('DELETE', `${U}/grupe/${gm}/copii/${ana.id}`)).status, 200);
+    // 🗑️ copilul scos din grădiniță: observațiile, fișele și ciorna rămân la „📦 Copiii plecați” (decizia lui Flavian,
+    // 01.01.2027; test/gradinita-pastrare.test.js), iar educatoarele nu-l mai văd în grupă
+    const scos = await sec('DELETE', `${U}/grupe/${gm}/copii/${ana.id}`);
+    assert.equal(scos.status, 200);
+    assert.equal(scos.body.sters, false);
+    assert.ok(one('SELECT COUNT(*) AS n FROM gr_fisa WHERE copil_id = ?', ana.id).n > 0);
+    assert.ok(!(await e1('GET', `${U}/grupe/${gm}/fisa`)).body.copii.some((c) => c.id === ana.id));
+    // „🗑️ Șterge acum” de la director: pleacă toate
+    assert.equal((await dir('DELETE', `${U}/plecati/${ana.id}`)).status, 200);
     assert.equal(one('SELECT COUNT(*) AS n FROM gr_fisa WHERE copil_id = ?', ana.id).n, 0);
     assert.equal(one('SELECT COUNT(*) AS n FROM gr_raport_ciorna WHERE copil_id = ?', ana.id).n, 0);
     assert.equal(one('SELECT COUNT(*) AS n FROM gr_observatie_copii WHERE copil_id = ?', ana.id).n, 0);

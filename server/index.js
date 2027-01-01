@@ -112,6 +112,8 @@ function createApp() {
   // picturile din atelier sunt imagini: pot trece de limita obișnuită
   app.post('/api/desene', express.json({ limit: '4mb' }));
   app.post(/^\/api\/familie\/copii\/\d+\/desene$/, express.json({ limit: '4mb' }));
+  // 📷 o fotografie în albumul grupei (micșorată de telefon, cel mult 600 KB, trimisă în base64)
+  app.post(/^\/api\/(gradinita|after-school)\/\d+\/grupe\/\d+\/album$/, express.json({ limit: '1mb' }));
   // PRIMII și biroul școlii: documentele se încarcă așa cum sunt (PDF, Word, Excel), până la 15 MB
   // (și cererile de documente PRIMII: modelul trimis de școală și documentul gata, încărcat de administratori)
   const INCARCARI = /^\/(orgs\/\d+\/(primii|birou)\/documente|orgs\/\d+\/primii\/cereri|platform\/primii\/cereri\/\d+\/rezultat)$/;
@@ -343,6 +345,8 @@ if (require.main === module) {
   setTimeout(memLic, 60e3).unref();
   setInterval(memLic, 6 * 3600e3).unref();
   require('./copii-siguranta').porneste(); // o copie de siguranță a bazei de date în fiecare zi
+  require('./gradinita-album').porneste(); // 📷 fotografiile albumelor mai vechi de un an se șterg singure
+  require('./gradinita-pastrare').porneste(); // 📦 copiii plecați: anunțul cu 45 de zile înainte, apoi ștergerea arhivei
   const N = require('./notificari');
   setInterval(() => N.rezumatSeara().catch((e) => console.error('Rezumat seara:', e.message)), 10 * 60e3).unref();
   // ✉️ familiile fără aplicație (pagina copilului): rezumatul zilei pe email, seara, cel mult unul pe zi
