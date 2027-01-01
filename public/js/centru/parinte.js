@@ -44,7 +44,8 @@ export async function parinte(app, cod, trimis = null, acordOk = null) {
   app.replaceChildren(h('div', { class: 'g-layout g-parinte' },
     h('header', { class: 'g-bara' }, h('span', { class: 'g-logo' }, tx('🧸 '), h('b', {}, copil.gradinita)), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-muted' }, copil.grupa), bara),
     h('main', { class: 'g-pagina' },
-      h('div', { class: 'g-titlu' }, h('h1', {}, `Bună ziua! Pagina lui ${copil.prenume}`), h('p', { class: 'g-muted' }, tx(`În ultimele 30 de zile: ${d.prezenta.prezente} zile la grădiniță${d.prezenta.absente ? `, ${d.prezenta.absente} ${d.prezenta.absente === 1 ? 'zi' : 'zile'} absent` : ''}.`))),
+      h('div', { class: 'g-titlu' }, h('h1', {}, `Bună ziua! Pagina copilului: ${copil.prenume}`), h('p', { class: 'g-muted' }, tx(`În ultimele 30 de zile: ${d.prezenta.prezente} zile la grădiniță${d.prezenta.absente ? `, ${d.prezenta.absente} ${d.prezenta.absente === 1 ? 'zi' : 'zile'} absent` : ''}.`))),
+      cuId('cereri', cereri(d, cod, reia, trimis)), // ✉️ sus, chiar sub titlu (Flavian, 01.01.2027): absența, învoirea, cine îl ia
       d.notificari ? notificariFamilie(h, { baza: `/api${B}/p/${encodeURIComponent(cod)}`, date: d.notificari, clasaCard: 'g-card', laSchimbare }) : null,
       deRaspuns ? acorduri(d, cod, reiaAcord, acordOk) : null,
       saptamana(d),
@@ -58,7 +59,6 @@ export async function parinte(app, cod, trimis = null, acordOk = null) {
       cuId('plata', plata(d)),
       optionale(d),
       deRaspuns ? null : acorduri(d, cod, reiaAcord, acordOk),
-      cuId('cereri', cereri(d, cod, reia, trimis)),
       meniu(d),
       acasa(d),
       aziAcasa(d),
@@ -179,7 +179,8 @@ function cereri(d, cod, reia, trimis) {
     h('div', { class: 'g-scurtaturi' }, ...d.tipuri.map((t) => h('button', { class: 'g-btn alb', type: 'button', onclick: () => alege(t) }, `${t.ic} ${t.nume}`))),
     trimis ? h('p', { class: 'g-ok', role: 'status' }, trimis) : null,
     loc,
-    d.cereri.length ? h('div', { class: 'g-lista' }, h('h3', {}, 'Ce ați trimis'), ...d.cereri.map((c) => h('article', { class: `g-cerere ${c.stare}` },
+    // sus pe pagină, istoricul stă strâns; se deschide singur cât o cerere așteaptă răspuns (sau imediat după trimitere)
+    d.cereri.length ? h('details', { class: 'g-lista', open: !!trimis || d.cereri.some((c) => c.stare === 'noua') }, h('summary', {}, h('b', {}, `Ce ați trimis (${d.cereri.length})`)), ...d.cereri.map((c) => h('article', { class: `g-cerere ${c.stare}` },
       h('div', { class: 'g-rand' }, h('b', {}, `${c.ic} ${c.tip_text}`), h('span', { class: 'g-spatiu' }), h('span', { class: `g-eticheta ${c.stare === 'rezolvata' ? 'verde' : c.stare === 'respinsa' ? 'rosu' : ''}` }, c.stare_text)),
       c.de ? h('p', {}, c.de === c.pana ? data(c.de) : `${scurt(c.de)} – ${scurt(c.pana)}`) : null,
       !AS && c.aviz ? h('p', { class: 'g-mic' }, '🩺 Copilul lipsește mai mult de 3 zile: la revenire, aduceți avizul epidemiologic de la medicul de familie.') : null,
@@ -283,7 +284,7 @@ function coduriPredare(d, cod, reia) {
     h('button', { class: 'g-btn alb', type: 'submit' }, '+ Fă un cod de o zi'));
   f.onsubmit = (e) => { e.preventDefault(); fa(() => api.post(`${baza}/zi`, Object.fromEntries(new FormData(f)))); };
   // ▦ codul și ca QR (animatorul îl scanează de pe telefonul persoanei, unde telefonul lui are cameră); 📤 codul de o zi se trimite
-  const qr = (x) => h('button', { class: 'g-btn alb mic', type: 'button', 'aria-label': `Codul lui ${x.nume} ca QR`, onclick: (e) => {
+  const qr = (x) => h('button', { class: 'g-btn alb mic', type: 'button', 'aria-label': `Codul ca QR: ${x.nume}`, onclick: (e) => {
     const b = e.currentTarget;
     const img = b.parentElement.querySelector('.g-qr-predare');
     if (img) return img.remove();

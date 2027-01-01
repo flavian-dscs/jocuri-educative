@@ -183,7 +183,7 @@ function conturiDemo(org) {
                                 WHERE s.gradinita_id = ? AND m.active = 1 AND u.active = 1 AND m.role IN ('director', 'secretariat', 'contabilitate') ORDER BY ${ordine}`, org.id)
     .map((x) => ({ id: x.id, nume: x.name, rol: `${ROL_DEMO[x.role]} · școala coordonatoare` }));
   const parinti = all('SELECT g.nume AS grupa, (SELECT c.id FROM gr_copii c WHERE c.grupa_id = g.id AND c.activ = 1 ORDER BY c.id LIMIT 1) AS copil FROM gr_grupe g WHERE g.org_id = ? AND g.activ = 1 ORDER BY g.id', org.id)
-    .filter((x) => x.copil).map((x) => { const c = one('SELECT prenume, token FROM gr_copii WHERE id = ?', x.copil); return { nume: `Părintele lui ${c.prenume}`, rol: x.grupa, link: `${AS ? '/after-school' : '/gradinita'}/p/${c.token}` }; });
+    .filter((x) => x.copil).map((x) => { const c = one('SELECT prenume, token FROM gr_copii WHERE id = ?', x.copil); return { nume: `Părintele copilului ${c.prenume}`, rol: x.grupa, link: `${AS ? '/after-school' : '/gradinita'}/p/${c.token}` }; });
   return { conturi: [...scoala, ...membri], parinti };
 }
 const inContDemo = (org, uid) => conturiDemo(org).conturi.some((c) => c.id === uid);
@@ -240,7 +240,7 @@ router.get('/:orgId', (req, res) => {
     pornire: G.eConducere(g) ? SM.rezumatPornire(g, BAZA) : undefined, // 🚀 trusa de pornire (directorul)
     zi, grupe, niveluri: AS ? { combinata: 'Grupa after-school' } : G.NIVELURI, programe: AS ? {} : G.PROGRAME, alergeni: G.ALERGENI, mese: AS ? MESE_AS : G.MESE, motive: G.MOTIVE, tipuri: G.tipuriPentru(tip), stari: G.STARI, zile_aviz: G.ZILE_AVIZ,
     inscrieri: I.are(g) && G.eAdmin(g) ? { noi: I.noi(g) } : null,
-    toate_grupele: G.eAdmin(g) || g.role === 'contabilitate' ? all('SELECT id, nume FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY nume', g.id) : undefined,
+    toate_grupele: G.eAdmin(g) || g.role === 'contabilitate' ? all(`SELECT id, nume FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY ${G.ORDINE_GRUPE()}`, g.id) : undefined,
   });
 });
 
@@ -336,7 +336,7 @@ router.get('/:orgId/grupe/:gid', (req, res) => {
   const alergii = G.veziAlergii(req.user, g, gr);
   res.json({
     grupa: G.grupaOut(gr, tip), alergii,
-    copii: G.copiiGrupei(gr.id).map((c) => G.copilOut(c, alergii, tip)),
+    copii: ((po) => G.copiiGrupei(gr.id).map((c) => ({ ...G.copilOut(c, alergii, tip), ...(po.get(c.id) || {}) })))(H.programOptionaleGrupa(g, gr)), // 📚 programul și opționalele (privată, after-school)
     atentionari: alergii ? G.atentionari(gr, G.azi()) : null,
   });
 });
@@ -773,6 +773,23 @@ router.delete('/:orgId/hrana/plati/:id', (req, res) => {
   const r = H.stergePlata(req.gradinita, Number(req.params.id));
   log(req.user.id, req.gradinita.id, `${CE}: plată ștearsă`, { luna: r.luna, copil: r.copil_id, suma: r.sters.suma / 100, zi: r.sters.zi, metoda: r.sters.metoda, document: r.sters.document });
   res.json(r);
+});
+// 🧾 chitanța tipărită (grădinița privată și after-school): setările (seria, datele centrului), emiterea și retipărirea
+router.put('/:orgId/hrana/chitante/setari', (req, res) => {
+  editHrana(req.gradinita);
+  const s = H.salveazaChitantaSetari(req.gradinita, req.body || {});
+  log(req.user.id, req.gradinita.id, `${CE}: setările chitanțelor`, { serie: s.serie, start: s.start });
+  res.json({ chitante: s });
+});
+router.get('/:orgId/hrana/plati/:id/chitanta', (req, res) => {
+  veziHrana(req.gradinita);
+  res.json(H.chitantaPlatii(req.gradinita, Number(req.params.id)));
+});
+router.post('/:orgId/hrana/plati/:id/chitanta', (req, res) => {
+  editHrana(req.gradinita);
+  const c = H.emiteChitanta(req.user, req.gradinita, Number(req.params.id));
+  if (!c.deja) log(req.user.id, req.gradinita.id, `${CE}: chitanță emisă`, { serie: c.serie, nr: c.nr, suma: c.suma / 100, plata: Number(req.params.id) });
+  res.status(c.deja ? 200 : 201).json(c);
 });
 // 🧾 exportul pentru facturare: un rând pe fiecare poziție (abonament, masă, report, opționale, reduceri), pentru SmartBill / Oblio
 router.get('/:orgId/hrana/luna/:luna/facturare.csv', (req, res) => {

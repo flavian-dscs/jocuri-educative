@@ -236,11 +236,19 @@ test('înscrierile: formularul public, portalul, acceptarea, starea, păstrarea'
     assert.equal((await rec('DELETE', `/api/after-school/${asId}/inscrieri/${b}`)).status, 200);
     assert.equal(one('SELECT COUNT(*) AS n FROM gr_inscrieri WHERE id = ?', b).n, 0);
 
-    // 🧹 păstrarea: cererile închise de peste 6 luni se șterg; cele deschise și cele închise recent rămân
+    // 🧹 păstrarea (Flavian, 01.01.2027): cererile închise de peste 6 luni se șterg, iar cele deschise trimise acum mai bine de
+    // 6 luni la fel (și cele de pe lista de așteptare); cele închise recent și cele deschise mai noi rămân
+    run("UPDATE gr_inscrieri SET created_at = datetime('now', '-5 months') WHERE id = ?", e); // retrasă recent, trimisă acum 5 luni: rămâne
+    assert.equal(one('SELECT stare FROM gr_inscrieri WHERE id = ?', c).stare, 'asteptare');
+    // ziua ștergerii, în listă: închisă = de la închidere, deschisă = de la trimitere (lista curăță și ea, la deschidere)
+    run("UPDATE gr_inscrieri SET created_at = datetime('now', '-5 months', '-20 days') WHERE id = ?", c);
+    r = await rec('GET', `/api/after-school/${asId}/inscrieri`);
+    assert.equal(r.body.cereri.find((x) => x.id === c).se_sterge_la, one("SELECT date(created_at, '+6 months') AS z FROM gr_inscrieri WHERE id = ?", c).z);
+    assert.equal(r.body.cereri.find((x) => x.id === e).se_sterge_la, one("SELECT date(inchis_la, '+6 months') AS z FROM gr_inscrieri WHERE id = ?", e).z);
     run("UPDATE gr_inscrieri SET inchis_la = datetime('now', '-7 months') WHERE id IN (?, ?)", d, a);
-    run("UPDATE gr_inscrieri SET created_at = datetime('now', '-2 years') WHERE id = ?", c); // pe listă de mult: rămâne
-    assert.equal(I.curata(), 2);
-    assert.deepEqual(all('SELECT id FROM gr_inscrieri WHERE org_id = ? ORDER BY id', asId).map((x) => x.id), [c1.id, c, e].sort((x, y) => x - y));
+    run("UPDATE gr_inscrieri SET created_at = datetime('now', '-2 years') WHERE id = ?", c); // pe listă de 2 ani: se șterge
+    assert.equal(I.curata(), 3);
+    assert.deepEqual(all('SELECT id FROM gr_inscrieri WHERE org_id = ? ORDER BY id', asId).map((x) => x.id), [c1.id, e].sort((x, y) => x - y));
     assert.ok(one('SELECT id FROM gr_copii WHERE id = (SELECT copil_id FROM gr_inscrieri WHERE id = ?)', c1.id), 'copilul acceptat rămâne în grupă');
 
     // 🔄 link nou: cel vechi nu mai merge; oprite: formularul refuză

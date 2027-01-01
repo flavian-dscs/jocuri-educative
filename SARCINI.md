@@ -20,12 +20,15 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
    - ✅ 01.01.2027: toate cele 332 de fraze fixe noi sunt înregistrate (vocea lui Kooli, 3 runde + 7 una câte una, ~12.200 credite; „steluța ⭐?” refăcută fără „ce număr”). Rămân ~3.900 credite până la 30.01, pentru corecturi.
 3. **Bipo este fată.** Stilul 2D al serialului rămâne de ales.
 4. Propunerile pentru portalul grădiniței: **da la toate** („✉️ Către educatoare” mai sus, grupele mică → mijlocie → mare, „N cereri noi” deschide fila Cereri, formule fără genitiv, confirmare la „Am terminat” și „✕”, comprimarea fișierelor pe server).
+   ✅ (val4a, după v149) Toate făcute; comprimarea nu mai era nevoie: Render (prin Cloudflare) trimite deja JS/CSS comprimate (verificat pe 31.12: `content-encoding: br` la `portal.js`), deci nu am pus a doua comprimare în Express. Portalul nu are încărcări de poze.
 5. Pozele grupei și albumul: **pe serverul nostru din UE**, păstrate un an.
 6. Observațiile și fișele copiilor: **se șterg doar după ce familiei (și grădiniței) li s-a spus să-și salveze arhiva** (după sfârșitul anului școlar următor plecării).
 7. Tura de preluare de la școli: de explicat din nou (întrebarea n-a fost clară).
 8. Codul centrului, 10 credite = o lună gratuită: **nu încă** (nu se confirmă acum).
 9. Cererile vechi de înscriere: **se șterg după 6 luni**.
+   ✅ (val4a, după v149) Și cele rămase deschise (nouă, contactată, pe lista de așteptare) se șterg la 6 luni de la trimitere (cele închise, ca până acum, la 6 luni de la închidere); cu o lună înainte cererea arată ziua; scris pe pagină, pe formular și în confidențialitate. Plus emailurile (centrul și familia).
 10. **Chitanța tipărită** la plăți: da.
+   ✅ (val4a, după v149) „🧾 Chitanță” lângă fiecare plată (grădinița privată și after-school): seria și numerele centrului, suma în cifre și în litere, două exemplare pe A4. De verificat de Flavian (cu un contabil): dacă centrele pot folosi chitanțe tipărite din aplicație fără casă de marcat.
 11. Trecerea de la /mici la școlari: **la 6 ani copilul trece singur**, cu tot ce are, fără să-l adauge părintele din nou.
     ✅ Făcut (nepublicat, 01.01.2027): `server/trecere-cp.js`, `public/js/trecere-cp.mjs`, `test/trecere-cp.test.js`; manual
     `familie-mici-clasa-pregatitoare` și `familie-de-la-mici`. Pe 15 septembrie copilul de 6 ani trece singur (la prima intrare
@@ -279,7 +282,11 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   ținte de 44 px pe ecranele tactile; mesaje după „Salvează meniul”, „Copiază din săptămâna trecută”, salvarea grupei, „Trimite
   toate rapoartele gata” și după cererile părinților; confirmare la „🔄 Refă datele demo”; ziua României la „Arată copiilor” și
   „Jocul grupei”; numele fișierului „Pentru Excel”; erorile de rețea afișate; „🗓️ Anul grupei” încărcat la nevoie (−8 KB la pornire).
-- [ ] **De hotărât (Flavian)**, propuneri neimplementate: pe pagina părintelui, butoanele „✉️ Către educatoare” (absență,
+- [x] ✅ (val4a, după v149; Flavian 01.01.2027: „da la toate”) „✉️ Către educatoare” chiar sub titlu (și „Ce ați trimis” strâns,
+  deschis singur cât o cerere așteaptă), grupele mică → mijlocie → mare (after-school: după clasa cea mai mică din grupă), eticheta
+  „✉️ N cereri noi →” deschide fila Cereri, „Pagina copilului: Ana”, „Alergiile copilului: Ana”, „Scoateți copilul din grupă: …”,
+  notificarea „🌙 Ziua la grădiniță: Ana”, confirmarea la ✓ și ✕ din „Anul grupei”; comprimarea: Render o face deja (br/gzip).
+  Propunerile de dinainte: pe pagina părintelui, butoanele „✉️ Către educatoare” (absență,
   învoire, cine îl ia) mai sus, chiar sub titlu (acum sunt după anunțuri, la ~2 ecrane pe telefon); grupele în ordinea mică →
   mijlocie → mare (acum alfabetic: „mare” e prima); eticheta „✉️ N cereri noi” de pe prima pagină să deschidă direct fila
   Cereri; „Pagina lui Ana” / „Alergiile lui Ana” sună nefiresc la fete (ar trebui „Pagina Anei”): o formulă fără genitiv
@@ -462,6 +469,11 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
       30 de căutări ale stării la 10 minute/IP. Totul în memorie, fără servicii din afară.
     - Rămase pentru mai târziu: email/notificare către centru la o cerere nouă și către familie la schimbarea stării (după X1);
       reînscrierea pentru anul următor; ștergerea automată a cererilor rămase pe listă foarte mult timp (de hotărât un termen).
+      ✅ (val4a, după v149) Emailurile: la o cerere nouă, către director și secretariat (doar prenumele, programul și luna);
+      către familie, dacă a scris o adresă: confirmarea cu codul, apoi la o stare nouă sau la un mesaj nou (notițele, nu). Nu pleacă
+      de la centrele demo. Ștergerea: 6 luni și pentru cele deschise (decizia lui Flavian, 01.01.2027).
+      [ ] Reînscrierea pentru anul următor rămâne de făcut (e un flux nou: familiile copiilor de acum confirmă locul pentru
+      septembrie, cu termen, apoi locurile rămase intră la înscrieri; are nevoie de o hotărâre: cine o pornește și până când).
 - [x] **🎪 Joacă la Acasă 3–6 ani** (din analiza pieței, propunerile #4–#9, v138): 7 jocuri originale fără voce nouă: puzzle
   (și din pictura copilului), umbre, perechi cu sunet, orchestra cu „ecoul”, Mișcă-te ca…, Statuile (🖥️ pe proiector), Misiuni
   prin casă (timpul de căutat nu intră în minute). Hotărâri mele, de confirmat: o singură căsuță nouă (🎪) în loc de 7 pe ecranul
@@ -774,6 +786,13 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
   - [ ] Rămân pentru mai târziu: opționalele și programul și în fișa copilului din grupă (acum sunt în tabelul lunii și în
     „👥 Copiii înscriși”); chitanța tipărită din aplicație (ar fi un document oficial: nu o facem fără hotărârea lui Flavian);
     remindere pentru restanțe (notificările nu sunt gata).
+    ✅ (val4a, după v149) Programul și opționalele (doar numele) sub fiecare copil, în fila „👧 Copiii” a grupei; le vede și
+    educatoarea / animatorul (fără prețuri). ✅ Chitanța tipărită (decizia lui Flavian, 01.01.2027): „🧾 Chitanță” lângă plată, la
+    grădinița privată și la after-school (nu la grădinița de stat). Decizii luate de mine: seria implicită = inițialele centrului,
+    numerele la rând pe serie (primul număr se poate alege), datele centrului (denumirea, CUI, sediul) la „🧾 Chitanțele”;
+    chitanța păstrează datele de la emitere; o plată ștearsă își anulează chitanța și numărul nu se refolosește; dacă plata nu avea
+    nr. de document, primește „SERIE NR” (îl vede familia). Emit directorul/administratorul și contabilitatea; secretariatul /
+    recepția doar retipărește. Rămân: remindere pentru restanțe.
 - [x] D. Jocul „după teme” pe grupe amestecate (fila „🎲 După teme” la after-school; codurile de la centru sunt gata în AS5).
   Decizii luate de mine: steluțele sunt ale echipei și nu se salvează (fără clasamente, fără date noi despre copii); 15 minute
   pe tabletă, apoi un joc fără ecran; întrebările doar din lecțiile De bază, fără cele cu sunet; fără vocea dispozitivului

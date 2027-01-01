@@ -61,7 +61,7 @@ function formular(app, cod, d) {
     // 🪤 capcana pentru roboți: un om nu o vede și nu o completează
     h('div', { class: 'g-capcana', 'aria-hidden': 'true' }, h('label', {}, 'Nu completați acest câmp', h('input', { name: 'site_web', tabindex: '-1', autocomplete: 'off' }))),
     h('label', { class: 'g-bifa g-acord' }, h('input', { type: 'checkbox', name: 'acord', required: true }),
-      h('span', {}, `Sunt de acord ca ${c.name} să mă contacteze la telefonul sau la emailul de mai sus, pentru această cerere de înscriere. Datele se folosesc doar pentru înscriere; cererile închise se șterg după 6 luni. `,
+      h('span', {}, `Sunt de acord ca ${c.name} să mă contacteze la telefonul sau la emailul de mai sus, pentru această cerere de înscriere. Datele se folosesc doar pentru înscriere; cererea se șterge după 6 luni (de la trimitere sau, dacă s-a încheiat, de la încheiere). `,
         h('a', { href: '/confidentialitate#inscrieri', target: '_blank', rel: 'noopener' }, 'Politica de confidențialitate'))),
     h('p', { class: 'g-mic' }, 'Nu vă cerem CNP-ul, data nașterii sau adresa copilului. Vă rugăm să nu scrieți în mesaj date despre sănătate.'),
     err,

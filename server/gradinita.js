@@ -211,11 +211,17 @@ function accesGradinita(user, orgId, tip = 'gradinita') {
   return { ...o, tip: t, role: m.role };
 }
 
+/**
+ * Ordinea grupelor (Flavian, 01.01.2027): grupa mică → mijlocie → mare → combinată; la after-school (toate au același nivel),
+ * după clasa cea mai mică a copiilor din grupă (CP, I, …); apoi după nume. `a` = numele (sau aliasul) tabelului gr_grupe.
+ */
+const ORDINE_GRUPE = (a = 'gr_grupe') => `CASE ${a}.nivel WHEN 'mica' THEN 0 WHEN 'mijlocie' THEN 1 WHEN 'mare' THEN 2 ELSE 3 END,
+  COALESCE((SELECT MIN(oc.clasa) FROM gr_copii oc WHERE oc.grupa_id = ${a}.id AND oc.activ = 1), 9), ${a}.nume COLLATE NOCASE, ${a}.id`;
 const eConducere = (g) => g.role === 'director';
 const eAdmin = (g) => ['director', 'secretariat'].includes(g.role);
 /** Grupele pe care le vede utilizatorul: directorul și secretariatul pe toate, educatoarea pe ale ei. */
 function grupeleVazute(user, g) {
-  const toate = all('SELECT * FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY nume', g.id);
+  const toate = all(`SELECT * FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY ${ORDINE_GRUPE()}`, g.id);
   if (eAdmin(g)) return toate;
   if (g.role !== 'profesor') return [];
   const ale = new Set(all('SELECT grupa_id FROM gr_grupa_educatoare WHERE user_id = ?', user.id).map((r) => r.grupa_id));
@@ -561,7 +567,7 @@ function paginaParinte(c) {
 module.exports = {
   ETICHETA_ROL, ROLURI_AJUTOR, TIPURI_ORG, ETICHETE, BAZA, CLASE, eticheta, textAS, tipValid, clasaValida, clasaDinText, NIVELURI, PROGRAME, ALERGENI, MESE, MOTIVE, TIPURI, STARI, ZILE_AVIZ,
   azi, eData, ziPlus, luniDin, curat, nume1, tokenNou, listaAlergeni,
-  gradiniteleMele, accesGradinita, eConducere, eAdmin, grupeleVazute, grupa, veziAlergii, grupaOut, salveazaGrupa,
+  gradiniteleMele, accesGradinita, ORDINE_GRUPE, eConducere, eAdmin, grupeleVazute, grupa, veziAlergii, grupaOut, salveazaGrupa,
   copilOut, copiiGrupei, copilDinGrupa, adaugaCopil, varstaValida, citesteImport,
   prezentaZi, noteazaPrezenta, prezentaLuna, zileAbsentInainte,
   anunturiCopil, anunturiGrupa, anuntNou, cerereOut, cerereNoua,
