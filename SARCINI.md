@@ -1461,8 +1461,20 @@ Rămase (nu opresc publicarea):
 - Decizii propuse: intrăm prin învățătoare (45 de zile gratuit), reclame 3.000 lei/lună în ian–feb ca test, campania mare în aug–sep;
   măsurăm conturile care predau 3 lecții, nu click-urile; fără Pixel/Analytics în aplicație (politica promite „fără cookie-uri de urmărire”),
   ci coduri UTM salvate la cont + „De unde ați aflat de noi?”; nicio reclamă către copii.
-- [ ] Până pe 10 ianuarie (eu, după OK): robots.txt, sitemap.xml, titlul și descrierea paginii pentru acasă, UTM la crearea contului,
-  întrebarea „De unde ați aflat de noi?” (cu manualul), 10 clipuri de 30 de secunde cu textele postărilor.
+- [x] ✅ Până pe 10 ianuarie (OK pe 01.01.2027), făcut: robots.txt (fără linkurile de invitație, confirmare, diplome) și sitemap.xml
+  (doar paginile publice, cu „Încercați gratuit”), adresa canonică www.jocuri.dscs.ro; titlu, descriere, canonical și imagine de
+  distribuire la pagina pentru acasă, descrieri la Siguranță, Termeni, Confidențialitate; codurile UTM din link se țin minte în fila
+  deschisă (fără cookie) și se salvează la contul nou (familie, „Încercați gratuit”, colegul invitat, invitațiile), plus
+  „De unde ați aflat de noi?” (opțional, o atingere) la înscrierea familiei și a școlii; tabelul „📣 De unde vin conturile noi” la
+  Platformă → Statistici; o frază în Confidențialitate; manualul (familie, școală). 10 clipuri verticale de 30 s, din aplicația demo,
+  cu textele mari și finalul sKOOLplay: `docs/reclame/clipuri-30s/` (se refac cu `node scripts/clipuri-reclame.mjs`), cu textele
+  postărilor, hashtag-urile și linkurile cu UTM în `postari.md`.
+  - Decizii luate de mine: la grădinițe și after-school nu există înscriere făcută de centru (le face administratorul platformei),
+    deci întrebarea e doar la familie și la școală; la invitații, sursa se trece singură „Linkul de invitație al unui coleg”;
+    textele postărilor le-am scris eu din plan (planul nu avea lista lor); clipurile pentru grădiniță și after-school trimit la
+    /despre și la „scrieți-ne”, pentru că acestea nu au încă o pagină publică a lor.
+  - [ ] De hotărât (Flavian): o pagină publică pentru grădinițe și una pentru after-school (acum linkul lor duce la /despre, care
+    vorbește despre școli); clipul 01 trimite la /incercati-gratuit, care merge doar cu înscrierea școlilor pornită (`SCOLI_GRATUIT=da`).
 - [ ] Flavian, pe 11 ianuarie: pagina de Facebook, Instagram, TikTok (același nume), Google Search Console, Meta Business; bugetul de reclame.
 - [ ] Mai târziu: paginile publice pe clase, materii și lecții (SEO); adresa principală de marcă; imaginea de distribuire 1200 × 630.
 
