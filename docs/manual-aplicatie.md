@@ -324,6 +324,22 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
 
 ## Ce e nou
 
+### v150 (publicată pe 01.01.2027): chitanța, albumul grupei, arhiva copiilor plecați, trecerea la CP, vocea lui Kooli
+
+- 🧾 **Chitanța tipărită** (grădinița privată, after-school): lângă fiecare plată, cu seria și numerele centrului, suma în litere,
+  două exemplare pe A4; numărul unei plăți șterse nu se refolosește; setările în „🧾 Chitanțele”.
+- 📷 **Albumul grupei** (grădiniță, after-school): fotografiile pe serverul nostru din UE, micșorate și fără EXIF, 365 de zile; se bifează
+  copiii din poză, doar cei cu acordul „Fotografii în albumul grupei”; familiile cu acord le văd și le descarcă, fără numele altor copii.
+- 📦 **Copiii plecați** (grădiniță): observațiile, fișele și ciornele rămân până la 1 septembrie de după anul școlar următor; anunțul cu
+  45 de zile înainte (familie și director), ștergerea la cel puțin 30 de zile după anunț; arhiva .zip pentru familie și pentru director.
+- 🗑️ **Înscrierile**: cererile se șterg după 6 luni, și cele deschise; emailuri la cerere nouă (centrului) și la fiecare stare (familiei).
+  Portalul: „Către educatoare/animator” sus, grupele în ordine, „N cereri noi →” deschide Cereri, confirmări în „Anul grupei”,
+  programul și opționalele în fila „Copiii”, formulări fără genitiv („Pagina copilului: Ana”).
+- 🎒 **Trecerea de la cei mici la clasa pregătitoare** (acasă): propunerea din 1 iunie, trecerea singură pe 15 septembrie, cu tot ce are
+  copilul; amânarea cu un an; „🧸 De la cei mici” și întoarcerea cât e la CP.
+- 🔊 **Vocea lui Kooli**: 332 de fraze noi (ghicitori, Cercetaș, jocurile de masă, integrame); lupul și albina din Muzeu mai tare.
+- 📅 **Forexebug**: în ianuarie se deschide pe anul trecut.
+
 ### v149 (publicată pe 01.01.2027): 7 jocuri noi, Ghicitori, Cercetaș, Citesc cu voce tare, maghiara, emailuri, tabăra
 
 - 🎓 **Școala jocurilor** (acasă): 🧩 Integrame pe clase și materii (50 de niveluri pe clasă și materie, cu poze la grădiniță) și șase

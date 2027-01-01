@@ -5,6 +5,44 @@
 // Textele cu **îngroșat** se scriu îngroșat.
 
 export const NOI = {
+  150: {
+    data: '01.01.2027',
+    scoala: [
+      '📅 **Forexebug se deschide în ianuarie pe anul trecut**: atunci au termen raportările pe decembrie și cele anuale. Din februarie, pe anul în curs; cu ‹ › treceți oricând la alt an.',
+      '🔊 **Kooli vorbește cu vocea lui** și la ghicitorile și fișele Cercetaș de pe tablă.',
+    ],
+    gradinita: [
+      '🧾 **Chitanța tipărită** la grădinița privată: lângă plată, cu seria și numărul grădiniței, suma în litere, două exemplare pe o foaie A4.',
+      '📷 **Albumul grupei**: fotografiile stau pe serverul nostru din UE și se șterg singure după un an. Bifați copiii din poză; cei fără acordul familiei nu pot fi bifați.',
+      '👪 **Familiile cu acordul dat văd albumul** pe linkul copilului și pot descărca fotografiile, fără numele altor copii.',
+      '📦 **Copiii plecați** (director): observațiile, fișele și ciornele se păstrează până după anul școlar următor, apoi se șterg, doar după ce familia și directorul au primit anunțul cu 45 de zile înainte. Familia își descarcă arhiva (.zip, de tipărit).',
+      '✉️ **„Către educatoare” stă sus** pe pagina părinților; grupele apar în ordinea mică → mijlocie → mare; „✉️ N cereri noi →” deschide fila Cereri; ✓ și ✕ din „🗓️ Anul grupei” cer confirmare.',
+      '🗑️ **Cererile de înscriere se șterg după 6 luni**, și cele rămase deschise; grădinița și familia primesc emailuri la cerere nouă și la fiecare stare nouă.',
+      '👧 **Programul și opționalele** fiecărui copil, în fila „Copiii” (grădinița privată).',
+    ],
+    afterSchool: [
+      '🧾 **Chitanța tipărită** a fiecărei plăți, din „💳 Încasările” → „💵 Plățile”: seria centrului, suma în litere, două exemplare pe A4.',
+      '📷 **Albumul grupei**, cu aceleași reguli: acordul familiei pe fiecare copil, fotografii micșorate, ștergere după un an; familiile le văd și le descarcă.',
+      '✉️ **„Către animator” e primul card** pe pagina părinților; grupele în ordinea claselor; „✉️ N cereri noi →” deschide fila Cereri.',
+      '🗑️ **Cererile de înscriere se șterg după 6 luni**, cu emailuri la cerere nouă și la schimbarea stării; programul și opționalele sub fiecare copil.',
+    ],
+    familie: [
+      '🎒 **La 6 ani, copilul de la cei mici trece singur la clasa pregătitoare** pe 15 septembrie, cu tot ce are: bănuți, album, „Gata pentru CP”, povești, construcții, ora de culcare, minutele pe zi.',
+      '🧸 **Din 1 iunie, în zona părintelui**: „… începe clasa pregătitoare”, cu „Începe acum” sau „Mai rămâne la cei mici un an”; după trecere, „🧸 De la cei mici” și fila „🌼 De la cei mici” în „📒 Albumul meu”.',
+      '🔊 **Kooli vorbește cu vocea lui** la ghicitori, Cercetaș, jocurile de masă și integrame (332 de fraze noi).',
+      '🐺 **Lupul și albina din Muzeu se aud mai tare.**',
+      '✉️ **Cererea de înscriere** la o grădiniță sau un after-school: confirmarea cu codul vine și pe email, la fel fiecare stare nouă.',
+    ],
+    deTestat: [
+      'After-school demo: „💳 Încasările”, luna trecută → „💵 Plățile” → „🧾 Chitanță” → „🖨️ Tipărește”: o foaie A4, două exemplare, suma în litere corectă? Apoi ștergeți plata: următorul număr nu îl refolosește.',
+      'Grădinița demo, ca educatoare: „📷 Albumul” → încărcați 2–3 poze din telefon; copiii fără acord apar dezactivați. Pe linkul unui părinte cu acord, albumul și descărcarea.',
+      'Grădinița demo, ca director: „📦 Copiii plecați” → Horia → „📦 Arhiva (.zip)”; deschideți arhiva.html și tipăriți.',
+      'Grădinița demo: grupele mică → mijlocie → mare; „✉️ 3 cereri noi →” deschide Cereri; pagina părintelui are „Către educatoare” sus.',
+      'Acasă, un copil de 6 ani la cei mici: cardul „🎒 … începe clasa pregătitoare”, apoi „Începe acum”: apare la CP cu aceiași bănuți; ✏️ Modifică → „↩️ Mai rămâne la cei mici”.',
+      'Acasă: 🎓 Damele sau Moara și 🤔 Ghicitori: Kooli vorbește cu vocea lui (fără vocea telefonului).',
+      'Contabilitate → 📅 Forexebug: arată „Anul 2026”, cu raportările pe decembrie; săgeata › duce la 2027.',
+    ],
+  },
   149: {
     data: '01.01.2027',
     scoala: [
