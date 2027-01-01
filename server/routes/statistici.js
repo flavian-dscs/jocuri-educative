@@ -22,5 +22,7 @@ pub.post('/stat', (req, res) => {
 
 const admin = express.Router();
 admin.get('/statistici', requireSuperadmin, (req, res) => res.json(S.raport(req.query.zile)));
+// 📣 „De unde vin conturile noi”: codurile UTM și răspunsurile la „De unde ați aflat de noi?” (server/sursa-cont.js)
+admin.get('/statistici/surse', requireSuperadmin, (req, res) => res.json(require('../sursa-cont').raport(req.query.zile)));
 
 module.exports = { pub, admin };

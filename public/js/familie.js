@@ -1,6 +1,7 @@
 // Aplicația pentru familii: contul părintelui, profilurile copiilor, zona părintelui (cu PIN),
 // drumul lecțiilor (deblocate pe rând) și lecțiile propriu-zise.
 import { h, cuOchi, alCui } from './ui.js';
+import { intrebareDeUnde, uitaSursa, tineMinteGoogle, trimiteDupaGoogle } from './de-unde.js';
 import { carligPremium } from './stat.js';
 import { avatar, avatarSVG } from './avatar.js';
 import { hartaEl, iconMaterie } from './harta.js';
@@ -233,6 +234,7 @@ async function porneste() {
   if (resetare) return parolaNoua(resetare);
   if (!EU.parinte) return intrare();
   window.Limba?.cont(EU.parinte.limba, 'familie');
+  trimiteDupaGoogle((sursa) => api('/sursa', { sursa })); // 📣 contul abia făcut cu Google: codul UTM și răspunsul ales
   ascultaFamilia(); // ⚔️ invitațiile la duelul live părinte–copil, pe orice ecran
   const plata = new URLSearchParams(location.search).get('plata');
   if (plata) {
@@ -310,18 +312,21 @@ function intrare(tab = 'nou') {
   const acord = h('input', { type: 'checkbox', name: 'acord', required: true });
   // Google nu permite autentificarea din aplicații încorporate (WebView), deci în aplicație o ascundem
   const google = EU?.google && !window.APLICATIE ? h('a', { class: 'f-btn google', href: '/api/familie/google' }, h('b', { style: { color: '#4285f4' } }, 'G'), 'Continuă cu Google') : null;
+  // 📣 „De unde ați aflat de noi?” (opțional), doar la contul nou; pleacă odată cu contul, împreună cu codul UTM al linkului
+  const deUnde = nou ? intrebareDeUnde('familie') : null;
   if (google && nou) {
     google.onclick = (ev) => {
       if (!acord.checked) {
         ev.preventDefault();
         mesaj.replaceChildren(eroare('Bifează mai întâi că ești de acord cu Termenii și Politica de confidențialitate.'));
-      }
+      } else tineMinteGoogle(deUnde.valoare());
     };
   }
   const f = h('form', { class: 'f-form' },
     nou ? h('label', {}, 'Numele dumneavoastră', h('input', { name: 'name', autocomplete: 'name', placeholder: 'ex. Maria Popescu' })) : null,
     h('label', {}, 'Email', h('input', { name: 'email', type: 'email', autocomplete: 'email', required: true })),
     h('label', {}, 'Parola', cuOchi(h('input', { name: 'password', type: 'password', autocomplete: nou ? 'new-password' : 'current-password', required: true, minLength: nou ? 8 : undefined, placeholder: nou ? 'cel puțin 8 caractere' : '' }))),
+    deUnde?.el,
     nou ? h('label', { class: 'f-acord' }, acord, h('span', {}, 'Sunt părintele sau tutorele copiilor pe care îi adaug și sunt de acord cu ', h('a', { href: '/termeni', target: '_blank' }, 'Termenii'), ' și cu ', h('a', { href: '/confidentialitate', target: '_blank' }, 'Politica de confidențialitate'), '.')) : null,
     h('button', { class: 'f-btn', type: 'submit' }, nou ? 'Creează contul' : 'Intră în cont'),
     nou ? null : h('button', { type: 'button', class: 'f-link', onclick: () => amUitat() }, 'Am uitat parola'),
@@ -329,9 +334,10 @@ function intrare(tab = 'nou') {
   f.onsubmit = async (ev) => {
     ev.preventDefault();
     const v = Object.fromEntries(new FormData(f));
-    if (nou) v.acord = acord.checked;
+    if (nou) Object.assign(v, { acord: acord.checked, sursa: deUnde.valoare() });
     try {
       await api(nou ? '/inscriere' : '/login', v);
+      if (nou) uitaSursa();
       history.replaceState(null, '', '/familie');
       porneste();
     } catch (e) {

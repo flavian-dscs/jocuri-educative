@@ -126,7 +126,8 @@ aplicația.”
 6. **Pontajul**: vezi articolele de mai jos
    - ✍️ Semnarea pontajului de director și retragerea semnăturii (`birou-pontaj-semnez`)
 7. **Familia (aplicația de acasă)**: manualul de acasă, separat (`art-familie.js`, din v128; din v135 nu mai e în manualul școlii)
-   - Contul de familie și primul copil; PIN-ul părintelui
+   - Contul de familie și primul copil; PIN-ul părintelui; „De unde ați aflat de noi?” (opțional, o atingere) și codul UTM al
+     linkului, păstrat doar în fila deschisă (sessionStorage, fără cookie) și salvat în cont odată cu el (`familie-cont-nou`)
    - Timpul pe zi și ora de culcare (`familie-timp`: culcarea de la 19:00 la 22:00, trezirea 6:00–8:00, implicit 7:00; ecranul „Noapte bună”
      cu cel mult 3 povești de noapte bună în seara aceea; manualul spune exact ce e pe ecran, testarea E-11)
    - Setările copilului (jocul în direct cu prietenii, 🎤 Repetarea la microfon); camerele în direct: musafirii care nu sunt
@@ -173,6 +174,10 @@ aplicația.”
      la cei mici, în 🎪 Joacă: ghicitoarea în bula lui Kooli și desenul de atins (`familie-mici-ghicitori`) (după v148)
    - 🏕️ Cercetaș (6–10 ani și căsuța 🏕️ de la /mici): fișe cu desene, clipuri scurte, mini-test, insigna temei (bănuți doar la școlari, o dată pe temă, cel mult 4 pe zi), „🌲 Cercetașul de weekend” și „✓ Am făcut-o” în zona părintelui (`familie-cercetas`, după v148)
 8. **Invită un coleg** și perioada gratuită a școlii
+   - 🏫 „Încercați gratuit” (/incercati-gratuit): școala din listă, datele învățătorului, „De unde ați aflat de noi?” (opțional) și
+     codul UTM al linkului, salvate în cont; colegii veniți cu linkul de invitație nu primesc întrebarea (`scoala-incercati-gratuit`)
+   - 📣 În panoul platformei, la „📈 Statistici de utilizare”, cardul „📣 De unde vin conturile noi”: conturile pe sursa UTM (cu
+     campaniile) și pe răspuns, familii / școli / centre, în perioada aleasă și de la început, fără conturile demo (`server/sursa-cont.js`)
 9. **Contul meu**: date, parolă, notificări
    - 🌐 Cum schimb limba aplicației (`scoala-limba`, `familie-limba`, `gradinita-limba`, `after-school-limba`): maghiara e tradusă aproape toată, după glosarul din `docs/limbi.md`; nota din articol: o citește un vorbitor nativ înainte să o folosească școlile; la școală, textul documentelor oficiale (adeverințe, articole bugetare) rămâne în română
 10. **Ce e nou** (pe versiuni)
