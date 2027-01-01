@@ -686,6 +686,39 @@ export default [
     ],
   },
   {
+    id: 'after-school-album',
+    titlu: 'Cum pun fotografii în albumul grupei?',
+    roluri: ['profesor', 'director'],
+    pagini: [],
+    cuvinte: 'album poze fotografii foto grupa incarc telefon descarc sterg acord fotografii familii parinti un an 365 zile server ue bifez copiii',
+    pasi: [
+      'Administratorul pune întâi acordul „Fotografii în albumul grupei” la **✍️ Acordurile părinților**. Fără el, albumul nu se folosește.',
+      'Deschideți grupa și alegeți fila **📷 Albumul**.',
+      'Alegeți fotografiile la **📷 Fotografiile** (cel mult 10 odată) și bifați fiecare copil care apare. Copiii fără acord sunt gri („🚫 fără acord”) și nu pot fi bifați; pentru o construcție sau sala, bifați „În fotografii nu apare niciun copil”.',
+      'Apăsați **📤 Încarcă**. Telefonul micșorează fotografiile, apoi apar în album.',
+    ],
+    note: [
+      'Un copil fără acordul familiei nu trebuie să apară în fotografie: dacă apare, alegeți altă fotografie. Fără răspuns înseamnă „Nu”.',
+      'Fotografiile stau pe serverul aplicației, în Uniunea Europeană, și se șterg singure după 365 de zile (data e sub fiecare). Le văd animatorii grupei, administratorul și familiile din grupă care au dat acordul.',
+      'Dacă o familie își retrage acordul, fotografiile cu copilul ei apar cu „🙈 Ascunsă de familii”: apăsați **🗑️ Șterge**. Cu **⬇️ Descarcă** luați fotografia.',
+    ],
+  },
+  {
+    id: 'after-school-album-parinte',
+    titlu: 'Cum văd albumul grupei cu fotografii?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'parinte album poze fotografii grupa vad descarc copilul meu apare acord fotografii',
+    pasi: [
+      'Pe pagina copilului, răspundeți „Da” la acordul pentru fotografii (la **✍️ Acordurile**).',
+      'La „📷 Albumul grupei” apăsați **📷 Deschide albumul**; cu „Doar cele în care apare …” le vedeți pe cele cu copilul dumneavoastră.',
+      'Apăsați **⬇️ Descarcă** la fotografia pe care o vreți.',
+    ],
+    note: [
+      'Fotografiile se șterg singure după 365 de zile. Vă rugăm să nu le publicați: în ele pot apărea și alți copii.',
+    ],
+  },
+  {
     id: 'after-school-inscrieri',
     titlu: 'Cum primesc înscrieri online și țin lista de așteptare?',
     roluri: ['director', 'secretariat'],

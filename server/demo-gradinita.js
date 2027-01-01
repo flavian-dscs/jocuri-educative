@@ -134,6 +134,7 @@ function refa(admin) {
   }
   require('./gradinita-observatii').demo(org); // 📓 observații, 📋 fișa inițială la grupa mare, 📝 o ciornă de raport
   acorduriDemo(admin || ed1, org);
+  require('./gradinita-pastrare').demo(org); // 📦 un copil plecat în iunie, cu arhiva păstrată
   return { id: org.id, name: org.name };
 }
 

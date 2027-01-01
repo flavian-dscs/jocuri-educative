@@ -25,6 +25,13 @@ const ziRo = (ts) => { const d = new Date(`${String(ts).replace(' ', 'T')}Z`); r
 const card = (titlu, ...c) => h('section', { class: 'g-card' }, titlu ? h('h2', {}, titlu) : null, ...c.filter(Boolean));
 /** Cardul cu un id, ca notificările să ducă la el (#azi, #seara, #anunturi, #cereri, #plata). */
 const cuId = (id, el) => { if (el) el.id = id; return el; };
+/** 📷 Albumul grupei (album-familie.js, încărcat la nevoie): doar dacă grădinița are acordul pentru fotografii. */
+const album = (d, cod) => {
+  if (!d.album) return null;
+  const loc = h('div');
+  import('./album-familie.js').then((m) => loc.replaceChildren(m.cardAlbum(d.album, cod, d.copil.prenume, { B, tx }))).catch(() => {});
+  return loc;
+};
 
 export async function parinte(app, cod, trimis = null, acordOk = null) {
   let d;
@@ -34,6 +41,7 @@ export async function parinte(app, cod, trimis = null, acordOk = null) {
     app.replaceChildren(h('main', { class: 'g-pagina g-centru' }, card(tx('🧸 Pagina părinților'), h('p', { class: 'g-eroare', role: 'alert' }, e.message))));
     return;
   }
+  if (d.plecat) return (await import('./album-familie.js')).paginaPlecat(app, cod, d.plecat, { B, tx }); // 📦 copilul a plecat: doar arhiva
   const reia = (ok) => parinte(app, cod, typeof ok === 'string' ? ok : null);
   const reiaAcord = (ok) => parinte(app, cod, null, ok);
   const { copil } = d;
@@ -56,6 +64,7 @@ export async function parinte(app, cod, trimis = null, acordOk = null) {
       AS ? extraAS(cod) : null, // 📈 raportul lunar, 🚶 orele de preluare, 🏫 temele de la învățătoare (parinte-as.js)
       cuId('seara', seara(d, cod)),
       cuId('anunturi', anunturi(d, cod, necitite, reia)),
+      cuId('album', album(d, cod)),
       cuId('plata', plata(d)),
       optionale(d),
       deRaspuns ? null : acorduri(d, cod, reiaAcord, acordOk),

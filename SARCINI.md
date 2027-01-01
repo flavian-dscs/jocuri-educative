@@ -327,8 +327,16 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   - „Scoate din listă” ascunde acordul de părinți dacă are răspunsuri (istoricul rămâne); fără răspunsuri îl șterge.
   - [ ] **De verificat cu un jurist**: textele modelelor sunt un *model propus, de verificat cu un jurist* (GDPR, regulamentul
     intern); pe ecran scrie la fel. Nu sunt formulare oficiale.
-  - [ ] **Albumul și fotografiile rămân blocate** până hotărăște Flavian unde se păstrează fișierele (server în UE, ștergerea);
-    acordul pentru fotografii se poate cere de acum.
+  - [x] ✅ **📷 Albumul grupei** (decizia 5, 01.01.2027; nepublicat): fila „📷 Albumul” la fiecare grupă, la grădiniță și la
+    after-school (`server/gradinita-album.js`, `public/js/centru/album.js`, familia: `album-familie.js`). Decizii: fișierele pe
+    discul aplicației (Render, UE), nu în baza de date, deci **nu intră în copiile zilnice**; se șterg singure după 365 de zile;
+    telefonul micșorează (1600 px) și serverul scoate din nou EXIF-ul (locul, data); cel mult 600 KB pe fotografie, 300 pe grupă,
+    200 MB pe centru (`ALBUM_MB_CENTRU`) și rămân mereu 150 MB liberi pe disc. Încarcă educatoarele grupei și directorul.
+    Fiecare copil din fotografie se bifează; cei fără „Da” la acordul „foto_grup” nu se pot bifa, iar ecranul îi numește;
+    dacă o familie își retrage acordul, fotografia se ascunde de familii (personalul o vede „ascunsă” și o șterge). Familia
+    vede albumul doar cu acordul dat, fără numele altor copii. Fără recunoașterea fețelor.
+  - [ ] **Pentru Flavian**: discul de pe Render are 1 GB (cu baza de date și copiile ei); la multe centre cu album, discul trebuie
+    mărit. Fotografiile nu au copie de siguranță (se pierd dacă se pierde discul).
 - [x] **G7 💶 Tabelul pentru stimulentul educațional și „Masă sănătoasă”** (doar grădinița de stat; meniul „💶 Stimulentul și
   „Masă sănătoasă””: directorul, secretariatul, contabilitatea). Decizii luate de mine:
   - Despre familie păstrăm doar bifa „stimulent” (și bifa „Masă sănătoasă”), puse de director; nimic despre venituri sau ancheta socială.
@@ -559,7 +567,14 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   - Nimic nu se bifează automat: nici domeniile observației (la o activitate arătăm doar ce domenii susține), nici nivelurile.
   - Golurile sunt despre caiet, nu despre copil: fără ordonare după număr, fără „sub media grupei”.
   - Fișa se ține pe an școlar (septembrie–august); observațiile intră lângă indicatori din anul școlar curent.
-- [ ] **Păstrarea datelor (de hotărât)**: acum observațiile, fișele și ciornele rămân cât copilul e în grădiniță și se șterg
+- [x] ✅ **Păstrarea datelor** (decizia 6, 01.01.2027; nepublicat; `server/gradinita-pastrare.js`, „📦 Copiii plecați” la
+  director). La „A plecat”, un copil cu observații, fișe sau ciorne rămâne doar cu acestea (restul se șterge pe loc, ca înainte);
+  se păstrează până la 1 septembrie de după anul școlar următor plecării. Cu 45 de zile înainte pleacă anunțul (pe email la familie,
+  dacă a lăsat adresa, și la director); ștergerea vine abia la cel puțin 30 de zile după anunț. Familia își descarcă arhiva (.zip:
+  pagină HTML + JSON + fotografiile ei) de pe linkul copilului, doar cu observațiile scrise numai despre copilul ei; directorul
+  are arhiva întreagă și „🗑️ Șterge acum”. La after-school copilul plecat se șterge pe loc (nu are observații). Trecut în
+  politica de confidențialitate. Rămas: un copil plecat care revine se adaugă din nou (fără „↩︎ revenit”).
+- Textul vechi, pentru context: acum observațiile, fișele și ciornele rămân cât copilul e în grădiniță și se șterg
   când copilul e scos (ștergerea copilului le ia cu ea). Propunere: ștergere automată după sfârșitul anului școlar următor celui
   în care copilul a plecat la școală (raportul oficial se arhivează de grădiniță 2 ani, OME 6.584/2024 art. 6, dar acela e pe
   hârtie/CNPEE, nu la noi); de trecut și în politica de confidențialitate (date despre dezvoltarea copilului, acces restrâns).

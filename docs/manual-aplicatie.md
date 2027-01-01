@@ -191,7 +191,13 @@ aplicația.”
     (`gradinita-optionale`); grupele în ordinea mică → mijlocie → mare (`gradinita-incep`); „✉️ N cereri noi →” deschide fila Cereri
     (`gradinita-cereri`); confirmarea la ✓ și ✕ din „🗓️ Anul grupei” (`gradinita-anul-grupei`); „✉️ Către educatoare” sus pe pagina
     părinților și „Ce ați trimis” strâns (`gradinita-pagina-parinte`); cererile de înscriere se șterg după 6 luni și cele deschise, cu ziua
-    arătată cu o lună înainte, plus emailurile către grădiniță și familie (`gradinita-inscrieri`, `gradinita-inscriere-familie`)
+    arătată cu o lună înainte, plus emailurile către grădiniță și familie (`gradinita-inscrieri`, `gradinita-inscriere-familie`);
+    📷 albumul grupei, cu fotografiile pe serverul nostru din UE, păstrate 365 de zile, doar cu acordul
+    „Fotografii în albumul grupei” (copiii fără acord nu pot fi bifați; fotografia se ascunde singură dacă o familie își retrage
+    acordul), descărcare și ștergere (`gradinita-album`, `gradinita-album-parinte`); 📦 copiii plecați: observațiile, fișele și
+    ciornele rămân până la 1 septembrie de după anul școlar următor plecării, anunțul cu 45 de zile înainte (familia pe email
+    și pe linkul copilului, directorul pe email și în portal), ștergerea la cel puțin 30 de zile după anunț, arhiva .zip pentru
+    familie și pentru grădiniță (`gradinita-plecati`, `gradinita-arhiva-parinte`; și în `gradinita-copii-excel`, `gradinita-acorduri`)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138), notificările familiei (v138),
     tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138), înscrierile online și lista de așteptare (v138), 🎓 cluburile pe săptămâni (`after-school-cluburi`, v139);
@@ -207,7 +213,9 @@ aplicația.”
     programul și opționalele în fila „👧 Copiii” (`after-school-copii`, `after-school-optionale`); grupele în ordinea claselor (`after-school-incep`);
     „✉️ N cereri noi →” deschide fila Cereri (`after-school-anunturi-cereri`); „✉️ Către animator” sus pe pagina părinților
     (`after-school-pagina-parinte`); cererile de înscriere se șterg după 6 luni și cele deschise, plus emailurile către centru și familie
-    (`after-school-inscrieri`, `after-school-inscriere-familie`)
+    (`after-school-inscrieri`, `after-school-inscriere-familie`);
+    📷 albumul grupei, ca la grădiniță: fotografiile pe serverul nostru din UE, 365 de zile, doar cu acordul
+    pentru fotografii (`after-school-album`, `after-school-album-parinte`)
 
 ## Unde stau articolele (sursa unică)
 
