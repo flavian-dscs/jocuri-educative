@@ -155,6 +155,13 @@ aplicația.”
      🌼 Poienița lui Kooli și 📒 Albumul (`familie-mici-poienita`, v138), 🧲 Fișa de frigider (`familie-mici-frigider`, v138)
    - 📖 Poveștile de 5 și 6 ani în 📚 Împreună (36 + 36, câte una pe săptămână, mai lungi, cu „🧩 Problema de rezolvat” și „🤔 Ce ai fi făcut tu?”; în `familie-mici-impreuna`)
    - 🎒 Gata pentru clasa pregătitoare (5–6 ani): 8 săptămâni × 5 activități scurte, fișele de trasat, lista „Ce știe deja” (🌱 / 🌳, doar părintele) și abțibildurile copilului din 🎒 (`familie-mici-gata-cp`)
+   - 🎒 La 6 ani, de la cei mici la clasa pregătitoare (Flavian, 01.01.2027: „la 6 ani copilul trece singur, cu tot ce are”):
+     propunerea din 1 iunie în zona părintelui, în ⚙️ Setări la cei mici și pe ✏️ Modifică; trecerea singură pe 15 septembrie
+     (la prima intrare în cont); „🎒 Începe acum clasa pregătitoare”; amânarea „🧸 Mai rămâne la cei mici un an” / „Anulați amânarea”;
+     același profil, cu bănuții, albumul, „Gata pentru CP”, poveștile, construcțiile, ora de culcare și minutele pe zi (`familie-mici-clasa-pregatitoare`);
+     după trecere: vestea 30 de zile, „🧸 De la cei mici” (ce a adus), fila „🌼 De la cei mici” din „📒 Albumul meu”, „↩️ Mai rămâne la cei mici”
+     cât e la CP (`familie-de-la-mici`). Server: `server/trecere-cp.js`, `POST /api/familie/copii/:id/clasa-pregatitoare`,
+     `GET /api/familie/copii/:id/de-la-mici`; ecranele: `public/js/trecere-cp.mjs` (încărcat doar la nevoie). Test: `test/trecere-cp.test.js`.
    - Unde e ajutorul: **📘 Ajutor** în zona părintelui, **📘 Cum încep?** pe ecranul de intrare
    - 🧱 Atelierul de construit al copilului de 3–6 ani: liber, „Fă ca mine”, construcțiile păstrate (`familie-mici-atelier`, v138);
      🧊 Construiesc în 3D (piese mari desenate, fără text) și 🐾 „Cine locuiește aici?”: animalul din 📒 Album se mută în casa construită (după v148)

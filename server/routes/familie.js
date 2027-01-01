@@ -23,6 +23,7 @@ const TB = require('../timp-bonus');
 const TS = require('../test-saptamana');
 const JL = require('../joaca-libera');
 const Cr = require('../crestere-copil');
+const TrCP = require('../trecere-cp'); // 🎒 de la cei mici la clasa pregătitoare (Flavian, 01.01.2027)
 
 const COOKIE = 'je_familie';
 const ZILE_SESIUNE = 60;
@@ -282,6 +283,7 @@ function copilOut(s) {
     zi_nastere: s.zi_nastere || null, // 🎂 opțional, doar 'LL-ZZ' (fără an)
     ziua_azi: Cr.ziuaAzi(s), // 🎂 azi e ziua lui: „La mulți ani!” când deschide aplicația
     crestere: Cr.intrebare(s), // 🌱 de la 1 septembrie: „A trecut în clasa / grupa următoare?” (zona părintelui; null = nimic de întrebat)
+    cp: TrCP.stare(s), // 🎒 la 6 ani: „… începe clasa pregătitoare” (cei mici) sau vestea trecerii (școlari); null = nimic
     clasa: cls ? `${className(cls)} · ${one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name || ''}` : null,
     ramas: F.ramas(s.id),
     premium: F.premiumCopil(s.id), // ⭐ Premium e pe copil (abonamentul acoperă copiii aleși; zilele gratuite, pe toți)
@@ -306,7 +308,8 @@ function copilOut(s) {
 router.get('/eu', (req, res) => {
   if (!req.parinte) return res.json({ parinte: null, google: googleConfigurat() });
   const p = req.parinte;
-  const copii = all('SELECT s.*, f.memento_ora FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ? AND s.active = 1 ORDER BY f.created_at', p.id);
+  const copii = all('SELECT s.*, f.memento_ora FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ? AND s.active = 1 ORDER BY f.created_at', p.id)
+    .map((s) => (s.nivel === 'gradinita' ? { ...TrCP.verifica(s), memento_ora: s.memento_ora } : s)); // 🎒 15 septembrie: cei de 6 ani trec singuri la CP
   res.json({
     parinte: { name: p.name, email: p.email, limba: p.limba || null, premium: F.premium(p.id), premium_until: p.premium_until, abonament_pana: p.abonament_pana || null, are_pin: !!p.pin_hash, are_parola: !!p.password_hash, email_pref: p.email_pref, push_lectii: !!p.push_lectii, telefoane: P.abonamente(p.id), plan: { ...Pl.stare(p), cod_centru: Produse.pornit('after_school') } },
     necitite: N.necitite(p.id),
@@ -367,6 +370,19 @@ router.post('/copii/:id/crestere', (req, res) => {
   const s = copilul(req, p);
   const q = Cr.raspunde(s, String(req.body?.raspuns || ''));
   res.json({ ok: true, intrebare: q, copil: copilOut(one('SELECT * FROM students WHERE id = ?', s.id)) });
+});
+/** 🎒 Clasa pregătitoare: { ce: 'acum' } (trece acum la școlari), 'amana' (+ an: mai rămâne la cei mici un an),
+ *  'anuleaza' (fără amânare), 'inapoi' (după trecere, cât e la CP) sau 'vazut' (vestea citită). Doar părintele (PIN). */
+router.post('/copii/:id/clasa-pregatitoare', (req, res) => {
+  const p = zonaParinte(req);
+  const s = copilul(req, p);
+  const nou = TrCP.alege(s, String(req.body?.ce || ''), undefined, req.body?.an);
+  res.json({ ok: true, copil: copilOut(one('SELECT * FROM students WHERE id = ?', nou.id)) });
+});
+/** 🧸 Ce a adus copilul de la cei mici: albumul, „Gata pentru CP”, poveștile, construcțiile (doar părintele). */
+router.get('/copii/:id/de-la-mici', (req, res) => {
+  const p = zonaParinte(req);
+  res.json(TrCP.deLaMici(copilul(req, p)));
 });
 /** 🗑️ Scoate copilul din cont (cu prenumele scris ca confirmare). Copilul făcut aici dispare cu tot cu progres;
  *  copilul din catalogul școlii rămâne la școală, doar nu mai e în acest cont. */
@@ -1431,7 +1447,9 @@ router.post('/copii/:id/lume/comoara', (req, res) => res.json(Lu.comoara(copilul
 const colectii = (s) => ({ ...require('./album').albumState(s.id), reguli: { plic: require('../stickers').PACK_PRICE, marime: require('../stickers').PACK_SIZE } });
 const albumCopil = (s) => {
   const AC = require('../album-copil');
-  return { clase: AC.albumeLectii(s), jocuri: AC.paginaJocuri(s.id), colectii: colectii(s), bani: one('SELECT coins FROM students WHERE id = ?', s.id).coins };
+  // 🌼 albumul cu descoperiri de la cei mici (poienița) vine cu copilul la școlari: o pagină în plus, doar dacă are ceva
+  const mici = Produse.esteMic(s) ? [] : require('../poienita').poienita(s.id).elemente.map((e) => ({ emoji: e.emoji, nume: e.nume || e.eticheta, data: e.data, cum: e.cum }));
+  return { clase: AC.albumeLectii(s), jocuri: AC.paginaJocuri(s.id), colectii: colectii(s), mici: mici.length ? mici : null, bani: one('SELECT coins FROM students WHERE id = ?', s.id).coins };
 };
 router.get('/copii/:id/abtibilduri', async (req, res) => {
   const s = copilul(req);

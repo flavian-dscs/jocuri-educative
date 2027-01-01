@@ -47,6 +47,9 @@ async function porneste() {
   if (!EU?.parinte) return laFamilie();
   const q = new URLSearchParams(location.search);
   const mici = EU.copii.filter((c) => c.nivel === 'gradinita');
+  // 🎒 a trecut la clasa pregătitoare (server/trecere-cp.js): intrarea lui de aici deschide aplicația școlarilor
+  const mare = EU.copii.find((c) => String(c.id) === q.get('copil') && c.nivel !== 'gradinita');
+  if (mare) return laFamilie(q.get('parinte') ? '?zona=1' : `?copil=${mare.id}`);
   COPIL = mici.find((c) => String(c.id) === q.get('copil')) || (mici.length === 1 ? mici[0] : null);
   if (!COPIL) return laFamilie();
   if (!EU.mici) return pagina(h('div', { class: 'm-card' }, h('div', { class: 'm-mare' }, '🧸'), h('p', {}, 'Varianta pentru cei mici nu este deschisă încă.'), h('button', { class: 'm-btn', type: 'button', onclick: () => laFamilie() }, '← Înapoi')));
@@ -565,10 +568,17 @@ function crestereMici() {
   };
   return h('section', { class: 'm-set m-crestere' },
     h('h2', {}, `🧸 A trecut ${COPIL.first_name} la grupa următoare? Are acum ${q.nou} ani?`),
-    h('p', {}, `A început un an nou de grădiniță. Cu „Da”, jocurile se potrivesc vârstei de ${q.nou} ani. Nu schimbăm nimic fără dumneavoastră; cu „Nu acum” nu mai întrebăm anul acesta.`),
+    h('p', {}, `A început un an nou de grădiniță. Cu „Da”, jocurile se potrivesc vârstei de ${q.nou} ani.${q.nou === 6 ? ' La 6 ani, pe 15 septembrie, trece la clasa pregătitoare, cu tot ce are.' : ''} Nu schimbăm nimic fără dumneavoastră; cu „Nu acum” nu mai întrebăm anul acesta.`),
     h('div', { class: 'm-alegeri' },
       h('button', { class: 'm-btn', type: 'button', onclick: () => raspunde('da') }, `✅ Da, are ${q.nou} ani`),
       h('button', { class: 'm-alege', type: 'button', onclick: () => raspunde('nu') }, 'Nu acum')));
+}
+// 🎒 la 6 ani: clasa pregătitoare acum / încă un an aici (../trecere-cp.mjs, încărcat doar atunci)
+function cpMici() {
+  if (!COPIL.cp) return null;
+  const loc = h('div', {});
+  import('../trecere-cp.mjs').then((T) => loc.replaceChildren(T.cardTrecere(COPIL, { api, stil: 'm', mereu: true, gata: (c, t) => (c.nivel ? (actualizeaza(c), setariParinte(h('div', { class: 'm-ok' }, t))) : laFamilie('?zona=1')) }) || '')).catch(() => {});
+  return loc;
 }
 /** ✏️ Prenumele (corectat dacă a fost scris greșit), fată/băiat și 🎂 ziua de naștere, opțională, fără an. */
 function profilMici() {
@@ -647,6 +657,7 @@ async function setariParinte(mesaj = null) {
     h('h1', {}, `Setările pentru ${nume}`),
     mesaj,
     crestereMici(),
+    cpMici(),
     profilMici(),
     h('section', { class: 'm-set' },
       h('h2', {}, `📚 Împreună cu ${nume}`),
