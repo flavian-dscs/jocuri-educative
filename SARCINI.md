@@ -27,6 +27,13 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 9. Cererile vechi de înscriere: **se șterg după 6 luni**.
 10. **Chitanța tipărită** la plăți: da.
 11. Trecerea de la /mici la școlari: **la 6 ani copilul trece singur**, cu tot ce are, fără să-l adauge părintele din nou.
+    ✅ Făcut (nepublicat, 01.01.2027): `server/trecere-cp.js`, `public/js/trecere-cp.mjs`, `test/trecere-cp.test.js`; manual
+    `familie-mici-clasa-pregatitoare` și `familie-de-la-mici`. Pe 15 septembrie copilul de 6 ani trece singur (la prima intrare
+    în cont), același profil; din 1 iunie, propunerea „🎒 … începe clasa pregătitoare” (trece acum / „🧸 Mai rămâne la cei mici un an”).
+    Decizii luate: fără data nașterii, anul se socotește din ziua în care copilul a ajuns la 6 ani în aplicație (până pe 15
+    septembrie: CP atunci; după: anul următor); amânarea sare un an; după trecere, cât e la CP, „↩️ Mai rămâne la cei mici”;
+    minutele pe zi trec în limita școlarului (5 → 10, minimul de acolo; o limită pusă deja rămâne); joaca liberă și povestea de
+    noapte de la cei mici nu se mută (la școlari au setările lor).
 
 ## 🏕️ Cercetaș: siguranța în natură, pe vârste (Flavian, 31.12.2026: „Hai să facem o secțiune de CERCETAȘ, cum să supraviețuiești în natură, cu sfaturi și clipuri și idei adaptate vârstei, la fel ca la ghicitori. La fel ca la desene, cu imagini sugestive.”)
 - ✅ Gata (nepublicat): `public/js/cercetas/` (nucleul `cercetas.mjs`, datele pe 8 niveluri în `date/`, piesele noi de desen `piese.mjs`, desenele `desene.mjs`, clipurile `clipuri.mjs`, Kooli `texte.mjs`, ecranele `ui.mjs`, `acasa.mjs`, `mici.mjs`, `tabla.mjs`, `parinte.mjs`), `server/cercetas.js`, `test/cercetas.test.js`. 38 de teme, 114 fișe (12–15 pe nivel: 3, 4, 5 ani, CP, I–IV), 139 de întrebări, 16 clipuri desenate (15–40 s), 8 idei „🌲 Cercetașul de weekend”.
@@ -139,8 +146,9 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] 🎒 O dată pe an, **de la 1 septembrie** (începe școala), până răspunde părintele: „A trecut … în clasa următoare?”; la
   3–6 ani „A trecut … la grupa următoare? Are acum … ani?”. „✅ Da” crește cu unu, „Nu acum” = nu mai întrebăm anul acela;
   nimic automat; doar copiii făcuți acasă. Decizie Flavian (30.12): fără varianta legată de ziua de naștere.
-- [ ] De hotărât: la 6 ani (cei mici) → clasa pregătitoare înseamnă mutarea în aplicația școlarilor; acum părintele adaugă
-  copilul din nou. O trecere „🧸 → 🎒” cu păstrarea profilului, dacă vrea Flavian.
+- [x] ✅ La 6 ani (cei mici) → clasa pregătitoare (hotărât de Flavian pe 01.01.2027: copilul trece singur): pe 15 septembrie
+  trece în aplicația școlarilor cu tot ce are (bănuți, album, „Gata pentru CP”, povești, construcții, ora de culcare, minutele);
+  propunere din 1 iunie, „trece acum” sau amânare un an; vezi deciziile de sus, punctul 11.
 
 ## 🔧 Piese de construit (Flavian, 29.12.2026: „Putem să adăugăm și lego în platformă, pe niveluri de vârstă de la grădiniță la clasa a 4-a”)
 - Decizii (întrebarea din chat): **ambele forme**, fișe pentru piese adevărate (de orice marcă) **și** atelier 3D pe ecran cu planuri pas cu pas; **în toate produsele**: grădiniță, after-school, școală la clasă, acasă (și cei mici, 3–6 ani).

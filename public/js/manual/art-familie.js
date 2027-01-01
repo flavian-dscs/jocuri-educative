@@ -163,6 +163,26 @@ export default [
     ],
   },
   {
+    id: 'familie-mici-clasa-pregatitoare',
+    titlu: 'La 6 ani: cum trece copilul de la cei mici la clasa pregătitoare?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'clasa pregatitoare cp 6 ani trece singur scolari 6-10 ani 15 septembrie inceputul anului scolar mai ramane la cei mici amanare amanat un an anulati amanarea mutare aplicatia scolarilor pastreaza banuti album povesti setari minute ora de culcare gata pentru cp nu il adaug din nou mici gradinita grupa mare',
+    pasi: [
+      'Un copil de 6 ani de la cei mici trece singur în aplicația școlarilor (6–10 ani), la clasa pregătitoare, pe 15 septembrie, când începe anul școlar. Nu trebuie să-l adăugați din nou.',
+      'Din 1 iunie, sus în **👪 Zona părintelui** apare „🎒 … începe clasa pregătitoare”, cu ziua trecerii (de exemplu „Pe 15 septembrie 2027, Ana trece singură în aplicația școlarilor”). Cardul e și în **⚙️ Setări**, pe pagina celor mici, și pe pagina copilului, la **✏️ Modifică**.',
+      'Dacă nu faceți nimic, pe 15 septembrie copilul trece singur (la prima deschidere a aplicației din ziua aceea sau de după).',
+      'Vreți să treacă de acum? Apăsați **🎒 Începe acum clasa pregătitoare**: o singură atingere.',
+      'Vreți să mai rămână la cei mici (de exemplu, după o amânare la școală)? Apăsați **🧸 Mai rămâne la cei mici un an**: trecerea se mută pe 15 septembrie din anul următor. V-ați răzgândit? Apăsați **Anulați amânarea**.',
+    ],
+    note: [
+      'Rămâne același profil, cu tot ce are copilul: bănuții, albumul cu descoperiri din poienița lui Kooli (apare și în albumul școlarului, la „🌼 De la cei mici”), drumul „🎒 Gata pentru clasa pregătitoare” (activitățile făcute și lista „Ce știe deja”), poveștile ascultate, construcțiile, Premium-ul copilului și setările: ora de culcare e aceeași, iar minutele pe zi trec în limita școlarului (5 minute devin 10, cel mai puțin la școlari; o limită pusă deja la școlari rămâne).',
+      'După trecere, intrarea copilului de la cei mici (și scurtătura de pe ecranul telefonului) deschide aplicația școlarilor, la clasa pregătitoare. Vedeți și articolul despre ce vede părintele după trecere.',
+      'Cum socotim ziua: nu păstrăm data nașterii, doar vârsta. Copilul care are 6 ani în aplicație până pe 15 septembrie începe clasa pregătitoare atunci; dacă ajunge la 6 ani după 15 septembrie (vârsta pusă de dumneavoastră mai târziu), începe în anul următor. Vârsta o schimbați oricând din **✏️ Modifică**; la „A trecut … la grupa următoare? Are acum 6 ani?” din septembrie, „Da” înseamnă clasa pregătitoare chiar în toamna aceea.',
+      'Trecerea e doar pentru copiii făcuți în aplicația familiei; la un copil legat de școală, clasa o dă școala.',
+    ],
+  },
+  {
     id: 'familie-mici-atelier',
     titlu: 'Cum construiește copilul de 3–6 ani în căsuța 🧱 Construim?',
     roluri: ['parinte'],
@@ -1069,7 +1089,24 @@ export default [
     note: [
       'Aplicația nu schimbă niciodată singură clasa sau vârsta: doar dumneavoastră, cu „Da” sau din **✏️ Modifică**, oricând.',
       'Întrebarea rămâne până răspundeți. Nu apare la un copil adăugat sau schimbat după 1 septembrie (clasa e deja cea bună) și nici la un copil legat de școală (acolo clasa o dă școala).',
-      'După clasa a IV-a și după 6 ani (la cei mici) nu mai apare: un copil de 6 ani care merge la clasa pregătitoare se adaugă din nou, la „+ Copil nou”, cu clasa pregătitoare.',
+      'După clasa a IV-a și după 6 ani (la cei mici) nu mai apare: copilul de 6 ani de la cei mici trece singur la clasa pregătitoare pe 15 septembrie, cu tot ce are (vedeți articolul despre trecerea la clasa pregătitoare); nu trebuie adăugat din nou.',
+    ],
+  },
+  {
+    id: 'familie-de-la-mici',
+    titlu: 'Copilul a trecut de la cei mici la clasa pregătitoare: ce văd și ce a adus cu el?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'a trecut in clasa pregatitoare de la cei mici ce a adus album descoperiri poienita gata pentru cp povesti ascultate constructii banuti inapoi la cei mici mai ramane am inteles scolari 6-10 ani cp',
+    pasi: [
+      'După trecere, sus în **👪 Zona părintelui** apare, timp de 30 de zile, „🎒 … a trecut în clasa pregătitoare”. Apăsați **👍 Am înțeles** ca să-l ascundeți.',
+      'Ca să vedeți tot ce a adus copilul, apăsați **🧸 Ce a adus de la cei mici** (pe card) sau, la copil, **🧸 De la cei mici**: albumul cu descoperiri, drumul „Gata pentru clasa pregătitoare” (activitățile făcute și lista „Ce știe deja”), poveștile ascultate, poveștile de noapte și construcțiile.',
+      'Copilul își vede albumul de la cei mici în **📒 Albumul meu**, la fila „🌼 De la cei mici”; atinge un abțibild ca să vadă când a apărut.',
+      'S-a grăbit trecerea? Cât timp copilul e la clasa pregătitoare, la copil apăsați **✏️ Modifică**, apoi **↩️ Mai rămâne la cei mici**: copilul se întoarce la cei mici, cu tot ce are, și trece din nou la 15 septembrie următor.',
+    ],
+    note: [
+      'Bănuții, nivelul, Premium-ul copilului, ora de culcare și minutele pe zi au rămas aceleași.',
+      'Lecțiile și jocurile sunt acum cele de la clasa pregătitoare. La 1 septembrie din anul următor apare întrebarea obișnuită „A trecut … în clasa I?”.',
     ],
   },
   {

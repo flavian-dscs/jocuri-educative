@@ -569,6 +569,7 @@ function profilCopil(c) {
   pagina(
     h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: () => zonaParinte() }, '←'), h('div', { class: 'nume' }, `✏️ ${c.first_name}`, h('small', {}, 'Prenumele, fată/băiat, ' + (mic ? 'vârsta' : 'clasa') + ', ziua de naștere'))),
     card(h('div', { class: 'f-copil' }, avatar(c, 52), h('div', { class: 'info' }, h('b', {}, c.first_name), h('div', {}, mic ? `🧸 ${clasaText(c)}` : CLASE[c.grade]), c.zi_nastere ? h('div', {}, `🎂 ${ziNastereText(c.zi_nastere)}`) : null)), m, f),
+    cardCp(c, true), // 🎒 6 ani: trece acum / mai rămâne la cei mici (amânarea); după trecere, cât e la CP: înapoi la cei mici
     card(h('h2', {}, '🗑️ Scoaterea din cont'), h('p', { class: 'f-mic' }, c.din_familie ? 'Copilul și tot ce a făcut în aplicație se șterg.' : 'Copilul rămâne în clasa de la școală; doar nu îl mai vedeți în acest cont.'), scoate));
 }
 /** 🌱 O dată pe an, de la 1 septembrie (până răspunde părintele): „A trecut … în clasa următoare?” / la 3–6 ani
@@ -580,7 +581,7 @@ function cardCrestere(c) {
   const intrebare = q.fel === 'clasa' ? `A trecut ${c.first_name} în ${CLASE[q.nou].replace(/^C/, 'c')}?` : `A trecut ${c.first_name} la grupa următoare? Are acum ${q.nou} ani?`;
   const explic = q.fel === 'clasa'
     ? `A început un an școlar nou. Cu „Da”, lecțiile și jocurile ${alCui(c.first_name, c.gender)} trec la ${CLASE[q.nou].replace(/^C/, 'c')}; tot ce a făcut până acum rămâne păstrat.`
-    : `A început un an nou de grădiniță. Cu „Da”, jocurile se potrivesc vârstei de ${q.nou} ani.`;
+    : `A început un an nou de grădiniță. Cu „Da”, jocurile se potrivesc vârstei de ${q.nou} ani.${q.nou === 6 ? ` La 6 ani, pe 15 septembrie, ${c.first_name} trece ${c.gender === 'F' ? 'singură' : 'singur'} la clasa pregătitoare, cu tot ce are.` : ''}`;
   const raspunde = async (e, raspuns) => {
     e.currentTarget.disabled = true;
     try {
@@ -596,6 +597,19 @@ function cardCrestere(c) {
       h('button', { class: 'f-btn', onclick: (e) => raspunde(e, 'da') }, q.fel === 'clasa' ? `✅ Da, e în ${CLASE[q.nou].replace(/^C/, 'c')}` : `✅ Da, are ${q.nou} ani`),
       h('button', { class: 'f-btn alb', onclick: (e) => raspunde(e, 'nu') }, 'Nu acum')));
 }
+/** 🎒 De la cei mici la clasa pregătitoare (Flavian, 01.01.2027): pe 15 septembrie, copilul de 6 ani trece singur la
+ *  școlari, cu tot ce are; părintele îl poate trece acum sau îl poate lăsa încă un an la cei mici (trecere-cp.mjs,
+ *  încărcat doar când e ceva de arătat). `mereu`: și fără propunere (pe pagina ✏️ a copilului). */
+function cardCp(c, mereu = false) {
+  if (!c.cp || !c.din_familie) return null;
+  const loc = h('div', {});
+  import('./trecere-cp.mjs')
+    .then((T) => loc.replaceChildren(T.cardTrecere(c, { api, stil: 'f', mereu, gata: (_copil, mesaj) => zonaParinte(mesaj || undefined), deLaMici }) || ''))
+    .catch(() => loc.remove());
+  return loc;
+}
+/** 🧸 Ce a adus copilul de la cei mici (albumul, „Gata pentru CP”, poveștile), după trecerea la școlari. */
+const deLaMici = (c) => import('./trecere-cp.mjs').then((T) => T.deLaMiciEcran(c, { api, pagina, inapoi: () => zonaParinte() })).catch((e) => anunta(e.message));
 /** 🎂 De ziua copilului (dacă părintele a pus-o): o dată pe zi, baloane, confetti și „La mulți ani!” (vocea înregistrată). */
 function laMultiAni(c) {
   const cheie = `ziua-${c.id}-${new Date().toDateString()}`;
@@ -882,6 +896,7 @@ async function zonaParinte(mesajSus) {
           h('button', { class: 'btn-mic', title: c.din_familie ? 'Prenumele, fată/băiat, clasa, ziua de naștere; scoaterea copilului din cont' : 'Copilul e legat de școală: prenumele și clasa le schimbă învățătorul', onclick: () => profilCopil(c) }, '✏️ Modifică'),
           h('button', { class: 'btn-mic', onclick: () => promisiuneParinte(c) }, c.promisiune ? `${c.promisiune.emoji} ${c.promisiune.adunate}/${c.promisiune.tinta} ⭐` : '🎁 Promisiunea'),
           h('button', { class: 'btn-mic', onclick: () => raportParinte(c) }, '📊 Săptămâna'),
+          c.cp?.fel === 'trecut' ? h('button', { class: 'btn-mic', title: 'Albumul, „Gata pentru clasa pregătitoare”, poveștile ascultate', onclick: () => deLaMici(c) }, '🧸 De la cei mici') : null,
           ...(c.centre || []).map((x) => h('a', { class: 'btn-mic', href: x.pagina, target: '_blank', rel: 'noopener', style: { textDecoration: 'none' }, title: `Pagina copilului la ${x.centru}: raportul de seară, temele, anunțurile, cererile` }, '🎒 After-school', x.raport && !x.raport.citit ? h('b', { class: 'f-nr' }, 1) : null)),
           c.scoala ? h('a', { class: 'btn-mic', href: c.scoala.pagina, target: '_blank', rel: 'noopener', style: { textDecoration: 'none' }, title: 'Anunțurile școlii, mesajele cu învățătorul și cererile (învoire, absență, adeverință)' }, '🏫 Școala', c.scoala.noi ? h('b', { class: 'f-nr' }, c.scoala.noi) : null) : null,
           c.rapoarte_anuale ? h('button', { class: 'btn-mic', title: 'Raportul anual de evaluare, trimis de învățător', onclick: () => raportAnualParinte(c) }, '📋 Raportul anual') : null,
@@ -940,6 +955,7 @@ async function zonaParinte(mesajSus) {
     h('div', { class: 'f-bara' }, h('div', { class: 'nume' }, '👪 Zona părintelui', h('small', {}, p.email)), h('div', { class: 'dreapta' }, h('button', { class: 'btn-mic', title: 'Cum fac? Ajutorul aplicației, pas cu pas, cu clipuri', onclick: () => ajutor(() => zonaParinte()) }, '📘 Ajutor'), h('button', { class: 'f-btn', onclick: inchideZona }, 'Gata ✓'))),
     sus,
     ...EU.copii.map(cardCrestere), // 🌱 „A trecut în clasa următoare?” / „A împlinit … ani?”
+    ...EU.copii.map((c) => cardCp(c)), // 🎒 la 6 ani: „… începe clasa pregătitoare” / „… a trecut în clasa pregătitoare”
     legareCentru(centruDeLegat(), true),
     // părinte nou: întâi adaugă copilul, restul după
     EU.copii.length ? null : cardCopii,
@@ -5343,7 +5359,8 @@ async function abtibildeEcran(c, { materie = null, tab = null } = {}) {
     return h('div', { class: 'f-file-album' },
       d.clase.map((cl) => h('button', { class: `f-btn ${ales === `clasa-${cl.grade}` ? '' : 'alb'}`, onclick: () => ((ales = `clasa-${cl.grade}`), spate.replaceChildren(), deseneaza()) }, `📘 ${scurt(cl)} ${cl.complet ? '🏆' : `${cl.castigate}/${cl.total}`}`)),
       h('button', { class: `f-btn ${ales === 'jocuri' ? '' : 'alb'}`, onclick: () => ((ales = 'jocuri'), deseneaza()) }, `🎮 Jocuri ${d.jocuri.castigate}/${d.jocuri.total}`),
-      h('button', { class: `f-btn ${ales === 'colectii' ? '' : 'alb'}`, onclick: () => ((ales = 'colectii'), spate.replaceChildren(), deseneaza()) }, `🎁 Colecții ${d.colectii.owned}/${d.colectii.total}`));
+      h('button', { class: `f-btn ${ales === 'colectii' ? '' : 'alb'}`, onclick: () => ((ales = 'colectii'), spate.replaceChildren(), deseneaza()) }, `🎁 Colecții ${d.colectii.owned}/${d.colectii.total}`),
+      d.mici ? h('button', { class: `f-btn ${ales === 'mici' ? '' : 'alb'}`, onclick: () => ((ales = 'mici'), spate.replaceChildren(), deseneaza()) }, `🌼 De la cei mici ${d.mici.length}`) : null);
   }
   function clasa(cl) {
     const m = cl.materii.find((x) => x.subject === paginaMat[cl.grade]) || cl.materii.find((x) => !x.completa) || cl.materii[0];
@@ -5371,6 +5388,14 @@ async function abtibildeEcran(c, { materie = null, tab = null } = {}) {
       h('div', { class: 'f-abtibilduri' }, d.jocuri.abtibilduri.map((x) => h('div', { class: `f-abtibild joc ${x.are ? '' : 'gol'} ${x.are && x.cheie.startsWith('stiai') ? 'sclipitor' : ''}`, title: x.descriere },
         h('span', {}, x.are ? x.icon : '🔒'), h('small', {}, x.name), x.are ? null : h('small', { class: 'f-cat' }, `${x.acum}/${x.prag}`)))),
       h('p', { class: 'f-mic' }, 'Nu contează viteza și nici dacă îi întreci pe alții: contează că exersezi.'))];
+  }
+  // 🌼 albumul cu descoperiri de la cei mici (poienița), adus la trecerea în clasa pregătitoare
+  function deLaMiciAlbum() {
+    return [card(
+      h('h2', {}, '🌼 De la cei mici'),
+      h('p', { class: 'f-sub' }, `Descoperirile din poienița lui Kooli, de când erai ${c.gender === 'F' ? 'mică' : 'mic'}. Rămân ale tale.`),
+      h('div', { class: 'f-abtibilduri' }, d.mici.map((x) => h('button', { class: 'f-abtibild', onclick: () => spate.replaceChildren(card(h('h3', {}, `${x.emoji} ${x.nume}`), h('p', { class: 'f-mic' }, `${x.data}. ${x.cum}`))) }, h('span', {}, x.emoji), h('small', {}, x.nume))))),
+    spate];
   }
   function colectii(deschis) {
     const C = d.colectii;
@@ -5408,7 +5433,7 @@ async function abtibildeEcran(c, { materie = null, tab = null } = {}) {
     pagina(
       h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => inapoiSau(c) }, '←'), h('div', { class: 'nume' }, '📒 Albumul meu', h('small', {}, `${curenta.castigate} din ${lectiiText(curenta.total)}`)), h('div', { class: 'dreapta' }, h('span', { class: 'f-pill bani' }, `💰 ${d.bani}`))),
       card(taburi()),
-      ...(cl ? clasa(cl) : ales === 'jocuri' ? jocuri() : colectii(deschis)));
+      ...(cl ? clasa(cl) : ales === 'jocuri' ? jocuri() : ales === 'mici' && d.mici ? deLaMiciAlbum() : colectii(deschis)));
   }
   deseneaza();
 }
