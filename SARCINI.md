@@ -40,6 +40,21 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 
 ## 🗳️ Decizii Flavian (01.01.2027, după v150)
 1. **Reînscrierea pentru anul următor: da, o pornește centrul** (grădinița, after-school-ul), cu termenul ales de centru.
+   ✅ (val5b, după v150, nepublicat) „🔁 Reînscrieri 2027–2028” în portal (grădinița de stat și privată, after-school): `server/reinscrieri.js`,
+   `public/js/centru/reinscrieri.js` (încărcat la nevoie), `test/reinscrieri.test.js`; manual `gradinita-reinscrieri`, `gradinita-reinscriere-familie`,
+   `after-school-reinscrieri`, `after-school-reinscriere-familie`; confidențialitatea (tabelul datelor și păstrarea). Directorul sau secretariatul
+   (administratorul sau recepția) alege termenul, mesajul și grupele și apasă „📨 Trimite familiilor”; familia răspunde pe pagina copilului
+   („✅ Da, rămâne” / „👋 Nu, pleacă la sfârșitul anului”, cu notiță), până la termen; tabelul pe grupe, amintirea, tipar/Excel, locurile eliberate.
+   Decizii luate: o campanie pe centru și pe an școlar; termenul cel târziu pe 31 august; vestea pleacă prin notificările existente ale familiei
+   (felul nou „🔁 Reînscrierea pentru anul următor”, cu lista de pe pagină, telefonul și rezumatul de seară pe email, deci cu opririle de acolo),
+   nu un email separat; amintirea doar celor fără răspuns, cel mult una pe zi, iar la un termen nou anunțăm tot doar familiile fără răspuns;
+   centrul poate nota răspunsul spus la telefon („✏️ Notează”, și după termen); la grădiniță grupa mare e nebifată la pornire (merg la școală);
+   educatoarele și contabilitatea nu văd tabelul, doar eticheta „👋 Pleacă la sfârșitul anului (reînscriere)” la „👧 Copiii”. „🗓️ Anul grupei” din
+   portal e planul celor 36 de săptămâni (nu există o trecere a grupelor în anul următor), așa că legătura e la „👧 Copiii” și în tabel:
+   „🗑️ A plecat din grădiniță” merge pe drumul de acum (arhiva de la „📦 Copiii plecați”); nimic nu se șterge singur. Cererea de reînscriere
+   de tipărit doar la grădinița de stat, cu numele copilului, grupa, programul și anii (fără CNP, fără adresă; restul de mână). Păstrarea:
+   campania și răspunsurile se șterg la 6 luni după termen. De văzut de Flavian: textul cererii de tipărit (e o formă simplă, nu cererea-tip
+   din metodologie) și dacă vrea o trecere a grupelor în anul următor (mică → mijlocie → mare).
 2. **Discul serverului: îl mărim, dar nu acum.** Până atunci rămâne limita albumului de 200 MB pe centru; pozele nu intră încă în copiile de siguranță.
 3. **Pagina de confidențialitate** (album, păstrarea datelor): o citește un jurist (de făcut de Flavian).
 4. **Tura de preluare: „nu era la școală” trimite notificare familiei**: „Copilul nu a fost la școală azi”.

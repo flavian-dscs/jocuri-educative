@@ -207,7 +207,16 @@ aplicația.”
     plecat) (`gradinita-incidente`, `gradinita-incidente-registru`, `gradinita-incidente-parinte`; și în `gradinita-plecati`,
     `gradinita-arhiva-parinte`); 💊 medicamentele: cererea familiei de pe pagina copilului (numele, doza, orele, perioada, confirmarea
     recomandării medicului și autorizarea, fără diagnostic), „💊 De dat azi” cu „✓ Dat acum” / „✗ Nu s-a dat” și motivul, refuzul cu
-    motivul, ce s-a dat pe pagina familiei, ștergerea la 6 luni după ultima zi (`gradinita-medicamente`, `gradinita-medicamente-parinte`)
+    motivul, ce s-a dat pe pagina familiei, ștergerea la 6 luni după ultima zi (`gradinita-medicamente`, `gradinita-medicamente-parinte`);
+    🔁 reînscrierile pentru anul următor, la grădinița
+    de stat și la cea privată: directorul sau secretariatul alege termenul (cel târziu 31 august), mesajul și grupele (grupa mare
+    nebifată) și apasă „📨 Trimite familiilor”; tabelul pe grupe (✅ rămân / 👋 pleacă / ⏳ fără răspuns), „✉️ Amintește celor fără
+    răspuns” (o dată pe zi), „✏️ Notează” (răspunsul spus la telefon), prelungirea și închiderea, tipar și Excel, locurile care se
+    eliberează (cu „📝 Înscrieri” la privată, SIIIR la stat), eticheta „👋 Pleacă la sfârșitul anului” la „👧 Copiii” și „🗑️ A plecat
+    din grădiniță” (nimic șters singur), ștergerea la 6 luni după termen (`gradinita-reinscrieri`); familia: cardul de pe pagina
+    copilului, „✅ Da, rămâne” / „👋 Nu, pleacă la sfârșitul anului” cu o notiță, schimbat până la termen, notificarea
+    „🔁 Reînscrierea pentru anul următor” și, la grădinița de stat, „🖨️ Cererea de reînscriere (de tipărit)”, fără CNP și adresă
+    (`gradinita-reinscriere-familie`)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138), notificările familiei (v138),
     tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138), înscrierile online și lista de așteptare (v138), 🎓 cluburile pe săptămâni (`after-school-cluburi`, v139);
@@ -235,7 +244,12 @@ aplicația.”
     familiei o singură dată, „✓ Am luat la cunoștință”, nota administratorului, registrul A4 și procesul-verbal; după plecarea copilului,
     rândul rămâne în registru, cu numele, până la 1 septembrie de după anul școlar următor) și 💊 medicamentele cerute de familie, cu
     bifele „Dat la” / „Nu s-a dat”, șterse la 6 luni după ultima zi (`after-school-incidente`, `after-school-medicamente`,
-    `after-school-sanatate-parinte`)
+    `after-school-sanatate-parinte`);
+    🔁 reînscrierile pentru anul următor, pornite de administrator sau
+    recepție (termenul, mesajul, grupele, „📨 Trimite familiilor”), tabelul pe grupe, amintirea o dată pe zi, „✏️ Notează”, prelungirea
+    și închiderea, tipar și Excel, locurile care se eliberează cu trimitere la lista de așteptare, eticheta „👋 Pleacă la sfârșitul
+    anului” la „👧 Copiii”, ștergerea la 6 luni după termen (`after-school-reinscrieri`); familia răspunde de pe pagina copilului până la
+    termen (`after-school-reinscriere-familie`)
 
 ## Unde stau articolele (sursa unică)
 

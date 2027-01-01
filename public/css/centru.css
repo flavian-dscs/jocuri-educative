@@ -808,3 +808,15 @@ ol.g-pasi li p { margin: 0; }
 @media (max-width: 600px) { .g-album { grid-template-columns: repeat(2, 1fr); gap: 8px; } }
 .g-album-filtru { display: flex; align-items: center; gap: 6px; min-height: 40px; }
 .g-plecat { list-style: none; }
+/* 🔁 reînscrierile: totalurile și cererea de reînscriere de tipărit (grădinița de stat) */
+.g-reins-total { flex-wrap: wrap; gap: 6px; }
+.g-cerere-tipar { max-width: 680px; margin: 0 auto; line-height: 1.9; font-size: 1.05rem; color: #111; background: #fff; padding: 24px; }
+.g-cerere-tipar h1 { text-align: center; font-size: 1.5rem; margin: 18px 0; }
+.g-cerere-nr { text-align: right; font-size: .9rem; }
+.g-cerere-loc { display: inline-block; min-width: 14em; border-bottom: 1px solid #333; }
+.g-cerere-loc.scurt { min-width: 8em; }
+.g-cerere-rand { display: flex; flex-wrap: wrap; gap: 6px; align-items: flex-end; margin: 10px 0 0; }
+.g-cerere-linie { flex: 1; min-width: 10em; display: block; border-bottom: 1px solid #333; min-height: 1.6em; }
+.g-cerere-linie.lunga { margin-top: 14px; }
+.g-cerere-semn { display: flex; justify-content: space-between; gap: 16px; margin-top: 36px; flex-wrap: wrap; }
+@media print { .g-cerere-tipar { padding: 0; font-size: 12pt; } }
