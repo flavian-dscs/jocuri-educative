@@ -43,8 +43,21 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 2. **Discul serverului: îl mărim, dar nu acum.** Până atunci rămâne limita albumului de 200 MB pe centru; pozele nu intră încă în copiile de siguranță.
 3. **Pagina de confidențialitate** (album, păstrarea datelor): o citește un jurist (de făcut de Flavian).
 4. **Tura de preluare: „nu era la școală” trimite notificare familiei**: „Copilul nu a fost la școală azi”.
+   ✅ (val5a, după v150) La bifă, familia primește imediat „🚶 {Prenume} nu a fost la școală azi” (ora, școala, numele și telefonul
+   centrului): pe pagina copilului, pe telefon și, cui primește veștile pe email, un email pe loc (nu doar seara; cu „Nu mai primesc
+   emailuri”). O dată pe zi pe copil; „↩︎ L-am găsit, anulează” (sau „✓ L-am luat” peste „nu era”) trimite corectura „✓ Am greșit: …
+   a fost la școală”, tot o dată. Animatorul vede „✉️ Familia a fost anunțată (pe telefon / pe email / pe pagina copilului)”, iar
+   telefoanele rămân. Felul nou „🚶 Nu a fost la școală (tura de preluare)” la „⚙️ Ce notificări primiți” (implicit pornit; se
+   poate opri ca celelalte). Cod: `NF.lipsaScoala`, `lipsaCorectata`, `turaStare`, `emailAcum` în `server/notificari-familii.js`;
+   test `test/after-school-tura-familie.test.js`. Decizii: o bifă pusă din nou după corectură nu mai trimite nimic (ecranul spune că
+   familia are și corectura și îndeamnă la telefon); familia care a oprit felul acesta nu primește nici corectura; demo-ul pune vestea
+   doar pe pagină (fără telefon, fără email).
 5. **Barza și zimbrul din Muzeu: da, mai tare** (ca lupul și albina).
 6. **PRIMII „Documente generate”: da, se deschide pentru școli.**
+   ✅ (val5a, după v150) Nu era nimic blocat în cod pentru școlile reale (fila și cererile mergeau), doar textele: fila școlii se
+   numește acum „📄 Documente pregătite” (în 🎯 PRIMII și în 📁 Documentele proiectului), Kooli nu mai spune „generarea cu AI nu e
+   pornită pentru școli”, iar „Despre finanțare” nu mai pomenește inteligența artificială. La administratori („🎯 Cereri PRIMII”)
+   rămâne „🤖 Generează cu AI”. Costul: **gratuit deocamdată** (nu s-a hotărât un preț pe cerere; de hotărât de Flavian, dacă e cazul).
 7. **Licența pentru școli: o clasă = un învățător + 25 de elevi** (confirmat).
 8. **Statisticile: copilul nu se numără separat** (confirmat).
 9. **SEO și cele 10 clipuri până pe 10 ianuarie: da.**
@@ -455,8 +468,8 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     („🗓️ Școlile și orele”, administratorul și recepția), rundele zilei pe școală și oră, cine merge (biroul pe oricine,
     animatorul doar „🙋 Merg eu”, „↺ Ca săptămâna trecută”), bifele pe stradă „✓ L-am luat” / „nu era la școală” (cu
     telefoanele familiei imediat), ⏰ după ora rundei, „✓ Au sosit toți la centru” care trece sosirea. Hotărâri mele, de
-    confirmat: bifele doar pentru azi și niciodată singure; „nu era la școală” nu trimite nimic familiei (nu avem încă
-    notificări, P1-1): animatorul sună; animatorul vede doar rundele lui și pe cele cu copii din grupele lui; excepțiile
+    confirmat: bifele doar pentru azi și niciodată singure; ~~„nu era la școală” nu trimite nimic familiei~~ (din 01.01.2027,
+    decizia 4 de după v150: familia primește imediat vestea, iar animatorul o și sună); animatorul vede doar rundele lui și pe cele cu copii din grupele lui; excepțiile
     zilei vin din cererile familiei (absență, învoire, cine îl ia), nu dintr-un câmp nou.
   - [x] **📒 Tema de la învățătoare în jurnalul temelor** (P1-5 / A4, v138). Cum e gândită legătura: **doar familia** o
     face, pe pagina ei de after-school, cu linkul paginii de părinți de la școală (`/parinte/<cod>`); întâi „🔍 Verifică
@@ -1367,7 +1380,7 @@ Rămase (mărunte, nu opresc lansarea):
   schimbare în `render.yaml`: doar cu OK-ul lui Flavian.
 - [ ] **Cât păstrăm datele** (răspunsurile din jocuri, notificările vechi, jurnalul): propunerea, 2 ani pentru răspunsuri,
   1 an pentru notificări; trebuie trecută și în politica de confidențialitate.
-- [ ] **PRIMII „🤖 Documente generate”**: pe paginile școlii scrie „cu ajutorul inteligenței artificiale”, iar regula e că
+- [x] ✅ (01.01.2027: fila școlii e „📄 Documente pregătite”, fără AI în textele școlii) **PRIMII „🤖 Documente generate”**: pe paginile școlii scrie „cu ajutorul inteligenței artificiale”, iar regula e că
   școlile nu văd butoane AI (singura excepție: raportul zilei). Schimbăm textul (de ex. „📄 Documente pregătite de echipă”)
   sau rămâne așa?
 - [ ] **Ce poate face orice profesor al clasei**: setările planificării („Școala altfel”, „Săptămâna verde”) și trimiterea
@@ -1778,7 +1791,7 @@ blând; scene desenate în cod (fundaluri + personaje emoji animate), fără chi
     În fundal, cel mult 3 minute; o generare odată pe cerere; `PRIMII_LIMITA_ZI` (30) pe zi; jurnalul ține tokenii.
     Pe Render: `ANTHROPIC_API_KEY` (aceeași ca la Kooli); opțional `PRIMII_MODEL`, `PRIMII_LIMITA_ZI`. Pentru modelele
     Excel, ciorna e deocamdată tot Word.
-  - [ ] **Pentru școli rămâne blocat până hotărăște Flavian; de hotărât costul pe cerere** (și dacă trecem în termeni
+  - [x] ✅ Deschis pentru școli (Flavian, 01.01.2027), gratuit deocamdată. **Pentru școli rămâne blocat până hotărăște Flavian; de hotărât costul pe cerere** (și dacă trecem în termeni
     că documentele proiectului pot fi trimise la un asistent AI; pagina școlii spune deja că un om verifică documentul). ✅ Email la fiecare cerere nouă (Flavian: „da, vreau”), către `EMAIL_ECHIPA` (altfel
     contact@digitalitysmart.ro), ca alertele cu școli noi.
 - [x] **Date în modulele de contabilitate, ca să se înțeleagă fluxul** (Flavian: „la plata cu oră, ALOP, CFP, buget e

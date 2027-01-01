@@ -185,6 +185,13 @@ function refa(admin) {
   require('./as-tabara').demo(org, toti.map((c) => c.id)); // ☀️ programul de vacanță, două săptămâni, înscrieri deschise
   zileLibereDemo(org, azi);
   faraViitor(org, azi);
+  // 🚶 familia copilului care „nu era la școală” azi are vestea pe pagina ei; fără telefon și fără email (e demo).
+  // La refacere, veștile turei de dinainte pleacă (bifele de azi se pun din nou).
+  const NF = require('./notificari-familii');
+  for (const c of all('SELECT id FROM gr_copii WHERE org_id = ?', org.id)) { NF.retrage(`tura:c${c.id}:`, { prefix: true }); NF.retrage(`tura-corect:c${c.id}:`, { prefix: true }); }
+  for (const b of all("SELECT b.copil_id, b.la, s.nume AS scoala FROM as_tura_bifa b JOIN gr_copii c ON c.id = b.copil_id LEFT JOIN as_orar o ON o.copil_id = c.id LEFT JOIN as_scoli s ON s.id = o.scoala_id WHERE c.org_id = ? AND b.zi = ? AND b.stare = 'lipsa'", org.id, azi)) {
+    NF.lipsaScoala(b.copil_id, { zi: azi, la: b.la, scoala: b.scoala || '', faraTelefon: true });
+  }
   return { id: org.id, name: org.name };
 }
 

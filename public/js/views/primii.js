@@ -6,7 +6,10 @@ import { api } from '../api.js';
 const li = (...x) => h('li', {}, ...x);
 const fapt = (val, et) => h('div', {}, h('b', {}, val), h('span', {}, et));
 
-const TABURI = [['despre', '📘 Despre finanțare'], ['activitati', '📋 Activități și evidență'], ['echipa', '👥 Echipa de proiect'], ['documente', '📁 Documentele proiectului'], ['cereri', '🤖 Documente generate']];
+// „📄 Documente pregătite” (cererile de documente): deschisă pentru toate școlile (Flavian, 01.01.2027); școala doar trimite
+// modelul și descarcă documentul gata, pregătit de echipa sKOOLplay (la școli nu există butoane de AI)
+const TAB_CERERI = '📄 Documente pregătite';
+const TABURI = [['despre', '📘 Despre finanțare'], ['activitati', '📋 Activități și evidență'], ['echipa', '👥 Echipa de proiect'], ['documente', '📁 Documentele proiectului'], ['cereri', TAB_CERERI]];
 
 /** Documentele proiectului, ca pagină separată (pentru secretariat, contabilitate și personalul de proiect), cu cererile de documente. */
 export async function documentePagina({ params }) {
@@ -27,7 +30,7 @@ export async function documentePagina({ params }) {
   prima = false;
   return h('div', { class: 'stack' },
     pageHead('📁 Documentele proiectului', { sub: 'Contractul de finanțare și anexele lui, bugetul, graficul de activități, cererea de finanțare, procesele-verbale, listele de prezență și rapoartele: PDF, Word sau Excel.' }),
-    h('div', { class: 'eval-taburi' }, [['documente', '📁 Documentele proiectului', b], ['cereri', '🤖 Documente generate', `${b}?t=cereri`]].map(([k, t, href]) => h('a', { class: `btn ${k === tab ? 'btn-primary' : ''}`, href, 'data-link': '' }, t))),
+    h('div', { class: 'eval-taburi' }, [['documente', '📁 Documentele proiectului', b], ['cereri', TAB_CERERI, `${b}?t=cereri`]].map(([k, t, href]) => h('a', { class: `btn ${k === tab ? 'btn-primary' : ''}`, href, 'data-link': '' }, t))),
     corp);
 }
 
@@ -88,7 +91,7 @@ function despre() {
         li('Progresul elevilor din grupul-țintă și al activităților făcute de fiecare învățător, pe categoriile proiectului.'),
         li('Evidența pe elev: ce activități a primit fiecare copil și prezența (fișa MATE și planul de servicii educaționale rămân în SIIIR).'),
         li('Raportarea: formularele vin după ce ministerul trimite instrucțiunile de raportare și nomenclatorul tag-urilor.'),
-        li('Mai târziu: analiza documentelor încărcate cu ajutorul inteligenței artificiale și sprijin la planificarea activităților.')),
+        li('Documentele de care are nevoie proiectul, pregătite și verificate de echipa sKOOLplay din modelul trimis de dumneavoastră (fila „📄 Documente pregătite”); mai târziu, sprijin la planificarea activităților.')),
       h('p', { class: 'muted small' }, 'Sursa: anunțul de lansare a apelului de selecție (28 septembrie 2026), modelul cererii de finanțare și documentul „Întrebări și răspunsuri” al Ministerului Educației și Cercetării (edu.ro/primii). Formularele finale de raportare și nomenclatorul tag-urilor vor fi comunicate de minister după semnarea acordurilor de finanțare.'))),
   );
 }
@@ -239,7 +242,7 @@ async function documente(orgId, reincarca) {
         : h('p', { class: 'muted' }, 'Încă nu ați încărcat alte documente.'))));
 }
 
-// =====================================================================  🤖 DOCUMENTE GENERATE (cererile de documente)
+// =====================================================================  📄 DOCUMENTE PREGĂTITE (cererile de documente)
 const STARE_CLS = { trimis: 'info', in_lucru: 'warn', gata: 'good' };
 
 async function cereri(orgId, reincarca) {

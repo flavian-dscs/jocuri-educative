@@ -109,8 +109,10 @@ aplicația.”
    - Echipa de proiect și rolurile
    - Activitățile și evidența pe elev
    - Documentele proiectului: documentele de bază, fiecare cu locul lui (`scoala-primii-documente`, `birou-documente`, v129)
-   - 🤖 Documente generate: cererea unui document, cu modelul (`scoala-primii-documente-generate`,
-     `birou-documente-generate`, v129)
+   - 📄 Documente pregătite (până la v150: „🤖 Documente generate”): cererea unui document, cu modelul (`scoala-primii-documente-generate`,
+     `birou-documente-generate`, v129); după v150 (nepublicat, decizia lui Flavian din 01.01.2027): deschisă pentru toate școlile,
+     fără cost pe cerere; fila școlii se numește „📄 Documente pregătite” (pregătite și verificate de echipa sKOOLplay, fără butoane
+     de AI la școli); la administratori, „🎯 Cereri PRIMII” rămâne cu „🤖 Generează cu AI”
    - Raportarea
 5. **Biroul școlii (secretariat, contabilitate, personal de proiect)**: vezi articolele de mai jos
    - 💼 Unde sunt în meniu: grupurile „Biroul școlii” și „Contabilitate”, filele de sus (`birou-meniu-grupuri`, v129);
@@ -215,7 +217,12 @@ aplicația.”
     (`after-school-pagina-parinte`); cererile de înscriere se șterg după 6 luni și cele deschise, plus emailurile către centru și familie
     (`after-school-inscrieri`, `after-school-inscriere-familie`);
     📷 albumul grupei, ca la grădiniță: fotografiile pe serverul nostru din UE, 365 de zile, doar cu acordul
-    pentru fotografii (`after-school-album`, `after-school-album-parinte`)
+    pentru fotografii (`after-school-album`, `after-school-album-parinte`);
+    după v150 (nepublicat, decizia lui Flavian din 01.01.2027): 🚶 „nu era la școală” la tura de preluare anunță familia imediat
+    („🚶 … nu a fost la școală azi”, cu ora, școala, numele și telefonul centrului; pe pagină, pe telefon și, cui primește veștile
+    pe email, un email pe loc, nu doar seara), o dată pe zi; „↩︎ L-am găsit, anulează” trimite corectura „✓ Am greșit: … a fost
+    la școală”, tot o dată; animatorul vede „✉️ Familia a fost anunțată” lângă telefoanele familiei; familia o poate opri la
+    „⚙️ Ce notificări primiți” (`after-school-tura`, `after-school-notificari-parinte`, `after-school-pagina-parinte`)
 
 ## Unde stau articolele (sursa unică)
 

@@ -127,7 +127,8 @@ test('secțiunile mari: întrebările tipice găsesc articolul potrivit (fără 
     'Cum trec o activitate PRIMII?': 'Cum trec o activitate PRIMII făcută cu elevii?',
     'Unde încarc documentele proiectului PRIMII?': 'Unde încarc documentele proiectului PRIMII (contractul, anexele, bugetul, graficul)?',
     'Unde e contractul de finanțare PRIMII?': 'Unde încarc documentele proiectului PRIMII (contractul, anexele, bugetul, graficul)?',
-    'Cum cer un document generat în PRIMII?': 'Cum cer un document pentru proiect (🤖 Documente generate)?',
+    'Cum cer un document generat în PRIMII?': 'Cum cer un document pentru proiect (📄 Documente pregătite)?',
+    'Cum cer un document pregătit în PRIMII?': 'Cum cer un document pentru proiect (📄 Documente pregătite)?',
     // biroul școlii și contabilitatea
     'Cum trec orele la plata cu ora?': 'Cum trec orele plătite cu ora?',
     'Cine dă viza CFP?': 'Cine dă viza CFP și unde e registrul vizelor?',

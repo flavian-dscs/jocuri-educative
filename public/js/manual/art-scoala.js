@@ -785,19 +785,19 @@ export default [
   },
   {
     id: 'scoala-primii-documente-generate',
-    titlu: 'Cum cer un document pentru proiect (🤖 Documente generate)?',
+    titlu: 'Cum cer un document pentru proiect (📄 Documente pregătite)?',
     roluri: ['director', 'profesor'],
     pagini: ['/scoala/:orgId/primii'],
-    cuvinte: 'documente generate cerere document draft model sablon raport lista situatie primii trimis in lucru gata descarc document gata',
+    cuvinte: 'documente pregatite documente generate cerere document draft model sablon raport lista situatie primii trimis in lucru gata descarc document gata',
     pasi: [
-      'Meniu → **🎯 PRIMII** → fila **🤖 Documente generate**.',
+      'Meniu → **🎯 PRIMII** → fila **📄 Documente pregătite**.',
       'La **Ce document vă trebuie**, scrieți numele lui (de exemplu, „Raportul trimestrial de progres”).',
       'La **Ce trebuie să conțină**, scrieți pe scurt ce să cuprindă și pentru ce perioadă.',
       'La **Modelul (draftul)**, alegeți fișierul cu modelul documentului.',
       'Apăsați **„📤 Trimiteți cererea”**.',
     ],
     note: [
-      'Echipa sKOOLplay pregătește documentul pe baza modelului și a documentelor proiectului încărcate în platformă (contractul, anexele, bugetul, graficul), îl verifică și vi-l trimite înapoi pe aceeași pagină.',
+      'Echipa sKOOLplay pregătește documentul pe baza modelului și a documentelor proiectului încărcate în platformă (contractul, anexele, bugetul, graficul), îl verifică și vi-l trimite înapoi pe aceeași pagină. Fila e deschisă pentru toate școlile care au PRIMII.',
       'Echipa sKOOLplay primește un email imediat ce trimiteți cererea.',
       'Starea cererii: **Trimis** (am primit-o), **În lucru** (pregătim documentul), **Gata** (apare butonul **„⬇️ Descărcați documentul gata”**). Dacă avem nevoie de ceva, vă scriem un mesaj chiar în dreptul cererii.',
       'O cerere se poate retrage cât timp este „Trimis”. Modelul: PDF, Word sau Excel, până la 15 MB. Cererile le văd doar membrii echipei PRIMII și conturile de secretariat, contabilitate și proiect ale școlii.',

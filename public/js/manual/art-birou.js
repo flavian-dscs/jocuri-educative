@@ -468,12 +468,12 @@ export default [
   },
   {
     id: 'birou-documente-generate',
-    titlu: 'Cum cer un document pentru proiect (🤖 Documente generate)?',
+    titlu: 'Cum cer un document pentru proiect (📄 Documente pregătite)?',
     roluri: ['secretariat', 'contabilitate', 'proiect'],
     pagini: ['/scoala/:orgId/documente'],
-    cuvinte: 'documente generate cerere document draft model sablon raport lista situatie primii trimis in lucru gata descarc',
+    cuvinte: 'documente pregatite documente generate cerere document draft model sablon raport lista situatie primii trimis in lucru gata descarc',
     pasi: [
-      'Meniu → **📁 Documentele proiectului** → fila **🤖 Documente generate**.',
+      'Meniu → **📁 Documentele proiectului** → fila **📄 Documente pregătite**.',
       'Scrieți **Ce document vă trebuie** și, pe scurt, **Ce trebuie să conțină**.',
       'La **Modelul (draftul)**, alegeți fișierul cu modelul documentului.',
       'Apăsați **„📤 Trimiteți cererea”**.',
