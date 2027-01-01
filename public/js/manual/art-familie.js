@@ -823,7 +823,7 @@ export default [
     pagini: [],
     cuvinte: 'cercetas cercetasi natura supravietuire siguranta afara padure munte drumetie excursie ratacit pierdut fluier copac 112 salvamont vreme haine straturi ploaie furtuna apa ciuperci bobite capuse albine urs sarpe vipera caini stana orientare busola soare harta marcaje traseu rucsac noduri tabara cort foc prim ajutor zgarietura arsura urme stele steaua polara carul mare insigna clip weekend mici 3-6 ani',
     pasi: [
-      'Pe ecranul copilului, la jocuri, apăsați **🏕️ Cercetaș**. Sus alegeți nivelul: al clasei copilului și cel de dinainte (la clasa pregătitoare: 5 ani și CP).',
+      'Pe ecranul copilului, la jocuri, apăsați **🏕️ Cercetaș**. Sus alegeți nivelul: de la CP până la clasa copilului (la clasa pregătitoare: 5 ani și CP). Nivelurile claselor mai mari nu apar: clasa se schimbă în Zona părintelui, la copil, cu „✏️ Modifică”.',
       'Copilul alege o temă (de exemplu „Dacă m-am rătăcit”, „Ursul și pădurea”, „Marcajele de pe potecă”, „Cerul nopții”). Întâi vede fișele: un desen mare și un sfat scurt; le trece cu degetul sau cu **›**.',
       'Urmează un clip scurt (15–40 de secunde), desenat, în care Kooli povestește în bulă. Clipul se poate opri (**⏸**), relua (↻) sau sări (**Mai departe**).',
       'La final sunt 3–4 întrebări. Prima alegere contează; apoi se vede răspunsul bun. Cu cel puțin 60% răspunsuri bune, copilul primește „🏅 insigna de cercetaș” a temei și un abțibild în album. Altfel, poate încerca din nou.',
