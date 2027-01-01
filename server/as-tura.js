@@ -3,14 +3,16 @@
 // Fiecare copil are școala lui (din lista școlilor centrului) și, pe fiecare zi de luni până vineri, ora la care e luat de la
 // școală (sau „— nu vine” în ziua aceea). Pagina „🚶 Tura de azi” pune copiii pe școli și ore (o „rundă” = o școală la o oră),
 // cu animatorul care merge la fiecare rundă și cu ce a anunțat familia azi (absență, învoire, „Cine îl ia azi”, din cererile
-// existente). Pe stradă, animatorul bifează „✓ L-am luat” (ora se notează) sau „nu era la școală”: atunci apare îndemnul clar
-// să sune familia, cu telefoanele de pe listă. Nu pleacă niciun mesaj singur. Dacă ora unei runde a trecut și sunt copii
-// nebifați, runda iese „⏰ întârzie”. La centru, „✓ A sosit” se completează dintr-o atingere din bifa turei (nu singur).
+// existente). Pe stradă, animatorul bifează „✓ L-am luat” (ora se notează) sau „nu era la școală”: atunci familia primește
+// imediat vestea (Flavian, 01.01.2027: pe pagină, pe telefon, pe email; o dată pe zi; corectura, dacă bifa se anulează; în
+// server/notificari-familii.js), iar animatorul vede îndemnul să sune familia, cu telefoanele de pe listă.
+// Dacă ora unei runde a trecut și sunt copii nebifați, runda iese „⏰ întârzie”. La centru, „✓ A sosit” se completează dintr-o atingere din bifa turei (nu singur).
 // Orele și școlile le țin administratorul și recepția; bifele le pun animatorii, recepția și administratorul.
 const { db, all, one, run, log } = require('./db');
 const { HttpError } = require('./auth');
 const G = require('./gradinita');
 const A = require('./after-school');
+const NF = () => require('./notificari-familii'); // 🔔 „nu a fost la școală” (familia află imediat)
 
 db.exec(`
 CREATE TABLE IF NOT EXISTS as_scoli (
@@ -206,7 +208,7 @@ function tura(user, g, zi0) {
       id: c.id, prenume: c.prenume, nume: c.nume, clasa_text: G.CLASE[c.clasa] || '', grupa_id: c.grupa_id, grupa: c.grupa_nume || '',
       ...a, bifa: b ? { stare: b.stare, la: b.la } : null, sosit_la: sosiri.get(c.id) || null,
       // 📞 „nu era la școală”: telefoanele de pe lista celor care pot veni după copil, ca animatorul să sune familia
-      ...(b?.stare === 'lipsa' ? { telefoane: A.persoaneOut(c.id, true).filter((p) => p.telefon).map((p) => ({ nume: p.nume, relatie: p.relatie, telefon: p.telefon })) } : {}),
+      ...(b?.stare === 'lipsa' ? { telefoane: A.persoaneOut(c.id, true).filter((p) => p.telefon).map((p) => ({ nume: p.nume, relatie: p.relatie, telefon: p.telefon })), familia: NF().turaStare(c.id, zi) } : {}),
     });
   }
   let lista = [...runde.values()].sort((x, y) => x.ora.localeCompare(y.ora) || x.scoala.localeCompare(y.scoala, 'ro'));
@@ -231,14 +233,21 @@ function bifeaza(user, g, cid, b) {
   if ((b?.zi || azi) !== azi) throw new HttpError(400, 'Tura se bifează doar în ziua ei.');
   const c = one('SELECT c.* FROM gr_copii c JOIN as_orar o ON o.copil_id = c.id WHERE c.id = ? AND c.org_id = ? AND c.activ = 1', Number(cid), g.id);
   if (!c) throw new HttpError(404, 'Copilul nu este în tura after-school-ului.');
+  const inainte = one('SELECT stare FROM as_tura_bifa WHERE copil_id = ? AND zi = ?', c.id, azi)?.stare || null;
+  let la = null;
   if (b?.ce === 'anuleaza') {
     run('DELETE FROM as_tura_bifa WHERE copil_id = ? AND zi = ?', c.id, azi);
   } else if (b?.ce === 'luat' || b?.ce === 'lipsa') {
-    const la = eOra(b.la) ? b.la : A.ora();
+    la = eOra(b.la) ? b.la : A.ora();
     run(`INSERT INTO as_tura_bifa (copil_id, zi, stare, la, notat_de) VALUES (?, ?, ?, ?, ?)
          ON CONFLICT (copil_id, zi) DO UPDATE SET stare = excluded.stare, la = excluded.la, notat_de = excluded.notat_de`, c.id, azi, b.ce, la, user.id);
     if (b.ce === 'lipsa') log(user.id, g.id, 'tura: copilul nu era la școală (after-school)', { copil: c.id });
   } else throw new HttpError(400, 'Nu știu ce să bifez.');
+  // 🔔 familia: „nu a fost la școală azi” (o dată pe zi) sau corectura, dacă bifa „nu era” s-a anulat ori a devenit „l-am luat”
+  try {
+    if (b.ce === 'lipsa') NF().lipsaScoala(c.id, { zi: azi, la, scoala: one('SELECT s.nume FROM as_orar o JOIN as_scoli s ON s.id = o.scoala_id WHERE o.copil_id = ?', c.id)?.nume || '' });
+    else if (inainte === 'lipsa') NF().lipsaCorectata(c.id, { zi: azi, la });
+  } catch (e) { console.error('[tura] notificarea familiei:', e.message); }
   return tura(user, g, azi);
 }
 
@@ -302,7 +311,7 @@ function pentruParinte(c) {
   const o = one('SELECT o.*, s.nume AS scoala FROM as_orar o LEFT JOIN as_scoli s ON s.id = o.scoala_id AND s.activ = 1 WHERE o.copil_id = ?', c.id);
   if (!o || !o.scoala) return null;
   const b = one('SELECT stare, la FROM as_tura_bifa WHERE copil_id = ? AND zi = ?', c.id, G.azi());
-  return { scoala: o.scoala, ore: ZILE.slice(1).map((z, i) => ({ zi: z, ora: o[`z${i + 1}`] || null })), azi: b && b.stare === 'luat' ? { la: b.la } : null };
+  return { scoala: o.scoala, ore: ZILE.slice(1).map((z, i) => ({ zi: z, ora: o[`z${i + 1}`] || null })), azi: b && b.stare === 'luat' ? { la: b.la } : null, lipsa: b && b.stare === 'lipsa' ? { la: b.la } : null };
 }
 
 module.exports = { MAX_SCOLI, ZILE, ziSapt, scoli, adaugaScoala, redenumesteScoala, stergeScoala, scoliDinCopii, orar, salveazaOrar, tura, bifeaza, alegeOm, caSaptamanaTrecuta, auSosit, cuTura, pentruParinte, anunt };

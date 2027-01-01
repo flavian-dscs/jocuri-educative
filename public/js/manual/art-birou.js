@@ -45,6 +45,7 @@ export default [
       'Sus: licența școlii, numărul de elevi, de clase și de profesori.',
       'Clasele cele mai active și lista personalului.',
       'La director și la secretariat, „⏰ Termene din registru”: documentele din registrul de intrări-ieșiri al căror termen vine în 7 zile sau a trecut și care încă nu au răspuns.',
+      'La director și la contabilitate, cardul **📦 Dosarul de achiziție**: modelele pentru cumpărarea licenței din buget (vedeți articolul „Cum cumpără școala licența din buget (dosarul de achiziție)?”).',
       'Scurtături, în aceleași grupuri ca meniul: la Biroul școlii, **⏱️ Pontajul**, **🗄️ Documentele biroului**, **📒 Registrul de intrări-ieșiri** și **📄 Adeverințe pentru elevi** (directorul și secretariatul) și **📁 Documentele proiectului**; la Contabilitate, **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug**, **💶 Salarii (EduSAL)** și **📊 Rapoarte**.',
     ],
   },
@@ -468,12 +469,12 @@ export default [
   },
   {
     id: 'birou-documente-generate',
-    titlu: 'Cum cer un document pentru proiect (🤖 Documente generate)?',
+    titlu: 'Cum cer un document pentru proiect (📄 Documente pregătite)?',
     roluri: ['secretariat', 'contabilitate', 'proiect'],
     pagini: ['/scoala/:orgId/documente'],
-    cuvinte: 'documente generate cerere document draft model sablon raport lista situatie primii trimis in lucru gata descarc',
+    cuvinte: 'documente pregatite documente generate cerere document draft model sablon raport lista situatie primii trimis in lucru gata descarc',
     pasi: [
-      'Meniu → **📁 Documentele proiectului** → fila **🤖 Documente generate**.',
+      'Meniu → **📁 Documentele proiectului** → fila **📄 Documente pregătite**.',
       'Scrieți **Ce document vă trebuie** și, pe scurt, **Ce trebuie să conțină**.',
       'La **Modelul (draftul)**, alegeți fișierul cu modelul documentului.',
       'Apăsați **„📤 Trimiteți cererea”**.',

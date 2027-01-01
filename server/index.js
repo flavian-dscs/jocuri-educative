@@ -32,8 +32,9 @@ function fisiereOffline() {
 }
 
 // paginile publice (fără cont), pentru sitemap.xml și robots.txt
-const PAGINI_PUBLICE = ['/', '/despre', '/familie', '/siguranta', '/termeni', '/confidentialitate'];
+const PAGINI_PUBLICE = ['/', '/despre', '/familie', '/incercati-gratuit', '/siguranta', '/termeni', '/confidentialitate'];
 const PORNIT_LA = new Date().toISOString().slice(0, 10);
+const SITE_CANONIC = 'https://www.jocuri.dscs.ro';
 
 function ensureSuperadmin() {
   if (one('SELECT 1 AS x FROM users WHERE is_superadmin = 1')) return;
@@ -146,6 +147,8 @@ function createApp() {
   const licente = require('./licente');
   app.use('/api/platform', licente.admin); // pachete, coduri de activare, acordare și prelungire de licențe
   app.use('/api', licente.scoala); // directorul: licența școlii și activarea cu cod
+  const dosar = require('./dosar-achizitie');
+  app.use('/api', dosar.router); // 📦 dosarul de achiziție al unității (directorul, contabilitatea), completat din cont
   const sezon = require('./sezon');
   app.use('/api', sezon.pub); // ce temă de sezon arată paginile (fără cont)
   app.use('/api/platform', sezon.admin);
@@ -252,11 +255,19 @@ function createApp() {
 
   // 🔎 pentru motoarele de căutare: ce pagini sunt publice (aplicația din spatele contului nu se indexează)
   // adresa pe care a venit cererea (pe live: https://www.jocuri.dscs.ro), ca linkurile să fie pe domeniul canonic
-  const siteUrl = (req) => `${(req.get('x-forwarded-proto') || req.protocol).split(',')[0]}://${req.get('host')}`;
+  // pe live, oricare ar fi adresa pe care a venit robotul (jocuri.dscs.ro fără www, adresa de la Render),
+  // linkurile din robots.txt și sitemap.xml sunt pe adresa canonică, cea din <link rel="canonical"> al paginilor
+  const siteUrl = (req) => {
+    const gazda = String(req.get('host') || '').toLowerCase().replace(/:\d+$/, '');
+    if (gazda === 'jocuri.dscs.ro' || gazda.endsWith('.jocuri.dscs.ro') || gazda.endsWith('.onrender.com')) return SITE_CANONIC;
+    return `${(req.get('x-forwarded-proto') || req.protocol).split(',')[0]}://${req.get('host')}`;
+  };
   app.get('/robots.txt', (req, res) => {
     res.type('text/plain').set('Cache-Control', 'public, max-age=3600').send(
       ['User-agent: *', 'Allow: /$', ...PAGINI_PUBLICE.filter((p) => p !== '/').map((p) => `Allow: ${p}$`),
         'Disallow: /api/', 'Disallow: /scoala/', 'Disallow: /platforma/', 'Disallow: /profil', 'Disallow: /clasa/', 'Disallow: /parinte/', 'Disallow: /tema/', 'Disallow: /zi/', 'Disallow: /verifica/', 'Disallow: /gradinita/p/', 'Disallow: /after-school/p/',
+        // linkurile personale (invitații, confirmări) și paginile din spatele contului
+        'Disallow: /alatura-te/', 'Disallow: /invitatie/', 'Disallow: /confirma-email', 'Disallow: /schimba-parola', 'Disallow: /diploma', 'Disallow: /manual',
         '', `Sitemap: ${siteUrl(req)}/sitemap.xml`, ''].join('\n'),
     );
   });
@@ -279,6 +290,7 @@ function createApp() {
       if (!areCheie(vociR2.chei, k)) return next();
       res.set('Cache-Control', 'public, max-age=86400').redirect(302, vociR2.url + req.path);
     });
+  app.use(dosar.pub); // 📦 dosarul de achiziție, varianta publică (pagina „Despre”), fără date de unitate
   app.use(require('./routes/email-familie')); // ✉️ linkurile din emailurile familiilor: confirmă adresa / nu mai primesc
   // paginile fără cont: tema elevului și pagina părinților
   app.get(/^\/verifica\/[A-Za-z0-9-]{4,20}\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'verifica.html')));
@@ -347,6 +359,7 @@ if (require.main === module) {
   require('./copii-siguranta').porneste(); // o copie de siguranță a bazei de date în fiecare zi
   require('./gradinita-album').porneste(); // 📷 fotografiile albumelor mai vechi de un an se șterg singure
   require('./gradinita-pastrare').porneste(); // 📦 copiii plecați: anunțul cu 45 de zile înainte, apoi ștergerea arhivei
+  require('./gradinita-sanatate').porneste(); // 💊 medicamentele după 6 luni, 🩹 incidentele copiilor plecați la termen
   const N = require('./notificari');
   setInterval(() => N.rezumatSeara().catch((e) => console.error('Rezumat seara:', e.message)), 10 * 60e3).unref();
   // ✉️ familiile fără aplicație (pagina copilului): rezumatul zilei pe email, seara, cel mult unul pe zi
@@ -360,6 +373,7 @@ if (require.main === module) {
   setInterval(() => { try { require('./statistici').curata(); } catch (e) { console.error('Statistici:', e.message); } }, 12 * 3600e3).unref(); // 📊 mai vechi de 120 de zile
   setInterval(() => require('./comunitate').incheie(), 30 * 60e3).unref(); // provocările dintre prieteni: încheie săptămâna trecută
   setInterval(() => { try { require('./inscrieri').curata(); } catch (e) { console.error('Înscrieri:', e.message); } }, 12 * 3600e3).unref(); // 📝 cererile închise de peste 6 luni
+  setInterval(() => { try { require('./reinscrieri').curata(); } catch (e) { console.error('Reînscrieri:', e.message); } }, 12 * 3600e3).unref(); // 🔁 răspunsurile, la 6 luni după termen
   setInterval(() => require('./push').mementouri().catch((e) => console.error('Memento:', e.message)), 10 * 60e3).unref();
 }
 

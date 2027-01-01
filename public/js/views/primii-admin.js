@@ -1,4 +1,5 @@
-// 🎯 Cereri PRIMII (administratorii platformei): modelele (drafturile) trimise de școli din „🤖 Documente generate”.
+// 🎯 Cereri PRIMII (administratorii platformei): modelele (drafturile) trimise de școli din „📄 Documente pregătite”
+// (fila lor din PRIMII; aici, la administratori, rămâne „🤖 Documente generate”, cu generarea cu AI).
 // Administratorul descarcă modelul și documentele proiectului școlii, pregătește documentul și îl încarcă înapoi
 // (cererea trece la „Gata”, iar școala îl descarcă). „🤖 Generează cu AI” scrie, cu Claude, o CIORNĂ (document Word)
 // pe care doar administratorii o văd: o descarcă, o verifică și o trimit școlii („✅ Trimite școlii”) sau încarcă
@@ -46,7 +47,7 @@ export async function cereriPrimiiPagina() {
   };
   await deseneaza();
   return h('div', { class: 'stack' },
-    pageHead('🎯 Cereri PRIMII', { sub: 'Documentele cerute de școli în PRIMII → „🤖 Documente generate”: modelul trimis, ce trebuie să conțină și documentul gata.' }),
+    pageHead('🎯 Cereri PRIMII', { sub: 'Documentele cerute de școli în PRIMII → „📄 Documente pregătite” (🤖 Documente generate): modelul trimis, ce trebuie să conțină și documentul gata.' }),
     corp);
 }
 

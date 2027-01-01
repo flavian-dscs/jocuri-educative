@@ -173,6 +173,7 @@ export function notificariFamilie(h, { baza, date = null, clasaCard = '', laSchi
   // ✉️ pe email: rezumatul zilei, seara (doar dacă serverul trimite emailuri; pe paginile demo nu pleacă nimic)
   function email() {
     const e = D.email;
+    const urgent = D.preferinte?.some((t) => t.id === 'tura' && t.pornit); // 🚶 after-school: vestea urgentă vine pe loc
     if (!e?.trimise) return null;
     const trimite = (corp, text) => fa(async () => {
       const x = await cere(`${baza}/notificari/email`, 'POST', corp);
@@ -191,7 +192,7 @@ export function notificariFamilie(h, { baza, date = null, clasaCard = '', laSchi
       const f = h('form', { class: 'nf-rand nf-email' }, h('input', { type: 'email', name: 'email', required: true, maxLength: 160, autocomplete: 'email', placeholder: 'adresa@exemplu.ro', 'aria-label': 'Adresa de email' }), h('button', { class: 'nf-btn nf-plin', type: 'submit' }, '✉️ Trimite emailul de confirmare'));
       f.onsubmit = (ev) => { ev.preventDefault(); trimite({ email: f.elements.email.value }, `✓ Am trimis un email la ${f.elements.email.value}. Deschideți-l și apăsați „✓ Confirm adresa”.`); };
       corp = [
-        h('p', { class: 'nf-mic' }, `Nu aveți notificările pe telefon? Primiți seara (după ora ${e.ora}), o dată pe zi, un email cu ce nu ați citit încă aici. Fără reclame; doar prenumele copilului și vestea.`),
+        h('p', { class: 'nf-mic' }, `Nu aveți notificările pe telefon? Primiți seara (după ora ${e.ora}), o dată pe zi, un email cu ce nu ați citit încă aici${urgent ? ' („nu a fost la școală” vine imediat)' : ''}. Fără reclame; doar prenumele copilului și vestea.`),
         e.din_inscriere ? h('div', { class: 'nf-rand' }, h('button', { class: 'nf-btn', type: 'button', onclick: () => trimite({ din_inscriere: true }, `✓ Am trimis un email la ${e.din_inscriere}. Deschideți-l și apăsați „✓ Confirm adresa”.`) }, `✉️ Folosiți adresa din cererea de înscriere (${e.din_inscriere})`)) : null,
         f];
     } else if (!e.confirmat) {
@@ -207,7 +208,7 @@ export function notificariFamilie(h, { baza, date = null, clasaCard = '', laSchi
         fa(async () => { const x = await cere(`${baza}/notificari/email`, 'PUT', { mod: f.elements.mod.value }); mesaj = { ok: true, text: '✓ Am salvat.' }; pune(x.notificari); });
       };
       corp = [
-        h('p', { class: e.primeste ? 'nf-ok' : 'nf-mic' }, e.primeste ? `✉️ Seara (după ora ${e.ora}) primiți pe ${e.adresa} rezumatul zilei, dacă e ceva nou.` : e.mod === 'nu' ? `Pe ${e.adresa} nu vin emailuri (ați ales „Deloc”).` : `Acum nu vin emailuri pe ${e.adresa}: primiți notificările pe telefon.`),
+        h('p', { class: e.primeste ? 'nf-ok' : 'nf-mic' }, e.primeste ? `✉️ Seara (după ora ${e.ora}) primiți pe ${e.adresa} rezumatul zilei, dacă e ceva nou${urgent ? '; „nu a fost la școală” vine imediat' : ''}.` : e.mod === 'nu' ? `Pe ${e.adresa} nu vin emailuri (ați ales „Deloc”).` : `Acum nu vin emailuri pe ${e.adresa}: primiți notificările pe telefon.`),
         h('p', { class: 'nf-mic' }, 'Rezumatul pe email:'), f];
     }
     return h('details', { class: 'nf-email-bloc', open: !!e.adresa && !e.confirmat }, h('summary', {}, '✉️ Pe email'), ...corp.filter(Boolean));

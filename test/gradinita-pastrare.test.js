@@ -158,7 +158,7 @@ test('plecarea: arhiva păstrată, restul șters, linkul arată doar arhiva, anu
   assert.equal((await sec('GET', U)).body.plecati, undefined);
   r = await dir('GET', `${U}/plecati`);
   assert.equal(r.body.copii.length, 1);
-  assert.deepEqual({ ...r.body.copii[0], plecat_la: undefined }, { id: ana.id, prenume: 'Ana', nume: 'Popa', grupa: 'Grupa mare', plecat_la: undefined, sterge_la: dupa, anuntat_la: null, email_familie: true, email_trimis: false, observatii: 2, fise: 1, ciorne: 1 });
+  assert.deepEqual({ ...r.body.copii[0], plecat_la: undefined }, { id: ana.id, prenume: 'Ana', nume: 'Popa', grupa: 'Grupa mare', plecat_la: undefined, sterge_la: dupa, anuntat_la: null, email_familie: true, email_trimis: false, observatii: 2, fise: 1, ciorne: 1, incidente: 0 });
   z = await zip((await dir('GET', `${U}/plecati/${ana.id}/arhiva`)).buf);
   assert.match(await z('arhiva.html'), /podul împreună/, 'grădinița are toate observațiile');
   r = await dir('GET', `${U}/plecati/arhiva`);

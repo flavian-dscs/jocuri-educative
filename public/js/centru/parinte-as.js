@@ -60,11 +60,15 @@ function cluburi(d) {
 function tura(d) {
   const t = d.tura;
   if (!t) return null;
-  return card('🚶 De la școală la after-school',
+  const el = card('🚶 De la școală la after-school',
     h('p', {}, `Animatorul trece pe la ${t.scoala}, la ora:`),
     h('ul', { class: 'g-lista' }, ...t.ore.map((x) => h('li', {}, h('b', {}, `${x.zi[0].toUpperCase()}${x.zi.slice(1)}: `), x.ora || '— nu vine'))),
     t.azi ? h('p', { class: 'g-ok' }, `✓ Azi a plecat de la școală cu animatorul la ${t.azi.la}.`) : null,
+    // 🚶 „nu era la școală” (bifat de animator; familia a primit și notificarea): de lămurit cu after-school-ul
+    t.lipsa ? h('p', { class: 'g-alerta', role: 'alert' }, `🚶 Azi, la ora preluării (${t.lipsa.la}), animatorul nu a găsit copilul la școală. Dacă știți de ce, vă rugăm să ne spuneți.`) : null,
     h('p', { class: 'g-mic' }, 'Dacă într-o zi nu vine sau îl ia altcineva, trimiteți „Anunț de absență” sau „Cine îl ia azi” de mai jos.'));
+  el.id = 'tura';
+  return el;
 }
 
 function lunar(d, B, reia) {

@@ -33,6 +33,22 @@ const album = (d, cod) => {
   return loc;
 };
 
+/** 💊 Medicamentele și 🩹 incidentele (incidente-familie.js, încărcat la nevoie). */
+const sanatate = (d, cod) => {
+  if (!d.sanatate) return null;
+  const loc = h('div');
+  import('./incidente-familie.js').then((m) => loc.replaceChildren(m.cardSanatate(d.sanatate, cod, { B, tx, copil: d.copil.prenume }))).catch(() => {});
+  return loc;
+};
+
+/** 🔁 Reînscrierea pentru anul școlar următor (reinscrieri.js, încărcat la nevoie): doar când centrul a pornit-o pentru grupă. */
+const reinscriere = (d, cod, app, reia) => {
+  if (!d.reinscriere) return null;
+  const loc = h('div');
+  import('./reinscrieri.js').then((m) => loc.replaceChildren(m.cardFamilie(d.reinscriere, d.copil.prenume, cod, { B, tx, app, reia }))).catch(() => {});
+  return loc;
+};
+
 export async function parinte(app, cod, trimis = null, acordOk = null) {
   let d;
   try {
@@ -49,13 +65,16 @@ export async function parinte(app, cod, trimis = null, acordOk = null) {
   const bara = h('span', {}, clopotel(h, d.notificari?.necitite || 0));
   const laSchimbare = (n) => bara.replaceChildren(clopotel(h, n));
   const deRaspuns = (d.acorduri || []).some((a) => a.stare === 'nedat' || a.stare === 'vechi'); // ✍️ sus, cât timp sunt acorduri fără răspuns
+  const reinsSus = d.reinscriere?.deschisa && !d.reinscriere.raspuns; // 🔁 sus, cât timp familia n-a răspuns
   app.replaceChildren(h('div', { class: 'g-layout g-parinte' },
     h('header', { class: 'g-bara' }, h('span', { class: 'g-logo' }, tx('🧸 '), h('b', {}, copil.gradinita)), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-muted' }, copil.grupa), bara),
     h('main', { class: 'g-pagina' },
       h('div', { class: 'g-titlu' }, h('h1', {}, `Bună ziua! Pagina copilului: ${copil.prenume}`), h('p', { class: 'g-muted' }, tx(`În ultimele 30 de zile: ${d.prezenta.prezente} zile la grădiniță${d.prezenta.absente ? `, ${d.prezenta.absente} ${d.prezenta.absente === 1 ? 'zi' : 'zile'} absent` : ''}.`))),
       cuId('cereri', cereri(d, cod, reia, trimis)), // ✉️ sus, chiar sub titlu (Flavian, 01.01.2027): absența, învoirea, cine îl ia
+      d.sanatate?.incidente.some((i) => !i.vazut_la) ? cuId('sanatate', sanatate(d, cod)) : null, // 🩹 un incident neconfirmat: sus
       d.notificari ? notificariFamilie(h, { baza: `/api${B}/p/${encodeURIComponent(cod)}`, date: d.notificari, clasaCard: 'g-card', laSchimbare }) : null,
       deRaspuns ? acorduri(d, cod, reiaAcord, acordOk) : null,
+      reinsSus ? cuId('reinscriere', reinscriere(d, cod, app, reia)) : null,
       saptamana(d),
       echipa(d),
       expeditie(d),
@@ -64,10 +83,12 @@ export async function parinte(app, cod, trimis = null, acordOk = null) {
       AS ? extraAS(cod) : null, // 📈 raportul lunar, 🚶 orele de preluare, 🏫 temele de la învățătoare (parinte-as.js)
       cuId('seara', seara(d, cod)),
       cuId('anunturi', anunturi(d, cod, necitite, reia)),
+      d.sanatate?.incidente.some((i) => !i.vazut_la) ? null : cuId('sanatate', sanatate(d, cod)), // 💊 medicamentele și 🩹 incidentele
       cuId('album', album(d, cod)),
       cuId('plata', plata(d)),
       optionale(d),
       deRaspuns ? null : acorduri(d, cod, reiaAcord, acordOk),
+      reinsSus ? null : cuId('reinscriere', reinscriere(d, cod, app, reia)),
       meniu(d),
       acasa(d),
       aziAcasa(d),

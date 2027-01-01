@@ -3,7 +3,8 @@
 //  - pagina părinților de la grădiniță și de la after-school (/gradinita/p/<cod>, /after-school/p/<cod>): familia „c:<id copil>”;
 //  - pagina părinților de la școală (/parinte/<cod>): familia „s:<id elev>”.
 // Ce intră în listă: copilul a sosit, a plecat (cu cine), raportul zilei e gata, anunț nou, răspuns la o cerere, mesaj de la
-// învățător (școala), suma de plată a lunii și plata primită (grădinița și after-school-ul). Doar despre copilul familiei:
+// învățător (școala), suma de plată a lunii și plata primită, reînscrierea pentru anul următor (grădinița și after-school-ul),
+// „nu a fost la școală” la tura de preluare (after-school), incidentele și medicamentele. Doar despre copilul familiei:
 // anunțurile sunt ale grupei, clasei sau ale întregului centru, niciodată despre alți copii. Nimic de vânzare.
 // Pe pagină: lista cu cele necitite, „marchează citite” și ce vrea familia să primească. Pe telefon (Web Push), doar dacă
 // serverul are cheile VAPID în variabile (VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, opțional VAPID_SUBJECT); fără ele, butonul nu apare.
@@ -71,13 +72,21 @@ const TIPURI = {
   cerere: { ic: '✉️', nume: 'Răspuns la o cerere', unde: ['centru', 'scoala'], email: true },
   mesaj: { ic: '💬', nume: 'Mesaj de la învățător', unde: ['scoala'], email: true },
   plata: { ic: '💰', nume: 'Suma de plată și plata primită', unde: ['centru'], email: true },
+  // 🔁 reînscrierea pentru anul școlar următor (server/reinscrieri.js): pornirea, termenul nou, amintirea
+  reinscriere: { ic: '🔁', nume: 'Reînscrierea pentru anul următor', unde: ['centru'], email: true },
   // ☀️ tabăra și programul de vacanță (after-school): locul primit de pe lista de așteptare, programul săptămânii
   tabara: { ic: '☀️', nume: 'Tabăra și programul de vacanță', unde: ['centru'], doar: 'after_school', email: true },
   // 🔐 codul de o zi făcut pe pagina familiei ajunge și pe celelalte telefoane ale familiei, ca să-l trimită (doar after-school);
   // nu pleacă niciodată pe email (e un cod de predare a copilului)
   predare: { ic: '🔐', nume: 'Codurile de predare de o zi', unde: ['centru'], doar: 'after_school' },
+  // 🚶 tura de preluare (after-school): „nu a fost la școală azi” (Flavian, 01.01.2027) și corectura, dacă animatorul a greșit.
+  // E urgentă: pleacă imediat, pe telefon și (cui primește veștile pe email) printr-un email pe loc, nu doar seara.
+  tura: { ic: '🚶', nume: 'Nu a fost la școală (tura de preluare)', unde: ['centru'], doar: 'after_school', email: true },
+  // 🩹 un incident sau un mic accident (pe loc și pe email, dacă familia primește emailuri) și 💊 medicamentele date (gradinita-sanatate.js)
+  incident: { ic: '🩹', nume: 'Incidentele și accidentele mici', unde: ['centru'], email: true },
+  medicament: { ic: '💊', nume: 'Medicamentele date sau nedate', unde: ['centru'], email: true },
 };
-const ANCORE = { sosire: 'azi', plecare: 'azi', raport: 'seara', anunt: 'anunturi', cerere: 'cereri', mesaj: 'scoala', plata: 'plata', predare: 'predare', tabara: 'tabara' };
+const ANCORE = { sosire: 'azi', plecare: 'azi', raport: 'seara', anunt: 'anunturi', cerere: 'cereri', mesaj: 'scoala', plata: 'plata', predare: 'predare', tabara: 'tabara', tura: 'tura', reinscriere: 'reinscriere', incident: 'sanatate', medicament: 'sanatate' };
 
 const unde = (familie) => (String(familie).startsWith('s:') ? 'scoala' : 'centru');
 const amprenta = (s) => crypto.createHash('sha256').update(String(s || '')).digest('base64url').slice(0, 32);
@@ -131,8 +140,9 @@ function linkFamilie(familie) {
  * O notificare pentru familie. „cheie” o face unică (de ex. „a sosit” o dată pe zi pentru același copil): a doua oară,
  * cu actualizeaza = true, textul se schimbă și redevine necitită, dar telefonul nu mai sună.
  * Nu se face nimic dacă familia a oprit felul acesta de notificare. Întoarce { id, noua } sau null.
+ * faraTelefon: doar pe pagină (de exemplu datele demo, puse la pornire).
  */
-function adauga(familie, tip, { cheie, titlu, text = '', ancora = null, actualizeaza = true }) {
+function adauga(familie, tip, { cheie, titlu, text = '', ancora = null, actualizeaza = true, faraTelefon = false }) {
   if (!TIPURI[tip] || !cheie || !titlu) return null;
   if (oprite(familie).has(tip)) return null;
   const vechi = one('SELECT id FROM nf_notificari WHERE cheie = ?', cheie);
@@ -141,7 +151,7 @@ function adauga(familie, tip, { cheie, titlu, text = '', ancora = null, actualiz
     return { id: vechi.id, noua: false };
   }
   const id = Number(run('INSERT INTO nf_notificari (familie, tip, cheie, titlu, text, ancora) VALUES (?, ?, ?, ?, ?, ?)', familie, tip, cheie, scurt(titlu, 160), scurt(text, 600), ancora || (unde(familie) === 'scoala' ? 'scoala' : ANCORE[tip]) || null).lastInsertRowid);
-  peTelefon(familie, id).catch((e) => console.error('[notificări familii]', e.message));
+  if (!faraTelefon) peTelefon(familie, id).catch((e) => console.error('[notificări familii]', e.message));
   return { id, noua: true };
 }
 /** Scoate notificările cu aceste chei (de ex. sosirea anulată, anunțul șters, luna redeschisă). */
@@ -241,7 +251,8 @@ async function peTelefon(familie, id) {
 // ---------------------------------------------------------------- ✉️ pe email (familiile fără telefon abonat)
 // Familia își scrie adresa pe pagina copilului (sau o ia din cererea de înscriere) și o confirmă din emailul primit.
 // Decizia (val2e, 31.12.2026): un singur email pe zi, seara (rezumatul zilei), cu ce nu a citit încă pe pagină; nu câte un email
-// la fiecare veste. Implicit („auto”) pleacă doar dacă familia nu are niciun telefon abonat; poate alege „mereu” sau „deloc”.
+// la fiecare veste. Singura excepție: 🚶 „nu a fost la școală” (și corectura ei) pleacă pe loc (emailAcum, Flavian 01.01.2027).
+// Implicit („auto”) pleacă doar dacă familia nu are niciun telefon abonat; poate alege „mereu” sau „deloc”.
 // Ce a oprit la „⚙️ Ce notificări primiți” nu intră nici în email. Codurile de predare (🔐) nu pleacă niciodată pe email.
 // În email: doar prenumele copilului și vestea (ca pe pagină). Fiecare email are linkul „Nu mai primesc emailuri” (semnat).
 // Centrele și școlile demo nu trimit emailuri; adresele demo sunt oprite și în server/email.js.
@@ -371,21 +382,42 @@ async function rezumatEmail({ fortat = false } = {}) {
     const ns = all(`SELECT * FROM nf_notificari WHERE familie = ? AND pe_email = 0 AND citit_la IS NULL AND created_at > datetime('now', '-36 hours') AND tip IN (${TIPURI_EMAIL.map(() => '?').join(',')}) ORDER BY id`, r.familie, ...TIPURI_EMAIL);
     if (!ns.length) continue;
     run(`UPDATE nf_notificari SET pe_email = 1 WHERE id IN (${ns.map(() => '?').join(',')})`, ...ns.map((n) => n.id));
-    const l = linkFamilie(r.familie);
-    const x = r.familie.startsWith('c:') ? copil(r.familie.slice(2)) : one('SELECT first_name AS prenume FROM students WHERE id = ?', Number(r.familie.slice(2)));
-    const prenume = x?.prenume || 'copil';
-    const unde2 = r.familie.startsWith('s:') ? 'de la școală' : x?.tip === 'after_school' ? 'de la after-school' : 'de la grădiniță';
-    const subject = `Veștile zilei despre ${prenume}, ${unde2}`;
-    const pagina = `${adresaSite()}${l.url}#notificari`;
-    const opreste = `${adresaSite()}/email-familie/${jetonEmail(r.familie, r.email, 'o')}`;
-    const es = E().esc;
-    const html = E().sablon(subject, `<p>Bună seara! Iată ce e nou azi pe pagina copilului (${es(prenume)}):</p>${ns.map((n) => `<h3 style="margin:16px 0 4px;font-size:16px">${es(n.titlu)}</h3>${n.text ? `<div style="color:#344054;white-space:pre-line">${es(n.text)}</div>` : ''}`).join('')}
-<p style="margin-top:18px;color:#667085;font-size:13px">Nu mai vreți aceste emailuri? <a href="${es(opreste)}" style="color:#2563c9">Nu mai primesc emailuri</a>. Le puteți alege și de pe pagina copilului (🔔 Notificări → ✉️ Pe email).</p>`,
-    pagina, 'Deschide pagina copilului', 'Primiți acest email pentru că ați confirmat adresa pe pagina copilului din sKOOLplay.');
-    const text = `${subject}\n\n${ns.map((n) => `${n.titlu}${n.text ? `\n${n.text}` : ''}`).join('\n\n')}\n\nPagina copilului: ${pagina}\nNu mai primesc emailuri: ${opreste}`;
-    if (await E().trimite({ to: r.email, subject, html, text, headers: { 'List-Unsubscribe': `<${opreste}>` } })) trimise++;
+    if (await E().trimite(mesajEmail(r, ns))) trimise++;
   }
   return trimise;
+}
+/** Emailul cu veștile (rezumatul de seară sau, fără „subiect”, o veste urgentă trimisă pe loc): doar prenumele copilului și
+ *  vestea, linkul paginii și „Nu mai primesc emailuri” (semnat, și în antetul List-Unsubscribe). */
+function mesajEmail(r, ns, { acum = false } = {}) {
+  const l = linkFamilie(r.familie);
+  const x = r.familie.startsWith('c:') ? copil(r.familie.slice(2)) : one('SELECT first_name AS prenume FROM students WHERE id = ?', Number(r.familie.slice(2)));
+  const prenume = x?.prenume || 'copil';
+  const unde2 = r.familie.startsWith('s:') ? 'de la școală' : x?.tip === 'after_school' ? 'de la after-school' : 'de la grădiniță';
+  const subject = acum ? ns[0].titlu : `Veștile zilei despre ${prenume}, ${unde2}`;
+  const pagina = `${adresaSite()}${l.url}#${acum ? ns[0].ancora || 'notificari' : 'notificari'}`;
+  const opreste = `${adresaSite()}/email-familie/${jetonEmail(r.familie, r.email, 'o')}`;
+  const es = E().esc;
+  const intro = acum ? `<p>Bună ziua! O veste ${es(unde2)} despre ${es(prenume)}, trimisă imediat:</p>` : `<p>Bună seara! Iată ce e nou azi pe pagina copilului (${es(prenume)}):</p>`;
+  const html = E().sablon(subject, `${intro}${ns.map((n) => `<h3 style="margin:16px 0 4px;font-size:16px">${es(n.titlu)}</h3>${n.text ? `<div style="color:#344054;white-space:pre-line">${es(n.text)}</div>` : ''}`).join('')}
+<p style="margin-top:18px;color:#667085;font-size:13px">Nu mai vreți aceste emailuri? <a href="${es(opreste)}" style="color:#2563c9">Nu mai primesc emailuri</a>. Le puteți alege și de pe pagina copilului (🔔 Notificări → ✉️ Pe email).</p>`,
+  pagina, 'Deschide pagina copilului', 'Primiți acest email pentru că ați confirmat adresa pe pagina copilului din sKOOLplay.');
+  const text = `${subject}\n\n${ns.map((n) => `${n.titlu}${n.text ? `\n${n.text}` : ''}`).join('\n\n')}\n\nPagina copilului: ${pagina}\nNu mai primesc emailuri: ${opreste}`;
+  return { to: r.email, subject, html, text, headers: { 'List-Unsubscribe': `<${opreste}>` } };
+}
+/**
+ * ✉️ O veste urgentă pe email, pe loc (🚶 „nu a fost la școală” și corectura ei, 🩹 un incident), cu regulile rezumatului de seară: adresa
+ * confirmată, „Deloc” oprește tot, la „auto” doar fără telefon abonat, niciodată la centrele demo. Vestea trimisă acum nu mai
+ * intră în rezumatul de seară (pe_email = 1, pus înainte de trimitere; dacă emailul nu pleacă, redevine 0 și intră seara).
+ * Întoarce promisiunea trimiterii sau null (nu pleacă nimic).
+ */
+function emailAcum(familie, notifId) {
+  const r = randEmail(familie);
+  if (!primesteEmail(familie, r) || eDemoFamilie(familie) || !E().configurat()) return null;
+  const n = one('SELECT * FROM nf_notificari WHERE id = ? AND familie = ? AND pe_email = 0', Number(notifId), familie);
+  if (!n || !TIPURI[n.tip]?.email || oprite(familie).has(n.tip) || !linkFamilie(familie)) return null;
+  run('UPDATE nf_notificari SET pe_email = 1 WHERE id = ?', n.id);
+  const inapoi = () => { run('UPDATE nf_notificari SET pe_email = 0 WHERE id = ?', n.id); return false; };
+  return E().trimite(mesajEmail(r, [n], { acum: true })).then((ok) => ok || inapoi()).catch((e) => { console.error('[notificări familii] email:', e.message); return inapoi(); });
 }
 
 // ---------------------------------------------------------------- păstrarea: 90 de zile
@@ -484,6 +516,49 @@ function plataPrimita(copilId, luna, platit) {
   return adauga(pentruCopil(x.id), 'plata', { cheie: `platit:c${x.id}:${luna}`, titlu: `✓ Am primit plata pentru ${numeLuna(luna)}`, text: `${x.tip === 'after_school' ? 'After-school-ul' : 'Grădinița'} a trecut plata ca primită. Mulțumim!` });
 }
 
+// ---------------------------------------------------------------- 🚶 tura de preluare de la școli (after-school)
+// Flavian, 01.01.2027: când animatorul bifează „nu era la școală”, familia primește vestea („Copilul nu a fost la școală azi”).
+// Pleacă imediat (pe pagină, pe telefon și, cui primește veștile pe email, un email pe loc), o singură dată pe zi pe copil.
+// Dacă animatorul anulează bifa (l-a găsit), familia care a primit vestea primește o corectură, tot o singură dată.
+// O bifă pusă din nou după corectură nu mai trimite nimic: animatorul vede că familia are deja două mesaje și o sună.
+const cheieTura = (id, zi) => `tura:c${Number(id)}:${zi}`;
+const cheieTuraCorect = (id, zi) => `tura-corect:c${Number(id)}:${zi}`;
+/** „Nu era la școală”: doar azi, doar la after-school. faraTelefon: datele demo (doar pe pagină). */
+function lipsaScoala(c, { zi = aziRo(), la = null, scoala = '', faraTelefon = false } = {}) {
+  const x = copil(c);
+  if (!x || x.tip !== 'after_school' || zi !== aziRo()) return null;
+  const o = one('SELECT name, phone FROM organizations WHERE id = ?', x.org_id) || {};
+  const contact = [o.name, o.phone].filter(Boolean).join(', ');
+  const cand = [la, scoala].filter(Boolean).join(', ');
+  const familie = pentruCopil(x.id);
+  const n = adauga(familie, 'tura', {
+    cheie: cheieTura(x.id, zi), titlu: `🚶 ${x.prenume} nu a fost la școală azi`, actualizeaza: false, faraTelefon,
+    text: `${x.prenume} nu a fost la școală azi, la ora preluării${cand ? ` (${cand})` : ''}. Dacă știți de ce, vă rugăm să ne spuneți${contact ? `: ${contact}` : ''}.`,
+  });
+  if (n?.noua && !faraTelefon) emailAcum(familie, n.id);
+  return n;
+}
+/** Bifa „nu era la școală” anulată (sau schimbată în „✓ L-am luat”): corectura, doar dacă familia primise vestea. */
+function lipsaCorectata(c, { zi = aziRo(), la = null } = {}) {
+  const x = copil(c);
+  if (!x || zi !== aziRo()) return null;
+  const prima = one('SELECT * FROM nf_notificari WHERE cheie = ?', cheieTura(x.id, zi));
+  if (!prima) return null; // familia nu a primit vestea (de exemplu a oprit aceste notificări): nu e nimic de corectat
+  const familie = pentruCopil(x.id);
+  const n = adauga(familie, 'tura', {
+    cheie: cheieTuraCorect(x.id, zi), titlu: `✓ Am greșit: ${x.prenume} a fost la școală`, actualizeaza: false,
+    text: `Mesajul de mai devreme („nu a fost la școală”) a fost o greșeală: animatorul a găsit copilul la școală${la ? ` (ora ${la})` : ''}. Ne cerem scuze pentru îngrijorare.`,
+  });
+  if (n?.noua && prima.pe_email) emailAcum(familie, n.id);
+  return n;
+}
+/** Pentru ecranul animatorului: a aflat familia? pe unde (telefon, email; pagina mereu)? a primit și corectura? */
+function turaStare(copilId, zi = aziRo()) {
+  const n = one('SELECT pe_telefon, pe_email FROM nf_notificari WHERE cheie = ?', cheieTura(copilId, zi));
+  if (!n) return { anuntata: false, oprit: oprite(pentruCopil(copilId)).has('tura') };
+  return { anuntata: true, telefon: !!n.pe_telefon, email: !!n.pe_email, corectata: !!one('SELECT 1 AS x FROM nf_notificari WHERE cheie = ?', cheieTuraCorect(copilId, zi)) };
+}
+
 // ================================================================ evenimentele școlii (pagina părinților)
 /** Din „anunțăFamilia” a școlii: același eveniment ajunge și pe pagina părinților (familiile fără aplicație). */
 function laScoala(studentIds, { tip, cheie, title, text }) {
@@ -501,5 +576,6 @@ module.exports = {
   TIPURI, PASTRARE_ZILE, MAX_PE_TELEFON_ZI, MAX_TELEFOANE, pentruCopil, pentruElev, tipuriFamilie, preferinte, salveazaPreferinte,
   adauga, retrage, lista, necitite, marcheazaCitite, pentruPagina, pushDisponibil, aboneaza, dezaboneaza, esteAbonat, telefoane, mesajTelefon, curata, linkFamilie,
   sosire, plecare, sosireAnulata, plecareAnulata, codZi, codZiSters, raportCentru, anuntCentru, anuntCentruSters, cerereCentru, plataLuna, plataLunaRedeschisa, plataPrimita, laScoala,
-  ORA_REZUMAT, MODURI_EMAIL, emailStare, emailCere, emailMod, emailScoate, emailDinLink, jetonEmail, rezumatEmail, primesteEmail,
+  lipsaScoala, lipsaCorectata, turaStare,
+  ORA_REZUMAT, MODURI_EMAIL, emailStare, emailCere, emailMod, emailScoate, emailDinLink, jetonEmail, rezumatEmail, primesteEmail, emailAcum,
 };

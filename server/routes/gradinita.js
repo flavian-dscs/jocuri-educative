@@ -23,6 +23,9 @@ const SM = require('../gradinita-stimulent'); // 💶 stimulentul și „Masă s
 const I = require('../inscrieri'); // 📝 înscrierile online și lista de așteptare (after-school și grădinița privată)
 const AL = require('../gradinita-album'); // 📷 albumul grupei (fotografiile pe serverul nostru, un an)
 const PS = require('../gradinita-pastrare'); // 📦 copiii plecați: arhiva și ștergerea după anunț
+const SAN = require('../gradinita-sanatate'); // 🩹 incidentele și 💊 medicamentele
+const SANR = require('./gradinita-sanatate');
+const R = require('../reinscrieri'); // 🔁 reînscrierile pentru anul școlar următor (le pornește centrul)
 
 function faRuter(tip = 'gradinita') {
 const AS = tip === 'after_school';
@@ -59,13 +62,14 @@ router.get('/p/:cod/arhiva', (req, res) => {
 // 📷 albumul grupei, pentru familiile cu acordul dat
 router.get('/p/:cod/album', (req, res) => res.json(AL.listaParinte(copilParinte(req))));
 router.get('/p/:cod/album/:id', (req, res) => foto(req, res, AL.imagineParinte(copilParinte(req), req.params.id)));
+SANR.familie(router, copilParinte, CE); // 🩹 „Am luat la cunoștință”, 💊 cererile de medicamente
 router.get('/p/:cod', (req, res) => {
   const pl = plecatParinte(req);
   if (pl) return res.json({ plecat: PS.pentruFamilie(pl) });
   const c = copilParinte(req);
   SM.vazut(c.id); // 👀 doar data (trusa de pornire: câte familii au deschis linkul)
   // 🌉 azi_acasa: invitația „Azi la grădiniță, și acasă” (doar cu ACASA_MICI pornit; familia leagă din aplicația ei)
-  res.json({ ...G.paginaParinte(c), notificari: notificari(c), acorduri: AC.pentruParinte(c), album: AL.rezumatParinte(c), plata: H.plataParinte(c), optionale: H.optionaleParinte(c), seara: S.pentruParinte(c), preluare: A.pentruParinte(c, AS), acasa: AS ? CC.pentruParinte(c) : null, azi_acasa: !AS && Produse.pornit('acasa_mici'), expeditie: AS && c.grupa_id ? require('../expeditie').linie(require('../expeditie').tintaGrupa({ id: c.grupa_id, org_id: c.org_id })) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 sosirea, plecarea și lista (la grădiniță și la after-school; temele doar la after-school)
+  res.json({ ...G.paginaParinte(c), reinscriere: R.pentruParinte(c), notificari: notificari(c), acorduri: AC.pentruParinte(c), album: AL.rezumatParinte(c), sanatate: SAN.pentruFamilie(c), plata: H.plataParinte(c), optionale: H.optionaleParinte(c), seara: S.pentruParinte(c), preluare: A.pentruParinte(c, AS), acasa: AS ? CC.pentruParinte(c) : null, azi_acasa: !AS && Produse.pornit('acasa_mici'), expeditie: AS && c.grupa_id ? require('../expeditie').linie(require('../expeditie').tintaGrupa({ id: c.grupa_id, org_id: c.org_id })) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 sosirea, plecarea și lista (la grădiniță și la after-school; temele doar la after-school)
 });
 // 👥 familia ține și ea lista celor care pot veni după copil: adaugă persoane și le scoate doar pe cele adăugate de ea
 router.post('/p/:cod/persoane', (req, res) => {
@@ -103,6 +107,8 @@ router.put('/p/:cod/ora-sosire', (req, res) => {
   const c = copilParinte(req);
   res.json({ ora_sosire: A.salveazaOraSosire(c, (req.body || {}).ora) });
 });
+// 🔁 răspunsul familiei la reînscriere: doar pentru copilul ei, până la termen (se poate schimba până atunci)
+router.post('/p/:cod/reinscriere', (req, res) => res.status(201).json({ reinscriere: R.raspundeFamilie(copilParinte(req), req.body || {}) }));
 router.post('/p/:cod/cereri', (req, res) => res.status(201).json({ cerere: G.cerereNoua(copilParinte(req), req.body || {}) }));
 // 🔔 notificările familiei: lista, „marchează citite”, ce vrea să primească și telefoanele (doar cu cheile VAPID în variabile)
 const notificari = (c) => NF.pentruPagina(NF.pentruCopil(c.id), tip);
@@ -251,6 +257,7 @@ router.get('/:orgId', (req, res) => {
   const grupe = G.grupeleVazute(req.user, g).map((x) => ({
     ...G.grupaOut(x, tip),
     cereri_noi: one("SELECT COUNT(*) AS n FROM gr_cereri WHERE grupa_id = ? AND stare = 'noua'", x.id).n,
+    medicamente_noi: SAN.poate(req.user, g, x) ? SAN.deDatAzi(x.id, zi) : 0, // 💊 doze de azi încă nebifate (eticheta filei)
     // sosirile notate (after-school, „🚪 Sosiri”) trec copiii prezenți: ziua contează ca notată (testarea v139)
     notata_azi: !!one('SELECT 1 AS x FROM gr_zi_notata WHERE grupa_id = ? AND zi = ?', x.id, zi) || !!one('SELECT 1 AS x FROM gr_prezenta p JOIN gr_copii c ON c.id = p.copil_id WHERE c.grupa_id = ? AND c.activ = 1 AND p.zi = ?', x.id, zi),
     prezenti_azi: one('SELECT COUNT(*) AS n FROM gr_prezenta p JOIN gr_copii c ON c.id = p.copil_id WHERE c.grupa_id = ? AND c.activ = 1 AND p.zi = ? AND p.prezent = 1', x.id, zi).n,
@@ -263,6 +270,7 @@ router.get('/:orgId', (req, res) => {
     plecati: !AS && G.eConducere(g) ? PS.numarPlecati(g.id) : undefined, // 📦 copiii plecați, cu arhiva păstrată
     zi, grupe, niveluri: AS ? { combinata: 'Grupa after-school' } : G.NIVELURI, programe: AS ? {} : G.PROGRAME, alergeni: G.ALERGENI, mese: AS ? MESE_AS : G.MESE, motive: G.MOTIVE, tipuri: G.tipuriPentru(tip), stari: G.STARI, zile_aviz: G.ZILE_AVIZ,
     inscrieri: I.are(g) && G.eAdmin(g) ? { noi: I.noi(g) } : null,
+    reinscrieri: G.eAdmin(g) ? R.rezumat(g) : undefined, // 🔁 reînscrierile pentru anul următor
     toate_grupele: G.eAdmin(g) || g.role === 'contabilitate' ? all(`SELECT id, nume FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY ${G.ORDINE_GRUPE()}`, g.id) : undefined,
   });
 });
@@ -359,7 +367,7 @@ router.get('/:orgId/grupe/:gid', (req, res) => {
   const alergii = G.veziAlergii(req.user, g, gr);
   res.json({
     grupa: G.grupaOut(gr, tip), alergii,
-    copii: ((po) => G.copiiGrupei(gr.id).map((c) => ({ ...G.copilOut(c, alergii, tip), ...(po.get(c.id) || {}) })))(H.programOptionaleGrupa(g, gr)), // 📚 programul și opționalele (privată, after-school)
+    copii: ((po, ri) => G.copiiGrupei(gr.id).map((c) => ({ ...G.copilOut(c, alergii, tip), ...(po.get(c.id) || {}), reinscriere: ri.get(c.id) || null })))(H.programOptionaleGrupa(g, gr), R.eticheteGrupa(g.id, gr.id)), // 🔁 „👋 Pleacă la sfârșitul anului” // 📚 programul și opționalele (privată, after-school)
     atentionari: alergii ? G.atentionari(gr, G.azi()) : null,
   });
 });
@@ -634,6 +642,9 @@ router.delete('/:orgId/grupe/:gid/album/:id', (req, res) => {
   res.json({ ok: true });
 });
 
+// ---------------------------------------------------------------- 🩹 incidentele și 💊 medicamentele (educatoarele grupei și directorul)
+SANR.personal(router, CE);
+
 // ---------------------------------------------------------------- meniul
 router.get('/:orgId/meniu', (req, res) => res.json(G.meniuSaptamana(req.gradinita.id, req.query.zi, tip)));
 router.put('/:orgId/meniu', (req, res) => {
@@ -905,6 +916,18 @@ router.put('/:orgId/inscrieri/:id', (req, res) => { const g = cuInscrieri(req); 
 router.post('/:orgId/inscrieri/:id/accepta', (req, res) => { const g = cuInscrieri(req); res.json(I.accepta(req.user, g, req.params.id, req.body || {})); });
 router.post('/:orgId/inscrieri/:id/muta', (req, res) => { const g = cuInscrieri(req); doarConducere(g); I.muta(req.user, g, req.params.id, req.body || {}); res.json({ ok: true }); });
 router.delete('/:orgId/inscrieri/:id', (req, res) => { const g = cuInscrieri(req); I.sterge(req.user, g, req.params.id); res.json({ ok: true }); });
+
+// ---------------------------------------------------------------- 🔁 reînscrierile pentru anul următor (directorul și secretariatul)
+const cuReinscrieri = (req) => { doarAdmin(req.gradinita); return req.gradinita; };
+router.get('/:orgId/reinscrieri', (req, res) => res.json(R.situatie(cuReinscrieri(req))));
+router.post('/:orgId/reinscrieri', (req, res) => res.status(201).json(R.porneste(req.user, cuReinscrieri(req), req.body || {})));
+router.put('/:orgId/reinscrieri', (req, res) => res.json(R.schimba(req.user, cuReinscrieri(req), req.body || {})));
+router.post('/:orgId/reinscrieri/aminteste', (req, res) => res.json(R.aminteste(req.user, cuReinscrieri(req))));
+router.put('/:orgId/reinscrieri/copii/:cid', (req, res) => { R.noteazaDeCentru(req.user, cuReinscrieri(req), req.params.cid, req.body || {}); res.json({ ok: true }); });
+router.get('/:orgId/reinscrieri/tabel.csv', (req, res) => {
+  const f = R.csv(cuReinscrieri(req));
+  res.set('Content-Type', 'text/csv; charset=utf-8').set('Content-Disposition', `attachment; filename="${f.nume}"`).send(f.text);
+});
 
 // 🎒 mesajele de eroare ale after-school-ului, cu cuvintele lui (animator, administrator, recepție)
 if (AS) router.use((err, _req, _res, next) => { if (err && typeof err.message === 'string') err.message = G.textAS(err.message); next(err); });

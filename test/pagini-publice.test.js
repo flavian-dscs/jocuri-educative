@@ -13,6 +13,8 @@ test('robots.txt, sitemap.xml și paginile publice', async () => {
   await new Promise((r) => server.once('listening', r));
   const root = `http://localhost:${server.address().port}`;
   const ia = (u, h = {}) => fetch(root + u, { headers: h, redirect: 'manual' });
+  // fetch nu lasă antetul Host; cu http.get, ca de la un robot care a venit pe altă adresă
+  const cuGazda = (u, gazda) => new Promise((ok, nu) => require('node:http').get({ port: server.address().port, path: u, headers: { Host: gazda } }, (r) => { let d = ''; r.setEncoding('utf8'); r.on('data', (c) => (d += c)); r.on('end', () => ok(d)); }).on('error', nu));
   try {
     let r = await ia('/robots.txt', { 'X-Forwarded-Proto': 'https' });
     assert.equal(r.status, 200);
@@ -30,11 +32,39 @@ test('robots.txt, sitemap.xml și paginile publice', async () => {
     assert.match(r.headers.get('content-type'), /xml/);
     t = await r.text();
     assert.match(t, /^<\?xml/);
-    for (const p of ['/', '/despre', '/familie', '/siguranta', '/termeni', '/confidentialitate']) {
+    for (const p of ['/', '/despre', '/familie', '/incercati-gratuit', '/siguranta', '/termeni', '/confidentialitate']) {
       assert.ok(t.includes(`<loc>${root.replace('http:', 'https:')}${p}</loc>`), p);
       // fiecare pagină din sitemap chiar există (nu e pagina aplicației)
       const pg = await ia(p);
       assert.equal(pg.status, 200, p);
+    }
+
+    // nicio pagină din spatele contului, niciun link personal sau demo în sitemap
+    for (const p of ['/api/', '/scoala/', '/platforma', '/gradinita/p/', '/after-school/p/', '/alatura-te/', '/invitatie/', '/demo']) assert.ok(!t.includes(`${baza}${p}`), p);
+    // pe live, oricare ar fi adresa (fără www, adresa Render), linkurile sunt pe adresa canonică
+    for (const gazda of ['jocuri.dscs.ro', 'www.jocuri.dscs.ro', 'skoolplay.onrender.com']) {
+      const x = await cuGazda('/sitemap.xml', gazda);
+      assert.ok(x.includes('<loc>https://www.jocuri.dscs.ro/familie</loc>'), gazda);
+      const rb = await cuGazda('/robots.txt', gazda);
+      assert.ok(rb.includes('\nSitemap: https://www.jocuri.dscs.ro/sitemap.xml\n'), gazda);
+    }
+
+    // pagina pentru acasă: titlul, descrierea, adresa canonică și imaginea de distribuire; codurile UTM fără cookie
+    t = await (await ia('/familie')).text();
+    assert.match(t, /<title>sKOOLplay pentru acasă: [^<]+<\/title>/);
+    assert.match(t, /<meta name="description" content="[^"]{80,}"/);
+    assert.match(t, /<link rel="canonical" href="https:\/\/www\.jocuri\.dscs\.ro\/familie">/);
+    assert.match(t, /<meta property="og:title"/);
+    assert.match(t, /<script src="\/js\/utm\.js"><\/script>/);
+    for (const p of ['/siguranta', '/termeni', '/confidentialitate']) {
+      const x = await (await ia(p)).text();
+      assert.match(x, /<meta name="description"/, p);
+      assert.ok(x.includes(`<link rel="canonical" href="https://www.jocuri.dscs.ro${p}">`), p);
+    }
+    // fără instrumente de urmărire pe paginile publice
+    for (const p of ['/', '/despre', '/familie', '/siguranta']) {
+      const x = await (await ia(p)).text();
+      assert.doesNotMatch(x, /googletagmanager|google-analytics|gtag\(|fbq\(|connect\.facebook\.net|tiktok\.com\/i18n\/pixel/, p);
     }
 
     r = await ia('/despre');

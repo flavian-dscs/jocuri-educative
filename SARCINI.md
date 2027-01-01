@@ -38,6 +38,76 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     minutele pe zi trec în limita școlarului (5 → 10, minimul de acolo; o limită pusă deja rămâne); joaca liberă și povestea de
     noapte de la cei mici nu se mută (la școlari au setările lor).
 
+## 🗳️ Decizii Flavian (01.01.2027, după v150)
+1. **Reînscrierea pentru anul următor: da, o pornește centrul** (grădinița, after-school-ul), cu termenul ales de centru.
+   ✅ (val5b, după v150, nepublicat) „🔁 Reînscrieri 2027–2028” în portal (grădinița de stat și privată, after-school): `server/reinscrieri.js`,
+   `public/js/centru/reinscrieri.js` (încărcat la nevoie), `test/reinscrieri.test.js`; manual `gradinita-reinscrieri`, `gradinita-reinscriere-familie`,
+   `after-school-reinscrieri`, `after-school-reinscriere-familie`; confidențialitatea (tabelul datelor și păstrarea). Directorul sau secretariatul
+   (administratorul sau recepția) alege termenul, mesajul și grupele și apasă „📨 Trimite familiilor”; familia răspunde pe pagina copilului
+   („✅ Da, rămâne” / „👋 Nu, pleacă la sfârșitul anului”, cu notiță), până la termen; tabelul pe grupe, amintirea, tipar/Excel, locurile eliberate.
+   Decizii luate: o campanie pe centru și pe an școlar; termenul cel târziu pe 31 august; vestea pleacă prin notificările existente ale familiei
+   (felul nou „🔁 Reînscrierea pentru anul următor”, cu lista de pe pagină, telefonul și rezumatul de seară pe email, deci cu opririle de acolo),
+   nu un email separat; amintirea doar celor fără răspuns, cel mult una pe zi, iar la un termen nou anunțăm tot doar familiile fără răspuns;
+   centrul poate nota răspunsul spus la telefon („✏️ Notează”, și după termen); la grădiniță grupa mare e nebifată la pornire (merg la școală);
+   educatoarele și contabilitatea nu văd tabelul, doar eticheta „👋 Pleacă la sfârșitul anului (reînscriere)” la „👧 Copiii”. „🗓️ Anul grupei” din
+   portal e planul celor 36 de săptămâni (nu există o trecere a grupelor în anul următor), așa că legătura e la „👧 Copiii” și în tabel:
+   „🗑️ A plecat din grădiniță” merge pe drumul de acum (arhiva de la „📦 Copiii plecați”); nimic nu se șterge singur. Cererea de reînscriere
+   de tipărit doar la grădinița de stat, cu numele copilului, grupa, programul și anii (fără CNP, fără adresă; restul de mână). Păstrarea:
+   campania și răspunsurile se șterg la 6 luni după termen. De văzut de Flavian: textul cererii de tipărit (e o formă simplă, nu cererea-tip
+   din metodologie) și dacă vrea o trecere a grupelor în anul următor (mică → mijlocie → mare).
+2. **Discul serverului: îl mărim, dar nu acum.** Până atunci rămâne limita albumului de 200 MB pe centru; pozele nu intră încă în copiile de siguranță.
+3. **Pagina de confidențialitate** (album, păstrarea datelor): o citește un jurist (de făcut de Flavian).
+4. **Tura de preluare: „nu era la școală” trimite notificare familiei**: „Copilul nu a fost la școală azi”.
+   ✅ (val5a, după v150) La bifă, familia primește imediat „🚶 {Prenume} nu a fost la școală azi” (ora, școala, numele și telefonul
+   centrului): pe pagina copilului, pe telefon și, cui primește veștile pe email, un email pe loc (nu doar seara; cu „Nu mai primesc
+   emailuri”). O dată pe zi pe copil; „↩︎ L-am găsit, anulează” (sau „✓ L-am luat” peste „nu era”) trimite corectura „✓ Am greșit: …
+   a fost la școală”, tot o dată. Animatorul vede „✉️ Familia a fost anunțată (pe telefon / pe email / pe pagina copilului)”, iar
+   telefoanele rămân. Felul nou „🚶 Nu a fost la școală (tura de preluare)” la „⚙️ Ce notificări primiți” (implicit pornit; se
+   poate opri ca celelalte). Cod: `NF.lipsaScoala`, `lipsaCorectata`, `turaStare`, `emailAcum` în `server/notificari-familii.js`;
+   test `test/after-school-tura-familie.test.js`. Decizii: o bifă pusă din nou după corectură nu mai trimite nimic (ecranul spune că
+   familia are și corectura și îndeamnă la telefon); familia care a oprit felul acesta nu primește nici corectura; demo-ul pune vestea
+   doar pe pagină (fără telefon, fără email).
+5. **Barza și zimbrul din Muzeu: da, mai tare** (ca lupul și albina).
+6. **PRIMII „Documente generate”: da, se deschide pentru școli.**
+   ✅ (val5a, după v150) Nu era nimic blocat în cod pentru școlile reale (fila și cererile mergeau), doar textele: fila școlii se
+   numește acum „📄 Documente pregătite” (în 🎯 PRIMII și în 📁 Documentele proiectului), Kooli nu mai spune „generarea cu AI nu e
+   pornită pentru școli”, iar „Despre finanțare” nu mai pomenește inteligența artificială. La administratori („🎯 Cereri PRIMII”)
+   rămâne „🤖 Generează cu AI”. Costul: **gratuit deocamdată** (nu s-a hotărât un preț pe cerere; de hotărât de Flavian, dacă e cazul).
+7. **Licența pentru școli: o clasă = un învățător + 25 de elevi** (confirmat).
+8. **Statisticile: copilul nu se numără separat** (confirmat).
+9. **SEO și cele 10 clipuri până pe 10 ianuarie: da.**
+10. **Analiza pieței: „propune tu”.** Propunerea (01.01.2027): 1. dosarul de achiziție pentru școli și primării (îl folosim din 11 ianuarie, la marketing);
+    2. registrul incidentelor, accidentelor și medicamentelor (grădiniță, after-school); 3. profilul de sprijin al elevului și „Fără grabă” în jocuri;
+    apoi caietul de vacanță (înainte de vară) și panoul primăriei. Plata online ⚖️ și studiul de eficacitate mai târziu.
+    ✅ 2. registrul incidentelor și al medicamentelor: gata, nepublicat (val5d; mai jos, la analiza pieței, punctul 4).
+   ✅ (val5e, după v150) **1. C-N1 📦 Dosarul de achiziție**: `server/dosar-achizitie.js` (pagina de tipărit A4 + arhiva .zip cu câte
+   un .docx pe model și `dosar-complet.html`, prin `server/office.js`, fără dependențe noi), `test/dosar-achizitie.test.js`. Școala: referatul
+   de necesitate, justificarea utilității (programa CP–IV, EN II/IV, evaluarea, ÎR și literația, PRIMII), specificațiile tehnice,
+   declarația GDPR (model) cu rezumatul DPIA, oferta de preț (model), „Cum se plătește”; primăria (grădinițele de stat): în plus adresa
+   grădiniței către primărie și referatul primăriei. În cont (directorul în „🔑 Licența școlii”; directorul și contabilitatea în Panoul
+   biroului, și la grădinița de stat; în portalul grădiniței pe prima pagină, modul încărcat la nevoie `public/js/centru/dosar-achizitie.js`),
+   completat cu denumirea, CIF, SIIIR, județul, localitatea, clasele/elevii/profesorii (grupele/copiii/educatoarele, fără nume) și licența;
+   public pe „Despre” (`/dosar-achizitie`, `?pentru=primarie`, `.zip`), fără date. Manual: `scoala-dosar-achizitie`, `birou-pagina`,
+   `gradinita-dosar-achizitie`.
+   Decizii: **prețul nu există în repo** (`date-furnizor.json` are `pret_*` goale, pachetele din `licente.js` au `pret` NULL): în ofertă
+   câmpul rămâne gol, „[de completat: …]”; dacă administratorul pune prețul la pachetul „O clasă” (Platformă → Licențe → Pachete), apare
+   singur, cu valoarea pe numărul de clase. La grădiniță nu există pachet, deci fără preț. Rolurile: directorul și contabilitatea (nu
+   secretariatul, nu profesorii); grădinița privată: refuzat (400), structura unei școli: fără card (o cumpără școala). Copia externă
+   criptată apare în specificații doar dacă e pornită (`BACKUP_S3_*`); fotografiile albumului sunt scrise ca neincluse în copii (decizia 2).
+   CPV propus 48190000-6 / 72268000-1 (din `docs/contract-scoli/14-intern-catalog-seap.md`), pragul de 270.120 lei (din
+   `11-intern-legislatie-si-verificari.md`).
+   - [ ] **De verificat de contabil:** pragul achiziției directe (270.120 lei fără TVA, Legea 98/2016 art. 7 alin. (5)) și dacă e nevoie de
+     contract scris; achiziția din catalogul SICAP (HG 395/2016 art. 43); codurile CPV; articolul bugetar din titlul 20; cum trece suma
+     la grădiniță (finanțarea de bază sau complementară de la primărie); plata în 30 de zile (Legea 72/2013); afirmația MEC despre plata
+     abonamentelor din finanțarea de bază (sursa din analiză, Edupedu); eligibilitatea în PRIMII.
+   - [ ] **De verificat de jurist:** declarația privind protecția datelor și rezumatul DPIA (modele); la grădiniță sunt și **alergiile
+     (date despre sănătate, art. 9 GDPR)** și fotografiile: DPIA grădiniței trebuie să le cuprindă; Anexa 5 a contractului nu are încă
+     raportul zilei (Anthropic), pe care Politica de confidențialitate îl are: de aliniat.
+   - [ ] **De hotărât / de completat de Flavian:** prețurile (pachetul „O clasă” și grădinița); **contractul (Anexa 1), catalogul SEAP
+     și pachetul din `licente.js` spun încă „O clasă” = 30 de elevi și 2 profesori, iar „Despre” spune „licență pe școală, pe numărul de
+     elevi”**, față de decizia 7 (un învățător + 25 de elevi); înscrierea în SICAP (dosarul spune „dacă pachetul nu apare încă, scrieți-ne”);
+     reprezentantul legal în declarație.
+
 ## 🏕️ Cercetaș: siguranța în natură, pe vârste (Flavian, 31.12.2026: „Hai să facem o secțiune de CERCETAȘ, cum să supraviețuiești în natură, cu sfaturi și clipuri și idei adaptate vârstei, la fel ca la ghicitori. La fel ca la desene, cu imagini sugestive.”)
 - ✅ Gata (nepublicat): `public/js/cercetas/` (nucleul `cercetas.mjs`, datele pe 8 niveluri în `date/`, piesele noi de desen `piese.mjs`, desenele `desene.mjs`, clipurile `clipuri.mjs`, Kooli `texte.mjs`, ecranele `ui.mjs`, `acasa.mjs`, `mici.mjs`, `tabla.mjs`, `parinte.mjs`), `server/cercetas.js`, `test/cercetas.test.js`. 38 de teme, 114 fișe (12–15 pe nivel: 3, 4, 5 ani, CP, I–IV), 139 de întrebări, 16 clipuri desenate (15–40 s), 8 idei „🌲 Cercetașul de weekend”.
 - ✅ Acasă (6–10 ani): la jocuri, „🏕️ Cercetaș” (nivelul clasei și cel de dinainte); la /mici, căsuța 🏕️ (încărcată doar la deschidere, cu întrebări cu desene); în zona părintelui, cardul „🏕️ Cercetașul de weekend” cu „✓ Am făcut-o”; la școală, „🏕️ Cercetaș” pe tablă (`/clasa/:id/cercetas`). Manual: `familie-cercetas`, `clasa-cercetas`.
@@ -211,8 +281,8 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   Biblie”, pornit de la început; directorul îl poate opri (v141). Lecțiile din programă (colindele la Muzică) rămân și atunci.
 - [x] Lecțiile „Tradiții românești → Sărbătorile anului” și întrebările de muzică/istorie cu Crăciunul, Paștele, Floriile, colindele
   (B-01): rămân; la școala care oprește comutatorul, jocurile nu mai pun aceste întrebări (v141).
-- [ ] Analiza pieței: `docs/analiza-piata/analiza-v139.md`. Primele 15 (ordinea recomandată): 1. dosarul de achiziție
-  pentru școli și primării; 2. abonamentul din prima de carieră; 3. tabăra și programul de vacanță (after-school);
+- [ ] Analiza pieței: `docs/analiza-piata/analiza-v139.md`. Primele 15 (ordinea recomandată): 1. ✅ dosarul de achiziție
+  pentru școli și primării (val5e, vezi deciziile lui Flavian din 01.01.2027, pct. 10); 2. abonamentul din prima de carieră; 3. tabăra și programul de vacanță (after-school);
   4. registrul incidentelor, accidentelor și medicamentelor; 5. pachetul „Școala după școală”/PRIMII; 6. profilul de sprijin
   al elevului și „Fără grabă” în jocuri; 7. poveștile pentru 5 și 6 ani; 8. caietul de vacanță; 9. plata online la grădinița
   privată și la after-school ⚖️; 10. studiul de eficacitate; 11. „Gata pentru clasa pregătitoare”; 12. panoul primăriei;
@@ -235,6 +305,18 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     (linia „☀️ …”, în luna în care începe săptămâna; în CSV „Tabără: …”), prezența obișnuită (gr_prezenta, „a ajuns” la familie),
     programul de tipărit, demo-ul. Hotărâri: zilele libere ale centrului rămân zile de tabără (tabăra e tocmai în vacanță); familia
     renunță doar până în ziua dinaintea săptămânii; fără plată online (nu e hotărâtă). Articolele `after-school-tabara`, `-tabara-parinte`.
+  - ✅ (val5d, 01.01.2027, nepublicat) 4. 🩹 Registrul incidentelor și 💊 medicamentele (grădinița și after-school-ul; decizia 10):
+    filele „💊 Medicamente” și „🩹 Incidente” la grupă (doar educatoarele/animatorii grupei și directorul); incidentul: copiii, ziua și ora,
+    locul, alegeri rapide (zgârietură, cucui, mușcătură de la alt copil, căzătură, sângerare din nas, înțepătură, altceva), primul ajutor,
+    cine a fost anunțat, cum a aflat familia, „accident mai serios”; familia primește o singură notificare (pagina, telefonul, emailul pe
+    loc), apasă „✓ Am luat la cunoștință”; nota directorului; registrul A4 cu semnături și procesul-verbal de tipărit. Medicamentele:
+    cererea familiei (numele, doza, până la 4 ore, cel mult 92 de zile, confirmarea medicului și autorizarea; fără diagnostic),
+    „💊 De dat azi” cu „✓ Dat acum” / „✗ Nu s-a dat” și motivul, refuzul cu motivul. Păstrarea: medicamentele 6 luni după ultima zi
+    (pe loc la plecare); incidentele până la 1 septembrie de după anul școlar următor plecării (în arhiva 📦 la grădiniță; la after-school
+    doar în registru). Hotărâri: doar la ore fixe (fără „la nevoie”); cel mult 5 cereri active pe copil; bifele doar pentru azi; emailul pe
+    loc doar la incident (medicamentele în rezumatul de seară); corectarea fără notificare nouă; copiii unui incident nu se schimbă după
+    salvare; ștergerea doar de director; recepția și contabilitatea nu văd filele. ⚖️ De citit de jurist: păstrarea, temeiul (art. 9),
+    modelul de proces-verbal (nu înlocuiește raportarea la ISJ).
 - [x] Hotărârile lui Flavian (30.12) pentru §5.1: poveștile din Biblie la școală rămân, cu același comutator al directorului (v141);
   recunoașterea vocii la citire: da, începem acasă (✅ pilotul „📖 Citesc cu voce tare”, val2g, mai jos); plata online: nu încă; albumul foto al grupei: pozele se păstrează 1 an
   (de făcut, nu există încă); grădinița privată: plata în plus se scade singură din luna următoare (v141).
@@ -441,8 +523,8 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     („🗓️ Școlile și orele”, administratorul și recepția), rundele zilei pe școală și oră, cine merge (biroul pe oricine,
     animatorul doar „🙋 Merg eu”, „↺ Ca săptămâna trecută”), bifele pe stradă „✓ L-am luat” / „nu era la școală” (cu
     telefoanele familiei imediat), ⏰ după ora rundei, „✓ Au sosit toți la centru” care trece sosirea. Hotărâri mele, de
-    confirmat: bifele doar pentru azi și niciodată singure; „nu era la școală” nu trimite nimic familiei (nu avem încă
-    notificări, P1-1): animatorul sună; animatorul vede doar rundele lui și pe cele cu copii din grupele lui; excepțiile
+    confirmat: bifele doar pentru azi și niciodată singure; ~~„nu era la școală” nu trimite nimic familiei~~ (din 01.01.2027,
+    decizia 4 de după v150: familia primește imediat vestea, iar animatorul o și sună); animatorul vede doar rundele lui și pe cele cu copii din grupele lui; excepțiile
     zilei vin din cererile familiei (absență, învoire, cine îl ia), nu dintr-un câmp nou.
   - [x] **📒 Tema de la învățătoare în jurnalul temelor** (P1-5 / A4, v138). Cum e gândită legătura: **doar familia** o
     face, pe pagina ei de after-school, cu linkul paginii de părinți de la școală (`/parinte/<cod>`); întâi „🔍 Verifică
@@ -1199,6 +1281,7 @@ Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.
   ridica la −3 dB cu ffmpeg `loudnorm`/`volume`, fără sunet nou; nu am schimbat fișierele).
   ✅ Flavian (01.01.2027): „Da”. Ridicate la ~−20 LUFS, ca balena și pinguinul (lupul +7,9 dB, albina +16 dB cu limitator la −1,5 dB);
   originalele păstrate deoparte. De știut: barza (−38 LUFS) și zimbrul (−38 LUFS) sunt la fel de încete; neschimbate, de întrebat Flavian.
+  ✅ Flavian (01.01.2027, după v150): „Da” și la barză și zimbru. Ridicate de la −38 la ~−20/−22 LUFS (+18 dB, limitator); originalele păstrate deoparte.
 - [x] **Hotărât de Flavian (29.12.2026)**: butoanele de mișcare și fără programul pe an: **„Da”**. Făcut: pe pagina grupei,
   banda **🤸 Pauză de mișcare** (🐸 Mișcă-te ca…, 🗿 Statuile) apare imediat, la orice grupă, și e înlocuită de „Azi la grupă”
   când se încarcă programul (care are aceleași butoane); dacă programul nu se încarcă, banda rămâne. La after-school, aceleași două
@@ -1352,7 +1435,7 @@ Rămase (mărunte, nu opresc lansarea):
   schimbare în `render.yaml`: doar cu OK-ul lui Flavian.
 - [ ] **Cât păstrăm datele** (răspunsurile din jocuri, notificările vechi, jurnalul): propunerea, 2 ani pentru răspunsuri,
   1 an pentru notificări; trebuie trecută și în politica de confidențialitate.
-- [ ] **PRIMII „🤖 Documente generate”**: pe paginile școlii scrie „cu ajutorul inteligenței artificiale”, iar regula e că
+- [x] ✅ (01.01.2027: fila școlii e „📄 Documente pregătite”, fără AI în textele școlii) **PRIMII „🤖 Documente generate”**: pe paginile școlii scrie „cu ajutorul inteligenței artificiale”, iar regula e că
   școlile nu văd butoane AI (singura excepție: raportul zilei). Schimbăm textul (de ex. „📄 Documente pregătite de echipă”)
   sau rămâne așa?
 - [ ] **Ce poate face orice profesor al clasei**: setările planificării („Școala altfel”, „Săptămâna verde”) și trimiterea
@@ -1446,8 +1529,20 @@ Rămase (nu opresc publicarea):
 - Decizii propuse: intrăm prin învățătoare (45 de zile gratuit), reclame 3.000 lei/lună în ian–feb ca test, campania mare în aug–sep;
   măsurăm conturile care predau 3 lecții, nu click-urile; fără Pixel/Analytics în aplicație (politica promite „fără cookie-uri de urmărire”),
   ci coduri UTM salvate la cont + „De unde ați aflat de noi?”; nicio reclamă către copii.
-- [ ] Până pe 10 ianuarie (eu, după OK): robots.txt, sitemap.xml, titlul și descrierea paginii pentru acasă, UTM la crearea contului,
-  întrebarea „De unde ați aflat de noi?” (cu manualul), 10 clipuri de 30 de secunde cu textele postărilor.
+- [x] ✅ Până pe 10 ianuarie (OK pe 01.01.2027), făcut: robots.txt (fără linkurile de invitație, confirmare, diplome) și sitemap.xml
+  (doar paginile publice, cu „Încercați gratuit”), adresa canonică www.jocuri.dscs.ro; titlu, descriere, canonical și imagine de
+  distribuire la pagina pentru acasă, descrieri la Siguranță, Termeni, Confidențialitate; codurile UTM din link se țin minte în fila
+  deschisă (fără cookie) și se salvează la contul nou (familie, „Încercați gratuit”, colegul invitat, invitațiile), plus
+  „De unde ați aflat de noi?” (opțional, o atingere) la înscrierea familiei și a școlii; tabelul „📣 De unde vin conturile noi” la
+  Platformă → Statistici; o frază în Confidențialitate; manualul (familie, școală). 10 clipuri verticale de 30 s, din aplicația demo,
+  cu textele mari și finalul sKOOLplay: `docs/reclame/clipuri-30s/` (se refac cu `node scripts/clipuri-reclame.mjs`), cu textele
+  postărilor, hashtag-urile și linkurile cu UTM în `postari.md`.
+  - Decizii luate de mine: la grădinițe și after-school nu există înscriere făcută de centru (le face administratorul platformei),
+    deci întrebarea e doar la familie și la școală; la invitații, sursa se trece singură „Linkul de invitație al unui coleg”;
+    textele postărilor le-am scris eu din plan (planul nu avea lista lor); clipurile pentru grădiniță și after-school trimit la
+    /despre și la „scrieți-ne”, pentru că acestea nu au încă o pagină publică a lor.
+  - [ ] De hotărât (Flavian): o pagină publică pentru grădinițe și una pentru after-school (acum linkul lor duce la /despre, care
+    vorbește despre școli); clipul 01 trimite la /incercati-gratuit, care merge doar cu înscrierea școlilor pornită (`SCOLI_GRATUIT=da`).
 - [ ] Flavian, pe 11 ianuarie: pagina de Facebook, Instagram, TikTok (același nume), Google Search Console, Meta Business; bugetul de reclame.
 - [ ] Mai târziu: paginile publice pe clase, materii și lecții (SEO); adresa principală de marcă; imaginea de distribuire 1200 × 630.
 
@@ -1763,7 +1858,7 @@ blând; scene desenate în cod (fundaluri + personaje emoji animate), fără chi
     În fundal, cel mult 3 minute; o generare odată pe cerere; `PRIMII_LIMITA_ZI` (30) pe zi; jurnalul ține tokenii.
     Pe Render: `ANTHROPIC_API_KEY` (aceeași ca la Kooli); opțional `PRIMII_MODEL`, `PRIMII_LIMITA_ZI`. Pentru modelele
     Excel, ciorna e deocamdată tot Word.
-  - [ ] **Pentru școli rămâne blocat până hotărăște Flavian; de hotărât costul pe cerere** (și dacă trecem în termeni
+  - [x] ✅ Deschis pentru școli (Flavian, 01.01.2027), gratuit deocamdată. **Pentru școli rămâne blocat până hotărăște Flavian; de hotărât costul pe cerere** (și dacă trecem în termeni
     că documentele proiectului pot fi trimise la un asistent AI; pagina școlii spune deja că un om verifică documentul). ✅ Email la fiecare cerere nouă (Flavian: „da, vreau”), către `EMAIL_ECHIPA` (altfel
     contact@digitalitysmart.ro), ca alertele cu școli noi.
 - [x] **Date în modulele de contabilitate, ca să se înțeleagă fluxul** (Flavian: „la plata cu oră, ALOP, CFP, buget e

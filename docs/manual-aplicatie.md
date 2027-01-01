@@ -73,6 +73,10 @@ aplicația.”
    - Licența și limitele: elevi, locuri de profesor
      - directorul care nu predă e gratuit;
      - personalul nu ocupă locuri.
+   - 📦 Dosarul de achiziție (C-N1, după v150, nepublicat): modelele pentru cumpărarea licenței din buget (referatul, justificarea,
+     specificațiile, protecția datelor cu rezumatul DPIA, oferta, cum se plătește), completate din cont; la director în cardul
+     „🔑 Licența școlii”, la director și contabilitate în Panoul biroului; varianta pentru primărie; varianta publică pe „Despre”
+     (`/dosar-achizitie`). Arhiva .zip: câte un .docx pe model + pagina de tipărit (`scoala-dosar-achizitie`, `birou-pagina`)
    - Profesori și personal: adăugare, roluri, resetarea parolei, scoaterea din școală
    - Clasele: crearea, învățătorul/dirigintele, profesorii la clasă
    - Elevii: adăugare, import, coduri de intrare, mutarea între clase
@@ -109,8 +113,10 @@ aplicația.”
    - Echipa de proiect și rolurile
    - Activitățile și evidența pe elev
    - Documentele proiectului: documentele de bază, fiecare cu locul lui (`scoala-primii-documente`, `birou-documente`, v129)
-   - 🤖 Documente generate: cererea unui document, cu modelul (`scoala-primii-documente-generate`,
-     `birou-documente-generate`, v129)
+   - 📄 Documente pregătite (până la v150: „🤖 Documente generate”): cererea unui document, cu modelul (`scoala-primii-documente-generate`,
+     `birou-documente-generate`, v129); după v150 (nepublicat, decizia lui Flavian din 01.01.2027): deschisă pentru toate școlile,
+     fără cost pe cerere; fila școlii se numește „📄 Documente pregătite” (pregătite și verificate de echipa sKOOLplay, fără butoane
+     de AI la școli); la administratori, „🎯 Cereri PRIMII” rămâne cu „🤖 Generează cu AI”
    - Raportarea
 5. **Biroul școlii (secretariat, contabilitate, personal de proiect)**: vezi articolele de mai jos
    - 💼 Unde sunt în meniu: grupurile „Biroul școlii” și „Contabilitate”, filele de sus (`birou-meniu-grupuri`, v129);
@@ -126,7 +132,8 @@ aplicația.”
 6. **Pontajul**: vezi articolele de mai jos
    - ✍️ Semnarea pontajului de director și retragerea semnăturii (`birou-pontaj-semnez`)
 7. **Familia (aplicația de acasă)**: manualul de acasă, separat (`art-familie.js`, din v128; din v135 nu mai e în manualul școlii)
-   - Contul de familie și primul copil; PIN-ul părintelui
+   - Contul de familie și primul copil; PIN-ul părintelui; „De unde ați aflat de noi?” (opțional, o atingere) și codul UTM al
+     linkului, păstrat doar în fila deschisă (sessionStorage, fără cookie) și salvat în cont odată cu el (`familie-cont-nou`)
    - Timpul pe zi și ora de culcare (`familie-timp`: culcarea de la 19:00 la 22:00, trezirea 6:00–8:00, implicit 7:00; ecranul „Noapte bună”
      cu cel mult 3 povești de noapte bună în seara aceea; manualul spune exact ce e pe ecran, testarea E-11)
    - Setările copilului (jocul în direct cu prietenii, 🎤 Repetarea la microfon); camerele în direct: musafirii care nu sunt
@@ -173,6 +180,10 @@ aplicația.”
      la cei mici, în 🎪 Joacă: ghicitoarea în bula lui Kooli și desenul de atins (`familie-mici-ghicitori`) (după v148)
    - 🏕️ Cercetaș (6–10 ani și căsuța 🏕️ de la /mici): fișe cu desene, clipuri scurte, mini-test, insigna temei (bănuți doar la școlari, o dată pe temă, cel mult 4 pe zi), „🌲 Cercetașul de weekend” și „✓ Am făcut-o” în zona părintelui (`familie-cercetas`, după v148)
 8. **Invită un coleg** și perioada gratuită a școlii
+   - 🏫 „Încercați gratuit” (/incercati-gratuit): școala din listă, datele învățătorului, „De unde ați aflat de noi?” (opțional) și
+     codul UTM al linkului, salvate în cont; colegii veniți cu linkul de invitație nu primesc întrebarea (`scoala-incercati-gratuit`)
+   - 📣 În panoul platformei, la „📈 Statistici de utilizare”, cardul „📣 De unde vin conturile noi”: conturile pe sursa UTM (cu
+     campaniile) și pe răspuns, familii / școli / centre, în perioada aleasă și de la început, fără conturile demo (`server/sursa-cont.js`)
 9. **Contul meu**: date, parolă, notificări
    - 🌐 Cum schimb limba aplicației (`scoala-limba`, `familie-limba`, `gradinita-limba`, `after-school-limba`): maghiara e tradusă aproape toată, după glosarul din `docs/limbi.md`; nota din articol: o citește un vorbitor nativ înainte să o folosească școlile; la școală, textul documentelor oficiale (adeverințe, articole bugetare) rămâne în română
 10. **Ce e nou** (pe versiuni)
@@ -197,7 +208,27 @@ aplicația.”
     acordul), descărcare și ștergere (`gradinita-album`, `gradinita-album-parinte`); 📦 copiii plecați: observațiile, fișele și
     ciornele rămân până la 1 septembrie de după anul școlar următor plecării, anunțul cu 45 de zile înainte (familia pe email
     și pe linkul copilului, directorul pe email și în portal), ștergerea la cel puțin 30 de zile după anunț, arhiva .zip pentru
-    familie și pentru grădiniță (`gradinita-plecati`, `gradinita-arhiva-parinte`; și în `gradinita-copii-excel`, `gradinita-acorduri`)
+    familie și pentru grădiniță (`gradinita-plecati`, `gradinita-arhiva-parinte`; și în `gradinita-copii-excel`, `gradinita-acorduri`);
+    după v150 (nepublicat, propunerea 4 din analiza pieței): 🩹 registrul incidentelor și al accidentelor mici (fila „🩹 Incidente” a
+    grupei: copiii, ziua și ora, locul, alegerile rapide, primul ajutor, cine a fost anunțat, cum a aflat familia; notificarea liniștită
+    la familie, o singură dată, pe pagină, pe telefon și pe email pe loc; „✓ Am luat la cunoștință”; nota directorului; registrul pe A4
+    cu semnături și procesul-verbal de accident; păstrat până la 1 septembrie de după anul școlar următor plecării, în arhiva copilului
+    plecat) (`gradinita-incidente`, `gradinita-incidente-registru`, `gradinita-incidente-parinte`; și în `gradinita-plecati`,
+    `gradinita-arhiva-parinte`); 💊 medicamentele: cererea familiei de pe pagina copilului (numele, doza, orele, perioada, confirmarea
+    recomandării medicului și autorizarea, fără diagnostic), „💊 De dat azi” cu „✓ Dat acum” / „✗ Nu s-a dat” și motivul, refuzul cu
+    motivul, ce s-a dat pe pagina familiei, ștergerea la 6 luni după ultima zi (`gradinita-medicamente`, `gradinita-medicamente-parinte`);
+    🔁 reînscrierile pentru anul următor, la grădinița
+    de stat și la cea privată: directorul sau secretariatul alege termenul (cel târziu 31 august), mesajul și grupele (grupa mare
+    nebifată) și apasă „📨 Trimite familiilor”; tabelul pe grupe (✅ rămân / 👋 pleacă / ⏳ fără răspuns), „✉️ Amintește celor fără
+    răspuns” (o dată pe zi), „✏️ Notează” (răspunsul spus la telefon), prelungirea și închiderea, tipar și Excel, locurile care se
+    eliberează (cu „📝 Înscrieri” la privată, SIIIR la stat), eticheta „👋 Pleacă la sfârșitul anului” la „👧 Copiii” și „🗑️ A plecat
+    din grădiniță” (nimic șters singur), ștergerea la 6 luni după termen (`gradinita-reinscrieri`); familia: cardul de pe pagina
+    copilului, „✅ Da, rămâne” / „👋 Nu, pleacă la sfârșitul anului” cu o notiță, schimbat până la termen, notificarea
+    „🔁 Reînscrierea pentru anul următor” și, la grădinița de stat, „🖨️ Cererea de reînscriere (de tipărit)”, fără CNP și adresă
+    (`gradinita-reinscriere-familie`);
+    📦 dosarul de achiziție pentru primărie, la grădinița de stat cu biroul ei (director, contabilitate):
+    adresa către primărie, referatul primăriei, justificarea, specificațiile, protecția datelor, oferta și plata, completate cu
+    grădinița, grupele și copiii (fără nume), pe prima pagină și în Panoul biroului (`gradinita-dosar-achizitie`)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138), notificările familiei (v138),
     tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138), înscrierile online și lista de așteptare (v138), 🎓 cluburile pe săptămâni (`after-school-cluburi`, v139);
@@ -215,7 +246,22 @@ aplicația.”
     (`after-school-pagina-parinte`); cererile de înscriere se șterg după 6 luni și cele deschise, plus emailurile către centru și familie
     (`after-school-inscrieri`, `after-school-inscriere-familie`);
     📷 albumul grupei, ca la grădiniță: fotografiile pe serverul nostru din UE, 365 de zile, doar cu acordul
-    pentru fotografii (`after-school-album`, `after-school-album-parinte`)
+    pentru fotografii (`after-school-album`, `after-school-album-parinte`);
+    după v150 (nepublicat, decizia lui Flavian din 01.01.2027): 🚶 „nu era la școală” la tura de preluare anunță familia imediat
+    („🚶 … nu a fost la școală azi”, cu ora, școala, numele și telefonul centrului; pe pagină, pe telefon și, cui primește veștile
+    pe email, un email pe loc, nu doar seara), o dată pe zi; „↩︎ L-am găsit, anulează” trimite corectura „✓ Am greșit: … a fost
+    la școală”, tot o dată; animatorul vede „✉️ Familia a fost anunțată” lângă telefoanele familiei; familia o poate opri la
+    „⚙️ Ce notificări primiți” (`after-school-tura`, `after-school-notificari-parinte`, `after-school-pagina-parinte`);
+    🩹 registrul incidentelor, ca la grădiniță (fila „🩹 Incidente”, notificarea
+    familiei o singură dată, „✓ Am luat la cunoștință”, nota administratorului, registrul A4 și procesul-verbal; după plecarea copilului,
+    rândul rămâne în registru, cu numele, până la 1 septembrie de după anul școlar următor) și 💊 medicamentele cerute de familie, cu
+    bifele „Dat la” / „Nu s-a dat”, șterse la 6 luni după ultima zi (`after-school-incidente`, `after-school-medicamente`,
+    `after-school-sanatate-parinte`);
+    🔁 reînscrierile pentru anul următor, pornite de administrator sau
+    recepție (termenul, mesajul, grupele, „📨 Trimite familiilor”), tabelul pe grupe, amintirea o dată pe zi, „✏️ Notează”, prelungirea
+    și închiderea, tipar și Excel, locurile care se eliberează cu trimitere la lista de așteptare, eticheta „👋 Pleacă la sfârșitul
+    anului” la „👧 Copiii”, ștergerea la 6 luni după termen (`after-school-reinscrieri`); familia răspunde de pe pagina copilului până la
+    termen (`after-school-reinscriere-familie`)
 
 ## Unde stau articolele (sursa unică)
 
@@ -323,6 +369,19 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
      „🏠 Aplicația pentru acasă”.
 
 ## Ce e nou
+
+### v151 (publicată pe 01.01.2027): reînscrierile, registrul incidentelor, medicamentele, dosarul de achiziție, tura care anunță familia
+
+- 🔁 **Reînscrierile pentru anul următor** (grădiniță, after-school): le pornește centrul (termen, grupe, mesaj); familia răspunde de pe
+  pagina copilului până la termen; tabel pe grupe, amintire o dată pe zi, tipar și Excel, locurile eliberate; șterse la 6 luni după termen.
+- 🩹 **Registrul incidentelor** și 💊 **medicamentele** (grădiniță, after-school): notificarea familiei o dată, „Am luat la cunoștință”,
+  registrul A4 și procesul-verbal; cererea de medicament a familiei, „De dat azi” cu bifele; păstrarea scrisă în confidențialitate.
+- 🚶 **Tura de preluare**: „nu era la școală” anunță familia pe loc (pagină, telefon, email), cu corectura la anulare.
+- 📦 **Dosarul de achiziție** (școala; primăria, la grădinița de stat): modele completate cu datele unității, pe A4 și în .zip cu Word.
+- 📄 **PRIMII „Documente pregătite”** deschise pentru toate școlile, fără mențiuni despre AI pe partea școlii.
+- 📣 **Marketing**: titluri, descrieri și OG pe paginile publice, robots.txt și sitemap.xml revăzute, codurile UTM salvate la contul nou
+  (fără cookie), „De unde ați aflat de noi?”, tabelul „De unde vin conturile noi” în statistici; 10 clipuri de 30 s în `docs/reclame/clipuri-30s/`.
+- 🔊 Barza și zimbrul din Muzeu mai tare.
 
 ### v150 (publicată pe 01.01.2027): chitanța, albumul grupei, arhiva copiilor plecați, trecerea la CP, vocea lui Kooli
 

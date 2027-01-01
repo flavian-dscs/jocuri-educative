@@ -5,6 +5,40 @@
 // Textele cu **îngroșat** se scriu îngroșat.
 
 export const NOI = {
+  151: {
+    data: '01.01.2027',
+    scoala: [
+      '📦 **Dosarul de achiziție**: modelele pentru cumpărarea licenței din buget (referatul de necesitate, justificarea, specificațiile tehnice, protecția datelor, oferta și cum se plătește), completate cu datele școlii; pe A4 sau ca fișiere Word (.zip). În „🔑 Licența școlii” (director) și în Panoul biroului (director, contabilitate).',
+      '📄 **PRIMII: „Documente pregătite”** (fosta fila „Documente generate”) e deschisă pentru toate școlile: trimiteți modelul, iar echipa sKOOLplay vă întoarce documentul gata.',
+      '🙋 **„De unde ați aflat de noi?”** la „Încercați gratuit”: o întrebare opțională, cu o atingere.',
+    ],
+    gradinita: [
+      '🔁 **Reînscrierile pentru anul următor**: directorul sau secretariatul alege termenul și grupele și apasă „📨 Trimite familiilor”; tabel pe grupe (✅ rămân, 👋 pleacă, ⏳ fără răspuns), amintire o dată pe zi, tipar și Excel, locurile care se eliberează.',
+      '🩹 **Registrul incidentelor**: notați pe loc un cucui sau o zgârietură; familia primește o notificare liniștită și confirmă că a citit. Registrul pe A4, cu semnături, și procesul-verbal de accident.',
+      '💊 **Medicamentele cerute de familie**: „De dat azi”, cu „Dat acum” sau „Nu s-a dat” și motivul.',
+      '📦 **Dosarul de achiziție pentru primărie** (grădinița de stat): adresa către primărie, referatul, justificarea, specificațiile, protecția datelor, oferta și plata.',
+    ],
+    afterSchool: [
+      '🚶 **Tura de la școli: „nu era la școală” anunță familia pe loc** („… nu a fost la școală azi”), pe pagină, pe telefon și pe email; dacă l-ați găsit, „↩︎ L-am găsit, anulează” trimite corectura.',
+      '🔁 **Reînscrierile pentru anul următor**, pornite de administrator sau recepție: termen, grupe, tabel, amintire, tipar și Excel, locurile libere.',
+      '🩹 **Registrul incidentelor** și 💊 **medicamentele** cerute de familie, ca la grădiniță.',
+    ],
+    familie: [
+      '🔁 **Reînscrierea copilului** la grădiniță sau after-school: pe pagina copilului răspundeți „✅ Da, rămâne” sau „👋 Nu, pleacă la sfârșitul anului”, până la termen.',
+      '💊 **Cereți de pe pagina copilului să i se dea un medicament** și vedeți zi de zi ce s-a dat; 🩹 aflați pe loc de un mic incident.',
+      '🚶 **„… nu a fost la școală azi”**: after-school-ul vă anunță pe loc dacă la tura de preluare copilul nu era la școală.',
+      '🙋 **„De unde ați aflat de noi?”** la contul nou, opțional. Nu folosim cookie-uri de urmărire.',
+      '🔊 **Barza și zimbrul din Muzeu se aud mai tare.**',
+    ],
+    deTestat: [
+      'After-school demo → 🚶 Tura: bifați „nu era la școală” → „✉️ Familia a fost anunțată”; pe linkul familiei apare 🚶; „↩︎ L-am găsit, anulează” → corectura.',
+      'Grădinița demo, ca director: „🔁 Reînscrieri” → „✉️ Amintește celor fără răspuns”; „✏️ Notează” → „👋 Pleacă” → eticheta la „👧 Copiii”. Pe linkul familiei: răspundeți, apoi schimbați răspunsul.',
+      'Grupa → 🩹 Incidente → „Notează un incident”; pe pagina copilului „Am luat la cunoștință”. 💊 Medicamente: „Dat acum” la sirop, apoi „Nu s-a dat” cu motiv. „📒 Registrul” pe A4 culcat.',
+      'Școala demo, director: „🔑 Licența școlii” → „📄 Deschide dosarul” și „📦 Descarcă dosarul (.zip)”; deschideți un fișier în Word.',
+      'www.jocuri.dscs.ro/familie?utm_source=facebook&utm_medium=social&utm_campaign=ianuarie2027 → cont nou cu „De la o învățătoare / educatoare” → Platformă → Statistici → „📣 De unde vin conturile noi”.',
+      'Cele 10 clipuri din docs/reclame/clipuri-30s, pe telefon: se citește textul? Alegeți pe care le postăm primele (textele și linkurile în postari.md).',
+    ],
+  },
   150: {
     data: '01.01.2027',
     scoala: [

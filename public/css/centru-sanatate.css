@@ -1,0 +1,65 @@
+/* 🩹 incidentele și 💊 medicamentele grupei (public/js/centru/incidente.js, încărcat la nevoie) și cardul familiei (incidente-familie.js) */
+.s-mare { min-height: 52px; font-size: 1.05rem; padding: 10px 18px; }
+.s-alegeri .g-chip { min-height: 44px; }
+.s-form textarea, .s-form input:not([type=checkbox]), .s-form select { font: inherit; }
+.s-bifa { display: flex !important; align-items: flex-start; gap: 10px; font-weight: 500 !important; }
+.s-bifa input { width: 24px; height: 24px; flex: none; margin-top: 2px; }
+
+/* 💊 de dat azi */
+.s-doze, .s-cereri, .s-incidente { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.s-doza { display: grid; grid-template-columns: 64px 1fr; gap: 6px 12px; align-items: start; border: 1px solid var(--g-linie, #e3e8f2); border-radius: 14px; padding: 10px 12px; background: #fff; }
+.s-doza.dat { background: #f0fdf4; border-color: #bbf7d0; }
+.s-doza.nedat { background: #fefce8; border-color: #fde68a; }
+.s-doza-ora { font-size: 1.35rem; font-weight: 800; color: var(--g-mov-inchis, #4c1d95); }
+.s-doza-ce { display: flex; flex-direction: column; gap: 3px; }
+.s-doza-butoane { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; }
+.s-cerere { display: flex; flex-direction: column; gap: 4px; border-bottom: 1px solid #eef1f6; padding: 8px 0; }
+
+/* 🩹 incidentele */
+.s-incident { display: flex; flex-direction: column; gap: 6px; }
+.s-incident p { margin: 0; }
+.s-incident.grav { border-left: 4px solid #f59e0b; }
+.s-incident-sus { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.s-incident-copii { font-weight: 700; }
+.s-nota { background: #f5f3ff; border-radius: 10px; padding: 6px 10px; }
+
+/* 🖨️ fereastra de tipărire (registrul A4 și procesul-verbal) */
+.s-tipar { position: fixed; inset: 0; z-index: 2147483100; overflow: auto; background: #fff; padding: 0 16px 40px; }
+.s-tipar-sus { position: sticky; top: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 0; background: #fff; border-bottom: 1px solid var(--g-linie, #e3e8f2); margin-bottom: 16px; }
+.s-filtru { margin-bottom: 12px; }
+.s-pagina { max-width: 1100px; margin: 0 auto; color: #111; font-family: Arial, sans-serif; }
+.s-pagina h1 { font-size: 1.3rem; text-align: center; margin: 8px 0; }
+.s-registru { border-collapse: collapse; width: 100%; font-size: 11px; }
+@media screen { .s-pagina.lat { overflow-x: auto; } .s-pagina.lat .s-registru { min-width: 760px; } }
+.s-registru th, .s-registru td { border: 1px solid #555; padding: 3px 4px; text-align: left; vertical-align: top; }
+.s-registru th { background: #f1f1f1; }
+.s-registru tr { break-inside: avoid; }
+.s-semn { min-width: 90px; }
+.s-subsol { font-size: 11px; color: #555; margin-top: 12px; }
+.s-pv { max-width: 760px; font-size: 14px; line-height: 1.6; }
+.s-pv p { margin: 6px 0; }
+.s-centrat { text-align: center; }
+.s-semnaturi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 36px; font-size: 13px; }
+.s-semnaturi .s-nume { min-height: 1.3em; }
+.s-linie { border-bottom: 1px solid #333; height: 44px; }
+body.s-tiparire { overflow: hidden; }
+@media print {
+  body.s-tiparire > *:not(.s-tipar) { display: none !important; }
+  body.s-tiparire { overflow: visible; }
+  .s-tipar { position: static; overflow: visible; padding: 0; }
+  .s-pagina { max-width: none; }
+  .s-pagina.lat { page: s-lat; }
+}
+@page s-lat { size: A4 landscape; margin: 10mm; }
+@media (max-width: 600px) {
+  .s-doza { grid-template-columns: 56px 1fr; }
+  .s-doza-butoane .g-btn { flex: 1 1 auto; }
+  .s-semnaturi { grid-template-columns: 1fr; }
+}
+
+/* 👪 pagina familiei */
+.s-fam-inc { border: 1px solid #fde68a; background: #fffbeb; border-radius: 14px; padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; }
+.s-fam-inc.vazut { background: #fff; border-color: var(--g-linie, #e3e8f2); }
+.s-fam-inc p { margin: 0; }
+.s-fam-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.s-ore { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }

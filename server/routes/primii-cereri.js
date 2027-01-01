@@ -1,5 +1,6 @@
 'use strict';
-// PRIMII, 🤖 „Documente generate”: școala (echipa PRIMII, directorul, personalul de proiect) trimite modelul (draftul)
+// PRIMII, „📄 Documente pregătite” (la administratori: „🤖 Documente generate”): deschisă pentru toate școlile (Flavian,
+// 01.01.2027, fără cost pe cerere deocamdată). Școala (echipa PRIMII, directorul, personalul de proiect) trimite modelul (draftul)
 // unui document de care are nevoie și scrie ce trebuie să iasă; echipa platformei (administratorii, din 🎯 Cereri PRIMII)
 // descarcă modelul și documentele proiectului școlii, pregătește documentul și îl încarcă înapoi.
 // Ciorna cu Claude (server/primii-generare.js) o pornesc DOAR administratorii platformei; școala nu are niciun buton
@@ -53,7 +54,7 @@ router.get('/orgs/:orgId/primii/cereri', (req, res) => {
   const cereri = all(`SELECT ${COLOANE} FROM primii_cereri c LEFT JOIN users u ON u.id = c.created_by WHERE c.org_id = ? AND c.sters_la IS NULL ORDER BY c.id DESC`, orgId);
   res.json({
     stari: STARI,
-    ai_activ: false, // pentru școli, generarea cu AI rămâne oprită (hotărăște Flavian)
+    ai_activ: false, // școala nu are niciun buton de AI: ciorna o pornesc doar administratorii platformei (🎯 Cereri PRIMII)
     extensii: Object.keys(TIPURI),
     ocupat: ocupatScoala(orgId),
     limita: MAX_SCOALA,

@@ -182,9 +182,18 @@ function refa(admin) {
   require('./as-cluburi').demo(org, grupeDemo[1][0], grupeDemo[1][1], cluburi[1]); // 🎓 ♟️ Clubul de șah la „Grupa III–IV”, săptămâna 3 din 8
   const grupeIds = all('SELECT id FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY id', org.id).map((x) => x.id);
   I.demo(org, grupeIds, toti[toti.length - 1]);
+  require('./reinscrieri').demo(org); // 🔁 reînscrierile pentru anul următor: în curs, răspunsuri amestecate
   require('./as-tabara').demo(org, toti.map((c) => c.id)); // ☀️ programul de vacanță, două săptămâni, înscrieri deschise
+  require('./gradinita-sanatate').demo(org); // 🩹 trei incidente mici, 💊 un sirop de dat la 12:30
   zileLibereDemo(org, azi);
   faraViitor(org, azi);
+  // 🚶 familia copilului care „nu era la școală” azi are vestea pe pagina ei; fără telefon și fără email (e demo).
+  // La refacere, veștile turei de dinainte pleacă (bifele de azi se pun din nou).
+  const NF = require('./notificari-familii');
+  for (const c of all('SELECT id FROM gr_copii WHERE org_id = ?', org.id)) { NF.retrage(`tura:c${c.id}:`, { prefix: true }); NF.retrage(`tura-corect:c${c.id}:`, { prefix: true }); }
+  for (const b of all("SELECT b.copil_id, b.la, s.nume AS scoala FROM as_tura_bifa b JOIN gr_copii c ON c.id = b.copil_id LEFT JOIN as_orar o ON o.copil_id = c.id LEFT JOIN as_scoli s ON s.id = o.scoala_id WHERE c.org_id = ? AND b.zi = ? AND b.stare = 'lipsa'", org.id, azi)) {
+    NF.lipsaScoala(b.copil_id, { zi: azi, la: b.la, scoala: b.scoala || '', faraTelefon: true });
+  }
   return { id: org.id, name: org.name };
 }
 

@@ -44,6 +44,7 @@ export function paginaPlecat(app, cod, p, { B, tx }) {
   const ce = [
     p.fise ? `📋 ${p.fise} ${p.fise === 1 ? 'fișă de apreciere' : 'fișe de apreciere'}` : null,
     p.ciorne ? `📝 ${p.ciorne} ${p.ciorne === 1 ? 'ciornă a raportului' : 'ciorne ale raportului'}` : null,
+    p.incidente ? `🩹 ${p.incidente} ${p.incidente === 1 ? 'incident notat (registrul incidentelor)' : 'incidente notate (registrul incidentelor)'}` : null,
     p.observatii ? `📓 ${p.observatii} ${p.observatii === 1 ? 'observație' : 'observații'} ale educatoarei` : null,
     p.fotografii ? `📷 ${p.fotografii} ${p.fotografii === 1 ? 'fotografie' : 'fotografii'} din albumul grupei, în care apare ${p.prenume}` : null,
   ].filter(Boolean);

@@ -1,7 +1,7 @@
 // 🚶 Tura de preluare de la școli, 🗓️ școlile și orele copiilor și 📈 raportul lunar pentru familie (doar after-school).
 // Încărcat la nevoie din portal.js (pornirea portalului rămâne mică); uneltele portalului vin la fiecare deschidere (u).
-// Nimic nu se bifează și nu pleacă singur: animatorul bifează „✓ L-am luat”, sună familia când copilul nu era la școală,
-// apasă „✓ A sosit” și trimite raportul lunar după ce l-a citit.
+// Nimic nu se bifează singur: animatorul bifează „✓ L-am luat” sau „nu era la școală” (atunci familia primește imediat
+// vestea, iar animatorul o și sună), apasă „✓ A sosit” și trimite raportul lunar după ce l-a citit.
 import { h } from '../ui.js';
 import { api } from './api.js';
 
@@ -38,7 +38,8 @@ export async function tura(u, zi = null, r0 = null) {
         h('p', {}, h('b', {}, `📞 ${c.prenume} nu era la școală (${b.la}). Sunați acum familia:`)),
         c.telefoane?.length ? h('div', { class: 'g-rand' }, ...c.telefoane.map((p) => h('a', { class: 'g-btn mic', href: `tel:${p.telefon.replace(/\s/g, '')}` }, `📞 ${p.nume}${p.relatie ? ` (${p.relatie})` : ''}`)))
           : h('p', { class: 'g-mic' }, 'Pe lista copilului nu e niciun telefon: sunați recepția sau căutați numărul în fișa de înscriere.'),
-        h('p', { class: 'g-mic' }, 'Aplicația nu trimite niciun mesaj singură. Dacă familia vă spune că a fost la școală, întrebați și la secretariatul școlii sau la învățătoare.'),
+        familiaAnuntata(c.familia),
+        h('p', { class: 'g-mic' }, 'Dacă familia vă spune că a fost la școală, întrebați și la secretariatul școlii sau la învățătoare.'),
         azi ? btn('↩︎ L-am găsit, anulează', (e) => bifa(c, 'anuleaza', e), 'alb mic') : null);
     } else if (azi) {
       jos = h('div', { class: 'g-rand' },
@@ -49,6 +50,16 @@ export async function tura(u, zi = null, r0 = null) {
         btn('nu era la școală', (e) => bifa(c, 'lipsa', e), 'alb'));
     } else jos = h('span', { class: 'g-eticheta' }, c.absent ? 'Anunțat absent' : 'Nebifat');
     return h('div', { class: `g-copil g-tura-copil ${b?.stare === 'luat' ? 'prezent' : b?.stare === 'lipsa' ? 'absent' : ''}` }, sus, anunt, jos);
+  };
+
+  // ✉️ ce a aflat familia (vestea „nu a fost la școală azi” pleacă singură, o dată pe zi; corectura, la anulare)
+  const familiaAnuntata = (f) => {
+    if (!f) return null;
+    if (!f.anuntata) return h('p', { class: 'g-mic' }, f.oprit ? '🔕 Familia a oprit aceste notificări: nu a primit niciun mesaj.' : 'Familia nu a primit încă mesajul.');
+    const pe = [f.telefon ? 'pe telefon' : null, f.email ? 'pe email' : null, 'pe pagina copilului'].filter(Boolean);
+    return h('p', { class: 'g-ok' }, f.corectata
+      ? '✉️ Familia a fost anunțată, apoi a primit corectura („a fost la școală”). Sunați familia ca să lămuriți.'
+      : `✉️ Familia a fost anunțată (${pe.join(', ')}).`);
   };
 
   const cardRunda = (rd) => {
@@ -98,7 +109,7 @@ export async function tura(u, zi = null, r0 = null) {
       ? 'Treceți școlile și ora la care iese fiecare copil de la școală, la „🗓️ Școlile și orele”. Apoi copiii apar aici, pe școli și ore.'
       : 'Nu sunteți trecut la nicio rundă și niciun copil din grupele dumneavoastră nu e luat de la școală în ziua aceasta.')) : null,
     r.fara_scoala && r.poate.orar ? nota(`${r.fara_scoala} ${r.fara_scoala === 1 ? 'copil are' : 'copii au'} ore de preluare, dar nu au școala aleasă: nu apar în tură. Completați la „🗓️ Școlile și orele”.`) : null,
-    r.runde.length ? h('p', { class: 'g-mic nu-tipari' }, `${r.runde.length} ${r.runde.length === 1 ? 'rundă' : 'runde'}, ${total} copii. Pe drum, la fiecare copil: „✓ L-am luat” (se notează ora) sau „nu era la școală” (apoi sunați familia). La centru: „✓ A sosit”.`) : null,
+    r.runde.length ? h('p', { class: 'g-mic nu-tipari' }, `${r.runde.length} ${r.runde.length === 1 ? 'rundă' : 'runde'}, ${total} copii. Pe drum, la fiecare copil: „✓ L-am luat” (se notează ora) sau „nu era la școală” (familia primește imediat un mesaj; sunați-o și dumneavoastră). La centru: „✓ A sosit”.`) : null,
     h('div', { class: `g-tura ${mare() ? 'g-tura-mare' : ''}` }, ...r.runde.map(cardRunda)),
   );
 }

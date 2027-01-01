@@ -1193,6 +1193,11 @@ COMMIT;`);
   // 🌐 limba aplicației aleasă de om (ro, en, fr, hu; NULL = încă nealeasă: rămâne cea a dispozitivului)
   if (!coloane('users').includes('limba')) db.exec('ALTER TABLE users ADD COLUMN limba TEXT');
   if (!coloane('parents').includes('limba')) db.exec('ALTER TABLE parents ADD COLUMN limba TEXT');
+  // 📣 de unde vine contul nou (server/sursa-cont.js): codurile UTM din linkul reclamei (doar cele din adresă, fără cookie)
+  // și răspunsul la „De unde ați aflat de noi?” (opțional); le vede doar administratorul platformei, numărate
+  for (const t of ['parents', 'users']) {
+    for (const c of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'aflat_de_la', 'aflat_text']) if (!coloane(t).includes(c)) db.exec(`ALTER TABLE ${t} ADD COLUMN ${c} TEXT`);
+  }
   // ⚡ indexuri măsurate în testarea dinaintea lansării (ORT, zona G), pe o bază de 51 de școli, 12.578 de elevi și
   // 2,2 milioane de răspunsuri. Între paranteze: interogarea ajutată și timpul înainte → după.
   db.exec(`

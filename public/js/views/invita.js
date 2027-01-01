@@ -2,6 +2,7 @@
 import { api } from '../api.js';
 import { h, card, pageHead, toast, fieldEl, formValues, fmtDate } from '../ui.js';
 import { alegeScoala, configScoli } from './inscriere-scoala.js';
+import { utmSalvat } from '../de-unde.js';
 
 const STARE = { trimisa: ['⏳', 'Trimisă'], acceptata: ['✅', 'Și-a făcut cont'], expirata: ['⌛', 'Expirată'] };
 
@@ -93,7 +94,7 @@ export async function invitatiePagina(token, { gata, autPage }) {
     err.textContent = '';
     try {
       const v = { ...formValues(form), ...scoala.valoare() };
-      await api.post(`/invitatie/${encodeURIComponent(token)}`, { ...v, acord: !!form.querySelector('[name=acord]').checked });
+      await api.post(`/invitatie/${encodeURIComponent(token)}`, { ...v, acord: !!form.querySelector('[name=acord]').checked, sursa: utmSalvat() });
       toast('Bun venit! Contul și școala sunt gata. Începeți prin a adăuga clasa.');
       gata();
     } catch (ex) {
