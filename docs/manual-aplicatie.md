@@ -197,7 +197,16 @@ aplicația.”
     acordul), descărcare și ștergere (`gradinita-album`, `gradinita-album-parinte`); 📦 copiii plecați: observațiile, fișele și
     ciornele rămân până la 1 septembrie de după anul școlar următor plecării, anunțul cu 45 de zile înainte (familia pe email
     și pe linkul copilului, directorul pe email și în portal), ștergerea la cel puțin 30 de zile după anunț, arhiva .zip pentru
-    familie și pentru grădiniță (`gradinita-plecati`, `gradinita-arhiva-parinte`; și în `gradinita-copii-excel`, `gradinita-acorduri`)
+    familie și pentru grădiniță (`gradinita-plecati`, `gradinita-arhiva-parinte`; și în `gradinita-copii-excel`, `gradinita-acorduri`);
+    după v150 (nepublicat, decizia lui Flavian din 01.01.2027: „o pornește centrul”): 🔁 reînscrierile pentru anul următor, la grădinița
+    de stat și la cea privată: directorul sau secretariatul alege termenul (cel târziu 31 august), mesajul și grupele (grupa mare
+    nebifată) și apasă „📨 Trimite familiilor”; tabelul pe grupe (✅ rămân / 👋 pleacă / ⏳ fără răspuns), „✉️ Amintește celor fără
+    răspuns” (o dată pe zi), „✏️ Notează” (răspunsul spus la telefon), prelungirea și închiderea, tipar și Excel, locurile care se
+    eliberează (cu „📝 Înscrieri” la privată, SIIIR la stat), eticheta „👋 Pleacă la sfârșitul anului” la „👧 Copiii” și „🗑️ A plecat
+    din grădiniță” (nimic șters singur), ștergerea la 6 luni după termen (`gradinita-reinscrieri`); familia: cardul de pe pagina
+    copilului, „✅ Da, rămâne” / „👋 Nu, pleacă la sfârșitul anului” cu o notiță, schimbat până la termen, notificarea
+    „🔁 Reînscrierea pentru anul următor” și, la grădinița de stat, „🖨️ Cererea de reînscriere (de tipărit)”, fără CNP și adresă
+    (`gradinita-reinscriere-familie`)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138), notificările familiei (v138),
     tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138), înscrierile online și lista de așteptare (v138), 🎓 cluburile pe săptămâni (`after-school-cluburi`, v139);
@@ -215,7 +224,12 @@ aplicația.”
     (`after-school-pagina-parinte`); cererile de înscriere se șterg după 6 luni și cele deschise, plus emailurile către centru și familie
     (`after-school-inscrieri`, `after-school-inscriere-familie`);
     📷 albumul grupei, ca la grădiniță: fotografiile pe serverul nostru din UE, 365 de zile, doar cu acordul
-    pentru fotografii (`after-school-album`, `after-school-album-parinte`)
+    pentru fotografii (`after-school-album`, `after-school-album-parinte`);
+    după v150 (nepublicat, decizia lui Flavian din 01.01.2027): 🔁 reînscrierile pentru anul următor, pornite de administrator sau
+    recepție (termenul, mesajul, grupele, „📨 Trimite familiilor”), tabelul pe grupe, amintirea o dată pe zi, „✏️ Notează”, prelungirea
+    și închiderea, tipar și Excel, locurile care se eliberează cu trimitere la lista de așteptare, eticheta „👋 Pleacă la sfârșitul
+    anului” la „👧 Copiii”, ștergerea la 6 luni după termen (`after-school-reinscrieri`); familia răspunde de pe pagina copilului până la
+    termen (`after-school-reinscriere-familie`)
 
 ## Unde stau articolele (sursa unică)
 

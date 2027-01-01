@@ -121,7 +121,7 @@ test('notificările familiilor: grădinița, after-school-ul și școala', async
     r = await fa('GET', pa);
     assert.equal(r.status, 200);
     assert.deepEqual([r.body.notificari.lista, r.body.notificari.necitite, r.body.notificari.telefon], [[], 0, { disponibil: false }]);
-    assert.deepEqual(r.body.notificari.preferinte.map((t) => t.id), ['sosire', 'plecare', 'raport', 'anunt', 'cerere', 'plata'], 'la grădiniță: fără „mesaj de la învățător”');
+    assert.deepEqual(r.body.notificari.preferinte.map((t) => t.id), ['sosire', 'plecare', 'raport', 'anunt', 'cerere', 'plata', 'reinscriere'], 'la grădiniță: fără „mesaj de la învățător”');
     assert.equal((await fa('POST', `${pa}/notificari/telefon`, { abonament: { endpoint: 'https://push.ex/1234567890', keys: { p256dh: 'B'.repeat(87), auth: 'a'.repeat(22) } } })).status, 404, 'fără chei: nu se abonează');
     assert.equal((await fa('GET', '/api/gradinita/p/linkgresitlinkgresit1234/notificari')).status, 404);
 

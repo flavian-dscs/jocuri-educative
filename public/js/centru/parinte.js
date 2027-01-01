@@ -33,6 +33,14 @@ const album = (d, cod) => {
   return loc;
 };
 
+/** 🔁 Reînscrierea pentru anul școlar următor (reinscrieri.js, încărcat la nevoie): doar când centrul a pornit-o pentru grupă. */
+const reinscriere = (d, cod, app, reia) => {
+  if (!d.reinscriere) return null;
+  const loc = h('div');
+  import('./reinscrieri.js').then((m) => loc.replaceChildren(m.cardFamilie(d.reinscriere, d.copil.prenume, cod, { B, tx, app, reia }))).catch(() => {});
+  return loc;
+};
+
 export async function parinte(app, cod, trimis = null, acordOk = null) {
   let d;
   try {
@@ -49,6 +57,7 @@ export async function parinte(app, cod, trimis = null, acordOk = null) {
   const bara = h('span', {}, clopotel(h, d.notificari?.necitite || 0));
   const laSchimbare = (n) => bara.replaceChildren(clopotel(h, n));
   const deRaspuns = (d.acorduri || []).some((a) => a.stare === 'nedat' || a.stare === 'vechi'); // ✍️ sus, cât timp sunt acorduri fără răspuns
+  const reinsSus = d.reinscriere?.deschisa && !d.reinscriere.raspuns; // 🔁 sus, cât timp familia n-a răspuns
   app.replaceChildren(h('div', { class: 'g-layout g-parinte' },
     h('header', { class: 'g-bara' }, h('span', { class: 'g-logo' }, tx('🧸 '), h('b', {}, copil.gradinita)), h('span', { class: 'g-spatiu' }), h('span', { class: 'g-muted' }, copil.grupa), bara),
     h('main', { class: 'g-pagina' },
@@ -56,6 +65,7 @@ export async function parinte(app, cod, trimis = null, acordOk = null) {
       cuId('cereri', cereri(d, cod, reia, trimis)), // ✉️ sus, chiar sub titlu (Flavian, 01.01.2027): absența, învoirea, cine îl ia
       d.notificari ? notificariFamilie(h, { baza: `/api${B}/p/${encodeURIComponent(cod)}`, date: d.notificari, clasaCard: 'g-card', laSchimbare }) : null,
       deRaspuns ? acorduri(d, cod, reiaAcord, acordOk) : null,
+      reinsSus ? cuId('reinscriere', reinscriere(d, cod, app, reia)) : null,
       saptamana(d),
       echipa(d),
       expeditie(d),
@@ -68,6 +78,7 @@ export async function parinte(app, cod, trimis = null, acordOk = null) {
       cuId('plata', plata(d)),
       optionale(d),
       deRaspuns ? null : acorduri(d, cod, reiaAcord, acordOk),
+      reinsSus ? null : cuId('reinscriere', reinscriere(d, cod, app, reia)),
       meniu(d),
       acasa(d),
       aziAcasa(d),

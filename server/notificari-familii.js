@@ -3,7 +3,7 @@
 //  - pagina părinților de la grădiniță și de la after-school (/gradinita/p/<cod>, /after-school/p/<cod>): familia „c:<id copil>”;
 //  - pagina părinților de la școală (/parinte/<cod>): familia „s:<id elev>”.
 // Ce intră în listă: copilul a sosit, a plecat (cu cine), raportul zilei e gata, anunț nou, răspuns la o cerere, mesaj de la
-// învățător (școala), suma de plată a lunii și plata primită (grădinița și after-school-ul). Doar despre copilul familiei:
+// învățător (școala), suma de plată a lunii și plata primită, reînscrierea pentru anul următor (grădinița și after-school-ul). Doar despre copilul familiei:
 // anunțurile sunt ale grupei, clasei sau ale întregului centru, niciodată despre alți copii. Nimic de vânzare.
 // Pe pagină: lista cu cele necitite, „marchează citite” și ce vrea familia să primească. Pe telefon (Web Push), doar dacă
 // serverul are cheile VAPID în variabile (VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, opțional VAPID_SUBJECT); fără ele, butonul nu apare.
@@ -71,13 +71,15 @@ const TIPURI = {
   cerere: { ic: '✉️', nume: 'Răspuns la o cerere', unde: ['centru', 'scoala'], email: true },
   mesaj: { ic: '💬', nume: 'Mesaj de la învățător', unde: ['scoala'], email: true },
   plata: { ic: '💰', nume: 'Suma de plată și plata primită', unde: ['centru'], email: true },
+  // 🔁 reînscrierea pentru anul școlar următor (server/reinscrieri.js): pornirea, termenul nou, amintirea
+  reinscriere: { ic: '🔁', nume: 'Reînscrierea pentru anul următor', unde: ['centru'], email: true },
   // ☀️ tabăra și programul de vacanță (after-school): locul primit de pe lista de așteptare, programul săptămânii
   tabara: { ic: '☀️', nume: 'Tabăra și programul de vacanță', unde: ['centru'], doar: 'after_school', email: true },
   // 🔐 codul de o zi făcut pe pagina familiei ajunge și pe celelalte telefoane ale familiei, ca să-l trimită (doar after-school);
   // nu pleacă niciodată pe email (e un cod de predare a copilului)
   predare: { ic: '🔐', nume: 'Codurile de predare de o zi', unde: ['centru'], doar: 'after_school' },
 };
-const ANCORE = { sosire: 'azi', plecare: 'azi', raport: 'seara', anunt: 'anunturi', cerere: 'cereri', mesaj: 'scoala', plata: 'plata', predare: 'predare', tabara: 'tabara' };
+const ANCORE = { sosire: 'azi', plecare: 'azi', raport: 'seara', anunt: 'anunturi', cerere: 'cereri', mesaj: 'scoala', plata: 'plata', predare: 'predare', tabara: 'tabara', reinscriere: 'reinscriere' };
 
 const unde = (familie) => (String(familie).startsWith('s:') ? 'scoala' : 'centru');
 const amprenta = (s) => crypto.createHash('sha256').update(String(s || '')).digest('base64url').slice(0, 32);
