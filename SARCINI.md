@@ -14,6 +14,30 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] Decizia pentru modulul 5 (Flavian, 25.12): rămâne cum e. La evaluarea finală se raportează calificativele propuse,
   cu numărul celor neconfirmate, până confirmă învățătorul; comparația cu începutul anului vine după evaluarea inițială (3b).
 
+## 🗳️ Decizii Flavian (01.01.2027, răspunsuri la întrebările de după v149)
+1. Sunetele lupului și ale albinei din Muzeu: **da, mai tare**.
+2. Vocile textelor noi: **cum am propus** — acum doar frazele fixe ale lui Kooli (ghicitori, Cercetaș, jocurile de masă, integrame), restul (întrebări, fișe, povești 5–6 ani) după resetarea creditelor din 30.01.
+   - ✅ 01.01.2027: toate cele 332 de fraze fixe noi sunt înregistrate (vocea lui Kooli, 3 runde + 7 una câte una, ~12.200 credite; „steluța ⭐?” refăcută fără „ce număr”). Rămân ~3.900 credite până la 30.01, pentru corecturi.
+3. **Bipo este fată.** Stilul 2D al serialului rămâne de ales.
+4. Propunerile pentru portalul grădiniței: **da la toate** („✉️ Către educatoare” mai sus, grupele mică → mijlocie → mare, „N cereri noi” deschide fila Cereri, formule fără genitiv, confirmare la „Am terminat” și „✕”, comprimarea fișierelor pe server).
+   ✅ (val4a, după v149) Toate făcute; comprimarea nu mai era nevoie: Render (prin Cloudflare) trimite deja JS/CSS comprimate (verificat pe 31.12: `content-encoding: br` la `portal.js`), deci nu am pus a doua comprimare în Express. Portalul nu are încărcări de poze.
+5. Pozele grupei și albumul: **pe serverul nostru din UE**, păstrate un an.
+6. Observațiile și fișele copiilor: **se șterg doar după ce familiei (și grădiniței) li s-a spus să-și salveze arhiva** (după sfârșitul anului școlar următor plecării).
+7. Tura de preluare de la școli: de explicat din nou (întrebarea n-a fost clară).
+8. Codul centrului, 10 credite = o lună gratuită: **nu încă** (nu se confirmă acum).
+9. Cererile vechi de înscriere: **se șterg după 6 luni**.
+   ✅ (val4a, după v149) Și cele rămase deschise (nouă, contactată, pe lista de așteptare) se șterg la 6 luni de la trimitere (cele închise, ca până acum, la 6 luni de la închidere); cu o lună înainte cererea arată ziua; scris pe pagină, pe formular și în confidențialitate. Plus emailurile (centrul și familia).
+10. **Chitanța tipărită** la plăți: da.
+   ✅ (val4a, după v149) „🧾 Chitanță” lângă fiecare plată (grădinița privată și after-school): seria și numerele centrului, suma în cifre și în litere, două exemplare pe A4. De verificat de Flavian (cu un contabil): dacă centrele pot folosi chitanțe tipărite din aplicație fără casă de marcat.
+11. Trecerea de la /mici la școlari: **la 6 ani copilul trece singur**, cu tot ce are, fără să-l adauge părintele din nou.
+    ✅ Făcut (nepublicat, 01.01.2027): `server/trecere-cp.js`, `public/js/trecere-cp.mjs`, `test/trecere-cp.test.js`; manual
+    `familie-mici-clasa-pregatitoare` și `familie-de-la-mici`. Pe 15 septembrie copilul de 6 ani trece singur (la prima intrare
+    în cont), același profil; din 1 iunie, propunerea „🎒 … începe clasa pregătitoare” (trece acum / „🧸 Mai rămâne la cei mici un an”).
+    Decizii luate: fără data nașterii, anul se socotește din ziua în care copilul a ajuns la 6 ani în aplicație (până pe 15
+    septembrie: CP atunci; după: anul următor); amânarea sare un an; după trecere, cât e la CP, „↩️ Mai rămâne la cei mici”;
+    minutele pe zi trec în limita școlarului (5 → 10, minimul de acolo; o limită pusă deja rămâne); joaca liberă și povestea de
+    noapte de la cei mici nu se mută (la școlari au setările lor).
+
 ## 🏕️ Cercetaș: siguranța în natură, pe vârste (Flavian, 31.12.2026: „Hai să facem o secțiune de CERCETAȘ, cum să supraviețuiești în natură, cu sfaturi și clipuri și idei adaptate vârstei, la fel ca la ghicitori. La fel ca la desene, cu imagini sugestive.”)
 - ✅ Gata (nepublicat): `public/js/cercetas/` (nucleul `cercetas.mjs`, datele pe 8 niveluri în `date/`, piesele noi de desen `piese.mjs`, desenele `desene.mjs`, clipurile `clipuri.mjs`, Kooli `texte.mjs`, ecranele `ui.mjs`, `acasa.mjs`, `mici.mjs`, `tabla.mjs`, `parinte.mjs`), `server/cercetas.js`, `test/cercetas.test.js`. 38 de teme, 114 fișe (12–15 pe nivel: 3, 4, 5 ani, CP, I–IV), 139 de întrebări, 16 clipuri desenate (15–40 s), 8 idei „🌲 Cercetașul de weekend”.
 - ✅ Acasă (6–10 ani): la jocuri, „🏕️ Cercetaș” (nivelul clasei și cel de dinainte); la /mici, căsuța 🏕️ (încărcată doar la deschidere, cu întrebări cu desene); în zona părintelui, cardul „🏕️ Cercetașul de weekend” cu „✓ Am făcut-o”; la școală, „🏕️ Cercetaș” pe tablă (`/clasa/:id/cercetas`). Manual: `familie-cercetas`, `clasa-cercetas`.
@@ -125,8 +149,9 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] 🎒 O dată pe an, **de la 1 septembrie** (începe școala), până răspunde părintele: „A trecut … în clasa următoare?”; la
   3–6 ani „A trecut … la grupa următoare? Are acum … ani?”. „✅ Da” crește cu unu, „Nu acum” = nu mai întrebăm anul acela;
   nimic automat; doar copiii făcuți acasă. Decizie Flavian (30.12): fără varianta legată de ziua de naștere.
-- [ ] De hotărât: la 6 ani (cei mici) → clasa pregătitoare înseamnă mutarea în aplicația școlarilor; acum părintele adaugă
-  copilul din nou. O trecere „🧸 → 🎒” cu păstrarea profilului, dacă vrea Flavian.
+- [x] ✅ La 6 ani (cei mici) → clasa pregătitoare (hotărât de Flavian pe 01.01.2027: copilul trece singur): pe 15 septembrie
+  trece în aplicația școlarilor cu tot ce are (bănuți, album, „Gata pentru CP”, povești, construcții, ora de culcare, minutele);
+  propunere din 1 iunie, „trece acum” sau amânare un an; vezi deciziile de sus, punctul 11.
 
 ## 🔧 Piese de construit (Flavian, 29.12.2026: „Putem să adăugăm și lego în platformă, pe niveluri de vârstă de la grădiniță la clasa a 4-a”)
 - Decizii (întrebarea din chat): **ambele forme**, fișe pentru piese adevărate (de orice marcă) **și** atelier 3D pe ecran cu planuri pas cu pas; **în toate produsele**: grădiniță, after-school, școală la clasă, acasă (și cei mici, 3–6 ani).
@@ -257,7 +282,11 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   ținte de 44 px pe ecranele tactile; mesaje după „Salvează meniul”, „Copiază din săptămâna trecută”, salvarea grupei, „Trimite
   toate rapoartele gata” și după cererile părinților; confirmare la „🔄 Refă datele demo”; ziua României la „Arată copiilor” și
   „Jocul grupei”; numele fișierului „Pentru Excel”; erorile de rețea afișate; „🗓️ Anul grupei” încărcat la nevoie (−8 KB la pornire).
-- [ ] **De hotărât (Flavian)**, propuneri neimplementate: pe pagina părintelui, butoanele „✉️ Către educatoare” (absență,
+- [x] ✅ (val4a, după v149; Flavian 01.01.2027: „da la toate”) „✉️ Către educatoare” chiar sub titlu (și „Ce ați trimis” strâns,
+  deschis singur cât o cerere așteaptă), grupele mică → mijlocie → mare (after-school: după clasa cea mai mică din grupă), eticheta
+  „✉️ N cereri noi →” deschide fila Cereri, „Pagina copilului: Ana”, „Alergiile copilului: Ana”, „Scoateți copilul din grupă: …”,
+  notificarea „🌙 Ziua la grădiniță: Ana”, confirmarea la ✓ și ✕ din „Anul grupei”; comprimarea: Render o face deja (br/gzip).
+  Propunerile de dinainte: pe pagina părintelui, butoanele „✉️ Către educatoare” (absență,
   învoire, cine îl ia) mai sus, chiar sub titlu (acum sunt după anunțuri, la ~2 ecrane pe telefon); grupele în ordinea mică →
   mijlocie → mare (acum alfabetic: „mare” e prima); eticheta „✉️ N cereri noi” de pe prima pagină să deschidă direct fila
   Cereri; „Pagina lui Ana” / „Alergiile lui Ana” sună nefiresc la fete (ar trebui „Pagina Anei”): o formulă fără genitiv
@@ -298,8 +327,16 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   - „Scoate din listă” ascunde acordul de părinți dacă are răspunsuri (istoricul rămâne); fără răspunsuri îl șterge.
   - [ ] **De verificat cu un jurist**: textele modelelor sunt un *model propus, de verificat cu un jurist* (GDPR, regulamentul
     intern); pe ecran scrie la fel. Nu sunt formulare oficiale.
-  - [ ] **Albumul și fotografiile rămân blocate** până hotărăște Flavian unde se păstrează fișierele (server în UE, ștergerea);
-    acordul pentru fotografii se poate cere de acum.
+  - [x] ✅ **📷 Albumul grupei** (decizia 5, 01.01.2027; nepublicat): fila „📷 Albumul” la fiecare grupă, la grădiniță și la
+    after-school (`server/gradinita-album.js`, `public/js/centru/album.js`, familia: `album-familie.js`). Decizii: fișierele pe
+    discul aplicației (Render, UE), nu în baza de date, deci **nu intră în copiile zilnice**; se șterg singure după 365 de zile;
+    telefonul micșorează (1600 px) și serverul scoate din nou EXIF-ul (locul, data); cel mult 600 KB pe fotografie, 300 pe grupă,
+    200 MB pe centru (`ALBUM_MB_CENTRU`) și rămân mereu 150 MB liberi pe disc. Încarcă educatoarele grupei și directorul.
+    Fiecare copil din fotografie se bifează; cei fără „Da” la acordul „foto_grup” nu se pot bifa, iar ecranul îi numește;
+    dacă o familie își retrage acordul, fotografia se ascunde de familii (personalul o vede „ascunsă” și o șterge). Familia
+    vede albumul doar cu acordul dat, fără numele altor copii. Fără recunoașterea fețelor.
+  - [ ] **Pentru Flavian**: discul de pe Render are 1 GB (cu baza de date și copiile ei); la multe centre cu album, discul trebuie
+    mărit. Fotografiile nu au copie de siguranță (se pierd dacă se pierde discul).
 - [x] **G7 💶 Tabelul pentru stimulentul educațional și „Masă sănătoasă”** (doar grădinița de stat; meniul „💶 Stimulentul și
   „Masă sănătoasă””: directorul, secretariatul, contabilitatea). Decizii luate de mine:
   - Despre familie păstrăm doar bifa „stimulent” (și bifa „Masă sănătoasă”), puse de director; nimic despre venituri sau ancheta socială.
@@ -440,6 +477,11 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
       30 de căutări ale stării la 10 minute/IP. Totul în memorie, fără servicii din afară.
     - Rămase pentru mai târziu: email/notificare către centru la o cerere nouă și către familie la schimbarea stării (după X1);
       reînscrierea pentru anul următor; ștergerea automată a cererilor rămase pe listă foarte mult timp (de hotărât un termen).
+      ✅ (val4a, după v149) Emailurile: la o cerere nouă, către director și secretariat (doar prenumele, programul și luna);
+      către familie, dacă a scris o adresă: confirmarea cu codul, apoi la o stare nouă sau la un mesaj nou (notițele, nu). Nu pleacă
+      de la centrele demo. Ștergerea: 6 luni și pentru cele deschise (decizia lui Flavian, 01.01.2027).
+      [ ] Reînscrierea pentru anul următor rămâne de făcut (e un flux nou: familiile copiilor de acum confirmă locul pentru
+      septembrie, cu termen, apoi locurile rămase intră la înscrieri; are nevoie de o hotărâre: cine o pornește și până când).
 - [x] **🎪 Joacă la Acasă 3–6 ani** (din analiza pieței, propunerile #4–#9, v138): 7 jocuri originale fără voce nouă: puzzle
   (și din pictura copilului), umbre, perechi cu sunet, orchestra cu „ecoul”, Mișcă-te ca…, Statuile (🖥️ pe proiector), Misiuni
   prin casă (timpul de căutat nu intră în minute). Hotărâri mele, de confirmat: o singură căsuță nouă (🎪) în loc de 7 pe ecranul
@@ -525,7 +567,14 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   - Nimic nu se bifează automat: nici domeniile observației (la o activitate arătăm doar ce domenii susține), nici nivelurile.
   - Golurile sunt despre caiet, nu despre copil: fără ordonare după număr, fără „sub media grupei”.
   - Fișa se ține pe an școlar (septembrie–august); observațiile intră lângă indicatori din anul școlar curent.
-- [ ] **Păstrarea datelor (de hotărât)**: acum observațiile, fișele și ciornele rămân cât copilul e în grădiniță și se șterg
+- [x] ✅ **Păstrarea datelor** (decizia 6, 01.01.2027; nepublicat; `server/gradinita-pastrare.js`, „📦 Copiii plecați” la
+  director). La „A plecat”, un copil cu observații, fișe sau ciorne rămâne doar cu acestea (restul se șterge pe loc, ca înainte);
+  se păstrează până la 1 septembrie de după anul școlar următor plecării. Cu 45 de zile înainte pleacă anunțul (pe email la familie,
+  dacă a lăsat adresa, și la director); ștergerea vine abia la cel puțin 30 de zile după anunț. Familia își descarcă arhiva (.zip:
+  pagină HTML + JSON + fotografiile ei) de pe linkul copilului, doar cu observațiile scrise numai despre copilul ei; directorul
+  are arhiva întreagă și „🗑️ Șterge acum”. La after-school copilul plecat se șterge pe loc (nu are observații). Trecut în
+  politica de confidențialitate. Rămas: un copil plecat care revine se adaugă din nou (fără „↩︎ revenit”).
+- Textul vechi, pentru context: acum observațiile, fișele și ciornele rămân cât copilul e în grădiniță și se șterg
   când copilul e scos (ștergerea copilului le ia cu ea). Propunere: ștergere automată după sfârșitul anului școlar următor celui
   în care copilul a plecat la școală (raportul oficial se arhivează de grădiniță 2 ani, OME 6.584/2024 art. 6, dar acela e pe
   hârtie/CNPEE, nu la noi); de trecut și în politica de confidențialitate (date despre dezvoltarea copilului, acces restrâns).
@@ -752,6 +801,13 @@ de acasă). Sinteza: `docs/privat/analiza.md`, cu documentele E (private), F (af
   - [ ] Rămân pentru mai târziu: opționalele și programul și în fișa copilului din grupă (acum sunt în tabelul lunii și în
     „👥 Copiii înscriși”); chitanța tipărită din aplicație (ar fi un document oficial: nu o facem fără hotărârea lui Flavian);
     remindere pentru restanțe (notificările nu sunt gata).
+    ✅ (val4a, după v149) Programul și opționalele (doar numele) sub fiecare copil, în fila „👧 Copiii” a grupei; le vede și
+    educatoarea / animatorul (fără prețuri). ✅ Chitanța tipărită (decizia lui Flavian, 01.01.2027): „🧾 Chitanță” lângă plată, la
+    grădinița privată și la after-school (nu la grădinița de stat). Decizii luate de mine: seria implicită = inițialele centrului,
+    numerele la rând pe serie (primul număr se poate alege), datele centrului (denumirea, CUI, sediul) la „🧾 Chitanțele”;
+    chitanța păstrează datele de la emitere; o plată ștearsă își anulează chitanța și numărul nu se refolosește; dacă plata nu avea
+    nr. de document, primește „SERIE NR” (îl vede familia). Emit directorul/administratorul și contabilitatea; secretariatul /
+    recepția doar retipărește. Rămân: remindere pentru restanțe.
 - [x] D. Jocul „după teme” pe grupe amestecate (fila „🎲 După teme” la after-school; codurile de la centru sunt gata în AS5).
   Decizii luate de mine: steluțele sunt ale echipei și nu se salvează (fără clasamente, fără date noi despre copii); 15 minute
   pe tabletă, apoi un joc fără ecran; întrebările doar din lecțiile De bază, fără cele cu sunet; fără vocea dispozitivului
@@ -1141,6 +1197,8 @@ Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.
   Ce rămâne: urechea unui om (o dată, ~2 minute) pentru că analiza arată forma sunetului, nu „ce animal” e; și o hotărâre
   pentru Flavian: lupul și albina sunt mult mai încete decât celelalte la „🔊 Al cui e sunetul?” pe videoproiector (se pot
   ridica la −3 dB cu ffmpeg `loudnorm`/`volume`, fără sunet nou; nu am schimbat fișierele).
+  ✅ Flavian (01.01.2027): „Da”. Ridicate la ~−20 LUFS, ca balena și pinguinul (lupul +7,9 dB, albina +16 dB cu limitator la −1,5 dB);
+  originalele păstrate deoparte. De știut: barza (−38 LUFS) și zimbrul (−38 LUFS) sunt la fel de încete; neschimbate, de întrebat Flavian.
 - [x] **Hotărât de Flavian (29.12.2026)**: butoanele de mișcare și fără programul pe an: **„Da”**. Făcut: pe pagina grupei,
   banda **🤸 Pauză de mișcare** (🐸 Mișcă-te ca…, 🗿 Statuile) apare imediat, la orice grupă, și e înlocuită de „Azi la grupă”
   când se încarcă programul (care are aceleași butoane); dacă programul nu se încarcă, banda rămâne. La after-school, aceleași două

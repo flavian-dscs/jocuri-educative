@@ -31,7 +31,7 @@ export function parinti(app, AS) {
       sec('🔒 Datele copilului', lista(
         'Nu păstrăm CNP-ul, data nașterii sau adresa copilului.',
         'Linkul este doar al familiei dumneavoastră: vă rugăm să nu îl dați mai departe.',
-        `L-ați pierdut sau a ajuns la altcineva? Cereți-i lui ${cine === 'animatorul' ? 'animatorului' : 'educatoarei'} un link nou; cel vechi nu mai funcționează.`,
+        `L-ați pierdut sau a ajuns la altcineva? Cereți-i ${cine === 'animatorul' ? 'animatorului' : 'educatoarei'} un link nou; cel vechi nu mai funcționează.`,
         'Pagina nu are reclame și nu vă costă nimic.'),
         h('p', { class: 'g-mic' }, h('a', { href: '/confidentialitate' }, 'Politica de confidențialitate'))),
       sec('❓ Nu aveți încă biletul?', h('p', {}, `Cereți-l ${cine === 'animatorul' ? 'animatorului' : 'educatoarei grupei'}. Fiecare copil are linkul lui.`)))));

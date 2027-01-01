@@ -85,7 +85,10 @@ test('plata cu ora: ore, trimitere, aprobare, blocare, stat', async () => {
     assert.match(csv.body, /Ana Popa/, 'colegul suplinit apare în detaliu');
     assert.doesNotMatch(csv.body, /Victor Neagu/, 'luna lui nu e aprobată');
     csv = await cont('GET', `/orgs/${org}/pco.csv?luna=${luna}&toate=1`);
-    assert.match(csv.body, /Victor Neagu/);
+    // demo-ul trece orele lui Victor doar în zilele lucrătoare de până azi: în primele zile ale lunii (1 ianuarie) poate să nu aibă încă
+    const areVictor = one("SELECT COUNT(*) AS n FROM pco_ore o JOIN pco_externi e ON o.persoana = 'e:' || e.id WHERE e.nume = 'Victor Neagu' AND o.org_id = ? AND substr(o.zi, 1, 7) = ?", org, luna)?.n > 0;
+    if (areVictor) assert.match(csv.body, /Victor Neagu/);
+    else assert.match(csv.body, /Laura Ene/);
     assert.equal((await prof('GET', `/orgs/${org}/pco.csv?luna=${luna}`)).status, 403);
 
     // statul se descarcă prin fetch (descarca.js): antetul dă tipul, numele (cu „-toate”) și BOM-ul pentru Excel

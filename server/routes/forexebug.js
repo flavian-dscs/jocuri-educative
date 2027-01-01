@@ -107,6 +107,8 @@ function cereContabil(req, orgId) {
   if (!eContabil(req.user, orgId)) throw new HttpError(403, 'Raportările le trece contabilitatea.');
 }
 const azi = () => iso(new Date());
+// anul deschis implicit: în ianuarie se închide anul trecut (raportările pe decembrie și cele anuale au termenul acum)
+const anDeLucru = (d = new Date()) => (d.getMonth() === 0 ? d.getFullYear() - 1 : d.getFullYear());
 const zileIntre = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
 
 function calendar(orgId, an) {
@@ -148,7 +150,7 @@ function reconciliere(orgId, an) {
 router.get('/orgs/:orgId/forexebug', (req, res) => {
   const orgId = Number(req.params.orgId);
   cereAcces(req, orgId);
-  const an = Number(req.query.an) || new Date().getFullYear();
+  const an = Number(req.query.an) || anDeLucru();
   const { forms, termene } = calendar(orgId, an);
   const rec = reconciliere(orgId, an);
   res.json({
@@ -271,7 +273,7 @@ router.put('/orgs/:orgId/forexebug/executie', (req, res) => {
 router.get('/orgs/:orgId/forexebug-csv', (req, res) => {
   const orgId = Number(req.params.orgId);
   cereAcces(req, orgId);
-  const an = Number(req.query.an) || new Date().getFullYear();
+  const an = Number(req.query.an) || anDeLucru();
   const { termene } = calendar(orgId, an);
   const { csv } = require('../csv');
   const SIT = { intarziat: 'Întârziat', curand: 'Termen apropiat', urmeaza: 'Urmează', viitor: 'Mai târziu', ...STARI };
@@ -288,4 +290,4 @@ router.get('/orgs/:orgId/forexebug-csv', (req, res) => {
   ]));
 });
 
-module.exports = { router, termen, perioade, OBISNUITE, pasteOrtodox, sarbatori };
+module.exports = { router, termen, perioade, anDeLucru, OBISNUITE, pasteOrtodox, sarbatori };

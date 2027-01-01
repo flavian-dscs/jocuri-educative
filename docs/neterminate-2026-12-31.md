@@ -80,7 +80,7 @@ Creditele de voce: s-au folosit ~5.979.600 din 6.000.945, deci rămân ~21.000, 
 - **🎪 Joacă și drumul zilei.** Numele dinozaurilor nu au voce. Planșele din Atelier nu sunt în puzzle. Traseele trebuie confirmate. Așteaptă: credite și Flavian. (r. 1022–1025)
 - **Poveștile pentru 5 și 6 ani.** Acum sunt povești doar pentru 3 și 4 ani. Așteaptă: nimic. (r. 147) ✅ Gata în v149.
 - **„Gata pentru clasa pregătitoare”.** Nu e făcut (propunerea 11). Așteaptă: nimic. (r. 148) ✅ Gata în v149.
-- **Trecerea de la /mici la școlari.** La 6 ani părintele trebuie să adauge copilul din nou. Așteaptă: decizia lui Flavian. (r. 103)
+- ✅ **Trecerea de la /mici la școlari.** Făcută (nepublicat, 01.01.2027): la 6 ani copilul trece singur pe 15 septembrie, cu tot ce are (`server/trecere-cp.js`). (r. 103)
 
 ## 6. Jocuri și conținut (pentru mai multe produse)
 - **🏝️ Ținutul Meșterilor, etapa 2.** Lipsesc compresia pe server, vocile, insula a doua, vizitele la prieteni, Orașul și Lumea Cuburilor pe motorul nou, Laboratorul, apoi Căsuțele din Poieniță. Așteaptă: decizii de la Flavian și credite. (r. 493)

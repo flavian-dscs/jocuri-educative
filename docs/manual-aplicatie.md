@@ -155,6 +155,13 @@ aplicația.”
      🌼 Poienița lui Kooli și 📒 Albumul (`familie-mici-poienita`, v138), 🧲 Fișa de frigider (`familie-mici-frigider`, v138)
    - 📖 Poveștile de 5 și 6 ani în 📚 Împreună (36 + 36, câte una pe săptămână, mai lungi, cu „🧩 Problema de rezolvat” și „🤔 Ce ai fi făcut tu?”; în `familie-mici-impreuna`)
    - 🎒 Gata pentru clasa pregătitoare (5–6 ani): 8 săptămâni × 5 activități scurte, fișele de trasat, lista „Ce știe deja” (🌱 / 🌳, doar părintele) și abțibildurile copilului din 🎒 (`familie-mici-gata-cp`)
+   - 🎒 La 6 ani, de la cei mici la clasa pregătitoare (Flavian, 01.01.2027: „la 6 ani copilul trece singur, cu tot ce are”):
+     propunerea din 1 iunie în zona părintelui, în ⚙️ Setări la cei mici și pe ✏️ Modifică; trecerea singură pe 15 septembrie
+     (la prima intrare în cont); „🎒 Începe acum clasa pregătitoare”; amânarea „🧸 Mai rămâne la cei mici un an” / „Anulați amânarea”;
+     același profil, cu bănuții, albumul, „Gata pentru CP”, poveștile, construcțiile, ora de culcare și minutele pe zi (`familie-mici-clasa-pregatitoare`);
+     după trecere: vestea 30 de zile, „🧸 De la cei mici” (ce a adus), fila „🌼 De la cei mici” din „📒 Albumul meu”, „↩️ Mai rămâne la cei mici”
+     cât e la CP (`familie-de-la-mici`). Server: `server/trecere-cp.js`, `POST /api/familie/copii/:id/clasa-pregatitoare`,
+     `GET /api/familie/copii/:id/de-la-mici`; ecranele: `public/js/trecere-cp.mjs` (încărcat doar la nevoie). Test: `test/trecere-cp.test.js`.
    - Unde e ajutorul: **📘 Ajutor** în zona părintelui, **📘 Cum încep?** pe ecranul de intrare
    - 🧱 Atelierul de construit al copilului de 3–6 ani: liber, „Fă ca mine”, construcțiile păstrate (`familie-mici-atelier`, v138);
      🧊 Construiesc în 3D (piese mari desenate, fără text) și 🐾 „Cine locuiește aici?”: animalul din 📒 Album se mută în casa construită (după v148)
@@ -178,7 +185,19 @@ aplicația.”
     ziua exactă din program pentru „Azi la grădiniță” (`gradinita-anul-grupei`, `gradinita-pagina-parinte`); 🖨️ harta anului tipărită pe A3, pe lat, pentru peretele grupei (`gradinita-harta-anului`);
     poveștile grupei mari (5–6 ani: una de 5 ani și una de 6 ani pe săptămână, luni și marți în Jocul grupei; în `gradinita-saptamani` și `gradinita-jocul-grupei`);
     ✉️ notificările familiei și pe email, cu rezumatul zilei seara (`gradinita-notificari-parinte`); ⏰ ora obișnuită de sosire
-    și „Nu a ajuns încă”, doar pentru personal (`gradinita-sosire-plecare`)
+    și „Nu a ajuns încă”, doar pentru personal (`gradinita-sosire-plecare`);
+    după v149 (nepublicat, deciziile lui Flavian din 01.01.2027): 🧾 chitanța tipărită a unei plăți, la grădinița privată (seria și numerele
+    centrului, suma în litere, două exemplare pe A4; `gradinita-chitanta`, `gradinita-plati`); programul și opționalele în fila „👧 Copiii”
+    (`gradinita-optionale`); grupele în ordinea mică → mijlocie → mare (`gradinita-incep`); „✉️ N cereri noi →” deschide fila Cereri
+    (`gradinita-cereri`); confirmarea la ✓ și ✕ din „🗓️ Anul grupei” (`gradinita-anul-grupei`); „✉️ Către educatoare” sus pe pagina
+    părinților și „Ce ați trimis” strâns (`gradinita-pagina-parinte`); cererile de înscriere se șterg după 6 luni și cele deschise, cu ziua
+    arătată cu o lună înainte, plus emailurile către grădiniță și familie (`gradinita-inscrieri`, `gradinita-inscriere-familie`);
+    📷 albumul grupei, cu fotografiile pe serverul nostru din UE, păstrate 365 de zile, doar cu acordul
+    „Fotografii în albumul grupei” (copiii fără acord nu pot fi bifați; fotografia se ascunde singură dacă o familie își retrage
+    acordul), descărcare și ștergere (`gradinita-album`, `gradinita-album-parinte`); 📦 copiii plecați: observațiile, fișele și
+    ciornele rămân până la 1 septembrie de după anul școlar următor plecării, anunțul cu 45 de zile înainte (familia pe email
+    și pe linkul copilului, directorul pe email și în portal), ștergerea la cel puțin 30 de zile după anunț, arhiva .zip pentru
+    familie și pentru grădiniță (`gradinita-plecati`, `gradinita-arhiva-parinte`; și în `gradinita-copii-excel`, `gradinita-acorduri`)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138), notificările familiei (v138),
     tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138), înscrierile online și lista de așteptare (v138), 🎓 cluburile pe săptămâni (`after-school-cluburi`, v139);
@@ -189,7 +208,14 @@ aplicația.”
     după v148 (nepublicat): ✉️ notificările familiei și pe email, cu rezumatul zilei seara (`after-school-notificari-parinte`); ⏰ ora obișnuită de sosire
     și „Nu a ajuns încă”, doar pentru personal (`after-school-sosire-plecare`); ☀️ tabăra și programul de vacanță: săptămânile cu tema, locurile și prețul,
     activitățile din „💡 Idei după teme”, lista de așteptare, prețul în situația lunară, prezența, programul de tipărit și înscrierea de pe pagina familiei
-    (`after-school-tabara`, `after-school-tabara-parinte`)
+    (`after-school-tabara`, `after-school-tabara-parinte`);
+    după v149 (nepublicat, deciziile lui Flavian din 01.01.2027): 🧾 chitanța tipărită a unei plăți (`after-school-chitanta`, `after-school-plati`);
+    programul și opționalele în fila „👧 Copiii” (`after-school-copii`, `after-school-optionale`); grupele în ordinea claselor (`after-school-incep`);
+    „✉️ N cereri noi →” deschide fila Cereri (`after-school-anunturi-cereri`); „✉️ Către animator” sus pe pagina părinților
+    (`after-school-pagina-parinte`); cererile de înscriere se șterg după 6 luni și cele deschise, plus emailurile către centru și familie
+    (`after-school-inscrieri`, `after-school-inscriere-familie`);
+    📷 albumul grupei, ca la grădiniță: fotografiile pe serverul nostru din UE, 365 de zile, doar cu acordul
+    pentru fotografii (`after-school-album`, `after-school-album-parinte`)
 
 ## Unde stau articolele (sursa unică)
 
@@ -297,6 +323,22 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
      „🏠 Aplicația pentru acasă”.
 
 ## Ce e nou
+
+### v150 (publicată pe 01.01.2027): chitanța, albumul grupei, arhiva copiilor plecați, trecerea la CP, vocea lui Kooli
+
+- 🧾 **Chitanța tipărită** (grădinița privată, after-school): lângă fiecare plată, cu seria și numerele centrului, suma în litere,
+  două exemplare pe A4; numărul unei plăți șterse nu se refolosește; setările în „🧾 Chitanțele”.
+- 📷 **Albumul grupei** (grădiniță, after-school): fotografiile pe serverul nostru din UE, micșorate și fără EXIF, 365 de zile; se bifează
+  copiii din poză, doar cei cu acordul „Fotografii în albumul grupei”; familiile cu acord le văd și le descarcă, fără numele altor copii.
+- 📦 **Copiii plecați** (grădiniță): observațiile, fișele și ciornele rămân până la 1 septembrie de după anul școlar următor; anunțul cu
+  45 de zile înainte (familie și director), ștergerea la cel puțin 30 de zile după anunț; arhiva .zip pentru familie și pentru director.
+- 🗑️ **Înscrierile**: cererile se șterg după 6 luni, și cele deschise; emailuri la cerere nouă (centrului) și la fiecare stare (familiei).
+  Portalul: „Către educatoare/animator” sus, grupele în ordine, „N cereri noi →” deschide Cereri, confirmări în „Anul grupei”,
+  programul și opționalele în fila „Copiii”, formulări fără genitiv („Pagina copilului: Ana”).
+- 🎒 **Trecerea de la cei mici la clasa pregătitoare** (acasă): propunerea din 1 iunie, trecerea singură pe 15 septembrie, cu tot ce are
+  copilul; amânarea cu un an; „🧸 De la cei mici” și întoarcerea cât e la CP.
+- 🔊 **Vocea lui Kooli**: 332 de fraze noi (ghicitori, Cercetaș, jocurile de masă, integrame); lupul și albina din Muzeu mai tare.
+- 📅 **Forexebug**: în ianuarie se deschide pe anul trecut.
 
 ### v149 (publicată pe 01.01.2027): 7 jocuri noi, Ghicitori, Cercetaș, Citesc cu voce tare, maghiara, emailuri, tabăra
 
@@ -1670,6 +1712,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   de pe sărbătorile legale pe următoarea zi lucrătoare. Pentru fiecare perioadă: depus / validat / respins (cu numărul și motivul); alerte pentru întârzieri și
   termenele din următoarele 5 zile. Reconcilierea: plățile din ALOP pe lună, sursă și articol, lângă sumele
   raportate, cu diferențele în roșu. Articole noi: `birou-forexebug-calendar`, `birou-forexebug-reconciliere`.
+  În ianuarie pagina se deschide pe anul trecut (termenele pe decembrie și cele anuale); din februarie, pe anul în curs (v150).
 - **💶 Salarii (EduSAL)**: variabilele lunii pe persoane (concediu de odihnă, medical, fără plată, absențe, modificări de
   spor și de încadrare; orele PCO aprobate apar singure). Luna: în lucru → trimisă contabilității → preluată în EduSAL
   (blocată; se poate redeschide). Statul primit din EduSAL se lipește ca tabel (Nume; Brut; Net; Ore PCO; Zile CO;

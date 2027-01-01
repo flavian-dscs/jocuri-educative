@@ -329,6 +329,7 @@ export default [
       'Termenul e ziua aleasă din luna de după perioadă. Dacă pică într-o zi nelucrătoare (weekend sau sărbătoare legală), aplicația îl mută pe următoarea zi lucrătoare.',
       'Lista obișnuită e marcată **„de verificat”**: denumirile și termenele se confirmă cu contabilul. Când corectați un formular cu „✏️”, marcajul dispare.',
       'Lunile trecute deja validate se ascund din calendar; le vedeți cu butonul „Tot anul” de sub tabel.',
+      'În ianuarie pagina se deschide pe anul trecut: atunci au termen raportările pe decembrie și cele anuale. Din februarie se deschide pe anul în curs. Cu săgețile **‹ ›** de lângă „Anul …” treceți oricând la alt an.',
       'Platforma nu întocmește și nu depune raportările: ele se fac tot în Forexebug. Aici țineți doar evidența.',
       'Stările le trece contabilitatea. Directorul și secretariatul văd calendarul.',
     ],

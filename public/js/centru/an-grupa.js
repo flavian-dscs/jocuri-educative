@@ -49,11 +49,16 @@ export async function filaAn(loc, g, _d, r = null, u = null) {
             h('option', { value: '' }, '+ Puneți o temă…'), ...libere.map((x) => h('option', { value: x.id }, `${x.emoji} ${x.titlu}`))) : null),
       poate && w ? h('span', { class: 'g-an-butoane' },
         btn(s.facut ? '↺' : '✓', async () => {
+          // ✓ se vede la părinți și mută grupa la săptămâna următoare: întâi o întrebare (Flavian, 01.01.2027)
+          if (!s.facut && !confirm(`Bifați „${w.titlu}” (săptămâna ${s.slot}) ca terminată? Părinții grupei văd asta pe pagina lor, iar grupa trece la săptămâna următoare.`)) return;
           try { await filaAn(loc, g, _d, await api.post(`${B}/${stare.org.id}/grupe/${g.id}/plan/${s.slot}/facut`, { facut: !s.facut })); }
           catch (e) { mesaj(mLoc, e.message, false); }
         }, s.facut ? 'alb mic' : 'mic'),
         btn('↑', () => muta(i, i - 1), 'alb mic'), btn('↓', () => muta(i, i + 1), 'alb mic'),
-        btn('✕', () => { const o = ordine(); o[i] = null; salveaza(o); }, 'alb mic')) : null);
+        btn('✕', () => {
+          if (!confirm(`Scoateți tema „${w.titlu}” de la săptămâna ${s.slot}? Săptămâna rămâne liberă; tema o puneți la loc oricând din „+ Puneți o temă…”.`)) return;
+          const o = ordine(); o[i] = null; salveaza(o);
+        }, 'alb mic')) : null);
     for (const b of el.querySelectorAll('.g-an-butoane button')) {
       const t0 = b.textContent;
       if ((t0 === '↑' && i === 0) || (t0 === '↓' && i === r.sloturi.length - 1)) b.disabled = true; // prima nu urcă, ultima nu coboară

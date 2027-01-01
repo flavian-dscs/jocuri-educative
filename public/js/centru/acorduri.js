@@ -76,7 +76,7 @@ export async function acorduriPagina(u, dupa = null) {
     scoase.length ? card(null, h('details', {}, h('summary', {}, `Scoase din listă (${scoase.length})`),
       h('ul', { class: 'g-lista' }, ...scoase.map((a) => h('li', { class: 'g-rand' }, h('span', {}, a.titlu), h('span', { class: 'g-spatiu' }),
         poate ? btn('↩︎ Pune înapoi în listă', () => fa(() => api.put(`${B}/${stare.org.id}/acorduri/${a.id}`, { activ: true }), '✓ Acordul apare din nou la părinți.'), 'alb mic') : null))))) : null,
-    nota(t('Fotografiile și albumul grupei nu sunt încă în aplicație: acordul pentru fotografii se cere de acum, ca să fie gata.')),
+    nota(t('📷 Albumul grupei (fila „📷 Albumul” a fiecărei grupe) se folosește doar cu acordul „Fotografii în albumul grupei”: copiii fără „Da” nu pot fi bifați în fotografii, iar familiile lor nu văd albumul.')),
   );
 }
 

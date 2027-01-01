@@ -319,11 +319,11 @@ function completeazaOpmeDemo() {
 
 /** Forexebug: lista obișnuită de formulare, depunerile anului (una respinsă, una întârziată) și reconcilierea. */
 function forexebugPentru(c) {
-  const { perioade, OBISNUITE } = require('./routes/forexebug');
+  const { perioade, OBISNUITE, anDeLucru } = require('./routes/forexebug');
   if (one('SELECT 1 AS x FROM fx_formulare WHERE org_id = ?', c.org)) return;
   const { org, cont, t } = c;
   if (!cont) return;
-  const an = new Date().getFullYear();
+  const an = anDeLucru(); // în ianuarie: anul trecut, ca în pagina Forexebug
   const azi = new Date().toISOString().slice(0, 10);
   tx(() => {
     for (const [cod, denumire, periodicitate, zi] of OBISNUITE) run('INSERT INTO fx_formulare (org_id, cod, denumire, periodicitate, zi_termen, de_verificat) VALUES (?, ?, ?, ?, ?, 1)', org, cod, denumire, periodicitate, zi);

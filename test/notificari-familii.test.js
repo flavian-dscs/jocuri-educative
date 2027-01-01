@@ -173,7 +173,7 @@ test('notificările familiilor: grădinița, after-school-ul și școala', async
     r = await ed('PUT', `${B}/grupe/${gid}/seara/copii/${ana.id}`, { text: 'Ana a construit un turn din cuburi.', trimite: true });
     assert.equal(r.status, 200);
     la = (await fa('GET', `${pa}/notificari`)).body.notificari;
-    assert.ok(la.lista.some((n) => n.tip === 'raport' && n.titlu === '🌙 Ziua lui Ana la grădiniță' && n.ancora === 'seara'));
+    assert.ok(la.lista.some((n) => n.tip === 'raport' && n.titlu === '🌙 Ziua la grădiniță: Ana' && n.ancora === 'seara'));
     assert.ok(!JSON.stringify((await fb('GET', `${pb}/notificari`)).body).includes('turn din cuburi'), 'raportul Anei nu ajunge la altă familie');
 
     // 💰 luna închisă: suma de plată; plata primită

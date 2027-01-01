@@ -7,6 +7,7 @@ import { api } from './api.js';
 
 let stare, B, app, t, LUNI, data, lei, numeLuna, lunaPlus, pagina, card, nota, eroare, btn, link, dialog, mesaj;
 let deAratat = null; // mesajul de după o salvare, arătat pe pagina reîncărcată
+let chit = null; // 🧾 setările chitanțelor (doar grădinița privată și after-school; null la grădinița de stat)
 
 // ---------------------------------------------------------------- 💰 hrana pe lună (contribuția părinților)
 export async function hranaPagina(luna, u) {
@@ -14,6 +15,7 @@ export async function hranaPagina(luna, u) {
   luna = luna || stare.info.zi.slice(0, 7);
   const r = await api.get(`${B}/${stare.org.id}/hrana/luna/${luna}`);
   const poate = r.poate_modifica;
+  chit = r.chitante || null;
   const s = r.setari;
   const loc = h('div');
   const reincarca = () => hranaPagina(luna);
@@ -152,7 +154,7 @@ const totalPlati = (t1) => h('p', {}, h('b', {}, `${t1.copii} copii · de încas
 function platiDialog(x, luna, poate) {
   const err = h('div');
   const sterge = async (p, buton) => {
-    if (!confirm(`Ștergeți plata de ${lei(p.suma)} din ${dataRo(p.zi)}? Ștergerea rămâne în jurnalul de activitate.`)) return;
+    if (!confirm(`Ștergeți plata de ${lei(p.suma)} din ${dataRo(p.zi)}? Ștergerea rămâne în jurnalul de activitate.${p.chitanta ? ` Chitanța ${p.chitanta.serie} nr. ${p.chitanta.nr} se anulează (numărul ei nu se mai folosește).` : ''}`)) return;
     buton.disabled = true;
     try { await api.del(`${B}/${stare.org.id}/hrana/plati/${p.id}`); dl.close(); deAratat = '✓ Plata e ștearsă.'; await hranaPagina(luna); } catch (ex) { err.replaceChildren(eroare(ex.message)); buton.disabled = false; }
   };
@@ -161,6 +163,7 @@ function platiDialog(x, luna, poate) {
       h('span', {}, h('b', {}, lei(p.suma)), ` · ${dataRo(p.zi)} · ${p.metoda_text}${p.document ? ` · nr. ${p.document}` : ''}`,
         p.nota || p.de ? h('div', { class: 'g-mic' }, [p.nota, p.de ? `trecută de ${p.de}` : ''].filter(Boolean).join(' · ')) : null),
       h('span', { class: 'g-spatiu' }),
+      chit && (p.chitanta || poate) ? h('button', { class: 'g-btn alb mic g-nowrap', type: 'button', onclick: (e) => chitanta(p, x, luna, e.currentTarget, err, dl) }, p.chitanta ? `🧾 ${p.chitanta.serie} ${p.chitanta.nr}` : '🧾 Chitanță') : null,
       poate ? h('button', { class: 'g-btn alb mic', type: 'button', 'aria-label': `Șterge plata de ${lei(p.suma)} din ${dataRo(p.zi)}`, onclick: (e) => sterge(p, e.currentTarget) }, '🗑️') : null)))
     : h('p', { class: 'g-muted' }, 'Nicio plată trecută încă.');
   const f = poate ? h('form', { class: 'g-form' },
@@ -185,7 +188,58 @@ function platiDialog(x, luna, poate) {
         await hranaPagina(luna);
       } catch (ex) { err.replaceChildren(eroare(ex.message)); }
     }) : null,
-    h('p', { class: 'g-mic' }, 'Evidența plăților e doar pentru dumneavoastră și pentru familie (o vede pe pagina ei). Nu este chitanță: chitanța sau factura o emiteți cum o emiteți și acum.'));
+    h('p', { class: 'g-mic' }, chit
+      ? 'Evidența plăților e pentru dumneavoastră și pentru familie (o vede pe pagina ei). Pentru o chitanță pe hârtie, apăsați „🧾 Chitanță” lângă plată: primește seria și numărul următor, se tipărește în două exemplare și o semnați. Factura o emiteți ca până acum.'
+      : 'Evidența plăților e doar pentru dumneavoastră și pentru familie (o vede pe pagina ei). Nu este chitanță: chitanța sau factura o emiteți cum o emiteți și acum.'));
+}
+
+// ---------------------------------------------------------------- 🧾 chitanța tipărită (grădinița privată și after-school)
+// Serverul dă seria și numărul (o singură dată pe plată), suma în litere și datele centrului; aici doar o arătăm de tipărit:
+// două exemplare pe o foaie A4 (pentru familie și pentru centru), cu locul pentru semnătură și ștampilă.
+async function chitanta(p, x, luna, buton, err, dl) {
+  if (!p.chitanta && !confirm(`Emiteți chitanța pentru plata de ${lei(p.suma)} din ${dataRo(p.zi)}? Primește seria ${chit.serie} și numărul ${chit.urmator}; numărul nu se mai poate refolosi.`)) return;
+  buton.disabled = true;
+  try {
+    const c = p.chitanta ? await api.get(`${B}/${stare.org.id}/hrana/plati/${p.id}/chitanta`) : await api.post(`${B}/${stare.org.id}/hrana/plati/${p.id}/chitanta`);
+    dl.close();
+    chitantaTipar(c, luna);
+  } catch (ex) { err.replaceChildren(eroare(ex.message)); buton.disabled = false; }
+}
+function chitantaTipar(c, luna) {
+  const exemplar = (pentru) => h('section', { class: 'g-chitanta' },
+    h('div', { class: 'g-chitanta-cap' },
+      h('div', {}, h('b', {}, c.centru), c.cui ? h('div', {}, `CUI: ${c.cui}`) : null, c.sediu ? h('div', {}, `Sediul: ${c.sediu}`) : null),
+      h('div', { class: 'g-chitanta-nr' }, h('b', {}, 'CHITANȚĂ'), h('div', {}, `Seria ${c.serie} nr. ${c.nr}`), h('div', {}, `Data: ${dataRo(c.zi)}`))),
+    h('p', {}, 'Am primit de la ', h('b', {}, c.de_la)),
+    h('p', {}, 'suma de ', h('b', {}, lei(c.suma)), ', adică ', h('b', {}, c.suma_litere), '.'),
+    h('p', {}, `Reprezentând: ${c.reprezentand}.`),
+    h('p', {}, `Modul de plată: ${c.metoda_text.toLowerCase()}.`),
+    h('div', { class: 'g-chitanta-semn' }, h('span', {}, `Am primit, ${c.primit_de || '…………………………'}`), h('span', {}, 'Semnătura și ștampila ……………………')),
+    h('p', { class: 'g-mic g-chitanta-ex' }, pentru));
+  window.scrollTo(0, 0); // vederea de tipărit pornește de sus (← Înapoi și 🖨️ Tipărește)
+  app.replaceChildren(h('div', { class: 'g-tipar' },
+    h('div', { class: 'g-rand nu-tipari' }, btn('← Înapoi', () => hranaPagina(luna), 'alb'), btn('🖨️ Tipărește', () => print())),
+    c.anulata ? h('p', { class: 'g-alerta' }, 'Chitanța aceasta e anulată (plata a fost ștearsă).') : null,
+    h('p', { class: 'g-mic nu-tipari' }, t('Se tipărește pe o foaie A4, în două exemplare: unul pentru familie, unul rămâne la grădiniță. Semnați și ștampilați amândouă. Datele grădiniței (denumirea, CUI-ul, sediul) și seria le schimbați la „🧾 Chitanțele”.')),
+    h('div', { class: 'g-chitante' }, exemplar('Exemplarul pentru familie'), h('div', { class: 'g-chitanta-taie', 'aria-hidden': 'true' }, '✂'), exemplar(t('Exemplarul grădiniței')))));
+}
+
+/** 🧾 Setările chitanțelor: seria, datele centrului de pe chitanță, primul număr. Directorul și contabilitatea le schimbă. */
+function chitanteCard(poate, incearca) {
+  if (!chit) return null;
+  const f = h('form', { class: 'g-form' },
+    h('div', { class: 'g-rand-form' },
+      h('label', {}, 'Seria (1–8 litere sau cifre)', h('input', { name: 'serie', maxLength: 8, value: chit.serie, required: true, disabled: !poate, autocapitalize: 'characters' })),
+      h('label', {}, 'Primul număr al seriei', h('input', { name: 'start', type: 'number', min: 1, max: 9999999, value: chit.start, disabled: !poate }))),
+    h('label', {}, 'Denumirea de pe chitanță (gol: numele din aplicație)', h('input', { name: 'denumire', maxLength: 120, value: chit.denumire, placeholder: stare.org.name, disabled: !poate })),
+    h('div', { class: 'g-rand-form' },
+      h('label', {}, 'Codul fiscal (CUI)', h('input', { name: 'cui', maxLength: 14, value: chit.cui, placeholder: 'RO12345678', disabled: !poate })),
+      h('label', {}, 'Sediul', h('input', { name: 'sediu', maxLength: 160, value: chit.sediu, placeholder: 'Localitatea, strada, numărul', disabled: !poate }))),
+    poate ? h('button', { class: 'g-btn alb', type: 'submit' }, '💾 Salvează') : null);
+  f.onsubmit = (e) => { e.preventDefault(); incearca(() => api.put(`${B}/${stare.org.id}/hrana/chitante/setari`, Object.fromEntries(new FormData(f))), '✓ Setările chitanțelor sunt salvate.'); };
+  return h('details', { class: 'g-card nu-tipari' }, h('summary', {}, h('b', {}, `🧾 Chitanțele (${chit.emise})`)),
+    h('p', { class: 'g-mic' }, t(`Următoarea chitanță: seria ${chit.serie} nr. ${chit.urmator}. Chitanța se face din „💵 Plățile” copilului, lângă plata primită. Numerele merg la rând; o plată ștearsă își anulează chitanța, iar numărul ei nu se refolosește. Verificați cu contabilul dacă grădinița poate folosi chitanțe tipărite din aplicație (de exemplu, dacă nu are casă de marcat).`)),
+    f);
 }
 
 // ---------------------------------------------------------------- 📚 opționalele (after-school și grădinița privată)
@@ -335,13 +389,14 @@ function incasariPagina(r, { luna, poate, deSchimbat, loc, incearca, fReg, fLib,
       r.randuri.length
         ? h('div', { class: 'g-scroll g-tipar-lat' }, h('table', { class: 'g-tabel g-strans' }, h('thead', {}, h('tr', {}, ...coloane.map((c) => h('th', {}, c)))), h('tbody', {}, ...randuri)))
         : null,
-      h('p', { class: 'g-mic' }, `Tabel de lucru, după prețurile puse de dumneavoastră. Nu este factură sau chitanță: facturile le emite programul de facturare, din fișierul „🧾 Pentru facturare”. Plata o primiți cum ați stabilit (${A ? 'la recepție' : 'la secretariat'}, prin bancă); plățile trecute la „💵 Plățile” sunt doar pentru evidența dumneavoastră și a familiei.`),
+      h('p', { class: 'g-mic' }, `Tabel de lucru, după prețurile puse de dumneavoastră. Nu este factură: facturile le emite programul de facturare, din fișierul „🧾 Pentru facturare”. Plata o primiți cum ați stabilit (${A ? 'la recepție' : 'la secretariat'}, prin bancă); plățile trecute la „💵 Plățile” sunt pentru evidența dumneavoastră și a familiei, iar de acolo tipăriți și chitanța unei plăți (🧾).`),
       poate
         ? h('div', { class: 'g-rand nu-tipari' }, inchisa
           ? btn('🔓 Redeschide luna', () => confirm('Redeschideți luna? Părinții nu mai văd suma până o închideți din nou.') && incearca(() => api.post(`${B}/${stare.org.id}/hrana/luna/${luna}/redeschide`)), 'alb')
           : r.randuri.length ? btn(`🔒 Închide luna (${numeLuna(luna)})`, () => confirm('Închideți luna? Sumele ajung pe pagina părinților, iar calculul nu se mai schimbă până la o redeschidere.') && incearca(() => api.post(`${B}/${stare.org.id}/hrana/luna/${luna}/inchide`, {}), '✓ Luna e închisă.')) : null)
         : null),
     optionaleCard(r, { luna, poate, A }),
+    chitanteCard(poate, incearca),
     h('details', { class: 'g-card nu-tipari', open: !s.salvate }, h('summary', {}, h('b', {}, A ? '⚙️ Prețurile și regulile' : '⚙️ Regulile plății')), h('p', { class: 'g-mic' }, A ? 'Le stabiliți dumneavoastră (ca în contractul cu familiile). Un program fără masă are masa goală. Puteți schimba oricând; lunile închise rămân cum au fost.' : 'Le stabiliți dumneavoastră (ca în contractul cu familiile). Le treceți aici ca să facă aplicația calculul; puteți schimba oricând (lunile închise rămân cum au fost).'), fReg),
     h('details', { class: 'g-card nu-tipari' }, h('summary', {}, h('b', {}, `📅 Zile libere în ${numeLuna(luna)} (${r.libere.length})`)),
       h('p', { class: 'g-mic' }, A ? 'Vacanțele, sărbătorile legale și zilele în care after-school-ul e închis nu intră la masă.' : 'Vacanțele, sărbătorile legale și zilele în care grădinița e închisă nu se plătesc și nu se gătesc.'),

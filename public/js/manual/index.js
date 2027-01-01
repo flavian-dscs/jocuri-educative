@@ -17,6 +17,18 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 150,
+    puncte: [
+      '🧾 **Chitanța tipărită** la grădinița privată și la after-school: seria centrului, suma în litere, două exemplare pe A4.',
+      '📷 **Albumul grupei** la grădiniță și after-school: pe serverul nostru din UE, cu acordul familiei pe fiecare copil, șters după un an.',
+      '📦 **Arhiva copiilor plecați** de la grădiniță: se păstrează până după anul școlar următor și se șterge doar după anunțul cu 45 de zile înainte; familia își descarcă arhiva.',
+      '🗑️ **Cererile de înscriere se șterg după 6 luni**, cu emailuri către centru și familie; portalul are „Către educatoare” sus, grupele în ordine, confirmări la „Anul grupei”.',
+      '🎒 **Acasă: la 6 ani, copilul de la cei mici trece singur la clasa pregătitoare** pe 15 septembrie, cu tot ce are (se poate amâna un an).',
+      '🔊 **Kooli vorbește cu vocea lui** la ghicitori, Cercetaș, jocurile de masă și integrame; lupul și albina din Muzeu se aud mai tare.',
+      '📅 **Forexebug se deschide în ianuarie pe anul trecut**, când au termen raportările pe decembrie și cele anuale.',
+    ],
+  },
+  {
     versiune: 149,
     puncte: [
       '🎓 **Școala jocurilor are 7 jocuri noi** (acasă): 🧩 Integrame pe clase și materii (50 de niveluri fiecare), Moara, Mancala, Pătrățelele, Damele, Cinci la rând și Perechi, cu lecții, Kooli pe 3 niveluri și joc în doi.',

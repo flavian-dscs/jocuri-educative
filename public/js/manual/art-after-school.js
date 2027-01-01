@@ -21,6 +21,7 @@ export default [
     note: [
       'Contul after-school-ului și al administratorului îl face administratorul platformei. Un cont scos din **👥 Personalul** (butonul **Scoate**) nu mai poate intra; îl aduceți înapoi cu **Readu**.',
       'Rolurile din portal: Administrator, Animator, Recepție și Contabilitate. Animatorul vede doar grupele la care e trecut; administratorul și recepția văd tot after-school-ul.',
+      'Grupele apar în ordinea claselor: întâi grupa cu cei mai mici copii (clasa pregătitoare), apoi clasa I și așa mai departe; la aceeași clasă, după nume.',
       'Despre copil păstrăm doar prenumele, numele, clasa și școala. Nu cerem și nu păstrăm CNP-ul, data nașterii sau adresa.',
       'Portalul after-school-ului e separat de școală: nu vede catalogul sau notele, iar școala nu vede nimic din after-school. Titlurile temelor de la învățătoare le vedeți doar dacă familia leagă singură pagina copilului de școală (articolul „Cum văd temele date de învățătoare?”).',
       'Pe telefon, filele grupei se derulează la stânga și la dreapta; fila deschisă se vede mereu. Pe telefon și pe tabletă butoanele sunt mai înalte, ca să le atingeți ușor cu degetul.',
@@ -43,6 +44,7 @@ export default [
       'Dacă tabelul are CNP-uri sau date de naștere, ele nu se păstrează.',
       'Clasa, școala sau grupa unui copil se schimbă din butonul ✏️ de lângă numele lui. O grupă are cel mult 40 de copii.',
       'Când un copil pleacă, apăsați ✏️, apoi **🗑️ A plecat din after-school**: prezența, cererile și alergiile lui se șterg.',
+      'Sub numele fiecărui copil apar programul lui (complet, scurt, doar teme) și opționalele la care vine, de exemplu „📚 Engleză, Șah”. Le vede și animatorul, doar cu numele, fără prețuri.',
     ],
   },
   {
@@ -312,7 +314,7 @@ export default [
       'Citiți, schimbați ce nu se potrivește, apoi **📤 Trimite familiei** (sau, la final, **📤 Trimite toate rapoartele gata**: sus apare câte rapoarte au plecat).',
     ],
     note: [
-      '🔔 Când trimiteți raportul, familia primește o notificare: „Ziua lui … la after-school”. Trimis din nou după o schimbare, doar se actualizează.',
+      '🔔 Când trimiteți raportul, familia primește o notificare: „Ziua la after-school: …” (cu prenumele copilului). Trimis din nou după o schimbare, doar se actualizează.',
       'Temele notate la „📚 Temele” intră singure în propunere: notați-le întâi.',
       'Numele copiilor nu pleacă la AI, iar nimic nu se trimite singur: raportul pleacă doar după ce apăsați „Trimite”.',
       'Raportul nu dă note și nu compară copiii. Bifele mai grele (de exemplu „s-a grăbit la teme”) ajung în text spuse blând, dar nu apar ca etichete pe pagina familiei.',
@@ -327,7 +329,7 @@ export default [
     cuvinte: 'anunt anunturi parinti mesaj cereri cerere absenta invoire cine il ia azi raspuns citit',
     pasi: [
       'Anunț: deschideți grupa și fila **📣 Anunțuri**, scrieți titlul și textul, apoi **📤 Trimite părinților**.',
-      'Cereri: pe prima pagină grupa arată câte cereri noi are. Deschideți fila **✉️ Cereri** și citiți cererea.',
+      'Cereri: pe prima pagină grupa arată câte cereri noi are („✉️ 2 cereri noi →”). Apăsați pe această etichetă: se deschide direct fila **✉️ Cereri**. Citiți cererea.',
       'Dacă vreți, scrieți un răspuns pentru familie, apoi apăsați **✓ Rezolvată**, **👁 Am văzut** sau **Nu se poate**.',
     ],
     note: [
@@ -432,6 +434,7 @@ export default [
       'Prețul opționalelor intră în suma lunii fiecărui copil înscris. Un preț schimbat intră în lunile de acum înainte; lunile închise rămân cum au fost.',
       'Familia vede pe pagina ei, la „📚 Opționalele”, opționalele copilului (cu descrierea, orarul și prețul) și, strânse, celelalte opționale ale after-school-ului, doar ca informație. Nu vede ce alți copii vin.',
       'Pot fi cel mult 20 de opționale. Opționalele le adaugă și le schimbă administratorul și contabilitatea; recepția vede lista și grupele.',
+      'La grupă, fila **👧 Copiii**, sub numele copilului apar programul și opționalele lui (fără prețuri), ca animatorul să știe cine merge la fiecare.',
     ],
   },
   {
@@ -454,7 +457,29 @@ export default [
       'Familia vede pe pagina ei plățile trecute (ziua, suma, cum și numărul documentului) și restul de plată. Nota de la plată o vedeți doar dumneavoastră.',
       'Ștergerea unei plăți rămâne în jurnalul de activitate (cine, când, ce sumă).',
       'Plățile bifate „Plătit” înainte de această evidență apar ca o plată cu toată suma lunii, „Fără detalii”.',
-      'Aplicația nu încasează bani și nu emite chitanțe: evidența plăților e pentru dumneavoastră și pentru familie. Plățile le trec administratorul și contabilitatea; recepția le vede.',
+      'Aplicația nu încasează bani: evidența plăților e pentru dumneavoastră și pentru familie. Plățile le trec administratorul și contabilitatea; recepția le vede.',
+      'Pentru o plată primită puteți tipări și chitanța: **🧾 Chitanță** lângă plată (vedeți articolul „Cum tipăresc chitanța unei plăți?”).',
+    ],
+  },
+  {
+    id: 'after-school-chitanta',
+    titlu: 'Cum tipăresc chitanța unei plăți?',
+    roluri: ['director', 'contabilitate', 'secretariat'],
+    pagini: [],
+    cuvinte: 'chitanta chitante tiparita tiparesc serie numar numerotare cui cod fiscal sediu suma in litere numerar exemplar semnatura stampila anulata incasari',
+    pasi: [
+      'Prima dată: în meniul din stânga apăsați **💳 Încasările**, deschideți **🧾 Chitanțele** și verificați seria (implicit, inițialele after-school-ului), primul număr, denumirea firmei de pe chitanță, codul fiscal (CUI) și sediul. Apăsați **💾 Salvează**.',
+      'Treceți plata ca de obicei: în rândul copilului, **💵 Plățile**, apoi **💾 Trece plata**.',
+      'În dreptul plății apăsați **🧾 Chitanță** și confirmați cu OK: plata primește seria și numărul următor, iar chitanța se deschide gata de tipărit.',
+      'Apăsați **🖨️ Tipărește**. Pe o foaie A4 ies două exemplare (pentru familie și pentru after-school), cu linia de tăiat între ele. Semnați și ștampilați amândouă; exemplarul familiei îl dați părintelui.',
+      'Ca să o tipăriți din nou, apăsați butonul cu numărul ei (de exemplu „🧾 KAS 12”) lângă plată: apare aceeași chitanță, cu același număr.',
+    ],
+    note: [
+      'Pe chitanță apar: denumirea firmei, CUI-ul și sediul, seria și numărul, data plății, de la cine (numele de pe factură de la ✏️ sau „familia copilului …”), suma în cifre și în litere, pentru ce lună și ce copil, modul de plată și cine a primit banii (cine a trecut plata).',
+      'Numerele merg la rând în fiecare serie. Dacă ștergeți o plată care avea chitanță, chitanța se anulează, iar numărul ei nu se mai folosește. O serie nouă (sau un alt prim număr) o puneți la **🧾 Chitanțele**.',
+      'Dacă plata nu avea „Nr. chitanței”, primește numărul chitanței (de exemplu „KAS 12”): familia îl vede pe pagina ei, la plată.',
+      'Chitanța o emit administratorul și contabilitatea; recepția poate retipări o chitanță deja emisă. Animatorii nu văd plățile.',
+      'Verificați cu contabilul dacă after-school-ul poate folosi chitanțe tipărite din aplicație (de exemplu, dacă nu are obligația unei case de marcat). Facturile le emiteți ca până acum, din fișierul „🧾 Pentru facturare”.',
     ],
   },
   {
@@ -486,8 +511,8 @@ export default [
     pasi: [
       'Deschideți linkul primit de la after-school (sau scanați codul QR de pe bilet).',
       'La „📣 Anunțuri”, citiți anunțurile și apăsați **✓ Am citit**.',
-      'La „✉️ Către animator”, alegeți ce vreți să trimiteți: anunț de absență, cerere de învoire, cine îl ia azi sau alt mesaj.',
-      'Completați și apăsați **📤 Trimite**. Apare „✓ Am trimis”, iar cererea se vede la „Ce ați trimis”; răspunsul apare sub ea.',
+      'Sus, chiar sub titlu, la „✉️ Către animator”, alegeți ce vreți să trimiteți: anunț de absență, cerere de învoire, cine îl ia azi sau alt mesaj.',
+      'Completați și apăsați **📤 Trimite**. Apare „✓ Am trimis”, iar cererea se vede la „Ce ați trimis (…)”; răspunsul apare sub ea. Lista se deschide singură cât o cerere așteaptă răspuns; altfel o deschideți apăsând pe ea.',
     ],
     note: [
       'Sus, la „🔔 Notificări”, vedeți ce e nou (a ajuns, a plecat și cu cine, raportul, anunțurile, răspunsurile, plata); le puteți primi și pe telefon (vedeți articolul „Cum aflu imediat când a ajuns copilul la after-school…”).',
@@ -661,6 +686,39 @@ export default [
     ],
   },
   {
+    id: 'after-school-album',
+    titlu: 'Cum pun fotografii în albumul grupei?',
+    roluri: ['profesor', 'director'],
+    pagini: [],
+    cuvinte: 'album poze fotografii foto grupa incarc telefon descarc sterg acord fotografii familii parinti un an 365 zile server ue bifez copiii',
+    pasi: [
+      'Administratorul pune întâi acordul „Fotografii în albumul grupei” la **✍️ Acordurile părinților**. Fără el, albumul nu se folosește.',
+      'Deschideți grupa și alegeți fila **📷 Albumul**.',
+      'Alegeți fotografiile la **📷 Fotografiile** (cel mult 10 odată) și bifați fiecare copil care apare. Copiii fără acord sunt gri („🚫 fără acord”) și nu pot fi bifați; pentru o construcție sau sala, bifați „În fotografii nu apare niciun copil”.',
+      'Apăsați **📤 Încarcă**. Telefonul micșorează fotografiile, apoi apar în album.',
+    ],
+    note: [
+      'Un copil fără acordul familiei nu trebuie să apară în fotografie: dacă apare, alegeți altă fotografie. Fără răspuns înseamnă „Nu”.',
+      'Fotografiile stau pe serverul aplicației, în Uniunea Europeană, și se șterg singure după 365 de zile (data e sub fiecare). Le văd animatorii grupei, administratorul și familiile din grupă care au dat acordul.',
+      'Dacă o familie își retrage acordul, fotografiile cu copilul ei apar cu „🙈 Ascunsă de familii”: apăsați **🗑️ Șterge**. Cu **⬇️ Descarcă** luați fotografia.',
+    ],
+  },
+  {
+    id: 'after-school-album-parinte',
+    titlu: 'Cum văd albumul grupei cu fotografii?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'parinte album poze fotografii grupa vad descarc copilul meu apare acord fotografii',
+    pasi: [
+      'Pe pagina copilului, răspundeți „Da” la acordul pentru fotografii (la **✍️ Acordurile**).',
+      'La „📷 Albumul grupei” apăsați **📷 Deschide albumul**; cu „Doar cele în care apare …” le vedeți pe cele cu copilul dumneavoastră.',
+      'Apăsați **⬇️ Descarcă** la fotografia pe care o vreți.',
+    ],
+    note: [
+      'Fotografiile se șterg singure după 365 de zile. Vă rugăm să nu le publicați: în ele pot apărea și alți copii.',
+    ],
+  },
+  {
     id: 'after-school-inscrieri',
     titlu: 'Cum primesc înscrieri online și țin lista de așteptare?',
     roluri: ['director', 'secretariat'],
@@ -680,8 +738,9 @@ export default [
     note: [
       'Formularul cere doar strictul necesar: prenumele și numele copilului, clasa și școala, programul dorit, luna de început, numele părintelui, telefonul și/sau emailul și acordul de a fi contactat. Nu cere CNP, dată de naștere sau adresă.',
       'Familia primește pe ecran codul cererii (de forma ABCD-EF23). Cu el vede starea cererii și mesajul after-school-ului, nimic altceva.',
-      'Cererile acceptate, respinse sau retrase se șterg singure după 6 luni; cele deschise rămân. O cerere o puteți șterge și mai devreme, cu **🗑️ Șterge cererea** (de exemplu, când familia vă cere asta).',
+      'Cererile se șterg singure după 6 luni: cele acceptate, respinse sau retrase la 6 luni de la închidere, iar cele rămase deschise (nouă, contactată, pe lista de așteptare) la 6 luni de la trimitere. Cu o lună înainte, cererea arată „🗑️ Se șterge singură pe …”. O cerere o puteți șterge și mai devreme, cu **🗑️ Șterge cererea** (de exemplu, când familia vă cere asta).',
       'Nu se face niciun cont pentru familie la acceptare. Linkul paginii familiei (și biletul cu codul QR) îl dați ca până acum.',
+      '✉️ La o cerere nouă, administratorul și recepția primesc un email (doar prenumele copilului, programul și luna; datele familiei sunt în portal). Familia care a scris o adresă de email primește confirmarea cu codul cererii, apoi un email la fiecare stare nouă și la fiecare mesaj pentru familie. Notițele nu ajung la familie.',
       'Pornirea, descrierea, locurile, **🔄 Link nou** și ordinea listei le schimbă administratorul; recepția lucrează cererile. Animatorii și contabilitatea nu văd cererile.',
       'Formularul are o protecție simplă împotriva roboților, fără servicii din afară: un câmp ascuns, câteva secunde între deschidere și trimitere și cel mult 5 cereri pe oră de pe aceeași rețea. Cu **⏸️ Oprește înscrierile** formularul nu mai primește cereri.',
     ],
@@ -702,6 +761,8 @@ export default [
       'Nu vă cerem CNP-ul, data nașterii sau adresa copilului. Nu scrieți în mesaj date despre sănătate.',
       'Pe pagina stării apar doar starea (primită, în discuție, acceptată, pe lista de așteptare, respinsă) și mesajul after-school-ului.',
       'Dacă cererea e acceptată, after-school-ul vă dă linkul paginii familiei. Nu trebuie să vă faceți niciun cont.',
+      'Dacă ați scris o adresă de email, primiți acolo codul cererii și un email când se schimbă starea sau când after-school-ul vă scrie un mesaj.',
+      'Cererea se șterge singură după 6 luni (de la trimitere sau, dacă s-a încheiat, de la încheiere). Dacă vreți în continuare un loc, trimiteți o cerere nouă.',
     ],
   },
   {

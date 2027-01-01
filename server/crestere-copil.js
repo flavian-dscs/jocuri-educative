@@ -7,7 +7,8 @@
 //     · 6–10 ani: „A trecut Ana în clasa a III-a?” (până la clasa a IV-a);
 //     · 3–6 ani: „A trecut Tudor la grupa următoare? Are acum 5 ani?” (până la 6 ani).
 //   „Da” crește clasa sau vârsta cu unu; „Nu acum” nu mai întreabă în anul școlar acela (clasa sau vârsta se pot
-//   schimba oricând din ✏️ Modifică). Nu schimbăm niciodată singuri. Doar la copiii făcuți în aplicația familiei:
+//   schimba oricând din ✏️ Modifică). Nu schimbăm niciodată singuri (excepția hotărâtă de Flavian pe 01.01.2027: la 6 ani,
+//   copilul de la cei mici trece singur la clasa pregătitoare pe 15 septembrie, server/trecere-cp.js). Doar la copiii făcuți în aplicația familiei:
 //   la cei legați de școală, clasa o dă școala. (Flavian, 30.12.2026: „o dată pe an, pe 1 septembrie, că atunci
 //   începe școala”; fără varianta legată de ziua de naștere.)
 // - profil_la = ziua în care părintele a pus ultima dată clasa sau vârsta (fără ea, ziua în care a fost adăugat copilul):
@@ -55,7 +56,7 @@ function intrebare(s, azi = F().ziRo()) {
   if (pus >= `${Y}-09-01` || gata(s).includes(cheie)) return null;
   if (mic(s)) {
     const v = Number(s.varsta);
-    // la 6 ani urmează clasa pregătitoare: părintele adaugă copilul la școlari (✏️ nu mută copilul între aplicații)
+    // la 6 ani urmează clasa pregătitoare: copilul trece singur la școlari pe 15 septembrie (server/trecere-cp.js)
     return v >= 3 && v < 6 ? { cheie, fel: 'varsta', acum: v, nou: v + 1 } : null;
   }
   const g = Number(s.grade ?? 1);

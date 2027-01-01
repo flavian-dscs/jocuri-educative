@@ -170,6 +170,23 @@ details.g-card[open] > summary { margin-bottom: 8px; }
   .g-tabel td .g-mic { display: none; }
 }
 @page lat { size: A4 landscape; margin: 10mm; }
+/* 🧾 chitanța: două exemplare pe o foaie A4 (fiecare cât o jumătate de pagină, A5 pe lat), cu linia de tăiat între ele */
+.g-chitante { display: grid; gap: 10px; max-width: 190mm; }
+.g-chitanta { border: 1.5px solid #333; border-radius: 6px; padding: 12px 14px; display: grid; gap: 6px; background: #fff; color: #111; break-inside: avoid; }
+.g-chitanta p { margin: 0; line-height: 1.45; }
+.g-chitanta-cap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-bottom: 1px solid #999; padding-bottom: 6px; margin-bottom: 4px; font-size: .92rem; }
+.g-chitanta-nr { text-align: right; }
+.g-chitanta-nr b { font-size: 1.15rem; letter-spacing: .08em; }
+.g-chitanta-semn { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.g-chitanta-ex { text-align: right; color: #555; }
+.g-chitanta-taie { border-top: 1.5px dashed #888; text-align: center; line-height: 0; color: #888; margin: 6px 0; }
+.g-sterge-curand { color: #9a3412; }
+.g-copil-optionale { margin-top: 2px; }
+@media print {
+  .g-chitante { max-width: none; gap: 0; }
+  .g-chitanta { height: 128mm; box-sizing: border-box; align-content: start; font-size: 11pt; }
+  .g-chitanta-taie { margin: 6mm 0; }
+}
 .g-tipar-lat { page: lat; } /* doar situația lunară de plată se tipărește pe lat */
 
 /* 📲 codul centrului pentru aplicația de acasă (pagina părintelui de la after-school) */
@@ -776,3 +793,18 @@ ol.g-pasi li p { margin: 0; }
   .g-slide:last-child { break-after: auto; }
   .g-afis { border: 0; padding: 0; max-width: none; }
 }
+/* 📷 albumul grupei (album.js, album-familie.js) și 📦 copiii plecați */
+.g-album { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+.g-album-foto { margin: 0; background: #f8fafc; border: 1px solid #e3e8f2; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+.g-album-foto img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #e5e7eb; display: block; }
+.g-album-foto figcaption { display: flex; flex-direction: column; gap: 4px; padding: 8px 10px 10px; }
+.g-album-foto.ascunsa { border-color: #fca5a5; }
+.g-album-foto.ascunsa img { opacity: .55; }
+.g-album-copii { border: 1px solid #e3e8f2; border-radius: 12px; padding: 8px 12px; display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 10px 0; }
+.g-album-copii legend { font-weight: 700; padding: 0 4px; }
+.g-album-copii label { display: inline-flex; align-items: center; gap: 4px; min-height: 36px; }
+.g-album-copii label.fara { color: #9ca3af; }
+.g-plecat { padding: 10px 0; border-bottom: 1px solid #eef1f6; }
+@media (max-width: 600px) { .g-album { grid-template-columns: repeat(2, 1fr); gap: 8px; } }
+.g-album-filtru { display: flex; align-items: center; gap: 6px; min-height: 40px; }
+.g-plecat { list-style: none; }
