@@ -127,7 +127,7 @@ export async function orar(u) {
   } }, nou, h('button', { class: 'g-btn mic', type: 'submit' }, '+ Adaugă școala'));
 
   const rand = (c) => {
-    const sel = h('select', { 'aria-label': `Școala lui ${c.prenume}` }, h('option', { value: '' }, '— alegeți școala'), ...r.scoli.map((s) => h('option', { value: s.id, selected: s.id === c.scoala_id }, s.nume)));
+    const sel = h('select', { 'aria-label': `Școala: ${c.prenume}` }, h('option', { value: '' }, '— alegeți școala'), ...r.scoli.map((s) => h('option', { value: s.id, selected: s.id === c.scoala_id }, s.nume)));
     // ora scrisă ca 12:30 (nu câmp de tip „time”: pe unele telefoane apare cu AM/PM)
     const ore = [1, 2, 3, 4, 5].map((z) => h('input', { value: c.ore[z] || '', maxLength: 5, inputmode: 'numeric', placeholder: '—', class: 'g-ora-in', 'aria-label': `${r.zile[z - 1]}, ${c.prenume}` }));
     for (const x of ore) x.addEventListener('blur', () => { const m = x.value.trim().match(/^(\d{1,2})[:.,]?(\d{2})$/); if (m) x.value = `${m[1].padStart(2, '0')}:${m[2]}`; });
@@ -172,7 +172,7 @@ export async function filaLunar(u, loc, g, _d, luna = null) {
   const reia = () => filaLunar(u, loc, g, _d, r.luna);
   const lunaAzi = r.azi.slice(0, 7);
   const copil = (c) => {
-    const text = h('textarea', { rows: 13, maxLength: 3000, 'aria-label': `Raportul lui ${c.prenume}`, disabled: !r.poate_scrie }, c.text || c.ciorna);
+    const text = h('textarea', { rows: 13, maxLength: 3000, 'aria-label': `Raportul: ${c.prenume}`, disabled: !r.poate_scrie }, c.text || c.ciorna);
     const notaIn = h('input', { maxLength: 600, value: c.nota, placeholder: 'De exemplu: În decembrie lucrăm mai mult la citirea cu voce tare.', disabled: !r.poate_scrie, 'aria-label': 'O notă de la animator (opțional)' });
     const err = h('div');
     const salveaza = async (e, trimite) => {

@@ -17,12 +17,18 @@
 //   Lista de așteptare e în ordinea cererilor; directorul o poate schimba, cu motivul trecut în istoricul cererii.
 //   Locurile (opțional): pe grupă și pe program; se văd locurile libere. „✓ Acceptă” face copilul în grupa aleasă (numele,
 //   vârsta sau clasa și școala, programul), fără cont pentru familie; linkul familiei e cel de la grupă, ca până acum.
-// - Păstrarea: cererile închise (acceptate, respinse, retrase) se șterg singure după 6 luni de la închidere.
+// - Păstrarea (Flavian, 01.01.2027: „se șterg după 6 luni”): cererile închise (acceptate, respinse, retrase) se șterg singure
+//   după 6 luni de la închidere, iar cele rămase deschise (nouă, contactată, pe lista de așteptare) după 6 luni de la trimitere.
+// - ✉️ Emailuri (prin server/email.js; nu pleacă de la centrele demo și nici fără Brevo configurat): la o cerere nouă, către
+//   directorul și secretariatul centrului (doar prenumele copilului, programul și luna, fără datele de contact ale familiei);
+//   către familie, dacă a scris o adresă: confirmarea cu codul cererii, apoi la fiecare schimbare a stării sau mesaj nou
+//   (doar ce vede și pe pagina stării, cu linkul spre ea).
 const crypto = require('node:crypto');
 const { db, all, one, run, tx, log } = require('./db');
 const { HttpError } = require('./auth');
 const G = require('./gradinita');
 const H = require('./gradinita-hrana');
+const E = () => require('./email');
 
 db.exec(`
 CREATE TABLE IF NOT EXISTS gr_inscriere_setari (
@@ -88,6 +94,8 @@ const STARI_FAMILIE = {
   retrasa: ['Cererea a fost retrasă', 'Cererea nu mai este activă.'],
 };
 const LUNI_PASTRARE = 6;
+/** Ziua în care cererea se șterge singură (SQL): închisă, de la închidere; deschisă, de la trimitere. */
+const STERGE_LA = `date(CASE WHEN i.stare IN ('acceptata','respinsa','retrasa') AND i.inchis_la IS NOT NULL THEN i.inchis_la ELSE i.created_at END, '+${LUNI_PASTRARE} months')`;
 const MIN_SECUNDE = 4; // de la deschiderea formularului până la trimitere (un om nu completează mai repede)
 const MAX_PE_ORA_IP = 5;
 const MAX_PE_ZI_CENTRU = 60;
@@ -104,6 +112,9 @@ const are = (g) => eAS(g) || !!g.privat;
 function cuInscrieri(g) {
   if (!are(g)) throw new HttpError(404, 'Înscrierile online sunt la grădinițele private și la after-school. La grădinițele de stat, înscrierea se face prin SIIIR.');
 }
+
+/** Centrul, cu ce le trebuie emailurilor (numele, tipul, dacă e demo). */
+const centruOrg = (g) => ({ id: g.id, name: g.name, tip: g.tip || g.type, privat: !!g.privat, demo: !!g.demo });
 
 // ---------------------------------------------------------------- unelte
 const ALFABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; // fără 0/O și 1/I, ca să se citească ușor
@@ -221,7 +232,7 @@ function linkNou(g) {
 
 /** 🪑 Locurile: pe grupă (copiii de acum) și pe program (copiii cu programul acela). Gol = fără limită. */
 function locuri(g) {
-  const grupe = all('SELECT g.id, g.nume, g.nivel, g.program, g.locuri, (SELECT COUNT(*) FROM gr_copii c WHERE c.grupa_id = g.id AND c.activ = 1) AS copii FROM gr_grupe g WHERE g.org_id = ? AND g.activ = 1 ORDER BY g.nume', g.id)
+  const grupe = all(`SELECT g.id, g.nume, g.nivel, g.program, g.locuri, (SELECT COUNT(*) FROM gr_copii c WHERE c.grupa_id = g.id AND c.activ = 1) AS copii FROM gr_grupe g WHERE g.org_id = ? AND g.activ = 1 ORDER BY ${G.ORDINE_GRUPE('g')}`, g.id)
     .map((x) => ({ id: x.id, nume: x.nume, nivel: x.nivel, program: x.program, locuri: x.locuri, copii: x.copii, libere: x.locuri == null ? null : Math.max(0, x.locuri - x.copii) }));
   const implicit = eAS(g) ? "'complet'" : 'gr.program';
   const pe = new Map(all(`SELECT COALESCE(NULLIF(h.program, ''), ${implicit}) AS p, COUNT(*) AS n FROM gr_copii c LEFT JOIN gr_grupe gr ON gr.id = c.grupa_id LEFT JOIN gr_hrana_copil h ON h.copil_id = c.id
@@ -295,6 +306,8 @@ function trimite(c, b = {}, ip = '') {
   run('UPDATE gr_inscrieri SET ordine = ? WHERE id = ?', id, id);
   istoric(id, 'cerere trimisă de familie', '', null);
   log(null, c.id, 'înscriere: cerere nouă de la o familie', { id });
+  emailCentru(c, { prenume, program, luna_start: luna });
+  emailFamilie(c, { cod, prenume, email, stare: 'noua' }, 'confirmare');
   return { cod };
 }
 
@@ -310,6 +323,44 @@ function stare(cod, tip, ip = '') {
   return { centru: r.name, stare: r.stare, titlu, explicatie, mesaj: r.mesaj_centru || '' };
 }
 
+// ---------------------------------------------------------------- ✉️ emailurile
+const adresaSite = () => (process.env.PUBLIC_URL || 'https://jocuri.dscs.ro').replace(/\/$/, '');
+const baza = (tip) => (tip === 'after_school' ? '/after-school' : '/gradinita');
+const SUBSOL_FAMILIE = 'Primiți acest email pentru că ați trimis o cerere de înscriere cu această adresă. Dacă nu vă privește, îl puteți ignora.';
+/** Emailurile pleacă fără să încetinească răspunsul; o eroare se notează doar în jurnalul serverului. */
+const fara = (p) => Promise.resolve(p).catch((e) => console.error('[înscrieri] email:', e.message));
+function emailCentru(c, x) {
+  if (c.demo) return;
+  const oameni = all(`SELECT DISTINCT u.email FROM org_members m JOIN users u ON u.id = m.user_id
+                      WHERE m.org_id = ? AND m.active = 1 AND u.active = 1 AND m.role IN ('director', 'secretariat') ORDER BY u.id LIMIT 5`, c.id);
+  if (!oameni.length) return;
+  const es = E().esc;
+  const titlu = '📝 O cerere nouă de înscriere';
+  const detalii = [x.program ? programe(c)[x.program] : '', x.luna_start ? `din ${H.numeLunaRo(x.luna_start)}` : ''].filter(Boolean).join(', ');
+  const link = `${adresaSite()}${baza(c.tip)}/inscrieri`;
+  const corp = `<p>Bună ziua! ${es(c.name)} a primit o cerere nouă de înscriere din formularul online: <b>${es(x.prenume)}</b>${detalii ? ` (${es(detalii)})` : ''}.</p><p>Datele familiei le vedeți în portal, la „📝 Înscrieri”.</p>`;
+  for (const o of oameni) {
+    fara(E().trimite({ to: o.email, subject: titlu, html: E().sablon(titlu, corp, link, '📝 Deschide Înscrierile', 'Primiți acest email pentru că lucrați cu înscrierile centrului în sKOOLplay.'),
+      text: `${titlu}\n\n${c.name}: ${x.prenume}${detalii ? ` (${detalii})` : ''}.\nDatele familiei le vedeți în portal: ${link}` }));
+  }
+}
+/** Către familie: confirmarea (cu codul) sau starea nouă și mesajul centrului, cu linkul spre pagina stării. */
+function emailFamilie(c, r, fel) {
+  if (c.demo || !r.email) return;
+  const es = E().esc;
+  const txt = c.tip === 'after_school' ? (v) => v : laGradinita;
+  const link = `${adresaSite()}${baza(c.tip)}/inscriere/stare/${encodeURIComponent(r.cod)}`;
+  const [titluStare, explicatie] = STARI_FAMILIE[r.stare] || STARI_FAMILIE.noua;
+  const titlu = fel === 'confirmare' ? txt(`📨 Cererea a ajuns la ${c.name}`) : txt(`Cererea de înscriere: ${titluStare.replace(/^\P{L}+/u, '')}`);
+  const corp = fel === 'confirmare'
+    ? `<p>Bună ziua! Cererea de înscriere pentru <b>${es(r.prenume)}</b> a ajuns la ${es(c.name)}.</p><p>Codul cererii: <b style="font-size:18px;letter-spacing:1px">${es(r.cod)}</b>. Cu el vedeți oricând starea cererii și mesajul centrului.</p><p>${es(txt('Centrul vă contactează în curând, la telefon sau pe email.'))}</p>`
+    : `<p>Bună ziua! ${es(c.name)} a schimbat cererea de înscriere pentru <b>${es(r.prenume)}</b>.</p><p><b>${es(txt(titluStare))}</b><br>${es(txt(explicatie))}</p>${r.mesaj_centru ? `<p>${es(txt('Mesajul centrului'))}: ${es(r.mesaj_centru)}</p>` : ''}`;
+  const text = fel === 'confirmare'
+    ? `Cererea pentru ${r.prenume} a ajuns la ${c.name}. Codul cererii: ${r.cod}.\nStarea cererii: ${link}`
+    : `${c.name}: ${txt(titluStare)}. ${txt(explicatie)}${r.mesaj_centru ? `\n${txt('Mesajul centrului')}: ${r.mesaj_centru}` : ''}\nStarea cererii: ${link}`;
+  fara(E().trimite({ to: r.email, subject: titlu, html: E().sablon(titlu, corp, link, '🔎 Vezi starea cererii', SUBSOL_FAMILIE), text }));
+}
+
 // ---------------------------------------------------------------- portalul: lista și schimbările
 function istoric(id, ce, motiv, userId) {
   run('INSERT INTO gr_inscriere_istoric (inscriere_id, ce, motiv, user_id) VALUES (?, ?, ?, ?)', id, ce, motiv || '', userId ?? null);
@@ -320,13 +371,13 @@ function cerereOut(r, g, ist) {
     ...(eAS(g) ? { clasa: r.clasa, clasa_text: G.CLASE[r.clasa] || '', scoala: r.scoala } : { varsta: r.varsta, nivel: r.nivel, nivel_text: NIVELURI_DORITE[r.nivel] || '' }),
     program: r.program, program_text: programe(g)[r.program] || '', luna_start: r.luna_start,
     parinte: r.parinte, telefon: r.telefon, email: r.email, mesaj: r.mesaj, nota: r.nota, mesaj_centru: r.mesaj_centru,
-    ordine: r.ordine, grupa_id: r.grupa_id, grupa: r.grupa || '', copil_id: r.copil_id, created_at: r.created_at, inchis_la: r.inchis_la,
+    ordine: r.ordine, grupa_id: r.grupa_id, grupa: r.grupa || '', copil_id: r.copil_id, created_at: r.created_at, inchis_la: r.inchis_la, se_sterge_la: r.se_sterge_la || null,
     istoric: (ist.get(r.id) || []).map((x) => ({ ce: x.ce, motiv: x.motiv, de: x.de || '', at: x.at })),
   };
 }
 function lista(g) {
   curata();
-  const randuri = all(`SELECT i.*, gr.nume AS grupa FROM gr_inscrieri i LEFT JOIN gr_grupe gr ON gr.id = i.grupa_id WHERE i.org_id = ?
+  const randuri = all(`SELECT i.*, gr.nume AS grupa, ${STERGE_LA} AS se_sterge_la FROM gr_inscrieri i LEFT JOIN gr_grupe gr ON gr.id = i.grupa_id WHERE i.org_id = ?
                        ORDER BY CASE i.stare WHEN 'noua' THEN 0 WHEN 'contactata' THEN 1 WHEN 'asteptare' THEN 2 WHEN 'acceptata' THEN 3 ELSE 4 END, i.ordine, i.id LIMIT 1000`, g.id);
   const ist = new Map();
   if (randuri.length) {
@@ -353,6 +404,7 @@ function cerere(g, id) {
 /** Starea, notița internă și mesajul pentru familie. „Acceptată” se pune doar cu „✓ Acceptă” (face copilul în grupă). */
 function schimba(user, g, id, b = {}) {
   const r = cerere(g, id);
+  let deAnuntat = false; // ✉️ familia primește un email la o stare nouă sau la un mesaj nou
   if ('stare' in b && b.stare !== r.stare) {
     if (!STARI[b.stare]) throw new HttpError(400, 'Starea nu e cunoscută.');
     if (b.stare === 'acceptata') throw new HttpError(400, 'Ca să primiți copilul, apăsați „✓ Acceptă” și alegeți grupa.');
@@ -361,6 +413,7 @@ function schimba(user, g, id, b = {}) {
     // pe lista de așteptare, ordinea e cea a cererilor (data trimiterii): cine intră (sau revine) pe listă nu sare peste ceilalți
     if (b.stare === 'asteptare') reaseazaDupaData(g, r.id);
     istoric(r.id, `starea: ${STARI[b.stare]}`, G.nume1(b.motiv, 200), user.id);
+    deAnuntat = true;
   }
   if ('nota' in b) {
     const n = G.curat(b.nota, 1001);
@@ -371,9 +424,10 @@ function schimba(user, g, id, b = {}) {
     const m = G.curat(b.mesaj_centru, 501);
     if (m.length > 500) throw new HttpError(400, 'Mesajul pentru familie are cel mult 500 de caractere.');
     run("UPDATE gr_inscrieri SET mesaj_centru = ?, actualizat_la = datetime('now') WHERE id = ?", m, r.id);
-    if (m !== r.mesaj_centru) istoric(r.id, 'mesaj pentru familie', '', user.id);
+    if (m !== r.mesaj_centru) { istoric(r.id, 'mesaj pentru familie', '', user.id); if (m) deAnuntat = true; }
   }
   log(user.id, g.id, 'înscriere: cerere schimbată', { id: r.id, stare: b.stare || undefined });
+  if (deAnuntat) emailFamilie(centruOrg(g), one('SELECT * FROM gr_inscrieri WHERE id = ?', r.id), 'stare');
 }
 /** O cerere care (re)intră pe listă își ia locul după data trimiterii, între celelalte (nu la coadă, nu în față). */
 function reaseazaDupaData(g, id) {
@@ -423,6 +477,7 @@ function accepta(user, g, id, b = {}) {
     return c;
   });
   log(user.id, g.id, 'înscriere: cerere acceptată, copil adăugat în grupă', { id: r.id, grupa: gr.nume });
+  emailFamilie(centruOrg(g), one('SELECT * FROM gr_inscrieri WHERE id = ?', r.id), 'stare');
   return { copil: G.copilOut(copil, false, g.tip), grupa: { id: gr.id, nume: gr.nume } };
 }
 function sterge(user, g, id) {
@@ -431,9 +486,15 @@ function sterge(user, g, id) {
   log(user.id, g.id, 'înscriere: cerere ștearsă', { id: r.id });
 }
 
-/** 🧹 Cererile închise (acceptate, respinse, retrase) se șterg după 6 luni de la închidere. */
+/**
+ * 🧹 Păstrarea (Flavian, 01.01.2027): o cerere închisă (acceptată, respinsă, retrasă) se șterge la 6 luni de la închidere;
+ * una rămasă deschisă (nouă, contactată, pe lista de așteptare) la 6 luni de la trimitere. Rulează la 12 ore și la fiecare
+ * deschidere a listei. Copiii acceptați rămân în grupă (cererea nu mai trebuie).
+ */
 function curata() {
-  return run(`DELETE FROM gr_inscrieri WHERE stare IN ('acceptata','respinsa','retrasa') AND inchis_la IS NOT NULL AND inchis_la < datetime('now', '-${LUNI_PASTRARE} months')`).changes;
+  const inchise = run(`DELETE FROM gr_inscrieri WHERE stare IN ('acceptata','respinsa','retrasa') AND inchis_la IS NOT NULL AND inchis_la < datetime('now', '-${LUNI_PASTRARE} months')`).changes;
+  const deschise = run(`DELETE FROM gr_inscrieri WHERE stare IN ('noua','contactata','asteptare') AND created_at < datetime('now', '-${LUNI_PASTRARE} months')`).changes;
+  return inchise + deschise;
 }
 
 /** Câte cereri noi are centrul (prima pagină a portalului). */

@@ -312,7 +312,7 @@ async function trimiteConfirmarea(familie, email) {
   const x = familie.startsWith('c:') ? copil(familie.slice(2)) : one('SELECT first_name AS prenume FROM students WHERE id = ?', Number(familie.slice(2)));
   const link = `${adresaSite()}/email-familie/${jetonEmail(familie, email, 'c')}`;
   const titlu = 'Confirmați adresa pentru veștile despre copil';
-  const corp = `<p>Bună ziua! Pe pagina ${x?.prenume ? `lui ${E().esc(x.prenume)}` : 'copilului'} cineva a cerut ca veștile ${familie.startsWith('s:') ? 'de la școală' : 'de la centru'} să vină și pe această adresă de email: un singur email pe zi, seara, cu ce nu ați citit încă pe pagină.</p><p>Dacă dumneavoastră ați cerut, apăsați butonul de mai jos (linkul merge ${ZILE_CONFIRMARE} zile). Dacă nu, ignorați acest email: nu primiți nimic.</p>`;
+  const corp = `<p>Bună ziua! Pe pagina copilului${x?.prenume ? ` (${E().esc(x.prenume)})` : ''} cineva a cerut ca veștile ${familie.startsWith('s:') ? 'de la școală' : 'de la centru'} să vină și pe această adresă de email: un singur email pe zi, seara, cu ce nu ați citit încă pe pagină.</p><p>Dacă dumneavoastră ați cerut, apăsați butonul de mai jos (linkul merge ${ZILE_CONFIRMARE} zile). Dacă nu, ignorați acest email: nu primiți nimic.</p>`;
   return E().trimite({ to: email, subject: titlu, html: E().sablon(titlu, corp, link, '✓ Confirm adresa', 'Primiți acest email pentru că adresa a fost scrisă pe pagina unui copil din sKOOLplay. Dacă nu vă privește, îl puteți ignora.'), text: `${titlu}\n\nDacă dumneavoastră ați cerut, deschideți linkul (merge ${ZILE_CONFIRMARE} zile):\n${link}\n\nDacă nu, ignorați acest email.` });
 }
 /** Familia își scrie adresa (sau o ia din cererea de înscriere): pleacă emailul de confirmare. Cel mult 3 pe zi. */
@@ -379,7 +379,7 @@ async function rezumatEmail({ fortat = false } = {}) {
     const pagina = `${adresaSite()}${l.url}#notificari`;
     const opreste = `${adresaSite()}/email-familie/${jetonEmail(r.familie, r.email, 'o')}`;
     const es = E().esc;
-    const html = E().sablon(subject, `<p>Bună seara! Iată ce e nou azi pe pagina lui ${es(prenume)}:</p>${ns.map((n) => `<h3 style="margin:16px 0 4px;font-size:16px">${es(n.titlu)}</h3>${n.text ? `<div style="color:#344054;white-space:pre-line">${es(n.text)}</div>` : ''}`).join('')}
+    const html = E().sablon(subject, `<p>Bună seara! Iată ce e nou azi pe pagina copilului (${es(prenume)}):</p>${ns.map((n) => `<h3 style="margin:16px 0 4px;font-size:16px">${es(n.titlu)}</h3>${n.text ? `<div style="color:#344054;white-space:pre-line">${es(n.text)}</div>` : ''}`).join('')}
 <p style="margin-top:18px;color:#667085;font-size:13px">Nu mai vreți aceste emailuri? <a href="${es(opreste)}" style="color:#2563c9">Nu mai primesc emailuri</a>. Le puteți alege și de pe pagina copilului (🔔 Notificări → ✉️ Pe email).</p>`,
     pagina, 'Deschide pagina copilului', 'Primiți acest email pentru că ați confirmat adresa pe pagina copilului din sKOOLplay.');
     const text = `${subject}\n\n${ns.map((n) => `${n.titlu}${n.text ? `\n${n.text}` : ''}`).join('\n\n')}\n\nPagina copilului: ${pagina}\nNu mai primesc emailuri: ${opreste}`;
@@ -439,7 +439,7 @@ const plecareAnulata = (copilId, zi) => retrage(`plecare:c${Number(copilId)}:${z
 function raportCentru(r) {
   const x = copil(r.copil_id);
   if (!x) return null;
-  const titlu = x.tip === 'after_school' ? `🌙 Ziua lui ${x.prenume} la after-school` : `🌙 Ziua lui ${x.prenume} la grădiniță`;
+  const titlu = x.tip === 'after_school' ? `🌙 Ziua la after-school: ${x.prenume}` : `🌙 Ziua la grădiniță: ${x.prenume}`;
   return adauga(pentruCopil(x.id), 'raport', { cheie: `raport:c${x.id}:${r.zi}`, titlu, text: `${r.zi === aziRo() ? 'Raportul de azi' : `Raportul din ${ziRo(r.zi)}`} e gata: ce a făcut, două întrebări pentru drum și ${x.tip === 'after_school' ? '10 minute pentru acasă' : 'un joc de 5 minute pentru acasă'}.` });
 }
 

@@ -16,6 +16,9 @@ const zi = (s) => {
   return `${Number(z)}.${l}.${a}`;
 };
 
+/** Cererea se șterge singură în mai puțin de 31 de zile? (ziua o dă serverul: 6 luni de la închidere sau de la trimitere) */
+const curand = (c) => !!c.se_sterge_la && (new Date(`${c.se_sterge_la}T00:00:00Z`) - Date.now()) / 864e5 < 31;
+
 export async function inscrieriPagina(u) {
   if (u) ({ stare, B, app, t, pagina, card, nota, eroare, btn, link, dialog, mesaj, mergi, numeLuna } = u);
   const baza = `${B}/${stare.org.id}/inscrieri`;
@@ -92,7 +95,8 @@ export async function inscrieriPagina(u) {
     const deschisa = c.stare !== 'acceptata';
     return h('details', { class: 'g-card g-cerere', id: `cerere-${c.id}` },
       h('summary', {}, h('b', {}, `${c.prenume} ${c.nume}`), ' ', h('span', { class: `g-eticheta ${ETICHETA[c.stare]}` }, c.loc ? `${c.stare_text} · locul ${c.loc}` : c.stare_text),
-        h('div', { class: 'g-mic' }, [detalii, `trimisă pe ${zi(c.created_at)}`].filter(Boolean).join(' · '))),
+        h('div', { class: 'g-mic' }, [detalii, `trimisă pe ${zi(c.created_at)}`].filter(Boolean).join(' · ')),
+        curand(c) ? h('div', { class: 'g-mic g-sterge-curand' }, `🗑️ Se șterge singură pe ${zi(c.se_sterge_la)}${c.stare === 'acceptata' ? ' (copilul rămâne în grupă)' : ''}`) : null),
       h('div', { class: 'g-cerere-date' },
         h('p', {}, h('b', {}, c.parinte), c.telefon ? [' · 📞 ', h('a', { href: `tel:${c.telefon}` }, c.telefon)] : null, c.email ? [' · ✉️ ', h('a', { href: `mailto:${c.email}` }, c.email)] : null),
         c.mesaj ? h('p', { class: 'g-text g-citat' }, c.mesaj) : null,
@@ -168,7 +172,7 @@ export async function inscrieriPagina(u) {
     loc,
     !s.pornit && !r.cereri.length ? setari : null, // la început: întâi pornirea
     card(`📨 Cererile (${r.cereri.length})`, filtre, listaLoc,
-      h('p', { class: 'g-mic' }, `Cererile acceptate, respinse sau retrase se șterg singure după ${r.luni_pastrare} luni. Copiii acceptați rămân în grupă.`)),
+      h('p', { class: 'g-mic g-pastrare' }, `🧹 Cererile se șterg singure după ${r.luni_pastrare} luni: cele acceptate, respinse sau retrase la ${r.luni_pastrare} luni de la închidere, iar cele rămase deschise (nouă, contactată, pe lista de așteptare) la ${r.luni_pastrare} luni de la trimitere. Cu o lună înainte, cererea arată ziua în care se șterge. Copiii acceptați rămân în grupă.`)),
     lista,
     card('🪑 Locurile', fLoc),
     !s.pornit && !r.cereri.length ? null : setari);

@@ -89,7 +89,7 @@ function tabel(gr, luna) {
   };
 }
 /** Grupele din tabel: directorul și secretariatul pe toate, contabilitatea pe toate (doar citește). */
-const grupeleOrg = (g) => all('SELECT * FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY nume', g.id);
+const grupeleOrg = (g) => all(`SELECT * FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY ${G.ORDINE_GRUPE()}`, g.id);
 function grupaOrg(g, id) {
   const gr = one('SELECT * FROM gr_grupe WHERE id = ? AND org_id = ? AND activ = 1', Number(id), g.id);
   if (!gr) throw new HttpError(404, 'Grupa nu există.');
