@@ -24,6 +24,24 @@ export default [
     ],
   },
   {
+    id: 'gradinita-dosar-achizitie',
+    titlu: 'Cum cere grădinița de stat licența de la primărie (dosarul de achiziție)?',
+    roluri: ['director', 'contabilitate'],
+    pagini: [],
+    cuvinte: 'dosar achizitie primarie primar ordonator principal buget local adresa referat de necesitate justificare specificatii tehnice gdpr dpia oferta de pret bunuri si servicii finantare seap sicap licenta cumparare din ce bani',
+    pasi: [
+      'Pe prima pagină a portalului, la **📦 Dosarul de achiziție**, apăsați **📄 Deschide dosarul**: se deschide, într-o filă nouă, pagina de tipărit (A4). Același card îl găsiți și în **Biroul grădiniței** (🗂️) → **Panoul biroului** (🏠).',
+      'Sus: „🖨️ Tipărește” și **📦 Descarcă dosarul (.zip)** (același buton e și pe card). Arhiva are câte un fișier Word pentru fiecare model, de completat și de schimbat, și pagina întreagă.',
+      'Completați câmpurile galbene, „[de completat: …]”, și trimiteți primăriei adresa (01), cu justificarea (03) și specificațiile (04). Referatul primăriei (02) îl completează compartimentul ei de specialitate.',
+    ],
+    note: [
+      'Dosarul are: adresa grădiniței către primărie (cererea de includere în buget), referatul de necesitate al primăriei (compartimentul de specialitate → primar), justificarea utilității (activitățile cu grupa, observațiile și fișele de progres, legătura cu familiile, evidențele), specificațiile tehnice, protecția datelor (model) cu rezumatul evaluării de impact (DPIA), oferta de preț (model) și „Cum se plătește”.',
+      'Vine completat cu denumirea grădiniței, CIF-ul, codul SIIIR, județul și localitatea (și „Primăria …”), numărul de grupe, de copii și de educatoare. Nu conține numele copiilor.',
+      'Cardul îl văd directorul și contabilitatea unei grădinițe de stat cu biroul ei. La o grădiniță legată de o școală coordonatoare, licența o cumpără școala (dosarul ei e în biroul școlii); la o grădiniță privată cardul nu apare.',
+      'Prețul nu e trecut: oferta o cereți la contact@digitalitysmart.ro. Sunt modele de completat, nu documente oficiale: le verifică contabilul (și, la protecția datelor, un jurist).',
+    ],
+  },
+  {
     id: 'gradinita-scoala-coordonatoare',
     titlu: 'Cum leg grădinița de școala coordonatoare (structură arondată)?',
     roluri: ['director'],

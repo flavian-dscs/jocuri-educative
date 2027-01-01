@@ -64,6 +64,33 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 10. **Analiza pieței: „propune tu”.** Propunerea (01.01.2027): 1. dosarul de achiziție pentru școli și primării (îl folosim din 11 ianuarie, la marketing);
     2. registrul incidentelor, accidentelor și medicamentelor (grădiniță, after-school); 3. profilul de sprijin al elevului și „Fără grabă” în jocuri;
     apoi caietul de vacanță (înainte de vară) și panoul primăriei. Plata online ⚖️ și studiul de eficacitate mai târziu.
+   ✅ (val5e, după v150) **1. C-N1 📦 Dosarul de achiziție**: `server/dosar-achizitie.js` (pagina de tipărit A4 + arhiva .zip cu câte
+   un .docx pe model și `dosar-complet.html`, prin `server/office.js`, fără dependențe noi), `test/dosar-achizitie.test.js`. Școala: referatul
+   de necesitate, justificarea utilității (programa CP–IV, EN II/IV, evaluarea, ÎR și literația, PRIMII), specificațiile tehnice,
+   declarația GDPR (model) cu rezumatul DPIA, oferta de preț (model), „Cum se plătește”; primăria (grădinițele de stat): în plus adresa
+   grădiniței către primărie și referatul primăriei. În cont (directorul în „🔑 Licența școlii”; directorul și contabilitatea în Panoul
+   biroului, și la grădinița de stat; în portalul grădiniței pe prima pagină, modul încărcat la nevoie `public/js/centru/dosar-achizitie.js`),
+   completat cu denumirea, CIF, SIIIR, județul, localitatea, clasele/elevii/profesorii (grupele/copiii/educatoarele, fără nume) și licența;
+   public pe „Despre” (`/dosar-achizitie`, `?pentru=primarie`, `.zip`), fără date. Manual: `scoala-dosar-achizitie`, `birou-pagina`,
+   `gradinita-dosar-achizitie`.
+   Decizii: **prețul nu există în repo** (`date-furnizor.json` are `pret_*` goale, pachetele din `licente.js` au `pret` NULL): în ofertă
+   câmpul rămâne gol, „[de completat: …]”; dacă administratorul pune prețul la pachetul „O clasă” (Platformă → Licențe → Pachete), apare
+   singur, cu valoarea pe numărul de clase. La grădiniță nu există pachet, deci fără preț. Rolurile: directorul și contabilitatea (nu
+   secretariatul, nu profesorii); grădinița privată: refuzat (400), structura unei școli: fără card (o cumpără școala). Copia externă
+   criptată apare în specificații doar dacă e pornită (`BACKUP_S3_*`); fotografiile albumului sunt scrise ca neincluse în copii (decizia 2).
+   CPV propus 48190000-6 / 72268000-1 (din `docs/contract-scoli/14-intern-catalog-seap.md`), pragul de 270.120 lei (din
+   `11-intern-legislatie-si-verificari.md`).
+   - [ ] **De verificat de contabil:** pragul achiziției directe (270.120 lei fără TVA, Legea 98/2016 art. 7 alin. (5)) și dacă e nevoie de
+     contract scris; achiziția din catalogul SICAP (HG 395/2016 art. 43); codurile CPV; articolul bugetar din titlul 20; cum trece suma
+     la grădiniță (finanțarea de bază sau complementară de la primărie); plata în 30 de zile (Legea 72/2013); afirmația MEC despre plata
+     abonamentelor din finanțarea de bază (sursa din analiză, Edupedu); eligibilitatea în PRIMII.
+   - [ ] **De verificat de jurist:** declarația privind protecția datelor și rezumatul DPIA (modele); la grădiniță sunt și **alergiile
+     (date despre sănătate, art. 9 GDPR)** și fotografiile: DPIA grădiniței trebuie să le cuprindă; Anexa 5 a contractului nu are încă
+     raportul zilei (Anthropic), pe care Politica de confidențialitate îl are: de aliniat.
+   - [ ] **De hotărât / de completat de Flavian:** prețurile (pachetul „O clasă” și grădinița); **contractul (Anexa 1), catalogul SEAP
+     și pachetul din `licente.js` spun încă „O clasă” = 30 de elevi și 2 profesori, iar „Despre” spune „licență pe școală, pe numărul de
+     elevi”**, față de decizia 7 (un învățător + 25 de elevi); înscrierea în SICAP (dosarul spune „dacă pachetul nu apare încă, scrieți-ne”);
+     reprezentantul legal în declarație.
 
 ## 🏕️ Cercetaș: siguranța în natură, pe vârste (Flavian, 31.12.2026: „Hai să facem o secțiune de CERCETAȘ, cum să supraviețuiești în natură, cu sfaturi și clipuri și idei adaptate vârstei, la fel ca la ghicitori. La fel ca la desene, cu imagini sugestive.”)
 - ✅ Gata (nepublicat): `public/js/cercetas/` (nucleul `cercetas.mjs`, datele pe 8 niveluri în `date/`, piesele noi de desen `piese.mjs`, desenele `desene.mjs`, clipurile `clipuri.mjs`, Kooli `texte.mjs`, ecranele `ui.mjs`, `acasa.mjs`, `mici.mjs`, `tabla.mjs`, `parinte.mjs`), `server/cercetas.js`, `test/cercetas.test.js`. 38 de teme, 114 fișe (12–15 pe nivel: 3, 4, 5 ani, CP, I–IV), 139 de întrebări, 16 clipuri desenate (15–40 s), 8 idei „🌲 Cercetașul de weekend”.
@@ -238,8 +265,8 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   Biblie”, pornit de la început; directorul îl poate opri (v141). Lecțiile din programă (colindele la Muzică) rămân și atunci.
 - [x] Lecțiile „Tradiții românești → Sărbătorile anului” și întrebările de muzică/istorie cu Crăciunul, Paștele, Floriile, colindele
   (B-01): rămân; la școala care oprește comutatorul, jocurile nu mai pun aceste întrebări (v141).
-- [ ] Analiza pieței: `docs/analiza-piata/analiza-v139.md`. Primele 15 (ordinea recomandată): 1. dosarul de achiziție
-  pentru școli și primării; 2. abonamentul din prima de carieră; 3. tabăra și programul de vacanță (after-school);
+- [ ] Analiza pieței: `docs/analiza-piata/analiza-v139.md`. Primele 15 (ordinea recomandată): 1. ✅ dosarul de achiziție
+  pentru școli și primării (val5e, vezi deciziile lui Flavian din 01.01.2027, pct. 10); 2. abonamentul din prima de carieră; 3. tabăra și programul de vacanță (after-school);
   4. registrul incidentelor, accidentelor și medicamentelor; 5. pachetul „Școala după școală”/PRIMII; 6. profilul de sprijin
   al elevului și „Fără grabă” în jocuri; 7. poveștile pentru 5 și 6 ani; 8. caietul de vacanță; 9. plata online la grădinița
   privată și la after-school ⚖️; 10. studiul de eficacitate; 11. „Gata pentru clasa pregătitoare”; 12. panoul primăriei;

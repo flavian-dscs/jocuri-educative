@@ -3,6 +3,7 @@
 // Directorul semnează pontajul pe persoane și luni (✍️, semnătură internă); 🗄️ Documentele biroului: pe categorii și luni.
 import { api } from '../api.js';
 import { h, card, tile, table, pageHead, toast, confirmModal, formModal, fmtNum, fmtDate, fmtDateTime, ROLE_LABEL, LICENSE_LABEL } from '../ui.js';
+import { dosarAchizitie } from './licente.js';
 
 const LUNI = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
 const numeLuna = (l) => `${LUNI[Number(l.slice(5, 7)) - 1]} ${l.slice(0, 4)}`;
@@ -65,6 +66,8 @@ export async function birouPagina({ params }) {
           h('a', { class: 'btn', href: `/scoala/${orgId}/salarii`, 'data-link': '' }, '💶 Salarii (EduSAL)'),
           h('a', { class: 'btn', href: `/scoala/${orgId}/rapoarte`, 'data-link': '' }, '📊 Rapoarte'))
       : null,
+    // 📦 C-N1: directorul și contabilitatea (școala; grădinița de stat: varianta pentru primărie)
+    ['director', 'contabilitate', 'superadmin'].includes(info.role) && !(gr && info.org.privat) ? card(null, dosarAchizitie(orgId, { primarie: !!gr })) : null,
     reg && reg.termene.length
       ? card('⏰ Termene din registru', table([
           { label: 'Nr.', render: (t) => t.numar },

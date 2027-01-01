@@ -464,6 +464,27 @@ export default [
     ],
   },
   {
+    id: 'scoala-dosar-achizitie',
+    titlu: 'Cum cumpără școala licența din buget (dosarul de achiziție)?',
+    roluri: ['director', 'contabilitate'],
+    pagini: ['/scoala/:orgId', '/scoala/:orgId/birou'],
+    cuvinte: 'dosar achizitie referat de necesitate justificare specificatii tehnice caiet de sarcini gdpr dpia oferta de pret buget bunuri si servicii finantare de baza primii seap sicap catalog achizitie directa primarie contabil din ce bani cumparare licenta',
+    pasi: [
+      'Directorul: Meniu → **🏠 Panoul școlii** → cardul **🔑 Licența școlii**, la **📦 Dosarul de achiziție**. Contabilitatea (și directorul): Meniu → **🗂️ Biroul școlii** → **🏠 Panoul biroului**, cardul **📦 Dosarul de achiziție**.',
+      'Apăsați **„📄 Deschide dosarul”**: se deschide, într-o filă nouă, pagina de tipărit (A4), cu toate modelele. Sus: **„🖨️ Tipărește”**, **„📦 Descarcă dosarul (.zip)”** și **„🏛️ Varianta pentru primărie”** (dacă primăria cumpără pentru școală).',
+      'Sau apăsați direct **„📦 Descarcă dosarul (.zip)”**: arhiva are câte un fișier Word pentru fiecare model (de completat și de schimbat) și pagina întreagă, de tipărit.',
+      'Completați câmpurile galbene, **[de completat: …]**, verificați restul cu contabilul și semnați.',
+    ],
+    note: [
+      'Dosarul are: referatul de necesitate (compartimentul solicitant → director), justificarea utilității pentru procesul educațional (programa CP–IV, Evaluarea Națională II și IV, evaluarea, remedierea, PRIMII), specificațiile tehnice, declarația privind protecția datelor (model) cu rezumatul evaluării de impact (DPIA), oferta de preț (model) și „Cum se plătește” (finanțarea de bază la „Bunuri și servicii”, PRIMII, alte proiecte, achiziția directă, catalogul SEAP/SICAP, pașii ALOP).',
+      'Vine completat cu ce știe aplicația: denumirea școlii, CIF-ul, codul SIIIR, județul și localitatea, numărul de clase, de elevi și de profesori, licența de acum. Nu conține datele altei școli și nici numele elevilor.',
+      'Licența se socotește pe clasă: o clasă = un învățător și 25 de elevi. Prețul apare doar dacă e stabilit în ofertă; altfel câmpul rămâne gol. Oferta fermă o cereți la contact@digitalitysmart.ro.',
+      'Sunt **modele de completat**, nu documente oficiale. Pragurile și articolele bugetare le verifică contabilul; declarația privind protecția datelor, un jurist.',
+      'Aceleași modele, fără datele școlii, sunt și pe pagina publică „Despre sKOOLplay” (de dat unei școli care încă nu are cont).',
+      'Secretariatul și profesorii nu au dosarul în pagină.',
+    ],
+  },
+  {
     id: 'scoala-setari',
     titlu: 'Cum aleg vacanța intersemestrială, ce văd elevii la provocarea zilei și dacă apar sărbătorile religioase?',
     roluri: ['director'],

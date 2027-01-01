@@ -73,6 +73,10 @@ aplicația.”
    - Licența și limitele: elevi, locuri de profesor
      - directorul care nu predă e gratuit;
      - personalul nu ocupă locuri.
+   - 📦 Dosarul de achiziție (C-N1, după v150, nepublicat): modelele pentru cumpărarea licenței din buget (referatul, justificarea,
+     specificațiile, protecția datelor cu rezumatul DPIA, oferta, cum se plătește), completate din cont; la director în cardul
+     „🔑 Licența școlii”, la director și contabilitate în Panoul biroului; varianta pentru primărie; varianta publică pe „Despre”
+     (`/dosar-achizitie`). Arhiva .zip: câte un .docx pe model + pagina de tipărit (`scoala-dosar-achizitie`, `birou-pagina`)
    - Profesori și personal: adăugare, roluri, resetarea parolei, scoaterea din școală
    - Clasele: crearea, învățătorul/dirigintele, profesorii la clasă
    - Elevii: adăugare, import, coduri de intrare, mutarea între clase
@@ -200,6 +204,9 @@ aplicația.”
     ciornele rămân până la 1 septembrie de după anul școlar următor plecării, anunțul cu 45 de zile înainte (familia pe email
     și pe linkul copilului, directorul pe email și în portal), ștergerea la cel puțin 30 de zile după anunț, arhiva .zip pentru
     familie și pentru grădiniță (`gradinita-plecati`, `gradinita-arhiva-parinte`; și în `gradinita-copii-excel`, `gradinita-acorduri`)
+    după v150 (nepublicat, C-N1): 📦 dosarul de achiziție pentru primărie, la grădinița de stat cu biroul ei (director, contabilitate):
+    adresa către primărie, referatul primăriei, justificarea, specificațiile, protecția datelor, oferta și plata, completate cu
+    grădinița, grupele și copiii (fără nume), pe prima pagină și în Panoul biroului (`gradinita-dosar-achizitie`)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138), notificările familiei (v138),
     tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138), înscrierile online și lista de așteptare (v138), 🎓 cluburile pe săptămâni (`after-school-cluburi`, v139);

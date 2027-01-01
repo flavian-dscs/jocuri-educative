@@ -340,6 +340,19 @@ async function filaPachete() {
   return card(null, h('div', {}, h('div', { class: 'licente-filtre' }, h('p', { class: 'muted small', style: { margin: 0, flex: 1 } }, 'Pachetele apar în formularul „Acordă o licență” și la generarea codurilor. Un pachet ascuns nu mai apare acolo.'), h('button', { class: 'btn btn-sm btn-primary', onclick: () => formular() }, '+ Pachet nou')), lista));
 }
 
+// ---------- 📦 Dosarul de achiziție (C-N1): modelele pentru cumpărarea licenței din buget (server/dosar-achizitie.js) ----------
+export function dosarAchizitie(orgId, { primarie = false } = {}) {
+  const baza = `/api/orgs/${orgId}/dosar-achizitie`;
+  return h('div', { class: 'dosar-achizitie' },
+    h('b', {}, '📦 Dosarul de achiziție'),
+    h('div', { class: 'muted small' }, primarie
+      ? 'Modele de completat, ca primăria să cumpere licența din buget: adresa grădiniței către primărie, referatul de necesitate, justificarea utilității, specificațiile tehnice, protecția datelor, oferta de preț și cum se plătește. Vin completate cu datele grădiniței.'
+      : 'Modele de completat, ca școala să cumpere licența din buget: referatul de necesitate, justificarea utilității, specificațiile tehnice, protecția datelor, oferta de preț și cum se plătește. Vin completate cu datele școlii.'),
+    h('div', { class: 'actions', style: { marginTop: '6px' } },
+      h('a', { class: 'btn btn-sm', href: baza, target: '_blank', rel: 'noopener' }, '📄 Deschide dosarul'),
+      h('a', { class: 'btn btn-sm', href: `${baza}.zip` }, '📦 Descarcă dosarul (.zip)')));
+}
+
 // ---------- Cardul directorului: licența școlii și activarea cu un cod ----------
 export function cardLicentaScoala(orgId, { laActivare } = {}) {
   const corp = h('div', { class: 'stack' }, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
@@ -371,6 +384,7 @@ export function cardLicentaScoala(orgId, { laActivare } = {}) {
       h('div', {}, h('b', {}, '🎟️ Aveți un cod de licență?'), h('div', { class: 'muted small' }, 'Scrieți-l aici. Dacă școala are deja o licență activă, cea nouă începe după ea, așa că nu pierdeți nicio zi.')),
       form,
       h('div', { class: 'muted small' }, 'Pentru o licență nouă sau o ofertă: ', h('a', { href: 'mailto:contact@digitalitysmart.ro' }, 'contact@digitalitysmart.ro')),
+      dosarAchizitie(orgId),
     ].filter(Boolean));
   };
   incarca().catch((e) => corp.replaceChildren(h('p', { class: 'form-error' }, e.message)));

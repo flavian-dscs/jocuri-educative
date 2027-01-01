@@ -45,6 +45,7 @@ export default [
       'Sus: licența școlii, numărul de elevi, de clase și de profesori.',
       'Clasele cele mai active și lista personalului.',
       'La director și la secretariat, „⏰ Termene din registru”: documentele din registrul de intrări-ieșiri al căror termen vine în 7 zile sau a trecut și care încă nu au răspuns.',
+      'La director și la contabilitate, cardul **📦 Dosarul de achiziție**: modelele pentru cumpărarea licenței din buget (vedeți articolul „Cum cumpără școala licența din buget (dosarul de achiziție)?”).',
       'Scurtături, în aceleași grupuri ca meniul: la Biroul școlii, **⏱️ Pontajul**, **🗄️ Documentele biroului**, **📒 Registrul de intrări-ieșiri** și **📄 Adeverințe pentru elevi** (directorul și secretariatul) și **📁 Documentele proiectului**; la Contabilitate, **🕐 Plata cu ora**, **🧾 ALOP și CFP**, **📑 Bugetul și CAB**, **💸 Plăți (OPME)**, **📅 Forexebug**, **💶 Salarii (EduSAL)** și **📊 Rapoarte**.',
     ],
   },

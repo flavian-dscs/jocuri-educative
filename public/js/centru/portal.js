@@ -364,11 +364,13 @@ function acasa() {
     AS && stare.info.poate.personal ? familiiAcasa() : null,
     !AS && stare.info.poate.personal && !info.gradinita.privat ? scoalaCoordonatoare() : null,
     !AS && stare.info.poate.personal && !info.gradinita.prin_scoala ? tipGradinita() : null,
+    dosar(),
     stare.eu.user.is_superadmin ? cardDemo() : null,
   );
 }
 
 /** ⏰ „Nu au ajuns încă” (sosire-ora.js, încărcat la nevoie): cardul rămâne ascuns cât nu e nimeni de arătat. */
+const dosar = () => { const d = h('div'); import('./dosar-achizitie.js').then((m) => m.card(d, unelte())).catch(() => {}); return d; }; // 📦 C-N1
 function nuAuAjuns() {
   const loc = h('section', { class: 'g-card g-alerta-card', hidden: true, 'aria-live': 'polite' });
   import('./sosire-ora.js').then((m) => m.cardNuAuAjuns(loc, unelte())).catch(() => {});
@@ -978,7 +980,7 @@ async function saptamanaPagina(id) {
 }
 
 /** 🖥️ Arată copiilor (ideea zilei pe tot ecranul); ziua implicită: azi (luni–vineri), altfel luni. */
-// 🎲 jocul grupei: întrebările zilei și jocurile noi (ordonează, sortează, modelul, memorie), toată grupa sau două echipe (public/js/centru/joc-grupa.js)
+// 🎲 jocul grupei: întrebările zilei și jocurile noi, toată grupa sau două echipe (joc-grupa.js)
 const ziSapt = () => new Date(`${stare.info.zi}T12:00:00Z`).getUTCDay(); // ziua de azi la grădiniță (ora României), nu a calculatorului
 async function jocGrupa(saptamana, zi, nivel, poveste) {
   const azi = ziSapt();
