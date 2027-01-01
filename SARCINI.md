@@ -38,6 +38,20 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     minutele pe zi trec în limita școlarului (5 → 10, minimul de acolo; o limită pusă deja rămâne); joaca liberă și povestea de
     noapte de la cei mici nu se mută (la școlari au setările lor).
 
+## 🗳️ Decizii Flavian (01.01.2027, după v150)
+1. **Reînscrierea pentru anul următor: da, o pornește centrul** (grădinița, after-school-ul), cu termenul ales de centru.
+2. **Discul serverului: îl mărim, dar nu acum.** Până atunci rămâne limita albumului de 200 MB pe centru; pozele nu intră încă în copiile de siguranță.
+3. **Pagina de confidențialitate** (album, păstrarea datelor): o citește un jurist (de făcut de Flavian).
+4. **Tura de preluare: „nu era la școală” trimite notificare familiei**: „Copilul nu a fost la școală azi”.
+5. **Barza și zimbrul din Muzeu: da, mai tare** (ca lupul și albina).
+6. **PRIMII „Documente generate”: da, se deschide pentru școli.**
+7. **Licența pentru școli: o clasă = un învățător + 25 de elevi** (confirmat).
+8. **Statisticile: copilul nu se numără separat** (confirmat).
+9. **SEO și cele 10 clipuri până pe 10 ianuarie: da.**
+10. **Analiza pieței: „propune tu”.** Propunerea (01.01.2027): 1. dosarul de achiziție pentru școli și primării (îl folosim din 11 ianuarie, la marketing);
+    2. registrul incidentelor, accidentelor și medicamentelor (grădiniță, after-school); 3. profilul de sprijin al elevului și „Fără grabă” în jocuri;
+    apoi caietul de vacanță (înainte de vară) și panoul primăriei. Plata online ⚖️ și studiul de eficacitate mai târziu.
+
 ## 🏕️ Cercetaș: siguranța în natură, pe vârste (Flavian, 31.12.2026: „Hai să facem o secțiune de CERCETAȘ, cum să supraviețuiești în natură, cu sfaturi și clipuri și idei adaptate vârstei, la fel ca la ghicitori. La fel ca la desene, cu imagini sugestive.”)
 - ✅ Gata (nepublicat): `public/js/cercetas/` (nucleul `cercetas.mjs`, datele pe 8 niveluri în `date/`, piesele noi de desen `piese.mjs`, desenele `desene.mjs`, clipurile `clipuri.mjs`, Kooli `texte.mjs`, ecranele `ui.mjs`, `acasa.mjs`, `mici.mjs`, `tabla.mjs`, `parinte.mjs`), `server/cercetas.js`, `test/cercetas.test.js`. 38 de teme, 114 fișe (12–15 pe nivel: 3, 4, 5 ani, CP, I–IV), 139 de întrebări, 16 clipuri desenate (15–40 s), 8 idei „🌲 Cercetașul de weekend”.
 - ✅ Acasă (6–10 ani): la jocuri, „🏕️ Cercetaș” (nivelul clasei și cel de dinainte); la /mici, căsuța 🏕️ (încărcată doar la deschidere, cu întrebări cu desene); în zona părintelui, cardul „🏕️ Cercetașul de weekend” cu „✓ Am făcut-o”; la școală, „🏕️ Cercetaș” pe tablă (`/clasa/:id/cercetas`). Manual: `familie-cercetas`, `clasa-cercetas`.
@@ -1199,6 +1213,7 @@ Un singur modul, `public/games/shared/formate.js` (încărcat la cerere de `joc.
   ridica la −3 dB cu ffmpeg `loudnorm`/`volume`, fără sunet nou; nu am schimbat fișierele).
   ✅ Flavian (01.01.2027): „Da”. Ridicate la ~−20 LUFS, ca balena și pinguinul (lupul +7,9 dB, albina +16 dB cu limitator la −1,5 dB);
   originalele păstrate deoparte. De știut: barza (−38 LUFS) și zimbrul (−38 LUFS) sunt la fel de încete; neschimbate, de întrebat Flavian.
+  ✅ Flavian (01.01.2027, după v150): „Da” și la barză și zimbru. Ridicate de la −38 la ~−20/−22 LUFS (+18 dB, limitator); originalele păstrate deoparte.
 - [x] **Hotărât de Flavian (29.12.2026)**: butoanele de mișcare și fără programul pe an: **„Da”**. Făcut: pe pagina grupei,
   banda **🤸 Pauză de mișcare** (🐸 Mișcă-te ca…, 🗿 Statuile) apare imediat, la orice grupă, și e înlocuită de „Azi la grupă”
   când se încarcă programul (care are aceleași butoane); dacă programul nu se încarcă, banda rămâne. La after-school, aceleași două
