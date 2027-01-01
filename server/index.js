@@ -146,6 +146,8 @@ function createApp() {
   const licente = require('./licente');
   app.use('/api/platform', licente.admin); // pachete, coduri de activare, acordare și prelungire de licențe
   app.use('/api', licente.scoala); // directorul: licența școlii și activarea cu cod
+  const dosar = require('./dosar-achizitie');
+  app.use('/api', dosar.router); // 📦 dosarul de achiziție al unității (directorul, contabilitatea), completat din cont
   const sezon = require('./sezon');
   app.use('/api', sezon.pub); // ce temă de sezon arată paginile (fără cont)
   app.use('/api/platform', sezon.admin);
@@ -279,6 +281,7 @@ function createApp() {
       if (!areCheie(vociR2.chei, k)) return next();
       res.set('Cache-Control', 'public, max-age=86400').redirect(302, vociR2.url + req.path);
     });
+  app.use(dosar.pub); // 📦 dosarul de achiziție, varianta publică (pagina „Despre”), fără date de unitate
   app.use(require('./routes/email-familie')); // ✉️ linkurile din emailurile familiilor: confirmă adresa / nu mai primesc
   // paginile fără cont: tema elevului și pagina părinților
   app.get(/^\/verifica\/[A-Za-z0-9-]{4,20}\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'verifica.html')));
