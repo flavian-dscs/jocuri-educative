@@ -120,6 +120,7 @@ router.post('/inscriere', (req, res) => {
   if (!req.body?.acord) throw new HttpError(400, 'Bifați că sunteți de acord cu Termenii și Politica de confidențialitate.');
   if (one('SELECT 1 AS x FROM parents WHERE email = ?', e)) throw new HttpError(409, 'Există deja un cont cu acest email. Intrați în cont.');
   const id = Number(run("INSERT INTO parents (email, name, password_hash, acord_la) VALUES (?, ?, ?, datetime('now'))", e, name, hashPassword(req.body.password)).lastInsertRowid);
+  require('../sursa-cont').salveaza('parents', id, req.body?.sursa); // 📣 codul UTM al linkului și „De unde ați aflat de noi?”
   Pl.probaLaInscriere(id); // 🎁 7 zile de Premium gratuit (doar după lansare)
   gresit(ki, 60 * 60e3); // numărăm conturile făcute, nu doar încercările greșite
   deschideSesiune(res, id);
@@ -227,6 +228,12 @@ router.get('/google/callback', async (req, res) => {
   }
   deschideSesiune(res, p.id);
   inapoi();
+});
+
+/** 📣 Contul făcut cu Google: pagina trimite, la întoarcere, codul UTM și răspunsul ales înainte (o singură dată). */
+router.post('/sursa', (req, res) => {
+  const p = cont(req);
+  res.json({ ok: require('../sursa-cont').dupaGoogle(p.id, req.body?.sursa) });
 });
 
 // ---------- PIN ----------

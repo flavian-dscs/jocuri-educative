@@ -2,6 +2,7 @@
 // linkul de invitație pentru colegi (până la 6 învățători), confirmarea emailului și cardul perioadei gratuite.
 import { api } from '../api.js';
 import { h, card, toast, fieldEl, formValues, fmtDate } from '../ui.js';
+import { intrebareDeUnde, utmSalvat, uitaSursa } from '../de-unde.js';
 
 let CONFIG = null;
 export const configScoli = async () => (CONFIG ||= await api.get('/scoli/config'));
@@ -136,6 +137,7 @@ export async function inscrierePagina({ gata, autPage }) {
     ]);
   }
   const scoala = alegeScoala(cfg);
+  const deUnde = intrebareDeUnde('scoala'); // 📣 opțional; pleacă odată cu contul, împreună cu codul UTM al linkului
   const err = h('div', { class: 'form-error', role: 'alert' });
   const buton = h('button', { class: 'btn btn-primary btn-lg btn-block', type: 'submit' }, `🚀 Încep cele ${cfg.zile} de zile gratuite`);
   const form = h('form', { class: 'form sc-form' },
@@ -148,6 +150,7 @@ export async function inscrierePagina({ gata, autPage }) {
     h('h3', {}, 'Datele dumneavoastră'),
     h('p', { class: 'muted small' }, 'Ca să vă putem ajuta la început și să vă anunțăm înainte de finalul perioadei gratuite.'),
     ...campuriPersoana(cfg),
+    deUnde.el,
     err,
     buton);
   form.addEventListener('submit', async (e) => {
@@ -156,7 +159,8 @@ export async function inscrierePagina({ gata, autPage }) {
     try {
       const s = scoala.valoare();
       buton.disabled = true;
-      await api.post('/inscriere-scoala', { ...formValues(form), ...s, acord: !!form.querySelector('[name=acord]').checked });
+      await api.post('/inscriere-scoala', { ...formValues(form), ...s, acord: !!form.querySelector('[name=acord]').checked, sursa: deUnde.valoare() });
+      uitaSursa();
       toast('Bun venit! Școala are acum contul gratuit. Începeți prin a adăuga clasa.');
       gata();
     } catch (ex) {
@@ -185,7 +189,8 @@ export async function alaturaPagina(token, { gata, autPage }) {
   const trimite = async (date) => {
     err.textContent = '';
     try {
-      await api.post(`/alatura-te/${encodeURIComponent(token)}`, date);
+      await api.post(`/alatura-te/${encodeURIComponent(token)}`, { ...date, sursa: utmSalvat() });
+      uitaSursa();
       toast(`Bun venit în ${d.scoala}! Începeți prin a vă adăuga clasa.`);
       gata();
     } catch (ex) {

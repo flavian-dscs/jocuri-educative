@@ -130,7 +130,7 @@ export function copil(o) {
       loc.replaceChildren(h('div', { class: 'm-gata-copil' },
         a ? h('div', { class: 'm-gata-azi' },
           h('div', { class: 'm-azi-mare', 'aria-hidden': 'true' }, a.emoji),
-          h('p', { class: 'm-text-parinte' }, `Azi: ${a.titlu}. ${a.cum[0]}`),
+          h('p', { class: 'm-text-parinte' }, `Azi: ${a.titlu}${/[.?!…]$/.test(a.titlu) ? '' : '.'} ${a.cum[0]}`),
           h('div', { class: 'm-azi-activitati' },
             joc && casuteDeschise() ? h('button', { class: `m-joc-joaca c-${joc.casuta}`, type: 'button', 'aria-label': joc.eticheta,
               onclick: () => deschide(joc.casuta, () => copil(o), joc.deschide ? { deschide: joc.deschide } : {}) }, joc.ic) : null,

@@ -926,13 +926,30 @@ const SCURT_CARLIG = { timp_gata: '⏰ minutele gata', card_plan: '⭐ cardul pl
 const numeSectiune = (s) => NUME_SECTIUNI[s] || (s.includes('/') ? h('code', {}, '/' + s) : s);
 const ascunde = (e) => String(e || '').replace(/^(.{2})[^@]*(@.*)$/, '$1***$2');
 
+// 📣 De unde vin conturile noi (server/sursa-cont.js): codul UTM din linkul reclamei și răspunsul la „De unde ați aflat de noi?”
+function cardSurse(su) {
+  const coloane = (numeRand, gol) => [
+    { label: numeRand, render: (x) => h('div', {}, x.cheie === null ? h('span', { class: 'muted' }, gol) : h('b', {}, x.nume || x.cheie), x.detalii.length ? h('div', { class: 'muted small' }, x.detalii.map((d) => `${d.text} (${d.n})`).join(' · ')) : null) },
+    { label: 'Familii', class: 'num', render: (x) => fmtNum(x.familie) },
+    { label: 'Școli', class: 'num', render: (x) => fmtNum(x.scoala) },
+    { label: 'Centre', class: 'num', render: (x) => fmtNum(x.centru) },
+    { label: `Ultimele ${su.zile} zile`, class: 'num', render: (x) => h('b', {}, fmtNum(x.perioada)) },
+    { label: 'De la început', class: 'num', render: (x) => fmtNum(x.total) },
+  ];
+  return card('📣 De unde vin conturile noi', h('div', {},
+    h('p', { class: 'muted' }, `Conturi noi în ultimele ${su.zile} zile: ${fmtNum(su.conturi.perioada)} (de la început: ${fmtNum(su.conturi.total)}). Sursa e codul UTM din linkul postării sau al reclamei (utm_source; dedesubt, campaniile), păstrat doar în fila browserului până la crearea contului, fără cookie. Răspunsul „De unde ați aflat de noi?” e opțional. Fără conturile demo.`),
+    table(coloane('Sursa (UTM)', 'Fără cod UTM'), su.surse, { empty: 'Niciun cont încă.' }),
+    h('h4', { style: { margin: '16px 0 6px' } }, 'De unde ați aflat de noi?'),
+    table(coloane('Răspunsul', 'Fără răspuns'), su.raspunsuri, { empty: 'Niciun cont încă.' })));
+}
+
 export async function statistici() {
   const cont = h('div', {}, h('p', { class: 'muted se-incarca' }, 'Se încarcă…'));
   let zile = 30;
   const alege = h('div', { class: 'actions' }, ...[7, 30, 90].map((z) => h('button', { class: `btn btn-sm ${z === zile ? 'btn-primary' : ''}`, onclick: () => ((zile = z), load()) }, `Ultimele ${z} zile`)));
   async function load() {
     alege.querySelectorAll('button').forEach((b) => b.classList.toggle('btn-primary', b.textContent.includes(` ${zile} `)));
-    const r = await api.get(`/platform/statistici?zile=${zile}`);
+    const [r, su] = await Promise.all([api.get(`/platform/statistici?zile=${zile}`), api.get(`/platform/statistici/surse?zile=${zile}`).catch(() => null)]);
     const pr = r.produse.map((p) =>
       card(p.nume, h('div', {},
         h('div', { class: 'tiles' }, tile('Utilizatori activi', fmtNum(p.activi), 'conturi diferite în perioadă'), tile('Deschideri', fmtNum(p.deschideri), 'aceeași persoană: o dată la 10 minute')),
@@ -973,7 +990,7 @@ export async function statistici() {
         r.familii,
         { empty: 'Nicio familie nu a văzut încă o ofertă în perioada aleasă.' },
       )));
-    cont.replaceChildren(...pr, carlige, familii);
+    cont.replaceChildren(...(su ? [cardSurse(su)] : []), ...pr, carlige, familii);
   }
   load().catch((e) => cont.replaceChildren(h('p', { class: 'muted' }, `Nu s-au putut încărca: ${e.message}`)));
   return h('div', {},

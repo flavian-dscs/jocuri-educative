@@ -17,6 +17,7 @@ const { db, one, all, run, tx, log } = require('./db');
 const { HttpError, requireUser, hashPassword, validatePassword, createSession, orgRole, isOrgAdmin, requireOrgMember } = require('./auth');
 const { str, email: emailValid } = require('./validate');
 const E = require('./email');
+const SC = require('./sursa-cont'); // 📣 de unde vin conturile noi (UTM + „De unde ați aflat de noi?”)
 
 const ZILE_GRATUIT = 45;
 const MAX_INVATATORI = 6; // pe școală (cod SIIIR), în perioada gratuită
@@ -231,6 +232,7 @@ pub.post('/inscriere-scoala', async (req, res) => {
     const u = run("INSERT INTO users (email, name, phone, functie, password_hash, must_change_password, acord_la) VALUES (?, ?, ?, ?, ?, 0, datetime('now'))", email, nume, tel, functie, hashPassword(b.parola));
     const userId = Number(u.lastInsertRowid);
     run("INSERT INTO org_members (org_id, user_id, role) VALUES (?, ?, 'director')", orgId, userId);
+    SC.salveaza('users', userId, b.sursa); // 📣 codul UTM al linkului și „De unde ați aflat de noi?”
     log(userId, orgId, 'școală înscrisă gratuit', { scoala: numeScoala, localitate, judet, 'cod SIIIR': scoala?.c || '(nu e în listă)', CIF: cif || '' });
     return { userId, orgId };
   });
@@ -394,6 +396,7 @@ pub.post('/alatura-te/:token', (req, res) => {
       const id = Number(u.lastInsertRowid);
       run("INSERT INTO org_members (org_id, user_id, role) VALUES (?, ?, 'profesor')", i.org_id, id);
       run("UPDATE invitatii_scoala SET folosita_la = datetime('now'), folosita_de = ? WHERE token_hash = ?", id, i.token_hash);
+      SC.salveaza('users', id, b.sursa, { implicit: 'invitatie' }); // 📣 a venit cu linkul unui coleg
       return id;
     });
     createSession(res, userId);

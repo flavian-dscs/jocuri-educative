@@ -505,6 +505,24 @@ export default [
     ],
   },
   {
+    id: 'scoala-incercati-gratuit',
+    titlu: 'Cum înscriu școala gratuit („Încercați gratuit”)?',
+    roluri: ['director', 'profesor'],
+    pagini: [],
+    cuvinte: 'incercati gratuit inscriere scoala cont nou 45 de zile perioada gratuita judet localitate de unde ati aflat',
+    pasi: [
+      'Pe pagina de autentificare, apăsați **„Încercați gratuit”** (adresa www.jocuri.dscs.ro/incercati-gratuit).',
+      'Alegeți **Județul**, apoi localitatea și școala din listă. Dacă nu o găsiți, apăsați **„Adaug școala mea”** și scrieți numele, localitatea și CIF-ul.',
+      'Scrieți **Numele și prenumele**, alegeți **Funcția**, apoi **Email**, **Telefon** și o parolă de cel puțin 8 caractere.',
+      'Dacă vreți, la „De unde ați aflat de noi?” atingeți un răspuns (Facebook, Instagram, TikTok, Google, de la un coleg, inspectorat / CCD, de la școală sau Altceva). Întrebarea este opțională.',
+      'Bifați acordul cu Termenii și Politica de confidențialitate, apoi apăsați butonul cu cele 45 de zile gratuite.',
+    ],
+    note: [
+      'Cine face contul devine administratorul școlii în sKOOLplay. Colegii intră apoi cu linkul de invitație (vedeți articolul despre chemarea unui coleg în perioada gratuită).',
+      'Dacă ați ajuns la noi dintr-o postare sau dintr-o reclamă, codul campaniei din link (de exemplu „utm_source=facebook”) se păstrează doar în fila deschisă, fără cookie, și se salvează în cont odată cu el, împreună cu răspunsul la „De unde ați aflat de noi?”. Colegii care vin cu linkul de invitație nu primesc întrebarea: știm că i-a chemat un coleg.',
+    ],
+  },
+  {
     id: 'scoala-coleg-perioada-gratuita',
     titlu: 'Cum chem un coleg din școală în perioada gratuită?',
     roluri: ['director', 'profesor'],

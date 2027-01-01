@@ -11,6 +11,7 @@ export default [
     pasi: [
       'Deschideți aplicația sKOOLplay pentru acasă și rămâneți la **Cont nou**.',
       'Scrieți **Numele dumneavoastră**, **Email** și **Parola** (cel puțin 8 caractere).',
+      'Dacă vreți, la „De unde ați aflat de noi?” atingeți un răspuns (Facebook, Instagram, TikTok, Google, de la învățătoare, de la alt părinte, de la școală sau Altceva). Întrebarea este opțională.',
       'Bifați că sunteți de acord cu Termenii și cu Politica de confidențialitate.',
       'Apăsați **Creează contul**.',
       'Alegeți un PIN de 4 cifre pentru zona părintelui (copiii nu-l știu).',
@@ -26,6 +27,7 @@ export default [
       'Dacă vedeți butonul **Continuă cu Google**, puteți intra și cu contul Google (în aplicația instalată pe telefon se intră cu email și parolă).',
       'Copilul are deja cont la școală? În zona părintelui, apăsați **Adaugă-l cu linkul de la învățător** (vedeți și articolul despre legarea de școală).',
       'Ați uitat parola? Pe ecranul de intrare, la **Am deja cont**, apăsați **Am uitat parola**: primiți pe email un link pentru o parolă nouă.',
+      'Dacă ați ajuns la noi dintr-o postare sau dintr-o reclamă, codul campaniei din link (de exemplu „utm_source=facebook”) se păstrează doar în fila deschisă, fără cookie, și se salvează în cont odată cu el, împreună cu răspunsul la „De unde ați aflat de noi?”. Le folosim doar numărate, ca să știm ce postări ajută familiile să ne găsească.',
     ],
   },
   {

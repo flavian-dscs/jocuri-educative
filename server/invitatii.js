@@ -136,6 +136,7 @@ pub.post('/invitatie/:token', (req, res) => {
     const u = run("INSERT INTO users (email, name, phone, password_hash, must_change_password, acord_la) VALUES (?, ?, ?, ?, 0, datetime('now'))", i.email, nume, tel, hashPassword(b.parola));
     const id = Number(u.lastInsertRowid);
     run("INSERT INTO org_members (org_id, user_id, role) VALUES (?, ?, 'director')", orgId, id);
+    require('./sursa-cont').salveaza('users', id, b.sursa, { implicit: 'invitatie' }); // 📣 a venit cu invitația unui coleg
     run("UPDATE invitatii SET folosita_la = datetime('now'), org_noua = ? WHERE token = ?", orgId, i.token);
     log(id, orgId, 'școală creată din invitație', { scoala, 'invitat de': one('SELECT name FROM users WHERE id = ?', i.de_la)?.name || '' });
     return id;
