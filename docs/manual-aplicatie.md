@@ -1677,6 +1677,7 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
   de pe sărbătorile legale pe următoarea zi lucrătoare. Pentru fiecare perioadă: depus / validat / respins (cu numărul și motivul); alerte pentru întârzieri și
   termenele din următoarele 5 zile. Reconcilierea: plățile din ALOP pe lună, sursă și articol, lângă sumele
   raportate, cu diferențele în roșu. Articole noi: `birou-forexebug-calendar`, `birou-forexebug-reconciliere`.
+  În ianuarie pagina se deschide pe anul trecut (termenele pe decembrie și cele anuale); din februarie, pe anul în curs (v150).
 - **💶 Salarii (EduSAL)**: variabilele lunii pe persoane (concediu de odihnă, medical, fără plată, absențe, modificări de
   spor și de încadrare; orele PCO aprobate apar singure). Luna: în lucru → trimisă contabilității → preluată în EduSAL
   (blocată; se poate redeschide). Statul primit din EduSAL se lipește ca tabel (Nume; Brut; Net; Ore PCO; Zile CO;

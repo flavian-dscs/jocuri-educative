@@ -36,7 +36,7 @@ test('Forexebug: calendar, depuneri, reconciliere, drepturi', async () => {
     const cont = await intra('contabil@scoala-demo.ro');
     const sec = await intra('secretariat@scoala-demo.ro');
     const prof = await intra('profesor@scoala-demo.ro');
-    const an = new Date().getFullYear();
+    const an = require('../server/routes/forexebug').anDeLucru(); // anul deschis implicit (în ianuarie, anul trecut)
     const { termen } = require('../server/routes/forexebug');
     assert.equal(termen(2026, 12, 5), '2026-12-07', 'sâmbăta trece pe luni');
     assert.equal(termen(2027, 2, 31), '2027-03-01', 'ultima zi a lunii, apoi prima zi lucrătoare');
