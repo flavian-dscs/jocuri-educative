@@ -347,6 +347,7 @@ if (require.main === module) {
   require('./copii-siguranta').porneste(); // o copie de siguranță a bazei de date în fiecare zi
   require('./gradinita-album').porneste(); // 📷 fotografiile albumelor mai vechi de un an se șterg singure
   require('./gradinita-pastrare').porneste(); // 📦 copiii plecați: anunțul cu 45 de zile înainte, apoi ștergerea arhivei
+  require('./gradinita-sanatate').porneste(); // 💊 medicamentele după 6 luni, 🩹 incidentele copiilor plecați la termen
   const N = require('./notificari');
   setInterval(() => N.rezumatSeara().catch((e) => console.error('Rezumat seara:', e.message)), 10 * 60e3).unref();
   // ✉️ familiile fără aplicație (pagina copilului): rezumatul zilei pe email, seara, cel mult unul pe zi

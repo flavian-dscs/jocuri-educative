@@ -76,8 +76,11 @@ const TIPURI = {
   // 🔐 codul de o zi făcut pe pagina familiei ajunge și pe celelalte telefoane ale familiei, ca să-l trimită (doar after-school);
   // nu pleacă niciodată pe email (e un cod de predare a copilului)
   predare: { ic: '🔐', nume: 'Codurile de predare de o zi', unde: ['centru'], doar: 'after_school' },
+  // 🩹 un incident sau un mic accident (pe loc și pe email, dacă familia primește emailuri) și 💊 medicamentele date (gradinita-sanatate.js)
+  incident: { ic: '🩹', nume: 'Incidentele și accidentele mici', unde: ['centru'], email: true },
+  medicament: { ic: '💊', nume: 'Medicamentele date sau nedate', unde: ['centru'], email: true },
 };
-const ANCORE = { sosire: 'azi', plecare: 'azi', raport: 'seara', anunt: 'anunturi', cerere: 'cereri', mesaj: 'scoala', plata: 'plata', predare: 'predare', tabara: 'tabara' };
+const ANCORE = { sosire: 'azi', plecare: 'azi', raport: 'seara', anunt: 'anunturi', cerere: 'cereri', mesaj: 'scoala', plata: 'plata', predare: 'predare', tabara: 'tabara', incident: 'sanatate', medicament: 'sanatate' };
 
 const unde = (familie) => (String(familie).startsWith('s:') ? 'scoala' : 'centru');
 const amprenta = (s) => crypto.createHash('sha256').update(String(s || '')).digest('base64url').slice(0, 32);
@@ -388,6 +391,29 @@ async function rezumatEmail({ fortat = false } = {}) {
   return trimise;
 }
 
+/**
+ * ✉️ O singură notificare, trimisă pe email pe loc (nu în rezumatul de seară): doar 🩹 incidentele. Aceleași reguli ca la
+ * rezumat (adresa confirmată, „auto” / „mereu” / „deloc”, felul neoprit, fără demo); apoi nu mai intră și în rezumat.
+ */
+async function emailAcum(familie, id) {
+  const n = one('SELECT * FROM nf_notificari WHERE id = ? AND familie = ? AND pe_email = 0', Number(id), familie);
+  if (!n || !TIPURI[n.tip]?.email || oprite(familie).has(n.tip)) return false;
+  const r = randEmail(familie);
+  if (!primesteEmail(familie, r) || eDemoFamilie(familie)) return false;
+  const l = linkFamilie(familie);
+  if (!l) return false;
+  run('UPDATE nf_notificari SET pe_email = 1 WHERE id = ?', n.id);
+  const x = familie.startsWith('c:') ? copil(familie.slice(2)) : null;
+  const pagina = `${adresaSite()}${l.url}#${n.ancora || 'notificari'}`;
+  const opreste = `${adresaSite()}/email-familie/${jetonEmail(familie, r.email, 'o')}`;
+  const es = E().esc;
+  const unde2 = x?.tip === 'after_school' ? 'after-school-ul' : 'grădinița';
+  const html = E().sablon(n.titlu, `<p>Bună ziua! Vă scrie ${unde2}${x?.prenume ? `, despre ${es(x.prenume)}` : ''}:</p><div style="color:#344054;white-space:pre-line">${es(n.text)}</div>
+<p style="margin-top:18px;color:#667085;font-size:13px">Nu mai vreți aceste emailuri? <a href="${es(opreste)}" style="color:#2563c9">Nu mai primesc emailuri</a>. Le puteți alege și de pe pagina copilului (🔔 Notificări).</p>`,
+  pagina, 'Deschide pagina copilului', 'Primiți acest email pentru că ați confirmat adresa pe pagina copilului din sKOOLplay.');
+  return E().trimite({ to: r.email, subject: n.titlu, html, text: `${n.titlu}\n\n${n.text}\n\nPagina copilului: ${pagina}\nNu mai primesc emailuri: ${opreste}`, headers: { 'List-Unsubscribe': `<${opreste}>` } });
+}
+
 // ---------------------------------------------------------------- păstrarea: 90 de zile
 function curata() {
   // abonamentele telefoanelor rămân cât e valabil linkul (cele de pe un link vechi se șterg la prima trimitere)
@@ -501,5 +527,5 @@ module.exports = {
   TIPURI, PASTRARE_ZILE, MAX_PE_TELEFON_ZI, MAX_TELEFOANE, pentruCopil, pentruElev, tipuriFamilie, preferinte, salveazaPreferinte,
   adauga, retrage, lista, necitite, marcheazaCitite, pentruPagina, pushDisponibil, aboneaza, dezaboneaza, esteAbonat, telefoane, mesajTelefon, curata, linkFamilie,
   sosire, plecare, sosireAnulata, plecareAnulata, codZi, codZiSters, raportCentru, anuntCentru, anuntCentruSters, cerereCentru, plataLuna, plataLunaRedeschisa, plataPrimita, laScoala,
-  ORA_REZUMAT, MODURI_EMAIL, emailStare, emailCere, emailMod, emailScoate, emailDinLink, jetonEmail, rezumatEmail, primesteEmail,
+  ORA_REZUMAT, MODURI_EMAIL, emailStare, emailCere, emailMod, emailScoate, emailDinLink, jetonEmail, rezumatEmail, primesteEmail, emailAcum,
 };

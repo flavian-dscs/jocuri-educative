@@ -114,19 +114,19 @@ export async function plecatiPagina(u, dupa = null) {
     return h('li', { class: 'g-plecat' },
       h('div', { class: 'g-rand' }, h('b', {}, `${c.prenume} ${c.nume}`.trim()), h('span', { class: 'g-muted' }, `${c.grupa} · a plecat pe ${zi(c.plecat_la)}`), h('span', { class: 'g-spatiu' }),
         h('span', { class: `g-eticheta ${ramase <= d.zile_aviz ? 'rosu' : 'galben'}` }, `🗓️ Se șterge pe ${zi(c.sterge_la)}${ramase <= d.zile_aviz ? ` (peste ${Math.max(0, ramase)} zile)` : ''}`)),
-      h('p', { class: 'g-mic' }, `📋 ${c.fise} ${c.fise === 1 ? 'fișă' : 'fișe'} · 📝 ${c.ciorne} ${c.ciorne === 1 ? 'ciornă' : 'ciorne'} · 📓 ${c.observatii} ${c.observatii === 1 ? 'observație' : 'observații'}`),
+      h('p', { class: 'g-mic' }, `📋 ${c.fise} ${c.fise === 1 ? 'fișă' : 'fișe'} · 📝 ${c.ciorne} ${c.ciorne === 1 ? 'ciornă' : 'ciorne'} · 📓 ${c.observatii} ${c.observatii === 1 ? 'observație' : 'observații'}${c.incidente ? ` · 🩹 ${c.incidente} ${c.incidente === 1 ? 'incident' : 'incidente'}` : ''}`),
       h('p', { class: 'g-mic' }, c.anuntat_la
         ? `📣 Anunțul de ștergere: pe ${zi(c.anuntat_la)}${c.email_trimis ? ', și pe emailul familiei' : t(' (familia nu are email în aplicație: dați-i arhiva sau spuneți-i să deschidă linkul copilului)')}.`
         : `📣 Anunțul pleacă singur cu ${d.zile_aviz} de zile înainte${c.email_familie ? ', și pe emailul familiei' : t('; familia nu are email în aplicație, își vede data pe linkul copilului')}.`),
       h('div', { class: 'g-rand' },
         h('a', { class: 'g-btn alb mic', href: `/api${baza}/${c.id}/arhiva`, download: '' }, '📦 Arhiva (.zip)'),
         btn('🗑️ Șterge acum', async () => {
-          if (!confirm(`Ștergeți acum observațiile, fișele și ciornele lui ${c.prenume}? Nu se mai pot aduce înapoi. Descărcați întâi arhiva, dacă o vreți.`)) return;
+          if (!confirm(`Ștergeți acum observațiile, fișele, ciornele și incidentele lui ${c.prenume}? Nu se mai pot aduce înapoi. Descărcați întâi arhiva, dacă o vreți.`)) return;
           try { await api.del(`${baza}/${c.id}`); await incarcaInfo(); await plecatiPagina(u, `✓ Datele lui ${c.prenume} au fost șterse.`); } catch (e) { mesaj(sus, e.message, false); }
         }, 'alb mic')));
   };
   pagina(
-    h('div', { class: 'g-titlu' }, h('h1', {}, '📦 Copiii plecați'), h('p', { class: 'g-muted' }, t('Observațiile, fișele de apreciere și ciornele raportului copiilor care au plecat din grădiniță. Restul datelor lor s-a șters la plecare.'))),
+    h('div', { class: 'g-titlu' }, h('h1', {}, '📦 Copiii plecați'), h('p', { class: 'g-muted' }, t('Observațiile, fișele de apreciere, ciornele raportului și incidentele copiilor care au plecat din grădiniță. Restul datelor lor s-a șters la plecare.'))),
     sus,
     card(`Arhivele păstrate (${d.copii.length})`,
       d.copii.length ? h('ul', { class: 'g-lista' }, ...d.copii.map(rand)) : h('p', { class: 'g-muted' }, 'Nu sunt copii plecați cu arhivă.'),

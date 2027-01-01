@@ -183,6 +183,7 @@ function refa(admin) {
   const grupeIds = all('SELECT id FROM gr_grupe WHERE org_id = ? AND activ = 1 ORDER BY id', org.id).map((x) => x.id);
   I.demo(org, grupeIds, toti[toti.length - 1]);
   require('./as-tabara').demo(org, toti.map((c) => c.id)); // ☀️ programul de vacanță, două săptămâni, înscrieri deschise
+  require('./gradinita-sanatate').demo(org); // 🩹 trei incidente mici, 💊 un sirop de dat la 12:30
   zileLibereDemo(org, azi);
   faraViitor(org, azi);
   return { id: org.id, name: org.name };
