@@ -135,6 +135,7 @@ function refa(admin) {
   require('./gradinita-observatii').demo(org); // 📓 observații, 📋 fișa inițială la grupa mare, 📝 o ciornă de raport
   acorduriDemo(admin || ed1, org);
   require('./gradinita-pastrare').demo(org); // 📦 un copil plecat în iunie, cu arhiva păstrată
+  require('./gradinita-sanatate').demo(org); // 🩹 trei incidente mici, 💊 un sirop de dat la 12:30
   return { id: org.id, name: org.name };
 }
 

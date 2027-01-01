@@ -5,7 +5,8 @@
 // - „🗑️ A plecat din grădiniță”: dacă copilul nu are observații, fișe sau ciorne (și la after-school, unde nu există), se
 //   șterge tot, ca până acum. Altfel copilul trece la „📦 Copiii plecați”: linkul părintelui arată doar pagina arhivei, iar
 //   în portal copilul nu mai apare nicăieri. Prezența, cererile, alergiile, plățile și restul se șterg pe loc, ca înainte;
-//   rămân doar observațiile, fișele, ciornele, răspunsurile la acorduri (istoricul) și fotografiile lui din album.
+//   rămân doar observațiile, fișele, ciornele, răspunsurile la acorduri (istoricul), fotografiile lui din album și 🩹 incidentele
+//   notate pentru el (registrul incidentelor, gradinita-sanatate.js). Medicamentele se șterg pe loc.
 // - Data ștergerii: 1 septembrie de după sfârșitul anului școlar următor plecării (plecat în iunie 2027 → anul următor se
 //   termină pe 31.08.2028 → se șterg pe 01.09.2028). Se vede pe pagina familiei și la „📦 Copiii plecați”.
 // - Anunțul: cu 45 de zile înainte, familia primește emailul (dacă a lăsat o adresă) și directorii grădiniței un email cu
@@ -39,7 +40,8 @@ CREATE INDEX IF NOT EXISTS idx_gr_plecati ON gr_plecati(org_id);
 const ZILE_AVIZ = 45; // anunțul pleacă cu 45 de zile înainte
 const MIN_ZILE_AVIZ = 30; // și se șterge abia la cel puțin 30 de zile după anunț
 // tabelele care rămân cât copilul e la „📦 Copiii plecați” (restul se golesc la plecare, ca înainte)
-const PASTRATE = new Set(['gr_observatie_copii', 'gr_fisa', 'gr_raport_ciorna', 'gr_acord_raspunsuri', 'gr_album_copii', 'gr_plecati']);
+const PASTRATE = new Set(['gr_observatie_copii', 'gr_fisa', 'gr_raport_ciorna', 'gr_acord_raspunsuri', 'gr_album_copii', 'gr_plecati', 'gr_incident_copii']);
+const SAN = () => require('./gradinita-sanatate'); // 🩹 registrul incidentelor
 
 /** 1 septembrie de după anul școlar următor celui în care a plecat copilul. */
 function stergeDupa(zi) {
@@ -57,6 +59,7 @@ const numar = (copilId) => ({
   observatii: one('SELECT COUNT(*) AS n FROM gr_observatie_copii WHERE copil_id = ?', copilId).n,
   fise: one('SELECT COUNT(*) AS n FROM gr_fisa WHERE copil_id = ?', copilId).n,
   ciorne: one('SELECT COUNT(*) AS n FROM gr_raport_ciorna WHERE copil_id = ?', copilId).n,
+  incidente: SAN().numarIncidente(copilId),
 });
 const areArhiva = (copilId) => Object.values(numar(copilId)).some(Boolean);
 
@@ -80,6 +83,7 @@ function stergeTot(copilId) {
   return tx(() => {
     run('DELETE FROM gr_observatii WHERE id IN (SELECT observatie_id FROM gr_observatie_copii WHERE copil_id = ?) AND (SELECT COUNT(*) FROM gr_observatie_copii k WHERE k.observatie_id = gr_observatii.id) = 1', copilId);
     nfStergeFamilia(copilId);
+    SAN().laStergere(copilId); // 🩹 incidentele lui (și cele rămase fără niciun copil)
     return run('DELETE FROM gr_copii WHERE id = ?', copilId).changes;
   });
 }
@@ -87,6 +91,7 @@ function stergeTot(copilId) {
 /** „A plecat din grădiniță”: șterge tot sau trece copilul la „📦 Copiii plecați”. Întoarce mesajul pentru personal. */
 function pleaca(user, g, gr, c) {
   if (g.tip !== 'gradinita' || !areArhiva(c.id)) {
+    SAN().laPlecare(c.id); // 🩹 after-school: incidentele rămân în registru, cu numele, până la 1 septembrie de după anul următor
     stergeTot(c.id);
     return { sters: true };
   }
@@ -104,7 +109,7 @@ function pleaca(user, g, gr, c) {
   });
   return {
     sters: false, sterge_la: dupa,
-    mesaj: `${c.prenume} a fost scos din grupă. Observațiile, fișa și ciorna raportului se păstrează până pe ${dataRo(dupa)}, ca familia și grădinița să-și descarce arhiva (📦 Copiii plecați). Familia o descarcă de pe linkul ei.`,
+    mesaj: `${c.prenume} a fost scos din grupă. Observațiile, fișa, ciorna raportului și incidentele notate se păstrează până pe ${dataRo(dupa)}, ca familia și grădinița să-și descarce arhiva (📦 Copiii plecați). Familia o descarcă de pe linkul ei.`,
   };
 }
 
@@ -127,6 +132,7 @@ function continut(copilId, { familie = false } = {}) {
       };
     }),
     ciorne: all('SELECT * FROM gr_raport_ciorna WHERE copil_id = ? ORDER BY an', copilId).map((r) => ({ an: r.an, sectiuni: json(r.sectiuni, []).map((s) => ({ titlu: s.titlu, text: s.text })) })),
+    incidente: SAN().pentruArhiva(copilId, { familie }), // 🩹 registrul incidentelor (familia: fără nota directorului)
   };
 }
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (x) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[x]);
@@ -135,6 +141,7 @@ function paginaHtml(d, poze = []) {
   const obs = d.observatii.length ? `<ul>${d.observatii.map((o) => `<li><b>${dataRo(o.zi)}</b>${o.domenii.length ? ` · <i>${esc(o.domenii.join(', '))}</i>` : ''}${o.activitate ? ` · ${esc(o.activitate)}` : ''}<br>${esc(o.text)}</li>`).join('')}</ul>` : '<p>—</p>';
   const fise = d.fise.length ? d.fise.map((f) => `<h3>${esc(f.moment)}, anul școlar ${esc(f.an)}</h3>${f.discutat_cu_familia ? `<p>Discutată cu familia: ${dataRo(f.discutat_cu_familia)}</p>` : ''}<table><tr><th>Domeniul</th><th>Indicatorul</th><th>Nivelul</th></tr>${f.indicatori.map((i) => `<tr><td>${esc(i.domeniu)}</td><td>${esc(i.indicator)}</td><td>${esc(i.nivel)}</td></tr>`).join('')}</table>${f.alt_text ? `<p>${esc(f.alt_text)}</p>` : ''}${f.concluzii ? `<p><b>Concluzii:</b> ${esc(f.concluzii)}</p>` : ''}`).join('') : '<p>—</p>';
   const ciorne = d.ciorne.length ? d.ciorne.map((r) => `<h3>Anul școlar ${esc(r.an)}</h3>${r.sectiuni.map((s) => `<h4>${esc(s.titlu)}</h4><p>${esc(s.text).replace(/\n/g, '<br>')}</p>`).join('')}`).join('') : '<p>—</p>';
+  const inc = (d.incidente || []).length ? `<table><tr><th>Ziua și ora</th><th>Ce s-a întâmplat</th><th>Primul ajutor</th><th>Familia anunțată</th></tr>${d.incidente.map((i) => `<tr><td>${dataRo(i.zi)}, ${esc(i.ora)}${i.accident ? '<br><b>accident</b>' : ''}</td><td>${i.ce ? `<i>${esc(i.ce)}</i>${i.loc ? ` · ${esc(i.loc)}` : ''}<br>` : ''}${esc(i.descriere)}${i.nota_directorului ? `<br><b>Nota directorului:</b> ${esc(i.nota_directorului)}` : ''}</td><td>${esc(i.prim_ajutor)}</td><td>${esc(i.familia_anuntata)}</td></tr>`).join('')}</table>` : '<p>—</p>';
   const foto = poze.length ? `<h2>📷 Fotografii (${poze.length})</h2><p>În dosarul „fotografii” al arhivei.</p>` : '';
   return `<!doctype html><html lang="ro"><head><meta charset="utf-8"><title>Arhiva lui ${esc(nume)}</title>
 <style>body{font-family:Segoe UI,Arial,sans-serif;max-width:820px;margin:24px auto;padding:0 16px;color:#1d2433;line-height:1.5}h1{font-size:24px}h2{margin-top:28px;border-bottom:2px solid #e3e8f2}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #c9d2e3;padding:4px 6px;text-align:left;vertical-align:top}li{margin:6px 0}.mic{color:#667085;font-size:13px}@media print{h2{break-after:avoid}}</style></head><body>
@@ -144,6 +151,7 @@ function paginaHtml(d, poze = []) {
 <h2>📋 Fișa de apreciere</h2>${fise}
 <h2>📝 Ciorna Raportului descriptiv</h2>${ciorne}
 <h2>📓 Observații (${d.observatii.length})</h2>${obs}
+<h2>🩹 Incidente și accidente mici (${(d.incidente || []).length})</h2>${inc}
 ${foto}
 </body></html>`;
 }
@@ -198,7 +206,7 @@ function pentruFamilie(c) {
   const n = numar(c.id);
   return {
     prenume: c.prenume, gradinita: c.gradinita, grupa: c.grupa, plecat_la: c.plecat_la, sterge_la: dataStergerii(c), anuntat_la: c.aviz_la,
-    observatii: continut(c.id, { familie: true }).observatii.length, fise: n.fise, ciorne: n.ciorne, fotografii: AL.alecopilului(c.id).length,
+    observatii: continut(c.id, { familie: true }).observatii.length, fise: n.fise, ciorne: n.ciorne, incidente: n.incidente, fotografii: AL.alecopilului(c.id).length,
   };
 }
 
@@ -214,7 +222,7 @@ async function avizeaza({ zi = G.azi() } = {}) {
     const cand = dataStergerii({ ...x, aviz_la: zi });
     if (x.email && !x.demo) {
       const link = `${adresa()}/gradinita/p/${x.token}`;
-      const corp = `<p>Bună ziua,</p><p>${E.esc(x.centru)} păstrează în aplicație observațiile educatoarei, fișa de apreciere și ciorna raportului lui <b>${E.esc(x.prenume)}</b> până pe <b>${dataRo(cand)}</b>. Atunci se șterg definitiv.</p><p>Dacă vreți să le păstrați, descărcați arhiva (un fișier .zip, cu o pagină pe care o puteți tipări) de pe pagina copilului, cu butonul de mai jos.</p>`;
+      const corp = `<p>Bună ziua,</p><p>${E.esc(x.centru)} păstrează în aplicație observațiile educatoarei, fișa de apreciere, ciorna raportului și incidentele notate pentru <b>${E.esc(x.prenume)}</b> până pe <b>${dataRo(cand)}</b>. Atunci se șterg definitiv.</p><p>Dacă vreți să le păstrați, descărcați arhiva (un fișier .zip, cu o pagină pe care o puteți tipări) de pe pagina copilului, cu butonul de mai jos.</p>`;
       const ok = await E.trimite({ to: x.email, subject: `📦 Arhiva lui ${x.prenume}: descărcați-o până pe ${dataRo(cand)}`, html: E.sablon('📦 Salvați arhiva copilului', corp, link, '📦 Descarcă arhiva', 'Primiți acest email pentru că ați lăsat adresa pe pagina copilului de la grădiniță. Este singurul email despre arhivă.'), text: `Arhiva lui ${x.prenume} se șterge pe ${dataRo(cand)}. O descărcați de aici: ${link}` }).catch(() => false);
       if (ok) run('UPDATE gr_plecati SET aviz_email = 1 WHERE copil_id = ?', x.copil_id);
     }
@@ -225,7 +233,7 @@ async function avizeaza({ zi = G.azi() } = {}) {
     log(null, orgId, 'grădiniță: anunțul de ștergere a arhivei', { copii: c.copii.length });
     if (c.demo) continue;
     const directori = all("SELECT u.email FROM org_members m JOIN users u ON u.id = m.user_id WHERE m.org_id = ? AND m.role = 'director' AND m.active = 1 AND u.active = 1", orgId);
-    const corp = `<p>Pentru acești copii plecați din grădiniță, observațiile, fișele și ciornele raportului se șterg definitiv:</p><ul>${c.copii.map((x) => `<li>${E.esc(x.nume)}: pe ${dataRo(x.cand)}</li>`).join('')}</ul><p>Dacă grădinița vrea să le păstreze, descărcați arhiva din portal, la „📦 Copiii plecați”. Familiile care au lăsat o adresă de email au fost anunțate; celelalte își văd data pe linkul copilului.</p>`;
+    const corp = `<p>Pentru acești copii plecați din grădiniță, observațiile, fișele, ciornele raportului și incidentele se șterg definitiv:</p><ul>${c.copii.map((x) => `<li>${E.esc(x.nume)}: pe ${dataRo(x.cand)}</li>`).join('')}</ul><p>Dacă grădinița vrea să le păstreze, descărcați arhiva din portal, la „📦 Copiii plecați”. Familiile care au lăsat o adresă de email au fost anunțate; celelalte își văd data pe linkul copilului.</p>`;
     for (const d of directori) await E.trimite({ to: d.email, subject: `📦 ${c.centru}: arhivele copiilor plecați se șterg în curând`, html: E.sablon('📦 Salvați arhivele copiilor plecați', corp, `${adresa()}/gradinita/plecati`, '📦 Copiii plecați', 'Primiți acest email pentru că sunteți directorul grădiniței în aplicația sKOOLplay.'), text: `Arhivele copiilor plecați se șterg în curând: ${c.copii.map((x) => `${x.nume} (${dataRo(x.cand)})`).join(', ')}.` }).catch(() => false);
   }
   return r.length;

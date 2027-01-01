@@ -721,6 +721,57 @@ export default [
     ],
   },
   {
+    id: 'after-school-incidente',
+    titlu: 'Cum notez un incident sau un mic accident (un cucui, o zgârietură)?',
+    roluri: ['profesor', 'director'],
+    pagini: [],
+    cuvinte: 'incident accident cucui zgarietura muscatura cazatura lovit sangerare nas intepatura prim ajutor comprese registru familie anuntata notificare am luat la cunostinta corectez grupa animator',
+    pasi: [
+      'Deschideți grupa și fila **🩹 Incidente**, apoi **➕ Notează un incident**.',
+      'Atingeți copilul (copiii), ce s-a întâmplat (Zgârietură, Cucui sau lovitură, Căzătură…) și locul. Ziua și ora sunt cele de acum.',
+      'Scrieți pe scurt ce s-a întâmplat și primul ajutor (butoanele „+ Comprese reci”… adaugă textul), cine a fost anunțat și cum a aflat familia.',
+      'Pentru un accident mai serios, bifați „Accident mai serios”. Apăsați **💾 Salvează și anunță familia**: familia primește pe loc o notificare liniștită.',
+    ],
+    note: [
+      'Nu scrieți numele altor copii în text: îl primește familia fiecărui copil bifat.',
+      'Sub incident vedeți dacă familia a luat la cunoștință. Cu **✏️ Corectează** schimbați textul, fără o notificare nouă; un incident îl șterge doar administratorul.',
+      '**📒 Registrul (de tipărit)** scoate registrul pe A4, un incident pe rând, cu semnături; **🖨️ Proces-verbal** scoate pagina accidentului. Administratorul vede toate grupele și adaugă **📝 Nota administratorului** (măsurile luate).',
+      'Incidentele se păstrează cât copilul vine la after-school și până la 1 septembrie de după anul școlar următor plecării (în registru, cu numele copilului). Fila o văd doar animatorii grupei și administratorul.',
+    ],
+  },
+  {
+    id: 'after-school-medicamente',
+    titlu: 'Cum dau un medicament cerut de familie și cum bifez că l-am dat?',
+    roluri: ['profesor', 'director'],
+    pagini: [],
+    cuvinte: 'medicament medicamente sirop pastila doza ora de dat azi dat la bifez nu s-a dat motiv refuz cerere familie autorizatie medic animator',
+    pasi: [
+      'Familia cere medicamentul de pe pagina copilului (numele, doza, orele, perioada și confirmarea că medicul l-a recomandat).',
+      'Deschideți grupa și fila **💊 Medicamente**: la „💊 De dat azi” vedeți ora, copilul, medicamentul și doza.',
+      'Apăsați **✓ Dat acum** (sau **Altă oră**), ori **✗ Nu s-a dat** cu motivul. O bifă greșită se scoate cu **↩︎ Anulează**.',
+    ],
+    note: [
+      'Familia vede ce s-a dat. Cu **Refuz cererea…** spuneți familiei de ce nu se poate (de exemplu, medicamentul nu a fost adus).',
+      'Fără câmp pentru diagnostic. Cererile și bifele se șterg la 6 luni după ultima zi a cererii (și pe loc, când copilul pleacă).',
+    ],
+  },
+  {
+    id: 'after-school-sanatate-parinte',
+    titlu: 'Cum cer un medicament la after-school și ce văd după un mic incident?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'parinte medicament sirop doza ora cerere autorizez medic incident accident cucui notificare am luat la cunostinta after-school',
+    pasi: [
+      'Pe pagina copilului, la „💊 Medicamente și 🩹 incidente”, apăsați **➕ Cer să i se dea un medicament**.',
+      'Scrieți numele medicamentului și doza, alegeți ora (până la 4 pe zi) și zilele, bifați „Confirm că medicul a recomandat și autorizez personalul să-l administreze” și apăsați **Trimite cererea**.',
+      'După un incident primiți notificarea „🩹 … : un mic incident la after-school”: pe pagină apare ce s-a întâmplat și ce a făcut animatorul. Apăsați **✓ Am luat la cunoștință**.',
+    ],
+    note: [
+      'Pe pagină vedeți ce medicament s-a dat și la ce oră; când nu mai trebuie, apăsați **⏹ Nu mai e nevoie**.',
+      'Nu scrieți diagnosticul. Aduceți medicamentul în cutia lui, cu numele copilului pe ea.',
+    ],
+  },
+  {
     id: 'after-school-inscrieri',
     titlu: 'Cum primesc înscrieri online și țin lista de așteptare?',
     roluri: ['director', 'secretariat'],

@@ -23,6 +23,8 @@ const SM = require('../gradinita-stimulent'); // 💶 stimulentul și „Masă s
 const I = require('../inscrieri'); // 📝 înscrierile online și lista de așteptare (after-school și grădinița privată)
 const AL = require('../gradinita-album'); // 📷 albumul grupei (fotografiile pe serverul nostru, un an)
 const PS = require('../gradinita-pastrare'); // 📦 copiii plecați: arhiva și ștergerea după anunț
+const SAN = require('../gradinita-sanatate'); // 🩹 incidentele și 💊 medicamentele
+const SANR = require('./gradinita-sanatate');
 
 function faRuter(tip = 'gradinita') {
 const AS = tip === 'after_school';
@@ -59,13 +61,14 @@ router.get('/p/:cod/arhiva', (req, res) => {
 // 📷 albumul grupei, pentru familiile cu acordul dat
 router.get('/p/:cod/album', (req, res) => res.json(AL.listaParinte(copilParinte(req))));
 router.get('/p/:cod/album/:id', (req, res) => foto(req, res, AL.imagineParinte(copilParinte(req), req.params.id)));
+SANR.familie(router, copilParinte, CE); // 🩹 „Am luat la cunoștință”, 💊 cererile de medicamente
 router.get('/p/:cod', (req, res) => {
   const pl = plecatParinte(req);
   if (pl) return res.json({ plecat: PS.pentruFamilie(pl) });
   const c = copilParinte(req);
   SM.vazut(c.id); // 👀 doar data (trusa de pornire: câte familii au deschis linkul)
   // 🌉 azi_acasa: invitația „Azi la grădiniță, și acasă” (doar cu ACASA_MICI pornit; familia leagă din aplicația ei)
-  res.json({ ...G.paginaParinte(c), notificari: notificari(c), acorduri: AC.pentruParinte(c), album: AL.rezumatParinte(c), plata: H.plataParinte(c), optionale: H.optionaleParinte(c), seara: S.pentruParinte(c), preluare: A.pentruParinte(c, AS), acasa: AS ? CC.pentruParinte(c) : null, azi_acasa: !AS && Produse.pornit('acasa_mici'), expeditie: AS && c.grupa_id ? require('../expeditie').linie(require('../expeditie').tintaGrupa({ id: c.grupa_id, org_id: c.org_id })) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 sosirea, plecarea și lista (la grădiniță și la after-school; temele doar la after-school)
+  res.json({ ...G.paginaParinte(c), notificari: notificari(c), acorduri: AC.pentruParinte(c), album: AL.rezumatParinte(c), sanatate: SAN.pentruFamilie(c), plata: H.plataParinte(c), optionale: H.optionaleParinte(c), seara: S.pentruParinte(c), preluare: A.pentruParinte(c, AS), acasa: AS ? CC.pentruParinte(c) : null, azi_acasa: !AS && Produse.pornit('acasa_mici'), expeditie: AS && c.grupa_id ? require('../expeditie').linie(require('../expeditie').tintaGrupa({ id: c.grupa_id, org_id: c.org_id })) : null }); // 📲 invitația la aplicația pentru acasă, cu codul centrului (fără preț) // 💰 doar lunile închise; 🌙 doar rapoartele trimise; 🚪 sosirea, plecarea și lista (la grădiniță și la after-school; temele doar la after-school)
 });
 // 👥 familia ține și ea lista celor care pot veni după copil: adaugă persoane și le scoate doar pe cele adăugate de ea
 router.post('/p/:cod/persoane', (req, res) => {
@@ -251,6 +254,7 @@ router.get('/:orgId', (req, res) => {
   const grupe = G.grupeleVazute(req.user, g).map((x) => ({
     ...G.grupaOut(x, tip),
     cereri_noi: one("SELECT COUNT(*) AS n FROM gr_cereri WHERE grupa_id = ? AND stare = 'noua'", x.id).n,
+    medicamente_noi: SAN.poate(req.user, g, x) ? SAN.deDatAzi(x.id, zi) : 0, // 💊 doze de azi încă nebifate (eticheta filei)
     // sosirile notate (after-school, „🚪 Sosiri”) trec copiii prezenți: ziua contează ca notată (testarea v139)
     notata_azi: !!one('SELECT 1 AS x FROM gr_zi_notata WHERE grupa_id = ? AND zi = ?', x.id, zi) || !!one('SELECT 1 AS x FROM gr_prezenta p JOIN gr_copii c ON c.id = p.copil_id WHERE c.grupa_id = ? AND c.activ = 1 AND p.zi = ?', x.id, zi),
     prezenti_azi: one('SELECT COUNT(*) AS n FROM gr_prezenta p JOIN gr_copii c ON c.id = p.copil_id WHERE c.grupa_id = ? AND c.activ = 1 AND p.zi = ? AND p.prezent = 1', x.id, zi).n,
@@ -633,6 +637,9 @@ router.delete('/:orgId/grupe/:gid/album/:id', (req, res) => {
   log(req.user.id, req.gradinita.id, `${CE}: fotografie ștearsă din album`, { grupa: gr.id });
   res.json({ ok: true });
 });
+
+// ---------------------------------------------------------------- 🩹 incidentele și 💊 medicamentele (educatoarele grupei și directorul)
+SANR.personal(router, CE);
 
 // ---------------------------------------------------------------- meniul
 router.get('/:orgId/meniu', (req, res) => res.json(G.meniuSaptamana(req.gradinita.id, req.query.zi, tip)));

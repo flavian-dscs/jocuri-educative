@@ -80,8 +80,11 @@ const TIPURI = {
   // 🚶 tura de preluare (after-school): „nu a fost la școală azi” (Flavian, 01.01.2027) și corectura, dacă animatorul a greșit.
   // E urgentă: pleacă imediat, pe telefon și (cui primește veștile pe email) printr-un email pe loc, nu doar seara.
   tura: { ic: '🚶', nume: 'Nu a fost la școală (tura de preluare)', unde: ['centru'], doar: 'after_school', email: true },
+  // 🩹 un incident sau un mic accident (pe loc și pe email, dacă familia primește emailuri) și 💊 medicamentele date (gradinita-sanatate.js)
+  incident: { ic: '🩹', nume: 'Incidentele și accidentele mici', unde: ['centru'], email: true },
+  medicament: { ic: '💊', nume: 'Medicamentele date sau nedate', unde: ['centru'], email: true },
 };
-const ANCORE = { sosire: 'azi', plecare: 'azi', raport: 'seara', anunt: 'anunturi', cerere: 'cereri', mesaj: 'scoala', plata: 'plata', predare: 'predare', tabara: 'tabara', tura: 'tura' };
+const ANCORE = { sosire: 'azi', plecare: 'azi', raport: 'seara', anunt: 'anunturi', cerere: 'cereri', mesaj: 'scoala', plata: 'plata', predare: 'predare', tabara: 'tabara', tura: 'tura', incident: 'sanatate', medicament: 'sanatate' };
 
 const unde = (familie) => (String(familie).startsWith('s:') ? 'scoala' : 'centru');
 const amprenta = (s) => crypto.createHash('sha256').update(String(s || '')).digest('base64url').slice(0, 32);
@@ -400,7 +403,7 @@ function mesajEmail(r, ns, { acum = false } = {}) {
   return { to: r.email, subject, html, text, headers: { 'List-Unsubscribe': `<${opreste}>` } };
 }
 /**
- * ✉️ O veste urgentă pe email, pe loc (🚶 „nu a fost la școală” și corectura ei), cu regulile rezumatului de seară: adresa
+ * ✉️ O veste urgentă pe email, pe loc (🚶 „nu a fost la școală” și corectura ei, 🩹 un incident), cu regulile rezumatului de seară: adresa
  * confirmată, „Deloc” oprește tot, la „auto” doar fără telefon abonat, niciodată la centrele demo. Vestea trimisă acum nu mai
  * intră în rezumatul de seară (pe_email = 1, pus înainte de trimitere; dacă emailul nu pleacă, redevine 0 și intră seara).
  * Întoarce promisiunea trimiterii sau null (nu pleacă nimic).
@@ -409,7 +412,7 @@ function emailAcum(familie, notifId) {
   const r = randEmail(familie);
   if (!primesteEmail(familie, r) || eDemoFamilie(familie) || !E().configurat()) return null;
   const n = one('SELECT * FROM nf_notificari WHERE id = ? AND familie = ? AND pe_email = 0', Number(notifId), familie);
-  if (!n || !linkFamilie(familie)) return null;
+  if (!n || !TIPURI[n.tip]?.email || oprite(familie).has(n.tip) || !linkFamilie(familie)) return null;
   run('UPDATE nf_notificari SET pe_email = 1 WHERE id = ?', n.id);
   const inapoi = () => { run('UPDATE nf_notificari SET pe_email = 0 WHERE id = ?', n.id); return false; };
   return E().trimite(mesajEmail(r, [n], { acum: true })).then((ok) => ok || inapoi()).catch((e) => { console.error('[notificări familii] email:', e.message); return inapoi(); });

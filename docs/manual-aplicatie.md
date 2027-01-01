@@ -199,7 +199,15 @@ aplicația.”
     acordul), descărcare și ștergere (`gradinita-album`, `gradinita-album-parinte`); 📦 copiii plecați: observațiile, fișele și
     ciornele rămân până la 1 septembrie de după anul școlar următor plecării, anunțul cu 45 de zile înainte (familia pe email
     și pe linkul copilului, directorul pe email și în portal), ștergerea la cel puțin 30 de zile după anunț, arhiva .zip pentru
-    familie și pentru grădiniță (`gradinita-plecati`, `gradinita-arhiva-parinte`; și în `gradinita-copii-excel`, `gradinita-acorduri`)
+    familie și pentru grădiniță (`gradinita-plecati`, `gradinita-arhiva-parinte`; și în `gradinita-copii-excel`, `gradinita-acorduri`);
+    după v150 (nepublicat, propunerea 4 din analiza pieței): 🩹 registrul incidentelor și al accidentelor mici (fila „🩹 Incidente” a
+    grupei: copiii, ziua și ora, locul, alegerile rapide, primul ajutor, cine a fost anunțat, cum a aflat familia; notificarea liniștită
+    la familie, o singură dată, pe pagină, pe telefon și pe email pe loc; „✓ Am luat la cunoștință”; nota directorului; registrul pe A4
+    cu semnături și procesul-verbal de accident; păstrat până la 1 septembrie de după anul școlar următor plecării, în arhiva copilului
+    plecat) (`gradinita-incidente`, `gradinita-incidente-registru`, `gradinita-incidente-parinte`; și în `gradinita-plecati`,
+    `gradinita-arhiva-parinte`); 💊 medicamentele: cererea familiei de pe pagina copilului (numele, doza, orele, perioada, confirmarea
+    recomandării medicului și autorizarea, fără diagnostic), „💊 De dat azi” cu „✓ Dat acum” / „✗ Nu s-a dat” și motivul, refuzul cu
+    motivul, ce s-a dat pe pagina familiei, ștergerea la 6 luni după ultima zi (`gradinita-medicamente`, `gradinita-medicamente-parinte`)
 12. **Portalul after-school-ului** (separat, `art-after-school.js`, v135): primii pași, copiii cu clasa și școala, prezența, sosirea și plecarea (cine vine după copil), codul de predare (v138), temele pe copil, raportul de seară, codul pentru familiile de acasă și creditele,
     anunțurile și cererile, prânzul, gustarea și alergiile, încasările lunii (v138), opționalele și plățile primite (v138), linkul părinților, pagina părinților de la after-school, codurile de predare pentru părinți (v138), notificările familiei (v138),
     tura de preluare de la școli, școlile și orele, temele de la învățătoare, raportul lunii, legătura cu școala (v138), acordurile părinților (v138), 🗺️ Expediția grupei (`after-school-expeditie`, v138), înscrierile online și lista de așteptare (v138), 🎓 cluburile pe săptămâni (`after-school-cluburi`, v139);
@@ -222,7 +230,12 @@ aplicația.”
     („🚶 … nu a fost la școală azi”, cu ora, școala, numele și telefonul centrului; pe pagină, pe telefon și, cui primește veștile
     pe email, un email pe loc, nu doar seara), o dată pe zi; „↩︎ L-am găsit, anulează” trimite corectura „✓ Am greșit: … a fost
     la școală”, tot o dată; animatorul vede „✉️ Familia a fost anunțată” lângă telefoanele familiei; familia o poate opri la
-    „⚙️ Ce notificări primiți” (`after-school-tura`, `after-school-notificari-parinte`, `after-school-pagina-parinte`)
+    „⚙️ Ce notificări primiți” (`after-school-tura`, `after-school-notificari-parinte`, `after-school-pagina-parinte`);
+    🩹 registrul incidentelor, ca la grădiniță (fila „🩹 Incidente”, notificarea
+    familiei o singură dată, „✓ Am luat la cunoștință”, nota administratorului, registrul A4 și procesul-verbal; după plecarea copilului,
+    rândul rămâne în registru, cu numele, până la 1 septembrie de după anul școlar următor) și 💊 medicamentele cerute de familie, cu
+    bifele „Dat la” / „Nu s-a dat”, șterse la 6 luni după ultima zi (`after-school-incidente`, `after-school-medicamente`,
+    `after-school-sanatate-parinte`)
 
 ## Unde stau articolele (sursa unică)
 

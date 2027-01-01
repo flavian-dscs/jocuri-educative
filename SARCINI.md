@@ -64,6 +64,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 10. **Analiza pieței: „propune tu”.** Propunerea (01.01.2027): 1. dosarul de achiziție pentru școli și primării (îl folosim din 11 ianuarie, la marketing);
     2. registrul incidentelor, accidentelor și medicamentelor (grădiniță, after-school); 3. profilul de sprijin al elevului și „Fără grabă” în jocuri;
     apoi caietul de vacanță (înainte de vară) și panoul primăriei. Plata online ⚖️ și studiul de eficacitate mai târziu.
+    ✅ 2. registrul incidentelor și al medicamentelor: gata, nepublicat (val5d; mai jos, la analiza pieței, punctul 4).
 
 ## 🏕️ Cercetaș: siguranța în natură, pe vârste (Flavian, 31.12.2026: „Hai să facem o secțiune de CERCETAȘ, cum să supraviețuiești în natură, cu sfaturi și clipuri și idei adaptate vârstei, la fel ca la ghicitori. La fel ca la desene, cu imagini sugestive.”)
 - ✅ Gata (nepublicat): `public/js/cercetas/` (nucleul `cercetas.mjs`, datele pe 8 niveluri în `date/`, piesele noi de desen `piese.mjs`, desenele `desene.mjs`, clipurile `clipuri.mjs`, Kooli `texte.mjs`, ecranele `ui.mjs`, `acasa.mjs`, `mici.mjs`, `tabla.mjs`, `parinte.mjs`), `server/cercetas.js`, `test/cercetas.test.js`. 38 de teme, 114 fișe (12–15 pe nivel: 3, 4, 5 ani, CP, I–IV), 139 de întrebări, 16 clipuri desenate (15–40 s), 8 idei „🌲 Cercetașul de weekend”.
@@ -262,6 +263,18 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     (linia „☀️ …”, în luna în care începe săptămâna; în CSV „Tabără: …”), prezența obișnuită (gr_prezenta, „a ajuns” la familie),
     programul de tipărit, demo-ul. Hotărâri: zilele libere ale centrului rămân zile de tabără (tabăra e tocmai în vacanță); familia
     renunță doar până în ziua dinaintea săptămânii; fără plată online (nu e hotărâtă). Articolele `after-school-tabara`, `-tabara-parinte`.
+  - ✅ (val5d, 01.01.2027, nepublicat) 4. 🩹 Registrul incidentelor și 💊 medicamentele (grădinița și after-school-ul; decizia 10):
+    filele „💊 Medicamente” și „🩹 Incidente” la grupă (doar educatoarele/animatorii grupei și directorul); incidentul: copiii, ziua și ora,
+    locul, alegeri rapide (zgârietură, cucui, mușcătură de la alt copil, căzătură, sângerare din nas, înțepătură, altceva), primul ajutor,
+    cine a fost anunțat, cum a aflat familia, „accident mai serios”; familia primește o singură notificare (pagina, telefonul, emailul pe
+    loc), apasă „✓ Am luat la cunoștință”; nota directorului; registrul A4 cu semnături și procesul-verbal de tipărit. Medicamentele:
+    cererea familiei (numele, doza, până la 4 ore, cel mult 92 de zile, confirmarea medicului și autorizarea; fără diagnostic),
+    „💊 De dat azi” cu „✓ Dat acum” / „✗ Nu s-a dat” și motivul, refuzul cu motivul. Păstrarea: medicamentele 6 luni după ultima zi
+    (pe loc la plecare); incidentele până la 1 septembrie de după anul școlar următor plecării (în arhiva 📦 la grădiniță; la after-school
+    doar în registru). Hotărâri: doar la ore fixe (fără „la nevoie”); cel mult 5 cereri active pe copil; bifele doar pentru azi; emailul pe
+    loc doar la incident (medicamentele în rezumatul de seară); corectarea fără notificare nouă; copiii unui incident nu se schimbă după
+    salvare; ștergerea doar de director; recepția și contabilitatea nu văd filele. ⚖️ De citit de jurist: păstrarea, temeiul (art. 9),
+    modelul de proces-verbal (nu înlocuiește raportarea la ISJ).
 - [x] Hotărârile lui Flavian (30.12) pentru §5.1: poveștile din Biblie la școală rămân, cu același comutator al directorului (v141);
   recunoașterea vocii la citire: da, începem acasă (✅ pilotul „📖 Citesc cu voce tare”, val2g, mai jos); plata online: nu încă; albumul foto al grupei: pozele se păstrează 1 an
   (de făcut, nu există încă); grădinița privată: plata în plus se scade singură din luna următoare (v141).
