@@ -3,7 +3,7 @@
 // (variante amestecate; la 3–5 ani, variante cu desene) și insigna desenată.
 // Kooli vorbește doar cu propozițiile înregistrate (Kooli.spuneText, vocea M); fără înregistrare, textul rămâne în bulă.
 // Fără cronometru și fără clasament: copilul merge în ritmul lui.
-import { TEME as TEME_C, NIVELURI, eMic, idTema, durataCadru } from './cercetas.mjs';
+import { TEME as TEME_C, NIVELURI, ORDINE, eMic, idTema, durataCadru } from './cercetas.mjs';
 import { CLIPURI } from './clipuri.mjs';
 import { desen, picto } from './desene.mjs';
 import { SPUNE, LAUDE, GRESIT } from './texte.mjs';
@@ -51,6 +51,10 @@ export function stil() {
 .cs-niveluri { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
 .cs-niveluri button { min-height: 44px; border-radius: 999px; border: 2px solid #b9dcae; background: #fff; font: inherit; font-weight: 700; padding: 4px 14px; cursor: pointer; }
 .cs-niveluri button.activ { background: #4f9a46; color: #fff; border-color: #4f9a46; }
+.cs-niveluri button { display: grid; justify-items: center; line-height: 1.15; }
+.cs-niveluri button small { font-weight: 600; font-size: .72rem; opacity: .8; }
+.cs-niveluri button.propriu:not(.activ) { border-color: #4f9a46; }
+.cs-nivel-acum { text-align: center; margin: 8px 0 2px; font-weight: 700; color: #3c6b35; }
 .cs-fise { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 4px 2px 8px; }
 .cs-fise::-webkit-scrollbar { display: none; }
 .cs-fisa { flex: 0 0 100%; scroll-snap-align: center; background: #fff; border-radius: 22px; overflow: hidden; box-shadow: 0 4px 14px #0000001a; display: grid; }
@@ -294,9 +298,21 @@ export function weekendCard(W, { gata = false, laGata = null, nivel = '' } = {})
 }
 
 /** Butoanele de nivel (doar dacă sunt mai multe). */
-export function niveluriBtn(niveluri, nivel, alege) {
-  if (!niveluri || niveluri.length < 2) return null;
-  return el('div', { class: 'cs-niveluri', role: 'group', 'aria-label': 'Nivelul' }, niveluri.map((n) => el('button', { type: 'button', class: n === nivel ? 'activ' : null, 'aria-pressed': String(n === nivel), onclick: () => alege(n) }, NIVELURI[n].nume)));
+// Nivelurile, cu eticheta fiecăruia, ca să știe ce deschide: al lui („⭐ clasa ta”) și cele de dinainte („mai ușor”).
+// Nivelurile mai mari nu apar (Flavian, 02.01.2027: la început vede doar ce e sub el și ce e al lui).
+export function eticheta(n, propriu, cui = 'clasa ta') {
+  if (!propriu || !ORDINE.includes(propriu)) return '';
+  return n === propriu ? `⭐ ${cui}` : ORDINE.indexOf(n) < ORDINE.indexOf(propriu) ? 'mai ușor' : 'mai greu';
+}
+export function niveluriBtn(niveluri, nivel, alege, { propriu = null, cui = 'clasa ta' } = {}) {
+  if (!niveluri || !niveluri.length) return null;
+  const et = eticheta(nivel, propriu, cui);
+  const acum = el('p', { class: 'cs-nivel-acum' }, `Temele pentru ${NIVELURI[nivel].nume}${et ? ` · ${et}` : ''}`);
+  if (niveluri.length < 2) return acum;
+  return el('div', {}, el('div', { class: 'cs-niveluri', role: 'group', 'aria-label': 'Nivelul' }, niveluri.map((n) => {
+    const e = eticheta(n, propriu, cui);
+    return el('button', { type: 'button', class: [n === nivel ? 'activ' : '', n === propriu ? 'propriu' : ''].join(' ').trim() || null, 'aria-pressed': String(n === nivel), onclick: () => alege(n) }, el('span', {}, NIVELURI[n].nume), e ? el('small', {}, e) : null);
+  })), acum);
 }
 
 export { eMic, idTema, TEME_C, NIVELURI };

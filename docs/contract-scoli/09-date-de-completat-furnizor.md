@@ -34,7 +34,7 @@ Prețurile sunt pentru un an școlar, în lei, fără TVA.
 
 | Câmpul | Unde apare | Valoarea |
 | --- | --- | --- |
-| Prețul pachetului „O clasă” (30 de elevi, 2 profesori) | Anexa 1 | |
+| Prețul pachetului „O clasă” (30 de elevi, 1 profesor) | Anexa 1 | |
 | Prețul pachetului „Școală mică” (150 de elevi, 15 profesori) | Anexa 1 | |
 | Prețul pachetului „Școală” (400 de elevi, 40 de profesori) | Anexa 1 | |
 | Prețul pachetului „Școală mare” (1.000 de elevi, 100 de profesori) | Anexa 1 | |

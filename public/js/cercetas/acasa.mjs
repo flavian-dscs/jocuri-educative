@@ -32,7 +32,7 @@ export async function cercetasEcran(c, ctx) {
     loc.append(h('div', { class: 'cs' },
       kb.nod,
       h('p', { class: 'f-mic f-centru' }, `Fișe cu desene, un clip și câteva întrebări. Pentru fiecare temă știută primești o insignă de cercetaș${d.bani_tema ? ` și, prima dată, +${d.bani_tema} 💰 (de ${d.plafon_zi} ori pe zi)` : ''}.`),
-      U.niveluriBtn(d.niveluri, nivel, (n) => ((nivel = n), U.taci(), lista())),
+      U.niveluriBtn(d.niveluri, nivel, (n) => ((nivel = n), U.taci(), lista()), { propriu: d.nivel }),
       U.listaTeme(D.TEME, { are, alege: (t) => parcurs(t) }),
       U.weekendCard(D.WEEKEND, { nivel })));
   }

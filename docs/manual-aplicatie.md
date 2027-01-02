@@ -178,7 +178,7 @@ aplicația.”
    - 🤔 Ghicitori (444, de la 3 ani la clasa a IV-a): acasă 6–10 ani cu „Alege” sau „Scrie” pe tastatura mare, indiciu, răspunsul
      după 2 încercări, progresul pe nivel, bănuții verificați pe server (cel mult 10 pe zi), 6 abțibilduri (`familie-ghicitori`);
      la cei mici, în 🎪 Joacă: ghicitoarea în bula lui Kooli și desenul de atins (`familie-mici-ghicitori`) (după v148)
-   - 🏕️ Cercetaș (6–10 ani și căsuța 🏕️ de la /mici): fișe cu desene, clipuri scurte, mini-test, insigna temei (bănuți doar la școlari, o dată pe temă, cel mult 4 pe zi), „🌲 Cercetașul de weekend” și „✓ Am făcut-o” în zona părintelui (`familie-cercetas`, după v148)
+   - 🏕️ Cercetaș (6–10 ani și căsuța 🏕️ de la /mici): fișe cu desene, clipuri scurte, mini-test, insigna temei (bănuți doar la școlari, o dată pe temă, cel mult 4 pe zi), „🌲 Cercetașul de weekend” și „✓ Am făcut-o” în zona părintelui (`familie-cercetas`, după v148); nivelurile până la clasa copilului, etichetate „⭐ clasa ta” / „mai ușor” (după v151)
 8. **Invită un coleg** și perioada gratuită a școlii
    - 🏫 „Încercați gratuit” (/incercati-gratuit): școala din listă, datele învățătorului, „De unde ați aflat de noi?” (opțional) și
      codul UTM al linkului, salvate în cont; colegii veniți cu linkul de invitație nu primesc întrebarea (`scoala-incercati-gratuit`)
@@ -369,6 +369,13 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
      „🏠 Aplicația pentru acasă”.
 
 ## Ce e nou
+
+### v152 (publicată pe 02.01.2027): etichetele nivelurilor la Cercetaș, „O clasă” = 1 învățător și 30 de elevi
+
+- 🏕️ **Cercetaș** (acasă, /mici, tabla): butoanele nivelurilor au eticheta „⭐ clasa ta” / „⭐ clasa voastră” / „⭐ vârsta ta” și
+  „mai ușor” la cele de dinainte, iar sub ele „Temele pentru …”; copilul vede nivelurile până la clasa lui (decizia lui Flavian, 02.01.2027).
+- 📦 **Licența „O clasă”**: un profesor și cel mult 30 de elevi (pachetul, Anexa 1, catalogul SEAP, dosarul de achiziție); reprezentantul
+  legal al furnizorului (Flavian Popescu, administrator) trecut în date și în declarația privind protecția datelor. Prețul rămâne de stabilit.
 
 ### v151 (publicată pe 01.01.2027): reînscrierile, registrul incidentelor, medicamentele, dosarul de achiziție, tura care anunță familia
 

@@ -5,6 +5,23 @@
 // Textele cu **îngroșat** se scriu îngroșat.
 
 export const NOI = {
+  152: {
+    data: '02.01.2027',
+    scoala: [
+      '🏕️ **Cercetaș pe tablă**: nivelul clasei are eticheta „⭐ clasa voastră”, cel de dinainte „mai ușor”; sub butoane scrie ce teme sunt deschise.',
+      '📦 **Dosarul de achiziție**: „O clasă” = un învățător și cel mult 30 de elevi; declarația privind protecția datelor are numele reprezentantului legal al furnizorului.',
+    ],
+    gradinita: [],
+    afterSchool: [],
+    familie: [
+      '🏕️ **Cercetaș**: nivelurile au etichete, „⭐ clasa ta” și „mai ușor”, ca să știe copilul ce deschide; vede nivelurile până la clasa lui (la /mici, „⭐ vârsta ta”).',
+    ],
+    deTestat: [
+      'Acasă, un copil de clasa a III-a → 🏕️ Cercetaș: butoanele CP, I, II cu „mai ușor”, clasa a III-a cu „⭐ clasa ta”; sub ele „Temele pentru clasa a III-a · ⭐ clasa ta”. Schimbați clasa din „✏️ Modifică” și verificați din nou.',
+      'Școala demo, învățătorul de clasa a IV-a → 🏕️ Cercetaș: „⭐ clasa voastră”.',
+      'Școala demo, director: „🔑 Licența școlii” → „📄 Deschide dosarul”: „un învățător și cel mult 30 de elevi” și, la declarația privind protecția datelor, „Flavian Popescu, administrator”.',
+    ],
+  },
   151: {
     data: '01.01.2027',
     scoala: [

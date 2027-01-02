@@ -38,6 +38,18 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     minutele pe zi trec în limita școlarului (5 → 10, minimul de acolo; o limită pusă deja rămâne); joaca liberă și povestea de
     noapte de la cei mici nu se mută (la școlari au setările lor).
 
+## 🗳️ Decizii Flavian (02.01.2027, după v151)
+1. **Cercetaș: la început copilul vede doar nivelurile de sub el și pe al lui, dar etichetate, ca să știe ce deschide.**
+   ✅ Butoanele nivelurilor au eticheta „⭐ clasa ta” (la tablă „⭐ clasa voastră”, la /mici „⭐ vârsta ta”) și „mai ușor” la cele de dinainte;
+   sub ele, „Temele pentru clasa a III-a · ⭐ clasa ta”. Nivelurile mai mari nu apar (`public/js/cercetas/ui.mjs`, `niveluriBtn`). „La început”:
+   dacă Flavian vrea mai târziu și nivelurile mai mari (de exemplu deschise după insignele clasei lui), e o decizie nouă.
+2. **Reprezentantul legal: Flavian Popescu** (administrator). ✅ În `docs/contract-scoli/date-furnizor.json` (contractul și anexele) și în
+   declarația privind protecția datelor din dosarul de achiziție (textul și căsuța de semnătură).
+3. **Prețul licenței: încă nestabilit.** Oferta din dosarul de achiziție rămâne cu câmpul gol până îl pune administratorul la pachetul „O clasă”.
+4. **„O clasă” = un profesor și cel mult 30 de elevi** (înlocuiește „2 profesori” și „un învățător + 25 de elevi” din decizia 7 de după v150).
+   ✅ Pachetul din `server/licente.js` (și pachetul deja salvat, la pornire; licențele deja acordate rămân cum sunt), Anexa 1, catalogul SEAP,
+   formularul „Date de completat” și dosarul de achiziție.
+
 ## 🗳️ Decizii Flavian (01.01.2027, după v150)
 1. **Reînscrierea pentru anul următor: da, o pornește centrul** (grădinița, after-school-ul), cu termenul ales de centru.
    ✅ (val5b, după v150, nepublicat) „🔁 Reînscrieri 2027–2028” în portal (grădinița de stat și privată, after-school): `server/reinscrieri.js`,

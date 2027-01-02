@@ -25,7 +25,7 @@ export async function cercetasMici(loc, o) {
     loc.replaceChildren(el('div', { class: 'cs' },
       U.bula(SPUNE.salut).nod,
       el('p', { class: 'm-text-parinte' }, 'Pentru părinte: Kooli îi arată copilului cum să fie în siguranță afară. Citiți-i sfaturile de sub desene; la întrebări, copilul atinge desenul potrivit. Afară, totul se face împreună cu un adult.'),
-      U.niveluriBtn(d.niveluri, nivel, (n) => ((nivel = n), ton('atinge'), lista())),
+      U.niveluriBtn(d.niveluri, nivel, (n) => ((nivel = n), ton('atinge'), lista()), { propriu: d.nivel || nivelDupaVarsta(o.varsta || 5), cui: 'vârsta ta' }),
       U.listaTeme(D.TEME, { are, alege: (t) => (ton('atinge'), o.maiPoate && !o.maiPoate() ? o.laFinal?.() : parcurs(t)) }),
       U.weekendCard(D.WEEKEND, { nivel })));
   }
