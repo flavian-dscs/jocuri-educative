@@ -1,0 +1,121 @@
+/* 🏝️ Kooliland (Școala jocurilor acasă și pagina clasei la tablă): tabla cu zone colorate. Fiecare zonă are, pe lângă
+   culoare, un model (buline, dungi, pătrățele…) și marginile groase între zone, ca să se citească și fără culori
+   (copiii care nu deosebesc culorile, „Contrast mare”). Căsuțele au cel puțin 44 px cât permite ecranul. */
+
+.kl { display: grid; gap: 10px; }
+.kl-masa { display: grid; gap: 10px; justify-items: center; }
+.kl-tabla-loc { position: relative; display: grid; gap: 2px; }
+.kl-nr-sus { display: grid; grid-template-columns: repeat(var(--n), 1fr); color: #64748b; font-weight: 800; font-size: .72rem; text-align: center; padding: 0 4px; }
+.kl-nr-r { position: absolute; top: 1px; left: 3px; font-size: .62rem; font-weight: 900; color: #334155b3; pointer-events: none; line-height: 1; }
+.kl-tabla {
+  --mar: min(calc(100vw - 24px), 540px);
+  box-sizing: border-box;
+  display: grid; grid-template-columns: repeat(var(--n), 1fr); grid-template-rows: repeat(var(--n), 1fr);
+  width: var(--mar); height: var(--mar); border: 4px solid #1e293b; border-radius: 10px; overflow: hidden;
+  background: #1e293b; touch-action: manipulation; user-select: none; -webkit-user-select: none;
+}
+.kl-tabla.mic { --mar: min(calc(100vw - 60px), 300px); }
+.kl-c {
+  position: relative; border: 0; margin: 0; padding: 0; min-width: 0; min-height: 0; cursor: pointer; font-family: inherit;
+  display: grid; place-items: center; color: #1e293b; -webkit-tap-highlight-color: transparent;
+  box-shadow: inset 0 0 0 .5px #33415555;
+}
+/* marginile groase între zone (fiecare căsuță își desenează partea) */
+.kl-c.ms { border-top: 3px solid #1e293b; }
+.kl-c.mj { border-bottom: 3px solid #1e293b; }
+.kl-c.mst { border-left: 3px solid #1e293b; }
+.kl-c.md { border-right: 3px solid #1e293b; }
+.kl-c:focus-visible { outline: 3px solid #0f172a; outline-offset: -5px; z-index: 2; }
+
+/* zonele: culoarea + modelul */
+.kl-z0 { background-color: #fde68a; background-image: radial-gradient(#b4530955 18%, transparent 20%); background-size: 12px 12px; }
+.kl-z1 { background-color: #bfdbfe; background-image: repeating-linear-gradient(45deg, #1d4ed833 0 3px, transparent 3px 10px); }
+.kl-z2 { background-color: #bbf7d0; background-image: linear-gradient(#15803d33 1.5px, transparent 1.5px), linear-gradient(90deg, #15803d33 1.5px, transparent 1.5px); background-size: 10px 10px; }
+.kl-z3 { background-color: #fbcfe8; }
+.kl-z4 { background-color: #fed7aa; background-image: repeating-linear-gradient(0deg, #c2410c33 0 2px, transparent 2px 9px); }
+.kl-z5 { background-color: #ddd6fe; background-image: repeating-linear-gradient(90deg, #6d28d933 0 2px, transparent 2px 9px); }
+.kl-z6 { background-color: #99f6e4; background-image: radial-gradient(circle, transparent 28%, #0f766e44 30% 42%, transparent 44%); background-size: 14px 14px; }
+.kl-z7 { background-color: #e7d8c0; background-image: conic-gradient(#78552b2e 25%, transparent 0 50%, #78552b2e 0 75%, transparent 0); background-size: 14px 14px; }
+html.contrast-mare .kl-z0 { background-color: #facc15; background-image: radial-gradient(#00000080 18%, transparent 20%); }
+html.contrast-mare .kl-z1 { background-color: #60a5fa; background-image: repeating-linear-gradient(45deg, #00000066 0 3px, transparent 3px 10px); }
+html.contrast-mare .kl-z2 { background-color: #4ade80; background-image: linear-gradient(#00000066 1.5px, transparent 1.5px), linear-gradient(90deg, #00000066 1.5px, transparent 1.5px); }
+html.contrast-mare .kl-z3 { background-color: #f472b6; }
+html.contrast-mare .kl-z4 { background-color: #fb923c; background-image: repeating-linear-gradient(0deg, #00000066 0 2px, transparent 2px 9px); }
+html.contrast-mare .kl-z5 { background-color: #a78bfa; background-image: repeating-linear-gradient(90deg, #00000066 0 2px, transparent 2px 9px); }
+html.contrast-mare .kl-z6 { background-color: #2dd4bf; background-image: radial-gradient(circle, transparent 28%, #00000080 30% 42%, transparent 44%); }
+html.contrast-mare .kl-z7 { background-color: #d6b88a; background-image: conic-gradient(#00000055 25%, transparent 0 50%, #00000055 0 75%, transparent 0); }
+html.contrast-mare .kl-tabla, html.contrast-mare .kl-c.ms, html.contrast-mare .kl-c.mj, html.contrast-mare .kl-c.mst, html.contrast-mare .kl-c.md { border-color: #000; }
+html.contrast-mare .kl-c.ms { border-top-width: 4px; } html.contrast-mare .kl-c.mj { border-bottom-width: 4px; }
+html.contrast-mare .kl-c.mst { border-left-width: 4px; } html.contrast-mare .kl-c.md { border-right-width: 4px; }
+
+/* ce e în căsuță */
+.kl-x { font-size: calc(var(--mar) / var(--n) * .42); font-weight: 900; color: #334155; line-height: 1; }
+.kl-kooli { width: 82%; height: 82%; object-fit: contain; filter: drop-shadow(0 2px 2px #0f172a55); pointer-events: none; }
+.kl-c.nou .kl-kooli { animation: kl-sari .35s ease; }
+@keyframes kl-sari { from { transform: scale(.4); } 70% { transform: scale(1.12); } to { transform: none; } }
+/* un Kooli care încalcă o regulă */
+.kl-c.rau { box-shadow: inset 0 0 0 4px #dc2626; }
+.kl-c.rau::after { content: ''; position: absolute; inset: 0; background: #ef444455; pointer-events: none; }
+.kl-c.rau .kl-kooli { animation: kl-tremura .4s ease 2; }
+@keyframes kl-tremura { 25% { transform: translateX(-3px); } 75% { transform: translateX(3px); } }
+/* ajutorul: unitatea luminată, căsuțele arătate, căsuțele blocate de la sine (✕ șters) */
+.kl-c.lum::before { content: ''; position: absolute; inset: 0; background: #fffbeb99; pointer-events: none; }
+.kl-c.tinta { box-shadow: inset 0 0 0 4px #f59e0b, inset 0 0 0 7px #fffbeb; z-index: 1; }
+.kl-c.tinta::after { content: ''; position: absolute; inset: 6px; border-radius: 8px; border: 3px dashed #b45309; animation: kl-puls 1s ease-in-out infinite; pointer-events: none; }
+@keyframes kl-puls { 50% { opacity: .35; } }
+.kl-c.umbra:not(:has(.kl-x, .kl-kooli))::after { content: '✕'; position: absolute; inset: 0; display: grid; place-items: center; font-weight: 900; color: #33415566; font-size: calc(var(--mar) / var(--n) * .38); pointer-events: none; }
+.kl-c.gata { cursor: default; }
+
+/* butoanele de sub tablă */
+.kl-actiuni { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; }
+.kl-actiuni .f-btn, .kl-actiuni .kl-btn { min-height: 44px; }
+.kl-actiuni .kl-btn.galben { color: #78350f; }
+.kl-mod { display: inline-flex; border: 2px solid #cbd5e1; border-radius: 14px; overflow: hidden; background: #fff; }
+.kl-mod button { border: 0; background: #fff; font-family: inherit; font-weight: 800; padding: 0 12px; min-height: 44px; min-width: 48px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; }
+.kl-mod button[aria-pressed='true'] { background: #0d9488; color: #fff; }
+.kl-mod img { width: 24px; height: 24px; object-fit: contain; }
+.kl-rest { font-weight: 800; color: #475569; font-size: .9rem; }
+.kl-comut { display: flex; gap: 8px; align-items: center; font-weight: 700; font-size: .92rem; cursor: pointer; min-height: 44px; }
+.kl-comut input { width: 22px; height: 22px; }
+
+/* legenda zonelor (culoare + model + nume) */
+.kl-legenda { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 0; padding: 0; list-style: none; }
+.kl-legenda li { display: inline-flex; gap: 5px; align-items: center; font-size: .78rem; font-weight: 700; color: #334155; background: #fff; border-radius: 10px; padding: 3px 8px 3px 3px; border: 1px solid #e2e8f0; }
+.kl-legenda i { display: inline-block; width: 20px; height: 20px; border-radius: 6px; border: 2px solid #1e293b; }
+
+/* alegerea insulei și a greutății */
+.kl-niveluri { display: flex; flex-wrap: wrap; gap: 8px; }
+.kl-niveluri button { flex: 1 1 120px; border: 2px solid #e2e8f0; background: #fff; border-radius: 16px; padding: 10px; cursor: pointer; font-family: inherit; text-align: center; min-height: 64px; }
+.kl-niveluri button b { display: block; font-size: 1rem; }
+.kl-niveluri button small { display: block; color: #475569; font-weight: 700; font-size: .78rem; }
+.kl-niveluri button .et { color: #a16207; }
+.kl-niveluri button.propriu { border-color: #16a34a; }
+.kl-niveluri button[aria-pressed='true'] { border-color: #0d9488; background: #f0fdfa; box-shadow: inset 0 0 0 2px #0d9488; }
+.kl-greutati { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); margin-top: 10px; }
+.kl-greutate { border: 0; border-radius: 16px; padding: 12px 14px; cursor: pointer; font-family: inherit; text-align: left; color: #fff; box-shadow: 0 4px 0 #0f172a2e; display: flex; gap: 10px; align-items: center; min-height: 64px; }
+.kl-greutate.usor { background: linear-gradient(135deg, #16a34a, #0d9488); }
+.kl-greutate.normal { background: linear-gradient(135deg, #0284c7, #4f46e5); }
+.kl-greutate.greu { background: linear-gradient(135deg, #9333ea, #db2777); }
+.kl-greutate .ic { font-size: 1.8rem; }
+.kl-greutate b { display: block; font-size: 1.1rem; }
+.kl-greutate small { font-weight: 700; opacity: .95; font-size: .85rem; line-height: 1.3; display: block; }
+.kl-joc-ic img { width: 54px; height: 54px; object-fit: contain; }
+
+/* lecțiile */
+.kl-lectie { display: grid; gap: 10px; justify-items: center; }
+.kl-q { font-weight: 800; text-align: center; margin: 0; }
+
+/* 🏫 la tablă: căsuțe mari, „Ecran întreg” */
+.kl-clasa .kl-tabla { --mar: min(calc(100vw - 120px), 64vh, 640px); }
+.kl-clasa.ecran { position: fixed; inset: 0; z-index: 900; background: #ecfeff; overflow: auto; padding: 16px; }
+.kl-clasa.ecran .kl-tabla { --mar: min(calc(100vw - 80px), calc(100vh - 230px)); }
+.kl-clasa.ecran .kl-bula-clasa { font-size: 1.35rem; }
+.kl-sus { display: flex; gap: 8px; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+.kl-bula-loc { display: flex; gap: 10px; align-items: center; }
+.kl-bula-loc img { width: 64px; height: 64px; object-fit: contain; flex: none; }
+.kl-bula-clasa { background: #fff; border: 2px solid #99f6e4; border-radius: 18px; padding: 10px 14px; font-weight: 700; line-height: 1.35; flex: 1; min-height: 48px; }
+.kl-btn { border: 2px solid #cbd5e1; background: #fff; border-radius: 14px; padding: 8px 14px; font-family: inherit; font-weight: 800; cursor: pointer; font-size: 1rem; }
+.kl-btn.verde { background: #0d9488; border-color: #0d9488; color: #fff; }
+.kl-btn.galben { background: #fef3c7; border-color: #f59e0b; }
+.kl-btn:disabled { opacity: .5; cursor: default; }
+.kl-alege-tabla { display: flex; gap: 8px; align-items: center; justify-content: center; flex-wrap: wrap; font-weight: 800; }

@@ -2,7 +2,7 @@
 // Fiecare propoziție devine un mp3 în public/audio/kooli/texte/M/<xx>/<cheie>.mp3 (cheia: public/js/voce-inregistrata.mjs),
 // publicat cu site-ul, așa că nu mai e nevoie de vocea dispozitivului și nici de ElevenLabs când copilul folosește aplicația.
 //
-//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|povesti-5-6|adevarate|scriem|benzi|clipuri|tutoriale|sudoku|integrame|tabla|ghicitori|cercetas> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
+//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|povesti-5-6|adevarate|scriem|benzi|clipuri|tutoriale|sudoku|kooliland|integrame|tabla|ghicitori|cercetas> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
 //       (integrame: lecțiile și sfaturile; cu --definitii, și ghicitorile din bănci, toate sau --clase gradinita,cp,cl1)
 //       (ghicitori: propozițiile fixe; cu --ghicitori, și cele 444 de ghicitori, toate sau --niveluri g3,g4,g5,cp,c1…)
 //       → propozițiile de rostit ({ limba, text, sursa }), exact cum le caută aplicația
@@ -327,6 +327,12 @@ async function colecteazaSudoku(C) {
   for (const t of texteDeInregistrat()) C.spune(t, 'sudoku');
 }
 
+/** 🏝️ Kooliland din Școala jocurilor (public/js/kooliland/texte.mjs): lecțiile, regulile încălcate, ajutorul (propoziții fixe). */
+async function colecteazaKooliland(C) {
+  const { texteDeInregistrat } = await import('../public/js/kooliland/texte.mjs');
+  for (const t of texteDeInregistrat()) C.spune(t, 'kooliland');
+}
+
 /** 🧩 Codez cu Kooli (public/js/codare/texte.mjs + lecțiile din niveluri.mjs): tot ce spune Kooli în jocul de codare. */
 async function colecteazaCodare(C) {
   const { toateTextele } = await import('../public/js/codare/texte.mjs');
@@ -533,6 +539,7 @@ if (comanda === 'colecteaza') {
   else if (sectiune === 'clipuri') await colecteazaClipuri(C);
   else if (sectiune === 'tutoriale') await colecteazaTutoriale(C);
   else if (sectiune === 'sudoku') await colecteazaSudoku(C);
+  else if (sectiune === 'kooliland') await colecteazaKooliland(C);
   else if (sectiune === 'integrame') await colecteazaIntegrame(C, { definitii: !!a.definitii, clase: a.clase && a.clase !== true ? String(a.clase).split(',') : null });
   else if (sectiune === 'codare') await colecteazaCodare(C);
   else if (sectiune === 'tabla') await colecteazaTabla(C);

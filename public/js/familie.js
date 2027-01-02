@@ -3080,12 +3080,12 @@ async function cartileFamilie(c) {
     pagina(card(eroare(e.message || 'Jocul nu s-a putut deschide.')));
   }
 }
-// 🎓 Școala jocurilor lui Kooli: Kooli îl învață pe copil jocurile clasice (🁫 Domino, 🔢 Sudoku, 🧩 Integrame), apoi joacă împreună
+// 🎓 Școala jocurilor lui Kooli: Kooli îl învață pe copil jocurile clasice (🁫 Domino, 🔢 Sudoku, 🧩 Integrame, 🏝️ Kooliland), apoi joacă împreună
 async function scoalaJocuriFamilie(c) {
   if (jlPoarta(c, 'scoala-jocuri')) return;
   try {
     const { scoalaJocuriEcran } = await import('./scoala-jocuri.js');
-    await scoalaJocuriEcran(c, { pagina, api, acasa, card, eroare, confetti: confettiSimplu, cronometruJoc, gataPeAzi, personajKooli: Kooli.personajKooli, pozaKooli: Kooli.pozaKooli, spune: (t, o) => Kooli.spuneText(t, o) });
+    await scoalaJocuriEcran(c, { pagina, api, acasa, card, eroare, confetti: confettiSimplu, cronometruJoc, gataPeAzi, personajKooli: Kooli.personajKooli, pozaKooli: Kooli.pozaKooli, spune: (t, o) => Kooli.spuneText(t, o), intro: () => introJoc('kooliland') });
     introJoc('scoala-jocuri');
   } catch (e) {
     pagina(card(eroare(e.message || 'Școala jocurilor nu s-a putut deschide.')));

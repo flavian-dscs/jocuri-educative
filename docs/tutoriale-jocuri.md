@@ -62,6 +62,7 @@ Cerut de Flavian: fiecare joc are un tutorial; mai ales acasă, copilul află **
 | `culori` | 💦 Bătălia Culorilor | Acasă → 💦 Bătălia Culorilor (culori.js, culori-joc.js) | Sfatul cu comenzile în rundă. | 🎯📖🧠🕹️ + 2 pași |
 | `cartile` | 🃏 Cărțile lui Kooli | Acasă → 🃏 Cărțile lui Kooli (cartile.js) | Regulile fiecărui joc explicate pas cu pas la prima partidă (rămân). | 🎯📖🧠🕹️ + 2 pași |
 | `scoala-jocuri` | 🎓 Școala jocurilor | Acasă → 🎓 Școala jocurilor (scoala-jocuri.js, domino, sudoku, integrame; jocurile de masă în doi prin scoala-tabla.js: moara, mancala, patratele, dame, cinci, perechi) | „📜 Cum se joacă?”: lecțiile de domino, de Sudoku și de integrame, câte 11 pași; la Moara, Mancala, Damele câte 11, la Pătrățelele și Cinci la rând câte 10, la Perechi 9, toate cu mici sarcini pe tablă (rămân). | 🎯📖🧠🕹️ + 2 pași |
+| `kooliland` | 🏝️ Kooliland | Acasă → 🎓 Școala jocurilor → 🏝️ Kooliland (kooliland/acasa.mjs; prezentarea apare după lecții, la meniul jocului) | „📜 Cum se joacă?”: 8 pași, câte o lecție pentru fiecare regulă pe o insulă de 4 × 4, apoi o insulă rezolvată împreună; „💡 Ajutor cu Kooli” arată pasul următor și de ce. La școală, pagina clasei „🏝️ Kooliland” are aceleași lecții, pe tablă. | 🎯📖🧠🕹️ + 2 pași |
 | `codare` | 🧩 Codez cu Kooli | Acasă → 🧩 Codez cu Kooli (codare/ecran.mjs) | Fiecare capitol are lecția lui (Kooli arată blocul nou pe hartă, programul rulează singur); 💡 Ajutor arată programul bloc cu bloc. | 🎯📖🧠🕹️ + 3 pași |
 | `gradina` | 🌱 Grădina mea | Acasă → 🌱 Grădina mea (gradina.js) | Textele ecranului. | 🎯📖🧠🕹️ + 3 pași |
 | `sporturi` | 🏅 Ești arbitru! | Acasă → 🏅 Ești arbitru! (sporturi.js) | Cartonașele cu reguli (rămân). | 🎯📖🧠🕹️ |
@@ -103,7 +104,7 @@ Pe lângă acestea, în meniul copilului mai sunt ecrane care nu sunt jocuri (�
 
 ## 🎙️ Propozițiile de înregistrat (vocea lui Kooli)
 
-Una pe rând, exact cum le caută aplicația (cheia fișierului vine din text). 300 propoziții, 55 prezentări.
+Una pe rând, exact cum le caută aplicația (cheia fișierului vine din text). 303 propoziții, 56 prezentări.
 Kooli citește singur cardul (povestea, ce ai de făcut, cum joci, ce înveți; la cei mici: povestea, ce ai de făcut, cum) și apoi
 fiecare pas arătat pe ecran (Flavian, 31.12.2026: copiii care nu știu să citească trebuie să afle totul de la Kooli). O propoziție
 încă neînregistrată e sărită; 🔊 repetă; după ce Kooli termină, butonul mare pulsează.
@@ -197,6 +198,9 @@ fiecare pas arătat pe ecran (Flavian, 31.12.2026: copiii care nu știu să cite
   - pas: Alege un joc. Prima dată îți arată regulile.
   - pas: La fiecare rundă spui cine câștigă sau câte cărți iei.
 - `scoala-jocuri`: Kooli știe jocurile pe care le joacă bunicii și vrea să te învețe și pe tine. Înveți domino și Sudoku, apoi joci cu Kooli și iei insigna fiecărui joc. La domino potrivești piesele, iar la Sudoku pui numerele care lipsesc. Numeri, potrivești și gândești pas cu pas.
+- `kooliland`: Pe insulele din Kooliland, fiecare Kooli își caută locul lui. Pui câte un Kooli pe fiecare rând, pe fiecare coloană și în fiecare zonă colorată. Atingi o căsuță o dată pentru ✕ și încă o dată pentru Kooli. Doi Kooli nu se ating, nici pe colț. Logică și atenție: tragi concluzii pas cu pas, fără să ghicești.
+  - pas: Începi cu „Cum se joacă?”: câte o lecție pentru fiecare regulă.
+  - pas: Dacă te încurci, „Ajutor cu Kooli” îți arată pasul următor și de ce.
 - `codare`: Mașinuța, roboțelul și creionul lui Kooli fac doar ce le spui tu, cu blocuri. Pui blocurile în ordine, ca mașinuța să ajungă la garaj și roboțelul să danseze. Atingi un bloc ca să intre în program, apoi apeși Pornește și vezi ce se întâmplă. Înveți să programezi pas cu pas: ordinea comenzilor, repetarea, condițiile și blocurile tale.
   - pas: Fiecare capitol începe cu o lecție scurtă: Kooli îți arată blocul nou.
   - pas: Atinge blocurile ca să faci programul. Linia galbenă arată unde intră următorul.
@@ -236,7 +240,7 @@ fiecare pas arătat pe ecran (Flavian, 31.12.2026: copiii care nu știu să cite
 - `mici-joaca-statui`: Muzica pornește și se oprește. Când tace muzica, îngheți. Dansezi, apoi stai nemișcat.
 - `mici-joaca-misiuni`: Kooli caută ceva prin casă. Adu ce cere Kooli. Cauți prin casă, apoi atingi ✓.## 🎙️ Propozițiile de înregistrat (vocea lui Kooli)
 
-Una pe rând, exact cum le caută aplicația (cheia fișierului vine din text). 300 propoziții, 55 prezentări.
+Una pe rând, exact cum le caută aplicația (cheia fișierului vine din text). 303 propoziții, 56 prezentări.
 Kooli citește singur cardul (povestea, ce ai de făcut, cum joci, ce înveți; la cei mici: povestea, ce ai de făcut, cum) și apoi
 fiecare pas arătat pe ecran (Flavian, 31.12.2026: copiii care nu știu să citească trebuie să afle totul de la Kooli). O propoziție
 încă neînregistrată e sărită; 🔊 repetă; după ce Kooli termină, butonul mare pulsează.

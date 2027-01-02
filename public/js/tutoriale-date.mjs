@@ -350,6 +350,17 @@ const T = {
       { ic: '🁫', text: 'Apoi joci cu Kooli, nivel cu nivel.' },
     ],
   },
+  kooliland: {
+    titlu: 'Kooliland', icon: '🏝️',
+    poveste: 'Pe insulele din Kooliland, fiecare Kooli își caută locul lui.',
+    scop: 'Pui câte un Kooli pe fiecare rând, pe fiecare coloană și în fiecare zonă colorată.',
+    cum: 'Atingi o căsuță o dată pentru ✕ și încă o dată pentru Kooli. Doi Kooli nu se ating, nici pe colț.',
+    inveti: 'Logică și atenție: tragi concluzii pas cu pas, fără să ghicești.',
+    pasi: [
+      { ic: '📜', text: 'Începi cu „Cum se joacă?”: câte o lecție pentru fiecare regulă.' },
+      { ic: '💡', text: 'Dacă te încurci, „Ajutor cu Kooli” îți arată pasul următor și de ce.' },
+    ],
+  },
   codare: {
     titlu: 'Codez cu Kooli', icon: '🧩',
     poveste: 'Mașinuța, roboțelul și creionul lui Kooli fac doar ce le spui tu, cu blocuri.',

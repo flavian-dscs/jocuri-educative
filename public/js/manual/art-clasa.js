@@ -768,6 +768,27 @@ export default [
       'Acasă, elevii găsesc aceleași teme la jocuri, unde își pot câștiga insignele.',
     ],
   },
+  // ---------- 🏝️ Kooliland ----------
+  {
+    id: 'clasa-kooliland',
+    titlu: 'Cum rezolvăm cu clasa o insulă din „🏝️ Kooliland” (jocul de logică cu Kooli)?',
+    roluri: ['profesor', 'director'],
+    pagini: ['/clasa/:id/kooliland'],
+    cuvinte: 'kooliland joc de logica insula zone colorate rand coloana zona kooli nu se ating x ajutor cu kooli fa pasul gandire logica atentie concluzii tabla proiector ecran intreg 4x4 5x5 6x6 7x7 8x8 usor normal greu problema puzzle',
+    pasi: [
+      'În meniul „Clasa mea”, la „Pe tablă”, apăsați **„🏝️ Kooliland”**.',
+      'Prima dată apăsați **„📜 Cum se joacă?”**: 8 pași scurți, câte unul pentru fiecare regulă (un singur Kooli pe fiecare rând, pe fiecare coloană și în fiecare zonă colorată; doi Kooli nu se ating, nici pe colț), apoi clasa rezolvă împreună o insulă de 4 × 4.',
+      'Alegeți insula: cea a clasei (eticheta „⭐ clasa voastră”) sau una de dinainte („mai ușor”): 4 × 4 la clasa pregătitoare, 5 × 5 la clasa I, 6 × 6 la clasa a II-a, 7 × 7 la clasa a III-a, 8 × 8 la clasa a IV-a. Apoi alegeți greutatea: 🌱 ușor, 🌿 normal sau 🌳 greu (câte 30 de table fiecare). Apăsați **„⛶ Ecran întreg”** pentru tablă sau videoproiector.',
+      'Elevii spun unde stă Kooli sau unde punem ✕, iar dumneavoastră atingeți căsuța: o dată pentru ✕, încă o dată pentru Kooli, a treia oară se golește (ținut apăsat pune direct Kooli). Sub tablă puteți alege ce pune o atingere (🔁 pe rând, doar ✕, doar Kooli), **„↶ Înapoi”** și „✕ automat în jurul lui Kooli”.',
+      'Când clasa se împotmolește, apăsați **„💡 Ajutor cu Kooli”**: Kooli luminează pasul următor și spune de ce (de exemplu „Zona galbenă are loc doar pe rândul 2…”). Cu **„✔ Fă pasul”**, Kooli îl face pe tablă. Cu **◀ ▶** treceți la altă tablă; la final, **„➡️ Următoarea insulă”**.',
+    ],
+    note: [
+      'Un Kooli pus împotriva unei reguli se face roșu, iar Kooli spune ce regulă încalcă. Nu sunt vieți, ceas sau clasament.',
+      'Fiecare zonă are, pe lângă culoare, un model (buline, dungi, pătrățele…) și margini groase, iar sub tablă legenda spune culoarea și modelul fiecărei zone: tabla se citește și de elevii care nu deosebesc culorile.',
+      'Fiecare tablă are o singură soluție, care se găsește doar cu judecată, fără ghicit. Ce exersează elevii: logica, atenția și cum se trage o concluzie (dacă zona galbenă stă toată pe rândul 2, altcineva nu mai poate sta pe rândul 2).',
+      'La școală nu se dau bănuți și nu se salvează nimic despre elevi; pe dispozitiv se ține minte doar la ce tablă a rămas clasa. Acasă, elevii găsesc Kooliland în „🎓 Școala jocurilor”, cu bănuți și insigne.',
+    ],
+  },
   // ---------- 🗺️ expediția clasei ----------
   {
     id: 'clasa-expeditie',

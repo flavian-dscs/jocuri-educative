@@ -101,6 +101,10 @@ aplicația.”
    - 🤔 Ghicitori pe tablă: nivelul clasei sau oricare din cele 8 (3 ani → clasa a IV-a), o ghicitoare mare, 💡 indiciul,
      „👀 Arată răspunsul” cu desenul, ecran mare; fără date despre elevi, fără asistent (`clasa-ghicitori`, după v148)
    - 🏕️ Cercetaș pe tablă: siguranța în natură pe teme (fișe cu desene, clip scurt cu Kooli, întrebări cu toată clasa, ideea de weekend pentru familii; nu se salvează nimic despre elevi) (`clasa-cercetas`, după v148)
+   - 🏝️ Kooliland pe tablă: jocul de logică cu Kooli rezolvat de toată clasa (câte un Kooli pe fiecare rând, coloană și zonă
+     colorată, fără să se atingă): lecțiile „📜 Cum se joacă?” (8 pași), insula clasei „⭐ clasa voastră” și cele de dinainte
+     (4 × 4 … 8 × 8), greutatea ușor / normal / greu, „💡 Ajutor cu Kooli” + „✔ Fă pasul”, ↶, „✕ automat”, ⛶ ecran întreg;
+     zonele cu model și margini groase (se citesc și fără culori); fără bănuți, nimic salvat despre elevi (`clasa-kooliland`, după v152)
    - Tema pentru acasă și legătura cu părinții
    - Testele de unitate, calificativele, diplomele
    - Pregătirea pentru Evaluarea Națională (II și IV): testele de antrenament, punctajele pe itemi, raportul
@@ -155,9 +159,16 @@ aplicația.”
    - „🧭 Harta mea”, „📊 Săptămâna”, bănuții, promisiunea, legarea de școală, mesajele
    - 🔔 Notificările de pe pagina părinților cu linkul de la învățător, cu ✉️ rezumatul zilei pe email pentru cei fără telefon abonat (`familie-notificari-link`, după v148)
    - 🏙️ Orașul sKOOLplay și casele personajelor de pe Strada personajelor (`familie-oras`, v129)
-   - 🎓 Școala jocurilor: domino, Sudoku, integrame și jocurile de masă în doi (Moara, Mancala, Pătrățelele, Damele, Cinci la rând,
+   - 🎓 Școala jocurilor: domino, Sudoku, integrame, 🏝️ Kooliland și jocurile de masă în doi (Moara, Mancala, Pătrățelele, Damele, Cinci la rând,
      Perechi): lecțiile „Cum se joacă?”, Kooli pe 3 niveluri care joacă pe telefon, jocul în doi pe același telefon, insigna,
-     bănuții cu partida rejucată pe server; Damele pe 8 × 8, cu săritura obligatorie (`familie-scoala-jocuri`)
+     bănuții cu partida rejucată pe server; Damele pe 8 × 8, cu săritura obligatorie (`familie-scoala-jocuri`).
+     Kooliland (după v152): câte un Kooli pe fiecare rând, coloană și zonă, fără să se atingă; insulele 4 × 4 (CP) … 8 × 8
+     (clasa a IV-a), copilul vede insula clasei lui („⭐ clasa ta”) și pe cele de dinainte („mai ușor”), câte 30 de table
+     ușoare / normale / grele (făcute de `scripts/kooliland-genereaza.mjs`, fiecare cu o singură soluție, găsită doar cu
+     judecată); atingere ✕ → Kooli → gol (ținut apăsat: Kooli), ↶, „✕ automat în jurul lui Kooli” (oprit la început),
+     Kooli roșu cu regula încălcată, „💡 Ajutor cu Kooli” (pasul următor și de ce); fără vieți, ceas sau clasament; bănuții
+     după mărime (+1 la greu, +1 fără reguli încălcate) în plafonul Școlii jocurilor, rezolvarea verificată pe server;
+     insigna 🎓/🥈 (10 insule)/🥇 (5 grele), abțibild pentru fiecare mărime
    - Acasă 3–6 ani: ecranul celor mici (`familie-mici`), 🎪 Joacă (`familie-mici-joaca`), ▶ drumul zilei (`familie-mici-drum`, v139), 📚 Împreună (`familie-mici-impreuna`),
      🌼 Poienița lui Kooli și 📒 Albumul (`familie-mici-poienita`, v138), 🧲 Fișa de frigider (`familie-mici-frigider`, v138)
    - 📖 Poveștile de 5 și 6 ani în 📚 Împreună (36 + 36, câte una pe săptămână, mai lungi, cu „🧩 Problema de rezolvat” și „🤔 Ce ai fi făcut tu?”; în `familie-mici-impreuna`)
