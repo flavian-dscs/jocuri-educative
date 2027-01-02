@@ -244,7 +244,7 @@ test('ecranele: „Fără grabă” la jocurile clasei, semnul doar pentru profe
   const clasa = citeste('public/js/views/classroom.js');
   assert.match(clasa, /joacaAcum\(\)\.some\(\(s\) => s\.sprijin\?\.fara_graba\)/);
   assert.match(clasa, /'jocuri:fara-graba-joc'/);
-  assert.match(clasa, /'🧩 Profil de sprijin'/);
+  assert.ok(clasa.includes("'aria-label': 'Profil de sprijin' }, '🧩')") && !clasa.includes("'🧩 Profil de sprijin') : null"), 'în lista clasei doar iconița mică, fără text (pagina se poate proiecta pe tablă)');
   // pe ecranele copilului nu apare cuvântul „profil” și nici vreun diagnostic
   const tema = citeste('public/tema.html');
   assert.ok(!/Profil de sprijin|diagnostic/i.test(tema.replace(/\/\/.*$/gm, '')), 'tema nu spune „profil” sau „diagnostic”');

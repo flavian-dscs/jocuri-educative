@@ -1592,7 +1592,8 @@ table.en-grila td { padding: 3px 4px; }
 }
 
 /* 🧩 Profilul de sprijin (pagina elevului, pagina clasei, pornirea jocurilor) */
-.sprijin-semn { margin-top: 2px; }
+.student-card:has(.sprijin-semn) { position: relative; }
+.sprijin-semn { position: absolute; top: 6px; right: 8px; font-size: .85rem; opacity: .55; cursor: help; }
 .sprijin-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
 .sprijin-rand { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 12px; }
 .sprijin-rand.pornit { background: var(--info-bg); border-color: transparent; }

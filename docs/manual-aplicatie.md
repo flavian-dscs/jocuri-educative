@@ -116,7 +116,7 @@ aplicația.”
    - 🧩 Profilul de sprijin al elevului (Ș-N1, B4, după v152, nepublicat): pe pagina elevului, doar comutatoare (Fără grabă,
      Timp prelungit ×1,5/×2, Mai puține variante, Scris ușor de citit, Întrebări citite de Kooli, Tema pe nivelul lui), fără
      diagnostic, fără text liber, fără certificatul CES; îl schimbă învățătorul clasei și directorul, îl văd profesorii clasei;
-     semnul „🧩 Profil de sprijin” în lista clasei; istoricul „activ de la … până la …”; 📄 Fișa de sprijin (A4, lângă PII);
+     iconița mică 🧩, fără text, în lista clasei (pagina se poate proiecta); istoricul „activ de la … până la …”; 📄 Fișa de sprijin (A4, lângă PII);
      unde se aplică (tema, fișa online, biletul, testul, provocarea zilei, acasă) și unde nu (pe tablă, la fișa pe hârtie)
      (`elevi-profil-sprijin`)
    - 🐢 „Fără grabă” la jocurile clasei (Ș-Î1, după v152, nepublicat): comutatorul de pe pagina jocului și de pe ecranul de
@@ -391,6 +391,17 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
      „🏠 Aplicația pentru acasă”.
 
 ## Ce e nou
+
+### v153 (publicată pe 02.01.2027): profilul de sprijin al elevului, „Fără grabă” la jocurile clasei, Kooliland
+
+- 🧩 **Profilul de sprijin** (școala): 6 adaptări pe pagina elevului, fără diagnostic și fără text liber; îl schimbă învățătorul clasei și
+  directorul, îl văd doar profesorii clasei; îl urmează pe elev în temă, fișa online, bilet, test și provocarea zilei; iconița mică 🧩 în
+  lista clasei; istoricul „activ de la … până la …”; 📄 Fișa de sprijin (A4, lângă PII); acasă, la copilul legat, „Setat de învățător”
+  (doar de citit), iar la copilul doar de acasă părintele alege adaptările. Confidențialitatea: rândul nou; de verificat de jurist.
+- 🐢 **„Fără grabă” la jocurile clasei**: comutator pe pagina jocului și pe ecranul de pornire; pornit singur la CP, clasa I, la jocul din
+  amestec și când joacă un elev cu profil; „Timp prelungit” când e oprit.
+- 🏝️ **Kooliland** (acasă în Școala jocurilor și pe tablă): 450 de table verificate (4 × 4 … 8 × 8, ușor / normal / greu), lecții,
+  „💡 Ajutor cu Kooli”, fără vieți și fără ceas; bănuți, insigne și abțibilduri acasă; zone cu model, pentru copiii care nu deosebesc culorile.
 
 ### v152 (publicată pe 02.01.2027): etichetele nivelurilor la Cercetaș, „O clasă” = 1 învățător și 30 de elevi
 

@@ -1017,7 +1017,7 @@ export default [
     pasi: [
       'Deschideți pagina elevului (din pagina clasei, apăsați pe copil) și mergeți la cardul **🧩 Profil de sprijin**.',
       'Bifați adaptările de care are nevoie: **🐢 Fără grabă** (fără cronometru; punctele vin doar din răspunsurile corecte), **⏳ Timp prelungit** (de 1,5 sau de 2 ori, unde rămâne un cronometru), **🔢 Mai puține variante** (cel mult 3, mereu cu cea corectă), **🔤 Scris ușor de citit**, **🔊 Întrebări citite de Kooli** (doar unde există voce înregistrată), **🌱 Tema pe nivelul lui** (temele și provocarea zilei pornesc de la „Recapitulare”).',
-      'Fiecare bifă se salvează pe loc („Profilul de sprijin a fost salvat.”). În lista clasei, pe elev apare semnul **„🧩 Profil de sprijin”**.',
+      'Fiecare bifă se salvează pe loc („Profilul de sprijin a fost salvat.”). În lista clasei, în colțul cartonașului elevului apare o iconiță mică **🧩**, fără text (ținând mouse-ul pe ea scrie „Profil de sprijin”), ca să nu atragă atenția elevilor când pagina clasei e proiectată pe tablă.',
       'La **🕘 Istoricul** vedeți, pentru fiecare adaptare, „activ de la … până la …” și cine a pornit-o sau a oprit-o.',
       'Pentru dosarul elevului, apăsați **📄 Fișa de sprijin**, alegeți perioada („De la … până la …”) și apoi **🖨️ Tipărește / PDF**. Fișa arată adaptările din perioadă și cum a lucrat elevul (răspunsuri, corecte, cu „Fără grabă” și fără), pe surse și pe materii. Dacă elevul are PII la învățarea remedială, fișa spune asta și o puneți la dosar lângă PII.',
     ],

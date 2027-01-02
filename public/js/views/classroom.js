@@ -237,8 +237,9 @@ export async function classPage({ params, refresh }) {
                 h('div', { class: 'name' }, `${s.first_name} ${s.last_name}`),
                 h('div', { class: 'actions', style: { justifyContent: 'center' } }, levelPill(s.level), coins(s.coins)),
                 h('div', { style: { width: '100%' } }, xpBar(s)),
-                // 🧩 doar profesorii clasei văd pagina aceasta (elevii nu au cont aici)
-                s.sprijin ? h('span', { class: 'badge info sprijin-semn', title: 'Elevul are adaptări în profilul de sprijin (le văd doar profesorii clasei și directorul)' }, '🧩 Profil de sprijin') : null,
+                // 🧩 doar profesorii clasei văd pagina aceasta (elevii nu au cont aici); cum pagina se poate proiecta pe tablă,
+                // semnul e doar o iconiță mică, fără text (textul e în title / aria-label), ca să nu atragă privirea elevilor
+                s.sprijin ? h('span', { class: 'sprijin-semn', title: 'Profil de sprijin: elevul are adaptări (le văd doar profesorii clasei și directorul)', 'aria-label': 'Profil de sprijin' }, '🧩') : null,
               ),
             ),
           )
