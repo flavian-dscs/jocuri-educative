@@ -4,7 +4,7 @@
 
 | Pachet | Elevi, cel mult | Profesori, cel mult | Durata | Preț (lei) | Ales |
 | --- | --- | --- | --- | --- | --- |
-| O clasă | 30 | 2 | anul școlar | {{pret_o_clasa}} | \[ \] |
+| O clasă | 30 | 1 | anul școlar | {{pret_o_clasa}} | \[ \] |
 | Școală mică | 150 | 15 | anul școlar | {{pret_scoala_mica}} | \[ \] |
 | Școală | 400 | 40 | anul școlar | {{pret_scoala}} | \[ \] |
 | Școală mare | 1.000 | 100 | anul școlar | {{pret_scoala_mare}} | \[ \] |

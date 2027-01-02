@@ -19,6 +19,7 @@ export async function cercetasTabla(loc, { niveluri, nivel }) {
 .cs-tabla .cs-sus { display: flex; gap: 8px; justify-content: space-between; align-items: center; flex-wrap: wrap; margin-bottom: 10px; }`));
   }
   if (!niveluri.includes(nivel)) nivel = niveluri[niveluri.length - 1];
+  const propriu = nivel; // nivelul clasei: „⭐ clasa voastră”
   const cutie = U.el('div', { class: 'cs-tabla' });
   const zona = U.el('div');
   const ecran = U.el('button', { type: 'button', class: 'cs-btn alb', onclick: () => comutaEcran() }, '⛶ Ecran întreg');
@@ -42,7 +43,7 @@ export async function cercetasTabla(loc, { niveluri, nivel }) {
     const D = await U.nivelDate(nivel);
     zona.replaceChildren(U.el('div', { class: 'cs' },
       U.bula(SPUNE.tabla, { vorbeste: false }).nod,
-      U.niveluriBtn(niveluri, nivel, (n) => ((nivel = n), lista())),
+      U.niveluriBtn(niveluri, nivel, (n) => ((nivel = n), lista()), { propriu, cui: 'clasa voastră' }),
       U.listaTeme(D.TEME, { alege: (t) => parcurs(t) }),
       U.weekendCard(D.WEEKEND, { nivel }),
       U.el('p', { class: 'cs-parinte' }, 'Ideea de weekend se poate trimite familiilor. Nu se salvează nimic despre elevi.')));

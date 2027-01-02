@@ -127,7 +127,7 @@ function antetUnitate(c) {
   ]);
 }
 
-/** Cantitatea: la școală, clasele (o clasă = un învățător + 25 de elevi); la grădiniță, grupele. */
+/** Cantitatea: la școală, clasele (o clasă = un învățător și cel mult 30 de elevi); la grădiniță, grupele. */
 function cantitate(c) {
   const f = c.u?.cifre;
   if (c.tip === 'primarie') {
@@ -191,7 +191,7 @@ function docReferatScoala(c) {
       T('2. Necesitatea', 2),
       P(`Platforma sprijină predarea la clasă după programa școlară în vigoare (CP–IV), pregătirea Evaluării Naționale la clasele a II-a și a IV-a, evaluarea inițială și finală, învățarea remedială și, unde e cazul, proiectul PRIMII. Detaliile sunt în „Justificarea utilității pentru procesul educațional”, anexată. ${G('de ce are nevoie unitatea acum: de exemplu, rezultatele la evaluarea inițială, numărul de elevi în remediere, dotarea cu table interactive')}`),
       T('3. Cantitatea și caracteristicile', 2),
-      P(`Licența se socotește pe clasă: o clasă = un învățător și 25 de elevi. Cantitatea solicitată: ${q.n ? cate(q.n, 'clasă', 'clase') : G('numărul de clase')}. Situația din aplicație: ${q.text}.`),
+      P(`Licența se socotește pe clasă: o clasă = un învățător și cel mult 30 de elevi. Cantitatea solicitată: ${q.n ? cate(q.n, 'clasă', 'clase') : G('numărul de clase')}. Situația din aplicație: ${q.text}.`),
       P('Caracteristicile minime sunt în „Specificațiile tehnice”, anexate.'),
       T('4. Valoarea estimată și sursa de finanțare', 2),
       P(`Valoarea estimată: ${valoare(c)}. TVA: ${G('cota în vigoare')}.`),
@@ -348,7 +348,7 @@ function docSpecificatii(c, n) {
           : 'Director (nu ocupă loc în licență dacă nu predă), învățători și profesori (își văd doar clasele lor), elevi (nume de utilizator generat și parolă simplă, fără email sau telefon), secretariat, contabilitate și personal de proiect (oricâte conturi, fără acces la clase și elevi), părinți (pagina părinților, cu linkul primit).'],
         ['Cât cuprinde licența', p
           ? G('numărul de grupe / copii, din oferta sKOOLplay')
-          : `O clasă = un învățător și 25 de elevi.${lic ? ` Licența de acum a școlii: cel mult ${cate(lic.max_elevi, 'elev', 'elevi')} și ${cate(lic.max_profesori, 'profesor', 'profesori')}, până pe ${lic.pana.split('-').reverse().join('.')}.` : ''}`],
+          : `O clasă = un învățător și cel mult 30 de elevi.${lic ? ` Licența de acum a școlii: cel mult ${cate(lic.max_elevi, 'elev', 'elevi')} și ${cate(lic.max_profesori, 'profesor', 'profesori')}, până pe ${lic.pana.split('-').reverse().join('.')}.` : ''}`],
         ['Module', p
           ? 'Grupele și copiii (și din Excel), prezența, sosirea și plecarea, meniul și alergiile, porțiile și hrana pe lună, idei de activități și programul anului, observații și fișe de apreciere a progresului, jocuri pe videoproiector, pagina familiei (anunțuri, cereri, acorduri, album), stimulentul educațional, biroul (pontaj, registru, documente, ALOP și CFP, CAB, OPME, Forexebug, EduSAL).'
           : 'Lecții animate CP–IV, jocuri la clasă, teme și provocarea zilei, testul unității, evaluarea inițială și finală, Evaluarea Națională II și IV, raportul anual CP și clasa I, învățarea remedială și literația, PRIMII, raportul zilei către familii, biroul școlii (pontaj, registru, documente, ALOP și CFP, CAB, OPME, Forexebug, EduSAL, rapoarte).'],
@@ -375,7 +375,7 @@ function docGdpr(c, n) {
     blocuri: [
       NOTA(`MODEL. ${VERIFICAT_JURIST} Evaluarea de impact a unității se face de unitate, ca operator; aici este doar rezumatul punctelor pregătite de furnizor.`),
       T('Declarație', 2),
-      P(`Subsemnatul / subsemnata ${G('numele reprezentantului legal')}, în calitate de ${FURNIZOR.reprezentant_functie} al ${furnizorRand()} (furnizorul platformei sKOOLplay), declar că, pentru datele personale prelucrate prin platformă pentru ${c.nume}:`),
+      P(`Subsemnatul / subsemnata ${FURNIZOR.reprezentant_nume || G('numele reprezentantului legal')}, în calitate de ${FURNIZOR.reprezentant_functie} al ${furnizorRand()} (furnizorul platformei sKOOLplay), declar că, pentru datele personale prelucrate prin platformă pentru ${c.nume}:`),
       L([
         'unitatea este operatorul datelor, iar furnizorul este persoana împuternicită (art. 28 din Regulamentul (UE) 2016/679, GDPR); regulile se stabilesc în acordul de prelucrare a datelor, anexă la contract;',
         'datele se prelucrează doar pentru activitatea unității, nu se vând și nu se folosesc pentru publicitate;',
@@ -411,7 +411,7 @@ function docGdpr(c, n) {
         ['Părinții nu înțeleg prelucrarea', 'informarea părinților la începutul anului; Politica de confidențialitate publică'],
       ]),
       P(`Riscul rămas, după măsuri: ${G('scăzut / mediu / ridicat, după evaluarea unității')}. Modelul complet al evaluării de impact și al informării pentru părinți îl trimitem la cerere.`),
-      TAB(['Furnizorul (reprezentant legal)', 'Unitatea (director; avizul responsabilului cu protecția datelor)'], [[G('nume, data, semnătura'), G('nume, data, semnătura')]]),
+      TAB(['Furnizorul (reprezentant legal)', 'Unitatea (director; avizul responsabilului cu protecția datelor)'], [[FURNIZOR.reprezentant_nume ? `${FURNIZOR.reprezentant_nume}, ${FURNIZOR.reprezentant_functie || 'administrator'}; ${G('data, semnătura')}` : G('nume, data, semnătura'), G('nume, data, semnătura')]]),
     ],
   };
 }
@@ -435,7 +435,7 @@ function docOferta(c, n) {
         ['Data ofertei / valabilă până la', G('data și termenul de valabilitate')],
       ]),
       TAB(['Produsul', 'Unitatea', 'Cantitatea', 'Preț unitar fără TVA', 'Valoare fără TVA'], [
-        [p ? 'Licență sKOOLplay, portalul grădiniței, pe an școlar' : 'Licență sKOOLplay „O clasă” (un învățător + 25 de elevi), pe an școlar', q.unitate, q.n ? nr(q.n) : G('cantitatea'), pu, val],
+        [p ? 'Licență sKOOLplay, portalul grădiniței, pe an școlar' : 'Licență sKOOLplay „O clasă” (un învățător, cel mult 30 de elevi), pe an școlar', q.unitate, q.n ? nr(q.n) : G('cantitatea'), pu, val],
         [G('alte servicii, dacă e cazul (de exemplu, serviciile PRIMII)'), '', '', '', ''],
       ]),
       P(`TVA: ${G('cota în vigoare și valoarea')}. Total cu TVA: ${G('totalul')}.`),

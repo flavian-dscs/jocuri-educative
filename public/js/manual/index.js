@@ -17,6 +17,13 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 152,
+    puncte: [
+      '🏕️ **Cercetaș**: nivelurile au etichete, „⭐ clasa ta” (pe tablă „⭐ clasa voastră”) și „mai ușor”; copilul vede nivelurile până la clasa lui.',
+      '📦 **Dosarul de achiziție**: „O clasă” = un învățător și cel mult 30 de elevi; numele reprezentantului legal în declarația privind protecția datelor.',
+    ],
+  },
+  {
     versiune: 151,
     puncte: [
       '🔁 **Reînscrierile pentru anul următor** la grădiniță și after-school: le pornește centrul, familiile răspund de pe pagina copilului.',

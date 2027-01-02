@@ -32,7 +32,7 @@ Pentru fiecare pachet, titlul este cel din prima coloană:
 
 | Titlul în catalog | Descriere (de copiat) | Unitate | Preț fără TVA |
 | --- | --- | --- | --- |
-| sKOOLplay – licență „O clasă”, an școlar | Platformă educativă online pentru clasele CP–IV: lecții animate după programa școlară, jocuri educative, teme, întrebări create de profesor și rapoarte de progres. Licență pentru cel mult 30 de elevi și 2 profesori, pe durata unui an școlar. Include conturile, asistența prin email și găzduirea datelor în UE. Funcționează în browser, pe tablă interactivă, calculator și tabletă. | licență / an școlar | {{pret_o_clasa}} |
+| sKOOLplay – licență „O clasă”, an școlar | Platformă educativă online pentru clasele CP–IV: lecții animate după programa școlară, jocuri educative, teme, întrebări create de profesor și rapoarte de progres. Licență pentru un profesor și cel mult 30 de elevi, pe durata unui an școlar. Include conturile, asistența prin email și găzduirea datelor în UE. Funcționează în browser, pe tablă interactivă, calculator și tabletă. | licență / an școlar | {{pret_o_clasa}} |
 | sKOOLplay – licență „Școală mică”, an școlar | Aceeași platformă, pentru cel mult 150 de elevi și 15 profesori, cu contul directorului și rapoartele la nivel de școală. | licență / an școlar | {{pret_scoala_mica}} |
 | sKOOLplay – licență „Școală”, an școlar | Aceeași platformă, pentru cel mult 400 de elevi și 40 de profesori, cu contul directorului și rapoartele la nivel de școală. | licență / an școlar | {{pret_scoala}} |
 | sKOOLplay – licență „Școală mare”, an școlar | Aceeași platformă, pentru cel mult 1.000 de elevi și 100 de profesori, cu contul directorului și rapoartele la nivel de școală. | licență / an școlar | {{pret_scoala_mare}} |

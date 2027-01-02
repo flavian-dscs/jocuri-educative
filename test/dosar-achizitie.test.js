@@ -64,7 +64,7 @@ test('dosarul de achiziție: completat din cont, fără datele altei școli; var
     let r = await dirA('GET', `/api/orgs/${A}/dosar-achizitie`);
     assert.equal(r.status, 200);
     assert.match(r.ct, /text\/html/);
-    for (const x of ['Școala Gimnazială Albăstrele', '11112222', '1234500001', 'Cluj', 'Dej', '2 clase', 'Referat de necesitate', 'Justificarea utilității', 'Specificațiile tehnice', 'Declarație privind protecția datelor', 'Ofertă de preț', 'Cum se plătește', 'de verificat de un jurist', 'De verificat de contabil', 'Legea nr. 98/2016', 'o clasă = un învățător și 25 de elevi', '📦 Descarcă dosarul (.zip)', '@page { size: A4']) {
+    for (const x of ['Școala Gimnazială Albăstrele', '11112222', '1234500001', 'Cluj', 'Dej', '2 clase', 'Referat de necesitate', 'Justificarea utilității', 'Specificațiile tehnice', 'Declarație privind protecția datelor', 'Ofertă de preț', 'Cum se plătește', 'de verificat de un jurist', 'De verificat de contabil', 'Legea nr. 98/2016', 'o clasă = un învățător și cel mult 30 de elevi', 'Flavian Popescu', '📦 Descarcă dosarul (.zip)', '@page { size: A4']) {
       assert.ok(r.text.toLowerCase().includes(x.toLowerCase()), `lipsește „${x}”`);
     }
     assert.ok(r.text.includes('prețul pe unitate, fără TVA'), 'fără preț: câmp gol');
