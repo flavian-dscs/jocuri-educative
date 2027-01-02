@@ -20,6 +20,7 @@ const cuKooli = (text) => h('span', { class: 'f-cu-kooli' }, kooliMic(24), text)
 document.head.append(Object.assign(document.createElement('style'), { textContent: '.f-cu-kooli{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}.f-kooli-mic{object-fit:contain;flex:none}' }));
 import { imgEmotie, arataEmotie } from './emotii.js';
 import * as NPot from './nivel-potrivit.js'; // 🎯 nivelul potrivit, singur (F1)
+import { COMUTATOARE as SPRIJIN_COMUTATOARE, maiPutine } from './sprijin-reguli.mjs'; // 🧩 profilul de sprijin
 import { anunta, intreaba, cere } from './dialog-familie.js'; // 💬 ferestrele aplicației (nu alert/confirm ale browserului)
 
 // Modulele mari, deschise rar (poveștile, muzeul, atelierul de pictură), nu se descarcă la pornire, ca drumul copilului
@@ -689,6 +690,7 @@ async function setariCopil(c, salvat = '') {
         h('div', { class: 'f-alege' }, ...(d.trezire_opt || []).map((t) => radio('trezire', t, d.alese.trezire, oraScrisa(t))))) : null),
     card(h('h2', {}, '🐢 Fără cronometru'),
       h('p', { class: 'f-mic' }, 'Fără bara de timp la întrebări și fără puncte pentru viteză. Ajută copiii care gândesc mai încet, pe cei cu dislexie, ADHD sau emoții la teste. Implicit e pornit la pregătitoare și clasa I.'),
+      d.setari.sprijin?.scoala?.fara_graba ? h('p', { class: 'f-ok' }, 'Setat de învățător: 🐢 Fără grabă. Acasă e tot fără cronometru, oricare ar fi alegerea de mai jos.') : null,
       h('div', { class: 'f-alege' },
         radio('fara_timp', null, ft, `După vârstă (acum: ${d.setari.fara_timp ? 'fără cronometru' : 'cu cronometru'})`),
         radio('fara_timp', 1, ft, 'Mereu fără cronometru'),
@@ -698,8 +700,12 @@ async function setariCopil(c, salvat = '') {
       h('p', { class: 'f-mic' }, `Ca să nu fie copleșit(ă), ${c.first_name} începe cu câteva jocuri. Altele le descoperă după lecții, iar pe unele le alege singur(ă) cu cheile câștigate învățând. Lecțiile, poveștile și întrebările de la „Hai la joacă” sunt mereu deschise.`),
       comutator('toate_jocurile', 'Deschide toate jocurile acum', 'fără deblocare treptată'),
       h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => jocuriParinte(c) }, '🎲 Ce jocuri are acasă'))),
+    cardSprijinAcasa(c, d, salveaza, comutator),
     card(h('h2', {}, '👓 Citit și auzit mai ușor'),
-      comutator('dislexie', 'Scris pentru dislexie', 'litere mai rotunde, rânduri și spații mai mari'),
+      // 🧩 pornit de învățător în profilul de sprijin: bifat și fără schimbare de aici
+      d.setari.sprijin?.scoala?.scris_usor
+        ? h('label', { class: 'f-comutator' }, h('input', { type: 'checkbox', checked: true, disabled: true }), h('span', {}, h('b', {}, 'Scris pentru dislexie'), h('small', {}, 'pornit de învățător (🧩 profilul de sprijin)')))
+        : comutator('dislexie', 'Scris pentru dislexie', 'litere mai rotunde, rânduri și spații mai mari'),
       comutator('contrast', 'Contrast mare', 'culori mai puternice, contur la butoane'),
       comutator('voce_lenta', 'Voce mai lentă', 'vocile din lecții și jocuri vorbesc mai rar')),
     card(h('h2', {}, '🌐 Jocul în direct cu prietenii'),
@@ -713,6 +719,33 @@ async function setariCopil(c, salvat = '') {
       stareMicrofonAici()),
     cardCitescVoce(c),
   );
+}
+
+/**
+ * 🧩 Profilul de sprijin acasă: aceleași comutatoare ca la școală, fără diagnostic.
+ *  - copilul legat de clasă: le pune învățătorul; aici doar se văd („Setat de învățător: …”);
+ *  - copilul doar de acasă: le alege părintele (🐢 Fără grabă și 🔤 scrisul sunt „Fără cronometru” și „Scris pentru
+ *    dislexie” din cardurile de alături).
+ */
+function cardSprijinAcasa(c, d, salveaza, comutator) {
+  const sp = d.setari.sprijin || {};
+  const cc = (cheie) => SPRIJIN_COMUTATOARE.find((x) => x.cheie === cheie);
+  const intro = h('p', { class: 'f-mic' }, `Adaptări pentru ${c.first_name}, fără diagnostic: se aplică la întrebările din lecții, „Hai la joacă”, marea provocare, testul de unitate și jocurile de acasă.`);
+  if (sp.legat) {
+    const pornite = SPRIJIN_COMUTATOARE.filter((x) => sp.scoala?.[x.cheie]);
+    return card(h('h2', {}, '🧩 Profilul de sprijin'), intro,
+      h('p', { class: 'f-ok' }, pornite.length ? `Setat de învățător: ${sp.de_la_scoala.join(', ')}.` : 'Setat de învățător: nicio adaptare pornită acum.'),
+      pornite.length ? h('ul', { class: 'f-mic' }, pornite.map((x) => h('li', {}, h('b', {}, `${x.ic} ${x.titlu}: `), x.desc))) : null,
+      h('p', { class: 'f-mic' }, `${c.first_name} e legat(ă) de clasa de la școală, așa că profilul de sprijin îl stabilește învățătorul și e același acasă și la școală. Dacă ceva nu se potrivește, vorbiți cu învățătorul.`));
+  }
+  const t = cc('timp_prelungit');
+  const timp = h('select', { 'aria-label': t.titlu, onchange: (ev) => salveaza('timp_prelungit', Number(ev.target.value)) },
+    h('option', { value: '0', selected: !d.alese.timp_prelungit }, 'oprit'), t.valori.map(([v, txt]) => h('option', { value: String(v), selected: d.alese.timp_prelungit === v }, txt)));
+  const sw = (cheie) => comutator(cheie, `${cc(cheie).ic} ${cc(cheie).titlu}`, cc(cheie).desc);
+  return card(h('h2', {}, '🧩 Profilul de sprijin'), intro,
+    h('label', { class: 'f-comutator' }, h('span', {}, h('b', {}, `${t.ic} ${t.titlu}`), h('small', {}, `${t.desc} (la „Hai la joacă” și la jocurile cu cronometru)`)), timp),
+    sw('variante_putine'), sw('citite_kooli'), sw('tema_usoara'),
+    h('p', { class: 'f-mic' }, '🐢 „Fără grabă” este „Fără cronometru” de mai sus, iar 🔤 „Scris ușor de citit” este „Scris pentru dislexie” de mai jos. Dacă legați contul de clasa de la școală, profilul îl stabilește învățătorul.'));
 }
 
 /**
@@ -4174,7 +4207,10 @@ const faraTimp = (c) => !!c?.setari?.fara_timp;
  * O întrebare cu cronometru; răspunsul se verifică pe loc (întrebările vin cu răspunsul corect).
  * Cu faraTimp: fără bara de timp și fără să pice la expirare (copilul răspunde în ritmul lui).
  */
-function intrebareJoaca(c, q, { sus, laRaspuns, faraTimp: liber = false }) {
+function intrebareJoaca(c, q0, { sus, laRaspuns, faraTimp: liber = false }) {
+  // 🧩 profilul de sprijin: 🔢 cel mult 3 variante (mereu cu cea corectă) și ⏳ timp prelungit
+  const q = c?.setari?.variante_putine ? maiPutine(q0) : q0;
+  const SEC = SEC_JOACA * (c?.setari?.timp_prelungit || 1);
   let raspuns = false;
   let nod = null;
   const start = Date.now();
@@ -4187,7 +4223,7 @@ function intrebareJoaca(c, q, { sus, laRaspuns, faraTimp: liber = false }) {
     variante[q.corect]?.classList.add('bine');
     if (!corect) btn?.classList.add('rau');
     window.Joc?.sunet?.[corect ? 'ok' : 'gresit']?.();
-    const sec = Math.max(0, SEC_JOACA - (Date.now() - start) / 1000);
+    const sec = Math.max(0, SEC - (Date.now() - start) / 1000);
     await new Promise((ok) => setTimeout(ok, corect ? 900 : 1700));
     if (nod.isConnected) laRaspuns(corect, sec);
   };
@@ -4197,8 +4233,8 @@ function intrebareJoaca(c, q, { sus, laRaspuns, faraTimp: liber = false }) {
     h('div', { class: `f-variante ${q.choices.length > 2 && q.choices.every((x) => String(x).length <= 28) ? 'doua' : ''}` }, variante));
   pagina(...sus, nod);
   if (liber) return;
-  bara.firstChild.style.animation = `f-golire ${SEC_JOACA}s linear forwards`;
-  setTimeout(() => !raspuns && nod.isConnected && trimite(-1, null), SEC_JOACA * 1000);
+  bara.firstChild.style.animation = `f-golire ${SEC}s linear forwards`;
+  setTimeout(() => !raspuns && nod.isConnected && trimite(-1, null), SEC * 1000);
 }
 
 async function joacaSingur(c) {
@@ -4480,6 +4516,10 @@ async function deschideJocClasic(c, g, { mod, cu = '', online = null }, inapoi =
   }
   Kooli.cititor.opreste();
   const q = new URLSearchParams({ mod, clasa: String(online?.clasa ?? c.grade ?? 2), eu: c.first_name, cu, lent: faraTimp(c) ? '1' : '0', kooli: modKooli(c) });
+  // 🧩 profilul de sprijin în jocurile clasei jucate acasă: ⏳ timp prelungit și 🔢 mai puține variante (nu online)
+  if ((c.setari?.timp_prelungit || 1) > 1) q.set('timp', String(c.setari.timp_prelungit));
+  if (c.setari?.variante_putine && !online) q.set('putine', '1');
+  if (c.setari?.citite_kooli) q.set('citeste', '1');
   if (online) for (const [k, v] of Object.entries({ online: online.id, copil: c.id, parte: online.eu, seed: online.seed })) q.set(k, String(v));
   // 🎯 nivelul potrivit pe materie (nu online: acolo cele două telefoane trebuie să aibă aceleași întrebări)
   if (!online) {
@@ -8023,6 +8063,9 @@ function kooliCiteste(c, q, nod) {
 const seScrie = (ex) => !ex.potrivire && !ex.piese && Array.isArray(ex.choices) && raspunsNumeric(ex.choices[ex.correctIndex]) && !/dintre|alege|variant/i.test(ex.prompt);
 const rasp = (n, unul, multe) => (n === 1 ? unul : `${n} ${multe}`);
 
+/** 🧩 „Mai puține variante” (profilul de sprijin): pe ecran cel mult 3 variante, printre ele mereu cea corectă. */
+const pePlaculLui = (c, ex) => (c?.setari?.variante_putine ? maiPutine(ex) : ex);
+
 /** Întrebarea la care copilul scrie răspunsul cu tastatura de numere (în loc să aleagă o variantă). */
 function intrebareScrisa(ex, laRaspuns) {
   const corect = ex.choices[ex.correctIndex];
@@ -8113,10 +8156,10 @@ function intrebari(titlu, lista, gata, iesire, c = null, opt = {}) {
     const scrisa = opt.scrie && i > 0 && seScrie(ex) && numerice++ % 3 === 0;
     const nod = scrisa
       ? intrebareScrisa(ex, (bine, scris) => dupaRaspuns(ex, bine, scris))
-      : J.raspunsuri(ex, { taste: ['1', '2', '3', '4'], onRaspuns: (corect) => dupaRaspuns(ex, corect) });
+      : J.raspunsuri(pePlaculLui(c, ex), { taste: ['1', '2', '3', '4'], onRaspuns: (corect) => dupaRaspuns(ex, corect) });
     zona.replaceChildren(nod);
     faraAtingereDubla(nod);
-    if (citimNoi) setTimeout(() => nod.isConnected && !nod.classList.contains('raspuns-dat') && J.citeste(scrisa ? { ...ex, choices: [] } : ex, nod), 350);
+    if (citimNoi) setTimeout(() => nod.isConnected && !nod.classList.contains('raspuns-dat') && J.citeste(scrisa ? { ...ex, choices: [] } : nod.ex || pePlaculLui(c, ex), nod), 350);
   }
   urmatoarea();
 }

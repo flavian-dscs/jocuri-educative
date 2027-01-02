@@ -67,18 +67,21 @@ const alesDeParinte = (studentId) => nivelValid(one('SELECT nivel FROM nivel_pot
 const rand = (studentId, materie) => one('SELECT nivel, bune, gresite FROM nivel_potrivit WHERE student_id = ? AND materie = ?', studentId, materie);
 
 /** Nivelul de folosit acum, la o materie: cel ales de părinte sau cel potrivit (implicit Normal). */
+// 🧩 „Tema pe nivelul lui” (profilul de sprijin): o materie încă nelucrată pornește de la Ușor, nu de la Normal
+const implicit = (studentId) => require('./sprijin').nivelImplicit(studentId);
 function nivel(studentId, materie) {
   const ales = alesDeParinte(studentId);
   if (ales) return ales;
   const m = materieValida(materie);
-  return (m && nivelValid(rand(studentId, m)?.nivel)) || 'normal';
+  return (m && nivelValid(rand(studentId, m)?.nivel)) || implicit(studentId);
 }
 /** O funcție materie → nivel pentru un copil (citește o singură dată alegerea părintelui). */
 function pentru(studentId) {
   const ales = alesDeParinte(studentId);
   if (ales) return () => ales;
   const cache = new Map(all('SELECT materie, nivel FROM nivel_potrivit WHERE student_id = ?', studentId).map((r) => [r.materie, nivelValid(r.nivel) || 'normal']));
-  return (materie) => cache.get(materie) || 'normal';
+  const start = implicit(studentId);
+  return (materie) => cache.get(materie) || start;
 }
 
 function scrie(studentId, materie, nivelNou, bune, gresite) {
@@ -123,7 +126,7 @@ function raspuns(studentId, materie, corect) {
   if (!m) return null;
   const ales = alesDeParinte(studentId);
   if (ales) return raspunsPublic(m, ales, null, true);
-  const st = dupaRaspuns(rand(studentId, m), !!corect);
+  const st = dupaRaspuns(rand(studentId, m) || { nivel: implicit(studentId) }, !!corect);
   scrie(studentId, m, st.nivel, st.bune, st.gresite);
   return raspunsPublic(m, st.nivel, st.schimbat, false);
 }
@@ -144,7 +147,7 @@ function maiGreu(studentId, materie) {
   if (!m) return null;
   const ales = alesDeParinte(studentId);
   if (ales) return raspunsPublic(m, ales, null, true);
-  const acum = nivelValid(rand(studentId, m)?.nivel) || 'normal';
+  const acum = nivelValid(rand(studentId, m)?.nivel) || implicit(studentId);
   const i = NIVELURI.indexOf(acum);
   const nou = NIVELURI[Math.min(NIVELURI.length - 1, i + 1)];
   scrie(studentId, m, nou, 0, 0);

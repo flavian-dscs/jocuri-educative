@@ -195,6 +195,24 @@ export default [
     ],
   },
   {
+    id: 'clasa-fara-graba',
+    titlu: 'Cum pornesc jocul „Fără grabă” (fără cronometru, puncte doar pentru răspunsurile corecte)?',
+    roluri: ['profesor', 'director'],
+    pagini: ['/clasa/:id/joaca/:gameId'],
+    cuvinte: 'fara graba fara cronometru fara ceas fara timp viteza puncte corecte incet ritmul lui clasa pregatitoare clasa intai profil de sprijin timp prelungit',
+    pasi: [
+      'Pe pagina jocului, la „Cine joacă” (sau „Cine e prezent”), găsiți comutatorul **🐢 Fără grabă**.',
+      'Bifat: întrebările n-au cronometru, iar în jocurile cu puncte pe viteză (Arena întrebărilor, Olimpiada: sulița) fiecare răspuns corect primește aceleași puncte, oricât de repede ar fi dat.',
+      'Apăsați **▶ Pornește jocul**. Pe ecranul de pornire al jocului, comutatorul apare din nou, la „⏱ Cât durează jocul?”; îl puteți schimba și acolo, doar pentru jocul acesta.',
+    ],
+    note: [
+      'E pornit singur la clasa pregătitoare și la clasa I, la jocul pornit din „🔁 Amestecul săptămânii” și când printre elevii care joacă e unul cu „🐢 Fără grabă” în 🧩 profilul de sprijin. Pe tablă scrie doar „Pornit implicit pentru jocul acesta.”, nu și de ce, ca elevii să nu afle cine are profil.',
+      'Cu „Fără grabă” bifat, alegerea „🐢 Cât timp au copiii la fiecare întrebare?” se ascunde (nu mai e nevoie de ea). Când îl debifați, timpul ales revine; pentru elevii cu „⏳ Timp prelungit” în profil, timpul de gândire se mărește de 1,5 sau de 2 ori.',
+      'Durata jocului („🔁 Până la capăt” sau „⏱ 5/10/15 minute”) rămâne cum o alegeți.',
+      'Jocurile care sunt chiar curse (de exemplu sprintul de la Olimpiadă sau ștafetele) rămân curse: câștigă cine ajunge primul. Pentru elevii cu „Fără grabă”, alegeți un joc cu toată clasa sau Arena întrebărilor.',
+    ],
+  },
+  {
     id: 'clasa-pachete-sezon',
     titlu: 'Cum joc cu clasa de Mărțișor, de 1 Decembrie sau de 1 Iunie (pachetele de sezon)?',
     roluri: ['profesor', 'director'],

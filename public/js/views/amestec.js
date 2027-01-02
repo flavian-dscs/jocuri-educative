@@ -32,6 +32,16 @@ export function faraGrabaAmestec(clasaId, jocId) {
   return x.clasa === clasaId && x.joc === jocId && x.zi === ziRo();
 }
 
+/** Pagina jocului, înainte de pornire: a venit din amestec? (doar se uită, semnul rămâne pentru pornire) */
+export function vineDinAmestec(clasaId, jocId) {
+  try {
+    const x = JSON.parse(localStorage.getItem(CHEIE_FARA_GRABA) || 'null');
+    return !!x && x.clasa === clasaId && x.joc === jocId && x.zi === ziRo();
+  } catch {
+    return false;
+  }
+}
+
 const SURSA = {
   predata: 'lecție predată la clasă',
   jocuri: 'lucrată cu clasa în jocuri sau teme',

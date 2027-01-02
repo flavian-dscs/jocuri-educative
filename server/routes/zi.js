@@ -220,7 +220,7 @@ const elevulClasei = (cls, id) => {
 
 pub.get('/zi/p/:token', (req, res) => {
   const { s, cls } = elevDupaToken(req.params.token);
-  res.json({ ...pagina(cls, [s], { personal: true }), greseli: greseli(s.id) });
+  res.json({ ...pagina(cls, [s], { personal: true }), greseli: greseli(s.id), sprijin: require('../sprijin').adaptariElev(s.id) });
 });
 pub.post('/zi/p/:token/trimite', (req, res) => {
   const { s, cls } = elevDupaToken(req.params.token);
@@ -236,7 +236,7 @@ pub.get('/zi/:code/elev/:id', (req, res) => {
   const s = elevulClasei(cls, req.params.id);
   const azi = ziRo();
   const zile = zileFacute([s.id], azi).get(s.id);
-  res.json({ greseli: greseli(s.id), sapt: saptamanaElev(zile, azi, C.mobilaScolii(cls.org_id)), total: totalZile(s.id), done: zile.has(azi) });
+  res.json({ greseli: greseli(s.id), sapt: saptamanaElev(zile, azi, C.mobilaScolii(cls.org_id)), total: totalZile(s.id), done: zile.has(azi), sprijin: require('../sprijin').adaptariElev(s.id) });
 });
 pub.post('/zi/:code/trimite', (req, res) => {
   const cls = clasaDupaCod(req.params.code);

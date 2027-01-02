@@ -362,6 +362,19 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     loc doar la incident (medicamentele în rezumatul de seară); corectarea fără notificare nouă; copiii unui incident nu se schimbă după
     salvare; ștergerea doar de director; recepția și contabilitatea nu văd filele. ⚖️ De citit de jurist: păstrarea, temeiul (art. 9),
     modelul de proces-verbal (nu înlocuiește raportarea la ISJ).
+  - ✅ (val6a, 02.01.2027, nepublicat) 6. 🧩 Profilul de sprijin al elevului + 🐢 „Fără grabă” (Ș-N1, Ș-Î1, B4): pe pagina elevului,
+    doar comutatoare (Fără grabă, Timp prelungit ×1,5/×2, Mai puține variante, Scris ușor de citit, Întrebări citite de Kooli,
+    Tema pe nivelul lui), fără diagnostic, fără text liber, fără certificatul CES; îl schimbă învățătorul clasei și directorul,
+    îl văd profesorii clasei; semnul „🧩 Profil de sprijin” în lista clasei; istoricul „activ de la … până la …” cu cine a
+    pornit/oprit; 📄 Fișa de sprijin (A4, cu legătura la PII). Îl urmează pe elev în temă, fișa online, bilet, test, provocarea
+    zilei și acasă (copilul legat: doar de citit, „Setat de învățător”; copilul doar de acasă: îl alege părintele). La jocurile
+    clasei: comutatorul „🐢 Fără grabă” pe pagina jocului și pe ecranul de pornire, pornit la CP și clasa I și când joacă un elev
+    cu Fără grabă în profil. Hotărâri: pe tablă nu scrie de ce e pornit (elevii nu află cine are profil); „Mai puține variante”
+    nu se aplică pe tablă (întrebările sunt ale tuturor), ci doar pe ecranele elevului și acasă; la fișa de lucru pe hârtie și
+    la bilet/test nivelul nu se schimbă (aceleași întrebări pentru toți); jocurile-cursă (sprintul, ștafetele) rămân curse;
+    profilul se șterge cu elevul și când e scos din clasă. ⚖️ **De verificat de jurist:** profilul poate arăta o nevoie specială
+    (art. 9 GDPR): temeiul legal (școala ca operator, art. 6 lit. e și art. 9), informarea părinților de către școală, rândul nou
+    din `confidentialitate.html` (#sprijin) și păstrarea.
 - [x] Hotărârile lui Flavian (30.12) pentru §5.1: poveștile din Biblie la școală rămân, cu același comutator al directorului (v141);
   recunoașterea vocii la citire: da, începem acasă (✅ pilotul „📖 Citesc cu voce tare”, val2g, mai jos); plata online: nu încă; albumul foto al grupei: pozele se păstrează 1 an
   (de făcut, nu există încă); grădinița privată: plata în plus se scade singură din luna următoare (v141).

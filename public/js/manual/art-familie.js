@@ -346,13 +346,32 @@ export default [
       'În **👪 Zona părintelui**, la copil, apăsați **⚙️ Setări**.',
       'La **🌐 Jocul în direct cu prietenii**, apăsați comutatorul ca să-l opriți: camerele de joc împreună, duelul live și șahul live nu mai pornesc.',
       'La **🎤 Repetarea la microfon**, apăsați comutatorul ca să ascundeți butonul „🎤 Spune și tu” din lecțiile de limbi străine.',
-      'Tot aici găsiți **🐢 Fără cronometru**, **🎯 Nivelul întrebărilor** (vedeți articolul despre nivelul potrivit), **🗝️ Jocurile se deschid treptat** și **👓 Citit și auzit mai ușor** (scris pentru dislexie, contrast mare, voce mai lentă).',
+      'Tot aici găsiți **🐢 Fără cronometru**, **🎯 Nivelul întrebărilor** (vedeți articolul despre nivelul potrivit), **🧩 Profilul de sprijin** (vedeți articolul despre el), **🗝️ Jocurile se deschid treptat** și **👓 Citit și auzit mai ușor** (scris pentru dislexie, contrast mare, voce mai lentă).',
     ],
     note: [
       'Fiecare alegere se salvează imediat („Salvat ✓”) și e doar pentru copilul acela.',
       'Jocul în direct e numai cu prietenii aprobați de dumneavoastră, fără chat, doar cu reacții dintr-o listă. Jocurile pe rând cu prietenii și duelurile cu familia rămân și când îl opriți.',
       'Într-o cameră de joc împreună (cel mult 4 copii), gazda invită doar prietenii ei; ceilalți copii din cameră pot să nu fie prieteni între ei. Ei se văd doar cu prenumele, inițiala și avatarul (fără numele de familie, fără codul de prieten), își pot trimite doar reacțiile din listă, iar doar gazda poate invita sau trimite pe cineva acasă. Când gazda pleacă, camera se închide. Camera nu îi face prieteni: după joc nu își pot trimite nimic și nu se pot invita unul pe altul, decât dacă părinții lor îi împrietenesc cu codul de prieten.',
       '🔒 Vocea copilului nu se înregistrează, nu se salvează și nu se trimite nicăieri: e recunoscută doar pe dispozitiv. Unde dispozitivul nu știe asta, butonul nu apare.',
+    ],
+  },
+  {
+    id: 'familie-profil-sprijin',
+    titlu: 'Ce este profilul de sprijin și cine îl stabilește (Fără grabă, timp prelungit, mai puține variante)?',
+    roluri: ['parinte'],
+    pagini: [],
+    cuvinte: 'profil de sprijin adaptari setat de invatator fara graba fara cronometru timp prelungit mai putine variante scris usor de citit dislexie intrebari citite de kooli tema pe nivelul lui usor ces cerinte speciale',
+    pasi: [
+      'În **👪 Zona părintelui**, la copil, apăsați **⚙️ Setări** și mergeți la **🧩 Profilul de sprijin**.',
+      'Dacă ați legat copilul de clasa de la școală, vedeți rândul **„Setat de învățător: …”** cu adaptările pornite de învățător. Ele se aplică și acasă, la fel ca la școală; nu le puteți schimba de aici. Dacă ceva nu se potrivește, vorbiți cu învățătorul.',
+      'Dacă copilul e doar în aplicația de acasă, alegeți dumneavoastră: „⏳ Timp prelungit” (de 1,5 sau de 2 ori), „🔢 Mai puține variante” (cel mult 3, mereu cu cea corectă), „🔊 Întrebări citite de Kooli” și „🌱 Tema pe nivelul lui” (întrebările pornesc de la nivelul „Ușor”).',
+      '🐢 „Fără grabă” este **🐢 Fără cronometru**, iar 🔤 „Scris ușor de citit” este **Scris pentru dislexie** de la „👓 Citit și auzit mai ușor”.',
+    ],
+    note: [
+      'Profilul are doar adaptări: **fără diagnostic** și fără text liber. Nu scrieți și nu încărcați nicăieri diagnostice sau acte medicale.',
+      'Se aplică la întrebările din lecții, „Hai la joacă”, marea provocare a săptămânii, testul unității și jocurile clasei jucate acasă. Jocul online cu un prieten rămâne cu toate variantele, ca amândoi să vadă aceleași întrebări.',
+      'Kooli citește întrebările doar cu vocile înregistrate; unde nu există încă o înregistrare, nu citește.',
+      'Profilul pus de școală îl văd doar învățătorul, profesorii clasei și directorul; colegii și ceilalți părinți nu îl văd.',
     ],
   },
   {

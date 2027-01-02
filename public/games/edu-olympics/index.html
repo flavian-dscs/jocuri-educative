@@ -330,7 +330,8 @@
                 return ctx.dupa(900, () => t === jeton && urmatoarea());
               }
               const rest = Math.max(0, sec - (Date.now() - start) / 1000);
-              valoare(corect ? Math.round(20 + (rest / sec) * 70) : 0, (d) => {
+              // 🐢 Fără grabă: aruncarea nu mai depinde de viteză; fiecare răspuns corect trimite sulița la 70 m
+              valoare(corect ? (ctx.faraGraba ? 70 : Math.round(20 + (rest / sec) * 70)) : 0, (d) => {
                 if (t !== jeton || s.gata) return;
                 aruncari.push(Math.max(0, Math.min(90, Math.round(Number(d) || 0))));
                 deseneaza();

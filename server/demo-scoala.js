@@ -865,6 +865,21 @@ function creeazaScoala() {
       }
     }
 
+    // ---------- 🧩 profilul de sprijin: doi elevi cu adaptări (fără diagnostic), puse de învățătoare acum 3 săptămâni ----------
+    {
+      const Sp = require('./sprijin');
+      const c3 = clase.find((x) => x.grade === 3);
+      // clasa a III-a: primul copil (legat de părintele demo, deci se vede și acasă, „Setat de învățător”)
+      if (c3?.elevi[0]) Sp.salveaza(c3.elevi[0].id, { fara_graba: 1, timp_prelungit: 15, scris_usor: 1 }, c3.inv, { la: laOra(zileInUrma(21), 10) });
+      // clasa I: un copil din grupa de învățare remedială, cu PII (fișa de sprijin se pune lângă PII)
+      const c1 = clase.find((x) => x.grade === 1);
+      const id1 = c1?.grupe?.[0]?.elevi?.[0] || c1?.elevi[1]?.id;
+      if (id1) {
+        Sp.salveaza(id1, { variante_putine: 1, citite_kooli: 1 }, c1.inv, { la: laOra(zileInUrma(24), 9) });
+        Sp.salveaza(id1, { tema_usoara: 1 }, c1.inv, { la: laOra(zileInUrma(10), 12) });
+      }
+    }
+
     // ---------- câte un părinte (Premium) pentru fiecare clasă, cu copilul lui ----------
     const F = require('./familie');
     // PIN-ul zonei părinților e același la toate familiile demo (îl spunem la prezentare)
