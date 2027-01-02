@@ -198,11 +198,12 @@
           for (const side of laturi) {
             const s = S[side];
             const k = ord.indexOf(side);
-            const p = k < 0 ? 0 : k === 0 ? 100 + Math.round(50 * Math.max(0, 1 - timpi[r][side] / durata)) : 50;
+            // 🐢 Fără grabă: fiecare răspuns corect = 100 de puncte, fără bonus de viteză și fără „primul”
+            const p = k < 0 ? 0 : ctx.faraGraba ? 100 : k === 0 ? 100 + Math.round(50 * Math.max(0, 1 - timpi[r][side] / durata)) : 50;
             s.puncte += p;
             s.puncteEl.textContent = `${s.puncte} p`;
-            if (k === 0) bonus[side].classList.add('primul');
-            bonus[side].textContent = k < 0 ? 'Greșit: +0' : k === 0 ? `⚡ Primul! +${p}` : `+${p}`;
+            if (k === 0 && !ctx.faraGraba) bonus[side].classList.add('primul');
+            bonus[side].textContent = k < 0 ? 'Greșit: +0' : k === 0 && !ctx.faraGraba ? `⚡ Primul! +${p}` : `+${p}`;
           }
           if (ord.length) ctx.sunet.clopotel(1568);
           urmatoarea();
@@ -243,8 +244,11 @@
                 return gata();
               }
               if (bine) {
-                p = primul ? 50 : 100 + Math.round(50 * Math.max(0, 1 - (Date.now() - start) / durata));
-                if (!primul) (primul = side, ctx.sunet.clopotel(1568)); // primul care răspunde: „ding!” de concurs
+                if (ctx.faraGraba) p = 100; // 🐢 Fără grabă: doar răspunsul corect contează, nu viteza
+                else {
+                  p = primul ? 50 : 100 + Math.round(50 * Math.max(0, 1 - (Date.now() - start) / durata));
+                  if (!primul) (primul = side, ctx.sunet.clopotel(1568)); // primul care răspunde: „ding!” de concurs
+                }
                 ctx.sunet.ok();
               } else ctx.sunet.gresit();
               s.puncte += p;

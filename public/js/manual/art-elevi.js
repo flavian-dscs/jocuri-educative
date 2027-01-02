@@ -1004,8 +1004,31 @@ export default [
     ],
     note: [
       'Datele despre ce îi e greu vin din răspunsurile din jocuri și teme din ultimele 60 de zile.',
-      'Tot aici găsiți butoanele **👪 Link pentru părinți** și **🗂️ Fișa pentru ședință**.',
+      'Tot aici găsiți butoanele **👪 Link pentru părinți** și **🗂️ Fișa pentru ședință** și cardul **🧩 Profil de sprijin** (vedeți articolul despre profilul de sprijin).',
       'Elevul are un cont în platformă, dar nu are nevoie de parolă ca să joace.',
+    ],
+  },
+  {
+    id: 'elevi-profil-sprijin',
+    titlu: 'Cum pun un profil de sprijin unui elev (Fără grabă, timp prelungit, mai puține variante)?',
+    roluri: ['profesor', 'director'],
+    pagini: ['/elev/:id', '/clasa/:id'],
+    cuvinte: 'profil de sprijin adaptari ces cerinte educationale speciale dislexie adhd fara graba fara cronometru timp prelungit mai putine variante scris usor de citit intrebari citite de kooli tema pe nivelul lui recapitulare fisa de sprijin pii incluziune',
+    pasi: [
+      'Deschideți pagina elevului (din pagina clasei, apăsați pe copil) și mergeți la cardul **🧩 Profil de sprijin**.',
+      'Bifați adaptările de care are nevoie: **🐢 Fără grabă** (fără cronometru; punctele vin doar din răspunsurile corecte), **⏳ Timp prelungit** (de 1,5 sau de 2 ori, unde rămâne un cronometru), **🔢 Mai puține variante** (cel mult 3, mereu cu cea corectă), **🔤 Scris ușor de citit**, **🔊 Întrebări citite de Kooli** (doar unde există voce înregistrată), **🌱 Tema pe nivelul lui** (temele și provocarea zilei pornesc de la „Recapitulare”).',
+      'Fiecare bifă se salvează pe loc („Profilul de sprijin a fost salvat.”). În lista clasei, în colțul cartonașului elevului apare o iconiță mică **🧩**, fără text (ținând mouse-ul pe ea scrie „Profil de sprijin”), ca să nu atragă atenția elevilor când pagina clasei e proiectată pe tablă.',
+      'La **🕘 Istoricul** vedeți, pentru fiecare adaptare, „activ de la … până la …” și cine a pornit-o sau a oprit-o.',
+      'Pentru dosarul elevului, apăsați **📄 Fișa de sprijin**, alegeți perioada („De la … până la …”) și apoi **🖨️ Tipărește / PDF**. Fișa arată adaptările din perioadă și cum a lucrat elevul (răspunsuri, corecte, cu „Fără grabă” și fără), pe surse și pe materii. Dacă elevul are PII la învățarea remedială, fișa spune asta și o puneți la dosar lângă PII.',
+    ],
+    note: [
+      'Profilul are doar comutatoare: **fără diagnostic, fără câmp de text liber și fără numărul certificatului CES**. Actele medicale rămân la dosarul școlii, ca până acum.',
+      'Îl schimbă învățătorul clasei (dirigintele) și directorul. Ceilalți profesori ai clasei îl văd, dar nu îl pot schimba. Elevii, ceilalți părinți și profesorii altor clase nu îl văd.',
+      'Îl urmează pe elev: în tema pentru acasă, fișa de lucru online, biletul de ieșire, testul de unitate și provocarea zilei, după ce își alege numele. Pe ecranele lui nu scrie „profil”: doar se aplică adaptările.',
+      'Ce nu se schimbă: tema, fișa, biletul și testul n-au cronometru, deci „Fără grabă” e deja așa acolo. La fișa pe hârtie, la bilet și la test, nivelul rămâne același pentru toți (aceleași întrebări). Pe tablă, „Mai puține variante” nu se aplică, pentru că întrebările sunt ale întregii clase.',
+      'La jocurile clasei, când alegeți un elev cu „Fără grabă” în profil, comutatorul **🐢 Fără grabă** de pe pagina jocului pornește singur (pe tablă nu scrie de ce). „Timp prelungit” mărește timpul de gândire când „Fără grabă” e oprit.',
+      'Dacă părintele a legat contul de acasă de clasă, adaptările se aplică și în aplicația de acasă; părintele le vede în Zona părintelui („Setat de învățător: …”), fără să le poată schimba.',
+      'Când scoateți elevul din clasă, profilul și istoricul lui se șterg. O adaptare oprită e pur și simplu oprită.',
     ],
   },
   {

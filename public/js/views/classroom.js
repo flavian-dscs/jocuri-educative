@@ -32,7 +32,7 @@ import { diplomaCard } from './diplome.js';
 import { hartaCard } from './harta.js';
 import { dupaJoc as mascotaDupaJoc } from './mascota.js';
 import { postSauAsteapta, trimite as trimiteAsteptate, asteapta, pune, esteLocala } from '../outbox.js';
-import { amestecRand, faraGrabaAmestec } from './amestec.js';
+import { amestecRand, faraGrabaAmestec, vineDinAmestec } from './amestec.js';
 
 function go(path) {
   history.pushState(null, '', path);
@@ -237,6 +237,9 @@ export async function classPage({ params, refresh }) {
                 h('div', { class: 'name' }, `${s.first_name} ${s.last_name}`),
                 h('div', { class: 'actions', style: { justifyContent: 'center' } }, levelPill(s.level), coins(s.coins)),
                 h('div', { style: { width: '100%' } }, xpBar(s)),
+                // 🧩 doar profesorii clasei văd pagina aceasta (elevii nu au cont aici); cum pagina se poate proiecta pe tablă,
+                // semnul e doar o iconiță mică, fără text (textul e în title / aria-label), ca să nu atragă privirea elevilor
+                s.sprijin ? h('span', { class: 'sprijin-semn', title: 'Profil de sprijin: elevul are adaptări (le văd doar profesorii clasei și directorul)', 'aria-label': 'Profil de sprijin' }, '🧩') : null,
               ),
             ),
           )
@@ -387,6 +390,13 @@ async function linkParinti(s, nou = false, poateSchimba = true) {
   });
 }
 
+/** 🧩 Locul cardului „Profil de sprijin”: views/sprijin.js vine la cerere (nu intră în pornirea aplicației). */
+function cardSprijinLaCerere(s, clasa) {
+  const loc = h('div', { class: 'sprijin-loc' });
+  import('./sprijin.js').then((m) => loc.replaceWith(m.cardSprijin(s, clasa)), () => loc.replaceChildren(card('🧩 Profil de sprijin', h('p', { class: 'muted small' }, 'Nu s-a putut încărca. Verificați internetul.'))));
+  return loc;
+}
+
 export async function studentPage({ params, refresh }) {
   const [d, L] = await Promise.all([api.get(`/students/${params.id}`), catalogLectii().catch(() => null)]);
   const s = d.student;
@@ -453,6 +463,8 @@ export async function studentPage({ params, refresh }) {
         h('p', { class: 'muted small' }, 'Cont în platformă: ', h('span', { class: 'mono' }, s.username), ' · elevul nu are nevoie de parolă ca să joace.'),
       ),
     ),
+    // 🧩 profilul de sprijin (modulul se încarcă doar aici, la cerere)
+    d.class ? cardSprijinLaCerere(s, d.class) : null,
     invatareCard(d, L),
     steleElevCard(d.stele),
     card(
@@ -571,7 +583,34 @@ export async function playPage({ params }) {
       avatar(s, 22),
       `${s.first_name} ${s.last_name.slice(0, 1)}.`,
     );
+  // 🐢 „Fără grabă” (Ș-Î1): fără cronometru, puncte doar pentru răspunsurile corecte. Implicit pornit la pregătitoare și
+  // clasa I, la jocul venit din amestec și când joacă un elev cu „Fără grabă” în profilul de sprijin (🧩). Pe tablă nu
+  // scrie de ce (elevii nu află cine are profil); profesorul îl poate opri sau porni, doar pentru jocul acesta.
+  let fgAles = null;
+  const dinAmestecFG = vineDinAmestec(c.id, game.id);
+  const joacaAcum = () => {
+    if (!clasa && mod === 'unu') return d.students.filter((s) => s.id === duo.left || s.id === duo.right);
+    return d.students.filter((s) => (clasa ? assign.get(s.id) === 'left' : assign.get(s.id) !== 'absent'));
+  };
+  const fgImplicit = () => {
+    if (c.grade <= 1) return { pornit: true, motiv: 'Pornit implicit la pregătitoare și clasa I.' };
+    if (dinAmestecFG) return { pornit: true, motiv: 'Pornit de la „Amestecul săptămânii”.' };
+    if (joacaAcum().some((s) => s.sprijin?.fara_graba)) return { pornit: true, motiv: 'Pornit implicit pentru jocul acesta.' };
+    return { pornit: false, motiv: '' };
+  };
+  const fgAcum = () => (fgAles == null ? fgImplicit() : { pornit: fgAles, motiv: '' });
+  // ⏳ timpul prelungit din profil (cel mai mare dintre elevii care joacă): doar unde rămâne cronometrul
+  const timpAcum = () => Math.max(1, ...joacaAcum().map((s) => s.sprijin?.timp || 1));
+  const fgBox = h('div');
+  const desenFG = () => {
+    const x = fgAcum();
+    const inp = h('input', { type: 'checkbox', checked: x.pornit, onchange: () => ((fgAles = inp.checked), desenFG()) });
+    fgBox.replaceChildren(h('label', { class: 'fara-graba-joc' }, inp, h('span', {}, h('b', {}, '🐢 Fără grabă'),
+      h('small', { class: 'muted' }, 'Fără cronometru la întrebări; punctele vin doar din răspunsurile corecte, nu din viteză. Se poate schimba și pe ecranul jocului.'),
+      x.motiv ? h('small', { class: 'muted' }, x.motiv) : null)));
+  };
   const draw = () => {
+    desenFG();
     const by = (side) => d.students.filter((s) => assign.get(s.id) === side);
     reimparte.style.display = mod === 'unu' ? 'none' : '';
     if (!clasa && mod === 'unu') {
@@ -664,6 +703,7 @@ export async function playPage({ params }) {
         clasa ? null : modBox,
         cols,
         absentBox,
+        fgBox,
         err,
         h('div', { class: 'actions' }, clasa ? null : reimparte, h('button', { class: 'btn btn-accent btn-lg', onclick: start }, '▶ Pornește jocul')),
       ),
@@ -698,6 +738,9 @@ export async function playPage({ params }) {
     const faraGraba = faraGrabaAmestec(c.id, game.id);
     localStorage.setItem('jocuri:mod-intrebari', JSON.stringify(faraGraba ? { ...pj.valori, faraGraba } : pj.valori));
     localStorage.setItem('jocuri:intrebari-profesor', JSON.stringify({ items: pj.items }));
+    // 🐢 Fără grabă și ⏳ timpul prelungit, pentru ecranul de pornire al jocului (shared/joc.js)
+    const fg = fgAcum();
+    localStorage.setItem('jocuri:fara-graba-joc', JSON.stringify({ pornit: fg.pornit || faraGraba, timp: timpAcum(), motiv: fg.motiv }));
     // întrebările greșite de fiecare elev în jocurile trecute revin în duel (după numele din joc)
     localStorage.setItem('jocuri:reluari', JSON.stringify(Object.fromEntries(res.players.filter((p) => p.reluari?.length).map((p) => [p.name, p.reluari]))));
     const key = settingsKey(game);

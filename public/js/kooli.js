@@ -159,6 +159,8 @@ async function salveaza(c, date) {
 }
 /** Îi citim întrebările cu voce tare? Da, dacă nu citește, citește încet sau e mic și nu știm încă. */
 export function citesteSingur(c) {
+  // 🧩 „Întrebări citite de Kooli” (profilul de sprijin): Kooli citește mereu, doar cu vocea înregistrată
+  if (c?.setari?.citite_kooli) return false;
   const k = profil(c);
   if (k.citeste === 0) return false;
   if (k.citeste === 1) return k.cuvinte_min == null || k.cuvinte_min >= 45; // fără probă: a spus părintele

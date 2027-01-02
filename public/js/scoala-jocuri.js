@@ -1,5 +1,6 @@
 // 🎓 Școala jocurilor lui Kooli: jocurile clasice pe care le joacă toată lumea (domino, sudoku, apoi moara, damele, mancala…),
-// învățate de copil cu Kooli, nu cu părintele (și 🧩 integramele, cuvinte încrucișate pe clase și materii). Fiecare joc are același drum: 📜 „Cum se joacă?” (lecțiile pas cu pas,
+// învățate de copil cu Kooli, nu cu părintele (și 🧩 integramele, cuvinte încrucișate pe clase și materii; 🏝️ Kooliland,
+// jocul de logică cu Kooli, în public/js/kooliland/). Fiecare joc are același drum: 📜 „Cum se joacă?” (lecțiile pas cu pas,
 // prima dată singure) → joc cu Kooli pe 3 niveluri → joc cu familia pe același telefon → insigna jocului.
 // Serverul: server/scoala-jocuri.js (rejoacă partida, dă bănuții cu plafon pe zi, ca la cărți).
 import { h } from './ui.js';
@@ -16,6 +17,7 @@ const JOCURI = [
   { id: 'domino', nume: 'Domino', scurt: 'Potrivești bulinele și numeri punctele', pentru: '5–10 ani', gata: true },
   { id: 'sudoku', nume: 'Sudoku', scurt: 'Numere care nu se repetă: de la 4 × 4 la 9 × 9', pentru: '5–10 ani', gata: true, faraFamilie: true },
   { id: 'integrame', nume: 'Integrame', scurt: 'Cuvinte încrucișate pe clase și materii, 50 de niveluri', pentru: '5–10 ani', gata: true, faraFamilie: true },
+  { id: 'kooliland', nume: 'Kooliland', scurt: 'Găsești locul lui Kooli pe fiecare rând, coloană și zonă', pentru: '5–10 ani', gata: true, faraFamilie: true },
   { id: 'moara', nume: 'Moara', scurt: 'Faci rânduri de câte trei și scoți piesele celuilalt', pentru: '6–10 ani', gata: true },
   { id: 'mancala', nume: 'Mancala', scurt: 'Semințe numărate din groapă în groapă', pentru: '5–10 ani', gata: true },
   { id: 'patratele', nume: 'Pătrățelele', scurt: 'Închizi pătrățele cu linii', pentru: '5–10 ani', gata: true },
@@ -50,6 +52,10 @@ const deschide = async (c, st, id) => {
   if (id === 'sudoku') {
     const { sudokuEcran } = await import('./sudoku.js');
     return sudokuEcran(c, st, U);
+  }
+  if (id === 'kooliland') {
+    const { koolilandEcran } = await import('./kooliland/acasa.mjs');
+    return koolilandEcran(c, st, U);
   }
   if (id === 'integrame') {
     const { integrameEcran } = await import('./integrame.js');
@@ -88,7 +94,7 @@ function hub(c, st) {
     const x = st.jocuri.find((y) => y.id === j.id);
     const ins = ['', '🎓', '🥈', '🥇'][x?.insigna || 0];
     return h('button', { class: `sj-joc ${j.id}`, type: 'button', onclick: () => deschide(c, st, j.id) },
-      h('span', { class: 'sj-joc-ic', html: ICON[j.id] || '' }),
+      j.id === 'kooliland' ? h('span', { class: 'sj-joc-ic kl-joc-ic' }, h('img', { src: U.pozaKooli(c), alt: '', width: 54, height: 54 })) : h('span', { class: 'sj-joc-ic', html: ICON[j.id] || '' }),
       h('span', { class: 'txt' }, h('b', {}, j.nume, ins ? ` ${ins}` : ''), h('small', {}, `${j.scurt} · ${j.pentru}`), stare(x, j)));
   }));
   const curand = JOCURI.filter((j) => !j.gata);
@@ -99,7 +105,7 @@ function hub(c, st) {
     lista,
     curand.length ? U.card(h('h3', { class: 'sj-h' }, '🛠️ Kooli pregătește și alte jocuri'), h('div', { class: 'sj-curand' }, ...curand.map((j) => h('span', {}, h('b', {}, j.nume), h('small', {}, j.scurt))))) : null,
     U.card(h('h3', { class: 'sj-h' }, '💰 Bănuți din Școala jocurilor'),
-      h('p', { class: 'sj-mic' }, `Când joci cu Kooli, primești bănuți dacă numeri bine, dacă câștigi și pentru fiecare Sudoku sau integramă rezolvată. Azi mai poți primi bănuți la ${ramase} ${ramase === 1 ? 'partidă' : 'partide'}. Partidele cu familia sunt de plăcere.`),
+      h('p', { class: 'sj-mic' }, `Când joci cu Kooli, primești bănuți dacă numeri bine, dacă câștigi și pentru fiecare Sudoku, integramă sau insulă din Kooliland rezolvată. Azi mai poți primi bănuți la ${ramase} ${ramase === 1 ? 'partidă' : 'partide'}. Partidele cu familia sunt de plăcere.`),
       st.testare ? h('p', { class: 'sj-mic' }, '🧪 Pe perioada testării, toate jocurile sunt deschise.') : null),
   );
 }

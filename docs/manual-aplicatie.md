@@ -101,6 +101,10 @@ aplicația.”
    - 🤔 Ghicitori pe tablă: nivelul clasei sau oricare din cele 8 (3 ani → clasa a IV-a), o ghicitoare mare, 💡 indiciul,
      „👀 Arată răspunsul” cu desenul, ecran mare; fără date despre elevi, fără asistent (`clasa-ghicitori`, după v148)
    - 🏕️ Cercetaș pe tablă: siguranța în natură pe teme (fișe cu desene, clip scurt cu Kooli, întrebări cu toată clasa, ideea de weekend pentru familii; nu se salvează nimic despre elevi) (`clasa-cercetas`, după v148)
+   - 🏝️ Kooliland pe tablă: jocul de logică cu Kooli rezolvat de toată clasa (câte un Kooli pe fiecare rând, coloană și zonă
+     colorată, fără să se atingă): lecțiile „📜 Cum se joacă?” (8 pași), insula clasei „⭐ clasa voastră” și cele de dinainte
+     (4 × 4 … 8 × 8), greutatea ușor / normal / greu, „💡 Ajutor cu Kooli” + „✔ Fă pasul”, ↶, „✕ automat”, ⛶ ecran întreg;
+     zonele cu model și margini groase (se citesc și fără culori); fără bănuți, nimic salvat despre elevi (`clasa-kooliland`, după v152)
    - Tema pentru acasă și legătura cu părinții
    - Testele de unitate, calificativele, diplomele
    - Pregătirea pentru Evaluarea Națională (II și IV): testele de antrenament, punctajele pe itemi, raportul
@@ -109,6 +113,15 @@ aplicația.”
    - Evaluarea inițială și finală (I–IV): dosarul testului (matrice, test, barem și descriptori), rezultatele pe itemi, calificativele, analiza pentru comisie, comparația inițial → final, legătura cu ÎR (v133)
    - Învățarea remedială (ÎR) și literația
    - Ședința cu părinții, fișa elevului, adeverința de portofoliu
+   - 🧩 Profilul de sprijin al elevului (Ș-N1, B4, după v152, nepublicat): pe pagina elevului, doar comutatoare (Fără grabă,
+     Timp prelungit ×1,5/×2, Mai puține variante, Scris ușor de citit, Întrebări citite de Kooli, Tema pe nivelul lui), fără
+     diagnostic, fără text liber, fără certificatul CES; îl schimbă învățătorul clasei și directorul, îl văd profesorii clasei;
+     iconița mică 🧩, fără text, în lista clasei (pagina se poate proiecta); istoricul „activ de la … până la …”; 📄 Fișa de sprijin (A4, lângă PII);
+     unde se aplică (tema, fișa online, biletul, testul, provocarea zilei, acasă) și unde nu (pe tablă, la fișa pe hârtie)
+     (`elevi-profil-sprijin`)
+   - 🐢 „Fără grabă” la jocurile clasei (Ș-Î1, după v152, nepublicat): comutatorul de pe pagina jocului și de pe ecranul de
+     pornire; pornit la CP și clasa I, din amestec și când joacă un elev cu Fără grabă în profil (pe tablă fără motiv);
+     puncte doar pentru răspunsurile corecte; cursele rămân curse (`clasa-fara-graba`)
 4. **PRIMII (proiectul)**
    - Echipa de proiect și rolurile
    - Activitățile și evidența pe elev
@@ -136,6 +149,8 @@ aplicația.”
      linkului, păstrat doar în fila deschisă (sessionStorage, fără cookie) și salvat în cont odată cu el (`familie-cont-nou`)
    - Timpul pe zi și ora de culcare (`familie-timp`: culcarea de la 19:00 la 22:00, trezirea 6:00–8:00, implicit 7:00; ecranul „Noapte bună”
      cu cel mult 3 povești de noapte bună în seara aceea; manualul spune exact ce e pe ecran, testarea E-11)
+   - 🧩 Profilul de sprijin acasă (după v152, nepublicat): copilul legat de clasă, doar de citit („Setat de învățător: …”);
+     copilul doar de acasă, aceleași comutatoare alese de părinte; fără diagnostic (`familie-profil-sprijin`)
    - Setările copilului (jocul în direct cu prietenii, 🎤 Repetarea la microfon); camerele în direct: musafirii care nu sunt
      prieteni între ei se văd doar cu prenumele și inițiala, doar reacții din listă, nicio legătură după cameră (`familie-setari-joc`)
    - 📖 Citesc cu voce tare (pilot, 6–10 ani, după v148): oprit până îl pornește părintele din ⚙️ Setări, cu explicația că
@@ -155,9 +170,16 @@ aplicația.”
    - „🧭 Harta mea”, „📊 Săptămâna”, bănuții, promisiunea, legarea de școală, mesajele
    - 🔔 Notificările de pe pagina părinților cu linkul de la învățător, cu ✉️ rezumatul zilei pe email pentru cei fără telefon abonat (`familie-notificari-link`, după v148)
    - 🏙️ Orașul sKOOLplay și casele personajelor de pe Strada personajelor (`familie-oras`, v129)
-   - 🎓 Școala jocurilor: domino, Sudoku, integrame și jocurile de masă în doi (Moara, Mancala, Pătrățelele, Damele, Cinci la rând,
+   - 🎓 Școala jocurilor: domino, Sudoku, integrame, 🏝️ Kooliland și jocurile de masă în doi (Moara, Mancala, Pătrățelele, Damele, Cinci la rând,
      Perechi): lecțiile „Cum se joacă?”, Kooli pe 3 niveluri care joacă pe telefon, jocul în doi pe același telefon, insigna,
-     bănuții cu partida rejucată pe server; Damele pe 8 × 8, cu săritura obligatorie (`familie-scoala-jocuri`)
+     bănuții cu partida rejucată pe server; Damele pe 8 × 8, cu săritura obligatorie (`familie-scoala-jocuri`).
+     Kooliland (după v152): câte un Kooli pe fiecare rând, coloană și zonă, fără să se atingă; insulele 4 × 4 (CP) … 8 × 8
+     (clasa a IV-a), copilul vede insula clasei lui („⭐ clasa ta”) și pe cele de dinainte („mai ușor”), câte 30 de table
+     ușoare / normale / grele (făcute de `scripts/kooliland-genereaza.mjs`, fiecare cu o singură soluție, găsită doar cu
+     judecată); atingere ✕ → Kooli → gol (ținut apăsat: Kooli), ↶, „✕ automat în jurul lui Kooli” (oprit la început),
+     Kooli roșu cu regula încălcată, „💡 Ajutor cu Kooli” (pasul următor și de ce); fără vieți, ceas sau clasament; bănuții
+     după mărime (+1 la greu, +1 fără reguli încălcate) în plafonul Școlii jocurilor, rezolvarea verificată pe server;
+     insigna 🎓/🥈 (10 insule)/🥇 (5 grele), abțibild pentru fiecare mărime
    - Acasă 3–6 ani: ecranul celor mici (`familie-mici`), 🎪 Joacă (`familie-mici-joaca`), ▶ drumul zilei (`familie-mici-drum`, v139), 📚 Împreună (`familie-mici-impreuna`),
      🌼 Poienița lui Kooli și 📒 Albumul (`familie-mici-poienita`, v138), 🧲 Fișa de frigider (`familie-mici-frigider`, v138)
    - 📖 Poveștile de 5 și 6 ani în 📚 Împreună (36 + 36, câte una pe săptămână, mai lungi, cu „🧩 Problema de rezolvat” și „🤔 Ce ai fi făcut tu?”; în `familie-mici-impreuna`)
@@ -369,6 +391,17 @@ Din v128, articolele sunt în aplicație, în **`public/js/manual/`**:
      „🏠 Aplicația pentru acasă”.
 
 ## Ce e nou
+
+### v153 (publicată pe 02.01.2027): profilul de sprijin al elevului, „Fără grabă” la jocurile clasei, Kooliland
+
+- 🧩 **Profilul de sprijin** (școala): 6 adaptări pe pagina elevului, fără diagnostic și fără text liber; îl schimbă învățătorul clasei și
+  directorul, îl văd doar profesorii clasei; îl urmează pe elev în temă, fișa online, bilet, test și provocarea zilei; iconița mică 🧩 în
+  lista clasei; istoricul „activ de la … până la …”; 📄 Fișa de sprijin (A4, lângă PII); acasă, la copilul legat, „Setat de învățător”
+  (doar de citit), iar la copilul doar de acasă părintele alege adaptările. Confidențialitatea: rândul nou; de verificat de jurist.
+- 🐢 **„Fără grabă” la jocurile clasei**: comutator pe pagina jocului și pe ecranul de pornire; pornit singur la CP, clasa I, la jocul din
+  amestec și când joacă un elev cu profil; „Timp prelungit” când e oprit.
+- 🏝️ **Kooliland** (acasă în Școala jocurilor și pe tablă): 450 de table verificate (4 × 4 … 8 × 8, ușor / normal / greu), lecții,
+  „💡 Ajutor cu Kooli”, fără vieți și fără ceas; bănuți, insigne și abțibilduri acasă; zone cu model, pentru copiii care nu deosebesc culorile.
 
 ### v152 (publicată pe 02.01.2027): etichetele nivelurilor la Cercetaș, „O clasă” = 1 învățător și 30 de elevi
 

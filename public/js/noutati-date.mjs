@@ -5,6 +5,29 @@
 // Textele cu **îngroșat** se scriu îngroșat.
 
 export const NOI = {
+  153: {
+    data: '02.01.2027',
+    scoala: [
+      '🧩 **Profilul de sprijin al elevului**, pe pagina elevului: Fără grabă, Timp prelungit, Mai puține variante, Scris ușor de citit, Întrebări citite de Kooli, Tema pe nivelul lui. Fără diagnostic; îl văd doar profesorii clasei și directorul.',
+      'Adaptările îl urmează pe elev în temă, fișa online, bilet, test și provocarea zilei; 📄 **Fișa de sprijin** (A4), de pus la dosar lângă PII.',
+      '🐢 **„Fără grabă” la jocurile clasei**: fără cronometru, puncte doar pentru răspunsurile corecte; pornit singur la CP, clasa I și când joacă un elev cu profil.',
+      '🏝️ **Kooliland pe tablă**: jocul nou de logică (câte un Kooli pe fiecare rând, coloană și zonă, fără să se atingă), de la 4 × 4 la 8 × 8, cu „💡 Ajutor cu Kooli” și „✔ Fă pasul”.',
+    ],
+    gradinita: [],
+    afterSchool: [],
+    familie: [
+      '🏝️ **Kooliland** în Școala jocurilor: un joc nou de logică, cu lecții scurte, „💡 Ajutor cu Kooli”, fără vieți și fără ceas; bănuți, insigne și abțibilduri.',
+      '🧩 **Profilul de sprijin** în ⚙️ Setări: la copilul legat de clasă, „Setat de învățător: …”; la copilul doar de acasă îl alegeți dumneavoastră (Timp prelungit, Mai puține variante, Întrebări citite de Kooli, Tema pe nivelul lui).',
+    ],
+    deTestat: [
+      'Școala demo, învățătorul clasei a III-a → pagina lui Andrei Stan: cardul 🧩, bifele, „📄 Fișa de sprijin” pe A4. În lista clasei, doar o iconiță mică 🧩 în colțul cartonașului.',
+      'Tema cu codul clasei, alegeți elevul cu „Mai puține variante”: 3 variante și scrisul ușor de citit; următorul elev vede din nou 4.',
+      'Quiz Arena la clasa a III-a: „🐢 Fără grabă” bifat, +100 la fiecare răspuns corect, fără „Primul!”; debifat, revine alegerea timpului de gândire.',
+      'Ca părinte Mihai Stan, ⚙️ Setări: „Setat de învățător: …”, comutatoarele blocate. Cu un copil doar de acasă: „Mai puține variante” → „Hai la joacă” cu 3 variante.',
+      'Acasă pe telefon: Școala jocurilor → 🏝️ Kooliland → lecțiile, apoi o insulă; doi Kooli lipiți se fac roșii; „💡 Ajutor cu Kooli” de câteva ori; ținut apăsat pune Kooli direct.',
+      'La tablă: meniul clasei → 🏝️ Kooliland → 8 × 8 normal, „Ajutor” + „✔ Fă pasul”, ⛶ Ecran întreg, apoi „Contrast”: zonele se deosebesc și după model.',
+    ],
+  },
   152: {
     data: '02.01.2027',
     scoala: [

@@ -12,6 +12,11 @@
 //    (public/js/integrame/date/*.json); 50 de niveluri la fiecare clasă și materie, deschise pe rând. Nivelul e mereu
 //    aceeași integramă (seed-ul se face din clasă, materie și nivel); copilul trimite literele puse, iar serverul reface
 //    integrama și verifică rezolvarea. Bănuții după clasă, plus unul dacă n-a pus nicio literă greșită.
+//  - 🏝️ Kooliland (public/js/kooliland/reguli.mjs): câte un Kooli pe fiecare rând, coloană și zonă, fără să se atingă.
+//    Tablele sunt fișiere statice (public/js/kooliland/date/k4…k8.json, făcute de scripts/kooliland-genereaza.mjs);
+//    serverul alege tabla (seed = numărul ei între tablele de aceeași mărime și greutate, întâi una nerezolvată),
+//    copilul trimite mutările, iar serverul le rejoacă și verifică rezolvarea. Nivelurile: al clasei copilului și
+//    cele de dinainte (ca la Cercetaș). Bănuții după mărime și greutate, plus unul dacă niciun Kooli n-a încălcat o regulă.
 //  - Ce se învață la domino: potrivirea numerelor (la grădiniță copilul numără bulinele capătului la fiecare piesă),
 //    răbdarea (iei din grămadă, treci rândul), adunarea (la școală copilul adună punctele de la final), strategia.
 //  - Bănuții: pentru victorie (după nivel) și pentru toate răspunsurile bune, doar cu Kooli, cu plafon pe zi
@@ -24,6 +29,7 @@ const { HttpError } = require('./auth');
 const D = require('../public/js/domino-reguli.mjs');
 const SD = require('../public/js/sudoku-reguli.mjs');
 const IR = require('../public/js/integrame-reguli.mjs');
+const KR = require('../public/js/kooliland/reguli.mjs');
 // jocurile de masă în doi (regulile comune în public/js/tabla-reguli.mjs): copilul e jucătorul 0, Kooli (sau cel din
 // familie) jucătorul 1; Kooli e determinist, așa că serverul rejoacă partida din mutările copilului.
 const MOARA = require('../public/js/moara-reguli.mjs');
@@ -37,7 +43,7 @@ db.exec(`
 CREATE TABLE IF NOT EXISTS jocuri_scoala_partide (
   id         INTEGER PRIMARY KEY AUTOINCREMENT,
   student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
-  joc        TEXT NOT NULL,                   -- 'domino' | 'sudoku' | 'integrame' | 'moara' | 'mancala' | 'patratele' | 'dame' | 'cinci' | 'perechi'
+  joc        TEXT NOT NULL,                   -- 'domino' | 'sudoku' | 'integrame' | 'kooliland' | 'moara' | 'mancala' | 'patratele' | 'dame' | 'cinci' | 'perechi'
   opt        TEXT NOT NULL,                   -- JSON: nivelul, câți jucăm, cu cine ('kooli' | 'familie'); la integrame și clasa, materia
   seed       INTEGER NOT NULL,
   zi         TEXT NOT NULL,
@@ -83,15 +89,49 @@ const IG = {
   eDeschis: (op, rez, toate) => IR.eDeschis(op, rez, toate),
 };
 
+// 🏝️ Kooliland: tablele (citite o dată) și regulile, cu aceeași formă ca integramele (progresul e lista tablelor rezolvate).
+const TABLE_KL = new Map();
+const tableKL = (nivel) => {
+  if (!TABLE_KL.has(nivel)) TABLE_KL.set(nivel, JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'public', 'js', 'kooliland', 'date', `${nivel}.json`), 'utf8')).table);
+  return TABLE_KL.get(nivel);
+};
+const tablaKL = (op, idx) => {
+  const t = tableKL(op.nivel).filter((x) => x.g === op.greutate)[Number(idx)];
+  if (!t) throw new Error('Tabla nu există.');
+  return t;
+};
+const KL = {
+  INFO: KR.INFO,
+  nivelPentru: KR.nivelPentru,
+  optiuni: KR.optiuni,
+  rejoaca: (seed, op, mutari) => KR.rejoaca(tablaKL(op, seed), op, mutari),
+  /** Tabla nouă: una pe care copilul n-a rezolvat-o încă (dacă le-a rezolvat pe toate, oricare). */
+  seedCopil: (op, id) => {
+    const cate = tableKL(op.nivel).filter((x) => x.g === op.greutate).length;
+    const facute = new Set(all(`SELECT seed FROM jocuri_scoala_partide WHERE student_id = ? AND joc = 'kooliland' AND rezultat = 'castig'
+      AND json_extract(opt, '$.nivel') = ? AND json_extract(opt, '$.greutate') = ?`, id, op.nivel, op.greutate).map((r) => r.seed));
+    const libere = Array.from({ length: cate }, (_, k) => k).filter((k) => !facute.has(k));
+    const din = libere.length ? libere : Array.from({ length: cate }, (_, k) => k);
+    return din[crypto.randomInt(0, din.length)];
+  },
+  baniVictorie: KR.baniVictorie,
+  progres: (id) => all("SELECT opt, seed FROM jocuri_scoala_partide WHERE student_id = ? AND joc = 'kooliland' AND rezultat = 'castig'", id)
+    .map((r) => ({ nivel: JSON.parse(r.opt).nivel, greutate: JSON.parse(r.opt).greutate, tabla: r.seed })),
+  insigna: (x, rez) => KR.insigna(x, rez),
+  /** Insulele pe care le vede copilul: a clasei lui și cele de dinainte (decizia de la Cercetaș, 02.01.2027). */
+  deschise: (s) => KR.niveluriCopil(F().gradeOf(s), s),
+  eDeschis: (op, _rez, _toate, s) => KR.niveluriCopil(F().gradeOf(s), s).includes(op.nivel),
+};
+
 // jocurile școlii; următoarele se adaugă aici, cu regulile lor comune cu aplicația. Fiecare modul de reguli are
 // INFO, NIVELURI, nivelPentru, optiuni, rejoaca și INSIGNA_NIVEL (nivelurile care dau 🥈 și 🥇); BANI_NIVEL,
 // dacă bănuții victoriei sunt alții decât la domino; niveluriDeschise, dacă nivelurile se deschid pe rând.
 // Integramele au progresul pe clasă și materie: progres(id), insigna(x, progres), eDeschis(op, progres), seedPentru(op).
-const JOCURI = { domino: D, sudoku: SD, integrame: IG, moara: MOARA, mancala: MANCALA, patratele: PATRATELE, dame: DAME, cinci: CINCI, perechi: PERECHI };
+const JOCURI = { domino: D, sudoku: SD, integrame: IG, kooliland: KL, moara: MOARA, mancala: MANCALA, patratele: PATRATELE, dame: DAME, cinci: CINCI, perechi: PERECHI };
 const PARTIDE_PE_ZI = 60;      // partide începute pe zi (doar ca frână)
 const PLATITE_PE_ZI = 6;       // partide care aduc bănuți, pe zi (ca la cărți)
 const BANI_VICTORIE = { gradinita: 1, scoala: 2, istet: 3 };
-const BANI_RASPUNSURI = 1;     // toate bulinele numărate bine (grădiniță) sau punctele adunate bine (școală); la sudoku: niciun număr greșit
+const BANI_RASPUNSURI = 1;     // toate bulinele numărate bine (grădiniță) sau punctele adunate bine (școală); la sudoku: niciun număr greșit; la Kooliland: niciun Kooli pus împotriva regulilor
 const baniVictorie = (R, op) => (R.baniVictorie ? R.baniVictorie(op) : (R.BANI_NIVEL || BANI_VICTORIE)[op.nivel] || 0);
 
 const stari = (id) => new Map(all('SELECT * FROM jocuri_scoala_stare WHERE student_id = ?', id).map((r) => [r.joc, r]));
@@ -120,7 +160,7 @@ function pentruCopil(s) {
       const baza = { id: R.INFO.id, reguli: !!x.reguli, jucate: x.jucate, castigate: x.castigate, bune: x.bune, familie: x.familie };
       if (R.progres) {
         const rezolvate = R.progres(s.id);
-        return { ...baza, castig: [], rezolvate, insigna: R.insigna(x, rezolvate) };
+        return { ...baza, castig: [], rezolvate, insigna: R.insigna(x, rezolvate), ...(R.deschise ? { deschise: R.deschise(s) } : {}) };
       }
       const castig = niveluriCastigate(s.id, R.INFO.id);
       return { ...baza, castig, insigna: insigna(R, x, castig), deschise: deschise(R, castig) };
@@ -160,13 +200,13 @@ function start(s, { joc, ...o } = {}) {
   } catch (e) {
     throw new HttpError(400, e.message);
   }
-  const deschis = R.eDeschis ? R.eDeschis(op, R.progres(s.id), testare()) : deschise(R, niveluriCastigate(s.id, joc)).includes(op.nivel);
-  if (!deschis) throw new HttpError(403, 'Nivelul ăsta se deschide după ce rezolvi nivelul de dinainte.');
+  const deschis = R.eDeschis ? R.eDeschis(op, R.progres(s.id), testare(), s) : deschise(R, niveluriCastigate(s.id, joc)).includes(op.nivel);
+  if (!deschis) throw new HttpError(403, R === KL ? 'Insula asta e pentru clasele mai mari.' : 'Nivelul ăsta se deschide după ce rezolvi nivelul de dinainte.');
   const zi = ziRo();
   if ((one('SELECT COUNT(*) AS n FROM jocuri_scoala_partide WHERE student_id = ? AND zi = ?', s.id, zi)?.n || 0) >= PARTIDE_PE_ZI) {
     throw new HttpError(429, 'Ajunge pentru azi! Mâine jucăm iar. 🎓');
   }
-  const seed = R.seedPentru ? R.seedPentru(op) : crypto.randomInt(1, 2 ** 31);
+  const seed = R.seedCopil ? R.seedCopil(op, s.id) : R.seedPentru ? R.seedPentru(op) : crypto.randomInt(1, 2 ** 31);
   const r = run('INSERT INTO jocuri_scoala_partide (student_id, joc, opt, seed, zi) VALUES (?, ?, ?, ?, ?)', s.id, joc, JSON.stringify(op), seed, zi);
   return { id: Number(r.lastInsertRowid), joc, opt: op, seed };
 }

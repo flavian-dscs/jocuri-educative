@@ -22,6 +22,8 @@
 .sj-joc.sudoku { background: linear-gradient(135deg, #7c3aed, #db2777); }
 .sj-joc-ic { flex: none; width: 64px; height: 64px; background: #ffffff26; border-radius: 18px; display: grid; place-items: center; }
 .sj-joc-ic svg { width: 54px; height: 54px; }
+.sj-joc-ic img { width: 54px; height: 54px; object-fit: contain; }
+.sj-joc.kooliland { background: linear-gradient(135deg, #0891b2, #16a34a); }
 .sj-joc .txt { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .sj-joc b { font-size: 1.3rem; }
 .sj-joc small { font-weight: 700; opacity: .95; }

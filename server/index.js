@@ -204,6 +204,7 @@ function createApp() {
   app.use('/api', invitatii.pub); // fără cont: colegul invitat își face contul
   app.use('/api', invitatii.prof);
   app.use('/api', require('./routes/classes'));
+  app.use('/api', require('./sprijin').router); // 🧩 profilul de sprijin al elevului (învățătorul clasei, directorul) și fișa de sprijin
   app.use('/api', require('./routes/clasa-extra')); // steluțele clasei și planul zilei
   app.use('/api', require('./routes/evaluare')); // testele de unitate și calificativele
   app.use('/api', require('./routes/remediere')); // învățarea remedială (ÎR): evaluare inițială, grupe, ora remedială, catalog, fișe de progres

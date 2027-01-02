@@ -8,6 +8,7 @@
 <script src="/js/fara-zoom.js"></script>
 <title>Tema pentru acasă – sKOOLplay</title>
 <link rel="stylesheet" href="/games/shared/joc.css">
+<link rel="stylesheet" href="/css/accesibil.css">
 <style>
   body { overflow: auto; }
   #app { height: auto; min-height: 100%; overflow: visible; }
@@ -251,6 +252,7 @@
   // =================================================================== 📄 FIȘA DE LUCRU ONLINE
   // Aceeași fișă ca pe hârtie (varianta A sau B a elevului), completată pe tabletă și corectată de server.
   function alegeNumeFisa(d) {
+    sprijinPentru(d, null); // altcineva își alege numele: adaptările celui de dinainte se opresc
     const t = d.homework;
     if (t.closed) return arata(antet(d, e('p', { class: 'eroare' }, 'Fișa s-a închis.')));
     const ultim = Number(localStorage.getItem('je:tema-elev'));
@@ -259,7 +261,7 @@
       card(
         e('h2', { class: 'centru' }, 'Cine ești?'),
         e('div', { class: 'nume-grila' }, d.students.map((s) =>
-          e('button', { class: `nume-btn ${s.done ? 'facut' : ''}`, style: s.id === ultim ? { outline: '3px solid var(--albastru)' } : null, disabled: s.done, onclick: () => (localStorage.setItem('je:tema-elev', s.id), fisaOnline(d, s)) },
+          e('button', { class: `nume-btn ${s.done ? 'facut' : ''}`, style: s.id === ultim ? { outline: '3px solid var(--albastru)' } : null, disabled: s.done, onclick: async () => (localStorage.setItem('je:tema-elev', s.id), await sprijinPentru(d, s), fisaOnline(d, s)) },
             e('span', { class: 'av' }, s.gender === 'F' ? '👧' : '👦'), s.name, s.done ? e('small', {}, '✅ trimisă') : null),
         )),
       ),
@@ -277,7 +279,9 @@
     const cutii = [];
     const reflectie = o.reflectie ? e('textarea', { maxlength: 300, placeholder: 'Azi am învățat că…' }) : null;
     const lit = 'abcd';
-    const exercitiu = (q, i) => {
+    const exercitiu = (q0, i) => {
+      // 🔢 mai puține variante: pe ecran cel mult 3; în fișă rămâne indexul din întrebarea întreagă (serverul corectează)
+      const { ex: q, orig } = q0.scris ? { ex: q0, orig: (j) => j } : variantePutine(q0);
       const ex = { ...q, choices: q.scris ? [] : q.choices }; // la cele scrise, Kooli nu citește variantele
       const nod = e('div', { class: 'ex' });
       const citeste = e('button', { class: 'citeste-f', type: 'button', title: 'Citește cu voce tare', 'aria-label': 'Citește cu voce tare', onclick: () => J.citeste(ex, nod) }, '🔊');
@@ -289,7 +293,7 @@
         inp.addEventListener('input', () => ((raspunsuri[i] = inp.value.trim() || null), nod.classList.remove('lipsa')));
         jos = e('label', { class: 'scris' }, 'Răspuns:', inp);
       } else {
-        const btn = q.choices.map((c, j) => e('button', { type: 'button', class: 'opt-f', onclick: () => { raspunsuri[i] = j; btn.forEach((b, k) => b.classList.toggle('ales', k === j)); nod.classList.remove('lipsa'); J.opresteVocea(); } }, e('b', {}, lit[j]), c));
+        const btn = q.choices.map((c, j) => e('button', { type: 'button', class: 'opt-f', onclick: () => { raspunsuri[i] = orig(j); btn.forEach((b, k) => b.classList.toggle('ales', k === j)); nod.classList.remove('lipsa'); J.opresteVocea(); } }, e('b', {}, lit[j]), c));
         jos = e('div', { class: 'opts' }, btn);
       }
       nod.append(sus, jos);
@@ -485,6 +489,7 @@
   }
 
   function alegeNume(d) {
+    sprijinPentru(d, null); // altcineva își alege numele: adaptările celui de dinainte se opresc
     if (d.homework.kind === 'bilet' || d.homework.kind === 'test') return alegeNumeBilet(d);
     if (d.homework.closed) return arata(antet(d, e('p', { class: 'eroare' }, 'Tema s-a închis. Poți să o exersezi, dar nu se mai trimite.')), card(e('div', { class: 'rand-btn' }, e('button', { class: 'btn-mare', onclick: () => intrebari(d, null) }, 'Exersează ▶'))));
     const ultim = Number(localStorage.getItem('je:tema-elev'));
@@ -499,7 +504,7 @@
           d.students.map((s) =>
             e(
               'button',
-              { class: `nume-btn ${s.done ? 'facut' : ''}`, style: s.id === ultim ? { outline: '3px solid var(--albastru)' } : null, onclick: () => (localStorage.setItem('je:tema-elev', s.id), zi ? startZi(d, s) : intrebari(d, s)) },
+              { class: `nume-btn ${s.done ? 'facut' : ''}`, style: s.id === ultim ? { outline: '3px solid var(--albastru)' } : null, onclick: async () => (localStorage.setItem('je:tema-elev', s.id), zi ? startZi(d, s) : (await sprijinPentru(d, s), intrebari(d, s))) },
               e('span', { class: 'av' }, s.gender === 'F' ? '👧' : '👦'),
               s.name,
               s.done ? e('small', {}, zi ? '✅ făcută azi' : '✅ trimisă') : null,
@@ -511,9 +516,40 @@
   }
 
   const citireAuto = (grade) => {
+    // 🧩 „Întrebări citite de Kooli” (profilul de sprijin): citește singur, doar cu voce înregistrată (Joc.citeste)
+    if (SPRIJIN?.citite) return true;
     const v = localStorage.getItem('jocuri:citire');
     return v ? v === '1' : grade === 1;
   };
+
+  // =================================================================== 🧩 PROFILUL DE SPRIJIN
+  // Adaptările puse de învățător elevului (fără cuvântul „profil” pe ecran): se cer după ce elevul își alege numele și
+  // țin până alege altcineva (tableta poate fi a clasei). Tema, fișa online, biletul și testul nu au cronometru
+  // (deci „Fără grabă” e deja așa); ⏳ timpul prelungit nu are ce prelungi aici.
+  let SPRIJIN = null;
+  let REGULI = null;
+  async function sprijinPentru(d, elev, gata = null) {
+    let a = gata;
+    if (a === null && elev) {
+      try {
+        a = (await cere(`/api/tema/${encodeURIComponent(d.homework.code)}/elev/${elev.id}/sprijin`)).adaptari;
+      } catch {
+        a = null;
+      }
+    }
+    SPRIJIN = a || null;
+    if (SPRIJIN?.variante && !REGULI) REGULI = await import('/js/sprijin-reguli.mjs').catch(() => null);
+    // 🔤 scris ușor de citit: pentru el, altfel ce e ales pe acest dispozitiv
+    document.documentElement.classList.toggle('scris-dislexie', !!SPRIJIN?.scris || localStorage.getItem('je:dislexie') === '1');
+    // 🌱 tema pe nivelul lui: întrebările nou generate (provocarea zilei, exersarea) și explicațiile de la „Recapitulare”
+    const t = d.homework;
+    if (t.kind === 'tema' || t.kind === 'zi') localStorage.setItem('jocuri:mod-intrebari', JSON.stringify({ nivel: SPRIJIN?.nivel || t.level, profesor: 'amestecat', lectii: t.lessons }));
+  }
+  /** 🔢 Mai puține variante: întrebarea de pe ecran (cel mult 3 variante) și indexul variantei în întrebarea întreagă. */
+  function variantePutine(ex) {
+    const x = SPRIJIN?.variante && REGULI ? REGULI.maiPutine(ex, SPRIJIN.variante) : ex;
+    return { ex: x, orig: (i) => (x.orig ? x.orig[i] : i) };
+  }
 
   function bara(d, elev) {
     const J = window.Joc;
@@ -552,7 +588,7 @@
     function urmatoarea() {
       deseneazaProgres();
       if (i >= N) return gata();
-      const ex = lista[i];
+      const ex = variantePutine(lista[i]).ex;
       let btn;
       const nod = J.raspunsuri(ex, {
         taste: ['1', '2', '3', '4'],
@@ -643,6 +679,7 @@
     } catch (err) {
       return arata(card(e('p', { class: 'eroare' }, err.message), e('div', { class: 'rand-btn' }, e('button', { class: 'btn-mic', onclick: () => alegeNume(d) }, 'Înapoi'))));
     }
+    await sprijinPentru(d, elev, (d.zi.personal ? d.sprijin : info.sprijin) || false); // false = știm deja: fără adaptări
     const sapt = info.sapt || { facute: 0, din: 5 };
     elev.sapt = sapt;
     elev.total = info.total || 0;
@@ -730,7 +767,7 @@
         if (elev && d.homework.kind === 'tema' && !d.homework.closed) cere(`/api/tema/${encodeURIComponent(d.homework.code)}/reparare`, { student_id: elev.id, answers: reparate }).catch(() => {});
         return zona.replaceChildren(e('h1', {}, bune === gresite.length ? '🎉 Le-ai reparat pe toate!' : `Ai reparat ${bune} din ${gresite.length}.`), e('div', { class: 'rand-btn' }, e('button', { class: 'btn-mare', onclick: () => inapoi(d, elev) }, 'Gata')));
       }
-      const ex = J.reia(gresite[i]);
+      const ex = variantePutine(J.reia(gresite[i])).ex;
       delete ex.revine;
       const nod = J.raspunsuri(ex, {
         taste: ['1', '2', '3', '4'],
@@ -752,13 +789,14 @@
 
   // =================================================================== 🎟️ BILETUL DE IEȘIRE
   function alegeNumeBilet(d) {
+    sprijinPentru(d, null); // altcineva își alege numele: adaptările celui de dinainte se opresc
     const test = d.homework.kind === 'test';
     if (d.homework.closed) return arata(antet(d, e('p', { class: 'eroare' }, test ? 'Testul s-a închis. Mulțumesc!' : 'Biletul s-a închis. Mulțumesc!')));
     arata(
       antet(d, e('p', { class: 'centru' }, test ? `Test de unitate: ${d.homework.count} întrebări. Citește cu atenție, răspunde singur și nu te grăbi. Poți schimba răspunsul până apeși „Următoarea”.` : `${d.homework.count} întrebări despre lecția de azi. Răspunde singur, fără grabă.`)),
       card(
         e('h2', { class: 'centru' }, 'Cine ești?'),
-        e('div', { class: 'nume-grila' }, d.students.map((s) => e('button', { class: `nume-btn ${s.done ? 'facut' : ''}`, disabled: s.done, onclick: () => bilet(d, s) }, e('span', { class: 'av' }, s.gender === 'F' ? '👧' : '👦'), s.name, s.done ? e('small', {}, '✅ trimis') : null))),
+        e('div', { class: 'nume-grila' }, d.students.map((s) => e('button', { class: `nume-btn ${s.done ? 'facut' : ''}`, disabled: s.done, onclick: async () => (await sprijinPentru(d, s), bilet(d, s)) }, e('span', { class: 'av' }, s.gender === 'F' ? '👧' : '👦'), s.name, s.done ? e('small', {}, '✅ trimis') : null))),
       ),
     );
   }
@@ -782,14 +820,15 @@
     function urmatoarea() {
       deseneazaProgres();
       if (i >= lista.length) return t.feedback ? parere() : trimite(null);
-      const ex = lista[i];
+      // 🔢 cu mai puține variante, serverul primește tot indexul din întrebarea întreagă (o corectează el)
+      const { ex, orig } = variantePutine(lista[i]);
       const btn = e('button', { class: 'btn-mare urmatoarea', disabled: true, onclick: () => (i++, urmatoarea()) }, i + 1 >= lista.length ? 'Gata ✔' : 'Următoarea ▶');
       let nod;
       if (t.show_answers) {
         // elevul vede pe loc dacă a ales bine, cu explicația
-        nod = J.raspunsuri(ex, { simplu: true, taste: ['1', '2', '3', '4'], onRaspuns(corect, ales) { alegeri[i] = ales; corect ? J.sunet.ok() : J.sunet.gresit(); btn.disabled = false; btn.focus(); } });
+        nod = J.raspunsuri(ex, { simplu: true, taste: ['1', '2', '3', '4'], onRaspuns(corect, ales) { alegeri[i] = orig(ales); corect ? J.sunet.ok() : J.sunet.gresit(); btn.disabled = false; btn.focus(); } });
       } else {
-        nod = intrebareNeutra(ex, (ales) => ((alegeri[i] = ales), (btn.disabled = false)));
+        nod = intrebareNeutra(ex, (ales) => ((alegeri[i] = orig(ales)), (btn.disabled = false)));
       }
       zona.replaceChildren(nod, btn);
       if (citireAuto(t.grade)) setTimeout(() => nod.isConnected && J.citeste(ex), 300);

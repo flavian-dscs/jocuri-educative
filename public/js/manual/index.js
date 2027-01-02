@@ -17,6 +17,14 @@ export const ARTICOLE = CAPITOLE.flatMap((c) => c.articole.map((a) => ({ ...a, c
 
 export const NOUTATI = [
   {
+    versiune: 153,
+    puncte: [
+      '🧩 **Profilul de sprijin al elevului** (fără diagnostic): adaptările îl urmează în temă, fișe, bilet, test, provocarea zilei și acasă; 📄 Fișa de sprijin pe A4.',
+      '🐢 **„Fără grabă” la jocurile clasei**: fără cronometru, puncte doar pentru răspunsurile corecte.',
+      '🏝️ **Kooliland**: joc nou de logică cu Kooli, acasă în Școala jocurilor și pe tablă.',
+    ],
+  },
+  {
     versiune: 152,
     puncte: [
       '🏕️ **Cercetaș**: nivelurile au etichete, „⭐ clasa ta” (pe tablă „⭐ clasa voastră”) și „mai ușor”; copilul vede nivelurile până la clasa lui.',

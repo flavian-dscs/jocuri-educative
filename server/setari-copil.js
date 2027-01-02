@@ -39,6 +39,15 @@ db.exec(`CREATE TABLE IF NOT EXISTS setari_copil (
   // 🌐 jocul în direct cu prietenii (camerele din Lumea Cuburilor / Orașul sKOOLplay / Bătălia Culorilor, duelul live, șahul live): pornit implicit
   if (col.length && !col.includes('online')) db.exec('ALTER TABLE setari_copil ADD COLUMN online INTEGER NOT NULL DEFAULT 1');
 }
+// 🧩 Profilul de sprijin acasă (aceleași comutatoare ca la școală, public/js/sprijin-reguli.mjs), pus de părinte doar
+// pentru copilul care NU e legat de o clasă. La copilul legat, le pune învățătorul (server/sprijin.js) și părintele
+// doar le vede. „Fără grabă” și „Scris ușor de citit” sunt chiar `fara_timp` și `dislexie` de mai sus.
+{
+  const col = db.prepare('PRAGMA table_info(setari_copil)').all().map((c) => c.name);
+  for (const c of ['timp_prelungit', 'variante_putine', 'citite_kooli', 'tema_usoara'])
+    if (col.length && !col.includes(c)) db.exec(`ALTER TABLE setari_copil ADD COLUMN ${c} INTEGER NOT NULL DEFAULT 0`);
+}
+const SPRIJIN_ACASA = ['timp_prelungit', 'variante_putine', 'citite_kooli', 'tema_usoara'];
 // câte povești de noapte bună a ascultat copilul în noaptea asta (după ora de culcare): cel mult POVESTI_NOAPTE
 db.exec(`CREATE TABLE IF NOT EXISTS noapte_povesti (
   student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
@@ -102,6 +111,10 @@ function alese(studentId) {
     online: r?.online ?? 1,
     culcare: r?.culcare ?? null,
     trezire: r?.trezire ?? TREZIRE_IMPLICIT,
+    timp_prelungit: [15, 20].includes(r?.timp_prelungit) ? r.timp_prelungit : 0,
+    variante_putine: r?.variante_putine ?? 0,
+    citite_kooli: r?.citite_kooli ?? 0,
+    tema_usoara: r?.tema_usoara ?? 0,
   };
 }
 
@@ -112,11 +125,21 @@ function alese(studentId) {
 function pentru(studentId, grade = 1) {
   const a = alese(studentId);
   const g = Number(grade) || 0;
+  // 🧩 copilul legat de o clasă: profilul de sprijin îl pune învățătorul (ce a pornit el rămâne pornit și acasă)
+  const Sp = require('./sprijin');
+  const { legat, scoala: sc, etichete } = Sp.pentruAcasa(studentId);
+  const sp = legat ? sc || Sp.R.curat({}) : { timp_prelungit: a.timp_prelungit, variante_putine: a.variante_putine, citite_kooli: a.citite_kooli, tema_usoara: a.tema_usoara };
   return {
-    fara_timp: a.fara_timp == null ? g <= 1 : !!a.fara_timp,
+    fara_timp: legat && sc?.fara_graba ? true : a.fara_timp == null ? g <= 1 : !!a.fara_timp,
     fara_timp_ales: a.fara_timp, // null = după clasă
     limita_min: a.limita_min,
-    dislexie: !!a.dislexie,
+    dislexie: !!a.dislexie || !!(legat && sc?.scris_usor),
+    timp_prelungit: Sp.R.factorTimp(sp), // 1, 1,5 sau 2: unde rămâne cronometrul
+    variante_putine: !!sp.variante_putine,
+    citite_kooli: !!sp.citite_kooli,
+    tema_usoara: !!sp.tema_usoara,
+    // pentru zona părintelui: cine hotărăște profilul de sprijin și ce a pornit învățătorul
+    sprijin: { legat, de_la_scoala: etichete, scoala: legat ? sc || null : null },
     contrast: !!a.contrast,
     voce_lenta: !!a.voce_lenta,
     toate_jocurile: !!a.toate_jocurile,
@@ -133,9 +156,13 @@ function salveaza(studentId, b = {}) {
   run('INSERT INTO setari_copil (student_id) VALUES (?) ON CONFLICT (student_id) DO NOTHING', studentId);
   const sets = [];
   const vals = [];
-  for (const c of ['dislexie', 'contrast', 'voce_lenta', 'toate_jocurile', 'microfon', 'online']) {
+  for (const c of ['dislexie', 'contrast', 'voce_lenta', 'toate_jocurile', 'microfon', 'online', 'variante_putine', 'citite_kooli', 'tema_usoara']) {
     const v = bool(b[c]);
     if (v !== undefined) { sets.push(`${c} = ?`); vals.push(v); }
+  }
+  if ('timp_prelungit' in b) {
+    const n = b.timp_prelungit == null || b.timp_prelungit === false ? 0 : Number(b.timp_prelungit);
+    if ([0, 15, 20].includes(n)) { sets.push('timp_prelungit = ?'); vals.push(n); }
   }
   if ('fara_timp' in b) {
     const v = b.fara_timp === null || b.fara_timp === 'auto' ? null : bool(b.fara_timp);
@@ -159,4 +186,4 @@ function salveaza(studentId, b = {}) {
 /** Copilul poate juca în direct cu prietenii? (părintele poate opri; jocurile pe rând și cu familia rămân) */
 const poateOnline = (studentId) => (one('SELECT online FROM setari_copil WHERE student_id = ?', studentId)?.online ?? 1) === 1;
 
-module.exports = { pentru, alese, salveaza, poateOnline, noapte, povesteNoapte, oraRo, POVESTI_NOAPTE, LIMITE_MIN, CULCARE_OPT, TREZIRE_OPT, recomandare };
+module.exports = { SPRIJIN_ACASA, pentru, alese, salveaza, poateOnline, noapte, povesteNoapte, oraRo, POVESTI_NOAPTE, LIMITE_MIN, CULCARE_OPT, TREZIRE_OPT, recomandare };

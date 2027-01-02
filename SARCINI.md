@@ -120,6 +120,39 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
      elevi”**, față de decizia 7 (un învățător + 25 de elevi); înscrierea în SICAP (dosarul spune „dacă pachetul nu apare încă, scrieți-ne”);
      reprezentantul legal în declarație.
 
+## 🏝️ Kooliland (Flavian, 02.01.2027: joc de logică ca în reclama văzută, cu Kooli în loc de pisică; nume ales: Kooliland)
+- ✅ Gata (nepublicat): un joc original din familia „câte unul pe rând, coloană și zonă” (genul e liber; nimic luat din jocul din reclamă:
+  fără pisici, pești, vieți, nume sau desene de acolo). Regulile: câte un Kooli pe fiecare rând, pe fiecare coloană și în fiecare zonă colorată;
+  doi Kooli nu se ating, nici pe colț. Kooli apare cu poza lui (niciodată 🤖). Fișierele: `public/js/kooliland/` (`reguli.mjs` regulile,
+  rezolvitorul pas cu pas și greutatea; `texte.mjs` zonele, lecțiile, ce spune Kooli; `tabla.mjs` tabla și partida; `lectii.mjs`; `acasa.mjs`;
+  `clasa.mjs`; tablele în `date/k4…k8.json`), `public/js/views/kooliland.js`, `public/css/kooliland.css`, `scripts/kooliland-genereaza.mjs`,
+  `server/scoala-jocuri.js` (jocul `kooliland`), abțibildurile în `server/album-copil.js`, `test/kooliland.test.js`.
+- ✅ Insulele: 4 × 4 (5–6 ani și CP), 5 × 5 (clasa I), 6 × 6 (a II-a), 7 × 7 (a III-a), 8 × 8 (a IV-a), fiecare cu câte 30 de table ușoare,
+  30 normale și 30 grele (90 pe mărime, 450 în total), făcute de `node scripts/kooliland-genereaza.mjs` cu sămânță fixă (aceleași la fiecare rulare).
+  Fiecare tablă e verificată la generare și în test: zone dintr-o bucată, o singură soluție (numărată prin încercări), rezolvabilă doar cu judecată.
+- ✅ Acasă, în 🎓 Școala jocurilor: lecțiile „📜 Cum se joacă?” (8 pași scurți, câte unul pe regulă, pe o insulă de 4 × 4, cu o mică sarcină
+  la fiecare), apoi prima insulă: mărimea clasei, ușoară. Atingere ✕ → Kooli → gol, ținut apăsat = Kooli, butonul de mod (🔁 / ✕ / Kooli), ↶,
+  Kooli roșu + regula încălcată spusă de Kooli, „💡 Ajutor cu Kooli” (pasul următor luminat și de ce), „✕ automat în jurul lui Kooli” (oprit la
+  început, ținut minte pe telefon), partida neterminată se reia. Fără vieți, ceas sau clasament. Bănuții și insigna, rezolvarea verificată pe server.
+- ✅ La școală: „🏝️ Kooliland” pe tablă (`/clasa/:id/kooliland`, în meniul clasei după Cercetaș): aceleași lecții și insule, căsuțe mari,
+  „⛶ Ecran întreg”, ◀ ▶ între table, „✔ Fă pasul” după ajutor, „➡️ Următoarea insulă”. Fără bănuți, nimic trimis la server și nimic salvat despre elevi.
+- ✅ Culorile se deosebesc și fără culori: fiecare zonă are și un model (buline, dungi, pătrățele, fără model, linii, gărduț, cerculețe, carouri),
+  margini groase între zone și legenda de sub tablă; cu „Contrast” culorile și modelele sunt mai tari (verificat și în tonuri de gri).
+- ✅ Tutorialul (`kooliland` în `public/js/tutoriale-date.mjs`, `docs/tutoriale-jocuri.md`), manualul (`familie-scoala-jocuri`, `clasa-kooliland`),
+  colecția de voci `kooliland` din `scripts/voci-texte.mjs`.
+- Decizii (ale agentului, de confirmat de Flavian):
+  - Greutatea = cea mai grea judecată de care e nevoie: ușor = „ultimul loc liber” dintr-un rând, coloană sau zonă; normal = „zona stă toată pe
+    un rând/o coloană” (și invers) sau „aici ar bloca un rând întreg”; greu = mai multe zone pe tot atâtea rânduri. La 4 × 4 nu există table care
+    să ceară grupuri de zone (am numărat toate cele 5880 de table de 4 × 4 cu o singură soluție), așa că acolo „greu” = „ar bloca un rând întreg”.
+  - Bănuți: 1 (4 × 4, 5 × 5), 2 (6 × 6, 7 × 7), 3 (8 × 8), +1 la greu, +1 dacă niciun Kooli n-a încălcat o regulă; în plafonul pe zi al Școlii
+    jocurilor (6 jocuri plătite). Insigna: 🎓 lecțiile + o insulă, 🥈 10 insule, 🥇 5 insule grele. Abțibilduri: regulile, câte unul pe mărime,
+    prima insulă grea, 10 insule.
+  - Copilul vede insula clasei lui („⭐ clasa ta”) și pe cele de dinainte („mai ușor”), ca la Cercetaș; cele mai mari nu apar (serverul le refuză).
+  - Serverul alege tabla (una nerezolvată încă de copil, la mărimea și greutatea alese), ca nimeni să nu poată trimite „rezolvarea” altei table.
+  - „✔ Fă pasul” doar la tablă (acolo rezolvă clasa împreună); acasă copilul face singur pasul arătat.
+- [ ] Vocea lui Kooli: 58 de propoziții fixe (lecțiile, regulile încălcate, ajutorul), colecția `kooliland`; până la înregistrare, textul e în bulă.
+  La ajutor, bula e mai amănunțită (cu culoarea zonei și numărul rândului), iar vocea ar spune propoziția fixă. De hotărât de Flavian dacă și când se înregistrează.
+
 ## 🏕️ Cercetaș: siguranța în natură, pe vârste (Flavian, 31.12.2026: „Hai să facem o secțiune de CERCETAȘ, cum să supraviețuiești în natură, cu sfaturi și clipuri și idei adaptate vârstei, la fel ca la ghicitori. La fel ca la desene, cu imagini sugestive.”)
 - ✅ Gata (nepublicat): `public/js/cercetas/` (nucleul `cercetas.mjs`, datele pe 8 niveluri în `date/`, piesele noi de desen `piese.mjs`, desenele `desene.mjs`, clipurile `clipuri.mjs`, Kooli `texte.mjs`, ecranele `ui.mjs`, `acasa.mjs`, `mici.mjs`, `tabla.mjs`, `parinte.mjs`), `server/cercetas.js`, `test/cercetas.test.js`. 38 de teme, 114 fișe (12–15 pe nivel: 3, 4, 5 ani, CP, I–IV), 139 de întrebări, 16 clipuri desenate (15–40 s), 8 idei „🌲 Cercetașul de weekend”.
 - ✅ Acasă (6–10 ani): la jocuri, „🏕️ Cercetaș” (nivelul clasei și cel de dinainte); la /mici, căsuța 🏕️ (încărcată doar la deschidere, cu întrebări cu desene); în zona părintelui, cardul „🏕️ Cercetașul de weekend” cu „✓ Am făcut-o”; la școală, „🏕️ Cercetaș” pe tablă (`/clasa/:id/cercetas`). Manual: `familie-cercetas`, `clasa-cercetas`.
@@ -329,6 +362,19 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
     loc doar la incident (medicamentele în rezumatul de seară); corectarea fără notificare nouă; copiii unui incident nu se schimbă după
     salvare; ștergerea doar de director; recepția și contabilitatea nu văd filele. ⚖️ De citit de jurist: păstrarea, temeiul (art. 9),
     modelul de proces-verbal (nu înlocuiește raportarea la ISJ).
+  - ✅ (val6a, 02.01.2027, nepublicat) 6. 🧩 Profilul de sprijin al elevului + 🐢 „Fără grabă” (Ș-N1, Ș-Î1, B4): pe pagina elevului,
+    doar comutatoare (Fără grabă, Timp prelungit ×1,5/×2, Mai puține variante, Scris ușor de citit, Întrebări citite de Kooli,
+    Tema pe nivelul lui), fără diagnostic, fără text liber, fără certificatul CES; îl schimbă învățătorul clasei și directorul,
+    îl văd profesorii clasei; semnul „🧩 Profil de sprijin” în lista clasei; istoricul „activ de la … până la …” cu cine a
+    pornit/oprit; 📄 Fișa de sprijin (A4, cu legătura la PII). Îl urmează pe elev în temă, fișa online, bilet, test, provocarea
+    zilei și acasă (copilul legat: doar de citit, „Setat de învățător”; copilul doar de acasă: îl alege părintele). La jocurile
+    clasei: comutatorul „🐢 Fără grabă” pe pagina jocului și pe ecranul de pornire, pornit la CP și clasa I și când joacă un elev
+    cu Fără grabă în profil. Hotărâri: pe tablă nu scrie de ce e pornit (elevii nu află cine are profil); „Mai puține variante”
+    nu se aplică pe tablă (întrebările sunt ale tuturor), ci doar pe ecranele elevului și acasă; la fișa de lucru pe hârtie și
+    la bilet/test nivelul nu se schimbă (aceleași întrebări pentru toți); jocurile-cursă (sprintul, ștafetele) rămân curse;
+    profilul se șterge cu elevul și când e scos din clasă. ⚖️ **De verificat de jurist:** profilul poate arăta o nevoie specială
+    (art. 9 GDPR): temeiul legal (școala ca operator, art. 6 lit. e și art. 9), informarea părinților de către școală, rândul nou
+    din `confidentialitate.html` (#sprijin) și păstrarea.
 - [x] Hotărârile lui Flavian (30.12) pentru §5.1: poveștile din Biblie la școală rămân, cu același comutator al directorului (v141);
   recunoașterea vocii la citire: da, începem acasă (✅ pilotul „📖 Citesc cu voce tare”, val2g, mai jos); plata online: nu încă; albumul foto al grupei: pozele se păstrează 1 an
   (de făcut, nu există încă); grădinița privată: plata în plus se scade singură din luna următoare (v141).

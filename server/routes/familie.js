@@ -615,6 +615,8 @@ router.put('/copii/:id/setari', (req, res) => {
     const n = Number(b.limita_min);
     if (n === 0 || n * 60 > F.LIMITA_SEC) throw new HttpError(402, 'Mai mult timp pe zi e disponibil cu Premium.');
   }
+  // 🧩 la copilul legat de o clasă, profilul de sprijin îl pune învățătorul: părintele doar îl vede
+  if (SC.SPRIJIN_ACASA.some((k) => k in b) && require('../sprijin').legat(s.id)) throw new HttpError(403, 'Profilul de sprijin îl stabilește învățătorul clasei. Dacă ceva nu se potrivește, vorbiți cu învățătorul.');
   JL.salveaza(s.id, b); // întâi joaca liberă: o valoare nepermisă oprește tot (nu se salvează pe jumătate)
   SC.salveaza(s.id, b);
   const bonus = TB.salveaza(s.id, b);

@@ -86,6 +86,10 @@
           eu: (p.get('eu') || 'Eu').slice(0, 20),
           cu: (p.get('cu') || (mod === 'kooli' ? 'Kooli' : '')).slice(0, 20),
           lent: p.get('lent') === '1',
+          // 🧩 profilul de sprijin al copilului (aplicația familiei): ⏳ timp prelungit și 🔢 mai puține variante
+          timp: [1.5, 2].includes(Number(p.get('timp'))) ? Number(p.get('timp')) : 1,
+          putine: p.get('putine') === '1',
+          citeste: p.get('citeste') === '1', // 🔊 întrebări citite de Kooli (doar cu vocea înregistrată)
           kooli: p.get('kooli') === 'cursa' ? 'cursa' : 'calm',
           online: Number(p.get('online')) || null,
           copil: Number(p.get('copil')) || null,
@@ -226,6 +230,9 @@
     return R;
   }
   if (ACASA) document.documentElement.classList.add('acasa');
+  // 🧩 regulile profilului de sprijin (mai puține variante): aduse doar când trebuie
+  let SPRIJIN = null;
+  if (ACASA?.putine) import('/js/sprijin-reguli.mjs').then((m) => (SPRIJIN = m), () => {});
   const RETEA = ACASA?.mod === 'online' && ACASA.online && ACASA.copil ? retea(ACASA) : null;
 
   // ---------- utilitare DOM ----------
@@ -1085,6 +1092,7 @@
 
     // citirea automată e pornită implicit la clasa I
     const citireAuto = () => {
+      if (ACASA?.citeste) return true;
       const v = localStorage.getItem('jocuri:citire');
       return v ? v === '1' : setari.grade <= 1;
     };
@@ -1108,6 +1116,22 @@
       }
     })();
     let durataAmestec = 0;
+    // 🐢 „Fără grabă” (Ș-Î1): fără cronometru la întrebări, iar punctele vin doar din răspunsurile corecte (nu din viteză).
+    // Pornit de la platformă (jocuri:fara-graba-joc, scris la fiecare pornire: implicit la pregătitoare și clasa I și
+    // când joacă un elev cu „Fără grabă” în profilul de sprijin), din amestec sau, acasă, din setările copilului.
+    // Profesorul îl poate schimba pe ecranul de pornire; alegerea e doar pentru jocul acesta.
+    const dinPlatformaFG = !ACASA && location.hash === '#platforma' ? (() => {
+      try {
+        const x = JSON.parse(localStorage.getItem('jocuri:fara-graba-joc') || 'null');
+        return x && typeof x.pornit === 'boolean' ? { pornit: x.pornit, timp: [1.5, 2].includes(x.timp) ? x.timp : 1, motiv: String(x.motiv || '').slice(0, 160) } : null;
+      } catch {
+        return null;
+      }
+    })() : null;
+    let faraGrabaAles = null; // null = implicit
+    const faraGrabaJoc = () => faraGrabaAles ?? (ACASA ? ACASA.lent : dinPlatformaFG ? dinPlatformaFG.pornit : faraGraba || setari.grade <= 1);
+    // ⏳ timp prelungit (profilul de sprijin): unde rămâne cronometrul, de 1,5 sau de 2 ori mai mult timp
+    const timpPrelungit = () => (ACASA ? ACASA.timp : dinPlatformaFG?.timp || 1);
     const durataAleasa = () => {
       if (ACASA) return 0;
       if (faraGraba) return durataAmestec;
@@ -1147,15 +1171,28 @@
           },
         }, txt),
       );
-      // la schimbarea clasei, implicitul se poate schimba (pregătitoare și clasa I: fără limită)
-      reimprospateazaGandire = () => gand.forEach((b, i) => b.classList.toggle('activ', GANDIRE[i][0] === gandireAleasa()));
-      return el('section', { class: 'card durata' }, el('h2', {}, '⏱ Cât durează jocul?'),
+      // 🐢 Fără grabă: comutatorul de pe ecranul de pornire (ascunde alegerea timpului de gândire)
+      const cutieFG = el('input', { type: 'checkbox', class: 'fara-graba-bifa' });
+      const hGand = el('h2', { class: 'h-gandire' }, '🐢 Cât timp au copiii la fiecare întrebare?');
+      const pastileGand = el('div', { class: 'pastile' }, gand);
+      const notaGand = el('p', { class: 'muted' }, 'Recomandat fără limită la pregătitoare și clasa I.');
+      const arataFG = () => {
+        cutieFG.checked = faraGrabaJoc();
+        [hGand, pastileGand, notaGand].forEach((x) => (x.style.display = cutieFG.checked ? 'none' : '')); // .pastile are display: flex (hidden nu ajunge)
+      };
+      cutieFG.addEventListener('change', () => ((faraGrabaAles = cutieFG.checked), arataFG()));
+      const comutatorFG = el('label', { class: 'fara-graba-joc' }, cutieFG,
+        el('span', {}, el('b', {}, '🐢 Fără grabă'), el('small', { class: 'muted' }, 'Fără cronometru la întrebări; punctele vin doar din răspunsurile corecte, nu din viteză.'),
+          dinPlatformaFG?.motiv ? el('small', { class: 'muted fara-graba-motiv' }, dinPlatformaFG.motiv) : null));
+      arataFG();
+      // la schimbarea clasei, implicitul se poate schimba (pregătitoare și clasa I: fără limită, fără grabă)
+      reimprospateazaGandire = () => (gand.forEach((b, i) => b.classList.toggle('activ', GANDIRE[i][0] === gandireAleasa())), arataFG());
+      return el('section', { class: 'card durata' }, comutatorFG, el('h2', {}, '⏱ Cât durează jocul?'),
         faraGraba ? el('p', { class: 'muted amestec-fara-graba' }, '🔁 Amestecul săptămânii: jocul pornește fără grabă, fără ceas. Dacă alegeți o durată, ea rămâne doar pentru jocul acesta.') : null,
         el('div', { class: 'pastile' }, butoane),
         // la jocurile cu toată clasa nu e nicio țintă și niciun câștigător pe puncte
         el('p', { class: 'muted' }, joc.mod === 'clasa' ? 'Până la capăt: se joacă tot jocul. Pe timp: jocul se oprește când se termină timpul.' : 'Până la capăt: jocul se termină când cineva atinge ținta. Pe timp: la final câștigă cine are mai multe puncte.'),
-        el('h2', { class: 'h-gandire' }, '🐢 Cât timp au copiii la fiecare întrebare?'), el('div', { class: 'pastile' }, gand),
-        el('p', { class: 'muted' }, 'Recomandat fără limită la pregătitoare și clasa I.'));
+        hGand, pastileGand, notaGand);
     }
 
     // ---- formatele întrebărilor: doar clasice („alege din 3”) sau amestecate cu cele noi (implicit) ----
@@ -1331,8 +1368,10 @@
       // la avansat, puțin mai puțin timp
       const factorNivel = { recapitulare: 1.5, avansat: 0.8 }[MAT.config?.().nivel] || 1;
       // timpul de răspuns la întrebări: nivelul × cât a ales profesorul (pauzele dintre ture rămân la fel)
-      const factor = factorNivel * (gandireAleasa() || 30);
-      document.documentElement.classList.toggle('fara-limita', gandireAleasa() === 0);
+      // 🐢 Fără grabă: practic fără limită (de 30 de ori), bara de timp ascunsă; ⏳ timpul prelungit doar când rămâne ceasul
+      const faraGrabaAcum = faraGrabaJoc();
+      const factor = factorNivel * (faraGrabaAcum ? 30 : (gandireAleasa() || 30) * timpPrelungit());
+      document.documentElement.classList.toggle('fara-limita', faraGrabaAcum || gandireAleasa() === 0);
       let terminat = false;
       // jurnalul răspunsurilor (pentru raportul învățătorului) și întrebările greșite care revin
       const jurnal = { left: [], right: [], clasa: [] };
@@ -1534,6 +1573,9 @@
           const bot = side && esteBot(side);
           const departe = side && laDistanta(side);
           if (localStorage.getItem('jocuri:debug')) console.log('intrebare', side, departe ? 'departe' : 'local', ex.prompt, ex.choices?.join('|'));
+          // 🔢 acasă, cu „Mai puține variante” în profilul de sprijin: cel mult 3, printre ele mereu cea corectă
+          // (doar pentru copilul de pe ecran; online, ambele telefoane trebuie să vadă aceleași variante)
+          if (ACASA?.putine && !RETEA && !bot && SPRIJIN) ex = SPRIJIN.maiPutine(ex);
           const nod = raspunsuri(ex, {
             ...opts,
             taste: bot || departe ? undefined : opts.taste,
@@ -1581,6 +1623,8 @@
         interval: (ms, f) => (timere.push(setInterval(() => !terminat && f(), ms)), timere.at(-1)),
         /** Durata aleasă de profesor, în secunde (0 = până la capăt). */
         durata,
+        /** 🐢 Fără grabă: fără cronometru; jocurile cu puncte pe viteză dau puncte doar pentru răspunsul corect. */
+        faraGraba: faraGrabaAcum,
         /** Textul ceasului: „⏱ 4:59” sau „🔁 până la capăt”. */
         ceas: (sec) => (sec > 0 || durata ? `⏱ ${Math.floor(Math.max(0, sec) / 60)}:${String(Math.max(0, sec) % 60).padStart(2, '0')}` : '🔁 Până la capăt'),
         /** Jocul își pune aici ce se întâmplă când expiră timpul (cine câștigă, cu ce scor). */
