@@ -109,7 +109,7 @@ function porneste(s, subject, titlu) {
   if (rez?.calificativ === 'FB' && rez.corecte >= rez.total) throw new HttpError(409, 'Ai luat deja toate răspunsurile corecte la unitatea asta! 🌟');
   if (incercariAzi(s.id, k) >= PE_ZI) throw new HttpError(429, 'Ai dat testul de 3 ori azi. Mai exersează lecțiile și încearcă mâine!');
   run('DELETE FROM test_unitate WHERE student_id = ? AND unitate = ? AND corecte IS NULL', s.id, k);
-  const intrebari = alcatuieste(u.lectii.map((l) => l.id));
+  const intrebari = require('./sprijin').adaptaIntrebari(s.id, alcatuieste(u.lectii.map((l) => l.id))); // 🧩 mai puține variante
   if (intrebari.length < 5) throw new HttpError(503, 'Nu am găsit destule întrebări pentru unitatea asta.');
   const { lastInsertRowid } = run('INSERT INTO test_unitate (student_id, unitate, zi, intrebari) VALUES (?, ?, ?, ?)', s.id, k, F().ziRo(), JSON.stringify(intrebari));
   return {

@@ -191,6 +191,14 @@ html.mare .bara { zoom: 1.1; }
 .lobby .btn-mare { padding: clamp(8px, 2vh, 16px) 40px; font-size: clamp(1.15rem, 3.6vh, 1.5rem); flex-shrink: 0; }
 .lobby > * { flex-shrink: 0; }
 .card.durata .h-gandire { margin: 10px 0 8px; }
+/* 🐢 Fără grabă: comutatorul de pe ecranul de pornire */
+.fara-graba-joc { display: flex; align-items: flex-start; gap: 10px; padding: 10px 12px; margin-bottom: 12px; border-radius: 12px; background: #eaf3ff; cursor: pointer; text-align: left; }
+.fara-graba-joc input { width: 24px; height: 24px; flex: none; margin-top: 2px; accent-color: #2f6fed; }
+.fara-graba-joc span { display: grid; gap: 2px; }
+.fara-graba-joc b { font-size: 1.05rem; }
+.fara-graba-joc small { font-size: .85rem; }
+.lobby .fara-graba-joc { padding: clamp(4px, 1vh, 10px) 12px; margin-bottom: clamp(4px, 1vh, 12px); }
+@media (max-height: 640px) { .lobby .fara-graba-joc small { display: none; } }
 .lobby .card.durata .h-gandire { margin: clamp(4px, 1vh, 10px) 0 clamp(4px, 1vh, 8px); }
 @media (max-height: 640px) { .lobby .card.durata .muted { display: none; } .lobby > .muted { font-size: .85rem; } }
 /* timp de gândire „fără limită”: nu mai arătăm bara care scade */

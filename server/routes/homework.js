@@ -573,6 +573,17 @@ pub.get('/tema/:code', (req, res) => {
 });
 
 /**
+ * 🧩 Adaptările elevului ales (profilul de sprijin pus de învățător): doar comutatoarele, fără cuvântul „profil”,
+ * cerute abia după ce elevul își alege numele (lista de nume nu le arată). null = fără adaptări.
+ */
+pub.get('/tema/:code/elev/:id/sprijin', (req, res) => {
+  const h = temaDupaCod(req.params.code);
+  const s = one('SELECT id FROM students WHERE id = ? AND class_id = ? AND active = 1', Number(req.params.id), h.class_id);
+  if (!s) throw new HttpError(404, 'Alege-ți numele din listă.');
+  res.json({ adaptari: require('../sprijin').adaptariElev(s.id) });
+});
+
+/**
  * Întrebările biletului de ieșire sunt aceleași pentru toți elevii (și pentru bilețelele tipărite):
  * prima pagină care le generează le fixează, celelalte le primesc pe acestea.
  */

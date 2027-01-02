@@ -109,6 +109,15 @@ aplicația.”
    - Evaluarea inițială și finală (I–IV): dosarul testului (matrice, test, barem și descriptori), rezultatele pe itemi, calificativele, analiza pentru comisie, comparația inițial → final, legătura cu ÎR (v133)
    - Învățarea remedială (ÎR) și literația
    - Ședința cu părinții, fișa elevului, adeverința de portofoliu
+   - 🧩 Profilul de sprijin al elevului (Ș-N1, B4, după v152, nepublicat): pe pagina elevului, doar comutatoare (Fără grabă,
+     Timp prelungit ×1,5/×2, Mai puține variante, Scris ușor de citit, Întrebări citite de Kooli, Tema pe nivelul lui), fără
+     diagnostic, fără text liber, fără certificatul CES; îl schimbă învățătorul clasei și directorul, îl văd profesorii clasei;
+     semnul „🧩 Profil de sprijin” în lista clasei; istoricul „activ de la … până la …”; 📄 Fișa de sprijin (A4, lângă PII);
+     unde se aplică (tema, fișa online, biletul, testul, provocarea zilei, acasă) și unde nu (pe tablă, la fișa pe hârtie)
+     (`elevi-profil-sprijin`)
+   - 🐢 „Fără grabă” la jocurile clasei (Ș-Î1, după v152, nepublicat): comutatorul de pe pagina jocului și de pe ecranul de
+     pornire; pornit la CP și clasa I, din amestec și când joacă un elev cu Fără grabă în profil (pe tablă fără motiv);
+     puncte doar pentru răspunsurile corecte; cursele rămân curse (`clasa-fara-graba`)
 4. **PRIMII (proiectul)**
    - Echipa de proiect și rolurile
    - Activitățile și evidența pe elev
@@ -136,6 +145,8 @@ aplicația.”
      linkului, păstrat doar în fila deschisă (sessionStorage, fără cookie) și salvat în cont odată cu el (`familie-cont-nou`)
    - Timpul pe zi și ora de culcare (`familie-timp`: culcarea de la 19:00 la 22:00, trezirea 6:00–8:00, implicit 7:00; ecranul „Noapte bună”
      cu cel mult 3 povești de noapte bună în seara aceea; manualul spune exact ce e pe ecran, testarea E-11)
+   - 🧩 Profilul de sprijin acasă (după v152, nepublicat): copilul legat de clasă, doar de citit („Setat de învățător: …”);
+     copilul doar de acasă, aceleași comutatoare alese de părinte; fără diagnostic (`familie-profil-sprijin`)
    - Setările copilului (jocul în direct cu prietenii, 🎤 Repetarea la microfon); camerele în direct: musafirii care nu sunt
      prieteni între ei se văd doar cu prenumele și inițiala, doar reacții din listă, nicio legătură după cameră (`familie-setari-joc`)
    - 📖 Citesc cu voce tare (pilot, 6–10 ani, după v148): oprit până îl pornește părintele din ⚙️ Setări, cu explicația că

@@ -219,7 +219,9 @@ async function porneste(s) {
   const luni = F().luniDin(F().ziRo());
   const amestec = await lectiiAmestec(s);
   run('DELETE FROM test_saptamana WHERE student_id = ? AND saptamana = ? AND corecte IS NULL', s.id, luni);
-  const { intrebari, dinSaptamana, dinAmestec } = alcatuieste(s, luni, amestec);
+  const alcatuite = alcatuieste(s, luni, amestec);
+  const { dinSaptamana, dinAmestec } = alcatuite;
+  const intrebari = require('./sprijin').adaptaIntrebari(s.id, alcatuite.intrebari); // 🧩 mai puține variante (profilul de sprijin)
   if (intrebari.length < 5) throw new HttpError(503, 'Nu am găsit destule întrebări acum. Încearcă puțin mai târziu.');
   const { lastInsertRowid } = run('INSERT INTO test_saptamana (student_id, saptamana, intrebari) VALUES (?, ?, ?)', s.id, luni, JSON.stringify(intrebari));
   return {

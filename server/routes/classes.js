@@ -61,7 +61,9 @@ router.get('/classes/:id', (req, res) => {
      WHERE ct.class_id = ? ORDER BY u.name`,
     cls.id,
   );
-  const students = classStudents(cls.id);
+  // 🧩 cine are profil de sprijin (doar profesorii clasei văd pagina aceasta): semnul de pe elev și „Fără grabă” la jocuri
+  const sprijin = require('../sprijin').pentruClasa(cls.id);
+  const students = classStudents(cls.id).map((s) => ({ ...s, sprijin: sprijin.get(s.id) || null }));
   const sessions = all(
     `SELECT gs.*, u.name AS teacher_name, (SELECT COUNT(*) FROM game_results gr WHERE gr.session_id = gs.id) / 2 AS duels
      FROM game_sessions gs LEFT JOIN users u ON u.id = gs.user_id
@@ -249,6 +251,7 @@ router.delete('/students/:id', (req, res) => {
   if (cls) requireClassManage(req.user, cls);
   else requireOrgAdmin(req.user, s.org_id);
   run('UPDATE students SET active = 0 WHERE id = ?', s.id);
+  require('../sprijin').sterge(s.id); // 🧩 profilul de sprijin nu mai e nevoie să rămână
   log(req.user.id, s.org_id, 'elev scos din clasă', { elev: `${s.first_name} ${s.last_name}` });
   res.json({ ok: true });
 });
